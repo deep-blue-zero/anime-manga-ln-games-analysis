@@ -4,7 +4,7 @@
   "artifact_type": "logical_claim_evidence_ledger_manifest",
   "series": "Tokyo 7th Sisters",
   "generation": "V1",
-  "version": "1.35",
+  "version": "1.37",
   "status": "canonical",
   "supersedes": [],
   "superseded_by": [],
@@ -18,10 +18,10 @@
   "last_source_high_water": "T7S_B0260",
   "owner": {
     "path": "03 Longitudinal Ledgers/T7S_CLAIM_AND_EVIDENCE_LEDGER.md",
-    "physical_bytes": 128212,
-    "physical_sha256": "f3b4910bbfb5d063c44db412635e83ebc56bb5024083ebafa2b4c6c285f95109",
-    "logical_prefix_bytes": 31199,
-    "logical_prefix_sha256": "1f5480211f07020fe4480667865d3bbcd9add4c65ac41fef53b50c95b8aabdef",
+    "physical_bytes": 143484,
+    "physical_sha256": "e9d8265df8708a9a300816f1b0638e7f4d669952d806f2b07ee3ffcb3ccf2ffa",
+    "logical_prefix_bytes": 31689,
+    "logical_prefix_sha256": "020a13f1d93ef703582621b207a1ea745318e4d8b670eb4cafdd9fa6f2f7495d",
     "route_marker": "<!-- T7S CLAIM EVIDENCE COMPONENT ROUTES -->"
   },
   "parts": [
@@ -163,22 +163,37 @@
     {
       "path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
       "artifact_id": "T7S_CLAIM_EVIDENCE_COMPONENT_010",
-      "physical_bytes": 428965,
-      "physical_sha256": "fbe2db33f9fbe8818333f2ca73cd98f1e4dffa4a661bdcd63b36fe0edffedeab",
+      "physical_bytes": 457667,
+      "physical_sha256": "215565ecaa2e4e22325decf531ab63388790e8b78404f73b5858bfb3b2752f25",
       "payload_offset_bytes": 726,
-      "payload_bytes": 428199,
-      "payload_sha256": "eb9be43f3752963c1efeecdcc08af08dacdd697cdec85c9c0816d2b5938ccdbb",
+      "payload_bytes": 456901,
+      "payload_sha256": "85f8662a76f8228ffec7ac6e0dccb1c9a1a8ab2aa949f683ea9f6faff65a85d6",
       "first_heading": "## B0259 bounded analytical claims and recoverable audiovisual obligations",
       "authority": "Canonical delegated component of one logical claim ledger; no duplicated owner or independent interpretation",
       "payload_terminator": "<!-- T7S CLAIM EVIDENCE PAYLOAD END -->",
       "creation_operation": "T7S_B0259_CLAIM_COMPONENT_ROLLOVER_V1",
       "preserved_original_migration_interval": null,
       "logical_offset_bytes": 3586599
+    },
+    {
+      "path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "artifact_id": "T7S_CLAIM_EVIDENCE_COMPONENT_011",
+      "physical_bytes": 31990,
+      "physical_sha256": "b95bcbb542cbe177adffd56f7043d1f12366ea4e395566f6d377054a21e556f8",
+      "payload_offset_bytes": 726,
+      "payload_bytes": 31224,
+      "payload_sha256": "0d6af0ba0ac588b54db41a9079330faac0240323be3d3fed5c52f7ad4592bfd5",
+      "first_heading": "## What Rona has already given",
+      "authority": "Canonical delegated component of one logical claim ledger; no duplicated owner or independent interpretation",
+      "payload_terminator": "<!-- T7S CLAIM EVIDENCE PAYLOAD END -->",
+      "creation_operation": "T7S_B0004_FIDELITY_AUDIT_CLAIM_COMPONENT_ROLLOVER_V1",
+      "preserved_original_migration_interval": null,
+      "logical_offset_bytes": 4043500
     }
   ],
-  "parts_count": 10,
-  "logical_bytes": 4045997,
-  "logical_sha256": "632f3424672e0437cef2f0f683c4f8cba5dc77a568c16af2635fd63717239b40",
+  "parts_count": 11,
+  "logical_bytes": 4106413,
+  "logical_sha256": "f8a44f85de98048f7612980e3a2e66bfc615a3735e1f1a4f43afd05ab468e6ec",
   "heading_routes": [
     {
       "original_anchor": "current-claims",
@@ -3227,6 +3242,540 @@
       "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
       "component_anchor": "additional-findings-for-harus-first-chapter",
       "heading": "Additional findings for Haru's first chapter"
+    },
+    {
+      "original_anchor": "who-gets-to-introduce-musubi",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "who-gets-to-introduce-musubi",
+      "heading": "Who gets to introduce Musubi"
+    },
+    {
+      "original_anchor": "av-0244--a-name-before-an-introduction",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0244--a-name-before-an-introduction",
+      "heading": "AV-0244 · A name before an introduction"
+    },
+    {
+      "original_anchor": "av-0245--the-president-tries-three-orders",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0245--the-president-tries-three-orders",
+      "heading": "AV-0245 · The president tries three orders"
+    },
+    {
+      "original_anchor": "av-0246--talking-for-everyone",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0246--talking-for-everyone",
+      "heading": "AV-0246 · Talking for everyone"
+    },
+    {
+      "original_anchor": "av-0247--how-to-be-alone-with-other-people",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0247--how-to-be-alone-with-other-people",
+      "heading": "AV-0247 · How to be alone with other people"
+    },
+    {
+      "original_anchor": "av-0248--who-supplies-the-confession",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0248--who-supplies-the-confession",
+      "heading": "AV-0248 · Who supplies the confession"
+    },
+    {
+      "original_anchor": "av-0249--what-gets-started",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0249--what-gets-started",
+      "heading": "AV-0249 · What gets started"
+    },
+    {
+      "original_anchor": "av-0250--the-witnesses-answer-different-questions",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0250--the-witnesses-answer-different-questions",
+      "heading": "AV-0250 · The witnesses answer different questions"
+    },
+    {
+      "original_anchor": "av-0251--two-uses-of-breath",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0251--two-uses-of-breath",
+      "heading": "AV-0251 · Two uses of breath"
+    },
+    {
+      "original_anchor": "av-0252--a-question-with-a-second-delivery",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0252--a-question-with-a-second-delivery",
+      "heading": "AV-0252 · A question with a second delivery"
+    },
+    {
+      "original_anchor": "av-0253--a-mask-that-gives-something-away",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0253--a-mask-that-gives-something-away",
+      "heading": "AV-0253 · A mask that gives something away"
+    },
+    {
+      "original_anchor": "av-0254--a-friendship-at-someone-elses-expense",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0254--a-friendship-at-someone-elses-expense",
+      "heading": "AV-0254 · A friendship at someone else's expense"
+    },
+    {
+      "original_anchor": "av-0255--the-trainee-sets-a-rule",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0255--the-trainee-sets-a-rule",
+      "heading": "AV-0255 · The trainee sets a rule"
+    },
+    {
+      "original_anchor": "av-0256--a-meal-break-without-the-meal",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0256--a-meal-break-without-the-meal",
+      "heading": "AV-0256 · A meal break without the meal"
+    },
+    {
+      "original_anchor": "av-0257--who-is-surprised",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0257--who-is-surprised",
+      "heading": "AV-0257 · Who is surprised"
+    },
+    {
+      "original_anchor": "av-0258--waiting-for-a-reason",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0258--waiting-for-a-reason",
+      "heading": "AV-0258 · Waiting for a reason"
+    },
+    {
+      "original_anchor": "av-0259--asking-twice",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0259--asking-twice",
+      "heading": "AV-0259 · Asking twice"
+    },
+    {
+      "original_anchor": "av-0260--who-can-hear",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0260--who-can-hear",
+      "heading": "AV-0260 · Who can hear"
+    },
+    {
+      "original_anchor": "rev-0088--strengthen--cl-b0003-001",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0088--strengthen--cl-b0003-001",
+      "heading": "REV-0088 · STRENGTHEN · CL-B0003-001"
+    },
+    {
+      "original_anchor": "rev-0089--downgrade--cl-b0003-002",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0089--downgrade--cl-b0003-002",
+      "heading": "REV-0089 · DOWNGRADE · CL-B0003-002"
+    },
+    {
+      "original_anchor": "rev-0090--revise--cl-b0003-003",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0090--revise--cl-b0003-003",
+      "heading": "REV-0090 · REVISE · CL-B0003-003"
+    },
+    {
+      "original_anchor": "rev-0091--preserve--cl-b0003-004",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0091--preserve--cl-b0003-004",
+      "heading": "REV-0091 · PRESERVE · CL-B0003-004"
+    },
+    {
+      "original_anchor": "rev-0092--strengthen--cl-b0003-005",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0092--strengthen--cl-b0003-005",
+      "heading": "REV-0092 · STRENGTHEN · CL-B0003-005"
+    },
+    {
+      "original_anchor": "rev-0093--revise--cl-b0003-006",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0093--revise--cl-b0003-006",
+      "heading": "REV-0093 · REVISE · CL-B0003-006"
+    },
+    {
+      "original_anchor": "rev-0094--revise--cl-b0003-007",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0094--revise--cl-b0003-007",
+      "heading": "REV-0094 · REVISE · CL-B0003-007"
+    },
+    {
+      "original_anchor": "rev-0095--strengthen--cl-b0003-008",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0095--strengthen--cl-b0003-008",
+      "heading": "REV-0095 · STRENGTHEN · CL-B0003-008"
+    },
+    {
+      "original_anchor": "rev-0096--revise--cl-b0003-009",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0096--revise--cl-b0003-009",
+      "heading": "REV-0096 · REVISE · CL-B0003-009"
+    },
+    {
+      "original_anchor": "rev-0097--preserve--cl-b0003-010",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0097--preserve--cl-b0003-010",
+      "heading": "REV-0097 · PRESERVE · CL-B0003-010"
+    },
+    {
+      "original_anchor": "rev-0098--revise--gate-and-response",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0098--revise--gate-and-response",
+      "heading": "REV-0098 · REVISE · Gate and response"
+    },
+    {
+      "original_anchor": "rev-0099--revise--discovery-in-the-gym",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0099--revise--discovery-in-the-gym",
+      "heading": "REV-0099 · REVISE · Discovery in the gym"
+    },
+    {
+      "original_anchor": "rev-0100--revise--taking-and-bargaining",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0100--revise--taking-and-bargaining",
+      "heading": "REV-0100 · REVISE · Taking and bargaining"
+    },
+    {
+      "original_anchor": "rev-0101--revise--who-issues-the-challenge",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0101--revise--who-issues-the-challenge",
+      "heading": "REV-0101 · REVISE · Who issues the challenge"
+    },
+    {
+      "original_anchor": "rev-0102--revise--what-the-competitors-admire",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0102--revise--what-the-competitors-admire",
+      "heading": "REV-0102 · REVISE · What the competitors admire"
+    },
+    {
+      "original_anchor": "rev-0103--revise--visitor-and-teacher",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0103--revise--visitor-and-teacher",
+      "heading": "REV-0103 · REVISE · Visitor and teacher"
+    },
+    {
+      "original_anchor": "rev-0104--revise--the-two-replies",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0104--revise--the-two-replies",
+      "heading": "REV-0104 · REVISE · The two replies"
+    },
+    {
+      "original_anchor": "rev-0105--revise--the-interrupted-appeal",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0105--revise--the-interrupted-appeal",
+      "heading": "REV-0105 · REVISE · The interrupted appeal"
+    },
+    {
+      "original_anchor": "rev-0106--revise--looking-up",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0106--revise--looking-up",
+      "heading": "REV-0106 · REVISE · Looking up"
+    },
+    {
+      "original_anchor": "rev-0107--revise--after-the-welcome",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0107--revise--after-the-welcome",
+      "heading": "REV-0107 · REVISE · After the welcome"
+    },
+    {
+      "original_anchor": "rev-0108--revise--the-verdict-after-the-gym",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0108--revise--the-verdict-after-the-gym",
+      "heading": "REV-0108 · REVISE · The verdict after the gym"
+    },
+    {
+      "original_anchor": "rev-0109--revise--who-acquires-the-confidence",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0109--revise--who-acquires-the-confidence",
+      "heading": "REV-0109 · REVISE · Who acquires the confidence"
+    },
+    {
+      "original_anchor": "new-observations-tested-against-alternatives",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "new-observations-tested-against-alternatives",
+      "heading": "New observations tested against alternatives"
+    },
+    {
+      "original_anchor": "what-rona-has-already-given",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "what-rona-has-already-given",
+      "heading": "What Rona has already given"
+    },
+    {
+      "original_anchor": "av-0261--who-is-included",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0261--who-is-included",
+      "heading": "AV-0261 · Who is included"
+    },
+    {
+      "original_anchor": "av-0262--a-call-that-works",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0262--a-call-that-works",
+      "heading": "AV-0262 · A call that works"
+    },
+    {
+      "original_anchor": "av-0263--two-different-invitations",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0263--two-different-invitations",
+      "heading": "AV-0263 · Two different invitations"
+    },
+    {
+      "original_anchor": "av-0264--the-defense-of-the-scout",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0264--the-defense-of-the-scout",
+      "heading": "AV-0264 · The defense of the scout"
+    },
+    {
+      "original_anchor": "av-0265--what-is-usual",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0265--what-is-usual",
+      "heading": "AV-0265 · What is usual"
+    },
+    {
+      "original_anchor": "av-0266--two-appraisals-one-account-of-practice",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0266--two-appraisals-one-account-of-practice",
+      "heading": "AV-0266 · Two appraisals, one account of practice"
+    },
+    {
+      "original_anchor": "av-0267--who-names-whom",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0267--who-names-whom",
+      "heading": "AV-0267 · Who names whom"
+    },
+    {
+      "original_anchor": "av-0268--credit-before-ambition",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0268--credit-before-ambition",
+      "heading": "AV-0268 · Credit before ambition"
+    },
+    {
+      "original_anchor": "av-0269--a-verb-shared-out",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0269--a-verb-shared-out",
+      "heading": "AV-0269 · A verb shared out"
+    },
+    {
+      "original_anchor": "av-0270--an-answer-after-the-answer",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0270--an-answer-after-the-answer",
+      "heading": "AV-0270 · An answer after the answer"
+    },
+    {
+      "original_anchor": "av-0271--two-forecasts-of-absence",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0271--two-forecasts-of-absence",
+      "heading": "AV-0271 · Two forecasts of absence"
+    },
+    {
+      "original_anchor": "av-0272--two-people-can-launch-a-performance",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0272--two-people-can-launch-a-performance",
+      "heading": "AV-0272 · Two people can launch a performance"
+    },
+    {
+      "original_anchor": "av-0273--losing-a-possible-customer",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0273--losing-a-possible-customer",
+      "heading": "AV-0273 · Losing a possible customer"
+    },
+    {
+      "original_anchor": "av-0274--a-promise-small-enough-to-keep",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0274--a-promise-small-enough-to-keep",
+      "heading": "AV-0274 · A promise small enough to keep"
+    },
+    {
+      "original_anchor": "av-0275--repeating-a-name",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0275--repeating-a-name",
+      "heading": "AV-0275 · Repeating a name"
+    },
+    {
+      "original_anchor": "av-0276--the-correction-inside-the-name",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0276--the-correction-inside-the-name",
+      "heading": "AV-0276 · The correction inside the name"
+    },
+    {
+      "original_anchor": "av-0277--a-complete-verb-in-the-same-tears",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0277--a-complete-verb-in-the-same-tears",
+      "heading": "AV-0277 · A complete verb in the same tears"
+    },
+    {
+      "original_anchor": "av-0278--different-answers-same-cheer",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0278--different-answers-same-cheer",
+      "heading": "AV-0278 · Different answers, same cheer"
+    },
+    {
+      "original_anchor": "av-0279--two-directions-of-応援",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0279--two-directions-of-応援",
+      "heading": "AV-0279 · Two directions of 応援"
+    },
+    {
+      "original_anchor": "av-0280--when-the-wink-comes",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0280--when-the-wink-comes",
+      "heading": "AV-0280 · When the wink comes"
+    },
+    {
+      "original_anchor": "av-0281--one-request-one-surprise",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0281--one-request-one-surprise",
+      "heading": "AV-0281 · One request, one surprise"
+    },
+    {
+      "original_anchor": "av-0282--what-the-hanger-tells-us",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "av-0282--what-the-hanger-tells-us",
+      "heading": "AV-0282 · What the hanger tells us"
+    },
+    {
+      "original_anchor": "rev-0110--preserve--cl-b0004-001",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0110--preserve--cl-b0004-001",
+      "heading": "REV-0110 · PRESERVE · CL-B0004-001"
+    },
+    {
+      "original_anchor": "rev-0111--downgrade--cl-b0004-002",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0111--downgrade--cl-b0004-002",
+      "heading": "REV-0111 · DOWNGRADE · CL-B0004-002"
+    },
+    {
+      "original_anchor": "rev-0112--revise--cl-b0004-003",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0112--revise--cl-b0004-003",
+      "heading": "REV-0112 · REVISE · CL-B0004-003"
+    },
+    {
+      "original_anchor": "rev-0113--strengthen--cl-b0004-004",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0113--strengthen--cl-b0004-004",
+      "heading": "REV-0113 · STRENGTHEN · CL-B0004-004"
+    },
+    {
+      "original_anchor": "rev-0114--preserve--cl-b0004-005",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0114--preserve--cl-b0004-005",
+      "heading": "REV-0114 · PRESERVE · CL-B0004-005"
+    },
+    {
+      "original_anchor": "rev-0115--revise--cl-b0004-006",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0115--revise--cl-b0004-006",
+      "heading": "REV-0115 · REVISE · CL-B0004-006"
+    },
+    {
+      "original_anchor": "rev-0116--revise--cl-b0004-007",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0116--revise--cl-b0004-007",
+      "heading": "REV-0116 · REVISE · CL-B0004-007"
+    },
+    {
+      "original_anchor": "rev-0117--revise--cl-b0004-008",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0117--revise--cl-b0004-008",
+      "heading": "REV-0117 · REVISE · CL-B0004-008"
+    },
+    {
+      "original_anchor": "rev-0118--preserve--cl-b0004-009",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0118--preserve--cl-b0004-009",
+      "heading": "REV-0118 · PRESERVE · CL-B0004-009"
+    },
+    {
+      "original_anchor": "rev-0119--revise--the-occasion-and-the-offer",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0119--revise--the-occasion-and-the-offer",
+      "heading": "REV-0119 · REVISE · The occasion and the offer"
+    },
+    {
+      "original_anchor": "rev-0120--revise--the-first-lesson",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0120--revise--the-first-lesson",
+      "heading": "REV-0120 · REVISE · The first lesson"
+    },
+    {
+      "original_anchor": "rev-0121--revise--who-can-see-the-work",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0121--revise--who-can-see-the-work",
+      "heading": "REV-0121 · REVISE · Who can see the work"
+    },
+    {
+      "original_anchor": "rev-0122--revise--three-days-later",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0122--revise--three-days-later",
+      "heading": "REV-0122 · REVISE · Three days later"
+    },
+    {
+      "original_anchor": "rev-0123--revise--two-claims-made-on-ronas-behalf",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0123--revise--two-claims-made-on-ronas-behalf",
+      "heading": "REV-0123 · REVISE · Two claims made on Rona's behalf"
+    },
+    {
+      "original_anchor": "rev-0124--strengthen--the-change-within-a-sentence",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0124--strengthen--the-change-within-a-sentence",
+      "heading": "REV-0124 · STRENGTHEN · The change within a sentence"
+    },
+    {
+      "original_anchor": "rev-0125--revise--two-answers-to-the-same-worry",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0125--revise--two-answers-to-the-same-worry",
+      "heading": "REV-0125 · REVISE · Two answers to the same worry"
+    },
+    {
+      "original_anchor": "rev-0126--revise--what-reaches-the-common-route",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0126--revise--what-reaches-the-common-route",
+      "heading": "REV-0126 · REVISE · What reaches the common route"
+    },
+    {
+      "original_anchor": "rev-0127--revise--audience-and-pronoun",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0127--revise--audience-and-pronoun",
+      "heading": "REV-0127 · REVISE · Audience and pronoun"
+    },
+    {
+      "original_anchor": "rev-0128--revise--a-reason-and-a-counterfactual",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0128--revise--a-reason-and-a-counterfactual",
+      "heading": "REV-0128 · REVISE · A reason and a counterfactual"
+    },
+    {
+      "original_anchor": "rev-0129--revise--a-name-and-an-accident",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0129--revise--a-name-and-an-accident",
+      "heading": "REV-0129 · REVISE · A name and an accident"
+    },
+    {
+      "original_anchor": "rev-0130--revise--what-the-pronoun-changes",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0130--revise--what-the-pronoun-changes",
+      "heading": "REV-0130 · REVISE · What the pronoun changes"
+    },
+    {
+      "original_anchor": "rev-0131--revise--assets-and-elisions",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0131--revise--assets-and-elisions",
+      "heading": "REV-0131 · REVISE · Assets and elisions"
+    },
+    {
+      "original_anchor": "rev-0132--revise--who-can-now-infer-an-identity",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "rev-0132--revise--who-can-now-infer-an-identity",
+      "heading": "REV-0132 · REVISE · Who can now infer an identity"
+    },
+    {
+      "original_anchor": "later-references-governed-by-these-decisions",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "later-references-governed-by-these-decisions",
+      "heading": "Later references governed by these decisions"
+    },
+    {
+      "original_anchor": "new-observations-tested-against-alternatives-1",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+      "component_anchor": "new-observations-tested-against-alternatives",
+      "heading": "New observations tested against alternatives"
     }
   ],
   "storage_transition": {
@@ -3251,24 +3800,29 @@
   "latest_logical_append": {
     "source_high_water": "T7S_B0260",
     "date": "2026-12-13",
-    "logical_before_sha256": "fa433ea7e63cecd68580f5870e1097cd206e4fec103bf529b9160f21b992f09e",
-    "logical_after_sha256": "632f3424672e0437cef2f0f683c4f8cba5dc77a568c16af2635fd63717239b40",
-    "addition_bytes": 27412,
-    "addition_sha256": "e5cce2c8115f9322c01437345ebaa84b247410a0ed9ae5dc5dd5eed9bdf1925e",
-    "unchanged_older_body_sha256": "0240e59cf8823b68426c87c1167302de72a744fb91376d01889bae89ee825992",
-    "active_component": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+    "logical_before_sha256": "9560d1f04afd0dfa20da86a0893f229161eb19df46ec917cf1d8ff13ac6af786",
+    "logical_after_sha256": "f8a44f85de98048f7612980e3a2e66bfc615a3735e1f1a4f43afd05ab468e6ec",
+    "addition_bytes": 31224,
+    "addition_sha256": "0d6af0ba0ac588b54db41a9079330faac0240323be3d3fed5c52f7ad4592bfd5",
+    "unchanged_older_body_sha256": "0de274180a033660c63a9f72a1d31d1a24594d81c7e38ad15522dd33313498b4",
+    "active_component": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
     "sealed_older_components_byte_exact": true
   },
   "latest_component_rollover": {
-    "operation": "T7S_B0259_CLAIM_COMPONENT_ROLLOVER_V1",
-    "date": "2026-11-13",
-    "parts_before": 9,
-    "parts_after": 10,
-    "prospective_contract_sha256": "983246961dca75b8f7e0e9969d748bcc3d53859303543b383acb84f134a1bb24",
-    "projection_code_sha256": "55407c91e81b67dc061c18e736584a3993b61797dc6c91adf5727c32b32b4987",
-    "original_prospective_projection_code_sha256": "a4333e7d881838832fcede0e4ca0c9ee2b56feafa5090b06e07898bf82230d80",
-    "original_prospective_operation_date": "2026-11-07",
-    "post_entry_projection_date_rebind_sha256": "a5e8b118621cda718cbf0487a3495a4449075b37ccf4af9fbfd2011f8285ef44",
+    "operation": "T7S_B0004_FIDELITY_AUDIT_CLAIM_COMPONENT_ROLLOVER_V1",
+    "date": "2026-12-13",
+    "prospective_date": "2026-12-13",
+    "parts_before": 10,
+    "parts_after": 11,
+    "prospective_contract_sha256": "20766c1f83c53d8b842187848fef70a93dcf8652b31f3a07b2c831b1b1669f5b",
+    "projection_code_sha256": "2b072cce39f855a7c2c979c51f0d128c8e96753f89311c6f72e087b87f19e51f",
+    "proposed_predecessor_commit": "c31480aaa8364651158f39fb5a9661be58ca0e87",
+    "proposed_predecessor_tree": "9a8319c8c669f9b411d4b1ede03ae98f966f4695",
+    "prior_manifest_sha256": "17f82f0cbd46049f3f20b31693bd784543d1cf85dbc6b08c6af97034b0448aec",
+    "prior_rollover_sha256": "e2bb0b93480146963a2b33d94f7acae82c1334e5c7e5f2d69a906a395126b862",
+    "prior_append_sha256": "f3b1ca9c7a185b3e471eee8010fef88e51b938ab85e558e9f80a1b5a18a4e8ae",
+    "as_was_prefix_sha256": "982e8d375bce9b4f9043f51d4eaddd43b23c5ea62cff59fa9276f2185ea92740",
+    "retained_active_hypothetical_bytes": 488891,
     "old_components_full_files_and_payloads": "BYTE_EXACT",
     "old_component_physical_hashes": {
       "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_001.md": "80b38e45cf1fde98871793c21e882dc0bd67affcfbf6563272235dbc5631a420",
@@ -3279,11 +3833,12 @@
       "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_006.md": "66da1681cf6869fe87646a01c4bccab39cc98bbcff4122d8c9d25a776abbea76",
       "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_007.md": "a2fbea48a414054f14eaf22021519e7bd0a244879848fb54c65b09aeca77ecfd",
       "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_008.md": "fb0f260626e406a8d4daf091b2f32d862a23dee2f93e7ece236a0bb65627ea2b",
-      "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_009.md": "eafec22a9f4ee6a591a91a6d4c02d7c5ad92410be5371653c963d3bbcea93609"
+      "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_009.md": "eafec22a9f4ee6a591a91a6d4c02d7c5ad92410be5371653c963d3bbcea93609",
+      "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md": "215565ecaa2e4e22325decf531ab63388790e8b78404f73b5858bfb3b2752f25"
     },
-    "new_component": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
-    "new_component_payload_sha256": "7a1a1369126233c86ec2e944070fbbcd58556d033283eaecf910100adcf1daa0",
-    "semantic_body_change": "Only separately reviewed B0259 appended state; no earlier body, horizon, ID, path or frozen transition changed",
+    "new_component": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_011.md",
+    "new_component_payload_sha256": "0d6af0ba0ac588b54db41a9079330faac0240323be3d3fed5c52f7ad4592bfd5",
+    "semantic_body_change": "Only the B0004 retrospective addition at the unchanged T7S_B0260 source boundary.",
     "physical_caps_and_native_budget": "UNCHANGED"
   }
 }

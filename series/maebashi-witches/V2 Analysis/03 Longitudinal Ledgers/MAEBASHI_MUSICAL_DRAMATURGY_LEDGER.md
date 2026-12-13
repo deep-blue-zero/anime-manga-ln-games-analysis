@@ -12,6 +12,14 @@ do_not_use_as_current_authority: false
 
 # Maebashi Witches — musical dramaturgy ledger
 
+## Using this record for reconstruction
+
+For E03 the published reading of 正解 is せいかい. For the E12 second song retain ドーナツ and 輪（リング）. The manjū in Yuina’s imagined future belongs to another scene. The published lyric supports the text. An individual syllable in the mix requires its own hearing.
+
+Distinguish an invitation, a staged image and a waking result. Rinko’s return cannot demonstrate acceptance of Azu’s condition. Yua’s refusal and apology occur in the performance. Eiko’s account of mixed feelings limits what can be inferred from a departure, subsequent trial or points award. See the [study of performance and musical form](../04%20Character%20and%20Specialist%20Analysis/MAEBASHI_AUDIOVISUAL_FORM_AND_MUSICAL_DRAMATURGY.md).
+
+The December 13 [source rulings](../07%20Audits%20and%20Manifests/MAEBASHI_MACRP_R_2026-12-A/REVIEW_DECISIONS.md) give the checked intervals. These limits govern present use of the rows below. Earlier forecasts, review decisions and score counts retain their original horizons.
+
 ## Responsibility and initial state
 
 This ledger preserves how music operates within an episode and across the series: its internal progression, relation to words and bodies, address and audience, changes of represented space, and consequences in the surrounding narrative. It tests whether a musical event accompanies, represents, demonstrates, legitimizes, or enacts a change without assuming that every song has the same function.

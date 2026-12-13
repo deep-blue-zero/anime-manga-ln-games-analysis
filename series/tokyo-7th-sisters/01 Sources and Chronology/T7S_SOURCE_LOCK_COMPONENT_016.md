@@ -3525,7 +3525,7 @@ Ordered byte interval of the complete logical SourceLock; read only through its 
     "entity_state_ledger": {
       "schema": "t7s-analysis/entity-state-storage-manifest/v1",
       "path": "03 Longitudinal Ledgers/T7S_ENTITY_STATE_LEDGER_MANIFEST.json",
-      "sha256": "6889b6929aa59a05dc896277fc5a0cf59a0e56a0751b457a63b68aacba5c2e96",
+      "sha256": "a3a6afb4e0734e450655101c69ee57d07d712211a822ca2c2ae2f543c6b271cc",
       "logical_artifact_id": "T7S_ENTITY_STATE_LEDGER",
       "current_owner": "03 Longitudinal Ledgers/T7S_ENTITY_STATE_LEDGER.md",
       "physical_component_caps_unchanged": true,
@@ -3543,7 +3543,7 @@ Ordered byte interval of the complete logical SourceLock; read only through its 
     "coverage_ledger": {
       "schema": "t7s-analysis/coverage-routing-manifest/v1",
       "path": "01 Sources and Chronology/T7S_COVERAGE_AND_ROUTING_MANIFEST.json",
-      "sha256": "106017a1a98ce39547242e02682fe34d50b9a8b83a3502ddbbc26c5ded2dbcbc",
+      "sha256": "1040e82aa3abbdc68831af763020aaf4727f21e2778f58a33b23f0e1ce086df1",
       "logical_roles": [
         "CURRENT_OR_CONSUMED",
         "ROUTED_OR_UNCONSUMED"
@@ -3554,7 +3554,7 @@ Ordered byte interval of the complete logical SourceLock; read only through its 
     "story_causal_state_ledger": {
       "schema": "t7s-analysis/story-causal-state-storage-manifest/v1",
       "path": "03 Longitudinal Ledgers/T7S_STORY_CAUSAL_STATE_LEDGER_MANIFEST.json",
-      "sha256": "f5194eb75969b300d0069e2cdfc3e8f664efc98e3a90361335a48c5d015c9b0d",
+      "sha256": "aed26428ccd8e99431168db54eab850e96587b3dd17c61efb9c1abe2a428b4b5",
       "logical_artifact_id": "T7S_STORY_CHRONOLOGY_AND_CAUSAL_STATE_LEDGER",
       "current_owner": "03 Longitudinal Ledgers/T7S_STORY_CHRONOLOGY_AND_CAUSAL_STATE_LEDGER.md",
       "physical_component_caps_unchanged": true,
@@ -3564,7 +3564,7 @@ Ordered byte interval of the complete logical SourceLock; read only through its 
     "claim_evidence_ledger": {
       "schema": "t7s-analysis/claim-evidence-storage-manifest/v1",
       "path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_LEDGER_MANIFEST.json",
-      "sha256": "f4f20c5f296914a859f107e6b87bd31d3c176ca89c5ac8f467504883b6b1c01c",
+      "sha256": "a9e1d9bec6c8a364f3b8f1e75e827d61419cc1e566e9d1e6623aef9f76642913",
       "logical_artifact_id": "T7S_CLAIM_AND_EVIDENCE_LEDGER",
       "current_owner": "03 Longitudinal Ledgers/T7S_CLAIM_AND_EVIDENCE_LEDGER.md",
       "physical_component_caps_unchanged": true,

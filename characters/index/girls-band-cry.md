@@ -19,16 +19,46 @@ Reviewed analysis subjects in the `girls-band-cry` namespace of the [Character A
 - Analysis subject ID: `girls-band-cry:awa-subaru@television-anime`
 - Series: `girls-band-cry`
 - Continuity: `girls-band-cry-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `v2-tv-e02-e13`: ANIME EPISODE: Substantial distributed analysis in the V2 ledgers across TV Episodes 2-13 (from Awa Subaru's first analyzed appearance through frozen Checkpoint 4), routed from the canonical V2 episode readings and frozen checkpoints. The 35 required AV reinspection questions remain open; no supplementary or post-series coverage is claimed.; continuity `girls-band-cry-television-anime`
+  - `v2-retrospective-portrait-through-e13`: ANIME EPISODE: Dedicated retrospective analysis of Awa Subaru in the Japanese TV anime through the E13 ending: the canonical V2 monograph, its P03 qualification row and the validation decisions. The portrait draws on the whole series. No post-series or supplementary-media coverage is claimed.; continuity `girls-band-cry-television-anime`
+  - `v2-tv-e02-e13`: ANIME EPISODE: Substantial distributed analysis in the V2 ledgers across TV Episodes 2-13 (from Awa Subaru's first analyzed appearance through frozen Checkpoint 4), routed from the canonical V2 episode readings and frozen checkpoints. Read the ledger rows with their December evidence update; no supplementary or post-series coverage is claimed.; continuity `girls-band-cry-television-anime`
 - Reviewed current evidence:
   - [`v2-behavioral-reconstruction-ledger` — Awa Subaru rules SUBARU-CP3-R01–R05 with E12, E13 and CP4 updates in the V2 behavioral reconstruction ledger](../../series/girls-band-cry/03%20Longitudinal%20Ledgers/GBC_BEHAVIORAL_RECONSTRUCTION_LEDGER.md) — **active provisional authority**
+  - [`v2-character-monograph` — Dedicated V2 character monograph of Awa Subaru](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_SUBARU_CHARACTER_MONOGRAPH.md)
   - [`v2-character-state-and-voice-ledger` — Awa Subaru speech, register and state rows in the V2 character state and voice ledger](../../series/girls-band-cry/03%20Longitudinal%20Ledgers/GBC_CHARACTER_STATE_AND_VOICE_LEDGER.md) — **active provisional authority**
+  - [`v2-evidence-matrix-portrait-obligations` — P03 · Awa Subaru qualification row (COMPLETE_AT_BOUNDARY) in the V2 character reconstruction evidence matrix](../../series/girls-band-cry/06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md#portrait-obligations)
+  - [`v2-model-validation-fidelity` — P03 · Awa Subaru fidelity test, speech-transfer check and domain grades in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity)
+  - [`v2-model-validation-self-containment` — P03 · Awa Subaru standalone answers on motive, usual move, priorities, voice, relationships and transfer in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#self-containment)
   - [`v2-relationship-ledger` — Subaru ↔ Nina, Momoka, Tomo and Tendo routes in the V2 relationship ledger](../../series/girls-band-cry/03%20Longitudinal%20Ledgers/GBC_RELATIONSHIP_LEDGER.md) — **active provisional authority**
+
+<a id="awa-tendo"></a>
+
+### Awa Tendo
+
+- Entity ID: `girls-band-cry:awa-tendo`
+- Entity aliases:
+  - _None._
+
+#### Subject: Girls Band Cry television anime
+
+- Analysis subject ID: `girls-band-cry:awa-tendo@television-anime`
+- Series: `girls-band-cry`
+- Continuity: `girls-band-cry-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v2-retrospective-portrait-through-e13`: ANIME EPISODE: Dedicated retrospective analysis of Awa Tendo in the Japanese TV anime through the E13 ending: the canonical V2 monograph, its P10 qualification row and the validation decisions. Principal scenes are in E04 and E11. No post-series or supplementary-media coverage is claimed.; continuity `girls-band-cry-television-anime`
+- Reviewed current evidence:
+  - [`v2-character-monograph` — Dedicated V2 character monograph of Awa Tendo](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_TENDO_CHARACTER_MONOGRAPH.md)
+  - [`v2-evidence-matrix-portrait-obligations` — P10 · Awa Tendo qualification row (COMPLETE_AT_BOUNDARY) in the V2 character reconstruction evidence matrix](../../series/girls-band-cry/06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md#portrait-obligations)
+  - [`v2-model-validation-fidelity` — P10 · Awa Tendo fidelity test, speech-transfer check and domain grades in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity)
+  - [`v2-model-validation-self-containment` — P10 · Awa Tendo standalone answers on motive, usual move, priorities, voice, relationships and transfer in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#self-containment)
 
 <a id="ebizuka-tomo"></a>
 
@@ -43,16 +73,97 @@ Reviewed analysis subjects in the `girls-band-cry` namespace of the [Character A
 - Analysis subject ID: `girls-band-cry:ebizuka-tomo@television-anime`
 - Series: `girls-band-cry`
 - Continuity: `girls-band-cry-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `v2-tv-e06-e13`: ANIME EPISODE: Substantial distributed analysis in the V2 ledgers across TV Episodes 6-13 (from Ebizuka Tomo's first analyzed appearance through frozen Checkpoint 4), routed from the canonical V2 episode readings and frozen checkpoints. The 35 required AV reinspection questions remain open; no supplementary or post-series coverage is claimed.; continuity `girls-band-cry-television-anime`
+  - `v2-retrospective-portrait-through-e13`: ANIME EPISODE: Dedicated retrospective analysis of Ebizuka Tomo in the Japanese TV anime through the E13 ending: the canonical V2 monograph, its P04 qualification row and the validation decisions. The portrait draws on the whole series. No post-series or supplementary-media coverage is claimed.; continuity `girls-band-cry-television-anime`
+  - `v2-tv-e06-e13`: ANIME EPISODE: Substantial distributed analysis in the V2 ledgers across TV Episodes 6-13 (from Ebizuka Tomo's first analyzed appearance through frozen Checkpoint 4), routed from the canonical V2 episode readings and frozen checkpoints. Read the ledger rows with their December evidence update; no supplementary or post-series coverage is claimed.; continuity `girls-band-cry-television-anime`
 - Reviewed current evidence:
   - [`v2-behavioral-reconstruction-ledger` — Ebizuka Tomo rules TOMO-CP3-R01–R05 with E12, E13 and CP4 updates in the V2 behavioral reconstruction ledger](../../series/girls-band-cry/03%20Longitudinal%20Ledgers/GBC_BEHAVIORAL_RECONSTRUCTION_LEDGER.md) — **active provisional authority**
+  - [`v2-character-monograph` — Dedicated V2 character monograph of Ebizuka Tomo](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_TOMO_CHARACTER_MONOGRAPH.md)
   - [`v2-character-state-and-voice-ledger` — Ebizuka Tomo speech, register and state rows in the V2 character state and voice ledger](../../series/girls-band-cry/03%20Longitudinal%20Ledgers/GBC_CHARACTER_STATE_AND_VOICE_LEDGER.md) — **active provisional authority**
+  - [`v2-evidence-matrix-portrait-obligations` — P04 · Ebizuka Tomo qualification row (COMPLETE_AT_BOUNDARY) in the V2 character reconstruction evidence matrix](../../series/girls-band-cry/06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md#portrait-obligations)
+  - [`v2-model-validation-fidelity` — P04 · Ebizuka Tomo fidelity test, speech-transfer check and domain grades in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity)
+  - [`v2-model-validation-self-containment` — P04 · Ebizuka Tomo standalone answers on motive, usual move, priorities, voice, relationships and transfer in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#self-containment)
   - [`v2-relationship-ledger` — Tomo ↔ Nina, Momoka, Rupa, Subaru and family routes in the V2 relationship ledger](../../series/girls-band-cry/03%20Longitudinal%20Ledgers/GBC_RELATIONSHIP_LEDGER.md) — **active provisional authority**
+
+<a id="hayashi"></a>
+
+### Hayashi
+
+- Entity ID: `girls-band-cry:hayashi`
+- Entity aliases:
+  - _None._
+
+#### Subject: Girls Band Cry television anime
+
+- Analysis subject ID: `girls-band-cry:hayashi@television-anime`
+- Series: `girls-band-cry`
+- Continuity: `girls-band-cry-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v2-retrospective-portrait-through-e13`: ANIME EPISODE: Dedicated retrospective analysis of Hayashi in the Japanese TV anime through the E13 ending: the canonical V2 monograph, its P12 qualification row and the validation decisions. Principal scenes are in E05, E06 and E11, with a probable E13 flower card. No post-series or supplementary-media coverage is claimed.; continuity `girls-band-cry-television-anime`
+- Reviewed current evidence:
+  - [`v2-character-monograph` — Dedicated V2 character monograph of Hayashi](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_HAYASHI_CHARACTER_MONOGRAPH.md)
+  - [`v2-evidence-matrix-portrait-obligations` — P12 · Hayashi qualification row (COMPLETE_AT_BOUNDARY) in the V2 character reconstruction evidence matrix](../../series/girls-band-cry/06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md#portrait-obligations)
+  - [`v2-model-validation-fidelity` — P12 · Hayashi fidelity test, speech-transfer check and domain grades in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity)
+  - [`v2-model-validation-self-containment` — P12 · Hayashi standalone answers on motive, usual move, priorities, voice, relationships and transfer in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#self-containment)
+
+<a id="hina"></a>
+
+### Hina
+
+- Entity ID: `girls-band-cry:hina`
+- Entity aliases:
+  - _None._
+
+#### Subject: Girls Band Cry television anime
+
+- Analysis subject ID: `girls-band-cry:hina@television-anime`
+- Series: `girls-band-cry`
+- Continuity: `girls-band-cry-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v2-retrospective-portrait-through-e13`: ANIME EPISODE: Dedicated retrospective analysis of Hina in the Japanese TV anime through the E13 ending: the canonical V2 monograph, its P06 qualification row and the validation decisions. Principal scenes are in E05, E08, E11 and E13, with Nina's memories of their school friendship. No post-series or supplementary-media coverage is claimed.; continuity `girls-band-cry-television-anime`
+- Reviewed current evidence:
+  - [`v2-character-monograph` — Dedicated V2 character monograph of Hina](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_HINA_CHARACTER_MONOGRAPH.md)
+  - [`v2-evidence-matrix-portrait-obligations` — P06 · Hina qualification row (COMPLETE_AT_BOUNDARY) in the V2 character reconstruction evidence matrix](../../series/girls-band-cry/06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md#portrait-obligations)
+  - [`v2-model-validation-fidelity` — P06 · Hina fidelity test, speech-transfer check and domain grades in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity)
+  - [`v2-model-validation-self-containment` — P06 · Hina standalone answers on motive, usual move, priorities, voice, relationships and transfer in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#self-containment)
+  - [`v2-nina-hina-relationship-synthesis` — Nina–Hina relationship synthesis: the cost of the school rupture, claims on the song and the terms of help](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_NINA_HINA_RELATIONSHIP_SYNTHESIS.md)
+
+<a id="iseri-muneo"></a>
+
+### Iseri Muneo
+
+- Entity ID: `girls-band-cry:iseri-muneo`
+- Entity aliases:
+  - _None._
+
+#### Subject: Girls Band Cry television anime
+
+- Analysis subject ID: `girls-band-cry:iseri-muneo@television-anime`
+- Series: `girls-band-cry`
+- Continuity: `girls-band-cry-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v2-retrospective-portrait-through-e13`: ANIME EPISODE: Dedicated retrospective analysis of Iseri Muneo in the Japanese TV anime through the E13 ending: the canonical V2 monograph, its P08 qualification row and the validation decisions. Principal scenes are in E10, with earlier conduct reported by Nina and Suzune. No post-series or supplementary-media coverage is claimed.; continuity `girls-band-cry-television-anime`
+- Reviewed current evidence:
+  - [`v2-character-monograph` — Dedicated V2 character monograph of Iseri Muneo](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_MUNEO_CHARACTER_MONOGRAPH.md)
+  - [`v2-evidence-matrix-portrait-obligations` — P08 · Iseri Muneo qualification row (COMPLETE_AT_BOUNDARY) in the V2 character reconstruction evidence matrix](../../series/girls-band-cry/06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md#portrait-obligations)
+  - [`v2-model-validation-fidelity` — P08 · Iseri Muneo fidelity test, speech-transfer check and domain grades in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity)
+  - [`v2-model-validation-self-containment` — P08 · Iseri Muneo standalone answers on motive, usual move, priorities, voice, relationships and transfer in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#self-containment)
 
 <a id="iseri-nina"></a>
 
@@ -67,16 +178,73 @@ Reviewed analysis subjects in the `girls-band-cry` namespace of the [Character A
 - Analysis subject ID: `girls-band-cry:iseri-nina@television-anime`
 - Series: `girls-band-cry`
 - Continuity: `girls-band-cry-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `v2-tv-e01-e13`: ANIME EPISODE: Substantial distributed analysis in the V2 ledgers across TV Episodes 1-13 (from Iseri Nina's first analyzed appearance through frozen Checkpoint 4), routed from the canonical V2 episode readings and frozen checkpoints. The 35 required AV reinspection questions remain open; no supplementary or post-series coverage is claimed.; continuity `girls-band-cry-television-anime`
+  - `v2-retrospective-portrait-through-e13`: ANIME EPISODE: Dedicated retrospective analysis of Iseri Nina in the Japanese TV anime through the E13 ending: the canonical V2 monograph, its P01 qualification row and the validation decisions. The portrait draws on the whole series. No post-series or supplementary-media coverage is claimed.; continuity `girls-band-cry-television-anime`
+  - `v2-tv-e01-e13`: ANIME EPISODE: Substantial distributed analysis in the V2 ledgers across TV Episodes 1-13 (from Iseri Nina's first analyzed appearance through frozen Checkpoint 4), routed from the canonical V2 episode readings and frozen checkpoints. Read the ledger rows with their December evidence update; no supplementary or post-series coverage is claimed.; continuity `girls-band-cry-television-anime`
 - Reviewed current evidence:
   - [`v2-behavioral-reconstruction-ledger` — Iseri Nina rules NINA-CP3-R01–R10 with E12, E13 and CP4 updates in the V2 behavioral reconstruction ledger](../../series/girls-band-cry/03%20Longitudinal%20Ledgers/GBC_BEHAVIORAL_RECONSTRUCTION_LEDGER.md) — **active provisional authority**
+  - [`v2-character-monograph` — Dedicated V2 character monograph of Iseri Nina](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_NINA_CHARACTER_MONOGRAPH.md)
   - [`v2-character-state-and-voice-ledger` — Iseri Nina speech, register and state rows in the V2 character state and voice ledger](../../series/girls-band-cry/03%20Longitudinal%20Ledgers/GBC_CHARACTER_STATE_AND_VOICE_LEDGER.md) — **active provisional authority**
+  - [`v2-evidence-matrix-portrait-obligations` — P01 · Iseri Nina qualification row (COMPLETE_AT_BOUNDARY) in the V2 character reconstruction evidence matrix](../../series/girls-band-cry/06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md#portrait-obligations)
+  - [`v2-model-validation-fidelity` — P01 · Iseri Nina fidelity test, speech-transfer check and domain grades in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity)
+  - [`v2-model-validation-self-containment` — P01 · Iseri Nina standalone answers on motive, usual move, priorities, voice, relationships and transfer in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#self-containment)
+  - [`v2-nina-hina-relationship-synthesis` — Nina–Hina relationship synthesis: the cost of the school rupture, claims on the song and the terms of help](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_NINA_HINA_RELATIONSHIP_SYNTHESIS.md)
+  - [`v2-nina-momoka-relationship-synthesis` — Nina–Momoka relationship synthesis: admiration and possession, contact and confession, shared work and the price of rescue](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_NINA_MOMOKA_RELATIONSHIP_SYNTHESIS.md)
   - [`v2-relationship-ledger` — Nina ↔ Momoka, Subaru, Tomo, Rupa, Hina and family routes in the V2 relationship ledger](../../series/girls-band-cry/03%20Longitudinal%20Ledgers/GBC_RELATIONSHIP_LEDGER.md) — **active provisional authority**
+
+<a id="iseri-suzune"></a>
+
+### Iseri Suzune
+
+- Entity ID: `girls-band-cry:iseri-suzune`
+- Entity aliases:
+  - _None._
+
+#### Subject: Girls Band Cry television anime
+
+- Analysis subject ID: `girls-band-cry:iseri-suzune@television-anime`
+- Series: `girls-band-cry`
+- Continuity: `girls-band-cry-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v2-retrospective-portrait-through-e13`: ANIME EPISODE: Dedicated retrospective analysis of Iseri Suzune in the Japanese TV anime through the E13 ending: the canonical V2 monograph, its P09 qualification row and the validation decisions. Principal scenes are in E07 and E10. No post-series or supplementary-media coverage is claimed.; continuity `girls-band-cry-television-anime`
+- Reviewed current evidence:
+  - [`v2-character-monograph` — Dedicated V2 character monograph of Iseri Suzune](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_SUZUNE_CHARACTER_MONOGRAPH.md)
+  - [`v2-evidence-matrix-portrait-obligations` — P09 · Iseri Suzune qualification row (COMPLETE_AT_BOUNDARY) in the V2 character reconstruction evidence matrix](../../series/girls-band-cry/06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md#portrait-obligations)
+  - [`v2-model-validation-fidelity` — P09 · Iseri Suzune fidelity test, speech-transfer check and domain grades in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity)
+  - [`v2-model-validation-self-containment` — P09 · Iseri Suzune standalone answers on motive, usual move, priorities, voice, relationships and transfer in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#self-containment)
+
+<a id="iseri-yasue"></a>
+
+### Iseri Yasue
+
+- Entity ID: `girls-band-cry:iseri-yasue`
+- Entity aliases:
+  - _None._
+
+#### Subject: Girls Band Cry television anime
+
+- Analysis subject ID: `girls-band-cry:iseri-yasue@television-anime`
+- Series: `girls-band-cry`
+- Continuity: `girls-band-cry-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v2-retrospective-portrait-through-e13`: ANIME EPISODE: Dedicated retrospective analysis of Iseri Yasue in the Japanese TV anime through the E13 ending: the canonical V2 monograph, its P14 qualification row and the validation decisions. Principal scenes are in E10. No post-series or supplementary-media coverage is claimed.; continuity `girls-band-cry-television-anime`
+- Reviewed current evidence:
+  - [`v2-character-monograph` — Dedicated V2 character monograph of Iseri Yasue](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_YASUE_CHARACTER_MONOGRAPH.md)
+  - [`v2-evidence-matrix-portrait-obligations` — P14 · Iseri Yasue qualification row (COMPLETE_AT_BOUNDARY) in the V2 character reconstruction evidence matrix](../../series/girls-band-cry/06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md#portrait-obligations)
+  - [`v2-model-validation-fidelity` — P14 · Iseri Yasue fidelity test, speech-transfer check and domain grades in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity)
+  - [`v2-model-validation-self-containment` — P14 · Iseri Yasue standalone answers on motive, usual move, priorities, voice, relationships and transfer in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#self-containment)
 
 <a id="kawaragi-momoka"></a>
 
@@ -91,16 +259,147 @@ Reviewed analysis subjects in the `girls-band-cry` namespace of the [Character A
 - Analysis subject ID: `girls-band-cry:kawaragi-momoka@television-anime`
 - Series: `girls-band-cry`
 - Continuity: `girls-band-cry-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `v2-tv-e01-e13`: ANIME EPISODE: Substantial distributed analysis in the V2 ledgers across TV Episodes 1-13 (from Kawaragi Momoka's first analyzed appearance through frozen Checkpoint 4), routed from the canonical V2 episode readings and frozen checkpoints. The 35 required AV reinspection questions remain open; no supplementary or post-series coverage is claimed.; continuity `girls-band-cry-television-anime`
+  - `v2-retrospective-portrait-through-e13`: ANIME EPISODE: Dedicated retrospective analysis of Kawaragi Momoka in the Japanese TV anime through the E13 ending: the canonical V2 monograph, its P02 qualification row and the validation decisions. The portrait draws on the whole series. No post-series or supplementary-media coverage is claimed.; continuity `girls-band-cry-television-anime`
+  - `v2-tv-e01-e13`: ANIME EPISODE: Substantial distributed analysis in the V2 ledgers across TV Episodes 1-13 (from Kawaragi Momoka's first analyzed appearance through frozen Checkpoint 4), routed from the canonical V2 episode readings and frozen checkpoints. Read the ledger rows with their December evidence update; no supplementary or post-series coverage is claimed.; continuity `girls-band-cry-television-anime`
 - Reviewed current evidence:
   - [`v2-behavioral-reconstruction-ledger` — Kawaragi Momoka rules MOMOKA-CP3-R01–R07 with E12, E13 and CP4 updates in the V2 behavioral reconstruction ledger](../../series/girls-band-cry/03%20Longitudinal%20Ledgers/GBC_BEHAVIORAL_RECONSTRUCTION_LEDGER.md) — **active provisional authority**
+  - [`v2-character-monograph` — Dedicated V2 character monograph of Kawaragi Momoka](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_MOMOKA_CHARACTER_MONOGRAPH.md)
   - [`v2-character-state-and-voice-ledger` — Kawaragi Momoka speech, register and state rows in the V2 character state and voice ledger](../../series/girls-band-cry/03%20Longitudinal%20Ledgers/GBC_CHARACTER_STATE_AND_VOICE_LEDGER.md) — **active provisional authority**
+  - [`v2-evidence-matrix-portrait-obligations` — P02 · Kawaragi Momoka qualification row (COMPLETE_AT_BOUNDARY) in the V2 character reconstruction evidence matrix](../../series/girls-band-cry/06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md#portrait-obligations)
+  - [`v2-model-validation-fidelity` — P02 · Kawaragi Momoka fidelity test, speech-transfer check and domain grades in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity)
+  - [`v2-model-validation-self-containment` — P02 · Kawaragi Momoka standalone answers on motive, usual move, priorities, voice, relationships and transfer in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#self-containment)
+  - [`v2-nina-momoka-relationship-synthesis` — Nina–Momoka relationship synthesis: admiration and possession, contact and confession, shared work and the price of rescue](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_NINA_MOMOKA_RELATIONSHIP_SYNTHESIS.md)
   - [`v2-relationship-ledger` — Momoka ↔ Nina, Subaru, Tomo, Rupa and industry routes in the V2 relationship ledger](../../series/girls-band-cry/03%20Longitudinal%20Ledgers/GBC_RELATIONSHIP_LEDGER.md) — **active provisional authority**
+
+<a id="kyoko"></a>
+
+### Kyoko
+
+- Entity ID: `girls-band-cry:kyoko`
+- Entity aliases:
+  - _None._
+
+#### Subject: Girls Band Cry television anime
+
+- Analysis subject ID: `girls-band-cry:kyoko@television-anime`
+- Series: `girls-band-cry`
+- Continuity: `girls-band-cry-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v2-retrospective-portrait-through-e13`: ANIME EPISODE: Dedicated retrospective analysis of Kyoko in the Japanese TV anime through the E13 ending: the canonical V2 monograph, its P15 qualification row and the validation decisions. Principal scenes are in E01 and E11. No post-series or supplementary-media coverage is claimed.; continuity `girls-band-cry-television-anime`
+- Reviewed current evidence:
+  - [`v2-character-monograph` — Dedicated V2 character monograph of Kyoko](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_KYOKO_CHARACTER_MONOGRAPH.md)
+  - [`v2-evidence-matrix-portrait-obligations` — P15 · Kyoko qualification row (COMPLETE_AT_BOUNDARY) in the V2 character reconstruction evidence matrix](../../series/girls-band-cry/06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md#portrait-obligations)
+  - [`v2-model-validation-fidelity` — P15 · Kyoko fidelity test, speech-transfer check and domain grades in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity)
+  - [`v2-model-validation-self-containment` — P15 · Kyoko standalone answers on motive, usual move, priorities, voice, relationships and transfer in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#self-containment)
+
+<a id="mine"></a>
+
+### Mine
+
+- Entity ID: `girls-band-cry:mine`
+- Entity aliases:
+  - _None._
+
+#### Subject: Girls Band Cry television anime
+
+- Analysis subject ID: `girls-band-cry:mine@television-anime`
+- Series: `girls-band-cry`
+- Continuity: `girls-band-cry-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v2-retrospective-portrait-through-e13`: ANIME EPISODE: Dedicated retrospective analysis of Mine in the Japanese TV anime through the E13 ending: the canonical V2 monograph, its P11 qualification row and the validation decisions. Principal scenes are in E07, E08 and E11. No post-series or supplementary-media coverage is claimed.; continuity `girls-band-cry-television-anime`
+- Reviewed current evidence:
+  - [`v2-character-monograph` — Dedicated V2 character monograph of Mine](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_MINE_CHARACTER_MONOGRAPH.md)
+  - [`v2-evidence-matrix-portrait-obligations` — P11 · Mine qualification row (COMPLETE_AT_BOUNDARY) in the V2 character reconstruction evidence matrix](../../series/girls-band-cry/06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md#portrait-obligations)
+  - [`v2-model-validation-fidelity` — P11 · Mine fidelity test, speech-transfer check and domain grades in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity)
+  - [`v2-model-validation-self-containment` — P11 · Mine standalone answers on motive, usual move, priorities, voice, relationships and transfer in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#self-containment)
+
+<a id="miura-shiomi"></a>
+
+### Miura Shiomi
+
+- Entity ID: `girls-band-cry:miura-shiomi`
+- Entity aliases:
+  - _None._
+
+#### Subject: Girls Band Cry television anime
+
+- Analysis subject ID: `girls-band-cry:miura-shiomi@television-anime`
+- Series: `girls-band-cry`
+- Continuity: `girls-band-cry-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v2-retrospective-portrait-through-e13`: ANIME EPISODE: Dedicated retrospective analysis of Miura Shiomi in the Japanese TV anime through the E13 ending: the canonical V2 monograph, its P07 qualification row and the validation decisions. Principal scenes are in E10–E13. No post-series or supplementary-media coverage is claimed.; continuity `girls-band-cry-television-anime`
+- Reviewed current evidence:
+  - [`v2-character-monograph` — Dedicated V2 character monograph of Miura Shiomi](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_MIURA_CHARACTER_MONOGRAPH.md)
+  - [`v2-evidence-matrix-portrait-obligations` — P07 · Miura Shiomi qualification row (COMPLETE_AT_BOUNDARY) in the V2 character reconstruction evidence matrix](../../series/girls-band-cry/06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md#portrait-obligations)
+  - [`v2-model-validation-fidelity` — P07 · Miura Shiomi fidelity test, speech-transfer check and domain grades in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity)
+  - [`v2-model-validation-self-containment` — P07 · Miura Shiomi standalone answers on motive, usual move, priorities, voice, relationships and transfer in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#self-containment)
+
+<a id="nakata"></a>
+
+### Nakata
+
+- Entity ID: `girls-band-cry:nakata`
+- Entity aliases:
+  - _None._
+
+#### Subject: Girls Band Cry television anime
+
+- Analysis subject ID: `girls-band-cry:nakata@television-anime`
+- Series: `girls-band-cry`
+- Continuity: `girls-band-cry-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v2-retrospective-portrait-through-e13`: ANIME EPISODE: Dedicated retrospective analysis of Nakata in the Japanese TV anime through the E13 ending: the canonical V2 monograph, its P13 qualification row and the validation decisions. Principal scenes are in E12 and E13. No post-series or supplementary-media coverage is claimed.; continuity `girls-band-cry-television-anime`
+- Reviewed current evidence:
+  - [`v2-character-monograph` — Dedicated V2 character monograph of Nakata](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_NAKATA_CHARACTER_MONOGRAPH.md)
+  - [`v2-evidence-matrix-portrait-obligations` — P13 · Nakata qualification row (COMPLETE_AT_BOUNDARY) in the V2 character reconstruction evidence matrix](../../series/girls-band-cry/06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md#portrait-obligations)
+  - [`v2-model-validation-fidelity` — P13 · Nakata fidelity test, speech-transfer check and domain grades in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity)
+  - [`v2-model-validation-self-containment` — P13 · Nakata standalone answers on motive, usual move, priorities, voice, relationships and transfer in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#self-containment)
+
+<a id="nana"></a>
+
+### Nana
+
+- Entity ID: `girls-band-cry:nana`
+- Entity aliases:
+  - _None._
+
+#### Subject: Girls Band Cry television anime
+
+- Analysis subject ID: `girls-band-cry:nana@television-anime`
+- Series: `girls-band-cry`
+- Continuity: `girls-band-cry-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v2-retrospective-portrait-through-e13`: ANIME EPISODE: Dedicated retrospective analysis of Nana in the Japanese TV anime through the E13 ending: the canonical V2 monograph, its P16 qualification row and the validation decisions. Principal scenes are in E08 and E11. No post-series or supplementary-media coverage is claimed.; continuity `girls-band-cry-television-anime`
+- Reviewed current evidence:
+  - [`v2-character-monograph` — Dedicated V2 character monograph of Nana](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_NANA_CHARACTER_MONOGRAPH.md)
+  - [`v2-evidence-matrix-portrait-obligations` — P16 · Nana qualification row (COMPLETE_AT_BOUNDARY) in the V2 character reconstruction evidence matrix](../../series/girls-band-cry/06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md#portrait-obligations)
+  - [`v2-model-validation-fidelity` — P16 · Nana fidelity test, speech-transfer check and domain grades in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity)
+  - [`v2-model-validation-self-containment` — P16 · Nana standalone answers on motive, usual move, priorities, voice, relationships and transfer in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#self-containment)
 
 <a id="rupa"></a>
 
@@ -115,13 +414,18 @@ Reviewed analysis subjects in the `girls-band-cry` namespace of the [Character A
 - Analysis subject ID: `girls-band-cry:rupa@television-anime`
 - Series: `girls-band-cry`
 - Continuity: `girls-band-cry-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `v2-tv-e06-e13`: ANIME EPISODE: Substantial distributed analysis in the V2 ledgers across TV Episodes 6-13 (from Rupa's first analyzed appearance through frozen Checkpoint 4), routed from the canonical V2 episode readings and frozen checkpoints. The 35 required AV reinspection questions remain open; no supplementary or post-series coverage is claimed.; continuity `girls-band-cry-television-anime`
+  - `v2-retrospective-portrait-through-e13`: ANIME EPISODE: Dedicated retrospective analysis of Rupa in the Japanese TV anime through the E13 ending: the canonical V2 monograph, its P05 qualification row and the validation decisions. The portrait draws on the whole series. No post-series or supplementary-media coverage is claimed.; continuity `girls-band-cry-television-anime`
+  - `v2-tv-e06-e13`: ANIME EPISODE: Substantial distributed analysis in the V2 ledgers across TV Episodes 6-13 (from Rupa's first analyzed appearance through frozen Checkpoint 4), routed from the canonical V2 episode readings and frozen checkpoints. Read the ledger rows with their December evidence update; no supplementary or post-series coverage is claimed.; continuity `girls-band-cry-television-anime`
 - Reviewed current evidence:
   - [`v2-behavioral-reconstruction-ledger` — Rupa rules RUPA-CP3-R01–R04 with E12, E13 and CP4 updates in the V2 behavioral reconstruction ledger](../../series/girls-band-cry/03%20Longitudinal%20Ledgers/GBC_BEHAVIORAL_RECONSTRUCTION_LEDGER.md) — **active provisional authority**
+  - [`v2-character-monograph` — Dedicated V2 character monograph of Rupa](../../series/girls-band-cry/04%20Specialist%20Synthesis/GBC_RUPA_CHARACTER_MONOGRAPH.md)
   - [`v2-character-state-and-voice-ledger` — Rupa speech, register and state rows in the V2 character state and voice ledger](../../series/girls-band-cry/03%20Longitudinal%20Ledgers/GBC_CHARACTER_STATE_AND_VOICE_LEDGER.md) — **active provisional authority**
+  - [`v2-evidence-matrix-portrait-obligations` — P05 · Rupa qualification row (COMPLETE_AT_BOUNDARY) in the V2 character reconstruction evidence matrix](../../series/girls-band-cry/06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md#portrait-obligations)
+  - [`v2-model-validation-fidelity` — P05 · Rupa fidelity test, speech-transfer check and domain grades in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity)
+  - [`v2-model-validation-self-containment` — P05 · Rupa standalone answers on motive, usual move, priorities, voice, relationships and transfer in the V2 character model validation audit](../../series/girls-band-cry/08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#self-containment)
   - [`v2-relationship-ledger` — Rupa ↔ Nina, Momoka, Tomo and family routes in the V2 relationship ledger](../../series/girls-band-cry/03%20Longitudinal%20Ledgers/GBC_RELATIONSHIP_LEDGER.md) — **active provisional authority**

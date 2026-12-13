@@ -1,25 +1,32 @@
 ---
 series: GBC
 artifact_type: character_state_and_voice_ledger
+scope: E01-E13
 analysis_generation: V2
 status: active_provisional
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4 and admitted first-pass AV comparisons"
+source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4, first-pass and December AV findings"
 materialization_authorized_at: checkpoint 2, E08 boundary
 physically_materialized_at: after checkpoint 3, E11 boundary
 bootstrap_evidence: canonical V2 E01-E11 readings and frozen E01-E04, E05-E08, and E09-E11 checkpoints
-mutable_state: "CP4 frozen, first-pass AV reconciliation active"
+mutable_state: "CP4 frozen, December decisions govern earlier affected rows"
+created: 2026-11-22
+updated: 2026-12-13
 update_pattern: append or revise after E12, E13, and the final checkpoint, retaining material revisions
 latest_frozen_checkpoint: CP4 / E13
-active_av_reconciliation: first-pass claim-level comparison
+active_av_reconciliation: December claim decisions and bounded residuals
 av_report: "08 Audits and Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md"
 ---
 
 # Character state and voice ledger
 
-The episode and section numbers below refer to the canonical V2 readings in [02 Sequential Readings](../02%20Sequential%20Readings/). Times use the episode clock. The three frozen checkpoints govern successive cross-episode states. This materialization routes their findings and the episode-local details that test them. No fresh audio or frame inspection is claimed here.
+Use the [December findings](#december-evidence-update) and [later corrections](#after-the-independent-synthesis) when reading earlier entries. The [AV record](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the decisions and their limits.
+
+**Current working record.** The reach of a voice in the room, the speaker of an overlapping turn and the source of a small reaction remain separable questions. See the [speech study](../04%20Specialist%20Synthesis/GBC_JAPANESE_VOICE_SPEECH_AND_VOCAL_PERFORMANCE.md) for conclusions that survive those limits.
+
+The episode and section numbers below refer to the canonical V2 readings in [02 Sequential Readings](../02%20Sequential%20Readings/). Times use the episode clock. The first three frozen checkpoints supplied the E11 starting state. The E12 and E13 entries and CP4 follow it. The original rows organize evidence already inspected for those readings. Later direct checks are identified in the linked decisions.
 
 
 | Episode and scene | Speaker → interlocutor | Immediate objective and state | Wording, construction and register | Performed or embodied context and confidence | What this changes at this boundary |
@@ -42,8 +49,8 @@ The episode and section numbers below refer to the canonical V2 readings in [02 
 | E08 §§4.14–4.21, 13:34–21:25 | Momoka ↔ Nina; Hina in public | Momoka rethinks rivalry and speaks about projection. Nina rejects being a memory, names her attachment. Hina disavows recognition publicly | Momoka shifts from extended explanation to aggressive challenge. Nina names her confession with the concise polite `告白です`. Hina's public denial contains no motive account | E08 §§4.18, 4.21 record a bodily intervention followed later by intimate still-image composition. High for Japanese speech act. Exact motion timing remains bounded | Nina can name desire directly. A public denial and a recipient's silence leave private intentions open. |
 | E09 §§4.7–4.13, 09:23–15:18 | Nina ↔ Tomo; Subaru → Nina | Nina seeks an actionable evaluation. Tomo converts a technical objection into a lifetime judgment. Subaru assesses the same technical gap | `言ってよ` seeks a peer's answer. Tomo adds `一生`. Subaru uses `たぶん` when explaining Tomo | Nina reports losing motivation, asks a second evaluator and keeps practicing. High for sequence, provisional for motives | Tomo's lifetime wording falsifies the earlier restriction on her judgment. Subaru bounds psychological inference. |
 | E09 §§4.5, 4.11, 4.17–4.21, 05:23–06:20 and 18:27–22:06 | Rupa ↔ Tomo, then Tomo → Nina and ensemble | Rupa respects a request for distance, challenges Tomo's measuring stick and reopens contact. Tomo resumes specific criticism | Rupa briefly shifts from polite forms to plain correction. Tomo's `ヘタクソ` later coexists with continued practice and a specific arrangement objection | Returning to ongoing work changes the consequence of the short insult. High for observable change, open for stable moderators | Same lexicon can help restore affiliation or damage it. Rupa can contradict Tomo without taking the decision away. |
-| E10 §§4.8–4.16, 07:50–14:04 | Rupa and Subaru → Nina; Nina → family | Frame the risk of indefinitely postponing a conversation; family contact initially reopens the argument | Rupa's polite first-person disclosure limits the lesson to opportunity. Subaru's `ように` marks a perception. Nina's `無理だよ` closes an exchange quickly; home speech includes regional forms | Rupa speaks from loss. Home speech spans conflict and ordinary interaction. High for forms and scopes, open for general temperament | The same difficult conversation elicits distinct interventions. Dialect has a family distribution outside peak dysregulation. |
-| E10 §§4.18–4.27, 14:37–22:09 | Nina ↔ father, sister and band | Reinterpret a song, apologize for harm, depart and invite her father to attend | `今の私が一番好き` adds a self-description. Father's brief `いい曲だな` and `行ってらっしゃい` acknowledge listening and departure. Nina later returns with `ただいま` | Father returns the apartment key. Nina leaves with music still her choice. High for object and language, open for private agreement | Spoken repair can be materially substantial without a comprehensive explanatory apology or transfer of decision rights. |
+| E10 §§4.8–4.16, 06:30–14:04 | Rupa and Subaru → Nina; Nina → family | Frame the risk of indefinitely postponing a conversation; family contact initially reopens the argument | Rupa's polite first-person disclosure limits the lesson to opportunity. Subaru's `ように` marks a perception. Nina's `無理だよ` closes an exchange quickly; home speech includes regional forms | Rupa speaks from loss. Home speech spans conflict and ordinary interaction. High for forms and scopes, open for general temperament | The same difficult conversation elicits distinct interventions. Dialect has a family distribution outside peak dysregulation. |
+| E10 §§4.18–4.27, 14:37–22:09 | Nina ↔ father, sister and band | Reinterpret a song, apologize for harm, depart and invite her father to attend | `今の私が一番好き` adds a self-description. Father's brief `いい曲だな` and `行ってらっしゃい` acknowledge listening and departure. Nina later returns with `ただいま` | Suzune hands Nina an apartment key from Muneo (19:21–33, V10-01). Nina leaves with music still her choice. High for object and language, open for private agreement | Spoken repair can be materially substantial without a comprehensive explanatory apology or transfer of decision rights. |
 | E11 §§4.6–4.7, 06:26–07:18 | Subaru, Rupa and Tomo → each other | Distinguish dishonesty, estrangement and death, then answer Rupa's isolation | `私は嘘つきじゃない` belongs to Subaru. Rupa uses `未来のことはわかりませんよ`. Tomo's `私がいるでしょ` offers her own presence | Shared conversation. High for attribution. No independent inference about grief intensity or reconciliation desire | Rupa marks uncertainty while discussing grave stakes. Tomo can use compressed speech to offer attachment. |
 | E11 §4.10, 10:43–12:16 | Subaru → Nina | Explain why she wants to continue and why she likes playing drums | `もし今日がダメでも` makes the commitment independent of this outcome. Blunt teasing and `嘘だけど` follow a disclosure | Private exchange before the set, before success can reward the vow. High for chronology and speech | Humor manages exposure without canceling the decision. The drummer/social parallel has a first-person basis. |
 | E11 §4.12, 12:19–13:40 | School-period Hina ↔ Nina | Hina confronts Nina with the cost of continuing to resist | Hina's `損するだけ` and coarse second-person assessment contrast with public disavowal. Nina's regional `せからしか` belongs to the school memory | Memory embedded within present-day rivalry. High for depicted words, open for Hina's aim or ordinary private style | This establishes direct history. Neither one past exchange nor Hina's performance suffices for a general voice portrait. |
@@ -85,3 +92,38 @@ These updates apply to the earlier entries wherever they identify the same scene
 | E08, 21:01.920–21:37 | Nina names her confession. After a reach to the dashboard the mix rises and Momoka visibly cries. This adds an action and a sound transition to the response. No reciprocal verbal confession is observed. For Rupa’s differently placed workplace line, the permitted late coda listening report supplies no matched delivery observation. GBC-AV-E08-02, GBC-AV-E08-04. |
 | E09–E11 | Nina’s last measured tuning plucks sit just below B3. E10 household and plaza uses of 空の箱 belong to differently credited renditions. A father is visibly listening in the house. In E11 Rupa’s plain ありがとう is supported across report and Japanese text. The question of an audible は earlier in the exchange remains open. GBC-AV-E09-06, GBC-AV-E10-06, GBC-AV-E11-06. |
 | E13, 19:53–20:02 / 22:05–22:12 | The comparatively quiet recollection and louder collective thanks are supported by two waveform analyses. Mixed energy does not establish a breath, the number of voices or an individual’s emotion. GBC-AV-E13-06. |
+
+## December evidence update
+
+The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the Blu-ray times, scope and exclusions for the Q numbers below. This update governs conflicting earlier entries.
+
+| Source | Audible decision | Modeling limit |
+|---|---|---|
+| Q02-02, Q03-01, Q06-02 | Subaru’s warmth meets an awkward Nina. Nina’s later excitement yields to hoarseness, heard again across bath and sauna before the cleaner dressing-room ending. | Neither strained phonation nor newcomer hesitation defines Nina’s baseline. |
+| Q04-01/02, Q08-01 | Subaru’s sharp aside differs from voiced text. Nina calls her gently before the laugh. Subaru projects the diners’ explanation and Nina drops into a private challenge. | An image of the speaker does not guarantee public audibility. |
+| Q05-01/02/03 | Nina can interrupt to request time, intensify a polite refusal, then continue a tearful address across an image of Momoka. The close pre-song list differs from the venue call. | Do not use every close phrase as public testimony. |
+| Q07-02/03, Q08-02, Q09-01/02 | Rupa corrects Nina twice on stage, changes register while remaining polite at work and asks about the stage in the park. Subaru supplies the prep-school reaction. Nina asks the rehearsal question. | The first Rupa correction is a voice attribution with owner confirmation. The first of Tomo’s echoed criticisms has uncertain audience access. |
+| Q10-01, Q11-01/04 | Rupa tells the family story. Subaru voices the denial before the chime. Prefer Rupa’s 今、生きてる and plain thanks. | The Blu-ray particle is a subtitle variant. The analysis does not depend on a contrastive は. |
+| Q12-01/02/04/06/07 | Nina delivers all four rival abbreviations and the qualified Hina assessment. Momoka voices the title idea and the wish to win. Nakata separates personal approval from Miura’s forecast. | Preserve the shifts of speaker over reaction images. |
+| Q13-01–08 | Compare Nina’s dialect, polite account, apology and cry. Tomo qualifies the other members’ feelings. Hina’s own voice differs from the friends’ game analogy. Prefer ならなかった at cue 453. | Nina’s close recognition phrases have no proven public recipient. The late sweep has no secure voice owner. |
+
+### E09 attribution erratum
+
+The E09 §4.11 row above conflates two voices and two periods. Assign the objection about 智の物差し to the former band’s drummer, with the caveat that her face is obscured. Rupa begins あの and is silenced. Withdraw that example of plain rebuke from Rupa’s register. Use E09 19:24–20:50 for her own framing of commitment and Q11-04 for a familiar plain reply. See [GBC-AV-S09-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md).
+
+### E10 after the family story
+
+[S10-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#the-speaker-after-the-missed-call) corrects E10 §§4.11, 8.2 and 19.5. At 08:42.34 hear 自分語りはうざいですよね from Rupa, strongly supported by continuity and the wide view. The politeness audible after うざい is missing in the selected cue. Her mask limits visual attribution. Compare the divided phrasing addressed to Nina in E07 and the later request to Rupa at E13 19:10–14.
+
+**E05 sellers.** [S05-01/02](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets) separates Hayashi’s はい、チケット from Momoka’s publicity restriction. At 08:11–29 Subaru comments on Nina’s extreme answer and demonstrates a persuasive pitch after the location changes. Nina’s 嘘つき gets Subaru’s emphatic 努力. The classmate’s turn ended in the classroom.
+
+## After the independent synthesis
+
+* **E01 and E03.** T14 uses the insult and thanks behind the counter, then inquiry about a trio and the condition of hearing them play, to distinguish Tomo and Rupa before a formal introduction. T01 follows Kyoko from protest to concern to renewed interest.
+* **E08 and E09.** T02 and T12. Ai and Rin object in turn while Hina is pictured. Keep Hina’s later denial. Nana’s calls and guarantee of remembrance are separately marked. On the morning of E09 Rupa asks for two opinions. The second question goes to Tomo.
+* **E10.** T17. Nina takes up the festival challenge. Momoka explains the leverage while we see Miura’s card. Subaru voices the audition analogy. Neither a demand for more anger nor an order to conceal the terms belongs in Miura’s repertoire.
+* **E10–13.** T08 confirms local changes among Miura’s わたくし, わたし and her own name. Hear Momoka’s わたし in the shrine wish against earlier あたし. Weaker onsets from Nina require caution. T07 gives the two polls in E12 to Momoka and Subaru in that order. Keep Rupa’s E11 intimate reply separate from these shifts of pronunciation.
+
+**Validation correction · [E10, V10-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#a-correction-from-validation).** At 06:54–07:02 Subaru’s diagnosis coexists with a question offering shelter. Nina is the forceful speaker on the phone at 07:52–56. Do not supply a listener. At 09:28.85 the あたし-like possessive in Momoka’s condition identifies whose home she can close. お父さんから is Suzune’s at 19:31.95.
+
+[AV findings T01–T17](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) · [Comparison and reasons](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) · [Further analysis](../04%20Specialist%20Synthesis/GBC_JAPANESE_VOICE_SPEECH_AND_VOCAL_PERFORMANCE.md)
