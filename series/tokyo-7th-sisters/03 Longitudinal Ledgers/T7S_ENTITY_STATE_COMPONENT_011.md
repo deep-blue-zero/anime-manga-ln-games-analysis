@@ -4,7 +4,7 @@ artifact_id: T7S_ENTITY_STATE_COMPONENT_011
 artifact_type: entity_state_ledger_component
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.8"
+version: "1.9"
 status: canonical
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
@@ -897,4 +897,18 @@ The [four-passage audit](../09%20Audits%20and%20Manifests/T7S_2034_AV_CALIBRATIO
 **The live under interruption.** 711100101 P219–229, including L237–241, adds a common recording with distinct contributions by Sui, Kajika, Shinju and Musubi, plus an interruption of Coney's plan as PLAYER redirects her attention and Haru's short reaction. Keep the report of external control with the staff. The four observations cumulatively describe an approach. They establish neither shared sight of the same details nor a collective identification. `KNOW-0051` still requires later knowledge. Use `CL-B0042-006` as a test of ensemble perception and resist treating a crisis response as anyone's ordinary baseline.
 
 All inspected speech is `REVIEWED_WITH_BOUNDS` at the cited occurrences only. The P134 correction changes a pointer alone. All other obligations, including singing, longitudinal comparisons and synchronized evidence for timing-dependent claims, remain open where applicable. No subject changes reconstruction readiness or monograph maturity. No additional state, relationship, identity or decision ID is created.
+
+## B0001 address and reception · 2026-12-13
+
+Apply to `201000001` at P0–194 only. [B0001 audit](../09%20Audits%20and%20Manifests/T7S_B0001_FIDELITY_AUDIT.md) · AV-0219–AV-0228 and REV-0057–REV-0069. No identity merge, changed institutional appointment, new relationship, maturity or capability decision. Preserve the later state on its own evidence.
+
+**PLAYER and the first manager.** For CHAR-0001, CHAR-0002 and REL-0001 the employee can resist in polite language. Questions about authority, savings and device history do not make every response a verified correction. The strongest acceptance is taking up work under a revised standard while still unsure how to proceed. In the other direction, REL-0002, the man's joke addresses a supposed newcomer before his emphatic “you here now” makes the familiar employee answer for the office. The man imposes responsibility, expects Coney and arranges help. His stammer when accused of escape can register embarrassment without conceding abandonment.
+
+**Coney and PLAYER.** For CHAR-0003 and UNIT-0002 distinguish 支配人 from マネージャー. At this point REL-0003's formal seniority means the role of studio head relative to assigned support. No personnel grade chart has been supplied. PLAYER takes up Coney's criticism before asking her name. The employee acknowledges the force of her proposal and later cites her reported seniority to challenge her novice claim. In REL-0004 she takes an initiative the role does not specify. She first echoes his complaint, then sets the terms of a good answer. Both routes get her assistance by assignment. Only 1=2 gets the direct promise in reply to an offered effort, including the emphatic title at P158. She uses the title for PLAYER on both routes by P190, in the middle of a conspicuous diversion.
+
+**Coney and the incumbent.** In REL-0005 distinguish her own train excuse at P109 from his premise of a return after an interval at P110. Her quick reassurance about fatigue invokes his knowledge of her. After he leaves, the soft P180 address and rising assurance support prior familiarity and investment. The agent of the assurance is implicit. The incumbent never answers it. In REL-0006 he worries she may be late, endorses her relative industry experience, stops twice at the same printed fragment and changes subject under pressure. Her concern with his flight time at P161 reverses who is watching the clock. His having expected her arrival does not establish that he witnessed her travel or knows everything about her.
+
+**Access to information.** For KNOW-0003 read “private” as an aside after the exit. The recipient, audibility to PLAYER and comprehension of the familiar address remain distinct uncertainties. The written question mark and Coney's deflection do not settle them. The name clue is deliberately stopped. A prior meeting, a name association and a hidden identity have different burdens of proof. Retain KNOW-0004 as audience presentation with no demonstrated transfer to PLAYER. No categorical ignorance follows. Later disclosure does not become earlier recognition.
+
+**Performance limits.** Three Nicole, 63 incumbent, 33 Coney and two joint speech occurrences were heard across both paths. P114 and P125 reuse one take. Keep the compound labels at P47 and P160. A low hum and a high cry respectively carry one prominent vocal line each. The 81 solo PLAYER and eight audience lines have no assigned takes. Their speech patterns are textual. For Coney the familiar, admonitory, formal and mechanical registers have contrasts within this encounter, including a gentle P180 followed by the bright dismissal at P182. The incumbent's civic pitch and sudden low diagnosis contrast inside one speech. Do not use either as a stable baseline across recipients. The reconstructed stills and isolated takes supply no motion, interaction latency, cast attribution or device mix.
 <!-- T7S ENTITY STATE PAYLOAD END -->

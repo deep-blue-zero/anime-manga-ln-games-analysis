@@ -4,7 +4,7 @@ artifact_id: T7S_2034_COMPLETION_EXECUTION_RECORD
 artifact_type: analytical_execution_record
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.107"
+version: "1.108"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -89,7 +89,7 @@ At adoption, no block has passed this audit. The published narrative remains at 
 
 ### Calibration result and review position
 
-**2026-12-13 · Passage review complete.** No contiguous block had yet passed. The next review covers B0001 in its entirety, including both paths. The out-of-order inspections at B0008, B0009 and B0042 and the prologue samples are exact starting evidence. Carry their remaining work into the block reviews. The [scoped fidelity audit](T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md) records the two independent readers, the exposed principal, observations before claim release, later controls, clocks, decisions, omitted evidence and tests still due.
+**2026-12-13 · Passage review complete.** No contiguous block had yet passed. B0001 in its entirety, including both paths, came next. The out-of-order inspections at B0008, B0009 and B0042 and the prologue samples are exact starting evidence. Carry their remaining work into the block reviews. The [scoped fidelity audit](T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md) records the two independent readers, the exposed principal, observations before claim release, later controls, clocks, decisions, omitted evidence and tests still due.
 
 The principal heard 60 placements from 59 distinct WAVs, compared one with its embedded movie audio, inspected 39 stage projections and sampled two original films. The B0042 window includes four attached pages in one speech recording. Only the indicated takes and passages receive review credit. The 33-file AXiS check established present availability alone outside that film.
 
@@ -124,6 +124,43 @@ av_reconciliation:
 | B09 story | 11.162 | `f4ba951c751af33a8187fb29ad07a2e7bceef341f1ee9af86d815fb805941b0c` |
 | B10 entity | 11.164 | `485fe7986fec904a74cf3287f63092eb561dd52f0ad15adf480c67875d85ada3` |
 | B11 claims | 11.166 | `2683d50e5d9fc026e5e78dc733056cd2cafddaf3d95b0670007b5fe540b21fe9` |
+
+### Sequential review through B0001
+
+**2026-12-13 · B0001 passed with limits. Next is B0002.** The [prologue audit](T7S_B0001_FIDELITY_AUDIT.md) covers 201000001 P0–194, both answers to the menu and the rejoined ending. The principal and two independent readers each heard the 101 assigned speech occurrences in 100 original files and inspected all 42 distinct static arrangements. The principal's total includes the earlier calibration. The film at P13 received 43 picture samples. Neither the game mix, effects, music nor continuous animation received sensory review. The original partial modality flag stays in force. The operational review can advance because the retained claims do not require those missing observations.
+
+Of nine prior claims, four stand, two gain support, two change and one remains open. Four further excerpt corrections change the attribution or the reach of a statement. Four new local findings concern address, the changing pair who answer together, the timing of the HoloCom emblem relative to the explanation and Coney's last change of subject. See [the claims](../03%20Longitudinal%20Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md#what-changes-hands-in-the-prologue) and the corresponding limits in B09 and B10. The EPISODE 1.0 synthesis and reading and the EPISODE 0.7 comparison carry the corrections. The original source horizon and the later dating evidence remain separate.
+
+```yaml
+av_reconciliation:
+  route: "TEXT + STILL_IMAGE + BUNDLE_MEDIATED with sampled original film"
+  av_object: "T7S_B0001_FIDELITY_AUDIT, voice and stage registers, P13 sample grid"
+  aligned_object: null
+  clock_offset_seconds: null
+  calibration_anchors: "Native log and command bindings only. No device clock or paired soundtrack alignment."
+  alignment_precision_seconds: null
+  effective_visual_sampling: "55 principal previews on 54 nonmovie pages, P159 twice. P13 every 89 frames plus last, at 30 fps."
+  blind_order_achieved: true
+  blind_scope: "I and D before claim release. Principal previously exposed."
+  queue_items: 13
+  transitions: {PRESERVE: 4, STRENGTHEN: 2, REVISE: 6, DOWNGRADE: 0, REJECT: 0, OPEN: 1}
+  new_findings_accepted: 4
+  contested_items: []
+  verification_routes: [native_page, both_choice_paths, matched_take, stage_layers, film_samples, relation_lookup]
+  provisional_observations: []
+  open_disputes: []
+  required_items_unresolved: ["CL-B0001-008, whether the lesson about appearances applies to selection of an idol"]
+```
+
+**Bindings.** B0260 remains the story boundary. All 201 integrity entries survive. B08 updates the one prologue record and preserves the other 1,589 effective records. B09 preserves the events and edges. B10 retains all 29 readiness decisions. B11 adds CL-B0001-010–013, AV-0219–0228 and REV-0057–0069, bringing the totals to 3,545 claims, 228 AV records, 69 revisions and seven predictions. No new narrative or supplemental sources enter these views. The 73 remaining Event documents and 26,622 supplemental obligations retain their earlier accounting. B0008, B0009 and B0042 retain passage credit only.
+
+| Complete view | Version | Resulting SHA-256 |
+| --- | --- | --- |
+| SourceLock | 12.172 | `f1dcce29e3233b2f40afa0085abf29d2bea4083680339a97ba1333f22af92184` |
+| B08 effective | 2.166 | `ffc6d8248d56f3c7912f9445f875cd657e6e46c3e6a4af80340895e80ffd4491` |
+| B09 story | 11.163 | `8ad58889e05f2fdb07ea0c1a5734064839f3582338fa73323244f74e3b5b3e38` |
+| B10 entity | 11.165 | `29a3989aee8ce1849f8fada768bf478fb0cd18987d252e02280ccc17b52de93e` |
+| B11 claims | 11.167 | `fa433ea7e63cecd68580f5870e1097cd206e4fec103bf529b9160f21b992f09e` |
 
 ## Release requirements and proof
 

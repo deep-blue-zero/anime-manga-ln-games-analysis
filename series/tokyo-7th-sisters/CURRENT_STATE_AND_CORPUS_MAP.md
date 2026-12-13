@@ -4,7 +4,7 @@ artifact_id: T7S_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: Tokyo 7th Sisters
 generation: V1
-version: "12.171"
+version: "12.172"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -114,7 +114,9 @@ For future authorized substantive block readings, the [standing source-reading t
 
 ### Review of the published performance evidence
 
-**Published story boundary · B0260.** SourceLock 12.171 binds retrospective evidence updates only. The [calibration audit](09%20Audits%20and%20Manifests/T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md) tested passages from B0001, B0008, B0009 and B0042. The [execution record](09%20Audits%20and%20Manifests/T7S_2034_COMPLETION_EXECUTION_RECORD.md#audiovisual-review-of-the-published-2034-story) tracks the separate sequential audit from B0001. Use [method 1.8.1](00%20Frameworks%20and%20Methods/T7S_ANALYTICAL_METHOD.md#audiovisual-reading-of-a-scene) and [architecture 1.13](00%20Frameworks%20and%20Methods/T7S_SYNTHESIS_ARCHITECTURE.md#retrospective-audit-of-sealed-readings). Assess character portraits individually, including supporting characters.
+**Published story boundary · B0260.** SourceLock 12.172 binds retrospective evidence updates only. The [calibration audit](09%20Audits%20and%20Manifests/T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md) tested passages from B0001, B0008, B0009 and B0042. The [execution record](09%20Audits%20and%20Manifests/T7S_2034_COMPLETION_EXECUTION_RECORD.md#audiovisual-review-of-the-published-2034-story) tracks the sequential audit through B0001. B0002 is next. Use [method 1.8.1](00%20Frameworks%20and%20Methods/T7S_ANALYTICAL_METHOD.md#audiovisual-reading-of-a-scene) and [architecture 1.13](00%20Frameworks%20and%20Methods/T7S_SYNTHESIS_ARCHITECTURE.md#retrospective-audit-of-sealed-readings). Assess character portraits individually, including supporting characters.
+
+For the prologue, follow the [complete block audit](09%20Audits%20and%20Manifests/T7S_B0001_FIDELITY_AUDIT.md) and [AV-0219–0228 and REV-0057–0069](03%20Longitudinal%20Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md#what-changes-hands-in-the-prologue). Read the [event](03%20Longitudinal%20Ledgers/T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0001-event-qualifications--2026-12-13) and [character](03%20Longitudinal%20Ledgers/T7S_ENTITY_STATE_COMPONENT_011.md#b0001-address-and-reception--2026-12-13) qualifications together. The two years date the breakup. The last line proposes scouting. The man who calls the HoloCom exceptional never says what is inside it. The shared answer on each path gives the partners a voice together on the page. The recording supplies one prominent cheer.
 
 Apply [AV-0208–AV-0218 and REV-0046–REV-0056](03%20Longitudinal%20Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md#what-the-ear-and-the-pictured-listener-change-at-four-earlier-horizons) to these sealed readings and any downstream use.
 
@@ -143,7 +145,7 @@ Consult the [dated evidence qualifications](03%20Longitudinal%20Ledgers/T7S_ENTI
 | Causal events, world consequences and threads | [story owner](03%20Longitudinal%20Ledgers/T7S_STORY_CHRONOLOGY_AND_CAUSAL_STATE_LEDGER.md) and [complete logical manifest/components](03%20Longitudinal%20Ledgers/T7S_STORY_CAUSAL_STATE_LEDGER_MANIFEST.json), governed by the [story-storage record](09%20Audits%20and%20Manifests/T7S_STORY_STORAGE_TRANSITION_V1.md) |
 | Character/knowledge/directional relationship/unit state and readiness | [entity owner](03%20Longitudinal%20Ledgers/T7S_ENTITY_STATE_LEDGER.md) and [complete logical manifest/components](03%20Longitudinal%20Ledgers/T7S_ENTITY_STATE_LEDGER_MANIFEST.json), governed by the [storage record](09%20Audits%20and%20Manifests/T7S_ENTITY_STATE_STORAGE_TRANSITION_V1.md) |
 | Claims, rivals, revisions and modality review | [T7S_CLAIM_AND_EVIDENCE_LEDGER.md](03%20Longitudinal%20Ledgers/T7S_CLAIM_AND_EVIDENCE_LEDGER.md), plus [complete logical manifest/components](03%20Longitudinal%20Ledgers/T7S_CLAIM_EVIDENCE_LEDGER_MANIFEST.json) |
-| Retrospective performance review | [Current position](09%20Audits%20and%20Manifests/T7S_2034_COMPLETION_EXECUTION_RECORD.md#audiovisual-review-of-the-published-2034-story) and [calibration](09%20Audits%20and%20Manifests/T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md) |
+| Retrospective performance review | [Current position](09%20Audits%20and%20Manifests/T7S_2034_COMPLETION_EXECUTION_RECORD.md#audiovisual-review-of-the-published-2034-story), [calibration](09%20Audits%20and%20Manifests/T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md) and [B0001](09%20Audits%20and%20Manifests/T7S_B0001_FIDELITY_AUDIT.md) |
 | Opening deep reading | [T7S_B0001_DEEP_READING.md](02%20Readings/T7S_B0001_DEEP_READING.md) |
 | Haru chapter deep reading | [T7S_B0002_DEEP_READING.md](02%20Readings/T7S_B0002_DEEP_READING.md) |
 | Musubi chapter deep reading | [T7S_B0003_DEEP_READING.md](02%20Readings/T7S_B0003_DEEP_READING.md) |
@@ -734,3 +736,4 @@ The attempted correction then produces the family's larger reversal. The sequenc
 - 2026-11-17 — V1 / 12.170.1. Adopt block source-reading roles and a reconciled receipt at published SourceLock 12.170.
 - 2026-12-13 — V1 / 12.170.3. Route the independent audiovisual review and monograph qualification decisions at unchanged SourceLock 12.170.
 - 2026-12-13 — V1 / 12.171. Route the four-passage audit and the associated provenance, availability and interpretation decisions at B0260.
+- 2026-12-13 — V1 / 12.172. Carry the full B0001 retrospective review through the current ledgers and affected arc discussions.

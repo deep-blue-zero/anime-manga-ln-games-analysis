@@ -4,7 +4,7 @@ artifact_id: T7S_CLAIM_EVIDENCE_COMPONENT_010
 artifact_type: claim_evidence_ledger_component
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.3"
+version: "1.4"
 status: canonical
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
@@ -1882,4 +1882,111 @@ All four are local to the episodes and review IDs above. Test the indicated riva
 | `CL-B0008-012` | `THEMATIC_INTERPRETATION` · D1 · medium | **The friends turn Sui's own form of explanation back on her.** Sui reports that the bully could not express affection and so acted roughly. Musubi's near-repeat about being at a loss leads into a proposal about concealment. Hime connects embarrassment, startle and striking out. The speaker who explained someone else is now visibly listening. | `AV-0212`–`AV-0213`, P26–29 and 41–48, `REL-0053`–`REL-0056`. A common idiom could recur by chance. Its position in both accounts supports the analogy. Keep the bully distinct from the admired protector. Test any claim of shared cause against Sui's own account. |
 | `CL-B0009-014` | `BOUNDED_INFERENCE` · D1 · medium-high | **A degree word changes hands.** Shizuka's unfinished praise becomes an assured judgment. Mana's stretching of the same intensifier makes the friend extraordinarily insistent. An explanation sought in beauty or mysterious power begins to emerge as a relationship. | `AV-0214`, P3–10, `REL-0065`–`REL-0066`. Everyday emphasis is common. The shift in object and ease of delivery survives that rival. Compare ordinary exchanges before claiming deliberate imitation or habitual pacing. |
 | `CL-B0042-006` | `BOUNDED_INFERENCE` · D1 · high locally | **Four voices assemble an approach without identifying what approaches.** Sui separates the sky from the thing in it. Kajika's question comes in three high fragments. Shinju gives one compact limit on visibility. Musubi repeats the approach, now adding size, while still saying `何か`. The audience has an outline before anyone can name it. | `AV-0215`–`AV-0217`, L237–244, `EV-B0042-002`. Stock suspense could explain the escalation but cannot make those contributions interchangeable. Compare a later identification with what each speaker could see here before assigning shared knowledge. |
+
+## What changes hands in the prologue
+
+2026-12-13 · Retrospective review of the sealed [B0001 reading](../02%20Readings/T7S_B0001_DEEP_READING.md) within episode `201000001`. Use the [fidelity audit](../09%20Audits%20and%20Manifests/T7S_B0001_FIDELITY_AUDIT.md) for the checks on the alternatives, exact assets, disagreement and scope. P is primary page and native log. The first four calibration decisions and the corrected P134 pointer remain in force where these decisions do not qualify them.
+
+The apparent ease of replacing the person in charge contrasts with the difficulty of getting the replacement to answer. The manager can confer a title in a single turn. It takes a second speaker, a change in what can count as an idol and two different ways of answering her to give anyone a reason to keep the title. By the end the two people answering together have changed.
+
+### AV-0219 · From calling out to calling the roll
+
+P0–28,40–43. The crowd's six individual appeals start with Nico. One asks to be scolded, another to be looked at, another whether Kuruto has eaten enough. One label can accommodate quite different kinds of intimacy. No audience voice fields. Nicole's projected last-live welcome and the film fall between those appeals and PLAYER's six introductions. In the office the admirer saves her for last. After a gap at P21 her image stays while praise turns into the quoted ambition to make another such group and then the doubt that it can be done. The reprimand breaks in before its speaker appears. This is the admirer's account of an example, with portraits in a shared display position. There is no office encounter with six visitors. See AV-0208–AV-0209 for the performance and the film.
+
+### AV-0220 · Who is meant by “you”
+
+P28–44,76–84,136–138. The incumbent takes a breath after launching his self-introduction, puts weight on the studio name and caps it with the title. At P36 laughter and an intake give way to the doubled キミ for the newcomer. PLAYER objects to first acquaintance. The man appeals to clarity, then speaks to a familiar employee watching the video again. At P80 the same emphatic doubling, a break for the title and the last pointed “you here now” elicit a protest over a unilateral decision. Identical centered figure in the P36 and P80 pictures. The discrimination comes from the answers, with no need for a depicted turn to camera.
+
+### AV-0221 · Two pairs, two sounds
+
+P44–50 and P159–161. After the employee's polite adverse result the incumbent echoes it low. `支配人＆PLAYER` over an ellipsis at P47 comes with a low sustained hum, then the manager laughs in his own take. PLAYER objects. At P159 the same man proclaims the new Nanasta, softens markedly on “both of you” and requests their care. `コニー＆PLAYER` at P160 gets a high swooping cry. In each joint case I can distinguish one vocal strand. Both labels stand. Neither supplies a separable PLAYER performance, a head count in the studio or evidence of who vocalized which part.
+
+### AV-0222 · A pitch interrupted by its own punch line
+
+P48–67,68–93,130,178. The first manager performs the laugh he will prescribe. He draws back before warning that even the future may flee. The much lower delivery at P51 separates the two years, “our” group and the dissolution. Three forceful calls for the studio's functions fall away into a lament. A buoyant city pitch breaks at the low だが. The public opinion quoted quietly at P62 draws a tremendous しかし. PLAYER calls the heat unusual. The urgent matter turns out to be the manager's own trip. Compare the stumble and hurried denial of fleeing at P88 against P50 and the recovery into worldwide flight at P90. PLAYER seizes on the word inside a negative. Comic reversal is audible. Motive and finances are unverified.
+
+### AV-0223 · Joining a conversation before being introduced
+
+P93–112,122–123,158,161. Coney's そうそう takes up PLAYER's complaint. Her long bouncing endings and reported ジゴロ pass straight into PLAYER's rejoinder about 2034. The incumbent has shifted left. Her lips are pursed at P94 and again under PLAYER's P98, followed by a tiny rising question and widened eyes. The audience has her name before PLAYER asks. Compare the doubled ジャーマネ and punched ガッツ to the giggle, stretched apology, title and quick train explanation at P109. The incumbent worried about her arrival. The reply at P111 assumes he knows her stamina. Cheer alone is weak evidence of closeness, since the same energy greets a stranger. On 1=2 the opening そうそう returns in approval of the employee's attempt.
+
+### AV-0224 · Two answers to the same absence
+
+P126–149. The mechanical warning remains pictured while the manager resumes. At his call for worldwide shine Coney changes to a wide, starry smile. The same picture returns during her own P144 and P147. The P134 high sustained order breaks off hard before the lower clipped ban on excuses. Neither this interruption nor the old model repeated by the manager dislodges PLAYER's P141 objection. Coney's lighter upward conditional accepts the shortage as a premise. She separates deeper bonds, the future and a name with fresh breaths. She pairs today's need and today's births, then clips gathering and raising into beats before stressing 今. Reused poses can serve several functions. The best evidence for a changed criterion comes in PLAYER's own turn.
+
+### AV-0225 · Whose title is it
+
+P109,127–128,150–162,176,190. At P109 the title goes to the incumbent. The assisting job he assigns to Coney is distinct from the studio headship he assigns to PLAYER. On 1=2 her lifted pledge lands on the new head's title at P158. On both routes the still-labeled incumbent speaks P159, Coney uses 先代支配人 at P161 and PLAYER urges the departing man to watch the time at P176 with the familiar title. Coney's affected laugh and fly excuse at P190 address PLAYER as 支配人さん on both paths. No single irreversible relabeling of every speaker field occurs. AV-0210's route distinction concerns the exchange before rejoining.
+
+### AV-0226 · What the picture tells us about the device
+
+P161–179. From Coney's mock courtesy to the incumbent's laugh broken by an alarmed “no,” time changes hands. She watches his departure after he watched her arrival. PLAYER takes over the reminder at P176. A breathless announcement, three separate bursts ending in an imperative and an objection to throwing put the device in issue. The first inset shows the familiar handset between figures now spread to the sides. The brighter emblem comes with the chuckled and needlessly full technical explanation at P168. It remains through the later claim of exceptional pedigree, the objection about popularization and three dry clicks followed by the twice-emphatic 中身. The second picture identifies the class before the exception is claimed. No particular contents are exposed.
+
+### AV-0227 · Who hears the pledge
+
+P108–112,161,178–185. Farewell in the plural, then the plane inset on the right where the departing figure had been. PLAYER says he has gone. Coney is now alone at center. She laughs softly, takes a breath, stretches the observation that he has not changed and gives おっちゃん its own space before the rising assurance. The subsequent dismissal jumps in pitch and tempo. Hear that against the P109 apology to his face, the predecessor title and the exaggeratedly formal denial at P185. Familiarity has several independent supports. We have no response from him and only a written question mark from PLAYER. No independent boarding, hearing, kinship, exclusive agency or private channel follows.
+
+### AV-0228 · Something important
+
+P107,122–126,174–175,183–194. PLAYER recalls the seniority endorsement, challenges the newcomer claim and approaches the same printed fragment the manager twice failed to finish. A shouted chop, written hurt, the fly excuse and the later report of a blow provide the control for AV-0211. Coney's quick doubled dismissal seizes the term 重要. Her voice gives gathering idols the stress, checks agreement and runs into a buoyant slang invitation. The P144/P147 starry face returns, now centered alone in the office. The pair do not leave it within this episode.
+
+### REV-0057 · REVISE · CL-B0001-001
+
+Keep REV-0046's strengthened beginning after an ending. Narrow the old “final scouting action” to the invitation at P194. The crowd can hear the opening of this very show. The second sense comes from the reordering of the six at P15–27, PLAYER's own reassessment before the choice and the prospect of new work, AV-0219, AV-0224 and AV-0228. High as a local framing argument. No recruitment result enters EV-B0001-006.
+
+### REV-0058 · STRENGTHEN · CL-B0001-002
+
+Keep the distinction between renewal and replication at the level of the proposed standard. AV-0224 supplies a close comparison. The manager's reminder of the admired example elicits another objection. Coney's proposal to take the present as a criterion elicits P148–149 self-questioning even before any answer is demanded by the menu. The inherited name pattern and job description keep rebranding possible. Require practice for a stronger claim. Preserve EV-B0001-005 and the separate later test in REV-0003.
+
+### REV-0059 · PRESERVE · CL-B0001-003 after REV-0048
+
+High for different articulations within an imposed appointment. AV-0210, AV-0221 and AV-0225 distinguish plenty “if it is love alone” from a lack of confidence, then an effort tried without a method. A shared destination can serve a tutorial. It cannot turn P153 into a promise to try. Both routes reach the charge, joint response and eventual address by title. EV-B0001-003 and EV-B0001-005 retain the common institutional outcome.
+
+### REV-0060 · PRESERVE · CL-B0001-004
+
+Remove the potentially generic office art. The poor answer on viewing, lack of material, agreement on underuse and empty roster still hold at P44–56,85–86. AV-0221–AV-0222 give the adverse report a reception. Laughter may deflect a demand for a remedy. Operational scarcity is well supported. Read the relational diagnosis as an interpretation of the proposed remedy, at medium confidence. A furnished office looks intact. Its equipment, value and balance sheet were never tested. Apply to WORLD-0001 and UNIT-0002 at this interval.
+
+### REV-0061 · REVISE · CL-B0001-005
+
+Replace a known grade hierarchy with differentiated offices and demonstrable practical initiative. The man declares the succession and assigns support. He endorses Coney's excellence and relative industry tenure. Her power to block disclosure, change the criterion and select the next subject survives removal of the endorsement. The contested “higher management” explains his trip in his account, with no demonstrated appointment authority for an unseen body. AV-0220, AV-0223–AV-0225 and AV-0228. High for the work division and control of the conversation. No grade, sole command or verified résumé for REL-0001–REL-0006.
+
+### REV-0062 · STRENGTHEN · CL-B0001-006
+
+Beyond the textual differentiation, AV-0220–AV-0224 and AV-0227 show the incumbent varying between proclamation, stammer and lowered quotation, and Coney between familiar apology, warning, pressure and an aside. Keep REV-0049's contact limits. The two joint credits cannot extend heard evidence to PLAYER's solo register. High within this exchange for those local contrasts. Broad comedy survives as a rival to lasting character traits. Test ordinary turns under other recipients and stakes before extending CHAR-0001–CHAR-0003.
+
+### REV-0063 · PRESERVE · CL-B0001-007 after REV-0047
+
+At medium-high confidence the audience receives a preview juxtaposed with a vacant studio. A title advertisement can do this too. Read “final ensemble” as a late image of an ensemble. The last sampled image shows the horn alone. P40–42 attest repeated viewing without identifying the entire P13 montage as PLAYER's recording. KNOW-0004 states a limit on evidenced access. It cannot prove ignorance. No future roster, transfer or exact in-world interval follows from AV-0209 or AV-0219.
+
+### REV-0064 · OPEN · CL-B0001-008
+
+Retain the weak three-way hypothesis as a question. PLAYER's P105–107 suspicion and P121–123 correction give the human half of the P174 comparison a strong local parallel. A gag that sidesteps a chronology objection can carry that ordinary advice. P142–147 argue through present need, time and bonds. They do not invoke inner contents as a selection test. AV-0224 and AV-0226. Keep the local echo separate from PRED-0002. Seek an explicit decision about recruitment made on that criterion before carrying the larger connection into a synthesis.
+
+### REV-0065 · PRESERVE · CL-B0001-009
+
+On 1=2 only, the offered effort receives a personally addressed undertaking of help. “Earns” means eliciting that response in sequence. P128 has already assigned assistance, P155 demands better wording and P190 uses the title even on 1=1. Compliance is a live rival to free negotiation. AV-0210 and AV-0225. High for the immediate exchange. REL-0003 and REL-0004 remain distinct.
+
+### REV-0066 · REVISE · B0001 §1.3–1.4 and EDGE-0001
+
+P10 names the last live. P40 calls what PLAYER has been watching the breakup concert video. At P51 “two years ago” dates the dissolution in the first manager's account. P97 gives the office year. Keep the close connection and BEFORE order. Withhold an exact interval from performance to office at this horizon. The old E04 locator and §3.1 scene-time row are more precise than §1.3. The later date evidence in EDGE-0232 retains its own horizon. EV-B0001-001 and EV-B0001-002 stand. At P91–96 embarrassment and complaints support workplace familiarity without independent savings figures or an observed scouting record. AV-0219–AV-0223.
+
+### REV-0067 · REVISE · B0001 §1.4 and §3.1 on Coney
+
+Coney gives the train excuse at P109. The first manager's P110 fatigue question presupposes a return to the country after an interval. Her P111 confidence addresses fatigue. Plausible shared context survives, with no personal travel report by Coney, itinerary, timing beyond the exchange or duration of residence. His P122 endorsement likewise has an owner. She invokes a pact at P115. Suppression is well established even though the missing completion, prior meeting and specific identity are three different questions. Apply AV-0223, AV-0211 and REV-0049 to EV-B0001-004, KNOW-0003, REL-0005 and REL-0006. The original prediction remains sealed.
+
+### REV-0068 · REVISE · B0001 §1.4, §1.6 and §2.4 on correction and contents
+
+Change “invents” in EV-B0001-003 to an appeal to higher authority disputed by PLAYER at P72–73. A transparent excuse is a strong comic reading. The employee has also treated a negated word as a confession at P88–89 by the time the device is passed on. At P173 PLAYER tentatively dates widespread adoption. That leaves an older example logically possible. The manager calls this device extraordinary and invokes the importance of the inside for people and devices. Special contents are an implication, never an express description or observed property. Keep the strongly supported throw and handover from the order, protest and recognition at P165–167. No flight path or catch is pictured. Amend EV-B0001-006 and WORLD-0003 accordingly. AV-0222 and AV-0226. THREAD-0003 and the separate REV-0004 remain open on physical identity and function.
+
+### REV-0069 · REVISE · B0001 §1.6 on reception
+
+Read “in private” as an apparent aside. Coney's P180 assurance after the man's departure has neither a stated sole agent nor a demonstrated recipient. The employee's P181 question mark can register something without establishing hearing or comprehension. P107 already supplies another reason to ask about meeting. Coney denies a previous meeting at P185. Being a newcomer in a job can coexist with industry seniority. PLAYER suspects losing a thought after a blow. A durable erasure and the contents of that thought remain unknown. What the last exchange demonstrably achieves is a change of topic. AV-0227–AV-0228. Preserve EV-B0001-006 and EDGE-0003 as recruitment direction only. Apply the narrower reception to KNOW-0003 and REL-0005–REL-0006.
+
+### Additional findings for the prologue
+
+| Claim | Class and confidence | Formulation | Evidence, rival and next test |
+| --- | --- | --- | --- |
+| `CL-B0001-010` | `BOUNDED_INFERENCE` · D1 · high locally | **The second “you” finds the employee the first one missed.** An explanation to a supposed newcomer becomes an appointment the familiar hearer cannot treat as someone else's business. | AV-0220, P35–40,76–84,136–138. A catchphrase accounts for the repetition. The incompatible replies establish different uses. Check who may answer or refuse in each later address. |
+| `CL-B0001-011` | `BOUNDED_INFERENCE` · D1 · high for the pairing | **PLAYER's partner in a joint response changes.** The first pair share the bad result but part over laughter. The second share a rallying reply to a request made to both. | AV-0221, P44–50,159–161. A single actor can fill a comic beat. The labels and subsequent replies still change the partnership. Separate independent lines or production evidence would be needed to count voices. |
+| `CL-B0001-012` | `BOUNDED_INFERENCE` · D1 · high for presentation | **The HoloCom illustration answers the easier question.** Its first conspicuous emblem accompanies the name of a kind of device PLAYER knows. It stays while its owner's claim to an extraordinary example goes untested. | AV-0226, P166–176. Ordinary interface illustration explains the change. A unique display or explicit identification of contents could distinguish this unit. Keep the tutorial and the pedigree apart. |
+| `CL-B0001-013` | `THEMATIC_INTERPRETATION` · D1 · medium-high locally | **Coney gets to define what matters next.** PLAYER has lost something “important.” Her reply keeps the word and supplies it with another object, gathering idols. Deflection and direction succeed in the same turn. | AV-0228, P183–194. Routine tutorial transition is plausible. It does not explain away the lexical handoff. Test who can reopen an interrupted inquiry before attributing durable control, a planned diversion or a particular forgotten fact. |
 <!-- T7S CLAIM EVIDENCE PAYLOAD END -->

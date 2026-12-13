@@ -4,7 +4,7 @@
   "artifact_type": "logical_claim_evidence_ledger_manifest",
   "series": "Tokyo 7th Sisters",
   "generation": "V1",
-  "version": "1.33",
+  "version": "1.34",
   "status": "canonical",
   "supersedes": [],
   "superseded_by": [],
@@ -18,10 +18,10 @@
   "last_source_high_water": "T7S_B0260",
   "owner": {
     "path": "03 Longitudinal Ledgers/T7S_CLAIM_AND_EVIDENCE_LEDGER.md",
-    "physical_bytes": 117606,
-    "physical_sha256": "5c8a3f970bd51c1228973f6f730ed639de4c59879a39f992adadd763041a196f",
-    "logical_prefix_bytes": 30902,
-    "logical_prefix_sha256": "7ac9e06d769e4bfb9e1f20e9d8c1796c1e1f48b93bdc81912186601727cc905f",
+    "physical_bytes": 122038,
+    "physical_sha256": "7180d159bc483b0b550b4dad768f14babfb59a4a9f7564a584eccd9eab4ba44d",
+    "logical_prefix_bytes": 30951,
+    "logical_prefix_sha256": "40066f4af0eb86c56a420c6570fac4b859c17f6997dc735826327323dcf48a28",
     "route_marker": "<!-- T7S CLAIM EVIDENCE COMPONENT ROUTES -->"
   },
   "parts": [
@@ -163,11 +163,11 @@
     {
       "path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
       "artifact_id": "T7S_CLAIM_EVIDENCE_COMPONENT_010",
-      "physical_bytes": 383072,
-      "physical_sha256": "ba013a5e355e108e3c2a8ae9bfe0e42a221112a629ce1e7af242b74c0e556b67",
+      "physical_bytes": 401553,
+      "physical_sha256": "5ea4707cae357d8f8d4b16941238b7da35365b0d4bb959869a3e46660adf276f",
       "payload_offset_bytes": 726,
-      "payload_bytes": 382306,
-      "payload_sha256": "8e504033f19245af770b8d2e6d42c5ded6af66c77c14b6f3313403263401b21b",
+      "payload_bytes": 400787,
+      "payload_sha256": "0e0fdd84f5afc10709383fc3b6f475d7a55df1856fcbf88f9ca2dc5cb2114345",
       "first_heading": "## B0259 bounded analytical claims and recoverable audiovisual obligations",
       "authority": "Canonical delegated component of one logical claim ledger; no duplicated owner or independent interpretation",
       "payload_terminator": "<!-- T7S CLAIM EVIDENCE PAYLOAD END -->",
@@ -177,8 +177,8 @@
     }
   ],
   "parts_count": 10,
-  "logical_bytes": 3999807,
-  "logical_sha256": "2683d50e5d9fc026e5e78dc733056cd2cafddaf3d95b0670007b5fe540b21fe9",
+  "logical_bytes": 4018337,
+  "logical_sha256": "fa433ea7e63cecd68580f5870e1097cd206e4fec103bf529b9160f21b992f09e",
   "heading_routes": [
     {
       "original_anchor": "current-claims",
@@ -2867,6 +2867,156 @@
       "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
       "component_anchor": "new-findings-for-later-tests",
       "heading": "New findings for later tests"
+    },
+    {
+      "original_anchor": "what-changes-hands-in-the-prologue",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "what-changes-hands-in-the-prologue",
+      "heading": "What changes hands in the prologue"
+    },
+    {
+      "original_anchor": "av-0219--from-calling-out-to-calling-the-roll",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0219--from-calling-out-to-calling-the-roll",
+      "heading": "AV-0219 · From calling out to calling the roll"
+    },
+    {
+      "original_anchor": "av-0220--who-is-meant-by-you",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0220--who-is-meant-by-you",
+      "heading": "AV-0220 · Who is meant by “you”"
+    },
+    {
+      "original_anchor": "av-0221--two-pairs-two-sounds",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0221--two-pairs-two-sounds",
+      "heading": "AV-0221 · Two pairs, two sounds"
+    },
+    {
+      "original_anchor": "av-0222--a-pitch-interrupted-by-its-own-punch-line",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0222--a-pitch-interrupted-by-its-own-punch-line",
+      "heading": "AV-0222 · A pitch interrupted by its own punch line"
+    },
+    {
+      "original_anchor": "av-0223--joining-a-conversation-before-being-introduced",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0223--joining-a-conversation-before-being-introduced",
+      "heading": "AV-0223 · Joining a conversation before being introduced"
+    },
+    {
+      "original_anchor": "av-0224--two-answers-to-the-same-absence",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0224--two-answers-to-the-same-absence",
+      "heading": "AV-0224 · Two answers to the same absence"
+    },
+    {
+      "original_anchor": "av-0225--whose-title-is-it",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0225--whose-title-is-it",
+      "heading": "AV-0225 · Whose title is it"
+    },
+    {
+      "original_anchor": "av-0226--what-the-picture-tells-us-about-the-device",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0226--what-the-picture-tells-us-about-the-device",
+      "heading": "AV-0226 · What the picture tells us about the device"
+    },
+    {
+      "original_anchor": "av-0227--who-hears-the-pledge",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0227--who-hears-the-pledge",
+      "heading": "AV-0227 · Who hears the pledge"
+    },
+    {
+      "original_anchor": "av-0228--something-important",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "av-0228--something-important",
+      "heading": "AV-0228 · Something important"
+    },
+    {
+      "original_anchor": "rev-0057--revise--cl-b0001-001",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0057--revise--cl-b0001-001",
+      "heading": "REV-0057 · REVISE · CL-B0001-001"
+    },
+    {
+      "original_anchor": "rev-0058--strengthen--cl-b0001-002",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0058--strengthen--cl-b0001-002",
+      "heading": "REV-0058 · STRENGTHEN · CL-B0001-002"
+    },
+    {
+      "original_anchor": "rev-0059--preserve--cl-b0001-003-after-rev-0048",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0059--preserve--cl-b0001-003-after-rev-0048",
+      "heading": "REV-0059 · PRESERVE · CL-B0001-003 after REV-0048"
+    },
+    {
+      "original_anchor": "rev-0060--preserve--cl-b0001-004",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0060--preserve--cl-b0001-004",
+      "heading": "REV-0060 · PRESERVE · CL-B0001-004"
+    },
+    {
+      "original_anchor": "rev-0061--revise--cl-b0001-005",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0061--revise--cl-b0001-005",
+      "heading": "REV-0061 · REVISE · CL-B0001-005"
+    },
+    {
+      "original_anchor": "rev-0062--strengthen--cl-b0001-006",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0062--strengthen--cl-b0001-006",
+      "heading": "REV-0062 · STRENGTHEN · CL-B0001-006"
+    },
+    {
+      "original_anchor": "rev-0063--preserve--cl-b0001-007-after-rev-0047",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0063--preserve--cl-b0001-007-after-rev-0047",
+      "heading": "REV-0063 · PRESERVE · CL-B0001-007 after REV-0047"
+    },
+    {
+      "original_anchor": "rev-0064--open--cl-b0001-008",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0064--open--cl-b0001-008",
+      "heading": "REV-0064 · OPEN · CL-B0001-008"
+    },
+    {
+      "original_anchor": "rev-0065--preserve--cl-b0001-009",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0065--preserve--cl-b0001-009",
+      "heading": "REV-0065 · PRESERVE · CL-B0001-009"
+    },
+    {
+      "original_anchor": "rev-0066--revise--b0001-1314-and-edge-0001",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0066--revise--b0001-1314-and-edge-0001",
+      "heading": "REV-0066 · REVISE · B0001 §1.3–1.4 and EDGE-0001"
+    },
+    {
+      "original_anchor": "rev-0067--revise--b0001-14-and-31-on-coney",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0067--revise--b0001-14-and-31-on-coney",
+      "heading": "REV-0067 · REVISE · B0001 §1.4 and §3.1 on Coney"
+    },
+    {
+      "original_anchor": "rev-0068--revise--b0001-14-16-and-24-on-correction-and-contents",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0068--revise--b0001-14-16-and-24-on-correction-and-contents",
+      "heading": "REV-0068 · REVISE · B0001 §1.4, §1.6 and §2.4 on correction and contents"
+    },
+    {
+      "original_anchor": "rev-0069--revise--b0001-16-on-reception",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "rev-0069--revise--b0001-16-on-reception",
+      "heading": "REV-0069 · REVISE · B0001 §1.6 on reception"
+    },
+    {
+      "original_anchor": "additional-findings-for-the-prologue",
+      "component_path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
+      "component_anchor": "additional-findings-for-the-prologue",
+      "heading": "Additional findings for the prologue"
     }
   ],
   "storage_transition": {
@@ -2891,11 +3041,11 @@
   "latest_logical_append": {
     "source_high_water": "T7S_B0260",
     "date": "2026-12-13",
-    "logical_before_sha256": "0f88e1c8a77cd90f795e9b6f5e97f6566836a689fb2dc278f52e9e8eaf1f59e2",
-    "logical_after_sha256": "2683d50e5d9fc026e5e78dc733056cd2cafddaf3d95b0670007b5fe540b21fe9",
-    "addition_bytes": 16176,
-    "addition_sha256": "0a0952181a1e0c4cf048f4cf2c4cbd9f029753e50e0520a72c4baa92cbfd5150",
-    "unchanged_older_body_sha256": "002d1d846d484c6fdc7c3ff9c02f8fe56c0fe252a13e85b4b0269ab7951aaae5",
+    "logical_before_sha256": "2683d50e5d9fc026e5e78dc733056cd2cafddaf3d95b0670007b5fe540b21fe9",
+    "logical_after_sha256": "fa433ea7e63cecd68580f5870e1097cd206e4fec103bf529b9160f21b992f09e",
+    "addition_bytes": 18481,
+    "addition_sha256": "b6a58321ee28d43fd2cd9fe1902c7931090df9beb6006b4e85fa8ea84908a7ba",
+    "unchanged_older_body_sha256": "c0d1f3450c349dc2b40126a45769afa3d4c306ddefcdfa28612cb09c78fa0eb9",
     "active_component": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_COMPONENT_010.md",
     "sealed_older_components_byte_exact": true
   },
