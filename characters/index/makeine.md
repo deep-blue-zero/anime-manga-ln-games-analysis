@@ -618,6 +618,30 @@ Reviewed analysis subjects in the `makeine` namespace of the [Character Analysis
   - [`novel-boundary-monograph` — Tsukinoki Koto novel-boundary character monograph (V01–BW_V09)](../../series/makeine/characters/tsukinoki-koto/MAKEINE_TSUKINOKI_KOTO_NOVEL_V09_CHARACTER_MONOGRAPH.md)
   - [`relationship-ledger` — Makeine directed relationship ledger: Tsukinoki Koto's directed relationship records (V01–BW_V08_5)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md)
 
+#### Subject: Makeine television anime
+
+- Analysis subject ID: `makeine:tsukinoki-koto@anime`
+- Series: `makeine`
+- Continuity: `makeine-anime`
+- Incarnation: `television-anime`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `anime-s01-e01-e11`: ANIME EPISODE S01E01–S01E11 (inclusive); continuity `makeine-anime`
+- Reviewed current evidence:
+  - [`anime-s01-character-state-ledger` — Makeine character state ledger, anime-native stream: Tsukinoki Koto's per-episode state records (S01E01–S01E11)](../../series/makeine/ledgers/MAKEINE_CHARACTER_STATE_LEDGER.md#anime-native-character-state-stream-anime--mk-anime-s01-run-01)
+  - [`anime-s01-claim-ledger` — Makeine claim and disclosure ledger, anime-native stream: interpretive claims about Tsukinoki Koto (MK-CL-000168–MK-CL-000273, S01E01–S01E12)](../../series/makeine/ledgers/MAKEINE_CLAIM_AND_DISCLOSURE_LEDGER.md#anime-native-claim--prospective-prediction-stream-anime--mk-anime-s01-run-01)
+  - [`anime-s01-psychology-synthesis` — Makeine anime S01 character psychology and directed relationships synthesis: Tsukinoki Koto in the supporting-cast portraits (§3)](../../series/makeine/synthesis/MAKEINE_ANIME_S01_DIRECTED_RELATIONSHIPS_AND_CHARACTER_PSYCHOLOGY_SYNTHESIS.md#3-supporting-peers-siblings-student-council--adult-portraits-17-named-cast--%E6%AA%B8%E6%AA%AC%E3%81%AE%E7%A5%96%E6%AF%8D)
+  - [`anime-s01-relationship-ledger` — Makeine directed relationship ledger, anime-native stream: Tsukinoki Koto's directed records (MK-REL-152–MK-REL-246)](../../series/makeine/ledgers/MAKEINE_RELATIONSHIP_LEDGER.md#anime-native-directed-relationship-stream-anime--mk-anime-s01-run-01)
+  - [`anime-s01e01-deep-reading` — Makeine anime S01E01 deep reading: Tsukinoki Koto in the S01E01 character profiles (§6.1)](../../series/makeine/readings/anime/MAKEINE_S01_E01_DEEP_READING.md#6-characterization--directed-interpersonal-relationships-s01e01-horizon-only)
+  - [`anime-s01e02-deep-reading` — Makeine anime S01E02 deep reading: Tsukinoki Koto in the S01E02 character profiles (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E02_DEEP_READING.md#6-characterization--directed-interpersonal-relationships-s01e02-delta)
+  - [`anime-s01e03-deep-reading` — Makeine anime S01E03 deep reading: Tsukinoki Koto in the S01E03 character profiles (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E03_DEEP_READING.md#6-character-psychology--directed-interpersonal-relationships)
+  - [`anime-s01e04-deep-reading` — Makeine anime S01E04 deep reading: Tsukinoki Koto in the S01E04 character profiles (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E04_DEEP_READING.md#6-character-psychology--directed-interpersonal-relationships)
+  - [`anime-s01e06-deep-reading` — Makeine anime S01E06 deep reading: Tsukinoki Koto in the S01E06 character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E06_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+  - [`anime-s01e10-deep-reading` — Makeine anime S01E10 deep reading: Tsukinoki Koto in the S01E10 character updates (§6.1) and directed relationship deltas (§6.2)](../../series/makeine/readings/anime/MAKEINE_S01_E10_DEEP_READING.md#6-character-psychology-directional-relationships--competing-explanations)
+
 <a id="yakishio-lemon"></a>
 
 ### Yakishio Lemon
