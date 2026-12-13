@@ -32,14 +32,14 @@ For a quotation start with the [Japanese index](../06%20Evidence%20and%20Indexes
 |---|---|---|
 | 00:00–02:03 | §4.1 | Transport and the first statement of refusal |
 | 03:35–06:42 | §4.2 | Locked out, assistance and the call home |
-| 06:42–09:46 | §4.3 | Recognizing 空の箱 and its singer |
+| 06:42–09:46 | §4.3 | Recognizing 空の箱 and its singer. Kyoko and the drummer dispute the pitch at 08:52–09:06, T01 |
 | 09:46–14:20 | §4.4 | Kawasaki, food, a ticket and the weight of a guitar |
 | 14:20–15:25 | §4.5 | The cost of continuing and an argument over ability |
 | 15:25–16:56 | §4.6 | Shared housing, rent, judgment of a stranger |
 | 16:56–18:33 | §4.7 | Momoka follows and retracts her judgment |
 | 18:33–19:18 | §4.8 | Karaoke, the singer’s last song and Nina’s theme |
 | 19:18–21:41 | §4.9 | The note, the gift and pursuit. Carry the request through 21:55, Q01-01 |
-| 21:41–23:19 | §4.10 | Middle finger, completed invitation and answer. Street sound falls away at 21:58.96, Q01-02 |
+| 21:41–23:19 | §4.10 | Middle finger, completed invitation and answer. Street sound falls away at 21:58.96. Four visible players at 22:02, Q01-02 and T01 |
 
 **Check windows** · Q01-01 21:29.270–21:54.720 · Q01-02 21:53.970–22:45.520
 
@@ -196,14 +196,14 @@ For a quotation start with the [Japanese index](../06%20Evidence%20and%20Indexes
 | 11:25–12:09 | §4.11 | Tomo’s terms for staying |
 | 12:13–13:04 | §4.12 | Title call, school music and prescribed handshake, Q08-07 |
 | 13:09–13:28 | §4.13 | An interpretation of conflict by Rupa |
-| 13:34–15:32 | §4.14 | Hina’s version and Momoka’s account of survival |
+| 13:34–15:32 | §4.14 | Hina’s version, Momoka’s account of survival and likely contact with Nana at 15:10–17, T02 |
 | 15:33–16:12 | §4.15 | The earlier self Momoka wants to keep |
 | 16:23–17:03 | §4.16 | Nina’s slap and refusal to be a memory. School to older recording around 17:05, Q08-06 |
 | 17:19–18:14 | §4.17 | Nina’s evidence that the song reached someone |
 | 18:23–19:10 | §4.18 | Nana calls first. Vehicle stop, wheel and horn, Q08-03 |
 | 19:25–20:38 | §4.19 | The three old friends address Momoka, then the challenge |
 | 20:44–20:50 | §4.20 | Hina’s public denial |
-| 20:53–21:25 | §4.21 | Nina names a confession. Recorded Momoka and a turn at the dashboard, Q08-04 |
+| 20:53–21:25 | §4.21 | Nina names a confession. Recorded Momoka and a turn at the dashboard, Q08-04 and T03 |
 | 21:48–22:08 | §4.22 | The others look on |
 
 **Check windows** · Q08-01 05:31.950–05:47.590 · Q08-02 10:51.970–11:20.710 · Q08-03 18:23.090–19:22.800 · Q08-04 20:53.000–21:25.610 · Q08-05 09:37.500–09:46.950 and comparison at 16:15.960 · Q08-06 16:53.000–17:15.000 · Q08-07 12:10.9–12:12.3 and 12:33–12:38
@@ -215,7 +215,7 @@ For a quotation start with the [Japanese index](../06%20Evidence%20and%20Indexes
 | Time | Reading | What to find |
 |---|---|---|
 | 00:00–00:44 | §4.1 | The unsatisfactory song |
-| 00:44–01:08 | §4.2 | Memory and the earlier withdrawal notices |
+| 00:44–01:08 | §4.2 | Tomo, Mana and Anzu on the phone display, Rupa in the chat. Pulse at 00:52.816, T04 |
 | 02:34–02:59 | §4.3 | Rupa asks about an unspoken objection |
 | 02:59–05:23 | §4.4 | Cooling failure and the visitor |
 | 05:23–06:20 | §4.5 | Cards, withdrawal and an unwelcome silence |
@@ -289,7 +289,7 @@ For a quotation start with the [Japanese index](../06%20Evidence%20and%20Indexes
 | 06:26–07:18 | §4.6 | Subaru’s denial before the scene change, Q11-01 |
 | 06:35–07:18 | §4.7 | Rupa and Tomo on the living, the dead and thanks, Q11-04 |
 | 07:19–07:50 | §4.8 | Different reasons to sing |
-| 07:52–10:17 | §4.9 | The posted image, Mine and Kyoko |
+| 07:52–10:17 | §4.9 | The posted image, Mine and Kyoko. Compare the street players in E01, T01 |
 | 10:43–12:16 | §4.10 | Subaru on writing to Tendo, choosing the band and a teasing retraction |
 | 12:19–13:40 | §4.12 | Diamond Dust’s introduction and Hina at school |
 | 14:02–15:03 | §4.13 | Cycle Of Sorrow. Also inspect 15:12–16:00 for introductions and the rivals’ appraisal |
@@ -314,7 +314,7 @@ For a quotation start with the [Japanese index](../06%20Evidence%20and%20Indexes
 | 00:00–04:36 | Putting a price | Photo shoot, contract, salary and the four repetitions of the rival name, Q12-01 |
 | 04:37–07:57 | History inside the job | The last shift, pumpkin, cabbage and the title idea, Q12-02 |
 | 08:00–11:30 | Production history | Names, provisional lyrics, train, practice, studio time and the engineer inviting another listen, Q12-02/03 |
-| 11:32–15:23 | Competition | Citta, ticket and attendance measures, Nina on Hina, 2–3 vote and Miura’s uncertainty, Q12-04 |
+| 11:32–15:23 | Competition | Citta, ticket and attendance measures, Nina on Hina, votes called by Momoka then Subaru, Miura’s uncertainty, Q12-04 and T07 |
 | 15:24–17:21 | Reopening | Rupa tries a bass figure, Nina objects and later reopens the show decision, Q12-05 |
 | 17:25–19:54 | Shrine | Fear, two little fingers, five people and the wish to win, Q12-06 |
 | 19:55–22:10 | Three audiences | Engineer’s taste, agency prediction and 103 on the display, Q12-07 |
@@ -335,13 +335,32 @@ For a quotation start with the [Japanese index](../06%20Evidence%20and%20Indexes
 | 11:39–13:15 | School and steps | Bandages, thorns, third girl, Tomo’s judgment, embrace and conclusion, Q13-01/03 |
 | 13:15–14:56 | Agency | Request to leave, expenses, group and individual bows, Miura’s commitment, Q13-04 |
 | 14:57–16:14 | Departure | Nakata’s condition, oath and city, Q13-04/05 |
-| 16:16–17:43 | Sparse room | Acknowledging the loss, comments, Nina asks to play, Q13-05 |
+| 16:16–17:43 | Sparse room | Acknowledging the loss, comments, dressing-room flowers, Nina asks to play, Q13-05 and T06 |
 | 17:49–18:25 | Notes | Nina reads directions, four colleagues develop the game comparison, Q13-06 |
 | 18:43–20:32 | Address | Stall and thanks, microphone accident, rivalry, going to help and Hina as listener, Q13-07 |
-| 20:32–22:15 | Performance | 運命の華, historical images, wordless shout, stop, cheers, white lettering, Q13-08 |
-| 22:15–23:40 | Illustrated ending | Red on white, shared panels, phone change and final transition, Q13-09 |
+| 20:32–22:15 | Performance | 運命の華, Rupa’s photograph, microphones, lines of color, changing faces, balcony, shout, stop, cheers, white lettering, Q13-08 and T06/10 |
+| 22:15–23:40 | Illustrated ending | Red on white, shared panels, phone change, silence at 23:39.585 and black at 23:40.169, Q13-09 and T05/09 |
 
 **Check windows** · Q13-01 00:04–01:15 and 11:41–12:39 · Q13-02 02:55–04:59 and 06:18–08:27 · Q13-03 09:36–11:29 and 12:41–13:13 · Q13-04 13:33–15:26 · Q13-05 15:40–17:43 · Q13-06 17:49–18:22 · Q13-07 18:43–20:32 · Q13-08 20:28–22:17 · Q13-09 22:15–23:40
+
+## Routes across episodes
+
+Use [the comparison tests](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) T01–11 for later corrections. The scene rows above lead to the original readings. The following cross-episode comparisons may start or stop within those windows.
+
+| Search for | Source route |
+|---|---|
+| The low pulse | E01 06:01.949 and 16:37, E02 07:19.395 and 16:52.433, **E09 00:52.816**, E10 11:38.913 and 12:06.935, E13 04:25.494 and 04:44.081. Six seconds each for the T04 comparison. |
+| Narrowing and silence | E04 21:47, E09 12:03–17, E11 23:31–34, E13 18:31–33, 20:01–12 and 23:39–41. T05 distinguishes signal level from channel difference. |
+| A name, a vote, a wish | Miura at E10 00:41 and 02:51–03:04, Momoka at 03:17–39, E12 02:32, 06:21, 13:58–14:09, 18:02, 19:46.72, E13 10:40–11:12. T07–08. |
+| Which episodes have the illustrated close | Compare E02, 04, 06, 08, 09, 10, 12 at 22:35 with E13 22:40. For early credits see E01 21:12, E03 20:34, E05 20:22, E07 20:32 and E11 16:53. T09. |
+| A shared place on screen | E13 21:24, 21:29–34 and 21:39–41. Compare E06 20:41 and E11 21:05. T10. |
+| Similar marks | E02 19:35.4, E11 15:40.5 and E13 08:20.9 for hands. E12 17:39.63 and E13 13:19 for the patch. E12 08:49 and E13 20:50–56 for the draft. T11. |
+| A visible listener and a speaking colleague | E08 06:00–05, 19:55.73–58.69 and E09 00:29–01:05. Compare E01 21:08–17 with E13 20:28–33. T12. |
+| Taste, profile and spectators | E02 08:44, 16:10, 21:54, E03 18:26, E06 12:06, E12 02:40, 07:17–33 and E13 16:22.5. T13. |
+| Two cards and a ticket | E01 10:22–27 and 12:05, E03 18:50–19:13 and E05 05:49–06:09. T14. |
+| Objects to read twice | E02 21:34–42, E03 01:01, E08 10:06.77, E11 07:43, E13 01:17 and 05:39.3 for the fixture. E10 13:16.13, 13:38–54 and 16:40–17:09 for the apology. T15. |
+| Brief physical jokes | E02 21:45.68–46.63, E04 08:42–48, E05 17:21–35. T16. |
+| Who understands the festival test | E10 03:11–17, 03:40.4, 03:49–04:12, 04:19–32. The first speaker after the cut and the person under the business card are different. T17. |
 
 ## Source fingerprints
 

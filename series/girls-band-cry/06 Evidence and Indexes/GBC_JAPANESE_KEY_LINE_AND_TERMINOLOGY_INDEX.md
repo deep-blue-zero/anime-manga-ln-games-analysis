@@ -157,7 +157,7 @@ For a disputed form, find the cue in the bundle dialogue index, compare the Japa
 | 363 · 17:19.070 | 生きようと思った人間も | The listener supplies a consequence of the song. Compare E10 297–309. |
 | 380 · 18:12.660 | 私で逃げるな | A command against using the speaker as a means of escape. Keep the instrumental で. |
 | 408 · 19:33.080 | 私たち 後悔してない | Diamond Dust asserts absence of regret now. The vindication in 410 is projected. |
-| 411 · 19:40.380 | 絶対 生き残ってやる | Survival becomes an act of defiance. Compare Nakata’s conditional invitation at E13 354. |
+| 411 · 19:40.380 | 絶対 生き残ってやる | Nana makes survival an act of defiance (AT-X alignment and T02). Compare Nakata’s conditional invitation at E13 354. |
 | 413 · 19:47.180 | 私たちが正しかった | Nina claims a future right to speak of the group’s past. Distinguish the first-person plurals across 408–414. |
 | 434 · 20:48.610 | 知らない子です | A repudiation of familiarity. E13 supplies the lost shared reference. |
 | 440 · 21:01.920 | 桃香さんが好きです | Nina’s やっぱり marks a return to something said before. See E05 342. |
@@ -184,9 +184,9 @@ For a disputed form, find the cue in the bundle dialogue index, compare the Japa
 
 | Cue · Blu-ray in | Japanese fragment | Force in this exchange |
 |---|---|---|
-| 63 · 03:02.420 | ミウラは | Speaking under the professional name makes space for a declaration of personal admiration. |
+| 63 · 03:02.420 | ミウラは | Compare Miura’s わたくし at 17 and わたし at 59. She declares personal admiration under her own name, T08. |
 | 73 · 03:24.650 | 間違っているとは思ってません | Momoka declines to condemn the judgment that the old group would not make it in that form. |
-| 95 · 04:19.170 | 「私の歌」が書いた私の歌 | A person can be called “my song” and then asked to write. Read with the explicit request for lyrics at 92–93. |
+| 95 · 04:19.170 | 「私の歌」が書いた私の歌 | A person can be called “my song” and then asked to write. Read with the request at 92–93. Nina has taken up 爪痕 at 84, Momoka explains fan support at 85–88 and Subaru names the audition comparison at 89 (T17). |
 | 180 · 08:34.630 | それが最後でした | Rupa’s small closure to the story of a missed call. Compare her plain statement to Tomo at E11 144. |
 | 182 · 08:42.340 | 自分語りはうざいよね | Cue wording. Prefer Rupa’s own brighter 自分語りはうざいですよね, S10-01. The correction returns on its speaker. |
 | 235 · 11:45.190 | 保証人のところ | Nina’s father uses the guarantor’s name as a test of her actual dependence. |
@@ -231,7 +231,7 @@ For a disputed form, find the cue in the bundle dialogue index, compare the Japa
 | 195 · 07:57.430 | むしゃんよか | A regional expression of admiration after the time jump to the studio. The earlier title idea and the printed release name are separate evidence, Q12-02. |
 | 213 · 08:36.880 | 中田です | Nakata supplies his own name after Nina’s test of Momoka. Look beyond the reaction shots. |
 | 311 · 13:36.720 | 私の知ってるヒナ | Nina explicitly limits the claim to the Hina she knows, Q12-04. |
-| 320 · 13:58.830 | 多数決 | Subaru proposes majority rule. Track the separate solicitation, split and later return to individual authority. |
+| 320 · 13:58.830 | 多数決 | Subaru proposes majority rule. Momoka polls supporters (321), Subaru opponents (322). The three-to-two result is later reopened. Q12-04 and T07. |
 | 341 · 14:54.470 | 共存共栄 足の引っ張り合い | Miura places mutual prosperity next to mutual obstruction. |
 | 342 · 14:57.220 | どちらも本音で | Each can be sincere and each a public stance. The following わかりません rules out omniscience. |
 | 362 · 15:47.270 | 転調 | A proposal for a key change. A recurring higher figure is audible. Its use in the final version remains open, Q12-05. |
@@ -242,7 +242,7 @@ For a disputed form, find the cue in the bundle dialogue index, compare the Japa
 | 422 · 18:26.050 | 私たちに嘘をついてほしくありません | Nina makes an objection in the plural over Momoka’s image. Identify the speaker by voice, Q12-06. |
 | 423 · 18:32.640 | 怖いんだよ | Momoka’s short answer admits fear. The preceding accusation permits this answer and also exerts pressure. |
 | 438 · 19:19.520 | この５人で | The specific five matter to Nina’s desired future. |
-| 445 · 19:46.720 | 勝てますように | Momoka quietly wants a victory after others have specified numbers. |
+| 445 · 19:46.720 | 勝てますように | Momoka quietly wants victory after others have specified numbers. Hear わたしは against the earlier あたし in 413 (T08). |
 | 457 · 20:21.710 | 僕は好きだな | Nakata personally likes the present form. Keep 僕は when weighing the verdict. |
 | 458 · 20:24.210 | 正しく入ってる | Here correctness concerns whether the desired work is audible in what they made. |
 | 476 · 21:10.630 | 売れると信じています | Miura’s belief about selling precedes the cut to 103. A forecast is being put at risk, Q12-07. |
@@ -263,7 +263,7 @@ For a disputed form, find the cue in the bundle dialogue index, compare the Japa
 | 182 · 08:16.070 | いくらでも助けてあげる | The offer is conditional on saying she was wrong. Hina sets the price in words. |
 | 213 · 09:31.190 | 桃香さんは間違ってない | Nina revives the claim on behalf of Momoka. She invokes a song’s viability next. |
 | 221 · 09:50.040 | お前が責任取る | Momoka asks who will bear the consequences and immediately raises money. |
-| 249 · 11:08.780 | あの時の私を 否定しないで | A request to preserve the standing of an earlier self. Compare the cost of admission in 179–182. |
+| 249 · 11:08.780 | あの時の私を 否定しないで | A request to preserve the standing of an earlier self. Compare 179–182, the broken starts at 244–45 and E12 149. 私 alone gives no secure pronunciation (T08). |
 | 285 · 12:43.960 | 間違ってるわよ | Tomo can directly disagree with Nina while remaining beside her. |
 | 289 · 12:49.680 | ヒナっていう子の方が | The comparative favors Hina. The form of reference also marks distance from the girl judged more sensible. |
 | 292 · 12:56.640 | 惹かれたんだと思う | Attraction is given as Tomo’s interpretation. 293 specifies the singing voice. |
@@ -286,6 +286,10 @@ For a disputed form, find the cue in the bundle dialogue index, compare the Japa
 | 460 · 20:06.400 | 私だけの歌じゃない | The negation concerns exclusive possession. It does not cancel the earlier personal claim in E01 394. |
 | 461 · 20:08.320 | ちゃんと届いてた | Recognition that a song had already reached someone. Neither a chart statistic nor an answer from Hina is supplied. |
 | 467 · 20:26.340 | 間違ってないって | Nina promises a cry of being in the right beside 466’s refusal of defeat and 468’s invitation to witness a beginning. Hina gives no concession. |
+
+### A term on paper beside a spoken question
+
+One consequential qualification is visible in E10 at 13:16.13. In the school’s apology, 思われる puts distance between an act and the classification いじめ. The writer acknowledges delay, harm and preventability while leaving room for dispute about knowledge and responsibility. Place this beside Muneo’s 責任 at 13:39.52 and the school’s hesitation at 13:43.98 (T15). This print comparison is outside the numbered dialogue selections.
 
 ## Reproducible cue concordance
 

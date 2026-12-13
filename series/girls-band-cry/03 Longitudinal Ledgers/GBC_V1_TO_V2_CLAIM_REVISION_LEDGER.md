@@ -238,3 +238,13 @@ The [complete crosswalk](../06%20Evidence%20and%20Indexes/GBC_V1_V2_CROSSWALK.md
 - **OPEN (3)** C054, C076, C082.
 
 No whole baseline target is discarded. Three historical attributions or sequences are specifically rejected. At E12 07:51 Momoka has the title idea and at 13:34–43 Nina assesses Hina. At E11 23:01 the gate cuts to the Iseris, with the possible mother figure and the burning award nearly a minute apart (S11-01). The ED cannot confirm a lasting change in the father’s habits. Its sequence of drawings in frame 1357 does, however, strongly support Rupa displacing Nina from the passenger seat. The ledger’s E12 and E13 sections record intermediate verdicts. In particular C005 and C071 strengthen at the full boundary with the measures separated. C015 remains revised even after Q12-05 because the experiment is audible and the fate of that figure remains open.
+
+## After the independent synthesis
+
+Retain the 84 retrospective dispositions in the [crosswalk](../06%20Evidence%20and%20Indexes/GBC_V1_V2_CROSSWALK.md). These corrections refine their grounds. They are further tests of the arguments, outside the original count.
+
+* **C014 and C070–073.** T14 adds the likely ticket purchase. T17 revises the assignment in E10 §4.4. The explanation of leverage comes from Momoka, the audition comparison from Subaru. Reject concealment from the two younger musicians. T07 separates the two calls for hands. T06 and T13 add visible support without changing the sales comparison.
+* **C015 and the music claims.** T01 requires a fourth performer in the street picture. T04 extends recurrence to E09. T10 distinguishes visual routing from acoustic proof of separate parts. T11 defends continuity at a word while leaving the extent of revision unresolved.
+* **C054 and C075–084.** T02 and T12 keep an objection by Rin out of Hina’s record. T05, T06 and T09 refine the last private look, the balcony and the drawn close. The three open targets stay open. The effective force of an ending can change even when its images have appeared before.
+
+[AV findings T01–T17](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) · [Comparison and reasons](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) · [Further analysis](../05%20Full-Series%20Synthesis/GBC_FULL_SERIES_SYNTHESIS_V2.md)

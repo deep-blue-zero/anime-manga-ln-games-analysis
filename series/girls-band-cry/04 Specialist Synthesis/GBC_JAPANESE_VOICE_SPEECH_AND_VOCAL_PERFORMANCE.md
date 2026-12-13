@@ -38,6 +38,12 @@ At 21:44.7 Nina calls すばるちゃん gently. A tiny sound like a caught chuc
 
 Momoka’s changes of audience can be less spectacular. Questions stripped to 家賃は and バイトは are a way of looking after a stranger and of assuming the right to audit her at once (E01 §4.6). The expanded, civil account of what her four colleagues want when she answers an industry representative in E10 03:14–43 has a different task. It prevents admiration for the old band from becoming a term of agreement. Informal command returns at work. A short だよな can admit that Tomo is right about a song precisely at a moment when power to decide is unequal (E09 21:50–22:06). At the end of E12 the wish to win recedes in level beside the escalation of numbers around her. A voice capable of making a room obey becomes hard to hear when asked to speak of what its owner most wants (19:35–50, Q12-06).
 
+## What disappears in a single character
+
+Three people use 私 in the subtitles and give us at least three ways to hear it. Follow Miura from her card to the admission of fandom. The careful わたくし of an adult who has to explain her approach to strangers has become わたし by the time she is volunteering a preference. Within another twelve seconds she is making an announcement in her own surname. The formality returns at her appointment. When she accepts responsibility for sorting out the money after losing the band she can do it as ミウラ (E10 00:41, 02:51–03:04, E12 02:32, E13 14:43–54). It would be hard to rank these acts from most to least professional.
+
+Momoka can use あたし quite comfortably while making an argument to the agent in polite Japanese (E10 03:17–39). When she asks to beat Diamond Dust she sounds closer to わたしは. The longer pause and the change from extravagant numbers to a particular wish make the difference audible even to someone who misses the initial glide (E12 19:36–50). Nina’s quiet reckoning with her own inexperience sounds more like あたし (E12 06:21.95). In her refusal to disown the person she used to be, the repeated starts become increasingly hard to separate from the act of getting enough air (E13 10:40–52). Listen for these changes. Do not script vulnerability by making a mechanical substitution. T08 identifies the comparison points and the limits of the hearing.
+
 ## Three occasions for talking about yourself
 
 Rupa gives us a surprisingly clean experiment in what changes when the grammatical resources stay much the same and the speaker’s position changes.

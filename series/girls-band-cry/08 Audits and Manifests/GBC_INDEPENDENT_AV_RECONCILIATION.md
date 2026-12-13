@@ -4,7 +4,7 @@ artifact_type: audiovisual_reconciliation_report
 scope: E01-E13
 analysis_generation: V2
 status: active_provisional
-source_boundary: "GBC-V2-SOURCE-LOCK-1.0 television series, frozen V2 sequential readings, and restricted retrospective AV observation evidence"
+source_boundary: "GBC-V2-SOURCE-LOCK-1.0 television series, frozen V2 sequential readings, restricted first-pass AV observations, owner returns and source tests after the independent V2 synthesis freeze"
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -14,6 +14,8 @@ updated: 2026-12-13
 ---
 
 # Girls Band Cry · Independent audiovisual reconciliation
+
+Read the December decisions with the [post-freeze tests](#what-changed-after-the-independent-synthesis-was-fixed). In particular T01 distinguishes the four people on the street from the audible arrangement, T03 revisits R07, T04 finds a recurrence in E09 and T07 separates the two voices in Q12-04. The earlier sections record the historical limits of exposure. See the [final audit](GBC_V2_FINAL_AUDIT.md) for the later admission and its scope.
 
 ## December listening decisions
 
@@ -67,7 +69,7 @@ Evidence routes are the 12 December pilot and required review, 13 December optio
 | GBC-AV-Q12-01 · R | STRENGTHEN | Subaru brings up the festival and searching. Nina alone repeats ダイダス four times at 03:50.1–52.1, getting louder and tighter. Momoka quiets her, Subaru explains the difference, Momoka redirects her toward the contract. | Treat the repetition as one escalating turn. |
 | GBC-AV-Q12-02 · R | REVISE | Momoka’s amused response crosses Subaru’s image around 06:42. Rupa enters. The title idea at 07:51.4 is Momoka’s over Nina. Miura introduces Nakata. Nina tests Momoka on his name and Nakata supplies the correction. | A reaction close-up does not transfer authorship. The scene establishes a title idea, not a completed composition. |
 | GBC-AV-Q12-03 · O | STRENGTHEN | The electric figure crosses the train and console from 09:24.7. Low part and drums become clear around 09:38.2. The beat carries across practice, shop and studio to a cutoff around 10:14.2. | Visible mouths at the microphone supply no intelligible lead here. The images cannot identify the sounding take. |
-| GBC-AV-Q12-04 · R | REVISE | Nina assesses the Hina she knows at 13:34–43.5. Subaru proposes voting. Momoka solicits votes. Nina and Rupa support. Momoka, Subaru and Tomo oppose. | Cuts hide some first movements. The result is three to two, with friendship history explicitly limiting the assessment. |
+| GBC-AV-Q12-04 · R | REVISE | Nina assesses the Hina she knows at 13:34–43.5. Subaru proposes voting. Momoka asks for supporters and Subaru for opponents (T07 corrects the earlier undivided attribution). Nina and Rupa support. Momoka, Subaru and Tomo oppose. | Cuts hide some first movements. The result is three to two, with friendship history explicitly limiting the assessment. |
 | GBC-AV-Q12-05 · R | STRENGTHEN | Subaru proposes a key change. The owner hears a pitch change. Rupa’s bass figure recurs about three semitones higher, 1.43 s later, across three analysis windows. Subaru assents and Nina objects to the drift of the song. | A transposed figure is audible. Neither full harmonic modulation nor retention or removal in the performance is established. |
 | GBC-AV-Q12-06 · R | REVISE | Nina’s objection crosses Momoka’s image at 18:24.6. Their fingertips meet at 19:30.461 before Rupa asks about wishes. Tomo, Subaru and Nina escalate play counts. Momoka quietly wants to win at 19:46–50. | Prayer and the paired gesture have distinct recipients. No secure frame orders all later overlaps. |
 | GBC-AV-Q12-07 · R | STRENGTHEN | Nakata brackets his praise as personal. Miura turns back to add her evaluation and forecast. Nina’s private plea precedes 103 at 22:01.362. An enlarged 103 at 22:03.364 precedes the cutoff around 22:04.5. | The number arrives under continuing sound. Neither professional judgment predicts a guaranteed outcome. |
@@ -93,7 +95,7 @@ These eighteen limits cover sixteen questions. Thirteen details arose inside req
 | R04 · E07 · Q07-03 | 23:31.3–23:31.9 | The nasal catch may be Momoka’s. It cannot support an attribution of laughter or distress. |
 | R05 · E08 · Q08-02 | 10:54.0–10:58.0, 11:00.2–11:04.7 and 11:08.0–11:08.9 | No face-by-face allocation of every offscreen male remark. Rupa’s two registers remain distinguishable. |
 | R06 · E08 · Q08-03 | 18:38.5–18:47.5 | Individual drops and tire spray cannot be separated before the stop. |
-| R07 · E08 · Q08-04 | 21:12.7–21:13.3 and 21:21.4–21:25.6 | The intake, the hand at the volume control and any cry persisting under the louder music are uncertain. No inference of intentional musical reply. |
+| R07 · E08 · Q08-04 | 21:12.7–21:13.3 and 21:21.4–21:25.6 | T03 favors Nina’s hand at the control. The precise ownership, intake and any cry persisting under louder music remain uncertain. No inference of intentional musical reply. |
 | R08 · E10 · Q10-02 | 18:12–18:15 and 18:27–18:33 | No clear second singer. Masking or a slight perspective change cannot support a family duet. |
 | R09 · E11 · Q11-03 | 20:14.5–20:15.3 | The short attack resembles guitar. Leave the instrument and breath owner unspecified. |
 | R10 · E12 · Q12-02 | 06:41–06:43, 06:58.5–06:59.5 and 07:38–07:47 | No assignment of every chuckle, surprised vowel or overlapping joke. The title turn is independent. |
@@ -1294,3 +1296,142 @@ Preserve CP1 P07/P08’s evidence of taking on work and overapplying a newly und
 **Order.** The keyboard player, a burning award and a younger figure with a trophy are associated at E11 22:06.940–22:10.788, frames 1306–1313. Much later come Diamond Dust, an entrance signed BAYCAMP and 入口 at 22:59.753, then a woman singled out at 23:00.421–23:00.734, frames 1386–1389. **The next retained image is the Iseri household**, 1390 at 23:01.046, followed by a closer view, graves and the separate white-haired Tendo (1392–1400). The editing does not place the burning award immediately after the gate.
 
 **Identification.** The woman has reddish eyes, waved hair, a musical-note earring and a bow pendant. The design recalls Tomo’s eyes and repeated hair bows. In E07 11:20.000, frame 609, Tomo looks through the opening at her mother and a man. Long wavy hair is visible but the adults are drawn with little detail and there is no full face to match. The E11 serial arrangement of the other four members’ attachments is the best evidence. With Diamond Dust, the Iseris, loss and Tendo around her, the woman most plausibly belongs to Tomo’s story. Treat the mother identification as a supported inference, moderate confidence. Even on that reading the image does not establish whom she has spoken to, whether she enters, whether Tomo knows or how either would answer an approach. No independent portrait or reconciliation follows. This ruling is outside the original 49 questions.
+
+## What changed after the independent synthesis was fixed
+
+These are separate tests prompted by comparison with the second generation. The [final audit](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) identifies the two versions, exposure and interpretive decisions. T numbers below are additional findings. Keep the original comparison and the 49 questions at their own denominators. No change to a reserved scene supplies credit for predicting it.
+
+### GBC-AV-T01 · REVISE · The other musicians in Kawasaki
+
+**E01 08:52–09:06, 21:01–18, 22:02–14 and E11 09:16–10:05.** The December account rightly dates the change in perspective to the vocal entrance. An accompanying description of a trio misses one of the players. Follow the woman with cropped pale hair, dark choker, ear ornaments and green jacket. In E01 the woman carrying the instrument case reminds Momoka that *we* have long used the spot (sheet 21). Her companion steps forward to demand a move. At 21:02 the woman holding the dark guitar starts to protest Nina’s appropriation of the microphone. At 21:17 she is behind Nina, looks up and asks if Nina is all right. The change of address is visible and audible. By 22:02 the **two guitars**, kit and singer share the frame (1151, also 1164–65). A pictured drummer precedes the prominent drum cue. Distinguish the sound’s expansion from the player’s first appearance.
+
+Mine supplies the name キョーコ at E11 09:27.18 (sheet 17). The entrance, Momoka and Nina’s reaction, the joke about how small the world is and the invitation to play together **again** corroborate continuity independently of costume. Compare the two demands for access by listening to 08:56–09:02 in E01 and 09:16–20 in E11. At 09:38–56 she picks out Nina’s voice and arranges a photograph. High confidence in identity and the quartet. The printed role 革ジャン identifies the drummer for retrieval only. The mix can exceed what the four could play. This does not identify a hidden bassist, a keyboard player or separate guitar tracks. Apply alongside Q01-02, the music study and P15.
+
+### GBC-AV-T02 · STRENGTHEN · Who addresses Momoka
+
+**E08 00:17–26, 15:10–17, 18:33, 19:25–43 and 20:29–33.** The other reading keeps three players individually unnamed in the picture. The Blu-ray alone makes that a reasonable precaution. In the supplemental AT-X witness, ナナ asks about parents, リン suggests leave and アイ approves. On the Blu-ray the reclining girl’s mouth moves on the first question, the long-haired girl’s on the short second question, then the girl higher up speaks. Compare faces, instruments and the costume cut at 15:10.2–17.5. Another hand checks Momoka’s reach. The next close two-shot favors the short dark-haired bassist as the person beside her. The montage does not reveal either woman’s words or the purpose of the restraint.
+
+The AT-X assignments recur on the street. Ai offers to let Momoka listen, Rin mentions the new band, Nana expresses anticipation. The short-haired member is speaking in close-up at 19:34.2. Distinguish the intervening voices before the explicitly labeled survival pledge and the final promise to remember. Check 20:27.8–33.5 for the change from a sustained call to two stressed groups of words. At E11 15:12–19 the broadcast witness joins Nana and Rin for the welcome and assigns the address to the back to Ai. High confidence in the marked turns. The short-haired bassist as Nana is strongly supported by the paired scenes. The full visual match to Rin on guitar and Ai on drums involves design continuity across a change in appearance. Treat it as inference. No claim that a caption names every intervening speaker or that the three share a private verdict. Apply to Q08-03, Diamond Dust and P16.
+
+### GBC-AV-T03 · REVISE · Which hand
+
+**E08 20:59.8 and 21:21.46–23.6, Q08-04 and R07.** The earlier record left the operator open. The passenger is Nina, sitting on the truck’s left. In the insert the arm comes from the lower left toward the middle of the dashboard. With the back of the hand toward us, the nails visible and the thumb to image left, this is a right hand. The placement and direction favor **Nina** reaching with the hand nearer the console. Moderate to high confidence. A cut intervenes and there is no continuous trace from the shoulder. The suggested owner fits the evidence better than a change by the driver. Neither attribution would make the singing a new utterance by Momoka. Keep the unassigned intake and the masked tail in R07.
+
+### GBC-AV-T04 · REVISE · A short return inside the supposed absence
+
+**E01, E02, E09, E10 and E13.** The comparison proposed a low pulse recurring from Nina’s early isolation through the dinner dispute to the count discussion. It also proposed an unbroken absence in E03–09. Test both claims separately. At E09 00:54.5 the telephone shows まな and あんず leaving a conversation that includes Tomo and Rupa. The messages are shown to us with voices. A name on the screen does not identify which one played drums or guitar in the other memory at 12:25. The low attacks here are a strong match.
+
+**Replication.** Decode the first stereo FLAC program track from each fingerprinted episode from time zero, fold to one channel and resample to 800 Hz with FFmpeg. Apply a fifth-order Butterworth bandpass, 35–145 Hz, in second-order sections forward and backward over each complete episode. Take E01 16:37.000–16:43.000 as the reference. For each equal-length window at one-sample steps divide the dot product by both Euclidean norms. Use the same lag for the separate 150–335 Hz check. The values below are similarities to the reference, rounded. The times locate matching windows, **not** cue boundaries.
+
+| Passage | Start of six-second window | 35–145 Hz | 150–335 Hz | Independent picture or dialogue anchor |
+|---|---|---:|---:|---|
+| E01 | 06:01.949 | .991 | .663 | Suzune on the phone, the relative waiting |
+| E01 | 16:37.000 | 1.000 | 1.000 | Reference. Nina objects to the inference that this will be easy |
+| E02 | 07:19.395 | .998 | .412 | Reciting the house rules |
+| E02 | 16:52.433 | .982 | .545 | A different classroom intrudes on a table conversation |
+| E09 | 00:52.816 | .988 | .588 | Two withdrawals interrupt Tomo’s ability to give an opinion |
+| E10 | 11:38.913 | .974 | .611 | Who arranged the apartment and signed the guarantee |
+| E10 | 12:06.935 | .994 | .281 | Nina had intended to talk it through |
+| E13 | 04:25.494 | .964 | .477 | Nina cites the praise the song has received |
+| E13 | 04:44.081 | .987 | .318 | Subaru describes following other people’s attention |
+
+The best whole-episode low-band values in E03–08 were .336, .360, .286, .500, .327 and .257 in order. E11 and E12 reached .276 and .346. These controls are evidence of separation for this reference, never proof of absence. Extending the E01 template to twelve seconds drops the E09 match to .721. Its first six one-second comparisons run .90–1.00, then fall close to zero. A second reference at E13 04:18–04:30 also finds E09 (.715). As a separate check, the 53–80 Hz RMS envelope in 10 ms bins at E09 00:51–01:00 correlates .70 with itself at a lag of 3.12 seconds. Compare .80 at E10 11:35–12:24 and .77 at E13 04:17–05:00. A reference starting much earlier in the dinner dispute, E10 11:02–14, transfers poorly. Do not give the whole dinner one uniform acoustic profile. The spectral maximum is sensitive to the interval. No unique frequency, tempo, complete cue inventory or individual stem is required for the comparison.
+
+High confidence in the short recurrence. Reject the seven-episode absence. A link across expectations of judgment is a plausible reading. The sound cannot establish that parental control and a viewer’s choice operate by the same mechanism. The two knocks late in E10 remain separate. See the music study and the opening evidence for Tomo.
+
+### GBC-AV-T05 · REVISE · How much quiet, and where
+
+Decode from zero at native 48 kHz to signed 32-bit stereo with no downmix, normalization or time seek. Count a silent sample frame only when **both** values are zero. For a separate spatial check compare RMS of (L − R)/2 to (L + R)/2 over the named windows, in dB. The ratio and absolute level have different meanings.
+
+| Blu-ray interval | Direct result | What the result allows |
+|---|---|---|
+| E04 21:47.184–21:48.796 | 77,381 silent frames, about 1.61 s | The first catches of laughter can arrive before a change in posture, Q04-02. |
+| E09 12:03.500–12:04.460 and 12:15.568–12:16.528 | No shared zero in the first window. The second contains the 46,048-frame run, about .959 s. | The correct duration attached to the wrong moment. The attack gives way to decay. The interval of exact silence is much nearer Nina’s そっか at 12:17.56. |
+| E11 23:31.7–23:34.1 | Side/mid −87 dB with 14,540 silent frames together from 23:32.317 | A break inside Nina’s question. A very narrow field with a gap, independent of its emotional interpretation. |
+| E13 18:31.316–18:33.112 | 86,202 silent frames before the show | Separate the prepared hush from the later narrowing during the address. |
+| E13 20:01.6–20:10.2, then 20:10.5–20:12 | Side/mid about −89 then −20 dB. Mid level in the first window about −29 dBFS. | The room all but disappears around recognition of Hina. Much remains audible in the center. |
+| E13 23:39.584625–23:41.170 | 76,098 silent frames through the end | The final cover continues for about .58 s after the sound has gone, before black at 23:40.169. E12 has its corresponding drop at 23:34.622 and continues to a preview. |
+
+High confidence in the intervals in these files. Treat a narrow stereo image as a feature of the mix. It cannot identify one person, prove that a character heard a thought, certify a silent venue or date the end of a relationship.
+
+### GBC-AV-T06 · STRENGTHEN · Three glimpses in E13
+
+* **16:40.2 and 17:43.7.** Behind the band the congratulatory card addresses トゲナシトゲアリ and names 林 and the staff. The other floral display names Diamond Dust. The first is very likely from Hayashi’s circle. No view of the ordering, payment or delivery. It cannot settle who publicized Momoka in E05.
+* **21:05.6.** A framed picture with a man and a younger long-haired figure, a wet eye reflected over it, cut locks, scissors and a can. Read with Rupa’s family evidence in E07 and E10. The identification with Rupa and her father is persuasive. Exact date, agent of the haircut, contents and owner of the can and the fates of relatives outside the picture stay open.
+* **21:54.4.** In the wide shot of the balcony, three figures stand together and Hina has space on either side. Compare her distance from the three in E08 at 20:22.8. The separation gives her a distinct sightline. It cannot settle whether the others have excluded her. High confidence in the arrangements, lower in a continuing social explanation.
+
+### GBC-AV-T07 · REVISE · Two calls for hands
+
+**E12 13:58.83–14:09, indexed cues 320–322.** The independent Codex wording allowed Momoka to conduct the whole vote. The second account divides the work. On replay, Subaru proposes a majority decision. Momoka’s close profile and lower voice give the positive question at 14:01.21. The negative form at 14:04 has the brighter voice of the proposal. At 14:04.34, 14:05.23 and 14:05.50 Subaru’s mouth opens, closes and opens again. Momoka beside her holds still with her eyes closed. Rupa smiles and lowers her hand. The supplemental captions give the sequence without naming both speakers. Credit the second question to **Subaru**, high confidence from synchronized voice and picture. Retain Q12-04’s count and decision. This does not give either questioner final authority.
+
+### GBC-AV-T08 · STRENGTHEN · Three different ways to read 私
+
+The alternative synthesis proposes a precise distribution of pronouns. Check the sound against the indexed cues, since a printed character cannot distinguish the following forms. Numbers below are bundle cues, which differ from the other generation’s dialogue numbering.
+
+* Miura’s audible わたくし in E10 17 (00:41.49) becomes わたし in 59 (02:51.20) and ミウラ in 63 (03:02.42). Listen to the speed of the approach to the admission and the little break before the personal endorsement. The longer form returns when she takes formal responsibility in E12 51 (02:32.35).
+* Momoka sounds like あたし in E10 70 and 77 (03:17.94 and 03:36.66) and E12 413 (18:02.28). There is a clearer initial glide in わたしは at the shrine, E12 445 (19:46.72). AT-X identifies Momoka. The last part plays over Nina. Do not assign the wish according to the reaction shot.
+* Nina sounds closer to あたし when she remembers her own inexperience in E12 149 (06:21.95). Compare the clearer onset in E13 242 (10:40.17) with the broken starts in 244–45 (10:46.18–50.39). At 249 (11:08.78) the guitar and force of the phrase make an exclusive choice unwise.
+
+High confidence in Miura’s local contrast, moderately high in the Momoka comparison and more variable for Nina. Onsets can weaken in rapid or tearful speech. A claim of an exceptional pronunciation used exactly once, or of a categorical relation between an initial consonant and an inner state, would require a different audit.
+
+### GBC-AV-T09 · STRENGTHEN · Where the credit sequence can go
+
+Use the E13 22:21–23:21 signal as a sixty-second template, decoded to mono at 800 Hz. Search the last part of each episode from 21:35 using the normalized dot product in T04 without a further filter. Peaks of .75 to 1.00 around 22:16 in **E02, E04, E06, E08, E09, E10 and E12** separate from peaks below .04 in **E01, E03, E05, E07 and E11**. The coarse sample grid affects the size of the peak. Check the illustrated yellow vehicle and the gathering figures at 22:35 in the former seven against 22:40 in E13. In the latter five, credits are already visible at 21:12, 20:34, 20:22, 20:32 and 16:53 respectively. The performance can take over the end of an episode. This test confirms a shared passage and placement, with no claim that every credit, graphic or bit of the audio is identical. T05 and the ending study provide the more exact E12/E13 comparison.
+
+The mid-episode titles have another pattern. In E01–10 find the name of the show in the dialogue events at cues 270, 262, 258, 255, 213, 236, 272, 259, 268 and 209 respectively, including E08’s initial カ. In E11–13 there is no corresponding dialogue cue. Look at the boardwalk equipment under Nina’s line (E11 07:49), the console (E12 11:09) and the instruments at home (E13 11:37). These scenes support a change of presentation even with the E08/E09 speakers left open. Mono cannot settle a head count.
+
+### GBC-AV-T10 · STRENGTHEN · The four strokes and the five faces
+
+**E13 21:20–41.** Follow the graphic lines through Rupa at the microphone (21:24.4), Tomo at the keys and Subaru with the sticks. At 21:29.9 four colored sweeps are separable in the wide shot. They converge around Nina at 21:30.8. At 21:32.5 Momoka and Nina are in profile at their respective microphones. Compare E11 21:05.8 for Momoka and E06 20:41.5 for lines of color crossing a rehearsal. The series depicts support from the side microphones. The presence, strength and exact assignment of voices within the stereo harmony have less certainty. A microphone in this picture supplies no missing stem for E01 or E07.
+
+Frame checks at 21:39.23, .53, .87, 21:40.18 and .51 recover Tomo, Rupa, Subaru, Momoka and Nina in order. Images overlap and white floods the center. The red marks have not simply vanished before the sequence begins. Four colleagues can direct our attention to a fifth, then the five can successively occupy the same place. Strong visual evidence. It lends no support to a division of musical credit into five equal parts.
+
+### GBC-AV-T11 · REVISE · The limits of matching small details
+
+* **Gestures.** Compare the back of the hand at E02 19:35.4 with Hina’s at E13 08:20.9 and 08:21.48, then with her clearly outermost raised finger at E11 15:40.5. Two folded knuckles on one side and what appears to be another curled digit outside the raised one make the first two images look like ring fingers. There is less ambiguity about the repetition than about the exact anatomy in the café. A reusable digital pose, a deliberate joke and an error in the sign remain rival explanations. Nothing here verifies how the animation was produced. A single emphatic finger can invoke a shared gesture without transcribing it perfectly.
+* **Insignia.** Compare the patch on Momoka’s coat at E12 17:39.63 with E13 13:19. The looped first stroke resembles the two at the end, favoring a stylized “flip off” under REBELLION. This is a good graphic echo. The exact typography does not determine what any member means by a salute.
+* **Draft and song.** The disputed character on the angled work sheet (E12 08:49.21, left block of the third line of the text) has the repeated units of 轟. The Japanese insert-song event at E13 20:50.32 agrees. A contraction in the next part is written more fully in the screen subtitle at 20:55.16. A strong case for continuity in a passage survives. Reject the inference from a blurred glyph to a demonstrated rewrite, and withhold the opposite claim that no word changed anywhere between the page, the master and the live number. The program offers no complete intermediate textual record.
+
+### GBC-AV-T12 · REVISE · Who is speaking over whose face
+
+* **E08 19:55.73–19:58.69.** Ai delivers the short first protest. Her mouth opens and closes in the left foreground. Hina stands farther back in the shot with her eyes obscured. The second objection, 勝手なこと言わないでよ, begins at 19:56.73 in another voice. Neither pictured mouth articulates it. The single broadcast cue at 20:05.337 marks the change explicitly from アイ to リン. Credit **Rin** with the objection. High confidence. The close-up on Momoka, who takes the next turn at 19:58.69, follows the shot of the other two women. The exchange is poor evidence for what Hina thinks of Momoka.
+* **E09 00:29.27–01:05.** Rupa asks Momoka what she dislikes at 00:33.73. The broadcast caption names Rupa here. Momoka says it sounds commonplace. Look and listen for the turn to the keyboardist at 00:44.49, the form 智ちゃん and the polite question in the earlier voice. The second questioner is **Rupa** again, high confidence from the synchronized turn, address and delivery. The second caption carries no independent label. The withdrawals intrude between the question and Tomo’s answer. Correct the speaker in the first Tomo draft. Retain the distinction between being invited to criticize and feeling free to do so.
+* **E08 06:00–06:05.** After Subaru offers water, Tomo’s face is reflected in the cup with また終わりね. Rupa turns smiling for 始まりですよ. Compare Nina making an ending depend on someone saying so in E01 21:08.63–17 and her request for witnesses to a beginning in E13 20:28.38. Strong evidence for a verbal return. No evidence that Rupa heard the first speech.
+
+### GBC-AV-T13 · STRENGTHEN · Detail that travels between scenes
+
+* **E02 08:44.12 and 16:09.90, E12 07:17.64–32.40.** Nina likes vegetables cooked soft. Subaru wants texture in the cabbage. On the second occasion Tomo joins Nina at 07:21.39. Compare the explicitly marked 仁菜, 智 and すばる in the broadcast sequence from 07:26.646. Do not extend this division of speakers to every noise in the later scramble (R10). At **E03 18:26.59 and E06 12:06.34**, Subaru orders the regular size without onion twice. The later ending adds ね. These are reproducible preferences. They do not entail absolute habits.
+* **E12 02:40.2–41.34.** Read the lower edge of the member profile as the view changes. The visible row includes 10月24日, 152cm, A型, 熊本県熊本市 and 昭和マニア・仏像・御朱印集め. The name and food field are partly cut by the bottom edge. The row fits Nina and the end of the food entry fits yogurt. Compare the carton Momoka holds up at E02 21:54. High confidence in the legible print, lower in the completion of cropped words. This is an in-story public profile, with a different evidentiary status from an observed choice.
+* **E13 16:22.5.** In the lobby the three people on the right wear familiar large lettering. The left shirt in the group carries 脱退. The right shows 嘘 and the middle is partly covered. Compare the trio’s stage clothes in E05. Strong support for circulation of the visual joke beyond the original wearers. No receipts, quantities or proof that these particular people attended that earlier show.
+
+### GBC-AV-T14 · STRENGTHEN · A paying listener before the introduction
+
+**E01 10:22–27 and 12:05–08, E03 18:50–19:13, E05 05:49–06:09.** In green caps behind the counter, the two women have the same arrangement of hair and covering across the visits. In E01 the worker raising her utensil objects to the gesture while her colleague thanks the customer. Compare the AT-X cue at 12:15.001 naming 智 and ルパ. In E03 Rupa gives the visible case as her reason for asking if they are a trio. One card goes over the counter. At 19:11 there are two designs in her hands beside Tomo with the bowls. Tomo wants to see the show before they give theirs.
+
+In E05 compare 05:49, a packet of tickets, with 05:59.4, the same packet with a spread of notes. Look at the top left and upper right corners, the two edges under the front bill and the tilted lower bill. The picture is consistent with five ¥1,000 notes. At 06:04.85 a ticket in front of Tomo reads 2500yen plus a drink. At 06:06.26 Rupa’s arm extends into the rest area. Together the shots make Rupa buying two places and offering one to Tomo highly probable. No view of the actual exchange, no way to tell whose cash she uses or whether they split the cost. Keep this separate from the demonstration at 08:01 (S05-02) and from the later problem of who arranged the journey to Kumamoto.
+
+### GBC-AV-T15 · REVISE · What a surviving object proves
+
+* **Room 203.** Compare E02 21:34.7–41.5, E03 01:00.98, E08 10:06.77, E11 07:43 and E13 01:17.2 and 05:39.3. The working rings and the broken outline around them can coexist. The last daylight view confirms an irregular edge, also visible when the fixture first comes on. The small red animal to the right helps match the later views. These samples strongly favor continuity. Avoid both an uninterrupted service history and a claim that keeping the shade was a conscious memorial.
+* **The apology.** At E10 13:16.13, freeze the page with 謝罪文 at the top, before its return from the other side of the desk at 13:48.4. The first paragraph qualifies the classification (いじめと思われる). The letter does call Nina an injured party and the event preventable (防げた事故). It apologizes for delay and inadequate response while saying the school initially lacked information. Hear Muneo challenge responsibility and that account of knowledge at 13:37.93–54.07. Compare the principal’s hesitation to call it bullying. Suzune describes her father consulting people, E10 16:40–17:09. His earlier arrangements and advocacy are secure. The August date on the letter gives no start date, duration, complete list of participants or sole cause for its issue. Withhold the proposed three months of solitary campaigning.
+
+### GBC-AV-T16 · STRENGTHEN · Three physical jokes with unequal access
+
+* **E02 21:45.68, .86, .97 and 21:46.14–63.** A striped sleeve moves toward the dark stocking. The fist makes contact below the knee. Subaru starts, raises the leg and holds it. Compare the sharp response at 21:46.49. High confidence that Nina hits Subaru, though an isolated wide view might suggest only a startled turn.
+* **E04 08:42.45, 08:44.56, .76, .92 and 08:45.16–45.** Subaru crosses from Nina’s right. A dark shoe bears on Momoka’s yellow boot, then a black sleeve drives into the pale jacket. The two faces share the frame at 08:45.45. Check 08:47.91 for what Tendo can see. High confidence in both contacts. This tells us more about Subaru’s conduct than about how much her grandmother suspects.
+* **E05 17:21.24–17:35.** Nina says Subaru’s name, raises a tall glass over her head at 17:24.44 and tips it toward the viewer. The broadcast witness marks Subaru’s protest, then Nina’s apology on the walk. The target is highly probable. We see the liquid fill the image and then a cut to black. Do not use the report of a full pitcher as a measure of the amount delivered or the immediate resumption of work as proof of the absence of resentment.
+
+These tests support the direction of the actions described in the comparison. Their evidentiary value is greatest for the distribution of power in a joke. They do not transfer to the uncompleted blow in E08 05:53 (Q08-01) or decide what the later slap means.
+
+### GBC-AV-T17 · REJECT and REVISE · Who knows the stakes of the festival
+
+The two generations disagree on attendance, dialogue, speaker and motive at **E10 03:06–04:33**. The independent comparison says the singer and drummer miss the meeting. It attributes a demand for anger and a popularity condition to Miura, then has Momoka keep the terms from Nina in order to protect her writing. The sequential Codex reading, §4.4, also credits Miura with the detailed explanation of leverage. Replay the approach to the cut, the stairs and the question that follows. High confidence in the following corrections.
+
+| Blu-ray clock and bundle cues | Diagnosis |
+|---|---|
+| 03:06–17.94, 64–69 | Start on Miura leaning over the table. The close framing leaves two of the women out. Nina stands and agrees aloud at 03:11. Momoka tells her to sit. In the wider shot at 03:13 look to the left of Tomo for **Nina and Subaru**. Nina answers, then Momoka begins recalling the judgment on Diamond Dust. There is no demand from the scout for more anger here. |
+| 03:33.49–49.64, 76–83 | Momoka refers to the four here and looks to them for assent. At 03:40.4 all four are visible behind her. Miura asks whether they will play the festival. |
+| 03:53.01–04:05.82, 84–88 | The scene changes. **Nina** takes up the challenge of making a mark. The lower voice over Miura’s card belongs to **Momoka**, explaining what fan support could let the agency argue to the record company. Compare AT-X 04:02.309 and 04:05.312, marked 仁菜 and 桃香. The phrase at 04:01 is about having many fans. The quoted alternative about popularity as a sufficient condition is absent. |
+| 04:06.86–04:32.93, 89–100 | Locate all five on the steps at 04:05.2. **Subaru** with her chin in her hands puts the comparison to a final audition into words. Momoka then addresses Nina, who turns and answers. She asks Nina to think up the lyrics. The others’ puzzlement a few seconds later follows the formulation about a song writing a song. |
+
+There is a further cut between Miura’s question and Nina taking up what she understood. Offscreen business may have been discussed. Do not reconstruct its exact wording. The reversal is decisive for the main claim. The singer who will write and the drummer who interprets the test are participants in the discussion. Retain the bargaining logic in E10 §4.4 and credit the reasoning we actually hear to the musicians. Remove the proposed secrecy and its supposed creative benefit. Contrast the separate E13 request for a change in the concerts, which reaches Nina through Hina.

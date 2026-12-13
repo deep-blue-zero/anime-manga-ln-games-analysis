@@ -64,6 +64,8 @@ There are at least three live readings of Hina’s behavior.
 
 These motives can coexist. The record favors a personal investment in getting a response over a purely administrative errand. It leaves the preferred response much harder to identify. Hina has gone to some trouble to ensure that Nina knows she was there.
 
+One answer to the demand is visible on Hina’s hand. In the café she can return to a sign already used in front of a huge audience. Compare E11 15:40.5 with E13 08:20.9. The later hand looks peculiarly like Nina’s in an early, fraught encounter (E02 19:35.4). There appears to be a folded digit outside the extended one. The exact finger is an insecure foundation for a private code. What is secure is Hina’s ability to put a compact sign of rivalry into two very different performances, one from a stage and the other from across a table (T11).
+
 ## A repair only one of them can make
 
 The strongest external support Nina gets is disconcertingly divided. Tomo thinks Hina’s course made better sense and thinks Nina’s contrary quality may be what attracted her to the singing. Nina can be wrong in the estimation of someone whose judgment she values, embrace that person and go on working with her (12:43–13:13). The band can survive the very conjunction that the earlier friendship could not.

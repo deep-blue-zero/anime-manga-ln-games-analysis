@@ -127,3 +127,17 @@ TOMO-CP3-R04 and CP2 P21 retain support from the E09 walk and E11’s rehearsal.
 **RUPA-CP3-R03/04 and Tomo.** At E10 08:42–44 Rupa appears to return her E07 criticism against herself. Allow self-directed humor even after a grave disclosure. Remove this example from Tomo’s abrasive responses. Her work on travel arrangements and the lyric exchange have independent support. See [S10-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#the-speaker-after-the-missed-call).
 
 **E05 commercial decisions.** [S05-01/02](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets) corrects E05 §§4.2, 4.4, 12.3 and 13. Nina recalibrates too far from a gift to an ultimatum. It is Subaru who performs a possible fiction for a buyer. Keep the CP1 P08 overapplication without treating this as a lie by Nina. Momoka herself requests the limit on publicity.
+
+## After the independent synthesis
+
+| Occasion | Earlier model at risk | Rule that survives the test |
+|---|---|---|
+| E02 21:45, E04 08:44, E05 17:24 | A comic resolution makes the harm mutual and easily dismissed. | T16. Nina’s fist and glass have a target. Subaru’s foot and elbow do too. Record a return to work separately from a claim about resentment. |
+| E08 06:02, E09 00:33–01:05 | Rupa expects an argument to be safe, so Tomo feels safe speaking. | T04 and T12. Tomo expects another ending and the old departure messages interrupt her answer to Rupa. An available turn may be difficult to use. |
+| E10 03:11–04:33 | A senior protects the singer’s creativity by hiding professional pressure. | Reject. T17 shows Nina taking up the challenge before Momoka’s commission. The same woman will restrict Nina’s options about returning home. Keep the two decisions distinct. |
+| E10 school and family | A defense proves a complete reversal by the father. | T15. He contests the school’s responsibility after defending his own management of Nina. The date on the letter cannot time his advocacy. |
+| E01 and E11, E08 and E11 | Protest predicts refusal to collaborate or permanent severance. | T01 and T02. Kyoko checks on Nina and later renews the invitation. Nana pairs survival with a promise to remember. See P15 and P16. |
+
+Ordinary controls matter. Nina’s soft vegetables, Subaru’s opposite preference and Tomo’s quick agreement with Nina in a kitchen limit generalization from professional conflict (T13).
+
+[AV findings T01–T17](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) · [Comparison and reasons](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) · [Further analysis](../06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md)

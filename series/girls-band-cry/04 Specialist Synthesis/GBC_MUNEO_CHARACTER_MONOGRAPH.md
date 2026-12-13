@@ -30,6 +30,8 @@ He has a powerful case against the idea that Nina went away unaided. He lists wi
 
 At school he will not let a representative get away with an apology that stops short of accepting responsibility. The paper uses hedged language, the conversation acknowledges some facts, and the official hesitates over recognition of bullying. Muneo can press on exactly this distance between what someone says and what they agree to be liable for. He uses a courteous register with a cuttingly short question, これだけですか, and qualifies his own standing before challenging what the school really knew (E10 13:25–13:54). His position inside the world of education lends the exchange an uncomfortable familiarity. His knowledge of any hidden school deliberation remains unproved.
 
+The letter names Nina as the person harmed. It even calls the incident preventable. But it describes conduct that *appears* to be bullying and grounds the response in what the school claims it did not know at first (13:16, T15). Muneo has something quite specific left to ask even with an apology in hand. He has arranged to talk. We do not know for how long he has been pressing, how often, or with whose assistance.
+
 When Nina asks him to stop he ends up telling her she is the victim. The お前 is familiar from the argument at home. The authority that limited the range of a daughter’s decisions is now relieving her of an obligation to defend the people responsible. He is late, and he is out of step with what she is asking right now. It matters enormously that he can name what happened in front of the institution.
 
 ## When he asks instead

@@ -75,3 +75,16 @@ E09 12:25–12:55, frames 683, 686, 689, 695, 705, 711 and 715. The effaced drum
 **Two listeners mistaken for speakers.** In E05 a reaction shot of Hayashi carries Momoka’s voice. Later a wide classroom gives way to the exterior of Tokyo Dome City Hall. The classmate has left the exchange before Subaru demonstrates a sales pitch. See [S05-01/02](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets).
 
 **E11, the gate and the award.** Frames 1306–1313 associate a keyboard player, fire and a prize. Frames 1386–1400 cover the later entrance, a woman with note and bow jewelry, the Iseris, graves and Tendo. The ordering and design favor Tomo’s mother at the gate. The woman in E07 frame 609 lacks the detail to make a facial identification. See [GBC-AV-S11-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#the-woman-at-the-festival-entrance) for the two times and the limit on continuity.
+
+## After the independent synthesis
+
+| Look again | What the later test changes |
+|---|---|
+| E01 22:02, E03 19:11, E05 05:59 | T01 and T14. Two guitarists occupy the street picture. Two different cards are in Rupa’s hands. A later cut substitutes notes and a ticket for a view of the exchange. |
+| E02 21:45.97, E04 08:44.76 and 08:45.16, E05 17:24–27 | T16. Contact in two inserts and an implied soaking. A wide reaction alone would miss the hand or foot. |
+| E08 19:56 and 21:21, E10 03:11–04:11 | T03, T12 and T17. Rin speaks over two other women. The passenger probably moves the dial. The voice over Miura’s business card belongs to Momoka. |
+| E10 13:16 and 13:48, E12 02:40 and 08:49 | T11, T13 and T15. The angle controls which words can be recovered in an apology, a profile and a working text. Each records a particular act of presentation. |
+| E13 01:17, 05:39, 16:22, 16:40 and 17:44 | T06, T13 and T15. The lamp’s uneven rim is visible. Shirts and cards testify to kinds of support that a head count misses. |
+| E13 21:05, 21:29–41, 21:54 and 23:39–41 | T05, T06, T09 and T10. An undated family image, four strokes followed by five faces, the distance on the balcony, then a cover still visible after the sound stops. |
+
+[AV findings T01–T17](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) · [Comparison and reasons](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) · [Further analysis](../04%20Specialist%20Synthesis/GBC_VISUAL_DIRECTION_CG_ACTING_AND_PERFORMANCE_FORM.md)

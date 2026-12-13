@@ -42,6 +42,8 @@ The change of festival slot is already news to him at E11 03:44–03:51. His cal
 
 Picture him locating and handing over something, calling out across a gap or responding to a hostile look with surprise. There is insufficient evidence for a habitual posture, much less how he would touch or comfort a close friend. His social timing and public address are better attested than pitch, loudness under stress or any private register. Amusement, mild embarrassment and sociable helpfulness all belong to his working life. His own musical ambitions, listening tastes in private, domestic attachments and capacity for sustained anger are inaccessible.
 
+There is one likely late trace of his involvement. A card on the dressing-room flowers congratulates Togenashi Togeari in the name of 林 and the staff (E13 16:40.2 and 17:43.7, T06). The likelihood that this is Hayashi’s workplace gives a useful limit to the portrait of a man whose conversation keeps coming back to numbers. A group facing poor sales can still receive a public gesture of affiliation. A name on a card is insufficient evidence of who paid, of a subsidy or of private loyalty when another act wants the same night.
+
 ## Variations on the job
 
 * **A band asks for a larger room after one good night.** Expect a teasing acknowledgment, then an informal question about numbers, perhaps looking over the booking with them. Evidence of repeat turnout should improve their chances. He could also trade on an old acquaintance. Moderate for the questions, low for allocation of the room (E05 02:28, E06 08:06–26).

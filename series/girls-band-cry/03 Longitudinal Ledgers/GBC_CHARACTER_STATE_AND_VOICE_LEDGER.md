@@ -110,3 +110,12 @@ The E09 §4.11 row above conflates two voices and two periods. Assign the object
 [S10-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#the-speaker-after-the-missed-call) corrects E10 §§4.11, 8.2 and 19.5. At 08:42.34 hear 自分語りはうざいですよね from Rupa, strongly supported by continuity and the wide view. The politeness audible after うざい is missing in the selected cue. Her mask limits visual attribution. Compare the divided phrasing addressed to Nina in E07 and the later request to Rupa at E13 19:10–14.
 
 **E05 sellers.** [S05-01/02](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets) separates Hayashi’s はい、チケット from Momoka’s publicity restriction. At 08:11–29 Subaru comments on Nina’s extreme answer and demonstrates a persuasive pitch after the location changes. Nina’s 嘘つき gets Subaru’s emphatic 努力. The classmate’s turn ended in the classroom.
+
+## After the independent synthesis
+
+* **E01 and E03.** T14 uses the insult and thanks behind the counter, then inquiry about a trio and the condition of hearing them play, to distinguish Tomo and Rupa before a formal introduction. T01 follows Kyoko from protest to concern to renewed interest.
+* **E08 and E09.** T02 and T12. Ai and Rin object in turn while Hina is pictured. Keep Hina’s later denial. Nana’s calls and guarantee of remembrance are separately marked. On the morning of E09 Rupa asks for two opinions. The second question goes to Tomo.
+* **E10.** T17. Nina takes up the festival challenge. Momoka explains the leverage while we see Miura’s card. Subaru voices the audition analogy. Neither a demand for more anger nor an order to conceal the terms belongs in Miura’s repertoire.
+* **E10–13.** T08 confirms local changes among Miura’s わたくし, わたし and her own name. Hear Momoka’s わたし in the shrine wish against earlier あたし. Weaker onsets from Nina require caution. T07 gives the two polls in E12 to Momoka and Subaru in that order. Keep Rupa’s E11 intimate reply separate from these shifts of pronunciation.
+
+[AV findings T01–T17](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) · [Comparison and reasons](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) · [Further analysis](../04%20Specialist%20Synthesis/GBC_JAPANESE_VOICE_SPEECH_AND_VOCAL_PERFORMANCE.md)

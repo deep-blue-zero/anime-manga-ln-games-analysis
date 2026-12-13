@@ -102,3 +102,13 @@ At E13 00:04–00:34 the remembered Hina asks about Nina’s intention. She offe
 **Subaru and Nina, E05 08:11–29.** Subaru performs a hypothetical pitch. Nina objects to its dishonesty. Subaru calls it effort. Compare their later teasing about lies in E11. The earlier performance is for Nina and does not show Nina deceiving a customer. See [S05-01/02](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets).
 
 **Tomo and family.** At E11 22:59.75–23:01 the likely mother figure is at the entrance. Context in the sequence of relations makes this plausible. Tomo is never shown seeing her there. The encounter in E07, Tomo’s refusal of family contact in E09 and Rupa’s hope in E11 all retain their different sources. See [GBC-AV-S11-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#the-woman-at-the-festival-entrance).
+
+## After the independent synthesis
+
+* **Kyoko → Nina and Momoka.** The change from site dispute to concern occurs before the common number in E01. E11 supplies an invitation to play again. Keep the drummer’s act of joining separate from that later invitation (T01).
+* **Nana, Ai and Rin → Momoka.** Preserve the sequence from a practical objection in the old band to public defense of the present one. The second protest in E08 at 19:56.73 belongs to Rin. Hina is in view (T02 and T12). A later gap on the balcony cannot prove exclusion (T06).
+* **Nina ↔ Subaru ↔ Momoka.** The asymmetry of the E02, E04 and E05 physical jokes matters. Cooperation resumes despite actual contact (T16). In E08 the dashboard hand is probably Nina’s. The recording cannot answer her for its singer (T03).
+* **Tomo ↔ Rupa.** Compare their two guesses about the band’s future in E08 with the opinions Rupa solicits at E09 00:33–45. Knowing a history of group departure and stopping it from recurring are different capacities (T04, T12, T14).
+* **The five.** T17 rejects the exclusion of Nina and Subaru from the festival discussion. T07 shares the work of the vote. E06 19:05–47, E09 07:10 and E11 06:35 distinguish what Tomo can infer about Subaru from any demonstration that she has heard the entire family account. Do not make an unshown disclosure proof of ignorance.
+
+[AV findings T01–T17](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) · [Comparison and reasons](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) · [Further analysis](../04%20Specialist%20Synthesis/GBC_TOGENASHI_TOGEARI_ENSEMBLE_SYNTHESIS.md)

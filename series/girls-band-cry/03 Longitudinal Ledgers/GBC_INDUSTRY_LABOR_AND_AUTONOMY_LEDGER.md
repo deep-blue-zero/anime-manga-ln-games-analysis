@@ -70,3 +70,15 @@ The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCI
 **Who assumes what.** Q13-03/04 distinguishes asking about liability from proposing to take it on. Momoka offers repayment without timing, Nina thanks and apologizes, and Nakata makes his future work conditional. Q13-05 distinguishes wanting the five to continue from an executed financial agreement. Q13-09 supplies no expense statement or chronology for the van. A future cost is a practical exposure, not an observed loss.
 
 **Who initiates the terms, E05.** Momoka asks Hayashi to omit the Diamond Dust connection (03:47–55). A campaign story is Subaru’s hypothetical solution outside the hall (08:14–29). The actual sale and an official price cut remain unproved. See [S05-01/02](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets).
+
+## After the independent synthesis
+
+| Work or document | Updated inference |
+|---|---|
+| E03 18:50–19:13 and E05 05:49–06:09 | T14. A contact withheld pending a hearing, about ¥5,000 by the tickets and one printed ¥2,500 place plus a drink. A likely two-ticket purchase before the two groups join. The picture cannot allocate the payment between listeners. |
+| E10 03:11–04:33 | T17 corrects §4.4. The festival question belongs to Miura. Nina, Momoka and Subaru jointly make the stakes explicit on the steps. The musicians can reason about a label’s incentives themselves. |
+| E10 13:16–54 | T15. An institutional document can acknowledge preventable harm while protecting an account of what was known. Distinguish this from an admission of all the liability Muneo raises. |
+| E12 13:58–14:09 and 16:27–17:21 | T07. Two different voices conduct the poll. A later proposal to defer to the most exposed member changes the means of allocating responsibility. |
+| E12 02:40 and E13 16:22–17:44 | T06 and T13. A profile reduces lives to a few marketable facts. Spectators display identities the players once gave themselves. Flowers credit Diamond Dust and very likely Hayashi’s circle. No measure of final sales follows from any of these images. |
+
+[AV findings T01–T17](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) · [Comparison and reasons](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) · [Further analysis](../04%20Specialist%20Synthesis/GBC_INDUSTRY_LABOR_ARTISTIC_AUTONOMY_AND_FAILURE.md)
