@@ -5,10 +5,10 @@ artifact_type: synthesis_corpus_architecture
 series: "Silent Witch: Secrets of the Silent Witch"
 series_id: silent-witch
 generation: V1
-version: "1.30"
-last_updated: "2026-12-06"
+version: "1.31"
+last_updated: "2026-12-13"
 status: canonical
-scope: "INITIAL architecture from reconnaissance through bounded LN synthesis and reconstruction; first closed-volume review, the V04 supplemental-admission review and the V13 admission and role-gap review recorded"
+scope: "INITIAL architecture from reconnaissance through bounded LN synthesis and reconstruction; first closed-volume review, the V04 supplemental-admission review, the V13 admission and role-gap review, and the V13 completion review recorded"
 source_boundary: "Accepted foundation; Japanese LN V01 to V13 and the companions IV -after-, IX -extra- and both -another- volumes read and closed under it; first closed-volume review based on V01 only; V02 to V04 notes recorded; supplemental-admission review at the V04 boundary recorded before IV -after-."
 created: "2026-10-12"
 canonical_home: "series/silent-witch/00 Frameworks and Methods/SW_SYNTHESIS_ARCHITECTURE.md"
@@ -55,7 +55,7 @@ Git holds interpretation, methods, public-safe routing, state, and provenance. G
 | V01 foundation/gate report | Owner acceptance, semantic foundation/day-one checks, the historical CLOSED hold and the V01-only gate opening with its entering freeze. |
 | V01 deep reading | Source-bearing V01 observations SW-E-LNJP-V01-001 to 132, coverage, synopsis, close reading and the exit freeze; frozen at its source boundary. |
 | V01 reading path manifest | Exact path set and state of the V01 transaction. |
-| Later deep readings | One per closed unit, `SW_V<NN>_DEEP_READING.md`, each owning its observations and freezes; V02 to V12, IV -after-, IX -extra- and both -another- volumes closed. |
+| Later deep readings | One per closed unit, `SW_V<NN>_DEEP_READING.md`, each owning its observations and freezes; V02 to V13, IV -after-, IX -extra- and both -another- volumes closed. |
 | Continuous run path manifest | Run identity and one transaction entry per unit closed under the 2026-10-14 run. |
 | Completion checkpoint and evidence-gap review | `04 Checkpoints and Reviews/`: the synthesis-input snapshot, gap classification, ledger decision, final domain decisions, warranted targets, acceptance criteria and execution topology for the synthesis phase. |
 | Longitudinal reconciliation | `03 Longitudinal Ledgers/SW_LONGITUDINAL_RECONCILIATION.md`: cross-unit audit of claims, identities, chronology and contradictions at completion; reads the master ledger and does not replace it. |
@@ -67,6 +67,7 @@ Git holds interpretation, methods, public-safe routing, state, and provenance. G
 | Claims and revisions ledger | `03 Longitudinal Ledgers/SW_CLAIMS_AND_REVISIONS_LEDGER.md`: load-bearing claims SW-C and their append-only revision events SW-CR, with current-view boundaries, review receipts and the claim-review contract; split from the master ledger on 2026-10-14. |
 | Monograph qualification decisions | Master ledger section 1A (`SW-MQ`): one record per assessed person under initiation section 5.5.1 — outcome, rationale on the three tests, largest gaps with their cause, trigger, evidence locations, monograph path and separate acceptance references. It is not a readiness record. |
 | Reading errata register | `08 Audits and Manifests/SW_READING_ERRATA_REGISTER.md`: attributable errata to frozen readings, with source basis and dependent records; readings are never edited. |
+| V13 acceptance record | `08 Audits and Manifests/SW_V13_MONOGRAPH_AND_PRODUCT_ACCEPTANCE_RECORD.md`: the independent reviews, their counts and the accepted file of every monograph and product at the V13 boundary. The `SW-MQ` rows cite it. |
 | Legacy and superseded products | `90 Legacy and Superseded/`: earlier-boundary states of products superseded by later work, kept for provenance with reciprocal supersession metadata. |
 | Bootstrap report | Historical design rationale, observed precedents, accesses, checks, limitations, and handoff gates. |
 | Bootstrap path manifest | Exact approved authored path set and bootstrap-generation identity. |
@@ -372,6 +373,20 @@ Performed under the owner's 2026-12-05 instruction, after the V13 unit closed an
 
 *Homes and lifecycle.* The legacy home, the errata register and the qualification home are added to section 3. The longitudinal reconciliation, the completion checkpoint, the relationship arguments, the integrated synthesis and the generally revised monographs receive V13-boundary successors at their canonical paths, with their earlier-boundary states preserved in the legacy home. The architecture remains STABILIZED; this review is the explicit review a material change requires. The authorized Multi-Agent Character Reconstruction Pass follows integration and reads the `SW-MQ` record at its baseline.
 
+### V13 completion review, 2026-12-13
+
+Performed when the last product of the V13 operation was accepted, as section 9 requires.
+
+*Dependencies.* The specialist arguments, the relationship arguments and the nineteen monographs were accepted before the integrated synthesis 2.0 was accepted, and the readiness assessment 1.1 follows them. Every product had an independent review against its sources. Every monograph had separate self-containment and fidelity reviews, and Monica, Isaac, Cyril and Lana also had the monograph-only retrieval probe that the checkpoint requires. No Critical or Major finding is open. The [acceptance record](../08%20Audits%20and%20Manifests/SW_V13_MONOGRAPH_AND_PRODUCT_ACCEPTANCE_RECORD.md) gives the counts and the accepted files.
+
+*Character layer.* All nineteen qualified subjects are COMPLETE_AT_BOUNDARY (SW-MQ-0074 to SW-MQ-0092). The obligation stated in the review of 2026-12-06 is met for the V13 boundary. The 54 DEFERRED_EVIDENCE subjects keep their triggers, and the next admitted volume reopens the question for every subject.
+
+*Gates.* The longitudinal reconciliation is at version 2.1 and its gate stays satisfied. The full-series synthesis gate, which V13 had reopened, is met again at author level.
+
+*Domains.* The decisions of 2026-12-06 stand. Writing the products earned no new specialist domain. Spirits, curses and the old era, and institutions, commerce and agency, remain MONITOR.
+
+*Homes.* The acceptance record is added to section 3 as an audit route. Earlier-boundary states of nine products are preserved in the legacy home. The masters and numbers arguments received selective updates, and their 1.0 states are recovered from Git history. Lifecycle remains STABILIZED. The architecture is not FROZEN, because no release has been declared.
+
 ## 11. Prospective independent-generation protocol
 
 This is preparation for a possible independent generation, not its initiation or execution. No V2 artifact tree, ledger, character directory, parallel evidence index, or competing entrypoint is created. The completed V1 readings, claims/revisions, arguments, synthesis, readiness findings, checkpoints and receipts remain the historical first-generation baseline in their existing homes and retain their present authority states. The integrated pre-amendment baseline is recoverable at `14f077fa43012012f9eca72fd83fc0cadb971ac6`; it does not assert compliance with standards introduced afterward. Amending the normative framework does not supersede V1 analysis or retroactively rewrite its prospective freezes.
@@ -413,3 +428,7 @@ Specified future individual portrait qualification and acceptance in section 7. 
 ### Amendment record — 1.30, 2026-12-06
 
 V13 admission and architecture/role-gap review recorded in section 10: qualification home `SW-MQ` instantiated in the master ledger; errata register and legacy home added to section 3; domain and dyad decisions at V13; successor-and-legacy route for generally revised products. Lifecycle remains STABILIZED. Earlier records keep their boundaries.
+
+### Amendment record — 1.31, 2026-12-13
+
+V13 completion review recorded in section 10; acceptance record added to section 3. No responsibility, ledger, dependency or completion gate changes. Lifecycle remains STABILIZED.
