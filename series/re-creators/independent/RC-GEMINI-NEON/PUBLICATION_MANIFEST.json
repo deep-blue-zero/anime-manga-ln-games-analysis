@@ -1,0 +1,1449 @@
+{
+  "schema": "rc-gemini-neon-publication-manifest/1",
+  "run_id": "RC-GEMINI-NEON",
+  "series": "re-creators",
+  "project_root": "series/re-creators/",
+  "publication_envelope": "series/re-creators/independent/RC-GEMINI-NEON/",
+  "canonical_entrypoint": "series/re-creators/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "git_basis_commit": "f0aed5a293686257a0773fbf2c09a249b73cd7de",
+  "source_boundary": "RC-BD-ENC01 E01-E22 (Full 22-Episode Admitted Sequence)",
+  "staged_at_utc": "2026-12-12T02:17:56Z",
+  "authority_notice": {
+    "status": "draft_noncurrent",
+    "authority_generation": "RC-GEMINI-NEON",
+    "supersedes": [],
+    "superseded_by": [],
+    "do_not_use_as_current_authority": true,
+    "do_not_use_as_literary_evidence": true,
+    "prior_knowledge_status": "PRIOR_KNOWLEDGE_QUARANTINED",
+    "release_state": "LOCAL_PROVISIONAL_FREEZE_PENDING_COMPARATIVE_EVALUATION",
+    "canonical_main_modified": false
+  },
+  "summary_counts": {
+    "deliverables_staged": 103,
+    "byte_identical_to_private_freeze": 43,
+    "mechanically_normalized_for_public_git": 60,
+    "total_published_deliverable_bytes": 5410589,
+    "post_e22_dual_finding_verdicts": {
+      "total_reviewed_deliverables": 27,
+      "finding_1_self_contained_usability": {
+        "PASS": 18,
+        "PASS_WITH_MINOR_NOTES": 9,
+        "OTHER": 0
+      },
+      "finding_2_source_fidelity": {
+        "PASS": 27,
+        "OTHER": 0
+      }
+    },
+    "terminal_forecasts_adjudicated_at_e22": {
+      "total": 71,
+      "STRENGTHEN": 37,
+      "REVISE": 25,
+      "OPEN": 9
+    },
+    "qualification_complete_at_boundary": 22,
+    "qualification_deferred_evidence": 14
+  },
+  "known_limitations": {
+    "RC-GAP-0001": "Certified publisher-official Japanese Blu-ray TXT subtitles are unavailable across E01-E22. E01-E02 combine aligned Supplied_Japanese (568 cues) with local faster-whisper-large-v3 Whisper_ASR (115 cues); E03-E22 rely 100% on local Whisper_ASR (6,859 total ASR cues) audited directly against 48 kHz 16-bit lossless stereo FLAC audio (AO), clean 1080p onscreen lettering (FRM), and embedded Chinese ASS tracks strictly as comparison witnesses. Neither AO nor Whisper_ASR is ever promoted to certified TXT.",
+    "paratext_quarantine": "OP1, ED1, Special ED, OP2, and ED2 visual artwork and all song lyrics remain 100% excluded as paratext; staff/cast credits verified exclusively via pure-glyph luminance masks (y > 225).",
+    "hardware_note": "Video decoding and mirror generation used RTX 3080 Ti NVDEC/NVENC (-hwaccel cuda); local Whisper ASR ran on CPU-only PyTorch per machine rules."
+  },
+  "irreducible_post_series_uncertainties_9": [
+    "1. Post-E21 fate and cosmic continuity of アルタイル (RC-CHAR-0003) & シマザキセツナ（被造物） (RC-CHAR-0036) (0 appearances in E22).",
+    "2. メテオラ・エスターライヒ's deliberately halted cemetery hypothesis (E22 C174-177, RC-KNOW-0156) on what manifested at the mist station.",
+    "3. Unobservable post-portal destination/timeline continuity of the 6 voluntary returnees (観測のしようがない, E22 C134-138, RC-KNOW-0159).",
+    "4. Post-airport whereabouts, 修復力 exposure, and magic persistence of unpunished 築城院真鑑 (RC-CHAR-0021; 0 appearances/lines/credit in E22).",
+    "5. Concrete post-blast dissolution or survival proof for カロン・セイガ (RC-CHAR-0029; last onscreen frame E19 1246.092 s, RC-KNOW-0143).",
+    "6. Residual trace and exact overwrite agency of engineered hollow vessel シリウス (RC-CHAR-0035; omitted from E22 1303.5 s 12-Creation watercolor).",
+    "7. Pre-E18 C333 offscreen informant channel by which アリステリア first learned アルタイル killed 煌樹まみか (RC-KNOW-0130, RC-FC-0099).",
+    "8. Three permanently unclosed early channels: 煌樹まみか's pre-E08 source on [AO: せつなちゃん] (RC-KNOW-0062), absence of formal coalition briefing on 煌樹まみか's dissolution (RC-KNOW-0065), and 菊地原亜希's E08 C041 cyber-trace.",
+    "9. Early unexplicated metaphysical & mechanical terms: [AO: みはしら], [AO: せいしんのいち], E01/2016-08-23 exact etiology (RC-WORLD-0006/0024), E06 detection lead (RC-FC-0034), E04 手順 pretext vs. partial truth, and ブリッツ・トーカー's wrist-dial physics/deadline (RC-WORLD-0039/0051)."
+  ],
+  "non_mutating_upstream_errata_registry_12": [
+    {
+      "id": "ERRATUM-E08-C056",
+      "affected": "RC-REL-0101",
+      "correction": "まりね's E08 awe toward 駿河駿馬 is verbatim C056 [AO: 駿河さんって女性だったんですね！] & C058 [AO: ほぉー…この人があの絵を描いていたのか…すごい…]."
+    },
+    {
+      "id": "ERRATUM-E10-C136",
+      "affected": "RC_E10_DEEP_READING.md L55",
+      "correction": "アリステリア's rooftop register collapse toward 颯太 spans E10 C107-148; C136 alone is 私はマミカを救おうとした."
+    },
+    {
+      "id": "ERRATUM-E11-C222",
+      "affected": "RC-REL-0121, RC-STATE-0093",
+      "correction": "鹿屋瑠偉's その世界は誰が作るのさ、颯太 is E11 C222 (span C207-222; C220 is うん)."
+    },
+    {
+      "id": "ERRATUM-E12-BOOKSTORE",
+      "affected": "RC_E12_DEEP_READING.md, RC-STATE-0103, RC-CHAR-0014, RC-EV-0118, RC-CL-0101",
+      "correction": "アリステリア's cited witness (E12 C175-181) is 水篠颯太 on E10's rooftop (C108-128 / C145); zero E08 bookstore encounter and zero E12 flashback in 000684-000692."
+    },
+    {
+      "id": "ERRATUM-E14-C263",
+      "affected": "RC-REL-0157",
+      "correction": "E14 C261 = 水篠颯太; C262 (よかったら皆さんで) = まりね; C263 (ありがとうございま—) = male workroom colleague."
+    },
+    {
+      "id": "ERRATUM-E14-C281",
+      "affected": "RC-REL-0153, RC-STATE-0122",
+      "correction": "E14 C281 (絵に描いたようなツンデレやんか, 000839) is spoken by 駿河駿馬 (寿美菜子); 松原崇's teasing line to 八頭司遼 is C273."
+    },
+    {
+      "id": "ERRATUM-E15-C286",
+      "affected": "RC-EV-0159",
+      "correction": "中乃鐘昌明's E15 C286 line before 大西にしお's C287 ファンディスク is どうすんだよ、具体的に (not それじゃ承認力が…)."
+    },
+    {
+      "id": "ERRATUM-E15-C360",
+      "affected": "RC-EV-0162, RC-REL-0170, RC-KNOW-0104, RC-CL-0149",
+      "correction": "Untouched 1080p frames E15 000949-000959 & 001114 prove ブリッツ・トーカー did NOT exit earshot; アルタイル rests her forehead against his chest while whispering C360 (あなたの娘御にこそ祈るよ, 1321.86-1324.20 s)."
+    },
+    {
+      "id": "ERRATUM-E18-C321",
+      "affected": "RC-STATE-0182, RC-REL-0210 (anchored to RC-EV-0201 / RC-CL-0188)",
+      "correction": "八頭司遼's E18 C321 CIC scream is strictly [AO: あいつぅぅぅーー！！] (1224.84-1226.26 s), NOT 俺の原稿返せー！."
+    },
+    {
+      "id": "ERRATUM-E19-C090",
+      "affected": "RC_E19_DEEP_READING.md L38, RC-KNOW-0132",
+      "correction": "弥勒寺優夜 (E19 C088-090) jokes he thought he would need メッチン to persuade stubborn 白亜翔 all night; his アルタイル world-annihilation warning is C068-071."
+    },
+    {
+      "id": "ERRATUM-E19-C155/C254/C300-301/C319",
+      "affected": "RC-STATE-0186, RC-REL-0226, RC_E19_DEEP_READING.md",
+      "correction": "カロン・セイガ's 俺はもう疲れたんだ is C155 (C156 = 松原崇); 鹿屋瑠偉's セレジアの方がよっぽどお前なんかより主人公らしいよ is C254; セレジア orders リフレクターフィールド at C300-301, ~60 s before C319 (あなただって主人公でしょ)."
+    },
+    {
+      "id": "ERRATUM-E19-C167",
+      "affected": "RC_E19_DEEP_READING.md L42",
+      "correction": "E19 C166-168 (功名せよ。主人公たる、緋色のアリステリア！) is spoken by アルタイル mocking アリステリア, answered by アリステリア at C169-176."
+    }
+  ],
+  "provenance_files": {
+    "series/re-creators/independent/RC-GEMINI-NEON/PUBLICATION_README.md": {
+      "bytes": 5173,
+      "sha256": "2e530d4d0d77ceb8f977c8dacd3f4713da22658b914c7c1a845645d67a35e20b"
+    },
+    "series/re-creators/independent/RC-GEMINI-NEON/RC_GEMINI_NEON_ARTIFACT_MANIFEST.md": {
+      "bytes": 32478,
+      "sha256": "9ebc126e43fc98a25ff52d1583bb09325bbd9897abd339e1c279d536f1e57ef4"
+    }
+  },
+  "artifacts": [
+    {
+      "category": "run_corpus_map",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/RC_GEMINI_NEON_CURRENT_STATE_AND_CORPUS_MAP.md",
+      "filename": "RC_GEMINI_NEON_CURRENT_STATE_AND_CORPUS_MAP.md",
+      "original_freeze_bytes": 24956,
+      "original_freeze_sha256": "a18f24532e617100cd2fc455b98fbd0073524d5d7060c43221308a7ec8b76bf8",
+      "published_bytes": 24722,
+      "published_sha256": "d8a9342e88896f2fe8564d92e37bf9547dd69c33cc47e0d518b8b280935dac9b",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "adjusted_relative_links_for_independent_lane"
+      ]
+    },
+    {
+      "category": "cumulative_ledger_or_register",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/RC_SOURCE_REGISTER.md",
+      "filename": "RC_SOURCE_REGISTER.md",
+      "original_freeze_bytes": 23662,
+      "original_freeze_sha256": "6ebfc08abc9262a0d074b17b46791668045193d8e0a03b7c74337f4b6e13a34c",
+      "published_bytes": 23662,
+      "published_sha256": "6ebfc08abc9262a0d074b17b46791668045193d8e0a03b7c74337f4b6e13a34c",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "cumulative_ledger_or_register",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/RC_CHARACTER_AND_WORLD_LEDGER.md",
+      "filename": "RC_CHARACTER_AND_WORLD_LEDGER.md",
+      "original_freeze_bytes": 475823,
+      "original_freeze_sha256": "61984a0fa93449c40e883079049d8f0cedd718fe9328dbb49561e0ddada2e699",
+      "published_bytes": 475823,
+      "published_sha256": "61984a0fa93449c40e883079049d8f0cedd718fe9328dbb49561e0ddada2e699",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "cumulative_ledger_or_register",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/RC_EVIDENCE_AND_CLAIM_LEDGER.md",
+      "filename": "RC_EVIDENCE_AND_CLAIM_LEDGER.md",
+      "original_freeze_bytes": 396560,
+      "original_freeze_sha256": "1ce76f4fb5d82c1639d07ea99c5eb9e97937eb96de8c392dc3013d4f386b28a3",
+      "published_bytes": 396560,
+      "published_sha256": "1ce76f4fb5d82c1639d07ea99c5eb9e97937eb96de8c392dc3013d4f386b28a3",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "execution_plan",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/RC_AV_EXECUTION_AND_RECONCILIATION_PLAN.md",
+      "filename": "RC_AV_EXECUTION_AND_RECONCILIATION_PLAN.md",
+      "original_freeze_bytes": 11865,
+      "original_freeze_sha256": "9749e635af24816583c9f158a1c01103e96c57b94dccafa42b296d03bac2725f",
+      "published_bytes": 11865,
+      "published_sha256": "9749e635af24816583c9f158a1c01103e96c57b94dccafa42b296d03bac2725f",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E01_DEEP_READING.md",
+      "filename": "RC_E01_DEEP_READING.md",
+      "original_freeze_bytes": 65544,
+      "original_freeze_sha256": "56a2a89e658895cecbfeb424154bc7ec3eccad7ad463eb129b64fcc56c56e04c",
+      "published_bytes": 65576,
+      "published_sha256": "7b5cb88d90740e0ae7c2950d83d7815d86126896c4db6d52fa191ba3db1a5a81",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "completed_draft_noncurrent_authority_quartet",
+        "standardized_do_not_use_as_literary_evidence_true"
+      ]
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E02_DEEP_READING.md",
+      "filename": "RC_E02_DEEP_READING.md",
+      "original_freeze_bytes": 59608,
+      "original_freeze_sha256": "76e5f414d065f1b5c14b3f134e92ff8f7a21f28bcf7d59866cfa96e1a37aacad",
+      "published_bytes": 59640,
+      "published_sha256": "6b29a1601af85db52c08c054fc8371e8ee07b405255af902c10b78e72713a3a3",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "completed_draft_noncurrent_authority_quartet",
+        "standardized_do_not_use_as_literary_evidence_true"
+      ]
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E03_DEEP_READING.md",
+      "filename": "RC_E03_DEEP_READING.md",
+      "original_freeze_bytes": 67311,
+      "original_freeze_sha256": "04c57aa27aa8b9377d540480bd800361305dab1b8efb40eeee4e3b5449e5d120",
+      "published_bytes": 67310,
+      "published_sha256": "de5bd80672b8748b0e39285965409d62ce4ee627b0f9e65186efd66cd231bec6",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "standardized_do_not_use_as_literary_evidence_true"
+      ]
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E04_DEEP_READING.md",
+      "filename": "RC_E04_DEEP_READING.md",
+      "original_freeze_bytes": 72249,
+      "original_freeze_sha256": "4aae8e864165acbe631953fa3096160be08c28d499e8ef3cf8baadc7dacb08a7",
+      "published_bytes": 72249,
+      "published_sha256": "4aae8e864165acbe631953fa3096160be08c28d499e8ef3cf8baadc7dacb08a7",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E05_DEEP_READING.md",
+      "filename": "RC_E05_DEEP_READING.md",
+      "original_freeze_bytes": 50890,
+      "original_freeze_sha256": "6dc274cae15f0167bc281a9b3244d69bb313ccdb6dba55453e8eec6124882a88",
+      "published_bytes": 50890,
+      "published_sha256": "6dc274cae15f0167bc281a9b3244d69bb313ccdb6dba55453e8eec6124882a88",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E06_DEEP_READING.md",
+      "filename": "RC_E06_DEEP_READING.md",
+      "original_freeze_bytes": 70805,
+      "original_freeze_sha256": "a6ddede98956e4a963dc762fc62611a0766e115f7780e9dc5c31ac42bbe334fc",
+      "published_bytes": 70805,
+      "published_sha256": "a6ddede98956e4a963dc762fc62611a0766e115f7780e9dc5c31ac42bbe334fc",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E07_DEEP_READING.md",
+      "filename": "RC_E07_DEEP_READING.md",
+      "original_freeze_bytes": 48089,
+      "original_freeze_sha256": "ab800d233c6349726bfa6038a6669200b73d97988dc736657887c6daa16d3ab6",
+      "published_bytes": 48089,
+      "published_sha256": "ab800d233c6349726bfa6038a6669200b73d97988dc736657887c6daa16d3ab6",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E08_DEEP_READING.md",
+      "filename": "RC_E08_DEEP_READING.md",
+      "original_freeze_bytes": 47234,
+      "original_freeze_sha256": "bb353e845fa6a5193a452e5c6b2d8dcfc1e807c4b73bf872d167af6cdf88c0b2",
+      "published_bytes": 47234,
+      "published_sha256": "bb353e845fa6a5193a452e5c6b2d8dcfc1e807c4b73bf872d167af6cdf88c0b2",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E09_DEEP_READING.md",
+      "filename": "RC_E09_DEEP_READING.md",
+      "original_freeze_bytes": 42115,
+      "original_freeze_sha256": "c5fa15b02d5253dbb0ffffbd470db5d385d85297b1b0b12757986535ab5d636e",
+      "published_bytes": 42115,
+      "published_sha256": "c5fa15b02d5253dbb0ffffbd470db5d385d85297b1b0b12757986535ab5d636e",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E10_DEEP_READING.md",
+      "filename": "RC_E10_DEEP_READING.md",
+      "original_freeze_bytes": 40478,
+      "original_freeze_sha256": "2a7d4d04a3bd95308cf2245b1bf1034da0f30b7b2575df0295f3d5291180d785",
+      "published_bytes": 40478,
+      "published_sha256": "2a7d4d04a3bd95308cf2245b1bf1034da0f30b7b2575df0295f3d5291180d785",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E11_DEEP_READING.md",
+      "filename": "RC_E11_DEEP_READING.md",
+      "original_freeze_bytes": 44554,
+      "original_freeze_sha256": "e092407b4ee8603a9d4b66a0af68c041b2dd413154f3092f0b62802e75d8b89b",
+      "published_bytes": 44554,
+      "published_sha256": "e092407b4ee8603a9d4b66a0af68c041b2dd413154f3092f0b62802e75d8b89b",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E12_DEEP_READING.md",
+      "filename": "RC_E12_DEEP_READING.md",
+      "original_freeze_bytes": 32630,
+      "original_freeze_sha256": "d25cada84298dbb5edb61c7e5738ea1f805d15da96bbf2208ed5b2f61721a9d2",
+      "published_bytes": 32630,
+      "published_sha256": "d25cada84298dbb5edb61c7e5738ea1f805d15da96bbf2208ed5b2f61721a9d2",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E13_DEEP_READING.md",
+      "filename": "RC_E13_DEEP_READING.md",
+      "original_freeze_bytes": 41469,
+      "original_freeze_sha256": "7a1dff2035cd3d15837059db7df81c76a7f3f72c77b775612d2ed63e8fb5d15e",
+      "published_bytes": 41469,
+      "published_sha256": "7a1dff2035cd3d15837059db7df81c76a7f3f72c77b775612d2ed63e8fb5d15e",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E14_DEEP_READING.md",
+      "filename": "RC_E14_DEEP_READING.md",
+      "original_freeze_bytes": 29098,
+      "original_freeze_sha256": "4c818065d416b945c11d4274d5f587121d54eec936f2f4991064dc6a672e4a0c",
+      "published_bytes": 29098,
+      "published_sha256": "4c818065d416b945c11d4274d5f587121d54eec936f2f4991064dc6a672e4a0c",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E15_DEEP_READING.md",
+      "filename": "RC_E15_DEEP_READING.md",
+      "original_freeze_bytes": 26201,
+      "original_freeze_sha256": "3dd8a62a42a7daca01fb4b264d2ae3541e090192eb10c4168801af4e66c6b767",
+      "published_bytes": 26201,
+      "published_sha256": "3dd8a62a42a7daca01fb4b264d2ae3541e090192eb10c4168801af4e66c6b767",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E16_DEEP_READING.md",
+      "filename": "RC_E16_DEEP_READING.md",
+      "original_freeze_bytes": 26926,
+      "original_freeze_sha256": "0c245b3aabfabb9632822c61711bfc76eb58024bb53a338040cbe9616993de70",
+      "published_bytes": 26926,
+      "published_sha256": "0c245b3aabfabb9632822c61711bfc76eb58024bb53a338040cbe9616993de70",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E17_DEEP_READING.md",
+      "filename": "RC_E17_DEEP_READING.md",
+      "original_freeze_bytes": 25800,
+      "original_freeze_sha256": "0a53c8410fda8d2223f9b54f2a9f7afd9e7b3468eb9c13a878969c9c8f15323e",
+      "published_bytes": 25800,
+      "published_sha256": "0a53c8410fda8d2223f9b54f2a9f7afd9e7b3468eb9c13a878969c9c8f15323e",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E18_DEEP_READING.md",
+      "filename": "RC_E18_DEEP_READING.md",
+      "original_freeze_bytes": 25668,
+      "original_freeze_sha256": "62e003e6c5bdb5615bc9503b89748edd0889b0c6511c2ce9aa58203aacadd100",
+      "published_bytes": 25668,
+      "published_sha256": "62e003e6c5bdb5615bc9503b89748edd0889b0c6511c2ce9aa58203aacadd100",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E19_DEEP_READING.md",
+      "filename": "RC_E19_DEEP_READING.md",
+      "original_freeze_bytes": 41689,
+      "original_freeze_sha256": "b1046180006e5bdec42fbcb596379d683126cecb0aea5a753622f60dca7a51c1",
+      "published_bytes": 41689,
+      "published_sha256": "b1046180006e5bdec42fbcb596379d683126cecb0aea5a753622f60dca7a51c1",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E20_DEEP_READING.md",
+      "filename": "RC_E20_DEEP_READING.md",
+      "original_freeze_bytes": 33409,
+      "original_freeze_sha256": "4ceaefd488a81cf8303599cfc1debcf82272f850cf1d4e2e8e2ab4a5b30eb77a",
+      "published_bytes": 33409,
+      "published_sha256": "4ceaefd488a81cf8303599cfc1debcf82272f850cf1d4e2e8e2ab4a5b30eb77a",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E21_DEEP_READING.md",
+      "filename": "RC_E21_DEEP_READING.md",
+      "original_freeze_bytes": 41420,
+      "original_freeze_sha256": "9e6e9f6ab7c106ce4810e452222bb97790dd879d985a9053fe2344fc8617eeb9",
+      "published_bytes": 41420,
+      "published_sha256": "9e6e9f6ab7c106ce4810e452222bb97790dd879d985a9053fe2344fc8617eeb9",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_deep_reading",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/02 Sequential Readings/RC_E22_DEEP_READING.md",
+      "filename": "RC_E22_DEEP_READING.md",
+      "original_freeze_bytes": 34552,
+      "original_freeze_sha256": "ceb059a2b03ff140dfbe8ebf52d90521db5a549edfcf0e56c0c66244a5aba52c",
+      "published_bytes": 34552,
+      "published_sha256": "ceb059a2b03ff140dfbe8ebf52d90521db5a549edfcf0e56c0c66244a5aba52c",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E01_TRANSACTION.md",
+      "filename": "RC_E01_TRANSACTION.md",
+      "original_freeze_bytes": 9897,
+      "original_freeze_sha256": "52b855ccf24442262d1720446fa0931adc1ecdbdd5eadda63912ba86ab1138f8",
+      "published_bytes": 9930,
+      "published_sha256": "48455c27df73fcfb6d4bccc96abc3e065095c11339bf3499c744759a04c3edc7",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "completed_draft_noncurrent_authority_quartet"
+      ]
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E02_TRANSACTION.md",
+      "filename": "RC_E02_TRANSACTION.md",
+      "original_freeze_bytes": 9380,
+      "original_freeze_sha256": "5ccb5779a460d4e0bfb1eee920c12dfb5becf472cc29928680c9998aaa7aa1c2",
+      "published_bytes": 9413,
+      "published_sha256": "1deef895c52ff43745c85a74a58be26d4349bec7cecdac1d6d8749c26f594c16",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "completed_draft_noncurrent_authority_quartet"
+      ]
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E03_TRANSACTION.md",
+      "filename": "RC_E03_TRANSACTION.md",
+      "original_freeze_bytes": 10060,
+      "original_freeze_sha256": "b2d0e60bb4392af0204a37a2cf578808d1edd02763c82d958121e973a12b35f0",
+      "published_bytes": 10060,
+      "published_sha256": "b2d0e60bb4392af0204a37a2cf578808d1edd02763c82d958121e973a12b35f0",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E04_TRANSACTION.md",
+      "filename": "RC_E04_TRANSACTION.md",
+      "original_freeze_bytes": 11337,
+      "original_freeze_sha256": "cd5237546d09646cd190e8870afbe762543375cc57bd36812515667f656986e1",
+      "published_bytes": 11337,
+      "published_sha256": "cd5237546d09646cd190e8870afbe762543375cc57bd36812515667f656986e1",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E05_TRANSACTION.md",
+      "filename": "RC_E05_TRANSACTION.md",
+      "original_freeze_bytes": 10204,
+      "original_freeze_sha256": "25677077f86a9cc4c58efd8cf4dfc5df6cd34982e788d7f4377b2999ccf499d4",
+      "published_bytes": 10204,
+      "published_sha256": "25677077f86a9cc4c58efd8cf4dfc5df6cd34982e788d7f4377b2999ccf499d4",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E06_TRANSACTION.md",
+      "filename": "RC_E06_TRANSACTION.md",
+      "original_freeze_bytes": 10871,
+      "original_freeze_sha256": "3b5cef4cff6341b3cc44a576b7451d1bb184b1e87c32b7e17ea6005b844b0072",
+      "published_bytes": 10871,
+      "published_sha256": "3b5cef4cff6341b3cc44a576b7451d1bb184b1e87c32b7e17ea6005b844b0072",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E07_TRANSACTION.md",
+      "filename": "RC_E07_TRANSACTION.md",
+      "original_freeze_bytes": 10849,
+      "original_freeze_sha256": "254ae54d0938307c760f2bd3a832b9ba9b7931354617e3554c35d8e488083cf7",
+      "published_bytes": 10849,
+      "published_sha256": "254ae54d0938307c760f2bd3a832b9ba9b7931354617e3554c35d8e488083cf7",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E08_TRANSACTION.md",
+      "filename": "RC_E08_TRANSACTION.md",
+      "original_freeze_bytes": 12672,
+      "original_freeze_sha256": "3c69622d5ac626618ed705722a4f2a863f5af19b1a396591320f9aadb324bc6a",
+      "published_bytes": 12672,
+      "published_sha256": "3c69622d5ac626618ed705722a4f2a863f5af19b1a396591320f9aadb324bc6a",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E09_TRANSACTION.md",
+      "filename": "RC_E09_TRANSACTION.md",
+      "original_freeze_bytes": 11610,
+      "original_freeze_sha256": "dff45acfd8e37f85bf6f587838129f98d19f44dafb346756ab3fc2b3af0b5c79",
+      "published_bytes": 11610,
+      "published_sha256": "dff45acfd8e37f85bf6f587838129f98d19f44dafb346756ab3fc2b3af0b5c79",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E10_TRANSACTION.md",
+      "filename": "RC_E10_TRANSACTION.md",
+      "original_freeze_bytes": 11892,
+      "original_freeze_sha256": "22c2f4fce185293a383979c25357b59f75212553f1f8de12c7c2bc906ecc656e",
+      "published_bytes": 11892,
+      "published_sha256": "22c2f4fce185293a383979c25357b59f75212553f1f8de12c7c2bc906ecc656e",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E11_TRANSACTION.md",
+      "filename": "RC_E11_TRANSACTION.md",
+      "original_freeze_bytes": 12166,
+      "original_freeze_sha256": "5d0bdbad79d3a872540d00ea27dfd002c45a3a9deb7fea315e093c927825ab4a",
+      "published_bytes": 12166,
+      "published_sha256": "5d0bdbad79d3a872540d00ea27dfd002c45a3a9deb7fea315e093c927825ab4a",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E12_TRANSACTION.md",
+      "filename": "RC_E12_TRANSACTION.md",
+      "original_freeze_bytes": 11950,
+      "original_freeze_sha256": "85d79c5a2f0ce747b260d857a43634340781e4d31c7dfb1e0587e5b4e77c193d",
+      "published_bytes": 11950,
+      "published_sha256": "85d79c5a2f0ce747b260d857a43634340781e4d31c7dfb1e0587e5b4e77c193d",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E13_TRANSACTION.md",
+      "filename": "RC_E13_TRANSACTION.md",
+      "original_freeze_bytes": 13448,
+      "original_freeze_sha256": "9117d1bd265c8bba51b68d19c1faa147be76936d0ba658d91ec4dad9e20a81b0",
+      "published_bytes": 13448,
+      "published_sha256": "9117d1bd265c8bba51b68d19c1faa147be76936d0ba658d91ec4dad9e20a81b0",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E14_TRANSACTION.md",
+      "filename": "RC_E14_TRANSACTION.md",
+      "original_freeze_bytes": 12188,
+      "original_freeze_sha256": "2aa59c4744e5aa1802cbd720aa050f26f993baa3bbd7035825c0b9125ab59b59",
+      "published_bytes": 12188,
+      "published_sha256": "2aa59c4744e5aa1802cbd720aa050f26f993baa3bbd7035825c0b9125ab59b59",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E15_TRANSACTION.md",
+      "filename": "RC_E15_TRANSACTION.md",
+      "original_freeze_bytes": 11666,
+      "original_freeze_sha256": "da1c6977e77491293a97592d63e3be373a43c66448945150971ca6c8ca7a0719",
+      "published_bytes": 11666,
+      "published_sha256": "da1c6977e77491293a97592d63e3be373a43c66448945150971ca6c8ca7a0719",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E16_TRANSACTION.md",
+      "filename": "RC_E16_TRANSACTION.md",
+      "original_freeze_bytes": 12031,
+      "original_freeze_sha256": "132aa5cd11c880e95b247f50c973f2b8fcc9705f8b5496e2065f3a54664eb5b0",
+      "published_bytes": 12031,
+      "published_sha256": "132aa5cd11c880e95b247f50c973f2b8fcc9705f8b5496e2065f3a54664eb5b0",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E17_TRANSACTION.md",
+      "filename": "RC_E17_TRANSACTION.md",
+      "original_freeze_bytes": 11762,
+      "original_freeze_sha256": "5dd8b61b29efa1f6ffc8e3e34dd80aca05c4d7f40e6f59e8aa40671dbbb42a37",
+      "published_bytes": 11762,
+      "published_sha256": "5dd8b61b29efa1f6ffc8e3e34dd80aca05c4d7f40e6f59e8aa40671dbbb42a37",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E18_TRANSACTION.md",
+      "filename": "RC_E18_TRANSACTION.md",
+      "original_freeze_bytes": 12649,
+      "original_freeze_sha256": "53fc6a197581c1db8c551971736d060c1eb16b4feba9ad60ba880b35e27e0910",
+      "published_bytes": 12649,
+      "published_sha256": "53fc6a197581c1db8c551971736d060c1eb16b4feba9ad60ba880b35e27e0910",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E19_TRANSACTION.md",
+      "filename": "RC_E19_TRANSACTION.md",
+      "original_freeze_bytes": 11815,
+      "original_freeze_sha256": "32628cfa0772e34e1c08c5fda880e0d45cfeab7688edeaf6fd3208ceb7b0f560",
+      "published_bytes": 11815,
+      "published_sha256": "32628cfa0772e34e1c08c5fda880e0d45cfeab7688edeaf6fd3208ceb7b0f560",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E20_TRANSACTION.md",
+      "filename": "RC_E20_TRANSACTION.md",
+      "original_freeze_bytes": 11255,
+      "original_freeze_sha256": "7f8edceed756a6c6396217a7e457417c03a6292dc80e7bd86062d275f680d97f",
+      "published_bytes": 11255,
+      "published_sha256": "7f8edceed756a6c6396217a7e457417c03a6292dc80e7bd86062d275f680d97f",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E21_TRANSACTION.md",
+      "filename": "RC_E21_TRANSACTION.md",
+      "original_freeze_bytes": 11993,
+      "original_freeze_sha256": "64096c9ed67b03fee3b54e4734d52b5955abe65d13ab026e71fe7256a5cbb9ea",
+      "published_bytes": 11993,
+      "published_sha256": "64096c9ed67b03fee3b54e4734d52b5955abe65d13ab026e71fe7256a5cbb9ea",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "sequential_checkpoint",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/checkpoints/RC_E22_TRANSACTION.md",
+      "filename": "RC_E22_TRANSACTION.md",
+      "original_freeze_bytes": 12839,
+      "original_freeze_sha256": "f66697e2767384adce510f9107c54f3a782421f6f20c8a613b04351aaedc60da",
+      "published_bytes": 12839,
+      "published_sha256": "f66697e2767384adce510f9107c54f3a782421f6f20c8a613b04351aaedc60da",
+      "byte_identical_to_original": true,
+      "normalizations": []
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_ALICETARIA_FEBRUARY_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_ALICETARIA_FEBRUARY_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 99423,
+      "original_freeze_sha256": "239b4599faaa380215f70f480a0dc4134d515131ca4256afb49332bf7ca49716",
+      "published_bytes": 99385,
+      "published_sha256": "cd7faf397cd07eaf344323573ef2e0a8c2aec592630f81cf0fc5cf579295088a",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_ALTAIR_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_ALTAIR_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 109668,
+      "original_freeze_sha256": "a9e975bbb5d4429fd16d3b968de6fe6fcc2c31763819a01a1c7cacd1ce2a3677",
+      "published_bytes": 109597,
+      "published_sha256": "2a8cd356ff710b97aea1f316aef524061a532eb556c187437fe559339a2edf87",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_BLITZ_TALKER_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_BLITZ_TALKER_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 80963,
+      "original_freeze_sha256": "8c7aeef515f59356acdf13c6655c9383f37e3779e84ec9fcc15314586e473ca2",
+      "published_bytes": 80925,
+      "published_sha256": "e54653bbf1bb2e7fbc8d76f52713815b1f036278b322d51b61cdae22e27e2115",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_CHAR_0029_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_CHAR_0029_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 82071,
+      "original_freeze_sha256": "3539b80eb7ba832c5bfce0ff0b30fcb5157eb3e1c6d8650932104a39d29ae741",
+      "published_bytes": 82033,
+      "published_sha256": "224fc5d0385bdc740cd78b707b297f5f38025daf825922fd497b27fc8f7e0ff7",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS_WITH_MINOR_NOTES",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_CHAR_0031_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_CHAR_0031_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 78511,
+      "original_freeze_sha256": "82329634886fe090774e2bb121ea22f9a36ad6fbe6f9c1eb1c33fa811783e1de",
+      "published_bytes": 78473,
+      "published_sha256": "c87ffa254874a1f73ce6204cbec4f5bb714e4c69bd1e5bf2d9a40dd484ea4f96",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_GAI_TAKARADA_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_GAI_TAKARADA_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 97198,
+      "original_freeze_sha256": "56ea51b2ad56659b5552ded40105397dbd00a38001ce3acbd0c7ade6e28cf001",
+      "published_bytes": 97127,
+      "published_sha256": "c33437246afb8bc961851eb202eb289827ba7ed9ccf214f4ef662d9b8b8d87fc",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_HIKAYU_0030_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_HIKAYU_0030_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 76720,
+      "original_freeze_sha256": "6356bef4511134c8569534aec71806e08fe14a107f0c5f4a28c2bf9816d47ba9",
+      "published_bytes": 76682,
+      "published_sha256": "81e1bee93ac72b0e9c720db7cb4336e7d6462ef8b96f2f7fce86fd87f4ccad4b",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS_WITH_MINOR_NOTES",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_KIKUCHIHARA_0017_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_KIKUCHIHARA_0017_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 76583,
+      "original_freeze_sha256": "6220eb5492a0591dba39779cec97c419b201efd234d920959bef0d140e3afe84",
+      "published_bytes": 76545,
+      "published_sha256": "4ef66141b80604f69cc4c436e4bc41f5b3db02d1cc284d812b271528b5287522",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_MAGANE_0021_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_MAGANE_0021_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 91260,
+      "original_freeze_sha256": "d47e3322fe9f41847663f8834cf289486764132e2c0fdd9bd95070043757fc72",
+      "published_bytes": 91222,
+      "published_sha256": "a8165cc6d0174a171fa341d178492d1ebfc16fbee77635206d7e1cfaeece43f5",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS_WITH_MINOR_NOTES",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_MAMIKA_KIRAMEKI_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_MAMIKA_KIRAMEKI_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 85612,
+      "original_freeze_sha256": "10911a64293f6747a5e33d7e814ac44aec4f75e189f9f1922e00a416464f6e73",
+      "published_bytes": 85574,
+      "published_sha256": "ed8632722d452a660e6560e6bfec1dba9e10a13064cd1cf4ff8bd2c76af24937",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS_WITH_MINOR_NOTES",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_MARINE_0012_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_MARINE_0012_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 77714,
+      "original_freeze_sha256": "151b24c24816f771d3c8c82b43b7eb266761eead6226ad2c63e359d8b8ae1e37",
+      "published_bytes": 77676,
+      "published_sha256": "04b2a7ae7d3f79d76482f917c561a267f918981b417879f851465ef7457c0b38",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_MASAAKI_NAKANOGANE_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_MASAAKI_NAKANOGANE_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 76111,
+      "original_freeze_sha256": "3a18d5e031e9f694a46dc7ed9f83172fdc3912278529ff29c42dfdd1d7c2c796",
+      "published_bytes": 76073,
+      "published_sha256": "63abc2be8ed4ae2180b9a7a72cf47aea40f249689ddac4a142ff0294822a49c2",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_METEORA_OESTERREICH_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_METEORA_OESTERREICH_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 87709,
+      "original_freeze_sha256": "273ad698965fdc8e48ba1c629339bb6cedf5940a1ffb77ea644daaa4316a2c71",
+      "published_bytes": 87671,
+      "published_sha256": "b757ee4dd2294faa52881454bda7ce7a928873f31176d8cc26dbb36c1701e473",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS_WITH_MINOR_NOTES",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_RUI_KANOYA_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_RUI_KANOYA_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 89348,
+      "original_freeze_sha256": "20d4b9642138332faad2f426e11a771c63ffb5cb7befafdb450faea5178c5737",
+      "published_bytes": 89310,
+      "published_sha256": "54b539d06180028c7b6ed903f686eb06ec2103fa25cfe581071d5902146d6056",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS_WITH_MINOR_NOTES",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_RYO_YATOJI_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_RYO_YATOJI_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 99369,
+      "original_freeze_sha256": "319d930fbbb0c2cb6ce4c54bc88982d08954dccb424fba6a8bd24a80f65b64db",
+      "published_bytes": 99331,
+      "published_sha256": "9c17d26cd9126f3c840e3386d0a5258d5a875ce6e41a5c485e80fc98b545d3aa",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_SELESIA_UPITIRIA_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_SELESIA_UPITIRIA_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 78692,
+      "original_freeze_sha256": "6ee8d2dff5e7b916e8e11a87f4a6ae4bcd5b82831d001f8dc037a6ccf9e1c29a",
+      "published_bytes": 78654,
+      "published_sha256": "e72cf381c071280eb1721b162c25e9286f5eed87085d3b2f9e1b6c6890e0a294",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS_WITH_MINOR_NOTES",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_SETUNA_CREATION_0036_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_SETUNA_CREATION_0036_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 83194,
+      "original_freeze_sha256": "c92cbc44897bfee6e15d170e8176248d875ba4db55a6402b21d73d45daf99f7a",
+      "published_bytes": 83156,
+      "published_sha256": "632fc0bb2cce38ab67cb5967b7bb10a05ce20f031319d384220cf75e4ddbac72",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_SETUNA_SHIMAZAKI_0007_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_SETUNA_SHIMAZAKI_0007_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 76745,
+      "original_freeze_sha256": "41415e5d50447160c22f419558855a4e8ae46ce7d9bfbfea2a3cabff23005522",
+      "published_bytes": 76707,
+      "published_sha256": "fb4cbdef018fbd51e04e64fd1b4982dc8281ef7be090e977d46dfbdc7b0ecb30",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS_WITH_MINOR_NOTES",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_SHUNMA_SURUGA_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_SHUNMA_SURUGA_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 92329,
+      "original_freeze_sha256": "bbc4e075b8ba10a10552ed47437ea3e3622aa07e93a63763418cf70331c23496",
+      "published_bytes": 92291,
+      "published_sha256": "8d78e453065bbaa1c47e270c8cc9f2e4fb12719c3d8b7e4dd10373ed0c7aeeb2",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_SOTA_MIZUSHINO_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_SOTA_MIZUSHINO_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 95615,
+      "original_freeze_sha256": "5763dc529c88780e559889b7b6675ed0c6df9609b4bdc10ce9545c6ff1c386cf",
+      "published_bytes": 95544,
+      "published_sha256": "0a3a5e803650c9fea5ea4fccea1468e1bf29bf230a1df08f2de23a622f4be0d9",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS_WITH_MINOR_NOTES",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_TAKASHI_MATSUBARA_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_TAKASHI_MATSUBARA_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 95227,
+      "original_freeze_sha256": "e6ca9912eb298e6152e2e7409edcac5a2a1021ed9ac1c463276d955e802b9160",
+      "published_bytes": 95189,
+      "published_sha256": "9033e7b51dbc31eef49ef1ce11d6afa3abb37a5cdb7caac7e857cfcb06cc8951",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "character_monograph",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/03 Character Analyses/RC_YUYA_MIROKUJI_CHARACTER_MONOGRAPH_E22.md",
+      "filename": "RC_YUYA_MIROKUJI_CHARACTER_MONOGRAPH_E22.md",
+      "original_freeze_bytes": 86977,
+      "original_freeze_sha256": "0dbc410316073e60f4aed37af30dacbfc3b2d2e4f78e4c33d3d3f4a1a115923e",
+      "published_bytes": 86939,
+      "published_sha256": "81934328fa280bfdc7e52d0c13115059a8b3dd010b8a4a29f5f46adf190e54bd",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "specialist_synthesis",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/04 Specialist Syntheses/RC_AUDIOVISUAL_AND_MUSICAL_DRAMATURGY_SYNTHESIS_E22.md",
+      "filename": "RC_AUDIOVISUAL_AND_MUSICAL_DRAMATURGY_SYNTHESIS_E22.md",
+      "original_freeze_bytes": 129513,
+      "original_freeze_sha256": "e5ee24575b5bf42a35c9a346a95c00e389065034d0dc93fd1d30c1a7c1b1befc",
+      "published_bytes": 129082,
+      "published_sha256": "aef39348f66640a8bf055506962158fa7133ca576f4fbc302b559a741383d8bc",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "normalized_crlf_to_lf",
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "specialist_synthesis",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/04 Specialist Syntheses/RC_CREATOR_CREATION_AND_RELATIONSHIPS_STUDY_E22.md",
+      "filename": "RC_CREATOR_CREATION_AND_RELATIONSHIPS_STUDY_E22.md",
+      "original_freeze_bytes": 138789,
+      "original_freeze_sha256": "327f28f2c3f6b7371264716f255701fffeaba3cc93c542d16450b19ef23f4f2e",
+      "published_bytes": 138751,
+      "published_sha256": "70fa5904b1df69c49d40f03569fd7880067107de8e314d866083baeaec1a7b40",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "specialist_synthesis",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/04 Specialist Syntheses/RC_NARRATIVE_ONTOLOGY_AND_CAUSALITY_STUDY_E22.md",
+      "filename": "RC_NARRATIVE_ONTOLOGY_AND_CAUSALITY_STUDY_E22.md",
+      "original_freeze_bytes": 118136,
+      "original_freeze_sha256": "05221720aca2e2572e0b81e47bdad50f39f3aec8ee2399ba37f2a55a45713923",
+      "published_bytes": 118065,
+      "published_sha256": "ce48a607aecde7ad5c01051da205c9e88307aa47ff4d619ba4d85d2e79e7273b",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "specialist_synthesis",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/04 Specialist Syntheses/RC_THEMATIC_AND_PHILOSOPHICAL_SYNTHESIS_E22.md",
+      "filename": "RC_THEMATIC_AND_PHILOSOPHICAL_SYNTHESIS_E22.md",
+      "original_freeze_bytes": 116221,
+      "original_freeze_sha256": "1a53ff598c47d4c666007d06ad31708d0a8e0cf594ec2664f34d35eb017e9511",
+      "published_bytes": 116183,
+      "published_sha256": "a36214380bdec7cdc9157c15cfc506d7d94fed16d85196a9f6f3103da37e255a",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "full_series_integrated_synthesis",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/05 Integrated Synthesis/RC_FULL_SERIES_INTEGRATED_SYNTHESIS_E22.md",
+      "filename": "RC_FULL_SERIES_INTEGRATED_SYNTHESIS_E22.md",
+      "original_freeze_bytes": 160504,
+      "original_freeze_sha256": "84a00ceafd06201a017e6fc96ea6be6c597eaf6bcb3ff8469aa07b9d9bb36470",
+      "published_bytes": 159898,
+      "published_sha256": "0bca4d90b66bcc53f80b276efd35654f7ef224626d879ad0accf1d717568e981",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "normalized_crlf_to_lf",
+        "sanitized_local_windows_paths"
+      ],
+      "finding_1_self_contained_usability": "PASS",
+      "finding_2_source_fidelity": "PASS"
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_ALICETARIA_FEBRUARY_E22.md",
+      "filename": "REVIEW_RC_ALICETARIA_FEBRUARY_E22.md",
+      "original_freeze_bytes": 28579,
+      "original_freeze_sha256": "b9efd5314d696e412808528b618ee4f5574dca1d4b2e3c3bfe7ace470d404226",
+      "published_bytes": 28531,
+      "published_sha256": "b70de5377ecd99b2624b2a906a737419b3a5f0fff1a902cd2b35d9c9e5861cf9",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_ALTAIR_E22.md",
+      "filename": "REVIEW_RC_ALTAIR_E22.md",
+      "original_freeze_bytes": 24970,
+      "original_freeze_sha256": "3b0ed8d0facb7da3c8dbdd7b4c4ab73b675be2d66044dc45458af1dd8616eacb",
+      "published_bytes": 24884,
+      "published_sha256": "a90c1180c8e1191489fb2c8f17c9119f26c4a707c145f37416d60161eaf074d9",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_AUDIOVISUAL_AND_MUSICAL_DRAMATURGY_SYNTHESIS_E22.md",
+      "filename": "REVIEW_RC_AUDIOVISUAL_AND_MUSICAL_DRAMATURGY_SYNTHESIS_E22.md",
+      "original_freeze_bytes": 25499,
+      "original_freeze_sha256": "f151ef5207781ba738a889f0c6e025c10593345ff20a4648197cc538afb6e3ff",
+      "published_bytes": 25413,
+      "published_sha256": "6a1edf67935cbbca8807c71cb61a5ff15a10fa50c6f57b4e33b7b390372e963f",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_BLITZ_TALKER_E22.md",
+      "filename": "REVIEW_RC_BLITZ_TALKER_E22.md",
+      "original_freeze_bytes": 24340,
+      "original_freeze_sha256": "86390778c256fc0de7a60e0b977878294a8c4d5ffc76fa7fc2c6de8fe3ad9d6d",
+      "published_bytes": 24254,
+      "published_sha256": "f519cb2b131932d39e4777f7e44bd378da891d78d840e7eded315ef583ca4393",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_CHAR_0029_E22.md",
+      "filename": "REVIEW_RC_CHAR_0029_E22.md",
+      "original_freeze_bytes": 28190,
+      "original_freeze_sha256": "6e54d7f51d495f15626e7ed89665f4fc02f1c397230479bd75f0d4446368201b",
+      "published_bytes": 28104,
+      "published_sha256": "aebb341b972476c3264331a4f035dcf488741e8ee129d9e21e3b5e959590b8a3",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_CHAR_0031_E22.md",
+      "filename": "REVIEW_RC_CHAR_0031_E22.md",
+      "original_freeze_bytes": 26702,
+      "original_freeze_sha256": "107e63cc370b0b1d0a6f16abcc53934ee93a3fe10b1670cdda9fc79b967950f1",
+      "published_bytes": 26616,
+      "published_sha256": "1b47d76b07066e38baede618f090f467f5ec6e638eec42e611d9ba0817ac3787",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_CREATOR_CREATION_AND_RELATIONSHIPS_STUDY_E22.md",
+      "filename": "REVIEW_RC_CREATOR_CREATION_AND_RELATIONSHIPS_STUDY_E22.md",
+      "original_freeze_bytes": 31401,
+      "original_freeze_sha256": "e0295000e8854255f6689e9c068b3ac444f6006ac3199bc21a567f20657c5b19",
+      "published_bytes": 31315,
+      "published_sha256": "f5be8112c42ff939d3b97fd979d9a470c9b7ad5faf067815588291d1d1bf860b",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_FULL_SERIES_INTEGRATED_SYNTHESIS_E22.md",
+      "filename": "REVIEW_RC_FULL_SERIES_INTEGRATED_SYNTHESIS_E22.md",
+      "original_freeze_bytes": 33400,
+      "original_freeze_sha256": "99e6e764e4afaf6da07f4aafd2c7b2e4dca8452cb6eb4eb85bf89168c5ea50c1",
+      "published_bytes": 33238,
+      "published_sha256": "a067d568b5f14047ee2dc127b591e2ec840a2c1f6321ddf709613caf245bccce",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_GAI_TAKARADA_E22.md",
+      "filename": "REVIEW_RC_GAI_TAKARADA_E22.md",
+      "original_freeze_bytes": 22379,
+      "original_freeze_sha256": "c1685ff11a7dcf1287b52e862228416f6d656000596711a07f008d8a822d2fdb",
+      "published_bytes": 22331,
+      "published_sha256": "f18bc4cea8fe752f4291ffaa7a6b524b953a532ef259a3d147e9aa70a4b07012",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_HIKAYU_0030_E22.md",
+      "filename": "REVIEW_RC_HIKAYU_0030_E22.md",
+      "original_freeze_bytes": 23336,
+      "original_freeze_sha256": "1fa81fa77ab066eef83fda065f46be7030c7cfe491295ea818dbe979ec415f78",
+      "published_bytes": 23250,
+      "published_sha256": "546d8fa749c6849917fb9d158ecb6f2f586d0a0622ee9337f3bed1c2b95aa8d1",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_KIKUCHIHARA_0017_E22.md",
+      "filename": "REVIEW_RC_KIKUCHIHARA_0017_E22.md",
+      "original_freeze_bytes": 28433,
+      "original_freeze_sha256": "3d4c1fb1246eceb3d451de4012e52be8a379c52e957c26d586150a491ab10cd5",
+      "published_bytes": 28347,
+      "published_sha256": "bb250be70d86f1399ec34e27c322af9cea681b5ba6c67d7fb46e6e18f7c129f0",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_MAGANE_0021_E22.md",
+      "filename": "REVIEW_RC_MAGANE_0021_E22.md",
+      "original_freeze_bytes": 20290,
+      "original_freeze_sha256": "cd6b1d25c212b5f50a0aa5026ddeee37775c5e2cd0383f766e852b5676123871",
+      "published_bytes": 20204,
+      "published_sha256": "f9a2af341e5ac7ece3eef33247b1609399302a9d82ab0a418ad21b4d945a9c5d",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_MAMIKA_KIRAMEKI_E22.md",
+      "filename": "REVIEW_RC_MAMIKA_KIRAMEKI_E22.md",
+      "original_freeze_bytes": 21629,
+      "original_freeze_sha256": "cdf643bca788dff85ec1b0492f034e48aabc57863ca64716dfda13c1c598c471",
+      "published_bytes": 21543,
+      "published_sha256": "0867af97ed4efe9dba513eb080659954cb14af359f9d59216eb55d7fb09e96f0",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_MARINE_0012_E22.md",
+      "filename": "REVIEW_RC_MARINE_0012_E22.md",
+      "original_freeze_bytes": 32201,
+      "original_freeze_sha256": "f3d1b5dff3c8f0a4b4b9850b336ad983eec5791449a957d555d577a464d74cb4",
+      "published_bytes": 32115,
+      "published_sha256": "d45f28ef9d92cdcce910e097fc2a9cd58549b8ada78a7225f07d3091a631d3e1",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_MASAAKI_NAKANOGANE_E22.md",
+      "filename": "REVIEW_RC_MASAAKI_NAKANOGANE_E22.md",
+      "original_freeze_bytes": 30111,
+      "original_freeze_sha256": "76c9c6c9216ea31d2313bf397d9dfd39eaaf3d612ca21460cedb824fe29fcca6",
+      "published_bytes": 30025,
+      "published_sha256": "7225344ea5b25abab28b029b1d5cb5177ecbe0ea60a70ff9ef159f33de058f93",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_METEORA_OESTERREICH_E22.md",
+      "filename": "REVIEW_RC_METEORA_OESTERREICH_E22.md",
+      "original_freeze_bytes": 15312,
+      "original_freeze_sha256": "c9933439fa3e071a037d27a4ab6b7d171f92725ca9b86b7f4ee83f92dc68c533",
+      "published_bytes": 15226,
+      "published_sha256": "17fb768529adb3e37efe12066d3111dcfa28c522db5da913babc44168bdee2c0",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_NARRATIVE_ONTOLOGY_AND_CAUSALITY_STUDY_E22.md",
+      "filename": "REVIEW_RC_NARRATIVE_ONTOLOGY_AND_CAUSALITY_STUDY_E22.md",
+      "original_freeze_bytes": 21302,
+      "original_freeze_sha256": "eec6e172737bccef7e1712a45e7b8d2b9f77be4b45baa7ee577259648d7a9298",
+      "published_bytes": 21216,
+      "published_sha256": "90abd37a99bd78ba419909e840c2a4a5ee349377d25f082f75770a58c94bb8b0",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_RUI_KANOYA_E22.md",
+      "filename": "REVIEW_RC_RUI_KANOYA_E22.md",
+      "original_freeze_bytes": 25579,
+      "original_freeze_sha256": "4e47eef019d4bf5e54c9a36fd81b51ce186a4916723ad2d7afe90be7ac59d6d2",
+      "published_bytes": 25493,
+      "published_sha256": "9b8fea289563a2d2bbb21617de1c41ec715159637ed9363a5b4ab1c11d8ffa16",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_RYO_YATOJI_E22.md",
+      "filename": "REVIEW_RC_RYO_YATOJI_E22.md",
+      "original_freeze_bytes": 28810,
+      "original_freeze_sha256": "d5ba5df8a914f26f8529aa9642a18bc7ae5c6ff3ed99a060094d8d279233c227",
+      "published_bytes": 28762,
+      "published_sha256": "e484a61fed528d7fdac55e804dd36d0f03dcf447423a0d738ef56909557c2975",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_SELESIA_UPITIRIA_E22.md",
+      "filename": "REVIEW_RC_SELESIA_UPITIRIA_E22.md",
+      "original_freeze_bytes": 17122,
+      "original_freeze_sha256": "99f756946fc450badc237af81c543d2f23c9ed4f133d1a576af93189aca4cc22",
+      "published_bytes": 17036,
+      "published_sha256": "37b9f8725e81b4a76fde612bc932c320d0aecaad4498614f4c434470fb7a7d2d",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_SETUNA_CREATION_0036_E22.md",
+      "filename": "REVIEW_RC_SETUNA_CREATION_0036_E22.md",
+      "original_freeze_bytes": 23522,
+      "original_freeze_sha256": "2fee70edf5cb0ef05bcdadb14ade46b324b1cc2f4489422150e8862ef01cb820",
+      "published_bytes": 23457,
+      "published_sha256": "c897d6bfd5bba26076a72ac23d7f4eff75e8466dadcbef716691ca28ff05eece",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_SETUNA_SHIMAZAKI_0007_E22.md",
+      "filename": "REVIEW_RC_SETUNA_SHIMAZAKI_0007_E22.md",
+      "original_freeze_bytes": 24773,
+      "original_freeze_sha256": "67740957dd970b35dfe3b5359e9834be48fb94c1e6c95cedc76eaa3aaec54fac",
+      "published_bytes": 24708,
+      "published_sha256": "7ec76fc1309466a4bfe7ecec3ec0465b2b036f39dea107d3f872435cf8c4934b",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_SHUNMA_SURUGA_E22.md",
+      "filename": "REVIEW_RC_SHUNMA_SURUGA_E22.md",
+      "original_freeze_bytes": 24814,
+      "original_freeze_sha256": "328c1a962cbfb3865c283904f03f604335d2103fded22625448dbbe0098fac8a",
+      "published_bytes": 24728,
+      "published_sha256": "b118a70d2b77bb70a504b5f282613a523a82324237122771b684fa6c0d739da0",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_SOTA_MIZUSHINO_E22.md",
+      "filename": "REVIEW_RC_SOTA_MIZUSHINO_E22.md",
+      "original_freeze_bytes": 17627,
+      "original_freeze_sha256": "f90a116b1e31aa8c1bf249e780f13bf1f4519ead0181a52ae7d2d3382b83dd3e",
+      "published_bytes": 17541,
+      "published_sha256": "b0601294a64c1eea2b92353bbc37eafc20d3c41be5c94a93e055618c0e563d77",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_TAKASHI_MATSUBARA_E22.md",
+      "filename": "REVIEW_RC_TAKASHI_MATSUBARA_E22.md",
+      "original_freeze_bytes": 26731,
+      "original_freeze_sha256": "36b2a1a56d111824e0a64313824e23909027a18f62d5bb8f896b54609a881807",
+      "published_bytes": 26645,
+      "published_sha256": "75394f66f8b6c999213645da8eab143f175d0016ed92c87f96496baefd663a69",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_THEMATIC_AND_PHILOSOPHICAL_SYNTHESIS_E22.md",
+      "filename": "REVIEW_RC_THEMATIC_AND_PHILOSOPHICAL_SYNTHESIS_E22.md",
+      "original_freeze_bytes": 26989,
+      "original_freeze_sha256": "e4f5107a745b9f33a7db21640c728010752cd038e326c38e91bdfd8dc7cbd3bb",
+      "published_bytes": 26903,
+      "published_sha256": "93c529f4f3c53c42f07ea8da20fffa5826bf6321729d0aacd052080b5657d418",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    },
+    {
+      "category": "independent_dual_finding_review",
+      "repository_path": "series/re-creators/independent/RC-GEMINI-NEON/audits/post_e22_reviews/REVIEW_RC_YUYA_MIROKUJI_E22.md",
+      "filename": "REVIEW_RC_YUYA_MIROKUJI_E22.md",
+      "original_freeze_bytes": 25635,
+      "original_freeze_sha256": "9b76af3156016798832eef44ddd713e1cb2fb65cfd1ec1b7b344e205989ec380",
+      "published_bytes": 25587,
+      "published_sha256": "783aeacb7f1cd4a9b6fea8e7c00c92d60432dca607d4d320a627ed4bdc656534",
+      "byte_identical_to_original": false,
+      "normalizations": [
+        "sanitized_local_windows_paths"
+      ]
+    }
+  ]
+}

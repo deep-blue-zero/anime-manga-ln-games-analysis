@@ -1,0 +1,16 @@
+{
+  "series_id": "bocchi-the-rock",
+  "stable_slug": "bocchi-the-rock",
+  "canonical_title": "Bocchi the Rock! / ぼっち・ざ・ろっく！",
+  "media": [
+    "MANGA"
+  ],
+  "repository_path": "series/bocchi-the-rock/",
+  "canonical_entrypoint": "series/bocchi-the-rock/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_BOCCHI_THE_ROCK_BOOTSTRAP_20261211",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese manga project for ぼっち・ざ・ろっく！ and its spin-off 廣井きくりの深酒日記, analyzing character development, directed band relationships, short-form comic strip form and depicted music as page/text evidence without importing the anime adaptation or assuming a supplied audio performance."
+}

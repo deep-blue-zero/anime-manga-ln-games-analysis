@@ -4,7 +4,7 @@ artifact_id: T7S_EPISODE_0_7_ARC_DEEP_READING
 artifact_type: arc_deep_reading
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.0"
+version: "1.1"
 status: canonical
 scope: "Deletion-tested formal and thematic reading of complete native Main EPISODE 0.7 -Melt in the Snow-"
 episode_ids: ["811100101", "811100102", "811100103"]
@@ -17,7 +17,7 @@ analysis_status: complete_deletion_tested_arc_reading
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
 created: 2026-09-12
-last_updated: 2026-09-12
+last_updated: 2026-12-13
 ---
 
 # Wings, cages, and the ethics of departure
@@ -154,7 +154,7 @@ The shooting-star problem is also revised. The final live tries to let feeling f
 
 ## X. What the arc says about Seven Sisters' later legacy
 
-Through the later-first consumption order, Seven Sisters initially appears as absence: a last live two years earlier, Nicole's concealed afterlife as Coney, wounds among fans and rivals, and an impossible predecessor image. EPISODE 0.0 pluralizes the backstage group. EPISODE 0.7 explains why that plural interior could not and should not be preserved as a permanent public object.
+In the order of reading, Seven Sisters initially appears through what is missing. The [prologue audit](../09%20Audits%20and%20Manifests/T7S_B0001_FIDELITY_AUDIT.md) distinguishes the replay of a last live from the dissolution the first manager dates two years back. The later dating evidence in EDGE-0232 belongs to a different horizon. An impossible predecessor image, wounds among fans and rivals and the eventual discovery of Nicole's concealed afterlife as Coney change what that absence means. EPISODE 0.0 pluralizes the backstage group. EPISODE 0.7 explains why that plural interior could not and should not be preserved as a permanent public object.
 
 Nicole's later Coney state is now legible as more than shame at unspecified failure. She gave Mito wings, learned to release her, continued through a chosen farewell, and saw the group end. Her later drive to create successors exists beside firsthand knowledge that a beloved institution can become a cage and that successors must not be substitutes. This does not absolve her later coercive recruitment. It makes the contradiction intelligible and more ethically demanding.
 

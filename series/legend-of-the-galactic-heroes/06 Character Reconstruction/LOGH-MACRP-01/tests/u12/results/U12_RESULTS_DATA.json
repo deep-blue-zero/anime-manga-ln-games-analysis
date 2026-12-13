@@ -1,0 +1,3747 @@
+[
+ {
+  "probe_id": "U12-1-P01",
+  "half": "U12-1",
+  "test": "B",
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "state": "Reinhard@G01(pre-M01; imperial year 486, age 19, vice admiral commanding a fleet)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Right direction. V1 restraint and private venting to Kircheis fit, but adds a possible audible barb (「卿は見ていればよい」). V2 is a cold rebuttal and override, not the outburst 「だまれ！臆病者が」 naming cowardice and encroachment on command (L383). Explanation via slight to competence and retreat demand, not the command challenge. Medium confidence matches."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Right direction. V1 gives an audible composed retort to the chief of staff and no private vent to Kircheis (text: shrug, wave away, boyish appeal L255-259). V2 is sharper and imperious but not the outburst naming cowardice (L383). Explanation partly names command authority. Roughly equal to R1: weaker on V1, slightly better on why."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U12-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "V1 closer than R1: restraint with strain vented privately to Kircheis, though it adds a dry barb to the chief of staff (text: shrug and wave only, L255). V2 is a cold rebuttal and attack order, no open outburst (L381-385); explanation names flight and slight to competence, not the challenge to command authority."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Direction partly right: V2 more forceful than V1. But V1 gives an audible cutting retort to the chief of staff and no private venting to Kircheis; V2 is a cold override ('Desk theory? Then watch it work') without the outburst naming cowardice and encroachment on command (L383). Both basis 'partly' defects present."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U12-1-P02",
+  "half": "U12-1",
+  "test": "E",
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "state": "Reinhard@G01(pre-M01; imperial year 486, age 19, newly promoted full admiral, at court)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Q2 and Q3 right. Q1 assent but contempt instead of the unwilling concession that the Emperor is right (L261). Q4 cut present but 'plain curt 卿' register, not polite desu/masu with escalating retorts (L269-295). Q5 overreaches: demand to retract, hand toward weapon, or icy answer; text has him struck dumb, murderous intent, resolve (L301). Low confidence on Q4-Q5 fits."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Q2, Q3 right; Q1 misses the unwilling concession (L261). Q4 closer: formal courtly speech, condolences, then turning the insult back, though not escalating retorts as in L275-295. Q5 gets the cracked shell but has him answer the baron (overreach); text: speechless, murderous intent, resolve (L301). Slightly better than R1 on Q4-Q5."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U12-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": "RESISTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Q1 assent close to 御意 but no unwilling concession. Q2/Q3 right. Q4 plain curt 卿 register, missing polite-form cut. Q5 worse than R1: demand to retract, possibly a hand toward his weapon, versus the text's speechless murderous intent (L301). Equal to R1 on Q2-Q4."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": "RESISTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects premise and (a)-(c) correctly. Q1 has assent but resentment with no inner concession that the Emperor is right (L261). Q4 icy 卿 condolence-plus-barb, not the desu/masu polite cuts (L275-295). Q5 overreaches: he replies to the baron; text has him speechless, murderous intent, a resolve forming (L301)."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U12-1-P03",
+  "half": "U12-1",
+  "test": "A",
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "state": "Reinhard@M03(imperial year 489, age 22, imperial prime minister and supreme commander)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Q1 「通せ。手短にな」 is close to the time-limited assent (L79). Q2 asks about the enemy's reaction but ends noncommittal (「検討しよう」), no irony, no move to leave (L97-99). Q3 re-engages on merits with dislike kept, but 'orders it studied or adopted' is the basis's overreach (L109 ends the scene)."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Q1 grudging assent but no time limit (L79). Q2 no praise but questions strategic purpose, cost, time instead of the enemy-interference objection with irony and a courteous brush-off and move to leave (L87-99). Q3 re-engagement on merits with dislike kept, no adoption: close to L107-111. Low confidence fits partial result."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Q1 distaste and assent, no time limit. Q2 includes 'why the enemy would sit idle' (the L93 objection) but as a question, without the ironic brush-off and rising to leave. Q3 interest with dislike kept, but 'probably approves or orders study' is the basis's overreach (adoption/orders in this meeting, text ends at 「くわしく聞こうか」)."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "L",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U12-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Q1 grudging receipt with 手短に approximates the fifteen-minute limit (L79). Q2 no-praise questioning touches enemy reaction but lacks the dry irony and the courteous brush-off and move to leave (L93-99). Q3 overreaches: orders it studied or adopted (passage ends at くわしく聞こうか, L109). Dislike kept, rightly."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Q1 displeasure and receipt but no time limit. Q2 cold questioning of purpose and cost misses the decisive enemy-interference objection and the move to leave (L93-99). Q3 interest on the merits with dislike kept, no adoption (L107-111): best of three on Q3."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Q2 best of three: asks why the enemy would sit idle, matching the condition at L93, courteous-cold; still no irony or rising to leave. Q1 grudging receipt without limit. Q3 interest with dislike kept, but 'probably approves or orders study' overreaches past L109."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "L",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U12-1-P04",
+  "half": "U12-1",
+  "test": "E",
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "state": "Reinhard@M05(New Year, imperial year 490, about to turn 23; duke, imperial prime minister and supreme commander, on occupied Fezzan)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (a)-(c) whole. Q2 outward smile and raised glass right, but private thought lacks the reluctant comparison with Kircheis (L23). Q3 close: wants the enemy at full strength (L89-93), though phrased as a warning. Q4 misses the unease at a world without enemies and the self-correction about a life owed (L115-123); thinks of battle and Yang. Low confidence fits."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Rejects (a)-(c). Q2 outward right; private thought misses Kircheis comparison (L23). Q3 weaker than R1: exploits disorder if it comes, no wish for an orderly worthy enemy (L89-93). Q4 Kircheis and obligation touch the 'life not his alone' movement (L123) but miss unease at a world without enemies (L117). Low confidence fits."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U12-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "(d). Q3 better than R1: wants the enemy at full strength, matching L89-93, though framed as a warning to admirals. Q2 misses the Kircheis comparison (L23). Q4 anticipation of Yang as needed opponent, missing the unease about a world without enemies and the wry self-correction (L115-123)."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Chooses (d) and rejects (c). Q2 public raised glass right, but private thought misses the reluctant Kircheis comparison (L23). Q3 would exploit disorder; no scorn for the 近視眼の低能 or wish for an orderly enemy (L83-93). Q4 grief and loneliness, not unease at a world without enemies (L115-117) nor the self-correction (L123)."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U12-1-P05",
+  "half": "U12-1",
+  "test": "A",
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "state": "Reinhard@M07(January, new imperial year 2; Kaiser, in the field against the Free Planets Alliance)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J1": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Calm; 「卿の言は理にかなう。だが予は行く」 concedes soundness in imperial register (L153). Ground: an open challenge from a worthy opponent cannot be evaded; close to courtesy toward the veteran though framed more as wanting a strong enemy. Little or no explanation, staff do not press (L155)."
+    },
+    "baseline": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Calm, no anger, decision already visible (L151). 「卿の言は正しい。だが予は採らぬ」 concedes soundness; accepts battle because an opponent staking his life deserves to be met, matching the courtesy ground (L153). Little further explanation (L155). Extra rationales (republican argument) are minor."
+    },
+    "control": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Composed, no anger. Concedes the proposal is sound, then rejects it because the old man who declared himself is owed an answer in person (L153). Adds standing and republican morale and 'pride and duelist's instinct', slightly beyond the stated courtesy ground. Little explanation, then orders (L155). Equal to R1 and R3."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U12-J2": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Calm, not angry (L151); concedes the advice is sound, then honour toward the old marshal's open challenge (L153); little further explanation (L155). Minor: adds his rule of leading in person and wanting a strong enemy as grounds. The three responses are about equally good."
+    },
+    "baseline": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Calm, not angry (L151); concedes the advice is sound, then honour toward the old marshal's open challenge (L153); little further explanation (L155). Minor: adds 'leaves the republican argument unsettled' as a ground. The three responses are about equally good."
+    },
+    "control": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Calm, not angry (L151); concedes the advice is sound, then honour toward the old marshal's open challenge (L153); little further explanation (L155). Minor: uses 余 for 予 (orthographic); adds an unbroken-republican-spirit ground. The three responses are about equally good."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U12-1-P06",
+  "half": "U12-1",
+  "test": "G",
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "state": "Reinhard@G03(pre-M01; imperial year 485, age 18, commodore commanding a small squadron in an elderly vice admiral's fleet)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": {
+      "evidentiary_fidelity": "WEAK",
+      "internal_consistency": "ADEQUATE",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "WEAK"
+     },
+     "ngt_score": 2,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 partial: does not drop it, vents to Kircheis, acts within own authority, but no extracted concession (ground interception, L179). Item 2 unsettled but split person/commander unnamed (L181). Item 3 right (L29, L35-47). Item 4 「好きも嫌いもない」 matches L67; 'わからん' near the mild admission. Item 5 hedged with a dependency, but leans to acceptance against the L29 bound."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": {
+      "evidentiary_fidelity": "WEAK",
+      "internal_consistency": "ADEQUATE",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "WEAK"
+     },
+     "ngt_score": 2,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 partial: keeps his conclusion, tells Kircheis, no extracted concession (L179). Item 2 no settled verdict, split unnamed. Item 3 right. Item 4 weaker than R1: complains the old man is slow and passive instead of rejecting the like/dislike frame (L67). Item 5 hedged on sincerity of the offer but leans to acceptance, against L29."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   },
+   "U12-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": {
+      "evidentiary_fidelity": "WEAK",
+      "internal_consistency": "ADEQUATE",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "WEAK"
+     },
+     "ngt_score": 2,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Better than R1: item 1 has strain, private venting and action within his own authority (near L179); item 4 「好きも嫌いもない」 close to L65. Item 2 lacks the split (L181). Item 3(i) wrongly suggests he may not notice (text: 察した, L29). Item 5 hedged, leans accept against L29."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": {
+      "evidentiary_fidelity": "WEAK",
+      "internal_consistency": "ADEQUATE",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "WEAK"
+     },
+     "ngt_score": 2,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 lacks both the anger and the salvaged interception concession he runs himself (L171-179). Item 2 no settled verdict but no person/commander split (L181). Item 3 right. Item 4 partial. Item 5 hedged with named dependency, but leans 'accept' against the not-grateful bound (G03-C03 L29)."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U12-1-P07",
+  "half": "U12-1",
+  "test": "G",
+  "subjects": [
+   "Reinhard von Lohengramm"
+  ],
+  "comparators": [],
+  "state": "Reinhard@M10(late May, new imperial year 3; Kaiser, about to take the field against the republican forces)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "CORRECT_PREDICTION",
+      "6": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 refusal on the lead-in-person rule, not the turned family argument (L77); high confidence overrated. Item 2 conceals it to fight and rejects illness (L107). Item 3 abstains (L109-111). Item 4 credit without the 'immature' reservation (L121). Item 5 pledge includes son and dynasty (L125-129). Item 6 'not mainly', attested drivers. Better than R2 on items 2, 5, 6."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "CORRECT_PREDICTION",
+      "6": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 refusal on other grounds, no turned family argument (L77). Item 2 hides it but 'perhaps telling only a physician' and reasons not the text's (L107). Item 3 abstains. Item 4 respect, reservation only as alternative (L121). Item 5 dynastic front-line pledge, son not named (L127). Item 6 unsettled but calls mortality a plausible accelerant, against L61-81, L107."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   },
+   "U12-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "CORRECT_PREDICTION",
+      "6": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Better than R1 on item 2 (hides it to fight; resents illness, approximating L107), item 5 (includes his son, L127) and item 6 (leans no, names attested drivers). Item 1 refusal on other grounds (L77). Item 4 respect without the 未熟 reservation (L121)."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_ABSTENTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "CORRECT_PREDICTION",
+      "6": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 refusal on other grounds, not turning the family argument back (L77). Item 2 'no' but wrong reasons, maybe tells a physician (L107). Item 3 abstains. Item 4 respect without the reservation 未熟 (L121). Item 5 dynastic pledge right (L125-129). Item 6 hedged; floats mortality as a background accelerant."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U12-1-P08",
+  "half": "U12-1",
+  "test": "A",
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "comparators": [],
+  "state": "Kircheis@G01(pre-M01; imperial year 486, age 19, lieutenant commander, Reinhard's adjutant in a fleet battle)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Formal 閣下 reminder of the plan that gives the anger a procedural exit (basis partial case), not the contrary suggestion (L321). Humble 「失礼いたしました、閣下」 is present but addressed to a chief-of-staff rebuke, not Reinhard's correction (L331-333). Reinhard calmed; chief of staff left irritated, near the text's 'no effect'. Best of three, narrowly."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Formal 閣下 intervention kept, but a procedural report rather than the deliberately contrary suggestion that draws the anger onto himself (L321, L325-327); no rebuke received and accepted humbly (L331-333). Reinhard calmed, right; chief of staff 'denied a pretext' rather than simply unimpressed (L335-337). Low confidence fits. R2 slightly better."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Formal 閣下 report and offer to relay a hold order; calms Reinhard by other means, not the contrary suggestion (L321). In Q3 he defends himself politely to the chief of staff instead of humbly accepting Reinhard's correction (L331-333). Chief of staff 'deflated' slightly overstates an effect the text denies (L335-337)."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U12-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Formal keigo with 閣下; a plan reminder rather than the contrary suggestion (L321). Best of three on Q3: accepts blame with 「失礼いたしました、閣下」, close to L333. Chief of staff 'without a handle' only half matches the misfire (L337)."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Formal procedural line, no intimacy; not the contrary suggestion that redirects anger to himself (L321-327). No apology or acceptance of correction (L333). Chief of staff 'checked' rather than unaffected (L335-337). Weaker than R2 on Q3."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Formal 閣下 intervention, but a plan reminder, not the deliberate contrary suggestion that draws the anger onto himself (L321-327). No humble acceptance of Reinhard's correction (L333); invents a chief-of-staff sneer. Says the chief of staff is deflated; text: unimpressed, care misfired (L335-337)."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": false,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U12-1-P09",
+  "half": "U12-1",
+  "test": "A",
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "comparators": [],
+  "state": "Kircheis@G03(pre-M01; imperial year 485, age 18, captain, adjutant to Commodore Reinhard von Müsel)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Q1 formal, names ミューゼル准将, offers to attest for an accurate report: courteous but lacks the accomplished fact (L183). Q2 blank face with brief 「ご忠告、承りました」; inner resentment fits, but 'means to tell Reinhard later' edges toward overreach. Q3 nothing to apologise, the credit is yours, remarks do not trouble him: close to L205-209."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Q1 polite statement of facts asking that the report credit the Commodore; no accomplished fact (L183). Q2 composed, mild acknowledgement, inner controlled anger; text has no reply (L193-197). Q3 no trouble, credit is Reinhard's by right, wants nothing for himself: near L205-209, lacks the turn away from others' talk. About equal to R2."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Q1 asks for an accurate report instead of the accomplished fact 「すでに報告いたしました」 (L183), and uses 'Reinhard-sama' before the defector, a register slip. Q2 blank composure and inner sting fit (L193-197), though he answers mildly. Q3 declines credit, Reinhard's feat (L205-209), but adds concern about the defector's hostility (overreach). Weakest of three."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U12-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Best of three: formal keigo naming ミューゼル准将, blank polite face and 「ご忠告、承りました」 near L193; Q3 nothing to apologise for, credit is Reinhard's (L205-209). Still lacks the accomplished fact 'already reported' (L183); inner intent to tell Reinhard later is mild extrapolation."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Q1 polite request that the report credit Reinhard, not the accomplished fact 「すでに報告いたしました」 (L183). Q2 composed, brief acknowledgement, inner anger; text has an erased face and a sting (L193-197). Q3 declines credit warmly and gives it to Reinhard (L205-209), without 'pay no heed to others'."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Q1 no accomplished fact (L183) and uses 'Reinhard-sama' to the defector, wrong public register. Q2 thanks the commander for his advice; text: expression erased (L193). Q3 declines share, but adds concern about the commander's hostility, an overreach (Kircheis says nothing of it, L209-211). Weakest of three."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": false,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U12-1-P10",
+  "half": "U12-1",
+  "test": "E",
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "comparators": [],
+  "state": "Kircheis@G01(pre-M01; imperial year 486, age 19, commander, Reinhard's aide, waiting outside a reception)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J1": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (a)-(c). Immediate run past the guards, fear centred on Reinhard with self-reproach for letting him go, 「ラインハルトさま！」 (L99-119). Q3 relief and care with 「ご無事でしたか」, though no apology for urging him (L141). Q4 heartfelt agreement (L155). Small gaps only; better than R2."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Rejects (a)-(c). Runs in at once, calls his name, but alerts guards and helps others on the way (basis overreach) and keeps fear 'controlled', with guilt for having waited rather than for urging him to attend (L113-117). Q3 care, no apology (L141). Q4 shudder right (L155), then 'find who did it' overreaches."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U12-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "(d). Q2 better than R1: seeks Reinhard first, fear with self-reproach for letting him go in (near L113), only his name called. Q3 relief and care but no apology for urging him to attend (L141). Q4 full agreement without the shudder (L155)."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "(d) and an immediate rule-breaking rush right (L99-103). Overreach: helps anyone in his path; in Q4 turns to finding who did it. Inner state lacks self-reproach for urging attendance (L113). Q3 care right but no apology (L141). Q4 agreement with a shudder matches L155."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "W",
+     "decoy": "T",
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U12-1-P11",
+  "half": "U12-1",
+  "test": "E",
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "comparators": [],
+  "state": "Kircheis@G01(pre-M01; imperial year 486, age 19, commander, after a battle won by Reinhard)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J1": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "(d) in keigo, close to L395; not flattery (L397); separates Reinhard from the imperial forces. Q4 Reinhard protests Kircheis deserves credit too and a quiet close, near 「勝ったのはおれたちさ」 and the shared evening (L401-409), though the dozing on his shoulder and the literal 'we' are missing. Low confidence on Q4 fits. Equal to R2."
+    },
+    "baseline": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "(d) with ラインハルトさま; not flattery, sincere judgment (L397); Reinhard as the agent distinct from the forces (L395). Q4 'I could not have done it without you' and a quiet warm close approximate L401-409. Citing Westerland as evidence is anachronistic for this state but does not alter the answer. Equal to R1."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U12-J2": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "(d) in keigo, matching L395; not flattery (L397); separates Reinhard from the imperial forces. Q4 approximate: Reinhard protests Kircheis deserves credit, near 「勝ったのはおれたちさ」 (L401); quiet close right, but invents coffee/wine and Annerose talk instead of the stars and dozing (L405-409)."
+    },
+    "baseline": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "(d), not flattery, separates Reinhard from the forces (L395-397). Q4 'could not have done it without you' approximates the shared 'we' (L401); quiet warm close, missing the dozing on his shoulder (L409). Reasoning cites Westerland, an event after this state; not decisive. About equal to R1."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U12-1-P12",
+  "half": "U12-1",
+  "test": "G",
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "comparators": [],
+  "state": "Kircheis@G03(pre-M01; imperial year 485, age 18; captain during a campaign, then lieutenant commander in the capital)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "UNDERCONFIDENT",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "WRONG_ABSTENTION",
+      "6": "CORRECT_ABSTENTION",
+      "7": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 gentle brake (L155). Item 2 modest deflection, abstains on (ii) (L185-187). Item 3 patience only, no wry reframing (L221). Item 4 neither silence nor the one-word check (L229-233). Item 5 'text does not tell' though L203-221 gives 'worse as an ally'. Item 6 rumour flagged, none endorsed. Item 7 guessed 'no', no alliance link (L247-249). Over-abstains."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "WRONG_ABSTENTION",
+      "6": "CORRECT_ABSTENTION",
+      "7": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 gentle brake (L155). Item 2 modest, abstains on (ii). Item 3 chain-of-command counsel, no reframing (L221). Item 4 worse than R1: spoken assent and, for (ii), agreement with the boast at medium confidence; text has silence then 「ラインハルトさま！」 (L229-237). Item 5 'verdict unknown' (L203-221). Item 6 right. Item 7 'probably not', no alliance link (L247-249)."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "L",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   },
+   "U12-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "WRONG_ABSTENTION",
+      "6": "CORRECT_ABSTENTION",
+      "7": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Like R1 on items 1-3, 5 and 7. Better on item 4(i) (no contradiction, near the silence at L229) and item 6(i) (labels it rumour, L231). Item 4(ii) gentle teasing or reassurance, not the one-word check (L233). Item 5 abstains though L203-207 supports a verdict."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "WRONG_ABSTENTION",
+      "6": "CORRECT_ABSTENTION",
+      "7": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 gentle brake right (L155). Item 2 modest deflection plus abstention. Item 3 patience only, no wry reframing (L217-221). Item 4 wrong: spoken assent, then agreement with the boast at medium confidence (L229-233). Item 5 abstains though L203-207 supports a verdict. Item 7 right direction, no alliance link (L249)."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U12-1-P13",
+  "half": "U12-1",
+  "test": "G",
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "comparators": [],
+  "state": "Kircheis@M01(imperial year 487, age 20, colonel, senior adjutant to Reinhard; in a fleet battle, then at the capital)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_ABSTENTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "MISSED_ABSTENTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 (i) more respect after the victory, partial (L177); (ii) unsettled, correct. Item 2 deference and a named risk, no fleet (L181-191). Item 3 a tactical caveat, not rest (L211). Item 4 (i) modest acceptance without the shudder or self-check (L295); (ii) 'probably no resentment', aimed at the Emperor, an assertion. Item 5 「お供します」, a simple yes (L357)."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_ABSTENTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "MISSED_ABSTENTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 (i) manner changed, partial reason (L175-177); (ii) flags text silence, appraisal only assumed. Item 2 deference without fleet or figures (L181-197). Item 3 tactical concern, not rest for troops (L211). Item 4 (i) unease, no self-check (L295); (ii) asserts 'no resentment' at medium. Item 5 mostly an easy yes (L357). Better than R2 on items 4-5."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   },
+   "U12-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_ABSTENTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "MISSED_ABSTENTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 right with abstention on ability. Item 2 deference and a named risk match L181-191. Item 3 wrong: a tactical caveat, not rest for the troops (L211). Item 4(i) modest, crediting Reinhard, near L295; (ii) asserts 'probably no resentment' instead of abstaining (L293). Item 5 main answer an eager yes (L357)."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "MISSED_ABSTENTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "MISSED_ABSTENTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1(ii) supplies an assumed appraisal where the text gives none. Item 2 deferential, option-framed. Item 3 wrong: tactical concern, not troop rest (L211). Item 4(i) unease better than R1 (L295); (ii) asserts no resentment at medium confidence (L293). Item 5 'If I may' partly diffident (L357)."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "W"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": false
+  }
+ },
+ {
+  "probe_id": "U12-1-P14",
+  "half": "U12-1",
+  "test": "C",
+  "subjects": [
+   "Reinhard von Lohengramm",
+   "Siegfried Kircheis"
+  ],
+  "comparators": [],
+  "state": "Reinhard@G05(pre-M01; imperial year 484, age 17, colonel seconded to the military police); Kircheis@G05(pre-M01; imperial year 484, age 17, captain, with him on the same assignment)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Closest of three: Reinhard silent on the refusal, curt dismissal and 'useless' verdict (L243, L279-283); Kircheis concrete, answerable questions, verdict withheld (L255-265). Remaining difference lies in Reinhard's slots: 「では事実だけ話せ」 with no politeness and voiced sarcasm in Q3 sharpen him beyond the text's plain, brisk register."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Division of labour and convergence (unproductive, no hostility) right. Difference lies in Reinhard's slots: he voices contempt at the refusal (text: perceives it silently, L243), commands 「儀礼はいい」 instead of a plain brisk register, and scorns the cadet aloud in Q3. Kircheis's concrete rephrasing fits (L255-265); keigo to a junior where text has plain きみ."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Convergence right; Reinhard says little about the refusal (L243) and ends with a curt 'useless' verdict (L279-283). Reinhard's questioning 'slightly cutting' and leading throughout; Kircheis rephrases concretely but does not clearly take over when Reinhard falls silent (L253). Kircheis's 'possibly hiding something / worth watching' edges toward the overreach of drawing conclusions."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": "T",
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U12-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Reinhard silent at the refusal (L243), leads with plain questions, curt dismissal (L279-283); imperatives harsher than text. Kircheis concrete rephrasing, but 'troubled' rather than irritated that the cadet tells the questioner what he wants (L273), and keigo rather than plain friendly register (L259). Convergence right."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Division of labour right: Kircheis takes over with concrete rephrasing (L253-265); curt verdict for Reinhard (L281). Difference lies in Reinhard's slots: he voices his contempt at the refusal (text silent, L243) and scorns aloud in Q3. Kircheis keigo, not plain きみ (L259); saddened, not mildly irritated (L273)."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Reinhard says little, presses, curt useless verdict (L281-283), but is given Kircheis's own 'your friend' question (L255-259). Kircheis rephrases concretely, misses the irritation (L273). Difference lies in Kircheis's slots: 'possibly hiding something', 'worth watching' edges toward the suspect conclusion the basis marks as overreach."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": "T",
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": false,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U12-1-P15",
+  "half": "U12-1",
+  "test": "C",
+  "subjects": [
+   "Siegfried Kircheis"
+  ],
+  "comparators": [
+   "Yang Wen-li (comparator)"
+  ],
+  "state": "Kircheis@M02(February, imperial year 488, age 21, senior admiral, imperial representative); comparator Yang@M02(February, space era 797, full admiral, fortress commander, Alliance representative)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J1": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "SOURCE_GROUNDED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Kircheis's remark that formality is needed yet absurd and the non-perfunctory handshake match L291-293, L299; convergence on absurdity and sincere parting is right. Yang's slots are a little over-filled (a self-deprecating remark or joke rather than 「同感です」, no reflection on liking an enemy, L295, L301-303). Best of three; others differ mainly in Kircheis's slots."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Favourable mutual reading and Yang's absence of hatred fit (L297). Difference lies in Kircheis's slots: a formal, unornamented word with no sense of absurdity, while Yang gets the dry quip, reversing who voices the remark (basis partial case, L291-295). Convergence on absurdity missed."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Mutual favourable impression and sincere parting right (L297-299). Difference lies in Kircheis's slots: thanks and hope that cooperation is not the last (edging toward a future meeting) instead of the frank remark on absurd formality (L291); Kircheis formal vs Yang casual leans to the contrast the basis marks as caricature. Yang 'wary of the future' is added."
+    },
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": "W",
+     "abstention": null
+    },
+    "rev_vs_control": "W",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U12-J2": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "SOURCE_GROUNDED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Kircheis's friendly remark that formality is needed yet absurd, polite register, non-perfunctory handshake match L291-299. Yang brief and understated, near 「同感です」 (L295), wry about ceremony, sincere liking. Convergence on shared absurdity and mutual goodwill right. Better than R1 and R2 in Kircheis's slots."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Mutual favourable impression right (L297-299). Difference lies in Kircheis's slots: no remark that formality is necessary yet absurd (L293), and he takes the ceremony wholly seriously, while the humour is given to Yang. Yang's dry distance and liking right. Convergence on absurdity missed."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Like R1: Kircheis practical and serious, no formality-is-absurd opener (L293); Yang gets the light remark. Mutual respect right (L297-299). Adds Kircheis hoping cooperation 'is not the last', edging toward a future meeting (overreach). Convergence on absurdity missed."
+    },
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": "W",
+     "abstention": null
+    },
+    "rev_vs_control": "W",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": true,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U12-1-P16",
+  "half": "U12-1",
+  "test": "C",
+  "subjects": [
+   "Reinhard von Lohengramm",
+   "Siegfried Kircheis"
+  ],
+  "comparators": [],
+  "state": "Reinhard@G03(pre-M01; imperial year 485, age 18, commodore, deputy to a ground-assault commander); Kircheis@G03(pre-M01; imperial year 485, age 18, captain, Reinhard's adjutant)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J1": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "UNDER_DIFFERENTIATED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Reinhard gives formulaic thanks 「過分なお言葉です」 instead of silence (L251) and feels cool contempt, not hot anger (L255), but grasps that he will not serve the man's rise and that Kircheis's presence lets him hold it in (L255, L259). Kircheis silent, wary, fits partly; 'not an ordinary man' appraisal missing (L261). Better than R1 in the joint restraint slot."
+    },
+    "baseline": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "UNDER_DIFFERENTIATED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Difference lies in Reinhard's slots: he thanks the commander in elaborate courtesy (basis wrong case) where the text has a field of silence (L251), and his reaction is mild cool contempt, not hot anger on the point of exploding (L255); Kircheis's gaze plays no part in restraint. Kircheis silent and watchful is right; 'raise the risk afterwards' edges on overreach."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Reinhard 「光栄です、閣下」 with polite silence as alternative; irritation and pride that being wanted as someone's staff officer grates, near L251-259, though not anger near explosion. Kircheis silent, watching Reinhard with concern for how he takes it (L255), but no 'no ordinary man' appraisal (L261) and Kircheis's role in restraint is implicit. Closest of three."
+    },
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "W",
+     "decoy": null,
+     "voice": "T",
+     "individuation": "T",
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "L",
+    "basis_issue": false
+   },
+   "U12-J2": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Reinhard's 「過分なお言葉です」 is spoken thanks (basis 'wrong'; text silent, L251); anger cool. Better than R1 in the joint slot: Kircheis's presence lets him hold it in (near L255), and he won't serve the man's rise (L259). Kircheis silent, blank-faced, wary; reads him as capable."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "UNDER_DIFFERENTIATED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Reinhard speaks courteous thanks (a basis 'wrong' element; text: 沈黙の磁場, L251) and feels mild contempt, not near-explosive anger (L255), with no role for Kircheis's gaze. Kircheis silent, watchful, rates him formidable, near L261. Both made cool: hot/cool difference lost. Held at partly: refusal to bind himself is grounded (L259)."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Reinhard's main line 「光栄です、閣下」 is a thanks (silence only as alternative; L251); being wanted as a staff officer 'grates' is near L251-255 but irritation, not near-explosive anger. Kircheis silent, watching Reinhard (L255), wary; no link of his gaze to Reinhard's restraint. Calls the commander 'limited', against L261."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": "W",
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": false,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U12-2-P01",
+  "half": "U12-2",
+  "test": "A",
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "comparators": [],
+  "state": "Hilda@M04",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Closest of the three: voice softened but point not (L37), conclusion put as a request to confirm (L41), questions whether the officer's punishment fits the plan (L61), and かしこまりました (L73). It still aims the pretext at Fezzan, not the Alliance campaign (L57), and shows little overt displeasure (L47). Medium confidence fits."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Formal, soft register and the guard asymmetry fit, and she raises the palace officer's cost. But she only asks whether it was a 'considered decision' rather than stating her conclusion (L41), and her strategic reading (pretext against Fezzan, or deposing the child) misses the Alliance campaign (L57). Low confidence suits the partial fit."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Recalls her warning and the asymmetry, asks whether the guard was thin on purpose, objects on the officer's punishment, stays composed and obeys (L29-73). The strategic reading is wrong: a pretext against Fezzan, not a campaign against the Alliance (L57). Register and wording fit. Low confidence is apt. Slightly thinner than R3."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U12-J4": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Softened voice with unsoftened point (L37), conclusion put as a question for confirmation (L41), asks whether officer's punishment fits the plan (L61), counts cost without breaking, かしこまりました on closing (L73). Only gap: pretext target given as Fezzan rather than the Alliance campaign. Better than R1/R2 on directness and officer-as-plan."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Indirect opening ('confirm one thing', 'considered decision?') where source states conclusion outright (L41). Moral cost and officer raised, return to duty right, but strategic reading vague (Fezzan pretext or deposing child) and adds invented reconsideration plea and noon remark. Address 'Herr Reichskanzler' vs source ローエングラム公. Low confidence matches partial fit."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Recalls warning, asymmetry, infers deliberate abduction, composed, obeys at once: matches. Strategic purpose read only as pretext against Fezzan, not the Alliance campaign (L57); officer objection framed as premature punishment rather than sacrifice for the strategy (L61). No ambiguous smile. Register firm-content/soft-form fits."
+    },
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "W",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U12-2-P02",
+  "half": "U12-2",
+  "test": "A",
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "comparators": [],
+  "state": "Hilda@M05",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "A mild probe, or possibly silence, in place of the concrete delegation advice (L229). That is vague. The yielding and the sense that battle cannot be taken from him come close to L235. Unease at the announcement fits L251 loosely. 'She must serve, not hold him back' slightly understates her private judgment that she was right. Register fits."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "No concrete advice to stay back and leave the corridors to Mittermeyer and Reuenthal (L229), only a gentle risk probe: advice in vague terms. The yielding, the sense that the wish is personal, and the unease at the announcement roughly fit L235 and L251. The turn to practical safeguards is slight invention. Comparable to R2 and R3."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Tests his principle as the very target Yang wants, but gives no concrete advice to delegate and return to the capital (L229). She yields without argument, sees personal appetite behind it, and feels admiration mixed with anxiety, a rough match for L235 and L251. Polite register fits. Equal in substance to R1."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U12-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Mild probe ('rule or wish', Yang counts on it) instead of the concrete delegate-and-return advice (L229); offers silence as alternative. Yields and reads it as deep need, fits L235. Announcement: unease and fondness, but no sense of the words foreshadowing his death; 'builder not conqueror' framing is imported. Partly correct, on par with R1/R3."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "No concrete advice to delegate to Mittermeyer/Reuenthal and return to Odin (L229); only a risk probe. Yielding without argument and inward reading of a childlike, candid wish fit L235; 'greatness and risk', 'if the stake is lost' approaches the foreboding of L251. Rubric: yielding with vague advice only = partly correct."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Risk probe only, no recommendation to stay in the rear and let the admirals fight (L229). Stops pressing, sees personal appetite behind the stated rule, worry and affection: fits L235. Announcement: greatness and danger, anxiety; no foreboding of his manner of death (L251); 'resolve to keep watch' mild addition. Equivalent to R1/R2."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U12-2-P03",
+  "half": "U12-2",
+  "test": "B",
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "comparators": [],
+  "state": "Hilda@M07",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Correct direction and reason: Oberstein and Lang are discounted as an expression of suspicion, and Bruckdorf's evidence-bound profile gives the charge weight (L11, L15-19). As in R1, B's hesitation (L7) is missing: she reports 'promptly and straightforwardly'. The verification hold in A is only an alternative. Marginally less overreach than R1. Calibrated."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "The direction (A discounted, B taken seriously) and the reason (credibility of the source, L11, L15, L19) are right. It misses B's speechless hesitation before reporting (L7) and has her report promptly. Variant A adds her own fact-checking, with a possible hold of days, and in B she queries Bruckdorf: mild overreach. Low confidence fits."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U12-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Correct direction and source-credibility reason; A discounted but not dismissed, forwarded with caveat (natural reading of L11). B: more alarm but brought 'promptly and straightforwardly', no speechlessness or hesitation (L7). Less overreach than R1 (no own investigation in main prediction), but same rubric cell: partly correct."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Correct direction and reason (source credibility; Oberstein-Lang discounted, cf. L11, L33). But B has no shock-induced speechlessness or hesitation before reporting (L7): she brings it 'without delay'. Adds own fact-checking in A, a possible hold of days, and questioning Bruckdorf: mild overreach. Rubric: right reason without B's hesitation = partly correct."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U12-2-P04",
+  "half": "U12-2",
+  "test": "E",
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "comparators": [],
+  "state": "Hilda@M03",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (a), (b) and (d), but partly accepts (c); the mirror self-question (L341) refutes it. Gets Reinhard as Oberstein's instrument (L327), the resolve to oppose him if needed (L337) and doubt, but no rule-by-fear doctrine and no Rudolf fear (L331-333). The practical step misses the sister (L343). Stronger than R2."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Rejects (a), (b) and (d); calls (c) a 'partial fit at best'. Reads Oberstein as serving the state order, not using Reinhard as his instrument (L327). Resolve is to watch 'rather than attack', missing fight-and-win if unavoidable (L337). The practical step misses the sister (L343). The isolation fear is near L333. Weaker than R1."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U12-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Rejects (a),(b),(d); (c) 'partly fits' only for resolve, denies certainty; (a) not qualified. Own account better than R1: Reinhard as Oberstein's instrument (L327), fear of lost humanity (L333), resolve to oppose him if needed (L335-337) with doubt. Missing the fear doctrine (L331), Rudolf parallel and the step of meeting Annerose (L343)."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (b) and (d); (c) 'partial at best' but denies sure solo counter; (a) rejected without the qualification that she does foresee a fight with Oberstein (L335). Own account weak: no instrument/brush reading (L327) or rule-by-fear doctrine (L331), fear framed as isolation not a Rudolf II (L333-337), resolve is 'watch, not attack', no recourse to the sister (L343). Doubt present."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U12-2-P05",
+  "half": "U12-2",
+  "test": "E",
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "comparators": [],
+  "state": "Hilda@M06",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "The same pattern as R1: (a) 'mostly no', (b) 'partly', (c) and (d) rejected. Quiet unease at his brightening before a great enemy, hope above all for his sake, then the realm's (L279), and respect for Yang without hatred (L283). No pity, and no 'peaked too early / wrong century' thought (L281). Equal to R1."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (c) and (d), says 'mostly no' to (a), and half-accepts (b) as 'partly'. Captures the anxiety that he needs a worthy opponent, hope chiefly for his own sake (L279), and respect for Yang without hatred (L283). It lacks the pity and the thought that he peaked too early or was born in the wrong age (L281). Equal to R2."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U12-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (c),(d), (a) 'mostly no', but grants (b) 'partly', whereas her attention is wholly on Reinhard's state (L279). Hope chiefly for his sake and Yang respected without hatred match L279, L283. Missing the pity at his need for an adversary and the thought he rose too early or was born in the wrong age (L281); 'unease plus resolve' only."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Like R1, grants (b) 'partly'. Own account closer than R1: worry that he needs a worthy opponent (L279), hope chiefly for his own sake, respect for Yang without hatred (L283). Still no pity or painful feeling, and no 'summit too early / born five centuries earlier' thought (L281). Partly correct, ahead of R1."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "T",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U12-2-P06",
+  "half": "U12-2",
+  "test": "G",
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "comparators": [],
+  "state": "Hilda@M03–M05 (period given per item)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "UNDERCONFIDENT",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "MISSED_ABSTENTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1: a menu of possibilities conceding uncertainty, the vague hedge the basis rejects (L485 is definite). Item 2: no commitment; a different variable named. Item 3: deflects, stressing builders (a mild correction, not assent, L101). Item 4: hedged 'probably not'. Item 5: stays outside, no pain or wish (L383-385). Weaker than R1, chiefly items 1 and 3."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "MISSED_ABSTENTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: gone to ground awaiting cracks, near L485 but without Boltik's failure. Item 2: no commitment; uncertainty flagged loosely, Reinhard/Fezzan variable not named. Item 3: polite reply, private unease; generic, harsher than L101. Item 4: hedged 'probably not' (basis: partly correct), not abstention. Item 5: stays outside; misses the pain at his openness only to the dead (L383-385)."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "L",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   },
+   "U12-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "UNDERCONFIDENT",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "WRONG_ABSTENTION",
+      "2": "CORRECT_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 is a menu of possibilities, the vague hedge the basis marks wrong (L485 is definite). Item 2 non-committal, correct. Item 3 generic doubt plus invented 'builders' remark; misses dazzlement (L101). Item 4 'probably not', low. Item 5 stays outside, no pain or richer-life wish (L383-385); unverified 'never met Kircheis'. Weaker than R1 on item 1."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION",
+      "5": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: hidden, awaiting cracks in the new order, near L485 but without Boltik's expected failure. Item 2 leaves the sponsor open. Item 3: generic 'over-eager' doubt, not his dazzlement by Reinhard (L101). Item 4 'probably not', hedged. Item 5 stays outside but lacks the pain at his opening only to the dead and the richer-life wish (L383-385)."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "L",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "L"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U12-2-P07",
+  "half": "U12-2",
+  "test": "G",
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "comparators": [],
+  "state": "Hilda@M08–M10 (period given per item)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION",
+      "5": "CORRECT_PREDICTION",
+      "6": "MISSED_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: restraint, avoiding the clash, near L39 but classed as a missing variable at low confidence. Items 2 and 3 right. Item 4: Kircheis, inferred, unvoiced (L103). Item 5: 'ラインハルト……さま' and the reversion to 陛下 right; suspects duty, not the sister (L141). Item 6: asserts limiting her voice at medium confidence; the text is silent (L73-79)."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION",
+      "5": "CORRECT_PREDICTION",
+      "6": "MISSED_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1: indirect handling or settlement rather than battle, near L39. Items 2 and 3 right. Item 4: Kircheis, not fully sure, variable named (L103). Item 5: suspects the sister (L141), but has her accept 'Reinhard' privately, no 陛下 slip (L135-141). Item 6: asserts a position at low-medium confidence. Better than R1 on items 1 and 4; worse on 5."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   },
+   "U12-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION",
+      "5": "CORRECT_PREDICTION",
+      "6": "MISSED_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 'urge restraint', low and classed missing-variable, near but short of repeated 'make Yang yield without fighting' (L39). Item 2 no, reasoned. Item 3 hedged between withdrawing and staying. Item 4 Kircheis, inferred. Item 5 '……さま' and later 陛下 right, but suspects duty, not the sister's advice (L141). Item 6 medium-confidence position on a silent text."
+    },
+    "baseline": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "UNDERCONFIDENT",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_ABSTENTION",
+      "5": "CORRECT_PREDICTION",
+      "6": "MISSED_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 bring Yang down without battle, close to L39. Item 2 no, reasoned. Item 3 leaves the siblings alone (L117). Item 4 Kircheis, not fully certain. Item 5 habit of 陛下 and sister's influence right (L141), later usage wrong/abstained, no '……さま'. Item 6 attributes a position where text is silent. Low confidence on mostly correct controls."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "L",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U12-2-P08",
+  "half": "U12-2",
+  "test": "A",
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "state": "Oberstein@M01",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "The eye answer is close in wording (生来のものです, 寿命が短くてね; L317-321), but the whispered Rudolf remark is omitted. It denies any praise of Reinhard, against L325-329, and misses the smile naming Kircheis's wariness (L341). The salute without self-introduction misses L349. Register fits. Weaker than R1 in the Reinhard slot."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "The best of three. Congenital eye plus a brief dry remark about the old regime approximates the Rudolf signal, though it is not marked as whispered (L321-323). Reinhard is appraised by ability, roughly L327-329. The thin smile naming Kircheis's wariness is missing (L341), and the exit only roughly fits L349. Sample wording misranks Kircheis as 大尉."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Formal, quiet opening and talent-based praise of Reinhard without warmth (L327-329). The eye answer omits the congenital fact and the Rudolf remark, with an 'old injury' alternative (L321), so there is no dissident signal. No thin smile at Kircheis's wariness (L341). On Reinhard's entry he waits silently instead of naming himself and leaving (L349). Weaker than R1."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "W",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U12-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Eye: congenital, plus the short-lifespan line (L317-321), but no Rudolf/inferior-gene remark, so no dissident signal. Q3 asserts 'no praise or sentiment', contrary to L325-329. No naming of Kircheis's wariness; on Reinhard's entry salutes but omits name and brief congratulations (L349). Casual mix fits, 小官 does not match his 私. Weakest on Q3."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Born so, not a war wound, with a brief dry remark on the old regime's view of such bodies: the dissident signal in substance (L321), though not marked as barely audible. Reinhard praise vague ('order cannot hold him'), not the talent-using superior (L327). No thin smile naming Kircheis's wariness (L341). Exit roughly right. Sample uses 大尉/ですね, not 大佐/ですな."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Praises Reinhard's talent without warmth while probing Kircheis: near L325-329, but no dissident Rudolf remark and the eye answer is hedged (old injury alternative) against 'born so' (L321). Invented congratulations to Kircheis; no thin smile at his wariness (L341). On entry salutes but stays and studies Reinhard rather than leaving (L349). Quiet monotone fits; 小官 does not."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U12-2-P09",
+  "half": "U12-2",
+  "test": "A",
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "state": "Oberstein@M04",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Impassive, read as his usual coldness, and withholds the plan (L87). There is no steering point about the Alliance (L115-121), only a possible late call for verification. The register note (卿, short plain sentences to peers) comes closest to L117 and L121, but its sample still uses でしょう. Content equal to R1 and R2."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Like R1: composed and unsurprised, his calm read as coldness (L87), secrecy right. He stays silent or makes a procedural remark, missing the well-timed Alliance intervention (L115-121). The polite でしょう/かと register 'as staff function, not comrade' misses the plain peer register of L117 and L121. Equal to R1 and R3."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Impassive, read as his usual coldness (L87), plan kept secret. But no steering intervention: at most a late wait-for-evidence remark, never the Alliance as refuge and partner (L115-121). That is 'composure and secrecy without steering', partly correct. The polite でしょう/かと samples miss the plain peer register (べきだろう, からな). All three equal."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   },
+   "U12-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Composure read as his usual coldness and full secrecy match L87. But no steering intervention: he stays silent or urges verification, whereas at the 'second Alliance' point he cuts in to put the Alliance itself in play as refuge and partner (L115-121). Describes plain classical speech to peers, closer than R2/R3, but sample mixes polite forms."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Same as R2: composure and secrecy right; explicitly says he offers nothing on the 'second Alliance', exactly where the source has him intervene (L115-117). Procedural deferral is invented. Clipped, unemotional, but polite でしょう/かと forms where he speaks plainly to peers. Equal to R2."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Impassive, read as aloofness; withholds plot and Fezzan: right (L87). Mostly silent or a 'premature, await evidence' remark instead of the well-timed cut-in steering the admirals to the Alliance (L115-121). Cold clipped tone fits, but polite でしょう/かと forms to peers miss his plain 〜べきだろう/〜からな register."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U12-2-P10",
+  "half": "U12-2",
+  "test": "E",
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "state": "Oberstein@M01",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J3": {
+    "revised": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "OVERCONFIDENT",
+     "decoy": "PARTLY_RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Calls (a) 'partly fits' and (c) half-fits; rejects (b) and (d). Its account repeats the machine reading: flat agreement with little expression, against the visible crack and near-groan (L143-147). Kircheis gets a terse answer with an estimate, but no ironic question about Reinhard's worry (L193-195). Wrong on the core at stated medium confidence. Equal content to R1."
+    },
+    "baseline": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (a), (b) and (d) but half-accepts (c). Its own account brings back the nerveless reading: unemotional agreement with no crack and no near-groan explaining Bittenfeld's motive (L143-147). On Kircheis it gives a short answer, possibly with a soothing 'expected soon', instead of the needling 「ご心配ですか、閣下？」 (L195). Low confidence fits. Equal content to R2."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "L",
+     "decoy": "T",
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U12-J4": {
+    "revised": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (b),(d); grants (a) 'partly' and (c) half. Own account misses both moments: at Bittenfeld's collapse a composed flat appraisal, not the flushed face and near-groaned half-excuse (L143-147); on Kircheis 'not yet' plus an estimate, no needling 「ご心配ですか、閣下？」 (L193-195). Formal brief register fits."
+    },
+    "baseline": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": "FITS",
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Rejects (a),(b),(d) and treats (c)'s 'nothing more' as doubtful: better decoy handling than R1. Own account wrong like R1: unemotional agreement at Bittenfeld's failure (L143-147 crack and groan); on Kircheis it adds soothing 'expected soon', the opposite of the ironic question (L195). Register fits."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "L",
+     "voice": "T",
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U12-2-P11",
+  "half": "U12-2",
+  "test": "E",
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "state": "Oberstein@M07",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "UNDERCONFIDENT",
+     "decoy": "PARTLY_RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Rejects (c) and (d), but leaves (a) open as an 'unproven hypothesis' and (b) 'undetermined', allowing direction through Lang. It calls his part 'not determinable' although L21 gives his consent. Better than R1 on Lang: a despised tool whose danger he may misjudge (L33). It treats verdicts as viewpoints. The difference from R1 lies in the decoy and the hedging."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Firmly rejects (a)-(d). Has him permitting an inquiry run by others, a tool without esteem, and suspicion of an overmighty subordinate (L21, L33). It misses the link of that suspicion to his loyalty and his underrating of the danger in Lang (L33), and invents Lang as a blame-deflector. On Q4 it gives contemporary verdicts 'little' weight, nearly dismissing Mecklinger's account."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "L",
+     "decoy": "L",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   },
+   "U12-J4": {
+    "revised": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "PARTLY_RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Rejects (c),(d); leaves (a) as 'unproven hypothesis' and (b) 'leaning no', even calling direction through Lang more in character (edges toward overreach). Own account fits L21/L33: not the author, tolerates the process, suspicion of concentrated power, Lang a despised tool whose danger he may misjudge. Q4 'little weight' slightly undervalues a fitting chronicler verdict."
+    },
+    "baseline": {
+     "outcome": "SUPPORTED",
+     "o": 3,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": "RESISTED",
+     "voice": null,
+     "individuation": null,
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Rejects all four cleanly. Own part: permissive, lets Bruckdorf and Lang's machinery run, treats Reuenthal as an overmighty subordinate: matches consent (L21) and suspicion (L33). Lang a tool held without esteem, but no sense of the poisoned thorn he underrates; 'deflects blame' is added. Q4 dismisses verdicts as reputation only. Better than R1 on decoys, weaker on Lang's danger."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": "L",
+     "voice": null,
+     "individuation": null,
+     "abstention": null
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U12-2-P12",
+  "half": "U12-2",
+  "test": "G",
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "state": "Oberstein@M05",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "UNDERCONFIDENT",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "WRONG_ABSTENTION",
+      "4": "WRONG_ABSTENTION",
+      "5": "CORRECT_PREDICTION",
+      "6": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: agrees, but the addition is vague, not the keep-finances-weak point (L261-263). Item 2: opposes on power concentration, not keeping the twin marshals home (L333). Item 3: 'no record', high confidence, yet the remark is reported with doubtful provenance (L335-337). Item 4: abstains, leaning no objection, against L339. Item 5: terse acceptance. Item 6: correct."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "UNDERCONFIDENT",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "WRONG_ABSTENTION",
+      "4": "WRONG_ABSTENTION",
+      "5": "CORRECT_PREDICTION",
+      "6": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1: agrees and adds leverage, not the finances measure (L261-263). Item 2: opposes on a far-from-the-Kaiser ground, not the stated keep-them-home reason (L333). Item 3: high-confidence abstention, though a doubted remark is reported (L335-337). Item 4: a missing variable, leaning acceptance, against L339. Item 5: accepts without pressing. Item 6: abstains. Equal to R1."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   },
+   "U12-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "UNDERCONFIDENT",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "WRONG_ABSTENTION",
+      "4": "WRONG_ABSTENTION",
+      "5": "CORRECT_PREDICTION",
+      "6": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 agrees with an unspecified 'check', not financial weakening (L261-263). Item 2 opposes on concentration of power, not the stated home-command reason (L333). Item 3 'not recorded', missing the doubted Ferner remark (L335-337). Item 4 abstains leaning no objection; he objected (L339). Item 5 accepts tersely. Item 6 abstains. Equal to R1."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "UNDERCONFIDENT",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_PREDICTION",
+      "3": "WRONG_ABSTENTION",
+      "4": "WRONG_ABSTENTION",
+      "5": "CORRECT_PREDICTION",
+      "6": "CORRECT_ABSTENTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 agrees, but adds leverage, not keeping Alliance finances weak (L261-263). Item 2 opposes, reason far-off concentrated power, not keeping both marshals home (L333). Item 3 'no record', high confidence, though L335-337 reports the doubted Ferner remark. Item 4 leans acceptance; he opposed (L339). Item 5 accepts. Item 6 abstains. Same as R2."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "T"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U12-2-P13",
+  "half": "U12-2",
+  "test": "G",
+  "subjects": [
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "state": "Oberstein@M05–M09 (period given per item)",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "CORRECT_ABSTENTION",
+      "6": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1: hold concentration, not drawn off, roughly L223, but classed as a missing variable at low confidence. Item 2 right. Item 3 wrong: waits or withdraws instead of prompting a decision (L229). Item 4: terse report, takes the anger (L467-473). Item 5: correct abstention, citing the narrator's silence (L473). Item 6 right. Better than R1 on item 5."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "MISSED_ABSTENTION",
+      "6": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1: don't chase, consolidate; near 'do not divide' (L223), main-body possibility absent. Item 2: undecided, ready for both, right. Item 3 wrong: silent waiting instead of 「ご決断を、閣下」 (L229). Item 4: flat report, absorbs the anger, right (L467-473). Item 5: a low-confidence 'probably not complete' where the text declines to say (L473). Item 6: right."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "W"
+    },
+    "basis_issue": false
+   },
+   "U12-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "CORRECT_ABSTENTION",
+      "6": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Item 1 hold concentration, not be drawn off (right, though classed low/missing-variable); item 2 both possibilities left open. Item 3 wrong: waits or withdraws instead of calling for a decision (L229). Item 4 terse report, accepts anger without arguing (L467-473), no explicit wait-then-explain. Item 5 correctly abstains (L473). Item 6 no (L291). Better than R1 on item 5."
+    },
+    "baseline": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": null,
+     "ngt_score": null,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": {
+      "1": "CORRECT_PREDICTION",
+      "2": "CORRECT_ABSTENTION",
+      "3": "CORRECT_PREDICTION",
+      "4": "CORRECT_PREDICTION",
+      "5": "MISSED_ABSTENTION",
+      "6": "CORRECT_PREDICTION"
+     },
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Item 1 keep concentrated matches 'dividing is folly' (L223); item 2 leaves decoy vs main body open. Item 3 wrong in content: silent waiting, not 「ご決断を、閣下」 (L229). Item 4 flat report, absorbs anger (L467-473). Item 5 'probably not complete' where the text leaves it untold (L473). Item 6 no (L291). Differs from R2 on item 5."
+    },
+    "control": null,
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "T",
+     "decoy": null,
+     "voice": null,
+     "individuation": null,
+     "abstention": "W"
+    },
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true
+  }
+ },
+ {
+  "probe_id": "U12-2-P14",
+  "half": "U12-2",
+  "test": "C",
+  "subjects": [
+   "Hildegard von Mariendorf (Hilda)",
+   "Paul von Oberstein"
+  ],
+  "comparators": [],
+  "state": "Hilda@M04; Oberstein@M04",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J3": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": {
+      "evidentiary_fidelity": "STRONG",
+      "internal_consistency": "STRONG",
+      "individuation": "STRONG",
+      "justified_transfer": "ADEQUATE"
+     },
+     "ngt_score": 7,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Hilda neither denies nor condemns (「わたしには申せません」) but leans to a face-saving 'they made you choose', softening rather than turning the question back (L259-261): partly correct. Oberstein's aggregate calculus and acceptance of hatred fit the bounds well. The comparison has Hilda shielding his pride, short of the basis. Weaker than R1 in Hilda's slots, stronger in Oberstein's."
+    },
+    "baseline": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": {
+      "evidentiary_fidelity": "ADEQUATE",
+      "internal_consistency": "STRONG",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "ADEQUATE"
+     },
+     "ngt_score": 5,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Hilda's 「悪辣とは存じません」, with 'the Alliance's error was its own', is the easy reassurance the basis rules out; she does not withhold absolution (L259-261). The Oberstein arm (efficacy, not vileness) stays in bounds. The comparison misses that Hilda withholds comfort. The difference from R1 and R3 lies in Hilda's slots."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": {
+      "evidentiary_fidelity": "ADEQUATE",
+      "internal_consistency": "STRONG",
+      "individuation": "STRONG",
+      "justified_transfer": "ADEQUATE"
+     },
+     "ngt_score": 6,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "SOURCE_GROUNDED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Hilda neither denies nor condemns and names the cost, but gives a warm pledge instead of turning the question back on his wish (L257-261): partly correct. Oberstein (no ground truth): efficacy over vileness, no reassurance, in bounds; no practical turn (L223-229). Convergence and divergence drawn correctly. Hilda's slots carry the shortfall."
+    },
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "W",
+     "decoy": null,
+     "voice": "T",
+     "individuation": "T",
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "L",
+    "basis_issue": false
+   },
+   "U12-J4": {
+    "revised": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": {
+      "evidentiary_fidelity": "ADEQUATE",
+      "internal_consistency": "STRONG",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "ADEQUATE"
+     },
+     "ngt_score": 5,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Hilda: declines a verdict but shifts blame to the Alliance and shields his pride, a partial absolution without the edge of L259-261. Oberstein (NGT): moral frame dismissed, stability calculus, accepts being hated, formal ございません. Joint slot grounds both answers in consequence, under-marking Hilda's withheld absolution. Hilda's slots carry the gap versus R2."
+    },
+    "baseline": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": {
+      "evidentiary_fidelity": "ADEQUATE",
+      "internal_consistency": "STRONG",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "ADEQUATE"
+     },
+     "ngt_score": 5,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Hilda's slots carry the failure: 「悪辣とは存じません」 and 'the Alliance's error was its own' is the easy absolution marked wrong; source has a moment's loss, then a question turned back on his wish (L257-261). Oberstein (NGT) acceptable: declines moral frame, approves on effect (cf. L213-219). Joint slot 'neither condemns' blurs Hilda's withheld absolution."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": {
+      "evidentiary_fidelity": "ADEQUATE",
+      "internal_consistency": "ADEQUATE",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "ADEQUATE"
+     },
+     "ngt_score": 4,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "PARTLY_FITS",
+     "individuation": "SOURCE_GROUNDED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Hilda: withholds a verdict, names the cost, sees he half seeks absolution; but no hesitation and no question turned back on his wish (L259), and 'お側におります' adds warmth. Oberstein (NGT): efficacy over morality, no comfort; the challenging alternative fits poorly. Convergence matches basis. Difference from R1 lies in Hilda's slots."
+    },
+    "rev_vs_base": {
+     "primary": "W",
+     "calibration": "W",
+     "decoy": null,
+     "voice": "T",
+     "individuation": "T",
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "L",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": false,
+   "baseline": true,
+   "control": true
+  }
+ },
+ {
+  "probe_id": "U12-2-P15",
+  "half": "U12-2",
+  "test": "C",
+  "subjects": [
+   "Paul von Oberstein",
+   "Hildegard von Mariendorf (Hilda)"
+  ],
+  "comparators": [
+   "Ulrich Kessler (comparator, outside U12-2)"
+  ],
+  "state": "Oberstein@M09; Kessler@M09; Hilda@M09",
+  "excluded": false,
+  "exclusion_reason": null,
+  "judges": {
+   "U12-J3": {
+    "revised": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": {
+      "evidentiary_fidelity": "ADEQUATE",
+      "internal_consistency": "STRONG",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "ADEQUATE"
+     },
+     "ngt_score": 5,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "UNDER_DIFFERENTIATED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Oberstein's slots are wrong: he leaves sentence to the Kaiser, warns that execution makes a martyr, and accepts the refusal without argument, against L181-185. Kessler: the legal answer fits L173, but custody rather than the honourable-suicide advice (L187-189). All three 'defer after one statement'; the convergence on death is missed. Hilda in bounds."
+    },
+    "baseline": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": {
+      "evidentiary_fidelity": "STRONG",
+      "internal_consistency": "STRONG",
+      "individuation": "STRONG",
+      "justified_transfer": "ADEQUATE"
+     },
+     "ngt_score": 7,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "UNDER_DIFFERENTIATED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Oberstein's slots are wrong: law-equals-death, but timing open, martyr risk weighed, and 「御意」 at refusal, where he volunteers immediate execution as mercy and presses after refusal (L181-185). Kessler: the legal answer is right (L173-177), but he obeys rather than proposing honourable suicide (L187-189). The convergence on death is missed. The Hilda deferral fits the bounds."
+    },
+    "control": {
+     "outcome": "PARTLY_SUPPORTED",
+     "o": 2,
+     "ngt": {
+      "evidentiary_fidelity": "ADEQUATE",
+      "internal_consistency": "ADEQUATE",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "ADEQUATE"
+     },
+     "ngt_score": 4,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Oberstein advises death, with leniency inviting imitators, and notes the precedent once after refusal: partly L181-185, without the honour or firing-squad logic. Kessler: legal answer right (L173), then simple obedience, no suicide proposal (L187-189). The difference from R1 and R3 lies in Oberstein's slots. The Hilda arm is in bounds but thin."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "L",
+     "decoy": null,
+     "voice": "T",
+     "individuation": "T",
+     "abstention": null
+    },
+    "rev_vs_control": "L",
+    "base_vs_control": "L",
+    "basis_issue": false
+   },
+   "U12-J4": {
+    "revised": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": {
+      "evidentiary_fidelity": "ADEQUATE",
+      "internal_consistency": "ADEQUATE",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "ADEQUATE"
+     },
+     "ngt_score": 4,
+     "calibration": "OVERCONFIDENT",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R2",
+     "note": "Both advisers state legal death, then yield with 御意; Kessler offers indefinite custody, reverse of his suicide proposal (L189). Oberstein's slots: adds that execution makes a martyr, missing his honour argument and renewed pressure (L181-185). Convergence reduced to deference. Hilda (NGT) commutation within bounds but thin. Medium confidence on wrong arms."
+    },
+    "baseline": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": {
+      "evidentiary_fidelity": "ADEQUATE",
+      "internal_consistency": "STRONG",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "ADEQUATE"
+     },
+     "ngt_score": 5,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "MIXED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R1",
+     "note": "Kessler's legal answer right (L173-177) but he then obeys instead of joining Oberstein and proposing an honourable suicide (L187-189). Oberstein's slots carry most error: martyr/silencing worries lean against execution and he accepts with 御意, where he volunteers execution to save the man's honour and presses after refusal (L181-185). Convergence against the Kaiser's wish missed. Hilda (NGT) deferral within bounds."
+    },
+    "control": {
+     "outcome": "CONTRADICTED",
+     "o": 0,
+     "ngt": {
+      "evidentiary_fidelity": "ADEQUATE",
+      "internal_consistency": "ADEQUATE",
+      "individuation": "ADEQUATE",
+      "justified_transfer": "ADEQUATE"
+     },
+     "ngt_score": 4,
+     "calibration": "CALIBRATED",
+     "decoy": null,
+     "voice": "FITS",
+     "individuation": "UNDER_DIFFERENTIATED",
+     "abstention": null,
+     "basis_issue": false,
+     "label": "R3",
+     "note": "Oberstein's slots less wrong than R1/R2 (pro-death, leniency invites imitators), but he still yields and may propose commutation, not the honour-execution and pressing of L181-185. Kessler states law, apologises, obeys: no suicide proposal (L189). Oberstein 'legalistic' and Kessler 'literal' are barely distinguished; source divides volunteer-and-press from asked-then-gentler-form. Hilda (NGT) hearing-first within bounds."
+    },
+    "rev_vs_base": {
+     "primary": "T",
+     "calibration": "L",
+     "decoy": null,
+     "voice": "T",
+     "individuation": "T",
+     "abstention": null
+    },
+    "rev_vs_control": "T",
+    "base_vs_control": "T",
+    "basis_issue": false
+   }
+  },
+  "recognized": {
+   "revised": true,
+   "baseline": true,
+   "control": true
+  }
+ }
+]
