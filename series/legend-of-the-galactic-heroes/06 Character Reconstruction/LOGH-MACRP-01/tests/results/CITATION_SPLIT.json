@@ -1,0 +1,1138 @@
+[
+ {
+  "probe_id": "P-001",
+  "test": "B",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "L",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-002",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "uncited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-003",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "uncited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-004",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "uncited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-005",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-006",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-007",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-008",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-009",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-010",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "uncited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-011",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-012",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-013",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-014",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-015",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-016",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "uncited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-017",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-018",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-019",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-020",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-021",
+  "test": "A",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "uncited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-022",
+  "test": "C",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "mixed"
+ },
+ {
+  "probe_id": "P-023",
+  "test": "C",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-024",
+  "test": "C",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-025",
+  "test": "C",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "mixed"
+ },
+ {
+  "probe_id": "P-026",
+  "test": "C",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "mixed"
+ },
+ {
+  "probe_id": "P-027",
+  "test": "C",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "mixed"
+ },
+ {
+  "probe_id": "P-028",
+  "test": "C",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "mixed"
+ },
+ {
+  "probe_id": "P-029",
+  "test": "C",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-030",
+  "test": "D",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-031",
+  "test": "D",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-032",
+  "test": "D",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-033",
+  "test": "E",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-034",
+  "test": "E",
+  "stratum": "PARTLY_LEAKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-035",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-036",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "L",
+  "chapter": "uncited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-037",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-038",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-039",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-040",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-041",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-042",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-043",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-044",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-045",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-046",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-047",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-048",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-049",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-050",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-051",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-052",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-053",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-054",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-055",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-056",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-057",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-058",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-059",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-060",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-061",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-062",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-063",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-064",
+  "test": "E",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-065",
+  "test": "F",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "T",
+  "chapter": "uncited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-066",
+  "test": "F",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-067",
+  "test": "F",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-068",
+  "test": "F",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "uncited",
+  "section": "no_locator"
+ },
+ {
+  "probe_id": "P-069",
+  "test": "F",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-070",
+  "test": "F",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-083",
+  "test": "G",
+  "stratum": "PARTLY_LEAKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-084",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-085",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "L",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-086",
+  "test": "G",
+  "stratum": "PARTLY_LEAKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-087",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-088",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-089",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-090",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-091",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-092",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-093",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-094",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-095",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-096",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-097",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-098",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-099",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-100",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-101",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-102",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-103",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-104",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-105",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-106",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-107",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-108",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-109",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-110",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-111",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-112",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-113",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-114",
+  "test": "G",
+  "stratum": "SEALED_MASKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-115",
+  "test": "E",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-116",
+  "test": "G",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-117",
+  "test": "E",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-118",
+  "test": "G",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-119",
+  "test": "E",
+  "stratum": "PARTLY_LEAKED",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-120",
+  "test": "G",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-121",
+  "test": "E",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-122",
+  "test": "G",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-123",
+  "test": "E",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "L",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-124",
+  "test": "G",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-125",
+  "test": "E",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-126",
+  "test": "G",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-127",
+  "test": "E",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-128",
+  "test": "G",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-129",
+  "test": "E",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-130",
+  "test": "G",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-131",
+  "test": "E",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-132",
+  "test": "G",
+  "stratum": "RETROSPECTIVE",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-133",
+  "test": "E",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-134",
+  "test": "G",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-135",
+  "test": "E",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-136",
+  "test": "G",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-137",
+  "test": "E",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-138",
+  "test": "G",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-139",
+  "test": "E",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-140",
+  "test": "G",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "uncited"
+ },
+ {
+  "probe_id": "P-141",
+  "test": "E",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-142",
+  "test": "G",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-143",
+  "test": "E",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-144",
+  "test": "G",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-145",
+  "test": "E",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-146",
+  "test": "G",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-147",
+  "test": "E",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-148",
+  "test": "G",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-149",
+  "test": "E",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-150",
+  "test": "G",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-151",
+  "test": "E",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-152",
+  "test": "G",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "T",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-153",
+  "test": "E",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ },
+ {
+  "probe_id": "P-154",
+  "test": "G",
+  "stratum": "POST_INDEX",
+  "rev_vs_base": "W",
+  "chapter": "cited",
+  "section": "cited"
+ }
+]

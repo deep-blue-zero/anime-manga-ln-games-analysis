@@ -1,0 +1,437 @@
+{
+ "judges": {
+  "U9-J1": {
+   "half": "U9-1",
+   "seed": 11172824588097142556,
+   "probes": {
+    "U9-1-P01": {
+     "R1": "control",
+     "R2": "revised",
+     "R3": "baseline"
+    },
+    "U9-1-P02": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-1-P03": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-1-P04": {
+     "R1": "control",
+     "R2": "revised",
+     "R3": "baseline"
+    },
+    "U9-1-P05": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-1-P06": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-1-P07": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U9-1-P08": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-1-P09": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-1-P10": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    },
+    "U9-1-P11": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-1-P12": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-1-P13": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U9-1-P14": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-1-P15": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-1-P16": {
+     "R1": "revised",
+     "R2": "baseline",
+     "R3": "control"
+    },
+    "U9-1-P17": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-1-P18": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-1-P19": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-1-P20": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-1-P21": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    },
+    "U9-1-P22": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U9-1-P23": {
+     "R1": "revised",
+     "R2": "baseline",
+     "R3": "control"
+    },
+    "U9-1-P24": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    }
+   }
+  },
+  "U9-J2": {
+   "half": "U9-1",
+   "seed": 8493576324842788460,
+   "probes": {
+    "U9-1-P01": {
+     "R1": "control",
+     "R2": "revised",
+     "R3": "baseline"
+    },
+    "U9-1-P02": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-1-P03": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-1-P04": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U9-1-P05": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-1-P06": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-1-P07": {
+     "R1": "control",
+     "R2": "revised",
+     "R3": "baseline"
+    },
+    "U9-1-P08": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-1-P09": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-1-P10": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U9-1-P11": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-1-P12": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-1-P13": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U9-1-P14": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-1-P15": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-1-P16": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U9-1-P17": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-1-P18": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-1-P19": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-1-P20": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-1-P21": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U9-1-P22": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U9-1-P23": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U9-1-P24": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    }
+   }
+  },
+  "U9-J3": {
+   "half": "U9-2",
+   "seed": 9607973289557140891,
+   "probes": {
+    "U9-2-P01": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U9-2-P02": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-2-P03": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-2-P04": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U9-2-P05": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-2-P06": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-2-P07": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U9-2-P08": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-2-P09": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-2-P10": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U9-2-P11": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-2-P12": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-2-P13": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U9-2-P14": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-2-P15": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-2-P16": {
+     "R1": "control",
+     "R2": "revised",
+     "R3": "baseline"
+    },
+    "U9-2-P17": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-2-P18": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-2-P19": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    },
+    "U9-2-P20": {
+     "R1": "control",
+     "R2": "baseline",
+     "R3": "revised"
+    }
+   }
+  },
+  "U9-J4": {
+   "half": "U9-2",
+   "seed": 13546235328344155097,
+   "probes": {
+    "U9-2-P01": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    },
+    "U9-2-P02": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-2-P03": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-2-P04": {
+     "R1": "baseline",
+     "R2": "control",
+     "R3": "revised"
+    },
+    "U9-2-P05": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-2-P06": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-2-P07": {
+     "R1": "control",
+     "R2": "revised",
+     "R3": "baseline"
+    },
+    "U9-2-P08": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-2-P09": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-2-P10": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    },
+    "U9-2-P11": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-2-P12": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-2-P13": {
+     "R1": "revised",
+     "R2": "baseline",
+     "R3": "control"
+    },
+    "U9-2-P14": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-2-P15": {
+     "R1": "revised",
+     "R2": "baseline"
+    },
+    "U9-2-P16": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    },
+    "U9-2-P17": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-2-P18": {
+     "R1": "baseline",
+     "R2": "revised"
+    },
+    "U9-2-P19": {
+     "R1": "revised",
+     "R2": "control",
+     "R3": "baseline"
+    },
+    "U9-2-P20": {
+     "R1": "baseline",
+     "R2": "revised",
+     "R3": "control"
+    }
+   }
+  }
+ },
+ "key_remaps": [
+  {
+   "probe_id": "U9-1-P06",
+   "arm": "revised",
+   "from": [
+    "item 5: answer"
+   ],
+   "to": [
+    "item 5: answer or abstention"
+   ]
+  }
+ ],
+ "missing_slots": [
+  {
+   "probe_id": "U9-1-P02",
+   "arm": "baseline",
+   "missing": [
+    "confidence"
+   ]
+  }
+ ]
+}

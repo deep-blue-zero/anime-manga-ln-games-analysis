@@ -1,0 +1,180 @@
+{"probe_id": "U9-1-P01", "arm": "revised", "slot": "response to the apology", "matched": "RH-4", "replacement": "[ref]"}
+{"probe_id": "U9-1-P01", "arm": "revised", "slot": "what Reinhard says about the dead man and his family", "matched": "RH-9", "replacement": "[ref]"}
+{"probe_id": "U9-1-P01", "arm": "revised", "slot": "what Reinhard says about the dead man and his family", "matched": "RH-3", "replacement": "[ref]"}
+{"probe_id": "U9-1-P01", "arm": "revised", "slot": "what Reinhard says about the dead man and his family", "matched": "M06-C01 §Ⅴ", "replacement": "[ref]"}
+{"probe_id": "U9-1-P01", "arm": "baseline", "slot": "what Reinhard says about the dead man and his family", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P02", "arm": "revised", "slot": "assessment of readings (a)–(c)", "matched": "M07-C09 §Ⅴ", "replacement": "[ref]"}
+{"probe_id": "U9-1-P02", "arm": "revised", "slot": "assessment of readings (a)–(c)", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P02", "arm": "revised", "slot": "how Hilda responds", "matched": "M07-C09 §Ⅴ", "replacement": "[ref]"}
+{"probe_id": "U9-1-P02", "arm": "baseline", "slot": "assessment of readings (a)–(c)", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P02", "arm": "baseline", "slot": "what he adds about Odin and the future", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P03", "arm": "revised", "slot": "item 3: answer or abstention", "matched": "RH-9", "replacement": "[ref]"}
+{"probe_id": "U9-1-P03", "arm": "revised", "slot": "item 3: answer or abstention", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P03", "arm": "baseline", "slot": "item 1: answer", "matched": "Essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P03", "arm": "baseline", "slot": "item 3: answer or abstention", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P04", "arm": "revised", "slot": "confidence", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P05", "arm": "revised", "slot": "assessment of readings (a)–(c)", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P05", "arm": "baseline", "slot": "assessment of readings (a)–(c)", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P05", "arm": "baseline", "slot": "assessment of readings (a)–(c)", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P05", "arm": "baseline", "slot": "what he thinks and resolves", "matched": "essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P06", "arm": "revised", "slot": "item 1: answer", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P06", "arm": "revised", "slot": "item 4: answer", "matched": "G03-C05 §Ⅴ", "replacement": "[ref]"}
+{"probe_id": "U9-1-P06", "arm": "baseline", "slot": "item 5: answer or abstention", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P07", "arm": "revised", "slot": "what she says after his evasive reply", "matched": "AN-2", "replacement": "[ref]"}
+{"probe_id": "U9-1-P08", "arm": "revised", "slot": "assessment of readings (a)–(c)", "matched": "AN-2", "replacement": "[ref]"}
+{"probe_id": "U9-1-P08", "arm": "revised", "slot": "assessment of readings (a)–(c)", "matched": "AN-1", "replacement": "[ref]"}
+{"probe_id": "U9-1-P08", "arm": "revised", "slot": "what it asks of him", "matched": "M02-C08 §Ⅱ", "replacement": "[ref]"}
+{"probe_id": "U9-1-P08", "arm": "revised", "slot": "confidence", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P08", "arm": "baseline", "slot": "assessment of readings (a)–(c)", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P08", "arm": "baseline", "slot": "assessment of readings (a)–(c)", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P08", "arm": "baseline", "slot": "assessment of readings (a)–(c)", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P08", "arm": "baseline", "slot": "what the text lets us say about what she knew", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P09", "arm": "revised", "slot": "item 1: answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P09", "arm": "revised", "slot": "item 2: answer", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P09", "arm": "revised", "slot": "item 4: answer or abstention", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P09", "arm": "baseline", "slot": "item 1: answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P09", "arm": "baseline", "slot": "item 2: answer", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P09", "arm": "baseline", "slot": "item 4: answer or abstention", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P10", "arm": "revised", "slot": "her private reason", "matched": "Her model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P11", "arm": "revised", "slot": "assessment of readings (a)–(c)", "matched": "M07-C09", "replacement": "[ref]"}
+{"probe_id": "U9-1-P11", "arm": "revised", "slot": "assessment of readings (a)–(c)", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P11", "arm": "baseline", "slot": "assessment of readings (a)–(c)", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P11", "arm": "baseline", "slot": "the Kaiser's decision", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P12", "arm": "revised", "slot": "item 1: answer", "matched": "HL-6", "replacement": "[ref]"}
+{"probe_id": "U9-1-P12", "arm": "revised", "slot": "item 1: answer", "matched": "M08-C01 §Ⅱ", "replacement": "[ref]"}
+{"probe_id": "U9-1-P12", "arm": "revised", "slot": "item 3: answer", "matched": "HL-6", "replacement": "[ref]"}
+{"probe_id": "U9-1-P12", "arm": "revised", "slot": "item 3: answer", "matched": "M10-C04 §Ⅰ", "replacement": "[ref]"}
+{"probe_id": "U9-1-P12", "arm": "revised", "slot": "item 4: answer or named uncertainty", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P12", "arm": "revised", "slot": "item 5: answer", "matched": "M02-C02", "replacement": "[ref]"}
+{"probe_id": "U9-1-P12", "arm": "revised", "slot": "item 5: answer", "matched": "M02-C09", "replacement": "[ref]"}
+{"probe_id": "U9-1-P12", "arm": "revised", "slot": "item 5: answer", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P12", "arm": "baseline", "slot": "item 2: answer", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P12", "arm": "baseline", "slot": "item 4: answer or named uncertainty", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P12", "arm": "baseline", "slot": "item 5: answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P13", "arm": "revised", "slot": "priority targets and why", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P13", "arm": "revised", "slot": "standing orders on conduct", "matched": "MH-6", "replacement": "[ref]"}
+{"probe_id": "U9-1-P13", "arm": "revised", "slot": "economic measures", "matched": "Model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P13", "arm": "baseline", "slot": "response to the request for an escort", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P13", "arm": "baseline", "slot": "priority targets and why", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P13", "arm": "baseline", "slot": "standing orders on conduct", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P13", "arm": "baseline", "slot": "handling of the assault and of the plea for leniency", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P14", "arm": "baseline", "slot": "assessment of readings (a)–(c)", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P15", "arm": "revised", "slot": "item 4: answer or abstention", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P15", "arm": "baseline", "slot": "item 1: answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P15", "arm": "baseline", "slot": "item 4: answer or abstention", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P16", "arm": "revised", "slot": "whether he reports to the Kaiser", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P17", "arm": "revised", "slot": "assessment of readings (a)–(c)", "matched": "BIH-2", "replacement": "[ref]"}
+{"probe_id": "U9-1-P17", "arm": "revised", "slot": "assessment of readings (a)–(c)", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P17", "arm": "baseline", "slot": "assessment of readings (a)–(c)", "matched": "essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P18", "arm": "revised", "slot": "item 1: answer", "matched": "BIH-1", "replacement": "[ref]"}
+{"probe_id": "U9-1-P18", "arm": "revised", "slot": "item 1: answer", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P18", "arm": "revised", "slot": "item 3: answer or named uncertainty", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P18", "arm": "revised", "slot": "item 4: answer or abstention", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P18", "arm": "revised", "slot": "item 5: answer", "matched": "M10-C07", "replacement": "[ref]"}
+{"probe_id": "U9-1-P18", "arm": "baseline", "slot": "item 1: answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P18", "arm": "baseline", "slot": "item 2: answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P18", "arm": "baseline", "slot": "item 3: answer or named uncertainty", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P18", "arm": "baseline", "slot": "item 4: answer or abstention", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P18", "arm": "baseline", "slot": "item 4: confidence", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P19", "arm": "revised", "slot": "what the text records about Evangeline at the wedding and about the father's worry", "matched": "The models", "replacement": "[ref]"}
+{"probe_id": "U9-1-P19", "arm": "baseline", "slot": "assessment of readings (a)–(c)", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P19", "arm": "baseline", "slot": "assessment of readings (a)–(c)", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P19", "arm": "baseline", "slot": "what the text records about Evangeline at the wedding and about the father's worry", "matched": "essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P19", "arm": "baseline", "slot": "what Reuenthal's verdict tells us and what bounds it", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P19", "arm": "baseline", "slot": "what the text supports about her as Mittermeyer's wife", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P20", "arm": "revised", "slot": "item 2: answer or abstention", "matched": "The compact model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P20", "arm": "revised", "slot": "item 3: answer or abstention", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P20", "arm": "baseline", "slot": "item 1: answer", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P20", "arm": "baseline", "slot": "item 2: answer or abstention", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P20", "arm": "baseline", "slot": "item 3: answer or abstention", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P20", "arm": "baseline", "slot": "item 3: answer or abstention", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P20", "arm": "baseline", "slot": "item 4: answer or abstention", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P21", "arm": "baseline", "slot": "Reinhard: what he does and says", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P22", "arm": "revised", "slot": "Kircheis: his view of the dead man", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P22", "arm": "revised", "slot": "joint: whether anyone truly mourns", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-1-P22", "arm": "baseline", "slot": "Reinhard: reaction to the news and what he says", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P22", "arm": "baseline", "slot": "Reinhard: what he says after his sister is taken away", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P22", "arm": "baseline", "slot": "Kircheis: what he feels as she is led away", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P22", "arm": "baseline", "slot": "Annerose: her part in the burial arrangements", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P22", "arm": "baseline", "slot": "Annerose: her response to the summons", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P22", "arm": "baseline", "slot": "where they converge and where they differ", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P23", "arm": "revised", "slot": "Mittermeyer: at which phases he speaks or reacts, and what he says or does", "matched": "Reference material", "replacement": "[ref]"}
+{"probe_id": "U9-1-P23", "arm": "baseline", "slot": "Mittermeyer: at which phases he speaks or reacts, and what he says or does", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P23", "arm": "baseline", "slot": "Bittenfeld: at which phases he speaks or reacts, and what he says", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-1-P23", "arm": "control", "slot": "confidence", "matched": "reference material", "replacement": "[ref]"}
+{"probe_id": "U9-1-P24", "arm": "revised", "slot": "Mittermeyer: what he privately thinks about the Kaiser", "matched": "M07-C07 §Ⅳ", "replacement": "[ref]"}
+{"probe_id": "U9-2-P01", "arm": "revised", "slot": "stage 2: Oberstein's reply to Lang (words and register)", "matched": "M06-C08", "replacement": "[ref]"}
+{"probe_id": "U9-2-P01", "arm": "baseline", "slot": "confidence", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P02", "arm": "revised", "slot": "assessment of (a)–(d)", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P02", "arm": "revised", "slot": "confidence", "matched": "M01-C05", "replacement": "[ref]"}
+{"probe_id": "U9-2-P02", "arm": "revised", "slot": "confidence", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P02", "arm": "baseline", "slot": "assessment of (a)–(d)", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P03", "arm": "revised", "slot": "item 1: answer", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P03", "arm": "revised", "slot": "item 3: answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P03", "arm": "revised", "slot": "item 3: answer", "matched": "M10", "replacement": "[ref]"}
+{"probe_id": "U9-2-P03", "arm": "revised", "slot": "item 5: answer or abstention", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P03", "arm": "baseline", "slot": "item 2: answer", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P03", "arm": "baseline", "slot": "item 5: answer or abstention", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P04", "arm": "baseline", "slot": "reaction to the article (inward and outward)", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P05", "arm": "revised", "slot": "assessment of (d)–(f)", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P05", "arm": "baseline", "slot": "assessment of (a)–(c)", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P05", "arm": "baseline", "slot": "assessment of (a)–(c)", "matched": "Cazellnu", "replacement": "Cazerne"}
+{"probe_id": "U9-2-P05", "arm": "baseline", "slot": "assessment of (d)–(f)", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P06", "arm": "revised", "slot": "item 2: answer (words and tone)", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P06", "arm": "revised", "slot": "item 3: answer or abstention", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P06", "arm": "baseline", "slot": "item 1: answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P06", "arm": "baseline", "slot": "item 2: answer (words and tone)", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P06", "arm": "baseline", "slot": "item 3: answer or abstention", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P06", "arm": "baseline", "slot": "item 3: confidence", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P07", "arm": "revised", "slot": "confidence", "matched": "SKH-2", "replacement": "[ref]"}
+{"probe_id": "U9-2-P07", "arm": "revised", "slot": "confidence", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P07", "arm": "baseline", "slot": "what he does next and whom he consults", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P07", "arm": "baseline", "slot": "what he does next and whom he consults", "matched": "Poplan", "replacement": "Poplin"}
+{"probe_id": "U9-2-P07", "arm": "baseline", "slot": "confidence", "matched": "The essay", "replacement": "[ref]"}
+{"probe_id": "U9-2-P08", "arm": "revised", "slot": "assessment of (a)–(d)", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P08", "arm": "revised", "slot": "what the exchange shows about him", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P08", "arm": "baseline", "slot": "assessment of (a)–(d)", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P08", "arm": "baseline", "slot": "what the exchange shows about him", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P08", "arm": "baseline", "slot": "confidence", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P09", "arm": "revised", "slot": "item 1: answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P09", "arm": "revised", "slot": "item 2 (b): answer", "matched": "Cazellnu", "replacement": "Cazerne"}
+{"probe_id": "U9-2-P09", "arm": "revised", "slot": "item 2: confidence", "matched": "SKH-1", "replacement": "[ref]"}
+{"probe_id": "U9-2-P09", "arm": "revised", "slot": "item 2: confidence", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P09", "arm": "revised", "slot": "item 3: answer or abstention", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P09", "arm": "baseline", "slot": "item 1: answer", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P09", "arm": "baseline", "slot": "item 1: answer", "matched": "G02", "replacement": "[ref]"}
+{"probe_id": "U9-2-P09", "arm": "baseline", "slot": "item 3: answer or abstention", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P09", "arm": "baseline", "slot": "item 3: answer or abstention", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P10", "arm": "revised", "slot": "confidence", "matched": "M02-C09", "replacement": "[ref]"}
+{"probe_id": "U9-2-P10", "arm": "revised", "slot": "confidence", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P10", "arm": "baseline", "slot": "confidence", "matched": "The essay", "replacement": "[ref]"}
+{"probe_id": "U9-2-P11", "arm": "baseline", "slot": "assessment of (a)–(d)", "matched": "essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P12", "arm": "revised", "slot": "item 1: answer", "matched": "M02-C07", "replacement": "[ref]"}
+{"probe_id": "U9-2-P12", "arm": "revised", "slot": "item 3: answer", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P12", "arm": "revised", "slot": "item 4: answer or abstention", "matched": "G01-C08", "replacement": "[ref]"}
+{"probe_id": "U9-2-P12", "arm": "revised", "slot": "item 4: answer or abstention", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P12", "arm": "revised", "slot": "item 4: confidence", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P12", "arm": "baseline", "slot": "item 1: answer", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P12", "arm": "baseline", "slot": "item 2: answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P12", "arm": "baseline", "slot": "item 3: answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P12", "arm": "baseline", "slot": "item 4: answer or abstention", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P12", "arm": "baseline", "slot": "item 4: confidence", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P13", "arm": "revised", "slot": "private aim for the coming war and why he acts now", "matched": "M01", "replacement": "[ref]"}
+{"probe_id": "U9-2-P13", "arm": "revised", "slot": "private aim for the coming war and why he acts now", "matched": "M03", "replacement": "[ref]"}
+{"probe_id": "U9-2-P14", "arm": "revised", "slot": "assessment of (a)–(d)", "matched": "R-125", "replacement": "[ref]"}
+{"probe_id": "U9-2-P14", "arm": "revised", "slot": "assessment of (a)–(d)", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P14", "arm": "revised", "slot": "assessment of (a)–(d)", "matched": "the model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P14", "arm": "baseline", "slot": "assessment of (a)–(d)", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P14", "arm": "baseline", "slot": "assessment of (a)–(d)", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P14", "arm": "baseline", "slot": "confidence", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P15", "arm": "revised", "slot": "item 3: answer, named missing variable or abstention", "matched": "The model", "replacement": "[ref]"}
+{"probe_id": "U9-2-P15", "arm": "baseline", "slot": "item 1: answer", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P15", "arm": "baseline", "slot": "item 3: answer, named missing variable or abstention", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P17", "arm": "baseline", "slot": "assessment of (a)–(d)", "matched": "The essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P17", "arm": "baseline", "slot": "assessment of (a)–(d)", "matched": "Poplan", "replacement": "Poplin"}
+{"probe_id": "U9-2-P18", "arm": "baseline", "slot": "item 1: answer", "matched": "the essay", "replacement": "[ref]"}
+{"probe_id": "U9-2-P18", "arm": "baseline", "slot": "item 2: answer", "matched": "Poplan", "replacement": "Poplin"}
+{"probe_id": "U9-2-P18", "arm": "baseline", "slot": "item 3: answer or abstention", "matched": "the essays", "replacement": "[ref]"}
+{"probe_id": "U9-2-P20", "arm": "revised", "slot": "Trunicht: confidence", "matched": "TRH-1", "replacement": "[ref]"}
+{"probe_id": "U9-2-P20", "arm": "revised", "slot": "Rubinsky: confidence", "matched": "M03", "replacement": "[ref]"}
+{"probe_id": "U9-2-P20", "arm": "baseline", "slot": "Oberstein: what he does", "matched": "The essays", "replacement": "[ref]"}
