@@ -19,13 +19,12 @@ character_reconstruction_runs:
   held_artifacts: []
   outputs_authority: draft_noncurrent; no output is current until accepted and promoted through the owner route
   next_authorized_action: >-
-    None for the run's principal: U12 is complete (tranche 16). It accepted
-    none of the four plot-critical subjects (Reinhard, Kircheis, Hilda and
-    Oberstein), and its stop rule closes the run for them; 47 of the 52
-    subjects meet the acceptance criteria. Awaiting the owner: the route A
-    promotion change for hold H2, whose v1.1 draft the owner approved on
-    2026-12-08, and, optionally, a reading of U12 other than the plan's (run
-    record Sections 1, 12.2 and 13)
+    None for the run's principal. Tranche 18 corrected the test counts: 42 of
+    the 52 subjects meet the acceptance criteria. No output is promoted.
+    Awaiting the owner: the go-ahead to promote accepted drafts under
+    architecture v1.1; a route for the five subjects tranche 18 removed; and
+    whether 19 accepted subjects need a clean retest first (run record
+    Sections 1, 12.2 and 13)
   registration_note: Administrative routing metadata under AGENT_ROUTING Section 8.2; no analytical content of this release is changed
 ---
 
