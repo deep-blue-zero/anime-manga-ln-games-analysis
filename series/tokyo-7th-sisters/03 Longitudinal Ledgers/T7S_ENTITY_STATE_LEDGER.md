@@ -4,7 +4,7 @@ artifact_id: T7S_ENTITY_STATE_LEDGER
 artifact_type: entity_state_ledger
 series: Tokyo 7th Sisters
 generation: V1
-version: "11.166"
+version: "11.168"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -35,6 +35,10 @@ Read the complete manifest-bound logical ledger before editing, including all or
 `identity_routes = 112`; `character_states = 88`; `epistemic_states = 3142`; `directional_relationship_states = 2368`; `unit_states = 36`; `readiness_decisions = 29`. All routes and states are bounded through complete native Main EPISODE NANASUTA, T7S_B0080–T7S_B0181 i-n-g and 349 independent Intimacy documents across 49 complete portfolios through T7S_B0230 plus all45independent Short messages throughT7S_B0232 and12Legend documents throughT7S_B0233 plus9ManyMerryParty documents throughT7S_B0234 and48independent Birthday portfolios throughT7S_B0239 plus158Event documents in43original portfolios throughT7S_B0260, with separate chronology-qualified intervals and attributed representation/real-person states. UNIT0018receives a later name qualification, without rewriting its unnamed B0038horizon. Machine identity resolution remains `unresolved`; Coney/Nicole supports the Episode 6.0 rescue without resuming permanent Nanasta command. The twelve formation performers, Ume, Emoco, Hina, Hitoha, Futaba, all six Seven Sisters members, Shirayuki, Manon, Tasha, Kyoko, Ferb, and Kazumi retain horizon-specific `R2_STATE_BOUNDED` decisions. NANASUTA materially extends Haru, Sumire, Kazumi, Shirayuki, and Nanasta through bounded current state without silently rewriting prior readiness horizons. No character model or monograph is promoted: the dated qualifications below add local speech and staging evidence from four passages and the full B0001 review, later lives remain incomplete, and no 2053 semantic source is admitted.
 
 2026-12-13 · [B0002 fidelity review](T7S_ENTITY_STATE_COMPONENT_011.md#b0002-work-and-recognition--2026-12-13). Haru hears her brother challenge her blame. Her earlier request to audition already stands.
+
+2026-12-13 · [B0003 fidelity review](T7S_ENTITY_STATE_COMPONENT_011.md#b0003-names-and-audiences--2026-12-13). Musubi accepts Haru's invitation. Coney gives the first audible wording of the confidence on the live stream.
+
+2026-12-13 · [B0004 fidelity review](T7S_ENTITY_STATE_COMPONENT_011.md#b0004-rona-and-her-first-listeners--2026-12-13). Rona's wish to give precedes the search. The named recipient is Haru. Only one menu reply declares a continuing goal.
 
 ## Typed record contract
 
@@ -1569,3 +1573,51 @@ The active component also owns the subsequent reviewed append through T7S_B0260.
 <a id="which-role-lasts"></a>
 
 [Which role lasts](T7S_ENTITY_STATE_COMPONENT_011.md#which-role-lasts)
+
+The active component also owns the subsequent reviewed append through T7S_B0260. Its current size/hash and complete logical endpoint are bound by the manifest; preserved migration byte intervals above remain historical.
+
+<a id="b0003-names-and-audiences--2026-12-13"></a>
+
+[B0003 names and audiences · 2026-12-13](T7S_ENTITY_STATE_COMPONENT_011.md#b0003-names-and-audiences--2026-12-13)
+
+<a id="the-same-name-can-travel-by-very-different-means"></a>
+
+[The same name can travel by very different means](T7S_ENTITY_STATE_COMPONENT_011.md#the-same-name-can-travel-by-very-different-means)
+
+<a id="who-has-leave-to-call-whom-what"></a>
+
+[Who has leave to call whom what](T7S_ENTITY_STATE_COMPONENT_011.md#who-has-leave-to-call-whom-what)
+
+<a id="what-the-audience-can-answer"></a>
+
+[What the audience can answer](T7S_ENTITY_STATE_COMPONENT_011.md#what-the-audience-can-answer)
+
+<a id="readiness-interval"></a>
+
+[Readiness interval](T7S_ENTITY_STATE_COMPONENT_011.md#readiness-interval)
+
+The active component also owns the subsequent reviewed append through T7S_B0260. Its current size/hash and complete logical endpoint are bound by the manifest; preserved migration byte intervals above remain historical.
+
+<a id="b0004-rona-and-her-first-listeners--2026-12-13"></a>
+
+[B0004 Rona and her first listeners · 2026-12-13](T7S_ENTITY_STATE_COMPONENT_011.md#b0004-rona-and-her-first-listeners--2026-12-13)
+
+<a id="the-name-she-gives-the-scouts"></a>
+
+[The name she gives the scouts](T7S_ENTITY_STATE_COMPONENT_011.md#the-name-she-gives-the-scouts)
+
+<a id="what-each-person-is-prepared-to-say"></a>
+
+[What each person is prepared to say](T7S_ENTITY_STATE_COMPONENT_011.md#what-each-person-is-prepared-to-say)
+
+<a id="four-pairs"></a>
+
+[Four pairs](T7S_ENTITY_STATE_COMPONENT_011.md#four-pairs)
+
+<a id="membership-and-later-comparisons"></a>
+
+[Membership and later comparisons](T7S_ENTITY_STATE_COMPONENT_011.md#membership-and-later-comparisons)
+
+<a id="readiness-interval-1"></a>
+
+[Readiness interval](T7S_ENTITY_STATE_COMPONENT_011.md#readiness-interval-1)
