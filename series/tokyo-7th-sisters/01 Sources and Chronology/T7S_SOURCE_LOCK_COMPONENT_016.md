@@ -3525,7 +3525,7 @@ Ordered byte interval of the complete logical SourceLock; read only through its 
     "entity_state_ledger": {
       "schema": "t7s-analysis/entity-state-storage-manifest/v1",
       "path": "03 Longitudinal Ledgers/T7S_ENTITY_STATE_LEDGER_MANIFEST.json",
-      "sha256": "bbba992189a6ebabc0d93a349818ed30667a9c7473409d4c81166ef091b61b46",
+      "sha256": "f198d9ecf8cbddbd16d5d5bd3eed685d82981c0bbff7c79ee116f3281df9ed6f",
       "logical_artifact_id": "T7S_ENTITY_STATE_LEDGER",
       "current_owner": "03 Longitudinal Ledgers/T7S_ENTITY_STATE_LEDGER.md",
       "physical_component_caps_unchanged": true,
@@ -3543,7 +3543,7 @@ Ordered byte interval of the complete logical SourceLock; read only through its 
     "coverage_ledger": {
       "schema": "t7s-analysis/coverage-routing-manifest/v1",
       "path": "01 Sources and Chronology/T7S_COVERAGE_AND_ROUTING_MANIFEST.json",
-      "sha256": "dc17f85d76b360be8d19840086554a05772581127e444638bd7bfaebf7beaf4b",
+      "sha256": "d38b04297d78c6f6ccc627a082e037f86f4d89f80fa4aeb13d43ad9789093202",
       "logical_roles": [
         "CURRENT_OR_CONSUMED",
         "ROUTED_OR_UNCONSUMED"
@@ -3564,7 +3564,7 @@ Ordered byte interval of the complete logical SourceLock; read only through its 
     "claim_evidence_ledger": {
       "schema": "t7s-analysis/claim-evidence-storage-manifest/v1",
       "path": "03 Longitudinal Ledgers/T7S_CLAIM_EVIDENCE_LEDGER_MANIFEST.json",
-      "sha256": "741c650b3f1e3d2b8ae92dc6e05224e330dcca756d60ae4116f6a0cf245fc386",
+      "sha256": "e62e608c78765242a8c143e21b416b07812ba5ad493316cdb340dfd19b8b995d",
       "logical_artifact_id": "T7S_CLAIM_AND_EVIDENCE_LEDGER",
       "current_owner": "03 Longitudinal Ledgers/T7S_CLAIM_AND_EVIDENCE_LEDGER.md",
       "physical_component_caps_unchanged": true,

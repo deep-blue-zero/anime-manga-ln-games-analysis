@@ -4,7 +4,7 @@ artifact_id: T7S_ENTITY_STATE_COMPONENT_011
 artifact_type: entity_state_ledger_component
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.7"
+version: "1.8"
 status: canonical
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
@@ -14,7 +14,7 @@ canonical_logical_owner: T7S_ENTITY_STATE_LEDGER
 storage_manifest: "T7S_ENTITY_STATE_LEDGER_MANIFEST.json"
 source_boundary: "c20260909-r484; payload reviewed through B0260; every row retains its original local horizon; no identity resolution or maturity promotion from storage"
 created: 2026-11-06
-last_updated: 2026-11-14
+last_updated: 2026-12-13
 ---
 
 <!-- T7S ENTITY STATE PAYLOAD BEGIN -->
@@ -883,4 +883,18 @@ Twelve existing registered subjects; Hime, Mana, the grandfather and Kyoko are i
 
 - Ci+LUS / `UNIT-0016` retains its earlier Citrus route with the overtly used Ci+LUS label. Makoto and Ayumu recall a debut first and a later second show, accept future effort for the announced single and make a team sheet. The right-hand phrase 全力で片想い is a context-supported attribution only. `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=45#/Pages/45` through `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=68#/Pages/68`, `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=84#/Pages/84` through `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=87#/Pages/87`, `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=194#/Pages/194` through `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=204#/Pages/204` and `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=237#/Pages/237/Item/FileName`.
 - CASQUETTE'S / `UNIT-0017` recalls its debut, maintains the distinct existing members' perspectives on nerves, and gives Sisara the local initiative for an earnest unit sheet. The left-hand phrase 自己表現 is a context-supported attribution only. The ぼっちーず reference keeps its earlier [B0134 interval](../02%20Readings/T7S_B0134_DEEP_READING.md) without adding a member or changing either existing unit. `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=64#/Pages/64` through `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=80#/Pages/80`, `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=134#/Pages/134` through `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=147#/Pages/147`, `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=190#/Pages/190` through `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=204#/Pages/204` and `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=237#/Pages/237/Item/FileName`.
+
+## Retrospective voice and picture qualifications · 2026-12-13
+
+The [four-passage audit](../09%20Audits%20and%20Manifests/T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md) tests `T7S_GAME_OFFLINE_JA_R484` at the original local horizons below, within the B0260 selection. Apply the following to evidence availability when using the older state intervals. Preserve their decision dates, original review statuses and capability limits at closure. `AV-0208`–`AV-0218` and `REV-0046`–`REV-0056` in the [claim ledger](T7S_CLAIM_AND_EVIDENCE_LEDGER.md) own the exact observations and decisions.
+
+**The two managers, Coney and the audience.** At 201000001 P9–15, Nicole's projected restart and the horn left on screen invite an audience to look forward. Keep that invitation out of PLAYER's knowledge (`KNOW-0004`). At P80, 113–127 and 185–193, the incumbent can appoint a successor and still be made to stop speaking. Coney blocks the attempted disclosure, he repairs it and she approves the substitute name. Strong evidence of a physical gag leaves contact unpictured in the first two cases. `CHAR-0001`–`CHAR-0003`, `KNOW-0003` and both directions of `REL-0001`–`REL-0006` retain their intervals. P150–161 qualifies how to play the new office. On 1=2 alone Coney insists on an effort pledge, then offers her own help directly to its maker. On 1=1 she accepts love alone as enough for this answer. Never merge the dialogue or assign a separate voice to PLAYER from a joint label. See `CL-B0001-009`.
+
+**Sui, Musubi and Hime.** For `READY-0007`, `performed_voice` now has a bounded local sample at 201000706 P26–29 and 35–53. Of the nine originally resolved cues, P29 here is Sui and P44 is Musubi. Both were heard. The other seven require independent inspection. P44 shows Sui receiving an account that she does not deliver. Musubi proposes, Hime develops a consequence, Sui asks and then speaks a recognition in the first person. Retain that uneven distribution in `KNOW-0020`–`KNOW-0021` and `REL-0053`–`REL-0056`. A remembered protector, a bully whose behaviour Sui recounts and Sui's own response to touch must remain distinguishable. See `CL-B0008-012`. Test the account in less pressured conversations and against actual boundary-setting.
+
+**Shizuka and Mana.** For `READY-0008` the 201000801 P0–10 dialogue is heard, including P7 and P8 of the historical nine-cue selection. Shizuka asks in her own terms. Mana recognizes the interest as unusual and answers from experience. Both leave substantial quiet inside their turns. The location of a restart matters more here than its duration alone. `CHAR-0015`, `CHAR-0017`, `KNOW-0023` and `REL-0065`–`REL-0066` retain their horizons. See `CL-B0009-014`. Seek other recipients and ordinary activity before proposing a default manner of speaking.
+
+**The live under interruption.** 711100101 P219–229, including L237–241, adds a common recording with distinct contributions by Sui, Kajika, Shinju and Musubi, plus an interruption of Coney's plan as PLAYER redirects her attention and Haru's short reaction. Keep the report of external control with the staff. The four observations cumulatively describe an approach. They establish neither shared sight of the same details nor a collective identification. `KNOW-0051` still requires later knowledge. Use `CL-B0042-006` as a test of ensemble perception and resist treating a crisis response as anyone's ordinary baseline.
+
+All inspected speech is `REVIEWED_WITH_BOUNDS` at the cited occurrences only. The P134 correction changes a pointer alone. All other obligations, including singing, longitudinal comparisons and synchronized evidence for timing-dependent claims, remain open where applicable. No subject changes reconstruction readiness or monograph maturity. No additional state, relationship, identity or decision ID is created.
 <!-- T7S ENTITY STATE PAYLOAD END -->

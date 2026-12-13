@@ -4,7 +4,7 @@ artifact_id: T7S_CLAIM_AND_EVIDENCE_LEDGER
 artifact_type: claim_evidence_ledger
 series: Tokyo 7th Sisters
 generation: V1
-version: "11.165"
+version: "11.166"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -15,7 +15,7 @@ storage_representation: manifest_bound_components_v1
 storage_manifest: "T7S_CLAIM_EVIDENCE_LEDGER_MANIFEST.json"
 architecture_lifecycle: EVOLVING
 created: 2026-09-09
-last_updated: 2026-11-14
+last_updated: 2026-12-13
 ---
 
 # Tokyo 7th Sisters claim and evidence ledger
@@ -32,7 +32,7 @@ Read the complete manifest-bound logical ledger through its current owner, manif
 
 `last_closed_block = T7S_B0260`
 
-`claims = 3537`; `revisions = 45`; `predictions = 7`; `AV_reviews = 207`; `literary_findings = 3537`. Narrative claims are bounded to their stated B0001 through B0260 horizons and integrated across complete admitted Main through EPISODE NANASUTA and the first 102 complete i-n-g chapters,349complete Intimacy primary documents across49family portfolios and45independent Short messages plus12Legend documents/6paired chapters and9ManyMerryParty documents plus48Birthday and158Event documents in43original portfolios; the recorded first3native-heading exposure is retained. No performed-voice, singing, instrumental-technique, choreography, continuous-motion, or music-affect interpretation is admitted. NANASUTA tests care across three ordinary relational scales: person-specific professional attention, mismatch-compatible cooperation, and a well-meant gift whose first reception fails. Its deletion-tested result is that care is material, directional, partial, revisable, and limited by reception rather than guaranteed by sincerity. Seventeen exact character composites and nine decoded backgrounds are reviewed; all 989 NANASUTA voice-reference pages remain unauditioned. Kyoko, Ferb, and Kazumi reach state-bounded reconstruction readiness, but no claim has earned character-monograph or specialist-synthesis promotion.
+`claims = 3541`; `revisions = 56`; `predictions = 7`; `AV_reviews = 218`; `literary_findings = 3541`. Narrative claims are bounded to their stated B0001 through B0260 horizons and integrated across complete admitted Main through EPISODE NANASUTA and the first 102 complete i-n-g chapters,349complete Intimacy primary documents across49family portfolios and45independent Short messages plus12Legend documents/6paired chapters and9ManyMerryParty documents plus48Birthday and158Event documents in43original portfolios; the recorded first3native-heading exposure is retained. At the original B0260 close, performed voice was still unheard. For the retrospective exceptions and their exact limits see AV-0208–AV-0218. Singing, instrumental technique, choreography, continuous motion and musical affect remain outside those decisions. NANASUTA tests care across three ordinary relational scales: person-specific professional attention, mismatch-compatible cooperation, and a well-meant gift whose first reception fails. Its deletion-tested result is that care is material, directional, partial, revisable, and limited by reception rather than guaranteed by sincerity. Seventeen exact character composites and nine decoded backgrounds are reviewed; all 989 NANASUTA voice-reference pages remain unauditioned. Kyoko, Ferb, and Kazumi reach state-bounded reconstruction readiness, but no claim has earned character-monograph or specialist-synthesis promotion.
 
 Four solo-stage claims compare conditional text in a distinct supplemental scope.
 
@@ -1744,3 +1744,115 @@ The complete current claim ledger is the manifest-bound logical prefix plus ever
 <a id="av-0207--complete-writtennative-review-and-selected-original-static-evidence"></a>
 
 [`AV-0207` — complete written/native review and selected original static evidence](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0207--complete-writtennative-review-and-selected-original-static-evidence)
+
+<a id="what-the-ear-and-the-pictured-listener-change-at-four-earlier-horizons"></a>
+
+[What the ear and the pictured listener change at four earlier horizons](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#what-the-ear-and-the-pictured-listener-change-at-four-earlier-horizons)
+
+<a id="the-reply-that-a-choice-earns"></a>
+
+[The reply that a choice earns](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#the-reply-that-a-choice-earns)
+
+<a id="av-0208--a--av-a--nicoles-launch"></a>
+
+[AV-0208 · A · AV-A · Nicole's launch](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0208--a--av-a--nicoles-launch)
+
+<a id="rev-0046--strengthen--cl-b0001-001"></a>
+
+[REV-0046 · STRENGTHEN · CL-B0001-001](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0046--strengthen--cl-b0001-001)
+
+<a id="av-0209--b--av-b--the-horn-after-its-bearer"></a>
+
+[AV-0209 · B · AV-B · The horn after its bearer](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0209--b--av-b--the-horn-after-its-bearer)
+
+<a id="rev-0047--preserve--cl-b0001-007-and-av-0001"></a>
+
+[REV-0047 · PRESERVE · CL-B0001-007 and AV-0001](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0047--preserve--cl-b0001-007-and-av-0001)
+
+<a id="av-0210--c--av-a--a-title-offered-and-answered"></a>
+
+[AV-0210 · C · AV-A · A title offered and answered](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0210--c--av-a--a-title-offered-and-answered)
+
+<a id="rev-0048--strengthen--cl-b0001-003"></a>
+
+[REV-0048 · STRENGTHEN · CL-B0001-003](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0048--strengthen--cl-b0001-003)
+
+<a id="av-0211--d--av-a--the-same-cry-two-repairs"></a>
+
+[AV-0211 · D · AV-A · The same cry, two repairs](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0211--d--av-a--the-same-cry-two-repairs)
+
+<a id="rev-0049--revise--b0001-14-and-cl-b0001-006"></a>
+
+[REV-0049 · REVISE · B0001 §1.4 and CL-B0001-006](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0049--revise--b0001-14-and-cl-b0001-006)
+
+<a id="a-proposal-seen-on-the-face-of-its-subject"></a>
+
+[A proposal seen on the face of its subject](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#a-proposal-seen-on-the-face-of-its-subject)
+
+<a id="av-0212--e--av-a--suis-uptake"></a>
+
+[AV-0212 · E · AV-A · Sui's uptake](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0212--e--av-a--suis-uptake)
+
+<a id="rev-0050--preserve--cl-b0008-003"></a>
+
+[REV-0050 · PRESERVE · CL-B0008-003](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0050--preserve--cl-b0008-003)
+
+<a id="av-0213--f--av-a--who-speaks-at-p44"></a>
+
+[AV-0213 · F · AV-A · Who speaks at P44](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0213--f--av-a--who-speaks-at-p44)
+
+<a id="rev-0051--reject--b0008-43-attribution"></a>
+
+[REV-0051 · REJECT · B0008 §4.3 attribution](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0051--reject--b0008-43-attribution)
+
+<a id="difficulty-saying-a-compliment"></a>
+
+[Difficulty saying a compliment](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#difficulty-saying-a-compliment)
+
+<a id="av-0214--g--av-a--the-return-to-very"></a>
+
+[AV-0214 · G · AV-A · The return to “very”](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0214--g--av-a--the-return-to-very)
+
+<a id="rev-0052--preserve--cl-b0009-001"></a>
+
+[REV-0052 · PRESERVE · CL-B0009-001](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0052--preserve--cl-b0009-001)
+
+<a id="different-kinds-of-incomplete-knowledge"></a>
+
+[Different kinds of incomplete knowledge](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#different-kinds-of-incomplete-knowledge)
+
+<a id="av-0215--h--av-a--a-report-from-the-control-room"></a>
+
+[AV-0215 · H · AV-A · A report from the control room](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0215--h--av-a--a-report-from-the-control-room)
+
+<a id="rev-0053--downgrade--cl-b0042-001-at-l232246-only"></a>
+
+[REV-0053 · DOWNGRADE · CL-B0042-001 at L232–246 only](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0053--downgrade--cl-b0042-001-at-l232246-only)
+
+<a id="av-0216--i--av-a--what-can-now-be-opened"></a>
+
+[AV-0216 · I · AV-A · What can now be opened](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0216--i--av-a--what-can-now-be-opened)
+
+<a id="rev-0054--revise--av-0032-and-av-0033"></a>
+
+[REV-0054 · REVISE · AV-0032 and AV-0033](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0054--revise--av-0032-and-av-0033)
+
+<a id="av-0217--j--av-a--what-the-image-will-bear"></a>
+
+[AV-0217 · J · AV-A · What the image will bear](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0217--j--av-a--what-the-image-will-bear)
+
+<a id="rev-0055--open--cl-b0042-005"></a>
+
+[REV-0055 · OPEN · CL-B0042-005](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0055--open--cl-b0042-005)
+
+<a id="av-0218--k--av-d--citation-check-outside-the-ten-interpretation-tests"></a>
+
+[AV-0218 · K · AV-D · Citation check outside the ten interpretation tests](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#av-0218--k--av-d--citation-check-outside-the-ten-interpretation-tests)
+
+<a id="rev-0056--revise--av-0002-and-the-b0001-p134-evidence-route"></a>
+
+[REV-0056 · REVISE · AV-0002 and the B0001 P134 evidence route](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#rev-0056--revise--av-0002-and-the-b0001-p134-evidence-route)
+
+<a id="new-findings-for-later-tests"></a>
+
+[New findings for later tests](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#new-findings-for-later-tests)

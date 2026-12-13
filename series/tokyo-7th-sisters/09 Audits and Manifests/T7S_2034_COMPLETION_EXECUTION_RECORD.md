@@ -4,7 +4,7 @@ artifact_id: T7S_2034_COMPLETION_EXECUTION_RECORD
 artifact_type: analytical_execution_record
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.106"
+version: "1.107"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -66,7 +66,7 @@ Audio capability probe, 2026-10-11, after B0160 publication: native C:P173 `/Pag
 
 ## Audiovisual review of the published 2034 story
 
-**Separate review boundary.** Start with the sealed B0001–B0260 story at SourceLock 12.170, 1,136 primary episodes and 87 attached occurrences. The source and coverage digests match the review selection. Later editorial changes including [Honoka Nishizono's corrected reading](T7S_NISHIZONO_HONOKA_IDENTITY_ERRATUM_01.md) govern comparison with that selection. Follow the [scene method](../00%20Frameworks%20and%20Methods/T7S_ANALYTICAL_METHOD.md#audiovisual-reading-of-a-scene) and [sealed-reading route](../00%20Frameworks%20and%20Methods/T7S_SYNTHESIS_ARCHITECTURE.md#retrospective-audit-of-sealed-readings). The original closeouts retain their historical evidence limits.
+**Separate review boundary.** Start with the sealed B0001–B0260 story at SourceLock 12.170, 1,136 primary episodes and 87 attached occurrences. The source and coverage digests at that close match the review selection. Later evidence changes have their own bindings. Later editorial changes including [Honoka Nishizono's corrected reading](T7S_NISHIZONO_HONOKA_IDENTITY_ERRATUM_01.md) govern comparison with that selection. Follow the [scene method](../00%20Frameworks%20and%20Methods/T7S_ANALYTICAL_METHOD.md#audiovisual-reading-of-a-scene) and [sealed-reading route](../00%20Frameworks%20and%20Methods/T7S_SYNTHESIS_ARCHITECTURE.md#retrospective-audit-of-sealed-readings). The original closeouts retain their historical evidence limits.
 
 ### Calibration plan
 
@@ -86,6 +86,44 @@ On 2026-12-13 the local Codex integrator could read Japanese, inspect the assemb
 The published viewer reported an RTX 3080 Ti with OpenGL for eligible full-size stages. Small previews, exact byte comparisons and metadata checks use CPU where GPU setup would add overhead. Use hardware video decoding for film inspection and record the actual sample and backend. Budget four scene studies with independent inspection and time for targeted rechecks before deciding how far to extend each block. Account allowance and cost per block are unknown.
 
 At adoption, no block has passed this audit. The published narrative remains at B0260. For further Events and conditional records, verify each proposed selection against current membership and the entering state before enabling it. A working selection can supply evidence before a reading closes. Its registration confers no consumption or publication credit. Test a real authorized example in each new channel before relying on sample fixtures at scale.
+
+### Calibration result and review position
+
+**2026-12-13 · Passage review complete.** No contiguous block had yet passed. The next review covers B0001 in its entirety, including both paths. The out-of-order inspections at B0008, B0009 and B0042 and the prologue samples are exact starting evidence. Carry their remaining work into the block reviews. The [scoped fidelity audit](T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md) records the two independent readers, the exposed principal, observations before claim release, later controls, clocks, decisions, omitted evidence and tests still due.
+
+The principal heard 60 placements from 59 distinct WAVs, compared one with its embedded movie audio, inspected 39 stage projections and sampled two original films. The B0042 window includes four attached pages in one speech recording. Only the indicated takes and passages receive review credit. The 33-file AXiS check established present availability alone outside that film.
+
+```yaml
+av_reconciliation:
+  route: "TEXT + STILL_IMAGE + BUNDLE_MEDIATED with sampled original film and separate stream comparison"
+  av_object: "T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT, original speech, reconstructed stills and film registers"
+  aligned_object: "711100101 P224 83fac31b0c26100d2b0b78055e9849bc0046bd5929d76b1663b5411b13ece883"
+  clock_offset_seconds: 0.0
+  calibration_anchors: "Four speech windows, whole-stream comparison and four adjacent-frame caption changes. No device offset inferred."
+  alignment_precision_seconds: 0.033334
+  effective_visual_sampling: "P13 every 89 frames plus last. P224 every 15 frames plus last and 12 caption crops. Both at 30 fps."
+  blind_order_achieved: true
+  blind_scope: "Two readers for the original A–J observations. V film addendum before disclosure. C film check after disclosure. Principal previously exposed."
+  queue_items: 10
+  transitions: {PRESERVE: 3, STRENGTHEN: 2, REVISE: 2, DOWNGRADE: 1, REJECT: 1, OPEN: 1}
+  additional_checks: {K: REVISE}
+  new_findings_accepted: 4
+  contested_items: []
+  verification_routes: [native_page, matched_take, stage_layers, film_samples, stream_comparison, relation_lookup]
+  provisional_observations: []
+  open_disputes: []
+  required_items_unresolved: ["J / CL-B0042-005, mechanism, geometry, light motion and performance"]
+```
+
+**Integration.** SourceLock 12.171 stays at B0260. The 201 integrity entries and all memberships survive. B08 adds histories to four primaries and the exact `inline_movie_transcripts/2` child. The other 1,585 records are unchanged after defaults expand. B10 qualifies speaker use without changing any of its 29 readiness decisions. B11 adds four claims, eleven AV records and eleven revision decisions, for 3,541 claims, 218 AV records, 56 revisions and seven predictions. B09 retains the same events and edges. Read the earlier AXiS availability statements in light of REV-0054. Method 1.8.1 applies the results before sequential review. The narrative, 73 Event documents, 26,622 supplemental obligations and release work retain their earlier scope.
+
+| Complete view | Version | Resulting SHA-256 |
+| --- | --- | --- |
+| SourceLock | 12.171 | `aa7242fdb9da473e165f3c2acee1d44321af5ba034b32634d948f6b78f52cf41` |
+| B08 effective | 2.165 | `b57b202c3927a283b13305e98408e8f6b1a0eb73b7d8ee97b441893b9075925e` |
+| B09 story | 11.162 | `f4ba951c751af33a8187fb29ad07a2e7bceef341f1ee9af86d815fb805941b0c` |
+| B10 entity | 11.164 | `485fe7986fec904a74cf3287f63092eb561dd52f0ad15adf480c67875d85ada3` |
+| B11 claims | 11.166 | `2683d50e5d9fc026e5e78dc733056cd2cafddaf3d95b0670007b5fe540b21fe9` |
 
 ## Release requirements and proof
 
