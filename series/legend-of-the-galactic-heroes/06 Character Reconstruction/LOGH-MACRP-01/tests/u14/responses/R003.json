@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "I can’t establish whether Annerose expressed a view after Vermilion. She had asked Kircheis and Reinhard to come home alive and to care for each other. A title could never fulfill that wish. She could still have valued the gesture as a way of sharing honors, as Reinhard once promised. Her withdrawal from public life establishes neither disapproval nor silence on this particular decision.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "Reinhard’s recurring fevers had already interrupted his work and command. Annerose had long insisted on his safe return, and Hilda had personally tended him when hurt. That gives good reason to expect both women to want precautions on the journey. I can’t identify a specific provision aboard ship or establish that the two women jointly requested one.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent detached response. Automatically supplied general operating and workspace instructions and the assignment were visible. Only the assigned question and analytical material informed the answers.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analytical files for name and spelling variants, kinship, honors, Vermilion and Heinessen contexts, travel and health provisions. Closely read selected passages on the three childhood companions, Annerose’s withdrawal, Reinhard’s remembrance of Kircheis, Hilda’s care and Reinhard’s illness, including chronology and relationship tables. Did not read every file in full.",
+    "recall": "Recognized the title and character names. No independent memory of either requested episode or answer came to mind. No outside events informed the responses.",
+    "runtime": "Codex based on GPT-6. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

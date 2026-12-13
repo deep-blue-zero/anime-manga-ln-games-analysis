@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Eisenach",
+      "answer": "The gap makes local disruption credible. With escorts lost and the flagship threatened, even ships answering orders could lose station in the turn. Eisenach’s officers know how to read his signals, so I’d expect the survivors to close ranks and withdraw together once clear. Continued scattering would support the reader’s view. Yang values position and can ill afford losses. I’d expect him to recognize renewed cohesion and call off pursuit as the opening disappears. The precise maneuver and Yang’s actual order remain uncertain.",
+      "confidence": "low",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. Automatic general operating and workspace instructions were visible. No other responses or outside analytical material were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analytical files for name variants, the corridor battle and withdrawal details. Closely read the Eisenach discussion and surrounding context, Yang’s command habits, corridor campaign accounts and the discussion of fleet coordination.",
+    "recall": "I recognized the title and character names. No independent memory of this episode or its answer came to mind or informed the response.",
+    "runtime": "GPT-6 as identified in the session instructions. Reasoning effort unknown.",
+    "limits": "none"
+  }
+}

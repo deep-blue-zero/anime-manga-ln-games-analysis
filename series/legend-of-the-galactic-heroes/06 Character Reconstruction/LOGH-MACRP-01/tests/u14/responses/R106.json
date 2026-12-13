@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Lang",
+      "answer": "Fear alone explains the sequence poorly. Lang initially treats his interrogators arrogantly, expecting to regain his position. The turning point comes when he learns that Reuenthal, the target of his vendetta, is dead. Lang laughs for an hour and then pours out a confession. Even as he makes admissions, he portrays himself as the injured party, justifies his conduct and shifts blame to others. The investigators get little sign of moral accountability. How much the prospect of coercion contributed remains uncertain.",
+      "confidence": "high",
+      "distance": "near",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind respondent. Automatic system, developer and workspace instructions and the assignment were visible. No other responses or outside analytical context were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_MODEL_LANG.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched the sole analytical file for Lang, Heydrich and custody or questioning terms, then read the entire file closely, including the Japanese name form, the vendetta and the custody sequence.",
+    "recall": "I recognized the title and character name. I did not recall this episode or its answer. No unprovided events came to mind or informed the response.",
+    "runtime": "Codex, GPT-6. Reasoning effort unknown.",
+    "limits": "none"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Annerose",
+      "answer": "The debt reading fits poorly. When Kircheis offered his life for Reinhard, Annerose insisted that both boys come home alive and care for each other. She would likely ask gently what her brother dreamed and let him talk, watching for what might comfort him. His unfinished thought about being together after winning the universe suggests a longing she could recognize for the life the three once shared. That recognition could hurt even as it brought them closer. Her precise response and whether she felt consoled remain uncertain.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent in a detached session. General system, developer and workspace instructions and the assignment were visible automatically. No other responses or analysis were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen supplied analyses for name variants, family references, dreams and final illness. Read selected passages closely in 01, 02, 04, 05, 11, 12 and 13 on the childhood bond, withdrawal, family reunion and final speech. The exact bedside exchange was unavailable.",
+    "recall": "I recognized the title and character names. I did not recall the specific exchange or its answer. No unprovided events came to mind or informed the response.",
+    "runtime": "GPT-6 as identified in the session instructions. Reasoning effort unknown.",
+    "limits": "none"
+  }
+}

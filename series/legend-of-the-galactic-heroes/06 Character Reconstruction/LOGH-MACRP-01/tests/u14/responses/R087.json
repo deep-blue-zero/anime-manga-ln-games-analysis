@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Yang",
+      "answer": "Yang would probably make a small joke at his own expense, perhaps about being comfortably settled on Hyperion and disinclined to move. He can grant Murai that Triglav looks the part without thinking that alone worth the trouble of changing ships. Asked to explain himself, he habitually understates his reasons. I'd expect a brief, slightly sheepish answer to his chief of staff. It would leave open how much convenience actually counted and whether he values beauty in a warship.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. Automatic system, developer and workspace instructions and the isolated assignment were visible. No other responses or analytical context were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_MODEL_YANG.md"
+    ],
+    "inspection": "Read the instructions, question and supplied analysis in full. Searched for Yang and name variants, Murai, both ships, flagship and beauty. Closely read the Iserlohn context, self-explanation habits, register and preferences.",
+    "recall": "Recognized the title and Yang. No unprovided episode or answer came to mind or influenced this response.",
+    "runtime": "Codex based on GPT-6. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

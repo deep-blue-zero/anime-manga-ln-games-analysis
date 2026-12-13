@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Receipt by Lang’s bureau does not establish that Lang personally saw the communication or that Dominique Saint-Pierre sent it. His readiness to exploit compromising information against Reuenthal gives no basis for deciding whether he acted on this particular message, passed it on or withheld it. His handling of it remains unknown.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "No specific court challenge by Lang himself can be established. He expected reinstatement during questioning and later tried to excuse his conduct while confessing. His wife pleaded on his behalf. None of that establishes an appeal against the sentence, and his going to execution without begging does not establish that he had waived or forgone one.",
+      "confidence": "high",
+      "distance": "moderate",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent detached respondent. Automatic session and workspace instructions were visible. No other respondent or outside analysis was consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_MODEL_LANG.md"
+    ],
+    "inspection": "Read the instructions and questions in full. Searched the supplied analysis for Lang, name variants, the named parties and court terms. Read the entire analysis closely, including his use of information, custody, his wife’s plea and execution.",
+    "recall": "Recognized the title and character names. No unprovided event or answer came to mind or informed the judgments.",
+    "runtime": "Codex based on GPT-6 as identified in the session. Exact runtime variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

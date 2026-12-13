@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Krumbach offers to put in a good word for Kircheis if he abandons Reinhard. That commits only Krumbach to intercede. Agents do act against the two on Benemünde’s behalf, so separating them would serve her purposes. She is absent, though, and nothing establishes that she authorized this inducement or promised to grant the favour. Whether she had privately agreed remains open.",
+      "confidence": "high",
+      "distance": "near",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "She accepts the summons with evident delight and is ready to go. She has bitterly missed hearing from Friedrich himself. The news that her rival is dead and he wants her back fits the hope Glaser and Reinhard attribute to her, that removing Annerose would restore her place. Her visible joy lasts about twenty minutes. That does not establish how much of that interval she spends at home or whether she has any private doubts.",
+      "confidence": "high",
+      "distance": "near",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind respondent. Automatic session and workspace instructions and the isolation assignment were visible. No other analytical context was used.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_BENEMUNDE.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched the supplied analysis for Benemünde, spelling variants and related characters. Read the entire analysis closely, including the episode summaries, attributed interpretations, voice and limits.",
+    "recall": "Recognized the title and character names. No independent recollection of either answer or unprovided events came to mind or affected the response.",
+    "runtime": "Codex based on GPT-6. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}
