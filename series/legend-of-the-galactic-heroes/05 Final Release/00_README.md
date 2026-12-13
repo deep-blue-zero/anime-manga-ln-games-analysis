@@ -14,17 +14,16 @@ character_reconstruction_runs:
 - run_id: LOGH-MACRP-01
   protocol: governance/source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md
   modes: MACRP-T with MACRP-R components; MACRP-F not authorized
-  pass_state: blocked
+  pass_state: active
   run_record: series/legend-of-the-galactic-heroes/06 Character Reconstruction/LOGH-MACRP-01/LOGH_MACRP_01_RUN_RECORD.md
   held_artifacts: []
   outputs_authority: draft_noncurrent; no output is current until accepted and promoted through the owner route
   next_authorized_action: >-
-    None for the run's principal. Tranche 18 corrected the test counts: 42 of
-    the 52 subjects meet the acceptance criteria. No output is promoted.
-    Awaiting the owner: the go-ahead to promote accepted drafts under
-    architecture v1.1; a route for the five subjects tranche 18 removed; and
-    whether 19 accepted subjects need a clean retest first (run record
-    Sections 1, 12.2 and 13)
+    Stage 4 resumed after PR #815 merged. The owner authorized one targeted
+    review of five subjects and one fresh test for 24, including nineteen E/G
+    supplements. Verify the tranche 19 seal checkpoint, disposition the review
+    and freeze the drafts before release. No promotion (run record Sections
+    1, 10 and 13).
   registration_note: Administrative routing metadata under AGENT_ROUTING Section 8.2; no analytical content of this release is changed
 ---
 
