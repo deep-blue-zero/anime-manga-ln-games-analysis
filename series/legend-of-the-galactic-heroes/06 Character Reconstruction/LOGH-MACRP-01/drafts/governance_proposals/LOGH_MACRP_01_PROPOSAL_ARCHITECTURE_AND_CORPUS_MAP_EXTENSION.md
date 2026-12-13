@@ -158,6 +158,8 @@ Added in tranche 9. The owner decided D1–D5 in the session executing this run,
 
 **D3 and the protocol.** The MACRP protocol lets a subject's drafts be promoted only once the subject is accepted. Section 12.2 says "A subject with an unmet item keeps its drafts noncurrent", and Section 9.2 says the same of drafts generally. The run follows that policy and cannot change it. So a subject that is still not accepted after U6 keeps its drafts noncurrent. Promoting it anyway would need either an owner amendment to the protocol, made as a separate governance change outside this run, or a new owner decision.
 
+**Landed (recorded in tranche 18).** The change described below was made outside this branch, as commit `c881ce40387a9bf722c9c9b5c44b1c0f06a9e836` (pull request 864, merged to `main` on 2026-12-11, UTC). It includes the optional entrypoint pointer. The promotion sequence after it has not started.
+
 **The route A promotion change.** This is for the owner, or an agent the owner authorizes. It is not a commit on the run's branch (protocol Section 9.5). One owner-reviewed governance change does the following in a single commit:
 1. Adds `00 Frameworks/LOGH_Multi_Document_Synthesis_Architecture_v1.1.md`. Its body is the draft's body, with the Part V link to Document 10 restored to v1.0's form (`../04 Specialist Synthesis/…`). Its front matter has `status: canonical`, `supersedes` listing the v1.0 path, `superseded_by: []` and `do_not_use_as_current_authority: false`, and drops the draft-only keys (`artifact_type`, `do_not_use_as_literary_evidence`, `macrp_run_id`, `draft_note`).
 2. Changes only the front matter of v1.0: `status: superseded`, `superseded_by` listing the v1.1 path, and `do_not_use_as_current_authority: true` (AGENT_ROUTING Section 8.2).

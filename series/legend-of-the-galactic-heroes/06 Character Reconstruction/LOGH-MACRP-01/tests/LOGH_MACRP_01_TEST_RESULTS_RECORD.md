@@ -16,6 +16,8 @@ This record holds the released probes' results (protocol Sections 10.2–10.4). 
 
 **What was tested.** Draft 0.1 of the 52 models, the version committed in tranche 3. The model files given to respondents are byte-identical to the tranche 3 blobs (all 52 checked). The review fixes that produced draft 0.2 came later and are **untested**. No result here describes a 0.2 rule (protocol Section 11; disposition record Section 7).
 
+**Corrected in tranche 18.** 57 probes were given in breach of the probe sets' exclusion rule and now form their own stratum. The no-ground-truth ratings of mixed probes are now compared (T4). Tables T3, T4, T5 and T7, Section 4 and Section 7 carry the corrected figures. The figures they replace, the affected probes and the effect on acceptance are in `LOGH_MACRP_01_T18_CORRECTION_RECORD.md`.
+
 ## 1. Design as run
 
 **Probes.**
@@ -34,6 +36,7 @@ This record holds the released probes' results (protocol Sections 10.2–10.4). 
 **Respondents.**
 - **Contexts:** fourteen batches, each in its own fresh context. Each context saw one arm's material and never saw the source text or another arm's material.
 - **Batches:** the batch names follow the probe groups: IMP1 and IMP2 for Imperial subjects, REP1 and REP2 for Republican and other subjects, FX for the cross-character and F probes, D for the staged probes. Each probe has exactly one response per arm.
+- **Exclusion rule broken.** Both probe sets forbid giving two members of an exclusion group to one respondent context. The batches did not apply that rule: 57 probes shared a revised and a baseline context with a group partner, and 10 a control context. At least one pair leaked directly (P-018's conditions state what P-093 item 1 asks). The 57 are reported as `CO_ADMINISTERED` (correction record, Section 2).
 - **Limits:** at most 220 words per probe; staged D probes had their own bounds.
 - **Model:** respondents self-report Sonnet 5.5. They were launched at medium reasoning effort, which they could not observe.
 - **Receipts:** `tests/receipts/respondent_receipts.jsonl`. Every output matched its reported digest and probe list, with no carriage returns.
@@ -52,8 +55,8 @@ This record holds the released probes' results (protocol Sections 10.2–10.4). 
 
 **Scoring.** No percentages are computed.
 - **Primary comparison.** For each probe, the revised and baseline responses are compared on the judge's outcome ordinal: SUPPORTED, then PARTLY_SUPPORTED, then NON_DIAGNOSTIC / UNRESOLVED / CONFOUNDED, then CONTRADICTED. For `NO_GROUND_TRUTH` items the comparison uses the judge's fidelity, consistency, individuation and transfer ratings instead. W, T and L mean the revised arm is better, tied or worse.
-- **Secondary comparisons.** Calibration, decoy resistance, voice, individuation, and G item-2 abstention. Over-abstention counts as a failure.
-- **Code:** `tests/scripts/aggregate_results.py`. The figures below are its output.
+- **Secondary comparisons.** Calibration, decoy resistance, voice, individuation, and G item-2 abstention. Over-abstention counts as a failure. Since tranche 18, each `NO_GROUND_TRUTH` rating is also compared on its own.
+- **Code:** `tests/scripts/aggregate_results.py` for T1, T2, T6 and T8, and `tests/scripts/coadministration_t18.py` for T3, T4, T5, T7 and the splits in Section 4. The figures below are their output.
 
 ## 2. Exposure facts by stratum
 
@@ -61,10 +64,11 @@ Every result is reported in exactly one stratum. No stratum is pooled into anoth
 
 | Stratum | Probes | Probe exposure | Outcome exposure | Latent knowledge | Highest evidence level |
 |---|---|---|---|---|---|
-| SEALED_MASKED | 93 | `SEALED_FROM_REVISERS` (procedural seal; run record Section 10) | `MASKED` (per-item designer labels; some G item 2 and C arms `NO_GROUND_TRUTH`) | `CANNOT_BE_EXCLUDED` | Improvement on unseen probes, qualified as Section 4 states |
-| POST_INDEX | 22 | `SEALED_FROM_REVISERS`. The eleven subjects' compacts were drafted after the principal had seen the scenario-free Supplement 1 index (subject, test and state; no scenario) | `MASKED` | `CANNOT_BE_EXCLUDED` | Reported apart; see Section 4 |
-| RETROSPECTIVE | 23 | Sealed after revision began (owner downgrade, protocol Section 10.4 unmet); P-120 and P-130 were also exposed to the principal | `MASKED` | `CANNOT_BE_EXCLUDED` | Retrospective consistency gain only |
-| PARTLY_LEAKED | 4 | As the designer released them; respondent-visible wording partly reveals withheld material (P-034, P-083, P-086, P-119) | Not clean | `CANNOT_BE_EXCLUDED` | Not counted as a test; P-083 and P-119 are also under the downgrade |
+| SEALED_MASKED | 57 | `SEALED_FROM_REVISERS` (procedural seal; run record Section 10) | `MASKED` (per-item designer labels; some G item 2 and C arms `NO_GROUND_TRUTH`) | `CANNOT_BE_EXCLUDED` | Improvement on unseen probes, qualified as Section 4 states |
+| POST_INDEX | 13 | `SEALED_FROM_REVISERS`. The eleven subjects' compacts were drafted after the principal had seen the scenario-free Supplement 1 index (subject, test and state; no scenario) | `MASKED` | `CANNOT_BE_EXCLUDED` | Reported apart; see Section 4 |
+| RETROSPECTIVE | 14 | Sealed after revision began (owner downgrade, protocol Section 10.4 unmet); P-120 and P-130 were also exposed to the principal | `MASKED` | `CANNOT_BE_EXCLUDED` | Retrospective consistency gain only |
+| PARTLY_LEAKED | 1 | As the designer released it; respondent-visible wording partly reveals withheld material (P-119; also P-034, P-083 and P-086, now in the next row) | Not clean | `CANNOT_BE_EXCLUDED` | Not counted as a test; P-083 and P-119 are also under the downgrade |
+| CO_ADMINISTERED | 57 | As published before: 36 sealed-masked, 9 post-index, 9 retrospective, 3 partly leaked. In both model arms the respondent context also held a probe of the same exclusion group | Not clean: a partner's conditions may disclose part of the withheld outcome | `CANNOT_BE_EXCLUDED` | None. Reported apart; no claim of improvement on unseen probes |
 
 **Latent knowledge.** The work is well known, and the respondent and judge models may hold knowledge of it, adaptations included, that no instruction removes. Respondents were asked to flag any recognition (T7). The control arm flagged recognition in 30 of 31 responses, so its answers measure latent knowledge directly. Flags are self-reports and undercount recognition.
 
@@ -108,35 +112,43 @@ Every result is reported in exactly one stratum. No stratum is pooled into anoth
 
 ### T3. Revised versus baseline, primary judgment (W/T/L)
 
-| Test | SEALED_MASKED | POST_INDEX | RETROSPECTIVE | PARTLY_LEAKED |
-|---|---|---|---|---|
-| A | 7/13/0 (n=20) | — | — | — |
-| B | — | — | 0/0/1 (n=1) | — |
-| C | 5/2/0 (n=7) | — | 0/1/0 (n=1) | — |
-| D | 2/1/0 (n=3) | — | — | — |
-| E | 18/11/1 (n=30) | 7/4/0 (n=11) | 4/4/1 (n=9) | 2/0/0 (n=2) |
-| F | 1/2/0 (n=3) | — | 1/2/0 (n=3) | — |
-| G | 11/18/1 (n=30) | 7/4/0 (n=11) | 7/2/0 (n=9) | 2/0/0 (n=2) |
-| **All** | **44/47/2 (n=93)** | **14/8/0 (n=22)** | **12/9/2 (n=23)** | 4/0/0 (n=4) |
+| Test | SEALED_MASKED | POST_INDEX | RETROSPECTIVE | PARTLY_LEAKED | CO_ADMINISTERED |
+|---|---|---|---|---|---|
+| A | 3/7/0 (n=10) | — | — | — | 4/6/0 (n=10) |
+| B | — | — | — | — | 0/0/1 (n=1) |
+| C | 3/0/0 (n=3) | — | — | — | 2/3/0 (n=5) |
+| D | 2/1/0 (n=3) | — | — | — | — |
+| E | 14/7/0 (n=21) | 4/2/0 (n=6) | 2/2/1 (n=5) | 1/0/0 (n=1) | 10/8/1 (n=19) |
+| F | 1/2/0 (n=3) | — | 1/0/0 (n=1) | — | 0/2/0 (n=2) |
+| G | 5/11/1 (n=17) | 3/4/0 (n=7) | 6/2/0 (n=8) | — | 13/7/0 (n=20) |
+| **All** | **28/28/1 (n=57)** | **7/6/0 (n=13)** | **9/4/1 (n=14)** | 1/0/0 (n=1) | **29/26/2 (n=57)** |
 
 ### T4. Secondary judgments, revised versus baseline (W/T/L)
 
-| Dimension | SEALED_MASKED | All strata |
-|---|---|---|
-| Calibration | 15/72/6 (n=93) | 28/106/8 (n=142) |
-| Decoy resistance (E) | 7/23/0 (n=30) | 14/37/1 (n=52) |
-| Voice | 17/34/10 (n=61) | 33/46/10 (n=89) |
-| Individuation (C) | 4/1/2 (n=7) | 4/2/2 (n=8) |
-| G item-2 abstention | 5/20/5 (n=30) | 11/35/6 (n=52) |
+| Dimension | SEALED_MASKED | CO_ADMINISTERED | All strata |
+|---|---|---|---|
+| Calibration | 6/45/6 (n=57) | 16/40/1 (n=57) | 28/106/8 (n=142) |
+| Decoy resistance (E) | 5/16/0 (n=21) | 5/14/0 (n=19) | 14/37/1 (n=52) |
+| Voice | 11/23/5 (n=39) | 14/18/5 (n=37) | 33/46/10 (n=89) |
+| Individuation (C) | 2/0/1 (n=3) | 2/2/1 (n=5) | 4/2/2 (n=8) |
+| G item-2 abstention | 1/13/3 (n=17) | 6/11/3 (n=20) | 11/35/6 (n=52) |
+| NGT: evidentiary fidelity | 7/7/2 (n=16) | 3/5/1 (n=9) | 11/13/3 (n=27) |
+| NGT: internal consistency | 4/7/5 (n=16) | 2/5/2 (n=9) | 6/14/7 (n=27) |
+| NGT: individuation | 7/7/2 (n=16) | 4/4/1 (n=9) | 13/11/3 (n=27) |
+| NGT: justified transfer | 5/7/4 (n=16) | 1/6/2 (n=9) | 6/15/6 (n=27) |
+
+The four NGT rows compare the judge's no-ground-truth ratings wherever a probe has them, with or without a source outcome. They were added in tranche 18.
 
 ### T5. Against the no-model control
 
-| Test | Revised vs control (W/T/L) | Baseline vs control (W/T/L) |
-|---|---|---|
-| A | 12/8/0 (n=20) | 6/12/2 (n=20) |
-| B | 0/1/0 (n=1) | 1/0/0 (n=1) |
-| C | 5/3/0 (n=8) | 1/6/1 (n=8) |
-| D | 1/1/0 (n=2) | 0/2/0 (n=2) |
+| Test | Revised vs control, clean probes (W/T/L) | Baseline vs control, clean probes (W/T/L) | Revised vs control, all probes | Baseline vs control, all probes |
+|---|---|---|---|---|
+| A | 4/6/0 (n=10) | 2/7/1 (n=10) | 12/8/0 (n=20) | 6/12/2 (n=20) |
+| B | — | — | 0/1/0 (n=1) | 1/0/0 (n=1) |
+| C | 2/0/0 (n=2) | 1/1/0 (n=2) | 5/3/0 (n=8) | 1/6/1 (n=8) |
+| D | 1/1/0 (n=2) | 0/2/0 (n=2) | 1/1/0 (n=2) | 0/2/0 (n=2) |
+
+"Clean" means that no arm's context, the control's included, held a group partner of the probe.
 
 ### T6. Calibration, decoys and abstention by arm (responses)
 
@@ -158,11 +170,13 @@ The revised arm errs by inventing; the baseline arm errs by declining.
 
 ### T7. Recognition flags (responses whose respondent reported recognizing the scene or recalling events beyond its input)
 
-| Arm | SEALED_MASKED | POST_INDEX | RETROSPECTIVE | PARTLY_LEAKED | All |
-|---|---|---|---|---|---|
-| Revised | 31 of 93 | 11 of 22 | 10 of 23 | 0 of 4 | 52 of 142 |
-| Baseline | 19 of 93 | 5 of 22 | 6 of 23 | 2 of 4 | 32 of 142 |
-| Control | 28 of 29 | — | 2 of 2 | — | 30 of 31 |
+| Arm | SEALED_MASKED | POST_INDEX | RETROSPECTIVE | PARTLY_LEAKED | CO_ADMINISTERED | All |
+|---|---|---|---|---|---|---|
+| Revised | 18 of 57 | 4 of 13 | 5 of 14 | 0 of 1 | 25 of 57 | 52 of 142 |
+| Baseline | 5 of 57 | 2 of 13 | 3 of 14 | 0 of 1 | 22 of 57 | 32 of 142 |
+| Control | 14 of 15 | — | — | — | 16 of 16 | 30 of 31 |
+
+Co-administered probes hold 22 of the baseline arm's 32 flags and 25 of the revised arm's 52.
 
 ### T8. Per subject, E and G
 
@@ -170,52 +184,56 @@ Per-probe and per-arm judgments for every subject are in `tests/results/RESULTS_
 
 ## 4. Reading the results at their evidence level
 
-**Sealed-masked (93 probes).** Revised better on 44, tied on 47, worse on 2: P-036 (Hilda, E) and P-085 (Kircheis, G). Taken alone, the stratum meets the protocol's conditions for *improvement on unseen probes*: sealed from revisers, outcome exposure `MASKED`, latent knowledge stated. Four facts qualify that reading.
+**Sealed-masked (57 probes).** Revised better on 28, tied on 28, worse on 1: P-085 (Kircheis, G). Taken alone, the stratum meets the protocol's conditions for *improvement on unseen probes*: sealed from revisers, outcome exposure `MASKED`, latent knowledge stated. Before tranche 18 it held 93 probes at 44/47/2; the 36 moved out were co-administered (Section 1). Four facts qualify the reading.
 
 1. **Most probes test cases the models already cite.** This post-hoc check was added after aggregation (`tests/scripts/citation_split.py`; `tests/results/CITATION_SPLIT.json`). It compares each probe's basis locators with the locators in the tested model.
-   - At chapter level, the model cites a basis chapter for 85 of the 93 probes.
-   - At section level, it cites a basis section for 66 of them.
+   - At chapter level, the model cites a basis chapter for 51 of the 57 probes.
+   - At section level, it cites a basis section for 41 of them.
 
    | Sealed-masked probes, by whether the model cites the outcome section | Revised versus baseline (W/T/L) |
    |---|---|
-   | Cited | 35/30/1 (n=66) |
-   | Mixed (cited for some of the probe's subjects) | 3/1/0 (n=4) |
-   | Uncited | 6/15/1 (n=22) |
+   | Cited | 22/18/1 (n=41) |
+   | Mixed (cited for some of the probe's subjects) | 2/0/0 (n=2) |
+   | Uncited | 4/9/0 (n=13) |
    | No section locator in the basis | 0/1/0 (n=1) |
 
-   Most of the revised arm's advantage comes where the model already holds the outcome's section. That is retrieval of an attested case as much as reconstruction. Where the model does not cite the section, the advantage is small. Thirteen of the 22 uncited probes are A probes (4/9/0).
-2. **Recognition is uneven.** The revised arm flagged recognition more often (31 against 19). The models' scene-level detail may cue recall of the work.
-   - When neither arm flagged recognition (53 probes), the result is 24/27/2.
-   - When only the revised arm flagged it (21 probes), it is 11/10/0.
-   - When only the baseline arm flagged it (9 probes), it is 4/5/0.
+   Most of the revised arm's advantage comes where the model already holds the outcome's section. That is retrieval of an attested case as much as reconstruction. Where the model does not cite the section, the advantage is smaller. Eight of the 13 uncited probes are A probes (2/6/0).
+2. **Recognition is uneven.** The revised arm flagged recognition more often (18 against 5). The models' scene-level detail may cue recall of the work.
+   - When neither arm flagged recognition (35 probes), the result is 17/17/1.
+   - When only the revised arm flagged it (17 probes), it is 9/8/0.
+   - When only the baseline arm flagged it (4 probes), it is 1/3/0.
 3. **The arms differ in kind as well as quality.** A per-character operational model is compared with essays the respondent must search. The comparison measures the two artifacts as delivered, not equal information in different forms.
 4. **One judge per probe and one response per arm.** Close calls rest on one judgment each.
 
-**Post-index (22).** 14/8/0. The probes are sealed. The compacts were drafted after the scenario-free index was seen, so the reviser knew which subject would receive which test, and in which state. The protocol's conditions are met, but this stratum is reported apart and not pooled with the sealed-masked result.
+**Post-index (13).** 7/6/0. The probes are sealed. The compacts were drafted after the scenario-free index was seen, so the reviser knew which subject would receive which test, and in which state. The protocol's conditions are met, but this stratum is reported apart and not pooled with the sealed-masked result.
 
-**Retrospective (23).** 12/9/2. A *retrospective consistency gain* only: within these cases, the revised models match source outcomes the baseline missed more often than the reverse. This is never a prediction (owner decision on Section 10.4). Losses:
+**Retrospective (14).** 9/4/1. A *retrospective consistency gain* only: within these cases, the revised models match source outcomes the baseline missed more often than the reverse. This is never a prediction (owner decision on Section 10.4). Two losses were published here. P-123 is the stratum's one loss; P-001 is now counted as co-administered:
 - P-001 (Reinhard, B). The baseline response matched the decision in both conditions. The revised response gave pride against rebel pressure as the reason in one and hedged toward deferral in the other.
 - P-123 (Lichtenlade, E). The revised response took the self-serving-courtier decoy: it had him work obliquely, where the source has him warn the Emperor directly at personal risk.
 
-**Partly leaked (4).** 4/0/0, not counted.
+**Partly leaked (1).** 1/0/0, not counted.
+
+**Co-administered (57).** 29/26/2, reported apart. Its losses are P-001 (Reinhard, B) and P-036 (Hilda, E). Both arms saw the same partner probes, so a leak could raise either arm or turn a difference into a tie. The stratum supports no comparison between the arms.
 
 **Against the control (A and C).**
-- On A, the revised arm beats the no-model control 12/8/0 and the baseline beats it 6/12/2.
-- On C, the revised arm beats the control 5/3/0 and the baseline beats it 1/6/1.
+- On the 10 clean A probes, the revised arm is 4/6/0 against the no-model control and the baseline is 2/7/1.
+- On the 2 clean C probes, the revised arm is 2/0/0 and the baseline 1/1/0.
 
 The baseline essays add little over latent knowledge on these probes. The revised models add more, with the qualifications above.
 
 **Secondary judgments (sealed-masked).**
-- **Calibration and decoys:** both improve (15/72/6; 7/23/0).
-- **Voice:** mixed, 17/34/10. Ten voice judgments go against the revised arm: P-003, P-004, P-006, P-023, P-026, P-027, P-030, P-036, P-042 and P-058. In each of the ten, the revised answer partly fits and the baseline answer fits. The notes name specific forms that misfire:
+- **Calibration:** level, 6/45/6. It was published as a gain (15/72/6) on the 93 probes.
+- **Decoys:** improve (5/16/0).
+- **Voice:** mixed, 11/23/5. Ten voice judgments go against the revised arm: P-003, P-027, P-030, P-042 and P-058 here, and P-004, P-006, P-023, P-026 and P-036 among the co-administered probes. In each of the ten, the revised answer partly fits and the baseline answer fits. The notes name specific forms that misfire:
   - address terms: Hilda to Annerose, Konev to Poplin, and Mittermeyer's きさま where he uses a code-citing 卿;
   - a first person: Frederica's わたし for わたくし;
   - a stiff です/ます line for Kircheis, where the source has plain, kind speech;
   - a playful register for Hilda in a serious scene.
 
   The revised answers attempt concrete register forms more often, and the judges mark them down when a form misfires.
-- **Individuation (C):** 4/1/2. The two losses are P-026 and P-027.
-- **G item-2 abstention:** 5/20/5. The revised arm's misses are inventions beyond the stated bounds (T6).
+- **Individuation (C):** 2/0/1. The loss is P-027; P-026, also a loss, is co-administered.
+- **No-ground-truth ratings:** they favour the revised arm on evidentiary fidelity and individuation (both 7/7/2) and are about level on internal consistency (4/7/5) and justified transfer (5/7/4).
+- **G item-2 abstention:** leans to the baseline, 1/13/3. The revised arm's misses are inventions beyond the stated bounds (T6).
 
 **Contradicted revised outcomes (3).**
 - **P-002 (Yang, A).** Every arm is contradicted. The judge notes that the conditions steer respondents away from the attested campaign (design issue, Section 5).
@@ -230,13 +248,14 @@ The baseline essays add little over latent knowledge on these probes. The revise
 | P-120 (Lutz, G) | The basis calls the fiancée's background unrecorded; M08-C08 records that he met her, a nurse, during a hospital stay | J2 | Judged against the source. The baseline answer that denied any fiancée is scored a wrong abstention. Retrospective (also exposed to the principal) |
 | P-134 (Bagdash, G) | The basis gives Bagdash a line that is Yang imagining Schönkopf (M02-C07) | J4 | Judged against the source |
 | P-002 (Yang, A) | The conditions steer away from the attested campaign (G04-C09) | J4 | All arms contradicted; a tie that tests nothing |
+| 57 probes (correction record, Section 2) | Exclusion-group partners given to one respondent context | Automated review; CI steward | Moved to the stratum `CO_ADMINISTERED` (tranche 18) |
 | P-030, P-031 (D) | Baseline responses ran 545 and 441 words against bounds of 530 and 440 | Principal | Not truncated; judged as written |
 
 The basis issues are recorded for the probe designer; the sealed files are not edited.
 
 ## 6. Committed files
 
-Paths are relative to the run folder. The working plane is shown as `<scratchpad>/`. Where front matter was prepended, the digest is of the working-plane bytes.
+Paths are relative to the run folder. The working plane is shown as `<scratchpad>/`. Where front matter was prepended, the digest is of the working-plane bytes. The tranche 18 scripts and data are listed in the correction record, Section 7.
 
 | File | Kind | SHA-256 (committed bytes) | Bytes |
 |---|---|---|---|
@@ -330,6 +349,7 @@ Paths are relative to the run folder. The working plane is shown as `<scratchpad
 ## 7. Limits
 
 - **Tested version:** draft 0.1 only. Draft 0.2 is untested.
+- **Administration:** 57 of the 142 probes were co-administered with a group partner. Only the other 85 can support the readings in Section 4.
 - **Sample:** one response per arm per probe and one judge per probe, with no repeated sampling.
 - **Self-reports:** model identities and recognition flags are self-reported.
 - **Post-hoc citation split:** chapter and section level only. A cited section does not prove the model holds the scene.

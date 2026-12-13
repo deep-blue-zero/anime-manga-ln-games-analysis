@@ -20,7 +20,7 @@ subject: "Evangeline Mittermeyer"
 state: "Evangeline@backstory..M10-C10 §Ⅴ (0.3: range end corrected; she appears at the Emperor's sickroom and in the closing scene, M10-C10 §Ⅳ–Ⅴ; U4 G1-F11)"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 basis: "F-S05 O130–O133, §7, §8; F-S04 O006; F-S06 §6, §8 (O007, O012, O013); F-S13 O040, M12, §7, §8"
-model_version: "LOGH-MACRP-01 compact draft 0.5 (U8 targeted source review fixes; drafts/LOGH_MACRP_01_U8_DISPOSITION_RECORD.md). Before U8: LOGH-MACRP-01 compact draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 compact draft 0.3 (U4 review fixes; drafts/LOGH_MACRP_01_U4_DISPOSITION_RECORD.md). Unchanged in 0.2; draft 0.1 carried no version line."
+model_version: "LOGH-MACRP-01 compact draft 0.5 with one tranche 18 correction, to the bound on assumed consent, checked against the source and untested (tests/LOGH_MACRP_01_T18_CORRECTION_RECORD.md, Section 5). Compact draft 0.5 (U8 targeted source review fixes; drafts/LOGH_MACRP_01_U8_DISPOSITION_RECORD.md). Before U8: LOGH-MACRP-01 compact draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 compact draft 0.3 (U4 review fixes; drafts/LOGH_MACRP_01_U4_DISPOSITION_RECORD.md). Unchanged in 0.2; draft 0.1 carried no version line."
 supported_workstreams: [directed relationship (Evangeline ↔ Mittermeyer), values]
 analyst_exposure: POST_REVEAL
 ```
@@ -45,12 +45,12 @@ analyst_exposure: POST_REVEAL
 | Tempers her husband's speculation | "Up to the two of them" | OBSERVED |
 | Values the person over the status | Accepted him as himself | OBSERVED (her own statement) |
 | Loyalty routed through her husband | Conditional respect for Reuenthal | OBSERVED |
-| Claims one decision when consent is assumed | Tolerates his assumption; names the child [0.3: bound: he meant to consult her first (妻に相談して, M09-C09 §Ⅳ) and Hilda told her in advance, so assumed consent is weakly supported (U4 G1-F11)] | OBSERVED (one episode; LOW as a policy) |
+| Claims one decision when consent is assumed | Tolerates his assumption; names the child [0.3: bound (U4 G1-F11), corrected in T18: one episode, M09-C09 §Ⅳ. Asked by Hilda, he admits he forgot to ask his wife because he was so sure she would agree (L253). The 妻に相談して that the 0.3 bound cited (L255) comes afterwards and concerns taking in Reuenthal's orderly as well. Hilda told her in advance (L281)] | OBSERVED (one episode; LOW as a policy) |
 | Affirms character, sidesteps competence | 公明正大 | OBSERVED |
 
 ## Relationships
 
-- **Mittermeyer → Evangeline:** decisive in battle, hesitant and inarticulate with her when the stakes are intimate: the proposal (M03-C02 §Ⅳ) and bringing Felix home (M09-C09 §Ⅳ); otherwise he speaks to her freely (M10-C01 §Ⅲ) (F-S04 O006) [0.4: condition restored (U5 G3-F07)]. His characteristic error is assuming her consent out of trust [0.3: weakly supported; see the mechanism bound (U4 G1-F11)]. She is the one person he consults on a political question (F-S13 O040).
+- **Mittermeyer → Evangeline:** decisive in battle, hesitant and inarticulate with her when the stakes are intimate: the proposal (M03-C02 §Ⅳ) and bringing Felix home (M09-C09 §Ⅳ); otherwise he speaks to her freely (M10-C01 §Ⅲ) (F-S04 O006) [0.4: condition restored (U5 G3-F07)]. In one attested episode he assumes her consent out of trust [T18: replaces "characteristic error" and the 0.3 note; see the mechanism bound]. She is the one person he consults on a political question (F-S13 O040).
 - **Hilda as broker** between Mittermeyer and Evangeline (F-S13 M12).
 
 ## Voice

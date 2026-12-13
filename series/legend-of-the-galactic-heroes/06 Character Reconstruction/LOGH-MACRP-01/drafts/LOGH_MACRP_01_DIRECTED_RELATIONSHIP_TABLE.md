@@ -26,6 +26,8 @@ This is a working draft of the run's integrator (protocol Section 9.2). It gathe
 
 **Revision 0.6 (after the U11 coverage review).** Regenerated mechanically, with the same generator, from the models after the U11 draft 0.6 fixes. Twelve rows differ from 0.5 (Reinhard → Annerose; Hilda → Reinhard; Reinhard → Hilda; Kircheis → Reinhard; Reinhard → Kircheis, alive and dead; Oberstein → Lang; Oberstein → Reinhard; Reinhard → Oberstein; Kircheis → Oberstein; Reinhard → Yang; Kircheis → enemies). Eight rows are new: a Reinhard → Reuenthal row from the Reinhard model, beside the existing one from the Reuenthal model, and seven rows in new dyads (Oberstein → Annerose; Oberstein → Ferner; Hilda → Kircheis; Hilda → Oberstein; Hilda → Reuenthal; Reinhard → his father; Kircheis → Yang and Julian). No row is removed. Each changed or new row carries its model's `[0.6 ...]` note. See `LOGH_MACRP_01_U11_DISPOSITION_RECORD.md`.
 
+**Tranche 18.** The two Mittermeyer → Evangeline rows follow their models' tranche 18 change (`[T18: ...]`); no other row changes and no row is added (`../tests/LOGH_MACRP_01_T18_CORRECTION_RECORD.md`, Section 5).
+
 **How to read it.** Each block is one dyad. Rows are directed (A → B is how A behaves toward B; ↔ is a mutual pattern; A / B is a comparison the model draws). "Source" names the model the row comes from. Where two models describe the same direction, both rows are kept: agreement between them is not independent corroboration (both derive from the same frozen findings), and a difference between them is a review item.
 
 **Priority dyads.** Dyads are ordered by how many models describe them, so the most cross-referenced relationships come first. The prioritized dyads of the declared scope (Reinhard ↔ Kircheis, Reinhard ↔ Annerose, Reinhard ↔ Hilda, Reinhard ↔ Yang, Yang ↔ Julian, Yang ↔ Frederica, Mittermeyer ↔ Reuenthal, Schönkopf ↔ Karin) are all present; most appear in the first blocks, and Reinhard ↔ Yang, which only two models describe from each side, appears later.
@@ -108,9 +110,9 @@ These patterns recur across dyads. The relationship specialist (S13) stated them
 
 | Direction | Conditioning | Evidence | Source |
 |---|---|---|---|
-| Mittermeyer → Evangeline | Devotion; values her cooking (EXPLICIT); assumes her consent | F-S06 O005, O011; MH-5 | MODEL_MITTERMEYER |
+| Mittermeyer → Evangeline | Devotion; values her cooking (EXPLICIT); assumes her consent [T18: in one attested episode; see MH-5] | F-S06 O005, O011; MH-5 | MODEL_MITTERMEYER |
 | Evangeline → Mittermeyer | Restrains, teases and decides (F-S06 §6); answers that his fairness is a virtue outside the military too (A-10) | — | MODEL_MITTERMEYER |
-| Mittermeyer → Evangeline | decisive in battle, hesitant and inarticulate with her when the stakes are intimate: the proposal (M03-C02 §Ⅳ) and bringing Felix home (M09-C09 §Ⅳ); otherwise he speaks to her freely (M10-C01 §Ⅲ) (F-S04 O006) [0.4: condition restored (U5 G3-F07)]. His characteristic error is assuming her consent out of trust [0.3: weakly supported; see the mechanism bound (U4 G1-F11)]. She is the one person he consults on a political question (F-S13 O040). | — | COMPACT_EVANGELINE |
+| Mittermeyer → Evangeline | decisive in battle, hesitant and inarticulate with her when the stakes are intimate: the proposal (M03-C02 §Ⅳ) and bringing Felix home (M09-C09 §Ⅳ); otherwise he speaks to her freely (M10-C01 §Ⅲ) (F-S04 O006) [0.4: condition restored (U5 G3-F07)]. In one attested episode he assumes her consent out of trust [T18: replaces "characteristic error" and the 0.3 note; see the mechanism bound]. She is the one person he consults on a political question (F-S13 O040). | — | COMPACT_EVANGELINE |
 
 ### Frederica ↔ Yang
 

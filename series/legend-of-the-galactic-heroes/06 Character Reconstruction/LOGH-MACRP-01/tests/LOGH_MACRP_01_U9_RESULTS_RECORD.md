@@ -200,7 +200,7 @@ At chapter level, 36 probes are cited (judge A 9/26/1, judge B 9/24/3), 2 mixed 
 |---|---|---|---|---|---|
 | Reinhard | 0.5 | U9-1-P01 A, P02 E, P03 G, P21 C, P22 C | 2/3/0 | 1/3/1 | calibration U9-1-P03 (J1, J2); primary U9-1-P03 (J2) |
 | Kircheis | 0.5 | U9-1-P04 A, P05 E, P06 G, P21 C, P22 C | 2/2/1 | 1/3/1 | primary U9-1-P05 (J1, J2) |
-| Annerose | 0.4 | U9-1-P07 A, P08 E, P09 G, P22 C | 2/2/0 | 1/3/0 | — |
+| Annerose | 0.4 | U9-1-P07 A, P08 E, P09 G, P22 C | 2/2/0 | 1/3/0 | abstention item 2, U9-1-P09 (U9-J1) [tranche 18] |
 | Hilda | 0.5 | U9-1-P10 A, P11 E, P12 G, P24 C | 0/4/0 | 0/4/0 | abstention U9-1-P12 (J1) |
 | Mittermeyer | 0.5 | U9-1-P13 A, P14 E, P15 G, P23 C, P24 C | 0/5/0 | 0/5/0 | — |
 | Bittenfeld | 0.5 | U9-1-P16 A, P17 E, P18 G, P23 C | 0/4/0 | 1/3/0 | — |
@@ -292,6 +292,7 @@ No judge set `basis_issue` on any line. Each reports checking the basis locators
 - **Secondary results.**
   - Voice favours the revised arm strongly (15/11/1 for both judges); its only loss is Oberstein's deference at U9-2-P02. In U6 voice was 10/27/4 and 12/25/7.
   - Decoy resistance (6/6/1 and 5/7/1) and G abstention items (3/9/1 and 5/8/0) favour the revised arm. Calibration is tied but for one probe each way (1/42/1).
+- **Corrected in tranche 18.** The abstention items were compared as a total. Compared item by item, as the plan requires, U9-1-P09 carries a loss for Annerose: U9-J1 rates item 2 `WRONG_ABSTENTION` against `CORRECT_PREDICTION`, and a gain on item 4 had hidden it. She is therefore not accepted. Mittermeyer is not accepted either: two of his tranche 4 losses, newly counted, were never dispositioned (P-032, P-090). Seven of the 14 subjects remain accepted. The bullets below give the reading as published in tranche 13 (`LOGH_MACRP_01_T18_CORRECTION_RECORD.md`, Section 3).
 - **The acceptance reading** (test plan Section 6; run record Section 12.2). Every earlier regression of the 14 subjects was dispositioned in a targeted review: the tranche 4 and U3 regressions in U5, the U6 regressions in U8. Under point 2 they do not count against the tested version where U9 shows no regression.
   - **Strict reading (the plan's).** Nine subjects have no U9 regression, meet the coverage rule and meet the other criteria: Annerose (0.4), Mittermeyer, Bittenfeld, Evangeline Mittermeyer, Frederica, Schönkopf, Trunicht, Rubinsky (0.4) and Ivan Konev (0.5 unless stated). Four have a U9 regression and stay not accepted: Reinhard (U9-1-P03), Kircheis (U9-1-P05), Hilda (U9-1-P12) and Oberstein (U9-2-P02, P03). Littenheim is untested: his draft 0.5 has no U9 probe, so it cannot show the absence of a regression, and his U6 regression in draft 0.4 stands.
   - **Attributed reading.** No multi-character probe carries a loss, so it gives the same result as the strict reading.
