@@ -2,16 +2,16 @@
 title: "Wandering Witch — Current State and Corpus Map"
 artifact_id: WW_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Current routing, lock and run state for the INITIAL architecture; literary findings live in the readings and registers, not here"
-source_boundary: "Japanese main volumes 01–25 byte-verified and structurally mapped; run WW-RUN-20261211-A active with committed high-water mark NONE; 2014 Upper and Lower editions unadmitted"
+source_boundary: "Japanese main volumes 01–25 byte-verified and structurally mapped; run WW-RUN-20261211-A active with committed high-water mark WW-MAIN-V01; 2014 Upper and Lower editions unadmitted"
 created: 2026-11-07
-last_updated: 2026-12-11
+last_updated: 2026-12-13
 project_initialization:
   status: canonical
   architecture_lifecycle: INITIAL
@@ -29,15 +29,15 @@ project_initialization:
     - EVIDENCE_ARGUMENT_AND_REVISION_REGISTER.md
     - READING_BOUNDARY_AND_SYNTHESIS_REGISTER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: WW-MAIN-V01
+  next_permitted_operation: WW-MAIN-V02
 sequential_execution:
   run_id: WW-RUN-20261211-A
   mode: continuous_sequential
   unit_type: volume
   authorized_start: WW-MAIN-V01
   terminal_boundary: WW-MAIN-V25
-  committed_high_water_mark: NONE
-  next_candidate_operation: WW-MAIN-V01
+  committed_high_water_mark: WW-MAIN-V01
+  next_candidate_operation: WW-MAIN-V02
   confirmation_between_units: false
   run_state: active
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
@@ -48,7 +48,7 @@ do_not_use_as_literary_evidence: true
 
 The canonical project is **Wandering Witch: The Journey of Elaina / 魔女の旅々**, also routed from the evidence-library alias **Elaina**, at `series/wandering-witch/`. The manifest attributes the work to **白石 定規 / Jougi Shiraishi**. The architecture lifecycle is INITIAL. Findings about the story and its characters live in the readings and registers routed below, never in this entrypoint.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **NONE**. The next permitted operation is **WW-MAIN-V01**. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **WW-MAIN-V01**. The next permitted operation is **WW-MAIN-V02**. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).
 
 ## Current authority and corpus route
 
@@ -64,7 +64,7 @@ Begin here, then read the [analytical method](WW_ANALYTICAL_METHOD.md) and [synt
 
 Each completed volume adds three further artifacts under the homes that [architecture section 5.2](WW_SYNTHESIS_ARCHITECTURE.md#52-standing-reading-configuration-and-physical-layout) defines: the full reading at `readings/WW_MAIN_Vnn_READING.md`, the volume register annex at `registers/WW_MAIN_Vnn_REGISTER_ANNEX.md`, and the transaction dossier at `transactions/WW-TX-00nn/`. The five registers above stay the cumulative current views: they route to every annex row, hold in full every record that rests on more than one unit, and own all revisions.
 
-No volume reading has been committed yet. There are no character studies, specialist studies, synthetic reconstructions or prior analytical generations. A later topical search must return through this authority route before using any derived output.
+Committed volume readings: `WW-MAIN-V01` ([reading](readings/WW_MAIN_V01_READING.md), [its local-unit readings](readings/WW_MAIN_V01_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V01_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0001/WW_TX_0001_TRANSACTION_RECORD.md)). There are no character studies, specialist studies, synthetic reconstructions or prior analytical generations. A later topical search must return through this authority route before using any derived output.
 
 ## Run authorization and scope
 
@@ -80,7 +80,7 @@ On 2026-12-11 the owner authorized run `WW-RUN-20261211-A` under the [continuati
 | Repository writes | Local commits on `series/wandering-witch`, each made only after author preflight passes on the staged index, with the single exception stated below for the terminal commit. No push, pull request, merge or remote change without later owner authorization |
 | Stop | Terminal boundary reached, owner interruption, exhausted inference allowance, or a genuine blocker under continuation section 9 |
 
-The authorization was conditional on source admission, foundation verification and the initiation gate. It is not acceptance of future findings, not reconstruction readiness and not promotion of the architecture to STABILIZED. The owner's words are quoted in `WW-GR-0002`, which also marks the terms that are the coordinator's own readings.
+The authorization was conditional on source admission, foundation verification and the initiation gate. It is not acceptance of future findings, not reconstruction readiness and not promotion of the architecture to STABILIZED. The owner's words are quoted in `WW-GR-0002`, which also marks the terms that are the coordinator's own readings. A later change of runtime and model, with no change of scope, is recorded in `WW-GR-0003`.
 
 Checkpoint cadence, set before reading under [architecture section 5](WW_SYNTHESIS_ARCHITECTURE.md#5-sequential-accumulation-local-volume-checkpoint): a method and architecture review after `WW-MAIN-V02`; full checkpoints after `WW-MAIN-V05`, `V10`, `V15`, `V20` and `V25`; and an immediate checkpoint on a major recurrence, a narrator reclassification or a source identity problem. Each is a condition of the next admission: `WW-MAIN-V03`, `V06`, `V11`, `V16` and `V21` are not admitted until the review or checkpoint before them is committed. The review after V02 is made by the coordinating session with an independent reviewer and is recorded as a gate decision. A full checkpoint is written by a separately commissioned analyst, tested by an independent evaluator, and recorded as a `WW-CP` row and a frozen document; it assesses monograph qualification and reviews the method and architecture.
 

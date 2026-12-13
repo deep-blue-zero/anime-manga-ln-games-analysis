@@ -2,7 +2,7 @@
 title: "Wandering Witch — Project Changelog"
 artifact_id: WW_PROJECT_CHANGELOG
 artifact_type: project_changelog
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +11,7 @@ authority_generation: WW-INITIAL
 authority_scope: "Dated history moved verbatim from the current entrypoint, and dated records of foundation changes; no literary findings"
 source_boundary: "Administrative history only"
 created: 2026-12-11
-last_updated: 2026-12-11
+last_updated: 2026-12-13
 do_not_use_as_literary_evidence: true
 ---
 
@@ -134,3 +134,15 @@ Source register, "Current reported witness inventory", introduction and the cell
 > | Separate earlier edition, not main V01 | NOT_VERIFIED | NOT_ADMITTED / NOT_INSPECTED |
 
 Front matter changed in every amended document: `version` and `last_updated` in all eight, and `authority_scope` and `source_boundary` in the entrypoint, the method, the architecture, the source register and the boundary register. Git history holds the earlier values.
+
+## 2026-12-13 — WW-MAIN-V01 committed
+
+- `WW-TX-0001` closed. The first volume reading, its register annex, the transaction record and the preserved contributions were added, and the five registers were extended. The high-water mark moved from NONE to `WW-MAIN-V01` and the next operation to `WW-MAIN-V02`.
+- The work was interrupted once and the model for all analytical agents was changed once. Both are recorded in `WW-GR-0003` of the [boundary register](READING_BOUNDARY_AND_SYNTHESIS_REGISTER.md#gate-decisions). Method and architecture are unchanged.
+- Author preflight admits no file over 1 MiB. Section D of the V01 reading and section 5 of the transaction record therefore stand in part files that carry `part_of` and the same authority as the whole. Architecture section 5.2 names one file for each; whether to amend it is on the agenda of the review after `WW-MAIN-V02`.
+
+The following entrypoint paragraphs stood at version 1.2. They are preserved verbatim; they are not current state.
+
+> **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **NONE**. The next permitted operation is **WW-MAIN-V01**. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).
+
+> No volume reading has been committed yet. There are no character studies, specialist studies, synthetic reconstructions or prior analytical generations. A later topical search must return through this authority route before using any derived output.

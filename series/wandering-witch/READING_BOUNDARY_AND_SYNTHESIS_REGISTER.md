@@ -2,16 +2,16 @@
 title: "Wandering Witch — Reading Boundary and Synthesis Register"
 artifact_id: WW_BOUNDARY_REGISTER
 artifact_type: reading_boundary_synthesis_register
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Transaction, gate, dependency, role-gap and handoff records; literary findings live in the readings and other registers"
-source_boundary: "Run WW-RUN-20261211-A active over Japanese main volumes 01–25; no transaction opened and no unit closed; 2014 Upper and Lower editions unadmitted"
+source_boundary: "Run WW-RUN-20261211-A active over Japanese main volumes 01–25; WW-TX-0001 closed at the end of WW-MAIN-V01; main volumes 02–25 unopened; 2014 Upper and Lower editions unadmitted"
 created: 2026-11-07
-last_updated: 2026-12-11
+last_updated: 2026-12-13
 ---
 
 # Reading boundary and synthesis register
@@ -73,6 +73,8 @@ The table above is the initialized state of 2026-11-07 and is kept as written. G
 | W1 admission | OPEN for run `WW-RUN-20261211-A` | `WW-GR-0002` |
 | W2 sequential completion | NOT_STARTED; 0 of 25 units closed; no transaction opened | — |
 
+*State after 2026-12-13.* W2 sequential completion: IN_PROGRESS; 1 of 25 units closed (`WW-TX-0001`, WW-MAIN-V01). Gates not named are unchanged.
+
 ## Open initialized dependencies
 
 | ID | Upstream gap | Affected work | State / closure |
@@ -92,6 +94,8 @@ The table above is the initialized state and is kept as written. Dependency stat
 | WW-DEP-A003 | OPEN | No edition comparison is authorized; the main lane proceeds without it |
 | WW-DEP-A004 | OPEN | Closes progressively as volumes are read and reviewed |
 | WW-DEP-A005 | OPEN | Text equivalence of archived copies shown; image inspection and completeness proceed per volume |
+
+*State after 2026-12-13 (WW-TX-0001).* WW-DEP-A001: component mapping is complete for WW-MAIN-V01 in its annex, section A, with two members typed unresolved (s033, s034); open for volumes 02–25. WW-DEP-A004: V01 is read and reviewed; open for the rest. WW-DEP-A005: all 26 images of V01 were opened; no comparison with a print copy was made; open for the rest. Other rows are unchanged.
 
 ## Gate decisions
 
@@ -236,11 +240,28 @@ The table above is the initialized state and is kept as written. Dependency stat
 | Japanese for all analytical prose | The repository states no governing analytical language, so the owner's stated preference applies |
 | Checkpoint cadence, the volume register annex, identifier blocks and the transaction dossier | Coordinator decisions under architecture sections 5 and 12, reviewed in `WW-GR-0001` |
 
+### WW-GR-0003 — Change of run terms during WW-TX-0001
+
+| Field | Content |
+|---|---|
+| Kind | Record of owner decisions on how the run is executed. It opens no gate and changes no source scope, unit order, reading standard or stop between volumes |
+| Interruption | On 2026-12-11 the inference allowance of the first runtime ran out while the first passes of `WW-TX-0001` were in progress. Nothing had been committed for the volume. The contexts could not be reopened |
+| Resumption | On 2026-12-12 the owner approved continuing in another runtime. Each interrupted role was taken over by a separate context that read the source itself before it opened its predecessor's files. Files already written were frozen and kept |
+| Model change | On 2026-12-13 the owner changed the model for all analytical agents. The principal was stopped after the findings record for the ninth unit; the principal and the reviewer were each taken over by a third context. Model and settings per participant are in section 2.3 of the [transaction record](transactions/WW-TX-0001/WW_TX_0001_TRANSACTION_RECORD.md) |
+| Effect on independence | None found. No participant saw another role's work before the stage that allows it. The reviewer who tested the candidate had not seen it, or the specialists' files, before freezing the test material |
+| Still in force | Local commits only. No push, pull request, merge or remote change without later owner authorization |
+
+**The owner's instructions, quoted.** Square brackets mark an elision about the owner's inference allowance. An instruction of 2026-12-13 on the same matter, which the second quotation replaced the same day, is not quoted.
+
+> Resume work, following the repo's multi-agent analytical protocol and method for Elaina. Continue working on sequential analysis of the series volumes until either completion, or […].
+
+> Immediately switch all subagents to Opus 5.5 High
+
 ## Reading transactions
 
 | Transaction | Unit and witness | State | Entry frontier | Exit frontier | Dossier |
 |---|---|---|---|---|---|
-| WW-TX-0001 | `WW-MAIN-V01`, `WW-WV-0001` | NOT_OPENED | When it opens: no narrative admitted in any lane; no prior claims, forecasts or frozen expectations. Displays made before admission are listed in the source register under "Exposure before admission". Each participant declares the kind and extent of its outside familiarity under method section 11 | Not reached | Written at closeout under `transactions/WW-TX-0001/` |
+| WW-TX-0001 | `WW-MAIN-V01`, `WW-WV-0001` | CLOSED | No narrative admitted in any lane; no prior claims, forecasts or frozen expectations. Displays made before admission are listed in the source register under "Exposure before admission". Each participant declared the kind and extent of its outside familiarity under method section 11; the declarations are in section 2 of the record | End of WW-MAIN-V01 (s035): 36 of 36 spine members read, 26 of 26 images opened; questions and forecasts frozen (2026-12-13); no later volume opened | [transaction record](transactions/WW-TX-0001/WW_TX_0001_TRANSACTION_RECORD.md) |
 
 ## History
 
@@ -250,3 +271,5 @@ Append operation results with their actual input boundary. Preserve earlier hold
 |---|---|---|---|
 | WW-BH-001 | 2026-11-07 | Initialized transactions, freezes, roles, dependency and gate schemas | CLOSED bootstrap; all narrative/synthesis/evaluation gates unstarted |
 | WW-BH-002 | 2026-12-11 | Recorded gate decisions WW-GR-0001 (W0, with the independent review's thirty-seven findings and their dispositions) and WW-GR-0002 (W1), gate and dependency states after source verification, two closeout amendments, and WW-TX-0001 as NOT_OPENED | Run WW-RUN-20261211-A active; lock OPEN; no transaction opened; no unit closed |
+| WW-BH-003 | 2026-12-13 | Closed WW-TX-0001 over WW-MAIN-V01: reading, register annex, transaction record and cumulative rows written | Exit frontier s035; 2,061 independent findings and 76 review findings disposed; eighteen debts listed with owners in section 10 of the record; no role gap row added; validation outcome is entered in the record by the coordinator |
+| WW-BH-004 | 2026-12-13 | Coordinator closeout of WW-TX-0001: recorded WW-GR-0003 (interruption, resumption and model change), filled the record's observed values and validation result, set verified quotation states in the V01 annex, preserved ten contribution files | High-water mark WW-MAIN-V01; next permitted operation WW-MAIN-V02; run active; no scope change |
