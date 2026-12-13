@@ -36,6 +36,9 @@ CONTROLLER = "tools/nightly_integration.py"
 BRANCH = re.compile(r"^(series|studies)/[a-z0-9][a-z0-9-]*$")
 SHA = re.compile(r"^[0-9a-f]{40}$")
 CANDIDATES = ("open-prs", "analysis-branches")
+# GitHub computes PR mergeability asynchronously after an audit or reconcile push.
+READINESS_POLLS = 12
+READINESS_PENDING = frozenset({None, "unknown", "blocked"})
 GENERATED = frozenset({
     "governance/MANGA_ANIME_CORPUS_INDEX.md", "series/README.md",
     "series/registry.json", "studies/README.md", "studies/registry.json",
@@ -605,17 +608,11 @@ class Integrator:
             })
         row.update(pr=pr["number"], final_source_sha=final)
         self.check_time()
-        if self.deadline - time.monotonic() < 1800:
-            raise Deferred("Too little time remains to verify main after a merge; remaining candidates wait for the next run")
+        self.require_verification_budget()
         row["outcome"] = "merge_requested"
         self.save()
         self.guard_mutation(branch, final, base)
-        pr = self.api.request("GET", f"pulls/{pr['number']}")
-        self.observe_hold(branch, pr)
-        self.allowed_pr(pr)
-        if (pr["head"]["sha"] != final or pr.get("mergeable") is not True
-                or pr.get("mergeable_state") != "clean"):
-            raise Blocked("Protected PR readiness or required reviews are not satisfied")
+        pr = self.ready_pr(branch, pr["number"], final)
         latest = self.api.status(final)
         if not latest or latest["state"] != "success" or not self.api.audit_run(final, latest):
             raise Blocked("Final exact-head audit is no longer successful")
@@ -623,6 +620,9 @@ class Integrator:
         # so confirm it still holds after any wait.
         protection_method(self.api.request("GET", f"rulesets/{MAIN_RULESET_ID}"), self.api.request("GET", ""))
         self.same_heads(branch, final, base)
+        # Readiness polling and the final reads take time, so recheck the
+        # post-merge budget as the last step before the merge request.
+        self.require_verification_budget()
         try:
             result = self.api.request("PUT", f"pulls/{pr['number']}/merge", {"sha": final, "merge_method": "merge"})
         except (ApiError, OSError) as exc:
@@ -652,6 +652,29 @@ class Integrator:
         row["outcome"] = "merged_verified"
         self.save()
         return merged
+
+    def require_verification_budget(self) -> None:
+        if self.deadline - time.monotonic() < 1800:
+            raise Deferred("Too little time remains to verify main after a merge; remaining candidates wait for the next run")
+
+    def ready_pr(self, branch: str, number: int, final: str) -> dict:
+        # GitHub recomputes mergeability asynchronously, so a PR read right after
+        # its exact-head audit succeeds can still report unknown or blocked.
+        # Re-read for a bounded time; every read rechecks holds and the exact head.
+        for attempt in range(READINESS_POLLS):
+            pr = self.api.request("GET", f"pulls/{number}")
+            self.observe_hold(branch, pr)
+            self.allowed_pr(pr)
+            if pr["head"]["sha"] != final:
+                break
+            if pr.get("mergeable") is True and pr.get("mergeable_state") == "clean":
+                return pr
+            if pr.get("mergeable") is False or pr.get("mergeable_state") not in READINESS_PENDING:
+                break
+            if attempt + 1 < READINESS_POLLS:
+                self.check_time()
+                time.sleep(15)
+        raise Blocked("Protected PR readiness or required reviews are not satisfied")
 
     def save(self) -> None:
         report = json.dumps({"preview": self.preview, "candidates": self.candidates,
