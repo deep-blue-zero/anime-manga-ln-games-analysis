@@ -3053,93 +3053,95 @@ Natsumi’s questions, Sumire’s direction and Keke’s pledge of effort make p
 
 ---
 
-## S3E02 rules and revisions — metric failure, distributed authorship, Tomari proceduralization
+## S3E02 rules and revisions — sharing work under a poor forecast
 
-### LLS-BHV-KANON-S3-003 — Metric failure does not automatically terminate action when intrinsic/relational value remains
+**S3E02 V2.4 update.** [Reading](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E02_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s3e02-accepted-source-specific-records). The group acts after a forecast of failure. The result itself remains open.
+
+### LLS-BHV-KANON-S3-003 — Ask for a performance after the estimate turns against the group
 
 - **Character/state:** Kanon @ S3E02.
 - **Trigger:** the seriously pursued 10,000-positive-evaluation objective is judged unattainable before performance.
 - **Perceived stakes:** whether accumulated work still matters; whether the trio can create a different audience relation; whether Wien can act from love of song rather than only proof.
-- **Observed response:** accepts the practical problem but changes the governing objective: `歌おう`; appeals to challenge, accumulated practice, song's ability to move hearts, and the reachable audience.
-- **Limitation:** Kanon did not ignore results during preparation; she helped optimize seriously. Rule concerns what happens **after** the metric no longer justifies action.
+- **Observed response.** Calls for song, cites daily practice and the willingness to risk an attempt, and asks the singer to trust its power to move listeners. The goal can still matter even when the present forecast cannot justify proceeding on its own (E570–600).
+- **Limitation.** Kanon calculates one in five (E483–484). She shifts the argument once the target alone no longer persuades her teammates. She can still hope to reach it.
 - **Evidence:** 17:29.82–19:25.31.
 - **Confidence:** high.
 - **Revision state:** NEW / OPEN for recurrence.
 
-### LLS-BHV-KANON-S3-004 — Integrative leadership creates differentiated authorship lanes while retaining value boundaries
+### LLS-BHV-KANON-S3-004 — Invite contributions while retaining the power to say no
 
-- **Trigger:** new team has unequal experience and incompatible motivations.
-- **Observed response:** proposes three-person composition; invites Tomari contribution; gives Wien lyric responsibility as center; uses Tomari analytics; immediately rejects value-distorting monetization (`ダ～メ！`).
-- **Counterpressure:** Kanon remains dominant philosophical interpreter and crisis catalyst.
-- **Evidence:** co-writing/planning blocks ~13:35–16:04.
+- **Trigger.** A team with unequal experience and competing motives.
+- **Observed response.** Proposes pooling three sets of ideas, asks Margarete for lyric ideas, uses Tomari’s forecast to work out one in five. Objects to matching a turning jump into a long balance, questions singing in the outfit laid out by the laptop and vetoes charging. Center is accepted, individual writing credits unresolved (E441–455, 473–514).
+- **Counterpressure.** Kanon assumes a center and gives that person first responsibility for ideas. Her response to rejection of her own plan remains a test.
+- **Evidence.** Offer of work, planning and rehearsals at E438–455 and 473–521.
 - **Confidence:** high episode-locally.
-- **Revision state:** STRENGTHEN distributed-authorship model; full decentering OPEN.
+- **Revision.** Strengthen the evidence for sharing work. Which member decides what goes into the music remains open.
 
-### LLS-BHV-WIEN-S3-002 — Rule-trapped interactional loss can trigger `フン！` as pride-preserving objection
+### LLS-BHV-WIEN-S3-002 — Use a short `フン！` while presenting an answer to an objection
 
 - **Trigger:** Kanon invokes Wien's own open recruitment terms against Wien's attempt to exclude her.
 - **Observed response:** explicit corrected-Japanese `フン！` at 00:45.39–00:47.33 before continued resistance.
-- **Relation to baseline:** adds a third established pragmatic role beyond S2E11 grudging engagement and defensive dismissal.
-- **Confidence:** high.
-- **Revision state:** STRENGTHEN contextual `フン！` taxonomy.
+- **Relation to earlier uses.** The timing here is unusually concrete. A scribble and an added restriction precede the sound. Vindication and objection can occupy the same gesture. Count the captioned instance without requiring a fixed third meaning.
+- **Confidence.** High for the interjection and sequence, moderate for function.
+- **Revision.** Add one context for the sound. Leave its emotional function conditional.
 
-### LLS-BHV-WIEN-S3-003 — Legitimate reputational consequence can produce self-implicating accountability
+### LLS-BHV-WIEN-S3-003 — A poor reception can prompt an account of harm she may have done
 
-- **Trigger:** reduced audience participation is linked to Wien's own prior public conduct.
+- **Trigger.** The group faces fewer viewers than expected. Members link critical reception to her prior public conduct. The effect on actual attendance is unmeasured.
 - **Perceived stakes:** current opportunity and audience relation.
-- **Observed response:** recognizes she made people uncomfortable at a place where they wanted enjoyment and that seeing her may legitimately anger them.
+- **Observed response.** Acknowledges that she caused discomfort and imagines that some people might be angry even at the sight of her (E575–581).
 - **Limitation:** domain-specific; do not infer global humility/social tact.
 - **Evidence:** 17:37–18:28.
 - **Confidence:** high.
 - **Revision state:** NEW / STRENGTHEN social-perspective capacity.
 
-### LLS-BHV-WIEN-S3-004 — Performance after instrumental failure can reopen non-instrumental enjoyment
+### LLS-BHV-WIEN-S3-004 — Name the pleasure of singing after a live that looked unpromising
 
-- **Trigger:** qualification no longer supplies sufficient reason to perform; group performs anyway.
+- **Trigger.** The group sings after Tomari has judged it unnecessary for the target.
 - **Observed response:** afterward reports `歌… 久しぶりに 楽しいって思えた`.
-- **Prior support:** childhood memory establishes song once transformed loneliness into warmth without external reward.
+- **Prior support.** She reports that hearing a song once changed how she felt as a child. The present testimony is about performing.
 - **Limitation:** rivalry/Vienna ambition remains active.
 - **Evidence:** childhood disclosure ~11:12–11:37; post-live ~21:48–21:58.
 - **Confidence:** high.
 - **Revision state:** REVISE / EXPAND song-value model.
 
-### LLS-BHV-WIEN-S3-005 — Dependence is stabilized by repayment; pity-management is challenged
+### LLS-BHV-WIEN-S3-005 — Return a host’s help and challenge a change of manner
 
-- **Trigger:** receives Shibuya-household hospitality / senses pity-conditioned silence after family-failure disclosure.
-- **Observed response:** helps at cafe because repayment is her motto; directly challenges Kanon to stop making her feel miserable through silence.
-- **Confidence:** high locally.
-- **Revision state:** STRENGTHEN anti-dependency / anti-pity model.
+- **Trigger.** The Shibuya household gives her a place to stay. Separately, conversation falters after praise for her sister (E404–437).
+- **Observed response.** Works at the café and invokes her rule about returning help. Later she challenges the silence directly. Perceived pity is a strong reading, the host’s actual intent less clear.
+- **Confidence.** High for conduct and the explanation of the café work. Lower for what either one thought the pause meant.
+- **Revision.** Keep the reading about pity as a test for other exchanges.
 
-### LLS-BHV-TOMARI-S3-001 — Ambiguous value is proceduralized into conditions, utility, and measurable return
+### LLS-BHV-TOMARI-S3-001 — Ask what is necessary for a given end
 
 - **Character/state:** Tomari @ first identified boundary S3E02.
 - **Trigger:** school-idol practice whose value is not self-evident.
-- **Observed response:** contract-validity reasoning, necessity/efficiency conditions, profit/qualification questions, quantitative audience planning, monetization proposals.
-- **Model implication:** procedural language is a governing cognitive/defensive mode, not mere “robot speech.”
+- **Observed response.** Offers a qualified contract analogy and asks about profit and future credentials. She conditions routine practice on need, sets an athletic standard for getting attention, then questions the need to sing for an apparently lost goal. She also offers a display, an estimate and her own charging idea (E46–49, 219–258, 479–481, 499–514, 571–574).
+- **Model implication.** She often makes conditions explicit. She can also intervene unasked, display an ability she need not advertise, or add a quieter note of regret. A defensive purpose has less support than the pattern of reasoning.
 - **Confidence:** high.
 - **Revision state:** NEW.
 
-### LLS-BHV-TOMARI-S3-002 — Quantified objective judged impossible → action becomes unnecessary under current utility model
+### LLS-BHV-TOMARI-S3-002 — Call an activity unnecessary for a particular purpose and still take part
 
 - **Trigger:** 10,000-evaluation objective judged unattainable.
-- **Observed response:** `不可能と判断されます` → `したがって 歌う必要はありません`.
-- **Counterexample:** Tomari ultimately performs under Kanon's redefined purpose but still denies value afterward.
-- **Implication:** behavioral compliance can precede conceptual assimilation.
+- **Observed response.** `この時点で` restricts the impossibility judgment. She says there is no need to sing and adds `残念ですが` (E571–574). The live counter falls from 8,007 to a last visible 7,997, then reads 8,032 by the greeting. All are viewer numbers.
+- **Counterexample.** Performs after Kanon speaks and still voices a reservation. She could also be pursuing the inquiry she claimed at E304–329 or meeting the commitment her sister asked for.
+- **Implication.** An activity can be unnecessary for one end and useful for another. Cooperation is visible. Conversion remains unconfirmed.
 - **Confidence:** high.
 - **Revision state:** NEW.
 
-### LLS-BHV-TOMARI-S3-003 — Perceived dream-risk to Natsumi can support anti-noninstrumental skepticism
+### LLS-BHV-TOMARI-S3-003 — Anticipate harm to Natsumi while investigating what draws her to the club
 
-- **Trigger:** Natsumi invests in school idols as dream rather than measurable return.
-- **Observed response:** privately predicts school idols will only hurt `姉者`; seeks rational/utility analysis of the practice.
+- **Trigger.** Natsumi concedes that the activity will not make money and asks for a serious commitment anyway.
+- **Observed response.** Predicts that school idols will hurt her sister after the footsteps retreat. She does not say this is all they can do. Her earlier public statement identifies direct investigation as her purpose (E304–329, 469–472). The visible sheet and competitors page do not establish whether her account of budgeting was an excuse (F809–810).
 - **Limitation:** causal history incomplete; do not reduce all economic language to sister protection.
-- **Confidence:** medium-high.
+- **Confidence.** High for expectation of injury, moderate for protective reasoning.
 - **Revision state:** NEW / OPEN.
 
-### LLS-BHV-NATSUMI-S3-002 — Relational ownership creates a seriousness norm even when profit is absent
+### LLS-BHV-NATSUMI-S3-002 — Ask a junior to give her partners reason to be glad she joined
 
-- **Trigger:** Tomari joins school idols as a minimizing/experimental participant.
-- **Observed response:** admits activity is not profitable but insists Tomari participate properly and become someone Kanon/Wien are glad joined.
+- **Trigger.** Tomari says she joined to investigate, with minimal time in the club.
+- **Observed response.** Concedes the activity does not earn money. Asks for real involvement that would make Kanon and company glad to have Tomari. Her distinctive `ですの` accompanies both the concession and the closing request (E461, 468).
 - **Evidence:** ~14:09–14:29.
 - **Confidence:** high locally.
 - **Revision state:** STRENGTHEN S2 value transition.
@@ -3148,21 +3150,21 @@ Natsumi’s questions, Sumire’s direction and Keke’s pledge of effort make p
 
 - **Trigger:** Kanon joins rival club while remaining physically nearby.
 - **Observed response:** strong protest and manipulation hypothesis; later direct live praise `かのん 最高デス～！`.
-- **Model implication:** founding-bond protectiveness and support for Kanon's enacted choice can coexist in unresolved tension.
+- **Model implication.** Keke can disagree with the choice of club and cheer Kanon by name. Her continuing position on the split is unresolved.
 - **Confidence:** high locally.
 - **Revision state:** NEW / OPEN.
 
 ### S3E02 behavioral endpoint
 
-> **S3E02 distinguishes objective failure from action-value collapse. Kanon can change the governing purpose after a metric fails without pretending the metric never mattered; Wien can interpret public resistance as a consequence of her own behavior and then recover non-instrumental enjoyment; Tomari can participate competently without changing her declared value model; Natsumi can insist on seriousness despite conceding the lack of profit; and Keke can cheer a route she still dislikes. Shared action therefore no longer implies shared belief or synchronized development.**
+> **Separate a forecast from an outcome.** Kanon can plan in numbers and call for action on another basis. Margarete can face the likely cost of previous conduct and enjoy singing. Tomari can perform without offering a conversion. Natsumi can ask for seriousness without agreement on returns. Keke can reject a separation and still cheer.
 
 ### S3E02 OPEN safeguards
 
 - Do not infer that the remote live ultimately achieved 10,000 positive evaluations; final qualification is not stated.
 - Do not treat Wien's `楽しい` line as rejection of rivalry, Vienna, or competition.
-- Do not promote the historical ~10:39/~11:55 Wien-huff candidates: both mixed-track intervals overlap explicitly subtitled Kanon laughter.
-- Do not reduce Tomari to greed; her private concern about Natsumi supplies a protective stake, while the full causal history remains OPEN.
-- Do not call the new club fully Kanon-decentered; distributed artifact authorship coexists with Kanon-dominant value interpretation.
+- E31 and E172 are different sounds. Do not assign an additional huff solely because of energy in the two intervals shared with Kanon’s laughter.
+- Keep the plain prediction of harm distinct from contempt as reported by Natsumi and protection as inferred by the observer.
+- Distinguish the distributed effort of making a live from the unresolved shares of composition and lyrics.
 - Do not treat Keke's endpoint praise as full approval of the organizational split.
 - Do not use S3E03+ to resolve Tomari, festival qualification, group naming, Vienna, or later membership state.
 
