@@ -1,25 +1,32 @@
 ---
 series: GBC
 artifact_type: behavioral_reconstruction_ledger
+scope: E01-E13
 analysis_generation: V2
 status: active_provisional
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4 and admitted first-pass AV comparisons"
+source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4, first-pass and December AV findings"
 materialization_authorized_at: checkpoint 2, E08 boundary
 physically_materialized_at: after checkpoint 3, E11 boundary
 bootstrap_evidence: canonical V2 E01-E11 readings and frozen E01-E04, E05-E08, and E09-E11 checkpoints
-mutable_state: "CP4 frozen, first-pass AV reconciliation active"
+mutable_state: "CP4 frozen, December decisions govern earlier affected rows"
+created: 2026-11-22
+updated: 2026-12-13
 update_pattern: append or revise after E12, E13, and the final checkpoint, retaining material revisions
 latest_frozen_checkpoint: CP4 / E13
-active_av_reconciliation: first-pass claim-level comparison
+active_av_reconciliation: December claim decisions and bounded residuals
 av_report: "08 Audits and Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md"
 ---
 
 # Behavioral reconstruction ledger
 
-The episode and section numbers below refer to the canonical V2 readings in [02 Sequential Readings](../02%20Sequential%20Readings/). Times use the episode clock. The three frozen checkpoints govern successive cross-episode states. This materialization routes their findings and the episode-local details that test them. No fresh audio or frame inspection is claimed here.
+Use the [December findings](#december-evidence-update) and [later corrections](#after-the-independent-synthesis) when reading earlier entries. The [AV record](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the decisions and their limits.
+
+**Current working record.** Some rules still need another test of the same person under comparable pressure. In particular the two branches of Tomo’s criticism survive. See the [portrait tests](../08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md#fidelity) before extending a rule.
+
+The episode and section numbers below refer to the canonical V2 readings in [02 Sequential Readings](../02%20Sequential%20Readings/). Times use the episode clock. The first three frozen checkpoints supplied the E11 starting state. The E12 and E13 entries and CP4 follow it. The original rows organize evidence already inspected for those readings. Later direct checks are identified in the linked decisions.
 
 The individual rules retain the identifiers and current formulations in frozen checkpoint 3 §16. The status column maps its strength and qualification to architecture §6.2. An inferred goal is marked separately from the observed action. Silence, missing trials and a limited sample carry no positive weight. The stable codes in the evidence column identify numbered sections of the episode reading.
 
@@ -38,7 +45,7 @@ The individual rules retain the identifiers and current formulations in frozen c
 | `MOMOKA-CP3-R01` · Momoka | Momoka uses short commands for production, presses Nina during stage fright and gives comparably short permission to preserve privacy. | Solve the particular craft or relationship problem. A shared anger motive is unsupported across these audiences. | E01 §7, E03 §7, E04 §7, E09 §16 | Rough/clipped speech is multifunctional across care, craft, teasing, fear, competition, pressure, and vulnerability. | Infer function from consequence/context, not surface alone. | stabilized · stabilized very strong |
 | `MOMOKA-CP3-R02` · Momoka | Momoka announces personal withdrawal and subsequently works on arrangement, soundcheck and stage strategy. | Make the work possible despite an unsettled professional self-assessment. Her response to commercial failure remains a prospective issue. | E07 §§4.11–4.13, E08 §§4.14–4.19, E11 §§4.2–4.4, 4.14 | Professional action can continue without a demonstrated verbal retraction of pessimistic professional self-belief. | Final response to adverse market evidence remains untested. | stabilized · stabilized strong |
 | `MOMOKA-CP3-R03` · Momoka | With Miura, Momoka credits current Diamond Dust's legitimacy and insists on pursuing her own music with the four. | Refuse the price of delegitimizing former collaborators while permitting rivalry. No affirmative forgiveness claim follows. | E05 §§4.7–4.9, E08 §§4.14, 4.19, E10 §§4.2–4.4, E11 §§4.12–4.14 | Rival legitimacy and competitive aggression can coexist. | Recognition does not imply aesthetic agreement or forgiveness. | stabilized · stabilized very strong |
-| `MOMOKA-CP3-R04` · Momoka/Nina | Momoka commissions Nina's words, yet participates in changing the apartment lock to require a family conversation. | Seek something Nina herself authors and confront evasion in a different domain. The second intervention carries a coercive cost. | E08 §§4.15–4.19, E10 §§4.5, 4.10–4.12, E11 §4.17 | Projection correction permits recognition of Nina as distinct author, but directive/coercive care remains possible for other reasons. | E10 lockout is binding counterexample to perfect noninterference. | stabilized · stabilized strong |
+| `MOMOKA-CP3-R04` · Momoka/Nina | Momoka commissions Nina's words, yet makes entry to her own home conditional on Nina meeting Muneo (E10 09:27–31, V10-01). | Seek something Nina herself authors and confront evasion in a different domain. The second intervention carries a coercive cost. | E08 §§4.15–4.19, E10 §§4.5, 4.10–4.12, E11 §4.17 | Projection correction permits recognition of Nina as distinct author, but directive/coercive care remains possible for other reasons. | The condition undercuts perfect noninterference. Withdraw the CP3 attribution of Nina’s changed lock. | stabilized · stabilized strong |
 | `MOMOKA-CP3-R05` · Momoka | Momoka accepts suggestions on arrangement and removes her own part. She credits Nina's words before calling the song theirs. | Make the ensemble work cohere and acknowledge another contributor's jurisdiction. Equal credits are unproved. | E03 §§4.3–4.6, E10 §4.5, E11 §§4.2, 4.17 | Shared authorship is differentiated: other contributors can alter/own the work without equal role identity. | Momoka retains substantial composition/arrangement authority. | stabilized · stabilized very strong |
 | `MOMOKA-CP3-R06` · Momoka | An attempted farewell through a guitar, withdrawal from a group and subtraction from an arrangement have different consequences and audiences. | Possible aims include closure, release of others and an improved texture. No general avoided state is warranted. | E01 §§4.8–4.10, E07 §4.11, E11 §4.2 | Relinquishment is motive-plural and cannot be globally reduced to self-erasure. | Scene-specific self-erasure remains possible. | stabilized · stabilized negative constraint |
 | `MOMOKA-CP3-R07` · Momoka | Momoka engages with the sound of five musicians and offers specific procedural direction at soundcheck. | Hear whether this work can function. The rehearsal offers a test that abstract argument cannot isolate. | E04 §4.3, E06 §§4.12–4.15, E11 §§4.2, 4.14 | Concrete musical objects and procedures reliably activate engagement even when abstract future-belief remains unstable. | Relative superiority over every abstract demand is not perfectly isolated. | stabilized · stabilized strong |
@@ -62,7 +69,7 @@ The individual rules retain the identifiers and current formulations in frozen c
 | `ENSEMBLE-CP3-R01` · five-person band | Musicians disagree at rehearsal, survive threatened departures, correct technique and still work together. | Keep collaboration possible across criticism. A negative market outcome presents a different stressor. | E03 §§4.8–4.12, E07 §§4.7–4.11, E09 §§4.20–4.21, E11 §4.2 | Durability is increasingly measured by correction + continued participation rather than low disagreement. | Final adverse professional stress remains untested. | stabilized · stabilized very strong |
 | `ENSEMBLE-CP3-R02` · five-person band | Different answers to why they play precede a shared performance. | Share the work without requiring five identical motives. Private reasons may differ from those spoken. | E06 §§4.10–4.15, E11 §§4.8, 4.17–4.21 | Different reasons for music can coexist inside one shared work without worldview convergence. | Not every member's motive is equally verbalized. | stabilized · stabilized strong |
 | `ENSEMBLE-CP3-R03` · five-person band | Subaru designs a decision, Tomo diagnoses a technical fault, Rupa challenges Tomo's measure, and Momoka changes an arrangement. | Address the problem through different competencies. Correction is distributed unevenly by domain. | E06 §§4.12–4.15, E09 §§4.8–4.16, E11 §4.2 | Corrective/social functions are distributed rather than owned by one mediator. | Distribution remains domain-sensitive. | stabilized · stabilized strong |
-| `ENSEMBLE-CP3-R04` · found family | The band puts pressure on Nina to meet her father, waits through the visit and welcomes her return. | Sustain relationships outside the band as well as membership within it. Intrusive means remain part of the evidence. | E10 §§4.10–4.12, 4.17, 4.26–4.27 | Band belonging can support rather than replace biological-family relationship and temporary absence. | This does not guarantee all external relationships are safe or reparable. | stabilized · stabilized strong |
+| `ENSEMBLE-CP3-R04` · found family | The others offer different routes, from Subaru’s offer of a night to Momoka’s condition on returning to her house (E10 07:00 and 09:28, V10-01). They wait through the visit and welcome Nina back. | Sustain relationships outside the band as well as membership within it. Intrusive means remain part of the evidence. | E10 §§4.10–4.12, 4.17, 4.26–4.27 | Band belonging can support rather than replace biological-family relationship and temporary absence. | This does not guarantee all external relationships are safe or reparable. | stabilized · stabilized strong |
 | `RELATION-CP3-R01` · Nina/Momoka | Nina chooses Momoka after learning the old band's rupture and later asks to contribute; Momoka requests Nina's writing. | Sustain attachment while recognizing independent authorship. Each retains ways to make claims on the other's choices. | E05 §§4.7–4.8, E08 §§4.15–4.21, E09 §4.9, E10 §§4.5, 4.10, E11 §4.17 | Attachment survives deidealization and increasingly supports differentiated authorship. | Control and asymmetry remain active. | stabilized · stabilized strong |
 | `RELATION-CP3-R02` · Nina/Momoka | Nina names the E08 declaration as a confession. Momoka's response and later collaboration provide no mutually negotiated status. | Nina makes affection explicit. Inferring reciprocal private intention from Momoka's expression exceeds the record. | E08 §4.21, E11 §§4.17, 4.22 | Romance coding and Nina's confession are strong; conventional mutual couple status remains unestablished through E11. | Later reciprocal social evidence could revise. | stabilized · stabilized category boundary |
 | `RELATION-CP3-R03` · Tomo/Rupa | Rupa helps Tomo measure another person's effort. Tomo answers a discussion of loss with present attachment. | Preserve reachability for each other. A wish for reunion with a third person cannot be transferred from one partner to the other. | E06 §§4.10–4.13, E09 §§4.17–4.20, E11 §§4.6–4.7 | Pair is reciprocal with asymmetric competencies; reachability and presence are central new dimensions. | Do not infer desired reconciliation with third parties. | stabilized · stabilized strong |
@@ -108,3 +115,37 @@ These updates apply to the earlier entries wherever they identify the same scene
 | Nina’s response to bodily confrontation, E08 | The food-court collar grab, raised fist, flinch and withdrawal form a different action from the later loading-area slap. At the roadway Nina spreads her arms before the vehicle turns. An eight-second horn occurs later at the steering wheel. GBC-AV-E08-01, GBC-AV-E08-03, GBC-AV-E08-05. | Judge the threat, actual contact and later intervention separately. Speed, exact motivation and general willingness to take similar risks remain open. |
 | Family encounter and chosen disclosure, E10–E11 | Yasue visits the restaurant while Tomo and Rupa are there. Nina’s father appears outside separately at 06:06.3–06:11.7. Subaru reports writing to Tendo. The visible incoming E11 message is Tendo’s audition communication. GBC-AV-E10-08, GBC-AV-E11-03. | Revise the circumstance for Nina’s father-directed fear. Subaru’s chosen timing survives. Approval by Tendo does not follow from the inbox or her presence. |
 | Nina and Hina in E13 | Two schoolgirls share earphones. The four current rivals later watch the show. The images strengthen the claim that Nina recognizes another listener’s history with the song. GBC-AV-E13-03. | Recognition and attendance do not establish Hina’s private intention. |
+
+## December evidence update
+
+The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the Blu-ray times, scope and exclusions for the Q numbers below. This update governs conflicting earlier entries.
+
+**Nina and Subaru.** Q01-01 and Q04-02 separate completing a request from eliciting an action. Nina can sustain an appeal through its demand. In E04 she need only say Subaru’s name. The first chuckle precedes the reveal. It would be unsafe to predict that Nina always wins by outlasting a refusal, or that Subaru can fake any distress without feeling it.
+
+**Rupa and Tomo.** Q07-02 revises the public correction above. Give Rupa both phrases, including the impatient first one. A polite form can stop Nina in public and leave her room to start singing. The E09 test of TOMO-CP3-R01 now rests on different evidence. Rupa elicits the goal and Tomo attacks after a long pause (Q09-01). When Tomo calls the song dull, she addresses Momoka and gets agreement (Q09-02). These cases distinguish refusing an approach from refusing a future.
+
+**Hina and Momoka.** Q12-04 belongs to Nina’s estimate of a particular former friend. Q13-02 permits testing Hina’s reported offer alongside the sound of her public success. Q13-04 establishes who accepts liability and who offers a conditional future. Neither the offer nor continuing music settles the speaker’s private motives. Q13-06 preserves three distinct theories of what a rival can do for Nina.
+
+### E09 attribution erratum
+
+TOMO-CP3-R04 and CP2 P21 retain support from the E09 walk and E11’s rehearsal. Remove the supposed present-band test at E09 12:29–40. The remembered objection from a departing member explains the risk of criticizing again. Rupa is interrupted there. Her later appeal to evidence of practice is independent. See [GBC-AV-S09-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md).
+
+**RUPA-CP3-R03/04 and Tomo.** At E10 08:42–44 Rupa appears to return her E07 criticism against herself. Allow self-directed humor even after a grave disclosure. Remove this example from Tomo’s abrasive responses. Her work on travel arrangements and the lyric exchange have independent support. See [S10-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#the-speaker-after-the-missed-call).
+
+**E05 commercial decisions.** [S05-01/02](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets) corrects E05 §§4.2, 4.4, 12.3 and 13. Nina recalibrates too far from a gift to an ultimatum. It is Subaru who performs a possible fiction for a buyer. Keep the CP1 P08 overapplication without treating this as a lie by Nina. Momoka herself requests the limit on publicity.
+
+## After the independent synthesis
+
+| Occasion | Earlier model at risk | Rule that survives the test |
+|---|---|---|
+| E02 21:45, E04 08:44, E05 17:24 | A comic resolution makes the harm mutual and easily dismissed. | T16. Nina’s fist and glass have a target. Subaru’s foot and elbow do too. Record a return to work separately from a claim about resentment. |
+| E08 06:02, E09 00:33–01:05 | Rupa expects an argument to be safe, so Tomo feels safe speaking. | T04 and T12. Tomo expects another ending and the old departure messages interrupt her answer to Rupa. An available turn may be difficult to use. |
+| E10 03:11–04:33 | A senior protects the singer’s creativity by hiding professional pressure. | Reject. T17 shows Nina taking up the challenge before Momoka’s commission. The same woman will restrict Nina’s options about returning home. Keep the two decisions distinct. |
+| E10 school and family | A defense proves a complete reversal by the father. | T15. He contests the school’s responsibility after defending his own management of Nina. The date on the letter cannot time his advocacy. |
+| E01 and E11, E08 and E11 | Protest predicts refusal to collaborate or permanent severance. | T01 and T02. Kyoko checks on Nina and later renews the invitation. Nana pairs survival with a promise to remember. See P15 and P16. |
+
+Ordinary controls matter. Nina’s soft vegetables, Subaru’s opposite preference and Tomo’s quick agreement with Nina in a kitchen limit generalization from professional conflict (T13).
+
+**Validation correction · [E10, V10-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#a-correction-from-validation).** Apply to MOMOKA-CP3-R04, NINA-CP3-R10 and ENSEMBLE-CP3-R04. Earlier claims that Momoka or the group had Nina’s lock changed are withdrawn. Separate the offer of a night, failure of a key, refusal of shelter, journey and return of the apartment key. A rule about pressure through care survives. Its strongest alleged instance fails.
+
+[AV findings T01–T17](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) · [Comparison and reasons](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) · [Further analysis](../06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md)

@@ -4,20 +4,22 @@ artifact_type: longitudinal_ledger
 scope: "Visual form and direction; E01–E13"
 analysis_generation: V2
 status: canonical
-source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4 and admitted first-pass AV comparisons"
+source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4, first-pass and December AV findings"
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 materialization_authorized_at: CP2 / E08
 first_materialized_at: CP3 / E11
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 latest_frozen_checkpoint: CP4 / E13
-active_av_reconciliation: first-pass claim-level comparison
+active_av_reconciliation: December claim decisions and bounded residuals
 av_report: "08 Audits and Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md"
 ---
 
 # Visual form and direction
+
+Use the [December findings](#december-evidence-update) and [later corrections](#after-the-independent-synthesis) when reading earlier entries. The [AV record](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the decisions and their limits.
 
 The entries below were first assembled at the E11 boundary from all eleven episode readings and the E01–E04, E05–E08 and E09–E11 checkpoints. CP2 authorized the ledger. CP3 supplies its initial reconciled state. Each route identifies the episode-local section that supports the entry. Later observations append to this mutable history.
 
@@ -59,3 +61,34 @@ These updates apply to the earlier entries wherever they identify the same scene
 | E08, bodily and sonic transitions | The bystanders witness a collar grab, flinch and withdrawal in the food court. The slap occurs later in a loading area. The road confrontation and sustained horn have separate timings. An apparent continuous hand movement on a dashboard is followed by the louder cabin mix. Each of these sequences has a different relation to an utterance. Q7’s manual cuts also exclude lighting flares that a detector labels as candidates. GBC-AV-E08-01, GBC-AV-E08-03, GBC-AV-E08-04, GBC-AV-E08-05, GBC-AV-E08-10. |
 | E10–E11, text inside shots | A stamped school apology and handwritten reflection format are different objects. The visible E10 lyric page is a multistanza working text. In E11 a certificate is visibly burning. The student category and gold prize are legible, while the pictured flame covers parts of the name. The festival cuts into a stage orbit at about 22:40.526. Later changes of angle and flashing lights do not each require a new cut. GBC-AV-E10-02, GBC-AV-E10-03, GBC-AV-E11-04, GBC-AV-E11-09. |
 | E13, title and two graphic resolutions | A **white title first overlays the performing stage** around 22:10.250–22:10.500, visible by 22:11.250. The red logo on the white graphic field arrives between 22:15.000 and 22:15.250, consistent with frame 1346. Stage action and credit typography therefore overlap before the field changes. The late illustrated cigarette sequence (23:05.000–23:05.780) supports a deferral inside a panel. The smoking van inset (23:09.900–23:10.150) supports an illustrated incident while the main vehicle continues. A shared phone yields to a portrait/player at the end. Neither the credit imagery nor its repetition in E12 supplies a dated chronological postscript. GBC-AV-E13-04, GBC-AV-E13-05. GBC-LOCAL-13-01, GBC-LOCAL-13-02. |
+
+## December evidence update
+
+The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the Blu-ray times, scope and exclusions for the Q numbers below. This update governs conflicting earlier entries.
+
+**Bodies and sound.** Q04-02 places the chuckle under the bowed head. Q08-01 shows a held and lowered fist. Q08-03 puts Nina’s hand on Momoka’s before silence. Q11-02 resolves the shared grip and the two background comments. Q11-03 places the vocal tail across the red cut. Q12-04 preserves cuts in the voting order. Q12-06 gives first contact at 19:30.461. Q12-07 separates the small display, eye, enlargement and musical cutoff.
+
+**The closing argument.** Q13-01 distinguishes an eye cut with a delayed impact from a direct cut to the shrine. Q13-03/04 separate a qualification, an embrace, a corporate bow and an individual apology. Q13-07 places the microphone accident after the first thanks. Q13-08 and Q13-09 separate white lettering, the red transition and a reused graphic sequence. The ending study times the moving overlays and held panels against E12. A panel replacement does not supply missing movement inside an event.
+
+### E09 attribution erratum
+
+E09 12:25–12:55, frames 683, 686, 689, 695, 705, 711 and 715. The effaced drummer leaves. The bass player, keyboardist and effaced guitarist remain. Rupa opens her mouth on a short attempted intervention. She is a listener during the attack on Tomo’s standard. Preserve the color and costume break into the present. The old players’ obscured faces convey a point of view and limit lip attribution. See [GBC-AV-S09-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md).
+
+**Two listeners mistaken for speakers.** In E05 a reaction shot of Hayashi carries Momoka’s voice. Later a wide classroom gives way to the exterior of Tokyo Dome City Hall. The classmate has left the exchange before Subaru demonstrates a sales pitch. See [S05-01/02](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets).
+
+**E11, the gate and the award.** Frames 1306–1313 associate a keyboard player, fire and a prize. Frames 1386–1400 cover the later entrance, a woman with note and bow jewelry, the Iseris, graves and Tendo. The ordering and design favor Tomo’s mother at the gate. The woman in E07 frame 609 lacks the detail to make a facial identification. See [GBC-AV-S11-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#the-woman-at-the-festival-entrance) for the two times and the limit on continuity.
+
+## After the independent synthesis
+
+| Look again | What the later test changes |
+|---|---|
+| E01 22:02, E03 19:11, E05 05:59 | T01 and T14. Two guitarists occupy the street picture. Two different cards are in Rupa’s hands. A later cut substitutes notes and a ticket for a view of the exchange. |
+| E02 21:45.97, E04 08:44.76 and 08:45.16, E05 17:24–27 | T16. Contact in two inserts and an implied soaking. A wide reaction alone would miss the hand or foot. |
+| E08 19:56 and 21:21, E10 03:11–04:11 | T03, T12 and T17. Rin speaks over two other women. The passenger probably moves the dial. The voice over Miura’s business card belongs to Momoka. |
+| E10 13:16 and 13:48, E12 02:40 and 08:49 | T11, T13 and T15. The angle controls which words can be recovered in an apology, a profile and a working text. Each records a particular act of presentation. |
+| E13 01:17, 05:39, 16:22, 16:40 and 17:44 | T06, T13 and T15. The lamp’s uneven rim is visible. Shirts and cards testify to kinds of support that a head count misses. |
+| E13 21:05, 21:29–41, 21:54 and 23:39–41 | T05, T06, T09 and T10. An undated family image, four strokes followed by five faces, the distance on the balcony, then a cover still visible after the sound stops. |
+
+**Validation correction · [E10, V10-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#a-correction-from-validation).** At 07:46–56 the exterior door, restaurant sign and close view of the caller provide no reverse shot of a listener. At 09:27–34 guitar, disc shelves, sofa and seated addressee locate Momoka’s condition in another room. At 19:24–33 the return of the apartment key has a reverse to the family. Provenance of the returned object is more securely shown than agency over the changed lock.
+
+[AV findings T01–T17](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) · [Comparison and reasons](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) · [Further analysis](../04%20Specialist%20Synthesis/GBC_VISUAL_DIRECTION_CG_ACTING_AND_PERFORMANCE_FORM.md)
