@@ -22,6 +22,8 @@ av_report: "08 Audits and Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md"
 
 The 84 IDs and historical formulations come from the [V2 revision baseline](../01%20Source%20Lock%20and%20Inventory/GBC_V1_BASELINE_AND_REVISION_TARGETS.md). Each entered the reread as OPEN. The E11 boundary below incorporates the V2 episode adjudications and three frozen checkpoints. It records the latest explicit decision for each ID. A checkpoint’s silence carries forward the last decision. An untouched target retains its baseline test.
 
+**Current decisions.** Use the [complete crosswalk](../06%20Evidence%20and%20Indexes/GBC_V1_V2_CROSSWALK.md) or the last section of this ledger for all 84 outcomes after CP4. The earlier column is a historical boundary.
+
 The status column uses the first decision verb in the latest recorded assessment. The notes give the original status wording in episode and checkpoint order, including secondary verbs, scope limits and cases with no change. The evidence route links to the deciding entry at the fixed materialization revision. The canonical reading or checkpoint provides the underlying scene and modality references.
 
 [E01]: ../02%20Sequential%20Readings/GBC_E01_DEEP_READING.md
@@ -222,3 +224,17 @@ These are retrospective amendments to the named claims. The original checkpoint 
 ### E09 attribution erratum
 
 C049 and C051 REVISE the basis at E09 §4.11. Remove the plain correction from Rupa. For reciprocity keep the walk and E11 06:35–07:17. For pressure inside polite speech use E06 §4.7 and E07 Q07-02. For CP2 P21 separate the remembered rupture from the new group testing a disagreement in E11 §4.2. CP3’s historical count stands. See [GBC-AV-S09-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md).
+
+**E05 correction for C008, C014, C030, C035–37.** [S05-01/02](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets) places the publicity request with Momoka and the suggested campaign with Subaru. The quota and hidden subsidy remain. Remove the supposed lie by Nina as evidence of emerging tactical skill. She is the critic of a friend’s imagined sales tactic.
+
+## Retrospective disposition after CP4
+
+The [complete crosswalk](../06%20Evidence%20and%20Indexes/GBC_V1_V2_CROSSWALK.md) owns the side-by-side lookup. It includes the preserved V1 language, a historical lead and the decisive V2 evidence for each ID. The sets below are the final state of this ledger at the TV boundary. They supersede the E11 status column for present use. Component uncertainties stay attached to their claims.
+
+- **STRENGTHEN (45)** C001, C002, C003, C004, C005, C006, C008, C009, C011, C013, C014, C017, C022, C023, C025, C026, C027, C029, C030, C032, C033, C034, C035, C036, C039, C040, C042, C043, C045, C046, C049, C051, C055, C057, C058, C059, C063, C065, C066, C068, C069, C070, C071, C080, C084.
+- **PRESERVE (7)** C007, C018, C047, C050, C060, C074, C081.
+- **REVISE (27)** C010, C012, C015, C016, C020, C021, C024, C028, C031, C037, C041, C044, C048, C052, C053, C056, C061, C062, C064, C067, C072, C073, C075, C077, C078, C079, C083.
+- **DOWNGRADE (2)** C019, C038.
+- **OPEN (3)** C054, C076, C082.
+
+No whole baseline target is discarded. Three historical attributions or sequences are specifically rejected. At E12 07:51 Momoka has the title idea and at 13:34–43 Nina assesses Hina. At E11 23:01 the gate cuts to the Iseris, with the possible mother figure and the burning award nearly a minute apart (S11-01). The ED cannot confirm a lasting change in the father’s habits. Its sequence of drawings in frame 1357 does, however, strongly support Rupa displacing Nina from the passenger seat. The ledger’s E12 and E13 sections record intermediate verdicts. In particular C005 and C071 strengthen at the full boundary with the measures separated. C015 remains revised even after Q12-05 because the experiment is audible and the fate of that figure remains open.

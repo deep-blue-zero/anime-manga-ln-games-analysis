@@ -104,3 +104,9 @@ The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCI
 ### E09 attribution erratum
 
 The E09 §4.11 row above conflates two voices and two periods. Assign the objection about 智の物差し to the former band’s drummer, with the caveat that her face is obscured. Rupa begins あの and is silenced. Withdraw that example of plain rebuke from Rupa’s register. Use E09 19:24–20:50 for her own framing of commitment and Q11-04 for a familiar plain reply. See [GBC-AV-S09-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md).
+
+### E10 after the family story
+
+[S10-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#the-speaker-after-the-missed-call) corrects E10 §§4.11, 8.2 and 19.5. At 08:42.34 hear 自分語りはうざいですよね from Rupa, strongly supported by continuity and the wide view. The politeness audible after うざい is missing in the selected cue. Her mask limits visual attribution. Compare the divided phrasing addressed to Nina in E07 and the later request to Rupa at E13 19:10–14.
+
+**E05 sellers.** [S05-01/02](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets) separates Hayashi’s はい、チケット from Momoka’s publicity restriction. At 08:11–29 Subaru comments on Nina’s extreme answer and demonstrates a persuasive pitch after the location changes. Nina’s 嘘つき gets Subaru’s emphatic 努力. The classmate’s turn ended in the classroom.

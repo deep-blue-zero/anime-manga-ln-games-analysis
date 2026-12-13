@@ -71,3 +71,7 @@ The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCI
 ### E09 attribution erratum
 
 E09 12:25–12:55, frames 683, 686, 689, 695, 705, 711 and 715. The effaced drummer leaves. The bass player, keyboardist and effaced guitarist remain. Rupa opens her mouth on a short attempted intervention. She is a listener during the attack on Tomo’s standard. Preserve the color and costume break into the present. The old players’ obscured faces convey a point of view and limit lip attribution. See [GBC-AV-S09-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md).
+
+**Two listeners mistaken for speakers.** In E05 a reaction shot of Hayashi carries Momoka’s voice. Later a wide classroom gives way to the exterior of Tokyo Dome City Hall. The classmate has left the exchange before Subaru demonstrates a sales pitch. See [S05-01/02](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets).
+
+**E11, the gate and the award.** Frames 1306–1313 associate a keyboard player, fire and a prize. Frames 1386–1400 cover the later entrance, a woman with note and bow jewelry, the Iseris, graves and Tendo. The ordering and design favor Tomo’s mother at the gate. The woman in E07 frame 609 lacks the detail to make a facial identification. See [GBC-AV-S11-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#the-woman-at-the-festival-entrance) for the two times and the limit on continuity.

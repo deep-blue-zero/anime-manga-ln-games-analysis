@@ -96,3 +96,9 @@ In the Tomo–Rupa row withdraw the plain contradiction derived from E09 §4.11.
 ### Hina’s first question
 
 At E13 00:04–00:34 the remembered Hina asks about Nina’s intention. She offers a different explanation of the glance. The opening reading’s reference to asking what was said goes beyond the exchange. Treat this as disagreement about how much can be inferred, alongside an independent warning about the risk of acting. See [GBC-AV-S13-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md).
+
+**Rupa and Nina, E07 21:20–25 → E10 08:42–44 → E13 19:10–14.** Calling personal narrative tiresome on stage, acknowledging the risk in her own story and being consulted by name make a history for the pair. [S10-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#the-speaker-after-the-missed-call) withdraws the inference that Tomo deflates Rupa here. The masked body and the sound favor a self-directed aside.
+
+**Subaru and Nina, E05 08:11–29.** Subaru performs a hypothetical pitch. Nina objects to its dishonesty. Subaru calls it effort. Compare their later teasing about lies in E11. The earlier performance is for Nina and does not show Nina deceiving a customer. See [S05-01/02](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets).
+
+**Tomo and family.** At E11 22:59.75–23:01 the likely mother figure is at the entrance. Context in the sequence of relations makes this plausible. Tomo is never shown seeing her there. The encounter in E07, Tomo’s refusal of family contact in E09 and Rupa’s hope in E11 all retain their different sources. See [GBC-AV-S11-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#the-woman-at-the-festival-entrance).

@@ -1260,3 +1260,37 @@ All paths below are relative to the private Gemini v1 run root. Each byte length
 | E11 | aa77d88e2bb3f9dd0353394261c2816386f497e8a0f56d89ec2f64cc5f590ea4 |
 | E12 | 7e06c0bd57c76c6565a7c5b288a48971671243ec17a2e20f6efffa98b54c315f |
 | E13 | a7164b9a736d2d69d3b1e58b302f96d46329d98664dedc2c53da60d4fe2d5057 |
+
+## The speaker after the missed call
+
+### GBC-AV-S10-01 · REVISE
+
+**E10 08:31–08:48.5, especially 08:42.34–08:44.** The E10 reading §§4.11, 8.2 and 19.5 and the first retrospective Rupa draft took the line following the family story as an interruption by Tomo. Q10-01 stops at 08:42, immediately before that utterance. The selected Japanese cue gives 自分語りはうざいよね. The passage matching it in the supplied AT-X captions at 08:51.664 has 自分語りは うざいですよね without a fresh name. The extra です matters because E07’s two corrections have since been assigned to Rupa.
+
+**Primary test.** Checked the Japanese cue and the aligned Japanese program sound and picture from the same episode, using a short 23.976 fps viewing derivative starting at 08:31. Heard the whole exchange through 08:48.5 and replayed 08:41.5–46.5 with picture samples at two per second. The short final clause of Rupa’s account and her observation about time have a light, measured, slightly airy sound. After a beat the same voice returns, a little brighter, and the end is audibly ですよね. The foreground figure in the green cap is Rupa. She remains facing Nina across the counter through the line, slightly inclines, then turns away. The picture goes from her masked close-up to a wide view. Nina remains at the ticket. No matching cut to Tomo speaking. There is a gap before a different scene and Nina’s next question.
+
+**Decision.** Strong for Rupa, high for the polite wording. The mask prevents direct confirmation by mouth. The voice, address, response timing, AT-X wording and speaker’s position together outweigh the earlier inference from the blunt sentiment. Treat this as a return to her own E07 rebuke after telling a personal story herself. Humor, self-consciousness and making it easier for Nina to decline remain possible. Drop the specific claim of Tomo interrupting or protecting Rupa here. Preserve Tomo’s practical support and separate comments on writing. At E13 19:10–14 Nina asks Rupa for leave to tell a personal story. This sequence gives the phrase three different functions. This focused correction is additional to the original 49 IDs.
+
+## Who sells the tickets
+
+Two short source checks arose from conflicting assignments of commercial agency. The locked Japanese dialogue cues and matching program picture and sound were checked in aligned, 23.976 fps viewing derivatives of the same E05. AT-X names anchor adjacent turns. The intervening turns still have to be attributed. These checks are additional to the original question register.
+
+### GBC-AV-S05-01 · REVISE
+
+**03:43–03:57.4, E05 §4.2.** The reading credits the venue operator with both the tickets and the ban on advertising Momoka’s former affiliation. In the replay, Hayashi hands over the tickets at 03:45.76. The voice changes at あと around 03:47.8. The next two phrases are in Momoka’s voice. She cites starting a new band with the other two. Hayashi’s thumbs-up and little laugh are responses. The cut to Hayashi is under the end of Momoka’s utterance. Compare his apology and account of warning staff at 19:37–45. Checked the exchange aurally and with approximately 0.8 picture samples per second. High confidence. Momoka requests the restriction. The resulting publicity defeats an explicit preference of the performer. His response does not verify what instructions he gave his staff.
+
+### GBC-AV-S05-02 · REJECT
+
+**08:01–08:29.7, E05 §4.4, §§7, 12.3, 13.3, 13.9, behavioral table and V1 comparison.** Withdraw the story in which Nina invents a campaign and her classmate calls her a liar. In the classroom Nina quotes ¥7,500 for three and says the customer need not buy if she dislikes it. Subaru’s assessment of Nina as extreme crosses the transition to the Tokyo Dome City Hall exterior. Nina asks what she should do. Subaru acts out a sales pitch involving the end of a giveaway and ¥2,500 instead of ¥3,000. Nina answers 嘘つき. Subaru answers 努力. Her animated face and hands, then the closer two-shot and her fist at her chest, match the changes of voice and the emphatic end of the demonstration. Checked sound throughout and two overlapping windows of picture at 0.6 and 0.8 samples per second. High confidence. The potential buyer is absent during this exchange. There is no executed discount, independently attested regular price of ¥3,000 or demonstrated sale to those three people.
+
+Preserve CP1 P07/P08’s evidence of taking on work and overapplying a newly understood cost. Narrow the CP2 basis for that overapplication to Nina’s actual ultimatum. The false explanation belongs to Subaru modeling persuasion, useful to C035–37. Neither the old V1 interpretation nor its repetition in an early V2 passage provides a second witness for Nina’s supposed lie.
+
+## The woman at the festival entrance
+
+### GBC-AV-S11-01 · REVISE
+
+**V1 C044 and C065.** The late V1 E11 supplement, especially the passage beginning at line 2667 in the archive, places a likely relative at the entrance and links her to the next images. Compare the retained pictures themselves. This is a new restricted comparison of E07 sheet 19 and E11 sheets 44, 47 and 48, with individual frames E07 603 and 609 and E11 1389 at source size. The older certificate check, GBC-AV-E11-04, is separate.
+
+**Order.** The keyboard player, a burning award and a younger figure with a trophy are associated at E11 22:06.940–22:10.788, frames 1306–1313. Much later come Diamond Dust, an entrance signed BAYCAMP and 入口 at 22:59.753, then a woman singled out at 23:00.421–23:00.734, frames 1386–1389. **The next retained image is the Iseri household**, 1390 at 23:01.046, followed by a closer view, graves and the separate white-haired Tendo (1392–1400). The editing does not place the burning award immediately after the gate.
+
+**Identification.** The woman has reddish eyes, waved hair, a musical-note earring and a bow pendant. The design recalls Tomo’s eyes and repeated hair bows. In E07 11:20.000, frame 609, Tomo looks through the opening at her mother and a man. Long wavy hair is visible but the adults are drawn with little detail and there is no full face to match. The E11 serial arrangement of the other four members’ attachments is the best evidence. With Diamond Dust, the Iseris, loss and Tendo around her, the woman most plausibly belongs to Tomo’s story. Treat the mother identification as a supported inference, moderate confidence. Even on that reading the image does not establish whom she has spoken to, whether she enters, whether Tomo knows or how either would answer an approach. No independent portrait or reconciliation follows. This ruling is outside the original 49 questions.

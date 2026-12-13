@@ -43,7 +43,13 @@ The [December listening decisions](08%20Audits%20and%20Manifests/GBC_INDEPENDENT
 
 The independent first pass adjudicated 53 existing claim components (18 PRESERVE, 26 STRENGTHEN, 5 REVISE, 1 DOWNGRADE, 1 REJECT, 2 OPEN), accepts 10 new observations and holds one new grouped attribution disputed. Three unsuccessful matches received no transition. All 13 episodes had meaningful, bounded evidence comparisons. E08–E11 also had separable blind diagnostic notes. The other nine lacked equivalent verbal observation logs.
 
+The [E05 ticket rulings](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets) place the publicity request with Momoka and the imaginary sales campaign with Subaru. Nina calls the pitch a lie. They govern over E05’s contrary claims.
+
 The [E09 speaker erratum](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#portrait-stage-source-correction) governs over E09 §4.11 and CP3. A former bandmate objects to measuring everyone by Tomo’s standard. Rupa attempts to intervene. Her own argument about seriousness comes later on the walk.
+
+The [E10 correction](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#the-speaker-after-the-missed-call) favors Rupa taking her own E07 rebuke back on herself at 08:42. She retains です. Withdraw the earlier inference of Tomo interrupting Rupa.
+
+The [E11 festival entrance](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#the-woman-at-the-festival-entrance) probably shows Tomo’s mother. The cut is to the Iseri family. The burning prize appears earlier. No exchange or reconciliation with Tomo is shown.
 
 Use the E10 erratum wherever earlier text or checkpoints place Nina’s father at work. Her mother visits the restaurant; Nina sees her father separately outside. The E10 phone shows a titled draft. E07’s individual corrective speaker, E08’s distinction between cabin playback and spoken assent, E11’s two email directions, and the E13 two-stage title transition have distinct rulings in the report and applicable ledgers.
 

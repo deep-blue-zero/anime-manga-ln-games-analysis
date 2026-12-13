@@ -123,3 +123,7 @@ The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCI
 ### E09 attribution erratum
 
 TOMO-CP3-R04 and CP2 P21 retain support from the E09 walk and E11’s rehearsal. Remove the supposed present-band test at E09 12:29–40. The remembered objection from a departing member explains the risk of criticizing again. Rupa is interrupted there. Her later appeal to evidence of practice is independent. See [GBC-AV-S09-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md).
+
+**RUPA-CP3-R03/04 and Tomo.** At E10 08:42–44 Rupa appears to return her E07 criticism against herself. Allow self-directed humor even after a grave disclosure. Remove this example from Tomo’s abrasive responses. Her work on travel arrangements and the lyric exchange have independent support. See [S10-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#the-speaker-after-the-missed-call).
+
+**E05 commercial decisions.** [S05-01/02](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets) corrects E05 §§4.2, 4.4, 12.3 and 13. Nina recalibrates too far from a gift to an ultimatum. It is Subaru who performs a possible fiction for a buyer. Keep the CP1 P08 overapplication without treating this as a lie by Nina. Momoka herself requests the limit on publicity.
