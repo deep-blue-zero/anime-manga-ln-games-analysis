@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 342; `STALE` 16; `SUPERSEDED` 55
+- Recorded totals: `CANDIDATE` 344; `STALE` 15; `SUPERSEDED` 56
 
 ## Namespaces
 
@@ -35,7 +35,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`genshin-impact`](reconstruction_index/genshin-impact.md) | 1 | 1 |
 | [`girls-band-cry`](reconstruction_index/girls-band-cry.md) | 1 | 1 |
 | [`harmony`](reconstruction_index/harmony.md) | 1 | 1 |
-| [`idoly-pride`](reconstruction_index/idoly-pride.md) | 3 | 3 |
+| [`idoly-pride`](reconstruction_index/idoly-pride.md) | 4 | 4 |
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
 | [`konosuba`](reconstruction_index/konosuba.md) | 63 | 63 |
@@ -52,7 +52,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`peach-girl`](reconstruction_index/peach-girl.md) | 6 | 7 |
 | [`project-sekai`](reconstruction_index/project-sekai.md) | 9 | 10 |
 | [`psycho-pass`](reconstruction_index/psycho-pass.md) | 3 | 3 |
-| [`re-zero`](reconstruction_index/re-zero.md) | 21 | 26 |
+| [`re-zero`](reconstruction_index/re-zero.md) | 21 | 27 |
 | [`rent-a-girlfriend`](reconstruction_index/rent-a-girlfriend.md) | 3 | 3 |
 | [`sayonara-lara`](reconstruction_index/sayonara-lara.md) | 4 | 4 |
 | [`shiboyugi`](reconstruction_index/shiboyugi.md) | 10 | 10 |
@@ -140,6 +140,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `harmony:tuan-kirie@original-novel` | [`harmony-tuan-kirie-comparative-20261022-01`](reconstruction_index/harmony.md#harmony-tuan-kirie-comparative-20261022-01) | `CANDIDATE` | `E` | `1ac5215d216de2451fd3cf0ed667d90ad9df7cde` |
 | `idoly-pride:komiyama-ai@v2-cross-media` | [`idoly-pride-komiyama-ai-v2-p2-ledger-20261213-01`](reconstruction_index/idoly-pride.md#idoly-pride-komiyama-ai-v2-p2-ledger-20261213-01) | `CANDIDATE` | `B` | `5925705a086c9d0ed28b670191ae7c41da870310` |
 | `idoly-pride:nagase-kotono@v2-cross-media` | [`idoly-pride-nagase-kotono-v2-p2-ledger-20261117-01`](reconstruction_index/idoly-pride.md#idoly-pride-nagase-kotono-v2-p2-ledger-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
+| `idoly-pride:okuyama-sumire@v2-cross-media` | [`idoly-pride-okuyama-sumire-v2-p2-ledger-20261213-01`](reconstruction_index/idoly-pride.md#idoly-pride-okuyama-sumire-v2-p2-ledger-20261213-01) | `CANDIDATE` | `B` | `c994a5da9e57b201a755b44dd1a48cab4156c93f` |
 | `idoly-pride:suzumura-yu@v2-cross-media` | [`idoly-pride-suzumura-yu-v2-p2-ledger-20261213-01`](reconstruction_index/idoly-pride.md#idoly-pride-suzumura-yu-v2-p2-ledger-20261213-01) | `CANDIDATE` | `B` | `11840ba0ef5a24cd7bb051495f0726d8ee1b933e` |
 | `kamakura-sho:asumi-ogasawara@original-novel` | [`kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-02`](reconstruction_index/kamakura-sho.md#kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-02) | `CANDIDATE` | `B` | `58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a` |
 | `kamakura-sho:asumi-ogasawara@original-novel` | [`kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-studies-20261114-01`](reconstruction_index/kamakura-sho.md#kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-studies-20261114-01) | `SUPERSEDED` | `C` | `ba293c95436e3ebba51e57b144dedb59b802d19d` |
@@ -359,7 +360,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `re-zero:shaula@light-novel` | [`re-zero-shaula-ln-v21-v25-model-20261119-01`](reconstruction_index/re-zero.md#re-zero-shaula-ln-v21-v25-model-20261119-01) | `CANDIDATE` | `B` | `aa9c2916aef0012c7456781bd68cc15b738e5e6d` |
 | `re-zero:shaula@light-novel` | [`re-zero-shaula-ln-v21-v23-model-20261107-01`](reconstruction_index/re-zero.md#re-zero-shaula-ln-v21-v23-model-20261107-01) | `SUPERSEDED` | `C` | `2ccd93a9781634afa64285d01b7c204cbf589d08` |
 | `re-zero:shaula@light-novel` | [`re-zero-shaula-ln-v21-v24-models-20261107-01`](reconstruction_index/re-zero.md#re-zero-shaula-ln-v21-v24-models-20261107-01) | `SUPERSEDED` | `C` | `83ee41aafa45a46e630ca6bb64c7a170c8b42c44` |
-| `re-zero:subaru@light-novel` | [`re-zero-subaru-ln-v01-v25-model-20261118-01`](reconstruction_index/re-zero.md#re-zero-subaru-ln-v01-v25-model-20261118-01) | `STALE` | `B` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
+| `re-zero:subaru@light-novel` | [`re-zero-subaru-ln-v01-v25-model-pactrih-20261213-01`](reconstruction_index/re-zero.md#re-zero-subaru-ln-v01-v25-model-pactrih-20261213-01) | `CANDIDATE` | `B` | `c994a5da9e57b201a755b44dd1a48cab4156c93f` |
+| `re-zero:subaru@light-novel` | [`re-zero-subaru-ln-v01-v25-model-20261118-01`](reconstruction_index/re-zero.md#re-zero-subaru-ln-v01-v25-model-20261118-01) | `SUPERSEDED` | `B` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
 | `re-zero:theresia-van-astrea@light-novel` | [`re-zero-theresia-van-astrea-ln-v01-v20-model-20261028-01`](reconstruction_index/re-zero.md#re-zero-theresia-van-astrea-ln-v01-v20-model-20261028-01) | `CANDIDATE` | `C` | `6e50c633339b9e2b2d569d0f0eea53a7290cdc16` |
 | `re-zero:wilhelm-van-astrea@light-novel` | [`re-zero-wilhelm-van-astrea-ln-v01-v16-model-20261024-01`](reconstruction_index/re-zero.md#re-zero-wilhelm-van-astrea-ln-v01-v16-model-20261024-01) | `CANDIDATE` | `C` | `38cb5cbdb32ef77596f93b4d2c5c7ee1609ca357` |
 | `rent-a-girlfriend:kazuya-kinoshita@manga` | [`rent-a-girlfriend-kazuya-kinoshita-manga-v001-v040-ledger-20261122-01`](reconstruction_index/rent-a-girlfriend.md#rent-a-girlfriend-kazuya-kinoshita-manga-v001-v040-ledger-20261122-01) | `CANDIDATE` | `B` | `1de2076a382ed3e41e8c1965ec2a2172e449c57a` |
