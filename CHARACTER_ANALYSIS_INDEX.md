@@ -64,6 +64,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`tokyo-7th-sisters`](characters/index/tokyo-7th-sisters.md) | 52 |
 | [`tomozaki`](characters/index/tomozaki.md) | 18 |
 | [`uma-musume`](characters/index/uma-musume.md) | 4 |
+| [`wandering-witch`](characters/index/wandering-witch.md) | 1 |
 | [`watayuri`](characters/index/watayuri.md) | 7 |
 | [`wuthering-waves`](characters/index/wuthering-waves.md) | 18 |
 | [`yuru-camp`](characters/index/yuru-camp.md) | 5 |
@@ -212,6 +213,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Eiko](characters/index/maebashi-witches.md#eiko) | Maebashi Witches anime | `maebashi-witches:eiko@anime` | 膳 栄子; Zen Eiko |
 | [Eiko's mother](characters/index/maebashi-witches.md#eiko-mother) | Maebashi Witches anime | `maebashi-witches:eiko-mother@anime` | 栄子の母 |
 | [Eimi](characters/index/blue-archive.md#eimi) | Blue Archive game | `blue-archive:eimi@game` | — |
+| [Elaina](characters/index/wandering-witch.md#elaina) | Wandering Witch Japanese light novels | `wandering-witch:elaina@light-novel` | 灰の魔女; イレイナ |
 | [Elinalise Dragonroad](characters/index/mushoku-tensei.md#elinalise) | Japanese light-novel continuity | `mushoku-tensei:elinalise@light-novel` | — |
 | [Elliott Howard](characters/index/silent-witch.md#elliott-howard) | Silent Witch Japanese light novels | `silent-witch:elliott-howard@light-novel` | エリオット・ハワード |
 | [Elsa](characters/index/re-zero.md#elsa) | Re:Zero main light novel | `re-zero:elsa@light-novel` | — |
