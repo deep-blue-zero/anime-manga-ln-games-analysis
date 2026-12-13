@@ -1,0 +1,265 @@
+{
+  "run": "LOGH-MACRP-01",
+  "test": "U14",
+  "authorized": 24,
+  "seal_head": "3df3fc7725d7217bf2c4f1a3b3e342f523ba1340",
+  "frozen_drafts": "d30317538b3d67d2aec90d1e730561fda9aa2383",
+  "baseline": "247ccac4c19ccb38e81359bfd8c22e8809a06a3b",
+  "models": {
+    "Annerose": {
+      "file": "LOGH_MACRP_01_MODEL_ANNEROSE.md",
+      "sha256": "65801d1070be998161a73630fc678a830752e340a97428063f965f70d87bf82f",
+      "incoming": "e5b69d4e292ef8ae587b8470b275ac60ff3ad8d85f1cf2c4453b5fa21f68d75a",
+      "version": "0.5",
+      "kind": "full",
+      "tested_before": "e5b69d4e292ef8ae587b8470b275ac60ff3ad8d85f1cf2c4453b5fa21f68d75a",
+      "last_test": "U9",
+      "matched_earlier": false
+    },
+    "Yang": {
+      "file": "LOGH_MACRP_01_MODEL_YANG.md",
+      "sha256": "ed5065db8c8ce5b264bc2ed4dd8bb9cc25b33a69c5ab43da7a860c85a56fee85",
+      "incoming": "afc7f7d71bc01e9b71486d62f7e224c87c841d15711f3cc4e560d030723fe7c2",
+      "version": "0.3",
+      "kind": "full",
+      "tested_before": "cdc4a43908272fc8ff6904b2089b51a3484e6c024f08fd079e9130cc63505a99",
+      "last_test": "T4",
+      "matched_earlier": false
+    },
+    "Mittermeyer": {
+      "file": "LOGH_MACRP_01_MODEL_MITTERMEYER.md",
+      "sha256": "ea68f9dbb8d535a8715ce82c3ffbd989e2cf2ac7cc2b80f3b6fb68030a92d03b",
+      "incoming": "ecfd81bc9e70e3b7639cedd03da61d384638136cd7b0046830ec95cb2ae0792c",
+      "version": "0.6",
+      "kind": "full",
+      "tested_before": "5c327a619ed986c7a4bc6aa5225d1da99b3f916e3117b194134f29c056058cee",
+      "last_test": "U9",
+      "matched_earlier": false
+    },
+    "Müller": {
+      "file": "LOGH_MACRP_01_MODEL_MULLER.md",
+      "sha256": "16ddad791c131057eb348e55cbc7d7dcd66b55262843f3acece98954a051faae",
+      "incoming": "16ddad791c131057eb348e55cbc7d7dcd66b55262843f3acece98954a051faae",
+      "version": "0.1",
+      "kind": "full",
+      "tested_before": "16ddad791c131057eb348e55cbc7d7dcd66b55262843f3acece98954a051faae",
+      "last_test": "T4",
+      "matched_earlier": true
+    },
+    "Lang": {
+      "file": "LOGH_MACRP_01_MODEL_LANG.md",
+      "sha256": "b21244ff03968c1805edd67a401031e7037b6d40d956847b954c64c762e896ec",
+      "incoming": "b21244ff03968c1805edd67a401031e7037b6d40d956847b954c64c762e896ec",
+      "version": "0.1",
+      "kind": "full",
+      "tested_before": "b21244ff03968c1805edd67a401031e7037b6d40d956847b954c64c762e896ec",
+      "last_test": "T4",
+      "matched_earlier": true
+    },
+    "Attenborough": {
+      "file": "LOGH_MACRP_01_MODEL_ATTENBOROUGH.md",
+      "sha256": "99405493ed2a91fe5f2d9fcd96ddd82ad0c9f929aa9ba2c80c2eee1c927ad086",
+      "incoming": "2ce99968e0e9535004bcac518e6acf14b0afe4a866964a51533c6f0b3d1f8bc0",
+      "version": "0.2",
+      "kind": "full",
+      "tested_before": "2ce99968e0e9535004bcac518e6acf14b0afe4a866964a51533c6f0b3d1f8bc0",
+      "last_test": "T4",
+      "matched_earlier": false
+    },
+    "Cazellnu": {
+      "file": "LOGH_MACRP_01_MODEL_CAZELLNU.md",
+      "sha256": "3e09de0bd1a52119e2968d69c61f0a6ac5f5c8d8a2f88c172cce606a1d26006b",
+      "incoming": "3e09de0bd1a52119e2968d69c61f0a6ac5f5c8d8a2f88c172cce606a1d26006b",
+      "version": "0.2",
+      "kind": "full",
+      "tested_before": "d05c1717c86e22a36dcf104c66f6926d2277b3b998b4974839d9ee17e4bd0d72",
+      "last_test": "T4",
+      "matched_earlier": false
+    },
+    "Bucock": {
+      "file": "LOGH_MACRP_01_MODEL_BUCOCK.md",
+      "sha256": "7aafb1b873d56c279a4005e27a067184f31254374b3bb2a26ae620b7d2b0cb84",
+      "incoming": "7aafb1b873d56c279a4005e27a067184f31254374b3bb2a26ae620b7d2b0cb84",
+      "version": "0.2",
+      "kind": "full",
+      "tested_before": "3c23281450f49febce34fc955d1f3b84da339a715841f7bffc903138f21ba3a6",
+      "last_test": "T4",
+      "matched_earlier": false
+    },
+    "Merkatz": {
+      "file": "LOGH_MACRP_01_MODEL_MERKATZ.md",
+      "sha256": "867b52f26772633f344f5868a7606bd0133cfabd56fba74679cfb8b691432031",
+      "incoming": "867b52f26772633f344f5868a7606bd0133cfabd56fba74679cfb8b691432031",
+      "version": "0.2",
+      "kind": "full",
+      "tested_before": "c4aff2e28be8c6d4d9bbd8834c79afeaafb30dbc94b0cb7dfcd4eef698d3432e",
+      "last_test": "T4",
+      "matched_earlier": false
+    },
+    "Mecklinger": {
+      "file": "LOGH_MACRP_01_COMPACT_MECKLINGER.md",
+      "sha256": "20904c45aa3301622251ab7b24731f6c89f829f08841b3086d472ddd7b4194f7",
+      "incoming": "20904c45aa3301622251ab7b24731f6c89f829f08841b3086d472ddd7b4194f7",
+      "version": "0.1",
+      "kind": "compact",
+      "tested_before": "20904c45aa3301622251ab7b24731f6c89f829f08841b3086d472ddd7b4194f7",
+      "last_test": "T4",
+      "matched_earlier": true
+    },
+    "Wahlen": {
+      "file": "LOGH_MACRP_01_COMPACT_WAHLEN.md",
+      "sha256": "bb6d4113a7899640257127465728a99a3d0073b1b154dda0246039dff79c04ee",
+      "incoming": "bb6d4113a7899640257127465728a99a3d0073b1b154dda0246039dff79c04ee",
+      "version": "0.2",
+      "kind": "compact",
+      "tested_before": "983193a6039753d58fc57050264a5a7d36defad51a523375a2b1910128afc792",
+      "last_test": "T4",
+      "matched_earlier": false
+    },
+    "Eisenach": {
+      "file": "LOGH_MACRP_01_COMPACT_EISENACH.md",
+      "sha256": "05afdfde54b2877e934c75ddb6c8823039b055e46d1dd2a18a39d2198239ba8a",
+      "incoming": "05afdfde54b2877e934c75ddb6c8823039b055e46d1dd2a18a39d2198239ba8a",
+      "version": "0.3",
+      "kind": "compact",
+      "tested_before": "eb60ef6486643574790f908551db63731c25e8a7d456745e3c0c872440316b9a",
+      "last_test": "T4",
+      "matched_earlier": false
+    },
+    "Lennenkamp": {
+      "file": "LOGH_MACRP_01_COMPACT_LENNENKAMP.md",
+      "sha256": "73867bfc4c1c92fccdfad8ae16eee4e4cf49bf693550a571a9bcbe459edc19a3",
+      "incoming": "73867bfc4c1c92fccdfad8ae16eee4e4cf49bf693550a571a9bcbe459edc19a3",
+      "version": "0.2",
+      "kind": "compact",
+      "tested_before": "96eb9528e0930ca8eb6b06750c38cb115f21a851453de4fdad7e0949e9ff661f",
+      "last_test": "T4",
+      "matched_earlier": false
+    },
+    "Braunschweig": {
+      "file": "LOGH_MACRP_01_COMPACT_BRAUNSCHWEIG.md",
+      "sha256": "b024be250807a2b924e7beba25f38f751ed2539c7724c3add00b826550b147cc",
+      "incoming": "b024be250807a2b924e7beba25f38f751ed2539c7724c3add00b826550b147cc",
+      "version": "0.2",
+      "kind": "compact",
+      "tested_before": "f8434e254d49c2d232b49710a394431b12ad2c4a1c56f05afa8e57a7584b58f3",
+      "last_test": "T4",
+      "matched_earlier": false
+    },
+    "Benemünde": {
+      "file": "LOGH_MACRP_01_COMPACT_BENEMUNDE.md",
+      "sha256": "72d08d555e5e312f14c77799931e49102189fa1e4a4a6156e79fc8b0d8380450",
+      "incoming": "72d08d555e5e312f14c77799931e49102189fa1e4a4a6156e79fc8b0d8380450",
+      "version": "0.3",
+      "kind": "compact",
+      "tested_before": "3b631538e8c7c8c8e6d15188f3214ad65343fbceb15a156a68397daf8fd0465d",
+      "last_test": "T4",
+      "matched_earlier": false
+    },
+    "Poplin": {
+      "file": "LOGH_MACRP_01_COMPACT_POPLIN.md",
+      "sha256": "3ab760354f602e814bdab0081a59ceade64c3b8305219c0a9e546bf7f80b76e5",
+      "incoming": "9c6304e2946b1e374a2412235b97d8990c9a750611df0f63721c6bbf88ae7d63",
+      "version": "0.2",
+      "kind": "compact",
+      "tested_before": "9c6304e2946b1e374a2412235b97d8990c9a750611df0f63721c6bbf88ae7d63",
+      "last_test": "T4",
+      "matched_earlier": false
+    },
+    "Dwight Greenhill": {
+      "file": "LOGH_MACRP_01_COMPACT_DWIGHT_GREENHILL.md",
+      "sha256": "a40416e1a27631e1a3831637eeb8d666698937a471a9eae8239e7bbeb102c603",
+      "incoming": "a40416e1a27631e1a3831637eeb8d666698937a471a9eae8239e7bbeb102c603",
+      "version": "0.1",
+      "kind": "compact",
+      "tested_before": "a40416e1a27631e1a3831637eeb8d666698937a471a9eae8239e7bbeb102c603",
+      "last_test": "T4",
+      "matched_earlier": true
+    },
+    "Andrew Fork": {
+      "file": "LOGH_MACRP_01_COMPACT_FORK.md",
+      "sha256": "5de4a367495ad41eaa18d27f35b079d33b1ce12469b3c94cf16f519b78ef72a2",
+      "incoming": "5de4a367495ad41eaa18d27f35b079d33b1ce12469b3c94cf16f519b78ef72a2",
+      "version": "0.2",
+      "kind": "compact",
+      "tested_before": "4a7c0639f226fa468b8b67bcffcb753800c40d9c58f516f4b71d6d7a4384bc17",
+      "last_test": "T4",
+      "matched_earlier": false
+    },
+    "Patrichev": {
+      "file": "LOGH_MACRP_01_COMPACT_PATRICHEV.md",
+      "sha256": "4b11f8bf02034fd8984a58debb9607e36fc061934a39a3c36614e1babaad6258",
+      "incoming": "4b11f8bf02034fd8984a58debb9607e36fc061934a39a3c36614e1babaad6258",
+      "version": "0.3",
+      "kind": "compact",
+      "tested_before": "cf5fad63b59a5121fa945608af36d8558862f0895a2feec5acad4330e53d9d37",
+      "last_test": "T4",
+      "matched_earlier": false
+    },
+    "Mashengo": {
+      "file": "LOGH_MACRP_01_COMPACT_MASHENGO.md",
+      "sha256": "225d71d2644674c44b1b3d5dcb3b6c1e2d31bc6f33d45e2b6022dcd198b52298",
+      "incoming": "225d71d2644674c44b1b3d5dcb3b6c1e2d31bc6f33d45e2b6022dcd198b52298",
+      "version": "0.3",
+      "kind": "compact",
+      "tested_before": "f90f73ff475e8121ab136422941a57410e6c628b7bb4759af36af45bfead6948",
+      "last_test": "T4",
+      "matched_earlier": false
+    },
+    "Jessica Edwards": {
+      "file": "LOGH_MACRP_01_COMPACT_JESSICA.md",
+      "sha256": "236f53513d46ee3748fa3a6023314cbdeb03722c93680115f5edd9e6f65c70a8",
+      "incoming": "236f53513d46ee3748fa3a6023314cbdeb03722c93680115f5edd9e6f65c70a8",
+      "version": "0.3",
+      "kind": "compact",
+      "tested_before": "598fb604873ad4dc8a7b04d5a0d4b095011006adc46e09d0dcd4646900bc54d8",
+      "last_test": "T4",
+      "matched_earlier": false
+    },
+    "Lebello": {
+      "file": "LOGH_MACRP_01_COMPACT_LEBELLO.md",
+      "sha256": "783ffae73b4d29be6d823ff9311969b471bf6dbb3a27c4ccbfcce39d07143e17",
+      "incoming": "783ffae73b4d29be6d823ff9311969b471bf6dbb3a27c4ccbfcce39d07143e17",
+      "version": "0.2",
+      "kind": "compact",
+      "tested_before": "6f85a6b72adfa5e113115e5717bda2a8dec9d9ad0fc110124ed5d9c34ac7be21",
+      "last_test": "T4",
+      "matched_earlier": false
+    },
+    "Kesselring": {
+      "file": "LOGH_MACRP_01_COMPACT_KESSELRING.md",
+      "sha256": "9616652cbaa3ebc64cc0c564c37969392584b9d648f56c4b8e565aece7fedacb",
+      "incoming": "9616652cbaa3ebc64cc0c564c37969392584b9d648f56c4b8e565aece7fedacb",
+      "version": "0.3",
+      "kind": "compact",
+      "tested_before": "00cdf94bf4fa101d2f98cab50150938eec93750864d9b382f7a5cb5de77e50f6",
+      "last_test": "T4",
+      "matched_earlier": false
+    },
+    "Kümmel": {
+      "file": "LOGH_MACRP_01_COMPACT_KUMMEL.md",
+      "sha256": "ba07258ae64f104d7520deca916b71cdaca7d18bfe3a2a04d3b24c3646947a90",
+      "incoming": "ba07258ae64f104d7520deca916b71cdaca7d18bfe3a2a04d3b24c3646947a90",
+      "version": "0.2",
+      "kind": "compact",
+      "tested_before": "ea9415ef48366865df8b6c81301f665aa2f0020bd4d74bead260a827efcf74fd",
+      "last_test": "T4",
+      "matched_earlier": false
+    }
+  },
+  "essays": {
+    "02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md": "ec5482bf193c90daaa344770b9eeebb3e8c48653bbf7c29ffce0f0a29801fcba",
+    "04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md": "bb4db9bf3e83753f223fac62e1d5d53ddf807cf49fdb610ed1755064e7d53420",
+    "06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md": "bbd39b2fb5f9e734b7b2df142869456571b64f554fc39bd259eec6f5e46fa832",
+    "09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md": "af16b21abf5af06f5a98694627ce9d8bc60809046c91d53ec70d391d1653b590",
+    "11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md": "73a4d6ed3fb975b41639097aa7c5cf74db3070d437bc87a190a1bcfb8fab22e0",
+    "13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md": "03eeb2ae47cba49e911a8a9c70e6bb970cf8fcdc89f5fb819d538cd03272e934",
+    "01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md": "40efff6360c9de893878180adc852bc5c012bfdaca283209fed08de98cb6298f",
+    "03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md": "24fbb3ea9579f19de1b535ad044d154cf5d17f1cdb403217dfdd8ee83e1ec0fc",
+    "05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md": "04298cd962effeb6a0cae05149cf52d2829f3ac5aa86a917884bee1e9f2285fe",
+    "07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md": "952edba01f0c5639165b93b28ca77206295d0ddb4ce1d2db3b11684fa93688d5",
+    "08_REGIMES_LEGITIMACY_AND_STATECRAFT.md": "e0c4f819e636a2bc6e9d48fcc55cb80f02780a78f9f991c0c83d261bfe5c253d",
+    "10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md": "5d3c7480a57fe996242a346c0891c200ec61c92f9870edc52631ed55d89cfed2",
+    "12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md": "080d8d3bbd13ec1894532fe9ff3902e4d21d6f32bef63aeb80c9c9b184f1368f"
+  }
+}
