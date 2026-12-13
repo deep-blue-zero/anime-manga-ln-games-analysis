@@ -4,7 +4,7 @@ artifact_type: manifest
 scope: "Git inventory of the integrated V2 Japanese television analysis through E13"
 analysis_generation: V2
 status: canonical
-source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
+source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings and secondary Japanese SRTs under §9"
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -20,11 +20,11 @@ Start at the [corpus map](../CURRENT_STATE_AND_CORPUS_MAP.md). The [integrated e
 
 The tree under `series/girls-band-cry/` contains **82 files** at this release. Of these, 64 have current V2 roles including this manifest. There are 61 canonical files and three working ledgers with active provisional authority. The other 18 comprise the V2 observation questionnaire retained for history, the sixteen V1 files and a repository receipt for the completed sequential run. The receipt records earlier states of the map. Read the live entrypoint for present authority. The V1 E13 file preserves a gap and an ending supplement.
 
-The five framework and inventory files, thirteen episode readings, four frozen checkpoints, sixteen V1 files and the run receipt match the preceding main tree at `a9b0e2898970247eff3a6f18a02f211b5ab6eb5c`. For corrections to the sequential record use the [adjudications](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) and the updated sections of the seven ledgers. This inventory refers to Git contents only. The [source fingerprints](../06%20Evidence%20and%20Indexes/GBC_PRIMARY_SOURCE_LOCATOR_INDEX.md) identify the separate local evidence. Neither media nor the outside analyst’s files are release members.
+The method, architecture, Source Lock 1.0, V1 baseline, thirteen episode readings, four frozen checkpoints, sixteen V1 files and the run receipt match main at `bd5ee14566f7f892cff0cdc70711d910cc7ddb8a`. The [source inventory](../01%20Source%20Lock%20and%20Inventory/GBC_SOURCE_INVENTORY.md#13-supplemental-japanese-subtitles) now records the owner’s retroactive admission of two Japanese subtitle sets under §9. For corrections to the sequential record use the [adjudications](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) and the updated sections of the seven ledgers. This manifest counts Git contents only. The [source fingerprints](../06%20Evidence%20and%20Indexes/GBC_PRIMARY_SOURCE_LOCATOR_INDEX.md#source-fingerprints) identify the separate evidence. Source media, subtitle files and the outside analyst’s files remain outside the release.
 
 ## How to verify this edition
 
-The tables cover **81 files and 3,983,009 bytes**. The only exclusion is `08 Audits and Manifests/GBC_V2_MANIFEST.md`, whose own identity is fixed by the enclosing Git commit. The aggregate SHA-256 is `5faec8db35eff30d0f08db007e5b68729068d169baece441e2745a2024f7481e`. For each file in Git tree traversal order, concatenate its lowercase SHA-256, two ASCII spaces, its full path relative to the series root and one LF. Hash the UTF-8 result. Use raw Git blobs to avoid checkout conversions. The links below resolve within the same tree.
+The tables cover **81 files and 3,997,338 bytes**. The only exclusion is `08 Audits and Manifests/GBC_V2_MANIFEST.md`, whose own identity is fixed by the enclosing Git commit. The aggregate SHA-256 is `53849bc984790ea2aa573fd04c522f58973b56ac86479bd8aaba8994d95d799e`. For each file in Git tree traversal order, concatenate its lowercase SHA-256, two ASCII spaces, its full path relative to the series root and one LF. Hash the UTF-8 result. Use raw Git blobs to avoid checkout conversions. The links below resolve within the same tree.
 
 From a checkout of the release, this Python check also prints the per-file values for locating a difference. For a later checkout replace `HEAD` with the release revision.
 
@@ -35,7 +35,7 @@ import subprocess
 revision = "HEAD"
 root = "series/girls-band-cry/"
 exclude = "08 Audits and Manifests/GBC_V2_MANIFEST.md"
-expected = "5faec8db35eff30d0f08db007e5b68729068d169baece441e2745a2024f7481e"
+expected = "53849bc984790ea2aa573fd04c522f58973b56ac86479bd8aaba8994d95d799e"
 listing = subprocess.check_output(["git", "ls-tree", "-rz", revision, "--", root])
 summary = hashlib.sha256()
 count = size = 0
@@ -50,7 +50,7 @@ for row in listing.rstrip(b"\0").split(b"\0"):
     count += 1
     size += len(blob)
     print(digest, len(blob), path)
-assert (count, size, summary.hexdigest()) == (81, 3983009, expected)
+assert (count, size, summary.hexdigest()) == (81, 3997338, expected)
 ```
 
 ## Release inventory
@@ -72,7 +72,7 @@ assert (count, size, summary.hexdigest()) == (81, 3983009, expected)
 
 | File | Role | Bytes | SHA-256 of Git content |
 |---|---|---:|---|
-| [`GBC_SOURCE_INVENTORY.md`](../01%20Source%20Lock%20and%20Inventory/GBC_SOURCE_INVENTORY.md) | source inventory | 10776 | `0991b0b777c81270ccefd8a4016de67f5be8d5036ca2361753d66938645b13cd` |
+| [`GBC_SOURCE_INVENTORY.md`](../01%20Source%20Lock%20and%20Inventory/GBC_SOURCE_INVENTORY.md) | source inventory | 16429 | `d2675076e26c8e6a3e7c01ee5f497f0be53bf28112efd3b3f20a649dcab9f790` |
 | [`GBC_SOURCE_LOCK.md`](../01%20Source%20Lock%20and%20Inventory/GBC_SOURCE_LOCK.md) | source lock | 10576 | `6768797ab18f611867f1980df7d1af167c9cf1c1417b7213fe3040f1b26d42f5` |
 | [`GBC_V1_BASELINE_AND_REVISION_TARGETS.md`](../01%20Source%20Lock%20and%20Inventory/GBC_V1_BASELINE_AND_REVISION_TARGETS.md) | V1 targets | 24935 | `0fcdd5a288126dabf97d6527ee22728ca7ff4cacd49117539f2651694f5ca269` |
 
@@ -152,7 +152,7 @@ assert (count, size, summary.hexdigest()) == (81, 3983009, expected)
 | [`GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md`](../06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md) | Portrait evidence | 27315 | `60049504bb725a655343d700259aaacb943c4cdf767e31c7c49962b1d6eeed7b` |
 | [`GBC_ENDING_EPILOGUE_AV_ANALYSIS.md`](../06%20Evidence%20and%20Indexes/GBC_ENDING_EPILOGUE_AV_ANALYSIS.md) | Live close and ED | 20077 | `4c192e444f30b5208904dd23707ff012ff9eda3968a6ae4bad099aca91d254fc` |
 | [`GBC_JAPANESE_KEY_LINE_AND_TERMINOLOGY_INDEX.md`](../06%20Evidence%20and%20Indexes/GBC_JAPANESE_KEY_LINE_AND_TERMINOLOGY_INDEX.md) | Japanese index | 41222 | `b7bc986995bcae5b64ba6acd541a9e8f23b852889a7be12e2f964c47f60d5894` |
-| [`GBC_PRIMARY_SOURCE_LOCATOR_INDEX.md`](../06%20Evidence%20and%20Indexes/GBC_PRIMARY_SOURCE_LOCATOR_INDEX.md) | Scene index | 32330 | `ce68699f4753eb7e45b597ee4a0b73c58a63e2a465a90963077634674ca576b7` |
+| [`GBC_PRIMARY_SOURCE_LOCATOR_INDEX.md`](../06%20Evidence%20and%20Indexes/GBC_PRIMARY_SOURCE_LOCATOR_INDEX.md) | Scene index | 36488 | `9a78a3b5652c94394243d54dfb6f38de4e87de5b5bbbe68d67727a5edff22245` |
 | [`GBC_V1_V2_CROSSWALK.md`](../06%20Evidence%20and%20Indexes/GBC_V1_V2_CROSSWALK.md) | V1 decisions | 38216 | `073f97d05c9a0bb61a40bf6dae3022ca70eda9f8dca12b883cb19b088bdd1bd8` |
 
 ### 08 Audits and Manifests
@@ -161,8 +161,8 @@ assert (count, size, summary.hexdigest()) == (81, 3983009, expected)
 |---|---|---:|---|
 | [`GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md`](../08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md) | Portrait tests | 45866 | `2e288e194e613264cab796e8c0854afa3f266a186abf12837d2ea396b513e2db` |
 | [`GBC_GEMINI_REINSPECTION_QUEUE.md`](../08%20Audits%20and%20Manifests/GBC_GEMINI_REINSPECTION_QUEUE.md) | V2 historical | 35821 | `09fe1277dbc1338b289482cb29fa035b51aee7d645b0ea373c87f1eb59796ac9` |
-| [`GBC_INDEPENDENT_AV_RECONCILIATION.md`](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) | AV decisions | 185799 | `70129cd4f6adbb89581b92c9539fbc59234741af06d18ae0f82a05370a4d494c` |
-| [`GBC_V2_FINAL_AUDIT.md`](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) | final audit | 51948 | `ccf0434dcd7d11f81888fb055491f2513f17a895f6fad5185f49235b83e02980` |
+| [`GBC_INDEPENDENT_AV_RECONCILIATION.md`](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) | AV decisions | 186827 | `59d31f105df0c29a39be213f997d071f2f7e9cf2dbf0e8ce4831abe8df154b88` |
+| [`GBC_V2_FINAL_AUDIT.md`](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) | final audit | 54076 | `e5ce1a503424e562533f36f63b89804cc6caaec73e38cc3ea0e35f90773292d2` |
 
 ### 90 Legacy and Superseded/V1
 
@@ -189,4 +189,4 @@ assert (count, size, summary.hexdigest()) == (81, 3983009, expected)
 
 | File | Role | Bytes | SHA-256 of Git content |
 |---|---|---:|---|
-| [`CURRENT_STATE_AND_CORPUS_MAP.md`](../CURRENT_STATE_AND_CORPUS_MAP.md) | Entrypoint | 94870 | `262094885018004646651bae2e6efe623a5c285f6c6dbda84a7665081db4b988` |
+| [`CURRENT_STATE_AND_CORPUS_MAP.md`](../CURRENT_STATE_AND_CORPUS_MAP.md) | Entrypoint | 96232 | `bd24c1f2bf6ad636c2bf0b1611ecdd1b29d25c274743634ebe7ef521688657ed` |

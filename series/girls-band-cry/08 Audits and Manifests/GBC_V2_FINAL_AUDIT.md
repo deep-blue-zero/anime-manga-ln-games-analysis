@@ -4,7 +4,7 @@ artifact_type: final_audit
 scope: "Readiness, independent synthesis boundary, comparison and acceptance for the thirteen television episodes"
 analysis_generation: V2
 status: canonical
-source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
+source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings and secondary Japanese SRTs under §9"
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -214,8 +214,18 @@ A reader can begin with a conclusion in [the integrated essay](../05%20Full-Seri
 
 * The 49 original requests have dispositions. Q08-05, Q08-07 and Q09-03 remain OPEN for precise identifications. The [eighteen limits](GBC_INDEPENDENT_AV_RECONCILIATION.md#bounded-details) concern components of questions, including some with a resolved main proposition. The originally required Q08-05 has been tested and the stronger claim about the exact first voicing withdrawn. Q08-07 and Q09-03 do not license a cast assignment or a definite source for the pulse. Reopen a specific interval if a new claim needs it. No further general inspection or external dispatch is due.
 * Of the 84 earlier claims, 45 are strengthened, 7 preserved, 27 revised, 2 downgraded and 3 open. The crosswalk also identifies narrower rejections within those claims. Keep open Hina’s intended effect on Nina (C054), the significance of what Nina appears to be studying (C076) and the reason for the interrupted cigarette or a subsequent change of habit (C082). Better timing alone could not settle those matters.
-* This is a series-local editorial decision. An older evaluator record for Nina depends on earlier ledger bytes. Its evidence fingerprint is stale. No separate system evaluation, registry update or certification follows from these portrait tests. The scope is the television work in the locked edition. External biographies, later activity and alternative releases have no authority here.
+* This is a series-local editorial decision. An older evaluator record for Nina depends on earlier ledger bytes. Its evidence fingerprint is stale. No separate system evaluation, registry update or certification follows from these portrait tests. The scope is the television work in the locked edition. External biographies, later activity and events exclusive to other editions remain outside the boundary.
 
 The behavior, state and voice, and relationship ledgers retain their earlier `active_provisional` authority. They are current working evidence. The choice between Tomo’s two critical responses, several overlapping voices and the reciprocal meaning of particular gestures remain revisable. Use the accepted portraits and studies for the claims that survived testing. The earlier discovery records for Nina, Momoka, Subaru, Tomo and Rupa cite these three ledgers and describe the questions at their previous review. The present disposition of those questions is recorded here. Enrollment of the newer analyses and reassessment of those records belong to the separate discovery process.
 
 The release is proposed on the continuing series branch. The commit enclosing this audit and its pull request supply the publication receipt, including the repository checks on that exact revision. The status fields describe the accepted roles in this generation. They take effect as repository authority on integration into main. That decision belongs to the repository’s integration process.
+
+### Source review after the first release candidate
+
+The 9 December alignment entered Git at `82474f81`. The first release candidate at `61c71bec` cited both Japanese subtitle sets without the admission record required by Source Lock §9. On 13 December 2026 the owner confirmed that they had supplied the files for speaker disputes and retroactively admitted both as secondary sources. The [inventory](../01%20Source%20Lock%20and%20Inventory/GBC_SOURCE_INVENTORY.md#13-supplemental-japanese-subtitles) records this decision separately from the original reading. The baseline, freeze commits and thirteen-episode boundary stand.
+
+I checked the supplied archives against the retained alignment log. All 7,474 recorded AT-X line and start-time pairs and all 6,730 corresponding Blu-ray entries with a recorded match occur in the respective files. These are line occurrences, including repeated matches to a single cue. The [cue comparison](../06%20Evidence%20and%20Indexes/GBC_PRIMARY_SOURCE_LOCATOR_INDEX.md#matching-the-subtitle-clocks) distinguishes those sources from the bundle’s own cue numbers. The archive and member hashes identify the copies checked on 13 December.
+
+* **T02 and Nana (P16).** The named turns in E08 and the shared welcome in E11 survive review. The captions supply names across cuts. The picture and performance support the correspondence. The intervening voices still need separate attribution. The captions give no reason for the gesture that checks Momoka’s reach.
+* **S10-01 and Q11-04.** The AT-X text gives a polite ending in E10 and omits a particle in E11. Neither passage supplies a new speaker label. The decision for Rupa in E10 rests on voice, address and timing. The E11 reading retains the owner’s listening evidence and the competing text.
+* **V10-01.** The [E10 summary](../CURRENT_STATE_AND_CORPUS_MAP.md#most-important-e10-reconstruction-deltas) again preserves both original judgments on access, followed by the correction. No label identifies the other party on Nina’s phone or who arranged the apparent lock change.

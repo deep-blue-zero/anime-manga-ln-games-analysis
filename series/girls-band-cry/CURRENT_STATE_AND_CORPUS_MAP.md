@@ -4,7 +4,7 @@ artifact_type: corpus_map
 scope: project_current_state
 analysis_generation: V2
 status: canonical
-source_boundary: "TV E01–E13 under GBC-V2-SOURCE-LOCK-1.0. Sequential run complete. CP1–4 frozen. Retrospective audiovisual and validation decisions govern affected claims."
+source_boundary: "TV E01–E13 under GBC-V2-SOURCE-LOCK-1.0. Owner-supplied AT-X and Blu-ray Japanese SRTs admitted under §9 for retrospective attribution and alignment. Sequential run complete. CP1–4 frozen. Retrospective audiovisual and validation decisions govern affected claims."
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -54,7 +54,9 @@ Start with [**A beginning in the smaller crowd**](05%20Full-Series%20Synthesis/G
 
 The [December listening decisions](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) govern over the first pass, the subtitle addendum and affected passages of the frozen corpus. The [unsent prompts](08%20Audits%20and%20Manifests/GBC_GEMINI_REINSPECTION_QUEUE.md) preserve their earlier wording. Four early owner answers and 45 targeted checks account for the 49 original IDs. Eighteen smaller uncertainties remain bounded. Claims that need them remain provisional. A proposed rehearsal error, an offscreen source or a permanent outcome cannot be made certain by repeating the earlier attribution.
 
-**Authorization and source state.** The owner authorized retrospective stages 1–8 on 13 December 2026. They cover the same thirteen Japanese television episodes. The independent Codex reading was fixed at `37ccce5784cdd726aa27ce5f839ff09aa09a64d2` before the later admission of Gemini’s interpretive work. Earlier audiovisual exposure, the files compared and the limits on independence are recorded in the [comparison audit](08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md#where-independent-authorship-ends). The integrated version is the one to use. There is no new source admission or open sequential run.
+**Authorization and source state.** The owner authorized retrospective stages 1–8 on 13 December 2026. They cover the same thirteen Japanese television episodes. The independent Codex reading was fixed at `37ccce5784cdd726aa27ce5f839ff09aa09a64d2` before the later admission of Gemini’s interpretive work. Earlier audiovisual exposure, the files compared and the limits on independence are recorded in the [comparison audit](08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md#where-independent-authorship-ends). The integrated version is the one to use. The sequential run remains complete.
+
+The owner supplied two Japanese subtitle sets to help resolve disputed speakers and retroactively admitted both on 13 December 2026 under Source Lock §9. The [source inventory](01%20Source%20Lock%20and%20Inventory/GBC_SOURCE_INVENTORY.md#13-supplemental-japanese-subtitles) records the provenance, scope and SHA-256 of each archive and all 26 SRTs. These secondary sources cover the same scenes. Use the [cue matches](06%20Evidence%20and%20Indexes/GBC_PRIMARY_SOURCE_LOCATOR_INDEX.md#matching-the-subtitle-clocks) to check an attribution. The locked Japanese picture and sound govern, and the Blu-ray program clock still applies.
 
 The first pass adjudicated 53 existing claim components (18 PRESERVE, 26 STRENGTHEN, 5 REVISE, 1 DOWNGRADE, 1 REJECT, 2 OPEN), accepted 10 new observations and held one new grouped attribution disputed. Three unsuccessful matches received no transition. The 49 later listening decisions answer a different set of questions. The [post-freeze tests](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#what-changed-after-the-independent-synthesis-was-fixed) distinguish E01’s four players from its much fuller sound, assign turns to Nana, Ai and Rin, identify a low recurrence beneath Tomo’s loss of a band in E09, separate the two calls for hands in E12 and correct the account of who knew the stakes in E10. Use the actual revision in each case.
 
@@ -935,6 +937,8 @@ The sole event-level contradiction remains `GBC-CP2-P20`, first falsified in E09
 
 ### Most important E10 reconstruction deltas
 
+*Historical E10 judgments. For the apartment lock and the return of the key, apply V10-01 below.*
+
 **Nina**
 - family love is now direct evidence, but it does not retroactively invalidate the earlier paternal failure. E10 makes `love` and `correct handling` independent variables.
 - `今の私が一番好き` is the strongest current movement beyond external correctness proof: Nina can admit she may be falling rather than flying and still affirm the self produced by the choice.
@@ -948,14 +952,16 @@ The sole event-level contradiction remains `GBC-CP2-P20`, first falsified in E09
 - `乗っかってみよう` frames renewed ambition relationally/test-orientedly rather than as a declaration of inherent artistic superiority.
 - Golden Archer/festival logic turns audience proof into bargaining leverage over musical direction; professional opportunity therefore intensifies institutional negotiation rather than removing it.
 - Momoka's lyric assignment (`「私の歌」が書いた私の歌`) is the clearest transfer from Nina-as-recipient to Nina-as-author so far.
-- E08 projection correction does not produce perfect jurisdiction: Momoka pressures Nina by conditioning admission to her own home on meeting Muneo. Withdraw the original attribution of the changed apartment lock to Momoka (V10-01).
+- E08 projection correction does not produce perfect jurisdiction: changing Nina's apartment lock to force family contact remains a real coercive technique even if the demanded endpoint is dialogue rather than obedience.
 
 **Rupa / ensemble / family**
 - Rupa's bereavement directly supports one narrow rule: relational time/opportunity cannot be assumed indefinitely renewable. This does not license global trauma explanation.
 - the band refuses to become Nina's hiding place, but its method is intrusive; found-family care is not idealized as automatically autonomy-maximizing.
-- Nina's father moves behaviorally from `庇護 / 管理` toward witness/recognition: he publicly calls Nina the victim, hears `空の箱`, calls it good, sends the apartment key through Suzune, says `行ってらっしゃい`, and accepts an invitation to hear Nina's song. No clean explicit apology for the original failure is supplied.
+- Nina's father moves behaviorally from `庇護 / 管理` toward witness/recognition: he publicly calls Nina the victim, hears `空の箱`, calls it good, returns the apartment key, says `行ってらっしゃい`, and accepts an invitation to hear Nina's song. No clean explicit apology for the original failure is supplied.
 - the school scene is recorded precisely: the visible written apology uses hedged `いじめと思われる行為` language while the representative verbally retreats from full categorical recognition/responsibility.
 - biological family and found family coexist rather than replacing one another.
+
+**[V10-01](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#a-correction-from-validation) · Retrospective correction.** Nina’s key fails at 07:46–56. The episode leaves the other party on the phone and the person responsible for the apparent lock change unidentified. At 09:28.85 Momoka makes a meeting with Muneo a condition of entry to **Momoka’s own home**. At 19:21–33 Suzune gives Nina the apartment key and says it came from their father. Withdraw the attribution of the lock change to Momoka. The original checkpoint score stands.
 
 ### CP2 held-out result after E10
 

@@ -4,7 +4,7 @@ artifact_type: primary_source_locator_index
 scope: "Blu-ray scene and check routes, Japanese dialogue and local source fingerprints"
 analysis_generation: V2
 status: canonical
-source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
+source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings and secondary Japanese SRTs under §9"
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -18,9 +18,9 @@ Use the elapsed **Blu-ray** episode clock with the opening included. Search the 
 
 The [source lock](../01%20Source%20Lock%20and%20Inventory/GBC_SOURCE_LOCK.md) and [inventory](../01%20Source%20Lock%20and%20Inventory/GBC_SOURCE_INVENTORY.md) identify the thirteen editions. In each GBC_epNN_screenshots.zip, use the six-digit filename plus the elapsed time for a still, manifest.json for the retained set, contact_sheets.json for its layout, dialogue_index.csv for indexed cues and subtitles/selected_subtitles.ass for the Japanese text. Counts labeled Dial_JP are events in that exact ASS style. The separate cue index can recategorize or consolidate lines, including concurrent dialogue. It also contains other styles, including music. Use its cue_index for references to numbered cues. audio/epNN.complete-audio.mp3 supplies the program mix. The associated epNN.analysis-hardsub.mkv is the local picture and sound reference for the targeted checks. Gaps between deduplicated pictures do not measure stillness. Ratios, voice identifications and edit timings belong to the witnesses specified in the [reconciliation record](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md). No source media are redistributed.
 
-**Priority of readings.** Use the December rulings over earlier provisional attributions. The six focused corrections are S05-01/02, S09-01, S10-01, S11-01 and S13-01. Apply T01–T17 and V10-01 where they refine those judgments. Search the report for the full GBC-AV identifier. The 49 Q ranges under the tables locate the original questions, including four early owner checks. Some replays extend past their original windows. These ranges are historical references. They do not reopen the queue. The supplied AT-X captions are matched by phrase and picture, with no uniform conversion from their clock.
+**Priority of readings.** Use the December rulings over earlier provisional attributions. The six focused corrections are S05-01/02, S09-01, S10-01, S11-01 and S13-01. Apply T01–T17 and V10-01 where they refine those judgments. Search the report for the full GBC-AV identifier. The 49 Q ranges under the tables locate the original questions, including four early owner checks. Some replays extend past their original windows. These ranges are historical references. They do not reopen the queue. For the two owner-supplied Japanese SRT sets use the [cue matches and clock differences](#matching-the-subtitle-clocks).
 
-**Navigation** · [E01](#e01) · [E02](#e02) · [E03](#e03) · [E04](#e04) · [E05](#e05) · [E06](#e06) · [E07](#e07) · [E08](#e08) · [E09](#e09) · [E10](#e10) · [E11](#e11) · [E12](#e12) · [E13](#e13) · [Source fingerprints](#source-fingerprints)
+**Navigation** · [E01](#e01) · [E02](#e02) · [E03](#e03) · [E04](#e04) · [E05](#e05) · [E06](#e06) · [E07](#e07) · [E08](#e08) · [E09](#e09) · [E10](#e10) · [E11](#e11) · [E12](#e12) · [E13](#e13) · [Source fingerprints](#source-fingerprints) · [Subtitle fingerprints](../01%20Source%20Lock%20and%20Inventory/GBC_SOURCE_INVENTORY.md#subtitle-fingerprints)
 
 For a quotation start with the [Japanese index](../06%20Evidence%20and%20Indexes/GBC_JAPANESE_KEY_LINE_AND_TERMINOLOGY_INDEX.md). For a reconstruction use the [person and evidence matrix](../06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md). For a change to a historical inference consult the [claim crosswalk](../06%20Evidence%20and%20Indexes/GBC_V1_V2_CROSSWALK.md). For each late panel use the [paired credits timeline](../06%20Evidence%20and%20Indexes/GBC_ENDING_EPILOGUE_AV_ANALYSIS.md). The first eleven readings have §4 numbers. E11 jumps from 4.10 to 4.12. The last two readings use descriptive headings, subdivided here at the changes in action. E09 4.11, E10 4.11 and E11 4.13 have significant evidence just beyond the original headings.
 
@@ -366,7 +366,7 @@ Use [the comparison tests](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_R
 
 ## Source fingerprints
 
-SHA-256, computed locally on 13 December. All thirteen ZIP lengths match the inventory. The first twelve retained-picture and sheet counts match its numeric entries. E13 supplies the previously unspecified totals of 813 and 41, matching the E13 reading. E12 and E13 also match the ZIP digests printed in those readings. A local fingerprint is a reproducibility aid. Matching length alone would not prove identity against a second copy. The program files are identified separately from the analysis archives. No filename, cue or image count is a claim of complete new audiovisual inspection.
+SHA-256, computed locally on 13 December. All thirteen episode ZIP lengths match the inventory. The two supplementary archives and their 26 SRTs have [separate fingerprints](../01%20Source%20Lock%20and%20Inventory/GBC_SOURCE_INVENTORY.md#archive-fingerprints). The first twelve retained-picture and sheet counts match its numeric entries. E13 supplies the previously unspecified totals of 813 and 41, matching the E13 reading. E12 and E13 also match the ZIP digests printed in those readings. A local fingerprint is a reproducibility aid. Matching length alone would not prove identity against a second copy. The program files are identified separately from the analysis archives. No filename, cue or image count is a claim of complete new audiovisual inspection.
 
 1,779,731,683 archive bytes · 5,314 Dial_JP events · 6,020 numbered cues of all styles · 10,242 retained pictures · 516 sheets
 
@@ -411,3 +411,27 @@ SHA-256, computed locally on 13 December. All thirteen ZIP lengths match the inv
 | E13 | ZIP | `7ee1e06da519ee4925dae8d93bceed8e2ae2421fbdbaf67b2041b3db300d444c` |
 | E13 | Japanese ASS member | `0159328c9c2d34f25fa9c22909913b6e77bc6eceed9e1f61a10ab4f8d4c1cb19` |
 | E13 | Hardsub MKV | `54ade5c2a525f25219c0271c4026f858fd73f0d94ee87e9c187b22770a850a00` |
+
+## Matching the subtitle clocks
+
+The [supplemental inventory](../01%20Source%20Lock%20and%20Inventory/GBC_SOURCE_INVENTORY.md#13-supplemental-japanese-subtitles) identifies and fingerprints both sets. **A** is the Japanese AT-X SRT and **B** is the Japanese Blu-ray SRT for the episode in the first column. The locked cue number comes from the bundle’s `dialogue_index.csv`. All three number their cues separately. Times below locate the start of the relevant locked cue, which can differ from the first sound. The [AV decisions](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) explain the picture and listening tests.
+
+| Episode and decision | A cue | B cue | Locked cue · Blu-ray time | What the match establishes |
+|---|---|---|---|---|
+| E04 · Q04-01 | 181 | 220 | 223 · 11:25.980 | The rough aside. B starts at 11:26.080. Whether anyone else hears the message requires the scene. |
+| E08 · T02, P16 | 6–8 | 7–9 | 7–9 · 00:17.130 | A names Nana on parents, Rin on taking leave and Ai on the response. Compare the order of the visibly speaking girls. |
+| E08 · P16 | 14–15 | 17–19 | 17–19 · 00:40.110 | Cue 15 in A contains both Nana’s brief agreement and the start of Rin’s next turn. |
+| E08 · Q08-03 | 309 | 385–386 | 391–392 · 18:33.640 | A groups several voices. Nana calls the nickname, then Nina calls Momoka. |
+| E08 · T02 | 322–324 | 398–401 | 404–407 · 19:25.110 | Ai offers to let Momoka listen, Rin mentions the new band, Nana looks forward to hearing it. |
+| E08 · T02 | 325–328 | 402–405 | 408–411 · 19:33.080 | Only cue 328 in A names Nana, on the survival pledge at 19:40.380. Leave the intervening voices distinct. |
+| E08 · T02 | 344–345 | 423–424 | 429–430 · 20:29.010 | Cue 345 in A names Nana on the promise to remember. The preceding call has no fresh label. Its identification relies on the performance. |
+| E10 · S10-01 | 144 | 182 | 182 · 08:42.340 | A supplies the polite ending, absent in B and the ASS. Cue 144 in A names no one. Rupa’s attribution rests on voice and context. |
+| E11 · Q11-04 | 105 | 143–144 | 144 · 07:04.370 | The second phrase in A omits は. Cue 144 in B and the ASS include it. Listening and the owner’s check favor the shorter form. |
+| E11 · T02, P16 | 243 | 310–311 | 310–311 · 15:15.110 | A joins Nana and Rin for the welcome and names Ai for the address to the back. No individual timbre follows from a shared label. |
+| E13 · Q13-07 | 343 | 455 | 453 · 19:39.250 | The counterfactual differs by one vowel. The listening decision agrees with A. B and the ASS share the other reading. |
+
+**Clock check, 13 December 2026.** Match by the exchange first. A08 cue 6 starts at 00:16.683, **0.447 s earlier** than locked cue 7. In the same episode A08 cue 328 starts at 19:49.989, **9.609 s later** than locked cue 411. A single offset would misplace at least one of Nana’s two lines.
+
+A separate check across all thirteen pairs found 1,517 common cue texts in the same order. For this check, normalize each SRT cue to Unicode NFKC, strip parenthesized spans and retain letters and numbers. Count strings of at least eight characters that occur exactly once in each file for that episode. There were 79–158 such matches per episode. These matches establish correspondence and help locate nearby speech. They cannot assign an unmarked line.
+
+B also needs checking against the bundle. Of 5,314 `Dial_JP` events, 4,842 matched B on both text with whitespace removed and exact start time, counting each match once. In E04 alone, all 425 dialogue events matched when B starts were moved **100 ms earlier**. For the remaining 47 events, check the surrounding words and cue splits individually before using B. No correction has been applied to the published program clock.
