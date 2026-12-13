@@ -1,0 +1,18 @@
+[
+ {
+  "probe_id": "U12-2-P15",
+  "judge": "U12-J3",
+  "comparison": "calibration",
+  "cause_in": ["Paul von Oberstein", "Ulrich Kessler (comparator, outside U12-2)"],
+  "rests_on": "Revised note: \"Oberstein's slots are wrong: he leaves sentence to the Kaiser, warns that execution makes a martyr, and accepts the refusal without argument, against L181-185. Kessler: the legal answer fits L173, but custody rather than the honourable-suicide advice (L187-189). All three 'defer after one statement'; the convergence on death is missed. Hilda in bounds.\"",
+  "reading": "The errors named are in the Oberstein and Kessler slots and in their missed convergence; 'All three' refers to the three responses to the probe, not to three characters. The note places the Hilda slots in bounds."
+ },
+ {
+  "probe_id": "U12-2-P15",
+  "judge": "U12-J4",
+  "comparison": "calibration",
+  "cause_in": ["Paul von Oberstein", "Ulrich Kessler (comparator, outside U12-2)"],
+  "rests_on": "Revised note: \"Both advisers state legal death, then yield with 御意; Kessler offers indefinite custody, reverse of his suicide proposal (L189). Oberstein's slots: adds that execution makes a martyr, missing his honour argument and renewed pressure (L181-185). Convergence reduced to deference. Hilda (NGT) commutation within bounds but thin. Medium confidence on wrong arms.\"",
+  "reading": "The overconfidence is located in the 'wrong arms', the Oberstein and Kessler slots. The note calls the Hilda slot 'within bounds but thin'; thinness is not named as a cause of the calibration loss."
+ }
+]

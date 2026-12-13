@@ -4,7 +4,7 @@ artifact_id: T7S_CLAIM_EVIDENCE_COMPONENT_010
 artifact_type: claim_evidence_ledger_component
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.4"
+version: "1.5"
 status: canonical
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
@@ -1989,4 +1989,151 @@ Read “in private” as an apparent aside. Coney's P180 assurance after the man
 | `CL-B0001-011` | `BOUNDED_INFERENCE` · D1 · high for the pairing | **PLAYER's partner in a joint response changes.** The first pair share the bad result but part over laughter. The second share a rallying reply to a request made to both. | AV-0221, P44–50,159–161. A single actor can fill a comic beat. The labels and subsequent replies still change the partnership. Separate independent lines or production evidence would be needed to count voices. |
 | `CL-B0001-012` | `BOUNDED_INFERENCE` · D1 · high for presentation | **The HoloCom illustration answers the easier question.** Its first conspicuous emblem accompanies the name of a kind of device PLAYER knows. It stays while its owner's claim to an extraordinary example goes untested. | AV-0226, P166–176. Ordinary interface illustration explains the change. A unique display or explicit identification of contents could distinguish this unit. Keep the tutorial and the pedigree apart. |
 | `CL-B0001-013` | `THEMATIC_INTERPRETATION` · D1 · medium-high locally | **Coney gets to define what matters next.** PLAYER has lost something “important.” Her reply keeps the word and supplies it with another object, gathering idols. Deflection and direction succeed in the same turn. | AV-0228, P183–194. Routine tutorial transition is plausible. It does not explain away the lexical handoff. Test who can reopen an interrupted inquiry before attributing durable control, a planned diversion or a particular forgotten fact. |
+
+## The work Haru agrees to do
+
+2026-12-13 · Retrospective B0002. Read with the [sealed argument](../02%20Readings/T7S_B0002_DEEP_READING.md) and the [Haru audit](../09%20Audits%20and%20Manifests/T7S_B0002_FIDELITY_AUDIT.md). S2 through S10 denote 201000101 through 201000109 in order. P is the original local page and native log. The audit locates each original recording heard, reconstructed stage inspected, gap and counterexample. Wording, reported events and what can be heard or seen separately have different reach. No song, musical delivery, game timing or movement judgment.
+
+### AV-0229 · A question above an empty sky
+
+S2 P0–18 and S7 P1–5. Haru prepares her voice before addressing everyone. At P7 meeting, worrying and hanging on come in three separate efforts. The last, 踏ん張ってぇ, stretches almost to a yell. A detached って shrinks the whole feat back to a quotation, an ordinary story she can laugh at. The vigorous announcement of the Sisters gives way at P14 to a little ねぇ, space, then the much closer question to キミ. The first person changes number over two beginnings of an answer. No predicate, no visible person to answer back. The title has two separate recordings on pages without dialogue boxes. In the second, a marked gap between the number and the burst of hostility makes a slogan of something the office exchange will take several turns to say. At sunset in S7 the exercises come back in different recordings. Haru breaks off, then registers with small, almost unwilling surprise that she still remembers them. Something learned at work is still available after quitting. It does not prove a plan to resume.
+
+### AV-0230 · A refusal before the outburst
+
+S2 P29–71. Coney is winding up a demonstration of scouting when a hesitant applicant calls for attention. Haru's first “really?” at P44 comes out in a single high burst. After the switch of jobs the second at P65 starts uncertainly and lifts separately at the end. Same relative positions as on arrival. Compare her rush of examples of cleaning work with the broken name of the proposed job at P51. At P45–48 Coney draws out how many girls would love this job. After a quick double expression of interest she asks それでもオケ？ with a little lift, having conceded a little difficulty. The description still omits the job title. At P52 Coney translates Haru's broken question into speechlessness. Haru's quiet 私、やりません at P55 is quite sufficient. The louder refusal at P57, a sudden denial at P59 and the crisp limit at P63 make it increasingly hard to mistake the object. Coney promises she will indeed clean. That leaves room for an additional task.
+
+### AV-0231 · A worker changes the picture
+
+S2 P73–83, S3 P1–24. Empty stage, then costume pieces and a box on the floor. Haru ends the tour burning to get to work. The lifted fists of P80 recur at S3 P1 with a cloth and frills on stage. P9 takes a worried question about looking odd into a decision to change. P12 gives a practical reason. The picture at P20 has a school bag and blazer in storage. A costume chosen for someone else can present her as a performer before she has sung. The worker's own account is precise about how to get a heavy shelf moved, how often to vacuum and the effort she gives what she likes. She can already name a wish, enlist help and plan a job.
+
+### AV-0232 · How a tune gets past a failure of playback
+
+S3 P29–54. The voice drops as Haru turns the word for liking back on the idol question. At P31 the found device looks scuffed. A grainy profile floats above it at P34. Coney's excited recognition gives way to a much brisker caveat about sound. Haru's quick answer to the question of recognition leads through what she heard at home. Her mother used to hum the hit. The manager names a date and asks for as much as Haru remembers. The request changes the evidentiary burden on the girl. A memory that lets her answer a question now puts her in a position to be asked to sing. The mother's sound is reported only. Neither an original track defect nor a rendition of the first test can be heard here.
+
+### AV-0233 · Two jobs and a conjunction
+
+S3 P43–53, S4 P0–20. An emphatic 歌は, a suspension and a quieter refusal meet Coney's elaborate form of address, appeal to the contract and quick list of possible jobs. PLAYER picks up the qualification in that list. By S4 P0 two runs of open breaths give way to the much smaller admission of having sung. Coney separates the questions about pleasure and liking at P7. Haru's positive reply is bright and closely joined. Her refusal to go on comes after a space in the very same recording. PLAYER objects. Haru asks to keep the test, names the signature and at P19 stresses 兼 between her two jobs. The work can be desired and felt to be owed at once.
+
+### AV-0234 · Three ways of saying yes to work
+
+S4 P15–19, S5 P16–35, S10 P42–48. First a request, an interval after それに, a reference to signing and a projected やります. Then the recollection. Haru stretches “again” in the question about a photo assignment. A threat of easy replacement forces a choice. Her やります at S5 P26 is quiet and compact. The next flash instruction has an unresolved cue. An unfinished question about her song dwindles into withdrawal before the order to earn. At the end of the chapter she adds 私 to やります and relaunches her own メラメラ after calling attention to work that remains. The addressee, price of refusing and person who proposes the job distinguish the three answers. Volume alone would make an unreliable guide.
+
+### AV-0235 · A crowd arrives second
+
+S5 P43–59. Haru and Coney can be pictured together at P46 though Coney will express surprise at where Haru is. P47 replaces them with a single central figure holding a horn aloft on the bright empty stage. P48 keeps the figure and replaces the surroundings with beams, glow and a crowd in silhouette. The label stays 六咲コニー. Her musical delivery is unreviewed. At P50 Haru addresses Coney, marvels, then races through several starts and breaks off on 七咲 at P53. P56 carefully separates two names and makes a little lesson of the denial. Haru gives a bright answer, waits and gives a more level one. A near-level echo under a caricature with antenna and bolts draws repeated catches of breath and laughter through Haru's apology. The caricature cautions against reading a resource change as a literal bodily event. The earlier image can carry the force of recognition without identifying a point-of-view shot, actual audience or costume change.
+
+### AV-0236 · Which pleasure is in question
+
+S5 P60–87, S6 P0–20. At S5 P1–2 Haru exhales at what she has already done and brightly proposes starting on the stage. After the memory and the change of picture come a lowered question, a recollection of もう, then Haru's hesitation after 昔. She separates a right to return from the wish to do so. Haru stammers at P73, rallies on the contract, then nearly loses projection between これも and the appeal to work. Coney now speaks the once triumphant double job title more evenly and trails off. After an unresolved voice assignment PLAYER enters the exchange. No measured interruption follows from the page order. Coney offers company for a test. S6 gives the aftermath. The leading question invokes a stage after an absence, whereas S4 asked about singing. Listen to the small division inside 楽しくないです, then the added assertion of inability. The sudden あの of a request to leave and the elongated wish to have met the pair earlier lead to a smiling picture. Neither smile nor regret cancels this negative answer.
+
+### AV-0237 · A report that nearly stops sounding like one
+
+S7 P15–58. Haru takes the grandeur out of “sudden retirement” and puts the blame on herself. Coney introduces another case. P29 nearly comes to rest on daily practice for people's smiles. A last, firmer らしくて puts the account back at a distance. The quoted すごいね at P38 sounds gentle, without an audible sneer. P42 still proposes what Coney thinks would have happened. At P43 the breath comes just after だって, the remembered wish stands out sharply and the voice eases on how little it took. P44 returns to the subject doing the wanting. Taking pleasure in others' smiles can come later. The low introduction of a qualification and sudden lift on long familiarity at P50 lead to a possible present job that fits Coney herself. Her account promises access it never explicitly authenticates. Haru says she does not understand the ensuing maxim.
+
+### AV-0238 · A compliment answers the wrong question
+
+S4 P2, S7 P61–72, S8 P0–9. PLAYER says すごいね to Haru and immediately dismisses cleaning as a waste. Much later, Haru quietly agrees to a further test and gives the word “last” a second emphatic outing in parentheses. S8 opens on her breath and question. Coney's emphatic praise of Haru answers an inquiry into how the equipment did. Haru's correction checks the praise with a catch in her voice. The brief questioning sound at S8 P4 repeats S5 P62 exactly. There it followed a question about why she dislikes idols, here an announcement that the tests have served their purpose. PLAYER's explanation breaks off. Three starts build to Haru's question about scouting, with 私を giving way to 私なんかを. The adults have heard the performance. Haru has to make them hear what she was asking.
+
+### AV-0239 · A comparison instead of an answer
+
+S8 P10–40. Coney changes from a high repeated charge to a low concentrated one. Mouth and brow change behind the glasses. The first face alone cannot establish crying. A short name, a direct question with stress on なに, an intake and a first soft 私は. Haru starts again, much louder, and tells the questioner how far short of her she falls. In the farewell she separates both addressees, then makes two topics of them and of Nanasta. An eyes-closed smile goes with a voice close to a cry on how hard staying would be. P30 still shows both, P31 has the left space empty. Coney can insist on Haru deciding for herself and already imagine her as one of the first intake. She tells PLAYER this after Haru leaves. Her voice eases down on the little body always fighting itself at P35–36 before bounding back up to claim a member. This is Coney's account of Haru.
+
+### AV-0240 · Memory changes the answer
+
+S9 P19–32. Seven identical recordings from S7 and S8 recur among fresh formulations. P24 has a different cue name from S7 P42 and the same 326,289 sample frames. P20 softens the two launches of S8 P17 to one and ends on もん. P27 has no exact earlier counterpart here. A breath, assent, repeated desire for singing and the desire to stand on stage again precede the exact return of S8 P14–16, including Haru's intake. In the earlier exchange that intake led to a protest about strength. This time the cut goes back to the children. No answer in Coney's presence. The editing lets Haru's own words precede the question they can answer.
+
+### AV-0241 · An answer heard before its speaker is seen again
+
+S9 P4–17,33–78. Miki offers to be a fan. Yūki numbers her father and Miki in that order. A taunt about fashion becomes a judgment on the individual. Yūki already says she can. Haru takes up なれる in two short projected bursts, then adds a condition and a forceful assurance. Three children still fill P42. The response at P43 is generic. At P46 Haru is back beside Yūki. Thanks travel both ways. The instruction to dry tears opens softly and the rule against crying has a coaxing lift. Encouragement turns to 私も with fists up. Only the child is pictured over the promise at P54. She thanks the stranger for supporting her. At Nanasta the two managers offer to help look for something still unnamed. P71 balances singing and dancing and makes room before the aim of bringing smiles. P73 needs two starts at the word audition. The set of Haru's face matches the fierce refusal at S2 P57. Where a written host announced entry seven as a winner in her memory at S5 P12, Coney now projects entry one and Haru's name at S9 P76. This time Haru asked to enter.
+
+### AV-0242 · What a breath cannot tell us
+
+S5 P17–18 and S10 P0–10. Same 215,634 sample frames of ragged panting, same one closed eye and sweat mark, changed setting and position. The earlier answer is frustration. A separate bright やっぱり and 楽しい now follow. P5 group 1 choice 1 yields two intakes before thanks at P6. Choice 2 leads through PLAYER's written reminder, hand graphic, impact command and cry of pain to a short vowel and fast apology at P9. The separate laugh suggested by えへへ is hard to isolate on replay. Keep the text. P10 restores the same stage and checked, hesitant inquiry on both routes. Neither audition quality nor relative exertion can be compared from the duplicated file.
+
+### AV-0243 · The judge who had once entered her name
+
+S5 P8–11,37–41 and S10 P12–51. The two earlier encounters put the same figures in the same positions while an application goes forward and a question about school is rebuffed. Now the boy is in the middle. His sister stammers on her own fault before he returns 関係ない with the added ownership of the problem. His lines here are written. His pass brings a caught intake and high wavering sound from Haru. A pale drop at the edge of her closed eye accompanies a wide smile at P23. Compare the dry smiling face and emphatic thanks at P28. Her request at P32 starts in distinct groups and rises into a single forceful appeal. PLAYER's written それでも takes up the form of Coney's first question at S2 P48. This one names the job. A warning and invitation precede a crisp yes, full name and pledge at P37. The joint cheer at P41 has one high thread I can distinguish. Haru checks the celebration twice to point out dust. P49 remains unresolved. The chapter title recording from S2 P17 returns at P50. No extra farewell can be supplied.
+
+### REV-0070 · REVISE · CL-B0002-001
+
+Keep “idol” as Haru's defensive compression of a history, with high local support. Replace constant enjoyment of both arts with repeated evidence for liking song, a denial of pleasure in one return to the stage, and an explicit declaration about dance at S9 P71. The dancer at S7 P27 belongs to Coney's example. Haru can sincerely dislike a stage experience. Repeated limits on what she will undertake and her account of the failed debut explain more than ordinary indecision. Shame remains an inference from self-blame and qualification language. AV-0233–AV-0234, AV-0236–AV-0237 and AV-0241. Apply to CHAR-0004 and EDGE-0005.
+
+### REV-0071 · STRENGTHEN · CL-B0002-002
+
+The transitional job title does real work. At S4 P15–19 Haru asks to continue when an objection could help her stop. She stresses the joining word and rules out debut. At S8 P0–2 she actually tries to make the evaluation about the equipment. AV-0233 and AV-0238 strengthen the interpretation against a one-off gag. Duty after signing at S5 P73 remains a serious rival motive. Limit “safe” to a distinction she can invoke. Coney contests it. Only the exclusion of idol work lapses, as PLAYER's new 兼 at S10 P44 shows. Retain REL-0008 and UNIT-0002 with this limit.
+
+### REV-0072 · PRESERVE · CL-B0002-003
+
+The lack of earlier assent survives even the strongest defense of Coney's perception. She may have correctly heard a desire Haru later confirms. She also offers one job under cover of another. PLAYER's fraud comparison is an objection. He has himself requested song. An offer to stay on staff remains open when Haru leaves. Her application and her assent after the warning are explicit. Keep “informed” within the stated limits of S10 P35–37. Neither full contractual information nor actual continuation on staff alone is shown. AV-0230, AV-0232–AV-0233, AV-0238–AV-0239 and AV-0243. Preserve REL-0007–REL-0010 with the interval qualifications.
+
+### REV-0073 · REVISE · CL-B0002-004
+
+Replace a third literal asking and a first discovery through giving advice with a change in what the words can accomplish. Haru asks from the telling, Coney in the encounter. Coney's question returns verbatim in recollection after Haru has named her wish. What Haru gives Yūki is encouragement and a promise. Her application to the adults follows. A reusable catchphrase would still have to account for the changed answer to an identical recording at S8 P15 and S9 P31. AV-0229, AV-0239–AV-0241. Restrict EDGE-0007 to this path through events.
+
+### REV-0074 · PRESERVE · CL-B0002-005
+
+Retain the reading that talent praise can displace an account of wanting. Coney's hypothetical lack of talent and the emphatic first wish at S7 P42–44 give this more content than a pep talk. Loneliness is reported for the unnamed girl. Distance from other children or overlooked effort could also explain it. Her own explanation would discriminate. Retain medium-high confidence in the contrast Coney makes. Applying that hurt or a full theory of fitness to Haru requires the restriction in REV-0085. AV-0237–AV-0238.
+
+### REV-0075 · DOWNGRADE · CL-B0002-006 and REV-0001 at B0002
+
+From high-confidence equivalence and confirmed connection to a leading, strongly signaled identity hypothesis. Haru's broken guess follows the presentation switch in one sequence. Calling the subsequent report autobiography assumes what is in dispute. The reported leader, knowing comparison and manager joke could come from someone intimate with the history. Keep the denial and Haru letting it stand. No confession, secret pact or disclosure to PLAYER here. AV-0235 and AV-0237. For PRED-0001 B0002 narrows the possibilities but lacks a completed introduction or independent confirmation of the referent. Retain the prediction unchanged. Read REV-0003 and REV-0005 as later strengthening and REV-0007 as a separate audience adjudication. Keep the later disclosure to PLAYER in KNOW-0002. The local downgrade changes EV-B0002-005, EDGE-0006 and KNOW-0005 without reversing those subsequent results.
+
+### REV-0076 · REVISE · CL-B0002-007
+
+Retain renewal through work and relationships. Cleaning leads to a find, and Haru still has the authority to interrupt the cheer for dust. Drop the inference that it made the equipment usable. Coney reports working gear, checks the light and announces the release of the stage separately. No reported fault and remedy link them. A comic return to the first task alone would miss both discovery and the altered job title. AV-0231–AV-0232 and AV-0243. Qualify WORLD-0004 and UNIT-0002.
+
+### REV-0077 · REVISE · CL-B0002-008
+
+From correction of the causal belief to testimony that contests it. The brother can speak for what he wants of his sister. He may be reassuring her protectively. He offers no independent school history. Her request to audition predates his appearance. Her question whether she may aim again and her answer to PLAYER follow his pass. His testimony carries weight without either granting membership or proving guilt extinguished. AV-0241–AV-0243. Read KNOW-0006, EDGE-0008 and REL-0011–REL-0012 accordingly.
+
+### REV-0078 · OPEN · CL-B0002-009
+
+Keep the possible burden of compulsory cheerfulness at low to medium support. At S9 P49 Haru frames it as a rule for idols while consoling a particular child. The gentleness of her appeal, her own wet-eyed smile and the welcome after the pass count against a universal ban. Audition aftermath and public performance could still have different rules. Test concrete demands to hide distress, her own account of costs and contrary responses over time. Later pressure in THREAD-0004 keeps the question relevant. It does not explain the whole of this turn. AV-0241 and AV-0243.
+
+### REV-0079 · REVISE · B0002 `1.1–1.2
+
+A. Replace an established obsolete posting with Haru's report of a flyer and PLAYER's explanation. Coney asks for a signature at S2 P70, confirmed later by Haru. She mentions more than one concern about her costume at S3 P7–12. The manager dates the footage at P40 and Coney qualifies what she can hear from the device at P34. A playback problem remains possible. Keep the role of the mother in enabling recognition. AV-0230–AV-0233. Amend EV-B0002-002–EV-B0002-003 and WORLD-0004.
+
+### REV-0080 · REVISE · B0002 §1.3
+
+B. A proposal to start on the stage and a call about the light precede the cut. A repeated assignment is raised. A completed count of shoots, a finished song question and a witnessed history of school trouble do not follow. Correct “unlit” and the simultaneous switch to the two picture states of AV-0235. Haru's admiration and guess follow those states. Retain past disclosure to Coney and the wish to have met both sooner. What the two would have done then remains counterfactual. No full joint test or reliable timing of PLAYER's arrival. AV-0234–AV-0236. EV-B0002-004–EV-B0002-005.
+
+### REV-0081 · REVISE · B0002 §1.4
+
+C. Coney arrives while Haru is practicing. Hold deliberate pursuit and a complete disclosed history in reserve across the gap at S7 P14. PLAYER's coincidence is teased and left standing, as a disputed account was at S5 P57. Earlier coordination would require separate evidence. Haru accepts aloud and privately intends a last time. Drop the inference of an agreed limit or of a requirement to stay impressive from the quoted praise. AV-0237–AV-0238. EV-B0002-006.
+
+### REV-0082 · REVISE · B0002 §1.5
+
+D. Preserve the independent readers' central finding of an available departure. Qualify the completed admission of intent. PLAYER begins an explanation at S8 P6 and Haru names scouting at P7. She has already intended an ending. Comfort makes staying costly. Coney's prediction is addressed to PLAYER and cannot enroll Haru. AV-0238–AV-0239. EV-B0002-007.
+
+### REV-0083 · REVISE · B0002 `1.6 and 2.2
+
+E. Keep the two parts of the taunt and the return of thanks. Restore the support of the other child and Yūki's own prior insistence. At S9 P42 Haru speaks with three children pictured. P43 identifies a child generically. At P47 Yūki thanks Haru. Retain a public promise without making it the first inward recognition. AV-0240–AV-0241 and REV-0073. EV-B0002-008.
+
+### REV-0084 · REVISE · B0002 §1.7
+
+F. The short route gives thanks with no object supplied. The other strongly suggests comic contact through the hand, effect and pain response. Neither the blow nor its timing can be recovered as continuous action. Surprise at the judge supports lack of warning. Yūki orders her fans at S9 P7. The brother's 一番のファンだった at S10 P17 is a retrospective claim of intensity. Withdraw chronological priority as well as any claim that he can settle the history by himself. Keep the present support. AV-0242–AV-0243. EV-B0002-009 and CHAR-0005.
+
+### REV-0085 · DOWNGRADE · B0002 `2.4–2.5
+
+G. Reduce a moral threshold of talent and repeated alienation in Haru to possible readings. She envies ability, also names guilt and quitting, and directs amazement toward Coney herself. The literal loneliness belongs in Coney's report. Replace four independent signals with a linked presentation and a set of hints mediated by the same speaker. Retain the force of the dramatic analogy and doubt about what she and Haru have agreed. AV-0235–AV-0238. See REV-0074–REV-0075.
+
+### REV-0086 · REVISE · B0002 `1.7 and 3.1
+
+H. Keep the double job and first recruit seen here. The roster is no census. The warehouse remains unfinished and the studio's future uncertain. Distinguish Haru's report of resumed attendance from her brother taking ownership of the problem. Retain the found device as a separate evidentiary occurrence with physical identity open. It does not adjudicate PRED-0002. Keep REV-0004 and the contents qualification in REV-0068. AV-0232 and AV-0243. WORLD-0003–WORLD-0004 and UNIT-0002.
+
+### REV-0087 · REVISE · AV-0003 and B0002 §2.7
+
+Retain all nine asset digests. Read the old numbers as database relation keys. In the order of AV-0003 the actual visual_relations.jsonl record indices are 3565, 3566, 4042, 4043, 5304, 5305, 4041, 4045 and 5026. The [correspondence](../09%20Audits%20and%20Manifests/T7S_B0002_FIDELITY_AUDIT.md#nine-image-locators) preserves the script, native pointer, null document reference and independent hash check. The AV-0004 queue is historical. Four spoken takes now heard, the S5 P47 musical take still outstanding.
+
+### Additional findings for Haru's first chapter
+
+| Claim | Class and confidence | Formulation | Evidence, rival and next test |
+| --- | --- | --- | --- |
+| `CL-B0002-010` | BOUNDED_INFERENCE · D1 · high locally | **The two offers ask “even so?” on different terms.** The first elicits willingness while leaving the work unnamed. The second names idol work in the question and follows a warning about scarcity. | AV-0230, AV-0243. S2 P45–51 and S10 P35–37. Ordinary conversational concession explains the recurrence of それでも. The timing of disclosure distinguishes what her answers can license. Check the actual terms before extending to a full contract. |
+| `CL-B0002-011` | THEMATIC_INTERPRETATION · D1 · medium-high | **The same answer can yield to a threat, honor a signature or volunteer a task.** Haru's やります gains its force from the proposal to which she responds and the refusal she can risk. | AV-0234. The verb is commonplace. Who sets the job and what happens if she declines supply the contrast. Her account would be needed to rank enjoyment and duty in the test. |
+| `CL-B0002-012` | BOUNDED_INFERENCE · D1 · high for the contrast | **The brother uses an exclusion twice.** At first it shuts down her inquiry. Later he takes ownership of his problem to free her to pursue a preference of her own. | AV-0243. S5 P39 and S10 P19. Both can be protective. The addition of his own responsibility and his request to her change the work of 関係ない. No certainty of earlier motive or of how much blame remains. |
+| `CL-B0002-013` | BOUNDED_INFERENCE · D1 · high for the pair | **The same effort sound can lead to opposite assessments.** Haru's next turn makes the difference between frustration and delight audible. | AV-0242. A production shortcut readily explains reuse. It cannot let the shared panting decide how either job felt. Separate performances would be needed to compare exertion or technique. |
+| `CL-B0002-014` | THEMATIC_INTERPRETATION · D1 · medium-high | **Family memory does work the device cannot do in this encounter.** A mother's humming connects a pictured stranger's hit to Haru and makes a request to sing possible. | AV-0232. S3 P34–44. Curiosity could have prompted a request anyway. The actual request asks for as much as Haru remembers. Neither hearing the original singer nor inheriting a particular device follows. |
+| `CL-B0002-015` | BOUNDED_INFERENCE · D1 · high for the exchange | **A compliment can fail by answering a different question.** Haru asks about the equipment and gets an appraisal of herself. She names the mismatch before the adults acknowledge the recruitment. | AV-0238. S8 P0–7. An affectionate joke remains possible. Her correction is explicit. An account of loneliness would require evidence beyond the correction. |
 <!-- T7S CLAIM EVIDENCE PAYLOAD END -->

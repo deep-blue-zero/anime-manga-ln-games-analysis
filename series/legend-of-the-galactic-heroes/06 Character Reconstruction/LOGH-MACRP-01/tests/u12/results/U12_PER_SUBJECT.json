@@ -1,0 +1,109 @@
+{
+ "Reinhard von Lohengramm": {
+  "probes": [
+   "U12-1-P01",
+   "U12-1-P02",
+   "U12-1-P03",
+   "U12-1-P04",
+   "U12-1-P05",
+   "U12-1-P06",
+   "U12-1-P07",
+   "U12-1-P14",
+   "U12-1-P16"
+  ],
+  "strict": [
+   "calibration U12-1-P03 (U12-J1)",
+   "calibration U12-1-P03 (U12-J2)"
+  ],
+  "outcome_only": [],
+  "attributed": [
+   "calibration U12-1-P03 (U12-J1)",
+   "calibration U12-1-P03 (U12-J2)"
+  ],
+  "coverage": "met"
+ },
+ "Siegfried Kircheis": {
+  "probes": [
+   "U12-1-P08",
+   "U12-1-P09",
+   "U12-1-P10",
+   "U12-1-P11",
+   "U12-1-P12",
+   "U12-1-P13",
+   "U12-1-P14",
+   "U12-1-P15",
+   "U12-1-P16"
+  ],
+  "strict": [
+   "calibration U12-1-P12 (U12-J1)"
+  ],
+  "outcome_only": [],
+  "attributed": [
+   "calibration U12-1-P12 (U12-J1)"
+  ],
+  "coverage": "met"
+ },
+ "Hildegard von Mariendorf (Hilda)": {
+  "probes": [
+   "U12-2-P01",
+   "U12-2-P02",
+   "U12-2-P03",
+   "U12-2-P04",
+   "U12-2-P05",
+   "U12-2-P06",
+   "U12-2-P07",
+   "U12-2-P14",
+   "U12-2-P15"
+  ],
+  "strict": [
+   "calibration U12-2-P06 (U12-J3)",
+   "calibration U12-2-P06 (U12-J4)",
+   "abstention U12-2-P06 (U12-J4)",
+   "primary U12-2-P07 (U12-J4)",
+   "calibration U12-2-P15 (U12-J3)",
+   "calibration U12-2-P15 (U12-J4)"
+  ],
+  "outcome_only": [
+   "U12-2-P07 (U12-J4)"
+  ],
+  "attributed": [
+   "calibration U12-2-P06 (U12-J3)",
+   "calibration U12-2-P06 (U12-J4)",
+   "abstention U12-2-P06 (U12-J4)",
+   "primary U12-2-P07 (U12-J4)"
+  ],
+  "coverage": "met"
+ },
+ "Paul von Oberstein": {
+  "probes": [
+   "U12-2-P08",
+   "U12-2-P09",
+   "U12-2-P10",
+   "U12-2-P11",
+   "U12-2-P12",
+   "U12-2-P13",
+   "U12-2-P14",
+   "U12-2-P15"
+  ],
+  "strict": [
+   "calibration U12-2-P10 (U12-J3)",
+   "decoy U12-2-P10 (U12-J4)",
+   "calibration U12-2-P11 (U12-J3)",
+   "decoy U12-2-P11 (U12-J3)",
+   "decoy U12-2-P11 (U12-J4)",
+   "calibration U12-2-P15 (U12-J3)",
+   "calibration U12-2-P15 (U12-J4)"
+  ],
+  "outcome_only": [],
+  "attributed": [
+   "calibration U12-2-P10 (U12-J3)",
+   "decoy U12-2-P10 (U12-J4)",
+   "calibration U12-2-P11 (U12-J3)",
+   "decoy U12-2-P11 (U12-J3)",
+   "decoy U12-2-P11 (U12-J4)",
+   "calibration U12-2-P15 (U12-J3)",
+   "calibration U12-2-P15 (U12-J4)"
+  ],
+  "coverage": "met"
+ }
+}

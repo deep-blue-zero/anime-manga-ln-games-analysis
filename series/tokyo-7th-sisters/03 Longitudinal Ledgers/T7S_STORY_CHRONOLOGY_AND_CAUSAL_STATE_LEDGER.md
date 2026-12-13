@@ -4,7 +4,7 @@ artifact_id: T7S_STORY_CHRONOLOGY_AND_CAUSAL_STATE_LEDGER
 artifact_type: story_causal_state_ledger
 series: Tokyo 7th Sisters
 generation: V1
-version: "11.163"
+version: "11.164"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -33,6 +33,8 @@ Read the complete manifest-bound logical ledger through its current owner, manif
 `event_records = 2813`; `world_state_records = 29`; `thread_records = 57`; `chronology_and_dependency_edges = 2789`; `last_closed_block = T7S_B0260`. The admitted horizon contains1136primary documents:235Main,280i-n-g,349Intimacy,45Short,12Legend,9ManyMerryParty,48Birthday and158Event, comprising every native Main family in `T7S_STACK_2034`, together with 87 source-bound inline movie-transcript occurrences across 86 unique source documents. Recommendation ranks 1–235 are consumed exactly; the formerly discontinuous EPISODE 3.0 ranks 179–218 are not duplicated. All eleven choice-bearing episodes are in EPISODE 1.0 and retain both authored branches; the ten later units have no authored choices. B0036 remains a recounted Seven Sisters interval. EPISODE 0.0 and 0.7 are later-consumed earlier-history families; Episode 5.0 has an explicit 2043 frame. Episode 6.0 is explicitly after AXiS and its tour and calls AXiS “last year,” but supplies no exact year; placement before Episode 5.0 is a bounded state-continuity inference. NANASUTA supplies no exact date or explicit relation to every Episode 6.0 event. All280admitted i-n-g episode documents,349Intimacy across49complete family portfolios,45independent Short messages and12complete Legend documents/6native pairs plus9ManyMerryParty documents and48independent Birthday portfolios plus158Event documents in43original portfolios are integrated; all further non-Main and every2053semantic state remain outside this ledger horizon. Legend route ordinals/recollections support bounded ordering, not an exact Main calendar or observed intervening contests. Formal comparisons between independent Intimacy occurrences do not establish before/after or causal order. Complete 2034 Main-family reading does not complete the separate 2034-era release. Source-family/menu topology remains owned by the topology document.
 
 Read the [B0001 qualification](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0001-event-qualifications--2026-12-13) with EV-B0001-003 and EV-B0001-006 for the disputed authority, the handover and the limits of what was heard or shown.
+
+2026-12-13 · [B0002 fidelity review](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0002-event-qualifications--2026-12-13). Haru's first chapter separates a working test, a personal wish, a public promise and an admission decision.
 
 ## Event record contract
 
@@ -889,3 +891,7 @@ The complete current story ledger is the manifest-bound logical prefix plus ever
 <a id="b0001-event-qualifications--2026-12-13"></a>
 
 [B0001 event qualifications · 2026-12-13](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0001-event-qualifications--2026-12-13)
+
+<a id="b0002-event-qualifications--2026-12-13"></a>
+
+[B0002 event qualifications · 2026-12-13](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0002-event-qualifications--2026-12-13)
