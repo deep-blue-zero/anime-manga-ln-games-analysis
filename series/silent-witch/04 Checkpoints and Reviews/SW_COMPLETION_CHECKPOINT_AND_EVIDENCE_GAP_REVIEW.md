@@ -5,218 +5,487 @@ artifact_type: checkpoint_review
 series: "Silent Witch: Secrets of the Silent Witch"
 series_id: silent-witch
 generation: V1
-version: "1.0"
-last_updated: "2026-10-14"
+version: "2.0"
+last_updated: "2026-12-13"
 status: canonical
-scope: "Bounded checkpoint after sequential-source completion: synthesis-input snapshot, evidence-gap classification, ledger-split decision, specialist-domain decisions, warranted character and relationship targets with acceptance criteria, and execution topology for the synthesis phase"
-source_boundary: "Japanese LN V01 to V12 and the companions IV -after-, IX -extra- and both -another- volumes, as closed in the sequential readings and the master ledger at commit 60b21a7; no web, adaptation, translation or commentary witness"
+scope: "Bounded checkpoint at the V13 boundary: synthesis-input snapshot, gate states, evidence-gap review classified by cause, ledger decision, final specialist-domain and relationship decisions, warranted monograph, relationship, specialist and downstream targets taken from the SW-MQ qualification record, acceptance criteria, execution topology for the V13 downstream phase, the standing obligation on the character layer and the relation to the authorized Multi-Agent Character Reconstruction Pass"
+source_boundary: "Japanese LN V01 to V13 and the companions IV -after-, IX -extra- and both -another- volumes; no web, adaptation, translation or commentary witness"
 created: "2026-10-14"
 canonical_home: "series/silent-witch/04 Checkpoints and Reviews/SW_COMPLETION_CHECKPOINT_AND_EVIDENCE_GAP_REVIEW.md"
-supersedes: []
+supersedes:
+  - series/silent-witch/90 Legacy and Superseded/SW_COMPLETION_CHECKPOINT_AND_EVIDENCE_GAP_REVIEW_V12_BOUNDARY.md
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
+synthesis_input_snapshot: "4bdeb6fd22499aabb9fbf39912f8a5e507179422"
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
 # Silent Witch — completion checkpoint and evidence-gap review
 
+*Version 2.0, the checkpoint at the V13 boundary. It succeeds version 1.0, the checkpoint written on 2026-10-14 at the close of the V12-plus-companions run. Version 1.0 is preserved as the [V12-boundary checkpoint](../90%20Legacy%20and%20Superseded/SW_COMPLETION_CHECKPOINT_AND_EVIDENCE_GAP_REVIEW_V12_BOUNDARY.md). The V12 checkpoint's target choices and decisions are preserved there as history and no longer govern production.*
+
 ## 1. Responsibility and authority
 
-The [synthesis architecture](../00%20Frameworks%20and%20Methods/SW_SYNTHESIS_ARCHITECTURE.md) places a bounded checkpoint and evidence-gap review between complete prospective readings and every retrospective product (section 9). This document is that checkpoint. It records:
+The [synthesis architecture](../00%20Frameworks%20and%20Methods/SW_SYNTHESIS_ARCHITECTURE.md) places a bounded checkpoint and evidence-gap review between complete prospective readings and every retrospective product (section 9), and gives the checkpoint one exclusive responsibility (section 3): the synthesis-input snapshot, gap classification, ledger decision, final domain decisions, warranted targets, acceptance criteria and execution topology. This document carries that responsibility at the V13 boundary. It records:
 
-- the frozen input snapshot;
-- the state of each completion gate;
-- the classification of evidence gaps;
-- the decision on the master ledger;
-- the final classification of the candidate specialist domains;
-- the character and relationship arguments that the evidence warrants, with acceptance criteria;
-- the execution topology for the synthesis phase.
+- the frozen input snapshot and the corrections bound into it (section 2);
+- the state of each gate and what remains open (section 3);
+- the evidence gaps, each classified by cause (section 4);
+- method fit and the ledger decision (section 5);
+- the final specialist-domain and relationship decisions, with the V12 decisions they replace (section 6);
+- the warranted targets: the SW-MQ outcomes, the relationship, specialist and downstream products (section 7);
+- acceptance criteria (section 8) and the execution topology actually configured (section 9);
+- the standing obligation on the character layer (section 10) and the relation to the authorized reconstruction pass (section 11).
 
-The owner's 2026-10-14 instruction authorizes the sequential run through every supplied Japanese work and "all artifacts per the synthesis architecture". This review treats that instruction as the separate authorization the architecture requires for full-series synthesis and for a reconstruction-readiness assessment (section 10, gate table). The instruction does not authorize reconstruction models, synthetic dialogue, global character enrolment, or admission of any web, adaptation or translation witness, and none is produced.
+**Authority.** The owner's instruction of 2026-12-05 advanced the canonical boundary through Japanese LN Volume XIII as a single operation, with "all warranted downstream analytical revisions and synthesis work" (corpus map; reconciliation 2.0 section 1). V13 closed on 2026-12-06. The architecture's V13 admission and role-gap review (section 10, version 1.30) recorded the material change, instantiated the qualification home `SW-MQ` in master ledger section 1A, added the legacy home and the errata register, and set successors at the canonical paths for generally revised products, this checkpoint among them. This document is that successor. It treats the 2026-12-05 instruction, as version 1.0 treated the instruction of 2026-10-14, as the separate authorization the architecture requires for full-series synthesis and a reconstruction-readiness assessment at the new boundary.
+
+**What the instruction does not authorize here.** No source beyond the admitted boundary; no web, adaptation, translation or commentary witness; no promotion or modification of the frozen G2 generation or the V1–G2 comparison, which entered only as verified diagnostic leads (reconciliation 2.0 section 11); no synthetic dialogue; no global character enrolment. The same instruction authorizes a Multi-Agent Character Reconstruction Pass after V13 is accepted and integrated on `main` (section 11); this checkpoint does not configure that pass and assigns no reconstruction grade or readiness tier.
+
+**Why a successor, not an edit.** Checkpoints are frozen at their boundary (architecture section 8: "Frozen sequential interpretations and checkpoints remain historical"). Version 1.0 is a genuine decision record whose decisions differ materially from those V13 warrants: its target list rested on a prominence test ("Thin entries stay thin … No dedicated home is warranted") that predates the self-contained monograph standard of the [initiation policy](../../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md#self-contained-character-monograph-standard), section 5.5.1 (policy 1.12, 2026-11-14), and architecture 1.29 (2026-11-17), which forbid restricting eligibility by role or roster. Two current checkpoints would split one exclusive responsibility. Version 1.0 therefore keeps its V12 boundary in the legacy home, and this version takes the canonical path (WP2 impact assessment section 2.1; architecture section 10).
 
 ## 2. Synthesis-input snapshot
 
 | Field | Value |
 |---|---|
-| Branch and commit | `series/silent-witch` at `60b21a7`, the closure of -another- (lower). |
-| Canonical entrypoint | [CURRENT_STATE_AND_CORPUS_MAP.md](../CURRENT_STATE_AND_CORPUS_MAP.md), version 1.20 at that commit. |
-| Source boundary | Japanese LN V01 to V12; companions IV -after-, IX -extra-, -another- (upper) and -another- (lower). Sixteen witnesses, each byte-locked with local locator packages. |
-| Admission order | V01–V04, IV -after-, V05–V09, IX -extra-, V10–V12, then the prequel upper and lower. Publication order, diegetic order and admission order are distinct fields, recorded per unit in the [source map](../01%20Source%20Lock%20and%20Inventory/SW_SOURCE_AND_CONTINUITY_MAP.md). |
-| Knowledge cutoff | The end of V12 for the main story's present; the prequel adds retrospection only. |
-| Sequential readings | Sixteen, each with an entry record committed before reading and an exit freeze. |
-| Observations | 3,042 source-bearing observations (V01 132; V02 120; V03 139; V04 128; IV -after- 166; V05 187; V06 219; V07 229; V08 300; V09 188; IX -extra- 188; V10 184; V11 240; V12 223; -another- upper 218, lower 181). |
-| Master ledger | Version 1.16: 179 local identities; 104 load-bearing claims with 916 revision events; 73 prospective questions, 46 retired with reason; 56 readiness evidence reviews; character, relationship, knowledge, world and form records through SW-S-0254, SW-R-0214, SW-K-0160, SW-W-0162 and SW-F-0068. |
-| Verification | Every quoted fragment and cited locator in every reading was verified against the sealed block and element maps before closure; the run path manifest records per-unit counts. |
-| Publication state | Commits through `60b21a7` exist locally. Earlier tranches are published in order under the stable-branch sequence; the remainder are queued. Synthesis products cite the snapshot commit, not the remote head. |
+| Branch and commit | `series/silent-witch` at `4bdeb6fd22499aabb9fbf39912f8a5e507179422`: the V13 closure (commit `1364c137`) plus the accepted WP1 corrections and the downstream prerequisites (commit `e629de07`, "reconciliation 2.0, corrections, qualification home"), merged with `main`. |
+| Versions at the snapshot | Master longitudinal ledger 1.22; claims and revisions ledger 1.2; reading errata register 1.1; longitudinal reconciliation 2.0; synthesis architecture 1.30; corpus map 1.33. |
+| Snapshot identity check | Performed for this checkpoint. The read-only copy used by every downstream author (a `git archive` of `series/silent-witch/` and `governance/` at the commit, created 2026-12-06 02:49 −05:00) was compared with the commit: eight governing files (both ledgers, the reconciliation, the errata register, the architecture, the corpus map, the V13 reading and checkpoint 1.0) are blob-identical, and the series tree holds 131 files in both. The six version numbers above were read from the files' own front matter. |
+| Canonical entrypoint | [CURRENT_STATE_AND_CORPUS_MAP.md](../CURRENT_STATE_AND_CORPUS_MAP.md), version 1.33, phase `V13_UNIT_CLOSED_DOWNSTREAM_REVISION_ACTIVE`. |
+| Source boundary | Japanese LN V01 to V13; companions IV -after- (AFTER04), IX -extra- (EXTRA09), -another- (upper) and -another- (lower). Seventeen witnesses, `SW-LNJP-V01` to `SW-LNJP-V13`, `SW-LNJP-AFTER04`, `SW-LNJP-EXTRA09`, `SW-LNJP-ANOTHER-UPPER` and `SW-LNJP-ANOTHER-LOWER`, each byte-locked with a local sealed locator package (V01's inside its fidelity-locator archive). All seventeen packages were reachable for this checkpoint. |
+| Admission order | V01–V04, IV -after-, V05–V09, IX -extra-, V10–V12, -another- (upper), -another- (lower), V13. Publication, diegetic and admission order remain distinct fields in the [source map](../01%20Source%20Lock%20and%20Inventory/SW_SOURCE_AND_CONTINUITY_MAP.md). |
+| Knowledge cutoff | The end of V13 for the main story's present: the eve of the Ashelpike holiday in the first week of 春起月, with the secret episode falling during chapters eleven to thirteen (reconciliation 2.0 section 5.2, row 22). V13 ends in the middle of the fight at Sloth's house. The prequel adds retrospection only. |
+| Sequential readings | Seventeen, each with an entry record fixed before reading and an exit freeze. V13 (reading 1.0, freeze `SW-FR-V13-EXIT`) was read under architecture section 6.1: a principal analyst, five independent source-facing specialists and an independent reviewer whose sample was sealed before any candidate existed; method 7.1 gate PASS WITH DOCUMENTED RESIDUALS. Frozen readings are never edited; their errors are carried by fourteen errata, SW-ERR-0001 to SW-ERR-0014. |
+| Observations | 3,434 source-bearing observations: the 3,042 of the V12 boundary and V13 obs. 001–392. |
+| Master ledger 1.22 | Identity tables of 195 rows carrying 196 keys, because one row holds both `sw.barrow` and `sw.malet` (reconciliation 2.0 section 4.1). The state block's figure of 194 local identities is an off-by-one miscount made at the V13 closure, commit `1364c137` (at V12 the state block equalled the row count, 179); it is kept only as history, and its correction is a record-hygiene item for the integrator; character, relationship, knowledge, world and form records through SW-S-0283, SW-R-0249, SW-K-0187, SW-W-0178 and SW-F-0090; 82 prospective questions, 47 retired with reason and 35 open, no prediction registered; 71 readiness evidence reviews (SW-RD-0001 to SW-RD-0071), no tier awarded; 73 monograph-qualification records, SW-MQ-0001 to SW-MQ-0073 (19 QUALIFIED_PENDING, 54 DEFERRED_EVIDENCE, none COMPLETE_AT_BOUNDARY). |
+| Claims ledger 1.2 | 111 load-bearing claims, SW-C-0001 to SW-C-0111; 945 revision events: SW-CR-0917 to SW-CR-0942 at V13 under the claim-review contract, SW-CR-0943 to SW-CR-0945 at the V13 reconciliation. No claim rejected or downgraded. The seven V13 claims (SW-C-0105 to SW-C-0111) are untested. |
+| Verification | Every locator and fragment in the V13 reading was checked against the sealed maps at closure (738 locator mentions; no bad locator or fragment). Every WP1 correction was checked against the primary source by an independent verifier before integration; M-06 and M-14 were not adopted. |
+| Publication state | The snapshot commit exists on the local `series/silent-witch` branch. Its publication, exact-head audit and later integration on `main` are recorded in Git and CI history, not here. Owner semantic acceptance is not claimed. |
 
-Retrospective products bind to this snapshot. A later change to a reading or the ledger does not enter a product silently; it requires a recorded amendment to the product.
+**Corrections bound into the snapshot.** The snapshot carries three layers of correction, and products use the corrected form of each:
 
-**Amendment at the commit carrying this review.** One factual error in the snapshot was found while the reconciliation data were gathered. The -another- (lower) reading at `60b21a7` placed the Sage selection about one year after the soirée of its first chapter, and the ledger's SW-K-0160 repeated the figure. The text gives about three years (ANOTHER-LOWER reading, Corrections, version 1.1). The reading and ledger are corrected in the same commit as this review. Products use the corrected interval, and the integrator checks every delivered draft for the earlier figure.
+1. *The V12-boundary correction, kept.* The -another- (lower) reading first placed the Sage selection about a year after the court soirée; the text gives about three years (checkpoint 1.0 section 2; reconciliation 2.0 section 2). V13 confirms the arithmetic from the other end: the selection lies about four years before V13's present (reconciliation 2.0 section 5.3).
+2. *The V13 closure errata.* SW-ERR-0001 (V12 synopsis: Monica *begins* to congratulate Cyril; the congratulation is cut off) and SW-ERR-0002 (ANOTHER-LOWER obs. 069: Melissa "left office", not "resigned").
+3. *The WP1 corrections* (reconciliation 2.0 section 9): SW-CR-0943 (SW-C-0086: the bell's part in the prison break is inference; Lude Klasen's drugged report stands beside it as a further, unconfirmed report); SW-CR-0944 (SW-C-0023: no romantic interest shown through V11; V12's distress concerning Cyril unnamed at V12; at V13 her own account, Clifford's diagnosis and the narration trace the named feeling back to that distress, which V13 thereby reveals, not creates); SW-CR-0945 (SW-C-0027: the V09 blood sample; the dependence Bernie imagined, met at V13); SW-ERR-0003 to SW-ERR-0014; the master-ledger corrections to SW-K-0045, SW-K-0075, SW-K-0158, SW-S-0158, SW-S-0182, SW-S-0225 and SW-P-0056, the new knowledge records SW-K-0186 and SW-K-0187, and the identity notes for Leonhardt (the emperor), Romaria and Karina's framer. Two further ledger notes from the downstream prerequisites are in the snapshot: the correction of SW-RD-0026's premise and the V13 qualification of SW-R-0191 (section 4).
+
+**Superseded wordings the integrator checks for in every delivered draft.** Version 1.0 asked the integrator to check every draft for the superseded prequel interval. The list at V13 is longer. A delivered product that contains any of the following, except as a quoted historical formulation marked as such, is returned for repair:
+
+| Superseded wording | Corrected form and authority |
+|---|---|
+| The Sage selection "about a year" after the soirée | About three years (ANOTHER-LOWER reading 1.1; SW-K-0160) |
+| Monica's dress gives way "as she congratulates him" | As she begins to congratulate him (SW-ERR-0001) |
+| Melissa "soon resigned" | Left office (SW-ERR-0002) |
+| The bell "broke" or "caused" the Neigal prison break | The bell's part is the inference of Adolf, Owen and Louis; Lude's attribution to Sloth is a drugged, unconfirmed report; who or what broke the prison is not narrated (SW-CR-0943; C-P08 as amended) |
+| Sloth "lacks attack magic" | Melissa observes that he uses none in the V13 fight and guesses he is an enchantment specialist (SW-ERR-0014) |
+| Isaac's practical training "begun", or "his own formula as his first spell" | Agreed at V12; no practice is shown through V13 (SW-ERR-0008; SW-P-0056; C-P04) |
+| Louis learns of Vivian's request | Shown to the reader alone (SW-ERR-0009; SW-K-0158; C-P07) |
+| A feminine English pronoun for Romaria | Romaria is narrated as a boy (SW-ERR-0004, SW-ERR-0011; C-P01) |
+| Isaac learns through Nero that Monica is the Witch (V08) | He learns that the Witch knows his name and the truth of ten years before; he does not learn that Monica, as Monica Norton, is the Witch, which comes at V09 (SW-ERR-0005; SW-C-0008) |
+| Cyril removes his brooch *after* Louis chokes him (V09) | The brooch first, by a plan fixed in advance, then the choke (SW-ERR-0006; C-P05 optional) |
+| Monica learns of Bernie's warning letter at V05 | She receives it at V06 (SW-ERR-0003) |
+| Mary tells Adeline the truth about Ray's mother | Adeline already knew it (SW-ERR-0007) |
+| "No link asserted" between the master Bartholomeus struck and Karina's framer | Karina's framer is Dahmisch at strong inference from V07 and V13, never narrated fact (SW-ERR-0012; SW-K-0187) |
+| Sloth "a Randall adventurer" | A fallen Randall knight (SW-ERR-0010) |
+| Venedict Rain's book "burned five years before" (V03) | Published five years before; the execution date stays an open chronology conflict (SW-ERR-0013; reconciliation 2.0 section 7, item 3) |
+| "Ike" a name Arc gave Isaac | A name Isaac's friends already used; he offered it to Arc (C-P02) |
+| Nero's viewpoint "absent" | Nero focalizes short segments in eight units (SW-RD-0026 correction note) |
+| Hubert "a master for gain" without qualification | Genuine teaching, begun by V12 before Monica's letter (V12 S17:E000381–E000382; V12 S19:E000100–E000168) and shown again at V13 (SW-R-0191 qualification) |
+| V12's distress "and shame" concerning Cyril | Distress concerning Cyril; the embarrassment of V12 S27:E000241 is named separately (C-P10) |
+
+**Amendment rule.** Every V13 downstream product binds to this snapshot. A later change to a reading, a ledger, the errata register or an SW-MQ record does not enter a product silently. It enters by a recorded amendment, and the integrator compares each delivered product with any change to shared state made after `4bdeb6fd` before accepting it.
 
 ## 3. Gate state
 
 | Gate | State at this checkpoint |
 |---|---|
-| Unit closure | Satisfied for all sixteen units. |
-| Sequential-source completion | Satisfied: every unit in the authorized boundary is closed; no gap required a scope reduction. |
-| Longitudinal reconciliation | Not yet satisfied. Assigned to the longitudinal reconciliation (`03 Longitudinal Ledgers/SW_LONGITUDINAL_RECONCILIATION.md`), which follows this review. |
-| Specialist readiness | Satisfied for the three domains classified WARRANTED in section 6, with debts bounded in section 4. |
-| Full-series synthesis readiness | Authorized by the owner's instruction; conditional on the reconciliation, the specialist and character arguments, and their convergence. |
-| Reconstruction readiness | Assessment authorized; models not authorized. |
-| Publication and audit | Per tranche, under the stable-branch sequence; separate from semantic acceptance. |
+| Unit closure | Satisfied for all seventeen units. V13 closed on 2026-12-06 with source coverage complete (the seven unviewed images are non-narrative) and analytical retention PASS WITH DOCUMENTED RESIDUALS. |
+| Sequential-source completion | Satisfied for the authorized boundary: the single operation of 2026-12-05 admits V13 only, and it is closed. No further admission is authorized. The numbered collection through V13 is not a terminal ending; V13's afterword announcement of a further volume is not an admission. |
+| Longitudinal reconciliation | **Satisfied** at the V13 boundary by the [longitudinal reconciliation](../03%20Longitudinal%20Ledgers/SW_LONGITUDINAL_RECONCILIATION.md), version 2.0, section 12, on the corrections of its section 9, which are applied in their homes in this snapshot. Claims are consistent (every earlier claim reviewed at V13, none rejected); knowledge states are consistent, with prequel states kept to their own time; the chronology holds as a partial order; forty-two apparent contradictions are classified, eight open and one partly resolved, none significant; identities are consistent after the alias and note corrections. Version 1.0 recorded this gate as not yet satisfied; version 1.1 of the reconciliation satisfied it at the V12 boundary, and 2.0 now satisfies it at V13. |
+| Specialist readiness | Satisfied for proceeding. The role-gap review the gate requires is the architecture's V13 review (section 10), whose substance is the WP2 impact assessment and specialist and relationship review. Three domains remain WARRANTED, each with a named selective update (section 7.4); qualification decisions are recorded (SW-MQ), as initiation policy section 9's role-gap audit requires; material evidence debts are bounded in section 4. The three updates themselves are outstanding production. |
+| Full-series synthesis readiness | **Not met at V13.** The V12-boundary gate was met at author level on 2026-10-14, but V13 changes central premises of the integrated synthesis (its culmination on "a feeling the text leaves unnamed"; WP2 impact section 2.11), and a changed central premise reopens the affected specialists and convergence (architecture section 10). The gate requires the three specialist updates, the relationship-arguments successor, the priority-1 monographs that carry V13's evidence (recommended, so that convergence reads V13-boundary portraits), convergence, and a statement listing every outstanding QUALIFIED_PENDING obligation (section 10). Authorized by the 2026-12-05 instruction. |
+| Reconstruction readiness | Assessment update authorized; no model, profile or synthetic dialogue is produced. The readiness assessment needs a selective update at V13 or a successor folded into the reconstruction pass (section 7.5). No tier is awarded here. |
+| Character layer | **Incomplete.** 19 subjects QUALIFIED_PENDING; none COMPLETE_AT_BOUNDARY; no monograph, including the four that existed at V12, has passed the separate self-containment and fidelity reviews (section 10). |
+| Publication and audit | Per tranche under the stable-branch sequence, each with its exact-head audit; superseded artifacts carry reciprocal metadata in the same tranche as their successors. Separate from semantic acceptance. |
+| Release/freeze | None declared. Owner semantic acceptance of the V13 reading and of the downstream products is not claimed. |
+
+What remains open, in short: the specialist updates, monographs and relationship successor; convergence and the integrated-synthesis successor; the readiness update; every monograph acceptance review; owner semantic acceptance; integration on `main` of the downstream products; and, after that, the reconstruction pass.
 
 ## 4. Evidence-gap review
 
-Each gap is classified as the long-series protocol requires: a material absence that blocks a target, a bounded omission that supports a scoped result, or an optional enrichment.
+### 4.1 How gaps are classified
 
-### 4.1 Material absences
+Version 1.0 classified gaps by effect, as the long-series protocol requires: a material absence that blocks a target, a bounded omission that supports a scoped result, or an optional enrichment. That axis is kept. At V13 each gap is also classified by **cause**, as architecture section 7, the character method's section 4.1 and the SW-MQ schema require, because a cause decides the remedy and a misdiagnosed cause turns a pipeline defect into a false property of a character:
 
-None blocks a target named in section 7. All prose, all narrative illustrations and all paratext channels of every admitted unit were inspected, except the members classified at lock as excluded (unrelated previews, notices, store images).
+- **Source limit.** Within an inspected opportunity the novels give little, or withhold by design. Remedy: state it; never fill it.
+- **Capture gap.** The source holds the evidence, but the readings did not record it, or recorded it without the distinction a target needs. Remedy: reinspect the sealed source before the dependent conclusion is drawn.
+- **Routing gap.** A reading records the evidence (justified local retention, architecture section 5.1) but the cumulative homes lack the route or compress it. Remedy: retrieve the full reading; the ledger row is a route, not evidence.
+- **Unresolved conflict.** Two records, or a record and the source, disagree. Remedy: reinspect and correct through the claim, erratum or ledger route, or record both formulations.
 
-### 4.2 Bounded omissions
+This checkpoint applies the capture/routing distinction strictly, on the basis of the character method's section 4.1, which separates cause (2), source evidence not sufficiently captured in the analytical corpus, from cause (3), evidence retained locally but not routed, and of architecture section 5.1, under which a compressed ledger is a route: evidence held by a reading but compressed in the ledger is a routing gap. The impact assessment's own section 2.13 calls the supporting-cast compression a routing deficiency. The SW-MQ records and the impact assessment sometimes call such ledger compression a capture gap. The SW-MQ rows are append-only and are not rewritten here; the difference changes no outcome, because either way the remedy is retrieval from the readings and the cause is never the character's.
 
-These are properties of the source boundary, not failures of coverage. Every product must state them where relevant.
+**Material absences.** None blocks a target named in section 7. All prose, narrative illustrations and paratext channels of every admitted unit were inspected at closure, except members excluded at lock (unrelated previews, notices, store images) and V13's seven unviewed non-narrative images. All seventeen sealed packages are locally available, so every capture gap below can be closed by reinspection. Several capture steps are, however, mandatory preconditions for particular targets (section 4.8).
 
-1. **The series is unfinished at V12.** Several threads are open at the boundary. The products treat them as open and register no predicted answers:
-   - the ice spirit's plan and the gate of audience (SW-C-0091; SW-P-0059, SW-P-0062);
-   - Mary's foreseen event (SW-P-0018);
-   - the selection of a seventh Sage (SW-P-0053);
-   - Isaac's foretold loss (SW-P-0066);
-   - Monica's and Cyril's unnamed feelings (SW-C-0093; SW-P-0069).
-2. **Identities the text withholds.** Five identities remain withheld, and products must keep them so:
+### 4.2 Source limits (bounded omissions)
+
+These are properties of the source boundary, not failures of coverage. Every product states them where relevant.
+
+1. **The series is unfinished at V13, and V13 ends mid-fight.** Thirty-five prospective questions are open (reconciliation 2.0 section 8), and products register no predicted answers. The threads most likely to bear on arguments: the night at Sloth's house (SW-P-0079); what Veronica wants with Cyril (SW-P-0074); Theodore and his box (SW-P-0075); the troublesome fate of the Ashley line (SW-P-0076); whether Karina and Bartholomeus meet (SW-P-0077); Isaac's plan with Nero (SW-P-0078); Tsetsilia's marriage and the Empire's unrest (SW-P-0080); the source of Nero's forms (SW-P-0081); Karina's other work (SW-P-0082); Mary's foreseen event (SW-P-0018); the seventh Sage (SW-P-0053); what Isaac will lose, narrowed to his reading (SW-P-0066); and the feelings, narrowed (SW-P-0069). Version 1.0 listed "Monica's and Cyril's unnamed feelings" as one open thread. At V13 they part. Monica's feeling is named in her own focalization, 「モニカはシリルに恋をしている」 V13 S23:E000400, after Clifford's diagnosis and the narration's completion of the working, 「シリルの縁談に対するモニカの感情は」 V13 S22:E001264 (SW-C-0106; SW-CR-0939, SW-CR-0944). Cyril's feeling stays unnamed: the narration certifies his words to her as an impulsive true feeling (V13 obs. 338) and names nothing more (SW-C-0093; SW-K-0163). Monica's love is named at V13 only, and no product may back-project it onto V04–V12 scenes; her V12 distress stays "distress concerning Cyril" at V12 (SW-CR-0944). The bar forbids treating the love as named, known to anyone or evidenced in V04–V11 scenes, or as known at V12. It does not forbid the revelation-order statement, required by C-P10 and SW-CR-0944, that V13 reveals the V12 distress concerning Cyril to have been this feeling, unnamed at V12.
+2. **Identities the text withholds, and identity levels.** Products keep withheld:
    - the patron called 閣下 (SW-C-0039; SW-P-0029);
    - the person Mary does not want to die, and the hidden small star;
-   - the seventh Sage;
-   - Hilda's collaborator (SW-C-0076; SW-P-0057);
-   - the prison's attacker by name.
+   - the seventh Sage, whose seat is unfilled;
+   - Hilda's collaborator, never identified with Woodman (SW-C-0076; SW-P-0057);
+   - the mediator of the medical-tool settlement;
+   - the prison's attacker as a narrated fact (Lude's attribution to Samuel Sloth is a drugged report);
+   - what Veronica wants with Cyril; who Theodore is and what his box holds; the Ashley line's fate and whom it touches; whom Tsetsilia secretly marries; the other two imperial artisans; what Karina's other work is; what Orteria is to the ice-spirit girl;
+   - the content of Isaac's plan;
+   - the source of Nero's human and cat forms (implied only).
 
-   The ice spirit's identity with the pale-gold girl is implied, not stated (SW-C-0086, SW-C-0091).
-3. **Prequel retrospection.** The two -another- volumes are read after V12. Their disclosures are recorded as supplemental retrospection and do not revise frozen numbered readings. Products must keep diegetic order distinct from reading order. For example, Louis's school years precede V01, yet were learned last.
-4. **Narrated interiority is uneven.** Focalization rotates. Some figures (Monica, Isaac, Louis, Cyril) have extensive interior access. Others (Mary, Clockford, Raul, the Sages) are seen mostly from outside. Arguments about motive must respect that asymmetry.
-5. **Written speech only.** All evidence is Japanese prose. No voice, timbre or performance evidence exists, and none is claimed.
-6. **Paratext separation.** Character cards, design materials, afterwords and jackets were read but are kept apart from narrative. Products may cite them only as paratext.
+   Inferred and implied identities are written at their levels (V13 reading section 10; reconciliation 2.0 sections 4.3–4.4): Ria with V11's bell-girl and with the girl of V13's chapter five, strong inference; Ria with V12's interlude ice spirit, implied only; V11's companion スロース with Samuel Sloth, strong inference; Michel with the Randall knights' brother, strong inference. Romaria, Ria and Veronica are distinct, and no two of V13's pale-gold ice figures are merged. Karina's framer is identified with the workshop head Dahmisch at strong inference only (reconciliation 2.0 section 4; SW-ERR-0012; SW-K-0187). Her framer is the head of the workshop where her brother worked (V13 S11:E000043, E000105); the descriptions match Dahmisch, the head Bartholomeus accused and struck (V07 S13:E000060–E000066, E000084–E000090), and the workshop head who, Bartholomeus says at V13, made her forge (V13 S17:E000227, E000259). The V13 reading asserted no link; SW-ERR-0012 corrects that to this strong inference. Products state the identity as inference from V07 and V13, never as narrated fact.
+3. **Prequel retrospection.** The two -another- volumes are read after V12 and before V13. Their disclosures are supplemental retrospection; they revise no frozen reading, and their knowledge states belong to their own time (Louis is not shown to learn of Vivian's request at any point). The prequel claims SW-C-0095 to SW-C-0104 have been tested once by a numbered unit, V13, which bears on none of them; products do not use them to explain the numbered present without a numbered-track observation beside them (reconciliation 2.0 section 3.4).
+4. **Narrated interiority is uneven, but not in the shape version 1.0 gave it.** Version 1.0 said that Mary, Clockford, Raul and the Sages "are seen mostly from outside". The qualification evidence corrects this. Raul has viewpoint segments in V07, V09, V11 and V13 (SW-MQ-0008); Mary in nine units, registered almost wholly as observation without motive (SW-MQ-0015, with the count corrected by SW-MQ-0088); Ray in V04, V06, IX -extra- and V12 (SW-MQ-0011); Hubert in V06, V09, V11 and V12 (SW-MQ-0010); Clockford only in the V08 secret episode (SW-MQ-0019). What is scarce for most supporting figures is motive-bearing interior, and its capture in the readings, not viewpoint as such. Clockford's asymmetry is a source limit; Mary's is mixed, partly a source limit by design (her aims are withheld) and partly a capture gap (section 4.3). Arguments about motive respect the asymmetry where it is real and do not inherit it where the readings simply compressed.
+5. **Written speech only.** All evidence is Japanese prose. No voice, timbre or performance evidence exists; written register is not performed voice.
+6. **Paratext separation.** Character cards, design materials, frontispiece framing, afterwords and jackets are paratext and never narrative fact. Where V13's character list conflicts with its narrative, the narrative governs (reconciliation 2.0 section 7, item 41).
+7. **Claims resting on one volume.** SW-C-0105 (liking learned) and SW-C-0106 (love as an equation) rest on one volume each and are cited with their observations; SW-C-0111 (leverage, not courts) is bounded by its own wording to V13, and a later court or magistrate would test it.
+8. **Absences at V13 within the inspected opportunity.** Louis appears only in a memory of the V01 mission (V13 obs. 317) and by reference; Mary, Ray, Rosalie and Wildianu (card only) are absent; there are no Erin scenes for Isaac; Hubert has no interior after V12. The drugged embrace's normative question is left by the text where the V13 reading leaves it: the volume does not raise consent, keeps Cyril's own condemnation beside the narration's certification, and closes in comedy (V13 reading section 8.3; SW-CR-0919). Products do not supply the evaluation the text withholds.
 
-### 4.3 Optional enrichments, left open
+### 4.3 Capture gaps
+
+**Rosalie's speech: confirmed as a capture gap by reinspection.** SW-MQ-0014 records Rosalie's voice and register as "barely recorded (capture gap likely; source limit possible)" and requires the monograph author to reinspect the -another- packages before drafting her speech. The readings bear this out: the ANOTHER-UPPER reading's section 6.5 and section 7.2 give her mana, choices and states and no speech feature at all. A bounded reinspection for this checkpoint (dialogue adjacent to narration naming her, across both prequel packages, with each speaker attribution checked in context) shows that the source holds a full, recipient-conditioned register. She uses 私 and addresses Louis as 貴方 (for example ANOTHER-UPPER S24:E000320); to Louis her register is cool and directive, 「着替えるなら、寮で着替えなさい」 ANOTHER-UPPER S16:E000161; to her father, Birdland Verde, it is formal and deferent, 「お久しぶりです、お父様」 ANOTHER-UPPER S20:E000559; to Adolf it is plain and decisive, 「私、ルイスと婚約するの」 ANOTHER-LOWER S15:E000263; and under amnesia it stays composed and courteous, 「どなたか、医者の方を呼んでくださる？」 ANOTHER-LOWER S17:E000079. The gap is therefore a capture gap, not a source limit. The probe is not a speech capture: the monograph author still captures her register in full before writing coverage item 6, and the readiness wording "Thin" in SW-RD-0052 and SW-RD-0055 is not evidence about her speech (section 4.5).
+
+**Hilda's speech: confirmed as a capture gap by reinspection.** SW-MQ-0028 records Hilda's register as "described nowhere (probably capture gap)" and sets a speech capture review as one of her reassessment triggers. SW-MQ-0028 names the focalized V08 and IX -extra- prologues as her evidence. The same bounded probe of V04, V08 and IX -extra- shows that her speech is present and differentiated in the V04 prologue, a substantive exchange with Monica in V08 chapter twelve, and the IX -extra- prologue. The readings record some of her lines (V04 obs. 006–008, the last noting the prologue's comic register; EXTRA09 obs. 009) but describe no register, so the capture gap is an undescribed register, not absent speech. She uses 私 and addresses Monica as 貴女 (for example V08 S24:E000483); her register runs from teacherly encouragement, 「私が魔術の基礎を教えるわ」 V04 S11:E000244, through the grave confession of V08 chapter twelve to plain domestic warmth, 「おかえりなさい、モニカ」 EXTRA09 S40:E000542, with a comic grandiosity in the baking scene of the IX -extra- prologue. This changes the cause of one of her gaps, not her outcome: SW-MQ-0028's deficiency rests chiefly on little variation (she is almost always with Monica), and her collaborator stays withheld. Whether the speech evidence moves her assessment is for the next qualification review, which records a new row if it does.
+
+**Other capture gaps recorded in the qualification evidence, not reinspected here.**
+
+- Owen Wright's speech is never quoted in the readings (SW-MQ-0030); Casey's pronoun was unrecorded (SW-MQ-0024) and is now read in the source: she calls herself 「私」 (V02 S26:E000370).
+- Mary's viewpoint segments are registered almost wholly as observation without motive (SW-MQ-0015). Her monograph has since reread them in the source. Both causes hold: the readings left out motives that the text states, such as her mission (V03 S25:E000413), and the text itself withholds what she foresees and why she tested Monica (SW-P-0018, SW-P-0024).
+- Eliane's six focalized segments are recorded compactly, and her deferral "rests on the record, not on the source" (SW-MQ-0029).
+- Interior segments registered without itemization: Raul's and Hubert's V09 segments; Neil's V09 chapter (SW-MQ-0008, 0010, 0025); parts of Ray's V06 and IX -extra- interior (SW-MQ-0011).
+- Nero's short viewpoint segments in V08–V10 and IX -extra- are one-line rows (SW-MQ-0009); the readings' scene tables locate them.
+- The speaker of 「……あれは、恐ろしい魔女だな」 V09 S19:E000523 (V09 obs. 114) is not named in the register; the Clockford monograph verifies it in the source before any attribution (SW-MQ-0019).
+
+### 4.4 Routing gaps
+
+**Supporting-cast compression in SW-S.** Many pre-V13 SW-S rows for supporting figures say "Keep thin", cluster five to thirteen figures as "smaller states", or leave the register field empty; the only enriched group-B rows are Rosalie's two prequel rows, repaired by the 2026-10-14 audit (WP2 censuses A, B and C; impact section 2.13). Instances that bear on targets: no SW-S rows for Lana at V04 or V08, and a folded V12 secret episode; Bartholomeus's V05, V06 and V10 states as keep-thin rows despite focalized segments; Bernie's V05 and V09 states in clusters; Glen's V11–V12 conduct absent from SW-S; Isabelle's V11–V12 conduct, for which SW-S holds her only as a key in smaller-states clusters without content of her own (SW-S-0198, SW-S-0234); Wildianu's V06 and V11–V12 conduct absent; Elliott's V04, V07, V09 and IX -extra- evidence compressed; Melissa's three V11 focalized chapters reduced to one smaller-states line; Albert's and Bridget's terse rows; Clockford's thin rows; no SW-S row of Birdland's own. The readings retain this evidence, so the gap is one of routing. It is not a split trigger (no ownership conflicts) and not a literary judgment: "Keep thin" and readiness wording in SW-S or SW-RD are not qualification decisions. Architecture section 7's definition of a thin record supports the principle; the sentence itself is impact A6's proposed amendment to architecture section 7, not yet in architecture 1.30 and outstanding for phase 8. Every monograph brief routes its author to the full readings, and acceptance checks that the author did so (section 8, criterion 10).
+
+**SW-R-0191: now qualified.** The row recorded Hubert's relation to Norman as "A master for gain; a sharp pupil". The V13 specialist finding S3 F48, adopted at V13 closure (V13 reading section 7.11), shows genuine teaching, which V12 had already shown to be under way before Monica wrote to him (V12 S17:E000381–E000382): Hubert has Norman learn the faces of the senior people present, find the highest-ranking mage by worn robes and staffs, and study a rival company's sales method as an assignment (V13 S21:E000061–E000075, E000689; V13 obs. 192–193). The finding was not routed to the row at closure. The downstream prerequisites added a V13 qualification to SW-R-0191 on 2026-12-06 ("gain is not the whole relation"), so the routing gap is closed at the record. Products that rely on the row (the masters specialist's sections 8.4 and 10; the Hubert monograph) use the qualified form; C-P03 separately corrects the scope of the sealed rings.
+
+**Missing directional rows.** The censuses found no Raul↔Melissa row, no Rosalie→Birdland, Glen, Lionel or Adolf rows, no Mary→Ray, Isaac or Raul rows, no Ray→Adeline row, no Raul→Monica row for his V13 care, and no record of Adolf's refusal of the bell-girl's offer (V11 obs. 019) or of Bradford as the common source of Owen's and Adolf's ambitions (ANOTHER-UPPER obs. 078; V11 obs. 133). The impact assessment calls these capture gaps; where the readings hold the observation, as they do for each, they are routing gaps by this checkpoint's definition. Authors retrieve the readings; the integrator may add rows through the ledger's write rules when a product's closeout records them.
+
+### 4.5 Unresolved conflicts
+
+**Resolved at this boundary: SW-RD-0026's premise.** The readiness review SW-RD-0026 (V05 exit) gave "Nero's viewpoint absent" as its gap. The readings' scene tables contradicted it: Nero focalizes short segments in V01 (S24:E000016–E000172) and V02 (S22:E000378–E000408), and later in IV -after-, IX -extra-, V08, V09, V10 and V13 (census C section 1). The premise was wrong when written. A correction note dated 2026-12-06 now stands in the row; the evidence status and the absence of a tier are unchanged. SW-MQ-0009 lists the error as a capture gap; it was a record contradicting the readings, now corrected, and the residual capture gap is the one-line rows of section 4.3. Products, the readiness update and the reconstruction pass use the corrected premise.
+
+**Open contradictions** (reconciliation 2.0 section 7): Venedict Rain's execution date against the book's publication (item 3); the Heims-Naria date (item 6); Cyril's brooch (item 7); the ice spirit's apparent ages (item 17, not harmonized by the implied identity); Lynn's love (item 24); Louis's house (item 27); who broke Neigal prison (item 33); Clockford's patronage of Serendia at V13 against his expected withdrawal at V09 (item 39); item 18 (the recurring name スロース) partly resolved. Products record an open item where it bears on an argument and do not resolve it.
+
+**Conflicts between records, open.**
+
+- SW-RD-0052 and SW-RD-0055 call Rosalie "Thin"; the audited SW-S rows SW-S-0238 and SW-S-0247 and the probe of section 4.3 contradict that as a description of the evidence. The readiness wording is a readiness note and confers no literary judgment; the readiness update re-diagnoses it under method section 4.1.
+- A small tension within V13 between Monica's reading of Lana's "blush" and the reading's model-not-lover account (V13 obs. 083, 190; SW-MQ-0005). The Lana monograph states both and decides only on evidence.
+- SW-MQ-0006 records whether the master Bartholomeus struck (V03 obs. 124) framed Karina as a source limit with "no link asserted". SW-ERR-0012 and SW-K-0187, in the same snapshot, hold the framer's identity with Dahmisch at strong inference (V07 S13:E000060–E000090; V13 S11:E000043, E000105; S17:E000227, E000259). SW-MQ rows are append-only and earlier rows are never rewritten: at installation the integrator appends a superseding SW-MQ row for Bartholomeus that records the corrected cause and cites the row it replaces. Meanwhile the Bartholomeus monograph uses the corrected level, and the gap narrows to what V13 leaves unnarrated. *Resolved since:* the row's gap cell was corrected on `main` (commit `d5cb0807d`) to "strong inference, not stated in the text", so no further change to it was needed.
+
+**Resolved at this checkpoint: the identity count.** The identity tables hold 195 rows carrying 196 keys (one row holds both `sw.barrow` and `sw.malet`), as reconciliation 2.0 section 4.1 gives. The master ledger's state block reads 194, an off-by-one miscount made at the V13 closure, commit `1364c137`; at V12 the state block equalled the row count, 179. The earlier figure is history only. The integrator corrects the state block as record hygiene; no product depends on the count.
+
+### 4.6 Gaps in the WP2 censuses and the qualification evidence base
+
+The SW-MQ outcomes rest on a review that used three evidence censuses compiled in fresh contexts. The censuses are finding aids, and their limits bound what the outcomes can claim:
+
+- **No source reinspection.** By instruction the censuses read the readings and ledgers, not the novels. Every census diagnosis of "capture gap" against "source limit" is therefore untested against the source unless later reinspected. This checkpoint reinspected two (Rosalie and Hilda, section 4.3); both proved capture gaps. The others (Owen, Casey, Eliane, Mary's motive) remain diagnoses.
+- **Pre-correction state.** The censuses cited V13 from the frozen candidate v0.3, not the integrated reading 1.0 (identical in IDs; differences administrative), and read the ledgers while the V13 rows were being merged, so their line numbers are stale and their IDs stable. They predate the WP1 corrections: Romaria's pronoun, the framer level, Isaac's practice, the V09 blood sample and Sloth's attack magic all appear in their pre-correction forms where they appear at all. Authors apply the errata and claim events of section 2.
+- **Uneven source scope.** Census A did not read the V13 specialists S1, S2, S4 and S5 or the V13 specialist reconciliation, nor most of the readings' sections 8–10; census B used S1 only for pronoun and address facts; census C used S1 for speech only. Speech evidence in the censuses is accordingly uneven, which is one reason speech gaps cluster in the outcomes.
+- **One-row deferrals.** The thirty-eight DEFERRED_EVIDENCE records SW-MQ-0036 to SW-MQ-0073 were assessed "on the cumulative homes and the censuses" (WP2 qualification section 3.4). Several rest on records this checkpoint classifies as routing gaps (Birdland has no SW-S row of his own; Benjamin, Robert and Byron have no census entry). Their deferrals are sound on the evidence assessed, but they are not source-based judgments; at each subject's trigger the reassessment retrieves the readings.
+- **Sampled verification.** The qualification analyst spot-checked a sample of census citations (sixteen, all matching); the rest were not individually verified. The WP2 reviewer read the existing monographs and specialists by section, not every line, and did not read the V13 reviewer's report (R2) or the specialist reconciliation except by search (WP2 impact section 7; working notes). Producers verify the impact lists against the full documents.
+- **Naming.** Census A writes "Bridget Greyham"; products use Bridget Greyham (ブリジット・グレイアム; SW-MQ-0017).
+
+### 4.7 Optional enrichments, left open
 
 - Printed pagination, which the locator grammar does not need.
-- The covers, title pages, store images, inline glyphs and preview images classified as not viewed at lock.
-- The web serial, the web side stories, the related Rosalie web work, the comic adaptations and translations. All are outside the run, and no comparison is commissioned.
+- The covers, title pages, store images, inline glyphs and preview images classified as not viewed at lock, and V13's seven unviewed non-narrative images.
+- The web serial, the web side stories, the related Rosalie web work, the comic adaptations and translations: outside the boundary, with no comparison commissioned.
+
+### 4.8 Mandatory evidence steps before acceptance
+
+| Target | Required step (REQUIRED, not optional) | Gap cause |
+|---|---|---|
+| Rosalie monograph (SW-MQ-0014) | Full capture of her speech from both -another- packages before coverage item 6 is written | Capture |
+| Clockford monograph (SW-MQ-0019) | Verify the speaker of V09 obs. 114 in the source before attributing it | Capture |
+| Nero monograph (SW-MQ-0009) | Locate his viewpoint segments from the scene tables; use the corrected SW-RD-0026 | Capture; corrected conflict |
+| Every new monograph, and the three successors where they treat supporting figures | Retrieve the full readings where SW-S compresses; reinspect the source where a reading cannot settle a load-bearing point, or hold the conclusion and record it | Routing; capture |
+| Hubert monograph; masters specialist | Use SW-R-0191 as qualified and C-P03 | Routing (closed at the record) |
+| Bartholomeus monograph (SW-MQ-0006) | Use the strong-inference level of SW-ERR-0012 and SW-K-0187, not the row's "no link asserted" | Conflict between records (section 4.5) |
+| Readiness update | Re-diagnose section 8 of the assessment under method section 4.1, using SW-MQ only as a finding aid | All four |
+
+If a required step cannot be performed, the affected conclusion is held, not downgraded, and the blocker is recorded in the product's closeout (architecture section 5.1).
 
 ## 5. Method fit and the ledger decision
 
-The method held across sixteen units without strain:
+The method held at V13 under a more demanding configuration. V13 was the first unit read under architecture section 6.1, with a principal, five independent source-facing specialists and a reviewer whose source-first sample was sealed before any candidate existed; the reconciliation adjudicated 242 specialist findings and 17 review findings. It was also the first unit reviewed under the claims ledger's claim-review contract: all 104 earlier claims were reviewed and receipted, and 26 events were written, only for exceptions. One recorded departure from section 6.1: the principal did not integrate, and a separate session integrated and wrote the repository (architecture section 10, V13 review).
 
-- short verified Japanese fragments;
-- exposure disclosed at every entry freeze and no registered predictions after exposure;
-- paratext kept apart from narrative;
-- supplemental retrospection labelled by witness.
+The standing practices hold and are now seven: short Japanese fragments verified mechanically against the sealed maps; exposure disclosed at every entry freeze; no registered predictions after exposure; paratext kept apart from narrative; supplemental retrospection labelled by witness; the named-subject and referential-clarity standard of the [handoff contract](../../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md), section 15, with its knowledge-boundary safeguards; and the rule that withheld identities are never resolved by inference. Two homes added since version 1.0 belong to the method's discipline: the [reading errata register](../08%20Audits%20and%20Manifests/SW_READING_ERRATA_REGISTER.md), which corrects frozen readings without editing them, and the qualification home, which keeps literary qualification apart from readiness.
 
-Two standing practices emerged during the run and are recorded here for the products. The first is the named-subject and referential-clarity standard of the [handoff contract](../../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md), section 15, with its knowledge-boundary safeguards. The second is the rule that withheld identities are never resolved by inference in analytical prose.
+**The V12 ledger decision and what followed it.** Version 1.0 decided to "retain the single master ledger", reconsidering a split only if the reconciliation found independent revision pressure. Later the same day the owner-commissioned ledger architecture correction found that pressure: every claim had been reviewed and given an event at every unit, and the claims had grown to 58 per cent of the master file. Claims and revision events moved to the [claims and revisions ledger](../03%20Longitudinal%20Ledgers/SW_CLAIMS_AND_REVISIONS_LEDGER.md) (architecture section 4). The V12 decision is preserved in the legacy checkpoint as history.
 
-**Ledger decision: retain the single master ledger.** At 179 identities and 104 claims it is long, but length alone is not a reason to split (architecture section 4). No typed section has conflicting ownership. Specialists retrieve through stable record IDs without needing separate files. The synthesis products cite claim, revision, record and observation IDs, and do not copy ledger rows. A split is reconsidered only if the reconciliation finds independent revision pressure.
+**Ledger decision at V13: no further split.** The nine typed sections of the master ledger absorbed V13 without strain (V13 reading section 9.4), and the claims ledger's review contract worked at its first unit (WP2 impact A12). The monograph-qualification records enter the master ledger as a new typed family, section 1A (`SW-MQ`), placed after character state and kept apart from readiness (SW-RD), so that a qualification outcome is never read as a readiness state. This is an addition under architecture section 10's amendment rule, not a split; SW-RD remains MONITOR, with a split proposed only if reconstruction models are authorized. Synthesis products cite claim, event, record, qualification and observation IDs and do not copy ledger rows.
 
-## 6. Specialist-domain decisions
+## 6. Specialist-domain and relationship decisions at V13
 
-The candidate domains were monitored at V01, at the V04 boundary and at the V12 boundary. Their final classification:
+### 6.1 Domains
 
-| Domain | Decision | Basis |
+The candidate domains were reviewed at V01, at the V04 boundary, at the V12 boundary, at checkpoint 1.0 and, for V13, in the architecture's V13 review on the evidence of the WP2 specialist and relationship review. Each V12 decision was re-made on V13 evidence, not carried by default.
+
+| Domain | V12 decision (checkpoint 1.0) | V13 decision | Basis | Home and reconsideration trigger |
+|---|---|---|---|---|
+| Disclosure, knowledge and narrative withholding | WARRANTED | **WARRANTED** (retained) | V13 is the series' most explicit staging of the thesis that disclosure belongs to the entitled holder: Bernie's principle that the one who owes an apology chooses its time, obeyed by Monica for Karina and turned on Bernie (V13 obs. 181–186, 189; SW-C-0108; SW-CR-0921); protective concealment as the volume's pattern, with Veronica and Cyril as the exceptions; the subtitle's word for a secret, which Melissa turns on Monica's love, 「隠しごと」 V13 S25:E000260 (V13 obs. 379); relay focalization (V13 obs. 176, 189, 329; SW-F-0079); leverage chosen over denunciation (SW-C-0111). | Existing specialist, major selective update (section 7.4). |
+| Expertise, mathematics and the constraints of magic | WARRANTED | **WARRANTED** (retained) | The faculty fails under distress, then frames the feeling as a solved equation (V13 obs. 032, 102, 244–245, 263–265; SW-CR-0922); memory and counting as instruments (V13 obs. 150, 155, 302); Cyril's constitution as vulnerability and the object of a search (V13 obs. 246, 321, 329); deregulation by subsidy (SW-CR-0931); contracts, light instead of blood, dragons' eating (SW-W-0167, SW-W-0168); the economy of making (SW-C-0107). | Existing specialist, selective update; interim home for the spirits domain's contract and consent material. |
+| Masters, apprentices and transmission | WARRANTED | **WARRANTED** (retained) | Transmission of ordinary pleasure from Lana to Monica to Isaac (SW-C-0105; SW-CR-0935); Lana's chosen example to Rick and Norman (V13 obs. 208, 210); Hubert's genuine teaching (S3 F48; SW-R-0191 qualified); Bartholomeus as the head who sees the whole (V13 obs. 119, 187); houses: the Roseburg sanction, the Ashley "fate", the Randall enchanters (V13 obs. 281, 305, 367). | Existing specialist, selective update. |
+| Spirits, curses and the old era | DEFER | **MONITOR** (from DEFER) | V13 gives the winter arc a household (Samuel Sloth, Lude Klasen, Veronica, Ria; SW-C-0109) and a candidate thesis across the corpus: non-human beings defined by whom they attach to and whether the bond is chosen (Nero, SW-C-0013; Wildianu, SW-C-0082; Darrell's housed spirits, SW-C-0080; Romaria's unasked sealing, SW-C-0061; Veronica's contract). Not WARRANTED: the arc's load-bearing identities are inferred, implied or reader-only, and V13 stops mid-fight, so the strongest counterargument (a serial hook with no settled thesis) cannot yet be answered. | Interim homes: numbers and magic (spending other beings); the integrated synthesis (open structure). **Trigger:** a unit that states Ria's identity or aim, settles the fight at Sloth's house or discloses Veronica's purpose. Strongest candidate for WARRANTED. |
+| Affiliative or romantic ambiguity | MERGE_INTO_EXISTING (relationship arguments) | **MERGE_INTO_EXISTING** (retained; home expanded) | V13 is the domain's densest unit: Monica's love named from outside and accepted (SW-C-0106); Isaac's love and fear of loss (V13 obs. 085, 266–267); Cyril's words certified, his feeling unnamed (V13 obs. 338); Melissa's infatuation (V13 obs. 381–382); Clifford's self-description, 「惚れた弱み」 V13 S21:E000525 (V13 obs. 202). The evidence remains dyadic and directional, and the relationship document's cross-dyad section already argues its patterns. | Relationship arguments section 9 and the monographs' coverage item 9. **Trigger:** a unit that makes affiliation a cross-cast argument no dyad can hold. |
+| Withdrawal, coping and past harm without diagnosis | MERGE_INTO_EXISTING (monographs) | **MERGE_INTO_EXISTING** (retained) | V13 adds person-specific mechanisms: Monica's request not to be disliked, tied by the narration to her childhood (V13 obs. 335); Isaac's erased tastes (V13 obs. 098–099); Cyril's remembered vow (V13 obs. 311); Bartholomeus's flight and drink (V13 obs. 107). A cross-cast typology would risk the diagnosis the method forbids. | Monographs, including the new Bartholomeus monograph. |
+| Japanese voice, silence, humour and ethical treatment | MERGE_INTO_EXISTING (monographs; synthesis form) | **MERGE_INTO_EXISTING** (retained) | V13's fifty-two voice findings are person-level speech evidence, which policy section 5.5.1 item 6 now places in each monograph. SW-C-0016 is preserved with a significant reason at V13 (SW-CR-0919); V13 adds a line between coercion by those who protect (comic) and coercion for gain (criminal). | Monographs (speech); integrated synthesis sections 6 and 7.3; relationship arguments for the embrace. **Trigger:** a unit that revises SW-C-0016. |
+| School, aristocratic institutions and available agency | Absorbed into disclosure ("mostly concealment under rank") | **MONITOR** (re-opened; rescoped as institutions, commerce and available agency) | The V10–V13 evidence is not concealment under rank: credit refused to an unmarried woman heading a company and marriage as poaching (SW-W-0164); a guild director's word starting and ending a blockade; mediation in place of courts (SW-W-0177; SW-C-0111). A thesis is visible, but SW-C-0111 is bounded to one volume and its rival, genre economy, is strong. | Interim homes: integrated synthesis; the Lana monograph; disclosure section 9.4. **Trigger:** a unit that repeats extra-judicial settlement or the constraints on women in trade, or brings a court into Southerndoor's disputes. |
+| Loyalty, deception and self-authorship | Absorbed into disclosure | **MERGE_INTO_EXISTING** (retained) | Protective concealment is loyalty as the choice of whom to deceive; vows kept (SW-CR-0925), a decision to hide (V13 obs. 265) and Cyril's credo of choice fit the existing home. | Disclosure specialist section 4.4. |
+
+**Candidates surfaced by V13.** *Liking and ordinary pleasure* (SW-C-0105): MERGE_INTO_EXISTING, into masters and transmission and the Monica, Isaac and Lana monographs. *Craft, making and the whole* (SW-C-0060, SW-C-0107): MERGE_INTO_EXISTING, into numbers and magic and the integrated synthesis. *Ensemble arguments* (the Serendia council circle; Lana's company): MONITOR; the new monographs and dyads cover the relations (architecture section 10).
+
+No new specialist is warranted at V13. Three domains remain WARRANTED, two are MONITOR, and four are merged.
+
+### 6.2 Relationship arguments
+
+The test is architecture section 7's: a relationship synthesis is earned when reciprocal asymmetries, shared history, information and obligation, and repair require an argument beyond incidental character sections. Version 1.0 warranted one document of four dyads; the affiliative domain merged into it.
+
+| Dyad | V12 state | V13 decision | Reason |
+|---|---|---|---|
+| Monica ↔ Cyril | Argued | **GENERAL_REVISION** | The asymmetry has inverted: at V12 Monica did not know what she felt; at V13 she knows and hides it, while Cyril acts on a feeling he does not name and does not know was loosened by a drug. Each conceals from the other on the same night. The counter-reading must be rebuilt around V13's rivals to her love (dependence, shame) set against the narration's statement. |
+| Monica ↔ Isaac | Argued | **SELECTIVE_UPDATE** | Household care and restraint; his reading of the prophecy and resolve (SW-CR-0924; SW-P-0078); her blindness to his courtship; the asymmetry now triangular from his side. C-P04 applies. |
+| Monica ↔ Louis | Argued | **UNAFFECTED** | Only Monica's memory of the V01 mission (V13 obs. 317); carried forward with WP1 corrections. |
+| Louis ↔ Rosalie, with Birdland | Argued | **UNAFFECTED** | Rosalie absent from V13; carried forward. |
+| Monica ↔ Lana | Not argued (Lana kept thin) | **WARRANTED** (new) | The series' longest friendship (V01 to V13), with reciprocal asymmetries (Lana teaches likes and hides her troubles; Monica helps as a friend, not a Sage), information and obligation (the hidden identity, which Lana learns at the end of V08; Lana's knowledge of Isaac's love and her putting Monica's feeling first, V13 obs. 362) and repair (V09's anger; V13's night in the bar district). |
+| Monica ↔ Bernie | Not argued | **WARRANTED** (new) | Rescue, envy, the curse, the protective lie; help as rivalry; at V13 Monica asks his help and whether she did well (SW-CR-0940), while his apology stays unmade and the narration turns his own principle of timing on him (V13 obs. 184, 186; SW-CR-0921). |
+| Lana ↔ Clifford | — | MONITOR | Strong asymmetry but one childhood scene and one apology; argued within the Lana monograph. Trigger: Clifford's next appearance. |
+| Bartholomeus ↔ Karina | — | MONITOR | Repair pending and unshown: they never meet (SW-P-0077). Argued in the Bartholomeus monograph and the disclosure specialist. Trigger: their meeting. |
+| Ray ↔ Frieda | — | MONITOR | One volume. Trigger: Ray's next unit. |
+| Cyril ← Melissa; Cyril ← Veronica; Monica ↔ Melissa; Lana ↔ Isabelle; Raul ↔ Cyril; Raul ↔ Melissa; Monica ↔ Nero | — | NOT_SUPPORTED as separate arguments | One-directional, one-volume or without a repair that needs argument; carried by the persons' monographs. |
+
+**The triangle.** Monica's love for Cyril, Isaac's reading of it, Cyril's unnamed feeling and Melissa's infatuation form a structure no single dyad holds. It belongs in the successor's cross-dyad section, argued from each direction already recorded, without a romance score and without assumed mutuality.
+
+### 6.3 The V12 decisions these replace
+
+The V12 decisions (checkpoint 1.0 sections 6 and 7) stand as history: three WARRANTED domains; three merges into the character and relationship arguments; spirits deferred; four monographs (Monica, Isaac, Louis, Cyril); four dyads; and the explicit list of figures kept thin. At V13 two domain decisions change (spirits from DEFER to MONITOR; institutions from absorbed to MONITOR), two dyads are added, and the target list is replaced wholesale, not by a change in the novels alone but by a change in the governing test: the SW-MQ record now decides who is owed a monograph (section 7.1).
+
+## 7. Warranted targets
+
+### 7.1 Character monographs: the SW-MQ outcomes
+
+Version 1.0's section 7.1 decided targets by prominence: "Thin entries stay thin. Lana, Raul, Ray, Glen, Rosalie, Elliott, Hilda, Mary, Clockford and the other Sages … No dedicated home is warranted". That decision predates policy section 5.5.1, under which a character qualifies when the admitted evidence supports a differentiated personal portrait (convergent evidence, meaningful variation across contexts or interlocutors, constraints or counterexamples that rule out a generic sketch), and prominence, role and roster decide nothing. The [master ledger's section 1A](../03%20Longitudinal%20Ledgers/SW_MASTER_LONGITUDINAL_LEDGER.md#1a-monograph-qualification-decisions--sw-mq) now records one decision per assessed person at the V13 boundary. Its outcomes are the warranted monograph targets, and this checkpoint adopts them without alteration.
+
+Of the nine figures version 1.0 named as kept thin (with "the other Sages"), eight are now QUALIFIED_PENDING (Lana, Raul, Ray, Glen, Rosalie, Elliott, Mary, Clockford); Hilda is DEFERRED_EVIDENCE on the evidence, not by prominence (section 4.3). None of the four monographs that existed at V12 has passed a section 5.5.1 review, so each subject is QUALIFIED_PENDING until its successor or conformance pass is accepted.
+
+**Nineteen QUALIFIED_PENDING subjects.** Priorities and phases are those of the WP2 production plan. A path is entered in the SW-MQ record only once a real document exists; paths below marked *proposed* follow the naming of architecture section 3 (WP2 impact A3) and are for the integrator to confirm.
+
+| SW-MQ | Subject | Kind | Priority, phase | Path | Emphasis and cautions |
+|---|---|---|---|---|---|
+| 0001 | Monica Everett | Successor (general revision of 1.0) | P1, phase 2 | `SW_CHARACTER_MONICA_EVERETT.md` | The feeling from malfunction to equation to concealment to request (SW-C-0106); likes learned and claimed (SW-C-0105); Bernie asked (SW-CR-0940); capabilities, preferences, operational profile and source-language speech, which 1.0 lacks. No back-projection of the V13 naming; the embrace's certification, Cyril's condemnation and her self-persuasion kept apart. SW-ERR-0001, SW-ERR-0008; C-P06. |
+| 0002 | Isaac Walker | Successor (of 1.0) | P1, phase 2 | `SW_CHARACTER_ISAAC_WALKER.md` | Tastes lost and partly recovered (SW-CR-0942); the prophecy as his own reading and resolve (SW-CR-0924); the plan withheld (SW-P-0078). "Felix" for the public persona and pre-V08 knowledge states; Arc distinct. C-P02; SW-ERR-0005, SW-ERR-0008. |
+| 0003 | Cyril Ashley | Successor (of 1.1) | P1, phase 2 | `SW_CHARACTER_CYRIL_ASHLEY.md` | Cecil Wayne, Ashendarte and the vow (SW-CR-0923); the one certified unpretexted act, under a drug (V13 obs. 336–338); convergence on him held at the text's level. His feeling is never named. C-P01 (Romaria "he"; brooch first; the next-year farewell as unspoken thought). |
+| 0004 | Louis Miller | Conformance pass (selective, policy section 10); V13 reviewed and found unaffected | P3, phase 7 | `SW_CHARACTER_LOUIS_MILLER.md` | Operational profile, source-language anchors, abstention statement; C-P07 (SW-ERR-0009). The source boundary is not advanced by a metadata edit alone. |
+| 0005 | Lana Colette | New | P1, phase 2 | *proposed* `SW_CHARACTER_LANA_COLETTE.md` | The friend's volume; the constraints on an unmarried woman heading a company (SW-W-0164); teacher of likes; recipient-conditioned conduct. Pre-V13 interior largely Monica's view; V04, V08 and V12 evidence from the readings. |
+| 0006 | Bartholomeus Baal | New | P1, phase 2 | *proposed* `SW_CHARACTER_BARTHOLOMEUS_BAAL.md` | Flight, vow, vow kept (SW-C-0108); the generalist who sees the whole; protective adult care. Distinct from Nero's alias; Karina's survival unknown to him; Karina's framer is Dahmisch at strong inference only (SW-K-0187), never stated as narrated fact; SW-MQ-0006's gap wording ("no link asserted") predates SW-ERR-0012, and the integrator appends a superseding row at installation (section 4.5). |
+| 0007 | Bernie Jones | New | P2, phase 4 | *proposed* `SW_CHARACTER_BERNIE_JONES.md` | Help given ungraciously with envy; the timing principle turned on himself; motive withheld by design (SW-C-0027). C-P06 with his narrated resentment kept. |
+| 0008 | Raul Roseburg | New | P2, phase 4 | *proposed* `SW_CHARACTER_RAUL_ROSEBURG.md` | The wish for friends; fear of his lineage; the persona left open; V09 interior and V13 care retrieved from the readings. |
+| 0009 | Nero | New, bounded; non-human | P2, phase 4 | *proposed* `SW_CHARACTER_NERO.md` | Possessive loyalty, often in one formula, with refusals and an attempt to kill at V04 beside it; respect for strength and acts of kinship; forms implied only (SW-P-0081); viewpoint from the scene tables (SW-RD-0026 corrected). |
+| 0010 | Hubert Dee | New | P2, phase 4 | *proposed* `SW_CHARACTER_HUBERT_DEE.md` | Hunter and rationalist; fake chantless magic as method; genuine teacher (SW-R-0191 qualified; C-P03); the artefact secret withheld (SW-P-0068). |
+| 0011 | Ray Albright | New | P3, phase 7 | *proposed* `SW_CHARACTER_RAY_ALBRIGHT.md` | Craving for love; curses as what cannot be said; Ray's false belief about his parents, with the truth held by Mary, Adeline and the reader (SW-K-0144); SW-ERR-0007. |
+| 0012 | Elliott Howard | New | P3, phase 7 | *proposed* `SW_CHARACTER_ELLIOTT_HOWARD.md` | The creed of rank and its cause; two versions of the childhood events; SW-P-0034 withheld. |
+| 0013 | Glen Dudley | New | P3, phase 7 | *proposed* `SW_CHARACTER_GLEN_DUDLEY.md` | Vow-keeping by practice; distrust of magic battle; the illicit sealing as counterexample; prequel evidence retrospective. |
+| 0014 | Rosalie Miller, née Verde | New; prequel-weighted | P3, phase 7 | *proposed* `SW_CHARACTER_ROSALIE_MILLER.md` | Speech capture first (section 4.3 shows the source holds it); deference and decisive crossings; numbered-track presence external. |
+| 0015 | Mary Harvey | New, bounded | P3, phase 7 | *proposed* `SW_CHARACTER_MARY_HARVEY.md` | A knowing tester whose aims are stated as unknown; the withheld persons held; viewpoint rows report sight, not motive. |
+| 0016 | Isabelle Norton | New, bounded | P3, phase 7 | *proposed* `SW_CHARACTER_ISABELLE_NORTON.md` | Devotion as policy; V11–V12 conduct retrieved from the readings. |
+| 0017 | Bridget Greyham | New, bounded | P3, phase 7 | *proposed* `SW_CHARACTER_BRIDGET_GREYHAM.md` | Ten years' devotion; the V07 test; belief disproved; grief and vocation. |
+| 0018 | Wildianu | New, bounded; non-human | P3, phase 7 | *proposed* `SW_CHARACTER_WILDIANU.md` | Ally, not servant; complicity and conscience; the feeling for Irene unnamed. |
+| 0019 | Duke Clockford (Darius Knightley) | New, bounded external portrait | P3, phase 7 | *proposed* `SW_CHARACTER_CLOCKFORD.md` | Interiority only as labelled inference; never identify the patron called 閣下; verify the speaker of V09 obs. 114. |
+
+Priority 1 and 2 (nine products, three of them successors) carry V13's evidence. Priority 3 (ten, including the Louis pass) is owed by the standard independently of V13 and may extend beyond the V13 operation as recorded pending work, provided the obligation of section 10 is honoured. Length is evidence-proportional: long for Monica and Isaac; substantial for Cyril, Lana, Bartholomeus, Raul, Ray, Elliott, Glen and Bernie; bounded for the others.
+
+### 7.2 Fifty-four DEFERRED_EVIDENCE subjects
+
+A deferral records that the evidence does not yet support a differentiated portrait; the deficiency and trigger are recorded, and the analysis stays in its existing homes. It is not a rejection, and it is revisited at its trigger or whenever new evidence materially changes the basis (policy section 5.5.1). Summarized by trigger:
+
+| Group | SW-MQ records | Trigger |
 |---|---|---|
-| Disclosure, knowledge and narrative withholding | **WARRANTED** | The largest body of evidence in every review: the cover identity, the second prince's identity, the father's case, the Sages' concealments, the traitor and his patron, implied identities and the prequel's retrospection. It has its own thesis, independent retrieval through SW-K and SW-C, and a strong counterargument (that the series uses secrets only as plot devices). Absorbs the candidate domains *loyalty, deception and self-authorship* and *school, aristocratic institutions and available agency*, whose evidence is mostly concealment under rank. |
-| Expertise, mathematics and the constraints of magic | **WARRANTED** | Recurs in every unit: Monica's numbers as perception, weapon, limit and evidence (SW-C-0002, SW-C-0018, SW-C-0035); chantless casting and its imitation (SW-C-0001, SW-C-0055); the economy of mana; forbidden arts and their regulation (SW-C-0083); the prequel's contrast between a genius of effort and a genius of numbers (SW-C-0095, SW-C-0103). |
-| Masters, apprentices and transmission | **WARRANTED** | Added to monitoring at V12 and confirmed by the prequel: Rutherford to Louis and Carla, Majer to Louis, Louis to Glen, Monica to Isaac and Norman's case (SW-C-0084, SW-C-0098, SW-C-0101). It has a thesis about how teaching transmits both method and harm. |
-| Affiliative or romantic ambiguity | **MERGE_INTO_EXISTING** | The evidence is dyadic: Isaac's stated love, Monica's unnamed feelings concerning Cyril, Louis and Rosalie. It belongs in the relationship arguments, where reciprocity can be argued pair by pair. |
-| Withdrawal, coping and past harm without diagnosis | **MERGE_INTO_EXISTING** | The evidence is chiefly Monica's (SW-C-0002, SW-C-0003, SW-C-0035), with Cyril's and Ray's histories as comparisons. It belongs in the character monographs, under the non-diagnostic rule. |
-| Japanese voice, silence, humour and ethical treatment | **MERGE_INTO_EXISTING** | Silence is the title's premise and a load-bearing mechanism (SW-C-0001). Speech registers, address and the comedy of coercion (SW-C-0016) are best argued within each character monograph and in the integrated synthesis's account of form. |
-| Spirits, curses and the old era | **DEFER** | Rich world evidence (SW-W, SW-C-0061, SW-C-0080, SW-C-0091), but the arc that would give it a thesis is open at V12. The integrated synthesis summarizes it as an open structure; a specialist awaits later units. |
+| V13-dense or borderline figures | 0020 Melissa Roseburg (borderline); 0021 Clifford Anderson; 0022 Karina Baal; 0023 Claudia Maywood (borderline) | The next admitted unit (the raid continues) or a scene with Cyril; Clifford's next appearance or the Anderson Company thread; SW-P-0077 or SW-P-0082; SW-P-0076, SW-P-0020 or a further focalized sequence |
+| The open winter arc and Sloth's house | 0047 Ria; 0048 Veronica; 0049 Samuel Sloth; 0050 Lude Klasen; 0051 Theodore; 0055 Anthony; 0056 Theodor; 0057 Michel; 0061 Romaria | Ria: her identity or aim stated. Veronica: SW-P-0074. Sloth, Lude, Anthony, Theodor and Michel: SW-P-0079. Theodore: SW-P-0075. Romaria: SW-P-0065 |
+| Capture review before reassessment | 0028 Hilda Everett; 0029 Eliane Hyatt; 0030 Owen Wright | A speech capture review (for Hilda, partly met by section 4.3's probe) and SW-P-0057; a capture review of Eliane's focalized segments; a speech capture review and reappearance for Owen |
+| A named disclosure, question or sequence | 0024 Casey Grove; 0025 Neil Clay Maywood; 0032 Gideon Rutherford; 0033 Emmanuel Darwin; 0034 Lynn; 0035 Leonhardt; 0036 Carla Maxwell; 0046 Brendan Autred; 0060 Norman; 0062 Helmfried Kollwitz; 0063 Tsetsilia | Casey: SW-P-0019 advances or Casey reappears. Neil: a focalized sequence (the unnamed mediator is not identified with Neil). Rutherford: reappearance or SW-P-0067. Emmanuel: only a retrospective disclosure. Lynn: SW-P-0058 or her beloved disclosed. Leonhardt: SW-P-0080 or an interior sequence. Carla: SW-P-0067. Brendan: learning whom he serves. Norman: his Minerva entry shown. Kollwitz: SW-P-0080. Tsetsilia: SW-P-0080 |
+| Reappearance or a further focalized sequence | 0026 Albert; 0027 Rick; 0031 Adolf Farron; 0037 Birdland Verde; 0038 Lionel; 0039 Frieda Blanke; 0040 MacLaggan; 0041 Bradford Firestone; 0043 Adeline Albright; 0044 Yuan; 0045 Darrell Horace; 0052 Warren Seymour; 0053 Seymour; 0054 Pollock; 0058 the Earl of Kerbeck; 0059 Sylvia | Reappearance (Albert: the Valmberg alliance; Adolf: after capture; Frieda and Adeline: Ray's next unit); a further focalized sequence (Rick) |
+| No trigger recorded | 0042 Clarice Majer; 0064 Vivian; 0065 King Ambrose; 0066 Nate Wall; 0067 Agatha; 0068 Henrik Blanke; 0069 Benjamin; 0070 Robert; 0071 Byron; 0072 Woodman; 0073 Ugo | Ordinary reassessment at any new admission; Woodman is not identified with Hilda's collaborator |
 
-## 7. Warranted character and relationship arguments
+Four of these deferrals rest wholly or partly on records this checkpoint classifies as capture or routing gaps (Hilda, Eliane, Owen, Birdland), and the one-row deferrals were assessed on cumulative homes (section 4.6). A deferral is never cited as evidence that a figure is shallow.
 
-A dedicated character home is earned by explanatory complexity and independent retrieval across eligible units, not by cast prominence (architecture section 7).
+### 7.3 Relationship arguments
 
-### 7.1 Character monographs
+One document, `06 Character and Relationship Arguments/SW_RELATIONSHIP_ARGUMENTS.md`, generally revised as a V13-boundary successor with version 1.0 preserved in legacy. It argues six dyads, each in both directions: Monica ↔ Cyril (rewritten), Monica ↔ Isaac (updated; C-P04), Monica ↔ Louis and Louis ↔ Rosalie (carried forward with WP1 corrections), and the new Monica ↔ Lana and Monica ↔ Bernie, each with initiative, dependence, refusal and repair, obligation and information, what is unresolved and the strongest counter-reading. Its cross-dyad section is rewritten: the table of asymmetric statement (Monica → Cyril stated in her focalization and the narration, not to him; Cyril → Monica words certified, feeling unnamed; Isaac → Monica stated in his viewpoint; Monica → Isaac not stated), Clifford's naming as the strongest case of a third party naming what Monica had not named for herself, the completed equation, and the triangle. Its caution against retrospective romance is strengthened: V13's naming does not convert earlier scenes into evidence of a feeling first named at V13. It is drafted alongside the Monica, Cyril, Isaac, Lana and Bernie monographs from a shared brief, so that portraits stay in the monographs and reciprocal questions in the dyads.
 
-| Target | Artifact path | Basis |
+### 7.4 Specialist arguments: three selective updates
+
+Each update edits named sections, increments the version and adds a dated revision note; each changed section integrates V13 into its argument, not as an appended note. The disclosure argument's section 9.5 is replaced wholesale, so the integrator may preserve its 1.0 file in legacy.
+
+| Target | Sections | Emphasis |
 |---|---|---|
-| Monica Everett | `06 Character and Relationship Arguments/SW_CHARACTER_MONICA_EVERETT.md` | Protagonist with interior access in every unit; development from chosen solitude to asking for help and to mastership; numbers, silence and past harm. |
-| Isaac Walker | `06 Character and Relationship Arguments/SW_CHARACTER_ISAAC_WALKER.md` | Known first as the second prince Felix. A concealed identity, disclosed at V08, with a long arc of devotion to a dead boy's name, release at V09, apprenticeship and political dukedom after. |
-| Louis Miller | `06 Character and Relationship Arguments/SW_CHARACTER_LOUIS_MILLER.md` | Seen from outside in the numbered track and from inside in two prequel volumes. Coercion and investment, effort, refinement and voice. |
-| Cyril Ashley | `06 Character and Relationship Arguments/SW_CHARACTER_CYRIL_ASHLEY.md` | Sustained interior access; a mirror of Monica's history (SW-C-0037); hidden care (SW-C-0078); unnamed feeling (SW-C-0093). |
+| [Disclosure and withholding](../05%20Specialist%20Arguments/SW_SPECIALIST_DISCLOSURE_AND_WITHHOLDING.md) | Section 1 (closing paragraph), 3, 4.4, 9.4, 9.5 (rewritten), 10.1, 10.3, 10.4, 10.5, 12.1, 12.3, 12.4 | The timing of disclosure as the entitled holder's choice (V13 obs. 181–186; SW-C-0108); protective concealment and its two exceptions; from self-ignorance to withheld self-knowledge (Monica) beside continued ignorance (Cyril); relay focalization; leverage over denunciation; V13 identity levels; C-P08 as amended. |
+| [Numbers and magic](../05%20Specialist%20Arguments/SW_SPECIALIST_NUMBERS_AND_MAGIC.md) | Sections 3.1, 3.3 (rewritten), 6.3, 7.4, 8.4, a short passage on the economy of making (5.1 or 9), 10.1, 11 | The faculty failing under distress and framing the feeling as a completed equation (SW-CR-0922); memory and counting; Cyril's constitution as vulnerability and target; deregulation by subsidy (SW-CR-0931); contracts and consent with spirits; silk, thread and lace; C-P05 optional. Absorbs the interim spirits material. |
+| [Masters and transmission](../05%20Specialist%20Arguments/SW_SPECIALIST_MASTERS_AND_TRANSMISSION.md) | Sections 8.3, 8.4, 9.1, 9.3, a bounded passage in 9 on the Ashley line (an unexplained statement, SW-P-0076), 10 (new "ordinary pleasure" row; Hubert row), 11, 12, 13 | Likes as transmitted permission (SW-C-0105); Lana's chosen example; Hubert's teaching; Bartholomeus as the head who sees the whole; Cyril's father, Cecil Wayne, recast (V13 obs. 309, 311; SW-C-0037); C-P03, C-P07. |
 
-Thin entries stay thin. Lana, Raul, Ray, Glen, Rosalie, Elliott, Hilda, Mary, Clockford and the other Sages are argued inside the monographs, relationship arguments and integrated synthesis where they bear on those arguments. No dedicated home is warranted for them at this boundary.
+### 7.5 Synthesis, readiness and the other downstream products
 
-### 7.2 Relationship arguments
-
-One document, `06 Character and Relationship Arguments/SW_RELATIONSHIP_ARGUMENTS.md`, argues four dyads in turn. Each dyad is argued in both directions:
-
-| Dyad | Basis |
-|---|---|
-| Monica ↔ Isaac | Concealment on both sides, recognition, rescue, apprenticeship, stated and unrecognised love. |
-| Monica ↔ Louis | Coercion and investment, the "heartless witch" model and its error, the selection and the fellow-intake bond. |
-| Monica ↔ Cyril | Mirrored histories, hidden care, naming and address, unnamed feeling. |
-| Louis ↔ Rosalie | The prequel's spine: a promise across class and mana, refinement and its misreading, marriage. |
-
-### 7.3 Specialist arguments
-
-| Target | Artifact path |
-|---|---|
-| Disclosure, knowledge and narrative withholding | `05 Specialist Arguments/SW_SPECIALIST_DISCLOSURE_AND_WITHHOLDING.md` |
-| Expertise, mathematics and the constraints of magic | `05 Specialist Arguments/SW_SPECIALIST_NUMBERS_AND_MAGIC.md` |
-| Masters, apprentices and transmission | `05 Specialist Arguments/SW_SPECIALIST_MASTERS_AND_TRANSMISSION.md` |
-
-### 7.4 Downstream products
-
-| Target | Artifact path |
-|---|---|
-| Longitudinal reconciliation | `03 Longitudinal Ledgers/SW_LONGITUDINAL_RECONCILIATION.md` |
-| Integrated synthesis | `07 Integrated Synthesis/SW_INTEGRATED_SYNTHESIS.md` |
-| Reconstruction-readiness assessment | `09 Reconstruction Readiness/SW_RECONSTRUCTION_READINESS_ASSESSMENT.md` |
+| Target | Kind | Content and conditions |
+|---|---|---|
+| [Longitudinal reconciliation](../03%20Longitudinal%20Ledgers/SW_LONGITUDINAL_RECONCILIATION.md) | Successor, installed | Version 2.0 at the V13 boundary; gate satisfied; version 1.1 in legacy. Complete. |
+| This checkpoint | Successor | Version 2.0; version 1.0 in legacy. |
+| [Integrated synthesis](../07%20Integrated%20Synthesis/SW_INTEGRATED_SYNTHESIS.md) | Successor (general revision); 1.1 preserved in legacy | Keeps the account ("what people hold, and to whom they let it pass") and changes its culmination: the feeling named from outside, held by calculation and held back for another's sake, a counter-case to the claim that a feeling is let pass when a person decides to end the asymmetry; Isaac's prophecy as his reading; likes as transmission and V13 as Lana's volume; form (relay focalization, protective concealment, the visual frame); the disagreements re-run against the revised arguments; the open structure at V13 with the two MONITOR domains; C-P08. Written after the specialist updates, the relationship successor and the priority-1 monographs. It lists every outstanding QUALIFIED_PENDING obligation and does not describe the character layer as complete. |
+| [Reconstruction-readiness assessment](../09%20Reconstruction%20Readiness/SW_RECONSTRUCTION_READINESS_ASSESSMENT.md) | Selective update at V13, or folded into a readiness successor produced by the reconstruction pass; the V12-boundary assessment preserved either way | State D for Monica, Isaac and Cyril, with readiness rows; section 8 re-diagnosed under method section 4.1 (source insufficiency, not captured, not routed, conflicting), using SW-MQ only as a finding aid; negative constraints stated per state (Monica's love nameable at D only and never back-projected; Cyril's feeling never named); SW-RD-0067 to SW-RD-0071 recorded. No tier without a tested model. |
+| Architecture section 10; corpus map | Integrator records | The V13 review is recorded (architecture 1.30). The corpus map shows each product's currency at V13 (current at V13; current at V12 and reviewed as unaffected; or awaiting a successor), routes to the SW-MQ table and lists outstanding obligations. |
 
 ## 8. Acceptance criteria
 
-Every product must:
+Every V13 downstream product must:
 
-1. bind to the snapshot in section 2 and state its source boundary;
-2. make a connected argument, not a compilation of recap bullets (architecture section 7);
-3. trace each consequential claim to master claim or record IDs and to unit-prefixed observation numbers (for example V08 obs. 294; ANOTHER-UPPER obs. 210);
-4. keep source order, diegetic order, revelation order and participant knowledge distinct, and mark retrospective prequel evidence as such;
+1. bind to the snapshot in section 2 (`4bdeb6fd…`) and state the V13 source boundary; a later change to shared state enters only by recorded amendment;
+2. make a connected argument, not a compilation of recap bullets (architecture section 7); a changed section integrates the V13 evidence into its thesis, evidence, counterargument and limits, not as an appended summary or a changed boundary statement (owner instruction of 2026-12-05; architecture section 10);
+3. trace each consequential claim to claim, event or record IDs and to unit-prefixed observation numbers (for example V13 obs. 245; ANOTHER-UPPER obs. 210), against the current claim state of claims ledger 1.2;
+4. keep source order, diegetic order, revelation order and participant knowledge distinct; mark prequel evidence retrospective and keep its knowledge states in its own time; state each half of a secret V13's relay focalization splits as the knowledge of the character who holds it; give no character knowledge only the reader has;
 5. state the strongest counterargument and the counterevidence it rests on;
-6. preserve every withheld identity listed in section 4.2 and mark implied identities as implied;
-7. pass the name-and-reference check of the handoff contract's section 15.6, with the sampled scope recorded in its closeout;
-8. quote no Japanese beyond what already appears, verified, in the readings. A product may repeat a reading's verified fragment only with the same locator.
+6. preserve every withheld identity in section 4.2, write inferred and implied identities at their levels, never name a feeling the text leaves unnamed (Cyril's), and never back-project Monica's love before V13. The bar forbids treating the love as named, known to anyone or evidenced in V04–V11 scenes, or as known at V12; it does not forbid the revelation-order statement, required by C-P10 and SW-CR-0944 (criterion 9), that V13 reveals the V12 distress concerning Cyril to have been this feeling, unnamed at V12;
+7. pass the bounded name-and-reference check of the handoff contract's section 15.6: names, not role labels, as the habitual reference; resolved pronouns; correct attribution of speaker, thinker and recipient; Isaac named as Isaac, with "Felix" for the public persona and Arc kept distinct; the sampled scope (introduction or synopsis, at least one substantial middle section, the conclusion, and every major relationship or confusable passage in a character-intensive document) and each material finding, classified in the section 15.6 vocabulary, recorded in the closeout;
+8. quote Japanese only as fragments of at most twenty-two characters in corner brackets, exact base text, with the unit-prefixed block locator on the same line, each verified mechanically against the sealed block map; a reading's already verified fragment may be repeated with its locator (version 1.0 allowed only the latter; the V13 standing practice allows verified new fragments);
+9. apply the accepted corrections: reconciliation 2.0 section 9; SW-CR-0943 to SW-CR-0945; SW-ERR-0001 to SW-ERR-0014; the master-ledger corrections, including SW-RD-0026's note and SW-R-0191's qualification; WP1's product consequences C-P01 to C-P11 in the forms the verifier ruled (C-P05 optional; C-P06, C-P08 and C-P10 as amended; M-06 and M-14 not adopted); and contain none of the superseded wordings in section 2;
+10. meet architecture section 5.1: retrieve the full reading where the ledger compresses; reinspect the sealed source where a reading cannot settle a load-bearing point, or hold the conclusion; record the affected claim or section, the missing distinction, the route and the resolution in the closeout;
+11. for a successor or selective update, carry a revision record giving version, date, kind, each changed section with what changed and why (V13 observation IDs, claim and event IDs, errata, WP1 correction IDs) and the sections reviewed and left unchanged with the reason; sections not named stay byte-identical unless a correction touches them; the earlier-boundary state is preserved in legacy or by the revision note;
+12. close with a closeout recording sources by tier, source reinspections with locators, fragments verified (count and method), the name-and-reference check, known defects and the exposure caveat: general pretraining familiarity with the franchise is excluded as evidence;
+13. stay non-diagnostic: mechanisms, never clinical labels.
 
-Role-specific criteria:
+**Role-specific criteria.**
 
-- **Character monographs.** They make recoverable:
-  - development and state transitions, with mechanisms;
-  - motive and self-report against conduct;
-  - relationship conditioning across named recipients;
-  - ordinary behaviour and humour;
-  - written-speech features where the readings record them;
-  - contradictions and counterevidence;
-  - thematic function;
-  - limitations.
+- **Character monographs** (initiation policy section 5.5.1, in full). Version 1.0's list is retained: development and state transitions with mechanisms; motive and self-report against conduct; relationship conditioning across named recipients; ordinary behaviour and humour; written-speech features; contradictions and counterevidence; thematic function; limitations; no diagnosis. Section 5.5.1 extends it to all fourteen coverage responsibilities, among them source-language self-reference, address and register with brief verified anchors; preferences that distinguish stable preference from accommodation; romantic and intimate psychology only as evidenced; capabilities and limits, with capacity distinguished from willingness; and a concise conditional operational profile (triggers, likely appraisal, response range, speech constraints, counterconditions, support level, abstention contexts) that does not claim a reconstruction model exists. The monograph keeps visible the difference between observed behaviour, self-report, narratorial and other-character interpretation, supported inference, bounded extrapolation, speculation and the unknown; is usable as a single document, not an index; explains a specialist question's consequences for the person without restating the specialist argument; and carries `artifact_type: character_monograph`, complete authority metadata and its `qualification_record`.
 
-  They do not diagnose.
-- **Relationship arguments.** They argue each direction separately: initiative, dependence, refusal and repair, obligation and information asymmetry. Each dyad states what remains unresolved at the boundary.
-- **Specialist arguments.** Each has one thesis, traceable diagnostic evidence, the strongest counterargument and an explicit source boundary.
-- **Integrated synthesis.** It reconciles the specialists and monographs into one account, names their disagreements and resolves or bounds them. It does not concatenate abstracts.
-- **Reconstruction-readiness assessment.** It applies the [character method](../00%20Frameworks%20and%20Methods/SW_CHARACTER_RECONSTRUCTION_METHOD.md) by subject, state and domain. It awards no tier that has not been tested, and records gaps separately from affirmative limitations.
+  **Acceptance reviews, each recorded separately in the acceptance or integration record and referenced from the subject's SW-MQ record:**
 
-## 9. Execution topology
+  1. *Self-containment.* A reviewer other than the author reads only the monograph and answers the standard's representative questions: personality and motivational structure; typical and exceptional decisions; thinking and reasoning style; natural speech and register; major relationship differences; ordinary preferences and habits; development across the available story; expected reaction to a novel but comparable situation; where uncertainty and unsupported extrapolation begin. Each answer and each failure is recorded. A question the source cannot answer is passed by a monograph that says so.
+  2. *Monograph-only retrieval probe,* required for the central subjects Monica, Isaac, Cyril and Lana. A fresh session receives only the document; its answers are then checked against the source by the reviewer. It is recorded as its own item beside the self-containment review.
+  3. *Fidelity.* Load-bearing claims are checked against their locators and the current claim state (claims ledger 1.2 with the accepted events); fragments are verified against the base text; withheld identities and knowledge boundaries are checked.
+  4. *Name-and-reference check* (criterion 7).
 
-The long-series protocol prefers fresh cloud sessions for retrospective synthesis and local integration afterwards. For this phase the local integrator, the session that ran the sequential readings, is the authorized executor under the owner's instruction. Fresh-context analysts receive the monograph, relationship and specialist targets of section 7, as bounded and separately scoped assignments.
+  Only after the self-containment review (with the probe where required) and the fidelity review both pass does the integrator append a new SW-MQ row for the subject, moving it to COMPLETE_AT_BOUNDARY with the monograph path and the review references and citing the row it replaces. A failed review leaves the subject QUALIFIED_PENDING with the defect recorded. Neither review establishes reconstruction readiness or confers a capability grade.
+- **Relationship arguments.** Each direction is argued separately: initiative, dependence, refusal and repair, obligation and information asymmetry. Each dyad states what remains unresolved at V13 and its strongest counter-reading. No romance score and no assumed mutuality. Portraits stay in the monographs.
+- **Specialist arguments.** Each keeps one thesis, traceable diagnostic evidence, the strongest counterargument and an explicit source boundary. A reviewer checks that each changed section integrates the V13 evidence into its argument.
+- **Integrated synthesis.** It reconciles the specialists, monographs and relationship arguments into one account, names their disagreements and resolves or bounds them; it does not concatenate abstracts. It meets architecture section 5.1's retention duty, lists every outstanding QUALIFIED_PENDING obligation and does not describe the character layer as complete.
+- **Reconstruction-readiness assessment.** It applies the [character method](../00%20Frameworks%20and%20Methods/SW_CHARACTER_RECONSTRUCTION_METHOD.md) by subject, state and domain, diagnoses each gap under section 4.1 before any rationale, awards no tier that has not been tested, records gaps separately from affirmative limitations, uses SW-MQ only as a finding aid, and has an independent reviewer (the V12 assessment's own limit).
+- **This checkpoint.** Snapshot identity verified; the gap review includes capture and routing gaps; the name-and-reference check recorded in its closeout.
 
-The reason for this route is practical. The products must bind to a local, not yet fully published snapshot, and the owner asked for the whole program in one run.
+## 9. Execution topology for the V13 downstream phase
 
-- Each analyst works from a read-only copy of the snapshot, writes only its assigned draft, and edits no shared ledger or entrypoint.
-- The integrator owns the reconciliation, the convergence, the integrated synthesis, the readiness assessment, and every change to shared state.
-- Each delivered draft is checked against section 8 before it enters the repository. Material defects are repaired or recorded in its closeout.
+The long-series protocol prefers fresh contexts for retrospective synthesis against a frozen snapshot, with local integration afterwards. Version 1.0 departed from that for practical reasons: the local integrator, the session that had run the readings, was the authorized executor and itself owned the reconciliation, convergence, synthesis and readiness assessment, with fresh analysts only for the monographs, relationship arguments and specialists. The V13 downstream phase is configured closer to the protocol's preference:
 
-## 10. Next operations
+- **One integrator session is the sole repository writer.** It is a session distinct from the V13 principal analyst (the departure architecture section 10 records). It froze the snapshot, commissions each product, checks delivered drafts against section 8, decides acceptance, and owns every change to shared state: the ledgers and their SW-MQ rows, the errata register, the entrypoint, the architecture record, moves into the legacy home, reciprocal supersession metadata and publication tranches. No author or reviewer writes the repository.
+- **Fresh-context authors, one per product.** Each product, this checkpoint included, is authored in a fresh context that receives a binding common brief (one for monographs, one for the other products) and an assignment naming the product, the kind of revision, the governing plan row and its cautions. Authors read the frozen snapshot, not the live repository, with direct read access to the sealed local source packages for reinspection, under the ≤22-character fragment rule. They write only their output file and its closeout into a staging area outside the repository; they never edit the repository or the snapshot.
+- **Independent reviewers, distinct from the authors, with direct source access.** They perform the self-containment review, the monograph-only retrieval probe where required, the fidelity review and the name-and-reference check, and record each result separately for the integrator. A reviewer's check of a selective update includes the check that changed sections integrate V13 into the argument.
+- **Models.** As configured by the integrator, authors and reviewers run on Opus-class models at extra-high reasoning effort (the integrator's run record lists the first wave of authors as Opus at extra-high effort). The choice follows the owner's V13 instruction of 2026-12-05, which asks for Opus 5.5 at extra reasoning for substantive analytical responsibilities where available. That instruction was given to the integrator and is not in the snapshot, which is why an earlier state of this section could not cite it. The actual model and effort used by each participant are recorded in its closeout or review record. No product label confers authority.
+- **Concurrency.** Phases 1 to 4 (specialist updates, priority-1 monographs, the relationship successor, priority-2 monographs) run in parallel from the one snapshot; the integrated synthesis waits for them; the readiness update is coordinated with the reconstruction pass's baseline (section 11); priority-3 monographs may extend beyond the rest of the operation as recorded pending work (section 12).
+- **Drift control.** If shared state changes after `4bdeb6fd` while products are in production (for example a further accepted correction), the integrator records the change and checks each affected delivered product against it before acceptance. A product is never silently rebound.
 
-1. The longitudinal reconciliation, with any targeted ledger records it requires.
-2. The specialist arguments, the character monographs and the relationship arguments, against this snapshot.
-3. Convergence and the integrated synthesis.
-4. The reconstruction-readiness assessment and its readiness records.
-5. Entrypoint advancement and publication of each product in sequence.
+## 10. The standing obligation on the character layer
+
+Initiation policy section 5.5.1 makes a qualified character a production obligation: "the character layer is not complete while a qualified character lacks a monograph", and the full-series-synthesis readiness and release audits must "list every outstanding obligation, and none of them may describe the character layer as complete while one remains". Architecture section 10 (V13 review) and the corpus map repeat the rule for this corpus.
+
+This checkpoint states it as a standing obligation binding every later gate, synthesis and release. **No gate, synthesis or release may describe the character layer as complete while any QUALIFIED_PENDING subject lacks an accepted monograph.** Concretely, at this snapshot:
+
+- nineteen subjects are QUALIFIED_PENDING and none is COMPLETE_AT_BOUNDARY;
+- an obligation is discharged only when the subject's SW-MQ record moves to COMPLETE_AT_BOUNDARY after both acceptance reviews (section 8); the existence of a monograph, including the four that existed at V12, discharges nothing;
+- the full-series synthesis gate statement, the integrated-synthesis successor, the corpus map's currency lines and every release or publication note that describes the analytical state list the outstanding obligations by SW-MQ ID;
+- a bounded task may leave recorded pending work, and priority 3 may outlast the V13 operation, but the operation's completion record states the obligations still outstanding instead of describing the layer as complete;
+- DEFERRED_EVIDENCE subjects are not obligations, but each is reassessed at its trigger, and any new admission triggers a qualification review; an unassessed character is neither qualified nor rejected.
+
+No empty index, placeholder monograph, invented qualification result or readiness claim is created to simulate progress.
+
+## 11. Relation to the Multi-Agent Character Reconstruction Pass
+
+The owner's instruction of 2026-12-05 also authorizes a [Multi-Agent Character Reconstruction Pass](../../../governance/source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md) (MACRP-R and MACRP-T) over V01–V13 and the four companions, admitting no source. The pass follows the V13 operation:
+
+- **It follows integration on `main`.** The protocol freezes its baseline at a full commit on `main` containing the integrated state (protocol section 2.1); unintegrated work on `series/silent-witch` is not part of it. The pass therefore begins after V13 and its downstream products are accepted and integrated.
+- **It reads SW-MQ at its baseline.** The protocol's baseline assessment records "the project's qualification record … including unassessed or `QUALIFIED_PENDING` characters" (section 2.3). The SW-MQ home was instantiated before the baseline freeze, as the WP2 plan required. The plan also recommends that the priority-1 and priority-2 monographs precede the baseline, so that the pass works on V13-boundary portraits rather than V12 ones; the pass's run record states which version of each portrait it took as baseline.
+- **Coordination of portraits.** A pass never creates a second current portrait of a subject that already has one (protocol section 1.3). The V13 monograph successors and any MACRP work on the same subject are coordinated through the integrator, so that two concurrent rewrites of one portrait do not arise. The readiness update may be folded into a readiness successor the pass produces; either way the V12-boundary assessment is preserved.
+- **Gap classification as a finding aid only.** The causes recorded in section 4 (source limit, capture gap, routing gap, unresolved conflict) correspond to the protocol's limitation diagnosis (protocol section 2.4): a source limit to "evidence gap the admitted source cannot close", or to "evidence-backed limitation" where the source gives the opportunity and shows the absence; a capture gap to "evidence present but not extracted"; a routing gap to "extracted but not integrated"; an unresolved conflict most nearly to "inadequate source verification". The protocol's "missing primary-source evidence" concerns evidence outside the admitted boundary and has no counterpart among this checkpoint's gaps. They are offered as findings the pass may test; the pass makes its own diagnosis.
+- **No reconstruction grade is assigned here.** This checkpoint awards no readiness tier, local readiness label, reconstruction capability grade or dimension grade, and no SW-MQ outcome implies one. Literary qualification and reconstruction readiness remain separate records (master ledger sections 1A and 8).
+
+## 12. Next operations
+
+The phases of the WP2 production plan, with their state at this snapshot:
+
+1. **Phase 0, integrator prerequisites.** WP1 corrections accepted and applied; reconciliation 2.0 installed with 1.1 in legacy; the SW-MQ home and records entered; SW-RD-0026 corrected and SW-R-0191 qualified; the legacy home created; this checkpoint successor authored. Remaining: integration of this successor, with version 1.0 moved to legacy.
+2. **Phase 1.** The three specialist selective updates (section 7.4).
+3. **Phase 2.** Priority-1 monographs: the Monica, Cyril and Isaac successors; new Lana and Bartholomeus monographs.
+4. **Phase 3.** The relationship-arguments successor (six dyads and the cross-dyad section).
+5. **Phase 4.** Priority-2 monographs: Bernie, Raul, Nero, Hubert.
+6. **Phase 5.** Convergence and the integrated-synthesis successor, after phases 1 to 4.
+7. **Phase 6.** The readiness-assessment update, coordinated with the reconstruction pass's baseline.
+8. **Phase 7.** Priority-3 monographs (Ray, Elliott, Glen, Rosalie, Mary, Isabelle, Bridget, Wildianu, Clockford) and the Louis conformance pass; may remain recorded pending work beyond the operation under section 10.
+9. **Phase 8.** Architecture and corpus-map records; publication tranches with exact-head audits, superseded artifacts carrying reciprocal metadata in the same tranche as their successors; then integration on `main`, after which the reconstruction pass may freeze its baseline.
+
+## 13. Revision record
+
+**Version 2.0, 2026-12-06. Kind: GENERAL_REVISION, as the V13-boundary successor of version 1.0.** Version 1.0 (2026-10-14, V12-plus-companions boundary, snapshot `60b21a7`) is preserved in the legacy home by the integrator; its target choices and decisions are history and no longer govern production. Every section changes, because every section was bound to the V12 snapshot and to V12's open structure (WP2 impact section 2.1).
+
+| Section | What changed | Why |
+|---|---|---|
+| Front matter | Version 2.0; boundary, scope and `synthesis_input_snapshot` at V13; `created`, artifact ID and canonical home kept. | Successor at the canonical path (architecture section 10, V13 review). |
+| 1 Responsibility and authority | Rewritten for the 2026-12-05 instruction; states what it does not authorize, the MACRP authorization and why a successor rather than an edit. | V13 single operation; checkpoints frozen at their boundary (architecture section 8). |
+| 2 Snapshot | New snapshot `4bdeb6fd`, with versions, an identity check and V13 counts (3,434 observations; 111 claims, 945 events; SW-MQ 73 records); the corrections bound into it; a table of superseded wordings for the integrator to check, extending 1.0's single-figure check. | Reconciliation 2.0 sections 2 and 9; SW-CR-0943 to 0945; SW-ERR-0001 to 0014; C-P01 to C-P11. |
+| 3 Gates | Reconciliation gate now satisfied (2.0 section 12); full-series synthesis gate reopened; character layer stated incomplete; open items listed. | Reconciliation 2.0 section 12; architecture section 10 (changed central premise); policy section 5.5.1. |
+| 4 Evidence gaps | Restructured by cause (source limit, capture, routing, conflict) beside 1.0's effect axis. 4.2 updates the open threads and withheld identities to V13 levels, separates Monica's named feeling from Cyril's unnamed one, and corrects 1.0's statement that Mary, Clockford, Raul and the Sages are "seen mostly from outside". New: Rosalie's and Hilda's speech confirmed as capture gaps by source reinspection; supporting-cast SW-S compression; SW-R-0191 (now qualified); SW-RD-0026 (premise corrected); missing directional rows; open contradictions; gaps in the WP2 censuses; mandatory evidence steps. | Architecture section 7 and method section 4.1 require cause diagnosis; WP2 impact sections 2.1 and 2.13; SW-MQ-0008, 0010, 0011, 0014, 0015, 0019, 0028; V13 obs. 338; SW-C-0106; SW-CR-0939, SW-CR-0944; SW-ERR-0012. |
+| 5 Method and ledger | Method fit at V13 (section 6.1 configuration; claim-review contract); seven standing practices; the 1.0 ledger decision recorded as overtaken by the 2026-10-14 claims split; V13 decision: no further split; SW-MQ as section 1A. | Architecture sections 4 and 10; WP2 impact A12. |
+| 6 Decisions | Domain decisions at V13 with the V12 decisions they replace (spirits DEFER → MONITOR; institutions → MONITOR, rescoped); candidates surfaced; dyad decisions (two new WARRANTED; three MONITOR). | Architecture section 10 V13 review; WP2 specialist and relationship review sections 2–4. |
+| 7 Targets | 1.0's prominence-based list ("thin entries stay thin") replaced by the SW-MQ outcomes: 19 QUALIFIED_PENDING with kind, priority, phase and cautions; 54 DEFERRED_EVIDENCE summarized by trigger; six-dyad relationship successor; three specialist selective updates; synthesis and readiness successors. | Policy section 5.5.1; architecture 1.29 and section 10; master ledger section 1A; WP2 production plan sections 3–9. |
+| 8 Acceptance | 1.0's eight criteria retained and extended: integration not appended notes; accepted corrections and superseded wordings; architecture section 5.1 retention; revision records; closeouts; the V13 fragment rule. Monograph criteria extended to the full section 5.5.1 standard, with separately recorded self-containment and fidelity reviews referenced from SW-MQ, monograph-only retrieval probes for Monica, Isaac, Cyril and Lana, and the section 15.6 check. | Policy section 5.5.1 acceptance; WP2 production plan sections 5.2 and 10; handoff section 15.6. |
+| 9 Topology | Replaced by the topology actually configured: one integrator as sole writer; fresh-context authors per product reading the frozen snapshot; independent reviewers with direct source access; Opus-class models at extra-high reasoning effort as configured by the integrator; drift control. | Corpus map; architecture section 10; long-series protocol. |
+| 10 Standing obligation | New section. | Policy section 5.5.1; architecture section 10. |
+| 11 MACRP | New section: follows integration on `main`, reads SW-MQ at its baseline, no grade assigned here. | MACRP protocol sections 1.3, 2.1, 2.3, 2.4; WP2 impact A10. |
+| 12 Next operations | Replaced by the WP2 phases with their state at the snapshot. | WP2 production plan section 2. |
+| 13 Revision record | New. | Product brief. |
+
+**Sections of 1.0 carried forward in substance.** The responsibility list and the snapshot-binding rule (1.0 sections 1–2); the effect classification of gaps and the bounded omissions on prequel retrospection, written speech and paratext (1.0 section 4.2, items 3, 5, 6); the optional enrichments (1.0 section 4.3); the three WARRANTED domains and three merges (1.0 section 6); the eight common acceptance criteria and the role-specific criteria (1.0 section 8). Each is restated at V13, not left byte-identical, because each cited the V12 snapshot or V12 counts.
+
+**Revision after the independent acceptance review, 2026-12-09 (verdict PASS_AFTER_REVISION; version kept at 2.0 before installation).** Each finding and its handling:
+
+| Finding | Handling |
+|---|---|
+| M1: SW-MQ-0006's "no link asserted" conflicts with SW-ERR-0012 and SW-K-0187 | Added to section 4.5 as an open conflict between records, with the integrator's superseding SW-MQ row at installation (earlier rows never rewritten); pointer added to section 7.1 row 0006; a row added to section 4.8. |
+| M2: the back-projection bar omitted the revelation-order distinction | Section 2 SW-CR-0944 summary completed with the "revealed, not new" clause; one sentence added to section 4.2 item 1 and to criterion 6 separating forbidden back-projection from the statement C-P10 requires. |
+| Integrator point (a): routing or capture gap | "Routing gap" kept; section 4.1 now names character method section 4.1, causes (2) and (3), architecture section 5.1 and impact section 2.13 as its basis. |
+| m1 and integrator point (b): identity count | Section 2 and section 4.5 now state 195 identity rows (196 keys; one row carries `sw.barrow` and `sw.malet`); the state block's 194 recorded as an off-by-one miscount at closure `1364c137`, kept only as history. |
+| m2: count of figures 1.0 kept thin | Corrected to nine named figures, eight now QUALIFIED_PENDING (section 7.1). |
+| m3: SW-ERR-0005 truncated | Superseded-wording row completed: Isaac learns that the Witch knows his name and the truth of ten years before, not that Monica is the Witch. |
+| m4: knower and believer merged (row 0011) | Rewritten: Ray's false belief, with the truth held by Mary, Adeline and the reader (SW-K-0144). |
+| m5: Hilda's evidence base misdescribed | Section 4.3 corrected: SW-MQ-0028 names the V08 and IX -extra- prologues; the readings record some lines (V04 obs. 006–008; EXTRA09 obs. 009) but no register, so the gap is an undescribed register. Checked against the V04 and EXTRA09 observation registers. |
+| m6: Kollwitz's trigger dropped (section 7.2) | Each subject in that group, and in the winter-arc group, now carries its own trigger from the SW-MQ trigger column. |
+| m7: unsourced "owner's instruction" on models | First rephrased as the integrator's configuration. The integrator then supplied the owner's instruction of 2026-12-05, which section 9 now cites. |
+| m8: MACRP mapping | Section 11 parenthesis corrected: a source limit maps to the protocol's "evidence gap the admitted source cannot close" or "evidence-backed limitation"; "missing primary-source evidence" (outside the boundary) has no counterpart here. |
+| m9: Isabelle's rows | Section 4.4 now says SW-S holds her only as a key in smaller-states clusters (SW-S-0198, SW-S-0234). |
+| m10: citation for the keep-thin sentence | Section 4.4 now cites architecture section 7's definition of a thin record and marks the sentence as impact A6's proposed amendment, outstanding for phase 8. |
+
+Fragment check re-run after the revision (section 8, criterion 8; closeout section 4).
+
+## 14. State at installation
+
+Sections 2 to 13 describe the snapshot that production started from. This section says what had been done when the products were installed together. It replaces no earlier statement: where the two differ, the sections above are the starting state and this is the closing state. The reviews and their counts are in the [acceptance record](../08%20Audits%20and%20Manifests/SW_V13_MONOGRAPH_AND_PRODUCT_ACCEPTANCE_RECORD.md).
+
+| Matter | Starting state | State at installation |
+|---|---|---|
+| Nineteen qualified characters | QUALIFIED_PENDING | All nineteen monographs have passed a self-containment review and a fidelity review, and those of Monica, Isaac, Cyril and Lana have also passed the retrieval probe required in section 8. Master ledger rows SW-MQ-0074 to SW-MQ-0092 record COMPLETE_AT_BOUNDARY and cite the rows they replace. No qualified character is outstanding at V13. |
+| Character layer | Incomplete | Complete at the V13 boundary for the characters found to qualify. The next admitted volume reopens the question for all of them, and the DEFERRED_EVIDENCE subjects keep their triggers. |
+| Specialist arguments | Three updates outstanding | Three updates reviewed and accepted. |
+| Relationship arguments | Successor outstanding | Version 2.0, with six pairs, reviewed and accepted. |
+| Full-series synthesis gate | Not met | Met at author level. The integrated synthesis 2.0 was written after the specialist arguments, the relationship arguments and the monographs, and was reviewed independently. |
+| Readiness assessment | Update outstanding | Version 1.1 reviewed and accepted. It awards no tier and changes no readiness state. |
+| Corrections found on the way | Errata SW-ERR-0001 to SW-ERR-0014 | Errata to SW-ERR-0042, claim events to SW-CR-0957, and corrections to the master ledger and the reconciliation, all installed with the products. |
+| Owner acceptance; release | Not claimed; none declared | Unchanged. |
+
+The Multi-Agent Character Reconstruction Pass (section 11) has not begun. Its baseline is frozen only after these products are on `main`.
