@@ -3,18 +3,20 @@ series: GBC
 artifact_type: character_monograph
 scope: "Hina in Girls Band Cry, Japanese television anime through the E13 ending"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
 
 # Hina — Who gets to say what the other girl meant
 
-*Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Scene numbers refer to the V2 readings. Q numbers identify adjudicated picture and sound checks.*
+*Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Q, S and T numbers point to the evidence review at the end.*
+
+Hina (ヒナ) is the current singer of Diamond Dust and an old friend of Iseri Nina, who now sings in Togenashi Togeari. The latter band’s guitarist, Kawaragi Momoka, once fronted Diamond Dust. Hina inherited a place in one band and a dispute that now involves both. The series gives us no need to assign her a surname.
 
 Hina has to fight for the right to be described in the first person. The audience first gets the replacement singer in Diamond Dust, Nina’s shock at hearing a familiar song in that voice and a long succession of hypotheses about what sort of person could occupy that place. Much later Hina catches herself saying, in effect, *I told you about the audition*. She remembers mid-explanation that by then the girls were no longer speaking (E13 06:41–06:53).
 

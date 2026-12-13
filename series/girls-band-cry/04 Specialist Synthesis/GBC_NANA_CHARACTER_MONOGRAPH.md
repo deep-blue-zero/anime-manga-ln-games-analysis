@@ -3,11 +3,11 @@ series: GBC
 artifact_type: character_monograph
 scope: "Nana of Diamond Dust in Girls Band Cry, Japanese television anime through the E13 ending"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
@@ -17,6 +17,8 @@ updated: 2026-12-13
 *Japanese television continuity through E13, with spoilers. Times follow the Blu-ray. T02 records the paired-picture and supplemental caption checks behind this portrait. It was added after comparison with the independent reading.*
 
 Nana (ナナ) is the member of the original Diamond Dust who asks what their parents are going to say. By the time the four friends are in a position to answer the question for themselves, she is standing in the rain shouting about the survival of a band the person she most wants to hear her has left.
+
+The singer who left is Kawaragi Momoka. Hina now fronts the band alongside Nana, Rin and Ai. Momoka plays guitar for Togenashi Togeari, whose singer Iseri Nina has a history with Hina. Most of what we know about Nana specifically comes from her response to the old colleague.
 
 ## Listening on the steps
 
@@ -34,7 +36,7 @@ The sequence makes Nana the strongest candidate for the contact. There is no lin
 
 ## Across the distance of a truck
 
-At the reunion, it is Nana who calls the nickname ももかん before Nina calls 桃香さん (18:33–35, Q08-03). Someone else gets the vehicle stopped. Someone else makes it possible for Momoka to listen without having to speak. Nana is the one who tells the woman inside that she is looking forward to what the new band will do (19:30–33).
+At the reunion, it is Nana who calls the nickname ももかん before Nina calls 桃香さん (18:33–35, Q08-03). Nina steps into the path of the truck. Once it has stopped, Ai offers Momoka the chance to listen without having to speak and Rin mentions the new group (19:25–30, T02). Nana is the one who tells the woman inside that she is looking forward to what the new band will do (19:30–33).
 
 There are several voices in the succession of claims to the future. The close-up brings us back to Nana for the insistence on no regrets at 19:34. The later pledge to stay alive as a band is hers too, with the compressed breath before 生き残ってやるから (19:40–43). One use of から after another makes assurance sound increasingly like defiance. The person who had wondered aloud about the reception of their decision is now willing to be heard anticipating another band’s work and insisting on her own band’s right to continue. A listener who takes the defiance alone as hostility will have difficulty explaining the next minute.
 
@@ -46,7 +48,7 @@ The unforced objection, close contact, shouted promise and difficulty getting th
 
 A member of a successful band is also at work. At the festival Nana plays bass in the new lineup. The welcome after the performance belongs to her and Rin together in the supplementary captions. Ai reaches the people at the back (E11 15:12–19). This is a different use for a projected voice from trying to reach a single friend through a windshield. The greeting supports public ease in a practiced role. It gives little leverage on individual timbre in harmony, on preparation, or on the terms on which the musicians accepted Hina. Nina can refer to the old group by Nana’s name when asking Momoka about a shrine visit (E12 17:54). Familiarity of reference is not a rank.
 
-Nana shares a comfortable physical space with Rin on the steps and can add herself to Rin’s doubt with two words. With Momoka she uses a nickname, contact and a succession of first-person plurals. The short singular response on the steps is an excellent control on the risk of making her the uncomplicated voice of the band. She is capable of endorsing another person’s reservations as economically as she endorses collective ambition at length. Her own opinions of Hina, of the customer for the new records and of Nina away from this encounter are thinly documented. The balcony in E13 21:54 gives the three old colleagues a common position in the audience. The gap to Hina is no proof of antipathy.
+Nana shares a comfortable physical space with Rin on the steps and can add herself to Rin’s doubt with two words. With Momoka she uses a nickname and a succession of first-person plurals. The probable touch adds something less easily put into words. The short singular response on the steps is an excellent control on the risk of making her the uncomplicated voice of the band. She is capable of endorsing another person’s reservations as economically as she endorses collective ambition at length. Her own opinions of Hina, of the customer for the new records and of Nina away from this encounter are thinly documented. The balcony in E13 21:54 gives the three old colleagues a common position in the audience. The gap to Hina is no proof of antipathy.
 
 Support for the band and interest in the former member’s work are grounded preferences. Details of ordinary tastes, private routines, romantic history, intimacy away from friendship and anger at a person who has betrayed her directly remain unknown. There is no direct private monologue. Nothing licenses a general rule that she will accept whatever keeps a job or oppose a difficult decision until her friends persuade her.
 

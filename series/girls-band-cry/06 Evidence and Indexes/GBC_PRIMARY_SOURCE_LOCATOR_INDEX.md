@@ -3,11 +3,11 @@ series: GBC
 artifact_type: primary_source_locator_index
 scope: "Blu-ray scene and check routes, Japanese dialogue and local source fingerprints"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
@@ -18,7 +18,7 @@ Use the elapsed **Blu-ray** episode clock with the opening included. Search the 
 
 The [source lock](../01%20Source%20Lock%20and%20Inventory/GBC_SOURCE_LOCK.md) and [inventory](../01%20Source%20Lock%20and%20Inventory/GBC_SOURCE_INVENTORY.md) identify the thirteen editions. In each GBC_epNN_screenshots.zip, use the six-digit filename plus the elapsed time for a still, manifest.json for the retained set, contact_sheets.json for its layout, dialogue_index.csv for indexed cues and subtitles/selected_subtitles.ass for the Japanese text. Counts labeled Dial_JP are events in that exact ASS style. The separate cue index can recategorize or consolidate lines, including concurrent dialogue. It also contains other styles, including music. Use its cue_index for references to numbered cues. audio/epNN.complete-audio.mp3 supplies the program mix. The associated epNN.analysis-hardsub.mkv is the local picture and sound reference for the targeted checks. Gaps between deduplicated pictures do not measure stillness. Ratios, voice identifications and edit timings belong to the witnesses specified in the [reconciliation record](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md). No source media are redistributed.
 
-**Priority of readings.** Use the December rulings over earlier provisional attributions, then the five focused corrections S05-01/02, S09-01, S10-01 and S13-01 where applicable. Search the report for the full GBC-AV identifier. The 49 Q ranges under the tables locate the original questions, including four early owner checks. Some replays extend past their original windows. These ranges are historical references. They do not reopen the queue. The supplied AT-X captions are matched by phrase and picture, with no uniform conversion from their clock.
+**Priority of readings.** Use the December rulings over earlier provisional attributions. The six focused corrections are S05-01/02, S09-01, S10-01, S11-01 and S13-01. Apply T01–T17 and V10-01 where they refine those judgments. Search the report for the full GBC-AV identifier. The 49 Q ranges under the tables locate the original questions, including four early owner checks. Some replays extend past their original windows. These ranges are historical references. They do not reopen the queue. The supplied AT-X captions are matched by phrase and picture, with no uniform conversion from their clock.
 
 **Navigation** · [E01](#e01) · [E02](#e02) · [E03](#e03) · [E04](#e04) · [E05](#e05) · [E06](#e06) · [E07](#e07) · [E08](#e08) · [E09](#e09) · [E10](#e10) · [E11](#e11) · [E12](#e12) · [E13](#e13) · [Source fingerprints](#source-fingerprints)
 
@@ -248,15 +248,15 @@ For a quotation start with the [Japanese index](../06%20Evidence%20and%20Indexes
 | 00:00–02:24 | §4.1 | Merchandise and a business card |
 | 02:24–03:23 | §4.2 | Miura as a fan |
 | 03:23–03:43 | §4.3 | Momoka’s civil counterproposal |
-| 03:43–04:08 | §4.4 | An audience as leverage with a label |
+| 03:43–04:08 | §4.4 | Nina repeats the challenge. Momoka explains bargaining leverage over the shot of Miura’s card. Continue through Subaru’s audition comparison at 04:11, T17 |
 | 04:08–04:24 | §4.5 | Commissioning Nina’s words |
 | 04:24–05:12 | §4.6 | The difficulty with writing |
 | 05:20–06:30 | §4.7 | Yasue at the counter, Muneo outside, GBC-AV-E10-08 |
-| 06:30–07:14 | §4.8 | Work as a reason to avoid going home |
+| 06:30–07:14 | §4.8 | Work as a reason to avoid going home. Subaru offers a night at 07:00.58, V10-01 |
 | 07:14–07:38 | §4.9 | Suzune asks for an answer |
-| 07:50–09:30 | §4.10 | The changed lock, shift and travel |
+| 07:45–09:30 | §4.10 | Failed key, unidentified phone contact, shift and travel. V10-01 separates the two homes |
 | 08:16–08:42 | §4.11 | Missed call, then Rupa’s self-comment at 08:42–44, Q10-01 and S10-01 |
-| 08:50–09:30 | §4.12 | Momoka identifies a family problem |
+| 08:50–09:34 | §4.12 | Momoka identifies a family problem and puts a condition on using her own home, V10-01 |
 | 09:42–12:08 | §4.13 | The apartment, adult protection and control |
 | 12:08–12:34 | §4.14 | What Nina had meant to tell them |
 | 12:34–14:04 | §4.15 | The school document and the spoken hedge |
@@ -268,7 +268,7 @@ For a quotation start with the [Japanese index](../06%20Evidence%20and%20Indexes
 | 16:50–17:47 | §4.21 | Curry, family concern and the provenance of the tickets |
 | 17:47–18:47 | §4.22 | A song behind a partition, Q10-02 |
 | 18:37–18:47 | §4.23 | An apology with a limit |
-| 18:47–19:33 | §4.24 | Departure, return and the key |
+| 18:47–19:33 | §4.24 | Departure, return and the apartment key from Muneo via Suzune, V10-01 |
 | 19:33–20:41 | §4.25 | Invitation, two raised little fingers and writing on the train |
 | 20:54–21:52 | §4.26 | The band in Kawasaki |
 | 21:52–22:09 | §4.27 | Homecoming and a lyric |
@@ -331,7 +331,7 @@ For a quotation start with the [Japanese index](../06%20Evidence%20and%20Indexes
 | 00:04–01:15 | Dream | Hina questions the decision to help. Eye cut, impact and waking, S13-01 and Q13-01 |
 | 02:55–05:55 | Sales | Forecast, publicity, possible compositional problem, comments and tickets, Q13-02 |
 | 05:55–08:27 | Hina’s offer | Invitation, food, audition, proposed joint dates, recorded voice and conditional help, Q13-02 |
-| 08:24–11:29 | Argument | Expenses, Momoka bows, Nina strikes guitar and falls, Q13-03 |
+| 08:24–11:29 | Argument | Momoka names the expenses and bows. Nina drops onto the table at 10:31.8, strikes the blue guitar around 10:59 and falls at 11:22–25, Q13-03 |
 | 11:39–13:15 | School and steps | Bandages, thorns, third girl, Tomo’s judgment, embrace and conclusion, Q13-01/03 |
 | 13:15–14:56 | Agency | Request to leave, expenses, group and individual bows, Miura’s commitment, Q13-04 |
 | 14:57–16:14 | Departure | Nakata’s condition, oath and city, Q13-04/05 |
@@ -345,7 +345,7 @@ For a quotation start with the [Japanese index](../06%20Evidence%20and%20Indexes
 
 ## Routes across episodes
 
-Use [the comparison tests](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) T01–11 for later corrections. The scene rows above lead to the original readings. The following cross-episode comparisons may start or stop within those windows.
+Use [the comparison tests](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#what-changed-after-the-independent-synthesis-was-fixed) T01–T17 and the [validation correction](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#a-correction-from-validation) V10-01 for later attributions. The scene rows above lead to the original readings. The following cross-episode comparisons may start or stop within those windows.
 
 | Search for | Source route |
 |---|---|
@@ -361,6 +361,8 @@ Use [the comparison tests](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_R
 | Objects to read twice | E02 21:34–42, E03 01:01, E08 10:06.77, E11 07:43, E13 01:17 and 05:39.3 for the fixture. E10 13:16.13, 13:38–54 and 16:40–17:09 for the apology. T15. |
 | Brief physical jokes | E02 21:45.68–46.63, E04 08:42–48, E05 17:21–35. T16. |
 | Who understands the festival test | E10 03:11–17, 03:40.4, 03:49–04:12, 04:19–32. The first speaker after the cut and the person under the business card are different. T17. |
+| What to call the musicians | Cast text in E13 22:26.7 (five musicians), 22:31.2 (Hina, Miura and Nakata), E08 22:25.4 (the four in Diamond Dust), E11 16:52.37 (Hayashi, Mine, Miura and Kyoko), E05 19:44.75 (Diamond Dust and Hayashi). Compare the spoken names at E03 12:51, E07 20:14 and E11 09:27. |
+| Family names | E04 22:25.35, Tendo in two periods. E10 22:25.4, Muneo, Suzune and Yasue. A credit supplies a reader’s name without putting it into any character’s mouth. |
 
 ## Source fingerprints
 

@@ -3,11 +3,11 @@ series: GBC
 artifact_type: character_monograph
 scope: "Iseri Suzune in Girls Band Cry, Japanese television anime through the E13 ending"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
@@ -17,6 +17,8 @@ updated: 2026-12-13
 *Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Scene numbers refer to the V2 readings. Q numbers identify adjudicated picture and sound checks.*
 
 Nina’s older sister Iseri Suzune (涼音) can talk to her about getting a boyfriend, a recommendation to university and what a relief it is that she is alive. She has a different kind of access from either parent. She can say that their father was wrong without making Nina’s account of what she should do next any easier to defend.
+
+Nina has left high school and moved from Kumamoto to Kawasaki to prepare for university. She now wants to make a living singing with Togenashi Togeari. The two sisters’ parents, Muneo and Yasue, can both get things done through someone else. Often that person is Suzune.
 
 ## A surprise that turns into an accounting
 
@@ -34,7 +36,7 @@ In E10 07:11–07:38 Nina has sent a letter declining support and is trying to s
 
 Later at home, 戻るの and そんなに好きなの ask about returning and how much Nina likes the work (14:45–14:55). They release one of the longest explanations Nina gives of what a song did for her. Suzune’s practical conclusion after hearing her sister prefer her present self is that she should at least stay for a meal. She brings the mustard lotus root curry. Her sister’s concern that the arrangement breaks the house rules gets a laugh and a reassurance. The household has already been changing in Nina’s absence.
 
-Now she can report things Nina has had no chance to see. Their father, poor at holding his liquor, has been asking for help. Their mother arranged a quiet route for the return tickets. Suzune moves from testimony about how much the parents love Nina to a statement for which she needs no other witness. ありがとう 生きててくれて and 私も愛してるよ put relief before the declaration (16:20–17:46). She does not need Nina to accept their father’s conduct in order to make that statement. Later she carries the apartment key from him to the departing girl (19:21–19:32). She will transmit an object that lets her sister leave again. She would not keep transmitting an argument in lieu of that sister’s return.
+Now she can report things Nina has had no chance to see. Their father, poor at holding his liquor, has been asking for help. Their mother arranged a quiet route for the return tickets. Suzune moves from testimony about how much the parents love Nina to a statement for which she needs no other witness. ありがとう 生きててくれて and 私も愛してるよ put relief before the declaration (16:20–17:46). She does not need Nina to accept their father’s conduct in order to make that statement. Later she carries the apartment key from him to the departing girl (19:21–19:33). It would be a mistake to assign her the earlier phone call in which Nina demands a new key simply because we heard the two arguing on the phone a scene earlier (07:11–56, V10-01). She will transmit an object that lets her sister leave again. She would not keep transmitting an argument in lieu of that sister’s return.
 
 ## What transfers
 

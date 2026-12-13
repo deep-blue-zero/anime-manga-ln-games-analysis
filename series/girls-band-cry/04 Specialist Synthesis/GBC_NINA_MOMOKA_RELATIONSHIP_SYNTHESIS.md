@@ -3,18 +3,18 @@ series: GBC
 artifact_type: relationship_synthesis
 scope: "Iseri Nina and Kawaragi Momoka, artistic and personal intimacy"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
 
 # Nina and Momoka — Who can answer a song?
 
-*Girls Band Cry, Japanese television series through E13. Times follow the Blu-ray clock. Q and S references point to the audiovisual rulings linked below.*
+*Girls Band Cry, Japanese television series through E13. Times follow the Blu-ray clock. The linked AV record gives the listening decisions (Q), later source corrections (S), comparison tests (T) and validation correction (V10-01).*
 
 At the end of their disastrous professional adventure Nina tells Momoka how much she loves this city. She met companions here who will laugh and cry with her. Momoka replies with the name of the place. Kawasaki (E13 16:01–14). It is the kind of correction that has irritated Nina since the day she arrived and got the stations wrong. It is also a lovely way of accepting a compliment. The woman who had professed a liking for this place in answer to a stranger’s complaints now has someone to say its name to who has acquired reasons of her own for staying.
 
@@ -73,7 +73,9 @@ After the confession the band is a means for these two people to discover what t
 
 In E09 Nina wants to bring something to the work and to be onstage with Momoka as an instrumentalist. Other people will have a say over whether she can. Even Momoka’s own unfavorable assessment need not dislodge the aspiration. In E10 she asks Nina for words. There is a great deal of trust in commissioning work whose point is precisely that it should arise out of a life the commissioner has never led. Nina’s answer begins to take written form on a train (E09 §§4.9, 4.16, E10 §4.5 and 20:30–33).
 
-It would be consoling to discover that recognizing the autonomy of a writer had made Momoka incapable of interfering in the life in question. She has had the lock on Nina’s apartment changed in the course of the effort to get her home to see her family. Nina’s protest is unusually clear. It is her home. Rupa’s account of a lost chance to answer a call and the eventual understanding with her father give the trip considerable value without converting coercion into permission (E10 §§4.10–12, 4.23). Momoka has gained an artist she can trust with the part she cannot write. She still does not trust the girl to make some decisions on her own time.
+The musician who recognizes the autonomy of a writer still intervenes very effectively in the young woman’s life. Listen for two claims on a home in E10. First Nina’s furious insistence on the phone that she lives in the place to which she has just lost access. Later, in Momoka’s room, the price of coming back is to meet Nina’s father. Momoka is sitting with a guitar behind the girl to whom she is denying future refuge. The first door is shut when Nina most needs the second. Subaru’s earlier question about staying the night at her place (06:54–07:02) makes the difference sharper. Two people can agree that their friend is running away and make opposite decisions about offering her shelter.
+
+The apartment key comes back from Nina’s father through Suzune. Who arranged the change is unknown (07:45–56, 09:04–34 and 19:21–33, V10-01). Momoka could reasonably decline to be the person Nina comes to in order to evade a meeting. She also makes use of the open door at a particularly vulnerable moment. Rupa’s account of a missed call and the eventual understanding Nina reaches with her father give the trip considerable value. They cannot make that pressure voluntary. Momoka has gained an artist she can trust with the part she cannot write. She still has trouble trusting the girl to make some decisions on her own time.
 
 Before the festival performance Momoka can call the work Nina’s song and then theirs. The order, coming after fingers have converged, makes possible a collective claim that preserves the name of the writer. Even at their best as colleagues the old dependence is available in an instant. After the performance Nina wants Momoka in particular to say that she hasn’t been wrong. E11 ends with the question (18:21–35, Q11-02, 23:30–33). No cut into a later episode supplies the missing answer by implication.
 
@@ -93,6 +95,6 @@ The credits offer a compact image of hands joined. The drawing appears with the 
 
 [Nina](../04%20Specialist%20Synthesis/GBC_NINA_CHARACTER_MONOGRAPH.md) · [Momoka](../04%20Specialist%20Synthesis/GBC_MOMOKA_CHARACTER_MONOGRAPH.md) · [The five](../04%20Specialist%20Synthesis/GBC_TOGENASHI_TOGEARI_ENSEMBLE_SYNTHESIS.md) · [Relationship ledger](../03%20Longitudinal%20Ledgers/GBC_RELATIONSHIP_LEDGER.md)
 
-[The two uses of the song](../02%20Sequential%20Readings/GBC_E01_DEEP_READING.md) · [Separation](../02%20Sequential%20Readings/GBC_E02_DEEP_READING.md) · [Disclosure](../02%20Sequential%20Readings/GBC_E05_DEEP_READING.md) · [Projection and confession](../02%20Sequential%20Readings/GBC_E08_DEEP_READING.md) · [The lock and the commission](../02%20Sequential%20Readings/GBC_E10_DEEP_READING.md) · [Festival](../02%20Sequential%20Readings/GBC_E11_DEEP_READING.md) · [The shrine](../02%20Sequential%20Readings/GBC_E12_DEEP_READING.md) · [Bowing](../02%20Sequential%20Readings/GBC_E13_DEEP_READING.md)
+[The two uses of the song](../02%20Sequential%20Readings/GBC_E01_DEEP_READING.md) · [Separation](../02%20Sequential%20Readings/GBC_E02_DEEP_READING.md) · [Disclosure](../02%20Sequential%20Readings/GBC_E05_DEEP_READING.md) · [Projection and confession](../02%20Sequential%20Readings/GBC_E08_DEEP_READING.md) · [The two homes and the commission](../02%20Sequential%20Readings/GBC_E10_DEEP_READING.md) · [Festival](../02%20Sequential%20Readings/GBC_E11_DEEP_READING.md) · [The shrine](../02%20Sequential%20Readings/GBC_E12_DEEP_READING.md) · [Bowing](../02%20Sequential%20Readings/GBC_E13_DEEP_READING.md)
 
 [Audiovisual decisions](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) · [C025–34 and C057–63](../03%20Longitudinal%20Ledgers/GBC_V1_TO_V2_CLAIM_REVISION_LEDGER.md)

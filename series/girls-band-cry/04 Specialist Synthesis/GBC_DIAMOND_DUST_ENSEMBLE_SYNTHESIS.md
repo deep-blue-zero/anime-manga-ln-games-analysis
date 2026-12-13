@@ -3,18 +3,18 @@ series: GBC
 artifact_type: ensemble_synthesis
 scope: "Diamond Dust across its two lineups and the professional life of its songs"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
 
 # Diamond Dust and the price of continuing
 
-*Girls Band Cry, Japanese television series through E13. Times follow the Blu-ray clock. Q and S references point to the audiovisual rulings linked below.*
+*Girls Band Cry, Japanese television series through E13. Times follow the Blu-ray clock. The linked AV record gives the listening decisions (Q), later source corrections (S), comparison tests (T) and validation correction (V10-01).*
 
 The most serious charge against the current Diamond Dust is that it has ceased to be the band it was. The person who can give the strongest evidence for that charge is also the person best placed to explain why three musicians would regard accepting the change as fidelity. Ask Momoka what they wanted. Her answer in E05 15:54–16:25 is a vision of old women still playing together in the original lineup. No principle of composition could by itself accomplish that. No amount of continuing success in the new lineup could bring it about either.
 

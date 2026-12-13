@@ -3,18 +3,18 @@ series: GBC
 artifact_type: specialist_synthesis
 scope: "Japanese address, timing, audible delivery and singing across six speakers"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
 
 # What the polite ending can survive
 
-*Girls Band Cry, Japanese television series through E13. Times follow the Blu-ray clock. Q and S references point to the audiovisual rulings linked below.*
+*Girls Band Cry, Japanese television series through E13. Times follow the Blu-ray clock. The linked AV record gives the listening decisions (Q), later source corrections (S), comparison tests (T) and validation correction (V10-01).*
 
 One of the most useful things to listen for in *Girls Band Cry* is a polite ending that has survived an argument. The grammar can sound as if the relationship were in perfect working order long after the voice has given out. Equally, it is possible for a speaker who has been exceptionally considerate to accomplish something quite ruthless without abandoning a single courtesy.
 

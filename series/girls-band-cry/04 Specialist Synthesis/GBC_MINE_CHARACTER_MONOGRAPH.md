@@ -3,11 +3,11 @@ series: GBC
 artifact_type: character_monograph
 scope: "Mine in Girls Band Cry, Japanese television anime through the E13 ending"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
@@ -17,6 +17,8 @@ updated: 2026-12-13
 *Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Scene numbers refer to the V2 readings. Q numbers identify adjudicated picture and sound checks.*
 
 Mine (ミネ) is a working musician whose account of a possible career in teaching is unusually convincing. She has been teaching people how to hear and make music for years. One pupil remembers a lesson received from the audience when the teacher hardly had a slot on the bill. Another has to get past being told how irritating she is to find out what it costs.
+
+The old acquaintance here is Kawaragi Momoka, once the singer in Diamond Dust and now playing guitar in the group that becomes Togenashi Togeari. The young listener is its singer, Iseri Nina. They need quite different things from the same veteran.
 
 ## The size of the stage
 

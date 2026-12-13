@@ -3,11 +3,11 @@ series: GBC
 artifact_type: character_monograph
 scope: "Awa Tendo in Girls Band Cry, Japanese television anime through the E13 ending"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
@@ -17,6 +17,8 @@ updated: 2026-12-13
 *Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Scene numbers refer to the V2 readings. Q numbers identify adjudicated picture and sound checks.*
 
 Awa Tendo (安和天童) has an actor’s explanation of why it matters how her granddaughter stands in the street. Ordinary conduct will find its way into a performance. She has less apparent sense of how thoroughly her own professional performance has already found its way into the family.
+
+Subaru is studying acting while playing drums in a group that will take the name Togenashi Togeari. Her two friends on the visit to the studio are the singer Iseri Nina and the guitarist Kawaragi Momoka. The younger women are keeping something from the actress. Her own understanding of the situation is harder to establish.
 
 ## An actress who wants company
 

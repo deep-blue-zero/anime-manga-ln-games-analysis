@@ -3,18 +3,20 @@ series: GBC
 artifact_type: character_monograph
 scope: "Kawaragi Momoka in Girls Band Cry, Japanese television anime through the E13 ending"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
 
 # Kawaragi Momoka — The musician who tries to leave things in order
 
-*Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Scene numbers refer to the V2 readings. Q numbers identify adjudicated picture and sound checks.*
+*Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Q, S and T numbers point to the evidence review at the end.*
+
+Kawaragi Momoka (河原木桃香) used to sing and play guitar in Diamond Dust. In Togenashi Togeari she writes and plays beside a new singer, Iseri Nina, with Awa Subaru on drums, Ebizuka Tomo on keys and Rupa on bass. Hina, Nina’s former school friend, now occupies the front of Momoka’s old band. Two histories follow her into almost any comparison of the two groups.
 
 Kawaragi Momoka’s first gift to Nina is a terrible way of saying goodbye. It can be carried, it can be played, and it gives the girl a reason to come after her. The better Momoka is at understanding what another musician could use, the worse her chances of making a clean exit.
 
@@ -38,9 +40,11 @@ Competence comes with comic limits. Beer is a recurring pleasure. Explaining her
 
 ### When usefulness turns into control
 
-When she is relaxed, help comes out as a short question or an instruction, often accompanied by getting on with the task herself. When a junior is frightened of an immediate hurdle, she is inclined to shorten the distance to it. In E03 she gets Nina and Subaru together and announces a performance before obtaining real agreement. The shout against stage fright makes sense as coaching to her. Nina can experience it as coercion. Conversely, when Nina wants to track down Subaru after a quitting message, Momoka can articulate the other person’s right to keep something private (E04 §§4.8–9).
+When she is relaxed, help comes out as a short question or an instruction, often accompanied by getting on with the task herself. When a junior is frightened of an immediate hurdle, she is inclined to shorten the distance to it. In E03 §§4.5–8 she gets Nina and Subaru together and announces a performance before obtaining real agreement. The shout against stage fright makes sense as coaching to her. Nina can experience it as coercion. Conversely, when Nina wants to track down Subaru after a quitting message, Momoka can articulate the other person’s right to keep something private (E04 §§4.8–9).
 
-Her least defensible version of practical care is to remove an option in order to get someone to face a problem. Changing the lock to make Nina go home in E10 is an especially clean example. The judgment that Nina is still hurting over her father’s failure to take her side is perceptive. The lock remains coercive even though the trip helps. Momoka’s calculus is most dangerous when she thinks the cost of waiting can already be known. She will sometimes impose on a younger person exactly the kind of forced choice she dreads for her.
+Give her a refusal she can understand and she may stop at once. At E02 09:33–55 Nina explains why continuing on her present path matters to her. Momoka’s answer is short. She will stop asking. She objects to the apology and asks about the beer. She can get on with moving the books and leave Nina free to ask for a song. Later she and Subaru enter the same girl’s dark apartment because Momoka knows where to find the spare key (20:43). Hearing a refusal on one matter tells us very little about the point at which she will observe a different boundary.
+
+In E10 Nina cannot get into her apartment and cannot take continued refuge with friends for granted. Subaru has offered one night (06:54–07:02). Momoka identifies the grievance Nina keeps trying to treat as finished. When she needed her father he failed to take her side. Then Momoka turns Nina’s denial into a test. If she can meet him, go do it. Until then she cannot come to **Momoka’s** home. The possessive at 09:28 does a lot of work. Momoka is entitled to say what happens in her own space. Her refusal can also help force a meeting on her timetable. The earlier failure of Nina’s key, the phone call and the apartment key that comes back from her father through Suzune give us no evidence that Momoka had Nina’s own lock changed (07:45–56, 09:04–34, 19:21–33, V10-01). Her judgment about the grievance is perceptive. The cost of using it to close off one more option survives the good that comes of the trip.
 
 With her own future at stake, the movement often reverses. Look for an explanation of why things are over, arrangements to let the others go on without her, a flare when the explanation is challenged, and continued attention to the music during the supposed withdrawal. She can be furious at an affront to her judgment while listening closely enough to answer the substance later. At Suwa she announces that she will quit after the next day’s performance. The rest are free to continue. The timing and the careful provision for everybody else keep her from having to ask whether they still want her (E07 §§4.11–12). That last motive is plausible, less directly evidenced than her fear of another loss.
 

@@ -3,20 +3,20 @@ series: GBC
 artifact_type: japanese_key_line_index
 scope: "Selected turns, working glossary and reproducible dialogue cue concordance"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
 
 # Japanese words in use
 
-The index pairs **187 selected dialogue cues** with the work the words do. Use each episode’s numbered cue and start time together. Times are elapsed Blu-ray minutes, seconds and milliseconds with the opening included. A cue can start before a voice enters. The center column gives a short search fragment of the indexed Japanese, with spaces as needed for legibility. Use the right column for speaker, context and any preferred sound reading. Read the adjacent turns before quoting a person. A proposal, quotation, memory or lyric assignment can put a first person in someone else’s mouth.
+The index pairs **193 selected dialogue cues** with the work the words do. Use each episode’s numbered cue and start time together. Times are elapsed Blu-ray minutes, seconds and milliseconds with the opening included. A cue can start before a voice enters. The center column gives a short search fragment of the indexed Japanese, with spaces as needed for legibility. Use the right column for speaker, context and any preferred sound reading. Read the adjacent turns before quoting a person. A proposal, quotation, memory or lyric assignment can put a first person in someone else’s mouth.
 
-For a disputed form, find the cue in the bundle dialogue index, compare the Japanese subtitle event and replay the Japanese track at that time. The Q and S decisions are in the audiovisual reconciliation. Supplemental AT-X captions can identify a voice or corroborate a word after alignment by utterance. Their clock varies relative to this one. The numbered references below never use the broadcast clock.
+For a disputed form, find the cue in the bundle dialogue index, compare the Japanese subtitle event and replay the Japanese track at that time. Find Q, S, T and V10-01 in the [AV decisions](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md). Supplemental AT-X captions can identify a voice or corroborate a word after alignment by utterance. Their clock varies relative to this one. The numbered references below never use the broadcast clock.
 
 ## Terms with consequences
 
@@ -187,8 +187,12 @@ For a disputed form, find the cue in the bundle dialogue index, compare the Japa
 | 63 · 03:02.420 | ミウラは | Compare Miura’s わたくし at 17 and わたし at 59. She declares personal admiration under her own name, T08. |
 | 73 · 03:24.650 | 間違っているとは思ってません | Momoka declines to condemn the judgment that the old group would not make it in that form. |
 | 95 · 04:19.170 | 「私の歌」が書いた私の歌 | A person can be called “my song” and then asked to write. Read with the request at 92–93. Nina has taken up 爪痕 at 84, Momoka explains fan support at 85–88 and Subaru names the audition comparison at 89 (T17). |
+| 165 · 07:48.870 | 鍵 変えてある？ | Nina asks about a resulting state. Neither the verb nor the image names the agent. |
+| 166 · 07:52.130 | 住んでるのは私ですよ | The occupant asserts her standing as the cut takes us to the shop. |
+| 167 · 07:54.420 | 新しい鍵をください | Nina on the phone. Keep the unseen recipient unidentified, V10-01. |
 | 180 · 08:34.630 | それが最後でした | Rupa’s small closure to the story of a missed call. Compare her plain statement to Tomo at E11 144. |
 | 182 · 08:42.340 | 自分語りはうざいよね | Cue wording. Prefer Rupa’s own brighter 自分語りはうざいですよね, S10-01. The correction returns on its speaker. |
+| 199 · 09:28.850 | それまで 私の家には入れない | Momoka. The あたし-like onset belongs to a possessive. The condition concerns her own home, V10-01. |
 | 235 · 11:45.190 | 保証人のところ | Nina’s father uses the guarantor’s name as a test of her actual dependence. |
 | 238 · 11:53.870 | 庇護のもとで 管理下 | Protection and subjection to management are placed together. |
 | 268 · 13:39.520 | 学校には責任がないと | A challenge to the school’s position. The reply resists this paraphrase and still hedges the name of the harm. |
@@ -200,6 +204,8 @@ For a disputed form, find the cue in the bundle dialogue index, compare the Japa
 | 354 · 18:39.110 | わがままばっかり | Nina can take the burden of her conduct seriously without agreeing to go back. |
 | 363 · 19:10.470 | まだ何かあると | The family question at departure provides a quiet control for dialect. |
 | 364 · 19:14.180 | 行ってらっしゃい | A conventional sending-off makes the direction of Nina’s travel socially possible. |
+| 366 · 19:24.190 | アパートの鍵 | Suzune identifies what Nina has just caught. |
+| 369 · 19:31.950 | お父さんから | The route of the apartment key through Suzune. No agent for the earlier change follows from から, V10-01. |
 
 ### E11 · [Episode reading](../02%20Sequential%20Readings/GBC_E11_DEEP_READING.md)
 

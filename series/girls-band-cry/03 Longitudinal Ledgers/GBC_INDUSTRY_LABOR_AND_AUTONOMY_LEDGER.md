@@ -19,6 +19,8 @@ av_report: "08 Audits and Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md"
 
 # Industry, labor and autonomy
 
+Use the [December findings](#december-evidence-update) and [later corrections](#after-the-independent-synthesis) when reading earlier entries. The [AV record](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the decisions and their limits.
+
 The entries below were first assembled at the E11 boundary from all eleven episode readings and the E01–E04, E05–E08 and E09–E11 checkpoints. CP2 authorized the ledger. CP3 supplies its initial reconciled state. Each route identifies the episode-local section that supports the entry. Later observations append to this mutable history.
 
 | ID | Episode evidence | Material constraint or resource | Who bears the cost and what choice follows |
@@ -80,5 +82,7 @@ The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCI
 | E10 13:16–54 | T15. An institutional document can acknowledge preventable harm while protecting an account of what was known. Distinguish this from an admission of all the liability Muneo raises. |
 | E12 13:58–14:09 and 16:27–17:21 | T07. Two different voices conduct the poll. A later proposal to defer to the most exposed member changes the means of allocating responsibility. |
 | E12 02:40 and E13 16:22–17:44 | T06 and T13. A profile reduces lives to a few marketable facts. Spectators display identities the players once gave themselves. Flowers credit Diamond Dust and very likely Hayashi’s circle. No measure of final sales follows from any of these images. |
+
+**Validation correction · [E10, V10-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#a-correction-from-validation).** The guarantor argument at 11:22–54 rests on actual family assistance. The key supplied through Suzune comes from Muneo. No statement gives the band legal or financial power over the apartment. Differentiate the failure of Nina’s key from a host’s refusal to offer shelter.
 
 [AV findings T01–T17](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) · [Comparison and reasons](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) · [Further analysis](../04%20Specialist%20Synthesis/GBC_INDUSTRY_LABOR_ARTISTIC_AUTONOMY_AND_FAILURE.md)

@@ -3,18 +3,20 @@ series: GBC
 artifact_type: character_monograph
 scope: "Awa Subaru in Girls Band Cry, Japanese television anime through the E13 ending"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
 
 # Awa Subaru — Choosing the view from behind the kit
 
-*Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Scene numbers refer to the V2 readings. Q numbers identify adjudicated picture and sound checks.*
+*Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Q, S and T numbers point to the evidence review at the end.*
+
+Awa Subaru (安和すばる) studies acting and plays drums. She joins singer Iseri Nina and guitarist Kawaragi Momoka before the arrival of bassist Rupa and keyboard player Ebizuka Tomo. By the time the five acquire the name Togenashi Togeari at Suwa, Subaru has put considerable work into managing the gap between the two careers visible to her.
 
 Awa Subaru has access to a professional inheritance that makes her look, to a lonely girl new to the city, enviably free. Most people already know what Subaru wants to be. Her difficulty is getting any of them to find out.
 
@@ -44,13 +46,15 @@ There is anger here as well as virtuosity. She had worked up the courage to spea
 
 ## How she changes an encounter
 
-When somebody seems about to walk away, she can make withdrawal possible and thereby get an answer. With a wary Nina she names the fact that she has been avoiding her, offers to remove herself and points out that other bands exist. Nina can explain an actual behavior without first agreeing she is a bad person. Subaru answers the fantasy of her own effortless success with an embarrassing piece of history. Their friendship becomes possible through reciprocal loss of face (E02 §4.7, E03 §§4.5–7).
+When somebody seems about to walk away, she can make withdrawal possible and thereby get an answer. She tells Nina that she has noticed Nina avoiding her, offers to remove herself and points out that other bands exist. Nina can explain an actual behavior without first agreeing she is a bad person. Subaru answers the fantasy of her own effortless success with an embarrassing piece of history. Their friendship becomes possible through reciprocal loss of face (E02 §4.7, E03 §§4.5–7).
 
 Before they can manage all that, there is a lamp to put up. At E02 21:34–42 an insert of hands at the fitting gives way to Subaru poised above the other two, the lights on inside the broken shade (T15). The guest Nina has treated as a threat can be of use in the room. She gets a blow to the leg for her trouble. Subaru is willing to be there before receiving an explanation that would make the earlier encounter any less insulting (21:45–47, T16).
 
 The lesson she gives Nina in selling tickets has no customer present. Her friend has gone from giving away tickets to telling a girl she needn’t buy any. Outside Tokyo Dome City Hall Subaru obligingly acts out a third way, with a fictitious campaign and an irresistible discount. Nina calls her a liar. Subaru calls it effort (E05 08:11–29, S05-02). What she is offering is a social performance for Nina to borrow. There is no evidence that Nina put it to use.
 
-When people are watching, watch *her* watching them. She separates what the room needs to be told from what two angry people still need to say to one another. At the izakaya she addresses the bystanders. During the later flare-up she projects a story about acting and a shoot to the diners (E05 §4.7, E08 05:28–05:35, Q08-01). She is buying time and limiting embarrassment. She cannot make grabbing someone’s shirt safe by renaming it. Attention to witnesses is part of how she can keep a quarrel going.
+When people are watching, watch *her* watching them. She separates what the room needs to be told from what two angry people still need to say to one another. At the izakaya she tells the bystanders to pay no attention at 14:11. The apology to the room at 16:38 comes from the server. When the quarrel flares up again in another restaurant Subaru projects a story about acting and a shoot to the diners (E05 §§4.7–8, Q05-02, E08 05:28–05:35, Q08-01). She is buying time and limiting embarrassment. She cannot make grabbing someone’s shirt safe by renaming it. Attention to witnesses is part of how she can keep a quarrel going.
+
+At home, away from an audience, she can put criticism and hospitality almost in the same breath. She tells Nina that the appeal to the approaching festival sounds like an excuse to run away from her family. Then she asks whether Nina will stay the night. We do not get the answer. When Momoka later wants Nina to speak to her father first, she sets a condition on entry to her own home. Two friends have heard a similar problem. One of them can still offer a place to sleep (E10 06:44–07:02 and 09:04–34, V10-01).
 
 When a decision is stuck, she asks whether the present order of operations makes an answer impossible. A cold request to go professional could be refused on Momoka’s past experience alone. Subaru negotiates with Nina over whether she will be called a liar, then gets the possible players heard before Momoka has to consider the whole proposition (E06 §§4.12–15). Later she admits to Momoka that there is no train and gives her evidence she lacks about a festival opportunity, interest in the recruits, new listeners and audience responses (E08 07:12–09:25). This is a real correction to Momoka’s picture. It also gives Subaru control over access and timing. Whether a listener would have consented to the setup is a separate question.
 

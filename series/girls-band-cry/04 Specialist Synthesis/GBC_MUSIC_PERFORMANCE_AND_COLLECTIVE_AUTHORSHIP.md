@@ -3,18 +3,18 @@ series: GBC
 artifact_type: specialist_synthesis
 scope: "Music, modes of hearing, live work and the attribution of authorship"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
 
 # The sound of a band before and after it exists
 
-*Girls Band Cry, Japanese television series through E13. Times follow the Blu-ray clock. Q and S references point to the audiovisual rulings linked below.*
+*Girls Band Cry, Japanese television series through E13. Times follow the Blu-ray clock. The linked AV record gives the listening decisions (Q), later source corrections (S), comparison tests (T) and validation correction (V10-01).*
 
 The first time the series lets Nina sing at length in the street, the street goes away. It happens at the white transition just before 22 minutes in E01. We have spent enough time in this place to know how hard it is to get heard there. Suddenly the person who has trouble making herself heard seems to have the entire soundtrack at her disposal.
 
@@ -97,7 +97,11 @@ Nina’s objection is that the changes are taking them away from the beginning. 
 
 The song then gets 103 at the first check we see. Think of the care the show has taken to let us hear instruments arrive, decisions accumulate and separate people become recognizable to an engineer. A single number now represents the work to its singer. We can know what that number leaves out because we have been given the long version.
 
-At the final date, another sound has been earned more visibly. The beginner’s first pitches by the river were difficult to identify. By E09 a few late tuning plucks measure near B3. She has returned a guitar on one stage, practiced where she can be seen and asked permission to try again (Q08-05, E09 close practice, Q11-02, Q13-05). At E13 20:32.3 a sweep of the picking hand on the yellow guitar coincides with a gritty attack. Drums, cymbal, bright keys and a moving low part enter the field of attention before the vocal around 20:37.2. She is playing and singing. The mix gives no isolated measure of her contribution, and the guitar’s appearance cannot tell us what she paid.
+It is worth listening to the first few seconds of the last show twice. Once in the context of Nina’s lessons, and once against a sound she made in front of these four people earlier in the episode.
+
+The beginner’s first pitches by the river were difficult to identify. By E09 a few late tuning plucks measure near B3. She has returned a guitar on one stage, practiced where she can be seen and asked permission to try again (Q08-05, E09 close practice, Q11-02, Q13-05). At E13 20:32.3 a sweep of the picking hand on the yellow guitar coincides with a gritty attack. Drums, cymbal, bright keys and a moving low part enter the field of attention before the vocal around 20:37.2. She is playing and singing. The mix gives no isolated measure of her contribution, and the guitar’s appearance cannot tell us what she paid.
+
+Now go back to 10:57–11:28. Nina has just asked Momoka to stop bowing. Her clenched hand comes down across the blue guitar. The piano gives way to a much louder, distorted sound around 10:59. Her next request has to come through those attacks. The cuts show what the other four are doing with the time this gives them. They are listening. It takes a collision and a fall for the answering voices to come in, calling her name, asking if she is all right (Q13-03). At the show the answering hands are already at work before Nina sings a word. There is a keyboard under Tomo’s fingers by 20:33.6, a drum under Subaru’s sticks by 20:35.8. The audience of four has turned back into a band.
 
 The band’s singing has a visible distribution as well as a sound. Compare Momoka at the side microphone in E11 around 21:05.8 with Rupa opening her mouth toward hers in E13 21:24.4. At 21:32.5 two profiles, Nina’s near us and Momoka’s beyond it, each have their own microphone. This is persuasive staging of a shared vocal. A thickening in the mixed sound would be a weak way to assign a particular interval to either of the two accompanists. Keep that limit when listening back to earlier numbers with less helpful pictures (T10).
 

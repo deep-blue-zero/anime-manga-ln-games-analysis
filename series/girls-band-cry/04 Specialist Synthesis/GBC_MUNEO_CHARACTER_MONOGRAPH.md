@@ -3,11 +3,11 @@ series: GBC
 artifact_type: character_monograph
 scope: "Iseri Muneo in Girls Band Cry, Japanese television anime through the E13 ending"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
@@ -17,6 +17,8 @@ updated: 2026-12-13
 *Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Scene numbers refer to the V2 readings. Q numbers identify adjudicated picture and sound checks.*
 
 Iseri Muneo (宗男 in the Japanese speaker labels) is Nina’s father, an educator of some public standing and an author. The girl who leaves Kumamoto believes he failed to stand up for her. When we finally see him do exactly that, she asks him to stop. The disturbing consistency in this reversal is his confidence that he knows when it is necessary to speak for his daughter.
+
+His younger daughter has left high school in Kumamoto to prepare for university in Kawasaki. There she becomes the singer of Togenashi Togeari. He can still affect where she lives. Getting a hearing for what he has to say will prove more difficult.
 
 ## The difference between a father’s past and a daughter’s account
 
@@ -40,7 +42,7 @@ Suzune describes an unusual sight at home, a father bad at drinking, affected by
 
 He hears the recording of 空の箱 that helped Nina leave. He asks if she likes it. She anticipates dislike. He says it is a good song, then says it again. The first judgment overlaps playback and the second comes after it drops out (Q10-02). His attention to the device and the persistence of the answer are better evidence than a claim about an unseen operation of the player. It is a rare evaluation his daughter can receive without being asked to do anything. Her apology for what it has cost to be her father and her ordinary request about his smoking can occupy successive breaths.
 
-At the railway-side departure 待ちなさい sounds like another exercise of command. What he needs her to wait for is 行ってらっしゃい, the response to someone setting out with a home to return to. Suzune gives Nina the apartment key from him. He answers the invitation to come hear her work with わかった (E10 19:02–19:56). Allowing a second home to count and accepting an invitation are actions. We cannot supply a full paternal apology, unqualified approval of a career, attendance at a particular concert or an end to family oversight.
+At the railway-side departure 待ちなさい sounds like another exercise of command. What he needs her to wait for is 行ってらっしゃい, the response to someone setting out with a home to return to. Suzune gives Nina the apartment key from him. It answers the earlier failure of Nina’s key in Kawasaki. That gives Muneo a part in restoring access. We cannot say who restricted it in the first place (07:45–56 and 19:21–33, V10-01). He answers the invitation to come hear her work with わかった (E10 19:02–19:56). Allowing a second home to count and accepting an invitation are actions. We cannot supply a full paternal apology, unqualified approval of a career, attendance at a particular concert or an end to family oversight.
 
 ## Voice and transfer
 

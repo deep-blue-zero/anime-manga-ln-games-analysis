@@ -3,18 +3,20 @@ series: GBC
 artifact_type: character_monograph
 scope: "Ebizuka Tomo in Girls Band Cry, Japanese television anime through the E13 ending"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
 
 # Ebizuka Tomo — The risk of asking for her opinion
 
-*Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Scene numbers refer to the V2 readings. Q numbers identify adjudicated picture and sound checks.*
+*Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Q, S and T numbers point to the evidence review at the end.*
+
+Ebizuka Tomo (海老塚智) plays keyboards in Togenashi Togeari. She and the bassist Rupa were collaborators before they joined singer Iseri Nina, guitarist Kawaragi Momoka and drummer Awa Subaru. The other three first encounter them in an entirely different line of work. The contrast matters to a young woman who has had to decide how soon she can support herself.
 
 Ebizuka Tomo is dangerous to flatter. Tell the keyboard player you share her dream and she may believe you. Then you may find out how many demands she thinks she has a right to make of a person who is as serious as she is.
 
@@ -28,7 +30,7 @@ The explanation at E07 10:54–11:43 includes seeing her mother with an unfamili
 
 For about a second at the end of the festival set there is somebody who might supply that other account. The woman under the BAYCAMP sign has a musical note hanging from her ear and a bow at her neck. Her eyes and the bow recall Tomo. Her position among Diamond Dust, the Iseris, a graveyard and Tendo makes Tomo’s mother the most plausible identification (E11 22:59.75–23:06, S11-01). In the earlier doorway memory we never have the same clear view of her face. The burning award and the girl with a trophy appear nearly a minute before the woman, at 22:08–11. No exchange connects them. We can imagine the distance to a living parent in a more literal way than Tomo’s account at the rest stop might have allowed. We have learned nothing decisive about anybody’s readiness to cross it.
 
-A later memory supplies the price of recruiting people on the assumption of shared standards. A phone fills with departures. At 00:54.5 Mana (まな) calls her センセー, teacher, with the sting of a person who has had enough of being taught. Anzu (あんず) follows Mana out of the conversation. Neither name on the display safely identifies an instrument. Under the departure messages a short low pulse matches what accompanies Nina’s objection to having her troubles judged easy in E01 (T04). The comparison puts Tomo in a position it can take some effort to imagine her occupying. For these few seconds she is the one waiting to hear a verdict. In the old rehearsal room Tomo is the one with the clear face, along with her bassist Rupa. A drummer, her face crossed out, objects to the way Tomo takes her own experience as a measure of everyone else. Rupa starts to say something and is stopped. The drummer leaves. The remaining guitarist begins talking about a conversation the others have already had (E09 00:44–01:08 and 12:25–12:51, GBC-AV-S09-01). What makes the old room so painful is the short distance from something Tomo thinks should be self-evident to the discovery that her partners have been arriving at their own conclusion without her.
+A later memory supplies the price of recruiting people on the assumption of shared standards. A phone fills with departures. At 00:54.5 Mana (まな) calls her センセー, teacher, with the sting of a person who has had enough of being taught. Anzu (あんず) follows Mana out of the conversation. Neither name on the display safely identifies an instrument. Under the departure messages a short low pulse matches what accompanies Nina’s objection to having her troubles judged easy in E01 (T04). The comparison puts Tomo in a position it can take some effort to imagine her occupying. For these few seconds she is the one waiting to hear a verdict. In the old rehearsal room Tomo is the one with the clear face, along with her bassist Rupa. The drummer, her face crossed out, is the most likely speaker of the objection to the way Tomo takes her own experience as a measure of everyone else. Rupa starts to say something and is stopped. The drummer leaves. The remaining guitarist begins talking about a conversation the others have already had (E09 00:44–01:08 and 12:25–12:51, GBC-AV-S09-01). What makes the old room so painful is the short distance from something Tomo thinks should be self-evident to the discovery that her partners have been arriving at their own conclusion without her.
 
 Rupa later says that believing in the others’ seriousness made Tomo increasingly demanding and that she thinks Tomo now fears saying what she thinks. It is a friend’s reading. It has unusually good independent support in the order of E09’s cuts. Rupa asks Momoka what she objects to, gets a straight answer and turns to Tomo for hers (00:33–45, T12). The old messages intervene. Only then do we get Tomo’s evasive answer. Her apparent indifference takes work.
 
@@ -44,7 +46,7 @@ Rupa describes their joint search for people with whom opinions can collide. Whe
 
 ### An inconvenient fan and a pet owner
 
-The road game identifies her as a dog person (E07 09:47–09:53). The pet she actually keeps is a snake. Broken cooling is a problem for a creature in her care as well as for the people hoping to borrow a comfortable room (E09 04:01–04:48, §4.6). Her offended defense of the household equipment and the band’s trouble containing the visitor make for a better guide to ordinary irritability than a theory in which she is secretly the snake. Rupa describes her watching Tendo repeatedly and crying over an ending. Tomo’s objection to the indiscretion comes much more readily than a disavowal of the pleasure (E06 §4.13). She has room for sentimental entertainment and very little patience for being made an exhibit of it. At work she will finish the last shift after a new career becomes plausible, receive a message of thanks and move from restaurant duties to studio ones (E12 01:58–02:10, 04:37–05:32). A favorite dish cannot be inferred from a place of employment.
+The road game identifies her as a dog person (E07 09:47–09:53). The pet she actually keeps is a snake. Broken cooling is a problem for a creature in her care as well as for the people hoping to borrow a comfortable room (E09 04:01–04:48, §4.6). Her offended defense of the household equipment and the band’s trouble containing the visitor make for a better guide to ordinary irritability than her most explosive argument about music. Rupa describes her watching Tendo repeatedly and crying over an ending. Tomo’s objection to the indiscretion comes much more readily than a disavowal of the pleasure (E06 §4.13). She has room for sentimental entertainment and very little patience for being made an exhibit of it. At work she will finish the last shift after a new career becomes plausible, receive a message of thanks and move from restaurant duties to studio ones (E12 01:58–02:10, 04:37–05:32). A favorite dish cannot be inferred from a place of employment.
 
 ## The difference between a bad part and a bad future
 

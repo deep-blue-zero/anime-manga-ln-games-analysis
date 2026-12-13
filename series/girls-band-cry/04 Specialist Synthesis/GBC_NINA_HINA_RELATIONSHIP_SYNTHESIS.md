@@ -3,18 +3,18 @@ series: GBC
 artifact_type: relationship_synthesis
 scope: "Iseri Nina and Hina from school friendship to rivalry"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
 
 # Nina and Hina — The other listener
 
-*Girls Band Cry, Japanese television series through E13. Times follow the Blu-ray clock. Q and S references point to the audiovisual rulings linked below.*
+*Girls Band Cry, Japanese television series through E13. Times follow the Blu-ray clock. The linked AV record gives the listening decisions (Q), later source corrections (S), comparison tests (T) and validation correction (V10-01).*
 
 There is a question Nina can ask of a glance which Hina can ask just as well. Why did that girl look at us? Nina hears a request for help. Hina points out that there was nobody else there. The most difficult fact about the long quarrel between these friends is how little in those two answers is mutually exclusive. A frightened girl might very well look for help from the only two people there.
 
@@ -52,9 +52,9 @@ Hina’s demand that Nina listen is accompanied by something extraordinary. The 
 
 ## The terms of help
 
-The rescue Hina can offer has a plausible mechanism. Miura has approached the other side. Putting both bands on both dates could improve sales. Hina reports room in the schedule, explains the numbers and can ask what Nina wants. She even supplies two paraphrases of Nina’s 別に, one of them thanking her, neither allowing Nina to be indifferent (07:15–53). Their first argument concerned how to interpret a look. Now one interprets the other’s refusal to give an answer.
+The rescue Hina can offer has a plausible mechanism. According to Hina, Miura has approached the other side. Putting both bands on both dates could improve sales. Hina reports room in the schedule, explains the numbers and can ask what Nina wants. She even supplies two paraphrases of Nina’s 別に, one of them thanking her, neither allowing Nina to be indifferent (07:15–53). Their first argument concerned how to interpret a look. Now one interprets the other’s refusal to give an answer.
 
-Then Hina dictates the shape of a first-person admission. I was wrong, Hina was right, I should have listened. The quoted endings and their echo matter. These are Hina’s words for Nina to utter. Nina never does. She leaves money on the table and makes a conspicuously formal, loud exit (07:59–08:27). A friendly offer to pay and a financially consequential offer to help both are refused in the same argument. What Hina could not offer at school, a willingness to be on Nina’s side, is now available on condition that Nina abandon the position she took there.
+Hina dictates the shape of a first-person admission. *I was wrong. Hina was right. I should have listened.* The quoted endings and their echo matter. These are Hina’s words for Nina to utter. Nina never does. She walks out of the frame, comes hurtling back to the table with お金 and disappears again. The cut catches her on the run, shouting her conspicuously formal thanks as she passes a startled man outside the shop (07:59–08:28). She appears to be leaving money. Who finally pays is hidden by the very low angle. Nina can insist on paying for her own snack. It is a good deal harder to refuse the help on offer to the band. Hina has put a price on her personal assistance that is entirely her own.
 
 There are at least three live readings of Hina’s behavior.
 

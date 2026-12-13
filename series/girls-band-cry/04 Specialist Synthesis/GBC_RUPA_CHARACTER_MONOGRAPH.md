@@ -3,18 +3,20 @@ series: GBC
 artifact_type: character_monograph
 scope: "Rupa in Girls Band Cry, Japanese television anime through the E13 ending"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
 
 # Rupa — The limits of knowing what someone needs
 
-*Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Scene numbers refer to the V2 readings. Q numbers identify adjudicated picture and sound checks.*
+*Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Q, S and T numbers point to the evidence review at the end.*
+
+Rupa (ルパ) plays bass in Togenashi Togeari. She brings an existing collaboration with the keyboard player Ebizuka Tomo into a trio of singer Iseri Nina, guitarist Kawaragi Momoka and drummer Awa Subaru. To Nina she is a colleague at work twice over, in the band and at a restaurant. The TV story gives us no fuller personal name.
 
 Rupa the bassist can say something quite devastating without departing from polite Japanese. This makes it easy to hear her as the adult who knows. Ask her whether a particular band will work and she says of course she has no way of knowing. Asked to defend her judgment that three particular musicians would suit her closest collaborator, she offers one word. 勘. A hunch (E06 09:07–09:29).
 

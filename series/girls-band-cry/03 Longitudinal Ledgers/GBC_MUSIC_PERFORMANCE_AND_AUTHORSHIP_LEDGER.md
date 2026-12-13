@@ -19,6 +19,8 @@ av_report: "08 Audits and Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md"
 
 # Music, performance and authorship
 
+Use the [December findings](#december-evidence-update) and [later corrections](#after-the-independent-synthesis) when reading earlier entries. The [AV record](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the decisions and their limits.
+
 The entries below were first assembled at the E11 boundary from all eleven episode readings and the E01–E04, E05–E08 and E09–E11 checkpoints. CP2 authorized the ledger. CP3 supplies its initial reconciled state. Each route identifies the episode-local section that supports the entry. Later observations append to this mutable history.
 
 | ID | Episode evidence | Musical decision or event | Who contributes and what can be inferred |
@@ -76,6 +78,8 @@ The [decision table](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCI
 * **Who can be heard.** T01. The E01 street picture includes Nina, Momoka, Kyoko and the drummer. The mix exceeds the visible lineup. T03 favors Nina at the dashboard in E08. Even if the driver made the change, playback remains a different event from a fresh answer. T10 adds Rupa’s and Momoka’s side microphones in E13 to the E11 evidence for Momoka. The mix will not yield unique assignments of all the voices.
 * **What travels.** T04. Compare E01 16:37–43 with E09 00:52.816–58.816 and the dinner and platform conversations. The match extends a sound associated with being judged into Tomo’s experience among peers. T05. The .959 s gap in E09 is at 12:15.568. A much narrower stereo image during the E11 and E13 addresses can still be full of sound.
 * **Who makes a commercial inference.** T17. The E05 mark left on a listener becomes a professional target in Nina’s mouth at E10 03:53. She hears the reasoning about keeping the sound before the commission. T11. A disputed character is consistent across the E12 sheet and E13 screen text. Keep intermediate revision open.
+* **Two entrances for Nina’s guitar.** In E13 10:57–11:28 Nina’s first plea to Momoka precedes the distorted guitar sound. The rest of the plea has to be heard through it. The others respond to the fall. At 20:32–37 a stroke on the yellow guitar leads into a series of other instruments and then the sung entrance. Compare the embodied actions and order of voices (Q13-03/08). No claim of isolated live sound or note-for-note identity between the two passages.
+
 * **Who gets an ending.** T09. The same long passage of illustrated ending music follows seven earlier episodes. Five earlier public performance endings take another route. E13 accommodates both. T05 places the sound’s disappearance before the image goes black.
 
 [AV findings T01–T17](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) · [Comparison and reasons](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) · [Further analysis](../04%20Specialist%20Synthesis/GBC_MUSIC_PERFORMANCE_AND_COLLECTIVE_AUTHORSHIP.md)

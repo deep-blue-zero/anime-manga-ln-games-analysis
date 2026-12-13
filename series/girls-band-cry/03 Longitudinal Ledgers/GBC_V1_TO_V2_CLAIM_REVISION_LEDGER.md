@@ -3,7 +3,7 @@ series: GBC
 artifact_type: longitudinal_ledger
 scope: E01-E13
 analysis_generation: V2
-status: active_provisional
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13, frozen CP1–CP4, first-pass and December AV findings"
 supersedes: []
 superseded_by: []
@@ -22,7 +22,7 @@ av_report: "08 Audits and Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md"
 
 The 84 IDs and historical formulations come from the [V2 revision baseline](../01%20Source%20Lock%20and%20Inventory/GBC_V1_BASELINE_AND_REVISION_TARGETS.md). Each entered the reread as OPEN. The E11 boundary below incorporates the V2 episode adjudications and three frozen checkpoints. It records the latest explicit decision for each ID. A checkpoint’s silence carries forward the last decision. An untouched target retains its baseline test.
 
-**Current decisions.** Use the [complete crosswalk](../06%20Evidence%20and%20Indexes/GBC_V1_V2_CROSSWALK.md) or the last section of this ledger for all 84 outcomes after CP4. The earlier column is a historical boundary.
+**Current decisions.** The [complete crosswalk](../06%20Evidence%20and%20Indexes/GBC_V1_V2_CROSSWALK.md) gives all 84 outcomes through CP4. The E11 column records a historical boundary. Use the [December findings](#december-evidence-update) and [later corrections](#after-the-independent-synthesis) when reading earlier entries. The [AV record](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the decisions and their limits.
 
 The status column uses the first decision verb in the latest recorded assessment. The notes give the original status wording in episode and checkpoint order, including secondary verbs, scope limits and cases with no change. The evidence route links to the deciding entry at the fixed materialization revision. The canonical reading or checkpoint provides the underlying scene and modality references.
 
@@ -246,5 +246,7 @@ Retain the 84 retrospective dispositions in the [crosswalk](../06%20Evidence%20a
 * **C014 and C070–073.** T14 adds the likely ticket purchase. T17 revises the assignment in E10 §4.4. The explanation of leverage comes from Momoka, the audition comparison from Subaru. Reject concealment from the two younger musicians. T07 separates the two calls for hands. T06 and T13 add visible support without changing the sales comparison.
 * **C015 and the music claims.** T01 requires a fourth performer in the street picture. T04 extends recurrence to E09. T10 distinguishes visual routing from acoustic proof of separate parts. T11 defends continuity at a word while leaving the extent of revision unresolved.
 * **C054 and C075–084.** T02 and T12 keep an objection by Rin out of Hina’s record. T05, T06 and T09 refine the last private look, the balcony and the drawn close. The three open targets stay open. The effective force of an ending can change even when its images have appeared before.
+
+**Validation correction · [E10, V10-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#a-correction-from-validation).** C002, C030 and C058 retain STRENGTHEN. Replace the lock-change attribution in the CP3 rationale with the pressure of Momoka’s explicit condition on the use of her home at 09:28–31. At 07:00 Subaru offers a night. C013 retains the material assistance and the key’s route through Suzune. C019 remains DOWNGRADE. No claim about who changed the lock or heard the phone demand is needed.
 
 [AV findings T01–T17](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) · [Comparison and reasons](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) · [Further analysis](../05%20Full-Series%20Synthesis/GBC_FULL_SERIES_SYNTHESIS_V2.md)

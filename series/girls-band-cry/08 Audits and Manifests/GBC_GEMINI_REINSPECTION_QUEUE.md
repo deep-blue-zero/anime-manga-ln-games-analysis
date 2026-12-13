@@ -3,11 +3,11 @@ series: GBC
 artifact_type: observation_handoff
 scope: E01-E13
 analysis_generation: V2
-status: active_provisional
+status: historical_legacy
 source_boundary: "GBC television episodes 01–13 under GBC-V2-SOURCE-LOCK-1.0"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: false
+do_not_use_as_current_authority: true
 stage_state: INSPECTION_RECORD
 created: 2026-11-22
 updated: 2026-12-13

@@ -3,11 +3,11 @@ series: GBC
 artifact_type: ending_epilogue_av_analysis
 scope: "E13 live ending and recurring E12–E13 credit art, including V1 C075–C084"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---

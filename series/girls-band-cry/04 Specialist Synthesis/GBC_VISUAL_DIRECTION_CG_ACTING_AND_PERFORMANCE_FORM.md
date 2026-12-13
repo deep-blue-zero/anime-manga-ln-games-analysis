@@ -3,20 +3,20 @@ series: GBC
 artifact_type: specialist_synthesis
 scope: "CG character acting, blocking, cutting, color and performance space"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
 
 # Who else is in the shot?
 
-*Girls Band Cry, Japanese television series through E13. Times follow the Blu-ray clock. Q and S references point to the audiovisual rulings linked below.*
+*Girls Band Cry, Japanese television series through E13. Times follow the Blu-ray clock. The linked AV record gives the listening decisions (Q), later source corrections (S), comparison tests (T) and validation correction (V10-01).*
 
-If the camera at the festival stayed on the two people handing over a guitar, the transfer would still make sense. We would miss what the drummer does with it. At E11 18:54 Subaru is small, to the left and behind the apparent center of action. She is also the person visibly forming the words about what a mess this is. One woman is taking the weight of the instrument. Another is still getting her fingers off it. A third can see the comedy while the other two have their hands full.
+If the camera at the festival stayed on the two people handing over a guitar, the transfer would still make sense. We would miss what the drummer does with it. At E11 18:54 Subaru is small, to the left and behind the apparent center of action. She is also the person visibly forming the words about what a mess this is. Momoka is taking the weight of the instrument. Nina is still getting her fingers off it. Subaru can see the comedy while the other two have their hands full.
 
 This is one of the pleasures of the series’ CG acting. A body can continue to have a job in a composition long after a more immediately expressive face has claimed our attention. The attention required of a viewer resembles the attention the players have to pay to one another. A well-timed glance across the space can change who gets credit for an entire exchange.
 
@@ -34,7 +34,7 @@ An app and a prep-school work space can generate a much more crowded impossible 
 
 When Tendo calls Subaru to attention with 姿勢, she treats standing in public as part of the work. Setting a body in order ahead of a performance is training for a future in which order is supposed to look spontaneous. Watch the young woman with her grandmother, then look at the faces and the labor that go into the older woman’s finished appearance on set. The contrast between Tendo’s authority and dependence on the work of others makes a useful preparation for the musicians’ own publicity photographs (E04 §§4.6–11, E12 opening).
 
-In the corridor the gap between those points of view is almost the width of a shoulder. First the three younger women across from Tendo. A sudden turn, a dark shoe bearing down on yellow, an elbow pressed into pale fabric. Now the older musician is bent forward and the granddaughter is smiling. From behind Momoka the smile can be offered to the person who must believe this is a happy reunion (E04 08:42–48, T16). The cut grants the audience access to what it costs to keep a lie going. The physical gag needs both the public front and the glimpse of the pressure applied behind it.
+In the corridor the gap between those points of view is almost the width of a shoulder. First the three younger women across from Tendo. A sudden turn, Subaru’s dark shoe bearing down on Momoka’s yellow boot, an elbow pressed into pale fabric. Now Momoka is bent forward and Subaru is smiling. From behind Momoka the smile can be offered to the person who must believe this is a happy reunion (E04 08:42–48, T16). The cut grants the audience access to what it costs to keep a lie going. The physical gag needs both the public front and the glimpse of the pressure applied behind it.
 
 At E04 21:40 Subaru claims the right to decide things for herself. Her head is down. A call from Nina and the absence of an immediate verbal reply give us time to worry. A small catching sound already belongs to the next possibility. From about 21:48.84 to 21:50.7 the initial laugh is available to the ear while the body can sustain the earlier reading. The lift, visible smile and much clearer laughter then precede the question about her acting at 21:53.5 (Q04-02). A paired selection of a bowed image and a smiling image could prove a change. The interval between the first sound and the lift explains the effect. The actress gets there a little before we do.
 
@@ -59,6 +59,8 @@ Look at the spaces Tomo attempts to reserve in E09. At home she would like the a
 At rehearsal the faces that cannot be seen properly are as informative as the faces that can. The current group has a chat containing Nina’s name and a thank-you sticker. An earlier screen carries separate notices of withdrawals. In the earlier band’s rupture, the dissenter at the kit and the other player with a guitar are visually obscured. Position and exit distinguish them. Rupa’s closed mouth under the criticism, little opening for あの and closure as she is rebuffed locate her as an unsuccessful intervener. The color and costume change is part of what tells us when we are back in another situation (E09 00:55–58, 12:25–50, 13:15, S09-01). The obscurity denies us a decisive lip match on the drummer. It does not make the exchange available for reassignment to a face we can see.
 
 E10 offers a benign-looking counterexample to the rule that access should be prized. Nina declines to emerge at the shop. Her mother can speak to a bandmate across the counter anyway. Her father is outside in a separate encounter. Confusing the two has the effect of making paternal authority omnipresent in a sequence that actually distributes the capacity to find, help and supervise Nina among a number of people (05:34–06:12, GBC-AV-E10-08). Later it matters that a partition remains shut between daughter and father while a song comes through it (18:03–38, Q10-02). They can ask and answer without having to keep their faces in order for each other.
+
+The rooms are particularly difficult to keep apart if we expect one person to wield that authority. At 07:46–56 the cut from a key that will not turn to a shop front carries us to Nina protesting on the phone. No reverse shot gives us the listener. The face we see setting conditions on entry belongs to Momoka in her own room (09:27–34). At 19:24–33 the return of the key gets the reverse it lacked before, a view of the father it comes from. This time it is Nina’s look that connects them. The question of who had the lock changed stays open (V10-01).
 
 ## Hands, scale and the work of putting on a show
 

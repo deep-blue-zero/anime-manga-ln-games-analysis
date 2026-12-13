@@ -19,6 +19,8 @@ av_report: "08 Audits and Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md"
 
 # Visual form and direction
 
+Use the [December findings](#december-evidence-update) and [later corrections](#after-the-independent-synthesis) when reading earlier entries. The [AV record](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#december-listening-decisions) gives the decisions and their limits.
+
 The entries below were first assembled at the E11 boundary from all eleven episode readings and the E01–E04, E05–E08 and E09–E11 checkpoints. CP2 authorized the ledger. CP3 supplies its initial reconciled state. Each route identifies the episode-local section that supports the entry. Later observations append to this mutable history.
 
 | ID | Episode evidence | Visible arrangement or recurring device | Evidentiary use and limit |
@@ -86,5 +88,7 @@ E09 12:25–12:55, frames 683, 686, 689, 695, 705, 711 and 715. The effaced drum
 | E10 13:16 and 13:48, E12 02:40 and 08:49 | T11, T13 and T15. The angle controls which words can be recovered in an apology, a profile and a working text. Each records a particular act of presentation. |
 | E13 01:17, 05:39, 16:22, 16:40 and 17:44 | T06, T13 and T15. The lamp’s uneven rim is visible. Shirts and cards testify to kinds of support that a head count misses. |
 | E13 21:05, 21:29–41, 21:54 and 23:39–41 | T05, T06, T09 and T10. An undated family image, four strokes followed by five faces, the distance on the balcony, then a cover still visible after the sound stops. |
+
+**Validation correction · [E10, V10-01](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#a-correction-from-validation).** At 07:46–56 the exterior door, restaurant sign and close view of the caller provide no reverse shot of a listener. At 09:27–34 guitar, disc shelves, sofa and seated addressee locate Momoka’s condition in another room. At 19:24–33 the return of the apartment key has a reverse to the family. Provenance of the returned object is more securely shown than agency over the changed lock.
 
 [AV findings T01–T17](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) · [Comparison and reasons](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) · [Further analysis](../04%20Specialist%20Synthesis/GBC_VISUAL_DIRECTION_CG_ACTING_AND_PERFORMANCE_FORM.md)

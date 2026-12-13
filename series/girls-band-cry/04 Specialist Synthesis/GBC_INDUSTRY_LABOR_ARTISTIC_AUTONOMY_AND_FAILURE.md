@@ -3,18 +3,18 @@ series: GBC
 artifact_type: specialist_synthesis
 scope: "Work, compensation, professional institutions, risk and commercial failure"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
 
 # Who pays for an independent decision?
 
-*Girls Band Cry, Japanese television series through E13. Times follow the Blu-ray clock. Q and S references point to the audiovisual rulings linked below.*
+*Girls Band Cry, Japanese television series through E13. Times follow the Blu-ray clock. The linked AV record gives the listening decisions (Q), later source corrections (S), comparison tests (T) and validation correction (V10-01).*
 
 There is an extraordinarily useful measure of what it costs to make music in E05. Three people might like to come to a show. Nina says ¥7,500. Until very recently she could have told them it was free.
 
@@ -26,7 +26,7 @@ Momoka’s blunt account of the life she is leaving includes an extraordinary am
 
 Some of the first costs come in a currency no one totals. Hours in a study cubicle go to making music. A shift means somebody else must make a delivery and encounter a person she would rather avoid. Reserving time for a street date can commit two people who have yet to accept the timetable. The takes that seem to cost as little as asking for one more drum performance are being made on time Subaru also owes an acting education (E03 §§4.5–12, E04 §§4.2–7). The first substantial subsidy to the band comes from lives the musicians are supposed to be pursuing instead.
 
-At Serbian Night the venue man’s joke that only Momo can save the place sounds a little different after the explanation of a ticket quota. Money can be secured from performers in advance. An empty room need not reduce the venue’s receipts to zero. At band level there is a further transfer. Momoka has absorbed expense which the beneficiaries cannot yet see. Their talk of preferring an audience to a profit is sincere and easy to afford while somebody else is paying.
+At the live house Serbian Night, Hayashi’s joke that only Momo can save the place sounds a little different after the explanation of a ticket quota. Money can be secured from performers in advance. An empty room need not reduce the venue’s receipts to zero. At band level there is a further transfer. Momoka has absorbed expense which the beneficiaries cannot yet see. Their talk of preferring an audience to a profit is sincere and easy to afford while somebody else is paying.
 
 We can watch interest change into a purchase. E03 18:50–19:12 gives an instrument case, a question, one card accepted and a second card held back until the prospective listeners can make up their minds. At E05 05:49 a packet of tickets lies on the restaurant counter. Ten seconds later there is money on it, very probably ¥5,000. A ticket brought to Tomo by Rupa carries a face price of ¥2,500 with a separate drink (06:04.85, T14). Their two places would account for the money. Among the listeners the trio gains are musicians considering whether to play with them. A head count would capture almost nothing of what this sale is worth.
 
@@ -52,7 +52,7 @@ Even the capacity to stay in a room and practice is social. An air conditioner f
 
 The negotiation with Miura begins with an unusual alignment. A representative who loves the older Diamond Dust meets a musician who can defend the current group’s right to exist. Momoka grounds her willingness to try again in what the four musicians present want to attempt with her. Making an impression at the festival could then give the agency leverage with a record company to keep their musical direction (E10 03:14–04:08). Audience interest would be a means of protecting an artistic decision. The institutional proposal makes some kinds of freedom more imaginable.
 
-Listen through the cut from the café. The representative has asked whether the festival is coming up. Nina repeats what the band has to do there. Over the image of the business card Momoka explains why, and Subaru gives the test its professional name, a kind of final audition (03:49–04:11, T17). The explanation in the episode reading needs a change of speaker. The sequence lets us see how little an employer would have to spell out for the musicians to calculate the conditions of artistic freedom themselves.
+Listen through the cut from the café. Miura has asked whether the festival is coming up. Nina repeats what the band has to do there. Over the image of the business card Momoka explains why, and Subaru gives the test its professional name, a kind of final audition (03:49–04:11, T17). The explanation in the episode reading needs a change of speaker. The sequence lets us see how little an employer would have to spell out for the musicians to calculate the conditions of artistic freedom themselves.
 
 The test is already unequal. A better slot comes available because somebody else cannot play. There is no compensating change to the hierarchy of stages. Even an excellent small set has to compete with a large one for the memories people carry away. The agency representative can watch from the audience. Staff still have to prepare the stage and the players have to supply usable sound on schedule (E11 §§4.2–4, 4.9, 4.14–15). Nina’s four increasingly tight repetitions of the rival’s abbreviation after searching for reactions are the sound of a person discovering that a good performance need not control what gets talked about (E12 03:40–53, Q12-01).
 
@@ -80,7 +80,7 @@ Miura’s response is professional in two senses. She takes responsibility for p
 
 Putting both bands on the bill both nights could convert an unfair comparison into a successful event. People who came for Diamond Dust might discover Togenashi, and venue expenses, stock and publicity already committed might be easier to cover. Those are benefits with beneficiaries beyond the five. Yet the solution also deprives them of a measurement they chose to face and makes rescue by the group they challenged public. Hina’s condition on personal help increases the cost to Nina. Her condition and Miura’s proposal must be kept apart.
 
-Here is the hardest case against the five. Their desire to be able to stand behind a decision can make other people bear the cost of preserving it. They have accepted wages and specialist work, permitted expenditure on the event and now decline an attempt to reduce the loss. Momoka herself makes the strongest version of this case when she asks who will take responsibility (09:39–10:08). A refusal that might be bearable when she alone bought tickets in advance is much harder to defend under the new arrangements.
+Here is the hardest case against the five. Their desire to be able to stand behind a decision can make other people bear the cost of preserving it. They have accepted wages and specialist work, permitted expenditure on the event and now decline an attempt to reduce the loss. Momoka herself makes the strongest version of this case when she asks who will take responsibility (09:39–10:08). A refusal that might be bearable when she was advancing the ticket money is much harder to defend under the new arrangements.
 
 The best case for them begins in the same place. Accepting a remedy which makes their principal reason for playing unintelligible could compromise their ability to keep doing the work at all. They can take that possibility seriously without building an argument that all help is corrupt. Their first collective act on leaving is to request information about the expenses and offer to repay them. Momoka explicitly cannot say when. The envelope says 退所願. The five bow more deeply, Nina makes a distinct personal apology, Miura offers to handle the money and contract with the agency and takes the paper (13:33–14:56, Q13-04). The scene specifies who has undertaken to do what. The audience never sees a release from liability, a repayment or a balance sheet.
 

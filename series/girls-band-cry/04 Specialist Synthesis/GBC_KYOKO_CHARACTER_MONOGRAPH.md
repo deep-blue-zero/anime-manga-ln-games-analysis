@@ -3,11 +3,11 @@ series: GBC
 artifact_type: character_monograph
 scope: "Kyoko in Girls Band Cry, Japanese television anime through the E13 ending"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
@@ -18,11 +18,13 @@ updated: 2026-12-13
 
 A girl who can scarcely get the air to finish a sentence has taken Kyoko’s microphone. Kyoko objects. The girl gulps another breath and goes on addressing someone else. In a few seconds Kyoko has a different question. Is she all right?
 
+The girl is Iseri Nina. The musician she wants to keep from giving up is Kawaragi Momoka, formerly of Diamond Dust. By the second encounter Nina and Momoka play together in Togenashi Togeari. Kyoko (キョーコ) is a guitarist in a separate act. The place in dispute is a strip of Kawasaki street.
+
 The difference between those two interruptions is almost the whole reason to remember Kyoko when a festival gives her name ten episodes later.
 
 ## A prior claim
 
-In Kawasaki, Kyoko (キョーコ) plays electric guitar with a drummer. On our first view the two have arrived to find a woman they have apparently had words with before, performing on a spot they consider theirs. Kyoko carries the case. The drummer takes the step toward Momoka that turns a complaint into a physical threat. It is possible to be unnerved by the pair without losing track of who says and does what (E01 08:52–09:11).
+Kyoko plays with a drummer credited as 革ジャン, a description of his leather jacket. When they arrive Momoka is performing on a spot they consider theirs. They have apparently had words with her before. Kyoko carries the case. The drummer takes the step toward Momoka that turns a complaint into a physical threat. It is possible to be unnerved by the pair without losing track of who says and does what (E01 08:52–09:11).
 
 What Kyoko claims is prior use. 前にも言ったけどさ recalls a conversation on the assumption that Momoka knows precisely what is coming. うちら makes this the interest of at least two people. The sustained ずっと and the ending んだよね allow very little room for an innocent misunderstanding. In reply Momoka suggests writing their names on the place. The drummer puts his face close to hers. It would be a mistake to borrow his manner of enforcing Kyoko’s claim to predict the lengths to which she would go herself. It would also be a mistake to describe her as a peaceable witness to his aggression.
 

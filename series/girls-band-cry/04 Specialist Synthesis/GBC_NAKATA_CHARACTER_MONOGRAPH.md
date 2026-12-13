@@ -3,11 +3,11 @@ series: GBC
 artifact_type: character_monograph
 scope: "Nakata in Girls Band Cry, Japanese television anime through the E13 ending"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
@@ -17,6 +17,8 @@ updated: 2026-12-13
 *Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Scene numbers refer to the V2 readings. Q numbers identify adjudicated picture and sound checks.*
 
 Nakata (中田) is one of the few people in the series entitled by the nature of his work to say what he thinks a recording sounds like. He is also the person who goes furthest to explain why he generally refrains from saying whether he likes a song. The breach of his own rule lasts a little over half a minute. It gives the five musicians a kind of evidence about their work that no subsequent play counter can either supply or withdraw.
+
+Nakata works with the newly signed Togenashi Togeari. The guitarist Kawaragi Momoka brings the song, the vocalist Iseri Nina will sing it and their agent Miura Shiomi is very interested in what he thinks. They meet again when the band leaves the agency.
 
 ## The work before the compliment
 

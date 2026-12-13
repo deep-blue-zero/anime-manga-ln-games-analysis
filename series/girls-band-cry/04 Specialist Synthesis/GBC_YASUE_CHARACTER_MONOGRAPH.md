@@ -3,11 +3,11 @@ series: GBC
 artifact_type: character_monograph
 scope: "Iseri Yasue in Girls Band Cry, Japanese television anime through the E13 ending"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
@@ -18,9 +18,11 @@ updated: 2026-12-13
 
 Iseri Yasue (井芹靖恵) can ask for help locating a part-time worker as if she were making an inquiry of a stranger. She can then address the person answering by name. It is a small, disconcerting transition for a girl who has been trying to keep two parts of her life apart. It gives us a much better introduction to her mother than the hurt attributed to her in the ensuing family argument.
 
+The worker she asks for is her younger daughter Nina, who left high school in Kumamoto, moved to Kawasaki to prepare for university and became the singer of Togenashi Togeari. The family also includes Nina’s sister Suzune and their father Muneo. The credits give Yasue’s name (E10 22:25). Knowing it as a viewer does not tell us what any of the musicians knew before meeting her.
+
 ## Finding a way in
 
-Nina has left the family in Kumamoto for Tokyo, nominally to study for entrance examinations. She has found paid work in Kawasaki and made a life with a band. In E10 the person across the shop counter from Rupa and Tomo is Yasue. Nina’s father is encountered separately outside (05:34–05:57 and 06:06–06:12, GBC-AV-E10-08, correcting §4.7). The cut between encounters has encouraged a powerful retrospective simplification. The arrival of a parent is enough to disturb the autonomy Nina has been constructing, even before the parent who will expressly claim authority over her enters the picture.
+The restaurant in Kawasaki is one of the places where Nina earns her living alongside two members of her band. In E10 the person across the counter from bassist Rupa and keyboard player Ebizuka Tomo is Yasue. Nina’s father is encountered separately outside (05:34–05:57 and 06:06–06:12, GBC-AV-E10-08, correcting §4.7). The cut between encounters has encouraged a powerful retrospective simplification. The arrival of a parent is enough to disturb the autonomy Nina has been constructing, even before the parent who will expressly claim authority over her enters the picture.
 
 Yasue’s initial description uses the shared surname and the girl’s role in the workplace. She gives Rupa room to supply an answer about the shift. Then she checks that she has the right Rupa. Her knowledge is impressively specific. Its provenance is uncertain. We have no reliable map of how much Nina has reported, who else has been in touch or what kind of agreement the parents reached before they went looking. The social skill on display is the capacity to enter a setting that matters to a daughter and deal directly with someone in it on that setting’s terms.
 

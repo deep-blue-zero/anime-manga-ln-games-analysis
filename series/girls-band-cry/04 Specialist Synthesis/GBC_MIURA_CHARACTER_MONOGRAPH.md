@@ -3,18 +3,20 @@ series: GBC
 artifact_type: character_monograph
 scope: "Miura Shiomi in Girls Band Cry, Japanese television anime through the E13 ending"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
 
 # Miura Shiomi — What an agent owes a band that leaves
 
-*Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Scene numbers refer to the V2 readings. Q numbers identify adjudicated picture and sound checks.*
+*Television continuity, all thirteen episodes with spoilers. Times are on the Blu-ray clock. Q, S and T numbers point to the evidence review at the end.*
+
+Miura Shiomi (三浦潮美) represents Golden Archer, the agency that signs Togenashi Togeari. The young musicians she approaches are Iseri Nina on vocals, Kawaragi Momoka on guitar, Awa Subaru on drums, Ebizuka Tomo at the keyboard and Rupa on bass. She has been listening to Momoka since the guitarist sang in Diamond Dust, the band now fronted by Hina.
 
 Miura Shiomi has a test for an agency’s right to exist. A musician who can reach listeners directly ought to be able to discard an agency that brings no benefit. It is a remarkably exposed argument to make while bowing to five musicians after a bad result. When they do leave, she asks to be of use to them once more.
 

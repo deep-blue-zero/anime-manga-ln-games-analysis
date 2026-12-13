@@ -3,18 +3,18 @@ series: GBC
 artifact_type: ensemble_synthesis
 scope: "Togenashi Togeari as a working and decision-making group"
 analysis_generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "GBC-V2-SOURCE-LOCK-1.0, TV E01–E13 in Japanese, retrospective after CP4, including the adjudicated audiovisual findings"
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 created: 2026-12-13
 updated: 2026-12-13
 ---
 
 # Togenashi Togeari and the right to say we
 
-*Girls Band Cry, Japanese television series through E13. Times follow the Blu-ray clock. Q and S references point to the audiovisual rulings linked below.*
+*Girls Band Cry, Japanese television series through E13. Times follow the Blu-ray clock. The linked AV record gives the listening decisions (Q), later source corrections (S), comparison tests (T) and validation correction (V10-01).*
 
 Just before the first concert at which the five will have to tell an audience who they are, they still have no name. Nina starts with a plural pronoun and runs out of words. A shirt in the audience supplies what hours of friendship, argument and music have failed to produce. Even the person wearing it takes the match for a coincidence (E07 19:24–20:23). There is a tempting allegory in a name that can accommodate both the absence and presence of thorns. Watch the means by which the band acquired it. One member has a microphone. Someone outside has something useful. The others will have to live with the result.
 
@@ -78,9 +78,9 @@ There is no single moment when five people know one another well enough. Even at
 
 ## What it takes to get all five there
 
-Consider how little of the band’s care looks like an ideal conversation. Someone has to drive, carry equipment, find a place to practice on the available money and make sure there will be a shift someone can afford to miss. A dispute about Nina’s family brings together work schedules, tickets, Suzune’s access to the apartment and a change of lock. Rupa and Tomo can help make a journey possible and Yasue can have arranged the passage of the tickets. Momoka can be right about the urgency and still have taken control of a key that was not hers to dispose of alone (E07 §4.6, E10 §§4.7–17 and 17:09–17). The others wait for news. There is a limit on what even an ingenious alliance of friends and relatives can make happen.
+Consider how little of the band’s care looks like an ideal conversation. Someone has to drive, carry equipment, find a place to practice on the available money and make sure there will be a shift someone can afford to miss. Subaru tells Nina it sounds as though she is running away, then offers her a place to stay that night (E10 06:54–07:02). In the dispute about Nina’s family, Rupa and Tomo can help make a journey possible and Yasue can have arranged the passage of the tickets. After Nina’s apartment key fails, Momoka rules out using her own home as a refuge until Nina speaks to her father. We can see how effective the combination is without knowing who changed the lock or whether the people involved agreed in advance. The apartment key comes back through Nina’s sister Suzune from her father Muneo (E07 §4.6, E10 §§4.7–17, 17:09–17 and 19:21–33, V10-01). The others wait for news. There is a limit on what even an ingenious alliance of friends and relatives can make happen.
 
-Nor does the traffic in care all run toward the singer. The woman who has spoken to Nina about the people she can no longer see has to hear Tomo insist on her own availability. Gratitude comes back from Rupa in unusually familiar speech (E11 07:03–17, Q11-04). Subaru is trying to put her choice before her grandmother while helping the group get through the festival. Momoka needs a question about fear even if Nina’s insistence that she knows the answer can feel like another demand. The linked fingers at the shrine make room for five precisely at the point of greatest apparent concentration on two (E12 18:24–19:46, Q12-06).
+Nor does the traffic in care all run toward the singer. Rupa has told Nina about the people she can no longer see. Now Tomo insists that Rupa still has her. Rupa thanks her in unusually familiar speech (E11 07:03–17, Q11-04). Subaru is trying to put her choice before her grandmother while helping the group get through the festival. Momoka needs a question about fear even if Nina’s insistence that she knows the answer can feel like another demand. The linked fingers at the shrine make room for five precisely at the point of greatest apparent concentration on two (E12 18:24–19:46, Q12-06).
 
 Take Subaru out of the sequence and the band loses a way of changing **when** a person has to answer, from the first trial to the call for a vote. Take Tomo out and the cost of confusing severity with seriousness never gets its strongest test. The last group decision loses the one voice that can insist on Hina’s good sense while making an affirmative case for staying with Nina. Take Rupa out and the possible singer of a difficult tune, the evidence of practice and the claims of a dissenting voter all have to find another advocate. These are differences in what actually happens. They make a better case for each musician’s importance than predicting the collapse of a hypothetical quartet.
 
