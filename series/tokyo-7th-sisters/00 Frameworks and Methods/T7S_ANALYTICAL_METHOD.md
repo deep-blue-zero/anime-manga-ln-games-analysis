@@ -4,7 +4,7 @@ artifact_id: T7S_ANALYTICAL_METHOD
 artifact_type: analytical_method
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.8"
+version: "1.8.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -209,6 +209,8 @@ First ask **what the performance adds**. A line can end a joke in the wording wh
 
 For a pattern, compare the same person with a different recipient or at different stakes. Seek an ordinary counterexample to a conspicuous crisis or stage performance. Compare earlier and later conduct at their own knowledge boundaries. Ask whether the evidence shows development, the disclosure of an existing tendency, a temporary accommodation or a change of public role. Count repeated placements for context and identical recordings once for vocal variation. A reading of one line can stand without a general claim about the person.
 
+**Verify the list as well as the scene.** For every entry used in a speaker or performance count, trace the Japanese label, native voice field, bank and cue through the exact relation row to the file digest. Check that the cited row still names the asset. Keep the subject of the line, the speaking actor and the face that changes separate. Inspect the stage immediately before and after a consequential reply. A listener may change expression while the speaker holds a pose. If the label is joint, report how many voices can actually be distinguished. If an answer rejoins a common route, compare what each answer elicits before the rejoin.
+
 ### Inspection and clocks
 
 Use the [inspection lanes](../../../governance/source-policies/MANGA_ANIME_MEDIUM_AND_INSPECTION_LANE_ROUTING_POLICY.md#2-inspection-lanes) the reviewer actually verified. AV-A through AV-D set priority. Separately record whether the channel is required, what was inspected and how strongly it supports the claim.
@@ -224,6 +226,8 @@ Bind the witness and [native occurrence](T7S_EVIDENCE_SUBSTRATE_AND_LOCATOR_PROT
 
 For video, default to `VIDEO_NOT_REQUIRED` for static or within-take claims. Use `VIDEO_TARGETED_ESCALATION` for a decisive transition, overlap, gesture or synchronization, and `VIDEO_FULL_EPISODE_ESCALATION` when its meaning depends on the whole performance or route. Calibrate different clocks against identifiable cues or measured events across the interval. Record anchors, offset, drift, effective sampling and uncertainty. The ordinary ±0.5 s navigation tolerance cannot decide a shorter event or ordering within that error. If alignment fails, leave that question open and use the evidence whose clock is secure.
 
+For a pause, identify the word or action on each side within the take. Compare another turn in the exchange before reading the pause as characteristic. A line wrap, a gap inside a recording and the wait for player input have different causes. When a film and a separate voice both exist, check the actual streams and compare the performances before counting them. Distinguish the incoming portrait, caption change and audible onset. A measured alignment within one film supplies no default offset for another film or the device.
+
 ### Reconciliation after a reading is sealed
 
 Group questions by block and exact episode or passage. Apply the [reconciliation protocol](../../../governance/source-policies/MANGA_ANIME_AUDIOVISUAL_RECONCILIATION_PROTOCOL.md) to claims whose force depends on delivery, staging, musical action or synchronization. Use the same observation order for isolated speech and stills, recording those channels explicitly. Reserve a continuous review designation for an actual joint inspection.
@@ -231,6 +235,8 @@ Group questions by block and exact episode or passage. Apply the [reconciliation
 1. Give the independent reviewer only the permitted source context and neutral questions with IDs, channels, locators, requirements and escalation. Hold back the claim, what would disconfirm it, prior reports and the published argument. The reviewer first records freely observed details, then answers the questions and freezes that log. Record actual exposure. Separate later additions and mark any loss of independence.
 2. Compare the frozen observations with the original formulation, its strongest rival and the stated test. Ask separately what was supportable **then** and what later admitted evidence changes **now**. Keep a later identification out of the earlier speaker's knowledge. Recheck consequential observations at the cited occurrence. For a material dispute, return it once with a precise question, then seek one independent check if needed. Unresolved evidence stays provisional.
 3. Use I's six revision operations for every tested claim, including unchanged claims. State what survives and why. Give discoveries their own evidence references and test them before acceptance. Record what would resolve an open item and narrow or withhold any unsupported conclusion. Follow [the retrospective audit route](T7S_SYNTHESIS_ARCHITECTURE.md#retrospective-audit-of-sealed-readings) for publication.
+
+Separate availability at the old close, availability now and the material actually inspected. Record a corrected locator even when its asset digest is right. Keep checks added after the original questions separate when reporting what fraction changed. See the [four-passage calibration](../09%20Audits%20and%20Manifests/T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md) for the cases that prompted these checks.
 
 ### Representative visual character identity
 
@@ -288,3 +294,4 @@ Future ingestion is question-driven: an official lyric edition to resolve a vari
 - 2026-11-14 — V1 / 1.6 — Adopt the current-unit story synopsis for plot-bearing deep readings from T7S_B0260. The synopsis follows the unit’s prospective freezes and uses its own admitted evidence.
 - 2026-11-17 — V1 / 1.7. Add the prospective participation and reconciliation receipt before block closure.
 - 2026-12-13 — V1 / 1.8. Add independent scene observation, clock and channel limits, and reconciliation with earlier readings at the B0260 boundary.
+- 2026-12-13 — V1 / 1.8.1. Check attribution, reaction, reciprocity and film clocks after the four-passage calibration.
