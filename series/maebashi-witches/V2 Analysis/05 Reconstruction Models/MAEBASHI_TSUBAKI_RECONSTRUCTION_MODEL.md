@@ -2,10 +2,11 @@
 title: 'Yamada Tsubaki (山田 椿) — bounded reconstruction model (one conditional prediction)'
 series: MAEBASHI
 artifact_type: character_reconstruction_model
-status: draft_noncurrent
+generation: V2
+status: canonical
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 run_id: MAEBASHI-MACRP-R-2026-12-A
 ---
@@ -13,6 +14,10 @@ run_id: MAEBASHI-MACRP-R-2026-12-A
 # Yamada Tsubaki — bounded reconstruction model
 
 [Character monograph](../04%20Character%20and%20Specialist%20Analysis/MAEBASHI_TSUBAKI_TV_E01-E12_CHARACTER_MONOGRAPH.md) · Japanese television continuity, E01–E12. Read a rule together with its exceptions and the period it covers. Predictions beyond those scenes are conditional.
+
+## Applying the model
+
+**What would count as help to her.** The apprentices report a wish to tidy up and cook for the family. In the pictured exchange, her daughter can come home to dinner already made and be told to go and bathe. Let Tsubaki offer somebody else a rest. A wish to return to a time before the confusion is Choko’s imagined alternative (E07 c254–262). The actual consultation remains off screen.
 
 ## Header (§9)
 
@@ -23,7 +28,7 @@ continuity: Japanese TV broadcast continuity
 source_boundary: Japanese TV WebRip E01–E12; AT-X SRT as caption witness (label 椿, E07 #2)
 temporal_boundary: E06 coda (23:21–23:35) – E07 (00:00–01:15, 10:53–11:18)
 basis_commit: b1eddff51081e3e24fd0ad840a9f17511b177050 (baseline) + PR #854 delta e3c00bec6d33552ce006a4051eccdb23839d1054
-model_version: '0.2'
+model_version: '0.4'
 inspection_lanes: [TEXT, STILL_IMAGE]
 excluded_evidence: previews, audio-content claims, elided consultation and song, readings by others at c26, c102–103 and c261–262 as proof of her state
 identity_witness: E07 cast card at 21:18.5, 山田椿 and 椿の娘

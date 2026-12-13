@@ -2,15 +2,16 @@
 title: 'Kyoka’s mother (キョウカの母) — bounded reconstruction model, Japanese TV E01–E12'
 series: MAEBASHI
 artifact_type: character_reconstruction_model
-status: draft_noncurrent
+generation: V2
+status: canonical
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 run_id: MAEBASHI-MACRP-R-2026-12-A
 ---
 
-# Kyoka's mother — bounded reconstruction model (v0.1)
+# Kyoka's mother — bounded reconstruction model (v0.2)
 
 [Character monograph](../04%20Character%20and%20Specialist%20Analysis/MAEBASHI_KYOKA_MOTHER_TV_E01-E12_CHARACTER_MONOGRAPH.md) · Japanese television continuity, E01–E12. Read a rule together with its exceptions and the period it covers. Predictions beyond those scenes are conditional.
 

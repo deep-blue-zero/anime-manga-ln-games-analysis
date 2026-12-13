@@ -19,43 +19,38 @@ This is operational provenance for one Multi-Agent Character Reconstruction Pass
 
 ## 1. Start here
 
-**Stage 3 completed.** The integrated Phase 2 work and original 17 manuscripts from PR #854 are present on main (merge 34bb2a7b165a6172534ac2679f0a67ce4244951c). The execution drift check against 7338fe241a2b875c5157479fd78fb47420c59ad3 found only the current map and this run’s record and findings added to the handoff within this title. The original baseline and the delta below remain historical facts.
+**Completed at the Japanese television E12 boundary on 13 December 2026.** The integrated Phase 2 work and original 17 manuscripts from PR #854 are present on main (merge 34bb2a7b165a6172534ac2679f0a67ce4244951c). The execution drift check against 7338fe241a2b875c5157479fd78fb47420c59ad3 found only the current map and this run’s record and findings added to the handoff within this title. The original baseline and the delta below remain historical facts.
 
-The owner reassigned the interrupted run from Claude Code to Codex on December 13. The 19 portraits, their 19 companion models and three specialist manuscripts are frozen for comparison. See the [review decisions](REVIEW_DECISIONS.md), [receipts](RECEIPTS.md) and [freeze table](FREEZE.md). Codex owns the remaining integration. Its original writing requires separate review.
+The owner reassigned completion from Claude Code to Codex. All 19 pairs are accepted. The [acceptance guide](../MAEBASHI_V2_CLAUDE_FINAL_OUTPUTS_SUBMISSION.md) identifies the actual authorship, separate reviews, limits, specialist decisions and final file digests. The [source rulings](REVIEW_DECISIONS.md), [receipts](RECEIPTS.md) and [pre-reveal hashes](FREEZE.md) preserve the earlier checkpoints.
 
-**Next authorized action** is to complete comparison and acceptance after the repository audit of this tranche. All manuscripts remain provisional.
+No further action is queued in this run. The [title map](../../../MAEBASHI_CURRENT_STATE_AND_CORPUS_MAP.md) links the current work. The [comparison](tests/COMPARISON.md) applies to the specified frozen versions and records separate targeted rechecks.
 
 ```yaml
 macrp_run:
   run_id: MAEBASHI-MACRP-R-2026-12-A
   modes:
     all_in_scope_subjects: MACRP-R   # retrospective reconciliation with bounded verification; no MACRP-T or MACRP-F
-  pass_state: active
-  accepted_subjects: []
-  next_stage: 4 tests and acceptance
+  pass_state: completed
+  accepted_subjects: [YUINA, AZU, KYOKA, CHOKO, MAI, KEROPPE, EIKO, TOKYO_WITCH, RINKO, YUA, TSUBAKI, YAYOI, MOGUTAN, SUBJ_0023, YUINA_MOTHER, KYOKA_MOTHER, CHOKO_MOTHER, CHOKO_GRANDMOTHER, EIKO_MOTHER]
+  next_stage: NONE
   project_root: series/maebashi-witches
   canonical_entrypoint: series/maebashi-witches/MAEBASHI_CURRENT_STATE_AND_CORPUS_MAP.md
   run_record_path: series/maebashi-witches/V2 Analysis/07 Audits and Manifests/MAEBASHI_MACRP_R_2026-12-A/MAEBASHI_MACRP_RUN_RECORD_2026-12-A.md
-  held_artifacts:
-    - series/maebashi-witches/V2 Analysis/07 Audits and Manifests/MAEBASHI_MACRP_R_2026-12-A/
-    - series/maebashi-witches/V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_*_TV_E01-E12_CHARACTER_MONOGRAPH.md   # the 17 provisional portraits plus new KEROPPE and EIKO paths
-    - series/maebashi-witches/V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_ENSEMBLE_AND_DIRECTED_RELATIONSHIPS.md
-    - series/maebashi-witches/V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS_PROVISIONAL.md
-    - series/maebashi-witches/V2 Analysis/04 Character and Specialist Analysis/MAEBASHI_AUDIOVISUAL_FORM_AND_MUSICAL_DRAMATURGY.md   # new
-    - series/maebashi-witches/V2 Analysis/05 Reconstruction Models/
-    - series/maebashi-witches/V2 Analysis/06 Synthesis/MAEBASHI_V2_FULL_SERIES_SYNTHESIS.md   # new
+  held_artifacts: []
   governing_method: series/maebashi-witches/V2 Analysis/00 Frameworks/MAEBASHI_ANALYTICAL_METHOD_V2.md (V2, canonical)
   governing_architecture: series/maebashi-witches/V2 Analysis/00 Frameworks/MAEBASHI_SYNTHESIS_ARCHITECTURE_V2.md (V2, canonical)
   reconstruction_method: governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md (adopted; the title has no reconstruction method of its own)
   baseline_commit: b1eddff51081e3e24fd0ad840a9f17511b177050
   unintegrated_dependency: none
   publication_branch: series/maebashi-witches
-  pull_request: pending new continuation PR
-  last_audited_head: 4384ca155475f8391be6f7747a1da552f5536902   # tranche 2
-  last_verified_checkpoint: tranche 2 (4384ca155475f8391be6f7747a1da552f5536902)
+  pull_request: https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/925
+  last_audited_head: b21bc71cedad45c9218bcbbec5a4873229cf8a3a   # last predecessor at the time of writing
+  last_verified_checkpoint: tranche 3 at b21bc71cedad45c9218bcbbec5a4873229cf8a3a
 ```
 
 ## 2. Authorization and scope
+
+Sections 2–7 record the original assignment and checkpoints. The owner’s reassignment and the completion record in §§1 and 8–14 govern final responsibility and current status.
 
 | Item | Value |
 |---|---|
@@ -320,34 +315,38 @@ The [decision table](REVIEW_DECISIONS.md) resolves the drafting departures and l
 
 ## 9. Planned and delivered outputs
 
+The draft column identifies the status at freeze. The [acceptance guide](../MAEBASHI_V2_CLAUDE_FINAL_OUTPUTS_SUBMISSION.md) lists all final paths and decisions.
+
 | Output | Subject | Canonical home or successor path | Draft path | New, revised or successor | Authority at acceptance | Acceptance reviews |
 |---|---|---|---|---|---|---|
 | 17 portraits | 17 subjects | `V2 Analysis/04 …/MAEBASHI_<ID>_TV_E01-E12_CHARACTER_MONOGRAPH.md` (existing) | Same path (already `draft_noncurrent`, `mutable_in_place`) | Revised | Current portrait, after Codex audit | Self-containment; fidelity; name-and-reference |
 | 2 portraits | Keroppe, Eiko | `…/MAEBASHI_KEROPPE_TV_E01-E12_CHARACTER_MONOGRAPH.md`, `…/MAEBASHI_EIKO_TV_E01-E12_CHARACTER_MONOGRAPH.md` | Same path, `draft_noncurrent` | New | As above | As above |
-| 19 reconstruction models | 19 subjects | Proposed `V2 Analysis/05 Reconstruction Models/` (needs an architecture amendment at acceptance; the architecture names no model home) | Same stable path, provisional for link stability | New | Title-level model, no grade | Fidelity; adversarial; probe results |
+| 19 reconstruction models | 19 subjects | `V2 Analysis/05 Reconstruction Models/` (architecture §8) | Same stable path, provisional for link stability | New | Title-level model, no grade | Fidelity; adversarial; probe results |
 | Ensemble and directed relationships | Ensemble | `04 …/MAEBASHI_ENSEMBLE_AND_DIRECTED_RELATIONSHIPS.md` | Same path | Revised | Specialist synthesis | Fidelity |
 | Audiovisual form and musical dramaturgy | — | `04 …/MAEBASHI_AUDIOVISUAL_FORM_AND_MUSICAL_DRAMATURGY.md` | Same path, `draft_noncurrent` | New | Specialist synthesis | Fidelity |
 | Magic, customers and institutional ethics | — | Argument incorporated into `04 …/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS.md` at acceptance, preserving evidence IDs | `04 …/MAEBASHI_MAGIC_CUSTOMER_AND_INSTITUTIONAL_ETHICS_PROVISIONAL.md` | Revised | Converged argument in the designated home | Fidelity |
-| Full-series synthesis | — | `06 Synthesis/MAEBASHI_V2_FULL_SERIES_SYNTHESIS.md` | Same path, `draft_noncurrent` | New | Series synthesis | Fidelity; skeptical-reader |
-| Ledger change sets | — | The six ledgers | This run folder `ledger-changes/` | Proposed | Applied at acceptance | Fidelity |
+| Full-series synthesis | — | `06 Synthesis/MAEBASHI_V2_FULL_SERIES_SYNTHESIS.md` | Working-plane essay reviewed before integration | New | Series synthesis | Fidelity; skeptical-reader |
+| Ledger revisions | All affected subjects | Six ledgers, the ethics home and the Phase 2 correction record | [Source decisions](REVIEW_DECISIONS.md) and per-author comparisons | Revised | Applied at acceptance | Scoped review, with forecast history retained |
 
 ## 10. Test strategy and results
 
-**Strategy.** Per full subject: A (counterfactual decision, 7 full + 2 bounded subjects), B (ensemble discrimination across the five apprentices), C (two shared scenarios answered by six subjects), D (one longitudinal-state probe), E (two voice/register probes per full subject, one per bounded subject where speech evidence allows), F (eight known-outcome or masked probes per full subject; five for Rinko, Yua, Choko's mother and Eiko's mother), G (two abstention probes each), and at least six untargeted probes. Control arms: monograph-only, provisional-baseline (the 9 December portrait), revised model, and a no-artifact control for a sample. Outcome exposure is recorded per probe; because the run is retrospective and participants are one model family, most probes are `SOURCE_KNOWN_RETROSPECTIVE` with latent knowledge `CANNOT_BE_EXCLUDED`.
+**Initial plan.** Per full subject: A (counterfactual decision, 7 full + 2 bounded subjects), B (ensemble discrimination across the five apprentices), C (two shared scenarios answered by six subjects), D (one longitudinal-state probe), E (two voice/register probes per full subject, one per bounded subject where speech evidence allows), F (eight known-outcome or masked probes per full subject; five for Rinko, Yua, Choko's mother and Eiko's mother), G (two abstention probes each), and at least six untargeted probes. Control arms: monograph-only, provisional-baseline (the 9 December portrait), revised model, and a no-artifact control for a sample. Outcome exposure is recorded per probe; because the run is retrospective and participants are one model family, most probes are `SOURCE_KNOWN_RETROSPECTIVE` with latent knowledge `CANNOT_BE_EXCLUDED`.
 
-**Probe set:** designer PD; custodian: the original author held the file in the local working plane. Codex verified the digest and opened it after the candidate freeze. Sealed `2026-12-10T01:39:11Z` as `MAEBASHI_MACRP_R_2026-12-A_PROBES.json`: SHA-256 `a82e0738399a8e0a63fc05f41f2755973e2a3525d9488736cd57d899e7c4cfad`, 255,850 bytes, 165 probes (A 9, B 5, C 2 with six answers each, D 1, E 26, F 76, G 38, untargeted 8), recorded in this tranche before any revision. The principal recomputed the digest from the file bytes without opening it. Publication of the set follows with testing. Probe exposure: `SEALED_FROM_REVISERS`.
+**Probe set:** designer PD; custodian: the original author held the file in the local working plane. Codex verified the digest and opened it after the candidate freeze. Sealed `2026-12-10T01:39:11Z` as `MAEBASHI_MACRP_R_2026-12-A_PROBES.json`: SHA-256 `a82e0738399a8e0a63fc05f41f2755973e2a3525d9488736cd57d899e7c4cfad`, 255,850 bytes, 165 probes (A 9, B 5, C 2 with six answers each, D 1, E 26, F 76, G 38, untargeted 8), recorded by the original team before the revision. The principal recomputed the digest from the file bytes without opening it. The [published set](tests/MAEBASHI_MACRP_R_2026-12-A_PROBES.json) accompanies the judgments. The [custody comparison](tests/COMPARISON.md#custody-and-exposure) records both receipt versions and verifies that all probe bytes are identical. Initial exposure was `SEALED_FROM_REVISERS`. Subsequent use is `REVISERS_EXPOSED`.
+
+The [trial record](tests/COMPARISON.md) covers all 165 definitions, including eight untargeted probes, with four conditions for each of 175 decisions. [Receipts](tests/EXECUTION.md) identify the responding and judging contexts. [All 700 initial judgments](tests/DECISIONS.md) retain their original labels and calibration. Two key problems are reported with the [limits](tests/JUDGE_LIMITS.md). All eleven contradictions, non-diagnostic responses or poor transfers in the two revised conditions were rechecked. Latest targeted results were nine supported, one partial and one good-fidelity transfer. The partial response still misses Kyoka’s demurral. No score transfers to an untested version or to character capability.
 
 ## 11. Baseline comparison
 
-Tranche 4.
+On the 135 comparable questions with source outcomes for the original 17 subjects, supported counts were 54 for the prior portrait, 82 for the revised portrait, 83 for the revised model and 32 for the minimal control. Original portraits are absent for Keroppe and Eiko. The 13 decisions without ground truth yielded ten good fidelity judgments for the revised portraits and six for the separate models. Outcomes were retrospective or unknown. Latent knowledge cannot be excluded. Individual decisions, differences by subject, amended answers and the sensitivity check are in the [comparison](tests/COMPARISON.md).
 
 ## 12. Acceptance
 
-Pending comparison and the review of the new synthesis. No self-certification of editorial additions.
+All 19 subjects meet the declared E01–E12 scope. The [acceptance guide](../MAEBASHI_V2_CLAUDE_FINAL_OUTPUTS_SUBMISSION.md) records standalone usability separately from fidelity and adversarial checks, distinguishes the four narrower readings and links every current pair. The practical portrait sections were added by the editor. [Detached reviews](reviews/FINAL_CHECKS.md) describe their specific inputs, including the checks on the new essay and post-test additions. The version in each model header identifies its content. Original dispositions remain bounded by their evidence, with no automatic promotion of any individual policy.
 
 ## 13. Completion, remaining gaps and leads
 
-Pending.
+Discovery leads cover the nineteen portraits at `#decisions-in-context`, the conditional models and three connected studies. The [subject table](../MAEBASHI_V2_CLAUDE_FINAL_OUTPUTS_SUBMISSION.md#acceptance-by-subject) pairs the links with the specific change of state, audience, speech, preference, priority or knowledge used for evaluation. The five apprentices, Keroppe and Eiko already have anime discovery identities. The other twelve are individual review leads. Yua, Mogutan, 寧音 and Eiko’s mother have especially narrow evidence of ordinary life or reciprocal relationships. The [lead record](../MAEBASHI_V2_CLAUDE_FINAL_OUTPUTS_SUBMISSION.md#discovery-and-evaluation-leads) and [trial report](tests/COMPARISON.md) qualify the tests. No grade, registration or broader viewing run follows automatically. No material capture gap requires MACRP-T or MACRP-F for the declared scope.
 
 ## 14. Checkpoints and resumption
 
@@ -355,7 +354,7 @@ Pending.
 |---|---|---|---|---|---|
 | 1 Configuration and baseline | COMPLETED | `4092a49db62fa369545e697be4c82841ce24868f` | `4092a49d` passed | GitHub `Repository integration audit` | Freeze and publish findings |
 | 2 Independent findings frozen | COMPLETED | 4384ca155475f8391be6f7747a1da552f5536902 | passed, 527 tests | GitHub repository integration audit, recorded at handover | Prepare manuscripts |
-| 3 Drafts | COMPLETED | this tranche | pending | — | Compare frozen inputs and review synthesis |
-| 4 Acceptance | IN_PROGRESS | | | | |
+| 3 Drafts | COMPLETED | `ebe00e5a438a921d5c5b45c183ee6ec0e7b6b4a3` | `b21bc71cedad45c9218bcbbec5a4873229cf8a3a` [passed](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49152445624) | GitHub repository integration audit | Compare frozen inputs and review synthesis |
+| 4 Acceptance | COMPLETED | Commit containing this record | [PR #925 checks](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/925/checks) report the result on the actual head | Editorial review documented in the [acceptance guide](../MAEBASHI_V2_CLAUDE_FINAL_OUTPUTS_SUBMISSION.md) | None |
 
-The historical configuration, packets, authoring decisions and assignments above describe their original dates. The state in section 1 controls resumption. The question set has now been revealed. Further changes must preserve the distinction between the measured versions and any later edits.
+This record gives the acceptance decision for the title. Integration history and integrity results are separate GitHub records. The question set has been revealed. Future revisions must distinguish the measured versions from subsequent changes.

@@ -5,11 +5,11 @@ artifact_type: character_monograph
 scope: "The public avatar, private messages to Kyoka and the E12 waking report identifying Kuzu Mogujiro (屑 土竜次郎)."
 character: "Mogutan / モグタン (streaming persona); the operator of the private-message account headed モグタン; 屑 土竜次郎 (named in the E12 waking news). Project subject SUBJ-0018."
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "Japanese TV WebRip E01–E12, spoilers through E12. WebRip timestamps and cue numbers. Supplied AT-X SRTs are a separately timed text witness."
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 ---
 

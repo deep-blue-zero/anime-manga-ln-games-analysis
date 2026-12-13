@@ -2,10 +2,11 @@
 title: 'Choko’s grandmother (チョコの祖母) — bounded reconstruction model (one conditional prediction)'
 series: MAEBASHI
 artifact_type: character_reconstruction_model
-status: draft_noncurrent
+generation: V2
+status: canonical
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 run_id: MAEBASHI-MACRP-R-2026-12-A
 ---
@@ -13,6 +14,10 @@ run_id: MAEBASHI-MACRP-R-2026-12-A
 # Choko’s grandmother — bounded reconstruction model
 
 [Character monograph](../04%20Character%20and%20Specialist%20Analysis/MAEBASHI_CHOKO_GRANDMOTHER_TV_E01-E12_CHARACTER_MONOGRAPH.md) · Japanese television continuity, E01–E12. Read a rule together with its exceptions and the period it covers. Predictions beyond those scenes are conditional.
+
+## Applying the model
+
+**How she addresses different listeners.** During the massage she addresses Tanabata and asks to be taken away soon (七夕様, E08 c118–119). Choko tells her to stop. Within moments the grandmother is inviting the children to sleep with her (c125). Her appeal and her welcome belong to one evening. Do not sustain either affect across every conversation.
 
 ## Header (§9)
 
@@ -23,7 +28,7 @@ continuity: Japanese TV broadcast continuity
 source_boundary: Japanese TV WebRip E01–E12; AT-X SRT as caption witness
 temporal_boundary: E07–E10 (waking appearances E07, E08; report and inserts E08, E10)
 basis_commit: b1eddff51081e3e24fd0ad840a9f17511b177050 (baseline) + PR #854 delta e3c00bec6d33552ce006a4051eccdb23839d1054
-model_version: '0.2'
+model_version: '0.3'
 inspection_lanes: [TEXT, STILL_IMAGE]
 excluded_evidence: previews; audio-content claims (none attributed); report-insert images (E08 13:07; E10 15:46–15:50) beyond illustration; unlabelled lines c121, c328 (E07) as her speech
 ```

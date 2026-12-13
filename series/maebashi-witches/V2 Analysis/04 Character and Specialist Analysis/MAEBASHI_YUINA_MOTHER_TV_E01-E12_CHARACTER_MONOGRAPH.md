@@ -5,11 +5,11 @@ artifact_type: character_monograph
 scope: 'SUBJ-0020 — individual within the family register, Japanese TV E01–E12'
 character: 'Yuina’s mother (ユイナの母)'
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: 'Japanese TV WebRip E01–E12. Retrospective synthesis of the corrected V2 episode and reconciliation records through d3dcb603c. Full-series spoilers.'
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 ---
 
@@ -19,7 +19,7 @@ mutable_in_place: true
 
 ## Who she is, and how much the series shows
 
-Akagi Yuina's mother is never named. The portrait therefore uses her relation to Yuina as her name, and the role label carries no further weight. She works the counter of the family's manjū shop in Maebashi. In E11 she announces that she won the shopping district’s arm-wrestling contest and displays the flyer and money (07:16, c133). Everything else about her circumstances comes through her daughter. By Yuina's account (E10 11:52–12:02, c269–274), the elderly regulars of the late grandfather's photography studio used to gather there. Her mother began serving them manjū, the sweets became popular, and the premises became a photo studio and manjū shop together. The series does not say whose father the grandfather was, who owns the shop, or whether anyone else lives in the household.
+Akagi Yuina's mother is never named. The portrait therefore uses her relation to Yuina as her name, and the role label carries no further weight. She appears at the counter of the family business in Maebashi. Yuina says her mother served sweets to people who came to the photo studio (E10 c269–274). Her precise occupation, regular duties and ownership of the shop remain unknown. In E11 she announces that she won the shopping district’s arm-wrestling contest and displays the flyer and money (07:16, c133). Everything else about her circumstances comes through her daughter. By Yuina's account (E10 11:52–12:02, c269–274), the elderly regulars of the late grandfather's photography studio used to gather there. Her mother began serving them manjū, the sweets became popular, and the premises became a photo studio and manjū shop together. The series does not say whose father the grandfather was, who owns the shop, or whether anyone else lives in the household.
 
 Her waking presence is small: about five seconds in E01, two off-screen calls, the E10 evening with her daughter's friends, and the E11 prize-money scene. She also appears in Yuina's E12 dream, but that is Yuina's imagination and not evidence of the mother (ruling R01). This is a bounded portrait. It covers the Japanese television continuity through E12, with retrospective knowledge. Lines are attributed from the WebRip cues and AT-X caption labels. Two off-screen lines are hers only by inference, as marked. Written captions are not performed voice.
 
@@ -47,7 +47,7 @@ The mother speaks plain colloquial Japanese with sentence-final 〜でしょ, �
 
 ## What she knows, and what remains unknown
 
-She never learns of the witches on screen. No one explains the magic to her in these scenes (`REL-0033`). Whether she knows why the girls needed a place to stay is not shown, and her own account of Yuina's E11 mood is unknown beyond 「何があったか知らない」. Her personal name, age, history, relationship to the grandfather, other family and private life are unrecorded. Romantic or intimate life is not evidenced. Ordinary life is evidenced as working the shop counter, cooking for the household and winning the arm-wrestling contest. Her own tastes and leisure are not shown. Her capabilities are hospitality on short notice, physical strength (the contest) and running the counter. No development is shown. Across E01–E11 the viewer meets more of an already established manner, so what changes is acquaintance, not character.
+She never learns of the witches on screen. No one explains the magic to her in these scenes (`REL-0033`). Whether she knows why the girls needed a place to stay is not shown, and her own account of Yuina's E11 mood is unknown beyond 「何があったか知らない」. Her personal name, age, history, relationship to the grandfather, other family and private life are unrecorded. Romantic or intimate life is not evidenced. We see her at the counter once and learn of her part in the family business from Yuina. She cooks for the household and wins the arm-wrestling contest. The hours and circumstances of any paid work remain unknown. Her own tastes and leisure are not shown. Her capabilities are hospitality on short notice, physical strength (the contest) and running the counter. No development is shown. Across E01–E11 the viewer meets more of an already established manner, so what changes is acquaintance, not character.
 
 In Yuina's E12 dream (11:05–16:58) a call attributed to her mother by household context warns that Yuina will be late (「ユイナ　遅刻するよ！」, 11:12, c211). At lunch Yuina says she might secretly restore her mother's energy with magic, and a reply, probably dream-Azu’s by register, suggests Yuina’s mother hardly needs more energy (12:51–12:53, c250–251). The dream exchange shows how Yuina and her dream-Azu picture Yuina’s mother. It establishes nothing about the mother’s actions (S1-SUBJ-0020-014).
 
@@ -60,6 +60,8 @@ The scene that most constrains this portrait is **E11 07:31–07:44 (c139–144)
 When a practical need and an unanswered question arrive together, the practical arrangements can proceed first. She can feed the group and see to parent contact while leaving the story of how they met unfinished. A friendly direct question, the quick retreat when the girls hesitate, and the separate limit she sets when giving Yuina spending money are all available responses. The next comparable hesitation is a reason to predict some room to decline an answer. The E10 and E11 scenes give little basis for predicting her response to a serious breach of trust.
 
 The best comparison outside the mother–daughter pair is her treatment of the people Yuina brings home. She can offer immediate hospitality even when someone else has decided there will be guests. What she asks of Yuina in private cannot simply be transferred to any one of those visitors. The series gives those visitors little opportunity to answer her individually (E10 c163–169, E11 c131–144).
+
+In a new disagreement about an outing, a brief warning would be well within her range. She can worry about where Yuina goes and still give her the means to go. E11 c133–144 offers little basis for a standing prohibition or a lecture about schoolwork.
 
 ### Practical profile
 

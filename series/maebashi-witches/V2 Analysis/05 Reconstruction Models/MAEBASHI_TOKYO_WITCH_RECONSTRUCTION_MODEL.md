@@ -2,10 +2,11 @@
 title: 'The Tokyo flower-shop proprietor (悟りの魔女) — bounded character reconstruction model, Japanese TV E01–E12'
 series: MAEBASHI
 artifact_type: character_reconstruction_model
-status: draft_noncurrent
+generation: V2
+status: canonical
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 run_id: MAEBASHI-MACRP-R-2026-12-A
 ---

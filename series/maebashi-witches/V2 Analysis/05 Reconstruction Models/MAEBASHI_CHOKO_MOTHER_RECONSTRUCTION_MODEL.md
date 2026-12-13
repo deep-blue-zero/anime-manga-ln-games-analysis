@@ -2,10 +2,11 @@
 title: 'Choko’s mother (チョコの母) — bounded reconstruction model'
 series: MAEBASHI
 artifact_type: character_reconstruction_model
-status: draft_noncurrent
+generation: V2
+status: canonical
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 run_id: MAEBASHI-MACRP-R-2026-12-A
 ---
@@ -13,6 +14,10 @@ run_id: MAEBASHI-MACRP-R-2026-12-A
 # Choko’s mother — bounded reconstruction model
 
 [Character monograph](../04%20Character%20and%20Specialist%20Analysis/MAEBASHI_CHOKO_MOTHER_TV_E01-E12_CHARACTER_MONOGRAPH.md) · Japanese television continuity, E01–E12. Read a rule together with its exceptions and the period it covers. Predictions beyond those scenes are conditional.
+
+## Applying the model
+
+**The joint birthday.** Choko reports sharing a birthday celebration with her mother and recalls when she last had an individual cake (E08 c259–260). This links her mother to the emotional weight of the interruption. It tells us neither that the two have the same date of birth nor whose choice the joint celebration was.
 
 ## Header (§9)
 
@@ -23,7 +28,7 @@ continuity: Japanese TV broadcast continuity
 source_boundary: Japanese TV WebRip E01–E12; AT-X SRT as caption witness
 temporal_boundary: E07 (first report) – E11 (last direct speech, recollected); E12 dream excluded
 basis_commit: b1eddff51081e3e24fd0ad840a9f17511b177050 (baseline) + PR #854 delta e3c00bec6d33552ce006a4051eccdb23839d1054
-model_version: '0.2'
+model_version: '0.3'
 inspection_lanes: [TEXT, STILL_IMAGE]
 excluded_evidence: previews; audio-content claims (none attributed for her); E12 dream (c247 stamina restoration) as waking evidence; report-insert images used only as illustration of Choko's report
 ```

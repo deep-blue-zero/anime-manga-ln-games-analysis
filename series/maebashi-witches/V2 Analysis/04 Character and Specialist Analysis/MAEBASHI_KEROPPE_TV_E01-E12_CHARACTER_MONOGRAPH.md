@@ -5,11 +5,11 @@ artifact_type: character_monograph
 scope: 'Keroppe, the frog-shaped manager of the Maebashi flower shop, Japanese TV E01–E12'
 character: 'Keroppe / ケロッペ'
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: 'Retrospective through E12. Keroppe appears in every episode. Recollection (E03 cold open), Yuina''s E12 dream (11:05–16:58), song-stage imagery and the E12 end-credit coda are labelled wherever they are used; none of them is treated as waking conduct.'
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 ---
 

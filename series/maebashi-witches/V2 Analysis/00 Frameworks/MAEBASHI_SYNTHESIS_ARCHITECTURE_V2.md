@@ -130,6 +130,12 @@ Acceptance records **self-containment** and **source fidelity** separately. Revi
 
 A relationship or ensemble receives a standalone study when it has a distinct causal or developmental question, convergent evidence, and a responsibility not adequately carried by individual portraits. Repeated pair appearances alone do not justify another document. Formal reconstruction models and capability assessment are later, separately scoped work; preserve enabling evidence now without inventing models or grades.
 
+### Companion reconstruction models
+
+Each accepted portrait contains a practical comparison under **Decisions in context**. Its corresponding `05 Reconstruction Models/MAEBASHI_<CHARACTER_ID>_RECONSTRUCTION_MODEL.md` records conditional decisions, interlocutor and state changes, counterexamples, confidence and where to abstain. Model files use `artifact_type: character_reconstruction_model`. They are current, mutable in place, versioned and limited to this title and source boundary. Use the model with the underlying scene and portrait. A hypothetical response has no standing as evidence.
+
+The [qualification record](../04%20Character%20and%20Specialist%20Analysis/MAEBASHI_CHARACTER_MONOGRAPH_QUALIFICATION.md) owns eligibility. The [character directory](../../MAEBASHI_CURRENT_STATE_AND_CORPUS_MAP.md#character-directory) owns navigation. The [run record](../07%20Audits%20and%20Manifests/MAEBASHI_MACRP_R_2026-12-A/MAEBASHI_MACRP_RUN_RECORD_2026-12-A.md) distinguishes frozen inputs, blind tests, repaired versions and acceptance. Scores attach to the stated input. A later rule or scope change requires its own evidence and version record. Discovery and capability grading belong to their separate workflows.
+
 ## 9. Specialist responsibilities and synthesis order
 
 Three specialist responsibilities are mandatory at eventual release, although they may share a document if the completion audit justifies that consolidation:
@@ -191,3 +197,4 @@ The current map alone records the live lock and next operation. An OPEN architec
 ## Revision history
 
 - **2.0 — 2026-12-04:** Establish the V2 foundation, six analytical ledgers, consolidated magic/customer/ethics home, AV evidence/coverage routing, independent whole-run freeze and V1 reconciliation, and synthesis/monograph responsibilities. No source reading or analytical promotion accompanies this initialization.
+- **2026-12-13** Added stable locations for the companion models and linked portrait, version and review responsibilities in §8. The separate registration and evaluation processes are unchanged.

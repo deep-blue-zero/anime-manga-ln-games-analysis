@@ -4,11 +4,11 @@ series: MAEBASHI
 artifact_type: specialist_study
 scope: 'Ensemble development and directed relationships of the five apprentices, Keroppe, Zen Eiko and the apprentices'' families, Japanese TV E01–E12'
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: 'Japanese TV WebRip E01–E12 (next-episode previews excluded), AT-X SRT as caption witness, attributed owner and Phase 1/Phase 2 hearings only as attributed; frozen MACRP-R specialist findings S1–S7, principal checks PC-1–PC-3 and principal rulings R01–R37; bounded new frame and caption inspection by drafter D8 recorded in the change record. No audio lane.'
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 ---
 

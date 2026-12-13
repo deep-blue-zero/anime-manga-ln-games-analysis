@@ -2,10 +2,11 @@
 title: 'Zen Eiko (膳 栄子) — character reconstruction model'
 series: MAEBASHI
 artifact_type: character_reconstruction_model
-status: draft_noncurrent
+generation: V2
+status: canonical
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 run_id: MAEBASHI-MACRP-R-2026-12-A
 ---
@@ -13,6 +14,10 @@ run_id: MAEBASHI-MACRP-R-2026-12-A
 # Zen Eiko (膳 栄子) — character reconstruction model
 
 [Character monograph](../04%20Character%20and%20Specialist%20Analysis/MAEBASHI_EIKO_TV_E01-E12_CHARACTER_MONOGRAPH.md) · Japanese television continuity, E01–E12. Read a rule together with its exceptions and the period it covers. Predictions beyond those scenes are conditional.
+
+## Applying the model
+
+**Before and after taking charge.** At her introduction Keroppe calls her a high achiever at 前橋学園 (E01 10:56.76, c247). Her own later assessment complicates the praise. A useful first move after E12 would be to notice a wish that sounds like her own fear of failure. Her experience of having other people urge her on makes an immediate pep talk unlikely. Her admission of harm gives a reason to pause and ask what would make the pain easier to bear before deciding to remove it (E12 c94–116, c153–154). This last transfer is tentative. A relapse into choosing for the visitor is credible. Leave the outcome open.
 
 ## 1. Header (§9)
 
@@ -23,7 +28,7 @@ continuity: Japanese TV broadcast continuity
 source_boundary: Japanese TV WebRip E01–E12 (1080p, Japanese audio, JP-only ASS derivative); AT-X-labelled Japanese SRT as caption witness; published lyrics; owner/Phase 1/Gemini hearings only as attributed
 temporal_boundary: E01–E12 (Eiko on screen E01, E08–E12)
 basis_commit: b1eddff51081e3e24fd0ad840a9f17511b177050 (+ PR #854 delta e3c00bec6d33552ce006a4051eccdb23839d1054)
-model_version: '0.2'
+model_version: '0.3'
 inspection_lanes: [TEXT, STILL_IMAGE]
 excluded_evidence:
   - next-episode previews (E01–E11), quarantined

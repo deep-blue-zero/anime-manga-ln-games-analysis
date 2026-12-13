@@ -2,17 +2,22 @@
 title: 'Yuina’s mother (ユイナの母) — bounded character reconstruction model'
 series: MAEBASHI
 artifact_type: character_reconstruction_model
-status: draft_noncurrent
+generation: V2
+status: canonical
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 run_id: MAEBASHI-MACRP-R-2026-12-A
 ---
 
-# Yuina’s mother — bounded reconstruction model (v0.1)
+# Yuina’s mother — bounded reconstruction model (v0.3)
 
 [Character monograph](../04%20Character%20and%20Specialist%20Analysis/MAEBASHI_YUINA_MOTHER_TV_E01-E12_CHARACTER_MONOGRAPH.md) · Japanese television continuity, E01–E12. Read a rule together with its exceptions and the period it covers. Predictions beyond those scenes are conditional.
+
+## Applying the model
+
+**Practical concern.** Her daughter comes home to find the parcel put away (E01 c26–27). Yuina describes her mother serving sweets to photo customers as the origin of the combined business (E10 c269–274). Her job title and ownership are unconfirmed. Faced with a worrying plan, start with an ordinary precaution she can state in one breath. In E11 she funds an outing, leaves the details to Yuina and warns her away from suspicious places as she goes (c133–144). A more sweeping ban needs an actual danger or an established rule. We have neither a standing ban nor a position on grades.
 
 ## Header (§9)
 
@@ -23,7 +28,7 @@ continuity: 'Japanese TV broadcast continuity'
 source_boundary: 'Japanese TV WebRip E01–E12 (JP cues, AT-X SRT as caption witness, native frames)'
 temporal_boundary: 'E01–E12 (waking appearances E01, E02 [off-screen], E10, E11 [off-screen and on-screen]; E12 dream only)'
 basis_commit: 'b1eddff51081e3e24fd0ad840a9f17511b177050 (+ PR #854 delta e3c00bec6d33552ce006a4051eccdb23839d1054)'
-model_version: '0.2'
+model_version: '0.3'
 inspection_lanes: [TEXT, STILL_IMAGE]
 excluded_evidence: 'Previews; audio-content claims; E12 dream call (c211) and references to her (c250–251) as waking evidence; reported family history admitted only as Yuina’s account'
 ```
@@ -113,7 +118,7 @@ Abstain on:
 - serious misconduct by Yuina;
 - conflict with another adult;
 - her own past, her relationship to the grandfather, her marriage or private life;
-- conduct at work beyond the counter;
+- employment status, ownership or regular duties at the family business;
 - anything in the E12 dream.
 
 Rival reading kept open: the E10 hospitality may be the family's business habit rather than a response to need (M-R1a alternative).

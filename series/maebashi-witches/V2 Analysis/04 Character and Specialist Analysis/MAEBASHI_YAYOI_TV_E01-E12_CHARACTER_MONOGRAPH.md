@@ -5,11 +5,11 @@ artifact_type: character_monograph
 scope: "Choko’s younger sister individually, her distinctions from Taizo, and the shared E08 customer encounter inside the TV E01–E12 boundary."
 character: "Mitsumata Yayoi · 三俣弥生"
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "Japanese TV WebRip E01–E12, spoilers through E12. WebRip timestamps and cue numbers. Supplied AT-X SRTs are a separately timed text witness."
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 ---
 

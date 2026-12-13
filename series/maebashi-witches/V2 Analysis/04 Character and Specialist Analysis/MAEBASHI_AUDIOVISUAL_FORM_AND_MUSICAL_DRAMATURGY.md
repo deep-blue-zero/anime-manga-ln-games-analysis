@@ -4,11 +4,11 @@ series: MAEBASHI
 artifact_type: specialist_synthesis
 scope: 'Integrated audiovisual form and musical dramaturgy, Japanese TV E01–E12'
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: 'Japanese TV WebRip E01–E12 with full-series knowledge; AT-X caption witness, published lyrics and owner observations as attributed in the Phase 2 correction record.'
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 ---
 

@@ -5,11 +5,11 @@ artifact_type: character_monograph
 scope: 'SUBJ-0016 — individual within the family register, Japanese TV E01–E12'
 character: 'Choko’s grandmother (チョコの祖母)'
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: 'Japanese TV WebRip E01–E12. Retrospective synthesis of the corrected V2 episode and reconciliation records through d3dcb603c. Full-series spoilers.'
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 ---
 

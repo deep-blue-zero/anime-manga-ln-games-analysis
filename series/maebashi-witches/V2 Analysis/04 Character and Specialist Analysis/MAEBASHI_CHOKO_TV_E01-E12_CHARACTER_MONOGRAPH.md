@@ -5,11 +5,11 @@ artifact_type: character_monograph
 scope: 'SUBJ-0004 — Mitsumata Choko / Chiyoko, Japanese TV E01–E12'
 character: 'Mitsumata Choko / Chiyoko / 三俣チョコ／知代子'
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: 'Japanese TV WebRip E01–E12, with full-series spoilers. Episode readings and the current V2 corrections govern scene, language and continuity evidence.'
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 ---
 

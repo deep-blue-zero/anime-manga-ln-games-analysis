@@ -5,11 +5,11 @@ artifact_type: character_monograph
 scope: "SUBJ-0023 — the instrument-case student's E11 consultation and the crossing that follows it. The E12 dream visit is evidence about the dream only. The personal name has no verified reading."
 character: "寧音 (reading unverified)"
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: "Japanese TV WebRip E01–E12; next-episode previews excluded. Retrospective synthesis of the V2 baseline (b1eddff5) and the PR #854 delta (e3c00bec) as reconciled in MAEBASHI-MACRP-R-2026-12-A. WebRip clock and cue numbers; the supplied AT-X SRT is a separately timed caption witness. Full-series spoilers."
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 ---
 

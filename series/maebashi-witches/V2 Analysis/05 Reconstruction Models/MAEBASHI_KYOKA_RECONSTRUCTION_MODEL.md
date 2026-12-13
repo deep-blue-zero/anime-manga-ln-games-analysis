@@ -2,17 +2,22 @@
 title: 'Kitahara Kyoka (北原キョウカ) — reconstruction model, Japanese TV E01–E12'
 series: MAEBASHI
 artifact_type: character_reconstruction_model
-status: draft_noncurrent
+generation: V2
+status: canonical
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 run_id: MAEBASHI-MACRP-R-2026-12-A
 ---
 
-# Kitahara Kyoka — reconstruction model (v0.1)
+# Kitahara Kyoka — reconstruction model (v0.4)
 
 [Character monograph](../04%20Character%20and%20Specialist%20Analysis/MAEBASHI_KYOKA_TV_E01-E12_CHARACTER_MONOGRAPH.md) · Japanese television continuity, E01–E12. Read a rule together with its exceptions and the period it covers. Predictions beyond those scenes are conditional.
+
+## Applying the model
+
+**School and the speaker problem.** In E06 c440–446 someone in the group praises Kyoka as a pupil of 崎女. The remark prompts more praise and she denies being either a genius or a rich young lady. The familiar teasing suggests a peer in the exchange. AT-X 90 supplies no individual label. The distinction between modesty and a claim about family wealth is worth keeping even if the speaker remains unidentified.
 
 ## Header (§9)
 
@@ -23,7 +28,7 @@ continuity: Japanese TV broadcast continuity
 source_boundary: Japanese TV WebRip E01–E12 (JP cues, AT-X SRT as caption witness, native frames); next-episode previews quarantined
 temporal_boundary: E01–E12
 basis_commit: b1eddff51081e3e24fd0ad840a9f17511b177050 (+ PR #854 delta e3c00bec6d33552ce006a4051eccdb23839d1054)
-model_version: '0.2'
+model_version: '0.4'
 inspection_lanes: [TEXT, STILL_IMAGE]
 excluded_evidence:
   - next-episode previews (quarantined)

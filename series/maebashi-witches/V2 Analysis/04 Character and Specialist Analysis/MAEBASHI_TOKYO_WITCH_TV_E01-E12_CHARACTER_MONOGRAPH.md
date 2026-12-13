@@ -5,11 +5,11 @@ artifact_type: character_monograph
 scope: 'The Tokyo proprietor credited as 悟りの魔女, Japanese TV E01–E12'
 character: 'Tokyo flower-shop proprietor / 悟りの魔女'
 generation: V2
-status: draft_noncurrent
+status: canonical
 source_boundary: 'Retrospective through E12. The proprietor appears in E11 and the E12 pavilion flashback.'
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 ---
 

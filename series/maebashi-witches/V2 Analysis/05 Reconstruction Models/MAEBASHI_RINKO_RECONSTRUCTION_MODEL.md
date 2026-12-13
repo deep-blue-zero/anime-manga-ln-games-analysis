@@ -2,17 +2,22 @@
 title: 'Mitsuba Rinko (三葉凛子) — bounded reconstruction model, Japanese TV E02–E03 (E01–E12 boundary)'
 series: MAEBASHI
 artifact_type: character_reconstruction_model
-status: draft_noncurrent
+generation: V2
+status: canonical
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 run_id: MAEBASHI-MACRP-R-2026-12-A
 ---
 
-# Mitsuba Rinko — bounded reconstruction model (v0.1)
+# Mitsuba Rinko — bounded reconstruction model (v0.4)
 
 [Character monograph](../04%20Character%20and%20Specialist%20Analysis/MAEBASHI_RINKO_TV_E01-E12_CHARACTER_MONOGRAPH.md) · Japanese television continuity, E01–E12. Read a rule together with its exceptions and the period it covers. Predictions beyond those scenes are conditional.
+
+## Applying the model
+
+**A professional choice.** Keroppe identifies her as a plus-size model (E02 c461–462, reinforced in E03 c116–118). It matters that she has already worked in that profession. She points out that other people have no way to know how far back her build goes. She has been this shape since childhood. She can relieve the other girls of blame while welcoming Yuina’s objection to such treatment (E03 c105–113). Declining an assignment leaves room to keep the career.
 
 ## Header (§9)
 
@@ -23,7 +28,7 @@ continuity: "Japanese TV broadcast continuity"
 source_boundary: "Japanese TV WebRip E01–E12 (Japanese audio, JP-only ASS derivative), with the AT-X-labelled Japanese SRT as caption witness and published insert-song lyrics; E01–E11 previews quarantined"
 temporal_boundary: "E01–E12 (waking evidence E02–E03 only)"
 basis_commit: "b1eddff51081e3e24fd0ad840a9f17511b177050, plus the PR #854 delta e3c00bec6d33552ce006a4051eccdb23839d1054"
-model_version: '0.2'
+model_version: '0.4'
 inspection_lanes: [TEXT, STILL_IMAGE]
 excluded_evidence:
   - "next-episode previews"

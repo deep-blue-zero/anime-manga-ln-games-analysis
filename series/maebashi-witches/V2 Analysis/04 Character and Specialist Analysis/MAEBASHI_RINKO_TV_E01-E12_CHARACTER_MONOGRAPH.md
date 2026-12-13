@@ -6,12 +6,12 @@ scope: "Rinko’s work, bodily self-presentation, relationships and refusal in E
 character: "Mitsuba Rinko / 三葉凛子"
 generation: V2
 date: '2026-12-10'
-status: draft_noncurrent
+status: canonical
 subject_id: MAEBASHI-V2-SUBJ-0009
 source_boundary: "Japanese TV WebRip E01–E12, spoilers through E12. WebRip timestamps and cue numbers. Supplied AT-X SRTs are a separately timed text witness."
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 ---
 

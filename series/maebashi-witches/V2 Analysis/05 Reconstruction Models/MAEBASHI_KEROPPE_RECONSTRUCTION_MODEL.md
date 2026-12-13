@@ -2,10 +2,11 @@
 title: 'Keroppe (ケロッペ) — character reconstruction model, Japanese TV E01–E12'
 series: MAEBASHI
 artifact_type: character_reconstruction_model
-status: draft_noncurrent
+generation: V2
+status: canonical
 supersedes: []
 superseded_by: []
-do_not_use_as_current_authority: true
+do_not_use_as_current_authority: false
 mutable_in_place: true
 run_id: MAEBASHI-MACRP-R-2026-12-A
 ---
@@ -16,6 +17,10 @@ run_id: MAEBASHI-MACRP-R-2026-12-A
 
 Drafted by D6 for the principal. Locators use the WebRip clock and WebRip cue numbers (`c###`); AT-X is caption witness only. Row IDs `S6-KER-###` refer to the frozen S6 finding record; other `S#-` IDs to the other frozen findings; `R##` to the principal rulings. Nothing here is validated: no rule is PROMOTED_POLICY.
 
+## Applying the model
+
+**Ease of recruitment.** In E02 c394–401 he explains that gathering several fairly ordinary girls is easier for him than hunting for the rare prodigy. When Azu hears contempt he shifts from comparative value to personal comfort, likening the more ordinary option to a family restaurant alongside expensive French dining. The analogy softens an admission of convenience. He has supplied no pedagogical argument about teamwork. The use of the same comparison at parting in E12 has different stakes.
+
 ## Header (§9)
 
 ```yaml
@@ -25,7 +30,7 @@ continuity: Japanese TV broadcast continuity
 source_boundary: Japanese TV WebRip E01–E12 (JP AAC, JP-only ASS derivative); AT-X-labelled Japanese SRT as caption witness; next-episode previews quarantined
 temporal_boundary: E01 (cold open) – E12 (end-credit C-part)
 basis_commit: b1eddff51081e3e24fd0ad840a9f17511b177050 (baseline on main) + PR #854 delta e3c00bec6d33552ce006a4051eccdb23839d1054
-model_version: '0.2'
+model_version: '0.4'
 inspection_lanes: [TEXT, STILL_IMAGE]
 excluded_evidence:
   - next-episode previews (quarantined)
