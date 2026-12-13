@@ -4,7 +4,7 @@ artifact_id: T7S_2034_COMPLETION_EXECUTION_RECORD
 artifact_type: analytical_execution_record
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.105"
+version: "1.106"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -12,7 +12,7 @@ do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 source_boundary: "c20260909-r484; remaining eligible 2034 source obligations and the complete 2034 analytical release; no 2053 or crossover semantics; B0240 closes two complete Event portfolios501010101and501010201; all previous source/chronology qualifications retained; B0241 closes two complete Event portfolios502010301and502010401; all previous source/chronology qualifications retained; B0242 closes complete three-chapter Event family200240/502010501-503; all previous source/chronology qualifications retained; B0243 closes fifteen complete Event documents in three original five-chapter families200250/200260/200270; all original chronology, exposure and modality qualifications retained; B0244 closes fourteen complete Event documents in separate original families200280/200290/200300 (5/4/5); all prior chronology, exposure and modality qualifications retained; B0245 closes fifteen complete Event documents in original families200310/200320/200330 (5/5/5), with explicit camp front/back continuity and all prior chronology/exposure/modality limits retained; B0246 closes fifteen complete Event documents in original families200340/200350/200360 (5/5/5); prior source, chronology and modality limits retained; B0247 closes eleven complete Event documents in original families200370/200380/200390 (2/5/4); prior source, chronology and modality limits retained; B0248 closes fifteen complete Event documents in original families200400/200410/200420 (5/4/6); prior source, chronology and modality limits retained; B0249 closes seven complete Event documents in original families200430/200440/200450 (2/1/4); prior source, chronology and modality limits retained; B0250 closes five complete Event documents in original families200460/200470/200480 (1/2/2); prior source, chronology and modality limits retained; B0251 closes eight complete Event documents in original families200490/200500/200510 (2/2/4); prior source, chronology, modality and erratum limits retained; B0252 closes three complete single-document Event families200520/200530/200540; prior source, chronology, modality and erratum limits retained; B0253 closes original Event family200550/all6chapters; prior source, chronology, modality and erratum limits retained; B0254 closes complete original Event family200560/all6chapters; prior source,chronology,modality and erratum limits retained; B0255 closes complete original Event family200570/all6chapters; prior source,chronology,modality and erratum limits retained; B0256 closes complete original Event family200580/all6chapters; prior source,chronology,modality and erratum limits retained; B0257 closes complete original Event family200590/all6chapters; prior source,chronology,modality and erratum limits retained; B0258 closes complete original Event family200600/all6chapters; prior source,chronology,modality and erratum limits retained; B0259 closes complete original Event family200610/all6chapters; prior source,chronology,modality and erratum limits retained; B0260 closes the single original Event family NM-EVENT-200620, episode 519026601 through P243 under the 2034 source boundary"
 created: 2026-10-11
-last_updated: 2026-11-14
+last_updated: 2026-12-13
 ---
 
 # Remaining 2034 completion execution record
@@ -63,6 +63,29 @@ Local Codex owns sequential source verification, readings, cumulative ledger int
 Inherited workload: `SUBSTANTIVE_ANALYSIS` for bounded readings and interpretive state updates; `DEEP_SYNTHESIS` for mature character, relationship, unit and specialist arguments; release-wide adversarial reconciliation is classified by its actual propagation risk. Product surface is Codex desktop with owner-workstation tool access. Model/effort settings are not independently observed. Filesystem and Git retrieval are verified; source-channel inspection is recorded per operation. Performed voice has not been listened to at entry and cannot be inferred from text or WAV availability.
 
 Audio capability probe, 2026-10-11, after B0160 publication: native C:P173 `/Pages/173/Sound/VoiceFileName` resolves `vo_ing3_019_01_01_243` to the preserved float32 WAV with SHA-256 `5e4418bcbf82d31eda3ff2b5f390e9a8d2d3f2523f62d3fc448e7a3a5bc37a74` (114,520 bytes; 0.6489569161 seconds). The existing source was hash-checked and converted only in memory to an MP3 playback derivative; no source file was changed, new media file written or public repository media added. The audio-return channel explicitly reported that content was omitted because this analysis session does not support audio input. Asset resolution/conversion succeeded, but listening did not occur. This is `AUDIO_INPUT_UNSUPPORTED`, not a performed-voice review or a waiver of multimodal maturity. Independent source reconstruction continues; character release still requires an actually capable, verified listening route.
+
+## Audiovisual review of the published 2034 story
+
+**Separate review boundary.** Start with the sealed B0001–B0260 story at SourceLock 12.170, 1,136 primary episodes and 87 attached occurrences. The source and coverage digests match the review selection. Later editorial changes including [Honoka Nishizono's corrected reading](T7S_NISHIZONO_HONOKA_IDENTITY_ERRATUM_01.md) govern comparison with that selection. Follow the [scene method](../00%20Frameworks%20and%20Methods/T7S_ANALYTICAL_METHOD.md#audiovisual-reading-of-a-scene) and [sealed-reading route](../00%20Frameworks%20and%20Methods/T7S_SYNTHESIS_ARCHITECTURE.md#retrospective-audit-of-sealed-readings). The original closeouts retain their historical evidence limits.
+
+### Calibration plan
+
+| Test | Required distinction | Failure to catch |
+| --- | --- | --- |
+| B0001, episode 201000001, P10–14, P114 and P125, P151–159 | Command-only and movie handoff, repeated performance in two contexts, both answers through rejoin | Treating a preview as device behavior, a reused take as independent corroboration or an unchosen reply as shared history |
+| B0008, 201000706 P44 and surrounding dialogue | Spoken turn, addressed person and actors present | Carrying another person's line into a vocal or relational portrait |
+| B0009, 201000801 P0–3 | What the Japanese establishes and what a listener can add about phrasing | Reading the interval between pages into a character's hesitation |
+| B0042, 711100101 P224, carrier log 237 and child logs 238–241 | Film, embedded sound, separate voice and untimed text | Counting a duplicate performance twice or assigning exact speech times to ordered text |
+
+For each passage, freeze an independent source log before releasing earlier interpretations. Test a rival, seek a finding missed by the original question and check that unchanged conclusions survive scrutiny. Revisit a decisive occurrence and compare the scoped result with the published argument. Record changes to the procedure before applying it in block order from B0001. Keep the untouched remainder of each sample block pending.
+
+### Execution profile and starting position
+
+On 2026-12-13 the local Codex integrator could read Japanese, inspect the assembled stage and hear the hash-matched original Japanese take at 201000801 P1, cue `vo_008_00_01_002` on `scout_008`, SHA-256 `8a8bbce7771bfbf10e4dd9cf428b52dcdb0d39f0b1c69fdde7c1eaa3334d80fa`. The initial delivery used a 960 × 540 image and the full 231,339-frame recording at 44.1 kHz. This verifies separate image and audio inspection in this context. Continuous synchronized inspection and device timing remain unverified. Earlier exposure to published arguments, sample exchanges and prior review flags excludes the integrator from a blind role. Each independent participant checks the channels they use.
+
+The published viewer reported an RTX 3080 Ti with OpenGL for eligible full-size stages. Small previews, exact byte comparisons and metadata checks use CPU where GPU setup would add overhead. Use hardware video decoding for film inspection and record the actual sample and backend. Budget four scene studies with independent inspection and time for targeted rechecks before deciding how far to extend each block. Account allowance and cost per block are unknown.
+
+At adoption, no block has passed this audit. The published narrative remains at B0260. For further Events and conditional records, verify each proposed selection against current membership and the entering state before enabling it. A working selection can supply evidence before a reading closes. Its registration confers no consumption or publication credit. Test a real authorized example in each new channel before relying on sample fixtures at scale.
 
 ## Release requirements and proof
 
