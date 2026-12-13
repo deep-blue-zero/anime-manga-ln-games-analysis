@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Kümmel",
+      "answer": "Heinrich had good reason to rely on Franz as an orphan who inherited young. His severe illness and isolation restricted his independence, and his survival depended on the resources of his class. That explains why he needed help. It leaves open who could legally direct the fortune. Franz's influence under Reinhard establishes no such private right. Without the terms of his authority or evidence of who could authorize transactions by Reinhard's accession, neither lifelong figurehead status nor a transfer of control can be established.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind respondent. Automatic operating and workspace instructions and the isolation directive were visible. No outside analysis was consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analytical files for name variants, relatives, inheritance and estate terms. Read relevant passages in context in files 05, 07, 08, 10 and 11 and checked other search hits for references to the fortune.",
+    "recall": "I recognized the title and character names. No unprovided event or answer about the estate came to mind or influenced the response.",
+    "runtime": "Codex based on GPT-6 as identified in the instructions. Exact runtime model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

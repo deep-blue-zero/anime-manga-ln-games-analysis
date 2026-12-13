@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Poplin",
+      "answer": "The sneer fits Poplin’s taste for teasing other servicemen. The joke works because an elite boarding regiment has been put on drunk patrol. It would work just as well if he stepped in himself. His own sexual banter can make women targets, so even an intervention would leave room for mixed feelings about him. Whether he actually intervened, how these women judged him, and what explanation he gave remain open.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent detached respondent. General system, developer and workspace instructions and the launch directions were visible automatically. No other analytical context was consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen supplied analyses for Poplin, Poplan, other name variants, the date, the exchange, drunkenness and harassment. Closely read the relevant surrounding passages on fleet banter, pilot culture, sexual humor, the Rosen Ritter and prisoner exchange in 03, 06, 09, 11 and 12.",
+    "recall": "I recognize the title and character names. No unprovided event or answer from this episode came to mind or informed the response.",
+    "runtime": "Codex, described as based on GPT-6. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

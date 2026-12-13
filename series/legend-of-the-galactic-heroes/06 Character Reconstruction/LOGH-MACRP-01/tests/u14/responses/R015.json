@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "I’d expect Lennenkamp to order his fleet to slow down and break off pursuit. The shots could scarcely have decided anything, yet Yang’s ships are already retiring in formation. Yang sometimes stages withdrawals, and a disciplined officer sent to relieve Steinmetz has reason to suspect he’s being drawn away. That supports checking the chase, though it doesn’t establish the precise speed order or prove Lennenkamp recognized a feint.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    },
+    {
+      "slot": "2",
+      "answer": "Whether Lennenkamp personally helped choose the officers is unresolved. His diligence makes it plausible that he would recommend capable subordinates if consulted. The Empire could make the formal appointments either on his advice or independently. What’s missing is whether he actually put names forward or took part in the deliberations. His transfer to Heinessen settles neither point.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent with an assignment, automatic general operating and workspace instructions, and no other respondent’s analysis.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched all thirteen analytical files for names and variants, titles, withdrawal, campaign and officer selection terms. Read selected passages in context on Lennenkamp as Renenkampf, Yang’s use of deception, Steinmetz, the campaign, Imperial appointments, command culture and the occupation. Other material received search review only.",
+    "recall": "Recognized the title and names. No unprovided episode or answer came to mind or informed the judgments.",
+    "runtime": "Codex based on GPT-6 per session instructions. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

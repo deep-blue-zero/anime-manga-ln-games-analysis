@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Benemünde",
+      "answer": "Benemünde has good reason to test Gläser’s loyalty. Losing the emperor’s favour threatens her standing, and his favour protects Annerose, so Gläser has reason to fear helping her. Benemünde could detect his reluctance yet hear a way to proceed against Annerose as a sign he is still on her side. She badly needs that cooperation. Without the substance of his advice or her response, I can’t tell whether she drew that conclusion or grasped his purpose.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind response. General operating and workspace instructions were visible automatically. Only the assigned packet and its contents informed the answer.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Searched all thirteen analytical files for name variants, the physician, the date, rumours and terms related to the rivalry. Closely read the relevant chronology, court and character passages in files 01, 02, 05, 08 and 12.",
+    "recall": "I recognized the title and character names. No unprovided incident or remembered exchange came to mind or affected the response.",
+    "runtime": "Codex, described as based on GPT-6. Exact model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

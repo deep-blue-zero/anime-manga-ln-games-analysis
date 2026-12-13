@@ -1,0 +1,92 @@
+{
+  "groups": {
+    "D1": [
+      "Annerose",
+      "Yang",
+      "Attenborough",
+      "Mittermeyer",
+      "Poplin"
+    ],
+    "D2": [
+      "Merkatz",
+      "Kümmel",
+      "Lang",
+      "Mecklinger",
+      "Patrichev",
+      "Mashengo",
+      "Jessica Edwards",
+      "Kesselring",
+      "Müller",
+      "Cazellnu"
+    ],
+    "D3": [
+      "Bucock",
+      "Wahlen",
+      "Eisenach",
+      "Lennenkamp",
+      "Braunschweig",
+      "Benemünde",
+      "Dwight Greenhill",
+      "Andrew Fork",
+      "Lebello"
+    ]
+  },
+  "excluded": {},
+  "design_omissions": [],
+  "locator_corrections": {},
+  "compact_a_waiver": false,
+  "when": "2026-12-13T19:41:44+00:00",
+  "release_commit": "d8335c4b04510cc89c227d75c2b34b9014a56a54",
+  "before_release": {
+    "time": "2026-12-13T19:18:59+00:00",
+    "hashes": {
+      "packets/u14/U14_RESPONDENT.md": "e8ddc79c27b55f1295f2e529d12ff4b6c6a1d943baba621ab244c82907dda2dd",
+      "packets/u14/U14_JUDGE.md": "34f963d82cc69bbf14f2e91f013adba218db8ccce65990e7e463ffd480533800",
+      "tests/u14/source_bounds.json": "16f10c953982ec47193cbd0e41f87e88fd0c6432ec99d2a531ad9c2d5112136f",
+      "tests/u14/scripts/blind.py": "d67a015ba04cd24658fe24db198d87a5e7900af1462fdd626630653fa9c652a0",
+      "tests/u14/scripts/compare.py": "17258d514cec35c6036c9a3d755d1de9e079a644ad3e71af8f30d569f4174f99",
+      "tests/u14/scripts/coverage.py": "819d4674f8e88937e5574706507d358629df1c6a1d53bb7457043bb45e44ba39",
+      "tests/u14/scripts/decisions.py": "57ba9fd17d864262837527b5dcc8d61f7b49be6ac87f0cbfd1b4f09a1e72aed2",
+      "tests/u14/scripts/exposures.py": "0ed5895e9653be194a71fa8a9d78cff43e9eba6a95c44fe743c9a3f854535a8d",
+      "tests/u14/scripts/isolation.py": "9bcff3c10dc319b9cf16d7b182927370cb81bdbe5cd9f81eeb534a7b51bdd85f",
+      "tests/u14/scripts/records.py": "bbf43d2a9064e8d9c02d979f7942ec2407b7cee4ec19f00d178ccd49196e9c75",
+      "tests/u14/scripts/replay.py": "3f05cec7b58a51f767ea21a7b15ca281b6a9cb20fcae0ef6ac7dc38ba8b0addd",
+      "tests/u14/scripts/test_allocation.py": "3cfbddddbac74489df2dcab9f7b4a3314ccf9d14d9afa48f2b2938c938c96c86",
+      "tests/u14/scripts/test_compare.py": "be6fb75342e73ca176ca9453de6a0879edf51aa4e4c7a4ffef746d574e838105",
+      "tests/u14/scripts/test_coverage.py": "3c1ebba4e404917e79c3a43023f192bc85074202d2f0875b198da8f83a49d5c0",
+      "tests/u14/scripts/test_decisions.py": "5aee9884b24e7c33a5428e19d9628dd05a0a4acfc119567583d3a0e3e4409f0c",
+      "tests/u14/scripts/test_exposures.py": "0d9c594034b047ba952e5497fcc292711ff00db0f89af9402ed8335b48f89846",
+      "tests/u14/scripts/test_isolation.py": "ffa78e98cc3d2d8bf7220bfd07a04bf0911c814d89b6d315811b73527ab64bab",
+      "tests/u14/scripts/test_records.py": "a9a98f250ff0f468f4fc04df0a4645a06cde1b685c1cc50c3e60433b278cb972"
+    },
+    "criteria": "0582e0301553fcea29df094ff145b525591c25d9d0bd1aaaa067a46f6312adb6"
+  },
+  "eligibility": {
+    "counts": {
+      "probes": 55,
+      "assignments": 57,
+      "slots": 81,
+      "ordinary_by_set": {
+        "D1": 8,
+        "D2": 6,
+        "D3": 9
+      },
+      "locators": 129
+    },
+    "custody": "Design receipts checked against assignments and allowed lanes. Title recognition is possible throughout. No evidence of substantive disclosure before the draft freeze. All nine files match their original commitments.",
+    "method": "Read the questions, design rationales and decisive Japanese passages. Checked prior definitions across subjects, including the corrected P-068. Used chapter, section, physical range, phrase and similarity screens plus targeted reading against 327 earlier definitions. Compared the new prompts against one another and against the withheld answers. See also each sealed basis for the nearest earlier material and searches for contrary evidence. Searches can miss paraphrases. Absence of an attested fact in the admitted prose is a boundary on inference.",
+    "ruling": "No repeat of a tested encounter or answer, forbidden reuse of a subject section from the restricted list, exposed solution from a different prompt, failed split or unsupported key identified. Keep all probes. Recheck basis flags blind before opening the keys.",
+    "inputs": "Separate inspection of essays 01–13 and each named draft. DIRECT indicates an explicit answer to the central question, even if secondary detail remains masked. PARTIAL identifies a specific answer component or a relevant portion of the evidentiary boundary, including a register clue in the same exchange. General resemblance, other instances of a tendency or repetition of a premise alone are NO_DIRECT. Both DIRECT and PARTIAL mark source-known retrospective exposure for that arm. No observed outcome exists for C. No claim of absence of latent knowledge.",
+    "review_points": [
+      "D1-P01. The childhood scene predates the start label of the draft. A transfer test within the admitted text. It cannot expand the draft period.",
+      "D1-P03 item 2 and D2-P07 share M10-C05 §Ⅳ L223–225. The escort is background to the latter. Mecklinger’s later recognition of accumulated entries and the contemporary perception of illness are distinct from the women’s influence on escort arrangements. No prompt reveals the other answer. P-056 concerns the later doctor encounter.",
+      "D1-P06. Common bulletin wording with P-019 identifies circumstances. Yang’s response to the first report differs from Bucock’s later refusal of acting office.",
+      "D1-P09 item 1. G04-C09 §Ⅳ on the reading circle differs from the family material in §Ⅴ in P-032 and P-095. The chapter-level alarm clears on section inspection.",
+      "D1-P12 item 2. M10-C03 §Ⅰ L65 concerns willingness. U9-1-P15 uses a different exchange on Merkatz. D1-P13 and P16 concern separate incidents in the same diary chapter as U9-2-P19. The comparison and the bird episode lie apart from the earlier dinner.",
+      "D2-P03 and P04. P-153 and P-154 use the outburst, interests, death and bounds on friendship. U9-1-P12 mentions a broader range as a warning only. U3-P07 uses the cabinet duties at the start of M06-C01 §Ⅱ L113 and U3-P21 gives a wider context range with different withheld lines. Neither tests the separate account later in L113 of restored management rights and the value of the estate. The political comparison and reported physician are also distinct.",
+      "D2-P05. P-105 uses family evidence in the same section. The interrogation before the plea has its own sequence. D2-P06 tests the earlier message before the meeting and the lack of a record of a personal appeal.",
+      "D3-P02 item 1. P-019, P-029 and P-101 use other moments in M02-C03. Neither the warning nor the visit supplies its contents. D3-P12 item 2 precedes the P-113 public sentencing. D3-P16 item 2 concerns the cause of the hospital fire, separate from P-135 on later manipulation.",
+      "Every probe forms a separate batch in every arm. Poplin has an A. Each G has one observed and one unsupported item. C has no canonical resolution. Named pairs receive the same hypothetical in each arm."
+    ]
+  }
+}

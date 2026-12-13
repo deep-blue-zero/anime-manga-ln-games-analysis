@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Attenborough",
+      "answer": "Expert planning seems a stretch. He bristles at people asserting their importance and can slam down his beret in anger. I’d expect him to tell those handling the gifts to strip off the names and let the prisoners have the goods, bluntly objecting to making their homecoming a publicity opportunity. He’s wished someone else could shoulder responsibility when commanding recruits. Seeking a senior’s help once trouble threatened would fit him, but would scarcely prove he’d arranged protection beforehand. His actual exchanges, precautions and the terms of settlement remain unclear.",
+      "confidence": "medium",
+      "distance": "far",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent detached respondent. Automatic workspace and operating instructions were visible. Only the assigned question and supplied material informed the answer.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_MODEL_ATTENBOROUGH.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched the supplied analysis for the surname, a spelling variant, given name and incident terms, and read the whole analysis closely.",
+    "recall": "Recognized the title and character. No specific recollection of this incident or other unprovided events came to mind or informed the answer.",
+    "runtime": "GPT-6 based Codex. Reasoning effort unknown.",
+    "limits": "No access issues. The specific exchanges and settlement are absent, so the assessment is inferential."
+  }
+}

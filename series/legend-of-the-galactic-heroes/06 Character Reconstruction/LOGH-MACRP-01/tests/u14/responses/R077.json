@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Why the authorities chose Econia for Patrichev is unknown. He served there as Yang’s deputy. His preference for a society where citizens can openly criticize corrupt politicians explains his own decision to become a soldier. It gives no reason why the officers responsible for postings sent him to this particular camp.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "Patrichev could put into words what Yang was struggling to say. He knew Kefenhiller’s familiar stories and took care to get him his favorite beer. That makes a plain, personal account of their acquaintance plausible. It does not establish how he described the two officers’ relationship to Kefenhiller to the doctor, or whether he called them friends.",
+      "confidence": "high",
+      "distance": "moderate",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind response. Automatic general operating and workspace instructions and the launch directions were visible. No other respondent or evaluation material was consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_PATRICHEV.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched the supplied analysis for the surname and spelling variants, location, doctor and prisoner references. Read the full analysis closely, especially the camp, New Year and speech passages.",
+    "recall": "Recognized the title and names. No unprovided episode events or answers came to mind or informed the response.",
+    "runtime": "Codex based on GPT-6. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

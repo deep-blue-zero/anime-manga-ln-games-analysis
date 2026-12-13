@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Greenhill had the standing and professional connections to put in a word for Frederica. Whether he did is unresolved. Her admiration for Yang since El Facil gave her a reason of her own to seek the post, and her training made her a credible candidate. Both are compatible with a paternal recommendation. The missing link is who proposed her to the officers staffing the Thirteenth Fleet and whether Greenhill intervened in their decision.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "I would expect Greenhill to cut off speculation among his officers before they start accusing one another. He stakes the Council's claim to govern on military discipline and shared public purpose, and its hold on command depends on those officers trusting one another. He could discourage the talk while privately taking the possibility seriously. A specific indication of who warned Trunicht could warrant an inquiry. His private belief and any investigation remain uncertain.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent with automatic general operating and workspace instructions and a routing message. No other respondent answers or evaluations were supplied.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Searched all thirteen analytical files for name variants, the fleet, aide selection, patronage, the Council, Trunicht, warnings and suspicion. Read the surrounding passages on early staff connections, Frederica and Yang, Greenhill, the coup and its command problems in files 01, 03, 04, 06, 08, 09, 10 and 12. Other files received search review only.",
+    "recall": "I recognized the title and character names. No specific answer or unprovided episode came to mind or informed these judgments.",
+    "runtime": "GPT-6 as identified in the session instructions. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

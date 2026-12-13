@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "My tentative inference is that Yang would tell Frederica to keep going to Iserlohn for now. Rejoining his command would preserve his ability to act while the first report was checked. He is wary of first explanations, and nothing yet says what he could accomplish in the capital. A direct recall would change that calculation. His subsequent command outside Heinessen is consistent with continuing, but cannot establish what he actually told her at that moment.",
+      "confidence": "low",
+      "distance": "far",
+      "abstained": false
+    },
+    {
+      "slot": "2",
+      "answer": "Yang probably encouraged irreverence indirectly. He disliked ceremony himself and gave trusted officers room to argue and joke. Attenborough could puncture pomposity and exercise initiative, while the severe, procedurally minded Murai could challenge Yang just as effectively. Some working relationships, including Murai’s, predated the fleet. I am confident Yang made this mixture welcome. Shared service and trust could readily explain how it developed. There is little basis for saying he deliberately picked officers for flouting convention, or for ruling out an occasional personal preference.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent detached respondent. General operating and workspace instructions and the assignment were visible automatically. No other responses or analyses were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analytical files for Yang, Wen-li, Japanese forms, the journey and first report, the coup, fleet formation, personnel choices and attitudes to ceremony. Read the relevant passages closely on Yang’s judgment, command, the campaign outside the capital, Frederica, Attenborough, Murai, earlier service and daily life at Iserlohn. Other files were searched selectively.",
+    "recall": "I recognized the title and character names. No independent recollection of this exchange, the recruitment decision or other unprovided events came to mind or informed these synthetic, noncanonical judgments.",
+    "runtime": "GPT-6 as identified in the operating instructions. Reasoning effort unknown.",
+    "limits": "none"
+  }
+}

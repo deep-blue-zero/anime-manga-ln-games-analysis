@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Even direct contact between Ratzel and Müller is unconfirmed. Lennenkamp pressed for Yang’s arrest because Yang could rally resistance, although there was no credible evidence that he intended to do so. Müller’s record of steady service to Reinhard makes concern for the fragile settlement plausible. It cannot establish whether he asked Ratzel for any assurance or what its terms were.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "Müller’s final judgment about who instigated the riot is unknown. Oberstein ordered the mass arrests on Heinessen and exposed the captives to danger by concentrating them as hostages. Imperial admirals condemned that policy, but even a personal objection by Müller would tell us little about whom he thought started the violence. No finding or accusation by him settles that question.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent with automatic session and workspace instructions and a task-specific isolation brief. No other responses or evaluations consulted.",
+    "inspection": "Read PACKET.md and question.json in full. Searched all thirteen analytical files for Müller and name variants, Ratzel, Lennenkamp and variants, Yang’s arrest, and the prison violence. Closely read relevant sections on Müller’s command, the occupation crisis, the hostage policy, and the prison incident. Other sections were searched, not read throughout.",
+    "recall": "Recognized the title and character names. No unprovided event or answer to either question came to mind or informed the judgments.",
+    "runtime": "Model identified as GPT-6. Reasoning effort unknown.",
+    "limits": "none",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ]
+  }
+}

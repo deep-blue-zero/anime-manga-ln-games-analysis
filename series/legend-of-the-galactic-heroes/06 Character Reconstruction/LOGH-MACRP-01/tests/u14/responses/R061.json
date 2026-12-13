@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Whether Jessica tried to keep the instructors from finding out is unknown. Her ties to Yang through Lapp give her a personal stake in the two cadets\u2019 welfare. Helping them after a collapse and shielding them from discipline are separate decisions. There is no indication of whom she enlisted, what she disclosed, or whether the instructors ever learned of it.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "The subject of Jessica\u2019s call on 20 March 797 is unknown. She and Yang had both felt Lapp\u2019s loss and shared concerns about the war. Either could have given them something to discuss, but nothing connects either subject to that day\u2019s conversation. Yang\u2019s imminent departure helps explain the timing of a call without revealing what Jessica wanted.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent response with automatic general and workspace instructions and an isolated assignment. No other respondents\u2019 answers or outside analytical context were supplied or sought.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analytical files for Jessica Edwards, name variants, Lapp, academy and drinking references, dates, calls and visits. Closely read relevant portions on Jessica\u2019s political conduct, her connection to Yang through Lapp, Yang\u2019s academy years, the earlier staff setting and the chronology of losses. Other material was searched, not read in full.",
+    "recall": "I recognized the title and character names. No unprovided episode details or answers came to mind or affected the responses.",
+    "runtime": "I was identified as Codex based on GPT-6. Exact runtime model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

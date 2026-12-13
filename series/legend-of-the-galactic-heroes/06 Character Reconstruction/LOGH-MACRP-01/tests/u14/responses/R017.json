@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Cazellnu",
+      "answer": "Very little. His work moving people and supplies out of Iserlohn gave the Alliance good reason to retain him. Whether he sought the post or was asked to stay is unclear. His conduct under pressure tells us more. When his own government detained Yang at Imperial insistence, Cazellnu helped organize Yang’s rescue, risking the career he supposedly meant to protect. That shows he chose involvement once it was dangerous, although his immediate response when Yang contacted him remains uncertain.",
+      "confidence": "high",
+      "distance": "near",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. General operating and workspace instructions and a routing message were visible automatically. No outside analytical context used.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched all thirteen files for name variants, the post, contact, retirement, arrest and rescue. Closely read relevant sections of 01, 06, 09, 10 and 12 on the settlement, Cazellnu’s duties, evacuation and the rescue. Other files were inspected through search matches.",
+    "recall": "Recognized the title and character names. No unprovided events or specific answer came to mind or informed the judgment.",
+    "runtime": "Identified as Codex based on GPT-6. Exact model and effort unknown.",
+    "limits": "none"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Kümmel",
+      "answer": "Only the early dependence is supported. Heinrich was orphaned, inherited young and relied on Franz. His congenital metabolic disorder left him so frail that even the excitement of Mecklinger’s visit brought on a fever. Needing help hardly makes him a lifelong figurehead. What’s missing is evidence of the scope and duration of Franz’s authority over the fortune and of who actually made financial decisions. I can’t establish whether Franz still had management rights when Reinhard acceded.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind response. Automatic system, developer and workspace instructions were visible, along with the assignment. No other respondent material was seen.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_KUMMEL.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched the sole supplied analysis for surname variants, given name, title and Franz, then closely read the full analysis for inheritance, dependence, timing and authority.",
+    "recall": "Recognized the title. No unprovided event or answer came to mind or influenced the response.",
+    "runtime": "Codex described as based on GPT-6. Exact model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}
