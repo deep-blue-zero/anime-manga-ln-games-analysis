@@ -2541,129 +2541,103 @@ After the costumed-video chatter, focused visual/audio evidence supports an offs
 > **S2E11 supports the competitive viability of the participating nine without resolving every succession condition. Wien’s relation to Kanon acquires a reported conditional return route. Kanon’s relation to Yuigaoka supplies affirmative reasons to stay. Chisato openly advocates a path involving separation while also placing public pressure on that choice. Kanon answers with her friend’s name and gives no new decision. Care, intrusive inquiry and the possibility of paternalism remain live alternatives. The unshown office conversation and later outcome remain outside this account’s evidence.**
 
 ---
-## S2E12 directional updates — answer-verification, portable Liella identity, championship, and blocked departure
+<a id="s2e12-directional-updates--answer-verification-portable-liella-identity-championship-and-blocked-departure"></a>
+
+## S2E12 directional updates — who can ask, decide and promise
 
 ### Chisato → Kanon @ S2E12
 
-- **State:** oldest friend + club president + person who wants Kanon's future opportunity preserved.
-- **Authority/asymmetry:** Chisato has unusually deep biographical knowledge and new information, but no legitimate right to decide Kanon's educational route.
-- **What Kanon activates:** willingness to tolerate personal loss/separation if Chisato believes the route matters to Kanon's growth.
-- **Behavior:** strongly challenges the refusal, later says she wanted to verify Kanon's answer again, names Kanon's relational/performance effect as talent, and accepts Kanon's independently re-authored choice.
-- **Repair/autonomy pattern:** disagreement becomes more information and renewed choice rather than rupture.
-- **Current interpretation:** shared-agency/answer-verification is strengthened; general paternalism risk remains a named uncertainty.
-- **Confidence:** high.
+Chisato knows what Kanon wanted as a child. She also knows that Margarete's prospects could change if Kanon goes to Vienna. Neither kind of knowledge lets her decide for her friend. She voices her preference in front of the group and asks whether they could live with the thought that **they** took this opportunity from Kanon. Her concern has two objects, Kanon's future and the friends who might one day feel responsible. Hearing Ren out at the pond, practicing together and later asking Kanon for her answer put Chisato's own doubts on screen. Kanon also hears the same preference again at school. The risk of pressure matters even when the friends ultimately agree. How Chisato would have met a second refusal remains open. [O12 §§3.1–3.3, G12 §§2.1, 2.4, 7 R-1.]
+
+Chisato invites Kanon to school. Around 09:18–09:20, two bubbles from ちぃちゃん first address Kanon by name and then ask 「今から学校 来られる？？」. G12 located the second bubble, and closer inspection of the Blu-ray confirms it. The Japanese-track reinspection distinguishes two short electronic alerts over the accompaniment. The first, around 09:15, draws Kanon’s attention before the screen comes into view. The second falls near the appearance of the invitation around 09:19. The visible text supplies its destination and urgency. At the gate Chisato greets Kanon with a quiet 「ういっす～」. She states the purpose of the invitation in person. She wants to hear the answer Kanon has considered. Calling Kanon Liella!'s superstar identifies the effect her singing has on other people. It tells us what Chisato values in her friend.
 
 ### Kanon → Chisato @ S2E12
 
-- **State:** challenged chooser toward most historically intimate supporter.
-- **Behavior:** initially defends authorship (`決めたのは私`) rather than yielding; later returns with a different answer she says she decided before arrival.
-- **Relational implication:** Chisato's influence is strong but does not eliminate Kanon's capacity to distinguish “your preference” from “my answer.”
-- **Confidence:** high.
+「でも 決めたのは私」 defends the earlier refusal. Later Kanon stands with her phone open to ちぃちゃん. At 05:30.831 a cursor waits in an empty field. She has brought up the conversation, but we never see her send or delete a draft. The next contact the episode shows is an invitation from Chisato. When the two meet at school, 「ここに来る前に決めてきた」 places Kanon’s new choice before the meeting. Her school and friends mattered the first time and still matter when she chooses to study abroad. She can give Chisato an answer in her own terms, including representing Yuigaoka, growing as a singer and giving the opportunity a try. [E0031, NS0123, E0307–0313.]
 
-### Kanon → Wien @ S2E12
+### Aria and Mother → Kanon @ S2E12
 
-- **State:** former direct rival → candid interlocutor linked to the same Vienna route.
-- **What Wien activates:** Kanon discloses separation fear more directly than she had in the initial group conflict.
-- **Behavior:** listens to the admission of self-contradiction, explains Yuigaoka/Liella! as dream-level valuable, asks/receives information about Vienna consequences.
-- **Relation change:** antagonistic evaluation has become capable of serious mutual route disclosure without becoming friendship-equivalent.
-- **Confidence:** high.
+Aria recalls Kanon’s wish to let her singing reach the world. Mother explains that few people receive an offer like this one. The two share a shot, with the change in articulation carrying the turn from one to the other. Mother has her own worry and loneliness to reckon with. She had accepted Kanon’s refusal, offers support if she chooses to go, and later tells her she needn’t hurry home. Aria gives Kanon back her own words. Mother makes space for her to think them over. [E0184–0200, E0270–0276, NS0163, NHK E cues 130–132.]
 
-### Wien → Kanon @ S2E12
+<a id="kanon--wien--s2e12"></a>
 
-- **State:** rival + possible dependent returnee + transparent instrumental adviser.
-- **Behavior:** admits pride conflict, states family/institution condition, gives Kanon a reason Vienna could benefit Yuigaoka, and explicitly disclaims altruistic motive.
-- **Dependency:** willingness to learn under Kanon/re-enter through Kanon is accepted as a disliked means to the dream.
-- **Final action:** personally brings news that Kanon's study abroad is canceled.
-- **Uncertainty:** cause of cancellation and future relation remain OPEN.
-- **Confidence:** high.
+### Kanon → Wien Margarete @ S2E12
+
+Kanon gives her visitor hot takoyaki. Explaining where she has been brings Chisato into a conversation the rivals could have conducted entirely through their linked prospects. Kanon listens to what Margarete has already told Chisato and shares something in return. The school and her friends are precious to her, and losing them frightens her. The visit shows how far their conversation has moved since Margarete challenged the Tokyo result. The degree of friendship remains open. [G12 §§2.7–2.9.]
+
+<a id="wien--kanon--s2e12"></a>
+
+### Wien Margarete → Kanon @ S2E12
+
+Margarete makes clear why she wants Kanon to go. Her family expects Margarete to learn singing from Kanon. Going back with Kanon offers a route Margarete dislikes and is willing to take. She relays Chisato’s admiration for how highly Kanon is regarded and gives Kanon a reason she can use for herself. Attention abroad could benefit Yuigaoka, and prospective students *might* apply. Kanon takes up the school’s visibility in explaining her choice. Enrollment, Kanon’s agreement to teach and the number of future applicants remain open. At the end Margarete brings Kanon the cancellation news at the school gate. [E0216–0234, E0307–0313, G12 §§2.8–2.10, 7 R-2.]
 
 ### Kanon → Liella! @ S2E12
 
-- **State:** founding/integrative node preparing for physical departure.
-- **Behavior:** acknowledges that the current nine are constitutive, then asks the group not to end because she leaves; calls Liella! her `青春`; imagines gaining courage from their continued singing at Yuigaoka even at a distance.
-- **Relational function:** requests that attachment become portable rather than requiring co-presence.
-- **Confidence:** high.
+Kanon agrees that the Liella! they know consists of these nine. She also asks the others to keep singing at Yuigaoka if she leaves. Imagining them there will give **her** courage. This tells the others both what she wants from them and what their singing already does for her. Her subsequent proposal to win concerns what the nine can do together now. [E0324–0341, E0355–0360, E0374–0378.]
 
 ### Liella! → Kanon @ S2E12
 
-- **State:** group confronting possible founder departure.
-- **Initial reaction:** says Kanon-less Liella! is not Liella!, reflecting genuine constitutive attachment rather than strategic rhetoric.
-- **Revision:** accepts Kanon's continuity request and begins allocating future hopes/roles rather than dissolving.
-- **Support:** pushes Kanon toward departure preparation after the championship, converting verbal approval into action.
-- **Limitation:** no actual post-departure ensemble behavior occurs because the route is canceled.
-- **Confidence:** high for commitment; enacted continuity OPEN.
+Chisato voices the group’s answer about a Liella! without Kanon. After Kanon asks them to carry on, Chisato admits that she had expected the group might disband. That was her expectation. No vote to dissolve is shown. Chisato promises to continue, Kanon proposes winning Love Live!, and Natsumi specifies these nine. [E0324–0341, E0362–0378, G12 §2.11.]
+
+At the sendoff Natsumi asks how long Kanon is staying at school and points out that her departure is close. The same inquisitive voice carries from Natsumi’s visible change of subject into the question as the camera pans to Kanon. Mei remains at the left edge, her mouth closed. Natsumi is visible again on the follow-up, which also carries her printed name. Kanon hesitates. Sumire urges her to go home and prepare. Keke promises to work harder in Kanon’s place. Only once outside does Kanon remark that she has already packed. The friends help her leave that day. How eight would divide the work after a departure remains open. [E0529–0550, G12 §2.14.]
 
 ### Ren → Chisato @ S2E12
 
-- **State:** trusted peer/friend observing Chisato's difficult challenge of Kanon.
-- **Behavior:** validates that Chisato's words reached people, discloses her own pre-Yuigaoka relational isolation, and says she respects Chisato's capacity to confront someone she deeply values.
-- **Relational change:** explicitly reciprocates `親友` after Chisato names her that way.
-- **Confidence:** high.
+Ren leaves home to see Chisato. She tells her what she admires about speaking honestly to a loved one, even at the risk of a disagreement. Her account of the friendships she lacked before Yuigaoka gives 「わたくしもです」 weight. Ren offers companionship on an ordinary night and joins Chisato's practice. G12's viewing describes their movements beginning to match near 04:31–04:34.
 
 ### Chisato → Ren @ S2E12
 
-- **State:** fellow leader/member → explicitly named best friend.
-- **Behavior:** reassures Ren that she counts among Chisato's `親友` without dramatizing the label.
-- **Significance:** Chisato's relational ecology is not Kanon-exclusive even though Kanon remains uniquely historically central.
-- **Confidence:** high.
+Chisato admits she can hardly imagine daily life without Kanon. In the same exchange she tells Ren that she, too, is a close friend. The inclusive 「も」 in 「恋ちゃんも 親友」 matters. The invitation to practice gives Ren an immediate place beside her. [G12 §2.4.]
 
 ### First-year cohort → Kanon / Liella! future @ S2E12
 
-- **State:** successors facing possible founder absence.
-- **Mei:** emphasizes they do not own Kanon's decision.
-- **Shiki:** makes the possible eight-member formation conceptually explicit.
-- **Kinako:** moves uncertainty into try-language.
-- **Natsumi:** redirects toward training and later imagines center.
-- **Current significance:** cohort identity now supports continuity work instead of only shared inferiority or self-removal.
-- **Confidence:** high.
+On the practice bench, Kinako sighs and Natsumi asks how the seniors are getting on. Mei responds that the juniors have no business deciding the matter for Kanon. The Japanese name tag and the native-resolution view of Natsumi speaking resolve that division. Mei questions the timing of the opportunity and also asks what right the first-years have to tell Kanon what to do. Shiki names the prospect of eight. Natsumi calls the break over, giving the juniors a decision they can act on. Kinako draws on an earlier gift of encouragement from Kanon when she says she will try. Her answer is broader than a bid for center. In the night-school exchange, Kinako affirms the statements from Keke, Sumire and Ren. Mei adds 「私も」, Shiki says “Me too” in English, and Natsumi follows. The owner's direct playback establishes this order. Aligned NHK E cues 220–221 place the replies around BD 11:33–11:37 and group them without individual names. A later “Me too” follows a different remark from Mei at 13:34.20. G12 attributes that reply to Shiki as well. [G12 §§2.5, 2.11, 5.1.]
+
+### Mei and Ren at the piano @ S2E12
+
+Mei sits beside Ren at the grand piano during the school’s preparations. Ren completed a piece in S2E08. In S2E10 the two shared manuscript work and Mei reported completion. This time the piano casing hides both sets of hands. The melody and rolling accompaniment continue across the science club’s board and supporters’ messages. Neither the division of notes nor authorship of the national work can be recovered from this view. Later, when Ren looks toward a portrait by another piano, the sound has already carried over from the exercise montage. [E0414, E0426, NS0377–0379, NS0404–0405.]
+
+### Chisato → Shiki and Shiki → Chisato @ S2E12
+
+Shiki gives everyone credit for working hard. Chisato catches the change in her and asks, 「もしかして四季ちゃんも？」. The unfinished question lets the others understand what she thinks she sees. Shiki insists that the moisture is sweat. A brief catch, a clipped denial and a beat of space before the explanation make her answer funny and leave room for feeling. [E0521–0523, NS0629–0630.]
 
 ### Natsumi → Liella! @ S2E12
 
-- **State:** ninth member with durable school-idol aspiration.
-- **Behavior:** imagines a future center role and privately experiences the championship as `初めての１等賞`.
-- **Relation meaning:** Liella! is now a site of personally meaningful achievement beyond content/business opportunity.
-- **Confidence:** high.
+Natsumi can imagine herself at center and jokes about money backstage. After the championship she can boast that victory was only natural with her there and still mark what finishing first for the first time means to her. Natsumi says 「初めての１等賞」 more softly. Sumire hears and asks about it. Natsumi immediately brushes off the question. The shift in whom she addresses gives the remark a personal significance the public boast only partly captures. This win supplies no test of her earlier rules about filming, consent or money. [G12 §2.14, NS0623–0626.]
 
 ### Sumire → Liella! @ S2E12
 
-- **State:** founding member whose original recognition wound centered consequential selection.
-- **Behavior:** admits she expected national competition might mark dissolution but now cannot stop; retains center rivalry.
-- **Relation meaning:** ongoing membership is desired independently of holding center, while ambition remains alive.
-- **Confidence:** high.
+「いてほしいし いてほしくない」 lets Sumire register two wishes to Keke in their room. She values Kanon's presence and understands why Kanon might take the opportunity. At the meeting Ren urges them to win Love Live!, then Sumire urges Kanon to take the next step toward her dream. In a single shot the turn moves from Ren to Sumire and then to Keke, whose next sentence makes Kanon’s dream everyone’s concern. NHK E cue 225 places the two encouragements together at BD 11:49.194–11:54.666. Later Sumire answers Natsumi's center ambition with her own claim to compete, 「私も センター争いなら負けないわよ！」. She also works beside Keke on the costume design and notices Natsumi's remark after the win. The earlier reading had assigned 「やめられなくなっちゃったよ」 to Sumire and used it to conclude that her earlier desire for recognition had been settled. Chisato speaks that line. Her green captions, Kanon's 「ちぃちゃん」 and the pictures of the pair agree. Sumire's belonging and ambition can be seen together here. How she would respond if another member won a future center contest remains open. [E0362–0369, NS0297–0303, NS0365–0369, NS0623–0626, G12 §2.11.]
 
 ### Keke → Kanon @ S2E12
 
-- **State:** founding partner whose own school-idol project has long been person-specific.
-- **Behavior:** frames Kanon's dream as something everyone can support and later prepares to compensate for Kanon's absence rather than trying to invalidate the route.
-- **Relation meaning:** attachment can support physical separation even when separation is painful.
-- **Confidence:** high.
+Keke understands Chisato's wish in light of the two friends' history. She calls Kanon's dream everyone's dream, reaches the national stage she has wanted to stand on, and promises to work harder in Kanon's place. Her sendoff gives practical force to her earlier words. A possible resonance with her own circumstances is an interpretation. Her family's decision about Shanghai remains open. [G12 §§2.3, 2.11, 2.13–2.14, 7 R-3.]
 
 ### Yuigaoka community → Liella! @ S2E12
 
-- **State:** school/community as active co-producer of national run.
-- **Behavior:** students rapidly create support materials, cheer, and offer further help.
-- **System implication:** institutional achievement remains distributed; Liella!'s championship is not isolated private-club labor.
-- **Confidence:** high.
+Kinako describes the warmth she receives from supporters at practice. Kokono credits the school for practical help with the costumes. Yae offers further help. Keke's turquoise pencil and the design on the shared desk connect her drawing to the garment, while Sumire works beside her with a pink implement. The board, wishes on the laptop and Nanami's rally at the venue show several ways to support the nine. A promise to attend gives a prospective spectator a voice. It leaves voting and the exact division of construction labor open. Ren later holds an open locket as she credits everyone’s efforts for the growth of the school her mother founded. The picture travels from the portrait to her face, giving the achievement a family history. [NS0365–0369, NS0631–0632, G12 §§2.12–2.14.]
 
 ### Sunny Passion → Liella! @ S2E12
 
-- **State:** former national champions/rivals now audience supporters.
-- **Behavior:** watch the national final; one acknowledges the stage now feels distant, the other redirects toward full support for Liella!.
-- **Relation meaning:** prior rivalry converts into supportive spectatorship without erasing competitive history.
-- **Confidence:** high.
+Mao describes how far away the stage feels. Yuna offers her a penlight. Yuna initially holds two, then each holds one. They choose to cheer together. The gesture gives them something they can do for their former opponents while allowing Mao's sense of loss to stand. The offer and its acceptance come after the competitive result. How the rivals would share sensitive information while both still faced elimination remains open. The Shibuya family attends. Margarete appears separately as a spectator. What she thought of the performance remains open. [16:30–16:46, NS0436–0443, G12 §2.13.]
+
+### Kanon → Yuigaoka’s chairwoman @ S2E12
+
+Kanon tells the chairwoman she wants to make the world happy through song. She puts her friends’ encouragement, her hopes for her own growth and what she might contribute to the school in the same account. The chairwoman’s 「いってらっしゃい」 sends her on her way. Neither speaks on behalf of the Viennese academy. [E0416–0425.]
 
 ### Vienna institution → Kanon @ S2E12
 
-- **State:** institution previously offering a fully supported study route.
-- **Outcome:** after Kanon formally accepts and prepares to leave, the route is canceled externally; a German letter reaches the family and Wien also knows the cancellation.
-- **Hard boundary:** **cause/motive are not established in S2E12**. Record only the state transition offered → accepted → canceled before enactment.
-- **Confidence:** high for outcome; zero admissible confidence for cause.
+Kanon gives her decision to Yuigaoka's chairwoman. Later, Margarete reports the cancellation at the school gate. At the Shibuya home an academy envelope is addressed to Kanon. Her mother says she cannot read German, and Aria calls for their father. These scenes establish the intended route, Kanon's preparation and an interruption she learns about from Margarete. The contents of the envelope, who made the decision and why remain open. [G12 §§2.12, 2.15, 8.]
+
+### Ending images of giving @ S2E12
+
+At the dessert table Kanon offers a bite to Chisato and Sumire to Keke. The ending gives two pairs who have just had difficult conversations an ordinary way to look after one another. These are gestures in the ending sequence. Their placement supplies no date for a reunion after the news at the gate. [NS0710–0714.]
 
 ### Nine-member relational endpoint @ S2E12
 
-> **S2E12 converts Season 2's access problem into a continuity problem. Chisato challenges Kanon's route strongly enough to force re-examination without taking ownership of the answer; Kanon then independently chooses Vienna, while Liella! learns to hold two propositions at once: the current nine are constitutive, and the project should continue after one member leaves. The national championship proves that the inclusive nine-member architecture is competitively viable, but the episode deliberately withholds the actual post-Kanon test by canceling the route externally. The frozen relational endpoint is therefore not “Kanon stays” or “Kanon leaves”; it is that the group and Kanon had genuinely authored separation and continuity before an institution blocked enactment.**
+Kanon leads the clubroom call, and the others answer together. Nine V-signs surround a space on the floor. The signs rise with the group response, making this a commitment they can act on now (E0382–0385, NS0319–0320).
 
-
+The group earns a national championship with its present nine. Before they win, Chisato promises Kanon that Liella! will continue. Kanon can picture her friends still singing and draw courage from it. Chisato can imagine continuing even though she once expected nationals might be the end. The title reaches the public on street displays and appears on the school’s trophy. Keke announces it again in the clubroom, the eight answer and Sumire points out how often they have already celebrated (E0502–0505). The trophy settles what these nine achieved together. The question of how eight would live up to the promise survives the season.
 
 ---
 
