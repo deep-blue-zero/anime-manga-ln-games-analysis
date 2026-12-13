@@ -25,7 +25,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`fx-fighter-kurumi-chan`](characters/index/fx-fighter-kurumi-chan.md) | 8 |
 | [`genocidal-organ`](characters/index/genocidal-organ.md) | 2 |
 | [`genshin-impact`](characters/index/genshin-impact.md) | 1 |
-| [`girls-band-cry`](characters/index/girls-band-cry.md) | 5 |
+| [`girls-band-cry`](characters/index/girls-band-cry.md) | 16 |
 | [`harmony`](characters/index/harmony.md) | 6 |
 | [`idoly-pride`](characters/index/idoly-pride.md) | 22 |
 | [`kamakura-sho`](characters/index/kamakura-sho.md) | 2 |
@@ -127,6 +127,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Augusta](characters/index/wuthering-waves.md#augusta) | Wuthering Waves game | `wuthering-waves:augusta@game` | — |
 | [Aulip](characters/index/konosuba.md#aulip) | Original light-novel continuity, scoped current monograph | `konosuba:aulip@original-light-novel` | アウリープ |
 | [Awa Subaru](characters/index/girls-band-cry.md#awa-subaru) | Girls Band Cry television anime | `girls-band-cry:awa-subaru@television-anime` | — |
+| [Awa Tendo](characters/index/girls-band-cry.md#awa-tendo) | Girls Band Cry television anime | `girls-band-cry:awa-tendo@television-anime` | — |
 | [Ayame](characters/index/blue-archive.md#ayame) | Blue Archive game | `blue-archive:ayame@game` | — |
 | [Ayane](characters/index/blue-archive.md#ayane) | Blue Archive game | `blue-archive:ayane@game` | — |
 | [Ayano Mitsuki](characters/index/makeine.md#ayano-mitsuki) | Makeine light novel | `makeine:ayano-mitsuki@light-novel` | 綾野 光希 |
@@ -275,6 +276,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hayama Akira](characters/index/shokugeki-no-soma.md#hayama-akira) | Shokugeki no Soma manga | `shokugeki-no-soma:hayama-akira@manga` | — |
 | [Hayami Kanade](characters/index/the-idolmaster.md#hayami-kanade) | Cinderella Girls mobile games | `the-idolmaster:hayami-kanade@cinderella-girls-mobile-games` | — |
 | [Hayasaka Mei](characters/index/idoly-pride.md#hayasaka-mei) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:hayasaka-mei@v2-cross-media` | — |
+| [Hayashi](characters/index/girls-band-cry.md#hayashi) | Girls Band Cry television anime | `girls-band-cry:hayashi@television-anime` | — |
 | [Hazuki Ren](characters/index/love-live-superstar.md#hazuki-ren) | Love Live! Superstar!! television anime | `love-live-superstar:hazuki-ren@television-anime` | 葉月恋 |
 | [Heanna Sumire](characters/index/love-live-superstar.md#heanna-sumire) | Love Live! Superstar!! television anime | `love-live-superstar:heanna-sumire@television-anime` | 平安名すみれ |
 | [Heidel](characters/index/konosuba.md#heidel) | Original light-novel continuity, scoped cohort monograph | `konosuba:heidel@original-light-novel` | — |
@@ -286,6 +288,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Himesaki Rinami](characters/index/the-idolmaster.md#himesaki-rinami) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:himesaki-rinami@mobile-game-phase-3-core` | 姫崎莉波 |
 | [Himiko Toga](characters/index/my-hero-academia.md#himiko-toga) | My Hero Academia manga | `my-hero-academia:himiko-toga@manga` | — |
 | [Hina](characters/index/blue-archive.md#hina) | Blue Archive game | `blue-archive:hina@game` | — |
+| [Hina](characters/index/girls-band-cry.md#hina) | Girls Band Cry television anime | `girls-band-cry:hina@television-anime` | — |
 | [Hinami](characters/index/tomozaki.md#hinami) | Bottom-Tier Character Tomozaki light novel | `tomozaki:hinami@light-novel` | — |
 | [Hinami Haruka](characters/index/tomozaki.md#hinami-haruka) | Bottom-Tier Character Tomozaki light novel | `tomozaki:hinami-haruka@light-novel` | 日南遥 |
 | [Hinami Nagisa](characters/index/tomozaki.md#hinami-nagisa) | Bottom-Tier Character Tomozaki light novel | `tomozaki:hinami-nagisa@light-novel` | 日南渚 |
@@ -321,7 +324,10 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Inuyama Aoi](characters/index/yuru-camp.md#inuyama-aoi) | Japanese manga | `yuru-camp:inuyama-aoi@manga` | 犬山あおい |
 | [Iris](characters/index/konosuba.md#iris) | Original light-novel continuity, accepted Iris cohort 01 | `konosuba:iris@original-light-novel` | アイリス; イリス |
 | [Isaac Walker](characters/index/silent-witch.md#isaac-walker) | Silent Witch Japanese light novels | `silent-witch:isaac-walker@light-novel` | アイザック・ウォーカー; Felix Arc Ridill; Ike; フェリクス・アーク・リディル |
+| [Iseri Muneo](characters/index/girls-band-cry.md#iseri-muneo) | Girls Band Cry television anime | `girls-band-cry:iseri-muneo@television-anime` | — |
 | [Iseri Nina](characters/index/girls-band-cry.md#iseri-nina) | Girls Band Cry television anime | `girls-band-cry:iseri-nina@television-anime` | — |
+| [Iseri Suzune](characters/index/girls-band-cry.md#iseri-suzune) | Girls Band Cry television anime | `girls-band-cry:iseri-suzune@television-anime` | — |
+| [Iseri Yasue](characters/index/girls-band-cry.md#iseri-yasue) | Girls Band Cry television anime | `girls-band-cry:iseri-yasue@television-anime` | — |
 | [Ito Momiji](characters/index/shine-post.md#ito-momiji) | SHINE POST television anime | `shine-post:ito-momiji@television-anime` | — |
 | [Itsuki Hashima](characters/index/a-sisters-all-you-need.md#itsuki-hashima) | A Sister's All You Need original light novels through Volume 14 | `a-sisters-all-you-need:itsuki-hashima@original-light-novels` | 羽島伊月 |
 | [Itō](characters/index/lycoris-recoil.md#ito) | Lycoris Recoil novels (Asaura) | `lycoris-recoil:ito@novels` | 伊藤 |
@@ -404,6 +410,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kusunoki](characters/index/three-days-of-happiness.md#kusunoki) | Three Days of Happiness original novel | `three-days-of-happiness:kusunoki@original-novel` | クスノキ |
 | [Kyara](characters/index/shiboyugi.md#kyara) | Japanese light-novel continuity | `shiboyugi:kyara@light-novel` | 伽羅 |
 | [Kyoichi Otomo](characters/index/cornered-mouse.md#kyoichi-otomo) | Japanese manga continuity | `cornered-mouse:kyoichi-otomo@manga` | 大伴恭一 |
+| [Kyoko](characters/index/girls-band-cry.md#kyoko) | Girls Band Cry television anime | `girls-band-cry:kyoko@television-anime` | — |
 | [Kyouka](characters/index/maebashi-witches.md#kyouka) | Maebashi Witches anime | `maebashi-witches:kyouka@anime` | — |
 | [Kōenji Rokusuke](characters/index/classroom-of-the-elite.md#koenji-rokusuke) | Classroom of the Elite original light novels through Year 2 | `classroom-of-the-elite:koenji-rokusuke@original-light-novels-through-year-2` | — |
 | [Kōgami Shinya](characters/index/psycho-pass.md#kogami-shinya) | Psycho-Pass anime | `psycho-pass:kogami-shinya@anime` | 狡噛慎也 |
@@ -470,12 +477,14 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Mikoshiba Mai](characters/index/watayuri.md#mikoshiba-mai) | Japanese manga | `watayuri:mikoshiba-mai@manga` | Koshiba Mai; 小柴舞 |
 | [Mimi](characters/index/re-zero.md#mimi) | Re:Zero main light novel | `re-zero:mimi@light-novel` | ミミ |
 | [Mimimi](characters/index/tomozaki.md#mimimi) | Bottom-Tier Character Tomozaki light novel | `tomozaki:mimimi@light-novel` | Nanami Minami; 七海みなみ |
+| [Mine](characters/index/girls-band-cry.md#mine) | Girls Band Cry television anime | `girls-band-cry:mine@television-anime` | — |
 | [Mini Yaemori](characters/index/rent-a-girlfriend.md#mini-yaemori) | Main manga continuity | `rent-a-girlfriend:mini-yaemori@manga` | — |
 | [Minori](characters/index/project-sekai.md#minori) | Project SEKAI game — MORE MORE JUMP! | `project-sekai:minori@game` | — |
 | [Mio Komatsu](characters/index/shuukura.md#mio-komatsu) | Original Japanese light-novel continuity and author supplements | `shuukura:mio-komatsu@original-light-novel` | 小松澪; Komatsu Mio |
 | [Misaki Nagisa](characters/index/chiramune.md#misaki-nagisa) | Chiramune light novel | `chiramune:misaki-nagisa@light-novel` | — |
 | [Misao](characters/index/peach-girl.md#aki-misao) | Japanese manga | `peach-girl:aki-misao@manga` | 安芸操; 操ちゃん; Aki Misao |
 | [Mitsurugi Kyouya](characters/index/konosuba.md#mitsurugi-kyouya) | Original light-novel continuity, scoped current monograph | `konosuba:mitsurugi-kyouya@original-light-novel` | ミツルギ・キョウヤ; 御剣響夜 |
+| [Miura Shiomi](characters/index/girls-band-cry.md#miura-shiomi) | Girls Band Cry television anime | `girls-band-cry:miura-shiomi@television-anime` | — |
 | [Miyagi](characters/index/three-days-of-happiness.md#miyagi) | Three Days of Happiness original novel | `three-days-of-happiness:miyagi@original-novel` | ミヤギ |
 | [Miyako](characters/index/blue-archive.md#miyako) | Blue Archive game | `blue-archive:miyako@game` | — |
 | [Miyu](characters/index/blue-archive.md#miyu) | Blue Archive game | `blue-archive:miyu@game` | — |
@@ -502,11 +511,13 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Nagumo Miyabi](characters/index/classroom-of-the-elite.md#nagumo-miyabi) | Classroom of the Elite original light novels through Year 2 | `classroom-of-the-elite:nagumo-miyabi@original-light-novels-through-year-2` | — |
 | [Nakahara Mizuki](characters/index/lycoris-recoil.md#nakahara-mizuki) | Lycoris Recoil television anime | `lycoris-recoil:nakahara-mizuki@television-anime` | — |
 | [Nakamura Shuji](characters/index/tomozaki.md#nakamura-shuji) | Bottom-Tier Character Tomozaki light novel | `tomozaki:nakamura-shuji@light-novel` | 中村修二 |
+| [Nakata](characters/index/girls-band-cry.md#nakata) | Girls Band Cry television anime | `girls-band-cry:nakata@television-anime` | — |
 | [Nakiri Alice](characters/index/shokugeki-no-soma.md#nakiri-alice) | Shokugeki no Soma manga | `shokugeki-no-soma:nakiri-alice@manga` | — |
 | [Nakiri Azami](characters/index/shokugeki-no-soma.md#nakiri-azami) | Shokugeki no Soma manga | `shokugeki-no-soma:nakiri-azami@manga` | — |
 | [Nakiri Erina](characters/index/shokugeki-no-soma.md#nakiri-erina) | Shokugeki no Soma manga | `shokugeki-no-soma:nakiri-erina@manga` | — |
 | [Nakiri Mana](characters/index/shokugeki-no-soma.md#nakiri-mana) | Shokugeki no Soma manga | `shokugeki-no-soma:nakiri-mana@manga` | — |
 | [Nakiri Senzaemon](characters/index/shokugeki-no-soma.md#nakiri-senzaemon) | Shokugeki no Soma manga | `shokugeki-no-soma:nakiri-senzaemon@manga` | — |
+| [Nana](characters/index/girls-band-cry.md#nana) | Girls Band Cry television anime | `girls-band-cry:nana@television-anime` | — |
 | [Nanahoshi Shizuka](characters/index/mushoku-tensei.md#nanahoshi) | Japanese light-novel continuity | `mushoku-tensei:nanahoshi@light-novel` | — |
 | [Nanami](characters/index/shine-post.md#nanami) | SHINE POST television anime | `shine-post:nanami@television-anime` | 兎塚七海 |
 | [Narita Top Road](characters/index/uma-musume.md#narita-top-road) | Road to the Top Blu-ray theatrical film | `uma-musume:narita-top-road@road-to-the-top-film` | ナリタトップロード; トップロード |
