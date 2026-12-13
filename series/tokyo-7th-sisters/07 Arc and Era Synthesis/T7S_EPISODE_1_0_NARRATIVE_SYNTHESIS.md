@@ -4,7 +4,7 @@ artifact_id: T7S_EPISODE_1_0_NARRATIVE_SYNTHESIS
 artifact_type: arc_era_narrative_synthesis
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.0"
+version: "1.1"
 status: canonical
 scope: "Native Main family layer 200030 / EPISODE 1.0"
 block_ids:
@@ -36,7 +36,7 @@ retrospective_annotations: true
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
 created: 2026-09-10
-last_updated: 2026-09-10
+last_updated: 2026-12-13
 ---
 
 # Tokyo 7th Sisters — Episode 1.0 narrative synthesis
@@ -49,13 +49,13 @@ EPISODE 1.0 is a complete bounded formation story. It begins after Seven Sisters
 
 That achievement is ethically unstable. Coney—canonically spelled **Coney Rokusaki**, while literal Japanese dialogue uses `六咲コニー`—repeatedly perceives hidden or unarticulated possibility with extraordinary accuracy. She also converts perception into assumed authority through deception, surveillance, forced performance, hidden recording, rigged selection, public streaming, costume pressure, and wager logic. The Player alternates between resistance and participation. Peers gradually develop a vocabulary of boundaries and practical care, but Episode 1.0 never shows a durable procedure capable of constraining managerial overreach. The group becomes more capable faster than it becomes governable.
 
-This synthesis integrates the eleven bounded readings and their reconciled causal/entity/claim ledgers. It does not replace their episode-level reconstruction. The admitted unit contains exactly 91 Main episodes, 4,285 primary pages/logs, 4,068 text records, 217 command-only pages, 2,968 native voice references, and eleven authored choice groups with every branch retained. Static visual composites were reconstructed for selected characters at verified native face offsets. Representative voice files were resolved and byte-verified but not listened to. Nearly every recruitment performance is elided; no technical singing, choreography, acoustic affect, or music claim is load-bearing here.
+This synthesis integrates the eleven bounded readings and their reconciled causal/entity/claim ledgers. It does not replace their episode-level reconstruction. The admitted unit contains exactly 91 Main episodes, 4,285 primary pages/logs, 4,068 text records, 217 command-only pages, 2,968 native voice references, and eleven authored choice groups with every branch retained. Static visual composites were reconstructed for selected characters at verified native face offsets. At first publication the representative voices had been matched and verified by hash alone. For the subsequent listening scope see the [prologue audit](../09%20Audits%20and%20Manifests/T7S_B0001_FIDELITY_AUDIT.md) and the [calibration](../09%20Audits%20and%20Manifests/T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md). Nearly every recruitment performance is elided; no technical singing, choreography, acoustic affect, or music claim is load-bearing here.
 
 ## 1. Causal reconstruction
 
 ### 1.1 The opening converts succession from replication into responsibility
 
-The opening presents Seven Sisters' last live as monumental, then relocates the Player to an ordinary, underused HakoSta two years later. The first manager reports an idol ice age, appoints the Player as successor without prior consent, introduces Coney, transfers a supposedly special HoloCom, and leaves. The Player initially insists that a second Seven Sisters cannot be made. Coney agrees with the impossibility of copying them and redirects the task toward an idol form that belongs to the present. His acceptance is therefore not confidence that the old summit can be reproduced; it is willingness to work without that guarantee. [`EV-B0001-001`–`006`; `CL-B0001-001`–`008`]
+The Player has been replaying Seven Sisters' last live at an underused HakoSta. The first manager dates the dissolution two years back. He reports an idol ice age, appoints the Player as successor without prior consent, introduces Coney as the new head's support, transfers a supposedly special HoloCom and leaves. The Player insists that a second Seven Sisters cannot be made. Coney agrees and proposes an idol form that belongs to the present. He reconsiders before the menu. One answer affirms abundant love if love is all she means. On the other path an admission of doubt leads to a promise to try and a personal pledge of help. Both paths give them a joint answer to the first manager. Coney's final invitation to scout receives no answer here. [`EV-B0001-001`–`006`, `CL-B0001-001`–`013`]
 
 This distinction becomes the line's regulating principle. The old unit remains an origin, aspiration, memory, and concealed personal history. It is never a production template that can simply be reapplied.
 
@@ -184,7 +184,7 @@ By the final scene, Nanasta has twelve current performers and greater practical 
 | Presented Coney is Nicole | Explicitly confirmed for the narrative audience by Mana's `ニコちゃん` address | Player remains ignorant; literal labels/denials and machine routing remain unchanged |
 | Alessandra seeks Nicole | Alessandra and audience know; she states it privately before meeting managers | Coney/Player do not acquire the target; Alessandra's recognition of Coney remains unresolved |
 | Coney once knew a girl called prince | Coney states the memory | B0011's generic “prince” friend wording supplies no named referent; `PRED-0006` remains open |
-| Inherited HoloCom is special | First manager attributes special contents | Later HoloCom functions do not establish prop identity or special contents |
+| Inherited HoloCom is special | First manager calls the device special and hints that the inside matters | Later HoloCom functions do not establish prop identity or special contents |
 | Unidentified tofu customer has public significance | Player has familiarity; Coney makes an autograph remark | Name, role, and later relevance remain unknown |
 | Shinju wants idol work | She rejects abstract/solo work, then reports qualified togetherness enjoyment; one branch confirms entry | No categorical dream, abandonment of accounting, or stable work preference follows |
 
@@ -214,7 +214,7 @@ Coney explicitly says the opposite, and the institutional ledger agrees. Members
 
 Ten bounded visual reviews plus the B0011 sister review reconstruct selected exact body/face states across the formation line. They support continuity of presentation, alternate costumes, and bounded expression differences. They do not establish full runtime blocking, transitions, timing, camera behavior, continuous movement, outfit authorship, or performed emotion. The Alessandra crying page is a specific caution: the dialogue clearly records sobbing, while the static selected face does not independently show obvious tears.
 
-Eleven performed-voice/music review records remain queued. Exact representative files and relation rows were recovered and byte-verified, and the native source contains 2,968 voice references. None was listened to in scene context. Textual register claims—Hime's downtown `オレ`, Sumire's `イミワカ`, Sui's `ボク`, Shizuka's formality/play, Alessandra's transnational phrasing, and Shinju's precision—are therefore linguistic, not acoustic. No seiyuu-performance, accent, singing, crying delivery, music-affect, or mix claim is admitted.
+The original eleven review records document what remained unheard at closeout. The [prologue audit](../09%20Audits%20and%20Manifests/T7S_B0001_FIDELITY_AUDIT.md) has since checked all 101 assigned dialogue placements in B0001. The [calibration](../09%20Audits%20and%20Manifests/T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md) also checked specific turns in B0008 and B0009. The arc contains 2,968 voice references. These local checks cannot settle an arc-wide question about delivery. Read Hime's downtown `オレ`, Sumire's `イミワカ`, Sui's `ボク`, Shizuka's formality and play, Alessandra's transnational phrasing and Shinju's precision as observations of language. The singing, music and mix remain unassessed here.
 
 ## 7. Closeout state and continuing obligations
 

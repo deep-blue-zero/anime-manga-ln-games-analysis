@@ -2221,124 +2221,151 @@ The state boundary combines current Japanese text and native stills with attribu
 ---
 ## S2E12 boundary — revised route authorship, championship, prospective continuity, and canceled departure
 
+**Evidence** — The Japanese captions, sampled pictures and coordinator’s closer views establish different details from the earlier whole-episode Gemini account (G12), the owner’s playback of the first replies and a later reviewer’s listening to selected passages on the Japanese track. The coordinator also listened to selected passages after reading the earlier accounts. The family and paired encouragement speakers were identified from pictures and captions. Measurements describe the mix. Individual tracks, actions outside the frame and institutional decisions require their own evidence.
+
 ### Shibuya Kanon @ S2E12
 
-- **Opening choice state:** enters the episode having deliberately refused the Vienna offer. When Chisato challenges the refusal, Kanon does not retreat into incapacity language; she answers `でも 決めたのは私` and identifies Yuigaoka as the route she chose.
-- **Fear differentiation:** in the later conversation with Wien, Kanon names a factor not fully explicit at S2E11: `そんな大切な場所と 仲間を失ってしまうのが 正直 怖いんだ`. This **REVISES but does not invalidate** the earlier refusal. Yuigaoka remains positively valuable, while separation fear is now recognized as part of the decision architecture.
-- **Reconsideration process:** Kanon receives multiple non-identical inputs without any one source taking final ownership: Chisato's direct counter-preference, her mother's non-coercive support, Aria's reminder of the rare opportunity, Wien's candid account of both Vienna and her own instrumental stake, and a later group discussion.
-- **Re-authored decision:** before the group assembly, Kanon says `ここに来る前に決めてきた` and `留学… しようと思う`. She names her own reasons: represent Yuigaoka, make the school better known, grow further, and `挑戦してみる`. This is **not** modeled as self-sacrifice for Wien.
-- **Formal commitment:** at the headmistress meeting, Kanon confirms the decision and reframes the childhood aspiration in present language: `歌で世界を幸せにしたい` and a determination to make her song ring through the world. She acknowledges that others pushed her forward but still owns the decision.
-- **Competition state:** participates in the national final with all nine, treats the stage as `私たちの全て`, and accepts the national championship without `たまたま`, self-negation, or technical deference that invalidates the result.
-- **Liella! continuity state:** explicitly says current Liella! is these nine—`一人でも欠けたら` / `この９人で｢Liella！｣`—while simultaneously asking the others to keep Liella! going after her departure. Her current model therefore separates **synchronic formation identity** from **diachronic project continuity**.
-- **Final institutional state:** the intended Vienna route is canceled externally before departure. S2E12 establishes that the cancellation exists and that a German letter has arrived; its cause is **OPEN**. The cancellation must never be used to rewrite the immediately prior fact that Kanon genuinely chose Vienna.
-- **Transition from S2E11:** authored refusal → fear made explicit → renewed deliberation → authored Vienna choice → externally blocked route. **REVISE / STRENGTHEN self-authorship as temporally revisable.**
-- **Confidence:** high for the full S2E12 sequence; cancellation cause OPEN.
+- **Kanon chose Yuigaoka in her completed S2E11 answer.** She enters S2E12 having deliberately refused Vienna. When Chisato challenges the refusal, Kanon defends her authority to decide. At E0031 she says `でも 決めたのは私` and starts `私は この学校に…！`. The clause breaks off. She makes no claim of incapacity.
+- **She names the fear of separation.** With Margarete at the café, Kanon admits `そんな大切な場所と 仲間を失ってしまうのが 正直 怖いんだ`. This **REVISES** the account of her earlier refusal. Kanon values Yuigaoka, her friends and their time together, and she fears losing them. The relative weight of those reasons remains unknown.
+- **Kanon hears different reasons to reconsider.** Chisato speaks for what she wants. Kanon’s mother acknowledges her own worry and supports either choice. Aria recalls Kanon’s wish to make her singing reach the world (E0191/L00209). In the coordinator’s successive samples of the two-shot, Aria’s mouth closes and Mother articulates the following observation about the rarity of the opportunity (E0192–0193/L00210–00211), continuing into `お母さんなら`. The attribution rests on articulation and caption order. Margarete shares information and discloses her own stake. Each contribution can influence Kanon while the decision stays hers.
+- **The two phone scenes show different actions.** At 05:30.831 (NS0123), Kanon’s screen shows Chisato’s contact `ちぃちゃん`, a cursor and an empty compose field. Hesitation is plausible. Later samples show Kanon’s carrier bag. The pictures establish no sent message, deleted draft or inability to type. Chisato later sends `かのんちゃん` and `今から学校／来られる？？` (NS0218–0219). G12 first identified the second bubble, which the coordinator verified at 09:18–09:20. The Japanese-track reviewer hears two similar brief alerts over softer continuing music, around 09:15 before the phone is visible and around 09:19 with the second bubble. The order is clear, the exact offset from the pictures unknown. Chisato asks Kanon to come to school now without specifying the answer she wants.
+- **Kanon decides before she arrives.** At school she says `ここに来る前に決めてきた` and `留学… しようと思う` (E0307–0313/L00325–00331). She wants to represent Yuigaoka, make the school better known, grow and `挑戦してみる`. The request for Liella! to continue follows. A promise made afterward could not have been a prior condition of her choice. The Japanese-track reviewer hears quiet room sound, an intake and a faint sustained string- or pad-like layer before Kanon speaks. She alone makes the declaration. Piano-like notes join and the texture builds through her reasons. G12’s initial sustained sound and the historical Music ledger’s emphasis on piano can describe successive moments. Exact instrumentation and onset remain unknown.
+- **Kanon tells her own chairwoman** `歌で世界を幸せにしたい` (E0416–0425). She credits her friends’ encouragement and explains how her growth could benefit Liella! and Yuigaoka. The original episode reading describes her confirming her purpose at school. G12 uses stronger language of formal acceptance. The scene shows no academy acceptance, enrollment, teaching agreement or countersignature. The Japanese-track reviewer hears the chairwoman clearly over quiet room sound, followed by piano-led music and broader strings after the sendoff. The music continues through the later piano and portrait image. A possible very quiet earlier layer and any precise relation of cue or key remain uncertain.
+- **Kanon competes with all nine.** She calls the national stage `私たちの全て` and accepts the championship without dismissing it as `たまたま`, denying her contribution or deferring to a technically stronger rival in a way that cancels the result.
+- **The present nine and a future Liella! matter to her at once.** Kanon pairs `一人でも欠けたら` with `この９人で｢Liella！｣`. She asks the others to continue after she leaves (E0341) and explains how much courage imagining them singing would give her (E0355–0360).
+- **Margarete reports cancellation at the school gate.** She expects mail to have reached Kanon too. The cut to the house shows Mother, Aria and an academy envelope addressed to Kanon (NS0680–0681, 22:03.030). Mother cannot read German and Aria calls for their father. NS0682 at 22:06.742 cuts back to Kanon’s startled face. No translation follows. The exterior names a sender and recipient. The academy could have decided or conveyed a change originating elsewhere. The seal, full contents, decision-maker, reason and duration remain **OPEN**. The plan is blocked before departure. Kanon’s choice and Chisato’s promise stand. The Japanese-track reviewer follows the ending from its pickup through verses, a fuller chorus and the final decay into quiet.
+- **Transition from S2E11** — Kanon refuses, names her fear, reconsiders and chooses Vienna. The arrangement then falls through. **REVISE / STRENGTHEN** the account of Kanon’s ability to make and revise her own decisions.
+- **Confidence is high** in the order of events, wording and alert count, the course of the declaration and the distinction between gate and household. The listener followed the ending through the decay. The last perceptible sound, the exact onset of digital silence and the authority and cause behind cancellation remain unresolved.
 
 ### Arashi Chisato @ S2E12
 
-- **Relational challenge:** follows S2E11's `留学してほしい` with concrete reasons tied to Kanon's childhood aspiration, limited opportunity window, possible future regret, and the wish that Kanon's singing reach the wider world.
-- **Authority mode:** does not invoke `部長として` or claim formal jurisdiction over Kanon's future. The intervention is framed as personal care and epistemic challenge.
-- **Answer-verification:** at the later night-school meeting, Chisato says `かのんちゃんが考えて出した答え もう一度 確かめたくて`. This is stronger evidence that her goal is not simply to override the refusal but to test whether Kanon still endorses it after fuller reflection.
-- **Evaluation of Kanon:** calls Kanon Liella!'s `一番のスーパースター` and treats her ability to energize/give courage to others as `才能`. The valuation is relational/performance-based, not merely technical-vocal ranking.
-- **Outcome:** Kanon independently arrives having already decided to study abroad. In this episode-local instance, Chisato's intervention therefore **DOWNGRADES the paternalism interpretation and STRENGTHENS shared-agency/answer-verification**, while global paternalism risk remains OPEN for future contexts.
-- **Separation tolerance:** this is the strongest evidence yet that Chisato can advocate a path that removes Kanon physically from her despite deep attachment.
-- **Confidence:** high.
+- **Chisato wants Kanon to study abroad.** She follows S2E11’s `留学してほしい` with reasons tied to Kanon’s childhood aspiration, possible regret and the wish that Kanon’s singing reach the wider world. `今しかない` expresses Chisato’s sense of urgency. The episode shows no academy deadline.
+- **She speaks from shared history** and her sense of a rare opportunity. She claims no `部長として` authority. The Japanese-track reviewer hears Chisato’s higher, strained question interrupt Kanon. The coordinator later hears Kanon’s clause end on `に`, Chisato begin almost at once and close, irregular intakes precede the quieter appeal. Neither listener establishes simultaneous intelligible words or the first gasp’s owner. Interruption before friends and the prospect of collective regret can exert pressure alongside care. Chisato worries that she said too much. The reception of Kanon’s later decision cannot justify every part of the intervention.
+- **Chisato asks to hear Kanon’s answer again.** At school that night she says `かのんちゃんが考えて出した答え もう一度 確かめたくて`. She apologizes and also restates the answer she hopes for. Both acts matter when assessing how much room she gives Kanon.
+- **She calls Kanon Liella!’s** `一番のスーパースター`. Chisato sees `才能` in Kanon’s ability to energize others and give them courage. That appraisal extends beyond vocal technique.
+- **STRENGTHEN the evidence that Chisato checks an answer Kanon owns.** Kanon arrives with a decision she has already made. This weakens the claim that Chisato decides for her. Chisato never has to respond to a second refusal.
+- **Chisato voices the group’s answer** at E0324–0327, before Ren, Sumire and Keke encourage Kanon. After Kanon asks the group to continue, Chisato recalls `全国大会が終わったら ｢Liella！｣は解散かと思ってたのに` and says `やめられなくなっちゃったよ｡` (12:56.80–13:04.04, E0362–0364/L00380–00382, NS0297–0299). Green text, the pictured pair and Kanon’s `ちぃちゃん` identify Chisato. She describes her own changed expectation. There is no evidence of an eight-person vote to disband. Chisato answers the request with `分かった｡ 約束する！` (E0374/L00392). The lines formerly attributed to Sumire belong to Chisato.
+- **Ren visits Chisato on an evening off.** Chisato has been stretching. She admits she cannot imagine daily life without Kanon and tells Ren she too is a close friend. Ren reciprocates. `恋ちゃんも` leaves room for other close friends. The original episode reading already describes the visit. G12 adds the approach and matching practice movement. Neither establishes an exclusive friendship ranking.
+- **Chisato can advocate a separation she dreads.** This is the clearest evidence so far that she can support a path that takes Kanon physically away from her.
+- **Confidence is high.**
 
 ### Wien Margarete @ S2E12
 
-- **Self-building revision:** explicitly catches her own contradiction—`私ってば 口先ばっかり`—after previously insisting she would return to Vienna only by her own power.
-- **Pride versus dream:** says being brought back through Kanon honestly irritates her, but `自分の夢のためだから どんな方法でも 条件でも 私は かまわない`. Her independence doctrine is therefore a valued pride/identity constraint, not an absolute rule stronger than the dream.
-- **Transparency:** gives Kanon the institutional/family condition directly and later states her instrumental motive without false altruism: if Kanon goes, Wien can return; if Kanon does not, Wien will pursue the route independently.
-- **Advisory role:** tells Kanon that studying in Vienna could also benefit Yuigaoka through global attention and applicants, then immediately clarifies `勘違いしないでね｡ 私は ウィーンに戻れたら それでいいの`.
-- **Relation to Kanon:** rivalry now supports unusually candid self-disclosure and becomes a channel through which Kanon names separation fear. Wien is no longer modeled only as an antagonistic evaluator.
-- **Final state:** arrives at Kanon's home and states that the study-abroad plan has been canceled. She provides no admissible explanation for why.
-- **Transition:** **STRENGTHEN bounded self-building / accepted dependency; REVISE rival relationship toward candid instrumental interlocution.**
-- **Confidence:** high for stated motives/conditions; cancellation cause OPEN.
+- **Margarete catches her own contradiction.** After insisting she would return to Vienna by her own power, she acknowledges what she is willing to accept with `私ってば 口先ばっかり`.
+- **She still dislikes depending on Kanon.** Being brought back by Kanon irritates her, yet she says `自分の夢のためだから どんな方法でも 条件でも 私は かまわない`. Independence matters to her pride. Her dream can take priority.
+- **The conditions have different sources.** In the accepted E11 account (E244–295, E550–567), a reported victory condition concerned consideration of a recommended transfer. Separately, Margarete’s family permitted her to return with Kanon and instructed Margarete to learn from her. Pursuing an independent return was Margarete’s fallback if the broader arrangement failed. Her account leaves open which part of the arrangement might fail.
+- **She forecasts a benefit for Yuigaoka.** Margarete confidently predicts wider attention for the school if Kanon studies in Vienna. She qualifies the possibility of applicants with `かもしれない`, then adds `勘違いしないでね｡ 私は ウィーンに戻れたら それでいいの`. Being candid about her own interest leaves room for genuine regard.
+- **Rivalry now allows unusually candid exchange.** Margarete explains what she stands to gain. Kanon tells her about fearing separation. The conversation adds another role to Margarete’s earlier evaluations of Kanon.
+- **Margarete relays Chisato’s praise of Kanon.** She explains what she earlier told Chisato and reports the family’s instruction that she learn from Kanon (E0216–0234/L00234–00252). E12 establishes willingness to accept the arrangement. Permission to return, consideration of a transfer, an academy place, a completed return and Kanon’s consent to teach remain distinct.
+- **She enters Kanon’s home courteously and enjoys the hot takoyaki.** Kanon says she bought it. Kanon’s strained smile and the food offer an ordinary setting for a difficult exchange. G12 reports sounds of cooling and eating, then words continuing across the cut. The seller and any reheating remain unknown. These actions qualify a picture of constant antagonism without establishing purely altruistic motives.
+- **At the school gate she wears a Yuigaoka uniform.** The emblem and clothing give `見てのとおり` a visible referent. She tells Kanon the study-abroad plan is canceled. Neither her administrative status nor Liella! membership follows from the uniform. Academy mail appears later at Kanon’s house. The cancellation’s cause and decision-maker remain undisclosed.
+- **STRENGTHEN** the evidence that Margarete will accept some dependence while pursuing her own dream. **REVISE** the rival relationship to include frank talk about what each person stands to gain or lose.
+- **Confidence is high** in her stated motives and reported conditions. The cause of cancellation remains OPEN.
 
 ### Sakurakoji Kinako @ S2E12
 
-- **Separation response:** potential founder departure initially produces uncertainty rather than self-erasure: `できるかな…`.
-- **Action choice:** converts uncertainty into `きな子 やるっす！ やってみるっす！`, explicitly recalling that Kanon once pushed her to try.
-- **Succession state:** S2E01's access recipient has become someone willing to carry forward the project under founder absence even while admitting uncertainty.
-- **Competition:** remains in the nine-member national-final formation and becomes national champion; no burden-attribution recurrence follows victory.
-- **Open risk:** failure-triggered self-blame remains historically real and is not tested by a new adverse result here.
-- **Transition:** **STRENGTHEN anti-fatalistic try-language; PRESERVE burden vulnerability as trigger-dependent rather than current.**
-- **Confidence:** high.
+- **Kinako doubts she can manage without Kanon.** She asks `できるかな…` and stays involved.
+- **She chooses to try.** Kinako recalls that Kanon once pushed her to take a chance and declares `きな子 やるっす！ やってみるっす！`.
+- **Her role has changed since S2E01.** The student whom Kanon helped join is now willing to carry the group forward if Kanon leaves.
+- **She wins as one of the nine.** Kinako describes the warmth she receives from people who come to practice. She expresses no renewed fear of being a burden after victory.
+- **The earlier risk remains open.** Victory leaves unanswered whether Kinako would blame herself if she thought she had caused a setback.
+- **STRENGTHEN** Kinako’s willingness to try while uncertain. **PRESERVE** the risk of feeling like a burden under its earlier trigger.
+- **Confidence is high.**
 
 ### Yoneme Mei @ S2E12
 
-- **Cohort jurisdiction:** when first-years discuss Kanon's possible departure, Mei says `私らが どうこう言える話じゃないだろ`, distinguishing their emotional stake from ownership of Kanon's life decision.
-- **Succession state:** remains committed to practice and continuity rather than offering self-removal or treating founder absence as proof that the first-years are useless.
-- **Performance state:** remains a full member of the national-winning nine.
-- **Utility-conditioned belonging:** the S2E06 `｢Liella！｣の力になれないなら` vulnerability receives positive rather than adverse evidence; no uselessness trigger occurs, so the risk remains OPEN rather than resolved.
-- **Confidence:** high.
+- **Mei distinguishes a stake in the outcome from authority over it.** When the first-years discuss Kanon leaving, she says `私らが どうこう言える話じゃないだろ`. The choice belongs to Kanon.
+- **She stays involved in practice and plans for continuity.** She proposes neither withdrawing nor treating Kanon’s possible absence as proof that the first-years are useless.
+- **Mei performs as a full member of the national champions.**
+- **Her S2E06 concern remains OPEN.** The words `｢Liella！｣の力になれないなら` concern belonging when she feels unable to help. This campaign gives her a place to contribute. It leaves the adverse case untested.
+- **Confidence is high.**
 
 ### Wakana Shiki @ S2E12
 
-- **Continuity imagination:** explicitly verbalizes `８人の｢Liella！｣…`, showing willingness to model the post-Kanon formation even before it is comfortable.
-- **Championship reaction:** says `みんな 頑張った…`; when Chisato interprets visible emotion, Shiki replies `違う｡ これは汗｡` The laconic physical reclassification preserves her established low-exposure affective defense.
-- **Succession state:** remains in the national-winning nine; S2E10 choreography co-authorship remains historically established, but S2E12 does **not** establish that she co-authored the national-final choreography.
-- **Confidence:** high.
+- **Shiki gives a possible absence a number.** She says `８人の｢Liella！｣…`. No plan for how eight would operate follows from that thought.
+- **Shiki’s English replies have different witnesses.** In the first round of affirmations, the owner’s direct playback identifies Shiki saying “Me too.” after Mei’s `私も` and before Natsumi. At E0381 / NHK E258 around BD 13:34.20, G12 separately assigns a later “Me too.” after Mei’s excited remark to Shiki and describes Mei laughing underneath. The owner verified only the first occurrence.
+- **Shiki credits everyone’s effort.** The Japanese-track reviewer hears Chisato notice her, a catch and Shiki’s reply `違う｡ これは汗｡`. In a closer listening check the coordinator hears a break between `みんな` and `頑張った`, Chisato’s buoyant question, a quick breath and a clipped `違う` with an instrumental accent. The sound falls away during the pause, leaving `これは汗` almost bare. Pictured moisture allows an emotional reading alongside Shiki’s own explanation. The breath’s source and Shiki’s private intent remain uncertain.
+- **The two song cards distinguish production work from the students’ work.** The ending card at NS0711 and the insert card at NS0713–0714 name Liella! and give separate writing and arrangement credits. Neither assigns the national song or its choreography to particular students.
+- **Shiki wins as one of the nine.** Her S2E10 choreography credit stands. The national-final choreography remains unassigned in S2E12.
+- **Confidence is high.**
 
 ### Onitsuka Natsumi @ S2E12
 
-- **Future-role imagination:** immediately entertains the possibility of taking center after Kanon's departure. This indicates school-idol aspiration has become future-self projection, not merely current membership.
-- **Public victory mode:** responds to championship with self-promotional `ま 私がいれば 当然ですの｡`
-- **Private ranked meaning:** then quietly says `初めての １等賞…` and conceals the utterance when noticed. A first-place metric now carries private relational/personal meaning beyond monetization or attention.
-- **Method-risk state:** no new exploitative media incident occurs; older money/virality reflexes remain part of the model rather than erased.
-- **Transition:** **STRENGTHEN durable school-idol dream + REVISE numerical-value grammar toward private achievement meaning.**
-- **Confidence:** high.
+- **Natsumi asks the first full question at the bench.** G12 and the Japanese-track reviewer distinguish one clear sigh from Kinako (E0144) before the question. Both caption forms put Natsumi’s name, missing `塚`, below the sigh (E0145–0146). The coordinator’s closer pictures show Natsumi articulating while Kinako stays still. Those details correct the listener’s provisional attribution to Kinako. In a later listening check the coordinator hears a high instrumental note as the sigh falls away, a firmer question with a pause before `先輩たちは`, Mei’s lower answer (E0147–0148) and the matching emphatic `それは分かっていますの` from Natsumi (E0149). Faint background breaths remain uncounted. Natsumi ends the break and the juniors return to practice.
+- **Natsumi imagines taking center if Kanon leaves.** This gives her an ambition as a performer alongside her boast and money joke.
+- **She claims credit in public** with `ま 私がいれば 当然ですの｡`
+- **First place matters to Natsumi personally.** After the crisp boast, the Japanese-track reviewer hears a softer, less steady `初めての １等賞…` with a break inside the phrase. Sumire notices and Natsumi quickly restores `何でもないですの！`. G12 also describes the change in delivery. The original episode reading already records that someone heard her. The exchange offers no isolated voice level. Pride and the money joke persist. A brief written chuckle has no secure speaker.
+- **Her earlier media risks remain open.** No new exploitative media incident tests her reflexes around money and attention.
+- **STRENGTHEN** the evidence for a lasting school-idol dream. **REVISE** the meaning of ranking for Natsumi to include the personal significance of first place. Sumire hears that disclosure.
+- **Confidence is high.**
 
 ### Heanna Sumire @ S2E12
 
-- **Ambivalent attachment:** after Chisato's proposal, says `いてほしいし いてほしくない`, articulating the conflict between wanting Kanon present and not wanting her to lose a major route.
-- **Post-national future:** says she had assumed Liella! might dissolve after nationals, but `やめられなくなっちゃったよ`. Continued participation is now explicitly desired beyond the original bounded competition horizon.
-- **Recognition/center state:** immediately treats Natsumi's center suggestion as a contest she will not lose. Ambition remains intact inside belonging rather than functioning as a condition for belonging.
-- **Transition:** **STRENGTHEN recognition-wound revision and durable group attachment.**
-- **Confidence:** high.
+- **Sumire voices both wishes to Keke in their room.** After Chisato’s proposal, she says `いてほしいし いてほしくない`. Sumire wants Kanon close and wants her to have the opportunity. Keke’s Shanghai situation gives the exchange another possible resonance.
+- **She encourages Kanon directly.** After Ren urges a championship, Sumire says `それで 夢に向かって踏み出しなさい｡` (E0328–0329, NHK E225, shared BD caption bounds 11:49.194–11:54.666). The coordinator’s check of the captions and consecutive pictures identifies Ren, then Sumire, then Keke in the same composition. This establishes who speaks without assigning a new delivery or internal turn time. Sumire supports an option she also finds painful.
+- **Sumire has her own record of participation.** The expectation of dissolution and `やめられなくなっちゃったよ` belong to Chisato. They cannot establish Sumire’s attachment after the goal or a change in her sensitivity to recognition. Sumire answers the center challenge, works on designs with Keke, notices Natsumi and tells Kanon to go home and prepare (E0534). Natsumi asks the earlier question. The Japanese-track reviewer hears the same questioning voice while closer pictures keep Mei visible and closed-mouthed at the frame edge.
+- **Sumire imagines a future within Liella! in which she competes for center.** She answers Natsumi at E0369. How she would respond to losing remains open.
+- **PRESERVE** Sumire’s ambivalence and ambition. **STRENGTHEN** the evidence for her concrete encouragement and participation here. Her longer-term response to a loss of recognition remains untested.
+- **Confidence is high.**
 
 ### Tang Keke @ S2E12
 
-- **Kanon valuation:** treats Kanon's global opportunity as connected to Kanon's dream, but the group-level emotional response remains strongly attachment-centered.
-- **Shared-dream grammar:** `かのんの夢は みんなの夢デス！` converts Kanon's aspirational route into something the group can support without claiming ownership of the decision.
-- **Departure preparation:** later promises to work harder in Kanon's place and tells her to depart confidently, demonstrating behaviorally that support for the route survives impending separation.
-- **Competition:** reaches and wins the national stage she has pursued since the beginning.
-- **Shanghai/family burden:** national victory exists, but S2E12 supplies no explicit family-resolution scene. Do **not** infer the previously disclosed Shanghai consequence is administratively resolved unless later admissible evidence establishes it.
-- **Confidence:** high.
+- **Keke and Sumire are the pair in the title sequence.** The episode title appears at 02:39.576 during their exchange (NS0060). The picture cannot support the earlier reading of Natsumi and Kinako as the pair under the title.
+
+- **Keke connects the opportunity to Kanon’s dream.** Concern about being separated still shapes the group’s response.
+- **She gives that dream a shared voice.** In `かのんの夢は みんなの夢デス！`, Keke expresses the group’s support while leaving the decision to Kanon.
+- **She helps Kanon prepare to leave.** Keke promises to work harder in Kanon’s place and tells her to depart confidently. The support continues as separation approaches.
+- **Keke reaches and wins the national stage** she has pursued from the beginning.
+- **The Shanghai condition remains OPEN.** Sumire had inferred a result requirement and proposed a lineup of five. Keke declined general disclosure. Neither the national title nor Keke’s wish to keep working supplies a family ruling on the return condition.
+- **Keke works on costume design with Sumire** (NS0365–0369). Keke holds a turquoise pencil at the design, with Sumire and her pink implement beside the shared surface. Repeated sleeves, buttons and panels connect their work to the garment. The pictures leave individual marks, sewing tasks and creative shares open. Ending imagery shows Kanon offering dessert to Chisato and Sumire offering it to Keke. The Japanese-track reviewer follows the ending song from closer, doubled-sounding phrases toward answering voices and a richer chorus over these scenes, with the last chord fading on the portrait. Exact singers and separate tracks remain unassigned.
+- **Confidence is high.**
 
 ### Hazuki Ren @ S2E12
 
-- **Chisato friendship:** discloses that before Yuigaoka she had no friend with whom she felt a deep bond; says she respects Chisato's ability to confront someone she deeply values. Chisato answers that Ren is of course also her `親友`; Ren reciprocates `わたくしもです`.
-- **Institutional endpoint:** after national victory, says `お母様のつくった学校を みんなの力で 大きく成長させることができました`.
-- **Solitary-duty transition:** this is direct outcome-level counterevidence to `わたくしが頑張るしかない`: maternal stewardship is now narrated through `みんなの力`.
-- **Role state:** remains student-council president, Liella! member, and relational peer; role plurality is stable.
-- **Transition:** **STRENGTHEN distributed stewardship + ordinary friendship/personhood.**
-- **Confidence:** high.
+- **Ren confides in Chisato.** Before Yuigaoka she had no friend with whom she felt a deep bond. She respects Chisato’s willingness to confront someone she values. Chisato says Ren too is her `親友`, and Ren reciprocates with `わたくしもです`.
+- **Ren proposes a championship** with `『ラブライブ！』優勝しましょう！`. Sumire links victory to stepping toward Kanon’s dream and Keke follows with her own shared-dream line. NHK E225 combines Ren’s and Sumire’s turns. The coordinator’s consecutive pictures establish the speakers through visible articulation and caption order. The evidence gives neither an internal spoken boundary nor a new description of their delivery.
+- **Ren credits the people who helped her mother’s school grow.** Holding a silver locket from 20:36.986, she says `お母様のつくった学校を みんなの力で 大きく成長させることができました`. The portrait resembles the framed woman seen by the piano. The coordinator’s later check hears a soft piano-like attack and a high sustained sound at the open locket before `幸せです`. The piano continues as the camera moves up to Ren’s face. The moment makes the achievement personal. It gives no measure of finances, staffing or permanent relief from work.
+- **Ren’s `みんなの力` weighs against an account of wholly solitary duty on this occasion.** Her response under sustained demands remains open. Mei sits beside Ren at the first piano with the keys obscured. The later blue-lit scene shows Ren beside a portrait (NS0377–0379, NS0404–0405). The Japanese-track reviewer hears piano-like melody and accompaniment across school-work cuts, then a piano-led entry and broader strings after the chairwoman. That music continues into the blue-lit image without a distinct new entrance on Ren. G12 also hears the connection. Its description of a four-hand duet goes beyond what the hidden keys allow. Player, note allocation and student composition remain unresolved. A similar portrait alone establishes no musical quotation at the locket.
+- **Ren remains student-council president, a member of Liella! and a friend.**
+- **STRENGTHEN** the evidence for shared responsibility and ordinary friendship alongside Ren’s public roles.
+- **Confidence is high.**
 
 ### Liella! / succession system @ S2E12
 
-- **National result:** nine-member Liella! wins Love Live! nationally.
-- **Inclusion pressure resolution:** S2E09's argument that excluding first-years might maximize victory receives strong positive counterevidence: the inclusive nine ultimately win. This does not prove a counterfactual founder-only formation would have performed worse.
-- **Current-formation identity:** members explicitly state that a Kanon-less Liella! would not be the same current Liella!, and Kanon herself agrees that `この９人で｢Liella！｣` is emotionally true.
-- **Prospective continuity:** the same group then accepts Kanon's request that Liella! continue after her departure. Sumire, Natsumi, Kinako, Keke, Mei, and Shiki all orient toward a future beyond the current formation.
-- **Critical distinction:** **constitutive present identity does not require organizational death after membership changes**. However, no actual eight-member operation occurs because Vienna is canceled before departure.
-- **Founder-independence:** emotional dependency on Kanon remains real, but the group can conceptually author continuity rather than default to dissolution.
-- **Institutional ecology:** Yuigaoka students materially support the national run; the final achievement is co-produced by club, school, and community.
-- **Confidence:** high for commitment and championship; post-Kanon operational durability OPEN.
+- **The nine win Love Live! nationally.**
+- **The juniors did not have to be excluded for this victory.** The outcome answers that part of the S2E09 dispute. It gives no comparative chance of winning for a lineup of five or eight.
+- **Kanon speaks for her own sense of the present formation.** She shares the feeling that `この９人で｢Liella！｣`. Shiki’s image of eight and the others’ responses show how much the prospect of change matters without giving each member identical words.
+- **The promise to continue and the undertaking to win have different speakers.** Chisato voices a group answer (E0324–0327), then Ren, Sumire and Keke encourage Kanon. Kanon asks for continuity (E0341) and says imagining her friends singing would give her courage (E0355–0360). Chisato recalls her expectation of dissolution. Natsumi and Sumire discuss competing for center. Kinako says she will try. Chisato makes the promise. Kanon proposes victory and Natsumi specifies `この９人で！` (E0374–0378). The nine rally to win together. Kinako makes no bid for center, and Kanon leaves her friends’ future to them.
+- **A group defined by these nine can still imagine a future with different members.** Cancellation prevents an actual trial of eight-member operation.
+- **The members still depend on Kanon emotionally.** They can nevertheless consider carrying on together even as they face the possibility of her leaving.
+- **The school helps the group prepare and cheer.** Students support practice, make materials and offer help. Kokono credits practical cooperation, Yae volunteers more and Nanami leads the cheering. Yuna offers Mao a penlight. After Mao’s reply, the two lights Yuna held become one in each person’s hand (NS0436–0440). Mao can miss the stage and still cheer. Mother and Aria attend. Margarete watches separately in the balcony composition with the chairwoman and another woman. The image reveals no private negotiation, office for the other woman or judgment from Margarete.
+- **The nine act together before they take the stage.** In the clubroom, nine V-signs frame a patch of bare floor. Kanon leads the call and a fuller group shout answers her (E0382–0385, NS0319–0320). The picture counts hands. The mix leaves the number of individual voices uncertain.
+- **The performance and the result have separate evidence.** The written count and pictures establish the nine. G12’s hearing, green text and a supplemental frame at 16:55.600 support Chisato’s “4”, missed in sampling at 1 fps. G12 covers the national number from entry to aftermath and identifies changing vocal leads. The Japanese-track reviewer hears Ren in the foreground on `知りたい`, then a thickening sound and layered ensemble. Pictures and mix establish neither nine isolated solos nor a successor. The clubroom V-signs, the linked line under the lyric, the pointed arrangement above separate floor stars and the later acknowledgment at different heights are distinct. G12’s connected-pentagram reading exceeds the visible geometry. An exterior cut hides the move into the pointed pose. The reviewer hears the final chord, fireworks and crowd, then the crowd continuing under breaths and Kanon’s declaration. The trophy at 19:51.8–19:52.9 and Keke’s repeated clubroom celebration establish the result. Individual breaths, track counts, ballots, margin and comparative technical reasons remain unknown.
+- **Confidence is high** in the commitment and championship. Whether Liella! could keep operating after Kanon leaves remains OPEN.
 
 ### Competition / evaluation system @ S2E12
 
-- **Season goal:** Liella! wins the national Love Live! championship.
-- **Value ordering:** the win is celebrated fully; it is not minimized or treated as irrelevant. But the group possessed artistic, relational, institutional, and communal value before the result.
-- **Current formulation:** **value-before-victory → reciprocal ambition → legitimate championship**. Victory is meaningful because it fulfills a chosen shared goal, not because it retroactively creates the group's worth.
-- **Wien relation:** S2E11's Tokyo result remains consequential for Wien's institutional route even after Liella!'s national success; competition has real external consequences without becoming a total person-worth measure.
-- **Confidence:** high.
+- **Liella! achieves its season goal** by winning Love Live! nationally.
+- **The nine celebrate the title fully.** Their artistic work, friendships, school ties and community support had value before the result.
+- **Value before victory → shared ambition → national championship.** Winning matters because the nine achieve a goal they chose together. Their worth predates the title.
+- **The Tokyo result still matters to Margarete.** S2E11’s outcome affected her reported path to transfer consideration. Liella!’s later national win leaves that earlier consequence in place. Neither rank measures a whole person’s worth.
+- **Confidence is high.**
 
 ### Season-2 compact endpoint @ S2E12
 
-> **Season 2 begins with the problem that visible senior excellence can make Liella! difficult to enter and ends with the problem of whether Liella! can remain itself when a founder prepares to leave. The nine become national champions without flattening expertise: juniors move from invited novices to cohort members, officers, authors, and national-stage performers, while seniors learn to pace, disclose history, delegate, co-author, and sometimes accept upward challenge. Kanon mirrors that architecture in her own future choice. Her first refusal of Vienna is real but partly separation-fear-conditioned; after Chisato's challenge, family non-coercion, Wien's candid counterargument, and renewed deliberation, she independently chooses Vienna for her own growth and Yuigaoka's future. Liella! then prospectively chooses continuity beyond her physical presence. The final institutional cancellation leaves that continuity untested and freezes a decisive distinction for Season 3: Kanon truly chose the route, but choosing a future did not guarantee that the institution would leave it open.**
+> **By the end of S2E12 the nine have won nationally.** Kanon chose Yuigaoka and later chose to try Vienna. School, friends and their present years together still matter to her. She also names the fear of losing them. Chisato presses her case and later checks Kanon’s answer. Kanon’s family and Margarete offer different reasons to reconsider. Kanon decides before arriving at school, then asks her friends to continue Liella!. Chisato promises to continue. The others respond in different ways, and all nine rally to win. At the school gate Margarete reports cancellation. The academy envelope seen at home leaves its cause unexplained. The group never operates without Kanon in this episode.
 
+---
 
+### Inherited conditions and channel limits @ S2E12
+
+The six E11 rules retain their respective triggers — `LLS-BHV-KANON-S2-011`, `LLS-BHV-WIEN-S2-004`, `LLS-BHV-WIEN-S2-005`, `LLS-BHV-CHISATO-S2-010`, `LLS-BHV-LIELLA-S2-012` and `LLS-BHV-NATSUMI-S2-008`. Tokyo advancement, Margarete’s earlier second place and the report of 47 national schools remain distinct from this national title. Victory leaves three adverse situations untested. Kanon faces no new disappointment, Kinako has no setback to blame on herself and Mei has no new reason to believe she cannot contribute. The two earlier uses of `LLS-BHV-KINAKO-S2-006` concern an outsider’s crowd observation informing a stage search in E8 and the prospect of cohort sacrifice under competitive pressure in E9.
+
+School help recurs without a staffing or cost measure. Kanon’s council interference, Ren’s private concerns about relying on others and independent junior craft authority remain open. Natsumi’s initiative at practice settles neither media consent and potential harm nor contract terms and proceeds. Keke’s sendoff supplies no family ruling. Margarete’s willingness leaves her earlier targeting and the judging criteria open. The funded offer is a concrete resource. Applicants remain a possibility. Aria makes no visible enrollment decision. Support after elimination leaves sensitive sharing during active mutual elimination untested. The audience and the song’s address to a listener cannot establish effects on votes. Ren’s regional manuscript has a competitive result, while authorship, arrangement control and sustainable independent delivery of a national successor work remain open.
+
+The complete-bin reconstruction gives a pooled-stereo median of −20.470808 dBFS for the printed national-song window and −30.049797 dBFS for 19:17–19:30 afterward. The 9.578988 dB drop describes the whole mix. It cannot rank people or prove an emotional state. Both the selected MP3 and raw Japanese AAC decode to exact zero at 17:03.80–17:06.65 on the normalized clock. The wider 17:00.50–17:06.70 span contains nonzero sound. These are new calculations for the selected sources. Earlier RMS, F0 and M/S reports retain their original attribution and cannot establish an absent score or isolated voices.
+
+**Departure preparations and the coda** — Natsumi changes the subject, asks how long Kanon is staying at school and asks the named follow-up. The Japanese-track reviewer hears the same voice throughout. During the main question Natsumi is offscreen. Mei remains visible at the far left with her mouth closed. Kanon’s caption reads `あ… うん｡` (E0533). The selected passage includes only the beginning of Sumire’s direction at E0534. Brief room sound and a lighter, bouncing accompaniment are audible. Kanon later says she has finished packing. She also says goodbye to Manmaru. The reviewer follows the bright pickup under the family exchange, the developing verses, group chorus, held lyric and fading chord over the nine-member portrait. No new musical accent is reported over the sampled black frames. Exact cue divisions, individual voices and tracks, the last perceptible sound and unseen administrative decisions remain uncertain.
 
 ---
 

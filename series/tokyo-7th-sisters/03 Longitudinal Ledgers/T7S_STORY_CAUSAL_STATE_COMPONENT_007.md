@@ -4,7 +4,7 @@ artifact_id: T7S_STORY_CAUSAL_STATE_COMPONENT_007
 artifact_type: story_causal_state_ledger_component
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.6"
+version: "1.7"
 status: canonical
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
@@ -14,7 +14,7 @@ canonical_logical_owner: T7S_STORY_CHRONOLOGY_AND_CAUSAL_STATE_LEDGER
 storage_manifest: "T7S_STORY_CAUSAL_STATE_LEDGER_MANIFEST.json"
 source_boundary: "c20260909-r484; payload reviewed through B0260; every row retains its original local horizon; no chronology, source or maturity promotion from storage"
 created: 2026-11-06
-last_updated: 2026-11-14
+last_updated: 2026-12-13
 ---
 
 <!-- T7S STORY CAUSAL STATE PAYLOAD BEGIN -->
@@ -719,4 +719,14 @@ Each edge links exact adjoining native intervals by their page endpoints. The ed
 | `EDGE-2796` | `EV-B0260-012` | `EV-B0260-013` | `DOCUMENT_SEQUENCE` at `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=224#/Pages/224` and `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=225#/Pages/225`. |
 
 元旦 is named at `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=219#/Pages/219/TextArea/Dialogue`. The Memorial Live and subsequent anniversary festival are ordered in the participants' recollection `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=51#/Pages/51` through `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=68#/Pages/68`. Player's final greeting follows early preparation, writing and the onset of sleep in this story's represented order `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=209#/Pages/209` through `t7s://c20260909-r484/v1/script/memory_0266.json__a06f7239c4d0f87b?doc=primary&log=243#/Pages/243`. A numbered year, exact clock time, other family's chronology, additional arrivals and the later implementation of the written goals remain open.
+
+## B0001 event qualifications · 2026-12-13
+
+Use these qualifications with the original rows. They govern the opening episode `201000001` at P0–194, both P151 answers. The [block audit](../09%20Audits%20and%20Manifests/T7S_B0001_FIDELITY_AUDIT.md) and B11 decisions REV-0057–REV-0069 preserve the grounds and alternatives. The event inventory, endpoints and relation types stand.
+
+- **Concert and office.** For EV-B0001-001, EV-B0001-002 and EDGE-0001 keep the last live before the office scene and PLAYER's repeat viewing. The first manager puts the dissolution two years earlier at P51. His P40 description of the recording connects the events without specifying the interval between them. P97 gives the office year. Later independent dating belongs to EDGE-0232. The audience preview does not identify a particular video frame seen in the office. The local adverse report is stronger than the wider industry diagnosis in WORLD-0002.
+- **Who authorizes departure.** In EV-B0001-003 read “invents” as a comic inference. He attributes the trip to higher management at P72. PLAYER immediately disputes that authority. No superior appears. Separately the incumbent says the succession has been decided, names the employee and only then asks about reluctance. P88 denies fleeing. P89 treats the word as a slip. His motive, the size of his savings and the power of an alleged superior are unresolved. His actual departure and prior arrangement for help survive either explanation.
+- **Support and acceptance.** In EV-B0001-004 the incumbent supplies the context of Coney's return at P110 and the industry comparison at P122. She controls disclosure without specifying the full secret. In EV-B0001-005 PLAYER questions a prior fixation before either answer. Both routes inherit the appointment and reach the request addressed to both, the attributed joint reply and Coney's eventual title for PLAYER. Effort tried without a method and her addressed pledge at P158 belong to 1=2. The other reply has plenty of love to offer. The declared rebirth is Nanasta's. No idol unit has yet formed. Thus EDGE-0002 concerns the conditions for a shared undertaking. It supplies no voluntary hiring procedure.
+- **The device and the next task.** For EV-B0001-006, WORLD-0003 and THREAD-0003 the first manager calls this a legendary example and then stresses what is inside people and devices. A special payload is one inference. No particular contents are asserted or shown. The change of inset at P168 illustrates the generic name and precedes the special claim. PLAYER's objection about recent popularization at P173 does not date the earliest example. P165–167 strongly support delivery to PLAYER by a throw. No visible trajectory or transfer of legal title follows. Later uses, including EDGE-0034, do not settle the identity of this device.
+- **The office after the exit.** The man has left at P179. The airplane makes the intended flight legible without proving timely boarding. P180 is a familiar aside with no confirmed receipt. P184 can pick up P107 independently of any overhearing. Coney denies a prior meeting and stops a third approach to the same fragment, now by PLAYER. The later report of a blow supports the action. What was forgotten and for how long is open. She turns the question of importance toward recruitment and invites an immediate start. Keep EDGE-0003 limited to this direction. The ending supplies no assent to that invitation, departure of the pair or successful hire. THREAD-0001 and THREAD-0002 acquire no additional closure here.
 <!-- T7S STORY CAUSAL STATE PAYLOAD END -->
