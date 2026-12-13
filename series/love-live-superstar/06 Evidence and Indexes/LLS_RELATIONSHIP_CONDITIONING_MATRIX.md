@@ -2775,48 +2775,50 @@ At F605 a passerby appears as Natsumi cries for help. Similar braids reappear by
 
 ## S3E02 directional updates — working trio before shared ideology
 
+**S3E02 V2.4 update.** [Reading](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E02_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s3e02-accepted-source-specific-records). Distinguish someone else’s account of a relationship from the two people’s own conduct.
+
 ### Kanon → Wien @ S3E02
 
 - **State:** proposed teammate-rival becomes actual collaborator.
-- **What Wien activates:** Kanon searches for pre-proof singing desire rather than merely teaching school-idol doctrine; later creates creative lanes that preserve Wien's center role.
-- **Behavior:** persists through rejection; gives direct praise; asks autobiographical origin question; proposes shared composition; gives Wien lyric lead; challenges withdrawal after metric failure; receives Wien's post-live enjoyment disclosure without turning it into triumph over her.
-- **Authority:** Kanon remains philosophically/relationally more integrative; artifact authority is more distributed.
+- **What Margarete draws out.** A request for a moment of delight, an argument for the whole show, and an invitation to lead from the middle of it.
+- **Conduct.** Persists after refusal, claps at the counted trial and solicits a particular memory. Returns with a guitar after the sister exchange. Requests initial lyric ideas, urges the singer to trust song and embraces her after hearing about her pleasure.
+- **Authority.** Kanon proposes shared work while interpreting its value. The resulting division of songwriting cannot be read off the performance.
 - **Confidence:** high.
 
 ### Wien → Kanon @ S3E02
 
 - **State:** resistant applicant-recipient → guarded but real teammate relation.
-- **What Kanon activates:** irritation at rule pressure, spontaneous response to praise, family/song-origin disclosure, anti-pity boundary enforcement, creative participation, eventual direct positive-state disclosure.
-- **Speech/behavior:** `フン！`, `本当？` + defensive repair, `勘違いしないでよね`, co-writing, `歌…久しぶりに 楽しいって思えた`.
-- **Relational label:** friendship remains explicitly denied; interactional investment has nonetheless deepened.
+- **What Kanon draws out.** A spy hypothesis, then a competitive “we” (E33–45, 178–188). Interest in praise, a story about listening, a limit on the meaning of hospitality and an objection to a silence.
+- **Speech and conduct.** `フン！` as she presents an exclusion, `本当？` and a retreat, `勘違いしないでよ` on the purpose of living there, a decision on center and a quiet report of enjoyment after singing. At E604–606 the looks from her partners and the newly visible links come after she has begun speaking on their behalf.
+- **Closeness.** A denial of her purpose in coming stands beside two disclosures. The earlier memory is elicited. The report that singing was fun is volunteered.
 - **Confidence:** high.
 
 ### Kanon → Tomari @ S3E02
 
 - **State:** senior teammate toward skeptical new entrant.
-- **Behavior:** accepts contract/analytic competence; invites participation in composition; uses audience forecast; rejects monetization; does not require immediate value conversion after live.
-- **Conditioning:** Kanon's support mode becomes more tolerant of explicit skepticism when the skeptic continues to engage seriously.
+- **Conduct.** Uses advice and a forecast, calculates a fifth, rejects a demand and a charging proposal. She laughs, predicts understanding and reaches around both teammates. No reciprocal embrace is secured by the picture.
+- **Conditions.** She can keep close to someone who still questions what the activity is worth. Her prediction leaves little room for permanent dissent.
 - **Confidence:** high.
 
 ### Tomari → Kanon @ S3E02
 
-- **State:** outsider/adjudicator → formal teammate whose hypothesis about school idols is being tested.
-- **Behavior:** judges Kanon's application valid, supplies analysis, accepts Kanon's project boundaries, performs after Kanon redefines purpose, retains explicit skepticism afterward.
+- **State.** Observer who speaks up for a stranger, then member of a team whose activity she is testing.
+- **Conduct.** Can side with Kanon twice for different reasons, address her by full name or as a senior, promote the pair, get turned down and perform even after saying it is unnecessary (E46–49, 219–238, 473–514, 571–600). Investigation is still a possible motive.
 - **Uncertainty:** affection/trust beyond functional cooperation not yet established.
 - **Confidence:** high.
 
 ### Tomari → Natsumi @ S3E02
 
-- **State:** younger sister, prior supporter of solo streaming, skeptical observer of school-idol turn.
-- **What Natsumi activates:** investigative urgency, public quoting of dream language, and private fear that school idols will hurt her.
+- **State.** Younger sister. Former supporter of solo streaming according to Natsumi. Observes school idols from a different group.
+- **What Natsumi draws out.** A public quotation about gaining a dream, an insistent preference for investigating apart and a private prediction of injury.
 - **Speech:** distinctive `姉者`; formal surface coexists with personal stake.
-- **Current model:** protective concern plausibly helps motivate utility rigidity; full history OPEN.
-- **Confidence:** high for behavior, medium-high for interpretation.
+- **Current model.** Tomari chose to investigate in a group without Natsumi. Still on the roof with the others, Natsumi describes feeling judged since the change from solo streaming to school idols. Her sister used to support her. There is no explicit claim that joining a different club caused that hurt. The later prediction of harm after receding steps is not demonstrably heard by Natsumi. Tomari might want evidence to persuade her to stop. Serious participation would help her gather it. No such intervention is shown.
+- **Confidence.** High for speech, moderate for protective purpose.
 
 ### Natsumi → Tomari @ S3E02
 
 - **State:** elder sister whose vulnerable value shift is exposed by a younger sibling.
-- **Behavior:** embarrassed interruption, later direct request that Tomari participate seriously and become a valued teammate.
+- **Behavior.** Evades the sister question, calls out after the quotation, says that her former supporter now despises her. Later asks through a door for commitment and withholds judgment about whether Tomari likes it. The marked endings survive the seriousness of the request. Her forecast of what might bring satisfaction to others deserves as much attention as Tomari’s forecast of harm.
 - **What Tomari activates:** Natsumi must explicitly defend school-idol seriousness without resorting to profit justification.
 - **Confidence:** high.
 
@@ -2824,34 +2826,45 @@ At F605 a passerby appears as Natsumi cries for help. Similar braids reappear by
 
 - **State:** founding bond under chosen organizational separation.
 - **What split activates:** possessive/protective protest and manipulation hypothesis.
-- **Counterevidence:** ending public praise of Kanon's live.
-- **Current formulation:** Keke can support Kanon's enacted route while still wishing the organizational split did not exist.
+- **Counterevidence.** Ready with lights before the song and loudly praising Kanon by name among the eight afterward.
+- **Current formulation.** Support for Kanon at the live remains compatible with opposition to her choice of club. We do not know whether Kanon herself hears the praise distinctly.
 - **Confidence:** high.
 
 ### Chisato → Kanon @ S3E02
 
 - **State:** autonomy-preserving familiar trust.
-- **Behavior:** counters Keke's manipulation theory by taking Kanon's reciprocal-growth explanation seriously.
+- **Behavior.** Explains why she understands the decision, leaves, and is credited by Kanon with a joint plan to limit chance encounters at practice. Names her friend softly at the live (E155–171, 569).
 - **Transition:** PRESERVE / STRENGTHEN cross-outcome trust.
 - **Confidence:** high.
 
 ### Liella! → TomaKanoTe/new club @ S3E02
 
-- **State:** internal Yuigaoka rival formation becomes a watched/cheered peer project.
-- **Behavior:** Liella! follows the live, notices practical/reputational trouble, and supports the performance rather than trying to suppress the club.
+- **State.** Eight present as listeners to a school rival. Permission, practical separation and company at the live can coexist.
+- **Behavior.** Sumire doubts the target, Natsumi reports criticism, Keke asks why, Mei suggests Tokyo and Shiki recalls the remarks. Ren begins a thought about their effect. Chisato names Kanon. Keke and Mei cheer with lights (E559–569, 661–662).
 - **Caution:** future formal competition/resource conflict is not yet tested.
 - **Confidence:** high locally.
 
 ### Audience/public memory → Wien @ S3E02
 
-- **State:** prior Tokyo behavior persists as reputational memory that affects current willingness to watch/support.
-- **Effect on Wien:** produces explicit self-implicating accountability rather than simple external blame.
+- **State.** Members of the eight suspect a connection between hostility on the site, the turnout and Margarete’s remarks in Tokyo. No quantified effect or representative verdict is established.
+- **Effect on Margarete.** She acknowledges the discomfort she caused and imagines anger. She thanks those who came and wishes that the song might reach everyone within hearing. The filming team start to answer her as spectators. We cannot hear the reactions of the remote listeners.
 - **Relational significance:** audience is now modeled by Wien as a party with legitimate experiential expectations, not merely a ranking mechanism.
-- **Confidence:** high.
+- **Confidence.** High for acknowledgment, lower for causation and any subsequent repair.
+
+### Further directions at S3E02
+
+- **Keke → Ren.** `レンレン` in quick succession precedes an appeal to founding history. Ren asks for calm. A former obstacle to Keke’s plans has an appeal now that refusal might restore Kanon to her (E142–154).
+- **Sumire → Chisato and Kanon.** Ren says Chisato is consistent. Sumire, with Shiki and Mei listening, calls it the relation between those two. The pair is inferred from context and the immediate account of the practice arrangement (E155–171).
+- **Margarete ↔ Tomari.** Margarete presses for a purpose, then puts a sharper reading on the claim about necessary practice. Tomari answers with her body. Margarete appears to echo the surname at E263. There is still no clear example of her using Tomari’s given name to address her. In a later exercise Tomari asks whether the other two can match her. Now it is Margarete who must answer a challenge. Her voice stumbles before she says it will be easy. After Kanon’s call to sing the two look toward one another (E239–259, 493–503, 600).
+- **Shiki → Mei.** Shiki identifies the most excited fan, Mei repudiates it, and her later cheers place a limit on taking that refusal literally (E523–527, 661–662).
+- **Keke ↔ Sumire.** A gibe about being gullible and an outraged defense do not prevent a joint demand for an explanation from Natsumi soon afterward (E119–121, 291–292).
+- **Kinako and Mei → Natsumi.** Mei is already surprised at the thought of Natsumi saying something so lovely about dreams (E319–320). Kinako asks for a welcome possibility, that Tomari herself is coming to like it. Mei notices when Natsumi breaks off a worry. One receives a reasoned qualification and the other a denial that there’s anything wrong (E528–538).
+- **Shibuya household ↔ guest.** Mother and Aria’s welcome draws an immediate homecoming answer. Mother explains why there is a room. Aria adds the director’s contact. Kanon is still catching up to an arrangement in which the guest already works (E396–414). The voice thanking a customer is probably the guest’s.
+- **Nanami, Yae and Kokono → trio.** Nanami tests the camera, Yae says where they are in the running order, Kokono hesitates and calls to Kanon and Yae raises the problem of viewer numbers. They address the singers again after the work. Another student appears at the left. The camera operator releases the pan handle and joins in. At least six applaud across the moving view. They have a different role from the eight (E539–558, 647–649).
 
 ### S3E02 relational endpoint
 
-> **S3E02 turns Kanon/Wien's proposed teammate-rival relation into actual collaboration while adding Tomari as a third member whose participation does not require immediate value agreement. Kanon creates more authorial space for Wien/Tomari than a satellite model predicts, though she remains the strongest interpretive center. Tomari/Natsumi emerges as a protective-conflict sibling relation in which utility language may defend against dream injury. Keke demonstrates support without approval, and Liella! treats the new club as a peer formation it can watch and cheer even before future competitive consequences are known.**
+> **Kanon, Margarete and Tomari make a working trio.** Their activity is now public. Questions about the song, the likely cost to a sister and what a spectator could be owed all survive the performance. People from the club Kanon declined to rejoin have helped make an audience for her.
 
 
 
