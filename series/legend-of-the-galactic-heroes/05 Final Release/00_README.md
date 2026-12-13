@@ -19,11 +19,10 @@ character_reconstruction_runs:
   held_artifacts: []
   outputs_authority: draft_noncurrent; no output is current until accepted and promoted through the owner route
   next_authorized_action: >-
-    Stage 4 resumed after PR #815 merged. The owner authorized one targeted
-    review of five subjects and one fresh test for 24, including nineteen E/G
-    supplements. Verify the tranche 19 seal checkpoint, disposition the review
-    and freeze the drafts before release. No promotion (run record Sections
-    1, 10 and 13).
+    U13 source review complete. Verify the tranche 20 publication and audit
+    before opening the sealed U14 questions. Test the 24 frozen drafts once,
+    including nineteen E/G supplements, record the terminal decisions and
+    stop. No promotion (run record Sections 1, 10 and 13).
   registration_note: Administrative routing metadata under AGENT_ROUTING Section 8.2; no analytical content of this release is changed
 ---
 
