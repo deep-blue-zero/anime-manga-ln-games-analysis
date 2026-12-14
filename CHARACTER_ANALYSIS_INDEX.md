@@ -32,7 +32,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`kamakura-sho`](characters/index/kamakura-sho.md) | 2 |
 | [`kimishinu`](characters/index/kimishinu.md) | 3 |
 | [`konosuba`](characters/index/konosuba.md) | 137 |
-| [`legend-of-the-galactic-heroes`](characters/index/legend-of-the-galactic-heroes.md) | 21 |
+| [`legend-of-the-galactic-heroes`](characters/index/legend-of-the-galactic-heroes.md) | 44 |
 | [`love-live-superstar`](characters/index/love-live-superstar.md) | 11 |
 | [`lycoris-recoil`](characters/index/lycoris-recoil.md) | 21 |
 | [`maebashi-witches`](characters/index/maebashi-witches.md) | 17 |
@@ -75,6 +75,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | --- | --- | --- | --- |
 | [A-Hu](characters/index/to-be-hero-x.md#a-hu) | To Be Hero X animated series | `to-be-hero-x:a-hu@animated-series` | — |
 | [Abe](characters/index/lycoris-recoil.md#abe) | Lycoris Recoil television anime | `lycoris-recoil:abe@television-anime` | — |
+| [Adalbert von Fahrenheit](characters/index/legend-of-the-galactic-heroes.md#adalbert-von-fahrenheit) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:adalbert-von-fahrenheit@original-novels` | — |
 | [Admire Vega](characters/index/uma-musume.md#admire-vega) | Road to the Top Blu-ray theatrical film | `uma-musume:admire-vega@road-to-the-top-film` | アドマイヤベガ; アヤベ |
 | [Adrian Rubinsky](characters/index/legend-of-the-galactic-heroes.md#adrian-rubinsky) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:adrian-rubinsky@original-novels` | — |
 | [Aemeath](characters/index/wuthering-waves.md#aemeath) | Wuthering Waves game | `wuthering-waves:aemeath@game` | — |
@@ -131,6 +132,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Asuka Tanaka](characters/index/sound-euphonium.md#asuka-tanaka) | Sound! Euphonium original novels | `sound-euphonium:asuka-tanaka@original-novels` | 田中あすか |
 | [Asumi Ogasawara](characters/index/kamakura-sho.md#asumi-ogasawara) | Original Japanese novel continuity | `kamakura-sho:asumi-ogasawara@original-novel` | おがさわら あすみ; 小笠原亜澄 |
 | [Atsuko](characters/index/blue-archive.md#atsuko) | Blue Archive game | `blue-archive:atsuko@game` | — |
+| [August Samuel Wahlen](characters/index/legend-of-the-galactic-heroes.md#august-samuel-wahlen) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:august-samuel-wahlen@original-novels` | — |
 | [Augusta](characters/index/wuthering-waves.md#augusta) | Wuthering Waves game | `wuthering-waves:augusta@game` | — |
 | [Aulip](characters/index/konosuba.md#aulip) | Original light-novel continuity, scoped current monograph | `konosuba:aulip@original-light-novel` | アウリープ |
 | [Awa Subaru](characters/index/girls-band-cry.md#awa-subaru) | Girls Band Cry television anime | `girls-band-cry:awa-subaru@television-anime` | — |
@@ -141,6 +143,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Ayanokōji Kiyotaka](characters/index/classroom-of-the-elite.md#ayanokoji-kiyotaka) | Classroom of the Elite original light novels through Year 2 | `classroom-of-the-elite:ayanokoji-kiyotaka@original-light-novels-through-year-2` | — |
 | [Azu](characters/index/maebashi-witches.md#azu) | Maebashi Witches anime | `maebashi-witches:azu@anime` | 新里アズ; Niisato Azu |
 | [Azusa](characters/index/blue-archive.md#azusa) | Blue Archive game | `blue-archive:azusa@game` | — |
+| [Bagdash](characters/index/legend-of-the-galactic-heroes.md#bagdash) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:bagdash@original-novels` | — |
 | [Bakugo Katsuki](characters/index/my-hero-academia.md#bakugo-katsuki) | My Hero Academia manga | `my-hero-academia:bakugo-katsuki@manga` | — |
 | [Balter](characters/index/konosuba.md#balter) | Original light-novel continuity, scoped current monograph | `konosuba:balter@original-light-novel` | アレクセイ・バーネス・バルター |
 | [Baltimore](characters/index/azur-lane.md#baltimore) | Azur Lane mobile game | `azur-lane:baltimore@mobile-game` | — |
@@ -157,6 +160,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Big Johnny](characters/index/to-be-hero-x.md#big-johnny) | To Be Hero X animated series | `to-be-hero-x:big-johnny@animated-series` | — |
 | [Black Suit](characters/index/blue-archive.md#black-suit) | Blue Archive game | `blue-archive:black-suit@game` | — |
 | [Boren](characters/index/konosuba.md#boren) | Authored TRPG component, unplayed source-specific scope | `konosuba:boren@trpg-advanced-supplied-scenario` | ボーレン |
+| [Boris Konev](characters/index/legend-of-the-galactic-heroes.md#boris-konev) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:boris-konev@original-novels` | — |
 | [Brad](characters/index/konosuba.md#brad) | Original light-novel continuity, bounded expanded cohort | `konosuba:brad@original-light-novel` | ブラッド |
 | [Brant](characters/index/wuthering-waves.md#brant) | Wuthering Waves game | `wuthering-waves:brant@game` | — |
 | [Bremerton](characters/index/azur-lane.md#bremerton) | Azur Lane mobile game | `azur-lane:bremerton@mobile-game` | — |
@@ -189,6 +193,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Commander Shepard](characters/index/mass-effect.md#commander-shepard) | Paragon Shepard player archetype | `mass-effect:commander-shepard@paragon-player-archetype` | Paragon Shepard |
 | [Commander Shepard](characters/index/mass-effect.md#commander-shepard) | Renegade Shepard player archetype | `mass-effect:commander-shepard@renegade-player-archetype` | Renegade Shepard |
 | [Core world-guide newcomer](characters/index/konosuba.md#trpg-core-guide-newcomer) | Authored TRPG component, unplayed source-specific scope | `konosuba:trpg-core-guide-newcomer@trpg-core-world-guide` | — |
+| [Cornelius Lutz](characters/index/legend-of-the-galactic-heroes.md#cornelius-lutz) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:cornelius-lutz@original-novels` | — |
 | [Crank](characters/index/konosuba.md#crank) | Original light-novel continuity, scoped cohort monograph | `konosuba:crank@original-light-novel` | クランク |
 | [Criminal chief (Dust)](characters/index/konosuba.md#dust-criminal-chief) | Original light-novel continuity, bounded character study | `konosuba:dust-criminal-chief@original-light-novel` | — |
 | [Crocodile tissue cover](characters/index/shuukura.md#crocodile-tissue-cover) | Original Japanese light-novel continuity and author supplements | `shuukura:crocodile-tissue-cover@original-light-novel` | — |
@@ -204,6 +209,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Destroyer scientist](characters/index/konosuba.md#destroyer-scientist) | Original light-novel continuity, bounded character study | `konosuba:destroyer-scientist@original-light-novel` | — |
 | [Dodonko](characters/index/konosuba.md#dodonko) | Original light-novel continuity, scoped current monograph | `konosuba:dodonko@original-light-novel` | どどんこ |
 | [Doi Yoshiharu](characters/index/lycoris-recoil.md#doi-yoshiharu) | Lycoris Recoil novels (Asaura) | `lycoris-recoil:doi-yoshiharu@novels` | Yoshiharu Doi; 土井善晴 |
+| [Dominique Saint-Pierre](characters/index/legend-of-the-galactic-heroes.md#dominique-saint-pierre) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:dominique-saint-pierre@original-novels` | — |
 | [Doreck](characters/index/konosuba.md#doreck) | Original light-novel continuity, bounded expanded cohort | `konosuba:doreck@original-light-novel` | ドレック |
 | [Dragon Boy](characters/index/to-be-hero-x.md#dragon-boy) | To Be Hero X animated series | `to-be-hero-x:dragon-boy@animated-series` | — |
 | [Duke](characters/index/konosuba.md#duke) | Original light-novel continuity, bounded expanded cohort | `konosuba:duke@original-light-novel` | デューク |
@@ -212,6 +218,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Dust 2 diary inventor](characters/index/konosuba.md#dust02-diary-inventor) | Original light-novel continuity, bounded character study | `konosuba:dust02-diary-inventor@original-light-novel` | — |
 | [Dust 7 Dullahan commander](characters/index/konosuba.md#dust07-dullahan-commander) | Original light-novel continuity, scoped current monograph | `konosuba:dust07-dullahan-commander@original-light-novel` | — |
 | [Dusty Attenborough](characters/index/legend-of-the-galactic-heroes.md#dusty-attenborough) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:dusty-attenborough@original-novels` | — |
+| [Dwight Greenhill](characters/index/legend-of-the-galactic-heroes.md#dwight-greenhill) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:dwight-greenhill@original-novels` | — |
 | [Ebizuka Tomo](characters/index/girls-band-cry.md#ebizuka-tomo) | Girls Band Cry television anime | `girls-band-cry:ebizuka-tomo@television-anime` | — |
 | [Effa](characters/index/ascendance-of-a-bookworm.md#effa) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:effa@light-novel` | — |
 | [Eibram](characters/index/konosuba.md#eibram) | Original light-novel continuity, bounded expanded cohort | `konosuba:eibram@original-light-novel` | トランザム・ルッソ・エイブラム |
@@ -230,6 +237,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Eri](characters/index/my-hero-academia.md#eri) | My Hero Academia manga | `my-hero-academia:eri@manga` | — |
 | [Erika](characters/index/konosuba.md#erika) | Fantastic Days novelization, bounded character study | `konosuba:erika@fantastic-days-novelization` | エーリカ |
 | [Eris](characters/index/mushoku-tensei.md#eris) | Japanese light-novel continuity | `mushoku-tensei:eris@light-novel` | — |
+| [Ernest Mecklinger](characters/index/legend-of-the-galactic-heroes.md#ernest-mecklinger) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:ernest-mecklinger@original-novels` | — |
 | [Ernst Zimmerman](characters/index/86-eighty-six.md#ernst-zimmerman) | 86 - Eighty-Six original light novels | `86-eighty-six:ernst-zimmerman@original-light-novels` | エルンスト・ツィマーマン |
 | [Erwin Marcel](characters/index/86-eighty-six.md#erwin-marcel) | 86 - Eighty-Six original light novels | `86-eighty-six:erwin-marcel@original-light-novels` | Marcel; エルウィン・マルセル |
 | [Erwin Smith](characters/index/attack-on-titan.md#erwin-smith) | Attack on Titan manga | `attack-on-titan:erwin-smith@manga` | — |
@@ -241,6 +249,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Fido](characters/index/86-eighty-six.md#fido) | 86 - Eighty-Six original light novels | `86-eighty-six:fido@original-light-novels` | ファイド |
 | [Forest Tranquility Princess](characters/index/konosuba.md#forest-tranquility-princess) | Original light-novel continuity, bounded character study | `konosuba:forest-tranquility-princess@original-light-novel` | — |
 | [fran](characters/index/idoly-pride.md#fran) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:fran@v2-cross-media` | — |
+| [Franz von Mariendorf](characters/index/legend-of-the-galactic-heroes.md#franz-von-mariendorf) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:franz-von-mariendorf@original-novels` | — |
 | [Frederica Greenhill Yang](characters/index/legend-of-the-galactic-heroes.md#frederica-greenhill-yang) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:frederica-greenhill-yang@original-novels` | Frederica Greenhill |
 | [Frederica Rosenfort](characters/index/86-eighty-six.md#frederica-rosenfort) | 86 - Eighty-Six original light novels | `86-eighty-six:frederica-rosenfort@original-light-novels` | フレデリカ・ローゼンフォルト |
 | [Frieda](characters/index/ascendance-of-a-bookworm.md#frieda) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:frieda@light-novel` | — |
@@ -254,6 +263,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Funifura](characters/index/konosuba.md#funifura) | Original light-novel continuity, scoped current monograph | `konosuba:funifura@original-light-novel` | ふにふら |
 | [Furina](characters/index/genshin-impact.md#furina) | Genshin Impact game | `genshin-impact:furina@game` | — |
 | [Futaba Anzu](characters/index/the-idolmaster.md#futaba-anzu) | Cinderella Girls mobile games | `the-idolmaster:futaba-anzu@cinderella-girls-mobile-games` | — |
+| [Fyodor Patrichev](characters/index/legend-of-the-galactic-heroes.md#fyodor-patrichev) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:fyodor-patrichev@original-novels` | — |
 | [Gagari Mimi](characters/index/kimishinu.md#gagari-mimi) | KimiShinu manga through Volume 9 and side stories | `kimishinu:gagari-mimi@manga-v09-side-stories` | ガガリ・ミミ |
 | [Gaibil](characters/index/konosuba.md#gaibil) | Original light-novel continuity, bounded expanded cohort | `konosuba:gaibil@original-light-novel` | ガイビル |
 | [Garfiel Tinsel](characters/index/re-zero.md#garfiel-tinsel) | Re:Zero main light novel | `re-zero:garfiel-tinsel@light-novel` | ガーフィール・ティンゼル |
@@ -301,7 +311,9 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hazuki Ren](characters/index/love-live-superstar.md#hazuki-ren) | Love Live! Superstar!! television anime | `love-live-superstar:hazuki-ren@television-anime` | 葉月恋 |
 | [Heanna Sumire](characters/index/love-live-superstar.md#heanna-sumire) | Love Live! Superstar!! television anime | `love-live-superstar:heanna-sumire@television-anime` | 平安名すみれ |
 | [Heidel](characters/index/konosuba.md#heidel) | Original light-novel continuity, scoped cohort monograph | `konosuba:heidel@original-light-novel` | — |
+| [Heinrich von Kümmel](characters/index/legend-of-the-galactic-heroes.md#heinrich-von-kummel) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:heinrich-von-kummel@original-novels` | — |
 | [Helmeted noble](characters/index/konosuba.md#helmeted-noble) | Original light-novel continuity, bounded character study | `konosuba:helmeted-noble@original-light-novel` | — |
+| [Helmut Lennenkamp](characters/index/legend-of-the-galactic-heroes.md#helmut-lennenkamp) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:helmut-lennenkamp@original-novels` | — |
 | [Heydrich Lang](characters/index/legend-of-the-galactic-heroes.md#heydrich-lang) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:heydrich-lang@original-novels` | — |
 | [Hifumi](characters/index/blue-archive.md#hifumi) | Blue Archive game | `blue-archive:hifumi@game` | — |
 | [Hildegard von Mariendorf](characters/index/legend-of-the-galactic-heroes.md#hildegard-von-mariendorf) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:hildegard-von-mariendorf@original-novels` | Empress Hildegard; Hilda |
@@ -361,12 +373,14 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Janome Erika](characters/index/lycoris-recoil.md#janome-erika) | Lycoris Recoil television anime | `lycoris-recoil:janome-erika@television-anime` | — |
 | [Jean Kirstein](characters/index/attack-on-titan.md#jean-kirstein) | Attack on Titan manga | `attack-on-titan:jean-kirstein@manga` | — |
 | [Jeda Diamond](characters/index/tokyo-7th-sisters.md#jeda-diamond) | Tokyo 7th Sisters game | `tokyo-7th-sisters:jeda-diamond@game` | — |
+| [Jessica Edwards](characters/index/legend-of-the-galactic-heroes.md#jessica-edwards) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:jessica-edwards@original-novels` | — |
 | [Jinhsi](characters/index/wuthering-waves.md#jinhsi) | Wuthering Waves game | `wuthering-waves:jinhsi@game` | — |
 | [Jiro Kyoka](characters/index/my-hero-academia.md#jiro-kyoka) | My Hero Academia manga | `my-hero-academia:jiro-kyoka@manga` | — |
 | [Job Trunicht](characters/index/legend-of-the-galactic-heroes.md#job-trunicht) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:job-trunicht@original-novels` | — |
 | [John Paul](characters/index/genocidal-organ.md#john-paul) | Original novel, bounded comparative ethics | `genocidal-organ:john-paul@original-novel` | — |
 | [Jougasaki Mika](characters/index/the-idolmaster.md#jougasaki-mika) | Cinderella Girls mobile games | `the-idolmaster:jougasaki-mika@cinderella-girls-mobile-games` | — |
 | [Jougasaki Rika](characters/index/the-idolmaster.md#jougasaki-rika) | Cinderella Girls mobile games | `the-idolmaster:jougasaki-rika@cinderella-girls-mobile-games` | — |
+| [João Lebello](characters/index/legend-of-the-galactic-heroes.md#joao-lebello) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:joao-lebello@original-novels` | — |
 | [Julian Mintz](characters/index/legend-of-the-galactic-heroes.md#julian-mintz) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:julian-mintz@original-novels` | — |
 | [Julius Juukulius](characters/index/re-zero.md#julius-juukulius) | Re:Zero main light novel | `re-zero:julius-juukulius@light-novel` | ユリウス・ユークリウス |
 | [Juo Kunio](characters/index/the-idolmaster.md#juo-kunio) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:juo-kunio@mobile-game` | 十王邦夫 |
@@ -387,8 +401,10 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Karakuri Futaba](characters/index/tokyo-7th-sisters.md#karakuri-futaba) | Tokyo 7th Sisters game | `tokyo-7th-sisters:karakuri-futaba@game` | — |
 | [Karakuri Hitoha](characters/index/tokyo-7th-sisters.md#karakuri-hitoha) | Tokyo 7th Sisters game | `tokyo-7th-sisters:karakuri-hitoha@game` | — |
 | [Karen Donnelly](characters/index/konosuba.md#karen-donnelly) | Original light-novel continuity, bounded expanded cohort | `konosuba:karen-donnelly@original-light-novel` | — |
+| [Karl Gustav Kempf](characters/index/legend-of-the-galactic-heroes.md#karl-gustav-kempf) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:karl-gustav-kempf@original-novels` | — |
 | [Karuizawa Kei](characters/index/classroom-of-the-elite.md#karuizawa-kei) | Classroom of the Elite light novel | `classroom-of-the-elite:karuizawa-kei@light-novel` | — |
 | [Kasukabe Haru](characters/index/tokyo-7th-sisters.md#kasukabe-haru) | Tokyo 7th Sisters game | `tokyo-7th-sisters:kasukabe-haru@game` | — |
+| [Katerose von Kreutzer](characters/index/legend-of-the-galactic-heroes.md#katerose-von-kreutzer) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:katerose-von-kreutzer@original-novels` | Karin |
 | [Katsuhito Ichinose](characters/index/rent-a-girlfriend.md#katsuhito-ichinose) | Main manga continuity | `rent-a-girlfriend:katsuhito-ichinose@manga` | — |
 | [Katsuragi Lilja](characters/index/the-idolmaster.md#katsuragi-lilja) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:katsuragi-lilja@mobile-game-phase-3-core` | 葛城リーリヤ |
 | [Kawaragi Momoka](characters/index/girls-band-cry.md#kawaragi-momoka) | Girls Band Cry television anime | `girls-band-cry:kawaragi-momoka@television-anime` | — |
@@ -407,6 +423,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [King of Bridol](characters/index/konosuba.md#bridol-king) | Original light-novel continuity, bounded character study | `konosuba:bridol-king@original-light-novel` | — |
 | [Kinko](characters/index/shiboyugi.md#kinko) | Japanese light-novel continuity | `shiboyugi:kinko@light-novel` | 金子 |
 | [Kirishima Eijiro](characters/index/my-hero-academia.md#kirishima-eijiro) | My Hero Academia manga | `my-hero-academia:kirishima-eijiro@manga` | — |
+| [Klaus von Lichtenlade](characters/index/legend-of-the-galactic-heroes.md#klaus-von-lichtenlade) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:klaus-von-lichtenlade@original-novels` | — |
 | [Kobayakawa Sae](characters/index/the-idolmaster.md#kobayakawa-sae) | Cinderella Girls mobile games | `the-idolmaster:kobayakawa-sae@cinderella-girls-mobile-games` | — |
 | [Kobayashi Rindō](characters/index/shokugeki-no-soma.md#kobayashi-rindo) | Shokugeki no Soma manga | `shokugeki-no-soma:kobayashi-rindo@manga` | — |
 | [Kogane Mochiko](characters/index/fx-fighter-kurumi-chan.md#kogane-mochiko) | Japanese manga | `fx-fighter-kurumi-chan:kogane-mochiko@manga` | 小金萌智子; Kogane Mochiko; ともこ |
@@ -462,6 +479,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Lolierina](characters/index/konosuba.md#lolierina) | Original light-novel continuity, scoped current monograph | `konosuba:lolierina@original-light-novel` | ロリエリーナ |
 | [Lolisa](characters/index/konosuba.md#lolisa) | Original light-novel continuity, bounded character study | `konosuba:lolisa@original-light-novel` | ロリーサ |
 | [Louis Arneb](characters/index/re-zero.md#louis-arneb) | Re:Zero main light novel | `re-zero:louis-arneb@light-novel` | — |
+| [Louis Mashengo](characters/index/legend-of-the-galactic-heroes.md#louis-mashengo) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:louis-mashengo@original-novels` | — |
 | [Louis Miller](characters/index/silent-witch.md#louis-miller) | Silent Witch Japanese light novels | `silent-witch:louis-miller@light-novel` | 結界の魔術師; ルイス・ミラー |
 | [Lucky Cyan](characters/index/to-be-hero-x.md#lucky-cyan) | To Be Hero X animated series | `to-be-hero-x:lucky-cyan@animated-series` | — |
 | [Lucy](characters/index/konosuba.md#lucy) | Original light-novel continuity, bounded expanded cohort | `konosuba:lucy@original-light-novel` | ルーシー |
@@ -530,6 +548,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Momono](characters/index/shiboyugi.md#momono) | Japanese light-novel continuity | `shiboyugi:momono@light-novel` | 桃乃 |
 | [Monica Everett](characters/index/silent-witch.md#monica-everett) | Silent Witch Japanese light novels | `silent-witch:monica-everett@light-novel` | Monica Rain; 沈黙の魔女; モニカ・エヴァレット; モニカ・ノートン |
 | [Motoya Kitsukawa](characters/index/kamakura-sho.md#motoya-kitsukawa) | Original Japanese novel continuity | `kamakura-sho:motoya-kitsukawa@original-novel` | きつかわ もとや; 吉川元哉 |
+| [Murai](characters/index/legend-of-the-galactic-heroes.md#murai) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:murai@original-novels` | — |
 | [Murasame Shuka](characters/index/the-idolmaster.md#murasame-shuka) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:murasame-shuka@mobile-game` | 村雨愁佳 |
 | [Mutsuki](characters/index/blue-archive.md#mutsuki) | Blue Archive game | `blue-archive:mutsuki@game` | — |
 | [Myne](characters/index/ascendance-of-a-bookworm.md#myne) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:myne@light-novel` | — |
@@ -561,6 +580,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Nene](characters/index/project-sekai.md#nene) | Project SEKAI game — Wonderlands×Showtime | `project-sekai:nene@game` | — |
 | [Neo Asari](characters/index/the-idolmaster.md#neo-asari) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:neo-asari@mobile-game` | 根緒亜紗里 |
 | [Nero](characters/index/silent-witch.md#nero) | Silent Witch Japanese light novels | `silent-witch:nero@light-novel` | ネロ |
+| [Nicolas Boltik](characters/index/legend-of-the-galactic-heroes.md#nicolas-boltik) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:nicolas-boltik@original-novels` | — |
 | [Ninomiya Asuka](characters/index/the-idolmaster.md#ninomiya-asuka) | Cinderella Girls mobile games | `the-idolmaster:ninomiya-asuka@cinderella-girls-mobile-games` | — |
 | [Nishikigi Chisato](characters/index/lycoris-recoil.md#nishikigi-chisato) | Lycoris Recoil television anime | `lycoris-recoil:nishikigi-chisato@television-anime` | 錦木千束 |
 | [Nitta Minami](characters/index/the-idolmaster.md#nitta-minami) | Cinderella Girls mobile games | `the-idolmaster:nitta-minami@cinderella-girls-mobile-games` | — |
@@ -578,6 +598,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Okina](characters/index/konosuba.md#okina) | Authored TRPG component, unplayed source-specific scope | `konosuba:okina@trpg-core-supplied-scenario` | オキナ |
 | [Okita Trainer](characters/index/uma-musume.md#okita-trainer) | Road to the Top Blu-ray theatrical film | `uma-musume:okita-trainer@road-to-the-top-film` | 沖田トレーナー |
 | [Okuyama Sumire](characters/index/idoly-pride.md#okuyama-sumire) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:okuyama-sumire@v2-cross-media` | — |
+| [Olivier Poplin](characters/index/legend-of-the-galactic-heroes.md#olivier-poplin) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:olivier-poplin@original-novels` | — |
 | [Onitsuka Natsumi](characters/index/love-live-superstar.md#onitsuka-natsumi) | Love Live! Superstar!! television anime | `love-live-superstar:onitsuka-natsumi@television-anime` | 鬼塚夏美 |
 | [Onitsuka Tomari](characters/index/love-live-superstar.md#onitsuka-tomari) | Love Live! Superstar!! television anime | `love-live-superstar:onitsuka-tomari@television-anime` | 鬼塚冬毬 |
 | [Origasa Ayumu](characters/index/tokyo-7th-sisters.md#origasa-ayumu) | Tokyo 7th Sisters game | `tokyo-7th-sisters:origasa-ayumu@game` | — |
@@ -588,6 +609,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Otome Sakura](characters/index/lycoris-recoil.md#otome-sakura) | Lycoris Recoil television anime | `lycoris-recoil:otome-sakura@television-anime` | — |
 | [Otto](characters/index/ascendance-of-a-bookworm.md#otto) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:otto@light-novel` | — |
 | [Otto Suwen](characters/index/re-zero.md#otto-suwen) | Re:Zero main light novel | `re-zero:otto-suwen@light-novel` | オットー・スーウェン |
+| [Otto von Braunschweig](characters/index/legend-of-the-galactic-heroes.md#otto-von-braunschweig) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:otto-von-braunschweig@original-novels` | — |
 | [owl](characters/index/the-idolmaster.md#owl) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:owl@mobile-game` | — |
 | [Ozuma](characters/index/konosuba.md#ozuma) | Original light-novel continuity, bounded expanded cohort | `konosuba:ozuma@original-light-novel` | ザトゥ・オズマ |
 | [Pain](characters/index/konosuba.md#pain) | Original light-novel continuity, scoped Tier 2 cohort monograph | `konosuba:pain@original-light-novel` | ペイン |
@@ -641,6 +663,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Ruijerd](characters/index/mushoku-tensei.md#ruijerd) | Japanese light-novel continuity | `mushoku-tensei:ruijerd@light-novel` | — |
 | [Ruka Sarashina](characters/index/rent-a-girlfriend.md#ruka-sarashina) | Main manga continuity | `rent-a-girlfriend:ruka-sarashina@manga` | — |
 | [Rupa](characters/index/girls-band-cry.md#rupa) | Girls Band Cry television anime | `girls-band-cry:rupa@television-anime` | — |
+| [Rupert Kesselring](characters/index/legend-of-the-galactic-heroes.md#rupert-kesselring) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:rupert-kesselring@original-novels` | — |
 | [Ryō](characters/index/peach-girl.md#okayasu-ryo) | Japanese manga | `peach-girl:okayasu-ryo@manga` | 岡安涼; Okayasu Ryō |
 | [Ryūen Kakeru](characters/index/classroom-of-the-elite.md#ryuen-kakeru) | Classroom of the Elite original light novels through Year 2 | `classroom-of-the-elite:ryuen-kakeru@original-light-novels-through-year-2` | — |
 | [Sae Kashiwagi](characters/index/peach-girl.md#kashiwagi-sae) | Japanese manga | `peach-girl:kashiwagi-sae@manga` | 柏木沙絵; Kashiwagi Sae |

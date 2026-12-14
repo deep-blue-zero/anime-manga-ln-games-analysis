@@ -53,9 +53,17 @@ COMMITTER = {"name": "GitHub", "email": "noreply@github.com"}
 # own rules, owner authorization records (publication grants, sealed-reading
 # releases, phase gates), the archived migration records, frozen provenance
 # and legal files. Everything else may integrate.
-GUARDRAIL_ROOTS = (".github/", "crosswalk/", "provenance/", "governance/repository-controls/", "governance/archive/")
+# A PACTRIH assessment, release, method or comparison baseline also waits for the
+# owner, so neither the assessor nor the CI agent can accept an ethical score.
+PACTRIH = "studies/pactrih-ethical-topology/"
+GUARDRAIL_ROOTS = (".github/", "crosswalk/", "provenance/", "governance/repository-controls/", "governance/archive/",
+                   PACTRIH + "data/", PACTRIH + "interactive/", PACTRIH + "methodology/", PACTRIH + "scripts/",
+                   PACTRIH + "maintenance/assessments/")
 GUARDRAIL_FILES = frozenset({"AGENTS.md", "LICENSE.md", "THIRD_PARTY_NOTICES.md", CONTROLLER,
-                             "governance/policies/NIGHTLY_ANALYTICAL_INTEGRATION.md"})
+                             "governance/policies/NIGHTLY_ANALYTICAL_INTEGRATION.md",
+                             PACTRIH + "audits/release_manifest.json",
+                             PACTRIH + "maintenance/baseline_profiles.jsonl",
+                             PACTRIH + "maintenance/calibration/anchor_bank.json"})
 # Reconstruction outputs: the per-subject registry partitions, the generated
 # root index and its namespace pages, and the retired single-file registry
 # still found in history.
