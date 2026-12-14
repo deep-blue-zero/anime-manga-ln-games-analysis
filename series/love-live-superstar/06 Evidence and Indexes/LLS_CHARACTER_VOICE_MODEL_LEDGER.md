@@ -4021,15 +4021,15 @@ O’s four micro-windows lack edges. Use the full Japanese intervals E21,223,238
 
 ---
 
-## S3E08 voice updates — unrestricted sibling attachment, successor disagreement, and recognition-exposed pride
+## S3E08 voice updates — The wait for a response
 
 ### Onitsuka Natsumi
 
-#### Joint-ownership argument mode
+#### A song both sides can accept
 
 - `ここに この４人が集められたのは / どちらのグループも 納得できる曲にするため。`
 - `お互いに 話し合った方がいいのでは？`
-- Speech is process-oriented rather than simply emotive: Natsumi can argue that collaboration provenance is part of output validity.
+- **Two scales of address.** A sleepy, stretched self-call and an abrupt alarm over the next few seconds (E16–18). The breath at the gate has a softer sound after it (W49). Compare the little intake as she peers toward the three at practice (E83, W52). When Keke calls her back, Natsumi’s vigorous assertion that she was listening ends much more quietly after she names her sister’s side in the meeting (E66–69). Listen for four private encouragements competing with Kinako’s answer, an outburst, then two strengths of commitment (E109–113). In the later question to her sister, she can leave a real opening. Tomari declines it. The light plucked sound falls away. A short intake, a wait and a low accent (W56–57). Natsumi closes it herself a moment later with a short, pointed `あっそう！` (E170–176).
 
 #### Unrestricted sibling-attachment declaration
 
@@ -4040,13 +4040,13 @@ O’s four micro-windows lack edges. Use the full Japanese intervals E21,223,238
 - `ずっと冬毬と話がしたい…！`
 - `冬毬のことが 大好きなんだから…。`
 
-**Voice rule:** when the sibling relationship itself becomes the issue, Natsumi can drop producer/commercial framing and become unusually repetitive, scope-expanding and emotionally direct. The repeated `ずっと` and `何でも` broaden the request beyond the immediate school-idol dispute.
+**What to hear.** She begins with her sister, breaks off and takes in everybody before she reaches the end of the proposal (E233–235). Later the first `バカッ` has space around it. The repetitions press into one another and give way to a cry that continues under the apology. She can hardly get through the first offer. 冬毬のこと puts Tomari herself within the reach of that 全部. The second comes out with more force. She stretches the time available, even for an unrelated subject. Keep the repeated `ずっと`, and give her the last counterclaim too. She has been hurting all along (E251–275). At E235 she can make an emotional appeal in her familiar ですの. At E405 she can recite a rule without it. Its absence by itself is no test of sincerity.
 
 #### Commercial-product register persists
 
 - `そう言われるのは 織り込み済み。`
-- immediately follows with product/nutritional explanation.
-- Keep this as an available competent promotional mode; S3E08 context is norm-compatible and does not justify caricaturing every ordinary interaction as marketing.
+- Her mock flourish anticipates a comment on lost novelty. As she gets into the claims about the ingredients, her sister intervenes. Listen to the difference in her two openings, `ジャーン！` and `そ…` (E328–338).
+- She can still lose her place with an audience of one.
 
 ### Onitsuka Tomari
 
@@ -4057,59 +4057,59 @@ O’s four micro-windows lack edges. Use the full Japanese intervals E21,223,238
 - `必要ないと思います。`
 - `アグリーできません。`
 
-This is characteristic Tomari: formal efficiency language can be a real substantive preference, not only a defense.
+Wien’s bare かのん gets かのん先輩 in Tomari’s proposal to undo the arrangement. A softened かと, then a broken それは when Wien brings up Natsumi (E118–124). There is a rush to get matters decided and a striking wait for an answer on the request. Wien supplies it. How Tomari takes the wait is open. In the bedroom Tomari can interrupt Mei’s objection with an impeccably worded withdrawal and put a space before the order to leave. Her joke or threat about billing for lost time (マニー in E232) deserves comparison with the answer in hours and days (E129–141,232,247–250,266).
 
 #### Attachment-breakthrough mode
 
 - `姉者はいつも ずるいです…！`
 - `私が どれだけ姉者を… 心配してきたと思ってるんですかぁ…！`
 
-The key shift is not loss of intelligence/formality as a trait. It is a state in which the relational stake finally outruns the controlled explanatory register.
+She gets a quiet apology in over Natsumi’s crying. Later there is time for a much smaller `姉者`, a choke and the emergence of a complaint that still has its polite ending. The widened vowels and need for air are particularly clear in the question. Worry, a reproach and the continued use of careful forms can coexist (E257,271–275).
 
 #### Ordinary preference correction
 
 - `姉者… 私は 甘い飲み物が好きなのです。`
-- Useful low-stakes evidence that Tomari can correct Natsumi plainly even after major reconciliation; intimacy does not imply presumed mind-reading.
+- Near the tank, two quite precise names. Mei remarks on how interesting she is and Tomari trails off on the thought. Later she cuts through the sales pitch with a complete statement of taste (E286–293,337). Tomari’s words can also press on a friend. She gives Wien leave to cry (E388).
 
 ### Wien Margarete
 
 #### Aesthetic challenge mode
 
 - `せっかく 新たに曲を作るんだから / 今までにないようなものにしたい！`
-- Innovation demand is direct and self-confident; conflict with Mei is about artistic criteria rather than generalized hostility.
+- She can enjoy hearing that the work sounds cool and take offense at a challenge to its suitability. She later supplies a positive account of exchanging ideas and resists Tomari’s suggestion that she has come round to Liella!’s side. Listen to the pause before she explains the possibility of losing the selection (E146–160,241–246).
 
 #### Pre-performance competitive directness
 
 - `勝つ。`
-- Remains maximally concise before the equal-condition contest.
+- Compare the space before the verb near the opening with the compact, accented backstage line. Tomari immediately takes the next part of E341, the commitment to fair play.
 
 #### Recognition-exposed response
 
-- after Liella! recognizes TomaKanoTe's performance: text records visible/emotional exposure and compact `うるさい！` when Tomari says it is acceptable to cry.
-- Model as pride-protective reaction under received recognition, not as rejection of the recognition itself.
+- First Wien tells Ren that she and her fellows have done something beyond her. Then Sumire, with an audible reservation, acknowledges Wien’s ability. A catch after Kanon’s happy comment, then the emphatic `うるさい！` at Tomari’s invitation to shed a tear (涙しても at E388, no clear extra 出 in W43) (E384–389). Her later short `ええ` is for Sumire (E415).
+- Guarding face fits. Embarrassment and exertion can have overlapping signs. No conclusion about what alone would satisfy her.
 
-#### S3E08 definitive `フン！` — embarrassed emotional-concealment / face sealing
+#### A short reply to Mei
 
-- **Time:** ~14:15-14:17.
+- **E279, 14:15.113–14:17.517.** The retort itself occupies very little of this time.
 - **Context:** after the Natsumi/Tomari breakdown, Mei is teased for crying and points out Wien is also crying.
-- **Japanese:** isolated `フン！`.
+- **Japanese.** `フン！` shares a cue with Mei naming Margarete. W31, then the cut to the two listeners F701.
 - **English comparison:** isolated `Hmph!` at ~14:16.75-14:17.09.
-- **Function:** embarrassed emotional-concealment / face sealing after being socially identified as affected.
+- **Function.** A way of turning aside the point that she too is moved. Embarrassment is one plausible coloring.
 - **Exclusion:** Natsumi's later festival `フッフーン！` is a different speaker/function and is not part of Wien's taxonomy.
 
-#### Strict longitudinal huff rule through S3E08
+#### Short written responses through S3E08
 
-- S2E11: **2** definitive.
-- S3E02: **1** definitive.
+- S2E11 E107,234,322. Three, including the phone exchange.
+- S3E02 E31. One in this comparison, keeping longer and disputed forms separate.
 - S3E03: **0**.
 - S3E04: **0**.
-- S3E05: **2** definitive.
-- S3E06: **2** definitive + **1** separately retained high-confidence attributed candidate.
-- S3E07: **4** definitive.
-- S3E08: **1** definitive.
-- **Strict definitive total: 12**, plus the one separately tracked S3E06 candidate.
+- S3E05 E86,336. Two.
+- S3E06 E67,206,209. Three written occasions, with attribution at E67 still probable and multiple turns in the cues.
+- S3E07 E21,223,238,352. Four, only the first with an explicit speaker tag.
+- S3E08 E279. One.
+- **Fourteen written occasions.** The historical twelve plus candidate used an earlier subtotal. Keep individual qualifications, including the earlier S2E03 visual case outside this written comparison.
 
-The function set now additionally includes embarrassed emotional-concealment after attachment-related social exposure. The marker remains context-conditioned pride/face regulation, not mandatory punctuation.
+Short responses of this kind can have quite different objects. Here the social risk is being seen to share someone else’s feelings immediately after commenting on them.
 
 ### Yoneme Mei
 
@@ -4118,41 +4118,52 @@ The function set now additionally includes embarrassed emotional-concealment aft
 - `これは スクールアイドル向きじゃない気がする。`
 - `曲にも ちゃんと スクールアイドルへの愛が あふれていないと！`
 
-Do not reduce this to “Mei hates rock/novelty.” She states a criterion about the representational purpose of a Love Live! song.
+Listen to the pause before she concedes that it is cool, then the much greater force of the apology, a bow, a small restart and a carefully qualified objection. The example continues well under the talk, up to a thump near 469.3 and Mei’s bow. Across the room the qualification does little to prevent a quarrel (E149–160).
 
 #### Succession-responsibility mode
 
 - `先輩に頼るわけにはいかないし…`
-- Directly encodes task ownership as generational responsibility rather than merely stubbornness.
+- Listen for the change from Shiki’s explanation to Mei’s account of what the other two want (E63–65, A-switch). Her voice climbs in excitement over a wish that has yet to be specified (E140–143). In the café she can even supply a likely rebuke from Sumire. Listen also to the break into a sob, followed by the praise for the sisters and a return jab at Wien (E183–187,276–279).
 
 ### Wakana Shiki
 
-#### Relational-mechanism compression
+#### Intervening as a friend
 
 - `大好きだから 見たくない。`
 - `傷つくところも 悲しむところも…。`
 
-Shiki continues to produce sparse high-information formulations. In simulation, her low word count should not be mistaken for low inferential involvement.
+The statement of friendship gets a very small answer. Give the rest of this speech its length. Shiki predicts a response, issues several instructions and borrows Tomari’s 姉者 to address Natsumi. A soft response precedes Shiki’s request for a smile. A stronger one comes as Natsumi lowers her head after Kinako’s demonstration. Neither commits her to the prescription. The encouragement that follows belongs to Shiki too. Her account carries over an image of Tomari alone before the return to the two speakers outside. Compare the English encouragement and Kinako’s much higher answer when the work begins. The earlier ファイト and the later レッツゴー make different demands (E206–226,298).
+
+#### Kinako with Shiki
+
+One stretches the request for a smile, complete with a short ending, the other has supplied the rationale. They give two sayings about rain in succession after the sisters weep, Shiki in English, Kinako in Japanese. They can even make a single argument out of two clauses, Kinako on contact with no usual ending and Shiki on improvement, before Shiki later asks Kanon what she wanted, with a title and a plain 何 (E222,280–281,385,407).
+
+#### Other voices in the school
+
+- At E66–69 Keke and Natsumi exchange turns twice, with a change of speaker inside each of the first two cues. At E75–76 the subdued answer is Kanon’s, the higher renewed insistence Chisato’s. The order of initiatives changes afterward. Compare E340–346,413–417.
+- Ren reads out the request for time and shares the anticipation of a song with Keke. She can turn from a projected ルンルン to dismay and わたくし once Kinako calls the take. Mei and Kinako have different kinds of reassurance to offer (E283–285,314–320).
+- Sumire’s complaint about how often she has to play this part gets a profession of fondness from Keke. Sumire returns to welcoming people at once. The earlier call is harder to place (G-bright). Listen to Sumire’s qualification before she acknowledges Wien and to the much simpler instruction when it is time to hold hands (E321–327,386,415).
+- Kokono opens, Yae raises the matter and Nanami offers a proposal. Later Nanami asks for signatures (E304–312, W65–66). In public she approaches the result twice and finishes with a request. A clear 投票結果は the first time. Keep the captioned は on the restart too, though hard to separate by ear. Keke echoes the number, Sumire asks what it means and Yae explains on a hand mic (E390–401, W44–45). Compare Kanon’s delight at E387. The quick higher question after Sumire within E411 is likely Kanon’s. We see her from behind.
 
 ### Eleven-member collective declaration
 
 - `私たち 結ヶ丘女子高等学校スクールアイドル！`
 - `「Liella!」です！`
 
-This is organizationally performative speech: the utterance does not merely describe a pre-existing condition; at the episode boundary it publicly confirms the newly integrated current unit.
+Chisato starts again. Kanon gives the first of the quoted lines. Sumire issues her invitation and Wien accepts. Chisato’s count releases the group name. Only the last of the quoted lines is the answering chorus. A public change with individual parts (E413–418).
 
 ### S3E08 acoustic-form note
 
-100 ms mixed-track medians:
+FFmpeg mono fold of the complete Japanese MP3 to 48 kHz float samples. Power in consecutive 100 ms windows from each stated start. Median power to dBFS. See the evidence index for the stereo comparison.
 
 | Block | Median dBFS |
 |---|---:|
-| opening / contest setup | -25.80 |
-| composition conflict | -27.14 |
-| Onitsuka repair | -29.17 |
-| festival build | -22.97 |
-| shared-song contest | -18.83 |
-| result / eleven-member resolution | -25.13 |
-| ending | -19.31 |
+| 184–330 s, setting the terms | −25.80 |
+| 354–570, disagreements about composing | −27.14 |
+| 580–905, visits and renewed work | −29.17 |
+| 906–1095, work through the call | −22.97 |
+| 1095–1208, contest and response | −18.83 |
+| 1208–1330, responses and declaration | −25.13 |
+| 1335–1422.09, ending and tail | −19.31 |
 
-The Onitsuka block contains several especially low five-second medians, including approximately **-55.97 dBFS** around 12:45-12:50 and **-48.26 dBFS** around 11:15-11:20. Use only as evidence of formal sparse/low-energy hinges, not actor emotion or timbre.
+The five seconds from 765 s give about −55.97 dBFS, those from 675 about −48.26. The first includes a demand to leave and a very quiet reaction. The second spans the view of the friends and the tank. Both contain sound. Low energy alone cannot say who is speaking or what is being felt.

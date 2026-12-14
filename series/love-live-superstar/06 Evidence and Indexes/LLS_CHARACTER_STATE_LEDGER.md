@@ -3077,99 +3077,106 @@ Keke asks her to act again as the obstacle she once resented. Ren sees no reason
 
 ---
 
-## S3E08 boundary — reciprocal sibling disclosure, consequential succession, and eleven-member integration
+## S3E08 boundary — Making one song, asking two questions and taking a name
 
 ### Shibuya Kanon @ S3E08
 
-- **Organizational endpoint:** becomes one of eleven formally integrated Liella! members after both groups reveal the same intended post-win request and the student petition creates a viable path.
-- **Leadership mode:** remains important to contest framing but does not reclaim the delegated common-song task when the younger cohort stalls.
-- **Decentering evidence:** Shiki diagnoses the relational blockage; Natsumi/Tomari repair it; successor-generation members finish the shared song; students organize the petition. **STRENGTHEN** network leadership without solution monopoly.
-- **Competitive ethic:** preserves full-strength confrontation rather than using the already-desired eleven-member future to skip the test.
+- **Public role.** Kanon voices the plan of the three, continuing the exchange her two juniors brought to her in S3E07, and gives the school designation between two cues from Chisato. The name belongs to all eleven (E403–418). Their intended district entry has a group. No filing is shown.
+- **Making the terms.** Kanon acknowledges the voting problem. Chisato insists on the clash (E75–76). Kanon reports the division by parts and wants a new song. Entrusting the work to younger members on her side leaves just two possibilities.
+- **Where she stops.** The first years could have put her in a position to choose between submissions. They never do. The voices sound more distant over her looking up from the street and walking away. We cannot tell how much reaches her. No instructions from her there, no evidence of how much of the argument she knows. Compare the students’ independent work on the petition.
+- **Commitment.** She wants to sing the contest through to the end. She is delighted for Wien, her teammate, when their opponent Sumire praises her. Neither stance entails that she knows the other side’s wish.
 - **Vienna:** no new logistical/institutional confirmation. S3E06 renewed post-graduation study intention remains current; enactment OPEN.
 - **Confidence:** high.
 
 ### Wien Margarete @ S3E08
 
-- **Starting state:** genuinely intends to win the Yuigaoka contest and defeat Liella! under fair conditions.
-- **Hidden S3E07 plan resolved:** if TomaKanoTe won, its intended single request was eleven-member Love Live! participation.
-- **Creative role:** contributes a prewritten song candidate and argues for unprecedented/new musical form; later participates in the jointly authored common song rather than insisting her independent artifact be chosen.
-- **Competitive outcome:** receives no conventional scoreboard victory; binary result is displaced by student petition.
-- **Recognition outcome:** Liella! explicitly recognizes TomaKanoTe's distinct performance capacity and the way confrontation improved both sides; Wien is emotionally exposed after that recognition.
-- **Current proof model:** **REVISE / STRENGTHEN** from literal victory as sole completion condition toward full-strength proof + meaningful recognition + self-owned competitive completion.
+- **Starting state.** Wien wants to defeat Liella! At E341 the short insistence on victory belongs to her and the call for fair play to Tomari.
+- **The unfinished proposal.** Kanon speaks for the three about asking to enter together if they won. This gives the likeliest content of S3E07’s unfinished thought. The compulsory request was introduced here by Mei.
+- **Creative role.** She has a song ready, wants to try something new and entertains having Kanon choose. In Tomari’s room she argues for exchanging ideas and names an awkward reason. She would hate to have her own submission rejected. Mei invites the helpers and then checks with her (E144–169,236–246,294–296).
+- **Competitive outcome.** No winning side announced. The representatives face a request for joint entry.
+- **Recognition in both directions.** She says Ren and the others could do something she could not. Sumire acknowledges her ability personally. Tomari’s comment on tears draws a sharp reply. Later Sumire invites her to take her hand. She accepts (E384–389,415).
+- **Limit.** Her desire to win survives at least to the wings. The group already wanted the chance to make a request. The particular intention to ask for eleven probably predates the praise too. She joins after receiving it without a victory being announced. What would suffice in another contest, or for recognition by her sister, stays open.
 - **Organizational endpoint:** accepts and explicitly joins eleven-member Liella!.
-- **Voice marker:** one new definitive `フン！`; strict total through S3E08 = **12 definitive**, plus one separately retained S3E06 high-confidence candidate.
-- **Confidence:** high.
+- **Voice.** A short reply to Mei near 856.8 s. Fourteen written occasions through here in the comparison detailed under Voice, with unequal support for the speaker assignments.
+- **Confidence.** High for her proposal, words and participation. Moderate on the place of recognition in her decision.
 
 ### Onitsuka Tomari @ S3E08
 
-- **Creative/governance starting mode:** proposes parallel individual submissions plus leader selection as fair/efficient quality control; initially rejects deeper discussion.
-- **Sibling transition:** Natsumi's unrestricted request for communication breaks the procedural impasse; Tomari directly verbalizes how intensely she has worried about Natsumi.
-- **Relationship state:** **STRENGTHEN / REVISE** protective attachment into reciprocal disclosure. Care is no longer only inferred from gatekeeping behavior.
-- **Team state:** participates in shared-song creation and full-force contest; TomaKanoTe's post-win plan was an eleven-member Love Live! request.
-- **Organizational endpoint:** explicitly self-identifies inside eleven-member Liella!.
+- **Creative approach.** She has a real objection to waiting. She would have members bring lyrics and music for selection by leaders. Wien raises the prospect of meeting Natsumi and finds another possible explanation for the urge to leave. Tomari’s hesitation leaves room for both (E116–124,161–175).
+- **Order matters.** Tomari offers to give up the task, asks them out, then moves toward the crying Natsumi and apologizes before the larger offer of conversation. Her later question about worry is also a complaint (E247–275).
+- **Ordinary knowledge.** She gives names to jellyfish, takes a moment to answer Mei’s interest in her sense of humor, and can still make her sister stop and listen over the taste of a drink (E286–294,330–338).
+- **Music and group.** A member of the four. Work at the screen, fair play urged backstage, first featured line and later the offered palm. Kanon speaks for the three. No separate declaration of Tomari’s individual preferred terms.
+- **Organizational endpoint.** Tomari takes part in the collective self-identification as eleven-member Liella! No separate individual declaration.
 - **Value state:** still no abstract statement that school-idol activity has `価値`; **PRESERVE OPEN** philosophical assent despite far stronger behavioral/team/identity integration.
 - **Confidence:** high.
 
 ### Onitsuka Natsumi @ S3E08
 
 - **Dream state:** S3E04 accepted-risk aspiration survives a consequential sibling/creative conflict; no return to `夢を追う資格がない` or money-as-total-safety logic.
-- **Initial coping:** tries to solve the stalled project herself, preserving a self-reliant performance tendency.
-- **Relational revision:** after Shiki identifies Tomari's protective motive, Natsumi explicitly asks for communication even about matters wholly unrelated to school idols and states `冬毬のことが 大好きなんだから`.
-- **New capacity:** can replace unilateral problem solving with an unrestricted dialogue offer when a relationship itself is the causal bottleneck.
-- **Creative role:** argues that a shared-song task requires jointly owned process rather than parallel submissions selected later.
-- **Commercial state:** festival product/marketing instincts remain active in a norm-compatible ordinary-school context; high-attention/high-revenue self-regulation remains OPEN.
+- **Effort.** Distracted at the meeting, she still knows whom she will have to oppose. She gets herself to volunteer, argues for talking, snaps at the refusal and tries the bedroom door. The claim she can handle this alone comes in answer to friends arriving at her house (E66–69,109–115,170–176,192–210).
+- **Repair.** She does ask to speak with her sister. Kinako demonstrates the smile, Mei smiles and Natsumi lowers her head. It is when she cries that Tomari approaches. She offers as much time as Tomari needs, including for things unrelated to idols, and answers worry with a claim on her own behalf. She too has been hurting.
+- **New evidence.** The jellyfish shares her title, 姉者. The name is news to her. She and her sister can also train, brush and travel together. A case for companionship in ordinary time (E286–303).
+- **Making a song.** She wants one both groups can accept. She rejects bringing separate entries, Mei supplies the positive criterion of excitement, Wien describes exchanging views. Natsumi works on lyrics. At F828 her notes couple little figures and the red word 一体感 on Liella!’s side with the problem of a puzzle. Kinako will bring that word to the front (E356). No exclusive lyric credit.
+- **Selling and listening.** She has anticipated a criticism about novelty. She is less prepared for a statement of taste. An ordinary school pitch, with no new evidence on conduct under larger incentives.
 - **Confidence:** high.
 
 ### Wakana Shiki @ S3E08
 
-- **Primary contribution:** diagnoses the common-song failure as partly a Natsumi/Tomari relationship problem rather than merely an aesthetic disagreement.
-- **Method:** uses sparse relational inference (`大好きだから 見たくない`) and routes Natsumi toward direct repair instead of taking over mediation or composition.
-- **Model transition:** **STRENGTHEN** Shiki as a low-verbal, high-leverage relational diagnostician/facilitator.
+- **Intervention.** In the café she changes tomorrow to now. She declares friendship when her offer of help is rebuffed. She gives Natsumi a reading of her sister’s reluctance and a practical way to approach her (E188–191,206–226).
+- **Limits.** Worry is borne out in Tomari’s words. The predicted effect of smiling is unproved. Shiki stays to witness the conversation and accepts a place in the making of the song. See what she holds in her hands as she faces Wien (F771).
+- **What to listen for.** She takes a substantial turn outside the house. Later she can finish Kinako’s thought in a few words and ask the question that gets Kanon to name the other request (E385,407).
 - **Center model:** no equivalent new center assignment; S3E03 generalization remains OPEN.
 - **Confidence:** high.
 
 ### Yoneme Mei @ S3E08
 
-- **Creative stance:** objects to Wien's prewritten song through an articulated school-idol-domain value (`スクールアイドルへの愛`) rather than generic anti-novelty conservatism.
-- **Succession stance:** after the initial process stalls, explicitly resists relying on seniors; accepts that the next generation owns the assigned problem.
-- **New capacity:** demonstrates governance responsibility under delegated authority even before knowing how to solve the dispute.
+- **Testing a song.** Mei endorses the sound of Wien’s candidate before objecting to its fit. She wants love of school idols to show. Later she wants both groups to be excited by the song. Nothing implies a general distaste for rock (E149–156,240).
+- **What she takes on.** Mei can explain what her opponents are working for even before they meet to make the song (E64–65, A-switch). She reports the eight’s proposal, hears out the penalty objection and declares the rule settled. She accepts the obligation to try again. Her expectation of what Sumire would say is a resource even as she resists depending on seniors.
+- **What she can ask of peers.** She notices the humor in Tomari’s names. She solicits two helpers and checks with Wien. A capacity for enlarging the creative group after the first impasse (E286–298, F771).
 - **Confidence:** high.
+
+### Sakurakoji Kinako, Arashi Chisato, Heanna Sumire and Hazuki Ren @ S3E08
+
+- **Kinako.** Opposes losing even while lamenting the clash. Declines the scale of Mei’s first suggestion about lyrics, longs for Kanon, makes the trip anyway and joins the work. She also reassures Ren about the take she calls. She takes the first featured answering part onstage and notices aloud that the result has taken winning and losing out of the request (E71,107–109,185,222,295–298,356,406).
+- **Chisato.** Insists on testing the two sides, proposes division by parts according to Kanon and places trust in her juniors. She answers Kanon’s call across the backstage divide. First to compliment the three, first to recognize the matching wish. Her count leads the group name and her credit accompanies the ending (E76,88,100–104,345,382,410,413,417 F1277).
+- **Sumire.** Can leave the choice to the juniors and still register surprise. Mei imagines her opinion when she is absent. The acknowledgment she gives Wien costs her something by her own account. She extends a hand to the same person (E105–106,115,186,386,415).
+- **Ren.** Remembers the joint live with regret at the split. Reads the request for time. Can perform an extravagant public part and promptly be embarrassed by it. She praises mutual effort before Wien credits her and the others with something beyond Wien herself (E70,283–285,314–320,383–384).
 
 ### Successor-generation cohort @ S3E08
 
-- **Authority:** receives the shared-song assignment because the seniors will graduate and the younger members must carry what follows.
-- **Stakes:** song directly conditions the Yuigaoka representative contest; this is consequential delegated authority, not practice simulation.
-- **Failure mode:** incompatible aesthetics/procedures/relationships initially block creation.
-- **Recovery:** peers diagnose the relationship substrate; Natsumi/Tomari repair; cohort returns to shared work and completes one jointly owned song.
-- **Transition:** **STRENGTHEN strongly** from production participation and future aspiration into real creative/governance authorship under institutional consequence.
+- **Assignment.** Two of Liella!’s second years, two younger members on the other side. Graduation is Chisato’s explicit reason for asking. Shiki calls it a 大役 before Sumire expresses her confidence (W53). A real festival deadline and a school decision. All four second years come forward in the first sung answer from the eight, Kinako, Mei, Shiki and Natsumi (C-pair).
+- **The first work.** Wien’s recorded example gets both appreciation and a challenge. The group fails to agree on how to proceed.
+- **The return.** A message reports agreement among four and asks for time. Mei then asks two more to help. F771 shows six around the work. No individual list of credits for parts of the finished song.
+- **Performance.** One number is divided between opponents. The three lead first, the eight answer and the whole group comes forward. All six juniors figure in its execution.
+- **Transition.** STRENGTHEN the evidence of consequential responsibility in this assignment.
 - **Durability:** post-merger recurrence remains OPEN.
 - **Confidence:** high.
 
 ### Eleven-member Liella! @ S3E08
 
-- **Prior state:** S3E06 one-day joint performance; S3E07 two authentic rival groups under a zero-sum representative procedure.
-- **Public intervention:** students organize a petition requesting all eleven at the district round.
-- **Member intent:** both groups independently reveal that their intended winner's request was eleven-member Love Live! participation.
-- **Formal endpoint:** all eleven declare `私たち 結ヶ丘女子高等学校スクールアイドル` and `「Liella!」です！`.
-- **Transition:** **RESOLVE organizational integration**. TomaKanoTe remains historically authoritative as a genuine rival formation but is no longer the parallel current unit at this boundary.
+- **Prior state.** One special appearance as eleven in S3E06, two rival groups in S3E07 and a proposed selection with one place.
+- **Public intervention.** The signature drive precedes the festival live. A request for all eleven at the district round follows it. The cover appears to claim support across three cohorts (F1150,1154). No announcement of a winning side or a tie.
+- **Member intent.** Kanon gives the wish of the three in full. Chisato and Sumire say it matches theirs. Separate plans are plausible. The moment each arose is unshown.
+- **Public endpoint.** Kanon names the school and activity. A chain of linked hands, Keke between Tomari and Chisato at the center (F1213). Chisato gives the count. The eleven answer with the group name (E413–418). The group picture and entry graphic show what the declaration is for. Completion of the paperwork is unconfirmed.
+- **Transition.** Resolve public membership at eleven. TomaKanoTe competed in earnest. We see no further administrative act concerning the separate name (E403–418).
 - **Confidence:** high.
 
 ### Tang Keke @ S3E08
 
-- **Organizational state:** joins eleven-member Liella! and the final senior-year Love Live! path.
-- **Post-graduation implementation:** no new direct resolution among Beijing university, continued performance plus education, professional performance or another route. **PRESERVE OPEN**.
+- **Participation.** Keke calls Natsumi back to a consequential discussion, looks forward to hearing the new song and keeps the stall going with Sumire. Kanon voices delight at E387. It is Keke who repeats the number at E396 in surprise at the proposal (W45, E-eleven). She joins the eleven (E66–69,285,321–327,418).
+- **After graduation.** Keep the Beijing education plan last reported and her wish to continue performing. How to do both remains open.
 - **Parents:** no new direct final verbal position.
 - **Mengmeng method:** no explicit evaluation of the secret-ticket/festival intervention method.
 - **Confidence:** high for negative evidence.
 
 ### Yuigaoka school / student constituency @ S3E08
 
-- **Initial role:** resists a coarse popularity choice between two sets of school idols; proposes same-song equal-condition competition.
-- **Later role:** organizes signatures and asks for all eleven to enter the district round.
-- **Authority boundary:** public preference alone does not create legitimate merger; it aligns with independently disclosed member intent.
-- **Transition:** **STRENGTHEN** student body from audience/supporter into institutional co-author.
+- **Initial role.** The headmistress reports reluctance to vote. The most frequent proposal calls for common material and conditions. No precise breakdown or stated reason shared by all.
+- **Two occasions.** Yae, Nanami and Kokono take a proposal to the office and solicit signatures while the song is being prepared. Kokono starts them off in the office. Nanami calls for signatures at school. Nanami and Yae present the request after the live.
+- **Authority.** A wish reported on behalf of the school, then an exchange between the contestants. The count and handling of ballots remain unknown.
+- **Transition.** STRENGTHEN the students’ capacity to change what the performers are being asked to do.
 - **Confidence:** high.
 
 ### Compact S3E08 endpoint
 
-> **S3E08 lets rivalry complete rather than negate the path to unity. The equal-condition same-song contest delegates a consequential common artifact to the successor generation, whose initial failure exposes relationship/governance difference rather than simple skill deficit. Natsumi and Tomari move from protected autonomy into reciprocal disclosure, enabling a jointly owned song that contains competition and connection together. The contest yields no conventional winner: the student body petitions for all eleven, and both groups reveal that their own intended post-win request was already the same eleven-member Love Live! future. Wien receives full-strength proof and explicit recognition without literal scoreboard victory; Tomari reaches organizational identity integration without an explicit abstract `価値` conversion; and eleven-member Liella! becomes the current formal unit.**
+> **S3E08.** The juniors turn disagreement about a song into a shared performance. The work of writing and the work of gathering signatures run alongside one another. What the singers give the audience is one number in which to hear their differences. What the students ask in return is to see all eleven represent them. The singers find they have a wish in common and take the name Liella! together. The costs of caring, wanting to win and disagreeing are still audible in their exchanges.
