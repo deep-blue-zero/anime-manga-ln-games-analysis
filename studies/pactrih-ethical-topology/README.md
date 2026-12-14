@@ -19,6 +19,7 @@ This study root holds the PACTRIH ethical-topology framework, canonical machine-
 - `data/` — canonical machine-readable datasets and schemas. The numerical dataset should be the source of truth for generated atlas artifacts.
 - `interactive/` — generated human-facing interactive deliverables such as the atlas and self-report survey.
 - `scripts/` — deterministic generation, validation, and analysis tooling.
+- `maintenance/` — eligibility, assessment, currentness and calibration records.
 - `audits/` — manifests, validation reports, and reproducibility checks.
 - `CHANGELOG.md` — study-level version and milestone history.
 
@@ -32,10 +33,20 @@ This study root holds the PACTRIH ethical-topology framework, canonical machine-
 
 Interpretive scores remain provisional. The new dossiers assess 17 defined profiles; they do not independently revalidate the 100 inherited interpretations. A successful build establishes numerical consistency and reproducibility, not the truth of an ethical judgment. Current source boundaries belong to the linked dossiers, not to an unqualified whole-franchise claim.
 
-**Candidate acceptance:** analytical review and deterministic/DOM checks are
-complete. Real-browser smoke verification remains pending, so the v13/v4 PR
-must remain draft until that gate is completed. See the
-[validation report](audits/VALIDATION_REPORT.md) for the exact boundary.
+**Release acceptance:** analytical review and deterministic/DOM checks were
+completed before the v13/v4 release merged. The real-browser check was still open
+at that point and passed on 2026-12-14; see the
+[browser record](audits/BROWSER_ACCEPTANCE.md) for what was and was not tested.
+
+## Assessment maintenance
+
+A recurring assessor can look for new candidates, screen their evidence, prepare
+assessments for owner review and watch published profiles for changed evidence.
+It never edits a published score or merges its own work.
+
+- [Eligibility and assessment protocol](methodology/ELIGIBILITY_AND_ASSESSMENT_PROTOCOL.md) and [calibration and drift](methodology/CALIBRATION_AND_DRIFT.md) — the method.
+- [Maintenance records](maintenance/README.md) — screenings, deferrals, candidate assessments and evidence reviews. These are not scores.
+- [Pilot report](audits/MAINTENANCE_PILOT_2026-12-14.md) — the first run, with its disagreements and limits.
 
 ## Validation and future changes
 

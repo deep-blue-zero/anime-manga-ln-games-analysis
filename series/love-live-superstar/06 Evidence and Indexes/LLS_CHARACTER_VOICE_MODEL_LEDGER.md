@@ -3485,50 +3485,52 @@ At the table `通常` and `かと` leave a margin. She uses `お構いなく` tw
 
 ## S3E04 voice updates — Onitsuka failure language, protective formality, and accepted-risk declaration
 
+**S3E04 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E04_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e04-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e04-musical-dramaturgy). E numbers index all events in the corrected Japanese. More than one person can speak in the space of a single cue.
+
 ### Onitsuka Natsumi
 
 #### Cumulative-failure compression
 
-- `あれもダメ これもダメ 全部ダメ` compresses multiple discrete failures into one global pattern before the speech shifts to identity (`才能がない`) and entitlement (`夢を追う資格も…ない`).
-- **Model rule:** under accumulated failure, Natsumi can move rapidly from event description to categorical self-definition.
+- Listen for two sums. The three quick judgments ending in 全部ダメ come before her mother’s call. Later she takes up Tomari’s １つ, counts with gaps and corrects the lot to 全部 before talking about talent and entitlement (E231–251).
+- She can end the offer of cake with one 要らない. Distinguish the much softer ない at E235. Natsumi holds the slip, but it is Tomari whose mouth changes on the word. Favor the younger sister there. Speaking of hunger later may change the subject. At E242 she thanks her sister by name and still declines to go on. She gives a terrible verdict in ですの while smiling. Keep the strong inference in 資格もきっとない. She calls pursuing a dream wasteful outright.
 
 #### Money-as-protection register
 
-- `お金なら裏切らない` / `マニーが命` / `大切なのは夢なんかより現実。マニーですの！` uses the familiar `マニー` surface form in a specifically defensive/security context.
-- Do **not** treat `マニー` as functionally identical across scenes. Here it converts uncertain aspiration into countable safety.
+- The sound springs up again with the proposal to put money by. Tomari will later speak of becoming able to earn. After pressing the loanword she can do almost the whole pitch again, finger against thumb. Tomari gives マニー back very small, then picks out 現実 (E252–264).
+- Reliability is explicit in お金なら裏切らない. Measurability is a plausible attraction. Keep the pleasure of making an offer as well as the wish for safety.
 
 #### Autobiographical boundary assertion
 
-- `やめて！` sharply interrupts Kanon before a serious first-person account: `実際 私は「Liella!」に入るまで 何一つ 夢を叶えてこられなかった`.
-- The comic-commercial register drops away while Natsumi refuses supportive simplification.
+- A sharp やめて. Kanon’s sentence about trying together remains unfinished. Natsumi gives Tomari credit for the point about her past in plainer speech (E287–292).
+- She can stop the exchange and still accept part of the case against her. What she would have been asked to agree to is unknown.
 
 #### Successor-dream directness
 
 - `もう一度 あそこで歌いたい` -> `今度は 自分が中心になって` -> `頼られるような存在になりたい` -> `それが 今の私の夢` forms a progressively specified current-desire chain.
-- This is stronger simulation evidence than a generic “Natsumi became ambitious” gloss.
+- She can put the whole answer into ですの when Tomari calls the project a dream (E142–144). The idiom also carries self-blame at E217. Ten events without the signature ending, E289–291 and E293–299, with Tomari speaking at E292. A breath after 半信半疑. でも gets its own space. A series of short renewals carries her to the projected って. Listen to the return of ありませんの, then なんですの when she names her year. Distinguish those from the sign-off with でしたの and the later 目指しますの (E54, 302–304, 418).
 
 #### Accepted-risk intimate declaration
 
-- Final speech thanks Tomari directly, concedes `落ち込む時や 傷つく時` can occur, then contrasts `本当に 楽しいって思える笑顔` with money and asks `これからも 私を 見ていてほしい`.
-- **Voice rule:** mature aspiration can be expressed by Natsumi without certainty language; vulnerability and future-positive declaration coexist.
+- Thanks for liking her smile come first, again with her sister’s name. This time she will try. She allows that she may be hurt with あったとしても. A smile that can come of real enjoyment is a discovery. Her best smile remains a hope. Only then does she ask her sister to watch (E405–416).
+- Two plain 分かってる in response to different warnings. Quieter in matched windows of the second answer, with a change of backing too. Readers differ about comparative force. Two more quiet turns now call her friends by name after praise, メイ and きな子 (E366–369, 387, 391). E408 makes one concession. Listen for the breath after だから, the separate 私を, ほしい now directed back at her sister and the rise to the name call (E415–421).
 
 ### Onitsuka Tomari
 
 #### Evidence-demanding challenge mode
 
 - `分からない？ 何を根拠に？` directly requests grounds.
-- She follows with observable evidence: Kanon's singing ability and Love Live! victory as support for a talent-based explanation.
-- **Model rule:** when presented with generalized value claims, Tomari may demand causal evidence and offer a measurable alternative model.
+- The echo 分からない is followed by a separate question. She keeps 先輩 while citing singing and a win as evidence for a talent explanation (E278–286).
+- Demand a ground, offer a competing cause. This can be quite specific without supplying a measurement, a forecast method or a refutation of the first account.
 
 #### Direct-system investigative language
 
-- `直接 入部して学ぼうと判断し 行動しました` frames joining as deliberate inquiry/action rather than affective enthusiasm.
-- This formal causal chain is characteristic of Tomari's self-explanatory register.
+- Tomari gives the same アグリーです to two people (E105, E118). 申し上げている frames a plainer 練習する, then それだけです (E121–122). A chain of formal decisions, from 直接 to 判断 to 行動, lets her state a reason for joining without saying whether she looked forward to it (E308–311). The child can ask her sister to take heart without ください and state her new rule in plain language. The later reckoning with lost time puts ロスト in the same breath as 後悔する (E241, 261, 368). Do not count unguarded moments by endings.
+- In her account doing the work is part of finding out. Judging the dream her sister just named, she first thinks the answer obvious, then predicts failure even with effort. Hear the でしょう after the force of いくら努力しても (E312–315).
 
 #### Protective formal intimacy
 
-- `これまでも これからも ずっと見ていくのです。姉者のことを` and `もう… 傷ついてほしくない` preserve formal sentence structure while carrying highly personal attachment.
-- Do not infer emotional distance from grammatical formality.
+- `これまでも これからも ずっと見ていくのです。姉者のことを` and `もう… 傷ついてほしくないのです` preserve formal sentence structure while carrying highly personal attachment (E325–328).
+- She adds whom she will watch, 姉者のことを, then whom she wants spared, 姉者に. The に marks who could suffer in 傷ついてほしくない. Her voice can thin without giving up politeness. Compare the plain warning in S3E02 E469–472. It predicts injury without limiting the outcome to injury alone. The other voice at the end of E328 is likely Natsumi calling her name. Tomari breaks away on a quick, high intake. A separate audible breath in the hall is probably Kanon’s. Her formal declaration of liking gives way to a plain wish that her sister will keep smiling. It is the liking that later counts as 事実 (E323–328, 374–375, 407).
 
 #### Norm-responsive apology
 
@@ -3537,25 +3539,25 @@ At the table `通常` and `かと` leave a margin. She uses `お構いなく` tw
 
 #### `姉者`
 
-- Strongly attested across childhood/present sibling states; preserve as Tomari -> Natsumi address marker when relation/context supports it.
+- She puts スクールアイドルを after the question and follows a settled 分かりました with a promise to prove futility (E135, 145–147). Listen for the two reactions. A bright breath, likely Natsumi, near 452.08 after E145, then a catch about 453.6 after では as her face changes. The little 速っ at E149 sounds like Kanon. The kin term extends across childhood defense, the challenge to dream and the quiet question on the journey, before the station view. She can tell her sister to take heart and press a harsh forecast using the same address (E14–20, 237–245, 312–328, 402).
 
 ### Shibuya Kanon
 
 #### Generative-rivalry formulation
 
-- `お互い 足を引っ張り合うんじゃなく / 高め合って` explicitly contrasts sabotage with reciprocal improvement.
-- `最高の歌` / `最高の思い出` expands the rivalry endpoint beyond rank while preserving real competition.
+- お互い with 足を引っ張り合うんじゃなく and 高め合って. She sets getting in each other’s way against improving together. The echo of mutual effort survives the change of verb (E95–98).
+- She answers 本気 on winning with 本気 applied to making music with her partners. Two projects for the school, song and a memory, lead to a clipped reply from Margarete (E85–99). She asks Tomari about motivation, then specifies school idols and asks about growing interest. L R04 and W10 hear 興味出てきた？ The latter question is missing in E120 and B120. Her laugh and そっか close the exchange.
 
 #### General-principle mode can be interrupted
 
 - `夢を持っているから 自分が思っていた以上の力を出せる` is an abstract portable proposition.
-- S3E04 supplies a necessary simulation limitation: such principle-language can be challenged as overgeneralized, and Kanon need not dominate the conversational resolution.
+- Speeding toward a personal example she can be stopped mid-turn. At E316 a much higher 待って after Mei’s outburst is very likely Kanon going after Tomari. Later the generalization changes. Nobody knows the future. Tomari can still ask what follows if the effort fails (E287–292, 319–322).
 
 ### Wien Margarete
 
 #### Self-authored persistence mode
 
-- `私だったら 誰がなんと言おうと諦めないわ` is a concise first-person counterfactual/resolve formulation.
+- 私だったら gives the limit on her refusal to give up. Set its even resolve beside Chisato’s segmented question, cutting in while Margarete still has hold of Kanon’s cheek, the smaller aside about a spy and the brisk supply of ラスク for Kanon’s description of a snack (E100–116, 339–354). She has used 冬毬は to ask Kanon about an absent member (S3E03 E242). The reference to あの子 here is also to Kanon about Tomari. Neither gives us direct address between those teammates.
 - Use as evidence of stubborn dream persistence, not a generic encouragement script toward others.
 
 #### `フン！` longitudinal audit — no new S3E04 occurrence
@@ -3563,25 +3565,38 @@ At the table `通常` and `かと` leave a margin. She uses `お構いなく` tw
 - Corrected Japanese SRT contains no Wien `フン` / `ふん`.
 - English layers contain no `Hmph`.
 - Natsumi's `ふんぬ` is excluded by speaker and function.
-- **Canonical baseline remains:** S2E11 two distinct uses + S3E02 rule-trapped pride-preserving objection.
+- **Context check.** S2E11 E107 after the public reply, E234 at the phone encounter and E322 with a dismissal. S3E02 E31 at the amended notice admits satisfaction as well as objection. Four written occasions across those two episodes. Keep the earlier S2E03 café attribution, longer S3E02 E172 and uncertain sounds near the laughter separate.
 
 ### Wakana Shiki
 
 #### Compact metaphor/explanation mode
 
 - `No Rain, No Rainbow.` is followed by the literal explanation `雨が降らなければ 虹は出ない` rather than an elaborate emotional speech.
-- Fits Shiki's recurrent capacity for concise conceptual contribution without requiring conspicuous performative rhetoric.
+- The low 無理 inside a bright recap. E10 and B10 stop early. C P04 and W2 hear 私はステージに立った. Mei gives a direction after Kinako’s あれ (E63). At E64 Shiki supplies クワガタ, Mei the remark about the city. Shiki follows Kinako’s 実は with Me too at E306. Shiki supplies the painful completion at E378 and the English saying at E392. The next question sounds like Mei, the explanation like Shiki (E393).
 
-### S3E04 acoustic notes for voice/formal modeling
+### Different ways of speaking up for someone
 
-- childhood failure/rain ~00:39–01:11: median 100 ms mixed-track RMS **−36.20 dBFS**.
+- **A remark passed round the room.** Sumire speaks of the older sister (E265). Keke’s マニーよりも yields to Mei’s 夢を追いかけて (E266). Shiki gives it a verdict about Tomari’s displeasure. Kinako turns it into a request for agreement (E267). The お姉ちゃん in this exchange gives no evidence of a change in Tomari’s usage.
+- **Kinako.** From a small ひどい to the spaced finish on 夢のまた…夢. She takes over from Natsumi’s 感動？ with そうっす inside E382. Listen for the push into でも, her self-reference as きな子, and the pitch lifting on よね as she asks them to share an inference. She gives the little laugh at E414 as Natsumi looks toward her. Her から makes hurt a reason for expecting a smile (E314, 363, 381–390, 414).
+- **Mei.** An angry この野郎 when another person predicts failure. In her own company, a pause before 自分, then a strong すげ〜よ for the person in front of her. She makes a wish bigger with the repetition of いいじゃん and a long でっかい (E316, 385–387, 396–397).
+- **Ren.** She can move from the flat rule of one group to a startled reminder about practice. Hear the upward answer about 夏美さん after Tomari’s はい in E274. Her own response to the disclosure is plural, 皆さん (E66, 162, 274–275, 305).
+- **Keke.** A demand louder than the first question, a stumbling reading of a station name and a nickname breaking from a clutch at a toy. Later the report of no response comes from the table top. She can also stop someone without having to say a word (E69–70, 170, 301, 330–338, 379–381).
+- **Sumire.** The satisfied フッ barely precedes hesitation from Nanami. Later even the familiar ギャラッ is cut short. Distinguish the sharp accusation, the conjecture and the wary confirmation question (E73–76, 159, 185–187).
+- **Chisato.** A probable question about reception and a challenge to Tomari’s assumption. She is the likely voice asking for Margarete’s view while Kanon is trying to get free of the pinch (E345b, first part of E347 and E348). Margarete reacts at the start of E346 and at the end of E347, then gives her answer in E349. The laugh and acknowledgment in E350 are probably Chisato’s. A softer observation from the corridor. Keep the last speaker qualified. The assent that follows sounds like Kanon (E57–61, 273, 398–399).
+- **Natsumi.** She can sound delighted to name herself on camera. 夏美はここですの can also carry on in a device over a flustered live explanation. The isolated ナッツー at E204 is harder to assign than the later cry from Keke. 夏美、うるさいわよ comes through under the repetitions. Possibly the mother, whose call about cake has an explicit tag at E232. There is a series call over the logo after the last alert. Neither addition has an individual caption. Contrast her live name call and the collective answer at the fountain (E51–56, 196–205, 420–421).
+
+### S3E04 acoustic notes for voice and form
+
+For the seven bounded passages below use the 48 kHz archive, arithmetic mean of channels, median dBFS across complete disjoint 100 ms blocks. [Source record](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e04-source-note) gives original stereo and alternative folds.
+
+- Childhood at the fountain before the rain marker, 39–71 s. **−36.20 dBFS**.
 - institutional/rivalry block ~03:28–05:15: median **−29.48 dBFS**.
 - Tomari anti-dream challenge ~06:57–07:42: median **−34.01 dBFS**.
 - failed-dream origin ~11:08–13:24: median **−36.65 dBFS**.
 - Onitsuka-house argument ~13:54–16:48: median **−31.69 dBFS**.
 - reflective second-year discussion ~17:08–20:39: median **−33.26 dBFS**.
-- final Natsumi/Tomari declaration ~20:44–22:10: median **−31.49 dBFS**, but contains a pronounced low-energy interval with 5-second medians around **−47 to −49 dBFS** near 20:50–21:05 before progressive rise.
-- ending-song surface ~22:12 onward: median **−22.33 dBFS**.
+- Arrival to partway through the group call, 1244–1330 s. **−31.49 dBFS**. Three five-second medians from 1250 s are −47.18, −48.76 and −47.76. The broader rise includes a dip between the windows starting at 1310 and 1315.
+- Ending region from 1332 s. **−22.38 dBFS** over 900 complete blocks to 1422.0 s, −22.30 over 870 to 1419 s. Both include material beyond the song. The earlier −22.33 leaves the endpoint unspecified. The music is already audible at 1332.
 - Treat as AM/formal evidence only; do not infer timbre, instrumentation, or actor intention from these values.
 
 
