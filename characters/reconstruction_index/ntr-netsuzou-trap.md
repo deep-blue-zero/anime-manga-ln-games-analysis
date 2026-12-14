@@ -10,11 +10,52 @@ Recorded assessments of subjects in the `ntr-netsuzou-trap` namespace of the [Ch
 
 - Registry file: [`characters/reconstruction_capabilities/ntr-netsuzou-trap/fujiwara@manga.jsonl`](../reconstruction_capabilities/ntr-netsuzou-trap/fujiwara@manga.jsonl)
 
+<a id="ntr-netsuzou-trap-fujiwara-manga-model-ledger-dyad-20261214-01"></a>
+
+#### Assessment `ntr-netsuzou-trap-fujiwara-manga-model-ledger-dyad-20261214-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `ntr-netsuzou-trap:fujiwara`
+- Scope: continuity `ntr-netsuzou-trap-manga`
+- Source boundary: Only the four REVIEWED items curated on Fujiwara's discovery row at basis\_commit, each read in full: the mainline character monograph \(04 Character Analysis/NTR\_FUJIWARA\_MONOGRAPH.md\), the reconstruction model \(NTR\_FUJIWARA\_RECONSTRUCTION\_MODEL.md, model\_state POSTCORPUS\_UNTESTED, do\_not\_use\_as\_literary\_evidence true\), the selective evidence ledger \(NTR\_FUJIWARA\_EVIDENCE\_LEDGER.md, do\_not\_use\_as\_literary\_evidence true\) and the Hotaru-Fujiwara relationship synthesis \(05 Relationship Synthesis/NTR\_HOTARU\_FUJIWARA\_RELATIONSHIP\_SYNTHESIS.md\), all active\_provisional. Their boundary is the Japanese numbered manga V01-V06 with routed embedded material, plus the separately admitted LateWinter \(NTR-JP-LW\) appendices in the model, ledger and synthesis. Not curated and not used: the sequential and LateWinter readings, the cumulative ledgers, the ensemble network, the full-series synthesis, the LateWinter character addenda, the two reconstruction validation audits and the source map. The evaluator inspected no primary source.
+- Temporal boundary: Fujiwara's mainline states F-V01 to F-V06 \(Japanese manga V01-V06, image-located\), with the V04 historical montage \(the earlier Hotaru-Fujiwara pairing and its terms\) kept as a past state revealed in V04, not a V04 present action. LateWinter is an evidence checkpoint only: F-V06 is his last observed behavioural state, and nothing after it is modelled.
+- Basis commit: `6b04c1017e0907b0b9355bdd35acdf8cf9e94b94`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `060d997052bd9ea7632cb9110eb2e7beac67820b4c3552c7def987028927c0af`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` CONDITIONAL; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `DIALOGUE` condition: Short written exchanges with Takeda, Yuma or Hotaru inside a stated F-V gate, using the speech functions the model records \(partial or insinuating account to Takeda, disclosure pressure to Yuma, arrangement framing about Hotaru\).
+  - `DIALOGUE` condition: Illustrative only, never presented as quotation; no Japanese register, catchphrase or acoustic claim beyond the recorded functions.
+  - `DIALOGUE` condition: No new interlocutor, and no generated threat, demand or publication decision, which the model leaves unmodelled.
+  - `CROSS_SCENARIO` condition: Takeda asks him to interpret Yuma's confusing attachment while Fujiwara holds information Takeda lacks \(F-PC01\), or directly asks him to account for a harmful intervention with no effective restraint on his answer \(F-PC03\).
+  - `CROSS_SCENARIO` condition: Predict the order of his response only: a critical or partial account, or a justification and culpability minimisation, before any full helpful clarification.
+  - `CROSS_SCENARIO` condition: Do not predict whether he demands, keeps, discloses or publishes, or whether a challenge produces violence.
+  - `CROSS_SCENARIO` bounds: chronology A stated gate from F-V02 to F-V06, with that gate's information; nothing after F-V06.; interlocutor Takeda as his friend and confidant; no other interlocutor is sampled for these two rules.; settings The manga's school and friend network, in a free private conversation.; Behavioural prediction of response order only; no generated coercion, violence or publication.; No invented motive hierarchy or interior biography.
+  - `ROMANCE_RELATIONSHIP` condition: Account-giving about the Hotaru-Fujiwara arrangement at the V06 departure state when Yuma asks directly \(F-PC04\): limited arrangement terms and conditional exit rather than a devoted-romance claim.
+  - `ROMANCE_RELATIONSHIP` condition: The located terms and their unequal enforcement from the synthesis's state table, V01-V06, as context, not as a prediction of new acts.
+  - `ROMANCE_RELATIONSHIP` condition: No prediction of a breakup scene, jealousy, violence or any new partner.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` B; `VOICE_REGISTER` C; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` B; `INTERIORITY` E; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` D; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` B; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `curated-subset-only` (evidence gap): Grades rest on the four curated items. evidence-gaps at basis\_commit lists eleven eligible\_unenrolled files, none dedicated to him: the ensemble relationship and knowledge network, the V02 and V06 deep readings, the information, relationship and consent ledgers, the LateWinter reading and character addenda, the local and LateWinter reconstruction validation audits and the source map. Enrolling the validation audits could change NEGATIVE\_EVIDENCE and CONFLICT\_BEHAVIOR.
+  - `demand-mechanism-misses` (evidence-backed limitation): The original conditional-demand forecasts missed their component at the first separate windows \(F-R02 at V04/S0019-0020; F-R03 at V05/S0076\). Later exposure or retained leverage cannot rescue those misses.
+  - `last-observed-state` (evidence-backed limitation): F-V06 is his last observed state. LateWinter adds only a retrospective attribution; no remorse, accountability, breakup or later life is observed.
+  - `motive-and-interior-open` (evidence-backed limitation): No motive hierarchy, fear inventory, trauma or remorse is supplied; the sources state the sparse interior as a gap, which must not be filled by invention.
+  - `provisional-authority` (evidence-backed limitation): All four curated items are active\_provisional; the model and ledger carry do\_not\_use\_as\_literary\_evidence; current Drive-byte equality of the source witnesses is unverified.
+  - `testimony-not-fact` (evidence-backed limitation): His knowledge of Hotaru's work, his location ignorance, his pregnancy and paternity statements and the dissemination mechanics are testimony or attribution; the send action, reach and all-copy persistence are unshown.
+  - `unmodelled-switch` (evidence-backed limitation): The model deliberately leaves unmodelled when he moves from private leverage to exposure, and whether a refusal or challenge produces violence; the corpus shows several branches without a repeated switch condition.
+  - `untested-rules` (evidence-backed limitation): F-PC01 to F-PC05 are POSTCORPUS\_UNTESTED; the LateWinter review found no diagnostic opportunity for any of them.
+- Evidence at basis commit:
+  - [`ntr-netsuzou-trap:fujiwara@manga#reviewed-hotaru-fujiwara-relationship-synthesis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/6b04c1017e0907b0b9355bdd35acdf8cf9e94b94/series/ntr-netsuzou-trap/05%20Relationship%20Synthesis/NTR_HOTARU_FUJIWARA_RELATIONSHIP_SYNTHESIS.md)
+  - [`ntr-netsuzou-trap:fujiwara@manga#reviewed-mainline-evidence-ledger`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/6b04c1017e0907b0b9355bdd35acdf8cf9e94b94/series/ntr-netsuzou-trap/04%20Character%20Analysis/NTR_FUJIWARA_EVIDENCE_LEDGER.md)
+  - [`ntr-netsuzou-trap:fujiwara@manga#reviewed-mainline-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/6b04c1017e0907b0b9355bdd35acdf8cf9e94b94/series/ntr-netsuzou-trap/04%20Character%20Analysis/NTR_FUJIWARA_MONOGRAPH.md)
+  - [`ntr-netsuzou-trap:fujiwara@manga#reviewed-mainline-reconstruction-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/6b04c1017e0907b0b9355bdd35acdf8cf9e94b94/series/ntr-netsuzou-trap/04%20Character%20Analysis/NTR_FUJIWARA_RECONSTRUCTION_MODEL.md)
+- Supersedes: `ntr-netsuzou-trap-fujiwara-manga-monograph-20261122-01`
+
 <a id="ntr-netsuzou-trap-fujiwara-manga-monograph-20261122-01"></a>
 
 #### Assessment `ntr-netsuzou-trap-fujiwara-manga-monograph-20261122-01`
 
-- Recorded status: `STALE` — historical record; not current readiness
+- Recorded status: `SUPERSEDED` — historical record; replaced by a successor assessment
 - Entity: `ntr-netsuzou-trap:fujiwara`
 - Scope: continuity `ntr-netsuzou-trap-manga`
 - Source boundary: Only the subject's one curated REVIEWED item at basis\_commit, read in full with its front matter: the active\_provisional mainline literary monograph on Fujiwara \(18,956 bytes; exact Japanese manga V01-V06 and explicitly routed embedded material, located by VNN SNNNN image order\). Speech is written Japanese as the monograph characterizes it; it quotes almost none of his wording, and no acoustic voice is admitted. The project's Fujiwara evidence ledger, six-state operational model, relationship and ensemble syntheses, sequential readings, cumulative ledgers, local validation audit and LateWinter materials are cited or implied by the monograph but are not curated on this subject, and no claim rests on them beyond what the monograph states, including its own reports of the F-R01 to F-R04 forecast results. The LateWinter afterstory, external side stories, the V02 adult parallel, adaptations and translations are excluded. No primary source was inspected.
@@ -47,6 +88,7 @@ Recorded assessments of subjects in the `ntr-netsuzou-trap` namespace of the [Ch
   - `unestablished-incidents` (evidence-backed limitation): The V02 bruising cause and the act and permission of the V01 room encounter are not established; only the located kick, holding and push are observed force.
 - Evidence at basis commit:
   - [`ntr-netsuzou-trap:fujiwara@manga#reviewed-mainline-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/998f0fc84030f819dd022014cec095840e47f918/series/ntr-netsuzou-trap/04%20Character%20Analysis/NTR_FUJIWARA_MONOGRAPH.md)
+- Superseded by: `ntr-netsuzou-trap-fujiwara-manga-model-ledger-dyad-20261214-01`
 - Stale reason: reconstruction\_status.py currentness at main 68ebbf120f4f57c5dab2319488823886a378b833 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#804 \(character discovery, merged at 2868e32270000efe9b056b2ee84ab503122fb799\) added the reviewed evidence items reviewed-mainline-reconstruction-model, reviewed-mainline-evidence-ledger and reviewed-hotaru-fujiwara-relationship-synthesis to the discovery row of ntr-netsuzou-trap:fujiwara@manga and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `ntr-netsuzou-trap:hotaru-mizushina@manga`
@@ -102,6 +144,55 @@ Recorded assessments of subjects in the `ntr-netsuzou-trap` namespace of the [Ch
 - Evidence at basis commit:
   - [`ntr-netsuzou-trap:hotaru-mizushina@manga#reviewed-latewinter-addendum`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/2b23daa702fdcf41a4fc63df10ea2f8a389464d2/series/ntr-netsuzou-trap/04%20Character%20Analysis/NTR_LATEWINTER_CHARACTER_ADDENDA.md)
   - [`ntr-netsuzou-trap:hotaru-mizushina@manga#reviewed-mainline-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/2b23daa702fdcf41a4fc63df10ea2f8a389464d2/series/ntr-netsuzou-trap/04%20Character%20Analysis/NTR_HOTARU_MONOGRAPH.md)
+
+### Subject `ntr-netsuzou-trap:takeda@manga`
+
+- Registry file: [`characters/reconstruction_capabilities/ntr-netsuzou-trap/takeda@manga.jsonl`](../reconstruction_capabilities/ntr-netsuzou-trap/takeda@manga.jsonl)
+
+<a id="ntr-netsuzou-trap-takeda-manga-model-ledger-dyad-20261214-01"></a>
+
+#### Assessment `ntr-netsuzou-trap-takeda-manga-model-ledger-dyad-20261214-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `ntr-netsuzou-trap:takeda`
+- Scope: continuity `ntr-netsuzou-trap-manga`
+- Source boundary: Only the four REVIEWED items curated on Takeda's discovery row at basis\_commit, each read in full: the mainline character monograph \(04 Character Analysis/NTR\_TAKEDA\_MONOGRAPH.md\), the reconstruction model \(NTR\_TAKEDA\_RECONSTRUCTION\_MODEL.md, model\_state POSTCORPUS\_UNTESTED, do\_not\_use\_as\_literary\_evidence true\), the selective evidence ledger \(NTR\_TAKEDA\_EVIDENCE\_LEDGER.md, do\_not\_use\_as\_literary\_evidence true\) and the Yuma-Takeda relationship synthesis \(05 Relationship Synthesis/NTR\_YUMA\_TAKEDA\_RELATIONSHIP\_SYNTHESIS.md\), all active\_provisional. Their boundary is the Japanese numbered manga V01-V06 with routed embedded material, plus the LateWinter \(NTR-JP-LW\) visibility checkpoints in the model and synthesis, where he does not appear. Not curated and not used: the sequential and LateWinter readings, the cumulative ledgers, the ensemble network, the full-series synthesis, the Fujiwara monograph, the LateWinter character addenda, the validation and coverage audits and the source map. The evaluator inspected no primary source.
+- Temporal boundary: Takeda's mainline states T-V01 to T-V06 \(Japanese manga V01-V06, image-located\). Within V03 the located changes are kept apart \(Hotaru's reassurance, S0023-0025; his first sight of the girls at the endpoint, S0155-0156\), and within V06 the photo receipt \(S0003\) is kept apart from Yuma's naming of Hotaru \(S0058\). The embedded NTR★C cooking lane is earlier or undated and excluded from forecast outcomes. He does not appear in LateWinter, so T-V06 is his last observed state.
+- Basis commit: `6b04c1017e0907b0b9355bdd35acdf8cf9e94b94`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `5d91babf2b61062585e05ff5a66ae658f39eb744aae45c238d2894e3852a5e8f`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` CONDITIONAL; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `DIALOGUE` condition: Short written exchanges with Yuma, Hotaru or Fujiwara, or in school settings, inside a stated T-V gate and with that gate's information only.
+  - `DIALOGUE` condition: Use the recorded functions and relationship distance \(direct inquiry and practical offers to Yuma, formal acquaintance with Hotaru, peer exchange with Fujiwara\); illustrative only, never presented as quotation.
+  - `DIALOGUE` condition: No Japanese lexical or acoustic claim beyond the recorded markers, and no new interlocutor.
+  - `CROSS_SCENARIO` condition: A new situation inside the school network matching one of T-PC01 to T-PC05: a romantic opportunity with Yuma where her discomfort is perceptible, a concrete ordinary care need, an open uncertainty about another beloved, a directly named choice, or Fujiwara presenting an exposure as done for him.
+  - `CROSS_SCENARIO` condition: Fix the gate's information first; never give him the reader's knowledge \(Hotaru's family history, the brother copy, earlier permission events\).
+  - `CROSS_SCENARIO` condition: Keep intrusion and force as available risk branches with their causal context; do not predict them, and do not exclude them.
+  - `CROSS_SCENARIO` bounds: chronology A stated gate from T-V02 to T-V06, with that gate's information; nothing after T-V06.; interlocutor Yuma as former girlfriend and continuing friend \(primary sample\); Fujiwara as friend and confidant for T-PC05 only; any other partner is outside the sample.; settings The manga's school, club and ordinary-life settings.; Behavioural prediction with illustrative speech only; no invented adult life, career or new romance.; Rules are POSTCORPUS\_UNTESTED: state the rule relied on.
+  - `MUNDANE_SOCIAL` condition: School, club, outing and meal settings with the familiar group, at a stated gate.
+  - `MUNDANE_SOCIAL` condition: Feasible practical help and modest self-presentation; no adult household management and no skill beyond what is shown \(he is not the competent snowboarder\).
+  - `ETHICAL_DELIBERATION` condition: The located distinctions only: reciprocity over performance, care without a dating price, the legitimacy of a named choice, rejection of harm presented as help.
+  - `ETHICAL_DELIBERATION` condition: Self-condemnation does not predict restraint; keep the following and the punch as counter-cases.
+  - `ETHICAL_DELIBERATION` condition: No comprehensive moral judgment, repair protocol or response to a new kind of harm.
+  - `ROMANCE_RELATIONSHIP` condition: Toward Yuma only, at a named chronology and recipient-information gate.
+  - `ROMANCE_RELATIONSHIP` condition: Retain both his hope and his reciprocity concern; a renewal bid may follow care without being its price.
+  - `ROMANCE_RELATIONSHIP` condition: No prediction of Yuma's answer, no new partner and no romance after V06.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` B; `LONGITUDINAL_STATE` B; `VOICE_REGISTER` C; `MUNDANE_BEHAVIOR` C; `RELATIONSHIP_CONDITIONING` B; `INTERIORITY` C; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` C; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` B; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `adult-life-gap` (evidence gap): No career, adult household, new romance, durable friendship outcome or full-history confrontation is shown; these are gaps, not traits.
+  - `curated-subset-only` (evidence gap): Grades rest on the four curated items. evidence-gaps at basis\_commit lists fourteen eligible\_unenrolled files, none dedicated to him: the V01, V02, V04 and V06 deep readings, the information and relationship ledgers, the ensemble network, the full-series synthesis, the Fujiwara monograph, the LateWinter character addenda, the local and LateWinter validation audits, the LateWinter coverage audit and the source map.
+  - `knowledge-gates` (evidence-backed limitation): Each state has a fixed information set; importing reader-only facts \(Hotaru's private calls and history, the brother copy, earlier permission events\) violates the model even at V06.
+  - `last-observed-state` (evidence-backed limitation): He does not appear in LateWinter; T-V06 is his last observed state.
+  - `no-intrusion-violence-rule` (evidence-backed limitation): There is no reliable general following or violence rule: V05 following and V06 punch are single observed branches that defeat a gentle model but do not give a trigger.
+  - `provisional-authority` (evidence-backed limitation): All four curated items are active\_provisional; the model and ledger carry do\_not\_use\_as\_literary\_evidence; current Drive-byte equality of the source witnesses is unverified.
+  - `refusal-unshown` (evidence-backed limitation): Yuma's exact refusal to his renewal is not drawn and is only reported; his reply to it is unknown.
+  - `untested-rules` (evidence-backed limitation): T-PC01 to T-PC05 are POSTCORPUS\_UNTESTED. Of the historical forecasts only T-R01 has bounded support; T-R02 to T-R05 had no diagnostic opportunity, and LateWinter supplied none.
+- Evidence at basis commit:
+  - [`ntr-netsuzou-trap:takeda@manga#reviewed-mainline-evidence-ledger`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/6b04c1017e0907b0b9355bdd35acdf8cf9e94b94/series/ntr-netsuzou-trap/04%20Character%20Analysis/NTR_TAKEDA_EVIDENCE_LEDGER.md)
+  - [`ntr-netsuzou-trap:takeda@manga#reviewed-mainline-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/6b04c1017e0907b0b9355bdd35acdf8cf9e94b94/series/ntr-netsuzou-trap/04%20Character%20Analysis/NTR_TAKEDA_MONOGRAPH.md)
+  - [`ntr-netsuzou-trap:takeda@manga#reviewed-mainline-reconstruction-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/6b04c1017e0907b0b9355bdd35acdf8cf9e94b94/series/ntr-netsuzou-trap/04%20Character%20Analysis/NTR_TAKEDA_RECONSTRUCTION_MODEL.md)
+  - [`ntr-netsuzou-trap:takeda@manga#reviewed-yuma-takeda-relationship-synthesis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/6b04c1017e0907b0b9355bdd35acdf8cf9e94b94/series/ntr-netsuzou-trap/05%20Relationship%20Synthesis/NTR_YUMA_TAKEDA_RELATIONSHIP_SYNTHESIS.md)
 
 ### Subject `ntr-netsuzou-trap:yuma-okazaki@manga`
 
