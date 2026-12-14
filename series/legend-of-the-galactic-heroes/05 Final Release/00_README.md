@@ -14,14 +14,19 @@ character_reconstruction_runs:
 - run_id: LOGH-MACRP-01
   protocol: governance/source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md
   modes: MACRP-T with MACRP-R components; MACRP-F not authorized
-  pass_state: blocked
+  pass_state: completed
   run_record: series/legend-of-the-galactic-heroes/06 Character Reconstruction/LOGH-MACRP-01/LOGH_MACRP_01_RUN_RECORD.md
   held_artifacts: []
-  outputs_authority: draft_noncurrent; no output is current until accepted and promoted through the owner route
+  outputs_authority: >-
+    Current derived character references under architecture v1.1 Part XII.
+    Run drafts, findings and tests remain noncurrent provenance.
+  character_directory: "series/legend-of-the-galactic-heroes/06 Character Reconstruction/LOGH_MONOGRAPH_QUALIFICATION_RECORD.md"
+  claim_revision_ledger: "series/legend-of-the-galactic-heroes/03 Evidence and Crosswalk/LOGH_CLAIM_REVISION_LEDGER.md"
+  discovery_and_evaluation_leads: >-
+    The directory lists the 52 profile paths, boundaries and remaining gaps.
+    Run record Section 13 identifies the shared tables, evidence changes and test limits.
   next_authorized_action: >-
-    The bounded U13 review and U14 test are complete. Stop here.
-    Owner decision required for further work or promotion. All outputs
-    remain noncurrent. See run record Sections 1, 12.2 and 13.
+    None in this run. See the owner decision and closure in Sections 1, 12.2 and 13.
   registration_note: Administrative routing metadata under AGENT_ROUTING Section 8.2; no analytical content of this release is changed
 ---
 

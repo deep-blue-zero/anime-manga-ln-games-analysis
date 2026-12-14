@@ -2,16 +2,16 @@
 title: Manga / Anime Medium and Inspection-Lane Routing Policy
 artifact_id: MANGA_ANIME_MEDIUM_AND_INSPECTION_LANE_ROUTING_POLICY
 artifact_type: medium_inspection_lane_routing_policy
-version: "1.1"
+version: "1.2"
 status: canonical
 scope: corpus-wide routing of source media to reference methods, inspection lanes, lane claim permissions, and series adoption of continuous audiovisual analysis
 created: 2026-10-24
-last_updated: 2026-11-28
+last_updated: 2026-12-13
 maintainer: Claude + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 canonical_home: governance/source-policies/MANGA_ANIME_MEDIUM_AND_INSPECTION_LANE_ROUTING_POLICY.md
-drafted_against_commit: 6a3afaaf1bb61e0993db379ab4074c46e9ea98dd
+drafted_against_commit: 05c6712afc42bbb14000485d89eb72e68a57c197
 supersedes: null
 superseded_by: null
 ---
@@ -126,13 +126,16 @@ Either lane may contest the other only with evidence on a channel it can inspect
 
 ## 5. Current owner lane assignment
 
-**Dated operational fact, owner-reported 2026-10-24.** This records the owner's present division of labor (`OWNER_REPORTED_WORKFLOW` under reasoning policy Section 6). It is not a provider snapshot, a capability certification, or a benchmark. Each session still verifies its capabilities under topology Section 5.
+**Owner-reported baseline 2026-10-24; owner-authorized candidate expansion 2026-12-13.** This records the owner's division of labor and permitted routing options (`OWNER_REPORTED_WORKFLOW` under reasoning policy Section 6). The expanded options are prospective, not claims of completed calibration or prior use. They are not a provider snapshot, a capability certification, or a benchmark. Each session still verifies its capabilities under topology Section 5.
 
-| Provider surface | Owner-assigned responsibility | Lanes normally used |
+| Provider surface | Owner-assigned or candidate responsibility | Eligible lanes, conditional on actual verification |
 |---|---|---|
-| OpenAI ChatGPT / Codex | Primary literary analysis and writing; sequential readings, monographs, synthesis | `TEXT`, `STILL_IMAGE`, `BUNDLE_MEDIATED` |
-| Anthropic Claude | Repository automation, tooling, governance, and scheduled maintenance agents | `TEXT`, `STILL_IMAGE` when assigned analytical work |
-| Google Gemini | Audiovisual specialist: performed voice and musical dramaturgy | `CONTINUOUS_AV` |
+| OpenAI ChatGPT / Work / Codex | Literary analysis and writing; sequential readings, monographs, synthesis; GPT-6.3 Astra as an additional AV principal, specialist, reviewer or integrator | `TEXT`, `STILL_IMAGE`, `BUNDLE_MEDIATED`; conditional `CONTINUOUS_AV` for an adequately verified AV surface |
+| Anthropic Claude | Repository automation, tooling, governance, and scheduled maintenance agents; assigned literary analysis | `TEXT`, `STILL_IMAGE`, `BUNDLE_MEDIATED` when qualified |
+| Google Gemini / Antigravity | Audiovisual analysis, performed voice, musical dramaturgy and independent review | `CONTINUOUS_AV`, other verified lanes |
+| Meta Muse Code | Muse Wonder Full as an additional AV principal, specialist, reviewer or integrator; technical tooling | `TEXT`, `STILL_IMAGE`, `BUNDLE_MEDIATED`; conditional `CONTINUOUS_AV` for an adequately verified AV surface |
+
+No provider has exclusive assignment to an inspection lane. Select from the [reasoning policy's dated candidate configurations](MANGA_ANIME_REASONING_AND_MODEL_ROUTING_POLICY.md#54-provider-neutral-audiovisual-model-resolution-checked-2026-12-13) only for the responsibilities the actual participant can perform. Provider diversity is optional; independent source-aware review remains mandatory wherever the governing execution and reconciliation protocols require it. Preserve established adequate workflows and do not change earlier recorded capabilities.
 
 When the owner changes this assignment, update this table and its date. Series methods should name lanes, not providers, so an assignment change requires no series restructuring.
 
@@ -175,6 +178,10 @@ This mapping shows how one mature method would split. It is illustrative and is 
 This policy creates no validator, schema, workflow, or new evidence object. It does not change episode-bundle semantics, video-escalation states, repository roles, or the reasoning policy's provider snapshot. It does not authorize any source acquisition, paid service, or new tool.
 
 ## Changelog
+
+### v1.2 - 2026-12-13 - Additional owner-authorized AV candidates
+
+Extends the dated owner routing assignment to allow GPT-6.3 Astra and Muse Wonder Full alongside Gemini, conditional on verified capabilities and role-specific calibration. Retains the established division of labor, lane definitions and claim permissions; no new source, spending, publication or repository authority is granted.
 
 ### v1.1 - 2026-11-28 - Claim-appropriate evidence delivery
 
