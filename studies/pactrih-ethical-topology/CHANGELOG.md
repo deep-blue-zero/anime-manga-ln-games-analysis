@@ -2,7 +2,8 @@
 
 ## Unreleased
 
-- No additional source admission or rescoring of inherited subjects is included.
+- Add the eligibility, assessment, currentness and calibration method, with append-only maintenance records and a pilot run. No published score, row, projection or cluster changes.
+- Record the real-browser check of atlas v4, which had been open since the v13/v4 release.
 
 ## 2026-12-10 — CSV v13 / Interactive Atlas v4 character additions
 

@@ -34,7 +34,7 @@
   "generator": "scripts/build_atlas.py",
   "review_receipt": "audits/ADDITION_REVIEW.md",
   "validation_report": "audits/VALIDATION_REPORT.md",
-  "browser_acceptance": "pending; draft PR only",
+  "browser_acceptance": "passed 2026-12-14; audits/BROWSER_ACCEPTANCE.md",
   "embedding_sha256": "8d7f54eb6e1d25d178f671119f12f1e80a485e91d8126a06d85aeb9ab282e6aa",
   "artifacts": {
     ".repository/study-registry.json": {
@@ -42,12 +42,12 @@
       "sha256": "eae67519f4acce5a2ea02180fafb5399b7f60a4ff3abcb86a7c46dc946e1c88b"
     },
     "CHANGELOG.md": {
-      "bytes": 2239,
-      "sha256": "8720bc1ac13388cc9b04a9fc5a861633988694ffb14c6fc0c0a25523826a12dd"
+      "bytes": 2430,
+      "sha256": "ee9ceaa3d4fb893e6cba64f14195388ea2fd36f6c2d6c12986d2953251eae6b1"
     },
     "README.md": {
-      "bytes": 6009,
-      "sha256": "ebf9497f1cad70c53286c954958e2636dc33f5998b25dbdf68bff92967a59bac"
+      "bytes": 6768,
+      "sha256": "a95baf95d595c529e3be4b1b36820b4d15d16efc1c3e210e5f348078aba918bc"
     },
     "audits/ADDITION_REVIEW.md": {
       "bytes": 12695,
@@ -65,6 +65,10 @@
       "bytes": 55878,
       "sha256": "f43a497435fe64ed9ba138f6fd53e1224f7d872c349547cd74f2dda3d143d4dd"
     },
+    "audits/BROWSER_ACCEPTANCE.md": {
+      "bytes": 2398,
+      "sha256": "c98edd6354d8061ff7841f5a618f4ff073f5c3cc0bd3b4732c0132e937fd0a25"
+    },
     "audits/CROSS_REVIEW.md": {
       "bytes": 52572,
       "sha256": "286a3015739eeb5dca067505941dc397f9617ba9a5e80b661f22a61cec03e335"
@@ -78,16 +82,16 @@
       "sha256": "ba85ca8ef8d3d4dfe8d0c94ce9f67d0cc7e1b2bece2b3b3a53ff6a28e8bab975"
     },
     "audits/README.md": {
-      "bytes": 1825,
-      "sha256": "8c73b9174ce490c92c4790b1cfefc5596454c0e4a35ee34cc874f4dcb290fd73"
+      "bytes": 1984,
+      "sha256": "9d495f1b1d6d874f0a6341276367d06e430ec1148fea5305706cecf3feac5af3"
     },
     "audits/TECHNICAL_REVIEW.md": {
       "bytes": 12708,
       "sha256": "b5a7d671a04861b30efc39c01efef5610e2c5172a7d426f38ce4beaeeb4d285e"
     },
     "audits/VALIDATION_REPORT.md": {
-      "bytes": 3969,
-      "sha256": "dc23ada92a74d0002c9729748fbb0bb8cc6a73650b222252bf279205d44f1566"
+      "bytes": 3952,
+      "sha256": "e86c555036830982b3701a2de7e90bdcb09d48d285de9735b6ccd1902eb8c205"
     },
     "audits/projection_metadata.json": {
       "bytes": 22438,
@@ -118,8 +122,8 @@
       "sha256": "3fd9760560b56c53947f67a70e36c2d240f5865cbec4b149468541f466974b60"
     },
     "methodology/README.md": {
-      "bytes": 490,
-      "sha256": "040ff72d560d6358b84329c38322fa2f25923484dc675c077ebe3da9d4305077"
+      "bytes": 787,
+      "sha256": "778d57c2b925f7090a498922c96516fea383a07848d09415a99c3393205480a2"
     },
     "methodology/SCORING_PROTOCOL.md": {
       "bytes": 6504,
