@@ -129,7 +129,7 @@ The following mutable ledgers now have canonical homes under `06 Evidence and In
 
 They are **active_provisional** cumulative infrastructure. Episode deep readings remain the local interpretive authority; the ledgers normalize that evidence for longitudinal character reconstruction, speech modeling, and later novel-situation probes.
 
-All four ledgers remain registered against both frozen seasonal authorities: [LLS_SEASON1_FROZEN_CHECKPOINT.md](../03%20Season%20Checkpoints/LLS_SEASON1_FROZEN_CHECKPOINT.md) and [LLS_SEASON2_FROZEN_CHECKPOINT.md](../03%20Season%20Checkpoints/LLS_SEASON2_FROZEN_CHECKPOINT.md). The musical-dramaturgy ledger is the fifth existing cumulative home and retains its distinct S3E02 backfill boundary.
+All four ledgers remain registered against both frozen seasonal authorities: [LLS_SEASON1_FROZEN_CHECKPOINT.md](../03%20Season%20Checkpoints/LLS_SEASON1_FROZEN_CHECKPOINT.md) and [LLS_SEASON2_FROZEN_CHECKPOINT.md](../03%20Season%20Checkpoints/LLS_SEASON2_FROZEN_CHECKPOINT.md). The [Music ledger](../06%20Evidence%20and%20Indexes/LLS_MUSICAL_DRAMATURGY_LEDGER.md) is the fifth cumulative home. Its event index and [backfill status](#existing-musical-dramaturgy-backfill) track how far the music analysis has reached.
 
 Modeling rule:
 
