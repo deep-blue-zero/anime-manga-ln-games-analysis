@@ -2591,7 +2591,7 @@ Chisato admits she can hardly imagine daily life without Kanon. In the same exch
 
 ### First-year cohort → Kanon / Liella! future @ S2E12
 
-On the practice bench, Kinako sighs and Natsumi asks how the seniors are getting on. Mei responds that the juniors have no business deciding the matter for Kanon. The Japanese name tag and the native-resolution view of Natsumi speaking resolve that division. Mei questions the timing of the opportunity and also asks what right the first-years have to tell Kanon what to do. Shiki names the prospect of eight. Natsumi calls the break over, giving the juniors a decision they can act on. That evening at school, Kinako affirms the statements from Keke, Sumire and Ren. Mei adds 「私も」, Shiki says “Me too” in English, and Natsumi follows. The owner's direct playback establishes this order. Aligned NHK E cues 220–221 place the replies around BD 11:33–11:37 and group them without individual names. Kinako says she has trouble imagining the group without Kanon (E0350–0351). After two bids for center, Mei asks if it can be done. Shiki recalls Kanon’s encouragement. Kinako offers to try. This is an exchange among juniors, with no third explicit bid (E0366–0373). During the rally after Chisato’s promise, G12 hears Shiki answer a different remark from Mei with a second “Me too” in the shared E0380–0381 interval (13:34.20–13:37.44). [G12 §§2.5, 2.11, 5.1.]
+On the practice bench, Kinako sighs and Natsumi asks how the seniors are getting on. Mei responds that the juniors have no business deciding the matter for Kanon. The Japanese name tag and the native-resolution view of Natsumi speaking resolve that division. Mei questions the timing of the opportunity and also asks what right the first-years have to tell Kanon what to do. Shiki names the prospect of eight. Natsumi calls the break over, giving the juniors a decision they can act on. That evening at school, Kinako affirms the statements from Keke, Sumire and Ren. Mei adds 「私も」, Shiki says “Me too” in English, and Natsumi follows. The owner's direct playback establishes this order. Aligned NHK E cues 220–221 place the replies around BD 11:33–11:37 and group them without individual names. Kinako says she has trouble imagining the group without Kanon (E0350–0351). After two bids for center, Mei asks if it can be done. Shiki recalls Kanon’s encouragement. Kinako offers to try. This is an exchange among juniors, with no third explicit bid (E0366–0373). During the rally after Chisato’s promise, Shiki answers Mei’s excitement with a second “Me too” in the shared E0380–0381 interval (13:34.20–13:37.44). Mei’s excited shout gets a short, lower English reply (G12 §§2.5, 2.11, 5.1 and S2E12-R1/R2).
 
 ### Mei and Ren at the piano @ S2E12
 
@@ -3424,90 +3424,102 @@ At F605 a passerby appears as Natsumi cries for help. Similar braids reappear by
 ### Natsumi -> Tomari @ S3E08
 
 - **Prior condition:** wants Tomari to witness her accepted-risk dream without converting protection into veto.
-- **Trigger:** shared-song process fails because Tomari rejects discussion/joint ownership.
-- **Behavior:** moves from task argument into unrestricted relationship claim: wants Tomari to talk to her about anything, including matters unrelated to school idols; explicitly says she loves Tomari.
-- **Relational function:** secures the sibling bond independently of agreement about the disputed activity.
+- **First difficulty.** She names Tomari’s side in the meeting. It is when she gets to the final ですのよね that her voice grows small. Her friends pressed her into action in S3E07. Here she volunteers. Later she wants a song both sides can accept and a sister willing to talk. Her own snap after the refusal helps to close the discussion (E68–69,170–176).
+- **Action.** At the second visit she starts with Tomari and expands to the group. After the fall she offers to accept Tomari herself and hear everything. She will take as much time as it needs. She also wants her own pain recognized.
+- **Test.** A question about a jellyfish yields a name new to her. Kanon already knew Tomari’s enthusiasm and, like the viewer, had heard about her liking for sweets (S3E07). There are two of them running now. She can still miss what her sister wants to drink.
 - **Transition:** **STRENGTHEN / REVISE** attachment-preserving autonomy into reciprocal-disclosure invitation.
 - **Confidence:** high.
 
 ### Tomari -> Natsumi @ S3E08
 
 - **Prior condition:** protective care had become evidentiary rivalry rather than veto.
-- **Behavior:** initially maintains formal procedural refusal; after Natsumi's unrestricted relational declaration, explicitly says how much she has worried about her sister and cries openly.
-- **Relational function:** protection becomes direct attachment disclosure rather than only gatekeeping behavior.
+- **Response.** Five people in her room after she has asked for privacy. Formal refusal and attempted withdrawal. A move toward her sister when Natsumi cannot keep from crying. Apology first. Later an accusation of unfairness and an explicit statement of worry (E247–275).
+- **Ordinary exchange.** She can answer a question about a name or interrupt her sister’s pitch by saying what she likes to drink. A relationship with room for differences.
 - **Boundary:** no abstract school-idol `価値` assent is stated.
 - **Confidence:** high.
 
 ### Shiki -> Natsumi/Tomari @ S3E08
 
-- **Role:** relational diagnostician/facilitator rather than decision owner.
-- **Behavior:** identifies Tomari's opposition as conditioned by love and aversion to seeing Natsumi hurt; routes Natsumi toward direct repair.
-- **Boundary:** does not mediate the entire conversation or supply the sisters' answer.
+- **Initiative.** She wants to go at once. Offers help in the plural, answers a rebuff with a claim of friendship.
+- **Prediction.** Tomari cannot bear to see Natsumi hurt. Try smiling. Shiki even borrows the address 姉者 in talking to Natsumi. Compare Natsumi’s earlier aspiration to smile (S3E04). Shiki helps put the sisters in the same room, where tears bring Tomari closer (E188–226,251–257).
+- **Boundary.** The account of care has support. The advice is no demonstrated cure. Shiki stays, then helps with the work.
 - **Confidence:** high.
+
+### Kinako and Mei with the sisters and their guests @ S3E08
+
+Kinako, who would have been glad of senior help, makes the trip and demonstrates Shiki’s prescription with her own smile. Natsumi’s lowered gaze leaves the success of this demonstration in doubt. Later Kinako finishes a pair of sayings about rain and starts a pair of lines about improvement with the same friend. Mei, who has already spoken for the other side’s aspirations at E64–65, comes too. She lets her own reaction to the sisters be seen, guesses the joke when the jellyfish are named and makes her interest in Tomari explicit. Tomari has a less ready answer to this than to the questions about names (E185–226,276–298,385).
+
+### Mei and Wien @ S3E08
+
+Mei presents a rule that would bind the losing side. Wien accepts. They would both like to collect. Mei can credit the sound of an example and challenge its suitability, while Wien wants something new. In Tomari’s room the two make consecutive parts of a single proposal and can even catch each other crying. Mei invites the two helpers and then asks for Wien’s assent. Preserve the criticism and Wien’s worry about the selection even here (E131–160,236–246,276–279,295–297).
 
 ### Successor cohort -> senior cohort @ S3E08
 
-- **State:** seniors explicitly assign the common contest song because the younger generation will carry the group after graduation.
-- **Behavior:** younger members encounter a genuine process failure but do not simply return the problem upward; Mei explicitly rejects relying on seniors.
-- **Relational/governance function:** senior trust becomes delegated consequential authority rather than merely mentoring input.
+- **State.** Chisato makes graduation an argument for giving her four juniors two places. Wien understands that a corresponding request for younger members leaves just two people on her side.
+- **Behavior.** Mei resists asking for rescue, Kinako would welcome it, and Sumire remains present in the rebuke Mei imagines. Shiki weighs the responsibility aloud before Sumire offers assurance. Four are reported ready to work. Two more help.
+- **Consequence.** Work can be delegated even where the juniors disagree about what help they should ask for.
 - **Confidence:** high.
 
 ### Senior cohort -> successor cohort @ S3E08
 
-- **Behavior:** transfers the shared-song task under immediate representative-contest stakes and tolerates a period of visible uncertainty/failure without reclaiming authorship.
+- **Behavior.** Chisato explains, Sumire reassures and leaves a choice. Ren reads the request for time, Keke and Ren look forward to the song. We hear voices over Kanon outside. Her own access to the words is uncertain. No takeover or detailed briefing on the impasse is shown (E99–115,283–285,298–300).
 - **Relational implication:** succession is treated as real responsibility before complete mastery.
 - **Confidence:** high.
+
+### On duty at the festival @ S3E08
+
+Mei makes a case for Ren’s performance as an obligation of office. Kinako makes one for the affection it may win her. Ren hopes so. Keke’s avowed liking for the creature Sumire has to wear wins no such acceptance. Sumire’s welcome comes almost at once (G-bright). Compare the much firmer stop Tomari puts to her sister’s patter (E314–338).
 
 ### Liella! (pre-integration) -> TomaKanoTe @ S3E08
 
 - **Competitive state:** full-strength opponent under same-song/common-condition test.
-- **Post-performance behavior:** explicitly recognizes TomaKanoTe's distinct performance capacity and the reciprocal improvement produced by collision.
-- **Relational transition:** rival recognition supplies proof without requiring humiliation or denial of difference.
+- **After the song.** Chisato praises the three, Ren speaks of both sides’ effort, Kinako and Shiki of mutual improvement. Sumire credits Wien individually and later reaches for her. See also Wien’s answer below. No Liella! admission of inability at E384.
+- **Consequence.** There is a place for comparative judgment short of declaring a winner.
 - **Confidence:** high.
 
 ### TomaKanoTe -> Liella! (pre-integration) @ S3E08
 
 - **Competitive state:** genuinely intends to win.
-- **Hidden plan resolved:** if TomaKanoTe wins, its one request is eleven-member Love Live! participation.
-- **Relational implication:** separation has become a self-owned route toward a later shared form, not permanent anti-Liella! identity.
+- **Concession and plan.** Wien tells Ren that she and the others performed in a way Wien could not. Later Kanon says they meant to ask to enter together if they won. Wien initiated the conversation and Tomari echoed the incomplete formula in S3E07. Their senior gives the answer now.
+- **Limit.** Taking the two requests as separately conceived fits the surprise. Their exact history is not given.
 - **Confidence:** high.
 
 ### Wien -> Liella! @ S3E08
 
 - **What Liella! activates:** competitive intensity remains; pre-performance `勝つ` is explicit.
-- **What recognition changes:** after reciprocal performance acknowledgment, Wien can accept convergence without first obtaining a literal binary victory.
-- **Model:** rivalry remains meaningful because it produces proof/recognition; closeness does not retroactively make the rivalry fake.
-- **Confidence:** high.
+- **Response.** Chisato meets her hand across the divide (F1034). After the group compliment, Wien singles out what she cannot match in Ren and her fellows before Sumire credits her ability. She dismisses Tomari’s permission to cry and later accepts Sumire’s hand (E384–389,415). Consider also how Tomari tests Wien. At E243 even help might suggest going over to Liella!’s side. At E388 a remark about crying tests how openly she can respond to that side’s recognition.
+- **Interpretation.** A serious contest can end in acceptance without an announced win. The hope of entering together very likely preceded this acknowledgment.
+- **Confidence.** High for sequence, moderate on the work done by praise.
 
 ### Tomari -> school-idol/Liella! identity @ S3E08
 
-- **Behavioral state:** co-authors, performs, shares the eleven-member post-win plan, and joins the final Liella! declaration.
+- **Behavior.** She works with the representatives, urges fair play, opens the sung contest, features at its hinge and stands with the trio for Kanon’s statement. She and Natsumi exchange a look in the sequence of taking hands. She joins the public name.
 - **Relational/identity transition:** **STRENGTHEN** from investigator/participant into current group member identity.
 - **Conceptual boundary:** explicit abstract school-idol value agreement remains OPEN.
 - **Confidence:** high.
 
 ### Student body -> Yuigaoka school idols @ S3E08
 
-- **First intervention:** resists a direct popularity choice and proposes same-song equal-condition competition.
-- **Second intervention:** organizes signatures requesting all eleven for the district round.
-- **Relational function:** audience/support constituency becomes an organized institutional actor.
-- **Boundary:** this action enables rather than substitutes for member agency because both groups independently wanted the same eleven-member future.
+- **First intervention.** Reluctance to vote. The most frequent proposal invokes a common song and common conditions.
+- **Second intervention.** Kokono opens in the office, Yae raises the matter and Nanami offers a proposal. Its content is withheld. In the classroom Yae calls for attention and Kokono asks for writing. Nanami’s call for signatures precedes the festival. She makes the request for all eleven after the song. Keke repeats the number and Sumire asks for an explanation. Yae supplies it. The cover in Nanami’s arms appears to claim support across the three intakes (E304–312,390–401).
+- **Consequence.** Students have taken an interest before (compare S3E03). Here a specific alternative was already being prepared while the groups were composing. The students would retire the word enemy. Recall that Tomari already made a personal exception for her sister. Performance and applause can give it force without originating it.
+- **Boundary.** The students cannot speak individually for every contestant. The desire of each side comes out afterward.
 - **Confidence:** high.
 
 ### Yuigaoka school idols -> student body @ S3E08
 
 - **State:** school representatives whose internal split imposes a choice on the constituency.
-- **Behavior:** accept student-proposed equal conditions; later reveal member intent that aligns with the petition.
-- **Relational implication:** representation is reciprocal rather than one-way: students are not merely consumers of idol decisions.
+- **Behavior.** Accept a common test, decide to make a new song and divide the work. The request for eleven draws a surprised response. Kanon gives her side’s request and gets the other’s answer.
+- **Limit.** Their public answer gives the audience a group. A vote count and filing remain unshown.
 - **Confidence:** high.
 
 ### All eleven -> Liella! collective identity @ S3E08
 
 - **Prior state:** shared artistic possibility without formal merger (S3E06), then authentic rival organizations (S3E07).
-- **Behavior:** after petition and reciprocal disclosure of the same intended request, all eleven perform the public collective declaration `「Liella!」です！`.
-- **Transition:** **RESOLVE** formal organizational integration.
+- **Behavior.** Separate huddles, one number, two intended requests with a common object. The last action is taking hands in a line with Keke between Tomari and Chisato at the center. Chisato cues and the group identifies itself by name (E413–418).
+- **Transition.** RESOLVE public membership at eleven, with district entry the expressed intent.
 - **Confidence:** high.
 
 ### S3E08 relational endpoint
 
-> **S3E08 makes convergence legitimate by preserving the relationships that made separation meaningful. Natsumi secures the sibling bond independently of school-idol agreement, allowing Tomari to turn protection into direct attachment disclosure without an abstract value conversion. The younger cohort receives real responsibility from seniors and repairs its own relational/process failure rather than being rescued. Liella! and TomaKanoTe meet under equal conditions, recognize what the other can do, and discover that both groups had independently selected the same eleven-member post-win future. The student body becomes an institutional co-author through petition rather than a sovereign chooser, and all eleven finally self-identify as Liella!.**
+> **S3E08.** Students can ask for the group the singers find they already wanted. A cheering hall could put pressure on someone who disagreed. The singers still supply their own answer. Sumire makes an invitation in the short space between the school designation and the name. It gets a reply. The personal exchanges continue to matter even at the point of a collective answer.
