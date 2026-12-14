@@ -2,7 +2,7 @@
 study: PACTRIH_ETHICAL_TOPOLOGY
 artifact_type: calibration_protocol
 scope: BLIND_CALIBRATION_DRIFT_AND_PROJECTION_INTERPRETATION
-generation: V1.0
+generation: V1.1
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -72,6 +72,23 @@ Work through explanations in this order:
 Only the fifth opens an evidence review of that profile. Never adjust scores in
 bulk, shift an axis, or tune instructions until results match the anchors. A
 change to the rubric is a methodology change and needs its own review.
+
+## Testing a change to the rules
+
+Score calibration does not show whether an axis is rightly called supported. Test
+that separately before a new method version takes effect:
+
+1. Write the checks first, with what would count as failure.
+2. Choose subjects the change should affect and subjects it should not: a full
+   record of an ordinary life, a wide commitment, a high reading that is not
+   humane, and a record too thin to judge.
+3. Give each fresh context one rule text and the same evidence. Do not reveal
+   that another text exists, what changed, any score or the result hoped for.
+4. Revise only for a defect the results expose, then test the final text with new
+   contexts. Record disagreements instead of tuning them away.
+5. Compare with published scores last. A match is not the goal.
+
+The [2026-12-14 review](../audits/METHOD_REVIEW_2026-12-14.md) is the first example.
 
 ## Map movement is not ethical change
 
