@@ -2,11 +2,11 @@
 title: Manga / Anime Reasoning and Model Routing Policy
 artifact_id: MANGA_ANIME_REASONING_MODEL_ROUTING_POLICY
 artifact_type: reasoning_model_routing_policy
-version: "2.4"
+version: "2.5"
 status: canonical
 scope: corpus-wide cognitive workload classification and model resolution
 created: 2026-08-27
-last_updated: 2026-11-28
+last_updated: 2026-12-13
 maintainer: ChatGPT + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -15,14 +15,21 @@ provider_snapshots:
     model_families: [GPT-5.6, GPT-6]
     product_mapping_verified: 2026-09-13
     pricing_verified: 2026-09-13
+    av_example_models: [GPT-6.3 Astra]
+    av_product_mapping_verified: 2026-12-13
   Google:
     product_surface: Antigravity
     example_models: [Gemini 4 Neon, Gemini 4 Carbon]
     product_mapping_verified: 2026-11-26
     pricing_verified: null
+  Meta:
+    product_surface: Muse Code
+    example_models: [Muse Wonder Full]
+    product_mapping_verified: 2026-12-13
+    pricing_verified: null
 provider_verification_scope: public documentation; not the owner's live account settings
 project_mapping_status: PROPOSED_DEFAULTS_PENDING_PROJECT_CALIBRATION
-drafted_against_commit: b331a3b746622760db394ac1a79367263236336f
+drafted_against_commit: 05c6712afc42bbb14000485d89eb72e68a57c197
 canonical_home: governance/source-policies/MANGA_ANIME_REASONING_AND_MODEL_ROUTING_POLICY.md
 supersedes: null
 superseded_by: null
@@ -123,7 +130,7 @@ A change in one dimension does not establish adequacy in another. Lower effort d
 
 ## 5. Current provider snapshot and proposed resolutions
 
-**Snapshot scope.** Sections 5.1–5.2 retain the OpenAI snapshot last checked on 2026-09-13; its review prompt (Section 9) has passed, so recheck a product fact there before relying on it. Section 5.3 adds a Google Antigravity subset checked on 2026-11-26; that date does not refresh the OpenAI entries, verify pricing or establish the owner's live settings. Each provider resolves reasoning classes to configurations documented for its own environment and records actual model and effort at operation level (Section 12). No equivalence across providers is assumed. Further provider facts join only with dated official sources.
+**Snapshot scope.** Sections 5.1–5.2 retain the OpenAI snapshot last checked on 2026-09-13; its review prompt (Section 9) has passed, so recheck a product fact there before relying on it. Section 5.3 retains the Google Antigravity subset checked on 2026-11-26. Section 5.4 adds a narrowly scoped OpenAI AV and Meta Muse Code snapshot checked on 2026-12-13; it does not refresh earlier product or pricing facts or establish the owner's live settings. Each provider resolves reasoning classes to configurations documented for its own environment and records actual model and effort at operation level (Section 12). No equivalence across providers is assumed. Further provider facts join only with dated official sources.
 
 ### 5.1 Officially documented product facts, checked 2026-09-13
 
@@ -172,6 +179,27 @@ The CLI `/effort` command and status line describe the active session's effort. 
 These are candidates for an owner-authorized AV run, conditional on each participant's verified source capabilities. They do not establish that Neon is a better literary analyst or Carbon a better critic. Use the [AV reconciliation protocol's Swarm route](MANGA_ANIME_AUDIOVISUAL_RECONCILIATION_PROTOCOL.md#21-antigravity-swarm-execution-route) for ownership, independent observations and integration.
 
 Resolve labels against the current picker and official documentation when a freshness trigger fires. Preserve analytical roles and stable reasoning classes when names change; record any replacement and its reason prospectively under Sections 8–10. If a requested configuration cannot be established, disclose the mismatch and use an adequate already-authorized route, including separate sessions when needed. Do not silently substitute a model or promote requested effort into observed provenance. Ordinary inherited subagents remain valid when they meet the same independence and capability requirements.
+
+### 5.4 Provider-neutral audiovisual model resolution, checked 2026-12-13
+
+**Official documentation.** OpenAI's December 11 release describes GPT-6.3 Astra audio/video understanding in eligible Work and Codex configurations; availability differs by account and surface. Its Responses API documents targeted video reinspection and direct audio input. Persistent reasoning is a separate execution mode, not an inspection capability or mandatory reasoning level. The Work/Codex reasoning picker documents model-dependent controls; Ultra can distribute work among agents, which does not establish independent review or per-worker perception. [O6–O8]
+
+Meta documents audio and video inputs for Muse Wonder and distinguishes Muse Wonder Full as a higher-capability Muse Code subscription variant. Selecting API effort `max` does not select Full. The family-level input documentation does not establish the actual media representation, sampling, worker effort or synchronized audio/video capability of a particular Muse Code Full session. Resolve these in the chosen runtime. [M1–M2]
+
+**Owner-authorized routing candidates, provisional pending role-specific calibration:**
+
+| Model | Product surface | Requested effort example | Candidate responsibilities |
+|---|---|---|---|
+| Gemini 4 Neon | Antigravity | Extra | Principal AV inspection, performance, musical dramaturgy, specialist or independent review |
+| Gemini 4 Carbon | Antigravity | High | Independent source-aware review, targeted verification; principal if adequate |
+| GPT-6.3 Astra | Work / Codex | High–Ultra, where exposed | Principal AV inspection, targeted scene verification, independent review and corpus reconciliation |
+| Muse Wonder Full | Muse Code | High–Ultra, subject to actual picker and worker controls | Principal AV inspection, specialist analysis, independent review and corpus reconciliation |
+
+These are alternative configurations, not a ranked hierarchy or a new permanent default. Any adequate model may serve as principal, specialist, reviewer or integrator in an owner-authorized run. Same-provider independent sessions and cross-provider assignments are both valid when they meet the existing topology and reconciliation requirements. Neither provider diversity nor a premium label substitutes for independence or source-grounded review.
+
+Before assigning a `CONTINUOUS_AV` responsibility, verify each participant's actual access to synchronized moving images and audio, source-clock calibration, effective visual sampling (or record `UNKNOWN` and limit claims accordingly), and task-appropriate Japanese-language comprehension. Opening a media file, inspecting extracted frames or receiving ASR text alone does not qualify. Apply the [inspection-lane policy](MANGA_ANIME_MEDIUM_AND_INSPECTION_LANE_ROUTING_POLICY.md), [AV reconciliation protocol](MANGA_ANIME_AUDIOVISUAL_RECONCILIATION_PROTOCOL.md), and topology capability checks. No model owns the lane exclusively. If the required evidence is unavailable, use an authorized adequate route or retain the debt; do not relax the lane requirements.
+
+Record the actual model variant, surface, reasoning control, execution mode, evidence delivery and worker-specific capability separately under Section 12. Treat the effort examples as requests, not verified controls or cross-provider equivalents. Adopt configurations prospectively under Sections 8–10 and 17; preserve established adequate workflows and historical provenance. Check applicable source-disclosure permissions and data-use settings before transmitting source material, including Muse Code's Standard versus Contributor mode; this amendment grants no new permission to disclose media, train provider models, or spend money. [M1]
 
 ## 6. Provider guidance versus project judgment
 
@@ -241,7 +269,7 @@ Preserve existing authority metadata. The following fields describe recommendati
 ```yaml
 recommended_reasoning_class: DEEP_SYNTHESIS
 reasoning_policy: governance/source-policies/MANGA_ANIME_REASONING_AND_MODEL_ROUTING_POLICY.md
-reasoning_policy_version: "2.4"
+reasoning_policy_version: "2.5"
 recommended_reasoning_at_design_time: "fresh Pro Chat for substantial synthesis"
 execution_profile_ref: "<project entrypoint or handoff section>"
 ```
@@ -405,7 +433,7 @@ Generation completes only the assigned responsibility. The handoff and integrati
 
 ## Official-source references
 
-These are dated product references, not literary evidence or permanent product guarantees. OpenAI references were checked on 2026-09-13; Google references were checked on 2026-11-26. Neither set verifies a live account or run.
+These are dated product references, not literary evidence or permanent product guarantees. OpenAI [O1–O5] were checked on 2026-09-13; Google [G1–G4] on 2026-11-26; OpenAI AV/control references [O6–O8] and Meta [M1–M2] on 2026-12-13. No set verifies a live account or run.
 
 - [O1] OpenAI Help Center, *GPT-5.6 and GPT-6 Pro in ChatGPT*: `https://help.openai.com/en/articles/20001354-gpt-56-in-chatgpt`
 - [O2] OpenAI Help Center, *Managing usage with GPT-6 Astra in Work and Codex*: `https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex`
@@ -413,12 +441,23 @@ These are dated product references, not literary evidence or permanent product g
 - [O4] OpenAI Help Center, *ChatGPT Rate Card (Enterprise token-based pricing)*: `https://help.openai.com/en/articles/20001415`
 - [O5] OpenAI, [ChatGPT Work admin FAQ - Usage and cost](https://learn.chatgpt.com/docs/enterprise/work-admin-faq#usage-and-cost), checked 2026-09-13. Distinguishes shared Work/Codex usage and the shared workspace credit allocation applicable to eligible credit-based agreements.
 
+- [O6] OpenAI Help Center, [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes), December 11, 2026 entries on GPT-6.3 Astra and uploaded audio/video.
+- [O7] OpenAI, [API changelog](https://developers.openai.com/api/docs/changelog), December 11, 2026 entries on direct audio, video understanding and persistent reasoning.
+- [O8] OpenAI Help Center, [Choosing a model in ChatGPT](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt), model-specific Work/Codex reasoning controls.
+
 - [G1] Google Antigravity, [Choose a model](https://antigravity.google/docs/models): current labels and product-specific effort controls.
 - [G2] Google Antigravity, [Custom subagents](https://antigravity.google/docs/subagents): documented model tiers and context behavior.
 - [G3] Google Antigravity, [Swarm](https://antigravity.google/docs/swarm): worker models, shared communications, ownership and roster inspection.
 - [G4] Google Antigravity, [Effort command](https://antigravity.google/docs/cli/commands/effort/): active-session effort inspection and controls.
 
+- [M1] Meta, [Muse Wonder](https://dev.meta.ai/docs/muse-wonder), model inputs, Full variant availability and data-use modes.
+- [M2] Meta, [Muse Code changelog](https://dev.meta.ai/docs/muse-code/changelog), evidence that effort availability and effective settings can differ.
+
 ## Changelog
+
+### v2.5 - 2026-12-13 - Provider-neutral audiovisual routing
+
+Adds GPT-6.3 Astra and Muse Wonder Full as provisional AV candidates alongside Neon and Carbon; documents a narrowly scoped, dated provider update, per-worker capability verification, requested versus actual effort, separate execution mode and independent review. Preserves the five reasoning classes, older verification dates, accepted workflows, source controls and historical records. No new source, publication, spending or control authority is created.
 
 ### v2.4 - 2026-11-28 - Role-based compute allocation
 
