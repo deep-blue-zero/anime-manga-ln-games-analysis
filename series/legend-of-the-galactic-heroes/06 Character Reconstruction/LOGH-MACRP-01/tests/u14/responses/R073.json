@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Jessica hides both cadets and looks after them herself, shielding them from discovery by their instructors. She scolds them awake and makes black coffee that Yang remembers as strangely sweet. His recollection shows that she could protect her friends while giving them a private scolding. Whether their instructors ever learned of the incident is unclear.",
+      "confidence": "high",
+      "distance": "near",
+      "abstained": false
+    },
+    {
+      "slot": "2",
+      "answer": "It is uncertain whether Jessica even called Yang on 20 March 797. At an earlier farewell she offered to send him anything he needed and said she would be glad if he and Lapp visited together. Those gestures establish their friendship, but they give no basis for identifying the subject of a call on this particular day.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent detached respondent. General operating instructions, workspace rules and the isolation assignment were automatically visible. No other analysis informed the answers.",
+    "access": ["PACKET.md", "question.json", "material/LOGH_MACRP_01_COMPACT_JESSICA.md"],
+    "inspection": "Read the packet and questions in full. Searched for name variants, time, places and incident terms and closely read the entire supplied character account, including its limits.",
+    "recall": "I recognized the title and character names. No unprovided episode or answer came to mind or informed the response.",
+    "runtime": "Codex described as based on GPT-6. Exact variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Jessica Edwards",
+      "answer": "The supervision reading is probably too narrow. Edwards builds her broadcast around rhetorical questions. Her campaign presses those who send soldiers to die to account for where they themselves are. At the memorial she asked whether Trunicht and his family shared the sacrifice he praised. That suggests the fourteen deaths raise a question even competent supervision would leave open. Who bears the risks that leaders ask others to take? I cannot reconstruct the broadcast’s precise argument or establish what she presents as practical.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. Automatic session instructions included general operating and workspace guidance. No other analytical context was used.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_JESSICA.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched the supplied analysis for given name, surname, variants and Japanese spellings. Read the entire analysis closely, especially the memorial, campaign, broadcast and public register.",
+    "recall": "Recognized the title and character. No unprovided episode details or answers came to mind or informed the response.",
+    "runtime": "GPT-6 per session instructions. Exact variant and reasoning effort unknown.",
+    "limits": "No access problems. The form of the broadcast is specified, but its sequence of claims and practical proposal are unavailable."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Krumbach offers to put in a word for Kircheis if he abandons Reinhard. Only Krumbach makes that offer. Court patronage can shape an officer's career, so invoking Benemünde gives the inducement some weight. Her rivalry with Reinhard's sister could give her a motive to help, but it cannot establish that she authorized Krumbach to offer a reward. Whether she had already agreed remains open.",
+      "confidence": "high",
+      "distance": "near",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "I would expect Benemünde to welcome the summons with relief and eagerness and prepare to go. Annerose's reported death removes her rival in her eyes, and the claim that Friedrich wants her personally gives her reason to hope she has regained his favor. Her security at court depends on being chosen, and she has already resorted to violence over that loss. She has strong reasons to believe the officials, though her exact gestures and any initial doubts remain uncertain.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind response. General operating instructions, workspace guidance and the assignment were automatically visible. No other respondent or outside material was consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and questions in full. Searched all thirteen analytical files for name variants, court titles, dates, related characters and circumstances. Closely read relevant portions of 01, 02, 04, 05, 08 and 12, including the early friendship, patronage, court rivalry and the chronology of the two periods.",
+    "recall": "I recognized the title and character names. No unprovided episode or answer came to mind or informed the response.",
+    "runtime": "Codex described as based on GPT-6. Exact runtime model and effort unknown.",
+    "limits": "none"
+  }
+}

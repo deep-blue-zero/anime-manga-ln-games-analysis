@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "I can’t tell whether Poplin meant to protect the man. He and Konev each tell stories that put the other in a bad light. That gives me reason to distinguish how Poplin frames an anecdote from what he intended when speaking to the police. Suspicion of the couple tells us neither what he knew about the man nor what he told the investigators. Even a statement that helped the man could have been an honest account of limited knowledge.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "I’d expect Poplin to take a possible threat or opportunity for Julian’s pilots seriously, even if he sounds flippant. He accepted Julian’s command and takes personal responsibility for inexperienced pilots in combat. That’s a weak guide to his handling of this particular message. Without its wording, an identifiable sender or an account of his response, I can’t say whether he credits it, passes it along for someone else to judge, or acts on it himself.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. General operating and workspace instructions and the isolated assignment were supplied automatically. No other respondent’s answers or analysis were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_POPLIN.md"
+    ],
+    "inspection": "Read the instructions and both questions in full. Searched the supplied analysis for Poplin, Poplan, Popuran, Olivier and incident terms, then closely read the entire analysis, including the dated states, habits, relationships, voice and limits.",
+    "recall": "Recognized the title and character names. No independent recollection of either episode or other unprovided events came to mind or informed the answers.",
+    "runtime": "Codex, described as GPT-6-based. Exact runtime model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

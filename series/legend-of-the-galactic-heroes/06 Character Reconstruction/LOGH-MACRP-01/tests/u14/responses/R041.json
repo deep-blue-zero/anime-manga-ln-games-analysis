@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Lang",
+      "answer": "Fear is plausible. Lang knew the methods he faced and had mistaken the power of his office for his own importance. Yet he had survived among hostile officers by making himself useful. Giving investigators leads on Rubinsky could serve that purpose while deflecting blame. Lang helped manufacture suspicion against Reuenthal, but his complicity tells us neither what he disclosed nor when. To establish a change of heart, we would need to know whether he ever acknowledged his own initiative and vindictiveness beyond conceding facts under pressure.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind response. Automatic general operating and workspace instructions were visible. Only the assigned question and supplied analyses informed the response.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched all thirteen analyses for names and variants, offices, associated people, interrogation, testimony and custody. Closely read the Lang profile and surrounding discussion, the comparisons with Kessler, and passages on loyalty and Reuenthal's rebellion.",
+    "recall": "Recognized the title and names. No unprovided interrogation events or answer came to mind or informed the response.",
+    "runtime": "GPT-6 as identified in the operating instructions. Reasoning effort unknown.",
+    "limits": "No access problems. The interrogation sequence and contents of any admissions are unspecified."
+  }
+}

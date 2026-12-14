@@ -1,0 +1,37 @@
+{
+  "note": "Eight scripts received a formatting correction before publication. Append one LF byte to each file listed to reproduce its exact pre-release SHA-256 from PRECHECK.json. Identical Python syntax trees were checked. No scoring, allocation, raw record or test changed.",
+  "files": {
+    "tests/u14/scripts/blind.py": {
+      "published_sha256": "15c4bea4f441d3bba25c76ac2381be29e87166d576cb3e29bfbb8141ea8a357f",
+      "before_release_sha256": "d67a015ba04cd24658fe24db198d87a5e7900af1462fdd626630653fa9c652a0"
+    },
+    "tests/u14/scripts/compare.py": {
+      "published_sha256": "9205510d83e64f712e7fc9a260437e9713d045bed8375f577ac206c2a4b0e075",
+      "before_release_sha256": "17258d514cec35c6036c9a3d755d1de9e079a644ad3e71af8f30d569f4174f99"
+    },
+    "tests/u14/scripts/coverage.py": {
+      "published_sha256": "22661e3aedf9fdad07597bd11da560e4718d0827c34c71a1d861c0d361892c32",
+      "before_release_sha256": "819d4674f8e88937e5574706507d358629df1c6a1d53bb7457043bb45e44ba39"
+    },
+    "tests/u14/scripts/decisions.py": {
+      "published_sha256": "107bf3166bc308060e6da79006f5aeaf5ad1c40ba77a2f3d73ec6ed1bd0bbc04",
+      "before_release_sha256": "57ba9fd17d864262837527b5dcc8d61f7b49be6ac87f0cbfd1b4f09a1e72aed2"
+    },
+    "tests/u14/scripts/exposures.py": {
+      "published_sha256": "806d65363bb544e8f72d919c7ea1f3078343aea3b2536892695a657ad2d83d6c",
+      "before_release_sha256": "0ed5895e9653be194a71fa8a9d78cff43e9eba6a95c44fe743c9a3f854535a8d"
+    },
+    "tests/u14/scripts/isolation.py": {
+      "published_sha256": "8933177843e841a13291db866645c76c43297977d413ed5113714b6874cb943c",
+      "before_release_sha256": "9bcff3c10dc319b9cf16d7b182927370cb81bdbe5cd9f81eeb534a7b51bdd85f"
+    },
+    "tests/u14/scripts/records.py": {
+      "published_sha256": "e8973fed90023325a4b2205790e9786c1fdaa3f931672c3f4c8c64cdb0f26dea",
+      "before_release_sha256": "bbf43d2a9064e8d9c02d979f7942ec2407b7cee4ec19f00d178ccd49196e9c75"
+    },
+    "tests/u14/scripts/replay.py": {
+      "published_sha256": "951a22c80cb7874c9c2589387b5efd387981146f334bb73b1f6bc9c557e62c40",
+      "before_release_sha256": "3f05cec7b58a51f767ea21a7b15ca281b6a9cb20fcae0ef6ac7dc38ba8b0addd"
+    }
+  }
+}

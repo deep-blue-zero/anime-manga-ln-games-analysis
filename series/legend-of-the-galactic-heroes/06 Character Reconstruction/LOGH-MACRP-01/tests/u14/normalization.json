@@ -1,0 +1,41 @@
+{
+  "events": {},
+  "residual": {
+    "R019": [
+      [
+        "2",
+        "control"
+      ]
+    ],
+    "R028": [
+      [
+        "1",
+        "controls"
+      ]
+    ],
+    "R064": [
+      [
+        "Merkatz",
+        "revised"
+      ]
+    ],
+    "R079": [
+      [
+        "Merkatz",
+        "revised"
+      ]
+    ],
+    "R082": [
+      [
+        "1",
+        "control"
+      ]
+    ],
+    "R084": [
+      [
+        "Kümmel",
+        "control"
+      ]
+    ]
+  }
+}

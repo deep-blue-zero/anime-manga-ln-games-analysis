@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Mittermeyer",
+      "answer": "Loyalty explains part of the urgency. He has broken protocol for Reuenthal and kept damaging confidences. But what he asks about as soon as communications resume is the baby. I’d put the child’s welfare first. Elfriede’s having caused Reuenthal trouble hardly singles her out for blame. He rebukes his friend privately, and any indifference on the father’s part could particularly sting a happily married man who has no children himself. Without the authorities’ reply I can’t establish whom he blames or what he does next.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent detached respondent. General operating and workspace instructions and the launch assignment were visible automatically. No other respondent material was used.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_MODEL_MITTERMEYER.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched the supplied analysis for name variants and terms relating to the family and inquiry, then read the entire analysis closely, distinguishing later family events from the time of the call.",
+    "recall": "Recognized the title and character names. No independent recollection of this episode or other unprovided events informed the answer.",
+    "runtime": "Codex, described as based on GPT-6. Exact runtime model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

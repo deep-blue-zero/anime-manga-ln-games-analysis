@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Fork helped shape the 796 invasion plan. He bears professional responsibility for proposing an occupation without adequate provision for civilians. Political leaders authorized the objective, and Lobos and the senior commanders could have corrected or halted the operation. Fork's influence on the plan leaves his precise appointment unresolved. It does not establish whether he headed the operations staff or could issue binding orders to its members.",
+      "confidence": "high",
+      "distance": "moderate",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "Fork's disappearance from the Heinessen hospital during the April 800 fire gives no basis to assign him responsibility for starting it. He could have taken advantage of the confusion without causing it. The Earth Cult exploited his resentment of Yang, but that connection does not establish how the fire began, whether anyone set it deliberately, or whether Fork knowingly helped.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent detached respondent. General session and workspace instructions and a routing message were visible automatically. Only the supplied question and analytical material informed the answers.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analytical files for Andrew Fork, Falk and other variants, staff appointments, the invasion, the hospital, disappearance and fire. Closely read relevant passages in 06, 07, 09 and 10 on entitlement, manipulation, the expedition and the division of responsibility. Inspected search matches elsewhere.",
+    "recall": "Recognized the work and character names. No independent memory of the appointment or fire, or other unprovided events, informed the answers. No additional episode came to mind.",
+    "runtime": "Model described as Codex based on GPT-6. Exact runtime model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

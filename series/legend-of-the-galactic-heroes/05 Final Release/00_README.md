@@ -19,12 +19,9 @@ character_reconstruction_runs:
   held_artifacts: []
   outputs_authority: draft_noncurrent; no output is current until accepted and promoted through the owner route
   next_authorized_action: >-
-    None for the run's principal. Tranche 18 corrected the test counts: 42 of
-    the 52 subjects meet the acceptance criteria. No output is promoted.
-    Awaiting the owner: the go-ahead to promote accepted drafts under
-    architecture v1.1; a route for the five subjects tranche 18 removed; and
-    whether 19 accepted subjects need a clean retest first (run record
-    Sections 1, 12.2 and 13)
+    The bounded U13 review and U14 test are complete. Stop here.
+    Owner decision required for further work or promotion. All outputs
+    remain noncurrent. See run record Sections 1, 12.2 and 13.
   registration_note: Administrative routing metadata under AGENT_ROUTING Section 8.2; no analytical content of this release is changed
 ---
 

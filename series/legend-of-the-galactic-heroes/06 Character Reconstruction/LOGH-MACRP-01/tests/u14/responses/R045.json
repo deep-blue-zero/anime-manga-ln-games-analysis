@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "I can infer a priority, but I cannot identify Wahlen’s specific local action. With most of the unrest contained, residents still need to see that they can obtain necessities. Wahlen’s composure in independent command and his adaptability on Earth make attention to civilian supply plausible. Neither tells us what he actually ordered or did in person on Heinessen.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "Whether money changed hands is unresolved. Wahlen’s reliability gives some reason to take the offer seriously. Boris Konev took commercial risks to help Julian, but that willingness leaves open whether the party would seek reimbursement. We lack both their response to the offer and confirmation that Wahlen paid. An offer alone establishes neither payment nor refusal.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. General operating instructions, workspace instructions and a scoped assignment were automatically present. No other respondent’s work was consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the instructions and questions in full. Searched all thirteen analyses for Wahlen, name variants, his prosthesis, Heinessen disturbances, supply, Earth, Julian, Konev and compensation. Closely read the relevant passages in 01, 05, 06, 07, 09 and 10, including adjacent discussion. Other analyses were searched and matching excerpts inspected.",
+    "recall": "I recognized the title and character names. No unprovided event or remembered resolution to either question came to mind or informed the answers.",
+    "runtime": "Codex described as based on GPT-6. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

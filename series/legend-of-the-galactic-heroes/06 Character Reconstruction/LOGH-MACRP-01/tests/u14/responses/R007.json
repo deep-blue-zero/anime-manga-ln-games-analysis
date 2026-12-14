@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Kesselring",
+      "answer": "Only partly. Kesselring can concede even a self-serving recommendation for argument’s sake. The Alliance was free to refuse it and chose to recall Yang, so it bears responsibility for that decision. He had already used Henslow to foster distrust of Yang. Calmly sipping tea, he appeals to Henslow’s intelligence with pointed courtesy, pressing him to consider what the Alliance now faces with Yang away from Iserlohn. The specific possibility he raises next is uncertain.",
+      "confidence": "medium",
+      "distance": "near",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind respondent. Automatic exposure to general operating and workspace instructions and the assignment. No other analytical context used.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_KESSELRING.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched the single supplied analysis for Rupert, Kesselring, spelling variants, and the people and places in the question. Read the full analysis closely, especially the early state and the register toward Henslow.",
+    "recall": "Recognized the title and character names. No unprovided episode or answer came to mind or informed the response.",
+    "runtime": "Codex based on GPT-6. Exact model variant and reasoning effort unknown.",
+    "limits": "The specific follow-up to the responsibility argument is not explicit. Its general direction is inferred."
+  }
+}

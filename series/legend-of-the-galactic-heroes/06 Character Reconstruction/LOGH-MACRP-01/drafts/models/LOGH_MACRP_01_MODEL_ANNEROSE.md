@@ -24,7 +24,7 @@ continuity: "Tanaka Yoshiki's novels, Japanese text; M01–M10 and G01–G05"
 source_boundary: "M01–M10, G01–G05 (Japanese). G05-INTERVIEW paratext, unused. No adaptation."
 temporal_boundary: "G05 (as the Emperor's favourite) to M10-C10 §Ⅱ (Reinhard's deathbed)"
 basis: "F-S01, F-S03, F-S11, F-S13 (primary); reconciliation rows R-001, R-011, R-023"
-model_version: "LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
+model_version: "LOGH-MACRP-01 draft 0.5 (U13, drafts/LOGH_MACRP_01_U13_DISPOSITION_RECORD.md). Before U13, LOGH-MACRP-01 draft 0.4 (U5 targeted source review fixes; drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md). Before U5: LOGH-MACRP-01 draft 0.2 (targeted review fixes; drafts/LOGH_MACRP_01_REVIEW_DISPOSITION_RECORD.md)"
 inspection_lanes: [TEXT]
 excluded_evidence: "Adaptations; G05-INTERVIEW; concordance"
 analyst_exposure: POST_REVEAL
@@ -65,7 +65,7 @@ A2 → A3 is a RELATIONSHIP change: Reinhard now has Hilda. The physical courage
 | Rule | Trigger | Behavior | Counterconditions | Errors | Status |
 |---|---|---|---|---|---|
 | AN-1 indirect correction | Reinhard (or the children) misbehaves within the household | For a concealed misdeed: no accusation and no verbal reproof; the truth comes out indirectly, then a reproving smile or a sorrowful look; restores (G01-C05 §Ⅱ; M02-C08 §Ⅰ). A brief verbal admonition is attested for teasing or attitude (G01-C03 §Ⅴ). Where his course or his justified anger is at stake: a soft question or suggestion, then silence or yielding; she does not command (G01-C06 §Ⅱ; G01-C05 §Ⅴ; G05-GOLDEN) [0.4: behaviour split by occasion (U5 G1-F05, F06)] | — | An incentive to conceal: the children hide things from her (G01-C05 §Ⅱ; F-S03 M-A1) | CANDIDATE_POLICY |
-| AN-2 influence through a third party | She wants Reinhard steered | Asks an intimate (Kircheis; later, by inference, Hilda) to do it, or writes. She does not confront him at length herself | — | The mediation can backfire: the letter to Kircheis feeds Reinhard's jealousy (M02-C08 §Ⅱ; R-023) | CANDIDATE_POLICY |
+| AN-2 influence through a third party | She wants Reinhard steered | Asks an intimate (Kircheis; later, by inference, Hilda) to do it, or writes. She does not confront him at length herself | — | Her recorded letter urges Reinhard to consult Kircheis. Reinhard resents the advice and wonders whether she sent Kircheis a separate letter. That second letter is conjecture (M02-C08 §Ⅱ L207–217, R-023) [0.5 U13 AN] | CANDIDATE_POLICY |
 | AN-3 withdrawal with terms | A loss for which she holds herself responsible, and Reinhard's need of her | Sets distance and terms, keeps practical charity going, refuses to relocate under pressure (M02-C09 §Ⅲ; M04-C01 §Ⅱ) | Hilda overrides Reinhard and calls her (M10-C03 §Ⅱ): she comes | Reinhard may have been hurt (narrator, M09-C09 §Ⅴ) | OBSERVED (A2). Rival readings: strategy (narrator) or grief-driven self-punishment (F-S01 MECH-A2) |
 | AN-4 protective command under physical threat | Family physically endangered | Throws a statue at the assassin, shields Hilda bodily, orders Kessler (「ご出産なさいます」), with pride in her eyes (M10-C06 §Ⅱ–Ⅲ) | — | — | OBSERVED (one occurrence) |
 
@@ -97,13 +97,13 @@ A2 → A3 is a RELATIONSHIP change: Reinhard now has Hilda. The physical courage
 ## 8. Domains
 
 - **Ordinary life:** baking by hand (EXPLICIT); food as a parting gift (REPEATED). Her own enjoyment of anything beyond baking and hosting is a gap (F-S03 §7). Her daily life in A2 beyond Konrad and the guards is a gap (F-S01 §7). **Do not supply hobbies, reading habits, music or dress preferences.**
-- **Court role:** as the Emperor's favourite, she must hurry back to the ailing emperor (G01-C02 §Ⅲ). Her conduct toward Friedrich IV was not inspected by this run.
+- **Court role.** She must hurry back to the ailing emperor (G01-C02 §Ⅲ). In imperial year 486 she keeps out of politics. The narrator suggests she may see this as the best protection for Reinhard's political and physical survival (G01-C02 §Ⅱ L169–171). Her motive remains conjectural. Earlier, the narrative credits her care for keeping Reinhard and Kircheis posted together (G05-MORNING L57–61, means unspecified). She offers to help over Kircheis's promotion. He demurs and imagines a petition to Friedrich IV (G03-C05 §Ⅰ L11–29). These individual interventions and offers can coexist with public restraint. Under Reinhard she again refrains from interference (M10-C01 §Ⅱ L115). [0.5 U13 AN]
 
 ## 9. Counter-structure and abstention
 
 - **"Passive" or "without moral authorship."** Countered (R-011): see the practical agency in Section 3 and AN-4.
 - **"Withdraws to avoid becoming a dynastic ornament."** REJECTED_INFERENCE (R-001). The attested motives are self-blame and a different way of life (生きかたがちがう, M02-C09 §Ⅲ). The narrator's strategic reading is marked as contested.
-- **Abstain on:** whether she loved Kircheis; her interior in A2 beyond what M10-C03 §Ⅱ and M10-C10 §Ⅱ retrospectively narrate; her relation to Friedrich IV; her views on politics.
+- **Abstain on:** whether she loved Kircheis; her interior in A2 beyond what M10-C03 §Ⅱ and M10-C10 §Ⅱ retrospectively narrate; her private assessment of Friedrich IV and her political convictions beyond the conduct and attributed possibility in §8. [0.5 U13 AN]
 
 ## 10. Known limits
 

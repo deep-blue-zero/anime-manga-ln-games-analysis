@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Patrichev",
+      "answer": "That reading makes a preference absolute. Allowing an orderly departure is one thing. A group breaking away while Fischer, the officer who coordinates fleet movements, is ill could put everyone else at risk. Patrichev steadies the staff and has learned to trust Yang through shared service. I would expect him to intervene to keep the fleet together until it reaches Yang. I cannot establish what he actually did about the breakaway or what reason he gave.",
+      "confidence": "low",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. Automatic system, developer and workspace instructions and the isolated assignment were visible. No other responses or outside analytical context were used.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analyses for name variants, personnel departures, illness, route and reunion terms. Read the passages on Patrichev, Fischer, their staff roles, early service and the surrounding campaign in context. Did not read all analyses in full.",
+    "recall": "I recognized the title and character names. No unprovided events or remembered answer to this incident came to mind or informed the response.",
+    "runtime": "Codex based on GPT-6 as identified in the instructions. Exact model variant and reasoning effort unknown.",
+    "limits": "No access problems. The specific intervention and its motive could not be established."
+  }
+}

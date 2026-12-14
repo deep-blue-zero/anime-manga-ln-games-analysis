@@ -205,13 +205,10 @@ After completing the S1E12 backfill, the Season-1 source bundles were re-audited
 | `LLS-MD-S1E11-02` | S1E11 | Tokyo `独唱` task -> pure-vocal criterion -> Kanon selected as solo specialist after Sumire-centered rap task | Kanon; Ren; Chisato; Sumire; Keke | `audition_or_evaluation` + `choreography_or_performance_preparation` | M2 | strengthens task-contingent authority by moving visible responsibility back to Kanon for a form matched to singing rather than restoring permanent center ownership | direct JT + AF |
 | `LLS-MD-S1E11-03` | S1E11 | manufactured visible absence -> hidden observers -> fear-integration hinge -> `私のSymphony ～澁谷かのんVer.～` solo -> Chisato/collective physical return | Kanon as solo performer and directly credited singer; Chisato/Keke/Sumire/Ren as concealed relational field/aftermath | `choreography_or_performance_preparation` + `silence_or_music_withdrawal` + `formal_live_performance` + `hybrid` | M3 | enacts support becoming portable enough for solo execution: fear remains acknowledged, friends cease to be visible onstage scaffolding, and individual capability is nested back inside Liella! rather than replacing it | direct JT + AF + AM + Japanese end-credit exact-version/singer credit |
 | `LLS-MD-S1E11-04` | S1E11 | differentiated ED voices return to combined singing across individual images | credited/current arrangement; program audience | ending presentation + prior instrumental bridge | M2 | frames collective continuation through differentiated-to-combined sound without mapping each portrait to a new singer | Japanese lyric witness + received images + attributed accepted whole-E11 and bounded ED AV; names familiarity-qualified, combined counts/firstness open |
-
-
 | `LLS-MD-S1E12-01` | S1E12 | rival competition question -> continuing quiet underscore -> road/mutter and foreground public sounds | Kanon; Sunny Passion; later crowd | competitive-value conversation + audiovisual hinge | M2 diagnostic | preserves the unresolved relation between intrinsic performance value and competitive commitment without a certified music-free cognitive interval | Japanese text + retained images + matching existing AV; bounded fresh A, with later masking limits |
 | `LLS-MD-S1E12-02` | S1E12 | volunteered staging work -> bounded access and shared labor -> lit approach and realized stage | Liella!; student workers; local collaborators and listeners | performance preparation + distributed production | bounded M3 | changes presentation capacity while performers retain concept, practice and agency; cooperation is not fictional composition or unlimited debt | Japanese text + retained images + matching whole-event AV; authorship/consent/precision limits in full entry |
 | `LLS-MD-S1E12-03` | S1E12 | public introduction -> Starlight Prologue -> second place -> received appreciation and cleanup -> further shared victory aim | five-member Liella!; students/crew/listeners; Sunny Passion as advancing representative | competition performance + consequential aftermath | bounded M3 | differentiates public participation and separates ranking from already-received value; the whole sequence supports renewed ambition without a unique apology-trigger or soundtrack-only cause | Japanese text/credits + retained images + matching whole-event AV; fresh B/C/D at bounded scope; C314/C329, fine parts and masked tails remain limited |
 | `LLS-MD-S1E12-04` | S1E12 | goal/call prelap -> differentiated foreground voices -> combined ending-song presentation | credited ensemble; fictional member presentation; external program listener | ending-song prelap + credits | bounded M2; serious M1 rival | frames continued work toward an unknown shared future without enacting an in-world settlement, family waiver or result | Japanese lyric witness + retained presentation images + matching current-E12 AV; no fresh ED inspection, exact voice census, firstness or version certainty |
-
 | `LLS-MD-S2E01-01` | S2E01 | counted formation rehearsal and the newcomer threshold | founding five; Kinako observing | rehearsal + performance preparation | M2 | counts locate people for a lost visitor and organize positions; novice teaching remains open | Japanese text/stills + attributed existing AV sound/visual reports |
 | `LLS-MD-S2E01-02` | S2E01 | Welcome to 僕らのセカイ and its spoken aftermath | founding five; Kinako addressed; distinct nearby projects | in-world performance + production stylization | M3 | enacts an addressed welcome with a spectator response inside the song; membership and creative decision rights remain open | Japanese/native credits + existing AV + repaired R08/R09 |
 | `LLS-MD-S2E01-03` | S2E01 | morning display paired with the night return | Kanon; Kinako; displayed Sunny Passion | program score + pictured public display | M2 | the developing score links competitive attention and physical effort across the street; no distinct screen track established | Japanese/stills + R01; R06 comparator |
@@ -300,12 +297,22 @@ After completing the S1E12 backfill, the Season-1 source bundles were re-audited
 | [LLS-MD-S2E12-04](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e12-04) | S2E12 | Evening practice, school-supported rehearsal, costume work, piano, office report, and a compressed return to the exercises. | Members, students who attend or make materials, helpers and correspondents, Kanon and the chairwoman. | Performance preparation, musical bridge, and visual reprise | **M2** | The work reappears on the national stage in trained bodies and identifiable costume details. A piano passage links some of that collective work to Kanon reporting her own decision. | NS0365–0369, E0414, NS0377–0379, E0426, NS0404–0405. G12 E-03–E-04, E-10, `EV-20`, `BGM-09–11`, `DRY-06–07`, `MAJOR-03`. The pond laugh ends before Kinako sighs. Captions and visible articulation identify Natsumi as the next speaker, correcting a tentative attribution to Kinako. A bright piano melody and rolling accompaniment link scenes of school work. After a quiet office farewell, piano and strings continue across Ren’s glance at the portrait. The two piano scenes are distinct. The earlier view hides the keys, leaving the number of players and division of notes uncertain. |
 | [LLS-MD-S2E12-05](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e12-05) | S2E12 | Spectators prepare to cheer, the group acknowledges the arena, the result appears in the city and school, and the winners celebrate again. | Sunny Passion, Yuigaoka students, family, Margarete and other spectators, then the nine as recipients of the result. | Audience participation and reception of a competition result | **M2** | A former competitor takes up a penlight. A championship becomes a public display, Natsumi’s personal first, and an occasion for Ren to remember her mother and thank others. | NS0436–0443, NS0549–0553, NS0582–0584, E0502, E0503–0505, NS0623–0632. G12 E-11–E-13, `DRY-08`, `BGM-12–14`, R-6. As the crowd responds to the national performance, the nine raise their hands with different neighbors beside them. Natsumi’s voice softens and breaks on her first win. An accent marks Shiki’s 違う and dies away before the almost bare これは汗. Piano-like sound enters over Ren’s locket. Half-second measurements show a dip in the stereo side signal. A full mute and the number of cues remain uncertain. Natsumi’s voice links the change of topic, the first question and its named follow-up. Mei’s mouth stays closed while the speaker is offscreen. Room sound briefly comes through before lighter, bouncing accompaniment. The exact cue boundary remains open. |
 | [LLS-MD-S2E12-06](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s2e12-06) | S2E12 | An instrumental entrance overlaps the unresolved household scene. `追いかける夢の先で` carries the viewer through the dessert sequence, two music cards, the group portrait, and the picture’s exit to black. | The credited Liella! act addresses the viewer. The nine appear together in the ending imagery. | Ending theme, sound bridge, and viewer address | **M2** | The lyric admits the possibility of losing one’s way and invites a change to the future. The pictures let the viewer see reciprocal care after the expected route has been interrupted. | NS0680–0682, NS0710–0714, NS0743–0748, final ASS cue E0604. G12 E-14, §§2.15 and 3.2B, R-4. The historical Music ledger grades the ending M1 and G12 grades it M3. NS0711 prints 石黑剛・常楽寺澪 for the ending, distinct from the insert-song credit. A bright pickup and drum and bass groove lead to the sung entrance at the red ribbon, two verse spans, a rhythmic lift and a fuller chorus. Closer listening supports the printed invitations 頑張ろうって / 笑おうってさ / 歌おうってさ. The last lyric is held and the chord fades over the portrait. Quiet on the sampled black frames gives no exact audible or digital-zero endpoint. The video, AAC and ASS clocks differ. |
-| `LLS-MD-S3E01-01` | S3E01 | remaining-eight successor practice under presumed Kanon absence -> Chisato/Keke co-designed training menu -> harder preparation / repeat-championship commitment -> Kanon observes from outside | eight continuing Liella! members as active practice system; Kanon as hidden founder-observer | `rehearsal` + `choreography_or_performance_preparation` + `hybrid` | M3 | operationalizes S2E12's prospective continuity: founder-independent Liella! becomes performance labor and training infrastructure rather than only a verbal promise, while full eight-member live capability remains untested | direct JT + AF + AM |
-| `LLS-MD-S3E01-02` | S3E01 | Wien rival-club declaration -> public `Butterfly Wing` recruitment performance -> sparse applause strengthening into broader applause -> Kanon watches from the periphery | Wien Margarete; modest Yuigaoka/public audience; Kanon as peripheral observer | `formal_live_performance` + `reprise_or_callback` + `hybrid` | M3 | carries Wien's established selection/proof song grammar into low-guarantee school-idol recruitment labor, demonstrating behavioral participation in the institution before philosophical assimilation | direct JT + AF + AM; track identity anchored to direct S2E03 Japanese credit (`Butterfly Wing`; Wien Margarete) |
-| `LLS-MD-S3E01-03` | S3E01 | Kanon refuses automatic Liella! restoration -> proposes two-group rivalry for mutual growth / better songs / eventual reunification -> later submits application to Wien's new club | Kanon; remaining Liella! members; Wien; Yuigaoka as shared institutional container | `choreography_or_performance_preparation` + `hybrid` | M3 | changes the future performer-production topology itself: anticipated separation is preserved as deliberate differentiation and rivalry becomes an explicitly proposed creative-development mechanism rather than merely a ranking relation | direct JT + AF; no claim that rivalry has yet produced better music |
-| `LLS-MD-S3E02-01` | S3E02 | Wien childhood loneliness -> heard song -> warmth/energy return without external circumstance changing | childhood Wien as listener; unidentified remembered singer | `diegetic_music` + `musical_demonstration` + `hybrid` | M2 | establishes a pre-proof non-instrumental song-value baseline beneath later Vienna/ranking hierarchy | direct JT + AF; exact remembered song/singer OPEN |
-| `LLS-MD-S3E02-02` | S3E02 | Kanon proposes three-person idea-sharing -> new song completed -> Wien center/lyric responsibility -> Tomari analytics/publicity -> rehearsal and value-boundary veto | Kanon; Wien Margarete; Onitsuka Tomari | `composition_songwriting` + `choreography_or_performance_preparation` + `hybrid` | M3 | converts the nominal new club into a differentiated artifact-producing performance subject without claiming equal authorship shares or eliminating Kanon integrator gravity | direct JT + AF; exact Tomari song-material share OPEN |
-| `LLS-MD-S3E02-03` | S3E02 | 10,000-evaluation route judged impossible -> Wien accepts reputational cause -> Kanon redefines purpose -> directly credited trio `Bubble Rise` -> applause -> Wien recovers fun / Tomari withholds value assent | Kanon; Wien Margarete; Onitsuka Tomari; remote/live audience | `audition_or_evaluation` + `formal_live_performance` + `silence_or_music_withdrawal` + `hybrid` | M3 | enacts performance after instrumental sufficiency fails and demonstrates asymmetric transformation: Wien recovers non-instrumental enjoyment while Tomari participates without philosophical assimilation | direct JT + AF + AM + Japanese end-credit title/performer credit (`Bubble Rise`; Kanon/Wien/Tomari); final qualification OPEN |
+| [LLS-MD-S3E01-01](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s3e01-01) | S3E01 | The sheets on the roof, the almost unseen listener, Chisato’s message and the later run. | Chisato and Keke plan, the eight respond, Kanon hears. | `rehearsal` + `choreography_or_performance_preparation` + `hybrid` | M3 | The promise of continuity becomes visible work. A win is imagined for the very person whose absence they are trying to make up for. No eight-person live has been tested. | E161–218, 324–36, 501–20. Printed plan, competing voices, a message across shop work and the eight training. |
+| [LLS-MD-S3E01-02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s3e01-02) | S3E01 | An initially unseen singer, two passersby, one listener at the rail, applause and the later form. | Margarete sings. Kanon and others hear her in public. | `formal_live_performance` + `diegetic_music` + `reprise_or_callback` + `hybrid` | M3 | A rival has become an applauding listener. No direct recruiting appeal, admission, lesson or formal result follows from the number. The diagnostic M2 alternative remains substantial. | E475–90, F1172 and F1174. *Butterfly Wing ～Piano Ver.～*. Compare S2E03. Kanon’s clapping resolves on two closer returns. The louder end of the response interval includes a vocal sound. The waterside question already poses the choice (E458–59). |
+| [LLS-MD-S3E01-03](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s3e01-03) | S3E01 | Kanon’s refusal, proposal, application and the interruption after the credits. | Kanon addresses the eight, then asks Margarete for a place. | `choreography_or_performance_preparation` + `hybrid` | M3 | The group cannot count on its old nine. Kanon hopes a good song can emerge from rivalry. The division of work, membership and music have yet to be settled. | E530–606, 612–37, 675–85. The backing recedes at the refusal and returns around the future purpose. F1076–82 and F1218 distinguish an applicant from an admitted member. The wider hope is missing from the form. Plucked sounds mark the third arrival. |
+| [LLS-MD-S3E01-04](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s3e01-04) | S3E01 | A stammer leads into a collective promise, individual turns, a run, a group pose and a demand at the office. | *Let’s be ONE* is billed to Liella! with eleven names. | `opening_or_ending_material` | M2 | The viewer sees unity before the students have a chance to accept the terms of staying. No in-story lineup follows. | E28–65 and F142. The change from an exposed voice to thicker layers and the distributed foreground give formal weight to the plural. |
+| [LLS-MD-S3E01-05](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s3e01-05) | S3E01 | The table, craft and play, a line of eleven, smaller framed groups and the table again. | *DAISUKI FULL POWER* is billed to Kanon. | `opening_or_ending_material` | M2 | The ending sets one credited lead among many visible companions. Margarete has yet to decide on membership. | E635–77, F1162 and F1165. A credit for the insert appears under different music. The answering sounds remain unassigned. |
+| [LLS-MD-S3E01-06](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s3e01-06) | S3E01 | Child at the microphone and a trial greeting at home. | Young Kanon, an audience, the narrating Kanon and the family. | `reprise_or_callback` + `hybrid` | M2 | The sound expected of a girl on stage and the greeting she can imitate but cannot face giving make two different kinds of difficulty audible. | E1–19 and 143–60, F15. Calls replace the first attempt. A raised greeting collapses into protest. |
+| [LLS-MD-S3E01-07](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s3e01-07) | S3E01 | Bench, recruitment notice, stairwell and offer at the tree. | Margarete answers Kanon at the bench, confronts the eight, then refuses Ren’s offer and answers Sumire. | `choreography_or_performance_preparation` + `hybrid` | M2 | Margarete claims the right to choose her opponents even at a cost to her chances of winning. | E219–43, 272–313, 358–415. Stage image, divided reading of a name, common exclamation, forceful refusals. |
+| [LLS-MD-S3E01-08](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s3e01-08) | S3E01 | The challenge is presented on a screen. | Natsumi, her peers and a public represented by a counter. | `hybrid` | M2 | Presentation of a rival gives the champions reason to challenge circulation of their image. No demonstrated playback of music. | E314–21 and 337–57. F518, F573 and a close replay around 668–669 s. |
+| [LLS-MD-S3E02-01](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s3e02-01) | S3E02 | A sung sound interrupts the child’s crying in a recollection on the walk home. | Margarete as listener and narrator, an unidentified voice. Kanon interprets. | `diegetic_music` + `musical_demonstration` + `hybrid` | M2 | Warmth and vitality in the telling. Kanon’s account of an audience is a new inference. M3 arguable inside the memory. | E356–391. Sobs under and between lines, bright opening before the approach, absent performer. |
+| [LLS-MD-S3E02-02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s3e02-02) | S3E02 | An offer, a pitch, a decision on center, a physical test, proposals for costume and payment and a goal across a fence. | Kanon, Margarete and Tomari in preparation. | `composition_songwriting` + `choreography_or_performance_preparation` + `hybrid` | M3 | The club can put on a show with work from all three. M2 for the constituent tests. No demonstrated distribution of final writing. | E438–455, 473–521. The guitar, the laptop, the board and a held position. One forecast and a calculation by a different member. |
+| [LLS-MD-S3E02-03](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s3e02-03) | S3E02 | The remote live, threat to participation, address, *Bubble Rise*, applause and divided evaluations. | The trio, camera team, eight and represented remote audience. | `audition_or_evaluation` + `formal_live_performance` + `silence_or_music_withdrawal` + `hybrid` | M3 | A public act and renewed pleasure for the singer in the middle, who is an obstacle in her own account. Tomari still questions value. Result unknown. | E522–663. F990–992, F1087, F1324 and F1326. Differentiated voices and rotating focus, two waits and a specific addressee afterward. |
+| [LLS-MD-S3E02-04](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s3e02-04) | S3E02 | A promise, eleven people and turns at the front in *Let’s be ONE*. | Liella! with eleven named members in the opening credit. | `opening_or_ending_material` | M2 | The act of appraisal leads straight into a display of unity. No confirmed assembly in the story. | E68–105, F206. Thicker attack at the plural, training intercut and altered return to the promise. |
+| [LLS-MD-S3E02-05](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s3e02-05) | S3E02 | A hypothetical spell and its echo. | Margarete and Kanon in an inset amid the eight’s discussion. | `hybrid` | M2 | The joke lets us hear what a perfectly obedient pupil would sound like. No eyewitness testimony or report of actual coercion. | E123–137. Resonant chant, elevated arms, a wavering repetition. No labeled song. |
+| [LLS-MD-S3E02-06](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s3e02-06) | S3E02 | An answer in school uniform to a challenge about practice. | Tomari before Margarete and Kanon. | `musical_demonstration` + `choreography_or_performance_preparation` | M2 | A little time performing could buy an exemption. An answer to a pair of witnesses leaves coordination an open test. | E243–266, F459. Pulse, folding movement, lifted fist, decay, critical responses. |
+| [LLS-MD-S3E02-07](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s3e02-07) | S3E02 | One eight by the fountain. | Margarete, with Kanon as critic. | `rehearsal` + `choreography_or_performance_preparation` | M2 | First encouragement, a request for confirmation and a claim that the real thing will look different. | E347–355. Self-count, crossed hands, turn, dip, clapping. Compare E548–550. |
+| [LLS-MD-S3E02-08](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#lls-md-s3e02-08) | S3E02 | *DAISUKI FULL POWER* over play in school and a group on a field. | The same three credited as for the insert, eleven pictured among smaller groups. | `opening_or_ending_material` | M2 | Prominence of pleasure while the sisters play together. No answer from Tomari about her own experience. | E654–701. F1318, 1320. Instrumental emergence before sung entry, smaller responses and eleven together. |
 
 
 ### Character musical-development index
@@ -317,8 +324,8 @@ After completing the S1E12 backfill, the Season-1 source bundles were re-audited
 | Chisato | `LLS-MD-S1E02-02` | By S3E01, Chisato's performance governance has moved from cross-year scaffolding to founder-absence continuity. She co-designs an intensified practice menu with Keke and organizes a Liella! that assumes Kanon is abroad, turning the S2E12 continuity promise into repeatable training infrastructure. Her personal wish that Kanon return is therefore distinct from her demonstrated ability to build a performance system that can operate without Kanon. | listener/evaluator -> trainer/choreographic authority -> support-through-handoff -> chosen presidency -> adaptive training -> evidence-responsive calibration -> nine-member high-intensity recalibration -> cross-year expert scaffolding -> junior choreography authorship -> founder-absence practice co-governance | `LLS-MD-S3E01-01` |
 | Sumire | `LLS-MD-S1E04-01` | By S2E10, Sumire's recovered anti-removability state becomes materially productive: after the five-member optimization crisis she contributes costume design to the same nine-member competitive object and performs it with the full group. Her professional/show-business capital is again a task-fit resource rather than a warrant for selective membership. | professional/peripheral labor -> center wound -> task-fit authority -> enacted center -> collective-authorship doctrine -> protective burden-carrier -> selective-roster violation -> governance repair -> costume contribution to co-authored regional object -> nine-member ranked enactment | `LLS-MD-S2E10-04` |
 | Kinako | `LLS-MD-S2E01-01` | By S3E01, successor responsibility is operational rather than hypothetical. Kinako accepts the harder founder-absence training system and participates in a Liella! organized around continuing and compensating for Kanon's presumed departure. Later loneliness does not negate this performance-capacity evidence; attachment and successor labor coexist. | outsider awe -> trainee -> co-governance -> performer -> self-removal pressure -> situated-knowledge authorship -> lyric co-authorship -> ranked nine-member performance -> Tokyo victory/new-member recognition -> founder-absence harder-training participation | `LLS-MD-S3E01-01` |
-| Mei | `LLS-MD-S2E04-01` | By S3E01, Mei explicitly treats Kanon's absence as a performance responsibility the continuing group must compensate for and participates in the intensified training system. This strengthens the contribution branch of her utility logic: perceived deficit is answered by more collective labor rather than self-removal. A later personal performance failure is still required to test durability. | concealed fan -> self-type exclusion -> relational entry -> utility-conditioned belonging -> sung self-removal -> informed recommitment -> scaffolded music authorship -> ranked nine-member performance -> Tokyo victory/new-member recognition -> founder-absence compensation through practice | `LLS-MD-S3E01-01` |
-| Shiki | `LLS-MD-S2E04-01` | By S2E11, Shiki's choreography co-authorship sits inside the nine-member performance that wins Tokyo. The favorable result strengthens the claim that real skill asymmetry need not preclude load-bearing authorship, while independent portability beyond Chisato-scaffolded work remains OPEN. | relational trial -> formal member -> differentiated readiness -> cohort self-removal solidarity -> informed recommitment -> skill-gap role reframing -> choreography co-authorship -> ranked performance -> Tokyo victory / public new-member recognition | `LLS-MD-S2E11-01` |
+| Mei | `LLS-MD-S2E04-01` | By S3E01, Mei begins to say what Kanon’s absence will cost. Shiki puts the remedy into words. Mei’s own participation and the question about giving up school idols, most likely hers (E563–64), support continuing investment. What Mei would do after a personal performance failure remains OPEN. | concealed fan -> self-type exclusion -> relational entry -> utility-conditioned belonging -> sung self-removal -> informed recommitment -> scaffolded music authorship -> ranked nine-member performance -> Tokyo victory/new-member recognition -> naming a loss the group must address | `LLS-MD-S3E01-01` |
+| Shiki | `LLS-MD-S2E04-01` | Shiki’s work on choreography belongs to the nine’s preparation for the Tokyo victory. In S3E01 she finishes Mei’s thought with a prescription for more practice. Later she can complete Ren’s hope of being together again and still question what Kanon’s alternative means. Her ability to carry the earlier creative work without Chisato remains OPEN. | relational trial -> formal member -> differentiated readiness -> cohort self-removal solidarity -> informed recommitment -> skill-gap role reframing -> choreography co-authorship -> ranked performance -> Tokyo victory / public new-member recognition -> training proposal in response to absence | `LLS-MD-S3E01-01` |
 | Natsumi | `LLS-MD-S2E05-03` | By S2E12, the former outside optimizer participates in the nine-member national championship and quietly names it her `初めての１等賞`. The same episode lets her imagine a future center role inside continuing Liella!, so first place becomes attached to collective belonging and prospective internal authorship rather than merely monetizable attention. No singer-by-line or individual causal-share claim follows. | attention metrics -> manipulative producer -> embodied performance trial -> ninth-member incorporation -> self-removal/recommitment -> nine-member ranked enactment -> Tokyo victory / newcomer recognition -> national championship / first first-place -> future internal center aspiration | `LLS-MD-S2E12-02` |
 | Sunny Passion | `LLS-MD-S1E05-01` | By S2E09, Sunny Passion's community-rooted competitive model has suffered a real institutional defeat without being retrospectively invalidated. They identify Wien as the solo performer who overwhelmed them, acknowledge possible complacency and convert elimination into finite-chance advice for Liella! rather than resentment or withdrawal from the community values their stage represented. | competitive benchmark -> mentor/host -> community-stage representation -> direct Tokyo rival/winner -> community-authored preliminary stage -> elimination by Wien -> finite-opportunity knowledge transfer | `LLS-MD-S2E09-01` |
 | Ren | `LLS-MD-S1E07-02` | By S2E10, Ren's specialist authorship develops into mentorship without being dissolved. She uses her existing compositional/piano competence and ordinary rapport with Mei to make Mei's prior piano knowledge usable inside joint music production; the finished music then enters the nine-member regional performance. | public-policy rupture -> archival correction -> co-bearing -> established composer -> overload-induced block -> support without de-authoring -> confirmed preliminary-song completion -> expert-to-junior music scaffold -> cross-year composition authorship -> ranked nine-member performance | `LLS-MD-S2E10-04` |
@@ -330,11 +337,11 @@ After completing the S1E12 backfill, the Season-1 source bundles were re-audited
 | Character/group | Performance understood as... | Counterpressure | Current boundary |
 |---|---|---|---|
 | Kanon | by S3E02 performance ecology design has become practical differentiated authorship. She asks the new trio to create a new song from three people's present ideas, preserves Wien's center/lyric lane and Tomari's analytical competence, and when the qualification metric collapses changes the immediate performance purpose from successful gating to reaching actual listeners | this demonstrates productive differentiation and ethical/value integration, not that Kanon is decentered or that her S3E01 rivalry theory has already produced objectively better art. She remains the person who supplies the decisive value reframe at crisis | S3E02 |
-| Keke | collective singing remains compatible with founder-independent practice. Under the belief that Kanon is abroad, Keke co-designs intensified training with Chisato and helps orient Liella! toward repeat victory, operationalizing the continuity that S2E12 had only prospectively authorized | emotional resistance to Kanon's later deliberate split shows that operational continuity is easier than immediate relational acceptance of chosen separation; ability to train without Kanon does not mean the founding bond has become non-constitutive | S3E01 |
+| Keke | Believing Kanon is abroad, Keke plans harder training with Chisato and wants their work to encourage her. Keke still imagines a repeat victory together as soon as Kanon appears. | Her `まだ` leaves the matter open. The surprise of learning the news in public cannot establish a slow or resistant disposition. | S3E01 |
 | Chisato | performance governance includes preserving capability through founder absence. She co-designs the post-Kanon training menu with Keke and asks the continuing group to meet increased demands rather than suspend development until the founder returns | her wish that Kanon personally return remains strong, so institutional decentralization should not be confused with emotional detachment. S3E01 demonstrates that she can build founder-independent practice even while preferring reunion | S3E01 |
 | Sumire | after S2E09, performance optimization is constrained by who Liella! is; in S2E10 her show-business/visual-production capital returns as costume authorship inside the full nine-member object rather than as an argument for selective roster reduction | protective result urgency previously overrode this doctrine, so its durability under another removal incentive remains OPEN | S2E10 |
 | Sunny Passion | ranked performance can remain community-rooted and knowledge-sharing even when it loses. S2E09 converts their elimination into finite-opportunity advice for Liella! while preserving the island/community purpose of their prior stage | community meaning does not immunize a performance from defeat; reputation and prior victory create no entitlement to advancement | S2E09 |
-| Liella! / training institution | by S3E01 founder-independent continuity has moved from ritual authorization into operating performance infrastructure. Believing Kanon is abroad, the remaining eight accept an intensified menu, distributed planning and a repeat-championship horizon; Kanon later refuses to erase that development merely because physical reunion becomes possible | this still does not demonstrate an eight-member live, full narrative decentering, or long-run capability without Kanon. Operational decentralization coexists with Kanon remaining a major motivational and system-design node | S3E01 |
+| Liella! / training | Chisato and Keke plan, the eight discuss the load and later run together. Kanon fears losing the reciprocal incentive that the prospect of distance created. | No completed trial of the whole new menu or eight-member live follows here. Kanon is still one reason to practise and the source of a proposal for both groups. | S3E01 |
 | Kinako / novice participant | novice authority is now artifact-producing and competitively survivable: Kinako's lyric contribution enters the nine-member object that wins Tokyo, and the new-member cohort is explicitly praised by viewers | the result does not identify individual causal shares or erase the earlier skill gap; later adverse performance evidence is still required to test durability against renewed self-removal pressure | S2E11 |
 | Mei / self-type access | prior competence can become usable without requiring identity certainty or enthusiasm about its origin. Mei minimizes childhood piano experience, accepts Ren's scaffold, helps complete the music, and performs within the resulting nine-member object | contribution success lowers current exit pressure but does not erase the deeper utility-conditioned rule; a future failure could still reactivate `if I am not useful, I should leave` | S2E10 |
 | Shiki / relational entry | explicit inferiority to Chisato does not foreclose authorship when the task is reframed from `match the expert` to `help make the choreography`; Shiki's contribution survives into the completed movement plan and ranked performance | independent school-idol aspiration remains less verbalized than her relational/cohort commitments, so the long-term portability of this authority is still OPEN | S2E10 |
@@ -5034,7 +5041,7 @@ Before the trophy makes victory visible, Kanon can already imagine drawing coura
 - S3E09 continuation lock: **ACTIVE**.
 - Unlock condition: verified backfill through S3E08 plus integration audit.
 
-### S3E01 - founder-absence practice, `Butterfly Wing` as recruitment labor and chosen differentiated performance ecology
+### S3E01 - preparing as eight, singing for passersby and asking to join
 
 **Backfill status:** COMPLETE under V2.3.  
 **Observation status:** `retrospective_backfill`.  
@@ -5043,129 +5050,129 @@ Before the trophy makes victory visible, Kanon can already imagine drawing coura
 **Continuous-video state:** `VIDEO_NOT_REQUIRED`. The synchronized bundle, corrected Japanese, retained frame/contact-sheet coverage and complete continuous audio are sufficient for the promoted claims. No claim depends on unresolved continuous choreography, camera motion, or frame-level movement between retained images.  
 **Canonical source:** `LLS_s03e01_screenshots.zip`, Drive ID `1Yjq6SWA0VUkLRvGwfDB2oR60HK6uajDe`; 170,726,573 bytes; SHA-256 `ba6e20dfeb26d973a4593fd46bdf1bcf2125d28afcc6c9d107de58ca61021cb3`; ZIP CRC PASS. Complete audio SHA-256 `9b67f1977d93d92a5262026967335f0ef5af6239dc507bd428c7bcdde79bf32e`, MP3 48 kHz stereo, 28,463,427 bytes, ffprobe 1423.128 s. 802 retained frames, 41 contact sheets, 449 normalized Japanese analytical rows.
 
-**Performance-source screen:** three full events are promoted (`3 x M3`, `0 x M2`). The Season-3 opening and ending are retained as M1 framing: both contain unusually congruent connection/path/divergence language, but neither is needed to establish the episode's state transitions and neither is treated as a character's diegetic testimony. Short nondiegetic score cues remain M0/M1. `Butterfly Wing` is a recurrence, not a newly titled S3E01 object: title/performer authority is already direct from S2E03 Japanese end credits; S3E01 directly supplies Wien's solo recurrence, lyric fragments, staging context and audience response.
+**V2.4 retrospective reaudit.** The V2.3 execution details above describe that earlier pass. Retain the three M3 identifiers on narrower evidence. The M1 treatment of the opening and ending is revised. Five M2 entries now address those two, the framing of attempted performance, the choice of partners and circulation. The [current event analyses](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e01-musical-dramaturgy) add direct Japanese sound and picture checks, including the opening and ending, to the original preparation, solo and decision records. Read the corrected entries below with those checks. The credits in this episode identify the piano version.
 
-#### `LLS-MD-S3E01-01` - successor practice turns continuity authorization into operating capability
+#### `LLS-MD-S3E01-01` - a plan for practice and the first signs of training together
 
-**Event class:** `rehearsal` + `choreography_or_performance_preparation` + `hybrid`  
+**Event class.** `rehearsal` + `choreography_or_performance_preparation` + `hybrid`. The preparation includes actual exercise. An eight-member musical run-through remains untested.
 **Significance:** M3 - state-changing  
-**Causal envelope:** approximately `00:05:27.06-00:06:40.40`; hidden-Kanon observational tail approximately `00:06:40.40-00:06:53`.  
-**Participants:** the eight Liella! members who believe Kanon is abroad; Chisato and Keke as practice co-designers; Kanon as hidden founder-observer.
+**Causal envelope.** 05:21–06:55 on the roof and stairs, 10:19–11:06 for the message (E324–36, F563) and 17:09–17:42 for the change to training and the run (E501–20).
+**Participants.** Chisato and Keke propose the menu to the eight. Kanon listens from inside. The eight initially think she has left Japan. Chisato has heard from her by the run (E530–31).
 
 **Pre-event state.** S2E12 had already authorized organizational continuity beyond Kanon's planned departure and embodied that authorization through the nine-member me/you/all ritual. What remained prospectively OPEN was whether the group could actually reorganize performance labor once the founder was absent.
 
-**Direct preparation evidence.** Chisato presents `可可ちゃんと一緒に考えた / 今日からの練習メニュー`. The group immediately treats the harder menu as a practical answer to the missing founder rather than as a symbolic farewell. The discussion explicitly names the need to fill `かのんちゃんが抜けた穴`, accepts that more work is required, and keeps the goal of winning again. The imagined distance itself becomes reciprocal motivation: the continuing group wants to be able to say across the sea that they worked hard and achieved something while Kanon is presumed to be doing the same.
+**Direct preparation evidence.** Chisato names Keke as co-designer and wants the new level of work to become normal. Kinako already wanted to do more. Mei names Kanon’s absence and Shiki supplies the answer of practice while Sumire’s protest continues in the background (E164–96). The eight can imagine news of a win reaching Kanon overseas. Their responses to the new load vary.
 
-**Visual architecture.** Retained frames show the group gathered around the new practice materials in active training clothes. The following frame sequence places Kanon alone on the stair/door threshold outside that operating system. She is physically back at Yuigaoka but is not yet inside the information state the group built around her absence. That separation matters more than exact blocking detail; no continuous-motion claim is required.
+**Visual architecture.** The eight have their practice clothes, the printed sheets and the open roof. Kanon in school uniform listens from the stairwell inside the door. She can learn what they propose to do without her. They proceed as if she were overseas.
 
 **Acoustic check.** Fresh source remeasurement confirms the practice/planning block is a materially more active mixed-track field than the immediately following hidden-Kanon interval. V2.3 uses that only as a formal contrast between collective operating activity and liminal observation; it does not assign an emotion from RMS level.
 
-**Dramatic function.** This is the first behavioral answer to S2E12's continuity contract. Liella! is no longer merely saying that it *could* continue after Kanon. It is spending effort, redistributing planning and raising preparation standards under the assumption that it *must* continue.
+**Dramatic function.** Chisato’s promise to continue in S2E12 has consequences. Two members decide how hard to ask the group to work. The others have opinions about that demand. All eight will be out running together.
 
-The strongest causal distinction is therefore:
+The first visible answer to the earlier promise matters for its timing.
 
-> **S2E12 authorizes continuity; S3E01 operationalizes it.**
+> They start the work before finding out how close Kanon is.
 
-The event **demonstrates and partially enacts** the state transition. Performance preparation turns a constitutional proposition into costly, repeatable labor. It does not yet demonstrate an eight-member live, equivalent artistic output without Kanon, or complete relational/narrative decentering.
+The scene demonstrates a working plan. A later run shows the eight training together. Neither scene shows completion of the full menu, an eight-member live performance or equivalent artistic output.
 
-**Founder-centrality caution.** Kanon remains a major motivational referent: the members imagine her effort abroad and want their own effort to answer it. Operational decentralization is therefore not the same as emotional independence. The source supports `the group can practice without Kanon`; it does not yet support `Kanon is no longer central to why they practice`.
+**Limit.** They can train without her. They still want the news of their victory to reach her, and her effort to answer theirs.
 
 **Claim transitions:**
 
-- S2E12 `Liella! can continue beyond founder co-presence` -> **STRENGTHEN / OPERATIONALIZE**.
-- S2E12 successor responsibility among younger members -> **STRENGTHEN**; the junior cohort participates in increased work rather than treating founder absence as grounds to suspend ambition.
-- `founder-independent operation implies decentered system` -> **OPEN / DO NOT INFER**; the practice system is distributed, but Kanon remains a relational and motivational node.
+- The promise of continuity in S2E12 → **STRENGTHEN** through a plan devised and taken up within the group.
+- Younger members’ responsibility after S2E12 → **STRENGTHEN**. Their contributions to the discussion vary. All four take part in the run. The increase on paper is still to be tested.
+- Reduced importance to the others beyond the practice itself → **OPEN**. Kanon remains one reason for the work.
 
 **Compact synthesis:**
-> S3E01 supplies the missing behavioral middle term between `we will continue` and an actual reduced-lineup performance. The presumed eight do not wait passively for Kanon's return: Chisato and Keke build a harder training menu, the group treats the missing founder as a capability gap to work around, and repeat victory remains imaginable. When Kanon watches from outside, she encounters a Liella! that has already made her absence productive. That evidence later matters because automatic restoration would not return the group to a neutral baseline; it would overwrite a state they have genuinely built.
+> Chisato promised to continue in S2E12. Here two girls have worked out how much to ask of eight. The girls’ picture of Kanon working abroad survives even Sumire’s objection about the hour. She is listening to them through a door. Kanon later fears an easy return would undo this incentive. Whether it actually would remains OPEN.
 
 ---
 
-#### `LLS-MD-S3E01-02` - `Butterfly Wing` moves from elite proof to school-idol recruitment labor
+#### `LLS-MD-S3E01-02` - `Butterfly Wing` reaches a listener away from the contest
 
-**Event class:** `formal_live_performance` + `reprise_or_callback` + `hybrid`  
-**Significance:** M3 - state-changing  
-**Causal envelope:** low-energy bridge approximately `00:15:47.22-00:15:52.19`; performance approximately `00:15:52.19-00:16:38.40`; audience response through approximately `00:16:48.88`.  
-**Participants:** Wien Margarete; a modest Yuigaoka/public audience; Kanon observing from the spatial periphery.
+**Event class.** `formal_live_performance` + `diegetic_music` + `reprise_or_callback` + `hybrid`. The applause supports a public event. The close perspective on the voice need not reproduce the sound at the rail.
+**Significance.** M3 for the demonstrated effect of Margarete’s singing on an active listener. M2 for the question of why Kanon applies. Her applause is visible. Any effect on a lasting decision is inferential.
+**Extent.** The walk after the welcome, 15:47.22–15:52.19, precedes the music mark E475. The singing ends near 16:35, with time for a decay before the first applause caption. E490 ends at 16:48.88. The named windows are subtitle limits.
+**Participants.** Wien Margarete in uniform, two passersby who recognize her, other listeners in view and Kanon by the stairs. No reliable audience total.
 
-**Track authority.** S2E03 Japanese end credits directly identify `Butterfly Wing` and Wien as performer. S3E01 does not require a new title inference: corrected Japanese provides matching lyric material and the retained frames directly show Wien as the solo performer. The English comparison style label is supporting navigation only and does not outrank the earlier Japanese credit.
+**Track authority.** F1172 at 22:37.523 bills `Butterfly Wing ～Piano Ver.～` to ウィーン・マルガレーテ. S2E03 supplies the earlier competitive comparison. The current card identifies a version. The scene presents a passage already under way, with no claim to the full song, the same recording or a visible accompanist.
 
-**Pre-event state.** Before singing, Wien has already rejected absorption into Liella! despite knowing that joining the national champions would be the instrumentally easier route toward another Love Live! result and Vienna. She declares an independent rival project. At that point the project could still be interpreted as defensive rhetoric after defeat.
+**Pre-event state.** Margarete has begun recruiting before Ren offers her an alternative. Margarete grants that joining Liella! would bring victory closer. She wants the chance to beat Liella! herself.
 
-**Performance-context transformation.** The song's selection/proof grammar remains recognizable. What changes is where Wien is willing to inhabit it. She is in Yuigaoka uniform, not on a grand competition platform; she is performing as part of ordinary school-idol recruitment; the audience is visibly modest; and Kanon watches from outside the performance center rather than confronting her as a ranked rival.
+**Performance context.** A school uniform, a lit shell and a divided audience replace the earlier ranked encounter. No invitation to join is audible in the performance. Treat direct recruitment as a possible purpose. The notice welcomes any year and experience (F458, F469). The calls at E358 and E619 give only a short club identification.
 
-The Japanese source marks the audience response first as `まばらな拍手`, then as `拍手`. Fresh acoustic remeasurement confirms that the later applause interval contains materially stronger short peaks than the sparse-applause interval. V2.3 uses this only to support the source's formal transition from limited to stronger response; it does not infer a crowd count or popularity metric.
+The captions move from `まばらな拍手` to `拍手`. Individual contacts stand out more clearly and a closer replay resolves Kanon’s clapping. A late vocal sound overlaps the louder part of the second interval. The higher overall level cannot independently establish that the general applause grew. See the response test in Volume 02.
 
-**Dramatic function.** In S2E03, `Butterfly Wing` helped convert Wien's provocation into a demonstrated elite benchmark and was followed by formal victory. In S3E01, the same musical identity is used before status is guaranteed. Wien performs while trying to *create* the institution that could later produce results.
+**Dramatic function.** In S2E03 a competitive performance gives Kanon a benchmark before a formal result. Here the girls who name the singer move out of view. Someone passes across our sightline. Margarete’s singing continues through both interruptions.
 
-This performance therefore does something her earlier dialogue cannot:
+An announced club can tell us what Margarete intends. The solo supplies a more difficult test.
 
-> **it proves that Wien is willing to inhabit school-idol practice before the practice guarantees prestige.**
+> **Margarete sustains the performance as people talk and move on.**
 
-The causal mode is **enactment/demonstration**. She does not merely announce that she will form a rival club; she performs publicly under that route and accepts imperfect immediate recognition.
+The solo demonstrates public commitment. Amid audible applause Kanon visibly joins in. Neither the sound nor the change of view tells us how satisfied Margarete is with the response.
 
-**Behavior before doctrine.** V2.3 does not convert this into `Wien accepts Liella!'s philosophy`. The recurring lyric still carries strong-desire/selection grammar. The supported transition is narrower and more useful:
+**Behavior and conviction.** The passage about who can be chosen gives great weight to desire. On the board, everyone may try regardless of grade or experience. Joining and being distinguished need not have the same threshold.
 
-> **context of action changes before theory of value fully changes.**
+> The poster makes room for a beginner. What happens to one at the table is another question.
 
-She can behave as a school idol in a low-guarantee, recruitment-oriented institution while still carrying an evaluative language formed around selection, strength and proof.
+The scene leaves the relation of that standard to Liella!’s beliefs open.
 
-**Kanon observation limit.** The retained staging makes Kanon a peripheral observer, and Kanon later joins Wien's project. That sequence makes the performance part of the evidence environment around Kanon's choice. It does **not** prove that `Butterfly Wing` alone caused Kanon's affiliation decision.
+**Kanon as listener.** Her wish to convey the appeal of the singing to more people gives her response at the stairs a context. That is one form of appreciation, with no requirement that others show it in the same way. The exact moment and cause of her decision to apply remain open. As the preceding sound by the water makes clear, Chisato has already asked whether Kanon will go to her.
 
 **Claim transitions:**
 
 - S2E03 `Butterfly Wing` as selection/talent/ranking benchmark -> **PRESERVE grammar / REVISE social function**.
-- S2E11 `song as power` concentrated in credential/rank leverage -> **EXPAND**; song can also perform institution-building and recruitment work before formal result.
+- S2E11’s argument about the power of song → **EXPAND**. A performance can reach a rival without a formal result. Whether it wins the club any members remains OPEN.
 - `Wien's school-idol participation requires prior philosophical assimilation` -> **REJECT**. Behavioral participation is already direct while deeper value convergence remains OPEN.
 
 **Compact synthesis:**
-> The most important change in `Butterfly Wing` is not a claim that the song itself has become communal. Wien carries much of the same selection grammar into a radically less guaranteed setting: a school uniform, a small public recruitment performance, initially sparse applause, and a club that does not yet possess Liella!'s prestige. S3E01 therefore makes performance a commitment device. Wien is willing to do the ordinary public work of school-idol institution-building before the institution has rewarded her for it. Her behavior has moved farther than her philosophy.
+> The piano version gives two sorts of recognition room to diverge. People who know the singer can pass by. A rival can stand apart, keep listening and clap. Neither the size of an audience nor a competition result can substitute for the second response.
 
 ---
 
-#### `LLS-MD-S3E01-03` - refusing restoration creates a rival performance ecology aimed at better songs
+#### `LLS-MD-S3E01-03` - Kanon’s proposal for rivalry and a song that might come of it
 
 **Event class:** `choreography_or_performance_preparation` + `hybrid`  
-**Significance:** M3 - state-changing performance infrastructure  
-**Distributed causal envelope:** group decision approximately `00:18:17.93-00:20:33.10`; formal new-club application/affiliation approximately `00:21:06.20-00:21:49.35`.  
-**Participants:** Kanon; the continuing Liella! members; Wien; Yuigaoka as the higher-order institutional container.
+**Significance.** M3 for the change in who is available to perform.
+**Distributed causal envelope.** E540 starts at 18:17.93 with the address to Keke. E542 marks the refusal from 18:22.17. E605 ends at 20:33.10. Writing around 21:00–21:06 precedes the approach, application and startled response through E637 at 21:49.41. These are caption boundaries. The membership decision remains pending after the credits (E675–85).
+**Participants.** Kanon and the eight members of Liella! in the discussion. Margarete only at the subsequent approach. Other students can see part of the exchange.
 
-**Pre-event state.** Institutionally, Kanon's Vienna route has been postponed, making return to Liella! the obvious low-friction default. But S3E01 has already supplied two pieces of performance evidence that make the old state non-neutral: Liella! has developed a founder-absence practice system, and Wien has moved from rival declaration into public recruitment performance.
+**Pre-event state.** The trip is postponed, the eight are training and Margarete has sung in public. To Keke the obvious next step is to try to win together again.
 
-**Direct decision.** Kanon states `私 「Liella!」には戻らない`. Her explanation is explicitly performance-generative: when she imagined the group working hard while she worked elsewhere, she wanted to become larger too; seeing that the others also intensified their effort convinces her that simply restoring the old formation risks restoring the old motivational state. She proposes two groups that `切磋琢磨` so they can grow more and create `もっといい歌`, with eventual reunification as her stated horizon.
+**Direct decision.** Kanon declines to rejoin. She fears an immediate return would take the girls back to how they felt before the farewell. She links mutual competition to growth in `もっともっと　成長できる`. A new sentence follows, `いい歌が生まれる` (E579–80). A good song can come into being. The intensifier belongs with growth. No songwriter is assigned.
 
-**Formal enactment.** The idea does not remain hypothetical. At the new-school-year recruitment table, Kanon submits an application and identifies herself as a third-year applicant to Wien's school-idol club. The performance topology has therefore changed in fact: Yuigaoka now contains the reigning Liella! system and a second school-idol project to which Kanon has formally attached herself.
+**Formal action.** Kanon identifies herself as a third-year and presents an application to the new club. The form states what she wants to do with Margarete. Margarete asks if Kanon will do this with her. The arrival of another student finds no decision on membership (F1076–82, F1218). The eventual team of E574 has no counterpart on F1077. The proposals could be successive ambitions. Only one has been put to the prospective teammate here.
 
-**Why this belongs in the music ledger.** This is an infrastructure event rather than a claim about acoustic form. V2.3 does not pretend that dialogue magically *is music*. The event is canonical here because it changes who will train, compose, perform and compete with whom, and because Kanon explicitly makes `better songs` one of the intended outputs of the organizational design.
+**Why this belongs in the music ledger.** The reigning nine are unavailable as an automatic next lineup because Kanon has declined her place. She wants rivalry to create conditions in which a song might emerge. Who will compose, rehearse or compete together remains unsettled.
 
-The causal mode is **institutional enactment**, not musical demonstration. S3E01 proves that Kanon is willing to reorganize performer affiliation around a creative-development theory. It does not yet prove the theory true.
+The refusal changes the group’s immediate plans. The application tests Kanon’s idea in public. Neither action establishes the musical outcome.
 
-**Competition ideology after championship.** S2E12 established that victory could matter enormously without becoming sovereign. S3E01 now asks what competition is for after the highest available rank has already been achieved. Liella! still wants repeat victory, but Kanon adds another horizon: rivalry as reciprocal developmental pressure capable, in her hypothesis, of producing stronger people and better art.
+**Competition after the championship.** Liella! wants a second title. Kanon imagines a different benefit from competition, that they could grow and a good song could come into being. There is no scale for comparing compositions here.
 
-That is a genuine expansion:
+Kanon makes a positive proposal about how to use a rivalry.
 
-> **competition shifts from only selecting a winner toward also being intentionally designed as a growth relation.**
+> **She wants to keep getting better because there is someone worth competing with.**
 
 The two functions can coexist. The source does not imply that rankings stop mattering.
 
 **Major OPEN limits:**
 
-- rivalry has not yet demonstrated that it produces `もっといい歌`;
+- rivalry has yet to produce the good song Kanon imagines,
 - the new club has not yet demonstrated a stable multi-member performance identity;
 - Wien has not explicitly endorsed Kanon's `いつか ひとつのチーム` end state;
 - Liella!'s emotional acceptance of the split is incomplete;
-- Kanon's role as architect of the higher-order system means structural decentralization is not yet narrative/relational decentering.
+- Even while proposing a distribution of work, Kanon is setting out a future for several people who may have other plans.
 
 **Claim transitions:**
 
-- S2E12 founder-independent continuity -> **STRENGTHEN / REVISE**: continuity can preserve newly developed capability even when reunion becomes available, through chosen differentiation rather than only physical absence.
-- S2E12 post-championship ambition -> **EXPAND**: repeat victory remains, but generative system quality / better-song production becomes an explicit competitive objective.
-- Kanon self-authorship under institutional rerouting -> **STRENGTHEN**: blocked Vienna does not mechanically send her back to the prior organization; she authors a third route.
+- Continuity without Kanon → **STRENGTHEN** the evidence of planning. Whether the incentive will last or would have disappeared on reunion is untested.
+- S2E12 post-championship ambition → **EXPAND**. Repeat victory matters to Liella! and Kanon hopes new music can arise from reciprocal effort.
+- Kanon as author of a course of action → **STRENGTHEN**. With Vienna postponed, she offers a third possibility. Its realization depends on other people.
 - `two groups will necessarily improve each other` -> **OPEN**.
 - `eventual one-team future is mutually agreed` -> **OPEN**.
 
 **Compact synthesis:**
-> S3E01 refuses the easiest reset. The institution gives Kanon back physical access to the old group, but performance history has already changed the state being restored: Liella! has practiced without her, Wien has begun performing publicly as the founder of a rival route, and Kanon herself has experienced anticipated separation as developmental pressure. She therefore makes the performance ecology an object of authorship. Two groups, in her proposal, can compete, grow and make better songs before eventually converging. The application scene converts that theory into affiliation. Whether it works is deliberately left unproved.
+> One girl speaks of a team they might make someday and then has to ask for a place in a club today. The filled-in form shows her seriousness. It could also make turning down a senior harder. Margarete has already told us what sort of win she wants. She has yet to say whether she wants this teammate.
 
 ---
 
@@ -5173,16 +5180,16 @@ The two functions can coexist. The source does not imply that rankings stop matt
 
 | Prior V2.3 state | S3E01 pressure | Transition | Current formulation |
 |---|---|---|---|
-| S2E12 prospective Liella! continuity beyond Kanon | remaining eight co-design/accept harder practice under presumed absence | **STRENGTHEN / OPERATIONALIZE** | continuity now has performance-preparation behavior, though no reduced-lineup live yet |
-| S2E12 younger-member successor responsibility | juniors participate in higher-load continuation and compensation | **STRENGTHEN** | successor labor can coexist with sadness/attachment; independence is not emotional detachment |
-| S2E03 `Butterfly Wing` = demonstrated selection/talent benchmark | same song grammar used for Yuigaoka recruitment before modest audience | **PRESERVE / REVISE FUNCTION** | selection language persists while performance function expands from elite proof toward institution-building labor |
-| S2E11 Wien `歌は力` tied to rank/eligibility | Wien performs before formal result is available and before club prestige exists | **EXPAND** | song-as-power can include the power to create a public route, not only credential leverage |
-| S2E12 competition non-sovereign but fully serious | Liella! aims to repeat; Kanon proposes rivalry for growth and better songs | **STRENGTHEN / EXPAND** | ranked competition remains real while deliberate rivalry becomes a possible creative-development technology |
-| S2E12 continuity could survive founder departure | departure is canceled, yet Kanon refuses immediate restoration to preserve generated capability | **REVISE / STRENGTHEN** | continuity is not only surviving loss; it can mean preserving capacities that anticipated loss forced the system to build |
-| S2E12 performance-derived self-knowledge is corrigible | Kanon uses observed successor practice plus changed circumstances to author a third route | **STRENGTHEN / GENERALIZE** | evidence from performance ecologies can inform system-level choice without dictating a single permanent route |
+| S2E12 prospective Liella! continuity beyond Kanon | Chisato and Keke design the harder menu and the eight respond | **STRENGTHEN** | Training together has begun. Completing the menu and performing with eight remain untested. |
+| S2E12 younger members take responsibility | Kinako welcomes a greater load, Mei names the gap and Shiki puts a remedy into words | **STRENGTHEN** | Initiative coexists with sadness. These contributions leave some tasks unassigned. |
+| S2E03 `Butterfly Wing` as a competitive benchmark | The piano version reaches listeners under different conditions | **PRESERVE / REVISE FUNCTION** | A demanding lyric survives the change of setting. Kanon applauds. The performance’s value as a recruiting drive is uncertain. |
+| S2E11 Margarete links `歌は力` with rank and eligibility | Singing to passersby can win attention outside a contest | **STRENGTHEN** | The power to arrest a listener can be distinguished from the power to secure admission. |
+| S2E12 victory matters among other ends | Liella! wants to repeat and Kanon proposes competing to grow | **STRENGTHEN / EXPAND** | A hoped-for consequence is a good song. There is no comparison of two actual songs. |
+| S2E12 continuity despite departure | Departure is postponed and Kanon still declines her old place | **STRENGTHEN** | Kanon hopes to preserve what has grown in anticipation. Whether her return would endanger it remains open. |
+| S2E12 decisions can change with new evidence | Kanon observes the eight’s plan and hears the rival she has been asked to teach | **STRENGTHEN** | Experience informs her choice. It does not fix a single course for the others. |
 | present organizational split implies final schism | Kanon states an eventual one-team horizon; Wien has not endorsed it | **OPEN** | temporary differentiation is Kanon's stated plan; shared endpoint is not established |
 
-**Frozen checkpoint/model-ledger impact:** no frozen Season-1 or Season-2 checkpoint mutation is required. The S2 checkpoint remains authoritative for the fact that Kanon genuinely chose Vienna before the route was postponed and for the prospective continuity state before S3 evidence. Canonical V2.2 S3E01 and the four model-facing ledgers already contain the causal explanation, successor-practice state, Wien independent-club choice, Kanon non-return, and formal new-club affiliation. V2.3 adds the performance-specific mechanisms above; no rewrite of `LLS_CHARACTER_STATE_LEDGER.md`, `LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md`, `LLS_CHARACTER_VOICE_MODEL_LEDGER.md`, or `LLS_RELATIONSHIP_CONDITIONING_MATRIX.md` is required.
+**Ledger impact.** Preserve the S1 and S2 freezes, Kanon’s earlier choice of Vienna and Chisato’s undertaking. The S3E01 V2.4 revision corrects the four character and relationship homes, in particular the shared answer about training, the timing of the refusal and the pending application. The original episode reading remains frozen.
 
 **Open musical/performance questions carried into S3E02:**
 
@@ -5191,33 +5198,33 @@ The two functions can coexist. The source does not imply that rankings stop matt
 3. Does Wien's new club develop a genuinely multi-member performance subject, and on what terms of authorship/authority?
 4. Does Kanon's proposed rivalry generate observable improvement or different artistic choices, rather than only motivational rhetoric?
 5. Is `いつか ひとつのチーム` a shared future or only Kanon's current higher-order theory?
-6. How does Keke metabolize a chosen split that she did not request, given that operational continuity without Kanon has already been demonstrated?
-7. Does Liella!'s repeat-championship goal coexist stably with Kanon's better-song/system-building horizon?
-8. Does Yuigaoka's institutional pluralism remain viable when the two school-idol groups compete for recruits, attention, resources, or ranked outcomes?
+6. Can Keke want Kanon back and still help the group develop without her? How much of the heavier workload can the eight sustain?
+7. How does the wish to win again sit with Kanon’s hope that rivalry will help bring a good song into being?
+8. What arrangements, if any, will allow two groups to share a school, an audience and resources?
 
 #### S3E01 compact episode musical synthesis
 
-> **S3E01 makes performance infrastructure carry the season transition. S2E12 had authorized Liella! to survive Kanon's departure; S3E01 shows the remaining eight already paying the labor cost of that claim through a harder Chisato/Keke-designed practice system while Kanon watches from outside. Wien then gives the episode its only full song recurrence: `Butterfly Wing` keeps its selection/proof grammar but moves from elite competition into ordinary Yuigaoka recruitment, where Wien performs before a modest audience and accepts imperfect immediate recognition. Her behavior as a school idol advances before her value theory fully assimilates. Kanon refuses to reset either development when Vienna is postponed. She stays outside Liella!, proposes two-group rivalry as a way to grow and make better songs, and formally joins Wien's new project. The episode therefore expands succession beyond replacement: a mature system can preserve capacities created by separation even when reunion becomes possible, while competition itself can be redesigned as a developmental relation rather than only a verdict. None of those hypotheses is granted automatic success. The reduced Liella! has not yet performed, rivalry has not yet produced better music, Wien has not accepted Kanon's eventual-reunification horizon, and Kanon remains the architect of the higher-order system.**
-### S3E02 - pre-proof song value, differentiated trio authorship and `Bubble Rise` after the metric fails
+> **Who is listening changes what counts as a result.** The eight want news of a victory to reach Kanon abroad. Their talk about the work ahead reaches her immediately. Two passersby move on while Kanon stays to hear Margarete and applaud. What reached the singer is less clear. Kanon wants others to appreciate the singing too. The next thing she can offer the singer is her own name on a form.
+### S3E02 — Remembered singing, three people at work and the decision to perform *Bubble Rise*
 
 **Backfill status:** COMPLETE under V2.3.  
 **Observation status:** `retrospective_backfill`.  
 **Prospective semantic boundary preserved:** S1E01-S3E02 only.  
 **Later-hindsight use:** false for event interpretation; S3E03+ remains sealed.  
 **Reasoning class:** `DEEP_SYNTHESIS`.  
-**Continuous-video decision:** `VIDEO_NOT_REQUIRED`. The synchronized episode bundle, corrected Japanese, retained frame/contact-sheet coverage, complete mixed audio and direct Japanese credit frames are sufficient for every promoted claim; no promoted claim depends on unresolved continuous camera motion or choreography between retained frames.  
+**V2.4 scope.** The original V2.3 backfill used retained images, corrected Japanese, measurements and credit evidence. The S3E02 analysis in Volume 02 adds Japanese listening and synchronized sampled returns, with separate limits on motion, source location and individual lines. Keep 01–03 as the first three events in the same ledger.
 **Canonical source bundle:** `LLS_s03e02_screenshots.zip`, Drive ID `1jpSIubvAy4HzoPRdoYGw-xrOBGNcUuy6`.  
 **Bundle bytes:** 174,251,003.  
 **Bundle SHA-256:** `fa246b0bb28c8c7d651902ff7ac34ae35767a54707187671305af15b45cab0c6` - reverified.  
 **ZIP CRC:** PASS - reverified.  
-**Audio:** `audio/s03e02.complete-audio.mp3`, SHA-256 `4245a4dcfeab58d48c02087c7336b2958b99d5dc84f7cad3e6cf367aa8d05eaf`, 48 kHz stereo MP3, 1422.120 s by `ffprobe` - reverified.  
+**Audio.** The archive MP3 matches `4245a4dcfeab58d48c02087c7336b2958b99d5dc84f7cad3e6cf367aa8d05eaf`. Earlier probes reported 1422.120 s. The current gapless decode gives 1422.090 s at 48 kHz stereo, also the length of the original Japanese program audio in this check.
 **Visual/text source:** 846 retained frames, 47 contact sheets, corrected Japanese ASS, 454 normalized Japanese analytical rows.
 
 #### S3E02 performance-source screen
 
-The episode contains three V2.3-significant musical/performance events: **1 x M2 and 2 x M3**.
+The V2.3 screen began with three events, one M2 and two M3. In [Volume 02](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e02-musical-dramaturgy) the same entries are retested beside five more M2 events, with separate judgments for the trials within the two distributed M3 events.
 
-A source-authority upgrade is required before interpretation. V2.2 cautiously referred to the climactic song as `Bubble Rise` because the English lyric layer used style label `BubbleRiseEnglish` and the refrain itself contained `Bubble Rise`. A retained Japanese end-credit frame at approximately **23:03.17** directly supplies:
+O at L209 and L940 qualified the title by the English style `BubbleRiseEnglish` and wording of the refrain. V2.3 already upgraded this to a direct Japanese credit. F1324 at 23:03.173, confirmed at F1326, gives
 
 - `挿入歌「Bubble Rise」`;
 - `作詞：宮嶋淳子`;
@@ -5227,43 +5234,43 @@ A source-authority upgrade is required before interpretation. V2.2 cautiously re
 - `ウィーン・マルガレーテ (CV. 結那)`;
 - `鬼塚冬毬 (CV. 坂倉 花)`.
 
-This is a **REVISE / STRENGTHEN** of title and credited-performer authority from comparison-layer-qualified identification to direct Japanese primary audiovisual evidence. It does not establish singer-by-line allocation, harmony, or individual causal shares.
+This **STRENGTHENS** the title and performer identification. E626 contains the title once in the corrected insert text. E645 returns to the reach. No line allocation or share of the work in the story follows from the card.
 
-The episode's strongest measured acoustic architecture was freshly rechecked with 100 ms mono-downmix RMS windows. The absolute levels differ by roughly 3 dB from the older stereo-oriented V2.2 measurements, but the formal ordering is stable:
+These V2.3 figures use a mono fold. For the same windows a default FFmpeg fold to mono reproduces that scale. An arithmetic channel mean before squaring and percentiles of full 100 ms bins in dB reproduce the lower V2.2 scale within 0.04 dB. The roughly 3 dB difference does not by itself show that the older figures used stereo energy.
 
 - viewer/reputation crisis `17:29.82-18:08.50`: median approximately **-30.65 dBFS**;
 - Wien accountability/following transition `18:08.50-18:41.53`: approximately **-46.43 dBFS**;
-- especially low-energy score interval `18:28.62-18:41.53`: approximately **-47.82 dBFS**;
+- movement under the score `18:28.62–18:41.53`, approximately **−47.82 dBFS** in V2.3, **−47.79** on the present default fold
 - Kanon reorientation `18:41.53-19:25.31`: approximately **-34.33 dBFS**;
 - pre-performance bridge `19:25.31-19:34.29`: approximately **-61.47 dBFS**;
-- performance `19:34.29-21:33.84`: approximately **-21.64 dBFS**;
-- applause `21:39.34-21:41.28`: approximately **-18.53 dBFS**;
-- aftermath dialogue `21:41.28-22:11.51`: approximately **-29.55 dBFS**.
+- public address, pause, and number `19:34.29-21:33.84` together, approximately **-21.64 dBFS**. The song itself follows E606, after a digital gap.
+- local applause with voices `21:39.34–21:41.28`, approximately **−18.53 dBFS**
+- aftermath, voices, breathing, cheers and incoming music `21:41.28–22:11.51`, approximately **−29.55 dBFS**.
 
-These measurements support only the formal sequence **active numerical crisis -> lower-energy accountability/reflection -> speech-led reorientation -> very-low-energy threshold -> sustained song -> applause -> divergent spoken evaluation**. They do not establish emotion, timbre, instrumentation, or actor intention.
+This comparison supports a contrast between blocks. The address is part of the broad performance measurement. Its last words, the quiet, the number and the applause have different boundaries. No inference about instrumentation, emotion or speaker identity follows from these medians.
 
 ---
 
-#### `LLS-MD-S3E02-01` - Wien's childhood heard-song memory establishes value before proof
+#### `LLS-MD-S3E02-01` — Margarete remembers what hearing a song could do
 
 **Event class:** `diegetic_music` + `musical_demonstration` + `hybrid`  
 **Significance:** M2 - diagnostic  
-**Causal envelope:** approximately `00:10:50.53-00:11:45.92`; remembered sung cue approximately `00:11:22.40-00:11:25.03`.  
+**Envelope.** E356–391, from the question on the walk through the response to Kanon’s inference. The sung indication shares 11:22.40–11:25.03 with a short reaction. This interval does not delimit the vocal sound.
 **Participants:** childhood Wien as listener; unidentified remembered singing source; present Wien and Kanon as narrating/interpreting interlocutors.
 
 **Pre-event state.** By S2E11-S3E01, Wien's most explicit theories of song are heavily entangled with proof, hierarchy, institutional eligibility and self-built future. `Edelstein` and `Butterfly Wing` do not reduce to those functions, but rank and selection have become the dominant stated vocabulary.
 
-**Direct evidence.** When Wien questions why school idols require song, dance, costume and audience-centered design, Kanon asks not for the family-profession explanation but for the earlier moment when song itself made Wien's heart `キラキラ`. Wien recalls being left alone for roughly a week, feeling lonely and crying. The corrected Japanese then marks `(泣き声)`, followed by `♬～（歌声）`. Wien says that after hearing the song she remained in the same lonely situation but `なぜか 温かい気持ちになって` and `元気になって`.
+**Direct evidence.** Margarete lists song, dance and costume. Kanon asks for a moment of attraction to song. The family was away about a week. Crying and a high sung sound are both marked in Japanese and audible. The teenage narrator describes how she felt as a child. Warmth and energy are hers, the general argument about a public comes from Kanon.
 
-Retained flashback frames support the temporal transformation without adding an unsupported mechanism: child Wien is shown crying with a teddy bear; after the sung cue, she turns toward the window/light. The external problem is not represented as solved. Her own narration identifies the change as internal state.
+The child holds a bear. The vocal sound rises out of the sobbing and extends under the narration. An empty view through the balcony doors precedes the child approaching in the light. No player identified.
 
-**Dramatic function.** This event does not enact a present route change. It supplies a missing longitudinal layer beneath the proof system:
+**Use in the present.** Kanon has asked for a very particular kind of story. Margarete can tell one on the strength of an experience of her own.
 
-> **song had non-instrumental regulatory value for Wien before it became primarily attached to family lineage, Vienna, ranking and public proof.**
+> Margarete can describe a time when receiving a song helped her. This offers a counterexample to the idea that proof exhausts the value of music for her. It does not date the first appearance of competitive aims.
 
-This is diagnostically important because S3E02's later live will occur after the quantitative reason for performing has collapsed. The childhood memory makes it possible to distinguish *recovering an older relation to song* from inventing a completely new Kanon-derived value system.
+This matters at the later live. Kanon can prompt a reconsideration of what singing is for without having to supply her teammate’s entire history of the feeling.
 
-**Causal mode:** **demonstrates / retrospectively diagnoses** a pre-proof musical-value state. The remembered song changes Wien's felt condition while the external condition remains unresolved.
+**Causal mode.** The singing changes how the child feels in the memory. The recollection diagnoses a possibility in the present without committing Margarete to act on it.
 
 **Evidence limits:**
 
@@ -5274,109 +5281,109 @@ This is diagnostically important because S3E02's later live will occur after the
 
 **Claim transitions:**
 
-- Wien `song-as-proof dominates` -> **REVISE / EXPAND**: proof is a later dominant layer, not the complete historical ontology of song.
-- S3E01 behavior-ahead-of-philosophy model -> **STRENGTHEN**: an older non-instrumental value layer exists for later behavior to reconnect with even before Wien verbally generalizes it.
+- Song as proof → **REVISE**. Keep rank and selection as present motives. The memory supplies evidence of another value.
+- Prior distinction between conduct and declared principle → **STRENGTHEN**. This experience of comfort can be remembered and recounted while ambition remains. A causal link to later enjoyment as a singer is plausible.
 
 **Compact synthesis:**
-> S3E02 first moves backward before it moves forward. Wien's remembered song did not win anything, reopen Vienna, or prove talent; it changed what being alone felt like. That makes non-instrumental musical value historically hers rather than something Kanon simply installs. The later live can therefore test whether a proof-dominated present self can recover access to an older value without abandoning ambition.
+> In the memory Margarete listens. At the live she performs. Recognizing this difference keeps the earlier comfort from becoming a claim about a single lost motive. She has experienced a benefit that a performer can hope to give someone else.
 
 ---
 
-#### `LLS-MD-S3E02-02` - the rival club becomes an artifact-producing trio through differentiated authorship
+#### `LLS-MD-S3E02-02` — A club becomes a working trio
 
 **Event class:** `composition_songwriting` + `choreography_or_performance_preparation` + `hybrid`  
-**Significance:** M3 - state-changing performance infrastructure  
-**Distributed causal envelope:** collaborative-song proposal approximately `00:13:35.26-00:14:01.72`; audience/publicity modeling and completed-song state approximately `00:14:42.13-00:15:06.55`; Wien lyric/center assignment approximately `00:15:06.55-00:15:23.20`; dance/visual/monetization preparation continues through approximately `00:16:05.24`.  
+**Significance.** M3 for a working division of effort and a committed center before going on air. Each test separately merits M2 or less.
+**Distributed envelope.** E438–455 offer, E473–492 pitch and arithmetic, earlier step completed, first lyric request and acceptance of center, E493–521 training, outfit and pricing proposals followed by exertion and a distant stage. Compare E249–259 and E347–355.
 **Participants:** Kanon, Wien Margarete, Onitsuka Tomari as the new three-person working performance subject; remote rookie-live institution/audience as target environment.
 
-**Pre-event state.** S3E01 established Kanon's affiliation with Wien's new club but left two central questions OPEN: whether Wien would become a satellite of Kanon's authorship, and whether the club would become a genuine multi-member performance subject rather than an institutional shell around two strong personalities.
+**Pre-event state.** S3E01 ended with Kanon applying. E02 begins with Margarete’s objection. Her eventual cooperation has to be established here, along with what she and Tomari can actually change about the work.
 
-**Collaborative authorship contract.** Kanon explicitly proposes `一緒に 曲 作らない？` and specifies the architecture rather than taking the artifact for herself: ask Tomari's opinion too, `３人で アイデア出し合って`, gather their present feelings/thoughts, and make them `一つの曲`. When Wien says she does not know currently fashionable school-idol songs, Kanon rejects imitation as the criterion: `新しいものを作らなきゃ 意味がない` is the supported creative boundary.
+**Creative offer.** Kanon invites Margarete to make a song together and proposes asking Tomari later. Three people could pool their ideas and present feelings. When Margarete objects that she knows nothing of school-idol fashions, Kanon says that she too wants to make something new (E441–455).
 
-This is not identical authority among three people. It is **differentiated authorship**:
+What can actually be assigned to the three members?
 
-- **Wien** is explicitly assigned/accepts center and is asked first for lyric ideas because she is center;
-- **Tomari** supplies audience modeling, profile/publicity design and conversion arithmetic, including the forecast of 50,000+ viewers and the corresponding one-in-five evaluation requirement;
-- **Kanon** acts as integrator, proposes the shared-song architecture and retains strong veto power over value-distorting choices.
+- **Margarete** explicitly accepts center. Kanon asks her to supply first ideas for words. Her answer names the position.
+- **Tomari** pitches the winning group’s center and Margarete and forecasts at least 50,000 viewers. **Margarete** echoes the number. **Kanon** supplies the one-in-five arithmetic at E483–484.
+- **Kanon** initiates the proposal, gives reasons for an assignment and can stop a proposal she dislikes.
 
-The source later says `曲作りも終わったし`, establishing song completion after the three-person idea-sharing proposal. It does **not** isolate Tomari's exact melodic/lyric/compositional share. Her direct contribution to audience strategy is clear; her exact contribution to the song's musical material remains OPEN.
+`曲作りも終わったし` precedes the `作詞` task. An earlier stage is finished. The evidence supports a three-way invitation and a shared performance, not specific final words, melody or compositional shares for any one of the three.
 
-**Boundary-setting is part of authorship.** Tomari proposes extreme attention-getting costume logic and an independent monetization system because both could improve measurable return. Kanon explicitly vetoes monetization (`ダ～メ！`). V2.3 should not frame this as rejection of Tomari's competence. The same episode actively uses her analytics. What is rejected is the conversion of school-idol performance into a value regime Kanon regards as inappropriate for the event.
+**Testing proposals.** Tomari turns in the air and holds a balance while she asks the other two to match it. The proposal laid out by the laptop draws questions. They wear a different design at the live. Kanon objects on feasibility before outright rejection of a separate charging plan. No event rule is cited.
 
-**Performance-subject transition.** S3E01's organizational differentiation has now generated a new artifact and preparation system. The trio trains together, Wien occupies the center role, and the event's creative/planning work is no longer reducible to Kanon exporting Liella!'s established form into a new shell.
+**Performance preparation.** Two former opponents and a new entrant have trained together, tried possible moves and set up a live around Margarete at center. The completed public appearance belongs to 03.
 
-**Causal mode:** **enacts** the transition from nominal rival club to differentiated artifact-producing performance subject.
+**Causal mode.** The preparation enacts a division of work and a commitment to appearing together.
 
-**Relation to Kanon's S3E01 `もっといい歌` hypothesis.** S3E02 provides the first positive evidence that the split is *productive* in the weak sense: it produces a new collaborative song/process that would not simply be a restored nine-member Liella! artifact. It does **not** establish causal superiority or that the song is objectively `better`. The strong S3E01 causal claim therefore remains OPEN.
+**Kanon’s earlier hope.** At S3E01 E576–581 the repeated comparative applies to growth. Her phrase about the song is `いい歌が生まれる` (LLS-CR-2598). The new team has something of its own to perform. Whether rivalry has made the music better remains an interpretive test.
 
 **Claim transitions:**
 
 - new club multi-member identity OPEN -> **STRENGTHEN / RESOLVE WORKING PERFORMANCE SUBJECT**: a real three-person production/performance unit now exists.
-- Kanon satellite risk -> **STRENGTHEN distributed authorship / PRESERVE protagonist-gravity caution**: Kanon opens lanes for Wien/Tomari but remains the strongest value integrator.
+- Kanon’s control → **STRENGTHEN** the evidence of distributed work while preserving the question of how far her leadership extends.
 - rivalry as productive system -> **STRENGTHEN AS OUTPUT / KEEP OPEN CAUSAL SUPERIORITY**: organizational differentiation produces a distinct artifact; `better because of rivalry` remains unproved.
-- expertise versus governing values -> **STRENGTHEN**: Tomari's analytics can be used while her monetization norm is rejected.
+- Expertise and authority → **STRENGTHEN**. Tomari’s forecast gets used even though her proposal to introduce charging is turned down.
 
 **Compact synthesis:**
-> The new club becomes real when it can make something. Kanon does not solve that by writing a Kanon song for two auxiliaries: she explicitly asks the three to combine ideas, routes center/lyric responsibility through Wien, uses Tomari's quantitative expertise, and still exercises a strong ethical veto over monetization. The result is neither equal authorship nor protagonist disappearance. It is a differentiated three-person production system whose distinctiveness is now observable even though Kanon remains its chief integrator.
+> The other two affect what the team does. Tomari’s forecast changes the problem Kanon solves. Margarete accepts center. The evidence is stronger for division of performance work than for an allocation of the writing.
 
 ---
 
-#### `LLS-MD-S3E02-03` - `Bubble Rise` continues after the qualification metric stops justifying performance
+#### `LLS-MD-S3E02-03` — *Bubble Rise* after a forecast of failure
 
 **Event class:** `audition_or_evaluation` + `formal_live_performance` + `silence_or_music_withdrawal` + `hybrid`  
 **Significance:** M3 - state-changing  
-**Distributed causal envelope:** audience/reputation collapse approximately `00:17:29.82-00:18:08.50`; Wien accountability approximately `00:18:08.50-00:18:41.53`; Kanon purpose redefinition approximately `00:18:41.53-00:19:25.31`; public address and `Bubble Rise` approximately `00:19:34.29-00:21:33.84`; applause/aftermath approximately `00:21:39.34-00:22:11.51`.  
-**Participants:** Kanon, Wien and Tomari as credited trio; remote/live audience; Sumire/Liella! and event staff as observers; Yoyogi rookie-live qualification system.
+**Distributed envelope.** E522–581 work at the site, turnout, diagnosis and acknowledgment. E582–600 steps and intervention. E601–606 address with two visible hand links, then a gap. E607–646 performance with decay beyond the last caption. E647–662 local response and divergent assessments, then a last embrace over E663 before the classroom.
+**Participants.** Kanon, Margarete and Tomari. Nanami, Yae and Kokono help make the transmission. Liella! is present. Distinguish the people by the camera from the online audience and festival decision makers.
 
-**Instrumental objective.** The remote live has a real institutional gate: more than 10,000 positive evaluations. Tomari's preparation is designed around that metric. Immediately before the performance, however, the visible stream interface shows approximately **8,032 viewers**, while critical comments tied to Wien's previous Tokyo conduct suppress the expected audience response. Sumire independently says 10,000 looks impossible; Tomari formally concludes `この時点で 不可能と判断されます` and therefore `歌う必要はありません`.
+**Objective.** At least 10,000 viewer likes for a chance at one guest place. The display falls from 8,007 to a last legible 7,997 by 1054.136 s, with no guarantee it has settled. Sumire doubts the target, Natsumi reports unexpectedly many critical comments, and members of the eight consider Tokyo. On stage Tomari judges the target impossible at this point, then infers no need to sing. How much the singers hear of the earlier discussion is unknown. By the countdown there are 8,032 viewers (F327, F990–992 and source return, F1085/1087, E193–203, 559–574, 601–602).
 
-Her reasoning is not caricatured. Under the stated optimization problem, it is coherent: if the action cannot achieve the objective that justified its cost, discontinue it.
+Her reasoning is coherent if the cost has only the institutional purpose. But her stated investigation already gives her another possible reason to take part.
 
-**Wien's accountability transition.** Wien does not respond by declaring the audience incompetent. She connects the resistance to her own prior behavior: at a place where people came wanting to smile, she made them uncomfortable; people may dislike her or become angry simply seeing her face. This materially revises her earlier relationship to adverse public judgment. Audience response becomes at least partly a legitimate reputational consequence rather than only a failure to recognize excellence.
+**Accountability.** Margarete sees why a performer who has made people uncomfortable at a place of enjoyment could herself be unwelcome. That is evidence of how she now understands those people, not a survey of why other viewers stayed away.
 
-**Purpose redefinition.** Kanon does not claim that the 10,000 target is secretly still attainable. She says `歌おう` and changes the action criterion. They have accumulated daily practice; challenge must precede result; if Wien truly loves singing, she should trust its power. The decisive line changes the object of action from qualification to address: `私たちの歌で みんなの心を動かそうよ！`, `このステージから`, `ここから`.
+**An added purpose.** Kanon says `歌おう`, appeals to accumulated daily practice and makes a demand on the singer’s professed love. She names moving listeners as something to try here, on this stage. That is a reason to begin even if qualification remains desired. Her argument is no attendance record.
 
-The very-low-energy bridge immediately before the public address gives this change a formal threshold in the mixed track without needing a subjective reading. The live then enters as the action taken **after** instrumental sufficiency has failed.
+The lower level on approach to the broadcast separates a proposal the other two can answer from a greeting intended for many more people. The greeting precedes the clasp. The clasp precedes the exposed wish. No final tally has been reported.
 
 **Direct song authority.** Japanese end credits directly identify `挿入歌「Bubble Rise」` and credit Kanon, Wien and Tomari. This supersedes the V2.2 comparison-layer-qualified title attribution. Camera foreground does not establish singer-by-line allocation.
 
-**Lyric/performance dramaturgy.** The corrected Japanese lyric field repeatedly uses bubbles/rising/light/upward reach and persists through failure rather than denying it: `希望はあぶく 空を目指して`, darkness answered by looking up, `打ち砕かれ / それでも消えない`, `好きの気持ち / それが強さ`, `諦めない`, `Bubble Rise 光に両手伸ばそうよ`, stumbling awakening aspiration, and `だからこわくない / 光に手を伸ばそう`.
+**Lyric and performance.** The Japanese at E608–645 moves from the fragility of hope to persistence through disappointment, including the continuing urgency of a wish. See Volume 02 for the individual and shared lines as heard, the appearance of water and changes of focus.
 
 Retained performance imagery is congruent with that architecture without being treated as literal proof of lyric meaning. Wien holds the center role promised during preparation, but the stage repeatedly gives all three full-trio geometry and individual focal space. The visual environment uses blue/crystalline/bubble-like motifs and recurrent upward/reaching gestures. This supports a coherent trio performance subject while preserving center differentiation.
 
-**What the performance does that dialogue alone could not.** Before the song, Kanon can *argue* that a reason to sing survives the failed metric. The performance tests whether all three will actually spend the effort and publicly inhabit that alternative purpose after being told the quantitative objective is impossible. They do.
+**What a speech cannot demonstrate.** Kanon can make a case for proceeding. Only the number shows whether the three can still spend the effort together in public and offer something to a listener. They can.
 
 The aftermath then prevents easy consensus:
 
 - Wien tells Kanon `歌… 久しぶりに 楽しいって思えた`;
 - Tomari, after participating fully, says `価値のあるものとは 思えませんが`.
 
-The same action therefore produces **asymmetric transformation**.
+The evaluations diverge.
 
-For Wien, the performance reconnects the present proof-dominated singer with the pre-proof value diagnosed in `LLS-MD-S3E02-01`. The correct formulation is not that ambition/ranking disappears. It is that non-instrumental enjoyment becomes directly available again under conditions where rank/qualification no longer supplies the sufficient reason to sing.
+Margarete can now report pleasure as a singer. In 01 the older voice described the experience of listening as a child. The distinction matters even if we hear a connection. No new general account of ranking or Vienna follows.
 
-For Tomari, behavior changes before philosophy. She contributes, stays and performs after her utility rule says the action is unnecessary, but she explicitly withholds the value conclusion. Participation is not treated as covert ideological conversion.
+Tomari does what she said was unnecessary for the target, then voices a reservation about value. Her continuing inquiry and Natsumi’s standard for serious participation are alternatives to assuming a change of principle.
 
 **Formal result separation.** The final qualification result is not stated inside the S3E02 seal. Performing anyway does not prove the trio reached 10,000 evaluations. The supported success layers are distinct:
 
 1. qualification outcome - **OPEN**;
-2. reputational/relational outcome - audience engagement/applause occurs and Wien accepts responsibility for the barrier;
-3. experiential/musical outcome - Wien recovers enjoyment, Tomari does not endorse the value claim;
+2. reception — help and applause are observable locally. The camera operator herself joins in. Changes in the opinions of absent spectators are unknown.
+3. experience — Margarete reports pleasure. Tomari voices a reservation and does not report a change of mind.
 4. organizational outcome - the trio has now publicly performed a directly credited shared song.
 
-**Causal mode:** the live **enacts** continued performance after instrumental justification collapses and **demonstrates** that the resulting experience can transform one participant without producing unanimous value assimilation.
+**Causal mode.** The live enacts a commitment to perform under a poor forecast and gives Margarete an occasion to recognize renewed pleasure. Her companions need not draw the same conclusion.
 
 **Claim transitions:**
 
-- Wien song-as-proof model -> **REVISE / EXPAND**: proof remains important, while non-instrumental enjoyment is directly recovered.
-- Wien adverse-public-judgment model -> **REVISE / STRENGTHEN ACCOUNTABILITY**: she recognizes her own conduct as a legitimate cause of audience resistance.
-- S3E01 behavioral school-idol participation ahead of philosophy -> **STRENGTHEN**: she now co-authors, accepts center responsibility and performs after the qualification rationale fails.
-- Tomari utility model -> **PRESERVE / STRENGTHEN BEHAVIOR-BEFORE-PHILOSOPHY DISTINCTION**: participation changes before stated value judgment.
-- competition/institutional gate versus non-instrumental value -> **STRENGTHEN MULTI-LAYER SUCCESS MODEL**: hard gates remain real even when another reason for acting survives their failure.
-- performance as epistemic action -> **STRENGTHEN / GENERALIZE**: current performance can recover a submerged historical value layer, not only generate a new self-description.
+- Song as proof → **REVISE**. Keep ambition alongside her report of renewed pleasure in singing.
+- Audience judgment → **STRENGTHEN** her willingness to acknowledge harm. The effect of that harm on attendance is unmeasured.
+- Participation before agreement -> **STRENGTHEN**. Margarete accepts center, receives the first invitation for lyric ideas and performs after a negative forecast.
+- Tomari’s reasoning → **STRENGTHEN** the distinction between performing and endorsing the value of the experience.
+- Qualification → **PRESERVE** a serious objective even when the performers can act for other ends.
+- Singing and self-knowledge → **STRENGTHEN** locally. A performer can recognize the return of pleasure without a full account of why it was absent.
 
 **Compact synthesis:**
-> S3E02's decisive move is not that the trio succeeds despite bad odds; the institutional outcome remains sealed. It is that the episode removes the metric as a sufficient reason to act and then watches what remains. Tomari consistently says there is no need to sing. Wien recognizes that her own conduct helped create the audience barrier. Kanon refuses to falsify the metric and instead changes the question from qualification to address. The directly credited three-person `Bubble Rise` is therefore performance after instrumental justification has failed. It yields applause and a genuinely shared public artifact, but not a shared philosophy: Wien recovers enjoyment she had not felt in a long time, while Tomari still denies that the activity is valuable. Action has become collective before value theory has.
+> The number is played after the forecast, before a result. Addressing the people in reach is something the group can actually accomplish. Local applause and a singer’s report of enjoyment give two kinds of evidence for what the effort meant. Neither settles a vote or explains every participant’s reasons.
 
 ---
 
@@ -5384,18 +5391,18 @@ For Tomari, behavior changes before philosophy. She contributes, stays and perfo
 
 | Prior V2.3 state | S3E02 pressure | Transition | Current formulation |
 |---|---|---|---|
-| S3E01 new club has affiliation but stable multi-member performance subject OPEN | three-person creative process -> assigned center/lyrics/analytics -> directly credited trio live | **STRENGTHEN / RESOLVE WORKING PERFORMANCE SUBJECT** | Kanon/Wien/Tomari are now a demonstrated artifact-producing and public-performing trio at this boundary; future lineup/name stability remains OPEN |
-| Kanon may overwhelm Wien's authorship | explicit three-person idea-sharing; Wien center + lyric responsibility; Tomari analytics; Kanon integrates/vetoes | **STRENGTHEN distributed authorship / PRESERVE caution** | new club is not merely Kanon exported into another shell, but Kanon remains the dominant value integrator |
-| S3E01 rivalry may make `もっといい歌` | differentiated club produces a distinct new song and live | **STRENGTHEN AS PRODUCTIVE OUTPUT / KEEP OPEN CAUSAL SUPERIORITY** | separation demonstrably produces different collaborative work; no evidence yet that rivalry caused objectively better art |
-| Wien proof/rank layer dominates explicit song value | childhood heard-song memory + performance after metric failure -> `久しぶりに 楽しい` | **REVISE / EXPAND** | non-instrumental song value predates the proof system and becomes available again without erasing ambition |
-| Wien often privileges technical judgment over adverse public verdict | critical response traced to Tokyo conduct; Wien explicitly accepts causal responsibility | **REVISE / STRENGTHEN accountability** | negative audience response can be interpreted as legitimate reputational consequence rather than merely failure of recognition |
-| Tomari activity should track measurable return | 10,000 target judged impossible -> says no need to sing -> participates -> still says it lacks value | **PRESERVE / DEEPEN** | behavioral cooperation can exceed the utility rule before the stated philosophy changes; participation is not consent to Kanon's ontology |
-| hard institutional goals versus value-before-result | qualification gate remains real but trio performs after it no longer justifies action | **STRENGTHEN / GENERALIZE** | non-instrumental reasons can survive failed instrumental sufficiency without making the institutional objective unreal |
-| performance can generate/correct self-knowledge | current live reconnects Wien with a childhood value state surfaced earlier in the episode | **STRENGTHEN / GENERALIZE** | performance can recover submerged value as well as generate new value articulation |
-| Keke dislikes separate affiliation | Keke nevertheless praises the live | **STRENGTHEN DISTINCTION** | organizational disagreement can coexist with direct support for the other's performance; approval of song is not approval of the split |
-| final remote-live qualification | 8,032 visible viewers before live; target judged impossible; no final result stated | **OPEN** | do not infer whether 10,000 positive evaluations were ultimately reached |
+| S3E01 application, membership and stable unit OPEN | Three named members, work, center and trio live | **STRENGTHEN** | Three working members now. No backdated admission or guaranteed future lineup. |
+| Kanon may overwhelm Margarete’s authorship | Three sets of ideas invited, center accepted, analytics put to use | **STRENGTHEN** | Multiple people shape the live. Final shares in the writing remain unknown. |
+| S3E01 hope for growth and a good song | Another formation produces a public number | **STRENGTHEN** | New work exists. The stronger inference of better art because of rivalry stays open. |
+| Proof dominates the explicit present account | Listener memory and later enjoyment as singer | **REVISE** | A relation other than proof is available, with no exclusive origin or renunciation of ambition. |
+| Margarete resists adverse verdict | Tokyo explanation and her account of discomfort | **STRENGTHEN** | She accepts responsibility for a kind of harm. The size of the reputational effect remains open. |
+| Tomari weighs costs against ends | Says no need to sing, performs, voices reservation | **STRENGTHEN** | Inquiry, a teammate’s contribution and a festival place are distinct possible returns. |
+| Qualification as a reason to sing | The trio performs after a negative prediction | **STRENGTHEN** | A festival place and reasons for acting here can matter simultaneously. |
+| Singing and self-knowledge | Earlier comfort as a listener, new enjoyment as a singer | **STRENGTHEN** | The comparison is illuminating. The link between the two states is inferred. |
+| Keke wants Kanon back | Keke cheers Kanon by name among the eight | **STRENGTHEN** | Strong support for the singer. No fresh judgment on the choice of club. |
+| Final guest place | 8,007 viewers down to a last legible 7,997, then 8,032 before singing | **OPEN** | The estimate concerns the present. No final likes or award reported. |
 
-**Frozen checkpoint/model-ledger impact:** no frozen Season-1 or Season-2 checkpoint mutation is required. Canonical V2.2 S3E02 and the established character/model ledgers already contain Tomari's utility/protective model, Wien's reputational accountability and recovered enjoyment, Kanon's collaborative-authority pattern, and the trio's performance. V2.3 adds the formal music-as-action routing, the three-event causal segmentation, the direct Japanese `Bubble Rise` credit upgrade and the stronger distinction between collaborative behavior and philosophical convergence. No rewrite of `LLS_CHARACTER_STATE_LEDGER.md`, `LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md`, `LLS_CHARACTER_VOICE_MODEL_LEDGER.md`, or `LLS_RELATIONSHIP_CONDITIONING_MATRIX.md` is required.
+**Checkpoint and ledger impact.** The frozen first two seasons are unchanged. The S3E02 V2.4 audit writes through to the four character homes and the current Music analyses. Keep the direct Japanese insert credit. Qualify the admission history, division of work, vote rule and reception claims in the earlier backfill.
 
 **Open musical/performance questions carried into S3E03:**
 
@@ -5403,12 +5410,12 @@ For Tomari, behavior changes before philosophy. She contributes, stays and perfo
 2. Does Tomari's repeated behavioral participation ever pressure her stated utility/value model, or can the two remain stably separated?
 3. Does Wien preserve recovered enjoyment when ranking, Vienna eligibility or direct Liella! competition becomes salient again?
 4. Does Wien's new accountability toward audience experience alter later stage design, address or public conduct?
-5. Does Kanon's rivalry hypothesis generate demonstrably different or stronger music, rather than merely a new artifact?
-6. Can authorship remain distributed without Kanon serving as the decisive value integrator at every crisis?
+5. As a further test of the hope for growth and a good song, can we identify a difference or improvement in the music that depends on the rivalry?
+6. Can the group continue to distribute work and decisions when Kanon has so far been able to settle important questions?
 7. Does the continuing Liella! formation perform publicly without Kanon, and how does that alter the two-group ecology?
 8. What is the final institutional outcome of the 10,000-positive-evaluation gate? It remains OPEN at S3E02 and must not be backfilled from later knowledge here.
 
 #### S3E02 compact episode musical synthesis
 
-> **S3E02 makes the rival-club experiment musically real by forcing three different value systems to work on one artifact and then removing the metric that had justified the work. Wien first supplies the missing historical control: long before Vienna or Love Live!, an unidentified song could make loneliness feel warmer and restore energy without changing the external circumstance. Kanon then explicitly frames the new song as a three-person object rather than a Kanon export; Wien takes center and lyric responsibility, Tomari's quantitative planning is used, and Kanon sets strong non-commercial boundaries. When reputational resistance makes the 10,000-evaluation target unattainable at the visible pre-live state, Tomari concludes there is no reason to sing. Wien instead recognizes her own prior conduct as part of the audience barrier. Kanon changes the action criterion rather than denying the failed metric: from qualification toward reaching the people who are actually present and listening. `Bubble Rise`, now directly identified and performer-credited by Japanese end credits, enacts that alternative reason in a genuine three-person public performance. Its aftermath deliberately refuses consensus. Wien says singing felt fun for the first time in a long while, reconnecting with the pre-proof value diagnosed earlier; Tomari performs the same song but still says she does not think the activity has value. The episode therefore validates neither pure utility nor easy relational conversion. It demonstrates that collective performance can become behaviorally real before the performers share one philosophy, and that non-instrumental value can survive the failure of a measurable objective without erasing that objective or the ambition attached to it.**
+> **The work is shared before its value is agreed.** A song Margarete once heard helped her. Now she must decide whether to address people who may have reason to dislike her. Tomari puts her expertise at the service of a project she is still testing. Kanon can calculate a required rate, defend proceeding without confidence in it and ask the others to reach whoever is listening. The performance gives Margarete a reason to speak of pleasure. It supplies no final tally.
 

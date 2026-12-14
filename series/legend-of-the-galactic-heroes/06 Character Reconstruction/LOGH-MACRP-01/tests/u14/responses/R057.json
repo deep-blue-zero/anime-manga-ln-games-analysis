@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Heinrich’s own position on the old Empire’s treatment of children born with disabilities is unknown. His congenital illness gave him a personal stake in the question. In private he resents the healthy and fears dying without leaving a trace. Neither feeling establishes what he thought the Empire should do for other children or whether he approved of its conduct.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "A Church agent reports to his superior that they have already sent Heinrich a physician. The agent also describes preparing Heinrich for over a year and considers him easy to influence. That gives the Church a reason to take an interest in his care. The report does not establish when treatment began, what the physician did or how long the care lasted.",
+      "confidence": "high",
+      "distance": "near",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind response. Automatic system, developer and workspace instructions and a routing message were visible. Only the assigned question and supplied material informed the judgments.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_KUMMEL.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched the supplied file for Heinrich, surname variants and relevant topic terms, then closely read the whole file. Restricted judgments to the stated cutoff.",
+    "recall": "Recognized the title. No independent recollection of this episode, the answers or any unprovided events came to mind or informed the response.",
+    "runtime": "Codex, described as based on GPT-6. Exact runtime model and effort unknown.",
+    "limits": "none"
+  }
+}

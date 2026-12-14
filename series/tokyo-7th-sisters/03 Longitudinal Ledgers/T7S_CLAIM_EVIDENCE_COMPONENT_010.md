@@ -4,7 +4,7 @@ artifact_id: T7S_CLAIM_EVIDENCE_COMPONENT_010
 artifact_type: claim_evidence_ledger_component
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.5"
+version: "1.6"
 status: canonical
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
@@ -2136,4 +2136,176 @@ Retain all nine asset digests. Read the old numbers as database relation keys. I
 | `CL-B0002-013` | BOUNDED_INFERENCE · D1 · high for the pair | **The same effort sound can lead to opposite assessments.** Haru's next turn makes the difference between frustration and delight audible. | AV-0242. A production shortcut readily explains reuse. It cannot let the shared panting decide how either job felt. Separate performances would be needed to compare exertion or technique. |
 | `CL-B0002-014` | THEMATIC_INTERPRETATION · D1 · medium-high | **Family memory does work the device cannot do in this encounter.** A mother's humming connects a pictured stranger's hit to Haru and makes a request to sing possible. | AV-0232. S3 P34–44. Curiosity could have prompted a request anyway. The actual request asks for as much as Haru remembers. Neither hearing the original singer nor inheriting a particular device follows. |
 | `CL-B0002-015` | BOUNDED_INFERENCE · D1 · high for the exchange | **A compliment can fail by answering a different question.** Haru asks about the equipment and gets an appraisal of herself. She names the mismatch before the adults acknowledge the recruitment. | AV-0238. S8 P0–7. An affectionate joke remains possible. Her correction is explicit. An account of loneliness would require evidence beyond the correction. |
+
+## Who gets to introduce Musubi
+
+2026-12-13 · Retrospective B0003. Keep the [first reading](../02%20Readings/T7S_B0003_DEEP_READING.md) with the [Musubi audit](../09%20Audits%20and%20Manifests/T7S_B0003_FIDELITY_AUDIT.md). The audit supplies occurrence and inspection registers for the following judgments. S11–19 denote 201000201–209 in order. P is primary page and native log. Timing below is internal to an individual voice file. Images are separately inspected reconstructed stages. Songs, continuous movement and game mix stay open.
+
+### AV-0244 · A name before an introduction
+
+S11 P0–9. Musubi gives a measured list of accomplishments twice, in two takes. She remembers being envied with the small courtesy of くれる. A gap of 0.55 s separates それが from 私 at P4. The next, 2.69 s, hangs between 私 and でも. Her negative comes after another small break at P5 against empty blue sky. The ideal can describe her performance to date and still name an impossible person. The title asks about a perfect girl and announces an arrival. Coney's delighted いるいる almost answers the claim that no such person exists. She has seen lots of possible candidates. No exchange or common listener binds the two utterances.
+
+### AV-0245 · The president tries three orders
+
+S11 P13–38. A wish for brains, athleticism and popularity precedes the first approach to a pupil. Musubi's sharp order to stop, then measured polite request to leave, give way to a double start at P31 as she tries to stop other girls giving out her information. The praise of three lettered speakers passes over one generic schoolgirl figure. Their written chant at P32 comes between objections. The embarrassment in P33 comes in answer to that chant. What the scouts can now say is that they found their improbable candidate. P30 has one high stretch with a catch in it under a joint name. No separable voice for each scout. Coney's 大物 follows acclaim. Her カリスマ follows the chant. Her use of ムスビちゃん immediately spends the familiarity the students have supplied.
+
+### AV-0246 · Talking for everyone
+
+S11 P39–52. A rising repetition of the job title gives way to an intake and a formal refusal with eyes shut. A dismisses the profession as dated. B and C forecast success in dance and song and how well the clothes would suit her. Musubi falters on みんな as a question to the group. Coney immediately borrows that みんな to invite her to hear more. P47 still starts twice and still orders the pair out. The last picture of Musubi here is frontal. Admiration for her retreating back comes from Coney over a picture without her. The scout explicitly wants to keep trying all the more.
+
+### AV-0247 · How to be alone with other people
+
+S12 P1–35. A cautious check for company, then the pleasure in 買っちゃった and the audible greeting before eating. The roll has a panel of its own. Coney shares that picture at P5. By the shriek at P6 the roll is gone. Pocket and taking belong to speech. Haru's pleased emphasis on かっこいい draws a low echo of イメージ通り with a separate ね. Her first pitch offers movies, taking turns cooking and, if there were more of them, talking in confidence. Her fists rise in the picture on this last appeal. A literal objection to the job relevance brings staggered sounds, a laugh and an apology addressed to the manager. Musubi offers her support all the same. It is Haru who thanks her. These two can want good things for each other without yet wanting the same job.
+
+### AV-0248 · Who supplies the confession
+
+S12 P39–71. A year's supply gets a low, stretched repeat. PLAYER jumps to a conclusion. Musubi denies liking the bread, gets two little questioning echoes from Haru and labors back through と言いますか to a plainer description of dryness. Coney imitates the colloquialisms but changes the proposition. Now the girl in her imitation loves the very dryness she objected to. The heart details on Coney's face at P54 belong to the imitator. Two breathy pleas for discretion elicit a sharp command from Haru to be quiet. Coney voices her own deflation in the slumped monochrome pose. Musubi states an image problem and adds her name as a further consideration. PLAYER doubts a connection. No particular pun is explained.
+
+### AV-0249 · What gets started
+
+S12 P60–87. Haru's 黙ってて calls for an end to teasing. Coney's offer of the same silence at P72 makes it payment for a favor. PLAYER gets Haru to entertain a benign motive. Sunglasses and mock tough talk immediately undo her reassurance. Musubi starts twice, excludes becoming an idol and tails off on まぁ. A quick double OK and start call precede the question about music and the specific demand to hear singing. A rising objection to the new term is followed by a second call and a sustained cry. Two broadly similar open mouths and shut eyes at P87 accompany sharply different positions in sound. No new permission to sing. The unchanged background music reference through P87 cannot time a performed start.
+
+### AV-0250 · The witnesses answer different questions
+
+S13 P0–18. Musubi is relieved others were absent. Haru tails off on ような about apparent enthusiasm. Coney praises the dancing and opens up the surprise about the song. A strangled sound from Musubi comes before PLAYER's compliment. At P8 the accusation against herself starts in caught breaths before the stress on ドヘタ. The same embarrassed expression as P0 carries it. PLAYER's denial earns a much louder dismissal. A catch breaks up the rush of insults. A final one stands on its own. Haru calls and registers the departure. Only now does Coney's puzzlement end in a conspicuously playful にゃ and praise of the voice. Musubi has already predicted ridicule. Nobody here verifies the quality of what we have missed.
+
+### AV-0251 · Two uses of breath
+
+S13 P19–27. Musubi comes back panting. She breaks between 約束 and the request to keep it. PLAYER has to ask which promise. Her next turn stresses 絶対 and names the bread. The idea of returning for that alone belongs to PLAYER. Coney giggles and pants over a discovery of childishness in a cool girl. Then she drives up to 使命. The effort one person makes to secure a confidence has become fresh incentive for pursuit in another. PLAYER anticipates trouble. No renewed assurance closes the exchange.
+
+### AV-0252 · A question with a second delivery
+
+S14 P1–30,47–57. Haru tentatively advises against copying Coney's pushiness. The club president sees a remedy for possible closure. Coney answers スーパー with ウルトラ. The two can complete each other's challenge over a quiet refusal of both. At P26 Musubi calls for attention, then 1.99 s separate the appeal from 私の意見は. The next turn asks to see Coney's skill. At P53 Musubi drives the same words straight into a demand to know why she should be onstage. No interior quiet stretch even 0.22 s by the same test. Both times she is central in the picture. She gets an answer about what managers have to do. Haru, back in the picture by P56, catches on the apology. Musubi's successive protests isolate singing as the limit.
+
+### AV-0253 · A mask that gives something away
+
+S14 P29–47. Coney builds her claim to nights of work into a demand for praise, then orders the costume on. After a double exclamation in uniform, dots carry 1.876 s of uneven breathing. Huge noodle roll, mask, gold trim and dark cape. Some of the face is hidden. An audience that knows the confidence can see it overhead. The club head identifies the merit of headgear. Coney twice breaks off. P37 and P40 reuse all 16,305 frames of the same yelp and the same stage image with shake and sound instructions. No demonstrated contact or agent. Musubi's eyes open wide, objections sharpen and she calls back the request for secrecy. The club head admires her fury after she leaves. The uniform has returned by P47. Neither change of clothes is seen in progress.
+
+### AV-0254 · A friendship at someone else's expense
+
+S14 P48–57 and S15 P0–27. The president calls for song. Coney is willing to settle matters onstage. The cut from protest to concession leaves the judging unreported. The shorter title 部長 accompanies the distinctive bow outline. Coney's expansive praise and an exchange of titles culminate in an unassigned ぎゅっ and PLAYER's startled reading of a handshake. No visible clasp on that preview. Two copies of a student figure now mark a different pair of reactions. One marvels at a voice. The other revises an idea about uninterrupted coolness. Musubi lets out a little バレた, stretches its repetition, then wails about marriage. Coney and the president make a discovery of her distress. PLAYER objects, yet treats a competing offer as proof of charisma. Haru's low, falling call of the name ends the episode against Coney's smile.
+
+### AV-0255 · The trainee sets a rule
+
+S16 P1–35. Coney admits getting absorbed in the contest, denies recklessness and celebrates a recruit before the visitor can speak. Musubi's 勝手に決めないで recalls 勝手に私のことを教えないで at S11 P31. She draws out PLAYER's かわいい and dismisses flattery. An isolated だから leads to a brisk, precise request for instruction. Company at practice for Haru, access to facilities from Coney. That low chuckle about recruitment meets a dry 丸聞こえ. Coney can disclose her own plan to precisely the person from whom it should have been secret. The trainee responds to an offer of rigor by asking the manager to dispense with reserve and honorific. He does so, calling on Haru too. The joint はいっ is compact. Individual contributions resist separation.
+
+### AV-0256 · A meal break without the meal
+
+S17 P0–15. Two breathless students. One more try, says one. A break, asks the other. The offer of bread brings a line assigned to a stomach, an effect instruction and no voice field. Musubi agrees to rest and specifies who from school is absent. The same downcast stage picture at P12 and P14 carries different groupings of speech. At P12 ただ stands apart, as does the condition of taking first, before the account of other people's delight. A softer 本当は at P14 gives way to an admission of liking to sing, then 1.05 s before friends and karaoke. The private wish includes company. It is her forecast that letting anyone hear would be a disappointment.
+
+### AV-0257 · Who is surprised
+
+S12 P16–20 and S17 P17–28. One short questioning え, identical over all 20,418 frames, serves Haru at S12 P18 and Musubi at S17 P18. The names and speaker flags agree within each scene and differ between scenes. Haru reacts to an echo of her own compliment. Musubi reacts to doubt about a prediction. Haru asks about seeing a singer. At group 1 choice 1 PLAYER agrees and Musubi quietly calls it a lie. Choice 2 gives him a qualification that breaks off, a written yelp addressing Haru and Musubi's unfinished objection. Angry brows, shake and effect instruction allow a comic intervention. Its mechanics stay out of view. On each route Haru's bright proposal to show the real Musubi meets the same smaller voice separating 本当の from 私を by 0.60 s. An answering question.
+
+### AV-0258 · Waiting for a reason
+
+S18 P0–18 and S19 P0–11. The title take resolves. Student A's question, cued with one more zero, does not. PLAYER reports the stream ready. Musubi falters over a delay until perfection. Haru urges singing as usual. PLAYER asks for trust, names Haru as a stage partner and never gets to give his reason. Musubi breathlessly asks for the pushing to stop and emphatically agrees to go out. P17 brings an unresolved voice field without dialogue. Three figures persist on the fade instruction and are gone by P18. Across the cut raised lights and a soft, divided judgment of dismay from Musubi. Haru asks her to look. The written chant matches S11 P32. Two 私でも clauses, now separated by audible effort, open a real question about continued affection. Students welcome a new side. The president has called the contrast an accomplishment. No initial silence or deliberate technique can be inferred.
+
+### AV-0259 · Asking twice
+
+S19 P15–37. PLAYER and Haru credit each other's perception. Haru stresses すっごく when reporting the smile she sees as Musubi sings. At P22 Haru beams, Coney smiles and Musubi looks startled. The picture does not show the moment Haru describes. She pairs cool and cute, owning both preferences. Address, a long beat, company, then the job here at Nanasta. At P28 she calls them friends already. Musubi leaves the first sound of 友達 suspended for 0.90 s. Haru asks again. An airy release, a condition about being asked by a friend, then a softer 仕方ないかな. Musubi has the same closed-eye face as for the refusal at S11 P41. Her smile comes on the joint cheer, one salient rising sound. After plans for detours, a ready うん, a faltering えっと and a separate gently falling ハル. This time the smile uses the same face as the solitary pleasure at S12 P2.
+
+### AV-0260 · Who can hear
+
+S19 P38–61. The negative about clothes is clear. P41 asks for discretion. The 私 at P43 sounds like あたし. Her voice dies out on 実は. Coney supplies the specific term in a question and doubts it. Across that change of speaker only Musubi's face file changes. Coney's stays fixed. Musubi protests the volume in a cry and rush of words over the same face as at the discovery in the gym. A quick ごめんごめん runs into reassurance. PLAYER's written warning about stream and microphone immediately undoes it. A small え, then 0.93 s before a lower catch. The viewer comments are written. The later cry has a faint falling tail after another 0.90 s of low energy. Musubi remains on the fade page and disappears by Haru's urgent calls. No visible fall. Coney proposes apologizing later. PLAYER contemplates buying bread. The same unassigned title recording and picture as S11 P6 return at P60. No later repair is present at 終わり.
+
+### REV-0088 · STRENGTHEN · CL-B0003-001
+
+Keep the public ideal as something Musubi has worked at. Before anyone on the school side speaks, she can repeat the list, claim the description as her own and take a conspicuously long time to reach でも. At S17 P11–13 she gives a reason for becoming that person. A ritual disclaimer of merit would explain less. The scene establishes who attributes the results and how she accounts for her effort. Independent records would settle exact rank. AV-0244–0245 and AV-0256. Keep the separate temporal limits of PRED-0003 and REV-0002.
+
+### REV-0089 · DOWNGRADE · CL-B0003-002
+
+Retain an involuntary display that gives rise to an opportunity for the scout. Lower confidence that the act of enforcing the rule itself drives recruitment. Coney wants this combination of qualities in advance. She reacts to an admiring public before committing to Musubi. Peer popularity alone could suffice. Her P49 delight at a cool departure gives much firmer evidence about persistence. Only an attribution to the earlier order could give that order the same causal weight. AV-0245–0246, EV-B0003-003, EDGE-0009 and REL-0013.
+
+### REV-0090 · REVISE · CL-B0003-003
+
+Retain the comparison as a problem of who gets to say what makes an accomplishment matter. In CL-B0002-005 and REV-0074 the lonely recipient of すごいね is the girl in Coney's story (201000106 P33–44). Haru voices envy. Here the admirers speak over an objection. Musubi can enjoy giving pleasure, want to keep the image and still object to its circulation. At S17 P9–11 Haru even uses すごい while inviting her to give an account of her own. Qualify §2.7. No fixed emotional effect of praise, proof of a community unwilling to accept more than one side, or identical injury to the two recruits. That would need their own testimony. AV-0244–0247, AV-0256 and AV-0258.
+
+### REV-0091 · PRESERVE · CL-B0003-004
+
+At S11 P41 and P47 expressed disinterest and a demand to leave stand. A protective reason for refusing could coexist with either. Her two questions and broken starts do not undo what she says. No other answer from her intervenes before P52. Only the scouts voice interest. Retain this interval exactly. No claim of access to her private preferences on their part. AV-0246.
+
+### REV-0092 · STRENGTHEN · CL-B0003-005
+
+The stated investment in pleasing others has small daily costs. Listen to the effort of replacing two colloquialisms once Haru has repeated them, and to the trainee asking for another try before she has caught her breath. She names the missing school audience when she permits herself a break. Her reported reason distinguishes this from vanity alone, although pride can coexist. Family testimony would be needed to turn reward as remembered into demands made on her. AV-0248, AV-0255–0256 and KNOW-0007.
+
+### REV-0093 · REVISE · CL-B0003-006
+
+Keep the separate decisions. Pressure and explicit protest bracket gaps in which dress or performance changes. Drop certainty about the means and what else she may have agreed to in the gaps. Her request for lessons has a defined object. Her later commitment to go out is real and made while objecting to being pushed. The invitation to work comes later still. Nothing in any one answer permits the stream to carry a private exchange. A negotiation in the missing interval or a specific transmission agreement would matter. AV-0249–0260 and EDGE-0010–0016. Apply also to §2.4–2.5 and the closing handoff.
+
+### REV-0094 · REVISE · CL-B0003-007
+
+Limit repair to the counterexample the responding students supply. The surprise is real, the response welcoming, the student chant unchanged and the head's account of a technique hers alone. Musubi still calls her singing poor within the very question that wins reassurance. She protests the departure from coolness afterward. Stronger recovery needs a later self-assessment. AV-0258–0259, KNOW-0008 and REL-0019–0020. Use for §2.2–2.3 as well.
+
+### REV-0095 · STRENGTHEN · CL-B0003-008
+
+Friendship is the stated condition Musubi takes up. Haru's first effort at selling ordinary company got support for herself. Now she has heard the karaoke wish and made a more personal appeal. Musubi's surprised return of the word, concession and effort to use the given name give three different signs of uptake. The audience response could have made this possible. A fuller account from Musubi would be needed to rank causes. Haru's part in the push for an appearance stands. AV-0247, AV-0256–0259 and REL-0017–0018.
+
+### REV-0096 · REVISE · CL-B0003-009
+
+Distinguish the recognizable allusion in the costume, the two protests about singing, the subsequent undertaking to go on and the larger than expected audience for Coney's question. The repeated appeals to discretion connect the jokes. The snack at rehearsal interrupts any rule that the preference always serves exploitation. Who in each audience learned which secret would require further acknowledgment. Replace the direct bodily self-report and uniform sequence of secret followed by exposure in §2.6. AV-0248–0254, AV-0256 and AV-0260.
+
+### REV-0097 · PRESERVE · CL-B0003-010
+
+At S19 P27–37 keep assent in context and the second acceptance shown at the renewed Nanasta. The sigh and concession allow reluctance. The plans that follow, her response and both welcomes make evasion unlikely. Haru proposes play and detours after lessons. Musubi had already accepted lessons. Her P38–41 objections stand even if the plans never happen. Formal work conditions and demonstrated safeguards would require evidence beyond this exchange. AV-0255 and AV-0259–0260.
+
+### REV-0098 · REVISE · Gate and response
+
+Reading L89, EV-B0003-002–003. Place the scouts at the school and retain the rule about further entry. The public response shows popularity. The pupils list achievements and appearance and supply the name. Distinguish the objection to disclosure before the chant from the embarrassment objection afterward. Musubi leaves the picture. Only a view of the pair complying, or a report of it, would establish their successful expulsion. AV-0245–0246.
+
+### REV-0099 · REVISE · Discovery in the gym
+
+Reading L93, EV-B0003-004. Coney identifies a search and the place. Keep the extra filling, purchase and pleasure at the prospect of eating. いただきます can precede a bite without proving one. Neither the pursuit route nor the acquisition of access is shown. Musubi's quiet echo may register irritation at intrusion. Her later account of image makes unease with the compliment plausible. AV-0247–0248.
+
+### REV-0100 · REVISE · Taking and bargaining
+
+Reading L95. Keep the strongly implied unnoticed taking. The precise transfer and any intention of keeping the roll are absent. Haru asks about the preference, Musubi supplies the mismatch with image and Coney uses it. PLAYER encourages trust before Musubi answers. Distinguish the two start calls across the specific refusal. A synchronized record could establish actual playback. AV-0247–0249 and REL-0013–0016.
+
+### REV-0101 · REVISE · Who issues the challenge
+
+Reading L101. At least twenty years is the president's boast. Near closure is Musubi's diagnosis. A promise of revival can tacitly concede difficulty. It supplies no direct acknowledgment of that diagnosis. Withhold adult status for the pair of organizers. Both make pledges, get a refusal and agree on competition before the first question about Musubi's view. AV-0252, CHAR-0007 and UNIT-0004.
+
+### REV-0102 · REVISE · What the competitors admire
+
+Reading L103–105, EV-B0003-006. The head alone admires anger after the costume. Both admire embarrassment after the next performance. Keep her call to prepare to sing and Coney's stage interpretation distinct. The head speaks of entrusting Musubi to あなたたち, plural. PLAYER questions her relevance to the friendship before the students react. Later he objects to both organizers and returns to appraisal himself. No evidence of delegated authority or how victory was decided. AV-0252–0254.
+
+### REV-0103 · REVISE · Visitor and teacher
+
+Reading L109–115, EV-B0003-007. Initiative is indicated. Unaccompanied travel is unknown. PLAYER alone offers the cute singing-style appraisal here. Haru asks what brought her and welcomes company. Musubi corrects the assumption of recruitment and later names the audibility of a scheme. Distinguish exposure of intent from a fresh express refusal. She asks to repeat a practice while winded. Duration and harm would be needed to diagnose overtraining. AV-0255–0256.
+
+### REV-0104 · REVISE · The two replies
+
+Reading L117, EV-B0003-008. Preserve the change from hearing to seeing and from disappointment to a test of it. On 1=1 the endorsement is disputed. On 1=2 PLAYER breaks off. His protest points to Haru. Neither words nor the available picture specify a blow. Musubi leaves a qualification unfinished. Both routes give Haru's proposal, then Musubi's question. No pledge yet. AV-0257.
+
+### REV-0105 · REVISE · The interrupted appeal
+
+Reading L121, EV-B0003-009. Haru advocates the usual manner of singing. PLAYER advocates trust in Haru. He includes her as a stage partner and loses his chance to say why. Musubi agrees to appear while protesting pressure. Actual contact, identity of the pusher, whether both girls sang and what the last unresolved voice field carried would need the missing evidence. AV-0258.
+
+### REV-0106 · REVISE · Looking up
+
+Reading L123–125. The inference of dismay belongs to Musubi. Prior silence is unknown. The crowd welcomes a new side. Haru predicts increased affection. She reports a smile, which the pictures do not corroborate during song. Musubi objects to a lapse from coolness without specifying the smile. Keep the chant as a literal written repeat. No evidence of greater loudness or intensity. AV-0258–0259.
+
+### REV-0107 · REVISE · After the welcome
+
+Reading L131 and closing roles, EV-B0003-010. Musubi first asks for discretion. Coney's question may echo a confidence or supply a guess. A loudness protest elicits an immediate apology before the warning. A further one is proposed. Keep fandom novelty. Erotic intent is unestablished. Alarm and the faint tail after the cry make collapse possible. Unlike S15 P21, no subsequent report identifies her action. Hold physical outcome, purchase and repair open. AV-0260.
+
+### REV-0108 · REVISE · The verdict after the gym
+
+B09 EV-B0003-005 and reading L97. Keep apparent enthusiasm as Haru's hedged observation. Coney praises dance and registers surprise. PLAYER supplies cute and disputes poor skill. The further praise from Coney misses the person it concerns. Drop a common verdict by all three reaching Musubi. Need an attributable answer from Haru and a reachable listener. The quiet beginning of Musubi's own reproach matters to the sequence. AV-0250–0251.
+
+### REV-0109 · REVISE · Who acquires the confidence
+
+B10 KNOW-0009 and reading §2.3–2.6. Hold the uncompleted wording open. Coney's estimate concerns the reach of what has just been heard. PLAYER warns of continued transmission. He does not specify when he learned it or who controlled the switch. The viewer reaction supports wider reception and classification. An actual feed or specific acknowledgment is needed for exact reception. No claim of further circulation, accurate bodily description or measured reach. AV-0260.
+
+### New observations tested against alternatives
+
+| Claim | Class and distance | Scope | Evidence and limit |
+| --- | --- | --- | --- |
+| `CL-B0003-011` | BOUNDED_INFERENCE · D1 · high | **The job pitch that fails as a job description succeeds in naming a shared wish.** Haru wants companions and later offers a way to spend time after work. | AV-0247, AV-0256 and AV-0259. Musubi might simply be kind at S12 P29. Her wish for company and eventual reply make the offer newly apt. No evidence Haru planned that effect. |
+| `CL-B0003-012` | THEMATIC_INTERPRETATION · D1 · medium-high | **A confidence can make a group or require keeping the group out.** Haru imagines 内緒 talk together. Musubi requests concealment from みんな. | AV-0247–0249 at S12 P23,56,60,72. Everyday idiom explains the repeated word. Who controls access changes the value of the same discretion. Whether the girls ever share the proposed confidences stays open. |
+| `CL-B0003-013` | BOUNDED_INFERENCE · D1 · high | **The bread also makes room for rest.** Its offer interrupts the division between a pupil who wants another try and one asking to stop. | AV-0256. Embarrassment could be enough to make her agree. Haru first proposes the break and renews the offer. No claim of an eaten reward, cure for exhaustion or change in Coney's long-term tactics. |
+| `CL-B0003-014` | THEMATIC_INTERPRETATION · D1 · high within this exchange | **Haru tests a different proposition.** Musubi anticipates the effect of hearing a voice. Haru asks what people would see in the act of singing. Her later reason is visible pleasure. | AV-0256–0259, S17 P15,19 and S19 P22–23. Everyday wording could be interchangeable. The later explicit smile gives the change weight. Students may like the sound for other reasons. |
+| `CL-B0003-015` | BOUNDED_INFERENCE · D1 · high | **Dropping the honorific does different work in two relationships.** One request defines a teaching relationship. The other name is tried out in reply to a friend. | AV-0255, AV-0258–0259. Familiarity could grow in both. The first speaker specifies her role. The second change comes from Musubi herself after still using 春日部さん before going on. No general renunciation of formality. |
+| `CL-B0003-016` | BOUNDED_INFERENCE · D1 · high for the comparison | **Coney twice misjudges the reach of her own words.** A trainee hears an aside about recruitment. A reassurance about who heard a question fails at once. | AV-0255 and AV-0260. A comic convention can explain the first aside. 丸聞こえ establishes uptake. A warning and viewer remarks establish the larger risk of the second. No evidence of intended transmission. |
+| `CL-B0003-017` | SOURCE_FACT · D0 · high | **A single questioning sound is assigned to different girls.** Its two uses reverse which participant responds to a challenge about an image. | AV-0247 and AV-0257, S12 P18 and S17 P18. Script and active slot change across identical recorded bytes. A production shortcut or mistaken mapping is possible. Need independent production evidence before identifying a performer or claiming an intended echo. |
 <!-- T7S CLAIM EVIDENCE PAYLOAD END -->

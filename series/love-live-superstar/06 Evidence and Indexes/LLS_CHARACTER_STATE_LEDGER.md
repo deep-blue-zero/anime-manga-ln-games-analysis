@@ -2371,38 +2371,40 @@ The complete-bin reconstruction gives a pooled-stereo median of −20.470808 dBF
 
 ## S3E01 boundary — blocked Vienna route, chosen differentiation, and rival-club formation
 
+**S3E01 V2.4 update.** The [episode audit](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E01_GPT_AUDIT_RECONCILIATION_V2_4.md) and [decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s3e01-accepted-source-specific-records) correct the terms of transfer, the group’s division of work, who speaks for whom and the status of the application. The change of horizon is at the beginning of this episode. The S2 choice stands.
+
 ### Shibuya Kanon @ S3E01
 
 - **Frozen-prior control:** S2E12 remains authoritative that Kanon genuinely chose Vienna and prepared to depart before the route was externally blocked. S3E01 explains the blockage without erasing the choice.
-- **Institutional update:** the headmistress states that Wien's family asked for Wien to spend another year at Yuigaoka as a school idol, learn singing under Kanon, and produce a Love Live!-level result sufficient for Vienna transfer consideration. Kanon's own study abroad is now described as `延期` / postponed.
-- **Blocked-route response:** Kanon does not revert to incapacity language or simply accept “return to Liella!” as the replacement decision. She observes what the presumed departure has already changed before choosing again.
-- **Liminal social state:** after the others have performed a farewell and reorganized around her absence, Kanon hides outside the practice room rather than casually reappearing. The embarrassment concerns the meaning of the already-authored separation, not renewed fear of singing.
-- **Succession perception:** overhears the remaining Liella! members increasing training and distributing responsibility; later explains that believing they would all work hard in different places made her work harder too.
+- **Institutional update.** Yuigaoka’s chair reports notice from the Vienna school, then a direct request from Margarete’s family. They ask that she spend another year as a school idol studying singing under Kanon. The stated conditions for accepting Margarete’s transfer are that additional year at Yuigaoka and a win or its equivalent. The chair describes Kanon’s own study abroad as `延期`. Kanon later speaks of the teaching request in terms of the school in Vienna. The episode leaves the division of responsibility between school and family unclear (E70–72, 91–99, 116–41, 566–68).
+- **What she cannot do.** Kanon says she could never deliver that greeting, cannot go out to them and could not tell them until now (E160, 212, 523). Each difficulty has to do with facing the people she has said goodbye to. The old problem of singing in public is a separate claim. She can call a friend by name and still owe her an apology.
+- **At the door.** Still in school uniform, Kanon hides on the stairwell inside the glazed door. On the roof the other eight are already in practice clothes. After the farewell she cannot carry off the easy reappearance she tried out at home. Nothing here requires a renewed fear of singing (E143–65, 211–18).
+- **Succession.** Kanon hears Chisato and Keke’s plan and listens as the eight discuss how to make up for her absence. She says she felt reassured by what she saw and felt ready to try harder herself when she imagined matching the others’ efforts from afar (E453–57, 548–59).
 - **New authored route:** explicitly says `私 「Liella!」には戻らない` while affirming continued school-idol participation, physical proximity, and an eventual common-team horizon.
-- **Organizational theory:** proposes temporary rival formations that `切磋琢磨` and make one another grow, improve songs, and discover a `みんなが納得できる ゴール`.
-- **Formal action:** submits an `入部届` to Wien's new school-idol club and frames the desired relation as good teammates who can raise one another higher and help more people encounter Wien's singing.
-- **Developmental transition:** **STRENGTHEN self-authorship under constraint; STRENGTHEN generative leadership; REVISE post-championship ambition toward reciprocal system-building.**
-- **Open risk:** Kanon remains the bridge interpreting both formations and proposing eventual reunification. Operational decentralization is stronger; full relational/narrative decentering remains OPEN.
-- **Confidence:** high.
+- **What rivalry might produce.** Kanon expects competition to make both groups grow. She imagines a good song coming into being and feels the two groups might find a goal everyone can accept. The order runs from `いつか` through `いい歌が生まれる` to `気がする` (E574–84). No one has agreed to a timetable or a method of making songs.
+- **Formal action.** She holds out her completed `入部届` and asks to join Margarete’s new club. She wants them to raise one another’s level as teammates and help more people encounter Margarete’s singing. Her application awaits a decision at the cut (E623–36, 675–85, F1076–82, F1218). The five lines in the reason box at F1077 say nothing about the eventual common team the eight have heard her propose.
+- **Transition.** Strengthen the evidence that Kanon can act on her own judgment under a new constraint. Leave the benefit to the two groups open.
+- **Open risk.** Kanon imagines an eventual team before she has shown the most reluctant competitor what place she would have in it. Margarete can answer the immediate request without settling that future. The eight can still insist on revising it.
+- **Confidence.** High for the refusal, her account of her motives and her formal request. Open on how necessity, loyalty, admiration and the embarrassment of returning bear on the choice.
 
 ### Wien Margarete @ S3E01
 
-- **Institutional state:** another year at Yuigaoka as a school idol is now tied to a conditional Vienna transfer route; she resents both the arrangement and the premise that she must learn from Kanon/Liella!.
+- **Terms.** An additional year at Yuigaoka is part of the stated condition of transfer. Margarete objects to the school’s standing and to being assigned to learn from Kanon. The chair’s account of what there might be to learn from Liella! has a different status (E91–132).
 - **Result integration:** calls Liella! the enemy that defeated her, showing more factual incorporation of the loss, while still insisting `私が勝っていても おかしくなかった`.
-- **Strategic awareness:** explicitly understands that joining Liella! would move her closer to Love Live! victory and Vienna.
+- **Strategic awareness.** Margarete acknowledges the advantage of joining Liella! It would bring a victory closer and give her a way back to Vienna (E392–96).
 - **Self-legitimation requirement:** rejects that easier route because she wants to defeat Liella! herself: `じゃなきゃ 自分が納得できないの！`.
-- **Action state:** forms an independent school-idol club, recruits publicly, and performs `Butterfly Wing` in Yuigaoka uniform before Kanon formally joins.
-- **Dependency revision:** S2E12 showed willingness to accept disliked dependency if necessary for the dream. S3E01 demonstrates preference for self-building when a viable independent route exists. **STRENGTHEN bounded self-build / NARROW dependency willingness.**
-- **Relation to Kanon:** receives an unexpected voluntary teammate application rather than merely an imposed teacher relationship. Reciprocal acceptance terms remain OPEN at the endpoint.
+- **Action.** Margarete launches a rival club. She tells Chisato the school has no need of two (E306–09). Her notice welcomes any year and experience level. She sings `Butterfly Wing` in uniform before Kanon applies and is still soliciting members at the end (F458, F469, E619–29).
+- **Qualified independence.** In S2E12 Margarete could accept an unwelcome condition for her dream. Here joining the champions would remove the very opponent she wants to beat. That conflict explains a particular refusal. Her prospects alone remain uncertain.
+- **Relation to Kanon.** The student assigned a teacher now faces an applicant. Margarete’s surprised question is a response. Her decision on membership remains OPEN through the interruption. An applicant who wants to compete as a teammate may still change what victory over the champions would mean. At the bench Margarete had put the question to Kanon first. At the table her own startled question turns on working with Kanon (E225, 635).
 - **Voice marker:** no explicit corrected-Japanese `フン` / English `Hmph` instance occurs in S3E01; the S2E11 marker remains a contextual baseline rather than mandatory punctuation.
 - **Confidence:** high for stated motives/actions; future teammate relation OPEN.
 
 ### Arashi Chisato @ S3E01
 
 - **Operational leadership:** co-designs the intensified post-Kanon training menu with Keke and participates in an eight-member system already planning to fill Kanon's absence.
-- **Preference reversal:** unlike S2E11-12, now says `私は かのんちゃんに戻ってきてほしい`.
+- **Preference.** In S2 Chisato pressed the case for going to Vienna. With that immediate journey no longer available she says `私は　かのんちゃんに戻ってきてほしい` (E461–62). This is a wish to have Kanon back in the group under different circumstances.
 - **Agency rule continuity:** after stating the preference, tells Kanon `急がなくていい` and asks her to remain someone who pursues the path she believes in.
-- **Care model:** the preferred outcome changes while the non-possessive decision rule remains stable. **STRENGTHEN shared-agency / answer-ownership model across opposite preferred outcomes.**
+- **Care and influence.** Chisato gives Kanon time while asking her to remain the person who pursues the path she believes in. The answer belongs to Kanon in both seasons. Chisato’s earlier push toward Vienna was more directive. Both the choices available and the pressure she applies have changed.
 - **Immediate attachment:** closes the route conversation with `おかえりなさい`, openly valuing Kanon's physical return without converting that happiness into a demand for Liella! reintegration.
 - **Confidence:** high.
 
@@ -2412,29 +2414,29 @@ The complete-bin reconstruction gives a pooled-stereo median of −20.470808 dBF
 - **Return expectation:** immediately interprets Kanon's reappearance as restoration of the shared Liella!/repeat-championship route.
 - **Split response:** says she still does not really understand Kanon's refusal to return.
 - **Constraint:** does not establish decision authority over Kanon or prevent the new route.
-- **Current formulation:** person-specific attachment remains strong and makes organizational decentering harder to metabolize than it is for Chisato; coercive possession is not established here.
+- **Current formulation.** Keke worked to sustain the eight and wants to restore the nine. She tries to make sense of Kanon’s answer on the spot. Chisato already knew Kanon was staying at school. Even she had last heard uncertainty about going to Margarete. The unequal opportunities to respond make any ranking of adaptability unsafe. Keke keeps `デスカ` while asking whether Kanon is giving up singing. The softer answer afterward is poor evidence of a rule about dropping endings when distressed.
 - **Transition:** **PRESERVE attachment; OPEN adaptation to split formation.**
 - **Confidence:** high.
 
 ### Sakurakoji Kinako @ S3E01
 
-- **Operational succession:** supports increased training intensity under presumed founder absence.
+- **Initiative.** She had wanted to do more even before seeing the new menu. She runs with the group. Her eagerness tells us little about the load she can sustain.
 - **Emotional continuity:** later directly says she is lonely and cries when Kanon chooses the rival-club route.
-- **Model consequence:** practical successor responsibility and attachment are not opposites. Kinako can carry more work without becoming emotionally indifferent to founder proximity.
+- **Model consequence.** Kinako can ask for more work and grieve at the prospect of being separated. The run leaves the rest of the program untested.
 - **Transition:** **STRENGTHEN successor responsibility; PRESERVE attachment vulnerability without self-erasure.**
 - **Confidence:** high.
 
 ### Yoneme Mei @ S3E01
 
-- **Succession language:** explicitly says the remaining members need to compensate for Kanon's absence.
-- **Peer-governance role:** immediately enforces the group's media boundary when Natsumi violates the rule around OniNatsu uploads.
+- **Succession language.** Mei starts `かのん先輩がいない分…`. Shiki completes the thought. Sumire’s protest continues behind the exchange (05:57–06:05).
+- **Peer responsibility.** After Sumire challenges Natsumi, Mei cites the specific promise concerning videos of Liella! on the OniNatsu channel (E342–52).
 - **Transition:** **STRENGTHEN cohort responsibility and horizontal norm enforcement.**
 - **Confidence:** high.
 
 ### Wakana Shiki @ S3E01
 
-- **Peer-governance role:** joins Mei in treating Natsumi's media rule violation as a real group-boundary breach requiring sanction.
-- **Succession participation:** remains inside the intensified eight-member practice system rather than framing Kanon's absence as grounds for project suspension.
+- **Peer responsibility.** Shiki names the sanction and presents the drink. Natsumi’s call for help carries outside the room. We never see her take a sip (E347–58).
+- **Succession.** `練習で補うしかない` is Shiki’s prescription for the absence Mei has just named. Later she registers first incomprehension and then Kanon’s word `成長` without endorsing the plan (E189–95, 546, 581).
 - **Transition:** **STRENGTHEN distributed peer-system function.**
 - **Confidence:** high.
 
@@ -2442,135 +2444,145 @@ The complete-bin reconstruction gives a pooled-stereo median of −20.470808 dBF
 
 - **Preserved growth:** nothing in S3E01 reverses the S2E12 evidence that Liella!'s championship had private/noncommercial value to her.
 - **Commercial persistence:** views, monetization, and sponsor revenue remain highly salient.
-- **Boundary failure:** violates an agreed restriction concerning OniNatsu publication of Liella! material and is corrected by Mei/Shiki.
-- **Current formulation:** sincere belonging and commercial instrumentalism coexist; value expansion has not yet become automatic internalization of media norms.
+- **Contested boundary.** Sumire, Mei and Shiki treat use of the footage as a breach. Natsumi pleads incidental inclusion in a livestream. The framing of the confrontation and her earlier intention to post weigh against an innocent accident. The view count concerns reach. The technical publication sequence remains uncertain (E314–21, 342–56, F518, F573). Her last appeal to `やんごとなき事情` could be a diversion or a hint of real pressures. The reasons go unnamed (E357).
+- **Current formulation.** It is possible to care about the group, see its monetary potential and try to argue a distinction the others will not grant. The rule matters precisely at the moment the numbers look good.
 - **Transition:** **PRESERVE mixed value state / DOWNGRADE stronger spontaneous-norm-internalization hypothesis.**
-- **Confidence:** high.
+- **Confidence.** High for the peer challenge, mixed motives a reading. No finding about the production history of the item.
 
 ### Hazuki Ren @ S3E01
 
 - **Institutional integration attempt:** initially argues that a small young school gains little from internal idol-group competition and invites Wien to join Liella!.
 - **Response to refusal:** does not invoke office authority to suppress the new club; instead asks Wien to remember that both sides are students of the same Yuigaoka.
-- **School model:** Yuigaoka becomes an umbrella capable of containing plural school-idol projects, not an identity reducible to Liella! alone.
-- **Transition:** **STRENGTHEN distributed stewardship / EXPAND toward institutional pluralism.**
+- **School model.** Ren can argue for one group and still ask Margarete to remember their shared school after a refusal. She also intervenes physically between Sumire and Margarete. None of these acts settles formal club recognition. Her guess that Kanon too would want a shared purpose can survive a refusal to pool the membership.
+- **Transition.** STRENGTHEN stewardship across a disagreement. Keep institutional pluralism OPEN.
 - **Confidence:** high.
 
 ### Heanna Sumire @ S3E01
 
-- Wien deliberately invokes Sumire's history of not being scouted as an analogy for the need to prove oneself outside an elite judgment.
+- Sumire first credits Margarete’s seriousness under the tree. Sumire presents the offer to a former competitor as a special effort deserving a hearing. Margarete invokes the same competition to refuse it and appeals pointedly to Sumire’s experience of going unscouted (E358–65, 382–410). The target is Sumire. The analogy can land without naming Vienna or relying on access to the whole of Sumire’s past.
 - Sumire reacts sharply, but the moment alone does not justify a new stable Sumire rule.
 - **Transition:** **OPEN / localized rejection-history activation.**
 - **Confidence:** medium for immediate activation, low for broader change.
 
 ### Liella! / succession system @ S3E01
 
-- **Actual operational evidence:** before learning Kanon remained in Japan, the remaining eight increase training, distribute planning, and frame repeat Love Live! victory as a project they can pursue without her physical participation.
-- **Reciprocal-distance model:** Chisato's message imagines Liella! becoming strong enough to make distant Kanon think `負けてられない`, converting absence into mutual motivation.
-- **Founder return:** Kanon's physical return does not automatically restore the old formation because she explicitly protects the independence the group developed.
-- **Emotional limit:** Keke's confusion and Kinako's loneliness show that operational continuity is stronger than emotional decentering.
+- **Operational evidence.** Before they know where Kanon is, Chisato and Keke have designed a harder menu. The eight weigh the workload and imagine a repeat victory that will reach her abroad. Training together can be seen. Its long-term results remain unknown.
+- **Reciprocal encouragement.** In the message sequence Chisato imagines a distant Kanon thinking `負けないぞ` (E331). By F563 Kanon has started an answer. The imagined exchange works even with the two girls still in the same city. Chisato’s earlier question about the hour (F531) supplies a practical detail of the distance she imagines. Keke wonders what Kanon is doing, Chisato imagines her practising, Sumire points out the hour and Ren keeps the possibility alive (E205–10).
+- **Founder return.** Kanon values what she believes the separation has set in motion and declines to resume her Liella! place. Keke had expected bringing Kanon back to make a second win possible together.
+- **Attachment.** Keke wants to win together again and Kinako grieves at losing one form of company. Neither response is a test of whether they can perform without Kanon.
 - **Transition from S2E12:** prospective continuity → **STRENGTHEN / OPERATIONALIZE**. Full post-founder independence remains OPEN because Kanon stays at Yuigaoka and remains systemically central.
 - **Confidence:** high.
 
 ### Yuigaoka / competition system @ S3E01
 
 - Yuigaoka enters a third-year institutional state with all three grades present and national-champion Liella! already functioning as inherited prestige for incoming students.
-- A second school-idol club is allowed to exist despite Ren's preference for integration.
+- Margarete publicly recruits for a second school-idol club. After the failed invitation Ren reminds her of the school they share. No formal recognition or suppression follows.
 - Love Live! remains instrumentally important: Liella! seeks repeat victory and Wien's Vienna route is again linked to high-level competitive result.
-- Kanon expands the ambition horizon beyond rank toward reciprocal development, better songs, and a future formation acceptable to all parties.
-- **Transition:** **REVISE / EXPAND post-championship ambition from unmet legitimating rank toward system-building while PRESERVING competition's institutional force.**
-- **Confidence:** high.
+- Kanon hopes that rivalry will help the singers grow, bring a good song into being and let the two groups discover a goal acceptable to everyone.
+- **Transition.** Repeat victory and a result that can count in Vienna remain powerful incentives. Add Kanon’s proposal to use rivalry for a further end. The others have not assented to it as a body.
+- **Confidence.** High for the announced ambitions. Their compatibility is untested.
+
+### The unnamed visitor @ S3E01
+
+Similar braids link a passing figure at F605 and a visitor at F1210–18. An additional cast credit gives the viewer a clue. The visitor reports what she has heard of the club. The English acknowledgment suggests Margarete asked her to wait. Kanon is present and could also be addressed. The first-year question is Kanon’s thought. No stated identity, relationship to Natsumi, strategy or enrollment follows (E356–57, 675–85).
 
 ### Compact S3E01 endpoint
 
-> **S3E01 does not reset the world after Kanon's canceled departure. The Vienna route is explained and postponed; Liella! has already begun to operate without Kanon; Wien rejects strategically easy absorption because she needs to defeat the champions on a route she can own; Chisato wants Kanon back but preserves her decision rights; and Kanon converts blocked departure into a new formal affiliation with Wien's rival club. The strongest state transition is therefore chosen differentiation: succession gains operational evidence, but Kanon remains the bridge between both systems, leaving full decentering OPEN.**
+> **Kanon still wants to be near the people she has declined to rejoin.** The eight can plan and work without her. Their picture of a victory reaching Kanon abroad shows how much she still matters. Margarete wants a win she can accept for herself. Kanon asks that same rival to try making something together. One of the two girls has filled out a form. The other has yet to say yes.
 
 ---
 
 ## S3E02 boundary — TomaKanoTe value test, Tomari entry, and Wien's recovered enjoyment
 
+**S3E02 V2.4 update.** [Audit](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E02_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s3e02-accepted-source-specific-records). Enter on a pending application. Exit with three people working as members. Separate the roles they take on from actual shares in the finished song.
+
 ### Shibuya Kanon @ S3E02
 
-- **Current desire:** make the separate-club experiment genuinely productive rather than merely preserving distance; help Wien/Tomari encounter school-idol value without requiring immediate ideological sameness.
-- **Enacted desire:** persists through Wien's initial rejection; proposes the Yoyogi route; asks all three members to co-create the song; assigns Wien first lyric responsibility because Wien is center; uses Tomari's audience/publicity analysis; rejects monetization overreach; insists on performing after the 10,000-evaluation objective is judged unattainable.
-- **Leadership state:** strong integrator with better evidence for **distributed authorship**. Kanon structures lanes through which Wien/Tomari materially change the artifact rather than merely executing her decisions.
-- **Value model:** result matters during planning but does not exhaust value after failure; `歌おう` reorients action toward accumulated practice, love of song, challenge, and the reachable audience.
-- **Caution:** she remains the dominant interpreter and crisis decision catalyst; full protagonist decentering remains OPEN.
-- **Evidence:** S3E02 collaborative-composition block; monetization refusal; 18:41.53–19:25.31 crisis reorientation; performance/aftermath.
-- **Confidence:** high.
+- **Current desire.** Give the separate club a working purpose. She is prepared to predict what others will come to understand, even while allowing them time to disagree.
+- **What Kanon does.** She persists after being turned down, proposes the Yoyogi festival (F324) and invites ideas from three people. She asks Margarete to try lyric ideas first because she sees her at center. She does the one-in-five arithmetic on Tomari’s forecast, objects to an athletic demand, questions a costume, rejects a charging scheme and calls for a performance even after Tomari judges the target out of reach (E22–49, 176–218, 441–455, 473–514, 583–600).
+- **Leadership.** She makes room for ideas and for a public center other than herself. She continues to set the agenda. The finished performance shows differentiated work. Which words or music came from which participant remains open.
+- **Value.** Kanon takes the proposed result seriously. She can also defend trying, keeping faith with daily work and reaching the people already listening.
+- **Limits.** She presses for a particular answer to a question about song and assumes someone else will accept center. Her surprise over the spare room and her question about tatami also tell against an ability to anticipate other people’s needs. Margarete started the club to which Kanon applied. Tomari presented her own application. Both make choices that matter to the group. No direct explanation to them of her earlier wish for a single team is shown here.
+- **Evidence.** E438–455, 479–521, 583–606 and the performance and its aftermath.
+- **Confidence.** High for the actions, lower for her reasons for keeping so much initiative.
 
 ### Wien Margarete @ S3E02
 
-- **Current desire:** defeat Liella! and satisfy self-legitimation/Vienna ambitions on a route that feels her own.
-- **Recovered desire layer:** autobiographical evidence establishes that song once transformed childhood loneliness into warmth; after the remote live she says `歌… 久しぶりに 楽しいって思えた`.
-- **Accountability gain:** when reputational resistance is linked to her prior Tokyo behavior, she explicitly recognizes that she made an enjoyment-seeking audience uncomfortable and that people may legitimately dislike seeing her.
-- **Relational/creative state:** initial resistance to Kanon's membership becomes functional teamwork; Wien accepts center and lyric responsibility, co-writes, performs, and directly reports internal enjoyment to Kanon.
-- **Dependency/reciprocity state:** accepts Shibuya-household support while actively repaying it through cafe work; states repayment is her motto.
-- **Anti-pity rule:** directly challenges Kanon's tactful silence as making her feel miserable rather than accepting pity-management.
-- **Voice marker:** one new explicit `フン！` at 00:45.39–00:47.33; function is rule-trapped resistance / pride-preserving objection. Historical ~10:39 and ~11:55 candidates remain unconfirmed because the mixed track overlaps explicit Kanon laughter.
-- **Transition:** **REVISE / EXPAND** song-value model from proof-dominant toward proof + recovered non-instrumental enjoyment; **STRENGTHEN** audience-perspective/accountability.
+- **Current desire.** Beat Liella! with a team she can already call “we” (E178–218). Retain the earlier Vienna ambition without making it an explicit condition for this live.
+- **Two pleasures.** In her childhood story, hearing a song helped with loneliness. After the live, she says that singing felt like fun for the first time in a long while (E370–379, 650–653).
+- **Accountability.** Margarete acknowledges causing discomfort and imagines anger at her face. That face returns in close view as she thanks the audience. She has no direct evidence for how many have stayed away because of her (E575–581, 601–606).
+- **Teammate.** She refuses Kanon, trains beside her, gets the first request for lyric ideas and accepts center (E485–492). After singing, she chooses Kanon as her listener and offers an account of pleasure without being asked.
+- **Reciprocity.** Accepts help from the Shibuya family and serves at the café. Repayment is her stated rule. She denies having come in order to get closer to Kanon (E404–422).
+- **A limit on sympathy.** Margarete challenges the pause after Kanon praises her sister. She asks about being made to feel miserable. It is Kanon’s interruption of her own ease that she can hear. Tact and pity remain interpretations (E430–439). Her earlier familiarity with Japan comes up because the host asks about tatami. The family moved to Vienna for her sister’s studies (E424–432). Her precise year and class remain unconfirmed here. There is no new timetable for Vienna.
+- **Voice.** One explicit short `フン！` at E31 accompanies the amended notice. Keep apart the longer E172 and uncertain extra sounds by Kanon’s laughter at E350–351 and E390–391.
+- **Transition.** REVISE the emphasis on proof to include two distinct forms of pleasure and her ability to consider what she has done to others.
 - **Confidence:** high; durability OPEN.
 
 ### Onitsuka Tomari @ S3E02 — first identified state
 
-- **Identity:** S3E01's unidentified apparent first-year is identified as `鬼塚冬毬`, Natsumi's younger sister.
-- **Stated purpose:** verify the fundamental nature/value of school-idol activity and why Natsumi chose it despite no obvious profit/future qualification.
-- **Primary current value model:** utility, measurable return, time efficiency, profit/future usefulness, quantifiable feasibility.
-- **Public role:** new member of the Kanon/Wien club; joins as investigator more than believer.
-- **Demonstrated competence:** contract/procedural reasoning; physical fundamentals (`体幹には自信があります`); audience/view-count modeling; publicity framing; willingness to contribute to planning/performance.
-- **Defensive/protective hypothesis:** private `スクールアイドルは… きっと姉者を傷つけるだけです` suggests the utility frame may partly protect against vulnerable dream investment she expects to hurt Natsumi.
-- **Endpoint:** performs after original metric failure but still says `価値のあるものとは 思えませんが`; behavioral participation outruns philosophical assimilation.
-- **Confidence:** high for behavior/value language; medium-high for protective-function interpretation.
+- **Identity.** The 1-A applicant 鬼塚冬毬 gives her name and identifies herself as Natsumi’s younger sister (F459, E259–266). Her appearance and the earlier credit strongly favor a match to the unidentified visitor at the previous exit. The form does not name the sister.
+- **Stated aim.** Early `姉者` and `見定めさせて頂きます` introduce an assessment without a specified object. The form gives a point of interest. She tells Liella! she joined to see for herself what the activity is. A club away from Natsumi makes analysis easier by her account (E68–69, F459, E304–329).
+- **Current tests.** Time, profit, what will help in the future, the audience one can reach. The categorical claim that one should never do an unprofitable thing comes from Natsumi’s account of her (E334–345).
+- **Public role.** She evades Margarete’s direct questions, then explains her inquiry in detail to the club she chose to avoid. Ren’s report, Tomari’s first-person account and actual work establish membership by this exit.
+- **Work.** Offers a contract analogy, shows a controlled fold and recovery in uniform, prepares a profile and estimates viewers. Kanon calculates the share. Later Tomari sets a jump and sustained balance challenge and takes a prominent turn in the live (E245–259, 473–484, 493–503, 641). Keep prior training and stamina beyond this performance open. The form gives 1-A (F459). The bench where she makes the pitch is probably near the school (F314, F814).
+- **Private expectation.** After footsteps recede she predicts `きっと姉者を傷つける` (E469–472). The prediction gives her sister’s exposure to harm a place beside profit and time. Protection as the cause of her economic reasoning remains a hypothesis. A festival window covers much of a sheet with empty visible cells (F809–810). Her earlier claim to be calculating a balance is neither confirmed nor disproved.
+- **Endpoint.** She performs even after saying there is no need. Her `価値のあるものとは思えませんが` follows an invitation to keep a feeling. She does not declare a change of mind. The immediate experience and school idols more broadly are both plausible objects of the reservation.
+- **Confidence.** High for speech and conduct, moderate for protective motive.
 
 ### Onitsuka Natsumi @ S3E02
 
-- **Externally corroborated value shift:** Tomari quotes Natsumi's earlier account that school idols mattered beyond profit/future utility because they gave her a `夢`.
-- **Present seriousness norm:** tells Tomari that school idols do not make money but, if Tomari participates, she should do it properly and become someone Kanon/Wien are glad joined.
-- **Commercial identity:** preserved; S3E02 strengthens non-commercial value alignment without erasing monetization competence.
-- **Sister relation:** embarrassed by Tomari exposing vulnerable dream language; Tomari's skepticism appears partly protective rather than simply contemptuous.
+- **Sister’s testimony.** Tomari quotes Natsumi on the special possibility of gaining a dream. Natsumi's conspicuous evasion is compatible with the S2 change but supplies no exact independent record of those words (E311–321).
+- **Seriousness.** She wants real participation and for `かのん先輩たち` to be glad Tomari is there. She can ask this without requiring an immediate declaration of love for school idols (E459–468, 528–538). She speaks with her characteristic ending on both the concession about money and the closing wish.
+- **Commerce.** The instant headline about a former center under a spell sits easily beside the demand for real work in an activity she concedes will bring no money (E133–135, 459–468).
+- **Two readings of distance.** Natsumi says someone who supported her solo work now looks down on her. She herself cannot tell whether Tomari likes the activity. After cutting off a worry she later reports more critical comments than she expected (E334–346, 528–538, 561–563).
 - **Transition:** **STRENGTHEN** S2 value alignment.
-- **Confidence:** high.
+- **Confidence.** High for her questions and requests. No direct report from her about whether Tomari met the test.
 
 ### Tang Keke @ S3E02
 
-- **Split response:** continues to experience Kanon's rival-club affiliation as threatening/wrong and imagines manipulation.
-- **New relational capacity evidence:** despite disliking the organizational route, watches/supports the live and ends with direct `かのん 最高デス～！` praise.
+- **Response.** Calls for rescue, asks Ren to bar the second club and mutters audibly. Keke accepts Sumire’s help pressing Natsumi for an explanation in a different matter (E111–154, 291–292).
+- **Support.** Keke has lights ready even before the song. She ends by addressing Kanon with `最高デス～！`.
 - **Transition:** **REVISE / NARROW** split anxiety: strong protest does not imply withdrawal of support.
 - **Shanghai/family burden:** no new evidence; remains OPEN.
 - **Confidence:** high for current relation.
 
 ### Arashi Chisato @ S3E02
 
-- **State:** continues to trust Kanon's route ownership and treats the separate-club decision as comprehensible reciprocal-development strategy rather than manipulation.
+- **Trust in practice.** Chisato rejects the deception account and leaves. Kanon reports their agreement to minimize chance meetings in practice. With Kanon physically near, Chisato can still be reduced to saying her name. The earlier glance down and closer view of the red phone give her a response of her own without revealing what she has read. Mei asks the question (E155–171, 537–538, 569).
 - **Function with Keke:** calm counterweight to restoration anxiety.
 - **Transition:** PRESERVE / minor STRENGTHEN non-possessive trust.
 - **Confidence:** high.
 
 ### Heanna Sumire @ S3E02
 
-- **Practical role:** resists Keke's claim that Kanon is easily deceived; independently recognizes that the visible live audience makes the 10,000-positive-evaluation goal unattainable at that moment.
+- **Practical judgment.** Turns a charge of credulity back on Keke, then joins her demand for an explanation from Natsumi. After Ren comments on Chisato’s consistency, Sumire says `あの二人`, most likely Chisato and Kanon. She names the sisters’ awkwardness and doubts the trio can reach the target with about eight thousand watching (E117–121, 162–166, 291–292, 346, 559–560).
 - **Transition:** PRESERVE practical/reality-check role.
 - **Confidence:** high locally.
 
 ### Kinako / Mei / Shiki @ S3E02
 
-- Liella! remains operational while Kanon performs elsewhere.
-- Mei shows conspicuous enthusiasm for the Kanon/Wien collaboration.
-- Shiki frames Kanon/Wien's organizational relation as something to recognize rather than control.
+- Kinako recognizes Kanon’s handwriting, echoes the kin address with a conspicuous break, and welcomes the possibility that Tomari is coming to like what she does (E139, 303, 530–532).
+- Mei likely voices surprise at the application. She remembers talk of a sister, marvels at Natsumi’s reported words about dreams, reports interest in the pairing, denies Shiki’s diagnosis of her own excitement, notices Natsumi’s hesitation, suggests Tokyo and cheers beside Keke (E140–141, 274–281, 319–320, 523–527, 536–538, 565, 662).
+- Shiki makes magic possible in conversation, operates the projector and challenges Natsumi with a phone graphic. She listens to Sumire on a friendship. Later she names the most excited fan and recalls Margarete’s harsh remarks (E122–129, 137–141, 165, 281–283, 526, 567).
 - No major rewrite of successor-state rules is justified from S3E02 alone.
 - **Transition:** PRESERVE / minor STRENGTHEN operational accommodation.
+
+### Hazuki Ren @ S3E02
+
+Keke asks her to act again as the obstacle she once resented. Ren sees no reason to do so with the director’s reported lack of objection. Later she names the three members with a hearsay marker. She begins to take up the suggestion of a causal link to Tokyo and leaves the implication trailing (E568). A willingness to let the second group exist has no power to supply another ordinary invitation at the festival (E142–154, 184–191, 269–273).
 
 ### Yuigaoka / rival-club / performance system @ S3E02
 
 - Two school-idol formations remain institutionally tolerated inside Yuigaoka.
-- The Yoyogi festival produces a hard quantitative gate (10,000 positive evaluations) even though Kanon describes the event's main purpose in audience-enjoyment terms.
-- Visible pre-performance stream count is approximately 8,032; characters judge the target unattainable at that point. Final qualification outcome is not established in S3E02.
-- The trio performs after the instrumental qualification rationale fails, separating qualification, audience relation, and experiential/artistic value.
-- **Transition:** **STRENGTHEN / EXPAND** post-championship performance ontology: competitive metrics remain real without exhausting performance value.
+- Liella! is invited again. At least 10,000 viewer likes give a rookie a chance at one guest place. The rule for multiple contenders is Kanon’s supposition (F327, E184–203).
+- A picture of nine on the site includes Kanon (F810). Eight are at the live as supporters. VIEWERS rolls down from 8,007 to a last visible 7,997 and reads 8,032 by the greeting. These displays identify viewers. Neither a vote tally nor the result appears (E557–602). The title and the feed give `トマカノーテ` (F253, F1085). No decision about the name or clear spoken adoption is shown. Duration of this lineup, succession, Keke’s family conditions and the prospect of a single team remain open.
+- The trio performs after a negative forecast. Margarete reports pleasure. Nearby applause and cheers are direct evidence of a local reception.
+- **After the championship.** The same school can have two clubs and one ordinary festival place. Both groups can help make an audience for something new.
 - **Confidence:** high; final qualification OPEN.
 
 ### Compact S3E02 endpoint
 
-> **S3E02 turns the new club into a working three-person system before it becomes a shared ideology. Kanon distributes authorship while remaining the strongest value integrator; Wien accepts reputational accountability and recovers non-instrumental enjoyment in singing; Tomari contributes real competence while explicitly withholding the judgment that school idols are valuable; Natsumi's dream-oriented S2 shift gains external corroboration; and Keke demonstrates that she can support Kanon inside an organizational route she still dislikes. The most important system result is that qualification failure does not collapse all other forms of value, while philosophical development remains asynchronous across the trio.**
+> **Three people can perform together without agreement on what the experience is worth.** Margarete accepts that her conduct could make people angry, takes center and recovers enjoyment. Tomari can keep investigating by doing the work. Kanon both calculates how to qualify and argues for singing after a discouraging forecast. Natsumi wants partners to be glad her sister joined. Keke opposes the choice of club and cheers the singer.
 
 
 

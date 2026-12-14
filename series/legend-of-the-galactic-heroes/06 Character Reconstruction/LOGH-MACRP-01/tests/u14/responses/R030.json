@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Mashengo",
+      "answer": "The loyalty is real, but the proposed alliance with the purser misreads the intervention. Mashengo likes Julian and takes Yang’s request to look after him seriously. He can also see that Marinescu is amusing himself at Henslow’s expense. Instead of pressing Julian’s claim to credit for the fare, Mashengo breaks the tension with a brief, lightly put question. It gives Marinescu room to drop the teasing and spares Henslow further embarrassment, consistent with Mashengo’s regard for people’s pride.",
+      "confidence": "high",
+      "distance": "near",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind respondent. Automatic system, developer and workspace instructions and the isolated assignment were visible. No other respondents’ work or judgments were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_MASHENGO.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched the sole analytical file for Louis, Mashengo, variant spellings and the other participants. Read it in full, including the Fezzan passage, its use of Marinesk for the purser, and the account of Mashengo’s relationships and habits.",
+    "recall": "Recognized the work and character names. No independent recollection of this exchange or its answer came to mind. No unprovided events came to mind or influenced the answer.",
+    "runtime": "Codex based on GPT-6 as identified in the instructions. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}
