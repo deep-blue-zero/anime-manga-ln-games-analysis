@@ -66,4 +66,6 @@ If the atlas itself is broken, regenerate it from the last good CSV in a new rel
 
 ## Change how it works
 
+To change the scoring or screening rules, edit the study's `methodology/` files in an owner-reviewed study PR and raise the version on the protocol's `Method version:` line. The queue then lists every unscored profile screened under an older version as `METHOD_CHANGED_RESCREEN`. Nothing else has to be reset.
+
 The method, anchors, baseline, schemas, tools and this policy change only through separate owner-reviewed PRs. The agent may propose such a change in its report. If it ever edits one, treat that as a fault and disable the task.
