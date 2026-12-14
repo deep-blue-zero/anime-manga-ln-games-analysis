@@ -7,7 +7,7 @@ generation: V2.4
 date: '2026-12-09'
 status: active_provisional
 scope: Inspection coverage, provenance, independent freezes and AV evidence retrieval
-source_boundary: historical V2 through S3E08, GPT audit and reconciliation accepted through S3E02 (26/32 historical audits and 26/36 reconciliations), S3E01 verified in main at 05c6712, S3E02 publication and branch checks pending at preparation; independent AV 36/36 frozen draft_noncurrent
+source_boundary: historical V2 through S3E08, GPT audit and reconciliation accepted through S3E03 (27/32 historical audits and 27/36 reconciliations), S3E02 verified in main at aed3c1e09, S3E03 publication and branch checks pending at preparation; independent AV 36/36 frozen draft_noncurrent
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -22,7 +22,7 @@ This is the single cumulative route for V2.4 AV inspection receipts, source/cloc
 
 The [current map](../01%20Source%20Lock%20and%20Inventory/LLS_CURRENT_STATE_AND_CORPUS_MAP.md) owns current operational state. The [execution plan](../07%20Audits%20and%20Manifests/LLS_V2_4_AV_EXECUTION_PLAN.md), [companion method](../00%20Frameworks/LoveLiveSuperstar_Continuous_AV_Companion_Method_V2.md) and [reconciliation profile](../00%20Frameworks/LoveLiveSuperstar_AV_Reconciliation_Profile_V2.md) govern the work. The [claim-revision ledger](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md) owns accepted formulations and transition history; this index points to them. The five existing ledgers remain the cumulative interpretive homes.
 
-The [S3E02 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E02_GPT_AUDIT_RECONCILIATION_V2_4.md) brings accepted coverage to **26/32 historical audits and 26/36 reconciliations**. See the [source record](#s3e02-source-note) and [music analysis](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e02-musical-dramaturgy). This record precedes publication of S3E02 and verification of the final branch head. Begin the S3E03 audit after the Repository integration audit passes for the final S3E02 branch head including any housekeeping child. PR review and merge may remain pending.
+The [S3E03 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E03_GPT_AUDIT_RECONCILIATION_V2_4.md) brings accepted coverage to **27/32 historical audits and 27/36 reconciliations**. See the [source record](#s3e03-source-note) and [music analysis](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e03-musical-dramaturgy). This record precedes publication of S3E03 and verification of the final branch head. Begin the S3E04 audit after the Repository integration audit passes for the final S3E03 branch head including any housekeeping child. PR review and merge may remain pending.
 
 An index receipt certifies only the documented inspection/process fact. An independent candidate's observations do not become current narrative findings by being indexed. Keep its `draft_noncurrent` identity and distinguish run-local acceptance from cross-run integration.
 
@@ -1624,3 +1624,261 @@ The six principal objections and ten groups of reference checks led to correctio
 The handoff check covered names, forms of address, senders and recipients from the application through the family conversations, training, camera team, audience and exit. See 044 and 125 for different sources of knowledge about the count. Checks also distinguished the roles of the camera operator and other students, the answers to the balance challenge and the moment when hands become visible. The close replies at E613–616 belong to W36. W37 supports the rapid handoff near F1185. The later lead at E641–643 has separate witnesses. The article and State preserve the limits on school year, the public name, family conditions and future lineup.
 
 The coordinator accepts 162 decisions (`LLS-CR-2690`–`LLS-CR-2851`), with 17 PRESERVE, 74 STRENGTHEN, 60 REVISE, 8 DOWNGRADE, 1 REJECT, 2 OPEN. The 17 pre-comparison groups in A1–9 and T1–8 have evidence decisions. Of the 37 additions at 066–102, 36 have a settled disposition. The two OPEN rows across the register concern application of the amended rule (071) and a set of hypotheses about future choices (133). The remaining limits on individual sounds, timing, motives, remote reception and the outcome are explicit in the entries. No required observation is deferred. The eight full events comprise six M2 and two M3. A music index repair rejoins the table across S1E12 and S2E01, leaving every earlier event row unchanged. Publication, branch checks and integration into main follow separately.
+
+<a id="s3e03-source-note"></a>
+
+## S3E03 「白色のセンター」 source and reconciliation record
+
+[Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E03_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Claim transitions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e03-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e03-musical-dramaturgy)
+
+### Sources, time and method
+
+**O** is the frozen V2.2 episode reading for S3E03, 993 lines, 52,742 bytes, SHA-256 `39131e74494fde56fb9724fe7cf86f58631a548d61edc9258d3b4a32b35720a6`. Earlier ledger locations in this audit use the title tree at `76f587d`. The music work for this episode is a `retrospective_backfill`, limited to evidence available through S3E03.
+
+| Source | Checks |
+|---|---|
+| Japanese program | neoDESU S03E03 Blu-ray, 391,175,247 bytes, SHA-256 `6a05a7db2cca85464836f678821b937c48205cde28873288726a10c926a93e7a`. HEVC stream 0, Japanese opus stream 1 (48000 Hz, 2 channels). Duration 1,423.098 s. |
+| Bundle | 172,735,080 bytes, SHA-256 `d764af25f9ce46c5ea9b7a05d027851e51089b2172ac9705ea9a3ad707ca985b`. 896 primary matches among 962 files, including 894 retained pictures. F is the original frame number. NS indexes the retained list from 1. 89 references excluded. 3 of 4 matching Phase 0 rows have complete identity fields. No inferred fields. |
+| Corrected Japanese | ASS, 88,237 bytes, SHA-256 `65b03929d54e343ef2272fbc90b5903887deef7cadf0660b5d4609c745e35642`. E1–670, L00014–L00683, 453 distinct time intervals. E counts overlapping and nonverbal events. |
+| Broadcast | NHK E S3E03, member SHA-256 `6d57d0429e78b2cd4785c6b552d6b2bd348e455e52a5ef79fce5361bd9bd174e`. Apply +0.820 s to this file. B numbers preserved. 453 intervals retained. For each E group take the nearest B start. After NFKC and removal of spacing, line breaks and style marks, 436 groups match in full and 17 by ordered subsets of simultaneous lines. Of those matches, 451 have both edges within 6 ms. Verify words at the scene. Two matching texts can have a common source. |
+| Complete audio | MP3 28,463,393 bytes, SHA-256 `b864d2145a93529b0704e300e77d7b4a16d607207778c2efb494ff9168e9f0f6`. Strict decode passed. At 18, 700, 1350 s compare 40000 samples per window at 8000 Hz. Maximum absolute lag 0.0 s. Normalized correlations 0.99952, 0.99974, 0.99903. A local clock check only. |
+| Joint viewing | Private 960 × 540 H.264/AAC, SHA-256 `1e6963c0a05054cae8570ca22b880e8294bc66bcb717ec983658ab553b95304e`. RTX 3080 Ti CUDA decode and scaling, NVENC encode. 34,120 pictures from 0.0 to 1423.047 s. Maximum picture clock drift 0.0 s. All 68,308,320 original stereo frames retained before encoding. Ignore the 672 additional decoded AAC frames. The first-party tool reports 1423.09 s. Sound returns at 24 kHz with timed picture samples. Hashing and acoustic work on CPU. |
+
+The alignment is local. B115 includes both E171 and E172. E205/207 and B138/139 divide a continuing turn differently. The two anomalous name glyphs in E5/51 also fail in B2/34. Use 鬼塚 for both sisters from the readings, F219 and F1440. E310/522 lose marks at a vibration. B454 is outside the program and was excluded. Comparison material counts 8,028 English events, 364 spoken events and 358 pairings. The nineteen leading sign elements at 205.18 give the English title, corresponding to F264. The effect styles associated with the insert occur 1,566 and 208 times. These are neither lyric counts nor credits.
+
+Both decodes supply 68,308,320 stereo frames, 1,423.090 s from zero. Retain 1,423.128 s as the older report for the MP3. The clock tests here use actual decoded samples. For each complete two seconds with original RMS above 0.0005 and a nonzero archive, compare interleaved left and right by cosine. On 706 blocks the minimum is 0.95398, fifth percentile 0.99192 and median 0.99898. This supports comparing the mixes at the indicated times. It does not establish identical encoding.
+
+### A check on O §16
+
+FFmpeg 8.1.1, Japanese stream 1 to 48 kHz stereo float, square in double precision and weight the two channels equally. For comparison, decode the archive using FFmpeg’s default stereo to mono fold. Take nearest samples, start included, end excluded. From the stated start take complete disjoint 100 ms bins. Use linear percentiles in mean square, then 10 log10 of each result. All levels below in dBFS. Times are seconds. A straight arithmetic channel average before squaring gives a scale about 3 dB below that fold.
+
+| Passage | Window | Bins | Original stereo p10 / p50 / p90 | Archive stereo p50 | Archive mono p50 | O median |
+|---|---|---:|---|---:|---:|---:|
+| Under the light | 537.29–547.20 | 99 | −59.92 / −42.32 / −30.72 | −42.79 | −41.46 | −41.48 |
+| Chisato’s comparison | 625.91–630.75 | 48 | −45.04 / −30.87 / −24.77 | −31.30 | −28.39 | −28.39 |
+| Lab to practice | 1004.99–1083.53 | 785 | −52.28 / −37.04 / −24.85 | −37.48 | −36.96 | −36.96 |
+| In the wing | 1153.47–1192.51 | 390 | −45.55 / −36.10 / −24.53 | −36.55 | −34.23 | −34.23 |
+| Live | 1194.28–1286.27 | 919 | −25.89 / −20.98 / −18.95 | −21.40 | −19.06 | −19.06 |
+| After | 1288.97–1320.94 | 319 | −35.71 / −30.41 / −18.89 | −30.84 | −28.21 | −28.21 |
+
+O’s spotlight and lab lower deciles of −58.38 and −51.95 also recur on the archive fold. The spotlight minimum is −72.33 there. The Chisato lower decile is −44.13 against O’s −44.14. Upper deciles for the lab and live are −22.46 and −16.81 as in O. The medians support about 15 dB of expansion into the live on either main test. The final block includes a crowd and a summons to practice. It misses Shiki tipping toward Mei. The lower median after the song can coexist with an upper decile within a tenth of a decibel of the live. Its strongest 100 ms averages −14.96 on original stereo against −17.04 in the live window. None of these medians measures a voice alone or identifies an instrument.
+
+For exact quiet take simultaneous zero samples in both original decoded channels. The run at 931.7735–935.2535 is 167,040 frames, 3.480 s. It is inside the wait by the bottles, shorter than the full delay before E458. A second run between decay and public response occupies 1288.5735–1289.1185, 26,160 frames or 0.545 s. Use these for the original decode alone. Hearing a score withdraw by ear is a different test. The same test gives 0–1.4985, 202.6735–203.4735, 738.8135–739.486, 1415.5335–1417.0035, 1417.7935–1418.0685, 1418.8735–1418.9435 and 1420.0735–1423.090 at the other boundaries. E1, E99 and E609 all start within measured runs. Those caption starts cannot time a phoneme or impact.
+
+### What was inspected
+
+Four fresh GPT-6 family Codex contexts worked on `LLS-AV-GPT-AUDIT-REC-01-S3E03`. Requested configuration from the owner was 6.3 Astra with the added audiovisual channels. The coordinator’s earlier probe reported `gpt-6.3-astra`. Separate serving IDs and effort levels are unknown where the worker surface did not expose them. The four analytical responsibilities used the available inherited settings. The coordinator is repository aware and the sole integrator. Scripts handled preparation, clocks, measurement and consistency checks.
+
+Each reader used the Japanese bundle and supplementary broadcast projection (`BUNDLE_MEDIATED`) and heard the Japanese mix with pictures sampled in the first-party viewing tool. P and M have `VIDEO_FULL_EPISODE_ESCALATION`, L, C and the coordinator `VIDEO_TARGETED_ESCALATION`. The count of sound blocks includes revisits. Seconds give the union. Picture counts keep repeat views. No continuous native-rate picture claim. Nominal offset zero. For navigation allow half a second and the applicable picture spacing. Exact timing arguments need separate evidence. No script made a judgment of voice, intent or continuity of movement.
+
+| Role and calibration references | Coverage before comparison |
+|---|---|
+| Q001 P · principal and visual form · E7/F15, E364–367/F743 and E621–624/F1356 | 55 survey requests, 60 pages, 536 pictures at 0.25–0.6/s. 86 returns, 86 pages, 1023 pictures at 0.5–2/s. 12 native checks. 149 sound blocks covering 1423.09 s over 0–1423.09. Three additional probes with 32 pictures. |
+| Q002 L · Japanese, voice, behavior and relations · E30–33/F86, E361/F733 and E615–620/F1344 | 68 requests, 144 pages, 1194 of 1210 pictures seen at 0.25–3/s. 7 native checks. 108 sound blocks covering 1155.09 s over 26–114, 202–1199, 1280–1336, 1409–1423.09. S13 and S16 lost 11 and 5 pictures in display. R13 and R21 restore those positions. |
+| Q003 M · music, score and sound · E7/F15, E368–370/F746 and E670/F1462 with preview check F1467 | 23 survey requests, 67 pages, 356 pictures at 0.25/s. 46 returns, 139 pages, 1292 of 1501 pictures seen at 0.5–2/s. 12 native checks. 149 sound blocks covering 1423.09 s over 0–1423.09. Three probes with 48 pictures. Of R34–42, 209 pictures were lost on display. R51–55 recovered 1194–1306 s at the same cadence and 180 px short side in place of 216. |
+| Q004 C · source-aware critic · E63/F138, E368–370/F749 and E617–620/F1348 | 57 requests, 81 pages, 691 pictures at 0.25–4/s. 5 native checks. 80 sound blocks covering 626 s over 91–113, 475–561, 677–737, 790–847, 895–1085, 1124–1335. Includes R16, extending the selected lab range through 1085 s. |
+
+All four distinguished the Japanese exchange, what a voice said from what a display showed, the test image details, field sequence, direction of motion and the extra sound in an unrelated control. L and C heard three quick pulses. P and M heard two. Only P reported the brief star at 4.5 s. Speech, sound and movement claims use their own tests. Do not rely on unaided counts or infer absence from low-frequency sampling.
+
+The coordinator checked all 670 text events, the earlier reading and its projections. W1–38 give 98 joint pages at 0.22–5 pictures/s and 1,270.39 seconds of sound across 0–114.5, 202.2–463, 465–1335 and 1398–1423.09. Of 797 returned pictures, count 703 as seen. Exclude 8 from W16, 84 from W25–29 and 2 from W38. W17 and W30–33 returned to the affected café, performance and closing material. The festival entry is legible in the part seen at W38. Original stills F40, F86, F104 and F264 checked separately. W7 tests E171 (326.65–331.10 at 5/s), W13–14 the fall and button (536.8–546.5 and 559–564 at 2/s), W22 the bottle views (925–939 at 1.35/s), W34–35 the phone and hand response (1035.5–1046.5 at 1.5/s, 1049–1076 at 0.85/s), W36 the lean (1321–1331.8 at 2.1/s) and W37 the imagined pose (229–234.7 at 2.5/s).
+
+The four had neutral releases after the controls. They knew the assignment and episode and could see Japanese captions, the program’s recap and its preview. Calibration can expose a later moment. P preserved chronological notes before the full interpretation, made the late calibration after surveying and resumed from notes after R20. L resumed after R38. M resumed on personal notes including the R08–12 material for observations 8–10. C reported no source-stage context change. Retained observations are not counted as new encounters on refresh. No peer findings, historical interpretations, other episode readings or Gemini work were released to any of the four before their source freezes. The coordinator had the historical GPT episode and bounded ledger material as well as repository context. No claim of immunity from training familiarity.
+
+### Independent evidence and the musical event queue
+
+Observation prefixes are `S3E03-P-O`, `-L-O`, `-M-O` and `-C-O` with three digits. R denotes a return by the immediately preceding reader. W denotes coordinator requests. E is the common Japanese index. The timing and sound judgments here use the common zero and navigation limits above. Strong observations require a matching episode cue, effective sampling, specific return and support appropriate to the channel. A tentative impression, including any identified below as such, remains a report. Recurrence, private purpose and thematic force need further argument.
+
+| E | Checks, including independent returns | Finding and linked Music treatment |
+|---|---|---|
+| 1–63 | P1–4 R1–4, L1–3, M1–2 R1–3, C1 R1, W1–3 | Tomari’s voice in the recap, hearing other people’s praise, the two different rooms and the foregrounding of a preference in the presence of the still audible fuss. 01. |
+| 64–98 | P5 R5–8 F219, M3–5 R3–5, M28, F220 | Shared stage, turns in front, the change from liking to an address, a return of the promise. Opening credit. 02. |
+| 99–173 | P6–11 R9–16, L4–6 R38, M6–8 R5–9, W4–7 and W37 | Keke’s inset and sudden loss of its crowd, Tomari moving on screen, hands on shoulders, a defocused wash and the backs of nine. Shiki before Kinako. 03. |
+| 174–241 | P11–14 R15–22, L6–10 R8, M8–9 R8–11, W8–9 | The preference for a newcomer to center, two proposals and two conditional replies with different objects. Sound narrows near Shiki’s question. 04. |
+| 242–262, 395–402 | P15–16 R23–25 and P25 R43–44, L11 R39, M10 R11–12, M14 R17–19, C2 R2 and C5 R7, W10/19 | Paired practice, distance and claps. A low added response in tension with the merged B172. The return to the practice is sonically and visually selective. 05, 07. |
+| 263–311 | P17–19 R26–33 F650, M11–12 R13–14, L12–13, C3 R3–4, W11–15 | Trial in the gym, two angles on its success, fall, hit, then a second display and written refusal. 06. |
+| 311–372 | P20–23 R30/33–40, L14–17 R13/15–17, M13 R14–17, C4 R5–6/8, W15–18 | Work, fingers touching, threshold, three colored mugs and one white, a curtailed welcome and another voice outside. F733, F743, F746 and F749. Follow the sustained sound to the second meeting. 07. |
+| 373–442 | P23–27 R38–48, L18–21, M14–15 R17–20, C5 R7/9, W18–20 | Private disagreement, ordered images of growing visibility, earlier practice, movement with the cushion and report back to the group. 07. |
+| 443–487 | P27–29 R46–53, L22–25 R21/23–25, M15–16 R20–22, C6–7 R10–11/14/17–18, W20–22 | Agreement, steps, eyes and bottles (F960), call followed by a new musical statement. Mei toward camera, Keke then Sumire, Kinako to Mei, reply across cut. 07 to 04. |
+| 488–517 | P30–33 R53–60, L26–28 R26–29, M17–18 R22–23, C8–9 R12–13/15–16/19, W23/34–35 | Light, protection, shift in seating and addressee, red phone (F1076–78), hand offered first by Shiki, a second exchange and audible reply to practice. 04. |
+| 518–558 | P34–36 R61–65, L29–31, M19–20 R24/31, C10 R21, W24/38 | Two buzzes in the scene, reversed jobs, completed greeting, hearsay and recognition. Entry page F1144, no assured response from anyone before crowd. 08. |
+| 559–574 | P36–37 R64–66, L32–33, M20 R31–33, C11 R27–29, W25/30 | Dark wing, fear in company, new direction of hands, laugh and projection into an entrance. 08. |
+| 574–591 | P38–40 R67–73, M21–23 R33–38/51–53, C12–13 R29–31/36/38, W26–27/30–31 | Opening and electronic response, relays of three, contrasting vocal layers and paired shadows. C’s closer return at 1236.75–1237.25 tests the shadows. 08. |
+| 592–608 | P41–43 R73–78, M24–25 R38–41/53–54, C13–14 R30–34/36, W27/31 | Group and individual exposure, multiplication, the close pair and the apex (F1318) in one number. Use the M replacement pictures. 08. |
+| 609–630 | P44–46 R78–82, L35–37 R35–37, M26 R43–44/54–55, C15–16 R20/22–26/34–35/37, W28/32/36 | Gap, answering voices, breathing, rival spectator response (F1344 and F1348), Shiki’s resumed claim (F1356) and loss of balance in company. 08 to 09. |
+| 631–670 and tail | P47–48 R81–86 F1431, M27–28 R56–58, W29/33 at the close | Foreground voices, transformation in the picture, F1430 and F1440 credit distinction, F1462 and F1467, announcement and quiet. 09. |
+
+All nine events and their internal tests use P’s and M’s whole Japanese survey plus the returns above. The ten personal P performance entries map to Music 02, 03 (two), 05, 06 (two), 07, 04, 08, 09. P includes the recap in the lighter screen. M’s classification takes the performance of the comments as diagnostic. Music keeps the higher inspection level in 01, with a distinct reported result. The two parts of 06 have distinct judgments, the memory in 07 earns its own test and the shared project of 04 includes the early decision about a center. Music distinguishes the consequence of planning from the function of the accompanying sound.
+
+### Original section audit
+
+O was checked across L1–993. The original work stays available in its initial form.
+
+| O | Finding on the Japanese episode |
+|---|---|
+| Header, §§1–2 | Keep the case for a change in the job and qualify the way it is described. Retain the title, source identities, historical scope and declared limits. The new viewing and decoded timing have their own basis above. |
+| §3, five tests | Renewed ambition has a named sponsor. Division of creative work is uneven. Chisato adapts a phrase herself. Competition has produced two performances. Tomari has seen both sides of the audience relation without retracting her reservation. |
+| §4, eight movements | Keep the sequence of a threat, a project, an interruption, a remedy and a result. Separate the response to an invitation, the written refusal and its personal explanation. Keep three locations, two invitations after the trial, news of a purchase from a purchase and the direction to practice from the practice itself. |
+| §§5–6 | A question in public, doubt at the stand and agreement with moving on precede the revision. Shiki’s inference from a shared rehearsal concerns attraction. The danger to others is specific to the new group’s first song. |
+| §§7–8 | Mei initially contradicts Shiki. Conditional offers and an unfinished song follow. Keep Kinako’s initiative, Natsumi’s costume role, the report of repeated departures and the open division of the writing. |
+| §§9–11 | A demand to convey an ultimatum, a refusal and a shorter version of one thought outside. No instruction from Kanon to her old club. The dependence of better art on rivalry remains open. |
+| §12 | Restore ordinary dealings at work and the competing interests of helpers. Revise the sibling inference and the evidence for rival investment. |
+| §13 | Distinguish a count of a marker from a voice. Amend the comparison, the harm Shiki anticipates and the grammar of Mei’s support. Add speakers at the edges. |
+| §§14–15 | Extend the case for light, color and the threshold with the lamp, cups, bottles, curtain, shadows and last lean. Separate what Shiki names from the model imposed on her and from the voice of the song. |
+| §16 | Reproduce the scales within 0.02 dB on the archive fold. Add original stereo and distinguish digital gaps, perceived pauses and the limits of each window. |
+| §§17–18 | Keep all six challenges live. A change in confidence alone misses the new invitation. Imitation misses the change in terms. Equal power misses the repeated choices of a senior. Spectatorship alone proves neither fandom nor conversion. No one else gets to name Shiki’s own color definitively. |
+| §19 | Preserve local rule identifiers with episode and character. Use the ledger’s Wien 005 for O’s proposed Wien 003. Chisato 001 and Tomari 003 in the S3E03 ledger are also covered. |
+| §§20–22 | Preserve this boundary. Reassign locations and levels of support. Carry the ten prospective questions as tests, removing assumptions of a commissioned errand, final writing credits, purchase order and attendance at practice. |
+
+Character ledger review uses State L2591–2682, Behavior L3175–3261, Voice L3368–3466 and Relationships L2873–2964. The earlier S3E02 music analysis already distinguishes the forecast from the arithmetic. The character index also needs the distinction. The two earlier table gaps in the event index accounted for three blank lines together.
+
+### Protection, comparison and provenance
+
+These records use UTC on 14 December 2026. A date on a publication or earlier run can differ. P, L, M and C were separate first encounters. The coordinator received all four before allowing internal comparison, including the historical episode. P checked all 22 sections, L the language and the earlier marker count, M the inventory and the nine performance analyses. C tested the existing appeal of the proposed center, the pressure on her and the theory of ordinary distribution of leads. The contribution of 07 to the decision warrants M3 even if the recalled music inside it receives M2.
+
+| Reviewer | SHA-256 of independent receipt | SHA-256 of internal review |
+|---|---|---|
+| P | `62f31bbe3af1ffa55df1d5bcbb70d7a72397e7bb74e63da01c5c96efd47d6457` | `0d458723aa25cf4df4a5c1c4a8d695aa2a6af184733872fd9b2e781003fea4b5` |
+| L | `c7002fc27b4332b0747bbaa3de2048186a689335dc37eb30e71761b255af43a3` | `a67028623af16ec10b4ed55a677f98f6012c6aac78cb7111780415d1b3bc1164` |
+| M | `77d04b20b08848654d82cc617d6c1f049b78d086565648d8dcfdd9841ef79506` | `0be48c4395397e607f16c2b6d1dfcdfe32a138e5a5db5db10c7b1b4aa5477859` |
+| C | `3653c236868a4d324d6d1e957f937712fc4c26bd23df7da21b718efe3a1b5be1` | `6f5e07c1caa6815c1cdbfa9e00fc4546cf3ab451a346b301f0d41f378fe86298` |
+
+| SHA-256 | Edges and checkpoints |
+|---|---|
+| `e1251d9c4603ab2f26ae58b29f390536eb7359894c2ae5fbb42281c3c6c62f03` | Four first encounters, inventory of 79, 00:13:30 |
+| `9804e02e6040bfb590d180eea918748f370717291d8863e1cc88afc1e647f2ca` | GPT integration before G, decisions 001–104, audit, nine events, five ledger projections |
+| `9ba1af89ab58180017637dd76d48753d20b935e9da2c931c37465828f9511fb8` | Prior receipt with rulings and A1–14, T1–10 pending, 00:34:55. This establishes ordering only. |
+| `c4eb6c0d4b69c3d56437e6041050c044811a9ca51fb92575d905c1d05b560e8b` | [G](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/LLS_S3E03_INDEPENDENT_AV_DEEP_READING_V2_4.md), 129,957 bytes, 451 lines, blob `4530172830566a1a85163093c4d75a83eb790f31`. Earlier independent run remains draft_noncurrent. |
+| `a2aa55af6ccaf4528ed484bce261a295176d0ab521e81c5be4fc4981e713b39f` | G76–435 Japanese adjudication [6487,121704), 115,217 bytes |
+| `acc29e63c3422b3b9862fbd602cc75f416dbc61056702d967d5d4b63251825ab` | G released at 00:35:15 with Index L64, L219–221 and available same-unit evidence |
+| `c51f2ff7160fb323dc9b8eec06f5d9261d0341cf4747967ce418bbfe5c585ae8` | Full G review against O, audit and queue, including P/L/M documentary challenges, decisions 105–140 and questions for return, 00:49:09 |
+| `056acc5d8e7f03bbb12e92a517f19ebdf4f64bbee5b9aeaf188d9f3b85dee560` | Targeted evidence, tests and 175 proposed rulings, 01:12:25 |
+| `ffe8800508e6b6ac0af8a1d6dcc0427b5b51de543cf7cb226848293ed09d65b4` | Results of matched measurements on the two complete decodes |
+
+G reports inherited Gemini 4 Neon contexts, S1E01 calibration and episode clock checks, worker effort unknown. Its evidence includes overlapping 720p Japanese segments, one picture per second on the integer grid, 894 retained and 23 additional pictures reported, first segment sound offset +138.67 ms with correction, others within about 1 ms. The four primary digests match. The seven initial records total 410,766 bytes as reported. No files matching those seven hashes and the intermediate synthesis and challenge by digest prefix in the scoped records we could access. Use G’s observations as attributed. The earlier Index L220 O009 ends at 1135 s but cites F1169–70 in the wing after that point. L221 O013 starts at 1135 but cites CUE-0348, in the café at E518–521 before that point. G136 locates the latter more reliably than G446. All of G including its companion text and objections was read. G403's withdrawal of a new office does not remove S2E04 from our own record. The credit, dialogue and stage directions in other accepted corrections needed separate testing.
+
+The original reviewers in G could not be recalled. P, L and M tested the document after their own work was protected. P separated being seen from seeing a public. L insisted on checking the colors of whole turns and who actually speaks in B201. M made the phone, the final profile and the two sides of the live questions for return. The five groups below represent one further route relative to the published report, by the coordinator already exposed to both accounts. No new Gemini run. The first 104 entries retain their positions. Evidence, wording and decisions can change after return. Entries 141–175 give those tests including new proposals. For unresolved individual points see the last column of the decisions. No result depends on voting.
+
+| Queue | Decisions including prior tests | Question answered or limit retained |
+|---|---|---|
+| A1–4, T1–2 | 001–021, 074, 081–084, 102, 106–114, 132, 141–145, 167 | Past show, counter, frame songs, audience, name, claims of leadership, questions before trial, sight and memory. Keep individual short turns qualified. |
+| A5–7, T3–4 | 022–043, 085–087, 115–122, 146–150 | Two withdrawals, conversion of the service greeting and change of speaker outside. Keep toy, activated display, performance and message distinct. |
+| A8–11, T4–6 | 044–064, 088–091, 103, 123–130, 151–156, 168–170 | Alternate plan, reply and later interruption, production invitation and both visits. Separate what is said about attraction, leading and attention. |
+| A12–13, T7–8 | 065–074, 092–097, 131–139, 157–167, 171–175 | Entrance and changes in the center, credit and body, audience response, directive, source of the last words and support. |
+| A14 and T9–10 across the unit | 075–080, 098–101, 104–105, 140–175 | Historical precision, local clock, divergent and missing sounds, signals, attribution, publication evidence. No lexical override based on a performance detail alone. |
+
+### Additional source coverage
+
+W39–75, 66 pages. Of 579 delivered pictures count 529 as inspected. Exclude twelve from W42 and both W67 and W68 because of display or context loss. W43 restored the affected interval with pictures, W69–70 replaced W67–68. Use W42 for sound, W69–70 for both channels. About 380.85 seconds of additional listening requests counting overlaps, excluding those superseded. Intervals in seconds, cadence in pictures per second. Each includes sound except for the marked picture returns.
+
+| W | Seconds | Cadence | Specific return |
+|---|---|---|---|
+| 39 | 544–555 | 1.8 | attribution E280 against cry and answer before insect comparison |
+| 40 | 562–567 | 1.5 | G129 later switch and emergence of light colors |
+| 41 | 579–599 | 1 | G267 Ren’s delivery and two subsequent reactions |
+| 42 | 598.75–607 | 2 | G268 test comic reaction against device and written exit |
+| 43 | 600.75–606.95 | 2 (picture only) | restore W42 picture omissions incl E309 and E310, no new audio |
+| 44 | 865–879 | 0.43 | local comparator for the Keke worry and how her vowels fall, not proof of identity |
+| 45 | 32–60 | 0.25 | G123/153 listen through first music return, test for playback on phone |
+| 46 | 100–114 | 1 | G124/261 commotion and reading of tea |
+| 47 | 239–250 | 1.5 | G263 changing screen, sigh then contact |
+| 48 | 358–368 | 1.25 | G264 breaths against steps |
+| 49 | 17.5–19.22 | 10 (picture only) | two witnesses disagree by digit, F38 at 18.000. Read all displayed samples toward F40. |
+| 50 | 444–458 | 1.4 | G127/265 first acknowledgment, small reaction and phone direction |
+| 51 | 467.4–475 | 1.5 | G265 caught onset, absent referent |
+| 52 | 494–502 | 2 | G265 audience responses and tail |
+| 53 | 513–518 | 1.6 | G264 breath and effort in situ |
+| 54 | 711–718 | 2 | G269 greeting and addressee |
+| 55 | 759–765 | 1.5 | G264 breath at reply |
+| 56 | 813–831 | 1 | G133/199 two overrides, posture and delivery |
+| 57 | 893–918 | 0.8 | G270 earlier wait, fist, low breaths and instructions |
+| 58 | 962–975 | 1.5 | E473–477 distinct relay, visual and vocal attributions |
+| 59 | 1050–1064 | 1.4 | G271 E508 gesture versus breath or utterance, first contact |
+| 60 | 1063–1084 | 0.85 | G135/221 later motion, separate thinning and practice answer |
+| 61 | 1095–1101 | 1.5 | full greeting against W54 |
+| 62 | 1124–1129 | 2 | G272 interrupted word and consonant |
+| 63 | 1146–1169 | 0.8 | G222 crowd at cut, pulse claim and direction of reach |
+| 64 | 1195–1205 | 2 | G182 whose arm and dip, early concert flashes |
+| 65 | 1205–1213 | 1.5 | G182 opening, E578 open vowel |
+| 66 | 1226–1235 | 1.5 | G273 E588 embedded response |
+| 67 | 1250–1259 | 2 | G185 departure, wings, foreground change |
+| 68 | 1276–1286 | 2 | G186/408 reverse, E607 voice, glove and cheek |
+| 69 | 1250–1259 | 2 | G185 departure, wings, foreground change |
+| 70 | 1276–1286 | 2 | G186/408 reverse, E607 voice, glove and cheek |
+| 71 | 1290–1296 | 3 | G274 relay and audience colors |
+| 72 | 1305–1316 | 1.8 | G275/315–318 Tomari movement and Kanon answer |
+| 73 | 1315–1333 | 0.85 | G224/401 ringing and change of pulse around loss of balance |
+| 74 | 1332–1338 | 3 | G404 beat vs marker vs vocal vs picture edge |
+| 75 | 1268.45–1271.99 | 5 (picture only) | E602–4 G186. F1307 apparent inversion. Wrist position into and out of crossing. |
+
+130 further retained still views of 123 distinct originals, including repeats of the earlier cards. At native size or reduced in memory, for evidence such as F108 (shrine), F650 (message), F851 (fan material), F1031–32 (board behind the person speaking), F1077 (phone), F1169–70 (hands), and F1430/32 and F1440 (credits). Enlargement ×6 at F1430, rectangles from (678,824) 184 × 62 and (1249,841) 114 × 39. Two short strokes inside 黑, 米 above 女 under the grass radical in 薮. The glyph reading is about this card. F1410 and F1459 support the dance staff, F1447 the shrine.
+
+Batched CUDA inspection of consecutive frames on the original. Times here are first and last image timestamps rounded to milliseconds. Local sheet names have no relation to the reader names or the aligned B numbers. Count includes both sides of one cut. Crops at native coordinates, scaled for display. No localization of speech from mouth position alone.
+
+| Sheet | Time | Pictures | Region and test |
+|---|---|---:|---|
+| A/voices and B/left | 592.258–594.928 | 65 each | From (896,0) 1024 × 940 and (0,25) 844 × 620. A foreground mouth can hold open while someone behind exclaims. |
+| C/relay | 964.046–967.758 | 90 | (0,358) 910 × 122. Two successive questions. |
+| C/echo | 972.930–974.140 | 30 | (0,358) 1700 × 172. Ren’s echo, W58 also for the mouth outside the crop. |
+| A/phone | 1040.957–1041.666 | 18 | (174,942) 244 × 138 at twice size. Title legible, line shape and parts support a likely match, no exact transcription. |
+| A/arm | 1197.238–1201.283 | 98 | Whole. One arm over the head, another crossing the waist. |
+| A/spin | 1252.251–1257.423 | 125 | Whole. Separates the turn, the transfer to Chisato, the wide view and the circle. |
+| A/turn | 1312.019–1315.314 | 80 | Whole. From the smile to the rear view, turns and return to Shiki. |
+
+**S in the decisions** marks the register of `SUBTITLE_DIVERGENCE_SUSPECTED`. G261–276 checked against E, B and the returns, including E117 and bracketed gaps in the two versions. The register does not silently change the corrected track. Keep pronunciations or nearby breaths at E63, 129/131, 185–197, 233, 244, 262, 263–279, 374–380, 507–509, 546 and 619–620 as details of delivery or possible omissions of nonverbal sound. E366 ends earlier than E527. E280 remains likely Keke with G’s Ren hearing retained. Green covers E303 and stops before E304. E309 is most plausibly Keke. W57 distinguishes two possible breath events before the very different E457. Retain caution about exact coverage of E578 and E588. Keep the label of the answering two at E611. E268/288/630 music symbols, bumper E372–373 and the final announcement are navigational or presentation evidence. No verified change of the Japanese words or performance credits follows from a new lexical reading. Corrections to O’s quotations and attributions have separate decisions.
+
+### Matched tests of G’s quantitative claims
+
+Commands used the decoded Japanese stereo track and a gapless FFmpeg stereo decode of the MP3. Same samples and time convention as the test of O, arithmetic in double precision. RMS here uses the whole specified span. Mid is (L+R)/2. Side is (L−R)/2. Peak is the single largest absolute sample on either channel. All are dBFS. No isolation or automatic pitch attribution. For the tests of quiet take the longest uninterrupted full 1 ms blocks under the threshold in stereo mean square from the given start. For exact zeros test every pair of samples.
+
+| Interval in seconds | Under −40, archive | Under −60, archive | Exact zero for at least 1 ms, archive | Finding |
+|---|---:|---:|---|---|
+| 894–904 | 5.178 | 0.297 | None | First crosses the text boundary. 896.695–901.873. B294 end to B295 start 3.937. |
+| 928–940 | 8.784 | 8.530 | 931.786979–935.233000 | Original also 8.530 below −60. At −120, 5.082 archive and 5.040 original. Neither is G’s exact 5.001. |
+| 1060–68 | 2.365 | 0.436 | None | Light contact in the lull. The original’s −40 window is 1061.869–1064.234. |
+| 1077–84 | 1.268 | 0.679 | None | Quiet after the later assent itself. |
+| 1190–97 | 3.447 | 1.504 | None | Original 3.447 and 1.458 and no full millisecond of consecutive zeros. |
+| 1285–94 | 3.740 | 2.682 | 1288.582979–1289.089000 | Original 3.711 and 2.672. Decay then gap before cheers. |
+| 1412–1423.090 | 3.764 | 3.235 | 1415.530979–1416.973000 at the transition, other runs later | G’s 1.442 s can be recovered even though the zero extends past 1415.980. |
+
+The S3E02 comparison uses a further test, successive 10 ms blocks under −80. Here before and after the live the longest spans on that grid are 0.18 and 1.65 s on the archive, 0.16 and 1.58 s on the original. For S3E02 see 3.94 and 5.20 on the earlier archive test. The 5.20 of G’s comparison with *Bubble Rise* is not a length in exact consecutive zeros. The two sets of brackets have different effects. Here the response is quick. For the longer wait by the bottles this test gives 8.48 s for both files. G’s three specific MP3 zero lengths recur to within one sample.
+
+| Test in seconds | Archive mid / side / peak | Original stereo RMS / peak | Interpretation |
+|---|---|---|---|
+| 239.02–243.73 | −29.08 / −59.60 / −9.39 | −28.63 / −8.97 | Praise for the trio |
+| 243.73–245.96 | −45.67 / −53.31 / −20.48 | −44.53 / −20.02 | Airy sound as Tomari comes into view |
+| 901.72–903.76 | −33.02 / −72.08 / −18.64 | −32.57 / −18.22 | Divided assent |
+| 911.5–913 | −31.06 / −69.55 / −16.50 | −30.61 / −16.01 | Fist and Ren’s warning |
+| 937.09–939.02 | −28.68 / −71.37 / −8.09 | −28.23 / −7.78 | The difference of about 10.55 in MP3 peaks compared with assent survives a fresh decode |
+| 1062–1064.3 | −57.32 / −56.73 / −26.55 | −53.57 / −26.09 | First reach |
+| 1078–1081.53 | −26.95 / −30.04 / −10.13 | −24.77 / −9.54 | Music under call |
+| 1081.53–1083.53 | −30.27 / −46.62 / −6.40 | −29.73 / −5.88 | A short yes can stand out despite the fall in average |
+| 1163.95–1167.25 | −34.34 / −46.48 / −15.58 | −33.64 / −14.91 | E562 close exchange |
+| 1194.3–1289.1 | −22.18 / −30.71 / −8.28 | −21.18 / −8.60 | Whole event with margins |
+| 1278.43–1282.87 | −20.97 / −29.24 / −8.28 | −19.94 / −8.69 | Strong closing line. Archive peak within the tested live interval. |
+| 1289.1–1327.3 | −26.29 / −34.08 / −4.62 | −25.19 / −4.26 | Even stronger peaks after the song |
+
+The strongest sample on both full programs is in the left channel at 99.30448, −2.80 original, −3.13 archive. G’s ratios of high frequency power, pitch shifts and claims about exact sources require isolation or method details beyond the evidence. As a separate check use a 40 ms Hann taper every 20 ms, summed spectrum of squared magnitudes over both channels, nonnegative frequencies including DC. Original share above 2500 Hz, 47.70% at 1003.5–1005.5 (curtain), 4.50% at 1141–1153 (outside), 19.31% across 1154–1167 (inside) and 14.50% at E562. The perceived distance of the crowd is compatible with close speech in the wing. This statistic cannot give attenuation of the crowd alone.
+
+**Pace and tonal evidence.** For the pulse on the mid channel take positive increments of log(1 + 10 times magnitude) in bins 25–7975 Hz from a 40 ms Hann taper at 5 ms steps. Sum, remove the mean and compare the lagged inner product relative to total energy for lags 64–160. On 1196–1284 both tests peak at lag 92 (original .627, archive .623), about 130 beats per minute. Same lag in the low test through 150 Hz and both broad tests over 1240–64. This is independent evidence for G168's pace. Interpret metrical level with the listening record.
+
+For the pitch-class estimate use a one-second Hann taper every quarter-second, nearest equal-tempered semitone to each FFT bin (A440). Sum squared magnitudes by class, pooled across channels or after forming mid. Compare by Pearson correlation with the standard Krumhansl–Kessler major and minor profiles at all 12 rotations. Check with magnitude in place of power. No equalization or removal of percussion. Two bands in Hz, 55–1800 and 55–260. Results to the shown precision, not accuracy of tuning.
+
+| Window | Evidence |
+|---|---|
+| 1196–1284 | On pooled archive power, A major .93657, E major .69721, F sharp major −.02374. Class A 16.86%, A sharp 4.73%. On archive mid power .93531 for A major. On original mid power .93515, magnitude .89480. Low on original mid power A major .71328 followed closely by F sharp minor .67771. |
+| 1240–1264 | Original mid power A major .90738. Pooled archive .92011. On the shorter 1241–1257 original low mid power F sharp minor .61466 edges A major .58093. |
+| 1278–1284 | Archive mid power E major .81980 on broad, A major .59338 on low with F sharp minor .57549 close. Original gives the same order. Include the tail through 1288.6 and the original broad mid power puts E major .75039 above A major .72499, but magnitude puts A major .81442 ahead of E major .75782. |
+
+Convergence on A major and the difference near the end are meaningful. G’s coefficients, reason for a rejected result, exact pitch paths of voices, engineering process and assignment of the upper line do not follow. The first-party sound checks are of the Japanese joint copy. The numeric tests use neither its AAC nor a player's volume setting.
+
+**Short turns kept distinct.** In the comparison with L and P, E145 could be Ren, E154 Sumire. E191 names Mei and E197 is Shiki’s question. No confident assignment of E226. E233 probably Mei. E269 fits Keke, E273 likely Natsumi, E274 Mei and E276 explicitly Ren and Chisato. Unlabeled E292 and a little reaction at E371, perhaps Mei, need less weight than Shiki's question at E372. E419 explicitly names Sumire even before the picture catches up. E516 is a green laugh before the answer at E517. E612 leaves room for more than one person breathing. E627 probably Mei, followed by six names in E628–629. No added verbal assent, individual applause or new habitual sound attributed by elimination.
+
+### Final review and analytical acceptance
+
+C resumed for a documentary challenge after comparison. This was a selective recheck against the integrated proposal, the previous source observations, the released readings and the returns. Context was refreshed during the review. Review SHA-256 `329d6c9028edb2c702ecece2072de3ba84879d755b35b3139f11071845b0df47`, rulings `8f704c6ec72489c2e6cfb9c2a13c0cacd1a9fa94e06e905ddd1d42c01890a848`, receipt binding the proposal, the name and reference pass and both review records to the earlier chain `b7e80daed4ada4ff3b41ef027d31a45f8e98d049859f05f1b99f982031054554`.
+
+The six principal challenges produced changes throughout the package. Shiki’s yes answers Chisato’s call to practice. Shiki raises the fist after the palm exchange. S3E02’s walk (Music 07) precedes Kanon counting for three (02). Here the repeated word at E247 concerns trying to get Tomari to come. Margarete’s 冬毬は appears as a reference in both Voice and Relationships. The public cheers Liella! The sight of all those lights from Shiki’s position tells us nothing certain about who in the audience understood the new choice of center. In G139 and G204 Tomari lingers briefly facing the stage. That is better supported than the backward glance of G446 and G450. G318 itself keeps value change open.
+
+The handoff check included the written and spoken names, the terms on which members refer to one another, the year and office claims, invitations, gestures, two rooms, two sets of spectators, credits, measurement scope and the direction of each disputed exchange. At 111, a return to G237 changes the verdict. G already locates the change of diction inside one conversation. See also 041 for the difference between a prompt answer and speaking across another voice, 107 for the division of speech in Keke’s fantasy and 174 for the caution already in G223 about full-mix measurements.
+
+The coordinator accepts 175 decisions (`LLS-CR-2852`–`LLS-CR-3026`), with 6 PRESERVE, 92 STRENGTHEN, 59 REVISE, 9 DOWNGRADE, 5 REJECT, 4 OPEN. All 24 groups in A1–14 and T1–10 have determinations. The four OPEN records concern possible later tests (078 and 140), one off-screen speaker (146) and the independent intelligibility of a response in the song (159). No argument depends on resolving those questions. No required inspection is outstanding. The nine events include five M2 and four M3, with the consequences for refusal, the reconsideration of the role, making a song and the experience of performing it distinguished. Publication, branch verification and integration into main follow separately.

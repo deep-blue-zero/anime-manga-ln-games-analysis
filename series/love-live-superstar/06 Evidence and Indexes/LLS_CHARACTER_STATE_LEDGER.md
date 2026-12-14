@@ -2590,16 +2590,18 @@ Keke asks her to act again as the obstacle she once resented. Ren sees no reason
 
 ## S3E03 state updates — new Liella! through role plasticity and distributed center function
 
+**S3E03 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E03_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e03-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e03-musical-dramaturgy). The eight perform in public. The trio cannot appear as guests at this festival. That closes the S3E02 question here, with the actual likes still unknown.
+
 ### Arashi Chisato @ S3E03
 
-- **Current public role:** Liella!'s operational leader/president during Kanon's separate-club period; responsible for turning post-championship success into a new developmental horizon.
+- **Current work.** Club president since S2E04 (部長, S2E04 addendum L74). Sumire suggests putting her opposite Kanon. Chisato turns down that way of making the eight visible (E174–188).
 - **Post-victory state:** explicitly admits brief anxiety that winning Love Live! might have exhausted the group's highest goal (`これ以上 幸せな瞬間ってあるのかな`, `目指す目標とか なくなっちゃうのかな`).
-- **New goal mechanism:** treats Kanon/Wien/Tomari as nearby rivals whose growth makes Liella! want to create better performance and new appeal.
-- **Succession initiative:** deliberately asks a second-year who has not previously centered to represent `新しい「Liella!」`; selects Shiki for a trait-specific new contribution rather than rank/technical superiority.
-- **Leadership insecurity:** after Shiki rejects the center role, Chisato says `私じゃ かのんちゃんみたいには うまく回せないな`, preserving Kanon as an internal benchmark.
-- **Leadership gain:** rather than restoring Kanon or forcing Shiki, redefines center itself: it need not require standing out or pulling everyone alone; `いろんなセンターが いてもいい`.
-- **Conceptual inheritance:** visually/textually receives Kanon's café argument `いろんな人がいるから…` and adapts it to group governance; influence persists without Kanon resuming operational authority.
-- **Current model:** successor leadership is becoming **role-transforming rather than substitutive**.
+- **A new goal.** Victory matters. Watching what the three have done makes her want better performances and a new appeal for Liella! She draws a red loop around part of Keke’s explanation of a name for the imagined rival group (E123–166).
+- **Choice.** Invite a second-year new to center. She has someone in mind already. The specificity of Shiki’s contribution becomes much clearer after the trouble with the invitation.
+- **Self-comparison.** After Shiki’s message, before the private explanation to Mei, Chisato wonders whether she pushed too hard and whether things just do not go as well for her as for Kanon. `やっぱり 私じゃ かのんちゃんみたいには うまくいかないか` (E311–324).
+- **A second try.** She briefly accepts looking for someone else. A breath and tightening hand accompany Ren’s directions. Then she drops two entrance requirements, conspicuousness and the power to attract. In her analogy white looks brightest even among the other colors (E443–483).
+- **Influence.** An attempt to bring something to Kanon gives Chisato access to the café argument. She shortens it outside the door, then makes something of it in a room Kanon never enters (E332–370, 458–482).
+- **Current model.** She can alter a job after seeing what it costs the person she wants for it. She may also have seen a capacity that was there already. Mei, Ren and the other members all have a hand in getting from a nomination to a performance.
 - **Unresolved:** durability beyond the Shiki-specific problem; degree of continuing Kanon-comparison dependence.
 - **Confidence:** high.
 
@@ -2607,76 +2609,83 @@ Keke asks her to act again as the obstacle she once resented. Ren sees no reason
 
 - **Earlier/current self-conception:** describes herself as someone who historically did not stand out and had accepted that as simply her type (`自分はそういう人なんだって`).
 - **Relational exception:** meeting Mei made the possibility of being noticed/recognized imaginable.
-- **Center model entering crisis:** from observing Kanon and prior centers, infers center requires `みんなを引っ張っていく力`; sees herself as categorically different (`私は違う`).
-- **Trigger:** direct spotlight/center assignment; says `まぶ…しい…`, collapses, then later explains why the role feels mismatched.
-- **Primary fear/avoidance:** not visibility alone; fears occupying a high-impact role badly and burdening the group during the first public representation of new Liella! (`みんなに迷惑かけるだけ`).
-- **Capacity gain:** accepts a center configuration where visibility/leadership functions are distributed and where she need not become a conventional dominant center.
-- **Authorship gain:** invited by Mei to help complete the unfinished song; performance and post-live `私だけの…` begin to convert center from inherited template into personally owned form.
+- **First model.** Watching Kanon practice helps her formulate `人を引き付ける力`, the power to attract people. She recalls Sumire, Ren and Natsumi too. Margarete was dancing alongside Kanon. Shiki has selected what matters to her from the scene (E249–262, 395–404).
+- **Under the light.** She goes down at a trial of where to stand. Later, a thumb on a switch, a very public distraction, a toy in the bed and an apologetic message. There is ingenuity in the second withdrawal. Nothing establishes that she staged the first (E263–311).
+- **Reason for refusing.** Shiki corrects the suggestion of dislike. She expects her taking center to cause serious trouble for the group. This is the first song of the new Liella! (`きっと すごく 迷惑がかかる`, E374–381, 406–418).
+- **Trial and result.** She can agree to practice and perform with Mei beside her, even saying just before the show that she might fall over. She can bear considerable public attention in this arrangement. Having someone tell her that only she can do it can carry a cost of its own. Chisato can briefly hide her in a wide shot. Soon Shiki fills three panels (F1290, W75).
+- **Claim on the work.** Given a phone with the song title and what looks like part of the refrain, she is asked to help finish the work. She reaches for Mei, much as she will at F1307. The festival gives her a view out over the lights and the chance to put words to what standing here means. On stage she reaches the noun in `私だけの… 色…` and then tips onto her friend near the right shoulder. Neither the division of creative labor nor the color’s name is given (E503–517, 613–629).
 - **Not established:** stable enjoyment of attention; global extroversion; absence of future withdrawal under visibility pressure.
 - **Confidence:** high.
 
 ### Yoneme Mei @ S3E03
 
-- **Creative role:** takes major composition/lyric responsibility for the Shiki-centered performance and becomes one of the second-year cohort's principal creative authors.
-- **Relationship function:** when Shiki rejects center through trait/role mismatch, Mei offers concrete compensations rather than generic reassurance: `陰`, shared pulling, attention redistribution, and joint song completion.
-- **Leadership gain:** can help make a group role executable around another person's stable disposition rather than demanding normalization.
-- **Self-cost evidence:** before the live, offers to attract attention herself despite Shiki pointing out Mei also dislikes standing out.
+- **Creative role.** Composition falls to Mei. Kinako proposes that she try lyrics too. She admits uncertainty and conditions agreement on Shiki. Later she has something unfinished to bring to Shiki (E210–232, 486–506). *Special Color* is already on the screen (F1077). A likely piece of the later lyric gives no certain division of the labor.
+- **An interested advocate.** She is caught enjoying her imagined showcases and admits it in a much quieter voice by the stand. First she contests Shiki’s judgment. Later she offers shade, help leading, a part in creation and a possible way to shift attention.
+- **What changes.** She can help someone she knows well find a way to take up a role. Being asked to be her ordinary self in public may be a demanding condition in itself.
+- **What she gets from giving.** In the wing she is frightened too. She draws strength both from having Shiki there and from the prospect of cheering for her. Her promise to draw eyes if needed costs something. She also wants everybody to discover Shiki (E559–573).
 - **Unresolved:** how much this co-lead/support capacity generalizes beyond Shiki.
 - **Confidence:** high.
 
 ### Sakurakoji Kinako @ S3E03
 
-- **Succession role:** participates in second-year creative authorship rather than merely following senior direction.
-- **Behavior:** supports Mei's lyric responsibility, offers to collaborate/consult, and helps frame the performance as a cohort-produced artifact.
+- **Making a song.** Kinako suggests that Mei take on lyrics too because she thinks Mei knows Shiki best. She offers to consult and work together. Later she gives the idea of an unobtrusive center a favorable hearing and asks Mei whether she can make music from this new idea of color (E218–228, 475, 486–487).
+- **Earlier response.** The light test alone moves her (E280–287). Her delight is one answer to Shiki’s fear that she cannot attract people. Final lyric shares unknown.
 - **Transition:** **STRENGTHEN** S2 belonging/co-authorship -> S3 successor-production responsibility.
 - **Confidence:** high locally.
 
 ### Onitsuka Natsumi @ S3E03
 
 - **Creative role:** takes costume responsibility for the Shiki-centered new-Liella! performance.
-- **Parallel state:** repeatedly leaves early; reason is not directly established at this boundary and must remain OPEN.
-- **Sibling thread:** Tomari later carries out an apple-pie errand at Natsumi's request, but this does not prove the cause of Natsumi's early departures.
+- **Time.** One hurried exit with a shopping explanation and Kinako’s report of a pattern. Her sister fills the laptop image under discussion. She also sees the possibilities of Shiki on stage and briefly scents money in a school legend (E234–241, 280–310). Listen for a sigh at the laptop (E129). She asks who is behind the picture and later repeats the proposal of a center who doesn’t stand out (E304, 473).
+- **Family.** Tomari credits her with news of the café’s apple pie. Whether this has anything to do with the departures stays OPEN.
 - **Transition:** PRESERVE commercial/media competence while adding visible cohort-production responsibility.
 - **Confidence:** high for role; low for departure causality.
 
 ### Shibuya Kanon @ S3E03
 
-- **Membership-value state:** explicitly rejects Wien's proposal that Tomari should leave if she cannot endorse the group's Love Live! goal.
-- **Pluralist formulation:** `いろんな人がいるから 私たちだって 輝ける`, `いろんな色があるから きれい`.
-- **Network-level influence:** her language is overheard/replayed over Chisato outside the café and later adapted into Liella!'s center theory; Kanon affects Liella! without returning to its operational formation.
+- **Membership.** Margarete wants Kanon to tell Tomari to quit if she cannot subscribe to victory. Kanon refuses to say it. She later defers the quarrel and makes watching a performance the immediate request (E348–361, 546–553).
+- **What difference affords.** `私たちだって 輝ける場所があるわけでしょ？` Even we have a place where we can shine. Then she pairs the appeal of different people with the beauty of different colors.
+- **Influence.** Chisato gives her own shorter version outside. Kanon can supply ideas to Liella! without intending to while working and practicing elsewhere.
 - **Caution:** this **preserves protagonist-gravity pressure** at a new level: operational centrality is reduced, conceptual/network centrality remains strong.
 - **Confidence:** high.
 
 ### Wien Margarete @ S3E03
 
-- **Goal state:** Love Live! victory remains explicit; S3E02 recovered enjoyment has not erased proof/rivalry ambition.
-- **Tomari conflict:** favors explicit goal alignment and says non-aligned members should leave; Kanon blocks this exclusion rule.
-- **Liella! relation:** complains about crowded live attendance, but Tomari reveals Wien purchased the first ticket; immediately after Liella!'s performance Wien tells Kanon `練習 行くわよ`.
-- **Interpretation:** deliberate rival investment is behaviorally strong even when verbally defended/denied.
-- **Voice-marker audit:** no explicit S3E03 `フン！`; existing baseline remains through S3E02.
+- **Goals.** She wants likes, stammers when shown her smile and proposes practice. The trio cannot appear as performers at the festival. Her insistence on winning Love Live! survives an enjoyable performance (E21–43). When Margarete complains about a first-year, Kanon reminds her that she too is one (E518–521).
+- **Tomari.** She reports three consecutive days of absence, wants Kanon to press the point and challenges Tomari in person when she comes for pie. The dispute does not keep the three from watching the show.
+- **Liella!** She complains about the crowd. Tomari says she has heard how promptly Margarete bought a ticket. After the show Margarete summons Kanon to practice (E554–558, 615–620).
+- **Weight.** Actual attendance and another call for practice. Enthusiasm for these particular rivals is plausible. Buying especially promptly is hearsay and dislike of crowds quite compatible with eagerness.
+- **Voice.** No explicit new `フン！` in S3E03. Carry three attested occasions in S2E11 and one in S3E02 as distinct contexts.
 - **Confidence:** high behavior, medium for private motive.
 
 ### Onitsuka Tomari @ S3E03
 
-- **Participation state:** continues to skip practice and says she will attend when necessary; S3E02 utility skepticism therefore remains active.
-- **Exposure increase:** attends Liella!'s live with Kanon/Wien and punctures Wien's defensive complaint by noting that Wien bought the first ticket.
-- **Sibling behavior:** performs an apple-pie errand requested by `姉者`, showing ordinary responsive care/action alongside formal utility discourse.
+- **Participation.** Margarete reports repeated absences. Tomari reminds her that she said she would participate when necessary. She does not claim a joint agreement on that point (E544–545).
+- **Watching.** She joins both others at the live, needles Margarete with a report about a ticket and appears to clap at the edge of the picture (C15 R24, repeated movements). She follows as Margarete turns to go. No clear backward glance. She is quite capable of speaking for the three in the recap as well (E1–20, 554–558, 615–620).
+- **Ordinary interest.** Having heard about the apple pie from her sister, she comes to ask about takeaway. The visit brings her into the practice dispute. No commission or completed purchase is shown (E535–543).
 - **Ideological state:** no explicit school-idol value conversion established.
-- **Transition:** PRESERVE behavioral participation preceding philosophical assimilation.
+- **Transition.** Keep the act of joining in and the question of value separate. Whether she will change her mind is open.
 - **Confidence:** high.
+
+### Keke, Sumire and Ren @ S3E03
+
+- **Keke.** She joins Mei’s alarm in the club room, stages a rival takeover in her imagination and becomes the keenest opponent of giving up on Shiki. Her board work and her appeal to Chisato both have effects she cannot direct (E55–64, 99–132, 430–448).
+- **Sumire.** Quick to test a silly name, a school legend and a theory of transformation, she also questions a practical choice. Why force someone to take center? She agrees about wanting Shiki when Chisato stops them (E123–129, 299–309, 436–439, 464–465).
+- **Ren.** Her evident delight at the prospect that a school legend is true sits beside precise work on a short deadline. She wants practice to begin and Shiki called back even before a new choice is made (E292–300, 441–456).
+- **Who responds to the proposal.** When Natsumi repeats the idea of an inconspicuous center, Sumire asks what that means. Kinako sees the appeal. It is Ren who echoes the color in a question (E473–478, W58).
 
 ### Liella! / post-championship system @ S3E03
 
-- **Motivational transition:** championship victory no longer exhausts the group's horizon; nearby rivalry supplies developmental pressure and desire to create new appeal.
-- **Succession transition:** second-years assume center/composition/lyrics/costume responsibilities that materially define public output.
-- **Role architecture:** center remains institutionally meaningful but is decoupled from one dominant personality/leadership template.
-- **Performance result:** Shiki-centered configuration functions publicly without requiring Shiki to become visibility-seeking.
-- **Cross-group state:** ideas and competitive stimulation move between formations without organizational reunion.
-- **Confidence:** high.
+- **After victory.** Chisato gives voice to a fear about the loss of a goal, an experience of rivalry and a proposal to make something new. Others can take up that last aim without having shared all three experiences.
+- **Next cohort.** A second-year center and second-year responsibilities for music and costumes. Negotiations over lyrics and a further invitation to make a song. No final distribution of labor.
+- **Center.** Chisato sets aside a requirement for attracting people. That is enough to change the terms on which they invite Shiki a second time. There may still be a star to discover.
+- **Performance.** The difference survives a conspicuous launch. Shiki appears with Mei at her side. It is possible to accept such attention without having sought it.
+- **Between groups.** The eight perform publicly without Kanon. She and both partners see them. The trio cannot appear at this festival. The sequence suggests reciprocal stimulation most strongly where Chisato names it.
+- **Confidence.** High on the invitation, preparation and performance. No general rule established for choosing a center.
 
 ### Compact S3E03 endpoint
 
-> **S3E03 makes succession concrete by changing Liella!'s internal role architecture rather than finding a Kanon substitute. Chisato remains self-conscious about Kanon's leadership but demonstrates independent successor capacity by redesigning center around Shiki; Mei makes the redesign executable through distributed support and co-authorship; the second-years become creative producers; Kanon's pluralist language crosses the organizational boundary as an idea rather than a command; and rivalry begins to function reciprocally after championship. Shiki's successful center state is therefore a relationally scaffolded new role, not a personality transplant.**
+> **To make Liella! new, Chisato first chooses a person, then changes what she is asking of her.** Mei brings the offer into the lab and Shiki responds with a hand. The spoken answer comes to Chisato’s call to practice. Shiki still needs someone beside her after the live. Margarete, watching from the crowd, calls for practice again.
 
 ---
 
