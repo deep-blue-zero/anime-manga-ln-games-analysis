@@ -37,7 +37,7 @@ class SnapshotValidationTests(unittest.TestCase):
 
     def test_baseline_pins_parity_and_manifest(self):
         result = validator.validate_snapshot(ROOT, javascript=False)
-        self.assertEqual(result["subjects"], 117)
+        self.assertEqual(result["subjects"], validator.EXPECTED_ROWS)
         self.assertEqual(result["unit_counts"], validator.COUNTS)
 
     def test_original_csv_bytes_are_recoverable(self):
@@ -59,7 +59,7 @@ class SnapshotValidationTests(unittest.TestCase):
         rows[1]["Character"] = rows[0]["Character"]
         with self.assertRaisesRegex(validator.ValidationError, "Duplicate subjects"):
             validator.load_csv(self.csv_bytes(rows))
-        with self.assertRaisesRegex(validator.ValidationError, "Expected 117"):
+        with self.assertRaisesRegex(validator.ValidationError, f"Expected {validator.EXPECTED_ROWS}"):
             validator.load_csv(self.csv_bytes(self.rows + [self.rows[0]]))
 
     def test_derived_fields_and_unit_counts(self):

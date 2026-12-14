@@ -3604,25 +3604,27 @@ For the seven bounded passages below use the 48 kHz archive, arithmetic mean of 
 
 ## S3E05 voice updates — future avoidance, epistemic commitment, two Wien huffs, and Mengmeng orchestration
 
+**S3E05 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E05_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e05-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e05-musical-dramaturgy). E counts events in corrected Japanese, B numbers the adjusted NHK E intervals. The Japanese text in the picture during the sisters’ exchange has neither kind of number.
+
 ### Tang Keke
 
 #### Temporally bounded dream formulation
 
-- `可可の夢は 高校３年間を / 精いっぱい スクールアイドルとして過ごすことです` is explicit about duration as well as domain.
+- `可可の夢は 高校３年間を スクールアイドルとしてやりきることデス` (E118–119). Keep the finish in やりきる and the duration in 高校３年間. The older quotation at O L87 and L290 substitutes a different predicate. Keke refers to herself by name. `怠っていません` (E130) and `分かりません` (E159) are perfectly ordinary polite forms among those emphatic `デス` endings. E148–156 spans six time groups and includes three main polite endings, with no katakana デス. She continues to refer to herself by name. The べき forms are part of the advice she reports.
 - **Model implication:** do not automatically write post-graduation professional-idol ambition into Keke's S3E05 voice. Her directly owned dream is the high-school period.
 
 #### Presentist conviction
 
 - `可可は とにかく 今を一番大事にしたい`.
 - `今のために 生きてるんデス`.
-- These are generalized declaratives rather than flustered evasions; present-focus is an articulated value position.
+- Listen to the two lengths of insistence before the defense of study. She can put a position firmly and still falter at `でも`.
 
 #### Unshielded uncertainty / meta-avoidance
 
 - `正直 分かりません` provides direct uncertainty without theatrical cover.
 - `ほんとに 今は スクールアイドル活動以外 考えられない`.
-- `考えたくないって思ってしまうんデス` explicitly identifies her own avoidance.
-- **Model rule:** Keke can recognize a defensive/avoidant process while still being unable to stop it immediately.
+- `考えたくないって思ってしまうんデス` reports a thought she finds herself having. Move from inability to reluctance without treating either as the whole account.
+- At E163–166 the force changes again. She shares both the urgency of `いよいよ` and the plural `可可たち` with Kanon. There is no need to invent an answer to get this far.
 
 #### Family-evaluation anticipation
 
@@ -3631,9 +3633,9 @@ For the seven bounded passages below use the 48 kHz archive, arithmetic mean of 
 
 #### Chinese-language performance
 
-- Primary Japanese subtitle track marks the performance `(中国語)` without a Chinese transcription.
+- E615, E617, E620 and E621 give the language. F1215–1216 credit Keke. Listen for space around the early phrases, a quickening of syllables over a filling accompaniment, then the longer, more exposed end.
 - Full English ASS supplies a comparison-layer lyric translation under `HoshikuzuCruisingEnglish`.
-- **Do not invent Chinese wording/phonetics** from the translation layer; safely model only the fact that Keke can sustain a solo Chinese-language performance.
+- She carries a performance in Chinese. In the spoken Chinese exchange after E627 four Japanese inscriptions translate three turns. From a high projected apology through gentler reassurance to the much lower chiding address translated as `もう お姉ちゃんってば`. Mengmeng wanted to entertain the friends and thought an ordinary welcome boring. Keke’s `普通でよかったのに` (F1064) objects to the method. She returns to public explanation in Japanese including `ありますデス` about her sister’s liking for tricks. No verbatim lyric, assigned dialect or career declaration follows.
 
 ### Shibuya Kanon
 
@@ -3641,76 +3643,76 @@ For the seven bounded passages below use the 48 kHz archive, arithmetic mean of 
 
 - `聞いてるよ。`
 - `言える範囲でかまわないから。`
-- This is a mature intimate-support construction: presence plus bounded permission rather than immediate advice or demand for full disclosure.
+- Hear these after Keke’s `でも`. Earlier Kanon offers a possible completion of `だから` as a question. Afterward a bright `すごいじゃない！` precedes a smaller `嫌？`. She makes her valuation audible even when she leaves room to decline.
 
-#### Accepted route / lagging affect
+#### Lag behind an expected departure
 
 - After Wien says the Vienna study route is decided, Kanon says `頭が 全然 追いつかなくって` and that she needs to switch emotional gears.
-- **Model implication:** Kanon's uncertainty language can concern adaptation to an accepted decision rather than reversal of the decision itself.
+- Delay in adapting to an expected choice remains compatible with that choice. No new confirmation by an institution or explicit reversal here.
 
 #### Fair-rivalry principle
 
 - `確かに 私たちは 今 別のグループ` preserves the organizational fact before she invokes common Yuigaoka identity.
-- `相手が困っている時に 差を広げて / それで勝っても 全然うれしくないよ` is unusually direct value language about legitimate competition.
+- `それで勝っても 全然うれしくないよ` puts the answer in terms of pleasure in winning. Distinguish the earlier alarm, insistence they must all go, patient explanation and sudden cheerful packing assignment. Her close reply about the enemy at E182 sounds quite different from Chisato’s thin laugh and her double apology on the tablet.
 
 ### Onitsuka Tomari
 
 #### Commitment parsing remains explicit
 
-- `「ラブライブ！」出場という目的に コミットする理由は 私にはありません` separates terminal-goal endorsement from current participation.
+- At E205–206 `コミットする理由は 私にはありません` attaches the refusal to the specific aim of entering Love Live!. Compare the ready `アグリーです` on where to cool off at E238.
 - `休む理由もありませんので` preserves necessity/reason framing.
-- `姉者の気持ちを確かめるには / 私も 本気で挑むしかないというだけです` converts serious effort into epistemic necessity rather than enthusiasm.
-- **Simulation rule:** even substantial participation should remain linguistically rationalized through evidence/necessity until later text establishes genuine value-language change.
+- She gives a reason of her own. A lower hesitant sound becomes a firm, higher one. The formal leave-taking has its own pitched punctuation. To check how her sister feels, she too must make a serious attempt (E213–215). She owes this explanation to neither a demand by Kanon nor a shared desire to enter.
+- The interval after `ただ`, the fresh start at `私も` and the quick formal leave-taking all matter. Keep the limitation `というだけです` on this disclosure without making it a rule for every conversation. `アグリーです` on cooling off and `楽しみにしています` about another conversation show a positive interest in her own right.
 
 #### Emerging low-stakes teammate sociality
 
 - Asks Wien to tell her about other countries sometime and says `楽しみにしています`.
-- This provides a small anticipatory-positive mode that should not be erased by overmodeling Tomari as purely clinical.
+- She was already able to ask for a grade with an unadorned `マルガレーテ` and a polite predicate at E81. The weight on `いつか` and her later anticipation carry interest easily in a polite register. Her dry question about Sumire’s clothes at E378 meets a matter-of-fact answer from Kanon. The すみれちゃん is heard before the E379 display. Her `同感です` later completes a different exchange with Sumire herself at E430–431. In the lane she can stumble over the very start of the suggestion to withdraw, い… 一旦 (E499).
 
 ### Wien Margarete
 
-#### `フン！` instance 1 — competence/status face repair
+#### `フン！` instance 1 — a possible defense after comparison
 
 - Time: ~00:02:56.45–00:02:58.38.
 - Japanese: `フン！`
 - English: `Hmph!`
-- Context: academic comparison / face-saving after Tomari's stronger apparent performance.
-- Pragmatic function: **embarrassed competence/status repair; pride-preserving face defense.**
+- E76–86, F219 and F225. The hundred belongs to Tomari. Margarete offers syllable-separated insistence on using her left hand in place of saying ninety aloud.
+- Face defense fits both the rapid production of excuses and the abrupt end to that effort. Allow annoyance as well.
 
-#### `フン！` instance 2 — rivalry-ethic disagreement
+#### `フン！` instance 2 — a prelude to a rebuke
 
 - Time: ~00:10:47.15–00:10:50.56.
 - Japanese: `フン！ あんたは お人よしがすぎるのよ！`
-- English comparison translates the proposition but omits the `Hmph` marker.
-- Pragmatic function: **skeptical dismissal and pride-preserving disagreement with Kanon's prosocial rivalry norm.**
+- Both English streams include `Hmph.` in a separate cue at 647.04–648.15. Search beyond the proposition when counting a marker.
+- `あなた` at E296 and again at E302 with the warning in between. Listen for Kanon’s two little noises before the second address and her fuller answer after it. At E302–303 `じゃないんだからね` makes membership a premise for conduct. A small startled sound as Kanon commits to the trip, printed へっ at E317. The initial aspiration is hard to separate. The second huff at E336 leads through `あんた` into a rebuke for kindness taken too far. Compare the further objection about being pushed at E341.
 
 #### Longitudinal huff rule through S3E05
 
-- S2E11: two established functions.
-- S3E02: one rule-trapped pride-preserving objection.
-- S3E03: none.
-- S3E04: none.
-- S3E05: two explicit functions above.
+- S2E11 E107, E234, E322. Three written occasions, including the one at the phone.
+- S3E02 E31 at the notice. Satisfaction and objection both possible. Set the longer E172, the earlier café case in S2E03 and uncertain laugh-adjacent sounds apart.
+- S3E03 adds no occurrence to this written comparison.
+- S3E04 adds none by that test.
+- S3E05 E86 and E336 bring this particular comparison to six occasions. The cue durations are not measurements of breaths.
 
 **Current model:** `フン！` is a context-conditioned regulator around pride, face, reluctant concession, or sharp disagreement. It is not mandatory punctuation and must not be inserted into arbitrary Wien lines.
 
 #### International-experience statement
 
 - Says she has traveled to many countries since childhood.
-- With Tomari, answers `ええ いいわよ` to a future request to hear more. This gives a straightforward cooperative low-stakes mode distinct from confrontation.
+- With Tomari, `ええ いいわよ` answers a request to hear more. There is a gentle laugh before the suggestion of enjoying this view first. Separate the closer little laugh at E576, probably from Natsumi. Compare the exam scene where Tomari can give a formal answer as dry as Margarete’s is loud.
 
 ### Tang Mengmeng
 
 #### Polite theatrical-host mode
 
-- Can sustain elaborate polite phrasing while presenting herself as a guide who already knows the group and has deliberately structured their Shanghai experience.
+- A short greeting in Chinese, Japanese invitation and a playful `まさか まさか`. She can decline to supply a name in an elaborate register of welcome, count her guests aloud and finally call Kanon by name.
 - Her language supports a socially confident organizer/host mode rather than a shy family-introduction mode.
 
 #### Abrupt direct plea
 
-- At the goal reveal: `お願い。 可可ちゃんを 助けて！`
-- The utterance sharply compresses the elaborate staging into a direct request.
-- **Model implication:** Mengmeng's performative/polite orchestration can coexist with simple high-stakes directness once she exposes the actual ask.
+- At the plea, `お願い。 可可ちゃんを 助けて！`
+- She uses formal language even to ask for participation in the festival. `お願い` resets the address. The appeal to help is stronger and shorter still. `ちゃん` stays. This is a new way of speaking to her public, after we have also heard her speak to her sister.
+- She has asked them to take part and named Keke as the person to help. Kanon’s mouth moves as she repeats the verb and demands an explanation over the approaching ending music. What that help means is still unspecified.
 
 #### Playful withholding
 
@@ -3724,27 +3726,36 @@ For the seven bounded passages below use the 48 kHz archive, arithmetic mean of 
 - `上海に来たからこそ「Liella!」の新しい一面を...`
 - `バズりますの～！`
 - Media/virality language remains available even after S3E04's accepted-risk dream disclosure.
-- **Simulation implication:** growth does not delete the flamboyant optimization/content vocabulary.
+- Keep the wrong-answer noise she supplies for her quiz and the long rise on the projected hit. Compare the drop to `現実はオニですの` by the pool and the urgent call to look when she spots the venue.
+
+### Address and reply @ S3E05
+
+- Sumire goes from a high denial to a small, measured conjecture about plans. She can call out the rescue, challenge the very suggestion of waiting and press the guide with a question beginning もしかして. A quieter question from her in the noisy confrontation is 一体 何者…？ at E611. Compare the two sizes of the same ギャラクシー on arrival and at the venue. In the response to Kanon’s composure, Sumire in profile speaks before Tomari (B275). Do not credit Margarete with another simultaneous sound on the evidence of her resting pose.
+- Chisato’s high laugh on the tablet overlaps Kanon’s protest at E181–182. Her いよいよ over paper, her attempt to end the café meeting for the day and her accelerating まる at the tower make three different kinds of time audible. Kinako’s pleas keep trying to get in. Chisato can ask quite directly how someone sent a message as Keke (E589–590). At the sight of the venue she sounds surprised they have been asked (E664), after Shiki questions the occasion.
+- Ren uses a full sentence about her own lack of study in reply to a pitch for video and a formal 失礼ですが to ask who the guide is. The first can be funny without being sarcastic. The break before それ when she asks Shiki about the device is its own expression of puzzlement.
+- Mei lowers her voice to warn Kanon and can turn abruptly loud under Shiki’s quiet praise. Kinako can call out a dubious denial in her usual register, then turn the same ending into an appeal to give Keke back. Her earlier ありゃ (E29) already shows how fast her voice can come down from a cry of triumph. Hear Shiki’s deception charge and Mei’s rougher outburst separately, then the respect in Mei’s question about the tickets (E640–641). E539–546, 561–564, 602–604.
 
 ### Acoustic/formal S3E05 notes
 
-- Keke future disclosure ~03:49–05:34: median mixed-track ~**−33.51 dBFS**, p10 ~**−61.24 dBFS**; unusually sparse low-level structure among main dialogue blocks.
-- cross-group solidarity ~09:44–10:54: median ~**−28.66 dBFS**.
-- Keke Chinese solo ~19:34–20:16: median ~**−26.84 dBFS**.
+- The next three figures use the mid channel of the complete audio archive, equal weights before squaring. For method and source comparison see the [S3E05 level table](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e05-source-note). E112–166, 228.93–333.94 s, **−33.51 dBFS** median with p10 **−61.24**. A sparse lower tail in the full mix.
+- The travel decision, 583.81–654.06 s, gives **−28.66 dBFS** median. Neither figure measures a speaker in isolation.
+- The sung window 1174.82–1216.19 s gives a median near **−26.84 dBFS**. The instrumental release and change in the light extend past that window.
 - Treat as mixed-track AM/formal evidence only; do not infer actor intention/timbre from values.
 
 ---
 
-## S3E06 voice updates — Keke repayment/foreclosure language, Kanon contradiction challenge, and Wien huff expansion
+## S3E06 voice updates — Keke on repayment and endings, Kanon’s challenge and Wien’s short replies
+
+**S3E06 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E06_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e06-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e06-musical-dramaturgy). E numbers corrected Japanese events, B the episode-adjusted broadcast. F numbers pictures. Japanese printed over Chinese dialogue is translation. It supplies words that neither E nor B includes.
 
 ### Tang Keke
 
 #### Gratitude / repayment register
 
 - `大学に行けば お父さんもお母さんも安心する` frames education through parental reassurance rather than only self-interest.
-- `両親への恩返しにもなる` introduces explicit debt/reciprocity vocabulary.
+- `両親への恩返しにもなる` explicitly includes something she can give back. No terms of an agreement.
 - `日本に送り出してくれた親に / 進路は もうちょっと待ってなんて 言えません` turns prior permission into a constraint Keke applies to herself.
-- **Model implication:** Keke can become unusually formal/moralized about her own future when gratitude is active; do not reduce the Beijing route to external command.
+- **Delivery.** The higher lift in telling Kanon about the support she has received gives way to more space around her reasons. 進学しようと思っています takes a clear はい when Kanon supplies Beijing (E169–175). Listen for にも, one more thing further study would do. The lower だから進学 at E181 sounds like Kanon taking up Keke’s conclusion. Keke resumes within the same event. Her gratitude and the educational option both deserve to be taken seriously.
 
 #### Temporal-foreclosure register
 
@@ -3752,31 +3763,31 @@ For the seven bounded passages below use the 48 kHz archive, arithmetic mean of 
 - `もうすぐ終わるんです`
 - `今年が 最後デスから！`
 
-These are stronger than ordinary uncertainty. They rhetorically close the current identity epoch.
+Those short sentences put an edge on time. Her projection rises as she describes what her family will see, through the emphatic last year (E188–190). The spellings at E122,126,130,159–166 give reasons for caution. A sustained passage of mostly ordinary politeness around repayment is a local change. A marked ending also belongs in pleasure. The disagreement has both デス and んです. No simple sequence from disguise to truth.
 
 #### Decision-ownership defense
 
 - To Sumire: `自分で決めたことデス。ほっといてクダサイ。`
 - To Kanon: `もう 決めたんデス！`
 - Escalation: `うるさいデス！ / かのんなら 分かってくれると思ってたのに…`.
-- **Pragmatic function:** protect declared choice from relational re-opening; the directness rises because trusted people are challenging a decision Keke wants treated as settled.
+- **Sequence.** A lowered request for privacy and short, much sharper insistence to Sumire. The accusation by Kanon draws a cry, the broken expectation of understanding and a conspicuous space before the old words return. Her デス survives even in protest. The protest is already out when she recognizes the question (E220–224,240–246).
 
-#### Chinese public declaration — evidence-boundary note
+#### Speaking from the stage in Chinese
 
-The governing Japanese SRT marks the relevant post-performance speech as `(中国語)`. The English comparison translates Keke as stating continued-stage desire, school-idol transformation of her world, and asking her parents to keep watching her move forward. These meanings are usable as **translated Chinese evidence**, not as Japanese lexical/voice evidence.
+The SRT gives fragments, breaths and responses around the speeches. For the actual turns use the Japanese track with the picture. The audible Mandarin credits help from friends where F1032 stresses effort in getting here. At F1040–1042 the visible Japanese calls everyone here treasure. The Mandarin gives them a direct expression of love. At F1203 the translation gives a wish and at F1225 a forward assertion. At the change in the intervening account, listen for her world in the spoken line and herself in the Japanese. Hear four uses of her name counting the broken start at E339. One specifies whose world changed. Hear loss where F1216 reads ending. Listen also for the renewed start after Mengmeng’s turn to the parents. 我要 gives the resolve a voice and the following question asks for continued witnessing. In that question 我 is the person being watched. The exact work done by a name or pronoun matters more than the count. Mark the caption as a translation whenever quoting it.
 
 #### Exact Japanese closing state
 
-- `可可は… 今 一番幸せデスよ` preserves a familiar direct first-name self-reference + stylized `デス` while shifting `今` from defensive present-boundedness toward positive current-state ownership after future continuity has reopened.
+- She needs two starts in Japanese (E345,347). After a remarkable break in the picture of the audience at F1238–1243, piano notes and images of running, performing, helping and joining hands separate the two starts. How much of this closer voice reaches the public is uncertain. 可可は… 今 一番幸せデスよ gives the value of now back in the familiar first-name form. Kanon names what they did here, Keke answers. A great projected thanks goes out around 1327 in Keke’s voice and another, probably hers too, follows over the city view (E352).
 
 ### Shibuya Kanon
 
 #### Direct contradiction-challenge mode
 
 - `可可ちゃん 自分に うそついてるよ！` is substantially stronger than S3E05's permission-based listener mode.
-- Kanon legitimizes the challenge by quoting/returning Keke's earlier principle: `好きなことを 頑張ることに おしまいなんてあるの？`
+- Kanon answers the injury she has just heard with a question she learned from Keke. The audible gap and the bare quality of the question before the fuller sound matter as much as its status as precedent (E243–247). Compare S1E01 C201–205. Kanon changes あるんデスカ to あるの.
 - `私の宝物にしている言葉` marks received language as identity-forming memory rather than disposable reassurance.
-- **Simulation constraint:** use this mode only when Kanon possesses strong historical evidence; do not generalize to routine disagreement.
+- **Constraint.** Kanon exposes her own attachment in 私…見たくない. A close friend can still object to being known this way. Earlier Kanon uses 私でよかったら, offers reassurance, reciprocates affection and tries an unfinished suggestion about the parents’ views. In E260 she offers to wait without saying exactly what for. Compare E182, Keke’s sense of what she cannot ask of her parents.
 
 #### Renewed future declaration
 
@@ -3789,76 +3800,87 @@ The governing Japanese SRT marks the relevant post-performance speech as `(中�
 - `私 やる。`
 - `可可ちゃんが 一番 祝福される状況を 私が作る。`
 - `やろう！ 私たちに 今できること！`
-- When conceptual clarity turns into leadership, Kanon can compress into short action declarations and immediately recruit collaborators.
+- The declaration has company. Kanon asks Keke to stop crying, offers to wait (E259–260) and then turns to the others. The object of the wait is left unsaid. 私たち and 今 put her own undertaking in the hands of three.
 
 ### Heanna Sumire
 
 #### Ownership-respecting direct desire
 
-- `ま 可可がいいならいいけど` acknowledges Keke's authority condition.
+- Her earlier questioning and ふ〜ん make the apparently permissive 可可がいいならいいけど less final than a simple yes. Keke answers it forcefully.
 - Then emphatic self-positioning: `私は見たいわ！ / 可可が ステージに立ち続ける姿を！`
-- **Voice rule:** Sumire can support through strong first-person desire rather than softened reassurance; bluntness and respect for choice are compatible.
+- **Voice.** At E223 after about 2.55 s of low sound the onset of 私 is compressed enough to suggest あたし. Keep the written form. The object of 見たい waits across a reaction with music returning before the completion. The wish is heard a second time in Keke’s absence from the group (E223–226,233–234). SH6 in the Index supports reuse of her speech with the response cut out. A direct voice can remain at work even when the interlocutor has left.
 
 ### Wien Margarete
 
-#### S3E06 speaker-clear `フンッ` #1 — reluctant-investment rationalization
+#### Before giving a reason to stay
 
-- Time: ~13:46.495.
-- Japanese: `帰りますか？ フンッ それこそ…。`
+- E206 starts at 826.495 s with Tomari. The marker follows. Compare the English boundary near 827.72 s.
+- Japanese turn order, 帰りますか？ then フンッ それこそ…。 A short reaction shares E206, speaker uncertain.
 - English comparison: `Hmph. If I did…`
 - Followed by `上海まで来た意味 ないじゃない！`
-- Pragmatic function: pride-preserving rationalization when withdrawal would expose how invested she already is.
+- **Function.** W41, eyes down, clipped sound before それこそ. Strong for Wien. Prepares a reason for staying. What would be the point of coming? Leaving the show is enough for the exchange. A trip home is not specified.
 
-#### S3E06 speaker-clear `フンッ` #2 — caught-in-inconsistency face seal
+#### After Tomari quotes the enemy label
 
-- Time: ~13:55.201.
+- E209 starts at 835.201 s with the challenge. Compare the English marker near 837.34 s.
 - Tomari: `「『Liella!』は敵」では？`
 - Wien: `フンッ。`
 - English comparison: `Hmph.`
-- Pragmatic function: refuses to verbally reconcile `enemy` rhetoric with support behavior after being directly caught in the contradiction.
+- **Function.** After she can explain when she bought the lights, a clipped reply accompanies her lifted chin and closes off discussion of the apparent inconsistency.
 
-#### High-confidence attributed candidate ~04:00 — not in strict count
+#### Breakfast response at the end of E67
 
 - Japanese SRT cue: `だから 敵じゃないって！ もう！ フンッ。`
 - English separates `Like I said, they're not our enemy!` from `Hmph!`.
-- Turn-taking strongly favors Wien for the final marker, but the Japanese SRT does not speaker-label/split the cue.
-- **Taxonomy:** retain as high-confidence turn-attributed candidate; do not give it equal status with speaker-clear cases.
+- Kanon’s rejection and exasperation precede a very short, differently pitched release. E and the adjusted broadcast cue both group them. English has a separate response near 240.82 s. Turn and timing favor Wien.
+- **Attribution.** Wien’s chin tips up and lips press at about 240.9 after Kanon’s objection. Spoon still in hand (W26, retortM). Keep this one probable. The later two have clearer response contexts. No separate speaker name in the short written marker.
 
-#### Strict longitudinal huff rule through S3E06
+#### Longitudinal huff comparison through S3E06
 
-- S2E11: **2** speaker-established instances.
-- S3E02: **1** speaker-established instance.
-- S3E03: **0**.
-- S3E04: **0**.
-- S3E05: **2** speaker-established instances.
-- S3E06: **2** new speaker-clear instances + **1** high-confidence attributed candidate.
-- **Strict definitive total: 7.**
+- S2E11 has three written cases in this comparison. E107, E234 and E322. The middle one belongs to the phone exchange. The subtotal of two in the historical S3E06 section misses one.
+- S3E02 adds one at E31. Keep the longer E172 separate, along with uncertain extra sounds and the earlier visually supported S2E03 E334.
+- S3E03 adds none by this test.
+- S3E04 adds none by this test.
+- S3E05 adds two at E86 and E336. This brings the subtotal to six.
+- S3E06 has three relevant written occasions. E67, E206 and E209 each include someone else’s words. See the three speaker tests above.
+- **Nine entries in the written comparison.** O’s strict seven belongs to the history of a different count. Text, picture turn and acoustic attribution must each be tested before a marker is treated as Margarete’s.
 
-The function set now includes grudging engagement, defensive dismissal, rule-trapped objection, status repair, skeptical disagreement, reluctant-investment rationalization, and caught-in-inconsistency face sealing. The marker remains context-conditioned pride/face regulation, not mandatory punctuation.
+Separate Wien’s movement sounds at the buffet, the two bites (probably Tomari E70 and Wien E75), and Sumire’s longer responses E113 and E221. An objection, an assertion of pride and a reluctance to explain can all take this short form. It need not appear every time Wien disagrees.
 
 ### Onitsuka Tomari
 
 - `私の目的は 変わりません` is concise goal-continuity language.
 - `姉者の発言が本気かどうか それを この目で確認したいだけです` keeps the first-person verification register intact.
 - No new lexical concession equivalent to `価値がある` appears.
-- **Model implication:** cooperative action should not be simulated as warmer/value-converted speech unless later evidence supplies it.
+- **Range.** She has room for a polite suggestion at the end of practice, an アグリー with mouth movement around 537.1–537.7, a dry さすが同居人 and a quotation that asks Wien to account for herself (E136–146,209). The three can thank an audience together without a new verdict on the competition. The reference お姉様 in E64–65 belongs to the invitation from Mengmeng. 姉者 in E73 names Tomari’s relation to Natsumi.
 
 ### Tang Mengmeng
 
 - `両親に見てもらいたいからです` presents the intervention in simple causal language after the elaborate S3E05 logistics.
 - `可可ちゃんは これからも 歌の道を突き進むのです` is confident future assertion on Keke's behalf.
-- **Voice/agency caution:** supportive content and declarative certainty coexist; Mengmeng may speak as if the desired creative route is already decided even when Keke has not publicly finalized it.
+- **Range.** Declarative certainty gives way to a call after Keke and a report to Kanon visibly and audibly short of breath. Listen also for the quieter sister through a barrier in the earlier conversation about Japan. Use Japanese picture text for that exchange. With the door open this time, a bright greeting, a wait when Keke calls her back and a response to a promise about today instead of a further confidence. At E338 the reaction is marked. At E340 the quiet name fits her moving mouth better than the small opening her mother holds. Mother remains possible. E341 and the question on the picture are to both parents. The louder call over the crowd at E335 is open.
 
 ### Arashi Chisato
 
 - `今日だけ 特別！` explicitly marks exception design.
 - `かのんちゃんと一緒に ライブしない？` invites rather than commands.
-- Final escalation: `最高の瞬間を！ / 結ヶ丘のスクールアイドル全員で！`
-- **Voice rule:** Chisato can turn a practical exception into high-order group framing while keeping the invitation relational and context-specific.
+- Chisato asks the group, then addresses Kanon in person. Listen for her phrase about the best moment at E298, the changed voice naming the whole school (E299, Sumire articulating beside Ren), then Sumire’s turn toward Keke and the call likely hers at E300.
+- **Voice.** A caught laugh and the very fact that they are in Shanghai answer a concern about rivalry without disputing it. The words of an invitation become a physical approach to Kanon.
+
+### Smaller turns
+
+- **Keke.** The need to work now trails off, twice around school and again on the older girl’s visit to the display. Compare audible Chinese and 今 頑張らないと in the picture. The schoolmate’s speech recurs over the sleeping figure, leaving out Keke’s answer. The later first-name self-reference is not peculiar to childishness. She can use it for tea, gratitude and her declaration of present happiness. After an English endorsement and a bright prediction of family pleasure, the small intake before her agreement matters (E121–124).
+- **Wien.** Several soft, accelerating sounds for her movement down the buffet lead to a high catch at curry. Compare the long-suffering reply when Kanon theorizes about salad. At E144–145 the bare かのん and 可可先輩 share one explanation of a housemate’s concern. They are references in an exchange with Tomari. At the festival ワオ, a complaint and a promise of more to see all fit the same visit.
+- **Ren and Chisato.** Listen for Ren’s sequence from now everyone is here through a question, to a decision and invitation to give it everything. Chisato speaks of what they want and eventually asks Kanon herself to sing with them. Ren is likelier on the brief E292 ええ, then Mei comes in hard on 待て待て.
+- **Kinako and Natsumi.** A homecoming and an international debut are two ways of saying why this is a big deal. At the wings Kinako reads the rising excitement and Natsumi wants to go next (E120,127,287–288).
+- **Mei and Shiki.** The blunt question about what success in Shanghai would do for Keke precedes emphatic endorsement. Shiki gives a quiet word of appreciation to the city. Her short English endorsement shares its written interval with Sumire’s shift to family (E121).
+- **Channel split.** Classroom and public speech, talk between sisters and a word of thanks all sound on the Japanese track. Much of that speech never reaches the corrected text or the aligned broadcast sidecar. A difference between the Chinese in the home and in the public address is quite audible. G’s identification of Shanghai family speech remains attributed where particular words or an accent are uncertain. Do not give written Japanese inflection to spoken Chinese.
+- **Festival calls.** Kanon appears to lead the projected name at E272, with the arm rising in the central position. E283 names all three for the thanks, E284 sounds most like Kanon again, then E285 gives Wien the further pitch. The request at E276 sounds more distant over Keke at E277. She starts running before the crowd supplies the name at E282. Do not make the absence of a group label at E272 a solo test. Compare the narrower sound and Keke’s articulation at E305. A probable feature in the picture does not isolate a singer in the recording.
+- **Collective address.** The trio can give its own name after the limit on the invitation at breakfast (E62). At E299 Sumire invokes all the school’s idols, then eleven stand under the name Liella! (F1273–1274). The billing at F1346 retains two clusters. No renunciation of rivalry in those lines.
 
 ### S3E06 acoustic-form note
 
-100 ms mixed-track medians:
+100 ms medians in dBFS using the archive decoded to mono by FFmpeg. All eleven below reproduce to two decimals. Stereo and 20 ms checks are separate in the [evidence record](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e06-source-note).
 - Mengmeng explanation: **−26.16 dBFS**.
 - Keke origin/discovery: **−35.29 dBFS**.
 - Kanon–Keke tea/future disclosure: **−30.52 dBFS**.
@@ -3871,7 +3893,7 @@ The function set now includes grudging engagement, defensive dismissal, rule-tra
 - Keke public family declaration: **−28.45 dBFS**.
 - final happiness/thanks: **−31.93 dBFS**.
 
-Formal sequence only: private/paired future talk -> public intervention -> high-energy collective performance -> quieter direct family/future address. Do not infer timbre or actor intention from these values.
+The nominal end of the last range is the start of E352. Its last full block ends 60 ms earlier at 1332.107 s. The contrasts describe blocks of mixed sound. The three much shorter measurements near the huffs in the original episode have insufficiently specified bounds for direct replication.
 
 
 ---

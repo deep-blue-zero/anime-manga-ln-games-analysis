@@ -186,7 +186,7 @@ when the earlier reading was wrong about its own period.
 | From | To | Requires |
 | --- | --- | --- |
 | — | `CANDIDATE` | Eligible screening and a complete independent assessment |
-| `CANDIDATE` | `REVIEWED` | Recorded owner decision, `ROUTINE` phase, and the release that adds the row |
+| `CANDIDATE` | `REVIEWED` | `ROUTINE` phase and the release that adds the row, in the same PR. The owner's merge is the decision |
 | `CANDIDATE`, `REVIEWED`, `INHERITED` | `REASSESSMENT_REQUIRED` | An evidence review that found the change material |
 | `CANDIDATE` | `WITHDRAWN` | A stated reason |
 | Any live state | `SUPERSEDED` | A successor that is already `REVIEWED` |
