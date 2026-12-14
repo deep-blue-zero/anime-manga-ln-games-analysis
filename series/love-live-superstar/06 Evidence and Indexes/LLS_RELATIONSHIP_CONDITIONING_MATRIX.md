@@ -3333,24 +3333,26 @@ At F605 a passerby appears as Natsumi cries for help. Similar braids reappear by
 
 ## S3E07 directional updates -- cohesion without merger and rivalry as relational evidence
 
+**S3E07 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E07_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e07-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e07-musical-dramaturgy). Who can approach whom depends on who is asking and where the conversation takes place.
+
 ### Kanon -> Wien @ S3E07
 
-- **State:** co-member/rival partner whose competitive purpose Kanon now knows accurately.
+- **State.** Kanon knows enough of a recurring competitive aim to anticipate Wien’s formula. Her own view is harder to elicit (E221–227).
 - **Behavior:** completes Wien's goal (`Liella!` defeat + Love Live victory) without mocking or trying to dissolve it; invites her into domestic communication; later treats the goal as one legitimate component of TomaKanoTe's shared action.
 - **Boundary:** Kanon does not demand that Wien stop calling Liella! an enemy before accepting her as a teammate.
 - **Confidence:** high.
 
 ### Wien -> Kanon @ S3E07
 
-- **State:** competitive partner who is increasingly accurately known by Kanon.
-- **Behavior:** pride-sealed `フン！` when Kanon completes her goal; accepts sleepover with `別にいいけど`; participates in personal conversation; later agrees to full-force challenge.
+- **State.** She can hear her own goal stated by Kanon before she can elicit what Kanon thinks about it.
+- **Behavior.** A knock interrupts the replay. Wien puts her phone away before admitting Kanon. Nothing shows Kanon seeing the phone. Searching for a book for her father, Kanon finishes Wien’s sentence. A small sound follows. Wien calls her back, asks her view and agrees to a sleepover. Their walk brings up the earlier competition. Later Wien answers concern about the cost to Kanon with a proposal of her own (E211–238,349–352,392–397).
 - **Relational tension:** still uses enemy/softie language, but behavior shows trust and continued investment.
 - **Confidence:** high.
 
 ### Kanon -> Tomari @ S3E07
 
-- **State:** co-member whose analytical/verification project Kanon initially knows less intimately than Tomari's sister relation suggests.
-- **Behavior:** refuses to reduce Tomari to her usefulness; explicitly says Tomari's personal interests are important and that she wants to know her better; later validates her Natsumi-verification motive as serious.
+- **State.** Knows Tomari likes sweet potatoes before she knows about the jellyfish. A host can know some preferences while carrying mistaken expectations about others.
+- **Behavior.** Kanon makes most of the reach to touch the cup Tomari holds up. A small sound of surprise is compatible with the gesture. She also insists on learning what Tomari would rule irrelevant. Soon they can compare the streets they know and discuss an earlier contest. Kanon and Wien took part. Tomari has consulted the records (E285–288,303–306,329–332,342–352).
 - **Relational function:** person-knowledge becomes part of team building without requiring Tomari to adopt Kanon's school-idol values.
 - **Confidence:** high.
 
@@ -3358,8 +3360,8 @@ At F605 a passerby appears as Natsumi cries for help. Similar braids reappear by
 
 - **State:** skeptical junior who had suspected Kanon primarily formed the trio to make Liella! stronger.
 - **Revision:** explicitly states that she now sees Kanon was genuinely considering **their** feelings and goals.
-- **Behavior:** accepts communication, receives Kanon's personal curiosity, agrees to full-force contest, and co-authors a later proposal with Wien.
-- **Relationship transition:** **REVISE** instrumental-use suspicion -> evidence of trusted goal-respecting senior/teammate.
+- **Behavior.** Tomari presses for a purpose, offers a communication gloss and tries to rule out her own stories. Her later concern about Kanon trails off. She hears Wien’s suggestion and helps bring it to Kanon (E288–297,329–332,387–406). She takes up the second clause with its missing predicate still missing (E410).
+- **Relationship transition.** Tomari now recognizes care directed to the two of them. This revises her own account and leaves room for a second aim of helping Liella! grow. We have no independent history of what the younger pair were told. Their concern leaves the precise risk to Kanon open.
 - **Confidence:** high.
 
 ### Tomari -> Natsumi @ S3E07
@@ -3367,44 +3369,52 @@ At F605 a passerby appears as Natsumi cries for help. Similar braids reappear by
 - **State:** protective younger sister still skeptical about the durability of Natsumi's restored dream.
 - **Explicit distinction:** `私は 姉者を敵だと思っていません。`
 - **Concern:** does not want Natsumi to pursue a dream halfway and does not want to see her hurt again.
-- **Action:** nevertheless chooses a full-force representative contest as the way to test seriousness.
+- **Action.** She defers a conversation at the door. The cut to a performance picture with both sisters suggests another way she is attending to Natsumi (E208–211). The earlier address comes back with the thanks for liking Natsumi’s smile, without Tomari’s own reply there (S3E04 E407). She will risk a contest in pursuit of firsthand evidence. No outcome is specified as sufficient.
 - **Relational implication:** care is now compatible with exposing Natsumi's claim to consequential evidence instead of preemptively stopping it.
 - **Confidence:** high.
 
 ### Liella! -> Wien/Tomari @ S3E07
 
-- **State:** members genuinely want the Shanghai eleven-person possibility to continue.
-- **Behavior:** Shiki/others directly invite them and explain the expanded creative possibility of eleven.
-- **Response to refusal:** the refusals remain operative; no forced incorporation follows. Chisato explicitly urges patience and respect for their feelings.
+- **State.** The offer is genuine. A complete picture for Kinako, a new possibility for Mei and shared enjoyment for Shiki are distinguishable reasons for making it. No one person can securely be given the later rooftop wish at E246.
+- **Behavior.** Chisato’s news that Kanon is absent precedes Sumire’s instruction to recruit. Shiki voices the latter, missing between E121 and E122. Three press Natsumi to act despite her objection about kinship. Tomari guesses the question. Mei asks for a view, Kinako tests a change of heart, Shiki speaks of enjoyment and Mei makes both the argument for eleven and the appeal for belief (E121–188).
+- **Response.** Separate real pressure on the messenger from the absence of forced incorporation. Chisato later calls for patience (E239–249).
 - **Relational function:** desire for unity is real but not granted automatic authority over another member's goal.
 - **Confidence:** high.
 
 ### TomaKanoTe -> Liella! @ S3E07
 
-- **State:** from partly instrumental rival stimulus -> self-owned challenger.
+- **State.** The members take up the challenge for reasons of their own. The theory of a stimulus for Liella! belongs first to Tomari’s account of her earlier belief.
 - **Motives:** Wien seeks victory/recognition; Tomari seeks evidence of Natsumi's seriousness; Kanon treats both as legitimate.
 - **Behavior:** all three choose a full-strength confrontation; headmistress is informed that the planned showdown will proceed.
-- **Future clause:** `Liella!に勝って そして…` remains semantically incomplete at S3E07.
+- **Future clause.** Kanon’s first approval, Tomari’s relief and Kanon’s endorsement lead to her acknowledgment of both girls (E405–407). Tomari takes up Wien’s own words at E410. The formulation travels while the missing content stays between the three. All three can negotiate a name without agreeing on it. Kanon calls out トマカノーテ. Wien objects and Tomari denies disliking it (E411–414).
 - **Confidence:** high for contest; OPEN for post-victory plan.
 
 ### Headmistress -> Liella! / TomaKanoTe @ S3E07
 
 - **State:** institutional arbiter of one-school/one-entry scarcity.
 - **Action:** announces a school-festival representative-deciding contest next month; only the winning/selected group may enter Love Live!.
-- **Function:** creates a legitimate transparent route through scarcity rather than imposing merger or informal favoritism.
+- **Function.** Sets the terms before the students make their approach to the pair. Chisato answers twice while Kanon listens. Later both say yes. No evidence here of voting arrangements or the rules of judgment or what Kanon could do as an individual (E102–111,380–381).
 - **Outcome:** OPEN.
 - **Confidence:** high.
 
 ### Yuigaoka students -> the two groups @ S3E07
 
-- **State:** public audience has experienced the Shanghai eleven-person live and wants continuation.
-- **Evidence:** comments plus a visible wish plaque/ema `Liella!が11人になりますように`.
+- **State.** Students report seeing the recording. One describes tears. The headmistress later reports many hopes for eleven (E8–9,111).
+- **Evidence.** The visible request `Liella!が11人になりますように` at F1144 has no identified author here. Compare the eleven stars in F1141–1143. Neither membership nor an audience consensus follows.
 - **Boundary:** public preference is not a member vote, formal membership action, or evidence that merger is currently correct.
 - **Confidence:** high.
 
+### Additional directions at S3E07
+
+- **Wien and Tomari.** Wien identifies Shanghai in a movement like the one they made with Natsumi on the phone (F61). The account as mental practice can leave that association unspoken. Later each is placed by the cut with a screen showing a live (F613–615). Only Wien is shown with that device in the same view.
+- **Natsumi → Tomari.** The family tie is what makes her hesitate to approach in front of witnesses. The sister sees through the mission. The public approach elicits an answer. A quieter request at the door is deferred. The postponement gives no access to its eventual content (E127–145,208–211).
+- **Wien ↔ Tomari.** At the shrine Tomari leaves Wien’s answer hers to make and later offers time to change it. Natsumi’s smile belongs to Tomari’s explanation. Wien needs recognition by her own sister and others. Even after Tomari offers another chance to change her answer, Wien insists Liella! is the enemy. Tomari later denies that of her sister (E193–194,367). At home Tomari defends jellyfish and Wien recoils. Later, the brief response to Tomari’s theory at 1239.2 in E389 is likely Wien’s. It cannot prove she shared that view. Back at practice the two attend to the price of Kanon’s help and approach her together. Tomari repeats the unfinished phrase first spoken by Wien (E182–194,322–327,385–410).
+- **Aria ↔ Kanon.** A joke about being a humanities student gets a sharp relevance check. Both can notice a houseguest’s manner. Aria’s impression of the mature visitor gets an almost immediate counterexample among the books (E197–206,253–261). Aria’s thumb singles out the guest who has just spoken like a host. Kanon echoes Tomari’s stumbling attempts to name the missing volume while Wien has the answer (E259–271).
+- **Keke → Mei.** There is a social reward for sounding as excited as Keke thinks the occasion warrants (E65–66). No reason to treat the quieter replies as less invested. Shiki backs Kinako’s aim of another win in English and later hands back a condition in Japanese. In response to Kinako’s call for a cheer Sumire asks for a count (E76–91).
+
 ### S3E07 relational endpoint
 
-> **S3E07 makes rivalry a relationship-preserving form rather than the opposite of relationship. Shanghai gives all eleven proof that shared performance is possible, but Wien and Tomari still have goals that immediate merger would short-circuit. Kanon therefore builds person-knowledge before synthesis, accepts their different reasons, and turns them into one self-owned action: TomaKanoTe will face Liella! at full strength. Tomari no longer treats Kanon primarily as someone using the trio to improve Liella!, and her protective attachment to Natsumi now motivates an evidentiary contest rather than veto. The headmistress supplies a legitimate school-festival representation procedure, while public desire for eleven remains pressure rather than authority.**
+> **S3E07.** The same club that asks two people to come closer can press a third into doing the asking. The same rivals who refuse can notice a cost to Kanon and approach her together. Keep each direction distinct.
 
 
 ---

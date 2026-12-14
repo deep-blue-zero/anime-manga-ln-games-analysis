@@ -2987,12 +2987,14 @@ Keke asks her to act again as the obstacle she once resented. Ren sees no reason
 
 ## S3E07 boundary -- chosen rivalry, person-knowledge, and representative-contest procedure
 
+**S3E07 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E07_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e07-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e07-musical-dramaturgy). Several of the eight make a case for eleven. Three decide to challenge the eight. The next step is known to the three and withheld from the audience.
+
 ### Shibuya Kanon @ S3E07
 
 - **Starting organizational problem:** Shanghai demonstrated that all eleven Yuigaoka school idols can make a strong shared live, while the two formal groups still have incompatible immediate competitive positions.
-- **Response to merger refusal:** does **not** override Wien or Tomari after they reject immediate Liella! incorporation. Instead, creates a low-stakes sleepover explicitly because the three have shared a group and Shanghai trip without adequately learning about one another.
-- **Communication aim:** shifts from performance-instrumental communication to person-centered curiosity: `二人のこと もっと知りたくなって` and later treats knowing Tomari herself as `すっごく大事`.
-- **Shared-goal synthesis:** identifies that the Shanghai eleven-person performance worked because everyone temporarily moved toward one goal, then asks what equivalent goal can honestly contain the trio's different motives now.
+- **Contact.** Chisato reports Kanon’s absence for a leak. Sumire asks for recruits and Shiki reads out the message (F358,362). By E218 Kanon has heard of an invitation. Wien asks if she heard from Chisato and makes her own refusal clear. Tomari later asks whether the gathering has the same object. Kanon denies it (E116–122,195–207,218–220,292–296).
+- **Communication.** Kanon wants to know them, argues for talk as part of performing well and returns to personal curiosity just as Tomari would dismiss her own contribution (E296–306,329–331). On the street she still refers to Liella! with `私たち` as she remembers advancing against the person now beside her (E349–352).
+- **Shared goal.** Her account of eleven working together stresses that moment and a common aim. Her next proposal draws on how seriously the three already practice (E299–302,371–376).
 - **Night-walk conclusion:** treats Wien's desire to defeat Liella! and Tomari's desire to verify Natsumi's seriousness as both genuine; proposes that the trio confront Liella! at full strength rather than dissolving those motives into merger.
 - **Leadership revision:** **STRENGTHEN** evidence-conditioned, person-specific intervention; **REJECT** any general rule that Kanon responds to disagreement by forcing convergence. S3E07 shows communication before convergence and preserves member-specific motives.
 - **Vienna future:** no new logistical or institutional evidence. **PRESERVE** S3E06 renewed post-graduation Vienna intention; enactment remains OPEN.
@@ -3000,70 +3002,77 @@ Keke asks her to act again as the obstacle she once resented. Ren sees no reason
 
 ### Wien Margarete @ S3E07
 
-- **Competitive goal:** continues to state that she will defeat Liella! and win Love Live! so that she can be recognized by her sister/family-side audience; the recognition logic remains active.
-- **Shanghai aftereffect:** opening reflection and later interactions show the joint live mattered, but she immediately restores competitive distance when the second-years greet her familiarly.
+- **Recognition.** After the unfinished `それは` and Tomari’s refusal in E169, Wien has to start again. She names defeating Liella! and recognition by `お姉様たち` at the shrine. Kanon can supply the Love Live! victory part of the familiar goal when they talk at home (E183–185,221–223).
+- **Shanghai aftereffect.** She starts a greeting, identifies movement, rejects a much more familiar greeting and takes several tries to renew her vow. A recording shows Natsumi bringing her hand together with Tomari’s in a heart. Later, a cut between screens holds her pairing with Shiki (E10–26,211, F61,614–615).
 - **Merger answer:** rejects joining Liella! because Liella! remains the opponent she wants to defeat.
-- **Social permeability:** accepts the Kanon-house sleepover with pride-protective reluctance; supplies ordinary personal information (for example, not disliking hot food but being sensitive to heat) and remains engaged in the trio's domestic conversation.
-- **Goal-recognition state:** Kanon can now complete Wien's competitive goal accurately before Wien finishes stating it; Wien's `フン！` acts as pride-sealed acknowledgment rather than denial.
+- **At home.** At the knock Wien puts away a phone on which she has just seen herself with Shiki (F614–615,622). Asks what Kanon thinks of her answer. Agrees to have Tomari over. Takes a host’s part by apologizing for the size of the house. Reads the very volume Tomari seeks and warns about the state of the shelves (E225–238,252–253,259–271, F744). Wien has bought takoyaki before. Home preparation surprises her. She tries the hot drink again after it hurts and would like to try the sweet potatoes (E273–275,307–310,317,333–334).
+- **Being anticipated.** She makes a short sound after Kanon completes the formula. No verbal correction. Irritation at the interruption and recognition are compatible.
 - **Team endpoint:** after the night-walk discussion, answers Kanon's full-force challenge with `ええ。 望むところよ。` and later frames victory as `私たち３人で` defeating Liella!.
-- **Post-victory plan:** begins `そして…` but S3E07 does not reveal the completion. Exact plan remains **OPEN**.
-- **Voice-marker state:** four new definitive `フン！` instances. Strict definitive longitudinal total through S3E07 = **11**, plus the separately retained S3E06 high-confidence attributed candidate.
+- **Initiative.** A question about the cost to Kanon gets a reason to win and a private next step. Tomari agrees before Kanon is even present. Keep the missing terms open (E393–406).
+- **Repeated response.** E21,223,238,352 are four comparison cases. See Voice for the inherited baseline, different strengths of attribution and local functions. Withdraw the strict total.
 - **Transition:** **STRENGTHEN** rival investment, behavioral closeness, and authentic TomaKanoTe team ownership without value/goal homogenization.
 - **Confidence:** high.
 
 ### Onitsuka Tomari @ S3E07
 
 - **Merger answer:** `アグリーしかねます。` She explicitly refuses immediate Liella! merger.
-- **Reason:** her sole stated project remains testing whether Natsumi's restored dream and promise are serious: she wants to verify with her own eyes that Natsumi's commitment is not halfhearted.
-- **Protective-care revision:** explicitly says she does not regard Natsumi as an enemy and does not want to see her hurt again; nevertheless, she no longer uses that care as a veto. She accepts full-force competition as the evidence she needs.
+- **Reason.** She wants firsthand evidence of the seriousness of Natsumi’s new attempt. At refusal she names just this one purpose for her participation. The return to Natsumi’s promise preserves the risk of hurt while skipping Tomari’s earlier reply and the explicit discovery through school idols (compare S3E04 E405–412). She may also be concerned about what her decision costs Kanon (E169–182,385–394).
+- **Risk.** She wants to see for herself, denies that her sister is an enemy and accepts the full challenge. No test result or criterion is specified. Tomari cannot guarantee protection from another hurt (E179–182,367–369,374–378).
 - **Value state:** still no explicit statement that school-idol activity itself has `価値`. **PRESERVE** participation != value agreement.
-- **Private-person state:** sleepover reveals strong non-instrumental preferences: loves sweets but usually limits them for physique maintenance; strongly loves jellyfish and watches them before sleep; reacts intensely to a missing volume in an ordered reading sequence.
-- **Register plasticity:** low-threat personal-interest topics can break the usual analytic/formal restraint and produce emphatic affective speech. Do not generalize one missing-volume reaction into global compulsiveness.
-- **Kanon reappraisal:** revises her earlier suspicion that Kanon formed the trio primarily to make Liella! stronger. Concludes that Kanon genuinely considered the trio members' own feelings and goals.
-- **Team endpoint:** answers the full-force contest proposal with `アグリーです。`
+- **Private life.** Tomari has seen the records of last year’s competition and describes a much quieter town at this hour (E342–350). She loves sweets and normally limits them. She keeps jellyfish, watches them before sleep and protests at the suggestion they are unpleasant. The missing seventh volume of *エスプレッソ侍* produces a cry, an echo from Kanon and an urgent proposed trip to the bookshop even as Wien has it (E259–271,312–316,320–327, F744). The cut from her tank to the mint-rimmed screen suggests she is the first viewer (F613).
+- **Range.** The unguarded book cry, careful directives, quiet naming of a favorite creature and forceful polite defense do different work. Her decision to defer Natsumi’s request at the door and a small `先輩` at the table also belong here (E208–211,259–271,320–332).
+- **Kanon.** Tomari used to think in terms of what a rival group could do for Liella! She now credits specific concern for the pair, then raises a possible cost to Kanon (E385–393). Her first explanation may still describe part of the purpose. A small sound, probably from Wien, before `でも` cannot establish an earlier shared theory. The unfinished `には` leaves the cost unspecified.
+- **Agreement.** She assents to the full challenge and later to Wien’s private suggestion. The repeated formula can cover two distinguishable decisions (E378,397). She also takes up the words introducing the second part (E410).
 - **Transition:** **STRENGTHEN** protective care without veto; **STRENGTHEN** first-person evidence seeking; **PRESERVE** school-idol value skepticism.
 - **Confidence:** high.
 
 ### Arashi Chisato @ S3E07
 
-- **Eleven-person desire:** Liella!'s wish to sing as eleven after Shanghai is genuine.
+- **Eleven.** The other members make different cases for eleven (E91–100,121–126,164–168). Chisato hears a wish to get there eventually, asks the others to be patient and to consider how the two feel, then calls for practice. E246 has no secure individual attribution (E239–249).
 - **Boundary discipline:** when others expect Kanon to fix the separation, Chisato argues for `急がず焦らず` and for respecting Wien's and Tomari's feelings.
 - **Leadership implication:** **STRENGTHEN** S3E03-S3E06 role-plastic governance: a desired collective form does not justify erasing the reasons members are not ready for it.
 - **Confidence:** high.
 
 ### Tang Keke @ S3E07
 
-- **Current future state:** no new explicit implementation decision appears. S3E06's **continued stage/singing desire authored / education-profession route OPEN** state is preserved.
-- **Third-year temporal framing:** participates in the final-Love-Live framing and group championship objective without returning to `青春はここまで` self-foreclosure language.
+- **Future.** Retain the plan announced to her parents for university in Beijing and her pledge to stay onstage. The recap renews the latter with a request for witnesses (E1–7, F32,35,38). Neither arrangement nor career is settled here.
+- **Timing.** Keke asks for a response to the announcement. Mei gives her the one she wants. Ren speaks of a final contest, Natsumi explains composure, Kinako and Shiki want a repeat. Keke can hear a common aim in different answers (E56–79).
 - **Parents:** no new direct verbal approval/opposition/conditions are established in S3E07. Final family position remains OPEN.
 - **Mengmeng method:** not substantively revisited; Keke's evaluation of the secret-ticket/festival method remains OPEN.
 - **Transition:** **PRESERVE / OPEN**, avoiding false closure.
 - **Confidence:** high for negative evidence within the episode.
 
+### Liella! @ S3E07
+
+- **Shiki.** Answers Kinako’s championship appeal in English and puts the condition for eleven back to her. She tells the pair how much she enjoyed singing together. Her sincerity is compatible with directing the awkward business of putting Natsumi in front of them.
+- **Mei and Kinako.** The response Keke wants comes from Mei. Kinako tries to rally a group whose size she still has to establish. At the shrine they separately seek confirmation and ask whether something has changed. Mei contrasts what nine could do with the reach of eleven and wants the two to believe their sincerity even if both decline.
+- **Sumire and Ren.** Sumire insists on a count and sends a recruitment brief anyway. Ren can look calm and be excited about a final chance. The school has announced a contest. The judging method remains open.
+- **Natsumi.** Finishing an edit gives her a reason to shout. Her forward look concerns what follows entry. The sister she is supposed to persuade guesses the request before she can put it into words. Her private bid for talk is put off. Her response to the stakes of the announced contest remains open.
+
 ### TomaKanoTe @ S3E07
 
-- **Starting ambiguity:** could still be read as a temporary rival device created partly to stimulate Liella!.
+- **Earlier purpose.** Tomari’s hypothesis about providing a useful rival leaves something out. The earlier evidence for a benefit to both sides remains in play (S3E01, cues 576–590 and frame 1077).
 - **Internal differentiation:** Wien wants victory/recognition; Tomari wants decisive evidence of Natsumi's seriousness; Kanon wants each person's goal to be taken seriously while creating a shared team action.
 - **New shared objective:** all three explicitly accept confronting Liella! at full strength.
-- **Relational maturation:** sleepover and night walk move the trio from shared logistics toward mutual person-knowledge and explicit motive recognition.
-- **Kanon motive correction:** Tomari explicitly revises the instrumental reading of Kanon's group formation and recognizes genuine regard for the trio members' own feelings.
-- **Unrevealed second clause:** Wien/Tomari bring Kanon an important proposal and frame victory as `Liella!に勝って そして…`; S3E07 withholds the completion. Keep **OPEN**.
-- **Transition:** **STRENGTHEN** from strategically assembled rival unit to authentic team with differentiated motives aligned under one action.
+- **Before and after.** They could already work together. In the street sequence the stage, the sisters and the trio in training all appear on the architecture. What is available to us can exceed what a passerby knows (E348–376). The visit and walk make it possible to give that work a purpose all three will endorse in so many words.
+- **Cost.** Tomari wonders about what all this leaves Kanon with. Wien begins the private proposal in response. Their concern gives the trio business of its own without settling every reason for its formation.
+- **The further proposal.** E395–397 Wien begins and Tomari agrees. They approach Kanon jointly. Kanon approves. Tomari’s relief and Kanon’s further endorsement share E406. Then Tomari echoes the formulation including `そして` (E408–410). Exact terms OPEN.
+- **Transition.** STRENGTHEN evidence of joint purpose. Give the two younger members credit for initiating something together. Kanon need not have known their proposal in advance.
 - **Confidence:** high.
 
 ### Yuigaoka two-group system @ S3E07
 
-- **Public desire:** students visibly wish for an eleven-person Liella!, including an ema/plaque reading `Liella!が11人になりますように`; this is social desire, not decision authority.
+- **Reception.** Students report being moved by a recording. The headmistress reports wishes for eleven. One plaque with eleven stars asks for them. Different sources and no named author on that face (E8–9,111, F1141–1144).
 - **Institutional rule:** only one group from Yuigaoka may enter Love Live!.
 - **New procedure:** headmistress announces a school-festival **representative-deciding contest** next month; the losing group cannot enter Love Live!.
-- **Consent:** both sides choose to proceed with the contest.
+- **Sequence.** Kanon and Chisato hear the terms before recruitment. Chisato supplies both early replies (B-yes and B-second). They confirm the planned contest together after the night walk (E101–111,380–381). No ballot, judging method or ban on a personal return is established.
 - **Result:** winner remains OPEN at S3E07.
 - **Transition:** **RESOLVE PROCEDURE / PRESERVE RESULT OPEN**; **STRENGTHEN** institutionally zero-sum + relationally nonzero-sum model under real scarcity.
 - **Confidence:** high.
 
 ### Compact S3E07 endpoint
 
-> **S3E07 converts the Yuigaoka split from unresolved aftermath into chosen competitive structure. Liella!'s wish for eleven remains genuine, but Wien and Tomari reject immediate merger for different self-owned reasons. Kanon uses domestic conversation and shared-history reflection to transform TomaKanoTe from an instrumental rival into a team whose members' reasons can coexist inside one action: face Liella! at full strength. Tomari's protective concern now supports a test of Natsumi's seriousness rather than veto; Wien's recognition goal persists; the headmistress institutionalizes the conflict as a school-festival representative contest; and the exact post-victory `そして…` remains OPEN.**
+> **S3E07.** The school has scheduled a contest. Three choose to give it everything for different reasons. Two take the initiative on something more and the third agrees. Their terms, the result and the eventual place of all eleven remain open.
 
 
 ---
