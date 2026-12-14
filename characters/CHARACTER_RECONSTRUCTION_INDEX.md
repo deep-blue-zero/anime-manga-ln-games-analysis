@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 343; `STALE` 16; `SUPERSEDED` 56
+- Recorded totals: `CANDIDATE` 343; `STALE` 17; `SUPERSEDED` 57
 
 ## Namespaces
 
@@ -33,7 +33,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`cosmic-princess-kaguya`](reconstruction_index/cosmic-princess-kaguya.md) | 1 | 1 |
 | [`fx-fighter-kurumi-chan`](reconstruction_index/fx-fighter-kurumi-chan.md) | 8 | 9 |
 | [`genshin-impact`](reconstruction_index/genshin-impact.md) | 1 | 1 |
-| [`girls-band-cry`](reconstruction_index/girls-band-cry.md) | 1 | 1 |
+| [`girls-band-cry`](reconstruction_index/girls-band-cry.md) | 1 | 2 |
 | [`harmony`](reconstruction_index/harmony.md) | 1 | 1 |
 | [`idoly-pride`](reconstruction_index/idoly-pride.md) | 4 | 4 |
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
@@ -60,7 +60,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`shokugeki-no-soma`](reconstruction_index/shokugeki-no-soma.md) | 17 | 18 |
 | [`shuukura`](reconstruction_index/shuukura.md) | 1 | 3 |
 | [`silent-witch`](reconstruction_index/silent-witch.md) | 4 | 4 |
-| [`solo-leveling`](reconstruction_index/solo-leveling.md) | 3 | 4 |
+| [`solo-leveling`](reconstruction_index/solo-leveling.md) | 4 | 5 |
 | [`sound-euphonium`](reconstruction_index/sound-euphonium.md) | 1 | 1 |
 | [`the-idolmaster`](reconstruction_index/the-idolmaster.md) | 19 | 20 |
 | [`three-days-of-happiness`](reconstruction_index/three-days-of-happiness.md) | 5 | 5 |
@@ -136,7 +136,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `fx-fighter-kurumi-chan:yamashi-mebuki@manga` | [`fx-fighter-kurumi-chan-yamashi-mebuki-manga-v01-v10-monograph-20261125-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-yamashi-mebuki-manga-v01-v10-monograph-20261125-01) | `CANDIDATE` | `B` | `bf571a7d5d47cf845f6ead633eb41b568b6e9659` |
 | `fx-fighter-kurumi-chan:zenba-nana@manga` | [`fx-fighter-kurumi-chan-zenba-nana-manga-v01-v10-monograph-20261126-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-zenba-nana-manga-v01-v10-monograph-20261126-01) | `CANDIDATE` | `B` | `411012e3bd227ffc2d6771a5391e7193a0a16bab` |
 | `genshin-impact:furina@game` | [`genshin-impact-furina-game-furina-monograph-20261114-01`](reconstruction_index/genshin-impact.md#genshin-impact-furina-game-furina-monograph-20261114-01) | `CANDIDATE` | `B` | `cc2fc3f09157521688c863b1dfd65ef310d61dc4` |
-| `girls-band-cry:iseri-nina@television-anime` | [`girls-band-cry-iseri-nina-television-anime-v2-ledgers-20261122-01`](reconstruction_index/girls-band-cry.md#girls-band-cry-iseri-nina-television-anime-v2-ledgers-20261122-01) | `STALE` | `B` | `3923b6cd184b114ee42d15a2dce158a9d8c57e78` |
+| `girls-band-cry:iseri-nina@television-anime` | [`girls-band-cry-iseri-nina-television-anime-v2-monograph-validation-20261214-01`](reconstruction_index/girls-band-cry.md#girls-band-cry-iseri-nina-television-anime-v2-monograph-validation-20261214-01) | `CANDIDATE` | `B` | `0f5736cedf5751e1e2d4d02f5c7aa2ee474a4447` |
+| `girls-band-cry:iseri-nina@television-anime` | [`girls-band-cry-iseri-nina-television-anime-v2-ledgers-20261122-01`](reconstruction_index/girls-band-cry.md#girls-band-cry-iseri-nina-television-anime-v2-ledgers-20261122-01) | `SUPERSEDED` | `B` | `3923b6cd184b114ee42d15a2dce158a9d8c57e78` |
 | `harmony:tuan-kirie@original-novel` | [`harmony-tuan-kirie-comparative-20261022-01`](reconstruction_index/harmony.md#harmony-tuan-kirie-comparative-20261022-01) | `CANDIDATE` | `E` | `1ac5215d216de2451fd3cf0ed667d90ad9df7cde` |
 | `idoly-pride:komiyama-ai@v2-cross-media` | [`idoly-pride-komiyama-ai-v2-p2-ledger-20261213-01`](reconstruction_index/idoly-pride.md#idoly-pride-komiyama-ai-v2-p2-ledger-20261213-01) | `CANDIDATE` | `B` | `5925705a086c9d0ed28b670191ae7c41da870310` |
 | `idoly-pride:nagase-kotono@v2-cross-media` | [`idoly-pride-nagase-kotono-v2-p2-ledger-20261117-01`](reconstruction_index/idoly-pride.md#idoly-pride-nagase-kotono-v2-p2-ledger-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
@@ -213,8 +214,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `konosuba:yorimichi04-retired-dark-stalker@original-light-novel` | [`konosuba-yorimichi04-retired-dark-stalker-original-light-novel-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-yorimichi04-retired-dark-stalker-original-light-novel-calibration-20261027-01) | `CANDIDATE` | `C` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
 | `konosuba:yunyun@original-light-novel` | [`konosuba-yunyun-original-light-novel-monograph-20261128-01`](reconstruction_index/konosuba.md#konosuba-yunyun-original-light-novel-monograph-20261128-01) | `CANDIDATE` | `B` | `0b5993ec76a6019104a109cf09ea8b0d385e57ef` |
 | `konosuba:zesta@original-light-novel` | [`konosuba-zesta-original-light-novel-monograph-20261129-01`](reconstruction_index/konosuba.md#konosuba-zesta-original-light-novel-monograph-20261129-01) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
-| `legend-of-the-galactic-heroes:reinhard-von-lohengramm@original-novels` | [`legend-of-the-galactic-heroes-reinhard-von-lohengramm-original-novels-monograph-doc04-doc10-20261206-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-reinhard-von-lohengramm-original-novels-monograph-doc04-doc10-20261206-01) | `CANDIDATE` | `B` | `b477642a04756102962cbef6cefd2857f8ccb79b` |
-| `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | [`legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-20261205-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-20261205-01) | `CANDIDATE` | `B` | `68ebbf120f4f57c5dab2319488823886a378b833` |
+| `legend-of-the-galactic-heroes:reinhard-von-lohengramm@original-novels` | [`legend-of-the-galactic-heroes-reinhard-von-lohengramm-original-novels-monograph-doc04-doc10-20261206-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-reinhard-von-lohengramm-original-novels-monograph-doc04-doc10-20261206-01) | `STALE` | `B` | `b477642a04756102962cbef6cefd2857f8ccb79b` |
+| `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | [`legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-20261205-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-20261205-01) | `STALE` | `B` | `68ebbf120f4f57c5dab2319488823886a378b833` |
 | `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | [`legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01) | `SUPERSEDED` | `C` | `589435c3ebada7c66aac6b44ed014876d9050423` |
 | `lycoris-recoil:abe@television-anime` | [`lycoris-recoil-abe-tv-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-abe-tv-monograph-20261127-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
 | `lycoris-recoil:akutsu-hikaru@novels` | [`lycoris-recoil-akutsu-hikaru-novels-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-akutsu-hikaru-novels-monograph-20261127-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
@@ -412,6 +413,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `solo-leveling:cha-hae-in@original-korean-novel` | [`solo-leveling-cha-hae-in-original-korean-novel-reconstruction-model-20261107-01`](reconstruction_index/solo-leveling.md#solo-leveling-cha-hae-in-original-korean-novel-reconstruction-model-20261107-01) | `CANDIDATE` | `C` | `7da71cb9be614645641dc5c0038b1df3acf07063` |
 | `solo-leveling:sung-jinwoo@original-korean-novel` | [`solo-leveling-sung-jinwoo-original-korean-novel-v2-model-and-deep-dive-20261128-01`](reconstruction_index/solo-leveling.md#solo-leveling-sung-jinwoo-original-korean-novel-v2-model-and-deep-dive-20261128-01) | `CANDIDATE` | `B` | `d843511dce905de8764d8494487417f7d355fa91` |
 | `solo-leveling:sung-jinwoo@original-korean-novel` | [`solo-leveling-sung-jinwoo-original-korean-novel-model-and-deep-dive-20261114-01`](reconstruction_index/solo-leveling.md#solo-leveling-sung-jinwoo-original-korean-novel-model-and-deep-dive-20261114-01) | `SUPERSEDED` | `B` | `cc2fc3f09157521688c863b1dfd65ef310d61dc4` |
+| `solo-leveling:woo-jinchul@original-korean-novel` | [`solo-leveling-woo-jinchul-original-korean-novel-reconstruction-model-20261214-01`](reconstruction_index/solo-leveling.md#solo-leveling-woo-jinchul-original-korean-novel-reconstruction-model-20261214-01) | `CANDIDATE` | `B` | `0f5736cedf5751e1e2d4d02f5c7aa2ee474a4447` |
 | `solo-leveling:yoo-jinho@original-korean-novel` | [`solo-leveling-yoo-jinho-original-korean-novel-reconstruction-model-20261114-01`](reconstruction_index/solo-leveling.md#solo-leveling-yoo-jinho-original-korean-novel-reconstruction-model-20261114-01) | `CANDIDATE` | `C` | `923ee527a9f594b30e751e697c62a0b549eb77dc` |
 | `sound-euphonium:kaori-nakaseko@original-novels` | [`sound-euphonium-kaori-nakaseko-original-novels-hibike-monograph-20261114-01`](reconstruction_index/sound-euphonium.md#sound-euphonium-kaori-nakaseko-original-novels-hibike-monograph-20261114-01) | `CANDIDATE` | `B` | `cc2fc3f09157521688c863b1dfd65ef310d61dc4` |
 | `the-idolmaster:futaba-anzu@cinderella-girls-mobile-games` | [`the-idolmaster-futaba-anzu-cinderella-girls-mobile-games-monograph-audit-20261208-01`](reconstruction_index/the-idolmaster.md#the-idolmaster-futaba-anzu-cinderella-girls-mobile-games-monograph-audit-20261208-01) | `CANDIDATE` | `B` | `d5090abec3bf1a941abf2bbd109bf1039760f2f3` |
