@@ -1,0 +1,96 @@
+# PACTRIH ethical assessment maintenance
+
+This policy governs the recurring PACTRIH assessor. The method belongs to the study: [scoring](../../studies/pactrih-ethical-topology/methodology/SCORING_PROTOCOL.md), eligibility and assessment (`studies/pactrih-ethical-topology/methodology/ELIGIBILITY_AND_ASSESSMENT_PROTOCOL.md`), and calibration (`studies/pactrih-ethical-topology/methodology/CALIBRATION_AND_DRIFT.md`). The agent runs the [recurring prompt](PACTRIH_AGENT_PROMPT.md); operators use the [runbook](PACTRIH_OPERATIONS_RUNBOOK.md).
+
+**Governing principle: a score is earned through evidence. Cohort growth is never a goal. A run that finds nobody ready to score is a success.**
+
+## Responsibility
+
+The assessor finds candidates, screens whether their evidence supports an ethical profile, prepares independent assessments of those that qualify, and watches existing profiles for changed evidence. Three neighbouring jobs stay separate:
+
+| Question | Owner |
+| --- | --- |
+| Does substantial analysis of this character exist? | Character discovery agent |
+| Can this character be modelled from the evidence? | Reconstruction evaluator |
+| Does the evidence support an ethical profile, and which one? | PACTRIH assessor |
+| What happened, and what does it mean? | The series or study author |
+
+Discovery rows route to candidates. Reconstruction grades may hint at evidence depth. Neither is evidence for an axis, and a PACTRIH score is never evidence about a character anywhere in the repository.
+
+## Write boundary
+
+| Output | Routine run | Merged by |
+| --- | --- | --- |
+| `maintenance/eligibility/`, `maintenance/calibration/exercises.jsonl`, `maintenance/checkpoint.json` | Append or update | Merge gate |
+| `maintenance/assessments/` | Append | Owner |
+| CSV, atlas, release metadata, `scripts/validate_scores.py` pins, study README and changelog | Only in a release of accepted assessments | Owner |
+| `methodology/`, `maintenance/baseline_profiles.jsonl`, `maintenance/calibration/anchor_bank.json`, generator | Never | Owner, as separate work |
+| Anything outside `studies/pactrih-ethical-topology/` | Never | — |
+
+Paths are relative to the study. `pactrih_maintenance.py check-delta` checks the list before each commit. The merge gate independently refuses to merge the owner rows, and the study branch cannot carry a path outside its root. The assessor never merges a PR, changes a control or policy, edits series prose, discovery rows or reconstruction records, or adds a GitHub Actions schedule.
+
+## Records
+
+Ledgers are JSONL, one file per subject, as `<namespace>/<subject>.jsonl`. They are append-only: the repository audit rejects any change to a published line. Current state is derived, so a correction is always a new record.
+
+| Record | Purpose |
+| --- | --- |
+| `SCREENING` | Gates, axis sufficiency and disposition. It has no score field |
+| `BASELINE` | Links each CSV row that predates this process to a subject and, where recorded, its evidence |
+| `ASSESSMENT` | Both independent vectors, the adopted vector and the reconciliation |
+| `EVIDENCE_REVIEW` | Whether changed evidence matters to an existing profile |
+| `TRANSITION` | A lifecycle change and the records that justify it |
+| `CALIBRATION` | One blind reassessment of an anchor |
+
+Schemas are `governance/schemas/pactrih-*.schema.json`. Evidence uses the repository's restricted canonical JSON and exact-byte hashing under its own algorithm name, `PACTRIH_EVIDENCE_SET_V1`, keyed by profile. It cannot be mistaken for a reconstruction fingerprint. The CSV remains the only published numerical authority; a vector in `ASSESSMENT` is an evaluator's proposal.
+
+## Choosing work
+
+`queue` derives candidates from an exact `main` commit and the recorded checkpoint. It covers the whole discovery registry and also lists changed analysis that no discovery row cites.
+
+| Tier | Work |
+| --- | --- |
+| 1 | A scored profile whose cited evidence changed, or which already needs reassessment |
+| 2 | Eligible profiles awaiting assessment; deferred profiles whose evidence or trigger changed |
+| 3 | New or revised analysis of a subject never screened |
+| 4 | A scored profile with substantial new analysis nearby, including inherited rows whose import predates it |
+| 5 | Backfill of subjects never screened |
+
+Within a tier, reviewed analysis of choices comes first, then the least-represented franchise, then an order derived from a hash. Mention counts, prominence, reconstruction grade and popularity never set priority. A deferred profile with unchanged evidence is suppressed, and the output says how many were. Never-screened and screened-but-insufficient are different states.
+
+The evaluator may choose a lower item for a stated analytical reason, such as a contradictory or developing character. `coverage` shows where the dataset is thin. It is context for that choice and never a reason to admit or score anyone.
+
+## Required sequence
+
+1. Screen, with no numbers.
+2. Review eligibility in a separate context that forms its own view first.
+3. Score only `ELIGIBLE` or `ELIGIBLE_WITH_LIMITS` profiles.
+4. Score twice, in separate contexts, the second blind to the first.
+5. Reconcile against evidence, never by averaging, and keep both originals.
+
+Validation enforces the order, the separate context IDs, all seven axes, integers from 0 to 10, evidence that was screened at the same bytes, and a written resolution wherever scores differ. It cannot judge whether a finding is right.
+
+If the runtime cannot create separate contexts, the run may do discovery and currentness checks only. It must not screen or score, and must report the blocker. One context playing several roles is not independence.
+
+## Acceptance and release
+
+`governance/repository-controls/pactrih-assessment-policy.json` holds two owner decisions:
+
+- `operating_phase` starts as `PILOT`, in which unattended runs are read-only. `ROUTINE` needs an acceptance record in `governance/reports/`.
+- `accepted_assessments` lists the assessment IDs the owner accepts. Every agent acts through the owner's account, so a comment or approval cannot prove who made it. Only the owner's merge of this file counts.
+
+After acceptance the assessor may prepare one release PR, batched about weekly. It adds the `REVIEWED` transitions, appends the exact accepted rows, regenerates the atlas, and updates metadata, pins and changelog together. Validation requires every CSV row to be a baseline row or to equal its accepted assessment. Unaffected rows stay byte-identical.
+
+A release needs a check in a real browser. jsdom and deterministic builds do not count. If the runtime has no browser, the PR says so and stays a draft.
+
+Inherited v12 rows cannot be corrected by editing them, because their bytes are pinned. Record `REASSESSMENT_REQUIRED` and report it. The study protocol describes a proposed successor mechanism, which is not implemented.
+
+## Publication and failure
+
+- One instance and one continuing branch, `studies/pactrih-ethical-topology`, with at most one open PR. A PR that holds two new assessments, or that the owner has marked, takes no more records.
+- The checkpoint advances to a commit only after that commit's queue was reviewed, and counts only once it is on `main`.
+- `append` is safe to repeat, and it stops if cited evidence has changed on `main` since the evaluation.
+- No commit, PR or comment when nothing changed. No force-push.
+- Stop on an ambiguous identity, a failed check, missing access or unexpected branch content, and report it. Never loosen a check to finish a run.
+
+Recurring targets are in the control file: up to five new screenings and two assessments a run, weekly calibration and weekly releases. They are ceilings on attention, not quotas.
