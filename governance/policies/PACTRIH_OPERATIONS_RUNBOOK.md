@@ -13,7 +13,7 @@ Do these in order. Until the last step, the task cannot write.
 5. In one governance PR, add an acceptance record under `governance/reports/`, set `operating_phase` to `ROUTINE`, and set `pilot_acceptance_record` to that file. Merge it yourself.
 6. Enable the scheduled task.
 
-The task runs daily in the existing cloud environment used by the reconstruction evaluator. Its tool list must include the subagent tool, `Agent`.
+The task runs every eight hours in the existing cloud environment used by the reconstruction evaluator. Its tool list must include the subagent tool, `Agent`.
 
 The repository tools need Python 3.12, because they require Unicode 15.0.0 data. The environment's default `python` was 3.13 on 2026-12-14, so the task makes its own 3.12 virtual environment at the start of each run.
 
