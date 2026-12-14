@@ -6,6 +6,315 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
 
 ## Reviewed entries
 
+<a id="adrian-rubinsky"></a>
+
+### Adrian Rubinsky
+
+- Entity ID: `legend-of-the-galactic-heroes:adrian-rubinsky`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:adrian-rubinsky@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): M01-C03 §Ⅰ to M10-C09 §Ⅳ (the Fire Festival and his death). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Adrian Rubinsky character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_RUBINSKY.md)
+
+<a id="alex-cazellnu"></a>
+
+### Alex Cazellnu
+
+- Entity ID: `legend-of-the-galactic-heroes:alex-cazellnu`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:alex-cazellnu@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): G04-C01 (at 27) and G02 to M10-C09 §Ⅰ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Alex Cazellnu character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_CAZELLNU.md)
+
+<a id="alexandre-bucock"></a>
+
+### Alexandre Bucock
+
+- Entity ID: `legend-of-the-galactic-heroes:alexandre-bucock`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:alexandre-bucock@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): G01-C01 (with Hollande and Uranff) to M07-C06 §Ⅴ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Alexandre Bucock character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_BUCOCK.md)
+
+<a id="annerose-von-grunewald"></a>
+
+### Annerose von Grünewald
+
+- Entity ID: `legend-of-the-galactic-heroes:annerose-von-grunewald`
+- Entity aliases:
+  - Annerose von Müsel (en, ALTERNATIVE) — Birth name; the reference header gives her as née von Müsel.
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:annerose-von-grunewald@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): G05 (as the Emperor's favourite) to M10-C10 §Ⅱ (Reinhard's deathbed). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Annerose von Grünewald character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_ANNEROSE.md)
+
+<a id="dusty-attenborough"></a>
+
+### Dusty Attenborough
+
+- Entity ID: `legend-of-the-galactic-heroes:dusty-attenborough`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:dusty-attenborough@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): G01-C08 and G04 (cadet) to M10-C10 §Ⅲ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Dusty Attenborough character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_ATTENBOROUGH.md)
+
+<a id="frederica-greenhill-yang"></a>
+
+### Frederica Greenhill Yang
+
+- Entity ID: `legend-of-the-galactic-heroes:frederica-greenhill-yang`
+- Entity aliases:
+  - Frederica Greenhill (en, ALTERNATIVE) — Name before her marriage to Yang Wen-li (reference state F2, M06).
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:frederica-greenhill-yang@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): El Facil (recollected) and G02 to M10-C10 §Ⅴ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Frederica Greenhill Yang character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_FREDERICA.md)
+
+<a id="fritz-josef-bittenfeld"></a>
+
+### Fritz Josef Bittenfeld
+
+- Entity ID: `legend-of-the-galactic-heroes:fritz-josef-bittenfeld`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:fritz-josef-bittenfeld@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): M01-C09 (Amritsar) to M10-C10. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Fritz Josef Bittenfeld character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_BITTENFELD.md)
+
+<a id="heydrich-lang"></a>
+
+### Heydrich Lang
+
+- Entity ID: `legend-of-the-galactic-heroes:heydrich-lang`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:heydrich-lang@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): M04-C06 §Ⅳ (audit by Oberstein) to M10-C06 §Ⅳ (execution). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Heydrich Lang character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_LANG.md)
+
+<a id="hildegard-von-mariendorf"></a>
+
+### Hildegard von Mariendorf
+
+- Entity ID: `legend-of-the-galactic-heroes:hildegard-von-mariendorf`
+- Entity aliases:
+  - Empress Hildegard (en, ALTERNATIVE) — Title after her marriage to Reinhard, as given in the reference header.
+  - Hilda (en, ALTERNATIVE) — Short form used in the reference's lookup title and throughout its analysis.
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:hildegard-von-mariendorf@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): G03-C06 §Ⅱ (a street encounter with Westpfahle, two blocks from Reinhard, about 1,000 days before they meet) to M10-C10. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Hildegard von Mariendorf character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_HILDA.md)
+
+<a id="job-trunicht"></a>
+
+### Job Trunicht
+
+- Entity ID: `legend-of-the-galactic-heroes:job-trunicht`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:job-trunicht@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): G01-C08 §Ⅱ (Defence Committee chair) to M09-C08 §Ⅳ; posthumous revelations M10-C09 §Ⅳ, M10-C10 §Ⅰ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Job Trunicht character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_TRUNICHT.md)
+
+<a id="julian-mintz"></a>
+
+### Julian Mintz
+
+- Entity ID: `legend-of-the-galactic-heroes:julian-mintz`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:julian-mintz@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): M01-C04 §Ⅲ to M10-C10 §Ⅴ; G02 is his diary (an in-world document, retrospective in publication, set about age 14). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Julian Mintz character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_JULIAN.md)
+
+<a id="neidhardt-muller"></a>
+
+### Neidhardt Müller
+
+- Entity ID: `legend-of-the-galactic-heroes:neidhardt-muller`
+- Entity aliases:
+  - Neidhart Müller (en, SPELLING) — Historical form used in the project's earlier LOGH-MACRP-01 drafts; the run record's name check identifies it with Neidhardt.
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:neidhardt-muller@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): M03-C07 (Iserlohn, as Kempf's deputy) to M10-C10. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Neidhardt Müller character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_MULLER.md)
+
+<a id="oskar-von-reuenthal"></a>
+
+### Oskar von Reuenthal
+
+- Entity ID: `legend-of-the-galactic-heroes:oskar-von-reuenthal`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:oskar-von-reuenthal@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): G01-C04 to M09-C08 §Ⅴ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Oskar von Reuenthal character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_REUENTHAL.md)
+
+<a id="paul-von-oberstein"></a>
+
+### Paul von Oberstein
+
+- Entity ID: `legend-of-the-galactic-heroes:paul-von-oberstein`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:paul-von-oberstein@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): M01-C03 §Ⅱ (first meeting with Kircheis, and a salute to Reinhard) / M01-C06 §Ⅱ (first audience with Reinhard) to M10-C10 [0.6 (U11 R5-F06)]. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Paul von Oberstein character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_OBERSTEIN.md)
+
 <a id="reinhard-von-lohengramm"></a>
 
 ### Reinhard von Lohengramm
@@ -33,6 +342,117 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
   - [`logh-doc04-reinhard-yang-recognition` — Relational analysis: Reinhard and Yang as adversarial recognition (Doc 04 §V)](../../series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md#v-reinhard-and-yang-recognition-without-intimacy)
   - [`logh-doc10-conquest-adjudication` — Ethical adjudication: Reinhard's conquest and occupation (Doc 10 Case F)](../../series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md#ix-case-f--conquest-and-occupation-good-government-after-wrongful-subordination)
   - [`logh-doc10-westerland-adjudication` — Ethical adjudication: Westerland (Doc 10 Case C)](../../series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md#vi-case-c--westerland)
+  - [`macrp-01-full-character-reference` — Full Reinhard von Lohengramm character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_REINHARD.md)
+
+<a id="siegfried-kircheis"></a>
+
+### Siegfried Kircheis
+
+- Entity ID: `legend-of-the-galactic-heroes:siegfried-kircheis`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:siegfried-kircheis@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): childhood as recollected (M01-C01 §Ⅱ; M10-C06 §Ⅴ; G03-C05 §Ⅴ) and G05-SILVER (482) to his death at M02-C09 §Ⅰ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Siegfried Kircheis character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_KIRCHEIS.md)
+
+<a id="ulrich-kessler"></a>
+
+### Ulrich Kessler
+
+- Entity ID: `legend-of-the-galactic-heroes:ulrich-kessler`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:ulrich-kessler@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): G03-C06 §Ⅲ and G05-MORNING (pre-M01) to M10-C10. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Ulrich Kessler character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_KESSLER.md)
+
+<a id="walter-von-schonkopf"></a>
+
+### Walter von Schönkopf
+
+- Entity ID: `legend-of-the-galactic-heroes:walter-von-schonkopf`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:walter-von-schonkopf@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): G03 (Rosen Ritter, Valérie) and G02 (Julian's diary) to M10-C08 §Ⅳ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Walter von Schönkopf character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_SCHONKOPF.md)
+
+<a id="willibald-joachim-von-merkatz"></a>
+
+### Willibald Joachim von Merkatz
+
+- Entity ID: `legend-of-the-galactic-heroes:willibald-joachim-von-merkatz`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:willibald-joachim-von-merkatz@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): M01-C01 (Astarte) to M10-C08 §Ⅲ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Willibald Joachim von Merkatz character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_MERKATZ.md)
+
+<a id="wolfgang-mittermeyer"></a>
+
+### Wolfgang Mittermeyer
+
+- Entity ID: `legend-of-the-galactic-heroes:wolfgang-mittermeyer`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:wolfgang-mittermeyer@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): G01-C04 (arrest after the execution of a noble's kinsman) to M10-C10. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-full-character-reference` — Full Wolfgang Mittermeyer character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_MITTERMEYER.md)
 
 <a id="yang-wen-li"></a>
 
@@ -58,3 +478,4 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
   - [`logh-doc04-reinhard-yang-recognition` — Relational analysis: Yang and Reinhard as adversarial recognition (Doc 04 §V)](../../series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md#v-reinhard-and-yang-recognition-without-intimacy)
   - [`logh-doc04-yang-household` — Relational analysis: the Yang household and republican inheritance (Doc 04 §VI)](../../series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md#vi-yang-frederica-and-julian-household-as-republican-transmission)
   - [`logh-doc10-vermilion-obedience-adjudication` — Ethical adjudication: Yang's obedience at Vermilion (Doc 10 Case E)](../../series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md#viii-case-e--vermilion-obedience-at-the-edge-of-victory)
+  - [`macrp-01-full-character-reference` — Full Yang Wen-li character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_YANG.md)
