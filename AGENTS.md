@@ -20,6 +20,7 @@ Any provider's agent may fill a role. Each role writes only its own paths, and o
 | CI agent | Review, reconcile, repair and merge open PRs | Repairs on PR branches | The merge gate | `governance/policies/NIGHTLY_ANALYTICAL_INTEGRATION.md` |
 | Character discovery agent | Keep the character registry current | `characters/registry/<namespace>.jsonl` partitions, the generated `CHARACTER_ANALYSIS_INDEX.md` and `characters/index/` pages | PR on `character-registry` | `governance/policies/CHARACTER_DISCOVERY_MAINTENANCE.md` |
 | Reconstruction evaluator | Grade how well evidence supports modeling each character | `characters/reconstruction_capabilities/<namespace>/<subject>.jsonl` partitions, the generated `characters/CHARACTER_RECONSTRUCTION_INDEX.md` and `characters/reconstruction_index/` pages | PR on `character-reconstruction` | `governance/policies/CHARACTER_RECONSTRUCTION_MAINTENANCE.md` |
+| PACTRIH assessor | Screen characters for ethical evidence and prepare independent PACTRIH assessments | `studies/pactrih-ethical-topology/maintenance/` ledgers; a score release only after owner acceptance | PR on `studies/pactrih-ethical-topology`; the owner merges every PR that can carry a score | `governance/policies/PACTRIH_ETHICAL_ASSESSMENT_MAINTENANCE.md` |
 | Housekeeping (workflow) | Regenerate series/study routing | The five routing outputs | A child commit on the analysis branch | `governance/policies/AUTOMATED_GLOBAL_INDEX_MAINTENANCE.md` |
 | Drive inventory agent | Keep the inventory of primary-source folders on Google Drive current | Nothing in Git | — | [Drive inventory](#drive-inventory) |
 | Owner | Guardrail changes, holds, reconstruction review, settings and deployment | — | Merges personally | — |
@@ -54,7 +55,7 @@ Use the continuing `agent/tooling` branch for automation and tooling, and `agent
 
 ## Scheduled agents
 
-The CI agent, the discovery agent and the reconstruction evaluator run on a schedule in a cloud environment the owner configures; deploying them and issuing their credentials are owner operations. Each of them:
+The CI agent, the discovery agent, the reconstruction evaluator and, once activated, the PACTRIH assessor run on a schedule in a cloud environment the owner configures; deploying them and issuing their credentials are owner operations. Each of them:
 
 - runs one instance at a time and starts from the full current `main` SHA;
 - keeps its checkpoint (reviewed SHA, coverage, deferred work, open PR, integration results) in its PR description (and in task storage where the platform has it), never in a disposable checkout, and advances completed coverage only to work verified on `main`;
