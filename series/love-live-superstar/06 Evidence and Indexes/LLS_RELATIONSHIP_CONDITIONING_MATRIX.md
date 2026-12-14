@@ -2985,31 +2985,33 @@ At F605 a passerby appears as Natsumi cries for help. Similar braids reappear by
 
 ## S3E04 directional updates — sibling protective conflict, successor cohort, and zero-sum institutional rivalry
 
+**S3E04 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E04_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e04-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e04-musical-dramaturgy). Whose decision is it to take a risk and whose to be there afterward?
+
 ### Tomari -> Natsumi @ S3E04
 
 - **State:** skeptical younger sister -> explicitly protective long-horizon witness/opponent of Natsumi's current dream.
-- **Historical conditioning:** watched Natsumi repeatedly pursue dreams, fail, collapse into global self-disqualification, and adopt money/reality as safer values; internalized Natsumi's own anti-dream conclusion.
-- **What Natsumi's renewed dream activates:** investigation, feasibility judgment, direct opposition, and attempted prevention of another injury cycle.
-- **Behavior:** joins school-idol club to inspect the activity directly; challenges Natsumi's successor dream as impossible; distinguishes potentially temporary teammate relations from her own lifelong sibling relation.
+- **History.** She defended effort, witnessed setbacks and tried to get her sister to name the next dream. She extended Natsumi’s own turn toward reality into a warning about even having a dream (E14–20, 237–264).
+- **Two ways to help.** An urban school might suit online work, according to Natsumi’s account of Tomari’s advice. When Natsumi affirms her dream, a reply of understanding leads to a commitment to show her the waste in it (E142–147). She is prepared to dismiss a different pursuit to prevent more injury (E205–217, 312–328).
+- **Behavior.** Learning by joining is her stated aim. She expects the dream just named to fail despite effort. She asks what follows if it fails and distinguishes her own lasting concern from the possibly shorter duration of school friendships (E308–328).
 - **Core relational statement:** `これまでも これからも ずっと見ていく` / `もう…傷ついてほしくない`.
-- **Conflict type:** attachment does not produce agreement; care becomes paternalistic/preemptive when Tomari tries to own the acceptable-risk threshold.
-- **Endpoint:** receives Natsumi's request to keep watching while Natsumi continues; explicit ideological assent remains absent.
+- **Conflict.** She lays claim to a longer responsibility. Here the sister in question is at the door. Contrast the private prediction in S3E02 E469–472. Reading that as an attempt to veto risk is plausible. Passing the notebook to peers, on Kinako’s account, also makes a challenge to her view possible. There are what look like repairs across the tears in the paper (F984). Her own role in the repair and her purpose in sharing the book are unknown.
+- **Endpoint.** She acknowledges liking the smile as a fact. Her sister’s request to continue watching comes later. The new request comes after she sees a display by four girls from the year above her. No verbal acceptance or explicit ideological change (E405–421). What would Tomari like someone to see her try? A welcome to keep watching also leaves her in a familiar role.
 - **Confidence:** high.
 
 ### Natsumi -> Tomari @ S3E04
 
-- **State:** elder sister whose earlier collapse taught Tomari anti-dream realism -> self-authoring dreamer negotiating the form of sibling care.
-- **Initial conflict behavior:** reacts strongly to Tomari's explicit challenge and retreats to the family home during the immediate dispute.
-- **Accountability:** says Tomari's anti-dream state is partly `私が悪い`, recognizing causal responsibility for what Tomari learned.
-- **Autonomy move:** refuses Kanon's simplification and speaks directly for her own failure history/current dream.
-- **Repair:** thanks Tomari for loving her smile, concedes future hurt, and asks `これからも 私を 見ていてほしい`.
-- **Relational function:** preserves durable attachment while relocating decision ownership over risk back to Natsumi.
-- **Confidence:** high.
+- **State.** An older sister who has had a part in teaching caution now asks what form that care can take.
+- **Disappearance.** She answers Tomari directly after the run. Others discover her missing shortly after Tomari sets off. They later find her at home. No stated motive for leaving (E134–159, 193–204).
+- **Accountability.** それも全部私が悪いんですの (E217). She takes all the blame for this too. The reach of the blame exceeds the causal evidence.
+- **Autonomy.** Stops an argument in which Kanon starts to use her as an example. Gives Tomari her due and names a new desire. No established attempt by Kanon to distort her past.
+- **Bid for repair.** The child can thank Tomari and decline to keep trying (E241–243). Now she thanks her sister for liking her smile and acknowledges the possibility of further hurt before asking her to go on watching (E405–416).
+- **What she asks.** Keep the attachment, let Natsumi choose. The attempt to renegotiate the terms of care is clear. Tomari has yet to agree to them.
+- **Confidence.** High for the request, qualified for the proposed division of responsibility.
 
 ### Second-year cohort -> Natsumi @ S3E04
 
 - **State:** peers who share successor anxiety/dream rather than judges standing above Natsumi's failure history.
-- **Behavior:** read the `夢ノート`; reject the conclusion that many failures make Natsumi pathetic; Kinako admires the number of attempts, Mei compares that persistence favorably against her own tendency to fret, Shiki supplies the rain/rainbow formulation.
+- **Reading.** Kinako responds to quantity, Mei to her own fretting by comparison, Shiki to the cost and then the weather. A day of smiling because one has known hurt and discouragement is a stronger proposition than the concession Natsumi makes later (E354–397, 408).
 - **What Natsumi activates:** cohort self-recognition—members admit their own post-senior victory dream is highly uncertain.
 - **Relational function:** reframes failure history through peer identification rather than senior reassurance.
 - **Confidence:** high.
@@ -3017,58 +3019,72 @@ At F605 a passerby appears as Natsumi cries for help. Similar braids reappear by
 ### Natsumi -> second-year cohort @ S3E04
 
 - **State:** formerly metric/commercial newcomer -> peer articulating shared successor identity.
-- **Behavior:** names Kinako/Mei/Shiki as sharing her current dream of post-senior responsibility; later risks exposing the failed-dream notebook/history to their interpretation.
-- **Effect:** cohort becomes explicit future-bearing unit.
+- **Disclosure.** She speaks for her year in front of the seniors despite the embarrassment Mei recalls. It is Tomari who passed on the book according to Kinako. Natsumi finds the book out and learns that Mei has looked. She expects a harsh judgment and quietly names Mei and Kinako in surprise at what she hears instead (E302–307, 354–363, 381–397).
+- **Effect.** A common wish becomes discussable. A four-person display follows. Kinako’s laugh comes just before the appeal. Natsumi is no longer left to make a show for her sister alone. Why Tomari passed on the book, who agreed and who planned the display remain unclear.
 - **Confidence:** high.
 
 ### Kanon -> Natsumi @ S3E04
 
 - **State:** senior supporter whose generalized principle is not sufficient for this autobiographical conflict.
-- **Behavior:** tries to use Natsumi as counterexample; stops when Natsumi says `やめて！`; allows Natsumi to own the account.
+- **Behavior.** Stops on やめて as Natsumi claims the floor. At the classroom door Keke holds Kanon back when she leans in. Her part in allowing another answer is different each time (E287–292, 378–381).
 - **Relational significance:** senior care does not require retaining interpretive authority.
 - **Confidence:** high.
 
 ### Kanon -> Tomari @ S3E04
 
 - **State:** senior teammate/mediator toward evidence-driven skeptic.
-- **Behavior:** argues dreams can unlock strength; accepts Tomari's challenge enough that no simple rebuttal resolves it; later sets interpersonal boundary when Tomari's prediction becomes excessively harsh.
-- **Conditioning:** Tomari can force Kanon's abstract leadership language into contact with survivorship/talent counterevidence.
+- **Behavior.** Suggests more stretching and tests for interest (audible follow-up to E120 missing from the text), then argues for the power of a dream and later rebukes Tomari for going too far. Tomari can accept the exercise and offer a small apology without conceding either value or probability (E100–122, 277–286, 317–322).
+- **Conditioning.** The talent objection tests how far Kanon can generalize from her own success. Even the narrower claim that the future is unknown meets a question about consequences.
 - **Confidence:** high.
 
 ### Tomari -> Kanon @ S3E04
 
 - **State:** skeptical junior who treats Kanon's success as evidence rather than automatic authority.
-- **Behavior:** attributes Kanon's pro-dream conclusion partly to demonstrable talent/success; asks `何を根拠に？`.
+- **Behavior.** Asks what warrants Kanon’s view. Cites singing and victory in support of a talent explanation. She has a case against generalizing from one result, without disproving a possible contribution by the dream (E278–286).
 - **Relational significance:** respect hierarchy does not suppress analytic disagreement.
 - **Confidence:** high.
 
 ### Kanon/Wien group <-> Liella! @ S3E04
 
 - **Institutional state:** one Yuigaoka group can enter Love Live!; formal access is now zero-sum.
-- **Kanon side:** praises Liella! and defines competition as mutual elevation rather than sabotage.
+- **Kanon.** Praises Liella! and wants the groups to help one another improve without getting in each other’s way. Her earlier one-team hope gives the charge of favoring Liella! a sharper edge. We have no reliable account of what Margarete knows about it (S3E01 E573–574, S3E04 E85–99).
 - **Wien side:** keeps victory requirement explicit and challenges Kanon when praise seems incompatible with seriousness.
-- **Liella! / student side:** members/audience can like both groups; Kinako rejects enemy framing.
-- **Public misrecognition:** joint running is read as reunion; participants correct the assumption and retain competitive distinction.
-- **Current relation:** genuinely separate organizations inside a mutually generative competitive ecology.
-- **Confidence:** high; actual entry-selection process OPEN.
+- **Students and club.** Nanami, Yae and Kokono have to defend the possibility of more than one loyalty. Mei reports that many in her year seem fond of both groups. Kinako cannot think of the others as enemies (E65–80).
+- **On the street.** The report of a gathering, 集結, threatens a false impression of coordination. Kanon stresses coincidence. A single encounter, without an explicit declaration of reunion (E123–133).
+- **Current relation.** Two groups, one entry, an explicit wish to spur each other on and practical collaboration across the boundary. The extent and durability of the benefit to each remain open.
+- **Confidence.** High for the entry constraint and the stated aim. Process, outcome and reciprocal effects OPEN.
 
 ### Shiki -> public visibility @ S3E04
 
 - **State:** successful recent center now receiving elevated personal attention.
-- **Behavior:** avoids/redirects attention rather than embracing a visibility-seeking identity.
-- **Relational implication:** audience approval does not itself rewrite Shiki's comfort profile; S3E03 support configuration remains necessary explanatory context.
-- **Confidence:** high.
+- **Behavior.** Found apart when the others talk about a photo session, naming a beetle. Mei voices the urban objection. No secure acknowledgment and refusal of a request (E56–64).
+- **Implication.** Keep the S3E03 arrangement in view when explaining that particular performance. The audience response tests neither its necessity nor her appetite for a different kind of notice.
+- **Confidence.** High for the juxtaposition. A deliberate dodge and an independent interest both fit.
 
 ### Wien -> Natsumi/Tomari dream dispute @ S3E04
 
 - **State:** external-to-sibling-conflict teammate/rival asked for her own dream stance.
-- **Behavior:** answers from self-model: `誰がなんと言おうと諦めない`.
-- **Relational function:** provides contrast rather than mediation; does not claim authority over Natsumi/Tomari history.
+- **Behavior.** Responds in the first person to a question likely from Chisato. Then mentions another conversation among the second-years (E339–354).
+- **Effect.** Her example supplies contrast. Her news directs the older girls’ attention toward their juniors without dictating what the sisters should do.
 - **Confidence:** high.
+
+### Other exchanges @ S3E04
+
+- **Shiki → Natsumi.** Hearing Shiki sing helps another member imagine doing more. No claim about composition. The locator brings her to the door of the same person’s home. A shape on a phone fits both the insect joke and the company’s success in finding Natsumi. Origin and permission unclear (E138–141, 154–159, 196–204).
+- **The visitors and Natsumi.** The sisters’ story gives Sumire, Keke, Mei, Shiki and Kinako the means to work out an explanation among themselves (E263–267). It is their account of Tomari’s views. Within seconds she is at the door to speak for herself.
+- **Shiki and Mei.** Mei supplies a practical objection about beetles in the city. The likely question from her about the English gets a straightforward definition. Each can give the other’s abstraction something specific to answer to (E64, 392–393).
+- **Chisato and Ren → Tomari.** The first tests a proposition about pursuing dreams. The second tells her that her sister already counts for something in the group. Tomari narrows the point to futility for her sister (E273–276).
+- **Keke → Kanon.** At the classroom door Keke checks Kanon with both hands just before Kinako starts again. Chisato closes her eyes and dips and turns her head. Keke’s physical intervention is clearer than any instruction from Chisato. Neither what Kanon would have done nor how much Keke had planned can be known (E378–381).
+- **Margarete and Kanon.** A win demanded and an answer about performing. Margarete entertains the idea of a spy. Kanon holds her to the reality of being Tomari’s teammate on the way to visit Natsumi. Even Margarete poses in the group picture. She is watching in the courtyard too, her face much less expressive than those of Keke, Ren and Sumire at F1143. A protest about a place compared to enemy headquarters can include pinching cheeks, a reply about the occupation they share and a serious question from across the table (E85–116, 163–166, 339–354).
+- **Tomari and the two others.** Tomari can take an additional precaution against injury from Kanon and a running instruction from Margarete even as Kanon suspects interest and Margarete suspects a spy (E100–122). The earlier 冬毬は was about her in a question to Kanon (S3E03 E242). Preserve the difference between speaking of a teammate and calling her by name.
+- **Kinako and Keke.** The rush of excitement about playing detective gives way to the sight of an enormous figure and a much smaller Kinako clinging to Keke (E160–161, 179–181).
+- **Sumire and the reporters.** The accusation of betrayal gets a collective denial, even after Nanami’s hesitation. Being put on the spot about affection for Kanon is already a cost of having to choose (E69–79).
+- **Natsumi and her audiences.** She can help the school reporters cover a show, find her own device proclaiming her location and ask her sister to be there for her next attempt. The hand game with Tomari in the closing credits gives her a partner for a gesture familiar from the report. It cannot count as agreement at the fountain (E52–61, 196–205, 415–430).
+- **Shiki and Kinako → Natsumi.** Two hands close with hers, on Shiki’s side and then Kinako’s. Compare the earlier hand that slipped out of Tomari’s at the results. The short ない there is probably Tomari’s (E235). Natsumi, holding the slip, is the other possibility. Kinako laughs before the appeal. The four linked bodies supply a public answer after the request. The person with the umbrella remains an observer (E413–421).
 
 ### S3E04 relational endpoint
 
-> **S3E04 converts the Onitsuka sisters' conflict from “dreamer versus cynic” into an attachment-preserving autonomy dispute. Tomari's skepticism is learned from Natsumi's own collapse and is motivated by a lifelong-witness claim; Natsumi answers by accepting injury risk and asking Tomari to keep the witness relation without converting it into veto power. The second-years become a peer meaning-making/succession unit, Kanon yields autobiographical interpretive authority when Natsumi takes it, and Yuigaoka's two formations become formally zero-sum at the Love Live! entry gate while remaining socially and developmentally nonzero-sum.**
+> **S3E04.** Natsumi invites her sister to keep looking after a possible defeat has been taken seriously. What will last from their years as teammates matters to the four second-years too. They can present something to Tomari together before they know whether they can carry Liella! through another competition. The other six can look on. Tomari affirms her affection for the smile. The later request gets no verbal answer. The one entry remains undecided.
 
 
 ---

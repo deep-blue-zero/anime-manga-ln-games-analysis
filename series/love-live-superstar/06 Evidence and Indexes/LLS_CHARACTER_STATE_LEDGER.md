@@ -2691,82 +2691,91 @@ Keke asks her to act again as the obstacle she once resented. Ren sees no reason
 
 ## S3E04 state updates — Onitsuka sibling history, accepted-risk aspiration, and zero-sum institutional entry
 
+**S3E04 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E04_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e04-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e04-musical-dramaturgy). Keep the book’s record, the conclusions its readers draw and the future they choose separate.
+
 ### Onitsuka Natsumi @ S3E04
 
-- **Historical dream state now direct:** childhood Natsumi repeatedly pursued large aspirations recorded in a `夢ノート`; examples include Olympic gold, Nobel Prize scientist, supermodel, and additional crossed-out goals.
-- **Cumulative-failure transition:** repeated failure became identity-level self-exclusion: `私には 才能がない`, `夢を追う資格も きっとない`, and `夢を追うなんて 無駄な行為`.
-- **Money-defense origin:** the pivot to `お金なら裏切らない` / `マニーが命` is now directly linked to a wish for a safer, more reality-bounded life after aspiration injury. This **STRENGTHENS**, rather than replaces, the established S2 dual model of genuine commercial competence + defensive metric/security substitution.
-- **Current school-idol dream:** wants to sing again on the championship-stage class of platform, become more central, and become someone relied upon after Kanon and the other seniors graduate.
-- **Cohort ownership:** states Kinako, Mei, Shiki, and Natsumi share the same underlying second-year desire; peers confirm.
-- **Risk model:** explicitly accepts that future failure may bring depression/hurt. She does not claim guaranteed success.
-- **Current value hierarchy:** school idols taught her a `本当に 楽しいって思える笑顔`; she now treats that possible joy as more valuable than money's monopoly on safety, without claiming money is worthless.
-- **Sibling/autonomy state:** thanks Tomari for loving her smile and asks `これからも 私を 見ていてほしい`; wants durable witness/care without allowing protective concern to veto the chosen risk.
-- **Geographic/logistical context:** family home/shop is in Ushiku, Ibaraki; Natsumi says Tomari recommended an urban school as advantageous for LTuber ambitions. This contextualizes commuting but does not prove the cause of all previously observed early departures.
-- **Transition:** **STRENGTHEN** S2/S3 dream-value shift; **REVISE** money-origin evidence from strong inference toward direct causal history; **STRENGTHEN** successor responsibility.
-- **Confidence:** high.
+- **Dream book.** Childhood Natsumi announces Olympic gold, a Nobel Prize in science and international modeling. One set of Xs can cancel a whole chain of possibilities. The heading on the cover concerns things she would like to try. F618 shows 40 in arithmetic. S2E06 showed 15. Keep the two images separate. The list of numbers comes later. Her total of failures is her own judgment (F60/67/89, E219–251).
+- **Judgment.** She calls herself untalented, doubts even her qualification to pursue a dream and calls the pursuit wasteful. The きっと in E250 gives a strongly held inference. She makes a more categorical judgment of waste in E251. Her own comparison has become the exclusion.
+- **Money.** Saving against difficulty and trusting money come out of a sequence of disappointments. The link is explicit here. A taste for measurable rewards is an inference. Keep the ability and delight she has shown in making them and the costs of particular ways of doing so (E249–261, 370–375).
+- **Why sing again?** Moved by a final she experienced on stage and, closer to home, by Shiki’s singing, she wants to sing there again and be someone others can rely on when the seniors leave. 中心 may include a wish for center. No role awarded (E134–147, 293–304).
+- **Cohort.** She names her year in front of the seniors. Kinako starts to answer, Shiki adds a brief English assent and Mei recalls the agreement to keep quiet. No vote on a distribution of roles (E302–307).
+- **Risk.** Acknowledges two warnings. She grants the chance of falling short with these members. Shiki completes the forecast of hurt. Later she can accept that possibility and go on. No guarantee of how she will respond on another occasion (E365–378, 408–419).
+- **Smile.** School idols have taught her a particular kind of joy. The day of the best smile is still a matter of belief. She can compare it favorably with money without disowning the confidence or pleasure earning has brought (E370–375, 408–419).
+- **Two audiences.** She presents a report for the students filming her. On the device her public voice attracts an audience amid her protests. By the fountain the name and group answer follow an appeal to one person. She thanks Tomari and asks her to continue watching. The ending credits Natsumi as singer (E51–59, 197–204, 404–422, F1217).
+- **Travel.** The nine find her at the brightly signed house in Ushiku. A second voice scolds her while the locator keeps sounding. E232 names their mother on another occasion. Natsumi credits Tomari with advice about an urban school for her LTuber ambitions. Commuting is established for Natsumi and strongly indicated for Tomari. Causes of individual early exits stay open (F514, E193–213, 400–403).
+- **Transition.** STRENGTHEN the S2/S3 changes in what makes participation worth it. REVISE the account of saving. Tomari later tells us about earning as well. STRENGTHEN her sense of a future responsibility.
+- **Confidence.** High for the report of injury and the terms of the new resolve, limited for the origin of every later preference.
 
 ### Onitsuka Tomari @ S3E04
 
-- **Participation state:** continues necessity-filtered practice but explains that she deliberately joined to learn directly what school-idol activity is. Participation is therefore both instrumental and epistemic.
-- **Historical formation:** as a child, repeatedly witnessed Natsumi dream, work, fail, become discouraged, and finally renounce dreams in favor of money/reality. Tomari internalized Natsumi's `夢なんかより… 現実` conclusion and stopped speaking of dreams herself.
-- **Protective motive now explicit:** `もう… 傷ついてほしくないのです。姉者に…` confirms that her anti-dream stance is substantially organized around preventing renewed injury to Natsumi.
+- **Participation.** Continues to take part on grounds of necessity. Renews the claim to have joined to learn firsthand (S3E02 E304–311, here E119–122, 308–311).
+- **History.** She defended effort, took part in a height check and invited Natsumi to try again. When Natsumi recommends reality and money, Tomari takes the lesson as far as whether to have a dream at all. The later silence about dreams is her sister’s report (E14–20, 225–264, F646).
+- **Care.** She gives injury prevention a personal object, 姉者. She also worries about lost time. The earlier warning of harm (S3E02 E469–472) has become a wish spoken within Natsumi’s hearing. Concern can coexist with an independent preference for useful work (E323–328, 366–375).
 - **Temporal claim:** distinguishes possibly temporary school-idol relationships from her own lifelong sibling witness: `これまでも これからも ずっと見ていく`.
-- **Evidence model:** challenges Kanon's general pro-dream argument by asking for grounds and proposing talent/survivorship as an alternative explanation, citing Kanon's singing ability and Love Live! victory.
-- **Interpersonal regulation:** after being told she went too far in declaring Natsumi's dream impossible, says `すみません` without retracting the prediction.
-- **Physical competence:** exceptionally strong running/athletic baseline is directly noticed by the group; even trained Kanon cannot catch her in the immediate chase.
-- **Endpoint:** listens to Natsumi's final accepted-risk declaration, but gives no explicit statement that school idols or dreams now possess value. Emotional reception and ideological conversion remain separate.
-- **Transition:** **REVISE / STRENGTHEN** S3E02 utility model into **utility + evidence-gathering + protective pessimism**; **PRESERVE** lack of explicit value agreement.
-- **Confidence:** high for causal/protective state; value conversion remains OPEN.
+- **Explanation.** Challenges Kanon on grounds, then offers talent as necessary. She cites singing and a win. The danger of generalizing from a winner is a consequence for the argument, beyond the terms Tomari uses (E277–286).
+- **Forecast.** She expects the dream Natsumi just named to fail even with effort. Apologizes after being told she has gone too far. No express retraction (E312–322).
+- **Speed.** Leaves even Kanon reaching after her on the street. Chisato remarks on the difficulty of doing anything but seeing her off. No sustained chase or test of relative limits (E148–152).
+- **Later action.** Kinako reports that Tomari passed on the notebook. On the computer a page marked 登録済み lists 6.78万人 (F996). The smile she associates with earning has a visible example. She sees a message notice at 15:30. At the fountain in Ushiku she affirms that she likes her sister’s smile. She hears the request for continued attention. No answer to it in words, no change of policy established (E354–358, 400–421). The child had stopped talking about dreams according to Natsumi. What Tomari now wants for herself beyond watching, and what help she might want with it, remain open (E119–122, 263–264).
+- **Transition.** STRENGTHEN the case for protective pessimism alongside her earlier utility judgments and inquiry. PRESERVE the lack of explicit agreement about value.
+- **Confidence.** High for the stated protective wish, less for how much of her view the earlier events explain. Value conversion remains OPEN.
 
 ### Shibuya Kanon @ S3E04
 
-- **Rivalry state:** explicitly wants both Yuigaoka groups to raise one another rather than sabotage one another, while accepting that formal Love Live! access is competitive.
-- **Conceptual-leadership limit:** offers a general argument that dreams can unlock strength beyond expectation; Tomari challenges it as talent-conditioned. When Kanon moves toward Natsumi as counterexample, Natsumi stops her and owns the autobiographical argument herself.
-- **System role:** remains an important boundary-setter and integrator, but is not the final epistemic resolver of the Onitsuka conflict.
-- **Decentering transition:** **STRENGTHEN** network decentralization; **DOWNGRADE** the caution that Kanon must remain permanent conceptual center.
+- **Rivalry.** Wants each group to bring out the best in the other, to avoid holding one another back. Accepts the competitive condition of entry (E85–99).
+- **Limits.** Tomari challenges an account of the power of dreams by citing Kanon’s talent. Natsumi cuts off the appeal to her example. Later Keke checks Kanon’s movement at the door (E277–292, 378–381).
+- **Practical action.** She translates working together into injury prevention, insists that a teammate’s concern is relevant, makes a detour for a souvenir and sets a limit on the severity of a prediction. She poses with the other eight, including Ren (567.3 s). Still influential without having the last word (E100–118, 160–186, 317–322).
+- **Transition.** More occasions on which others supply the decisive interpretation. Her wish for mutual improvement leaves Margarete’s question about determination to win live (E85–99). The earlier hope of one team is compatible with the promise she makes her partners. She does not restate it in this reply (S3E01 E573–574).
 - **Vienna:** no new direct evidence; postponed path remains OPEN.
-- **Confidence:** high.
+- **Confidence.** High for what she says she wants. The benefit of rivalry in both directions remains to be tested.
 
 ### Wien Margarete @ S3E04
 
 - **Competitive state:** directly insists that Kanon's group must beat Liella! to enter Love Live! under the one-school/one-group rule.
-- **Dream state:** when asked about giving up dreams, says `私だったら 誰がなんと言おうと諦めないわ`.
-- **Value integration:** S3E02 recovered enjoyment, S3E03 rival investment, and proof/rank ambition remain coexistent rather than collapsing into one metric.
-- **Voice-marker audit:** no explicit Wien `フン！`; Natsumi's `ふんぬ…` is speaker-distinct exertion and excluded.
+- **Her own case.** In an exchange with the seniors, most likely answering Chisato, she would refuse to give up whatever anyone says. She also mentions something the second-years have been discussing (E345–354).
+- **Working with others.** She can question Kanon’s commitment, entertain an espionage theory, set the running task and join a visit she first disclaims. Keep S3E02 enjoyment, S3E03 interest in a rival and the pressure to win in play together.
+- **Voice.** No new secure フン！ here. Three written uses in S2E11 and one in S3E02 in the contexts specified in Voice.
 - **Transition:** **STRENGTHEN** plural-value Wien model; **PRESERVE** huff taxonomy.
-- **Confidence:** high.
+- **Confidence.** High for the contest demand and her answer about herself. Moderate for the identity of her questioner.
 
 ### Wakana Shiki @ S3E04
 
-- **Post-center visibility:** festival popularity and requests for a photo session do not produce a new visibility-seeking persona; Shiki redirects toward a deliberately low-social-salience stag-beetle search.
-- **Interpretation:** S3E03 center success is better modeled as role redesign + relational scaffolding than personality replacement.
+- **After center.** Requests for a photo session reach the group. When attention turns to her, Shiki is already elsewhere, naming a stag beetle. Mei supplies the urban objection. Hearing and declining an invitation are unconfirmed (E56–64).
+- **Other occasions.** Shiki narrates how she got on stage. Natsumi names hearing Shiki sing as a reason to look for her own next step. Shiki later attracts attention to someone else by consulting a locator. A beetle shape turns up on a device (E1–10, 134–143, 154–159, 196–204, F543).
 - **Meaning-making role:** later supplies `No Rain, No Rainbow` and the literal explanation `雨が降らなければ 虹は出ない` during the cohort's re-reading of Natsumi's failure notebook.
-- **Transition:** **STRENGTHEN** role-plasticity model; no equivalent second center test yet.
-- **Confidence:** high.
+- **Transition.** PRESERVE the first, particular success at center. STRENGTHEN the account of its reception. There is no comparable new assignment.
+- **Confidence.** High for a change in attention. Her response to interest in her as a person remains open.
 
 ### Kinako / Mei / Shiki / Natsumi second-year cohort @ S3E04
 
-- **Shared future:** cohort explicitly shares desire to become relied-upon successors after seniors graduate.
-- **Current self-appraisal:** openly does not claim superiority to seniors; winning by their own strength is described as extraordinarily difficult / `夢のまた…夢`.
-- **Response to uncertainty:** difficulty does not trigger withdrawal; cohort reinterprets Natsumi's repeated failed attempts as evidence of remarkable willingness to try.
-- **Meaning-production state:** peers now generate interpretive support for one another rather than depending on senior conceptual synthesis.
-- **Transition:** delegated creative authority -> **STRENGTHEN into self-authored succession identity**.
-- **Confidence:** high.
+- **Shared wish.** To carry more of the responsibility for Liella! after their seniors graduate. Natsumi already imagined taking center in S2E12. Mei’s embarrassment at having it told to the seniors is evidence of a life for that idea before this announcement.
+- **Self-appraisal.** Mei questions whether they surpass the seniors, Shiki trails off on winning by their own strength and Kinako calls it 夢のまた…夢 (E361–363).
+- **Answer to Natsumi.** Kinako can be moved by the number of attempts. Mei speaks severely of her own fretting. Shiki finishes the warning of hurt before she offers the proverb. The four put on a display together (E378–421).
+- **Working together.** They help each other interpret the evidence. The seniors are still part of the conditions for this conversation, even outside the room.
+- **Transition.** STRENGTHEN. The members entrusted with creative work can give voice and practical form to a wish to carry on. Neither autonomy nor the distribution of the work has undergone a full test.
+- **Confidence.** High for a shared ambition and action. No comparable evidence for their ability to win.
+
+### Keke, Chisato, Ren and Sumire @ S3E04
+
+- **Keke.** She wants to know who has the students’ support. Later she clings to a toy on hearing what the juniors aspire to, reports Natsumi’s distraction and checks Kanon’s movement toward the room (E69–76, 301, 330–338, 378–381).
+- **Chisato.** She likely asks how much of a stir the festival made. She can ask a hard question of Tomari and is the likely speaker recognizing growth from outside, with what sounds like Kanon’s assent (E57–61, 273, 398–399).
+- **Ren.** Competition rules, a reminder about practice and a defense of Natsumi’s present worth to the team, before the argument shifts to the future. She is in the photograph at 567.3 s, just left of the board. She can be surprised by what the juniors want (E66, 162, 274–275, 305).
+- **Sumire.** She challenges the students over loyalty, imagines a reason for Natsumi to head for a station and wants assurance they are really on their way this time. Having a theory comes readily to her. Kanon’s detour gives her reason to ask again (E73–76, 159, 185–187).
 
 ### Yuigaoka two-group / Love Live! system @ S3E04
 
 - **Formal rule:** `出場は１校につき １グループ`; the two Yuigaoka formations cannot both independently take the same school entry slot.
 - **Institutional relation:** competition is therefore genuinely zero-sum at the entry gate.
-- **Audience/social relation:** students can like/support both; Kinako rejects enemy framing; Kanon praises Liella!; public observers repeatedly mistake proximity for reunion.
-- **Organizational differentiation:** members correct reunion assumptions and preserve explicit competitive identity.
-- **Developmental relation:** Kanon articulates mutual elevation rather than sabotage; Wien preserves the need to win.
-- **Transition:** **REVISE / EXPAND** reciprocal-rivalry model into **institutionally zero-sum + relationally/developmentally nonzero-sum**.
+- **Public.** Nanami declares support for Liella! and raises Kanon’s presence on the other side. Mei thinks many in her year like both. Students on the street see the groups gathered. Kanon explains the accident. No repeated declaration of reunion (E65–80, 123–133).
+- **Practical difference.** Two separate training parties. A chance meeting, common errand, nine visitors and all eleven on one field in the credits leave the organizational question where the characters put it.
+- **Two demands.** Kanon wants the groups to raise each other’s level. Margarete insists on the need to win the entry (E85–99).
+- **Transition.** REVISE. The rule demands a choice at the point of entry. The possibility of learning from one another despite that constraint matters to Kanon.
 - **Current selection outcome:** OPEN.
-- **Confidence:** high.
+- **Confidence.** High for the rule and several kinds of interaction. Mutual benefit remains a proposal.
 
 ### Compact S3E04 endpoint
 
-> **S3E04 makes the Onitsuka conflict historically causal rather than merely ideological. Natsumi's `お金なら裏切らない` turn follows repeated dream injury; Tomari learned that anti-dream realism from Natsumi and weaponizes it protectively because she expects to remain beside her sister after school-idol relationships may end. Natsumi does not answer by promising success: she accepts future hurt, chooses the genuinely joyful smile school idols made possible, and asks Tomari to keep watching without vetoing risk. The second-years explicitly author a post-senior Liella! future, Kanon is no longer required as final conceptual resolver, Shiki's center success remains compatible with visibility aversion, and the two Yuigaoka groups become formally zero-sum for Love Live! entry while remaining socially and developmentally nonzero-sum.**
+> **S3E04.** As a child Tomari wanted her sister to name another dream. Now she wants to prevent another injury. Natsumi can take both the cost and the pleasure of earning seriously and choose to sing again. She asks her sister for the very thing Tomari says she will always do, watch. Natsumi has named the four’s ambition to the seniors. Later Keke checks Kanon just before Kinako starts a new reading of the pages. Shiki’s particular success has reached Natsumi. One Yuigaoka entry is available. How to fill it and what Tomari thinks now remain open.
 
 
 ---
