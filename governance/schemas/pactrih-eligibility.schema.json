@@ -1,0 +1,496 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/governance/schemas/pactrih-eligibility.schema.json",
+  "title": "PACTRIH eligibility screening record",
+  "description": "One immutable, append-only evidence-sufficiency screening of one scoped profile. It has no field for a score by design.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/SCREENING"
+    }
+  ],
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "subjectId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*:[a-z0-9][a-z0-9-]*@[a-z0-9][a-z0-9-]*$"
+    },
+    "profileId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*:[a-z0-9][a-z0-9-]*@[a-z0-9][a-z0-9-]*~[a-z0-9][a-z0-9-]*$"
+    },
+    "commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^20[0-9]{2}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evidence_id",
+        "repository_path",
+        "anchor",
+        "artifact_sha256",
+        "role"
+      ],
+      "properties": {
+        "evidence_id": {
+          "$ref": "#/$defs/slug"
+        },
+        "repository_path": {
+          "type": "string",
+          "pattern": "^(series|studies)/.+"
+        },
+        "anchor": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "artifact_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "role": {
+          "enum": [
+            "PRIMARY_ANALYSIS",
+            "SEQUENTIAL_READING",
+            "CLAIM_RECORD",
+            "SPECIALIST_ANALYSIS",
+            "ROUTING"
+          ],
+          "description": "ROUTING records locate evidence and can never support an axis alone."
+        }
+      }
+    },
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evidence_id",
+        "finding"
+      ],
+      "properties": {
+        "evidence_id": {
+          "$ref": "#/$defs/slug"
+        },
+        "finding": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "context_id",
+        "model_family",
+        "configuration",
+        "context_description"
+      ],
+      "properties": {
+        "context_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{2,119}$"
+        },
+        "model_family": {
+          "$ref": "#/$defs/text"
+        },
+        "configuration": {
+          "$ref": "#/$defs/text"
+        },
+        "context_description": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "description": "One actual evaluator context. Use NOT_OBSERVABLE where the runtime does not expose a value; never guess."
+    },
+    "gate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "finding",
+        "basis"
+      ],
+      "properties": {
+        "finding": {
+          "enum": [
+            "PASS",
+            "PASS_WITH_LIMITS",
+            "FAIL"
+          ]
+        },
+        "basis": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "axisSufficiency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sufficiency",
+        "supporting",
+        "contrary",
+        "diagnostic_limits",
+        "untested_circumstances"
+      ],
+      "properties": {
+        "sufficiency": {
+          "enum": [
+            "SUFFICIENT",
+            "SUFFICIENT_WITH_LIMITS",
+            "INSUFFICIENT"
+          ]
+        },
+        "supporting": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/citation"
+          }
+        },
+        "contrary": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/citation"
+          }
+        },
+        "diagnostic_limits": {
+          "$ref": "#/$defs/text"
+        },
+        "untested_circumstances": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "SCREENING": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_type",
+        "schema_version",
+        "screening_id",
+        "profile_id",
+        "analysis_subject_id",
+        "display_name",
+        "discovery_status",
+        "analysis_unit",
+        "continuity",
+        "medium",
+        "temporal_scope",
+        "assessed_on",
+        "basis_commit",
+        "methodology_version",
+        "evidence",
+        "evidence_set_sha256",
+        "gates",
+        "axes",
+        "competing_interpretations",
+        "limits",
+        "qualitative_findings",
+        "disposition",
+        "deferral",
+        "review",
+        "execution",
+        "distinct_from",
+        "supersedes_screening_id"
+      ],
+      "properties": {
+        "record_type": {
+          "const": "SCREENING"
+        },
+        "schema_version": {
+          "const": "1"
+        },
+        "screening_id": {
+          "type": "string",
+          "pattern": "^screening:[a-z0-9][a-z0-9:@~.-]*$"
+        },
+        "profile_id": {
+          "$ref": "#/$defs/profileId"
+        },
+        "analysis_subject_id": {
+          "$ref": "#/$defs/subjectId"
+        },
+        "display_name": {
+          "$ref": "#/$defs/text"
+        },
+        "discovery_status": {
+          "enum": [
+            "INCLUDED",
+            "NOT_ENROLLED"
+          ]
+        },
+        "analysis_unit": {
+          "const": "INDIVIDUAL_FICTIONAL_CHARACTER"
+        },
+        "continuity": {
+          "$ref": "#/$defs/text"
+        },
+        "medium": {
+          "$ref": "#/$defs/text"
+        },
+        "temporal_scope": {
+          "$ref": "#/$defs/text"
+        },
+        "assessed_on": {
+          "$ref": "#/$defs/date"
+        },
+        "basis_commit": {
+          "$ref": "#/$defs/commit"
+        },
+        "methodology_version": {
+          "$ref": "#/$defs/text"
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "evidence_set_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "gates": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5"
+          ],
+          "properties": {
+            "E1": {
+              "$ref": "#/$defs/gate"
+            },
+            "E2": {
+              "$ref": "#/$defs/gate"
+            },
+            "E3": {
+              "$ref": "#/$defs/gate"
+            },
+            "E4": {
+              "$ref": "#/$defs/gate"
+            },
+            "E5": {
+              "$ref": "#/$defs/gate"
+            }
+          }
+        },
+        "axes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "P",
+            "A",
+            "C",
+            "T",
+            "R",
+            "I",
+            "H"
+          ],
+          "properties": {
+            "P": {
+              "$ref": "#/$defs/axisSufficiency"
+            },
+            "A": {
+              "$ref": "#/$defs/axisSufficiency"
+            },
+            "C": {
+              "$ref": "#/$defs/axisSufficiency"
+            },
+            "T": {
+              "$ref": "#/$defs/axisSufficiency"
+            },
+            "R": {
+              "$ref": "#/$defs/axisSufficiency"
+            },
+            "I": {
+              "$ref": "#/$defs/axisSufficiency"
+            },
+            "H": {
+              "$ref": "#/$defs/axisSufficiency"
+            }
+          }
+        },
+        "competing_interpretations": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "limits": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "qualitative_findings": {
+          "$ref": "#/$defs/text"
+        },
+        "disposition": {
+          "$ref": "#/$defs/disposition"
+        },
+        "deferral": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "reason",
+                "triggers"
+              ],
+              "properties": {
+                "reason": {
+                  "$ref": "#/$defs/text"
+                },
+                "triggers": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "condition",
+                      "paths"
+                    ],
+                    "properties": {
+                      "condition": {
+                        "$ref": "#/$defs/text"
+                      },
+                      "paths": {
+                        "type": "array",
+                        "minItems": 0,
+                        "items": {
+                          "type": "string",
+                          "pattern": "^(series|studies)/.+"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "review": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "screener_disposition",
+            "reviewer_disposition",
+            "adopted_disposition",
+            "admission_challenges",
+            "deferral_challenges",
+            "reconciliation"
+          ],
+          "properties": {
+            "screener_disposition": {
+              "$ref": "#/$defs/disposition"
+            },
+            "reviewer_disposition": {
+              "$ref": "#/$defs/disposition"
+            },
+            "adopted_disposition": {
+              "$ref": "#/$defs/disposition"
+            },
+            "admission_challenges": {
+              "type": "array",
+              "minItems": 0,
+              "items": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "deferral_challenges": {
+              "type": "array",
+              "minItems": 0,
+              "items": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "reconciliation": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        },
+        "execution": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "screener",
+            "reviewer"
+          ],
+          "properties": {
+            "screener": {
+              "$ref": "#/$defs/context"
+            },
+            "reviewer": {
+              "$ref": "#/$defs/context"
+            }
+          }
+        },
+        "distinct_from": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "record_id",
+              "distinction"
+            ],
+            "properties": {
+              "record_id": {
+                "type": "string",
+                "pattern": "^(baseline|screening):"
+              },
+              "distinction": {
+                "$ref": "#/$defs/text"
+              }
+            }
+          }
+        },
+        "supersedes_screening_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "disposition": {
+      "enum": [
+        "ELIGIBLE",
+        "ELIGIBLE_WITH_LIMITS",
+        "PARTIALLY_SUPPORTED",
+        "DEFERRED_EVIDENCE",
+        "BLOCKED_AUTHORITY"
+      ]
+    }
+  }
+}

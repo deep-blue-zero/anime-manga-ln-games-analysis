@@ -1,0 +1,289 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/governance/schemas/pactrih-calibration.schema.json",
+  "title": "PACTRIH blind calibration exercise",
+  "description": "One append-only blind reassessment of a calibration anchor. Deviations are derived by tooling and never recalibrate a score.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/CALIBRATION"
+    }
+  ],
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "subjectId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*:[a-z0-9][a-z0-9-]*@[a-z0-9][a-z0-9-]*$"
+    },
+    "profileId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*:[a-z0-9][a-z0-9-]*@[a-z0-9][a-z0-9-]*~[a-z0-9][a-z0-9-]*$"
+    },
+    "commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^20[0-9]{2}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+    },
+    "score": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10
+    },
+    "confidence": {
+      "enum": [
+        "LOW",
+        "MODERATE",
+        "HIGH"
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evidence_id",
+        "repository_path",
+        "anchor",
+        "artifact_sha256",
+        "role"
+      ],
+      "properties": {
+        "evidence_id": {
+          "$ref": "#/$defs/slug"
+        },
+        "repository_path": {
+          "type": "string",
+          "pattern": "^(series|studies)/.+"
+        },
+        "anchor": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "artifact_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "role": {
+          "enum": [
+            "PRIMARY_ANALYSIS",
+            "SEQUENTIAL_READING",
+            "CLAIM_RECORD",
+            "SPECIALIST_ANALYSIS",
+            "ROUTING"
+          ],
+          "description": "ROUTING records locate evidence and can never support an axis alone."
+        }
+      }
+    },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "context_id",
+        "model_family",
+        "configuration",
+        "context_description"
+      ],
+      "properties": {
+        "context_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{2,119}$"
+        },
+        "model_family": {
+          "$ref": "#/$defs/text"
+        },
+        "configuration": {
+          "$ref": "#/$defs/text"
+        },
+        "context_description": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "description": "One actual evaluator context. Use NOT_OBSERVABLE where the runtime does not expose a value; never guess."
+    },
+    "blindPosition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "score",
+        "rationale",
+        "confidence"
+      ],
+      "properties": {
+        "score": {
+          "$ref": "#/$defs/score"
+        },
+        "rationale": {
+          "$ref": "#/$defs/text"
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      }
+    },
+    "evaluator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "execution",
+        "axes",
+        "notes"
+      ],
+      "properties": {
+        "execution": {
+          "$ref": "#/$defs/context"
+        },
+        "axes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "P",
+            "A",
+            "C",
+            "T",
+            "R",
+            "I",
+            "H"
+          ],
+          "properties": {
+            "P": {
+              "$ref": "#/$defs/blindPosition"
+            },
+            "A": {
+              "$ref": "#/$defs/blindPosition"
+            },
+            "C": {
+              "$ref": "#/$defs/blindPosition"
+            },
+            "T": {
+              "$ref": "#/$defs/blindPosition"
+            },
+            "R": {
+              "$ref": "#/$defs/blindPosition"
+            },
+            "I": {
+              "$ref": "#/$defs/blindPosition"
+            },
+            "H": {
+              "$ref": "#/$defs/blindPosition"
+            }
+          }
+        },
+        "notes": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "CALIBRATION": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_type",
+        "schema_version",
+        "exercise_id",
+        "csv_character",
+        "profile_id",
+        "analysis_subject_id",
+        "run_on",
+        "methodology_version",
+        "basis_commit",
+        "evidence",
+        "evidence_set_sha256",
+        "evidence_scope_relation",
+        "packet_sha256",
+        "blinding",
+        "evaluators",
+        "interpretation",
+        "disposition"
+      ],
+      "properties": {
+        "record_type": {
+          "const": "CALIBRATION"
+        },
+        "schema_version": {
+          "const": "1"
+        },
+        "exercise_id": {
+          "type": "string",
+          "pattern": "^calibration:[a-z0-9][a-z0-9:@~.-]*$"
+        },
+        "csv_character": {
+          "$ref": "#/$defs/text"
+        },
+        "profile_id": {
+          "$ref": "#/$defs/profileId"
+        },
+        "analysis_subject_id": {
+          "$ref": "#/$defs/subjectId"
+        },
+        "run_on": {
+          "$ref": "#/$defs/date"
+        },
+        "methodology_version": {
+          "$ref": "#/$defs/text"
+        },
+        "basis_commit": {
+          "$ref": "#/$defs/commit"
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "evidence_set_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "evidence_scope_relation": {
+          "enum": [
+            "SAME_AS_ESTABLISHED",
+            "NARROWER",
+            "BROADER",
+            "DIFFERENT",
+            "ESTABLISHED_BASIS_UNKNOWN"
+          ]
+        },
+        "packet_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "blinding": {
+          "$ref": "#/$defs/text"
+        },
+        "evaluators": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/evaluator"
+          }
+        },
+        "interpretation": {
+          "$ref": "#/$defs/text"
+        },
+        "disposition": {
+          "enum": [
+            "NO_ACTION",
+            "MONITOR",
+            "EVIDENCE_REVIEW_OPENED",
+            "METHODOLOGY_REVIEW_PROPOSED"
+          ]
+        }
+      }
+    }
+  }
+}

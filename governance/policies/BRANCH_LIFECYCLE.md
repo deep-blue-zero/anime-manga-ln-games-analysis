@@ -21,6 +21,10 @@ The discovery agent uses the reusable `character-registry` branch with at most o
 
 The reconstruction evaluator uses the reusable `character-reconstruction` branch with at most one open PR; it may change only the reconstruction outputs: the capability registry partitions under `characters/reconstruction_capabilities/`, `characters/CHARACTER_RECONSTRUCTION_INDEX.md` and the namespace pages under `characters/reconstruction_index/`; series or study branches never carry those files. The same retention rules apply. See `CHARACTER_RECONSTRUCTION_MAINTENANCE.md`.
 
+## Continuing PACTRIH assessment
+
+The PACTRIH assessor shares the ordinary study branch `studies/pactrih-ethical-topology` with any other work on that study, with at most one open PR. Owner-directed method or atlas work and a routine assessment run do not proceed on it at the same time. See `PACTRIH_ETHICAL_ASSESSMENT_MAINTENANCE.md`.
+
 ## Continuing maintenance branches
 
 Repository maintenance uses two continuing branches, open to any agent or the owner:

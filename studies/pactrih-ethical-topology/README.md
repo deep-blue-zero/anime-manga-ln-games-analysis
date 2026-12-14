@@ -11,7 +11,7 @@ do_not_use_as_current_authority: false
 
 # PACTRIH Ethical Topology
 
-This study root holds the PACTRIH ethical-topology framework, canonical machine-readable data, a reproducible interactive atlas, validation tooling, and audit material. CSV v13 / atlas v4 contains 117 subjects: 102 characters/entities, 7 factions, and 8 historical agents. The 17 additions are scoped character assessments from the owner's two requested batches; Psycho-Pass is deferred. All 100 inherited records remain verbatim.
+This study root holds the PACTRIH ethical-topology framework, canonical machine-readable data, a reproducible interactive atlas, validation tooling, and audit material. The [release manifest](audits/release_manifest.json) gives the current version and counts. All 100 inherited records remain verbatim; every later row is a scoped character assessment.
 
 ## Intended layout
 
@@ -19,23 +19,34 @@ This study root holds the PACTRIH ethical-topology framework, canonical machine-
 - `data/` — canonical machine-readable datasets and schemas. The numerical dataset should be the source of truth for generated atlas artifacts.
 - `interactive/` — generated human-facing interactive deliverables such as the atlas and self-report survey.
 - `scripts/` — deterministic generation, validation, and analysis tooling.
+- `maintenance/` — eligibility, assessment, currentness and calibration records.
 - `audits/` — manifests, validation reports, and reproducibility checks.
 - `CHANGELOG.md` — study-level version and milestone history.
 
 ## Current release and retained baseline
 
-- [Canonical CSV v13](data/pactrih_scores.csv) — the 100-row v12 prefix is preserved byte-for-byte and 17 new assessments are appended. The original prefix's encoding conversion remains reversible to the supplied v12 source hash.
+- [Canonical CSV](data/pactrih_scores.csv) — the 100-row v12 prefix is preserved byte-for-byte and new assessments are appended. The original prefix's encoding conversion remains reversible to the supplied v12 source hash.
 - [Interactive Ethical Atlas v4](interactive/atlas.html) — standalone HTML rebuilt from the CSV with documented PCA and Ward conventions. Download it and open the local file in a modern browser; GitHub's source viewer does not execute it. Initial use needs no server or network. Hosting is outside this release.
 - [Scoring protocol](methodology/SCORING_PROTOCOL.md) and [addition review](audits/ADDITION_REVIEW.md) — source/era boundaries, per-axis evidence, counterevidence, confidence, independent review and final dispositions.
 - [Release manifest](audits/release_manifest.json) and [projection metadata](audits/projection_metadata.json) — current versions, artifact hashes, PCA parameters and cluster continuity.
 - [Historical source manifest](audits/source_manifest.json) and [import receipt](audits/IMPORT_RECEIPT.md) — unchanged records of the v12/v3 import. The original artifacts remain recoverable at the recorded Git basis.
 
-Interpretive scores remain provisional. The new dossiers assess 17 defined profiles; they do not independently revalidate the 100 inherited interpretations. A successful build establishes numerical consistency and reproducibility, not the truth of an ethical judgment. Current source boundaries belong to the linked dossiers, not to an unqualified whole-franchise claim.
+Interpretive scores remain provisional. The v13 dossiers and the later [assessment records](maintenance/README.md) each assess one defined profile; they do not independently revalidate the 100 inherited interpretations. A successful build establishes numerical consistency and reproducibility, not the truth of an ethical judgment. Current source boundaries belong to the linked dossiers, not to an unqualified whole-franchise claim.
 
-**Candidate acceptance:** analytical review and deterministic/DOM checks are
-complete. Real-browser smoke verification remains pending, so the v13/v4 PR
-must remain draft until that gate is completed. See the
-[validation report](audits/VALIDATION_REPORT.md) for the exact boundary.
+**Release acceptance:** each release needs a real-browser check of its exact
+atlas. The [browser record](audits/BROWSER_ACCEPTANCE.md) says what was and was
+not tested, and the validator refuses an atlas it does not name.
+
+## Assessment maintenance
+
+A recurring assessor can look for new candidates, screen their evidence, prepare
+assessments and watch published profiles for changed evidence. An assessment
+arrives in a PR with its release, and **the owner's merge publishes the scores**.
+The assessor never edits a published score or merges its own work.
+
+- [Eligibility and assessment protocol](methodology/ELIGIBILITY_AND_ASSESSMENT_PROTOCOL.md) and [calibration and drift](methodology/CALIBRATION_AND_DRIFT.md) — the method.
+- [Maintenance records](maintenance/README.md) — screenings, deferrals, assessments and evidence reviews. The CSV is what is published.
+- [Pilot report](audits/MAINTENANCE_PILOT_2026-12-14.md) — the first run, with its disagreements and limits.
 
 ## Validation and future changes
 

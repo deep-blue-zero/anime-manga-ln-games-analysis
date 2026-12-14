@@ -49,7 +49,11 @@ controls did not change during that bookkeeping step. The final candidate's
 study checks and author preflight are verified again before commit; the full
 527-test result remains attributed to its actual tested tree.
 
-## Browser acceptance remains pending
+## Browser acceptance
+
+**Completed on 2026-12-14**, after the release had merged. The result and its
+limits are in [BROWSER_ACCEPTANCE.md](BROWSER_ACCEPTANCE.md). The rest of this
+section records the state on 2026-12-10, when the check could not be done.
 
 The runtime's system Chromium launcher has no installed browser binary. The
 Playwright browser installation request returned HTTP 403. The available cloud
@@ -58,12 +62,9 @@ attempt was made to bypass that restriction. Consequently this session has not
 observed real rendering, browser interaction or a browser network trace.
 
 Any separately completed DOM simulation is a code-level interaction test, not a
-substitute for those observations. The study's required offline browser smoke
-check remains pending. Keep the PR in draft until that check is completed and
-recorded; do not infer readiness for integration from Python/Node tests or the
-repository audit alone.
+substitute for those observations.
 
-The remaining manual/browser check is the existing study procedure: ethics/PCA,
+The check required then was the existing study procedure: ethics/PCA,
 all k=8/10/12 cluster views, all unit filters and marker shapes, search/selection,
 four-profile radar, nearest-neighbor selection, labels and clear; verify absence
 of page errors and external requests. Include the seventeen scoped names and

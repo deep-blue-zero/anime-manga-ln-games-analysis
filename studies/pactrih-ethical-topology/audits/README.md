@@ -10,5 +10,9 @@ The validator checks the manifest against independent frozen-source pins. Re-run
 
 [CROSS_REVIEW.md](CROSS_REVIEW.md), [TECHNICAL_REVIEW.md](TECHNICAL_REVIEW.md),
 [DOM_VERIFICATION.md](DOM_VERIFICATION.md) and [VALIDATION_REPORT.md](VALIDATION_REPORT.md)
-separate semantic review, numerical/code review, DOM simulation and the still
-pending real-browser acceptance gate. Passing one does not imply the others.
+separate semantic review, numerical/code review and DOM simulation.
+[BROWSER_ACCEPTANCE.md](BROWSER_ACCEPTANCE.md) records the real-browser check.
+Passing one does not imply the others.
+
+[MAINTENANCE_PILOT_2026-12-14.md](MAINTENANCE_PILOT_2026-12-14.md) reports the
+first run of the assessment-maintenance method.

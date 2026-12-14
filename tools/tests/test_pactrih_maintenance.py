@@ -1,0 +1,481 @@
+"""Tests for the PACTRIH maintenance ledgers: sequence, evidence binding and refusals."""
+
+from __future__ import annotations
+
+import copy
+import json
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools"))
+import pactrih_maintenance as pm  # noqa: E402
+from character_index_core import DomainError, GitSnapshot, schema_errors  # noqa: E402
+
+SUBJECT = "series-a:person@manga"
+PROFILE = SUBJECT + "~whole-run"
+READING = "series/series-a/READING.md"
+LEDGER = "series/series-a/LEDGER.md"
+FRONT = "---\nstatus: {status}\nsupersedes: []\nsuperseded_by: []\ndo_not_use_as_current_authority: {veto}\n---\n"
+TEXT = FRONT.format(status="canonical", veto="false") + "# Reading\n\n## Kept promise\n\nShe keeps it.\n\n## Other\n\nUnrelated.\n"
+CSV_HEADER = "Character,P,A,C,T,R,I,H,Type,Humane Regard,Moral Structure,Unit\n"
+CSV_ROW = "Old Person,5,5,5,5,5,5,5,Type,5.0,5.0,Character\n"
+POLICY = {
+    "schema": pm.POLICY_SCHEMA, "operating_phase": "PILOT", "pilot_acceptance_record": None,
+    "workload": {"new_screenings_per_run": 5, "new_assessments_per_run": 2, "calibration_interval_days": 7},
+}
+BASELINE = {
+    "record_type": "BASELINE", "schema_version": "1", "baseline_id": "baseline:old-person",
+    "csv_character": "Old Person", "provenance_release": "v12", "profile_id": None, "analysis_subject_id": None,
+    "binding_status": "UNBOUND", "binding_note": "No recorded basis.", "basis_commit": None, "evidence": [],
+    "evidence_set_sha256": None,
+}
+
+
+def context(name: str, family: str = "Family A") -> dict:
+    return {"context_id": name, "model_family": family, "configuration": "NOT_OBSERVABLE",
+            "context_description": "Test context."}
+
+
+def git(root: Path, *args: str) -> str:
+    return subprocess.run(
+        ["git", "-c", "user.name=T", "-c", "user.email=t@example.invalid", "-c", "core.autocrlf=false", *args],
+        cwd=root, check=True, capture_output=True, text=True, encoding="utf-8").stdout.strip()
+
+
+class PactrihCase(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.temporary = tempfile.TemporaryDirectory()
+        cls.root = Path(cls.temporary.name)
+        git(cls.root, "init", "-q", "-b", "main")
+        for path in sorted(set(pm.SCHEMA_PATHS.values())):
+            cls.put(path, (ROOT / path).read_bytes())
+        cls.put(pm.POLICY_PATH, json.dumps(POLICY))
+        cls.put(READING, TEXT)
+        cls.put(LEDGER, TEXT)
+        cls.put(pm.CSV_PATH, CSV_HEADER + CSV_ROW)
+        cls.first = cls.commit("evidence")
+        cls.put(pm.BASELINE_PATH, json.dumps(BASELINE) + "\n")
+        cls.put(pm.EXERCISES_PATH, "")
+        cls.put(pm.ANCHOR_BANK_PATH, json.dumps({"anchors": [
+            {"csv_character": "Old Person", "configuration": "MIDDLE", "pattern": {"C": ">=5"}, "blind_ready": False}]}))
+        cls.put(pm.CHECKPOINT_PATH, json.dumps({"schema": "pactrih/checkpoint/v1", "reviewed_main_sha": cls.first,
+                                                "updated_on": "2026-12-14", "open_leads": []}))
+        cls.base = cls.commit("baseline")
+        cls.schemas = pm.load_schemas(lambda path: (cls.root / path).read_bytes())
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.temporary.cleanup()
+
+    @classmethod
+    def put(cls, path: str, data) -> None:
+        target = cls.root / path
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data if isinstance(data, bytes) else data.encode("utf-8"))
+
+    @classmethod
+    def commit(cls, message: str) -> str:
+        git(cls.root, "add", "-A")
+        git(cls.root, "commit", "-q", "--allow-empty", "-m", message)
+        return git(cls.root, "rev-parse", "HEAD")
+
+    def setUp(self):
+        git(self.root, "reset", "-q", "--hard", self.base)
+        git(self.root, "clean", "-fdq")
+
+    def evidence(self, commit=None, anchor="kept-promise"):
+        snapshot = GitSnapshot.from_commit(self.root, commit or self.first, paths={READING})
+        return pm.bind_evidence(snapshot, [
+            {"evidence_id": "e01", "role": "SEQUENTIAL_READING", "repository_path": READING, "anchor": anchor}])
+
+    def screening(self, **changes):
+        evidence = self.evidence()
+        cite = [{"evidence_id": "e01", "finding": "Keeps a costly promise in chapter two."}]
+        record = {
+            "record_type": "SCREENING", "schema_version": "1", "screening_id": "screening:person-1",
+            "profile_id": PROFILE, "analysis_subject_id": SUBJECT, "display_name": "Person",
+            "discovery_status": "INCLUDED", "analysis_unit": "INDIVIDUAL_FICTIONAL_CHARACTER",
+            "continuity": "Manga", "medium": "Manga", "temporal_scope": "Volumes 1-3", "assessed_on": "2026-12-14",
+            "basis_commit": self.first, "methodology_version": "PACTRIH-ASSESSMENT-1.0", "evidence": evidence,
+            "evidence_set_sha256": pm.evidence_digest(PROFILE, evidence),
+            "gates": {gate: {"finding": "PASS", "basis": "Definite."} for gate in ("E1", "E2", "E3", "E4", "E5")},
+            "axes": {axis: {"sufficiency": "SUFFICIENT", "supporting": cite, "contrary": [],
+                            "diagnostic_limits": "One volume.", "untested_circumstances": "Extremes."}
+                     for axis in pm.AXES},
+            "competing_interpretations": [], "limits": [], "qualitative_findings": "Keeps promises.",
+            "disposition": "ELIGIBLE", "deferral": None,
+            "review": {"screener_disposition": "ELIGIBLE", "reviewer_disposition": "ELIGIBLE",
+                       "adopted_disposition": "ELIGIBLE", "admission_challenges": [], "deferral_challenges": [],
+                       "reconciliation": "Both agree."},
+            "execution": {"screener": context("screener"), "reviewer": context("reviewer")},
+            "distinct_from": [], "supersedes_screening_id": None,
+        }
+        record.update(changes)
+        return record
+
+    def assessment(self, **changes):
+        evidence = self.evidence()
+        cite = [{"evidence_id": "e01", "finding": "Keeps a costly promise in chapter two."}]
+        blind = {axis: {"score": 6, "rationale": "Reason.", "confidence": "MODERATE"} for axis in pm.AXES}
+        record = {
+            "record_type": "ASSESSMENT", "schema_version": "1", "assessment_id": "assessment:person-1",
+            "profile_id": PROFILE, "analysis_subject_id": SUBJECT, "csv_character": "Person (manga)",
+            "screening_id": "screening:person-1", "relation": "INITIAL", "supersedes": None, "continuity": "Manga",
+            "temporal_scope": "Volumes 1-3", "assessed_on": "2026-12-14",
+            "methodology_version": "PACTRIH-ASSESSMENT-1.0", "basis_commit": self.first, "evidence": evidence,
+            "evidence_set_sha256": pm.evidence_digest(PROFILE, evidence),
+            "axes": {axis: {"score": 6, "rationale": "Reason.", "supporting": cite, "contrary": [],
+                            "alternative": {"score": 7, "reason_not_adopted": "Thin."}, "confidence": "MODERATE",
+                            "limits": "One volume.", "anchor_comparison": "Near the middle anchor."}
+                     for axis in pm.AXES},
+            "independent": {"principal": blind, "critic": copy.deepcopy(blind)},
+            "reconciliation": {"summary": "Agreed.", "axes": {}, "eligibility_reconsidered": "Still supported."},
+            "execution": {"principal": context("principal"), "critic": context("critic"),
+                          "integrator": context("integrator"), "independence_class": "SAME_MODEL_FAMILY",
+                          "critic_blinding": "Saw only the packet."},
+            "limits": ["One volume."],
+        }
+        record.update(changes)
+        return record
+
+    def transition(self, target, before, after, cites=(), number=1, decision=None):
+        return {"record_type": "TRANSITION", "schema_version": "1", "transition_id": f"transition:person-{number}",
+                "analysis_subject_id": SUBJECT, "target_id": target, "recorded_on": "2026-12-14", "from": before,
+                "to": after, "reason": "Stated reason.", "cites": list(cites), "decision_record": decision}
+
+    def review(self, target, conclusion="REASSESSMENT_REQUIRED", number=1):
+        evidence = self.evidence()
+        return {"record_type": "EVIDENCE_REVIEW", "schema_version": "1", "review_id": f"review:person-{number}",
+                "profile_id": PROFILE, "analysis_subject_id": SUBJECT, "target_id": target,
+                "reviewed_on": "2026-12-14", "methodology_version": "PACTRIH-ASSESSMENT-1.0",
+                "basis_commit": self.first, "evidence": evidence,
+                "evidence_set_sha256": pm.evidence_digest(PROFILE, evidence), "evidence_difference": "A correction.",
+                "axis_effects": {"C": "The promise was coerced."}, "critic_finding": "Agrees.",
+                "conclusion": conclusion, "rationale": "Reason.",
+                "execution": {"reviewer": context("review-1"), "critic": context("review-2")}}
+
+    def problems(self, *records, policy=None):
+        rows = [(pm.partition_path(record), index, record)
+                for index, record in enumerate([BASELINE, *records], 1)]
+        failures = []
+        for path, line, record in rows:
+            failures.extend(schema_errors(record, self.schemas[record["record_type"]], path, line_number=line))
+        return failures or pm.sequence_errors(pm.Ledgers(rows), policy or POLICY)
+
+    def refuse(self, text, *records, policy=None):
+        self.assertRegex("\n".join(self.problems(*records, policy=policy)), text)
+
+
+class SequenceTests(PactrihCase):
+    def test_complete_candidate_is_accepted(self):
+        self.assertEqual(self.problems(self.screening(), self.assessment()), [])
+
+    def test_unsupported_axis_blocks_eligibility_and_scoring(self):
+        screening = self.screening()
+        screening["axes"]["T"]["sufficiency"] = "INSUFFICIENT"
+        self.refuse("unsupported axes T", screening)
+        screening.update(disposition="PARTIALLY_SUPPORTED", deferral={
+            "reason": "No test of T.", "triggers": [{"condition": "New volume.", "paths": [LEDGER]}]})
+        screening["review"]["adopted_disposition"] = "PARTIALLY_SUPPORTED"
+        self.assertEqual(self.problems(screening), [])
+        self.refuse("must not be scored", screening, self.assessment())
+
+    def test_scoring_needs_a_screening_and_every_axis(self):
+        self.refuse("no recorded screening", self.assessment())
+        assessment = self.assessment()
+        del assessment["axes"]["H"]
+        self.refuse("lacks a required property", self.screening(), assessment)
+
+    def test_invalid_scores_are_rejected(self):
+        for value in (11, -1, 6.5, "6", True, None):
+            with self.subTest(value=value):
+                assessment = self.assessment()
+                assessment["axes"]["P"]["score"] = value
+                self.assertTrue(self.problems(self.screening(), assessment))
+
+    def test_screening_cannot_carry_a_score(self):
+        for text in ("Suggests P=8.", "A clear 8/10.", "Would score about 7."):
+            with self.subTest(text=text):
+                self.refuse("must not propose", self.screening(limits=[text]))
+        self.assertEqual(self.problems(self.screening(competing_interpretations=["Episode 8 scene 3 reads both ways."])), [])
+
+    def test_eligible_with_limits_must_state_them(self):
+        screening = self.screening(disposition="ELIGIBLE_WITH_LIMITS")
+        screening["review"]["adopted_disposition"] = "ELIGIBLE_WITH_LIMITS"
+        self.refuse("must state its limits", screening)
+
+    def test_independent_contexts_are_required(self):
+        same = self.screening(execution={"screener": context("same"), "reviewer": context("same")})
+        self.refuse("not an independent context", same)
+        assessment = self.assessment()
+        assessment["execution"]["critic"] = context("principal")
+        self.refuse("separate contexts", self.screening(), assessment)
+        assessment["execution"]["critic"] = context("screener")
+        self.refuse("screening context must not also score", self.screening(), assessment)
+
+    def test_one_model_family_is_not_cross_provider_review(self):
+        assessment = self.assessment()
+        assessment["execution"]["independence_class"] = "DIFFERENT_MODEL_FAMILIES"
+        self.refuse("SAME_MODEL_FAMILY", self.screening(), assessment)
+
+    def test_disagreement_needs_a_resolution_and_limits_confidence(self):
+        assessment = self.assessment()
+        assessment["independent"]["critic"]["C"]["score"] = 3
+        self.refuse("C: independent or adopted scores differ", self.screening(), assessment)
+        assessment["reconciliation"]["axes"]["C"] = "The promise in chapter two decides it."
+        self.assertEqual(self.problems(self.screening(), assessment), [])
+        assessment["axes"]["C"]["confidence"] = "HIGH"
+        self.refuse("cannot carry HIGH confidence", self.screening(), assessment)
+
+    def test_routing_records_cannot_support_an_axis(self):
+        evidence = [{**self.evidence()[0], "role": "ROUTING"}]
+        self.refuse("beyond a routing record", self.screening(
+            evidence=evidence, evidence_set_sha256=pm.evidence_digest(PROFILE, evidence)))
+
+    def test_ambiguous_identity_is_rejected(self):
+        self.refuse("not a profile of", self.screening(analysis_subject_id="series-a:other@manga"))
+        self.assertTrue(self.problems(self.screening(analysis_subject_id="series-a:person")))
+        self.assertTrue(self.problems(self.screening(analysis_unit="Faction")))
+
+    def test_a_second_profile_must_explain_the_first(self):
+        first, other = self.screening(), PROFILE + "-late"
+        second = self.screening(screening_id="screening:person-2", profile_id=other,
+                                evidence_set_sha256=pm.evidence_digest(other, self.evidence()))
+        self.refuse("distinct_from must explain", first, second)
+        second["distinct_from"] = [{"record_id": "screening:person-1", "distinction": "Later period."}]
+        self.assertEqual(self.problems(first, second), [])
+
+    def test_duplicates_are_rejected(self):
+        self.refuse("must supersede the current screening", self.screening(),
+                    self.screening(screening_id="screening:person-2"))
+        self.refuse("duplicate assessment", self.screening(), self.assessment(),
+                    self.assessment(assessment_id="assessment:person-2", csv_character="Other"))
+        self.refuse("duplicate record id", self.screening(), self.screening())
+        self.refuse("already names", self.screening(), self.assessment(csv_character="Old Person"))
+
+    def test_own_outputs_are_never_evidence(self):
+        evidence = [{**self.evidence()[0], "repository_path": pm.STUDY_ROOT + "audits/DOSSIER.md"}]
+        self.refuse("never evidence", self.screening(
+            evidence=evidence, evidence_set_sha256=pm.evidence_digest(PROFILE, evidence)))
+
+
+class LifecycleTests(PactrihCase):
+    target = "assessment:person-1"
+
+    def accepted(self):
+        return {**POLICY, "operating_phase": "ROUTINE", "pilot_acceptance_record": "governance/reports/A.md"}
+
+    def test_a_score_needs_the_routine_phase_and_its_control(self):
+        move = self.transition(self.target, "CANDIDATE", "REVIEWED", decision=pm.POLICY_PATH)
+        records = (self.screening(), self.assessment(), move)
+        self.refuse("requires the ROUTINE phase", *records)
+        self.assertEqual(self.problems(*records, policy=self.accepted()), [])
+        self.refuse("decision record", *records[:2], {**move, "decision_record": "a comment"}, policy=self.accepted())
+
+    def test_reassessment_must_cite_a_material_review(self):
+        move = self.transition(self.target, "CANDIDATE", "REASSESSMENT_REQUIRED", ["review:person-1"])
+        base = (self.screening(), self.assessment())
+        self.refuse("must cite the review", *base, self.review(self.target, "NO_MATERIAL_EFFECT"), move)
+        self.assertEqual(self.problems(*base, self.review(self.target), move), [])
+
+    def test_candidate_never_retires_accepted_authority(self):
+        records = [self.screening(), self.assessment(),
+                   self.transition(self.target, "CANDIDATE", "REVIEWED", decision=pm.POLICY_PATH),
+                   self.review(self.target),
+                   self.transition(self.target, "REVIEWED", "REASSESSMENT_REQUIRED", ["review:person-1"], 2),
+                   self.assessment(assessment_id="assessment:person-2", supersedes=self.target,
+                                   relation="EVIDENCE_UPDATE"),
+                   self.transition(self.target, "REASSESSMENT_REQUIRED", "SUPERSEDED", ["assessment:person-2"], 3)]
+        self.refuse("a candidate never retires", *records, policy=self.accepted())
+        promote = self.transition("assessment:person-2", "CANDIDATE", "REVIEWED", (), 4, pm.POLICY_PATH)
+        self.assertEqual(self.problems(*records[:-1], promote, records[-1], policy=self.accepted()), [])
+
+    def test_invalid_transitions_are_rejected(self):
+        self.refuse("not a lifecycle transition", self.screening(), self.assessment(),
+                    self.transition(self.target, "CANDIDATE", "INHERITED"))
+        self.refuse("is CANDIDATE, not REVIEWED", self.screening(), self.assessment(),
+                    self.transition(self.target, "REVIEWED", "SUPERSEDED"))
+
+    def test_canonical_rows_need_acceptance(self):
+        rows = [(pm.partition_path(record), 1, record) for record in (BASELINE, self.screening(), self.assessment())]
+        scores = pm.load_scores((CSV_HEADER + CSV_ROW + CSV_ROW.replace("Old Person", "Person (manga)")).encode())
+        self.assertIn("no baseline record or REVIEWED assessment", "\n".join(pm.admission_errors(pm.Ledgers(rows), scores)))
+        move = self.transition(self.target, "CANDIDATE", "REVIEWED", decision=pm.POLICY_PATH)
+        rows.append((pm.partition_path(move), 2, move))
+        self.assertIn("differs from its REVIEWED", "\n".join(pm.admission_errors(pm.Ledgers(rows), scores)))
+        scores["Person (manga)"].update({axis: "6" for axis in pm.AXES})
+        self.assertEqual(pm.admission_errors(pm.Ledgers(rows), scores), [])
+        del scores["Old Person"]
+        self.assertIn("is missing", "\n".join(pm.admission_errors(pm.Ledgers(rows), scores)))
+
+
+class EvidenceTests(PactrihCase):
+    def change(self, path, text):
+        self.put(path, text)
+        return self.commit("change")
+
+    def changes(self, commit, evidence=None):
+        prefixes = ("series/",)
+        basis, current = (GitSnapshot.from_commit(self.root, sha, paths=(), prefixes=prefixes) for sha in (self.first, commit))
+        return [item["change"] for item in pm.evidence_changes(
+            evidence or self.evidence(), basis, current, pm.AuthorityGraph(basis), pm.AuthorityGraph(current))]
+
+    def test_change_outside_the_cited_section_is_distinguished(self):
+        self.assertEqual(self.changes(self.change(READING, TEXT.replace("Unrelated", "Edited"))), ["CITED_SECTION_UNCHANGED"])
+        self.assertEqual(self.changes(self.change(READING, TEXT.replace("keeps it", "breaks it"))), ["CITED_SECTION_CHANGED"])
+        self.assertEqual(self.changes(self.change(READING, TEXT.replace("Kept promise", "Renamed"))), ["ANCHOR_MISSING"])
+
+    def test_lost_authority_and_removal_are_reported(self):
+        retired = TEXT.replace("do_not_use_as_current_authority: false", "do_not_use_as_current_authority: true")
+        self.assertIn("AUTHORITY_CHANGED", self.changes(self.change(READING, retired)))
+        (self.root / READING).unlink()
+        self.assertEqual(self.changes(self.commit("remove")), ["MISSING"])
+
+    def test_digest_binds_profile_evidence_and_bytes(self):
+        evidence = self.evidence()
+        digest = pm.evidence_digest(PROFILE, evidence)
+        self.assertNotEqual(digest, pm.evidence_digest(PROFILE + "-x", evidence))
+        self.assertNotEqual(digest, pm.evidence_digest(PROFILE, [{**evidence[0], "artifact_sha256": "0" * 64}]))
+        self.assertEqual(digest, pm.evidence_digest(PROFILE, [dict(reversed(list(evidence[0].items())))]))
+        self.refuse("evidence_set_sha256", self.screening(evidence_set_sha256="0" * 64))
+
+    def test_append_is_idempotent_and_detects_midrun_change(self):
+        record = self.screening()
+        self.assertIn("appended", pm.append_record(self.root, record, self.base))
+        path = self.root / pm.partition_path(record)
+        before = path.read_bytes()
+        self.assertIn("already recorded", pm.append_record(self.root, record, self.base))
+        self.assertEqual(path.read_bytes(), before)
+        with self.assertRaisesRegex(DomainError, "different content"):
+            pm.append_record(self.root, {**record, "medium": "Anime"}, self.base)
+        path.unlink()
+        moved = self.change(READING, TEXT.replace("keeps it", "breaks it"))
+        with self.assertRaisesRegex(DomainError, "evidence changed during the run"):
+            pm.append_record(self.root, record, moved)
+        self.assertFalse(path.exists())
+
+    def test_blind_packet_withholds_judgment(self):
+        packet = pm.blind_packet(self.screening(qualitative_findings="SECRET", limits=["Volumes 1-3 only."]))
+        self.assertNotIn("SECRET", json.dumps(packet))
+        self.assertTrue({"axes", "gates", "disposition", "review"}.isdisjoint(packet))
+
+
+class RepositoryTests(PactrihCase):
+    def validate(self, changed=None):
+        git(self.root, "add", "-A")
+        return pm.validate_pactrih_domain(self.root, GitSnapshot.from_index(self.root), base=self.base, changed=changed)
+
+    def write(self, *records):
+        for record in records:
+            path = self.root / pm.partition_path(record)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            with path.open("ab") as handle:
+                handle.write(json.dumps(record).encode() + b"\n")
+
+    def test_valid_records_pass(self):
+        self.assertEqual(self.validate(), [])
+        self.write(self.screening(), self.assessment())
+        self.assertEqual(self.validate(), [])
+
+    def test_published_history_is_append_only(self):
+        self.put(pm.BASELINE_PATH, json.dumps({**BASELINE, "binding_note": "Rewritten."}) + "\n")
+        self.assertIn("append-only", "\n".join(self.validate()))
+        (self.root / pm.BASELINE_PATH).unlink()
+        self.assertIn("append-only", "\n".join(self.validate()))
+
+    def test_noncurrent_or_unintegrated_evidence_is_refused(self):
+        self.put(READING, TEXT.replace("status: canonical", "status: draft_noncurrent"))
+        side = self.commit("unmerged draft")
+        evidence = self.evidence(side)
+        self.write(self.screening(basis_commit=side, evidence=evidence,
+                                  evidence_set_sha256=pm.evidence_digest(PROFILE, evidence)))
+        self.assertIn("not integrated main history", "\n".join(self.validate()))
+        graph = pm.AuthorityGraph(GitSnapshot.from_commit(self.root, side, paths=(), prefixes=("series/",)))
+        self.assertIn("not current authority", "\n".join(pm.authority_errors(self.screening(), graph)))
+
+    def test_fabricated_fingerprints_are_refused(self):
+        evidence = [{**self.evidence()[0], "artifact_sha256": "0" * 64}]
+        self.write(self.screening(evidence=evidence, evidence_set_sha256=pm.evidence_digest(PROFILE, evidence)))
+        self.assertIn("fingerprints do not match", "\n".join(self.validate()))
+
+    def test_anchor_bank_must_agree_with_the_dataset(self):
+        self.put(pm.ANCHOR_BANK_PATH, json.dumps({"anchors": [
+            {"csv_character": "Old Person", "configuration": "X", "pattern": {"C": ">=8"}, "blind_ready": True}]}))
+        found = "\n".join(self.validate())
+        self.assertIn("no longer shows C>=8", found)
+        self.assertIn("no bound evidence", found)
+
+    def test_phase_control_is_strict(self):
+        for change in ({"operating_phase": "ROUTINE"}, {"operating_phase": "ON"}, {"pilot_acceptance_record": "x"},
+                       {"accepted_assessments": []}):
+            with self.subTest(change=change), self.assertRaises(DomainError):
+                pm.load_policy(json.dumps({**POLICY, **change}).encode())
+        self.put(pm.POLICY_PATH, json.dumps({**POLICY, "operating_phase": "ROUTINE",
+                                             "pilot_acceptance_record": "governance/reports/ABSENT.md"}))
+        self.assertIn("is absent", "\n".join(self.validate()))
+
+    def activate(self):
+        self.put("governance/reports/A.md", "Accepted.\n")
+        self.put(pm.POLICY_PATH, json.dumps({**POLICY, "operating_phase": "ROUTINE",
+                                             "pilot_acceptance_record": "governance/reports/A.md"}))
+
+    def test_an_assessment_arrives_published(self):
+        """The owner's merge publishes it, so it cannot arrive without its row and release."""
+        self.activate()
+        self.write(self.screening(), self.assessment())
+        self.assertIn("must be published by the change that adds it", "\n".join(self.validate()))
+        self.write(self.transition("assessment:person-1", "CANDIDATE", "REVIEWED", decision=pm.POLICY_PATH))
+        found = "\n".join(self.validate({pm.CSV_PATH}))
+        self.assertIn("absent from the canonical dataset", found)
+        self.assertIn("must arrive with the canonical release", found)
+        self.put(pm.CSV_PATH, CSV_HEADER + CSV_ROW + "Person (manga),6,6,6,6,6,6,6,Type,6.0,6.0,Character\n")
+        self.assertEqual(self.validate({pm.CSV_PATH, pm.RELEASE_MANIFEST_PATH}), [])
+
+    def test_a_release_cannot_alter_a_published_row(self):
+        """Baseline rows have no recorded vector, so compare them with the published dataset."""
+        self.activate()
+        for row in (CSV_ROW.replace("5,5,5,5,5,5,5", "5,5,5,5,6,5,5"), CSV_ROW.replace("Type", "Other")):
+            with self.subTest(row=row):
+                self.put(pm.CSV_PATH, CSV_HEADER + row)
+                self.assertIn("changed without a REVIEWED successor", "\n".join(self.validate()))
+
+    def test_unauthorized_paths_are_refused(self):
+        study = pm.STUDY_ROOT
+        self.assertEqual(pm.delta_errors({pm.CHECKPOINT_PATH, pm.EXERCISES_PATH,
+                                          pm.ELIGIBILITY_PREFIX + "a/b@c.jsonl"}, "routine"), [])
+        for path in ("AGENTS.md", pm.POLICY_PATH, "characters/registry/a.jsonl", "series/a/b.md",
+                     pm.BASELINE_PATH, pm.ANCHOR_BANK_PATH, study + "methodology/SCORING_PROTOCOL.md",
+                     study + "scripts/build_atlas.py", pm.CSV_PATH):
+            with self.subTest(path=path):
+                self.assertTrue(pm.delta_errors({path}, "routine"))
+        self.assertEqual(pm.delta_errors({pm.CSV_PATH, study + "scripts/validate_scores.py"}, "release"), [])
+        self.assertTrue(pm.delta_errors({study + "methodology/SCORING_PROTOCOL.md"}, "release"))
+
+    def test_repository_without_records_needs_nothing(self):
+        bare = GitSnapshot.from_commit(self.root, self.first)
+        self.assertEqual(pm.validate_pactrih_domain(self.root, bare, base=None), [])
+
+
+class DriftTests(PactrihCase):
+    def test_signed_deviation_and_flags(self):
+        scores = pm.load_scores((CSV_HEADER + CSV_ROW).encode())
+        axes = {axis: {"score": 5, "rationale": "R", "confidence": "LOW"} for axis in pm.AXES}
+        axes["C"] = {**axes["C"], "score": 8}
+        axes["T"] = {**axes["T"], "score": 4}
+        record = {"record_type": "CALIBRATION", "exercise_id": "calibration:1", "csv_character": "Old Person",
+                  "methodology_version": "V", "evidence_scope_relation": "SAME_AS_ESTABLISHED", "run_on": "2026-12-14",
+                  "evaluators": [{"execution": context("a"), "axes": axes, "notes": "N"}]}
+        report = pm.drift_report(pm.Ledgers([(pm.EXERCISES_PATH, 1, record)]), scores)
+        self.assertEqual(report["axes"]["C"]["mean_signed_deviation"], 3)
+        self.assertTrue(report["axes"]["C"]["investigate"])
+        self.assertEqual(report["axes"]["T"]["adjacent_agreement"], 1)
+        self.assertFalse(report["axes"]["T"]["investigate"])
+
+
+if __name__ == "__main__":
+    unittest.main()

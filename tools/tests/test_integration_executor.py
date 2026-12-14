@@ -214,6 +214,17 @@ class ExecutorTests(unittest.TestCase):
             with self.subTest(paths=paths):
                 self.assertTrue(eligible_paths('agent/fix', paths))
 
+    def test_pactrih_scores_and_methods_are_owner_merged(self):
+        """The study's routine screening records may integrate; anything that can carry a score waits for the owner."""
+        study = 'studies/pactrih-ethical-topology'
+        for path in ('data/pactrih_scores.csv', 'interactive/atlas.html', 'methodology/SCORING_PROTOCOL.md',
+                     'scripts/validate_scores.py', 'audits/release_manifest.json', 'maintenance/baseline_profiles.jsonl',
+                     'maintenance/assessments/re-zero/emilia@light-novel.jsonl', 'maintenance/calibration/anchor_bank.json'):
+            with self.subTest(path=path):
+                self.assertFalse(eligible_paths(study, {f'{study}/{path}'}))
+        self.assertTrue(eligible_paths(study, {f'{study}/maintenance/{path}' for path in (
+            'eligibility/re-zero/emilia@light-novel.jsonl', 'calibration/exercises.jsonl', 'checkpoint.json')}))
+
     def test_reconstruction_outputs_come_only_from_the_evaluator_branch(self):
         """Only character-reconstruction may change reconstruction outputs, and it may change nothing else."""
         # Both layouts: the retired single file and the per-subject partitions with their pages.

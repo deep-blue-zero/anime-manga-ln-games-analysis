@@ -3263,76 +3263,78 @@ Natsumi’s questions, Sumire’s direction and Keke’s pledge of effort make p
 
 ## S3E04 behavioral rules and revisions — protective pessimism, accepted-risk dreams, and scarce-entry rivalry
 
-### S2E05/S2E06 Natsumi money-defense model — STRENGTHEN TO DIRECT CAUSAL HISTORY
+**S3E04 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E04_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e04-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e04-musical-dramaturgy). Read these identifiers within their episode. The titles describe local possibilities.
 
-S3E04 directly shows repeated childhood aspirations, repeated failures, identity-level dream-ineligibility, and the pivot `お金なら裏切らない`. Preserve Natsumi's real commercial interest and prior exploitative-method responsibility. **Current formulation:** repeated aspiration injury can make countable money/security feel safer than goals whose failure threatens self-worth; commercial competence can therefore be both genuine and defensive.
+### S2E05/S2E06 Natsumi and money — what she can count on
+
+Natsumi ties the disappointments of childhood to doubts about her own eligibility and the decision to save (E249–258). She calls money reliable. The appeal of a measurable return is one reading. Keep both her commercial ability and her responsibility for the costs of past methods.
 
 ### LLS-BHV-NATSUMI-S3-003 — Cumulative failed aspiration can trigger global self-exclusion and safety substitution
 
-- **Trigger:** repeated high-investment aspirations fail across multiple domains.
+- **Trigger.** Repeated setbacks treated as verdicts on much larger ambitions. A fall, marked papers and even relative height can count (E218–236, F618/646).
 - **Perceived stakes:** not only one outcome but whether Natsumi is the kind of person entitled/capable to dream.
-- **Observed response:** `あれもダメ これもダメ 全部ダメ` -> `才能がない` -> `夢を追う資格も…ない` -> `夢を追うなんて 無駄` -> money/security substitution (`お金なら裏切らない`).
-- **Model rule:** **accumulated failures can be compressed into an identity/category judgment, after which measurable economic security becomes an avoidance-compatible replacement objective.**
+- **Observed response.** Three uses of ダメ, withdrawal from an offer of cake, a hand withdrawn and a change of subject at the list of numbers. Later she corrects the count of lost dreams to 全部. She moves from talent and 資格 to 無駄 and the reliability of money (E231–258).
+- **Model rule.** When she lets the failures tell her what sort of person she is, the prospect of a return she can count and trust has a strong appeal. Money is one such prospect.
 - **Limitation:** money interest remains genuine; do not classify every later commercial action as defensive symptom.
-- **Evidence:** childhood/history block ~11:45–13:29.
+- **Evidence.** E11–20, 218–264. Abandoned plans and attempted activities can both go into a total. Do not infer formal rejection from a crossed-out page.
 - **Confidence:** high.
 - **Revision state:** NEW / STRENGTHEN S2 model.
 
-### LLS-BHV-NATSUMI-S3-004 — First-person ownership can reject optimistic simplification without rejecting aspiration
+### LLS-BHV-NATSUMI-S3-004 — Interrupting a defense to tell her own history
 
-- **Trigger:** Kanon starts to use Natsumi as a counterexample to Tomari's talent objection.
-- **Observed response:** sharp `やめて！`; Natsumi explicitly concedes that she had realized none of her prior dreams before Liella!, then supplies her own current reason for aspiring.
-- **Model rule:** **when support requires falsifying or cleaning up Natsumi's failure history, she may stop the supporter and insist on autobiographical accuracy even while defending her present dream.**
-- **Evidence:** ~14:35–15:34.
-- **Confidence:** high.
+- **Trigger.** In a dispute about talent, Kanon starts to bring up the work Natsumi did with her.
+- **Observed response.** やめて interrupts. Natsumi concedes the pre-Liella! history, then explains what singing has done and what she would like to do for others.
+- **Model rule.** She may take over from a supporter when her experience becomes evidence in an argument with family. Kanon might have cited a shared success. Her unfinished sentence does not warrant a charge of falsification.
+- **Evidence.** E287–307. Interrupting the argument or averting another comparison is possible as well.
+- **Confidence.** High for the sequence, medium for the trigger.
 - **Revision state:** NEW.
 
 ### LLS-BHV-NATSUMI-S3-005 — Known risk does not automatically terminate a self-authored dream once non-instrumental value is established
 
-- **Trigger:** explicit warning that continued school-idol pursuit can cause hurt, lost time, regret, and another failed result.
-- **Observed response:** `分かってる` repeated; later thanks Tomari for caring, acknowledges possible future hurt, identifies `本当に 楽しい` smiling as a value school idols revealed, and asks Tomari to keep watching while she continues.
+- **Trigger.** A forecast of hurt if she goes on. Regret in proportion to school time lost if the project fails (E365–369).
+- **Observed response.** Two plain 分かってる. Later her acknowledgment of possible hurt answers the warning on her terms. In asking Tomari to go on watching, she claims both the relationship and a choice (E364–375, 405–421).
 - **Model rule:** **after S3E04, Natsumi can choose aspiration under acknowledged failure risk when the activity carries relational/experiential value not reducible to successful outcome.**
 - **Contrast:** earlier Natsumi treated repeated failure as evidence to stop dreaming and retreat toward money/security.
 - **Confidence:** high.
-- **Revision state:** NEW / STRENGTHEN current dream durability.
+- **Revision state.** NEW. The choice stands in the face of a warning. Survival of an actual new loss remains to be tested.
 
-### LLS-BHV-TOMARI-S3-003 — REVISE / STRENGTHEN from provisional protective hypothesis
+### LLS-BHV-TOMARI-S3-003 — STRENGTHEN the account of concern for Natsumi
 
-S3E04 supplies direct causal history. Tomari witnessed Natsumi's repeated failures and internalized Natsumi's own `夢なんかより…現実` conclusion. She explicitly says she wants to prevent Natsumi from being hurt again. **Current formulation:** Natsumi dream-risk activates a protective pessimism system in which Tomari prefers preemptive disillusionment to exposing her sister to another injury cycle.
+Tomari’s early defense of her sister includes direct reassurance. When invited to prefer reality, she takes the reasoning one step farther, to whether to have a dream. Now she names injury as something she wants to spare Natsumi. When a particular venture seems bound to hurt her sister, opposition can itself be protective. She also passes the notebook on according to Kinako. The damaged paper appears to have been mended (F984). We do not see who did the work. Passing the book on could enlist help in discouraging Natsumi, ask for another judgment or have another purpose (E14–20, 237–264, 323–328, 354–358).
 
 ### LLS-BHV-TOMARI-S3-004 — High-stakes value uncertainty can trigger direct-system evidence gathering
 
-- **Trigger:** Tomari considers school-idol value consequential to Natsumi but does not accept secondhand claims.
+- **Trigger.** When deciding what to make of school idols, Tomari considers direct acquaintance worthwhile.
 - **Observed response:** joins the club and later states she did so to learn directly what school idols are; practice remains necessity-filtered.
 - **Model rule:** **skepticism can produce firsthand participation/investigation rather than passive distance.**
-- **Limitation:** participation does not imply value agreement.
-- **Evidence:** ~05:17–06:30; ~15:45–15:54.
+- **Limit.** Neither distrust of all reports nor a single reason for joining follows. She takes directions from Kanon and Margarete on practical grounds (E100–122).
+- **Evidence.** E100–122 for practice, E308–311 for her renewed account of joining. Compare S3E02 E304–311 and the contested necessity in S3E03.
 - **Confidence:** high.
-- **Revision state:** NEW / STRENGTHEN epistemic-utility model.
+- **Revision state.** STRENGTHEN. The rationale for direct inquiry precedes this occasion.
 
 ### LLS-BHV-TOMARI-S3-005 — Long-horizon attachment can justify preemptive opposition in Tomari's model
 
-- **Trigger:** Natsumi chooses a dream Tomari predicts will fail/hurt her.
+- **Trigger.** Natsumi describes the future she wants, which Tomari predicts she cannot attain (E296–315).
 - **Perceived stakes:** future emotional injury after temporary school-idol relationships may end.
-- **Observed response:** declares dream infeasible; distinguishes teammates' possible temporary relation from her own lifelong witness; `もう…傷ついてほしくない`.
-- **Model rule:** **the stronger Tomari perceives her long-term responsibility for Natsumi, the more willing she may be to oppose Natsumi's present preference in the name of injury prevention.**
+- **Observed response.** Predicts failure despite effort. Her hand closes by her side, her voice catches and two drops fly behind her on turning (F886, F901–902). She ties concern to her own continuing witness and wants to prevent renewed injury. The later recollection adds a warning about time lost if they fail (E323–328, 365–369).
+- **Model rule.** Long responsibility can be a reason to oppose an immediate choice. A possible end to club friendships sharpens the concern. There is no series of comparable tests of its strength.
 - **Counterpressure:** Natsumi ultimately asks Tomari to preserve the witness relationship without taking ownership of the risk decision.
 - **Confidence:** high.
 - **Revision state:** NEW.
 
-### LLS-BHV-TOMARI-S3-006 — Interpersonal correction can change delivery without changing conclusion
+### LLS-BHV-TOMARI-S3-006 — A rebuke can elicit an apology without a retraction
 
-- **Trigger:** peers/Kanon identify Tomari's prediction as excessively harsh.
+- **Trigger.** Kinako and a rougher voice protest the dismissal before the forecast is spoken. Mei’s outburst follows the forecast. Kanon tells Tomari she has gone too far (E313–317).
 - **Observed response:** `…すみません`; she does not retract the underlying failure prediction.
-- **Model rule:** **Tomari can acknowledge a social-boundary violation while retaining the analytic judgment that produced it.**
+- **Model rule.** She can answer a personal rebuke with an apology and go on to press the cost of failure. What she thinks required an apology is less certain (E317–322).
 - **Confidence:** high locally.
 - **Revision state:** NEW / OPEN recurrence.
 
 ### LLS-BHV-KANON-S3-005 — Generative rivalry remains possible under a genuinely scarce institutional slot
 
 - **Trigger:** one-school/one-group Love Live! rule makes Kanon's group and Liella! formal competitors.
-- **Observed response:** Kanon continues praising Liella!, denies that collaboration with Wien was secretly only for Liella!, and states `足を引っ張り合う` is not the desired relation; wants mutual elevation toward better live/song/memory.
-- **Model rule:** **formal competition does not require Kanon to devalue or sabotage a rival; she can interpret rival excellence as developmental input even when access is zero-sum.**
+- **Observed response.** Kanon enjoys watching the eight again, defends her wish to make something with her partners and applies 本気 to song and live. She concedes the rule without making winning the measure of that seriousness (E81–99).
+- **Model rule.** Kanon can treat excellence in the other group as a reason for work on both sides, even when only one will get in. The risk she names is of holding each other back.
 - **Limitation:** actual selection outcome has not yet tested this under final loss/win consequence.
 - **Confidence:** high.
 - **Revision state:** STRENGTHEN S3 rivalry model.
@@ -3340,70 +3342,72 @@ S3E04 supplies direct causal history. Tomari witnessed Natsumi's repeated failur
 ### LLS-BHV-KANON-S3-006 — Relevant first-person authority can displace Kanon's general synthesis
 
 - **Trigger:** Kanon offers a broad pro-dream principle in a conflict grounded in another character's long failure history.
-- **Observed response/environment:** Tomari challenges talent/survivorship assumptions; Natsumi interrupts `やめて！` and supplies the first-person history; second-years complete the reframing.
-- **Model implication:** **Kanon can remain supportive without being the decisive interpreter; in mature network conditions, character-local evidence can appropriately supersede her generalized synthesis.**
+- **Observed response.** A talent objection, an interrupted appeal to Natsumi, a later lean toward the younger group checked by Keke. Chisato dips and turns her head without joining in. A signal to Kanon is possible. Other members help create the room in which personal knowledge counts (E273–307, 378–399).
+- **Implication.** She can remain influential while others have an answer drawn from their own experience. Do not make this entirely a choice by Kanon.
 - **Confidence:** high episode-locally.
 - **Revision state:** NEW / STRENGTHEN decentralization.
 
 ### LLS-BHV-SHIKI-S3-001 — STRENGTHEN / NARROW TO CONFIGURATION-SPECIFIC CENTER CAPACITY
 
-S3E04 makes Shiki conspicuously popular after the successful center live. She responds by moving away from the attention rather than embracing visibility. **Current formulation:** a redesigned/scaffolded center configuration can enable high-visibility performance without changing Shiki's baseline preference against personal conspicuousness.
+Her account gives weight to being wanted and to a part she can perform as herself. When the others hear about interest in a photo session, the picture finds her looking up and naming a stag beetle. Avoidance is possible. A deliberate exit is unproved. Keep the successful center arrangement specific to its conditions. The locator and the peculiar shape on Natsumi’s device give the insect another possible context (E1–10, 56–64, 154–159, 196–204).
 
-### LLS-BHV-LIELLA-S3-002 — Junior succession desire can remain active under acknowledged inferiority
+### LLS-BHV-LIELLA-S3-002 — The wish to carry on can survive serious doubts about winning
 
 - **Trigger:** second-years confront the prospect of carrying Liella! after seniors and the possibility that their own strength may be insufficient.
-- **Observed response:** explicitly admit they do not see themselves above seniors / victory feels like `夢のまた…夢`, yet preserve the shared successor aspiration and reinterpret Natsumi's many failures as admirable attempts.
-- **Model rule:** **low comparative confidence does not necessarily cause successor self-removal once cohort responsibility is self-authored.**
+- **Observed response.** Three voices extend one another’s doubts. Kinako can be the last to name the distance from victory and the first to insist on the value of the attempts. Mei offers a comparison at her own expense. Shiki can supply both the cost and a new figure for it (E359–363, 378–397).
+- **Model rule.** Knowing how far away victory is need not stop the girls who want to carry the group forward. One of them can even find something to admire in a long record of defeat.
 - **Confidence:** high.
 - **Revision state:** NEW / STRENGTHEN S2E12-S3E03 continuity model.
 
-### LLS-BHV-WIEN-S3-006 — Personally owned dream threat activates stubborn persistence language
+### LLS-BHV-WIEN-S3-006 — Asked about discouragement, she answers for herself
 
-- **Trigger:** asked whether pursuing dreams is meaningless / whether Natsumi should give up.
+- **Trigger.** Asked in the middle of her own complaint about Kanon what she thinks about pursuing dreams. The likeliest questioner is Chisato (E339–350).
 - **Observed response:** `私だったら 誰がなんと言おうと諦めないわ`.
 - **Model implication:** Wien's proof/rank system includes a self-authorship/persistence rule, not only external ranking sensitivity.
 - **Confidence:** high locally.
 - **Revision state:** NEW / STRENGTHEN plural-value model.
 
-### S3E04 `フン！` audit — PRESERVE baseline
+### S3E04 `フン！` audit — No new occurrence here, earlier subtotal revised
 
 - Corrected Japanese contains no Wien `フン` / `ふん`.
 - Natsumi's `ふんぬ… うぬぬぬぬ〜！` is speaker-distinct physical/comic exertion and is excluded.
-- English dialogue/spoken derivatives contain no `Hmph`.
-- **Revision state:** PRESERVE S2E11 + S3E02 established instances; no S3E04 addition.
+- No Hmph in the English derivatives. Check also the Japanese grumble at E82 and the curt answers at E99 and E166. No secure increment to the count.
+- **Revision state.** REVISE the inherited subtotal. Three written instances in S2E11 (E107, E234, E322), one in S3E02 (E31). PRESERVE no addition here.
 
 
 ---
 
 ## S3E05 behavioral rules and revisions — bounded present identity, embodied inquiry, and fair rivalry
 
-### LLS-BHV-KEKE-S3-002 — Fully authored present identity can coexist with deliberate post-boundary avoidance
+**S3E05 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E05_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e05-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e05-musical-dramaturgy). The first response to somebody else’s difficulty may be to travel, wait, ask a question or tell a story with them in it.
 
-- **Trigger:** graduation-path paperwork and direct questions force Keke to imagine life after the three-year school-idol dream.
-- **Perceived stakes:** loss/transformation of current identity; parental disappointment; choosing among plausible education/singing futures.
-- **Observed response:** defines the present dream precisely; emphasizes `今を一番大事にしたい`; confirms continued study/responsibility; admits `正直 分かりません`; explicitly says she may not want to think beyond school-idol activity.
-- **Counterevidence to irresponsibility model:** knows a decision cannot be deferred forever and returns to Shanghai/family context rather than simply refusing all future discussion.
-- **Current rule:** **when an identity-central finite present approaches its boundary, Keke may intensify present-value language and delay post-boundary self-definition even while maintaining practical responsibilities and recognizing that a later decision is required.**
-- **Evidence:** ~03:55–05:27.
-- **Confidence:** high.
+### LLS-BHV-KEKE-S3-002 — A task to finish and a decision hard to start
+
+- The survey makes Keke put a length on her current dream. Kanon helps put the problem of what comes next into words.
+- She anticipates parental disappointment. The risk of losing a present identity helps explain her delay but is an interpretation.
+- She reports keeping up with study, hears out two questions and admits uncertainty. She goes on to distinguish not being able to think further from finding she would rather avoid it.
+- **Counterexample.** She reminds Kanon of their year in school. The person avoiding a decision also makes its urgency a shared matter. No family deliberation is shown.
+- **Local expectation.** With a form due and a trusted friend asking, Keke can defend her present undertaking, report ongoing study, name her reluctance and insist that time to decide is running out.
+- E112–166, especially 235.77–336. The senior who goes to her has just been crying over graduation.
+- **Confidence** is high for the progression here, moderate for predicting its recurrence. Fear of losing a role is one possible account.
 - **Revision state:** NEW / REVISE senior-future model.
 
-### LLS-BHV-KANON-S3-007 — Rival crisis is not a legitimate advantage when Kanon wants causal ownership of victory
+### LLS-BHV-KANON-S3-007 — A win Kanon could enjoy
 
-- **Trigger:** a formal rival may be impaired by an unrelated personal/family/future crisis, creating time/opportunity for Kanon's group to pull ahead.
-- **Perceived stakes:** legitimacy/meaning of victory and quality of the eventual contest.
-- **Observed response:** acknowledges separate membership, invokes shared Yuigaoka identity, chooses to help, and states that winning by widening the gap while the opponent is in trouble would not make her happy.
-- **Current rule:** **Kanon prefers victory attributable to performance against a functioning rival over advantage generated by unrelated rival incapacity.**
+- Margarete asks whether a separate group should use the time to improve while Liella! looks after its own. Her two uses of あなた put Kanon in particular on the spot.
+- **Perceived stakes.** Pleasure in a win and quality of the eventual contest.
+- After Chisato proposes thinking it over, Kanon says she will go, then insists they all must. Keke may be in trouble. Sumire, Chisato and Ren join. Only then does Kanon set out shared school identity and her reason for wanting both sides at their best.
+- **Current rule.** A victory gained by widening the gap while the other side was in trouble would leave Kanon dissatisfied.
 - **Limitation:** this remains Kanon's articulated ethic; Wien verbally contests its softness, and actual final selection loss/win remains unobserved.
-- **Evidence:** ~09:58–10:51.
+- E293–341. Kanon closes the distance, takes Margarete by both shoulders and assigns the packing with a smile. The force of a demand to go is real even when it is a kindness to a third party.
 - **Confidence:** high.
 - **Revision state:** STRENGTHEN S3E04 fair-rivalry model.
 
 ### LLS-BHV-TOMARI-S3-007 — First-person value uncertainty can escalate into serious embodied investigation
 
-- **Trigger:** Tomari needs to understand why Natsumi values an activity whose terminal value Tomari does not accept.
-- **Observed response:** attends summer practice and states `姉者の気持ちを確かめるには / 私も 本気で挑むしかない` while still refusing commitment to the Love Live! objective.
-- **Current rule:** **when Tomari judges secondhand observation insufficient for a consequential value claim, skepticism can increase the rigor of her participation before it changes her conclusion.**
+- Tomari is asked about closeness to the other side, then praised for showing up. She has already corrected the suggestion that hearing her sister meant having a conversation.
+- **Observed response.** Kanon remarks on her summer attendance. Tomari explains `姉者の気持ちを確かめるには` and `私も 本気で挑むしかない` after saying she has no reason to commit to entering Love Live! (E204–216).
+- **Current rule.** To check her sister’s feelings she may acknowledge the need to try seriously herself. Give this motive room alongside the absence of a reason to skip.
 - **Limitation:** no `価値がある` declaration; do not convert participation into philosophical agreement.
 - **Evidence:** ~06:32–07:07.
 - **Confidence:** high.
@@ -3411,19 +3415,19 @@ S3E04 makes Shiki conspicuously popular after the successful center live. She re
 
 ### LLS-BHV-WIEN-S3-007 — Competitive disagreement can coexist with reluctant rival-support action
 
-- **Trigger:** Kanon proposes spending scarce preparation time helping Liella! resolve Keke's trouble.
-- **Wien's judgment:** groups are separate formal competitors; Kanon's fairness ethic is excessively soft/naive.
-- **Observed response:** explicitly objects (`フン！ ... お人よしがすぎる`) but ultimately travels to Shanghai and participates in the support/search operation.
-- **Current rule:** **Wien can preserve disagreement with a prosocial rivalry norm while still participating in the resulting action; behavior does not imply full ideological conversion.**
+- Margarete sees Kanon leaning toward travel before Kanon announces a decision. She tries to protect scarce time for practice.
+- **Margarete’s judgment.** The groups compete separately. Kanon is too kind. That need not mean Margarete thinks Kanon wrong to want a good contest.
+- First she presses the distinction in membership, then objects to excessive kindness. She calls the packing instruction pushy, goes anyway and later reminds the travelers of the search with 可可先輩. E296–341, 359–379, 482–499.
+- **Current rule.** Margarete can disagree about how to spend practice time and still go along. Participation leaves open how far the two share an ideal of competition.
 - **Confidence:** high locally.
 - **Revision state:** NEW / STRENGTHEN plural rivalry model.
 
 ### LLS-BHV-MENGMENG-S3-001 — Perceived need to help Keke can prompt high-control theatrical mobilization
 
-- **Trigger:** Mengmeng judges that Keke needs some intervention/support connected to school-idol/future circumstances.
+- Mengmeng asks for help in connection with a festival. She has not specified the need. Hospitality is her stated reason for the elaborate welcome. How far she planned with the festival in mind is unclear.
 - **Observed response:** secret tickets, mystery-tour routing, withheld identity, surprise performance encounter, large peer mobilization, and festival request before full explanation.
-- **Relayed value:** Keke says Mengmeng normally encourages her to keep singing and doing what she wants.
-- **Current provisional rule:** **Mengmeng may support Keke's self-authored desire by controlling the surrounding opportunity structure very aggressively, preferring experiential mobilization before explanatory disclosure.**
+- Keke reports her sister’s advice to keep singing and doing what she wants. No regular frequency established.
+- **Provisional.** Offer hospitality, direct a mystery tour, draw on the friends she has assembled and ask explicitly before disclosing the rationale. A thumb moving on the screen shows use of the phone without disclosing the method. Weigh this against Keke’s preference for something ordinary.
 - **Limitation:** one-episode sample; exact need/rationale and Keke's approval are OPEN.
 - **Confidence:** high for behavior / medium for generalized rule.
 - **Revision state:** NEW / OPEN recurrence.
@@ -3431,7 +3435,7 @@ S3E04 makes Shiki conspicuously popular after the successful center live. She re
 ### LLS-BHV-NATSUMI-S3-006 — Novel social setting still triggers content-opportunity scanning inside relationally motivated action
 
 - **Trigger:** international travel to Shanghai while helping locate/support Keke.
-- **Observed response:** immediately frames the setting as an opportunity for new Liella! video content and later anticipates virality around food.
+- She plays host, gives the unseen viewer time and supplies the buzzer herself. She tells Ren the city can show a new side of Liella!, then takes Shiki’s word for a food as a cue to plan what to order and show. The stylized answer gives her three projected co-performers. Sumire can object in the street. No response from an actual audience for this video. E434–471. By the hotel pool the voice of luxury drops away in the time it takes two guests to pass. E502–510. What prompts the change remains open.
 - **Current rule:** **relational commitment does not suppress Natsumi's media-optimization reflex; the two motives can run simultaneously.**
 - **Limitation:** S3E05 establishes no new prohibited posting or consent violation, so it does not prove continued norm-breaking.
 - **Confidence:** high.
@@ -3439,109 +3443,132 @@ S3E04 makes Shiki conspicuously popular after the successful center live. She re
 
 ### LLS-BHV-KANON-S3-006 — STRENGTHEN / LISTENER EXTENSION
 
-S3E05 adds another case in which Kanon does not have to become the final interpreter. With Keke she says `聞いてるよ / 言える範囲でかまわないから`, differentiates available family routes through questions, and leaves the post-graduation decision unresolved. **Current formulation:** relevant first-person authority can displace Kanon not only during retrospective autobiographical correction (Natsumi) but prospectively when another person has not yet authored a future answer.
+Kanon sometimes offers a reading before a friend has finished speaking. Here she supplies a possible problem, says she is listening, leaves room to say less and asks about dislike. Later the subject of food keeps her out of the family discussion. She can press everyone to go to Shanghai and then urge Sumire to wait before a house call. E120–158, 250–254, 286–291, 316–341, 385–392. Distinguish the freedom to decide one’s future from freedom to decline a trip.
+
+### Sumire in the search @ S3E05
+
+- After a look across the walkway, she denies anything is the matter when Ren asks. At the café she can put a possibility to the group in very few words. Give her urgency without granting her omniscience (E167–172, 286–291, 320–321).
+- In Shanghai she can tell others to concentrate and display herself in the next breath. She reports getting the address from the school chair and wants to go there. Once the pictures look out of character, she questions the method. Once the guide claims them, she presses how it was possible, then offers the worst possibility as a question. Her quiet inquiry about the woman’s identity survives the uproar (E373–392, 531–532, 591–598, 611).
+- **Working expectation.** When indirect conduct from someone she knows resists explanation, she may pursue direct access. Test against her own reluctance to explain herself and the absence of evidence that she knew the family particulars.
+
+### Dividing the task @ S3E05
+
+- Those who join are not interchangeable. Ren questions usefulness. Chisato suggests waiting a day. Kanon, who can make travel urgent, insists on waiting before a visit and getting rid of baggage before starting to search (E293–323, 387–401, 421–433).
+- A short series of beeps and Shiki’s statement of a limit on her equipment leave Ren looking for an explanation. Tomari proposes an explanation of the pictures that they can test by going to those locations and later suggests withdrawing from the lane. Mei tries matching an angle. Kinako recognizes a site by the river (E393–397, 411–412, 480–481, 499, 519).
+- The best success of the search is to see places someone meant to show them. They reach Keke when someone else takes the lead. That limits what this can establish about problem solving under pressure.
 
 ### S3E05 `フン！` audit — two new canonical instances
 
-1. **~00:02:56.45–00:02:58.38** — Japanese `フン！`; English `Hmph!`; context is academic/competence comparison after a face-saving explanation. **Function:** embarrassed competence/status repair; pride-preserving face defense.
-2. **~00:10:47.15–00:10:50.56** — Japanese `フン！ あんたは お人よしがすぎるのよ！`; English omits the marker while translating the proposition. **Function:** skeptical dismissal / pride-preserving disagreement with Kanon's rivalry ethic.
+1. E86 at 176.45 s. Margarete scores 90, Tomari 100. Margarete invokes her left hand and makes no spoken comparison. After Tomari lets it stand comes a short response, consistent with injured pride. English full and spoken ASS at 176.46 mark it too.
+2. E336–337 at 647.15 s. Here it leads into criticism of excessive kindness. Both English streams give `Hmph.` separately at 647.04–648.15. The marker is present in both places.
 
-**Revision state:** STRENGTHEN context-conditioned taxonomy. Baseline through S3E05 is S2E11 two + S3E02 one + S3E05 two explicit instances, with no S3E03/S3E04 additions.
+**STRENGTHEN** a contextual reading. S2E11 E107, E234 and E322, S3E02 E31 and these two make six on this comparison. See Voice for the limits on the count.
 
 ---
 
-## S3E06 behavioral rules and revisions — repayment foreclosure, evidence-conditioned challenge, and temporary integration
+## S3E06 behavioral rules and revisions — obligations felt, a challenge from a friend and a temporary collaboration
 
-### LLS-BHV-KEKE-S3-003 — Gratitude can be converted into self-imposed future foreclosure
+**S3E06 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E06_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e06-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e06-musical-dramaturgy). Check whom she wants to reassure and who gets to ask the next question.
+
+### LLS-BHV-KEKE-S3-003 — Gratitude can make it hard to ask for time
 
 - **Trigger:** graduation requires a post-high-school choice after parents have supported three years of Keke's self-chosen Japanese school-idol life.
 - **Perceived stakes:** parental reassurance, repayment/`恩返し`, and whether taking more time/freedom would be morally excessive.
-- **Observed response:** selects Beijing university, frames it as reassuring her parents, and declares `可可の青春は ここまで` / `今年が 最後`.
-- **Model rule:** **when Keke experiences prior freedom as a debt that must now be repaid, she may transform a plausible conventional route into a hard temporal boundary that excludes continuation of the self developed during that freedom.**
-- **Counterevidence:** parents are not shown currently forcing this equation; Keke constructs much of the obligation herself.
-- **Evidence:** ~10:32–11:53; later parent disclosure.
-- **Confidence:** high.
+- **Observed response.** Confirms plans for a university in Beijing and intends to reassure her parents. Puts a limit on her youth and calls this the last year (E175–177,181–190). No named institution.
+- **Current rule.** Keke can treat support already received as a reason to spare the giver further uncertainty. Listen for what she says she cannot ask for. A decision on one question may draw a limit around another in her telling.
+- **Check.** 恩返しにも makes repayment one good among others. Even an offer to hear about problems (F290) need not make her feel able to ask for time. The pre-idol route made sense to her and no one tells her here that continued education excludes performing.
+- **Evidence.** E167–190 and F779. Compare the request for continued attention instead of more time to decide at F1226.
+- **Confidence.** High for her stated reasons and timing, moderate for repetition elsewhere.
 - **Revision state:** NEW / REVISE S3E05 bounded-present model.
 
-### LLS-BHV-KEKE-S3-004 — Returned self-language can reopen a prematurely closed future
+### LLS-BHV-KEKE-S3-004 — A friend can give back words that call an ending into question
 
-- **Trigger:** Sumire states desire to keep seeing Keke perform; Kanon challenges Beijing-as-ending by returning Keke's own earlier principle that effort toward what one loves need not have an endpoint.
-- **Perceived stakes:** whether the declared university route is genuinely chosen or is functioning as self-cancellation through obligation.
-- **Observed response:** initial defensiveness/anger and grief; later publicly articulates desire for continued stage life and asks parents to keep watching her move forward.
-- **Model rule:** **Keke is especially vulnerable to value-consistency challenges grounded in her own prior words, even when her first response is rejection rather than immediate persuasion.**
+- **Trigger.** Sumire’s desire returns in recall. Kanon arrives with direct questions and an accusation before she gives Keke’s words back (E233–247).
+- **Stakes.** Being taken seriously in two ways, for the decision already announced and for what she has taught someone about trying.
+- **Response.** The angry protest answers a charge of self-deception. Keke recognizes the question, cries and can still blame Kanon. Her own public response develops from wanting continuity to intending it and asking to be watched. She can move from an exposed self-name to a first-person commitment and still take up her name again for what she feels now (E339, F1225–1226, E347).
+- **Current rule.** Words Keke has offered a friend can make it harder for her to take a conventional ending for granted. The response unfolds through touch, practical help, the show and a new audience. No one step is established as sufficient.
 - **Limitation:** does not prove she abandons university; exact implementation remains OPEN.
-- **Evidence:** ~14:22–16:12; translated Chinese post-performance address ~21:01–21:33.
-- **Confidence:** high for transition, medium for future generalization.
+- **Evidence.** E221–260, F1203–1226 and the Chinese address with Japanese captions within E338–342.
+- **Confidence.** High for sequence. Moderate for recurrence.
 - **Revision state:** NEW.
 
-### LLS-BHV-KANON-S3-008 — Strong evidence of self-contradictory foreclosure can move Kanon from listening to direct challenge
+### LLS-BHV-KANON-S3-008 — What a listener risks by challenging a decision
 
-- **Trigger:** a close person presents a decision as final, while Kanon has unusually strong longitudinal evidence that the decision requires that person to negate an explicitly owned foundational value.
-- **Perceived stakes:** Keke may close off a desired future primarily to repay others rather than because the route reflects her durable preference.
-- **Observed response:** `自分に うそついてるよ`; returns Keke's own `好きなことを...おしまいなんてあるの？` principle.
-- **Constraint:** this rule requires strong person-specific evidence; it is not permission for Kanon to treat every disagreement as hidden self-deception.
+- **Trigger.** A path a close friend defends sounds final in a way Kanon finds difficult to square with the friend’s values. In Shanghai, a bid to change how Keke imagines the family response has already failed (E183–186).
+- **Perceived stakes.** Kanon may see Keke as closing off something she loves. The listener has heard the account of repayment. The charge that Keke is lying to herself belongs to Kanon.
+- **Observed response.** Says Keke is lying to herself, then gives back her old question about an end to trying.
+- **Constraint.** Kanon has a particular reason and a stake of her own. Her friend’s words and her own willingness to name Vienna matter to the defense she makes, without proving the accusation or a right to intervene.
 - **Counterpressure:** Keke experiences the challenge as painful and says she expected Kanon to understand.
-- **Evidence:** ~15:18–16:12.
+- **Evidence.** E152,175–186,229–250. The objection to being called dishonest comes before the remembered question.
 - **Confidence:** high locally.
-- **Revision state:** NEW / REVISE S3E05 permission-based listener rule into a two-mode model.
+- **Revision.** Expand the S3E05 listener rule to cover tentative advocacy between permission and confrontation.
 
-### LLS-BHV-KANON-S3-009 — When desire needs social room rather than a prescribed answer, Kanon can redesign the audience/context
+### LLS-BHV-KANON-S3-009 — Organizing a public welcome for one person
 
-- **Trigger:** direct value challenge exposes Keke's conflict but does not itself solve the family/audience condition surrounding future choice.
-- **Perceived stakes:** Keke should be able to appear before hometown/parents in a maximally supportive condition and speak from her own position.
-- **Observed response:** `一番 祝福される状況を 私が作る`; recruits Wien/Tomari; uses TomaKanoTe's stage to mobilize audience call-and-response for Keke.
+- **Trigger.** Keke cries. The two can discuss even how she looks going onstage and who bears responsibility for it.
+- **Stakes.** The most supportive situation Kanon can make. The crowd supplies a call. The public content of Keke’s response is hers.
+- **Observed response.** From 私が作る to やろう. Kanon gathers her partners, announces a loan of the stage and takes them on under the trio’s name. In the staging of the request the change to more distant sound over Keke and then the run precede the count-in and mass reply (E276–282).
 - **Model rule:** **Kanon may intervene by changing participation/audience conditions while leaving the final substantive choice to the person whose life it is.**
-- **Limitation:** high-agency context design can still overreach; compare Mengmeng's more secretive orchestration.
+- **Limit.** She also tells Keke to stop crying. A public answer can put a friend under further pressure. Compare Mengmeng’s arrangement of the trip.
 - **Evidence:** ~16:30–17:54.
 - **Confidence:** high.
 - **Revision state:** NEW / STRENGTHEN structural-leadership model.
 
-### LLS-BHV-SUMIRE-S3-001 — Claimed self-owned choice can be respected while personal relational desire is stated directly
+### LLS-BHV-SUMIRE-S3-001 — A conditional concession can leave room to state her own wish
 
-- **Trigger:** Keke says Beijing university is `自分で決めたこと` and tells Sumire to leave her alone.
-- **Observed response:** Sumire first accepts the ownership condition (`可可がいいならいいけど`), then states `私は見たいわ` and specifies she wants to keep seeing Keke onstage.
+- **Trigger.** Keke says going to a university in Beijing is `自分で決めたこと` and tells Sumire to leave her alone.
+- **Observed response.** After pressing Keke on her expression and plans, Sumire leaves the choice conditional on Keke’s satisfaction. Keke insists, low room sound occupies about two and a half seconds, then Sumire states a wish of her own (E215–225).
 - **Model rule:** **Sumire can preserve another person's formal choice authority without muting her own emotionally consequential preference.**
-- **Contrast:** directness does not equal command; care remains compatible with rough/unsentimental wording.
-- **Evidence:** ~14:22–14:46.
+- **Check.** The condition is hardly neutral. It draws another defense from Keke. Sumire continues after a request for privacy and still leaves room for an answer she would dislike.
+- **Evidence.** E215–225, including the exchange about smiling before the question about Beijing.
 - **Confidence:** high locally.
 - **Revision state:** NEW / STRENGTHEN Keke-Sumire serious-support mode.
 
 ### LLS-BHV-WIEN-S3-008 — Enemy rhetoric does not reliably predict withdrawal once rival investment is behaviorally established
 
 - **Trigger:** Liella!/Keke face a personal/future crisis while Wien wants a clean competitive boundary.
-- **Observed response:** says `Liella!` are enemies and TomaKanoTe should not interfere; nevertheless remains in Shanghai, buys support goods, attends, joins Keke's crowd-call, and advertises TomaKanoTe while helping.
-- **Model rule:** **Wien may preserve adversarial labels as face/identity boundaries even while acting in ways that materially support the rival she names.**
-- **Evidence:** ~03:55–04:00; ~13:43–13:57; ~17:09–17:54.
+- **Observed response.** Separates who has the offer from who came here. Equipped with lights, she huffs and argues for staying. Tomari tries the enemy label and gets another huff, this time without an explanation. Wien joins the public invitation and pitches the trio’s own show. The day of purchase is reported after the park conversation. Do not turn that order into a motive. Watching does not itself violate the boundary she draws at breakfast. Helping from onstage tests it much more sharply.
+- **Current rule.** Wien can keep the rivals’ label even as she helps them. A way to save face is possible. Being a spectator was compatible with her initial objection to interference anyway.
+- **Evidence.** E60–68, E143–146, E203–209, E271–286. See Voice on the different grounds for hearing her at E67,206,209.
 - **Confidence:** high.
 - **Revision state:** NEW / STRENGTHEN S3E05 rival-support evidence.
 
-### LLS-BHV-MENGMENG-S3-001 — REVISE / MOTIVE RESOLVED
+### LLS-BHV-MENGMENG-S3-001 — The purpose of the invitation comes into view
 
 - **Prior S3E05 rule:** perceived need to help Keke can prompt high-control theatrical mobilization.
-- **S3E06 resolved stake:** Mengmeng wants their parents to witness Keke shining so they will support continued singing after high school.
-- **Observed method:** constructs a parent-facing performance intervention and states Keke's future singing path as though already known.
-- **Current rule:** **when Mengmeng believes Keke's self-authored creative future is threatened by family uncertainty, she may build an elaborate persuasive situation around Keke before securing explicit evidence that Keke has selected the same route.**
-- **Limitation:** Keke later owns continued-stage desire, but approval of Mengmeng's method is not established.
-- **Evidence:** ~01:14–01:48 plus inherited S3E05 travel orchestration.
+- **S3E06 aim.** Mengmeng wants her parents to see Keke shine and agree to a future in singing. A course beyond school is a strong implication of E22–26.
+- **Observed method.** Constructs a demonstration for the parents. Says where Keke’s singing will take her before Keke has said it herself. Her sister’s later avowal leaves the practical road open.
+- **Current rule.** When she thinks showing will persuade, Mengmeng can get people moving before she knows what everyone has decided or even which group each guest currently belongs to. Unplanned information also moves her quickly, from the family car to an appeal to Kanon. After the song she uses another question to see that Keke’s own claims get a hearing.
+- **Limit.** Keke commits to continued performance. Neither the specific path Mengmeng forecasts nor approval of the arrangements follows.
+- **Evidence.** E17–26, E64–65, E229–231 and E341 with the question to the parents. Compare S3E05 travel arrangements and the earlier expressions of support.
 - **Confidence:** high for motive/behavior; approval remains OPEN.
 
 ### LLS-BHV-CHISATO-S3-004 — Exceptional context can justify time-bounded cross-boundary performance integration without organizational merger
 
-- **Trigger:** Shanghai event has already become a shared Yuigaoka/Keke support context; TomaKanoTe has publicly assisted while groups remain rivals.
-- **Observed response:** Chisato proposes `今日だけ 特別`, invites Kanon's group to sing, and frames the performance as `結ヶ丘のスクールアイドル全員で`.
-- **Model rule:** **Chisato can create an explicitly bounded exception to normal group separation when a shared relational/artistic opportunity outweighs the cost, while preserving the underlying organization after the exception.**
-- **Counterevidence to reunion model:** Mei immediately names them as rivals; `今日だけ`/`特別` marks the exception; Love Live! slot remains unresolved.
-- **Evidence:** ~18:01–18:31.
+- **Trigger.** The three have just started a call for Keke in front of Liella!’s audience. The groups remain rivals.
+- **Observed response.** Chisato proposes 今日だけ 特別 to six others, explains it by where they are and takes the invitation to Kanon. Kinako asks, Ren probably exclaims and Mei objects. A physical welcome leaves Kanon little time for a reply. Sumire broadens the appeal to the whole school cohort and probably calls the center.
+- **Current rule.** Chisato can use an exceptional place and occasion to ask for more than either formation originally undertook. She frames the scope in advance and allows the others to make the move with her.
+- **Check.** The trio gives its own name (E272). Mei names the rivalry and Chisato limits the invitation to this day. Sumire can name all the school’s idols at E299 while the sign at F1273–1274 gives eleven a single public name. Compare the billing at F1346. Letting the audience see one act may obscure a distinction the participants still need. The school slot remains unsettled.
+- **Evidence.** E287–300 and the transition into the MC at 1118–1127.
 - **Confidence:** high.
 - **Revision state:** NEW / STRENGTHEN independent-governance model.
 
 ### LLS-BHV-TOMARI-S3-004 — STRENGTHEN / COOPERATIVE EXTENSION
 
-S3E05 established that serious participation can function as first-person evidence gathering without value assent. S3E06 preserves `私の目的は 変わりません` and the goal of verifying Natsumi's sincerity, but Tomari still joins the public Keke-support intervention. **Unresolved ideology does not prevent cooperative action when the action is locally intelligible and relationally consequential.**
+S3E05 established that a serious attempt can test what her sister feels. E64–74 couples Tomari’s narrow reading of the offer with her unchanged aim. She can make pragmatic suggestions and test what follows from other people’s stated positions (E136–146,206–209). Joining in thanks and a dance with her sister supplies evidence of cooperation. So does making an overhead heart beside Wien after the guided figure (F1102,1110). No fresh value verdict or crisis of sibling autonomy.
+
+### Situations worth retaining alongside the rules
+
+- **Keke and the work of looking.** An object in public can interrupt a routine without abolishing it. Follow the interruption into a second and third act of attention before predicting what she might try. The recurring red horned design on her bag, beside a screen and in bed (F80,428,685) is a good reminder of how much she can already like. The dress, an unexpected performance on a display, a search and repeated encounters with screens each ask different work of her. A guide to universities still has a place on the desk, even if she can put it away in a hurry. The sight of that absorbed admirer returns briefly, in the eyes, bow and two lights of a face in the crowd (F1238,1243). A place occupied by somebody else in the second view allows the further thought of a new spectator following where she led. No action by the new girl establishes that.
+- **Keke at center.** Someone mentioning family can check the ease of her response. Sumire’s forecast gets a reply after two unusually quiet seconds. Give her a role she values, and she can advocate for it even while she has trouble talking about the family part. No inference that every bright answer is a cover.
+- **Ren and Chisato.** When everyone is there, Ren can name the task and close the decision while Chisato supplies the proposal. Watch what each does when seven in costume have to respond to a new possibility. Initiative can change hands.
+- **Mei and Kinako.** Mei tests the link between the event and rescue, wants a wider audience for Keke and objects to bringing in rivals. Kinako regrets the division, celebrates the homecoming and notices what the visitors have done to warm up the audience (E21,110,120,128–129,287–292). Later it is Kinako who comes up into a heart made by two girls from rival groups, Sumire and Kanon (F1092, F1095, W54).
+- **Shiki and Natsumi.** A short English endorsement from Shiki and an expansive international projection from Natsumi can answer the same proposal. Natsumi also guides two wrists to bring other hands together onstage (F1102). Neither gesture entails a business plan.
+- **Tomari with Wien.** A question may expose a gap between a colleague’s words and conduct. Wien eats with eyes closed after Tomari’s earlier bite and takes issue with Kanon’s theory about the salad. The offer to leave, the quoted enemy claim and the earlier surprise at a lack of anger invite three different replies. Do not turn them all into accusations.
 
 ### Compact S3E06 behavioral endpoint
 
-> **S3E06 adds a set of future-boundary rules rather than a simple “follow your dream” rule. Keke can turn gratitude into self-imposed foreclosure; Sumire can respect formal ownership while making her own desire explicit; Kanon can move from permission-based listening to direct challenge only when strong person-specific evidence supports a self-contradiction diagnosis, then redesign the social condition rather than dictate the career; Wien can maintain enemy rhetoric while behaviorally supporting the rival; Mengmeng's high-control mobilization is now known to be parent-persuasion for continued singing; and Chisato can author a strictly time-bounded all-Yuigaoka performance without dissolving the rival organizations.**
+> **S3E06.** People who want to be understood may give different answers to an observer, an intimate and the family. Keke can state two intentions before she knows how to reconcile them. Kanon listens, advocates, challenges and recruits. Mengmeng can mobilize others on partial information. Sumire can keep speaking after being asked to stop without claiming the final choice. Wien can help and compete. Chisato marks the length of an exception before she asks the others to make it with her.
 
 
 ---
