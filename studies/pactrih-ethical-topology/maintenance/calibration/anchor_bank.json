@@ -1,0 +1,109 @@
+{
+  "schema": "pactrih/calibration-anchor-bank/v1",
+  "purpose": "Profiles whose canonical rows show configurations that evaluators most often confuse. Anchors inform use of the scale and are never evidence about another character. Patterns restate the canonical CSV and are checked against it.",
+  "selection": "An anchor is blind-ready only when its scored evidence is bound. Inherited rows stay as reference configurations until an evidence review binds them.",
+  "anchors": [
+    {
+      "csv_character": "Erwin Smith (Survey Corps command)",
+      "configuration": "HIGH_CONSTRAINT_HIGH_HARM",
+      "pattern": {
+        "C": ">=8",
+        "H": ">=8"
+      },
+      "blind_ready": true
+    },
+    {
+      "csv_character": "Paul von Oberstein",
+      "configuration": "HIGH_CONSTRAINT_HIGH_HARM",
+      "pattern": {
+        "C": ">=8",
+        "H": ">=8"
+      },
+      "blind_ready": false
+    },
+    {
+      "csv_character": "Rudeus Greyrat (Mushoku Tensei LN V15)",
+      "configuration": "REFLEXIVITY_WITH_CONTINUED_WRONGDOING",
+      "pattern": {
+        "R": ">=8",
+        "H": ">=6"
+      },
+      "blind_ready": true
+    },
+    {
+      "csv_character": "Late-stage Eren Yeager",
+      "configuration": "REFLEXIVITY_WITH_CONTINUED_WRONGDOING",
+      "pattern": {
+        "R": ">=8",
+        "H": ">=6"
+      },
+      "blind_ready": false
+    },
+    {
+      "csv_character": "Fujita Kotone (Dear through 037)",
+      "configuration": "INTERPERSONAL_REGARD_LIMITED_TELOS",
+      "pattern": {
+        "P": ">=8",
+        "A": ">=8",
+        "T": "<=5"
+      },
+      "blind_ready": true
+    },
+    {
+      "csv_character": "Rin Shima",
+      "configuration": "INTERPERSONAL_REGARD_LIMITED_TELOS",
+      "pattern": {
+        "P": ">=8",
+        "A": ">=8",
+        "T": "<=5"
+      },
+      "blind_ready": false
+    },
+    {
+      "csv_character": "Ernst Zimmerman (LN through V14)",
+      "configuration": "BENEVOLENT_INTENT_WITH_AUTONOMY_OR_HARM_BREACH",
+      "pattern": {
+        "P": ">=7",
+        "H": ">=7"
+      },
+      "blind_ready": true
+    },
+    {
+      "csv_character": "Daiba Nana (loop-era)",
+      "configuration": "BENEVOLENT_INTENT_WITH_AUTONOMY_OR_HARM_BREACH",
+      "pattern": {
+        "P": ">=7",
+        "A": "<=4"
+      },
+      "blind_ready": false
+    },
+    {
+      "csv_character": "Hawks (war and postwar)",
+      "configuration": "STRATEGIC_INSTRUMENTALITY_WITH_RECOGNIZED_PERSONHOOD",
+      "pattern": {
+        "P": ">=7",
+        "I": ">=6"
+      },
+      "blind_ready": true
+    },
+    {
+      "csv_character": "Regulus Corneas (Re:Zero LN V19)",
+      "configuration": "LOWER_REGARD_SCALE_END",
+      "pattern": {
+        "P": "<=2",
+        "A": "<=2",
+        "I": ">=9"
+      },
+      "blind_ready": true
+    },
+    {
+      "csv_character": "Sensei (Blue Archive; authored MAIN)",
+      "configuration": "UPPER_REGARD_SCALE_END",
+      "pattern": {
+        "P": ">=9",
+        "C": ">=8"
+      },
+      "blind_ready": true
+    }
+  ]
+}
