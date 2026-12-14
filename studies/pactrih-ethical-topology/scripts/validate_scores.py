@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read-only validation of PACTRIH CSV v13 / atlas v4 and its v12 lineage.
+"""Read-only validation of the current PACTRIH CSV and atlas, and their v12 lineage.
 
 Validates the complete deterministic rebuild, release pins and the unchanged
 100-row imported prefix. Never writes or automatically accepts new pins.
@@ -25,7 +25,10 @@ from pathlib import Path
 AXES = list("PACTRIH")
 COLUMNS = ["Character", *AXES, "Type", "Humane Regard", "Moral Structure", "Unit"]
 UNIT_CODES = {0: "Character", 1: "Faction", 2: "Historical Agent"}
-COUNTS = {"Character": 102, "Faction": 7, "Historical Agent": 8}
+# publish_release.py updates DATASET_VERSION, COUNTS and PINS together.
+DATASET_VERSION = "v14"
+ATLAS_VERSION = "v4"
+COUNTS = {"Character": 104, "Faction": 7, "Historical Agent": 8}
 BASELINE_COUNTS = {"Character": 85, "Faction": 7, "Historical Agent": 8}
 BASELINE_ROWS = 100
 EXPECTED_ROWS = sum(COUNTS.values())
@@ -35,9 +38,9 @@ BASELINE_PINS = {
     "interactive/atlas.html": (33741, "e2c491c34ee6f47e2dd0bebfec5f21eef09baf38236c5aacb3645c7ca38429d6"),
 }
 PINS = {
-    "data/pactrih_scores.csv": (14898, "0f4d1d401fd4fe57af83813506451a295020206cca7506883b953a38ed22d34a"),
-    "interactive/atlas.html": (37229, "3fd9760560b56c53947f67a70e36c2d240f5865cbec4b149468541f466974b60"),
-    "audits/projection_metadata.json": (22438, "0094e7609abfd47f744607408989d5f964ac46e39827ffa4c097d07604534e9e"),
+    "data/pactrih_scores.csv": (15206, "8fa9eebd35bed3b85acd4217ecd33d99d7842a9c67d92e2756450df2138a836d"),
+    "interactive/atlas.html": (37641, "50222c42cc753deb77c64c636bcbcca792c6d945918aed41c2da6d2e19c3357f"),
+    "audits/projection_metadata.json": (23177, "ae2635b53e72407b5dc1fca1779cb2b7385c8061ad46b02b229b921159b26820"),
     "data/atlas_reference.json": (10689, "f408ee7eb38a4b4660963b4bf762a46f3c6ea5b08c2318cd454aab85a3b5e7f7"),
 }
 SOURCE_CSV_PIN = (12658, "32d23e61134df1336af482e976e2006bb7a1321415b8b01cd13fdcf785d73f59")
@@ -182,7 +185,7 @@ def validate_snapshot(root: Path, *, javascript: bool = True) -> dict:
     rows, records, script = validate_pair(csv_data, html_data)
     manifest = json.loads((root / "audits/release_manifest.json").read_text(encoding="utf-8"))
     check(manifest.get("schema") == "pactrih/reviewed-successor/v1", "Unexpected manifest schema")
-    check(manifest.get("dataset_version") == "v13" and manifest.get("atlas_version") == "v4",
+    check(manifest.get("dataset_version") == DATASET_VERSION and manifest.get("atlas_version") == ATLAS_VERSION,
           "Manifest version differs from reviewed successor")
     check(manifest.get("subject_count") == len(rows) and manifest.get("unit_counts") == COUNTS,
           "Manifest counts differ from dataset")
@@ -220,6 +223,8 @@ def validate_snapshot(root: Path, *, javascript: bool = True) -> dict:
         data = target.read_bytes()
         check((len(data), sha256(data)) == (expected.get("bytes"), expected.get("sha256")),
               f"Manifest artifact fingerprint mismatch: {path}")
+    browser_record = (root / "audits/BROWSER_ACCEPTANCE.md").read_text(encoding="utf-8")
+    check(sha256(html_data) in browser_record, "The current atlas has no recorded real-browser check")
     embedding_digest = sha256(json.dumps(records, ensure_ascii=False, separators=(",", ":")).encode("utf-8"))
     check(manifest.get("embedding_sha256") == embedding_digest, "Manifest embedding fingerprint mismatch")
     if javascript:

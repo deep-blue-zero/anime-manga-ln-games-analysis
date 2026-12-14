@@ -1,6 +1,6 @@
 # Interactive
 
-[atlas.html](atlas.html) is the self-contained Interactive Ethical Atlas v4, generated from the canonical 117-subject CSV. Download it and open the downloaded HTML file directly in a modern browser. No network fetch or local server is required; viewing its source on GitHub does not execute it.
+[atlas.html](atlas.html) is the self-contained Interactive Ethical Atlas v4, generated from the canonical CSV. Download it and open the downloaded HTML file directly in a modern browser. No network fetch or local server is required; viewing its source on GitHub does not execute it.
 
 It retains the ethics map, PCA projection, Ward k=8/10/12 color views, seven-axis Euclidean nearest neighbors, up to four selected-subject radar profiles, labels/search, unit filter, and circle/diamond/triangle markers for characters, factions, and historical agents. Long source/era labels wrap in the radar legend.
 

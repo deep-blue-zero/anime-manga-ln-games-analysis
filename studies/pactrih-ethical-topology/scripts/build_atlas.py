@@ -16,6 +16,8 @@ from fractions import Fraction
 from functools import lru_cache
 from pathlib import Path
 
+import validate_scores
+
 AXES = list("PACTRIH")
 UNIT_CODES = {"Character": 0, "Faction": 1, "Historical Agent": 2}
 SOLUTIONS = (8, 10, 12)
@@ -199,7 +201,8 @@ def generate(rows: list[dict[str, str]], reference: dict, template: str) -> tupl
     # data and must never undergo a second round of template expansion.
     template = token_pattern.sub(lambda match: tokens[match.group(0)], template)
     metadata = {"schema": "pactrih/projection/v1", "generator_version": 1,
-                "dataset_version": "v13", "atlas_version": "v4", "subjects": len(rows),
+                "dataset_version": validate_scores.DATASET_VERSION,
+                "atlas_version": validate_scores.ATLAS_VERSION, "subjects": len(rows),
                 "pca": pca_metadata,
                 "ward": {"distance": "Euclidean, raw equally weighted unstandardized seven axes",
                          "objective": "minimum increase in within-cluster sum of squared errors",
@@ -215,7 +218,6 @@ def generate(rows: list[dict[str, str]], reference: dict, template: str) -> tupl
 
 
 def build(root: Path) -> tuple[bytes, bytes]:
-    import validate_scores
     rows = validate_scores.load_csv((root / "data/pactrih_scores.csv").read_bytes(),
                                     expected_count=None, expected_counts=None)
     reference = json.loads((root / "data/atlas_reference.json").read_text(encoding="utf-8"))

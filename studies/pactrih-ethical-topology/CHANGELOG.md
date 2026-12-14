@@ -1,9 +1,13 @@
 # PACTRIH Study Changelog
 
-## Unreleased
+## 2026-12-14 — CSV v14 / Interactive Atlas v4
 
-- Add the eligibility, assessment, currentness and calibration method, with append-only maintenance records and a pilot run. No published score, row, projection or cluster changes.
-- Record the real-browser check of atlas v4, which had been open since the v13/v4 release.
+- Publish Akagi Yuina (apprentice witch E01–E12): P8 A6 C6 T4 R7 I2 H1.
+- Publish Louis Miller (Barrier Mage, V01–V12): P6 A3 C6 T5 R4 I8 H6.
+- Refit the PCA and Ward projection over 119 profiles. Among profiles already published, the cluster changes for 20 at k=8, 5 at k=10 and 5 at k=12. That is an effect of the larger cohort; no other score changes.
+- Add the eligibility, assessment, currentness and calibration method, with append-only maintenance records and a pilot run.
+- Add a release script and a real-browser check, so that each assessment can be published by the PR that adds it. The validator now refuses an atlas without a recorded browser check.
+- State in the atlas notes that points and colors can move when the cohort grows.
 
 ## 2026-12-10 — CSV v13 / Interactive Atlas v4 character additions
 
