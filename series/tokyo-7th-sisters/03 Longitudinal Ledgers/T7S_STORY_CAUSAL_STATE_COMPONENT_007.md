@@ -4,7 +4,7 @@ artifact_id: T7S_STORY_CAUSAL_STATE_COMPONENT_007
 artifact_type: story_causal_state_ledger_component
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.10"
+version: "1.11"
 status: canonical
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: false
@@ -791,4 +791,37 @@ Read EV-B0004-001 through EV-B0004-008 with the [Rona audit](../09%20Audits%20an
 For **THREAD-0006**, replace the early exclusive test with comparison that can outweigh reported progress. Later voluntary disclosure to PLAYER does not settle the significance of recruitment for Rona. Add EV-B0015-003 for the use of attachment in understanding Ume's grief. EV-B0018-002 concerns the dome memory and EV-B0019-001 the commercial. Keep the later AXiS argument on its own evidence. EDGE-0330 still anchors a later recollection, including discovery of the manager, without specifying the extent of his hearing.
 
 **THREAD-0001, THREAD-0002, THREAD-0004 and WORLD-0001–0002** retain their broader histories. Formation, the place of the manager, distribution of identity knowledge and local interest in idols all have further evidence. B0004 contributes participation, a second recognition and a limited public response. Do not derive a full account of institutional practice, a general audience demand or a new disclosure from it.
+
+## B0005 the order of the offers · 2026-12-13
+
+Use the [Hime audit](../09%20Audits%20and%20Manifests/T7S_B0005_FIDELITY_AUDIT.md), AV-0283–0309 and REV-0133–0157 with the original rows. S29–37 denote Main 201000401–201000409 in order. P is the primary page and native log. Retain all event and edge keys. These decisions govern assertions about this interval, including their use by later accounts.
+
+### What happened between invitations
+
+1. **EV-B0005-001.** S29 P0–10. Hime denies the need for cuteness and the existence of a rescuer, then suspends a conditional about family. No one in the dorm shown receiving that account. P21–31 gives a successful shop call, a report of an earlier failed one, an offer to carry and a storage direction. At P33–37 Rona catches her breath and promises to try. No straightening or eating observed. Haru names the colors, Hime her maternal inheritance. Haru invites Hime, Rona ventures a wish to PLAYER. The refusal stands. Rona's separate invitation is still to come.
+2. **EV-B0005-002.** S30 P9–28 to S31 P0–29. Hime attends to shop work, receives two domestic requests and promises to come. Rona now asks Hime. After refusal Coney declares the test. PLAYER considers the approach. Hime and Coney support the occurrence of singing. Its terms and execution are elided. Father asks a question. The customer speaks the praise at S31 P2 with Father still visible. The children, Rona and Haru add praise. Hime respects the work, disputes her fit and names her obligations. Coney infers interest. Musubi questions pressure given possible family circumstances.
+3. **EV-B0005-003.** S32 P5–53. A second address after farewell. PLAYER questions whether Hime had gone. Retain the ride and agreed detour. The old working bicycle is identified as her mother's keepsake. Hime distinguishes pleasure in praise, the pain of comparable praise from someone else since the loss and doubts about indulging the wish. Her denial of simple hardship has force. Neither the duration of a departure nor a particular private memory on each occasion of praise is supplied.
+4. **EV-B0005-004.** S32 P54–64 and S33 P0–15. The manager uses prospective video company to answer an objection to a sudden solo. Expected audience small. Privacy unknown. Hime agrees to sing, cites her own frustration and subsequently admires the performers. The trial is likely. Watching them and agreeing are more secure than her own execution between documents. One projected figure on the prop. The manager hedges the Nicole example. Hime repeats the comparison with an earlier self, twice starts a conditional addressed to him and breaks off before the verb. Do not insert the predicate from the episode heading. She ends discussion.
+5. **EV-B0005-005.** S34 P1–52. A childhood exchange with a filter command. Child Hime already uses オレ and wants to surprise Father. Hime links yesterday's talk to remembering. She returns to people minding the shop. Sales are reported, cooking help offered. Rona names the effect of the instruction and hazards a wish. Hime confirms the wish and states what she will not make others pay. Father's assurance, apology and two distinct sibling offers follow. PLAYER addresses shame. Hime explicitly answers help with help. The plural thanks extend beyond the visible pair. Entry is a strong interpretation here. Coney names the decision at P53 and Hime acts on it.
+6. **EV-B0005-006.** S34 P53–62, S35 P0–20. Urgent proposal, appeal to the neighborhood and Hime's order to call everyone. Public acclaim supports the elided event. The father's answer and Hime's promise precede the menu. At P7, 1=1 goes to the manager's P8 pledge then P12. Only 1=2 goes P9–11 through the protest and thanks for encouragement. Both reach P12–13's shop and idol declaration. Separate P14's unknown voice and displayed ？？？ from the later report of a purchase. No confirmation that PLAYER heard her remark.
+7. **EV-B0005-007.** At S36 P1–7 Haru names the occasion, Musubi supplies personal testimony, Rona moves from cheering to joint effort and PLAYER sends Hime out. Her completed resolve, the aftermath, formal reception and Coney's declaration establish the debut and fourth membership given S28 P28. S37 P0–12 gives a sibling simile, a conditional ban on polite speech, family language applied to the idols who have joined at P5 and an ambition beyond Seven Sisters. No performed evaluation or identification of the speaker's earlier “us.”
+8. **EV-B0005-008.** S37 P13–35. Haru addresses Coney from outside the picture. An invitation about the next live becomes a demand to dress immediately. Two unfinished attempts to declare resolve, a shout and flight. Rona reports apparent bicycle use. The manager guesses, then the narrative cuts to the river. **Withdraw the meeting.** P31 unresolved and textless, P32 Hime to オフクロ, P33 a changed expression under a fade request, P34 title, P35 empty river. No arrival, demonstrated overhearing, answer, worn costume or revoked membership. A successful search would need another witness.
+
+### Which connections still hold
+
+| Key | Current reading |
+| --- | --- |
+| Earlier EDGE-0026 | Keep pursuit following refusal and Rona's involvement. The refusal does not authorize the proposed test. Coney's approach is her own |
+| Earlier EDGE-0027 | Shop demands make protection concrete. A promise to meet a need does not prove sole indispensable labor |
+| Earlier EDGE-0028 | Narrow the causal claim. The exchange gives the manager an occasion to propose a trial. The video offer addresses solitude. Hime also names her own unrest. A particular disclosure as the reason for assent remains unproved |
+| Earlier EDGE-0029 | Keep the earlier coexistence of aspiration and paternal idiom. The household contests the cost now. Its answer does not date an origin |
+| Earlier EDGE-0030 | **Downgrade the combined CAUSES statement.** Haru credits Rona. Rona names the initial exchange and her own desire. Father reports hearing circumstances from a young man. The episode never shows private S32–33 material reaching the party as its reason to help. Preserve chronology there. Retain the explicit link from help received to Hime's offer and from yesterday's talk to her memory |
+| Earlier EDGE-0031 | The new circumstances and Coney's reframing contribute to a separately given order to summon the street. Keep the pressure of haste |
+| Earlier EDGE-0032 | The public commitment leads into the debut on either route. No exclusive causal work for the manager's joke |
+| Earlier EDGE-0033 | The changes of object, timing and decision-maker qualify the family and membership claims. Flight alone cannot distinguish the effect of each |
+| Earlier EDGE-0034 | Retain a comparison in the use of a device. Remove evidentiary support for special contents. Ordinary function suffices |
+
+**WORLD-0001, WORLD-0003, THREAD-0001, THREAD-0003 and THREAD-0005–0008.** Preserve fourth entry, Musubi's two objections, Rona acting despite uncertainty, a developing problem of care and the anonymous-customer question. The loss anticipated by the customer is access to this seller. A public role is a possibility. With AV-0226, REV-0068 and REV-0157 distinguish transfer, discovery and offer of video by a carried device. The later uses stand on separate evidence. No finding of common physical identity, privileged content or uniquely inherited function.
+
+**Later uses.** EDGE-0043 needs the flight and objection, not a meeting at the river. EDGE-0184 can compare the costs of solitary substitution without assuming that Hime had previously distributed work permanently or thought herself the only capable worker. For EDGE-0339 and EV-B0109-002, A:P44–46 speaks of a prior promise and help for this day. The strong match to S34 P16–19 does not specify that Sui was in that scene or that Rona quoted it verbatim. Preserve the one-day instance and its limits. No global chronology follows.
 <!-- T7S STORY CAUSAL STATE PAYLOAD END -->
