@@ -6,6 +6,28 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
 
 ## Reviewed entries
 
+<a id="adalbert-von-fahrenheit"></a>
+
+### Adalbert von Fahrenheit
+
+- Entity ID: `legend-of-the-galactic-heroes:adalbert-von-fahrenheit`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:adalbert-von-fahrenheit@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): M01 to M08-C03 §Ⅴ (death). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Adalbert von Fahrenheit character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_FAHRENHEIT.md)
+
 <a id="adrian-rubinsky"></a>
 
 ### Adrian Rubinsky
@@ -94,6 +116,116 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
 - Reviewed current evidence:
   - [`macrp-01-full-character-reference` — Full Annerose von Grünewald character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_ANNEROSE.md)
 
+<a id="august-samuel-wahlen"></a>
+
+### August Samuel Wahlen
+
+- Entity ID: `legend-of-the-galactic-heroes:august-samuel-wahlen`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:august-samuel-wahlen@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): M01 to M10-C10. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact August Samuel Wahlen character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_WAHLEN.md)
+
+<a id="bagdash"></a>
+
+### Bagdash
+
+- Entity ID: `legend-of-the-galactic-heroes:bagdash`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:bagdash@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): M02-C05 to M10-C05. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Bagdash character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_BAGDASH.md)
+
+<a id="boris-konev"></a>
+
+### Boris Konev
+
+- Entity ID: `legend-of-the-galactic-heroes:boris-konev`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:boris-konev@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): M02-C04 to M10-C09 §Ⅲ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Boris Konev character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_BORIS_KONEV.md)
+
+<a id="cornelius-lutz"></a>
+
+### Cornelius Lutz
+
+- Entity ID: `legend-of-the-galactic-heroes:cornelius-lutz`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:cornelius-lutz@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): M02 to M09-C05 §Ⅲ (death). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Cornelius Lutz character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_LUTZ.md)
+
+<a id="dominique-saint-pierre"></a>
+
+### Dominique Saint-Pierre
+
+- Entity ID: `legend-of-the-galactic-heroes:dominique-saint-pierre`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:dominique-saint-pierre@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): M04-C03 to M10-C10 §Ⅰ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Dominique Saint-Pierre character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_DOMINIQUE.md)
+
 <a id="dusty-attenborough"></a>
 
 ### Dusty Attenborough
@@ -115,6 +247,72 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
   - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): G01-C08 and G04 (cadet) to M10-C10 §Ⅲ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
 - Reviewed current evidence:
   - [`macrp-01-full-character-reference` — Full Dusty Attenborough character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_ATTENBOROUGH.md)
+
+<a id="dwight-greenhill"></a>
+
+### Dwight Greenhill
+
+- Entity ID: `legend-of-the-galactic-heroes:dwight-greenhill`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:dwight-greenhill@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): G03 (pre-M01) to M02-C07 §Ⅴ (death). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Dwight Greenhill character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_DWIGHT_GREENHILL.md)
+
+<a id="ernest-mecklinger"></a>
+
+### Ernest Mecklinger
+
+- Entity ID: `legend-of-the-galactic-heroes:ernest-mecklinger`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:ernest-mecklinger@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): G01 to M10-C10 (and as a later cited author). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Ernest Mecklinger character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_MECKLINGER.md)
+
+<a id="franz-von-mariendorf"></a>
+
+### Franz von Mariendorf
+
+- Entity ID: `legend-of-the-galactic-heroes:franz-von-mariendorf`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:franz-von-mariendorf@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): M01 to M10-C01. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Franz von Mariendorf character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_FRANZ_MARIENDORF.md)
 
 <a id="frederica-greenhill-yang"></a>
 
@@ -159,6 +357,72 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
   - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): M01-C09 (Amritsar) to M10-C10. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
 - Reviewed current evidence:
   - [`macrp-01-full-character-reference` — Full Fritz Josef Bittenfeld character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_BITTENFELD.md)
+
+<a id="fyodor-patrichev"></a>
+
+### Fyodor Patrichev
+
+- Entity ID: `legend-of-the-galactic-heroes:fyodor-patrichev`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:fyodor-patrichev@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): G04 (pre-M01) to M08-C05 §Ⅴ (death). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Fyodor Patrichev character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_PATRICHEV.md)
+
+<a id="heinrich-von-kummel"></a>
+
+### Heinrich von Kümmel
+
+- Entity ID: `legend-of-the-galactic-heroes:heinrich-von-kummel`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:heinrich-von-kummel@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): M03-C04 to M06-C01 §Ⅳ (death). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Heinrich von Kümmel character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_KUMMEL.md)
+
+<a id="helmut-lennenkamp"></a>
+
+### Helmut Lennenkamp
+
+- Entity ID: `legend-of-the-galactic-heroes:helmut-lennenkamp`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:helmut-lennenkamp@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): G05-GOLDEN (pre-M01) to M06-C07 §Ⅳ (death). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Helmut Lennenkamp character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_LENNENKAMP.md)
 
 <a id="heydrich-lang"></a>
 
@@ -205,6 +469,28 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
 - Reviewed current evidence:
   - [`macrp-01-full-character-reference` — Full Hildegard von Mariendorf character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_HILDA.md)
 
+<a id="jessica-edwards"></a>
+
+### Jessica Edwards
+
+- Entity ID: `legend-of-the-galactic-heroes:jessica-edwards`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:jessica-edwards@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): pre-M01 (cadet era, M02-C01 §Ⅴ and G04-C09 §Ⅴ; after the academy, G04-C04 §Ⅳ) to M02-C05 §Ⅳ (death). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Jessica Edwards character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_JESSICA.md)
+
 <a id="job-trunicht"></a>
 
 ### Job Trunicht
@@ -226,6 +512,28 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
   - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): G01-C08 §Ⅱ (Defence Committee chair) to M09-C08 §Ⅳ; posthumous revelations M10-C09 §Ⅳ, M10-C10 §Ⅰ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
 - Reviewed current evidence:
   - [`macrp-01-full-character-reference` — Full Job Trunicht character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_TRUNICHT.md)
+
+<a id="joao-lebello"></a>
+
+### João Lebello
+
+- Entity ID: `legend-of-the-galactic-heroes:joao-lebello`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:joao-lebello@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): M01-C06 to M07-C07 §Ⅱ (death). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact João Lebello character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_LEBELLO.md)
 
 <a id="julian-mintz"></a>
 
@@ -249,6 +557,116 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
 - Reviewed current evidence:
   - [`macrp-01-full-character-reference` — Full Julian Mintz character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_JULIAN.md)
 
+<a id="karl-gustav-kempf"></a>
+
+### Karl Gustav Kempf
+
+- Entity ID: `legend-of-the-galactic-heroes:karl-gustav-kempf`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:karl-gustav-kempf@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): G03-C08 (captain) to M03-C08 §Ⅵ (death). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Karl Gustav Kempf character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_KEMPF.md)
+
+<a id="katerose-von-kreutzer"></a>
+
+### Katerose von Kreutzer
+
+- Entity ID: `legend-of-the-galactic-heroes:katerose-von-kreutzer`
+- Entity aliases:
+  - Karin (en, ALTERNATIVE) — Name by which the reference titles and analyzes her (“Karin (Katerose von Kreutzer)”).
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:katerose-von-kreutzer@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): M06-C03 to M10-C10. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Katerose von Kreutzer character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_KARIN.md)
+
+<a id="klaus-von-lichtenlade"></a>
+
+### Klaus von Lichtenlade
+
+- Entity ID: `legend-of-the-galactic-heroes:klaus-von-lichtenlade`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:klaus-von-lichtenlade@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): pre-M01 (G01-C02 §Ⅲ; G01-C06; G03-C06 §Ⅳ) to M02-C09 §Ⅲ (arrest). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Klaus von Lichtenlade character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_LICHTENLADE.md)
+
+<a id="louis-mashengo"></a>
+
+### Louis Mashengo
+
+- Entity ID: `legend-of-the-galactic-heroes:louis-mashengo`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:louis-mashengo@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): M03-C05 to M10-C08 §Ⅴ (death). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Louis Mashengo character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_MASHENGO.md)
+
+<a id="murai"></a>
+
+### Murai
+
+- Entity ID: `legend-of-the-galactic-heroes:murai`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:murai@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): G04 (pre-M01) to M10-C09 §Ⅲ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Murai character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_MURAI.md)
+
 <a id="neidhardt-muller"></a>
 
 ### Neidhardt Müller
@@ -271,6 +689,50 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
 - Reviewed current evidence:
   - [`macrp-01-full-character-reference` — Full Neidhardt Müller character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_MULLER.md)
 
+<a id="nicolas-boltik"></a>
+
+### Nicolas Boltik
+
+- Entity ID: `legend-of-the-galactic-heroes:nicolas-boltik`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:nicolas-boltik@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): M01-C03 to M08-C08 §Ⅱ (death in prison). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Nicolas Boltik character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_BOLTIK.md)
+
+<a id="olivier-poplin"></a>
+
+### Olivier Poplin
+
+- Entity ID: `legend-of-the-galactic-heroes:olivier-poplin`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:olivier-poplin@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): G02 (796–797) to M10-C10 §Ⅴ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Olivier Poplin character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_POPLIN.md)
+
 <a id="oskar-von-reuenthal"></a>
 
 ### Oskar von Reuenthal
@@ -292,6 +754,28 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
   - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): G01-C04 to M09-C08 §Ⅴ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
 - Reviewed current evidence:
   - [`macrp-01-full-character-reference` — Full Oskar von Reuenthal character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_REUENTHAL.md)
+
+<a id="otto-von-braunschweig"></a>
+
+### Otto von Braunschweig
+
+- Entity ID: `legend-of-the-galactic-heroes:otto-von-braunschweig`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:otto-von-braunschweig@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): G01 (pre-M01) to M02-C08 §Ⅴ (death). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Otto von Braunschweig character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_BRAUNSCHWEIG.md)
 
 <a id="paul-von-oberstein"></a>
 
@@ -343,6 +827,28 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
   - [`logh-doc10-conquest-adjudication` — Ethical adjudication: Reinhard's conquest and occupation (Doc 10 Case F)](../../series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md#ix-case-f--conquest-and-occupation-good-government-after-wrongful-subordination)
   - [`logh-doc10-westerland-adjudication` — Ethical adjudication: Westerland (Doc 10 Case C)](../../series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md#vi-case-c--westerland)
   - [`macrp-01-full-character-reference` — Full Reinhard von Lohengramm character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_REINHARD.md)
+
+<a id="rupert-kesselring"></a>
+
+### Rupert Kesselring
+
+- Entity ID: `legend-of-the-galactic-heroes:rupert-kesselring`
+- Entity aliases:
+  - _None._
+
+#### Subject: Legend of the Galactic Heroes original novels
+
+- Analysis subject ID: `legend-of-the-galactic-heroes:rupert-kesselring@original-novels`
+- Series: `legend-of-the-galactic-heroes`
+- Continuity: `legend-of-the-galactic-heroes-original-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): M03-C03 to M04-C09 §Ⅱ (death). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
+- Reviewed current evidence:
+  - [`macrp-01-compact-character-reference` — Compact Rupert Kesselring character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_KESSELRING.md)
 
 <a id="siegfried-kircheis"></a>
 
