@@ -11,6 +11,7 @@ const atlasPath = path.join(study, 'interactive/atlas.html');
 const csvPath = path.join(study, 'data/pactrih_scores.csv');
 const html = fs.readFileSync(atlasPath, 'utf8');
 const csvText = fs.readFileSync(csvPath, 'utf8');
+const manifest = JSON.parse(fs.readFileSync(path.join(study, 'audits/release_manifest.json'), 'utf8'));
 const sha = s => crypto.createHash('sha256').update(s).digest('hex');
 const started = new Date().toISOString();
 const initialHashes = { atlas: sha(html), csv: sha(csvText) };
@@ -147,8 +148,8 @@ test('Offline unmodified source initialization and canonical payload parity', ()
   check(doc.title, 'PACTRIH Interactive Ethical Atlas v4', 'Version title');
   check(all('script').length, 1, 'Single inline script');
   check(all('script[src], link[rel="stylesheet"], img[src], iframe[src]').length, 0, 'No external document subresources');
-  check(csv.length, 117, 'Canonical row count'); check(raw.length, 117, 'Payload row count');
-  check(unitCounts, { All: 117, Character: 102, Faction: 7, 'Historical Agent': 8 }, 'Unit inventory');
+  check(csv.length, manifest.subject_count, 'Canonical row count'); check(raw.length, csv.length, 'Payload row count');
+  check(unitCounts, { All: manifest.subject_count, ...manifest.unit_counts }, 'Unit inventory');
   check(raw.map(r => r[0]), csv.map(d => d.Character), 'Payload order and full names match CSV');
   raw.forEach((r, i) => {
     const d = csv[i];
@@ -159,9 +160,9 @@ test('Offline unmodified source initialization and canonical payload parity', ()
     near(d['Moral Structure'], (d.C + d.T) / 2, 'CSV structure mean');
     ok([r[9], r[10]].every(Number.isFinite), 'Finite embedded PCA scores');
   });
-  check($('mCount').textContent, '117', 'Total count');
+  check($('mCount').textContent, String(csv.length), 'Total count');
   check(all('#subjectList option').map(e => e.value), csv.map(d => d.Character), 'Full searchable inventory');
-  check(markers().length, 117, 'Initial scatter marker count');
+  check(markers().length, csv.length, 'Initial scatter marker count');
   check(primary(), null, 'No initial primary'); check(labels(), [], 'No initial selected labels');
   expectRadar([]);
   check($('mProjection').textContent, 'Ethics map', 'Default projection');
@@ -176,7 +177,7 @@ for (const projection of ['ethics', 'pca']) {
         const shown = csv.filter(d => unit === 'All' || d.Unit === unit);
         const points = markers(), clusterFills = new Map();
         check(points.length, unitCounts[unit], 'Filtered marker count');
-        check($('mCount').textContent, '117', 'Dataset counter remains total');
+        check($('mCount').textContent, String(csv.length), 'Dataset counter remains total');
         check($('mProjection').textContent, projection === 'ethics' ? 'Ethics map' : 'PCA', 'Projection metric');
         check($('mCluster').textContent, `k = ${k}`, 'Cluster metric');
         ok($('plotLegend').textContent.includes(`(${k}-cluster solution)`), 'Active cluster legend');
@@ -334,7 +335,7 @@ test('Clear button resets primary, neighbors, labels and radar selection', () =>
   check(all('#primaryScores .score').length, 0, 'Scores cleared'); check(all('#neighbors .neighbor').length, 0, 'Neighbor buttons cleared');
   check($('neighbors').textContent, 'Select a subject to compute seven-dimensional Euclidean neighbors.', 'Neighbors prompt restored');
   ok($('radar').textContent.includes('Select up to four subjects'), 'Empty radar prompt');
-  check(all('#subjectList option').length, 117, 'Search inventory retained'); check(markers().length, 117, 'Markers retained');
+  check(all('#subjectList option').length, csv.length, 'Search inventory retained'); check(markers().length, csv.length, 'Markers retained');
 });
 
 async function finish() {
