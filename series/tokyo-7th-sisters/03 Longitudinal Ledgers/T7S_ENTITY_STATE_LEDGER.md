@@ -4,7 +4,7 @@ artifact_id: T7S_ENTITY_STATE_LEDGER
 artifact_type: entity_state_ledger
 series: Tokyo 7th Sisters
 generation: V1
-version: "11.168"
+version: "11.169"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -39,6 +39,8 @@ Read the complete manifest-bound logical ledger before editing, including all or
 2026-12-13 · [B0003 fidelity review](T7S_ENTITY_STATE_COMPONENT_011.md#b0003-names-and-audiences--2026-12-13). Musubi accepts Haru's invitation. Coney gives the first audible wording of the confidence on the live stream.
 
 2026-12-13 · [B0004 fidelity review](T7S_ENTITY_STATE_COMPONENT_011.md#b0004-rona-and-her-first-listeners--2026-12-13). Rona's wish to give precedes the search. The named recipient is Haru. Only one menu reply declares a continuing goal.
+
+2026-12-13 · [B0005 fidelity review](T7S_ENTITY_STATE_COMPONENT_012.md#b0005-himes-two-forms-of-inheritance--2026-12-13). Preserve the family role labels and distinguish Hime's thanks, Rona's inference and the household's offers. Keep READY-0004 bounded.
 
 ## Typed record contract
 
@@ -1621,3 +1623,25 @@ The active component also owns the subsequent reviewed append through T7S_B0260.
 <a id="readiness-interval-1"></a>
 
 [Readiness interval](T7S_ENTITY_STATE_COMPONENT_011.md#readiness-interval-1)
+
+Component 012 starts with a retrospective addition at T7S_B0260. All earlier component files and their heading routes remain unchanged.
+
+<a id="b0005-himes-two-forms-of-inheritance--2026-12-13"></a>
+
+[B0005 Hime's two forms of inheritance · 2026-12-13](T7S_ENTITY_STATE_COMPONENT_012.md#b0005-himes-two-forms-of-inheritance--2026-12-13)
+
+<a id="whose-words-survive-the-picture"></a>
+
+[Whose words survive the picture](T7S_ENTITY_STATE_COMPONENT_012.md#whose-words-survive-the-picture)
+
+<a id="what-can-be-passed-on"></a>
+
+[What can be passed on](T7S_ENTITY_STATE_COMPONENT_012.md#what-can-be-passed-on)
+
+<a id="directed-relationships"></a>
+
+[Directed relationships](T7S_ENTITY_STATE_COMPONENT_012.md#directed-relationships)
+
+<a id="the-cost-of-the-second-job"></a>
+
+[The cost of the second job](T7S_ENTITY_STATE_COMPONENT_012.md#the-cost-of-the-second-job)
