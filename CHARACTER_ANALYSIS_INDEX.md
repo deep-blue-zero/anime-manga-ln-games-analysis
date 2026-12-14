@@ -17,7 +17,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`ascendance-of-a-bookworm`](characters/index/ascendance-of-a-bookworm.md) | 9 |
 | [`attack-on-titan`](characters/index/attack-on-titan.md) | 9 |
 | [`azur-lane`](characters/index/azur-lane.md) | 5 |
-| [`birdie-wing`](characters/index/birdie-wing.md) | 2 |
+| [`birdie-wing`](characters/index/birdie-wing.md) | 27 |
 | [`blue-archive`](characters/index/blue-archive.md) | 47 |
 | [`chiramune`](characters/index/chiramune.md) | 10 |
 | [`classroom-of-the-elite`](characters/index/classroom-of-the-elite.md) | 8 |
@@ -83,12 +83,15 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Airi](characters/index/shiboyugi.md#airi) | Japanese light-novel continuity | `shiboyugi:airi@light-novel` | 一瀬藍里; 藍里; Hitose Airi |
 | [Airi](characters/index/project-sekai.md#airi) | Project SEKAI game — MORE MORE JUMP! | `project-sekai:airi@game` | — |
 | [Aisha Greyrat](characters/index/mushoku-tensei.md#aisha) | Japanese light-novel continuity | `mushoku-tensei:aisha@light-novel` | — |
+| [Aisha Kanbatta](characters/index/birdie-wing.md#aisha-kanbatta) | Birdie Wing television anime | `birdie-wing:aisha-kanbatta@television-anime` | アイシャ・カンバッタ |
 | [Aizawa Shota](characters/index/my-hero-academia.md#aizawa-shota) | My Hero Academia manga | `my-hero-academia:aizawa-shota@manga` | — |
 | [Akazaki Kokoro](characters/index/idoly-pride.md#akazaki-kokoro) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:akazaki-kokoro@v2-cross-media` | — |
+| [Akihiro Date](characters/index/birdie-wing.md#akihiro-date) | Birdie Wing television anime | `birdie-wing:akihiro-date@television-anime` | 伊達明弘 |
 | [Akimi Sakura](characters/index/oreimo.md#akimi-sakura) | Oreimo original light novels | `oreimo:akimi-sakura@original-light-novels` | — |
 | [Akito](characters/index/project-sekai.md#akito) | Project SEKAI game — Vivid BAD SQUAD | `project-sekai:akito@game` | — |
 | [Ako](characters/index/blue-archive.md#ako) | Blue Archive game | `blue-archive:ako@game` | — |
 | [Akutsu Hikaru](characters/index/lycoris-recoil.md#akutsu-hikaru) | Lycoris Recoil novels (Asaura) | `lycoris-recoil:akutsu-hikaru@novels` | Hikaru Akutsu; 阿久津ヒカル |
+| [Alan Harvey](characters/index/birdie-wing.md#alan-harvey) | Birdie Wing television anime | `birdie-wing:alan-harvey@television-anime` | アラン・ハーヴェイ |
 | [Alderp](characters/index/konosuba.md#alderp) | Original light-novel continuity, scoped current monograph | `konosuba:alderp@original-light-novel` | アレクセイ・バーネス・アルダープ |
 | [Aldini Takumi](characters/index/shokugeki-no-soma.md#aldini-takumi) | Shokugeki no Soma manga | `shokugeki-no-soma:aldini-takumi@manga` | — |
 | [Alessandra Susu](characters/index/tokyo-7th-sisters.md#alessandra-susu) | Tokyo 7th Sisters game | `tokyo-7th-sisters:alessandra-susu@game` | — |
@@ -100,6 +103,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Aloerina](characters/index/konosuba.md#aloerina) | Original light-novel continuity, scoped current monograph | `konosuba:aloerina@original-light-novel` | アロエリーナ |
 | [Amajiki Tamaki](characters/index/my-hero-academia.md#amajiki-tamaki) | My Hero Academia manga | `my-hero-academia:amajiki-tamaki@manga` | — |
 | [Amanatsu Konami](characters/index/makeine.md#amanatsu-konami) | Makeine light novel | `makeine:amanatsu-konami@light-novel` | 甘夏 古奈美 |
+| [Amane Shinjō](characters/index/birdie-wing.md#amane-shinjo) | Birdie Wing television anime | `birdie-wing:amane-shinjo@television-anime` | 新庄雨音 |
 | [Amaryllis](characters/index/konosuba.md#amaryllis) | Original light-novel continuity, scoped cohort monograph | `konosuba:amaryllis@original-light-novel` | — |
 | [Amaya Tsubame](characters/index/the-idolmaster.md#amaya-tsubame) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:amaya-tsubame@mobile-game-phase-3-core` | 雨夜燕 |
 | [Ami Shirakawa](characters/index/shuukura.md#ami-shirakawa) | Original Japanese light-novel continuity and author supplements | `shuukura:ami-shirakawa@original-light-novel` | 白川亜美; Shirakawa Ami |
@@ -110,6 +114,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Anna Filante Esteroid](characters/index/konosuba.md#anna-filante-esteroid) | Original light-novel continuity, scoped cohort monograph | `konosuba:anna-filante-esteroid@original-light-novel` | アンナ゠フィランテ゠エステロイド; アンナ＝フィランテ＝エステロイド |
 | [Annerose von Grünewald](characters/index/legend-of-the-galactic-heroes.md#annerose-von-grunewald) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:annerose-von-grunewald@original-novels` | Annerose von Müsel |
 | [Annette Penrose](characters/index/86-eighty-six.md#annette-penrose) | 86 - Eighty-Six original light novels | `86-eighty-six:annette-penrose@original-light-novels` | アンリエッタ・ペンローズ |
+| [Anri](characters/index/birdie-wing.md#anri) | Birdie Wing television anime | `birdie-wing:anri@television-anime` | アンリ |
 | [Aoi Amawashi](characters/index/birdie-wing.md#aoi-amawashi) | Birdie Wing television anime | `birdie-wing:aoi-amawashi@television-anime` | ALTHEA; 天鷲 葵 |
 | [Aoi Nadeshiko](characters/index/the-idolmaster.md#aoi-nadeshiko) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:aoi-nadeshiko@mobile-game` | 藍井撫子 |
 | [Aoyama Yuga](characters/index/my-hero-academia.md#aoyama-yuga) | My Hero Academia manga | `my-hero-academia:aoyama-yuga@manga` | — |
@@ -285,6 +290,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Grethe Wenzel](characters/index/86-eighty-six.md#grethe-wenzel) | 86 - Eighty-Six original light novels | `86-eighty-six:grethe-wenzel@original-light-novels` | グレーテ・ヴェンツェル |
 | [Gunther](characters/index/ascendance-of-a-bookworm.md#gunther) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:gunther@light-novel` | — |
 | [Gustav](characters/index/ascendance-of-a-bookworm.md#gustav) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:gustav@light-novel` | — |
+| [Gōzō Amawashi](characters/index/birdie-wing.md#gozo-amawashi) | Birdie Wing television anime | `birdie-wing:gozo-amawashi@television-anime` | 天鷲剛三 |
 | [Hagen](characters/index/konosuba.md#hagen) | Original light-novel continuity, scoped current monograph | `konosuba:hagen@original-light-novel` | ハーゲン |
 | [Hakamada Sousuke](characters/index/makeine.md#hakamada-sousuke) | Makeine light novel | `makeine:hakamada-sousuke@light-novel` | 袴田 草介 |
 | [Hakushi](characters/index/shiboyugi.md#hakushi) | Japanese light-novel continuity | `shiboyugi:hakushi@light-novel` | 白津川真実; 白士; Shiratsugawa Manami |
@@ -348,6 +354,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Hyoizaburoo](characters/index/konosuba.md#hyoizaburoo) | Original light-novel continuity, scoped current monograph | `konosuba:hyoizaburoo@original-light-novel` | ひょいざぶろー |
 | [Ibuki Nagisa](characters/index/idoly-pride.md#ibuki-nagisa) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:ibuki-nagisa@v2-cross-media` | — |
 | [Ichika](characters/index/project-sekai.md#ichika) | Project SEKAI game — Leo/need | `project-sekai:ichika@game` | — |
+| [Ichina Saotome](characters/index/birdie-wing.md#ichina-saotome) | Birdie Wing television anime | `birdie-wing:ichina-saotome@television-anime` | 早乙女イチナ |
 | [Ichinose Honami](characters/index/classroom-of-the-elite.md#ichinose-honami) | Classroom of the Elite light novel | `classroom-of-the-elite:ichinose-honami@light-novel` | — |
 | [Ichinose Rei](characters/index/idoly-pride.md#ichinose-rei) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:ichinose-rei@v2-cross-media` | — |
 | [Igawa Aoi](characters/index/idoly-pride.md#igawa-aoi) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:igawa-aoi@v2-cross-media` | — |
@@ -381,6 +388,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Jougasaki Mika](characters/index/the-idolmaster.md#jougasaki-mika) | Cinderella Girls mobile games | `the-idolmaster:jougasaki-mika@cinderella-girls-mobile-games` | — |
 | [Jougasaki Rika](characters/index/the-idolmaster.md#jougasaki-rika) | Cinderella Girls mobile games | `the-idolmaster:jougasaki-rika@cinderella-girls-mobile-games` | — |
 | [João Lebello](characters/index/legend-of-the-galactic-heroes.md#joao-lebello) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:joao-lebello@original-novels` | — |
+| [Juha Hamilail](characters/index/birdie-wing.md#juha-hamilail) | Birdie Wing television anime | `birdie-wing:juha-hamilail@television-anime` | ユーハ・ハミライル |
 | [Julian Mintz](characters/index/legend-of-the-galactic-heroes.md#julian-mintz) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:julian-mintz@original-novels` | — |
 | [Julius Juukulius](characters/index/re-zero.md#julius-juukulius) | Re:Zero main light novel | `re-zero:julius-juukulius@light-novel` | ユリウス・ユークリウス |
 | [Juo Kunio](characters/index/the-idolmaster.md#juo-kunio) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:juo-kunio@mobile-game` | 十王邦夫 |
@@ -398,6 +406,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kanzaki Ranko](characters/index/the-idolmaster.md#kanzaki-ranko) | Cinderella Girls mobile games | `the-idolmaster:kanzaki-ranko@cinderella-girls-mobile-games` | — |
 | [Kanzaki Rio](characters/index/idoly-pride.md#kanzaki-rio) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:kanzaki-rio@v2-cross-media` | — |
 | [Kaori Nakaseko](characters/index/sound-euphonium.md#kaori-nakaseko) | Sound! Euphonium original novels | `sound-euphonium:kaori-nakaseko@original-novels` | 中世古香織 |
+| [Kaoruko Iijima](characters/index/birdie-wing.md#kaoruko-iijima) | Birdie Wing television anime | `birdie-wing:kaoruko-iijima@television-anime` | 飯島薫子 |
 | [Karakuri Futaba](characters/index/tokyo-7th-sisters.md#karakuri-futaba) | Tokyo 7th Sisters game | `tokyo-7th-sisters:karakuri-futaba@game` | — |
 | [Karakuri Hitoha](characters/index/tokyo-7th-sisters.md#karakuri-hitoha) | Tokyo 7th Sisters game | `tokyo-7th-sisters:karakuri-hitoha@game` | — |
 | [Karen Donnelly](characters/index/konosuba.md#karen-donnelly) | Original light-novel continuity, bounded expanded cohort | `konosuba:karen-donnelly@original-light-novel` | — |
@@ -413,6 +422,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kaya](characters/index/blue-archive.md#kaya) | Blue Archive game | `blue-archive:kaya@game` | — |
 | [Kaya Rinha](characters/index/the-idolmaster.md#kaya-rinha) | Gakuen Idolmaster mobile-game targeted scene analysis | `the-idolmaster:kaya-rinha@mobile-game` | — |
 | [Kayoko](characters/index/blue-archive.md#kayoko) | Blue Archive game | `blue-archive:kayoko@game` | — |
+| [Kazuhiko Hodaka](characters/index/birdie-wing.md#kazuhiko-hodaka) | Birdie Wing television anime | `birdie-wing:kazuhiko-hodaka@television-anime` | Kazuhiko Amawashi; カズヒコ・ホダカ; 天鷲一彦; 穂鷹一彦 |
 | [Kazuya Kinoshita](characters/index/rent-a-girlfriend.md#kazuya-kinoshita) | Main manga continuity | `rent-a-girlfriend:kazuya-kinoshita@manga` | — |
 | [Keele](characters/index/konosuba.md#keele) | Original light-novel continuity, scoped cohort monograph | `konosuba:keele@original-light-novel` | — |
 | [Keith](characters/index/konosuba.md#keith) | Original light-novel continuity, bounded character study | `konosuba:keith@original-light-novel` | キース |
@@ -422,8 +432,10 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kikuchi Fuka](characters/index/tomozaki.md#kikuchi-fuka) | Bottom-Tier Character Tomozaki light novel | `tomozaki:kikuchi-fuka@light-novel` | — |
 | [King of Bridol](characters/index/konosuba.md#bridol-king) | Original light-novel continuity, bounded character study | `konosuba:bridol-king@original-light-novel` | — |
 | [Kinko](characters/index/shiboyugi.md#kinko) | Japanese light-novel continuity | `shiboyugi:kinko@light-novel` | 金子 |
+| [Kinue Jingūji](characters/index/birdie-wing.md#kinue-jinguji) | Birdie Wing television anime | `birdie-wing:kinue-jinguji@television-anime` | 神宮寺絹江 |
 | [Kirishima Eijiro](characters/index/my-hero-academia.md#kirishima-eijiro) | My Hero Academia manga | `my-hero-academia:kirishima-eijiro@manga` | — |
 | [Klaus von Lichtenlade](characters/index/legend-of-the-galactic-heroes.md#klaus-von-lichtenlade) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:klaus-von-lichtenlade@original-novels` | — |
+| [Klein Clara](characters/index/birdie-wing.md#klein-clara) | Birdie Wing television anime | `birdie-wing:klein-clara@television-anime` | クライン・クラーラ |
 | [Kobayakawa Sae](characters/index/the-idolmaster.md#kobayakawa-sae) | Cinderella Girls mobile games | `the-idolmaster:kobayakawa-sae@cinderella-girls-mobile-games` | — |
 | [Kobayashi Rindō](characters/index/shokugeki-no-soma.md#kobayashi-rindo) | Shokugeki no Soma manga | `shokugeki-no-soma:kobayashi-rindo@manga` | — |
 | [Kogane Mochiko](characters/index/fx-fighter-kurumi-chan.md#kogane-mochiko) | Japanese manga | `fx-fighter-kurumi-chan:kogane-mochiko@manga` | 小金萌智子; Kogane Mochiko; ともこ |
@@ -452,6 +464,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kurusu Kanako](characters/index/oreimo.md#kurusu-kanako) | Oreimo original light novels | `oreimo:kurusu-kanako@original-light-novels` | — |
 | [Kusunoki](characters/index/lycoris-recoil.md#kusunoki) | Lycoris Recoil television anime | `lycoris-recoil:kusunoki@television-anime` | 楠木 |
 | [Kusunoki](characters/index/three-days-of-happiness.md#kusunoki) | Three Days of Happiness original novel | `three-days-of-happiness:kusunoki@original-novel` | クスノキ |
+| [Kuyō Iseshiba](characters/index/birdie-wing.md#kuyo-iseshiba) | Birdie Wing television anime | `birdie-wing:kuyo-iseshiba@television-anime` | 伊勢芝九葉 |
 | [Kyara](characters/index/shiboyugi.md#kyara) | Japanese light-novel continuity | `shiboyugi:kyara@light-novel` | 伽羅 |
 | [Kyoichi Otomo](characters/index/cornered-mouse.md#kyoichi-otomo) | Japanese manga continuity | `cornered-mouse:kyoichi-otomo@manga` | 大伴恭一 |
 | [Kyoka's mother](characters/index/maebashi-witches.md#kyouka-mother) | Maebashi Witches anime | `maebashi-witches:kyouka-mother@anime` | キョウカの母 |
@@ -467,12 +480,14 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Lana Colette](characters/index/silent-witch.md#lana-colette) | Silent Witch Japanese light novels | `silent-witch:lana-colette@light-novel` | ラナ・コレット |
 | [Lara](characters/index/sayonara-lara.md#lara) | Television anime continuity | `sayonara-lara:lara@anime` | — |
 | [Leen](characters/index/konosuba.md#leen) | Original light-novel continuity, bounded character study | `konosuba:leen@original-light-novel` | Lean; リーン |
+| [Leo Millafoden](characters/index/birdie-wing.md#leo-millafoden) | Birdie Wing television anime | `birdie-wing:leo-millafoden@television-anime` | レオ・ミラフォーデン |
 | [Lerche](characters/index/86-eighty-six.md#lerche) | 86 - Eighty-Six original light novels | `86-eighty-six:lerche@original-light-novels` | レルヒェ |
 | [Levi](characters/index/konosuba.md#levi) | Original light-novel continuity, bounded character study | `konosuba:levi@original-light-novel` | Revi; レヴィ |
 | [Levi Ackerman](characters/index/attack-on-titan.md#levi-ackerman) | Attack on Titan manga | `attack-on-titan:levi-ackerman@manga` | — |
 | [Lia](characters/index/konosuba.md#lia) | Fantastic Days novelization, bounded character study | `konosuba:lia@fantastic-days-novelization` | リア |
 | [Liliana Masquerade](characters/index/re-zero.md#liliana-masquerade) | Re:Zero main light novel | `re-zero:liliana-masquerade@light-novel` | — |
 | [Liliantine](characters/index/konosuba.md#liliantine) | Original light-novel continuity, scoped cohort monograph | `konosuba:liliantine@original-light-novel` | リリアンティーヌ |
+| [Lily Lipman](characters/index/birdie-wing.md#lily-lipman) | Birdie Wing television anime | `birdie-wing:lily-lipman@television-anime` | Lily Clara; リリィ・リップマン |
 | [Lin Ling](characters/index/to-be-hero-x.md#lin-ling) | To Be Hero X animated series | `to-be-hero-x:lin-ling@animated-series` | — |
 | [Lisa](characters/index/sayonara-lara.md#lisa) | Television anime continuity | `sayonara-lara:lisa@anime` | Shiomi Lisa; 潮見リサ |
 | [Little Johnny](characters/index/to-be-hero-x.md#little-johnny) | To Be Hero X animated series | `to-be-hero-x:little-johnny@animated-series` | — |
@@ -489,6 +504,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Luuk Herssen](characters/index/wuthering-waves.md#luuk-herssen) | Wuthering Waves game | `wuthering-waves:luuk-herssen@game` | — |
 | [Lynae](characters/index/wuthering-waves.md#lynae) | Wuthering Waves game — playable Lynae | `wuthering-waves:lynae@game` | — |
 | [Madame](characters/index/lycoris-recoil.md#madame) | Lycoris Recoil novels (Asaura) | `lycoris-recoil:madame@novels` | — |
+| [Madame Catherine](characters/index/birdie-wing.md#madame-catherine) | Birdie Wing television anime | `birdie-wing:madame-catherine@television-anime` | マダム・カトリーヌ; カトリーヌ |
 | [Mafuyu](characters/index/project-sekai.md#mafuyu) | Project SEKAI game — Nightcord at 25:00 | `project-sekai:mafuyu@game` | — |
 | [Maguma](characters/index/shiboyugi.md#maguma) | Japanese light-novel continuity | `shiboyugi:maguma@light-novel` | 赭熊早百合; 真熊; Shaguma Sayuri |
 | [Mai](characters/index/maebashi-witches.md#mai) | Maebashi Witches anime | `maebashi-witches:mai@anime` | 上泉マイ; Kamiizumi Mai |
@@ -501,6 +517,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Makino Kouhei](characters/index/idoly-pride.md#makino-kouhei) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:makino-kouhei@v2-cross-media` | — |
 | [Makishima Saori](characters/index/oreimo.md#makishima-saori) | Oreimo original light novels | `oreimo:makishima-saori@original-light-novels` | Saori Bajeena |
 | [Makishima Shōgo](characters/index/psycho-pass.md#makishima-shogo) | Psycho-Pass anime | `psycho-pass:makishima-shogo@anime` | 槙島聖護 |
+| [Makoto Kutsugi](characters/index/birdie-wing.md#makoto-kutsugi) | Birdie Wing television anime | `birdie-wing:makoto-kutsugi@television-anime` | 矩継麻琴 |
 | [Mami Nanami](characters/index/rent-a-girlfriend.md#mami-nanami) | Main manga continuity | `rent-a-girlfriend:mami-nanami@manga` | — |
 | [Mamiya Kanoko](characters/index/watayuri.md#mamiya-kanoko) | Japanese manga | `watayuri:mamiya-kanoko@manga` | — |
 | [Mammon](characters/index/konosuba.md#mammon) | Original light-novel continuity, scoped Tier 2 cohort monograph | `konosuba:mammon@original-light-novel` | マモン |
@@ -517,6 +534,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Metal Mōrā](characters/index/konosuba.md#metal-mora) | Authored TRPG component, unplayed source-specific scope | `konosuba:metal-mora@trpg-advanced-supplied-scenario` | メタルモーラー |
 | [Miach Mihie](characters/index/harmony.md#miach-mihie) | Original novel, bounded comparative ethics | `harmony:miach-mihie@original-novel` | Miaha |
 | [Michael Andi](characters/index/tomozaki.md#michael-andi) | Bottom-Tier Character Tomozaki light novel | `tomozaki:michael-andi@light-novel` | Andy; マイケル・アンディ |
+| [Michael Barton](characters/index/birdie-wing.md#michael-barton) | Birdie Wing television anime | `birdie-wing:michael-barton@television-anime` | Michael Burton; ミハエル・バートン |
 | [Midori](characters/index/blue-archive.md#midori) | Blue Archive game | `blue-archive:midori@game` | — |
 | [Midoriya Izuku](characters/index/my-hero-academia.md#midoriya-izuku) | My Hero Academia manga | `my-hero-academia:midoriya-izuku@manga` | — |
 | [Mika](characters/index/blue-archive.md#mika) | Blue Archive game | `blue-archive:mika@game` | — |
@@ -536,6 +554,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Miyagi](characters/index/three-days-of-happiness.md#miyagi) | Three Days of Happiness original novel | `three-days-of-happiness:miyagi@original-novel` | ミヤギ |
 | [Miyako](characters/index/blue-archive.md#miyako) | Blue Archive game | `blue-archive:miyako@game` | — |
 | [Miyu](characters/index/blue-archive.md#miyu) | Blue Archive game | `blue-archive:miyu@game` | — |
+| [Mizuho Himekawa](characters/index/birdie-wing.md#mizuho-himekawa) | Birdie Wing television anime | `birdie-wing:mizuho-himekawa@television-anime` | 姫川みずほ |
 | [Mizukawa Kōsuke](characters/index/lycoris-recoil.md#mizukawa-kosuke) | Lycoris Recoil novels (Asaura) | `lycoris-recoil:mizukawa-kosuke@novels` | Kōsuke Mizukawa; 水川コウスケ |
 | [Mizuki](characters/index/project-sekai.md#mizuki) | Project SEKAI game — Nightcord at 25:00 | `project-sekai:mizuki@game` | — |
 | [Mizusawa Takahiro](characters/index/tomozaki.md#mizusawa-takahiro) | Bottom-Tier Character Tomozaki light novel | `tomozaki:mizusawa-takahiro@light-novel` | — |
@@ -638,14 +657,17 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Regulus Corneas](characters/index/re-zero.md#regulus-corneas) | Re:Zero main light novel | `re-zero:regulus-corneas@light-novel` | — |
 | [Rei](characters/index/tokyo-7th-sisters.md#first-spirit-rei) | Tokyo 7th Sisters game | `tokyo-7th-sisters:first-spirit-rei@game` | — |
 | [Reid Astrea](characters/index/re-zero.md#reid-astrea) | Re:Zero main light novel | `re-zero:reid-astrea@light-novel` | — |
+| [Reika Shikishima](characters/index/birdie-wing.md#reika-shikishima) | Birdie Wing television anime | `birdie-wing:reika-shikishima@television-anime` | 敷島零華 |
 | [Reina Kousaka](characters/index/sound-euphonium.md#reina-kousaka) | Sound! Euphonium original novels | `sound-euphonium:reina-kousaka@original-novels` | 高坂麗奈 |
 | [Reiner Braun](characters/index/attack-on-titan.md#reiner-braun) | Attack on Titan manga | `attack-on-titan:reiner-braun@manga` | — |
 | [Reinhard](characters/index/re-zero.md#reinhard) | Re:Zero main light novel | `re-zero:reinhard@light-novel` | — |
 | [Reinhard von Lohengramm](characters/index/legend-of-the-galactic-heroes.md#reinhard-von-lohengramm) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:reinhard-von-lohengramm@original-novels` | Reinhard von Müsel; ラインハルト・フォン・ローエングラム |
+| [Reiya Amuro](characters/index/birdie-wing.md#reiya-amuro) | Birdie Wing television anime | `birdie-wing:reiya-amuro@television-anime` | 亜室麗矢 |
 | [Rem](characters/index/re-zero.md#rem) | Re:Zero main light novel | `re-zero:rem@light-novel` | — |
 | [Rena](characters/index/tomozaki.md#rena) | Bottom-Tier Character Tomozaki light novel | `tomozaki:rena@light-novel` | レナ |
 | [Replacement transfer angel](characters/index/konosuba.md#replacement-transfer-angel) | Original light-novel continuity, bounded source-specific study | `konosuba:replacement-transfer-angel@original-light-novel` | — |
 | [Rex](characters/index/konosuba.md#rex) | Original light-novel continuity, scoped current monograph | `konosuba:rex@original-light-novel` | レックス |
+| [Rimelda](characters/index/birdie-wing.md#rimelda) | Birdie Wing television anime | `birdie-wing:rimelda@television-anime` | ミス・リメルダ; リメルダ |
 | [Rinko](characters/index/maebashi-witches.md#rinko) | Maebashi Witches anime | `maebashi-witches:rinko@anime` | 三葉凛子; Mitsuba Rinko |
 | [Rionor](characters/index/konosuba.md#rionor) | Original light-novel continuity, bounded character study | `konosuba:rionor@original-light-novel` | リオノール |
 | [Rito Oriya](characters/index/86-eighty-six.md#rito-oriya) | 86 - Eighty-Six original light novels | `86-eighty-six:rito-oriya@original-light-novels` | リト・オリヤ |
@@ -654,6 +676,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Rom](characters/index/re-zero.md#rom) | Re:Zero main light novel | `re-zero:rom@light-novel` | — |
 | [Rosalie Miller](characters/index/silent-witch.md#rosalie-miller) | Silent Witch Japanese light novels | `silent-witch:rosalie-miller@light-novel` | ロザリー・ミラー |
 | [Rosary](characters/index/konosuba.md#rosary) | Original light-novel continuity, bounded expanded cohort | `konosuba:rosary@original-light-novel` | ロザリー |
+| [Rose Aleon](characters/index/birdie-wing.md#rose-aleon) | Birdie Wing television anime | `birdie-wing:rose-aleon@television-anime` | ローズ・アレオン |
 | [Roswaal](characters/index/re-zero.md#roswaal) | Re:Zero main light novel | `re-zero:roswaal@light-novel` | — |
 | [Rouzeri](characters/index/konosuba.md#rouzeri) | Original light-novel continuity, bounded expanded cohort | `konosuba:rouzeri@original-light-novel` | ルーゼリ |
 | [Rowan](characters/index/sayonara-lara.md#rowan) | Television anime continuity | `sayonara-lara:rowan@anime` | — |
@@ -687,6 +710,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Scarf Echidna](characters/index/re-zero.md#scarf-echidna) | Re:Zero main light novel | `re-zero:scarf-echidna@light-novel` | Echidna; 襟ドナ |
 | [Seia](characters/index/blue-archive.md#seia) | Blue Archive game | `blue-archive:seia@game` | — |
 | [Seibu Rio](characters/index/shine-post.md#seibu-rio) | SHINE POST television anime | `shine-post:seibu-rio@television-anime` | — |
+| [Seira Amawashi](characters/index/birdie-wing.md#seira-amawashi) | Birdie Wing television anime | `birdie-wing:seira-amawashi@television-anime` | 天鷲世良 |
 | [Sena](characters/index/konosuba.md#sena) | Original light-novel continuity, scoped current monograph | `konosuba:sena@original-light-novel` | セナ |
 | [Sengoku Nadeko](characters/index/monogatari-series.md#sengoku-nadeko) | Monogatari Series original light novels | `monogatari-series:sengoku-nadeko@original-light-novels` | — |
 | [Senjōgahara Hitagi](characters/index/monogatari-series.md#senjogahara-hitagi) | Monogatari Series original light novels | `monogatari-series:senjogahara-hitagi@original-light-novels` | — |
@@ -801,6 +825,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Vashilov](characters/index/harmony.md#vashilov) | Original Japanese novel continuity | `harmony:vashilov@original-novel` | — |
 | [Vice](characters/index/konosuba.md#vice) | Original light-novel continuity, scoped cohort monograph | `konosuba:vice@original-light-novel` | バイス |
 | [Viktor Idinarohk](characters/index/86-eighty-six.md#viktor-idinarohk) | 86 - Eighty-Six original light novels | `86-eighty-six:viktor-idinarohk@original-light-novels` | Vika; ヴィークトル・イディナローク |
+| [Vipère](characters/index/birdie-wing.md#vipere) | Birdie Wing television anime | `birdie-wing:vipere@television-anime` | 死神ヴィペール; ヴィペール |
 | [Vladilena Milizé](characters/index/86-eighty-six.md#vladilena-milize) | 86 - Eighty-Six original light novels | `86-eighty-six:vladilena-milize@original-light-novels` | ヴラディレーナ・ミリーゼ |
 | [Wakana Shiki](characters/index/love-live-superstar.md#wakana-shiki) | Love Live! Superstar!! television anime | `love-live-superstar:wakana-shiki@television-anime` | 若菜四季 |
 | [Wakaouji Rui](characters/index/tokyo-7th-sisters.md#wakaouji-rui) | Tokyo 7th Sisters game | `tokyo-7th-sisters:wakaouji-rui@game` | — |
