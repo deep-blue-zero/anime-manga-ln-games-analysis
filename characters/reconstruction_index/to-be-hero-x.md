@@ -6,6 +6,44 @@ Recorded assessments of subjects in the `to-be-hero-x` namespace of the [Charact
 
 ## Recorded assessments
 
+### Subject `to-be-hero-x:dragon-boy@animated-series`
+
+- Registry file: [`characters/reconstruction_capabilities/to-be-hero-x/dragon-boy@animated-series.jsonl`](../reconstruction_capabilities/to-be-hero-x/dragon-boy@animated-series.jsonl)
+
+<a id="to-be-hero-x-dragon-boy-animated-series-specialist-13-20261209-01"></a>
+
+#### Assessment `to-be-hero-x-dragon-boy-animated-series-specialist-13-20261209-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `to-be-hero-x:dragon-boy`
+- Scope: continuity `to-be-hero-x-animated-series`
+- Source boundary: Only the subject's single curated REVIEWED item at basis\_commit, read in full with its front matter: the canonical V2 Phase-3 specialist synthesis 13\_DRAGON\_BOY\_SMILE\_PAIN\_FEAR\_AND\_PUNITIVE\_HEROISM.md, which treats Liang Long / Dragon Boy and Smile as co-primary subjects over the frozen Mandarin-primary audiovisual Season 1 \(E01-E24\), with its direct evidence in E21-E22 and consequence layers in E20 and E23-E24, located by episode, timestamp and cue \(section 47\). Only its Liang Long / Dragon Boy material is used; its Smile, Original Nice, X and institutional analysis is read as context for his conduct. The Specialist 13 completion checkpoint in 99 V2 Archive and Delivery was read only as method context: it restates the synthesis's findings and adds none. The E21 and E22 deep readings, the E21 retrospective motion audit, the E22 video evidence audit and visual microsequence ledgers, and the topical ledgers are not curated on this subject, and no claim rests on them. No primary source was inspected.
+- Temporal boundary: Season 1 as broadcast \(E01-E24\); Liang's direct evidence is E21 \(frozen-lake cold open, Yan Mo's offer, the pendant provocation of Smile\) and E22 \(the crosscut childhood endurance memory, the damage-return explanation, Fear redirection, the killing of Smile, the exchange with Original Nice and X's interruption\), with E24 reporting Commission arbitration and his entry at rank three \(from rank twelve in E21\). The childhood memory is undated and its evaluator unidentified; it belongs to him at every shown state. Nothing after E24 is in scope, and no change of outlook after the killing is shown.
+- Basis commit: `7b816be6bcb46277895c1b32064d951527bc2313`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `169fe6d57faecc312900e718f0706600733ca01f0fa5177785b754ee715420fa`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `CROSS_SCENARIO` condition: Liang as of E21-E22: after accepting Yan Mo's offer, before X's interruption.
+  - `CROSS_SCENARIO` condition: An interlocutor who mocks, attacks or obstructs him in public, or a target whose attack he can use; this is the relation the evidence samples.
+  - `CROSS_SCENARIO` condition: A comparable public confrontation with another hero is a separate, lower-confidence transfer: the evidence samples one veteran target, reached through a planned provocation.
+  - `CROSS_SCENARIO` condition: No ally, peer cooperation, Commission duty, post-E24 tournament conduct or remorse is modeled.
+  - `CROSS_SCENARIO` bounds: chronology Liang in E21-E22, after Yan Mo's god-cultivation offer and before X's interruption; he knows his childhood test, his damage-return rule and Yan Mo's offer, and nothing of the E24 arbitration or rank three.; interlocutor A stranger who mocks or assaults him, or a hero he means to provoke or who attacks him; Yan Mo only as the patron whose offer he accepted.; settings The To Be Hero X hero society of Season 1, with spectators, phones and ranking.; No domestic, cooperative or institutional-duty setting, no post-E24 setting and no cross-series setting.
+  - `ETHICAL_DELIBERATION` condition: Questions of how Liang frames and justifies returning violence against someone who mocked, attacked or obstructed him, in the E21-E22 state.
+  - `ETHICAL_DELIBERATION` condition: Output follows the located grammar: a reason sought, repayment framing and waste classification; it never supplies a remorseful or deliberative turn.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` D; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` D; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `arc-bounded` (evidence-backed limitation): Liang's direct evidence is the E21-E22 arc, with E24 reporting his arbitration and rank; every sampled relation except Yan Mo's is adversarial.
+  - `co-primary-synthesis` (evidence-backed limitation): The curated item is co-primary with Smile; its Smile, Original Nice and X analysis is context, not evidence about Liang.
+  - `curated-subset-gap` (evidence gap): The grades rest on the curated synthesis. TBHX\_V2\_E22\_DEEP\_READING.md and TBHX\_V2\_E21\_DEEP\_READING.md \(01 V2 Episode Deep Readings\), TBHX\_V2\_E22\_VIDEO\_EVIDENCE\_AUDIT.md, TBHX\_V2\_E21\_RETROSPECTIVE\_MOTION\_AUDIT.md and the E21/E22 visual microsequence ledgers \(04 V2 Evidence and Revision\) name him often as Liang Long, but the row registers no alias, so the evidence-gaps report lists only the Specialist 13 checkpoint. None is curated on this subject and none was used.
+  - `evaluator-unidentified` (evidence-backed limitation): The woman in the childhood endurance memory is not identified as mother, coach, researcher, relative or official; no family biography is established.
+  - `initiative-unseparated` (evidence-backed limitation): The synthesis attributes the Smile plan to Liang and Yan Mo together and does not separate Liang's initiative from Yan Mo's direction.
+  - `mechanic-bounded` (evidence-backed limitation): The damage-return rule is bounded: Fear qualifies and third-party redirection is shown once, while arithmetic, storage, ceiling, cost, origin and modality rules are open.
+  - `ordinary-life-gap` (evidence gap): Home life, routine, tastes, intimate relations and any non-hostile social exchange are not evidenced.
+  - `revision-open` (evidence-backed limitation): Remorse, self-revision, his view of the official account, his knowledge of Zero and his relation to Yan Mo after rank three are protected open questions.
+- Evidence at basis commit:
+  - [`to-be-hero-x:dragon-boy@animated-series#13-dragon-boy-smile-pain-fear-and-punitive-heroism`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/7b816be6bcb46277895c1b32064d951527bc2313/series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/13_DRAGON_BOY_SMILE_PAIN_FEAR_AND_PUNITIVE_HEROISM.md)
+
 ### Subject `to-be-hero-x:ghostblade@animated-series`
 
 - Registry file: [`characters/reconstruction_capabilities/to-be-hero-x/ghostblade@animated-series.jsonl`](../reconstruction_capabilities/to-be-hero-x/ghostblade@animated-series.jsonl)

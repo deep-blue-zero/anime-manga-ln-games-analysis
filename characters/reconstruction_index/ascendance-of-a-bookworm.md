@@ -47,3 +47,36 @@ Recorded assessments of subjects in the `ascendance-of-a-bookworm` namespace of 
   - [`ascendance-of-a-bookworm:benno@light-novel#reviewed-part1`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/85301d53c984037162f87145ae571879a0ce8794/series/ascendance-of-a-bookworm/05%20Specialist%20Synthesis/BOOKWORM_PART1_BOUNDARY_SYNTHESIS.md)
   - [`ascendance-of-a-bookworm:benno@light-novel#reviewed-v02`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/85301d53c984037162f87145ae571879a0ce8794/series/ascendance-of-a-bookworm/02%20Sequential%20Readings/BOOKWORM_V02_DEEP_READING.md)
   - [`ascendance-of-a-bookworm:benno@light-novel#reviewed-v03`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/85301d53c984037162f87145ae571879a0ce8794/series/ascendance-of-a-bookworm/02%20Sequential%20Readings/BOOKWORM_V03_DEEP_READING.md)
+
+### Subject `ascendance-of-a-bookworm:frieda@light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/ascendance-of-a-bookworm/frieda@light-novel.jsonl`](../reconstruction_capabilities/ascendance-of-a-bookworm/frieda@light-novel.jsonl)
+
+<a id="ascendance-of-a-bookworm-frieda-light-novel-v02-v03-distributed-20261209-01"></a>
+
+#### Assessment `ascendance-of-a-bookworm-frieda-light-novel-v02-v03-distributed-20261209-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `ascendance-of-a-bookworm:frieda`
+- Scope: continuity `ascendance-of-a-bookworm-light-novel`
+- Source boundary: Only the three reviewed items curated on ascendance-of-a-bookworm:frieda@light-novel at basis\_commit, read as reviewed repository analysis of the Japanese-primary light novel: \#reviewed-v02 \(the frozen V02 deep reading, read in full\), \#reviewed-v03 \(the frozen V03 deep reading, read in full\) and \#reviewed-part1 \(the V01-V03 Part 1 boundary synthesis; its Frieda passages, front matter and authority, abstention and architecture sections\). None is dedicated to Frieda: her material is V02 §§3, 10-12, 17 and 22-23, V03 §§2-5, 12, 32 and 38, and Part 1 §§5, 7, 20, 22.4 and 25. The master longitudinal ledger is not curated on this subject, and no claim rests on it. No primary source was inspected.
+- Temporal boundary: Part 1 of the light novel through the V03 freeze \(第一部「兵士の娘」II-III\): her V02 hair-ornament commission and recognition of Myne's 身食い, and the V03 emergency intervention, explanation of the condition and disclosure of her negotiated noble arrangement. Her own earlier crises and tool acquisitions are reported, not shown, and belong to her throughout. The arrangement's future \(noble relationship at adulthood, noble-quarter shop\) is anticipated, not reached. No V04+ evidence is in scope.
+- Basis commit: `7b816be6bcb46277895c1b32064d951527bc2313`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `7a136877236776fb2d55e5a34c78fadd66cfe4f4b545e4ca090b948725dae7ff`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_ASSESSED; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_ASSESSED; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `CROSS_SCENARIO` bounds: chronology Frieda at the V03 Part 1 boundary: after spending a tool use on Myne, before any noble transition; she knows her condition, her arrangement and the tool's real value.; interlocutor Myne as friend, rival and fellow sufferer; her grandfather the Guild Master as negotiator of her future.; settings Ehrenfest commercial and guild settings of Part 1.; No noble-quarter, temple or post-V03 setting, and no cross-series setting.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` NOT_ASSESSED; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` E; `CONFLICT_BEHAVIOR` NOT_ASSESSED; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` E; `NEGATIVE_EVIDENCE` D; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `arrangement-anticipated` (evidence-backed limitation): Her noble arrangement is a negotiated future, not a completed transition, and is not representative of every noble contract.
+  - `comparison-function` (evidence-backed limitation): Most of the analysis treats Frieda as a comparison case for Myne's 身食い and survival choice, read through Myne's focalization; V03 §12 says she is not simply a foil but gives one subsection.
+  - `curated-subset-gap` (evidence gap): series/ascendance-of-a-bookworm/03 Longitudinal Ledgers/BOOKWORM\_MASTER\_LONGITUDINAL\_LEDGER.md has V02-V03 Frieda rows \(relationship, access, bodily differential, prediction adjudication\) and is listed as eligible\_unenrolled by the evidence-gaps report; it is not curated on this subject and was not used. Its rows restate the readings' findings.
+  - `monograph-monitor` (evidence-backed limitation): The project lists a Frieda monograph as MONITOR, not warranted, because Part 1 gives too little multi-state depth \(V03 §§12, 38; Part 1 §22.4\).
+  - `motive-weighting-open` (evidence-backed limitation): Care and commercial calculation are both attributed to her intervention; nothing says which decides when they diverge.
+  - `part1-boundary` (evidence-backed limitation): Evidence ends at the V03 Part 1 freeze; no V04+, supplementary story or adaptation is in scope.
+  - `speech-gap` (evidence gap): None of the items quotes or analyzes her speech, so register and voice are unevidenced.
+- Evidence at basis commit:
+  - [`ascendance-of-a-bookworm:frieda@light-novel#reviewed-part1`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/7b816be6bcb46277895c1b32064d951527bc2313/series/ascendance-of-a-bookworm/05%20Specialist%20Synthesis/BOOKWORM_PART1_BOUNDARY_SYNTHESIS.md)
+  - [`ascendance-of-a-bookworm:frieda@light-novel#reviewed-v02`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/7b816be6bcb46277895c1b32064d951527bc2313/series/ascendance-of-a-bookworm/02%20Sequential%20Readings/BOOKWORM_V02_DEEP_READING.md)
+  - [`ascendance-of-a-bookworm:frieda@light-novel#reviewed-v03`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/7b816be6bcb46277895c1b32064d951527bc2313/series/ascendance-of-a-bookworm/02%20Sequential%20Readings/BOOKWORM_V03_DEEP_READING.md)

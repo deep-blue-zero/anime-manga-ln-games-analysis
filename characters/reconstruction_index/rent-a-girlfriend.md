@@ -60,3 +60,66 @@ Recorded assessments of subjects in the `rent-a-girlfriend` namespace of the [Ch
 - Evidence at basis commit:
   - [`rent-a-girlfriend:kazuya-kinoshita@manga#reviewed-character-ledger`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/1de2076a382ed3e41e8c1965ec2a2172e449c57a/series/rent-a-girlfriend/04%20Character%20Analysis/Kazuya%20Kinoshita/RAG_KAZUYA_EVIDENCE_LEDGER.md)
   - [`rent-a-girlfriend:kazuya-kinoshita@manga#reviewed-v021-v040-ledger`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/1de2076a382ed3e41e8c1965ec2a2172e449c57a/series/rent-a-girlfriend/04%20Character%20Analysis/Kazuya%20Kinoshita/RAG_KAZUYA_EVIDENCE_LEDGER.md#evidence-trace)
+
+### Subject `rent-a-girlfriend:kuribayashi@manga`
+
+- Registry file: [`characters/reconstruction_capabilities/rent-a-girlfriend/kuribayashi@manga.jsonl`](../reconstruction_capabilities/rent-a-girlfriend/kuribayashi@manga.jsonl)
+
+<a id="rent-a-girlfriend-kuribayashi-manga-evidence-ledger-20261210-01"></a>
+
+#### Assessment `rent-a-girlfriend-kuribayashi-manga-evidence-ledger-20261210-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `rent-a-girlfriend:kuribayashi`
+- Scope: continuity `rent-a-girlfriend-manga`
+- Source boundary: Only the one reviewed item curated on rent-a-girlfriend:kuribayashi@manga at basis\_commit: \#reviewed-character-ledger \(RAG\_KURIBAYASHI\_EVIDENCE\_LEDGER.md v1.7, canonical; entries RAG-KUR-E001 to E018, states KUR-S001 to S011, read in full\), a project-local trace of the Japanese manga witnesses RAG-JP-EPUB-V001-V037. The ledger records local\_readiness UNMODELED and withholds a model. The project method, current-state map and cast-readiness router were read for context only and are not cited. No primary source was inspected.
+- Temporal boundary: Manga V001-V037 as inspected by the ledger: university friend and uninformed rental client \(V001-V004\), hurt observer and recipient of the V005 truth-and-repair date, brief peer encounter \(V020\), split-audience trip participant \(V022-V023\), direct contact with Ruka \(V024-V025\), restraint of Kibe and challenge to Kazuya's retained dating claim \(V026-V027\), and the V037 numbered-date advice. V006-V019 and V021 carry no material conduct. Nothing after V037 is in scope.
+- Basis commit: `fde373ac769e1c000d3d4c67e6afa57c5153ef0f`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `23c7b90531c67bdcbdd1f4253f5af815fa7a6bed43e2570e79f3bffa926c228c`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `CROSS_SCENARIO` bounds: chronology Kuribayashi after the V027 challenge to Kazuya's retained dating claim, within the V037 horizon: he knows Chizuru and Ruka are rental providers and that Ruka claims Kazuya, but not the full breakup, trial or fabrication history.; interlocutor Kazuya Kinoshita as university friend whose rental deception he learned in V005.; settings University peer settings of the manga.; No family-trip, workplace or cross-series setting, and nothing after V037.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` NOT_ASSESSED; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` E; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `curated-subset-gap` (evidence gap): series/rent-a-girlfriend/01 Sequential Readings/Volumes 001-010/RAG\_V005\_DEEP\_READING.md \(blob 5ae828fd180d at basis\_commit\) is listed as eligible\_unenrolled by the evidence-gaps report and was not used. It narrates the V005 repair date in more detail than ledger rows E005-E007 \(his initial attempt to leave, profile verification, embarrassment and anger, shared laughter\). It is a volume reading, not dedicated analysis, and states nothing that would change a grade here.
+  - `information-boundaries` (evidence-backed limitation): His knowledge is partial at every later state: he is not shown hearing Ruka's private disclosure \(E003\), lacks the full breakup and fabrication history \(E012\) and is not shown understanding the V025 profile exposure \(E015\). Do not give him knowledge supplied only in other characters' private exchanges.
+  - `model-withheld` (evidence-backed limitation): The project records him as UNMODELED; the ledger's update rule withholds a reconstruction model until the sample extends beyond the rental-disclosure and repair cluster, and its gaps section says the evidence supports a dedicated ledger but not behavioral generalization across contexts.
+  - `name-unestablished` (evidence-backed limitation): His given name is not established in the admitted witnesses.
+  - `single-repair` (evidence-backed limitation): His one completed forgiveness \(V005\) is a single event; the ledger says it establishes neither a general forgiveness rule nor durable trust or friendship.
+  - `sparse-interval` (evidence-backed limitation): V006-V019 and V021 carry no material conduct, and V020 and V037 give single peer contacts; most evidence is concentrated in V003-V005 and V022-V027.
+  - `voice-gap` (evidence gap): No wording or register is recorded, so speech style is unevidenced.
+- Evidence at basis commit:
+  - [`rent-a-girlfriend:kuribayashi@manga#reviewed-character-ledger`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/fde373ac769e1c000d3d4c67e6afa57c5153ef0f/series/rent-a-girlfriend/04%20Character%20Analysis/Kuribayashi/RAG_KURIBAYASHI_EVIDENCE_LEDGER.md)
+
+### Subject `rent-a-girlfriend:umi@manga`
+
+- Registry file: [`characters/reconstruction_capabilities/rent-a-girlfriend/umi@manga.jsonl`](../reconstruction_capabilities/rent-a-girlfriend/umi@manga.jsonl)
+
+<a id="rent-a-girlfriend-umi-manga-evidence-ledger-20261210-01"></a>
+
+#### Assessment `rent-a-girlfriend-umi-manga-evidence-ledger-20261210-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `rent-a-girlfriend:umi`
+- Scope: continuity `rent-a-girlfriend-manga`
+- Source boundary: Only the one reviewed item curated on rent-a-girlfriend:umi@manga at basis\_commit: \#reviewed-character-ledger \(RAG\_UMI\_EVIDENCE\_LEDGER.md v1.2, canonical; entries RAG-UMI-E001 to E012, states UMI-S001 to S004 and POST-UMI, read in full\), a project-local trace of the Japanese manga witnesses RAG-JP-EPUB-V001-V033. The ledger records local\_readiness UNMODELED and withholds a model. The project method, current-state map and cast-readiness router were read for context only and are not cited. No primary source was inspected.
+- Temporal boundary: Manga V001-V033 as inspected by the ledger, last direct conduct V033: acting-school colleague disconfirmed as Chizuru's boyfriend \(V004\), high-reach colleague who invites, questions and promotes \(V015\), producer-network linker whose private follow-up with Chizuru is omitted \(V021\), and bereavement visitor and direct suitor who postpones her answer \(V032-V033\). V016 adds only Chizuru's recall. Nothing after V033 is in scope.
+- Basis commit: `fde373ac769e1c000d3d4c67e6afa57c5153ef0f`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `450c0dc36c3cfab57e430b08ff0d9fb0cdf6956b365dabfd8d8b20f037696a3b`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `CROSS_SCENARIO` bounds: chronology Umi after the V033 confession, having chosen not to hear Chizuru's answer yet; he knows Kazuya and Mini live in her household, not that they overheard.; interlocutor Chizuru Ichinose as acting-school colleague to whom he has twice declared his feelings.; settings Acting-school, performance and household-visit settings of the manga.; No setting after V033, no response to a final answer, and no cross-series setting.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` NOT_ASSESSED; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` E; `CONFLICT_BEHAVIOR` NOT_ASSESSED; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `answer-unknown` (evidence-backed limitation): Chizuru's intended answer in V033 is not spoken, and his postponement establishes no couple or later result.
+  - `curated-subset-gap` (evidence gap): series/rent-a-girlfriend/01 Sequential Readings/Volumes 031-040/RAG\_V033\_DEEP\_READING.md \(blob 40f148c91d9a at basis\_commit\) is listed as eligible\_unenrolled by the evidence-gaps report and was not used. Its V033 narrative adds detail to ledger row E012, including his recognition that postponing a likely unfavorable answer is self-interested, his question why Chizuru lives with Kazuya, and his cordial exchange with Kazuya. It is a volume reading, not dedicated analysis; the self-appraisal bears on interiority but would not by itself move the overall tier.
+  - `focalized-evidence` (evidence-backed limitation): His first appearance is focalized through Kazuya's jealousy \(E001\) and V016 adds only Chizuru's recall \(E007\); neither is Umi's conduct.
+  - `identity-gaps` (evidence-backed limitation): His surname, broader history, family and friendships are not established in the admitted witnesses.
+  - `model-withheld` (evidence-backed limitation): The project records him as UNMODELED; the ledger withholds a model until multiple contexts support discriminating rules, and says independent routine and behavior after an unambiguous final answer are insufficient.
+  - `motive-undetermined` (evidence-backed limitation): Whether his campaign support and network acts are collegial, romantic, strategic or mixed is not established.
+  - `omitted-exchange` (evidence-backed limitation): The V021 private conversation with Chizuru is omitted, so no proposition, response or outcome may be supplied for it.
+  - `voice-gap` (evidence gap): No wording or register of his is recorded, so speech style is unevidenced.
+- Evidence at basis commit:
+  - [`rent-a-girlfriend:umi@manga#reviewed-character-ledger`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/fde373ac769e1c000d3d4c67e6afa57c5153ef0f/series/rent-a-girlfriend/04%20Character%20Analysis/Umi/RAG_UMI_EVIDENCE_LEDGER.md)
