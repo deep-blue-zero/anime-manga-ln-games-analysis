@@ -4,7 +4,7 @@ artifact_id: T7S_STORY_CHRONOLOGY_AND_CAUSAL_STATE_LEDGER
 artifact_type: story_causal_state_ledger
 series: Tokyo 7th Sisters
 generation: V1
-version: "11.166"
+version: "11.167"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -39,6 +39,8 @@ Read the [B0001 qualification](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0001-eve
 2026-12-13 · [B0003 fidelity review](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0003-event-qualifications--2026-12-13). Separate the gym, school contest and public test. Each performance has different witnesses and limits.
 
 2026-12-13 · [B0004 fidelity review](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0004-event-qualifications--2026-12-13). Haru challenges Rona and later asks her to judge what her help counts for. A return follows a new invitation.
+
+2026-12-13 · [B0005 fidelity review](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0005-the-order-of-the-offers--2026-12-13). Separate the reasons for helping, the assent to each occasion and the manager's guess at her destination.
 
 ## Event record contract
 
@@ -927,3 +929,15 @@ The complete current story ledger is the manifest-bound logical prefix plus ever
 <a id="continuing-threads"></a>
 
 [Continuing threads](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#continuing-threads)
+
+<a id="b0005-the-order-of-the-offers--2026-12-13"></a>
+
+[B0005 the order of the offers · 2026-12-13](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#b0005-the-order-of-the-offers--2026-12-13)
+
+<a id="what-happened-between-invitations"></a>
+
+[What happened between invitations](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#what-happened-between-invitations)
+
+<a id="which-connections-still-hold"></a>
+
+[Which connections still hold](T7S_STORY_CAUSAL_STATE_COMPONENT_007.md#which-connections-still-hold)

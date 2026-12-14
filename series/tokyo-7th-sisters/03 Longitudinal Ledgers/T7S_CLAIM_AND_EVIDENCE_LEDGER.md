@@ -4,7 +4,7 @@ artifact_id: T7S_CLAIM_AND_EVIDENCE_LEDGER
 artifact_type: claim_evidence_ledger
 series: Tokyo 7th Sisters
 generation: V1
-version: "11.170"
+version: "11.171"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -32,7 +32,7 @@ Read the complete manifest-bound logical ledger through its current owner, manif
 
 `last_closed_block = T7S_B0260`
 
-`claims = 3566`; `revisions = 132`; `predictions = 7`; `AV_reviews = 282`; `literary_findings = 3566`. Narrative claims are bounded to their stated B0001 through B0260 horizons and integrated across complete admitted Main through EPISODE NANASUTA and the first 102 complete i-n-g chapters,349complete Intimacy primary documents across49family portfolios and45independent Short messages plus12Legend documents/6paired chapters and9ManyMerryParty documents plus48Birthday and158Event documents in43original portfolios; the recorded first3native-heading exposure is retained. At the original B0260 close, performed voice was still unheard. For the four retrospective passages see AV-0208–AV-0218. Apply AV-0219–AV-0228 and REV-0057–REV-0069 to B0001 as a whole. Singing, instrumental technique, choreography, continuous motion and musical affect remain outside those decisions. NANASUTA tests care across three ordinary relational scales: person-specific professional attention, mismatch-compatible cooperation, and a well-meant gift whose first reception fails. Its deletion-tested result is that care is material, directional, partial, revisable, and limited by reception rather than guaranteed by sincerity. Seventeen exact character composites and nine decoded backgrounds are reviewed; all 989 NANASUTA voice-reference pages remain unauditioned. Kyoko, Ferb, and Kazumi reach state-bounded reconstruction readiness, but no claim has earned character-monograph or specialist-synthesis promotion.
+`claims = 3575`; `revisions = 157`; `predictions = 7`; `AV_reviews = 309`; `literary_findings = 3575`. Narrative claims are bounded to their stated B0001 through B0260 horizons and integrated across complete admitted Main through EPISODE NANASUTA and the first 102 complete i-n-g chapters,349complete Intimacy primary documents across49family portfolios and45independent Short messages plus12Legend documents/6paired chapters and9ManyMerryParty documents plus48Birthday and158Event documents in43original portfolios; the recorded first3native-heading exposure is retained. At the original B0260 close, performed voice was still unheard. For the four retrospective passages see AV-0208–AV-0218. Apply AV-0219–AV-0228 and REV-0057–REV-0069 to B0001 as a whole. Singing, instrumental technique, choreography, continuous motion and musical affect remain outside those decisions. NANASUTA tests care across three ordinary relational scales: person-specific professional attention, mismatch-compatible cooperation, and a well-meant gift whose first reception fails. Its deletion-tested result is that care is material, directional, partial, revisable, and limited by reception rather than guaranteed by sincerity. Seventeen exact character composites and nine decoded backgrounds are reviewed; all 989 NANASUTA voice-reference pages remain unauditioned. Kyoko, Ferb, and Kazumi reach state-bounded reconstruction readiness, but no claim has earned character-monograph or specialist-synthesis promotion.
 
 Four solo-stage claims compare conditional text in a distinct supplemental scope.
 
@@ -41,6 +41,8 @@ Four solo-stage claims compare conditional text in a distinct supplemental scope
 2026-12-13 · [B0003 fidelity review](T7S_CLAIM_EVIDENCE_COMPONENT_010.md#who-gets-to-introduce-musubi). Ten inherited claims retested. Apply REV-0088 through REV-0109 to Musubi's introduction. PRED-0003 retains its original scope.
 
 2026-12-13 · [B0004 fidelity review](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#what-rona-has-already-given). Apply REV-0110 through REV-0132 to the nine claims and fourteen related formulations. Distinguish recognition from the significance of the invitation.
+
+2026-12-13 · [B0005 fidelity review](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#who-gets-to-call-hime-a-princess). Apply REV-0133–0157 to the nine claims and sixteen related tests. The prop shows one figure. The return to the river establishes no encounter.
 
 ## Claim record contract
 
@@ -2458,3 +2460,223 @@ The complete current claim ledger is the manifest-bound logical prefix plus ever
 <a id="new-observations-tested-against-alternatives-1"></a>
 
 [New observations tested against alternatives](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#new-observations-tested-against-alternatives)
+
+<a id="who-gets-to-call-hime-a-princess"></a>
+
+[Who gets to call Hime a princess?](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#who-gets-to-call-hime-a-princess)
+
+<a id="av-0283--the-subject-at-the-break"></a>
+
+[AV-0283 · The subject at the break](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0283--the-subject-at-the-break)
+
+<a id="av-0284--calls-with-and-without-a-reply"></a>
+
+[AV-0284 · Calls with and without a reply](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0284--calls-with-and-without-a-reply)
+
+<a id="av-0285--the-sellers-advice"></a>
+
+[AV-0285 · The seller's advice](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0285--the-sellers-advice)
+
+<a id="av-0286--how-an-approach-becomes-too-close"></a>
+
+[AV-0286 · How an approach becomes too close](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0286--how-an-approach-becomes-too-close)
+
+<a id="av-0287--the-counter-reaches-inside-the-house"></a>
+
+[AV-0287 · The counter reaches inside the house](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0287--the-counter-reaches-inside-the-house)
+
+<a id="av-0288--a-bid-to-work-together"></a>
+
+[AV-0288 · A bid to work together](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0288--a-bid-to-work-together)
+
+<a id="av-0289--five-responses-to-a-performance"></a>
+
+[AV-0289 · Five responses to a performance](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0289--five-responses-to-a-performance)
+
+<a id="av-0290--a-job-she-can-describe"></a>
+
+[AV-0290 · A job she can describe](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0290--a-job-she-can-describe)
+
+<a id="av-0291--the-route-she-chooses"></a>
+
+[AV-0291 · The route she chooses](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0291--the-route-she-chooses)
+
+<a id="av-0292--who-says-it-now"></a>
+
+[AV-0292 · Who says it now](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0292--who-says-it-now)
+
+<a id="av-0293--a-use-for-spare-time"></a>
+
+[AV-0293 · A use for spare time](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0293--a-use-for-spare-time)
+
+<a id="av-0294--what-a-single-figure-can-offer"></a>
+
+[AV-0294 · What a single figure can offer](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0294--what-a-single-figure-can-offer)
+
+<a id="av-0295--the-verb-the-heading-supplies"></a>
+
+[AV-0295 · The verb the heading supplies](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0295--the-verb-the-heading-supplies)
+
+<a id="av-0296--what-she-gets-from-her-father"></a>
+
+[AV-0296 · What she gets from her father](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0296--what-she-gets-from-her-father)
+
+<a id="av-0297--an-unexpected-welcome"></a>
+
+[AV-0297 · An unexpected welcome](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0297--an-unexpected-welcome)
+
+<a id="av-0298--the-two-quotations"></a>
+
+[AV-0298 · The two quotations](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0298--the-two-quotations)
+
+<a id="av-0299--what-her-family-answers"></a>
+
+[AV-0299 · What her family answers](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0299--what-her-family-answers)
+
+<a id="av-0300--taking-care-of-them-in-return"></a>
+
+[AV-0300 · Taking care of them in return](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0300--taking-care-of-them-in-return)
+
+<a id="av-0301--surprising-him"></a>
+
+[AV-0301 · Surprising him](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0301--surprising-him)
+
+<a id="av-0302--two-answers-and-one-introduction"></a>
+
+[AV-0302 · Two answers and one introduction](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0302--two-answers-and-one-introduction)
+
+<a id="av-0303--which-supply-is-at-issue"></a>
+
+[AV-0303 · Which supply is at issue](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0303--which-supply-is-at-issue)
+
+<a id="av-0304--what-it-sounds-like-to-go"></a>
+
+[AV-0304 · What it sounds like to go](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0304--what-it-sounds-like-to-go)
+
+<a id="av-0305--the-addressee-of-a-change"></a>
+
+[AV-0305 · The addressee of a change](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0305--the-addressee-of-a-change)
+
+<a id="av-0306--the-person-making-the-suggestion"></a>
+
+[AV-0306 · The person making the suggestion](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0306--the-person-making-the-suggestion)
+
+<a id="av-0307--the-other-use-of-resolve"></a>
+
+[AV-0307 · The other use of resolve](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0307--the-other-use-of-resolve)
+
+<a id="av-0308--where-the-guess-takes-us"></a>
+
+[AV-0308 · Where the guess takes us](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0308--where-the-guess-takes-us)
+
+<a id="av-0309--the-limits-of-a-spelling"></a>
+
+[AV-0309 · The limits of a spelling](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#av-0309--the-limits-of-a-spelling)
+
+<a id="rev-0133--revise--cl-b0005-001"></a>
+
+[REV-0133 · REVISE · CL-B0005-001](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0133--revise--cl-b0005-001)
+
+<a id="rev-0134--revise--cl-b0005-002"></a>
+
+[REV-0134 · REVISE · CL-B0005-002](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0134--revise--cl-b0005-002)
+
+<a id="rev-0135--revise--cl-b0005-003"></a>
+
+[REV-0135 · REVISE · CL-B0005-003](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0135--revise--cl-b0005-003)
+
+<a id="rev-0136--revise--cl-b0005-004"></a>
+
+[REV-0136 · REVISE · CL-B0005-004](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0136--revise--cl-b0005-004)
+
+<a id="rev-0137--revise--cl-b0005-005"></a>
+
+[REV-0137 · REVISE · CL-B0005-005](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0137--revise--cl-b0005-005)
+
+<a id="rev-0138--revise--cl-b0005-006"></a>
+
+[REV-0138 · REVISE · CL-B0005-006](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0138--revise--cl-b0005-006)
+
+<a id="rev-0139--revise--cl-b0005-007"></a>
+
+[REV-0139 · REVISE · CL-B0005-007](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0139--revise--cl-b0005-007)
+
+<a id="rev-0140--downgrade--cl-b0005-008"></a>
+
+[REV-0140 · DOWNGRADE · CL-B0005-008](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0140--downgrade--cl-b0005-008)
+
+<a id="rev-0141--preserve--cl-b0005-009"></a>
+
+[REV-0141 · PRESERVE · CL-B0005-009](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0141--preserve--cl-b0005-009)
+
+<a id="rev-0142--revise--a--the-opening-auditor"></a>
+
+[REV-0142 · REVISE · A · The opening auditor](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0142--revise--a--the-opening-auditor)
+
+<a id="rev-0143--revise--b--the-first-direct-appeal"></a>
+
+[REV-0143 · REVISE · B · The first direct appeal](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0143--revise--b--the-first-direct-appeal)
+
+<a id="rev-0144--revise--c--the-shop-audience"></a>
+
+[REV-0144 · REVISE · C · The shop audience](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0144--revise--c--the-shop-audience)
+
+<a id="rev-0145--revise--d--the-ride"></a>
+
+[REV-0145 · REVISE · D · The ride](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0145--revise--d--the-ride)
+
+<a id="rev-0146--revise--e--what-the-trial-decides"></a>
+
+[REV-0146 · REVISE · E · What the trial decides](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0146--revise--e--what-the-trial-decides)
+
+<a id="rev-0147--revise--f--two-kinds-of-evidence-for-a-memory"></a>
+
+[REV-0147 · REVISE · F · Two kinds of evidence for a memory](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0147--revise--f--two-kinds-of-evidence-for-a-memory)
+
+<a id="rev-0148--revise--g--who-is-already-helping"></a>
+
+[REV-0148 · REVISE · G · Who is already helping](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0148--revise--g--who-is-already-helping)
+
+<a id="rev-0149--strengthen--h--a-promise-before-a-menu"></a>
+
+[REV-0149 · STRENGTHEN · H · A promise before a menu](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0149--strengthen--h--a-promise-before-a-menu)
+
+<a id="rev-0150--revise--i--the-reported-purchase"></a>
+
+[REV-0150 · REVISE · I · The reported purchase](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0150--revise--i--the-reported-purchase)
+
+<a id="rev-0151--revise--j--the-ending"></a>
+
+[REV-0151 · REVISE · J · The ending](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0151--revise--j--the-ending)
+
+<a id="rev-0152--revise--k--props-register-and-reception"></a>
+
+[REV-0152 · REVISE · K · Props, register and reception](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0152--revise--k--props-register-and-reception)
+
+<a id="rev-0153--revise--l--roles-and-labels"></a>
+
+[REV-0153 · REVISE · L · Roles and labels](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0153--revise--l--roles-and-labels)
+
+<a id="rev-0154--revise--m--who-learns-what"></a>
+
+[REV-0154 · REVISE · M · Who learns what](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0154--revise--m--who-learns-what)
+
+<a id="rev-0155--downgrade--n--the-cause-of-the-visit"></a>
+
+[REV-0155 · DOWNGRADE · N · The cause of the visit](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0155--downgrade--n--the-cause-of-the-visit)
+
+<a id="rev-0156--reject--o--the-manager-finds-hime"></a>
+
+[REV-0156 · REJECT · O · The manager finds Hime](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0156--reject--o--the-manager-finds-hime)
+
+<a id="rev-0157--open--p--what-is-inside"></a>
+
+[REV-0157 · OPEN · P · What is inside](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#rev-0157--open--p--what-is-inside)
+
+<a id="later-references-governed-by-these-decisions-1"></a>
+
+[Later references governed by these decisions](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#later-references-governed-by-these-decisions-1)
+
+<a id="new-observations-tested-against-alternatives-2"></a>
+
+[New observations tested against alternatives](T7S_CLAIM_EVIDENCE_COMPONENT_011.md#new-observations-tested-against-alternatives-1)
