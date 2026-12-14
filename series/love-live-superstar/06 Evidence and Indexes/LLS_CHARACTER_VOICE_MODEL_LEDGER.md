@@ -3367,31 +3367,33 @@ At the table `通常` and `かと` leave a margin. She uses `お構いなく` tw
 
 ## S3E03 voice updates — succession, role redefinition, and guarded rival investment
 
+**S3E03 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E03_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e03-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e03-musical-dramaturgy). E numbers include simultaneous Japanese events and sound cues.
+
 ### Arashi Chisato
 
 #### Post-achievement uncertainty mode
 
 - Sustains vulnerable reflective speech about winning Love Live!: `これ以上 幸せな瞬間ってあるのかな`, `目指す目標とか なくなっちゃうのかな`.
-- This is not a collapse of leadership; it precedes a clear new-goal formulation around rivalry/creation.
+- A qualification about how much she had foreseen (`何となく`, E148), two questions about what she feared she might lose in winning, then an emphatic `でも！` and a return to making something together (E155–166). She can lead the discussion while allowing quite a lot of doubt into her account. Her `ずっと思ってたんだ` about Shiki (E192) gives us a close parallel with Mei at E202.
 
 #### Kanon-comparison self-doubt
 
-- `やっぱり 私じゃ かのんちゃんみたいには うまく回せないな` is direct and self-comparative.
-- Model rule: Chisato can openly admit leadership uncertainty rather than maintaining a permanently competent coaching voice.
+- `やっぱり 私じゃ かのんちゃんみたいには うまくいかないか` (E321–322). The comparison is explicit. What she hoped would go well is left to context. She has just asked Mei whether she was too forceful.
+- Chisato can let Mei hear a painful comparison. With a larger audience she can take her time to decide what to say. Compare the suspended 私は at E179 before choosing a year, and again under Keke’s questioning at E443–448. Compare her quick `なんと` behind Ren at the window (E303).
 
 #### Role-reframing declaration
 
-- `待って！` sharply interrupts the replacement consensus.
-- Repeated structures `いろんな人`, `いろんなセンター` turn plurality into a governance argument.
+- A hesitant `そう… だね` to Keke. Under Ren’s directions a breath at the tightening fist, likely Chisato (F936). Distinguish the later intake at E457. Then an unusually quiet interval and `待って！` (E443–459).
+- `いろんな人` leads to `スクールアイドルなんだよ`, then `いろんなセンターが いてもいい` (E469–471). An assertion, then permission. Keep the stress on the concession about failing to stand out.
 - `ひと言でいうと 「白」！` compresses a complex person/role thesis into a concrete visual metaphor.
-- Voice model should allow a path **reflection -> self-doubt -> conceptual simplification -> decisive proposal**.
+- Keep the work of listening in this sequence. Outside the café she echoes Kanon in a much smaller voice. She stops at `輝ける` (E368–370). The next time she extends `いろんな人` to kinds of center, she is out to convince her club.
 
 ### Wakana Shiki
 
 #### Structured self-classification mode
 
-- Despite generally low-temperature speech, Shiki sustains a long causal account of her own social history and center mismatch.
-- Load-bearing phrases: `自分はそういう人なんだって`, `私は違う`, `私じゃない方がいい`, `みんなに迷惑かけるだけ`.
+- Quiet can be very audible here. She names a tea she likes (梅昆布茶, sounds like うめこぶちゃ) over the dwindling shrieks, adds an English “Me too” before Kinako’s objection and gets a spectacular reaction to an agreement almost under her breath by the statue (E55–64, 171–173, 257–262). At the invitation hear the loud 四季が from Mei and, much later in the exchange, Shiki’s much smaller 私が (E191–197).
+- Shiki can quote her own account of the kind of person she was, `自分はそういう人なんだって`, open a possibility with both `もしかしたら` and `のかも`, then stop reassurance with `私は違う`. `私じゃない方がいいって` gives her judgment under the light. Even a second objection cannot stop her taking up `センターは`. Impact in general, then `きっと すごく 迷惑がかかる` if she takes the role (E374–418). She names Sumire and Ren with 先輩 and Natsumi with ちゃん.
 - Do not simulate Shiki as incapable of extended self-analysis merely because her baseline is quiet/elliptical.
 
 #### High-exposure state
@@ -3402,29 +3404,31 @@ At the table `通常` and `かと` leave a margin. She uses `お構いなく` tw
 
 #### Emerging self-authorship
 
-- Post-live `これが… センター…`, later `私だけの…` is fragmentary rather than triumphant rhetoric.
-- Model the change as experiential discovery emerging through Shiki's existing concise register.
+- Short breaths come through the cheering as does Shiki’s `これが… センター…`. A turn to the spectators separates it from a new start and the completion `私だけの… 色…` (E612–624). The last word is there.
+- She tests Mei’s advice, teases her with a sharp `くせに`, and can answer Chisato with a clear polite `はい` (E208–209, 229–232, 514–517, 569–571). Her control of that exchange is a useful comparison with the short attempts to work out what she has just experienced at center. The downward `分かった` to Mei is intelligible as acknowledgment even with reservations. Her eyes turn toward her friend (W50).
 
 ### Yoneme Mei
 
 #### Concrete protective commitment mode
 
-- Direct/rough supportive grammar: `私が陰になってやる`, `私も一緒に引っ張ってやる`.
-- Before live: offers `私が注目を集めてやる` even though Shiki notes Mei also dislikes standing out.
-- This register should be read as committed action under intimacy, not aggression.
+- Over drinks, an abrupt `いや` turns Mei’s excited pitch around. Shiki’s teasing brings out `なわけね～よ`. About composing, `自信はないけど` leaves room for a full promise of effort in `ぜ`. About lyrics, a condition. When asked later if she can write music, `できそうな気がする` (E198–232, 487).
+- Hear `千砂都先輩` beside the plain reassurance `悪くないよ` at the stand, then the much softer admission of interest (E323–329). Bare `四季` and a rough `ぞ` over the work of bringing drinks can sound quite at home with this partner. Even two attempts to disagree with her make less change than the later offer (E371–418).
+- `まぶしかったら 私が陰になってやる` and, with the next condition, `私が一緒に引っ張っていってやる` (E492–494). Twice the same subject, then room for company inside the verb phrase.
+- In the wing she allows a very small `私も` before the assurances. If Shiki dislikes being the object of attention, `私が注目を集めてやる`. A tease from Shiki, a laugh exposed by the music thinning away, then a stretched `み～んな` as she turns outward. It is unclear who hears it (E559–573).
+- Shared effort is explicit here. The promise can feel protective and place a new demand on Shiki in the same breath. The singer asked to finish a song about color may already have been given some words of self-encouragement. Compare F1077 and E592–595 without attributing the lyric to a single speaker.
 
 #### Shiki-specific validation
 
-- `そんな四季だから できるセンターだってある` / `そんな四季じゃなきゃ...` validates identity while refusing self-exclusion.
+- `そんな四季だから` becomes `そんな四季じゃなきゃ` across E497–500. There is a center she can do because she is herself, then one that requires her. Listen for the gentler landing on `あるんだよ` as the claim grows stronger.
 - Distinguish from generic “you can do it” reassurance.
 
 ### Shibuya Kanon
 
 #### Pluralist membership boundary
 
-- `嫌だよ！` is immediate/direct when Wien proposes exclusion.
-- Follow-up uses inclusive generalized propositions rather than personal pleading: `いろんな人がいるから`, `いろんな色があるから`.
-- Her leadership voice can convert a concrete interpersonal dispute into a portable principle.
+- Enthusiastic `だって` for what a viewer has written. A strained report in `って` of when Tomari would attend. Two eights for a working partner. These different ways of making someone else heard sit alongside the abrupt `嫌だよ！` when Margarete wants her to carry an ultimatum (E21–25, 244–256, 338–355).
+- Margarete asks `なんで`. Kanon repeats Margarete’s やめなさい as the bare やめろ inside the message she refuses to pass on. The exchange moves through a reason, a place where even they can shine and a bid for agreement, then a comparison of people and colors (E354–361). Chisato outside has a particular use for what she hears.
+- Kanon and Margarete break off the same service greeting, close to the last syllable. Later they get to finish one. `スト～ップ！` can match the other girl’s drawn-out complaint while turning it toward a practical invitation (E364–367, 524–529, 546–553).
 
 ### Wien Margarete
 
@@ -3432,34 +3436,49 @@ At the table `通常` and `かと` leave a margin. She uses `お構いなく` tw
 
 - Corrected Japanese S3E03 contains no `フン` / `ふん`.
 - English layers contain no `Hmph`.
-- **Canonical baseline remains:** S2E11 two distinct uses + S3E02 rule-trapped pride-preserving objection.
-- Negative evidence further supports a context-conditioned marker rather than mandatory Wien punctuation.
+- **Baseline.** S2E11 has three written occasions, at E107 after the public answer, E234 at the phone encounter and E322 in dismissal. S3E01 adds none. S3E02 E31 adds one at the amended recruitment notice, with room for satisfaction as well as objection. This count applies to the named contexts.
+- Count explicit markers only. A gap in the register supplies no reliable test of frequency by ear.
 
 #### Rival-investment defensive repair
 
 - `まったく なんて混雑よ / だから 来たくなかったのよ` presents attendance as unwanted.
-- Tomari's first-ticket fact triggers `うっ うるさい！`.
-- Do not reclassify this as `フン！`; it is separately attested flustered denial/defensive repair.
+- Tomari’s hearsay elicits a catch and `うっ うるさい！` (E556–558). It is a refusal to entertain the tease. She neither confirms nor denies the purchase.
+- Keep the ticket exchange separate from the tracked marker. Earlier she has both hands near her face at praise and a catch on `ほ… ほら` before turning toward practice. Compare the mounting repetitions of `何度も`, the sharp `あんた` to Kanon and the direct demand to Tomari, `練習 来なさいよ！` (E31–43, 242–248, 362–363, 542). At E546 the dragged-out だから even sounds close to za at the start. No new word.
+- Margarete begins with 冬毬は, the bare name as topic in a question to Kanon about the absent girl (E242). Compare あの子 in B220 and B347. The quoted comment at E27 and the confrontation at E541–545 leave direct naming between these teammates open.
 
 #### Post-performance action-directive
 
-- `かのん。練習 行くわよ。` is concise, imperative, and immediately action-oriented.
-- Exact internal motive remains open; the available voice fact is a direct turn from spectatorship to practice.
+- `かのん` draws an answer before `練習 行くわよ` (E617–619). Directive force in an ordinary going statement with final よ. Kanon agrees. Kanon’s small breath, a smile and a bright answer precede the turn away.
+- The three turn from the stage. The motive, the practice and who would take part stay open.
 
 ### Onitsuka Tomari
 
-- Formal/analytic baseline persists around necessity-filtered attendance.
-- At Liella! live, dry factual correction (`いの一番に チケット購入したと聞きましたが`) punctures Wien's self-presentation without matching her emotional heat.
-- `姉者` remains attested in sibling-conditioned speech/action.
+- A narrative `私たち` and a formal `我々` with the categorical `覆りません` at the point of objection. Keep both distinct from the comment about Margarete she reads aloud (E1–43). A surprised `かのん先輩`, short `なるほど` on learning whose house this is, then the longer explanations and `以前 必要であれば参加すると 言ったはずです` as a reminder (E528–545).
+- At the live, `いの一番に チケットを買ってたと聞いていますが？` (E556–557) leaves a dry question in the air. What she has heard is enough to get a rise out of her companion.
+- `姉者から` introduces the source of information at the café. `伺っただけです` keeps the visit to the business of asking about takeaway (E535–540).
+
+### The audience at Yoyogi
+
+- One voice calls the group name ahead of the answer labeled Yae and Nanami (B413, E610–611). The girl cupping a hand to her mouth is probably Kokono (W71). Their call reaches us before we can make out Shiki’s response to the sight in front of her.
+
+### Hearing the rest of the eight
+
+- **Keke.** Full volume with Mei. In her fantasy Tomari and Margarete divide トマカノーテ, Kanon pivots with 改め, then all three give the new name (E115–119, W37). Back in the room Keke explains the joke herself. In volunteering to persuade Shiki she uses her own name and emphatic polite forms, even moving between ます and デス (E430–433). To a fellow senior the same register can dwindle to a broken question and the name 千砂都 (E55–64, 99–132, 430–448).
+- **Sumire.** A dry question about the usefulness of a name. From あなた to あんた when proposing a candidate. A question of compulsion. A quiet concession that includes the whole group, then ただ (E123–129, 174–178, 436–439, 464–465).
+- **Ren.** She gives the mascot’s story almost ceremonial authority. Listen beside that to the appeal for calm, the negative question 立てませんか and the rapid succession of ましょう, ます and 下さい as practice becomes imminent (E292–300, 434–456).
+- **Kinako.** The stammer about Kanon, the suggestion for a lyricist with a gentle っすか, her offer using her own name and the later practical question with 曲 coming almost as an afterthought (E172–173, 216–224, 486). She can initiate a change while sounding quite tentative. At E429, worrying that Shiki is going back to the way she was, she can end simply on みたい.
+- **Natsumi.** Hear how little of the confident ですの judgment of the rivals is left in 千砂都先輩. Later, conspicuous politeness in ありましたの and 失礼しますの as she rushes away, the quick descent from money to a picture, and the measured estimate of resolve, 固そうですの (E127–137, 234–241, 300–302, 423–425).
+- **The bed and the window.** At E280 over Shiki in bed, Keke probable, Ren possible. Keep the doubt. E303–304 separate Chisato’s exclamation and Natsumi’s question even though B201 groups them. Keke then supplies a high, pulsing imitation after the suggestion of transformation (E307–309).
+- **Taking up an idea.** Natsumi echoes `目立たないセンター` as a question. Sumire’s `何なの？ それ` puts the difficulty directly. Kinako sees the interest, Chisato calls it white and Ren tries that in her turn (E473–478).
 
 ### S3E03 acoustic notes for voice/performance modeling
 
-- Shiki spotlight/collapse ~08:57.29–09:07.20: median 100 ms mixed-track RMS **−41.48 dBFS**, q10 **−58.38 dBFS**.
-- Chisato self-doubt ~10:25.91–10:30.75: median **−28.39 dBFS**.
-- Mei/Shiki support ~16:44.99–18:03.53: median **−36.96 dBFS**, q10 **−51.95 dBFS**.
-- Pre-performance support ~19:13.47–19:52.51: median **−34.23 dBFS**.
-- Shiki-centered performance ~19:54.28–21:26.27: median **−19.06 dBFS**; about **15 dB** above the immediately preceding support block median.
-- Post-performance ~21:28.97–22:00.94: median **−28.21 dBFS**.
+- Use medians of complete 100 ms bins throughout. Original stereo power first, FFmpeg default mono fold on archive second, in dBFS. [Measurement and comparison](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e03-source-note). Shiki under the light 08:57.29–09:07.20, −42.32 / −41.46. The old −41.48 is close. Lower decile −59.92 / −58.38.
+- Chisato’s comparison 10:25.91–10:30.75, −30.87 / −28.39.
+- Lab and answer 16:44.99–18:03.53, −37.04 / −36.96. Lower decile −52.28 / −51.95.
+- In the wing 19:13.47–19:52.51, −36.10 / −34.23.
+- Live 19:54.28–21:26.27, −20.98 / −19.06. About 15 dB above the preceding support window by either test.
+- After the song 21:28.97–22:00.94, −30.41 / −28.21. Includes crowd and practice exchange. The later tip into Mei is outside it.
 - Treat as AM/formal evidence only; do not infer timbre or actor intention from these numbers.
 
 ---
