@@ -1,6 +1,6 @@
 # Data
 
-[pactrih_scores.csv](pactrih_scores.csv) is the canonical numerical source: v13 contains 117 subjects (102 Character, 7 Faction, 8 Historical Agent). The complete original v12 header and 100 records remain a verbatim prefix; 17 explicitly scoped character profiles are appended.
+[pactrih_scores.csv](pactrih_scores.csv) is the canonical numerical source. The [release manifest](../audits/release_manifest.json) gives its version and counts. The complete original v12 header and 100 records remain a verbatim prefix; explicitly scoped character profiles are appended.
 
 The exact schema is `Character,P,A,C,T,R,I,H,Type,Humane Regard,Moral Structure,Unit`. `Type` is the supplied ethical description; `Unit` distinguishes the analysis unit. Every axis is an integer in 0..10; Humane Regard=(P+A)/2 and Moral Structure=(C+T)/2. Preserve identity, order, descriptions, punctuation, Unicode, and unit labels.
 

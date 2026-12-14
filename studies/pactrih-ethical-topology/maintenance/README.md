@@ -1,15 +1,15 @@
 # PACTRIH maintenance records
 
-These files hold the working history of the PACTRIH assessor: who was considered, why they were admitted or deferred, how they were assessed, and whether an assessment is still current. **They are not scores.** The [canonical CSV](../data/pactrih_scores.csv) is the only numerical authority. A vector recorded here is a proposal until an owner-accepted release adds it to the CSV.
+These files hold the working history of the PACTRIH assessor: who was considered, why they were admitted or deferred, how they were assessed, and whether an assessment is still current. **They are not scores.** The [canonical CSV](../data/pactrih_scores.csv) is the only numerical authority. A vector recorded here is a proposal until the owner merges the release that adds it to the CSV.
 
 | Path | Holds | Who changes it |
 | --- | --- | --- |
 | `eligibility/<series>/<subject>.jsonl` | Screenings, including every deferral and its reopening conditions | Assessor, by appending |
-| `assessments/<series>/<subject>.jsonl` | Candidate assessments, evidence reviews and state changes | Assessor, by appending; owner merges |
+| `assessments/<series>/<subject>.jsonl` | Assessments, evidence reviews and state changes | Assessor, by appending; owner merges |
 | `calibration/exercises.jsonl` | Blind reassessments | Assessor, by appending |
 | [`checkpoint.json`](checkpoint.json) | The last `main` commit whose queue was reviewed | Assessor |
 | [`calibration/anchor_bank.json`](calibration/anchor_bank.json) | Profiles used to test evaluators | Owner-reviewed change |
-| [`baseline_profiles.jsonl`](baseline_profiles.jsonl) | One identity and evidence record for each of the 117 published rows | Owner-reviewed change |
+| [`baseline_profiles.jsonl`](baseline_profiles.jsonl) | One identity and evidence record for each of the 117 rows published before this process | Owner-reviewed change |
 
 A published line never changes. A correction is a new line that names the old one.
 

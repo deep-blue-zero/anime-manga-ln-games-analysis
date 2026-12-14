@@ -25,9 +25,7 @@ CSV_HEADER = "Character,P,A,C,T,R,I,H,Type,Humane Regard,Moral Structure,Unit\n"
 CSV_ROW = "Old Person,5,5,5,5,5,5,5,Type,5.0,5.0,Character\n"
 POLICY = {
     "schema": pm.POLICY_SCHEMA, "operating_phase": "PILOT", "pilot_acceptance_record": None,
-    "accepted_assessments": [],
-    "workload": {"new_screenings_per_run": 5, "new_assessments_per_run": 2, "calibration_interval_days": 7,
-                 "release_interval_days": 7},
+    "workload": {"new_screenings_per_run": 5, "new_assessments_per_run": 2, "calibration_interval_days": 7},
 }
 BASELINE = {
     "record_type": "BASELINE", "schema_version": "1", "baseline_id": "baseline:old-person",
@@ -270,14 +268,12 @@ class LifecycleTests(PactrihCase):
     target = "assessment:person-1"
 
     def accepted(self):
-        return {**POLICY, "operating_phase": "ROUTINE", "pilot_acceptance_record": "governance/reports/A.md",
-                "accepted_assessments": [self.target]}
+        return {**POLICY, "operating_phase": "ROUTINE", "pilot_acceptance_record": "governance/reports/A.md"}
 
-    def test_only_the_owner_control_can_accept_a_score(self):
+    def test_a_score_needs_the_routine_phase_and_its_control(self):
         move = self.transition(self.target, "CANDIDATE", "REVIEWED", decision=pm.POLICY_PATH)
         records = (self.screening(), self.assessment(), move)
-        self.refuse("accepted_assessments", *records)
-        self.refuse("accepted_assessments", *records, policy={**self.accepted(), "accepted_assessments": []})
+        self.refuse("requires the ROUTINE phase", *records)
         self.assertEqual(self.problems(*records, policy=self.accepted()), [])
         self.refuse("decision record", *records[:2], {**move, "decision_record": "a comment"}, policy=self.accepted())
 
@@ -296,9 +292,8 @@ class LifecycleTests(PactrihCase):
                                    relation="EVIDENCE_UPDATE"),
                    self.transition(self.target, "REASSESSMENT_REQUIRED", "SUPERSEDED", ["assessment:person-2"], 3)]
         self.refuse("a candidate never retires", *records, policy=self.accepted())
-        policy = {**self.accepted(), "accepted_assessments": [self.target, "assessment:person-2"]}
         promote = self.transition("assessment:person-2", "CANDIDATE", "REVIEWED", (), 4, pm.POLICY_PATH)
-        self.assertEqual(self.problems(*records[:-1], promote, records[-1], policy=policy), [])
+        self.assertEqual(self.problems(*records[:-1], promote, records[-1], policy=self.accepted()), [])
 
     def test_invalid_transitions_are_rejected(self):
         self.refuse("not a lifecycle transition", self.screening(), self.assessment(),
@@ -417,12 +412,37 @@ class RepositoryTests(PactrihCase):
 
     def test_phase_control_is_strict(self):
         for change in ({"operating_phase": "ROUTINE"}, {"operating_phase": "ON"}, {"pilot_acceptance_record": "x"},
-                       {"accepted_assessments": ["assessment:a"]}):
+                       {"accepted_assessments": []}):
             with self.subTest(change=change), self.assertRaises(DomainError):
                 pm.load_policy(json.dumps({**POLICY, **change}).encode())
         self.put(pm.POLICY_PATH, json.dumps({**POLICY, "operating_phase": "ROUTINE",
                                              "pilot_acceptance_record": "governance/reports/ABSENT.md"}))
         self.assertIn("is absent", "\n".join(self.validate()))
+
+    def activate(self):
+        self.put("governance/reports/A.md", "Accepted.\n")
+        self.put(pm.POLICY_PATH, json.dumps({**POLICY, "operating_phase": "ROUTINE",
+                                             "pilot_acceptance_record": "governance/reports/A.md"}))
+
+    def test_an_assessment_arrives_published(self):
+        """The owner's merge publishes it, so it cannot arrive without its row and release."""
+        self.activate()
+        self.write(self.screening(), self.assessment())
+        self.assertIn("must be published by the change that adds it", "\n".join(self.validate()))
+        self.write(self.transition("assessment:person-1", "CANDIDATE", "REVIEWED", decision=pm.POLICY_PATH))
+        found = "\n".join(self.validate({pm.CSV_PATH}))
+        self.assertIn("absent from the canonical dataset", found)
+        self.assertIn("must arrive with the canonical release", found)
+        self.put(pm.CSV_PATH, CSV_HEADER + CSV_ROW + "Person (manga),6,6,6,6,6,6,6,Type,6.0,6.0,Character\n")
+        self.assertEqual(self.validate({pm.CSV_PATH, pm.RELEASE_MANIFEST_PATH}), [])
+
+    def test_a_release_cannot_alter_a_published_row(self):
+        """Baseline rows have no recorded vector, so compare them with the published dataset."""
+        self.activate()
+        for row in (CSV_ROW.replace("5,5,5,5,5,5,5", "5,5,5,5,6,5,5"), CSV_ROW.replace("Type", "Other")):
+            with self.subTest(row=row):
+                self.put(pm.CSV_PATH, CSV_HEADER + row)
+                self.assertIn("changed without a REVIEWED successor", "\n".join(self.validate()))
 
     def test_unauthorized_paths_are_refused(self):
         study = pm.STUDY_ROOT
