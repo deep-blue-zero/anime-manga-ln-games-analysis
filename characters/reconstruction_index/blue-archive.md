@@ -119,6 +119,41 @@ Recorded assessments of subjects in the `blue-archive` namespace of the [Charact
   - [`blue-archive:midori@game#pavane-chapter-1`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/85301d53c984037162f87145ae571879a0ce8794/series/blue-archive/02%20Sequential%20Readings/MAIN/VOLUME_002_%E6%99%82%E8%A8%88%E3%81%98%E3%81%8B%E3%81%91%E3%81%AE%E8%8A%B1%E3%81%AE%E3%83%91%E3%83%B4%E3%82%A1%E3%83%BC%E3%83%8C/BLUE_ARCHIVE_MAIN_V002_C001_CHECKPOINT.md)
   - [`blue-archive:midori@game#pavane-chapter-2`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/85301d53c984037162f87145ae571879a0ce8794/series/blue-archive/02%20Sequential%20Readings/MAIN/VOLUME_002_%E6%99%82%E8%A8%88%E3%81%98%E3%81%8B%E3%81%91%E3%81%AE%E8%8A%B1%E3%81%AE%E3%83%91%E3%83%B4%E3%82%A1%E3%83%BC%E3%83%8C/BLUE_ARCHIVE_MAIN_V002_C002_CHECKPOINT.md)
 
+### Subject `blue-archive:plana@game`
+
+- Registry file: [`characters/reconstruction_capabilities/blue-archive/plana@game.jsonl`](../reconstruction_capabilities/blue-archive/plana@game.jsonl)
+
+<a id="blue-archive-plana-game-character-monograph-20261210-01"></a>
+
+#### Assessment `blue-archive-plana-game-character-monograph-20261210-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `blue-archive:plana`
+- Scope: continuity `blue-archive-game`
+- Source boundary: Only blue-archive:plana@game\#character-monograph, the canonical BLUE\_ARCHIVE\_PLANA\_CHARACTER\_MONOGRAPH \(P3-CHAR-M028, PLANA-P001-P025, status canonical, empty supersession arrays, veto false\) at basis\_commit, read in full. It draws on pinned maintained main-story readings and checkpoints it numbers S01-S09, covering the Prologue, Volume 1 \(Abydos\), the Final volume \(including the chapter 4 checkpoint and E008\) and Series 2 Volumes 0, 1 and 3. Those inputs are not curated on this subject and nothing is borrowed from them beyond what the monograph states. Its front matter records models: 0 and all fourteen original gaps OPEN; the body's pending-review wording is dated preparation history, as the discovery row notes. The evidence-gaps report lists six uncited project files that mention her at basis\_commit \(the coverage index and five longitudinal ledgers\); none was used. No bond, event, MomoTalk or performed-voice coverage.
+- Temporal boundary: The main-story parts the monograph samples: the Abydos halo-destruction proposal \(S02, whose placement the monograph says cannot be dated as a relapse or a conversion\), the Final-volume control-room crisis, naming and home \(S08, S09\), and Series 2 Volumes 0, 1 and 3 \(the four-in-the-morning concern, the claimant inquiry and inspection, the app offer and the rope ball; S04, S05, S07\). One located change is assessed: the control-room OS accepts the name and home and then appears in shared routine. No global chronology is supplied.
+- Basis commit: `1e9941a8b081af97b8fa9851551f55ded622183b`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `61ac9c80a39781986b38c16ee85b5898365086afaa5eeb63647aa9233cfbda48`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `D` — substantial distributed evidence without a strong operational model
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `CROSS_SCENARIO` bounds: chronology The sampled main-story parts as the monograph reads them, with the Abydos proposal unplaced against the naming; nothing later than Series 2 Volume 3 as maintained.; interlocutor Arona, Sensei, the federal-president claimant and the rope-ball participants as sampled; the refusal applies equally to any other counterpart.; settings Crossover, counterfactual or materially novel contexts are not supported; No merging with Arona and no borrowing of the uncurated ledgers' lexical register; No technical success may be assumed
+  - `PROFESSIONAL_CONTEXT` condition: Only within Shittim Chest technical support of Sensei in the main-story situations the monograph samples or a closely comparable inquiry.
+  - `PROFESSIONAL_CONTEXT` condition: Predict the kind of contribution only: a forecast, hypothesis, proposed solution or offered capacity, possibly severe, that Sensei may authorize, bound or reject.
+  - `PROFESSIONAL_CONTEXT` condition: Never assume the contribution succeeds, is correct or is adopted; the inspection failed and the app offer was not completed.
+  - `PROFESSIONAL_CONTEXT` condition: Never assign her ownership of the institution or the decisions others make about its power.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` E; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` E; `NEGATIVE_EVIDENCE` D; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `distinct-from-arona` (evidence-backed limitation): The earlier shared OS label does not make Plana and Arona one participant; they differ in memory \(the watch\) and in hypotheses about the claimant.
+  - `farewell-speaker-unresolved` (evidence-backed limitation): The opening farewell passage that worries about burden has an unresolved speaker and teacher, so it cannot ground a Plana motive such as grief for Prenapates.
+  - `judgments-not-authenticated` (evidence-backed limitation): Her mimesis hypothesis faces Arona's alternative, her private proof has no derivation, the inspection ended in safe mode with no recovered core content, and the app offer has no installation or result; her confidence is not the story's demonstration.
+  - `load-causation-unproved` (evidence-backed limitation): Her belief that her presence causes Arona's sleepiness is her interpretation; neither harm from her staying nor a net capacity gain is established.
+  - `no-model-or-primary-voice` (evidence gap): The monograph declares no model and its original gaps open; it claims no new primary, native or performed-voice reading, and the evaluator performed no primary-source inspection.
+  - `severe-proposal-active` (evidence-backed limitation): The Abydos halo-destruction proposal, rejected by Sensei, stays active counterevidence to any harmless-helper model, and its documentary placement cannot be read as a dated relapse or a completed conversion.
+  - `uncited-ledgers` (evidence gap): Grades rest on the curated monograph only. Uncited at basis\_commit: series/blue-archive/03 Longitudinal Ledgers/BLUE\_ARCHIVE\_JAPANESE\_VOICE\_AND\_ADDRESS\_LEDGER.md \(her address terms and formal OS vocabulary\), BLUE\_ARCHIVE\_CHARACTER\_STATE\_LEDGER.md, BLUE\_ARCHIVE\_SENSEI\_ROLE\_AND\_ETHICS\_LEDGER.md, BLUE\_ARCHIVE\_RELATIONSHIP\_STATE\_LEDGER.md and BLUE\_ARCHIVE\_CLAIM\_REVISION\_LEDGER.md in the same folder; they could bear on voice, humor and longitudinal grades.
+- Evidence at basis commit:
+  - [`blue-archive:plana@game#character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/1e9941a8b081af97b8fa9851551f55ded622183b/series/blue-archive/04%20Specialist%20Synthesis/Character%20Monographs/BLUE_ARCHIVE_PLANA_CHARACTER_MONOGRAPH.md)
+
 ### Subject `blue-archive:prenapates@game`
 
 - Registry file: [`characters/reconstruction_capabilities/blue-archive/prenapates@game.jsonl`](../reconstruction_capabilities/blue-archive/prenapates@game.jsonl)
@@ -176,3 +211,35 @@ Recorded assessments of subjects in the `blue-archive` namespace of the [Charact
 - Evidence at basis commit:
   - [`blue-archive:prenapates@game#character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/1ec6a88d6120d2e28a07c5e99a809ab985f67302/series/blue-archive/04%20Specialist%20Synthesis/Character%20Monographs/BLUE_ARCHIVE_PRENAPATES_CHARACTER_MONOGRAPH.md)
 - Superseded by: `blue-archive-prenapates-game-character-monograph-20261124-01`
+
+### Subject `blue-archive:suou@game`
+
+- Registry file: [`characters/reconstruction_capabilities/blue-archive/suou@game.jsonl`](../reconstruction_capabilities/blue-archive/suou@game.jsonl)
+
+<a id="blue-archive-suou-game-character-monograph-20261210-01"></a>
+
+#### Assessment `blue-archive-suou-game-character-monograph-20261210-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `blue-archive:suou`
+- Scope: continuity `blue-archive-game`
+- Source boundary: Only blue-archive:suou@game\#character-monograph, the canonical BLUE\_ARCHIVE\_SUOU\_CHARACTER\_MONOGRAPH \(P3-CHAR-M003, 24 paragraphs, status canonical, empty supersession arrays, veto false\) at basis\_commit, read in full. It interprets Asagiri Suou across main-story Volume 1 \(対策委員会編\) from maintained episode accounts E003, E004, E005, E011, E013, E016, E018, E020 and E042, the chapter 3 checkpoint \(C003\) and the Volume 1 working account \(V001\). Those inputs are not curated on this subject and nothing is borrowed from them beyond what the monograph states. The only uncited file the evidence-gaps report lists for her at basis\_commit is BLUE\_ARCHIVE\_CHARACTER\_ANALYTICAL\_COVERAGE\_INDEX.md, a navigation index, which was not used. The monograph claims no new primary, native, raw or performed-voice reading and no model; its lifecycle\_state field is dated preparation history. No event, bond, MomoTalk or later-volume coverage.
+- Temporal boundary: Main-story Volume 1 as maintained, in the monograph's located order: supervisory introduction and release request \(E003-E005\), standing challenges and pressure on Nonomi \(E011\), following Nonomi into the coercive meeting \(E013\), warning to the creditor representative and confirmed past PMC tie \(E016, E018\), card display and threat at the Valley \(E020\), survival with an unsettled purpose \(C003\) and later supervisory work \(E042\). The monograph states that documentary backfill does not supply her inner chronology; no state before or after Volume 1 is assessed.
+- Basis commit: `1e9941a8b081af97b8fa9851551f55ded622183b`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `2d5fd02b894974a46953680e5692fac927dec77e5b01bd85d154f5f28d337bc4`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `CROSS_SCENARIO` bounds: chronology Main-story Volume 1 as maintained, E003 through E042 and the chapter 3 aftermath; nothing before or after.; interlocutor The twins, Nonomi, the Committee members \(Hoshino, Shiroko, Serika, Ayane\), Sensei, the Nephthys executive and the creditor representative as the monograph samples them; the refusal applies equally to any other counterpart.; settings The Abydos rail and rights dispute only; No settled loyalty, legitimacy or gun mastery may be granted; No use of the uncurated episode accounts the monograph cites
+- Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` E; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` E; `NEGATIVE_EVIDENCE` D; `TEMPORAL_SPECIFICITY` D
+- Known limits:
+  - `affiliations-not-unified` (evidence-backed limitation): School supervision, the executive's description of her as a contractor, and her confirmed past Kaiser PMC affiliation are separate propositions; the warning to the creditor representative does not establish a permanent allegiance switch or a unifying plan.
+  - `attribution-insecure` (evidence-backed limitation): The 'she was used' pronoun has an insecure referent, some later Suou-tagged lines may be President's, early banter is not attributable line by line, and no assault in the Kaiser rupture is assigned to her.
+  - `authority-not-legitimated` (evidence-backed limitation): Her rights claims, supervisory office and procedural challenges are her assertions; the rights allocation, school charter and contract are unestablished, and a model must not grant her the authority she claims.
+  - `no-primary-or-performed-voice` (evidence gap): The monograph rests on maintained accounts not curated on this subject and claims no primary, native or performed-voice reading; the evaluator performed no primary-source inspection.
+  - `others-own-their-acts` (evidence-backed limitation): The executive owns the orders, the hostage designation and the presidency offer; Nonomi owns her refusals and appeal; the President's hospital stay and the rail and venture aftermath are not Suou's recovery or record.
+  - `purpose-unsettled` (evidence-backed limitation): The monograph ends with her surviving and questioning what she meant to prove; it supplies no diagnosis, reform or reconciliation with Nonomi.
+  - `threat-not-capacity` (evidence-backed limitation): Her threat to operate the gun is a consequential attempt to move Hoshino, not a demonstrated technical capacity; the gun's engineering state, operator and custody stay open.
+  - `volume-one-only` (evidence gap): Nothing outside main-story Volume 1 as maintained is evidenced: no event, bond, MomoTalk or later-volume material.
+- Evidence at basis commit:
+  - [`blue-archive:suou@game#character-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/1e9941a8b081af97b8fa9851551f55ded622183b/series/blue-archive/04%20Specialist%20Synthesis/Character%20Monographs/BLUE_ARCHIVE_SUOU_CHARACTER_MONOGRAPH.md)
