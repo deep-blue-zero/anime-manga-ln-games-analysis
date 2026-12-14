@@ -133,7 +133,7 @@ For local media analysis, apply [topology Section 5.1](source-policies/MANGA_ANI
 | Comparative, taxonomy, or cross-series study | `studies/<stable-slug>/` content on the continuing `studies/<stable-slug>` branch; never force into a series |
 | Character discovery registry and generated index | Discovery agent on reusable `character-registry`; a broken reference on an analysis branch is repaired under `CHARACTER_DISCOVERY_MAINTENANCE.md` |
 | Character reconstruction capability registry and generated index | Reconstruction evaluator on reusable `character-reconstruction` under `CHARACTER_RECONSTRUCTION_MAINTENANCE.md`; never on a series/study branch |
-| PACTRIH eligibility, assessment and calibration ledgers | PACTRIH assessor on `studies/pactrih-ethical-topology` under `PACTRIH_ETHICAL_ASSESSMENT_MAINTENANCE.md`; score releases need owner acceptance |
+| PACTRIH eligibility, assessment and calibration ledgers | PACTRIH assessor on `studies/pactrih-ethical-topology` under `PACTRIH_ETHICAL_ASSESSMENT_MAINTENANCE.md`; scores are published only by the owner's merge |
 | Automation, tooling, Git indexes or validation | Continuing `agent/tooling` branch under [`BRANCH_LIFECYCLE.md`](policies/BRANCH_LIFECYCLE.md#continuing-maintenance-branches); a temporary `agent/<purpose>` branch only when it cannot wait |
 | Policy, governance or analytical frameworks | Continuing `agent/governance` branch under the same rules |
 | CI repair, reconciliation and PR integration | The CI agent under [the integration policy](policies/NIGHTLY_ANALYTICAL_INTEGRATION.md), on the PR's own branch; merges run only through the merge gate |

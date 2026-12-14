@@ -66,7 +66,7 @@ EXERCISES_PATH = MAINTENANCE + "calibration/exercises.jsonl"
 CSV_PATH = STUDY_ROOT + "data/pactrih_scores.csv"
 RELEASE_MANIFEST_PATH = STUDY_ROOT + "audits/release_manifest.json"
 POLICY_PATH = "governance/repository-controls/pactrih-assessment-policy.json"
-POLICY_SCHEMA = "anime-manga-ln-games-analysis/pactrih-assessment-policy/v1"
+POLICY_SCHEMA = "anime-manga-ln-games-analysis/pactrih-assessment-policy/v2"
 PHASES = frozenset({"PILOT", "ROUTINE"})
 SCHEMA_PATHS = {
     "SCREENING": "governance/schemas/pactrih-eligibility.schema.json",
@@ -326,7 +326,7 @@ def load_policy(data: bytes | None) -> dict[str, Any]:
     check(data is not None, f"missing owner control: {POLICY_PATH}")
     policy = decode_json(data, POLICY_PATH)
     check(isinstance(policy, dict) and set(policy) == {
-        "schema", "operating_phase", "pilot_acceptance_record", "accepted_assessments", "workload",
+        "schema", "operating_phase", "pilot_acceptance_record", "workload",
     }, f"{POLICY_PATH}: unexpected fields")
     check(policy["schema"] == POLICY_SCHEMA, f"{POLICY_PATH}: unexpected schema")
     check(policy["operating_phase"] in PHASES, f"{POLICY_PATH}: unknown operating_phase")
@@ -336,15 +336,8 @@ def load_policy(data: bytes | None) -> dict[str, Any]:
     else:
         check(isinstance(record, str) and record.startswith("governance/reports/"),
               f"{POLICY_PATH}: ROUTINE requires pilot_acceptance_record under governance/reports/")
-    accepted = policy["accepted_assessments"]
-    check(isinstance(accepted, list) and all(isinstance(item, str) for item in accepted)
-          and accepted == sorted(set(accepted)),
-          f"{POLICY_PATH}: accepted_assessments must be a sorted list of unique assessment IDs")
-    check(not accepted or policy["operating_phase"] == "ROUTINE",
-          f"{POLICY_PATH}: PILOT accepts no assessments")
     workload = policy["workload"]
-    expected = {"new_screenings_per_run", "new_assessments_per_run", "calibration_interval_days",
-                "release_interval_days"}
+    expected = {"new_screenings_per_run", "new_assessments_per_run", "calibration_interval_days"}
     check(isinstance(workload, dict) and set(workload) == expected
           and all(type(value) is int and 0 <= value <= 60 for value in workload.values()),
           f"{POLICY_PATH}: workload must hold small nonnegative integers for {sorted(expected)}")
@@ -583,11 +576,10 @@ def sequence_errors(ledgers: Ledgers, policy: Mapping[str, Any]) -> list[str]:
                 errors.append(f"{label}: cites an unrecorded or later record")
                 cited = [item for item in cited if item is not None]
             if after == "REVIEWED":
-                # Every agent acts through the owner's account, so a comment proves
-                # nothing. Only the owner can merge a change to this control.
-                if policy["operating_phase"] != "ROUTINE" or target not in policy["accepted_assessments"]:
-                    errors.append(f"{label}: REVIEWED requires {target} in accepted_assessments of {POLICY_PATH} "
-                                  "during the ROUTINE phase")
+                # The owner's merge is the acceptance. The merge gate refuses every
+                # path that can carry a score, so no agent can supply it.
+                if policy["operating_phase"] != "ROUTINE":
+                    errors.append(f"{label}: REVIEWED requires the ROUTINE phase in {POLICY_PATH}")
                 if record["decision_record"] != POLICY_PATH:
                     errors.append(f"{label}: REVIEWED must cite {POLICY_PATH} as its decision record")
             if after == "REASSESSMENT_REQUIRED" and not any(
@@ -748,7 +740,36 @@ def validate_pactrih_domain(
                                    for record in added) and RELEASE_MANIFEST_PATH not in changed:
         errors.append("a REVIEWED transition must arrive with the canonical release that admits it "
                       f"({RELEASE_MANIFEST_PATH} is unchanged)")
+    if policy["operating_phase"] == "ROUTINE":
+        errors.extend(unpublished_errors(ledgers, added))
+    if base is not None and scores_entry is not None:
+        before = GitSnapshot.from_commit(root, base, paths=(CSV_PATH,), prefixes=()).get(CSV_PATH)
+        if before is not None:
+            errors.extend(published_row_errors(
+                ledgers, added, load_scores(before.data), load_scores(scores_entry.data)))
     return errors
+
+
+def unpublished_errors(ledgers: Ledgers, added: Iterable[Mapping[str, Any]]) -> list[str]:
+    """Merging an assessment publishes it, so it must arrive with its release."""
+
+    states = ledgers.states()
+    return [f"{record['assessment_id']}: a new assessment must be published by the change that adds it"
+            for record in added if record["record_type"] == "ASSESSMENT"
+            and states[record["assessment_id"]] == "CANDIDATE"]
+
+
+def published_row_errors(ledgers: Ledgers, added: Iterable[Mapping[str, Any]],
+                         before: Mapping[str, Mapping[str, str]],
+                         after: Mapping[str, Mapping[str, str]]) -> list[str]:
+    """A published row changes only in the change that retires its profile."""
+
+    targets = ledgers.targets()
+    replaced = {targets[record["target_id"]]["csv_character"] for record in added
+                if record["record_type"] == "TRANSITION" and record["to"] == "SUPERSEDED"
+                and record["target_id"] in targets}
+    return [f"{CSV_PATH}: published row {name!r} changed without a REVIEWED successor"
+            for name, row in before.items() if after.get(name) != row and name not in replaced]
 
 
 def _new_rows(ledgers: Ledgers, old_counts: Mapping[str, int]) -> list[tuple[str, int, dict[str, Any]]]:
