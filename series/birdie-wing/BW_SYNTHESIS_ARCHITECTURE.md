@@ -3,13 +3,13 @@ title: "Birdie Wing — Synthesis and Corpus Architecture"
 artifact_id: BW_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 series: birdie-wing
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_generation: BW-INITIAL
-authority_scope: "INITIAL corpus organization, analytical ownership and synthesis gates (Season 1 checkpoint revision)"
-source_boundary: "BW-E01–BW-E13 (S01E01–S01E13) admitted"
+authority_scope: "Corpus organization, analytical ownership, synthesis workstreams, and completed post-sequential release gates (BW-E01–BW-E25)"
+source_boundary: "BW-E01–BW-E25 (S01E01–S02E12) admitted; post-sequential synthesis and character-monograph phase complete"
 created: 2026-12-11
-last_updated: 2026-12-12
+last_updated: 2026-12-14
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -63,3 +63,9 @@ Review this design when the first authorized run closes, at the season boundary 
 - **Ledger sufficiency decision:** The three cumulative ledgers (`Competitive State`, `Character & Relationship`, `Evidence & Claims`) plus the `Source Register` reliably support cross-episode retrieval across all `13` episodes without opening a separate evidence matrix. Longitudinal counters (`[lion crest] Arios = 13`, `5/7` Rainbow Bullets, `48`-inch driver, Kinue's sling, and `Kimishima = Eve Aleon` firewall) remain anchored inside the existing ledgers.
 - **Method & synthesis amendments (`v1.1`):** Codified five recurring Season 1 verification rules in [BW_ANALYTICAL_METHOD.md](BW_ANALYTICAL_METHOD.md) (`4`–`12 fps` collision/parallax arbitration, `100%` continuous audio + lossless WAV + pronoun-census & channel taxonomy, programmatic preview/shared-sheet quarantine, golf-rules vs. studio-anomaly separation, and Season 2 HEVC 10-bit / `BW-E23` unreviewed-transcript handling); promoted **Audiovisual Form, Stylized Shot Staging & Japanese Speech/Register** to a third dedicated specialist synthesis workstream; and recorded the Season 1 interim per-subject monograph qualification assessment in [BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md](BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md).
 - **Backfill determination:** **Zero retroactive Season 1 backfill required.** All `BW-E01`–`BW-E13` readings, checkpoints, and ledgers already preserve lossless acoustic, high-FPS, pronoun, and paratext receipts. Proceed directly to Season 2 (`BW-E14`–`BW-E25`).
+
+## Post-sequential synthesis completion checkpoint (`BW-E25`, 2026-12-14)
+
+- **Scope completed (`v1.2`):** Following owner authorization of the post-sequential synthesis and character-monograph phase on the frozen 25-episode corpus (`BW-E01`–`BW-E25`, zero new source admission, all `25/25` sequential episode artifacts preserved byte-untouched), the synthesis architecture expanded cleanly to **four specialist/ensemble workstreams** by adding dedicated Workstream 4 ([BW_ENSEMBLE_AND_SUPPORTING_CAST_SYNTHESIS.md](synthesis/specialists/BW_ENSEMBLE_AND_SUPPORTING_CAST_SYNTHESIS.md)) alongside Workstreams 1–3 ([BW_COMPETITIVE_ACCESS_AND_GOLF_DRAMATURGY.md](synthesis/specialists/BW_COMPETITIVE_ACCESS_AND_GOLF_DRAMATURGY.md), [BW_EVE_AOI_RELATIONSHIP_SYNTHESIS.md](synthesis/specialists/BW_EVE_AOI_RELATIONSHIP_SYNTHESIS.md), and [BW_AUDIOVISUAL_FORM_AND_JAPANESE_SPEECH_SYNTHESIS.md](synthesis/specialists/BW_AUDIOVISUAL_FORM_AND_JAPANESE_SPEECH_SYNTHESIS.md)) to give structured collective coverage to all eight institutional ecosystems and all thirteen individually assessed `DEFERRED_EVIDENCE` supporting subjects.
+- **Character-monograph & full-series completion gates:** All `27 / 27` qualified character monographs (`synthesis/characters/BW_<SUBJECT_KEY>_CHARACTER_MONOGRAPH.md`, `105,661` words, plus `7` isolated fresh monograph-only retrieval probes for Tier 1) passed separate independent **Self-Containment**, **Fidelity**, and **Handoff Contract §15.6 Named-Subject Clarity** verification ([BW_CHARACTER_MONOGRAPH_ACCEPTANCE_AUDIT.md](synthesis/audits/BW_CHARACTER_MONOGRAPH_ACCEPTANCE_AUDIT.md)), upgrading all `27` `QUALIFIED_PENDING` obligations in [BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md](BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md) to **`COMPLETE_AT_BOUNDARY`** (`0` remaining pending obligations).
+- **Integrated synthesis & release audit:** Cross-workstream integration and primary-text reconciliations (`BW-SYN-RECON-01`) are sealed in [BW_FULL_SERIES_SYNTHESIS.md](synthesis/BW_FULL_SERIES_SYNTHESIS.md) and certified with exact file manifests in [BW_FULL_SERIES_VALIDATION_AND_RELEASE_AUDIT.md](synthesis/audits/BW_FULL_SERIES_VALIDATION_AND_RELEASE_AUDIT.md), preserving `BW-E23`'s unreviewed-transcript quarantine (`BW-CL-0075`), studio-error separation, and all permanent series-end `OPEN` bounds. Formal reconstruction models and capability evaluation remain out of scope for this literary-analytical release.
