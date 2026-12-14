@@ -82,11 +82,22 @@ that separately before a new method version takes effect:
 2. Choose subjects the change should affect and subjects it should not: a full
    record of an ordinary life, a wide commitment, a high reading that is not
    humane, and a record too thin to judge.
-3. Give each fresh context one rule text and the same evidence. Do not reveal
+3. Verify current authority and exact bytes first. Exclude a noncurrent route
+   from every packet and rerun affected comparisons, or leave the check open.
+   Keep the packet, period and material counterexamples recoverable. Separate
+   comparisons on subsets from formal anchor exercises.
+   Give each fresh context one rule text and the same evidence. Do not reveal
    that another text exists, what changed, any score or the result hoped for.
 4. Revise only for a defect the results expose, then test the final text with new
    contexts. Record disagreements instead of tuning them away.
 5. Compare with published scores last. A match is not the goal.
+
+For T, repeat the reading with explicit conflicts set aside and name the ends
+that still organize effort. For I, remove inferred intentions, proposals and
+conduct by others in turn. Record when attribution or opportunity determines the
+result. Compare the same profiles at the same boundaries across versions. Report
+sample selection, the denominator, authority exclusions and untested axes.
+Latest-only counts cannot recover earlier deferrals or measure a genre effect.
 
 The [2026-12-14 review](../audits/METHOD_REVIEW_2026-12-14.md) is the first example.
 

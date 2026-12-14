@@ -77,7 +77,7 @@ gives effort to is conduct, not a missed chance, so it is judged under T.
 | A | Response to another's refusal, boundary, consent or different plan, including everyday ones | Valuing one's own freedom; kind intent |
 | C | Keeping or breaking a promise, duty, loyalty or principle when that costs something. No law or creed is needed | Stated rules; rules imposed on others |
 | T | The ends that organize the character's effort, commitments and decisions. See "Reading T" | A job title; a grand or quiet setting; a genre; an intense private wish |
-| R | Recognizing fault, revising a premise, weighing a rival claim. Plain words or changed conduct are enough | Intelligence, worry, tactical adjustment |
+| R | Recognizing fault, revising a premise, weighing a rival claim. Plain words or changed conduct can show reconsideration when the evidence links them to the claim at issue | Intelligence, worry, tactical adjustment |
 | I | Getting an outcome by managing people, or declining to when it would have helped. See "Reading I" | Teamwork, paid work, ordinary requests, favours openly returned |
 | H | Knowingly inflicting, allowing, risking or refusing serious harm, including nonphysical harm | A gentle genre; strength; narrative scale; an unforeseen result or poor judgment |
 
@@ -95,8 +95,11 @@ Violence, politics and public dilemmas are not required. Repeated ordinary
 choices about consent, promises, apology, exclusion and favours can support every
 axis. For H, everyday evidence supports a bounded reading only when the
 character had real chances to hurt, pressure or neglect someone, and the record
-says how extreme situations remain untested. What the character did outweighs
-what they proposed and others stopped. What others predicted of them is not
+says how extreme situations remain untested. Identify what the person knew at
+the time, which harm they accepted or refused for which end, and what was at
+stake for the people involved given their established values. A consequence the
+analyst can foresee need not have been accepted by the character. What the character
+did outweighs what they proposed and others stopped. What others predicted of them is not
 their conduct.
 
 ### Reading T
@@ -123,6 +126,12 @@ of their own accord, and what they treat as worth effort or sacrifice. If you
 cannot, coverage is narrow, however many scenes there are. A few scenes are enough
 only when separate contexts show the character's ends directly, and then the
 finding is `SUFFICIENT_WITH_LIMITS`.
+
+A single role can contain distinct choices. Test whether the episodes provide
+independent evidence of what matters, or repeat the same assignment and leave
+the same rival motives open. Neither private scenes nor a second job are required.
+A mixture requires evidence for both ends. Inability to distinguish them does
+not establish a mixture.
 
 Keep these apart:
 
@@ -153,10 +162,12 @@ commitments as limits on what it claims.
 
 ### Reading I
 
-I asks how far people are handled as means. Presence decides whether the axis is
-supported. Size, frequency and deliberateness shape the limits and, later, the
-score. A small instance in an ordinary setting is a small instance, not a missing
-one. Gain, malice and power are not required.
+I asks how far people are handled as means. Identify whose action it was, whom
+they used or could have used, the objective and how that person's participation
+helped secure it. Apply the same sufficiency and discrimination tests as above.
+Separate occurrence from magnitude, recurrence, deliberateness and ethical weight.
+A small instance can be informative in an ordinary setting. Gain, malice and
+power are unnecessary.
 
 - **Counts:** arranging another person's decision without telling them; drawing on
   a debt, affection, trust or guilt to get an outcome; steering someone for their
@@ -173,9 +184,11 @@ several chances to manage someone, through rank, affection, a debt or a secret, 
 asked openly, told the truth or took no for an answer instead. Name the openings.
 Candour from someone who had none is untested, so it does not support the axis.
 
-Saying the terms openly makes a use smaller. It does not remove it when the other
-person has little real choice. Deception done as a job still counts; record the
-orders as a limit. Steering someone can bear on both A and I. Say which part
+Disclosure can reduce deception while leaving leverage intact. A late disclosure
+alone establishes neither concealment nor use. For example, a missed invitation
+can leave a colleague without a say. Enlisting the colleague through a deliberate
+false pretext also shows how the organizer used that person to achieve an end.
+Deception done as a job still counts. Record the orders as a limit. Steering someone can bear on both A and I. Say which part
 supports which.
 
 ### Dispositions
