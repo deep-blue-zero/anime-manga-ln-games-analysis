@@ -3900,50 +3900,52 @@ The nominal end of the last range is the start of E352. Its last full block ends
 
 ## S3E07 voice updates -- rival-boundary huffs, private-interest breakthrough, and communication language
 
+**S3E07 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E07_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e07-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e07-musical-dramaturgy). A spoken response to singing can matter as much as an offer to sing.
+
 ### Wien Margarete
 
-#### S3E07 definitive `フン！` #1 -- rival-distance restoration after Shanghai
+#### S3E07 `フン！` #1 · With two people pressing in
 
 - **Time:** ~01:15.
 - **Japanese:** explicitly speaker-labeled `（マルガレーテ）フン！`, followed by `なれなれしくしないで！`.
 - **English comparison:** isolated `Hmph!`.
-- **Function:** anti-chumminess boundary restoration after the Shanghai joint live; pride-protective reassertion of rival distance.
+- **Function.** Immediate withdrawal from physical familiarity. An effort to assert the goal of defeating Liella! follows after leaving. Keep the short response and that declaration distinct.
 
-#### S3E07 definitive `フン！` #2 -- pride-sealed acknowledgment of being accurately known
+#### S3E07 `フン！` #2 · An anticipated answer
 
-- **Time:** ~11:40.
-- **Context:** Wien begins to state her purpose; Kanon accurately completes it as defeating Liella! and winning Love Live!.
+- **Time.** E223 begins at 700.87. Listen near 702.5, following the gap after Kanon’s question.
+- **Context.** Wien starts to give her purpose. Kanon anticipates defeating Liella! and winning Love Live! Her tag question invites confirmation.
 - **Japanese:** isolated `フン！`.
 - **English comparison:** isolated `Hmph!`.
-- **Function:** acknowledgment without explicit warm confirmation; being accurately known is accepted under pride cover.
+- **Function.** She offers no correction. The clipped answer can resist being spoken for as readily as it can disguise pleasure in being known. She stops Kanon leaving a moment later.
 
-#### S3E07 definitive `フン！` #3 -- reluctant intimacy concession
+#### S3E07 `フン！` #3 · A qualified yes
 
 - **Time:** ~12:19.
 - **Japanese:** `フン！ 別にいいけど！`
 - **English comparison:** isolated `Hmph.` followed by acceptance.
-- **Function:** accepts Kanon's three-person sleepover/talk while protecting against the appearance of eager intimacy.
+- **Function.** A short attack and a markedly louder concession after the proposal to talk among awkward companions. She accepts and keeps some distance at once.
 
-#### S3E07 definitive `フン！` #4 -- competitive-memory face regulation
+#### S3E07 `フン！` #4 · After the result is named
 
 - **Time:** ~18:08.
 - **Context:** Kanon recalls their prior Tokyo competition and Liella! advancing.
 - **Japanese:** `フン！` followed by a brief laugh-like textual marker.
 - **English comparison:** isolated `Hmph.`.
-- **Function:** pride-regulated response to a shared history containing competitive loss.
+- **Function.** Kanon says `私たち` of Liella! as she recalls advancing. A quick response, probably Wien’s, then a small laugh, likely Kanon’s (E351–352). The recollection invites a competitive reading. Keep the laugh distinct.
 
-#### Strict longitudinal huff rule through S3E07
+#### Comparable written responses through S3E07
 
-- S2E11: **2** definitive.
-- S3E02: **1** definitive.
+- S2E11 E107,234,322. Three in the current written set.
+- S3E02 E31. One. Keep longer and disputed forms separate.
 - S3E03: **0**.
 - S3E04: **0**.
-- S3E05: **2** definitive.
-- S3E06: **2** definitive + **1** separately retained high-confidence attributed candidate.
-- S3E07: **4** definitive.
-- **Strict definitive total: 11**, plus the one separately tracked S3E06 candidate.
+- S3E05 E86,336. Two.
+- S3E06 E67,206,209. Three written. Keep E67 probable and the mixed cue at E206 distinct.
+- S3E07 E21,223,238,352. Four written, only E21 naming the speaker in the cue itself.
+- **Comparison.** Thirteen written cases here. The old total of eleven used a different inherited count. This is no tally of identical noises or equally explicit attributions.
 
-The function set now includes grudging engagement, defensive dismissal, rule-trapped objection, status repair, skeptical disagreement, reluctant-investment rationalization, inconsistency face sealing, rival-distance restoration after closeness, reluctant intimacy acceptance, acknowledgment of being accurately known, and regulation around remembered competitive loss. The marker remains **context-conditioned pride/face regulation**, never mandatory sentence punctuation.
+Read what happens on either side. A recoil from public familiarity, a pause after being anticipated, acceptance of an invitation and a reminder of a defeat allow different responses. Pride can matter in all four without settling any one of them.
 
 ### Onitsuka Tomari
 
@@ -3954,17 +3956,17 @@ The function set now includes grudging engagement, defensive dismissal, rule-tra
 - `今 なれ合って ひとつになることを 私はベストだとは思いません。`
 - Model implication: formal analytic grammar remains available even in emotionally loaded sibling/group questions.
 
-#### Private-interest affective breakthrough
+#### Different responses to surprise and challenge
 
-- Sweets: `大好きです。` immediately paired with physique-maintenance self-regulation.
-- Jellyfish: after a minimizing comment, strongly counters `そんなことはありません！` and describes them as uniquely cute/soothing; says she watches them every night before sleep.
-- Missing volume: rapid `７巻がない！` and immediate bookstore solution.
-- **Voice rule:** do not simulate Tomari as uniformly flat/formal. Low-threat person-specific interests can unlock emphatic, fast, openly affective language.
+- Sweets. Prompt `大好きです` with sugar and surprise intervening before the explanation about self-restraint (E312–316). Compare the tiny `おいも` before a formal question about the business of the evening (E287–288).
+- Jellyfish. Wien’s unflattering question gets a sharp retort after a hushed answer. The level difference over E321 and E323 is about 14 dB in the mix (DJ). Tomari can increase the force of a correction without becoming less formally polite (E320–327).
+- Volume seven. Tomari’s breathy repetitions become an outright cry. Kanon picks up the syllable in a questioning echo over the panting at E260. Polite disbelief and a purchase proposal follow. Wien’s book supplies a visual answer (E259–270, F744).
+- **Voice rule.** A sudden break in phrasing need not last. The level tone of a direct answer and the heightened precision of a correction are equally available.
 
-#### Relational softening without register collapse
+#### Soft address, formal assent
 
 - Kanon says knowing Tomari herself is important and wants to know her better; Tomari's compact `先輩…` marks reception without requiring a full warmth conversion.
-- Final full-force agreement returns to characteristic concise `アグリーです。`
+- The terse `アグリーです` serves the challenge and the private proposal. Compare the negative with the same stem at recruitment and over costumes (E169,280,378,397). Kanon says she likes the idea in E405. At E406 Tomari’s relief is quieter than Kanon’s renewed endorsement. Tomari takes up Wien’s formulation about winning, right through `そして` (E410).
 
 ### Shibuya Kanon
 
@@ -3973,7 +3975,7 @@ The function set now includes grudging engagement, defensive dismissal, rule-tra
 - Explicitly distinguishes sleepover communication from a merger pitch: `違うよ。`
 - `二人のこと もっと知りたくなって。`
 - When Tomari tries to dismiss her own personal material as irrelevant, Kanon answers `そんなことないよ。 すっごく大事！`.
-- **Voice rule:** team-governance speech can move from functional rationale into explicit curiosity about the person, not just their utility to performance.
+- **Voice rule.** She puts curiosity first, borrows the tone of a lecturer to defend the use of talk, quotes herself and returns to a direct statement of interest in Tomari (E293–306,330–331).
 
 #### Motive-synthesis mode
 
@@ -3986,22 +3988,35 @@ The function set now includes grudging engagement, defensive dismissal, rule-tra
 - `今は 急がず焦らず` and `あの二人の気持ちも 大事にしていこ？` preserve patient governance language after the eleven-person wish appears.
 - This is useful counterevidence against a voice model that makes post-S3E06 Chisato automatically push immediate integration.
 
+### Reaching a room
+
+- **Keke and Mei.** After the initial strike Keke doubles the rhythm with her voice and gives it a high finish. Keep the little reactions with Ren and Mei at E58 and E65 less certain than Keke’s rule in E66. She comments on the response itself. Mei offers a burst of delight at just the right time. Her much more level plea at the shrine keeps its force without the burst (E56–66,186–188).
+- **Kinako and Shiki.** Kinako can call for a cheer before counting the room. Her emphatic calls for a title and a repeat get a short “Me too” from Shiki (E78). After the count Shiki’s `来れば？` makes an assumption audible. Shiki’s clipped instructions to the messenger give way to an account of shared enjoyment. Kinako gives her own question an exit with `なんて`. Mei carries the argument from nine to eleven with added emphasis on the repeated intensifier (E133–143,161–168).
+- **Natsumi.** The edit gets an uninhibited cry. Ren can name a last chance. Natsumi explains her calm at the laptop with a characteristic `ですの`. Listen to how little voice is left for that ending after the grand pitch and the clatter. In the rain we hear her thank her sister for loving her smile, without the answering voice from S3E04. At the closed door she lets a quiet `そう` suffice (E63,73–76,156–159,173–178,208–210).
+- **Kanon.** Physical strain becomes a high victory call, confidence and a rapid protest about the job (E195–200). At the shrine an ominous announcement gets a rising protest of fear. Reassurance alone merits a question. She approves, hears Tomari’s relief and bursts into agreement again (E400–407).
+- **Chisato.** Two short answers, the second catching slightly, at the desk. Her firm call to practice follows an interval of waiting on the roof. The next reply at the desk is in company with Kanon (E107,110,246–249,381). The wish at E246 is heard. Kinako and Natsumi are possibilities. No individual attribution taken forward.
+- **Two hosts.** At the door hear Kanon give the invitation and Wien the shorter apology while Kanon is still smiling (E252). At the shelves in E219,226 compare Wien’s `千砂都先輩` with bare `かのん`. Familiarity can coexist with pointed questions.
+- **Two messages.** Shiki reports Chisato’s news and reads Sumire’s instructions aloud, contracting the written `行ったのなら` before the catchphrase (F358,362, E119–122). She can direct the messenger more easily than the pair she hopes to recruit.
+- **An unfinished turn.** At E169 Wien gets as far as `それは`. A space, then Tomari’s refusal. Natsumi answers softly with her sister’s name. Left to give her own answer Wien catches on the first person and drives through to Liella! as enemy. When Tomari offers time to reconsider it is Wien who returns the question and supplies the last clipped enemy line. Compare Tomari on her sister and Wien’s shorter statement about winning (E169–170,182–185,191–194,367–370).
+- **Cooling.** Wien’s surprised question about home takoyaki and her bright reply to the potato call frame an experiment with heat. Tomari blows and sips first. The repeated blowing across Kanon’s voice goes with Wien, mug still up (F769). She can protest the heat twice and sound delighted the second time (E273–275,283–290,307–310,317,333–334). No separate assignment of every breath.
+- **Who finishes?** At 1239.2 a small response probably from Wien can acknowledge a hearing. Nothing here tells us whether she thought the same thing at the outset. Her tentative `お人よし` later meets Tomari’s `でも` within E392. Tomari stops at `には` without giving the verb (E393). Wien makes winning her answer. The voices fall short of giving us intelligible words in either confidence. Insects are clearer in the second. At the very end Kanon calls out トマカノーテ. Wien objects. Tomari answers with `嫌いではありません`, leaving room for courtesy as well as genuine liking. A laugh and thanks from Kanon (E411–414).
+
 ### S3E07 acoustic-form note
 
-100 ms mixed-track medians:
+Mixed 100 ms medians in dBFS, FFmpeg mono fold of the complete MP3, from each O §10 left edge. See [source record](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e07-source-note) for reproduction and stereo comparison.
 
 | Block | Median dBFS | Formal use |
 |---|---:|---|
-| Wien opening introspection ~00:42-00:49 | -48.31 | notably sparse/quiet opening block |
-| greeting + huff + rival vow ~01:10-01:30 | -33.21 | return to social/competitive scene |
-| Love Live announcement + selection setup ~03:02-05:40 | -25.56 | denser institutional announcement block |
-| Liella! invitation/refusal ~07:42-10:03 | -27.81 | sustained group negotiation |
-| Kanon/Wien goal + sleepover invite ~11:26-12:23 | -33.12 | lower-density personal negotiation |
-| sleepover communication ~13:01-17:04 | -29.66 | extended domestic dialogue |
-| night walk / resolve ~17:35-21:59 | -33.38 | lower-density decision block with a transition near silence |
-| ending song ~22:16-23:28 | -18.97 | much denser/louder mixed-track endpoint |
+| Schoolyard pause 00:42.10–00:48.81 | -48.31 | Low mixed level with pauses in Wien’s thought. |
+| Greeting and vow 01:09.60–01:30.19 | -33.21 | Includes greeting, rebuke, footfalls and a raised voice. |
+| Drum to meeting 03:02.38–05:40.00 | -25.56 | Higher median than the adjacent windows shown. Includes calls, count and office speech. |
+| Invitation and responses 07:42.18–10:03.04 | -27.81 | Includes the declamation, rain and departure. |
+| Around the books 11:25.51–12:23.21 | -33.12 | Lower median than the preceding window. A markedly louder concession follows a brief reply. |
+| Visit to the café 13:01.49–17:04.37 | -29.66 | Includes greetings, the book, meal and conversation. |
+| Walk, office and later exchanges 17:34.61–21:59.02 | -33.38 | Includes a digital gap at the transition to the office. |
+| Part of the ending song 22:16.04–23:27.91 | -18.97 | High sustained mixed level within this window. |
 
-Huff-centered micro-window medians are approximately -38.96, -47.30, -40.61, and -36.59 dBFS for the four S3E07 markers respectively. These measurements support formal density/segmentation claims only; do not infer actor emotion, timbre, or intention from RMS values.
+O’s four micro-windows lack edges. Use the full Japanese intervals E21,223,238,352 for reproducible mixed comparisons at 100 ms. Medians −30.38, −49.28, −34.72 and −39.01 dBFS respectively. Adjacent sounds include other voices. No isolated loudness or emotion follows.
 
 
 ---
