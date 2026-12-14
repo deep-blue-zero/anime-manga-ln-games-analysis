@@ -8,12 +8,14 @@ Do these in order. Until the last step, the task cannot write.
 
 1. Merge the governance PR that adds this runbook, then the study PR with the pilot records.
 2. Review the pilot: the screenings, the assessments, the deferral and the reviewers' disagreements.
-3. Confirm the scheduled environment can start separate subagents. Run the task once while the phase is `PILOT`; it stays read-only and reports what it can do.
+3. Confirm the scheduled environment can start separate subagents. Run the task once while the phase is `PILOT`. It stays read-only, reports the queue, and says whether two subagents started separately.
 4. Confirm the atlas browser check is recorded in the study's validation report.
 5. In one governance PR, add an acceptance record under `governance/reports/`, set `operating_phase` to `ROUTINE`, and set `pilot_acceptance_record` to that file. Merge it yourself.
 6. Enable the scheduled task.
 
-The task runs daily in the existing cloud environment used by the reconstruction evaluator. Its tool list must include the subagent tool, `Agent`.
+The task runs every eight hours in the existing cloud environment used by the reconstruction evaluator. Its tool list must include the subagent tool, `Agent`.
+
+The repository tools need Python 3.12, because they require Unicode 15.0.0 data. The environment's default `python` was 3.13 on 2026-12-14, so the task makes its own 3.12 virtual environment at the start of each run.
 
 A read-only check on 2026-12-14 found that this environment starts separate subagent contexts, fetches full history, reads PRs through `gh api`, runs the study commands, and opens the atlas in headless Chromium. Pushing and opening a PR were not tested from it.
 
@@ -46,6 +48,7 @@ In one PR on the study branch:
 
 | Situation | What to do |
 | --- | --- |
+| A tool says it requires Unicode 15.0.0 | Run it with Python 3.12. Do not change the required version |
 | Run stopped partway | Start again. `append` ignores records already present, and the queue suppresses finished work |
 | `append` says evidence changed | Re-evaluate at current `main`. Never edit the fingerprint |
 | `validate` says published history changed | Restore the file from `origin/main`, then append a new record |
