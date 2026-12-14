@@ -23,7 +23,7 @@ Discovery rows route to candidates. Reconstruction grades may hint at evidence d
 | --- | --- | --- |
 | `maintenance/eligibility/`, `maintenance/calibration/exercises.jsonl`, `maintenance/checkpoint.json` | Append or update | Merge gate |
 | `maintenance/assessments/` | Append | Owner |
-| CSV, atlas, release metadata, `scripts/validate_scores.py` pins, study README and changelog | Only in a release of accepted assessments | Owner |
+| CSV, atlas, release metadata, `scripts/validate_scores.py` pins, study README and changelog | Only in the release that publishes its new assessments | Owner |
 | `methodology/`, `maintenance/baseline_profiles.jsonl`, `maintenance/calibration/anchor_bank.json`, generator | Never | Owner, as separate work |
 | Anything outside `studies/pactrih-ethical-topology/` | Never | — |
 
@@ -42,7 +42,7 @@ Ledgers are JSONL, one file per subject, as `<namespace>/<subject>.jsonl`. They 
 | `TRANSITION` | A lifecycle change and the records that justify it |
 | `CALIBRATION` | One blind reassessment of an anchor |
 
-Schemas are `governance/schemas/pactrih-*.schema.json`. Evidence uses the repository's restricted canonical JSON and exact-byte hashing under its own algorithm name, `PACTRIH_EVIDENCE_SET_V1`, keyed by profile. It cannot be mistaken for a reconstruction fingerprint. The CSV remains the only published numerical authority; a vector in `ASSESSMENT` is an evaluator's proposal.
+Schemas are `governance/schemas/pactrih-*.schema.json`. Evidence uses the repository's restricted canonical JSON and exact-byte hashing under its own algorithm name, `PACTRIH_EVIDENCE_SET_V1`, keyed by profile. It cannot be mistaken for a reconstruction fingerprint. The CSV remains the only published numerical authority; a vector in `ASSESSMENT` is a proposal until the owner merges its release.
 
 ## Choosing work
 
@@ -74,12 +74,13 @@ If the runtime cannot create separate contexts, the run may do discovery and cur
 
 ## Acceptance and release
 
-`governance/repository-controls/pactrih-assessment-policy.json` holds two owner decisions:
+**The owner's merge is the acceptance, and it publishes the scores.** Each PR that adds an assessment also carries its release: the `REVIEWED` transition, the new CSV row, the rebuilt atlas, and the updated metadata, pins and changelog. There is no separate approval list.
 
-- `operating_phase` starts as `PILOT`, in which unattended runs are read-only. `ROUTINE` needs an acceptance record in `governance/reports/`.
-- `accepted_assessments` lists the assessment IDs the owner accepts. Every agent acts through the owner's account, so a comment or approval cannot prove who made it. Only the owner's merge of this file counts.
+The merge gate refuses every path that can carry a score, so no agent can supply that merge. A comment or approval does not count, because every agent acts through the owner's account.
 
-After acceptance the assessor may prepare one release PR, batched about weekly. It adds the `REVIEWED` transitions, appends the exact accepted rows, regenerates the atlas, and updates metadata, pins and changelog together. Validation requires every CSV row to be a baseline row or to equal its accepted assessment. Unaffected rows stay byte-identical.
+`governance/repository-controls/pactrih-assessment-policy.json` holds the `operating_phase`. It starts as `PILOT`, in which unattended runs are read-only. `ROUTINE` needs an acceptance record in `governance/reports/`.
+
+Validation requires a new assessment to arrive with its release, each new row to equal its assessment, and every published row to stay unchanged unless a reviewed successor replaces it.
 
 A release needs a check in a real browser. jsdom and deterministic builds do not count. If the runtime has no browser, the PR says so and stays a draft.
 
@@ -93,4 +94,4 @@ Inherited v12 rows cannot be corrected by editing them, because their bytes are 
 - No commit, PR or comment when nothing changed. No force-push.
 - Stop on an ambiguous identity, a failed check, missing access or unexpected branch content, and report it. Never loosen a check to finish a run.
 
-Recurring targets are in the control file: up to five new screenings and two assessments a run, weekly calibration and weekly releases. They are ceilings on attention, not quotas.
+Recurring targets are in the control file: up to five new screenings and two assessments a run, and weekly calibration. They are ceilings on attention, not quotas.
