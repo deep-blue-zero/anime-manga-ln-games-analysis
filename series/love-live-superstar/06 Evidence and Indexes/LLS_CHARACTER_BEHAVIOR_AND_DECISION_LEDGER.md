@@ -3174,80 +3174,82 @@ Natsumi’s questions, Sumire’s direction and Keke’s pledge of effort make p
 
 ## S3E03 behavioral rules and revisions
 
+**S3E03 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E03_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e03-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e03-musical-dramaturgy). Use these identifiers with the S3E03 heading. Other episodes have some of the same numbers.
+
 ### LLS-BHV-CHISATO-S3-001 — STRENGTHEN / POST-CHAMPIONSHIP EXTENSION
 
-- **New trigger:** championship victory removes the previously dominant unmet goal.
+- **Trigger.** A championship can bring an end to a specific pursuit. Chisato fears briefly that there may be nothing else to aim for.
 - **Observed internal risk:** Chisato wonders whether any happier moment/higher goal remains.
 - **Corrective environment:** nearby Kanon/Wien/Tomari rival formation.
-- **Observed response:** converts rivalry into desire for better performance and new Liella! qualities rather than protecting championship status through avoidance.
-- **Current rule:** **goal completion + nearby credible aspirant/rival -> Chisato can reconstruct ambition around continued collective creation rather than requiring the old metric to remain unmet.**
-- **Evidence:** ~04:47–05:21.
+- **Response.** She finds a use for Keke’s alarm about the other group. Better performance, new appeal and a first appearance at center can become goals alongside another victory (E123–188).
+- **Rule.** Seeing a rival work can give Chisato another reason to want to improve, even after she has won.
+- **Evidence.** E138–188. From the challenge to rival the trio’s live to a choice about how the eight might present themselves.
 - **Confidence:** high.
 - **Revision state:** STRENGTHEN.
 
 ### LLS-BHV-CHISATO-S3-003 — Role mismatch can trigger role redesign rather than member replacement
 
-- **Trigger:** Shiki rejects a consequential center assignment because inherited center expectations conflict with her disposition and she fears collective harm.
+- **Trigger.** An invitation to try center, a trial, a refusal citing inability and later a report of firm intent. The viewer knows more of Shiki’s fears than we hear reported to the club.
 - **Perceived stakes:** Shiki's agency, new Liella!'s public identity, Chisato's own adequacy as leader.
-- **Initial response:** doubts herself (`私じゃ かのんちゃんみたいには`) and tentatively accepts replacement logic.
-- **New input:** Kanon's plurality language is visually/textually transmitted across the café threshold; group discussion clarifies that Shiki's difficulty is role-specific rather than lack of value.
-- **Observed final response:** interrupts replacement (`待って！`) and redefines center: standing out/pulling everyone alone are not necessary; many kinds of centers can exist; Shiki's `白` becomes the design premise.
-- **Counterexample:** initial nomination was somewhat forceful; autonomy sensitivity is achieved through correction rather than perfect foresight.
-- **Evidence:** ~10:25; ~11:58; ~15:37–16:33.
+- **Timing.** After withdrawal she wonders if she pushed too hard and compares herself to Kanon. After hearing Mei’s report she lets Ren proceed toward a replacement. There is a visit to the café between the two decisions. Her hand tightens during the instructions (F936).
+- **Inputs.** A phrase Chisato reworks just outside and the position of the departing members around the colored bottles. The parallel with the cups is available to the viewer. Chisato does not explain the association.
+- **Revision.** `待って！` interrupts departure. She refuses to require prominence or a power to attract, goes on to white and claims it looks brightest even among other colors. Someone still has to draw a public.
+- **Limit.** She asked a question, in public, about a person she had already selected. A second appeal carries pressure too. There is a practical alternative, but Shiki is absent when it is discussed. Shiki answers the call to practice. Later the eight perform.
+- **Evidence.** E185–197, 311–324, 368–370, 443–487, 513–517. For this and other recurring S3 labels use episode, character and number together.
 - **Confidence:** high.
 - **Revision state:** NEW / STRENGTHEN successor-leadership model.
 
 ### LLS-BHV-SHIKI-S3-001 — High-visibility role + perceived collective consequence can trigger burden-based refusal
 
-- **Trigger:** center designation, direct spotlight, comparison to prior centers.
-- **Perceived stakes:** effect on everyone and success of new Liella!'s first public presentation.
-- **Self-model:** historically low-visibility; not naturally someone who pulls everyone forward.
-- **Observed response:** `まぶ…しい…`, collapse/withdrawal, then structured explanation that center should be someone else and she would burden the group.
-- **De-escalation:** center obligations are redefined and support functions distributed across Chisato/Mei/ensemble.
-- **Outcome:** accepts and performs as center while remaining nervous immediately beforehand.
+- **Trigger.** A public invitation, the sight of Kanon and Margarete attracting listeners at practice and a direct spotlight. We see the trial. We have little on how Shiki agreed to it.
+- **Perceived stakes.** The size of the effect on everybody and the importance of the new Liella!’s first song. The group has other public appearances in its history.
+- **Self-model.** A history of passing unnoticed, modified by meeting Mei. She lacks, in her view, a power to attract that she sees in other centers.
+- **Response.** `まぶ…しい…` and a fall. A separate, apparently engineered diversion gets her out of sight. A message to Mei and a reasoned refusal follow. She wants someone else for this consequential first song.
+- **Change.** Chisato revises the requirement in the club. Mei brings an unfinished song with a title and likely lines of self-encouragement already visible (F1077) and proposes to work with her. Shiki raises a hand. Mei takes it in both hands, then opens one to receive the other hand too.
+- **Outcome.** She agrees to practice. She performs at center after admitting to severe nerves. Later, in performance, Shiki is the one to present an open palm. Mei reaches across to meet it (F1307, W75).
 - **Limitation:** does not prove global confidence or visibility preference.
-- **Evidence:** ~09:00–09:07; science-room explanation; ~19:13–19:52.
+- **Evidence.** E263–311, 371–418 in and around the bedroom, 488–517 in the lab, 559–573 backstage 604 in the number and 613–629 after the song.
 - **Confidence:** high.
 - **Revision state:** NEW.
 
 ### LLS-BHV-MEI-S3-001 — Shiki self-exclusion activates compensatory co-action
 
 - **Trigger:** Shiki claims role mismatch and collective burden.
-- **Perceived stakes:** preserving Shiki's agency while making center practically viable.
-- **Observed response:** `私が陰になってやる`; `私も一緒に引っ張ってやる`; offers to attract attention; gives Shiki unfinished song and asks to complete it together.
-- **Model rule:** **Shiki-specific self-limiting comparison -> Mei validates the difficulty and redistributes the costly function rather than simply denying Shiki's self-description.**
-- **Counterexample/limit:** generalization beyond Shiki not established.
-- **Evidence:** ~16:52–17:58; ~19:27–19:52.
+- **Stakes.** Mei is trying to make this particular center possible. There may be an interest in Shiki’s freedom to decide and a fear she will miss a chance.
+- **Response.** After two attempts to contradict her, Mei brings the unfinished song. She screens Shiki from the light. Then she offers protection and shared work, `私が陰になってやる` and `私が一緒に引っ張っていってやる`. A separate offer in the wing concerns attention.
+- **Rule.** With Shiki, Mei can go from contesting a damaging judgment to offering to share its costs. Getting to cheer for Shiki helps Mei go on too.
+- **Limit.** She wants to see Shiki out front more than anyone. Even a well-judged appeal can serve both their interests. No general response to other members established.
+- **Evidence.** E198–209, 323–329, 403–414, 492–517, 559–573.
 - **Confidence:** high.
 - **Revision state:** NEW.
 
 ### LLS-BHV-KANON-S3-003 — Membership disagreement does not automatically justify exclusion
 
-- **Trigger:** Wien says Tomari should quit if she cannot endorse Love Live! victory as group goal.
+- **Trigger.** Wien demands that Kanon convey an ultimatum about committing to victory to their absent partner.
 - **Perceived stakes:** whether a shared project requires identical motive/value structure.
-- **Observed response:** categorical `嫌だよ！`; refuses `賛同できないなら やめろ`; argues different people/colors are constitutive of collective beauty/shine.
-- **Open limit:** Tomari's repeated absence means minimum participation obligations remain unresolved.
-- **Evidence:** ~11:19–11:46.
+- **Response.** `嫌だよ！` Kanon rejects being asked to tell someone to quit. Difference makes room even for them. Later she sets the practice quarrel aside long enough to invite both others to a live.
+- **Limit.** Margarete’s account of repeated absences raises a question of minimum participation that the invitation does nothing to resolve.
+- **Evidence.** E341–361, 541–558. She has voiced confidence in the lesson, Tomari has yet to endorse it.
 - **Confidence:** high.
 - **Revision state:** NEW / STRENGTHEN pluralist-leadership model.
 
 ### LLS-BHV-WIEN-S3-005 — Rival investment can precede verbal admission
 
 - **Trigger:** Liella! public live.
-- **Observed behavior:** purchases first ticket; later complains she did not want to attend because of crowd; Tomari exposes the purchase; Wien replies `うっ うるさい！`; immediately after performance tells Kanon to practice.
-- **Model rule:** **high rival investment may be enacted first and verbally minimized/defended when exposed.**
+- **Evidence in order.** Complaint about crowds, Tomari’s report that she heard how promptly Wien bought a ticket, `うっ うるさい！` Then, after watching the show, Wien calls Kanon to practice. Compare her earlier calls to work.
+- **Rule.** Guarded investment remains credible. A rebuff when teased does not settle the truth of the report. Use this S3E03 entry for the original episode’s proposed Wien 003.
 - **Limitation:** exact mix of admiration, scouting, competitiveness, and attachment remains unstated.
-- **Evidence:** ~19:01–19:13; ~21:46–21:55.
+- **Evidence.** E29–43, 242–248, 554–558, 615–620. Early purchase possible, exact order unknown.
 - **Confidence:** high behavior / medium motive.
 - **Revision state:** NEW / STRENGTHEN guarded-receptivity pattern.
 
-### LLS-BHV-TOMARI-S3-003 — Participation remains necessity-filtered after positive exposure
+### LLS-BHV-TOMARI-S3-003 — Tomari reiterates a condition for participating
 
-- **Trigger:** routine practice request without Tomari judging attendance necessary.
-- **Observed response:** repeated absence / `必要と判断すれば`-type necessity criterion remains behaviorally active.
-- **Counterevidence:** attends Liella! live and performs sibling errand; she is not globally disengaged from people/activities.
-- **Model implication:** utility filtering remains domain-specific and should not be mistaken for absence of care.
-- **Confidence:** high.
+- **Trigger.** Repeated calls for practice and a challenge over the use of time to visit a café.
+- **Response.** `必要であれば参加する` in a reminder of what she reports having said. Margarete reports the absences. Who gets to judge necessity is still contested.
+- **Range.** Tomari asks about takeaway and attends a live with her partners. An errand for her sister is unproved. Leaving together does not show who will practice (E535–558, 615–622).
+- **Implication.** Compare the use of necessity when the forecast looks bad in S3E02. Here her commitment is under dispute. Whether she will follow the formula in every case remains open.
+- **Confidence.** High for the reported condition. No test that identifies a sufficient reason for her to attend in future.
 - **Revision state:** PRESERVE / STRENGTHEN S3E02 utility model.
 
 ### S3E03 `フン！` audit — PRESERVE baseline
@@ -3255,7 +3257,7 @@ Natsumi’s questions, Sumire’s direction and Keke’s pledge of effort make p
 - Corrected Japanese contains no explicit `フン`/`ふん`.
 - English dialogue/spoken derivatives contain no `Hmph`.
 - No new huff is promoted from irritation/flustered behavior.
-- **Revision state:** PRESERVE S2E11 + S3E02 established instances; no S3E03 addition.
+- **Revision.** Carry three explicit S2E11 instances, at E107, E234 and E322, and one at S3E02 E31. The longer S3E02 E172 ふ～ん and the two possible additional sounds by the laughter in S3E02 remain separate. No addition here.
 
 ---
 

@@ -2872,93 +2872,114 @@ At F605 a passerby appears as Natsumi cries for help. Similar braids reappear by
 
 ## S3E03 directional updates — successor leadership, distributed center, and reciprocal rivalry
 
+**S3E03 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E03_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e03-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e03-musical-dramaturgy). Distinguish the direction of an invitation from the direction in which a member gets help.
+
 ### Chisato → Shiki @ S3E03
 
-- **State:** senior operational leader -> person-specific role designer.
-- **Initial behavior:** nominates Shiki to represent new Liella!, partly before fully accounting for Shiki's aversion to visibility.
+- **Who gets a chance.** Sumire proposes Chisato for center. Chisato chooses a first turn for a second-year and asks Shiki publicly if she would try (E174–197).
+- **Risk.** A real question can carry the weight of an expectation. Chisato claims to have had Shiki in mind for some time. Mei thinks she would never have volunteered.
 - **Failure pressure:** after Shiki withdraws, Chisato worries she forced the issue and compares herself negatively with Kanon.
-- **Repair:** rejects simple replacement and redefines center so standing out/pulling everyone alone are not prerequisites.
-- **What Shiki activates in Chisato:** move from selection authority to role-plastic leadership.
+- **Repair.** She briefly accepts looking for someone else. Then she argues that neither conspicuousness nor the power to attract is a prerequisite. She calls white the color that looks brightest among others.
+- **Shiki’s effect on Chisato.** The refusal and Mei’s report get Chisato to the point of considering another candidate. She then makes a different case for her first choice.
 - **Confidence:** high.
 
 ### Shiki → Chisato @ S3E03
 
-- **State:** junior asked to embody a senior-designed succession experiment.
-- **Behavior:** initial compliance/attempt; later refusal is not rebellion against Chisato but a burden judgment about role fit and group consequence.
-- **Repair outcome:** accepts after Chisato changes the role theory and Mei supplies relational implementation.
+- **Position.** Shiki has already endorsed doing a great show before Chisato makes the nomination (E167–197).
+- **Response.** She tests Mei’s endorsement, tries standing under the light and sends Mei an apology and refusal. The bedroom explanation turns on likely harm to the others. We do not hear her give that whole account to Chisato.
+- **Return.** Shiki offers a hand. Mei cups it, opens a palm, and Shiki brings her other hand to it. She answers Chisato’s call to practice. The audience gets to hear the proposal about white in the club. Shiki is elsewhere at that point and may not know about the fallback (E419–487, 510–517).
 - **Confidence:** high.
 
 ### Mei → Shiki @ S3E03
 
-- **State:** long-standing intimate peer relation becomes explicit co-lead/support architecture.
-- **What Shiki activates:** concrete protective commitment, willingness to bear attention cost, and creative co-authorship.
-- **Behavior:** offers shade; shared pulling; attention substitution; unfinished song to complete together; pre-live reassurance without denying nervousness.
-- **Relational function:** preserves Shiki's recognizable self while making public center action possible.
+- **Interest.** Mei’s delight at the prospect of particular performances gives Shiki reason to tease her. Mei is the one who wants most to see Shiki as center, by her admission in the quieter part of the scene at the stand (E198–209, 325–329). It is unclear whether Chisato hears her.
+- **Listening.** Her immediate objections in the bedroom fail to turn Shiki. In the lab she lets in the light, stands between Shiki and the window, offers to be shade and to help lead, then sits beside Shiki with a song to finish together. A title and likely material for the refrain are already in place (F1077). We do not know whether this is the first time Shiki sees them.
+- **Exchange.** Mei admits her own nerves and the help she gets from being able to cheer for Shiki. She offers to gather attention and wants everyone to see Shiki. At the end she takes Shiki’s weight (E559–573, 625–629).
+- **Limit.** Making it possible to act as herself can include asking a great deal of Shiki. Knowing her best gives Mei a reason to try writing, no right to consent for her. The song gives no measure of how many eyes each drew.
 - **Confidence:** high.
 
 ### Shiki → Mei @ S3E03
 
 - **State:** Mei remains the person through whom being noticed first became imaginable.
-- **Behavior:** gives Mei the sustained autobiographical explanation of why center feels wrong; later points out Mei's own dislike of attention, showing reciprocal knowledge rather than one-way dependency.
-- **Outcome:** accepts co-authored/support-scaffolded center role.
+- **Before the lab.** She asks whether Mei really thinks it is all right for her to be center, later whether Mei is angry. She explains herself at length and corrects Mei more than once. The quiet partner is quite capable of pressing her case (E229–232, 372–418).
+- **Response.** Shiki raises one hand, then brings her other one to Mei’s open palm. She recognizes Mei’s own dislike of attention, and leans on her quite literally after the show. In the number the open palm is Shiki’s. Mei reaches from behind her to answer it (F1307). They can work in close contact. Final authorship shares remain unknown.
 - **Confidence:** high.
 
 ### Chisato → Kanon @ S3E03
 
 - **State:** organizationally separate but conceptually connected founding relationship.
-- **Dependence residue:** Chisato explicitly compares her own leadership unfavorably to Kanon's.
-- **Autonomy evidence:** hears/replays Kanon's `いろんな人` formulation, then transforms it into a distinct `いろんなセンター`/`白` governance solution without asking Kanon to solve Liella!'s problem.
+- **Comparison.** After trying to lead and failing to get the result she wanted, Chisato wonders whether things just do not go as well for her as they do for Kanon (E321–322).
+- **What she makes of it.** A chance to hear Kanon at work. Outside, Chisato stops at `輝ける`, leaving out the place. Later she takes `いろんな人` toward different ways of being center, then white (E368–370, 469–483).
 - **Current formulation:** Kanon remains reference/influence; Chisato increasingly converts influence into independent action.
 - **Confidence:** high.
 
 ### Kanon → Chisato / Liella! @ S3E03 — indirect conceptual route
 
 - **State:** no longer operational Liella! member in the current split, but network-level influence remains.
-- **Evidence route:** café plurality argument -> Chisato exterior shot/replayed phrase -> later center-plurality adaptation.
+- **Evidence.** Kanon argues with Margarete. The ajar door, aborted greeting, exterior reformulation in Chisato’s own voice and later declaration give her remarks a second audience. No instruction or deliberate lesson shown.
 - **Relational implication:** organizational separation is permeable to ideas without collapsing back into command hierarchy.
 - **Confidence:** high for formal transmission; medium for exact internal cognitive wording beyond what the edit shows.
 
 ### Kanon → Tomari @ S3E03
 
 - **State:** senior teammate toward skeptical/low-attendance junior.
-- **Behavior:** refuses Wien's exclusion proposal and protects Tomari's membership despite value disagreement.
+- **Behavior.** Refuses to tell Tomari to quit, later asks her to come see the performance. The customer turns out to have learned of the café’s pie without knowing this was Kanon’s home (E348–361, 525–553).
 - **Boundary:** Kanon does not yet solve minimum-participation expectations.
 - **Confidence:** high.
 
 ### Wien → Tomari @ S3E03
 
 - **State:** goal-focused teammate increasingly frustrated by repeated absence.
-- **Behavior:** interprets lack of goal alignment as grounds for exit.
-- **Conflict axis:** explicit common-goal commitment vs Tomari's necessity/utility-filtered participation.
-- **Counterforce:** Kanon's pluralist membership rule prevents immediate exclusion.
+- **Action.** When asking Kanon about Tomari, Margarete makes her teammate the topic without an honorific (冬毬は, E242). There is no witness here to using it to her face. Later she tries to recruit Kanon to deliver an ultimatum. Face to face she makes the narrower challenge that time for a visit ought to mean time to practice (E348–353, 541–546).
+- **Dispute.** Margarete wants a shared commitment to victory and practice to match it. Tomari reminds her of having spoken of participation when necessary. No agreement on who decides.
+- **Limit.** Kanon refuses the message. Tomari reminds Margarete of her terms. The three do manage to attend together.
 - **Confidence:** high.
 
 ### Wien → Liella! @ S3E03
 
 - **State:** rival relation now includes deliberate spectatorship.
-- **Behavior:** purchases first ticket; complains about crowd/claims reluctance; after live immediately directs Kanon toward practice.
-- **Relational function:** Liella!'s growth appears able to activate Wien behaviorally rather than only threaten her rank identity.
+- **Behavior.** She complains about the crowd, is teased about reported speed in buying a ticket and calls Kanon to practice after the show. She wanted practice before it too. Tomari appears to join in the applause and follows Margarete’s turn along with Kanon (E29–43, 242–248, 334–351, 554–558, 615–620).
+- **Weight.** She gives Liella! time and attention. Renewed competitive pressure fits the placement of this call without being its only possible cause.
 - **Motive caution:** admiration vs scouting vs competition mixture remains OPEN.
 - **Confidence:** high behavior / medium motive.
 
 ### Liella! → Kanon/Wien/Tomari @ S3E03
 
-- **State:** rival formation becomes explicit post-championship developmental stimulus.
-- **Chisato formulation:** their presence makes Liella! want to produce a better performance and new appeal.
-- **Meaning:** support in S3E02 develops into reciprocal competitive ecology rather than passive tolerance.
-- **Confidence:** high.
+- **Action.** Kanon invites her own partners to see the eight, producing an image of them on her phone. All three attend (E546–558).
+- **Audience.** Kanon delights in the live. Tomari appears to clap. Margarete calls Kanon to practice. The others follow her turn. No clear second look from Tomari.
+- **Meaning.** The eight now have the chance to inspire further efforts by rivals. Margarete’s call could equally renew a demand she had been making before the show.
+- **Confidence.** High for attendance and response, lower for a change in motive.
 
 ### Tomari → Natsumi @ S3E03
 
-- **State:** skeptical younger sister remains responsive to ordinary requests.
-- **Behavior:** brings back apple pie at `姉者`'s request.
-- **Implication:** utility-formal speech does not entail interpersonal indifference.
+- **Information.** Tomari has heard about this café’s apple pie from her sister.
+- **Action.** She says she came to ask about takeaway (E535–540). She could want it for herself. No request, recipient or return journey established.
+- **Limit.** Evidence of ordinary communication. Do not count a service to Natsumi as a counterexample to utility here.
 - **Caution:** do not infer that Natsumi's early departures are caused by Tomari/family issues without direct evidence.
-- **Confidence:** high action / low causal extension.
+- **Confidence.** High for reported source and visit. The disposition of the pie stays OPEN.
+
+### Kanon/Wien/Tomari → Liella! @ S3E03
+
+- **Audience.** The success the three have enjoyed threatens Keke with the loss even of a name. What looks like a threat to Keke can become a stimulus for Chisato.
+- **Effect.** Mei calls for a better live. Chisato credits the others’ presence with helping her want to create something new with her own group (E99–169). The same change in all eight cannot be assumed.
+
+### Other exchanges @ S3E03
+
+- **Chisato and Mei.** A private consultation by the stand. Mei credits the invitation with giving Shiki a chance she would never have asked for. The admission of her own interest comes softly after Chisato thanks her. How much reaches Chisato is uncertain. They part touching fingers held in two V signs and a shared call (E311–331).
+- **Kinako and Mei.** An invitation to try writing words, an offer to consult, later a question about making the music. Mei sounds readier to undertake the latter when she can connect a color with Shiki (E218–232, 483–487).
+- **Keke and Chisato.** The club member who wants to argue Shiki back into the position appeals directly to the one who chose her. She gets reluctant agreement to move on. When Shiki is called back to practice, Keke has her hands on Chisato’s shoulders (E430–448, 514–517).
+- **Kanon and Margarete.** They can dance for an incidental public and deliver a service greeting together even while fighting over who should turn up for practice. Compare their positions at work on the next visit (E242–262, 334–367, 518–535).
+- **Tomari and Margarete.** At the café the challenge is over what Tomari can make time for. At the live Tomari is the one to query what her companion claims to want. Neither provides a new test for attending practice (E541–558).
+- **Ren and Shiki.** The person managing the rehearsal orders Shiki fetched even while proposing to replace her at center (E441–456). She can keep a place open for Shiki without talking her back into this particular role. Shiki’s knowledge of those instructions is uncertain.
+- **Sumire and Chisato.** By putting Chisato’s own name forward she gets her to specify the kind of candidate she wants. Her later objection to forcing the issue and her interrupted ただ make Chisato explain how the first choice could still be made (E174–188, 436–439, 464–472).
+- **Ren and Mei.** The reply `分かった` is to an instruction to fetch Shiki. This immediate responsibility does not explain the offer to share a song when Mei visits her later (E453–456, 503–506).
+- **Sumire and Keke.** The one questions the proposed name and later the attempt to argue a member back into the role. Keke can spell out the joke at the board. She is much less sure how to answer the second objection. She tries Sumire’s own `しかたない` on Chisato (E123–129, 436–448).
+- **Natsumi watching Tomari.** The moving image of her sister, a quieter address to Chisato and the touch on her shoulders (E127–137). Admiration, worry and self-comparison are all possible. Nothing resolves their earlier family concerns.
+- **Responses in company.** Natsumi is quick to ask what is behind the drawing after Chisato’s exclamation (E302–304). She repeats the new idea for center before Sumire’s challenge, Kinako’s encouragement and Ren’s echo of white (E473–478). At the festival Kokono probably leads Yae and Nanami’s cheer (E610–611). The students who helped the other concert along are now cheering for the eight.
 
 ### S3E03 relational endpoint
 
-> **S3E03 demonstrates that succession can be relationally distributed rather than vertically inherited. Chisato does not become Kanon 2; she converts Kanon's transmitted plurality principle into an independent governance solution. Shiki does not become a conventional dominant center; Mei and the ensemble redistribute the functions that made center feel impossible. At the same time, the two Yuigaoka formations become mutually generative rivals: Liella! names the trio as a new reason to grow, while Wien's first-ticket attendance and immediate post-live practice request show behavioral investment in Liella!'s response.**
+> **Changing the invitation needs several people.** Keke resists giving up, Sumire questions forcing a choice and Ren keeps a place in practice for Shiki either way. Chisato revises what the center must bring. Shiki gets to hear a proposal for shared work from the very person she teased about enjoying the show and questioned about her sincerity. The other group sees what they make of it. Margarete calls for practice again.
 
 ---
 
