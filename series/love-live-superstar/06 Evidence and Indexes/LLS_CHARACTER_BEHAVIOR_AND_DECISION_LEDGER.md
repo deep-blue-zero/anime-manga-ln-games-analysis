@@ -3263,76 +3263,78 @@ Natsumi’s questions, Sumire’s direction and Keke’s pledge of effort make p
 
 ## S3E04 behavioral rules and revisions — protective pessimism, accepted-risk dreams, and scarce-entry rivalry
 
-### S2E05/S2E06 Natsumi money-defense model — STRENGTHEN TO DIRECT CAUSAL HISTORY
+**S3E04 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E04_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e04-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e04-musical-dramaturgy). Read these identifiers within their episode. The titles describe local possibilities.
 
-S3E04 directly shows repeated childhood aspirations, repeated failures, identity-level dream-ineligibility, and the pivot `お金なら裏切らない`. Preserve Natsumi's real commercial interest and prior exploitative-method responsibility. **Current formulation:** repeated aspiration injury can make countable money/security feel safer than goals whose failure threatens self-worth; commercial competence can therefore be both genuine and defensive.
+### S2E05/S2E06 Natsumi and money — what she can count on
+
+Natsumi ties the disappointments of childhood to doubts about her own eligibility and the decision to save (E249–258). She calls money reliable. The appeal of a measurable return is one reading. Keep both her commercial ability and her responsibility for the costs of past methods.
 
 ### LLS-BHV-NATSUMI-S3-003 — Cumulative failed aspiration can trigger global self-exclusion and safety substitution
 
-- **Trigger:** repeated high-investment aspirations fail across multiple domains.
+- **Trigger.** Repeated setbacks treated as verdicts on much larger ambitions. A fall, marked papers and even relative height can count (E218–236, F618/646).
 - **Perceived stakes:** not only one outcome but whether Natsumi is the kind of person entitled/capable to dream.
-- **Observed response:** `あれもダメ これもダメ 全部ダメ` -> `才能がない` -> `夢を追う資格も…ない` -> `夢を追うなんて 無駄` -> money/security substitution (`お金なら裏切らない`).
-- **Model rule:** **accumulated failures can be compressed into an identity/category judgment, after which measurable economic security becomes an avoidance-compatible replacement objective.**
+- **Observed response.** Three uses of ダメ, withdrawal from an offer of cake, a hand withdrawn and a change of subject at the list of numbers. Later she corrects the count of lost dreams to 全部. She moves from talent and 資格 to 無駄 and the reliability of money (E231–258).
+- **Model rule.** When she lets the failures tell her what sort of person she is, the prospect of a return she can count and trust has a strong appeal. Money is one such prospect.
 - **Limitation:** money interest remains genuine; do not classify every later commercial action as defensive symptom.
-- **Evidence:** childhood/history block ~11:45–13:29.
+- **Evidence.** E11–20, 218–264. Abandoned plans and attempted activities can both go into a total. Do not infer formal rejection from a crossed-out page.
 - **Confidence:** high.
 - **Revision state:** NEW / STRENGTHEN S2 model.
 
-### LLS-BHV-NATSUMI-S3-004 — First-person ownership can reject optimistic simplification without rejecting aspiration
+### LLS-BHV-NATSUMI-S3-004 — Interrupting a defense to tell her own history
 
-- **Trigger:** Kanon starts to use Natsumi as a counterexample to Tomari's talent objection.
-- **Observed response:** sharp `やめて！`; Natsumi explicitly concedes that she had realized none of her prior dreams before Liella!, then supplies her own current reason for aspiring.
-- **Model rule:** **when support requires falsifying or cleaning up Natsumi's failure history, she may stop the supporter and insist on autobiographical accuracy even while defending her present dream.**
-- **Evidence:** ~14:35–15:34.
-- **Confidence:** high.
+- **Trigger.** In a dispute about talent, Kanon starts to bring up the work Natsumi did with her.
+- **Observed response.** やめて interrupts. Natsumi concedes the pre-Liella! history, then explains what singing has done and what she would like to do for others.
+- **Model rule.** She may take over from a supporter when her experience becomes evidence in an argument with family. Kanon might have cited a shared success. Her unfinished sentence does not warrant a charge of falsification.
+- **Evidence.** E287–307. Interrupting the argument or averting another comparison is possible as well.
+- **Confidence.** High for the sequence, medium for the trigger.
 - **Revision state:** NEW.
 
 ### LLS-BHV-NATSUMI-S3-005 — Known risk does not automatically terminate a self-authored dream once non-instrumental value is established
 
-- **Trigger:** explicit warning that continued school-idol pursuit can cause hurt, lost time, regret, and another failed result.
-- **Observed response:** `分かってる` repeated; later thanks Tomari for caring, acknowledges possible future hurt, identifies `本当に 楽しい` smiling as a value school idols revealed, and asks Tomari to keep watching while she continues.
+- **Trigger.** A forecast of hurt if she goes on. Regret in proportion to school time lost if the project fails (E365–369).
+- **Observed response.** Two plain 分かってる. Later her acknowledgment of possible hurt answers the warning on her terms. In asking Tomari to go on watching, she claims both the relationship and a choice (E364–375, 405–421).
 - **Model rule:** **after S3E04, Natsumi can choose aspiration under acknowledged failure risk when the activity carries relational/experiential value not reducible to successful outcome.**
 - **Contrast:** earlier Natsumi treated repeated failure as evidence to stop dreaming and retreat toward money/security.
 - **Confidence:** high.
-- **Revision state:** NEW / STRENGTHEN current dream durability.
+- **Revision state.** NEW. The choice stands in the face of a warning. Survival of an actual new loss remains to be tested.
 
-### LLS-BHV-TOMARI-S3-003 — REVISE / STRENGTHEN from provisional protective hypothesis
+### LLS-BHV-TOMARI-S3-003 — STRENGTHEN the account of concern for Natsumi
 
-S3E04 supplies direct causal history. Tomari witnessed Natsumi's repeated failures and internalized Natsumi's own `夢なんかより…現実` conclusion. She explicitly says she wants to prevent Natsumi from being hurt again. **Current formulation:** Natsumi dream-risk activates a protective pessimism system in which Tomari prefers preemptive disillusionment to exposing her sister to another injury cycle.
+Tomari’s early defense of her sister includes direct reassurance. When invited to prefer reality, she takes the reasoning one step farther, to whether to have a dream. Now she names injury as something she wants to spare Natsumi. When a particular venture seems bound to hurt her sister, opposition can itself be protective. She also passes the notebook on according to Kinako. The damaged paper appears to have been mended (F984). We do not see who did the work. Passing the book on could enlist help in discouraging Natsumi, ask for another judgment or have another purpose (E14–20, 237–264, 323–328, 354–358).
 
 ### LLS-BHV-TOMARI-S3-004 — High-stakes value uncertainty can trigger direct-system evidence gathering
 
-- **Trigger:** Tomari considers school-idol value consequential to Natsumi but does not accept secondhand claims.
+- **Trigger.** When deciding what to make of school idols, Tomari considers direct acquaintance worthwhile.
 - **Observed response:** joins the club and later states she did so to learn directly what school idols are; practice remains necessity-filtered.
 - **Model rule:** **skepticism can produce firsthand participation/investigation rather than passive distance.**
-- **Limitation:** participation does not imply value agreement.
-- **Evidence:** ~05:17–06:30; ~15:45–15:54.
+- **Limit.** Neither distrust of all reports nor a single reason for joining follows. She takes directions from Kanon and Margarete on practical grounds (E100–122).
+- **Evidence.** E100–122 for practice, E308–311 for her renewed account of joining. Compare S3E02 E304–311 and the contested necessity in S3E03.
 - **Confidence:** high.
-- **Revision state:** NEW / STRENGTHEN epistemic-utility model.
+- **Revision state.** STRENGTHEN. The rationale for direct inquiry precedes this occasion.
 
 ### LLS-BHV-TOMARI-S3-005 — Long-horizon attachment can justify preemptive opposition in Tomari's model
 
-- **Trigger:** Natsumi chooses a dream Tomari predicts will fail/hurt her.
+- **Trigger.** Natsumi describes the future she wants, which Tomari predicts she cannot attain (E296–315).
 - **Perceived stakes:** future emotional injury after temporary school-idol relationships may end.
-- **Observed response:** declares dream infeasible; distinguishes teammates' possible temporary relation from her own lifelong witness; `もう…傷ついてほしくない`.
-- **Model rule:** **the stronger Tomari perceives her long-term responsibility for Natsumi, the more willing she may be to oppose Natsumi's present preference in the name of injury prevention.**
+- **Observed response.** Predicts failure despite effort. Her hand closes by her side, her voice catches and two drops fly behind her on turning (F886, F901–902). She ties concern to her own continuing witness and wants to prevent renewed injury. The later recollection adds a warning about time lost if they fail (E323–328, 365–369).
+- **Model rule.** Long responsibility can be a reason to oppose an immediate choice. A possible end to club friendships sharpens the concern. There is no series of comparable tests of its strength.
 - **Counterpressure:** Natsumi ultimately asks Tomari to preserve the witness relationship without taking ownership of the risk decision.
 - **Confidence:** high.
 - **Revision state:** NEW.
 
-### LLS-BHV-TOMARI-S3-006 — Interpersonal correction can change delivery without changing conclusion
+### LLS-BHV-TOMARI-S3-006 — A rebuke can elicit an apology without a retraction
 
-- **Trigger:** peers/Kanon identify Tomari's prediction as excessively harsh.
+- **Trigger.** Kinako and a rougher voice protest the dismissal before the forecast is spoken. Mei’s outburst follows the forecast. Kanon tells Tomari she has gone too far (E313–317).
 - **Observed response:** `…すみません`; she does not retract the underlying failure prediction.
-- **Model rule:** **Tomari can acknowledge a social-boundary violation while retaining the analytic judgment that produced it.**
+- **Model rule.** She can answer a personal rebuke with an apology and go on to press the cost of failure. What she thinks required an apology is less certain (E317–322).
 - **Confidence:** high locally.
 - **Revision state:** NEW / OPEN recurrence.
 
 ### LLS-BHV-KANON-S3-005 — Generative rivalry remains possible under a genuinely scarce institutional slot
 
 - **Trigger:** one-school/one-group Love Live! rule makes Kanon's group and Liella! formal competitors.
-- **Observed response:** Kanon continues praising Liella!, denies that collaboration with Wien was secretly only for Liella!, and states `足を引っ張り合う` is not the desired relation; wants mutual elevation toward better live/song/memory.
-- **Model rule:** **formal competition does not require Kanon to devalue or sabotage a rival; she can interpret rival excellence as developmental input even when access is zero-sum.**
+- **Observed response.** Kanon enjoys watching the eight again, defends her wish to make something with her partners and applies 本気 to song and live. She concedes the rule without making winning the measure of that seriousness (E81–99).
+- **Model rule.** Kanon can treat excellence in the other group as a reason for work on both sides, even when only one will get in. The risk she names is of holding each other back.
 - **Limitation:** actual selection outcome has not yet tested this under final loss/win consequence.
 - **Confidence:** high.
 - **Revision state:** STRENGTHEN S3 rivalry model.
@@ -3340,37 +3342,37 @@ S3E04 supplies direct causal history. Tomari witnessed Natsumi's repeated failur
 ### LLS-BHV-KANON-S3-006 — Relevant first-person authority can displace Kanon's general synthesis
 
 - **Trigger:** Kanon offers a broad pro-dream principle in a conflict grounded in another character's long failure history.
-- **Observed response/environment:** Tomari challenges talent/survivorship assumptions; Natsumi interrupts `やめて！` and supplies the first-person history; second-years complete the reframing.
-- **Model implication:** **Kanon can remain supportive without being the decisive interpreter; in mature network conditions, character-local evidence can appropriately supersede her generalized synthesis.**
+- **Observed response.** A talent objection, an interrupted appeal to Natsumi, a later lean toward the younger group checked by Keke. Chisato dips and turns her head without joining in. A signal to Kanon is possible. Other members help create the room in which personal knowledge counts (E273–307, 378–399).
+- **Implication.** She can remain influential while others have an answer drawn from their own experience. Do not make this entirely a choice by Kanon.
 - **Confidence:** high episode-locally.
 - **Revision state:** NEW / STRENGTHEN decentralization.
 
 ### LLS-BHV-SHIKI-S3-001 — STRENGTHEN / NARROW TO CONFIGURATION-SPECIFIC CENTER CAPACITY
 
-S3E04 makes Shiki conspicuously popular after the successful center live. She responds by moving away from the attention rather than embracing visibility. **Current formulation:** a redesigned/scaffolded center configuration can enable high-visibility performance without changing Shiki's baseline preference against personal conspicuousness.
+Her account gives weight to being wanted and to a part she can perform as herself. When the others hear about interest in a photo session, the picture finds her looking up and naming a stag beetle. Avoidance is possible. A deliberate exit is unproved. Keep the successful center arrangement specific to its conditions. The locator and the peculiar shape on Natsumi’s device give the insect another possible context (E1–10, 56–64, 154–159, 196–204).
 
-### LLS-BHV-LIELLA-S3-002 — Junior succession desire can remain active under acknowledged inferiority
+### LLS-BHV-LIELLA-S3-002 — The wish to carry on can survive serious doubts about winning
 
 - **Trigger:** second-years confront the prospect of carrying Liella! after seniors and the possibility that their own strength may be insufficient.
-- **Observed response:** explicitly admit they do not see themselves above seniors / victory feels like `夢のまた…夢`, yet preserve the shared successor aspiration and reinterpret Natsumi's many failures as admirable attempts.
-- **Model rule:** **low comparative confidence does not necessarily cause successor self-removal once cohort responsibility is self-authored.**
+- **Observed response.** Three voices extend one another’s doubts. Kinako can be the last to name the distance from victory and the first to insist on the value of the attempts. Mei offers a comparison at her own expense. Shiki can supply both the cost and a new figure for it (E359–363, 378–397).
+- **Model rule.** Knowing how far away victory is need not stop the girls who want to carry the group forward. One of them can even find something to admire in a long record of defeat.
 - **Confidence:** high.
 - **Revision state:** NEW / STRENGTHEN S2E12-S3E03 continuity model.
 
-### LLS-BHV-WIEN-S3-006 — Personally owned dream threat activates stubborn persistence language
+### LLS-BHV-WIEN-S3-006 — Asked about discouragement, she answers for herself
 
-- **Trigger:** asked whether pursuing dreams is meaningless / whether Natsumi should give up.
+- **Trigger.** Asked in the middle of her own complaint about Kanon what she thinks about pursuing dreams. The likeliest questioner is Chisato (E339–350).
 - **Observed response:** `私だったら 誰がなんと言おうと諦めないわ`.
 - **Model implication:** Wien's proof/rank system includes a self-authorship/persistence rule, not only external ranking sensitivity.
 - **Confidence:** high locally.
 - **Revision state:** NEW / STRENGTHEN plural-value model.
 
-### S3E04 `フン！` audit — PRESERVE baseline
+### S3E04 `フン！` audit — No new occurrence here, earlier subtotal revised
 
 - Corrected Japanese contains no Wien `フン` / `ふん`.
 - Natsumi's `ふんぬ… うぬぬぬぬ〜！` is speaker-distinct physical/comic exertion and is excluded.
-- English dialogue/spoken derivatives contain no `Hmph`.
-- **Revision state:** PRESERVE S2E11 + S3E02 established instances; no S3E04 addition.
+- No Hmph in the English derivatives. Check also the Japanese grumble at E82 and the curt answers at E99 and E166. No secure increment to the count.
+- **Revision state.** REVISE the inherited subtotal. Three written instances in S2E11 (E107, E234, E322), one in S3E02 (E31). PRESERVE no addition here.
 
 
 ---
