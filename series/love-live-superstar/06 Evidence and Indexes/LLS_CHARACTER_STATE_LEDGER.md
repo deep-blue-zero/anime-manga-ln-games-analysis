@@ -2782,36 +2782,38 @@ Keke asks her to act again as the obstacle she once resented. Ren sees no reason
 
 ## S3E05 boundary — bounded present dreams, fair rivalry, and Shanghai family intervention
 
+**S3E05 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E05_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e05-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e05-musical-dramaturgy). Three clocks matter here. Chisato says the survey is due at the start of next week. The plane leaves in five days when they discuss tickets. On the boat the festival is two days away.
+
 ### Tang Keke @ S3E05
 
-- **Current stated dream:** `可可の夢は 高校３年間を / 精いっぱい スクールアイドルとして過ごすことです` — Keke explicitly defines the dream as the three high-school years lived fully as a school idol.
+- Keke’s dream at E118–119 is `可可の夢は 高校３年間を スクールアイドルとしてやりきることデス`. She wants to see the whole period through. It is a project with work left in it.
 - **Temporal value orientation:** `今を一番大事にしたい` / `今のために 生きてるんデス`; present experience is consciously prioritized rather than treated as an accidental default.
 - **Future-awareness:** knows future planning matters and says she has not neglected study; this is not generalized irresponsibility.
-- **Post-graduation self-state:** explicitly unresolved. Parents suggest returning home and attending her father's alma mater in Beijing; older sister Mengmeng advises continuing beloved singing / doing what Keke wants. Keke answers both possibilities with `正直 分かりません`.
-- **Avoidance state:** `スクールアイドル活動以外 考えられない` and `考えたくないって思ってしまう`; she can recognize that avoidance is occurring even while continuing it.
+- Her parents have suggested a return home and study at her father’s alma mater in Beijing. When Kanon asks if she dislikes that, Keke hesitates and brings up her sister. Only after reporting her encouragement to keep singing and doing what she wants does Keke answer a second question with `正直 分かりません` (E140–159). No requirement to choose between the two is stated.
+- She catches herself in the move from being unable to think beyond school idols to finding she does not want to. She also knows she cannot leave everything undecided. The reminder about being third-years includes her listener.
 - **Family stake:** anticipates that telling her parents she has not thought about her future would disappoint them. Direct parental coercion/threat is **not established** in S3E05.
-- **Trusted disclosure:** chooses Kanon as the person to whom she can state the unresolved future and family alternatives without producing a final answer.
-- **Shanghai endpoint:** appears safe and performs a Chinese-language solo; sister's later `可可ちゃんを 助けて！` makes some further Keke problem explicit without identifying its nature.
-- **Current future decision:** **OPEN**. No Beijing-university, professional-singing, Japan-residency, or other post-graduation route is authored by Keke at this boundary.
-- **Transition:** **REVISE / EXPAND** senior-future model: Keke has authored the present school-idol identity with high precision but has not yet authored the post-present self.
+- Kanon goes to her. Keke is willing to discuss what she thinks she can’t tell her parents. There are other people on this walkway, including Sumire within sight at the end.
+- Kanon addresses Keke by name during her Shanghai solo. They embrace and Keke reassures her. She objects to the elaborate welcome and credits her sister with the tour. We get her part in the act and no answer from her to the request for help.
+- **OPEN** on where to live, whether to study at the proposed university or elsewhere, and whether to keep singing in any particular capacity.
+- **REVISE** the time horizon of the dream. Precision about what she wants to finish goes with difficulty naming what she might begin.
 - **Confidence:** high.
 
 ### Shibuya Kanon @ S3E05
 
 - **Vienna state:** Wien refers to study at Vienna National Music School as `決まってることでしょ`; Kanon does not rescind the route but says her head/feelings have not caught up with graduation. **STRENGTHEN expected route continuity; actual enactment remains OPEN.**
-- **Keke-facing role:** permission-based listener rather than decision maker (`聞いてるよ / 言える範囲でかまわないから`). Separates parents' Beijing suggestion, sister's singing suggestion, and Keke's own preference through questions rather than prescribing an answer.
+- She lets Keke speak within limits. She also supplies a possible reading of her impasse, praises the first proposal and asks twice about dislike. Her later food reports avoid pressing into family matters. When Chisato asks she names the subject of their talk.
 - **Rivalry state:** keeps the groups organizationally separate while defining them as rivals who should elevate one another rather than enemies.
-- **Fairness norm under scarcity:** explicitly rejects gaining Love Live! advantage by widening the gap while Liella! is impaired by Keke's unrelated problem; wants both sides capable of their `最高のライブ` when they compete.
-- **Network-level role:** still articulates portable values, but cannot solve Keke's future identity; the episode's next intervention originates from Mengmeng/family and collective travel rather than Kanon synthesis.
-- **Transition:** **STRENGTHEN** fair-rivalry ethics and conceptual decentering simultaneously.
+- Kanon says a win from pulling ahead while the other side is in trouble would give her no pleasure. Both at their best is what she wants. Trouble is suspected. Its effect on performance is unknown.
+- She can leave a future open with Keke, take the initiative in getting everyone to Shanghai and resist going straight to her door. Others can still call her pushy.
+- **STRENGTHEN** the distinction between letting another person decide and deciding how the friends will help.
 - **Confidence:** high.
 
 ### Wien Margarete @ S3E05
 
 - **Competition state:** actively polices organizational boundaries and reminds Kanon she is not currently a Liella! member; sees time/help allocation through real competitive opportunity cost.
 - **Response to Kanon's fairness norm:** calls Kanon excessively `お人よし`; does not verbally endorse the ethic.
-- **Behavioral counterpoint:** nonetheless travels to Shanghai and participates in the support/search action rather than treating Liella!'s difficulty as advantage to exploit.
-- **Voice evidence:** two new explicit `フン！` instances: competence/status face repair after academic comparison; skeptical dismissal of Kanon's reciprocity ethic.
+- She goes, reminds the travelers of the purpose, calls for Keke in the lane and stays with her own two teammates on the search. The cost she identifies has no measured result here.
+- A named 90 against Tomari’s 100 (F219,225) makes her denial of effort much funnier. Even their answers to (3) differ. No class letter on that evidence. Hear two short `フン！` markers under different pressure. The first follows the face-saving exchange. The second leads into a rebuke to Kanon.
 - **Autobiographical addition:** says she has traveled to many countries since childhood.
 - **Tomari relation:** accepts Tomari's request to tell her about other countries in the future; teammate relation gains ordinary social content beyond performance logistics.
 - **Transition:** **STRENGTHEN** plural model: competitive boundary/face sensitivity and cooperative behavior can coexist without ideological agreement.
@@ -2820,9 +2822,9 @@ Keke asks her to act again as the obstacle she once resented. Ren sees no reason
 ### Onitsuka Tomari @ S3E05
 
 - **Love Live! value/goal judgment:** still states she has no reason to commit to the objective of entering Love Live!. **No explicit value conversion.**
-- **Practice state:** now attends summer practice seriously rather than only when a narrow immediate task demands it.
-- **Reason for increased participation:** `姉者の気持ちを確かめるには / 私も 本気で挑むしかない` — understanding Natsumi's felt experience requires Tomari to undertake the activity seriously herself.
-- **Epistemic state:** firsthand embodiment has become necessary evidence. Skepticism therefore produces deeper participation rather than withdrawal.
+- Kanon notices attendance even in summer. Tomari reports no reason to miss practice (E207–210). She is equally capable of endorsing a plan to get out of the heat.
+- **Reason to try seriously.** She must give the attempt her full effort to know what her sister feels. Neither statement measures how hard she practiced before.
+- She can also make a plan with a teammate for the pleasure of finding out about other countries (E570–575). The invitation to talk is hers. What she wants to do with her own future remains open.
 - **Sibling protection:** S3E04 long-horizon care remains current, but S3E05 does not present a new Natsumi/Tomari conflict that proves whether protection has ceased functioning as veto.
 - **Wien relation:** asks to hear about Wien's international experiences later and says she looks forward to it.
 - **Transition:** **STRENGTHEN embodied evidence-gathering; PRESERVE participation ≠ value agreement; OPEN care-without-veto durability.**
@@ -2830,10 +2832,10 @@ Keke asks her to act again as the obstacle she once resented. Ren sees no reason
 
 ### Tang Mengmeng @ S3E05 — first direct model
 
-- **Identity:** Keke's older sister, introduced directly as Tang Mengmeng.
-- **Keke-reported value orientation:** Keke describes her as the person who supports her school-idol activity most strongly; Mengmeng advises her to continue singing and continue what she wants to do.
-- **Enacted intervention style:** secretly distributes international tickets, constructs a mystery-tour route, withholds her identity, facilitates a surprise Keke performance encounter, then asks the group to enter a Shanghai school-idol festival.
-- **Social capacity:** high transnational/logistical coordination and confidence handling a large peer group.
+- Keke’s older sister Tang Mengmeng, introduced as 唐 萌萌 at E638, the given name read モンモン at E637 and in her introduction.
+- In Keke’s account the strongest supporter of her school-idol activity uses `べき` twice, about continuing the singing she likes and continuing to do what she wants (E149–156).
+- Already busy on her phone before she shows her face, the guide admits sending the pictures. Keke says her sister sent the letters without telling her. The two take part in the welcome and differ on how elaborate it needed to be. Her ability to arrange this gives her no established mandate to act for Keke. Mengmeng addresses Liella! in mixed company, then asks for participation in a festival in two days and for help.
+- She can address the travelers by number and Kanon by name, satisfy a question about location spectacularly and still owe the company an answer about purpose.
 - **Affective/social presentation:** Keke describes her as kind but somewhat prank-loving.
 - **Endpoint request:** `お願い。可可ちゃんを 助けて！`
 - **Unresolved:** exact problem Mengmeng wants solved; whether Keke requested/approves the intervention; whether secrecy/theatrical control is a stable trait or episode-specific tactic.
@@ -2842,33 +2844,46 @@ Keke asks her to act again as the obstacle she once resented. Ren sees no reason
 
 ### Onitsuka Natsumi @ S3E05
 
-- **Accepted-risk dream:** S3E04 state is not contradicted or directly failure-tested; **PRESERVE**.
-- **Relational behavior:** joins the Shanghai trip/search motivated by Keke's possible trouble.
-- **Commercial/media reflex:** quickly identifies Shanghai as fresh video material and anticipates virality around food/content (`バズりますの～！`).
+- Natsumi now tells it as a pledge to Tomari. She aims for the day she can smile better than money could make her smile (E18–21). No new test under failure.
+- She joins the search, talks vacation, offers Ren a theory of a good video, loses some of the air of luxury by the pool and is the one who first alerts the others to the spectacle at the river.
+- Even before her forecast of a hit is complete the friends are back in street clothes. Three answer the dumpling pitch in costume. That collaboration is a projection.
 - **Norm state:** no direct prohibited-posting violation is established in S3E05; spontaneous independent media-ethics internalization therefore remains **OPEN**, not disproved.
-- **Current model:** relational/school-idol value and genuine media/commercial motivation continue to coexist.
+- She is interested in a good audience for Liella!, a hit for herself and, quite explicitly, something to eat. No financial result here.
 - **Confidence:** high.
 
 ### Shiki / second-year cohort @ S3E05
 
 - **S3E04 succession dream:** **PRESERVE**; no major new governance/planning artifact is established here.
-- **Shiki center role:** no new consequential center assignment or visibility-burden test; S3E03/S3E04 role-plastic model remains current but broader generalization stays **OPEN**.
+- **PRESERVE** Shiki’s earlier achievement at center. A report that her equipment is out of range here, the quiet mention of a dish, praise for Mei with a phone up and a short charge of deception before Mei’s much rougher response extend her social range. None tests carrying another number.
 - **Confidence:** high for non-transition.
+
+### Sumire, Chisato and Ren @ S3E05
+
+- Sumire sees the two seniors together, brushes off a question and later raises career plans herself (F370–376, E286). She can be the first to say rescue and still make an outing a public display. Her concern remains acute enough for a terrible guess on deck. At E611 she is still quietly asking who the guide is.
+- Chisato delivers a deadline, makes time for consultation and joins once Kanon decides. Her pleasure in round things survives the search and the return to the river. It can try Kinako’s patience.
+- Ren wonders how going could help, accepts going and questions both a device and a proposal to film. She can take a lesson from a junior with disarming seriousness. She also asks the stranger directly who she is.
+- **OPEN** on how much Sumire heard, what Ren would have done alone and which of the travelers the festival needs.
+
+### The other second-years @ S3E05
+
+- Kinako’s triumphant shout dwindles to a sheepish ありゃ in front of two classmates. She can celebrate the end of her exam, worry about the attention Chisato attracts and recognize the nighttime clue. She has a sharp answer to the guide and then a very loud demand.
+- Mei’s worry about remedial class yields to excitement at the trip. A precise observer of the angle of a photograph, she is also alert to the possibility of a trick. Her own amazement at the night view leaves her exposed to Shiki’s compliment. At the introduction she has the question about the tickets.
+- With goggles and a device Shiki tells the others what will not work. With one quiet word about food she sets off a performance illustrating Natsumi’s idea. A dry manner leaves considerable room for invention and for anger.
 
 ### Yuigaoka two-group system @ S3E05
 
 - **Formal state:** one-school/one-group Love Live! scarcity remains unresolved; no representative has been selected.
 - **Organizational boundary:** explicitly preserved (`今 別のグループ`; Kanon is not a Liella! member).
 - **Supra-group identity:** both formations remain Yuigaoka school idols.
-- **Competitive norm:** support an impaired rival so the later contest can be between fully functioning opponents; reject opportunistic advantage from unrelated crisis.
-- **Shanghai social ecology:** travel/search mixes members across formations without formal reunion.
-- **Transition:** **STRENGTHEN institutionally zero-sum + relationally nonzero-sum model into a fair/full-strength rivalry norm.**
+- Full-strength competition is Kanon’s articulated preference. Sumire has already promised to go anywhere for Keke. Others agree to varying degrees while Margarete objects.
+- Ten make the trip. Eight named in the arrival cry lift arms together. Kanon is among them. Keke takes her place in the later ending credit of eight (E359–360, F1206). In the search, four and three from Liella! form two parties and the rival trio remains together. Shared purpose crosses the boundary more clearly than the local pairings do.
+- **STRENGTHEN** joint action across a live division. Limit the generalization about fair competition to those expressing it. No new statement to Margarete of Kanon’s longer hope. No new performance test of the four together.
 - **Selection outcome:** OPEN.
 - **Confidence:** high.
 
 ### Compact S3E05 endpoint
 
-> **Keke has authored the present but not yet the post-present self: three high-school school-idol years are explicitly her dream, while Beijing university, continued singing, and other futures remain unowned possibilities. Tomari's skepticism now produces serious embodied participation without value conversion; Kanon defines rivalry as full-strength competition and refuses opportunistic advantage from Keke's uncertainty; separate Yuigaoka formations become socially permeable in Shanghai without reunifying; and Mengmeng enters as a strongly supportive but highly interventionist sister whose request to `助けて` Keke opens a problem S3E05 deliberately leaves unresolved.**
+> Keke can tell Kanon what she wants to finish. She can tell her sister an ordinary welcome would have done. What she will put on the form remains open. Tomari finds a reason to work hard without making entry her end. Kanon wants a win she could enjoy and assumes her teammates will travel. The search leaves their trio intact. Having brought ten travelers together, Keke’s sister asks for their help. Kanon wants to know what that means.
 
 ---
 

@@ -3091,19 +3091,21 @@ At F605 a passerby appears as Natsumi cries for help. Similar braids reappear by
 
 ## S3E05 directional updates — future confidants, fair rivals, and transnational family intervention
 
+**S3E05 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E05_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e05-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e05-musical-dramaturgy). Notice who goes to whom, who is close enough to see a conversation and who knows what was said.
+
 ### Keke → Kanon @ S3E05
 
-- **State:** long-term core partner/friend becomes confidant for unresolved post-graduation identity rather than only school-idol performance/project problems.
-- **What Kanon activates:** willingness to state the precise high-school dream, reveal parents' Beijing suggestion, disclose sister's opposite encouragement, and admit `分からない` / `考えたくない`.
+- Keke lets a longstanding friend hear uncertainty she feels unable to report to her parents. Kanon goes to her and Keke discloses in stages.
+- They share a wish to see school idol life through. The first question about dislike elicits a qualification and news of the sister’s support. The second elicits `正直 分かりません`. The suggestions need not be mutually exclusive.
 - **Speech effect:** serious autobiographical uncertainty with little theatrical deflection.
-- **Current asymmetry:** Keke values Kanon as listener but does not ask Kanon to make the decision.
+- She never requests a decision on her behalf. She can remind Kanon they are both third-years and later soothe the person who feared for her. Watch the two hands initially out in surprise come round onto Kanon’s back.
 - **Confidence:** high.
 
 ### Kanon → Keke @ S3E05
 
-- **State:** close friend + organizational rival during temporary group split.
-- **Behavior:** uses permission-based listening, asks discriminating questions about each family route, does not prescribe a future.
-- **Later conditioning:** suspected Keke trouble overrides opportunistic competitive logic; Kanon chooses support while explicitly preserving separate group identity.
+- **State.** Kanon addresses a close friend in a separate group competing for the same place.
+- She supplies a possible question, permits a partial answer and is enthusiastic about a proposal before asking about dislike. When Aria asks about daily contact Kanon reports an exchange about food, then laughs a little over staying out of family matters. When Chisato asks she names the subject without repeating the conversation.
+- Kanon urges everyone to travel before explaining her wish for a fair contest. Once there she wants to wait for contact before visiting. She asks where Keke is, calls to her over a sustained phrase before the face turns fully toward us, then expresses relief at her safety in the embrace.
 - **Relational function:** Keke can remain unresolved without Kanon treating incompleteness as a problem she owns.
 - **Confidence:** high.
 
@@ -3111,15 +3113,15 @@ At F605 a passerby appears as Natsumi cries for help. Similar braids reappear by
 
 - **State:** younger sister toward older sister identified as strongest school-idol supporter.
 - **Keke's model of Mengmeng:** kind, prank-loving, encourages continued singing and doing what Keke wants.
-- **Response to intervention:** surprised by the tickets/mystery construction; no explicit repudiation of Mengmeng is established.
+- Keke says the friends had already arrived in Shanghai when she found out. Keke joins in the welcome. In the Japanese on the picture she takes up the very word 普通 her sister has just disparaged. An ordinary welcome would have done (F1064). We can hear real friction without a wholesale repudiation. In front of her friends she calls her sister kind and mischievous.
 - **Open:** how much Keke consented to the wider festival plan and whether she accepts Mengmeng's diagnosis of needing help.
-- **Confidence:** high for reported relation; medium for intervention acceptance.
+- Strong on her report and this limited objection. No confidence assigned to acceptance of the wider plan.
 
 ### Mengmeng → Keke @ S3E05
 
 - **State:** supportive older sister + active external orchestrator.
-- **Behavior:** mobilizes Keke's entire peer network through secret travel logistics and a staged Shanghai experience; asks them to enter a festival and `助けて` Keke.
-- **Authority tension:** stated/relayed support for Keke doing what she wants coexists with unilateral control of means, timing, and information.
+- Sends tickets according to Keke, directs the travelers with pictures and keeps her name back as the travelers become alarmed. The route to their addresses is unexplained. She tells Keke she wanted to entertain her friends, dismisses an ordinary welcome as boring, then asks for festival participation and help.
+- Her reported encouragement carries the force of `べき`. She sets the terms of the approach. She still has to ask the people she has assembled. A question about inclusion interrupts the request. The return to the sister’s face still leaves Keke’s response out of view.
 - **Open:** exact problem, whether Keke requested help, whether method is normal for Mengmeng.
 - **Confidence:** high for behavior / medium for motive generalization.
 
@@ -3127,73 +3129,81 @@ At F605 a passerby appears as Natsumi cries for help. Similar braids reappear by
 
 - **State:** teammate/rival-partner who actively polices the boundary between Kanon's formation and Liella!.
 - **What Kanon activates:** frustration with what Wien perceives as insufficient competitive separation / excessive prosociality.
-- **Behavior:** reminds Kanon she is not Liella!, argues time should go to their own improvement, uses `フン！ ... お人よしがすぎる` against Kanon's fairness doctrine.
-- **Counter-behavior:** travels to Shanghai anyway.
+- Her `じゃないんだからね` at E302–303 makes Kanon’s current nonmembership a reason to put practice first. Her insistence is directed to `あなた` twice. She uses `フン！` before calling her too kind, then objects to being pushed. Going does not settle the dispute.
+- She calls Kanon pushy, goes to Shanghai and joins her in calling for Keke. In the alley she also demands not to be left behind.
 - **Current relation:** disagreement is real but does not produce rupture or refusal of shared action.
 - **Confidence:** high.
 
 ### Kanon → Wien @ S3E05
 
-- **State:** teammate whose rivalry model is more zero-sum than Kanon's.
-- **Behavior:** repeatedly distinguishes `ライバル` from `敵`, explains fair/full-strength competition, then treats Wien's participation as expected enough to tell her to prepare luggage.
-- **Relational pattern:** Kanon can absorb Wien's protest without treating it as a veto or demanding ideological agreement before action.
+- Kanon treats Margarete as a teammate who can press the competitive cost of helping.
+- Kanon offers to hand over the call with Chisato, asks Margarete to stop calling them enemies even before the call ends and assumes Margarete will pack. Earlier she has clung to the same teammate in distress over graduation. At packing time her hands go to the same junior’s shoulders.
+- There is room for the protest and a cost to presuming agreement. Margarete can call her both unreliable and forceful.
 - **Confidence:** high.
 
 ### Tomari → Natsumi @ S3E05
 
 - **State:** protective younger sister conducting first-person investigation into the value Natsumi assigns school-idol activity.
 - **Behavior:** serious practice explicitly because understanding `姉者の気持ち` requires serious participation.
-- **Transition:** care is now producing embodied inquiry in addition to skepticism/opposition.
+- She distinguishes hearing a commotion from having a conversation. The wish to check feelings first-hand can matter alongside the protective wish to prevent harm.
 - **Open:** whether this eventually changes Tomari's value judgment; whether care stops becoming veto under a new conflict.
 - **Confidence:** high.
 
 ### Wien → Tomari @ S3E05
 
 - **State:** teammate relation gains ordinary social content.
-- **Behavior:** shares that she traveled internationally from childhood; agrees to tell Tomari more later.
+- A ninety beside Tomari’s hundred can send Margarete straight into defending herself. The pair meet again at the rail, though even on this trip they can be quite far apart on the steps (F845, F913–915). On the boat she easily accepts an invitation to tell the same listener about other countries. She asks whether it is Tomari’s first trip abroad.
 - **Speech:** simple cooperative `ええ いいわよ` rather than competitive/provocative mode.
 - **Confidence:** high locally.
 
 ### Tomari → Wien @ S3E05
 
 - **State:** teammate / emerging low-stakes social interlocutor.
-- **Behavior:** asks to hear about Wien's other-country experiences sometime; `楽しみにしています` expresses anticipatory interest.
+- A question about points at E81, courteous even with the bare name. A dry allowance about the test, later `楽しみにしています` about an occasion to hear more. Both keep her formal register. No clear answer about previous foreign travel. She is prepared to look forward to a conversation without any date attached to it (E570–575).
 - **Limitation:** one scene; do not infer deep intimacy.
 - **Confidence:** high locally.
 
 ### Kanon/Wien/Tomari formation → Liella! @ S3E05
 
 - **State:** formal rivals for an unresolved single Yuigaoka Love Live! slot.
-- **Kanon's behavior:** refuses to exploit Keke's non-performance crisis; wants opponent capable of `最高のライブ`.
-- **Wien's behavior:** verbally contests the kindness/fairness rationale but participates in the support action.
-- **Tomari:** joins the Shanghai travel network; no Love Live! value commitment added.
+- Kanon objects to a possible win from getting ahead while the other side faces trouble. She wants each group capable of its best live.
+- Margarete urges practice, rebukes Kanon for excessive kindness and still goes. She could value a good contest herself.
+- Tomari includes herself in packing, proposes checking the pictured places and joins the trio’s calls in the alley. She can agree with Sumire’s assessment of Kanon (E430–431), then suggest to the two teammates that they retreat (E499). She remains uncommitted to the entry goal.
 - **Relational meaning:** separate organization + shared institutional identity + conditional solidarity.
 - **Confidence:** high.
 
 ### Liella! / Yuigaoka network → Keke @ S3E05
 
-- **State:** peers facing uncertainty about Keke's future/family situation without a causal diagnosis.
-- **Behavior:** collectively travel to Shanghai based on concern before knowing what must be fixed.
+- Ten go before understanding why. The group includes people with different degrees of information. Concern about a survey is one hypothesis offered at the café.
+- The seven traveling members of Liella! search in parties of four and three. Their three rivals work together. All are brought to the guide. The performance answers the immediate search.
 - **Relational function:** support precedes explanation; action does not yet become decision ownership.
 - **Confidence:** high.
 
 ### Natsumi → group/Shanghai @ S3E05
 
-- **State:** helper/traveler whose creator-commercial identity remains active.
-- **Behavior:** scans Shanghai for novel video content and virality while participating in Keke-support activity.
-- **Relational implication:** commercial attention does not eliminate sincere group participation, and sincere group participation does not eliminate commercial attention.
+- **State.** Traveler with an established interest in producing for an audience. Here she can make a case for showcasing the others.
+- Offers a view of Liella! to Ren, a possible food video to her company and the first alert about the venue to the travelers. The return from the imagined group pose to the search matters.
+- She can have an appetite for attention and direct everyone else’s attention to something they need to see. Financial gain on this trip is unproved.
 - **Confidence:** high.
 
 ### Shanghai school-idol festival → Yuigaoka network @ S3E05
 
 - **State:** newly introduced external/transnational performance institution.
-- **Function:** Mengmeng asks Liella!/the network to participate as part of an intervention for Keke.
+- Mengmeng addresses Liella! in mixed company and asks for participation the day after tomorrow. Shiki echoes the occasion and Chisato sounds surprised to be asked. Their two shots interrupt the view of Mengmeng. Kanon asks what helping means. No answering shot of Keke.
 - **Not established:** rules, stakes, result, connection to Keke's future decision, or whether both formations participate.
 - **Confidence:** high for existence/request; open for meaning/outcome.
 
+### Other directions @ S3E05
+
+- **Sumire toward Keke and Kanon.** A look across a walkway, then a tentative suggestion to the others about plans, a promise to go anywhere, a home address and an alarming guess. She and Kanon are quickest to insist on going and disagree over how soon to go to the house. Her quieter question about the guide’s identity is answered only after the song. She reacts to Keke’s song, then complains of the commotion. Neither the look nor the visit makes Sumire party to every confidence.
+- **Chisato and Ren toward Kanon.** Chisato can end a call to spare trouble and offer another day to think, then ask very directly how someone came to write as Keke. Ren reports a failed contact and asks what the group could do. These are different ways of taking Kanon’s situation seriously before they agree to go.
+- **Shiki and Mei.** A question about location can draw out the limits of a device. A remark about the beauty of a place can get a reply about the beauty of the speaker in it. Let Mei be taken aback by the second change of subject.
+- **Kinako and Chisato.** Delight in circles makes the senior an attraction in her own right. Kinako pleads with her to consider the other tourists. At night Kinako recognizes the place, Chisato finds her circle lit up.
+- **Natsumi and Tomari.** Natsumi casts a promise to do better than money as a pledge to her sister. Tomari cites a commotion she heard, correcting any suggestion of a conversation. On deck Natsumi comes into the foreground as Tomari enjoys the prospect of more talk with Margarete (F915). The little laugh near the end of the more distant exchange (E576) fits Natsumi’s turn and smile best. Leave the attribution short of certain and the question of what she heard or thought open.
+
 ### S3E05 relational endpoint
 
-> **S3E05 separates organizational membership from relational obligation. Keke can disclose future uncertainty to Kanon without making Kanon her decision maker; Kanon's formation can support Liella! while remaining a formal rival; Tomari's protective attachment to Natsumi can motivate serious first-person investigation without value conversion; Wien can contest Kanon's softness while still joining the support action; and Mengmeng introduces a new family asymmetry in which advocacy for Keke's self-authored singing coexists with very high-control orchestration. Shanghai therefore makes the two Yuigaoka groups socially porous without reunifying them and ends with the exact object of Mengmeng's `助けて` request still OPEN.**
+> The clearest cooperation across the divide is the decision to make the search together. Look locally and the separate trio is still there. Sumire can want help for Keke before Kanon has articulated a principle and before the visitors know what Mengmeng is going to ask. Keke can believe in her sister’s support and say that a simpler welcome would have done. What would count as help remains open.
 
 ---
 
