@@ -3676,80 +3676,84 @@ Aria gets the benefit of the new repairer’s exuberance before Kanon objects to
 
 ---
 
-## S3E08 behavioral rules and revisions — reciprocal disclosure, successor ownership, and convergence after proof
+## S3E08 decisions — Who offers, who answers and who can wait
 
-### LLS-BHV-NATSUMI-S3-007 — Durable attachment can replace task-self-reliance with unrestricted dialogue
+### LLS-BHV-NATSUMI-S3-007 — A claim to manage alone and an offer of time
 
-- **Trigger:** a shared creative task stalls because Natsumi and Tomari cannot jointly negotiate their disagreement.
-- **Initial response:** Natsumi tries to solve the problem herself.
-- **Relational evidence:** Shiki identifies Tomari's opposition as partly protective attachment rather than mere obstinacy.
-- **Observed revision:** Natsumi goes directly to Tomari, rejects parallel independent work as insufficient for the shared task, and then broadens the goal beyond school idols: `私に何でも話して`, even `スクールアイドルと 全然関係ない話`.
-- **Model rule:** **when Natsumi recognizes that a valued relationship is itself blocking a shared task, she can abandon performative self-sufficiency and explicitly prioritize unrestricted reciprocal communication over immediate output.**
-- **Limitation:** one high-intensity sibling case; do not generalize to every production conflict.
-- **Evidence:** ~11:46-14:06.
-- **Confidence:** high.
+- **Trigger.** No agreed method after four people meet. A closed door and then three friends at her house.
+- **Response.** In S3E07 her peers pressed her to approach her sister. Here she volunteers as Kinako protests at being put forward for lyrics and later tries the door on her own. Her interest is visible before either, in the sudden intake and the way she peers around the stone (E83, W52). She insists she can manage alone when the others offer help.
+- **Intervention.** Shiki makes a claim of friendship and suggests a smile. Kinako tries one out. All three stay involved.
+- **Change.** A new visit with support. Anger breaks through, Tomari approaches, then Natsumi makes her offer. She is prepared to take days over talk that need have nothing to do with the job.
+- **Rule.** Natsumi can defend her ability to do a job while badly wanting access to someone. Listen for what she promises after losing her temper. She wants room for her own distress too. Once work resumes she has a pencil over notes for lyrics. The puzzle she draws and the red 一体感 make the question of what will satisfy both sides concrete (F827–828).
+- **Limit.** A sibling case. Neither a general commitment to consulting others nor a firm claim that she can write the whole song alone.
+- **Evidence.** E109–115,170–176,192–211,233–275.
+- **Confidence.** High for the sequence here. Moderate at most for the same response in a new situation.
 - **Revision state:** STRENGTHEN / new S3 rule.
 
-### LLS-BHV-TOMARI-S3-011 — Relationship-independent care can relax procedural gatekeeping into direct disclosure
+### LLS-BHV-TOMARI-S3-011 — A refusal can precede an approach
 
-- **Trigger:** Tomari's preferred efficient/fair procedure is challenged by Natsumi, who explicitly says the sibling relationship matters even outside school-idol topics.
-- **Perceived stakes:** loss of control over a risky dream versus continued access to and protection of Natsumi as a person.
-- **Observed response:** formal refusal (`アグリーできません`) gives way to direct attachment distress: `私が どれだけ姉者を… 心配してきたと思ってるんですかぁ…！`.
-- **Model rule:** **when Natsumi explicitly secures the sibling bond independently of agreement about dreams or school idols, Tomari can relax procedural/analytical defenses enough to verbalize the attachment that had previously motivated gatekeeping.**
+- **Trigger.** Two requests for privacy, a live work screen, then five visitors facing her, three pressing for shared work. Even Wien sees merit in it. Tomari asks them out.
+- **Stakes.** There is a deadline and a real selection problem. Later worry about Natsumi need not be the cause of every preference.
+- **Response.** At repeated insults turning to sobs Tomari approaches and apologizes. She hears Natsumi out and answers with an accusation about the cost of worrying. Later she states a preference her sister had missed.
+- **Rule.** She can move to comfort her sister while still in disagreement. Her own complaint can take longer and emerge in notably formal language.
 - **Limitation:** does not establish abstract school-idol value conversion.
-- **Evidence:** ~12:38-14:06.
-- **Confidence:** high.
+- **Evidence.** E161–175,192–195,227–275,330–338.
+- **Confidence.** High for the sequence here. Moderate at most for the same response in a new situation.
 - **Revision state:** STRENGTHEN protective-care model.
 
-### LLS-BHV-WIEN-S3-010 — Full-strength proof plus meaningful recognition can permit convergence without literal scoreboard victory
+### LLS-BHV-WIEN-S3-010 — Accepting a place after a real contest
 
-- **Trigger:** Wien enters a fair direct contest against Liella! while already intending to request an eleven-member future if TomaKanoTe wins.
-- **Perceived stakes:** prove TomaKanoTe/Liella! comparative ability and complete the rival relation on terms she can own.
-- **Observed outcome:** no conventional winner is announced; Liella! explicitly recognizes TomaKanoTe's distinct performance strengths and reciprocal improvement; Wien accepts the petition-backed eleven-member Liella! future.
-- **Model rule:** **for current Wien, literal rank victory is not the only possible completion of a rivalry if head-on proof, credible recognition and self-owned competitive closure are all obtained.**
-- **Counterevidence:** she genuinely says `勝つ` before the contest; do not rewrite earlier desire for victory as insincere.
-- **Evidence:** ~18:02-21:48.
-- **Confidence:** high.
-- **Revision state:** REVISE / STRENGTHEN recognition model.
+- **Trigger.** She gets the head-on contest. Earlier she saw good reason to fear a procedure that might set her own music aside.
+- **Stakes.** A victory and a request of her own side’s. Recognition by outsiders has been at issue too.
+- **Outcome.** She praises Ren and her peers, gets personal acknowledgment from Sumire and later accepts her hand. No victory is announced.
+- **Rule.** Wien can join without a declared win when the wish is already shared. A rival’s acknowledgment has a place in this case. Whether it would suffice by itself is open.
+- **Counterevidence.** Her emphatic aim backstage. Kanon’s account and the previous episode strongly suggest that the wish of the three predates the praise.
+- **Evidence.** E140–144,241–246,341,384–389,408–418.
+- **Confidence.** High on participation, moderate on explanation.
+- **Revision state.** STRENGTHEN recognition in this exchange. DOWNGRADE the claim that recognition can generally substitute for victory.
 
-### LLS-BHV-SHIKI-S3-002 — Relational bottlenecks are routed to the people who own them
+### LLS-BHV-SHIKI-S3-002 — Acting on a diagnosis
 
-- **Trigger:** successor-generation song creation stalls despite available musical/technical ideas.
-- **Observation:** Shiki identifies Natsumi/Tomari attachment conflict as part of the causal substrate.
-- **Observed response:** compresses the mechanism into `大好きだから 見たくない` and facilitates Natsumi's direct action rather than writing the song or mediating every exchange.
-- **Model rule:** **when Shiki judges a task failure to be relationship-conditioned, she may diagnose the latent relational variable sparsely and route repair to the people with first-person authority over it.**
-- **Limitation:** no evidence that she always diagnoses interpersonal conflict correctly.
-- **Confidence:** high.
+- **Trigger.** Mei expects another attempt tomorrow and Kinako longs for rescue.
+- **Response.** Shiki proposes an immediate visit. She answers a rebuff with an assertion of friendship. It takes more than a few words to make her case.
+- **Limit.** She thinks a smile will reassure Tomari. Distress actually elicits the first approach. Later Shiki herself helps with the work.
+- **Rule.** She can put a theory of someone else’s difficulty to practical use, travel with friends and remain there to witness the outcome (E177–226,276–299).
+- **Counterexample.** Her insight into worry does not guarantee the right remedy.
+- **Confidence.** High for the sequence here. Moderate at most for the same response in a new situation.
 - **Revision state:** new S3 rule.
 
-### LLS-BHV-MEI-S3-002 — Delegated generational responsibility resists rescue escalation
+### LLS-BHV-MEI-S3-002 — Finding other help
 
 - **Trigger:** the successor-generation shared-song task stalls before a consequential school contest.
-- **Perceived stakes:** prove the younger generation can carry work after senior graduation.
-- **Observed response:** Mei explicitly states `先輩に頼るわけにはいかないし` and keeps problem ownership with the assigned cohort.
-- **Model rule:** **when responsibility has been explicitly delegated as a succession test, Mei can treat seeking senior rescue as undermining the task's purpose even while she is frustrated and uncertain.**
+- **Stakes.** She takes the job seriously enough to resist relying on seniors. No general prohibition on help.
+- **Response.** She expects another try, invokes an imagined rebuke from Sumire and eventually asks Kinako and Shiki to help. She checks with the person whose song she challenged.
+- **Rule.** Mei can keep responsibility by expanding the set of people doing the work (E183–187,294–298).
 - **Limitation:** does not imply she will never seek senior expertise; context is explicit delegated ownership.
-- **Confidence:** high.
+- **Confidence.** High for the sequence here. Moderate at most for the same response in a new situation.
 - **Revision state:** STRENGTHEN succession model.
 
-### LLS-BHV-LIELLA-S3-003 — High-stakes succession delegates real creative authority before mastery is guaranteed
+### LLS-BHV-LIELLA-S3-003 — Entrusting a consequential task to younger members
 
 - **Trigger:** a new common song must be produced for the Yuigaoka representative contest.
 - **Senior rationale:** `私たちは 今年で卒業。 次を担うのは みんななんだから！`
-- **Observed structure:** successor-generation members receive authorship, encounter genuine disagreement/failure, solve the process without senior takeover, and deliver the common contest song.
-- **Model rule:** **mature Liella! succession can assign consequential authority before successors have demonstrated smooth mastery, allowing failure and repair to occur inside real responsibility rather than only rehearsal.**
+- **Structure.** Two members from each side. A failed negotiation, a request for time, then six involved with no senior takeover shown. Shiki registers the size of the task. Sumire affirms the younger students’ ability and leaves the choice to them. From Kinako to Natsumi all four second years come to the front in the opening of the eight’s reply (C-pair). The result has to be performed together (E99–128,283–303,344–381).
+- **Rule.** Kanon proposes a new piece but never has to select among submissions. Seniors can give younger members a real decision even if speed would favor choosing an existing piece.
 - **Limitation:** durability after formal eleven-member integration remains OPEN.
-- **Confidence:** high.
+- **Confidence.** High for the sequence here. Moderate at most for the same response in a new situation.
 - **Revision state:** STRENGTHEN strongly.
 
-### Public-constituency governance revision — preference becomes institutional action without becoming sovereign member authority
+### The festival workers
 
-- **Trigger:** students resist choosing between two internally valued Yuigaoka groups and later reject a simple binary outcome after the equal-condition performances.
-- **Observed response:** propose same-song conditions, then organize signatures asking for all eleven at the district round.
-- **Boundary:** both groups independently reveal the same intended eleven-member post-win request.
-- **Current rule:** **Yuigaoka's student constituency can reshape available procedure through organized collective action, but legitimate member-level convergence still requires separately evidenced member intent.**
-- **Revision state:** STRENGTHEN school/community co-authorship.
+- Ren’s flourish gives way to embarrassment as soon as Kinako calls the take. Keke holds her expression as Sumire resumes welcoming visitors in the middle of a complaint about the costume (G-bright). Natsumi can plan for an objection to the idea and still be brought up short by Tomari’s preference for sweet drinks. Compare E314–338. The capacity to banter, perform and promote at a festival does not measure reliability under financial pressure.
+
+### Student action
+
+- **Trigger.** Reluctance to vote and a proposed method of comparison. Students take the initiative before hearing the performance.
+- **Action.** Approach the headmistress, ask classmates to sign, hold a packet in the audience before the performance, present it afterward and ask for an entry of eleven with a claim of substantial support on the packet itself (E304–312, W34, E390–402 F1150,1154).
+- **Boundary.** Members voice their own plans only afterward. The reported agreement of the school supplies neither a ballot count nor a formal entry notice.
+- **Rule.** Organized listeners can put a new alternative to the performers and still need an answer. Saying no in a hall full of cheering peers might be costly.
+- **Revision state.** STRENGTHEN the students’ initiative in setting the terms of the decision. Their request and the performers’ agreement remain separate.
 
 ### S3E08 behavioral endpoint
 
-> **S3E08 shows several forms of authority becoming less substitutive. Natsumi stops trying to solve a relationship-conditioned problem alone and offers Tomari a bond not contingent on school-idol agreement; Tomari's procedural gatekeeping relaxes into direct attachment disclosure without an abstract value conversion; Shiki diagnoses rather than appropriates the repair; Mei and the successor cohort retain a difficult delegated task rather than returning it to seniors; and the student body changes the institutional path without replacing member agency. Wien's rivalry likewise completes through full-strength proof and explicit recognition even though no literal scoreboard victory is announced.**
+> **S3E08.** Natsumi’s refusal of help draws an assertion of friendship. Tomari’s refusal to work together precedes an apology. Mei invites two more helpers, then checks with the person whose work she challenged. A contest intended to decide who goes on gives all eleven a way to ask each other what they wanted. Keep the actual responses alongside the plans.

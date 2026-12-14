@@ -4,7 +4,7 @@ artifact_type: ledger
 artifact_role: MUSICAL_DRAMATURGY_LEDGER_PHYSICAL_CONTINUATION
 generation: V2.4
 status: active_provisional
-source_boundary: S1E01-S3E07
+source_boundary: S1E01-S3E08
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -14,7 +14,7 @@ logical_entrypoint: LLS_MUSICAL_DRAMATURGY_LEDGER.md
 
 # Musical dramaturgy ledger — Volume02
 
-This volume continues the [canonical Music ledger and event index](LLS_MUSICAL_DRAMATURGY_LEDGER.md). It contains the full accepted event analyses for S2E04 through S3E07. The earlier versions and the claim register document the changes.
+This volume continues the [canonical Music ledger and event index](LLS_MUSICAL_DRAMATURGY_LEDGER.md). It contains the full accepted event analyses for S2E04 through S3E08. The earlier versions and the claim register document the changes.
 
 <a id="s2e04-musical-dramaturgy"></a>
 
@@ -3164,3 +3164,197 @@ Listen to the staggered breaths and feet well before the full dance pulse. From 
 #### Other sound and recurrence
 
 For events 04,05 and 08 count the matched contrasts across scenes as diagnostic. Either office cue on its own, the accompaniment of the errand and the jokes over the missing book would merit M1 at most. For 09 it is the members’ own theory of what goes into making a live that calls for the entry. For 11 the evidence of practice precedes and supports the change of mind. For 12 members make and receive a private proposal before renewing the work. None shows a fresh commitment made through music. The bumper is M1 here. Its separate call and release make a clean break before the rooftop. Local effects such as vibration, dishes, water, mechanical whirs, birds and passing traffic are M0 on their own. None requires another song. The practice treated here is physical preparation or a reference to earlier work. A new commission for lyrics, music or steps is not established. Across [the invitation to watch](#lls-md-s3e04-10), [the Shanghai stage](#lls-md-s3e06-11) and the latest schoolyard, the test of a performance moves from who came to what the watchers subsequently do. The situations recur. More narrowly, the later two phones and the first outdoor display carry material from the Shanghai performance. The rainy address shares speech, and the run a stretch of accompaniment with the previous ending. See SH4 and SH6 in the [source record](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e07-source-note).
+
+### S3E08 — Who gets the next part?
+
+<a id="s3e08-musical-dramaturgy"></a>
+
+A song that everyone must sing might be the simplest way to run a contest. It turns out to demand that the contestants decide how to listen to each other first.
+
+V2.4 `retrospective_backfill`, `direct_av` at the S3E08 horizon. [Evidence and routes](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e08-source-note) · [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E08_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e08-accepted-source-specific-records). E locates corrected Japanese cues, F retained pictures, W the timed viewing record. Times allow approach and release. Sound descriptions concern the mixed track. Credits cannot by themselves assign individual syllables.
+
+<a id="lls-md-s3e08-01"></a>
+
+#### LLS-MD-S3E08-01 · Two ways to arrive at school.
+
+**00:00–01:35 and 15:28–15:51, E1–27,300–303.** `nondiegetic_score` + `reprise_or_callback`. M2. Natsumi, Tomari, Wien, Kanon and Chisato.
+
+The opening enjoys the sensation of starting together. A stick over Keke’s drum, a burst of voices and a quick account of how the school came to have two contestants (F1,35, W1). The two faces aligned for waking promise more of the same. But one sound stream can contain very different mornings. A bright high figure picks up over the birds. Listen for a catch as Tomari opens her eyes near 32. She is the one whose breaths we follow into a run. A much heavier accent belongs to Natsumi, who has got as far as the floor. Listen for the close abrasive sound of a toothbrush. Even here Natsumi can turn aside. At F78 they share a sink. On the train at 62–69 seconds strangers come between them. By the gate another catch as Natsumi opens her mouth, then a quieter, falling sound (F95, W2,20,49).
+
+When the film returns to these tasks much later, separated high notes and a rush into a beat give the pair a second start. Natsumi can get out ahead on the run and look back. Two cups come up almost together. The train can accommodate two different expressions side by side (W33, F805). The train is less crowded too. The second passage leaves less room for the noise made by either runner. What recurs most securely is the action. The music can represent a possibility acquired in the work on a song, an ability to keep time together outside it. Neither a permanent routine nor actual music audible to the sisters is established.
+
+There are also two starts to the contest. Wien with the phone and Kanon in moving air occupy separate views. Wien spaces out the effort of stating what she wants. Chisato’s answer in the negative form comes from those facing Kanon (F115,120). The musical lift and release make an exchange available to the viewer across that separation. Compare the withheld proposal at the end of S3E07. The challenge is public sooner than its full purpose.
+
+<a id="lls-md-s3e08-02"></a>
+
+#### LLS-MD-S3E08-02 · *Let’s be ONE* between two challenges.
+
+**01:34–03:10, E27–60.** `opening_or_ending_material`. M2. Liella! billed as eleven.
+
+An exposed promise as Chisato’s scene ends, then a collective answer. The opening can offer a response the students have yet to devise. Listen for the alternation of little free-standing entries and a much fuller answer, the bright guitar-like sound, the less crowded rhythmic backing under changing voices and the widening at the refrain. An arm folded in close has quite a different effect from the reach that follows as the field fills with bodies. Even at a distance a succession of fronts is legible. A lighter turn takes us to Kinako, others redistribute the lead in the picture. Mei and Natsumi reach toward one another. Ren rises into view. Even Kanon running in the street can belong to the expanding refrain. When the earlier promise returns its ending has changed (E28–30,52–54). A moment with Kanon, then a tiered company. F195–196 credit eleven under one name, words by 宮嶋淳子, music and arrangement by 大畑拓也 and strings by 森悠也. The sequence can promise a single company without giving the performers a single place to stand throughout.
+
+There is an audible break after the ring of the ending and before the students’ commotion at the stairs (W2–4, F238,240). Their poster advertises a contest in the gym, Chisato facing Wien on the board. A familiar opening can acquire a local use from what comes on either side. The group image in the titles cannot do their choosing for them. S3E07 placed this opening after Wien wanted victory. Here the other side gets to answer first. This is a change of dramatic placement. Neither a new recording nor attendance by the students at this pictured show is implied.
+
+<a id="lls-md-s3e08-03"></a>
+
+#### LLS-MD-S3E08-03 · Who wants the same song?
+
+**03:10–05:12, E59–98.** `composition_songwriting` + `nondiegetic_score`. M2. Students, the headmistress, Chisato and the trio led by Kanon.
+
+Kinako’s voice carries the problem from the stairs into a meeting without Chisato. Sumire and Keke can describe the stakes exactly. One place. The festival decides. Shiki credits Chisato and Kanon with the decision. Mei understands what the younger opponents have at stake (E63–65). It takes a call from Keke to get Natsumi to specify which opponent has her attention. Listen to the drop from her vigorously asserted attention to the searching end of the sentence about Tomari. Ren can still hear a loss in the prospect of competing after Shanghai (W4,21).
+
+In the office the music swells and gives way under the insistence that there has to be a clash. Kanon acknowledges what the headmistress has found. Chisato insists (W41). The students’ most frequent proposal makes Shanghai into an example of something the two could do as competitors. A song in common under common conditions. The last word about implementation hangs over a banner, then Wien’s indignant response comes to us over a view of Natsumi. The little catch that follows Wien’s protest belongs to the girl looking out from behind the stone (E83, W52). The tree and the distance to the three at practice make Natsumi an uncertain auditor of details the viewer hears quite well (F286,295,311).
+
+Listen to the change in what a song has to mean from E84 to E98. Kanon reports a division into parts, crediting Chisato. Tomari offers a possible allocation. Wien hears an uncomfortable resemblance to cooperation and will not take the other side’s repertoire for granted. The desire to make a new number is Kanon’s. A deadline and three available workers make that quite a burden. A musical lift gives her appeal some momentum and the cut supplies a listener on the other side of the contest.
+
+<a id="lls-md-s3e08-04"></a>
+
+#### LLS-MD-S3E08-04 · Two places on each side.
+
+**05:12–06:39, E99–128.** `composition_songwriting` + `silence_or_music_withdrawal`. M2. Four second years with their seniors, then the two first years.
+
+The answer is a number, four. Chisato gives her reason for going to the second years. Shiki takes in the weight of it before Sumire expresses confidence and leaves them to decide. A much quieter piece of preparation shares the soundtrack with Mei suggesting Kinako try the words. Natsumi rehearses the thought that she can do it. Kinako is still shrinking from the job as the repetitions take the foreground. The break in the accompaniment, the impact and the expansive shout make volunteering an event for the whole room (F338, W25,53, A-volunteer). Mei has hold of the girl she just nominated. Natsumi has to deliver the offer again with greater force (W5,22,25).
+
+The other two have less scope to volunteer. In an evening classroom the piano-like sounds leave plenty of time for someone who detests waiting to contemplate leaving. Wien insists that the younger members of their side can only be themselves. She spots a second possible reason for haste. The door opens after Tomari can barely begin an answer. It takes time for a greeting to come. Mei has the standing to make it. We have not been shown how she got the other place (W6). The contrast tells us something about the distribution of responsibility before anyone plays a note for consideration.
+
+<a id="lls-md-s3e08-05"></a>
+
+#### LLS-MD-S3E08-05 · One request and a head start.
+
+**06:39–08:13, E129–160.** `diegetic_music` + `musical_demonstration` + `composition_songwriting`. M2. Mei, Natsumi, Tomari and Wien.
+
+**Before the demonstration.** A proposal on behalf of the eight interrupts Tomari’s attempt to get to business. The compulsory request sounds like a penalty to Wien. Mei recasts it as the chance to have a wish granted. A view of the door spans the gap between the pairs. The two small catches in the sound are followed by a long wait on a struck, resonating note. Wien’s agreement releases a rush of words from Mei. Watch her turn to Natsumi and draw in both fists. The bright, climbing voice that wants to make the three grant the request belongs to Mei. Wien would like to say the very same thing (W26–27).
+
+**The listening test.** Now the other side has something ready. A small laugh, a catch, the start of an offer and a second tiny sound (W54). A phone facing the other two, then a startling amount of band sound (E144–146). A hard beat, low moving part and bright, rough-edged higher line deliver the force of a song without a sung text. The faces across the desk change before anybody asks about it. The camera gets well back, leaving a large dark foreground object and an island of players and listeners. The music continues under the explanation. Wien had considered singing this in Tokyo. She has a fist up and her eyes closed as she talks about it. A lunge into a bow, a startlingly projected apology and the cutoff leave her with the device still raised (E147–153). The cause of the cutoff is unseen.
+
+**What it demonstrates.** The sound is available in the story. The distribution of the mix need not simulate the little speaker. The recording succeeds in the very respect on which Wien first asks for judgment. Even Mei thinks it sounds cool. What the two cannot agree on is what a new song for Love Live! should be answerable to. Mei wants audible love for school idols. Wien wants to make something without precedent. These are demands on another person’s work, made in that person’s hearing. Compare the conversation in S2E10. Kanon questioned what excellence could establish. Chisato could describe how fully Wien presented a world of her own. The terms of the contest have changed. The demonstration makes the criteria for the music audible and disputable. Nobody chooses the song or even tests whether changes would satisfy Mei. Nothing here licenses giving this excerpt a catalogue title, treating it as a performed entry at Tokyo or declaring the fate of every bar.
+
+<a id="lls-md-s3e08-06"></a>
+
+#### LLS-MD-S3E08-06 · Three proposed ways to get a song finished.
+
+**08:13–10:12, E161–202.** `composition_songwriting` + `nondiegetic_score`. M2. Tomari, Wien, Natsumi, Mei, Kinako and Shiki.
+
+The first two voices have all but locked into a growl. Tomari cuts through with the practical attractions of bringing work in separately. By 497 seconds little low plucked attacks have returned. The high answers under the scheme let its elegance come through. Even Wien can anticipate who would choose on their side. Natsumi has another test of quality. What could both groups accept? The way her question tails up leaves space for an answer which arrives disconcertingly clear of other sound. Tomari considers more discussion unnecessary. The plucks have lasted through much of Natsumi’s argument for further talk. A short intake near 530.1, a wait, a much lower accent at about 531.95, the answering snap from Natsumi. The attempt at joint authorship is over for now (W7–8,55–57).
+
+At the café, with Kinako and Mei slumping on either side of her, Shiki sits in a good position to hear two further possibilities. Mei intends to talk again tomorrow. Kinako longs for Kanon to help. A senior voice already has a place here, the Sumire whom Mei can imagine telling them off. Shiki’s proposal to go now redirects the rising music toward a pair of doors. One yields a refusal in the language of research. The other, with the arrival of the visitors, lets us see who has come to interrupt that work. The common song has given these peers a reason to act without a new instruction from above.
+
+<a id="lls-md-s3e08-07"></a>
+
+#### LLS-MD-S3E08-07 · Help at the door.
+
+**10:12–11:31, E203–226.** `nondiegetic_score` + `silence_or_music_withdrawal`. M2. Shiki, Kinako, Mei and the sisters.
+
+As the clock strikes, Tomari peers out (615–616). A layered series call over the logo between E203 and E204, then a break. A second address to the viewer after the one in the recap. In the insect sound outside the house the space around Shiki’s short sentences is unusually clear. The objection about missing the train lets Natsumi put her concern for her visitors in a form very close to a rebuff. Shiki’s plural offer to help produces a protest about meddling and a declaration of solitary competence. Her answer to that, the statement that they are friends, gets a much smaller, breathier response with her own name in it (W9,28).
+
+Now Shiki has quite a bit to say. The face she would like Natsumi to show her sister is there on Shiki herself. Kinako gives smiling an elongated instruction and a very short ending. Listen for two responses, a soft release even before Shiki asks for a smile and a stronger, nasal sound as Natsumi’s head dips after Kinako’s demonstration (W59–60). Neither amounts to a clear yes. The first separated piano-like sounds over blue light find Tomari at the tank. Shiki’s explanation can sound very close to a thought of Tomari’s across that cut. Shiki’s borrowed 姉者 and last ファイト put the responsibility for speaking back with the friends outside. Keep this distinct from Tomari’s own account to come. The intervention accompanies a change in how Natsumi can approach the door. Its theory about the benefit of a smile is about to have a difficult test.
+
+<a id="lls-md-s3e08-08"></a>
+
+#### LLS-MD-S3E08-08 · The argument changes hands.
+
+**11:31–14:21, E227–281.** `composition_songwriting` + `nondiegetic_score` + `silence_or_music_withdrawal`. M2. Six in Tomari’s room.
+
+**At the workstation.** Keyboard sounds, a knock and a weary commercial objection about lost time. The screen already has tracks on it (F588,607). Tomari can quite plausibly be busy making music. No identification of the material follows. Natsumi asks to talk to her, briefly leaves the two of them alone in her formulation of how to make something and adds everyone (E233–235). Over a sustained string-like sound the argument for collaboration effectively becomes one. Natsumi rejects separation. Mei wants to excite both groups. Wien says they can make a good piece by exchanging different ideas. Pressed by Tomari, Wien denies having come round to Liella!’s side and admits that she could hardly bear it if her own submission were passed over. E239–246, W29. A productive exchange need not wait for disinterested motives.
+
+**The interruption.** Tomari’s refusal cuts off a further try from Mei. She can leave the entire job to them. The last high sound hangs over the demand that they leave. A catch, teeth showing and a tightly gathered sound in the long space before the first insult. Tomari’s short address stands out separately. The accompaniment comes back for the repetitions, much faster now and running into a much less articulate cry. The wide view gives us the same four witnesses as the later one from above. Tomari crosses the space first, puts her hands on her sister and apologizes. Two impacts stand out through the music as the two go down. Drops darken Tomari’s clothes. The view from below makes us wait for the girl leaning over her to finish (W29–30,61–62, B-impact). No change of privacy or comforting smile explains the approach.
+
+**Who gets to take time?** Higher and louder on the second offer to take everything in. At 冬毬のこと the object of that undertaking is Tomari herself. The cost Natsumi is ready to incur includes days spent talking about something other than idols. The score can grow with that demand. It also thins enough to expose a small address and a catch before the formally ended accusation of unfairness. The held question about worry reaches the four witnesses too. Natsumi has her own cost to name. The two crying voices give way to a sob from Mei, both fists clenched. The sight of Wien beside her, also wet about the eyes, makes the mockery of weeping difficult to sustain. A short retort and the two bystanders’ different sayings about rain round off the passage (W31 F701).
+
+This underscoring accompanies the repair. The act that changes the project is a response to a person. One test of the distinction comes immediately. The news on the phone asks for more time.
+
+<a id="lls-md-s3e08-09"></a>
+
+#### LLS-MD-S3E08-09 · A little more time.
+
+**14:21–15:28, E282–300.** `composition_songwriting` + `hybrid`. M3. Four representatives, two helpers and their seniors.
+
+**The size of the team.** A buzz follows the exchange about rain. Ren gives the words on the phone in Chisato’s hands. Four have agreed to make a song. Time, please. Keke and Ren can already look forward to hearing it. Back in the room there is time for something else first. In the quiet near the tank the jellyfish can have names, some of them unsuspected by Natsumi. Tomari names one for her sister, using the title she addresses her by. Mei correctly anticipates what the one apart will be called. Wien stands by herself with folded arms. A less predictable pause comes when Mei calls Tomari interesting. Listen to how much more haltingly Tomari says the word back (W31–32).
+
+**Who can help.** Mei sees an opportunity in the present company. She asks Shiki and Kinako to help and turns to Wien. Only then does the author of the first submission get to answer, rather curtly, that they can please themselves. From outside we hear Shiki’s easy English cue, Kinako’s assent and the sisters’ exchange as Kanon looks up and takes her leave. Her proximity gives us a senior’s position in relation to this work without giving her its direction.
+
+**Working sound.** Steps, then a bright strummed attack, sustained backing and a high winding melody. A close view of fingers on keys is followed by Tomari at a display with Kinako, Shiki and Wien apparently vocalizing, and a wide shot (F771). Mei at the instrument, Natsumi writing, Shiki with material in her hands, Wien turned toward her. The music continues over views outside, including Kanon and the lighted window. There is no separately resolved take of the mouths we see or a reliable assignment of this tune to those keys. The trial we can see is diagnostic (M2). The change the six enact is more substantial. Where no two groups could settle how to produce a song, we now see the work happening with contributions from both. Compare S3E03, when assignment to particular tasks was itself an issue. This time division of credit remains conspicuously incomplete.
+
+<a id="lls-md-s3e08-10"></a>
+
+#### LLS-MD-S3E08-10 · Two sets of papers.
+
+**15:14–16:31, E300–314.** `composition_songwriting` + `nondiegetic_score`. M2. Four continuing the work and schoolmates preparing a request.
+
+Follow the accompaniment through the morning return described in 01. Its play with a high line over a new emphatic beat can make brushing one’s teeth sound like part of the preparations for the festival. Three days left. A knock is audible over the music. There is a considerable reduction under the visitors’ approach to the headmistress and very little left by her invitation to tell her more. We get the full sound back with Mei at a grand piano (W33). This is good reason to hear a relation between the two projects. It gives us no reason to think the students in the office are hearing Mei.
+
+Kokono has opened the office exchange. Yae raises the question and Nanami offers a proposal (W65, G-three). At school Natsumi’s pencil is over notes on lyrics for the new festival song. On one page VS and 一体感, on the other a puzzle piece. Wien attending, Tomari behind a laptop. Compare the cohesion named when Kinako leads at E356 and the work of fitting the pieces together in the joint passage. Then a trip to a classroom, a sharp noise as paper comes down, a little response and Nanami’s call for signatures (W66). The visible calendar runs on to two days and one. The arch announces the third festival (F828–829,843,846). These students are already working on what to ask of the performers while the performers are still working on what to offer the students. The music represents parallel effort. The edit withholds a full account of the proposal until after the performance.
+
+<a id="lls-md-s3e08-11"></a>
+
+#### LLS-MD-S3E08-11 · From a pitch to a call.
+
+**16:29–18:15, E314–346.** `choreography_or_performance_preparation` + `reprise_or_callback`. M2. Festival workers, a school audience and two huddles.
+
+Ren gives the idea of a home for music a great flourish. Kinako holds out a yellow phone-like object, then lowers it (F866,870–871). A take for the students seems very likely. Only the little audience present and the immediate reaction are available for inspection. Ren is embarrassed the instant Kinako calls the take. Mei openly makes this the job of a president. Listen to Chisato by the truck, then Keke advertising the return of rainbow takoyaki (L R21). Sumire can interrupt a working sales voice for a complaint about her costume, find Keke’s professed liking less than complimentary and turn the welcome back on. The quick ようこそ is much easier to place than the first greeting in E327 (G-bright). The matcha pitch is different. Tomari takes possession of its ending with a very clear statement of taste. Natsumi’s confidence gives way to a stammer (W13–14,34 F866,882,895). Three different tests of how long you can keep up an act.
+
+Backstage a glove spreads out, a shoulder fills the field, feet and a short intake stand out against a rising string-like sound. A view past Chisato toward the three. We can see something else, students with lights and one with a sheaf of paper held close. The music falls back. Contacts on the floor as the two camps turn in. A shared overhead shot and a very real gap between them (W34 F935).
+
+A small voice from Kanon. The change in the backing is under way as Wien says she will win. Tomari wants fair play. A much heavier, faster sound like guitar and drums gives Kanon something to project against. She takes the first call and Chisato the second (F950). The collective response carries over onto the divided stage already visible around 1092.5. The address to all of them was anticipated in words in the opening (E51). The launch known from S1E08 and S2E12 can now pass from one contestant to another. It enacts cooperation in front of us even before we know how much of that call reaches the audience in the hall.
+
+<a id="lls-md-s3e08-12"></a>
+
+#### LLS-MD-S3E08-12 · *Dazzling Game*.
+
+**18:12–20:12, E346–381.** `competition_performance` + `formal_live_performance`. M3. TomaKanoTe and Liella! on a common stage.
+
+**The event.** Listen back to 11 for the first band sound under the huddles around 1082.5. One continuous competition number in the third festival, prepared for a judgment by students, with no second rendition offered. The card at F1285–1286 credits *Dazzling Game* to Liella! and lists the eight and the three in separate blocks. Words by 宮嶋淳子, music by 古河夕, arrangement by EFFY, strings by 森悠也. As at Shanghai, the billing can register the division even with a common name. The production credits and the episode’s account of how the juniors came to work together answer different questions. The name in the credits does not win the contest. Here and below, names in the account of allocation indicate a conjunction of voice, pictured articulation and featured action or a visual lead where stated. Confidence high on the changing fronts, moderate on corresponding lead voices, low on who doubles whom. No isolated stems. Times below locate changes to within a neighborhood. The school audience hears a live performance. The impossible angles and the mix without much room noise give the viewer a different position.
+
+**A challenge in the presence of the other side, about 1093–1117.** Three in blue on the left of a divided round floor, eight in red on the right. Color runs up behind them in curtains of points. Even before the lead there are arms and legs answering across an electric divide. Tomari brings the black glove up over her head and the other toward her chest. Natsumi is very much in her field. The low, precisely attacked first phrases give way to a harder projection from Wien. A fist appears to come through the plane of the picture. Chisato has her guard up. Kanon takes over the declaration of competitive desire with a much brighter edge and comes up against Sumire. Tomari returns to the front. Two short answering attacks from among the three, then Kanon fans out her crossed arms and the sound broadens. Even the claim to exceptional individual power takes a relay to deliver. Sparks at the hands again. Even in the blue lead there are red bodies beating time (W34–35 E347–354).
+
+**Changing the front, about 1117–1142.** Fast guitar-like figures over the continuing beat. Follow the three as they re-form. Kinako is revealed through them and gives a pointed demonstration of how well the others coordinate. Mei’s tight fists suggest a different preparation for the gesture from the one we saw in the bedroom. Shiki crosses and extends hers. Natsumi has a place at the front as the emphasis turns to the road traveled. Keke and Sumire exchange the foreground, opening and returning mirrored arms, while the rapid changes in the singing insist there is something more than ability at stake (F1016). The outstretched palms of Ren and Chisato and a turn back toward the body put the answer within reach (F1025, W35–36 E355–363). There has been no break for the judges to consider a first submission.
+
+**Reaching, 1142–1154.** The most striking reduction of the driving texture. A high hovering sound. A voice comes out into the clearing, with Tomari offering her black palm in close view. Two phrases with matched openings, kindness and intensity changing places as what might be wanted from the other. The second view makes several potential addressees available at once. The forces build again. The sisters take hold of one another. So do Wien and Chisato (F1034 at 1149.419). Then Kanon and Sumire counterpose fists (F1036–1037). The reverse view opens with the fists overlapping, then a gap and a common lift. No secure impact there (F-bump). The sides still have different colors. Both sides lower. We glimpse the hall. A downward catch and a short picked run. Wien reaches up and draws a blue layer away from her shoulder. Violet already shows underneath. Dark boots and a gridded floor appear across the change (F1039,1042–1044).
+
+**The common field, about 1154–1185.** We come up into much fuller group sound with high sustained notes over the running beat. Mixing the bright pieces has a visible consequence. There are now several colors of light behind a shared costume color. The camera can see past the spectators toward the hall. The gloves, footwear and cuts of the costumes preserve distinctions. Keke and Shiki with Kinako, white gloves stacked under Kinako’s chin and fists reaching out. The ring opens. Kanon and Chisato draw their arms in close. Ren takes the middle between Mei and Sumire. A point from Chisato in white passes across a cut to Wien in black. When the sisters point the same way their gloves still differ. The promise of joining, doing better than one’s earlier self and beginning together finds several different speakers. The future they can imagine here includes staying together. The long vocal line brings Kanon forward again. The backing opens up and three successive reaches, Wien, Chisato, Kanon, take us into the last instrumental drive (W36–37 E367–379).
+
+**How long the finish takes, about 1185–1211.** Raised sticks in the picture well before cheering comes forward. The earlier riff seems to have a counterpart here, still pressing forward. There is a sweeping, dropping sound, then a ringing finish over one close formation. The light dims and brightens. Look at the reach of the two outer arms and the three dark pairs of boots now distributed across the figure (F1085,1088). In the upper row, Sumire, Ren, Mei, Kanon, Keke, Kinako and Shiki. Below them, Wien, Chisato, Tomari and Natsumi. Both pairs who took hands across colors have become neighbors. E380 at 1201.674 comes while the sound is dying. The swell into applause near 1202.2 is already under way when the shot takes us behind the group near 1202.37 (W72, C-floor). Breath and foot noises become distinct. The audience includes the school official and the people asking for signatures.
+
+This enacts coordination and demonstrates a difference worth comparing. Each side has made a claim in words about how to perform. Each has already had to make room for an answer in its own movement. The pilot was right about continuity. Compare the Shanghai event, S3E06-11. The right to be judged was already theirs. The performance supplies public evidence of what it takes to contend inside one act and gives the singers grounds to assess one another. A planned demonstration of unity can also be a real competition. No victory, draw or organizational change is announced in the song. The connections between colors are visible. The stage technology and each spectator’s experience remain open.
+
+<a id="lls-md-s3e08-13"></a>
+
+#### LLS-MD-S3E08-13 · Who can do what?
+
+**20:01–20:38, E380–389.** `audition_or_evaluation` + `silence_or_music_withdrawal`. M2. The people who have just performed.
+
+The first assessment comes from the people still catching their breath, with applause running under them and without the beat that has just organized their gestures. Chisato singles out the three. Ren gives full effort to both sides. Watch the mouth in profile at the left of F1108. It is Wien who gives Ren and her fellows credit for doing something she could not. The performers’ evaluation has a miniature division into parts of its own as Kinako starts the account of their collision and Shiki finishes it (E385).
+
+Sumire can regret the need to say it and acknowledge Wien’s ability directly. Kanon is delighted for her (L R29, C R20a, 1230–1232). Keke beside her keeps her mouth closed. Tomari cups a hand beside her mouth as she leans in to allow Wien the option of tears. A sudden rise in level and a sharp dismissal end the exchange (W38). Compare the response to being noticed by Mei in 08. The performance has made recognition possible in both directions. The praise reaches Wien before any result and very likely after she has already entertained a request of these same people. It cannot alone explain either intention or acceptance.
+
+<a id="lls-md-s3e08-14"></a>
+
+#### LLS-MD-S3E08-14 · The announcement and the name.
+
+**20:38–22:09, E390–419.** `nondiegetic_score` + `reprise_or_callback`. M3. Nanami, Yae, schoolmates and the eleven.
+
+**Waiting.** The applause gives way to a much thinner, measured sound of keys against sustained notes, Nanami’s announcement and a long wait after the words for the result of a vote. View after view of listeners, a small strained sound close to a view of Wien, a second start. The final particle on that restart is hard to separate from the extended vowel (W44). With increasing backing the answer turns out to be a request for eleven at the district event. Nanami has the papers. Keke repeats the number, a movement quite distinct from Kanon’s held surprise (W45, E-eleven). Sumire asks what it means. The hand mic goes with Yae. The cover asks for eleven together. Three smaller lines appear to claim a majority in each intake (F1150,1154). We hear the number of performers several times. No vote totals or signature count. The music leaves her little sounds of effort audible and puts space around the quoted designation of an enemy. Applause returns (W38–39 F1129,1150,1161).
+
+**Asking.** Kanon turns to Chisato about the request. Natsumi can still repeat the rule. Kinako registers its loss of force. Shiki asks for the desire on the other side. A widening, sustained sound and a very audible space in Kanon’s statement. The full wish comes from her, the recognition of sameness from Chisato and Sumire. The burst of sound in the hall comes after that exchange (W39–40 F1176). No exercise of a victor’s prerogative. No winner or vote tally is announced. The invitation is explicit. This is where the proposal withheld in S3E07 acquires a convincing content in retrospect.
+
+**Answering together.** Chisato starts the next introduction. Kanon gives the school and the activity. The big cadence could finish the matter, yet a small question of how to stand is allowed to delay the name. There is more than one clasp. A star on the band at F1192, a different wrist and background in F1193–1195. Sumire’s open hand and instruction, Wien’s short yes, soft movement sounds and a further grip (F1200). A very high sustained sound with bright little strikes, an exchange of looks between sisters and another between the leaders. Chisato gives the count and a backlit row of eleven raises linked hands for the name (F1210). Keke stands at the center between Tomari and Chisato (F1213). Dark boots distribute the three across positions five, eight and eleven from our left behind the row. Applause and a much stronger beat follow.
+
+The announcement and score make the changed question audible (M2). The sound and gesture of the answer recall the reach between colors in 12. Here the speakers themselves enact a public change of membership. The school’s single group has a name. Completion of an administrative entry is a separate matter.
+
+<a id="lls-md-s3e08-15"></a>
+
+#### LLS-MD-S3E08-15 · *DAISUKI FULL POWER* follows the count.
+
+**22:05–23:42, E418–445 and tail.** `opening_or_ending_material`. M2. Chisato credited, eleven pictured.
+
+Listen back to the clasp and looks in 14. There are two good reasons to hear the ending beginning at different times. Very quiet material near the late clasp and looks already matches the two preceding endings by 1320.5 (Index). The common name has barely landed when the beat asserts itself around 1326.5. It takes us through applause, a loading circle at 1329.828, a star and NEW ENTRY! over the group at F1215. The pose persists as the lettering changes (F1216–1217). The classroom returns at 1335. The five seconds belong to the changing graphic as a whole (W42, D-card and D-room). When the singing enters it has considerably more space to articulate little messages of appreciation. Bright backing answers, a build into the much fuller refrain and a tail of high sounds give shape to a new set of groupings. When fun has a claim over impressiveness, watch the sisters turn pointing and covering their faces into a palm game on the stairs (F1237,1243). The image has appeared before. Here the value of fun is particularly apt after the two quite different definitions of a good song. Ren and Shiki have joke glasses and Wien can laugh.
+
+The backing clears over shadows, a breath and a long line. Keys, snacks in the hands of the trio (F1263), cones and a rest on the ground in the framed sequence. A run and a fuller sound over a call to broadcast one’s dream. The field of eleven gives way to five just as the single singer is credited (F1277–1278). 嵐千砂都, CV 岬なこ, has just given the count. Words by 畑亜貴, music by 石黑剛 and 常楽寺澪, arrangement by 石黑剛, strings by 兼松衆. The pictures separate five, four and two, partitioning the group differently from the insert credit (compare F1296). The whole group assembles again before the music drops out. The field carries 京極尚彦’s storyboard and direction credits (F1316–1317).
+
+Compare the preceding episode’s credit for Tomari and this opening’s eleven. A single credited voice can now sing the value of company after everyone has audibly answered together. A formal echo in the ending. No inference that the audience heard this song, that every sounding part is a separate solo or that the graphic constitutes a contest registration. A brief indoor view already starts the preview around 1415, ahead of its voice. No additional narrative scene established.
+
+#### Other sound and recurrence
+
+Full sound survey from first frame through the tail. Sound and picture returns in the linked index, including the quieter intervals and the limits on apparent synchrony. No later episode used. M0 for the preview as story evidence or the mere image of an instrument. M1 for the recap, the two series calls, the anticipated senior response, room chatter, travel, bell, stall calls, preview presentation and other local accents in isolation. The spoken pitch to the device in 11 is a diagnostic performance in its own right. No separate song identified. Program credits at F1255 name 石川ゆみ for choreography, 河合真一 for dance filming cooperation and 涌井良昌 for theme and insert mixing. Do not distribute these credits across the fictional team. Their relations to the work and to the performance are treated above. The appeal for a new number, the demonstration, withdrawal and return to work, the common live and its evaluation have consequences of their own. The seven historical level comparisons are reproduced under the stated fold in the index. They cannot tell which music comes from the instrument in the room.
+
+**Confidence and transition.** High on the credited works, the broad disposition of voices and movement, the offer made from a phone, the changing membership at the work surfaces, a continuous contest and the order of public responses. Interpretive on the relation of musical lightness to the morning routine, the personal stakes of each pairing and how much recognition satisfies Wien. Open on final division of writing, any borrowing from the submitted example, individual doubled voices and the private intentions of listeners. Preserve the difference between recognition and rank. Revise the older account of two performances. Strengthen the juniors’ capacity to finish work entrusted to them. A song can put everyone on a common footing while there is still a real decision for the singers to make.
