@@ -6,6 +6,116 @@ Reviewed analysis subjects in the `birdie-wing` namespace of the [Character Anal
 
 ## Reviewed entries
 
+<a id="aisha-kanbatta"></a>
+
+### Aisha Kanbatta
+
+- Entity ID: `birdie-wing:aisha-kanbatta`
+- Entity aliases:
+  - アイシャ・カンバッタ (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:aisha-kanbatta@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her six Season 2 episodes: BW-E15, BW-E18 (flashback only), BW-E20, BW-E21, BW-E22 and BW-E23. The monograph records no live appearance in BW-E01–BW-E14, BW-E16–BW-E17, BW-E19 or BW-E24–BW-E25 (BW-E25 shows only archival recap). Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Aisha Kanbatta: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_AISHA_KANBATTA_CHARACTER_MONOGRAPH.md)
+
+<a id="akihiro-date"></a>
+
+### Akihiro Date
+
+- Entity ID: `birdie-wing:akihiro-date`
+- Entity aliases:
+  - 伊達明弘 (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:akihiro-date@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across his nine episodes: BW-E13–BW-E16 (BW-E16 with flashback speech set 16–20 years earlier), BW-E19–BW-E20, BW-E23 (silent, uncredited cutaway) and BW-E24–BW-E25. The monograph records him absent from BW-E01–BW-E12, BW-E17–BW-E18, BW-E21–BW-E22 and the BW-E25 epilogues. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Akihiro Date: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_AKIHIRO_DATE_CHARACTER_MONOGRAPH.md)
+
+<a id="alan-harvey"></a>
+
+### Alan Harvey
+
+- Entity ID: `birdie-wing:alan-harvey`
+- Entity aliases:
+  - アラン・ハーヴェイ (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:alan-harvey@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across BW-E17–BW-E25, watching remotely from Michael Barton's study in BW-E24–BW-E25. The monograph records him absent from BW-E01–BW-E16 and from the BW-E25 epilogue. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Alan Harvey: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_ALAN_HARVEY_CHARACTER_MONOGRAPH.md)
+
+<a id="amane-shinjo"></a>
+
+### Amane Shinjō
+
+- Entity ID: `birdie-wing:amane-shinjo`
+- Entity aliases:
+  - 新庄雨音 (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:amane-shinjo@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her 23 appearances, BW-E01–BW-E06 and BW-E09–BW-E25 (a single cue in BW-E18), through the BW-E25 four-year epilogue. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Amane Shinjō: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_AMANE_SHINJO_CHARACTER_MONOGRAPH.md)
+
+<a id="anri"></a>
+
+### Anri
+
+- Entity ID: `birdie-wing:anri`
+- Entity aliases:
+  - アンリ (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:anri@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her six episodes, BW-E02–BW-E04 and BW-E06–BW-E08. The monograph records her absent and unmentioned in BW-E01, BW-E05 and BW-E09–BW-E25. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Anri: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_ANRI_CHARACTER_MONOGRAPH.md)
+
 <a id="aoi-amawashi"></a>
 
 ### Aoi Amawashi
@@ -20,16 +130,19 @@ Reviewed analysis subjects in the `birdie-wing` namespace of the [Character Anal
 - Analysis subject ID: `birdie-wing:aoi-amawashi@television-anime`
 - Series: `birdie-wing`
 - Continuity: `birdie-wing-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `bw-ledger-s01e01-s01e06`: ANIME EPISODE S01E01–S01E06 (inclusive); continuity `birdie-wing-television-anime`
   - `bw-ledger-s01e09-s02e04`: ANIME EPISODE S01E09–S02E04 (inclusive); continuity `birdie-wing-television-anime`
   - `bw-ledger-s02e06-s02e12`: ANIME EPISODE S02E06–S02E12 (inclusive); continuity `birdie-wing-television-anime`
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her appearances in BW-E01–BW-E25 (live in 23 present-day episodes; BW-E07–BW-E08 show her only in Eve's virtual-reality memories), through the BW-E25 epilogue; the relationship synthesis follows the Eve–Aoi Amawashi dyad across the same span. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
 - Reviewed current evidence:
+  - [`character-monograph` — Aoi Amawashi: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_AOI_AMAWASHI_CHARACTER_MONOGRAPH.md)
   - [`directed-relationship-ledger` — Birdie Wing character and relationship ledger: directed relationship entries involving Aoi Amawashi](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#directed-relationship-state)
+  - [`eve-aoi-relationship-synthesis` — Eve and Aoi Amawashi relationship synthesis, BW-E01–BW-E25](../../series/birdie-wing/synthesis/specialists/BW_EVE_AOI_RELATIONSHIP_SYNTHESIS.md)
   - [`person-level-state-ledger` — Birdie Wing character and relationship ledger: Aoi Amawashi's person-level state rows (BW-E01–BW-E06, BW-E09–BW-E25)](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#person-level-state)
 
 <a id="eve"></a>
@@ -49,12 +162,463 @@ Reviewed analysis subjects in the `birdie-wing` namespace of the [Character Anal
 - Analysis subject ID: `birdie-wing:eve@television-anime`
 - Series: `birdie-wing`
 - Continuity: `birdie-wing-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `bw-ledger-s01e01-s02e12`: ANIME EPISODE S01E01–S02E12 (inclusive); continuity `birdie-wing-television-anime`
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across all 25 episodes, BW-E01–BW-E25, through the three-year ban and the return to St Annlies; the relationship synthesis follows the Eve–Aoi Amawashi dyad across the same span. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
 - Reviewed current evidence:
+  - [`character-monograph` — Eve: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_EVE_CHARACTER_MONOGRAPH.md)
   - [`directed-relationship-ledger` — Birdie Wing character and relationship ledger: directed relationship entries involving Eve](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#directed-relationship-state)
+  - [`eve-aoi-relationship-synthesis` — Eve and Aoi Amawashi relationship synthesis, BW-E01–BW-E25](../../series/birdie-wing/synthesis/specialists/BW_EVE_AOI_RELATIONSHIP_SYNTHESIS.md)
   - [`person-level-state-ledger` — Birdie Wing character and relationship ledger: Eve's person-level state rows (BW-E01–BW-E25)](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#person-level-state)
+
+<a id="gozo-amawashi"></a>
+
+### Gōzō Amawashi
+
+- Entity ID: `birdie-wing:gozo-amawashi`
+- Entity aliases:
+  - 天鷲剛三 (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:gozo-amawashi@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across his seven episodes: BW-E11, BW-E12, BW-E16 (mostly flashback), BW-E19, BW-E23, BW-E24 and BW-E25, absent from the BW-E25 epilogues. He is discussed but not seen in BW-E13, BW-E14 and BW-E21. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Gōzō Amawashi: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_GOZO_AMAWASHI_CHARACTER_MONOGRAPH.md)
+
+<a id="ichina-saotome"></a>
+
+### Ichina Saotome
+
+- Entity ID: `birdie-wing:ichina-saotome`
+- Entity aliases:
+  - 早乙女イチナ (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:ichina-saotome@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her 18 episodes, BW-E03 and BW-E09–BW-E25. The monograph records her absent from BW-E01–BW-E02 and BW-E04–BW-E08. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Ichina Saotome: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_ICHINA_SAOTOME_CHARACTER_MONOGRAPH.md)
+
+<a id="juha-hamilail"></a>
+
+### Juha Hamilail
+
+- Entity ID: `birdie-wing:juha-hamilail`
+- Entity aliases:
+  - ユーハ・ハミライル (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:juha-hamilail@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across BW-E23 (silent C-part), BW-E24 and BW-E25, anchored by her BW-E01 leaderboard name. She is absent from BW-E02–BW-E22 and from the BW-E25 epilogue. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Juha Hamilail: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_JUHA_HAMILAIL_CHARACTER_MONOGRAPH.md)
+
+<a id="kaoruko-iijima"></a>
+
+### Kaoruko Iijima
+
+- Entity ID: `birdie-wing:kaoruko-iijima`
+- Entity aliases:
+  - 飯島薫子 (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:kaoruko-iijima@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her eleven episodes: speaking in BW-E10, BW-E12–BW-E15, BW-E20 and BW-E24, and silent cutaways in BW-E16, BW-E19, BW-E23 and BW-E25; BW-E11 cites her verbally. The monograph records her absent from BW-E01–BW-E09, BW-E17–BW-E18 and BW-E21–BW-E22. Her last active play is BW-E14. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Kaoruko Iijima: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_KAORUKO_IIJIMA_CHARACTER_MONOGRAPH.md)
+
+<a id="kazuhiko-hodaka"></a>
+
+### Kazuhiko Hodaka
+
+- Entity ID: `birdie-wing:kazuhiko-hodaka`
+- Entity aliases:
+  - Kazuhiko Amawashi (en, ALTERNATIVE) — Legal name after marrying Seira Amawashi.
+  - カズヒコ・ホダカ (ja, ALTERNATIVE) — Tour katakana (BW-E02, BW-E15, BW-E20, BW-E23).
+  - 天鷲一彦 (ja, ALTERNATIVE) — Legal name as Seira Amawashi's adopted son-in-law, sixteen years before BW-E01 (BW-E16); used in the ending credits.
+  - 穂鷹一彦 (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:kazuhiko-hodaka@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph of a character dead before BW-E01, treated through portraits, testimony and flashback: portrait and biography in BW-E02 and BW-E05, Reiya Amuro's confession in BW-E11, BW-E13–BW-E14, voiced flashbacks in BW-E15–BW-E17, BW-E19 and BW-E21–BW-E23, and references through BW-E25. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Kazuhiko Hodaka: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_KAZUHIKO_HODAKA_CHARACTER_MONOGRAPH.md)
+
+<a id="kinue-jinguji"></a>
+
+### Kinue Jingūji
+
+- Entity ID: `birdie-wing:kinue-jinguji`
+- Entity aliases:
+  - 神宮寺絹江 (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:kinue-jinguji@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her 15 episodes: BW-E03, BW-E09–BW-E16, BW-E19–BW-E21 and BW-E23–BW-E25 (three silent bedside scenes in BW-E25). The monograph records her absent from BW-E01–BW-E02, BW-E04–BW-E08, BW-E17–BW-E18, BW-E22 and the BW-E25 epilogue. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Kinue Jingūji: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_KINUE_JINGUJI_CHARACTER_MONOGRAPH.md)
+
+<a id="klein-clara"></a>
+
+### Klein Clara
+
+- Entity ID: `birdie-wing:klein-clara`
+- Entity aliases:
+  - クライン・クラーラ (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:klein-clara@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her appearances from BW-E01 to BW-E25, including flashbacks of the young Klein in BW-E14–BW-E16, a phone call in BW-E12 and a silent BW-E23 appearance. The monograph gives no complete appearance list; it does not cite BW-E02, BW-E11, BW-E13, BW-E18 or BW-E20. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Klein Clara: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_KLEIN_CLARA_CHARACTER_MONOGRAPH.md)
+
+<a id="kuyo-iseshiba"></a>
+
+### Kuyō Iseshiba
+
+- Entity ID: `birdie-wing:kuyo-iseshiba`
+- Entity aliases:
+  - 伊勢芝九葉 (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:kuyo-iseshiba@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her eleven episodes: speaking in BW-E10, BW-E12–BW-E15, BW-E20 and BW-E24, and silent cutaways in BW-E16, BW-E19, BW-E23 and BW-E25. The monograph records her absent from BW-E01–BW-E09, BW-E11, BW-E17–BW-E18, BW-E21–BW-E22 and the BW-E25 epilogues. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Kuyō Iseshiba: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_KUYO_ISESHIBA_CHARACTER_MONOGRAPH.md)
+
+<a id="leo-millafoden"></a>
+
+### Leo Millafoden
+
+- Entity ID: `birdie-wing:leo-millafoden`
+- Entity aliases:
+  - レオ・ミラフォーデン (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:leo-millafoden@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across his live appearances in BW-E07–BW-E08, BW-E15 and BW-E20–BW-E23, and flashback or testimony in BW-E01, BW-E06, BW-E13–BW-E14, BW-E16, BW-E18 and BW-E25. He has no live scene in BW-E24–BW-E25. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Leo Millafoden: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_LEO_MILLAFODEN_CHARACTER_MONOGRAPH.md)
+
+<a id="lily-lipman"></a>
+
+### Lily Lipman
+
+- Entity ID: `birdie-wing:lily-lipman`
+- Entity aliases:
+  - Lily Clara (en, ALTERNATIVE) — Procured residence-permit name (BW-E08).
+  - リリィ・リップマン (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:lily-lipman@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her appearances from BW-E01 to BW-E25, including a phone call in BW-E12, a flashback in BW-E16 and an audio-only BW-E23 line. The monograph gives no complete appearance list; it does not cite BW-E02, BW-E10, BW-E11, BW-E13, BW-E18 or BW-E20, and it excludes the BW-E14 opening sequence. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Lily Lipman: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_LILY_LIPMAN_CHARACTER_MONOGRAPH.md)
+
+<a id="madame-catherine"></a>
+
+### Madame Catherine
+
+- Entity ID: `birdie-wing:madame-catherine`
+- Entity aliases:
+  - マダム・カトリーヌ (ja, ALTERNATIVE) — Rimelda's form of address (BW-E18).
+  - カトリーヌ (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:madame-catherine@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her active episodes, BW-E03–BW-E08 and BW-E18, with a verbal entry in BW-E02, off-screen presence in BW-E17, the stand-down in BW-E19 and the truce confirmation in BW-E25. She has no disclosed surname. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Madame Catherine: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_MADAME_CATHERINE_CHARACTER_MONOGRAPH.md)
+
+<a id="makoto-kutsugi"></a>
+
+### Makoto Kutsugi
+
+- Entity ID: `birdie-wing:makoto-kutsugi`
+- Entity aliases:
+  - 矩継麻琴 (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:makoto-kutsugi@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across his nine episodes: BW-E05, BW-E12, BW-E14, BW-E15, BW-E16 (Seira Amawashi's memory only), BW-E17, BW-E19, BW-E20 and BW-E23. A matching uncredited aide in BW-E11 is not confirmed as him. The monograph records him absent from BW-E24–BW-E25. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Makoto Kutsugi: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_MAKOTO_KUTSUGI_CHARACTER_MONOGRAPH.md)
+
+<a id="michael-barton"></a>
+
+### Michael Barton
+
+- Entity ID: `birdie-wing:michael-barton`
+- Entity aliases:
+  - Michael Burton (en, SPELLING) — Spelling in the studio's diegetic English artwork (BW-E17).
+  - ミハエル・バートン (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:michael-barton@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across his eight episodes, BW-E17–BW-E19 and BW-E21–BW-E25. The monograph records him absent from BW-E01–BW-E16, BW-E20 and the BW-E25 epilogue. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Michael Barton: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_MICHAEL_BARTON_CHARACTER_MONOGRAPH.md)
+
+<a id="mizuho-himekawa"></a>
+
+### Mizuho Himekawa
+
+- Entity ID: `birdie-wing:mizuho-himekawa`
+- Entity aliases:
+  - 姫川みずほ (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:mizuho-himekawa@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her ten speaking episodes, BW-E03, BW-E05, BW-E12–BW-E16, BW-E19–BW-E20 and BW-E24, a visual profile in BW-E11 and silent cameos in BW-E23 and BW-E25. The monograph records her absent elsewhere and from the BW-E25 epilogues. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Mizuho Himekawa: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_MIZUHO_HIMEKAWA_CHARACTER_MONOGRAPH.md)
+
+<a id="reika-shikishima"></a>
+
+### Reika Shikishima
+
+- Entity ID: `birdie-wing:reika-shikishima`
+- Entity aliases:
+  - 敷島零華 (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:reika-shikishima@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her on-screen episodes BW-E17, BW-E19, BW-E20 and BW-E24, with BW-E25 narration only. The monograph records her absent from BW-E01–BW-E16, BW-E18 and BW-E21–BW-E23. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Reika Shikishima: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_REIKA_SHIKISHIMA_CHARACTER_MONOGRAPH.md)
+
+<a id="reiya-amuro"></a>
+
+### Reiya Amuro
+
+- Entity ID: `birdie-wing:reiya-amuro`
+- Entity aliases:
+  - 亜室麗矢 (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:reiya-amuro@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across his appearances from BW-E03 to BW-E25, drawing on BW-E03, BW-E09–BW-E21 and BW-E23–BW-E25; he is absent from the BW-E25 epilogues. The monograph does not cite BW-E01–BW-E02, BW-E04–BW-E08 or BW-E22. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Reiya Amuro: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_REIYA_AMURO_CHARACTER_MONOGRAPH.md)
+
+<a id="rimelda"></a>
+
+### Rimelda
+
+- Entity ID: `birdie-wing:rimelda`
+- Entity aliases:
+  - ミス・リメルダ (ja, ALTERNATIVE) — Madame Catherine's form of address (BW-E18).
+  - リメルダ (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:rimelda@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her one active episode, BW-E18, an off-screen mention in BW-E19 and a silent BW-E25 appearance. The monograph records her absent from BW-E20–BW-E24. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Rimelda: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_RIMELDA_CHARACTER_MONOGRAPH.md)
+
+<a id="rose-aleon"></a>
+
+### Rose Aleon
+
+- Entity ID: `birdie-wing:rose-aleon`
+- Entity aliases:
+  - ローズ・アレオン (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:rose-aleon@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her live appearances, BW-E02–BW-E08, with a recycled flashback echo in BW-E18. The monograph records no live development in BW-E09–BW-E25. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Rose Aleon: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_ROSE_ALEON_CHARACTER_MONOGRAPH.md)
+
+<a id="seira-amawashi"></a>
+
+### Seira Amawashi
+
+- Entity ID: `birdie-wing:seira-amawashi`
+- Entity aliases:
+  - 天鷲世良 (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:seira-amawashi@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her live or voiced episodes BW-E01, BW-E02, BW-E04, BW-E05, BW-E10, BW-E12–BW-E17, BW-E19–BW-E21 and BW-E23–BW-E25, with photographs only in BW-E11. The monograph records her absent from BW-E03, BW-E06–BW-E09, BW-E18, BW-E22 and the BW-E25 epilogue. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Seira Amawashi: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_SEIRA_AMAWASHI_CHARACTER_MONOGRAPH.md)
+
+<a id="vipere"></a>
+
+### Vipère
+
+- Entity ID: `birdie-wing:vipere`
+- Entity aliases:
+  - 死神ヴィペール (ja, ALTERNATIVE) — Name under which she debuts (BW-E04).
+  - ヴィペール (ja, ORIGINAL_SCRIPT)
+
+#### Subject: Birdie Wing television anime
+
+- Analysis subject ID: `birdie-wing:vipere@television-anime`
+- Series: `birdie-wing`
+- Continuity: `birdie-wing-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her ten speaking episodes, BW-E04, BW-E06–BW-E08, BW-E17–BW-E19, BW-E21–BW-E22 and BW-E25, a silent memory in BW-E09 and an uncredited cameo in BW-E24. The monograph records her absent from BW-E01–BW-E03, BW-E05, BW-E10–BW-E16, BW-E20, BW-E23 and the BW-E25 epilogue. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
+- Reviewed current evidence:
+  - [`character-monograph` — Vipère: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_VIPERE_CHARACTER_MONOGRAPH.md)

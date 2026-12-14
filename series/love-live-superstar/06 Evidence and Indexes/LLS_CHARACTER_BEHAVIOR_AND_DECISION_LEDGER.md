@@ -3575,13 +3575,15 @@ S3E05 established that a serious attempt can test what her sister feels. E64–7
 
 ## S3E07 behavioral rules and revisions -- communication before convergence and chosen full-strength rivalry
 
+**S3E07 V2.4 update.** [Episode](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E07_GPT_AUDIT_RECONCILIATION_V2_4.md) · [Decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e07-accepted-source-specific-records) · [Music](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e07-musical-dramaturgy). The same refusal can be honored by one person while someone else gets pushed into asking.
+
 ### LLS-BHV-KANON-S3-010 -- Communication before convergence
 
 - **Trigger:** people have repeatedly worked together but still hold incompatible goals and incomplete knowledge of one another.
 - **Perceived stakes:** forcing strategic agreement too early may erase the reasons that make participation self-owned.
-- **Observed response:** after Wien/Tomari reject Liella! merger, Kanon explicitly says the sleepover is **not** another merger pitch; she wants the three to talk because they have shared a group and Shanghai without really knowing one another.
-- **Progression:** ordinary food/preference talk -> Tomari private-interest disclosure -> shared-history night walk -> explicit motive comparison -> common full-force competitive objective.
-- **Model rule:** **when disagreement is rooted in different self-owned purposes rather than simple misunderstanding, Kanon may build person-knowledge before attempting shared action.**
+- **Observed response.** Absent during recruitment, Kanon checks what she has heard while searching among books in several languages (F627–629, V-print) and asks for time to talk among three. She tells Tomari the gathering has another purpose and explains why work and travel have left them strangers in some respects (E218–238,292–298).
+- **Progression.** In the book search Kanon anticipates Wien’s aim. She later echoes Tomari’s distress about a missing book. When asked what she herself wants, she illustrates her case for conversation as part of good performance with two mugs, making most of the reach. She asks personal questions. She and Tomari turn back to Wien at the rail. Kanon offers company and digestion as reasons enough to walk familiar streets (E336–340). Her eventual challenge uses evidence from earlier practice (E371–374) as well as what she has learned tonight.
+- **Model rule.** When work is possible but aims diverge, Kanon can first make room to learn something that nobody has to justify as useful. She is quite prepared to explain a use for this time herself.
 - **Limitation:** S3E06 shows she can also challenge directly when she has strong longitudinal evidence of self-contradictory foreclosure. These are context-conditioned modes, not one universal style.
 - **Revision state:** **STRENGTHEN / DIFFERENTIATE**.
 - **Confidence:** high.
@@ -3591,7 +3593,7 @@ S3E05 established that a serious attempt can test what her sister feels. E64–7
 - **Trigger:** Wien wants to defeat Liella!, Tomari wants to test Natsumi, and Kanon wants the trio to act honestly together.
 - **Observed response:** Kanon identifies both motives as serious and proposes `今こそ 私たち３人で / 全力で Liella!にぶつかろう`.
 - **Model rule:** Kanon can align different reasons around one action without requiring everyone to adopt one philosophy.
-- **Counterevidence to merger-first model:** she accepts the immediate no-merger answers.
+- **Limit.** She does not press the merger. She does interpret the other two very firmly before inviting their answers. Compare E354–365 with E367–378.
 - **Revision state:** **STRENGTHEN**.
 - **Confidence:** high.
 
@@ -3599,35 +3601,35 @@ S3E05 established that a serious attempt can test what her sister feels. E64–7
 
 - **Trigger:** Natsumi has reclaimed a dream, while Tomari remembers repeated hurt and doubts whether the commitment is durable.
 - **Perceived stakes:** renewed emotional injury versus respecting Natsumi's self-owned risk.
-- **Observed response:** refuses immediate merger because easy togetherness would weaken the test she wants; agrees to face Liella! at full strength to verify Natsumi's seriousness.
-- **Model rule:** **when Tomari cannot settle a loved one's claim through argument, she may prefer a structured test that exposes the claim to consequential evidence rather than simply vetoing the choice.**
+- **Observed response.** After Wien’s opening `それは`, Tomari gives her own refusal. She calls easy togetherness ill timed and wants to see for herself. Accepts Kanon’s full challenge. Treat interference with a test as a likely link. Tomari gives no rule for reading a contest result (E169–182,367–378).
+- **Model rule.** Confronted with her sister’s risky commitment, Tomari can both question easy cooperation and choose to meet her in a contest. Watch what she counts as evidence.
 - **Value limitation:** still no explicit school-idol-value conversion.
 - **Revision state:** **STRENGTHEN** S3E04-S3E06 care-without-veto trajectory.
 - **Confidence:** high.
 
-### LLS-BHV-TOMARI-S3-010 -- Low-threat personal interests can override analytic reserve
+### LLS-BHV-TOMARI-S3-010 · Surprise and challenge
 
-- **Trigger:** safe domestic conversation moves away from goals and institutional value into private preference.
-- **Observed response:** emphatically defends jellyfish as cute/soothing, admits watching them before sleep, openly says she loves sweets, and urgently reacts to a missing numbered book volume.
-- **Model rule:** formal analytic reserve is not emotional emptiness; strongly preferred low-threat topics can produce rapid, emphatic affective speech.
+- **Triggers.** A gap among the numbered books before any formal talk, an offer of sugar and a skeptical question about an animal.
+- **Observed response.** Repeats a syllable, keeps panting as Kanon echoes it and challenges the host’s composure. Offers to buy volume seven. Wien already has it (F744). Answers a direct preference question, hesitates to name jellyfish and then defends them in emphatic polite speech as Wien flinches back against the sofa (E259–271,311–328).
+- **Model rule.** Surprise can briefly break her phrasing. A challenge can strengthen the formality of an equally heated answer. A calm statement of liking need not provoke either response.
 - **Limitation:** do not infer global compulsiveness or broad sentimentality from these specific interests.
 - **Revision state:** **OPEN / STRENGTHEN candidate**.
 - **Confidence:** high locally.
 
 ### LLS-BHV-WIEN-S3-009 -- Social closeness can trigger rival-boundary restoration without withdrawal
 
-- **Trigger:** post-Shanghai familiarity or a moment that risks making Wien's relational investment too visible.
-- **Observed response:** `フン！` + `なれなれしくしないで！` and renewed `Liella!に勝つ` claim; later `フン！ 別にいいけど！` while accepting the sleepover.
-- **Behavioral contrast:** she remains engaged, joins the conversation, accepts the full-force contest, and co-authors an unrevealed post-victory proposal.
-- **Model rule:** pride-protective restoration of rival distance can coexist with continued relational participation.
-- **Revision state:** **STRENGTHEN** behavior-before-verbal-admission model.
+- **Trigger.** Other girls welcome her as if a shared performance granted familiarity. Physical crowding could suffice for her response here.
+- **Observed response.** Short sound and rejection at close quarters. A separate declaration after leaving the others. Later the same written response is followed by acceptance of the proposed visit (E19–26,238).
+- **Behavioral contrast.** After being anticipated she calls Kanon back. She can apologize to Tomari for the size of her hosts’ house and point out how much worse the shelving is elsewhere while holding up exactly the book Tomari wants. Making takoyaki at home surprises her. She cools her cup assiduously and still enjoys the heat. She wants to try the potatoes. She is the first to put a further step to Tomari (E225–238,250–275,285–290,307–310,317,333–334,394–397).
+- **Model rule.** An unsolicited advance can provoke a sharp boundary. Given a choice she may initiate equally close contact. Pride and urgency are possible explanations in different situations.
+- **Revision.** STRENGTHEN the evidence of initiative, even without a change of goal.
 - **Confidence:** high.
 
 ### LLS-BHV-TOMAKANOTE-S3-001 -- Differentiated motives can form a real team through one shared action
 
-- **Trigger:** three members possess different reasons for remaining organizationally separate from Liella!.
-- **Observed response:** after communication and explicit motive recognition, all three accept `全力` confrontation with Liella!; later Wien/Tomari formulate an additional shared proposal whose second clause remains withheld.
-- **Model rule:** TomaKanoTe cohesion does not require identity/value homogenization; it can be produced by mutually legible motives plus a jointly chosen action.
+- **Trigger.** Wien wants to beat Liella! Tomari wants to see whether her sister will see this through. The festival offers a way to put both aims to work. Kanon can also see how much the three have already put into practice.
+- **Observed response.** The three choose a full challenge. Wien approaches Tomari first with a further idea. Both take it to Kanon. Tomari takes up Wien’s unfinished phrase. When Kanon calls out トマカノーテ, Wien objects to the name, Tomari allows she does not dislike it, Kanon thanks her (E375–378,394–414). Watch the run from single file to abreast. A raised arm that can look like a push in one picture falls back into the rhythm of a stride (E415–417, E-run).
+- **Model rule.** Common work and a desire to compete can both be real before an agreement to commit to a contest. Watch whose initiative the team accepts.
 - **Revision state:** **STRENGTHEN** authentic-team status.
 - **Confidence:** high.
 
@@ -3635,18 +3637,38 @@ S3E05 established that a serious attempt can test what her sister feels. E64–7
 
 - **Trigger:** one-school/one-Love-Live-entry rule collides with two active Yuigaoka groups and public desire for all eleven together.
 - **Observed institutional response:** headmistress schedules a school-festival representative-deciding contest for the following month; the non-selected group cannot enter Love Live!.
-- **Observed member response:** both sides accept contest rather than exploiting informal authority or forced merger.
-- **Model rule:** current Yuigaoka governance resolves representational scarcity through a visible competitive procedure while leaving relational cooperation possible.
+- **Observed member response.** Chisato alone gives two short replies during the first visit. The representatives affirm the plan together on a second. They heard the terms before the invitation and before the trio’s own decision (E102–111,380–381).
+- **Model rule.** Accept an announced contest as the route to selection. Keep how it will be judged and what every individual wanted separate.
 - **Result:** contest outcome remains OPEN.
 - **Revision state:** **RESOLVE PROCEDURE / OPEN OUTCOME**.
 - **Confidence:** high.
 
+### Starting practice · S3E07
+
+Keke rewards Mei for sounding excited at just the right moment. Natsumi’s equally exuberant shout is for her finished edit. Ren speaks of the final competition. Natsumi’s reason for composure is that she is thinking beyond entry. Shiki can support Kinako’s goal in English and question her arithmetic in Japanese. Sumire asks for a count. Shiki gives Kinako back the condition about the missing three. No answering cheer. Compare Chisato calling for practice after making room for two people’s feelings on the roof. Only the call to practice is shown there (E56–98,245–249).
+
+### Recruitment under pressure · S3E07
+
+- **Trigger.** Four members who want to look in on practice discover a pair about to leave (E112–130). They have instructions to recruit and a sister available.
+- **Response.** Mei nominates Natsumi. A family tie counts as access for Kinako and difficulty for Natsumi. Mei and Kinako show the gear, Shiki gives directions. Even after a failed approach and attempted escape Shiki can put her back in front of the pair. The pitch overreaches. The group changes tactics and asks for the two girls’ views. Shiki describes her enjoyment. Mei contrasts nine with eleven and even after a refusal asks to be believed (E131–188).
+- **Limit.** The comedy does not cancel the objection. Neither the withdrawal from the two nor Chisato’s later caution cancels the pressure on their messenger. Kinship fails to secure a private hearing too (E208–210). High confidence locally.
+
+### Kanon at home · S3E07
+
+Aria gets the benefit of the new repairer’s exuberance before Kanon objects to the division of labor. Credit to Father for all those earlier repairs comes after the effort of doing one. An expectation of a good dinner survives the joke (E195–203). Practical responsibility can include pride, protest and a request for a return.
+
+### Room to move · S3E07
+
+- **Tomari.** Uses both hands alone for a gesture made with Wien as Natsumi holds their wrists on a screen (F61, E10–17). The white stem at her ear gives no access to what she hears. Naming the activity as practice leaves plenty out of the account.
+- **Wien.** Protests physical familiarity in the yard. She later approaches Tomari closely. Kanon runs up and both move in to pass something on (E19–26,394–406). Initiating contact to say something privately is a different matter from submitting to a welcome.
+- **Two devices.** Tomari by her tank, then the mint screen. Wien and Shiki are already there when the frame changes to purple. Wien is shown over the second device and puts it away. This is better evidence for the second viewer than for the first (F613–615,622). The same passage from the Shanghai show runs across the change of color. Compare willingness to watch with unwillingness to join.
+
 ### S3E07 prospective-rule summary
 
-- Keke future implementation: **PRESERVE OPEN**; no new career/education route selected.
-- Keke parents' final position: **PRESERVE OPEN**.
-- Mengmeng method evaluation: **PRESERVE OPEN**.
-- Kanon Vienna plan: **PRESERVE** renewed intention; no new logistics.
+- Keke’s implementation remains OPEN. Retain the Beijing university announcement and her pledge to continue onstage. Renewed narration supplies evidence of commitment without a second decision.
+- Her parents’ final answer remains OPEN.
+- Keep her judgment of Mengmeng’s method OPEN. The pressure she experienced is itself evidence.
+- Preserve Kanon’s intention to go to Vienna after graduation. No new logistics. Here she makes room for conversation. In Shanghai she could also confront her friend very directly.
 - Tomari school-idol `価値`: **PRESERVE unresolved**.
 - Eleven-person public wish: **PRESERVE as social pressure/desire**, not member mandate.
 - Exact TomaKanoTe `そして…` after victory: **OPEN**.
