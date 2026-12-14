@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 345; `STALE` 16; `SUPERSEDED` 58
+- Recorded totals: `CANDIDATE` 347; `STALE` 15; `SUPERSEDED` 59
 
 ## Namespaces
 
@@ -27,7 +27,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 3 | 6 |
 | [`azur-lane`](reconstruction_index/azur-lane.md) | 5 | 5 |
 | [`blue-archive`](reconstruction_index/blue-archive.md) | 6 | 7 |
-| [`chiramune`](reconstruction_index/chiramune.md) | 5 | 5 |
+| [`chiramune`](reconstruction_index/chiramune.md) | 6 | 6 |
 | [`classroom-of-the-elite`](reconstruction_index/classroom-of-the-elite.md) | 3 | 3 |
 | [`cornered-mouse`](reconstruction_index/cornered-mouse.md) | 4 | 4 |
 | [`cosmic-princess-kaguya`](reconstruction_index/cosmic-princess-kaguya.md) | 1 | 1 |
@@ -39,7 +39,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
 | [`konosuba`](reconstruction_index/konosuba.md) | 63 | 63 |
-| [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 3 | 5 |
+| [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 3 | 6 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 24 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
 | [`medalist`](reconstruction_index/medalist.md) | 2 | 2 |
@@ -115,6 +115,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `blue-archive:suou@game` | [`blue-archive-suou-game-character-monograph-20261210-01`](reconstruction_index/blue-archive.md#blue-archive-suou-game-character-monograph-20261210-01) | `CANDIDATE` | `E` | `1e9941a8b081af97b8fa9851551f55ded622183b` |
 | `chiramune:asuka-nishino@light-novel` | [`chiramune-asuka-nishino-light-novel-asuka-monograph-20261117-01`](reconstruction_index/chiramune.md#chiramune-asuka-nishino-light-novel-asuka-monograph-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
 | `chiramune:haru-aomi@light-novel` | [`chiramune-haru-aomi-light-novel-haru-monograph-20261117-01`](reconstruction_index/chiramune.md#chiramune-haru-aomi-light-novel-haru-monograph-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
+| `chiramune:kuranosuke-iwanami@light-novel` | [`chiramune-kuranosuke-iwanami-light-novel-monograph-20261214-01`](reconstruction_index/chiramune.md#chiramune-kuranosuke-iwanami-light-novel-monograph-20261214-01) | `CANDIDATE` | `C` | `a1297b8eb7090d2c79a360eeb567fd8df9d64233` |
 | `chiramune:saku-chitose@light-novel` | [`chiramune-saku-chitose-light-novel-saku-monograph-20261206-01`](reconstruction_index/chiramune.md#chiramune-saku-chitose-light-novel-saku-monograph-20261206-01) | `CANDIDATE` | `B` | `187888be19066e5ddb410ba432364d65520603e9` |
 | `chiramune:yua-uchida@light-novel` | [`chiramune-yua-uchida-light-novel-yua-monograph-20261115-01`](reconstruction_index/chiramune.md#chiramune-yua-uchida-light-novel-yua-monograph-20261115-01) | `CANDIDATE` | `C` | `7d8ece76cbefeea3eb1d7cd02d4ca99e41966d4a` |
 | `chiramune:yuzuki-nanase@light-novel` | [`chiramune-yuzuki-nanase-light-novel-yuzuki-monograph-20261123-01`](reconstruction_index/chiramune.md#chiramune-yuzuki-nanase-light-novel-yuzuki-monograph-20261123-01) | `CANDIDATE` | `B` | `2c737335c530e592df242ed5a376a57c59efd45d` |
@@ -215,7 +216,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `konosuba:yunyun@original-light-novel` | [`konosuba-yunyun-original-light-novel-monograph-20261128-01`](reconstruction_index/konosuba.md#konosuba-yunyun-original-light-novel-monograph-20261128-01) | `CANDIDATE` | `B` | `0b5993ec76a6019104a109cf09ea8b0d385e57ef` |
 | `konosuba:zesta@original-light-novel` | [`konosuba-zesta-original-light-novel-monograph-20261129-01`](reconstruction_index/konosuba.md#konosuba-zesta-original-light-novel-monograph-20261129-01) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `legend-of-the-galactic-heroes:paul-von-oberstein@original-novels` | [`legend-of-the-galactic-heroes-paul-von-oberstein-original-novels-macrp-full-reference-20261214-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-paul-von-oberstein-original-novels-macrp-full-reference-20261214-01) | `CANDIDATE` | `B` | `d1c482ceaa5b6058015c1c7c98af857b674f5bb9` |
-| `legend-of-the-galactic-heroes:reinhard-von-lohengramm@original-novels` | [`legend-of-the-galactic-heroes-reinhard-von-lohengramm-original-novels-monograph-doc04-doc10-20261206-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-reinhard-von-lohengramm-original-novels-monograph-doc04-doc10-20261206-01) | `STALE` | `B` | `b477642a04756102962cbef6cefd2857f8ccb79b` |
+| `legend-of-the-galactic-heroes:reinhard-von-lohengramm@original-novels` | [`legend-of-the-galactic-heroes-reinhard-von-lohengramm-original-novels-monograph-doc04-doc10-macrp-20261214-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-reinhard-von-lohengramm-original-novels-monograph-doc04-doc10-macrp-20261214-01) | `CANDIDATE` | `B` | `a1297b8eb7090d2c79a360eeb567fd8df9d64233` |
+| `legend-of-the-galactic-heroes:reinhard-von-lohengramm@original-novels` | [`legend-of-the-galactic-heroes-reinhard-von-lohengramm-original-novels-monograph-doc04-doc10-20261206-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-reinhard-von-lohengramm-original-novels-monograph-doc04-doc10-20261206-01) | `SUPERSEDED` | `B` | `b477642a04756102962cbef6cefd2857f8ccb79b` |
 | `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | [`legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-macrp-20261214-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-macrp-20261214-01) | `CANDIDATE` | `B` | `d1c482ceaa5b6058015c1c7c98af857b674f5bb9` |
 | `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | [`legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01) | `SUPERSEDED` | `C` | `589435c3ebada7c66aac6b44ed014876d9050423` |
 | `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | [`legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-20261205-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-20261205-01) | `SUPERSEDED` | `B` | `68ebbf120f4f57c5dab2319488823886a378b833` |
