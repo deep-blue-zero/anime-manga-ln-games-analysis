@@ -9,7 +9,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-updated: 2026-12-13
+updated: 2026-12-14
 phase: Television V2 analytical release through E13, retrospective review complete
 project_initialization:
   sequential_analysis_lock: OPEN
@@ -302,6 +302,18 @@ On 2026-11-22 the 16 Git objects below moved intact. Paths are relative to the s
 | `GBC_E13_DEEP_READING.md` | [GBC_E13_DEEP_READING.md](90%20Legacy%20and%20Superseded/V1/GBC_E13_DEEP_READING.md) | `e5b355cfc7ca756d1fd298d361ed103c6c009c594b14944515cf856e948d4098` |
 | `GIRLS BAND CRY Full Series.md` | [GIRLS BAND CRY Full Series.md](90%20Legacy%20and%20Superseded/V1/GIRLS%20BAND%20CRY%20Full%20Series.md) | `6e1996e5a11635030913eebb2669a73d2121659e38285eae3958d7c0e03e6c43` |
 | `SHA256SUMS.txt` | [SHA256SUMS.txt](90%20Legacy%20and%20Superseded/V1/SHA256SUMS.txt) | `a4e3a6892d252587cfc6769cfc2c0c9fab8e1b8b1f7f809087441b5d95845c06` |
+
+## Noncurrent independent Gemini provenance layer (`INDEPENDENT_GEMINI_AV_V1`)
+
+The 28-file `INDEPENDENT_GEMINI_AV_V1` comparison set frozen on 22 November 2026 and reviewed in the [final audit](08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md#where-independent-authorship-ends) is archived in separate `Gemini Independent AV/` subdirectories for provenance and cross-model traceability only:
+
+- `02 Sequential Readings/Gemini Independent AV/` — 13 episode readings (`E01_AV_READING.md` through `E13_AV_READING.md`);
+- `03 Longitudinal Ledgers/Gemini Independent AV/` — 8 cumulative ledgers;
+- `04 Specialist Synthesis/Gemini Independent AV/` — 3 specialist syntheses ([Character Reconstructions](04%20Specialist%20Synthesis/Gemini%20Independent%20AV/SERIES_CHARACTER_RECONSTRUCTIONS.md), [Musical Dramaturgy & AV Authorship](04%20Specialist%20Synthesis/Gemini%20Independent%20AV/SERIES_MUSICAL_DRAMATURGY_AND_AV_AUTHORSHIP.md), [Relationships & Ensemble](04%20Specialist%20Synthesis/Gemini%20Independent%20AV/SERIES_RELATIONSHIPS_AND_ENSEMBLE_SYNTHESIS.md));
+- `05 Full-Series Synthesis/Gemini Independent AV/` — 1 full-series narrative and themes synthesis ([Narrative & Themes](05%20Full-Series%20Synthesis/Gemini%20Independent%20AV/SERIES_NARRATIVE_AND_THEMES_SYNTHESIS.md));
+- `08 Audits and Manifests/Gemini Independent AV/` — [independent corpus audit](08%20Audits%20and%20Manifests/Gemini%20Independent%20AV/FINAL_INDEPENDENT_AUDIT.md), [freeze manifest](08%20Audits%20and%20Manifests/Gemini%20Independent%20AV/FREEZE_AND_HANDOFF_MANIFEST.md) and [session registry](08%20Audits%20and%20Manifests/Gemini%20Independent%20AV/synthesis_session_registry.json).
+
+Every Markdown file in these subdirectories carries `status: draft_noncurrent`, `do_not_use_as_current_authority: true` and `do_not_use_as_literary_evidence: true`. **Do not cite these files as current authority or primary literary evidence.** Compared against the raw local SHA-256 digests tabulated in `GBC_V2_FINAL_AUDIT.md`, only repository-required `draft_noncurrent` YAML front matter (recording each file's exact `frozen_source_sha256` and body line delta) and nine local absolute-path redactions were applied; source media, subtitle files, derived clips, working drafts and the thirteen multi-agent checkpoints remain outside Git.
 
 ---
 
@@ -1102,6 +1114,7 @@ V2 files remain under `02 Sequential Readings/`. Historical V1 episode files are
 | V2 evidence and indexes | 202 scene windows, 193 selected Japanese cues, a reconstruction matrix, 84 V1 decisions and the illustrated ending comparison. |
 | V2 full-series synthesis | [Integrated after independent freeze and comparison](05%20Full-Series%20Synthesis/GBC_FULL_SERIES_SYNTHESIS_V2.md). |
 | V2 validation and release | [Character review](08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md), [final audit](08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) and [manifest](08%20Audits%20and%20Manifests/GBC_V2_MANIFEST.md). Current authority takes effect on integration into main. |
+| Noncurrent Gemini provenance | 28 `draft_noncurrent` files (`INDEPENDENT_GEMINI_AV_V1`, frozen 2026-11-22) archived under `Gemini Independent AV/` subdirectories in `02`, `03`, `04`, `05` and `08` for provenance only; not current authority or citable primary evidence. |
 
 ---
 
