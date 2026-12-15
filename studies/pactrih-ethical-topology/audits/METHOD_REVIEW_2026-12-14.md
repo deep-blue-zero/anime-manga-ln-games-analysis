@@ -196,8 +196,32 @@ P survives without extreme mistreatment in Tamaki’s explicit concern for Komar
 
 The seven first screenings comprise one two-profile Maebashi sample, one Silent Witch profile and the four cases selected here, three of them from Makeine. Five had T unsupported, four I, and one each on P/A/C/R/H. Among those four disputed cases, the final proposal leaves one T deferral and none on I. This is a purposive, clustered comparison. The grandmother and Yuina differ even within one work. Neither the unselected eligible population nor a matched conflict-heavy denominator is known. The opportunity requirement poses a plausible selection risk. The repeat does not establish a rate, a genre effect or a historical cohort bias. Future reviews should compare first decisions and matched supersessions separately, stratify by series, coverage and voluntary opportunities, and include ordinary lives and thinly drawn conflict roles. Do not use genre as an admission feature.
 
+### Additional comparison with the version hidden
+
+Two further readers received the same 14 files at the same commit, the same instructions as each other and one full protocol each. Erwin and Hange were bounded through V20 and V33 respectively, the grandmother to E07 and E10, and Rin through V19. Only the generation line and administrative version paragraph were masked. Rowan read 1.0 and Jasper read 1.1. Neither saw scores, earlier decisions, the hypothesis or the other text. Readers could recognize characters and selected their own passages.
+
+| Case | Rowan T/I | Jasper T/I |
+| --- | --- | --- |
+| Rin | L/U | S/U |
+| Erwin | S/S | S/S |
+| Choko’s grandmother | U/U | U/U |
+| Yuina | L/L | S/S |
+| Hange | S/L | S/S |
+| Fido | L/U | S/U |
+| Kotone | L/L | S/S |
+| Ui | S/L | S/L |
+| Sensei | S/S | S/S |
+
+S means sufficient, L sufficient with limits and U insufficient. Rowan relied on Rin helping a stranger and reporting a risk. Jasper grounded T in chosen trips, saving, company and solitude. Both kept the grandmother unsupported on both axes.
+
+For this additional test, C3 covered the Ordinary Life monograph, a broader packet instruction than the earlier Dear through 037 boundary. For Kotone’s I, Rowan saw limited evidence in declining Misuzu’s offer to do all the work (K5). Jasper also cited steering a fan exchange (Event 008 part 02) and getting a preferred sleeping arrangement (U1 episode 02 part 07). Elm and Ash withheld I within the narrower profile. Voluntary help, sales work and candid requests remain plausible. Keep these routes separate. The readings vary with scope and passage selection, and the exercise cannot decide Kotone’s eligibility.
+
+Both are additional contexts from the same model family. The result checks whether the earlier pattern persists when version cues are removed. It cannot isolate the effect of wording from the choice of evidence or evaluator.
+
 ### Integration boundary
 
 The [governance change](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/955) belongs on `agent/governance` and precedes the [study change](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/956) on `studies/pactrih-ethical-topology`. Preserve the owner hold and require owner review of both. Reconcile the study with the merged governance change and repeat validation before adoption. Until then the merged method governs. After adoption the prompt uses the exact protocol. The version trigger reopens the grandmother once, keeps Miura suppressed on unchanged evidence and routes the other three to independent assessment. An unchanged authority block stays closed. Prior scores and the Rin successor blocker remain untouched.
 
-The protocol declaration and existing schema fields suffice. Shared checks reject a new assessment against a stale or superseded screening and a new evidence review under an obsolete method. Current-only coverage loses older dispositions, so longitudinal comparisons need the ledgers. The study tests reproduced the atlas, verified score parity and the inherited prefix, and passed all 27 tests. The governance maintenance suite passed 46 tests. Exact candidate checks and audit status belong to the PRs. No schedule, owner decision, checkpoint, canonical row, atlas value, source admission or series analysis changes here. Eligibility authorizes only the next independent stage. It creates no obligation to score.
+The protocol declaration and existing schema fields suffice. Before adoption, both append and audit must reject a new assessment that cites an old-method or superseded screening. They must also reject a new evidence review under an obsolete method. These are requirements for [#955](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/955). Repeat both negative tests on the reconciled study branch after governance merges. The separate branches do not establish combined enforcement.
+
+Current-only coverage loses older dispositions, so longitudinal comparisons need the ledgers. The study tests reproduced the atlas, verified score parity and the inherited prefix, and passed all 27 tests. The 46 maintenance tests and the full 578-test suite passed separately on the [governance candidate](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/b8cc810967a61f39b5f903889f2ab667a1e5ac02). Exact candidate checks and audit status belong to the PRs. No schedule, owner decision, checkpoint, canonical row, atlas value, source admission or series analysis changes here. Eligibility authorizes only the next independent stage. It creates no obligation to score.

@@ -11,6 +11,26 @@ do_not_use_as_current_authority: false
 
 # PACTRIH Ethical Topology
 
+## What is PACTRIH?
+
+PACTRIH is a framework for comparing how fictional characters, groups and historical figures make ethical choices. A character’s profile can cover a single season or a particular stretch of a novel. Each letter names one of seven dimensions.
+
+| Axis | What it asks |
+| --- | --- |
+| **P** — Personhood recognition | Do they recognize that other people matter in their own right? |
+| **A** — Autonomy respect | How far do they honor others’ choices, boundaries and refusals? |
+| **C** — Normative constraint | How strongly do promises, duties, loyalties or principles bind them when keeping them costs something? |
+| **T** — Transpersonal telos | How far do goals beyond immediate desires and close relationships guide their conduct? |
+| **R** — Moral reflexivity | Can they recognize their own wrongdoing, weigh competing claims and rethink what they believe is right? |
+| **I** — Instrumentality | How readily do they use other people as leverage or as tools to reach a goal? |
+| **H** — Harm permissiveness | How much serious harm are they willing to cause or allow in pursuit of a goal? |
+
+Each axis is an estimate from **0 to 10**. Higher means more of that trait, so a higher H means greater willingness to accept harm. There is no overall moral grade.
+
+For example, two organizers might devote years to protecting a neighborhood. One invites volunteers and accepts refusals. The other uses personal debts to pressure neighbors into helping. Both show a sustained commitment to the community (**T**), yet they differ in how they respect others’ choices (**A**) and use people to get things done (**I**).
+
+Read the [full definitions](methodology/SCORING_PROTOCOL.md#constructs) or [compare profiles in the atlas](#current-release-and-retained-baseline).
+
 This study root holds the PACTRIH ethical-topology framework, canonical machine-readable data, a reproducible interactive atlas, validation tooling, and audit material. The [release manifest](audits/release_manifest.json) gives the current version and counts. All 100 inherited records remain verbatim; every later row is a scoped character assessment.
 
 ## Intended layout
