@@ -16,3 +16,8 @@ Passing one does not imply the others.
 
 [MAINTENANCE_PILOT_2026-12-14.md](MAINTENANCE_PILOT_2026-12-14.md) reports the
 first run of the assessment-maintenance method.
+
+[METHOD_REVIEW_2026-12-14.md](METHOD_REVIEW_2026-12-14.md) explains eligibility
+method 1.1 and compares it with 1.0. Its
+[evaluator output](METHOD_REVIEW_2026-12-14.json) holds test estimates, which are
+not scores.
