@@ -19,6 +19,8 @@ season2_frozen_checkpoint: LLS_SEASON2_FROZEN_CHECKPOINT.md
 season2_frozen_checkpoint_drive_id: 1a5gTLsDUVMSGCSo8Je_2kVR8admZwvZn
 season2_checkpoint_status: frozen
 season2_frozen_checkpoint_required_before_next_update: false
+season3_frozen_checkpoint: LLS_SEASON3_FROZEN_CHECKPOINT.md
+season3_checkpoint_status: frozen
 next_update_semantic_boundary: S1E01-S3E12 only
 ---
 
@@ -942,7 +944,7 @@ S1E10 should test how the newly named Liella! relation behaves under formal comp
 
 - **State/trigger:** a task-fit center is entrusted before external feedback favors familiar alternatives. A particular school-idol task, not an enduring right to center, is being negotiated.
 - **Distributed response:** Kanon confirms/advocates; Chisato explains conspicuous placement and adds the new-beginning continuation; Ren supplies novice experience and nuanced assessment; Keke dissents then defends with her own reasons. The later singing/Kanon, dance/Chisato, elegance/Ren and brilliance/Keke comparisons occur across three voices, not one omniscient analyst. (C127–146,C245–258.)
-- **Ordinary mediation:** Chisato brings the video response and says she already offered the familiarity defense. A fresh Chisato-associated continuous C218–221 reading competes with older Kanon-reader reports and sparse mouth samples; exact ownership remains OPEN. Comments may relay friends' judgment or partly include tentative consideration. Do not call every relayed clause an endorsement, measured school-wide poll or cruel rejection.
+- **Ordinary mediation:** Chisato brings the video response and says she already offered the familiarity defense. A fresh Chisato-associated continuous C218–221 reading competes with older Kanon-reader reports and sparse mouth samples; exact ownership remains OPEN. Comments may relay friends' judgment or partly include tentative consideration. Do not call every relayed clause an endorsement, measured school-wide poll or cruel rejection. B248 names Sumire as the respondent and Chisato and Kanon for the startled reaction. That tells us who the remark reaches without assigning the earlier reader or the next brief address.
 - **Function/counter:** internal observation, integrated skill and willingness to trust a peer justify retaining her without proving all criticism wrong. Costume praise and appointment do not instantly produce confidence; pressure to continue can itself feel difficult to the recipient.
 - **Follow-through:** Sumire actually occupies the contested role in the represented final performance. Applause and embrace supply participation/recognition, not a qualifying result, permanent center or complete resolution.
 - **Confidence:** high for sequence; qualifications remain on reader identity and exact vocal allocation.
@@ -1123,7 +1125,7 @@ S1E12 should test whether these revised relations survive final Season-1 competi
 
 - **Local relation:** friend and specialist after the demanding S1E11 intervention.
 - **Response:** she is present for Kanon's disappointment without engineering another solitude test or prescribing what the result must mean.
-- **Limit:** do not assign every opening correction or the group's health-first choice uniquely to Chisato. Her expertise is compatible with shared judgment and fallibility.
+- **Different decisions.** Chisato leads the count and likely both corrections and Sumire complains about the load (C1–10). On the day of the show Sumire suggests helping, Keke agrees, Ren suggests stopping early for health and Kanon proposes one review before they go (C250–256). Chisato's specialist authority can coexist with correction from others.
 - **Continuity:** challenge remains a possible mode; it is not her default response to distress. Listening here is not a measured silence or proof of fully repaired equality.
 
 ### Kanon -> Sumire @ S1E12
@@ -1173,7 +1175,7 @@ S1E12 should test whether these revised relations survive final Season-1 competi
 - **Self-authored support:** pupils call Liella! the school's `希望`, ask to help, take on staging and recruit local cooperation. They anticipate regretting extra burden if it prevents the five from performing properly.
 - **Material work:** negotiated time-limited access, construction, individual encouragement along the lit route, filming and practical responsibilities give the offer identifiable effort and constraints.
 - **Received value:** supporters thank the performers, praise the stage and express pride despite second place. Their appreciation is already a return, not a blank debt waiting for victory.
-- **Limit:** C314’s speaker remains unresolved. The practical cleanup and Ren’s continuing proposal are supported, while named pupil identity and final-phrase lip verification remain limited; no named pupil or necessary reciprocal-apology trigger is certified here. Infrastructure makes the performance possible without proving lyric/composition/arrangement authorship or unanimous city intent.
+- **After praise.** Yae apologizes for failing to help them win (C314, B367). Pupils begin organizing cleanup and thanks to the townspeople. Ren calls Kanon into that work and Keke apparently finishes the invitation (C318–319). Watch which side feels it has failed the other. Both have given something and both can feel short of what they hoped to give. No helper demands a win. These actions establish neither a single trigger for Kanon nor a production or writing credit for every participant. [Later evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#late-s1e12).
 
 ### Liella! -> school/community @ S1E12
 
@@ -1184,7 +1186,7 @@ S1E12 should test whether these revised relations survive final Season-1 competi
 
 ### Liella! -> competition @ S1E12
 
-- **Change:** pre-result Kanon values free expression and improvement without yet owning the necessity of winning. After the actual loss, `優勝しよう` becomes a group undertaking with distinct responses.
+- **Change.** Before the result Kanon values free expression and improvement without yet owning the necessity of winning. She tells Chisato how this loss feels. Sumire offers to try again at full strength, Ren takes it up, then Kanon specifies the desired return and changes a wish into `優勝しよう`. Keke insists on continuation. Chisato’s answer implies an intention already present. Commitment can travel in more than one direction.
 - **Constraint:** institutional relief, artistic/relational appreciation and practical cooperation already have value independently of the ranking.
 - **Unknown:** second place and nonadvancement are established; judging reasons, relative ability gap and unfairness are not. There is no guaranteed next victory.
 - **Continuing life:** spring practice, jokes and the written goal place ambition inside ongoing work and companionship rather than replacing them.
@@ -2213,6 +2215,10 @@ Aria says she came to surprise Kanon and consider her future. She delights in bo
 ### Kanon/Liella! → viewer @ S2E08
 
 Kanon addresses people present and those who may watch remotely, presenting Liella!'s and Yuigaoka's roads as potentially crossing with the addressee. The song is Chance Day, Chance Way!; Chance Way is the episode title. Tokyo advancement is subsequently established, while actual rank and competitive causation remain unknown. The invitation is an interpretation of the chosen communication, not a measured voter response.
+
+### Shiki → Mei, after Mei → Kinako @ S2E08
+
+At the projection Mei directs her disbelief at Kinako. Shiki makes herself another possible target with a drawn-out “Me too.” Mei lowers the pointing hand and turns. The joke changes who is responding to whom before Chisato returns to the stage question. B74–75 and E0114–117 identify the turns. Keep the short reaction distinct from a precise assignment of a sound under Shiki’s voice. See [CR4436–4437](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#late-s2e08).
 
 ### Nine-member Liella! relation-system endpoint @ S2E08
 
@@ -3767,3 +3773,77 @@ Clinging gets an easy denial of disappearance. A question about being able to go
 - Ren → Natsumi and Tomari. One injunction about dreams receives two voices and two endings. A worn 夢 in Natsumi’s arms gives the sisters’ answer a history for a viewer of S3E04 (pictures 60, 889 and 1024 there). No evidence that Ren supplied the book or knows its history.
 
 Kanon turns back, and the others follow. Her farewell has time to land on six faces before she asks for one more hearing. They are already holding hands when the performance cuts to them near its close. At the return of the question a listener from that row, Kinako, first gets a turn and then sings with Kanon. The groupings then break up the gate conversations. Keke joins Sumire, Shiki joins Mei, Ren sings with Chisato and Margarete joins the sisters. The last music gives us a version of the exchange in which all eleven can take part. It cannot guarantee that any of these relationships will be easy to maintain (E532–590, W72, W75–77).
+
+<a id="season-three-relations"></a>
+
+## Season 3 · What each person is in a position to ask
+
+[season comparison](../03%20Season%20Checkpoints/LLS_SEASON3_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md) · [evidence and review](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#season-three-review) · [directional comparisons](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md#s3-rivals-decisions)
+
+The eleven entries below follow the pairs and groups in the independent account at G394–404. Each asks what has changed in one direction by the time the other party responds. At graduation several people already have a new claim on someone else’s time. The other person may have a reason to hesitate.
+
+### 1. Kanon and Margarete
+
+**Kanon to Margarete.** The student to whom Margarete was sent for instruction applies for membership in Margarete’s club. That is a genuine reversal in who has to ask. The application does not carry the account of eventual unity the eight have heard. Kanon can still turn down a proposal to charge, insist on giving the show and, with both hands on Margarete’s shoulders, tell her to pack. Her later refusal to join a lesson takes place after a remarkably physical expression of delight at what Margarete has learned and an interruption of a doubt Margarete was trying to express. Her withdrawal gives Margarete time to teach. It leaves the earlier difficulty of getting a hearing intact. [01 F1077 · 02 CR2808 · 05 F598 · 09 E303–353 · CR4454,4489–90,4747–48]
+
+**Margarete to Kanon.** She can object to the arrangement, accept the chance to work together, ask what it was for and even stop Kanon leaving a conversation. The same person who calls Kanon 先輩 with a point to make will turn to her in the ordinary life of the house. Both あんた and あなた occur. Neither can identify this relationship on its own. By spring she knows the special loneliness of arriving somewhere new, has a sister able to help and can speak from experience of being happy afterward. The prospect of help is strongest precisely when she herself will be unavailable. [01 E27 · 04 E85–99 · 07 E220–238 · 11 E23,186–191,255–265 · 12 E11–30 · CR4627–30,4775]
+
+### 2. Kanon and Tomari
+
+**Kanon to Tomari.** Kanon uses the newcomer's opinion about an application immediately. She will have more trouble answering what Tomari wants from a performance. The brief probable はい in an awkward exchange involving both teammates has less to tell us about that than Kanon’s refusal to tell her to quit. At home she creates an occasion for conversation, explains how it might help a song and stays interested when Tomari wants to take back a discourse on jellyfish as irrelevant. She can arrange the occasion to suit herself and be genuinely curious about Tomari. [02 E46–55,231–240 · 03 E352–361 · 07 E292–306 · CR2694,2798,2883,3519,4749]
+
+**Tomari to Kanon.** A suspicion of being used to bring the eight on gives way to concern over what a serious contest might cost Kanon. Both of her estimates can capture part of the truth. At graduation Tomari takes two attempts to ask for something. Kanon’s ribbon is in her hand before Kanon makes a request in turn. Tomari’s アグリーです answers that request before Kanon adds Margarete. Keep the single recipient, the first answer and the eventual pair of addressees distinct. The gift means something even without conveying office or making Tomari the sole person Kanon wants to look after Liella! [07 E375–410 · 12 E337–345,478–494, F778–79,807,852 · CR3523–24,4530,4641,4750]
+
+### 3. Kanon and Chisato
+
+**Kanon to Chisato.** Kanon can confide in Chisato after evading the others. That gives them a chance to disagree and the two groups somewhere to practice. Kanon can supply an idea of a center almost in passing, agree to a contest that could exclude Chisato and refuse a return to a familiar practice place. She takes up the wish to leave something for the next members. The request to make a song is a fresh use for the five. [01 E436–468 · 02 E136–172 · 03 E352–370 · 07 E380–381 · 12 E273–276,297–316 · CR4571–74,4751]
+
+**Chisato to Kanon.** Her preference for Kanon to come back remains audible even as she explains the value of Kanon’s plan to others. Having kept some news from the group for the sake of their concentration, she gives Kanon a chance to celebrate a new direction with her. A viewer has already had that chance, just as a viewer has already seen what the return to a hotel room means to Kanon. When Chisato asks about the trip she gets a very different account. Deliberate discretion would fit. Wanting to enjoy a friend’s news, or being unsure how much to say, would do much of the same work. [10 E297–317 · 11 E93–128,192–196,241–249, F449,452,767 · CR4501,4575,4751–52]
+
+### 4. Keke and Sumire
+
+**Sumire to Keke.** The call to go and help comes early. In person Sumire is prepared to entertain the possibility that Keke has had enough. She also wants to see her sing again. For the viewer that wish has a second life over a picture of Keke by herself. The word of love and the appeal for continued attention from the stage reach many more people than Sumire. Keke can borrow a wish, change its terms and put it to a new audience. There is no comparable proof that Sumire’s words reached Kanon. [05 CR3240–42,3328 · 06 E215–250, F1225–26 · CR3400–01,3470,3496,4589]
+
+**Keke to Sumire.** The gift goes from Keke to Sumire. The small thanks goes back. When Keke says the matter is still a secret, Sumire knows enough to ask a very pointed question. Keeping something to herself and taking Sumire into her confidence can overlap. The pair can set out from the same starting point in the business and disagree immediately over who decides on a schedule. Keke’s last encouragement in Mandarin puts them together after the protest. It cannot give her permission to produce Sumire. [11 E63–71,295–300 · 12 E91–135 · CR4137,4172,4235–40,4517,4583,4753–54]
+
+### 5. Ren and Kinako
+
+**Ren to Kinako.** The student she wants has already worked with her as secretary. That student has just refused a suggestion about the lyrics on the ground that she has her listeners to think of. When Ren hears the end of the work at the board she has grounds of her own for thinking well of this candidate. Kinako’s resistance turns a demand into a request to consider. At the introduction Ren catches a microphone and reminds Kinako she has company. Keep this help separate from their closeness on the competition stage. The two white gloves at Kinako’s chest are hers. [S2E08 E26–27 · 10 E139–145,209–238,353–374, CR3905,3927–29,4014 · CR4594,4755,4784]
+
+**Kinako to Ren.** First she can defend Ren to Ren herself, advertise on behalf of a worried council and suggest someone else for president. Then she can stand. She wants Ren to find her already at work. Ren dates relief to the acceptance and calls her dependable now. Earlier, working on the final song, Kinako had wanted the four to prove they could be relied on. In this other sphere Ren can tell her she has had that trust for some time. [10 E86–123,259–281,325–342 · 11 E152–158,199–237,282–293 · CR4096–97,4171,4595–96,4601–02]
+
+### 6. Ren and the chair
+
+**Ren to the chair.** A new club’s right to apply and the school’s single place in competition require more than Ren’s opinion about the merits of unity. By supper she can report a particular favor, the use of the gym. She speaks of university study as preparation for service. The others have a much higher position ready to give her in conversation than she claims for herself. [01 E407–415 · 07 E99–111 · 12 E288–296,347–348 · CR4266,4592,4597,4757]
+
+**The chair to Ren.** The chair can act in public on a family history. At the presentation she begins with the institution and starts again with Hana. The warmer congratulation comes over a wide view. Later we see her holding a framed picture as Ren addresses the school. The name at the presentation has firmer support than the identity of the figure in the picture. Nothing here gives the chair a personal name or puts Ren in her office. [12 E383–400,421–427, F661–62 · CR4365–67,4373,4528,4643]
+
+### 7. Mei and Shiki
+
+**Mei to Shiki.** Having wanted people to see Shiki, Mei can find herself responsible for making being seen bearable. Shade and an offer to work together in the lab lead to a concrete request for help finishing the song. In the wings Mei offers to take some of the attention herself. After the performance Shiki’s face comes down by Mei’s shoulder. The ease of finding each other later has a practical basis too. Knowing when the turtle needs feeding gives Mei a chance to come to the right place. [03 E311–330,488–519,559–573 · 11 E267–281 · CR2901–06,3017,4169,4604–06]
+
+**Shiki to Mei.** She can mistake Mei’s initial response to a proposal for possible dislike and has to ask. Mei has come with the same wish, to give their seniors a victory. Later Shiki can get a working answer before Mei understands the title she has heard. Shiki looks surprised when Mei agrees to serve on condition that Shiki become her deputy. The chance to be surprised and say yes is valuable evidence in a partnership liable to be described as wordless. [11 E267–281 · 12 E194–222 · CR4253–56,4349,4607,4611,4758]
+
+### 8. Natsumi and Tomari
+
+**Natsumi to Tomari.** The advice to rely on money has a history. Tomari’s recommendation of a city school on behalf of Natsumi’s online ambitions belongs beside it. Her sister’s refusal of the newer ambition feels like contempt. In Ushiku the familiar channel and an apparently mended notebook put two histories of work in view. Natsumi can point to a way to smile even when hurt. Her sister answers the thanks for liking that smile and leaves the subsequent request to go on watching without such an answer. Later the person who wants to be watched is offering to listen for hours or days. [02 E334–345 · 04 F966,984,995–1000, E388–421 · 08 E247–275 · CR3187,4463–67,4614,4759]
+
+**Tomari to Natsumi.** Tomari’s prediction of hurt after the steps recede need never have reached her sister. Kinako credits her with supplying the notebook. We cannot give her every act of care visible in it. A wish to test the worth of her sister’s words later becomes a wish to pursue something with her. Perceptive about each other’s risks, the two can still surprise each other over the name of a jellyfish or a taste for sweet drinks. In answering Ren together they make much the same promise and give it different endings. [02 E469–472 · 04 E354–358 · 07 E169–182 · 08 E286–293,328–338 · 11 E174–179 · 12 E529–531 · CR4387,4479,4615–18,4635–38]
+
+### 9. Margarete and Tomari
+
+**Margarete to Tomari.** Saying a name in a conversation about a person, asking directly about a test score and hailing a colleague to stay are different steps for the pair. The forecast of a big audience, the news of failure and the argument over an early ticket are opportunities to find out what the other girl can take. The hard comparison between Margarete’s 90 and Tomari’s 100 can make room for a joke about effort. We see Margarete lean in to Tomari before the two of them approach Kanon. After a later public thanks, the first visible reach is Margarete’s open left across Tomari’s curled right. Tomari had been the one to push earlier. [02 E473–476 · 03 E21–62,242–244,554–558 · 05 F219,225 · 07 E394–410 · 09 E17–31,386–393, F1014–16 · CR4492,4625,4632–33,4760–61]
+
+**Tomari to Margarete.** She can let her partner speak for herself on being asked to join the eight. At home both can be watching Shanghai again, apparently separately. The name attached to the spare jellyfish delights Mei and puts Margarete in a peculiar position in the company of the sisters. After two rounds of competition Tomari can tell Margarete directly how much she likes her singing. She wants to build their next performances around it. The reply commits Margarete to the group. Joint responsibility for the next practice program is evidence of a further choice to work together. Neither proves a standing position at center. [07 E182–194,211–215 · 08 E286–293 · 11 E169–183,255–265 · 12 E184–193 · CR3582,3633,4503–04,4640,4762]
+
+### 10. Five, four and two
+
+**The five to the six.** The four workers responsible for a common song initially include two from each year below the founders. It is Mei who can enlarge that company. At the next competition the people whose future parts are at stake can ask the assessor for lessons. In Tokyo it is hard to imagine Kinako’s prominence without the attention of her seniors. For nationals a different four ask for time to propose an idea. They know what they want to give the five and what it would mean to do it on their own. Senior planning helps create that opportunity. [08 F771 · 09 E268–367 · 10 CR4000,4007 · 11 E152–158,199–237 · CR4480–82,4490,4505,4547]
+
+**The six to the five.** A question from a first-year can prompt Ren to say there is still time. Kinako’s message reaches Kanon while she is still traveling. A request for the red ribbon leaves an empty place among five collars. Kinako’s objection to the loss of company gets a response about memories from Kanon and a much larger response already in preparation. The edited farewells include three voices in the exchange with Ren. Across the performance space the six listeners link hands too. Both lines can be seen already joined. We do not see them run the show. [11 CR4156,4163–64 · 12 CR4376–82,4387,4397–4408 · CR4530–38,4763,4770–71]
+
+### 11. Sunny Passion and Liella!
+
+**What comes from the previous winners.** Keke’s memory of an earlier encounter and Mei’s collection provide two histories of attention. The shelf, spines and lights beside the pictures in episode 11 match Mei’s room far better than Natsumi’s. A beach pair with blond and violet hair appears again, partly hidden, in the room with the third-title goal. The two settings permit us to see fandom survive the move into competition. They do not identify a new occupant or every figure in the prints. [S2E04 addendum L35,47 · 06 CR3383 · 11 F659 W85 CR4157–58 · 12 F321 · CR4764]
+
+**What comes back.** Mao and Yuna can speak before the number of what is at stake and the peculiar value of the time available. Afterward Yuna can name an unrealized dream and Mao venture that Liella! might have done it for them. There is no answering conversation to certify that the eleven heard either assessment. The achievement can matter to the previous champions while the school display, two prizes and the competitors’ own account do the work of establishing the result and its significance to the winners. Carry the distinction between a school and a group in the earlier claims about precedent. [S2E03 E188–196 · 09 E372–375 · 11 E313–319,377–384 · CR4199–4202,4494,4511,4647,4765,4788]

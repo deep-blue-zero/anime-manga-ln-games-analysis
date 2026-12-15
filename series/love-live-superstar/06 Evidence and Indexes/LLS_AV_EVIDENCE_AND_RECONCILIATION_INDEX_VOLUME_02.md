@@ -5,7 +5,7 @@ artifact_id: LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02
 artifact_type: evidence_index
 generation: V2.4
 status: active_provisional
-source_boundary: prospective GPT and reconciled evidence through S3E12
+source_boundary: Japanese television episodes through S3E12, 32 historical audits, four new GPT readings, 36 reconciliations and three season checkpoints
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -15,7 +15,7 @@ logical_entrypoint: LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md
 
 # Audiovisual Evidence and Reconciliation Index · Volume 02
 
-This volume continues the [same evidence index](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md) with the prospective GPT readings. The earlier volume holds the historical audits, common protocol and independent-run receipts. Each entry distinguishes the first inspection, comparison and later checks.
+This volume continues the [same evidence index](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md) with the prospective GPT readings. The earlier volume holds the historical audits, common protocol and independent-run receipts. Each entry distinguishes the first inspection, comparison and later checks. The [late caption review](#late-caption-reach) qualifies earlier entries. The [Season 3 evidence](#season-three-review) includes the comparison sequence, cross-review and targeted checks.
 
 <a id="s3e09-source-note"></a>
 
@@ -2400,3 +2400,197 @@ blind_order_scope: source roles through individual seals and this reading before
 pending_av: A01-A32
 ---
 ```
+
+<a id="late-caption-reach"></a>
+
+## When a name in a caption changes the reading
+
+15 December 2026. This is a dated correction to the episode and season records at the S3E12 edition. Use the [nineteen decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md#late-speaker-decisions) with the contemporary accounts. The only story evidence for each change comes from its own episode. Neither the date of arrival of the broadcast captions nor the date of the new listening gives the first readers access to either.
+
+B numbers here count blocks in the supplied NHK E Japanese subtitle member. Add the signed offset once to get approximate BD seconds. C numbers index the corrected Japanese dialogue for Season 1. E numbers in Season 2 use the local episode's convention. Match words and their neighbors before attaching a name. A single speaker can continue over a break, two speakers can share a block and the two written witnesses may be related. Offsets and the 95th percentile of absolute residuals describe retrieval, not lip synchronization. No retiming of a master or replacement of its wording.
+
+| Episode | Seconds added | Anchors | 95th percentile in s | Member SHA-256 |
+|---|---:|---:|---:|---|
+| S1E07 | −6.657 | 186 | 0.620 | `1caf107f134fd1dd4ce6c278355f7184f2d726d0a10021c251c03ecc6df0dba1` |
+| S1E08 | −4.831 | 184 | 0.621 | `0861ed7d2eef5c6ac51c08ed31aa28e4165502b7d083b0ba9ea67c1c3b3e9d9d` |
+| S1E09 | −6.979 | 184 | 0.622 | `72278ab9aaebd21678a23cb2fa1024f1c1e42047bcf1635242d15eac3935a6d7` |
+| S1E10 | −7.520 | 206 | 0.592 | `0fb0a020f7d034472767f6b3e2dbe190704a1a4069b1201f06749bbc1ea25a51` |
+| S1E12 | −4.331 | 187 | 0.651 | `7a786fb969e3c9c955007ae85967b7bf69762d4119af199ad30a1afa55912968` |
+| S2E03 | −35.579 | 374 | 0.005 | `493b01b58e83e83e04a578372bbe116a937815396eb9fbf64f03d3dd4c505855` |
+| S2E06 | −37.395 | 379 | 0.005 | `af247d084c38e15f5388a1010be5b9c8d8ff1de11c0dca640b719f637b4211a0` |
+| S2E08 | −37.443 | 399 | 0.005 | `d67fcac534e8387a0a9b0de5f177285a145e1175a8357e0696fc69b651efa4f7` |
+
+**Where the text suffices.** In S1E08 B378 puts the five names next to ソングフォーオール. That is a documentary reason to prefer the earlier heard form over the longer C360 on the question of performance. B377 leaves two earlier calls together without naming the middle caller. The picture opens from the huddle to the school grounds across this passage. Its exact timing against the words cannot be read off a caption. In S1E09 B277 gives four names for the stare at Kanon. It assigns an ensemble joke to the four watchers, leaving individual audible participation and headcount untested. In S1E10 B248 names Sumire on the answer and Chisato and Kanon on the startled response, without naming the preceding reader or the next speaker. These refinements need no second performance pass.
+
+Elsewhere a name stops short of an answer. B360 in S1E07, B390 in S1E09 and B361 in S2E03 leave a remark about the house, the running proposal and the reaction to the center proposal without a personal credit. The five who laugh in B363 do not solve the earlier exclamation. B367 in S2E06 marks the hesitation as 鬼. B368–369 leave the reassurance after the contract question open between the earlier readings. Keep the existing observations, including dissent, at their own strength. No new listening is claimed for these episodes.
+
+<a id="late-s1e12"></a>
+
+### S1E12 · Two decisions on the roof and two apologies after the result
+
+Read with the [episode reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S1E12_GPT_AUDIT_RECONCILIATION_V2_4.md) and [Season 1 delta](../03%20Season%20Checkpoints/LLS_SEASON1_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md), especially the latter's L145 and L201–202 at this edition. CR4425–4433 revise the actor limits and the account of cleanup. O and G below are the original GPT and independent Gemini episode readings. The old decisions remain the record of what their sources then supported.
+
+**Who knows when to stop?** The title plays across the stair landing. We hear a count, corrections to Keke’s breathing and Sumire’s stopping place, then the door and the practice dismissal. Chisato's voice comes into the foreground with her body. She looks back. On the reverse view three are already down. Sumire brings her head up to complain. The instructor, who has just sounded so cheerful, seems to wonder if she got carried away. B22 names Chisato on the count and B23 and B25 identify the answers. The continuing voice and its emergence support O303 and G128 on the coach. No view of either fault, no allocation of individual breaths from the mix. B25 includes the startled pickup missing from C5. Keep C11's printed leg complaint alongside a less certain hearing of the ending (SUBTITLE_DIVERGENCE_SUSPECTED). The useful contrast is with Kanon wanting more running.
+
+When snow falls, Chisato finishes relaying a message, still large in the foreground. **Behind her**, Sumire bends with Keke across her back and suggests helping. Keke lifts her head to agree. B258–259 sorts the start of this exchange. A lower, more measured voice observes the snow. Ren’s name is on that observation. The voice and her mouth movement continue through the advice to put health first and finish early (C253, B260). Kanon turns during the advice. Ren lowers her arms during Kanon’s answer. Kanon proposes going to help after a review of the choreography and Ren welcomes the plan. B262 contains both speakers. G165 identifies Ren correctly. O546 allows Chisato to support shortening practice. Supporting a plan is different from voicing the proposal. The pupil who wanted extra sets can propose how to limit them. The same group can need correction from its coach and from one another.
+
+**Who failed whom?** Nanami calls to Kanon (C308, B363). Kanon herself gives the short, halting report and apology. A braided pupil demurs and thanks her. Another, with shorter hair, says she was proud and moved. We hear a distinct wavering apology over three performers listening. B367 names **Yae** on C314. This supplies the missing name and supports G188 on the helpers’ side of the exchange. O83 puts the longer line on the wrong side and too early. The causative in 勝たせてあげられなくて concerns helping somebody else to win. It does not specify a defect in stage construction. Keep the direction of the apology stronger than a match to a particular back-turned figure, exact addressee or ownership of the following breath.
+
+The pupils have work left. One calls for cleanup, another remembers it and a third mentions thanking the town. Ren addresses Kanon and starts わたくしたちも…. B370 places her name before what reads like a single sentence. The earlier return also heard one continuing voice but did not verify the final phrase against a speaking mouth. At the closer return, Ren stops, Keke turns and articulates the predicate as a brighter voice offers to clear up. Prefer a shared sentence, with Keke on C319. Keep the earlier hearing as the serious alternative. B369 has just put two visible speakers in one block. No interruption or assent from Kanon need be invented.
+
+Kanon's quiet recognition does not name the thing she has just understood. Chisato checks on her. The address to Chii, the admission of frustration and the repeated reference to the help received give the account a direction. The second formulation adds the pain of the opportunity having ended. Small reactions at B373 and B375 probably belong to Chisato. The helpers have already said they received something. Kanon feels she returned nothing. Admitting a counter-apology makes the sense of reciprocal failure more concrete, without making that one utterance a sufficient explanation of her decision. Keep CR0850 on accompaniment at its earlier precision.
+
+**Who offers another attempt?** Keke probably calls Kanon's name (C328). Sumire moves out beside Kanon and articulates the invitation to give it everything again (C329, B381). Ren answers from the far left (C330, B382). The projected invitation differs from the airier response. The printed names and successive mouth changes outweigh a guess from the polite ending. Correct O1140 and the allocation at G191, including the erroneous positive assignment of the assent to Keke retained in CR0854. Neither the invitation nor the assent yet specifies winning.
+
+A quieter wish, a projected first-person repetition, the smiles of the people here, the wish to celebrate together, then three ways of naming the song. Kanon reaches 優勝したい, revises it with いや, catches and offers 優勝しよう. A wish has become something the others can answer. Sumire treats it as obvious, Keke insists on a future, Chisato claims an intention from the outset and Ren affirms the school. C339–342 rest on voice and picture changes, without four personal caption credits. Preserve reciprocity as a powerful reason to want this outcome, the possibility of pressure and the different things people bring to the new offer. Neither pleasure in the work nor competitive ambition has to be born at this instant.
+
+<a id="late-s2e08"></a>
+
+### S2E08 · One more sleeper
+
+[Episode reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S2E08_GPT_AUDIT_RECONCILIATION_V2_4.md) L58 and CR1990, now with CR4436–4437. After the room brightens during Keke’s presentation, Kinako raises her head and asks if it's morning. Mei points at her in disbelief. Shiki, previously sitting with arms crossed, stretches. Her mouth opens and rounds during two long sounds. Mei breaks off her pointing gesture and turns. The switch of attention is the joke. Shiki volunteers to be counted in too.
+
+“Me too” is the best reading. The earlier water-like hearing is intelligible. Even before seeing the words, a fresh listener heard something like みーずー but preferred the English answer in context. Nothing in the exchange prepares for or acts on a request for water. E0116–117 (L141–142) and B75 both give 四季 the English and メイ a brief reaction. Treat these as related written evidence. The moving mouth helps identify the speaker but cannot decide the consonant. A short catch overlaps and Mei's open-mouth pose comes a little late for it. Keep the captioned reaction stronger than the allocation of that particular sound. The text stays unchanged, with the earlier SUBTITLE_DIVERGENCE_SUSPECTED retained as dissent. Neither actual sleep nor a rule about every English utterance follows.
+
+This check concerns S2E08 alone. In [S2E12](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md) the owner's direct report places Kinako after Keke, Sumire and Ren, then Mei on 私も, Shiki in English and Natsumi after her. At the later rally CR3731 separately supports Shiki answering Mei’s mounting excitement. The higher sound underneath remains less certain. The sound and the meaning of one answer need no borrowing from the other episodes.
+
+### Source and review record for the corrections
+
+The new questions followed the existing GPT audits, Gemini comparisons and available bounded returns. These returns concern new checks of the caption evidence. No matching original reviewer was available to resume on the present surface. S1E12 had a reported cleanup continuation, conflicting allocations after the loss and no earlier targeted return on the coaching and weather exchange. S2E08 had a repeated hearing by one observer. The new evidence raises specific questions about turns crossing the limits of a caption and the apparent disagreement over the English. Each received one new independent GPT inspection on the first-party video surface, frozen before the new textual comparison. No new Gemini inspection. The integrator was exposed to the prior readings, labels and owner guidance. Selected checks on the same route do not add independent witnesses.
+
+Source SHA-256 and stream identity, neoDESU BD, 1920 × 1080 HEVC video 0 and Japanese stereo AAC at 48 kHz. Technical identity and cue mapping were checked again against the episode records. The S1E12 Japanese stream is 2 and S2E08 is 1, both starting at zero.
+
+| Episode | Video file | Corrected Japanese ASS |
+|---|---|---|
+| S1E12 | `5e3835dbc844aea8fa2bc9ab5e2a71572a35e42f588e7d2d3631319aea7c40ad` | `323ac359bd597237eae77be3cd496b825162e38fb0bf0b58f11203b127724c1a` |
+| S2E08 | `bfd752916b457febd93cdda74beb708af8a4ad02ec1ed102c195018d6d347830` | `467cecb5142d554c04949d44a71d6bccd27e8abf4c359cb9a6496bb613b839a3` |
+
+GPU decode, resize and H.264 viewing copies, 1280 × 720. Picture PTS relative to the left endpoint, explicit ordinal samples from the Japanese stream to the exclusive right endpoint, no other audio, subtitles or chapters. Decoded source sample slices and copy compared at zero lag by second. The coefficients below test transport only. All picture packet times matched within 1.01 ms. These checks do not turn the tool’s picture sampling grid into native frames or establish the physical origin of a sound.
+
+| BD seconds | Pictures | Lowest normalized correlation | Copy SHA-256 |
+|---|---:|---:|---|
+| S1E12 89–112 | 552 | 0.99183 | `d50190593166b9cfc03300541f51e3f83720a0f135526365b967249408069701` |
+| S1E12 784–807 | 551 | 0.99867 | `e1cb1870a70f738e535616564c6a2fadffd807cc3e988147453897f0b1c37b1e` |
+| S1E12 1187–1291 | 2494 | 0.99820 | `9c487d5bb4a3542a67de08b093a8afa7431587e8a09d156b2fcf63098961ec38` |
+| S2E08 209–223 | 336 | 0.99978 | `f13351d98f8704c9db12c60a36189e158621c7e5c6c3c09331330988740071c0` |
+
+Actual Japanese mixed sound and sampled pictures were available together in each case. Windows below are local seconds from each copy's start. The observers consumed the continuation pages, rechecking areas affected by image display limits. Sampling and even the last audible fraction vary with the delivered window. No cut-, consonant- or speaker-isolation claim rests on a nominal edge.
+
+* **Opening and snow.** A fresh reader saw and heard both copies without texts, then opened the C and B extracts. Each had a 0–23 s pass at 0.5 fps. A closer look at 10.5–23 at 4 fps followed the dismissal and objection. Snow checks included 0–3.5 and 6.5–11.75 at 4 fps, 2.45–7.7 at 2 fps and 11.5–21 at 3 fps, with additional short picture and sound checks. The integrator heard and saw 0.8–20.8 at 1 fps, 6.5–20.9 at 0.8 fps and 10–20.56 at 2 fps in the relevant copies. First report `ae1dab731884f09fd5399643ad9ebbbd2b145380354cb770b217ae2ec9c7a143`, comparison `13c25bbc27726047dbaa8055de87cbec313ab41945c4cfcc1e879b7fec30847e`.
+* **Result and recommitment.** A separate reader had the local C308–342 text for navigation, without the broadcast credits, readings or hypotheses. Windows spanning 0–104 at 0.5–4 fps with overlapping returns, notably 13.6–20.6 at 3, 28.75–33.25 at 5, 39.8–47.8 at 2, 59.5–67.5 at 3, 60–65 and 61–67 at 4, 92.8–95.2 at 4. The integrator checked 4.7–21 at 1, 28–33.8 at 3 and 61–65.4 at 4. C328 relies primarily on the first reader. First report `eb47b0209dcc8122243ca3b2c5db3b03ea8dfc99e64c37cc4dcc313c402cb0c2`, comparison `4d02089934b904c2289c661212055aa091f818ae54d0df5d4ac6f10abb8f429d`.
+* **Projection.** A third fresh reader assessed 0–14 at 1 fps without texts, then examined the exchanges at 2.5–8 fps including 4.8–7.8 at 6, 7.55–9.8 at 8, 8.1–10.1 and 9.45–11.7 at 6. Overlap, a final 9.3–9.8 picture return and shorter sound checks separate the long answer from the possible catch. The integrator checked 3.55–11.55 at 1.5 and 7.55–10.05 at 4. First report `300f56d45e2a4c640d5f51ab5b3e91851bcf9ae5bb5fa2a0086e39a161b58838`, comparison `fc465836d321f8dc8110d795af71fa18d1542258006db0c6e7ef0bfb2fed3514`.
+
+Two other readers challenged the proposals against Japanese excerpts before weighing the supplied observational evidence. They had text and reports, no fresh sound or picture claim. One tested the late S1E12 sequence and the all-Ren alternative and earlier speaker hypotheses. The other checked the remaining caption comparisons, retaining distinct offscreen, acoustic and label limits. Its objection about missing support for Sumire's C329 in that packet is answered only by the separate result review. Both advised against extending names beyond their local force. GPT 6.3 Astra by requested inheritance, high effort requested for these observations and reviews. Exact serving variants and effective effort unverified. The sole integrator checked the differences against the Japanese and the corresponding earlier records. All media, full texts and working reports stay private.
+
+<a id="season-three-review"></a>
+
+## Season 3 · Testing the two accounts of graduation
+
+[GPT checkpoint before comparison](../03%20Season%20Checkpoints/LLS_SEASON3_FROZEN_CHECKPOINT.md) · [Season comparison and accepted changes](../03%20Season%20Checkpoints/LLS_SEASON3_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md) · [CR4438–4800](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md#season-three-decisions) · [Independent checkpoint](../03%20Season%20Checkpoints/Independent%20AV%20V2.4/LLS_SEASON3_INDEPENDENT_AV_CHECKPOINT_V2_4.md)
+
+### Evidence and order of reading
+
+The season comparison uses the Japanese television episodes through S3E12. It starts from the twelve episode reconciliations at `aec4f8522e4b19a882c48e72271a66455f07b30d`, title tree `0e89653fb4a87d6af874c9d427a991b175b75fe1`. That edition contains two distinct kinds of reading. Episodes 01–08 have historical GPT accounts with audits. Episodes 09–12 have new GPT readings frozen before their respective comparisons. All twelve have already encountered their independent episode accounts through reconciliation. **The separation here is from the independent season interpretation.** The separate series retrospective and supplemental material stayed outside the comparison.
+
+The controlled edition contained Japanese cue text, the episode addenda, State, Behavior, Voice, Relationships, Music, claim decisions and evidence entries for 01–12, plus the prior Season 2 reconciliation. The episode entries specify the pictures, clocks, listener reports and measurements behind each audiovisual proposition. A cue search cannot check a speaker’s timbre. A returned observation does not confer first-person hearing on a later reader. No one undertook a fresh continuous audiovisual season pass. The new season-specific checks used text, previously retained pictures and direct comparisons of existing measurement records. The additional earlier-episode listening work has its own [source and review record](#late-caption-reach).
+
+The coordinator was the sole integrator, with repository and accepted episode context. The four working contributions had distinct functions. P, C and M were separate, bounded GPT contexts. Requested deployment by inheritance was GPT 6.3 Astra, with extra-high effort requested for P and C, high for M and the two later display reviewers. The surfaced identification was Codex based on GPT-6. Exact service model, variant and effort could not be independently confirmed. No configuration claim is evidence for an audio or image channel.
+
+| Reader | Inputs before release and actual work | Limit and test that survived |
+|---|---|---|
+| Coordinator | Accepted episode accounts, prior exit tests, selected Japanese, claim and ledger returns. Ten tests fixed before integrating P, M and C. | Exposed to earlier work. Tested who could alter an assignment, what the absence of a founder actually cost, the difference between choosing and announcing, and which earlier predictions still lack an adverse case. |
+| P · checkpoint_p | Access to accepted records from the start. All twelve addenda read through, including returns to clipped joins. Prior delta, final State, Behavior and Relationships, selected earlier entries and Japanese contexts across the season. | A season reading with inherited episode evidence. No blind source claim. The two answers to Kinako and the inability to find someone in the same room again became the opening and closing test. |
+| M · checkpoint_m | Selected Japanese music, response and making passages in all twelve before accepted evidence. First observations sealed. Then all twelve Music sections with a return to the third, episode checks and selected decision, evidence and other ledger passages. | Text and existing observation records. Tested when a performance changes the listener’s options, who can initiate a creative choice, the timing of a response, the distinction between the in-story audience and the viewer. |
+| C · checkpoint_c | Japanese dialogue across all twelve, omitting marked music lines, before accepted evidence. First observations sealed. Then prior tests, evidence, character and decision records, first challenge, followed by separate review of the three other inputs. | Text and attributed episode findings. Pressed the cases of imposed help, the cost of being a messenger and the occasion of a change in address. No automatic assignment of speaker, cause or listener by adjacency. |
+
+On 15 December 2026 UTC the input manifest was sealed at 11:56, the contribution record at 12:09, the pre-comparison reading and its evidence at 12:26:01 and the release of the season witness at 12:26:28. These are the SHA-256 receipts. The checkpoint is published with its original wording, including the three reservations or errors corrected in CR4454, CR4784 and CR4530. The new judgments belong to the delta and the receiving ledgers.
+
+| Record | SHA-256 |
+|---|---|
+| Controlled inputs | `e3851898af7502daf79b2f34b992471fedff3a9fdd5610f1b15e2f5d9594e365` |
+| Coordinator’s ten tests | `f3c2450cb0d2ab32c48dd011409b2a135e2e6fcfb05f72f959f77d46dc5c7d29` |
+| P season reading | `5b57df1386396a50c4fe49a695e2d629eadf21f12f5efe0cc0f18b07f4f7256e` |
+| M text first | `64a583e7881ffddf6cafb41556f674ca5f0f6fbfd4cb1f66cd3c8545e641505a` |
+| M music reading | `761090bd2c5e6ea13655129ca2f270cbe978e532b6e17518f4bc7c617bfd4244` |
+| C text first | `ee2d3bfebae21d27163f2bd37164adbe9d0fe5f8b991ae1eb1c54154719f715b` |
+| C first challenge | `aaef779a70b3545e0401bd7cc36cf32a3e52e09297c9cd43407581db7ebbfa68` |
+| Contributions before cross-reading | `62b3c1c07f4036df3c7ad271d04712be345939b2228af25ea5718302a80d24a4` |
+| C review of the candidates | `3edccff6b29cd4b3fe9e4be5e832ac768b3c302b783f191586f3691735f5bb8e` |
+| Pre-comparison decisions | `62c57ef3c65bada8050b8588cdcf250bb4d6377daf1a8b6c2df9bb9a74dba6db` |
+| GPT Season 3 reading, 62,843 bytes | `1c01ae9212d82a75a8143bb05fe1bbdf530337a660c34b1881d4a6af8caa8b8a` |
+| Pre-comparison seal | `28a988b7edd5150d3bb896cc99b7c6a415efa0797a5b5869da7b248bae01a7b1` |
+| Release for comparison | `96ed74d74121b63d72f0821f2949d62e2f3bfe7f260fb20ffbe6af353cf41e22` |
+
+**What changed before the freeze.** The challenge put the promise to continue before the gate announcement and kept a real opportunity for Ren to offer an alternative to Shiki. It separated Tomari’s answer about a smile from a later request, restored the right of the two first-years to respond in different ways, distinguished the argument between Keke and Sumire from the fragment heard again at the bench and returned the decision about disagreement with Ren to Kinako. The changed support in the stretch, the order of the rehearsal and the proposed appointments, who can report news of a song, the two chains of hands and the redistribution in the last credit entered with episode evidence. The strongest surviving objection was the power to arrange a nominally free choice.
+
+**Pending at release.** The missing words of the two private exchanges in 07, the relation between the playing and the recording in 08, the effect of the lesson on reused choreography in 09, authorship shares in 10, the place and personnel of the singing heard outdoors in 11 and the exact distribution of several short or blended parts in 12 were all withheld. In 12 this included E521, E523, the start of the listeners’ joining of hands at F1058, the prominent sound at E572 and access to the return from E574. Questions about measurement precision and wording differences retained their episode qualifications. None was counted as established in order to open the comparison.
+
+### Independent account and cross-review
+
+G here counts physical lines in the published independent Season 3 checkpoint, 253,002 bytes, `b0df37507d4e0728ccdc3f097441bbd03d9ff476f7065bd6f580c6936fc22483`. Lines 37–671 with final LF reproduce the declared 241,449 bytes, `67cf596c124d316422db5bfb799f692fc5690b136695e7e4dcf36690e26d3fbe`. The English material following that text was checked in its own right. The [first index](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md) records the earlier independent principal d14bcb39 and critic 066712f8, inherited Neon with extra-high effort, earlier draft and checklist prefixes 48268484 and d55c3267, review 98f276d9 and reported separation before exchange. Its season inputs included the previous independent checkpoints alongside episode readings. Zero internal dissent in the earlier account is a fact about that report. It cannot close a disagreement with a source.
+
+| Reader after release | G coverage | Proposed groups and review | SHA-256 of the proposed decisions |
+|---|---|---|---|
+| P | 51–215, 675–694, including the English formulations and previous tests | 124, challenged by M | `18b097d3e99bb0bc97e7aa01f92024647bae281ace79c1ba654a7844236f8405` |
+| C | 216–385, 406–418, including voices, minor characters and changes of address | 101, challenged by M | `82fcfd6cb8cb227a28a1e249baa6e43421ce55864d6dd0d091f938ebca9fbcca` |
+| M | 440–518, 539–542, including all twelve episodes, recurring endings and the sound rival | 87, challenged by C | `cf2ece2a7bf0973b1926a1172e1b11911eefaf25636333651e4fedf0d64f1a2d` |
+| Coordinator | 1–50, 386–405, 419–439, 519–538, 543–674, including the wrapper, eleven relationships, rival and open groups, earlier review and audit claims | 54, challenged by C | `9f804d7a8a770690a30520293f34b25435f119376bdb558e089b3dbc76c7d5ec` |
+
+The second review brief `542b8334fed91ae580468da9c7abe51132f2c820728201140a32b316a3cbbc3a` released the other proposals only after the respective comparison submissions. These were exposed critiques. M tested the P and C prose and 225 proposed groups, `075319d1d8505dbb6e07da2cb0f174e5f041434b1024a0b01fee72f1938dd547`. C tested the M material and the coordinator’s decisions, 141 groups, `f7e85c7748f9e89eb90ef9e3685a6827374c516d0bcf460135e72cd1361483bc`. The coordinator checked the proposals and objections against the episode and season evidence. One decision on the secretaryship absorbs two additional proposals and the school photograph absorbs a second. Thus 366 proposals yield **363 decisions**. Of these, 32 preserve, 76 strengthen, 183 revise, 36 downgrade, 27 reject and nine leave a specified issue open. The nineteen [earlier caption decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md#late-speaker-decisions) are separate.
+
+* M’s challenge preserved the immediate consequence of Keke singing for people looking for her, the difference between a welcome and an apology, and the position of Keke’s hands in Ushiku. It corrected the chronology of naming, the school petition and the three jobs. For the public reply in 08, “can” is decisive. An obligation has fallen away. Keep the competition risk and the pressure of an audience in the same account. [CR4465,4470,4486–87,4495,4530,4626–27,4649]
+* C’s challenge restored Aria’s suggestion and Kanon’s refusal before a later visit, the child’s reassurance and present Kanon’s probable lead, who knew about staying before the station conversation and where to find the challenge over allegiance. It distinguished the right shoulder after the concert, the two sides of Natsumi’s hand chain, the tank transition before the borrowed address, and the different steps in the picture and ribbon sequences. Keep guest identities, workplace names, private approval and future appointments at the level of actual evidence. [CR4466,4504,4511,4526,4604,4694,4712–15,4773–79,4797]
+* The independent account makes a strong case for experience in office and for a large increase in subscribers. Both warranted specific checks after existing results were compared. The reaching hand after thanks, the voice count before nationals and the farewell order have sufficiently close episode checks already. Compare 09 D106 and CR3844, 11 CR4178, 12 CR4378–80. Returning to those records changes judgments without repeating the physical inspections.
+
+### What needed another look
+
+These were targeted returns after the comparison, with earlier season or episode coverage retained where sufficient. Newly seen pictures establish visible detail only. Timestamps are episode-local seconds. None of the season checks generated a new Gemini review.
+
+**The lectern and an earlier office.** At 10 F1093, 1156.614, a hand covers part of an inverted sheet. I checked the visible secretary phrase and recommendation against E358–370, W14–15,27 and CR3997–98. This is a discrepancy between a page and the speech. The page alone cannot supply a missing clause in the audio. The point that exceeded those observations was historical. S2E08 corrected Japanese ASS E26–27, L51–52, from 37.85, has the chair name the student council secretary and Kinako respond. NHK E B14–15 after the −37.443 s adjustment spans 37.847–42.986. E29 identifies Nanami as treasurer, E35–39 supply reasons and E48 identifies Kanon as vice president. Compare CR1982 and Season 2 delta L108. The office was attested before the later speech. This corrects the exclusion of a previous post in 10 and GPT142, while retaining the two descriptions of accession, the missing text and the limits on inferring a deliberate departure. [CR4496,4602,4784]
+
+**The room and the portrait.** The difference between a personal archive and a club decoration matters to G598. Compare 11 F659 and W85, CR4157–58 with the retained shelf details in S2E04. The best attribution is Mei. In a separate picture I checked directly, 12 F321 at 462.212, the objective 目指せ Liella! 三連覇 is at left. At right two beach figures partly occluded by a chair fit Sunny Passion. I leave the red grouping at left unidentified. In 12 F1087 at 1386.9, the portrait of eleven has Mei with a fist out on the viewer’s left, Margarete and Kinako forward, Kanon between the latter two in depth. The portrait is distinct from the much larger school picture. It permits a reading of three prominent younger members, without giving out posts or specifying an exact center. The last stride still changes who commands the picture. The retained picture check including F1093 is sealed under `c632797273d135b13718a5f89dd0933d5f0a450894cc658dfb6c5e1a7289b672`. [CR4537–38,4764,4771,4797]
+
+**What the numbers count.** The episode records left a question about which fields to compare. Two layouts and a competing figure for plays made it unsafe simply to subtract the numbers in G609. I checked S2E06 F435 at 427.135 and S3E04 F995–996 at 1147.813 and 1148.668 with F1000 at 1156.874. Both headers label the figure チャンネル登録者数. The earlier page gives 3657人 with 50 on the item. The later one gives 6.78万人. The beret portrait, surviving name and smoothie and medley material support the same channel. This is strong evidence of substantial growth to a displayed approximation of 67,800. There is no observation here of a specific signup, the course or cause of growth, earnings or a change of heart by Tomari. [CR1710,1785,3145,4463,4613]
+
+A new bounded visual reader, display_comparison, had only the question of comparability, selection and four images for this observation. The juxtaposition itself was a cue. No proposed number, candidate reading or earlier interpretation preceded the observation `8c7d917e15535fab0f90b020120f0602fd0a4df089d3d63eeba6c29bde84400c`. The separate critic check_pair then saw both readings, G597,604,609 and the relevant Japanese contexts. That exposed challenge `30fee9caa0a35bbbf3f5337ecd0222d63b90b715bb4d4bd12fb2a0c513b9d306` added no firsthand pictures or hearing. It supported the header comparison and opposed a grammatical census or motive for the jacket. The coordinator’s additional picture and text checks are sealed under `eacb51002e0410ed6a793db89117912e2850090b8925736a6a4002135f3e4572`.
+
+**Ren’s earlier turns and choice of dress.** Direct text checks at S1E08 C324, L366, 18:49.02 and S2E07 E678, L696, 21:45.78 recover different constructions. Speaker confidence comes from CR0610 and the S2E07 reconciliation L110,133. The latter identification remains probable. Neither bare print nor a viewer’s impression of closeness changes the grammar. At S1E09 C60–61, L102–103 compare CR0712 on the chair’s proposal. The choice that permits a difference of dress cannot explain a particular navy jacket at graduation. See the [voice comparison](LLS_CHARACTER_VOICE_MODEL_LEDGER.md#season-three-answers).
+
+<a id="season-three-crosswalk"></a>
+
+### Review crosswalk for the independent account
+
+Each line maps one of G594–615 to a decision below. The independent account reports adopting sixteen changes and retaining six confirmations. These are separate adjudications of their substance, including the implications of G619–631, the naming and exposure statements at G635–671 and the English restatement.
+
+| G and review item | Current disposition and decisive check | CR |
+|---|---|---|
+| 594 · MAJOR-01 | Accept the correction to Kinako’s office on the earlier announcement. Page and delivery differ. Neither a complete script nor a change of mind at the microphone follows. | 3997–98,4602,4784 |
+| 595 · MAJOR-02 | Restore the story question about the second-years. In 08 E347–363 they lead the eight’s answer. Giving direction, teaching and the idea for nationals add evidence for their contribution. Keep independent proficiency and the future six as harder tests. | 3702,4484,4505,4794 |
+| 596 · MAJOR-03 | Separate a proposed internal +7 semitones from comparisons between versions. The independent 10 L185 gives .9043 for +3 and .9407 for +8. Preserve dependence on alignment, pooling and excerpt. The recorder material returns before the board material. | 4027,4029,4704,4799 |
+| 597 · MAJOR-04 | うれしい can close a clause, いい歌 is a noun phrase, 知らない modifies はず and 大勢いる can end Ren’s thought while she retains わたくし. Margarete’s pointed 01 E27 for Kanon precedes narration about Chisato at 02 E12–13 in a recap beginning at E6. Keep G’s cue numbering separate. | 2547,2691,4559,4598,4626–27 |
+| 598 · MAJOR-05 | Accept removal of the clubroom attribution at 11 F659. Prefer Mei on the shelf and lighting comparison. Keep 12 F321 separate. | 4157–58,4764,4789 |
+| 599 · MAJOR-06 | Record the revisions to route notation as editorial history. A marker cannot show that a particular eye, ear or meter covered a whole passage. | 4438,4798 |
+| 600 · MINOR-01 | Restore Kanon’s reach. Compare the eight’s aim, her role in organizing the stream and the force of her response to Margarete in 09. Margarete retains the decision about center. No emotional diagnosis from a frequency. | 2808,3832,4454,4542,4566 |
+| 601 · MINOR-02 | Keep strain alongside trust. Nanami names the time cost and proposes a personal approach. Several people will help short of becoming president. Chisato learns the dance result before sharing it, Kanon tells her little about the cost of Vienna. See 10 E82–104,175–187 and 11 E241–249. | 3960,3971,4144,4546,4751–52,4780 |
+| 602 · MINOR-03 | 11 F449 already shows success before F767. An audition result establishes no job. At 12 E389–393 the softer congratulation is over a wide view. Window levels cannot identify a synchronized whisper or isolate a public address system. | 4143–44,4367,4515,4528,4757 |
+| 603 · MINOR-04 | 06 E245 exposed, sound rising by E246, Vienna over music at E249. Earlier 我 and a difference between Japanese and Mandarin qualify the new resolve. The later appeal leaves education open. | 3375,3404,3471,3476,4472,4688 |
+| 604 · MINOR-05 | Keep Ren’s workplace 母 in 10 E92 and the later shift by audience. S1E09 gives institutional context for 12 F548. A personal reason remains open. | 0712,3887,4363,4596,4786 |
+| 605 · MINOR-06 | Separate the earlier hair change, ceremonial flowers and tubes, bags and the gifted neck ribbon. In 08 heed the exposed advice, Kinako’s model, the notes by the tank near 676.84 and only then Shiki’s 姉者 at E225. | 3686–87,4376,4694,4743 |
+| 606 · MINOR-07 | The mother offers cake in 04 E231–236. The overlapping rebuke around 603 s has no secure speaker. In 08 F1285–86 preserve the printed grouping of eight and three under one artist. | 3058,3064,3719,4766,4800 |
+| 607 · ADDITION-01 | Keke’s fantasy divides the team name between her imagined interlocutors. Compare 03 E107–126, likely Kanon lead in 06 E272 and her explicit use in 07 E411–414. Tomari denies dislike. Leave ordinary self-naming by the two open. | 2958,3406–07,3603,4457,4772 |
+| 608 · ADDITION-02 | Keep uneven knowledge. Chisato supplies a reason for delay at 10 E308–312. A secret from a friend, care not to distract her and an unseen adjudication are different relations. | 3988,4501,4782 |
+| 609 · ADDITION-03 | 03 E554–558 gives Tomari’s report of hearing about a very early purchase, with no sales record. Accept the increase in displayed subscribers on the four pictures above. | 2911,4463,4613,4674 |
+| 610 · CONFIRMATION-01 | Accept the published structure and scope as recorded. The longer list of inputs in the body matters. Keep provenance distinct from authority. | 4438,4798 |
+| 611 · CONFIRMATION-02 | Trace the named previous tests individually. Preserve the order of the promise and result, the distinction between consideration and the newer offer, and unresolved earlier identities. See the delta’s earlier-question table. | 4441,4544–56,4792–93 |
+| 612 · CONFIRMATION-03 | The eight solo and duet endings through Tokyo cover each singer once. Including trio and eight changes that count. All eleven follow nationals. The beat often precedes the classroom by about 8½ seconds. Shared sound can start earlier. The final gift has a different ending. | 4022,4720,4725–29 |
+| 613 · CONFIRMATION-04 | Revise the ceiling. 05 Music 08 has an M3 consequence for the search, M2 for what the performance shows about Keke’s prospects. Keep 07 distinct. In 12 retain one event with a five-person gift and an expanded return, with a visible answer from the six before the change in voices. | 4470,4477,4533–35,4663,4681,4720–23 |
+| 614 · CONFIRMATION-05 | Retain particular observations with their limits. The wording in 06 differs, purple emerges under blue in 08, both gloves belong to Kinako in 10, F38 locates a gate in 11 and the two rain passages differ. At graduation keep ribbon, school picture of about two dozen, later portrait of eleven and eleven empty views on the stated counting convention. | 3375,3705,4014,4163,4181,4743,4746,4755,4797 |
+| 615 · CONFIRMATION-06 | Retain all eight rival questions. Correct Mao’s response, the challenge preceding the chart, the unearned first-hand reading of the early loss and the limits on the agency plan. The delta tests both sides of each question. | 4765,4774–83 |
+
+### Where the independent summary and the episode checks part company
+
+* **G622–624.** The full-span A-major fit in *Special Color* survives more than one test. Keep .9374 and the .7378 phone comparison with the earlier independent conditions. The 1196–1284 s checks in 03 CR3023 give .93657 on the MP3 and .89480 on the original mid signal. A pooled fit cannot diagnose the exact error in an earlier estimate. The question about the four belongs with the story. On the roof in 07 the extra WEBRip B246 at −1.620 s gives the same unlabeled 770.140–772.540 interval. Neither Kinako nor Natsumi can be certified on that basis. [CR3586,4790,4794,4799]
+* **G625–626.** In 09 the 1.43 s transition does not time a redesign discussion. Compare the independent episode L169–170 with W54–55, CR3837–40,3847. A 1.145 s run of paired zeros occurs inside black. Footfalls and faint sounds elsewhere matter. In 10 the independent episode L151,156,218,376 distinguishes 1202.71479–1206.60785 before the stage from 1414.25523–1416.37333 after the ending. The 2.118 s stretch cannot be an inner part of the 3.893 s one. Compare original floating-point results of about 2.710 and 1.855 s in that order. In 11 the relative change across the rain survives changes of bandwidth better than the absolute centroid. At 12 W73 a very low floor still leaves signal. [CR4001,4024,4181,4392,4795–96]
+* **G627,631 and the closing summaries.** Retain the reported hearing of は in 12 and cite を at E521 with the two texts and later hearing. Keep Sumire probable at E523. The neighboring speech’s chronology concerns the object of 見てきました. Retain what Kinako could have seen. The joined hands are there by F1058. Several mouths and one prominent sound at E572 do not name every singer. The return supplies no corresponding evidence that the six hear these new parts from across the field. [CR4371,4385–86,4397–98,4404–08,4783,4791]
+
+The checks close the season at the strength of the observations above. Disputed readings remain visible where they change a claim. No remaining accepted season inference requires the missing words, isolated performances, private procedures or subsequent events. The [music ledger](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#season-three-listeners) preserves the episode-level differences in what a number can accomplish.

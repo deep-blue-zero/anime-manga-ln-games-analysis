@@ -19,6 +19,8 @@ season2_frozen_checkpoint: LLS_SEASON2_FROZEN_CHECKPOINT.md
 season2_frozen_checkpoint_drive_id: 1a5gTLsDUVMSGCSo8Je_2kVR8admZwvZn
 season2_checkpoint_status: frozen
 season2_frozen_checkpoint_required_before_next_update: false
+season3_frozen_checkpoint: LLS_SEASON3_FROZEN_CHECKPOINT.md
+season3_checkpoint_status: frozen
 next_update_semantic_boundary: S1E01-S3E12 only
 ---
 
@@ -1284,7 +1286,7 @@ S1E12 should test whether S1E11's fear-integration and internally portable suppo
 - **Trigger:** second place after substantial preparation and school/community help.
 - **Response:** `ダメだった`, the short `ごめん` and later `私　悔しい` acknowledge pain. Kanon does not turn this result into a declaration of no talent, inability to sing, being a burden or withdrawal.
 - **Revision:** this is a consequential counterexample to automatic failure-generalization, not proof that the earlier pattern can never recur. Supporters' appreciation and the others' participation remain part of the circumstances.
-- **Limit:** the longer C314 apology must not be added to Kanon's evidence until its disputed owner is resolved. Failure's cause and every private fear are also unestablished.
+- **Limit.** Kanon apologizes briefly at C309–310. Yae gives the longer apology after the praise (C314, B367). Kanon’s later frustration supplies her own account of felt inadequacy. It cannot tell us what caused the ranking or exactly what occasioned the realization.
 - **Confidence:** high locally; recurrence under different conditions remains OPEN.
 
 ### LLS-BHV-KANON-031 — Received communal investment plus meaningful loss can generate reciprocity-driven competitive commitment
@@ -1307,9 +1309,9 @@ S1E12 should test whether S1E11's fear-integration and internally portable suppo
 
 ### LLS-BHV-CHISATO-016 — NARROW: health-first preparation is established at group level
 
-- **Context:** intensified preparation includes technical correction, Kanon’s request for additional sets and visible fatigue among companions.
-- **Response:** health-first practice, an early finish and helping the student workers remain available choices even close to the Tokyo performance.
-- **Attribution:** this is secure as a group decision. The precise opening coach and disputed C250–255 owners remain OPEN; do not use these lines to make Chisato the sole governor of everybody's limits.
+- **Context.** Chisato counts and most likely corrects breathing and position. Her bright dismissal gives way to audible panting, a complaint from Sumire and her own recognition that she may have gone too far. Kanon nevertheless wants additional sets.
+- **Response.** When snow falls, Sumire proposes helping the student workers and Keke agrees. Ren explicitly puts health first and proposes finishing early. Kanon makes room for a review of the choreography before helping. Ren agrees.
+- **Attribution.** C1–10, B22–29 support Chisato as coach. C250–256, B258–262 and the visible speaker changes give the later decision a different distribution. Someone capable of wanting more practice can also propose how to limit it.
 - **Rule's scope:** Chisato's specialist role can coexist with care and shared agency. This episode neither repeats an imposed solitary test nor demonstrates an infallible, always-gentle coaching ethic.
 - **Confidence:** high for the group's local limit; narrower for an individual causal rule.
 
@@ -1323,12 +1325,12 @@ S1E12 should test whether S1E11's fear-integration and internally portable suppo
 
 ### LLS-BHV-KEKE-016 — PRESERVE / NARROW: private-information asymmetry continues after defeat
 
-E12 shows no new whole-group disclosure of Keke's earlier private results-related condition. Sumire remains the last established peer confidante; this does not certify every offscreen person's knowledge. Keke assents and states `Liella! はこんなところで終わりません`; C329 `また全力で挑みましょう` is a separate disputed turn and is not her voice-model evidence. Continued spring activity does not establish a parental waiver, an exact results threshold or whether an offscreen conversation occurred. Preserve the privacy asymmetry without treating every action as a concealment strategy.
+E12 shows no new whole-group disclosure of Keke's earlier private results-related condition. Sumire remains the last established peer confidante; this does not certify every offscreen person's knowledge. Keke likely completes the cleanup proposal and calls Kanon's name, then explicitly insists `Liella! はこんなところで終わりません` at C340. Sumire makes the earlier invitation to try again and Ren agrees (C329–330, B381–382). Continued spring activity does not establish a parental waiver, an exact results threshold or whether an offscreen conversation occurred. Preserve the privacy asymmetry without treating every action as a concealment strategy.
 
 ### LLS-BHV-SUMIRE-014 — Stabilized recognition can support another member's ambition rather than defend one's own status
 
 - **Trigger:** Kanon's concern about imposing limits the proposed stage; later, loss prompts a shared victory proposal.
-- **Response:** Sumire calls out over-restraint, licenses a bounded amount of asking as school representatives and receives `優勝しよう` with `当たり前でしょ`.
+- **Response.** Sumire calls out over-restraint and licenses a bounded amount of asking as school representatives. After defeat she offers a fresh all-out attempt (`また全力で挑みましょう`, C329) before Kanon specifies the desired result. She then receives `優勝しよう` with `当たり前でしょ`.
 - **Rule:** visibility sensitivity and competitive ambition can contribute to collective scope. Received recognition is a plausible enabling context, not a proven sole cause of this response.
 - **Limit:** praise, theatrical frustration and rough banter coexist. This does not make Sumire always correct, purely selfless or immune to future replacement anxiety.
 - **Confidence:** high locally; medium for a broader recognition-buffer model.
@@ -1343,14 +1345,14 @@ E12 shows no new whole-group disclosure of Keke's earlier private results-relate
 
 ### LLS-BHV-REN-010 — STRENGTHEN: co-bearing receives further material support
 
-Ren reports continuation assurance and her father’s offer of funds. She tells Saya she is happy to live with her again (C233); Saya reciprocates and expresses pride in helping protect Ren’s mother’s school (C234–236). Students and local collaborators also take on work. These are concrete changes to the context of `わたくしが頑張るしかない`, not proof that all financing is complete or grief and responsibility have vanished. After defeat, Ren remains inside collective activity rather than restoring unilateral control. Model sole-duty behavior as responsive to circumstances, while preserving Ren's own active gratitude and care.
+Ren reports continuation assurance and her father’s offer of funds. She tells Saya she is happy to live with her again (C233); Saya reciprocates and expresses pride in helping protect Ren’s mother’s school (C234–236). Students and local collaborators also take on work. These are concrete changes to the context of `わたくしが頑張るしかない`, not proof that all financing is complete or grief and responsibility have vanished. After defeat Ren addresses Kanon and initiates an offer to join the cleanup that Keke appears to finish (C318–319). She can also accept Sumire’s initiative (C330). Model sole-duty behavior as responsive to circumstances, while preserving Ren's own active gratitude and care.
 
 ### LLS-BHV-REN-015 — Shared institutional support permits pride without exclusionary gatekeeping
 
 - **Trigger:** school continuation has been assured and a community-supported performance has still lost the ranking.
 - **Response:** `結ヶ丘は一番の学校です` values a shared institution after support and loss. It is not used here to deny the legitimacy of another activity.
 - **Contrast:** the accepted earlier prestige logic remains history; the same formal register can now serve belonging and shared effort.
-- **Limit:** C329's precise owner stays OPEN. Neither formal diction nor C340's later Keke turn identifies it backward.
+- **Limit.** Sumire proposes a fresh effort and Ren assents (C329–330, B381–382). The polite invitation is a useful counterexample to identifying Ren solely by register. See [S1E12 recheck](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#late-s1e12).
 - **Confidence:** high for the contextual function, not a permanent end to every gatekeeping risk.
 ---
 
@@ -2226,7 +2228,7 @@ E8's recap reports song completion after greater closeness with the group. Compl
 
 ### Mei utility-conditioned belonging — PRESERVE / OPEN
 
-Mei contributes her labelled declaration and participates. Her blunt retort and stadium enthusiasm differ from 生で見てえ～！ and ありがたきお言葉…！ during SUNNY PASSION's well-wishing; the latter is not an office utterance. Advancement supplies no actual uselessness/failure test, and the unfinished Shiki anecdote retains its missing predicate.
+Mei contributes her labelled declaration and participates. Her blunt retort and stadium enthusiasm differ from 生で見てえ～！ and ありがたきお言葉…！ during SUNNY PASSION's well-wishing; the latter is not an office utterance. Advancement supplies no actual uselessness/failure test, and the unfinished Shiki anecdote retains its missing predicate. The planning scene also gives her a target that shifts mid-retort. Pointing at a sleepy Kinako, she has to turn toward Shiki when the latter stretches and includes herself (E0114–117, B74–75). Keep the joke local. It does not test whether either could be trusted with a task.
 
 ### Keke concealed Shanghai/result burden — PRESERVE / OPEN
 
@@ -2847,7 +2849,7 @@ The six E11 rules keep their respective triggers — `LLS-BHV-KANON-S2-011`, `LL
 
 ### Verification state of the current application
 
-The owner’s playback identifies the first sequence of replies. Kinako affirms what Keke, Sumire and Ren have said. Mei says `私も`, Shiki answers “Me too.” in English and Natsumi follows. G12 separately identifies Shiki’s later English reply and Mei laughing underneath. For this episode, applying −37.548 s to the broadcast captions aligns them to the Blu-ray (BD) subtitle clock. That correction cannot synchronize individual audio and video samples.
+The owner’s playback identifies the first sequence of replies. Kinako affirms what Keke, Sumire and Ren have said. Mei says `私も`, Shiki answers “Me too.” in English and Natsumi follows. S2E12-R1/R2 and CR3731 support the second English response by Shiki to Mei. G12 hears Mei laughing underneath. The higher sound’s owner and cause remain less certain. For this episode, applying −37.548 s to the broadcast captions aligns them to the Blu-ray (BD) subtitle clock. That correction cannot synchronize individual audio and video samples.
 
 At the bench, the Japanese-track reviewer hears one clear sigh before the question. The native caption places Natsumi’s name below Kinako’s sigh. The coordinator’s pictures show Natsumi speaking while Kinako stays still. In a later listening check, the coordinator hears a firmer voice ask the question, pause before `先輩たちは` and return with `それは分かっていますの` after Mei’s lower reply. The name and mouth movement correct the first listener’s provisional attribution of the question to Kinako.
 
@@ -3988,3 +3990,47 @@ She reminds Kanon how little she needs and reports practical help from her siste
 
 - **Ren.** Ren secures special access and explains why the chair granted it. She has much less to say about attaining a position imagined by a friend. Answering as a graduate, she can speak about what the entire school has made possible (E287–296,421–460). She checks the name レンレン, leaving the larger prospect unanswered.
 - **Chisato.** She can want to leave something at school after the objection to leaving an inscription. Her question about where to perform gets the proposal past the end of competition and as far as listeners. The question itself remains unanswered at the table (E297–316). Chisato’s own way of bringing the five together ranges from a scare to making them supper. In the photograph she starts another piece of play but leaves the count to Keke (E229–247,277–285,461–468).
+
+<a id="season-three-choices"></a>
+
+## Season 3 · What happens when the first answer is no?
+
+[season comparison](../03%20Season%20Checkpoints/LLS_SEASON3_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md) · [evidence and review](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#season-three-review) · [decisions and alternatives](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md#s3-argument-decisions)
+
+These are qualifications to the named S3 behavior entries through episode 12. A short reference such as KANON 012 expands to LLS-BHV-KANON-S3-012. Where an earlier heading recurs, use the episode, action and claim number as well. An expectation below describes a way to test a reading. It supplies no future event.
+
+### Letting a person try her own answer
+
+**KANON 002, 003 (02, the viewer estimate), 004, 005, 010–012, 014.** A useful change to the rule about separation is to ask whose idea of a good trial survives. Kanon applies to work with Margarete after the eight have heard what she hopes will eventually happen. Margarete can keep her preferred rival and have her in the club too. Kanon can propose a center as if the matter were obvious. Margarete decides. The refusal to charge, the insistence on trying even after the poor turnout and the assurance that Tomari will eventually understand all show how much Kanon still reserves to herself. On the evidence of the viewer estimate, Tomari understands at least one part of their task very well. Kanon does the conditional arithmetic on Tomari's forecast. [01 E530–590 · 02 E136–204,473–521,559–606 · 03 E21–62 · CR2725–26,2808,4451,4454]
+
+At the café, a comic lecture on the merits of conversation gives way to a good reason to let Tomari talk, even if her account of jellyfish never improves anybody’s singing. Kanon sustains an agreement that could cost her or the eight the chance to compete this year. Tomari will have to reckon with what losing could mean to Kanon. When Margarete proposes that Kanon join a later practice, Kanon can decline. It is possible to want more contact with someone and think they have a use for a room without you. Give most weight to the instances where a particular person is free to act differently afterward. If the price of someone’s refusal were a project Kanon could still save by stepping in, would she leave it to them? Her look through the window cannot settle that. [07 E252–306,354–410 · 08 F771 · 09 E327–367 · 12 E148–175,222–228 · CR3519,3522–24,3836,4252,4482,4490]
+
+**CHISATO 001, 003–006 and SHIKI 001.** Chisato can allow Kanon time to decide and still tell her what she wants. When Shiki objects to the responsibility of center, Chisato comes back with a different conception of the job. Ren has already made it possible for Shiki to take part without it. The intervention forecloses a way out for the moment. Shiki’s answer in the lab and her later answer to a call to practice matter separately. In Shanghai Chisato presses an exception through hesitation. Back at school she holds out for a contest. In each case something is preserved by altering a condition. The burden can move onto somebody who had reasons to say no. A useful further test would be a second sustained refusal after Chisato believes she has solved the first objection. [01 CR2577 · 03 E374–418,443–478,488–519 · 06 E271–300 · 07 E99–111,380–381 · CR4459,4571–74,4608]
+
+At her last shift she can say what success would mean, play at announcing it and admit the small loneliness of leaving this work. The care she gives a single round serving survives that larger prospect. Her wish to leave the others free to concentrate explains a delay in telling them. When she can share her news with Kanon she gives it a form her friend can enjoy. It would take quite different evidence to generalize from this to a practice of hiding disappointment or to a single explanation of Kanon’s account of Vienna. [10 CR3918–19,3986–88 · 11 CR4056,4072,4143–44 · CR4501,4751–52,4782]
+
+### Speaking for someone who is there
+
+**KEKE 002–005, SUMIRE 001–003, MENGMENG 001, KANON 007–009.** A gap in an application, reluctance to ask parents for time and a wish to receive friends in the usual way each make a different demand on a helper. Mengmeng gives her sister an audience before asking for help. Sumire invokes the need to rescue Keke before hearing Mengmeng’s request. She eventually allows for the possibility that Keke could be satisfied and asks for something for herself. Kanon starts by answering a difficulty with Keke’s own earlier question. By the second address from the stage there is a public quite ready to hear a commitment. A welcome has made room for Keke to say it. It has also raised the cost of walking away. Keep the return of Sumire’s voice by the bench in the account of what Keke faces. It cannot tell us what Kanon knew of that conversation. [05 E265–346,615–666, F1062–64 · 06 E215–258,271–300 · CR3354–55,3400–04,3431,3470–71,4470–73,4589,4644]
+
+The same difficulty can survive an exchange of places. Keke cuts short a call, then arranges company for the friend who called. She also takes a declaration of professional equality as the occasion to propose managing Sumire’s schedule. Compare the earlier small thanks for a gift, the polite refusal to a scout and the resistance now. Sumire can accept something from Keke, take an independent decision about work and value their shared future. Agreement over a destination is weak evidence of permission to organize the journey. A stronger test would be Keke receiving a refusal of one particular engagement after she has gone to the trouble of arranging it. [11 CR4137,4147,4172 · 12 CR4232,4238–40 · CR4517,4586,4590,4753–54]
+
+**NATSUMI 003–005, 007–009 and TOMARI 003 (02, concern after the retreating steps), 004–007, 009–011.** Hold Natsumi to the account she gives after stopping Kanon. Having offered the security of money in place of disappointed hopes, she now wants her sister to see a risk she takes with some knowledge of its cost. The notebook gives her friends reason to offer another account. It does not tell them what time at school is worth to Tomari. Tomari has spent part of her own time finding out. Her apology and her later accusation can be entirely consistent. To the visit to her room she has the strongest objection possible on the visitors’ own terms. They are interrupting work on the very thing they came about. Her movement toward Natsumi begins before Natsumi has offered the full extent of the time she is prepared to give back. [02 E334–345,469–472 · 04 E205–264,287–307,354–421 · 07 E169–182,208–213 · 08 E192–202,247–285 · CR4464–67,4614,4634–38,4759]
+
+This makes Natsumi’s later response to being placed behind others especially informative. She can seek another attempt without having to beat Tomari. At graduation she has a very different opportunity to make use of other people’s efforts. The news report about the officers prompts an objection from Mei and Natsumi lowers the phone. The photograph the others want requires more work and gives her a place in the picture. Neither case shows what she would do with an excellent story she could record unobserved. The earlier complaint over the use of Liella!, Shiki’s proposed penalty and the much larger audience now visible make the missing case consequential. [01 E314–357 · 04 F995–1000 · 09 E329–349 · 11 E250–255 · 12 E210–225,461–470 · CR2642,4255,4350,4463,4613,4617]
+
+### When a method works too well
+
+**SHIKI 002–004, MEI 001–004.** A phone in Shiki’s hand gives the group a lead on Natsumi. The object that gets Natsumi moving toward her sister later makes the problem of permission comically literal. Kinship is the reason given for sending her and a good reason for her reluctance. The group respects the first-years’ reply considerably better than it respects its messenger’s. Shiki can also be the first to see a need for a visit. The advice she gives outside Tomari’s room includes a demand for a smile. It may be harder to meet for someone who wants to look dependable. Keep the bodily and vocal responses on either side of Kinako’s demonstration. [04 E154–159,196–202 · 07 E126–195 · 08 E177–202,212–226 · CR3050,3056,3509,3661,3686–87,4609–10]
+
+Mei’s best answer to a problem is often another participant. She offers her own work to Shiki, later asks Shiki and Kinako to join the four and checks with Margarete. She can find fault with successive proposals for the final without getting any further herself. At the end, Shiki gets an answer from a president before Mei knows the title is hers. Mei is already directing practice by the time she asks who is in charge. Mei’s condition for serving changes what Shiki has to decide. A future disagreement over Tomari and Margarete’s program would test whether what works between the two can extend to people who are tired of being told to do more. [03 CR2901–06 · 08 CR3695–96 · 11 CR4159–62,4169 · 12 CR4253–56,4349 · CR4605–07,4611,4758]
+
+### Taking advice from somebody who disagrees
+
+**WIEN 005 (03, attendance), 007–012, 014–016 and TOMARI 012–014.** The evidence of interest can come from somebody else. Tomari has heard how quickly Margarete bought a ticket. She can challenge a complaint about the crowd without being able to certify the order of sale. Later Margarete can oppose a visit, take part and defend the need to compete against her fellow performers. Give her objection to an appearance of special treatment the same weight as the ready pleasure of beating Mei at a game. A friend who can challenge her over a test score, bring her a travel question and eventually ask her to stay does more to put her inside a group than an instruction to be sociable. [03 E554–558 · 05 F219,225, E265–346,567–576 · 06 E145 · 07 E182–194 · 09 E109–157 · 11 E169–183 · CR2911,4632–33,4760]
+
+The demand for candor presents a harder case. Criticism has different costs for the two people who should recede and for the person making the judgment. Margarete can find fault, hesitate over her standing to do so, then teach. Compare the role of Aria. She can ask her teacher for gentler treatment, reserve the first taste for her and look forward to the others trying the result. A kitchen gives us a second case before there is any evidence of success at competition. Keep Kinako carrying Margarete on the roof beside the later reversal of support and Natsumi’s separate stretch. Good enough to try again is an immediate, observable standard. Neither a new formation by agreement nor the history behind Margarete’s dislike of consideration is comparably secure. [09 E35–55,96–108,198–230,268–367,431–437, F899,1167–68 · CR4488–91,4624–25,4646,4787]
+
+**KINAKO 001–005, REN 001–002, YUIGAOKA 001–002 and LIELLA 003–004.** Give particular weight to Kinako’s negative answers. She can decline to turn her difficulty as a writer into the words of the song and still find another way to work. She can appeal to strangers to stand for office before Ren has even asked her to take it on. After refusing she looks for an alternative in Margarete. When she does accept she wants a chance to support someone else. Ren has personal evidence of the determination behind a disagreement and reason to ask again. The earlier secretaryship makes this a proposal to a colleague. It leaves a question about overwork on both sides. The episode with no ready volunteer at the usual time offers a better test of institutional continuity than a second championship does. The public address settles who holds office. A dispute between two groups over time or money would test how she uses it. [S2E08 E26–27 · 10 E82–145,168–174,201–238,259–281,325–377 · 11 E282–293 · 12 E407–416,495–515 · CR3891,3903–08,3994,4171,4593–94,4755,4780,4784]
+
+A last distinction matters to the rules about collective choice. When a group undertakes to accept a winner’s request, it can be held to that promise. When Nanami gives no result, Kinako can ask what remains of the obligation. Shiki can go on to ask what the others wanted anyway. Keep those two questions apart. Only the second one gives Chisato and Sumire the chance to recognize their own proposal. [08 E131–144,390–418 · CR4486–87,4781]
