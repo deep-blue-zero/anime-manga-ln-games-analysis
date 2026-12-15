@@ -4,9 +4,9 @@ series: LLS
 artifact_id: LLS_GPT_AUDIT_RECONCILIATION_STATUS
 artifact_type: analytical_execution_audit
 generation: V2.4
-date: '2026-12-14'
+date: '2026-12-15'
 status: active_provisional
-source_boundary: historical V2 and accepted reconciliations through S3E08, 32 of 36, musical backfill and integration verified at 8232c9d, continuation released subject to publication checks
+source_boundary: Japanese program through S3E09, 32/32 historical audits, 1/4 new GPT readings and 33/36 reconciliations, S3E08 and music gate verified at 41affdc18 and merged in PR 957, S3E09 publication and branch checks pending at preparation
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -43,11 +43,11 @@ Both remote heads were refreshed: `main` was `fbd2c92646d0e1098208776c6625c8648d
 | Coverage | Verified kickoff result | This assignment's accepted completion |
 |---|---|---|
 | Historical GPT episode artifacts | 32 files, S1E01–S3E08, 2,203,951 bytes | 32/32 audits. [S3E08](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/957) passed the [branch audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49396526243) at `8232c9d`. See the [readback](#music-continuation-release). |
-| Frozen independent AV artifacts | 36 files, S1E01–S3E12, 5,521,237 bytes; all draft_noncurrent | 32/36 reconciliations accepted through S3E08. The independent run remains frozen. |
-| New GPT continuation readings | S3E09–S3E12 absent from historical episode homes | 0/4 |
+| Frozen independent AV artifacts | 36 files, S1E01–S3E12, 5,521,237 bytes; all draft_noncurrent | 33/36 reconciliations accepted through S3E09. The independent run remains frozen. |
+| New GPT continuation readings | S3E09–S3E12 absent from historical episode homes | 1/4, through the [S3E09 reading](../02%20Episode%20Deep%20Readings/Season%203/LLS_S3E09_DEEP_READING_V2.md). This record precedes publication of S3E09 and verification of the final branch head. |
 | Musical backfill | Through S3E02; six episodes remain | 6/6 assigned backfills complete through S3E08. Integration and readback verified across all 32 episodes. |
-| Historical V2 continuation hold | ACTIVE at S3E09 | Released after the [music audit](#music-continuation-release). Publication checks on this update precede the next reading. |
-| Shared claim/reconciliation registers | No prior V2.4 transition or reconciliation rows at kickoff | [Readback decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#post-s3e08-readback) through `LLS-CR-3738`. The register has 3,765 physical rows, 3,738 distinct primary IDs, 297 exact-primary OPEN and 3,441 non-OPEN. There are 27 legacy duplicate residuals. Physical rows by volume are 695 / 765 / 157 / 287 / 974 / 887. |
+| Historical V2 continuation hold | ACTIVE at S3E09 | Released after the [music audit](#music-continuation-release). [Published with S3E08](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/957). |
+| Shared claim/reconciliation registers | No prior V2.4 transition or reconciliation rows at kickoff | [S3E09 decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e09-accepted-source-specific-records) through `LLS-CR-3874`. The register has 3,901 physical rows, 3,874 distinct primary IDs, 299 exact-primary OPEN and 3,575 non-OPEN. There are 27 legacy duplicate residuals. Physical rows by volume are 695 / 765 / 157 / 287 / 974 / 1023. |
 
 All 68 episode files were hashed. The aggregate SHA-256 over sorted repository-relative POSIX path, TAB, lowercase file digest, LF is `af3e091e36da6a67e88295d37fa80a8bc6b5aa1017cb89b1b4a070e8ddf6c923` for historical readings and `fdc6ceff8855c5c5f6bf818d36cb3c981fabb51d00ca5b0bf23e72ec9fe76f2e` for independent readings. All 36 abbreviated public-artifact hashes in the AV index matched their files. Versions, freeze labels and coverage statements are declarations to audit, not new tests of perception.
 
@@ -551,3 +551,13 @@ The integrator matched the prior episode entries through successive third-season
 The owner’s observation about Shiki led to a [bounded exposed return](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e12-second-reply) on the second English reply in the rally. A separate critic reviewed the evidence after exposure. The decision survives as `LLS-CR-3731` and reaches State, Voice and Relationships. The earlier account retains its original witness count. There is no new music ID or additional episode.
 
 After publication and readback of this release, admit S3E09 under V2.4 from the verified branch. The clean principal receives only earlier accepted evidence through S3E08. Require the independent contributions and critical review, freeze the complete new reading and its AV queue, then compare the existing episode candidate. Only specific remaining needs justify new returns. Proceed one episode at a time, complete the required season work and stop before supplements.
+
+## 2026-12-15 S3E09 reconciliation checkpoint
+
+The [S3E09 reading](../02%20Episode%20Deep%20Readings/Season%203/LLS_S3E09_DEEP_READING_V2.md) and its [S3E09 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E09_GPT_AUDIT_RECONCILIATION_V2_4.md) bring accepted coverage to **32/32 historical audits, 1/4 new GPT readings and 33/36 reconciliations**. Nine events. Wien takes Kinako’s weight in a reversal of their first stretch, moves with the two pupils, then names them as teachers. She reaches for Tomari. Their competition song reworks the prior opening. No official result yet. [S3E09 evidence](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#s3e09-source-note).
+
+The [S3E09 decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e09-accepted-source-specific-records) add 136 records, `LLS-CR-3739`–`LLS-CR-3874`. The transitions comprise 13 PRESERVE, 48 STRENGTHEN, 62 REVISE, 10 DOWNGRADE, 1 REJECT, 2 OPEN. The register has 3,901 physical rows, 3,874 distinct primary IDs, 299 exact-primary OPEN and 3,575 non-OPEN. There are 27 legacy duplicate residuals. Physical rows by volume are 695 / 765 / 157 / 287 / 974 / 1023.
+
+The [S3E08 audit and hold release](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/957) at `41affdc18` passed the [branch audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49401151931) with [no housekeeping change](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49402635475). The [merge](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/f53a5702b7db74d860274797366ea22f5317ebcc) preserved the series tree and [passed](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49405168665).
+
+This record precedes publication of S3E09 and verification of the final branch head. Begin the S3E10 reading after the Repository integration audit passes for the final S3E09 branch head including any housekeeping child. PR review and merge may remain pending. Stop after the Season 3 checkpoint and bounded synthesis. No supplemental evidence or new full-series synthesis.

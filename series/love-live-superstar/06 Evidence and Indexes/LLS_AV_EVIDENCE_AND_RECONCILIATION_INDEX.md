@@ -4,10 +4,10 @@ series: LLS
 artifact_id: LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX
 artifact_type: evidence_index
 generation: V2.4
-date: '2026-12-14'
+date: '2026-12-15'
 status: active_provisional
 scope: Inspection coverage, provenance, independent freezes and AV evidence retrieval
-source_boundary: historical V2 and accepted reconciliations through S3E08, 32 of 36, musical backfill and integration verified at 8232c9d, continuation released subject to publication checks, independent AV 36/36 frozen draft_noncurrent
+source_boundary: Japanese program through S3E09, 32/32 historical audits, 1/4 new GPT readings and 33/36 reconciliations, S3E08 and music gate verified at 41affdc18 and merged in PR 957, S3E09 publication and branch checks pending at preparation, independent AV 36/36 frozen draft_noncurrent
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -22,7 +22,7 @@ This is the single cumulative route for V2.4 AV inspection receipts, source/cloc
 
 The [current map](../01%20Source%20Lock%20and%20Inventory/LLS_CURRENT_STATE_AND_CORPUS_MAP.md) owns current operational state. The [execution plan](../07%20Audits%20and%20Manifests/LLS_V2_4_AV_EXECUTION_PLAN.md), [companion method](../00%20Frameworks/LoveLiveSuperstar_Continuous_AV_Companion_Method_V2.md) and [reconciliation profile](../00%20Frameworks/LoveLiveSuperstar_AV_Reconciliation_Profile_V2.md) govern the work. The [claim-revision ledger](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md) owns accepted formulations and transition history; this index points to them. The five existing ledgers remain the cumulative interpretive homes.
 
-The [S3E08 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E08_GPT_AUDIT_RECONCILIATION_V2_4.md) brings accepted coverage to **32/32 historical audits and 32/36 reconciliations**. See the [source record](#s3e08-source-note) and [music analysis](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e08-musical-dramaturgy). The [S3E08 branch audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49396526243) passed and [housekeeping](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49398241669) left the head unchanged. The [integration and readback audit](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md#music-continuation-release) releases the S3E09 hold. Verify the release commit on the branch and read it back before starting S3E09. Use the V2.4 prospective sequence through S3E12, then complete the required season checkpoint and stop before supplements.
+The [S3E09 reading](../02%20Episode%20Deep%20Readings/Season%203/LLS_S3E09_DEEP_READING_V2.md) and its [S3E09 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E09_GPT_AUDIT_RECONCILIATION_V2_4.md) bring accepted coverage to **32/32 historical audits, 1/4 new GPT readings and 33/36 reconciliations**. [Volume 02](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#s3e09-source-note) continues this index with the four prospective episodes as they are accepted. See also the [music analysis](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e09-musical-dramaturgy). This record precedes publication of S3E09 and verification of the final branch head. Begin the S3E10 reading after the Repository integration audit passes for the final S3E09 branch head including any housekeeping child. PR review and merge may remain pending.
 
 An index receipt certifies only the documented inspection/process fact. An independent candidate's observations do not become current narrative findings by being indexed. Keep its `draft_noncurrent` identity and distinguish run-local acceptance from cross-run integration.
 
