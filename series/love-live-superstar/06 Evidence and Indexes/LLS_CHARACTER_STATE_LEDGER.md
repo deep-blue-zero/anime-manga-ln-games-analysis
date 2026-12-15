@@ -2,15 +2,15 @@
 series: LLS
 artifact_type: ledger
 artifact_role: CHARACTER_STATE_LEDGER
-scope: through S3E11
+scope: through S3E12
 generation: V2.2
 status: active_provisional
-source_boundary: S1E01-S3E11 only
+source_boundary: S1E01-S3E12 only
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 mutable_in_place: true
-next_update: S3E12
+next_update: NONE
 recommended_reasoning_for_next_update: High
 season1_frozen_checkpoint: LLS_SEASON1_FROZEN_CHECKPOINT.md
 season1_frozen_checkpoint_drive_id: 1EYyIn802sbQftv7Xcs-_Xmq_RNearAq5
@@ -3323,3 +3323,49 @@ She passes on the call and supplies the explanation about pre-entry formalities.
 The nine won last time. The eleven win here. A second consecutive title for the school and group spans a change in membership. School voices, the banner and the paired prizes give it public standing. Before that result there is already an answer to the hope of making something particular to eleven. All can begin together, give individual turns, change groups and speak as one again. Mei and Shiki have something they wanted to give the seniors. We do not hear the recipients assess the gift as such. Sunny Passion's own appraisal remains qualified (E152–158,226–237,272–281,337–385).
 
 The graduation announcement shares space with news of victory. The first graduation ceremony is scheduled for March 4 in the gym. Reception begins half an hour earlier. Second years are required to attend, first years may attend (F1257,1260–1261). The second years have asked for creative initiative and two first years have committed to continuing. Chisato remains the last established club president. Future offices, recruitment and the eventual configuration remain open.
+
+## S3E12 boundary — Who will be there tomorrow?
+
+[Episode and evidence](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E12_GPT_AUDIT_RECONCILIATION_V2_4.md) and [musical evidence](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e12-musical-dramaturgy). The five graduate. What they tell one another and what they actually do at school put different limits on what we can expect of them.
+
+### Shibuya Kanon @ S3E12
+
+**Going alone.** Her mother treats study abroad as settled. Kanon put off thinking about it while the competition took her attention. Now she has two umbrellas, a worry about a pillow and a precise sense of what she will miss about this café au lait. Arrangements for a room and food can hardly answer the fear she describes. She counted on company. When she gets as far as the unfinished thought of trouble abroad, Margarete gives her an example of getting through it. The person she counted on has a good reason of her own to stay. Kanon wants that too. Kanon would like a spare Margarete (E1–68, W41–42).
+
+**Being at home.** Time for a cat. An offer of the evening shift to give Aria a break. A principle about leaving the six to get started that Aria promptly applies to her. She can sit in her room thinking about April and get a whole passage of song out over her own playing. She has reason to wonder if anyone heard the noise. There is real pleasure in the singing before that (E136–175, W22).
+
+**Being a senior.** Invited to school, she looks in on the six after all, without taking over. She leaves the practice space free for the new group. Her account of getting here allows for stopping and even wanting to run away. She wants to make something with the five and says she has people in mind to see a live. When Kinako presses her on what she can count on after graduation, Kanon can give her a reason to trust what they have already shared, even if Kinako cannot see or hear her. The live does something for six people while she is still within reach, after she has already turned back to wish them well (E176–228,268–276,297–316,495–545). No departure for study in Vienna or successful adjustment shown.
+
+### Tang Keke and Heanna Sumire @ S3E12
+
+- **Keke.** Available any time, until the very next moment. Kanon’s request to meet gives Keke reason enough to act. She does call back. Keke proposes the meeting place and gets three more people involved. Her claim about knowing by voice is itself testimony to the value she puts on their three years (E69–78,172–175,234–247). She still takes quite an interest in what Sumire wears and might do with her talents. She has enough confidence in Kinako to predict a change once the time comes for the speech (E115–135,346–369).
+- **Sumire.** Her report of passing at this agency gives a new weight to the earlier account of several approaches. Finding Keke there is quite a shock. It is Sumire who imagines an ambition extending across Asia. She can admit feeling beaten. Keke insists they are at the same starting line. Only then does Sumire challenge her to keep up. She objects to being managed. At school she would like to advertise the first cohort’s presence on a board. She arrives at graduation in conspicuous flowers and defends the scale of the display (E79–135,297–301,361–369). The great bow has gone by the laughing group picture. Sumire already has her simpler band back among the chest flowers and certificate tubes (F511, F736, F739).
+- **Plans.** Keke has talked with her parents and decided to join an agency. This one is a strong inference. She intends to return to Shanghai for a time and to work toward a return to singing and dancing onstage while attending university. She assents to Sumire’s expansive formulation. The earlier Beijing plan remains in the record. The university’s location, completed enrollment, terms of representation and any professional engagement remain unconfirmed. Keke gives us her side of the family conversation. No one in the cut to smiling adults after her name is called confirms terms or even kinship (W64). Her plans for Sumire outrun the other girl’s consent (E85–135, S3E06, S3E11).
+
+### Arashi Chisato and Hazuki Ren @ S3E12
+
+- **Chisato.** Her contributions to cheering up a friend include a fright and a takoyaki hot pot. She can value an assurance for which she remembers no grounds. She suggests a little practice, keeps the idea of leaving something behind alive when Kanon objects to Sumire’s message and asks where a new song could be performed now. The five make use of an evening at school. She has an idea for the larger photograph too (E229–247,250–316,461–469). Her dance audition success stands. Mei has accepted a club responsibility Chisato held. No new professional result.
+- **Ren.** She has secured permission to use the gym for supper. It comes with an expectation of work in the spring. She connects university with involvement in the running of the school. A speculation about the chair brings an exclamation, the prospect of a very familiar title an objection to the name. Keke uses it again on graduation morning (E277–296,347–348). In front of the school she hears the course she has completed attributed to her mother. Answering as a graduate she credits pupils who came later with helping her own class find its way (E382–392,421–460). The chair also holds a portrait, plausibly Hana’s. Study and future service have stronger support than appointment to a post (F661, F662).
+
+### Sakurakoji Kinako @ S3E12
+
+She can be exhausted and still have an opinion about who gets to decide on practice. She likes the partnership that emerges. The incoming student council president would like to ask her seniors to repeat the year. What she actually begs is that her seniors not disappear. The student who clings to Kanon can also deliver the formal address from those staying on. She speaks from two years of club experience and remembers seeing what the disappointment of coming second meant to the older girls. She credits how they lived through it. No need for her to have watched the first defeat in person (E176–225,320–358,401–420).
+
+At the gate she can specify two rooms where she will lose the ability to find a senior. The musical response gives her a place in a version of the song beyond the pictured performance, even a chance to share a question with Kanon. Her new role and her attachment both claim her attention. No demonstration that one will compensate for the other (E495–518,574–581).
+
+### Yoneme Mei, Wakana Shiki and Onitsuka Natsumi @ S3E12
+
+- **Mei.** On hearing the work disparaged she can call for more before taking in the form of address. She says she was never told, objects to the camera and sets a condition for accepting. Shiki agrees to serve. In the exchange the edit gives Mei with Chisato, Mei promises she will keep running to the end (E526–528). She protests that they knew what was coming, objects to a comment about her own tears and accuses another protester of crying too (E190–223,328–332,473–477).
+- **Shiki.** Gives Mei the title in a question, attributes the decision to everyone a little earlier, looks surprised when she hears her part of the bargain and gladly agrees. She can make a remark about Mei’s tears while herself visibly affected, teasing or concerned. She gets an unusual place opposite Keke in the farewell (E198–222,320–332,519–522).
+- **Natsumi.** Exhaustion turns into a news opportunity. She sees potential in a record of beginnings, offers to produce, checks Kinako’s proposal against her council responsibilities and sets up the wider group’s picture. Her sister joins her in answering about a dream. The worn pages marked 夢 recall her earlier practice of setting hopes down on paper. She holds them in the reaction shots after the farewell (E178–185,210–225,320–336,461–468,529–531, F847, F862–864, S3E04). No certain match of book contents or evidence of publication or a formal production post.
+
+### Wien Margarete and Onitsuka Tomari @ S3E12
+
+- **Margarete.** The prospect of her sister arranging things gives her a practical answer for Kanon. Living here without acquaintances at first gives her something personal to add. She is enjoying herself now. A personal page and a shared board both carry the goal of three wins running. She and Tomari have prepared a routine. She calls the former standard slack. She can find time for an optional ceremony, deny tears and break off as if she would do what Kanon asks anyway. The pointed objection to being told may matter just as much (E11–35,51–64,187–193,228,337–345,473–494, F62/64, F319). Remaining at Yuigaoka has already changed what she does. The arrangements with her sister remain offscreen.
+- **Tomari.** She offers to reconsider if the president objects, most likely to the work she helped plan. She anticipates an occasion on which she has a large task. She addresses Kanon directly. She has to make a second start at the same request. She dates an admiration back to beginning school idol activity. Her term for agreement comes after receiving a ribbon and a request about Liella! (E187–206,337–345,478–493). Her own neck ribbon stays on while the red loops from Kanon rest in her palm (F779, W67). The intimate force of the request survives uncertainty about the grammatical object of 憧れてました. Neither girl acquires an office here. Tomari’s S3E11 proposal about a voice remains a proposal.
+
+### Liella! and Yuigaoka @ S3E12
+
+The six are working already. Mei accepts as club president with Shiki as deputy. Kinako is still called the incoming student council president. A new school year, recruitment and a third title remain ahead of the evidence (E176–228,335–336). That leaves the distribution of performance responsibility open, even as Kinako and Ren address the school for those staying and those leaving.
+
+Ren receives certificate number one. She is one of the first cohort, a larger company than the five we hear answering by name. The voices and faces involved in making the ceremony and picture include people outside the club (E370–400,421–472, F736). Five can still offer the six a last live as school idols. The picture gives the six an answer with their hands before the credits give them a part in the singing. After eleven in a portrait, it is Kanon who is last seen in flight. We do not learn whether the six hear the credit arrangement. This establishes neither a successor eleven nor another joint concert (E535–590).
