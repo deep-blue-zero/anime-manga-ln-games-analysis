@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 352; `STALE` 14; `SUPERSEDED` 60
+- Recorded totals: `CANDIDATE` 351; `STALE` 15; `SUPERSEDED` 59
 
 ## Namespaces
 
@@ -34,7 +34,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`cosmic-princess-kaguya`](reconstruction_index/cosmic-princess-kaguya.md) | 1 | 1 |
 | [`fx-fighter-kurumi-chan`](reconstruction_index/fx-fighter-kurumi-chan.md) | 8 | 9 |
 | [`genshin-impact`](reconstruction_index/genshin-impact.md) | 1 | 1 |
-| [`girls-band-cry`](reconstruction_index/girls-band-cry.md) | 1 | 2 |
+| [`girls-band-cry`](reconstruction_index/girls-band-cry.md) | 1 | 1 |
 | [`harmony`](reconstruction_index/harmony.md) | 1 | 1 |
 | [`idoly-pride`](reconstruction_index/idoly-pride.md) | 4 | 4 |
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
@@ -141,8 +141,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `fx-fighter-kurumi-chan:yamashi-mebuki@manga` | [`fx-fighter-kurumi-chan-yamashi-mebuki-manga-v01-v10-monograph-20261125-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-yamashi-mebuki-manga-v01-v10-monograph-20261125-01) | `CANDIDATE` | `B` | `bf571a7d5d47cf845f6ead633eb41b568b6e9659` |
 | `fx-fighter-kurumi-chan:zenba-nana@manga` | [`fx-fighter-kurumi-chan-zenba-nana-manga-v01-v10-monograph-20261126-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-zenba-nana-manga-v01-v10-monograph-20261126-01) | `CANDIDATE` | `B` | `411012e3bd227ffc2d6771a5391e7193a0a16bab` |
 | `genshin-impact:furina@game` | [`genshin-impact-furina-game-furina-monograph-20261114-01`](reconstruction_index/genshin-impact.md#genshin-impact-furina-game-furina-monograph-20261114-01) | `CANDIDATE` | `B` | `cc2fc3f09157521688c863b1dfd65ef310d61dc4` |
-| `girls-band-cry:iseri-nina@television-anime` | [`girls-band-cry-iseri-nina-television-anime-v2-monograph-validation-20261214-01`](reconstruction_index/girls-band-cry.md#girls-band-cry-iseri-nina-television-anime-v2-monograph-validation-20261214-01) | `CANDIDATE` | `B` | `0f5736cedf5751e1e2d4d02f5c7aa2ee474a4447` |
-| `girls-band-cry:iseri-nina@television-anime` | [`girls-band-cry-iseri-nina-television-anime-v2-ledgers-20261122-01`](reconstruction_index/girls-band-cry.md#girls-band-cry-iseri-nina-television-anime-v2-ledgers-20261122-01) | `SUPERSEDED` | `B` | `3923b6cd184b114ee42d15a2dce158a9d8c57e78` |
+| `girls-band-cry:iseri-nina@television-anime` | [`girls-band-cry-iseri-nina-television-anime-v2-ledgers-20261122-01`](reconstruction_index/girls-band-cry.md#girls-band-cry-iseri-nina-television-anime-v2-ledgers-20261122-01) | `STALE` | `B` | `3923b6cd184b114ee42d15a2dce158a9d8c57e78` |
 | `harmony:tuan-kirie@original-novel` | [`harmony-tuan-kirie-comparative-20261022-01`](reconstruction_index/harmony.md#harmony-tuan-kirie-comparative-20261022-01) | `CANDIDATE` | `E` | `1ac5215d216de2451fd3cf0ed667d90ad9df7cde` |
 | `idoly-pride:komiyama-ai@v2-cross-media` | [`idoly-pride-komiyama-ai-v2-p2-ledger-20261213-01`](reconstruction_index/idoly-pride.md#idoly-pride-komiyama-ai-v2-p2-ledger-20261213-01) | `CANDIDATE` | `B` | `5925705a086c9d0ed28b670191ae7c41da870310` |
 | `idoly-pride:nagase-kotono@v2-cross-media` | [`idoly-pride-nagase-kotono-v2-p2-ledger-20261117-01`](reconstruction_index/idoly-pride.md#idoly-pride-nagase-kotono-v2-p2-ledger-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
