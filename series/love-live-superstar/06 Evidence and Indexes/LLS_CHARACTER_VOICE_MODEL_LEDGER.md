@@ -2,15 +2,15 @@
 series: LLS
 artifact_type: ledger
 artifact_role: CHARACTER_VOICE_MODEL_LEDGER
-scope: through S3E10
+scope: through S3E12
 generation: V2.2
 status: active_provisional
-source_boundary: S1E01-S3E10 only
+source_boundary: S1E01-S3E12 only
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 mutable_in_place: true
-next_update: S3E11
+next_update: NONE
 recommended_reasoning_for_next_update: High
 season1_frozen_checkpoint: LLS_SEASON1_FROZEN_CHECKPOINT.md
 season1_frozen_checkpoint_drive_id: 1EYyIn802sbQftv7Xcs-_Xmq_RNearAq5
@@ -19,7 +19,7 @@ season2_frozen_checkpoint: LLS_SEASON2_FROZEN_CHECKPOINT.md
 season2_frozen_checkpoint_drive_id: 1a5gTLsDUVMSGCSo8Je_2kVR8admZwvZn
 season2_checkpoint_status: frozen
 season2_frozen_checkpoint_required_before_next_update: false
-next_update_semantic_boundary: S1E01-S3E11 only
+next_update_semantic_boundary: S1E01-S3E12 only
 ---
 
 # Love Live! Superstar!! — Character Voice Model Ledger
@@ -4249,3 +4249,109 @@ At night the dream gets an emphatic defense after the restrained 嫌いじゃな
 - **Mei, Shiki and Natsumi.** Natsumi wants to see the lyrics. Then a repeated Japanese 私も, both beats very likely Mei by sound and lips (E61, W31). A compact imperative from beside Kinako, then a very specific negative report from the doorway, both Mei. The empty-box verdict from Shiki sounds especially final after the pause before ナッシング. At the assembly a single caption holds the three voices. Mei's push, Shiki's level call for composure and Natsumi's breath advice retain individual sounds and endings. ですの can serve a camera, an explicit request for coaching or a few words for a teammate (E22–23,66–78,170–172,275,353, W23).
 - **Tomari, Sumire and Keke.** Tomari puts time and pressure into short diagnoses. Sumire's lighter warning with a wink need not erase the demand in it. Handwriting gives Keke an unmistakable way to cheer by the doubled nickname. At E11 the voice moves from Kanon to Keke. A change of focus accompanies an echo that sounds like the Chinese counterpart to ついに (W29). Keep the tag as given. Shiki’s English replies elsewhere do not assign the Japanese here (E11–12,20–21,61–65,75,195, W21).
 - **Nanami.** The familiar 恋ちゃん goes with unusually direct pressure to decide. She can also call out an attempted disappearance very gently, then use a sequence of questions to make preference speakable. Separate the early graduation sense heard around E83 from the printed concern with career time at E96 (E82–97,173–184, W18). Seven salient taps accompany her crossing the council room. The last two come closer together (W34).
+
+## S3E11 voice updates — Who gets the full answer
+
+[Evidence, variants and listening windows](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E11_GPT_AUDIT_RECONCILIATION_V2_4.md). E gives a Japanese cue or a place to listen near it. Several cues hold more than one speaker. The text alone is inadequate for the turns below. Performed contrasts have stronger local evidence than any theory of a person's habitual sound.
+
+### Onitsuka Tomari
+
+She can arrive with a report in ました, appeal in ませんか and still make an unusually strong claim about the person she addresses by name. The hesitation is at the very end of the quotation about feelings, on the exposed と. The first どんどん describes what she thinks proximity has taught her about Margarete. After the quick three turns in E172, including 私も同じです, the next describes something Tomari has felt herself. As a way of making a disputed insight more credible this is risky. She has placed herself inside it (E164–174, L008–009 R08–11).
+
+Bare 好き, the wish to try following the dream her sister found, a pause around the name, then the longer and once again polite proposal with 共に. When it meets silence and then duty she speaks for everyone. She adds her own claim in a voice so small it seems to carry less far even than the distance between them. 誰より and 私も matter as parts of one speaker's appeal. Hear how the grammar shifts again. After the pledge であり続けます and the invitation, the appeal on behalf of all at E181 is still polite. The particularly exposed 私も at E182 has no finite predicate. The face that takes the next reaction belongs to the listener, eyes widening as her lips part (E175–183, W27).
+
+At the statue, sudden announcer brightness and what sounds like オニナッツ, transcribed here by ear, over a horizontally raised phone, where the captions give very little help. She even names what she is doing, カミングアウト. At the station a surprised question, a check on the decision, the small laugh toward anticipated fun and finally the clipped loanword plus です in アグリーです (E250–265, W34–37). Her conversational play can be as conspicuous as her proposal is measured. No general inference of detachment from the polite forms.
+
+### Wien Margarete
+
+- **Knowing.** お姉様 to identify the caller, かのん to the person summoned. The explanation in 当然よね assumes a shared understanding her listener has yet to reach. At New Year her strong claim about what her presence guarantees is met by Chisato's ready 頼りにしてるよ. A little reaction appears to escape the speaker herself (E22–30,80–81). Later Keke asks where Kanon is and Margarete can supply the name of the city as though everyone knew. Ren’s incredulous repetition and Chisato’s explanation ending in みたい spread the information over four turns (E87–89, W65).
+- **Defending.** Start and restart on そ, a burst on being busy, then the much less finished そんなこと. Tomari has an answer ready. The reaction at the end of E172 is probably Margarete's. The turns are close. Neither the text's compression nor their speed proves interruption. べき in the lower, slower statement about returning is an argument from obligation. The person requiring it remains unnamed (E167–180).
+- **Choosing.** She can use a speculative かしら about a group's future, then produce separated stresses around 私, 残る and 一員 in a declaration about that future. Listen for 一員であり続ける after Tomari’s own promise to continue. The commitment has the force of 決めたの. The extravagant 蹴ってやるわ is conditional. The quick scoff and warning after Tomari's pleased response give way to a lighter request, marked まだ. The clipped assent at the end of E265 is Tomari's (E202,256–266).
+
+### Shibuya Kanon
+
+- **Questions with different audiences.** On the call at home she reaches for 伺えば, then almost has to assemble the destination sound by sound. The modest そうみたい to Margarete can be followed in seconds by calls to mother and sister at the top of her lungs. The loud calls come before departure, at home. The caller's words are beyond recovery on this mix (E23–32).
+- **The other side of the screen.** Urgent ちぃちゃん, questioning the connection, a rush of impressions and a repeated claim that she sticks out. The thinner telephone sound moves with the viewpoint. It is Chisato who admires the city and urges her friend to represent the school. Kanon starts over on とりあえず. There is no single owner of E103. The faltering German thank-you at the door is an effort at first contact with someone she has just recognized in thought. The permission to speak Japanese comes from that person (E99–117, L004 R03–04).
+- **What persists.** An energetic はい to the sister, a wish to go home to herself, then the fast doubled self-command in company and a much thinner ending on 一人 in bed. Relief at recognizing home has time to breathe. Her first travel account to Chisato there stresses novelty before an eager question about her friend's news (E186–197,240–247).
+- **Whose reassurance.** The younger voice in E331 is a child addressing a listener. The bright invitation heard within E332 after its printed thought and before E333 is missing from that text. The emphatic 楽しく has room to ring. The small laugh and very quiet return of that word lead to two projected English calls and a mass answer. Strong case for present Kanon taking the first two, lower certainty about who else hears the quiet echo. The person who gives her name in full and states a dream in です over the ending transition is separately labeled middle-school Kanon. The changing mouth of a guitarist is poor evidence for assigning that recorded speech to her as sung sound (E327–336,386–387). The strong 楽しく gains another answer in the song when belief gives way to enjoyment while the commitment stays strenuous (E355–356,363–364).
+
+### Sakurakoji Kinako and Hazuki Ren
+
+The recap makes the story of きな子, with own name and っす, an account for the audience. The chair's praise gets a carefully shaped ありがとうございます. With the four there is room for もう終わり and even べき within っす. The strenuous line about being considered dependable gets an answer from three people. At the end of the run she can land on 仲間 like a discovery. She even puts her familiar っす in the message to Kanon (E1–17,154–158,220,230–236, W32).
+
+Even in the council room she tells Ren 待っていたかったっす. The title itself ends in 次期生徒会長っす (E284,286). She explains her wish to reassure. Ren can give almost the very same verb back in the present, then date it to the moment of agreement. Kinako goes from a tiny 先輩 to a cry of embarrassment and a determined pledge in ます (E293). The change comes with the act of pledging. Room and listener are the same. Ren's own register has stayed formal through teasing, an address to the picture at home and this gently amused assurance. What changes is the relation of the listener to the person she invokes. お母様 in address, 母 before Kinako. The gladness is Ren's projection (E74–76,139–140,282–293).
+
+### Yoneme Mei and Wakana Shiki
+
+**Who has an idea.** A long frustrated sound and a rapid appraisal of other groups, the repeated problem of a fitting last song, short rejections and the rough statement that sitting here does not suit her. Mei stretches the vowel over her admission that she has absolutely nothing. Shiki's plain ただ走っただけ can sound like a verdict on her. Shiki’s request for time at E199 and her suggestion that they ask the first years at E206 are almost as economical. Near the singing a much smaller, tentative discovery sounds like Mei’s (F685, W71). Shiki picks up the eleven-person question, Kinako supplies the senior's beginning and Natsumi the name of the form (E141–158,199–229). The first reaction to Kinako’s optimism in E221 fits Shiki’s small change of expression. The single word could be amused, approving or gently needling. Mei’s answering envy is more emphatically marked (W62, B-envy).
+
+**Who names the gift.** Before the others gather, Mei wants to tell Shiki something herself. Shiki names the subject first. Three separate units of sense, victory, present, thanks, with almost no elaboration. E275 has two distinct pressures. Mei stumbles on なんで. Shiki seems to ask whether Mei disliked the idea. The force on 違う comes from the very person who wanted the same thing. Speed, incompletion and the shift to a smiling 同じか make sense together. Only then does Shiki's light laugh introduce 以心伝心. The two last calls have the same noun and different weights (E267–281, L016 R22–24, W38).
+
+### Onitsuka Natsumi
+
+The same ですの that can carry a challenge can also mark holiday anxiety and fatigue (E205,219). At E158 Natsumi has already asked for a fitting last song and one these eleven in particular can make. Hear the difference between the hesitant とか on eleven verses and the much quicker second proposal. In both, the turn toward Natsumi and her changes of posture and mouth support her as the speaker (E158,205–210, W56,59). She gets the first half of E212 as well. Kinako takes over on the last song for eleven (W85). The isolated 合唱 at E229 finishes somebody else’s line of thought.
+
+At the statue オニ intensifies her sense of being overpowered. It can also be heard as part of the public persona her sister summons in play. Natsumi answers with the very audible 撮っちゃダメ, then a protest against being called cute and the sound of her own name in a claim for strength. Her voice continues over the bus even when her face is offscreen (W74). Shock and an almost melting ナッツー precede an exuberant verdict on the changing group (E250–266, W34–37).
+
+### Tang Keke and Heanna Sumire
+
+Keke’s New Year greeting in Chinese at E63 is far from the only place where language matters. The brief はい offering the packet, pet name for Kinako and little laugh before 可可たち give the two quite intimate business to transact in Japanese. Sumire answers with a soft delayed thanks. Later the Japanese words in the picture let us follow Keke's Chinese family questions into a high startled response and a much more constrained sound of joy. At nationals it is Mengmeng who calls to the parents in Chinese and later to the performers. One caption at E312 gives almost none of the substance of the first call (E63–71,128–129,311–312,376).
+
+Sumire reads a stranger's calling card with unmistakable excitement and enough control soon after to offer polished thanks and an apology. E134–135 both contain responses from the other side of the encounter. Running with Keke, she deflects a question with brisk conventional reassurance, softens into one about Shanghai and raises her voice in pursuit of an answer. Keke’s question already has デスカ before Shanghai comes up. The writing at the shrine varies among ですから, デス and ですね (E65,67,70). Look to the words themselves for secrecy here. まだ becomes 今はまだ. The reassurance about remaining on stage ends in ます and belongs to her within the same cue as Sumire's objection. Sumire still wants to know (E130–137,294–300).
+
+### Arashi Chisato and the voices before and after the live
+
+Chisato can sound out cold one syllable at a time, stretch out heat on an implausible self-prescription, send a high sustained summons after her parents and reserve an almost official 合格しました for her close friend. The two friends' voices climb and break into laughter together at the news. She is also the separate fourth speaker after Sumire in the count. The label at E323 stretches across that change, just as the opening mark goes astray before Mei at seven in E324 (E118–127,241–247,322–326, W42). The full sequence in Music 08 is Kanon, Keke, Sumire, Chisato, Ren, Kinako, Mei, Shiki, Natsumi, Margarete and Tomari. This gives one numeral to each.
+
+Mao names the stake, Yuna the brilliance adulthood cannot regain. The voice changes before the cut to Yuna in E316 (W63, B-finite). Yuna's emphatic パー and the audible group name where E319 has only punctuation make the act of entrusting something to the performers pointedly public. In the later shared thought Yuna names the lost dream and Mao supplies the tentative ending. Preserve かも inside the latter's claim. The school students give a much less qualified answer about the championship (E313–319,377–384, L019/021 R28/33). Between group thanks, a bark and Mengmeng’s cry in the stands (E374–376), the performance gets answers in several registers before we hear a judgment from these two.
+
+## S3E12 voice updates — Who can speak for whom
+
+[Listening returns and source notes](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E12_GPT_AUDIT_RECONCILIATION_V2_4.md). E identifies a text cue. W and role R numbers locate the audiovisual work. A phrase borrowed for an occasion can reveal a great deal about what someone is trying to do just then. Keep it local until we hear how it travels.
+
+### Wien Margarete, Aria and Shibuya Kanon
+
+- **How to reassure.** 昨日 and a repeated でしょ put Kanon in the position of someone who ought to know better. Margarete’s お姉様 and the two necessities in a rush do little to help. Hear how close her own 私 comes to Kanon’s hanging 何かあったら. She takes over the claim about knowing no one almost word for word. She can now fill its other end with 楽しい. The point of the little かのんなら after 大丈夫よ is to give Kanon the benefit of something specific to her. Aria’s bright うん adds a second vote. Mouth changes around 51.5–52 and 52.5 support this division even with the turns so close (E11–30, L R1, C R04).
+- **An audience of two.** Kanon can name each girl very gently then make one enormous profession of affection. Overlapping shrieks and laughter find their way into a picture of an owl. The plea at the counter has a very different reach. The precision of この at the drink, an accusation of coldness, an explanation about the contest, a suspended それに and the much smaller admission of having counted on company. Her mother’s question about resentment gets an emphatic まさか. The outlandish appeal for 分身 comes after the argument has been settled quite to her disadvantage (E31–68, W18/41/50).
+- **Asking.** A quick apology and the rising request to meet Keke. The spoken request does little to specify the problem. She can be vigorous about going forward on someone else’s behalf and fall quite quiet when Aria turns it back on her. In the bedroom the words about April trail away. The singing has breath enough to sustain the invitation she comes to. Aria has only to call for her to be ready with another apology (E69–78,148–175, L R2, W22). The smaller sound on the thought of April recalls the wish to go home while abroad. The earlier wish and the later thought of being alone in bed are different lines in S3E11 (D033 there). At E164 the voice runs through to the noun. The breath before the invitation is a different matter (W52).
+- **Reassuring.** A quick 消えないよ with Kinako clinging to her and a much more deliberately spaced 大丈夫 as they face one another outside. The second answer picks up the ても of Kinako’s imagined visit. Kanon uses it for the loss of sight and sound of the other person, then once more for growing up. ずっと doubles. At the five’s call, the three forms in E513–515 sit in one attack. A short and an extended ending come through together. Two polite forms differ in spelling alone (E351–359,495–515, W29/48/68–69).
+
+### Tang Keke and Heanna Sumire
+
+**First person.** Keke barely gets 奇遇 out. Sumire’s dry 合格した over a question and her startled まさか make it hard to keep up the act. The admission becomes a declaration. 話しました gives way to the noun ending 世界 and two desires in たい. The short cadence on wanting to stand on a stage is quite distinct from the businesslike ことにしました that follows. Hear the first person 可可 with its added も before the agency decision. She gets a formulation back from Sumire that uses a whole continent and picks it up with そういうことデス (E81–108). Listen for the return of デス on equality and pleasure, both quite credible as expressions of what she wants too (E111–114). Self-reference by 可可 is already available at E74.
+
+**From two to one and back.** A much smaller admission from Sumire of feeling beaten. Keke offers the repeated も with each of their names, Sumire a snort and a lofty かしら. There is a tiny はい to present a plan and then the successive blows of 更に. Sumire gets lower over the full schedule, bursts out with あんた and then sounds almost at a loss on 本気. Keep つもり on Keke’s judgment of who knows Sumire’s appeal best. Her own 好意 and してあげる place the whole enterprise in the category of a favor (E109–132).
+
+**Change of language.** The run is announced. Another protest and the music has cleared for a small, distinct 我们一起加油吧 from Keke. 一起 includes the listener, 吧 makes room for an invitation. She has already tried giving an order. E135 and B80 specify the language alone. P R39, L R3 and W20–21 give the hearing, C R08 and the opening mouth around 257.5–258.5 support the speaker. No answer establishing what Sumire makes of it (E133–135).
+
+**Confidence by ear.** Three years and 何だって make a very big claim on what Keke hears in Kanon. Sumire offers 案外普通ね in the immediate wake of a shriek. She has a different specimen of Kanon’s voice available to her, whatever else informs that judgment. At graduation Keke’s きなきななら with ビシッと predicts a crisp switch even as we hear the crying. Later the sound and spelling of the little comment on the extent of Sumire’s adornment may differ. Keep E365 デス, B229. P R14 and W60 support a possible でしょ there, SUBTITLE_DIVERGENCE_SUSPECTED. The much firmer 当然でしょ at E369 is Sumire’s own answer (E230–247,351–369).
+
+### Yoneme Mei and Wakana Shiki
+
+- **A delay inside a double take.** なめんな and ぞ give Mei ample momentum for her answer to どうする. Mei has already ordered another set by the time she takes in the title at the end of Shiki’s question. Shiki’s short answer メイが sends Mei’s pitch flying. Kinako can already put a rule to it. Shiki on when it happened and who decided takes two short units. Neither tells Mei how she came to miss it (E190–209). W54 catches a rounded ほい-like break where E202 prints はい. The upward flip is firmer evidence than a spelling change. SUBTITLE_DIVERGENCE_SUSPECTED.
+- **A delay inside a yes.** A full-throated prohibition aimed at the camera gives way to the barked name, お前 and a pronouncement on the deputy. The pronouncement turns out to be a condition for 引き受けてやる. Shiki has an instant of surprise. She puts the title back in her own condition, then lets 喜んで fall into a space in the music. The offer could be teasing. The pause lets us wait with Mei for the answer (E210–223, L R5, W23).
+- **Under strain.** 泣きすぎ has a catch in it too. The first うるせ～ is to Shiki. A second fuller one challenges someone trying to disown tears of her own. Margarete can still speak a flat denial through audible strain. No need to allocate every sob in the group (E320–332,473–477).
+
+### Onitsuka Natsumi and Onitsuka Tomari
+
+**Natsumi.** A drawn-out ナッツ, a complaint in ですの and a headline. A change in projection for a prediction about what the footage might come to be worth. An offer to produce after a bid to make her stop. At graduation the question about the propriety of crying already sounds tearful. Her appeal to the next president’s dignity has the same playful formality as the appeal to the new club officers to leave the producing to her (E178–185,210–225,320–336). In E183, upside down, Natsumi gives the cry a strongly palatal sound near なっちゅ (W53). Keep the conventional print and SUBTITLE_DIVERGENCE_SUSPECTED.
+
+**Tomari.** ですが still leaves room for a response, as does 再考しますが. 私とマルガレーテ makes the claim for two authors clear. The precise object of reconsideration can go missing without disturbing a very orderly answer (E187–206). Her own morning タスク is another such opening. She can give a far more specific account of it in a different company. At the gate she calls out かのん先輩. The doubled リボン gets stronger at the second attempt. Kanon stumbles over Tomari’s name at E481. Tomari’s ずっと and the later から set out a time span across a much softer admission. A near whisper of assent to Margarete and, after Kanon’s request, the return of アグリーです with considerable force. The same loanword had served for agreeing to keep a decision quiet (E337–345,478–493, W28/67, S3E11 E265).
+
+### Arashi Chisato, Hazuki Ren and the first class
+
+Chisato lets us in on the fright with the very quiet そぉ and the jump in volume. She sounds genuinely relieved afterward. On the roof she can let the assurance she remembers ring before the qualification about grounds. Ren has named the anxiety. Sumire takes the next two units about effort and facing forward, with a speaking profile again around 541.88. Kanon’s accumulating たり even admit stopping. Keke listens through this stretch of the roof conversation. Chisato has a question to try out on them now (E230–237,259–273, W24).
+
+Chisato’s announcement of food gets four enthusiastic voices and a good deal of blowing. Ren’s 許可 and 進学 are still highly formal. A broken protest against a nickname is as far as she gets with the entirely speculative promotion (E277–296). The person with that office has a public formula of her own to interrupt. Keep E387 いや with a possible いえ (SUBTITLE_DIVERGENCE_SUSPECTED, L R11 and C R23 against the nearer いや heard on W63), a pause and the new personal subject of 定めた. Ren’s firm はい on being called, a short likely intake from her at the change, a softer, still ringing おめでとう from the chair and then four separately shaped replies in the roll, Keke’s already high and tight (E382–400, W25/63–64). The chair’s congratulations reach us over the wide hall before the handling sound. The hall still rings behind a very personal address.
+
+**Getting a response.** For the photograph Natsumi projects いきますの～, a fresh use for the ending that has carried both her complaint in practice and her offer to produce. Chisato proposes doing something familiar. Kanon approves and Sumire gives the go-ahead, an instructive split inside one subtitle interval. It takes Keke’s せ～の for the group to come in as one. Compare the interrupted report to the camera at E210–214. The count makes a place in the performance for people who may never have given that call in competition (E461–468, W27).
+
+### Sakurakoji Kinako and Hazuki Ren at the microphone
+
+**Taking leave.** Kinako’s っす can carry exhaustion, approval and grief. We hear です amid the plea before the ceremony. No っす in the formal address. Hear the progress from 在校生一同 through 私は to 私たちは. 悔しそうに and いつも have time and air between the stresses, しかし attacks smartly, there is a catch after 姿には, the thanks emerge with extraordinary force. A page moves down, up and out of view again. No deduction about how many words she read (E401–420, W26). There is an audible difference between the outburst and the opening at the microphone. The force returns inside the formal register.
+
+**In reply.** Ren’s わたくしたち, six times at E421/426/432/436/443/458, makes room for more speakers than the five we heard answer the roll. She puts ように思います on the account of their progress and declines to say the path was always right. The request to carry on goes to people she credits with having moved the speakers already. The explanatory のですから lets her end on what the departing class will continue to receive (E421–460).
+
+**Far enough to carry.** Hear んす in Kinako’s tearful appeal at the gate, っす on her answer about song. Shiki’s forceful reply to Keke breaks as she starts 心. E521 and B337 give 大好きを. I hear an o-like sound in both Keke’s phrase and Shiki’s return (W70). The earlier Gemini reading at line 305 reports は in the second. Keep the print, with SUBTITLE_DIVERGENCE_SUSPECTED. The mouth changes at F828 and F829 cannot choose between object and topic. The gesture of taking the appeal to heart survives either hearing.
+
+E523 sounds like Sumire over a held smile. The reverse gives Margarete’s long protesting ないでしょ. The cut pairs Chisato’s injunction with a projected みせる from Mei. Ren uses 忘れないで directly with both sisters. Two pitches and different endings, ですの for Natsumi audible beyond Tomari’s ません. Kanon’s 元気でね hangs over the reactions before she starts again with ねえ. The same voice, yellow type and movement of Kanon’s mouth at center at 1156.99 and 1157.45 give high confidence (E495–501,516–538, W29–32/70–72).
