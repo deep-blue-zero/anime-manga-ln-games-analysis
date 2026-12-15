@@ -2,15 +2,15 @@
 series: LLS
 artifact_type: ledger
 artifact_role: CHARACTER_BEHAVIOR_AND_DECISION_LEDGER
-scope: through S3E11
+scope: through S3E12
 generation: V2.2
 status: active_provisional
-source_boundary: S1E01-S3E11 only
+source_boundary: S1E01-S3E12 only
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 mutable_in_place: true
-next_update: S3E12
+next_update: NONE
 recommended_reasoning_for_next_update: High
 season1_frozen_checkpoint: LLS_SEASON1_FROZEN_CHECKPOINT.md
 season1_frozen_checkpoint_drive_id: 1EYyIn802sbQftv7Xcs-_Xmq_RNearAq5
@@ -3927,3 +3927,64 @@ She reads out the function on a scout's card with considerable feeling. Her even
 - **Keke.** Finishes the practical transaction of giving Sumire warmth before naming their last contest. Wants news of her parents and visibly delights at the prospect of their attendance. She can supply evidence of an enduring ambition to a persistent friend while withholding her route (E63–71,128–129,294–300).
 - **Natsumi and Tomari.** At the district result that opens S3E10, Natsumi announces a livestream and Margarete objects to the camera (LLS-BHV-WIEN-S3-013). Now Tomari frames a mock revelation and Natsumi objects to being filmed. She insists on strength, then responds to good news with very little verbal composure. The sister who can joke about exposure can also agree to Margarete’s request for discretion (E250–266). Neither camera scene needs a verified public audience.
 - **Ren and the school.** She can think confidently about a future beyond her own tenure even at home, alone with a picture. She invites the junior who agreed to take office to ease up. School voices answer the earlier call for a second victory by claiming the win for Yuigaoka (E20,139–140,282–293,380–384).
+
+## S3E12 decisions — How to get an answer
+
+[Episode and evidence](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E12_GPT_AUDIT_RECONCILIATION_V2_4.md). High confidence on the acts and stated reasons. Each account of what could prompt a similar decision has to allow for the difference between the two occasions compared.
+
+### LLS-BHV-KEKE-S3-005 — Offering rather a lot of help
+
+- **Occasion.** A request to see her gets an expansive answer cut short by an encounter of her own. She promises to ring back and does. Kanon gets the other three as well. Ren makes clear whose idea it was. Keke is very sure of what she hears in a friend’s voice. Sumire can see little wrong by the time they meet (E69–81,172–175,234–247). The phone itself helps make the difference audible. Keke’s broad yes becomes small and thin over the picture of Kanon alone (W51).
+- **Risk.** She supplies the details she had deferred on the run once Sumire has all but guessed. Her decision to join an agency follows her wish to keep singing on stage. Her conclusion about being on the same starting line invites a challenge. She answers it with paperwork. There is an attractive logic to this in light of her own experience of Sumire onstage. She even marks her claim to know her charms best as her own assessment. Then she assigns herself a job on that basis (E82–134, S3E11 E294–300).
+- **Limit.** Sumire’s incredulity lasts right through the proposal to start running. The small encouragement in Mandarin at the end restores the two of them as the subject. No corresponding demonstration of compliance (E135, W19–21).
+- **Revision.** EXTEND. Keke can back a claim about knowing a friend with practical help she has been preparing. The results diverge. Kanon apologizes for causing worry. Sumire asks who put her in charge. Keke’s prediction of Kinako’s recovery for the speech gets an unusually clear test (E351–359,401–420).
+
+### LLS-BHV-SUMIRE-S3-003 — Who gets the head start?
+
+She answers a question about being here with the fact of her own acceptance. That gives her standing to ask the same question of Keke without actually finishing it. She listens, makes the prospect sound more ambitious still and then assesses herself against it. After Keke’s assurance of equality Sumire can put on airs about keeping up. That lasts until she gets a look at the schedule (E81–126). Her next objection addresses who is managing her. She wants to know if Keke means it. No decisive refusal follows either (E127–135). QUALIFY LLS-BHV-SUMIRE-S3-002. She can end an approach in the street very decisively. Being offered a future with this particular person makes for a much longer conversation. The chance to keep performing together and the imposition can both matter.
+
+She also starts something on her own at supper. Her proposed inscription can be refused and still have a life in the five’s conversation. They take up the challenge of leaving something behind (E297–316). She can be taken aback much more simply, too, when Tomari’s request reaches Kanon (E486).
+
+### LLS-BHV-KANON-S3-014 — Giving up the room
+
+- **Prior and trigger.** It was hard to imagine living abroad alone even during the visit. Asked about it now, she can explain why it matters that another girl is staying. She is eager to back the new group and wants the impossible extra copy of Margarete (S3E11 E184–197, E37–68 here).
+- **Choice.** When Kanon offers to take a shift, Aria considers reading a book. She asks after Margarete, learns of practice and suggests a look. Kanon declines. She gets an injunction to look ahead herself. The next exercise in song begins with April on her mind (E136–167).
+- **Exception.** A phone left elsewhere puts her sister in a position to bring news of a call. Asked to school by a friend, she does look in. She enjoys what she sees. Offered the use of the roof for a little practice, she anticipates the younger girls coming back and moves her own group on. She is quite willing to use the school after hours and propose creative work there (E168–228,273–316).
+- **Revision.** SPLIT. Some of this may be simple courtesy about time and place. The stronger inference concerns the terms on which she would use a space. Wanting to watch and wanting to address the six in song survive the decision to give them room to work. Her call near 1157 already sounds like goodbye. She lets the younger girls live with it for a moment before asking to be listened to again (E533–538, W72).
+
+### LLS-BHV-MEI-S3-004 — Answering to a title
+
+**Trigger.** Mei answers the charge of slackness with a claim of stamina. Shiki’s ordinary question ends with 部長. Mei answers by increasing the proposed load. Then she loosens her clenched hand and needs to ask who holds that title (W54). Kinako takes its authority seriously. Tomari offers reconsideration. Mei insists she has heard nothing of it (E190–209).
+
+**Conditions.** She tells Natsumi to stop filming and the phone comes down. She calls Shiki to account by naming her own choice of deputy. The order becomes an offer to serve on condition that Shiki serve too. Now Shiki is the one who takes a moment. Mei gets an answer and the approval of Kinako (E210–225, W23).
+
+**Revision.** EXTEND LLS-BHV-MEI-S3-003. Ability to shift the work of a group before an agreement on roles is one thing. Undertaking continuing responsibility draws a very specific requirement of another person. Neither completion of the extra set nor final school authorization observed.
+
+### LLS-BHV-SHIKI-S3-004 — Getting an answer before explaining the question
+
+She makes it very easy for Mei to exercise the authority that comes with a title Mei hasn’t taken in yet. Pressed, Shiki reports a decision by everyone just now. Mei’s protest puts a limit on the inclusiveness of that report. The surprise in turn at the deputy proposal, the reference to a request from the president and the quiet pleasure in the eventual answer give each of them a chance to set terms (E198–222). EXTEND LLS-BHV-SHIKI-S3-003. She once had to check how Mei took a suggestion about a gift for the seniors. This time it is Shiki who has to respond to a very specific suggestion about herself. Her answer to Keke on leaving school gives her no such pause to work with. The fragment shoots back with enough force to put her earlier restraint in perspective (E519–522).
+
+### LLS-BHV-NATSUMI-S3-009 — Keeping a picture
+
+She manages to find an angle for a news report almost immediately after looking quite incapable of another exercise. Mei objects, the phone goes down and Natsumi still has an offer to make. Her earlier forceful limit on being filmed herself gives the offer an edge (S3E11 E250–266, here E178–185,210–225). At graduation she is in a position to get a much bigger company in a picture. There is active participation in deciding how to pose and a collective shout (E461–469, F736). QUALIFY. She can anticipate value for future viewers and help to make a record wanted at the time. The reactions are different. She can also be absorbed in keeping something for herself. Notice the worn pages tucked against her through the farewell (F847, F862–864). No evidence the first clip was saved or either record distributed.
+
+### LLS-BHV-KINAKO-S3-005 — Asking people to stay
+
+A visible start in the direction of a plea for another year elicits a reminder of what the incoming president can decently ask. We see her clinging and hear her beg against disappearance. We never see her make that first request. Worried witnesses and an unusually confident prediction from Keke precede a prepared address in the name of those staying on (E320–358,401–420). The paper dips, rises again, then falls away from view as her thanks get out. She can explain what she and her peers owe people they have seen struggle. She has room again afterward to break down and ask about the practical end of companionship (W26, E471–472,495–501). EXTEND LLS-BHV-KINAKO-S3-004. The ability others count on holds at the microphone. Reliance on them persists alongside it. After hearing what the seniors can still give her, she promises to put her own song within reach of others (E516–518).
+
+### LLS-BHV-TOMARI-S3-014 — Deciding what counts as a task
+
+**At work.** Her own role in the regimen is clear. She can still offer to reconsider if the president objects. The unspoken object of reconsideration is most likely the regimen. The arrangement of authority is another possibility. Reopening a question is a smaller commitment than reversing a decision (E187–206).
+
+**On her own business.** She expected the other first-year to stay away, has a large task herself and leaves its nature unspecified. When it comes to doing it she starts with the name of the person she needs, repeats the object she wants and offers a history of admiration. Her soft answer to Margarete establishes that this is the task. Her answer to Kanon’s request about Liella! comes much more firmly (E337–345,478–493).
+
+**Revision.** EXTEND LLS-BHV-TOMARI-S3-013. Both visits have involved an admission about herself. A very businesslike preliminary description can coexist with difficulty asking for something personal. The evidence for what she wants goes well beyond what we know about why she chose that activity in the first place.
+
+### LLS-BHV-WIEN-S3-016 — Giving an explanation and resisting one
+
+She reminds Kanon how little she needs and reports practical help from her sister, then offers the fact that a person in a very similar situation is now having a good time here. She goes as far as naming the friend she trusts to manage (E11–30). In the exchange about optional attendance she says she had time to spare. When she challenges those in tears, Mei hears or sees enough to turn the charge around. She denies it (W66). Kanon asks her to take care of Liella! She breaks off at the suggestion of needing to be told. Her answer can convey irritation as well as commitment (E337–345,473–494). QUALIFY LLS-BHV-WIEN-S3-015. Her joint work with Tomari already backs the last rejoinder. The exchange about attendance offers a less certain test. Being free and wanting to see the seniors graduate are quite compatible.
+
+### Two further tests
+
+- **Ren.** Ren secures special access and explains why the chair granted it. She has much less to say about attaining a position imagined by a friend. Answering as a graduate, she can speak about what the entire school has made possible (E287–296,421–460). She checks the name レンレン, leaving the larger prospect unanswered.
+- **Chisato.** She can want to leave something at school after the objection to leaving an inscription. Her question about where to perform gets the proposal past the end of competition and as far as listeners. The question itself remains unanswered at the table (E297–316). Chisato’s own way of bringing the five together ranges from a scare to making them supper. In the photograph she starts another piece of play but leaves the count to Keke (E229–247,277–285,461–468).
