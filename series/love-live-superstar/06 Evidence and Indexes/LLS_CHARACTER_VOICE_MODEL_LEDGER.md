@@ -2,15 +2,15 @@
 series: LLS
 artifact_type: ledger
 artifact_role: CHARACTER_VOICE_MODEL_LEDGER
-scope: through S3E08
+scope: through S3E09
 generation: V2.2
 status: active_provisional
-source_boundary: S1E01-S3E08 only
+source_boundary: S1E01-S3E09 only
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 mutable_in_place: true
-next_update: S3E09
+next_update: S3E10
 recommended_reasoning_for_next_update: High
 season1_frozen_checkpoint: LLS_SEASON1_FROZEN_CHECKPOINT.md
 season1_frozen_checkpoint_drive_id: 1EYyIn802sbQftv7Xcs-_Xmq_RNearAq5
@@ -19,7 +19,7 @@ season2_frozen_checkpoint: LLS_SEASON2_FROZEN_CHECKPOINT.md
 season2_frozen_checkpoint_drive_id: 1a5gTLsDUVMSGCSo8Je_2kVR8admZwvZn
 season2_checkpoint_status: frozen
 season2_frozen_checkpoint_required_before_next_update: false
-next_update_semantic_boundary: S1E01-S3E09 only
+next_update_semantic_boundary: S1E01-S3E10 only
 ---
 
 # Love Live! Superstar!! — Character Voice Model Ledger
@@ -4167,3 +4167,51 @@ FFmpeg mono fold of the complete Japanese MP3 to 48 kHz float samples. Power in 
 | 1335–1422.09, ending and tail | −19.31 |
 
 The five seconds from 765 s give about −55.97 dBFS, those from 675 about −48.26. The first includes a demand to leave and a very quiet reaction. The second spans the view of the friends and the tank. Both contain sound. Low energy alone cannot say who is speaking or what is being felt.
+
+## S3E09 voice updates — The replies after the question
+
+See the [listening record](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E09_GPT_AUDIT_RECONCILIATION_V2_4.md) for channel limits. E references the Japanese cues. The observations below combine wording with listening and picture checks at the named moments. High confidence in labeled words and repeated actions, with weaker attributions marked. A description of effort or register concerns this delivery to this listener.
+
+### Wien Margarete
+
+- **Company.** Sharp questions about being nervous turn into ただ and 何だか, a sentence left in need of something. A physical shove gets her to the others. Tomari’s お願いします comes readily. Wien’s よ starts, the group gets time to look, strings swell and she finishes more quietly with a plain よろしく. Compare how much more promptly the same greeting comes back to Kinako after a tumble (E17–31,35–41). A syllable and a wait can be a considerable effort without being a refusal.
+- **How to make a question stop.** To Kinako the first 気にしないで follows a denial of fault. She keeps stretching. After でも, she turns, accents the repetition and adds って言ってるでしょ. To Keke a question about purpose precedes the dismissal. To Kanon a flat 断る gets out before she has heard the proposal. Listen too for the suddenly decorous 構わなくて結構 followed by a goodnight. She can draw a sharp boundary without raising the volume throughout (E49–53,63–70,109–133).
+- **Competence and play.** Rapid negatives and practical orders in the kitchen include warnings about the corners of the pan. The confidence leaves room for かしら and a qualification about the original dish. After a challenge she can laugh with Aria. At cards the winner can ask if a result may stand and object to changing the rules. E183’s English defeat call sounds like a game. Two successive mouth movements from Wien over the pink phone and the change to Mei’s cry make Wien the strong choice for You lose (542.25–544.878). The tutorial reply with だけよ is firmer evidence than an isolated impression of electronic sound (E97–108,175–185,212–219).
+- **Adviser.** A rising 私が and a question about why. Then 先輩たち and a forceful に決まってる. The invitation to avow the desire to win gets only それは before Kanon resumes. She can ask a perfectly practical question and give an assent without the requested declaration (E228–246).
+- **Instructor.** The preparatory はっきり言うけど, the 先輩 twice, なら at the proposal, だけ after the disclaimer. The severity is in what she says someone’s movement will do to the comparison. She can qualify her remit and still tell the two where to stand after a short audible intake. She retains the honorific even when invited to disregard age (E268–289,330–333). Her voiced count at night has already started under other speakers when the caption picks it up. A compact ええ answers an anxious question. Steps, night sound, then the projected command to go from the beginning. The pair answer with a single emphatic はい (E361–367).
+- **Two kinds of doubt.** The かもしれない attached to possible calm judgment makes room for a question about its value. 気がした makes the recognition in the trio a recollection, followed by quite categorical statements about the conditions for a good live. A smaller laugh in the exchange, then Kanon overruns an unfinished 私じゃ with a cry of her name. A doubled 分かった tries to manage the embrace. まったく now comes with practical care for a weeping listener. Compare the kitchen reproach with the same word (E106,303–326).
+- **Company again.** This time the look around and the intake yield a sustained address. A plain reference to Chisato’s words, a formal explanatory からです, a plain account of continuing effort, two named seniors with 先輩, 学びました and thanks. The first visible reach is Wien’s, after the heard thanks, inside the longer printed cue. The general language of hands has already passed. Hear the renewed 私は before a hope for how the two will be valued, then the growing projection of 届けたい and the short call before Kanon’s answer (E376–396). Politeness, an individual claim and a public exhortation can occur in the same turn.
+- **Running check.** Keep the fourteen written occasions in the comparison through S3E08 with all earlier qualifications. The ふん repetitions at E161–162 and E167 go with Kinako’s exertion. Other short laughs and effort sounds here do different work. No addition to Wien’s written set.
+
+### Sakurakoji Kinako
+
+- Her self-introduction bundles home, name and っす. The giggling 何だか gets as far as うれしい. A very different little sound follows the turned reply to her worry. Later a question to Kanon entertains dislike as a possibility (E35–57).
+- In the classroom she can echo Kanon’s せっかく at E87 with a different ending to the argument (E154, around 465.51, Kanon still and listening), repeat でも with rising resolve, expand her own name into きな子たち and keep the same endings through a demand, an answer about friendship and a proposed contest. The stumbled multiplication of games after losing sounds more like bargaining. 完璧っす can sound thoroughly defeated (E147–180,193).
+- 受け止めるっす accepts a judgment. 関係ないっす dismisses the lateness of the hour. 悔しくて悔しくて lengthens the imagined distress. A pause for breath gives the final wish to stand onstage room to expand, with herself the opponent. At the door she can give a plain explanation of what year it is for Kanon. Keep all four possibilities available (E285,330–338,348–349).
+
+### Onitsuka Natsumi and Onitsuka Tomari
+
+- A sensational headline, the small collapse after Mei’s rebuke and the lengthened ナーンセンス before tea. The would-be host offers a decorous exchange and gets upstaged halfway through the offer. Later an exhausted ナッツ and the complaint about hard practice make the bodily stakes of being judged more audible (E137–143,187–195,253,263–265).
+- Natsumi asks where with んですの. Her instruction request also has the flourish. She draws breath and takes the plural into a much plainer 食らいついていきたい. The ending returns in the wonderfully abrupt 聞くなですの. An imperative that bars a question need not answer it (E287,331,339–340,347).
+- **Paired speech.** After Kinako opens a space for age to be ignored, Natsumi says what the two want. After Kinako’s 今の, Natsumi finishes an uncertain question. After Kinako’s confident noun phrase about a live without regrets, Natsumi supplies できたかも. A rising, relieved release can keep the judgment provisional (E330–331,364,429–430). No reason to assign the pair’s entire last judgment to either alone.
+- Tomari’s polite question and little えい, a sudden invitation to make a video with 姉者, then a careful probability argument broken by someone else’s disappointment. Her からこそ makes common membership a reason for differences. There is no audible conclusion to やはり私は here. The next complete thought about what she thinks belongs on the street with the older girls (E18–27,141,148–157,194–197).
+
+### Receiving something from someone else
+
+Natsumi offers to receive everything her sister has to say at E6. Kinako uses 受け止める about an unwelcome judgment at E285. Listen also for the beneficiaries in くれる. Kanon remembers the talk offered to her (E79), Keke anticipates willing acceptance (E93), Kanon frames her hope that Wien too wants to win (E241) and celebrates how much she understands (E321). The grammar gives the listener a stake in the response. It can also make a desired answer seem already within reach. A comparison across speakers, with no assumption of deliberate echo.
+
+### The older speakers and their listeners
+
+- **Kanon.** She can crowd the air with ついに, gladness that Wien talks to her in くれる and assertions about the feelings of a whole group. 気にしないであげて directs Keke to make an allowance for a third party. After complaining of awkward people she adds herself in a much smaller voice. Preserve the trouble getting まあ out before she asks for everyone to shine. She can sound least fluent just when she has to manage the consequence of her own invitation (E11–16,56–58,74–79,135–136,277–278,319–324).
+- **Kanon at the door.** 私はいいや first, then a fresh 私は and a more deliberate もう行かない. The second has weight beyond the immediate refusal, without specifying the extent of its future. A bright parting and the quieter いってらっしゃい attend the others’ exit. Contrast her commanding return to the floor before the live and the probable よし afterward (E344–353,395,428).
+- **Keke and Sumire.** The pair savor the scene of eleven between counts. Already at E13 the double Mandarin echo of Kanon’s ついに sounds like 终于 twice. Keke is the likeliest speaker without a mouth to check. Keke launches herself with a sound effect and a promise. She repeats あんな大会 as if the words themselves have stopped her. She keeps マルマル with the others. The caution near the shrine probably comes from her. Sumire’s surprise quickens from the sight of three together to the discovery of the other witnesses (E33–34,59–76,93,354–358).
+- **Chisato and Ren.** An invitation to try sections turns into the promise of a full session every day. Ren balances hearsay in みたい with a reasoned account of its potential merits. The crêpe conversation keeps conjecture audible, including Chisato’s のかも and Kanon’s かもしれない. Later Ren rejects an argument directly, Chisato grants its premise and turns it, Ren states a necessity. The check on 作戦成功 is still provisional. Compare Chisato’s clipped counting and prompt for concerns with Ren’s more reflective わたくしたちも at night (E84–95,203–211,234–248,259–269,358–361).
+
+### Other turns
+
+- **Mei and Shiki.** A terse statement of changed relationship from Shiki followed by Mei’s ぜ. That force also fits a boast about what Mei can teach at a game. Hear her address Wien by bare name in defeat and quietly take up 最後 before the live. Shiki is the lower, more tentative voice on 少し分かるかもしれない, before Kanon develops her own account. Do not assign the entire exchange to one of them (E26,141–146,181–186,371).
+- **Aria.** Drawn-out replies while distracted in the kitchen, then insistence on leniency, a light challenge to watch her and shared laughter. She cuts off her sister’s wish to eat and identifies the teacher as first in line. Compare her likely excited question about the district result with her practical intention to feed the two when they come back (E97–108,212–219,295–301,431–437).
+
+### Sound check
+
+From original Japanese stereo. Median power of complete 100 ms blocks in dBFS, calculated from each stated start. The wait at 75.4–81.19 s gives −34.3, the answer window at 81.2–83.13 gives −46.3. Overall power actually rises from −32.8 to −29.9. Compare 1141–1151 at −35.3 median with 1151–1186 at −26.6. The night response and restart at 1093.8–1105.8 give −57.2 median yet −29.9 overall. Quiet stretches around brief projected turns matter. These are measurements of the entire mix. No isolated vocal level, exact latency or physiological diagnosis follows.

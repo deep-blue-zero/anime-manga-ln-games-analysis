@@ -51,14 +51,14 @@ Schemas are `governance/schemas/pactrih-*.schema.json`. Evidence uses the reposi
 | Tier | Work |
 | --- | --- |
 | 1 | A scored profile whose cited evidence changed, or which already needs reassessment |
-| 2 | Eligible profiles awaiting assessment; deferred profiles whose evidence or trigger changed |
+| 2 | Eligible profiles awaiting assessment; deferred profiles whose evidence or trigger changed; unscored profiles screened under an earlier method |
 | 3 | New or revised analysis of a subject never screened |
 | 4 | A scored profile with substantial new analysis nearby, including inherited rows whose import predates it |
 | 5 | Backfill of subjects never screened |
 
-Within a tier, reviewed analysis of choices comes first, then the least-represented franchise, then an order derived from a hash. Mention counts, prominence, reconstruction grade and popularity never set priority. A deferred profile with unchanged evidence is suppressed, and the output says how many were. Never-screened and screened-but-insufficient are different states.
+Within a tier, reviewed analysis of choices comes first, then the least-represented franchise, then an order derived from a hash. Mention counts, prominence, reconstruction grade and popularity never set priority. A deferred profile with unchanged evidence is suppressed, and the output says how many were. A new method version lifts that suppression once for each unscored profile, unless its sources are blocked. Never-screened and screened-but-insufficient are different states.
 
-The evaluator may choose a lower item for a stated analytical reason, such as a contradictory or developing character. `coverage` shows where the dataset is thin. It is context for that choice and never a reason to admit or score anyone.
+The evaluator may choose a lower item for a stated analytical reason, such as a contradictory or developing character. `coverage` shows where the dataset is thin. It is context for that choice and never a reason to admit or score anyone. It also counts unsupported axes under each method version. If one axis fails far more often than the rest, report it as a method question.
 
 ## Required sequence
 
@@ -69,6 +69,14 @@ The evaluator may choose a lower item for a stated analytical reason, such as a 
 5. Reconcile against evidence, never by averaging, and keep both originals.
 
 Validation enforces the order, the separate context IDs, all seven axes, integers from 0 to 10, evidence that was screened at the same bytes, and a written resolution wherever scores differ. It cannot judge whether a finding is right.
+
+## Changing the method
+
+The eligibility protocol declares the method version in force, and only the owner's merge changes it. Validation refuses a new judgment made under any other version. This includes evidence reviews and calibration. A new assessment must cite the latest eligible screening of its profile under that same method. Earlier records keep the version they were made under and are never edited.
+
+A method change needs a stated reason, a comparison of old and new rules by evaluators who do not know which is which or what result is expected, and a record of its disagreements. Matching published scores is not a goal. Published scores stay as they are: a method change reopens unscored screenings, not assessments.
+
+The assessor reports method questions and never settles them by changing a rule.
 
 If the runtime cannot create separate contexts, the run may do discovery and currentness checks only. It must not screen or score, and must report the blocker. One context playing several roles is not independence.
 

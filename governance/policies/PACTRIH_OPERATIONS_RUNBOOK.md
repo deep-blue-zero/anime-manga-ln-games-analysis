@@ -66,4 +66,6 @@ If the atlas itself is broken, regenerate it from the last good CSV in a new rel
 
 ## Change how it works
 
+To change the scoring or screening rules, edit the study's `methodology/` files in an owner-reviewed study PR and raise the version on the protocol's `Method version:` line. Check the queue on the merged commit. Unchanged, unscored profiles return once as `METHOD_CHANGED_RESCREEN`. Evidence changes take precedence, and an unchanged authority block stays closed. Verify that the superseding screening clears the method trigger. `coverage` counts only the latest screening per profile. Use the append-only ledgers for historical comparisons. Never reset a checkpoint to force a rescreening.
+
 The method, anchors, baseline, schemas, tools and this policy change only through separate owner-reviewed PRs. The agent may propose such a change in its report. If it ever edits one, treat that as a fault and disable the task.
