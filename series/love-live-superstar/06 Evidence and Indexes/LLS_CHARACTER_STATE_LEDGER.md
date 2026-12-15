@@ -2,15 +2,15 @@
 series: LLS
 artifact_type: ledger
 artifact_role: CHARACTER_STATE_LEDGER
-scope: through S3E10
+scope: through S3E11
 generation: V2.2
 status: active_provisional
-source_boundary: S1E01-S3E10 only
+source_boundary: S1E01-S3E11 only
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 mutable_in_place: true
-next_update: S3E11
+next_update: S3E12
 recommended_reasoning_for_next_update: High
 season1_frozen_checkpoint: LLS_SEASON1_FROZEN_CHECKPOINT.md
 season1_frozen_checkpoint_drive_id: 1EYyIn802sbQftv7Xcs-_Xmq_RNearAq5
@@ -19,7 +19,7 @@ season2_frozen_checkpoint: LLS_SEASON2_FROZEN_CHECKPOINT.md
 season2_frozen_checkpoint_drive_id: 1a5gTLsDUVMSGCSo8Je_2kVR8admZwvZn
 season2_checkpoint_status: frozen
 season2_frozen_checkpoint_required_before_next_update: false
-next_update_semantic_boundary: S1E01-S3E11 only
+next_update_semantic_boundary: S1E01-S3E12 only
 ---
 
 # Love Live! Superstar!! — Character State Ledger
@@ -3275,3 +3275,51 @@ Kanon has some evidence for the invitation to write and returns to it as a quest
 ### Liella! @ S3E10
 
 A group that had to wait to know whether it had passed the district round can now call for a national title. The Tokyo screen distinguishes another group's second place from the finalist picture of all eleven in uniform. The rally in the recap belongs to Kanon. The last belongs to Kinako. No evidence that all the powers involved in making a song, running a club and representing a school have changed hands with it (E1–28,376–408, W1,26,53 and C R43).
+
+## S3E11 boundary — What each can promise
+
+Read at the close of nationals with the [episode record](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E11_GPT_AUDIT_RECONCILIATION_V2_4.md) and [musical evidence](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e11-musical-dramaturgy). The evidence is strongest for statements, visible actions and the competition outcome. The proposed connections between them remain open to revision.
+
+### Shibuya Kanon @ S3E11
+
+**A representative in transit.** Kanon has run enough to fall into bed. The first difficulty the unexpected trip poses concerns the luggage she has already unpacked. In Vienna she feels conspicuous among people taller than herself. No Japanese anywhere, she says, before meeting a woman with excellent Japanese. Chisato admires the city over the phone and urges her to have confidence as Yuigaoka’s representative. Later in the hotel it is Kanon who is hungry and lonely, and who tries a German thank-you by way of greeting (E18–32,93–117).
+
+**Where she'll be in spring.** She hears from Margarete's sister that she is to join the music school after graduation. She answers with a promise of effort. Later in a public passage she wants to go home, catches herself, slaps her cheeks and on a different occasion in bed still imagines herself there alone. Her eyes turn toward a dark phone. At the terminal Kinako's message gets a delighted written reply. Kanon brings out her guitar with other travelers watching. The distinction between having a reason to play and being comfortable alone remains live (E184–197,230–237). The prospect of study has come close enough for a visit and a discussion of formalities. No permanent move, completed enrollment or renunciation is shown.
+
+**Three ages in view.** Kanon sees through wet lenses and wakes. The rain returns when she is in costume. This time the field has no lens border. The uniformed listener faces the child with bare eyes at F1031. The younger voice offers the encouragement to sing, reversing their earlier roles in S1E11. The costumed singer leads the call. The middle-school self-introduction over the graduation transition gives singing a social purpose. It is possible to renew a practice of enjoying song without having just failed to sing. She is a strong visual center at nationals, still a recipient of an idea passed forward by younger members. The school calls her by name after the win (E223–241,320–345,353–387).
+
+### Onitsuka Tomari @ S3E11
+
+**Reasons of her own.** Kinako's news about Margarete prompts a visit to the café. She describes what she has sensed at close quarters and risks offering her own feelings as evidence. There is a history in the account. The district and Tokyo rounds made something grow, and what her sister said long ago means more to her now. She likes being a school idol. She wants to join Natsumi in pursuing the dream her sister found. She will continue in Liella! next year (E159–177). In S3E07 she could already ask a great deal of herself in taking part. Here she has a plan to put to someone else.
+
+**A particular voice.** She proposes building the new group around Margarete's singing voice. She can speak of everyone's pleasure at a possible yes and add her own in a much smaller voice. The answer comes on another occasion. Her pleasure then looks forward to enjoyment. She agrees to keep the matter quiet after teasing Natsumi with the prospect of exposing a secret. At the final she is the eleventh to call, then comes forward among the first separate faces of the number. No sign that she has been authorized to appoint anyone (E178–183,250–266,326–340).
+
+### Wien Margarete @ S3E11
+
+She passes on the call and supplies the explanation about pre-entry formalities. Among the others she can promise victory on the strength of her own presence and still look taken aback when Chisato quite readily counts on her. She is doing actual work in the café when she invokes it against a visitor. She stays to hear that visitor and speaks of a place to which she ought to return. Arms folded among her colleagues, she wonders what the new Liella! will be like before the viewer knows her decision (E22–29,80–81,159–183,198–203).
+
+**Change to the S3E10 plan.** She has decided to stay at Yuigaoka and go on as a member. She has told Kanon already and makes the trip to tell Tomari personally. Even if victory brings a call from Vienna, she says, she'll turn it down. Victory meets one alternative in the earlier report about a transfer after a win or equivalent success (S3E01). There is no corresponding evidence of a fresh approach. Her warning and her request for discretion let her give a definite answer without having to announce it to everybody (E255–266,380–384). Singing in an eleven who repeatedly change prominence tests what it is to be one of them. It settles neither next year's vocal distribution nor the whole question of her musical ambitions.
+
+### Sakurakoji Kinako and Hazuki Ren @ S3E11
+
+- **Kinako.** The recap names her lyric assignment for Tokyo and now describes a temporary refusal of the council role. A public display and a particular commendation at school give her two audiences. At the turn of the year she is away in Hokkaido beside a goat very likely to be Kuromitsu. Compare its bell, ear and patch pattern with the named animal in S2E06 (349–373 s), and the present credit at F1280. When she wants to be thought reliable she challenges the other three to do the work themselves, values an unproductive run for the company it makes palpable, points her friends toward Kanon's beginning and later sends word of completion. That gives her considerable responsibility for connecting people to an idea. No warrant for carrying her Tokyo lyric credit straight into nationals (E1–17,64–68,84–86,141–158,212–237).
+- **Ren.** She still speaks formally among peers and even to the photograph at home. She can assure her mother that the school will be a good one after her graduation. Her startled echo of ウィーン is compatible with finding out only now. The timing alone could surprise her. She gives a reason to take time over the younger group's work. Her next reassurance takes the form of telling Kinako when she became confident, at acceptance. Calling her 頼もしい answers the question the younger woman set herself in a different context (E74–77,88,139–140,154–157,199–203,282–293).
+- **Office.** The public introduction in S3E10 stands. Kinako herself uses 次期 here. She is at work among the files when Ren appears with her bag still on. Kinako can be almost overwhelmed by praise and leaves the exchange determined to do her utmost (F841–848). No assumption about an exact date for transfer of powers.
+
+### Yoneme Mei, Wakana Shiki and Onitsuka Natsumi @ S3E11
+
+- **Mei.** Mei assesses two new rivals. A third, 雪かきっ娘ズ, appears on the screen without the same discussion (F502,509–511). She can think of two practical objections without a workable design of her own. The room with the photographs is very likely hers. The arrangement of shelf, spines, string lights and prints matches what Keke inspected in S2E04 (there retained pictures 612,614,616,618,622, here F659). Surrounded by evidence of her patience as a fan she runs out of patience with sitting still. She gets the four moving, admits the experiment failed and appears first to notice a possible answer in what they hear afterward. A good guess about Shiki’s whereabouts serves her better than anticipation of what Shiki will say once she gets there (E141–153,204–229,267–281).
+- **Shiki.** She openly asks for time and initiative for her year (E199–200) and suggests asking the first years too (E206). A run is just a run in her first assessment. She can make a proposal about what victory could mean to the seniors before hearing Mei out. Quietly checking whether the other dislikes it precedes their pleasure in thinking alike. Daily holiday visits to feed a turtle matter quite independently of this accord (E198–206,219–229,267–281).
+- **Natsumi.** She can talk big about the competition and worry about the dwindling holiday. She asks for a fitting last song that these eleven in particular can make (E158), proposes eleven verses and rotating centers (E207,209) and names the form they hear (E229). Her preference for strength over cuteness belongs beside her alarm in front of the statue and her delighted loss of composure at Margarete’s news. She matters to both first years without speaking for either (E146,153–158,174–176,205–212,229,250–266).
+
+### Arashi Chisato, Tang Keke and Heanna Sumire @ S3E11
+
+- **Chisato.** Can speak confidently of Kanon abroad and try an online trick on her own discomfort while waiting. The result letter lets us see 合格 well before Kanon asks. Chisato announces it almost ceremonially to her friend. The S3E10 hope of passing the dance team audition is fulfilled. Paid work, contract terms and professional debut remain unestablished (E99–106,118–127,241–247, F449).
+- **Keke.** Living alone by her own account and able to take care of another person with a pocket warmer. She can acknowledge the last competition with Sumire, be thrilled about family coming to watch and be very selective about future details when running. The great sigh after a drink belongs to Keke (E198, W54, A-straw). That brief glimpse of practice back in Japan follows Kanon trying to settle in for the night abroad. Her stated intention to keep taking the stage is much firmer than a destination. The family in the stands and the materials on her desk supply very different kinds of evidence. A Beijing prospectus, a university guide and a cropped title give no order of preference. Her earlier intention concerning Beijing remains part of the record (E63–71,128–129,198,295–300,312,376).
+- **Sumire.** Gratitude at the shrine. At the arcade, the restraint to turn an approach into a courteous refusal after an unusually intense response to a card. She claims several approaches already. On the run she is much less willing to accept a nonanswer than to give one. No signed agency or settled route established here (E64–76,130–137,294–300).
+
+### Liella! and Yuigaoka @ S3E11
+
+The nine won last time. The eleven win here. A second consecutive title for the school and group spans a change in membership. School voices, the banner and the paired prizes give it public standing. Before that result there is already an answer to the hope of making something particular to eleven. All can begin together, give individual turns, change groups and speak as one again. Mei and Shiki have something they wanted to give the seniors. We do not hear the recipients assess the gift as such. Sunny Passion's own appraisal remains qualified (E152–158,226–237,272–281,337–385).
+
+The graduation announcement shares space with news of victory. The first graduation ceremony is scheduled for March 4 in the gym. Reception begins half an hour earlier. Second years are required to attend, first years may attend (F1257,1260–1261). The second years have asked for creative initiative and two first years have committed to continuing. Chisato remains the last established club president. Future offices, recruitment and the eventual configuration remain open.
