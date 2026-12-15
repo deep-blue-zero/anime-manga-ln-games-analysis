@@ -9,8 +9,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-updated: 2026-12-14
-phase: Television V2 analytical release through E13, retrospective review complete
+updated: 2026-12-15
+phase: Television V2 release and V2.1 reconciled episode edition, original sequential run closed
 project_initialization:
   sequential_analysis_lock: OPEN
   next_permitted_operation: NONE
@@ -33,10 +33,11 @@ execution_profile:
 
 ## Read this first
 
-Start with [**A beginning in the smaller crowd**](05%20Full-Series%20Synthesis/GBC_FULL_SERIES_SYNTHESIS_V2.md), the integrated argument for the Japanese television series through E13. The [final audit](08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) distinguishes the independent Codex version, later comparison, corrections and release decision. The [manifest](08%20Audits%20and%20Manifests/GBC_V2_MANIFEST.md) identifies the actual documents and their Git content. This entrypoint and these analyses are effective on the repository’s main branch after integration. The original readings, checkpoints and their then-current judgments are preserved below.
+Start with [**A beginning in the smaller crowd**](05%20Full-Series%20Synthesis/GBC_FULL_SERIES_SYNTHESIS_V2.md), the integrated argument for the Japanese television series through E13. The [final audit](08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) distinguishes the independent Codex version, later comparison, corrections and release decision. The [V2 release manifest](08%20Audits%20and%20Manifests/GBC_V2_MANIFEST.md) identifies the earlier release at its recorded snapshot. This entrypoint and these analyses are effective on the repository’s main branch after integration. The original readings, checkpoints and their then-current judgments are preserved below.
 
 | For this question | Start here |
 |---|---|
+| Read a particular episode | **[V2.1 audiovisual edition](02%20Reconciled%20Readings/README.md)** · [Original readings and checkpoints](02%20Sequential%20Readings/) · [Edition manifest](08%20Audits%20and%20Manifests/GBC_V2_1_EDITION_MANIFEST.md) |
 | Individual character, speech or likely behavior | [Nina](04%20Specialist%20Synthesis/GBC_NINA_CHARACTER_MONOGRAPH.md) · [Momoka](04%20Specialist%20Synthesis/GBC_MOMOKA_CHARACTER_MONOGRAPH.md) · [Subaru](04%20Specialist%20Synthesis/GBC_SUBARU_CHARACTER_MONOGRAPH.md) · [Tomo](04%20Specialist%20Synthesis/GBC_TOMO_CHARACTER_MONOGRAPH.md) · [Rupa](04%20Specialist%20Synthesis/GBC_RUPA_CHARACTER_MONOGRAPH.md) · [Hina](04%20Specialist%20Synthesis/GBC_HINA_CHARACTER_MONOGRAPH.md) |
 | Family, senior musicians and collaborators | [Muneo](04%20Specialist%20Synthesis/GBC_MUNEO_CHARACTER_MONOGRAPH.md) · [Yasue](04%20Specialist%20Synthesis/GBC_YASUE_CHARACTER_MONOGRAPH.md) · [Suzune](04%20Specialist%20Synthesis/GBC_SUZUNE_CHARACTER_MONOGRAPH.md) · [Tendo](04%20Specialist%20Synthesis/GBC_TENDO_CHARACTER_MONOGRAPH.md) · [Mine](04%20Specialist%20Synthesis/GBC_MINE_CHARACTER_MONOGRAPH.md) · [Hayashi](04%20Specialist%20Synthesis/GBC_HAYASHI_CHARACTER_MONOGRAPH.md) · [Miura](04%20Specialist%20Synthesis/GBC_MIURA_CHARACTER_MONOGRAPH.md) · [Nakata](04%20Specialist%20Synthesis/GBC_NAKATA_CHARACTER_MONOGRAPH.md) · [Kyoko](04%20Specialist%20Synthesis/GBC_KYOKO_CHARACTER_MONOGRAPH.md) · [Nana](04%20Specialist%20Synthesis/GBC_NANA_CHARACTER_MONOGRAPH.md) |
 | Group decisions and professional identity | [Togenashi Togeari](04%20Specialist%20Synthesis/GBC_TOGENASHI_TOGEARI_ENSEMBLE_SYNTHESIS.md) · [Diamond Dust](04%20Specialist%20Synthesis/GBC_DIAMOND_DUST_ENSEMBLE_SYNTHESIS.md) |
@@ -48,7 +49,15 @@ Start with [**A beginning in the smaller crowd**](05%20Full-Series%20Synthesis/G
 | Test a prediction or an earlier interpretation | [Evidence and eligibility](06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md) · [Character validation](08%20Audits%20and%20Manifests/GBC_CHARACTER_MODEL_VALIDATION_AUDIT.md) · [84 V1 decisions](06%20Evidence%20and%20Indexes/GBC_V1_V2_CROSSWALK.md) · [Revision history](03%20Longitudinal%20Ledgers/GBC_V1_TO_V2_CLAIM_REVISION_LEDGER.md) |
 | Reconstruct what was known along the way | [E01–04](02%20Sequential%20Readings/GBC_E01-E04_CHECKPOINT.md) · [E05–08](02%20Sequential%20Readings/GBC_E05-E08_CHECKPOINT.md) · [E09–11](02%20Sequential%20Readings/GBC_E09-E11_CHECKPOINT.md) · [E12–13](02%20Sequential%20Readings/GBC_E12-E13_CHECKPOINT.md) |
 
-**Authority.** For current interpretation use the relevant V2 synthesis, the evidence records and the adjudications below. For a scene in its original information state use that episode and the corresponding checkpoint. Exact Japanese picture and sound prevail on a factual question. The dated sequential summaries retain earlier assessments, including specific errors corrected in the AV report. Drive identifiers below are provenance inherited from before the Git migration. The archive is historical. The inspection profile in the header describes the sequential run. See the [locator index](06%20Evidence%20and%20Indexes/GBC_PRIMARY_SOURCE_LOCATOR_INDEX.md) for the versions actually examined and the [release decision](08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md#release-decision) for the current limits.
+**Authority.** For current episode interpretation use V2.1 with the Japanese program and the adjudications below. For the series argument and cross-episode models use the integrated V2 essay and studies. For what the analyst could predict at the time use the original V2 reading and its checkpoint. The dated sequential summaries preserve earlier assessments, including errors corrected in the AV report. Exact Japanese picture and sound prevail on a factual question. The inspection profile above describes the original sequential run. Drive identifiers are inherited provenance. See the [locator index](06%20Evidence%20and%20Indexes/GBC_PRIMARY_SOURCE_LOCATOR_INDEX.md) for the versions examined and the [release decision](08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md#release-decision) for the limits on interpretation.
+
+### Audiovisually reconciled episode readings · V2.1
+
+[E01](02%20Reconciled%20Readings/GBC_E01_DEEP_READING_V2_1.md) · [E02](02%20Reconciled%20Readings/GBC_E02_DEEP_READING_V2_1.md) · [E03](02%20Reconciled%20Readings/GBC_E03_DEEP_READING_V2_1.md) · [E04](02%20Reconciled%20Readings/GBC_E04_DEEP_READING_V2_1.md) · [E05](02%20Reconciled%20Readings/GBC_E05_DEEP_READING_V2_1.md) · [E06](02%20Reconciled%20Readings/GBC_E06_DEEP_READING_V2_1.md) · [E07](02%20Reconciled%20Readings/GBC_E07_DEEP_READING_V2_1.md) · [E08](02%20Reconciled%20Readings/GBC_E08_DEEP_READING_V2_1.md) · [E09](02%20Reconciled%20Readings/GBC_E09_DEEP_READING_V2_1.md) · [E10](02%20Reconciled%20Readings/GBC_E10_DEEP_READING_V2_1.md) · [E11](02%20Reconciled%20Readings/GBC_E11_DEEP_READING_V2_1.md) · [E12](02%20Reconciled%20Readings/GBC_E12_DEEP_READING_V2_1.md) · [E13](02%20Reconciled%20Readings/GBC_E13_DEEP_READING_V2_1.md)
+
+At the owner’s request all thirteen episodes now have a separate retrospective edition. Open the [episode index](02%20Reconciled%20Readings/README.md) for the scene corrections and paired originals. Each reading integrates the relevant AV decisions into the scenes and their analytical consequences, separates later comparisons and links back to the original and the checkpoint. The edition draws on the completed review of the same television episodes. It adds no viewing session, validation trial or new source unit. Its [manifest](08%20Audits%20and%20Manifests/GBC_V2_1_EDITION_MANIFEST.md) identifies the original, archive and revised Git objects.
+
+One distinction matters when reusing scores. For example, the E12 test of CP3-P09 credited the account of the rival’s appeal to Momoka. Q12-01 gives the different stages to Momoka and the explanation of idol appeal to Subaru. The original confirmation remains an accurate record of the test. V2.1 limits what that conversation now establishes about Momoka’s personal judgment of the rival’s playing.
 
 ## Current handoff and governing corrections
 
@@ -60,9 +69,9 @@ The owner supplied two Japanese subtitle sets to help resolve disputed speakers 
 
 The first pass adjudicated 53 existing claim components (18 PRESERVE, 26 STRENGTHEN, 5 REVISE, 1 DOWNGRADE, 1 REJECT, 2 OPEN), accepted 10 new observations and held one new grouped attribution disputed. Three unsuccessful matches received no transition. The 49 later listening decisions answer a different set of questions. The [post-freeze tests](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#what-changed-after-the-independent-synthesis-was-fixed) distinguish E01’s four players from its much fuller sound, assign turns to Nana, Ai and Rin, identify a low recurrence beneath Tomo’s loss of a band in E09, separate the two calls for hands in E12 and correct the account of who knew the stakes in E10. Use the actual revision in each case.
 
-The [E05 ticket rulings](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets) place the publicity request with Momoka and the imaginary sales campaign with Subaru. Nina calls the pitch a lie. They govern over E05’s contrary claims.
+The [E05 ticket rulings](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#who-sells-the-tickets) place the publicity request with Momoka and the imaginary sales campaign with Subaru. Nina calls the pitch a lie. They govern over contrary claims in the original E05.
 
-The [E09 speaker erratum](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#portrait-stage-source-correction) governs over E09 §4.11 and CP3. A former bandmate objects to measuring everyone by Tomo’s standard. Rupa attempts to intervene. Her own argument about seriousness comes later on the walk.
+The [E09 speaker erratum](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#portrait-stage-source-correction) governs over the original E09 §4.11 and the affected interpretation in CP3. A former bandmate objects to measuring everyone by Tomo’s standard. Rupa attempts to intervene. Her own argument about seriousness comes later on the walk.
 
 The [E10 correction](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#the-speaker-after-the-missed-call) favors Rupa taking her own E07 rebuke back on herself at 08:42. She retains です. Withdraw the earlier inference of Tomo interrupting Rupa.
 
@@ -70,7 +79,7 @@ The [E11 festival entrance](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_REC
 
 For the concert and family evidence also apply the rulings on Rupa’s two corrective phrases in E07, playback rather than a sung answer in E08, a titled lyric draft in E10, the two mail directions in E11, Nina’s voicing of Hina’s written trail in E13 and the two transitions into the final titles. The [ending study](06%20Evidence%20and%20Indexes/GBC_ENDING_EPILOGUE_AV_ANALYSIS.md) differentiates the witnessed concert from the possible future in the illustrated credits.
 
-The other E10 rulings matter together. Yasue visits the restaurant. Nina sees her father Muneo outside. At 03:49–04:11 Miura asks about the festival. Nina repeats the challenge. Momoka explains the leverage. Subaru makes the audition comparison. All five attend. At 06:54–07:02 Subaru offers a night’s shelter. After Nina’s key fails, Momoka puts a condition on using **her own** home. The apartment key comes back from Muneo through Suzune. [V10-01](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#a-correction-from-validation) withdraws the claim that Momoka had the lock changed. Apply this correction to the E10 and CP3 accounts including P10 and MOMOKA-CP3-R04.
+The other E10 rulings matter together. Yasue visits the restaurant. Nina sees her father Muneo outside. At 03:49–04:11 Miura asks about the festival. Nina repeats the challenge. Momoka explains the leverage. Subaru makes the audition comparison. All five attend. At 06:54–07:02 Subaru offers a night’s shelter. After Nina’s key fails, Momoka puts a condition on using **her own** home. The apartment key comes back from Muneo through Suzune. [V10-01](08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md#a-correction-from-validation) withdraws the claim that Momoka had the lock changed. Apply this correction to the original E10 and CP3 accounts including P10 and MOMOKA-CP3-R04.
 
 ### Character and specialist decisions
 
@@ -82,9 +91,9 @@ All seven ledgers carry the source decisions in their respective domains. No gen
 
 ### Independent sequential freeze
 
-**Phase 0 is closed. Phase 1 sequential reading is complete. `GBC_E01_DEEP_READING.md` through `GBC_E13_DEEP_READING.md` V2 are canonical; `GBC_E01-E04_CHECKPOINT.md`, `GBC_E05-E08_CHECKPOINT.md`, and `GBC_E09-E11_CHECKPOINT.md` are canonical/frozen; CP2 is closed at the unique-rule level; the 27-item CP3 E12-E13 prospective register is frozen; E12 and E13 are complete in the owner-authorized bundle lane. Checkpoint 4 is frozen.**
+**Phase 0 is closed. Phase 1 is complete.** The thirteen original V2 readings are the canonical record of their sequential information states. All four checkpoints remain frozen. CP2 closed at the level of unique rules. CP3 fixed 27 predictions before E12 and E13, which closed in the owner-authorized bundle lane. CP4 preserves the results.
 
-The V2 framework, source inventory, Source Lock 1.0, V1 revision-target baseline, E01-E13 deep readings, and four frozen checkpoints are current authority within their declared scopes. `GBC_E09-E11_CHECKPOINT.md` is the preferred E11-boundary cross-episode reconstruction and frozen CP3 source. It closes CP2 at **16 STRENGTHEN / 2 REVISE / 2 PRESERVE-FULFILLED / 7 OPEN / 0 DOWNGRADE / 0 REJECT**, preserves E09 P20 as a genuine falsification requiring a branching Tomo model, and freezes `GBC-CP3-P01` through `P27` for E12-E13.
+The V2 framework, source inventory, Source Lock 1.0, V1 revision-target baseline, original E01–E13 readings as history, and four frozen checkpoints are current authority within their declared scopes. `GBC_E09-E11_CHECKPOINT.md` is the preferred E11-boundary cross-episode reconstruction and frozen CP3 source. It closes CP2 at **16 STRENGTHEN / 2 REVISE / 2 PRESERVE-FULFILLED / 7 OPEN / 0 DOWNGRADE / 0 REJECT**, preserves E09 P20 as a genuine falsification requiring a branching Tomo model, and freezes `GBC-CP3-P01` through `P27` for E12-E13.
 
 ---
 
@@ -113,7 +122,7 @@ The V2 framework, source inventory, Source Lock 1.0, V1 revision-target baseline
 `02 Sequential Readings/`
 - folder Drive `1cUzvz1KEJysmT-lVtMwApyjAhDQJKR-I`
 
-Current sequential files:
+Original V2 files in the order in which they were used. For current scene interpretation see the [reconciled edition](02%20Reconciled%20Readings/README.md).
 
 - `02 Sequential Readings/GBC_E01_DEEP_READING.md`
   - Drive `1qAEXObmckXNJHnX0KLl8y5AEI73fAKTJ`
@@ -253,17 +262,17 @@ Current sequential files:
   - reasoning routing: `DEEP_SYNTHESIS` -> `5.6 Sol Extra High` under `MANGA_ANIME_REASONING_AND_MODEL_ROUTING_POLICY.md` v1.0
   - E12 status: **SEQUENTIALLY UNLOCKED under frozen CP3**
 
-The V2 E01-E13 episode files supersede their archived V1 counterparts **for current interpretive authority only**. The four frozen V2 checkpoints are preferred for cross-episode reconciliation within their declared boundaries. The V1 archive remains immutable provenance.
+The original V2 episode files displaced their V1 counterparts. V2.1 carries the audiovisual decisions into the current episode readings. The original V2 files and the four checkpoints remain the authority for the sequential run and the predictions made at each boundary. The V1 archive remains immutable provenance.
 
 ---
 
 ## E12 transaction
 
-[Episode 12](02%20Sequential%20Readings/GBC_E12_DEEP_READING.md) records the 2–3 vote on the two-night event, attribution of the new song draft to Momoka, the studio revision process and 103 plays at Nina’s first depicted check. The seven ledgers carry the episode deltas. Use the later listening decisions for the delivery and motion that could be checked.
+[Original E12](02%20Sequential%20Readings/GBC_E12_DEEP_READING.md) records the 2–3 vote on the two-night event, attribution of the new song draft to Momoka, the studio revision process and 103 plays at Nina’s first depicted check. The seven ledgers carry the episode deltas. [E12 in V2.1](02%20Reconciled%20Readings/GBC_E12_DEEP_READING_V2_1.md) follows the voices across cuts, the bass trial, the promise and the release display.
 
 ## E13 transaction
 
-[Episode 13](02%20Sequential%20Readings/GBC_E13_DEEP_READING.md) closes the authorized source run. The stage result, the decision to go freelance and the illustrated credits have separately identified witnesses. E13 yields 16 CONFIRM, 4 PARTIAL, 0 CONTRADICT and 7 NON-DIAGNOSTIC CP3 events. The seven ledgers include the finale. [Checkpoint 4](02%20Sequential%20Readings/GBC_E12-E13_CHECKPOINT.md) is frozen. Its 27 unique dispositions are 14 STRENGTHEN, 4 REVISE, 1 PRESERVE-FULFILLED and 8 OPEN. The retrospective comparison is now recorded in the report above.
+[Original E13](02%20Sequential%20Readings/GBC_E13_DEEP_READING.md) closes the authorized source run. The stage result, the decision to go freelance and the illustrated credits have separately identified witnesses. E13 yields 16 CONFIRM, 4 PARTIAL, 0 CONTRADICT and 7 NON-DIAGNOSTIC CP3 events. The seven ledgers include the finale. [Checkpoint 4](02%20Sequential%20Readings/GBC_E12-E13_CHECKPOINT.md) is frozen. Its 27 unique dispositions are 14 STRENGTHEN, 4 REVISE, 1 PRESERVE-FULFILLED and 8 OPEN. [E13 in V2.1](02%20Reconciled%20Readings/GBC_E13_DEEP_READING_V2_1.md) follows the two school passages, the stage address, the live ending and the transition into the illustrated credits.
 
 ## Historical V1 analytical layer
 
@@ -1091,7 +1100,7 @@ Current status:
 17. `GBC_E13_DEEP_READING.md` - **COMPLETE under the same frozen CP3**
 18. `GBC_E12-E13_CHECKPOINT.md` - **COMPLETE and frozen**
 
-V2 files remain under `02 Sequential Readings/`. Historical V1 episode files are under `90 Legacy and Superseded/V1/`.
+The original V2 readings and checkpoints remain under `02 Sequential Readings/`. V2.1 is in `02 Reconciled Readings/`. Historical V1 episode files are under `90 Legacy and Superseded/V1/`.
 
 ---
 
@@ -1106,7 +1115,8 @@ V2 files remain under `02 Sequential Readings/`. Historical V1 episode files are
 | V2 source lock | **PASS - Source Lock 1.0** |
 | V1 -> V2 baseline claim set | **Complete - 84 revision targets** |
 | Phase 0 | **CLOSED** |
-| V2 sequential readings | **13/13 complete.** Later selected delivery checks are recorded separately from the original bundle readings. |
+| V2 sequential readings | **13/13 complete.** Original texts retained with the four frozen checkpoints. |
+| V2.1 episode edition | **[13/13 reconciled](02%20Reconciled%20Readings/README.md).** [Preservation and coverage](08%20Audits%20and%20Manifests/GBC_V2_1_EDITION_MANIFEST.md). |
 | V2 checkpoints | **Checkpoints 1-4 canonical/frozen. CP1 E05-E08 event tally: 36 / 10 / 0 / 34; CP1 unique transitions: 11 STRENGTHEN / 3 REVISE / 1 PRESERVE-FULFILLED / 5 OPEN. CP2 E09-E11 event tally: 33 / 8 / 1 / 39; CP2 unique transitions: 16 STRENGTHEN / 2 REVISE / 2 PRESERVE-FULFILLED / 7 OPEN. Checkpoint 3 froze 27 CP3 predictions for E12-E13. Checkpoint 4 closed them at 14 STRENGTHEN / 4 REVISE / 1 PRESERVE-FULFILLED / 8 OPEN.** |
 | V2 longitudinal ledgers | Seven materialized at E11, with E12, E13, CP4 and subsequent decisions carried into the applicable rows. |
 | V2 character monographs | Sixteen complete at this boundary. See [qualifications and deferrals](06%20Evidence%20and%20Indexes/GBC_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md). |
