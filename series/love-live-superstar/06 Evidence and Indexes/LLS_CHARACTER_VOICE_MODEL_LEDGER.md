@@ -2,15 +2,15 @@
 series: LLS
 artifact_type: ledger
 artifact_role: CHARACTER_VOICE_MODEL_LEDGER
-scope: through S3E09
+scope: through S3E10
 generation: V2.2
 status: active_provisional
-source_boundary: S1E01-S3E09 only
+source_boundary: S1E01-S3E10 only
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 mutable_in_place: true
-next_update: S3E10
+next_update: S3E11
 recommended_reasoning_for_next_update: High
 season1_frozen_checkpoint: LLS_SEASON1_FROZEN_CHECKPOINT.md
 season1_frozen_checkpoint_drive_id: 1EYyIn802sbQftv7Xcs-_Xmq_RNearAq5
@@ -19,7 +19,7 @@ season2_frozen_checkpoint: LLS_SEASON2_FROZEN_CHECKPOINT.md
 season2_frozen_checkpoint_drive_id: 1a5gTLsDUVMSGCSo8Je_2kVR8admZwvZn
 season2_checkpoint_status: frozen
 season2_frozen_checkpoint_required_before_next_update: false
-next_update_semantic_boundary: S1E01-S3E10 only
+next_update_semantic_boundary: S1E01-S3E11 only
 ---
 
 # Love Live! Superstar!! — Character Voice Model Ledger
@@ -4215,3 +4215,37 @@ Natsumi offers to receive everything her sister has to say at E6. Kinako uses �
 ### Sound check
 
 From original Japanese stereo. Median power of complete 100 ms blocks in dBFS, calculated from each stated start. The wait at 75.4–81.19 s gives −34.3, the answer window at 81.2–83.13 gives −46.3. Overall power actually rises from −32.8 to −29.9. Compare 1141–1151 at −35.3 median with 1151–1186 at −26.6. The night response and restart at 1093.8–1105.8 give −57.2 median yet −29.9 overall. Quiet stretches around brief projected turns matter. These are measurements of the entire mix. No isolated vocal level, exact latency or physiological diagnosis follows.
+
+## S3E10 voice updates — One speaker and several audiences
+
+Use the [Japanese and sound record](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E10_GPT_AUDIT_RECONCILIATION_V2_4.md) for contested words and recoveries. The notes distinguish the printed cue (E), a sound heard on more than one pass, and a reading of the listener's effect. High confidence in the recurrent contrasts below. Do not extrapolate a personal pitch range or a rule about all her interlocutors.
+
+### Sakurakoji Kinako
+
+- **Being named.** One of the largest visible uses of her name, the title on the pond, meets a question about that very name. At E58 she sounds as surprised at the combination of きな子 and 作詞 as at the offer. The doubled onset on でも and the clause about a stage this large leave room for a refusal. A glance to Mei, a much shorter question from Kanon, breath and birds give her two ways in. First a little assent, then the projected やってみるっす (E62–70). Alone with the size of the audience she can keep saying the occasion, 東京大会, on an increasingly long, unsteady sound. Repetition without invention is already musical comedy (E71–82).
+- **Being useful.** When defending Ren against her own suspicions, the firm negation gets a little 多分 after it. Ren gives just that part back to her. A loud hurried repair, praise from a junior's point of view and とにもかくにも get past the question of family status into an offer to act (E105–122). The poster gives conspicuous space to っス under a collective signature. This can be a public invitation, a familiar mode of address to seniors or an emphatic rallying cry. It is an unreliable index of submission.
+- **Saying no.** かたじけないっす puts ceremonious gratitude and her usual cadence together. やってみました falls away almost as quickly as it comes. それは嫌っす to the idea of using her confusion is equally prompt and far less tentative. The explanation grows longer, taking breath in parts as it reaches her listeners' smiles and the question of what she herself can accept. Her name from Ren precipitates an apology and 失礼します at speed. Then the small thanks, the high surprised question and the broken reply when Ren describes a likeness. Conviction about an audience survives difficulty hearing an account of herself (E127–162, W7–8,20). Compare E85’s apology with っす and a trailing explanation to E152’s brief apology without it. E224’s quieter apology to Ren and the unadorned thanks to a junior at E285 widen the range again. Compare her polite thanks to Ren at E156. Embarrassment need not choose a single form.
+- **Trying the words.** The airy release at E196 is more distinct than its vowel. Keep the exclamation as printed. The spoken ひとりじゃない at E201 gives her company before we see a single new person in the room. In the song, breath and separation mark out early groups of words. A stretched open vowel, a more exposed restart, then a pull through longer spans take us as far as an unseen listener. The excited speech afterward makes the amount of language the surprise. Her apology comes only once she knows of the witness. Compare the unaccompanied-sounding English in the bedroom. The first idea gets a written close-up, the second a moving mouth (E197–216,293–296). The linking phrase from E206 can be heard again as the texture thins before E392, across a gap in the printed words. The flight verb has the same printed form at E208 and E395. A glide comes through more clearly the first time (W41,51–52, D135–136). See [the successive trials](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e10-musical-dramaturgy).
+- **Practicing an introduction.** Just after Ren’s question a small answer at about 688 seconds on the episode clock is missing from the text. Another two and a half seconds of very low sound make room for the enormous cry (W42). The next attempt at speech is still a question. Kinako gets the last word in the shared E222 with 恐れ多いっす. Her high wavering voice near the door subsides into a much quieter apology. Imagining an audience later, she doubles the opening sound, runs through her own name into っす and has nowhere to go after the filler. The shriek is more distinct than the laughter marked in E242. On the street she even accepts the prospect of being thought odd, with tears in the picture and a rueful sound (E217–225,240–249).
+- **Three actual audiences.** At Ren's gate the arrival is still in her breath. She gets 立候補 out before her catalogue of weaknesses. The three attacks on ダメ let it be heard what Margarete is up against. The shift after でも leads from sharply separated words to a more continuous explanation. Listen to みんな at E332, the group specified at E334, the school at E335 and the return of the word at E339. 支えてくれる leads to 支えられる, here most plausibly the ability to support in turn, given E364–365. Her stretched スー makes lightening audible. She gives both short phrases at E345–346 to Ren before the catch of breath and thanks. At the mic と申します and 私 are available beside 恋先輩. The emphatic restart on でも now frames a wish to return a gift. Her question about pulling others along differs from the earlier impasse over what to say in a song. After the bow she hears the response, brings a hand toward her eye and catches on みんな. With the group after Tokyo, the familiar ending can be projected over the incoming beat to elicit a shout. Condition the form on addressee and task (E325–346,356–374,406–408, W13–16,23–25). The live speaker shares some wording with the page (F1093), then develops doubts and a wish for reciprocity in terms other than the visible secretary formula. There is room for uncertainty about when she chose those words.
+
+### Hazuki Ren
+
+A measured public account can assign others a role wider than the one we saw being offered. Keep 曲作りのリーダー at E7 in her recap voice. The わたくし of E105 can carry an alarmed upward break. After Kinako objects, quieter self-confirmation seems to make the suspicion worse, with weight returning on 大勢. Her level question on 多分 extracts exactly the wrong part of the reassurance from Kinako's point of view (E105–111, W19). A soft instruction to Kinako before the results belongs with the turned face and outstretched arm just before Kinako’s squeal (E15, W29).
+
+At home she can give several tentative prompts, tell Kinako to have confidence (E139, W37), interrupt a flight with 待って下さい, then lower the demand all the way to 焦らないで. Her smile and little laugh precede three unusually direct traits inside the hedge 少し…かもしれません. She uses さん. The much more ceremonial 様 at the dessert belongs most plausibly to Saya. Compare Ren's matter-of-fact declaration of taste and Kinako's extended disbelief (E128–167, W7–8,20).
+
+At school, polite endings survive a sharp exchange. いえ and 違います leave little room for refusal. わたくしの方こそ accepts responsibility for the abruptness, and the new request asks whether the other girl might consider it just a little. Her very close, soft reminder at E356 turns a girl's ひとりじゃない into something that can be said *to* that girl. Compare her projected introduction and the much more personal やりましたね after the result (E219–237,337,350–357,406).
+
+### Wien Margarete
+
+An urgent demand to get on with the announcement and 撮らないで crossing Natsumi's delivery can come from the same person. She is much drier addressing the girl making a public scene. The small あるんだ makes Kinako's acceptance of her own oddness the end of the joke. Her advice on effort sounds simple until the startled はぁ at Kinako's counterproposal (E17–23,244–262). She has the strongest claim to the first broken start of the group’s cheer against the drop in backing (E27, W30).
+
+At night the dream gets an emphatic defense after the restrained 嫌いじゃない. A recommendation comes much more readily than an explanation of it. Use the broken spacing before and within 聞こうかなって思えるし. Preserve まあ as printed at E272 without deciding her attitude from the disputed sound. あなた gives way to a catching 私も and the deliberate きな子先輩. In the other direction it is マルガレーテちゃん again and again. The doubled start on とにかく recovers an admonishing voice. Gentle thanks unsettle the next recovery, べ…別に. Her stated wish to help stands through that last deflection (E263–286, W11–12). The first sounds of 私 at E276 and E278 are much less clear than the one at E280. Retain a possible colloquial realization, with no secure change of social distance on that evidence (W45).
+
+### Friends, teammates and witnesses
+
+- **Kanon and Chisato.** Kanon gives an assignment the shape of a question, an explanation and another question. Chisato's 緊張するよね lets company be nervous. On the last shift the playful future ダンサーですよぉ〜 follows a condition. A small まだ closes a much more serious explanation. Kanon has both 絶対 and a conditional offer of collective celebration. Let the break between last and best remain audible. Chisato can assess the center in one short breath. Kanon's brief agreement is well supported by turn and voice (E24–25,59–70,297–317,376–377). After Chisato makes room for nerves it is very likely Kanon who makes the long appeal at E25. At the van we favor Chisato on んだって, Kanon on だろうなあ (E304–306, W46). At E405, Kanon’s first cry gives way to Chisato naming nationals as she turns (W53).
+- **Mei, Shiki and Natsumi.** Natsumi wants to see the lyrics. Then a repeated Japanese 私も, both beats very likely Mei by sound and lips (E61, W31). A compact imperative from beside Kinako, then a very specific negative report from the doorway, both Mei. The empty-box verdict from Shiki sounds especially final after the pause before ナッシング. At the assembly a single caption holds the three voices. Mei's push, Shiki's level call for composure and Natsumi's breath advice retain individual sounds and endings. ですの can serve a camera, an explicit request for coaching or a few words for a teammate (E22–23,66–78,170–172,275,353, W23).
+- **Tomari, Sumire and Keke.** Tomari puts time and pressure into short diagnoses. Sumire's lighter warning with a wink need not erase the demand in it. Handwriting gives Keke an unmistakable way to cheer by the doubled nickname. At E11 the voice moves from Kanon to Keke. A change of focus accompanies an echo that sounds like the Chinese counterpart to ついに (W29). Keep the tag as given. Shiki’s English replies elsewhere do not assign the Japanese here (E11–12,20–21,61–65,75,195, W21).
+- **Nanami.** The familiar 恋ちゃん goes with unusually direct pressure to decide. She can also call out an attempted disappearance very gently, then use a sequence of questions to make preference speakable. Separate the early graduation sense heard around E83 from the printed concern with career time at E96 (E82–97,173–184, W18). Seven salient taps accompany her crossing the council room. The last two come closer together (W34).
