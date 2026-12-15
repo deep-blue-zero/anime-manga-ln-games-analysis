@@ -107,6 +107,44 @@ Recorded assessments of subjects in the `chiramune` namespace of the [Character 
 - Evidence at basis commit:
   - [`chiramune:haru-aomi@light-novel#reviewed-dedicated-analysis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/1659818b852648bdfa7718154049877130c981eb/series/chiramune/04%20Character%20Analysis/Haru%20Aomi/CHIRAMUNE_HARU_CHARACTER_MONOGRAPH.md)
 
+### Subject `chiramune:kuranosuke-iwanami@light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/chiramune/kuranosuke-iwanami@light-novel.jsonl`](../reconstruction_capabilities/chiramune/kuranosuke-iwanami@light-novel.jsonl)
+
+<a id="chiramune-kuranosuke-iwanami-light-novel-monograph-20261214-01"></a>
+
+#### Assessment `chiramune-kuranosuke-iwanami-light-novel-monograph-20261214-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `chiramune:kuranosuke-iwanami`
+- Scope: continuity `chiramune-light-novel`
+- Source boundary: Only the one REVIEWED item curated on Kuranosuke Iwanami's discovery row at basis\_commit, read in full: the cumulative character monograph through Volume 09.5 \(04 Character Analysis/Kuranosuke Iwanami/CHIRAMUNE\_KURANOSUKE\_CHARACTER\_MONOGRAPH.md, active\_provisional, generation V0.1, release\_state mutable\_active\), whose own boundary is the Japanese main Volumes 01-09 and the admitted narrative supplements through Volume 09.5, with the V08 rough collection excluded from character-state inference. Not curated and not used: the V09.5 supplemental reading and other Chiramune readings. The evaluator inspected no primary source.
+- Temporal boundary: Two states: teenage Kuranosuke in V09.5 Chapter 1 \(pre-series, his third year, with a flashback to the prior July\), to the located decision to become a teacher \(V095 p-0024\); adult Kuranosuke as a Fujishi teacher in V03, V08 and V09.5 Chapter 3 \(late October, after the Days of Endless Summer gathering\). The route between them is not shown.
+- Basis commit: `a1297b8eb7090d2c79a360eeb567fd8df9d64233`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `995dc828a90a69144aafe94cdc8bf7d33ab614fa9b59cd5c04dbed2d9e7b57ee`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `CROSS_SCENARIO` condition: Adult Kuranosuke after V03, as a Fujishi teacher, with what the monograph records of his history.
+  - `CROSS_SCENARIO` condition: A student or a student's parent seeking or receiving counsel about a future or life choice, or a decision about rooftop access; a student outside the sampled set is a lower-confidence condition.
+  - `CROSS_SCENARIO` condition: Predict behaviour, not wording: he offers a frame and leaves the outcome to the student, may initiate the exchange himself, and does not claim authorship of the result.
+  - `CROSS_SCENARIO` bounds: chronology The adult state after V03, up to late October after the Days gathering \(V09.5 Chapter 3\).; interlocutor A Fujishi student he teaches or counsels \(Saku and Asuka sampled\), or a student's parent; a student outside the sampled set is a lower-confidence condition.; settings Fujishi school grounds, a counselling conversation or the roof.; No invented curriculum, certification or institutional procedure.; Behavioural prediction only; no generated speech.
+  - `ETHICAL_DELIBERATION` condition: Whether and how he helps a student or young person in difficulty within the school setting.
+  - `ETHICAL_DELIBERATION` condition: Predict non-possessive help that leaves outcome to the recipient, with the stated costs: informal authority, initiated contact and no formal reporting in the one danger scene.
+  - `ETHICAL_DELIBERATION` condition: Do not resolve the monograph's open question about school-policy or student-safety costs.
+  - `PROFESSIONAL_CONTEXT` condition: Teaching, counselling and rooftop-access decisions at Fujishi in the adult state.
+  - `PROFESSIONAL_CONTEXT` condition: Frame rather than answer; assignments joined to maintenance; no invented curriculum, certification or institutional detail.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` C; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` C; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` C; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `active-provisional-monograph` (evidence-backed limitation): The monograph is active\_provisional, generation V0.1 and release\_state mutable\_active.
+  - `age-corrected` (evidence-backed limitation): The afterword corrects his age to a little over 30; earlier metadata giving 38 must not govern.
+  - `curated-subset-only` (evidence gap): Grades rest on the one curated monograph. evidence-gaps at basis\_commit lists one eligible\_unenrolled file: the V09.5 supplemental reading \(02 Sequential Readings/CHIRAMUNE\_V09\_5\_SUPPLEMENTAL\_READING.md\), not dedicated to him, which owns the exact chronology of Chapter 1 and Chapter 3 and records adult teasing and car and drive scenes with Misaki. Enrolling it could change TEMPORAL\_SPECIFICITY, INTERIORITY and HUMOR\_PLAY.
+  - `no-couple-status` (evidence-backed limitation): Mutual love with Misaki is explicit at the historical level; the text never names a current couple, engagement, marriage or cohabitation.
+  - `open-questions` (evidence gap): The monograph leaves open his training and certification route, whether his informality creates school-policy or student-safety costs, the roof succession after Asuka's graduation, whether Saku ever initiates support, whether he and Misaki name or change their relationship, and Nishino's later mentorship.
+  - `voice-unmodelled` (evidence gap): No register model exists for his speech to students, colleagues or parents in the curated evidence.
+- Evidence at basis commit:
+  - [`chiramune:kuranosuke-iwanami@light-novel#reviewed-dedicated-analysis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/a1297b8eb7090d2c79a360eeb567fd8df9d64233/series/chiramune/04%20Character%20Analysis/Kuranosuke%20Iwanami/CHIRAMUNE_KURANOSUKE_CHARACTER_MONOGRAPH.md)
+
 ### Subject `chiramune:saku-chitose@light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/chiramune/saku-chitose@light-novel.jsonl`](../reconstruction_capabilities/chiramune/saku-chitose@light-novel.jsonl)
