@@ -7,7 +7,7 @@ generation: V2.4
 date: '2026-12-15'
 status: active_provisional
 scope: Inspection coverage, provenance, independent freezes and AV evidence retrieval
-source_boundary: Japanese program through S3E12, 32/32 historical audits, 4/4 new GPT readings and 36/36 reconciliations, S3E11 verified at 143fb9d06 and e459cf492 on PR 966, merged at 3eca2bdd2, S3E12 publication and branch checks pending at preparation, independent AV 36/36 frozen draft_noncurrent
+source_boundary: Japanese television episodes through S3E12, 32 historical audits, four new GPT readings, 36 reconciliations and three season checkpoints, independent AV 36/36 frozen draft_noncurrent
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -18,11 +18,11 @@ mutable_in_place: true
 
 ## Responsibility and initialization
 
-This is the single cumulative route for V2.4 AV inspection receipts, source/clock mappings, independent freezes and source-locator/recurrence retrieval. Initialized before the independent run; **live V2.4 source-inspection receipts for `LLS-V24-IND-AV-01` are recorded below as candidate units close in the `draft_noncurrent` lane**. That absence says nothing about the evidence already preserved in the historical readings and five existing ledgers. Do not retrospectively invent worker identities, continuous-video coverage or observation timestamps for them.
+This index records V2.4 audiovisual coverage, sources, timing and independent observation freezes. The independent run retains its own history in the draft_noncurrent lane. Use each episode’s audit and reconciliation to determine which observations were accepted and which questions remain open.
 
 The [current map](../01%20Source%20Lock%20and%20Inventory/LLS_CURRENT_STATE_AND_CORPUS_MAP.md) owns current operational state. The [execution plan](../07%20Audits%20and%20Manifests/LLS_V2_4_AV_EXECUTION_PLAN.md), [companion method](../00%20Frameworks/LoveLiveSuperstar_Continuous_AV_Companion_Method_V2.md) and [reconciliation profile](../00%20Frameworks/LoveLiveSuperstar_AV_Reconciliation_Profile_V2.md) govern the work. The [claim-revision ledger](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md) owns accepted formulations and transition history; this index points to them. The five existing ledgers remain the cumulative interpretive homes.
 
-The [S3E12 reading](../02%20Episode%20Deep%20Readings/Season%203/LLS_S3E12_DEEP_READING_V2.md) and its [S3E12 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E12_GPT_AUDIT_RECONCILIATION_V2_4.md) bring accepted coverage to **32/32 historical audits, 4/4 new GPT readings and 36/36 reconciliations**. [Volume 02](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#s3e12-source-note) continues this index with the four prospective episodes as they are accepted. See also the [music analysis](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e12-musical-dramaturgy). This record precedes publication of S3E12 and verification of the final branch head. Prepare the Season 3 checkpoint and bounded season synthesis after the Repository integration audit passes for the final S3E12 branch head including any housekeeping child. PR review and merge may remain pending.
+The [S3E12 reading](../02%20Episode%20Deep%20Readings/Season%203/LLS_S3E12_DEEP_READING_V2.md) and its [S3E12 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E12_GPT_AUDIT_RECONCILIATION_V2_4.md) bring accepted coverage to **32/32 historical audits, 4/4 new GPT readings and 36/36 reconciliations**. See the [episode register](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md#episode-completion) and [Season 3 comparison](../03%20Season%20Checkpoints/LLS_SEASON3_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md). Volume 02 contains [S3E12 evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#s3e12-source-note), the [late caption review](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#late-caption-reach) and the [season evidence, review and comparison](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#season-three-review).
 
 An index receipt certifies only the documented inspection/process fact. An independent candidate's observations do not become current narrative findings by being indexed. Keep its `draft_noncurrent` identity and distinguish run-local acceptance from cross-run integration.
 
