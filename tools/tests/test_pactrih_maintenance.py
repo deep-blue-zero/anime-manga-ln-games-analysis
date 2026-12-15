@@ -471,6 +471,54 @@ class RepositoryTests(PactrihCase):
         self.put(pm.PROTOCOL_PATH, "# Protocol\n")
         self.assertIn("exactly one method version", "\n".join(self.validate()))
 
+    def test_method_change_requires_a_valid_declaration_even_without_new_rows(self):
+        self.put(pm.PROTOCOL_PATH, PROTOCOL.format("one") + PROTOCOL.format("two"))
+        self.assertIn("exactly one method version", "\n".join(self.validate()))
+
+    def test_an_assessment_needs_the_current_screening_on_append_and_audit(self):
+        old = self.screening()
+        self.write(old)
+        version = "PACTRIH-ASSESSMENT-1.1"
+        self.put(pm.PROTOCOL_PATH, PROTOCOL.format(version))
+        self.base = self.commit("previously screened under the old method")
+        assessment = self.assessment(methodology_version=version)
+        with self.assertRaisesRegex(DomainError, "requires the latest screening"):
+            pm.append_record(self.root, assessment, self.base)
+        self.assertFalse((self.root / pm.partition_path(assessment)).exists())
+        self.write(assessment)
+        self.assertIn("requires the latest screening", "\n".join(self.validate()))
+
+    def test_same_method_supersession_cannot_be_bypassed(self):
+        old = self.screening()
+        new = deferred(self.screening(screening_id="screening:person-2",
+                                     supersedes_screening_id=old["screening_id"]))
+        self.write(old, new, self.assessment())
+        self.assertIn("requires the latest screening", "\n".join(self.validate()))
+
+    def test_upgrade_protects_history_and_checks_new_reviews(self):
+        self.write(self.screening(), self.assessment())
+        self.base = self.commit("old judgments")
+        version = "PACTRIH-ASSESSMENT-1.1"
+        self.put(pm.PROTOCOL_PATH, PROTOCOL.format(version))
+        self.assertEqual(self.validate(), [])
+        review = self.review("assessment:person-1")
+        with self.assertRaisesRegex(DomainError, "method in force"):
+            pm.append_record(self.root, review, self.base)
+        self.write(review)
+        self.assertIn("review:person-1: uses PACTRIH-ASSESSMENT-1.0", "\n".join(self.validate()))
+
+    def test_new_screening_unlocks_assessment_without_rewriting_history(self):
+        self.write(self.screening())
+        self.base = self.commit("first screening")
+        version = "PACTRIH-ASSESSMENT-1.1"
+        self.put(pm.PROTOCOL_PATH, PROTOCOL.format(version))
+        new = self.screening(screening_id="screening:person-2", methodology_version=version,
+                             supersedes_screening_id="screening:person-1")
+        pm.append_record(self.root, new, self.base)
+        pm.append_record(self.root, self.assessment(screening_id=new["screening_id"],
+                                                    methodology_version=version), self.base)
+        self.assertEqual(self.validate(), [])
+
     def test_unauthorized_paths_are_refused(self):
         study = pm.STUDY_ROOT
         self.assertEqual(pm.delta_errors({pm.CHECKPOINT_PATH, pm.EXERCISES_PATH,

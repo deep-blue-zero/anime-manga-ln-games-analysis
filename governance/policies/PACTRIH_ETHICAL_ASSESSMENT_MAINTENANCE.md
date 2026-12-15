@@ -72,7 +72,7 @@ Validation enforces the order, the separate context IDs, all seven axes, integer
 
 ## Changing the method
 
-The eligibility protocol declares the method version in force, and only the owner's merge changes it. Validation refuses a new judgment made under any other version. Earlier records keep the version they were made under and are never edited.
+The eligibility protocol declares the method version in force, and only the owner's merge changes it. Validation refuses a new judgment made under any other version. This includes evidence reviews and calibration. A new assessment must cite the latest eligible screening of its profile under that same method. Earlier records keep the version they were made under and are never edited.
 
 A method change needs a stated reason, a comparison of old and new rules by evaluators who do not know which is which or what result is expected, and a record of its disagreements. Matching published scores is not a goal. Published scores stay as they are: a method change reopens unscored screenings, not assessments.
 

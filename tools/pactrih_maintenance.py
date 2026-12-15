@@ -746,7 +746,8 @@ def validate_pactrih_domain(
     old_counts = {path: len(decode_jsonl_with_lines(data, path)) for path, data in published.items() if is_ledger(path)}
     added = [record for path, _line, record in _new_rows(ledgers, old_counts)]
     errors.extend(basis_errors(root, ledgers, added, base))
-    errors.extend(method_errors(ledgers, added, snapshot.get(PROTOCOL_PATH)))
+    protocol = snapshot.get(PROTOCOL_PATH)
+    errors.extend(method_errors(ledgers, added, protocol.data if protocol else None))
     if changed is not None and any(record["record_type"] == "TRANSITION" and record["to"] == "REVIEWED"
                                    for record in added) and RELEASE_MANIFEST_PATH not in changed:
         errors.append("a REVIEWED transition must arrive with the canonical release that admits it "
@@ -761,21 +762,32 @@ def validate_pactrih_domain(
     return errors
 
 
-def method_errors(ledgers: Ledgers, added: Sequence[Mapping[str, Any]], protocol: Any) -> list[str]:
-    """New judgments use the method in force. A screening already superseded is history."""
+def method_errors(ledgers: Ledgers, added: Sequence[Mapping[str, Any]], protocol: bytes | None) -> list[str]:
+    """Check new judgments against the protocol, leaving published decisions intact."""
 
-    current = {record["screening_id"] for record in ledgers.current_screenings().values()}
-    judged = [record for record in added if record["record_type"] in {"ASSESSMENT", "CALIBRATION"}
-              or record["record_type"] == "SCREENING" and record["screening_id"] in current]
-    if not judged:
-        return []
     try:
-        method = declared_method(protocol.data if protocol else None)
+        method = declared_method(protocol)
     except DomainError as exc:
         return [str(exc)]
-    return [f"{record[RECORD_ID[record['record_type']]]}: uses {record['methodology_version']}, "
-            f"but the method in force is {method}"
-            for record in judged if record["methodology_version"] != method]
+    current = ledgers.current_screenings()
+    errors = []
+    for record in added:
+        if "methodology_version" not in record:
+            continue
+        kind = record["record_type"]
+        label = record[RECORD_ID[kind]]
+        screening = current.get(record.get("profile_id"))
+        if kind == "SCREENING" and screening and screening["screening_id"] != label:
+            # A superseded line is retained as history, never as an admission ticket.
+            continue
+        if record["methodology_version"] != method:
+            errors.append(f"{label}: uses {record['methodology_version']}, but the method in force is {method}")
+        if kind == "ASSESSMENT" and (
+            screening is None or screening["screening_id"] != record["screening_id"]
+            or screening["methodology_version"] != method
+        ):
+            errors.append(f"{label}: requires the latest screening of {record['profile_id']} under {method}")
+    return errors
 
 
 def unpublished_errors(ledgers: Ledgers, added: Iterable[Mapping[str, Any]]) -> list[str]:
@@ -1247,11 +1259,6 @@ def append_record(root: Path, record: dict[str, Any], main: str) -> str:
     if existing is not None:
         check(existing == record, f"{label} is already recorded with different content")
         return f"already recorded: {label}"
-    if "methodology_version" in record:
-        protocol = root / PROTOCOL_PATH
-        method = declared_method(protocol.read_bytes() if protocol.is_file() else None)
-        check(record["methodology_version"] == method,
-              f"{label}: uses {record['methodology_version']}, but the method in force is {method}")
     policy_file = root / POLICY_PATH
     policy = load_policy(policy_file.read_bytes() if policy_file.is_file() else None)
     if record.get("evidence") and kind != "BASELINE":
@@ -1265,6 +1272,9 @@ def append_record(root: Path, record: dict[str, Any], main: str) -> str:
     path = partition_path(record)
     ledgers.rows.append((path, 0, record))
     problems = sequence_errors(ledgers, policy)
+    if "methodology_version" in record:
+        protocol = root / PROTOCOL_PATH
+        problems.extend(method_errors(ledgers, [record], protocol.read_bytes() if protocol.is_file() else None))
     check(not problems, "\n".join(problems))
     target = root / path
     target.parent.mkdir(parents=True, exist_ok=True)
