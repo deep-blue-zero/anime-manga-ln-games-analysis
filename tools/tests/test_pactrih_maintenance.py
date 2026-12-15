@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import copy
+import datetime as dt
 import json
 import subprocess
 import sys
@@ -27,6 +28,7 @@ POLICY = {
     "schema": pm.POLICY_SCHEMA, "operating_phase": "PILOT", "pilot_acceptance_record": None,
     "workload": {"new_screenings_per_run": 5, "new_assessments_per_run": 2, "calibration_interval_days": 7},
 }
+PROTOCOL = "# Protocol\n\nMethod version: `{}`. Records cite this string.\n"
 BASELINE = {
     "record_type": "BASELINE", "schema_version": "1", "baseline_id": "baseline:old-person",
     "csv_character": "Old Person", "provenance_release": "v12", "profile_id": None, "analysis_subject_id": None,
@@ -38,6 +40,14 @@ BASELINE = {
 def context(name: str, family: str = "Family A") -> dict:
     return {"context_id": name, "model_family": family, "configuration": "NOT_OBSERVABLE",
             "context_description": "Test context."}
+
+
+def deferred(record: dict, disposition: str = "PARTIALLY_SUPPORTED") -> dict:
+    """The same screening with T unsupported."""
+    record["axes"]["T"]["sufficiency"] = "INSUFFICIENT"
+    record["deferral"] = {"reason": "No reading of T.", "triggers": [{"condition": "New volume.", "paths": [LEDGER]}]}
+    record["disposition"] = record["review"]["adopted_disposition"] = disposition
+    return record
 
 
 def git(root: Path, *args: str) -> str:
@@ -55,6 +65,7 @@ class PactrihCase(unittest.TestCase):
         for path in sorted(set(pm.SCHEMA_PATHS.values())):
             cls.put(path, (ROOT / path).read_bytes())
         cls.put(pm.POLICY_PATH, json.dumps(POLICY))
+        cls.put(pm.PROTOCOL_PATH, PROTOCOL.format("PACTRIH-ASSESSMENT-1.0"))
         cls.put(READING, TEXT)
         cls.put(LEDGER, TEXT)
         cls.put(pm.CSV_PATH, CSV_HEADER + CSV_ROW)
@@ -359,6 +370,10 @@ class EvidenceTests(PactrihCase):
             pm.append_record(self.root, record, moved)
         self.assertFalse(path.exists())
 
+    def test_append_refuses_another_method_version(self):
+        with self.assertRaisesRegex(DomainError, "method in force is PACTRIH-ASSESSMENT-1.0"):
+            pm.append_record(self.root, self.screening(methodology_version="PACTRIH-ASSESSMENT-0.9"), self.base)
+
     def test_blind_packet_withholds_judgment(self):
         packet = pm.blind_packet(self.screening(qualitative_findings="SECRET", limits=["Volumes 1-3 only."]))
         self.assertNotIn("SECRET", json.dumps(packet))
@@ -444,6 +459,66 @@ class RepositoryTests(PactrihCase):
                 self.put(pm.CSV_PATH, CSV_HEADER + row)
                 self.assertIn("changed without a REVIEWED successor", "\n".join(self.validate()))
 
+    def test_new_judgments_use_the_method_in_force(self):
+        """A screening kept only as history may cite the method it was made under."""
+        first = deferred(self.screening())
+        self.write(first)
+        self.put(pm.PROTOCOL_PATH, PROTOCOL.format("PACTRIH-ASSESSMENT-1.1"))
+        self.assertIn("the method in force is PACTRIH-ASSESSMENT-1.1", "\n".join(self.validate()))
+        self.write(self.screening(screening_id="screening:person-2", methodology_version="PACTRIH-ASSESSMENT-1.1",
+                                  supersedes_screening_id=first["screening_id"]))
+        self.assertEqual(self.validate(), [])
+        self.put(pm.PROTOCOL_PATH, "# Protocol\n")
+        self.assertIn("exactly one method version", "\n".join(self.validate()))
+
+    def test_method_change_requires_a_valid_declaration_even_without_new_rows(self):
+        self.put(pm.PROTOCOL_PATH, PROTOCOL.format("one") + PROTOCOL.format("two"))
+        self.assertIn("exactly one method version", "\n".join(self.validate()))
+
+    def test_an_assessment_needs_the_current_screening_on_append_and_audit(self):
+        old = self.screening()
+        self.write(old)
+        version = "PACTRIH-ASSESSMENT-1.1"
+        self.put(pm.PROTOCOL_PATH, PROTOCOL.format(version))
+        self.base = self.commit("previously screened under the old method")
+        assessment = self.assessment(methodology_version=version)
+        with self.assertRaisesRegex(DomainError, "requires the latest screening"):
+            pm.append_record(self.root, assessment, self.base)
+        self.assertFalse((self.root / pm.partition_path(assessment)).exists())
+        self.write(assessment)
+        self.assertIn("requires the latest screening", "\n".join(self.validate()))
+
+    def test_same_method_supersession_cannot_be_bypassed(self):
+        old = self.screening()
+        new = deferred(self.screening(screening_id="screening:person-2",
+                                     supersedes_screening_id=old["screening_id"]))
+        self.write(old, new, self.assessment())
+        self.assertIn("requires the latest screening", "\n".join(self.validate()))
+
+    def test_upgrade_protects_history_and_checks_new_reviews(self):
+        self.write(self.screening(), self.assessment())
+        self.base = self.commit("old judgments")
+        version = "PACTRIH-ASSESSMENT-1.1"
+        self.put(pm.PROTOCOL_PATH, PROTOCOL.format(version))
+        self.assertEqual(self.validate(), [])
+        review = self.review("assessment:person-1")
+        with self.assertRaisesRegex(DomainError, "method in force"):
+            pm.append_record(self.root, review, self.base)
+        self.write(review)
+        self.assertIn("review:person-1: uses PACTRIH-ASSESSMENT-1.0", "\n".join(self.validate()))
+
+    def test_new_screening_unlocks_assessment_without_rewriting_history(self):
+        self.write(self.screening())
+        self.base = self.commit("first screening")
+        version = "PACTRIH-ASSESSMENT-1.1"
+        self.put(pm.PROTOCOL_PATH, PROTOCOL.format(version))
+        new = self.screening(screening_id="screening:person-2", methodology_version=version,
+                             supersedes_screening_id="screening:person-1")
+        pm.append_record(self.root, new, self.base)
+        pm.append_record(self.root, self.assessment(screening_id=new["screening_id"],
+                                                    methodology_version=version), self.base)
+        self.assertEqual(self.validate(), [])
+
     def test_unauthorized_paths_are_refused(self):
         study = pm.STUDY_ROOT
         self.assertEqual(pm.delta_errors({pm.CHECKPOINT_PATH, pm.EXERCISES_PATH,
@@ -459,6 +534,54 @@ class RepositoryTests(PactrihCase):
     def test_repository_without_records_needs_nothing(self):
         bare = GitSnapshot.from_commit(self.root, self.first)
         self.assertEqual(pm.validate_pactrih_domain(self.root, bare, base=None), [])
+
+
+class MethodChangeTests(PactrihCase):
+    """Unchanged evidence suppresses a deferral only under the method that judged it."""
+
+    def queue(self, *records, method="PACTRIH-ASSESSMENT-1.1"):
+        class Bare(pm.State):
+            def discovery_at(self, commit):
+                return {}
+
+        self.put(pm.PROTOCOL_PATH, PROTOCOL.format(method))
+        commit = self.commit("method")
+        ledgers = {}
+        for record in records:
+            path = pm.partition_path(record)
+            ledgers[path] = ledgers.get(path, b"") + json.dumps(record).encode() + b"\n"
+        return pm.work_queue(Bare(self.root, commit, ledgers), None, dt.date(2026, 12, 14), POLICY)
+
+    def reasons(self, output):
+        return [(item["tier"], item["reason"]) for item in output["items"]]
+
+    def test_a_new_method_reopens_a_deferral_once(self):
+        first = deferred(self.screening())
+        same = self.queue(first, method="PACTRIH-ASSESSMENT-1.0")
+        self.assertEqual((same["items"], same["suppressed"]), ([], {"DEFERRED_UNCHANGED": 1}))
+        reopened = self.queue(first)
+        self.assertEqual(self.reasons(reopened), [(2, "METHOD_CHANGED_RESCREEN")])
+        self.assertEqual(reopened["items"][0]["screened_under"], "PACTRIH-ASSESSMENT-1.0")
+        again = deferred(self.screening(screening_id="screening:person-2", supersedes_screening_id=first["screening_id"],
+                                        methodology_version="PACTRIH-ASSESSMENT-1.1"))
+        settled = self.queue(first, again)
+        self.assertEqual((settled["items"], settled["suppressed"]), ([], {"DEFERRED_UNCHANGED": 1}))
+
+    def test_an_unscored_eligible_profile_is_rescreened_before_scoring(self):
+        self.assertEqual(self.reasons(self.queue(self.screening())), [(2, "METHOD_CHANGED_RESCREEN")])
+        self.assertEqual(self.reasons(self.queue(self.screening(), method="PACTRIH-ASSESSMENT-1.0")),
+                         [(2, "ELIGIBLE_AWAITING_ASSESSMENT")])
+
+    def test_scored_and_source_blocked_profiles_stay_closed(self):
+        scored = self.queue(self.screening(), self.assessment())
+        self.assertEqual((scored["items"], scored["suppressed"]["ALREADY_ASSESSED"]), ([], 1))
+        blocked = self.queue(deferred(self.screening(), "BLOCKED_AUTHORITY"))
+        self.assertEqual((blocked["items"], blocked["suppressed"]), ([], {"DEFERRED_UNCHANGED": 1}))
+
+    def test_outcomes_are_counted_by_method_and_axis(self):
+        records = [("a", 1, deferred(self.screening()))]
+        self.assertEqual(pm.screening_outcomes(pm.Ledgers(records)), {"PACTRIH-ASSESSMENT-1.0": {
+            "dispositions": {"PARTIALLY_SUPPORTED": 1}, "unsupported_axes": {"T": 1}}})
 
 
 class DriftTests(PactrihCase):

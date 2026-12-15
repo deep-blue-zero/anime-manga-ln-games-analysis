@@ -64,6 +64,8 @@ CHECKPOINT_PATH = MAINTENANCE + "checkpoint.json"
 ANCHOR_BANK_PATH = MAINTENANCE + "calibration/anchor_bank.json"
 EXERCISES_PATH = MAINTENANCE + "calibration/exercises.jsonl"
 CSV_PATH = STUDY_ROOT + "data/pactrih_scores.csv"
+PROTOCOL_PATH = STUDY_ROOT + "methodology/ELIGIBILITY_AND_ASSESSMENT_PROTOCOL.md"
+METHOD_RE = re.compile(r"^Method version: `([A-Za-z0-9][A-Za-z0-9.-]*)`", re.MULTILINE)
 RELEASE_MANIFEST_PATH = STUDY_ROOT + "audits/release_manifest.json"
 POLICY_PATH = "governance/repository-controls/pactrih-assessment-policy.json"
 POLICY_SCHEMA = "anime-manga-ln-games-analysis/pactrih-assessment-policy/v2"
@@ -364,6 +366,14 @@ def load_scores(data: bytes) -> dict[str, dict[str, str]]:
 
 def vector_of(row: Mapping[str, str]) -> dict[str, int]:
     return {axis: int(row[axis]) for axis in AXES}
+
+
+def declared_method(data: bytes | None) -> str:
+    """The method version in force. The owner-merged protocol is its only source."""
+
+    found = METHOD_RE.findall(data.decode("utf-8")) if data is not None else []
+    check(len(found) == 1, f"{PROTOCOL_PATH}: must declare exactly one method version")
+    return found[0]
 
 
 # --------------------------------------------------------------------------
@@ -736,6 +746,8 @@ def validate_pactrih_domain(
     old_counts = {path: len(decode_jsonl_with_lines(data, path)) for path, data in published.items() if is_ledger(path)}
     added = [record for path, _line, record in _new_rows(ledgers, old_counts)]
     errors.extend(basis_errors(root, ledgers, added, base))
+    protocol = snapshot.get(PROTOCOL_PATH)
+    errors.extend(method_errors(ledgers, added, protocol.data if protocol else None))
     if changed is not None and any(record["record_type"] == "TRANSITION" and record["to"] == "REVIEWED"
                                    for record in added) and RELEASE_MANIFEST_PATH not in changed:
         errors.append("a REVIEWED transition must arrive with the canonical release that admits it "
@@ -747,6 +759,34 @@ def validate_pactrih_domain(
         if before is not None:
             errors.extend(published_row_errors(
                 ledgers, added, load_scores(before.data), load_scores(scores_entry.data)))
+    return errors
+
+
+def method_errors(ledgers: Ledgers, added: Sequence[Mapping[str, Any]], protocol: bytes | None) -> list[str]:
+    """Check new judgments against the protocol, leaving published decisions intact."""
+
+    try:
+        method = declared_method(protocol)
+    except DomainError as exc:
+        return [str(exc)]
+    current = ledgers.current_screenings()
+    errors = []
+    for record in added:
+        if "methodology_version" not in record:
+            continue
+        kind = record["record_type"]
+        label = record[RECORD_ID[kind]]
+        screening = current.get(record.get("profile_id"))
+        if kind == "SCREENING" and screening and screening["screening_id"] != label:
+            # A superseded line is retained as history, never as an admission ticket.
+            continue
+        if record["methodology_version"] != method:
+            errors.append(f"{label}: uses {record['methodology_version']}, but the method in force is {method}")
+        if kind == "ASSESSMENT" and (
+            screening is None or screening["screening_id"] != record["screening_id"]
+            or screening["methodology_version"] != method
+        ):
+            errors.append(f"{label}: requires the latest screening of {record['profile_id']} under {method}")
     return errors
 
 
@@ -880,6 +920,8 @@ class State:
         self.ledgers = read_ledgers(self.maintenance)
         check(not self.ledgers.errors, "; ".join(self.ledgers.errors))
         self.discovery = self.discovery_at(commit)
+        protocol = self.snapshot.get(PROTOCOL_PATH)
+        self.method = declared_method(protocol.data if protocol else None)
 
     def at(self, commit: str) -> GitSnapshot:
         if commit not in self.snapshots:
@@ -997,11 +1039,18 @@ def work_queue(state: State, since: str | None, today: dt.date, policy: Mapping[
             reasons.append("DISCOVERY_ROW_CHANGED")
         item = {"profile_id": profile, "analysis_subject_id": subject, "screening_id": record["screening_id"],
                 "disposition": record["disposition"], "basis_commit": basis, "evidence_changes": reasons}
+        # A new method can change what unchanged evidence supports. A profile that
+        # lacks current sources, or is already scored, does not depend on that.
+        outdated = record["methodology_version"] != state.method
+        if outdated:
+            item["screened_under"] = record["methodology_version"]
         if record["disposition"] in SCOREABLE:
             if record["screening_id"] in assessed:
                 suppressed["ALREADY_ASSESSED"] += 1
             elif reasons:
                 items.append({"tier": 2, "reason": "ELIGIBILITY_BASIS_CHANGED_RESCREEN", **item})
+            elif outdated:
+                items.append({"tier": 2, "reason": "METHOD_CHANGED_RESCREEN", **item})
             else:
                 items.append({"tier": 2, "reason": "ELIGIBLE_AWAITING_ASSESSMENT", **item})
         else:
@@ -1013,6 +1062,8 @@ def work_queue(state: State, since: str | None, today: dt.date, policy: Mapping[
             reasons += [f"NEW_ANALYSIS: {entry['repository_path']}" for entry in growth]
             if reasons:
                 items.append({"tier": 2, "reason": "DEFERRED_EVIDENCE_CHANGED", **item, "evidence_changes": reasons})
+            elif outdated and record["disposition"] != "BLOCKED_AUTHORITY":
+                items.append({"tier": 2, "reason": "METHOD_CHANGED_RESCREEN", **item})
             else:
                 suppressed["DEFERRED_UNCHANGED"] += 1
         occupied[subject].append(record["display_name"])
@@ -1045,7 +1096,7 @@ def work_queue(state: State, since: str | None, today: dt.date, policy: Mapping[
         _stable_order(commit, item.get("analysis_subject_id") or item.get("target_id") or ""),
     ))
     return {
-        "schema": "pactrih/work-queue/v1", "commit": commit, "since": since,
+        "schema": "pactrih/work-queue/v1", "commit": commit, "since": since, "method": state.method,
         "counts": dict(sorted(Counter(item["reason"] for item in items).items())),
         "suppressed": dict(sorted(suppressed.items())),
         "calibration": due, "unenrolled_leads": leads, "items": items,
@@ -1127,6 +1178,24 @@ def drift_report(ledgers: Ledgers, scores: Mapping[str, Mapping[str, str]]) -> d
             "axes": summary, "comparisons": rows}
 
 
+def screening_outcomes(ledgers: Ledgers) -> dict[str, Any]:
+    """Count current screenings and their unsupported axes under each method version.
+
+    One axis failing far more often than the rest is a reason to check its rule.
+    It is not evidence that the rule is wrong.
+    """
+
+    result: dict[str, dict[str, Counter[str]]] = {}
+    for record in ledgers.current_screenings().values():
+        group = result.setdefault(record["methodology_version"],
+                                  {"dispositions": Counter(), "unsupported_axes": Counter()})
+        group["dispositions"][record["disposition"]] += 1
+        group["unsupported_axes"].update(
+            axis for axis in AXES if record["axes"][axis]["sufficiency"] == "INSUFFICIENT")
+    return {method: {key: dict(sorted(count.items())) for key, count in group.items()}
+            for method, group in sorted(result.items())}
+
+
 def coverage_report(scores: Mapping[str, Mapping[str, str]]) -> dict[str, Any]:
     """Count occupied low, middle and high regions of the individual-character rows.
 
@@ -1203,6 +1272,9 @@ def append_record(root: Path, record: dict[str, Any], main: str) -> str:
     path = partition_path(record)
     ledgers.rows.append((path, 0, record))
     problems = sequence_errors(ledgers, policy)
+    if "methodology_version" in record:
+        protocol = root / PROTOCOL_PATH
+        problems.extend(method_errors(ledgers, [record], protocol.read_bytes() if protocol.is_file() else None))
     check(not problems, "\n".join(problems))
     target = root / path
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -1304,6 +1376,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         output = drift_report(read_ledgers(worktree_bytes(root)), load_scores((root / CSV_PATH).read_bytes()))
     elif args.command == "coverage":
         output = coverage_report(load_scores((root / CSV_PATH).read_bytes()))
+        output["screenings"] = screening_outcomes(read_ledgers(worktree_bytes(root)))
     elif args.command == "phase":
         policy_file = root / POLICY_PATH
         output = load_policy(policy_file.read_bytes() if policy_file.is_file() else None)
