@@ -1,5 +1,12 @@
 # PACTRIH Study Changelog
 
+## 2026-12-14 — Eligibility method 1.1
+
+- Correct the test for T. A well-documented local orientation now counts as evidence, and an explicit clash of ends is not required. Thin records still fail.
+- Say how to read I in ordinary settings, clarify H, and settle disagreements by what they are about instead of always taking the stricter finding.
+- Screen four deferred profiles again from unchanged evidence. Yanami Anna, Tamaki Shintarou and Tsukinoki Koto become eligible with limits; Miura Shiomi stays deferred on T. The first records are kept.
+- No score, dataset row or atlas value changes. See the [method review](audits/METHOD_REVIEW_2026-12-14.md).
+
 ## 2026-12-14 — CSV v14 / Interactive Atlas v4
 
 - Publish Akagi Yuina (apprentice witch E01–E12): P8 A6 C6 T4 R7 I2 H1.
