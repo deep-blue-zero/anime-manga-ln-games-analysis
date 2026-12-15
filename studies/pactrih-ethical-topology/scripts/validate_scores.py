@@ -38,9 +38,9 @@ BASELINE_PINS = {
     "interactive/atlas.html": (33741, "e2c491c34ee6f47e2dd0bebfec5f21eef09baf38236c5aacb3645c7ca38429d6"),
 }
 PINS = {
-    "data/pactrih_scores.csv": (15900, "9c2d167337b964d09de53a1dffa53f6de14d3ce9c0eaece4bfebfe6a5069213c"),
-    "interactive/atlas.html": (38406, "55ef84b19579a6b85bd52173811d09a498d2b03c42ffbc8cab3098bf161ec9c4"),
-    "audits/projection_metadata.json": (23858, "ef1fe68cf4925643ea48c561d31de6b3811a16340f80e54994c1cc7e249e0ce5"),
+    "data/pactrih_scores.csv": (15900, "a11cc6b5b080851ee3eaf8e8d5de274ef5b4fc1ba9fbd55947c854a930fe6dcf"),
+    "interactive/atlas.html": (38404, "fc61ac810a15676e741b7cd9a315f1e1af644023e48e1a64a33ac6b4c17917e3"),
+    "audits/projection_metadata.json": (23853, "9d0b0ec9737a4f38a9a20f5f6135999fce391d1d424ee91a13929aff181d3262"),
     "data/atlas_reference.json": (10689, "f408ee7eb38a4b4660963b4bf762a46f3c6ea5b08c2318cd454aab85a3b5e7f7"),
 }
 SOURCE_CSV_PIN = (12658, "32d23e61134df1336af482e976e2006bb7a1321415b8b01cd13fdcf785d73f59")

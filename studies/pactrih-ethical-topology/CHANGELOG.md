@@ -2,7 +2,7 @@
 
 ## 2026-12-15 — CSV v16 / Interactive Atlas v4
 
-- Publish Iseri Nina (Girls Band Cry TV, E01–E13): P7 A5 C7 T3 R7 I3 H3.
+- Publish Iseri Nina (Girls Band Cry TV, E01–E13): P7 A5 C7 T3 R7 I4 H3.
 - Publish Yanami Anna (Makeine LN, V01–BW_V09): P8 A6 C6 T2 R6 I3 H2.
 - Refit the PCA and Ward projection over 123 profiles. Among profiles already published, the cluster changes for 0 at k=8, 1 at k=10 and 1 at k=12. That is an effect of the larger cohort; no other score changes.
 

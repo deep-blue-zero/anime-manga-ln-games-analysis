@@ -11,9 +11,9 @@ do_not_use_as_current_authority: false
 
 # Atlas real-browser check
 
-**Result: passed on 2026-12-15**, for CSV v16 and the atlas with SHA-256 `55ef84b19579a6b85bd52173811d09a498d2b03c42ffbc8cab3098bf161ec9c4`. A changed atlas needs a new check.
+**Result: passed on 2026-12-15**, for CSV v16 and the atlas with SHA-256 `fc61ac810a15676e741b7cd9a315f1e1af644023e48e1a64a33ac6b4c17917e3`. This atlas was rebuilt after Iseri Nina's I was revised from 3 to 4, and the earlier check of this release no longer applies. A changed atlas needs a new check.
 
-[check_atlas_browser.js](../scripts/check_atlas_browser.js) opened the file from disk in headless Chrome for Testing 158 on Linux, in the scheduled cloud environment, using the page's light colors.
+[check_atlas_browser.js](../scripts/check_atlas_browser.js) opened the file from disk in headless Chromium 158 (Chrome/158.0.8127.88) on Linux, in an interactive cloud session, using the page's light colors.
 
 | Check | Observed |
 | --- | --- |
@@ -25,9 +25,9 @@ do_not_use_as_current_authority: false
 
 The script's other checks (selection, radar, nearest neighbors, tooltip and Clear) also passed. Its JSON result records only the totals above.
 
-While the browser ran, Chrome itself tried to reach a Google update host and the environment's proxy refused it. The page made no request of its own, and the script counted none.
+The script counted no outside request from the page. Requests the browser makes on its own behalf were not observed in this run.
 
-An agent looked at three screenshots. The first showed the ethics map with four profiles selected. The selection panel showed Yanami Anna (Makeine LN, V01–BW_V09) with her recorded scores and description, and the radar drew all four profiles, including Iseri Nina (Girls Band Cry TV, E01–E13). The third view's selection panel showed Umaru Doma with Yanami Anna as nearest neighbor. The second showed the PCA view colored by Ward cluster at k = 10. The third showed the ethics map with all labels.
+An agent looked at three screenshots. The first showed the ethics map with four profiles selected. The selection panel showed Yanami Anna (Makeine LN, V01–BW_V09) with her recorded scores (P 8, A 6, C 6, T 2, R 6, I 3, H 2) and description, and the radar drew all four profiles, including Iseri Nina (Girls Band Cry TV, E01–E13), whose I point sits at 4. The second showed the PCA view colored by Ward cluster at k = 10. The third showed the ethics map with all labels; its selection panel showed Umaru Doma with Yanami Anna as nearest neighbor.
 
 ## Cosmetic findings
 
