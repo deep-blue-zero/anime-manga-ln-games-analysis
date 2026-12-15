@@ -2,15 +2,15 @@
 series: LLS
 artifact_type: ledger
 artifact_role: CHARACTER_STATE_LEDGER
-scope: through S3E08
+scope: through S3E09
 generation: V2.2
 status: active_provisional
-source_boundary: S1E01-S3E08 only
+source_boundary: S1E01-S3E09 only
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 mutable_in_place: true
-next_update: S3E09
+next_update: S3E10
 recommended_reasoning_for_next_update: High
 season1_frozen_checkpoint: LLS_SEASON1_FROZEN_CHECKPOINT.md
 season1_frozen_checkpoint_drive_id: 1EYyIn802sbQftv7Xcs-_Xmq_RNearAq5
@@ -19,7 +19,7 @@ season2_frozen_checkpoint: LLS_SEASON2_FROZEN_CHECKPOINT.md
 season2_frozen_checkpoint_drive_id: 1a5gTLsDUVMSGCSo8Je_2kVR8admZwvZn
 season2_checkpoint_status: frozen
 season2_frozen_checkpoint_required_before_next_update: false
-next_update_semantic_boundary: S1E01-S3E09 only
+next_update_semantic_boundary: S1E01-S3E10 only
 ---
 
 # Love Live! Superstar!! — Character State Ledger
@@ -3180,3 +3180,57 @@ Keke asks her to act again as the obstacle she once resented. Ren sees no reason
 ### Compact S3E08 endpoint
 
 > **S3E08.** The juniors turn disagreement about a song into a shared performance. The work of writing and the work of gathering signatures run alongside one another. What the singers give the audience is one number in which to hear their differences. What the students ask in return is to see all eleven represent them. The singers find they have a wish in common and take the name Liella! together. The costs of caring, wanting to win and disagreeing are still audible in their exchanges.
+
+## S3E09 boundary — From being counted to having a say
+
+After the district performance, before a result. See the [reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E09_GPT_AUDIT_RECONCILIATION_V2_4.md) and [musical events](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e09-musical-dramaturgy). Confidence is high for the stated aims, actions and roles below. Explanations and expectations are local to this episode unless a comparison is specified.
+
+### Wien Margarete @ S3E09
+
+- **What she has joined.** The girl who took Sumire’s hand in S3E08 remembers thinking of Liella! as the enemy. She denies regret about joining. What she wants to avoid is the fuss people make over someone who needs coaxing. She claims she can train alone and fit in nearer a live. The paper goes with her (E17–31,113–136).
+- **Ease with others.** She can catch Kinako, stop stretching with her, then indulge a game with an unmistakable social aim. Ready to explain ordinary techniques and very ready to win. She sets exacting standards with Aria and can enjoy a challenge to them. The wish for distance has definite objects (E35–55,97–108,164–191,212–219).
+- **Authority.** Asked for positions and distribution of singing, she speaks first for the expertise of the seniors. She takes up the work and makes a placement proposal that favors the look of the group over the visibility of two. She gives a specific reason involving movement for Natsumi and no equivalent account of Kinako’s fault. Now she questions the value of her own detachment. She credits singing in the trio with an insight about what makes a live possible. The two who seek coaching find her already concerned with everyone staying in step (E228–248,249–289,303–329).
+- **What changes in practice.** At the shrine she bears Kinako on her back, the reverse of their first stretch (F159–160,899, 1066.524–1067.024). She takes the count inside the movement she has judged. She gives a yes, asks to begin again and later names the very people she evaluated as teachers of a particular attitude. She can change her relation to a judgment by helping its subjects act on it (E330–367,385–389).
+- **Public position.** Her own wish now is for the addition of herself and Tomari to make an appreciable difference. After thanking her teachers she takes the initiative in reaching for Tomari, then speaks for herself about them both. She appears beside Kanon on the competition stage. The ending song is credited to her role. No appointment to leadership or verified final control of the parts. Keke’s distress at the dismissal of the contest is still real (E69–76,379–396, F1031,1138,1225).
+- **Limits.** Moderate confidence on the benefit of the seniors’ strategy. The explanation involving past solicitousness in Vienna remains conjectural.
+
+### Sakurakoji Kinako @ S3E09
+
+- **From guest to host.** The girl from Hokkaido introduces herself after needing a hand. She takes Wien’s withdrawal personally. She wants to share something with her teammate even if a separate routine would work. At the classroom door she acts ahead of the others. She can demand another chance at cards to the winner’s annoyance (E35–58,147–180).
+- **Equality.** She accepts the evaluation. She wants to stand with everyone in feeling and effort, and above all face herself. The prospect of contributing nothing already costs her sleep in her account. Her answer is to ask for unstinting instruction. No demand for center (E285–289,330–338).
+- **Authority.** From asking Kanon to interpret Wien, she gets as far as telling Wien what year it is for Kanon. She has supported her partner on her own back and now lets that same person bear her weight. She shares the question to the teacher, the bodily work onstage and the account of what they think they may have achieved. This permits an assessment from inside the dance without resolving the measure of her skill (E348–365,388–389,402,429–430).
+
+### Onitsuka Natsumi @ S3E09
+
+- **Competing for attention.** A dramatic rift could furnish material for the sisters. An offer of gracious hospitality can lose out to the visitor’s expertise. Her wail is part of a scene in which five others have a good time (E137–143,187–195).
+- **Responding to comparison.** After hearing she makes a poor contrast with her sister in movement, she asks where to stand. She takes a further step with Kinako. Her part of the appeal names the actual teaching desired, her part of the resolve covers both of them. She tries to stop Wien questioning Kanon. Kinako still gives an explanation (E273–289,330–340,347–353).
+- **Visibility.** She moves between different partners in the two drills. The number lets her meet Mei’s hand and stand out in her own right. She ends low beside Tomari and can complete the evaluation she shares with Kinako. Proud inflection and grammatical caution coexist. No fresh quarrel with Tomari established (E362–367,410–413,430, F1138).
+
+### Shibuya Kanon @ S3E09
+
+- **Position.** Joy at finally being eleven coexists with a readiness to speak for absent people. She would get them closer quickly. She can acknowledge her own awkwardness and allow Chisato to persuade her that daily full rehearsal leaves room for division (E11–16,58,74–95,123–136).
+- **Exposure to the answer.** A household example precedes the new commission. The result puts her in the position of asking for a way for everyone to shine. Her response to the doubt the critic voices in private is joy so loud it curtails an explanation. Protecting morale can impede hearing people out (E212–248,277–289,303–326).
+- **What she can leave to others.** She gives warmth, declines company, sends word and stays away from this practice. The last year is Kinako’s account. Kanon still asks for a speech, calls the eleven forward and occupies the middle. High on each choice. A general retirement strategy remains an inference (E342–360,373–378,395, F1031,1138).
+
+### Onitsuka Tomari @ S3E09
+
+She nudges Wien toward the waiting members. She can make an excited proposal to her sister and give measured reasons for respecting another member’s working preference. Shared membership can require accommodation in her account. The eventual work in sections gives the group one way of honoring that principle while still bringing everyone together. Her assessment concerns risk at a performance. She listens in the tunnel. Wien’s open left hand crosses Tomari’s curled right before they clasp (C-reach, E-join, 1188.437–1188.896, D106). It is Wien who initiates the reach and speaks about their joint effect (E18–29,138–157,194–197,386–396).
+
+### The observers and the other seniors @ S3E09
+
+- **Arashi Chisato.** Keeps whole practice daily. Claims work on the division, takes the count and calls for criticism. Watches from one side while Wien counts at the shrine. The last tournament for her year is her way of opening the question which Wien enlarges (E84–95,235–240,256–269,358,369–371,379).
+- **Hazuki Ren.** Can make a case from reported precedent, explain the point of split practice, insist on a performance standard and temper talk of strategic success. A senior at the piano during the drill, a witness asking more of her own cohort at night (E85–92,234–248,254–255,359–360).
+- **Tang Keke.** Nationals mean enough to make her offer of help suddenly a plea of her own. She retains the nickname. She probably cautions against interrupting the three. No settled agreement with Wien over the slight (E59–76,93,354–361).
+- **Heanna Sumire.** Can enjoy the sight of eleven with Keke, ask about the earlier three, suggest tea and be surprised at who now rehearses together. Partial knowledge at the shrine, despite her seat at the earlier planning table (E33–34,77–82,354–360).
+
+### Yoneme Mei and Wakana Shiki @ S3E09
+
+Mei can keep a sensational proposal in check, then overestimate what she can teach in a game. She echoes the word for last after the third-years’ briefing. Shiki names the new relationship from the start, offers tentative sympathy and sings the exercise with two seniors. Her conjectural identification with Wien is slight evidence for any shared history. Both have a part in the live (E26,141–146,176–186,254,371,408–413).
+
+### Shibuya Aria and the café @ S3E09
+
+The novice would like some leniency. She can contest the standard, work independently and insist on her teacher tasting first. For her mother she made the dessert. On the card two names share it. A limited menu now gives the relation a public face. No verified sale, tasting or attribution of the drawing (E96–108,212–219,290–301,431–437, F1168).
+
+### Eleven-member Liella! @ S3E09
+
+The school’s request and the singers’ declaration have acquired a district performance. A third-year still occupies the center, a first-year leads a real exercise and two second-years win an acknowledgment as her teachers. The limit they name is specific to these eleven across all years. A first successful consecutive championship is a stated ambition. Aria can ask hopefully about advancement. The competition has given a new use to a configuration the program’s opening could show even before the school’s decision. It has given Kinako and Natsumi the chance to judge an actual live. Neither the opening nor the applause measures technical parity or a change to the teacher’s diagram (E7–10,354–396,426–437, F1031,1138, compare S3E08 opening at 97.306 and 183.475, Music 08).

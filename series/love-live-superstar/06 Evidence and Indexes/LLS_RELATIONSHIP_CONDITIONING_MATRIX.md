@@ -2,15 +2,15 @@
 series: LLS
 artifact_type: ledger
 artifact_role: RELATIONSHIP_CONDITIONING_MATRIX
-scope: through S3E08
+scope: through S3E09
 generation: V2.2
 status: active_provisional
-source_boundary: S1E01-S3E08 only
+source_boundary: S1E01-S3E09 only
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 mutable_in_place: true
-next_update: S3E09
+next_update: S3E10
 recommended_reasoning_for_next_update: High
 season1_frozen_checkpoint: LLS_SEASON1_FROZEN_CHECKPOINT.md
 season1_frozen_checkpoint_drive_id: 1EYyIn802sbQftv7Xcs-_Xmq_RNearAq5
@@ -19,7 +19,7 @@ season2_frozen_checkpoint: LLS_SEASON2_FROZEN_CHECKPOINT.md
 season2_frozen_checkpoint_drive_id: 1a5gTLsDUVMSGCSo8Je_2kVR8admZwvZn
 season2_checkpoint_status: frozen
 season2_frozen_checkpoint_required_before_next_update: false
-next_update_semantic_boundary: S1E01-S3E09 only
+next_update_semantic_boundary: S1E01-S3E10 only
 ---
 
 # Love Live! Superstar!! — Relationship Conditioning Matrix
@@ -3523,3 +3523,68 @@ Mei makes a case for Ren’s performance as an obligation of office. Kinako make
 ### S3E08 relational endpoint
 
 > **S3E08.** Students can ask for the group the singers find they already wanted. A cheering hall could put pressure on someone who disagreed. The singers still supply their own answer. Sumire makes an invitation in the short space between the school designation and the name. It gets a reply. The personal exchanges continue to matter even at the point of a collective answer.
+
+## S3E09 directional updates — The terms of a lesson
+
+From the common name through the district stage. [Adjudication and observation keys](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E09_GPT_AUDIT_RECONCILIATION_V2_4.md). High confidence in named actions and words, moderate in the transfer to situations beyond these encounters. Similarity in a gesture need not mean the same relationship.
+
+### Kinako → Wien
+
+Kinako moves from the recipient of a catch to someone who introduces herself and asks to pair up. She voices pleasure and hears her worry dismissed twice. Believing she may be disliked can lead to seeking assurance elsewhere, then to telling Wien directly that she wants friendship. Wien’s superiority in the games dismays her. Faced with a harsher test, she waives the advantage of being older and will let this particular junior judge her again. The classroom request and the doorstep request share a remarkable willingness to risk another no (E35–58,158–180,193,285,330–338,364).
+
+### Wien → Kinako
+
+The outstretched hands come before the name. The withdrawal comes after her new partner starts to enjoy herself. The curt dismissal of her concern and the concession about playing set limits on one another. At the door Wien uses 先輩 even as she is asked to ignore age. Then she puts her back under Kinako and lifts her as Kinako had done for her (F159–160,899). That quiet return to the same partner changes what to expect from the earlier walk away. In the tunnel she names what she has learned from a senior she would have moved out of the light. She can put value on how Kinako works without retracting her earlier assessment (E35–53,164–180,271,333,385–389).
+
+### Natsumi → Wien
+
+As hostess she loses the floor to a visitor who recommends coffee and is already pouring (F437). Whether or not she resents the comparison with her sister, she asks for a place, supplies the request for instruction and claims a plural determination to keep up. Her directness extends to telling Wien to drop the question to Kanon. Her last two exchanges with Kinako show how far her part of the conversation can travel, from asking Wien to judge a try to supplying the verdict herself (E187–194,273–289,331–347,364,429–430).
+
+### Wien → Natsumi
+
+She can interrupt an offer of hospitality with something to offer five other listeners, and can speak of an older member’s visible inadequacy in front of the person with whom she compares her. The particular risk is standing beside Tomari. At night she stands on one side of Natsumi, with Kinako on the other. She confirms the success of an attempt, asks for more and later thanks both of them. No evidence that she came to consider the sisters an ideal matched pair (E187–191,273–275,361–367,387–389).
+
+### Kinako ↔ Natsumi, with different responsibilities
+
+- **Kinako → Natsumi.** Acknowledges the criticism before her friend asks where. Her waiver of seniority and her account of what she fears leave the other girl room to make the request and speak for two. She explains what Natsumi has just declined to have explained. At the shrine and after the live she starts a thought she lets Natsumi complete (E285–289,330–349,364,429).
+- **Natsumi → Kinako.** Gives her partner’s distress an actionable answer. She makes the resolve plural, takes the questioning intonation and supplies the qualifier on an otherwise triumphant evaluation. No evidence of a script agreed in advance. The two have acted together before. In S2E09 they were among four offering to sit out. Here they want help from someone who has a use for them away from the center (E331,339–340,364,430).
+
+### Kanon → Wien
+
+- **As interpreter.** She defends Wien to Kinako and Keke and assumes the others’ desire to get close will carry weight with her. Wien identifies precisely that consideration as a problem. Kanon can include herself in the ensuing complaint (E56–58,74–79,123–136).
+- **As commissioner.** An exchange in the kitchen seems to give her an idea. She presses for victory, receives an incomplete reply and later has to ask how everyone can shine. She is so pleased by what she hears about the trio that she embraces the speaker twice and leaves her objection unfinished. Her protection can impose terms of its own (E212–248,277–289,303–326).
+- **As senior.** She can decline to go, send word and then give Wien the floor before reclaiming it. The last-year explanation is Kinako’s. There is a redistribution of particular jobs without a formal handover (E342–358,376–396).
+
+### Wien → Kanon
+
+She claims to see through the proposal, hears it out, takes the paper and asks to be left alone. Later she gives Kanon something beyond an assessment of two members. In private she asks whether the cooler judgment she might be able to offer is a good thing. She has a tissue box for the listener who hears the argument but interrupts its conclusion. At the door she issues an invitation as an order and is surprised at the refusal. An unceremonious claim to company coexists with impatience at being managed (E109–133,303–326,344–352).
+
+### Tomari → Wien and the group
+
+- **At the threshold.** Tomari asks a pointed question about nerves and gives Wien the push. In the later discussion she argues for tolerating a difference in the interests of both sides. The blunt intervention fits a short social hurdle. The defense concerns an ongoing working arrangement (E18–27,148–157).
+- **Within a pair.** She is among the tasters and among those who answer the goal. She listens to the address, shares a clasp and goes on with the group. These acts cannot supply the unspoken end of E194 or a second account of what their arrival should mean (E191–197,375,390–396).
+
+### Wien → Tomari
+
+She denies nerves to the person who can physically move her into company. In the advice about Natsumi she makes Tomari a comparative standard. In the tunnel she names a debt to the two seniors, reaches across with her left hand to Tomari’s right after the audible thanks (1188.437–1188.896, checked cuff moving first) and speaks of what the two newcomers together might mean. She wants more to be felt for having them both. The pronoun is singular (E18–24,273–275,387–394).
+
+### Keke ↔ Wien
+
+Keke tries to help someone else by inviting Wien into her excitement about nationals. The nickname survives the rebuff. Wien asks what Keke is after, then dismisses the tournament. Their subsequent presence in B and onstage limits any reading of permanent refusal. Hearing a turn toward sheer enjoyment at E404–405 can give the listener an answer to that earlier question. Neither the song nor the later hope of victory gives Keke an explicit apology (E59–76,93, F296, E254–255,383–405).
+
+### Chisato and Ren → Wien
+
+Chisato commits to the plan, takes seriously the case for senior knowledge and explains what it may cost in judgment. She conducts the trial and actively solicits feedback. Ren supplies a reported precedent, rejects the conclusion about who should decide, names the competitive standard and refuses to call the strategy complete. Off to one side at night, Chisato reports how she heard, Ren calls for effort from their own year too. Neither is shown licensing a final position chart (E84–95,231–248,256–269,358–360).
+
+### Aria and Wien
+
+- **Aria → Wien.** A request for gentler handling gives way to a challenge. Even as she complains, Aria herself reserves the first taste for her teacher. The sign in the café joins the two names. Aria still has a use for the dessert if both girls are away, as something to look forward to when they come home (E97–108,214–219,293–301,437, F1168).
+- **Wien → Aria.** Sharp orders, a limit to the claim of authenticity, a readiness to take over the tools. A hard commercial criterion gets a challenge that both can enjoy. Aria later reports her refusal to teach that day. No proof Wien approved either the name or sale (E97–108,214–219,297–299).
+
+### The group’s other exchanges
+
+- **Tomari → Natsumi.** A sister’s exaggerated headline can still get a delighted bid to work together. In the later comparison Tomari is the foil, with no reciprocal criticism established. At the finish their projected positions are adjacent at different heights (E137–143,273–276, F1138).
+- **Mei → Natsumi and Wien.** She can tell one person it is no time for a video, promise to teach the other a game and lose her temper at losing. A visible exchange with Natsumi above Ren in the live gives Mei a part in directing our gaze toward the girl whose project she checked. The same exchange already figured in the previous episode’s opening, before it could enact a district entry (E141–143,182–186, around 1261 s).
+- **Shiki → Wien.** Names companionship before the reply. Offers a limited understanding to others in Wien’s absence. Acknowledging an opponent’s strength in play is also compatible with this stance. The card response is less secure than the welcome, exercise or visible turn at the tree (E26,144,181,254).
+- **Sumire → the other seniors.** Her question brings out Kanon’s experience of the trio. Her tentative suggestion of tea precedes a different group’s experiment with hospitality. At night she discovers that other members know more than she does. An offer of a hand in S3E08 need not make her privy to every arrangement (E77–83,187–191,354–360).
+- **School → eleven → audience.** Nanami’s request now has a performed answer. Two people in a café cheer and speculate about the result. Neither that audience nor the congratulations inside the lineup can pronounce on formal advancement (E8–10,383–396,426–437).
