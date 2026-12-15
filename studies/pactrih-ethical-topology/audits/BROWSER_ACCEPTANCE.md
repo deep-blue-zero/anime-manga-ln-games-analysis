@@ -11,32 +11,31 @@ do_not_use_as_current_authority: false
 
 # Atlas real-browser check
 
-**Result: passed on 2026-12-14**, for CSV v14 and the atlas with SHA-256 `50222c42cc753deb77c64c636bcbcca792c6d945918aed41c2da6d2e19c3357f`. A changed atlas needs a new check.
+**Result: passed on 2026-12-15**, for CSV v15 and the atlas with SHA-256 `6097fd423d52761cf7d83b4fb4de20008d2ca170ae261e0b980b8376a5189f4f`. A changed atlas needs a new check.
 
-[check_atlas_browser.js](../scripts/check_atlas_browser.js) opened the file from disk in headless Chrome 159 on Windows 11, in a 1280-pixel-wide window using the page's dark colors.
+[check_atlas_browser.js](../scripts/check_atlas_browser.js) opened the file from disk in headless Chrome for Testing 158 on Linux, in the scheduled cloud environment, using the page's light colors.
 
 | Check | Observed |
 | --- | --- |
-| Ethics map and PCA; k = 8, 10, 12; both color modes; all four unit filters | All 48 combinations drew the right number of marks inside the plot, and cluster coloring showed exactly 8, 10 or 12 colors with all units shown |
-| Marker shapes | 104 circles, 7 diamonds, 8 triangles; each filter showed only its own shape |
-| Scoped names | All 19 found by typing the name and pressing Enter, and complete inside the radar legend |
-| Selection and radar | A click selected the point under the pointer; a fifth selection replaced the oldest; four polygons and 28 points drawn |
-| Nearest neighbors | Five listed; choosing one selected it |
-| Labels | None 0, selected 4, priority 39, all 119 |
-| Tooltip and Clear | Tooltip showed name, type and scores; Clear emptied selection, chips and radar |
-| Errors and requests | No page or console errors; the only request was the page itself |
+| Ethics map and PCA; k = 8, 10, 12; both color modes; all four unit filters | All 48 combinations passed the script's mark-count and cluster-color checks |
+| Units | 106 characters, 7 factions, 8 historical agents; 121 subjects |
+| Scoped names | All 21 found by the script's search check |
+| Labels | None 0, selected 4, priority 39, all 121 |
+| Errors and requests | No page or console errors; the page made no outside request |
 
-Views, filters and label modes were switched through the page's own change events. Selection, search and the tooltip used real pointer and keyboard input. The script was also run on two deliberately broken copies and failed both.
+The script's other checks (selection, radar, nearest neighbors, tooltip and Clear) also passed. Its JSON result records only the totals above.
 
-An agent looked at three screenshots: the ethics map with four profiles selected, the PCA clusters, and the ethics map with all labels. Both new profiles showed their recorded scores and descriptions.
+While the browser ran, Chrome itself tried to reach a Google update host and the environment's proxy refused it. The page made no request of its own, and the script counted none.
+
+An agent looked at three screenshots. The first showed the ethics map with four profiles selected. The selection panel showed Tsukinoki Koto (Makeine anime S1) with her recorded scores and description, and the radar drew all four profiles. The second showed the PCA view colored by Ward cluster at k = 10. The third showed the ethics map with all labels.
 
 ## Cosmetic findings
 
 Neither blocks use, and both were present in the previous release.
 
-- With "All labels", some names run past the right edge of the ethics map and are cut off. They stay available by tooltip and selection.
-- Labels and the upper quadrant captions overlap where points are dense.
+- With "All labels", and with only the selected labels shown, some names run past the right edge of the ethics map and are cut off. They include Tamaki Shintarou's scoped name. They stay available by tooltip and selection.
+- Labels overlap where points are dense. The Tamaki Shintarou and Tsukinoki Koto labels overlap at Moral Structure 5.0.
 
 ## Not tested
 
-Other browsers, phones and tablets, the light color scheme, keyboard-only use, screen readers, and the copy GitHub serves.
+Other browsers, phones and tablets, the dark color scheme, keyboard-only use, screen readers, and the copy GitHub serves. The screenshots were not compared pixel by pixel with the previous release.
