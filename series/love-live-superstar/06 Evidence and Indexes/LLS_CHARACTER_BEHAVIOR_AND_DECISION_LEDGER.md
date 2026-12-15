@@ -2,15 +2,15 @@
 series: LLS
 artifact_type: ledger
 artifact_role: CHARACTER_BEHAVIOR_AND_DECISION_LEDGER
-scope: through S3E08
+scope: through S3E09
 generation: V2.2
 status: active_provisional
-source_boundary: S1E01-S3E08 only
+source_boundary: S1E01-S3E09 only
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 mutable_in_place: true
-next_update: S3E09
+next_update: S3E10
 recommended_reasoning_for_next_update: High
 season1_frozen_checkpoint: LLS_SEASON1_FROZEN_CHECKPOINT.md
 season1_frozen_checkpoint_drive_id: 1EYyIn802sbQftv7Xcs-_Xmq_RNearAq5
@@ -19,7 +19,7 @@ season2_frozen_checkpoint: LLS_SEASON2_FROZEN_CHECKPOINT.md
 season2_frozen_checkpoint_drive_id: 1a5gTLsDUVMSGCSo8Je_2kVR8admZwvZn
 season2_checkpoint_status: frozen
 season2_frozen_checkpoint_required_before_next_update: false
-next_update_semantic_boundary: S1E01-S3E09 only
+next_update_semantic_boundary: S1E01-S3E10 only
 ---
 
 # Love Live! Superstar!! — Character Behavior and Decision Ledger
@@ -3757,3 +3757,60 @@ Aria gets the benefit of the new repairer’s exuberance before Kanon objects to
 ### S3E08 behavioral endpoint
 
 > **S3E08.** Natsumi’s refusal of help draws an assertion of friendship. Tomari’s refusal to work together precedes an apology. Mei invites two more helpers, then checks with the person whose work she challenged. A contest intended to decide who goes on gives all eleven a way to ask each other what they wanted. Keep the actual responses alongside the plans.
+
+## S3E09 decisions — Who is allowed to ask for more
+
+Read with the [episode adjudication](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E09_GPT_AUDIT_RECONCILIATION_V2_4.md). The rules below are local proposals about what someone is likely to do in a comparable situation. Confidence is high on the actions at the stated cues. The stronger conditions for extending them recur unevenly.
+
+### LLS-BHV-WIEN-S3-011 — Refusing a kindness and accepting a game
+
+- **Trigger and stakes.** People who have only just stopped being opponents take a special interest in making her feel at home. There is a real question of how much she will have to give up to be a member.
+- **Response.** She catches Kinako, checks on her and accepts a partner. She pulls away after hearing how pleased the other girl is. She questions the purpose of Keke’s approach. She predicts the social purpose of a talk before hearing the proposal, listens anyway, objects to unsolicited consideration and takes the plan with her (E35–53,63–75,109–133).
+- **Exception.** Kinako is about as explicit about wanting friendship as it is possible to be. Wien objects, yet agrees to play. A new trick is offered, a card rule disputed, a victory explained and coffee recommended. At F437 she pours into a handled cup while the tray with tagged cups is still there. Apparently competing pleasures can leave the would-be host with little to do. She can get quite involved while scarcely conceding anything to her hosts (E164–191).
+- **Revision.** EXTEND the acceptance at S3E08. Moderate confidence that a definite challenge can outlast resistance to the stated social purpose. Low on any single explanation involving the old school.
+
+### LLS-BHV-WIEN-S3-012 — A standard high enough to put her own advice in question
+
+- **Trigger.** Seniors who ought to know best solicit judgment from someone with less knowledge of the performers. Their appeal to her distance leaves a real issue about the sense of using it.
+- **Response.** She questions the job, asks when to report, observes both groups and answers the request for candor with advice that could cost two seniors visibility. When Kanon asks how everyone can shine she makes a conditional proposal on the tablet, disclaims imposition, then gives an actual direction after the affected people respond (E228–248,249–289).
+- **Change.** In private she asks if such calm judgment is a good thing. She cites singing in the trio and the need for everyone to keep pace. Two people who would suffer by her standard ask her to help them meet it. She even takes Kinako’s weight in the partnered stretch, then moves and calls with both pupils (F899,921, E354–367). She still calls Kinako her senior, works beside them, answers their question and calls for another run (E303–317,329–352,361–367). The physical initiative can also be hers without a request. Tomari earlier pushed her into company. In the tunnel Wien reaches first for Tomari after thanking the pupils (E18–27,388–390, E-join, D106).
+- **Bound.** ADD. High for willingness to teach when explicitly asked even after questioning her power to decide. Moderate for this mechanism in a different discipline. She was already teaching Aria. She can take a day off that job too, by Aria’s account (E97–108,297–299). No withdrawal of the original judgment on record.
+
+### LLS-BHV-KINAKO-S3-001 — Changing what she asks of the same person
+
+- **Trigger.** After a rebuff she wonders if she is disliked. Hearing that separate work could suffice puts an experience she had been looking forward to in jeopardy.
+- **Response.** Distress can bring her to Kanon. A case for accommodation sends her to the classroom to demand play. E173 makes the hope explicit. Playing together will naturally become fun. The older girls take up this problem again at E209–210. After losing she proposes three games. How to count the first is left open. A judgment about her visibility draws acknowledgment and a harder request. She now wants full instruction and asks the teacher to disregard age (E47–58,147–180,271–289,330–338).
+- **Stakes and test.** She imagines letting the others down, names the cost to her sleep and wants to face herself. Ask what she requests after a disappointment. She can push back about the terms of a card game and still take a much more painful judgment seriously. She can ask for an assessment and eventually voice one (E364–367,429–430).
+- **Revision.** ADD. High for the contrast between contesting a loss and taking an adverse assessment seriously. Moderate on repeated challenge as a way of asking for company. No evidence that a rematch was granted.
+
+### LLS-BHV-NATSUMI-S3-008 — Answering a comparison without competing with her sister
+
+- **Trigger.** Her movement is said to look inadequate beside Tomari. A rebuke on these terms invites a comparison with their disagreement over working together in S3E08.
+- **Response.** Surprise, then a question about where to stand. Natsumi supplies the request for serious instruction after Kinako offers to waive age. She speaks for both about keeping up, checks a question to Kanon, finishes the inquiry at practice and qualifies the final appraisal (E273–289,330–347,364,429–430).
+- **Contrast.** She has just been willing to dramatize a split and deplore competition after others lose at games. Here she shares an effort with another second-year under the critic’s direction. In the live she can appear beside her sister (E137–143,187–191, F1138).
+- **Revision.** EXTEND the S3E08 evidence for declaring what she needs. High on the choice of partner here. The sisters’ private response to the comparison remains unknown.
+
+### LLS-BHV-KANON-S3-012 — Seeking closeness and making room
+
+- **Trigger.** Friends are distressed, a new member wants room and the district event requires a formation. Kanon defends the absent party’s intentions, listens to an account of likely sensitivity, then sees pleasure in the kitchen after a harsh standard is applied (E56–58,74–79,123–136,196–227).
+- **Response.** She offers real work and asks about winning. When the answer to that work threatens the visibility of two people she asks for a way for everyone to shine. When Wien herself questions the judgment, Kanon’s delight at what she hears can drown out the rest of the answer (E228–248,277–286,303–326).
+- **Test.** She refuses the invitation to accompany the three. She still tends to their comfort and communicates with Chisato. She later asks Wien for a word and delivers the final call herself (E342–358,376–377,394–396).
+- **Revision.** ADD. High on the capacity to stay away while keeping contact. Moderate on the effect of the kitchen example. A coordinated program of withdrawal needs more evidence.
+
+### LLS-BHV-TOMARI-S3-012 — Accommodation after an intervention
+
+- **Stakes.** When a former rival hesitates before the welcome she can supply the physical push. Faced with a plan to socialize someone who can already do the job she weighs the small practical risk against mutual ease. The two decisions can coexist (E18–27,148–157).
+- **Check.** Her eagerness to make a video with her sister and her presence among the tasters are tests against a general wish to stay out of other people’s affairs (E141,191). The words after やはり私は are missing. A later gloss by others cannot fill that gap (E194–197).
+- **Revision.** ADD. Moderate as a transferable rule. The forecast of technical success with separate practice goes untested.
+
+### LLS-BHV-LIELLA-S3-004 — Asking for a potentially costly opinion
+
+- **Trigger and goal.** The newcomers’ comfort matters and so does advancing. Chisato and Ren justify the division of work. They can defend their knowledge of the whole group and still seek a different view. Chisato asks for any concerns. Kanon has to manage the answer (E80–95,228–248,268–289).
+- **Consequence.** The people most affected can ask about execution and seek a teacher themselves. The seniors watch without breaking in. Ren applies the lesson to her own side (E329–360). There is a serious task here whether or not the strategy gets the intended social result.
+- **Revision.** EXTEND S3E08’s delegation. High on meaningful responsibility under senior direction. This time the topic is placement and division of singing. Keep control of the actual stage plan open.
+
+### Shorter decisions testing those rules
+
+- **Aria.** Faced with a severe teacher she calls for gentleness, then challenges a shop standard. Even reporting that she has been left on her own, she stops her sister taking the first taste and sends her to the teacher. ADD a high-confidence local case of loyalty alongside impatience. The later hope to feed both shows no tasting order (E99–108,214–219,293–301,435–437).
+- **Keke and Sumire.** Keke volunteers when Kinako is upset and needs reassurance herself when her highest stake is dismissed. She keeps using her nickname for Wien. Later she is the likely person restraining a surprised Sumire from interrupting. Sumire had asked for information and suggested low-pressure company. Participation in planning can leave her genuinely surprised by who ends up together (E59–82,93,354–361). Moderate on the warning.
+- **Mei and Shiki.** The girl who stops the sisters making a video can promise a lesson in competition and accuse her opponent of cheating when she loses. Shiki can name the membership quickly, offer tentative understanding and apparently acknowledge strength. ADD a high-confidence contrast for Mei. Shiki’s turn at the tree is well supported by the moving mouth at 430.22–433.56, her turn at E181 less certain. No finding of cheating or of a shared private injury (E26,138–146,175–186).
