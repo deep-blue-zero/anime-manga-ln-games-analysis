@@ -2,15 +2,15 @@
 series: LLS
 artifact_type: ledger
 artifact_role: CHARACTER_STATE_LEDGER
-scope: through S3E09
+scope: through S3E10
 generation: V2.2
 status: active_provisional
-source_boundary: S1E01-S3E09 only
+source_boundary: S1E01-S3E10 only
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 mutable_in_place: true
-next_update: S3E10
+next_update: S3E11
 recommended_reasoning_for_next_update: High
 season1_frozen_checkpoint: LLS_SEASON1_FROZEN_CHECKPOINT.md
 season1_frozen_checkpoint_drive_id: 1EYyIn802sbQftv7Xcs-_Xmq_RNearAq5
@@ -19,7 +19,7 @@ season2_frozen_checkpoint: LLS_SEASON2_FROZEN_CHECKPOINT.md
 season2_frozen_checkpoint_drive_id: 1a5gTLsDUVMSGCSo8Je_2kVR8admZwvZn
 season2_checkpoint_status: frozen
 season2_frozen_checkpoint_required_before_next_update: false
-next_update_semantic_boundary: S1E01-S3E10 only
+next_update_semantic_boundary: S1E01-S3E11 only
 ---
 
 # Love Live! Superstar!! — Character State Ledger
@@ -3234,3 +3234,44 @@ The novice would like some leniency. She can contest the standard, work independ
 ### Eleven-member Liella! @ S3E09
 
 The school’s request and the singers’ declaration have acquired a district performance. A third-year still occupies the center, a first-year leads a real exercise and two second-years win an acknowledgment as her teachers. The limit they name is specific to these eleven across all years. A first successful consecutive championship is a stated ambition. Aria can ask hopefully about advancement. The competition has given a new use to a configuration the program’s opening could show even before the school’s decision. It has given Kinako and Natsumi the chance to judge an actual live. Neither the opening nor the applause measures technical parity or a change to the teacher’s diagram (E7–10,354–396,426–437, F1031,1138, compare S3E08 opening at 97.306 and 183.475, Music 08).
+
+## S3E10 boundary — An answer from the people she will represent
+
+After Tokyo qualification. Read with the [adjudication](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E10_GPT_AUDIT_RECONCILIATION_V2_4.md) and [music record](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e10-musical-dramaturgy). Direct statements and actions at the cues carry high confidence. Dispositions and expectations drawn from these tests remain conditional.
+
+### Sakurakoji Kinako @ S3E10
+
+- **What she brings.** Experience accumulating lyrics and a willingness to try can coexist with near paralysis at the thought of a particular audience. She has the named, tabbed notebook beside a different, apparently blank spread. Mei limits the report of inactivity to the time the others have been watching. Kinako says later that she has tried. When she tries the eraser, the lower line goes while なら still shows above it. The experiments on paper are real (E58–79,133,185–187, F278,572).
+- **Editorial judgment.** Before she has words for the song she knows something she will refuse. She wants listeners to smile and will not hand in a treatment of her indecision which already fails her own standard. This can also be a punishing standard for the writer. When the subject is the work of the council she manages to address strangers in her own idiom and sign for a collective almost immediately (E118–123,144–156, F418).
+- **Making something with help.** She hears the others exercising, takes pleasure in their effort, discovers ten very different messages and tries being part of a group by drawing one. Fun is her own explanation of what happened. She can defend this account even as a listener reads something much larger into her work. She says Kanon’s name before extending a leg high beside her head (F887–888). The balance qualifies her account of what her body cannot do. Its precise model remains uncertain. The phone and sung trial put an idea within reach of recording. Neither success in saving a file nor sole authorship of the music follows (E188–216,226–234,288–296,327, W21–22).
+- **Choosing office.** As in S3E09, she can speak plainly to someone she considers better equipped. She tries to give the charge to Wien Margarete. Faced with her own candidacy she can still produce a devastating inventory of shortcomings. By the time she gives it she has announced that she will stand. She holds the second notebook with its title facing Ren and distinguishes what her companions have made possible from what she wants to be able to give back. The school enters the account in its own right (E258–281,318–346, F980).
+- **At exit.** Ren acknowledges the finished lyrics at the gate. At the assembly Ren introduces Kinako as the new student council president. Her formal account of uncertainty here concerns succeeding Ren and leading others. She had declined to turn an impasse as a writer into the subject of the song. The Tokyo number picks her out in yellow among the eleven. She issues the call after qualification, back in the familiar speech of the group (E338,350–370,376–408). These achievements rest on different evidence. No observation yet of her administering the school, permanent club authority or the result of a national final. The sheet at the lectern mentions a secretary (F1093). Her address does not. Keep an earlier post out of her biography. Putting so much responsibility on Kinako repeats a risk the students associate with Ren’s office. The episode shows no allocation of daily council work.
+
+### Hazuki Ren @ S3E10
+
+- **A school to leave.** She intends to pass on the office. Few established rules and her mother's part in making the school complicate this. She can invoke that history herself and question Kinako's use of it to explain how daunting she looks. An inversion of color dramatizes her fear of being disliked. After that fear returns, a cut through the school exterior reveals her under the box. Hiding is the joke this suggests. Students have named other obstacles. Her admission about how little she knows the juniors is an independent practical limit (E86–117,168–184).
+- **What counts as a reason.** A book marked Poèmes, two prompts, permission to take time and her favorite strawberry parfait brought by Saya all figure in her hospitality. She sees similarity in a combination of conscientiousness, difficulty and obstinacy. Her tentative comparison precedes the empty-box report and Nanami's criterion question. The junior who rejected her proposed subject later recognizes that same obstinacy when it is described as conviction. The sung words and pictures give Ren a reason to ask Kinako, and Ren cites the earlier visit as well (E124–167,212–237). Affinity may also narrow her search.
+- **After choosing.** She receives the announcement in front of Saya and Chibi, recognizes a finished work, speaks of the school Kinako will make and thanks her. At the lectern she introduces a successor, recovers the microphone, gives a quiet cue and leaves the speech to her. In Tokyo she can stand beside that same girl as a fellow performer and congratulate her. Their shared ending credit closes an episode in which relinquishing a position still leaves her much to do (E338–357,371–377,395–407, F1384).
+
+### Wien Margarete @ S3E10
+
+In her account of the district challenge she wants the contribution of both newcomers to count (E8–9). Her objection to being filmed and her interest in the district result are both intense. She can also be the person pointing out the attention Kinako has attracted in public. She proposes daily work as the way to gain a missing ability. To the girl who treats that answer as proof of strength she gives two objections to a transfer of responsibility, her school year and a plan to return to school in Vienna next year. Keep the dream and the attachment to Yuigaoka together. Her own formulation on the latter is restrained (E11–28,244–268). She gets the first broken sound of the release in the cut, with the others taking it up. Sumire gathers her and Mei (F106,114).
+
+Margarete recommends Kinako and says she could imagine listening to her. The memory of the request for correction in S3E09 follows. Kinako set aside seniority. Natsumi voiced the request for vigorous instruction. Only now do we hear what Kinako’s directness meant to Margarete. She calls Kinako her senior and reports having wanted to be of help. She can turn admiration back into a correction, then stumble over a dismissal of thanks. Warm applause is visible. No promise about next year's company (E269–287,373, W24).
+
+### Arashi Chisato and Shibuya Kanon @ S3E10
+
+Chisato makes room for nerves even at district level. At the van she can be exacting about roundness and a little sad about her last shift. Becoming a dancer depends on next month's audition. She has held back from telling everyone so they can concentrate. The last live with the others and the best one so far are desires she can entertain together. Her assessment of the center comes just after a public address (E24–25,297–317,376). She reports Sumire’s auditions to Kanon (E304–305, best voice attribution). The friends take consecutive turns again on learning the Tokyo result, Chisato naming nationals (E405).
+
+Kanon has some evidence for the invitation to write and returns to it as a question after the others speak. Her certainty about a friend's prospects leaves room for a conditional celebration. She is the first applauding listener the camera singles out and she very likely agrees with Chisato. She can help another member occupy the center while remaining prominent on stage (E59–69,303–313,372–377,384–400). A common policy for every kind of succession is unproven. She appears to be the one anticipating further study for Ren (E306). Keep the supposition with the speaker.
+
+### Other members and the students @ S3E10
+
+- **Yoneme Mei and Wakana Shiki.** Mei very likely doubles a Japanese 私も after Natsumi at E61 (W31). She can urge a trial and report a stall within seconds. She offers to have parfait together afterward. Shiki checks an unpromising box and gets straight to the point. Her large written マイペース and her brief call for composure make useful companions without being identical advice (E66–78,170–172,195,353, F587).
+- **Onitsuka Natsumi and Onitsuka Tomari.** Natsumi turns waiting into a possible broadcast and encourages spectacular reach even in a private note. Tomari watches time, diagnoses pressure, writes in anticipation of the lyrics and is present for their realization. Their notes both carry the little pink motif. Difference in scale of response offers no measure of investment (E12,22–23,61,75,195,353, F588).
+- **Tang Keke and Heanna Sumire.** Keke gives Kinako a pet name with a cheer. Sumire puts a familiar gesture in ink. Sumire can appeal to last year's success and lightly warn against dependence on the very people who helped secure it. The report that Sumire has begun show-business auditions, probably from Chisato, has no corresponding outcome here. At Tokyo, Sumire reaches down to Margarete and their hands turn together. Keke’s plans are absent from the van conversation. Preserve her Beijing statement and the open question about following it from S3E06 (E20–21,65,195,304–305, F587,589).
+- **Nanami and the school.** Concern about future plans and a practical proposal to ask someone personally give the outgoing president a route other than the application box. Students can turn down the workload and still welcome a speaker who wants to return their support. No proof that the same individuals did both, or of a vote tally (E86–103,175–184,350–375). The school chair and Nanami watch from the wings (F1028, compare S3E01 at 165.54 s). Neither is shown choosing the new president.
+
+### Liella! @ S3E10
+
+A group that had to wait to know whether it had passed the district round can now call for a national title. The Tokyo screen distinguishes another group's second place from the finalist picture of all eleven in uniform. The rally in the recap belongs to Kanon. The last belongs to Kinako. No evidence that all the powers involved in making a song, running a club and representing a school have changed hands with it (E1–28,376–408, W1,26,53 and C R43).

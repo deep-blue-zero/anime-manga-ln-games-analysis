@@ -2,15 +2,15 @@
 series: LLS
 artifact_type: ledger
 artifact_role: RELATIONSHIP_CONDITIONING_MATRIX
-scope: through S3E09
+scope: through S3E10
 generation: V2.2
 status: active_provisional
-source_boundary: S1E01-S3E09 only
+source_boundary: S1E01-S3E10 only
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 mutable_in_place: true
-next_update: S3E10
+next_update: S3E11
 recommended_reasoning_for_next_update: High
 season1_frozen_checkpoint: LLS_SEASON1_FROZEN_CHECKPOINT.md
 season1_frozen_checkpoint_drive_id: 1EYyIn802sbQftv7Xcs-_Xmq_RNearAq5
@@ -19,7 +19,7 @@ season2_frozen_checkpoint: LLS_SEASON2_FROZEN_CHECKPOINT.md
 season2_frozen_checkpoint_drive_id: 1a5gTLsDUVMSGCSo8Je_2kVR8admZwvZn
 season2_checkpoint_status: frozen
 season2_frozen_checkpoint_required_before_next_update: false
-next_update_semantic_boundary: S1E01-S3E10 only
+next_update_semantic_boundary: S1E01-S3E11 only
 ---
 
 # Love Live! Superstar!! — Relationship Conditioning Matrix
@@ -3588,3 +3588,58 @@ Chisato commits to the plan, takes seriously the case for senior knowledge and e
 - **Shiki → Wien.** Names companionship before the reply. Offers a limited understanding to others in Wien’s absence. Acknowledging an opponent’s strength in play is also compatible with this stance. The card response is less secure than the welcome, exercise or visible turn at the tree (E26,144,181,254).
 - **Sumire → the other seniors.** Her question brings out Kanon’s experience of the trio. Her tentative suggestion of tea precedes a different group’s experiment with hospitality. At night she discovers that other members know more than she does. An offer of a hand in S3E08 need not make her privy to every arrangement (E77–83,187–191,354–360).
 - **School → eleven → audience.** Nanami’s request now has a performed answer. Two people in a café cheer and speculate about the result. Neither that audience nor the congratulations inside the lineup can pronounce on formal advancement (E8–10,383–396,426–437).
+
+## S3E10 directional updates — What counts as a reason to listen
+
+[Episode and verification record](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E10_GPT_AUDIT_RECONCILIATION_V2_4.md). The directions matter. A person's reason for acting and another person's reason for trusting her can be quite different. High confidence in the exchanges and observed actions, moderate in the patterns they suggest.
+
+### Kinako → Ren
+
+Kinako can establish herself as a helper almost by accident. In the hall she loses control of her books, apologizes and is asked to add her voice to a friend's appeal. Kinako disputes Ren’s fear that a personal dislike explains the vacancy. The defense is slightly dangerous. Even the sympathetic view from below makes Ren look nearly impossible to follow. Adding the founder's daughter to her list elicits an objection. Kinako gets on with offering to help. Ren thanks her. Kinako’s written invitation gives the council a conspicuously different speaking style (E82–123, F418).
+
+In the opposite situation, when Ren is in a position to advise her, she will say no. Kinako thinks it would be wrong to give listeners something she does not want to stand behind. Her haste to apologize and leave suggests worry about consuming the senior's time. Kinako later asks the same person whether she has simply run out of candidates. Kinako offers her own pleasure in drawing and dancing as an explanation at E228. Ren’s praise for her drawing and words comes later (E233–234). Kinako responds with Ren’s name. Her readiness to accept the praise remains unclear (E128–156,214–237). Ren’s offer of confidence comes before Kinako’s refusal (E139–145, W37). The visitor can accept the encouragement and turn down the practical suggestion.
+
+The morning visit changes the direction of the approach. Kinako has come to find Ren. She brings both her decision and a way of honoring the school beyond its current officeholder. Her own words on connection and continuity draw thanks. Her public reference to Ren can name an example and the difficulty of following it in the same breath (E318–348,358–365). The book stays in Kinako’s hands, its title facing Ren (F978,980). Ren is the one who says the lyrics are finished. We see the portrait from Kinako’s desk during this account of support. It will appear beside the group name at the Tokyo result, the same poses and faces serving a public announcement (F869,982,1295).
+
+### Ren → Kinako
+
+Kinako gives Ren a way to advertise, then needs help choosing a message of her own. Ren offers a book marked Poèmes as a possible aid, then suggests thinking about what Kinako wants to tell other people or herself. We do not know how she uses the book (E128–137). Ren is willing to let her practical advice fail. Satisfaction with one's own work is something she grants the writer. The little resemblance speech exposes Ren to the same list of vulnerabilities. A favorite dessert is another offer she can make quite confidently. The junior's question about appetite lets her be an object of frank curiosity in her own home (E115–167). Behind Kinako, a picture of a child and puppy with an older woman evokes the household’s earlier generation (F516–518). Neither girl points it out.
+
+When Kinako marvels at how many words have come to her, Ren can draw on two kinds of evidence. She hears the end of the classroom performance, with no need to assume she heard all the backing the viewer hears. She has been affected as a listener and she has already encountered a difficult conviction in conversation. A preference for someone who resembles her and the shortage of candidates are real rival explanations. The most immediate evidence for how she will treat a successor is the change from pressing a candidacy to asking the girl to think it over. Faced with the actual danger to the speech she can intervene without taking the turn (E175–184,212–237,350–357).
+
+A message from a senior, a reply from beside the stand and the two credited voices at the end are distinct ways of supporting or representing this pair. The ending offers listeners an association. There is no observed private duet between them at the end of this day (E195,356,406–437, F587,1384). While they wait at Tokyo, Ren’s bare arm extends behind Kinako’s upper arm. The white gloves joined at Kinako’s chest are both her own (F1285,1288–1289).
+
+### Nanami ↔ Ren, and the other pupils
+
+Nanami asks for a decision before she suggests a candidate selection method. Custom, the seniors’ own plans and the worries of other students allow Nanami to press a friend who has given the job unusually much time. Ren acknowledges the problem but can still look for somewhere to hide. When named preference becomes the route, Ren says how little she knows of the younger pupils. Nanami turns this into a question about qualities. Her prediction of general acceptance is confidence in Ren as a chooser (E86–99,173–184).
+
+Ren knows of many willing helpers. Three compact responses give the possible successors reasons of their own for holding back. Sympathy for a president, taking on a job and applauding a new president are different forms of attachment to school. Nanami and the school chair watch from the wings (F1028). Students can welcome Kinako’s appeal without taking on the work themselves. Concentrating so much responsibility in a single successor risks renewing the very difficulty Nanami describes. No new division of daily labor is shown (E99–108,350–375).
+
+### Kinako → Wien Margarete
+
+In S3E09 Kinako sought out the girl who seemed to be keeping her distance. Here she takes rebuke with an unexpectedly literal acceptance of looking odd. Faced with a prescription for daily hard work she first makes it characteristic of one very strong person, then sees a way of putting that strength to use. Margarete's reply changes a succession conversation into a question about how long they can be together. Kinako tells her what she wants, gets a statement about a dream and makes room to admire it. Nothing says the wish for company has gone away. Her later call of the name and thanks give the departing listener one more reason to turn (E244–269,282–286).
+
+### Margarete → Kinako, with Natsumi
+
+Margarete cites her year and a plan to return to Vienna. That boundary and the earlier objection to filming survive beside an increasing willingness to be answerable in person. She goes beyond telling Kinako to work. She says something unusually vulnerable about her own inclination to listen (E22–23,255–273). Keep this exchange about the council. Kinako suggested Margarete for that office in so many words (E259).
+
+At E251 Kinako would like to help Ren. At E280–281 her junior reports having wanted to help Kinako. Seniority matters to the explanation. Kinako set aside her seniority, and Natsumi gave the explicit request for vigorous teaching. The junior now credits the direct approach, reports a wish to be useful to きな子先輩 and scolds her for deciding against herself. Both voices in the recollection even match stretches of the earlier recording (Index, A13). What changes here is the evidence for its reception. Each calls the other impressive, one for a dream and one for asking to be criticized. The latter judgment reaches further back even though it is disclosed second (E269–286). The speech receives visible applause from Margarete. This conditional willingness to listen coexists with the possibility that she may leave (E371–375).
+
+### Seniors and teammates → Kinako
+
+At the pond Kanon appeals both to a private practice and to generational need. Sumire can turn the latter into a teasing warning. Mei leans close to give a spoken push. No secure shove or embrace (W31, G-draw). The renewed question and delay matter in a choice already surrounded by expectations. Through the doorway Tomari can see pressure, and Mei can offer a check on senior optimism. Their interest may itself add to the pressure. We have no proof Kinako hears them (E58–79).
+
+Ten people on one folded animal offer a different way to be there. Keke's nickname and cheer, Shiki's pace advice, Kanon's encouragement to go all out and the signature flourishes of Chisato and Sumire take up very little space. Mei offers an outing after the work, with the treat already associated with Ren beside a smiling cat. Ren's own assurance carries the strawberry. Natsumi wants a spectacular public response. Tomari simply looks forward to the words. Margarete tells the writer to trust her own strength. The sisters’ messages have similarly small pink marks (F588) and strikingly different ambitions. The appeal in the hall gives Kinako far less time. At E353 Mei urges her on, Shiki calls for composure and Natsumi recommends a deep breath. The lean and familiar ですの help locate the last turn where the mouth is harder to see. Effort, pace and pleasure can be offered separately. No requirement that ten people have read the writer's private pages (E185–201,353, W21,23, F587–589).
+
+### Kanon ↔ Chisato
+
+The last shift is an occasion for a small instruction on how to eat a perfect circle. It gives Chisato a particular listener for a future she has yet to tell everyone about. The reasons for waiting make Kanon's promise of a group celebration especially apt. She can anticipate sharing good news while leaving preparation time to Chisato. At E304–307, Chisato most likely reports Sumire’s auditions and Kanon conjectures about Ren’s further study. Neither woman they discuss is here to confirm it. The friends’ pause over the last live gives them something to want together. Immediately after Kinako’s address, Chisato raises the question of the Tokyo center with Kanon. Concurrence has weight, but no mechanism of formal selection is shown (E297–317,376–377). In Tokyo Chisato brushes Mei’s shoulder and upper arm. Kanon and Ren part to present Kinako (E381–385). After the result Kanon and Chisato take turns in one caption (E405).
+
+### Other channels of care and exposure
+
+- **Kanon → Keke, Ren → Kinako.** Keke picks up Kanon’s Japanese in Chinese (E11). Ren’s encouragement to Kinako before the district verdict comes with a hand by her shoulder (E15). These two brief replies help hold together a room still pulling in several directions (W29).
+- **Natsumi → Margarete.** An ideal moment for a broadcast is an unwelcome opportunity to be seen. The difference matters even if nobody is proven to have watched from elsewhere. Natsumi's usefulness in asking for a lesson survives it (E22–23,274–275).
+
+- **Sumire ↔ Margarete.** Sumire draws Margarete and Mei into the celebration (F114). At Tokyo she offers a hand from above, Margarete meets and turns it and the hands rise together (E382–383, F1176). The two can find places for one another twice under very different conditions. A lasting settlement of their differences would require more.
+- **Saya and Chibi → the pair.** Ren recommends the treat. Saya serves it and welcomes the visitor at tea. The dog shares the sitting room with them and has the last audible intervention at the gate. Presence counts without any inference of understanding (E124–127,163–167,349).
+- **Kinako → listeners.** The wish to make people smile is her reason to resist a suggested lyric. Her report of what the school gives her makes it a reason to volunteer. A real audience hears her admit doubt and applauds. As Kanon claps, an extra impact before her fifth closure makes the spread audible. Margarete and Tomari are soon clapping, Tomari with her hands lower. Hand height cannot rank their approval (W28, D125). After the later performance her friends answer a new call. The school assembly, the singers and the people who determine the contest result have different powers to answer (E145–151,331–346,358–377,403–408).

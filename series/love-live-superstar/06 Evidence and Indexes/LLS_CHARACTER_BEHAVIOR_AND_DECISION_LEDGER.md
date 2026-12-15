@@ -2,15 +2,15 @@
 series: LLS
 artifact_type: ledger
 artifact_role: CHARACTER_BEHAVIOR_AND_DECISION_LEDGER
-scope: through S3E09
+scope: through S3E10
 generation: V2.2
 status: active_provisional
-source_boundary: S1E01-S3E09 only
+source_boundary: S1E01-S3E10 only
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 mutable_in_place: true
-next_update: S3E10
+next_update: S3E11
 recommended_reasoning_for_next_update: High
 season1_frozen_checkpoint: LLS_SEASON1_FROZEN_CHECKPOINT.md
 season1_frozen_checkpoint_drive_id: 1EYyIn802sbQftv7Xcs-_Xmq_RNearAq5
@@ -19,7 +19,7 @@ season2_frozen_checkpoint: LLS_SEASON2_FROZEN_CHECKPOINT.md
 season2_frozen_checkpoint_drive_id: 1a5gTLsDUVMSGCSo8Je_2kVR8admZwvZn
 season2_checkpoint_status: frozen
 season2_frozen_checkpoint_required_before_next_update: false
-next_update_semantic_boundary: S1E01-S3E10 only
+next_update_semantic_boundary: S1E01-S3E11 only
 ---
 
 # Love Live! Superstar!! — Character Behavior and Decision Ledger
@@ -3814,3 +3814,57 @@ Read with the [episode adjudication](../04%20Retrospective%20Music%20and%20Perfo
 - **Aria.** Faced with a severe teacher she calls for gentleness, then challenges a shop standard. Even reporting that she has been left on her own, she stops her sister taking the first taste and sends her to the teacher. ADD a high-confidence local case of loyalty alongside impatience. The later hope to feed both shows no tasting order (E99–108,214–219,293–301,435–437).
 - **Keke and Sumire.** Keke volunteers when Kinako is upset and needs reassurance herself when her highest stake is dismissed. She keeps using her nickname for Wien. Later she is the likely person restraining a surprised Sumire from interrupting. Sumire had asked for information and suggested low-pressure company. Participation in planning can leave her genuinely surprised by who ends up together (E59–82,93,354–361). Moderate on the warning.
 - **Mei and Shiki.** The girl who stops the sisters making a video can promise a lesson in competition and accuse her opponent of cheating when she loses. Shiki can name the membership quickly, offer tentative understanding and apparently acknowledge strength. ADD a high-confidence contrast for Mei. Shiki’s turn at the tree is well supported by the moving mouth at 430.22–433.56, her turn at E181 less certain. No finding of cheating or of a shared private injury (E26,138–146,175–186).
+
+## S3E10 decisions — Which job can she start?
+
+Read with the [episode record](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E10_GPT_AUDIT_RECONCILIATION_V2_4.md). The proposed rules are conditional. Named decisions and interactions have strong local evidence. Where a motive is inferred, the competing account limits transfer.
+
+### LLS-BHV-KINAKO-S3-002 — The words she will give a listener
+
+- **Trigger.** Familiar people know she has been writing and would like her to try for Tokyo. She names herself and the scale of the venue in astonishment. She accepts after Mei’s spoken prod and lean inward and Kanon's renewed question. What follows is a remarkable ability to repeat the problem (E58–82).
+- **Change the task.** A lack of presidential candidates produces a concrete offer, a marker and a poster in her own voice. This is willingness to try without a guarantee of success. The empty box matters. Putting an appeal into words and finding a person willing to respond are different skills (E118–123,168–174, F418–419).
+- **Change the listener.** Ren proposes turning the confusion into lyrics. Kinako rejects this at once, explains the experience she wants listeners to have and makes for the exit as if her discontent had already imposed enough. Ren asks her to stay a moment. Offered encouragement by people she cannot see, she can draw the people, move, sing and be surprised by her own flow of language (E144–156,185–216).
+- **Revision.** EXTEND her active pursuit of instruction at S3E09. A learner who wanted even sharp correction can defend a standard against someone she admires. Moderate confidence that an imaginable benefit to others helps her act. Her simple pleasure in making pictures and dancing is independent evidence for a second route. She says later that the lyrics are still unfinished (E228,252).
+
+### LLS-BHV-KINAKO-S3-003 — Announcing the decision before the doubts
+
+- **Trigger.** Asked directly to take the office, she tests whether the outgoing president has run out of people, backs away and later imagines losing her fluency and the microphone before the whole school while staying on her feet. Kinako promptly proposes Wien Margarete for student council president on the strength of her advice about daily effort (E217–225,239–265).
+- **Choice and cost.** At the gate she leads with her intention to run. Then, despite Margarete’s warning against underestimating herself, she spends an extraordinary amount of breath on reasons for doubt. She has evidence that people can help her. She wants to be able to help in turn (E283,325–346). Compare her high extension in balance beside the desk (F887–888) and the running breaths on the way to Ren (E319–320). One conspicuous physical success complicates the severity of Kinako’s verdict on her own athletic ability. It cannot measure her stamina.
+- **Test.** The podium trouble imagined earlier has a real counterpart. There is a second person beside her this time. Ren catches the equipment. Kinako accepts the intervention and speaks about her remaining uncertainty. Compare the much less ceremonious call immediately after the Tokyo result (E350–370,406–408). What she says diverges from the sheet under her hand (F1093). No action securely shows her rejecting it.
+- **Revision.** SPLIT willingness to act, confidence in personal ability and ease in public. The first can precede both others. Confidence high for the sequence, moderate for its application to another invitation, low for any prediction of administrative success.
+
+### LLS-BHV-REN-S3-002 — A refusal can give her a reason to ask again
+
+- **Trigger.** Her intention to pass on the office meets no taker at first. Evidence about other people's commitments and fear of the workload does little to stop her personal explanation. Kinako's hedge and Shiki's empty-box report reopen the prospect of being disliked. At one point she can be located by the very box concealing her face (E98–111,168–174).
+- **Intervention.** Nanami's questions narrow the problem to the kind of person Ren could ask. There is a candidate who has already disagreed with her. At home that disagreement brought Ren more information about the writer’s priorities. She suggested then that the two were alike. Now she cites the visit as evidence of generosity and unusually strong conviction. Kinako recognizes the link (E145–161,175–184,226–235). She gets the volunteer’s announcement before hearing the case against volunteering and can acknowledge the completed writing even without taking the book (E325–338).
+- **Countercase.** She meets the suggestion that she is desperate with a firm denial. Yet the search has plainly failed and the junior is easier to approach than strangers she hardly knows. Her recommendation is a judgment with reasons under pressure, open to the charge of preferring someone like herself (E219–237).
+- **Revision.** EXTEND the critical observer at the end of S3E09. She can recruit on an impression formed in a very different activity, apologize for how abruptly she did so and ask only for consideration. The singing gives her a reason to approach this person. It takes a separate decision by the candidate.
+
+### LLS-BHV-WIEN-S3-013 — Choosing how much can be shown
+
+- **Trigger and action.** As the group waits to learn the district result she turns away, wants the announcement hurried and interrupts Natsumi's account to the camera with a direct objection to filming. She can still look back toward the laptop. Interest in the verdict and control over her image matter independently (E12–28). Her first halting sound of joy comes in the same company she had turned her back on. Sumire can gather her in without settling what an audience is entitled to see.
+- **Revision.** SPLIT her resistance to being made a spectacle from a reluctance to compete. The objection is clear. How often it applies, why she objects, what is transmitted and whether the request is honored stay open.
+
+### LLS-BHV-WIEN-S3-014 — Finding a senior she can listen to
+
+- **Trigger.** Kinako is visibly distressed in public. Margarete can scold her for being conspicuous and sit with her long enough to hear the problem. Her remedy is daily work. Kinako takes this as a personal qualification and proposes Margarete for council president (E244–261).
+- **Boundary.** She cites her year and her plan to return to school in Vienna. She can hear the personal wish that they stay together and defend her dream without disparaging the school. Her own move is to recommend Kinako (E262–271).
+- **Prior test.** It was Kinako's willingness to invite correction from a younger person that impressed her. In the remembered exchange Natsumi supplies the explicit request. Margarete's new testimony explains a benefit of the joint action from the teacher's side. The admonition that follows and her difficulty taking thanks both belong with that testimony (E272–286).
+- **Revision.** EXTEND LLS-BHV-WIEN-S3-012. A senior can earn respect by asking to be taught by a junior. This is one senior she can imagine heeding, with no general concession to seniority. The evidence is strong on the inclination and silent on whether she would comply with an unwelcome council decision.
+
+### LLS-BHV-CHISATO-S3-005 — Letting someone in on a possible future
+
+- **Situation.** At the van on her last shift she has time to make a particularly round serving and take delight in announcing a possible dancer in the third person. The audition is next month. She hasn't told everyone about her plans. She cites both consideration for them and the competition she wants them to concentrate on (E297–310).
+- **Exception.** Kanon gets the news and offers a group celebration if things work out. Chisato is delighted. Holding something back can coexist with wanting to share the result. Her pause after the word for last allows an aspiration to be the best they have been to complete the thought (E311–317).
+- **Revision.** QUALIFY the preference for maintaining common work in S3E09. There can be a private timetable even for someone organizing a group for its last competition together. Moderate confidence in a wish to protect their attention, directly stated. No pact of secrecy or verified effect on other people's practice.
+
+### LLS-BHV-YUIGAOKA-S3-002 — From custom to a personal invitation
+
+- **Trigger and response.** Nanami is concerned with succession and with the time of someone who has her own future to consider. At first she enlists Kinako in an appeal to customary timing. Later she proposes asking a particular person. When Ren raises a real difficulty in naming one, Nanami asks about desired qualities instead (E86–99,175–184).
+- **Limit.** She predicts acceptance. The appointment is announced before the school hears the speech or applauds. Her prediction and the reception are evidence of confidence and response. Neither tells us how candidates were approved.
+- **Revision.** ADD a route from a widespread problem to a personal invitation. The practical transfer continues even after announcement, in the recovery of a tilting stand, a few words at the speaker's side and a chance to continue (E350–375). The intervention makes room for Kinako to present an aspiration different from an obligation to copy Ren.
+
+### Shorter tests
+
+- **Backing a speaker.** Kanon can ask twice and wait at the pond, watch for progress, and later signal her approval before widespread clapping. Her likely agreement about a center comes after the speech. It is possible to help arrange a test and be moved by it (E58–79,371–377). She is still clapping when the texture thickens. One extra attack enters the regular spacing between her fourth and fifth visible closures (W28).
+- **Different kinds of attention.** Natsumi makes suspense into possible material and gets an objection from Margarete. She also advises a deep breath. Tomari identifies pressure. Shiki gives the result of looking in the box and later asks for composure. Mei most likely voices both Japanese replies at the pond and urges a trial, tells a hard truth about the page and suggests eating something together afterward. Sumire's joke can apply real pressure. Keke's encouragement can reach Kinako without her saying a word aloud (E12–25,61–78,170–172,195,353, W21,23). At the doorway the same five who surround Kinako at the pond are trying to find out what she is doing. Asking her to work is easier than leaving her alone to try.
