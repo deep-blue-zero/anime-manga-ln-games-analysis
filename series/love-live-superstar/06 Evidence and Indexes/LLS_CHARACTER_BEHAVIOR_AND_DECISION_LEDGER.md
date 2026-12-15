@@ -2,15 +2,15 @@
 series: LLS
 artifact_type: ledger
 artifact_role: CHARACTER_BEHAVIOR_AND_DECISION_LEDGER
-scope: through S3E10
+scope: through S3E11
 generation: V2.2
 status: active_provisional
-source_boundary: S1E01-S3E10 only
+source_boundary: S1E01-S3E11 only
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 mutable_in_place: true
-next_update: S3E11
+next_update: S3E12
 recommended_reasoning_for_next_update: High
 season1_frozen_checkpoint: LLS_SEASON1_FROZEN_CHECKPOINT.md
 season1_frozen_checkpoint_drive_id: 1EYyIn802sbQftv7Xcs-_Xmq_RNearAq5
@@ -19,7 +19,7 @@ season2_frozen_checkpoint: LLS_SEASON2_FROZEN_CHECKPOINT.md
 season2_frozen_checkpoint_drive_id: 1a5gTLsDUVMSGCSo8Je_2kVR8admZwvZn
 season2_checkpoint_status: frozen
 season2_frozen_checkpoint_required_before_next_update: false
-next_update_semantic_boundary: S1E01-S3E11 only
+next_update_semantic_boundary: S1E01-S3E12 only
 ---
 
 # Love Live! Superstar!! — Character Behavior and Decision Ledger
@@ -3868,3 +3868,62 @@ Read with the [episode record](../04%20Retrospective%20Music%20and%20Performance
 
 - **Backing a speaker.** Kanon can ask twice and wait at the pond, watch for progress, and later signal her approval before widespread clapping. Her likely agreement about a center comes after the speech. It is possible to help arrange a test and be moved by it (E58–79,371–377). She is still clapping when the texture thickens. One extra attack enters the regular spacing between her fourth and fifth visible closures (W28).
 - **Different kinds of attention.** Natsumi makes suspense into possible material and gets an objection from Margarete. She also advises a deep breath. Tomari identifies pressure. Shiki gives the result of looking in the box and later asks for composure. Mei most likely voices both Japanese replies at the pond and urges a trial, tells a hard truth about the page and suggests eating something together afterward. Sumire's joke can apply real pressure. Keke's encouragement can reach Kinako without her saying a word aloud (E12–25,61–78,170–172,195,353, W21,23). At the doorway the same five who surround Kinako at the pond are trying to find out what she is doing. Asking her to work is easier than leaving her alone to try.
+
+## S3E11 decisions — How far to go on someone else's behalf
+
+[Episode and evidence](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E11_GPT_AUDIT_RECONCILIATION_V2_4.md). Each proposal names the circumstances in which it held. The extension to another situation is less certain than the local account.
+
+### LLS-BHV-TOMARI-S3-013 — Asking someone to stay
+
+- **Occasion.** She reports hearing from Kinako that Margarete intends to go back soon after the contest. She goes to the house. Her friend is stacking dishes, has told Aria she'll be along and thinks she has a ready answer to a practice request. Tomari has a different request (E159–166).
+- **Test.** The moment the first invitation meets resistance, Tomari ventures an observation about the other girl's growing attachment. She could be projecting. When Margarete starts to dispute it Tomari makes the comparison explicit and risks telling her what she herself feels, citing experience gained through two rounds (E167–176).
+- **Cost.** She can offer both her own continued presence and a musical reason for needing this particular person. Duty still stands in the way. She makes herself especially exposed in one small afterthought to an argument about everyone. No immediate acceptance (E177–183).
+- **Revision.** EXTEND from committing herself to a challenge. When the other girl returns with an answer, Tomari asks whether she is sure. She accepts discretion even though she was just making a show of someone else's secret. The answer she gets is narrower than her proposal, and she sounds pleased (E250–266). High confidence in an active desire for company. Less confidence in any preferred hierarchy beyond the specific proposal.
+
+### LLS-BHV-WIEN-S3-015 — Changing a plan on her own terms
+
+- **Prior.** She gave Kinako her intention to go home to Vienna as a reason to decline another responsibility. Here it reaches Tomari by report. She herself is ready to treat another girl's travel to Vienna as a matter of course (S3E10, cues 262–271, here E22–29,164–165).
+- **Pressure.** Interrupted at work, she gives a sharp practical reason to end the visit and turns away. The practical reason is credible. When Tomari stops describing her and starts talking about herself, Margarete turns back. Her reply after a wait still invokes obligation (E159–183).
+- **Action.** She can wonder aloud what her colleagues will make of the future before we hear her decision. Thereafter she travels to give the news, identifies herself as a continuing member, and claims the right to turn down a possible future approach even after a win. Kanon already knows by her account, both sisters hear it and she wants to limit further disclosure for now (E202,255–266).
+- **Revision.** REVISE the plan of LLS-BHV-WIEN-S3-014. Preserve her discretion over musical ambition. A new interest, a winning prospect, a wish to be part of this group and a friend's request could all matter. Turning aside can accompany teasing after consent too. Weak grounds for treating that gesture as a stable sign of refusal.
+
+### LLS-BHV-KANON-S3-013 — Trying out a life elsewhere
+
+- **Trigger and sequence.** The side of the call we hear suggests acceptance, confirmed in the exchange that follows. She worries about packing before calling out to her family. The friend at home gets a running commentary on the city, the language and the fear of standing out. In the hotel Kanon can barely manage a foreign salutation, even after recognizing the visitor at the door (E21–32,93–117).
+- **Company.** The sister's confidence in a pupil of the future brings an eager promise. The prospect of being alone in spring continues to trouble her after a vigorous attempt to correct herself in a public passage. In transit a specific message from Kinako gets an immediate response and a very public instrument out of its case (E184–197,230–237).
+- **Countercase.** On her return she tells Chisato everything was new and quickly finds space to ask about the audition. There was genuine delight in her first account too. There is no evidence of a decision to conceal distress. In a sequence that takes her away from the huddle she appears able to draw on another voice of her own (E99–106,240–247,320–336).
+- **Revision.** SPLIT commitment to a course and ability to imagine living there alone. Moderate confidence that being able to do something with a communication offers her a way out of self-scrutiny. The cut after one chord holds back any longer outcome.
+
+### LLS-BHV-KINAKO-S3-004 — Earning trust she already has
+
+- **Trigger.** News of the field makes standing on their own feet urgent. The recent beneficiary of a year's worth of help wants a piece made by their own efforts and hopes the seniors will think them dependable. She presses her three companions for a commitment. Their answer comes before Natsumi specifies the need for a song particular to eleven (E141–158).
+- **Exception.** She can find value in running together when it has failed the test that prompted it. The idea she helps articulate refers directly back to a senior. She sends the announcement of completion to that senior. Autonomy here is compatible with an appetite for connection (E215–236).
+- **Office.** An early start to wait for Ren should demonstrate responsibility. Ren specifies that agreeing to take office was reassurance enough. Embarrassment and a new pledge of effort follow. The exchange grants Kinako the term she wanted the seniors to be able to use (E282–293). The contexts differ. Ren does not evaluate the song here.
+- **Revision.** EXTEND LLS-BHV-KINAKO-S3-003. In her own year she can set the standard. In front of someone she looks up to she can be taken aback to hear that Ren finds her dependable in office.
+
+### LLS-BHV-MEI-S3-003 — Getting up when she runs out of ideas
+
+- **Problem.** She can differentiate competitors and make the cost of a proposed design plain. She answers Natsumi twice. Eleven verses would run long. Eleven successive centers would require difficult formations. Her own collector’s room is the likeliest setting for her outburst against sitting still (F659, compare S2E04 pictures 616,618,622). She changes the activity, leads the others into it and is among the first to admit it did no good (E141–153,204–222).
+- **Contingency.** The idea comes to them outdoors, as she stops to listen. Getting them outside has consequences she never claimed in the proposal. Her probable first recognition needs the questions and answers of others to give it usable form (E223–229).
+- **Second test.** She goes to Shiki's home and then to school with something to say before the group meets. Once again action gets her to a point where the result depends on someone else. Here the other girl speaks her very thought after her preface and before she has named the subject. Her own vigorous correction of an apparent misunderstanding is a necessary part of the pleasure in agreement (E267–281).
+- **Revision.** EXTEND the initiative visible in seeking help from Kinako and Shiki for the school contest (LLS-BHV-MEI-S3-002). Her impatience can make a change possible even when the result is a surprise. No claim that running or forceful intervention reliably generates insight.
+
+### LLS-BHV-SHIKI-S3-003 — Taking a turn to speak for others
+
+- **Public.** She asks quite directly for time and for the second years to originate ideas. She gets several kinds of response, from Chisato's prior expectation to Margarete's curiosity. With the four she suggests asking the first years as well (E206). She can describe exertion with very little interpretive addition and take up the next lead from Mei almost immediately (E198–206,219–229).
+- **Private.** She is already looking after the turtle when Mei arrives. Where the time request had a clear collective subject she now risks a proposal for what to give the seniors. The startled response elicits an anxious-sounding check. She waits for an explanation, then names the closeness of their thoughts (E267–281).
+- **Revision.** EXTEND. Speaking early can both open a negotiation and preempt one. Confidence high on initiation and the check, moderate that the question reflects worry and low on any habitual tendency to anticipate what Mei wants.
+
+### LLS-BHV-CHISATO-S3-006 — Giving the news a form
+
+The runner gets cold, remembers something she read online about the danger of saying so and reverses her chant even as she draws her arms in. The real interruption is the arrival of the letter. She runs and calls to both parents (E118–127, F449). Later she answers her friend's question, holds up the evidence and delivers a formal announcement. Joy at the shared result is as unguarded as the first call home (E241–247). EXTEND LLS-BHV-CHISATO-S3-005. Discretion about trying out has a different limit once there is something definite to tell. That tells us little about which other people she has told or any arrangements for work.
+
+### LLS-BHV-SUMIRE-S3-002 — Having the option to refuse
+
+She reads out the function on a scout's card with considerable feeling. Her eventual thanks invites hope before the polite apology and report of other approaches. She gets out of the encounter before we hear the scout wonder about a former child actor (E130–137). An earlier career could matter to this exchange even though the approach precedes that recognition. With Keke she has a much brisker general assurance to offer and considerable difficulty tolerating an equally incomplete answer (E295–300). QUALIFY a reading of professional interest as hunger for any offer. Her position has changed by her account. A bluff, a signed contract and a secure career all exceed what we have.
+
+### Additional tests
+
+- **Keke.** Finishes the practical transaction of giving Sumire warmth before naming their last contest. Wants news of her parents and visibly delights at the prospect of their attendance. She can supply evidence of an enduring ambition to a persistent friend while withholding her route (E63–71,128–129,294–300).
+- **Natsumi and Tomari.** At the district result that opens S3E10, Natsumi announces a livestream and Margarete objects to the camera (LLS-BHV-WIEN-S3-013). Now Tomari frames a mock revelation and Natsumi objects to being filmed. She insists on strength, then responds to good news with very little verbal composure. The sister who can joke about exposure can also agree to Margarete’s request for discretion (E250–266). Neither camera scene needs a verified public audience.
+- **Ren and the school.** She can think confidently about a future beyond her own tenure even at home, alone with a picture. She invites the junior who agreed to take office to ease up. School voices answer the earlier call for a second victory by claiming the win for Yuigaoka (E20,139–140,282–293,380–384).
