@@ -7,7 +7,7 @@ generation: V2.4
 date: '2026-12-15'
 status: active_provisional
 scope: Inspection coverage, provenance, independent freezes and AV evidence retrieval
-source_boundary: Japanese program through S3E09, 32/32 historical audits, 1/4 new GPT readings and 33/36 reconciliations, S3E08 and music gate verified at 41affdc18 and merged in PR 957, S3E09 publication and branch checks pending at preparation, independent AV 36/36 frozen draft_noncurrent
+source_boundary: Japanese program through S3E10, 32/32 historical audits, 2/4 new GPT readings and 34/36 reconciliations, S3E09 verified at b3a1661b1 and merged via cdcd10fb4 in PR 960, S3E10 publication and branch checks pending at preparation, independent AV 36/36 frozen draft_noncurrent
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -22,7 +22,7 @@ This is the single cumulative route for V2.4 AV inspection receipts, source/cloc
 
 The [current map](../01%20Source%20Lock%20and%20Inventory/LLS_CURRENT_STATE_AND_CORPUS_MAP.md) owns current operational state. The [execution plan](../07%20Audits%20and%20Manifests/LLS_V2_4_AV_EXECUTION_PLAN.md), [companion method](../00%20Frameworks/LoveLiveSuperstar_Continuous_AV_Companion_Method_V2.md) and [reconciliation profile](../00%20Frameworks/LoveLiveSuperstar_AV_Reconciliation_Profile_V2.md) govern the work. The [claim-revision ledger](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md) owns accepted formulations and transition history; this index points to them. The five existing ledgers remain the cumulative interpretive homes.
 
-The [S3E09 reading](../02%20Episode%20Deep%20Readings/Season%203/LLS_S3E09_DEEP_READING_V2.md) and its [S3E09 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E09_GPT_AUDIT_RECONCILIATION_V2_4.md) bring accepted coverage to **32/32 historical audits, 1/4 new GPT readings and 33/36 reconciliations**. [Volume 02](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#s3e09-source-note) continues this index with the four prospective episodes as they are accepted. See also the [music analysis](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e09-musical-dramaturgy). This record precedes publication of S3E09 and verification of the final branch head. Begin the S3E10 reading after the Repository integration audit passes for the final S3E09 branch head including any housekeeping child. PR review and merge may remain pending.
+The [S3E10 reading](../02%20Episode%20Deep%20Readings/Season%203/LLS_S3E10_DEEP_READING_V2.md) and its [S3E10 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E10_GPT_AUDIT_RECONCILIATION_V2_4.md) bring accepted coverage to **32/32 historical audits, 2/4 new GPT readings and 34/36 reconciliations**. [Volume 02](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#s3e10-source-note) continues this index with the four prospective episodes as they are accepted. See also the [music analysis](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#s3e10-musical-dramaturgy). This record precedes publication of S3E10 and verification of the final branch head. Begin the S3E11 reading after the Repository integration audit passes for the final S3E10 branch head including any housekeeping child. PR review and merge may remain pending.
 
 An index receipt certifies only the documented inspection/process fact. An independent candidate's observations do not become current narrative findings by being indexed. Keep its `draft_noncurrent` identity and distinguish run-local acceptance from cross-run integration.
 
