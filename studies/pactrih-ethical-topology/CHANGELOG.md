@@ -1,5 +1,11 @@
 # PACTRIH Study Changelog
 
+## 2026-12-15 — CSV v15 / Interactive Atlas v4
+
+- Publish Tamaki Shintarou (Makeine LN, V01–BW_V09): P8 A7 C7 T3 R6 I2 H1.
+- Publish Tsukinoki Koto (Makeine anime S1): P8 A6 C7 T3 R8 I3 H1.
+- Refit the PCA and Ward projection over 121 profiles. Among profiles already published, the cluster changes for 0 at k=8, 0 at k=10 and 0 at k=12. That is an effect of the larger cohort; no other score changes.
+
 ## 2026-12-14 — Eligibility method 1.1
 
 - Correct the test for T. A well-documented local orientation now counts as evidence, and an explicit clash of ends is not required. Thin records still fail.
