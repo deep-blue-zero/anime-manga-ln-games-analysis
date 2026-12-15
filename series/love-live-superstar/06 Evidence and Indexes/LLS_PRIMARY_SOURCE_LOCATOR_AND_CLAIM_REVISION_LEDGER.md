@@ -7,7 +7,7 @@ generation: V2.4
 date: '2026-11-26'
 status: active_provisional
 scope: New attributable claim transitions and source-locator routes across the V2 corpus
-source_boundary: Existing V2 through S3E08; physical main contains accepted S1E01-S1E08 deltas; accepted continuation coverage is routed below
+source_boundary: Japanese television episodes through S3E12, 32 historical audits, four new GPT readings, 36 reconciliations and three season checkpoints, physical continuations through Volume 07
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -942,3 +942,5 @@ The [S3E10 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUM
 The [S3E11 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md#s3e11-accepted-source-specific-records) continue the eight-column register with `LLS-CR-4040`–`LLS-CR-4221`. The register has 4,248 physical rows, 4,221 distinct primary IDs, 302 exact-primary OPEN and 3,919 non-OPEN. There are 27 legacy duplicate residuals. [S3E11 evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#s3e11-source-note).
 
 The [S3E12 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md#s3e12-accepted-source-specific-records) continue the eight-column register with `LLS-CR-4222`–`LLS-CR-4418`. The register has 4,445 physical rows, 4,418 distinct primary IDs, 313 exact-primary OPEN and 4,105 non-OPEN. There are 27 legacy duplicate residuals. [S3E12 evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#s3e12-source-note).
+
+The [late Japanese caption checks](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md#late-speaker-decisions) continue the register at `LLS-CR-4419`–`LLS-CR-4437`. The [Season 3 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md#season-three-decisions) cover `LLS-CR-4438`–`LLS-CR-4800`. There are 4,827 physical rows, 4,800 distinct primary IDs, 325 exact-primary OPEN and 4,475 other primary decisions. The 27 earlier duplicate residuals remain in place. See the [season comparison](../03%20Season%20Checkpoints/LLS_SEASON3_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md), [evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#season-three-review) and [episode register](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md#episode-completion).
