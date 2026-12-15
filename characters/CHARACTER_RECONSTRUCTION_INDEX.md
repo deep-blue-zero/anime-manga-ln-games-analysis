@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 351; `STALE` 15; `SUPERSEDED` 59
+- Recorded totals: `CANDIDATE` 353; `STALE` 15; `SUPERSEDED` 59
 
 ## Namespaces
 
@@ -26,7 +26,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`ascendance-of-a-bookworm`](reconstruction_index/ascendance-of-a-bookworm.md) | 2 | 2 |
 | [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 3 | 6 |
 | [`azur-lane`](reconstruction_index/azur-lane.md) | 5 | 5 |
-| [`birdie-wing`](reconstruction_index/birdie-wing.md) | 3 | 3 |
+| [`birdie-wing`](reconstruction_index/birdie-wing.md) | 5 | 5 |
 | [`blue-archive`](reconstruction_index/blue-archive.md) | 6 | 7 |
 | [`chiramune`](reconstruction_index/chiramune.md) | 6 | 6 |
 | [`classroom-of-the-elite`](reconstruction_index/classroom-of-the-elite.md) | 3 | 3 |
@@ -107,9 +107,11 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `azur-lane:st-louis@mobile-game` | [`azur-lane-st-louis-mobile-game-character-monograph-20261118-01`](reconstruction_index/azur-lane.md#azur-lane-st-louis-mobile-game-character-monograph-20261118-01) | `CANDIDATE` | `C` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
 | `azur-lane:taihou@mobile-game` | [`azur-lane-taihou-mobile-game-character-monograph-20261118-01`](reconstruction_index/azur-lane.md#azur-lane-taihou-mobile-game-character-monograph-20261118-01) | `CANDIDATE` | `B` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
 | `azur-lane:takao@mobile-game` | [`azur-lane-takao-mobile-game-character-monograph-20261119-01`](reconstruction_index/azur-lane.md#azur-lane-takao-mobile-game-character-monograph-20261119-01) | `CANDIDATE` | `B` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
+| `birdie-wing:amane-shinjo@television-anime` | [`birdie-wing-amane-shinjo-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-amane-shinjo-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `702deeb3714391c243030224a4420a6d5f09a25a` |
 | `birdie-wing:aoi-amawashi@television-anime` | [`birdie-wing-aoi-amawashi-television-anime-monograph-ledgers-dyad-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-aoi-amawashi-television-anime-monograph-ledgers-dyad-20261215-01) | `CANDIDATE` | `B` | `0b4946733f1fafdf009e85b3d6b41b48ed8df615` |
 | `birdie-wing:eve@television-anime` | [`birdie-wing-eve-television-anime-monograph-ledgers-dyad-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-eve-television-anime-monograph-ledgers-dyad-20261215-01) | `CANDIDATE` | `B` | `d1988a06b8528269bd9a7b23320a38a46f22eb35` |
 | `birdie-wing:ichina-saotome@television-anime` | [`birdie-wing-ichina-saotome-television-anime-monograph-20261214-01`](reconstruction_index/birdie-wing.md#birdie-wing-ichina-saotome-television-anime-monograph-20261214-01) | `CANDIDATE` | `B` | `2a8585d08c2cab3b06a12143098d300b9e0d08eb` |
+| `birdie-wing:seira-amawashi@television-anime` | [`birdie-wing-seira-amawashi-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-seira-amawashi-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `702deeb3714391c243030224a4420a6d5f09a25a` |
 | `blue-archive:aru@game` | [`blue-archive-aru-game-c001-distributed-20261024-01`](reconstruction_index/blue-archive.md#blue-archive-aru-game-c001-distributed-20261024-01) | `CANDIDATE` | `E` | `6a3afaaf1bb61e0993db379ab4074c46e9ea98dd` |
 | `blue-archive:kokuriko@game` | [`blue-archive-kokuriko-game-monograph-trio-synthesis-20261107-01`](reconstruction_index/blue-archive.md#blue-archive-kokuriko-game-monograph-trio-synthesis-20261107-01) | `CANDIDATE` | `E` | `0f3b661d66455030cb663d9486a11879f0911cf9` |
 | `blue-archive:midori@game` | [`blue-archive-midori-game-pavane-monograph-20261123-01`](reconstruction_index/blue-archive.md#blue-archive-midori-game-pavane-monograph-20261123-01) | `CANDIDATE` | `C` | `85301d53c984037162f87145ae571879a0ce8794` |
