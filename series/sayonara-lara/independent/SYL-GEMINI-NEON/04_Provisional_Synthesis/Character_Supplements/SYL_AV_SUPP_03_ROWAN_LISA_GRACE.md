@@ -46,7 +46,7 @@ do_not_use_as_literary_evidence: true
 
 ### 1. Material AV Corrections & Newly Anchored Evidence
 - **Major Factual & Environmental Corrections (`E06`, `E07`, `E08`, `E10`, `E12`):**
-  1. **E06 Rescue & Pathological Light Cage (`SYL-C0030` `REVISE`):** Lisa's 1931 carnival rescuer is **transformed anglerfish Kōta (`水瀬光太`, paired emerald-gold left-ring-finger band)** — NOT a human boy — and her darkened Shiga room is a **7–8 LED stand Pathological Light Cage** (`E06 SC01`/`SC17`, empty darkened studio confirmed at `E07 23:01` via shared `15:34` orange cable reel), directly dramatizing her obsessive artificial recreation of lost merfolk light.
+  1. **E06 Rescue & Pathological Light Cage (`SYL-C0030` `REVISE`):** Lisa's pre-1931 Victorian `IMPERIAL AQUARIUM` carnival rescuer (following her `1793年` trawler capture and preceding the `11:37` century jump to `1931年 沖島`) is **transformed anglerfish Kōta (`水瀬光太`, paired emerald-gold left-ring-finger band)** — NOT a human boy — and her darkened Shiga room is a **7–8 LED stand Pathological Light Cage** (`E06 SC01`/`SC17`, empty darkened studio confirmed at `E07 23:01` via shared `15:34` orange cable reel), directly dramatizing her obsessive artificial recreation of lost merfolk light.
   2. **Zero Tongue Suture (`E05 001185`):** Direct 1080p verification confirms Lisa has **no tongue scar**, proving she never paid Grace's voice-severing price and contrasting her somatic trajectory against Lara and Kōta.
   3. **Abandoned Civilian Cover (`E10 05:00.8`, `NF-E10-005`):** Reed-paper badge **`滋賀県 / 琵琶湖博物館 / 潮見 リサ (しおみ)`** locks down her decades-long bureaucratic and scientific immersion inside Shiga institutions even while condemning humans.
   4. **Four-Episode Micro-Acting & Acoustic Polarity (`E07`–`E12`):**
