@@ -1,5 +1,11 @@
 # PACTRIH Study Changelog
 
+## 2026-12-16 — CSV v17 / Interactive Atlas v4
+
+- Publish Kawaragi Momoka (Girls Band Cry TV, E01–E13): P8 A5 C7 T4 R7 I4 H2.
+- Publish Rupa (Girls Band Cry TV, E01–E13): P8 A8 C7 T3 R6 I3 H1.
+- Refit the PCA and Ward projection over 125 profiles. Among profiles already published, the cluster changes for 0 at k=8, 1 at k=10 and 1 at k=12. That is an effect of the larger cohort; no other score changes.
+
 ## 2026-12-15 — CSV v16 / Interactive Atlas v4
 
 - Publish Iseri Nina (Girls Band Cry TV, E01–E13): P7 A5 C7 T3 R7 I4 H3.
