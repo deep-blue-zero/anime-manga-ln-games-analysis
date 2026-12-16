@@ -22,7 +22,7 @@
   "summary_counts": {
     "deliverables_staged_excluding_manifest": 101,
     "total_staged_files_including_manifest": 102,
-    "total_published_deliverable_bytes": 5609891,
+    "total_published_deliverable_bytes": 5611481,
     "episodes_audited": 12,
     "canonical_claims_reconciled": 62,
     "claims_strengthened": 37,
@@ -102,8 +102,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/CHECKPOINTS/SYL_AV_CHECKPOINT_E12.md",
       "private_freeze_bytes": 14975,
       "private_freeze_sha256": "825f1924adabbc3f25ed7891efe4afbc9036fbb2ca57e1499cd153d5cf23ca30",
-      "published_bytes": 15109,
-      "published_sha256": "8190e95138539a105d26113557811b8688c3436d23ea8827eab4fc90c95e4e63",
+      "published_bytes": 15486,
+      "published_sha256": "9c3a2632f717cc98fa6ecda9bdd21ecf997833b864e37239be5fc6c494999d2a",
       "byte_identical_to_private_freeze": false
     },
     {
@@ -858,8 +858,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/Character_Supplements/SYL_AV_SUPP_04_SUPPORTING_ENSEMBLE.md",
       "private_freeze_bytes": 12283,
       "private_freeze_sha256": "32f60910f56e79f9b6ffa77cd4024aef76065059e8be42a113ea3ca8208484d3",
-      "published_bytes": 12564,
-      "published_sha256": "759f1dbc8a1302dca1d8bfabff2487759ff385a240f03cb2de4a7ddb1eb1990d",
+      "published_bytes": 12828,
+      "published_sha256": "8735f74cdba81cc220c96588d6f157aa342dc3f4d63eba5d7507f29ec9e6c173",
       "byte_identical_to_private_freeze": false
     },
     {
@@ -867,8 +867,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/SYL_AV_SYNTHESIS_01_FULL_SERIES_AUDIOVISUAL_ANALYSIS.md",
       "private_freeze_bytes": 18622,
       "private_freeze_sha256": "a4f87f81a34bc25223ed6a73ebd8d8b9e80592435cf32b25a884b0e8074bca1c",
-      "published_bytes": 19893,
-      "published_sha256": "e26616ff6bf09a323b380e17d7a08e0122862aa2cdf9131402d24d4b6a50e4c8",
+      "published_bytes": 20018,
+      "published_sha256": "4663fdb2a0bf492be86b226332f48db8b926f9baaceb1e582694b2e680008585",
       "byte_identical_to_private_freeze": false
     },
     {
@@ -876,8 +876,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/SYL_AV_SYNTHESIS_02_LARA_MARI_RELATIONSHIP_STUDY.md",
       "private_freeze_bytes": 24682,
       "private_freeze_sha256": "48158e97b8ec5be05dc336fa000fb3443354ddca3344b2a3ddd5e72bc207ecb6",
-      "published_bytes": 25202,
-      "published_sha256": "c6f6dc0cfaab15abc7e936f6a48b842c4849ec5d811cb29ddcebe46b65a99dea",
+      "published_bytes": 25461,
+      "published_sha256": "656e2fdf7b01c1f9f5f58017c6d2142a2ed5afa567cb2c4975608e6fd6f6a9f8",
       "byte_identical_to_private_freeze": false
     },
     {
@@ -885,8 +885,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/SYL_AV_SYNTHESIS_03_AUDIOVISUAL_FORM_AND_PERFORMANCE_STUDY.md",
       "private_freeze_bytes": 13786,
       "private_freeze_sha256": "f862e0b8bed6c1b54c0ae5c180745df96676cb3f5502644da98075b8704e31d1",
-      "published_bytes": 14068,
-      "published_sha256": "17947dc958a0cd2fa5440283b2893d6882a131b3147e5eb02fb0ba37d3080bee",
+      "published_bytes": 14578,
+      "published_sha256": "bc8d061bf280e817adc3bea716355a8c5bf8f2ac853b73566b5b1b1ff69f4981",
       "byte_identical_to_private_freeze": false
     },
     {
@@ -903,8 +903,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/SYL_AV_SYNTHESIS_05_EVIDENCE_DEBT_DISPOSITION.md",
       "private_freeze_bytes": 10718,
       "private_freeze_sha256": "40e4212d749071eedc32ac9fc42a0fb197206c3467f08972656a9f0b479ef531",
-      "published_bytes": 10825,
-      "published_sha256": "0f5bddffc1859be2de31112e784af868810822a6f3c6d57d5ca1250d8c514576",
+      "published_bytes": 10880,
+      "published_sha256": "1ac7fc9d3f3d02358a48666ad9e477c7e591efeca6d11e3272e086286962e1b8",
       "byte_identical_to_private_freeze": false
     },
     {
