@@ -22,7 +22,7 @@
   "summary_counts": {
     "deliverables_staged_excluding_manifest": 101,
     "total_staged_files_including_manifest": 102,
-    "total_published_deliverable_bytes": 5605310,
+    "total_published_deliverable_bytes": 5607787,
     "episodes_audited": 12,
     "canonical_claims_reconciled": 62,
     "claims_strengthened": 37,
@@ -93,8 +93,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/CHECKPOINTS/SYL_AV_CHECKPOINT_E08.md",
       "private_freeze_bytes": 25465,
       "private_freeze_sha256": "4c377e7df793c2b6b510dafd1ee9062948151b2294b235b028c6fd01e68d3f75",
-      "published_bytes": 25711,
-      "published_sha256": "6cd6eece8030954df7177e9557c0569c535b58a211aff84a716e38288664996d",
+      "published_bytes": 25888,
+      "published_sha256": "e0a1b9b8930872df4f44507665d6c4b96ffde47937fc56d25c80a0e8191333c2",
       "byte_identical_to_private_freeze": false
     },
     {
@@ -435,8 +435,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E07/SYL_AV_E07_AUDIT.md",
       "private_freeze_bytes": 86489,
       "private_freeze_sha256": "22f1cf6cd00f2d89f7b66941866a419a51733f2347bdcf46f3b6086c935dc910",
-      "published_bytes": 86531,
-      "published_sha256": "6164458c1d621526b7dac12320a251a6bf717f2ceacfbca365bb1ef4d7292feb",
+      "published_bytes": 87063,
+      "published_sha256": "7cb1fa24e7046422d016381ab09b88159c3a5ee46a592730fbda288e809f9e88",
       "byte_identical_to_private_freeze": false
     },
     {
@@ -768,8 +768,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/03_Provisional_Ledgers/SYL_AV_LEDGER_02_CHARACTER_STATE_AND_BEHAVIOR.md",
       "private_freeze_bytes": 126781,
       "private_freeze_sha256": "4b06805ef207f28d8195434e3adc0855ee504e25fb09a31975e2e17168efef76",
-      "published_bytes": 127029,
-      "published_sha256": "562924de471cba1081f7bc4c7dda3dd9a82d77d3a95df73b15a64d4b22dac182",
+      "published_bytes": 127116,
+      "published_sha256": "9376053fcc705614819257cf86b4819963a051eebec6c227646bd28632361cac",
       "byte_identical_to_private_freeze": false
     },
     {
@@ -777,8 +777,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/03_Provisional_Ledgers/SYL_AV_LEDGER_03_LANGUAGE_AND_VOCAL_PERFORMANCE.md",
       "private_freeze_bytes": 104431,
       "private_freeze_sha256": "edd8b736311b94903a43284144df912feed790d248fbec40ab0a9817234c253a",
-      "published_bytes": 104955,
-      "published_sha256": "5ea2d9c815a7626fdc098bd0d74b8c301a3a2f3a0c48eab7cacbafe622bbe72f",
+      "published_bytes": 105192,
+      "published_sha256": "6555c526e02e2849906f92f0415236b3ae05cc0a938d85399ffb5c06b54dd6b4",
       "byte_identical_to_private_freeze": false
     },
     {
@@ -822,8 +822,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/03_Provisional_Ledgers/SYL_AV_NEW_FINDINGS_AND_SUBTITLE_DIVERGENCE_REGISTER.md",
       "private_freeze_bytes": 130436,
       "private_freeze_sha256": "648c02fb377f3531747585ff7397f20fe0b4e9b941378046a4c33ab0388a8380",
-      "published_bytes": 130958,
-      "published_sha256": "f207e54401656e599ef96d3e6b0180fa7b60c7d2e90174a04407a997eb572508",
+      "published_bytes": 131096,
+      "published_sha256": "26e700e950001cd0b261c5ad1f6285be874f84f27638e6ddd5aa852e4bcc4290",
       "byte_identical_to_private_freeze": false
     },
     {
@@ -831,8 +831,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/Character_Supplements/SYL_AV_SUPP_01_LARA.md",
       "private_freeze_bytes": 9012,
       "private_freeze_sha256": "6a9044a9ef37a6a0572df0efe5cdb54086336768340dbc9a5b3e5d9a3c6e7953",
-      "published_bytes": 9446,
-      "published_sha256": "57f31da2c3ece96d719cb188296c55162a629a54f59216a3bd147c3dc41d5d8a",
+      "published_bytes": 9836,
+      "published_sha256": "dda424015bb139c60a3fe3d2d63b2e5201a74c4b81f671b998d6a19a5eaa96d6",
       "byte_identical_to_private_freeze": false
     },
     {
@@ -867,8 +867,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/SYL_AV_SYNTHESIS_01_FULL_SERIES_AUDIOVISUAL_ANALYSIS.md",
       "private_freeze_bytes": 18622,
       "private_freeze_sha256": "a4f87f81a34bc25223ed6a73ebd8d8b9e80592435cf32b25a884b0e8074bca1c",
-      "published_bytes": 19566,
-      "published_sha256": "ba54c1a3cd99b3b9c8c04efc79b1797b05d20948a422b2861c74fa26218ff85c",
+      "published_bytes": 19893,
+      "published_sha256": "e26616ff6bf09a323b380e17d7a08e0122862aa2cdf9131402d24d4b6a50e4c8",
       "byte_identical_to_private_freeze": false
     },
     {
@@ -885,8 +885,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/SYL_AV_SYNTHESIS_03_AUDIOVISUAL_FORM_AND_PERFORMANCE_STUDY.md",
       "private_freeze_bytes": 13786,
       "private_freeze_sha256": "f862e0b8bed6c1b54c0ae5c180745df96676cb3f5502644da98075b8704e31d1",
-      "published_bytes": 13893,
-      "published_sha256": "be86fca3ab2846ce8f4bee23cc492e32f0fc4e0eeb5e4d31ae41484d7bc20a43",
+      "published_bytes": 14068,
+      "published_sha256": "17947dc958a0cd2fa5440283b2893d6882a131b3147e5eb02fb0ba37d3080bee",
       "byte_identical_to_private_freeze": false
     },
     {
@@ -894,8 +894,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/SYL_AV_SYNTHESIS_04_CORPUS_DELTA_ASSESSMENT.md",
       "private_freeze_bytes": 13505,
       "private_freeze_sha256": "ed155da4c48e0799d52ed5aecbf6be01710ea8ae7d8b56310cfffb3afac4d5fd",
-      "published_bytes": 13612,
-      "published_sha256": "2c1085148b58a2bedb0bbd686f8b649a846514d04cd0a61b56ee98a54b41ca04",
+      "published_bytes": 13684,
+      "published_sha256": "94874d586adbd142b0d5d22e95736b589f82b2ac22c5e1b2b6a870d31348f30f",
       "byte_identical_to_private_freeze": false
     },
     {
@@ -912,8 +912,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/SYL_AV_SYNTHESIS_06_RECONSTRUCTION_IMPLICATIONS.md",
       "private_freeze_bytes": 14376,
       "private_freeze_sha256": "36f16d0abbac84208b8e874d5a28497ec71a3e856078e672c549c61ce1a4e9a6",
-      "published_bytes": 14718,
-      "published_sha256": "274f4954d8349b3603eaab936305eb847587e0cc30d2b54357231d2f29ea9337",
+      "published_bytes": 15060,
+      "published_sha256": "904c2ebdb02bc3a0b7dc0a6829f30089ce9fb6ac6fb258d4a0aec854daac3571",
       "byte_identical_to_private_freeze": false
     },
     {

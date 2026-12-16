@@ -71,7 +71,7 @@ do_not_use_as_literary_evidence: true
 - **Static Immobility / Veiled Eyes as Psychological Coldness (`BOUNDED`):** `[PROD-CONV]` analysis confirms held wide cels (`06:13`, `18:47`, `21:38`), eye-veiling bangs, and static-mouth cutaways (`C330`) reflect TV-anime staging/resource economy alongside contemplative pacing.
 
 ### 2.6 Characterization Dimensions Newly Supported or Substantially Enriched
-- **Complete Sociolinguistic & Prosodic Profiles:** Deterministic dialect/register switching rules across all major and supporting cast (especially Mari's 3-part shoreline sandwich, Lara's 3 Mari-only Kansai convergences, Lara's SFP-stripped internal monologue, Grace's `小倉 唯`→`深見梨加` delayed handoff + single-cue `あたし`, and Umihebi's dual vassal/command register).
+- **Complete Sociolinguistic & Prosodic Profiles:** Deterministic dialect/register switching rules across all major and supporting cast (especially Mari's 3-part shoreline sandwich, Lara's 3 Mari-only Kansai convergences, Lara's E07 contemporary SFP-stripped internal monologue bounded against E01 Cue 228 `愛してしまったの`, Grace's `小倉 唯`→`深見梨加` delayed handoff + single-cue `あたし`, and Umihebi's dual vassal/command register).
 - **Somatic & Ordinary-Life Grounding:** Continuous tongue/cheek sutures, Mari's E02→E12 silver Latin cross pendant, Shigaraki tanuki, `チーズケーキの店 アンデケン` & broken-elevator moving chat, Makoto's dropped toothbrush, Yoshiya & Luka's `08:58` tears behind fire officers, and `12 fps` 3-blink grief regulation.
 
 ### 2.7 Questions Remaining Genuinely Unresolved Even After Full AV Inspection
