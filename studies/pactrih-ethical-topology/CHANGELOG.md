@@ -1,5 +1,11 @@
 # PACTRIH Study Changelog
 
+## 2026-12-16 — CSV v19 / Interactive Atlas v4
+
+- Publish Sakurakoji Kinako (Love Live! Superstar!! TV, S2E01–S3E12): P8 A7 C7 T5 R6 I2 H1.
+- Publish Yoneme Mei (Love Live! Superstar!! TV, S2E01–S3E12): P8 A7 C7 T4 R6 I2 H1.
+- Refit the PCA and Ward projection over 129 profiles. Among profiles already published, the cluster changes for 19 at k=8, 34 at k=10 and 13 at k=12. That is an effect of the larger cohort; no other score changes.
+
 ## 2026-12-16 — CSV v18 / Interactive Atlas v4
 
 - Publish Awa Subaru (Girls Band Cry TV, E01–E13): P8 A6 C7 T3 R6 I5 H2.
