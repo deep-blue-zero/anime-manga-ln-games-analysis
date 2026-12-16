@@ -22,7 +22,7 @@
   "summary_counts": {
     "deliverables_staged_excluding_manifest": 101,
     "total_staged_files_including_manifest": 102,
-    "total_published_deliverable_bytes": 5607787,
+    "total_published_deliverable_bytes": 5609891,
     "episodes_audited": 12,
     "canonical_claims_reconciled": 62,
     "claims_strengthened": 37,
@@ -921,8 +921,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/MASTER_AUDIT_INDEX.md",
       "private_freeze_bytes": 5456,
       "private_freeze_sha256": "f6c1e5634f018d3e7d9495d359f00923a3f1ab83b7ed96febcf580a5ebc54642",
-      "published_bytes": 5624,
-      "published_sha256": "084735b46831de1bbfa526bd6b04c7e298ea3bbd6b51671bff1a570ef198c396",
+      "published_bytes": 5717,
+      "published_sha256": "65c06430aea7f192eccd845c39522f0c776e7b6d995a833e58ad7ae5ece5ed5b",
       "byte_identical_to_private_freeze": false
     },
     {
@@ -939,8 +939,8 @@
       "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/STAGE_HANDOFF_PACKET.md",
       "private_freeze_bytes": 14443,
       "private_freeze_sha256": "d3b6959967844c06b7c543dc97fd988977223f837750192f445008b73e87920e",
-      "published_bytes": 14518,
-      "published_sha256": "f056bd22f8a3f6546b9305133a5139e4996a882a92c1c92308c3f386e0e75e34",
+      "published_bytes": 16529,
+      "published_sha256": "a8380254d9da92ae89ef96e61344543bf19da0390b217e875b8506618628f9eb",
       "byte_identical_to_private_freeze": false
     }
   ]

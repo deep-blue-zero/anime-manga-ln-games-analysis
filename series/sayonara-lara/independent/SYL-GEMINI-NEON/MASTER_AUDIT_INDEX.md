@@ -15,7 +15,7 @@ do_not_use_as_literary_evidence: true
 - **Primary source media (read-only):** `[external-primary-source-root]`
 - **Analytical repository:** `deep-blue-zero/anime-manga-ln-games-analysis` (basis commit `0b4946733f1fafdf009e85b3d6b41b48ed8df615`)
 - **Registered series root:** `series/sayonara-lara/`
-- **Authority status:** `active_provisional` (pending authorized review and repository reconciliation)
+- **Authority status:** `draft_noncurrent` in this published Git envelope (archived local workspace producer status: `active_provisional`; pending authorized review and repository reconciliation)
 - **Stage state:** `READY_FOR_HANDOFF` (All 12 Episode Audits `E01`–`E12`, 8 Longitudinal Ledgers, 3 Cumulative Checkpoints, 10 Provisional Synthesis Documents, Section 15.6 Editorial Check, and Sanitized Repository-Ready Handoff Package with SHA-256 Manifest COMPLETE; stopped at authorized E12 boundary)
 
 ## Directory Map
