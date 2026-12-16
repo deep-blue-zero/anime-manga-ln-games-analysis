@@ -1518,7 +1518,11 @@ S2E01 showed disclosure of acquired competence and a person-specific invitation,
 - **Model implication:** do not equate deferential markers with passivity or agreement.
 - **Confidence:** high locally.
 
-### LLS-BHV-REN-S2-001 — Institutional access problems trigger structural accommodation, but junior evidence can revise policy
+### LLS-BHV-REN-S2-007 — Institutional access problems trigger structural accommodation, but junior evidence can revise policy
+
+<a id="lls-bhv-ren-s2-001--institutional-access-problems-trigger-structural-accommodation-but-junior-evidence-can-revise-policy"></a>
+
+**Rule ID correction.** Earlier versions used `LLS-BHV-REN-S2-001` for both episodes. That ID now refers only to [S2E01 recruitment](#lls-bhv-ren-s2-001--ren-supports-recruiting-first-years-and-widening-participation-in-a-non-crisis-setting). Cite the S2E02 practice decision as `LLS-BHV-REN-S2-007`.
 
 - **Trigger:** no apparent further prospective entrant in the reported inquiry, alongside particular pupils' reluctance; Kinako has already joined.
 - **Perceived stakes:** rooting school-idol activity in Yuigaoka, carrying maternal purpose forward and the lone first-year's possible feeling of lag. A beginner may improve over time while the club-choice window closes sooner; Sumire's timing objection is a practical contribution, not a rejection of learning.

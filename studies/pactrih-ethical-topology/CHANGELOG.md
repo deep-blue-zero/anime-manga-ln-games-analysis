@@ -1,5 +1,11 @@
 # PACTRIH Study Changelog
 
+## 2026-12-16 — CSV v18 / Interactive Atlas v4
+
+- Publish Awa Subaru (Girls Band Cry TV, E01–E13): P8 A6 C7 T3 R6 I5 H2.
+- Publish Hazuki Ren (Love Live! Superstar!! TV, S1E01–S3E12): P8 A6 C8 T8 R8 I3 H2.
+- Refit the PCA and Ward projection over 127 profiles. Among profiles already published, the cluster changes for 0 at k=8, 0 at k=10 and 0 at k=12. That is an effect of the larger cohort; no other score changes.
+
 ## 2026-12-16 — CSV v17 / Interactive Atlas v4
 
 - Publish Kawaragi Momoka (Girls Band Cry TV, E01–E13): P8 A5 C7 T4 R7 I4 H2.

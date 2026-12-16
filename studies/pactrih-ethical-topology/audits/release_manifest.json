@@ -1,10 +1,10 @@
 {
   "schema": "pactrih/reviewed-successor/v1",
-  "dataset_version": "v17",
+  "dataset_version": "v18",
   "atlas_version": "v4",
-  "subject_count": 125,
+  "subject_count": 127,
   "unit_counts": {
-    "Character": 110,
+    "Character": 112,
     "Faction": 7,
     "Historical Agent": 8
   },
@@ -22,7 +22,7 @@
     "Moral Structure",
     "Unit"
   ],
-  "added_characters": 25,
+  "added_characters": 27,
   "preserved_prefix": {
     "rows": 100,
     "bytes": 12554,
@@ -31,7 +31,7 @@
   "historical_import_manifest": "audits/source_manifest.json",
   "generator": "scripts/build_atlas.py",
   "browser_acceptance": "audits/BROWSER_ACCEPTANCE.md",
-  "embedding_sha256": "b0d4026896665dad9360aa10cb5ea5d011a3cf6304a40007061b6cbdf0192fd6",
+  "embedding_sha256": "332ae7d13efd4deea24916bb2404f896405f4ba5edc2d08e08453ec35d9bc34e",
   "release_date": "2026-12-16",
   "v13_additions": {
     "rows": 17,
@@ -47,8 +47,8 @@
       "sha256": "eae67519f4acce5a2ea02180fafb5399b7f60a4ff3abcb86a7c46dc946e1c88b"
     },
     "CHANGELOG.md": {
-      "bytes": 4832,
-      "sha256": "9c08aedc02c976610deb62026dc70dd5b9a9dd90fd8727c066de934e50250aa6"
+      "bytes": 5257,
+      "sha256": "9839db0f87a288bd3ecd3b461794a9885c0f9772da53cbec00e8c2604217a3ce"
     },
     "README.md": {
       "bytes": 8569,
@@ -71,8 +71,8 @@
       "sha256": "f43a497435fe64ed9ba138f6fd53e1224f7d872c349547cd74f2dda3d143d4dd"
     },
     "audits/BROWSER_ACCEPTANCE.md": {
-      "bytes": 2886,
-      "sha256": "0c2ada73f1b818392216f6536f3f945ce08141f4433d5a3a77c5ea73733d54e6"
+      "bytes": 2884,
+      "sha256": "078f8c907b18f80c2350e43cacbee813f593f505534495a71b4d60fa39e6964f"
     },
     "audits/CROSS_REVIEW.md": {
       "bytes": 52572,
@@ -99,8 +99,8 @@
       "sha256": "e86c555036830982b3701a2de7e90bdcb09d48d285de9735b6ccd1902eb8c205"
     },
     "audits/projection_metadata.json": {
-      "bytes": 24107,
-      "sha256": "99c84bb5948625314d5f87cebccd2a2e833d82c4c2fabb05feb3c32b11db2a00"
+      "bytes": 24505,
+      "sha256": "65b2c92571d9fd27ad4e171cd38f1831e5503b9daa1fcc21078f64b9031dbdf9"
     },
     "audits/source_manifest.json": {
       "bytes": 3349,
@@ -115,16 +115,16 @@
       "sha256": "f408ee7eb38a4b4660963b4bf762a46f3c6ea5b08c2318cd454aab85a3b5e7f7"
     },
     "data/pactrih_scores.csv": {
-      "bytes": 16273,
-      "sha256": "38cb6a30e2ea2dc1dce161d823d1fdcb320aa1ab037d3279af01688db4f8bb87"
+      "bytes": 16693,
+      "sha256": "ad50115034c0df05087f60f64622574bc65b397bd87b798268d6fb8fa4793a06"
     },
     "interactive/README.md": {
       "bytes": 1250,
       "sha256": "fcf99c52bc2cb20e6a48b9e1265b75126bae1fa33a9b10b31e0c6203b6556e13"
     },
     "interactive/atlas.html": {
-      "bytes": 38806,
-      "sha256": "8e00a5049af58fc0df7a5a9d951bc2ddb5a47aef7ca6631cbb50f55c35a2bc85"
+      "bytes": 39249,
+      "sha256": "6be7d764a1e53a7d4fc7ccf3c41c39a82f0fa73fb66c8c26ab0caff8f50dd4bc"
     },
     "methodology/README.md": {
       "bytes": 828,
@@ -172,7 +172,7 @@
     },
     "scripts/validate_scores.py": {
       "bytes": 13293,
-      "sha256": "9f9c78ba2bd5b5b522ed3454f3f78e3dd8840b39c85d5f3bc928d73cf355e401"
+      "sha256": "243dd9ff9c72ff788336ca963f469dae0f1f2599d5c99c32ac2459c2b06a09c4"
     }
   }
 }
