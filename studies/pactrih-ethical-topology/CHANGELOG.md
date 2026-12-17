@@ -1,5 +1,10 @@
 # PACTRIH Study Changelog
 
+## 2026-12-17 — CSV v20 / Interactive Atlas v4
+
+- Publish Onitsuka Tomari (Love Live! Superstar!! TV, S3E01–S3E12): P8 A7 C7 T3 R6 I3 H2.
+- Refit the PCA and Ward projection over 130 profiles. Among profiles already published, the cluster changes for 0 at k=8, 0 at k=10 and 0 at k=12. That is an effect of the larger cohort; no other score changes.
+
 ## 2026-12-16 — CSV v19 / Interactive Atlas v4
 
 - Publish Sakurakoji Kinako (Love Live! Superstar!! TV, S2E01–S3E12): P8 A7 C7 T5 R6 I2 H1.
