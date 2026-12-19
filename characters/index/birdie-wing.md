@@ -262,9 +262,12 @@ Reviewed analysis subjects in the `birdie-wing` namespace of the [Character Anal
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `bw-ledger-episodes`: ANIME EPISODE S01E10, S01E13, S02E01; continuity `birdie-wing-television-anime`
   - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her eleven episodes: speaking in BW-E10, BW-E12–BW-E15, BW-E20 and BW-E24, and silent cutaways in BW-E16, BW-E19, BW-E23 and BW-E25; BW-E11 cites her verbally. The monograph records her absent from BW-E01–BW-E09, BW-E17–BW-E18 and BW-E21–BW-E22. Her last active play is BW-E14. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
 - Reviewed current evidence:
   - [`character-monograph` — Kaoruko Iijima: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_KAORUKO_IIJIMA_CHARACTER_MONOGRAPH.md)
+  - [`directed-relationship-ledger` — Birdie Wing character and relationship ledger: directed relationship entries involving Kaoruko Iijima](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#directed-relationship-state)
+  - [`person-level-state-ledger` — Birdie Wing character and relationship ledger: Kaoruko Iijima's person-level state rows (BW-E10, BW-E12–BW-E15, BW-E19–BW-E20, BW-E24–BW-E25)](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#person-level-state)
 
 <a id="kazuhiko-hodaka"></a>
 
