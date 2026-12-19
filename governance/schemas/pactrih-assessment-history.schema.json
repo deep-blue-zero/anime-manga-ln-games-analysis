@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/governance/schemas/pactrih-assessment-history.schema.json",
   "title": "PACTRIH assessment history record",
-  "description": "Append-only assessment, evidence-review, transition and baseline-binding records. The canonical CSV remains the sole numerical publication authority; a vector here is an evaluator's candidate until a REVIEWED transition and a separate release admit it.",
+  "description": "Append-only assessment, evidence-review, transition and baseline-binding records. The CSV and its inherited successor history publish the current scores. A proposed assessment requires a REVIEWED transition and an owner-merged release.",
   "oneOf": [
     {
       "$ref": "#/$defs/BASELINE"

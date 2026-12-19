@@ -36,10 +36,18 @@ To decline, do not merge. Close the PR and say why, or ask for the assessment to
 On the study branch, in the PR that adds the assessment:
 
 1. Append the assessment, then a `REVIEWED` transition with the control file as its decision record.
-2. Follow the reviewed update procedure in the study's `scripts/README.md`. It adds the rows, rebuilds the atlas and updates the pins, manifest and changelog. Leave every published row unchanged.
+2. Follow the reviewed update procedure in the study's `scripts/README.md`. It publishes new rows or reviewed corrections, rebuilds the atlas and updates the pins, manifest and changelog.
 3. Describe PCA and cluster changes as effects of the new cohort, not as ethical change.
 4. Check the atlas in a real browser and record exactly what was tested. Headless Chromium through Playwright counts, if someone looks at the screenshots. jsdom does not.
 5. Run `check-delta --mode release`, `validate`, the study commands and the author preflight.
+
+### Correct an inherited v12 character
+
+1. Look up the identity in `maintenance/baseline_profiles.jsonl`. Use the last published assessment for that baseline in `data/inherited_successors.json`, or the baseline ID for a first correction. Stop and report an unresolved identity. A different period or continuity needs its own profile.
+2. Append the material `EVIDENCE_REVIEW` and the transition to `REASSESSMENT_REQUIRED` citing it, unless already recorded. This can stand alone. The published score stays in force.
+3. Follow [protocol §6](../../studies/pactrih-ethical-topology/methodology/ELIGIBILITY_AND_ASSESSMENT_PROTOCOL.md#6-correcting-an-inherited-row) for the fresh screening and two independent judgments. If eligible, append the reconciled assessment, its `REVIEWED` transition and the predecessor's `SUPERSEDED` transition citing the new assessment, in that order.
+4. Run `python studies/pactrih-ethical-topology/scripts/publish_release.py --date YYYY-MM-DD --type "Name=Description"` with the exact CSV name. Check that the v12 prefix and previous corrections stayed intact. Compare the latest seven scores with the review and open the character's atlas history. Repeat for an unchanged vector too.
+5. Complete the release checks above, including browser evidence and `publish_release.py --refresh`. Show the previous and proposed vectors in the owner review.
 
 ## Recover
 
@@ -62,7 +70,7 @@ Roll forward; never rewrite history.
 2. Prepare a corrected assessment that supersedes it, with its release.
 3. Merge that PR. The old vector stays in the ledger and Git history.
 
-If the atlas itself is broken, regenerate it from the last good CSV in a new release.
+If the atlas itself is broken, regenerate it from the last accepted CSV and its matching successor history in a new release.
 
 ## Change how it works
 
