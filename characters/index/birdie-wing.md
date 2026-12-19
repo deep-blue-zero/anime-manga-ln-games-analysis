@@ -24,9 +24,12 @@ Reviewed analysis subjects in the `birdie-wing` namespace of the [Character Anal
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `bw-ledger-s02e07-s02e10`: ANIME EPISODE S02E07–S02E10 (inclusive); continuity `birdie-wing-television-anime`
   - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her six Season 2 episodes: BW-E15, BW-E18 (flashback only), BW-E20, BW-E21, BW-E22 and BW-E23. The monograph records no live appearance in BW-E01–BW-E14, BW-E16–BW-E17, BW-E19 or BW-E24–BW-E25 (BW-E25 shows only archival recap). Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
 - Reviewed current evidence:
   - [`character-monograph` — Aisha Kanbatta: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_AISHA_KANBATTA_CHARACTER_MONOGRAPH.md)
+  - [`directed-relationship-ledger` — Birdie Wing character and relationship ledger: directed relationship entries involving Aisha Kanbatta](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#directed-relationship-state)
+  - [`person-level-state-ledger` — Birdie Wing character and relationship ledger: Aisha Kanbatta's person-level state rows (BW-E15, BW-E18, BW-E20–BW-E23)](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#person-level-state)
 
 <a id="akihiro-date"></a>
 
@@ -619,6 +622,9 @@ Reviewed analysis subjects in the `birdie-wing` namespace of the [Character Anal
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `bw-ledger-episodes`: ANIME EPISODE S01E04, S01E06, S01E07, S01E08, S02E04, S02E05, S02E08, S02E09, S02E12; continuity `birdie-wing-television-anime`
   - `bw-monograph`: ANIME EPISODE: Dedicated monograph across her ten speaking episodes, BW-E04, BW-E06–BW-E08, BW-E17–BW-E19, BW-E21–BW-E22 and BW-E25, a silent memory in BW-E09 and an uncredited cameo in BW-E24. The monograph records her absent from BW-E01–BW-E03, BW-E05, BW-E10–BW-E16, BW-E20, BW-E23 and the BW-E25 epilogue. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
 - Reviewed current evidence:
   - [`character-monograph` — Vipère: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_VIPERE_CHARACTER_MONOGRAPH.md)
+  - [`directed-relationship-ledger` — Birdie Wing character and relationship ledger: directed relationship entries involving Vipère](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#directed-relationship-state)
+  - [`person-level-state-ledger` — Birdie Wing character and relationship ledger: Vipère's person-level state rows (BW-E04, BW-E06–BW-E08, BW-E17–BW-E19, BW-E21–BW-E22, BW-E24–BW-E25)](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#person-level-state)
