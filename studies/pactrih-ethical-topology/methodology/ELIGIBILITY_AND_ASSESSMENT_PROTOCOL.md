@@ -42,7 +42,7 @@ operational state. Its ID is `<analysis_subject_id>~<profile-slug>`.
 
 The screener reads current repository analysis at one exact `main` commit and
 records findings in words. **Screening never proposes, hints at or ranks a
-score.** The screener does not open the CSV, the atlas or the dossiers.
+score.** Withhold the CSV, inherited successor history, atlas and dossiers.
 
 ### Gates
 
@@ -293,7 +293,7 @@ when the earlier reading was wrong about its own period.
 | From | To | Requires |
 | --- | --- | --- |
 | — | `CANDIDATE` | Eligible screening and a complete independent assessment |
-| `CANDIDATE` | `REVIEWED` | `ROUTINE` phase and the release that adds the row, in the same PR. The owner's merge is the decision |
+| `CANDIDATE` | `REVIEWED` | `ROUTINE` phase and the release that publishes the assessment, in the same PR. The owner's merge is the decision |
 | `CANDIDATE`, `REVIEWED`, `INHERITED` | `REASSESSMENT_REQUIRED` | An evidence review that found the change material |
 | `CANDIDATE` | `WITHDRAWN` | A stated reason |
 | Any live state | `SUPERSEDED` | A successor that is already `REVIEWED` |
@@ -303,17 +303,27 @@ never displaces an accepted score.
 
 ## 6. Correcting an inherited row
 
-The first 100 CSV rows are preserved byte-for-byte and several checks depend on
-that. A correction cannot be made by editing a row and updating the hash.
+Keep the v12 prefix and its import pins unchanged. The
+[successor history](../data/inherited_successors.json) records each accepted
+review of an inherited character. To reassess the same profile, follow these steps.
 
-The proposed route, which **is not implemented and needs its own review**:
-
-1. Keep the v12 prefix and its pins unchanged.
-2. Add a successor overlay that maps an inherited name to one `REVIEWED`
-   assessment.
-3. Generate the atlas from the CSV plus the overlay, and show both values.
-4. Extend the validator to require the overlay to cite the assessment and its
-   accepted predecessor, with a test that the prefix is unchanged.
-
-Until then, a reviewed need to change an inherited score is recorded as
-`REASSESSMENT_REQUIRED` and reported to the owner.
+1. Identify the bound character in the baseline ledger. Keep its profile ID,
+   subject ID and exact CSV name. Report an unbound identity for separate
+   resolution. The original identity link establishes no source boundary.
+   State the period and continuity the new evidence supports.
+2. Apply §4 to the latest published assessment, or the baseline for a first
+   correction. Cite the material review in a transition to
+   `REASSESSMENT_REQUIRED`. The last published scores remain in effect.
+3. Screen afresh under the current method after the flag. Supersede any prior
+   screening of this profile and explain differences from other profiles of
+   the subject. A deferral leaves the flag open. For an eligible screening,
+   follow §3, preserving both independent vectors and the reconciliation.
+4. Append an assessment that names that exact predecessor in `supersedes`.
+   Use `EVIDENCE_UPDATE` for a changed evidence basis or
+   `ANALYTICAL_CORRECTION` for an error about the same period. Transition the
+   candidate to `REVIEWED`, then its predecessor to `SUPERSEDED` citing the new
+   assessment ID. Never skip an intervening publication.
+5. Include the [generated release](../scripts/README.md#reviewed-update-procedure)
+   in that PR, even if all seven scores stayed the same. The owner's merge
+   publishes the successor. The atlas displays the history and uses only the
+   latest review for comparisons, PCA and clustering.

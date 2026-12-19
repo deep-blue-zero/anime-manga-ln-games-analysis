@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Turn REVIEWED assessments into the next CSV/atlas release.
 
-The scores come only from the assessment ledgers. The script adds or replaces
-their rows, rebuilds the atlas, then updates the counts, pins, manifest and
-changelog together. It stops if any other row would change. It decides nothing:
-the owner's merge is what accepts and publishes a score. See README.md.
+The scores come only from the assessment ledgers. The script appends inherited
+successors or updates scoped rows, rebuilds the atlas, then updates the counts,
+pins, manifest and changelog together. The owner's merge accepts and publishes
+the scores. See README.md.
 """
 
 from __future__ import annotations
@@ -27,15 +27,48 @@ VALIDATOR_FILE, MANIFEST_FILE = "scripts/validate_scores.py", "audits/release_ma
 check = validator.check
 
 
-def reviewed_assessments(root: Path) -> list[dict]:
-    """Assessments whose last recorded state is REVIEWED, each with the row name it replaces."""
-    files = [root / "maintenance/baseline_profiles.jsonl", *sorted((root / "maintenance/assessments").rglob("*.jsonl"))]
-    records = [json.loads(line) for path in files for line in path.read_text(encoding="utf-8").splitlines() if line]
+def publication_reviews(records: list[dict]) -> tuple[list[dict], list[dict]]:
+    """Split current reviews by publication destination, including repeat corrections."""
     states = {record["target_id"]: record["to"] for record in records if record["record_type"] == "TRANSITION"}
     names = {record.get("assessment_id") or record.get("baseline_id"): record["csv_character"]
              for record in records if record["record_type"] in {"ASSESSMENT", "BASELINE"}}
-    return [{**record, "replaces": names.get(record["supersedes"])} for record in records
-            if record["record_type"] == "ASSESSMENT" and states.get(record["assessment_id"]) == "REVIEWED"]
+    inherited = {review["assessment_id"]: key for key, chain in validator.successors.reviewed_chains(records).items()
+                 for review in chain[1:]}
+    scoped, corrections = [], []
+    for record in records:
+        if record["record_type"] != "ASSESSMENT" or states.get(record["assessment_id"]) != "REVIEWED":
+            continue
+        if record["assessment_id"] in inherited:
+            corrections.append({**record, "baseline_id": inherited[record["assessment_id"]]})
+        else:
+            scoped.append({**record, "replaces": names.get(record["supersedes"])})
+    return scoped, corrections
+
+
+def reviewed_assessments(root: Path) -> list[dict]:
+    """Return the current reviews eligible for direct CSV publication."""
+    return publication_reviews(validator.publication_records(root))[0]
+
+
+def description(name: str, types: dict[str, str]) -> str:
+    value = types.get(name, "")
+    check(bool(value.strip()) and value.splitlines() == [value], f'Give a one-line description with --type "{name}=..."')
+    return value.strip()
+
+
+def inherited_additions(entries: list[dict], assessments: list[dict], types: dict[str, str]) -> list[dict]:
+    """A new review is a publication even if its seven scores are unchanged."""
+    published_ids = {entry["assessment_id"] for entry in entries}
+    additions = []
+    for record in assessments:
+        if record["assessment_id"] in published_ids:
+            continue
+        name = record["csv_character"]
+        additions.append({"baseline_id": record["baseline_id"], "predecessor_id": record["supersedes"],
+                          "assessment_id": record["assessment_id"], "csv_character": name,
+                          "scores": {axis: record["axes"][axis]["score"] for axis in validator.AXES},
+                          "description": description(name, types)})
+    return additions
 
 
 def csv_line(row: dict[str, str]) -> bytes:
@@ -56,9 +89,8 @@ def released_csv(data: bytes, assessments: list[dict], types: dict[str, str]) ->
         scores = {axis: record["axes"][axis]["score"] for axis in validator.AXES}
         if name in position and all(int(rows[position[name] - 1][axis]) == scores[axis] for axis in scores):
             continue
-        check(bool(types.get(name, "").strip()), f"Give a one-line description: --type \"{name}=...\"")
         line = csv_line({"Character": name, **{axis: str(value) for axis, value in scores.items()},
-                         "Type": types[name].strip(), "Humane Regard": f"{(scores['P'] + scores['A']) / 2:.1f}",
+                         "Type": description(name, types), "Humane Regard": f"{(scores['P'] + scores['A']) / 2:.1f}",
                          "Moral Structure": f"{(scores['C'] + scores['T']) / 2:.1f}", "Unit": "Character"})
         target = position.get(record["replaces"])
         if target is None:
@@ -98,6 +130,7 @@ def refresh_manifest(root: Path, **changes: object) -> None:
     path = root / MANIFEST_FILE
     manifest = json.loads(path.read_text(encoding="utf-8"))
     manifest.update(changes)
+    manifest["artifacts"].setdefault(validator.successors.OVERLAY_PATH, {})
     for name, pin in manifest["artifacts"].items():
         data = (root / name).read_bytes()
         pin.update(bytes=len(data), sha256=validator.sha256(data))
@@ -111,16 +144,28 @@ def clusters(root: Path) -> dict[str, tuple]:
 
 def publish(root: Path, types: dict[str, str], date: str) -> list[dict]:
     before, old_clusters = (root / CSV_FILE).read_bytes(), clusters(root)
-    data, published = released_csv(before, reviewed_assessments(root), types)
-    if not published:
-        return []
+    overlay = root / validator.successors.OVERLAY_PATH
+    entries = validator.successors.decode(overlay.read_bytes())
+    records = validator.publication_records(root)
+    scoped, corrections = publication_reviews(records)
+    additions = inherited_additions(entries, corrections, types)
+    inherited_names = {item["csv_character"] for item in additions}
+    data, published = released_csv(before, scoped, {k: v for k, v in types.items() if k not in inherited_names})
+    published.extend({"name": item["csv_character"], "scores": item["scores"]} for item in additions)
     validator.baseline_prefix(data)
     rows = validator.load_csv(data, expected_count=None, expected_counts=None)
+    entries.extend(additions)
+    rows = validator.successors.effective_rows(rows, entries, records)
+    if not published:
+        return []
     tally = Counter(row["Unit"] for row in rows)
     counts = {unit: tally[unit] for unit in validator.COUNTS}
     version = f"v{int(validator.DATASET_VERSION[1:]) + 1}"
     source = (root / VALIDATOR_FILE).read_text(encoding="utf-8")
-    (root / CSV_FILE).write_bytes(data)
+    if additions:
+        overlay.write_bytes(validator.successors.encode(entries))
+    if data != before:
+        (root / CSV_FILE).write_bytes(data)
     write(root / VALIDATOR_FILE, set_constants(source, version, counts))
     validator.DATASET_VERSION = version
     html, metadata = build_atlas.build(root)
@@ -131,12 +176,14 @@ def publish(root: Path, types: dict[str, str], date: str) -> list[dict]:
     new_clusters = clusters(root)
     moved = [sum(new_clusters[name][k] != old[k] for name, old in old_clusters.items() if name in new_clusters)
              for k in range(3)]
-    entry = [f"## {date} — CSV {version} / Interactive Atlas v4", ""]
-    entry += [f"- Publish {item['name']}: " + " ".join(f"{axis}{score}" for axis, score in item["scores"].items()) + "."
+    label = "Dataset" if additions else "CSV"
+    entry = [f"## {date} — {label} {version} / Interactive Atlas {validator.ATLAS_VERSION}", ""]
+    entry += [f"- Publish {item['name']} with " + " ".join(f"{axis}{score}" for axis, score in item["scores"].items()) + "."
               for item in published]
+    entry += [f"- `{item['assessment_id']}` supersedes `{item['predecessor_id']}`. The v12 row is preserved."
+              for item in additions]
     entry += [f"- Refit the PCA and Ward projection over {len(rows)} profiles. Among profiles already published, the "
-              f"cluster changes for {moved[0]} at k=8, {moved[1]} at k=10 and {moved[2]} at k=12. "
-              "That is an effect of the larger cohort; no other score changes.", "", ""]
+              f"cluster changes for {moved[0]} at k=8, {moved[1]} at k=10 and {moved[2]} at k=12.", "", ""]
     changelog = (root / "CHANGELOG.md").read_text(encoding="utf-8")
     first = re.search(r"^## \d{4}-", changelog, re.M)
     check(first is not None, "CHANGELOG.md has no dated release")
