@@ -27,6 +27,7 @@ from pathlib import Path
 from typing import Any, Iterable, Mapping, MutableMapping, Sequence
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import pactrih_successors as successors  # noqa: E402
 from character_index_core import (  # noqa: E402
     FULL_COMMIT_RE,
     UNICODE_VERSION,
@@ -64,6 +65,7 @@ CHECKPOINT_PATH = MAINTENANCE + "checkpoint.json"
 ANCHOR_BANK_PATH = MAINTENANCE + "calibration/anchor_bank.json"
 EXERCISES_PATH = MAINTENANCE + "calibration/exercises.jsonl"
 CSV_PATH = STUDY_ROOT + "data/pactrih_scores.csv"
+OVERLAY_PATH = STUDY_ROOT + successors.OVERLAY_PATH
 PROTOCOL_PATH = STUDY_ROOT + "methodology/ELIGIBILITY_AND_ASSESSMENT_PROTOCOL.md"
 METHOD_RE = re.compile(r"^Method version: `([A-Za-z0-9][A-Za-z0-9.-]*)`", re.MULTILINE)
 RELEASE_MANIFEST_PATH = STUDY_ROOT + "audits/release_manifest.json"
@@ -361,6 +363,16 @@ def load_schemas(read: Mapping[str, bytes] | Any) -> dict[str, dict[str, Any]]:
 
 def load_scores(data: bytes) -> dict[str, dict[str, str]]:
     rows = list(csv.DictReader(io.StringIO(data.decode("utf-8", "strict"), newline=""), strict=True))
+    scores = {row["Character"]: row for row in rows}
+    check(len(rows) == len(scores), f"{CSV_PATH}: duplicate Character")
+    return scores
+
+
+def effective_scores(scores: Mapping[str, dict[str, str]], overlay: list[dict[str, Any]],
+                     ledgers: Ledgers) -> dict[str, dict[str, str]]:
+    """Resolve one published row per name, retaining the CSV's order."""
+
+    rows = successors.effective_rows(list(scores.values()), overlay, [record for _, _, record in ledgers.rows])
     return {row["Character"]: row for row in rows}
 
 
@@ -473,6 +485,8 @@ def assessment_errors(record: Mapping[str, Any], screening: Mapping[str, Any] | 
                           "an ineligible profile must not be scored")
         if screening["profile_id"] != record["profile_id"]:
             errors.append(f"{label}: profile differs from its screening")
+        if screening["methodology_version"] != record["methodology_version"]:
+            errors.append(f"{label}: method differs from its screening")
         screened = {(item["repository_path"], item["artifact_sha256"]) for item in screening["evidence"]}
         extra = [item["repository_path"] for item in record["evidence"]
                  if (item["repository_path"], item["artifact_sha256"]) not in screened]
@@ -515,6 +529,8 @@ def sequence_errors(ledgers: Ledgers, policy: Mapping[str, Any]) -> list[str]:
     # Assessment partitions are read in append order after the records they cite.
     rows = sorted(ledgers.rows, key=lambda row: order.get(row[2]["record_type"], 3))
     screened: dict[str, str] = {}
+    used_screenings: set[str] = set()
+    flagged_on: dict[str, str] = {}
     names: dict[str, str] = {}
     for path, line, record in rows:
         kind = record["record_type"]
@@ -535,8 +551,9 @@ def sequence_errors(ledgers: Ledgers, policy: Mapping[str, Any]) -> list[str]:
                               f"({screened.get(profile)}), not {previous}")
             siblings = {key for key, item in records.items()
                         if item.get("analysis_subject_id") == record["analysis_subject_id"]
+                        and item.get("profile_id") != profile
                         and (item["record_type"] == "BASELINE" or item["record_type"] == "SCREENING"
-                             and screened.get(item["profile_id"]) == key and item["profile_id"] != profile)}
+                             and screened.get(item["profile_id"]) == key)}
             named = {item["record_id"] for item in record["distinct_from"]}
             if siblings != named:
                 errors.append(f"{label}: distinct_from must explain every existing profile of this subject; "
@@ -551,9 +568,19 @@ def sequence_errors(ledgers: Ledgers, policy: Mapping[str, Any]) -> list[str]:
             if live:
                 errors.append(f"{label}: duplicate assessment of {profile}; live: {live}")
             target = record["supersedes"]
+            if (target is None) != (record["relation"] == "INITIAL"):
+                errors.append(f"{label}: INITIAL requires no predecessor and a correction requires one")
             if target is not None and states.get(target) != "REASSESSMENT_REQUIRED":
                 errors.append(f"{label}: supersedes {target}, which is {states.get(target)} "
                               "rather than REASSESSMENT_REQUIRED")
+            elif target is not None:
+                for key in ("analysis_subject_id", "profile_id", "csv_character"):
+                    if record[key] != records[target][key]:
+                        errors.append(f"{label}: {key} differs from predecessor {target}")
+                if screening and (record["screening_id"] in used_screenings
+                                  or not flagged_on[target] <= screening["assessed_on"] <= record["assessed_on"]):
+                    errors.append(f"{label}: requires a fresh screening after {target} was flagged for reassessment")
+            used_screenings.add(record["screening_id"])
             owner = names.get(record["csv_character"])
             if owner is not None and owner != target and states.get(owner) in LIVE_STATES:
                 errors.append(f"{label}: {record['csv_character']!r} already names {owner}")
@@ -575,12 +602,16 @@ def sequence_errors(ledgers: Ledgers, policy: Mapping[str, Any]) -> list[str]:
                 errors.append(f"{label}: the evidence review has no independent critic")
         elif kind == "TRANSITION":
             target, before, after = record["target_id"], record["from"], record["to"]
+            if target in records and records[target]["analysis_subject_id"] != record["analysis_subject_id"]:
+                errors.append(f"{label}: transition belongs to a different subject than {target}")
             if states.get(target) != before:
                 errors.append(f"{label}: {target} is {states.get(target)}, not {before}")
             elif after not in TRANSITIONS[before]:
                 errors.append(f"{label}: {before} -> {after} is not a lifecycle transition")
             else:
                 states[target] = after
+                if after == "REASSESSMENT_REQUIRED":
+                    flagged_on[target] = record["recorded_on"]
             cited = [records.get(ref) for ref in record["cites"]]
             if None in cited:
                 errors.append(f"{label}: cites an unrecorded or later record")
@@ -593,8 +624,7 @@ def sequence_errors(ledgers: Ledgers, policy: Mapping[str, Any]) -> list[str]:
                 if record["decision_record"] != POLICY_PATH:
                     errors.append(f"{label}: REVIEWED must cite {POLICY_PATH} as its decision record")
             if after == "REASSESSMENT_REQUIRED" and not any(
-                item["record_type"] == "CALIBRATION" and item["disposition"] == "EVIDENCE_REVIEW_OPENED"
-                or item["record_type"] == "EVIDENCE_REVIEW" and item["conclusion"] == "REASSESSMENT_REQUIRED"
+                item["record_type"] == "EVIDENCE_REVIEW" and item["conclusion"] == "REASSESSMENT_REQUIRED"
                 and item["target_id"] == target for item in cited
             ):
                 errors.append(f"{label}: REASSESSMENT_REQUIRED must cite the review that found the change material")
@@ -679,6 +709,45 @@ def delta_errors(changed: Iterable[str], mode: str) -> list[str]:
 # Repository audit entry point
 
 
+def published_overlay(snapshot: GitSnapshot, previous: GitSnapshot | None,
+                      added: Sequence[Mapping[str, Any]]) -> list[dict[str, Any]]:
+    """Check the release receipt and the immutable prefix of published corrections."""
+
+    def manifest(tree: GitSnapshot) -> dict[str, Any]:
+        entry = tree.get(RELEASE_MANIFEST_PATH)
+        check(entry is not None, f"missing canonical release: {RELEASE_MANIFEST_PATH}")
+        document = decode_json(entry.data, RELEASE_MANIFEST_PATH)
+        check(isinstance(document, dict) and isinstance(document.get("artifacts"), dict)
+              and re.fullmatch(r"v[1-9][0-9]*", str(document.get("dataset_version"))) is not None,
+              f"invalid release manifest: {RELEASE_MANIFEST_PATH}")
+        return document
+
+    entry = snapshot.get(OVERLAY_PATH)
+    check(entry is not None, f"missing successor history: {OVERLAY_PATH}")
+    overlay = successors.decode(entry.data)
+    receipt = manifest(snapshot)
+    fingerprint = {"bytes": len(entry.data), "sha256": hashlib.sha256(entry.data).hexdigest()}
+    check(receipt["artifacts"].get(successors.OVERLAY_PATH) == fingerprint,
+          f"{RELEASE_MANIFEST_PATH}: fingerprint mismatch for {OVERLAY_PATH}")
+    if previous is None:
+        return overlay
+    # The governance change introducing the file has no earlier overlay.
+    prior = previous.get(OVERLAY_PATH)
+    old = successors.decode(prior.data) if prior else []
+    check(overlay[:len(old)] == old, f"{OVERLAY_PATH}: published successors are append-only")
+    new = overlay[len(old):]
+    if new:
+        check(int(receipt["dataset_version"][1:]) > int(manifest(previous)["dataset_version"][1:]),
+              f"{OVERLAY_PATH}: publishing a successor requires a new dataset version")
+        transitions = {(record["target_id"], record["to"]) for record in added
+                       if record["record_type"] == "TRANSITION"}
+        for item in new:
+            check((item["assessment_id"], "REVIEWED") in transitions
+                  and (item["predecessor_id"], "SUPERSEDED") in transitions,
+                  f"{item['assessment_id']}: publish both lifecycle transitions with the successor")
+    return overlay
+
+
 def validate_pactrih_domain(
     root: Path,
     snapshot: GitSnapshot,
@@ -696,10 +765,13 @@ def validate_pactrih_domain(
         return [str(exc)]
     if policy and policy["operating_phase"] == "ROUTINE" and snapshot.get(policy["pilot_acceptance_record"]) is None:
         return [f"{POLICY_PATH}: pilot acceptance record is absent: {policy['pilot_acceptance_record']}"]
+    previous = None
     published: dict[str, bytes] = {}
     if base is not None:
         try:
-            published = snapshot_bytes(GitSnapshot.from_commit(root, base, paths=(), prefixes=(MAINTENANCE,)))
+            previous = GitSnapshot.from_commit(root, base, paths=(CSV_PATH, OVERLAY_PATH, RELEASE_MANIFEST_PATH),
+                                               prefixes=(MAINTENANCE,))
+            published = snapshot_bytes(previous)
         except DomainError as exc:
             return [f"unable to read published PACTRIH history at {base}: {exc}"]
     errors = [
@@ -735,30 +807,42 @@ def validate_pactrih_domain(
     if failures:
         return errors + failures
     errors.extend(sequence_errors(ledgers, policy))
+    old_counts = {path: len(decode_jsonl_with_lines(data, path)) for path, data in published.items() if is_ledger(path)}
+    added = [record for path, _line, record in _new_rows(ledgers, old_counts)]
     scores_entry = snapshot.get(CSV_PATH)
     if scores_entry is None:
         errors.append(f"missing canonical dataset: {CSV_PATH}")
     else:
-        scores = load_scores(scores_entry.data)
-        errors.extend(admission_errors(ledgers, scores))
-        errors.extend(anchor_bank_errors(entries.get(ANCHOR_BANK_PATH), scores, ledgers))
+        try:
+            scores = load_scores(scores_entry.data)
+            before = previous.get(CSV_PATH) if previous else None
+            if before:
+                errors.extend(published_row_errors(ledgers, added, load_scores(before.data), scores))
+            successors.check_prefix(scores_entry.data)
+            # Historical anchor patterns describe the frozen CSV configurations.
+            errors.extend(anchor_bank_errors(entries.get(ANCHOR_BANK_PATH), scores, ledgers))
+            overlay = published_overlay(snapshot, previous, added)
+            errors.extend(admission_errors(ledgers, effective_scores(scores, overlay, ledgers)))
+        except (ValueError, KeyError, csv.Error) as exc:
+            errors.append(f"invalid PACTRIH publication: {exc}")
     errors.extend(checkpoint_errors(root, entries.get(CHECKPOINT_PATH), base))
-    old_counts = {path: len(decode_jsonl_with_lines(data, path)) for path, data in published.items() if is_ledger(path)}
-    added = [record for path, _line, record in _new_rows(ledgers, old_counts)]
     errors.extend(basis_errors(root, ledgers, added, base))
     protocol = snapshot.get(PROTOCOL_PATH)
-    errors.extend(method_errors(ledgers, added, protocol.data if protocol else None))
+    judgments = added
+    if base is None:
+        # A snapshot replay sees every assessment as new. An already published
+        # assessment that was later reopened belongs to its own screening, even
+        # while the next screening is pending. With a base, check every addition.
+        reopened = {event["target_id"] for event in ledgers.of("TRANSITION")
+                    if event["from"] == "REVIEWED" and event["to"] == "REASSESSMENT_REQUIRED"}
+        judgments = [record for record in added if record.get("assessment_id") not in reopened]
+    errors.extend(method_errors(ledgers, judgments, protocol.data if protocol else None))
     if changed is not None and any(record["record_type"] == "TRANSITION" and record["to"] == "REVIEWED"
                                    for record in added) and RELEASE_MANIFEST_PATH not in changed:
         errors.append("a REVIEWED transition must arrive with the canonical release that admits it "
                       f"({RELEASE_MANIFEST_PATH} is unchanged)")
     if policy["operating_phase"] == "ROUTINE":
         errors.extend(unpublished_errors(ledgers, added))
-    if base is not None and scores_entry is not None:
-        before = GitSnapshot.from_commit(root, base, paths=(CSV_PATH,), prefixes=()).get(CSV_PATH)
-        if before is not None:
-            errors.extend(published_row_errors(
-                ledgers, added, load_scores(before.data), load_scores(scores_entry.data)))
     return errors
 
 
@@ -1372,11 +1456,18 @@ def main(argv: Sequence[str] | None = None) -> int:
     elif args.command == "append":
         print(append_record(root, decode_json(args.file.read_bytes(), str(args.file)), resolve(root, args.main)))
         return 0
-    elif args.command == "drift":
-        output = drift_report(read_ledgers(worktree_bytes(root)), load_scores((root / CSV_PATH).read_bytes()))
-    elif args.command == "coverage":
-        output = coverage_report(load_scores((root / CSV_PATH).read_bytes()))
-        output["screenings"] = screening_outcomes(read_ledgers(worktree_bytes(root)))
+    elif args.command in {"coverage", "drift"}:
+        ledgers = read_ledgers(worktree_bytes(root))
+        check(not ledgers.errors, "; ".join(ledgers.errors))
+        data = (root / CSV_PATH).read_bytes()
+        successors.check_prefix(data)
+        overlay = successors.decode((root / OVERLAY_PATH).read_bytes())
+        scores = effective_scores(load_scores(data), overlay, ledgers)
+        if args.command == "drift":
+            output = drift_report(ledgers, scores)
+        else:
+            output = coverage_report(scores)
+            output["screenings"] = screening_outcomes(ledgers)
     elif args.command == "phase":
         policy_file = root / POLICY_PATH
         output = load_policy(policy_file.read_bytes() if policy_file.is_file() else None)

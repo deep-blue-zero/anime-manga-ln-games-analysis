@@ -14,8 +14,8 @@ do_not_use_as_current_authority: false
 This protocol makes the seven established constructs and the evidence rules used
 for the 2026-12-10 additions recoverable. It does not rescore the inherited v12
 matrix, establish a psychometric scale, or grade reconstruction capability.
-The numerical authority remains [the CSV](../data/pactrih_scores.csv); assessment
-dossiers explain why the new ordinal estimates were chosen.
+The [published dataset](../data/README.md) gives the scores. Assessment dossiers
+explain why the new ordinal estimates were chosen.
 
 ## Constructs
 

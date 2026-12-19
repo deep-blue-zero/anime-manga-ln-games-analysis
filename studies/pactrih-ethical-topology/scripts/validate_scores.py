@@ -22,6 +22,10 @@ from decimal import Decimal, InvalidOperation
 from html.parser import HTMLParser
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "tools"))
+import pactrih_successors as successors  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[1]
 AXES = list("PACTRIH")
 COLUMNS = ["Character", *AXES, "Type", "Humane Regard", "Moral Structure", "Unit"]
 UNIT_CODES = {0: "Character", 1: "Faction", 2: "Historical Agent"}
@@ -38,6 +42,7 @@ BASELINE_PINS = {
     "interactive/atlas.html": (33741, "e2c491c34ee6f47e2dd0bebfec5f21eef09baf38236c5aacb3645c7ca38429d6"),
 }
 PINS = {
+    "data/inherited_successors.json": (70, "f7941adf63d7d56688b702afe5ab59cfe1e6850b1e5fa497c89730a72951a44a"),
     "data/pactrih_scores.csv": (17371, "e0d099a18fa38a68da606ad1ffc34ac1be12761a6c46b25551f0c8b99b53021b"),
     "interactive/atlas.html": (39957, "ab42e7358bc1bd7aff5ffe752d5b56f7a715f99a5248a3690bfd7e363bea784d"),
     "audits/projection_metadata.json": (25831, "8f115be8cf4acc65c6d2fce825eae6186f563eda0d3c5db54ca7908d4c567a4b"),
@@ -144,9 +149,32 @@ def load_atlas(data: bytes) -> tuple[list[list], str]:
     return records, scripts[0]
 
 
-def validate_pair(csv_data: bytes, html_data: bytes) -> tuple[list[dict[str, str]], list[list], str]:
+def publication_records(root: Path) -> list[dict]:
+    """Read the same per-subject ledgers in the publisher, validator and atlas build."""
+    directory = root / "maintenance"
+    paths = [directory / "baseline_profiles.jsonl", *sorted((directory / "assessments").rglob("*.jsonl"))]
+    return [json.loads(line) for path in paths for line in path.read_text(encoding="utf-8").splitlines() if line]
+
+
+def apply_successors(root: Path, rows: list[dict[str, str]]) -> tuple[list[dict[str, str]], dict[str, list[dict]]]:
+    """Resolve publication history separately from its one-row-per-subject projection."""
+    entries = successors.decode((root / successors.OVERLAY_PATH).read_bytes())
+    current = successors.effective_rows(rows, entries, publication_records(root))
+    original = {row["Character"]: row for row in rows[:BASELINE_ROWS]}
+    history = {}
+    for entry in entries:
+        name = entry["csv_character"]
+        if name not in history:
+            row = original[name]
+            history[name] = [{"id": "v12", "scores": [int(row[axis]) for axis in AXES], "description": row["Type"]}]
+        history[name].append({"id": entry["assessment_id"], "scores": [entry["scores"][axis] for axis in AXES],
+                              "description": entry["description"]})
+    return current, history
+
+
+def validate_pair(csv_data: bytes, html_data: bytes, *, root: Path = ROOT) -> tuple[list[dict[str, str]], list[list], str]:
     """Check semantics before snapshot pins so drift failures name their cause."""
-    rows = load_csv(csv_data)
+    rows, _ = apply_successors(root, load_csv(csv_data))
     records, script = load_atlas(html_data)
     check(len(records) == len(rows), "Atlas entry count differs from CSV")
     for index, (record, row) in enumerate(zip(records, rows), 1):
@@ -182,7 +210,7 @@ def check_javascript(script: str) -> None:
 def validate_snapshot(root: Path, *, javascript: bool = True) -> dict:
     csv_data = (root / "data/pactrih_scores.csv").read_bytes()
     html_data = (root / "interactive/atlas.html").read_bytes()
-    rows, records, script = validate_pair(csv_data, html_data)
+    rows, records, script = validate_pair(csv_data, html_data, root=root)
     manifest = json.loads((root / "audits/release_manifest.json").read_text(encoding="utf-8"))
     check(manifest.get("schema") == "pactrih/reviewed-successor/v1", "Unexpected manifest schema")
     check(manifest.get("dataset_version") == DATASET_VERSION and manifest.get("atlas_version") == ATLAS_VERSION,
@@ -205,7 +233,7 @@ def validate_snapshot(root: Path, *, javascript: bool = True) -> dict:
     check(html_data == rebuilt_html, "Atlas differs from deterministic rebuild")
     check((root / "audits/projection_metadata.json").read_bytes() == rebuilt_metadata,
           "Projection metadata differs from deterministic rebuild")
-    check(set(PINS) == {"data/pactrih_scores.csv", "interactive/atlas.html",
+    check(set(PINS) == {"data/pactrih_scores.csv", successors.OVERLAY_PATH, "interactive/atlas.html",
                         "audits/projection_metadata.json", "data/atlas_reference.json"},
           "Successor release pins have not been reviewed")
     fingerprints = {}
@@ -239,7 +267,7 @@ def validate_snapshot(root: Path, *, javascript: bool = True) -> dict:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
+    parser.add_argument("--root", type=Path, default=ROOT)
     args = parser.parse_args()
     try:
         print(json.dumps(validate_snapshot(args.root.resolve()), ensure_ascii=False, indent=2))
