@@ -1,0 +1,1711 @@
+{
+  "schema": "BW-ASTRA-63/publication-map/1",
+  "status": "draft_noncurrent",
+  "generation": "BW-ASTRA-63",
+  "authority_generation": "BW-ASTRA-63",
+  "do_not_use_as_current_authority": true,
+  "do_not_use_as_literary_evidence": true,
+  "supersedes": [],
+  "superseded_by": [],
+  "registered_entrypoint": "series/birdie-wing/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "scope": "Noncurrent derivative of the independent 25-episode Japanese television analysis. No admission, correction of the registered generation, promotion or cross-model comparison.",
+  "historical_bootstrap": "da7a91de20c18ea91586e3ac19fac11ad449fcec",
+  "private_revision": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+  "private_project_tree": "8504d284098e5508e018e35af94023e25d4c11b2",
+  "private_manifest_sha256": "f5d708aca9048a6ae799c32c7890272cc67948f8d08e7980d486f9a7a80a7ad9",
+  "private_episode_handoff": "f29c842801931109e7258824c177aa7bedf6472e",
+  "private_sequence_close": "5362b8c650a11daeaf4bb2fc0733a932132ba324",
+  "source_frontier": "BW-E25",
+  "source_register": "series/birdie-wing/BW-ASTRA-63/BW_SOURCE_REGISTER.md",
+  "counts": {
+    "analytical_copies": 110,
+    "entering_freezes": 25,
+    "checkpoints": 25,
+    "ledgers": 3,
+    "monographs": 38,
+    "studies": 4,
+    "series_essays": 1,
+    "additional_navigation": 2,
+    "episode_deep_readings_in_this_tranche": 0
+  },
+  "publication_notes": "Episode reading links route to the access index. Authority fields, historical references and navigation changes are administrative. All 43 synthesis arguments are intact. The qualified name space for observations is BW-ASTRA-63/. Dates and version fields in copied documents belong to the independent run.",
+  "navigation": [
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/README.md",
+      "sha256": "857b16509c4cc142618dfebf7027452039a729b2bd6df6c2747a9f630f986949",
+      "bytes": 5451
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/READING_INDEX.md",
+      "sha256": "e93e13fbc6b2971b1c6985e7c38e1211ff8cca0b5156a211be9720d8523b29b2",
+      "bytes": 13567
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/BW_ANALYTICAL_METHOD.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/BW_ANALYTICAL_METHOD.md",
+      "original_blob": "ae842187ad892cf58e985a0463dd6f27d173e5c4",
+      "original_sha256": "682d35fdde00898a59b7774a445234155200247df032af653c3901220aafe30a",
+      "original_bytes": 10435,
+      "publication_blob": "77d1c18eb013f7d512b632e99b3833df376468c5",
+      "publication_sha256": "267de93632104b7b8749ba6b7dd3b00ff1b84ff26a4cfef85e0660b02f771147",
+      "publication_bytes": 10450,
+      "administrative_changes": [
+        "noncurrent authority quartet",
+        "relative governance links"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/BW_ASTRA_63_AV_AMENDMENT_01.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/BW_ASTRA_63_AV_AMENDMENT_01.md",
+      "original_blob": "9ae2e03f8740832eece09aa9f288bcc548c73190",
+      "original_sha256": "3f28dff2a5086fecb26a55d2c96770845d6456e246bff64a45cfa06b04e52e8c",
+      "original_bytes": 4549,
+      "publication_blob": "9c01d37310f1991e1c398c70dec6390adabd5358",
+      "publication_sha256": "bcbadef2b43eb16704492590fa254f2a8339b35abc524c2b9d7ceca4d6f1367a",
+      "publication_bytes": 4555,
+      "administrative_changes": [
+        "relative governance links"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/BW_ASTRA_63_INSPECTION_PROFILE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/BW_ASTRA_63_INSPECTION_PROFILE.md",
+      "original_blob": "56b0896337df1027fc2a146ad6c43154580564c7",
+      "original_sha256": "75e3efce6fee96fac008f8619d27557d46ce961e03c41947dee06e404bd9e5e7",
+      "original_bytes": 9206,
+      "publication_blob": "ed339ff1a645b99c8e0020638ef224ff0ae074ac",
+      "publication_sha256": "cbdfa9ec5d8ab7a2d690b85cc068abe7bc380d14812c79c4304d0c364756468d",
+      "publication_bytes": 9224,
+      "administrative_changes": [
+        "relative governance links"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/BW_ASTRA_63_RUN_MANIFEST.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/BW_ASTRA_63_RUN_MANIFEST.md",
+      "original_blob": "52a35ceeb32c64bb7cf76331171b46569cbfa8fc",
+      "original_sha256": "65d970ddf5a00463bceb9fffa52c7b6cb07ae6529fd659f79829a4f67b27d28a",
+      "original_bytes": 14490,
+      "publication_blob": "10723432ce5fa334a8c507b7affc3ebbe815af17",
+      "publication_sha256": "6d7baaf7bd7d932d2f18feecc50c767a99f3281a99fe18489aa0e1aa520a5a7f",
+      "publication_bytes": 14499,
+      "administrative_changes": [
+        "relative governance links"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/BW_ASTRA_63_SEASON_1_ARCHITECTURE_REVIEW.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/BW_ASTRA_63_SEASON_1_ARCHITECTURE_REVIEW.md",
+      "original_blob": "c03fdfbcadcf2fb8648645dd5730cbf7fe0cd215",
+      "original_sha256": "38669f8dd8cc30e42b77a0995984405eeb63d1dbad0d84e59c5c6f1b98e0abec",
+      "original_bytes": 34003,
+      "publication_blob": "c03fdfbcadcf2fb8648645dd5730cbf7fe0cd215",
+      "publication_sha256": "38669f8dd8cc30e42b77a0995984405eeb63d1dbad0d84e59c5c6f1b98e0abec",
+      "publication_bytes": 34003,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/BW_ASTRA_63_TERMINAL_READINESS_AUDIT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/BW_ASTRA_63_TERMINAL_READINESS_AUDIT.md",
+      "original_blob": "d7e3835a039e6094a73e31ace81cda750328958a",
+      "original_sha256": "622d13406ff503741174fd742d5f0876a86fa03fe3dec858eb6d245387d68773",
+      "original_bytes": 92962,
+      "publication_blob": "d7e3835a039e6094a73e31ace81cda750328958a",
+      "publication_sha256": "622d13406ff503741174fd742d5f0876a86fa03fe3dec858eb6d245387d68773",
+      "publication_bytes": 92962,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md",
+      "original_blob": "6450424522a983d2453d3d7aae7a0fb51760da6f",
+      "original_sha256": "483624e73ce6cb14a4961a9f27bd8f687042014673f6dcef994e1f9664fa455b",
+      "original_bytes": 480316,
+      "publication_blob": "cbe56375a7cd78480dec07dfee2e9c83cb28f158",
+      "publication_sha256": "adb80afdbe0fb770dca9b11a4159d61c9429c5e070821ae3590ded067a2e68b9",
+      "publication_bytes": 480336,
+      "administrative_changes": [
+        "scope of copy",
+        "relative governance links"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/BW_COMPETITIVE_STATE_LEDGER.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/BW_COMPETITIVE_STATE_LEDGER.md",
+      "original_blob": "24f9c7e7306c7199f4d2c7a542bdb5ca4a2650bc",
+      "original_sha256": "79d0f7d6cc922f5e92755e44ec48dd9c5cc8051dec0c3477e3a811666f03b0ed",
+      "original_bytes": 194757,
+      "publication_blob": "ab9a29de6a9e6c26d77f54205767a4e5a29cd59c",
+      "publication_sha256": "81991f096b457e76c7952d0e2598b5b6e967756fea40cfa55991ff5964639941",
+      "publication_bytes": 194774,
+      "administrative_changes": [
+        "scope of copy"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/BW_EVIDENCE_AND_CLAIM_LEDGER.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/BW_EVIDENCE_AND_CLAIM_LEDGER.md",
+      "original_blob": "e0b0d97956775a36785e732c61959ec8215e9860",
+      "original_sha256": "3a967037de322d7798be65d75c64d584ab2f90a52655b7634e579d61d1bf35dc",
+      "original_bytes": 808797,
+      "publication_blob": "e454658473e2f15b705e5f29ea3109c0673814b7",
+      "publication_sha256": "73b5b10933c4f8fd93da95a568c90f7b51b2e74d9c93e3993e38c1cac4ffaa17",
+      "publication_bytes": 793922,
+      "administrative_changes": [
+        "scope of copy",
+        "episode access links (1241)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/BW_SOURCE_REGISTER.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/BW_SOURCE_REGISTER.md",
+      "original_blob": "0b564f98c15c20d1d3e2459b0d00cf9f36b121d8",
+      "original_sha256": "4ac78fd746aecc83701326c970265021bb04c4edb108d18494c6be2b3be2a456",
+      "original_bytes": 11323,
+      "publication_blob": "40c890911ba5914d5e6a7896d158310ced8a4b76",
+      "publication_sha256": "f1ad218ebff4e7d6b0cfe7992ff44650ddf05638076ee68b92eaf322d72e0202",
+      "publication_bytes": 11343,
+      "administrative_changes": [
+        "scope of copy",
+        "relative governance links"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/BW_SYNTHESIS_ARCHITECTURE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/BW_SYNTHESIS_ARCHITECTURE.md",
+      "original_blob": "96663705e7681e4e61dc589ebf371b7fae605e8b",
+      "original_sha256": "689a66e3a17afb4b5929c1b85a283c8966dc95b5f98307da66134690c477bf33",
+      "original_bytes": 13737,
+      "publication_blob": "f6283496991dd446f23b1bf7799e53ee5b2aed7a",
+      "publication_sha256": "e942c88f51b00f010d862e137d8daa82d44ab47ba5c448d81e759b08edba3ae4",
+      "publication_bytes": 13755,
+      "administrative_changes": [
+        "noncurrent authority quartet",
+        "relative governance links"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "original_blob": "9718f23575e81552eaf3505e4983575919188f40",
+      "original_sha256": "f1ddcfad79b14232b6e8e1d39ecf7ff1e03e9d864c87dbf1c1af08b5eaf9df91",
+      "original_bytes": 11689,
+      "publication_blob": "909e0e121877dfd60cdac97123dcfd12fff32370",
+      "publication_sha256": "abc3d27923d9671cfe8a0741364d285715b80de9d4c3e6bff64ad172ab357804",
+      "publication_bytes": 11780,
+      "administrative_changes": [
+        "noncurrent authority quartet",
+        "historical map scope, original private proof reference",
+        "relative governance links",
+        "episode access links (25)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e01/BW_E01_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e01/BW_E01_CHECKPOINT.md",
+      "original_blob": "180c5d6db02b7e4ad3147c3fe635f0b8e8c9695d",
+      "original_sha256": "09ca4b00685246b1400838b6ef7d47461084f7ab3f84521f81a21304f59d5690",
+      "original_bytes": 36852,
+      "publication_blob": "734b587c2c6ea2a7633229c0c49b48fe3abe4a3b",
+      "publication_sha256": "10ebd64544d4d4ddcce84933939ffb31d0cbc918989772a320da201d27fce1df",
+      "publication_bytes": 36859,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e01/BW_E01_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e01/BW_E01_ENTERING_FREEZE.md",
+      "original_blob": "e32af3b9989c6ab749d66f881fef6025c0ea57cd",
+      "original_sha256": "fc8fe95969204fa1940103cc90108273cf632402cba5d2260178aebacee2d06c",
+      "original_bytes": 5143,
+      "publication_blob": "e32af3b9989c6ab749d66f881fef6025c0ea57cd",
+      "publication_sha256": "fc8fe95969204fa1940103cc90108273cf632402cba5d2260178aebacee2d06c",
+      "publication_bytes": 5143,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e02/BW_E02_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e02/BW_E02_CHECKPOINT.md",
+      "original_blob": "90a459209d5d8992a52395957aecf92016eacafd",
+      "original_sha256": "d1c93ebdb7af6946ed5fec9d80955be8c7d980985eef924bf49798b53b17ebea",
+      "original_bytes": 35493,
+      "publication_blob": "8c80a84f4fd1170eb46f8c3d99707004f42d6dbb",
+      "publication_sha256": "be6dab0a83f40def971b743ca3ad174e4359dbd0b3cb73617b7b72c3f38a7d86",
+      "publication_bytes": 35500,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e02/BW_E02_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e02/BW_E02_ENTERING_FREEZE.md",
+      "original_blob": "61978b3a4351978b0eef5ef978ca12dce5022a10",
+      "original_sha256": "4e2e21dbed45744770bc020865ce7d810015b93d036e9fb9f69e69f4a16445b2",
+      "original_bytes": 8255,
+      "publication_blob": "61978b3a4351978b0eef5ef978ca12dce5022a10",
+      "publication_sha256": "4e2e21dbed45744770bc020865ce7d810015b93d036e9fb9f69e69f4a16445b2",
+      "publication_bytes": 8255,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e03/BW_E03_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e03/BW_E03_CHECKPOINT.md",
+      "original_blob": "3f9591c44600bd1b6d52dc8371c8bef253d91f85",
+      "original_sha256": "ec1e966bbf1aed6f52df3b0c4562a59a84cbf725b543ab643ecb2208f0fc9b46",
+      "original_bytes": 29045,
+      "publication_blob": "42b91e4d31e1aaefe355d675a22c8a4d43ffaf9a",
+      "publication_sha256": "698a835dcd4f8ff3ac7f1c1c3df890c4ee910fbf1509122e366bb5d245498178",
+      "publication_bytes": 29052,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e03/BW_E03_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e03/BW_E03_ENTERING_FREEZE.md",
+      "original_blob": "1057ec1656fab631a389e8d4e97d69240da48e3c",
+      "original_sha256": "537cdf5b2c9f5b163857f5751c4e55e8f64f45d1668477ee5eeffd88bbd6b71a",
+      "original_bytes": 5924,
+      "publication_blob": "1057ec1656fab631a389e8d4e97d69240da48e3c",
+      "publication_sha256": "537cdf5b2c9f5b163857f5751c4e55e8f64f45d1668477ee5eeffd88bbd6b71a",
+      "publication_bytes": 5924,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e04/BW_E04_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e04/BW_E04_CHECKPOINT.md",
+      "original_blob": "5b6e0dada356c99ed11c7f2da18ce909c705cabd",
+      "original_sha256": "236d374cdb8f779e404ede199fcb079f6fd97a7278ebece0d944814d281c550e",
+      "original_bytes": 28702,
+      "publication_blob": "62ca380991e22c1b7eb3cf898691e419124dc098",
+      "publication_sha256": "85b4745fcd90743c7abb0840557474e4b72fea3d02e9c6875054d44fe110bcee",
+      "publication_bytes": 28709,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e04/BW_E04_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e04/BW_E04_ENTERING_FREEZE.md",
+      "original_blob": "78bb487dbd64d196e39f103f45cd1e0a104bfcbc",
+      "original_sha256": "062f14318141ab2ea67c63ef8aaa504299a8e90d6958889e44d507f817e70b76",
+      "original_bytes": 5446,
+      "publication_blob": "78bb487dbd64d196e39f103f45cd1e0a104bfcbc",
+      "publication_sha256": "062f14318141ab2ea67c63ef8aaa504299a8e90d6958889e44d507f817e70b76",
+      "publication_bytes": 5446,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e05/BW_E05_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e05/BW_E05_CHECKPOINT.md",
+      "original_blob": "866d872897236a5bc2ba0b2335ff87601444dd24",
+      "original_sha256": "d1f4982e7e49a56ed4deaefe7330b9d6d5f1acbbb3145de479dc3e81819805f4",
+      "original_bytes": 33108,
+      "publication_blob": "f134b0ec102d5474ad83aff797a5270f8bbaf9e5",
+      "publication_sha256": "e206b08b50125d132b0e117e9a0fdcf391135dd58230dce88566bdc51c8c4896",
+      "publication_bytes": 33115,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e05/BW_E05_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e05/BW_E05_ENTERING_FREEZE.md",
+      "original_blob": "dbff62a72c2f805c25bede8863fc6a04ee372958",
+      "original_sha256": "4bf790ab6113a0931aab6a61de7be527523ca3215b437228cceeecce125fefeb",
+      "original_bytes": 5279,
+      "publication_blob": "dbff62a72c2f805c25bede8863fc6a04ee372958",
+      "publication_sha256": "4bf790ab6113a0931aab6a61de7be527523ca3215b437228cceeecce125fefeb",
+      "publication_bytes": 5279,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e06/BW_E06_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e06/BW_E06_CHECKPOINT.md",
+      "original_blob": "98f016a2969a58f70f2a109f9e03cb0792be8015",
+      "original_sha256": "931da1aa2f2b7709685382d81e24de7ac33eccdbb751b3305a5a3aa177407220",
+      "original_bytes": 29188,
+      "publication_blob": "4fd373518ab11baf9a3501cefc9d883eb72db4d6",
+      "publication_sha256": "c7c3c0f5cc366ccd4984b360c18cda854d04fce01c2c6235e794336a609dc8d5",
+      "publication_bytes": 29195,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e06/BW_E06_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e06/BW_E06_ENTERING_FREEZE.md",
+      "original_blob": "196b849464eff96866e0756e387b66850b553021",
+      "original_sha256": "c8c46f1194eccc134ac9a1323d57763f7b4f889bb96f7e720f29438466933bbc",
+      "original_bytes": 6440,
+      "publication_blob": "196b849464eff96866e0756e387b66850b553021",
+      "publication_sha256": "c8c46f1194eccc134ac9a1323d57763f7b4f889bb96f7e720f29438466933bbc",
+      "publication_bytes": 6440,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e07/BW_E07_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e07/BW_E07_CHECKPOINT.md",
+      "original_blob": "98881f9d1ab97868eda476065dc6189507486137",
+      "original_sha256": "c722b8474eec42d2a3766edd5371800f1ae2d48de8147b0ee5f991f4d4afc649",
+      "original_bytes": 31176,
+      "publication_blob": "482addf4848f5081c6671f370d8f3ade92d6ce32",
+      "publication_sha256": "802c3d621e93fc78af4a39992c0a75ba91adc00fe33695ece3776a2a1d6e2c58",
+      "publication_bytes": 31183,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e07/BW_E07_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e07/BW_E07_ENTERING_FREEZE.md",
+      "original_blob": "730f296325ab1cbcdf467c02a072b7a42e0be7bd",
+      "original_sha256": "2dce4191e32d9895b535fbec8e7ffaa9c55414a9d70ed40ea2bc751f309257a4",
+      "original_bytes": 6035,
+      "publication_blob": "730f296325ab1cbcdf467c02a072b7a42e0be7bd",
+      "publication_sha256": "2dce4191e32d9895b535fbec8e7ffaa9c55414a9d70ed40ea2bc751f309257a4",
+      "publication_bytes": 6035,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e08/BW_E08_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e08/BW_E08_CHECKPOINT.md",
+      "original_blob": "1fc23a4bf865b0f8580827220f8e6f54902c63ac",
+      "original_sha256": "4a4ed99f4f4845feeb531c14d67996e0aa61c6b2e73931c5960d3fb9f2fbcfb8",
+      "original_bytes": 30333,
+      "publication_blob": "1bcc6f1524b146df7b93674f47723e992787ab6a",
+      "publication_sha256": "ec7fa4bd5e92ec8cbaa5cc61825e8c910590a55a01ee7d8a94612f55822dbec5",
+      "publication_bytes": 30340,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e08/BW_E08_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e08/BW_E08_ENTERING_FREEZE.md",
+      "original_blob": "b8b315bb5b3e9e17691ed8c0ba5eae0c3334e66b",
+      "original_sha256": "4e5203a3b57b12f47702493d2db39500e07d777e0ba98aa658ee5dbcc847f293",
+      "original_bytes": 6182,
+      "publication_blob": "b8b315bb5b3e9e17691ed8c0ba5eae0c3334e66b",
+      "publication_sha256": "4e5203a3b57b12f47702493d2db39500e07d777e0ba98aa658ee5dbcc847f293",
+      "publication_bytes": 6182,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e09/BW_E09_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e09/BW_E09_CHECKPOINT.md",
+      "original_blob": "f94adc027ce3655d02cf64e6f5bf264d3a25c5f2",
+      "original_sha256": "d3029569876fd46eeac16f5b266a3c04eca3c45aa183251c72c8a675e6d66b7b",
+      "original_bytes": 29409,
+      "publication_blob": "7279abbf10c35ddd671b1af047f24a99ff8e8655",
+      "publication_sha256": "b0c25a65c22921e231f308d1c4aefb1e969efe4088e0b08d61a541a025cce7ad",
+      "publication_bytes": 29416,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e09/BW_E09_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e09/BW_E09_ENTERING_FREEZE.md",
+      "original_blob": "6005b89adcd41fbb5fbe4e05d5ced4b0f53c4099",
+      "original_sha256": "62c74406398375d0bc4d77305ea7c537523e5f14b603ae7a4bb3af5f5f87c033",
+      "original_bytes": 6432,
+      "publication_blob": "6005b89adcd41fbb5fbe4e05d5ced4b0f53c4099",
+      "publication_sha256": "62c74406398375d0bc4d77305ea7c537523e5f14b603ae7a4bb3af5f5f87c033",
+      "publication_bytes": 6432,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e10/BW_E10_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e10/BW_E10_CHECKPOINT.md",
+      "original_blob": "59b5cd1c0ad73ba25a398a181023ddc7ec0b4f5f",
+      "original_sha256": "50beb7d436b26fe070bf239fbd0e924cf1faf2d7a65d1163a035a9354065d8c4",
+      "original_bytes": 31138,
+      "publication_blob": "41b6a707fe7d025632fdda2ee284877d64e3439f",
+      "publication_sha256": "0f4afd1a176aaa39d5cdc073bf94d402bc976d6665e021e419a442e1e431ff1c",
+      "publication_bytes": 31145,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e10/BW_E10_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e10/BW_E10_ENTERING_FREEZE.md",
+      "original_blob": "2305e26e5ce4cd3da7cdb23054db630b768acc90",
+      "original_sha256": "22398d00b13bc1b5f421800bedc24e6f04333ca6138f16881f833360af631be3",
+      "original_bytes": 6149,
+      "publication_blob": "2305e26e5ce4cd3da7cdb23054db630b768acc90",
+      "publication_sha256": "22398d00b13bc1b5f421800bedc24e6f04333ca6138f16881f833360af631be3",
+      "publication_bytes": 6149,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e11/BW_E11_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e11/BW_E11_CHECKPOINT.md",
+      "original_blob": "b6df2527f318333154fc3ac210ba97ee7f71f75e",
+      "original_sha256": "c18b099a24138f6d0e66d9514cabec9560a24377b0e1884be888d2ce9d04cb6a",
+      "original_bytes": 30513,
+      "publication_blob": "d9096abc09e941db0137367f19469105ad6ea045",
+      "publication_sha256": "cc3f62519dd313c7c6e54f7ceaa8d2b8286f7eff6e6caa51e3ccc82915c41a72",
+      "publication_bytes": 30520,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e11/BW_E11_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e11/BW_E11_ENTERING_FREEZE.md",
+      "original_blob": "20f38dbe9d0c13faaf5631571bf77a145f3c7142",
+      "original_sha256": "90cd4fe63da91e28793f92acef353bc3e927f68e2d8fb0474bffafd0f4348de1",
+      "original_bytes": 5767,
+      "publication_blob": "20f38dbe9d0c13faaf5631571bf77a145f3c7142",
+      "publication_sha256": "90cd4fe63da91e28793f92acef353bc3e927f68e2d8fb0474bffafd0f4348de1",
+      "publication_bytes": 5767,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e12/BW_E12_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e12/BW_E12_CHECKPOINT.md",
+      "original_blob": "4b60cd7892b1405bbc9e00ab042a3d140e52505e",
+      "original_sha256": "5aac568fc0eaa6650619f8e4ba6e9e5f8261b340900e9673dab8e4abc42f537e",
+      "original_bytes": 29439,
+      "publication_blob": "97f84ce3f8121fe3f59afe2a0711bc90662b34f0",
+      "publication_sha256": "2f0aed7dae5bea261a7580951e8308265b8ec3ed61478df9f5484c599807f23c",
+      "publication_bytes": 29446,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e12/BW_E12_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e12/BW_E12_ENTERING_FREEZE.md",
+      "original_blob": "75d5e471d5efb9d0d600d03240f7a429044f5336",
+      "original_sha256": "1bbecec00c208423cd59e296d1a95c4803dd27fd539402cdac6745b610488a2a",
+      "original_bytes": 6244,
+      "publication_blob": "75d5e471d5efb9d0d600d03240f7a429044f5336",
+      "publication_sha256": "1bbecec00c208423cd59e296d1a95c4803dd27fd539402cdac6745b610488a2a",
+      "publication_bytes": 6244,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e13/BW_E13_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e13/BW_E13_CHECKPOINT.md",
+      "original_blob": "207fe420d4108f8880ba5183316d4ab881a620c5",
+      "original_sha256": "b388ca25b1b7e187ac7a61f459ef0c6219ef2d241d0ac470d032a0cd683c33cb",
+      "original_bytes": 32892,
+      "publication_blob": "7f5b1143c3149fe11ae0da3150a83fe358e4f63b",
+      "publication_sha256": "f44dfeaadb635085cae0546a6f6555cb298a74800e62fcd9b6633666d224d688",
+      "publication_bytes": 32899,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e13/BW_E13_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e13/BW_E13_ENTERING_FREEZE.md",
+      "original_blob": "cda05b0394e7fb3c65bd329711ee8409202b260f",
+      "original_sha256": "e8bb18dcfbc0303eda413953bf0ffb8cbb413b063d97fd2b9aaee856e77df807",
+      "original_bytes": 5668,
+      "publication_blob": "cda05b0394e7fb3c65bd329711ee8409202b260f",
+      "publication_sha256": "e8bb18dcfbc0303eda413953bf0ffb8cbb413b063d97fd2b9aaee856e77df807",
+      "publication_bytes": 5668,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e14/BW_E14_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e14/BW_E14_CHECKPOINT.md",
+      "original_blob": "e8c1a56abc92af0cebd9f9be1ec762c8966ea962",
+      "original_sha256": "d676d46c4900205845d53a4d9de431bfd20b7dd073c43cf89890de636270ed38",
+      "original_bytes": 32513,
+      "publication_blob": "9569d859b47bb2998ce8771a39f45d97364491f2",
+      "publication_sha256": "68f236b51cc0af0f10ed9a35611ad587bae66a10322a8801faedd4a4e16008fb",
+      "publication_bytes": 32520,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e14/BW_E14_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e14/BW_E14_ENTERING_FREEZE.md",
+      "original_blob": "c896574c405200f26ac502a76bba18a819badc84",
+      "original_sha256": "06aa43caae03657c15b24c8f4c8d75d12fdb91308c7522e1d1c791e0ea1fcfad",
+      "original_bytes": 6585,
+      "publication_blob": "c896574c405200f26ac502a76bba18a819badc84",
+      "publication_sha256": "06aa43caae03657c15b24c8f4c8d75d12fdb91308c7522e1d1c791e0ea1fcfad",
+      "publication_bytes": 6585,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e15/BW_E15_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e15/BW_E15_CHECKPOINT.md",
+      "original_blob": "cee0f4205032a3d1d4a9d7a8ceb2b242f0bb27c1",
+      "original_sha256": "adc8c0d07c0cf7457a01078916c972b12002a8014290fdb02ec0afdda06b19b6",
+      "original_bytes": 32687,
+      "publication_blob": "23b0d86e13c2082126b238d60c1e53827ab56656",
+      "publication_sha256": "98bb051f7b651a879bbf8d72af7de036cae225a37248fa7b3d69bbac874277d1",
+      "publication_bytes": 32694,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e15/BW_E15_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e15/BW_E15_ENTERING_FREEZE.md",
+      "original_blob": "31faf5aebf2fa5ff14a3f64b05fecda65ad74280",
+      "original_sha256": "ba6398f21a74ed2afecb413d4b49d7e972349a0cdf65d324454a0d21811a28c2",
+      "original_bytes": 6739,
+      "publication_blob": "31faf5aebf2fa5ff14a3f64b05fecda65ad74280",
+      "publication_sha256": "ba6398f21a74ed2afecb413d4b49d7e972349a0cdf65d324454a0d21811a28c2",
+      "publication_bytes": 6739,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e16/BW_E16_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e16/BW_E16_CHECKPOINT.md",
+      "original_blob": "d5d1986fc7ce456e461090231debd929fe68aee9",
+      "original_sha256": "2c340a6587560344754792c4c88a702c6bb2c2c444bb10423448a91957268286",
+      "original_bytes": 35209,
+      "publication_blob": "fa2c47b4689e43eb07f6ec74b5f78339601d2552",
+      "publication_sha256": "ad01bb94c1c743fd78b9a22d834150b4daa92b83a6a741f0e7602fbd70f53415",
+      "publication_bytes": 35216,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e16/BW_E16_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e16/BW_E16_ENTERING_FREEZE.md",
+      "original_blob": "2cb63f9db1be8f0738065d65d52d8b96934b5e6d",
+      "original_sha256": "aff419fb61d68b3198e6a1350e34d09a08f146147c6e87f93156f463b312857d",
+      "original_bytes": 7116,
+      "publication_blob": "2cb63f9db1be8f0738065d65d52d8b96934b5e6d",
+      "publication_sha256": "aff419fb61d68b3198e6a1350e34d09a08f146147c6e87f93156f463b312857d",
+      "publication_bytes": 7116,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e17/BW_E17_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e17/BW_E17_CHECKPOINT.md",
+      "original_blob": "fcedf8dd35de36acddec2bd3eeee90dc12b73c62",
+      "original_sha256": "7205462df5aff45c6af3dd75d80e02106dff19086a48076edbe47575ef2956eb",
+      "original_bytes": 36890,
+      "publication_blob": "5127c1564ec22df57a38ca64063742699b37db36",
+      "publication_sha256": "6c860cb010662d79f852af6447ea3bb359bc45a0e0d4065cc084a9d388dfa882",
+      "publication_bytes": 36897,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e17/BW_E17_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e17/BW_E17_ENTERING_FREEZE.md",
+      "original_blob": "25c7709ca50a07819163e541f654555fa51221e5",
+      "original_sha256": "3a565ed4d5fb53b7bd67b6f2167480b69c1586a2d5e80fb5612ab4788bd66be9",
+      "original_bytes": 7303,
+      "publication_blob": "25c7709ca50a07819163e541f654555fa51221e5",
+      "publication_sha256": "3a565ed4d5fb53b7bd67b6f2167480b69c1586a2d5e80fb5612ab4788bd66be9",
+      "publication_bytes": 7303,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e18/BW_E18_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e18/BW_E18_CHECKPOINT.md",
+      "original_blob": "3e70aa2685ab12b61b65c64f02882e1abe6e8855",
+      "original_sha256": "a41be1e436b0824dab430176269dcd1e5a64348cc328d94f4b09d11b6d561010",
+      "original_bytes": 35129,
+      "publication_blob": "0e0fec910c1ac48d40fafe0a1fd8514378458595",
+      "publication_sha256": "13f778b797cbde18f98db7529e130db0ab710bd13c58421ad8d7b90d7c22c390",
+      "publication_bytes": 35136,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e18/BW_E18_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e18/BW_E18_ENTERING_FREEZE.md",
+      "original_blob": "7b50f18ba6bb24ccf886c932c2c3d3ea32a13a62",
+      "original_sha256": "cfd725248bcc52f3aa7a6ccdd359d22faf40ee6a9d1e0ba69f44a05acaa15d91",
+      "original_bytes": 7568,
+      "publication_blob": "7b50f18ba6bb24ccf886c932c2c3d3ea32a13a62",
+      "publication_sha256": "cfd725248bcc52f3aa7a6ccdd359d22faf40ee6a9d1e0ba69f44a05acaa15d91",
+      "publication_bytes": 7568,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e19/BW_E19_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e19/BW_E19_CHECKPOINT.md",
+      "original_blob": "8c1004b242104d8145014b98a0d3ca1bc448db89",
+      "original_sha256": "16e178132424d629f3069f0d57714af7aef675dc6588a823999382ab52036016",
+      "original_bytes": 36207,
+      "publication_blob": "024bac23b8277306a3b6fc14825159301a4e6b10",
+      "publication_sha256": "7d68536ca7458a1dd8783a7444428c932a28903e0134056b9b8f4ee2a959c0e0",
+      "publication_bytes": 36214,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e19/BW_E19_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e19/BW_E19_ENTERING_FREEZE.md",
+      "original_blob": "6a5aec6c7fd59ff33d1568526e2562fdf6a5ea91",
+      "original_sha256": "78e1585936b220abd6ee42f80b43a15ea3681ffcb45fcb5e71b26d72807fc732",
+      "original_bytes": 7925,
+      "publication_blob": "6a5aec6c7fd59ff33d1568526e2562fdf6a5ea91",
+      "publication_sha256": "78e1585936b220abd6ee42f80b43a15ea3681ffcb45fcb5e71b26d72807fc732",
+      "publication_bytes": 7925,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e20/BW_E20_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e20/BW_E20_CHECKPOINT.md",
+      "original_blob": "9ad6d3660bde4bc6ab5d132032bfefb9e570855b",
+      "original_sha256": "b0b22fda21b54319e59a3ff0be210a7fb1cf97ae45abfa9b94e2733f9fb0ab83",
+      "original_bytes": 32772,
+      "publication_blob": "897441f34ef76458a1fc8987ac580edcbe1ff9ad",
+      "publication_sha256": "80863bd5d9ad3985e337629377ee023c8eeb4de695242024aab16df7bc7c18d2",
+      "publication_bytes": 32779,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e20/BW_E20_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e20/BW_E20_ENTERING_FREEZE.md",
+      "original_blob": "4f9234a0138fbd36a818a437fbbaa58aee9741f0",
+      "original_sha256": "3d8d8efca062d21c7a97fd2b94f74eb7e87f42ecaec6d5f6a3df077d09595bd0",
+      "original_bytes": 7708,
+      "publication_blob": "4f9234a0138fbd36a818a437fbbaa58aee9741f0",
+      "publication_sha256": "3d8d8efca062d21c7a97fd2b94f74eb7e87f42ecaec6d5f6a3df077d09595bd0",
+      "publication_bytes": 7708,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e21/BW_E21_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e21/BW_E21_CHECKPOINT.md",
+      "original_blob": "1ad9aef925a00ff1b07db1cfb78d1d5bb0d96372",
+      "original_sha256": "aaaf38a87853332d6ff57314fc1633c1d0eb4bd030b644528d868ce4658c431c",
+      "original_bytes": 35059,
+      "publication_blob": "df89daf4c865944ade4d2c63ab1ab91fc9ad7025",
+      "publication_sha256": "d1ebc0124e2cae68e7c34b331302308173e03e054d2c7413b56f7d67a22f093a",
+      "publication_bytes": 35066,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e21/BW_E21_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e21/BW_E21_ENTERING_FREEZE.md",
+      "original_blob": "a383a6f73b11f56ebed552fe04573a3c9504a28c",
+      "original_sha256": "33ec9f5d8cc5129468b6dea7808c7ef2a60a6534d923b57386e64a6b3f1e566b",
+      "original_bytes": 7714,
+      "publication_blob": "a383a6f73b11f56ebed552fe04573a3c9504a28c",
+      "publication_sha256": "33ec9f5d8cc5129468b6dea7808c7ef2a60a6534d923b57386e64a6b3f1e566b",
+      "publication_bytes": 7714,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e22/BW_E22_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e22/BW_E22_CHECKPOINT.md",
+      "original_blob": "9ea0decd938ab4cac81b09ebb8269a17099a7e69",
+      "original_sha256": "3c88aeb4128ca38a0278962f3f74359e51a1a0b9d472878671aa4c62c9cd394f",
+      "original_bytes": 42192,
+      "publication_blob": "2b845100caac60266ad424cbc622481a212e2f60",
+      "publication_sha256": "77f2fa22d8b0e948e40942d47830509d368b641c9ee9d555cb764f7cc10aedc3",
+      "publication_bytes": 42199,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e22/BW_E22_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e22/BW_E22_ENTERING_FREEZE.md",
+      "original_blob": "232d39a8987b456a3fad969c348fd11becdc02be",
+      "original_sha256": "4c374e9d8ea5d0ff2b5076d6940af1d0a0a3438e2058fa83304bb21b249849a4",
+      "original_bytes": 8570,
+      "publication_blob": "232d39a8987b456a3fad969c348fd11becdc02be",
+      "publication_sha256": "4c374e9d8ea5d0ff2b5076d6940af1d0a0a3438e2058fa83304bb21b249849a4",
+      "publication_bytes": 8570,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e23/BW_E23_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e23/BW_E23_CHECKPOINT.md",
+      "original_blob": "209224d5fa6222fab62e8067a381d153b6730093",
+      "original_sha256": "3609e8b1c5c69b549d5f6570ae83d929e278a328d99244d395042927a7655f57",
+      "original_bytes": 39133,
+      "publication_blob": "ba0015c6fdf392c16ebc64a5a064acbb67a98fa5",
+      "publication_sha256": "abb4609ba30fc30dfa962e18f02b4e2eb9ed36485142b9f5feee76fd4e19b487",
+      "publication_bytes": 39140,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e23/BW_E23_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e23/BW_E23_ENTERING_FREEZE.md",
+      "original_blob": "23d093589f896fdf116121369aee89322e91dfb6",
+      "original_sha256": "f1c7239ff105fd92c5125e990d86e9789d5c0533985472e2fc2ee0cd0692bce6",
+      "original_bytes": 9447,
+      "publication_blob": "23d093589f896fdf116121369aee89322e91dfb6",
+      "publication_sha256": "f1c7239ff105fd92c5125e990d86e9789d5c0533985472e2fc2ee0cd0692bce6",
+      "publication_bytes": 9447,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e24/BW_E24_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e24/BW_E24_CHECKPOINT.md",
+      "original_blob": "edd4c69fd01f2e73abf133ca01de82a62b40de80",
+      "original_sha256": "67e853e7cb0485f05d3c3a4b9b0f49d120ecf05f03d4fa7d85497161f914b80b",
+      "original_bytes": 41011,
+      "publication_blob": "a564efb1aa3be4dd30481ff42dbd20d224a56feb",
+      "publication_sha256": "325fae2c7b8399045168fcc5211eedda2f29185aecb3c1bdba3fc17895995a83",
+      "publication_bytes": 41018,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e24/BW_E24_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e24/BW_E24_ENTERING_FREEZE.md",
+      "original_blob": "67c58e845d3a8f37454134b7a6b4d89a7b8df2f5",
+      "original_sha256": "3f27eed99e7796100487e91163ee19552e3adc62d0a377595fa58b278f344a13",
+      "original_bytes": 8680,
+      "publication_blob": "67c58e845d3a8f37454134b7a6b4d89a7b8df2f5",
+      "publication_sha256": "3f27eed99e7796100487e91163ee19552e3adc62d0a377595fa58b278f344a13",
+      "publication_bytes": 8680,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e25/BW_E25_CHECKPOINT.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e25/BW_E25_CHECKPOINT.md",
+      "original_blob": "7ceeede4d679c092a51b0595e9cb27d3387b1c3d",
+      "original_sha256": "2b178a89b71b308c897262cc161550186d1d0a8d6a9ab7919481544fb4f03154",
+      "original_bytes": 44741,
+      "publication_blob": "ab8b296144e14443c28f1188f8be6b856b2afe9d",
+      "publication_sha256": "01d311f7688ba171c92418e5ffa235e886d7d423f7465c543b8ab2e6e749393b",
+      "publication_bytes": 44748,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/episodes/e25/BW_E25_ENTERING_FREEZE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/episodes/e25/BW_E25_ENTERING_FREEZE.md",
+      "original_blob": "0df33e80baae2d4e25f600a66ef5b4c4de06d4f0",
+      "original_sha256": "be4007964ac329b62aac182853901c818bb74724a4c01cbb03ebadbca9fd0351",
+      "original_bytes": 8799,
+      "publication_blob": "0df33e80baae2d4e25f600a66ef5b4c4de06d4f0",
+      "publication_sha256": "be4007964ac329b62aac182853901c818bb74724a4c01cbb03ebadbca9fd0351",
+      "publication_bytes": 8799,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/BW_AUDIOVISUAL_FORM.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/BW_AUDIOVISUAL_FORM.md",
+      "original_blob": "f5fcbf6ee44b2db0df313801436872f45bb996bb",
+      "original_sha256": "31fd094bc56e94570bb53ef334c15487301ff38831591b414a79d0e16eb62322",
+      "original_bytes": 69085,
+      "publication_blob": "858e025f7c1f2b1adb91f841edbecb3b5076615d",
+      "publication_sha256": "1e61ee4540583aa0dd838b3c1bf95ef11d9541c0b143a594199277add0e0f643",
+      "publication_bytes": 68785,
+      "administrative_changes": [
+        "episode access links (25)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/BW_ENSEMBLE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/BW_ENSEMBLE.md",
+      "original_blob": "5c19ee25e8ffe67a683853e962cf8920e7e546ae",
+      "original_sha256": "2c5ce88cdb21bc05f3c60c9bdc7452a6ddd011015f48c6e03dd346295337c2b1",
+      "original_bytes": 68214,
+      "publication_blob": "612a32da7d57f9d0bcd35b45e87551f8cd4fb969",
+      "publication_sha256": "9a2444610d9bac50b44a958c90007d6780db66c754f28cd6c0fa36f9b3dad367",
+      "publication_bytes": 67914,
+      "administrative_changes": [
+        "episode access links (25)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/BW_EVE_AND_AOI.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/BW_EVE_AND_AOI.md",
+      "original_blob": "22a08f40b1bb54f20041969b678b18e6c07813dc",
+      "original_sha256": "eca0e1dbea8e71bcfa1b4bbf339b5e28740efc2f64ffadcbd3e9189132431cab",
+      "original_bytes": 58094,
+      "publication_blob": "15b345b2d1d7d90fd821056bd577849ad20b6c0b",
+      "publication_sha256": "fb4f711f41603c49102f22ffe9237a3f3c9dea04060dd015230386c6da570e35",
+      "publication_bytes": 57794,
+      "administrative_changes": [
+        "episode access links (25)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/BW_FULL_SERIES_SYNTHESIS.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/BW_FULL_SERIES_SYNTHESIS.md",
+      "original_blob": "ecc3a1c428dd8ebb861015b0e1d317913dbae72e",
+      "original_sha256": "d22c48099484946a53e23621db11762328b45cc40d7caafb86dc81d25507cb30",
+      "original_bytes": 154523,
+      "publication_blob": "74db5219e6bbe35f1977af7292bd1a43a589b2f2",
+      "publication_sha256": "5587a977d793ad8e826b4c7efd2156086e4444a7bb7911f6d48d90b6d8c26675",
+      "publication_bytes": 154223,
+      "administrative_changes": [
+        "episode access links (25)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/BW_GOLF_AND_COMPETITIVE_ACCESS.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/BW_GOLF_AND_COMPETITIVE_ACCESS.md",
+      "original_blob": "5d50261e457cebba2d9f18e8f3805f97fd682381",
+      "original_sha256": "952ce7293e7b7348cb2a454191708026ed7d78af1386fbf497e2f282a5ac1dd3",
+      "original_bytes": 105485,
+      "publication_blob": "16d98078a09a5070841ba97f018961e2f94800e0",
+      "publication_sha256": "03bcc1d70b776cb9eae7d9d46de1eb14c19d7d3f494ffb86e43c5b079f55d85f",
+      "publication_bytes": 105185,
+      "administrative_changes": [
+        "episode access links (25)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/BW_MONOGRAPH_QUALIFICATION_AND_ACCEPTANCE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/BW_MONOGRAPH_QUALIFICATION_AND_ACCEPTANCE.md",
+      "original_blob": "e4988e5449ffbd37c75d35515de3ce4308ccf2a9",
+      "original_sha256": "7e7bef6cbbefd98b40a1b99c67a149cdaeb5784622cc4161b85d2acaaf415203",
+      "original_bytes": 139191,
+      "publication_blob": "e4988e5449ffbd37c75d35515de3ce4308ccf2a9",
+      "publication_sha256": "7e7bef6cbbefd98b40a1b99c67a149cdaeb5784622cc4161b85d2acaaf415203",
+      "publication_bytes": 139191,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/BW_PORTRAIT_REVIEW.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/BW_PORTRAIT_REVIEW.md",
+      "original_blob": "cece04a38d9cf846c98bff2d87a59feb2c6c8ed1",
+      "original_sha256": "19663105d083e4d35de51cf6739b87f47c1dc465d3a26c233cf8b78bf7ce4658",
+      "original_bytes": 59699,
+      "publication_blob": "cece04a38d9cf846c98bff2d87a59feb2c6c8ed1",
+      "publication_sha256": "19663105d083e4d35de51cf6739b87f47c1dc465d3a26c233cf8b78bf7ce4658",
+      "publication_bytes": 59699,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/BW_SYNTHESIS_ACCEPTANCE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/BW_SYNTHESIS_ACCEPTANCE.md",
+      "original_blob": "6c2517043cde22d3ffa521fce3f02214da17cc7f",
+      "original_sha256": "41fe1049fbf845dde30317d2ef4fdc3b9b1fefa14c6a7c094f93486f6746566f",
+      "original_bytes": 22600,
+      "publication_blob": "6c2517043cde22d3ffa521fce3f02214da17cc7f",
+      "publication_sha256": "41fe1049fbf845dde30317d2ef4fdc3b9b1fefa14c6a7c094f93486f6746566f",
+      "publication_bytes": 22600,
+      "administrative_changes": []
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/BW_SYNTHESIS_CONVERGENCE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/BW_SYNTHESIS_CONVERGENCE.md",
+      "original_blob": "32b1bb2c2b20791e8409b9667580b75353574170",
+      "original_sha256": "35ab81bb9a81671e39e8a72efdcf17470c9ab1e7ff3dbf6c94bc05639598f0cb",
+      "original_bytes": 25346,
+      "publication_blob": "8fad5044a287ec54cf097fd3ae33a7d9ffcbc295",
+      "publication_sha256": "8105ba03df85b94bacddfd70e67736678bc5be78ce4cf802acdcbf12cdab3b42",
+      "publication_bytes": 25334,
+      "administrative_changes": [
+        "episode access links (1)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/BW_SYNTHESIS_GUIDE.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/BW_SYNTHESIS_GUIDE.md",
+      "original_blob": "87cc9fa397d81a915b54c8c8b525d1dee6f57c87",
+      "original_sha256": "5fd6b04d4c8bfb3d44482bdcb46310e2dbe2cb3f1eac3d91f84d07783af5f05b",
+      "original_bytes": 13662,
+      "publication_blob": "3b6c02e46d8f875d1482fac3ccb872b767ae82a1",
+      "publication_sha256": "3604de879026c93586039c51700b5f16723666593b82801a4f549e56a6b5dc6b",
+      "publication_bytes": 13614,
+      "administrative_changes": [
+        "episode access links (4)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_AISHA_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_AISHA_CHARACTER_MONOGRAPH.md",
+      "original_blob": "2a0d33854a4bc640893df06b8e5ad141469adc07",
+      "original_sha256": "d36961c9be456c92def75eda2d8996df0feb8886ad6c16c1b38c36d69ce0d824",
+      "original_bytes": 17359,
+      "publication_blob": "7c8fd82b176a43eff440fda67cea5f9381c57582",
+      "publication_sha256": "23eccf1aa0fc3890ec4f9eb4645c2a67ca34fd12942a72cf446b5208ea1fec00",
+      "publication_bytes": 17239,
+      "administrative_changes": [
+        "episode access links (10)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_AKIHIRO_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_AKIHIRO_CHARACTER_MONOGRAPH.md",
+      "original_blob": "3c8143bd6165aeb22d1065725df6b7d6658ac84b",
+      "original_sha256": "2516a869e57413af59796a3bc899dc759460618dbbb283eacb84bfb533f6ffed",
+      "original_bytes": 20858,
+      "publication_blob": "64dae43c25794c88346c1f1d83f6023a5e17f64c",
+      "publication_sha256": "487ce933fcfe6db766d3e5415a4af518d90b649033aa9bb86c64fa02c909b2f5",
+      "publication_bytes": 20726,
+      "administrative_changes": [
+        "episode access links (11)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_ALAN_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_ALAN_CHARACTER_MONOGRAPH.md",
+      "original_blob": "07eec62306f50dc3b5f0e44177419b070d7c5579",
+      "original_sha256": "a83932836fbc73111d1151306a19b8ca81cd7aa12e5c7fd094b54a2a80cd6714",
+      "original_bytes": 27953,
+      "publication_blob": "c7fe4a4088e66e95ea12e21361417553e95f2bab",
+      "publication_sha256": "36115d14be53ca1d4d10b614b49f1c7108545d5d65b80221edaaa7400faf58c5",
+      "publication_bytes": 27833,
+      "administrative_changes": [
+        "episode access links (10)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_AMANE_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_AMANE_CHARACTER_MONOGRAPH.md",
+      "original_blob": "02ecb315c8216bd81b340abd95c7347ba7674845",
+      "original_sha256": "7da044e9b026490fd0930db83d4f7c86b193f90c4d07459aa1cb214da4966b26",
+      "original_bytes": 35505,
+      "publication_blob": "d65b3c515ef1f2cc23c898e40bef3c99d2a0f0dd",
+      "publication_sha256": "fafe709409713da4caaeecef91f59e0372f1ce172a2f651e34cdac96f53c14cf",
+      "publication_bytes": 35241,
+      "administrative_changes": [
+        "episode access links (22)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_ANRI_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_ANRI_CHARACTER_MONOGRAPH.md",
+      "original_blob": "c58fd2398129a102ad91d9323df493942c190db8",
+      "original_sha256": "c7a1f399220c98c87774e3d7657a1188d31f156c391fdd5ba7ae69d90a6e34cd",
+      "original_bytes": 14828,
+      "publication_blob": "232bd4d7eef070526b8fd401aa5bd33138992b7c",
+      "publication_sha256": "7ec0e4d84f6bf31242e18baddd633b34d03094f1b7130b64c6ff1db336325cfc",
+      "publication_bytes": 14744,
+      "administrative_changes": [
+        "episode access links (7)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_AOIS_GRANDFATHER_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_AOIS_GRANDFATHER_CHARACTER_MONOGRAPH.md",
+      "original_blob": "915b8dfafde715f1ecf0bdf48319350126924a83",
+      "original_sha256": "13a66755af89b6998d4dd328b5d5395c109b290bc5c410d7f07ddf2a85f63b0b",
+      "original_bytes": 17537,
+      "publication_blob": "e280be4153e7294fbc9ffb8c53a9d53d50df9868",
+      "publication_sha256": "1cd7ebb295caabf59b76e4bf9ba6a017fc0111a7375a997a035dc5ea5044e883",
+      "publication_bytes": 17405,
+      "administrative_changes": [
+        "episode access links (11)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_AOI_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_AOI_CHARACTER_MONOGRAPH.md",
+      "original_blob": "5a96cfdf87429c932105581fb582700d4836da56",
+      "original_sha256": "e7fbf4d44236fdc98627fc6da8d9c232f264e9b67ea81f04d6e7e9608a0f638d",
+      "original_bytes": 95467,
+      "publication_blob": "19d71ddd8525f278106619cdf32395549b5a8b98",
+      "publication_sha256": "474eb7458d63441a0153fa30b9b42b8dd34953747b6d4bea604415f195f36667",
+      "publication_bytes": 95167,
+      "administrative_changes": [
+        "episode access links (25)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_CATHERINE_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_CATHERINE_CHARACTER_MONOGRAPH.md",
+      "original_blob": "af25b7686933b94de816ce35b312dffba76e3674",
+      "original_sha256": "3eb93c160ae4d35588c764e13e0de609d73a6da4ea3cd1f55cbe3f13f10448e0",
+      "original_bytes": 19877,
+      "publication_blob": "f0bb027ef7d7ebdc2b3ce5648a2e56bd2ceb4d56",
+      "publication_sha256": "c3c68053a6fbcdbcd16e86e2cfeb92f2de09c0659d3ddaa817eb1b26eaa751b4",
+      "publication_bytes": 19745,
+      "administrative_changes": [
+        "episode access links (11)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_CHERIS_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_CHERIS_CHARACTER_MONOGRAPH.md",
+      "original_blob": "ded258a290b98bcedf2cf7ad1a37c6989d0688d1",
+      "original_sha256": "ee27bff14efdfaaa32d5116e7506253943e0717a224bb0ce9987994c8ed77357",
+      "original_bytes": 11976,
+      "publication_blob": "68d660265dd5af47c5c8fd23f8f2863ca02c4551",
+      "publication_sha256": "1bc5eecc7ef4ec8479783d484cc5e181043ff428276ea4459650d9e32bcd3ca6",
+      "publication_bytes": 11952,
+      "administrative_changes": [
+        "episode access links (2)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_CHRIS_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_CHRIS_CHARACTER_MONOGRAPH.md",
+      "original_blob": "d167316300b0d290552401ef80a185b3de5ee91d",
+      "original_sha256": "96eb07ff733fad3ccb9e1aa2182e802c87d772f558948450e3f35d1411ee154d",
+      "original_bytes": 11152,
+      "publication_blob": "78d0f34b8654f7efa69a48b02b7867c5b3cacdfa",
+      "publication_sha256": "0bd01d94919b4ce1acba14dfbe941eab50a4ab16840eeb9e6ddc322ef00aede5",
+      "publication_bytes": 11128,
+      "administrative_changes": [
+        "episode access links (2)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_ELEANOR_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_ELEANOR_CHARACTER_MONOGRAPH.md",
+      "original_blob": "a9525ee198c29c854a636883240223d8ff5613f3",
+      "original_sha256": "cc331950c07b06aa51b8250a8f53dae8ba9acce893ed0a5336e8abba1bdb30e1",
+      "original_bytes": 12830,
+      "publication_blob": "a38fddbef9b4cfee3d68d409cb37d18d3c6ac57c",
+      "publication_sha256": "131db64c387f008047ca481de19d39f51d8fa163e61ea05e7a03229f3f9410dc",
+      "publication_bytes": 12770,
+      "administrative_changes": [
+        "episode access links (5)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_EMPRESS_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_EMPRESS_CHARACTER_MONOGRAPH.md",
+      "original_blob": "68be6bd5480b50f1ba73c5d2d67e1c59128d95d7",
+      "original_sha256": "226e9f7ea911884996b3a24802a3ebf7896816204d2e2fc62b4ed9fa413de7cf",
+      "original_bytes": 20832,
+      "publication_blob": "4d588d47b59efd7a7cc65587b16b4f865931cc2e",
+      "publication_sha256": "c66590281ca4058ed445dddd1fefadd0a88188ec4f4009a920983bf629f33fef",
+      "publication_bytes": 20772,
+      "administrative_changes": [
+        "episode access links (5)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_EVE_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_EVE_CHARACTER_MONOGRAPH.md",
+      "original_blob": "51488d01567c92b6678d0c45365a44a521b9a494",
+      "original_sha256": "dbe42aaa0ba2831c6b84e01247e6db6d7bd59b34100b84d127412ed1b53b05df",
+      "original_bytes": 128995,
+      "publication_blob": "0db18216532541f1023dbd668d91757bb1ecdb47",
+      "publication_sha256": "6001ca404c6cccec90dd7eb611444dbc4301dde806e15694e47cb03ad9e45595",
+      "publication_bytes": 128695,
+      "administrative_changes": [
+        "episode access links (25)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_HARUKA_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_HARUKA_CHARACTER_MONOGRAPH.md",
+      "original_blob": "199e63797b642d14909f10f0bc70d488ad782b72",
+      "original_sha256": "d2ed11d233d410b289e86d25bce96c2b8e1beec551e6453317526b7190f3812f",
+      "original_bytes": 15361,
+      "publication_blob": "908820483028b1fd6ae0093d57540a9aea36ae0a",
+      "publication_sha256": "b7dec9d1d175ed8d46c3ea3372d3d3526a1e0cfaaa7cf9d132301ca1ad1d2c91",
+      "publication_bytes": 15313,
+      "administrative_changes": [
+        "episode access links (4)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_HELENE_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_HELENE_CHARACTER_MONOGRAPH.md",
+      "original_blob": "d38d46d0c4321b7fa1c154cb590854609f7e9d2a",
+      "original_sha256": "d162092cb7bc8fe3959f2e4dcb753ce67d5d0e2f5b4064c9ee1646fcd788924f",
+      "original_bytes": 12502,
+      "publication_blob": "519325c7d8e2b435f873d74c86eddfa655abad6b",
+      "publication_sha256": "b68c3da7e41de247af95d1bdfb76fc538c75fe30886e993324b5005cc8964d65",
+      "publication_bytes": 12442,
+      "administrative_changes": [
+        "episode access links (5)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_ICHINA_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_ICHINA_CHARACTER_MONOGRAPH.md",
+      "original_blob": "7e9afe1d8c7021b90317881b82322e3992ef76b0",
+      "original_sha256": "7a113d6b40b29db2be3f7caee4346af862c8f8ad9130c6659cf08e26fb32f4ec",
+      "original_bytes": 34399,
+      "publication_blob": "96f61ab017f951ffbc1745e998e8a39c442dfe94",
+      "publication_sha256": "83e616340d8d86701874e7452a1226030735cc53141bb27e37cdac7a5165ce28",
+      "publication_bytes": 34159,
+      "administrative_changes": [
+        "episode access links (20)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_KAEDE_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_KAEDE_CHARACTER_MONOGRAPH.md",
+      "original_blob": "2a4fe62400f18f7f576f0d67301111d38628a3b1",
+      "original_sha256": "c0b78ffd67a612202b336744edf82c818d23d95a5f270e3f4a6af7df92e8ea1c",
+      "original_bytes": 17688,
+      "publication_blob": "97c33b8c5db762bfadb83c36546a2b5a22423c5e",
+      "publication_sha256": "d1928f6a6e690264d1946609969ad1fc3c00537c33471a68fa62b3d47e80a9dc",
+      "publication_bytes": 17544,
+      "administrative_changes": [
+        "episode access links (12)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_KAORUKO_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_KAORUKO_CHARACTER_MONOGRAPH.md",
+      "original_blob": "4e8fcef64fcfce2a9b1589bb6b954f633daa984c",
+      "original_sha256": "f372892518cb81ca31d8adb9bb228982319cf9e23a3ac1404731df7a5d27f9fe",
+      "original_bytes": 17135,
+      "publication_blob": "b72d862c6607a7cd98d16a5d4d9991df83451e6e",
+      "publication_sha256": "e8b1f67735bc180eb6ebf9ffca34cbf5d4000b6d4736fb4ff974e873329c3158",
+      "publication_bytes": 17015,
+      "administrative_changes": [
+        "episode access links (10)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_KAREN_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_KAREN_CHARACTER_MONOGRAPH.md",
+      "original_blob": "f6533ade72b7ac4694e60501b3ab1c5e7ded8b3b",
+      "original_sha256": "716df1d53e1c72576536e252ca7043fc0078fce6429b1b0d995dbf0fa710ae48",
+      "original_bytes": 18943,
+      "publication_blob": "fc44c886c3d0c7c98568022f7f959257fc151c2a",
+      "publication_sha256": "86b387ff42375e66a3d042e8c561d891d7178c29c3039a914f370c1db37dc425",
+      "publication_bytes": 18883,
+      "administrative_changes": [
+        "episode access links (5)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_KAZUHIKO_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_KAZUHIKO_CHARACTER_MONOGRAPH.md",
+      "original_blob": "fab0b98e08197f4822f75fc2b23199437a652124",
+      "original_sha256": "9a263c504370caed4f3218b401cb7351bcc06803f8854ffb7dbd8765fd3f53ba",
+      "original_bytes": 22259,
+      "publication_blob": "9fa8161bd2bdfe51d98bb4183edf9c5cf25c533a",
+      "publication_sha256": "a0a8224899331d10ac45bb23149a83331ad86f2ff709b99aa4cee41a447120ad",
+      "publication_bytes": 22115,
+      "administrative_changes": [
+        "episode access links (12)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_KEVIN_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_KEVIN_CHARACTER_MONOGRAPH.md",
+      "original_blob": "9fcc41dbee1e49f6f19a5762ff11959d493021aa",
+      "original_sha256": "4e78d655ad51fd8ae1bcea1a434dbb6dc881512f6ec4d724052c2673c4bbe743",
+      "original_bytes": 10411,
+      "publication_blob": "6737d925940e5f5e881b48cfd4689ad3fa7524aa",
+      "publication_sha256": "0920bd421a29d0e8d32c6a830ecc0449a8652d1442403f121d9979f365d61c80",
+      "publication_bytes": 10363,
+      "administrative_changes": [
+        "episode access links (4)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_KINUE_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_KINUE_CHARACTER_MONOGRAPH.md",
+      "original_blob": "83a11b73a26dcf85621764de2f574d0fe986474a",
+      "original_sha256": "929daefe244fefe5a4592b49cb5c83cb16db3f728df379981e8dff8a41dc5a64",
+      "original_bytes": 30682,
+      "publication_blob": "991a01b566c790550918af037a968b8b6dae30b5",
+      "publication_sha256": "c61d7f1d6af4ccca3587cc6604f3a56f2d500968545592a19578772f06e238f3",
+      "publication_bytes": 30502,
+      "administrative_changes": [
+        "episode access links (15)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_KLEIN_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_KLEIN_CHARACTER_MONOGRAPH.md",
+      "original_blob": "b3e3174fe10b230c979a7d5580613292fc40d5db",
+      "original_sha256": "021e05fc2e8b259d5ad2e075ed5d182973e349a9983aee83b4be358f5477af0e",
+      "original_bytes": 28524,
+      "publication_blob": "90d95397579efe85995593f34f068ec862334880",
+      "publication_sha256": "fe8187a6b4b8ac025cb6995ae4552e23c2713904d9e4f68228e98f2d20bdbe23",
+      "publication_bytes": 28284,
+      "administrative_changes": [
+        "episode access links (20)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_KUTSUGI_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_KUTSUGI_CHARACTER_MONOGRAPH.md",
+      "original_blob": "7f917d6fbd5772b65c6a5ab561f97ca758e87d13",
+      "original_sha256": "28117633cf2495fd938cc0017863b9b8fc1608b1a7911b85d0941e62dd5aac8d",
+      "original_bytes": 15062,
+      "publication_blob": "3394ebeadc34f9de96dad828611c6bc0a255ec6d",
+      "publication_sha256": "8ef3ac94872345ace3b86387a0c41e49df4cb712e9e726c0dfa38cee0e90ee1b",
+      "publication_bytes": 14906,
+      "administrative_changes": [
+        "episode access links (13)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_KUYO_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_KUYO_CHARACTER_MONOGRAPH.md",
+      "original_blob": "4171602895f64b33ba46c3de95190e722a154c61",
+      "original_sha256": "0fca728bba3d3cdb660a9f097741b1b43d904c5284308aab2de901506b1261e3",
+      "original_bytes": 16296,
+      "publication_blob": "fcb76b00e9079f3c859268b23185e64b50972a47",
+      "publication_sha256": "afaae3359a303e05dcfcc66d2bac7763ed51b3bdb6f1430aa14135736eb1819b",
+      "publication_bytes": 16188,
+      "administrative_changes": [
+        "episode access links (9)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_LEO_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_LEO_CHARACTER_MONOGRAPH.md",
+      "original_blob": "ee38c37f5c9f8fcaa9f6f69159921922ede2c2eb",
+      "original_sha256": "c216b97e47ce4640aa2e5ab7e829b0760a2497bbb16a75da6e0e86d8b496d177",
+      "original_bytes": 35233,
+      "publication_blob": "17e8e2e41a80f299766e038b935569f914e182a0",
+      "publication_sha256": "223a4c6d1ddae8adbd485a76318f5657554496852b249f89cb34fe632e797466",
+      "publication_bytes": 35041,
+      "administrative_changes": [
+        "episode access links (16)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_LILY_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_LILY_CHARACTER_MONOGRAPH.md",
+      "original_blob": "8df8ae647580f199cf4fa419556934a105d65569",
+      "original_sha256": "715ff5faa18219a571b9ca26739c1c460b6a8e9229a0f7aaa567db02a0ed6487",
+      "original_bytes": 24748,
+      "publication_blob": "8cd0d4f5dada254a6d936f5f3e599dbfd3af3e1c",
+      "publication_sha256": "0ddab18357f0147f89c96f84d8bf617693471a553cab74b57fbddddea46e4d74",
+      "publication_bytes": 24508,
+      "administrative_changes": [
+        "episode access links (20)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_MICHAEL_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_MICHAEL_CHARACTER_MONOGRAPH.md",
+      "original_blob": "14f83d9e0c38e37a131ef520b4a71a44c021c0d3",
+      "original_sha256": "4f6debd481c443697aa2cfd19fc4f7b1b0d5bb092b179cd98061984dd403cce0",
+      "original_bytes": 21820,
+      "publication_blob": "c6c839c84072131a707aebc40c132957770fd569",
+      "publication_sha256": "0091d82490b9d2c315b03037628671f60479999ce469aa1d5ad2f9468ee43bde",
+      "publication_bytes": 21688,
+      "administrative_changes": [
+        "episode access links (11)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_MIZUHO_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_MIZUHO_CHARACTER_MONOGRAPH.md",
+      "original_blob": "c8f5f26e31755b8f21ba2eaa432d57888c4a4ba3",
+      "original_sha256": "35ddd98f2a1431fd232864548c83005daf8644ab859f7ff14f9767caddd53791",
+      "original_bytes": 19456,
+      "publication_blob": "bd89d2724602810cb83bc15b724a3cc0cbd3f461",
+      "publication_sha256": "1410203f3955580186f699abb1e4d831239c274ec6ad3ea3fd26e480b41d66d2",
+      "publication_bytes": 19300,
+      "administrative_changes": [
+        "episode access links (13)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_NICHOLAS_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_NICHOLAS_CHARACTER_MONOGRAPH.md",
+      "original_blob": "68e42e9e4043bd212bc06358af389559a9f89a2a",
+      "original_sha256": "68bf841c15577de8748f215c04b3342f1d44c883157cc41d68f1638a8eda0f1c",
+      "original_bytes": 14475,
+      "publication_blob": "5b7e9398459ee0bc3f6d5f673d3a673c95d7eafa",
+      "publication_sha256": "1f49a4122e0836d465d6e0be3037546fa7d15c3cff5b297c7e085ad8fe7305c2",
+      "publication_bytes": 14379,
+      "administrative_changes": [
+        "episode access links (8)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_NICHOLAS_SUBORDINATE_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_NICHOLAS_SUBORDINATE_CHARACTER_MONOGRAPH.md",
+      "original_blob": "0607e1b3a7648b4c820bfe2ac9571914405ba793",
+      "original_sha256": "9654833013589f72379097decffd2cb399030d1112bd8cc0853063197aef61d3",
+      "original_bytes": 14621,
+      "publication_blob": "de077039f29641f29d0aaad713cae90d4e8f1756",
+      "publication_sha256": "0360923782016871588fb5e9d7f3ce7d6dbe0f84390b948494009c584f6fbc47",
+      "publication_bytes": 14513,
+      "administrative_changes": [
+        "episode access links (9)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_REIKA_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_REIKA_CHARACTER_MONOGRAPH.md",
+      "original_blob": "28337e3d74bc627cd4ecc7d9fce13c26cb03dd95",
+      "original_sha256": "a5fef62e18be7e6efe94d55fbe0e9d070b6b4cfa7b4c6d0de427fefeecb15142",
+      "original_bytes": 15932,
+      "publication_blob": "603d976b40c98ee10b1ffacd8116ff02110a5198",
+      "publication_sha256": "d986288d7c95dcf8d23ef012d89c8590f0d9aaea246b4ebb7da3164a3316010c",
+      "publication_bytes": 15872,
+      "administrative_changes": [
+        "episode access links (5)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_REIYA_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_REIYA_CHARACTER_MONOGRAPH.md",
+      "original_blob": "96b60d08b71bef09efc1da62f7087f5c4427a3f1",
+      "original_sha256": "4682751f1aa96dac1002ff67f4ea55eed164ae9b63ad53bcb4a3f4b8681a224d",
+      "original_bytes": 38380,
+      "publication_blob": "01fec675b7f3c07fbd43fe9eb102606130a30f2a",
+      "publication_sha256": "b35322808dfc4d6d71ec5482c45f7500179e4328b9eab45bb6c1d04d226d2863",
+      "publication_bytes": 38164,
+      "administrative_changes": [
+        "episode access links (18)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_RIMELDA_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_RIMELDA_CHARACTER_MONOGRAPH.md",
+      "original_blob": "0ca4ab5cbf69a1c8384012f40a3159e94ec25a40",
+      "original_sha256": "c577b03114f15aab4308d3c2fb938ce1eef4658cbbc3c52c60db66ab4f132cc4",
+      "original_bytes": 13985,
+      "publication_blob": "4963933bf86fc08897197112a3d885451b5610c3",
+      "publication_sha256": "ad5a8fd71702b809620c5cba3622cb2b6d066802fb24cd1dae8164fbd30c6ccd",
+      "publication_bytes": 13937,
+      "administrative_changes": [
+        "episode access links (4)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_ROSE_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_ROSE_CHARACTER_MONOGRAPH.md",
+      "original_blob": "37993a5b836727711b6720236e73c49a361f4d6d",
+      "original_sha256": "b72de0de3a28cd7b8fef005e53c0363ffbf19d8aced48940bff6d9aaa0c48d98",
+      "original_bytes": 33325,
+      "publication_blob": "28116f4ce048d1a559d4fa1d8999e65dd871563c",
+      "publication_sha256": "57ae21cdf57f7e6cc5e79793a4820002fe8b0eefadec076a28a07171fe698cfd",
+      "publication_bytes": 33133,
+      "administrative_changes": [
+        "episode access links (16)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_SATO_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_SATO_CHARACTER_MONOGRAPH.md",
+      "original_blob": "2b5ceb4eaf810c3d12b9f4aa6e0344aea5586540",
+      "original_sha256": "baee764f47583b0d41830791516a928040d8b8a4186d84650c025c34ddf5183d",
+      "original_bytes": 8435,
+      "publication_blob": "aa51553edded2ead3159e35a221bce9e27dcd2eb",
+      "publication_sha256": "a530a6ea88820f1834c39e9fd15a7ac02cfcffe2501babfbf4ef3cf7be5876cd",
+      "publication_bytes": 8411,
+      "administrative_changes": [
+        "episode access links (2)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_SEIRA_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_SEIRA_CHARACTER_MONOGRAPH.md",
+      "original_blob": "9a3f5d2a893df6d52c894a485c8ad31a4ce996db",
+      "original_sha256": "a3154f0ea7dac9ab0809219d35c9753fa7d4faa20a953b01143dee0e451aaacf",
+      "original_bytes": 39948,
+      "publication_blob": "edbe2711e28c30e376ae6e6b9ed6e3971c869bc0",
+      "publication_sha256": "b71e9f1c1b2fed69d18638d87d987e97dd7d0b45295ec92445c1ef2efb703651",
+      "publication_bytes": 39696,
+      "administrative_changes": [
+        "episode access links (21)"
+      ]
+    },
+    {
+      "path": "series/birdie-wing/BW-ASTRA-63/synthesis/characters/BW_VIPERE_CHARACTER_MONOGRAPH.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_path": "series/birdie-wing/synthesis/characters/BW_VIPERE_CHARACTER_MONOGRAPH.md",
+      "original_blob": "7488046226f494da9575d9a6b0b6b617f677113c",
+      "original_sha256": "27f08513df55da6a0808f91082b281f5f83a0450513a5e360145b32975029a98",
+      "original_bytes": 36734,
+      "publication_blob": "16181bdae1f572c645858f4e0768e0ff873d2f9a",
+      "publication_sha256": "1fb9fdb342eb4bc1e4e53f67292c9aa1f2e2c5c9a1e0cb21855f794a5ea70b19",
+      "publication_bytes": 36602,
+      "administrative_changes": [
+        "episode access links (11)"
+      ]
+    }
+  ],
+  "private_episode_readings": [
+    {
+      "original_path": "series/birdie-wing/episodes/e01/BW_E01_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "f75d87af527520f2e2b61a9176743e51fb2d3f71570e4a9ef1a4b68cb3295d1f",
+      "original_bytes": 48880,
+      "original_blob": "711e1a98f18530adb27c8682e96c7231571831a7"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e02/BW_E02_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "788f04b644878ce6f6931fdbe754fd3851225dfb155fb078bee2a663556efaba",
+      "original_bytes": 45396,
+      "original_blob": "8738a4983c8e7837d446e2e3ddbd86124c790b12"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e03/BW_E03_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "9a8303ac0464562aff5eea871f925529f0ff8504ace80b38fb8c5937e574e4e3",
+      "original_bytes": 33750,
+      "original_blob": "5bea8b0dbac58760465eb2be6eecd8c6c0f1bd18"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e04/BW_E04_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "138842c062a31146b1f83320da1899999d8b5de86ff66b4b1a97c4c65aa29c11",
+      "original_bytes": 31983,
+      "original_blob": "2e86dea35a52c15b52a8c0d24ffbbdc76139971b"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e05/BW_E05_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "0b5c6064e08407ce6e61636c85bcdca9d9cc54d57bd89a84cf181a480c40bbc0",
+      "original_bytes": 27453,
+      "original_blob": "69b021de65f74ba984a0884b0f0c43eff327c87d"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e06/BW_E06_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "51c150cf57810bc1fda847ad6677f7e0972a5571f22f01069b9d62a07743f941",
+      "original_bytes": 31246,
+      "original_blob": "3bc5d015177a984dddeb159119eb848fab71266f"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e07/BW_E07_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "fa6394f812119256346374952209c43469e3a5c2571142af6195cbbaf0990170",
+      "original_bytes": 27890,
+      "original_blob": "d455165bd21fef62c7366eb512b14003080a6244"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e08/BW_E08_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "1552705f9d9bd2f0ff6d9a62822a8bd3fbb142dc07627bb402d91b3f77862f35",
+      "original_bytes": 30038,
+      "original_blob": "9e2029cdf82d4f1fccada4933675355bfeea906f"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e09/BW_E09_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "e693a6c724a57d8d9d8ba54956c398f77155f3c14646a37617994ea0b72fa298",
+      "original_bytes": 28630,
+      "original_blob": "e3837e7e3453d91cbda1823837974809478b65f4"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e10/BW_E10_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "244364ff2cd8ec8afa171c8581dcbf1d126dc6ebfa78714927420b926be1c7d1",
+      "original_bytes": 27196,
+      "original_blob": "970671fc8017b4177aea1b647b29c9e582314b3c"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e11/BW_E11_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "68f06261325d2bb3d12f6d5b08154756f95d204611b6230c29d05010d2fad862",
+      "original_bytes": 26741,
+      "original_blob": "83a98d52b1c6a85ca7163eba737ab64061715f3a"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e12/BW_E12_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "3e45109410345fe8516c6c6ed8e34def447bad76acd68d0cba31686a902c78a8",
+      "original_bytes": 30025,
+      "original_blob": "ddd09ab086cb92a4f652f2de7613810bb52c795e"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e13/BW_E13_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "d798d94c1f3fd9da78c3e3a476dd0960081c52eb2f44a98e5fe462df5fb68c21",
+      "original_bytes": 24259,
+      "original_blob": "a3ac13cae215f1f1b8ae0bc73f9e4b9da804cd99"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e14/BW_E14_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "6e92170f979956ac584c53c9f6cb653a353a51d46d7f60f54474d6d9f9b1f00e",
+      "original_bytes": 26544,
+      "original_blob": "5795deb32d84f8041f0055525fe532fc194887de"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e15/BW_E15_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "28f3a0a1b12eeb32b803b7874b0319ffef851ca6175842b417d676f932f7febd",
+      "original_bytes": 27308,
+      "original_blob": "d9c35639478492bfe1f502dfe090b0e45817b943"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e16/BW_E16_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "445064dd70bed37cb8443d6c08d8a8b19fa38d5d3716d23efe0fd219c0cb3c80",
+      "original_bytes": 27939,
+      "original_blob": "8099dd7fb7be27f790539c8d69933089be2f9328"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e17/BW_E17_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "3070da72cf7aa12f81b806b7d8682f4a165e8997a46edadaf3485162628005c9",
+      "original_bytes": 28561,
+      "original_blob": "f3163c04a7083d323539ed46e90a080e3ed13571"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e18/BW_E18_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "27807bcee3413cc0f715f75700bdb561f0d66d94a84d093651971454b69c4389",
+      "original_bytes": 28865,
+      "original_blob": "66e421c2db2e4bbaee47a26ae65a1a8ba3e03aa2"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e19/BW_E19_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "9b184506cb58187b64c24900facd3be6ec52d623b89a4ee7599c3a3d1a0f1df3",
+      "original_bytes": 31706,
+      "original_blob": "770bc0ac61311465476772627ad59e2311c233fa"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e20/BW_E20_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "b6f4937968cadfd383f5ac9ea90c3ac3f7a950134f5f392544256ac271b719a8",
+      "original_bytes": 29011,
+      "original_blob": "15e319371ca0baa189b6fe0717c6f7a6918b688f"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e21/BW_E21_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "ecce3c780cb2450aab949e3a2d85afe27f32bcd0a903c4bc300ab4b582bb9d69",
+      "original_bytes": 26513,
+      "original_blob": "ae9efc99eae98a68be7629e40567ce402a26cc72"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e22/BW_E22_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "a21749b5037c7c600f561cb426ff04c45fd38b1df576260881b7f855a9574500",
+      "original_bytes": 27057,
+      "original_blob": "46332a659d4a7f0a1ac3b94cdc31e9cdd46149dd"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e23/BW_E23_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "4e5967d1cca52c05a0eb384e8b881d074488a7bb690b44297db6b49f54e580e4",
+      "original_bytes": 23460,
+      "original_blob": "02b3ff296278cfb7ea3339806a29e4aa9c277da4"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e24/BW_E24_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "70cfa9758486f5bff6c1359668ea3b00bee394ea52a954ddc34df771dbb386f8",
+      "original_bytes": 25929,
+      "original_blob": "1177207d2c5522a5bd1c9f4fa945182b7a18c62e"
+    },
+    {
+      "original_path": "series/birdie-wing/episodes/e25/BW_E25_DEEP_READING.md",
+      "original_commit": "b127a7a4ed1d549ff431907500a21f27c871c81a",
+      "original_sha256": "5ca77b3c635e088b7bdb8bfbc31b458e8e1172e5caf5491322c883301ddd868a",
+      "original_bytes": 28536,
+      "original_blob": "656516e921ac871d817d2a56a84d6d882f7375eb"
+    }
+  ]
+}
