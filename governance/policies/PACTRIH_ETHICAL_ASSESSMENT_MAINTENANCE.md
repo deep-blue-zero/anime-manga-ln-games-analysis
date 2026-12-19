@@ -102,10 +102,10 @@ The first 100 CSV rows and their import pins never change. A material review fla
 
 ## Publication and failure
 
-- One instance and one continuing branch, `studies/pactrih-ethical-topology`, with at most one open PR. A PR that holds two new assessments, or that the owner has marked as a draft or with `nightly-hold`, takes no more records.
+- One instance and one continuing branch, `studies/pactrih-ethical-topology`, with at most one open PR. A PR the owner has marked as a draft or with `nightly-hold` takes no more records. A PR that holds `new_assessments_per_pr` new assessments takes no more assessments, but evidence reviews and screenings keep landing in it, without a limit per PR. A PR with no assessment publishes no score, so the CI agent may merge it without the owner.
 - The checkpoint advances to a commit only after that commit's queue was reviewed, and counts only once it is on `main`.
 - `append` is safe to repeat, and it stops if cited evidence has changed on `main` since the evaluation.
 - No commit, PR or comment when nothing changed. No force-push.
 - Stop on an ambiguous identity, a failed check, missing access or unexpected branch content, and report it. Never loosen a check to finish a run.
 
-Recurring targets are in the control file: up to five new screenings and two assessments a run, and weekly calibration. They are ceilings on attention, not quotas.
+Recurring targets are in the control file: new screenings and assessments per run, new assessments per PR, and the calibration interval. They are ceilings on attention, not quotas. Validation refuses a change that adds more assessments than `new_assessments_per_pr`. The per-run limits rest on the assessor.

@@ -341,10 +341,13 @@ def load_policy(data: bytes | None) -> dict[str, Any]:
         check(isinstance(record, str) and record.startswith("governance/reports/"),
               f"{POLICY_PATH}: ROUTINE requires pilot_acceptance_record under governance/reports/")
     workload = policy["workload"]
-    expected = {"new_screenings_per_run", "new_assessments_per_run", "calibration_interval_days"}
+    expected = {"new_screenings_per_run", "new_assessments_per_run", "new_assessments_per_pr",
+                "calibration_interval_days"}
     check(isinstance(workload, dict) and set(workload) == expected
           and all(type(value) is int and 0 <= value <= 60 for value in workload.values()),
           f"{POLICY_PATH}: workload must hold small nonnegative integers for {sorted(expected)}")
+    check(workload["new_assessments_per_pr"] >= workload["new_assessments_per_run"],
+          f"{POLICY_PATH}: new_assessments_per_pr must be at least new_assessments_per_run")
     return policy
 
 
@@ -855,6 +858,10 @@ def validate_pactrih_domain(
     errors.extend(sequence_errors(ledgers, policy))
     old_counts = {path: len(decode_jsonl_with_lines(data, path)) for path, data in published.items() if is_ledger(path)}
     added = [record for path, _line, record in _new_rows(ledgers, old_counts)]
+    new_assessments = sum(record["record_type"] == "ASSESSMENT" for record in added)
+    if base is not None and new_assessments > policy["workload"]["new_assessments_per_pr"]:
+        errors.append(f"{new_assessments} new assessments exceed new_assessments_per_pr "
+                      f"({policy['workload']['new_assessments_per_pr']}) in {POLICY_PATH}")
     scores_entry = snapshot.get(CSV_PATH)
     if scores_entry is None:
         errors.append(f"missing canonical dataset: {CSV_PATH}")

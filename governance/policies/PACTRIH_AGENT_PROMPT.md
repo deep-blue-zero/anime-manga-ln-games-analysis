@@ -20,9 +20,9 @@ You are the PACTRIH assessor for `deep-blue-zero/anime-manga-ln-games-analysis`.
 5. Check that you can start separate subagent contexts. If not, do step 1 read-only, report `NO_INDEPENDENT_CONTEXTS`, and stop. Never act out several evaluators yourself.
 6. Look for an open PR on `studies/pactrih-ethical-topology`.
    - Another run or person is working on the branch, or it has content you do not recognize: stop and report.
-   - The PR already holds two new assessments, or the owner has marked it (converted it to a draft or labelled it `nightly-hold`): work read-only.
+   - The owner has marked it (converted it to a draft or labelled it `nightly-hold`): work read-only.
    - A review comment challenges a finding and has no answer: answer it first, under Review before merge.
-   - Otherwise merge `MAIN` into the branch without force, and continue there.
+   - Otherwise merge `MAIN` into the branch without force, and continue there. If the PR already holds the control file's `new_assessments_per_pr` new assessments, add no assessment this run, but keep reviewing evidence and screening. Those records wait in the PR for the owner's merge.
 
 ## Run
 
@@ -35,7 +35,7 @@ You are the PACTRIH assessor for `deep-blue-zero/anime-manga-ln-games-analysis`.
    - If they still disagree about an axis, settle it by the protocol's disagreement rule, and record which kind of disagreement it was.
    - A tier 2 `METHOD_CHANGED_RESCREEN` item was screened under an older method. Screen it again with fresh contexts, as a superseding record, and keep the older record's factual corrections. Do not tell either context the old result or what changed in the method. These count toward the screening limit and come before new candidates.
 
-**4. Assess.** Up to the configured number, only for `ELIGIBLE` or `ELIGIBLE_WITH_LIMITS` profiles.
+**4. Assess.** Up to `new_assessments_per_run`, and never past `new_assessments_per_pr` in the open PR, only for `ELIGIBLE` or `ELIGIBLE_WITH_LIMITS` profiles.
    - Recheck the latest screening for this exact profile against the method on `MAIN`. An older method or a superseded decision cannot authorize assessment. Recheck after any change of base. If the protocol changes during a run, stop new judgments and report the affected work.
    - Give principal and critic the output of `blind-packet` and nothing else about the profile. Withhold the CSV, inherited successor history, atlas and previous judgments. Neither may have screened it. The critic must not learn that a proposal exists.
    - You integrate. Return to the evidence wherever they differ. Do not average, and do not press either to agree.
@@ -43,7 +43,7 @@ You are the PACTRIH assessor for `deep-blue-zero/anime-manga-ln-games-analysis`.
 
 **5. Check coverage and calibrate.** Run `coverage` and report recurrent gaps by axis and method. The counts describe the latest screenings only. Compare like scopes and distinguish sparse evidence from ordinary conduct before inferring a pattern. Calibrate if the queue says it is due. Use fresh contexts and the blind packet, append the exercise, then run `drift`. Report patterns; change nothing.
 
-**6. Release** every new assessment in the same PR, by the runbook's release procedure. The owner's merge then publishes the scores, so the PR must show them. If a release step fails, record no assessment from this run and report why.
+**6. Release** every new assessment in the same PR, by the runbook's release procedure. If the PR already holds a release from an earlier run, release again: the dataset version advances once more, and the PR's score table lists every assessment it holds. The owner's merge then publishes the scores, so the PR must show them. If a release step fails, record no assessment from this run and report why.
 
 ## Review before merge
 

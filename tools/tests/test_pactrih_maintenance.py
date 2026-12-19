@@ -30,7 +30,8 @@ CSV_HEADER = "Character,P,A,C,T,R,I,H,Type,Humane Regard,Moral Structure,Unit\n"
 CSV_ROW = "Old Person,5,5,5,5,5,5,5,Type,5.0,5.0,Character\n"
 POLICY = {
     "schema": pm.POLICY_SCHEMA, "operating_phase": "PILOT", "pilot_acceptance_record": None,
-    "workload": {"new_screenings_per_run": 5, "new_assessments_per_run": 2, "calibration_interval_days": 7},
+    "workload": {"new_screenings_per_run": 5, "new_assessments_per_run": 2, "new_assessments_per_pr": 2,
+                 "calibration_interval_days": 7},
 }
 PROTOCOL = "# Protocol\n\nMethod version: `{}`. Records cite this string.\n"
 BASELINE = {
@@ -454,6 +455,18 @@ class RepositoryTests(PactrihCase):
         self.put(pm.POLICY_PATH, json.dumps({**POLICY, "operating_phase": "ROUTINE",
                                              "pilot_acceptance_record": "governance/reports/ABSENT.md"}))
         self.assertIn("is absent", "\n".join(self.validate()))
+
+    def test_per_pr_assessment_limit_is_enforced(self):
+        self.put(pm.POLICY_PATH, json.dumps({**POLICY, "workload": {**POLICY["workload"], "new_assessments_per_pr": 0,
+                                                                    "new_assessments_per_run": 0}}))
+        self.write(self.screening(), self.assessment())
+        self.assertIn("1 new assessments exceed new_assessments_per_pr (0)", "\n".join(self.validate()))
+        replay = pm.validate_pactrih_domain(self.root, GitSnapshot.from_index(self.root), base=None)
+        self.assertNotIn("exceed new_assessments_per_pr", "\n".join(replay))
+
+    def test_per_pr_limit_cannot_be_below_per_run(self):
+        with self.assertRaises(DomainError):
+            pm.load_policy(json.dumps({**POLICY, "workload": {**POLICY["workload"], "new_assessments_per_pr": 1}}).encode())
 
     def activate(self):
         self.put("governance/reports/A.md", "Accepted.\n")
