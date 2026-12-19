@@ -23,7 +23,7 @@ Discovery rows route to candidates. Reconstruction grades may hint at evidence d
 | --- | --- | --- |
 | `maintenance/eligibility/`, `maintenance/calibration/exercises.jsonl`, `maintenance/checkpoint.json` | Append or update | Merge gate |
 | `maintenance/assessments/` | Append | Owner |
-| CSV, atlas, release metadata, `scripts/validate_scores.py` pins, study README and changelog | Only in the release that publishes its new assessments | Owner |
+| CSV, `data/inherited_successors.json`, atlas, release metadata, `scripts/validate_scores.py` pins, study README and changelog | Only in the release that publishes its new assessments | Owner |
 | `methodology/`, `maintenance/baseline_profiles.jsonl`, `maintenance/calibration/anchor_bank.json`, generator | Never | Owner, as separate work |
 | Anything outside `studies/pactrih-ethical-topology/` | Never | — |
 
@@ -42,7 +42,7 @@ Ledgers are JSONL, one file per subject, as `<namespace>/<subject>.jsonl`. They 
 | `TRANSITION` | A lifecycle change and the records that justify it |
 | `CALIBRATION` | One blind reassessment of an anchor |
 
-Schemas are `governance/schemas/pactrih-*.schema.json`. Evidence uses the repository's restricted canonical JSON and exact-byte hashing under its own algorithm name, `PACTRIH_EVIDENCE_SET_V1`, keyed by profile. It cannot be mistaken for a reconstruction fingerprint. The CSV remains the only published numerical authority; a vector in `ASSESSMENT` is a proposal until the owner merges its release.
+Schemas are `governance/schemas/pactrih-*.schema.json`. Evidence uses the repository's restricted canonical JSON and exact-byte hashing under its own algorithm name, `PACTRIH_EVIDENCE_SET_V1`, keyed by profile. It cannot be mistaken for a reconstruction fingerprint. The [published dataset](../../studies/pactrih-ethical-topology/data/README.md) combines the CSV with its append-only inherited corrections. A vector in `ASSESSMENT` is a proposal until the owner merges its release.
 
 ## Choosing work
 
@@ -82,7 +82,7 @@ If the runtime cannot create separate contexts, the run may do discovery and cur
 
 ## Acceptance and release
 
-**The owner's merge is the acceptance, and it publishes the scores.** Each PR that adds an assessment also carries its release: the `REVIEWED` transition, the new CSV row, the rebuilt atlas, and the updated metadata, pins and changelog. There is no separate approval list.
+**The owner's merge is the acceptance, and it publishes the scores.** Each assessment PR includes the `REVIEWED` transition, the CSV update or inherited successor, the rebuilt atlas and the updated metadata, pins and changelog. There is no separate approval list.
 
 The merge gate refuses every path that can carry a score, so no agent can supply that merge. A comment or approval does not count, because every agent acts through the owner's account.
 
@@ -92,7 +92,7 @@ Validation requires a new assessment to arrive with its release, each new row to
 
 A release needs a check in a real browser. jsdom and deterministic builds do not count. If the runtime has no browser, the PR says so and stays a draft.
 
-Inherited v12 rows cannot be corrected by editing them, because their bytes are pinned. Record `REASSESSMENT_REQUIRED` and report it. The study protocol describes a proposed successor mechanism, which is not implemented.
+The first 100 CSV rows and their import pins never change. A material review flags the current profile for reassessment and leaves its published values in force. Follow [the inherited correction procedure](../../studies/pactrih-ethical-topology/methodology/ELIGIBILITY_AND_ASSESSMENT_PROTOCOL.md#6-correcting-an-inherited-row) for a fresh screening, independent assessment and reciprocal supersession. The release appends the successor even when the numbers agree. Every earlier entry remains visible in the atlas. Only the latest publication counts toward the cohort.
 
 ## Publication and failure
 

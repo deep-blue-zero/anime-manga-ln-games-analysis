@@ -1,6 +1,10 @@
 # Data
 
-[pactrih_scores.csv](pactrih_scores.csv) is the canonical numerical source. The [release manifest](../audits/release_manifest.json) gives its version and counts. The complete original v12 header and 100 records remain a verbatim prefix; explicitly scoped character profiles are appended.
+[pactrih_scores.csv](pactrih_scores.csv) and [inherited_successors.json](inherited_successors.json) together publish the scores. The [release manifest](../audits/release_manifest.json) pins both files and gives the dataset version and counts. The CSV preserves the entire v12 header and 100 records byte for byte. New scoped profiles follow them.
+
+To read current scores, start with the CSV in order. For each inherited character with a successor, use the **last** matching entry's seven scores and description in place of the original scores and Type. Keep the identity, unit and position. Compute Humane Regard as (P + A) / 2 and Moral Structure as (C + T) / 2. The study's `validate_scores.apply_successors(root, rows)` returns these rows and their history.
+
+The generated history is append-only. Each entry links the original `baseline_id`, immediate `predecessor_id` and reviewed `assessment_id` to the same `csv_character`. An empty list leaves the CSV unchanged. A new entry preserves all prior vectors and descriptions, even when the review confirms every score. Pending reviews have no effect on the published dataset.
 
 The exact schema is `Character,P,A,C,T,R,I,H,Type,Humane Regard,Moral Structure,Unit`. `Type` is the supplied ethical description; `Unit` distinguishes the analysis unit. Every axis is an integer in 0..10; Humane Regard=(P+A)/2 and Moral Structure=(C+T)/2. Preserve identity, order, descriptions, punctuation, Unicode, and unit labels.
 
