@@ -496,10 +496,12 @@ def assessment_errors(record: Mapping[str, Any], screening: Mapping[str, Any] | 
     roles = {role: execution[role]["context_id"] for role in ("principal", "critic", "integrator")}
     if len(set(roles.values())) != 3:
         errors.append(f"{label}: principal, critic and integrator must be separate contexts")
+    used: set[str] = set()
     if screening is not None:
         used = {screening["execution"][role]["context_id"] for role in ("screener", "reviewer")}
         if used & {roles["principal"], roles["critic"]}:
             errors.append(f"{label}: a screening context must not also score the profile")
+    errors.extend(reopening_errors(record, label, set(roles.values()) | used))
     families = {execution[role]["model_family"] for role in ("principal", "critic")}
     if len(families) == 1 and execution["independence_class"] != "SAME_MODEL_FAMILY":
         errors.append(f"{label}: one model family must be reported as SAME_MODEL_FAMILY")
@@ -516,6 +518,50 @@ def assessment_errors(record: Mapping[str, Any], screening: Mapping[str, Any] | 
     errors.extend(f"{label}.{axis}: the alternative repeats the adopted score" for axis in AXES
                   if record["axes"][axis]["alternative"]["score"] == record["axes"][axis]["score"])
     return errors
+
+
+def reopening_errors(record: Mapping[str, Any], label: str, contexts: set[str]) -> list[str]:
+    """Check axes re-decided after a review comment on the unmerged PR.
+
+    Each reopening needs its own adjudicator context, a prior value for every
+    reopened axis and a written resolution. Whether the adjudicator saw only what
+    the policy allows cannot be checked here; the record states it.
+    """
+
+    errors: list[str] = []
+    seen = set(contexts)
+    for number, item in enumerate(record.get("reopenings", []), 1):
+        where = f"{label}.reopenings[{number}]"
+        adjudicator = item["adjudicator"]["context_id"]
+        if adjudicator in seen:
+            errors.append(f"{where}: the adjudicator must be a context that has not screened, scored, "
+                          "integrated or adjudicated this profile")
+        seen.add(adjudicator)
+        if set(item["prior"]) != set(item["axes"]):
+            errors.append(f"{where}: prior must give the earlier adopted score of each reopened axis, and no other")
+        for axis in item["axes"]:
+            if axis not in record["reconciliation"]["axes"]:
+                errors.append(f"{where}.{axis}: a reopened axis needs a recorded resolution")
+    return errors
+
+
+def reopening_outcomes(ledgers: Ledgers) -> dict[str, int]:
+    """Count reopened axes by the direction of the change.
+
+    Reopenings that only ever move one way are a reason to look at how reviews are
+    handled. They are not evidence that any score is wrong.
+    """
+
+    count = Counter({"axes_reopened": 0, "raised": 0, "lowered": 0, "unchanged": 0})
+    for _path, _line, record in ledgers.rows:
+        if record["record_type"] != "ASSESSMENT":
+            continue
+        for item in record.get("reopenings", []):
+            for axis, before in item["prior"].items():
+                after = record["axes"][axis]["score"]
+                count["axes_reopened"] += 1
+                count["raised" if after > before else "lowered" if after < before else "unchanged"] += 1
+    return dict(count)
 
 
 def sequence_errors(ledgers: Ledgers, policy: Mapping[str, Any]) -> list[str]:
@@ -1468,6 +1514,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         else:
             output = coverage_report(scores)
             output["screenings"] = screening_outcomes(ledgers)
+            output["review_reopenings"] = reopening_outcomes(ledgers)
     elif args.command == "phase":
         policy_file = root / POLICY_PATH
         output = load_policy(policy_file.read_bytes() if policy_file.is_file() else None)

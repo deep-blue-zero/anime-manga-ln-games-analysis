@@ -29,6 +29,8 @@ A read-only check on 2026-12-14 found that this environment starts separate suba
 
 Merging the PR publishes its scores. Before you merge, read the score table in the description and the assessment in `maintenance/assessments/`.
 
+To challenge a finding, comment on the PR. Give a fact with its location in the repository's analysis, or a question about the protocol with its passage. Naming a value you would prefer is fine, but it changes nothing by itself. A follow-up turn in the run's session, or the next run, answers each point. Where a fact or protocol answer could change a score, a fresh context that never sees your comment decides that axis again, and the assessment records it under `reopenings`. `coverage` counts reopenings by direction.
+
 To decline, do not merge. Close the PR and say why, or ask for the assessment to be removed and the release rebuilt. Nothing in an unmerged PR is published.
 
 ## Release

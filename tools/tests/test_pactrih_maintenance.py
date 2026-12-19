@@ -748,6 +748,51 @@ class MethodChangeTests(PactrihCase):
             "dispositions": {"PARTIALLY_SUPPORTED": 1}, "unsupported_axes": {"T": 1}}})
 
 
+class OwnerReviewTests(PactrihCase):
+    URL = "https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/7#issuecomment-123"
+
+    def reopened(self, **changes):
+        item = {"trigger": "PR_REVIEW", "review_url": self.URL, "axes": ["I"],
+                "question": "Can one act bear on both A and I under Reading I?", "prior": {"I": 6},
+                "adjudicator": context("adjudicator"), "outcome": "Decided from the evidence."}
+        item.update(changes)
+        record = self.assessment(reopenings=[item])
+        record["axes"]["I"]["score"] = 5
+        record["axes"]["I"]["alternative"]["score"] = 6
+        record["reconciliation"]["axes"]["I"] = "Re-decided by a fresh adjudicator after a review comment."
+        return record
+
+    def test_reopening_with_its_own_adjudicator_is_accepted(self):
+        self.assertEqual(self.problems(self.screening(), self.reopened()), [])
+
+    def test_adjudicator_must_be_a_new_context(self):
+        for role in ("principal", "critic", "integrator", "screener", "reviewer"):
+            with self.subTest(role=role):
+                self.refuse("adjudicator must be a context", self.screening(), self.reopened(adjudicator=context(role)))
+
+    def test_two_reopenings_need_two_adjudicators(self):
+        record = self.reopened()
+        record["reopenings"].append(copy.deepcopy(record["reopenings"][0]))
+        self.refuse("adjudicator must be a context", self.screening(), record)
+
+    def test_prior_must_match_the_reopened_axes(self):
+        self.refuse("prior must give", self.screening(), self.reopened(prior={"I": 6, "A": 6}))
+        self.refuse("prior must give", self.screening(), self.reopened(axes=["I", "A"]))
+
+    def test_reopened_axis_needs_a_resolution(self):
+        record = self.reopened(axes=["A"], prior={"A": 6})
+        self.refuse("A: a reopened axis needs a recorded resolution", self.screening(), record)
+
+    def test_review_url_must_point_at_this_repository(self):
+        self.refuse("review_url", self.screening(), self.reopened(review_url="https://example.com/review"))
+
+    def test_outcomes_count_direction(self):
+        rows = [(pm.partition_path(record), index, record)
+                for index, record in enumerate([self.screening(), self.reopened()], 1)]
+        self.assertEqual(pm.reopening_outcomes(pm.Ledgers(rows)),
+                         {"axes_reopened": 1, "raised": 0, "lowered": 1, "unchanged": 0})
+
+
 class DriftTests(PactrihCase):
     def test_signed_deviation_and_flags(self):
         scores = pm.load_scores((CSV_HEADER + CSV_ROW).encode())
