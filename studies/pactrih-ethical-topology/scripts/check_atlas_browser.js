@@ -17,6 +17,7 @@ const { pathToFileURL } = require('node:url');
 const study = path.resolve(__dirname, '..');
 const atlas = path.join(study, 'interactive/atlas.html');
 const manifest = JSON.parse(fs.readFileSync(path.join(study, 'audits/release_manifest.json'), 'utf8'));
+const { successors } = JSON.parse(fs.readFileSync(path.join(study, 'data/inherited_successors.json'), 'utf8'));
 const output = process.argv[2];
 const browser = [process.env.CHROME_PATH, '/opt/pw-browsers/chromium', '/usr/bin/chromium', '/usr/bin/google-chrome'].find(file => file && fs.existsSync(file));
 const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
@@ -127,6 +128,20 @@ async function check(profile) {
 
   const names = await run(() => [...document.querySelectorAll('#subjectList option')].map(option => option.value));
   assert.equal(names.length, total);
+  const latest = new Map(successors.map(item => [item.csv_character, item]));
+  for (const [name, assessment] of latest) {
+    await click('#clearSelection'); await search(name);
+    assert.equal(await text('#primaryReview'), 'Current review · ' + assessment.assessment_id);
+    assert.equal(await text('#primaryType'), assessment.description);
+    assert.deepEqual(await run(() => [...document.querySelectorAll('#primaryScores b')].map(e => Number(e.textContent))),
+      [...'PACTRIH'].map(axis => assessment.scores[axis]));
+    assert.equal(await text('#primaryHistory section:last-child h3'), 'Original v12 scores');
+    assert.ok(await run(() => ['primaryReview', 'primaryHistory'].every(id => {
+      const e = document.getElementById(id);
+      return e.offsetHeight > 0 && e.scrollWidth <= e.clientWidth;
+    })), `${name}: current and earlier reviews visible and within the panel`);
+  }
+  if (latest.size) await shot('inherited-history');
   const added = names.slice(manifest.preserved_prefix.rows); // Every scoped profile, newest last.
   for (const name of added) {
     await click('#clearSelection'); await search(name);
@@ -183,7 +198,8 @@ async function check(profile) {
   socket.close();
   console.log(JSON.stringify({ result: 'PASS', browser: product, platform: `${os.type()} ${os.release()}`,
     atlas_sha256: crypto.createHash('sha256').update(fs.readFileSync(atlas)).digest('hex'), subjects: total, units: manifest.unit_counts,
-    views_checked: views, scoped_names_checked: added.length, labels, errors: 0, external_requests: 0, screenshots: fs.readdirSync(output).sort() }, null, 2));
+    views_checked: views, scoped_names_checked: added.length, inherited_reviews_checked: latest.size,
+    labels, errors: 0, external_requests: 0, screenshots: fs.readdirSync(output).sort() }, null, 2));
 }
 
 main().then(() => process.exit(0), error => { console.error(`FAIL: ${error.message}`); process.exit(1); });

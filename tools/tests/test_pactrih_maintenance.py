@@ -4,12 +4,16 @@ from __future__ import annotations
 
 import copy
 import datetime as dt
+import hashlib
+import io
 import json
 import subprocess
 import sys
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -71,6 +75,7 @@ class PactrihCase(unittest.TestCase):
         cls.put(pm.CSV_PATH, CSV_HEADER + CSV_ROW)
         cls.first = cls.commit("evidence")
         cls.put(pm.BASELINE_PATH, json.dumps(BASELINE) + "\n")
+        cls.publish_overlay([], version="v20")
         cls.put(pm.EXERCISES_PATH, "")
         cls.put(pm.ANCHOR_BANK_PATH, json.dumps({"anchors": [
             {"csv_character": "Old Person", "configuration": "MIDDLE", "pattern": {"C": ">=5"}, "blind_ready": False}]}))
@@ -88,6 +93,13 @@ class PactrihCase(unittest.TestCase):
         target = cls.root / path
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(data if isinstance(data, bytes) else data.encode("utf-8"))
+
+    @classmethod
+    def publish_overlay(cls, entries, version="v21"):
+        data = pm.successors.encode(entries)
+        cls.put(pm.OVERLAY_PATH, data)
+        cls.put(pm.RELEASE_MANIFEST_PATH, json.dumps({"dataset_version": version, "artifacts": {
+            pm.successors.OVERLAY_PATH: {"bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}}}))
 
     @classmethod
     def commit(cls, message: str) -> str:
@@ -299,8 +311,9 @@ class LifecycleTests(PactrihCase):
                    self.transition(self.target, "CANDIDATE", "REVIEWED", decision=pm.POLICY_PATH),
                    self.review(self.target),
                    self.transition(self.target, "REVIEWED", "REASSESSMENT_REQUIRED", ["review:person-1"], 2),
+                   self.screening(screening_id="screening:person-2", supersedes_screening_id="screening:person-1"),
                    self.assessment(assessment_id="assessment:person-2", supersedes=self.target,
-                                   relation="EVIDENCE_UPDATE"),
+                                   screening_id="screening:person-2", relation="EVIDENCE_UPDATE"),
                    self.transition(self.target, "REASSESSMENT_REQUIRED", "SUPERSEDED", ["assessment:person-2"], 3)]
         self.refuse("a candidate never retires", *records, policy=self.accepted())
         promote = self.transition("assessment:person-2", "CANDIDATE", "REVIEWED", (), 4, pm.POLICY_PATH)
@@ -381,6 +394,14 @@ class EvidenceTests(PactrihCase):
 
 
 class RepositoryTests(PactrihCase):
+    def setUp(self):
+        super().setUp()
+        # Exercise the real pin check against this repository's one-row import.
+        pins = mock.patch.multiple(pm.successors, V12_ROWS=1,
+                                   V12_SHA256=hashlib.sha256((CSV_HEADER + CSV_ROW).encode()).hexdigest())
+        pins.start()
+        self.addCleanup(pins.stop)
+
     def validate(self, changed=None):
         git(self.root, "add", "-A")
         return pm.validate_pactrih_domain(self.root, GitSnapshot.from_index(self.root), base=self.base, changed=changed)
@@ -459,6 +480,148 @@ class RepositoryTests(PactrihCase):
                 self.put(pm.CSV_PATH, CSV_HEADER + row)
                 self.assertIn("changed without a REVIEWED successor", "\n".join(self.validate()))
 
+    def test_import_pin_checks_bytes_even_if_cells_are_unchanged(self):
+        self.put(pm.CSV_PATH, CSV_HEADER + CSV_ROW.replace("Type", '"Type"'))
+        self.assertIn("prefix changed", "\n".join(self.validate()))
+
+    def test_first_overlay_starts_empty_and_becomes_required(self):
+        (self.root / pm.OVERLAY_PATH).unlink()
+        self.assertIn("missing successor history", "\n".join(self.validate()))
+        self.base = self.commit("before overlays")
+        self.publish_overlay([], version="v20")
+        self.assertEqual(self.validate({pm.OVERLAY_PATH}), [])
+
+    def inherited_profile(self):
+        self.activate()
+        self.put(pm.BASELINE_PATH, json.dumps({
+            **BASELINE, "analysis_subject_id": SUBJECT, "profile_id": SUBJECT + "~inherited-v12",
+            "binding_status": "IDENTITY_ONLY", "basis_commit": self.first}) + "\n")
+        self.base = self.commit("bound identity before review")
+
+    def correction(self, number=1, score=8):
+        previous = BASELINE["baseline_id"] if number == 1 else f"assessment:person-{number - 1}"
+        screening = self.screening(screening_id=f"screening:person-{number}",
+                                   supersedes_screening_id=None if number == 1 else f"screening:person-{number - 1}")
+        assessment = self.assessment(assessment_id=f"assessment:person-{number}", supersedes=previous,
+                                     relation="EVIDENCE_UPDATE", csv_character=BASELINE["csv_character"],
+                                     screening_id=screening["screening_id"])
+        for vector in [assessment["axes"], *assessment["independent"].values()]:
+            for axis in pm.AXES:
+                vector[axis]["score"] = score
+        review = self.review(previous, number=number)
+        for record in (review, screening, assessment):
+            record["profile_id"] = SUBJECT + "~inherited-v12"
+            record["evidence_set_sha256"] = pm.evidence_digest(record["profile_id"], record["evidence"])
+        current = assessment["assessment_id"]
+        flag = self.transition(previous, "INHERITED" if number == 1 else "REVIEWED", "REASSESSMENT_REQUIRED",
+                               [review["review_id"]], number * 3 - 2)
+        accept = self.transition(current, "CANDIDATE", "REVIEWED", (), number * 3 - 1, pm.POLICY_PATH)
+        retire = self.transition(previous, "REASSESSMENT_REQUIRED", "SUPERSEDED", [current], number * 3)
+        entry = {"baseline_id": BASELINE["baseline_id"], "predecessor_id": previous, "assessment_id": current,
+                 "csv_character": BASELINE["csv_character"], "scores": {axis: score for axis in pm.AXES},
+                 "description": f"Reviewed {number}"}
+        return (review, flag, screening, assessment, accept, retire), entry
+
+    def report(self, command):
+        output = io.StringIO()
+        with redirect_stdout(output):
+            self.assertEqual(pm.main(["--repo", str(self.root), command]), 0)
+        return json.loads(output.getvalue())
+
+    def test_inherited_correction_can_be_appended_incrementally_and_published_once(self):
+        self.inherited_profile()
+        records, entry = self.correction()
+        for record in records[:2]:
+            pm.append_record(self.root, record, self.base)
+        self.assertEqual(self.validate(), [])
+        self.assertEqual(self.report("coverage")["axes"]["C"], {"M": 1})
+        for record in records[2:]:
+            pm.append_record(self.root, record, self.base)
+        self.assertIn("missing published successor", "\n".join(self.validate()))
+        self.publish_overlay([entry])
+        self.assertEqual(self.validate({pm.OVERLAY_PATH, pm.RELEASE_MANIFEST_PATH}), [])
+        self.assertEqual((self.root / pm.CSV_PATH).read_text(), CSV_HEADER + CSV_ROW)
+        self.assertEqual(self.report("coverage")["axes"]["C"], {"H": 1})
+        with mock.patch.object(pm, "drift_report", return_value={}) as drift:
+            self.report("drift")
+        self.assertEqual(pm.vector_of(drift.call_args.args[1]["Old Person"]), entry["scores"])
+
+    def test_same_scores_still_need_a_release_and_both_transitions(self):
+        self.inherited_profile()
+        records, entry = self.correction(score=5)
+        self.write(*records[:-1])
+        self.publish_overlay([entry])
+        self.assertIn("both lifecycle transitions", "\n".join(self.validate()))
+        self.write(records[-1])
+        self.publish_overlay([entry], version="v20")
+        self.assertIn("new dataset version", "\n".join(self.validate()))
+        self.publish_overlay([entry])
+        self.assertIn("must arrive with the canonical release", "\n".join(self.validate({pm.OVERLAY_PATH})))
+        self.assertEqual(self.validate({pm.OVERLAY_PATH, pm.RELEASE_MANIFEST_PATH}), [])
+        self.put(pm.OVERLAY_PATH, pm.successors.encode([{**entry, "description": "Changed"}]))
+        self.assertIn("fingerprint mismatch", "\n".join(self.validate()))
+
+    def test_reflag_and_second_correction_preserve_history_and_anchor(self):
+        self.inherited_profile()
+        first, old = self.correction()
+        self.write(*first)
+        self.publish_overlay([old])
+        self.base = self.commit("first inherited release")
+        second, new = self.correction(number=2, score=4)
+        self.write(*second[:3])
+        self.assertEqual(self.validate(), [])
+        self.assertEqual(pm.validate_pactrih_domain(self.root, GitSnapshot.from_index(self.root), base=None), [])
+        self.assertEqual(self.report("coverage")["axes"]["C"], {"H": 1})
+        self.write(*second[3:])
+        self.publish_overlay([old, new], version="v22")
+        self.assertEqual(self.validate(), [])
+        self.assertEqual(pm.validate_pactrih_domain(self.root, GitSnapshot.from_index(self.root), base=None), [])
+        self.assertEqual(self.report("coverage")["axes"]["C"], {"M": 1})
+        for entries in ([new], [{**old, "description": "Rewritten"}, new], [new, old]):
+            self.publish_overlay(entries, version="v22")
+            self.assertIn("append-only", "\n".join(self.validate()))
+
+    def test_new_assessment_cannot_claim_historical_status_in_its_own_delta(self):
+        self.inherited_profile()
+        first, old = self.correction()
+        second, new = self.correction(number=2, score=4)
+        self.write(*first, *second)
+        self.publish_overlay([old, new])
+        self.assertIn("assessment:person-1: requires the latest screening", "\n".join(self.validate()))
+
+    def test_replaying_history_still_checks_the_original_screening(self):
+        self.inherited_profile()
+        first, old = self.correction()
+        first[2]["methodology_version"] = "PACTRIH-ASSESSMENT-0.9"
+        second, new = self.correction(number=2, score=4)
+        self.write(*first, *second)
+        self.publish_overlay([old, new], version="v22")
+        git(self.root, "add", "-A")
+        found = pm.validate_pactrih_domain(self.root, GitSnapshot.from_index(self.root), base=None)
+        self.assertIn("assessment:person-1: method differs from its screening", "\n".join(found))
+
+    def test_correction_requires_same_identity_and_fresh_screening(self):
+        self.inherited_profile()
+        first, _ = self.correction()
+        (review, flag, screening, assessment, *_), _ = self.correction(number=2)
+        policy = pm.load_policy((self.root / pm.POLICY_PATH).read_bytes())
+        for changes, expected in (({"screening_id": first[2]["screening_id"]}, "fresh screening"),
+                                  ({"assessed_on": "2026-12-13"}, "fresh screening"),
+                                  ({"csv_character": "Other"}, "csv_character differs"),
+                                  ({"profile_id": PROFILE}, "profile_id differs"),
+                                  ({"analysis_subject_id": "other:person@manga"}, "analysis_subject_id differs"),
+                                  ({"relation": "INITIAL"}, "INITIAL")):
+            with self.subTest(changes=changes):
+                ledgers = pm.read_ledgers(pm.worktree_bytes(self.root))
+                for record in (*first, review, flag, screening, {**assessment, **changes}):
+                    ledgers.rows.append((pm.partition_path(record), 1, record))
+                self.assertIn(expected, "\n".join(pm.sequence_errors(ledgers, policy)))
+
+        ledgers = pm.read_ledgers(pm.worktree_bytes(self.root))
+        for record in (*first, {**review, "target_id": BASELINE["baseline_id"]}):
+            ledgers.rows.append((pm.partition_path(record), 1, record))
+        self.assertIn("baseline:old-person is not a live profile", "\n".join(pm.sequence_errors(ledgers, policy)))
+
     def test_new_judgments_use_the_method_in_force(self):
         """A screening kept only as history may cite the method it was made under."""
         first = deferred(self.screening())
@@ -525,10 +688,11 @@ class RepositoryTests(PactrihCase):
                                           pm.ELIGIBILITY_PREFIX + "a/b@c.jsonl"}, "routine"), [])
         for path in ("AGENTS.md", pm.POLICY_PATH, "characters/registry/a.jsonl", "series/a/b.md",
                      pm.BASELINE_PATH, pm.ANCHOR_BANK_PATH, study + "methodology/SCORING_PROTOCOL.md",
-                     study + "scripts/build_atlas.py", pm.CSV_PATH):
+                     study + "scripts/build_atlas.py", pm.CSV_PATH, pm.OVERLAY_PATH):
             with self.subTest(path=path):
                 self.assertTrue(pm.delta_errors({path}, "routine"))
-        self.assertEqual(pm.delta_errors({pm.CSV_PATH, study + "scripts/validate_scores.py"}, "release"), [])
+        self.assertEqual(pm.delta_errors({pm.CSV_PATH, pm.OVERLAY_PATH, study + "scripts/validate_scores.py"},
+                                         "release"), [])
         self.assertTrue(pm.delta_errors({study + "methodology/SCORING_PROTOCOL.md"}, "release"))
 
     def test_repository_without_records_needs_nothing(self):

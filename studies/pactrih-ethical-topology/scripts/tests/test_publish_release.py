@@ -1,6 +1,9 @@
 """Release-script safeguards: scores come only from assessments and other rows keep their bytes."""
 
+import json
+import shutil
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -57,6 +60,114 @@ class PublishTests(unittest.TestCase):
         source = (ROOT / release.VALIDATOR_FILE).read_text(encoding="utf-8")
         self.assertEqual(release.set_constants(source, validator.DATASET_VERSION, validator.COUNTS), source)
         self.assertEqual(release.set_pins(source, ROOT), source)
+
+
+class InheritedPublishTests(unittest.TestCase):
+    """Exercise the full publisher with synthetic ledger events in a disposable study."""
+
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.addCleanup(setattr, validator, "DATASET_VERSION", validator.DATASET_VERSION)
+        self.root = shutil.copytree(ROOT, Path(temp.name) / "study", ignore=shutil.ignore_patterns("__pycache__"))
+        self.overlay = self.root / validator.successors.OVERLAY_PATH
+        self.csv = (self.root / release.CSV_FILE).read_bytes()
+        records = validator.publication_records(self.root)
+        touched = {r["target_id"] for r in records if r["record_type"] == "TRANSITION"}
+        self.base = next(r for r in records if r["record_type"] == "BASELINE" and r["provenance_release"] == "v12"
+                         and r["profile_id"] and r["baseline_id"] not in touched)
+        self.name = self.base["csv_character"]
+        row = next(r for r in validator.load_csv(self.csv) if r["Character"] == self.name)
+        self.scores = {axis: int(row[axis]) for axis in validator.AXES}
+        self.changed = {**self.scores, "P": (self.scores["P"] + 1) % 11}
+
+    def append(self, *records):
+        path = self.root / "maintenance/assessments/fixture.jsonl"
+        with path.open("a", encoding="utf-8", newline="\n") as ledger:
+            for record in records:
+                ledger.write(json.dumps(record) + "\n")
+
+    def correction(self, scores, previous=None, *, retire=True):
+        key = f"assessment:{self.base['profile_id']}.r{2 if previous else 1}"
+        predecessor = previous or self.base["baseline_id"]
+        self.append(
+            {"record_type": "TRANSITION", "target_id": predecessor, "from": "REVIEWED" if previous else "INHERITED",
+             "to": "REASSESSMENT_REQUIRED"},
+            {"record_type": "ASSESSMENT", "assessment_id": key, "supersedes": predecessor,
+             "profile_id": self.base["profile_id"], "analysis_subject_id": self.base["analysis_subject_id"],
+             "relation": "EVIDENCE_UPDATE", "csv_character": self.name,
+             "axes": {axis: {"score": score} for axis, score in scores.items()}},
+            {"record_type": "TRANSITION", "target_id": key, "from": "CANDIDATE", "to": "REVIEWED"})
+        if retire:
+            self.append({"record_type": "TRANSITION", "target_id": predecessor, "from": "REASSESSMENT_REQUIRED",
+                         "to": "SUPERSEDED", "cites": [key]})
+        return key
+
+    def snapshot(self):
+        paths = [*validator.PINS, release.VALIDATOR_FILE, release.MANIFEST_FILE, "CHANGELOG.md"]
+        return {path: (self.root / path).read_bytes() for path in paths}
+
+    def test_unchanged_review_then_repeated_correction_preserves_history_and_is_idempotent(self):
+        first = self.correction(self.scores)
+        original = validator.successors.decode(self.overlay.read_bytes())
+        version = int(validator.DATASET_VERSION[1:])
+        result = release.publish(self.root, {self.name: "Reconfirmed"}, "2026-12-20")
+        self.assertEqual(result, [{"name": self.name, "scores": self.scores}])
+        history = validator.successors.decode(self.overlay.read_bytes())
+        self.assertEqual(history, original + [{"baseline_id": self.base["baseline_id"],
+                         "predecessor_id": self.base["baseline_id"], "assessment_id": first,
+                         "csv_character": self.name, "scores": self.scores, "description": "Reconfirmed"}])
+        self.assertEqual((self.root / release.CSV_FILE).read_bytes(), self.csv)
+        second = self.correction(self.changed, first)
+        release.publish(self.root, {self.name: "Revised"}, "2026-12-21")
+        current = validator.successors.decode(self.overlay.read_bytes())
+        self.assertEqual(current[:-1], history)
+        self.assertEqual((current[-1]["predecessor_id"], current[-1]["assessment_id"]), (first, second))
+        files = self.snapshot()
+        self.assertEqual(files[release.CSV_FILE], self.csv)
+        _, atlas, _ = validator.validate_pair(self.csv, files[release.HTML_FILE], root=self.root)
+        self.assertEqual([r[1:9] for r in atlas if r[0] == self.name], [[*self.changed.values(), "Revised"]])
+        manifest = json.loads(files[release.MANIFEST_FILE])
+        self.assertEqual(manifest["dataset_version"], f"v{version + 2}")
+        self.assertEqual(manifest["subject_count"], validator.EXPECTED_ROWS)
+        self.assertEqual(manifest["artifacts"][validator.successors.OVERLAY_PATH],
+                         {"bytes": self.overlay.stat().st_size, "sha256": validator.sha256(self.overlay.read_bytes())})
+        source = files[release.VALIDATOR_FILE].decode("utf-8")
+        self.assertEqual(release.set_pins(source, self.root), source)
+        self.assertEqual(release.released_csv(self.csv, release.reviewed_assessments(self.root), {}), (self.csv, []))
+        self.assertEqual(release.publish(self.root, {}, "2026-12-22"), [])
+        with self.assertRaisesRegex(validator.ValidationError, "names nothing to publish"):
+            release.publish(self.root, {self.name: "Overwrite"}, "2026-12-22")
+        self.append({"record_type": "TRANSITION", "target_id": second,
+                     "from": "REVIEWED", "to": "REASSESSMENT_REQUIRED"})
+        self.assertEqual(release.publish(self.root, {}, "2026-12-23"), [])
+        self.assertEqual(self.snapshot(), files)
+
+    def test_mixed_release_appends_only_the_new_scoped_row(self):
+        self.correction(self.changed)
+        self.append({**assessment(), "record_type": "ASSESSMENT", "assessment_id": "assessment:scoped",
+                     "supersedes": None, "relation": "INITIAL"},
+                    {"record_type": "TRANSITION", "target_id": "assessment:scoped", "from": "CANDIDATE", "to": "REVIEWED"})
+        descriptions = {self.name: "Revised", NAME: "New"}
+        result = release.publish(self.root, descriptions, "2026-12-20")
+        self.assertCountEqual([item["name"] for item in result], descriptions)
+        data, _ = release.released_csv(self.csv, [assessment()], {NAME: "New"})
+        self.assertEqual((self.root / release.CSV_FILE).read_bytes(), data)
+        atlas, _ = validator.load_atlas((self.root / release.HTML_FILE).read_bytes())
+        self.assertEqual(len(atlas), validator.EXPECTED_ROWS + 1)
+        self.assertEqual({r[0]: r[8] for r in atlas if r[0] in descriptions}, descriptions)
+
+    def test_explicit_description_and_reciprocal_retirement_required_before_writing(self):
+        key = self.correction(self.scores, retire=False)
+        before = self.snapshot()
+        with self.assertRaisesRegex(ValueError, "SUPERSEDED"):
+            release.publish(self.root, {self.name: "Reconfirmed"}, "2026-12-20")
+        self.append({"record_type": "TRANSITION", "target_id": self.base["baseline_id"],
+                     "from": "REASSESSMENT_REQUIRED", "to": "SUPERSEDED", "cites": [key]})
+        for types in ({}, {self.name: "  "}, {self.name: "one\ntwo"}, {self.name: "trailing\n"}):
+            with self.subTest(types=types), self.assertRaisesRegex(validator.ValidationError, "one-line description"):
+                release.publish(self.root, types, "2026-12-20")
+        self.assertEqual(self.snapshot(), before)
 
 
 if __name__ == "__main__":

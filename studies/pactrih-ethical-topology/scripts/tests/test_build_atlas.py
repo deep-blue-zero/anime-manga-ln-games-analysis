@@ -94,6 +94,37 @@ class ProjectionTests(unittest.TestCase):
         self.assertEqual(first[0], (ROOT / "interactive/atlas.html").read_bytes())
         self.assertEqual(first[1], (ROOT / "audits/projection_metadata.json").read_bytes())
 
+    def test_successor_history_round_trips_without_entering_the_projection(self):
+        template = (ROOT / "scripts/atlas_template.html").read_text(encoding="utf-8")
+        versions = [
+            {"id": "v12", "scores": self.vectors[0], "description": self.rows[0]["Type"]},
+            {"id": "assessment:first", "scores": [5] * 7,
+             "description": "Earlier </script> @@END_HISTORY@@ \u2028\u2029"},
+            {"id": "assessment:second", "scores": [1, 2, 3, 4, 5, 6, 7],
+             "description": "Current </script> @@HISTORY@@"},
+        ]
+        rows = [dict(row) for row in self.rows]
+        rows[0].update(zip(builder.AXES, map(str, versions[-1]["scores"])))
+        rows[0]["Type"] = versions[-1]["description"]
+        html, metadata = builder.generate(rows, self.reference, template, {self.names[0]: versions})
+        records, script = validator.load_atlas(html)
+        validator.check_javascript(script)
+        self.assertEqual(html.count(b"</script>"), 1)
+        history, _ = json.JSONDecoder().raw_decode(script.split("const scoreHistory=new Map(", 1)[1])
+        self.assertEqual(history, [[self.names[0], versions]])
+        self.assertEqual([r[0] for r in records], self.names)
+        self.assertTrue(all(len(r) == 16 for r in records))
+        self.assertEqual(records[0][1:9], [*versions[-1]["scores"], versions[-1]["description"]])
+        vectors = [versions[-1]["scores"], *self.vectors[1:]]
+        coordinates, pca = builder.pca(vectors)
+        self.assertEqual([r[9:11] for r in records], coordinates)
+        self.assertEqual(metadata["pca"], pca)
+        partitions, merges = builder.ward_partitions(vectors, self.names)
+        self.assertEqual(metadata["ward"]["merges_through_k8"], merges)
+        for offset, k in enumerate(builder.SOLUTIONS, 11):
+            for members in partitions[k]:
+                self.assertEqual(len({records[i][offset] for i in members}), 1)
+
     def test_embedded_text_round_trips_script_tags_and_template_tokens(self):
         template = (ROOT / "scripts/atlas_template.html").read_text(encoding="utf-8")
         for text in ("literal </script> marker", "literal @@COUNT@@ placeholder", "literal @@OTHER@@ placeholder"):

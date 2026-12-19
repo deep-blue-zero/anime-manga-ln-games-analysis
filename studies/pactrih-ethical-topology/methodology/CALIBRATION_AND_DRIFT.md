@@ -29,7 +29,9 @@ rows that show configurations evaluators tend to confuse:
 | Both ends of the regard scale | Compression toward the middle |
 
 The bank stores patterns such as `C >= 8`, not copied scores, and validation
-checks them against the CSV. An anchor is `blind_ready` only when its evidence
+checks them against the CSV before applying inherited corrections. The bank
+retains its historical reference. Drift compares with the current published
+scores, including reviewed corrections. An anchor is `blind_ready` only when its evidence
 is bound. Several useful examples are inherited rows without recorded evidence.
 They remain reference points and cannot be used for a blind exercise until an
 evidence review binds them.
@@ -37,7 +39,7 @@ evidence review binds them.
 ## Blind exercise
 
 1. The queue names due anchors, least recently tested first.
-2. `blind-packet` prints scope and evidence only. Withhold the CSV, atlas,
+2. `blind-packet` prints scope and evidence only. Withhold the CSV, successor history, atlas,
    dossiers, earlier exercises and the fact that the subject is an anchor.
    Older rows record their scope only in the display name, so their packet has no
    scope text. Do not add any; say in the record how the evaluator read it.

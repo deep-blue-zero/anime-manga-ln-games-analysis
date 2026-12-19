@@ -1,6 +1,6 @@
 # Scripts
 
-[build_atlas.py](build_atlas.py) generates the standalone v4 atlas and projection metadata from the canonical CSV, the maintained [HTML template](atlas_template.html), and the pinned [v3 reference](../data/atlas_reference.json). Without `--write` it checks byte-for-byte reproducibility. It never changes scores or acceptance pins. [validate_scores.py](validate_scores.py) independently checks the release and the preserved import lineage. Python 3.10+ and Node.js on PATH are required; no third-party Python package is needed. Run from the repository root:
+[build_atlas.py](build_atlas.py) generates the standalone v4 atlas and projection metadata from the [CSV and inherited successor history](../data/README.md), the maintained [HTML template](atlas_template.html), and the pinned [v3 reference](../data/atlas_reference.json). Without `--write` it checks byte-for-byte reproducibility. It never changes scores or acceptance pins. [validate_scores.py](validate_scores.py) independently checks the release and the preserved import lineage. Python 3.10+ and Node.js on PATH are required; no third-party Python package is needed. Run from the repository root:
 
 ```sh
 python studies/pactrih-ethical-topology/scripts/build_atlas.py
@@ -12,8 +12,8 @@ Validation checks independent current-release hashes, the verbatim 100-row prefi
 
 ## Deterministic projection specification
 
-The input order is CSV order; identity and all seven axes come solely from that
-file. Distances use raw, equally weighted, unstandardized P/A/C/T/R/I/H without
+The CSV fixes input order and identity. Apply the latest reviewed inherited
+successor where present before fitting the seven axes. Distances use raw, equally weighted, unstandardized P/A/C/T/R/I/H without
 inverting I/H. No fitting occurs separately by analysis unit or UI filter.
 
 **PCA.** Subtract each column mean and form the sample covariance matrix using
@@ -77,23 +77,23 @@ in [VALIDATION_REPORT.md](../audits/VALIDATION_REPORT.md).
 
 ## Reviewed update procedure
 
-Scores come only from a `REVIEWED` assessment in `maintenance/assessments/`. Never edit the CSV, the atlas, a pin or a hash by hand. Work on the continuing `studies/pactrih-ethical-topology` branch, from current main.
+Scores come only from a `REVIEWED` assessment in `maintenance/assessments/`. Never edit the CSV, the inherited successor history, the atlas, a pin or a hash by hand. Work on the continuing `studies/pactrih-ethical-topology` branch, from current main.
 
-1. Publish every `REVIEWED` assessment that is not in the CSV, with a one-line ethical description of each:
+1. Supply a one-line ethical description for each unpublished review. Use the exact CSV name for an inherited correction.
 
    ```sh
    python studies/pactrih-ethical-topology/scripts/publish_release.py --date YYYY-MM-DD --type "Name=Description"
    ```
 
-   [publish_release.py](publish_release.py) adds the rows, rebuilds the atlas, raises the CSV version, and updates the counts, pins, manifest and changelog together. It stops if an imported row would change. A superseding assessment replaces its predecessor's row in place.
-2. Read the diff. Compare each new row with its assessment, and review the changed projection and clusters against the specification above.
+   [publish_release.py](publish_release.py) appends new profiles and replaces superseded post-v12 rows in place. For [an inherited correction](../methodology/ELIGIBILITY_AND_ASSESSMENT_PROTOCOL.md#6-correcting-an-inherited-row), it appends the review to `data/inherited_successors.json` and preserves the import. It advances the dataset version even for an unchanged vector, rebuilds the atlas and updates counts, pins, manifest and changelog together.
+2. Read the diff. Compare each new row or inherited successor with its assessment, and review the changed projection and clusters against the specification above.
 3. Check the atlas in a real browser, offline. This needs Node.js 22+ and Chrome or Chromium, and no packages:
 
    ```sh
    CHROME_PATH=/path/to/chrome node studies/pactrih-ethical-topology/scripts/check_atlas_browser.js OUTPUT_DIR
    ```
 
-   [check_atlas_browser.js](check_atlas_browser.js) covers the views, filters, marker shapes, search, selection, radar, every scoped name, neighbors, labels, tooltip and clear, and fails on a page error or an outside request. Look at the screenshots it saves; it cannot judge appearance.
+   [check_atlas_browser.js](check_atlas_browser.js) covers the views, filters, marker shapes, search, selection, radar, every scoped name, neighbors, labels, tooltip and clear, and fails on a page error or an outside request. Look at the screenshots it saves and inspect the v12 and subsequent values for any corrected character.
 4. Rewrite [BROWSER_ACCEPTANCE.md](../audits/BROWSER_ACCEPTANCE.md) with the atlas SHA-256, the environment and what you saw.
 5. Run `publish_release.py --refresh` to update the manifest's file fingerprints. Repeat it after any later edit to a listed file.
 6. Run the three commands at the top of this page, then the repository's author preflight. The validator refuses an atlas whose hash the browser record does not name.
