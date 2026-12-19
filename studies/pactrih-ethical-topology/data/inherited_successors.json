@@ -1,4 +1,37 @@
 {
   "schema": "pactrih/inherited-successors/v1",
-  "successors": []
+  "successors": [
+    {
+      "baseline_id": "baseline:takina-inoue",
+      "predecessor_id": "baseline:takina-inoue",
+      "assessment_id": "assessment:lycoris-recoil:inoue-takina@television-anime~inherited-v12.r1",
+      "csv_character": "Takina Inoue",
+      "scores": {
+        "P": 7,
+        "A": 5,
+        "C": 7,
+        "T": 3,
+        "R": 6,
+        "I": 4,
+        "H": 7
+      },
+      "description": "Owns her own fault and keeps faith with one person at real cost; overrides others' will when stakes are high, her gravest lethal attempts stopped by Chisato"
+    },
+    {
+      "baseline_id": "baseline:chisato-nishikigi",
+      "predecessor_id": "baseline:chisato-nishikigi",
+      "assessment_id": "assessment:lycoris-recoil:nishikigi-chisato@television-anime~inherited-v12.r1",
+      "csv_character": "Chisato Nishikigi",
+      "scores": {
+        "P": 9,
+        "A": 7,
+        "C": 9,
+        "T": 5,
+        "R": 6,
+        "I": 2,
+        "H": 3
+      },
+      "description": "Refuses to kill even at the cost of her own life and leaves others' large choices with them; decides alone where her own death is concerned"
+    }
+  ]
 }

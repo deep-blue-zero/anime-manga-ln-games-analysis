@@ -1,5 +1,13 @@
 # PACTRIH Study Changelog
 
+## 2026-12-19 — Dataset v21 / Interactive Atlas v4
+
+- Publish Takina Inoue with P7 A5 C7 T3 R6 I4 H7.
+- Publish Chisato Nishikigi with P9 A7 C9 T5 R6 I2 H3.
+- `assessment:lycoris-recoil:inoue-takina@television-anime~inherited-v12.r1` supersedes `baseline:takina-inoue`. The v12 row is preserved.
+- `assessment:lycoris-recoil:nishikigi-chisato@television-anime~inherited-v12.r1` supersedes `baseline:chisato-nishikigi`. The v12 row is preserved.
+- Refit the PCA and Ward projection over 130 profiles. Among profiles already published, the cluster changes for 45 at k=8, 42 at k=10 and 38 at k=12.
+
 ## 2026-12-17 — CSV v20 / Interactive Atlas v4
 
 - Publish Onitsuka Tomari (Love Live! Superstar!! TV, S3E01–S3E12): P8 A7 C7 T3 R6 I3 H2.
