@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 366; `STALE` 15; `SUPERSEDED` 61
+- Recorded totals: `CANDIDATE` 366; `STALE` 16; `SUPERSEDED` 62
 
 ## Namespaces
 
@@ -26,7 +26,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`ascendance-of-a-bookworm`](reconstruction_index/ascendance-of-a-bookworm.md) | 2 | 2 |
 | [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 3 | 6 |
 | [`azur-lane`](reconstruction_index/azur-lane.md) | 5 | 5 |
-| [`birdie-wing`](reconstruction_index/birdie-wing.md) | 17 | 19 |
+| [`birdie-wing`](reconstruction_index/birdie-wing.md) | 17 | 20 |
 | [`blue-archive`](reconstruction_index/blue-archive.md) | 6 | 7 |
 | [`chiramune`](reconstruction_index/chiramune.md) | 6 | 6 |
 | [`classroom-of-the-elite`](reconstruction_index/classroom-of-the-elite.md) | 3 | 3 |
@@ -36,7 +36,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`genshin-impact`](reconstruction_index/genshin-impact.md) | 1 | 1 |
 | [`girls-band-cry`](reconstruction_index/girls-band-cry.md) | 1 | 1 |
 | [`harmony`](reconstruction_index/harmony.md) | 1 | 1 |
-| [`idoly-pride`](reconstruction_index/idoly-pride.md) | 4 | 4 |
+| [`idoly-pride`](reconstruction_index/idoly-pride.md) | 5 | 5 |
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
 | [`konosuba`](reconstruction_index/konosuba.md) | 63 | 63 |
@@ -116,11 +116,12 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `birdie-wing:eve@television-anime` | [`birdie-wing-eve-television-anime-monograph-ledgers-dyad-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-eve-television-anime-monograph-ledgers-dyad-20261215-01) | `CANDIDATE` | `B` | `d1988a06b8528269bd9a7b23320a38a46f22eb35` |
 | `birdie-wing:ichina-saotome@television-anime` | [`birdie-wing-ichina-saotome-television-anime-monograph-20261214-01`](reconstruction_index/birdie-wing.md#birdie-wing-ichina-saotome-television-anime-monograph-20261214-01) | `CANDIDATE` | `B` | `2a8585d08c2cab3b06a12143098d300b9e0d08eb` |
 | `birdie-wing:juha-hamilail@television-anime` | [`birdie-wing-juha-hamilail-television-anime-monograph-20261216-02`](reconstruction_index/birdie-wing.md#birdie-wing-juha-hamilail-television-anime-monograph-20261216-02) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
-| `birdie-wing:kaoruko-iijima@television-anime` | [`birdie-wing-kaoruko-iijima-television-anime-monograph-20261217-01`](reconstruction_index/birdie-wing.md#birdie-wing-kaoruko-iijima-television-anime-monograph-20261217-01) | `CANDIDATE` | `B` | `2e68b268656b0903919050016acc447ccf2d383b` |
+| `birdie-wing:kaoruko-iijima@television-anime` | [`birdie-wing-kaoruko-iijima-television-anime-monograph-ledgers-20261220-01`](reconstruction_index/birdie-wing.md#birdie-wing-kaoruko-iijima-television-anime-monograph-ledgers-20261220-01) | `CANDIDATE` | `B` | `185d4cace369227fbaac3279a600d4ee39087a02` |
+| `birdie-wing:kaoruko-iijima@television-anime` | [`birdie-wing-kaoruko-iijima-television-anime-monograph-20261217-01`](reconstruction_index/birdie-wing.md#birdie-wing-kaoruko-iijima-television-anime-monograph-20261217-01) | `SUPERSEDED` | `B` | `2e68b268656b0903919050016acc447ccf2d383b` |
 | `birdie-wing:kazuhiko-hodaka@television-anime` | [`birdie-wing-kazuhiko-hodaka-television-anime-monograph-20261215-02`](reconstruction_index/birdie-wing.md#birdie-wing-kazuhiko-hodaka-television-anime-monograph-20261215-02) | `CANDIDATE` | `C` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
 | `birdie-wing:kinue-jinguji@television-anime` | [`birdie-wing-kinue-jinguji-television-anime-monograph-20261217-03`](reconstruction_index/birdie-wing.md#birdie-wing-kinue-jinguji-television-anime-monograph-20261217-03) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
 | `birdie-wing:leo-millafoden@television-anime` | [`birdie-wing-leo-millafoden-television-anime-monograph-20261216-03`](reconstruction_index/birdie-wing.md#birdie-wing-leo-millafoden-television-anime-monograph-20261216-03) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
-| `birdie-wing:michael-barton@television-anime` | [`birdie-wing-michael-barton-television-anime-monograph-20261217-01`](reconstruction_index/birdie-wing.md#birdie-wing-michael-barton-television-anime-monograph-20261217-01) | `CANDIDATE` | `C` | `2e68b268656b0903919050016acc447ccf2d383b` |
+| `birdie-wing:michael-barton@television-anime` | [`birdie-wing-michael-barton-television-anime-monograph-20261217-01`](reconstruction_index/birdie-wing.md#birdie-wing-michael-barton-television-anime-monograph-20261217-01) | `STALE` | `C` | `2e68b268656b0903919050016acc447ccf2d383b` |
 | `birdie-wing:mizuho-himekawa@television-anime` | [`birdie-wing-mizuho-himekawa-television-anime-monograph-20261216-02`](reconstruction_index/birdie-wing.md#birdie-wing-mizuho-himekawa-television-anime-monograph-20261216-02) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
 | `birdie-wing:reiya-amuro@television-anime` | [`birdie-wing-reiya-amuro-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-reiya-amuro-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `0404760285ae41535718094dd2030ea0ab617288` |
 | `birdie-wing:rose-aleon@television-anime` | [`birdie-wing-rose-aleon-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-rose-aleon-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `0404760285ae41535718094dd2030ea0ab617288` |
@@ -162,6 +163,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `harmony:tuan-kirie@original-novel` | [`harmony-tuan-kirie-comparative-20261022-01`](reconstruction_index/harmony.md#harmony-tuan-kirie-comparative-20261022-01) | `CANDIDATE` | `E` | `1ac5215d216de2451fd3cf0ed667d90ad9df7cde` |
 | `idoly-pride:komiyama-ai@v2-cross-media` | [`idoly-pride-komiyama-ai-v2-p2-ledger-20261213-01`](reconstruction_index/idoly-pride.md#idoly-pride-komiyama-ai-v2-p2-ledger-20261213-01) | `CANDIDATE` | `B` | `5925705a086c9d0ed28b670191ae7c41da870310` |
 | `idoly-pride:nagase-kotono@v2-cross-media` | [`idoly-pride-nagase-kotono-v2-p2-ledger-20261117-01`](reconstruction_index/idoly-pride.md#idoly-pride-nagase-kotono-v2-p2-ledger-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
+| `idoly-pride:narumiya-suzu@v2-cross-media` | [`idoly-pride-narumiya-suzu-v2-cross-media-ledger-20261220-01`](reconstruction_index/idoly-pride.md#idoly-pride-narumiya-suzu-v2-cross-media-ledger-20261220-01) | `CANDIDATE` | `B` | `185d4cace369227fbaac3279a600d4ee39087a02` |
 | `idoly-pride:okuyama-sumire@v2-cross-media` | [`idoly-pride-okuyama-sumire-v2-p2-ledger-20261213-01`](reconstruction_index/idoly-pride.md#idoly-pride-okuyama-sumire-v2-p2-ledger-20261213-01) | `CANDIDATE` | `B` | `c994a5da9e57b201a755b44dd1a48cab4156c93f` |
 | `idoly-pride:suzumura-yu@v2-cross-media` | [`idoly-pride-suzumura-yu-v2-p2-ledger-20261213-01`](reconstruction_index/idoly-pride.md#idoly-pride-suzumura-yu-v2-p2-ledger-20261213-01) | `CANDIDATE` | `B` | `11840ba0ef5a24cd7bb051495f0726d8ee1b933e` |
 | `kamakura-sho:asumi-ogasawara@original-novel` | [`kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-02`](reconstruction_index/kamakura-sho.md#kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-02) | `CANDIDATE` | `B` | `58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a` |
