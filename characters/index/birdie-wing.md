@@ -469,9 +469,12 @@ Reviewed analysis subjects in the `birdie-wing` namespace of the [Character Anal
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `bw-ledger-episodes`: ANIME EPISODE S02E04, S02E05, S02E12; continuity `birdie-wing-television-anime`
   - `bw-monograph`: ANIME EPISODE: Dedicated monograph across his eight episodes, BW-E17–BW-E19 and BW-E21–BW-E25. The monograph records him absent from BW-E01–BW-E16, BW-E20 and the BW-E25 epilogue. Japanese television anime only; nothing after BW-E25 is admitted.; continuity `birdie-wing-television-anime`
 - Reviewed current evidence:
   - [`character-monograph` — Michael Barton: canonical character monograph, BW-E01–BW-E25](../../series/birdie-wing/synthesis/characters/BW_MICHAEL_BARTON_CHARACTER_MONOGRAPH.md)
+  - [`directed-relationship-ledger` — Birdie Wing character and relationship ledger: directed relationship entries involving Michael Barton](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#directed-relationship-state)
+  - [`person-level-state-ledger` — Birdie Wing character and relationship ledger: Michael Barton's person-level state rows (BW-E17–BW-E19, BW-E21–BW-E25)](../../series/birdie-wing/BW_CHARACTER_AND_RELATIONSHIP_LEDGER.md#person-level-state)
 
 <a id="mizuho-himekawa"></a>
 
