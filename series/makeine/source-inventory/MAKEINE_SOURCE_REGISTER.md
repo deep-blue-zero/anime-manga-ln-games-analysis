@@ -3,7 +3,7 @@ title: "Makeine — Source register and reconnaissance"
 artifact_id: MAKEINE_SOURCE_REGISTER
 artifact_type: source_inventory
 series: makeine
-version: "4.9"
+version: "4.10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,7 +13,7 @@ authority_generation: MAKEINE-ANIME-S01-RUN-01
 source_boundary: "LOCKED FINITE PROSE BOUNDARY COMPLETE (16/16 units, 26 EPUBs) + LOCKED FINITE ANIME S01 BOUNDARY COMPLETE (12 episodes S01E01-S01E12, 12/12 accepted: S01E01-S01E12); ARTWORKS non-narrative paratext; Official Anime Guide withheld until anime-native freeze; manga excluded"
 canonical_home: series/makeine/source-inventory/MAKEINE_SOURCE_REGISTER.md
 created: 2026-12-01
-last_updated: 2026-12-11
+last_updated: 2026-12-20
 recommended_reasoning_class: BOUNDED_STANDARD
 ---
 
@@ -35,6 +35,12 @@ The package count (26 EPUBs) does not equal the narrative work count:
 - **Post-colophon publisher advertisements (`ガ報`):** Directly verified via visual inspection of `MK-LN-V01` spine 42 (`ガ報 No. 171`) and positional verification across all numbered volumes and `SSS`. Every post-colophon `ガ報` ad spine/image is excluded from admitted narrative bundles to prevent forward exposure.
 
 **The manga adaptation remains `EXCLUDED`.** Following the frozen novel-boundary checkpoint (`checkpoints/MAKEINE_NOVEL_BOUNDARY_CHECKPOINT.md`) and V2 reconciliation (`MAKEINE-NOVEL-RECONCILIATION-01`), the Season 1 anime-native pass (`MK-ANIME-S01-RUN-01`, `S01E01`–`S01E12`, `12 / 12` episodes) is now complete and frozen (`checkpoints/MAKEINE_ANIME_S01_BOUNDARY_CHECKPOINT.md`). Comparative adaptation reconciliation (`MAKEINE_ADAPTATION_CROSSWALK.md`) and `MK-REF-ANIME-GUIDE` admission remain deferred until separate owner authorization. Future novel releases and unacquired promotional stories remain outside the locked runs.
+
+## Drama CDs
+
+**In scope since 2026-12-20 · Pending owner acquisition.** The [Season 1 exclusion](../checkpoints/MAKEINE_ANIME_S01_BOUNDARY_CHECKPOINT.md) applies to that completed run. The separate `DRAMA_CD` stream has no verified inventory, admitted tracks or readings yet.
+
+When the owner supplies the recordings, record the release title, edition, date, disc and track numbers, titles, durations and source checksums. Identify which tracks tell a story and which contain cast talk or other extras. Check for reissues and adaptations of existing stories before counting distinct works. Record release order and any spoiler dependencies before admitting tracks for analysis.
 
 ## Verified 26-package witness inventory
 
