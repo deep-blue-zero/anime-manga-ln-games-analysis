@@ -29,14 +29,18 @@ A read-only check on 2026-12-14 found that this environment starts separate suba
 
 Merging the PR publishes its scores. Before you merge, read the score table in the description and the assessment in `maintenance/assessments/`.
 
+To challenge a finding, comment on the PR. Give a fact with its location in the repository's analysis, or a question about the protocol with its passage. Naming a value you would prefer is fine, but it changes nothing by itself. A follow-up turn in the run's session, or the next run, answers each point. Where a fact or protocol answer could change a score, a fresh context that never sees your comment decides that axis again, and the assessment records it under `reopenings`. `coverage` counts reopenings by direction.
+
+If the original packet violated evidence authority or blinding, hold the PR. Require a rebuilt packet, a fresh eligibility decision and a complete independent assessment under [the invalidation procedure](PACTRIH_AGENT_PROMPT.md#check-the-original-packet-first). Check the replacement and regenerated release before merging, even when every score is unchanged. If the team cannot repeat the assessment validly, leave it unpublished.
+
 To decline, do not merge. Close the PR and say why, or ask for the assessment to be removed and the release rebuilt. Nothing in an unmerged PR is published.
 
 ## Release
 
 On the study branch, in the PR that adds the assessment:
 
-1. Append the assessment, then a `REVIEWED` transition with the control file as its decision record.
-2. Follow the reviewed update procedure in the study's `scripts/README.md`. It publishes new rows or reviewed corrections, rebuilds the atlas and updates the pins, manifest and changelog.
+1. For a new assessment, append it and a `REVIEWED` transition with the control file as its decision record. For a reopening before merge, update the pending assessment in place and retain its transition.
+2. Follow the reviewed update procedure in the study's `scripts/README.md`. If review changes a pending score, first fetch and merge current `origin/main`. Use `publish_release.py --rebuild-pending` with the date and a `--type` for every pending review. This replaces the PR's draft releases with one release based on the last published version.
 3. Describe PCA and cluster changes as effects of the new cohort, not as ethical change.
 4. Check the atlas in a real browser and record exactly what was tested. Headless Chromium through Playwright counts, if someone looks at the screenshots. jsdom does not.
 5. Run `check-delta --mode release`, `validate`, the study commands and the author preflight.

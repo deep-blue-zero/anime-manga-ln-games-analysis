@@ -86,6 +86,14 @@ Scores come only from a `REVIEWED` assessment in `maintenance/assessments/`. Nev
    ```
 
    [publish_release.py](publish_release.py) appends new profiles and replaces superseded post-v12 rows in place. For [an inherited correction](../methodology/ELIGIBILITY_AND_ASSESSMENT_PROTOCOL.md#6-correcting-an-inherited-row), it appends the review to `data/inherited_successors.json` and preserves the import. It advances the dataset version even for an unchanged vector, rebuilds the atlas and updates counts, pins, manifest and changelog together.
+
+   If review changes a score already included in the open PR, amend the pending assessment under its existing ID. Fetch and merge current `origin/main`, then rebuild with one `--type` per pending review across **all** runs in the PR.
+
+   ```sh
+   python studies/pactrih-ethical-topology/scripts/publish_release.py --rebuild-pending --date YYYY-MM-DD --type "Name=Description"
+   ```
+
+   The rebuild starts from the fetched release, checks that published ledger records are intact and replaces the draft releases with a single version following `main`. It regenerates the CSV, inherited corrections, atlas, pins, manifest and changelog together. Repeat steps 2–6. Use the ordinary command again when adding new assessments in a later run.
 2. Read the diff. Compare each new row or inherited successor with its assessment, and review the changed projection and clusters against the specification above.
 3. Check the atlas in a real browser, offline. This needs Node.js 22+ and Chrome or Chromium, and no packages:
 

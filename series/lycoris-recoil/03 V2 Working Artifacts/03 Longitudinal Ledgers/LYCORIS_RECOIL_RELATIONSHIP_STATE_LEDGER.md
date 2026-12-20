@@ -39,6 +39,16 @@ For REL-TAK-KUR-E06-001, the [E05/E06/E08 attribution recheck](../07%20Evidence%
 
 The [owner listening return](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/OWNER_LISTENING_RETURN_20261123.md#speaker-and-wording-dispositions) strengthens REL-CHI-TAK-E04-004 with Chisato’s earlier display of the owl pendant (C0278–0281, #000750). Takina supplies the E09 C0374 fist-bump exclamation (REL-CHI-TAK-E09-004) and the E12 C0115 objection after Yoshimatsu’s offer (REL-CHI-TAK-E12-002). In REL-CHI-KUS-E12-001 the owner hears a single LilyBell operative report across C0419–0420 to Itadori. Chisato is the subject of the report. The different speakers retain their separate roles in the decision and relay.
 
+### 19 December 2026 · Refusal, pursuit and rescue
+
+Apply the [TV recheck](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/SOURCE_RECHECK_20261219.md) to current retrieval. The original entries remain below.
+
+- In E10 Chisato announces closure but asks her friends where they will go. Mizuki introduces Vancouver. Kurumi decides to leave the country. Chisato suggests Germany and asks her to invite Takina someday (C0030–0050). Takina’s DA access helps her pursue Yoshimatsu. The attack order concerns Majima. It does not explain away the captive’s injury after his answer (C0132–0139, C0174).
+- `REL-CHI-YOS-E12-001` and `REL-TAK-YOS-E12-001`. Yoshimatsu offers his life, then fires at the hanging Takina. The protective shot, wound check and defense of his escape belong together. Chisato can endanger him to stop him and still want him alive. Takina fires after him and Himegama without a demonstrated hit.
+- `REL-CHI-TAK-E12-002/003/004`. The first report leaves trigger and intervention order open. Takina’s `行って` (C0153) precedes the pursuit. Chisato’s own `行って` (C0178) sends the other pair away. Takina fires again while Chisato holds her. **C0186 precedes C0190**. Chisato’s full statement about identity follows the last discharge and precedes Takina’s fear of losing her. Gratitude, the time that let them meet and the insistence that today is not their farewell sustain the bond. Agreement on acceptable means remains unproved.
+- `REL-CHI-TAK-E13-001`. **Withdraw the attack on Majima by Takina**. Preserve Fuki’s assent to the division of work, the door shot, entry, call and cable rescue. The partners save one another across the two episodes despite the unresolved conflict.
+- `REL-CHI-MAJ-E13-001`. Preserve the disagreement about whose purposes count. Replace “sustaining nonlethal duel” in current use with survival after grave mutual exposure. Chisato is wounded and held at gunpoint. She deliberately pulls Majima onto the glass. It is already failing when she fires toward his head. The cause of final failure, intent to kill and knowledge of the outcome remain open.
+
 ## 1. Responsibility
 
 This ledger tracks how recurring relationships change the behavior available to each participant.
