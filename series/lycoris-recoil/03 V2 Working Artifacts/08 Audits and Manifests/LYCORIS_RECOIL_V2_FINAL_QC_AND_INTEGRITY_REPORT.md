@@ -51,6 +51,41 @@ The TV verifier return dated 22 November and its 23 November E04, E12 and E13 re
 
 Q02/Q05/Q07/Q08/Q10/Q15/Q20 also separate matched cue, text and cut clocks from voice offset, auditory onset, mix causation and affect. The verifier routed seven TV text groups for analytical use. Source ASS edits remain outside the accepted dispositions. Keep the current source overlay with the dispute record and assign accepted character/relationship/longitudinal statements only to the ledgers with those responsibilities. None of the residuals above is necessary to establish an integrated synthesis conclusion.
 
+## 19 December 2026 TV recheck
+
+The [source record](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/SOURCE_RECHECK_20261219.md) gives Japanese turns, cuts, signal comparisons, sampling and the four independent returns. Its eight dispositions govern the cited passages in current use. Check the [revision ledger](../03%20Longitudinal%20Ledgers/LYCORIS_RECOIL_V1_TO_V2_CLAIM_REVISION_LEDGER.md#19-december-2026--current-use-of-the-tv-claims) before retrieving the historical claims or forecasts. This is a retrospective correction. The 31 readings, frozen checkpoints, previous ratings and prediction register retain their existing bytes. E01 and E02 are additional checks within the existing TV boundary.
+
+### Portrait readback
+
+The two lead observers who read their assigned portraits in isolation after the source pass had seen Japanese TV material. They received no comparative reading packet for the portrait check. Their initial retrieval identified defects. The integrator applied the revisions, then checked the text and the evidence separately. The two other portraits received a bounded integrator readback. These checks concern the changed claims within the existing qualification boundary. They confer no reconstruction grade.
+
+| Question answered from each portrait | Chisato | Takina | Yoshimatsu | Majima |
+| --- | --- | --- | --- | --- |
+| What matters to this person? | Finite time, particular people, authorship of her life | Usefulness and belonging, later a particular life | Realizing a gift as an obligation | Exposure of suppressed conflict and a worthy contest |
+| Ordinary choice and costly exception? | Accepts exercise for dessert, risks her benefactor to save her partner | Protects the café budget, risks the restored job for a lead | Returns for Mika’s food, offers his own life | Negotiates over a drink, endangers the opponent he wants to keep fighting |
+| How does the person reason? | Asks what harm could be undone and reads bodies better than motives | Tests means and separates responsibility from repair | Equates realizing talent with happiness despite refusal | Examines uneven power, selectively identifies the vulnerable |
+| How does address change? | Teasing and familiar names give way to direct protest | Polite threats, then blunt reproach and personal fear | Praise, polite distance and family claims have different audiences | A nickname or joke can open a political challenge |
+| Which relationships distinguish those choices? | Wants Mika’s recognition, thanks Yoshimatsu, hears and resists Takina | Debates Fuki, thanks Erika, holds Kurumi to repair, rescues Chisato | Intimacy with Mika, praise of Himegama, conditions for Chisato | Challenges Kusunoki, pressures Robota, grants Chisato a rest |
+| What recurs outside the crisis? | Film, food and quiet city hours | Karintō, competition and planning outings | Ohagi and pleasure at being remembered | Film discussion and aversion to bitterness |
+| What changes or comes to light? | Her knowledge and future change more than her values | A return to DA becomes useful for what it might achieve | The familiar customer’s earlier bargain becomes visible | Earlier fear helps explain the present demand for recognition |
+| What might recur and what limits it? | May withdraw to avoid grief, can accept help once found | Cooperates while a rescue remains possible there, leaves when it does not | May encourage a capacity before making a claim on it | May want a disagreement aired, with no assurance of safety |
+| Where must the reader abstain? | Precise wound, prior knowledge of rescue, knowledge of the farewell | Individual death count, intended hit, knowledge of Mika’s act | Implantation, exact offscreen act and interior life | Exact plan for the fall, certainty about survival and future conduct |
+
+| Portrait | Standalone result after repair | Source fidelity of affected claims |
+| --- | --- | --- |
+| Chisato | **PASS**. The reader can separate choosing closure, suggesting travel, resisting Takina and accepting her care. | **PASS within stated limits**. E02 C0448–0457, E06 C0234–0236 and C0322–0330, E08 C0148–0157, Q1, Q4–Q6 and Q8. The director’s retrospective view remains attributed paratext. |
+| Takina | **PASS**. Orders, actual fire, the empty pistol and later rescue are distinct decisions or constraints. | **PASS within stated limits**. E01 C0051–0079 and C0215–0230, E09 C0374 with the owner’s attribution, Q2–Q3, Q5–Q7, E13 C0404–0405 and C0441–0447. |
+| Yoshimatsu | **PASS**. His offer, threat and exposure to pursuit remain intelligible on their own. | **PASS within stated limits**. E12 C0109–0131, Q4–Q5. A claim about the heart and a taunt about Takina’s ability are his testimony. |
+| Majima | **PASS**. The demand for a contest and the danger to its participants are both visible. | **PASS within stated limits**. E13 C0115–0124, C0194–0207, Q7–Q8. Subsequent survival cannot determine prior knowledge. |
+
+### Names, speakers and knowledge
+
+Sampled openings, substantial middle passages and conclusions of the revised portraits, the two leads’ relationship, the integrated argument, violence, visual action, Alan and the source recheck. Read the affected passages on the leads with each other, Mika, Yoshimatsu, Himegama, Fuki, Erika, Sakura, Kurumi, Mizuki, Kusunoki and Majima, as well as the exchanges involving Robota and the captive. Checked the same claims in the current ledger instructions, operational profiles and evidence matrix.
+
+- `INCORRECT_IDENTITY_OR_ATTRIBUTION`. Restored Mizuki’s destination proposal, Kurumi’s naming and departure, Sakura as the patient and Chisato as the shooter on the glass. The untagged E09 fist-bump cue retains the owner’s identification. A silent picture or written cue alone cannot supply a fresh listening result.
+- `AMBIGUOUS_REFERENT`. Distinguished the addressees of the two E12 calls to go, the dark and silver weapons, the Alan pendant and the separate pug charm. Left the object of C0131 open. Retained “client” where no personal name is given (`SOURCE_REQUIRED_ANONYMITY`).
+- `KNOWLEDGE_BOUNDARY_REQUIRED`. Separated the earlier footage from the café’s later discovery, Takina’s report about the case from access to Mika’s actions, and the opening threat to the tower from later fireworks. The exact trigger order, intended injuries and cause of the final collapse remain unresolved. Native synchronized listening was unavailable for this new pass. The source record lists the affected claims.
+
 ## 6 · Major V1→V2 claims and present homes
 
 This is a major-claim crosswalk. The historical transition ledger remains the entry-level register, and the exact V1 synthesis texts remain prior-generation evidence. The V1 slugs below identify the document number and named section in `01 V1 Synthesis`. Sources in the third column explain the continuation or correction before identifying the current analytical home. A later qualification controls its covered clause.

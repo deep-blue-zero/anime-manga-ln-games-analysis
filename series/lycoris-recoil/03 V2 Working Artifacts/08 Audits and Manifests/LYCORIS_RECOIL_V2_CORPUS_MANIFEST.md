@@ -79,25 +79,25 @@ The files below and all nineteen anime-native readings are byte-identical across
 
 | Repository artifact | SHA-256 |
 |---|---|
-| [CURRENT_STATE_AND_CORPUS_MAP](../../CURRENT_STATE_AND_CORPUS_MAP.md) | `22471bbeca5e54c08eb153c8512488107bf4a0de49bba00267120314282943a7` |
+| [CURRENT_STATE_AND_CORPUS_MAP](../../CURRENT_STATE_AND_CORPUS_MAP.md) | `8143a4455a9b152b520bc72ba23b47810fad150b7d6a80d4a60ecf253639c6c9` |
 | [LYCORIS_RECOIL_V2_SOURCE_INVENTORY](../01%20Source%20Lock%20and%20Inventory/LYCORIS_RECOIL_V2_SOURCE_INVENTORY.md) | `253f8f7d4fd105235b79083d00a6f595df9bd59d49503d5f4f718e61443aa1e3` |
 | [LYCORIS_RECOIL_SUPPLEMENTARY_READING_RECEIPT](../07%20Evidence%20and%20Indexes/LYCORIS_RECOIL_SUPPLEMENTARY_READING_RECEIPT.md) | `972c4fcb9e37b7ddbc8fa466604f1475b764f4efdb8320038299f294f8644215` |
 | [LYCORIS_RECOIL_HEROINE_ARCHIVE_REFERENCE_READING](../07%20Evidence%20and%20Indexes/LYCORIS_RECOIL_HEROINE_ARCHIVE_REFERENCE_READING.md) | `704ed52667acf647e6b915df4464dbecfe86bd92e7f29cb5209b33fcac49343a` |
 | [LYCORIS_RECOIL_CROSS_SOURCE_CHARACTERIZATION_CROSSWALK](../06%20Cross-Media%20Analysis/LYCORIS_RECOIL_CROSS_SOURCE_CHARACTERIZATION_CROSSWALK.md) | `bbbf3cef3a8e85af8caa834e5cdfeaf713bf4fa19149ecae85a219573d151e98` |
-| [LYCORIS_RECOIL_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX](../07%20Evidence%20and%20Indexes/LYCORIS_RECOIL_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md) | `21a840776547c5f34db4f617f8ca65843091d5a24faf82c0d8c7c94434f65ee7` |
-| [LYCORIS_RECOIL_PRIMARY_SOURCE_LOCATOR_INDEX](../07%20Evidence%20and%20Indexes/LYCORIS_RECOIL_PRIMARY_SOURCE_LOCATOR_INDEX.md) | `5c5a20012d02519de2921c4dae73b347a9e6ecc58346b26e171302c5ef769764` |
+| [LYCORIS_RECOIL_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX](../07%20Evidence%20and%20Indexes/LYCORIS_RECOIL_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md) | `429d4e0242381c616c14d47d85331f68dcfce9a2f649e59faf19aec2ef58f9a9` |
+| [LYCORIS_RECOIL_PRIMARY_SOURCE_LOCATOR_INDEX](../07%20Evidence%20and%20Indexes/LYCORIS_RECOIL_PRIMARY_SOURCE_LOCATOR_INDEX.md) | `02dc1ad4bbc4fa957d9de99efc9f69145582e73788997f0003f20a021f510f33` |
 | [CLAIM_MATRIX](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/CLAIM_MATRIX.md) | `abd1b7cb648ba4deba3108b319381ae4a5b91f5fa70d0a5069d6f823d9c7cc0f` |
 | [SOURCE_RECHECK_20261123](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/SOURCE_RECHECK_20261123.md) | `f78a6c8a14c53cc2c83ba7bceb765a81ad12fc512cfcf72993e51a02a8ca6589` |
 | [COVERAGE_AND_OPEN_ITEMS](../07%20Evidence%20and%20Indexes/Shorts%20Audiovisual%20Reconciliation/COVERAGE_AND_OPEN_ITEMS.md) | `e150215f30fdcf3b8fc7404145b04ba390138fc785d48b8e1ba31a27ac976067` |
 | [LYCORIS_RECOIL_V2_COMPLETION_REGISTER](LYCORIS_RECOIL_V2_COMPLETION_REGISTER.md) | `6121a00157cfbd4e47b2885497e17df1ff347dd8f5f090a3cab4fde5d7d0c75b` |
-| [LYCORIS_RECOIL_V2_CHARACTER_MONOGRAPH_READINESS](LYCORIS_RECOIL_V2_CHARACTER_MONOGRAPH_READINESS.md) | `d5255380edd4e01a5cbac30b0e277b39f3f329799beaedf1a057a9ead0529291` |
-| [LYCORIS_RECOIL_CHISATO_CHARACTER_SYNTHESIS](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_CHISATO_CHARACTER_SYNTHESIS.md) | `fe105c4d43728d3302486e74b9974d4aed017baa367837fbc58cf276d9e34c92` |
-| [LYCORIS_RECOIL_TAKINA_CHARACTER_SYNTHESIS](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_TAKINA_CHARACTER_SYNTHESIS.md) | `1570ad63e62e22e7a4a722e384da166da395a111508b09bbfe3d6ac4d20e3134` |
-| [LYCORIS_RECOIL_CHISATO_TAKINA_RELATIONSHIP_SYNTHESIS](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_CHISATO_TAKINA_RELATIONSHIP_SYNTHESIS.md) | `6bac63111ea37256f8adfa368f556c81976acb4bc77e044f24dc84e7bcb68dd2` |
-| [README](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/README.md) | `18d725b53ee6a4f51ac928904a1f02e929d0575b1bec9b10b48dc8fbc109d355` |
-| [LYCORIS_RECOIL_CHARACTER_STATE_AND_MICROBEHAVIOR_LEDGER](../03%20Longitudinal%20Ledgers/LYCORIS_RECOIL_CHARACTER_STATE_AND_MICROBEHAVIOR_LEDGER.md) | `d71834c22a7f6092e9085d8cb08dcd9f70faa7501c6c71dd358ea863112a33aa` |
-| [LYCORIS_RECOIL_RELATIONSHIP_STATE_LEDGER](../03%20Longitudinal%20Ledgers/LYCORIS_RECOIL_RELATIONSHIP_STATE_LEDGER.md) | `ab29b74e80d6a6c65bada0ed787fcba12a8e76e94f65d97a1435ed252b595a0b` |
-| [LYCORIS_RECOIL_V1_TO_V2_CLAIM_REVISION_LEDGER](../03%20Longitudinal%20Ledgers/LYCORIS_RECOIL_V1_TO_V2_CLAIM_REVISION_LEDGER.md) | `0d04317909b4fa12fe76707b8fd786da259d1c2e64e88283bd5da90da577a693` |
+| [LYCORIS_RECOIL_V2_CHARACTER_MONOGRAPH_READINESS](LYCORIS_RECOIL_V2_CHARACTER_MONOGRAPH_READINESS.md) | `eb6bf57633a7fd7e1fecb773cfef04ab8124b3b04b624ccc934f9672f2a10ad2` |
+| [LYCORIS_RECOIL_CHISATO_CHARACTER_SYNTHESIS](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_CHISATO_CHARACTER_SYNTHESIS.md) | `9a52aa1749a2a002f71e6767f63a38f9f7d295cc5696c79a97c92c71fa17d36e` |
+| [LYCORIS_RECOIL_TAKINA_CHARACTER_SYNTHESIS](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_TAKINA_CHARACTER_SYNTHESIS.md) | `84d7f342756dfc8479e3c86412ac9f833c3e1832c66b5983665d99eea387f22f` |
+| [LYCORIS_RECOIL_CHISATO_TAKINA_RELATIONSHIP_SYNTHESIS](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_CHISATO_TAKINA_RELATIONSHIP_SYNTHESIS.md) | `79255afd12961d7215cbb837df81659b6fbc0fd4ee38ed34fc66e661af830320` |
+| [README](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/README.md) | `d7e3943f5279ee383c245270b7f027b1cdcd93b6e41939ef080d4e189ea09781` |
+| [LYCORIS_RECOIL_CHARACTER_STATE_AND_MICROBEHAVIOR_LEDGER](../03%20Longitudinal%20Ledgers/LYCORIS_RECOIL_CHARACTER_STATE_AND_MICROBEHAVIOR_LEDGER.md) | `0fd008a7f0e21ffa31f90678876752aeb3ce48eee5755ec899da8cb625e3d35d` |
+| [LYCORIS_RECOIL_RELATIONSHIP_STATE_LEDGER](../03%20Longitudinal%20Ledgers/LYCORIS_RECOIL_RELATIONSHIP_STATE_LEDGER.md) | `24bd9eb5446b10b2fc658d4abaa523995c90303d3905165c94afd1811a8e1494` |
+| [LYCORIS_RECOIL_V1_TO_V2_CLAIM_REVISION_LEDGER](../03%20Longitudinal%20Ledgers/LYCORIS_RECOIL_V1_TO_V2_CLAIM_REVISION_LEDGER.md) | `c67c3f4f1d172159941cc1b642e5964131e23fc72bbb81dc70bcd3ba567f38d7` |
 | [Dialogue and object audit](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/AUDIT_RECHECK_20261123.md) | `0d472757a355a1657455dfb100caeb9a16de430a944f7985e452a7dd1884727d` |
 
 ## Adopted analytical artifacts
@@ -106,9 +106,9 @@ The reviewed input identifies the exact manuscript or reviewed evidence record. 
 
 | Adopted artifact | Reviewed input SHA-256 | Publication SHA-256 |
 |---|---|---|
-| [Chisato Operational Reconstruction](../04%20Character%20Reconstruction/LYCORIS_RECOIL_CHISATO_OPERATIONAL_RECONSTRUCTION.md) | `9597654bd137bbff38b2b0737ca2acb54b25c81b822407fde0e2c7dc63125af2` | `0ca90ef2d40ca5b1c40955c7abf8fe287f12f9938054063b487267b2016bbb52` |
-| [Takina Operational Reconstruction](../04%20Character%20Reconstruction/LYCORIS_RECOIL_TAKINA_OPERATIONAL_RECONSTRUCTION.md) | `e92c17fe8025e0c7154b80692962507623f355b9501c91c08a57f339a088111e` | `0caacd003cc6ef788cd14b214147ad4f41d1867e9a32d45f266ef0420f43ea07` |
-| [Alan Yoshimatsu And Assigned Purpose](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_ALAN_YOSHIMATSU_AND_ASSIGNED_PURPOSE.md) | `c7764d129a85caa2cc0f027739f99d3011137d6f71080f39dc8f4171969327da` | `3d0967ff6704a7451935a1129bd3916739177f7af5e40dbebd3036d0736088a1` |
+| [Chisato Operational Reconstruction](../04%20Character%20Reconstruction/LYCORIS_RECOIL_CHISATO_OPERATIONAL_RECONSTRUCTION.md) | `9597654bd137bbff38b2b0737ca2acb54b25c81b822407fde0e2c7dc63125af2` | `53ff667b37d212e17215b2ff6be0c7f9855e77486d1c9f0d9ba4372c31d4a520` |
+| [Takina Operational Reconstruction](../04%20Character%20Reconstruction/LYCORIS_RECOIL_TAKINA_OPERATIONAL_RECONSTRUCTION.md) | `e92c17fe8025e0c7154b80692962507623f355b9501c91c08a57f339a088111e` | `a478cb7ad7a64804060e668c3b78f6e1687148ba710b586a4ebc070d8967ee8a` |
+| [Alan Yoshimatsu And Assigned Purpose](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_ALAN_YOSHIMATSU_AND_ASSIGNED_PURPOSE.md) | `c7764d129a85caa2cc0f027739f99d3011137d6f71080f39dc8f4171969327da` | `63f2e053381e6593e0ea2fce8ca6017598c4da14052b95ed8d7710b63cbc9cf9` |
 | [Cafe Lycoreco Ordinary Life](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_CAFE_LYCORECO_ORDINARY_LIFE.md) | `ddb6f8835172c760b9282eeb2a612c38436818cb52b18e96e6f3620cdcefc910` | `a6d8c36fa7cabeb3d9345e7209a9c215b78a006433c33ac0af7ef19052a05c30` |
 | [Clarisse Character Synthesis](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_CLARISSE_CHARACTER_SYNTHESIS.md) | `0cb02b469419a8457c02892ec69c014b1ae37f81c64ad78c9b25eeff2a84cfb5` | `b4eada58df8639866be26d71b00b8b3184501f6d3a5252d58dcaed762ad19402` |
 | [Da Lycoris Lilybell Institutional Legitimacy](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_DA_LYCORIS_LILYBELL_INSTITUTIONAL_LEGITIMACY.md) | `f35c8fc8a1ce135671cc298f7a3461964ad8a945c8ef2d91ff9f64801e889be5` | `af1d9ccf2c82c73547b04f6ab78f5802b23c635c4cea2acf087a8026fcb154cf` |
@@ -123,30 +123,31 @@ The reviewed input identifies the exact manuscript or reviewed evidence record. 
 | [Kurumi Character Synthesis](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_KURUMI_CHARACTER_SYNTHESIS.md) | `3149d57857de37f206bd228a3be7cf6f22d89fae07fa8576a38307894d3e57fa` | `0670872dc274d7713bdd90b5abc993f1c2b0f1cb32f2e444b658f23c6b568d3b` |
 | [Kusunoki Character Synthesis](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_KUSUNOKI_CHARACTER_SYNTHESIS.md) | `52b9ce2d7e0e695900afda578fe3389d068f479ad95c5b79cd440f84bb724f7e` | `26c32195329eeb6a45d7271ef704b1960fd00cbacd325906e6d507a265e1f5a5` |
 | [Madame Character Synthesis](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_MADAME_CHARACTER_SYNTHESIS.md) | `20ef88b1473ff54867e0264f339727dee91d3f574f164ceb8f3e173c6102fcd4` | `43743d017f32a1c995a46199a5bbe941ba7ab21d1d3ce7fc695666125b8a43f5` |
-| [Majima Character Synthesis](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_MAJIMA_CHARACTER_SYNTHESIS.md) | `84eb1bf0fbb48165b6e4b56fc2d515f8deb98bc24acf82aa5e77d44908bb29c7` | `f218d0b1b66932a397425421eb0934c11024380446bf52ff4e85aa2bcec72c2f` |
+| [Majima Character Synthesis](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_MAJIMA_CHARACTER_SYNTHESIS.md) | `84eb1bf0fbb48165b6e4b56fc2d515f8deb98bc24acf82aa5e77d44908bb29c7` | `ee0bc01a23004bcfaae44f67b6b616f4afb0e437eb902c96e5aea44eaf5e689b` |
 | [Mika Character Synthesis](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_MIKA_CHARACTER_SYNTHESIS.md) | `838b233e2401b310c3d65d8df8fc835273777460574802e8f544ea98cb810a32` | `227d53de9faf9b4d65d49fca6a7ca09a35f0c81eee737b227b4cb3e1a94626ad` |
 | [Mizukawa Character Synthesis](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_MIZUKAWA_CHARACTER_SYNTHESIS.md) | `f6c0fa8e6a0c8fdec2f85eea28ce973c4e983650a4589be87681d689920e389d` | `1b9c1b0e4edd7183b01b6e4f65969dd006959ad3707b69395179b82123cd9785` |
 | [Mizuki Character Synthesis](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_MIZUKI_CHARACTER_SYNTHESIS.md) | `e834790471a112eb1cebc62a19bb7351b960621c111ff90d1e4f302cd54253af` | `f02158c4580a5c1e7b38cb6a87c83b45947a822c132e93012ee5e7282e094d9a` |
 | [Robota Character Synthesis](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_ROBOTA_CHARACTER_SYNTHESIS.md) | `380f8a1437646c38d75e38bb354a55df497925dff255ddf143c175a9d653e554` | `0a86d5e9553d2b43edc4315cd0cec0524f1b9fde36d4d89179594abfa4e21d21` |
 | [Sakura Character Synthesis](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_SAKURA_CHARACTER_SYNTHESIS.md) | `baf818b3eb647e036520c9e3db0fe40bfa42b290184c149a56673915a4120331` | `5963b4ffdb7f7cd25ead96aef46967fa0269d46cb28d6d7ae3c6d69e1fe81877` |
 | [Tokuda Character Synthesis](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_TOKUDA_CHARACTER_SYNTHESIS.md) | `e25eaffe823b433918f187462316a579eb41be3251ff74f6a27df42b32782645` | `6a62084a828954de664e544a7afcf912c640bd7bf570dc32f4dbfc2099db781b` |
-| [V2 Integrated Synthesis](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_V2_INTEGRATED_SYNTHESIS.md) | `c68506c2fab9d14350172844c43c08d2f30426b5ea6399cd57144ccce604cc3e` | `58351b75f18fffa961c961900331688ad19549dd7ffd78e1432c2f915c4dc377` |
-| [Violence Nonlethality And Action Ethics](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_VIOLENCE_NONLETHALITY_AND_ACTION_ETHICS.md) | `3d81a2503713514a0e3c23da14b21ed748a6fdb4e0a54da7c77c607093d0501c` | `e993168bd6856dc75c8eddb40aaf7bee514e5099ba5a8364930d080637ce1275` |
-| [Visual Action Cinematography](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_VISUAL_ACTION_CINEMATOGRAPHY.md) | `3f077985256f6d74f6e4eb288ed59500f348790ec9045497291cedaf6491b924` | `56a6a99f9c6ecd3fbdde60a0002c3836f2bf6712fe834afd2906f45f83e15498` |
-| [Yoshimatsu Character Synthesis](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_YOSHIMATSU_CHARACTER_SYNTHESIS.md) | `689b7f4f7570e9303d788f6b7d19f6306d2ef050694653adc6ddbda2183e4942` | `80180ff97b71effcd7f462c29fb7324a36793b83ae917ab4a52e3c9044049edd` |
+| [V2 Integrated Synthesis](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_V2_INTEGRATED_SYNTHESIS.md) | `c68506c2fab9d14350172844c43c08d2f30426b5ea6399cd57144ccce604cc3e` | `81b3c165071cadc0fa46bd7ef61ec5c6e98ebe34e5063f74f311406922f372e4` |
+| [Violence Nonlethality And Action Ethics](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_VIOLENCE_NONLETHALITY_AND_ACTION_ETHICS.md) | `3d81a2503713514a0e3c23da14b21ed748a6fdb4e0a54da7c77c607093d0501c` | `2e515c7456d36f93c2e8e476e7f718cab1cb6582054c76f4dd46d9cb9ba59378` |
+| [Visual Action Cinematography](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_VISUAL_ACTION_CINEMATOGRAPHY.md) | `3f077985256f6d74f6e4eb288ed59500f348790ec9045497291cedaf6491b924` | `c068eed402d02dfe149e31a2d7871b3e1ecee6292bfdf40f50b9fcd81b6c93e9` |
+| [Yoshimatsu Character Synthesis](../05%20Specialist%20Synthesis/LYCORIS_RECOIL_YOSHIMATSU_CHARACTER_SYNTHESIS.md) | `689b7f4f7570e9303d788f6b7d19f6306d2ef050694653adc6ddbda2183e4942` | `6261bd1de5a406f1722f9db214102b80c4f7bf4a776cc301836d2ece6429419e` |
 | [Source Recheck E05 E06 E08](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/SOURCE_RECHECK_E05_E06_E08.md) | `2a76119ddeb5c65754a8842e20aa3f29c64c22a66090a83bb2a85aad9b1e3b36` | `0f0934171417c2990a73dca8ab2d54a68b5153b45f6d705145b7f459eb1cb249` |
-| [V2 Final Qc And Integrity Report](LYCORIS_RECOIL_V2_FINAL_QC_AND_INTEGRITY_REPORT.md) | `ff7a95d962675acb62dbe68126e7d7267b400c707fc2e6e5ce7c3f8e60dc5777` | `655fc9d8d8ea16d36c8f756683a0ed08f14d045c9162c8a2be447847bbe428f4` |
+| [V2 Final Qc And Integrity Report](LYCORIS_RECOIL_V2_FINAL_QC_AND_INTEGRITY_REPORT.md) | `ff7a95d962675acb62dbe68126e7d7267b400c707fc2e6e5ce7c3f8e60dc5777` | `4163b382402993adae3a74f486875fb275cf3581b5866480e9051179b5653b96` |
 | [Withheld Reconstruction Evaluation](LYCORIS_RECOIL_WITHHELD_RECONSTRUCTION_EVALUATION.md) | `de84f653a58bec383c35045776c00e42e7b5b7dfeefaa1a6eae5004fb250bfde` | `d435239c2984c697f7a9ad3b2cef30fa5772f77e8ac327e8dc602eff7582a086` |
 
 ## Retrospective audiovisual follow-up
 
-The owner’s listening return adds current-use corrections to the previously published V2 release. The rows above give current publication digests where the follow-up revised an existing listed file. Their reviewed-input digests retain the original acceptance evidence. The exact earlier published trees remain available through PR #712. The follow-up changes no source admission, frozen reading or checkpoint.
+The owner’s listening return adds current-use corrections to the previously published V2 release. The rows above give current publication digests where the follow-up revised an existing listed file. Their reviewed-input digests retain the original acceptance evidence. The exact earlier published trees remain available through PR #712. The follow-up changes no source admission, frozen reading or checkpoint. The 19 December TV recheck adds an attributable correction at that same boundary. The current publication digests include its use in the ledgers, portraits, other syntheses and retrieval routes. Earlier reviewed inputs and historical rulings remain intact.
 
 | Additional evidence or route | Current publication SHA-256 |
 |---|---|
 | [Shorts owner listening return](../07%20Evidence%20and%20Indexes/Shorts%20Audiovisual%20Reconciliation/OWNER_LISTENING_RETURN_20261123.md) | `a4fec96fc7051ac15357dc0b868f0bd617ee18dbefdd1531e58309cc67ef4575` |
 | [Shorts reconciliation README](../07%20Evidence%20and%20Indexes/Shorts%20Audiovisual%20Reconciliation/README.md) | `c33b20e4f4c0a5b5db8fcad42af35b08d89f2133481e840fd6d7e4b29d8843ae` |
 | [TV owner listening return](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/OWNER_LISTENING_RETURN_20261123.md) | `fee81bf2b2d846823fd0cc43c292a813170a494b68b112aa4847f73cc7ed92bb` |
+| [TV agency, force and exposure recheck](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/SOURCE_RECHECK_20261219.md) | `06b84beb28dbc8fdcf36ad33bcb64fd3eb345dfd58726e5dfaffd52c8fdcd3dd` |
 
 ## Release boundary and future intake
 

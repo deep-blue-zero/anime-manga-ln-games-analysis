@@ -46,6 +46,20 @@ The [23 November audit recheck](../07%20Evidence%20and%20Indexes/TV%20Audiovisua
 | `REV-E10-003`, `REV-E10-010` | **PRESERVE** Chisato’s preservation of Takina’s options and her naming of their meeting among life’s goods. **REVISE** the entrusting clause. Mika speaks C0440–0441 to Chisato. Neither transition can use those lines as Chisato entrusting Enkuboku to Takina and Fuki. |
 | `E11-AUD-014` as cited in `REV-E11-003` | **PRESERVE** Takina’s live-force willingness in the closing fight on its other locators. **REVISE** the line at C0430. It is Majima’s dismissal of Takina. |
 
+### 19 December 2026 · Current use of the TV claims
+
+The [dated recheck](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/SOURCE_RECHECK_20261219.md) supplies the source anchors and the counterevidence. These are retrospective instructions for retrieving the cited claims. No new prospective row, prediction, confidence grade or past ruling is created.
+
+| Earlier record | Current disposition |
+| --- | --- |
+| E10-CLM-005/006, CHI-MB-E10-001 | **REVISE** the later claim that Chisato assigns destinations. Preserve her directive to go back to their own paths, her role in closure and her reason for declining Kurumi’s invitation. Mizuki introduces Vancouver. Chisato suggests Germany after Kurumi elects to leave. |
+| E10-VIS-001, REV-E10-002/012 | **PRESERVE** coercion of the captive and the leverage of an outside life. The kill order concerns Majima. The captive’s reach gives the catch a defensive basis. His answer precedes the wrench. Control of a person establishes no calibration of his injury. Take the E10 dismissal threat with E01 C0215–0217 and E03 C0172–0179. |
+| E12-CLM-013, E12-VIS-002 | **OPEN** trigger and intervention order under C0119. Smoke and the matching sound support a discharge. Do not use either endpoint to reconstruct a hidden trajectory. |
+| E12-C04, E12-VIS-003, REV-E12-002, REV-E13-015 | **STRENGTHEN** immediate defense. After Himegama is bound, Yoshimatsu shoots at the hanging Takina. Chisato calls for him to stop before her shot. No equally timely safer option is established. A likely live load, a wound check and defense of his escape do not establish the particular round, selected wound, survival guarantee or prior location of the heart. |
+| E12-C05, E12-VIS-004, REV-E12-003/004/005 | **STRENGTHEN** from willingness to actual gunfire in pursuit of the escaping pair, including a shot under restraint. Killing for the heart and extraction are unrealized. **PRESERVE** E12-CLM-021–027 with the order restored. The full identity statement follows the last shot and precedes Takina’s explicit fear of losing Chisato. |
+| E13-CLM-018/019, E13-VIS-004, REV-E13-004 | **REVISE** the attack, preserve negotiated responsibility and rescue. Takina fires at the door hardware and catches Chisato with lines. Chisato pulls Majima over the edge and shoots on the glass. `PRED-E12-002` requires re-entry and rescue. The attack falls out of current use. |
+| E13-CLM-006/017, E13-VIS-002, REV-E13-015 | **DOWNGRADE** proof of controlled lethality. For `PRED-E12-001`, retain Chisato’s rejection of Majima’s terms, no established revenge killing and actual survival. Withdraw the imposed-ammunition premise and any inference of safe aim from that outcome. The fall and fire on cracking glass put both at grave risk. The cause of failure and expectations of death or rescue remain open. Both `SUPPORTED` rulings stay in the historical register. |
+
 ## 1. Responsibility
 
 This ledger preserves the transition from prior-generation V1 interpretations to current V2 authority.
