@@ -135,8 +135,8 @@
       "sha256": "f7784e5bdb39a320f55e799538c68a95c89e740094be9b5779c58bb74962fd4b"
     },
     "scripts/README.md": {
-      "bytes": 7946,
-      "sha256": "5f3b2c2f47a9505d41de0e51e45180db9b0dedcca36ae04964aaf37cb7853241"
+      "bytes": 8687,
+      "sha256": "8e6403b2d34ad4bf6f5b360b3eb4b62c20ce11766f7071cfd203626a30e2cc46"
     },
     "scripts/atlas_template.html": {
       "bytes": 22098,
@@ -151,8 +151,8 @@
       "sha256": "353612c52fc0158fbfa4324fb4c53d814e447641933e32773c5656e69b590bc2"
     },
     "scripts/publish_release.py": {
-      "bytes": 11435,
-      "sha256": "28f95942f7af735ebb30c23c5fb1a76c4b0bb7c4f0071d5bf9787600b87c71bc"
+      "bytes": 14415,
+      "sha256": "b889de1b87e02d4a10491a3aa37c3b46390fa27e208fdfc397f3c5f936717e00"
     },
     "scripts/test_atlas_dom.js": {
       "bytes": 26555,
@@ -163,8 +163,8 @@
       "sha256": "deb3dc8adda55bfce2c4737018f53ca43cdf716396db0a6570992984793cacf6"
     },
     "scripts/tests/test_publish_release.py": {
-      "bytes": 10481,
-      "sha256": "3bd92169e7cb5e6d7c21bf994a9f6459749f3464575e61cd58abdff83bbdb349"
+      "bytes": 16059,
+      "sha256": "13db7191da9c98203bdf9b7359ab2a08d875013df7b55926a72585a2739afde9"
     },
     "scripts/tests/test_validate_scores.py": {
       "bytes": 13319,
