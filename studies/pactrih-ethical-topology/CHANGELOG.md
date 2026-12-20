@@ -1,5 +1,11 @@
 # PACTRIH Study Changelog
 
+## 2026-12-20 — Dataset v22 / Interactive Atlas v4
+
+- Publish Majima with P4 A2 C5 T7 R3 I8 H9.
+- `assessment:lycoris-recoil:majima@television-anime~inherited-v12.r1` supersedes `baseline:majima`. The v12 row is preserved.
+- Refit the PCA and Ward projection over 130 profiles. Among profiles already published, the cluster changes for 65 at k=8, 30 at k=10 and 6 at k=12.
+
 ## 2026-12-20 — Dataset v21 / Interactive Atlas v4
 
 - Publish Takina Inoue with P7 A4 C7 T4 R5 I6 H8.

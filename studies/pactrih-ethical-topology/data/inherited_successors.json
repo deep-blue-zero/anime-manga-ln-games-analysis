@@ -48,6 +48,22 @@
         "H": 2
       },
       "description": "Leaves others' choices with them and asks before acting for them, with rare covert checks; a local life of chosen friendship, solitude and travel"
+    },
+    {
+      "baseline_id": "baseline:majima",
+      "predecessor_id": "baseline:majima",
+      "assessment_id": "assessment:lycoris-recoil:majima@television-anime~inherited-v12.r1",
+      "csv_character": "Majima",
+      "scores": {
+        "P": 4,
+        "A": 2,
+        "C": 5,
+        "T": 7,
+        "R": 3,
+        "I": 8,
+        "H": 9
+      },
+      "description": "Majima arms civilians, holds a hostage in the line of fire and forces a lethal contest on his chosen rival to expose hidden authority. Within his own fight code he grants that rival a rest that costs him the advantage."
     }
   ]
 }
