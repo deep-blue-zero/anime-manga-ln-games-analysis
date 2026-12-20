@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS_PHASE_A_PRODUCTION
 artifact_type: production_manifest
 generation: V2.5
-version: '2.5'
+version: '2.5.1'
 date: '2026-12-20'
 status: canonical
 source_boundary: Japanese television S1E01-S3E12 only
@@ -83,3 +83,30 @@ Execution uses fresh Codex contexts on the same owner workspace to retain exact 
 An independent review before publication checked the task against the six architecture files and flagged ambiguous dispatch, output locations, group references, qualification identity and difference classes. The integrator separated the controls, clarified the first references and locations and specified the comparison duties. The 14 titles match Section VI. All 201 pre-amendment title files were checked against Git, including the 156 inventoried inputs.
 
 Use deterministic tools for inventory, BOUNDED_STANDARD for routing, SUBSTANTIVE_ANALYSIS for bounded checks, DEEP_SYNTHESIS for architecture, specialist, model and portrait work, PREMIUM_QUALITY_FIRST for convergence and contradiction review. A mistaken attribution can propagate into a trait, an ethical judgment and a theory of the ending. Test the extra review by tracing these chains to their witnesses and contrary cases. Plan for two sets of fourteen specialists, four indexes, qualification, model, synthesis and all warranted portraits, reserving a separate full review and revision pass per set before comparison and another check of affected descendants. Reassess at each checkpoint. No credit estimate is available. On interruption use the last verified manifest, actual files and PR, retaining the stated horizon.
+
+## 5. Qualification
+
+**Decision at this checkpoint.** Accept the two assessments for assignment. The portraits themselves still need both independent checks. Neither assessment is a current qualification record. Keep the [earlier S3E08 record](LLS_CHARACTER_MONOGRAPH_QUALIFICATION.md) in its own role pending write-through at release. The [architecture checkpoint](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/91dc6e7743062368beaeca0103c42c301a2e11a0) passed its [integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/50681205806). Check the current PR head separately.
+
+### T · Episode and claim route
+
+[Read the assessment](../05%20Specialist%20Synthesis/TV%20reading/LLS_CHARACTER_MONOGRAPH_QUALIFICATION.md). A person specialist used the 96-file T packet. A different reader checked the decisions, challenged the treatment of groups, recollection, parents and rivals and retained 23 portrait obligations. Twenty-one records stay deferred, including three reports that do not separate the two parents. The chair, Hana, Saya and Ren’s father need distinct accounts. Knowing what a father offers to do lets us differentiate choices while leaving willingness to reconcile uncertain.
+
+The reference check covered the opening pair of champions, each cohort and supporting relationship, schoolmates in the middle and the closing family, anonymous and group cases. The integrator corrected the setting of the juniors’ musical discovery (CR4080–4081), the order and attribution in Mao’s call (CR1140), Nanami’s and Kokono’s reports (CR1312) and the inferential status of Kanon’s wish for her mother’s café service (CR4228). Added routes for Tomari’s identification, the lesson after the groups combine, piano lessons and the scout. Preserve the difference between access, observation and later reporting. A probable speaker remains probable.
+
+### I · Independent records
+
+[Read the assessment](../05%20Specialist%20Synthesis/Independent%20AV%20V2.4/LLS_CHARACTER_MONOGRAPH_QUALIFICATION.md). A separate author and critic received the frozen 40-file packet. They retained 23 portrait obligations and 22 deferrals. The first classmates, the central pairs, all other substantial relationships and the final boundaries of identification received individual checks. A role can identify a school officer. A pupil in the crowd, a relative or a spectator may still need to remain anonymous.
+
+The integrator restored the distinction between background score and music playing in Shiki’s room (S2E04 L184), witnesses to the sisters’ exchange (S3E08 L164–168), and the force of Kokono’s unfinished observation about Ren’s workload (S2E08 L156,237). The strongest additional evidence for the Shanghai pupil includes a milk-tea outing and a dive to save a falling cup (S3E06 L154,157). This still gives little evidence of how the pupil receives a less composed answer. The review also sharpened the grounds for permission to transfer, the chair’s appeal to Hana, Aria’s advice, the lodger’s room, the sisters’ identification and the difference between a parent’s voice and permission.
+
+### Receipt
+
+All four returns were from separate working contexts using text over earlier inspections. Authors and critics received only their own analytical route. They reported no new viewing or hearing. Source access and review were selective within the permitted files. The integrator has prior exposure to both routes, checked each review against its own packet, accepted the changes listed above and verified the cited routes and resulting bodies. Findings included incorrect attribution, ambiguous referents and knowledge limits as well as justified titles and necessary anonymity. Direct comparison follows review and freeze of both completed packages. No source frontier changed and no evidence drift affected this handoff.
+
+The hashes below identify the received draft and the corrected analytical text before metadata and source links. They distinguish each producer’s work from integration. Use Git for the complete published files.
+
+| Route | Received bytes · SHA-256 | Corrected bytes · SHA-256 |
+|---|---|---|
+| T | 56,709 · `9c691de68eec9258cd4d2eb862cbb9574f54d635d63565b18d0f0b152c54736d` | 57,075 · `f6933db96a0dacfea4c2818c91cf9c49eb696b4e5497cac4f621e76aaee50272` |
+| I | 47,618 · `743980ed356740ea26f8aeb0b54841ab5b7940535485af695f6cf17bb0a6fac5` | 49,476 · `96ba42f881bf6945d807106823d97a15c65d04bbcd0c5ca293b5d80a6c39d66a` |
