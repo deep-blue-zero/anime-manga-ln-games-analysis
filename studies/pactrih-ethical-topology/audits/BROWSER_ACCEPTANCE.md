@@ -11,31 +11,30 @@ do_not_use_as_current_authority: false
 
 # Atlas real-browser check
 
-**Result: passed on 2026-12-17**, for CSV v20 and the atlas with SHA-256 `ab42e7358bc1bd7aff5ffe752d5b56f7a715f99a5248a3690bfd7e363bea784d`. A changed atlas needs a new check.
+**Passed on 20 December 2026 UTC** for dataset v21 and Atlas v4. The SHA-256 of [the tested file](../interactive/atlas.html) is `46a27c7b9dd80513c16227ea6b474945c5c09c36e548591912fffcf3b05f3043`. This release adds Rin Shima's reviewed successor to the Chisato Nishikigi and Takina Inoue successors of the previous check, whose scores are unchanged. A changed atlas needs a new check.
 
-[check_atlas_browser.js](../scripts/check_atlas_browser.js) opened the file from disk in headless Chromium 158 (Chrome/158.0.8127.88) on Linux, in a scheduled cloud session, using the page's light colors.
+[The browser test](../scripts/check_atlas_browser.js) opened the local file in headless Chromium 158 (Chrome/158.0.8127.88) on Linux with Node.js 22.23.5, in a scheduled cloud session. The screenshots show the light color scheme. Neither the test nor the additional history check, run with Playwright in the same Chromium, reported page or console errors or requests from the page. During the run the session's network proxy refused one connection that Chromium made on its own behalf, to its component-update host; the page itself made none.
 
-| Check | Observed |
-| --- | --- |
-| Ethics map and PCA; k = 8, 10, 12; both color modes; all four unit filters | All 48 combinations passed the script's mark-count and cluster-color checks |
-| Units | 115 characters, 7 factions, 8 historical agents; 130 subjects |
-| Scoped names | All 30 found by the script's search check |
-| Labels | None 0, selected 4, priority 39, all 130 |
-| Errors and requests | No page or console errors; the page made no outside request |
+## Inherited histories
 
-The script's other checks (selection, radar, nearest neighbors, tooltip and Clear) also passed. Its JSON result records only the totals above.
+The test checked all three inherited reviews. An agent looked at the history view and a separate capture of Rin Shima's panel, and read the displayed review IDs, descriptions and scores of all three from the page. They match the [successor records](../data/inherited_successors.json), and the original descriptions and vectors match the [published CSV](../data/pactrih_scores.csv). Each ID wrapped inside the panel. Each panel showed one current review above one original v12 entry. All seven cells in each row were readable. No earlier draft appeared in any history.
 
-The script counted no outside request from the page. During the run the session's network proxy refused one connection that Chromium made on its own behalf, to its component-update host; the page itself made none.
+| Character | Current review in P A C T R I H order | Original v12 | Regard / structure | Clusters at k = 8, 10, 12 |
+| --- | --- | --- | --- | --- |
+| Chisato Nishikigi | 9 7 9 7 7 3 4 | 10 9 10 8 8 1 3 | 8.0 / 8.0 | 6, 7, 9 |
+| Takina Inoue | 7 4 7 4 5 6 8 | 7 7 7 7 7 4 7 | 5.5 / 5.5 | 4, 4, 5 |
+| Rin Shima | 8 8 7 3 6 2 2 | 9 10 7 2 8 1 0 | 8.0 / 5.0 | 7, 8, 4 |
 
-An agent looked at three screenshots. The first showed the ethics map with four profiles selected: Hazuki Ren, Sakurakoji Kinako, Yoneme Mei and Onitsuka Tomari. The selection panel showed Onitsuka Tomari (Love Live! Superstar!! TV, S3E01–S3E12) with her recorded scores (P 8, A 7, C 7, T 3, R 6, I 3, H 2) and description, Humane 7.5 and Structure 5.0, with Tamaki Shintarou and Rupa as nearest neighbors at distance 1.41, and the radar drew all four profiles. Her point sits at Humane Regard 7.5 and Moral Structure 5.0. The second showed the PCA view colored by Ward cluster at k = 10. The third showed the ethics map with all labels; its selection panel showed Tamaki Shintarou (P 8, A 7, C 7, T 3, R 6, I 2, H 1) with Yoneme Mei at distance 1.00 and Rupa and Onitsuka Tomari at 1.41 as nearest neighbors.
+Chisato's nearest neighbors were Nanase Tsubasa and Margaret Thatcher, each at distance 2.24. In the history screenshot Rin Shima's point sat at (8, 5) and her radar showed the current review; Tamaki Shintarou and Rupa were her nearest neighbors at distance 1.41.
 
-## Cosmetic findings
+## Views and controls
 
-Neither blocks use, and both were present in the previous release.
+- All 48 combinations of projection, color mode, cluster count and unit filter passed. The atlas displayed 115 characters, 7 factions and 8 historical agents. The marker shapes distinguished the three units. The PCA screenshot showed the 130 subjects colored by Ward cluster at k = 10. The axes reported 60.2% and 28.0% of variance.
+- Search found all 30 scoped additions. Selecting Hazuki Ren, Sakurakoji Kinako, Yoneme Mei and Onitsuka Tomari drew four radar profiles. The primary panel showed Onitsuka Tomari. Onitsuka Tomari's nearest neighbor is now Rin Shima at 1.41, and choosing it switched the primary selection to Rin Shima. The all-labels screenshot showed Rin's panel with Tamaki Shintarou, Rupa and Onitsuka Tomari as the closest matches at 1.41.
+- The label counts were 0 for none, 4 for selected, 39 for priority and 130 for all. Clearing the selection emptied the radar. Hovering over an exposed point showed its seven scores. Clicking selected the same subject.
 
-- With "All labels", and with only the selected labels shown, some names run past the right edge of the ethics map and are cut off. They include the scoped names of Hazuki Ren, Sakurakoji Kinako, Yoneme Mei and Onitsuka Tomari. They stay available by tooltip and selection.
-- Labels overlap where points are dense. The Iseri Nina, Awa Subaru and Onitsuka Tomari labels overlap near Moral Structure 5.0, and the Kawaragi Momoka and Yoneme Mei labels overlap near 5.5.
+## Limits
 
-## Not tested
+As in the prior release, labels overlap in dense areas of the ethics map. Long names, including the selected Love Live! Superstar!! profiles, can be clipped at the right edge. Search, the selection list and the primary panel still exposed the full names. No clipping affected the three reviewed history panels.
 
-Other browsers, phones and tablets, the dark color scheme, keyboard-only use, screen readers, and the copy GitHub serves. The screenshots were not compared pixel by pixel with the previous release.
+This check covered headless Chromium in the light color scheme. It did not test other browsers, mobile devices, the dark theme, keyboard-only use, screen readers or the hosted copy. Screenshots stayed outside the repository.
