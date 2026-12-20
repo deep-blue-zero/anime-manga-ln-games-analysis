@@ -47,8 +47,10 @@ Reviewed analysis subjects in the `yuru-camp` namespace of the [Character Analys
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `manga-v01-cr132`: MANGA VOLUME 1; continuity `yuru-camp-manga`
   - `manga-v01-v19`: MANGA VOLUME 1–19 (inclusive); continuity `yuru-camp-manga`
 - Reviewed current evidence:
+  - [`claim-revision-ledger-cr132` — Claim-revision ledger CR132, V01 apologies (V01 Ch.3–4)](../../series/yuru-camp/04%20Longitudinal%20Ledgers/YURUCAMP_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#cr132-v01-apologies) — **active provisional authority**
   - [`relationship-synthesis-document05-ema-ena-nadeshiko` — Document05 §8 Ema, Ena and Nadeshiko (V13–V17)](../../series/yuru-camp/05%20Full-Series%20Synthesis/05_RELATIONSHIPS_FAMILIARITY_RECIPROCITY_AND_SHARED_HISTORY.md#8-ema-ena-and-nadeshiko-participation-alters-the-arrangement-before-it-fixes-an-identity) — **active provisional authority**
   - [`relationship-synthesis-document05-rin-nadeshiko` — Document05 §3 Rin and Nadeshiko (V01–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/05_RELATIONSHIPS_FAMILIARITY_RECIPROCITY_AND_SHARED_HISTORY.md#3-rin-and-nadeshiko-from-practical-encounter-to-differentiated-reciprocity) — **active provisional authority**
   - [`reviewed-synthesis-document03` — Document03 provisional character synthesis (V01–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/03_KAGAMIHARA_NADESHIKO_CHARACTER_VOICE_CURIOSITY_AND_HOSPITALITY.md) — **active provisional authority**
@@ -95,8 +97,10 @@ Reviewed analysis subjects in the `yuru-camp` namespace of the [Character Analys
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `manga-v01-cr132`: MANGA VOLUME 1; continuity `yuru-camp-manga`
   - `manga-v01-v19`: MANGA VOLUME 1–19 (inclusive); continuity `yuru-camp-manga`
 - Reviewed current evidence:
+  - [`claim-revision-ledger-cr132` — Claim-revision ledger CR132, V01 apologies (V01 Ch.3–4)](../../series/yuru-camp/04%20Longitudinal%20Ledgers/YURUCAMP_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#cr132-v01-apologies) — **active provisional authority**
   - [`relationship-synthesis-document05-rin-ayano` — Document05 §5 Rin and Ayano (V05–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/05_RELATIONSHIPS_FAMILIARITY_RECIPROCITY_AND_SHARED_HISTORY.md#5-rin-and-ayano-a-connection-that-becomes-directly-usable) — **active provisional authority**
   - [`relationship-synthesis-document05-rin-ena` — Document05 §4 Rin and Ena (V02–V18)](../../series/yuru-camp/05%20Full-Series%20Synthesis/05_RELATIONSHIPS_FAMILIARITY_RECIPROCITY_AND_SHARED_HISTORY.md#4-rin-and-ena-mediation-that-leaves-room-for-authorship) — **active provisional authority**
   - [`relationship-synthesis-document05-rin-nadeshiko` — Document05 §3 Rin and Nadeshiko (V01–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/05_RELATIONSHIPS_FAMILIARITY_RECIPROCITY_AND_SHARED_HISTORY.md#3-rin-and-nadeshiko-from-practical-encounter-to-differentiated-reciprocity) — **active provisional authority**
