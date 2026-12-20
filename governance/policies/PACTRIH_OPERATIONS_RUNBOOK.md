@@ -31,6 +31,8 @@ Merging the PR publishes its scores. Before you merge, read the score table in t
 
 To challenge a finding, comment on the PR. Give a fact with its location in the repository's analysis, or a question about the protocol with its passage. Naming a value you would prefer is fine, but it changes nothing by itself. A follow-up turn in the run's session, or the next run, answers each point. Where a fact or protocol answer could change a score, a fresh context that never sees your comment decides that axis again, and the assessment records it under `reopenings`. `coverage` counts reopenings by direction.
 
+If the original packet violated evidence authority or blinding, hold the PR. Require a rebuilt packet, a fresh eligibility decision and a complete independent assessment under [the invalidation procedure](PACTRIH_AGENT_PROMPT.md#check-the-original-packet-first). Check the replacement and regenerated release before merging, even when every score is unchanged. If the team cannot repeat the assessment validly, leave it unpublished.
+
 To decline, do not merge. Close the PR and say why, or ask for the assessment to be removed and the release rebuilt. Nothing in an unmerged PR is published.
 
 ## Release

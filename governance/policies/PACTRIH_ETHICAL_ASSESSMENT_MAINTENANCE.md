@@ -92,6 +92,10 @@ Validation requires a new assessment to arrive with its release, each new row to
 
 ### Review before merge
 
+First establish whether the original evidence packet and blind scoring were valid. A confirmed breach, such as supplying an evaluator with material that already failed E2, invalidates the entire pending assessment. Revised citations cannot establish an independent judgment. Preserve the original work in the PR history, rebuild the evidence from current authority, repeat screening and review, and have fresh independent contexts score all seven axes and reconcile them. Withhold the review, its proposed values and all previous judgments from the replacement team. Withhold publication until a valid replacement and its release pass the required checks. A later change to evidence that was valid when used follows the ordinary evidence review procedure.
+
+The following reopening rules apply only to an otherwise valid assessment.
+
 A comment on the open PR can correct a fact or ask how the protocol applies. It cannot set a value. An axis is re-decided only when a corrected fact or an answered protocol question could change it, and then by a fresh adjudicator that never sees the review, a value it names, or the earlier adopted value. A fact from outside the repository goes to the series analysis first. A question the protocol does not answer is a method question. The assessment records each reopening, and validation requires a separate adjudicator context, the earlier value of every reopened axis and a written resolution. It cannot check what the adjudicator was shown; the record says.
 
 Adjudicators must be fresh across the profile's full history, including superseded screenings and assessments. Record reopenings in chronological order. Each `prior` gives the adopted scores immediately before that decision. `coverage` counts each change separately, so a move from 6 to 5 and then to 7 counts as one lowering and one raise. If reopenings only ever move one way, look at how reviews are handled. That is not evidence that any score is wrong.

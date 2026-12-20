@@ -55,6 +55,17 @@ Answer every point that challenges a finding before you add other records to the
 2. **A question about the protocol.** If the protocol answers it, quote the passage. If it does not, it is a method question: leave the record and raise it.
 3. **A preferred value** with no fact or rule behind it. Answer it and change nothing.
 
+### Check the original packet first
+
+Check what the screeners and scorers actually received and read against the authority and blinding rules at the time. A later change to a valid source goes through **Review changed evidence**. If the original packet was invalid, for example because it included a noncurrent reading instead of the current ledger required by E2, invalidate the whole pending assessment. Changing the citations cannot validate the blind results.
+
+1. Withhold publication. Link the original PR commit and record the defect and affected profiles. Preserve the original positions there. Do not use them for adjudication or count this as an axis reopening.
+2. Set aside the invalid draft records and their dependent unmerged transitions in the worktree. Preserve every published line. Verify authority and `bind` the evidence again on current `MAIN`. Repeat **Screen** with fresh screening and review contexts. Proceed only for `ELIGIBLE` or `ELIGIBLE_WITH_LIMITS`. Generate a new `blind-packet` from that screening.
+3. Have a new principal and a new critic independently score all seven axes from the rebuilt packet. Delegate integration to a third fresh context after both positions are recorded. Keep the review, proposed values, prior scores and earlier findings out of all fresh contexts. The integrator gets only the new positions, protocol and admissible evidence.
+4. If any required step cannot be completed, report the blocker and keep the PR on hold. Otherwise use `append` with fresh IDs for the replacements and their transitions. Rebuild the full pending release with `--rebuild-pending` even if all scores agree. Repeat the release checks, commit the replacement without rewriting history and report changed and unchanged results only after the new assessment is complete.
+
+### Reopen an axis of a valid assessment
+
 Reopen an axis only if a corrected fact or an answered protocol question could change its score. Otherwise correct the wording and say what changed.
 
 To reopen, start a fresh adjudicator context that has not screened, scored, integrated or adjudicated this profile. Give it the blind packet, both independent positions, the protocol, the corrected facts, and the question in neutral words with the protocol passage. Do not give it the review, any score the review names, or the earlier adopted value or rationale. It decides each reopened axis from the evidence, and you adopt its decision. If you think it got a fact wrong, give it the fact and ask again, and record both answers. Never rerun the scorers or tell any context a target value.
