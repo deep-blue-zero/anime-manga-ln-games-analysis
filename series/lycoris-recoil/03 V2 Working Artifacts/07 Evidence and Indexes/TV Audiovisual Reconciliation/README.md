@@ -10,6 +10,8 @@ analytical_base: b84f1da3812dadf64e62491f5e64bca4f3ea6500
 
 The Japanese TV master changes how three consequential passages should be read. **Takina has Erika’s express request in the warehouse. Saori receives no corresponding choice. Chisato puts her satchel in the line of fire to protect Yoshimatsu in E11. In E12 the edit strongly attributes Yoshimatsu’s wound to Chisato.** Her choice of a precisely nonfatal wound remains unproved. In E13 Majima compares Chisato with Takina as a shooter. Reading his line as evidence about ammunition distorts both the Japanese and the characterization.
 
+Read these conclusions with the [19 December source recheck](SOURCE_RECHECK_20261219.md). It separates the café decision and the interrogation order, three E12 gun sequences, and the roles of Takina and Chisato at Enkuboku. Its Q1–Q8 refer only to that recheck. The earlier Q numbers and the owner’s listening dispositions below retain their original meanings.
+
 This is an attributable V2 retrospective addendum against main `b84f1da3812dadf64e62491f5e64bca4f3ea6500`. The account below applies to E01–E13. Its authority on integration is limited to the reported dispositions and the evidence each names. Gemini’s independent run remains a witness. The original episode readings retain the conclusions warranted at their respective prospective closeouts.
 
 | Read | What it supplies |
