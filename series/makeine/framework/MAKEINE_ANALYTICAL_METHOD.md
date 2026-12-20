@@ -3,7 +3,7 @@ title: "Makeine — Analytical method"
 artifact_id: MAKEINE_ANALYTICAL_METHOD
 artifact_type: analytical_method
 series: makeine
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,7 +13,7 @@ authority_generation: MAKEINE-INITIAL
 source_boundary: "NONE; bootstrap architecture and metadata reconnaissance only"
 canonical_home: series/makeine/framework/MAKEINE_ANALYTICAL_METHOD.md
 created: 2026-12-01
-last_updated: 2026-12-01
+last_updated: 2026-12-20
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -21,7 +21,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 ## 1. Responsibility and authority
 
-This method governs a Japanese novel-first literary and character study, followed by a separately bounded anime complement. It makes no narrative claim, admits no source and authorizes no reading run. The [current map](../CURRENT_STATE_AND_CORPUS_MAP.md) is the sole entrypoint; the paired [synthesis architecture](MAKEINE_SYNTHESIS_ARCHITECTURE.md) owns scope and cumulative responsibilities. The [transaction protocol](../integration/MAKEINE_READING_TRANSACTION_PROTOCOL.md) owns unit acceptance and the [reconstruction specification](MAKEINE_CHARACTER_RECONSTRUCTION_SPEC.md) owns subsequent behavioral modeling and tests.
+This method governs a Japanese novel-first literary and character study, with separate anime and Drama CD analysis. It makes no narrative claim, admits no source and authorizes no reading run. The [current map](../CURRENT_STATE_AND_CORPUS_MAP.md) is the sole entrypoint; the paired [synthesis architecture](MAKEINE_SYNTHESIS_ARCHITECTURE.md) owns scope and cumulative responsibilities. The [transaction protocol](../integration/MAKEINE_READING_TRANSACTION_PROTOCOL.md) owns unit acceptance and the [reconstruction specification](MAKEINE_CHARACTER_RECONSTRUCTION_SPEC.md) owns subsequent behavioral modeling and tests.
 
 The [generic novel method](../../../governance/analytical-methods/GENERIC_NOVEL_ANALYTICAL_METHOD.md), [generic anime method](../../../governance/analytical-methods/GENERIC_ANIME_EPISODE_ANALYTICAL_METHOD.md) and [continuous audiovisual method](../../../governance/analytical-methods/GENERIC_CONTINUOUS_AUDIOVISUAL_ANALYTICAL_METHOD.md) supply the medium-specific foundations. The [initiation policy](../../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), [inspection-lane policy](../../../governance/source-policies/MANGA_ANIME_MEDIUM_AND_INSPECTION_LANE_ROUTING_POLICY.md), [topology policy](../../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md), [reasoning policy](../../../governance/source-policies/MANGA_ANIME_REASONING_AND_MODEL_ROUTING_POLICY.md), [continuation policy](../../../governance/source-policies/MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md), [handoff contract](../../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md) and [archive policy](../../../governance/source-policies/ARCHIVE_AUTHORITY_AND_SUPERSESSION_POLICY.md) control their respective duties.
 
@@ -114,6 +114,12 @@ Keep verified text (`TXT`), sampled frame (`FRM`), continuous audiovisual (`CAV`
 Inspect the complete admitted episode, including narrative after credits and present OP/ED material; separate previews or other future exposure. Track actual coverage of facial/body presentation, movement, staging, framing, cuts, timing, voice, pauses, sound, music and lyrics. Reused sequence labels do not excuse checking changed content or placement. Observations about expression or performance do not themselves establish an unexpressed motive.
 
 Freeze the independent anime observations before exchanging interpretations. Reconcile conflicts through located evidence and the transaction protocol; a specialist title does not decide the issue. Preserve required-but-uninspected channels as blockers to the corresponding acceptance, rather than turning them into positive evidence or an optional omission.
+
+## Drama CDs
+
+For each admitted story, listen to the complete Japanese recording through a verified audio route. Cite the edition, disc, track and track-relative start and end times. Follow how dialogue, pauses, overlap and sound cues shape character interactions. Mark uncertain speakers or wording and distinguish what is audible from what the listener infers. A transcript can help locate a line. Claims about delivery require direct listening.
+
+Record any accompanying script separately and flag differences from the recording. Keep the audio reading independent of novel and anime interpretations until its observations are recorded.
 
 ## 7. Comparison, synthesis and execution limits
 
