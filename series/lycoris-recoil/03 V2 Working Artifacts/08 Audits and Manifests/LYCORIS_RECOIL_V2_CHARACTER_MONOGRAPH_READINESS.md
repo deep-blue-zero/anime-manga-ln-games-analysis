@@ -17,6 +17,8 @@ The [series architecture](../../02%20V2%20Planning%20and%20Protocol/LYCORIS_RECO
 
 The principal integrator reviewed the scene-grounded eligibility work of `/root/pilot_e13`, including the anime cast with differentiated evidence and any concentrated cases in the three novels and credited comics. The review considers variation among relationships and settings, choices enacted within a sustained sequence and evidence against a single generic role. Reassess if admitted evidence materially changes the person’s decisions, history, speech or relationships. `QUALIFIED_PENDING` creates an outstanding portrait obligation. `COMPLETE_AT_BOUNDARY` requires recorded passes for both self-containment and source fidelity. A deferred row gives the present evidence gap and its own review trigger. All 21 qualified portraits are complete at their respective boundaries. The [adoption record](LYCORIS_RECOIL_V2_COMPLETION_REGISTER.md#reviewed-portraits-and-v2-release) binds each new subject to its independent checks. The deferred subjects keep their existing evidence and reopening limits.
 
+The [19 December TV readback](LYCORIS_RECOIL_V2_FINAL_QC_AND_INTEGRITY_REPORT.md#19-december-2026-tv-recheck) reassessed Chisato, Takina, Yoshimatsu and Majima at the same boundary. Each retained `COMPLETE_AT_BOUNDARY` after separate self-containment and fidelity checks. The changes concern agency, exposure and the limits of each person’s knowledge. No other qualification or source boundary changed. Reopen the affected claims on new evidence of the concealed actions, intended wounds, advance knowledge of rescue or mechanism of the collapse.
+
 ## Central subjects
 
 | Subject and boundary | Decision and independent acceptance | Largest gap and next review trigger |
