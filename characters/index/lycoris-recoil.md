@@ -488,6 +488,8 @@ Reviewed analysis subjects in the `lycoris-recoil` namespace of the [Character A
 - Subject aliases:
   - ヨシさん (ja, ALTERNATIVE) — The name by which Chisato knows him.
 - Analytical coverage:
+  - `tv-source-recheck-e12-q4`: ANIME EPISODE: Scoped Japanese-source adjudication of TV Episode 12 03:51-10:01 (Q4), with a comparison to E04: his magazine discard and live-round demand, his fire past Chisato, the heart offer with his forehead to the muzzle, his repeated fire at Takina on the beam, and his response after Chisato shoots him. Ordered frames and measured audio; no fresh synchronized listening is claimed.; continuity `lycoris-recoil-television-anime`
   - `v2-monograph-tv`: ANIME EPISODE: Dedicated A1 portrait across TV Episodes 1-13; the Friends Shorts were used with no new trial of his conduct. Print (A2 novels, B1 Recollect, C1 anthologies) and production comparisons are attributed separately in the monograph and are not claimed as television-anime coverage.; continuity `lycoris-recoil-television-anime`
 - Reviewed current evidence:
   - [`character-monograph` — Yoshimatsu Shinji: V2 individual character monograph (TV and Friends Shorts, with attributed print comparisons)](../../series/lycoris-recoil/03%20V2%20Working%20Artifacts/05%20Specialist%20Synthesis/LYCORIS_RECOIL_YOSHIMATSU_CHARACTER_SYNTHESIS.md)
+  - [`tv-source-recheck-20261219-q4` — Yoshimatsu: 19 December 2026 Japanese TV source recheck, Q4 (E12 live-round demand, offer of his life and fire at Takina on the beam)](../../series/lycoris-recoil/03%20V2%20Working%20Artifacts/07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/SOURCE_RECHECK_20261219.md#q4)
