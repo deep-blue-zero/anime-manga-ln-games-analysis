@@ -94,7 +94,7 @@ Validation requires a new assessment to arrive with its release, each new row to
 
 A comment on the open PR can correct a fact or ask how the protocol applies. It cannot set a value. An axis is re-decided only when a corrected fact or an answered protocol question could change it, and then by a fresh adjudicator that never sees the review, a value it names, or the earlier adopted value. A fact from outside the repository goes to the series analysis first. A question the protocol does not answer is a method question. The assessment records each reopening, and validation requires a separate adjudicator context, the earlier value of every reopened axis and a written resolution. It cannot check what the adjudicator was shown; the record says.
 
-`coverage` counts reopened axes by the direction they moved. If reopenings only ever move one way, look at how reviews are handled. That is not evidence that any score is wrong.
+Adjudicators must be fresh across the profile's full history, including superseded screenings and assessments. Record reopenings in chronological order. Each `prior` gives the adopted scores immediately before that decision. `coverage` counts each change separately, so a move from 6 to 5 and then to 7 counts as one lowering and one raise. If reopenings only ever move one way, look at how reviews are handled. That is not evidence that any score is wrong.
 
 A release needs a check in a real browser. jsdom and deterministic builds do not count. If the runtime has no browser, the PR says so and stays a draft.
 

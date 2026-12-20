@@ -788,6 +788,24 @@ class OwnerReviewTests(PactrihCase):
         record["reopenings"].append(copy.deepcopy(record["reopenings"][0]))
         self.refuse("adjudicator must be a context", self.screening(), record)
 
+    def test_adjudicator_must_be_fresh_across_screenings_and_assessments(self):
+        first = self.screening(execution={"screener": context("old-screener"), "reviewer": context("old-reviewer")})
+        previous = self.reopened(adjudicator=context("old-adjudicator"))
+        for role in ("principal", "critic", "integrator"):
+            previous["execution"][role] = context("old-" + role)
+        target = previous["assessment_id"]
+        replacement = self.screening(screening_id="screening:person-2", supersedes_screening_id=first["screening_id"])
+        history = [first, previous, self.review(target),
+                   self.transition(target, "CANDIDATE", "REASSESSMENT_REQUIRED", ["review:person-1"]), replacement]
+        current = self.reopened()
+        current.update(assessment_id="assessment:person-2", screening_id=replacement["screening_id"],
+                       supersedes=target, relation="EVIDENCE_UPDATE")
+        self.assertEqual(self.problems(*history, current), [])
+        for role in ("screener", "reviewer", "principal", "critic", "integrator", "adjudicator"):
+            with self.subTest(role=role):
+                current["reopenings"][0]["adjudicator"] = context("old-" + role)
+                self.refuse("adjudicator must be a context", *history, current)
+
     def test_prior_must_match_the_reopened_axes(self):
         self.refuse("prior must give", self.screening(), self.reopened(prior={"I": 6, "A": 6}))
         self.refuse("prior must give", self.screening(), self.reopened(axes=["I", "A"]))
@@ -804,6 +822,19 @@ class OwnerReviewTests(PactrihCase):
                 for index, record in enumerate([self.screening(), self.reopened()], 1)]
         self.assertEqual(pm.reopening_outcomes(pm.Ledgers(rows)),
                          {"axes_reopened": 1, "raised": 0, "lowered": 1, "unchanged": 0})
+
+    def test_outcomes_follow_each_axis_through_successive_reopenings(self):
+        record = self.reopened()
+        first = record["reopenings"][0]
+        record["reopenings"].extend([
+            {**first, "axes": ["A"], "prior": {"A": 6}, "adjudicator": context("second")},
+            {**first, "prior": {"I": 5}, "adjudicator": context("third")},
+        ])
+        record["reconciliation"]["axes"]["A"] = "The original score stands."
+        record["axes"]["I"]["score"] = 7
+        self.assertEqual(self.problems(self.screening(), record), [])
+        self.assertEqual(pm.reopening_outcomes(pm.Ledgers([(pm.partition_path(record), 1, record)])),
+                         {"axes_reopened": 3, "raised": 1, "lowered": 1, "unchanged": 1})
 
 
 class DriftTests(PactrihCase):

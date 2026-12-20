@@ -37,8 +37,8 @@ To decline, do not merge. Close the PR and say why, or ask for the assessment to
 
 On the study branch, in the PR that adds the assessment:
 
-1. Append the assessment, then a `REVIEWED` transition with the control file as its decision record.
-2. Follow the reviewed update procedure in the study's `scripts/README.md`. It publishes new rows or reviewed corrections, rebuilds the atlas and updates the pins, manifest and changelog.
+1. For a new assessment, append it and a `REVIEWED` transition with the control file as its decision record. For a reopening before merge, update the pending assessment in place and retain its transition.
+2. Follow the reviewed update procedure in the study's `scripts/README.md`. If review changes a pending score, first fetch and merge current `origin/main`. Use `publish_release.py --rebuild-pending` with the date and a `--type` for every pending review. This replaces the PR's draft releases with one release based on the last published version.
 3. Describe PCA and cluster changes as effects of the new cohort, not as ethical change.
 4. Check the atlas in a real browser and record exactly what was tested. Headless Chromium through Playwright counts, if someone looks at the screenshots. jsdom does not.
 5. Run `check-delta --mode release`, `validate`, the study commands and the author preflight.

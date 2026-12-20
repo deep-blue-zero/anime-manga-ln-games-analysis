@@ -476,7 +476,8 @@ def screening_errors(record: Mapping[str, Any]) -> list[str]:
     return errors
 
 
-def assessment_errors(record: Mapping[str, Any], screening: Mapping[str, Any] | None) -> list[str]:
+def assessment_errors(record: Mapping[str, Any], screening: Mapping[str, Any] | None,
+                      profile_contexts: set[str]) -> list[str]:
     label = record["assessment_id"]
     errors = _evidence_errors(label, record)
     errors.extend(_citation_errors(label, record["axes"], record["evidence"], AXES))
@@ -499,12 +500,12 @@ def assessment_errors(record: Mapping[str, Any], screening: Mapping[str, Any] | 
     roles = {role: execution[role]["context_id"] for role in ("principal", "critic", "integrator")}
     if len(set(roles.values())) != 3:
         errors.append(f"{label}: principal, critic and integrator must be separate contexts")
-    used: set[str] = set()
     if screening is not None:
         used = {screening["execution"][role]["context_id"] for role in ("screener", "reviewer")}
         if used & {roles["principal"], roles["critic"]}:
             errors.append(f"{label}: a screening context must not also score the profile")
-    errors.extend(reopening_errors(record, label, set(roles.values()) | used))
+    profile_contexts.update(roles.values())
+    errors.extend(reopening_errors(record, label, profile_contexts))
     families = {execution[role]["model_family"] for role in ("principal", "critic")}
     if len(families) == 1 and execution["independence_class"] != "SAME_MODEL_FAMILY":
         errors.append(f"{label}: one model family must be reported as SAME_MODEL_FAMILY")
@@ -523,7 +524,7 @@ def assessment_errors(record: Mapping[str, Any], screening: Mapping[str, Any] | 
     return errors
 
 
-def reopening_errors(record: Mapping[str, Any], label: str, contexts: set[str]) -> list[str]:
+def reopening_errors(record: Mapping[str, Any], label: str, profile_contexts: set[str]) -> list[str]:
     """Check axes re-decided after a review comment on the unmerged PR.
 
     Each reopening needs its own adjudicator context, a prior value for every
@@ -532,14 +533,13 @@ def reopening_errors(record: Mapping[str, Any], label: str, contexts: set[str]) 
     """
 
     errors: list[str] = []
-    seen = set(contexts)
     for number, item in enumerate(record.get("reopenings", []), 1):
         where = f"{label}.reopenings[{number}]"
         adjudicator = item["adjudicator"]["context_id"]
-        if adjudicator in seen:
+        if adjudicator in profile_contexts:
             errors.append(f"{where}: the adjudicator must be a context that has not screened, scored, "
                           "integrated or adjudicated this profile")
-        seen.add(adjudicator)
+        profile_contexts.add(adjudicator)
         if set(item["prior"]) != set(item["axes"]):
             errors.append(f"{where}: prior must give the earlier adopted score of each reopened axis, and no other")
         for axis in item["axes"]:
@@ -559,11 +559,14 @@ def reopening_outcomes(ledgers: Ledgers) -> dict[str, int]:
     for _path, _line, record in ledgers.rows:
         if record["record_type"] != "ASSESSMENT":
             continue
-        for item in record.get("reopenings", []):
+        # The next reopening of the same axis records this decision as its prior.
+        after = {axis: finding["score"] for axis, finding in record["axes"].items()}
+        for item in reversed(record.get("reopenings", [])):
             for axis, before in item["prior"].items():
-                after = record["axes"][axis]["score"]
+                result = after[axis]
                 count["axes_reopened"] += 1
-                count["raised" if after > before else "lowered" if after < before else "unchanged"] += 1
+                count["raised" if result > before else "lowered" if result < before else "unchanged"] += 1
+                after[axis] = before
     return dict(count)
 
 
@@ -578,6 +581,8 @@ def sequence_errors(ledgers: Ledgers, policy: Mapping[str, Any]) -> list[str]:
     # Assessment partitions are read in append order after the records they cite.
     rows = sorted(ledgers.rows, key=lambda row: order.get(row[2]["record_type"], 3))
     screened: dict[str, str] = {}
+    # Supersession retires a decision, but its participants still worked on this profile.
+    profile_contexts: dict[str, set[str]] = defaultdict(set)
     used_screenings: set[str] = set()
     flagged_on: dict[str, str] = {}
     names: dict[str, str] = {}
@@ -608,10 +613,11 @@ def sequence_errors(ledgers: Ledgers, policy: Mapping[str, Any]) -> list[str]:
                 errors.append(f"{label}: distinct_from must explain every existing profile of this subject; "
                               f"missing {sorted(siblings - named)}, unknown {sorted(named - siblings)}")
             screened[profile] = label
+            profile_contexts[profile].update(record["execution"][role]["context_id"] for role in ("screener", "reviewer"))
             errors.extend(screening_errors(record))
         elif kind == "ASSESSMENT":
             screening = records.get(record["screening_id"])
-            errors.extend(assessment_errors(record, screening))
+            errors.extend(assessment_errors(record, screening, profile_contexts[profile]))
             live = [key for key, value in states.items() if value in LIVE_STATES and key in records
                     and records[key].get("profile_id") == profile and key != record["supersedes"]]
             if live:

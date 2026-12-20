@@ -59,11 +59,13 @@ Reopen an axis only if a corrected fact or an answered protocol question could c
 
 To reopen, start a fresh adjudicator context that has not screened, scored, integrated or adjudicated this profile. Give it the blind packet, both independent positions, the protocol, the corrected facts, and the question in neutral words with the protocol passage. Do not give it the review, any score the review names, or the earlier adopted value or rationale. It decides each reopened axis from the evidence, and you adopt its decision. If you think it got a fact wrong, give it the fact and ask again, and record both answers. Never rerun the scorers or tell any context a target value.
 
-Record each reopening in the assessment's `reopenings`: the review link, the axes, the question exactly as given, the earlier adopted scores, the adjudicator and the outcome. Write a resolution for each reopened axis. Reply to the review point by point, and list every reopened axis in the PR with its earlier and new value, including those that did not change.
+Amend only the assessment still pending in this PR. Keep its ID and both independent positions. Append each decision to `reopenings` in chronological order with the review link, axes, question exactly as given, immediately preceding scores, adjudicator and outcome. Write a resolution for each reopened axis. Reply to the review point by point, and list every reopened axis in the PR with its earlier and new value, including those that did not change.
+
+If a score changes, fetch and merge current `origin/main`, then follow the runbook's release procedure with `publish_release.py --rebuild-pending`. Supply the date and descriptions for **every** pending review, including earlier runs in this PR. Repeat the browser check, refresh the manifest and update the PR score table. Never edit a record already on `main`.
 
 ## Record and publish
 
-- Fingerprint evidence with `bind`. Add records only with `append`. If it reports that evidence changed, re-evaluate that profile or leave it for the next run.
+- Fingerprint evidence with `bind`. Add new records only with `append`. If it reports that evidence changed, re-evaluate that profile or leave it for the next run.
 - Fetch again. If `main` moved, merge it and rerun `currentness --ledgers worktree` before publishing.
 - Update `maintenance/checkpoint.json` to `MAIN` only if you reviewed that queue as step 1 describes.
 - Stage exact paths. Run `check-delta` (with `--mode release` when the PR holds an assessment), `validate`, the study's own three commands from its README, and the checklist's author preflight. The global audit does not run the study's tests, so report their result yourself.
