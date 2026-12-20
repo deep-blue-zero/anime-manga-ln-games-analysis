@@ -11,38 +11,29 @@ do_not_use_as_current_authority: false
 
 # Atlas real-browser check
 
-**Result: passed on 2026-12-19**, for dataset v21 and the atlas with SHA-256 `ec14e3800b837571a380323c37e89f06f41186b8aa5ca4dfd04e1588fb3518ca`. A changed atlas needs a new check.
+**Passed on 20 December 2026 UTC** for dataset v21 and Atlas v4. The SHA-256 of [the tested file](../interactive/atlas.html) is `2559b0aae4ad299281a6447ebca611990cbce12efa2d17781e050258a3f0e0b1`. A changed atlas needs a new check.
 
-[check_atlas_browser.js](../scripts/check_atlas_browser.js) opened the file from disk in headless Chromium 158 (Chrome/158.0.8127.88) on Linux, in a cloud session, using the page's light colors.
+[The browser test](../scripts/check_atlas_browser.js) opened the local file in an isolated headless Chrome 159.0.8154.108 session on Windows NT 10.0.26300 with Node.js 26.13.0. The window was set to 1280 × 1600. The screenshots show the dark color scheme. Neither the test nor the additional history check reported page or console errors or requests beyond the local atlas.
 
-| Check | Observed |
-| --- | --- |
-| Ethics map and PCA; k = 8, 10, 12; both color modes; all four unit filters | All 48 combinations passed the script's mark-count and cluster-color checks |
-| Units | 115 characters, 7 factions, 8 historical agents; 130 subjects |
-| Scoped names | All 30 found by the script's search check |
-| Inherited reviews | Both checked by the script (Chisato Nishikigi and Takina Inoue) |
-| Labels | None 0, selected 4, priority 39, all 130 |
-| Errors and requests | No page or console errors; the page made no outside request |
+## Inherited histories
 
-The script's other checks (selection, radar, nearest neighbors, tooltip and Clear) also passed. Its JSON result records only the totals above.
+I inspected the history view and separate captures of each selected character. I also compared the displayed review IDs, descriptions and scores with the [successor records](../data/inherited_successors.json) and both original descriptions and vectors with the [published CSV](../data/pactrih_scores.csv). Each ID wrapped inside the panel. Each panel showed one current review above one original v12 entry. All seven cells in each row were readable. The earlier draft did not appear in either history.
 
-The script counted no outside request from the page. During the run the session's network proxy refused one connection that Chromium made on its own behalf, to its component-update host; the page itself made none.
+| Character | Current review in P A C T R I H order | Original v12 | Regard / structure | Clusters at k = 8, 10, 12 |
+| --- | --- | --- | --- | --- |
+| Chisato Nishikigi | 9 7 9 7 7 3 4 | 10 9 10 8 8 1 3 | 8.0 / 8.0 | 6, 7, 9 |
+| Takina Inoue | 7 4 7 4 5 6 8 | 7 7 7 7 7 4 7 | 5.5 / 5.5 | 4, 4, 5 |
 
-An agent looked at the script's four screenshots and at one more taken with Playwright in the same Chromium build:
+In the full history screenshot Chisato’s point sat at (8, 8). Her radar showed the current review. Nanase Tsubasa and Margaret Thatcher each appeared at distance 2.24.
 
-- **Chisato Nishikigi (script screenshot `inherited-history.png`).** The selection panel named the current review `assessment:lycoris-recoil:nishikigi-chisato@television-anime~inherited-v12.r1` with its description and scores P 9, A 7, C 9, T 5, R 6, I 2, H 3, Humane 8.0 and Structure 7.0. Below it, an "Original v12 scores" box showed the unchanged v12 description and P 10, A 9, C 10, T 8, R 8, I 1, H 3. Her point sits at Humane Regard 8.0 and Moral Structure 7.0. Nearest neighbors were Hestia (DanMachi) at 1.41, Fujita Kotone at 2.45, Yasushi Takagi at 2.65, Sakurakoji Kinako at 3.00 and Nobuo Terashima at 3.16. The radar drew her current vector.
-- **Takina Inoue (Playwright screenshot).** The selection panel named `assessment:lycoris-recoil:inoue-takina@television-anime~inherited-v12.r1` with its description and P 7, A 5, C 7, T 3, R 6, I 4, H 7, Humane 6.0 and Structure 5.0. The "Original v12 scores" box showed the unchanged v12 description and P 7, A 7, C 7, T 7, R 7, I 4, H 7. Her point sits at Humane Regard 6.0 and Moral Structure 5.0. Nearest neighbors were Rudeus Greyrat (Mushoku Tensei LN V15) at 2.45, Kogane Mochiko at 3.16, Ren Honjo at 4.12, Iseri Nina at 4.12 and Reira Serizawa at 4.24. The page made no outside request.
-- **Four selected (`ethics-four-selected.png`).** Hazuki Ren, Sakurakoji Kinako, Yoneme Mei and Onitsuka Tomari were selected. Onitsuka Tomari's panel showed P 8, A 7, C 7, T 3, R 6, I 3, H 2, and the radar drew all four profiles.
-- **PCA (`pca-clusters.png`).** The PCA view colored by Ward cluster at k = 10 drew all 130 subjects.
-- **All labels (`ethics-all-labels.png`).** The ethics map drew every label. Tamaki Shintarou's panel showed P 8, A 7, C 7, T 3, R 6, I 2, H 1, with Yoneme Mei at 1.00 as nearest neighbor.
+## Views and controls
 
-## Cosmetic findings
+- All 48 combinations of projection, color mode, cluster count and unit filter passed. The atlas displayed 115 characters, 7 factions and 8 historical agents. The marker shapes distinguished the three units. The PCA screenshot showed the 130 subjects colored by Ward cluster at k = 10. The axes reported 60.5% and 27.9% of variance.
+- Search found all 30 scoped additions. Selecting Hazuki Ren, Sakurakoji Kinako, Yoneme Mei and Onitsuka Tomari drew four radar profiles. The primary panel showed Onitsuka Tomari. Choosing a neighbor switched the primary selection to Tamaki Shintarou. The all-labels screenshot showed Yoneme Mei as the closest match at 1.00.
+- The label counts were 0 for none, 4 for selected, 39 for priority and 130 for all. Clearing the selection emptied the radar. Hovering over an exposed point showed its seven scores. Clicking selected the same subject.
 
-Neither blocks use, and both were present in the previous release.
+## Limits
 
-- With "All labels", and with only the selected labels shown, some names run past the right edge of the ethics map and are cut off, including the scoped Love Live! Superstar!! names. They stay available by tooltip and selection.
-- Labels overlap where points are dense, for example near Moral Structure 5.0 (Iseri Nina, Awa Subaru, Onitsuka Tomari) and along the top edge.
+As in the prior release, labels overlap in dense areas of the ethics map. Long names, including the selected Love Live! Superstar!! profiles, can be clipped at the right edge. Search, the selection list and the primary panel still exposed the full names. No clipping affected the two reviewed history panels.
 
-## Not tested
-
-Other browsers, phones and tablets, the dark color scheme, keyboard-only use, screen readers, and the copy GitHub serves. The screenshots were not compared pixel by pixel with the previous release.
+This check covered desktop Chrome in the observed color scheme. It did not test other browsers, mobile devices, the light theme, keyboard-only use, screen readers or the hosted copy. Screenshots stayed outside the repository.
