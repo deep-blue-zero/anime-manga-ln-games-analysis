@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS_PHASE_A_PRODUCTION
 artifact_type: production_manifest
 generation: V2.5
-version: '2.5.1'
+version: '2.5.2'
 date: '2026-12-20'
 status: canonical
 source_boundary: Japanese television S1E01-S3E12 only
@@ -110,3 +110,27 @@ The hashes below identify the received draft and the corrected analytical text b
 |---|---|---|
 | T | 56,709 · `9c691de68eec9258cd4d2eb862cbb9574f54d635d63565b18d0f0b152c54736d` | 57,075 · `f6933db96a0dacfea4c2818c91cf9c49eb696b4e5497cac4f621e76aaee50272` |
 | I | 47,618 · `743980ed356740ea26f8aeb0b54841ab5b7940535485af695f6cf17bb0a6fac5` | 49,476 · `96ba42f881bf6945d807106823d97a15c65d04bbcd0c5ca293b5d80a6c39d66a` |
+
+## 6. Consolidated evidence
+
+### T · Where to start listening
+
+[Episode evidence](../05%20Specialist%20Synthesis/TV%20reading/LLS_EPISODE_EVIDENCE_LEDGER.md) · [Japanese dialogue and address](../05%20Specialist%20Synthesis/TV%20reading/LLS_JAPANESE_DIALOGUE_AND_ADDRESS_INDEX.md) · [Song and performance](../05%20Specialist%20Synthesis/TV%20reading/LLS_SONG_AND_PERFORMANCE_INDEX.md) · [Visual motifs and callbacks](../05%20Specialist%20Synthesis/TV%20reading/LLS_VISUAL_MOTIF_AND_CALLBACK_INDEX.md)
+
+The [qualification checkpoint](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/d74cbd1f150a66606cd3cdbf93411403ea688030) passed its [integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/50685715459). The subsequent main update through d0af26717 affected another title and its generated navigation. The Superstar tree was unchanged. This delivery accepts four T research indexes as inputs to the specialists, with the original ledgers and later decisions still controlling.
+
+The integrator compiled these studies with prior exposure to both readings. Their witnesses come from the T history, including what the earlier reconciliation already changed, and selected Japanese text checks. An independent critic in a separate T context read the analytical portions of all four, compared the directory against all 287 event records and 326 study links and tested specific scene readings across all 36 episodes. The critic checked original records, accepted amendments, final rulings and ledger entries selectively, including the latest revisions. Neither role undertook a fresh viewing or listening pass. The visible and audible observations preserve the access of the earlier inspections. This checkpoint introduces no new acoustic, motion or speaker test.
+
+- **E.** One located exchange or action per episode, with its consequence. The critic caught a confusion between an earlier reassurance of Keke and Kanon steadying herself in S1E03. Keke calls attention to the lights. In S3E11 the feeding routine explains Shiki’s presence. It need not be Mei’s clue. The integrator matched 71 fractional locator endpoints across 30 episodes to the Japanese subtitle members of their locked bundles, checking archive hashes and counting dialogue events or SRT blocks in file order. Separate visual points and listening spans keep the earlier reports’ resolution.
+- **J.** Corrected the order of Ren’s interruption and restart, the scope of her graduation address, Mei hearing her title before realizing that she has it, and Tomari’s proposal to buy a missing volume which Margarete is holding. Distinguished the Japanese exchange at the embrace in Shanghai from the sisters’ Chinese conversation over four Japanese inscriptions.
+- **P.** Restored the schoolmates’ request for continued ambition, Ren’s performance proposal and Kanon’s suggestion to do without a center that day. Separated two school piano occasions from a home scene, applause from results and the time of the former champions’ exchange from the second championship. In S3E10 the recorder material returns before the board gestures. In S3E12 the written pairs, E563–566 and E578–581, checked again against CR4321 and CR4722, redistribute both parts. The second pair, Mei and Shiki, still takes material previously shared by Chisato and Ren. Per-event analyses, including setup, lyric and staging evidence, remain at the anchored studies.
+- **V.** Corrected the path of color over water, count on a screen, position of the observers and identity of the girl looking in on practice. Preserved the limits on interpreting two fists, repair of the book, a possible early listener and a change in the signal across unequal windows. Immobile blue drops do not time ten other people’s wait.
+
+The checks of names and references included openings, middle and close, the five founders, the four juniors and both late entrants, the configuration of the teams, the families, champions and helpers and the distribution of the returning lines. Findings included incorrect attribution, chronology, ambiguous referents and unnecessary generic wording. Keep office labels when the office matters, the guide’s identity at the correct horizon and anonymity for an uncertain crowd member, sender or participant in a blend. The integrator revisited corrected passages, decision rows and counterexamples and tested field shapes, identifiers and links separately. The hashes distinguish producer text from corrections, before publication metadata and navigation.
+
+| Body | Received bytes · SHA-256 | Integrated bytes · SHA-256 |
+|---|---|---|
+| E | 19,169 · `f44b42253cddec5373152c29b5ae9eb4cddde1817b1e07bb5b14018b25ef6d94` | 20,518 · `744d5746f68d17743be6f8f455e80dca23032dc63f473450ae28069ac98f6647` |
+| J | 20,771 · `8f9264ac3fe85c74cec4b6ba148612bc30f0378967392d1b5d2e0c43631cb3f0` | 21,443 · `51d8d5207dc2708ccf48d238ae21137f6706d163749e2e8769a5c494aacc2f58` |
+| P | 143,254 · `a5582115fd28e7d6c87b60573f95a823f7974d1b854432bac040a2b1d6043a19` | 144,996 · `19f6861f61f26c9afda2fe02a0d8df75ab697bd804c924eded96c046042a02ef` |
+| V | 18,612 · `6e4ec86995efad054a2d4bb98fa26b8e1b306ec02a38a72c72cd278842d07cd4` | 19,738 · `78fe106338817846c57115a4abe0d61f21491aff4fd7e6a2100d385a30baf237` |
