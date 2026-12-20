@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 362; `STALE` 20; `SUPERSEDED` 62
+- Recorded totals: `CANDIDATE` 363; `STALE` 19; `SUPERSEDED` 63
 
 ## Namespaces
 
@@ -41,7 +41,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
 | [`konosuba`](reconstruction_index/konosuba.md) | 63 | 63 |
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 3 | 6 |
-| [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 24 |
+| [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 25 |
 | [`maebashi-witches`](reconstruction_index/maebashi-witches.md) | 1 | 1 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
 | [`medalist`](reconstruction_index/medalist.md) | 2 | 2 |
@@ -163,7 +163,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `harmony:tuan-kirie@original-novel` | [`harmony-tuan-kirie-comparative-20261022-01`](reconstruction_index/harmony.md#harmony-tuan-kirie-comparative-20261022-01) | `CANDIDATE` | `E` | `1ac5215d216de2451fd3cf0ed667d90ad9df7cde` |
 | `idoly-pride:komiyama-ai@v2-cross-media` | [`idoly-pride-komiyama-ai-v2-p2-ledger-20261213-01`](reconstruction_index/idoly-pride.md#idoly-pride-komiyama-ai-v2-p2-ledger-20261213-01) | `CANDIDATE` | `B` | `5925705a086c9d0ed28b670191ae7c41da870310` |
 | `idoly-pride:nagase-kotono@v2-cross-media` | [`idoly-pride-nagase-kotono-v2-p2-ledger-20261117-01`](reconstruction_index/idoly-pride.md#idoly-pride-nagase-kotono-v2-p2-ledger-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
-| `idoly-pride:narumiya-suzu@v2-cross-media` | [`idoly-pride-narumiya-suzu-v2-cross-media-ledger-20261220-02`](reconstruction_index/idoly-pride.md#idoly-pride-narumiya-suzu-v2-cross-media-ledger-20261220-02) | `CANDIDATE` | `B` | `185d4cace369227fbaac3279a600d4ee39087a02` |
+| `idoly-pride:narumiya-suzu@v2-cross-media` | [`idoly-pride-narumiya-suzu-v2-cross-media-ledger-20261220-03`](reconstruction_index/idoly-pride.md#idoly-pride-narumiya-suzu-v2-cross-media-ledger-20261220-03) | `CANDIDATE` | `B` | `185d4cace369227fbaac3279a600d4ee39087a02` |
 | `idoly-pride:okuyama-sumire@v2-cross-media` | [`idoly-pride-okuyama-sumire-v2-p2-ledger-20261213-01`](reconstruction_index/idoly-pride.md#idoly-pride-okuyama-sumire-v2-p2-ledger-20261213-01) | `CANDIDATE` | `B` | `c994a5da9e57b201a755b44dd1a48cab4156c93f` |
 | `idoly-pride:suzumura-yu@v2-cross-media` | [`idoly-pride-suzumura-yu-v2-p2-ledger-20261213-01`](reconstruction_index/idoly-pride.md#idoly-pride-suzumura-yu-v2-p2-ledger-20261213-01) | `CANDIDATE` | `B` | `11840ba0ef5a24cd7bb051495f0726d8ee1b933e` |
 | `kamakura-sho:asumi-ogasawara@original-novel` | [`kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-02`](reconstruction_index/kamakura-sho.md#kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-02) | `CANDIDATE` | `B` | `58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a` |
@@ -257,7 +257,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `lycoris-recoil:kurumi@television-anime` | [`lycoris-recoil-kurumi-tv-shorts-monograph-20261126-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-kurumi-tv-shorts-monograph-20261126-01) | `CANDIDATE` | `B` | `ed7035dd754ed1bbeb276627abbd82a2780d6cb0` |
 | `lycoris-recoil:kusunoki@television-anime` | [`lycoris-recoil-kusunoki-tv-shorts-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-kusunoki-tv-shorts-monograph-20261127-01) | `CANDIDATE` | `C` | `74cfe228d9e6b56b63c7f0a7225a025c230f5357` |
 | `lycoris-recoil:madame@novels` | [`lycoris-recoil-madame-novels-monograph-20261128-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-madame-novels-monograph-20261128-01) | `CANDIDATE` | `C` | `d843511dce905de8764d8494487417f7d355fa91` |
-| `lycoris-recoil:majima@television-anime` | [`lycoris-recoil-majima-tv-e04-e13-monograph-20261126-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-majima-tv-e04-e13-monograph-20261126-01) | `STALE` | `C` | `11b79bb6cf4bded643050ecd4e7fda18727316ea` |
+| `lycoris-recoil:majima@television-anime` | [`lycoris-recoil-majima-tv-e04-e13-monograph-20261220-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-majima-tv-e04-e13-monograph-20261220-01) | `CANDIDATE` | `C` | `53b4a860196416fd322362dc52da0619eb13b843` |
+| `lycoris-recoil:majima@television-anime` | [`lycoris-recoil-majima-tv-e04-e13-monograph-20261126-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-majima-tv-e04-e13-monograph-20261126-01) | `SUPERSEDED` | `C` | `11b79bb6cf4bded643050ecd4e7fda18727316ea` |
 | `lycoris-recoil:mika@television-anime` | [`lycoris-recoil-mika-tv-shorts-monograph-20261126-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-mika-tv-shorts-monograph-20261126-01) | `CANDIDATE` | `B` | `11b79bb6cf4bded643050ecd4e7fda18727316ea` |
 | `lycoris-recoil:mizukawa-kosuke@novels` | [`lycoris-recoil-mizukawa-kosuke-novels-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-mizukawa-kosuke-novels-monograph-20261127-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
 | `lycoris-recoil:nakahara-mizuki@television-anime` | [`lycoris-recoil-nakahara-mizuki-tv-shorts-monograph-20261126-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-nakahara-mizuki-tv-shorts-monograph-20261126-01) | `CANDIDATE` | `C` | `ed7035dd754ed1bbeb276627abbd82a2780d6cb0` |
