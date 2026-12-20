@@ -4,8 +4,10 @@
 
 - Publish Takina Inoue with P7 A4 C7 T4 R5 I6 H8.
 - Publish Chisato Nishikigi with P9 A7 C9 T7 R7 I3 H4.
+- Publish Rin Shima with P8 A8 C7 T3 R6 I2 H2.
 - `assessment:lycoris-recoil:inoue-takina@television-anime~inherited-v12.tv-r1` supersedes `baseline:takina-inoue`. The v12 row is preserved.
 - `assessment:lycoris-recoil:nishikigi-chisato@television-anime~inherited-v12.tv-r1` supersedes `baseline:chisato-nishikigi`. The v12 row is preserved.
+- `assessment:yuru-camp:shima-rin@manga~inherited-v12.r1` supersedes `baseline:rin-shima`. The v12 row is preserved.
 - Refit the PCA and Ward projection over 130 profiles. Among profiles already published, the cluster changes for 37 at k=8, 35 at k=10 and 46 at k=12.
 
 ## 2026-12-17 — CSV v20 / Interactive Atlas v4
