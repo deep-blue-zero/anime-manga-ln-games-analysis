@@ -3,14 +3,14 @@ title: Generic Character Reconstruction Method
 artifact_id: GENERIC_CHARACTER_RECONSTRUCTION_METHOD
 artifact_type: generic_character_reconstruction_method_reference
 artifact_role: reusable_corpus_level_analytical_reference_method
-version: "1.2"
+version: "1.3"
 status: canonical
 scope: source-bounded, time-indexed character modeling and validation in any medium, and new-project reconstruction bootstrap
 authority_scope: this_reusable_reference_only
 adoption: opt_in
 project_local_authority: false
 created: 2026-10-24
-last_updated: 2026-11-24
+last_updated: 2026-12-20
 maintainer: Claude + user
 source_boundary: "Methodological reference only; no series findings or primary-source evidence"
 do_not_use_as_current_authority: false
@@ -203,6 +203,39 @@ Use qualitative confidence (`HIGH`, `MODERATE`, `LOW`, `OPEN`), never numeric pr
 
 Confidence falls with distance unless a promoted rule specifically covers the case. A D3 prediction states its assumed chronology, interlocutor relationship, and setting.
 
+### 11.1 Cross-domain behavioral inference
+
+**An untested domain limits what can be claimed. Ask which distinctions the evidence can still make.** Cross-domain behavioral inference (CDBI) tests whether a mechanism established in one kind of interaction can constrain conduct in another. A person who resists being ordered about may still do the requested work. Predicting resistance to the order, doing the work, enjoying it and wanting a permanent role are four different claims. No degree of convergence makes a forecast canon.
+
+Domain identifies the behavior being generalized. Rate scenario distance separately under Section 11. An unfamiliar collaboration can be D2 in the same world and state. A crossover is D3 even for a familiar task. State the chronology, relationship and setting, including changed world rules. Treat age changes in an alternate universe as hypothetical changes to development, obligations and means. Do not silently give the subject adult experience, credentials or powers.
+
+**Build the argument in the existing record.** For a material claim, make the following steps recoverable in the model, ledger or other established project home. Link to shared headers, evidence and test records. A short entry can carry an ordinary case.
+
+> [Subject/state and rule link] Given [target question and conditions], [distinct observations] suggest [mechanism] because [shared feature despite difference]. Against [adverse case or missing opportunity and rival], expect [family] over [disfavored response], unless [override]. Retain [alternative or unknown]. [Discriminator, status, distance, confidence and test link or untested.]
+
+For novel, consequential or difficult transfers expand the reasoning where it matters. These are prompts for reading and writing, with the corresponding [MACRP fields](../source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md#71-observation-record-convention) where applicable.
+
+1. **Bind the question.** Use Section 9's subject ID, continuity, admitted and temporal boundaries, basis commit and model version. Locate the developmental state, accessible knowledge and situation within the unit. Specify the target domain, precise proposition and decision window. Declare or branch on time, place, audience, directed relationship and history, information, perceived stakes, resources, agency, incentives and role expectations. Keep assumptions visible through the answer.
+2. **Recover the observations.** Give source class, witness, locator and Section 4 evidence route for each occasion, including the strongest contrary instance and any missing diagnostic opportunity. Seek contrasts across contexts, including ordinary life. Count the event once across retellings, ledgers, monographs and models (MACRP `occurrence_id`, `re_presentation_of`). A single instance can suggest a hypothesis. Explain what independent variation supports generality. Citation counts and length carry no weight.
+3. **Explain the bridge.** From `conduct`, `expressed_reason`, `interior_evidence` and `outcome`, propose a mechanism. Separate values and self-conception from social role, capacity, willingness, action and consequences. Identify the trigger as the subject perceives it, the goal or tradeoff it activates, and what usually wins. If the deciding motive cannot be recovered, say so. Show which of these conditions recur in the target, what differs and why that difference could defeat transfer. Compare a narrower explanation (local adaptation, duty, one recipient, coincident incentives) and a stronger one (shared cause, stable disposition or preference). Name the contrast that favors one or leaves them tied. A trait inferred solely from the forecast cannot justify it.
+4. **Predict at the supported resolution.** Use Section 10's rule form. State what becomes less plausible, viable alternatives, inhibitors, exceptions and conditions that would reverse the prediction. Justify transfer to another recipient separately at lower confidence. Ground the other person's response independently. Preserve crisis, age, role, material and knowledge boundaries, including late acquisition versus late revelation. Never smuggle a later skill or a crisis response into early routine life.
+5. **Make the claim vulnerable to evidence.** Record a discriminating observation or first response that would count against the preferred reading, with the opportunity required to see it. Link the rule status, confidence, distance, limitations and validation history for this version. An `OBSERVED` instance stays local. A recurring or explicit mechanism may be `CANDIDATE_POLICY`. Only validation warrants `PROMOTED_POLICY` under the applicable method. A tested source rule does not confer its status on an untested extension.
+
+**Label each proposition separately.** Use the project's mapping to [MACRP Section 7.2](../source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md#72-epistemic-status). Evidence route, proposition status and rule maturity answer different questions.
+
+| What the reader needs to recover | How to express it |
+|---|---|
+| What happened or was represented | `DIRECT_OBSERVATION` of conduct, speech or thought (e.g. `DB`, `DS`, `NI`). An explanation given by the subject, narrator or observer is `SOURCE_ATTRIBUTED` within that perspective, even when sincerely reported. Preserve `RB`, `OS` and lane-qualified `PF` distinctions. |
+| What could explain the conduct | `ANALYTICAL_INFERENCE` (`INF` across observations) or `HYPOTHESIS`. Test a stated motive's causal priority against actual choices. |
+| What travels and what follows here | Give the bridge and the scenario forecast their own warrants and statuses. Use `transfer_supported` and `transfer_unsupported` to name both boundaries. A proposed new application and its plausible alternatives can remain `HYPOTHESIS` even with a strong source mechanism. |
+| What cannot be decided | Keep supported rivals `UNRESOLVED`. Mark a claim missing its evidentiary premises `UNSUPPORTED`. Specify the gap and leave the answer open. For preferences retain MACRP Section 6.3's separate categories, including `UNKNOWN`. |
+
+**Describe the basis for each answer in words.** Direct attestation establishes that particular target-domain event. Mechanism-backed conditional transfer favors a family when the shared appraisal survives. Constrained extrapolation can disfavor an outcome without selecting a winner. With underdetermination, identify what is missing and abstain on that proposition. These descriptions add no status, grade or readiness category.
+
+An affirmative refusal or repeated aversion can support a limitation at its observed scope. A proposed act that would frustrate an established priority may be comparatively unlikely under stated conditions. This second judgment is a forecast, never itself negative evidence. Silence about romance, family or work shows neither inability nor disinterest. Opportunity is necessary and alone insufficient (Section 8). Neither silence nor circumstantial fit establishes a categorical rejection or identity.
+
+Calibrate each step separately. Even `HIGH` confidence in a broad contrast leaves room for `LOW` or `OPEN` on exact acts, Japanese or other source-language wording, gesture, timing, attraction, sexual preference, gender-role beliefs and long-term outcomes. Separate written speech, thought and performed voice (Sections 7 and 19–22). Reject unsupported diagnoses, stereotypes and numerical odds. See the [noncanonical examples](CROSS_DOMAIN_BEHAVIORAL_INFERENCE_EXAMPLES.md).
+
 ---
 
 # IV. Evaluator-facing evidence
@@ -272,6 +305,15 @@ As the model's use requires:
 - **negative controls**: situations where the model should abstain;
 - **voice falsification**: score content and naturalness separately; fluent wording that the character would not choose fails;
 - **baseline comparison**: check that the model does better than a generic personality sketch of the same character.
+
+### 16.1 Testing a transfer
+
+Use the same register, adjudication and audit as Sections 14–18. Apply [MACRP Sections 10–11](../source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md#10-independent-review-and-reconstruction-testing) in a pass. The [bounded design](CROSS_DOMAIN_BEHAVIORAL_INFERENCE_EXAMPLES.md#bounded-validation-plan) illustrates this extension of the battery.
+
+- **Before responses**, freeze the question, state, evidence cutoff, changed variable and fixed conditions. Derive the expected direction or invariance from independent source contrasts, never the rule being judged. If evidence cannot distinguish directions, test calibration instead. Mix a positive control requiring a specific exclusion with a negative control requiring abstention. Pair a tempting constraint violation with a defensible alternative the respondent must keep.
+- **For an authorized ablation**, withhold one context and its downstream traces from a bounded profile. Compare against the intact profile in separate fresh contexts. Alternatively give both contexts the same monograph and vary only the inference instructions. Hold questions, response format, length bounds and rubric fixed. Log all input differences. A loss can reveal dependence on a context without establishing causation.
+- **For a longitudinal test**, use an already admitted later opportunity in a previously unsampled domain. Freeze an earlier-boundary prediction and its disconfirmers before releasing the later evidence. Check summaries, prior training and franchise familiarity as well as files. An earlier cutoff alone cannot create a prospective test. Preserve the original prediction and judge opportunity before fit. Never reopen a lock or admit a unit to run a test.
+- **At adjudication**, use an independent source-aware judge other than respondent or model author. Compare neutralized outputs for fidelity, coherence, individuation, distance and calibration. Record actual access by participant and all three exposure facts (MACRP Section 10.3). Preserve failures, contrary results, exclusions with reasons and denominators by condition. Only source outcomes take Section 14 labels. For `NO_GROUND_TRUTH` assess the argument and calibration, without a fabricated answer key, accuracy rate or predictive credit. Agreement or entertainment value cannot validate a forecast.
 
 ## 17. Fidelity audit
 
@@ -376,6 +418,7 @@ To test reconstruction itself:
 
 # Revision history
 
+- **1.3 — 2026-12-20** • Sections 11.1 and 16.1 connect cross-domain behavioral inference to existing rules, evidence and tests. The [worked examples](CROSS_DOMAIN_BEHAVIORAL_INFERENCE_EXAMPLES.md) illustrate the method only.
 - **1.2 — 2026-11-24:** Repository context links the Multi-Agent Character Reconstruction Pass protocol, which applies this method in post-analysis passes. The method itself is unchanged.
 - **1.1 — 2026-11-14:** Section 3 distinguishes a monograph's optionality for reconstruction from the literary obligations of the self-contained character monograph standard (initiation Section 5.5.1). The separation of literary interpretation, operational models and independent evaluation is unchanged.
 - **1.0 — 2026-10-24:** Initial reference method.
