@@ -10,9 +10,9 @@ Recorded assessments of subjects in the `makeine` namespace of the [Character Re
 
 - Registry file: [`characters/reconstruction_capabilities/makeine/yanami-anna@anime.jsonl`](../reconstruction_capabilities/makeine/yanami-anna@anime.jsonl)
 
-<a id="makeine-yanami-anna-anime-s01-distributed-20261220-01"></a>
+<a id="makeine-yanami-anna-anime-s01-distributed-20261220-02"></a>
 
-#### Assessment `makeine-yanami-anna-anime-s01-distributed-20261220-01`
+#### Assessment `makeine-yanami-anna-anime-s01-distributed-20261220-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `makeine:yanami-anna`
@@ -37,7 +37,7 @@ Recorded assessments of subjects in the `makeine` namespace of the [Character Re
   - `CROSS_SCENARIO` bounds: chronology One named post-pact state per scenario, S01E05-S01E12, after the E04 rooftop friendship pact and the deleted debt: before or after the E09 panic \(C315\), and before or after E12's Gondola \#5 \(C311-C380\). In every state she still loves Sousuke and the S01E01 rejection is live; she knows nothing after S01E12 and nothing from the light-novel continuity.; interlocutor Kazuhiko as explicit friend and confidant, with no romantic direction assumed; Lemon and Komari as fellow club members and fellow 'losing heroines'; Sousuke as the childhood friend who chose Karen, and Karen as his girlfriend and her public best friend; club seniors and teachers as sampled.; settings Toyohashi school life, the Literature Club, a family restaurant, a friend's home, a club trip, the school festival or an outing, as sampled in Season 1.; No invented resolution of her feelings for Kazuhiko or reconciliation with Sousuke, and no light-novel events.; Behavioural prediction; any speech follows the DIALOGUE conditions.
   - `MUNDANE_SOCIAL` condition: School lunch, the club room, a family restaurant or a friend's home with sampled peers: predict food-centred sociability, appraisal and sharing, debt banter, and diet claims her eating contradicts.
   - `MUNDANE_SOCIAL` condition: Group outings: predict playful leadership through appetite or social-media framing, awkwardness on camera, and comic over-commitment \(E06, E12\).
-  - `MUNDANE_SOCIAL` condition: When she is personally hurt, predict that her eating stops \(E04\).
+  - `MUNDANE_SOCIAL` condition: When she is grieving her own heartbreak, predict eating as comfort and regulation, not abstinence \(E01 §6.1\). Predict a pause in eating only when a close friend unilaterally ends or narrows their relationship, the single sampled trigger \(E04 stairwell cutoff, 11:39-12:36\); do not extend the pause to other hurts.
   - `MUNDANE_SOCIAL` condition: Her family life is offscreen; invent no home routines.
   - `ETHICAL_DELIBERATION` condition: A friend's romantic crisis, or a friend's mistake toward a third person: predict the E07 and E11 positions, namely restraint of her own partisan impulse, insistence that the person at fault face the other person rather than seek relief in being scolded, and attention to how blame lands on the third person.
   - `ETHICAL_DELIBERATION` condition: Her own small interests against minor norms: predict self-serving lapses \(blackmail over hidden books, taking credit\) played as comedy, not deliberated \(E08, E12\).
