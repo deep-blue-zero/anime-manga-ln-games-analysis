@@ -90,16 +90,26 @@ The merge gate refuses every path that can carry a score, so no agent can supply
 
 Validation requires a new assessment to arrive with its release, each new row to equal its assessment, and every published row to stay unchanged unless a reviewed successor replaces it.
 
+### Review before merge
+
+First establish whether the original evidence packet and blind scoring were valid. A confirmed breach, such as supplying an evaluator with material that already failed E2, invalidates the entire pending assessment. Revised citations cannot establish an independent judgment. Preserve the original work in the PR history, rebuild the evidence from current authority, repeat screening and review, and have fresh independent contexts score all seven axes and reconcile them. Withhold the review, its proposed values and all previous judgments from the replacement team. Withhold publication until a valid replacement and its release pass the required checks. A later change to evidence that was valid when used follows the ordinary evidence review procedure.
+
+The following reopening rules apply only to an otherwise valid assessment.
+
+A comment on the open PR can correct a fact or ask how the protocol applies. It cannot set a value. An axis is re-decided only when a corrected fact or an answered protocol question could change it, and then by a fresh adjudicator that never sees the review, a value it names, or the earlier adopted value. A fact from outside the repository goes to the series analysis first. A question the protocol does not answer is a method question. The assessment records each reopening, and validation requires a separate adjudicator context, the earlier value of every reopened axis and a written resolution. It cannot check what the adjudicator was shown; the record says.
+
+Adjudicators must be fresh across the profile's full history, including superseded screenings and assessments. Record reopenings in chronological order. Each `prior` gives the adopted scores immediately before that decision. `coverage` counts each change separately, so a move from 6 to 5 and then to 7 counts as one lowering and one raise. If reopenings only ever move one way, look at how reviews are handled. That is not evidence that any score is wrong.
+
 A release needs a check in a real browser. jsdom and deterministic builds do not count. If the runtime has no browser, the PR says so and stays a draft.
 
 The first 100 CSV rows and their import pins never change. A material review flags the current profile for reassessment and leaves its published values in force. Follow [the inherited correction procedure](../../studies/pactrih-ethical-topology/methodology/ELIGIBILITY_AND_ASSESSMENT_PROTOCOL.md#6-correcting-an-inherited-row) for a fresh screening, independent assessment and reciprocal supersession. The release appends the successor even when the numbers agree. Every earlier entry remains visible in the atlas. Only the latest publication counts toward the cohort.
 
 ## Publication and failure
 
-- One instance and one continuing branch, `studies/pactrih-ethical-topology`, with at most one open PR. A PR that holds two new assessments, or that the owner has marked, takes no more records.
+- One instance and one continuing branch, `studies/pactrih-ethical-topology`, with at most one open PR. A PR the owner has marked as a draft or with `nightly-hold` takes no more records. A PR that holds `new_assessments_per_pr` new assessments takes no more assessments, but evidence reviews and screenings keep landing in it, without a limit per PR. A PR with no assessment publishes no score, so the CI agent may merge it without the owner.
 - The checkpoint advances to a commit only after that commit's queue was reviewed, and counts only once it is on `main`.
 - `append` is safe to repeat, and it stops if cited evidence has changed on `main` since the evaluation.
 - No commit, PR or comment when nothing changed. No force-push.
 - Stop on an ambiguous identity, a failed check, missing access or unexpected branch content, and report it. Never loosen a check to finish a run.
 
-Recurring targets are in the control file: up to five new screenings and two assessments a run, and weekly calibration. They are ceilings on attention, not quotas.
+Recurring targets are in the control file: new screenings and assessments per run, new assessments per PR, and the calibration interval. They are ceilings on attention, not quotas. Validation refuses a change that adds more assessments than `new_assessments_per_pr`. The per-run limits rest on the assessor.

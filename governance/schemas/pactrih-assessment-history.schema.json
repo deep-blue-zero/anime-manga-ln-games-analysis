@@ -615,6 +615,90 @@
           "items": {
             "$ref": "#/$defs/text"
           }
+        },
+        "reopenings": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Axes re-decided after a review comment on the unmerged record. Omit when nothing was reopened.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "trigger",
+              "review_url",
+              "axes",
+              "question",
+              "prior",
+              "adjudicator",
+              "outcome"
+            ],
+            "properties": {
+              "trigger": {
+                "enum": [
+                  "PR_REVIEW"
+                ]
+              },
+              "review_url": {
+                "type": "string",
+                "pattern": "^https://github\\.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/[0-9]+#(issuecomment|pullrequestreview|discussion_r)-?[0-9]+$"
+              },
+              "axes": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "enum": [
+                    "P",
+                    "A",
+                    "C",
+                    "T",
+                    "R",
+                    "I",
+                    "H"
+                  ]
+                }
+              },
+              "question": {
+                "$ref": "#/$defs/text",
+                "description": "The fact or protocol question the adjudicator received, worded neutrally, with no score."
+              },
+              "prior": {
+                "type": "object",
+                "additionalProperties": false,
+                "minProperties": 1,
+                "properties": {
+                  "P": {
+                    "$ref": "#/$defs/score"
+                  },
+                  "A": {
+                    "$ref": "#/$defs/score"
+                  },
+                  "C": {
+                    "$ref": "#/$defs/score"
+                  },
+                  "T": {
+                    "$ref": "#/$defs/score"
+                  },
+                  "R": {
+                    "$ref": "#/$defs/score"
+                  },
+                  "I": {
+                    "$ref": "#/$defs/score"
+                  },
+                  "H": {
+                    "$ref": "#/$defs/score"
+                  }
+                },
+                "description": "The adopted score of each reopened axis before the reopening."
+              },
+              "adjudicator": {
+                "$ref": "#/$defs/context"
+              },
+              "outcome": {
+                "$ref": "#/$defs/text"
+              }
+            }
+          }
         }
       }
     },

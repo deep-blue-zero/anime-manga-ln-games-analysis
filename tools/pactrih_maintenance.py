@@ -341,10 +341,13 @@ def load_policy(data: bytes | None) -> dict[str, Any]:
         check(isinstance(record, str) and record.startswith("governance/reports/"),
               f"{POLICY_PATH}: ROUTINE requires pilot_acceptance_record under governance/reports/")
     workload = policy["workload"]
-    expected = {"new_screenings_per_run", "new_assessments_per_run", "calibration_interval_days"}
+    expected = {"new_screenings_per_run", "new_assessments_per_run", "new_assessments_per_pr",
+                "calibration_interval_days"}
     check(isinstance(workload, dict) and set(workload) == expected
           and all(type(value) is int and 0 <= value <= 60 for value in workload.values()),
           f"{POLICY_PATH}: workload must hold small nonnegative integers for {sorted(expected)}")
+    check(workload["new_assessments_per_pr"] >= workload["new_assessments_per_run"],
+          f"{POLICY_PATH}: new_assessments_per_pr must be at least new_assessments_per_run")
     return policy
 
 
@@ -473,7 +476,8 @@ def screening_errors(record: Mapping[str, Any]) -> list[str]:
     return errors
 
 
-def assessment_errors(record: Mapping[str, Any], screening: Mapping[str, Any] | None) -> list[str]:
+def assessment_errors(record: Mapping[str, Any], screening: Mapping[str, Any] | None,
+                      profile_contexts: set[str]) -> list[str]:
     label = record["assessment_id"]
     errors = _evidence_errors(label, record)
     errors.extend(_citation_errors(label, record["axes"], record["evidence"], AXES))
@@ -500,6 +504,8 @@ def assessment_errors(record: Mapping[str, Any], screening: Mapping[str, Any] | 
         used = {screening["execution"][role]["context_id"] for role in ("screener", "reviewer")}
         if used & {roles["principal"], roles["critic"]}:
             errors.append(f"{label}: a screening context must not also score the profile")
+    profile_contexts.update(roles.values())
+    errors.extend(reopening_errors(record, label, profile_contexts))
     families = {execution[role]["model_family"] for role in ("principal", "critic")}
     if len(families) == 1 and execution["independence_class"] != "SAME_MODEL_FAMILY":
         errors.append(f"{label}: one model family must be reported as SAME_MODEL_FAMILY")
@@ -518,6 +524,52 @@ def assessment_errors(record: Mapping[str, Any], screening: Mapping[str, Any] | 
     return errors
 
 
+def reopening_errors(record: Mapping[str, Any], label: str, profile_contexts: set[str]) -> list[str]:
+    """Check axes re-decided after a review comment on the unmerged PR.
+
+    Each reopening needs its own adjudicator context, a prior value for every
+    reopened axis and a written resolution. Whether the adjudicator saw only what
+    the policy allows cannot be checked here; the record states it.
+    """
+
+    errors: list[str] = []
+    for number, item in enumerate(record.get("reopenings", []), 1):
+        where = f"{label}.reopenings[{number}]"
+        adjudicator = item["adjudicator"]["context_id"]
+        if adjudicator in profile_contexts:
+            errors.append(f"{where}: the adjudicator must be a context that has not screened, scored, "
+                          "integrated or adjudicated this profile")
+        profile_contexts.add(adjudicator)
+        if set(item["prior"]) != set(item["axes"]):
+            errors.append(f"{where}: prior must give the earlier adopted score of each reopened axis, and no other")
+        for axis in item["axes"]:
+            if axis not in record["reconciliation"]["axes"]:
+                errors.append(f"{where}.{axis}: a reopened axis needs a recorded resolution")
+    return errors
+
+
+def reopening_outcomes(ledgers: Ledgers) -> dict[str, int]:
+    """Count reopened axes by the direction of the change.
+
+    Reopenings that only ever move one way are a reason to look at how reviews are
+    handled. They are not evidence that any score is wrong.
+    """
+
+    count = Counter({"axes_reopened": 0, "raised": 0, "lowered": 0, "unchanged": 0})
+    for _path, _line, record in ledgers.rows:
+        if record["record_type"] != "ASSESSMENT":
+            continue
+        # The next reopening of the same axis records this decision as its prior.
+        after = {axis: finding["score"] for axis, finding in record["axes"].items()}
+        for item in reversed(record.get("reopenings", [])):
+            for axis, before in item["prior"].items():
+                result = after[axis]
+                count["axes_reopened"] += 1
+                count["raised" if result > before else "lowered" if result < before else "unchanged"] += 1
+                after[axis] = before
+    return dict(count)
+
+
 def sequence_errors(ledgers: Ledgers, policy: Mapping[str, Any]) -> list[str]:
     """Check identity, supersession and lifecycle order across all ledgers."""
 
@@ -529,6 +581,8 @@ def sequence_errors(ledgers: Ledgers, policy: Mapping[str, Any]) -> list[str]:
     # Assessment partitions are read in append order after the records they cite.
     rows = sorted(ledgers.rows, key=lambda row: order.get(row[2]["record_type"], 3))
     screened: dict[str, str] = {}
+    # Supersession retires a decision, but its participants still worked on this profile.
+    profile_contexts: dict[str, set[str]] = defaultdict(set)
     used_screenings: set[str] = set()
     flagged_on: dict[str, str] = {}
     names: dict[str, str] = {}
@@ -559,10 +613,11 @@ def sequence_errors(ledgers: Ledgers, policy: Mapping[str, Any]) -> list[str]:
                 errors.append(f"{label}: distinct_from must explain every existing profile of this subject; "
                               f"missing {sorted(siblings - named)}, unknown {sorted(named - siblings)}")
             screened[profile] = label
+            profile_contexts[profile].update(record["execution"][role]["context_id"] for role in ("screener", "reviewer"))
             errors.extend(screening_errors(record))
         elif kind == "ASSESSMENT":
             screening = records.get(record["screening_id"])
-            errors.extend(assessment_errors(record, screening))
+            errors.extend(assessment_errors(record, screening, profile_contexts[profile]))
             live = [key for key, value in states.items() if value in LIVE_STATES and key in records
                     and records[key].get("profile_id") == profile and key != record["supersedes"]]
             if live:
@@ -809,6 +864,10 @@ def validate_pactrih_domain(
     errors.extend(sequence_errors(ledgers, policy))
     old_counts = {path: len(decode_jsonl_with_lines(data, path)) for path, data in published.items() if is_ledger(path)}
     added = [record for path, _line, record in _new_rows(ledgers, old_counts)]
+    new_assessments = sum(record["record_type"] == "ASSESSMENT" for record in added)
+    if base is not None and new_assessments > policy["workload"]["new_assessments_per_pr"]:
+        errors.append(f"{new_assessments} new assessments exceed new_assessments_per_pr "
+                      f"({policy['workload']['new_assessments_per_pr']}) in {POLICY_PATH}")
     scores_entry = snapshot.get(CSV_PATH)
     if scores_entry is None:
         errors.append(f"missing canonical dataset: {CSV_PATH}")
@@ -1468,6 +1527,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         else:
             output = coverage_report(scores)
             output["screenings"] = screening_outcomes(ledgers)
+            output["review_reopenings"] = reopening_outcomes(ledgers)
     elif args.command == "phase":
         policy_file = root / POLICY_PATH
         output = load_policy(policy_file.read_bytes() if policy_file.is_file() else None)

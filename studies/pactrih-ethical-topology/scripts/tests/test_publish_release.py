@@ -1,7 +1,9 @@
 """Release-script safeguards: scores come only from assessments and other rows keep their bytes."""
 
 import json
+import py_compile
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -107,6 +109,16 @@ class InheritedPublishTests(unittest.TestCase):
         paths = [*validator.PINS, release.VALIDATOR_FILE, release.MANIFEST_FILE, "CHANGELOG.md"]
         return {path: (self.root / path).read_bytes() for path in paths}
 
+    def git(self, *args):
+        subprocess.run(["git", "-c", "user.name=T", "-c", "user.email=t@example.invalid", "-c",
+                        "core.autocrlf=false", *args], cwd=self.root.parent, capture_output=True, check=True)
+
+    def publish_base(self):
+        self.git("init", "-q", "-b", "main")
+        self.git("add", "--", "study")
+        self.git("commit", "-qm", "Published study")
+        self.git("update-ref", "refs/remotes/origin/main", "HEAD")
+
     def test_unchanged_review_then_repeated_correction_preserves_history_and_is_idempotent(self):
         first = self.correction(self.scores)
         original = validator.successors.decode(self.overlay.read_bytes())
@@ -156,6 +168,81 @@ class InheritedPublishTests(unittest.TestCase):
         atlas, _ = validator.load_atlas((self.root / release.HTML_FILE).read_bytes())
         self.assertEqual(len(atlas), validator.EXPECTED_ROWS + 1)
         self.assertEqual({r[0]: r[8] for r in atlas if r[0] in descriptions}, descriptions)
+
+    def test_rebuild_replays_stacked_releases_from_main_after_both_reviews_change(self):
+        first = self.correction(self.scores)
+        release.publish(self.root, {self.name: "Published"}, "2026-12-19")
+        self.publish_base()
+        version = int(validator.DATASET_VERSION[1:])
+        history = validator.successors.decode(self.overlay.read_bytes())
+        changelog = (self.root / "CHANGELOG.md").read_bytes()
+
+        self.append({**assessment(), "record_type": "ASSESSMENT", "assessment_id": "assessment:scoped",
+                     "supersedes": None, "relation": "INITIAL"},
+                    {"record_type": "TRANSITION", "target_id": "assessment:scoped", "from": "CANDIDATE", "to": "REVIEWED"})
+        release.publish(self.root, {NAME: "New"}, "2026-12-20")
+        second = self.correction(self.changed, first)
+        release.publish(self.root, {self.name: "Proposed"}, "2026-12-21")
+        self.assertEqual(validator.DATASET_VERSION, f"v{version + 2}")
+
+        ledger = self.root / "maintenance/assessments/fixture.jsonl"
+        records = [json.loads(line) for line in ledger.read_text(encoding="utf-8").splitlines()]
+        for record in records:
+            if record.get("assessment_id") == second:
+                record["axes"]["P"]["score"] = self.scores["P"]
+            if record.get("assessment_id") == "assessment:scoped":
+                record["axes"]["P"]["score"] = 8
+        release.write(ledger, "".join(json.dumps(record) + "\n" for record in records))
+        descriptions = {self.name: "Reconfirmed", NAME: "Revised"}
+        with self.assertRaisesRegex(validator.ValidationError, "does not supersede"):
+            release.publish(self.root, descriptions, "2026-12-22")
+        cached = Path(py_compile.compile(str(self.root / release.VALIDATOR_FILE), doraise=True))
+        release.publish(self.root, descriptions, "2026-12-22", rebuild_pending=True)
+        self.assertFalse(cached.exists())
+        files = self.snapshot()
+        self.assertEqual(json.loads(files[release.MANIFEST_FILE])["dataset_version"], f"v{version + 1}")
+        self.assertTrue(files[release.CSV_FILE].startswith(self.csv))
+        rows = validator.load_csv(files[release.CSV_FILE], expected_count=validator.EXPECTED_ROWS + 1, expected_counts=None)
+        self.assertEqual((rows[-1]["Character"], rows[-1]["P"]), (NAME, "8"))
+        entries = validator.successors.decode(self.overlay.read_bytes())
+        self.assertEqual(entries[:-1], history)
+        self.assertEqual((entries[-1]["assessment_id"], entries[-1]["scores"]), (second, self.scores))
+        atlas, _ = validator.load_atlas(files[release.HTML_FILE])
+        self.assertEqual({r[0]: (r[1], r[8]) for r in atlas if r[0] in descriptions},
+                         {NAME: (8, "Revised"), self.name: (self.scores["P"], "Reconfirmed")})
+        self.assertTrue(files["CHANGELOG.md"].endswith(changelog[changelog.index(b"## "):]))
+        self.assertEqual(files["CHANGELOG.md"].count(b"## "), changelog.count(b"## ") + 1)
+        source = files[release.VALIDATOR_FILE].decode("utf-8")
+        self.assertEqual(release.set_pins(source, self.root), source)
+        release.publish(self.root, descriptions, "2026-12-22", rebuild_pending=True)
+        self.assertEqual(self.snapshot(), files)
+
+    def test_rebuild_keeps_a_pending_scoped_correction_that_returns_to_the_published_scores(self):
+        self.publish_base()
+        predecessor = release.reviewed_assessments(self.root)[0]
+        name, old = predecessor["csv_character"], predecessor["assessment_id"]
+        key = "assessment:scoped-correction"
+        self.append({"record_type": "TRANSITION", "target_id": old, "to": "SUPERSEDED"},
+                    {**predecessor, "assessment_id": key, "relation": "EVIDENCE_UPDATE", "supersedes": old},
+                    {"record_type": "TRANSITION", "target_id": key, "to": "REVIEWED"})
+        result = release.publish(self.root, {name: "Reconfirmed"}, "2026-12-22", rebuild_pending=True)
+        self.assertEqual([item["name"] for item in result], [name])
+        rows = validator.load_csv((self.root / release.CSV_FILE).read_bytes())
+        self.assertEqual([r["Type"] for r in rows if r["Character"] == name], ["Reconfirmed"])
+
+    def test_rebuild_rejects_changed_published_ledgers_and_unmerged_main(self):
+        self.publish_base()
+        before = self.snapshot()
+        ledger = next((self.root / "maintenance/assessments").rglob("*.jsonl"))
+        ledger.write_bytes(b"\n" + ledger.read_bytes())
+        with self.assertRaisesRegex(validator.ValidationError, "published history changed"):
+            release.publish(self.root, {}, "2026-12-20", rebuild_pending=True)
+        self.git("commit", "--allow-empty", "-qm", "New main")
+        self.git("update-ref", "refs/remotes/origin/main", "HEAD")
+        self.git("switch", "--detach", "HEAD^")
+        with self.assertRaisesRegex(validator.ValidationError, "merge it into this branch"):
+            release.publish(self.root, {}, "2026-12-20", rebuild_pending=True)
+        self.assertEqual(self.snapshot(), before)
 
     def test_explicit_description_and_reciprocal_retirement_required_before_writing(self):
         key = self.correction(self.scores, retire=False)
