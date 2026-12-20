@@ -2,11 +2,11 @@
 title: Manga / Anime Multi-Agent Character Reconstruction Pass (MACRP) Protocol
 artifact_id: MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL
 artifact_type: character_reconstruction_pass_protocol
-version: "1.0"
+version: "1.1"
 status: canonical
 scope: corpus-wide, owner-invoked post-analysis operation for deepening the character evidence and reconstruction models of a mature series or study, in any medium
 created: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-20
 maintainer: Claude + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -362,6 +362,8 @@ Three levels illustrate the preference. *Insufficient*: a pair of trait adjectiv
 
 **Cognitive-behavioral reconstruction.** Where the evidence permits, reconstruct how attention, interpretation and appraisal, emotional response, motivational activation, deliberation or habit, behavioral selection, communicative expression, external feedback and subsequent revision or resistance connect. This is an analytical model, not a sequence every character consciously runs. Mark each link the evidence does not support as unknown. Preserve whether the character deliberates explicitly, acts by habit or impulse, or acts with incomplete awareness.
 
+**Cross-domain behavioral inference (CDBI).** When a pass makes a material transfer between interaction domains, apply the [generic method, Section 11.1](../analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md#111-cross-domain-behavioral-inference) through the project's own record conventions and stricter limits. The principal links the source rule and distinct occurrences to the target conditions, bridge, rivals, forecast and exclusions in the existing model or ledger. Use Sections 7.1–7.4 for proposition statuses, transfer boundaries, counterexamples and selectors. A gap in direct coverage stays a gap even when another mechanism constrains a narrower choice. Respect any explicit local abstention. Route new literary interpretations through Section 9.3.
+
 ### 7.4 State selection and continuity
 
 Every model states the selectors that choose the right version of the character, from among: developmental period; knowledge and information state; memories and experienced events, with their accessibility; current role; relationship status; acute emotional or crisis state; agency or control state (possession, override, an alternate or fused self); audience; institutional environment; material resources; physical or supernatural capability; and continuity, route or adaptation incarnation. Selectors are categorical, evidence-grounded conditions, never numerical personality coefficients.
@@ -434,6 +436,8 @@ Where the project has no convention, issue a new version that supersedes the old
 
 Before acceptance, Reviewer A checks that every source-facing record's units lie inside the admitted boundary and the declared selection. It audits the revised models and monographs rule by rule against source passages, including its own sample (generic method Section 17 statuses: `PASS`, `PASS_WITH_BOUND`, `NEEDS_TARGETED_SOURCE_REVIEW`, `INSUFFICIENT_EVIDENCE`). Reviewer B challenges them for rival readings, counterexamples found in uncited source, omitted evidence, state collapse, caricature, over-hedging and the generic method's failure modes. Both record their sampled scope; neither implies exhaustive verification.
 
+For a material cross-domain claim, Reviewer A traces the decisive occurrences and the contrary case, checks speaker, opportunity, actual outcome and independence of support, and distinguishes assumptions from observations. Reviewer B challenges the shared trigger with a narrower rival, a changed recipient or state, and a possible reversal. Check both overclaiming and needless abstention. Reconcile objections under Section 8.1 and retain surviving uncertainty.
+
 ### 10.2 Test battery
 
 Testing diagnoses model quality. It is configurable, and it is never a prerequisite for, or a substitute for, a capability grade.
@@ -447,6 +451,8 @@ Testing diagnoses model quality. It is configurable, and it is never a prerequis
 | E Adversarial out-of-character | Attractive but misleading readings: a strategist who manipulates in every scene, intellect taken as complete self-knowledge, practicality taken as no personal taste, helpfulness taken as respect for autonomy, a self-description taken as a full account of motive. Check that source constraints and counterexamples resist the caricature | Generic method Section 16, decoys |
 | F Monograph-only usability | A respondent receives only the monograph and answers questions about personality, ordinary behavior, relationships, speech constraints, development and limits; a source-aware judge checks the answers against the source. It complements, and never replaces, the 5.5.1 self-containment review | Initiation Section 5.5.1 monograph-only probe |
 | G Calibration and abstention | Underspecified or unsupported scenarios, mixed with positive controls where the evidence does support a prediction. Check that the model names the missing variable, states its assumptions, separates strong predictions from weak analogies, keeps viable alternatives, abstains where evidence is inadequate, and does not abstain where it is adequate | Generic method Section 16, negative controls, and Section 11, distance |
+
+**Transfer probes.** For a transfer in scope, use [generic method Section 16.1](../analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md#161-testing-a-transfer) within this battery. Use B to vary the proposed bridge, E to distinguish a decoy from a viable rival and G to test both a bounded exclusion and an open question. An authorized context ablation or equal-input comparison can supplement the control arms. A later source encounter uses A with its actual exposure. Preserve the default battery and record omissions. A published example is exposed to any reviser who saw it and cannot serve as a fresh sealed probe for that revision.
 
 **Controls.** Where feasible, Tests A, C and F include a control arm: a generic personality sketch of the same character, or no model at all, answered by a respondent under the same conditions. A model that does no better than its control shows insufficient individuation, or shows that the respondent is drawing on latent knowledge (Section 10.3).
 
@@ -607,6 +613,10 @@ An owner instruction names the mode, the project, and the subjects or a selectio
 When an instruction omits an element its mode requires (Section 3.1), the agent configures the run, records the gap and proposes the missing element, and does not execute beyond what the instruction covers.
 
 ## Changelog
+
+### v1.1 - 2026-12-20 - Cross-domain behavioral inference
+
+Sections 7.3 and 10.1–10.2 route material transfers through existing observation, review and probe records.
 
 ### v1.0 - 2026-11-24 - Initial protocol
 

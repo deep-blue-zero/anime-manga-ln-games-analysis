@@ -2,11 +2,11 @@
 title: Manga / Anime MACRP Adoption and Run Record Template
 artifact_id: MANGA_ANIME_MACRP_RUN_RECORD_TEMPLATE
 artifact_type: macrp_run_record_template
-version: "1.0"
+version: "1.1"
 status: canonical
 scope: reusable operational template for one Multi-Agent Character Reconstruction Pass run; not a populated run record
 created: 2026-11-24
-last_updated: 2026-11-24
+last_updated: 2026-12-20
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 canonical_home: governance/source-policies/templates/MANGA_ANIME_MACRP_RUN_RECORD_TEMPLATE.md
@@ -33,7 +33,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: true
 do_not_use_as_literary_evidence: true
-macrp_protocol_version: "1.0"
+macrp_protocol_version: "1.1"
 ```
 
 # <Project> MACRP run <run ID>
@@ -186,6 +186,8 @@ One receipt per participant. Record observed facts only.
 
 Link to the project ledger rows, targeted records or unit records that hold observations (Protocol Section 7.1), and to each participant's frozen finding record with its commit. Do not copy source text beyond brief anchors.
 
+**Material transfers, where applicable** (Protocol Section 7.3) — link each subject/state and rule version to the [inference chain](../../analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md#111-cross-domain-behavioral-inference) in its model or ledger. Include the relevant occurrence IDs, Reviewer A and B finding IDs and Section 8 dispositions.
+
 **Occurrence register:**
 
 | Canonical occurrence ID | Locator | Specialist-local IDs mapped | Baseline citations mapped | Re-presentations |
@@ -212,6 +214,8 @@ Link to the project ledger rows, targeted records or unit records that hold obse
 
 | Probe ID | Test (A-G) | Subject and state | Varied variable or conditions | Untargeted? | Outcome exposure | Latent knowledge | Probe exposure | Condition (baseline / revised / control / monograph-only) | Respondent | Judge | Result | Calibration | Limitations |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+
+For each transfer probe, link the released definition and adjudication. Recover the independent basis for the expected contrast, fixed assumptions, exclusions and viable rivals, actual inputs and withheld traces per arm and judge, rule version, distance, confidence and calibration. For `NO_GROUND_TRUTH` record the rationale without an outcome match. Report denominators and exclusions per arm in Section 11.
 
 Generated responses are noncanonical and never evidence.
 
