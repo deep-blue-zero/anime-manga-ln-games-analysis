@@ -4,8 +4,8 @@ series: LLS
 artifact_id: LLS-A-I-J
 artifact_type: language_index
 generation: V2.5
-version: '1.0'
-date: '2026-12-20'
+version: '1.1'
+date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
 source_continuity: Japanese television
@@ -349,7 +349,7 @@ S1E01 L199–201 gives lines of the frozen Japanese episode record. Cues and fra
 
 ## The headmistress
 
-**Whose child?** Ren starts ですが母は… (“but my mother…”). The headmistress replies with お母さん and a firm 関係ありません (“has no bearing here”). A softer 事実なの？ (“is that true?”) and a formal statement of the school’s musical pride bracket the correction. She can acknowledge Ren’s concern while refusing her family standing in the decision (S1E02 L277, S1E02 L331, CUE-0216–0234).
+**Whose child?** This is Yuigaoka’s chair, 理事長. Ren starts ですが母は… (“but my mother…”). The headmistress replies with お母さん and a firm 関係ありません (“has no bearing here”). A softer 事実なの？ (“is that true?”) and a formal statement of the school’s musical pride bracket the correction. She can acknowledge Ren’s concern while refusing her family standing in the decision (S1E02 L277, S1E02 L331, CUE-0216–0234).
 
 **A box lands.** The report hears よいっしょ (“heave-ho”) outside the captions after the applause. The administrator who orders the room kept tidy now draws out 責めないでよー (“don’t blame me”). She reports Hana’s wish that Ren be allowed to decide for herself. Kanon’s ところで and Ren’s その口調は… together question the very sound of the disclosure. The much higher delivery helps locate the contrast. It takes their response to show that the students hear a change too (S1E08 L170–171, S1E08 L282, CUE-0180, 0296–0304).
 
