@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-I-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.0'
+version: '1.1'
 date: '2026-12-20'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -120,3 +120,77 @@ The preceding publication on the stable branch was `cd538dc45bb504269d87cc586834
 | M-KANON | `e3cbc5267f82bd826d1fe0ae861a7723c823c8a11bca1a71c55d97884797cb52` | Same | `f9f65c3a1a4a28e4fd088bd372692f1e8a5061ed23e8e9e3fc61e379e1439c66` |
 | M-CHISATO | `6f3d5c71c2f0fddfac5b913984d111f8d8003b369777e18b9ad81865f1a2fd2e` | Same | `ecd5757b66bde7a4b98b4de8b46869b75bf33329c6b9903e266a7f4e072d4bd9` |
 | M-REN | `5fc466f109b6f7362959993d411421992a9ffaddcc376a2d78e5399f38fde174` | Same | `f39c27aa587727ed3cb48622bf077920f49dbbff7a10df6625786df7d3e9d919` |
+
+## Keke, Sumire and Mengmeng
+
+A separate portrait author wrote these three from the independent reading, with the cast and the four evidence routes. A new reader used one paper at a time in sequence. The evidence critic worked in a third context with those three papers and access to the frozen independent record. Both source roles verified the forty witness digests. They drew on the actual Japanese accounts, including the reported Chinese dialogue, and compared shared scenes across these three lives. Neither used new media or the other reading. The integrator checked the disputed claims against these witnesses, with the prior exposure noted above. The first drafts all required work. The reader’s answers and the judgments after that work follow.
+
+### M-KEKE
+
+**Self-containment · Pass with the route to Sumire’s knowledge bounded.** The reader could account for the vote, its reversal and the later conflicting choices. Added a key for the reports, and distinguished seeing Keke with Kanon at school from finding out about Beijing.
+
+1. Keke wants the singer to learn what a listener heard and the group to have its three years. Asking them to win for her could spoil that. University needn’t appeal as a course of study for her to want to repay her parents.
+2. She asks again and supplies practical help. A signal can let Kanon decide in the wings. Keke also tries to prise her out to campaign and later protects three pupils’ uninterrupted practice.
+3. A class vote confirms her preference. Sumire’s practice and voice make it possible for Keke to act against school opinion. Her readiness to blame Sumire when challenged on Natsumi’s business survives.
+4. From a cart she speaks as “we.” In the dark Kanon gets an urgent bare name. Sumire hears alarm with *chan*, then her name alone. Love and aversion can both have デス. The low objection to her sister and the high announcement to her parents are both in Shanghainese.
+5. Kanon returns the question Keke once put to her. Chisato questions the evidence of a duet. Sumire gives away a confidence trying to repay a kindness. Mengmeng can make Keke want to hide. Her parents’ support can make her want to spare them.
+6. Keep the pandas, poster, repeated mascot design and real but imperfectly binding preference for a wall on the left. Tea, fishing and games tell us much less about favorites or skill.
+7. The Shanghai history comes late. So does the reprieve. Uncertainty over what she wants to do after school lasts into her third year and through another declaration about university. No date for a private resolution.
+8. If a junior asking for help is already counting through the difficulty with a friend, Keke might bring a way to practice and let the two finish. Less confidence in her reading a stranger’s hesitation.
+9. Love and an embrace can’t establish a partnership or give leave to share another secret. Watching doesn’t reveal the parents’ terms. No known employer, confirmed enrollment, technical qualification or demonstrated professional management.
+
+**Fidelity · Accept after correction.** Opening, middle through the reprieve and rain, Shanghai through the two careers and all major relationships checked. Keke’s belief in the value of a listener’s response meets a serious alternative in her devotion to the competition. The support she gives an unpopular choice of center, the nine and a career outside performance tells against a rule of always choosing the best chance to win. Kept the practical pleasure of making things. Restored breath without unsupported pitch, another opportunity without a date, the street-level hiding place, the sequence of lights, signal and speech, the first collective scale and the alarmed name before the remarkable bare one. Kanon, Chisato, Ren, Aria, Saya, Hana, the chair and three classmates keep their several parts. No name for the offscreen apology (S1E01 L157,251,354, S1E02 L136–137, S1E03 L146,148,174,178–181, S1E07 L157,444, S1E08 L164–168, S1E10 L165–167,187–195, S1E11 L174–175, S1E12 L188).
+
+Restored Natsumi at nine, Yuuna and Mao’s contact without guessing the caller, the gap as Chisato’s assessment, Keke’s flushed face and shut eyes, Sumire’s private signs of strain as evidence for the viewer and the possible teasing over a new playmate. Chisato distributes the heavy program, Natsumi recoils. The younger girls can surprise Keke with their own work at another time. Their ability to choose puts pressure on her silence, especially with Kinako (S2E02 L133–135,169–170,186–188, S2E06 L184, S2E09 L130–134,144–154,168–175,184–201,377, S2E10 L134, S2E11 L212–213).
+
+Kanon is the one thought deceived. Keke checks her physically, Chisato nods, Kinako speaks. The later voice beside the door and the family announcement have different force. Clarified the unfinished conditional, grave Sumire, order of the mother’s calls, the local turn to 我, timing of the family account, Mei’s and Tomari’s words on the fox, the distance from recruitment pitch to schedules and whose pace to match. Use the frame order over the thematic grouping. The mother speaks twice, Mengmeng checks, then Keke formulates her request. A blanket family silence fails. So does permission. Even Kanon asks to meet. Expect less of a response to tuition already paid than a wish to hear a new singer again (S3E02 L139–141, S3E04 L224–227, S3E05 L143–147, S3E06 L127,159,166–168,184,188,194–200,218–221,353–357, S3E10 L194,234, S3E12 L127–129,134,138,351, Retro L85,327).
+
+### M-SUMIRE
+
+**Self-containment · Pass.** All nine answered. Clarified whom Margarete informs, how Ren argues for unity and what identifies the meeting place.
+
+1. Sumire wants to be remembered for the part she won. Close calls teach her what another rejection could cost. The child’s smile, the saved clip and the effort to make Kanon forget it go together.
+2. She stages an entrance and challenges the terms. Losing can seem permanent. She is ready to propose another vote, let Ren take a center or oppose forcing Shiki.
+3. She reads the terms of a video deal, suspects a profit motive early and gives Kanon time. She takes results to mean winning. The four singing and volunteering to leave changes what she can ask of them without testing five against nine.
+4. Admiration and outrage can both produce “Galaxy!” She doubles objections even as Ren. A threat to quit can be low, the demand for confirmation high and very soft. The scout hears a formal apology.
+5. Kanon offers competition and asks for her expertise. Keke’s change of mind counts because she doubted her. Sumire can want three years with Keke and want Kanon to have the opportunity to leave. Ren need only whisper her name. The juniors can reverse her proposal.
+6. Shrine duty can need prompting. Keep the charm, care in presentation and use of virtual backgrounds. Melon is hearsay and Waikiki needn’t be a memory.
+7. The crown in the drawer and her explanation of the debt come later. She can say what praise costs her, take a lead, offer to watch, turn a scout down and join the successful applicants. The boast survives.
+8. If a junior offers free filming in return for the advertising revenue, expect questions about consent and audience. Kanon could get a hearing. Power to renegotiate is unknown.
+9. No proof of magic, perfect pitch, a casting director’s reasons, a settled account, official permission to sit out, romantic commitment or a job as a double act.
+
+**Fidelity · Accept after correction.** Checked the disappointing scout against the handwritten card and the later refusal. Kept the interrupted objection and bid for office incomplete, distinguished the isopod from the tree and a smiling assignment from actual praise for the decoy. Corrected the early pose reference and qualified the phone hearing against the season account. The translation comes later. Neither a family threshold nor the identity of the other speaker follows from it (S1E02 L140–141, S1E04 L134,137,215,244–249, S1E07 L145,177–182, S1E10 L174–181,187,271–274,508, S1 L274).
+
+Restored Ren’s reason for hearing Natsumi out. Intervening for Kinako survives the serious case better than a rule about making jokes. The earlier five, a loss together and a possible festival exception all matter to the later exclusion. The false explanation uses a real ambition. One can hear the strings too. Natsumi drops her head, Sumire looks aside. The juniors have spoken before they sing and bow. Shanghai slips out before the full disclosure. Retained the two friends’ stated wishes without ranking them, Sumire’s incompatible wants and Chisato’s separate confrontation (S2E01 L159, S2E02 L133,158,175, S2E03 L159, S2E05 L124,132–139,161,173–178, S2E09 L154,170–175,184–190,242–243,268, S2E11 L245–247, S2E12 L120,126–127).
+
+Margarete has refused before the offer sounds condescending. Vienna can explain her retort. The overseas performance allows a new response to Keke under different stakes, with the family’s reactions ordered as above. Restored names at school, the device, the truck and the door. Reaching the last competition together answers the earlier fear of parting prematurely. Kept a gap between approaches, auditions and successful selection. Corrected the graduation interval to delay. A private answer to a nervous junior has stronger grounds than taking over a microphone (S3E01 L119–120,153,157–160, S3E04 L160, S3E06 L194,218–221, S3E07 L128–130, S3E08 L151,169,177,186–191, S3E10 L123–124,142,148, S3E11 L130–133,144, S3E12 L127–129,146,156,233,381).
+
+### M-MENGMENG
+
+**Self-containment · Pass within the stated bounds.** Questions 3 and 6 yielded limited answers for concrete reasons. No earlier planning scene or substantial life apart from the family. Clarified Kanon’s first guess about the tickets and Tomari’s purpose when the trio appears.
+
+1. Mengmeng wants Keke to have no regrets and the parents to back her. She also likes surprising the visitors. Fear of a lost opportunity is inferred.
+2. Specific encouragement precedes reporting family concerns. She can suggest a call home or run to three friends with an alarming turn of events. Japan once elicited a simple wish for safe travel.
+3. She moves from school pleasure to career direction and gets the group wrong. The car gives her direct contrary evidence. A bid for help and distress in the presence of available friends both fit. Her planning and any consultation with Keke are largely hidden.
+4. Mandarin welcome, extravagantly polite Japanese, a plain introduction, formal request, urgent plea. The drop in the Shanghainese exchange belongs to Keke. Mengmeng’s voice breaks with news. Her question to both parents seeks agreement. The variety there is less secure.
+5. She carries concern one way and calls attention to her sister’s wish the other. Mei’s question elicits the plan. Sumire has already acted when Kanon hears the news. Chisato helps the eleven perform. No special bond with Kanon assumed.
+6. She follows performances closely and enjoys showing people around. A greeting across a door tells us little about her everyday home life.
+7. Kinship before the name, a farewell disclosed long after the fact. Forecasting a future, reporting a decision, pointing to Keke’s words and explaining the Tokyo stage are different acts. No proof of permanent restraint.
+8. Given a public program listing two groups and a song Keke is excited about, Mengmeng might point the number out to her parents. Less confidence in her getting the lineup right, no leave to book an engagement.
+9. No established responsibility for a return condition, technical operation, financing, singing ability, occupation, romance or the eventual negotiations. No clear parental terms. Even the graduation identification remains open.
+
+**Fidelity · Accept after correction.** Opening family audience, two chats before results, passage from sister to guide, the withheld reaction on deck, transfer of news and late Tokyo evidence checked. Kept Keke as authority on the first caller, the next call as a hearing in tension with the season account, a breath from Sumire without direction and reading without assumed legibility. The second offer to call weighs against treating Mengmeng as an enforcer (S1E03 L163–165, S1E10 L141–147,176–181,508, S1 L274, S2E09 L137–138,319,336,354,404).
+
+Mengmeng can get the tickets to the right ten people while mistaking them for a single group. The joke is hers to enjoy. The edited distance and the long hold on Keke support an elaborate surprise without telling us who works the lights. The appeal has real urgency while advancing a future Keke hasn’t endorsed. The mother’s second call and Mengmeng’s question precede Keke’s final turn to 我 in that speech. Neither a family veto nor a permission speech. A habit of asking and pointing things out travels further than secrecy or reticence under conflict (S3E05 L143–147,155–158,176–194,228–236,341,454, S3E06 L130–131,141,145–146,175–178,184–188,192–200,218–221,424, S3E11 L186, S3E12 L128–129,147).
+
+### Review of names and scope
+
+For each portrait the sample ran through the opening, middle and end and each major relationship, including secondary participants at shared decisions. JUSTIFIED_ROLE_REFERENCE for the host in disguise, competitors, family and identified cohorts acting together. SOURCE_REQUIRED_ANONYMITY for the Tang parents, Sumire’s sister and unconfirmed guests at graduation. KNOWLEDGE_BOUNDARY_REQUIRED for the initially unnamed sister, device displays, absence of an answering voice, sight lines in Shanghai and words that come too late to motivate earlier action. Repaired UNNECESSARY_GENERICIZATION at the festival question, recruitment, truck and door, AMBIGUOUS_REFERENT around the tickets, trio and Tomari’s aim, INCORRECT_IDENTITY_OR_ATTRIBUTION when Ren sees the advantage for rehearsals. Checked speaker, reaction and voice throughout the repairs. Separate reviews apply to the first bodies. The integrator accepted the revisions after readback with access to both review records, without a second blind trial. These judgments concern the three papers within this reading.
+
+The preceding publication was `d93d21b7492962892a8f09cf92b4151775c863fa`, [integration audit passed](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/50706168480).
+
+| Paper | Delivered for reading · SHA-256 | At fidelity check · SHA-256 | After integration · SHA-256 |
+|---|---|---|---|
+| M-KEKE | `590a18e45bb3734d31403f36e730e1ce69a4d618a7fe205e362109d1fa1c8a34` | Same | `f7ae774ba9dd2f0db26b5d302394b3f17cab22466ec8745ba0da017abcabc747` |
+| M-SUMIRE | `3f200bc6f79178bfdbbf3136c97b1c33b12bd45107b53e60b98040aae2be909f` | Same | `14ce437d64bf808ae2f11decc163c16004f131bdf5bb5a0491bd2f936b8525de` |
+| M-MENGMENG | `8cd982de24883855e3e9a369cc2e739561522a58ed41ceef708dbb054f58901d` | Same | `843c37fa843f07c416fa2d251b6fb6b1edec62dbb210e3ca1e81dc870c25714a` |
