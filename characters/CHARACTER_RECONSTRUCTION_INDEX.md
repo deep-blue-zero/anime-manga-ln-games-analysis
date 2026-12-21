@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 369; `STALE` 19; `SUPERSEDED` 63
+- Recorded totals: `CANDIDATE` 370; `STALE` 18; `SUPERSEDED` 64
 
 ## Namespaces
 
@@ -26,7 +26,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`ascendance-of-a-bookworm`](reconstruction_index/ascendance-of-a-bookworm.md) | 2 | 2 |
 | [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 3 | 6 |
 | [`azur-lane`](reconstruction_index/azur-lane.md) | 5 | 5 |
-| [`birdie-wing`](reconstruction_index/birdie-wing.md) | 17 | 20 |
+| [`birdie-wing`](reconstruction_index/birdie-wing.md) | 17 | 21 |
 | [`blue-archive`](reconstruction_index/blue-archive.md) | 6 | 7 |
 | [`chiramune`](reconstruction_index/chiramune.md) | 7 | 7 |
 | [`classroom-of-the-elite`](reconstruction_index/classroom-of-the-elite.md) | 3 | 3 |
@@ -122,7 +122,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `birdie-wing:kazuhiko-hodaka@television-anime` | [`birdie-wing-kazuhiko-hodaka-television-anime-monograph-20261215-02`](reconstruction_index/birdie-wing.md#birdie-wing-kazuhiko-hodaka-television-anime-monograph-20261215-02) | `CANDIDATE` | `C` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
 | `birdie-wing:kinue-jinguji@television-anime` | [`birdie-wing-kinue-jinguji-television-anime-monograph-20261217-03`](reconstruction_index/birdie-wing.md#birdie-wing-kinue-jinguji-television-anime-monograph-20261217-03) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
 | `birdie-wing:leo-millafoden@television-anime` | [`birdie-wing-leo-millafoden-television-anime-monograph-20261216-03`](reconstruction_index/birdie-wing.md#birdie-wing-leo-millafoden-television-anime-monograph-20261216-03) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
-| `birdie-wing:michael-barton@television-anime` | [`birdie-wing-michael-barton-television-anime-monograph-20261217-01`](reconstruction_index/birdie-wing.md#birdie-wing-michael-barton-television-anime-monograph-20261217-01) | `STALE` | `C` | `2e68b268656b0903919050016acc447ccf2d383b` |
+| `birdie-wing:michael-barton@television-anime` | [`birdie-wing-michael-barton-television-anime-monograph-ledgers-20261221-01`](reconstruction_index/birdie-wing.md#birdie-wing-michael-barton-television-anime-monograph-ledgers-20261221-01) | `CANDIDATE` | `C` | `c358c2abcae9613c2a2ef815f4849d6ac546adcc` |
+| `birdie-wing:michael-barton@television-anime` | [`birdie-wing-michael-barton-television-anime-monograph-20261217-01`](reconstruction_index/birdie-wing.md#birdie-wing-michael-barton-television-anime-monograph-20261217-01) | `SUPERSEDED` | `C` | `2e68b268656b0903919050016acc447ccf2d383b` |
 | `birdie-wing:mizuho-himekawa@television-anime` | [`birdie-wing-mizuho-himekawa-television-anime-monograph-20261216-02`](reconstruction_index/birdie-wing.md#birdie-wing-mizuho-himekawa-television-anime-monograph-20261216-02) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
 | `birdie-wing:reiya-amuro@television-anime` | [`birdie-wing-reiya-amuro-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-reiya-amuro-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `0404760285ae41535718094dd2030ea0ab617288` |
 | `birdie-wing:rose-aleon@television-anime` | [`birdie-wing-rose-aleon-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-rose-aleon-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `0404760285ae41535718094dd2030ea0ab617288` |
