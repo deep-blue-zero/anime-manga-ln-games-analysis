@@ -4,8 +4,8 @@ series: LLS
 artifact_id: LLS-A-T-S10
 artifact_type: specialist_synthesis
 generation: V2.5
-version: '1.0'
-date: '2026-12-20'
+version: '1.1'
+date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
 source_continuity: Japanese television
@@ -107,7 +107,7 @@ The respective limits of readers and listeners come into focus when the group go
 3. Onstage the reported Mandarin gives Keke’s friends credit for helping her reach this stage. The emphatic 我爱你们 is addressed to everyone here. The Japanese on the picture makes the effort of getting there and the value of everyone as treasure particularly legible. 宝物 has an earlier use for words Keke holds dear. The picture can join two occasions by means of a word that the voice does not need to repeat. There is an equally good reason to retain the voice. It can have Keke say something extraordinarily direct to a public that reaches well beyond the friends we see (S3E06 E247, F1032, F1040–1042, V3782, CR3375, CR3433, CR4581).
 4. A low call of Keke’s name sounds over the family. The mouth and the turn to the parents favor Mengmeng. Their mother remains possible. The next tagged vocatives and the question actually heard carry a different degree of assurance. A sister who has been speaking for Keke can spend a turn making sure that the people beside her have heard Keke herself (E340–347, F1218, CR3484, CR3497).
 
-A travel comedy in Vienna gives Kanon a little of the work of making herself understood in a foreign language. She has an exclamation, a bow and a very hesitant attempt at German thanks in the middle of an introduction. This visitor to her hotel is Margarete’s elder sister. 日本語で大丈夫よ. Japanese will do fine. The sister can put the greeting back into its proper place, even give Kanon her full name with さん. And Kanon still has to get the split greeting out (S3E11 E107–117, especially E115–116 at 05:38.631–05:43.065, CR4142, CR4628). The most effective assistance with language in this scene is a judgment about what the other person is trying to do.
+A travel comedy in Vienna gives Kanon a little of the work of making herself understood in a foreign language. She has an exclamation, a bow and a very hesitant attempt at German thanks in the middle of an introduction. This visitor to her hotel is Margarete’s elder sister. 日本語で大丈夫よ. Japanese will do fine. The sister can put the greeting back into its proper place, even address Kanon by her full name with さん. And Kanon still has to get the split greeting out (S3E11 E107–117, especially E115–116 at 05:38.631–05:43.065, CR4142, CR4628). The most effective assistance with language in this scene is a judgment about what the other person is trying to do.
 
 ## When a phrase will travel and when it will not
 

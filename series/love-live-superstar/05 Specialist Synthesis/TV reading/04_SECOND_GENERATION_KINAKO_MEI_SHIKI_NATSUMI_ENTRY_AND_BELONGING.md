@@ -4,8 +4,8 @@ series: LLS
 artifact_id: LLS-A-T-S04
 artifact_type: specialist_synthesis
 generation: V2.5
-version: '1.0'
-date: '2026-12-20'
+version: '1.1'
+date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
 source_continuity: Japanese television
@@ -137,7 +137,7 @@ Which part of this does Kinako remember best? When she herself is doing the invi
 
 In these circumstances a meeting vividly illustrates how much worse things can go with the help of an expert. A microphone on the roof supplies Shiki with the opportunity to offer Mei an earbud. There's a burst of very knowledgeable speculation from Mei about the choice of club president. On being challenged about her interest she has an explanation for *watching* which could equally well account for any number of her recorded appearances as a spectator. She was killing time, something happened to be on. It's the record itself to which she has a much louder objection. Do you know the face that nobody *in the world* wants others to see? The one they're wearing when they're watching a live. Shiki had found her very cute. The mirror does little to improve matters (D0129–0169, F000236–237, reconciliation L34–46, L76–78, CR1318, CR1334, CR1356).
 
-Mei does want a conspicuous place up front at the school live. She can also prefer giving indirectly. The case connecting her with the unsigned message of support is a strong one. Exactly who bought the gift, wrote the card and got it there remains open. The possibility of choosing **which side of the audience you can see me from** is part of what she stands to lose (S2E03 D/E0271–0273, D/E0549–0554, CR1154–1158).
+Mei does want a conspicuous seat up front to watch the school concert. She can also prefer giving indirectly. The case connecting her with the unsigned message of support is a strong one. Exactly who bought the gift, wrote the card and got it there remains open. The possibility of choosing **which side of the audience you can see me from** is part of what she stands to lose (S2E03 D/E0271–0273, D/E0549–0554, CR1154–1158).
 
 One can believe Shiki is paying close attention to what her friend wants and find it very hard to defend the method of getting her there. Shiki tells the others how long Mei has been watching. She also makes it possible to look in on Mei's collection, much to the delight of a second connoisseur, Keke, who can tell them about the publication of the compendium and has apparently never laid eyes on the boxed set. The evidence that Mei is a great fan couldn't be much stronger. But you hardly need that episode of intrusion if you want to know. Think back to her discovery that it's Shiki who's trying a place among the six (S2E04 D0252–0341, F000616, F000618, F000631, CR1320, CR1338, CR1343).
 
