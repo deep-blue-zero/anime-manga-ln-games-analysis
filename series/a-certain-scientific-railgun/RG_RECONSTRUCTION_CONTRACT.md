@@ -3,12 +3,12 @@ title: "A Certain Scientific Railgun — Reconstruction pathway"
 artifact_id: RG_RECONSTRUCTION_CONTRACT
 artifact_type: character_reconstruction_design
 series: a-certain-scientific-railgun
-version: "1.0"
+version: "1.1"
 generation: INITIAL_BOOTSTRAP
 status: canonical
-authority_scope: initial_project_design_only
+authority_scope: active_sequential_reconstruction_contract
 scope: "Reconstruction pathway"
-source_boundary: "Japanese manga metadata only; supplied volumes 01–20; no narrative pages admitted or inspected; other franchise works excluded"
+source_boundary: "Japanese collected manga RG-JP-V01 V01_CH001 admitted for sequential evidence capture only (spines 5-42); readiness remains NOT_ASSESSED; no subject dossiers, operational models, or capability grades authorized in RG-RUN-20261220-V01-V20"
 canonical_home: series/a-certain-scientific-railgun/RG_RECONSTRUCTION_CONTRACT.md
 supersedes: []
 superseded_by: []
@@ -17,7 +17,7 @@ do_not_use_as_current_authority: false
 
 # A Certain Scientific Railgun — reconstruction pathway
 
-Character reconstruction is an intended derived responsibility where a named subject and state have sufficient evidence. It is not a narrative source, a replacement for literary analysis or an automatic dossier for familiar franchise characters. Current subject roster, evidence dossiers, models, simulations and capability grades: **none**. Readiness: **NOT_ASSESSED**; manga V01–20 is unadmitted.
+Character reconstruction is an intended derived responsibility where a named subject and state have sufficient evidence. It is not a narrative source, a replacement for literary analysis or an automatic dossier for familiar franchise characters. Current subject roster, evidence dossiers, models, simulations and capability grades: **none**. Readiness: **NOT_ASSESSED** (prospective evidence capture active under `RG-RUN-20261220-V01-V20`; no subject assessment, modeling, or grading authorized during sequential reading).
 
 Use the [generic reconstruction method](../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md). Capture evidence prospectively during complete reading: action and motivation, values in conflict, ordinary repertoire, directional relationship behavior, knowledge and developmental intervals, Japanese voice/register/address, performance or role context, contradictions, negative constraints and actual unobserved opportunities. Source names are identity leads, not model parameters. Manga can support inspected drawn behavior and text register; it cannot support unseen voice acting or motion.
 
@@ -38,3 +38,7 @@ Separate appraisal and decision from their expression: what the subject notices 
 Before an authorized prediction test, freeze the model version, state selector, input situation, permitted evidence, predicted response/rationale and falsifiers without access to the withheld outcome. The independent evaluator then adjudicates against actual source evidence and a documented simpler baseline, preserving failures, competing interpretations and leakage limits. Testing a revised model on the answer that motivated its revision is retrospective consistency, not fresh confirmation. Keep prospective prediction, observed outcome, adjudication and model revision as distinct records. This operational specification supplements the adopted generic reconstruction method's §§9–12 and 14–18; no model or prediction is created by defining it.
 
 **Readiness row unit:** one source-earned subject at one valid state. Fields: work/subject identity; source lock and admitted horizon; chronology/continuity/knowledge/relationship selectors; coverage across behavior, ordinary life, register, development and contradictions; exact evidence/readings; missing versus negative evidence; dossier/model routes; held-out membership/exposure and test class; reviewer, failure/abstention limits, predecessor and next operation. Update only on inspected evidence or independent assessment, preserving previous state decisions. Current rows: **none**.
+
+## Sequential evidence-capture routing log
+
+- **`V01_CH001` (`RG-JP-V01` `@5`–`@42`, `2026-12-21` — `REVIEWED / NO_READINESS_ASSESSMENT_CHANGE`):** Prospective monograph- and future-dossier-supporting observations (ordinary-life habits, addressee-conditioned Japanese register/furigana, directed A->B / B->A relationships, capacity-vs-willingness non-action, and epistemic boundaries) were captured for `御坂美琴`, `白井黒子`, and `初春飾利` in [RG_V01_CH001_DEEP_READING.md](readings/RG_V01_CH001_DEEP_READING.md), [RG_STATE_LEDGER.md](RG_STATE_LEDGER.md) (`RG-S004`–`RG-S013`), and [RG_CLAIMS_AND_FORM.md](RG_CLAIMS_AND_FORM.md) (`RG-F001`–`RG-F007`). Readiness remains `NOT_ASSESSED`; zero dossiers, operational models, or grades created.
