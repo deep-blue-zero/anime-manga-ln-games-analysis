@@ -7,7 +7,7 @@ generation: V2
 phase: 5
 specialist_number: 17
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation and comparisons in §§4, 10–11, 15, 24, 26, 28, 35, 38–40 and 46 including original-speed Mandarin WEB excerpts; selected original-speed Mandarin WEB returns and native text checks under TBHX-AV-E01-001 LL1–11 and TBHX-AV-E08-001 CY1–9 and TBHX-AV-E11-002 QR1–12
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation and comparisons in §§4, 10–11, 15, 24, 26, 28, 35, 38–40 and 46 including original-speed Mandarin WEB excerpts; selected original-speed Mandarin WEB returns and native text checks under TBHX-AV-E01-001 LL1–11 and TBHX-AV-E08-001 CY1–9 and TBHX-AV-E11-002 QR1–12, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
 canonical_home: 03 V2 Specialist Syntheses/03 Language Audio and Visual Form
 acoustic_scope: Lexical/discourse voice is canonical; pitch, timbre, breath, tempo, vocal placement, laughter, singing technique, and complete character-acoustic profiles remain outside this document unless directly auditioned in a cited local evidence artifact
 primary_claim_keys:
@@ -133,6 +133,7 @@ governing_artifacts:
 - TRUST_FEAR_AND_POWER_MECHANICS_LEDGER.md
 - BROADCAST_ORDER_AND_DIEGETIC_CHRONOLOGY_LEDGER.md
 - VISUAL_AUDIO_MOTIF_AND_FORM_LEDGER.md
+- TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - 01_NARRATIVE_ARCHITECTURE_CHRONOLOGY_PERSPECTIVE_AND_RECONTEXTUALIZATION.md
 - 02_TRUST_FEAR_POWER_AND_SOCIAL_ONTOLOGY.md
 - 03_HEROISM_POWER_LEGITIMACY_DIGNITY_AND_COERCION.md
@@ -155,7 +156,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-18
 last_updated: 2026-12-21
-revision: AV-2026-12-21D
+revision: AV-2026-12-21E
 ---
 
 # Mandarin Dialogue, Voice, Naming, Register, and Japanese Reference Audit
@@ -266,7 +267,7 @@ A discourse-voice profile should therefore be built from recurrent **speech oper
 | Yang Cheng | shame, admiration, covenant, upright declaration | admitting dependence upon another hero and upon witnesses | confusing deserved inheritance with permanent moral immunity |
 | Qīng / Lucky Cyan | burdened hope, personal naming, entrusted wishes, ordinary-person desire | claiming the right to make mistakes | allowing gratitude to become sacred role debt |
 | Liu Yuwei / Queen | diagnosis, rule-making, maxim, institutional reform | acknowledgment of another internal voice | converting self-authorship into sovereign authorship over others |
-| Luo Li | résumé logic, technical explanation, declaration of war, refusal to surrender appearance | grief that breaks the controlled image | making permanent composure the price of being believed |
+| Luo Li | technical explanation, declaration of war, refusal to surrender appearance, Nuonuo's comparison with a résumé | grief that breaks the controlled image | making permanent composure the price of being believed |
 | Wang Yi / Ghostblade | compressed operational language and extensive non-answer | indirect written truth, naming the person he loves | allowing silence to become moral insulation or public essence |
 | Little Johnny | kinship assertion, ordinary care, corrective address | direct dependence upon family relation | being translated from father into operator/controller |
 | Smile | reassurance, pedagogy, continuous public affect | fatigue and family provenance behind the smile | authentic warmth becoming compulsory infrastructure |
@@ -461,6 +462,8 @@ The aligned Japanese track often uses `恐怖粒子`, foregrounding particles. M
 Compare the E03 W294.583 file on 魔影. The broken line in `恐怖分子` runs across an ordinary designation for a terrorist. A graphic fragment or a search for 分子 would be a bad basis for inferring a substance there. At E10 W1429–1430.2 the Commission's naming formula gives `恐惧` (E08A-06c).
 
 The presenter isolates `恐惧` in the act of naming (CY7). Japanese 341 gives `恐怖粒子`. Preserve the explicit particle reading on that track. The sound and text here do not require it in Mandarin.
+
+Listen for the isolated noun again in Luo Tong's first report (E14 W465.208, [RL14](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md), Japanese 87 `恐怖粒子`). The supervisor appears to use it in two stages after the alarm. First `泄漏了`, then `恐惧 / 泄漏了` to Luo Tong (W1134.583, W1172–1174, RL24). At the next report the scientist includes `恐惧` and then even `信赖`. The official asks what would become of abilities conferred by `信赖值`. Keep the new syllable with the question (W1300–1312). The proposal about medicine turns on `更有机会`, a better chance (RL26).
 
 **SP17-06 — The Mandarin Fear vocabulary deliberately spans affect, quantification, contagion, research, and violence; a Japanese particle gloss is a secondary explanatory model, not a universal source correction.**
 
@@ -804,16 +807,19 @@ Follow `资格`. Bowa asks what right Queen has to criticize. Queen's reply when
 
 ## 29. Luo Li / Loli: résumé language and the order of legibility
 
-Luo Li’s central vocabulary translates image politics into employment and evidence:
+Luo Li objects to `以貌取人`, judging someone by their looks. Nuonuo compares a first impression to a résumé. Their answer to that problem takes both women and the better part of two episodes. Read [RL1–9 and RL11–27](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md) against the shorter reconstructed lines.
 
-- `以貌取人` — judge by appearance;
-- `第一印象往往会代替简历` — first impressions often replace the résumé;
-- `凭什么要我屈服` — why should I be the one who gives in?;
-- `力与美` — strength and beauty;
-- `人设` — authored hero persona;
-- `宣战` — declaration of war.
+| E13 W | Voice | What the wording permits |
+|---|---|---|
+| 77.292, 451–459 | Luo Li | `以貌取人` assigns the failure to a whole world. `凭什么要我屈服` becomes a list, long hair, liking pink and being small. Recover the positive `力与美兼得` here. |
+| 494–523 | Luo Li | The beneficiary of the suit is `自己`. Her `英雄人设` is an argument with other people's `成见`. |
+| 1044–1052 | Luo Li to Nuonuo | Thanks for `你的新设计`. `兼得` has become `兼顾`, making room for both in a particular form. Nuonuo counts her work as returning a favour. |
+| 1068.792–1084 | Nuonuo | Keep `有时候` with `给人的第一印象往往会代替简历`. Sometimes, often. The first impression can take the place of her credentials. Her actual declaration distinguishes major `电子信息` and minor `工造设计`. Preserve the print even if Japanese 250 suggests a more familiar term. |
+| 1272.292, 1335 | Luo Li, then Nuonuo | `一起向他宣战` in the bar, `向那些对我们有成见的人宣战` back at work. One suspected watcher becomes anyone prejudiced against them. Nuonuo has learned both the challenge and the reason for the suit. |
 
-Her discourse does not reject beauty or cuteness. It rejects allowing those traits to preempt evidence of competence.
+E14 puts the exchange under pressure. Luo Li makes both judgments on the call (`恶心`, `的确够变态的`, W223–226). Nuonuo takes her at her word (`就像你教我的`, W528–535). Her plural `我们女生` and the ornamental `花瓶` go beyond identifying an attacker. The DJ who stretches his own name `狂欢` into a command to have fun can scarcely bear being called `灯球` (W665–700). His offer to make an admirer of Luo Li `心甘情愿` is worth hearing against the supervisor's laughing `就不告诉你` (W608–615, W893–894).
+
+Nuonuo gives the field test verdict (`实战测试成功`, W1118). Her most consequential corrections come later. She answers Luo Tong's `英雄梦` with `真正的英雄`. Preserve `可能` in her assessment of danger and `对不起` in his answer (W1224–1246). Later still, Shindig can still insist on the name `狂欢`. The hardsub distinguishes the people under investigation (`他们`) from what torments him (`它们`). Keep the request for a light and the instruction about a more important task apart from the permission given to the scientist (W1331–1379).
 
 The personal name Luo Li and official English hero surface Loli must remain distinct. Family `莉莉` preserves another private layer. Japanese and English adaptations identify the hero while risking the loss of the source’s person/role distinction.
 
@@ -1058,7 +1064,7 @@ The most recurrent semantic responsibilities are similarly heterogeneous:
 
 Twenty current English fields remain intentionally unresolved, pending, or inapplicable, mostly around minor persons, historical identities, addresses, items, and organizations. Japanese coverage is broader in some of those cases, but external Japanese aliases cannot manufacture absent Mandarin legal names.
 
-The Phase-5 synthesis pass took the crosswalk to **v2.1** without a row merger. **v2.2** keeps the 77 keys, advances source bounds and resolves the E21 reference at NM-008 (§38). **v2.3** keeps those keys and updates the E08–10 evidence, including Ken and `小青`. **v2.4** separates the FOMO handle and the later addresses, as well as two Japanese witnesses to Qishi’s designations. The crosswalk remains `active_provisional` pending the Phase-7 claim-to-source audit and Phase-9 freeze.
+The Phase-5 synthesis pass took the crosswalk to **v2.1** without a row merger. **v2.2** keeps the 77 keys, advances source bounds and resolves the E21 reference at NM-008 (§38). **v2.3** keeps those keys and updates the E08–10 evidence, including Ken and `小青`. **v2.4** separates the FOMO handle and the later addresses, as well as two Japanese witnesses to Qishi’s designations. **v2.5** distinguishes E14 Japanese 45 `ジャー代表` from 69 `アージャー`, and corrects the E13 caller in NM-050. The crosswalk remains `active_provisional` pending the Phase-7 claim-to-source audit and Phase-9 freeze.
 
 ---
 
