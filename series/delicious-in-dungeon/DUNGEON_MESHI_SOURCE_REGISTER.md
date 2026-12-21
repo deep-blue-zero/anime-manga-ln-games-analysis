@@ -3,11 +3,11 @@ title: "Delicious in Dungeon — Source Register"
 artifact_id: DUNGEON_MESHI_SOURCE_REGISTER
 artifact_type: source_register
 series: delicious-in-dungeon
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_generation: DUNGEON_MESHI-INITIAL
 authority_scope: "Bibliographic identity, byte-verified witness locks, component boundaries and sequential admission state"
-source_boundary: "Byte-bound Japanese EPUBs V01–V14 (DM-JP-V01-W01 to DM-JP-V14-W01); narrative admission ordered per volume frontier; bonus narrative unadmitted"
+source_boundary: "Byte-bound Japanese EPUBs V01–V14 (DM-JP-V01-W01 to DM-JP-V14-W01); V01 main narrative admitted and closed (i0001–i0187, i0198–i0199); bonus narrative unadmitted"
 created: 2026-11-15
 last_updated: 2026-12-20
 supersedes: []
@@ -24,7 +24,7 @@ Ryoko Kui (九井諒子) wrote and drew **ダンジョン飯**, published by KAD
 
 | Candidate scope | Reported evidence | Current boundary |
 | --- | --- | --- |
-| Japanese collected manga V01–V14 | Fourteen live Japanese publisher EPUB candidates, matched to the November 15 ingest and layout records and independently rehashed on December 20, 2026 | Byte-bound (`DM-JP-V01-W01`–`DM-JP-V14-W01`); ordered frontier admission active (`V01` queued; in-volume bonus narrative segregated) |
+| Japanese collected manga V01–V14 | Fourteen live Japanese publisher EPUB candidates, matched to the November 15 ingest and layout records and independently rehashed on December 20, 2026 | Byte-bound (`DM-JP-V01-W01`–`DM-JP-V14-W01`); `V01` main narrative admitted & closed (`V02` queued next; in-volume bonus narrative segregated) |
 | Other-language editions | Bibliographic reference can identify an edition | No witness declared or admitted |
 | Anime, guidebooks, artbooks and spin-off material | Separate work or supplemental authority | Outside baseline |
 
@@ -42,8 +42,8 @@ Under owner-authorized run `DM-RUN-20261220-V01-V14` (`continuous_sequential`, `
 
 | Witness key | Unit | Canonical Japanese title | Verified bytes | Verified SHA-256 | Spine images (`1440x2048`) | RTL spread pairs | Admission status |
 | --- | --- | --- | ---: | --- | ---: | ---: | --- |
-| `DM-JP-V01-W01` | V01 | ダンジョン飯 1巻 | 90,734,582 | `732183674ddb0735227aa74e05466f4f63babfcb581bbf564fd0cb2e3ed97fb6` | 199 | 99 | Queued at active frontier (`i0188`–`i0197` bonus segregated) |
-| `DM-JP-V02-W01` | V02 | ダンジョン飯 2巻 | 96,273,005 | `98efa0dbff8ee02441a66401fb0841ba0942a5daa1413bc738dc45472f8aa045` | 199 | 99 | Byte-bound, unadmitted pending V01 closeout |
+| `DM-JP-V01-W01` | V01 | ダンジョン飯 1巻 | 90,734,582 | `732183674ddb0735227aa74e05466f4f63babfcb581bbf564fd0cb2e3ed97fb6` | 199 | 99 | **Admitted & closed (`V01`)**: `i0001`–`i0187`, `i0198`–`i0199` 100% inspected; `i0188`–`i0197` bonus excluded |
+| `DM-JP-V02-W01` | V02 | ダンジョン飯 2巻 | 96,273,005 | `98efa0dbff8ee02441a66401fb0841ba0942a5daa1413bc738dc45472f8aa045` | 199 | 99 | Queued as next permitted frontier (`V02`) |
 | `DM-JP-V03-W01` | V03 | ダンジョン飯 3巻 | 97,363,768 | `5dbaf0f8ac2b3b48f57a5355b0e3cdaa2f7afb2ec19a1759103482e320098761` | 199 | 99 | Byte-bound, unadmitted pending V02 closeout |
 | `DM-JP-V04-W01` | V04 | ダンジョン飯 4巻 | 100,509,358 | `5ddaf8d1c1fdd2e20d95843ec04dd480ccd75d06e6967eb6cd463396287aaff2` | 199 | 99 | Byte-bound, unadmitted pending V03 closeout |
 | `DM-JP-V05-W01` | V05 | ダンジョン飯 5巻 | 107,216,283 | `6f21eeb01fb43850ffe026111b8605b47ecf9d6f715d641f6967d89807cc2f68` | 207 | 103 | Byte-bound, unadmitted pending V04 closeout |
