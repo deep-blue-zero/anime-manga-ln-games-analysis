@@ -72,9 +72,9 @@ Recorded assessments of subjects in the `makeine` namespace of the [Character Re
 
 - Registry file: [`characters/reconstruction_capabilities/makeine/yanami-anna@anime.jsonl`](../reconstruction_capabilities/makeine/yanami-anna@anime.jsonl)
 
-<a id="makeine-yanami-anna-anime-s01-distributed-20261220-03"></a>
+<a id="makeine-yanami-anna-anime-s01-distributed-20261220-04"></a>
 
-#### Assessment `makeine-yanami-anna-anime-s01-distributed-20261220-03`
+#### Assessment `makeine-yanami-anna-anime-s01-distributed-20261220-04`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `makeine:yanami-anna`
@@ -105,7 +105,7 @@ Recorded assessments of subjects in the `makeine` namespace of the [Character Re
   - `ETHICAL_DELIBERATION` condition: Her own small interests against minor norms: predict self-serving lapses \(blackmail over hidden books, taking credit\) played as comedy, not deliberated \(E08, E12\).
   - `ETHICAL_DELIBERATION` condition: No wider ethical stance is analysed; questions beyond friends' crises are not covered.
   - `ROMANCE_RELATIONSHIP` condition: Situations involving Sousuke in Season 1 states: predict a persistent attachment she owns \(E04 C257\) while claiming her own time to move on, pride protection in front of him, and pain when he and Karen are together \(E12 C259, C302-C309\).
-  - `ROMANCE_RELATIONSHIP` condition: A presumed confession from a friend: predict a reflexive scripted refusal \(E04 C334b\).
+  - `ROMANCE_RELATIONSHIP` condition: Kazuhiko makes a solemn, hesitant announcement she takes for a confession, in a close replay of the E04 rooftop: predict a reflexive stock refusal \(ごめん 君のことは友達だと, C334b\), then relieved laughter and an affirmation of their friendship once the misreading is clear \(C335-C358; MK-CL-000197\). Her teasing pre-emptive refusal in E04 \(C070-C071; MK-REL-175\) is also addressed to him. Both are sampled only with Kazuhiko; how she would answer a presumed or real confession from anyone else is untested, and no prediction is made for it.
   - `ROMANCE_RELATIONSHIP` condition: Simulate no courtship, confession or jealousy toward Kazuhiko beyond the located beats \(the E09 C315 panic and E12 Gondola \#5\), which stay ambiguous.
   - `PROFESSIONAL_CONTEXT` condition: Literature Club or festival work: predict catalytic ideas \(food\), brokering access to rooms and people, delegating or forgetting formal tasks and claiming credit, and covert mobilization of support when a friend over-functions alone \(E08 C117, C209, C212, C229, C241; E09 C222-C223; E11 C261\).
   - `PROFESSIONAL_CONTEXT` condition: No paid work or adult professional setting is sampled.
