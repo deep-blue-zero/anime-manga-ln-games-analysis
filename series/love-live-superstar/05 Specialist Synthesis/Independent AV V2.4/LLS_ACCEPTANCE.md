@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-I-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.1'
+version: '1.2'
 date: '2026-12-20'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -194,3 +194,75 @@ The preceding publication was `d93d21b7492962892a8f09cf92b4151775c863fa`, [integ
 | M-KEKE | `590a18e45bb3734d31403f36e730e1ce69a4d618a7fe205e362109d1fa1c8a34` | Same | `f7ae774ba9dd2f0db26b5d302394b3f17cab22466ec8745ba0da017abcabc747` |
 | M-SUMIRE | `3f200bc6f79178bfdbbf3136c97b1c33b12bd45107b53e60b98040aae2be909f` | Same | `14ce437d64bf808ae2f11decc163c16004f131bdf5bb5a0491bd2f936b8525de` |
 | M-MENGMENG | `8cd982de24883855e3e9a369cc2e739561522a58ed41ceef708dbb054f58901d` | Same | `843c37fa843f07c416fa2d251b6fb6b1edec62dbb210e3ca1e81dc870c25714a` |
+
+## Kinako, Mei and Shiki
+
+One new portrait specialist worked on these three in sequence using the independent episodes, season and earlier retrospective evidence, qualification and four indexes. A separate reader worked through the papers one by one, answering from each alone. Earlier work remained in context in both cases. The fresh fidelity critic had the three bodies and the forty independent witnesses, testing the suggested readings against contrary cases beyond the passages cited. Both source specialists verified those forty digests. They read selectively across the Japanese record, including reports of movement, performance and scoring. No access to the other route or fresh playback for this work. The integrator had the wider exposure described above and used only this reading as evidence for the repairs.
+
+### M-KINAKO
+
+**Self-containment · Pass after clarification.** All nine answers recoverable. Added the requested reference key, an identifiable match between notebook and performance and the nature of Kanon’s trip.
+
+1. The hard practice attracted Kinako. Guilt could also move her to keep it hard. She wants listeners to finish a song smiling.
+2. She can work past the point of exhaustion, seek time apart to catch up and offer to stand down when that seems most helpful. A breakaway act draws an objection.
+3. She subtracts herself to imagine victory without even a comparison of performances. She tests a recruitment idea. After the empty box Ren gives particular reasons for asking her. Margarete supplies an actual listener to put against an imagined crowd.
+4. Her name and っす survive distress. She uses collective, formal address at graduation and the contraction at the gate. Name and full politeness can coexist. 私 occurs in company too.
+5. Kanon invites and later refuses a return. Mei lets the beginner defend a choice. Chisato permits time apart. Ren can admire the conviction that defies her. Kinako seeks Margarete’s help after an adverse assessment.
+6. Humming can anticipate a task. Birds and a fox suggest a taste in designs. A craze for a bun, sightseeing candy and surprise at a parfait have different evidentiary weight.
+7. From imagining her absence after a loss to seeking instruction that night after a poor placement. No known deliberation over the revision. Sumire knows of the notebook before the public contribution. Shanghai comes too late to explain the offer to withdraw.
+8. Asked to print an unhappy draft for newcomers’ benefit she might ask how readers would feel at the end and want more time to revise. Admitting anxiety aloud is plausible. No estimate of her readiness to miss a deadline.
+9. Fear of parting leaves jealousy and romantic interests open. The phone establishes a musical contribution without assigning the whole arrangement. Remittance, prior fandom, election procedure, budget judgment and the limits of her stamina remain unknown.
+
+**Fidelity · Accept after correction.** At entry Kinako wants more even before Mei’s help. Shiki has Mei in mind, no commission established. Kanon voices the “we,” Kinako the goal. Restored the two credit and crowd locators. Kept the secretary appointment as a check on doubt about the later speech. Her ending drops and returns in the same argument. At camp, a second notebook and the words the season reading identifies there support the match to the sung passage. She has been able to hurt Natsumi by assuming too much. Saying what Natsumi’s work has done for her has a quite different warrant (S2E02 L139,147,162,175–192, S2E03 L171, S2E06 L169–170, S2E08 L117–119, S2E09 L171–172,184–190, S2E10 L136,188,281,384, S2 L142, S3E04 L224–227).
+
+Named Mei in the writing proposal, dropped an unverified volume, restored the shop question and the setting of the objection, and kept Kinako’s part in forcing Natsumi forward. The later effort with Margarete supports trying an offered correction from Tomari under comparable conditions, less so with a deadline. Separated the Vienna visit from departure for study and Margarete’s prior disclosure from what Kinako could know. Kept the early loss as a temporal difficulty in her farewell. No guarantee of success with the six (S3E03 L127,134–135, S3E04 L178, S3E07 L126,130, S3E08 L187, S3E09 L130–132, S3E10 L123–124,129,146–148, S3E11 L94,134,173,175, S3E12 L137,148–154,357–358).
+
+### M-MEI
+
+**Self-containment · Pass after clarification.** All nine answerable. Made the game room key the entrusted job. Identified the basis for the reported invitation and shifted the argument about leadership to conduct we see.
+
+1. Close enough to watch is a pleasure in itself. Mei also envies a place in line. Her own eye tells her what another fan might notice when the beginners fall behind.
+2. Expect disavowals in public and swift help on the track. A concert image by her name in the chat coexists with sharp protests about two cameras. Control over display is a plausible part of the difference.
+3. A real disparity and a suspicion that the five are making allowances lead to the offer. Neither the likely result nor what the seniors need is certain. The news comes too late for the four to have been trying to save Keke.
+4. An order to sit gives way to んだろ questions. The sound of “cute” changes between a phone picture and speaking to Shiki. Ren can get an abrupt order while Sunny Passion get ceremonial thanks.
+5. Shiki’s presence is a condition twice. Kanon helps Mei see another sense in rejection. Chisato helps her make a better offer than praise. Ren gets discretion and returns encouragement. Keke shares the excitement of a grand staging idea.
+6. Repeat viewing and concert equipment matter. Cat shapes and orange juice recur. One proposal for Kyoto is thin evidence of travel habits. A recruitment refusal tells little about snacks.
+7. Late information about eyesight, middle school and childhood lessons explains earlier behavior. After dismissing composition she can bring Shiki unfinished work. A declaration of unsuitability gets them out running. Hearing the choir involves luck.
+8. If Natsumi privately asks her to cover an errand and keep the reason secret, Mei might answer Shiki about the errand and press Natsumi to explain any effect on practice herself. The device limits confidence in tact.
+9. Neither a kiss, romance nor the missing past quarrel follows. No basis for a whole arrangement, use of Tomari’s computer, ability to settle a lasting split or success with six.
+
+**Fidelity · Accept after correction.** The fan’s delight survives joining. Kept the timing of the disguised expertise, old club memory and reappearance of the performance image. Recognizing open alarm doesn’t require Shiki. Preventing it is another question. Distinguished the two games, two cameras, direction of the drink joke, two readings of 恋, abandoned example and key. Retained the reverse command in the cue interval, later check on Natsumi and courtesy during the call. Made the viewer’s prior knowledge explicit, kept the four’s offer serious and put the hand at Mei’s waist in the foreground (S2E02 L147–151,178, S2E03 L144,171, S2E04 L155,167,191–193, S2E05 L141–143,181, S2E06 L127,130, S2E07 L149–159,287, S2E08 L127,144–145,241, S2E09 L171–190,354,404, S2E11 L142–144).
+
+Restored the shared objection and Shiki’s sentence. Qualified the inference from the two colors. Piano under Shiki’s memory, exposed voice at the objections, later view of the book spine. Mei’s part in bringing Margarete is reported without the negotiation. The fresh call for Shiki and Kinako and the work with Margarete bear more weight. Clarified the two offices, the timing of Shiki’s announcement and the cry. Taking a junior seriously travels further than an immediate test at the keyboard. A known rule or her own image gives stronger grounds for intervening than a newcomer’s vague objection (S3E01 L153, S3E02 L189, S3E03 L133–135,157,199, S3E08 L155,164–174,461,565, S3E10 L146–148, S3E11 L175, S3E12 L137,284,300).
+
+
+### M-SHIKI
+
+**Self-containment · Pass after clarification.** Nine answers recovered. Made the limits of the sound record explicit for the two 恋 cues. Specified which hand and which cheek each time and left the origin of the choreography open.
+
+1. A seat that makes Mei so happy barely counts against the debt Shiki feels from the old science club. She also wants to be of use after the seniors leave and fears spoiling the new eight’s chance.
+2. She can create a meeting before explaining why, interpret Mei for Kinako and stand aside for Mei to speak. With Natsumi, forced motion one day and a reason to try again another.
+3. A financial slip provokes a check and an estimate with room left for another explanation. A future audience laughing at her seems certain to her. Her insight into Tomari’s feeling outruns the success of her advice.
+4. Nearly level on chance and necessity and while teasing Mei. Hesitant courtesy at the stand and bare nouns at a meeting. The high stammer under praise, the extraordinary pitch at the gate and the surviving economy of words.
+5. Mei offers work and company, Chisato invites an opinion and offers an account of white, Keke can press or reassure. Shiki exchanges proverbs with Kinako. She comes to name Natsumi a friend to her face.
+6. Explicit preference for plum and kelp tea. Living things recur, so does folding things carefully. A single smoothie verdict and the pancakes in a performance support much less.
+7. The childhood memory changes our view of earlier behavior. The smile at the window has a new witness. A direct address to a crowd is compatible with collapsing on Mei afterwards. Asking for time on behalf of her year is fresh evidence of initiative.
+8. If Mei asks which ending pose works better, expect an opinion and possibly a counted trial. Lower confidence in inventing and teaching the whole ending alone by tomorrow, particularly with a senior’s example before her.
+9. Kind of love, future together, the almost mentioned example, solo entry, life at home, marks, principles of the devices and holding two offices stay open. One call is weak evidence of language skill. No known share of the final lyric.
+
+**Fidelity · Accept after correction.** Put the two timings of the music cut inside a single witness. Checked earlier smiles, the reach of the written pun and the noisy offer of an untested drink. Desire to be held dear and pleasure in the closeness remain readings alongside embarrassment and fatigue. Kept the pressure Shiki can exert among friends in view beside her objections to public exposure. Restored the qualification on absences, the timing of the four’s discovery and our uncertainty about the result required. Preserved Shiki’s 私たち in the relay (S2E02 L182, S2E03 L171, S2E04 L146,187–193,248,400, S2E06 L126, S2E07 L149–154,169–176,287, S2E08 L144, S2E09 L171–172,185–190,345,358,404).
+
+Separated joining from taking center. Kept the echo across lab and stage and the specific high notes distinct from a peak in the full mix. Natsumi’s testimony predates both later interventions. Acting on Sumire’s suggestion at the shrine and initiating the visit over the stalled song differ in purpose as well as timing. Distinguish who can see into Tomari’s room. The report credits Mei with bringing Margarete. Kept the dropped subject of どうする and the conditions on acceptance. Withheld strong predictions about seeing the film or offering a demonstration (S2E04 L175, S2E06 L166,174–180,253, S3E03 L126–135,184–186,223,420, S3E04 L116,177–179,225–226, S3E07 L126,130–131,155,177, S3E08 L156–168,461,565, S3E11 L173, S3E12 L137,229–230,284).
+
+### Review of names and scope
+
+The critic sampled openings, middles and endings of the received studies (Kinako L3–35,77–179,213–259, Mei L3–45,95–206,278–324, Shiki L3–45,115–211,297–345) and checked the major relationships across all three cohorts, family, school, classmates and rivals. AMBIGUOUS_REFERENT corrected for the inquiry about Kinako and “the job” in Shiki’s comparison. INCORRECT_IDENTITY_OR_ATTRIBUTION risk resolved for the order of centers, roles in the speech and the group response. No sustained UNNECESSARY_GENERICIZATION. SOURCE_REQUIRED_ANONYMITY applies to the unidentified caller, pupils, shrine child and unassigned choir voices. JUSTIFIED_ROLE_REFERENCE for the chairwoman and the distinct science, council and club offices. KNOWLEDGE_BOUNDARY_REQUIRED for the chat, the promise, Tomari’s room and the timing of news from Margarete. Explicit identification of Sunny Passion and of the sisters’ mother by relation. The integrator checked the changes against this lane after both tests. No repeat blind reading.
+
+
+The preceding publication was `4064e5c82d13df2a829a2269f26110c19ec02019`, [integration audit passed](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/50716099747).
+
+| Paper | Delivered for reading · SHA-256 | At fidelity check · SHA-256 | After integration · SHA-256 |
+|---|---|---|---|
+| M-KINAKO | `e0718a7eaf08ec205aa617590100a0396bda4cf05b13a1a612b96cc7b5199f5e` | Same | `2568ab8db784fe3eb5f4ed2eeca4d4193188f9edb4ccbb63b0a3e54aef1142b5` |
+| M-MEI | `97fdb52339a3fb2c5aaee474001f348bd7681e7089ee40812cbd898561661602` | Same | `890d139612c55d1ccf96bb237a19b37928f2e2d47f4a661929a5c6df370c1437` |
+| M-SHIKI | `181d42efce9087d1471afe88b1c4e57712b7a0ce403889932ec0d6864815a7cc` | Same | `add18fd07e02277a33ad687d681b01974b0fb2465f773b5e4a08ad7ae444ca3e` |
