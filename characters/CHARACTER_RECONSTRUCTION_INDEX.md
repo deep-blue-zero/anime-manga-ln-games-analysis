@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 368; `STALE` 19; `SUPERSEDED` 63
+- Recorded totals: `CANDIDATE` 369; `STALE` 19; `SUPERSEDED` 63
 
 ## Namespaces
 
@@ -54,7 +54,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`oreimo`](reconstruction_index/oreimo.md) | 5 | 5 |
 | [`peach-girl`](reconstruction_index/peach-girl.md) | 6 | 7 |
 | [`project-sekai`](reconstruction_index/project-sekai.md) | 9 | 10 |
-| [`psycho-pass`](reconstruction_index/psycho-pass.md) | 3 | 3 |
+| [`psycho-pass`](reconstruction_index/psycho-pass.md) | 4 | 4 |
 | [`re-zero`](reconstruction_index/re-zero.md) | 21 | 27 |
 | [`rent-a-girlfriend`](reconstruction_index/rent-a-girlfriend.md) | 3 | 3 |
 | [`sayonara-lara`](reconstruction_index/sayonara-lara.md) | 4 | 4 |
@@ -370,6 +370,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `project-sekai:tsukasa@game` | [`project-sekai-tsukasa-game-generation-2-package-20261116-02`](reconstruction_index/project-sekai.md#project-sekai-tsukasa-game-generation-2-package-20261116-02) | `CANDIDATE` | `B` | `58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a` |
 | `project-sekai:tsukasa@game` | [`project-sekai-tsukasa-game-generation-2-package-20261116-01`](reconstruction_index/project-sekai.md#project-sekai-tsukasa-game-generation-2-package-20261116-01) | `SUPERSEDED` | `B` | `6fca4fab304d77d2c3d448e67b995fea480c37b0` |
 | `psycho-pass:ginoza-nobuchika@anime` | [`psycho-pass-ginoza-nobuchika-anime-s01ne-readings-20261204-01`](reconstruction_index/psycho-pass.md#psycho-pass-ginoza-nobuchika-anime-s01ne-readings-20261204-01) | `CANDIDATE` | `C` | `dd3fad3614a39e1346b92d56b8fd8eb6e3586732` |
+| `psycho-pass:makishima-shogo@anime` | [`psycho-pass-makishima-shogo-anime-s01ne-readings-20261221-01`](reconstruction_index/psycho-pass.md#psycho-pass-makishima-shogo-anime-s01ne-readings-20261221-01) | `CANDIDATE` | `C` | `b9533107a57f7a7f235e87e1294d190256e32beb` |
 | `psycho-pass:masaoka-tomomi@anime` | [`psycho-pass-masaoka-tomomi-anime-s01ne-readings-20261204-01`](reconstruction_index/psycho-pass.md#psycho-pass-masaoka-tomomi-anime-s01ne-readings-20261204-01) | `CANDIDATE` | `C` | `d52f5e3266774751c9d00df5f19c4115c9e3f8c8` |
 | `psycho-pass:tsunemori-akane@anime` | [`psycho-pass-tsunemori-akane-anime-s01ne-readings-20261203-01`](reconstruction_index/psycho-pass.md#psycho-pass-tsunemori-akane-anime-s01ne-readings-20261203-01) | `CANDIDATE` | `B` | `fbd2c92646d0e1098208776c6625c8648d10d0c5` |
 | `re-zero:anastasia-hoshin@light-novel` | [`re-zero-anastasia-hoshin-ln-v01-v25-model-20261118-01`](reconstruction_index/re-zero.md#re-zero-anastasia-hoshin-ln-v01-v25-model-20261118-01) | `CANDIDATE` | `C` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
