@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-I-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.2'
+version: '1.3'
 date: '2026-12-20'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -266,3 +266,78 @@ The preceding publication was `4064e5c82d13df2a829a2269f26110c19ec02019`, [integ
 | M-KINAKO | `e0718a7eaf08ec205aa617590100a0396bda4cf05b13a1a612b96cc7b5199f5e` | Same | `2568ab8db784fe3eb5f4ed2eeca4d4193188f9edb4ccbb63b0a3e54aef1142b5` |
 | M-MEI | `97fdb52339a3fb2c5aaee474001f348bd7681e7089ee40812cbd898561661602` | Same | `890d139612c55d1ccf96bb237a19b37928f2e2d47f4a661929a5c6df370c1437` |
 | M-SHIKI | `181d42efce9087d1471afe88b1c4e57712b7a0ce403889932ec0d6864815a7cc` | Same | `add18fd07e02277a33ad687d681b01974b0fb2465f773b5e4a08ad7ae444ca3e` |
+
+## Natsumi, Tomari and Margarete
+
+The portrait specialist used this reading’s qualification, four indexes, episodes, seasons and retrospective and took Natsumi, Tomari and Margarete in turn, with prior portraits still in context. A reader came fresh to the same sequence and answered all nine from each alone before proceeding. Another specialist read all three with access to this reading’s forty source records, seeking contrary evidence and testing each of the fourteen duties. The two source readers checked the forty digests and read pertinent passages, including the records of targeted corrections. No new playback, other reading or prospective test in these assignments. The integrator had broader exposure and used only evidence from this reading for repairs.
+
+### M-NATSUMI
+
+**Self-containment · Pass after correction.** The reader answered all nine, with a specific limit on ordinary preferences. Resolved the ambiguous drink pronoun, identified the retrospective and specified where Margarete wants to stay.
+
+1. A return she can count gives Natsumi security after swift verdicts on her fitness to try. Tomari remembers real recovery with earnings. She now wants a leading part and dependable juniors for the departing seniors.
+2. Attention means a possible story. She can ignore Mei, privately replace a rumor with training news and break a promise about a rival. The commercial value of ordinary footage complicates the second case.
+3. Watching the juniors at work gives her reason to believe in a chance and she joins them. A large following can also mean a lot of people to disappoint. She backs the withdrawal before learning about Keke’s situation.
+4. Low question to Kinako between bright welcomes, わたくし at work, measured suggestion to Tomari giving way to あっそう. Private fatigue, resolve and shaky exhilaration can all take ですの.
+5. Kanon can make a poor first attempt bearable and later be stopped from speaking for Natsumi. Shiki can compel, obstruct or encourage. Sumire scrutinizes and tends to her. Efforts to reassure Tomari may have helped produce the very resistance she faces.
+6. Delivery and lifting before editing. Recurring pitches for drinks tell little about taste. Play then regret, one morning in a mask and refusal of cake in distress.
+7. The admission result explains an old retreat. A tentative dream becomes explicit. Natsumi asks the very person who put her at the back to coach her. The redrawing of the plan is unseen.
+8. With Kinako late on the same entrance and ten minutes available, moderately expect Natsumi to ask Margarete where to come in and try it to a count. A final selection and a result for the school revive the earlier example. No guarantee the minutes will suffice.
+9. Motive and singing in the listed medley, finances, force of terms, settled confidence, attraction, discretion, contents of the bundle and future of the six stay open.
+
+**Fidelity · Accept after correction.** Restored what the tablet shows beyond the payment clause, the signs and the slip about earnings. Kept the dual cameras, estimate, separate contribution of Ren and Sumire, changed thumbnail, image of light in the flowers and Chisato’s handling of the contract distinct. At the snow game Chisato’s question precedes the dive. Only at the lodge does Natsumi explain the cost of losing time. Her sense of the audience may matter even if the clip could sell (S2E05 L134–138,141–143,153,157,173–175, S2E06 L150–154,176,179,362, S2E10 L135–136,214).
+
+Restored the phone verdict and greeting, separated two phones and two episodes of measurement, qualified the shopping and commute, and distinguished the childhood ending from her adoption of a slogan. Kept uncertainty about the pool, real help alongside possible choreography in Shanghai and the practical difference between a failed bid for conversation and a later easy correction. The lunge and stop precede the apology, the push follows. Tomari likes sweet drinks. The other girls and the stalled song matter more to forecasting than the number of rebuffs. Named petition roles and restored Natsumi’s ordinary counsel to Kinako, the missing exchanges at the approach to the station and the limits of self-appointed publicity (S3E02 L149,173,334, S3E03 L126–127,320–322, S3E04 L144,178,185–189,497, S3E05 L128,175,180, S3E06 L282–283, S3E08 L158–170,178,187–188,260, S3E09 L128–132,275,297, S3E10 L118,234,240, S3E11 L173,346–347, S3E12 L137,151,370,386).
+
+
+### M-TOMARI
+
+**Self-containment · Pass after clarification.** Nine answers recovered. Added the single entry, risk to Kanon and limits of the implication, explained the agency at stake in turning Vienna down and expanded Retro.
+
+1. Tomari wants Natsumi’s recovered confidence to last far beyond club life. She saved the notebook and closely follows the channel. Kinako has heard something about the work that Tomari missed. Eventually Tomari wants to share the pursuit.
+2. She sets terms, divides labor and can protect room to work. Claims about being busy can delay a painful conversation. When Margarete may leave, she offers a place in the music and then almost whispers the wish for company.
+3. The number waiting falls below ten thousand, in viewers, while entry depends on likes. Kanon gets her help before the result. Recognizing Kanon as exceptional hardly proves the inevitability of Natsumi’s defeat.
+4. Level アイ アンダースタンド can precede an objection. A private aside stays ceremonious. Missing manga prompts a plain exclamation. Politeness survives shouting and 姉者 survives sobbing. Keke’s imagined voices are unsafe samples.
+5. Natsumi makes the costs of distance known to her protector. Kanon gives room through the absences and competition despite suspicion. Tomari can needle Margarete, take an interest in her travels, trust her with a fear and ask her to stay.
+6. Nightly attention to jellyfish, eagerness for a seventh volume, sugar, sweet drinks. Salad once, word of a pie and two mornings in changed company give little purchase on a diet or fixed schedule.
+7. The childhood refusal explains an earlier commitment. Exertion can prove waste to Natsumi, then let Tomari learn from her. By the café she can say what she likes. Admiration dated back by Tomari leaves its earlier practical influence open.
+8. If Kanon proposes canceling a comparison run because they get along, expect a courteous objection while a fair trial is still at stake and all three can attend. No firm prediction with costs to attendance or a fair trial already behind them.
+9. Who repaired the notebook, the absences, earbud sound, words whispered, plaque and third jellyfish remain open. Neither general standing from a test nor composition from a project screen. No basis for romance or office from a ribbon.
+
+**Fidelity · Accept after correction.** Kept the contract argument in episode two and the affirmative at Shibuya local to that sequence. The retrospective telescopes both. Tomari’s fear, Natsumi’s sense of contempt and the later declaration of inevitable failure now have distinct dates. Keke on the walkway supplies a quiet counterexample to reducing judgment to figures. Preserved courtesy as an alternative to a change of heart at the festival, the gap between missing sessions and the glimpse of practice, the question about spying spoken aloud, the limits of one breakfast and the stronger report of manga and potato preferences (S3E02 L132,144,149–150,163–164,168,176–182,307, S3E03 L131,136,315–322, S3E04 L162,168–170,198–209, S3E05 L141,152–153, S3E06 L141,171, S3E07 L136–137,217,230,348,420, Retro L246,317).
+
+Tomari confides her suspicion. Margarete whispers first. There’s no known parallel request from Natsumi. Clarified the classroom and bedroom approaches, screen labels, threat and apology, the fairness cue, public request, direction and timing of the handclasp and two senses of liking the work. Preserved the personal stake in the visit to the station without awarding anyone sole credit. Less confidence in an actual stop than an objection to continuing and in scheduling a reunion than defending time apart. Tomari can hear Margarete’s thanks without knowing the private lesson (S3E07 L98,129,132,139–140,188,324, S3E08 L154–168,174,181,187–188,260,398,457, S3E09 L128–132,187,239,256,275, S3E11 L150–153,173,381–382, S3E12 L137–138,152,370).
+
+
+### M-WIEN
+
+**Self-containment · Pass after clarification.** All nine answers recovered. Supplied the connection between the takoyaki and Chisato, the occasion and referents of 私たち before Kanon applies, and the reference key.
+
+1. Margarete wants a place beside her sister and a result she can respect. Defeating the girls who beat her can matter more than the easiest route back. Praise that stops short can feel like indulgence.
+2. She seeks a sample, issues a verdict and wants a say in the test. Friendship offers yield contests. When she thinks her very presence hurts listeners she turns away. The exceptional seizure of a microphone has little predictive force alone.
+3. She observes a real difficulty with the count. The two names in red raise questions about the aim of the placement and the possibility of improvement. Kanon adds a requirement. Two seniors give Margarete a chance to teach. No known author for the revised chart.
+4. Full name, lowered challenge, threats shaped like favors, courtesy in front of Kanon’s mother. Low, even severity with titles intact. High 別に after Kinako’s thanks. A final narrowing of a sentence to Kanon alone can now reassure.
+5. Elder sister as standard, Kanon as judge, partner and eventual beneficiary of advice. Tomari makes staying matter personally. A request from Kinako and Natsumi changes what the assessment does. Sumire can get a personal insult, then a hand in return.
+6. Repayment in work and shared dessert credit, milk warning, pleasure despite the heat of takoyaki. One cup, book, game and demo have particular settings that limit inference about habits.
+7. Childhood consolation in song becomes known late. Her route from recommendation through an offer involving Kanon to a year at Yuigaoka changes. She enjoys singing again with three. Her professed return to Vienna changes to a decision to stay before the result.
+8. With time and ingredients for another batch, expect direct inspection and some willingness to try again with Aria if the foam collapses. Less confidence for a social occasion disguised as work. No prediction of successful repair.
+9. No literal aerial feat, recoverable technical margin over an omitted performance, voter motives, known author of the demo, whisper text, general permission for touch, romantic preference, completed refusal of admission or result next year.
+
+**Fidelity · Accept after correction.** Talent spoken to Kanon, no ranking. Replaced the misplaced spectator reference and checked the variant name, loss and later exchange of Mao and Yuuna. Qualified chat attribution. Separated public rejection from private contempt, the objection to comparison from the charge of pity, and recognition of an ear from strategic pressure on a winner. Learning under Kanon is still conditional. Restored Chisato’s part before and after the bench, the truck and the gate. Distinguished the plural reference to the elder sister and others from the number of sisters (S2E03 L161, S2E08 L168–169, S2E09 L129–134,142,164, S2E10 L133,249, S2E11 L148,156–159,180–184,193–204,256–262, S2E12 L138–146,281, S3E01 L119,130–133,315, S3E11 L196).
+
+Restored the challenge before the form, kept two childhood dates open, put the limit on what we see Kanon explain and recovered the important bare name in class. Chisato has the question and the invitation, Sumire the collective name. Separated the sisters in the two refusals, the book in Kanon’s hands from Margarete’s volume seven, the wish from the rule, the four at work from the six and the public petition from a response to the song (S3E01 L144–145,182,194–195, S3E02 L145–146,154–160, S3E03 L136, S3E04 L96,161,217, S3E05 L138,150,306, S3E06 L209, S3E07 L131–140,188,229–230, S3E08 L154,164–174,187–191,260,457,461).
+
+Corrected the three singing to Ren’s accompaniment and the order of handoff and refusal. Retained temporary placement as a possibility. Added reversed positions in the stretch, applause after the speech, the sequence of office and center decisions, Chisato’s response, Shiki’s bid for time and the corrected かしら. The classmate offers work around Margarete’s voice. Membership, office, approval in Vienna and a show by the six remain distinct. Breakfast is stronger evidence than a montage whose nine named eaters omit both first-years. Reduced transfer from Kanon to unknown rivals (S3E06 L140, S3E07 L133, S3E09 L125–132,163,183–184,204,214,254,257,275,301,378,423,506, S3E10 L145–148, S3E11 L132,152–153,158,173,342, S3E12 L133,137,163–164,345).
+
+### Review of names and scope
+
+Opening, middle and closing passages and the major directed relationships were sampled across all three bodies (Natsumi L5–35,45–89,93–131, Tomari L3–33,37–89,93–151, Margarete L5–55,59–165,169–253,257–309). The critic checked sisters in both families, all three cohorts, the Shibuya household, Sunny Passion, the school and Shanghai. Repaired AMBIGUOUS_REFERENT for the drink, the judgment on the roof, who cites the elder sister and who retrieves the book. INCORRECT_IDENTITY_OR_ATTRIBUTION risks addressed for the two phones, the question in the clubroom, chronology of the challenge, direction of a confidence and the voices in rehearsal. No repeated UNNECESSARY_GENERICIZATION. JUSTIFIED_ROLE_REFERENCE for CEO, reporter, club offices and chairwoman. SOURCE_REQUIRED_ANONYMITY for unnamed parents, the singer in memory, elder sister without a personal name, additional classmates and the woman in the lane. KNOWLEDGE_BOUNDARY_REQUIRED for the audience’s access to credits, hearing on opposite sides of a door, the unrevealed plan, formation changes and family terms. Integration checked the revised bodies against the same evidence and both review records without repeating a blind trial.
+
+
+The preceding publication was `6947ec01129d31661ca689b96914a286f5c2a5fd`, [integration audit passed](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/50717999575).
+
+| Paper | Delivered for reading · SHA-256 | At fidelity check · SHA-256 | After integration · SHA-256 |
+|---|---|---|---|
+| M-NATSUMI | `643a8c5b65052dab88d0625e3a38cad027b5ad8951922801429e3e71bd79ab18` | Same | `941c9467389f674dda332bc81be2618344a6f54fc0dc3f342366f2ff18b594c1` |
+| M-TOMARI | `2817c4d34a506d6b8f2dcec46c7da12c1bcb630804063ca86b6212e6d83615d2` | Same | `be6ab77a7da9ce77fb95fc1f3e22db0ad2d87301515413ddef0e0d0d7b932aa9` |
+| M-WIEN | `54e44494d278525bcfc2660972bbc7551e376e3480cc6221fcf186bb68f681ca` | Same | `4a4d111ae2158ffffd4a208bbcbec7b02229adba768f5c83ebf8288c91a9f02e` |
