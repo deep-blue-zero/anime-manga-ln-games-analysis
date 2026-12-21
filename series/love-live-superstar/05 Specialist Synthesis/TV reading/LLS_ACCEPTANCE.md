@@ -4,8 +4,8 @@ series: LLS
 artifact_id: LLS-A-T-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.6'
-date: '2026-12-20'
+version: '1.7'
+date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
 source_continuity: Japanese television
@@ -495,3 +495,77 @@ Opening, substantive middle, conclusions and major relationships tested, includi
 |---|---|---|
 | S04 | 128,843 · `d8dfa8643a730e49968fbc0befa3f1f86c5d991c0060d0a4b41d134d8885d77a` | 135,201 · `2e9b5039b79f9a6a358f02bce0f510348ceba9c209b5d63a14845935a4838d0b` |
 | S07 | 61,309 · `0c6ce222238cce40a0587f13a552e9466e1fb910911a173f4d641c71a2a4b8ca` | 63,184 · `1be77073c025ad620425cbac90ef516cd24b4288ae982e8ef860d3236c6174b9` |
+
+## Sakurakoji Kinako, Yoneme Mei and Wakana Shiki
+
+One author wrote the three portraits. A fresh reader tested each whole paper by itself, recording the answers before opening the next. An independent critic read all three and tested them against T. The writer and critic checked the 96 source files against the basis and selected evidence within them. The writer could also consult a short selection of the locked Japanese text. The integrator knows both readings, reviewed the three returns, checked disputed passages within T and returned to particular Japanese cues as noted below. The authorship and review roles were separate. Earlier papers in the reader's assignment remained in context after their tests. All judgments about image and sound depend on written inspection records. No new viewing or listening.
+
+### M-KINAKO
+
+**Self-containment · Pass after clarification.** All nine answers available to the reader. Added a short key and the opening, replies and partly uncaptioned return by which one can recognize two of Kinako's trials in the Tokyo song.
+
+1. A hard exercise can be an attraction. Costing her friends a win or passing her own dejection to a listener can be a reason to stop.
+2. Kinako asks to restore a difficult practice and takes on extra work. After Yoyogi she practically invites blame. At the shrine she asks to see the founders win without her. Neither occasion amounts to leaving the club.
+3. Classmates' questions give her an explanation of why people hesitate to join. They furnish no count of lost recruits. Mei helps her make the narrower case from what she chose for herself.
+4. The proposal comes before the apology. There are sobs at the park, っす right on a council title, a more formal pledge to Ren and a sustained collective address with a vulnerable personal witness at graduation.
+5. Kanon asks for words. Kinako asks her to reckon with an empty room. Ren can trust the girl who disputed her advice. Margarete can follow a senior she has had occasion to teach. Natsumi makes the explicit demand for instruction.
+6. Repeated running and collecting words, a dated taste for carbonara bread, a remittance and some concern for visitors in the cold. It is Ren who favors the strawberry parfait.
+7. Collecting words and serving as secretary predate their use as evidence. Accepting the lyric assignment and later speaking for the school are new responsibilities. No procedure for choosing her is shown in full.
+8. If Ren offered to stand with her for a short welcome to younger pupils, some doubt followed by an attempt seems likely, especially if she could thank them. Promising to meet every demand would be a much harder test.
+9. Sustained blame, rival calls on school resources, romance, safety under long exertion, a saved voice file and sole ownership of the melody all exceed what she demonstrates.
+
+**Fidelity · Pass after revision.** Checked the fourteen duties and the changing relations with each senior, the other three in her year, Margarete and Tomari, household and school contacts. Anonymous classmates and the office titles serve the argument. The first meeting and the last two rooms now turn on a specific reply. The critic could find Kanon's question but no affirmative answer in the analytical records. In Japanese ASS dialogue order S2E01 D0242–0243, 07:47.63–07:52.63, the next caption reads …はい. Aria's service is followed by ハイカラ and the comment on Tokyo at D0281–0282, 09:14.05–09:21.82. Kept both, without supposing Kinako had the address on paper. Added the decision for the actual question about blame at S2E03 D0431–0432 (CR1014–1017, CR1195).
+
+Distinguished unavoidable vacancies from a ruling on four planned absences, and what Sumire tells the four afterward from anything they might have suspected. Returned to the two occasions for smiling and identified the four observers at the shrine. No announced winner leaves a ballot unresolved. The reported hearing takes the bridge beyond the Tokyo captions. The rechecks included S2E09 E377–385, S3E04 E388–399, S3E08 E219–226, E258–281, E396–407 and S3E10 E203–212, E295–296, E379–400 (CR2133–2139, CR3734, CR3686, CR3712–3713, CR4487, CR4610, CR3835–3838, CR4003, CR4009, CR4704).
+
+The forecast about trying again belongs after Mei's appointment and requires available time and company. Lower confidence about tact or who gets the part. The rushed offer of a form and pressure on Natsumi tell against assuming that Kinako lets the newcomer decide first. A self-sacrificing offer can also be sincere. Kept preparation for the assembly separate from the comfort she can give Ren in private, and her sight of the founders' disappointment separate from attendance at their loss (CR1317, CR3509, CR3576, CR3997–3999, CR4171, CR4783).
+
+### M-MEI
+
+**Self-containment · Pass after clarification.** The reader recovered nine distinct answers. Restored the substance of the promise, the question about Liella! and the two faces in the joke about tears.
+
+1. Mei wants a good view and some say in who sees her enjoying it. A fan's standards can give her reasons for doubting her own place onstage.
+2. She tells Kinako to follow her intention, runs from a rehearsal herself and pressures Natsumi before allowing the two actual recipients to decline.
+3. A phone across the keys and the sounds behind a door help identify what has been distracting Ren. They can't measure how far the song has come. Kanon's offer of help makes disclosure seem worth the risk.
+4. The melting exclamation at the gate becomes an order. An imperative can encourage Kinako too. Reassurance dwindles to a near whisper with Chisato. The apology to Margarete is much louder than the criticism of the music that follows.
+5. Mei offered company first. Shiki gives her a seat and eventually a partner in office. Chisato gives her a way into the song for Shiki. Ren needs her discretion and offers her a musical turn she can take.
+6. The posters, compendium, rare discs and wish to watch videos when she should study establish considerable investment. A good meal in Hokkaido gives no certain favorite.
+7. We hear her play before the account of the lessons. Creative responsibility grows from an answering turn with Ren to an assignment for eight, then a dispute over what they should perform together. Eleven still need a way to begin their last piece.
+8. Expect an objection if Natsumi proposes posting Margarete’s unguarded reaction to rejection. A statement recorded with her approval would be a different prospect. We don’t know what Mei could enforce.
+9. Affection and possible flirtation leave the terms of the friendship open. No diagnosis, precise reason for leaving off glasses, piano ranking, division of the final score or reliable regulation of workloads.
+
+**Fidelity · Pass after revision.** The critic tested the fourteen duties including how Mei reacts to each of Shiki, Kinako, Chisato, Keke, Ren, Kanon and Sumire, her use of Natsumi, the approaches to Tomari and Margarete, parents and spectators. Kept the gift unsigned and Shiki’s testimony separate from direct observation. The reply about dancing at home belonged to Mei after Shiki’s unfinished answer. Restored the distinct voices and the question that passes from one girl to the other. Clarified who games and composes together. Corrected the inference that Mei had already promised to carry on without the founders. The earlier promise belongs to Chisato after the three different turns, then the later disclosure of the four's hope embarrasses Mei. Checked S2E05 D113–140, S2E12 E371–378 and S3E04 E302–307 in Japanese file order (CR1450–1453, CR1552, CR2183, CR2437–2439, CR4544, CR3077, CR3184).
+
+Mei objects to posting Liella! videos on the OniNatsu channel. The reader needed the actual prohibition to judge Natsumi’s defense. Distinguished the late silence at the bottles from the earlier catch. Credited Mei with the retort to Margarete, retained the unknown ballot outcome and the distinction between the winter visit and the planned course of study. Named Chisato, who initially declined office and later asked Mei to play. Tied the handoff to the conversation at Chisato’s stand. Checked S3E01 E314–321 and E337–356, S3E03 E36–60, S3E08 E144–164 and E274–281, S3E12 E523–528 against the Japanese files (CR1379–1380, CR1475, CR2565, CR2856–2857, CR2897, CR3002, CR3690–3692, CR3713, CR4083, CR4185, CR4303, CR4387, CR4417).
+
+Kept the historical uncertainty at the unfinished sentence distinct from the later retrospective checks. Reduced confidence in predicting an objection to publication from a protest at capture, and in expecting a workable solution when someone calls Mei's effort into question. A fixed solo engagement would change the short welcome case. Demanding more effort despite a hard limit would count against her practical judgment (CR1476–1477, CR1969–1970, CR3576, CR4159, CR4253–4255, CR4555, CR4792).
+
+### M-SHIKI
+
+**Self-containment · Pass after clarification.** All nine recoverable. Supplied the second half of the insect comparison, the adjective repeated at the statue and the limited relevance of Kanon’s choir history.
+
+1. Shiki can both like being alone and feel she owes Mei for years of company. Being noticed and being able to draw people in pose quite different problems when a group is relying on her.
+2. She can set up an encounter well before another person can refuse. The saved seat gives Mei a chance to answer. Her written invitation leaves Kinako free even to delay an answer.
+3. Repeated watching and an eager response to an earbud tell her much more about Mei as spectator than about willingness to perform. Children startled by the discovery of an onlooker are a poor test of her own power to attract an audience.
+4. A delayed メイが changes a yes to Kinako. Two deliveries of an English reply have quite different force. She can argue over Mei’s voice, make Mei wait for 喜んで or call right back to Keke.
+5. Shiki first returns a grip and later offers a hand herself. Mei brings her an unfinished job. Chisato can get past a refusal by reducing what Shiki has to do at the outset. Shiki can both push Natsumi and give her time. Tomari crosses the room for reasons of her own.
+6. Daily feeding even on holidays and repeated insect interest support routine and preference. Shiki likes the tea. A smoothie surprises her. One suggestion of dumplings gives far less.
+7. We learn late what company meant to the child by herself. Taking the count, headlining a show, asking for time for her year and accepting the deputy post are actual changes of responsibility.
+8. For a festival visit, a solo introduction might be daunting. Explaining a movement with Mei demonstrating it might be worth trying. A fixed solo task under the same hard light would give us little to go on.
+9. No verdict on jealousy or a romance. No secure history of her home life, rank in science, authorship of all the devices or future ability to manage two offices.
+
+**Fidelity · Pass after revision.** Tested all fourteen duties at the opening, middle and end and across the major relationships. Distinguished Mei’s memory from Shiki’s hearing, Kinako’s own choice from Natsumi’s advice and what Keke faces from what the four can know about it. Checked who the children notice, who can hear the new terms of the job and what the two rivals and club officers know of each other. A wish reported by Mei in front of the skeleton is no pledge. At camp Chisato is the stag beetle. At the statue the repeated word is ステキ. Shiki receives working text. We know when we see the others at the door and little of what they saw. Qualified the drop in sound, the eight answering, Mei's support and the apparent motion in the photograph (CR1044–1045, CR1060, CR1076, CR1319, CR2139, CR2182, CR2243, CR2872, CR2904–2906, CR3017, CR4375, CR4675, Music II L4101).
+
+Rebuilt the argument around Natsumi's new estimate of herself, Shiki’s changing partners in Shanghai and Tokyo and her modest request after the wish to win. The critic found the second word of the election joke in the analyses. Japanese SRT S3E10 E171, 08:46.150–08:48.380, supplies both words, 立候補者 ナッシング. The space in print alone gives no pause. Kept the reported delivery, the cut before the box on Ren’s head, Keke’s four gulps and Kinako's completion notice before the reunion. Hearing the choir can recall Kanon’s childhood for the viewer. No evidence all four knew Kanon’s story in detail. Also checked Japanese S1E01 C250, S1E11 C110, S2E04 D217–225, S2E10 E149–182, S3E03 E249–262 and E499–511, S3E08 E201–207 and S3E11 E72–81 and E223–229 (CR0031–0032, CR3046, CR3480–3481, CR3898, CR3970, CR4008, CR4049, CR4073–4075, CR4081–4083, CR4185, CR4709).
+
+Distinguished helping after a warning about the train home from staying past a booking. Restricted the stronger privacy forecast to a recognized risk with Natsumi. Condoning that same disclosure would count against it. What Shiki would do about a reluctant dancer being filmed for the group remains particularly insecure. Neither a friendship nor success at the festival guarantees she will know when to stop (CR1356, CR1476–1477, CR1911, CR2008, CR2566, CR3625, CR4758).
+
+### Checks on the three texts
+
+All three original bodies passed separate reading and evidence review subject to the listed changes. The evidence critic saw some of the revised Kinako wording during the final hash check, after recording the judgments on Kinako and Mei. The original texts were retained and verified. The integrator owns the changes and final checks. Distinct music keys in the three submitted papers numbered 64, 95 and 112. These are references to records, often to the same event from a different person's position.
+
+| Paper | Delivered for reading · SHA-256 | At fidelity check · SHA-256 | After integration · SHA-256 |
+|---|---|---|---|
+| M-KINAKO | `e7acb14733754c91a3cc4d339d91a11d18c91291833c24f49572c73fde495427` | Same | `1157a811cc4b31164cbc3de774e694ee4eae467b2bc542ab66078bb7793ee1df` |
+| M-MEI | `7651058b3bc3e529ae925828ac2ff0b345678c36094150cbabc2a3947e669d67` | Same | `c0c4d2bd641d968be993619dc38087e9ea5957b4626afc56e2b67d545876d9f8` |
+| M-SHIKI | `b3bb60e29d29b4c6bb256fe2693eed2a0c7be0bf75e9c48856e73b6193e304b2` | Same | `55c59b13b96db1849905fea0a7e387bd4aa685024eea10430151b2c94ab458d8` |
