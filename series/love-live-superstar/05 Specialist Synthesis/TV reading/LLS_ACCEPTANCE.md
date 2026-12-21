@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-T-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.5'
+version: '1.6'
 date: '2026-12-20'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -458,3 +458,40 @@ The preceding publication was `67365fa1aa2721ce74eca73f384a07b4f6992ce0`, [integ
 | M-KEKE | `738c6c847e6d0ec50ed1bdd43bcd8102d57aec0e9721df692d4e547d286f38ba` | Same | `9603393285a94f7209639e8653b38cc122680204139bca9ef7f22b737583f04b` |
 | M-SUMIRE | `85ef912bdf07f144c4e04fe6546d61b7c35814ec3fcbdfe9921f2be4e79bf380` | Same | `499220a9584b0fcf8f06b67c6db62486428a9fb9a88e4373f6830dbaef6c5a82` |
 | M-MENGMENG | `cbf3512f9b5297ddc7c0b7719a8e934fbcb3f192ff1d40f498951670104f4cf8` | Same | `4027683bebf9ab57b5bb88cdf49a1cfddc3de3db1ac77906038c414b657291a2` |
+
+## Who gets the opportunity?
+
+The integrator wrote these two essays from the T evidence and history with the prior exposure reported above. A fresh T-only critic read both manuscripts in full, including a specific challenge to the treatment of Aria and the attribution of a remark about Natsumi. All 96 source hashes confirmed. The review tested original, reconciliation and cumulative witnesses, including amendments, Japanese dialogue, speech and gesture, camera limits, musical evidence, chronology, rival explanations and consequences. The integrator tested the objections against T and returned to selected Japanese subtitle events in the locked television sources. These are checks on the printed wording. All sight, hearing and signal measurement here are those of the cited records.
+
+**Accept both studies after the changes below.** The previous [three-portrait delivery](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/f0d0ef4f796d81089f3d518bd2d46881ce8f1171) passed its [integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/50724724667) and entered main through [PR 1008](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1008). These papers count toward the T research set only.
+
+### S04
+
+[The four who would sit out Tokyo](04_SECOND_GENERATION_KINAKO_MEI_SHIKI_NATSUMI_ENTRY_AND_BELONGING.md) · Entry and belonging
+
+The strongest case for the second class merely carrying out senior wishes is how much of its initiative still goes into making the seniors happy. Put against it the cost of their offer to withdraw, their disagreement with Natsumi about what her record of trying means, a serious demand for joint authorship and Mei’s condition for taking office. They can already initiate, question and refuse consequential work. Retaining recruits under pressure, a routine quarrel without the founders and a sustained run of defeats are open tests of that expectation. The titles tell us nothing about the chances of the unrealized five.
+
+- Restored names from the opening onward. The four haven’t heard Sumire’s explanation on the road. The three behind the tree needn’t have heard all of it either. Sumire’s refusal and Keke’s support for nine come before the explanation. The sound addressed to Sumire gives no count of isolated voices or measured breaths. Separated a weekend rehearsal from the personal address to Kinako and Mei’s invitation from the intent behind Shiki’s exclusion. Distinguished a reported assent, read status, views and revenue. Restored Natsumi’s judgment on the split before her next proposal and Kanon’s account of Keke’s help. The later view count cannot motivate the earlier editing (CR1042, CR1051, CR1343, CR1461, CR1498–1508, CR1617–1618, CR1640–1645, CR2132–2143, CR2501).
+- The photograph precedes the key request. Shiki can forbid publication yet press Mei to talk. Her proposed means and Mei’s protest are better evidence than a theory of either girl’s absolute discretion. Distinguished Natsumi’s own estimate from a commissioned review and identified her work on the backdrop, the second-years’ separate roles in preparing the eight, Ren’s alternative to Shiki at center and the costs of Mei’s help. Corrected the notebook route, the source of the request for agreement, Keke’s restraint of Kanon, Tomari’s earlier undertaking and her answer about a smile. No answer to the later request follows from the light through the clouds (CR1900, CR1914, CR2555, CR2896, CR2976, CR3088–3097, CR3102–3106).
+- In Shanghai Ren likely gives the first exclamation and Mei the objection about rivalry. Restored Shiki’s question to Kinako at the failed rally. Distinguished the school’s common-song proposal, Chisato’s division of singing and Kanon’s new work from Tomari’s suggestion that leaders choose between submissions. Neither side would be assured a place in the writing. Natsumi wants joint satisfaction but breaks off discussion. The performance retains parts for the two clubs. Four designated workers have two helpers. The picture gives us a sequence at the beginning of the eight’s reply. It cannot isolate four sung lines. The separate undertaking about the loser, the petition and the desire on each side to sing as eleven do different work (CR3474, CR3506, CR3612, CR3616–3629, CR3684, CR3702, CR3712–3713, CR4480).
+- Named the three advising Kinako. Natsumi supplies the two demands on the final song, Shiki asks for time, suggests asking the juniors and tests a discovery against the demands. Eleven verses leaves the allocation open. Located the response to the completion message and the meeting of gloves, kept the result later than the roar, restored the two lifts and the work divided between Yuna and Mao. Corrected a claim of recording from a phone raised to Mei, using the earlier shutter and gallery change and the later graduation shutter as controls. Distinguished Mei’s condition for serving, an intention to ask the seniors to repeat a year and Kinako’s actual plea. Preserved the object of her memory, Shiki’s disputed particle, two different endings in the sisters’ replies and the timing of the view of linked hands (CR3995–3996, CR4063–4064, CR4074–4084, CR4192–4196, CR4253–4256, CR4272, CR4371, CR4384–4387, CR4397, CR4765).
+
+
+### S07
+
+[Who gets to put on the school festival?](07_YUIGAOKA_SCHOOL_INSTITUTION_FAMILY_AND_PLACE.md) · Legitimacy and access
+
+The organizer’s case against a concert stands even though the predicted loss of attention to other clubs was never measured. Ren’s proposal, Nanami’s objection through Kanon and the decision to help other pupils have different owners. The audience later asks for eleven. An earlier collaboration in Shanghai and matching wishes among the contestants keep the petition from becoming a sufficient explanation. Even the science society’s independent work comes back to helping the singers. A dispute in which another club actually secured comparable attention after Liella!’s success would weigh against the reservations here (CR1994–1997, CR2012–2016, CR4486–4487, CR4781, CR4792).
+
+Distinguished the identity and date of old photographs from Kanon’s memory, the chairwoman’s prior knowledge from possession of a second box, Ren’s transmission of a forecast from the chair’s own statement and Saya’s purpose from the benefit to Ren. Restored the two hosts and Chisato to the island trip. Corrected the apparent order of proposals for the city show and left the extent of consultation open. Named Kanon at the change of subject from Margarete’s transfer, and separated arrangements for postponement from Kanon’s subsequently declared timetable. Aria gets menu credit without sole control. The Natsumi report passed a specific test. Nanami stops the filming, Yae praises her skill and Sumire later alleges betrayal. Shiki’s beetle remark cannot establish refusal of a photograph. The S3E07 synopsis alone dates the procedure too late. Added the prior secretaryship, name and order of the club appointments and reason for caution about Kinako’s memories (CR0465–0466, CR0583, CR0588, CR0596–0597, CR0825–0826, CR3036, CR3163–3165, CR3507, CR4349, CR4371, CR4441, CR4645–4646, CR4784).
+
+### Verification and division of work
+
+The critic couldn’t confirm six printed readings from the available routes. Checked all six in file order. The assembly objection is at S1E08 C219, 12:01.82, with the complaint about helping at C221. S1E12 C190, 09:59.85, uses the narrow numeral 1. S2E09 E382, 13:23.53, has Mei’s 私らが休めば. S2E04 D525, 18:42.92, includes 全然違う. S3E03 E227, 07:15.15, gives Mei’s condition about Shiki. S3E08 E222, 11:11.957, has スマーイル and っす. The English reply in S2E06 E58 belongs to Shiki on that occasion. CR3731 concerns a later reply. S2E06 E410–411 share timing, which by itself cannot decide acoustic overlap. The conversation on submissions at S3E08 E149–178 and the proposals in S3E11 E204–212 also passed direct text checks.
+
+Opening, substantive middle, conclusions and major relationships tested, including each of the four with peers and seniors, the two sibling pairs, rivals, president, secretary, treasurer, classmates, families, chair and founder. Retain unnamed pupils, unidentified voices in a blend and an unseen choir. Keep private knowledge and inferences about public support bounded. The first essay owns the work of belonging. The second asks whose school it is. S06 owns hierarchy and concentration, S09 song mechanics, S12–13 ethical and future claims. Both arguments remain subject to the whole-set challenge.
+
+| Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
+|---|---|---|
+| S04 | 128,843 · `d8dfa8643a730e49968fbc0befa3f1f86c5d991c0060d0a4b41d134d8885d77a` | 135,201 · `2e9b5039b79f9a6a358f02bce0f510348ceba9c209b5d63a14845935a4838d0b` |
+| S07 | 61,309 · `0c6ce222238cce40a0587f13a552e9466e1fb910911a173f4d641c71a2a4b8ca` | 63,184 · `1be77073c025ad620425cbac90ef516cd24b4288ae982e8ef860d3236c6174b9` |
