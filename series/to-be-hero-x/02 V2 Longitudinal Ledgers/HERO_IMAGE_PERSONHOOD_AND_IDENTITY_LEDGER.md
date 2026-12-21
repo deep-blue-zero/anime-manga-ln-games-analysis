@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-revision: AV-2026-12-21C
+revision: AV-2026-12-21D
 ---
 
 # Hero Image, Personhood, and Identity Ledger
@@ -1055,6 +1055,15 @@ Use episode with local number. See [LL1–11](../04%20V2%20Evidence%20and%20Revi
 2. **E02 HI-007–012.** Xiao says the name to him at home. Both goodnights play over views of Lin (W528–550). Wreck hears a difference and later cites the fist. Even in private each party can test only part of the substitution. Qishi pieces it together from another pair of images (LL3, LL6).
 3. **E03 HI-010–014.** In public the firefighter can name his obligation to the child. The child gets to hear what he owes her. He can bend, go on one knee and welcome the prospect of rest. In private he can advise Lin to be himself on hearing only a denial of being Nice (LL7). Leave his knowledge of the full story open.
 4. **E04 ID-04A–C.** In the table above, assign `我并不是奈斯` to Lin and the remembered refusal to Xiao. Lin's admission of enjoying the role survives ridicule. The man risking his life is in action before his name returns from the crowd. A white streak survives and the shelter retains the number. Zac wants to sign Lin. Viewing by Yan Mo and a question from Micky are likely. Count one explicit recruitment interest. We see Lin’s face on display before `#04 林凌 THE COMMONER` carries across black. Distinguish this title from a formally adopted alias (LL8). Xiao gives her own name before the reunion. The offer of the device is interrupted (LL9).
+
+### AV-2026-12-21D · What belongs to her?
+
+Current limits on HI-036–053. See [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) for the Mandarin WEB evidence.
+
+1. **036–039.** Queen brings her hand to her chest on `但更来源于自己` (E11 W270.750–273.250). Correct `於`. Her speech makes correct guidance a condition of a better order. The right to decide what her own work counts for is a stronger claim than the right to decide that for everyone. Compare what Micky claims for himself in a hand on Bowa's shoulder (QR1–2).
+2. **040–044.** Compare her imperative to Bowa and her broken starts about Big Johnny. Queen herself denies a unique measure of luck before declining an offer that could change the public credit for a win. Qīng agrees on the first point. As for the winner, X is in public use. Micky can report failure to find him in city records. Do not infer a later examination of the tournament register or a verdict about metaphysical standing (QR3–5).
+3. **045–049.** Bowa can speak of premeditation and the peril of the shot while leaving the planner unnamed. Her case against Queen draws on a correct identification of her father. Neither history supplies her with proof of joint action. Queen leaves a door closed to a friend, then opens to stop her father. We can follow the changes in posture without presuming incapacity. The friend she thanks at the office is a singer, the one shown seeing her on a phone is Queen (QR6–7).
+4. **050–053.** She answers Qīng and Little Johnny before Bowa attacks. Her own language allows for strengthening herself. Neither a cost-free alternative nor a willing withdrawal from the tournament is in evidence. Later Qīng checks the speed with which Queen has started talking about returning to work. This is what accepting another voice can sound like on a perfectly ordinary question (QR8–11).
 
 ## P2-HI-01 — personhood is not identical to public legibility
 

@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 16
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; canonical Specialists 06-15; targeted audiovisual and episode-specific motion evidence where those layers revise relationship interpretation; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits, with E01–04 direct returns in LL4–9
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; canonical Specialists 06-15; targeted audiovisual and episode-specific motion evidence where those layers revise relationship interpretation; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits, with E01–04 direct returns in LL4–9 and E11–12 returns in QR2–11
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-R01
@@ -139,7 +139,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-21
-revision: AV-2026-12-21C
+revision: AV-2026-12-21D
 ---
 
 # Cross-Arc Relationships, Alliances, Mentorship, and Recognition
@@ -781,6 +781,10 @@ The rivalry becomes a mirror because both risk converting insight into unilatera
 
 Queen's later `不破不立` and self-binding rule use suggest a capacity for revision. Bowa's later relation remains open.
 
+They make almost the same refusal in Micky’s office. Bowa will not give Queen X. Queen does not want Bowa to give it to her. At the port Bowa repeats the refusal. Queen flings back a word Bowa has already used against her, `资格`, standing to say such a thing. Only then does Bowa threaten to kill her. The question of whether Bowa has standing to **enter** the tournament comes at the end, after she has announced what she plans to do once she has killed Queen ([E11 W762–802 and E12 W877–883, 1006–1017, 1172–1185, QR2 and QR9–10](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md)). To hear only a quarrel over rank is to miss how nearly the two women agree about gifts.
+
+What breaks that symmetry? Bowa takes the news of a father, the record of her own injury and the story of a bad-luck rival as sufficient to assign a debt. A real injury, a real father and a real conversation about luck make the suspicion intelligible. None establishes the conspiracy (QR4, QR6).
+
 The cross-arc significance is that rivalry can be a form of recognition without becoming agreement. Each makes the other's blind spot legible. Neither has yet produced a fully reciprocal institutional solution.
 
 ---
@@ -932,7 +936,7 @@ The circle therefore differs from both hierarchy and therapy-as-authorship.
 - ordinary hospitality matters alongside exceptional power;
 - recovery does not require immediate return to public function.
 
-The long-term durability remains unshown, and the full audiovisual mechanics of Qīng's intervention remain open pending targeted review. Still, the relation supplies one of the season's clearest images of noncompetitive care.
+The timing of care matters. Little Johnny can leave the parcel without getting an answer. Liu Zhen can get a hearing before we know what he will tell her. The door opens when Queen calls him back. In the hospital it takes several cuts for us to see her return the embrace. And on the road she has barely begun to tell Qīng what the other voice said when the journey is interrupted (QR7 and QR11). It is possible to respond late, partially, or in a form the other person cannot yet use. Lasting repair remains open.
 
 ---
 
