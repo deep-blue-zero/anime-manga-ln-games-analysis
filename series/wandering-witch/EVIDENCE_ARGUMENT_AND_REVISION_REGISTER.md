@@ -2,14 +2,14 @@
 title: "Wandering Witch — Evidence, Argument and Revision Register"
 artifact_id: WW_ARGUMENT_REGISTER
 artifact_type: evidence_argument_revision_register
-version: "1.4"
+version: "1.5"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Cumulative claims resting on more than one unit, the index of annex claims, frozen forecasts and revisions; the full arguments live in the readings"
-source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002) and WW-MAIN-V03 (WW-WV-0003) only; main volumes 04–25 and the 2014 Upper and Lower editions unadmitted"
+source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003) and WW-MAIN-V04 (WW-WV-0004) only; main volumes 05–25 and the 2014 Upper and Lower editions unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-21
 ---
@@ -62,6 +62,8 @@ Freeze forecasts before opening the test material. If exposure has occurred, mar
 *State after 2026-12-21 (WW-TX-0002).* The initialized table is still kept as written. WW-EA-001: WW-MAIN-V02 is admitted and read; its literary locators are constructed on the same scheme. WW-EA-002: local and cross-unit support are kept apart for V02; claims that depend on an unnamed narrator being Elaina name the unit and the identity row. WW-EA-003: unchanged. WW-EA-004: thirteen more forecasts are frozen with falsifying conditions; none is genuinely held out; the V01 forecasts have V02 results in their Result cells, and no forecast is closed.
 
 *State after 2026-12-21 (WW-TX-0003).* The initialized table is still kept as written. WW-EA-001: WW-MAIN-V03 is admitted and read; its literary locators are constructed on the same scheme. WW-EA-002: local and cross-unit support are kept apart for V03; claims that depend on a narrator being イレイナ name the unit and the identity row, and under WW-R-0901 such a dependency is on the name tier only. WW-EA-003: unchanged. WW-EA-004: ten more forecasts are frozen with falsifying conditions; none is genuinely held out; the V01 and V02 forecasts have V03 results in their Result cells, and 4 of them are closed on the proposal of the V03 reading (WW-F-0601 was withdrawn after the reviewer's second closure addendum).
+
+*State after 2026-12-21 (WW-TX-0004).* The initialized table is still kept as written. WW-EA-001: WW-MAIN-V04 is admitted and read; its literary locators are constructed on the same scheme. WW-EA-002: local and cross-unit support are kept apart for V04; each V04 narrator has its own subject identifier, and a claim that depends on a narrator being イレイナ, or on narrators of different chapters being one traveller, names the edge it depends on (name tier or journey tier). WW-EA-003: unchanged. WW-EA-004: fourteen more forecasts are frozen with falsifying conditions; none is genuinely held out; the open forecasts of V01 to V03 have V04 results, and none is closed by V04.
 
 ## Arguments resting on more than one unit (WW-C)
 
@@ -823,6 +825,175 @@ WW-C-0915.v1 to WW-C-0922.v1 rest on units of WW-MAIN-V03 (WW-TX-0003). Chapter 
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING.md) I（WW-C-0922）。
 - **Current authority:** WW-TX-0003 の巻末で凍結した版（v1）。
 
+### WW-C-1202.v1
+
+- **Proposition:** 第一章の語りは、エストの刑の仕組みを知った後の位置からなされている。
+- **Scope class and boundary:** CROSS_UNIT。第四巻（読みの分類は CROSS_UNIT、INFERENCE）。
+- **Units drawn on:** WW-U-1201、WW-U-1207、WW-U-1208、WW-U-1210。
+- **Corpus and knowledge boundary:** V04 の本文と画像。第一巻から第三巻の本文と台帳は、挙げた所在と行に限る。
+- **Warrant class:** INFERENCE。
+- **Confidence and reason:** 中（〈呪い〉の語の分布で中から高に上げる案は、査読 R-12 を受けて取り下げた）。
+- **Support:** アムネシアの状態を〈呪い〉と呼ぶのは第一章〔V04 s011.b0050〕と第十章の刑の説明〔V04 s028.b0201〕〔V04 s028.b0206–0207〕だけで、第七章から第九章は〈病〉と言う〔V04 s021.b0239〕〔V04 s022.b0042〕
+- **Counterevidence:** 〈不可思議な〉の形容と冗談の呪いの語。第一章は〈一日で〉と言い、刑の資料は〈一日おきに〉と言う〔V04 s028.b0201〕ので、第一章の語りが資料の文言に依るとは言えない。上げる根拠は語の分布の一点だけである。第一章の時の位置（WW-T-1201）。第 22 行
+- **Strongest rival:** この行の記録には対抗の欄を別に立てていない。対抗の読みは Counterevidence の欄に含めて書いた（V04 精読 K の債務）。
+- **Discriminator:** この行の記録には決め手の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Selection rule:** この行の記録には選び方の欄を立てていない。支えに挙げた単位と、反証に挙げた単位が範囲である（V04 精読 K の債務）。
+- **Dependencies:** WW-T-1201、第 22 行。〈第 n 行〉は WW-TX-0004 の〈査読に問うこと〉の行で、[取引記録](transactions/WW-TX-0004/WW_TX_0004_TRANSACTION_RECORD.md) の第 6 節にある。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING.md) I（WW-C-1202）。
+- **Current authority:** WW-TX-0004 の巻末で凍結した版（v1）。
+
+### WW-C-1218.v1
+
+- **Proposition:** 第九章の疫病の原因はエストの魔法研究の副産物の汚染だという主張。
+- **Scope class and boundary:** CROSS_UNIT。第四巻（読みの分類は CROSS_UNIT、ルーデラの SELF_REPORT）。
+- **Units drawn on:** WW-U-1209。
+- **Corpus and knowledge boundary:** V04 の本文と画像。第一巻から第三巻の本文と台帳は、挙げた所在と行に限る。
+- **Warrant class:** SELF_REPORT（ルーデラの手紙）。
+- **Confidence and reason:** 主張としては確か。真偽は第十章の材料で支えられる。
+- **Support:** 手紙〔V04 s025.b0383–0385〕、第十章の試験紙と新聞（WW-OE-1250 の追記）
+- **Counterevidence:** 第九章の中では検証されない
+- **Strongest rival:** この行の記録には対抗の欄を別に立てていない。対抗の読みは Counterevidence の欄に含めて書いた（V04 精読 K の債務）。
+- **Discriminator:** この行の記録には決め手の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Selection rule:** この行の記録には選び方の欄を立てていない。支えに挙げた単位と、反証に挙げた単位が範囲である（V04 精読 K の債務）。
+- **Dependencies:** WW-OE-1250。〈第 n 行〉は WW-TX-0004 の〈査読に問うこと〉の行で、[取引記録](transactions/WW-TX-0004/WW_TX_0004_TRANSACTION_RECORD.md) の第 6 節にある。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING.md) I（WW-C-1218）。
+- **Current authority:** WW-TX-0004 の巻末で凍結した版（v1）。
+
+### WW-C-1219.v1
+
+- **Proposition:** エリミアの殺害と研究、地下水路からの汚染、近隣の国の被害、〈大魔女ルーデラだか何だか〉と記憶される差出人の直訴状、アムネシアの調査、冤罪と刑の因果の連鎖。
+- **Scope class and boundary:** CROSS_UNIT。第四巻（読みの分類は CROSS_UNIT）。
+- **Units drawn on:** WW-U-1210。
+- **Corpus and knowledge boundary:** V04 の本文と画像。第一巻から第三巻の本文と台帳は、挙げた所在と行に限る。
+- **Warrant class:** SELF_REPORT（アムネシアの思い出話とエリミアの自供）、INFERENCE。
+- **Confidence and reason:** 高い（アムネシアの思い出話とエリミアの自供に依る）。
+- **Support:** 〔V04 s030.b0214–0278〕〔V04 s030.b0500–0503〕
+- **Counterevidence:** 新聞は同じ場所を指しながら行為者を入れ替える。自供は汚染に触れない。直訴状の差出人とルーデラの同一は第 19 行
+- **Strongest rival:** この行の記録には対抗の欄を別に立てていない。対抗の読みは Counterevidence の欄に含めて書いた（V04 精読 K の債務）。
+- **Discriminator:** この行の記録には決め手の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Selection rule:** この行の記録には選び方の欄を立てていない。支えに挙げた単位と、反証に挙げた単位が範囲である（V04 精読 K の債務）。
+- **Dependencies:** 第 19 行。〈第 n 行〉は WW-TX-0004 の〈査読に問うこと〉の行で、[取引記録](transactions/WW-TX-0004/WW_TX_0004_TRANSACTION_RECORD.md) の第 6 節にある。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING.md) I（WW-C-1219）。
+- **Current authority:** WW-TX-0004 の巻末で凍結した版（v1）。
+
+### WW-C-1221.v1
+
+- **Proposition:** 三人が記憶を保って出国するという願いに、第十章のエストの部分の語りが依存する。
+- **Scope class and boundary:** CROSS_UNIT。第四巻（読みの分類は CROSS_UNIT、INFERENCE）。
+- **Units drawn on:** WW-U-1207、WW-U-1210。
+- **Corpus and knowledge boundary:** V04 の本文と画像。第一巻から第三巻の本文と台帳は、挙げた所在と行に限る。
+- **Warrant class:** INFERENCE。
+- **Confidence and reason:** 中から高。第七章から第九章まで広げる読みは低いから中。
+- **Support:** 願い〔V04 s030.b0576〕、第七章の規則の文言〔V04 s021.b0409〕〔V04 s021.b0411〕
+- **Counterevidence:** 国民は消されない。規則は陳述による。述べるのは黒丸の区間の兵士と地の文〔V04 s021.b0409–0411〕、第十章のエリミア〔V04 s028.b0106〕と語り手〔V04 s028.b0124〕〔V04 s030.b0152〕で、作中で規則が働く場面はなく、示されるのは願いによる例外〔V04 s030.b0576〕だけである。第 21 行
+- **Strongest rival:** この行の記録には対抗の欄を別に立てていない。対抗の読みは Counterevidence の欄に含めて書いた（V04 精読 K の債務）。
+- **Discriminator:** この行の記録には決め手の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Selection rule:** この行の記録には選び方の欄を立てていない。支えに挙げた単位と、反証に挙げた単位が範囲である（V04 精読 K の債務）。
+- **Dependencies:** 第 21 行。〈第 n 行〉は WW-TX-0004 の〈査読に問うこと〉の行で、[取引記録](transactions/WW-TX-0004/WW_TX_0004_TRANSACTION_RECORD.md) の第 6 節にある。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING.md) I（WW-C-1221）。局所の部分は [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K の WW-C-1221.v1。
+- **Current authority:** WW-TX-0004 の巻末で凍結した版（v1）。
+
+### WW-C-1222.v1
+
+- **Proposition:** 巻は〈アムネシアの線の断片〉（第一章）、〈独立した五話〉（第二章〜第六章）、〈アムネシアの線の本体〉（第七章〜第十章）の三つの部分からなり、第一章が予告、後半が回収にあたる。
+- **Scope class and boundary:** FORM。第四巻（読みの分類は VOLUME、OBSERVATION と INFERENCE）。
+- **Units drawn on:** 。
+- **Corpus and knowledge boundary:** V04 の本文と画像。第一巻から第三巻の本文と台帳は、挙げた所在と行に限る。
+- **Warrant class:** OBSERVATION、INFERENCE。
+- **Confidence and reason:** 高い（第一章の位置は推定）。
+- **Support:** 目次の題の型〔V04 s010.b0003〕〔V04 s010.b0009〕〔V04 s010.b0012〕、章をまたぐ日数の連続、第一章の同行者と呪い
+- **Counterevidence:** 対抗のまとまり（〈欺き〉と〈忘却〉、E 節）。WW-T-1201
+- **Strongest rival:** この行の記録には対抗の欄を別に立てていない。対抗の読みは Counterevidence の欄に含めて書いた（V04 精読 K の債務）。
+- **Discriminator:** この行の記録には決め手の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Selection rule:** この行の記録には選び方の欄を立てていない。支えに挙げた単位と、反証に挙げた単位が範囲である（V04 精読 K の債務）。
+- **Dependencies:** WW-T-1201。〈第 n 行〉は WW-TX-0004 の〈査読に問うこと〉の行で、[取引記録](transactions/WW-TX-0004/WW_TX_0004_TRANSACTION_RECORD.md) の第 6 節にある。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING.md) I（WW-C-1222）。
+- **Current authority:** WW-TX-0004 の巻末で凍結した版（v1）。
+
+### WW-C-1223.v1
+
+- **Proposition:** 白丸は各章の主な語り手の区間、黒丸は語り手以外の声の区間を示し、黒丸の数は章の中で声が現れた順に付く。
+- **Scope class and boundary:** FORM。第四巻（読みの分類は VOLUME、OBSERVATION）。
+- **Units drawn on:** WW-U-1202。
+- **Corpus and knowledge boundary:** V04 の本文と画像。第一巻から第三巻の本文と台帳は、挙げた所在と行に限る。
+- **Warrant class:** OBSERVATION。
+- **Confidence and reason:** 高い（白丸 38、黒丸 11、例外なし）。
+- **Support:** G 節の表
+- **Counterevidence:** 第二章だけが黒丸で始まる〔V04 s012.b0003〕。他の章は章頭に記号を置かず、第七章の記号のない三人称の章頭は語り手が決まらないので、規則はそこに及ばない（査読 R-11 と閉じの確かめ）。第 25 行
+- **Strongest rival:** この行の記録には対抗の欄を別に立てていない。対抗の読みは Counterevidence の欄に含めて書いた（V04 精読 K の債務）。
+- **Discriminator:** この行の記録には決め手の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Selection rule:** この行の記録には選び方の欄を立てていない。支えに挙げた単位と、反証に挙げた単位が範囲である（V04 精読 K の債務）。
+- **Dependencies:** 第 25 行。〈第 n 行〉は WW-TX-0004 の〈査読に問うこと〉の行で、[取引記録](transactions/WW-TX-0004/WW_TX_0004_TRANSACTION_RECORD.md) の第 6 節にある。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING.md) I（WW-C-1223）。
+- **Current authority:** WW-TX-0004 の巻末で凍結した版（v1）。
+
+### WW-C-1224.v1
+
+- **Proposition:** 巻は、名と姿を借りた他人（第七章の誤った名指し、第二章の人形、第九章の人の姿のほうき）を置き、名や姿だけでは人を同定できないことを作中の出来事として示す。
+- **Scope class and boundary:** CROSS_UNIT。第四巻（読みの分類は VOLUME、INFERENCE）。
+- **Units drawn on:** WW-U-1202、WW-U-1207、WW-U-1209。
+- **Corpus and knowledge boundary:** V04 の本文と画像。第一巻から第三巻の本文と台帳は、挙げた所在と行に限る。
+- **Warrant class:** INFERENCE。
+- **Confidence and reason:** 中から高。
+- **Support:** WW-X-1218、〔V04 s021.b0171〕〔V04 s012.b0185〕〔V04 s025.b0264〕
+- **Counterevidence:** これを作者の意図とは言わない。第 1 行、第 17 行
+- **Strongest rival:** この行の記録には対抗の欄を別に立てていない。対抗の読みは Counterevidence の欄に含めて書いた（V04 精読 K の債務）。
+- **Discriminator:** この行の記録には決め手の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Selection rule:** この行の記録には選び方の欄を立てていない。支えに挙げた単位と、反証に挙げた単位が範囲である（V04 精読 K の債務）。
+- **Dependencies:** 第 1 行、第 17 行、WW-X-1218。〈第 n 行〉は WW-TX-0004 の〈査読に問うこと〉の行で、[取引記録](transactions/WW-TX-0004/WW_TX_0004_TRANSACTION_RECORD.md) の第 6 節にある。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING.md) I（WW-C-1224）。
+- **Current authority:** WW-TX-0004 の巻末で凍結した版（v1）。
+
+### WW-C-1225.v1
+
+- **Proposition:** 本文を語り手一人の日記だけでできているとみる読みは、語り手でない声の区間と合わない。第十章の思い出話も、語り手の日記の一部としては置きにくい。
+- **Scope class and boundary:** FORM。第四巻（読みの分類は VOLUME、INFERENCE）。
+- **Units drawn on:** WW-U-1207、WW-U-1210。
+- **Corpus and knowledge boundary:** V04 の本文と画像。第一巻から第三巻の本文と台帳は、挙げた所在と行に限る。
+- **Warrant class:** INFERENCE。
+- **Confidence and reason:** 高い。
+- **Support:** 第二章のユーリィ、第七章の門番、第九章のほうきの区間（これだけで結論は保たれる）。第十章の思い出話〔V04 s030.b0191〕は補助の材料
+- **Counterevidence:** 編者の枠や再構成の読みは排除されない。思い出話を記憶の戻った後のアムネシアの記録が組み込まれたものと読むこともできる（査読 R-04）。日記の題の一致〔V04 s021.b0311〕。第 23 行
+- **Strongest rival:** この行の記録には対抗の欄を別に立てていない。対抗の読みは Counterevidence の欄に含めて書いた（V04 精読 K の債務）。
+- **Discriminator:** この行の記録には決め手の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Selection rule:** この行の記録には選び方の欄を立てていない。支えに挙げた単位と、反証に挙げた単位が範囲である（V04 精読 K の債務）。
+- **Dependencies:** 第 23 行。〈第 n 行〉は WW-TX-0004 の〈査読に問うこと〉の行で、[取引記録](transactions/WW-TX-0004/WW_TX_0004_TRANSACTION_RECORD.md) の第 6 節にある。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING.md) I（WW-C-1225）。
+- **Current authority:** WW-TX-0004 の巻末で凍結した版（v1）。
+
+### WW-C-1226.v1
+
+- **Proposition:** 第十章の結びは、冒頭の景色の〈私たち〉を消した同じ景色の後に〈私達〉が別々の旅路を進む一文を置き、第一巻の巻末の章の結びと型が合う。
+- **Scope class and boundary:** FORM。第四巻（読みの分類は CROSS_UNIT と既刊との比較、FORMAL_RHYME）。
+- **Units drawn on:** WW-U-1210。比較の相手は第一巻の巻末の章 WW-U-0314。
+- **Corpus and knowledge boundary:** V04 の本文と画像。第一巻から第三巻の本文と台帳は、挙げた所在と行に限る。
+- **Warrant class:** OBSERVATION、INFERENCE。
+- **Confidence and reason:** 巻の中の反復は高い。第一巻との一致は中から高（査読 R-05 を受けて中から上げた）。
+- **Support:** 〔V04 s028.b0004〕〔V04 s032.b0010–0013〕〔V01 s031.b0318〕〔V01 s031.b0331–0341〕。ダッシュの一語の行の一対〔V01 s031.b0304–0305〕〔V04 s030.b0570–0571〕
+- **Counterevidence:** あとがきの言明は比較の後のパラテクストで、根拠にしない。第一章と第十章の語り手の旅路の段は第 12 行
+- **Strongest rival:** この行の記録には対抗の欄を別に立てていない。対抗の読みは Counterevidence の欄に含めて書いた（V04 精読 K の債務）。
+- **Discriminator:** この行の記録には決め手の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Selection rule:** この行の記録には選び方の欄を立てていない。支えに挙げた単位と、反証に挙げた単位が範囲である（V04 精読 K の債務）。
+- **Dependencies:** 第 12 行。〈第 n 行〉は WW-TX-0004 の〈査読に問うこと〉の行で、[取引記録](transactions/WW-TX-0004/WW_TX_0004_TRANSACTION_RECORD.md) の第 6 節にある。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING.md) I（WW-C-1226）。
+- **Current authority:** WW-TX-0004 の巻末で凍結した版（v1）。
+
+### WW-C-1227.v1
+
+- **Proposition:** 各章の語り手の地の文は、行為の完全な記録として扱えない。行為の要所は後の区間で明かされるか、明かされず、事実と異なる報告が二つある。
+- **Scope class and boundary:** SUBJECT。第四巻（読みの分類は VOLUME、OBSERVATION と INFERENCE）。
+- **Units drawn on:** WW-U-1202、WW-U-1204、WW-U-1207、WW-U-1210。
+- **Corpus and knowledge boundary:** V04 の本文と画像。第一巻から第三巻の本文と台帳は、挙げた所在と行に限る。
+- **Warrant class:** OBSERVATION、INFERENCE。
+- **Confidence and reason:** 高い。
+- **Support:** 第二章〔V04 s014.b0120–0154〕、第四章〔V04 s016.b0306〕、第七章〔V04 s021.b0341〕〔V04 s021.b0430〕、第十章の〈すべて〉と〈一つだけ〉〔V04 s030.b0319〕
+- **Counterevidence:** 語りを一律に信頼できないとは言わない（第三章）。四章の語り手を一人として束ねない。第 3、5、8、11 行
+- **Strongest rival:** この行の記録には対抗の欄を別に立てていない。対抗の読みは Counterevidence の欄に含めて書いた（V04 精読 K の債務）。
+- **Discriminator:** この行の記録には決め手の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Selection rule:** この行の記録には選び方の欄を立てていない。支えに挙げた単位と、反証に挙げた単位が範囲である（V04 精読 K の債務）。
+- **Dependencies:** なし。〈第 n 行〉は WW-TX-0004 の〈査読に問うこと〉の行で、[取引記録](transactions/WW-TX-0004/WW_TX_0004_TRANSACTION_RECORD.md) の第 6 節にある。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING.md) I（WW-C-1227）。
+- **Current authority:** WW-TX-0004 の巻末で凍結した版（v1）。
 ## Annex claim index
 
 Claims resting on one unit, WW-C-0301.v1 to WW-C-0388.v1. Five of that range (0346, 0378, 0380, 0387, 0388) are not listed here, because they stand in full in the section above. The label names the topic, not the conclusion; the proposition, its confidence and its rival are in the annex.
@@ -961,10 +1132,30 @@ Claims resting on one unit, WW-C-0301.v1 to WW-C-0388.v1. Five of that range (03
 | WW-C-0912.v1 | WW-U-0912 | 外来者の文字と壁 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) K |
 | WW-C-0913.v1 | WW-U-0913 | 髪の取り違えと怒り | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) K |
 | WW-C-0914.v1 | WW-U-0914 | 本の成立の枠 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) K |
+| WW-C-1201.v1 | WW-U-1201 | 慰めの論理と忘れる当人 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1203.v1 | WW-U-1202 | 二日目の知識の差し控え | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1204.v1 | WW-U-1202 | ユーリィの〈毒〉 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1205.v1 | WW-U-1203 | 修行の勧めと嫌いなもの | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1206.v1 | WW-U-1204 | 口頭の報告と遡りの語りの省略 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1207.v1 | WW-U-1204 | 伝説の読み替えと加害の口実 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1208.v1 | WW-U-1205 | 二つの落ちと評価の語 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1209.v1 | WW-U-1206 | 漁の許しと毒見の誓約 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1210.v1 | WW-U-1206 | 最初の衝突の原因の推測 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1211.v1 | WW-U-1207 | 書かない決意と日記の取り違え | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1212.v1 | WW-U-1207 | 身分の処罰と記録の証拠 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1213.v1 | WW-U-1208 | 狂言と剣の儀式 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1214.v1 | WW-U-1208 | 剣を抜いた証言と言い伝えの権威 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1215.v1 | WW-U-1208 | 日記の置き忘れと翌朝の誤読 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1216.v1 | WW-U-1209 | 疫病から凍結への連鎖 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1217.v1 | WW-U-1209 | 凍結と解凍の連鎖 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1220.v1 | WW-U-1210 | 帰郷から冤罪の解消への連鎖 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| 同（WW-C-1221.v1） | WW-U-1210 | 記憶の保持の願いと語りの存在条件 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
 
 V02 annex claims WW-C-0601.v1 to WW-C-0637.v1: WW-C-0628 and WW-C-0636 are not listed here because they stand in full in the section above.
 
 V03 annex claims WW-C-0901.v1 to WW-C-0914.v1 each rest on one unit; none of them is repeated in full above. The claims of V03 that rest on more than one unit are WW-C-0915.v1 to 0922.v1 in the section above.
+
+V04 annex claims WW-C-1201.v1 to WW-C-1221.v1: WW-C-1202, 1218 and 1219 rest on more than one unit and stand only in the section above. WW-C-1221.v1 stands in the annex for its local part (chapter 10) and in the section above for its extension to chapters 7 to 9. The claims of V04 that rest on more than one unit are WW-C-1202, 1218, 1219, 1221 and 1222 to 1227 in the section above.
 
 ## Forecasts (WW-F)
 
@@ -972,53 +1163,69 @@ Copied unchanged from section J 5 of [V01 精読](readings/WW_MAIN_V01_READING.m
 
 | ID | Question or prediction | Rival | Boundary known to the author | Frozen at | Exposure note | Result |
 |---|---|---|---|---|---|---|
-| WW-F-0301 | 後の巻も、一つの章に一つの土地の短い話を主とし、同じ語り手の一人称で語られる（確信の程度は高）。 | 長い一続きの筋に移る。語り手が替わる章が現れる。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持（例外を添える）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：一部支持（名の段では支持、旅路の段は第十四章により未決）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0302 | 重い結末の話と、笑いの話が、引き続き混ぜて置かれる（高）。判定は、章の結末が閉じているか、調子がどう変わるかを、章ごとに記して行う。 | どちらか一方に傾く。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0303 | 自分を三人称で描く名乗りの型は、散らばって続き、章ごとに違う働きを与えられる（中から高）。 | 第一章と巻末で枠を作ったので、それを区切りとして消える。または、巻の初めと終わりだけに移る。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持（対抗の一部も当たる）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0304 | 章の並びは、引き続き出来事の順とは限らず、旅立ちの前か修行の頃に戻る章がまた現れる（中）。 | 以後は時間の順に進む。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：一部支持（前半）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持（前半と後半）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0305 | 〈旅の途中〉のような続きものが、別の人物で、また置かれる（中から低）。 | この形は第一巻で閉じている。または、同じ三人が戻る。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：この巻に支えなし（外れとはまだ言えない）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持の候補（形の違いを添える）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0306 | サヤが場面に現れ、イレイナと会う（中から高）。渡した帽子〔V01 s009.b0499–0504〕が、その時に言及される（中から低）。 | 約束〔V01 s011.b0030–0033〕は開いたまま保たれる。または、約束によらない偶然の再会になる。第十四章の師との再会が、その前例である。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。〔外部知識の混入の疑い〕 | WW-TX-0002（V02 の終わりまで）：支持（凍結時に〔外部知識の混入の疑い〕。予想の力の証拠に数えない）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：第二巻の判定を保つ（凍結時に〔外部知識の混入の疑い〕）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0307 | フランが再び現れるか、その過去が語られる（中）。師は、次に会う時も、訪ねて来る側になる（低）。 | 師弟の線は第十四章で閉じ、以後は名が出るだけになる。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。〔外部知識の混入の疑い〕 | WW-TX-0002（V02 の終わりまで）：一部支持（凍結時に〔外部知識の混入の疑い〕）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：前半は支持、後半は判定できない（凍結時に〔外部知識の混入の疑い〕）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0308 | 母の過去か、ニケの本の作者の本名が言われる（中）。言われるなら、二つは結びつく（中）。 | 手がかりだけが増え、言われない。または、作者は別の人である。反証になるのは、ニケが母とは別の人として場面に現れることである。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。〔外部知識の混入の疑い〕 | WW-TX-0002（V02 の終わりまで）：起きていない。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：起きていない。対抗〈手がかりだけが増え、言われない〉に沿う。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0309 | 師の会いたい人〔V01 s021.b0012〕は、イレイナの母だった（低から中）。 | この巻に出ていない人である。または、明かされない。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。〔外部知識の混入の疑い〕 | WW-TX-0002（V02 の終わりまで）：起きていない。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：起きていない。関係の材料は増えた。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0310 | 第十一章の、昔の旅の魔女〔V01 s025.b0257–0262〕は、母またはニケと結ばれる（低から中）。 | 瓜二つの他人のまま、二度と触れられない。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。〔外部知識の混入の疑い〕 | WW-TX-0002（V02 の終わりまで）：起きていない。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：起きていない。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0311 | 帰郷は、近い巻では描かれない（中から高）。根拠は、まだ先になりそうだという本人の言葉〔V01 s029.b0391–0392〕と、巻末の向き〔V01 s031.b0337–0339〕である。 | 早い時期に、一時の帰郷が描かれる。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持（この巻まで）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持（この巻まで）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0312 | 第一巻の、順の決まらない章（第二、四、六、十、十一、十二章）は、後の巻でも位置が決まらない（中）。 | 後の巻が、どれかの土地か人に触れ、年数の付いた点に結びつける。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0313 | 旅立ちから第一章までの約二年のことが、回想の章として語られる（低から中）。 | 空いたままにされる。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：起きていない。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：起きていない。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0314 | 一章だけの土地の人々（ニノ、アベル、ミナ、ミラロゼ、二つに分かれた国の人々）は、再び現れない（中）。J 4 のとおり、再登場や名を低く見積もる予想は、この巻の前半で三度外れ、後半では外れなかった。 | その中の誰か、または噂が、後の章に現れる。旅に出ることを口にしたミラロゼ〔V01 s026.b0410〕が、最も余地を残している。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持（この巻まで）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持（対抗の〈噂が現れる〉も一部当たる）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0315 | 手を貸すかどうかの分かれ方は、引き続き一つの方針に収まらない（高）。自分の危険を引き受けて動く章が、また現れる（中）。 | 第十二章は一度きりで、以後は、関わらない側に寄っていく。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持（WW-C-0643）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0316 | 母との三つの約束〔V01 s027.b0084–0098〕が、言葉として引かれるか、試される（中から低）。 | 約束は第十三章の中だけのもので、以後は語られない。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：起きていない。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：起きていない。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0317 | 別れが辛いから留まらない、という第十四章の考え〔V01 s031.b0055–0057〕〔V01 s031.b0291–0299〕が、後の章の別れでも言葉になる（中）。 | 師が相手だった時に限られ、ほかの別れでは言われない。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0318 | 魔法の統括協会〔V01 s011.b0015〕が、名だけでなく、人か出来事として現れる（中）。病や死に対する魔法の限界が、はっきり述べられる（低から中）。 | 一度だけの名のまま残る。第十章の沈黙が、限界の唯一の示唆のまま残る。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：一部支持（前半）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：前半は支持、後半は起きていない。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0319 | いつ、誰に向けて語っているのかは、明かされない（中）。 | 本か、手紙か、人に聞かせる話であることが示される。ニケの本と巻の形の近さ〔V01 s027.b0009〕が、その余地を残す。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持（対抗の一部も当たる）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0320 | 自分の偽りや、人の容貌への評価を、語り手が後から大きく省みることはない（中）。 | それを問う相手か場面が置かれる。第八章の、見た目で態度を変えたという自覚〔V01 s018.b0100〕が、その芽になる。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持（第十三章を注意すべき近い例とする）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0601 | サヤが再び場面に現れ、第八章のネックレスか小指の約束が言及される（中）〔外部知識の混入の疑い〕　外れる条件：第五巻の終わりまでに、サヤが場面に現れないか、現れてもネックレスと小指の約束のどちらにも触れられない | 約束は待つ言葉のまま開いておかれ、ネックレスは二度と言われない（S_RECUR の対抗と同じ） | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：この巻では外れていない（サヤは現れ、ネックレスの語は出る。境界は第五巻）。第二巻第八章のネックレスの言及としての支持は WW-X-0991 と旅路の段に依存するので、閉じる案は査読の第二の追補の後に取り下げた。凍結時に〔外部知識の混入の疑い〕があり、予想の力の証拠に数えない。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
+| WW-F-0301 | 後の巻も、一つの章に一つの土地の短い話を主とし、同じ語り手の一人称で語られる（確信の程度は高）。 | 長い一続きの筋に移る。語り手が替わる章が現れる。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持（例外を添える）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：一部支持（名の段では支持、旅路の段は第十四章により未決）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：一部支持（対抗の一部も当たる）。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0302 | 重い結末の話と、笑いの話が、引き続き混ぜて置かれる（高）。判定は、章の結末が閉じているか、調子がどう変わるかを、章ごとに記して行う。 | どちらか一方に傾く。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：支持。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0303 | 自分を三人称で描く名乗りの型は、散らばって続き、章ごとに違う働きを与えられる（中から高）。 | 第一章と巻末で枠を作ったので、それを区切りとして消える。または、巻の初めと終わりだけに移る。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持（対抗の一部も当たる）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：支持（働きが章ごとに違う）。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0304 | 章の並びは、引き続き出来事の順とは限らず、旅立ちの前か修行の頃に戻る章がまた現れる（中）。 | 以後は時間の順に進む。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：一部支持（前半）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持（前半と後半）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：前半は支持。後半は当たらない。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0305 | 〈旅の途中〉のような続きものが、別の人物で、また置かれる（中から低）。 | この形は第一巻で閉じている。または、同じ三人が戻る。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：この巻に支えなし（外れとはまだ言えない）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持の候補（形の違いを添える）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：支持（〈旅の途中〉と形が違い、章が続く）。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0306 | サヤが場面に現れ、イレイナと会う（中から高）。渡した帽子〔V01 s009.b0499–0504〕が、その時に言及される（中から低）。 | 約束〔V01 s011.b0030–0033〕は開いたまま保たれる。または、約束によらない偶然の再会になる。第十四章の師との再会が、その前例である。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。〔外部知識の混入の疑い〕 | WW-TX-0002（V02 の終わりまで）：支持（凍結時に〔外部知識の混入の疑い〕。予想の力の証拠に数えない）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：第二巻の判定を保つ（凍結時に〔外部知識の混入の疑い〕）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：前半は既刊の判定を保つ。後半は起きていない（凍結時に〔外部知識の混入の疑い〕）。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0307 | フランが再び現れるか、その過去が語られる（中）。師は、次に会う時も、訪ねて来る側になる（低）。 | 師弟の線は第十四章で閉じ、以後は名が出るだけになる。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。〔外部知識の混入の疑い〕 | WW-TX-0002（V02 の終わりまで）：一部支持（凍結時に〔外部知識の混入の疑い〕）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：前半は支持、後半は判定できない（凍結時に〔外部知識の混入の疑い〕）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：起きていない（名指しのない言及だけ）。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0308 | 母の過去か、ニケの本の作者の本名が言われる（中）。言われるなら、二つは結びつく（中）。 | 手がかりだけが増え、言われない。または、作者は別の人である。反証になるのは、ニケが母とは別の人として場面に現れることである。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。〔外部知識の混入の疑い〕 | WW-TX-0002（V02 の終わりまで）：起きていない。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：起きていない。対抗〈手がかりだけが増え、言われない〉に沿う。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：起きていない。0310 には結ばれない手がかりが一つ増えた。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0309 | 師の会いたい人〔V01 s021.b0012〕は、イレイナの母だった（低から中）。 | この巻に出ていない人である。または、明かされない。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。〔外部知識の混入の疑い〕 | WW-TX-0002（V02 の終わりまで）：起きていない。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：起きていない。関係の材料は増えた。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：起きていない。0310 には結ばれない手がかりが一つ増えた。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0310 | 第十一章の、昔の旅の魔女〔V01 s025.b0257–0262〕は、母またはニケと結ばれる（低から中）。 | 瓜二つの他人のまま、二度と触れられない。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。〔外部知識の混入の疑い〕 | WW-TX-0002（V02 の終わりまで）：起きていない。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：起きていない。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：起きていない。0310 には結ばれない手がかりが一つ増えた。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0311 | 帰郷は、近い巻では描かれない（中から高）。根拠は、まだ先になりそうだという本人の言葉〔V01 s029.b0391–0392〕と、巻末の向き〔V01 s031.b0337–0339〕である。 | 早い時期に、一時の帰郷が描かれる。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持（この巻まで）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持（この巻まで）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：支持（この巻まで）。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0312 | 第一巻の、順の決まらない章（第二、四、六、十、十一、十二章）は、後の巻でも位置が決まらない（中）。 | 後の巻が、どれかの土地か人に触れ、年数の付いた点に結びつける。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：支持。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0313 | 旅立ちから第一章までの約二年のことが、回想の章として語られる（低から中）。 | 空いたままにされる。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：起きていない。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：起きていない。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：起きていない。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0314 | 一章だけの土地の人々（ニノ、アベル、ミナ、ミラロゼ、二つに分かれた国の人々）は、再び現れない（中）。J 4 のとおり、再登場や名を低く見積もる予想は、この巻の前半で三度外れ、後半では外れなかった。 | その中の誰か、または噂が、後の章に現れる。旅に出ることを口にしたミラロゼ〔V01 s026.b0410〕が、最も余地を残している。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持（この巻まで）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持（対抗の〈噂が現れる〉も一部当たる）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：支持（この巻まで）。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0315 | 手を貸すかどうかの分かれ方は、引き続き一つの方針に収まらない（高）。自分の危険を引き受けて動く章が、また現れる（中）。 | 第十二章は一度きりで、以後は、関わらない側に寄っていく。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持（WW-C-0643）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：支持。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0316 | 母との三つの約束〔V01 s027.b0084–0098〕が、言葉として引かれるか、試される（中から低）。 | 約束は第十三章の中だけのもので、以後は語られない。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：起きていない。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：起きていない。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：起きていない。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0317 | 別れが辛いから留まらない、という第十四章の考え〔V01 s031.b0055–0057〕〔V01 s031.b0291–0299〕が、後の章の別れでも言葉になる（中）。 | 師が相手だった時に限られ、ほかの別れでは言われない。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：この巻では言葉にならない（近い情動はある）。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0318 | 魔法の統括協会〔V01 s011.b0015〕が、名だけでなく、人か出来事として現れる（中）。病や死に対する魔法の限界が、はっきり述べられる（低から中）。 | 一度だけの名のまま残る。第十章の沈黙が、限界の唯一の示唆のまま残る。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：一部支持（前半）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：前半は支持、後半は起きていない。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：前半は起きていない。後半は限界の例が一つ（はっきり述べられるとまでは言えない）。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0319 | いつ、誰に向けて語っているのかは、明かされない（中）。 | 本か、手紙か、人に聞かせる話であることが示される。ニケの本と巻の形の近さ〔V01 s027.b0009〕が、その余地を残す。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持（対抗の一部も当たる）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：支持（対抗に近い材料が増えた。WW-C-1225）。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0320 | 自分の偽りや、人の容貌への評価を、語り手が後から大きく省みることはない（中）。 | それを問う相手か場面が置かれる。第八章の、見た目で態度を変えたという自覚〔V01 s018.b0100〕が、その芽になる。 | WW-MAIN-V01 の終わり（s035） | WW-TX-0001、2026-12-13 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0002（V02 の終わりまで）：支持（第十三章を注意すべき近い例とする）。経路は [V02 精読](readings/WW_MAIN_V02_READING.md) J。判定は閉じない。WW-TX-0003（V03 の終わりまで）：支持。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：支持。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0601 | サヤが再び場面に現れ、第八章のネックレスか小指の約束が言及される（中）〔外部知識の混入の疑い〕　外れる条件：第五巻の終わりまでに、サヤが場面に現れないか、現れてもネックレスと小指の約束のどちらにも触れられない | 約束は待つ言葉のまま開いておかれ、ネックレスは二度と言われない（S_RECUR の対抗と同じ） | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：この巻では外れていない（サヤは現れ、ネックレスの語は出る。境界は第五巻）。第二巻第八章のネックレスの言及としての支持は WW-X-0991 と旅路の段に依存するので、閉じる案は査読の第二の追補の後に取り下げた。凍結時に〔外部知識の混入の疑い〕があり、予想の力の証拠に数えない。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：この巻では外れていない（境界は第五巻）。凍結時に〔外部知識の混入の疑い〕。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
 | WW-F-0602 | 魔法統括協会が、サヤの出ない場面で人か依頼として現れる（中）　外れる条件：第五巻の終わりまでに、協会がサヤの出ない場面で一度も名指されない | 協会は第八章のサヤのための設定で終わる | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：支持。閉じる案。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。J 節の案により判定を閉じる |
-| WW-F-0603 | フランとの次の再会か、〈フランの冒険譚〉の話を師に告げる場面が語られる（中から低）　外れる条件：第五巻の終わりまでに、フランとの再会も、本のことを師に告げる場面も語られない | 師は出るが本には触れない（S_RECUR の対抗）。または第十章の予感だけで閉じる | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：起きていない（境界は第五巻）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0604 | 一つの章に一つの土地の作りと〈私〉の語りが続く（高）。プロローグとエピローグの枠も再び使われる（中）　外れる条件：第三巻で、一つの章が複数の土地にまたがる長い筋が主になるか、〈私〉でない語りが章の主になる（前半）。第五巻の終わりまでにプロローグとエピローグの対の枠が一度も使われない（後半） | 長い一続きの筋に移る。枠はこの巻だけの試み | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：前半：支持（〈私〉の語りを語りの形、つまり一人称の語りと読む場合。語り手の同一と読めば第十二章で外れる）。境界は第三巻なので、この読み方を明記して閉じる案。後半：起きていない（境界は第五巻）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。J 節の案により前半の判定を閉じ、後半は閉じない |
-| WW-F-0605 | 名のない章が続き、語り手の同定を章ごとに問う必要が残る（中から高）。名のない章の語り手がイレイナと別人だと分かる章は出ない（中）　外れる条件：第五巻の終わりまでに、すべての章の本文に語り手の名が出るようになる（前半）。名のない章の語り手がイレイナと別人だと本文で分かる章が出る（後半） | 各章に名が出るようになる。または別人の語り手の章が現れる（S_RECUR の対抗は第四章か第二章の型） | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：前半：支持（境界は第五巻なので閉じない）。後半：この巻では外れていない（第三の場合を添える。境界は第五巻）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0606 | この巻の一章だけの人物（エリーゼ、エイヘミア、ショコラ、ロザミア、ルシエ、アナほか）は再び現れない（中から低）　外れる条件：第五巻の終わりまでに、括弧の中の人物の一人でも、名で再び場面に現れる | 少なくとも一人は再び現れる（S_RECUR の予想） | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：この巻では支持（境界は第五巻）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0607 | 語り手が知っていることを言わずに去り、その結果が後の章で問われる章が出る（低から中）　外れる条件：第五巻の終わりまでに、語り手が言わずに去った事柄の結果が、後の章で問われる場面が一度も出ない | 黙って去ることは章の中だけで閉じる | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：起きていない（境界は第五巻）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
+| WW-F-0603 | フランとの次の再会か、〈フランの冒険譚〉の話を師に告げる場面が語られる（中から低）　外れる条件：第五巻の終わりまでに、フランとの再会も、本のことを師に告げる場面も語られない | 師は出るが本には触れない（S_RECUR の対抗）。または第十章の予感だけで閉じる | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：起きていない（境界は第五巻）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：起きていない（境界は第五巻）。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0604 | 一つの章に一つの土地の作りと〈私〉の語りが続く（高）。プロローグとエピローグの枠も再び使われる（中）　外れる条件：第三巻で、一つの章が複数の土地にまたがる長い筋が主になるか、〈私〉でない語りが章の主になる（前半）。第五巻の終わりまでにプロローグとエピローグの対の枠が一度も使われない（後半） | 長い一続きの筋に移る。枠はこの巻だけの試み | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：前半：支持（〈私〉の語りを語りの形、つまり一人称の語りと読む場合。語り手の同一と読めば第十二章で外れる）。境界は第三巻なので、この読み方を明記して閉じる案。後半：起きていない（境界は第五巻）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。J 節の案により前半の判定を閉じ、後半は閉じない。WW-TX-0004（V04 の終わりまで）：後半：起きていない（境界は第五巻）。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0605 | 名のない章が続き、語り手の同定を章ごとに問う必要が残る（中から高）。名のない章の語り手がイレイナと別人だと分かる章は出ない（中）　外れる条件：第五巻の終わりまでに、すべての章の本文に語り手の名が出るようになる（前半）。名のない章の語り手がイレイナと別人だと本文で分かる章が出る（後半） | 各章に名が出るようになる。または別人の語り手の章が現れる（S_RECUR の対抗は第四章か第二章の型） | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：前半：支持（境界は第五巻なので閉じない）。後半：この巻では外れていない（第三の場合を添える。境界は第五巻）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：前半は支持、後半は外れていない。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0606 | この巻の一章だけの人物（エリーゼ、エイヘミア、ショコラ、ロザミア、ルシエ、アナほか）は再び現れない（中から低）　外れる条件：第五巻の終わりまでに、括弧の中の人物の一人でも、名で再び場面に現れる | 少なくとも一人は再び現れる（S_RECUR の予想） | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：この巻では支持（境界は第五巻）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：支持（境界は第五巻）。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0607 | 語り手が知っていることを言わずに去り、その結果が後の章で問われる章が出る（低から中）　外れる条件：第五巻の終わりまでに、語り手が言わずに去った事柄の結果が、後の章で問われる場面が一度も出ない | 黙って去ることは章の中だけで閉じる | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：起きていない（境界は第五巻）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：起きていない。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
 | WW-F-0608 | 地の文が読み手を誤らせる章がまた出て、名のある章でも起こる（中）　外れる条件：第五巻の終わりまでに、地の文が読み手を誤らせ後で開示する章が出ないか、出ても名のない章だけである | 地の文の誤導は名のない章の一例（第二章）にとどまる | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：支持。条件を満たすので閉じる案。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。J 節の案により判定を閉じる |
-| WW-F-0609 | 去った国に意図して戻る章が出る（低から中）　外れる条件：第五巻の終わりまでに、去った国に自分の意図で戻る章が出ない（頼まれた戻りと偶然の戻りは数えない） | 戻りは偶然か、頼まれた場合に限られる | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：起きていない（境界は第五巻）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0610 | 母のことが服の一言より多く語られる（低から中）〔外部知識の混入の疑い〕　外れる条件：第五巻の終わりまでに、母についての言及が一文の短い言及の域を出ない | 短い言及が続くだけ | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：この巻では起きていない（境界は第五巻）。親についての材料は増えた。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0611 | 猫を拒む体質がもう一度使われる（低から中）　外れる条件：第五巻の終わりまでに、猫を拒む体質が本文で再び言われない | 第十四章の仕掛けとしてだけ残る | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：外れる条件には当たらない（本文で再び言われた）。〈使われる〉の側の支持は WW-X-0963 に依存するので、閉じる案は取り下げた。この巻では外れていない（境界は第五巻）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
+| WW-F-0609 | 去った国に意図して戻る章が出る（低から中）　外れる条件：第五巻の終わりまでに、去った国に自分の意図で戻る章が出ない（頼まれた戻りと偶然の戻りは数えない） | 戻りは偶然か、頼まれた場合に限られる | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：起きていない（境界は第五巻）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：起きていない。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0610 | 母のことが服の一言より多く語られる（低から中）〔外部知識の混入の疑い〕　外れる条件：第五巻の終わりまでに、母についての言及が一文の短い言及の域を出ない | 短い言及が続くだけ | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：この巻では起きていない（境界は第五巻）。親についての材料は増えた。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：起きていない。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0611 | 猫を拒む体質がもう一度使われる（低から中）　外れる条件：第五巻の終わりまでに、猫を拒む体質が本文で再び言われない | 第十四章の仕掛けとしてだけ残る | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：外れる条件には当たらない（本文で再び言われた）。〈使われる〉の側の支持は WW-X-0963 に依存するので、閉じる案は取り下げた。この巻では外れていない（境界は第五巻）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：起きていない（境界は第五巻）。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
 | WW-F-0612 | 巻の結びは〈私なのでした〉の同じ閉じ方を続ける（中）　外れる条件：第三巻の結びの一行が〈私なのでした〉で閉じない | 二巻だけの型で変わる | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：外れ。境界は第三巻なので閉じる案。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。J 節の案により判定を閉じる |
-| WW-F-0613 | 対立する二つの集団の間に立つ型が続き、結末は一つの型に収まらない（中）　外れる条件：第五巻の終わりまでに、対立する二つの集団の間に立つ章が一つもないか、あっても結末がすべて同じ型になる | この巻に偶然多く集まっただけで、後の巻では少ない | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：この巻では支持（境界は第五巻なので閉じない）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない |
-| WW-F-0901 | 黒丸の区切りが後の巻でも使われ、黒丸の後は常にイレイナの一人称でない（中）　外れる条件：第五巻の終わりまでに黒丸が一度も使われないか、黒丸の後にイレイナの一人称の区間が来る | 第三巻だけの表記で、使われないか、例外が出る | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
-| WW-F-0902 | サヤとイレイナが同じ場面に立ち、ネックレスか協会が話に出る（中）〔外部知識の混入の疑い〕　外れる条件：第五巻の終わりまでに、サヤとイレイナが同じ場面に立たないか、立ってもネックレスと協会のどちらにも触れられない | すれ違いが続く | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
-| WW-F-0903 | シーラが再び場面に現れる（中から低）〔外部知識の混入の疑い〕　外れる条件：第五巻の終わりまでに、シーラが名で場面に現れない | 第十三章とその後日談だけの人物 | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
-| WW-F-0904 | 多くのイレイナの問題が再び本文に出る。短髪の私かほかの〈私〉が再び現れるか、ある出来事が別の〈私〉の版として語り直される（低から中）　外れる条件：第五巻の終わりまでに、別の可能性のイレイナが場面にも言及にも現れない | 第十四章だけの仕掛けで、以後は言及もされない | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
-| WW-F-0905 | 第十二章の壁の発案者、師匠、ニケ、イレイナの母のどれかの関係が、名か明言で本文に結ばれる（低から中）〔外部知識の混入の疑い〕　外れる条件：第五巻の終わりまでに、四者のどの二者も名か明言で結ばれない | 手がかりだけが重ねられ、結ばれない | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
-| WW-F-0906 | エステルが再び場面に現れる（低）　外れる条件：第五巻の終わりまでに、エステルが名で場面に現れない | 第十一章だけの人物 | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
-| WW-F-0907 | 夢の悪魔が三度目に現れる（低）　外れる条件：第五巻の終わりまでに、三日の夢の悪魔が場面に現れない | 第二章と第十四章だけの存在 | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
-| WW-F-0908 | 第十四章で作られた本〈魔女の旅々〉か日記帳の交換が、後の巻の本文で再び言及される（低）　外れる条件：第五巻の終わりまでに、その本も日記帳の交換も本文で言及されない | 第十四章の中だけで閉じる | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
-| WW-F-0909 | 後の巻の巻末の章も、書物や記録をめぐる枠で閉じる（低）　外れる条件：第四巻と第五巻の巻末の章が、どちらも書物や記録の枠で閉じない | 第三巻の閉じ方は一度きり | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
-| WW-F-0910 | 第十一章のＡとＢの世界、あるいはロストルフの二つの過去に、後の巻の本文が触れる（低）　外れる条件：第五巻の終わりまでに、ロストルフかエステルとセレナの過去に本文が触れない | 第十一章と第十四章の一言だけで閉じる | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
+| WW-F-0613 | 対立する二つの集団の間に立つ型が続き、結末は一つの型に収まらない（中）　外れる条件：第五巻の終わりまでに、対立する二つの集団の間に立つ章が一つもないか、あっても結末がすべて同じ型になる | この巻に偶然多く集まっただけで、後の巻では少ない | WW-MAIN-V02 の終わり（s038） | WW-TX-0002、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0003（V03 の終わりまで）：この巻では支持（境界は第五巻なので閉じない）。経路は [V03 精読](readings/WW_MAIN_V03_READING.md) J。判定は閉じない。WW-TX-0004（V04 の終わりまで）：この巻では支持（境界は第五巻）。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0901 | 黒丸の区切りが後の巻でも使われ、黒丸の後は常にイレイナの一人称でない（中）　外れる条件：第五巻の終わりまでに黒丸が一度も使われないか、黒丸の後にイレイナの一人称の区間が来る | 第三巻だけの表記で、使われないか、例外が出る | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0004（V04 の終わりまで）：この巻では支持（境界は第五巻なので閉じない）。第 25 行。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0902 | サヤとイレイナが同じ場面に立ち、ネックレスか協会が話に出る（中）〔外部知識の混入の疑い〕　外れる条件：第五巻の終わりまでに、サヤとイレイナが同じ場面に立たないか、立ってもネックレスと協会のどちらにも触れられない | すれ違いが続く | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0004（V04 の終わりまで）：この巻では外れる条件の側の材料（立っても、どちらにも触れない）。境界は第五巻なので閉じない。凍結時に〔外部知識の混入の疑い〕。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0903 | シーラが再び場面に現れる（中から低）〔外部知識の混入の疑い〕　外れる条件：第五巻の終わりまでに、シーラが名で場面に現れない | 第十三章とその後日談だけの人物 | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0004（V04 の終わりまで）：起きていない。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0904 | 多くのイレイナの問題が再び本文に出る。短髪の私かほかの〈私〉が再び現れるか、ある出来事が別の〈私〉の版として語り直される（低から中）　外れる条件：第五巻の終わりまでに、別の可能性のイレイナが場面にも言及にも現れない | 第十四章だけの仕掛けで、以後は言及もされない | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0004（V04 の終わりまで）：起きていない。対抗の〈以後は言及もされない〉に沿う。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0905 | 第十二章の壁の発案者、師匠、ニケ、イレイナの母のどれかの関係が、名か明言で本文に結ばれる（低から中）〔外部知識の混入の疑い〕　外れる条件：第五巻の終わりまでに、四者のどの二者も名か明言で結ばれない | 手がかりだけが重ねられ、結ばれない | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0004（V04 の終わりまで）：起きていない（〔外部知識の混入の疑い〕）。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0906 | エステルが再び場面に現れる（低）　外れる条件：第五巻の終わりまでに、エステルが名で場面に現れない | 第十一章だけの人物 | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0004（V04 の終わりまで）：起きていない。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0907 | 夢の悪魔が三度目に現れる（低）　外れる条件：第五巻の終わりまでに、三日の夢の悪魔が場面に現れない | 第二章と第十四章だけの存在 | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0004（V04 の終わりまで）：起きていない。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0908 | 第十四章で作られた本〈魔女の旅々〉か日記帳の交換が、後の巻の本文で再び言及される（低）　外れる条件：第五巻の終わりまでに、その本も日記帳の交換も本文で言及されない | 第十四章の中だけで閉じる | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0004（V04 の終わりまで）：判定を保留する（第 23 行。査読は CONFIRM、R-04 の修正を条件に）。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0909 | 後の巻の巻末の章も、書物や記録をめぐる枠で閉じる（低）　外れる条件：第四巻と第五巻の巻末の章が、どちらも書物や記録の枠で閉じない | 第三巻の閉じ方は一度きり | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0004（V04 の終わりまで）：第四巻の分は外れる条件の半分を満たす。境界は第五巻。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-0910 | 第十一章のＡとＢの世界、あるいはロストルフの二つの過去に、後の巻の本文が触れる（低）　外れる条件：第五巻の終わりまでに、ロストルフかエステルとセレナの過去に本文が触れない | 第十一章と第十四章の一言だけで閉じる | WW-MAIN-V03 の終わり（s037） | WW-TX-0003、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | WW-TX-0004（V04 の終わりまで）：起きていない。経路は [V04 精読](readings/WW_MAIN_V04_READING.md) J。判定は閉じない |
+| WW-F-1201 | アムネシアかアヴィリアが、後の巻で名で再び場面に現れるか、約束の手紙が届く（中）　外れる条件：第六巻の終わりまでに、どちらも名で場面に現れず、手紙も届かない | 第十章で閉じ、名だけ回想されるか、約束は別れの形式として回収されない | WW-MAIN-V04 の終わり（s036） | WW-TX-0004、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
+| WW-F-1202 | 語り手が第九章の殺害の真相を知っていることが、本文で語り手の言葉として示される（低）　外れる条件：第六巻の終わりまでに、語り手がルーデラの件に触れる文がない | 語られないまま | WW-MAIN-V04 の終わり（s036） | WW-TX-0004、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
+| WW-F-1203 | アムネシアが第九章の殺害に、本文で触れる（謝罪か告白）（低）　外れる条件：第六巻の終わりまでに、アムネシアがルーデラの件に触れる文がない | 記憶の回復の範囲は書かれず、閉じたまま残る | WW-MAIN-V04 の終わり（s036） | WW-TX-0004、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
+| WW-F-1204 | 黒丸の区切りは続き、黒丸の数は章の中で声の現れた順に付く（中）　外れる条件：第五巻の終わりまでに、黒丸の後にイレイナの一人称が来るか、黒丸二つが章の中で最初の語り手以外の声に付く | 数が人物に固定される例か、三つ以上の黒丸が出る | WW-MAIN-V04 の終わり（s036） | WW-TX-0004、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
+| WW-F-1205 | 語り手の日記〈魔女の旅々〉が再び本文で言及される（中）　外れる条件：第五巻の終わりまでに、語り手の日記の題が本文に出ない | 第七章だけの言及。日記と第三巻の本の関係は放置される | WW-MAIN-V04 の終わり（s036） | WW-TX-0004、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
+| WW-F-1206 | 巻の頭に、同じ巻の後の章の旅の断片を置く構成がまた使われる（低から中）　外れる条件：第五巻の第一章が、同じ巻の後の章の筋の途中の場面でない | 第四巻だけの構成 | WW-MAIN-V04 の終わり（s036） | WW-TX-0004、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
+| WW-F-1207 | ほうきが人の姿になるか、語り手とほうきの会話がまた出る（中）　外れる条件：第五巻の終わりまでに、ほうきが話す場面がない | 第九章と第十章で閉じ、その場の道具にとどまる | WW-MAIN-V04 の終わり（s036） | WW-TX-0004、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
+| WW-F-1208 | ヴィオラが再び名で現れる（低から中）〔外部知識の混入の疑い〕　外れる条件：第五巻の終わりまでに、ヴィオラが名で現れない | 第六章だけの人物 | WW-MAIN-V04 の終わり（s036） | WW-TX-0004、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
+| WW-F-1209 | 信仰の都エストか、その魔法技術（鏡水晶など）が後の巻で言及される（低）　外れる条件：第五巻の終わりまでに、エストの名が出ない | 第十章で閉じる（商売の思いつき〔V04 s030.b0580〕は一行の冗談で終わる） | WW-MAIN-V04 の終わり（s036） | WW-TX-0004、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
+| WW-F-1210 | 名や姿を借りた〈イレイナの似姿〉の場面がまた置かれる（中）　外れる条件：第五巻の終わりまでに、語り手と取り違えられる他人か、語り手の姿をした他人の場面がない | この巻に偶然集まった | WW-MAIN-V04 の終わり（s036） | WW-TX-0004、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
+| WW-F-1211 | 語り手が第五巻の中で、自分の年か魔女歴を数で言う（低）　外れる条件：第五巻の終わりまでに、本人の言葉で年も魔女歴も数で言われない | 第三巻と第四巻だけ | WW-MAIN-V04 の終わり（s036） | WW-TX-0004、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
+| WW-F-1212 | サヤとイレイナの名の段の語り手が、過去の回想でない同じ場面に立つ（中）〔外部知識の混入の疑い〕　外れる条件：第五巻の終わりまでに、サヤとイレイナが、回想でない同じ場面に立たない | すれ違いが続く。サヤの旅は語り手を探す旅ではない | WW-MAIN-V04 の終わり（s036） | WW-TX-0004、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
+| WW-F-1213 | 語り手に似た灰色の髪の昔の魔女の証言が、後の巻でまた一つ加わる（低から中）〔外部知識の混入の疑い〕　外れる条件：第五巻の終わりまでに、語り手に似た昔の魔女の証言がない | 第二章のボスの話（作り事にまみれた依頼の中の話）で止まる | WW-MAIN-V04 の終わり（s036） | WW-TX-0004、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
+| WW-F-1214 | アムネシアのネックレスの贈り主が明かされる（低）　外れる条件：第六巻の終わりまでに、贈り主が本文で名指されない | 刑の小道具と読める余地のまま残る〔V04 s028.b0203〕 | WW-MAIN-V04 の終わり（s036） | WW-TX-0004、2026-12-21 | 後の巻を開く前に凍結した。本当に未接触の予想ではない（方法書第十一節）。 | 未判定 |
 
 WW-F-0601 to 0613 are copied from section J of [V02 精読](readings/WW_MAIN_V02_READING.md), with the falsifying condition and its judgement boundary written after the prediction. The default judgement boundary is the end of V05 unless the condition says otherwise.
 
 WW-F-0901 to 0910 are copied from section J of [V03 精読](readings/WW_MAIN_V03_READING.md), with the falsifying condition written after the prediction; the default judgement boundary is the end of V05 unless the condition says otherwise. The V03 results of WW-F-0301 to 0320 and 0601 to 0613 are written after the earlier text of each Result cell; a cell that says the judgement is closed records the proposal of that section J for a forecast whose condition was decided inside its boundary. The question, the rival and the confidence of every forecast are unchanged.
+
+WW-F-1201 to 1214 are copied from section J of [V04 精読](readings/WW_MAIN_V04_READING.md), with the falsifying condition written after the prediction; the judgement boundary is the one each condition names (the end of V05 or V06). The V04 results of the open forecasts of V01 to V03 are written after the earlier text of each Result cell; the forecasts that section J of V03 proposed to close (WW-F-0602, 0608, 0612 and the first half of 0604) are not judged again. No forecast is closed by V04. The question, the rival and the confidence of every forecast are unchanged.
 
 ## Revisions (WW-R)
 
@@ -1422,6 +1629,206 @@ WW-R-0901 to WW-R-0923 come from the review of WW-MAIN-V03 (WW-TX-0003). WW-R-09
 - **Propagation status:** 読みと別冊に反映し、累積の地図の縁と論証の台帳に写した。
 - **Reviewer and date:** 第三巻の閉じの確認（WW-X-1008 の処分。取引記録の第 6 節）、CONFIRM（名の段、定式の直しが条件）。2026-12-21。
 
+WW-R-1201 to WW-R-1218 come from the review of WW-MAIN-V04 (WW-TX-0004). WW-R-1201 to 1205 add V04 material to accepted rows of earlier volumes (PRESERVE): the earlier rows, their states and their wording are not edited, and no endpoint is closed. WW-R-1206 to 1214 confirm V04 narrator edges at the name tier, and WW-R-1215 to 1218 confirm four edges at the journey tier that place the narrators of chapters 1 and 6 to 10 on one journey within V04 (architecture section 5.2, rule 2). They change no V01 to V03 edge. WW-R-1206 to 1218 stand in full in section I of the [V04 reading](readings/WW_MAIN_V04_READING.md); the review dispositions are in section 6 of the [transaction record](transactions/WW-TX-0004/WW_TX_0004_TRANSACTION_RECORD.md).
+
+### WW-R-1201 — WW-OE-1003（巻は多くの〈私〉の日記の選集か） に第四巻の資料を足す
+
+- **Former version, formulation and boundary:** WW-OE-1003（巻は多くの〈私〉の日記の選集か）は OPEN。第三巻までの材料による。
+- **Transition:** PRESERVE（資料の追記。元の行の状態と文面は変えない）。
+- **Revised formulation:** 第四巻では、イレイナでない声（ユーリィ、三人称、ほうき、アムネシア、アヴィリア）の区間が多く、選集の読みは〈多くの語り手の声の選集〉の形に広がる。第七章の日記の題の一致を資料に足す。
+- **Decisive evidence:** WW-C-1225、〔V04 s021.b0311〕
+- **Competing interpretation disposition:** 依存：第 23 行。昇格と閉じは提案しない。
+- **Affected atlas, persona, study and model routes:** WW-OE-1003（巻は多くの〈私〉の日記の選集か）、精読 I 節〈改訂の案〉。
+- **Propagation status:** 読みに書き、閉じる段でこの記録に写した。元の行は変えていない。
+- **Reviewer and date:** 第四巻の第二段の査読、第 23 行、CONFIRM（R-04 の修正を条件に）。2026-12-21。
+
+### WW-R-1202 — WW-X-0977（魔力のための自己の犠牲） に第四巻の資料を足す
+
+- **Former version, formulation and boundary:** WW-X-0977（魔力のための自己の犠牲）は、第一巻第十二章、第二巻第八章、第三巻第十一章を結ぶ型の縁。
+- **Transition:** PRESERVE（資料の追記。元の行の状態と文面は変えない）。
+- **Revised formulation:** 第九章のルーデラ（国のために自分の人間性を失う）を変奏に、第十章のエリミア（他人を殺して奪う）を反例に足す。
+- **Decisive evidence:** WW-X-1226
+- **Competing interpretation disposition:** 依存：第 24 行。昇格と閉じは提案しない。
+- **Affected atlas, persona, study and model routes:** WW-X-0977（魔力のための自己の犠牲）、精読 I 節〈改訂の案〉。
+- **Propagation status:** 読みに書き、閉じる段でこの記録に写した。元の行は変えていない。
+- **Reviewer and date:** 第四巻の第二段の査読、第 24 行、CONFIRM（THEMATIC_ANALOGY、反例として）。2026-12-21。
+
+### WW-R-1203 — WW-OE-0988（灰色の髪の昔の魔女の連鎖） に第四巻の資料を足す
+
+- **Former version, formulation and boundary:** WW-OE-0988（灰色の髪の昔の魔女の連鎖）は OPEN。
+- **Transition:** PRESERVE（資料の追記。元の行の状態と文面は変えない）。
+- **Revised formulation:** 第二章のボスが若い頃に返り討ちにされた灰色の髪の魔女を、手がかりの一つとして記す。結ばない。
+- **Decisive evidence:** WW-X-1206〔V04 s014.b0159–0163〕
+- **Competing interpretation disposition:** 依存：第 16 行。〔外部知識の混入の疑い〕。昇格と閉じは提案しない。
+- **Affected atlas, persona, study and model routes:** WW-OE-0988（灰色の髪の昔の魔女の連鎖）、精読 I 節〈改訂の案〉。
+- **Propagation status:** 読みに書き、閉じる段でこの記録に写した。元の行は変えていない。
+- **Reviewer and date:** 第四巻の第二段の査読、第 16 行、KEEP_POSSIBLE（低。結ばない）。2026-12-21。
+
+### WW-R-1204 — WW-OE-1000（サヤが語り手を追うか） に第四巻の資料を足す
+
+- **Former version, formulation and boundary:** WW-OE-1000（サヤが語り手を追うか）は OPEN。
+- **Transition:** PRESERVE（資料の追記。元の行の状態と文面は変えない）。
+- **Revised formulation:** 第二章の一年後、サヤは試験監督として旅をし、イレイナとの出会いを語る。旅の目的は書かれない。
+- **Decisive evidence:** 〔V04 s014.b0194–0197〕
+- **Competing interpretation disposition:** 依存：第 15 行。昇格と閉じは提案しない。
+- **Affected atlas, persona, study and model routes:** WW-OE-1000（サヤが語り手を追うか）、精読 I 節〈改訂の案〉。
+- **Propagation status:** 読みに書き、閉じる段でこの記録に写した。元の行は変えていない。
+- **Reviewer and date:** 第四巻の第二段の査読、第 15 行、KEEP_POSSIBLE（WW-X-1205 は中）。2026-12-21。
+
+### WW-R-1205 — 受理済みの性向の縁（同行を断る、金で態度が変わる） に第四巻の資料を足す
+
+- **Former version, formulation and boundary:** 受理済みの性向の縁（同行を断る、金で態度が変わる）は、第三巻までの単位の材料による。
+- **Transition:** PRESERVE（資料の追記。元の行の状態と文面は変えない）。
+- **Revised formulation:** 第七章で同行を自分から申し出〔V04 s021.b0379〕、第九章と第十章でアムネシアに関わる報酬を受けない。反例として記す。同じ第十章で、記憶を保ったことの得と内情を使った商売を考えること〔V04 s030.b0578–0580〕を並べて記し、金の性向の反例は報酬の受け取りに限る（査読 R-08）。
+- **Decisive evidence:** S-RECUR の総合 2.3、2.4、F 節
+- **Competing interpretation disposition:** 依存：第 12 行。昇格と閉じは提案しない。
+- **Affected atlas, persona, study and model routes:** 受理済みの性向の縁（同行を断る、金で態度が変わる）、精読 I 節〈改訂の案〉。
+- **Propagation status:** 読みに書き、閉じる段でこの記録に写した。元の行は変えていない。
+- **Reviewer and date:** 第四巻の第二段の査読、査読 R-08、ACCEPTED。2026-12-21。
+
+### WW-R-1206 — WW-X-1201 を SAME_REFERENT_CONFIRMED（名の段）にする
+
+- **Former version, formulation and boundary:** WW-X-1201（第一章の語り手 WW-SUB-234 と WW-SUB-001）は POSSIBLE_SAME_REFERENT（名の段はとても高い）。確認の案を査読に回した。
+- **Transition:** REVISE。
+- **Revised formulation:** SAME_REFERENT_CONFIRMED。意味は名の段に限る（WW-R-0901）。旅路の段は WW-X-1202（WW-R-1218）で別に持つ。既刊の語り手との旅路の段は UNRESOLVED。
+- **Decisive evidence:** 同行者の呼びかけ「イレイナさんも忘れないでね」〔V04 s011.b0053〕に、語り手が「当然です」〔V04 s011.b0054〕と応じる。呼ばれた者と語り手が同じであることは応答で決まる。照合の相手は第一巻の名乗り「イレイナです」〔V01 s017.b0008〕。この単位に魔女名の語はなく、名だけによる。
+- **Competing interpretation disposition:** 名が記録を通して別人に付く型（第七章、WW-X-1218）。ここでは呼ばれているのは記憶を失う側ではなく語り手の側で、同行者が名を知る経路は語り手の毎朝の名乗り（第八章〔V04 s022.b0040〕）に限られるので、呼びかけは実質的に語り手の自己申告の反映である。退ける。同じ名の別の〈私〉という読みは、名の段の確認を妨げない。
+- **Affected atlas, persona, study and model routes:** D 節 U01〈単位の同定と語り手〉、E 節〈語り手の同定の連鎖〉、別冊 L 節の WW-X-1201、WW-SUB-001 の同定の記録。
+- **Propagation status:** 読みと別冊に反映し、閉じる段で累積の地図の縁と論証の台帳の改訂の記録に写した。
+- **Reviewer and date:** 第四巻の第二段の査読、〈査読に問うこと〉の第 2 行、CONFIRM（名の段）。2026-12-21。
+
+### WW-R-1207 — WW-X-1203 を SAME_REFERENT_CONFIRMED（名の段）にする
+
+- **Former version, formulation and boundary:** WW-X-1203（第二章の白丸の語り手 WW-SUB-236 と WW-SUB-001）は POSSIBLE_SAME_REFERENT（名の段はとても高い）。
+- **Transition:** REVISE。
+- **Revised formulation:** SAME_REFERENT_CONFIRMED。意味は名の段に限る（WW-R-0901）。旅路の段：UNRESOLVED（巻の中でも既刊とも結ばれない）。
+- **Decisive evidence:** 「申し遅れましたが私、イレイナといいます。灰の魔女イレイナです」〔V04 s012.b0190〕。照合の相手は第一巻の名乗り「イレイナです」〔V01 s017.b0008〕と魔女名「灰の魔女です」〔V01 s029.b0018〕。
+- **Competing interpretation disposition:** 名乗ったのが語り手でない者だという読み。名乗りは白丸の区間の地の文の〈私〉の台詞で、同じ章の人形は語り手の姿の物で名乗らない。退ける。
+- **Affected atlas, persona, study and model routes:** D 節 U02〈単位の同定〉、E 節、別冊 L 節の WW-X-1203。
+- **Propagation status:** 読みと別冊に反映し、閉じる段で累積の地図の縁と論証の台帳の改訂の記録に写した。
+- **Reviewer and date:** 第四巻の第二段の査読、第 3 行、CONFIRM。2026-12-21。
+
+### WW-R-1208 — WW-X-1207 を SAME_REFERENT_CONFIRMED（名の段）にする
+
+- **Former version, formulation and boundary:** WW-X-1207（第三章の語り手 WW-SUB-242 と WW-SUB-001）は POSSIBLE_SAME_REFERENT（名の段はとても高い）。
+- **Transition:** REVISE。
+- **Revised formulation:** SAME_REFERENT_CONFIRMED。意味は名の段に限る（WW-R-0901）。旅路の段：第一巻第一章の滞在との縁 WW-X-1208 は POSSIBLE（中から高）のままで、既刊の語り手との旅路の段は UNRESOLVED。
+- **Decisive evidence:** サヤの呼びかけ「イレイナさんは何にします？」〔V04 s015.b0023〕と「イレイナさん、きのこ嫌いなんですか？」〔V04 s015.b0029〕。語り手は注文し、問いに「ええ。大嫌いです」〔V04 s015.b0031〕と応じる。サヤの呼びかけは語り手の名乗りに依らない独立の経路である。照合の相手は第一巻の名乗り「イレイナです」〔V01 s017.b0008〕。この単位に魔女名の語はなく、名だけによる。
+- **Competing interpretation disposition:** サヤが語り手以外の者を呼ぶという読み。席は二人で、店員は名で呼ばれない。退ける。章の位置（サヤを教える日々）は旅路の段の材料で、名の段には足さない。
+- **Affected atlas, persona, study and model routes:** D 節 U03〈単位の同定〉、E 節、別冊 L 節の WW-X-1207。
+- **Propagation status:** 読みと別冊に反映し、閉じる段で累積の地図の縁と論証の台帳の改訂の記録に写した。
+- **Reviewer and date:** 第四巻の第二段の査読、第 4 行、CONFIRM（名の段）。2026-12-21。
+
+### WW-R-1209 — WW-X-1210 を SAME_REFERENT_CONFIRMED（名の段）にする
+
+- **Former version, formulation and boundary:** WW-X-1210（第四章の語り手 WW-SUB-244 と WW-SUB-001）は POSSIBLE_SAME_REFERENT（名の段はとても高い）。
+- **Transition:** REVISE。
+- **Revised formulation:** SAME_REFERENT_CONFIRMED。意味は名の段に限る（WW-R-0901）。旅路の段：第八章の語り手との縁 WW-X-1211 は POSSIBLE（中から高）のまま。
+- **Decisive evidence:** 「どうも。イレイナです。旅の魔女です」〔V04 s016.b0097〕。ブローチ（魔女であること）は名乗りを支えるだけである。照合の相手は第一巻の名乗り「イレイナです」〔V01 s017.b0008〕。この単位に魔女名の語はなく、名だけによる。
+- **Competing interpretation disposition:** 同じ名の別の〈私〉という読み。名の段の確認を妨げない。
+- **Affected atlas, persona, study and model routes:** D 節 U04〈単位の同定〉、E 節、別冊 L 節の WW-X-1210。
+- **Propagation status:** 読みと別冊に反映し、閉じる段で累積の地図の縁と論証の台帳の改訂の記録に写した。
+- **Reviewer and date:** 第四巻の第二段の査読、第 5 行、CONFIRM。2026-12-21。
+
+### WW-R-1210 — WW-X-1214 を SAME_REFERENT_CONFIRMED（名の段）にする
+
+- **Former version, formulation and boundary:** WW-X-1214（第六章の語り手 WW-SUB-258 と WW-SUB-001）は POSSIBLE_SAME_REFERENT（名の段はとても高い）。
+- **Transition:** REVISE。
+- **Revised formulation:** SAME_REFERENT_CONFIRMED。意味は名の段に限る（WW-R-0901）。旅路の段は WW-X-1215（WW-R-1215）で別に持つ。
+- **Decisive evidence:** 牢でヴィオラに名を問われて「あ、イレイナといいます。旅の魔女です」〔V04 s018.b0105〕。照合の相手は第一巻の名乗り「イレイナです」〔V01 s017.b0008〕。この単位に魔女名の語はなく、名だけによる。
+- **Competing interpretation disposition:** 同じ名の別の〈私〉という読み。名の段の確認を妨げない。
+- **Affected atlas, persona, study and model routes:** D 節 U06〈単位の同定〉、E 節、別冊 L 節の WW-X-1214。
+- **Propagation status:** 読みと別冊に反映し、閉じる段で累積の地図の縁と論証の台帳の改訂の記録に写した。
+- **Reviewer and date:** 第四巻の第二段の査読、第 7 行、CONFIRM。2026-12-21。
+
+### WW-R-1211 — WW-X-1216 を SAME_REFERENT_CONFIRMED（名の段）にする
+
+- **Former version, formulation and boundary:** WW-X-1216（第七章の白丸の語り手 WW-SUB-265 と WW-SUB-001）は POSSIBLE_SAME_REFERENT（名の段はとても高い）。
+- **Transition:** REVISE。
+- **Revised formulation:** SAME_REFERENT_CONFIRMED。意味は名の段に限る（WW-R-0901）。旅路の段は WW-X-1215（WW-R-1215）と WW-X-1217（WW-R-1216）で別に持つ。
+- **Decisive evidence:** 国の外で「本当は私こそが灰の魔女イレイナであることを」〔V04 s021.b0354〕明かし、名を問われて「イレイナです」〔V04 s021.b0385〕と名乗る。照合の相手は第一巻の名乗り「イレイナです」〔V01 s017.b0008〕と魔女名「灰の魔女です」〔V01 s029.b0018〕。
+- **Competing interpretation disposition:** 同じ章で〈灰の魔女、イレイナ〉と呼ばれ拘束されたのはアムネシアである（WW-X-1218、NOT_SAME_REFERENT、第 17 行で CONFIRM）。名の一致だけでは決まらないので、決め手は三つが揃うことである。語り手の自己申告〔V04 s021.b0354〕、日記の持ち主として門番の質問に答えること〔V04 s021.b0304〕〔V04 s021.b0311〕、収容所の女性の筆跡が彼女自身の日記と同じに見え、彼女が自分をアムネシアと自覚すること〔V04 s021.b0365〕〔V04 s021.b0366〕。退ける。
+- **Affected atlas, persona, study and model routes:** D 節 U07〈単位の同定〉、E 節、別冊 L 節の WW-X-1216 と WW-X-1218。
+- **Propagation status:** 読みと別冊に反映し、閉じる段で累積の地図の縁と論証の台帳の改訂の記録に写した。
+- **Reviewer and date:** 第四巻の第二段の査読、第 8 行、CONFIRM。2026-12-21。
+
+### WW-R-1212 — WW-X-1219 を SAME_REFERENT_CONFIRMED（名の段）にする
+
+- **Former version, formulation and boundary:** WW-X-1219（第八章の語り手 WW-SUB-272 と WW-SUB-001）は POSSIBLE_SAME_REFERENT（名の段はとても高い）。
+- **Transition:** REVISE。
+- **Revised formulation:** SAME_REFERENT_CONFIRMED。意味は名の段に限る（WW-R-0901）。旅路の段は WW-X-1217（WW-R-1216）で別に持つ。
+- **Decisive evidence:** 朝の名乗り「私は灰の魔女イレイナ。あなたの旅の同行者です」〔V04 s022.b0040〕と、村長への名乗り「灰の魔女イレイナと申します。旅人です」〔V04 s024.b0051〕。照合の相手は第一巻の名乗り「イレイナです」〔V01 s017.b0008〕と魔女名「灰の魔女です」〔V01 s029.b0018〕。
+- **Competing interpretation disposition:** 同じ名の別の〈私〉という読み。名の段の確認を妨げない。
+- **Affected atlas, persona, study and model routes:** D 節 U08〈単位の同定〉、E 節、別冊 L 節の WW-X-1219。
+- **Propagation status:** 読みと別冊に反映し、閉じる段で累積の地図の縁と論証の台帳の改訂の記録に写した。
+- **Reviewer and date:** 第四巻の第二段の査読、第 9 行、CONFIRM。2026-12-21。
+
+### WW-R-1213 — WW-X-1220 を SAME_REFERENT_CONFIRMED（名の段）にする
+
+- **Former version, formulation and boundary:** WW-X-1220（第九章の語り手 WW-SUB-277 と WW-SUB-001）は POSSIBLE_SAME_REFERENT（名の段はとても高い、呼びかけによる）。
+- **Transition:** REVISE。
+- **Revised formulation:** SAME_REFERENT_CONFIRMED。意味は名の段に限る（WW-R-0901）。旅路の段は WW-X-1217（WW-R-1216）と WW-X-1224（WW-R-1217）で別に持つ。
+- **Decisive evidence:** アムネシアの呼びかけ「イレイナさん……！」〔V04 s025.b0213〕と、ほうきの区間の「イレイナ様より十分すぎる程度に距離をとった」〔V04 s025.b0255〕。章頭の「そう、私です。」〔V04 s025.b0015〕が、星のブローチの魔女の描写を語り手自身に結ぶ。照合の相手は第一巻の名乗り「イレイナです」〔V01 s017.b0008〕。この単位に魔女名の語はなく、名だけによる。
+- **Competing interpretation disposition:** 呼ぶ二者は独立ではない（どちらも同行の内側）。しかし語り手が呼びかけに応じて行動する（アムネシアを逃がす）ので、呼ばれた者が語り手であることは決まる。同じ名の別の〈私〉という読みは、名の段の確認を妨げない。
+- **Affected atlas, persona, study and model routes:** D 節 U09〈単位の同定〉、E 節、別冊 L 節の WW-X-1220。
+- **Propagation status:** 読みと別冊に反映し、閉じる段で累積の地図の縁と論証の台帳の改訂の記録に写した。
+- **Reviewer and date:** 第四巻の第二段の査読、第 10 行、CONFIRM（名の段）。2026-12-21。
+
+### WW-R-1214 — WW-X-1223 を SAME_REFERENT_CONFIRMED（名の段）にする
+
+- **Former version, formulation and boundary:** WW-X-1223（第十章の語り手 WW-SUB-282 と WW-SUB-001）は POSSIBLE_SAME_REFERENT（名の段はとても高い、自己の名乗りによる）。
+- **Transition:** REVISE。
+- **Revised formulation:** SAME_REFERENT_CONFIRMED。意味は名の段に限る（WW-R-0901）。旅路の段は WW-X-1217（WW-R-1216）と WW-X-1224（WW-R-1217）で別に持つ。
+- **Decisive evidence:** 議会での名乗り「灰の魔女イレイナです。魔女です」〔V04 s028.b0087〕。照合の相手は第一巻の名乗り「イレイナです」〔V01 s017.b0008〕と魔女名「灰の魔女です」〔V01 s029.b0018〕。年（「十八ですが」〔V04 s028.b0093〕）と第三巻第十一章の申告（「今年で十八歳です」〔V03 s025.b0111〕）の一致は、矛盾がないことを示すだけで、同一性を足さない。
+- **Competing interpretation disposition:** 同じ名の別の〈私〉という読み。名の段の確認を妨げない。
+- **Affected atlas, persona, study and model routes:** D 節 U10〈単位の同定〉、E 節〈既刊との縁〉、別冊 L 節の WW-X-1223。
+- **Propagation status:** 読みと別冊に反映し、閉じる段で累積の地図の縁と論証の台帳の改訂の記録に写した。
+- **Reviewer and date:** 第四巻の第二段の査読、第 11 行、CONFIRM（年は矛盾のなさを示すだけ）。2026-12-21。
+
+### WW-R-1215 — WW-X-1215 を SAME_REFERENT_CONFIRMED（旅路の段）にする
+
+- **Former version, formulation and boundary:** WW-X-1215（第六章の語り手 WW-SUB-258 と第七章の語り手 WW-SUB-265）は POSSIBLE_SAME_REFERENT（高い）。
+- **Transition:** REVISE。
+- **Revised formulation:** SAME_REFERENT_CONFIRMED。旅路の段の縁で、二つの章の語り手は同じ旅の一人である。第六章が第七章の直前であることまでは言わない（〈ここ最近〉、WW-T-1206）。
+- **Decisive evidence:** 第六章の語り手は、自分の居る国を「この国はですね、水没街区と呼ばれる場所なんですよー」〔V04 s018.b0111〕と教えられ、「水没街区、ですか……。聞いたことありませんね」〔V04 s018.b0113〕と応じる。第七章の語り手は、門番に最近最後に訪れた国を問われ、「もちろん私のことですので答えられます」〔V04 s021.b0304〕と言って「水没街区です」〔V04 s021.b0304〕と答え、門番は日記と照らして「正解だ」〔V04 s021.b0305〕と言う。語り手自身の記憶と日記の記録の二つが、第六章の旅を第七章の語り手のものとする。
+- **Competing interpretation disposition:** 同じ名の別の魔女が同じ所を訪れたという読み。名の段の一致と記憶の一致の両方を偶然とする必要があり、本文に支えがない。退ける。
+- **Affected atlas, persona, study and model routes:** D 節 U06 と U07〈単位の同定〉、E 節〈語り手の同定の連鎖〉、F 節の冒頭の (2) の種類の文、別冊 L 節の WW-X-1215。
+- **Propagation status:** 読みと別冊に反映し、閉じる段で累積の地図の縁と論証の台帳の改訂の記録に写した。
+- **Reviewer and date:** 第四巻の第二段の査読、第 12 行、CONFIRM（候補の POSSIBLE、高いより強い判断。査読 R-13）。2026-12-21。
+
+### WW-R-1216 — WW-X-1217 を SAME_REFERENT_CONFIRMED（旅路の段）にする
+
+- **Former version, formulation and boundary:** WW-X-1217（第七章の語り手 WW-SUB-265 と、第八章 WW-SUB-272、第九章 WW-SUB-277、第十章 WW-SUB-282 の語り手）は POSSIBLE_SAME_REFERENT（高い）。
+- **Transition:** REVISE。
+- **Revised formulation:** SAME_REFERENT_CONFIRMED。第七章から第十章の語り手は同じ旅の一人である。第八章と第九章の前後は WW-T-1209（中）のまま。
+- **Decisive evidence:** 第七章の語り手がアムネシアに「いいですか？　あなたのこれからの旅路に同行しても」〔V04 s021.b0379〕と申し出る。第八章の語り手は「彼女と行動を共にしてかれこれ一週間になりますが」〔V04 s022.b0045〕と書き、第九章の語り手は「行動を共にして一週間そこそこになりますが」〔V04 s025.b0019〕と書く。同行者は同じ WW-SUB-235 で、目的地も同じエストである。第十章の語り手の側では、エストの門の魔法使いが語り手に「アムネシアの同行者ということでよろしいか」〔V04 s028.b0055〕と問う。同じ同行者を連れて目的地に着いたのが第十章の語り手であることを、第十章の語り手の地の文の中の場面が示す。第十章で記憶の戻ったアムネシアは「イレイナさんに、会ったことを。」〔V04 s030.b0402〕思い出すが、これはアムネシアの区間の文で、名による支えにとどまる。第九章と第十章の直接の結び目は WW-R-1217。
+- **Competing interpretation disposition:** 章の間で別の旅人が同行者を引き継いだという読み。語り手は毎朝、自分を同行者として名乗り直し〔V04 s022.b0040〕、日数と目的地が切れずに続き、引き継ぎの兆しはない。退ける。
+- **Affected atlas, persona, study and model routes:** D 節 U07〜U10〈単位の同定〉、E 節、F 節の (2) の種類の文、別冊 L 節の WW-X-1217。
+- **Propagation status:** 読みと別冊に反映し、閉じる段で累積の地図の縁と論証の台帳の改訂の記録に写した。
+- **Reviewer and date:** 第四巻の第二段の査読、第 12 行、CONFIRM（査読 R-13）。2026-12-21。
+
+### WW-R-1217 — WW-X-1224 を SAME_REFERENT_CONFIRMED（旅路の段）にする
+
+- **Former version, formulation and boundary:** WW-X-1224（第九章の語り手 WW-SUB-277 と第十章の語り手 WW-SUB-282）は POSSIBLE_SAME_REFERENT（高い）。
+- **Transition:** REVISE。
+- **Revised formulation:** SAME_REFERENT_CONFIRMED。第十章の語り手は、第九章の凍結を自分の経験として持つ。
+- **Decisive evidence:** 第九章の語り手は「何なら私も氷漬けになっていたんですけど。」〔V04 s027.b0061〕と書く。第十章の語り手はほうきに「私が凍っていた間に何があったか、教えてもらえますか」〔V04 s030.b0104〕と尋ね、議会場で使う解けない氷を「街を覆っていたものを真似て作り出した代物でした。」〔V04 s030.b0460〕と書く。
+- **Competing interpretation disposition:** 同じ街で凍った別の旅人が第十章の語り手だという読み。同行者、ほうき、目的地が同じで、本文に支えがない。退ける。
+- **Affected atlas, persona, study and model routes:** D 節 U09 と U10〈単位の同定〉、E 節、F 節〈変わったことと原因〉、別冊 L 節の WW-X-1224。
+- **Propagation status:** 読みと別冊に反映し、閉じる段で累積の地図の縁と論証の台帳の改訂の記録に写した。
+- **Reviewer and date:** 第四巻の第二段の査読、第 12 行、CONFIRM（査読 R-13）。2026-12-21。
+
+### WW-R-1218 — WW-X-1202 を SAME_REFERENT_CONFIRMED（旅路の段）にする
+
+- **Former version, formulation and boundary:** WW-X-1202（第一章の語り手 WW-SUB-234 と第七章〜第十章の語り手 WW-SUB-265、272、277、282）は POSSIBLE_SAME_REFERENT（高い）。
+- **Transition:** REVISE。
+- **Revised formulation:** SAME_REFERENT_CONFIRMED。第一章の語り手は第七章〜第十章と同じ旅の一人で、第一章の場面は第七章の出会いと第十章の記憶の回復の間にある。第一章と第八章、第九章の前後は確定しない（WW-T-1201 の未決の部分）。季節の緊張（WW-OE-1203）は時の位置の問いで、同一性を揺るがさない。
+- **Decisive evidence:** 第一章の同行者は「彼女の名前は、アムネシア。」〔V04 s011.b0046〕で、白いローブ、白く短い髪とカチューシャ〔V04 s011.b0047–0048〕、記憶を失う呪い〔V04 s011.b0050〕を持ち、語り手を「イレイナさんも忘れないでね」〔V04 s011.b0053〕と名で呼ぶ。第七章で同行者が語り手を名で呼ぶのは、真相を明かした後の「よろしくね、イレイナさん」〔V04 s021.b0386〕からである。第十章で呪いは断頭台で解かれ（「呪いを解くのです」〔V04 s028.b0207〕）、記憶の戻ったアムネシアは「イレイナさんに、会ったことを。」〔V04 s030.b0402〕思い出す。
+- **Competing interpretation disposition:** 第一章は別の二人の場面だという読み。同行者の名、外見、呪いがすべて第七章以下の人物と合い、本文に別の組の兆しがない。第一章の場面が第七章より前だという読み。同行者が語り手を名で呼ぶことは第七章の解決の後でしか起こらないので退ける。第十章の後だという読み。呪いが第一章でまだ続いているので退ける。
+- **Affected atlas, persona, study and model routes:** D 節 U01〈単位の同定〉、C 節〈単位の間の関係〉、E 節〈単位の並びと枠〉〈語り手の同定の連鎖〉、F 節の (2) の種類の文、別冊 L 節の WW-X-1202。
+- **Propagation status:** 読みと別冊に反映し、閉じる段で累積の地図の縁と論証の台帳の改訂の記録に写した。
+- **Reviewer and date:** 第四巻の第二段の査読、第 12 行、CONFIRM（査読 R-13。確定の範囲は同じ旅人の一本の線まで）。2026-12-21。
+
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | WW-EH-001 | 2026-11-07 | Initialized evidence, argument, revision, dispute and forecast schemas | No invented literary thesis, source excerpt or prediction |
@@ -1430,3 +1837,4 @@ WW-R-0901 to WW-R-0923 come from the review of WW-MAIN-V03 (WW-TX-0003). WW-R-09
 | WW-EH-004 | 2026-12-21 | Recorded the claims, forecasts and revisions of WW-MAIN-V02 (WW-TX-0002) | WW-C-0638.v1 to 0653.v1 in full; two annex claims that draw on a second unit repeated in full; 35 index lines for the other annex claims; WW-F-0601 to 0613 frozen; V02 results written in the Result cells of WW-F-0301 to 0320 (none closed); new section Revisions with WW-R-0601 to 0613; no dispute row; a dated state line under the administrative table; schemas and earlier text otherwise unchanged |
 | WW-EH-005 | 2026-12-21 | Recorded the claims, forecasts and revisions of WW-MAIN-V03 (WW-TX-0003) | WW-C-0915.v1 to 0922.v1 in full; 14 index lines for the annex claims WW-C-0901 to 0914; WW-F-0901 to 0910 frozen; V03 results written in the Result cells of WW-F-0301 to 0320 and 0601 to 0613 (5 closed); WW-R-0901 to 0923 (one rule revised, eleven V01 edges kept with exact support, eleven V03 edges confirmed); no dispute row; earlier rows and text unchanged except the Result cells |
 | WW-EH-006 | 2026-12-21 | Treated the reviewer's second closure addendum on the V03 forecast results (WW-TX-0003) | WW-F-0601: closing proposal withdrawn, not falsified in V03, support depends on WW-X-0991 and the journey tier; WW-F-0604: the first half closed as supported with the reading of the first-person narration written out; closed forecasts now 4 (0602, 0608, 0612, first half of 0604); state line updated; not reviewed again; earlier rows and text unchanged |
+| WW-EH-007 | 2026-12-21 | Recorded the claims, forecasts and revisions of WW-MAIN-V04 (WW-TX-0004) | WW-C-1202, 1218, 1219, 1221 and 1222 to 1227 in full (v1); 18 index lines for the annex claims; WW-F-1201 to 1214 frozen; V04 results written in the Result cells of the open forecasts of V01 to V03 (none closed); WW-R-1201 to 1205 (V04 material added to earlier rows, PRESERVE) and WW-R-1206 to 1218 (nine name-tier and four journey-tier edges confirmed); a dated state line under the administrative table; no dispute row; earlier rows and text unchanged except the appended Result cells |

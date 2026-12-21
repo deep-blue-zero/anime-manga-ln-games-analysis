@@ -2,14 +2,14 @@
 title: "Wandering Witch — Story, Disclosure and Recurrence Atlas"
 artifact_id: WW_STORY_ATLAS
 artifact_type: story_disclosure_recurrence_atlas
-version: "1.4"
+version: "1.5"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Cumulative index of local units, rules and open endpoints, with the full sequence constraints and recurrence edges; the local arguments live in the readings and the unit rows in the annexes"
-source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002) and WW-MAIN-V03 (WW-WV-0003) only; main volumes 04–25 and the 2014 Upper and Lower editions unadmitted"
+source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003) and WW-MAIN-V04 (WW-WV-0004) only; main volumes 05–25 and the 2014 Upper and Lower editions unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-21
 ---
@@ -64,6 +64,8 @@ At checkpoint, retrieve the full local arguments behind central cross-unit claim
 
 *State after 2026-12-21 (WW-TX-0003).* The initialized table is still kept as written. WW-AA-001: narrative is admitted for WW-MAIN-V01 to WW-MAIN-V03; V03 adds fourteen local units, one for each numbered chapter. WW-AA-002: in V03 each numbered chapter is one local unit; the three chapters headed 物々語 are separate units joined by edges, and no presumption carries over to later volumes. WW-AA-003: V03 adds WW-T-0901 to 0914 and 108 edges (WW-X-0901 to 1008); its chapter fourteen shows several narrators who all bear the name イレイナ, so a confirmed narrator edge now settles the name tier only (WW-R-0901), and no complete travel order and no rule of wider scope follow. WW-AA-004: unchanged.
 
+*State after 2026-12-21 (WW-TX-0004).* The initialized table is still kept as written. WW-AA-001: narrative is admitted for WW-MAIN-V01 to WW-MAIN-V04; V04 adds ten local units, one for each numbered chapter. WW-AA-002: in V04 each numbered chapter is one local unit; chapter 1 is a fragment of the line with アムネシア whose main part is chapters 7 to 10, and chapters 7 to 10 are separate units joined by edges; no presumption carries over to later volumes. WW-AA-003: V04 adds WW-T-1201 to 1210 and 26 edges (WW-X-1201 to 1226). Each V04 narrator has its own subject identifier; nine edges are confirmed at the name tier and four at the journey tier, which together place the narrators of chapters 1 and 6 to 10 on one journey within V04 (WW-R-1206 to 1218). This settles nothing about the journey tier of earlier volumes (WW-R-0901); no complete travel order and no rule of wider scope follow. WW-AA-004: unchanged.
+
 ## Local unit index
 
 One line per local unit. `Annex` and `Reading` route to the full record and the full argument.
@@ -114,6 +116,16 @@ One line per local unit. `Annex` and `Reading` route to the full record and the 
 | WW-U-0912 | V03 第十二章〈旅人が刻む壁〉 | 壁の国と四つの区間 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) B | [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D WW-U-0912 |
 | WW-U-0913 | V03 第十三章〈切り裂き魔〉 | 髪を切る切り裂き魔とシーラ | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) B | [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D WW-U-0913 |
 | WW-U-0914 | V03 第十四章〈ありとあらゆるありふれた灰の魔女の物語〉 | 多くの私の国と本 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) B | [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D WW-U-0914 |
+| WW-U-1201 | V04 第一章〈忘却の都〉 | 水浸しの廃墟の都と記憶を失う同行者 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) B | [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D WW-U-1201 |
+| WW-U-1202 | V04 第二章〈虚構の魔女〉 | スパイ組織の人形と一年後のサヤ | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) B | [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D WW-U-1202 |
+| WW-U-1203 | V04 第三章〈好き嫌い〉 | サヤに魔法を教える日々と好き嫌い | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) B | [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D WW-U-1203 |
+| WW-U-1204 | V04 第四章〈林檎殺人事件〉 | 森の奥の宿の林檎の事件 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) B | [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D WW-U-1204 |
+| WW-U-1205 | V04 第五章〈とるに足らない物語〉 | 美食家と読書家の二つの小話 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) B | [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D WW-U-1205 |
+| WW-U-1206 | V04 第六章〈水没街区〉 | 水没街区と古都ローリア | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) B | [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D WW-U-1206 |
+| WW-U-1207 | V04 第七章〈忘却紀行のアムネシア〉 | アルベッドの収容所とアムネシアとの出会い | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) B | [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D WW-U-1207 |
+| WW-U-1208 | V04 第八章〈勇者と飛竜と生贄と〉 | 台座の剣の村と飛竜の生贄 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) B | [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D WW-U-1208 |
+| WW-U-1209 | V04 第九章〈街は氷に覆われて〉 | 氷に覆われた国とルーデラの手紙 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) B | [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D WW-U-1209 |
+| WW-U-1210 | V04 第十章〈忘却帰郷のアムネシア〉 | エストの忘却帰郷の刑とアムネシアの帰郷 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) B | [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D WW-U-1210 |
 
 ## Sequence constraints (WW-T)
 
@@ -903,6 +915,128 @@ Rows WW-T-0901 to WW-T-0914 relate units of WW-MAIN-V03, some to units of V01 an
 - **Admitted frontier:** WW-MAIN-V03 の巻末（s037）。
 - **Mode:** PROSPECTIVE_AT_BOUNDARY。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0902。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0914。[V03 精読](readings/WW_MAIN_V03_READING.md) E。
+
+Rows WW-T-1201 to WW-T-1210 relate units of WW-MAIN-V04. Chapter numbers in them are V04 chapters unless another volume is written. The argument is in [V04 精読](readings/WW_MAIN_V04_READING.md) E and in the unit readings of [the local-units part](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md); the annex holds a frozen copy (section L). The V04 records were built from the principal's one-line rows, their later notes and their locators: where a field says that the row has no such field, the full argument is in the route and the gap is an evidence debt of the reading (V04 精読 K). WW-T-1201, 1207, 1208, 1209 and 1210 place chapters on one journey only in the sense of the journey-tier edges WW-X-1202, 1215, 1217 and 1224 (WW-R-1215 to 1218).
+
+### WW-T-1201 — 第一章の場面は、第七章の出会いの後、第十章の記憶の回復の前
+
+- **Events related:** 第一章の場面は、第七章の出会いの後、第十章の記憶の回復の前。
+- **Order of telling:** 語られる単位：WW-U-1201（第一章）、WW-U-1207（第七章）、WW-U-1208（第八章）、WW-U-1209（第九章）、WW-U-1210（第十章）。
+- **Story-time relation and uncertainty:** 第一章の場面は、第七章の出会いの後、第十章の記憶の回復の前。第八章・第九章との前後は未決。追記：第十章で記憶が戻り別れるので、第七章と第十章の間に置くことを S-CHAR、S-NARR、S-RECUR も支える（高い）。〔V04 s011.b0013〕〔V04 s011.b0050〕〔V04 s021.b0379–0389〕〔V04 s030.b0399–0407〕
+- **Supporting evidence:** 〔V04 s011.b0013〕〔V04 s011.b0050〕〔V04 s021.b0379–0389〕〔V04 s030.b0399–0407〕
+- **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
+- **Admitted frontier:** WW-MAIN-V04 の巻末（s036）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1201。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1207。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1208。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1209。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1210。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+
+### WW-T-1202 — 二日目の人形の設置とボスとの面会の前後
+
+- **Events related:** 二日目の人形の設置とボスとの面会の前後。
+- **Order of telling:** 語られる単位：WW-U-1202（第二章）。
+- **Story-time relation and uncertainty:** 二日目の人形の設置とボスとの面会の前後。人形が先と読むのがやや自然（INFERENCE、低から中）（状態：INFERENCE）。〔V04 s012.b0185〕〔V04 s014.b0120–0121〕
+- **Supporting evidence:** 〔V04 s012.b0185〕〔V04 s014.b0120–0121〕
+- **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
+- **Admitted frontier:** WW-MAIN-V04 の巻末（s036）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1202。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+
+### WW-T-1203 — 第三章の場面は第二章の一年後の区間より前（同じサヤを前提に、INFERENCE、高い）
+
+- **Events related:** 第三章の場面は第二章の一年後の区間より前（同じサヤを前提に、INFERENCE、高い）。
+- **Order of telling:** 語られる単位：WW-U-1202（第二章）、WW-U-1203（第三章）。
+- **Story-time relation and uncertainty:** 第三章の場面は第二章の一年後の区間より前（同じサヤを前提に、INFERENCE、高い）（状態：INFERENCE）。〔V04 s015.b0013〕〔V04 s014.b0181〕〔V04 s014.b0194〕
+- **Supporting evidence:** 〔V04 s015.b0013〕〔V04 s014.b0181〕〔V04 s014.b0194〕
+- **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
+- **Admitted frontier:** WW-MAIN-V04 の巻末（s036）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1202。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1203。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+
+### WW-T-1204 — 第四章は第八章より前、二人旅の始まる第七章より前（INFERENCE、中から高。宿屋の同一 WW-X-1211 に依り、それより強くはできない。査読 R-01 を受けて高いから下げた）
+
+- **Events related:** 第四章は第八章より前、二人旅の始まる第七章より前（INFERENCE、中から高。宿屋の同一 WW-X-1211 に依り、それより強くはできない。査読 R-01 を受けて高いから下げた）。
+- **Order of telling:** 語られる単位：WW-U-1204（第四章）、WW-U-1206（第六章）、WW-U-1207（第七章）、WW-U-1208（第八章）。
+- **Story-time relation and uncertainty:** 第四章は第八章より前、二人旅の始まる第七章より前（INFERENCE、中から高。宿屋の同一 WW-X-1211 に依り、それより強くはできない。査読 R-01 を受けて高いから下げた）。第六章との前後は未決（状態：INFERENCE）。〔V04 s024.b0114〕〔V04 s016.b0069〕
+- **Supporting evidence:** 〔V04 s024.b0114〕〔V04 s016.b0069〕
+- **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
+- **Admitted frontier:** WW-MAIN-V04 の巻末（s036）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1204。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1206。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1207。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1208。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+
+### WW-T-1205 — 第五章の二つの小話は同じ国の出来事で、第一が先（INFERENCE、高い）
+
+- **Events related:** 第五章の二つの小話は同じ国の出来事で、第一が先（INFERENCE、高い）。
+- **Order of telling:** 語られる単位：WW-U-1205（第五章）。
+- **Story-time relation and uncertainty:** 第五章の二つの小話は同じ国の出来事で、第一が先（INFERENCE、高い）（状態：INFERENCE）。〔V04 s017.b0047〕〔V04 s017.b0051〕
+- **Supporting evidence:** 〔V04 s017.b0047〕〔V04 s017.b0051〕
+- **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
+- **Admitted frontier:** WW-MAIN-V04 の巻末（s036）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1205。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+
+### WW-T-1206 — 第六章は第七章より前（SELF_REPORT と門番の確認、〈ここ最近〉で直前かは不明）
+
+- **Events related:** 第六章は第七章より前（SELF_REPORT と門番の確認、〈ここ最近〉で直前かは不明）。
+- **Order of telling:** 語られる単位：WW-U-1206（第六章）、WW-U-1207（第七章）。
+- **Story-time relation and uncertainty:** 第六章は第七章より前（SELF_REPORT と門番の確認、〈ここ最近〉で直前かは不明）。季節は春先（状態：SELF_REPORT）。〔V04 s018.b0006〕〔V04 s021.b0304–0305〕
+- **Supporting evidence:** 〔V04 s018.b0006〕〔V04 s021.b0304–0305〕
+- **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
+- **Admitted frontier:** WW-MAIN-V04 の巻末（s036）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1206。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1207。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+
+### WW-T-1207 — 第七章の時：春先の二日と、その後の何度かの朝
+
+- **Events related:** 第七章の時：春先の二日と、その後の何度かの朝。
+- **Order of telling:** 語られる単位：WW-U-1201（第一章）、WW-U-1206（第六章）、WW-U-1207（第七章）、WW-U-1208（第八章）。
+- **Story-time relation and uncertainty:** 第七章の時：春先の二日と、その後の何度かの朝。第六章の後（WW-T-1206）、第一章の前（WW-T-1201）、第八章の冒頭の一週間ほど前。〔V04 s021.b0122–0123〕〔V04 s021.b0434〕〔V04 s022.b0045〕
+- **Supporting evidence:** 〔V04 s021.b0122–0123〕〔V04 s021.b0434〕〔V04 s022.b0045〕
+- **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
+- **Admitted frontier:** WW-MAIN-V04 の巻末（s036）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1201。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1206。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1207。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1208。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+
+### WW-T-1208 — 第八章の時：二日
+
+- **Events related:** 第八章の時：二日。
+- **Order of telling:** 語られる単位：WW-U-1201（第一章）、WW-U-1204（第四章）、WW-U-1207（第七章）、WW-U-1208（第八章）、WW-U-1209（第九章）。
+- **Story-time relation and uncertainty:** 第八章の時：二日。一日目は到着から夜、二日目は朝の誤解と出発（枠の朝と結びの朝は同じ）。第七章の出会いからかれこれ一週間。第四章の宿の後。第一章、第九章との前後は未決。〔V04 s022.b0045〕〔V04 s024.b0025〕〔V04 s024.b0032〕〔V04 s024.b0114〕
+- **Supporting evidence:** 〔V04 s022.b0045〕〔V04 s024.b0025〕〔V04 s024.b0032〕〔V04 s024.b0114〕
+- **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
+- **Admitted frontier:** WW-MAIN-V04 の巻末（s036）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1201。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1204。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1207。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1208。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1209。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+
+### WW-T-1209 — 第九章の時：春先の一日（入国から出国まで。アムネシアが眠った記述はない）
+
+- **Events related:** 第九章の時：春先の一日（入国から出国まで。アムネシアが眠った記述はない）。
+- **Order of telling:** 語られる単位：WW-U-1207（第七章）、WW-U-1208（第八章）、WW-U-1209（第九章）、WW-U-1210（第十章）。
+- **Story-time relation and uncertainty:** 第九章の時：春先の一日（入国から出国まで。アムネシアが眠った記述はない）。第七章の出会いから一週間そこそこ。第八章との前後は未決（第八章が先が中）。第十章の前。〔V04 s025.b0003〕〔V04 s025.b0019〕〔V04 s025.b0058〕〔V04 s025.b0383〕
+- **Supporting evidence:** 〔V04 s025.b0003〕〔V04 s025.b0019〕〔V04 s025.b0058〕〔V04 s025.b0383〕
+- **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
+- **Admitted frontier:** WW-MAIN-V04 の巻末（s036）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1207。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1208。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1209。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1210。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+
+### WW-T-1210 — 第十章の時：一日目に到着から作戦まで、二日目の朝十時に処刑と自供、その後数日、願いの翌日に出国
+
+- **Events related:** 第十章の時：一日目に到着から作戦まで、二日目の朝十時に処刑と自供、その後数日、願いの翌日に出国。
+- **Order of telling:** 語られる単位：WW-U-1207（第七章）、WW-U-1210（第十章）。
+- **Story-time relation and uncertainty:** 第十章の時：一日目に到着から作戦まで、二日目の朝十時に処刑と自供、その後数日、願いの翌日に出国。季節の語はない。作中の過去は一年と少し前から。第七章の〈一年ほど前〉と整合。〔V04 s028.b0004〕〔V04 s028.b0177〕〔V04 s030.b0131〕〔V04 s030.b0322〕〔V04 s030.b0557〕〔V04 s030.b0569〕
+- **Supporting evidence:** 〔V04 s028.b0004〕〔V04 s028.b0177〕〔V04 s030.b0131〕〔V04 s030.b0322〕〔V04 s030.b0557〕〔V04 s030.b0569〕
+- **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
+- **Admitted frontier:** WW-MAIN-V04 の巻末（s036）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1207。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1210。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
 
 ## Recurrence edges (WW-X)
 
@@ -4906,6 +5040,344 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0914。[V03 精読](readings/WW_MAIN_V03_READING.md) E、I。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、解釈、性向の一般化には使わない。
 
+Rows WW-X-1201 to WW-X-1226 relate units of WW-MAIN-V04, some to units of V01 and V03. Chapter numbers are V04 chapters unless 第一巻 or 第三巻 is written. Every V04 edge marked `SAME_REFERENT_CONFIRMED` has the reviewer's disposition and a `WW-R` row (WW-R-1206 to 1218), recorded in section 6 of the [transaction record](transactions/WW-TX-0004/WW_TX_0004_TRANSACTION_RECORD.md) and in the [evidence register](EVIDENCE_ARGUMENT_AND_REVISION_REGISTER.md). Under WW-R-0901, `WW-SUB-001` is the referent at the name tier: the nine confirmed name-tier edges of V04 (WW-X-1201, 1203, 1207, 1210, 1214, 1216, 1219, 1220, 1223) settle that the narrator of that chapter bears the name イレイナ, and the witch name where the unit gives it. The four confirmed journey-tier edges (WW-X-1202, 1215, 1217, 1224) settle that the narrators of chapters 1 and 6 to 10 are one traveller within V04; they settle nothing about the journey tier of earlier volumes. The narrators of V04 keep their own `WW-SUB` identifiers. WW-X-1218 records a name given to the wrong person through a record inside chapter 7; the reading types it NOT_SAME_REFERENT, a type that the closed vocabulary lacks (WW-GR-0004 deferred `DISTINCT_REFERENT`), so it stands here as `UNRESOLVED` in the sense of a link a reader may want to make and the text does not support. WW-X-1209 is a match of one stated dislike, typed `LEXICAL_SIMILARITY`; it is not evidence of identity. WW-X-1226 adds a counterinstance to the pattern of WW-X-0977, whose block is not edited (WW-R-1202). The V04 records were built from the principal's one-line rows, their later additions and their locators; for most edges the fields for variation, counterinstances and competing grouping are not filled here, the argument is in the route, and the gap is an evidence debt of the reading (V04 精読 K).
+
+### WW-X-1201 — WW-SUB-234 と WW-SUB-001 の縁
+
+- **Units:** WW-U-1201（WW-SUB-234）と、名の段の指示対象 WW-SUB-001。
+- **Relation type:** SAME_REFERENT_CONFIRMED
+- **Evidence of identity or analogy:** WW-SUB-234 と WW-SUB-001 の縁。名の段。候補の段では POSSIBLE_SAME_REFERENT、とても高い。旅路の段の意味は持たない（WW-R-0901）。 〔V04 s011.b0053〕
+  - 追記 — 査読の後：査読の処置：第 2 行 CONFIRM（名の段）。SAME_REFERENT_CONFIRMED（名の段、WW-R-1206）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** 同じ名の別の〈私〉。それは名の段の確認を妨げない（WW-R-0901）。旅路の段はこの縁では決めない。
+- **Confidence:** 確認。名の段（WW-R-1206）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1201。[V04 精読](readings/WW_MAIN_V04_READING.md) E、I。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、解釈、性向の一般化には使わない。
+
+### WW-X-1202 — WW-SUB-234 と第七章〜第十章の語り手の縁
+
+- **Units:** WW-U-1201（WW-SUB-234）と、WW-U-1207〜WW-U-1210（WW-SUB-265、272、277、282）。
+- **Relation type:** SAME_REFERENT_CONFIRMED
+- **Evidence of identity or analogy:** WW-SUB-234 と第七章〜第十章の語り手の縁。旅路の段。候補の段では POSSIBLE_SAME_REFERENT、高い。支えは同じ同行者、同じ呪い、同じ故郷への旅と、第十章の想起。もう一方の端の番号は WW-U-1207 以下で与え、ここに追記する。追記：第七章の語り手は WW-SUB-265、第八章は WW-SUB-272、第九章は WW-SUB-277、第十章は WW-SUB-282。 〔V04 s011.b0046–0053〕〔V04 s021.b0379–0389〕〔V04 s030.b0399–0403〕
+  - 追記 — 査読の後：査読の処置：第 12 行 CONFIRM（候補より強い判断、査読 R-13）。SAME_REFERENT_CONFIRMED（旅路の段、WW-R-1218）。第一章と第八章、第九章の前後は確定しない（WW-T-1201）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** 第一章は別の二人の場面だという読み、第一章の場面が第七章より前だという読み、第十章より後だという読み。査読と主任は三つとも退けた（WW-R-1218 の Competing interpretation disposition）。
+- **Confidence:** 確認。旅路の段（WW-R-1218）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1201。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1207。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1210。[V04 精読](readings/WW_MAIN_V04_READING.md) E、I。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** この縁が結ぶ章の語り手が、第四巻の中で同じ一人の旅人であることだけ。既刊の語り手との旅路の段、性向の一般化には使わない。
+
+### WW-X-1203 — WW-SUB-236 と WW-SUB-001 の縁
+
+- **Units:** WW-U-1202（WW-SUB-236）と、名の段の指示対象 WW-SUB-001。
+- **Relation type:** SAME_REFERENT_CONFIRMED
+- **Evidence of identity or analogy:** WW-SUB-236 と WW-SUB-001 の縁。名の段。候補の段では POSSIBLE_SAME_REFERENT、とても高い。旅路の段の意味は持たない。 〔V04 s012.b0190〕
+  - 追記 — 査読の後：査読の処置：第 3 行 CONFIRM（名の段）。SAME_REFERENT_CONFIRMED（名の段、WW-R-1207）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** 同じ名の別の〈私〉。それは名の段の確認を妨げない（WW-R-0901）。旅路の段はこの縁では決めない。
+- **Confidence:** 確認。名の段（WW-R-1207）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1202。[V04 精読](readings/WW_MAIN_V04_READING.md) E、I。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、解釈、性向の一般化には使わない。
+
+### WW-X-1204 — 一年後の国（屋根が連なり、魔法使いだけが許される）と第一巻第一章の国
+
+- **Units:** WW-U-1202（第二章の一年後の区間）と、WW-U-0301（第一巻第一章）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** 一年後の国（屋根が連なり、魔法使いだけが許される）と第一巻第一章の国。POSSIBLE_SAME_REFERENT、中から高（E 節で第一巻の行を開き直して確かめた）。 〔V04 s014.b0195–0196〕〔V01 s009.b0022〕〔V01 s009.b0028〕
+  - 追記 — 査読の後：査読の処置：第 14 行 KEEP_POSSIBLE（中から高）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
+- **Confidence:** 中から高（査読の第 14 行、KEEP_POSSIBLE）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1202。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
+
+### WW-X-1205 — サヤの話す〈イレイナさん〉と WW-SUB-236 の縁
+
+- **Units:** WW-U-1202（サヤの話の中の〈イレイナさん〉と WW-SUB-236）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** サヤの話す〈イレイナさん〉と WW-SUB-236 の縁。POSSIBLE_SAME_REFERENT、中。支えはユーリィの印象とサヤの仕草。 〔V04 s014.b0195–0197〕〔V04 s014.b0203〕〔V04 s014.b0213〕
+  - 追記 — 査読の後：査読の処置：第 15 行 KEEP_POSSIBLE（中）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
+- **Confidence:** 中（第 15 行、KEEP_POSSIBLE）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1202。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
+
+### WW-X-1206 — WW-SUB-241 と既刊の灰色の髪の魔女たちの縁
+
+- **Units:** WW-U-1202（WW-SUB-241）と、既刊の灰色の髪の魔女たち（結ばない）。
+- **Relation type:** UNRESOLVED
+- **Evidence of identity or analogy:** WW-SUB-241 と既刊の灰色の髪の魔女たちの縁。UNRESOLVED。根拠は外見だけ（E 節）。 〔V04 s014.b0159–0163〕
+  - 追記 — 査読の後：査読の処置：第 16 行 KEEP_POSSIBLE（低。状態は UNRESOLVED のまま）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
+- **Confidence:** 低（第 16 行、KEEP_POSSIBLE。状態は UNRESOLVED のまま）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1202。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** 結びつけない。手がかりの記録だけ。
+
+### WW-X-1207 — WW-SUB-242 と WW-SUB-001 の縁
+
+- **Units:** WW-U-1203（WW-SUB-242）と、名の段の指示対象 WW-SUB-001。
+- **Relation type:** SAME_REFERENT_CONFIRMED
+- **Evidence of identity or analogy:** WW-SUB-242 と WW-SUB-001 の縁。名の段。候補の段では POSSIBLE_SAME_REFERENT、とても高い。旅路の段の意味は持たない。 〔V04 s015.b0023〕〔V04 s015.b0029〕
+  - 追記 — 査読の後：査読の処置：第 4 行 CONFIRM（名の段）。SAME_REFERENT_CONFIRMED（名の段、WW-R-1208）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** 同じ名の別の〈私〉。それは名の段の確認を妨げない（WW-R-0901）。旅路の段はこの縁では決めない。
+- **Confidence:** 確認。名の段（WW-R-1208）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1203。[V04 精読](readings/WW_MAIN_V04_READING.md) E、I。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、解釈、性向の一般化には使わない。
+
+### WW-X-1208 — 第三章の教える日々と、第一巻第一章でサヤを教えた滞在の縁
+
+- **Units:** WW-U-1203 と、WW-U-0301（第一巻第一章）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** 第三章の教える日々と、第一巻第一章でサヤを教えた滞在の縁。POSSIBLE_SAME_REFERENT、中から高。反対の材料は第一巻の昼の一人行動（E 節で確かめた）。 〔V04 s015.b0003〕〔V04 s015.b0013〕〔V01 s009.b0297〕〔V01 s009.b0304〕〔V01 s009.b0384〕
+  - 追記 — 査読の後：査読の処置：第 14 行 KEEP_POSSIBLE（中から高）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
+- **Confidence:** 中から高（第 14 行、KEEP_POSSIBLE）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1203。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
+
+### WW-X-1209 — 第三章の語り手のきのこ嫌いと、第七章の語り手の答え〈きのこ類全般〉の一致
+
+- **Units:** WW-U-1203（WW-SUB-242）と、WW-U-1207（WW-SUB-265）。
+- **Relation type:** LEXICAL_SIMILARITY（行の記録の状態は〈性質の一致〉。閉じた語彙にその型がないので、同じ語〈きのこ〉による答えの一致として置く。同一の証拠ではない）
+- **Evidence of identity or analogy:** 第三章の語り手のきのこ嫌いと、第七章の語り手の答え〈きのこ類全般〉の一致。性質の一致で、旅路の段の証拠ではない 〔V04 s015.b0031〕〔V04 s021.b0306〕
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
+- **Confidence:** 一致そのものは確か。同一の証拠としての重みはない。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1203。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1207。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** 二つの答えの一致の記録だけ。同一の証拠にしない。
+
+### WW-X-1210 — WW-SUB-244 と WW-SUB-001 の縁
+
+- **Units:** WW-U-1204（WW-SUB-244）と、名の段の指示対象 WW-SUB-001。
+- **Relation type:** SAME_REFERENT_CONFIRMED
+- **Evidence of identity or analogy:** WW-SUB-244 と WW-SUB-001 の縁。名の段。候補の段では POSSIBLE_SAME_REFERENT、とても高い。旅路の段の意味は持たない。 〔V04 s016.b0094–0097〕
+  - 追記 — 査読の後：査読の処置：第 5 行 CONFIRM（名の段）。SAME_REFERENT_CONFIRMED（名の段、WW-R-1209）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** 同じ名の別の〈私〉。それは名の段の確認を妨げない（WW-R-0901）。旅路の段はこの縁では決めない。
+- **Confidence:** 確認。名の段（WW-R-1209）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1204。[V04 精読](readings/WW_MAIN_V04_READING.md) E、I。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、解釈、性向の一般化には使わない。
+
+### WW-X-1211 — WW-SUB-244 と第八章の語り手の縁
+
+- **Units:** WW-U-1204（WW-SUB-244）と、WW-U-1208（WW-SUB-272）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** WW-SUB-244 と第八章の語り手の縁。旅路の段。第八章の語り手が〈いつか森の中で見つけた宿屋〉の部屋を自分の記憶として語る。POSSIBLE_SAME_REFERENT、中から高。もう一方の端の番号は WW-U-1208 で与え、ここに追記する。追記：もう一方の端は WW-SUB-272。統合でも中から高を保つ。 〔V04 s016.b0069–0072〕〔V04 s016.b0085〕〔V04 s024.b0114〕
+  - 追記 — 査読の後：査読の処置：第 13 行 KEEP_POSSIBLE（中から高）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
+- **Confidence:** 中から高（第 13 行、KEEP_POSSIBLE）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1204。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1208。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
+
+### WW-X-1212 — WW-SUB-253 と WW-SUB-001 の縁
+
+- **Units:** WW-U-1205（WW-SUB-253）と、名の段の指示対象 WW-SUB-001。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** WW-SUB-253 と WW-SUB-001 の縁。POSSIBLE_SAME_REFERENT、中から高。名の段の確認なし（名が出ない）。根拠は身分と語り口と習慣で、対抗は別の旅の魔女。 〔V04 s017.b0011〕〔V04 s017.b0038–0039〕
+  - 追記 — 査読の後：査読の処置：第 6 行 KEEP_POSSIBLE（中から高）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** 別の旅の魔女。
+- **Confidence:** 中から高（第 6 行、KEEP_POSSIBLE）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1205。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
+
+### WW-X-1213 — WW-SUB-256 と WW-SUB-257 の縁
+
+- **Units:** WW-U-1205（WW-SUB-256、WW-SUB-257）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** WW-SUB-256 と WW-SUB-257 の縁。POSSIBLE_SAME_REFERENT、低から中 〔V04 s017.b0052〕〔V04 s017.b0076〕
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
+- **Confidence:** 低から中。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1205。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
+
+### WW-X-1214 — WW-SUB-258 と WW-SUB-001 の縁
+
+- **Units:** WW-U-1206（WW-SUB-258）と、名の段の指示対象 WW-SUB-001。
+- **Relation type:** SAME_REFERENT_CONFIRMED
+- **Evidence of identity or analogy:** WW-SUB-258 と WW-SUB-001 の縁。名の段。候補の段では POSSIBLE_SAME_REFERENT、とても高い。旅路の段の意味は持たない。 〔V04 s018.b0105〕〔V04 s018.b0007〕
+  - 追記 — 査読の後：査読の処置：第 7 行 CONFIRM（名の段）。SAME_REFERENT_CONFIRMED（名の段、WW-R-1210）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** 同じ名の別の〈私〉。それは名の段の確認を妨げない（WW-R-0901）。旅路の段はこの縁では決めない。
+- **Confidence:** 確認。名の段（WW-R-1210）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1206。[V04 精読](readings/WW_MAIN_V04_READING.md) E、I。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、解釈、性向の一般化には使わない。
+
+### WW-X-1215 — WW-SUB-258 と第七章の語り手の縁
+
+- **Units:** WW-U-1206（WW-SUB-258）と、WW-U-1207（WW-SUB-265）。
+- **Relation type:** SAME_REFERENT_CONFIRMED
+- **Evidence of identity or analogy:** WW-SUB-258 と第七章の語り手の縁。旅路の段。第七章の語り手が最近最後に訪れた国を水没街区と答え、門番が確かめる。候補の段では POSSIBLE_SAME_REFERENT、高い。もう一方の端の番号は WW-U-1207 で与え、ここに追記する。追記：もう一方の端は WW-SUB-265。 〔V04 s021.b0304–0305〕
+  - 追記 — 査読の後：査読の処置：第 12 行 CONFIRM（候補より強い判断、査読 R-13）。SAME_REFERENT_CONFIRMED（旅路の段、WW-R-1215）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** 同じ名の別の魔女が同じ所を訪れたという読み。査読と主任は退けた（WW-R-1215 の Competing interpretation disposition）。
+- **Confidence:** 確認。旅路の段（WW-R-1215）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1206。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1207。[V04 精読](readings/WW_MAIN_V04_READING.md) E、I。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** この縁が結ぶ章の語り手が、第四巻の中で同じ一人の旅人であることだけ。既刊の語り手との旅路の段、性向の一般化には使わない。
+
+### WW-X-1216 — WW-SUB-265 と WW-SUB-001 の縁
+
+- **Units:** WW-U-1207（WW-SUB-265）と、名の段の指示対象 WW-SUB-001。
+- **Relation type:** SAME_REFERENT_CONFIRMED
+- **Evidence of identity or analogy:** WW-SUB-265 と WW-SUB-001 の縁。名の段。候補の段では POSSIBLE_SAME_REFERENT、とても高い。旅路の段の意味は持たない。 〔V04 s021.b0354〕〔V04 s021.b0385〕
+  - 追記 — 査読の後：査読の処置：第 8 行 CONFIRM（名の段）。SAME_REFERENT_CONFIRMED（名の段、WW-R-1211）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** 同じ名の別の〈私〉。それは名の段の確認を妨げない（WW-R-0901）。旅路の段はこの縁では決めない。
+- **Confidence:** 確認。名の段（WW-R-1211）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1207。[V04 精読](readings/WW_MAIN_V04_READING.md) E、I。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、解釈、性向の一般化には使わない。
+
+### WW-X-1217 — WW-SUB-265 と第八章〜第十章の語り手の縁
+
+- **Units:** WW-U-1207（WW-SUB-265）と、WW-U-1208（WW-SUB-272）、WW-U-1209（WW-SUB-277）、WW-U-1210（WW-SUB-282）。
+- **Relation type:** SAME_REFERENT_CONFIRMED
+- **Evidence of identity or analogy:** WW-SUB-265 と第八章〜第十章の語り手の縁。旅路の段。同じ同行者、同じ目的地、日数の連続（第八章の冒頭で同行して一週間）。候補の段では POSSIBLE_SAME_REFERENT、高い。もう一方の端の番号は WW-U-1208 以下で与え、ここに追記する。追記：第八章の語り手は WW-SUB-272（高い）、第九章は WW-SUB-277（高い）、第十章は WW-SUB-282（高い。第九章との直接の縁は WW-X-1224）。 〔V04 s021.b0379–0389〕〔V04 s022.b0045〕
+  - 追記 — 査読の後：査読の処置：第 12 行 CONFIRM（候補より強い判断、査読 R-13）。SAME_REFERENT_CONFIRMED（旅路の段、WW-R-1216）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** 章の間で別の旅人が同行者を引き継いだという読み。査読と主任は退けた（WW-R-1216 の Competing interpretation disposition）。
+- **Confidence:** 確認。旅路の段（WW-R-1216）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1207。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1208。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1209。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1210。[V04 精読](readings/WW_MAIN_V04_READING.md) E、I。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** この縁が結ぶ章の語り手が、第四巻の中で同じ一人の旅人であることだけ。既刊の語り手との旅路の段、性向の一般化には使わない。
+
+### WW-X-1218 — 第七章でアムネシア（WW-SUB-235）に付いた名と魔女名〈灰の魔女、イレイナ〉
+
+- **Units:** WW-U-1207（WW-SUB-235 に記録の取り違えで付いた名）と、WW-SUB-001、WW-SUB-265。
+- **Relation type:** UNRESOLVED（行の記録と査読の処置は NOT_SAME_REFERENT、確か。閉じた語彙に別人の型がないので、読み手が結びたくなり本文が支えない縁としてここに置く。欠けている証拠：名と魔女名の記録のほかに、アムネシアと WW-SUB-001 を結ぶものはない）
+- **Evidence of identity or analogy:** 第七章でアムネシア（WW-SUB-235）に付いた名と魔女名〈灰の魔女、イレイナ〉。記録の取り違えによる誤った名指しで、WW-SUB-001 とも WW-SUB-265 とも同一ではない（NOT_SAME_REFERENT、確か）。名の段の証拠が記録を通して別人に移りうる例として、名の段の扱いの注記に残す。 〔V04 s021.b0171〕〔V04 s021.b0206〕〔V04 s021.b0229–0230〕〔V04 s021.b0365〕〔V04 s021.b0397〕
+  - 追記 — 査読の後：査読の処置：第 17 行 CONFIRM（NOT_SAME_REFERENT）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** なし。名と魔女名は記録の取り違えで付いたと本文が示す。
+- **Confidence:** 別人であることは確か（第 17 行、CONFIRM）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1207。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** 誤った名指しの記録だけ。名の段の証拠が記録を通して別人に移りうる例として、名の段の扱いの注記に使う。同一の証拠にしない。
+
+### WW-X-1219 — WW-SUB-272 と WW-SUB-001 の縁
+
+- **Units:** WW-U-1208（WW-SUB-272）と、名の段の指示対象 WW-SUB-001。
+- **Relation type:** SAME_REFERENT_CONFIRMED
+- **Evidence of identity or analogy:** WW-SUB-272 と WW-SUB-001 の縁。名の段。候補の段では POSSIBLE_SAME_REFERENT、とても高い。旅路の段の意味は持たない。 〔V04 s022.b0040〕〔V04 s024.b0051〕
+  - 追記 — 査読の後：査読の処置：第 9 行 CONFIRM（名の段）。SAME_REFERENT_CONFIRMED（名の段、WW-R-1212）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** 同じ名の別の〈私〉。それは名の段の確認を妨げない（WW-R-0901）。旅路の段はこの縁では決めない。
+- **Confidence:** 確認。名の段（WW-R-1212）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1208。[V04 精読](readings/WW_MAIN_V04_READING.md) E、I。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、解釈、性向の一般化には使わない。
+
+### WW-X-1220 — WW-SUB-277 と WW-SUB-001 の縁
+
+- **Units:** WW-U-1209（WW-SUB-277）と、名の段の指示対象 WW-SUB-001。
+- **Relation type:** SAME_REFERENT_CONFIRMED
+- **Evidence of identity or analogy:** WW-SUB-277 と WW-SUB-001 の縁。名の段。候補の段では POSSIBLE_SAME_REFERENT、とても高い（呼びかけによる）。旅路の段の意味は持たない。 〔V04 s025.b0213〕〔V04 s025.b0255〕
+  - 追記 — 査読の後：査読の処置：第 10 行 CONFIRM（名の段）。SAME_REFERENT_CONFIRMED（名の段、WW-R-1213）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** 同じ名の別の〈私〉。それは名の段の確認を妨げない（WW-R-0901）。旅路の段はこの縁では決めない。
+- **Confidence:** 確認。名の段（WW-R-1213）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1209。[V04 精読](readings/WW_MAIN_V04_READING.md) E、I。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、解釈、性向の一般化には使わない。
+
+### WW-X-1221 — WW-SUB-278 と第三巻第九章の語り手のほうき（〈わたくし〉、桃色の髪、持ち主にそっくり）の縁
+
+- **Units:** WW-U-1209、WW-U-1210（WW-SUB-278）と、WW-U-0909（第三巻第九章のほうき）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** WW-SUB-278 と第三巻第九章の語り手のほうき（〈わたくし〉、桃色の髪、持ち主にそっくり）の縁。POSSIBLE_SAME_REFERENT、中（持ち主の旅路の段に依る）。S-RECUR 総合の訂正に拠る。第三巻の行は E 節で開き直して確かめた。追記：第十章でも WW-SUB-278 を使う（語り手が〈私と同じ旅路を辿ってきた私のほうき〉と呼ぶ〔V04 s030.b0101〕）。 〔V04 s025.b0262–0265〕〔V03 s021.b0038〕〔V03 s021.b0047〕
+  - 追記 — 査読の後：査読の処置：第 18 行 KEEP_POSSIBLE（中）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
+- **Confidence:** 中（第 18 行、KEEP_POSSIBLE）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1209。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1210。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
+
+### WW-X-1222 — 物を人の姿に変える魔法と、第三巻第七章の同じ魔法の縁
+
+- **Units:** WW-U-1209 と、WW-U-0907（第三巻第七章）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** 物を人の姿に変える魔法と、第三巻第七章の同じ魔法の縁。この章の本文は既知の能力として述べる。POSSIBLE_SAME_REFERENT（同じ能力）、中から高。S-RECUR 総合の訂正に拠る。第三巻の行は E 節で開き直して確かめた。 〔V04 s025.b0265〕〔V03 s019.b0097〕〔V03 s019.b0115〕〔V03 s019.b0120–0121〕
+  - 追記 — 査読の後：査読の処置：第 18 行 KEEP_POSSIBLE（中から高）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
+- **Confidence:** 中から高（第 18 行、KEEP_POSSIBLE）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1209。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
+
+### WW-X-1223 — WW-SUB-282 と WW-SUB-001 の縁
+
+- **Units:** WW-U-1210（WW-SUB-282）と、名の段の指示対象 WW-SUB-001。
+- **Relation type:** SAME_REFERENT_CONFIRMED
+- **Evidence of identity or analogy:** WW-SUB-282 と WW-SUB-001 の縁。名の段。候補の段では POSSIBLE_SAME_REFERENT、とても高い（自己の名乗り）。年齢と魔女になった時期が第三巻第十一章と矛盾しないことは、E 節で第三巻の行を開いて確かめた（矛盾がないことを示すだけで、同一性を足さない）。旅路の段の意味は持たない。 〔V04 s028.b0087〕〔V04 s028.b0091–0093〕〔V03 s025.b0111〕〔V03 s025.b0113〕
+  - 追記 — 査読の後：査読の処置：第 11 行 CONFIRM（名の段）。SAME_REFERENT_CONFIRMED（名の段、WW-R-1214）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** 同じ名の別の〈私〉。それは名の段の確認を妨げない（WW-R-0901）。旅路の段はこの縁では決めない。
+- **Confidence:** 確認。名の段（WW-R-1214）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1210。[V04 精読](readings/WW_MAIN_V04_READING.md) E、I。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、解釈、性向の一般化には使わない。
+
+### WW-X-1224 — WW-SUB-277 と WW-SUB-282 の縁
+
+- **Units:** WW-U-1209（WW-SUB-277）と、WW-U-1210（WW-SUB-282）。
+- **Relation type:** SAME_REFERENT_CONFIRMED
+- **Evidence of identity or analogy:** WW-SUB-277 と WW-SUB-282 の縁。旅路の段。語り手自身の凍結への言及、凍った街の出来事を知るほうき、その氷を真似た氷。候補の段では POSSIBLE_SAME_REFERENT、高い。 〔V04 s030.b0101–0104〕〔V04 s030.b0388〕〔V04 s030.b0460〕〔V04 s025.b0246–0247〕
+  - 追記 — 査読の後：査読の処置：第 12 行 CONFIRM（候補より強い判断、査読 R-13）。SAME_REFERENT_CONFIRMED（旅路の段、WW-R-1217）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** 同じ街で凍った別の旅人が第十章の語り手だという読み。査読と主任は退けた（WW-R-1217 の Competing interpretation disposition）。
+- **Confidence:** 確認。旅路の段（WW-R-1217）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1209。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1210。[V04 精読](readings/WW_MAIN_V04_READING.md) E、I。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** この縁が結ぶ章の語り手が、第四巻の中で同じ一人の旅人であることだけ。既刊の語り手との旅路の段、性向の一般化には使わない。
+
+### WW-X-1225 — 直訴状の差出人（WW-SUB-292）と WW-SUB-279 の同一性
+
+- **Units:** WW-U-1210（WW-SUB-292）と、WW-U-1209（WW-SUB-279）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** 直訴状の差出人（WW-SUB-292）と WW-SUB-279 の同一性。名、近くの国、エストの有害物質の件の一致。POSSIBLE_SAME_REFERENT、高い。対抗は同名の別人（本文が同一性を主題化しない）。直訴状と第九章の手紙の前後は決まらない。査読（第 19 行、R-14）を受けて根拠の欄に二つを足した。時の順序は矛盾しない（ルーデラの手紙は疫病が手紙を書く一年前に起きたと言い〔V04 s025.b0350〕、アムネシアの状態は一年ほど前からとされる〔V04 s022.b0042〕。期間はどれもおおよそなので支えは弱い）。思い出話は差出人の名を〈ルーデラだか何だか〉とうろ覚えの形で語る〔V04 s030.b0215〕ので、名の一致は確かでなく、似た名の別の差出人という対抗も残る。 〔V04 s030.b0214–0216〕〔V04 s025.b0344〕〔V04 s025.b0383–0384〕〔V04 s025.b0350〕〔V04 s022.b0042〕
+  - 追記 — 査読の後：査読の処置は KEEP_POSSIBLE（高い）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** 似た名の別の差出人（同名の別人）。本文は同一を主題にしない。
+- **Confidence:** 高い（第 19 行、KEEP_POSSIBLE）。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1210。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1209。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
+
+### WW-X-1226 — エリミアの魔女の血と若さの研究と、受理済みの WW-X-0977（魔力のための自己の犠牲）
+
+- **Units:** WW-U-1210 と、WW-X-0977 の単位（WW-U-0911、WW-U-0312、WW-U-0609）。
+- **Relation type:** THEMATIC_ANALOGY
+- **Evidence of identity or analogy:** エリミアの魔女の血と若さの研究と、受理済みの WW-X-0977（魔力のための自己の犠牲）。THEMATIC_ANALOGY、系列への反例（他人を殺して奪う）。E 節。 〔V04 s030.b0267〕〔V04 s030.b0502〕
+  - 追記 — 査読の後：査読の処置：第 24 行 CONFIRM（THEMATIC_ANALOGY、反例として）
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
+- **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
+- **Confidence:** 類比として確か（第 24 行、CONFIRM）。系列への反例。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1210。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+- **Allowed scope of generalization:** 類比と系列への反例だけ。同一の証拠にせず、系列の一般化を広げない。
+
 ## Local rule index (WW-LW)
 
 Every rule below is `LOCAL_ONLY` unless its annex record says otherwise. The label names the rule's subject and widens nothing.
@@ -5034,6 +5506,31 @@ Every rule below is `LOCAL_ONLY` unless its annex record says otherwise. The lab
 | WW-LW-0935 | WW-U-0914 | 〈あなたの願いを叶える国〉の規則 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) D |
 | WW-LW-0936 | WW-U-0914 | 夢から出た人は何かを一つ持ち出せる | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) D |
 | WW-LW-0937 | WW-U-0914 | 〈私〉たちの共通と差異 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) D |
+| WW-LW-1201 | WW-U-1201 | 第一章の言う記憶の呪い（一日で記憶を失い、名も思い出せない） | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1202 | WW-U-1202 | スパイ組織の構造と掟 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1203 | WW-U-1202 | 称号の序列と、この国での魔女の珍しさ | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1204 | WW-U-1202 | 封筒の燃える魔法（語り手の言、試されない） | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1205 | WW-U-1204 | 語り手の林檎の魔法（身体が動かなくなり、解けば戻る、意識は保たれる）と、その限界の自己申告 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1206 | WW-U-1204 | 森の林檎の伝説の二つの版 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1207 | WW-U-1204 | 森の奥の宿の条件（客七人、超格安の最高級の部屋、夕食付き、回収されない〈裏〉） | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1208 | WW-U-1205 | 美食家のパーティの条件（若い女の子は無料、主催者の指示と没収）と公言 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1209 | WW-U-1206 | 水没街区の捕縛、牢、サラダ、族長の裁量による解放 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1210 | WW-U-1206 | 赤い魚の毒と住民の耐性 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1211 | WW-U-1206 | 手話の約束 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1212 | WW-U-1207 | 辺境のアルベッドの規則：魔法使いの入国禁止、収容所、迷惑料、本人確認 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1213 | WW-U-1207 | 信仰の都エストの規則（伝聞と黒丸の区間の地の文）：自国民の同行なしに入れない、出る部外者の記憶を消す、国民は消さない | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1214 | WW-U-1207 | アムネシアの状態：夜眠ると記憶が消える | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1215 | WW-U-1208 | 台座の剣の言い伝え：善い者にしか抜けない（村長の言） | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1216 | WW-U-1208 | 宿の部屋ごとの帳面：泊まった人が書き残す | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1217 | WW-U-1209 | 氷の国の氷：魔法の氷は時間を止める | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1218 | WW-U-1209 | 雪のワクチン：氷にまといつき溶けて癒着し、病をなかったことにする（手紙） | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1219 | WW-U-1209 | 人の姿のほうきの能力（物の声を聞く）と、時間の限り | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1220 | WW-U-1210 | 忘却帰郷の刑：大罪人だけ、記憶の呪い（文言は〈一日おき〉、観察は毎日）、服と装身具が故郷へ導く、断頭台で解く | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1221 | WW-U-1210 | 出国時の記憶の消去（エストに関する記憶だけ、国民は消されない）と、議会の約束による例外 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1222 | WW-U-1210 | エストの制度：議会、全国民が魔法を使う、魔力の税、鏡水晶（操作は正統騎士団の雑務）、外への無関心と揉め事の回避 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1223 | WW-U-1210 | 処刑の役は、記憶を失う前の因縁の深い順に回る（アヴィリアの言） | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1224 | WW-U-1210 | 語り手の解けない氷（凍った街の氷を真似る、時間を止める、杖の一打で解ける）とネズミへの変身 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1225 | WW-U-1210 | 魔女の血は永遠の若さの源になる（エリミアの主張、検証されない） | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
 
 ## Open endpoint index (WW-OE)
 
@@ -5448,10 +5945,78 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-1010 | WW-U-0914 | 眠る前の記憶 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
 | WW-OE-1011 | WW-U-0914 | 第十四章の誤記の疑い | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
 | WW-OE-1012 | WW-U-0914 | 〈物価を上げてる国では占い師の振り〉の指す旅（第一巻第四章が候補、中 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
+| WW-OE-1201 | WW-U-1201 | 記憶が戻った同行者が廃墟と約束を思い出したか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1202 | WW-U-1201 | 故郷の〈霞のように存在が空虚〉の意味と、語り手の情報源 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1203 | WW-U-1201 | 第一章の時の位置（第八章・第九章との前後）と、夏の手がかりと春の旅の緊張 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1204 | WW-U-1201 | 〈しばらくは〉忘れないという答えの対象と動機（四つの読み） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1205 | WW-U-1202 | 毒は意図か習慣か | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1206 | WW-U-1202 | ユーリィは依頼が作り事で解雇が芝居だったと悟ったか、魔女と父の協力を知ったか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1207 | WW-U-1202 | ボスが娘の成長を見届けられないという理由 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1208 | WW-U-1202 | ボスの昔の灰色の髪の魔女はだれか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1209 | WW-U-1202 | サヤがハンカチと封筒から何を悟ったか、その後どうするか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1210 | WW-U-1202 | 最後の〈ゲロ吐いた〉の主語と原因 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1211 | WW-U-1202 | 語り手が引き受けた理由と報酬、翌朝の来訪が予定どおりだったか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1212 | WW-U-1203 | サヤが第一の場面のきのこを食べたか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1213 | WW-U-1203 | 第三章はどの時期、どの国のことか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1214 | WW-U-1204 | マリーを動けるようにしたのは語り手の解除か | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1215 | WW-U-1204 | マリーの口の〈赤黒い液体〉は何か | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1216 | WW-U-1204 | 彼氏はなぜ名探偵の扮装をしたか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1217 | WW-U-1204 | 宿の安さの〈裏〉は何か | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1218 | WW-U-1204 | 名探偵はどこで〈サブカル女〉の呼び名を知ったか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1219 | WW-U-1204 | マリーは本当に別れるか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1220 | WW-U-1205 | 美食家がパーティをやめた理由 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1221 | WW-U-1205 | 語り手は大金を受け取ったか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1222 | WW-U-1205 | 無題の私小説の書き手、中身、見つけた国、語り手が持っていた理由、本のその後 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1223 | WW-U-1205 | 第五章の時の位置 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1224 | WW-U-1206 | 古都ローリアの国民が魚を食べたか、腹を痛めたか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1225 | WW-U-1206 | 手紙の中身と、国王がそれを読んで何をしたか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1226 | WW-U-1206 | ヴィオラの〈おねだり〉の中身と、語り手が同行した理由 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1227 | WW-U-1206 | 住民は沈められた国の子孫か | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1228 | WW-U-1206 | 古都ローリアの魔女は誰で、なぜ国を沈めたか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1229 | WW-U-1206 | 族長とアトリは壁の文字の内容を知ったか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1230 | WW-U-1206 | 最初の衝突の真の原因 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1231 | WW-U-1206 | ヴィオラとアトリのその後 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1232 | WW-U-1207 | アムネシアの状態の原因と、エストの規則との不一致 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1233 | WW-U-1207 | 〈病〉と〈呪い〉の呼び分けの理由（WW-C-1202 の材料） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1234 | WW-U-1207 | アムネシアが本来魔法使いだったか（能力の欠如か記憶の欠如か） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1235 | WW-U-1207 | アルベッドの記録に〈灰の魔女イレイナ〉の名で残る拘束と銅貨の迷惑料のその後 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1236 | WW-U-1207 | 結びの〈忘れました〉の意味（からかい、照れ、配慮、第一章との対照） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1237 | WW-U-1207 | 日記〈魔女の旅々〉と読者の読む語りの関係（E 節） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1238 | WW-U-1207 | アムネシアのネックレスの贈り主 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1239 | WW-U-1208 | 最後の頁を誰が書いたか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1240 | WW-U-1208 | アムネシアが夜に最高級の部屋で何を見たか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1241 | WW-U-1208 | 語り手が部屋の日記に何を書いたか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1242 | WW-U-1208 | 村が二人の関係をどう受け取るか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1243 | WW-U-1208 | ラナが二人を男女用の部屋に泊めた理由 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1244 | WW-U-1208 | 語り手が剣を使った金儲けを実行するつもりだったか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1245 | WW-U-1209 | アムネシアがこの件を日記に書いたか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1246 | WW-U-1209 | 翌朝アムネシアは忘れるか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1247 | WW-U-1209 | 手紙の行方と、国がルーデラを悪魔として記念するか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1248 | WW-U-1209 | ルーデラの攻撃の理由と、どの程度の意識を保っていたか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1249 | WW-U-1209 | ルーデラの死のほかに氷を解く方法がなかったか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1250 | WW-U-1209 | エストの汚染の真偽と、今も続くか（第十章で確かめた。追記を見よ） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1251 | WW-U-1209 | 氷の声が誰の意思か | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1252 | WW-U-1209 | 語り手がほうきを人の姿にした意図 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1253 | WW-U-1209 | アムネシアが手紙のエストの記述をどう受け止めたか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1254 | WW-U-1210 | ほうきが語り手に何を語ったか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1255 | WW-U-1210 | 語り手がアムネシアの殺害を知ったか、推したか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1256 | WW-U-1210 | 記憶の戻ったアムネシアが、ルーデラ殺害と直訴状の差出人を結んだか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1257 | WW-U-1210 | 〈謝らなければならない人〉が誰か、ルーデラの件を含むか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1258 | WW-U-1210 | アヴィリアが姉の報告を退けた時の本心 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1259 | WW-U-1210 | 新聞の照合（傷と刀）がどう作られたか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1260 | WW-U-1210 | エリミアの刑 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1261 | WW-U-1210 | 地下の研究と汚染の始末、近隣の国への補償 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1262 | WW-U-1210 | アムネシアの新しい故郷と、約束の手紙 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1263 | WW-U-1210 | ネックレスの〈親愛なるアムネシアへ〉の贈り主（刑の小道具か贈り物か） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1264 | WW-U-1210 | 刑の文言の〈一日おき〉と、観察される毎日の喪失（CONTRADICTION、弱い） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1265 | WW-U-1210 | 〈大好き〉の範囲（友情か恋愛か、本文は区別しない） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1266 | WW-U-1210 | 国民のアヴィリアが記憶の保持の願いに含まれた理由（国民は消されないという第七章の文言との関係） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
 
 Rows WW-OE-0601 to WW-OE-0704: state at the end of WW-MAIN-V02 (s038), 2026-12-21. These are their first states, so no `WW-R` row stands behind them; all are recorded as `OPEN`. The V01 endpoints above keep their 2026-12-13 states: where a V02 unit bears on one of them (WW-OE-0488, 0489, 0490), the route is the V02 edge or annex row named in the V02 reading, and the state is not changed here.
 
 Rows WW-OE-0901 to WW-OE-1012: state at the end of WW-MAIN-V03 (s037), 2026-12-21. These are their first states, so no `WW-R` row stands behind them; all are recorded as `OPEN`. The rows of V01 and V02 above keep their states: where a V03 unit bears on one of them, the route is the V03 edge or annex row named in the V03 reading. WW-OE-0696 and WW-OE-0655 in particular stay as they were (WW-X-0963, 0988); the review withdrew the proposed answer to WW-OE-0696.
+
+Rows WW-OE-1201 to WW-OE-1266: state at the end of WW-MAIN-V04 (s036), 2026-12-21. These are their first states, so no `WW-R` row stands behind them; all are recorded as `OPEN`. Where a later V04 unit bears on a V04 endpoint, the annex row carries a later addition (追記) and the state is still recorded as `OPEN`. The rows of V01 to V03 above keep their states: where a V04 unit bears on one of them (WW-OE-0988, 1000, 1003), the material is recorded in WW-R-1201, 1203 and 1204 of the [evidence register](EVIDENCE_ARGUMENT_AND_REVISION_REGISTER.md), which change no state.
 
 ## Knowledge and evidence routes
 
@@ -5460,6 +6025,7 @@ Rows WW-OE-0901 to WW-OE-1012: state at the end of WW-MAIN-V03 (s037), 2026-12-2
 | WW-MAIN-V01 | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) C（WW-K-0301〜0516） | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) J（WW-E-0301〜0597） |
 | WW-MAIN-V02 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) C（WW-K-0601〜0663） | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) J（WW-E-0601〜0814） |
 | WW-MAIN-V03 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) C（WW-K-0901〜0956） | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) J（WW-E-0901〜1057） |
+| WW-MAIN-V04 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) C（WW-K-1201〜1229） | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) J（WW-E-1201〜1305） |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -5469,3 +6035,4 @@ Rows WW-OE-0901 to WW-OE-1012: state at the end of WW-MAIN-V03 (s037), 2026-12-2
 | WW-AH-004 | 2026-12-21 | Recorded the units, constraints, edges, rules and endpoints of WW-MAIN-V02 (WW-TX-0002) | 16 unit lines; WW-T-0601 to 0638; WW-X-0601 to 0767 (12 SAME_REFERENT_CONFIRMED and 2 SAME_EVENT_RETOLD edges with reviewer dispositions and WW-R-0601 to 0613); 36 rule lines; 104 endpoint lines (all OPEN); routes to the V02 annex knowledge and evidence tables; a dated state line under the administrative table; V01 rows, schemas and earlier text unchanged |
 | WW-AH-005 | 2026-12-21 | Recorded the units, constraints, edges, rules and endpoints of WW-MAIN-V03 (WW-TX-0003) | 14 unit lines; WW-T-0901 to 0914; WW-X-0901 to 1008 (108 edges: 9 SAME_REFERENT_CONFIRMED at the name tier and 1 for a kind of invention, 1 SAME_EVENT_RETOLD, with reviewer dispositions and WW-R-0913 to 0923); 37 rule lines; 112 endpoint lines (all OPEN); routes to the V03 annex knowledge and evidence tables; a dated state line under the administrative table; earlier rows and text unchanged |
 | WW-AH-006 | 2026-12-21 | Treated the reviewer's second closure addendum on the V03 rows (WW-TX-0003) | Units of WW-X-0914, 0922, 0928, 0943, 0960, 0976 and 0990 mark chapter 14 as the place of the journey-tier condition, not an end of the edge; WW-X-0919 set to FORMAL_RHYME, medium, with chapter 8 added to its Units; WW-U-0301 added to the Units of WW-X-0930; Competing grouping filled for WW-X-0963 and 0964 from their records; not reviewed again; earlier rows and text unchanged |
+| WW-AH-007 | 2026-12-21 | Recorded the units, constraints, edges, rules and endpoints of WW-MAIN-V04 (WW-TX-0004) | 10 unit lines; WW-T-1201 to 1210; WW-X-1201 to 1226 (26 edges: 9 SAME_REFERENT_CONFIRMED at the name tier and 4 at the journey tier, with reviewer dispositions and WW-R-1206 to 1218; one edge the reading types NOT_SAME_REFERENT recorded as UNRESOLVED, one match of a stated dislike as LEXICAL_SIMILARITY); 25 rule lines; 66 endpoint lines (all OPEN); routes to the V04 annex knowledge and evidence tables; a dated state line under the administrative table; earlier rows and text unchanged |

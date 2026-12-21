@@ -2,7 +2,7 @@
 title: "Wandering Witch — Project Changelog"
 artifact_id: WW_PROJECT_CHANGELOG
 artifact_type: project_changelog
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -175,3 +175,15 @@ The following entrypoint paragraphs stood at version 1.4. They are preserved ver
 > **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **WW-MAIN-V02**. The next permitted operation is **WW-MAIN-V03**, now that the review after `WW-MAIN-V02` is recorded as `WW-GR-0004`. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).
 
 > Committed volume readings: `WW-MAIN-V01` ([reading](readings/WW_MAIN_V01_READING.md), [its local-unit readings](readings/WW_MAIN_V01_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V01_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0001/WW_TX_0001_TRANSACTION_RECORD.md)); `WW-MAIN-V02` ([reading](readings/WW_MAIN_V02_READING.md), [its local-unit readings](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V02_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0002/WW_TX_0002_TRANSACTION_RECORD.md)). There are no character studies, specialist studies, synthetic reconstructions or prior analytical generations. A later topical search must return through this authority route before using any derived output.
+
+## 2026-12-21 — WW-MAIN-V04 committed
+
+- `WW-TX-0004` closed under the rules of `WW-GR-0004`. The fourth volume reading (main file and local-unit part), its register annex, the transaction record (section 5 in two part files) and nine preserved contributions were added, and the five registers were extended. The high-water mark moved to `WW-MAIN-V04`; the next operation is `WW-MAIN-V05`, after which the run procedure schedules a full checkpoint.
+- Narrator identity was confirmed at the name level for nine chapters and at the journey level for the chain from chapter 6 to chapter 10 and chapter 1 (`WW-R-1206` to `WW-R-1218`).
+- Method and architecture are unchanged.
+
+The following entrypoint paragraphs stood at version 1.5. They are preserved verbatim; they are not current state.
+
+> **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **WW-MAIN-V03**. The next permitted operation is **WW-MAIN-V04**. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).
+
+> Committed volume readings: `WW-MAIN-V01` ([reading](readings/WW_MAIN_V01_READING.md), [its local-unit readings](readings/WW_MAIN_V01_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V01_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0001/WW_TX_0001_TRANSACTION_RECORD.md)); `WW-MAIN-V02` ([reading](readings/WW_MAIN_V02_READING.md), [its local-unit readings](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V02_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0002/WW_TX_0002_TRANSACTION_RECORD.md)); `WW-MAIN-V03` ([reading](readings/WW_MAIN_V03_READING.md), [its local-unit readings](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V03_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0003/WW_TX_0003_TRANSACTION_RECORD.md)). There are no character studies, specialist studies, synthetic reconstructions or prior analytical generations. A later topical search must return through this authority route before using any derived output.
