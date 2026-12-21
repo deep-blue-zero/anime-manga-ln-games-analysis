@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: '2026-10-17'
-updated: '2026-12-04'
+updated: '2026-12-21'
 continuation_operation: V16_V17_V18_V19_SEQUENTIAL_ANALYSIS
 ---
 
@@ -530,6 +530,84 @@ A bounded name-and-reference check under §15.6 of the analytical handoff contra
 - `KNOWLEDGE_BOUNDARY_REQUIRED`: disclosure points are stated for 咲 (V08/0045), for Toba's sister (V04/0128), for Toba as the V02 camper (revealed in V04) and for Sakura (V07/0012, `INPUT`).
 - `INCORRECT_IDENTITY_OR_ATTRIBUTION`: the integrator corrected two earlier claims: "contact details" at V13/0138, and the `VERIFIED` grade for 大町 in V07. No others were found in the sampled text.
 - No `UNNECESSARY_GENERICIZATION` or `AMBIGUOUS_REFERENT` needing repair was found in the sampled text.
+
+## Individual portrait acceptance — V01–V19 (recorded 2026-12-21)
+
+This section adds to the 2026-12-04 qualification section above; it does not rewrite it. It records the adoption of three IDs, two further qualification rulings (小川 and 小谷), the acceptance of 14 portraits, and a dated correction note on one earlier record. Under initiation policy §5.5.1 each portrait received a separate self-containment review and a source-fidelity review; both results, the rounds, the reviewers' models and the limits are recorded in the [portrait acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md), which this section references for every outcome below. Nothing here adds a finding about the source.
+
+### ID adoption
+
+`YC-RIN-GRANDFATHER`, `YC-SAKI` and `YC-OGAWA` are adopted as stable IDs from 2026-12-21 and are no longer `PROPOSED`. `YC-ODANI` stays `PROPOSED`; it must be adopted before a portrait path uses it. All other `PROPOSED` IDs are unchanged.
+
+### Further qualification rulings
+
+Each ruling below was made in a fresh context by a full-size reader of the original pages who was given no earlier outcome for the person. The run log records `claude-opus-5-5` at effort `high` (where recorded) for QA-K and QA-K2.
+
+| Ruling | Person | Date | Original pages | Outcome |
+|---|---|---|---|---|
+| QA-O | 小川 | 2026-12-21 | 54 (its own count) | `QUALIFIED_PENDING` (short, bounded portrait) |
+| QA-K | 小谷 | 2026-12-21 | 64 (run log) | `DEFERRED_EVIDENCE` |
+| QA-K2 | 小谷 | 2026-12-21 | 75 by its own count (68 read in order, 7 checked as candidates); 69 distinct pages in the run log | `QUALIFIED_PENDING` (short portrait); supersedes QA-K |
+
+#### `YC-OGAWA` — 小川 · `COMPLETE_AT_BOUNDARY` (short portrait)
+
+- **Earlier outcome:** `OPEN` (2026-12-04 record above).
+- **QA-O ruling:** `QUALIFIED_PENDING`, bounded and short. Convergence met: the same traits recur in both encounters. Variation met but weakest: her register is uniform, while her conduct towards 小谷 differs in direction from her conduct towards Rin and 綾. Constraints met by observed counter-behaviour: the TV complaint against their own bulk buying (V19/s066), the coffee reversal (V13/0020), owning the wheel-off (V19/s051) and the stated preference for a chance reunion (V19/s097). Largest gaps: history beyond about a year of camping, her relationship with 小谷, any interior view, conduct under stress, development.
+- **Portrait:** [YURUCAMP_YC-OGAWA_V01_V19_CHARACTER_MONOGRAPH.md](../05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-OGAWA_V01_V19_CHARACTER_MONOGRAPH.md), accepted 2026-12-21 ([acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md#3-results-by-person)).
+- **Where the writer disputed QA-O, and how the fidelity review settled it:**
+  1. **「あえて教えてあげません」 (V19/s097).** QA-O gave it to 小川 (PROBABLE). The writer gave it to 小谷 (PROBABLE), with the V19 reading and E19-10. The fidelity review found the preference for chance and its stated reason hers, and the announcement his, made after he doubts her reason: the refusal is jointly enacted. This corrects QA-O. The V19 pair adjudication agrees (PROBABLE).
+  2. **「今からのんびりしようと思ってたのに」 (V19/s089).** QA-O read it as a plan of 小谷's that she overrides. The writer read it as his thought bubble, which she cannot have heard. The fidelity review: a thought, PROBABLE (strong), so there is no override; her 「んじゃ私らも行くわー」 is VERIFIED.
+  3. **The hot spring and farewell (V13/0050–0053).** QA-O did not use them. The writer included them with a PROBABLE identity. The fidelity review agreed on the identity, and found the V13 farewell split: her 「そんじゃ縁があったら」 PROBABLE (strong), 小谷's 「またどこかのキャンプ場でね」 PROBABLE.
+  4. **The dinner invitation (V19/s054).** QA-O framed the evening as her hosting. The writer found that 小谷 proposes and she seconds (「食ってけ食ってけ」). The fidelity review: she seconds his offers twice (V13/0017; V19/s054), SUPPORTED.
+  5. **Story time.** The writer dated the two meetings about five weeks apart (31 March–1 April and 3–4 May; V13/0012, 0050; V19/s073); the fidelity review found this SUPPORTED.
+- **Qualification after review:** the fidelity review found that the case holds with a thinner margin than QA-O stated, and that none of its required corrections touches the qualification case. The coordinator confirmed that the short-portrait qualification still holds after the final edits. The fidelity review also found that its settled points for 小谷 (the s089 thought and the s097 refusal) are accommodation and do not meet the earlier trigger for reconsidering him.
+- **Recorded, not resolved:** the portrait grades the V19/s097 farewell 「縁があったら…穴場キャンプ場でね」 VERIFIED hers; the pair adjudication grades it PROBABLE hers; QA-K2 grades it UNCERTAIN and credits it to neither. The portrait grades 「小谷君」 at V13/0013 VERIFIED as her line; QA-K2 grades that balloon PROBABLE. The portrait was not edited.
+- **Next review trigger:** any further appearance after V19, or a reassessment of the V19/s097 attributions.
+
+#### `PROPOSED` YC-ODANI — 小谷 · `QUALIFIED_PENDING` (short portrait; no portrait yet)
+
+- **Earlier outcomes:** `DEFERRED_EVIDENCE` (close), 2026-12-04 record above. **QA-K** (2026-12-21) also ruled `DEFERRED_EVIDENCE`: convergence met (VERIFIED); variation partly met (PROBABLE); constraints not met (PROBABLE), because each detail that cuts against the generic "helpful camper" sketch was a single undeveloped instance. QA-K's record is kept; it is superseded, not withdrawn.
+- **QA-K2 ruling:** `QUALIFIED_PENDING` (short portrait). Convergence VERIFIED; variation PROBABLE; constraints PROBABLE.
+- **Why the outcome changed.** QA-K credited the V19/s097 contact-sharing exchange to neither camper, because it graded those balloons UNCERTAIN, and it judged the s089 deference to be a single instance. QA-K2 had the neutral V19 pair adjudication, reopened the pages at full size with new crops, and found a second instance at s097: 小谷 proposes sharing contacts (PROBABLE), 小川 refuses, he doubts her reason (「そういうものかなぁ」, VERIFIED) and announces her refusal for her (PROBABLE).
+- **Identity:** 小谷 is the round-glasses man: PROBABLE (strong). At V13/0020 he addresses the woman as 小川 while she pours sugar (his tail; her drawn action). At V13/0013 she says 「小谷君」 while eating the fried rice he has served; that balloon's tail leans toward his torso, so it is PROBABLE alone. That the pair are 小川 and 小谷 is VERIFIED (V19/s098; caption s099). QA-K2's qualification attaches to the figure; if the V13/0020 tail were misread, the name would move to the other camper.
+- **Identity grades recorded, not resolved:** the 2026-12-04 record and QA-K graded the name VERIFIED (V13/0013); the pair adjudication graded the name-to-face mapping UNCERTAIN, with a weak lean the same way, having not opened V13/0013 or 0020; QA-K2 grades it PROBABLE (strong).
+- **Constraints QA-K2 relied on:** he is not a veteran authority (a one-year beginner, V13/0018; "followed after seeing it on TV", V19/s066); he is not endlessly accommodating (his private wish to laze, overridden, V19/s089); he is the conventional, sociable one of the pair (V19/s097); repeated habits (fried rice in both volumes; a maxim credited to his mentor).
+- **Limits of QA-K2:** it was not blind to the pair adjudication (it read the ruling after its own reading of the shared pages); it disagrees with the adjudication on one s097 balloon (the farewell above: adjudication PROBABLE 小川, QA-K2 UNCERTAIN); it did not read V13/0021–0048 in order, or V19 beyond s099; its line grades for V13/0011–0020 and V19/s048–s066 come from its reading before the adjudication comparison; its whole-series search used reduced-size contact sheets.
+- **Status:** `QUALIFIED_PENDING`. No portrait exists. A short monograph is outstanding at `05 Full-Series Synthesis/Individual Portraits/YURUCAMP_YC-ODANI_V01_V19_CHARACTER_MONOGRAPH.md`, after `YC-ODANI` is adopted. 小谷 is not `COMPLETE_AT_BOUNDARY`.
+- **Largest gaps:** personal history; interiority (one thought); no development across the two encounters; no context outside the pair-meets-Rin frame; the name-to-face mapping is PROBABLE.
+- **Next review trigger:** any further appearance of the pair after V19, or any page that names 小谷 beside a face.
+
+### Acceptance outcomes
+
+Each person below has an accepted individual portrait that passed both §5.5.1 reviews under the acceptance rule; each is now `COMPLETE_AT_BOUNDARY` for V01–V19.
+
+| Stable ID | Name | Outcome | Portrait | Reviews |
+|---|---|---|---|---|
+| YC-RIN | 志摩リン | `COMPLETE_AT_BOUNDARY` | [Document 02](../05%20Full-Series%20Synthesis/02_SHIMA_RIN_CHARACTER_VOICE_SOLITUDE_AND_RELATIONSHIPS.md) (revised 2026-12-21) | [acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md#3-results-by-person) |
+| YC-NADESHIKO | 各務原なでしこ | `COMPLETE_AT_BOUNDARY` | [Document 03](../05%20Full-Series%20Synthesis/03_KAGAMIHARA_NADESHIKO_CHARACTER_VOICE_CURIOSITY_AND_HOSPITALITY.md) (revised 2026-12-21) | [acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md#3-results-by-person) |
+| YC-CHIAKI | 大垣千明 | `COMPLETE_AT_BOUNDARY` | [monograph](../05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-CHIAKI_V01_V19_CHARACTER_MONOGRAPH.md) | [acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md#3-results-by-person) |
+| YC-AOI | 犬山あおい | `COMPLETE_AT_BOUNDARY` | [monograph](../05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-AOI_V01_V19_CHARACTER_MONOGRAPH.md) | [acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md#3-results-by-person) |
+| YC-ENA | 斉藤恵那 | `COMPLETE_AT_BOUNDARY` | [monograph](../05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-ENA_V01_V19_CHARACTER_MONOGRAPH.md) | [acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md#3-results-by-person) |
+| YC-TOBA | 鳥羽先生 | `COMPLETE_AT_BOUNDARY` | [monograph](../05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-TOBA_V01_V19_CHARACTER_MONOGRAPH.md) | [acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md#3-results-by-person) |
+| YC-SAKURA | 各務原桜 | `COMPLETE_AT_BOUNDARY` | [monograph](../05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-SAKURA_V01_V19_CHARACTER_MONOGRAPH.md) | [acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md#3-results-by-person) |
+| YC-AYANO | 土岐綾乃 | `COMPLETE_AT_BOUNDARY` | [monograph](../05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-AYANO_V01_V19_CHARACTER_MONOGRAPH.md) | [acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md#3-results-by-person) |
+| YC-EMA | 絵真 | `COMPLETE_AT_BOUNDARY` | [monograph](../05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-EMA_V01_V19_CHARACTER_MONOGRAPH.md) | [acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md#3-results-by-person) |
+| YC-MEI | 中津川メイ | `COMPLETE_AT_BOUNDARY` | [monograph](../05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-MEI_V01_V19_CHARACTER_MONOGRAPH.md) | [acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md#3-results-by-person) |
+| YC-AKARI | あかり | `COMPLETE_AT_BOUNDARY` | [monograph](../05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-AKARI_V01_V19_CHARACTER_MONOGRAPH.md) | [acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md#3-results-by-person) |
+| YC-RIN-GRANDFATHER | Rin's grandfather, 新城 | `COMPLETE_AT_BOUNDARY` | [monograph](../05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-RIN-GRANDFATHER_V01_V19_CHARACTER_MONOGRAPH.md) | [acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md#3-results-by-person) |
+| YC-SAKI | 咲, Rin's mother | `COMPLETE_AT_BOUNDARY` | [monograph](../05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-SAKI_V01_V19_CHARACTER_MONOGRAPH.md) | [acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md#3-results-by-person) |
+| YC-OGAWA | 小川 | `COMPLETE_AT_BOUNDARY` (short portrait) | [monograph](../05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-OGAWA_V01_V19_CHARACTER_MONOGRAPH.md) | [acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md#3-results-by-person) |
+| `PROPOSED` YC-ODANI | 小谷 | `QUALIFIED_PENDING` (short portrait) | none yet | — |
+
+**Totals:** 29 assessed: 14 `COMPLETE_AT_BOUNDARY`, 1 `QUALIFIED_PENDING`, 14 `DEFERRED_EVIDENCE`, 0 `OPEN`, 0 `REASSESS_AFTER_REVISION`. The 14 other deferred outcomes in the 2026-12-04 summary are unchanged. Document 04 keeps its comparative role and does not replace the Chiaki, Aoi and Ena monographs.
+
+**Required next steps, as of this date:** steps 1–4 of the 2026-12-04 list are met for the 14 people above (step 1 for the three adopted IDs; step 2 by the QA-O, QA-K and QA-K2 rulings). For 小谷, step 1 (adopt `YC-ODANI`), step 3 (a short portrait) and step 4 (both reviews) remain. Under step 7 the character layer at the V01–V19 boundary is not complete while 小谷 lacks an accepted portrait.
+
+### Corrections to earlier qualification records
+
+The portrait reviews found five earlier qualification records wrong or too broad on a page. The original wording above is kept; the corrections are entered in the claim-revision ledger: YC-AKARI V09/0085 (CR133), YC-CHIAKI V08/0139 (CR134) and V03/0151 (CR135), YC-TOBA V04/0129 (CR136), YC-SAKI V08/0046 (CR137), and YC-ENA (CR138, with the note below).
+
+**Correction note on the YC-ENA record (2026-12-21).** The YC-ENA record above gives as its reason that she "refuses to act on others' behalf". That wording is kept, but it is too broad. At V01/0061 Ena goes to the club in Rin's place, and V01/0062 is the first page that shows her surname (斉藤さん). The refusal holds for acts whose meaning depends on who performs them, such as the gift (V02/0070). Source: the Ena portrait's fidelity review, which checked V01/0059–0062 and V02/0070 at full size and graded the record's phrase `SUPPORTED_NEEDS_QUALIFICATION` ([acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md); [CR138](YURUCAMP_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#portrait-ledger-and-adjudication-corrections--2026-12-21-cr133cr154)). The review also recommends citing V01/0062 as the first surname page and removing V01 from the volumes the record lists as not checked.
 
 ## Model-use limits
 
