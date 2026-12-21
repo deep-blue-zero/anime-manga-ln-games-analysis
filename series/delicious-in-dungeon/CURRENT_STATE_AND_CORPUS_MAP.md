@@ -3,11 +3,11 @@ title: "Delicious in Dungeon — Current State and Corpus Map"
 artifact_id: DUNGEON_MESHI_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
 series: delicious-in-dungeon
-version: "1.6"
+version: "1.7"
 status: canonical
 authority_generation: DUNGEON_MESHI-INITIAL
-authority_scope: "Canonical foundation navigation, verified witness gate, active V01–V14 run state through V04 closeout"
-source_boundary: "V01–V04 main narratives admitted (DM-JP-V01-W01 through DM-JP-V04-W01; in-volume bonuses excluded); V05–V14 byte-verified and unadmitted; V05 queued next"
+authority_scope: "Canonical foundation navigation, verified witness gate, active V01–V14 run state through V05 closeout"
+source_boundary: "V01–V05 main narratives admitted (DM-JP-V01-W01 through DM-JP-V05-W01; in-volume bonuses excluded); V06–V14 byte-verified and unadmitted; V06 queued next"
 created: 2026-11-15
 last_updated: 2026-12-21
 supersedes: []
@@ -29,18 +29,18 @@ project_initialization:
     - DUNGEON_MESHI_STATE_AND_EVIDENCE_LEDGER.md
     - DUNGEON_MESHI_CLAIM_AND_FORECAST_LEDGER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: V05
+  next_permitted_operation: V06
 sequential_execution:
   run_id: DM-RUN-20261220-V01-V14
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V14
-  committed_high_water_mark: V04
-  next_candidate_operation: V05
+  committed_high_water_mark: V05
+  next_candidate_operation: V06
   confirmation_between_units: false
   run_state: active
-source_admission: V01_V04_MAIN_NARRATIVE_ADMITTED
+source_admission: V01_V05_MAIN_NARRATIVE_ADMITTED
 run_authorization: OWNER_AUTHORIZED_CONTINUOUS_SEQUENTIAL_V01_V14_MAIN_NARRATIVE
 supplemental_execution:
   current_state: CLOSED_AWAITING_COMPONENT_ADMISSION
@@ -52,7 +52,7 @@ recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 
 The canonical destination is `series/delicious-in-dungeon/`. This project follows Ryoko Kui’s manga **ダンジョン飯**, also called **Dungeon Meshi**, in Japanese. The collected manga is the governing narrative lane.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner-authorized run `DM-RUN-20261220-V01-V14` (`continuous_sequential`, Japanese main-narrative volumes `V01`–`V14`, `confirmation_between_units: false`) is **active** with `committed_high_water_mark: V04`. Both `next_permitted_operation` and `next_candidate_operation` are **V05**. Each volume is admitted only at its own sequential frontier, and independently scoped in-volume bonus narrative (`おまけ`) remains segregated and unadmitted under `CLOSED_AWAITING_COMPONENT_ADMISSION`.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner-authorized run `DM-RUN-20261220-V01-V14` (`continuous_sequential`, Japanese main-narrative volumes `V01`–`V14`, `confirmation_between_units: false`) is **active** with `committed_high_water_mark: V05`. Both `next_permitted_operation` and `next_candidate_operation` are **V06**. Each volume is admitted only at its own sequential frontier, and independently scoped in-volume bonus narrative (`おまけ`) remains segregated and unadmitted under `CLOSED_AWAITING_COMPONENT_ADMISSION`.
 
 ## Start here
 
@@ -72,6 +72,7 @@ The canonical destination is `series/delicious-in-dungeon/`. This project follow
 | `V02` | `DM-JP-V02-W01` | Chapters 8–14 (`第8話 キャベツ煮` – `第14話 水棲馬`; `i0001`–`i0185`, `i0194`–`i0199`) | [V02 deep reading](readings/DUNGEON_MESHI_V02_DEEP_READING.md) | [V02 checkpoint](checkpoints/DUNGEON_MESHI_V02_CHECKPOINT.md) | `i0186`–`i0193` (`おまけ モンスターよもやま話 -2-`) |
 | `V03` | `DM-JP-V03-W01` | Chapters 15–21 (`第15話 雑炊` – `第21話 大ガエル`; `i0001`–`i0191`, `i0194`–`i0199`) | [V03 deep reading](readings/DUNGEON_MESHI_V03_DEEP_READING.md) | [V03 checkpoint](checkpoints/DUNGEON_MESHI_V03_CHECKPOINT.md) | `i0192`–`i0193` (`おまけ モンスターよもやま話 -3-`) |
 | `V04` | `DM-JP-V04-W01` | Chapters 22–28 (`第22話 地上にて` – `第28話 炎竜 6`; `i0001`–`i0185`, `i0194`–`i0199`) | [V04 deep reading](readings/DUNGEON_MESHI_V04_DEEP_READING.md) | [V04 checkpoint](checkpoints/DUNGEON_MESHI_V04_CHECKPOINT.md) | `i0186`–`i0193` (`おまけ モンスターよもやま話 -4-`) |
+| `V05` | `DM-JP-V05-W01` | Chapters 29–35 (`第29話 炎竜《レッドドラゴン》7` – `第35話 掃除屋`; `i0001`–`i0197`, `i0202`–`i0207`) | [V05 deep reading](readings/DUNGEON_MESHI_V05_DEEP_READING.md) | [V05 checkpoint](checkpoints/DUNGEON_MESHI_V05_CHECKPOINT.md) | `i0198`–`i0201` (`おまけ モンスターよもやま話 -5-`) |
 
 All fourteen Japanese KADOKAWA Harta Comix EPUB witnesses (`DM-JP-V01-W01` through `DM-JP-V14-W01`, 2,946 spine image occurrences at `1440x2048` right-to-left layout) passed fresh SHA-256, ZIP CRC, container and deterministic spine-mapping checks before gate opening, without exposing future narrative pages or later-volume tables of contents to analytical contexts. Independent foundation review verified all sixteen initiation duties across the existing method, architecture, source register and paired ledgers; no structural rebuild or extra ledger was needed.
 
