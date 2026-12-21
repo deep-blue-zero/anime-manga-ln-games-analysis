@@ -4,8 +4,8 @@ series: LLS
 artifact_id: LLS-A-T-S07
 artifact_type: specialist_synthesis
 generation: V2.5
-version: '1.0'
-date: '2026-12-20'
+version: '1.1'
+date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
 source_continuity: Japanese television
@@ -205,7 +205,7 @@ It’s an astonishing place to spare us the details of an election. At the assem
 
 What the assembly *can* give us is the body of the school at the disposal of a terrified speaker. First Mei, Shiki and Natsumi, each with a different remedy, all in the space of a few seconds. Then the former president in a particularly good position to do something about a toppling microphone. Nanami and the chair by the curtains to watch. The confidence with which we can place those last two, especially the adult, is one return on bringing the observations of the office earlier in the year to bear on this scene. The help we see Ren give makes her quiet assurance that Kinako has help particularly moving. A little later Kinako can give some reassurance of her own, back in the council room, in an ending as familiar as っす. Watch the embarrassment give way to the undertaking in ます. Very little has had to change in the room for the president and her senior to find themselves once again in different relations to one another (S3E10 CR3927, CR3993–3996, CR4789, LLS-MD-S3E10-10, S3E11 E284–293, CR4595).
 
-The school idol club’s solution to its own problem of succession is particularly rough on the person appointed. Shiki addresses Mei as 部長, club president, and reports that everybody decided some time ago. News to Mei. Tomari is prepared to reconsider something, very likely about practice. It’s Mei who sets the condition for taking the job. Shiki must be her deputy. 喜んで, gladly, comes the answer. We get to hear the agreement and miss the proceedings by which the others had settled on Mei. Neither the ability to write a song nor the standing to speak for the school settles who will lead the six (S3E12 E194–225, CR4253–4256, CR4349, CR4524, CR4758, CR4773).
+The school idol club’s solution to its own problem of succession is particularly rough on the person appointed. Shiki addresses Mei as 部長, club president. Mei orders more work before asking who the president is. Shiki names her. Tomari is prepared to reconsider something if Mei objects, very likely the practice schedule. Mei protests that she hadn’t heard about the appointment. Shiki tells her everybody decided a little while ago. It’s Mei who sets the condition for taking the job. Shiki must be her deputy. 喜んで, gladly, comes the answer. We get to hear the agreement and miss the proceedings by which the others had settled on Mei. Neither the ability to write a song nor the standing to speak for the school settles who will lead the six (S3E12 E194–225, CR4253–4256, CR4349, CR4524, CR4758, CR4773).
 
 ## Certificate number one
 
