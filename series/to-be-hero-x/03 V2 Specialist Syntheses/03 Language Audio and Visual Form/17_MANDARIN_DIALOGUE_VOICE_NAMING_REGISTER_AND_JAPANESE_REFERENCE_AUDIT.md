@@ -7,7 +7,7 @@ generation: V2
 phase: 5
 specialist_number: 17
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation and comparisons in §§4, 10–11, 15, 24, 26, 28, 35, 38–40 and 46 including original-speed Mandarin WEB excerpts; selected original-speed Mandarin WEB returns and native text checks under TBHX-AV-E01-001 LL1–11 and TBHX-AV-E08-001 CY1–9
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation and comparisons in §§4, 10–11, 15, 24, 26, 28, 35, 38–40 and 46 including original-speed Mandarin WEB excerpts; selected original-speed Mandarin WEB returns and native text checks under TBHX-AV-E01-001 LL1–11 and TBHX-AV-E08-001 CY1–9 and TBHX-AV-E11-002 QR1–12
 canonical_home: 03 V2 Specialist Syntheses/03 Language Audio and Visual Form
 acoustic_scope: Lexical/discourse voice is canonical; pitch, timbre, breath, tempo, vocal placement, laughter, singing technique, and complete character-acoustic profiles remain outside this document unless directly auditioned in a cited local evidence artifact
 primary_claim_keys:
@@ -155,7 +155,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-18
 last_updated: 2026-12-21
-revision: AV-2026-12-21C
+revision: AV-2026-12-21D
 ---
 
 # Mandarin Dialogue, Voice, Naming, Register, and Japanese Reference Audit
@@ -171,7 +171,7 @@ The word **voice** has two different meanings and they must remain separate:
 1. **Discourse voice** — vocabulary, sentence type, self-reference, modality, address, register, metaphor, habitual contrast, and the social position from which a character speaks.
 2. **Acoustic voice** — pitch, timbre, breath, tempo, vocal placement, hesitation, laughter, crying, whisper, projection, overlap, and sung performance.
 
-This document is canonical for the first category. **Revision AV-2026-12-21C** extends A and B and draws on direct listening with sampled moving picture and native stills in selected passages (links in §§4, 27, 38–40). W is seconds on the Mandarin WEB source clock. Acoustic claims remain local to the audition record. Document 19 has the comparative responsibility. No uninterrupted full-season audition is claimed.
+This document is canonical for the first category. **Revision AV-2026-12-21D** extends A through C and draws on direct listening with sampled moving picture and native stills in selected passages (links in §§4, 27–28, 38–40). W is seconds on the Mandarin WEB source clock. Acoustic claims remain local to the audition record. Document 19 has the comparative responsibility. No uninterrupted full-season audition is claimed.
 
 The governing thesis is:
 
@@ -770,17 +770,19 @@ In the hall Luo can throw `都是托你的福` at her like a curse. Later a sing
 
 ## 28. Liu Yuwei / Queen and Bowa: rules, rupture, and competing legitimacy
 
-Queen’s register is unusually explicit about institutions:
+Queen and Bowa fight in the language of institutions.
 
 - rules;
 - order;
 - reform;
 - overthrow of the Trust Value system;
-- loopholes;
+- `漏洞`, loopholes, in Bowa’s general claim about rules (E12 W843–847),
 - rupture;
 - rebuilding.
 
 The upper line at E08 W885.75 already carries `我将推翻信赖值体系` while the nearer conversation holds the ear. E11 W357.5 gives the pledge more space. Compare the 28-year formula above E08 W844.5, E11 W315.75 and the explicit date at E13 W172.75. A lost parallel caption can make a later episode seem to introduce a political position for the first time (formal §18.7).
+
+Read the speech with [the native E11 list in QR1](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md). At W270.750 `信赖来自于他人 但更来源于自己` retains both contributors. `更` ranks them. At W281.792 keep `能够成为英雄` between her self-belief and changing the world. Two later gaps in the reconstructed text make the argument for reform sound thinner than it is. A measure that amounts to drinking poison to quench thirst (`饮鸩止渴`, W332.417) can leave the protected people worse off. A will that resists definition can still, for her, need correct guidance. Keep `只有` with `才能` at W342–344. She makes the guidance a necessary condition of better order.
 
 When Liu Zhen reaches the plan for her eighteenth year, Queen’s `爸` cuts across his `我们` (E08 W934.667, CY7). Reject `父亲` in this turn. The address and her claim to set the timetable herself occupy the same exchange. Japanese 205 has `パパ`, later on this clock.
 
@@ -788,7 +790,15 @@ When Liu Zhen reaches the plan for her eighteenth year, Queen’s `爸` cuts acr
 
 Qīng's `女王前辈` places Queen in a professional lineage. In E12 Queen thanks her as `小青` (CY7 W558–560). Compare the director addressing the child in E08 W1121.417 and Micky talking about her in E10 W849.500. The familiar form alone cannot specify which of these relationships is at work.
 
+Within one meeting `小强前辈` becomes `小强哥哥` when Qīng asks for Big Johnny (E11 W1112.875, 1154.750). In between she acknowledges uncertainty about her power, **Queen** calls luck `辩证的`, Qīng agrees. The strongest generalization and the curt refusal of help come from the same mouth (QR4). And it is Queen again who can later say `我马上回去` (E12 W720.667). What the first encounter made a question of causation has become a question of coming home.
+
 Bowa’s self-description through `无所不用其极` is harsher than a generic line about trying hard. The Japanese witness softens it toward relentless effort. Mandarin better preserves the willingness to use every means.
+
+Listen across the episode break. `原来` has a pause after it before `你是他的女儿`. Bowa has just received the information. In E12 the names on her phone and `果然` join discovery to confirmation (E11 W1370–1378, E12 W138–150, QR6). It is possible to hear a person satisfy herself of something the evidence still cannot establish. Her later `这一枪虽然早有预谋` keeps an agent out of the sentence as surely as the next clause puts a cost in it. What was planned, who planned it and what she risked require three separate judgments.
+
+Listen also for the change of address. Queen says `你的歌声` at the office, `她的歌声` over the music. At W555.167 `第一次听到了自己内心从未有过的声音` gives both a first hearing and a voice she has never had within her. In the car she tells Qīng `让我感受到了` before `内心中的另一个声音` (W1350.875–1352.583). The friend has let her **feel** another voice. The picture over the earlier speech holds both possibilities together. Compare the simultaneous lyric `希望你能听见` with its English “I hope you'll feel it, too” (QR7, QR11). We can read across the lines without having to decide that Queen quotes the lyric.
+
+Follow `资格`. Bowa asks what right Queen has to criticize. Queen's reply when Bowa talks about giving up X is `你根本没资格这么说` (E12 W1008.542, QR9). Japanese 207 makes this an explicit correction of her status as X. In Mandarin look later, to W1182–1185, for the specific loss of eligibility to enter (QR10). Between those uses Queen concedes a point, insists on rupture and argues for strengthening oneself. Keep `当然也能`. It makes the extension sound like something Bowa should have been able to work out for herself.
 
 ---
 
@@ -985,7 +995,7 @@ Some Japanese lines change emphasis:
 - E10 Japanese 305–308 retains the wife request but loses the message to a daughter printed above a parallel line (CY6 W1320–1324). Japanese 332 has hope where the WEB presenter says `祝福`. Hope also occurs on the portrait and in the crawl. Preserve each surface (CY7 W1400–1411).
 - E18 `恐惧值` becomes particle-oriented `恐怖粒子`.
 - Shang De’s `武器 / 花瓶` becomes `マシン / 人形`.
-- E11’s Trust line foregrounds self-cultivation more strongly than the Mandarin balance between others and self.
+- E11 Japanese 30 foregrounds self-cultivation more strongly than the Mandarin balance between others and self.
 
 None of these makes the Japanese “wrong.” Each is a translation decision with interpretive consequences.
 

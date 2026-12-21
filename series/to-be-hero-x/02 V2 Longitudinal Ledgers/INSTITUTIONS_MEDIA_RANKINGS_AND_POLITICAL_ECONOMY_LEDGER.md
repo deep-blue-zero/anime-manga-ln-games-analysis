@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-revision: AV-2026-12-21C
+revision: AV-2026-12-21D
 ---
 
 # Institutions, Media, Rankings, and Political Economy Ledger
@@ -935,6 +935,15 @@ Read IN-019–024 with [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targete
 - E04 W314–376, W411–486. Juān jiě proposes to erase God Eye's and Xiao's knowledge. Neither erasure is demonstrated. `忘仔` is Wàngzǎi, famous for `铁拳`, also a sobriquet and the cast designation (W1360.500). Keep the Japanese names in their own witness. Shang De orders interception of the broadcast about the boxer. The reply comes over the phone. His forecast of depletion depends on the spread of the allegations. The defeat makes it persuasive without verifying the precise loss or the charges.
 - W529–546. The agency uses an advertisement from the mailbox. `最新` on screen, probably `最先` in the reply. Leave its order in the queue open. Compare Juān jiě's later undertaking to blame Qishi while attention is elsewhere (W1273–1277).
 - W1187–1210. Zac wants to sign Lin. The line carries into another room. Current comparison with E07 supports Yan Mo as the library viewer. The question about the name sounds different again, likely Micky's. No acquisition by FOMO follows from that attention. The return to the old Trust level is a report to Shang De. Tenth place is retained according to the news. Separate the poster from the episode title at W1331–1339.
+
+### AV-2026-12-21D · What can the institution know?
+
+Use [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) for the following amendments. W counts Mandarin WEB seconds.
+
+- **IP-041–047.** E11 W325–410. The charge against the Commission includes damage from heroes' disputes and a remedy likened to poison. The right kind of guidance remains a condition of improvement. Ken warns about a scandal. Micky sees the prospect of many women. He can still remind one individual of the debt he thinks she owes him (W772–782). Keep the reading of pressure open to the fact that both women reject a gift. No verified instruction to concede (QR1–2).
+- **048–049.** The announcer's report concerns entry. Public use of X after his victory coexists with Micky’s report about city records. **Micky** goes to the top of the tower. Liu Zhen receives his call. No further check of the tournament register follows. Compare the E12 display, SSS despite the unknowns, a bad relationship with Yan Mo, NINE suspected of association, an encounter recorded and another identity under investigation (QR5, QR8). Leave sponsorship, location of the winner and depth of official knowledge open.
+- **050–052, 056.** The former reporter in the dossier is 48. Queen is listed as 23. A shared surname and a named father are very different evidence from a meeting to fix a result. Liu's story that he made a copy of cabin sound through connections has no filmed transfer here. Queen identifies a custodian. Bowa can claim a place in the Commission's history by a different route. Her premeditation statement leaves the planner unnamed (QR6–7).
+- **053–055, 057.** The opponents debate who has standing to speak before Queen tells Bowa she is ineligible. Treat loss of a place among the ten as Queen’s assertion at W1182–1185. The printed nineteenth eve precedes the fight. The tournament is over by the time she awakens. Preserve the tension between reported absence through injury and a desire to compete (QR8–11).
 
 ### Current source qualifications — E18 research display and E24 public ranking account
 

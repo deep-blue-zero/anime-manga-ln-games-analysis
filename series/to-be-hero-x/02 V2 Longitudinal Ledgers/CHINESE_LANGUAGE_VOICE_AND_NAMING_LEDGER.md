@@ -11,7 +11,7 @@ status: canonical
 source_boundary: Mandarin hardsub reconstruction and visible Chinese text through E24; aligned Japanese captions as secondary witness; official multilingual naming sources used only for crosswalk reconciliation; targeted WEB listening and native caption checks in §14, including E01 and E10 under TBHX-AV-E01-001 and TBHX-AV-E08-001
 primary_language: Mandarin Chinese
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03A stabilizes lexical/register evidence but does not claim a fresh full-season acoustic audition
-targeted_revision: AV-2026-12-21C extends AV-2026-12-21A and B, Mandarin WEB listening and native text checks
+targeted_revision: AV-2026-12-21D extends AV-2026-12-21A through C, Mandarin WEB listening and native text checks
 crosswalk_file: TBHX_NAME_LOCALIZATION_CROSSWALK.md
 naming_policy_revision: 2026-08-16_phase2_t03a_first_systematic_audit
 supersedes: []
@@ -399,6 +399,16 @@ Use [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/T
 - **CL-011, 018–021.** Breakfast denial, name at home, the work behind the ads and the proposal belong to distinct turns. A month and later a week intervene (E02 W552.917 and W663.708). The fist confirms what Wreck says conversation has already told him. Restore `他的拳` (W1028.458). The question of direction first gets a television answer. Keep the recruiter's `敬畏` (W1369.083) beside Fear. Apply NM-005–006 to the Qishi change.
 - **CL-014, 030–032.** In E03 keep `强迫症` in its conversational setting (W1272–1281). Restore `还给我` in Wolf Girl’s demand at W1022.417. Firm Man tells Lin `做自己就好` at W1316.125. In E04 W700.667 the extra `你` matters. The E02 statement of uncertainty and refusal belongs to Xiao again in E03 and E04. Use the signal comparisons in LL8.
 - **E04 table and cautions.** Read `我并不是奈斯` at W599.375. Keep `最新` in the caption at W544.917 against possible `最先` in speech. Restore `为了潇月卿` at W868.500 (cue 168), `使王八拳的小丑` at W988.250 (193) and `憎恨` at W1312.125 (252). At W991.125 retain written `为` and likely spoken `给`. The pitch `人人也皆可为英雄` loses `也` when Lin answers (W529.667, W995.833). For Wàngzǎi, Qishi and the FOMO handle see crosswalk v2.4.
+
+### E11–12 · AV-2026-12-21D
+
+Use [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) with Documents 09 and 17. W counts seconds from WEB start. Amend the local record in §15 as follows.
+
+- **CL-077–081.** Read `信赖来自于他人 但更来源于自己` (E11 W270.750–273.250). Keep `能够成为英雄`, `饮鸩止渴`, `只有给予正确的引导` and `才能建立更好的秩序`. Preserve displayed `励志` at W364.167, with the possible idiom `立志`. QR1 gives the hardsub repairs, including `谁说我想捧她一个人了` in Micky's reply.
+- **082–088.** `差点就让她突破了规则` (W883.833), a close call. **Queen** supplies `辩证的` and `没有唯一的衡量标准` about luck, **Qīng** assents (W1132–1138). Compare her `小强前辈` and `小强哥哥` before and after offering luck to Queen. For `你是他的女儿` assign the recognition to **Bowa** both times. Retain the separate English rendering in QR6.
+- **090–094, 101–102.** Keep `无所不用其极` and `超越和掠夺` beside `巧取豪夺`. At E12 W292.417 `这一枪虽然早有预谋` leaves agency implicit. Separate the charge of taking shortcuts (W731.542) from the jinx epithet (W879.542). Compare `你有什么资格说我` (W877.417) and `你根本没资格这么说` (W1008.542). The second returns an objection about the right to speak. JA207 turns it into an explicit correction of status. Lost eligibility appears later still (W1182–1185).
+- **095–098.** Bowa gives `一定范围内`, then `就必然会有漏洞`. Distinguish `流星` (W1077.333), `不破不立`, `规则既能约束他人` / `当然也能强化自己` and `速攻` (W1147.167–1147.917). See QR9–10 for the range missing from JA176–177, the unconfirmed imperative in JA197 and the different logic of JA226.
+- **099–100.** `第一次听到了自己内心从未有过的声音` concerns a first hearing of a voice she had never had within her (W555.167). With `让我感受到了` and `内心中的另一个声音` she credits Qīng with letting her **feel** another voice (W1350.875–1352.583). The Year 39 card at W1270.250 comes after the hospital. The answer in the car breaks off after `原来`.
 
 ## 15. Prospective episode ledger — preserved
 

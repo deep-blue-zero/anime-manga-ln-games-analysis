@@ -11,7 +11,7 @@ status: canonical
 source_boundary: Mandarin-primary audiovisual Season 1 E01-E24; frozen episode readings, frame/contact-sheet evidence, motion/video audits, credits/epilogue audits, and the E24 future-facing credits-coda audit
 visual_status: Full-series formal stabilization complete
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03B preserves verified local audio/performance evidence but does not claim a fresh full-season acoustic audition
-audition_addendum: Original-speed Mandarin WEB excerpts and timing tests in §§2C–2E
+audition_addendum: Original-speed Mandarin WEB excerpts and timing tests in §§2A and 2C–2E
 legacy_id_policy: Phase-1 VF identifiers are episode-local and may repeat; current full-series findings use unique P2-VF identifiers
 targeted_av_evidence_ledger: TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
 post_t03b_addenda: 5
@@ -19,7 +19,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-21
-revision: AV-2026-12-21C
+revision: AV-2026-12-21D
 ---
 
 # Visual, Audio, Motif, and Form Ledger
@@ -99,20 +99,19 @@ This progression does not mean the season steadily abandons one style for anothe
 | `P2-VF-18` | **Zero and X are formally opposed as totalized world-image versus revisable plurality.** | Zero's monumental/cruciform god form; X's multiple states and ordinary exits | The Commission cannot rely on personality alone as constitutional control. |
 | `P2-VF-19` | **The tournament converts heterogeneous lives and visual worlds into one commensurable ranked field.** | E24 common volumetric arena after causal montage | Do not infer that X causes every entrant's rendering or that commensuration is wholly illegitimate. |
 | `P2-VF-20` | **Sound and music can carry relation, role, synchronization, and public affect even where fine acoustic analysis remains deferred.** | Qīng/Luo songs, Shindig performance, broadcast sound, Ghostblade listening, credits-song structures | Full leitmotif, vocal, instrumentation, and mix claims remain for the later specialist pass. |
-| `P2-VF-21` | **Queen's immediate post-X collapse makes epistemic and jurisdictional failure spatially legible.** | Targeted E11 motion/still review: Queen moves from gold/white tournament regalia and upright rule-bearing posture to private clothing, floor-level contraction, face-hidden withdrawal, and a bottle-filled room after an unexplained defeat | Strengthens the magnitude of destabilization; does not prove her political diagnosis false, diagnose depression/alcohol dependence, or establish exact bottle contents. See `TBHX-AV-E11-001`. |
+| `P2-VF-21` | **Queen’s difficulty in making sense of her defeat changes how she occupies space.** | E11 regalia, unexplained defeat, sofa and remote. E12 face hidden at floor level, answering a visitor, reaching for Qīng. | Distinguish the two episodes, the two visits to the door and two credits given to song. Withdraw the drinking inference. See §2A. |
 
 
 ## 2A. Post-T03B targeted audiovisual addendum
 
 ### P2-VF-21 — Queen after X: contraction after failed legibility
 
-A later targeted review of the continuous E11 tournament-final/aftermath clip strengthens an earlier formal claim without reopening the prospective E11 body. Queen enters the X final in the season's most legible sovereign-author register: gold/white regalia, crown-like headpiece, staff/weapon, upright posture, and rule-bearing public identity. The unexplained defeat leaves her supine and visibly unable to interpret the event. The sequence then moves through public narration of the new X into a private room where Queen is out of hero presentation, seated low on the floor, folded around her knees, and eventually face-hidden. Multiple bottle-like containers occupy the same domestic field, and the continuous clip shows her handling/drinking from one.
+See `TBHX-AV-E11-001` and its correction in [QR1–13 of TBHX-AV-E11-002](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md). Samples and native presentations for movement and count, original-speed WEB sound for delivery. A further signal test appears in QR5. Four uses of `P2-VF-21` follow.
 
-The strongest formal inference is **spatial contraction after epistemic/jurisdictional failure**. Queen normally expands herself into public space through rule, geometry, rank, and authored presentation. After X, the body becomes small inside a large room. The scene therefore gives physical duration and spatial form to the conceptual wound already identified in E11: the system can name X before Queen or the bureaucracy can explain him.
-
-The bottle field strongly codes solitary drinking, but exact beverage contents remain an inference unless separately verified. Do not diagnose depression, dependence, or permanent ideological collapse from this sequence.
-
-Canonical evidence entry: `TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md` → `TBHX-AV-E11-001`.
+- **Three kinds of victory.** At the sixteenth final Bowa extends her hand to Smile. The announcement begins before the winner is named. We have time to see a child suspended above a roof and to worry about her. The last little drop is on a golf course. Queen saves a girl, Bowa wins a title and Micky can lay claim to a hole in one. Sound helps him appear to have managed all three outcomes. He missed nothing on the green. His control of the two women is another question (QR1–2, E11 W544–793, `P2-VF-13`).
+- **Where a contest should be.** Compare the fist still advancing inside the gold (QR3) with the eighteenth final (QR5). The small end approaches the ground, edges vanish and the view returns on closed eyes. A sharp crack under the whitening links the gap to six later examples in E23 and E24, much more securely than to the E22 splash. What the ear can recognize need have no visible cause here. Do not supply the strike, a visible finger snap, the completion of a rule or an exact duration in the world of the story (E11 W1229–1253, `P2-VF-15`).
+- **From the screen to the door.** Gold and white, the crown, the shaft, then a view of the winner on television. A remote in Queen's hand, a comic, a click. A shaft of light across her face. A post on a phone can still bring the humiliation back. Keep E11 W1271–1304 apart from E12 W50–68 and W358–419. In the second episode a sofa big enough for a recumbent adult looms above the woman folded on the floor. Bottles are visible. Withdraw the earlier claim of drinking. Voices seem to come through a wall, then clear as we join a speaker outside. She looks up in stages. The first glimpse of an eye comes as Little Johnny talks of Qīng. It takes the prospect of Liu leaving for DOS to elicit an answer (QR5–7).
+- **Two ways to return.** The office touch brackets a performance, a viewer, two figures against white and words across a song. The gift in the E11 lyric can be heard again in the plural when Qīng embraces her at the hospital. In between, Queen returns to public action. Gold contracts around one danger and spreads in response to another. In the fight, color can survive a passage into hatching. The earlier `流星` differs from `速攻`, whose 19 presentations as writing begin after the shaft is already advancing. No measure of attack speed follows. Correct VF-072 below. Queen has left the bed by W1206.250. She twice insists she must go. The bulletin places the tournament last week. She turns to the screen. Her breath is still audible under the announcer. There is time for an embrace to look painfully one-sided before we see her arms return (QR7–12, `P2-VF-20`).
 
 
 ## 2B. Post-freeze written-evidence qualification — E16–E18
