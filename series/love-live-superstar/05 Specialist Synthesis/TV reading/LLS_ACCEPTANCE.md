@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-T-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.0'
+version: '1.1'
 date: '2026-12-20'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -121,3 +121,59 @@ The last revision also keeps the written opening なんですけど… distinct 
 | M-REN-FATHER | `ef037519c1db5585807ff8918093bafb33db901a1c5ce25803752600980a2f6f` | Same | `acb5264d3cea9e13e236c74451c474d5642a20a61b8cd92a4ac3a25ba324b78b` |
 | M-SAYA | `8b8a6819850621f24138546ad737cccd8c04b14909b8320f24f42a700142bff3` | Same | `f2b95ab07cbaf034ac1401bd2058c106f377fdbc50d10103a5a14ec176fc82b8` |
 | M-HEADMISTRESS | `0818a18f9d515ed4854f6a46c614569ba1f55024155efa8bf707f9f19ae56330` | `76ad5b6d6d86c8aa64dd4b5b4a51da68ef948204702c39d66712fa4cc591d887` | `7f1ca34d385ac02b7ed11572a5d78f9ebfca7b050ce13789a485da1a66e0246c` |
+
+## Competition, music, speech and staging
+
+The integrator wrote these four studies from the T record with the prior exposure disclosed above. A fresh critic limited to T read all four manuscripts and tested their evidence and mutual boundaries. The critic checked all 96 input hashes and located all 404 distinct claim decisions in those drafts. That count concerns routing. The semantic check used selected passages from the originals, amendments, season checkpoints, the five cumulative ledgers, AV indexes, later corrections and decisions. It included origins, middle cases, counterexamples and conclusions, and exchanges within and between the three intakes, the champions, families, helpers and officeholders. The integrator tested the objections against T, corrected the texts and checked selected Japanese subtitle events in their locked bundles. Neither role undertook new viewing, listening or signal measurement.
+
+Accept all four after the changes below. This establishes the specialist findings for testing by other T authors. It leaves the final confrontation of hypotheses and the full-series review to the completed set. The earlier [four-index delivery](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/12a85f3c5ca3c0540003e64b384ce0df7a89233b) passed its [integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/50692486937).
+
+### S08
+
+[Who gets to say it was good?](08_LOVE_LIVE_COMPETITION_TALENT_MERITOCRACY_AND_RECOGNITION.md) · Competition
+
+Keep the objection that the winner has an interest in changing what counts. In S2E11 Kanon can compare the desire to reach people while leaving Margarete’s question about technique unanswered. The parties to 一つになれたら remain implicit. The interview, Natsumi’s later report, Kanon reading an anonymous objection and the article give different people different powers. Corrected the order and the owner of each exclusionary wish (CR2238–2242, CR2250). No official ban follows. The warning about conflating speakers applies even when one of them reads the other aloud.
+
+Sumire initiates renewed effort after the first Tokyo loss, Ren agrees and Kanon specifies winning. Retained Yae’s apology and separated Chisato’s earlier appraisal from the later performance. Restored Sumire’s veto, the conditional change in the transfer offer and the difference between wanting a contest and requiring a declared win. The pupil petition cannot decide a tally. Margarete and Sumire recognize each other’s side or particular ability before the eleven answer. The two prizes both carry Liella!’s name. The change from school to group in accounts of precedent, and Mao’s かも before we see the evidence, prevent a stronger claim. Use CR4432–4433, CR4441, CR3643, CR3713–3714, CR4511–4512 and CR4788.
+
+### S09
+
+[The second entrance](09_MUSIC_SONG_PERFORMANCE_AND_DRAMATURGY.md) · Musical dramaturgy
+
+A song can commemorate decisions already made. That explains a great deal of the last school concert. It explains less about the answer coming from Kinako inside the roof number, or words heard in other singers’ mouths after her experiments. The four middle-year members have a practical reason to listen for a choral solution. Eleven verses or eleven successive centers invite different objections. The place and live status of the heard singing remain open.
+
+Restored Keke’s presence in the street, Chisato’s light and the limits on the causal sequence around Sumire’s repair. Distinguished Kanon’s apology from Yae’s, Kinako’s breath from Sumire’s judgment and Mei’s playing from accepting a commission. Under the enlarged Keke and Kanon the three backs are Natsumi’s, Kinako’s and **Ren’s**. They cannot stand for one younger intake. Corrected the Shanghai exchange. The trio gives its own name, the crowd calls Keke after she is running and her own introduction gets a further response. Shiki offers a palm to Mei before the late vocal prominence. Center need not mean a solo. Restored the intervening return of classroom material in S3E10 and the distinct spans for timing the final refrain. See CR0202–0207, CR1095, CR1453, CR2208, CR3012–3014, CR3407–3409, CR4703–4704 and CR4400–4402.
+
+### S10
+
+[Who finishes the sentence?](10_JAPANESE_VOICE_ADDRESS_MULTILINGUALISM_AND_CHARACTERIZATION.md) · Speech
+
+The exceptions to a simple progression from polite to familiar pass the test. Kinako can leave a habitual ending out when she addresses the school and use it with Ren as an officer. The written service record agrees with her earlier appointment even where her performed speech takes a different course (CR4784). Restored the concession Keke offers and Kanon echoes, Mei’s personality versus Shiki’s account of her speech, two listeners for Ren, the relay of the request for instruction and the wider public address of Keke’s Mandarin. Located Margarete’s announcement before the change of school year and kept two plausible accounts of the echo of Tomari’s phrasing. A phrase returned may show attention. It cannot by itself show why she stayed.
+
+The critic challenged four details unavailable at the required precision in the packet. The integrator checked the Japanese dialogue events in file order against the locked television subtitle members.
+
+- S3E12 E513–515, 18:30.61–18:33.51, supplies the three written groupings. The two scripts for the ending do not prove different pronunciations.
+- S3E11 E114–117 gives the switch to Japanese, full name with さん and Kanon’s restart. E115 begins at 05:38.631.
+- S1E04 C112–113 gives the repeated word and question mark at 07:04.66. Removed the assertion of a separate speaker from this evidence.
+- S3E07 E156 ends at 08:00.890. E157 begins at 08:02.600. This gives a caption interval only. The appeal, crash and smaller ending have their own listening basis (CR3509–3510, CR3577). Kept the ellipsis in the S2E06 response separate from any acoustic timing, and redirected the claim to CR1719 and CR1801.
+
+### S11
+
+[The view from the other side of the door](11_VISUAL_SPATIAL_GRAMMAR_CITY_SCHOOL_STAGE_AND_THRESHOLD.md) · Staging
+
+A familiar door can be difficult to go through even for a singer who commands an arena. That observation survives a more exact account of what Kanon fears losing if she returns. Corrected the order of the first welcome, the closed door, street and last ascent for Kinako. Gave Mei, Shiki and Natsumi separate relations to the second performance. The eight still imagine Kanon abroad. Later Keke wants her back. At graduation Aria suggests a visit, Keke invites Kanon for another purpose and Kanon peeks. Tomari and Margarete design the practice. Mei orders another set before recognizing the title from Shiki. The group’s authority to do this has a much firmer basis than any assertion that Kanon goes there to assess them (CR1013, CR1046, CR1057, CR2553, CR4252–4256, CR4346, CR4773).
+
+The city display can replace a singing pair with the ranking. It need never have shown Margarete. Kanon’s blank compose field is NS0123, 05:30.831, before the carrier bag. Named the readers and the hands at issue, including Ren’s arm behind Kinako. Kept the earlier and later Kanon, and the girl seen and the person seeing her, distinct. For the Tokyo approach the original floating-point signal and the 16-bit MP3 yield different runs of zeros. The two-second tail belongs elsewhere. The final spectator links precede the view of them. No copying order is established (CR2213, CR2296, CR4708, CR4712, CR4796, CR4771).
+
+### Joint disposition
+
+The naming audit caught mistakes of attribution, vague pronouns, missed names, chronology and leaks of viewer knowledge. Retain an anonymous poster, a temporarily unnamed pupil, the limits on voices in a blend and the official title 理事長, chairwoman or director. The project’s older English alias for that officer gives her no additional powers. Check future uses of the stable subject key against CR0504 and CR0596.
+
+Tokyo adjudication belongs here to S08, the performance of a shared working phrase to S09, responsibility for a reply to S10 and the visual distribution of space to S11. The same performance can support a case for widening responsibility and an objection about the people who take up most of the picture. Give the larger claims about concentration, pressure and graduation separate tests in S06, S12 and S13.
+
+| Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
+|---|---|---|
+| S08 | 21,502 · `6055b41353b0a8db428b31ae1f941cb69015742a6b8f5965d0a5420ff9d731af` | 23,204 · `f6c7128731084b57124e618df8f5dc956fa6411cac4e7f4b6eddf49967fd9a57` |
+| S09 | 31,052 · `7b704c31dcd1984b358a6f2239f6e599ca73010d45aafd677ac6527f22e54487` | 33,495 · `ab05b2f9bdfac8ad5d564f19a6052742a49737b57b9247b682e54c9083382847` |
+| S10 | 28,548 · `b95ae53ce22e6464cb322f0b563fbe7ea24748cca4806e23a74738d4d1cf16c0` | 30,776 · `31fe9d66c5e4023f643c83bde34c89eca95753597add436a483d6163eefe99c4` |
+| S11 | 30,316 · `bfa9471202d39cf3220f94ce11662ec5ee079b6e3ce4e7dd54738ba8c6812f27` | 32,495 · `515ed1152caf4bec3e3fec6d41b976681179a2adea78b4a6625bf1c6d5d8b90d` |
