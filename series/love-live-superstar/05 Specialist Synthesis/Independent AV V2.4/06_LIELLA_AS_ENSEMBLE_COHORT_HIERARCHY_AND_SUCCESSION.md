@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-I-S06
 artifact_type: specialist_synthesis
 generation: V2.5
-version: '1.1'
+version: '1.2'
 date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -31,7 +31,7 @@ do_not_use_as_literary_evidence: false
 
 Three things to notice about the drawing. Margarete, who made it, has given herself a place in the second row. Shibuya Kanon is right in front. And at the bottom, in the position from which the arrangement will look its best, there's a word for the people who will have the pleasure of missing whatever the two girls in red get wrong. 観客. The audience.
 
-It's an unusually good attempt to do as one is asked. Kanon, Arashi Chisato and Hazuki Ren wanted somebody who could take an impartial look at all eleven of them and decide where they should stand and what they should sing for the qualifier. Now Kanon wants to know where to put everybody so they can all shine. Margarete sat out the singing, taking notes as Ren played and Chisato, Tang Keke and Wakana Shiki went up by semitones. Even Kanon doesn't seem to like the judgment she's asked for (S3E09 L129–130, 11:16–14:37).
+It's an unusually good attempt to do as one is asked. Kanon, Arashi Chisato and Hazuki Ren wanted somebody who could take an impartial look at all eleven of them and decide where they should stand and what they should sing for the qualifier. Margarete sat out the singing, taking notes as Ren played and Chisato, Tang Keke and Wakana Shiki went up by semitones. After the criticism, just before we see the chart, Kanon has one more thing to ask. Where can everybody stand so they can all shine? Even Kanon doesn't seem to like the judgment she's asked for (S3E09 L129–130, 11:16–14:37).
 
 Kinako takes it. Natsumi asks in a low voice where she should go. That night in their tracksuits they turn up at the Shibuyas' door. Natsumi begins a request for coaching with her ceremonious ですの intact. It drops out when she says what she and Kinako intend to do. 食らいついていきたい. They want to hang on for dear life. Within seconds she has her ending back again, this time attached to an order to stop asking questions. Margarete wants Kanon to come along. Kanon has come downstairs to hand over a jacket and is going back up (S3E09 L101,131,244,297, cues 0331–0353).
 
