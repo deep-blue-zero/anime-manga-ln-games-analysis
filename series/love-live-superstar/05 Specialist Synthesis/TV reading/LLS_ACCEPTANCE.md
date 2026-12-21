@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-T-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.15'
+version: '1.16'
 date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -1506,3 +1506,30 @@ The name check kept Mei’s room probable, both suggestions Natsumi’s, the fir
 | Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
 |---|---|---|
 | S13 | 86,149 · `49be6d8e38a11fda32f217256c7a4ed9d70ed56b3b1c2c8fc6d846cd93980a3e` | 88,749 · `f39094d7c6bf985a3dc3e91e8de16c09c8764f9872cf9e8816e9ca7366c77ac9` |
+
+## Counting the company
+
+### S01
+
+[Three short at Yoyogi](01_SERIES_ARCHITECTURE_THREE_YEARS_AND_THE_CHANGING_MEANING_OF_LIELLA.md)
+
+**Accept after revision for the television reading.** If you want to know how many people the group needs, ask which job you mean. Even the two companies of six need very different things from Kinako. In the first, Kanon asks her to consider the risk of being the only girl in her year. By the time we meet the second, Kinako is council president. The workout Tomari and Margarete give the six is hard enough that she can barely stay up.
+
+The writer used S13 in full, selected arguments and scenes in S03–06 and all five evidence guides. The critic read the essay against its television evidence alone, including [Q01](#q01) and [Q02](#q02) which the writer had left for integration. Both verified the 96 source files. I checked all thirteen prerequisite and five review hashes, read the whole submission, both accounts and the changes, and followed the consequential points back to the rulings, ledgers, addressed passages and, selectively, the locked Japanese cues. TEXT for this review. The pictures, performances and listening details are from the recorded inspections. The evidence already incorporates cross-reading work. I had access to both routes. The revised essay cites 892 distinct primary claim decisions and 50 music entries. Neither is a count of independent events.
+
+All twelve required repairs accepted.
+
+- **How many are there?** After the trouble at the footbridge Keke's fallback keeps Kanon onstage with her, even if Keke does all the singing. Contrast the later arrangement for Kanon to sing alone for children. The phone conversation and Kanon's questions at home have separate occasions. Aria can tease and reassure her. The evidence cannot say what part the answer played in her singing (S1E03 C113–137, CR0161, S1E11 C290–321, CR0789–0790, CR0912).
+- **Who is keeping count?** The festival counter falls through 8,000 to 7,997 and reads 8,032 around the countdown. Tomari had counted on at least 50,000 viewers. A different number matters for qualifying, ten thousand likes for a chance. Margarete was the one pressing for practice even before watching the eight (S3E02 F990–992, F1085, F1087, CR2701, CR2734, CR2834–2835, S3E03 E554–558, E613–630, CR2911, CR2922).
+- **What could Sumire tell?** She saw Keke and Kanon in conversation. Whether she heard them remains open. Earlier, when Sumire urged disclosure, it was Keke who said she couldn't tell everyone. Keep the later objection to having her situation disclosed. Also keep two embraces apart. Sumire has the tiara in the group embrace, then the following school year holds it against Keke's back (S3E06 CR3400, S2E09 CR2115–2116, CR2141–2142, S1E10 CR0749, CR0763).
+- **What could they lose?** The winners could make a demand on the losers on top of the lost place. Kanon risks her last entry against four other founders risking theirs. Nanami holds up the petition. Yae explains. It records support by school year for one combined entry. The two voting totals remain unavailable. Later, even Kinako's distress at being little help is compatible with accepting the placement. Natsumi asks for instruction. There is no demand for a different diagram (S3E08 CR3621, CR3711–3713, CR4781, S3E09 CR3778, CR3828, CR3833, CR4599).
+- **What did Kanon defend?** A post she reads aloud is someone else's. To Margarete she defends her side and claims a stronger wish to reach people. The motives of the voters and the comparative strength of the singers' feelings are beyond proof. With her friends outside the café she recalls their joy. Her own earlier inability to get a song out on the footbridge tests what she could know of another singer by hearing her sing (S2E11 E135, E306–322, CR2241, CR2250, CR2256–2257, S1E03 CR0138–0140).
+- **Who could take the job?** Kinako has a reason for running which emerges in the work of writing. Follow her account of what receiving support makes her want to do in turn. Give the exchange over the clapping to Chisato and Kanon, the space they make onstage to Kanon and Ren. When Shiki addresses Mei as president Mei orders another set before the title sinks in. Tomari offers to reconsider, likely about the workout. Mei's protest gets the phone lowered before she makes Shiki's service a condition of hers. Shiki accepts (S3E10 E325–381, CR3921, CR3992, CR3999–4000, CR4755, S3E12 E194–225, CR4253–4257, CR4348–4349, CR4607).
+
+Further checks on names, receivers and provenance distinguish Kanon and Sumire after the loss, Ren and Chisato over waiting, Kinako and probably Mei over the summer request, Yae and the unnamed pupils in the reply to Kanon's apology. Keep the chair in her school capacity. Name Hana retrospectively. Distinguish Mengmeng's invitation from the eight's work, Margarete's proposal from Kanon's reply, Tomari's hearing from assent and Natsumi's stake in video production from Mei's appearance objection. For the one-night estimate give Q01 priority over CR0398 and the old Music 02 wording. CR1188 matters especially to the history of evidence. The earlier episode reading offered a benchmark. It was the account tested against it that overstated what an omitted performance could prove (CR1192, CR1504–1507, CR1711, CR1828, CR4428–4429, CR4373, CR3358, CR3390, CR3240–3241, CR1187–1188).
+
+I retained the critic's strongest rival across the seven tests. A regular calendar and a show still organized around Kanon could supply the very repetitions the essay reads as changes in responsibility. They account for much of the last year, including the power of Kanon's return. They explain less well who can order the next set, why the four would consider giving up a place in the qualifiers or how a private invitation from Tomari can change the prospect of Vienna for Kanon. The six have no concert of their own here. The verdict, the new practice and the loss of familiar faces answer different questions. Leave sustained work on leadership and succession to S02–06, the school and the contest to S07–08, sound and pictures to S09–11 and the value of the decisions and what survives them to S12–13. S01 earns its returns to these scenes by asking how each year changes what the next recurrence can mean.
+
+| Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
+|---|---|---|
+| S01 | 124,339 · `9574dddb472d6d554d12cb4b919488c213199b8227df191df5f6bd30d25fda90` | 127,968 · `1e173c586b396d9128b4fc85612e7b7287fd1aaf8dcd4edc7bb0206390bebf98` |
