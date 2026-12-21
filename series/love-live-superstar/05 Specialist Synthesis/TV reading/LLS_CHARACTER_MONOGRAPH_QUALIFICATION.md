@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-T-Q
 artifact_type: character_monograph_qualification
 generation: V2.5
-version: '1.6'
+version: '1.7'
 date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -23,7 +23,7 @@ do_not_use_as_literary_evidence: true
 
 > **T · Episode readings with accepted revisions** Research candidate · No current authority. Japanese television S1E01–S3E12 only, full spoilers. [Corpus map](../../01%20Source%20Lock%20and%20Inventory/LLS_CURRENT_STATE_AND_CORPUS_MAP.md) · [Evidence basis](../../07%20Audits%20and%20Manifests/LLS_PHASE_A_PRODUCTION.md)
 
-**Candidate decisions after review** 20 of 23 portraits accepted here. 3 still require acceptance. The assignment below retains the earlier decisions at dispatch. This table gives the later outcome for each reviewed person at the same television boundary. It confers no authority on the candidate set.
+**Candidate decisions after review** 23 of 23 portraits accepted here. All assignment obligations in this set are covered. The assignment below retains the earlier decisions at dispatch. This table gives the later outcome for each reviewed person at the same television boundary. It confers no authority on the candidate set.
 
 | Subject | Portrait | Outcome here | Checks |
 |---|---|---|---|
@@ -35,6 +35,9 @@ do_not_use_as_literary_evidence: true
 | LLS-CHAR-KINAKO | [Sakurakoji Kinako](monographs/LLS_KINAKO_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-kinako) |
 | LLS-CHAR-MEI | [Yoneme Mei](monographs/LLS_MEI_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-mei) |
 | LLS-CHAR-SHIKI | [Wakana Shiki](monographs/LLS_SHIKI_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-shiki) |
+| LLS-CHAR-NATSUMI | [Onitsuka Natsumi](monographs/LLS_NATSUMI_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-natsumi) |
+| LLS-CHAR-WIEN | [Wien Margarete](monographs/LLS_WIEN_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-wien) |
+| LLS-CHAR-TOMARI | [Onitsuka Tomari](monographs/LLS_TOMARI_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-tomari) |
 | LLS-CHAR-NANAMI | [Nanami](monographs/LLS_NANAMI_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-nanami) |
 | LLS-CHAR-YAE | [Yae](monographs/LLS_YAE_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-yae) |
 | LLS-CHAR-KOKONO | [Kokono](monographs/LLS_KOKONO_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-kokono) |
