@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-T-Q
 artifact_type: character_monograph_qualification
 generation: V2.5
-version: '1.2'
+version: '1.3'
 date: '2026-12-20'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -23,10 +23,13 @@ do_not_use_as_literary_evidence: true
 
 > **T · Episode readings with accepted revisions** Research candidate · No current authority. Japanese television S1E01–S3E12 only, full spoilers. [Corpus map](../../01%20Source%20Lock%20and%20Inventory/LLS_CURRENT_STATE_AND_CORPUS_MAP.md) · [Evidence basis](../../07%20Audits%20and%20Manifests/LLS_PHASE_A_PRODUCTION.md)
 
-**Candidate decisions after review** 11 of 23 portraits accepted here. 12 still require acceptance. The assignment below retains the earlier decisions at dispatch. This table gives the later outcome for each reviewed person at the same television boundary. It confers no authority on the candidate set.
+**Candidate decisions after review** 14 of 23 portraits accepted here. 9 still require acceptance. The assignment below retains the earlier decisions at dispatch. This table gives the later outcome for each reviewed person at the same television boundary. It confers no authority on the candidate set.
 
 | Subject | Portrait | Outcome here | Checks |
 |---|---|---|---|
+| LLS-CHAR-KANON | [Shibuya Kanon](monographs/LLS_KANON_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-kanon) |
+| LLS-CHAR-CHISATO | [Arashi Chisato](monographs/LLS_CHISATO_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-chisato) |
+| LLS-CHAR-REN | [Hazuki Ren](monographs/LLS_REN_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-ren) |
 | LLS-CHAR-NANAMI | [Nanami](monographs/LLS_NANAMI_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-nanami) |
 | LLS-CHAR-YAE | [Yae](monographs/LLS_YAE_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-yae) |
 | LLS-CHAR-KOKONO | [Kokono](monographs/LLS_KOKONO_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-kokono) |
