@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-T-Q
 artifact_type: character_monograph_qualification
 generation: V2.5
-version: '1.1'
+version: '1.4'
 date: '2026-12-20'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -23,14 +23,24 @@ do_not_use_as_literary_evidence: true
 
 > **T · Episode readings with accepted revisions** Research candidate · No current authority. Japanese television S1E01–S3E12 only, full spoilers. [Corpus map](../../01%20Source%20Lock%20and%20Inventory/LLS_CURRENT_STATE_AND_CORPUS_MAP.md) · [Evidence basis](../../07%20Audits%20and%20Manifests/LLS_PHASE_A_PRODUCTION.md)
 
-**Candidate decisions after review** 4 of 23 portraits accepted here. 19 still require acceptance. The assignment below retains the earlier decisions at dispatch. This table gives the later outcome for each reviewed person at the same television boundary. It confers no authority on the candidate set.
+**Candidate decisions after review** 14 of 23 portraits accepted here. 9 still require acceptance. The assignment below retains the earlier decisions at dispatch. This table gives the later outcome for each reviewed person at the same television boundary. It confers no authority on the candidate set.
 
 | Subject | Portrait | Outcome here | Checks |
 |---|---|---|---|
+| LLS-CHAR-KANON | [Shibuya Kanon](monographs/LLS_KANON_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-kanon) |
+| LLS-CHAR-CHISATO | [Arashi Chisato](monographs/LLS_CHISATO_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-chisato) |
+| LLS-CHAR-REN | [Hazuki Ren](monographs/LLS_REN_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-ren) |
+| LLS-CHAR-NANAMI | [Nanami](monographs/LLS_NANAMI_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-nanami) |
+| LLS-CHAR-YAE | [Yae](monographs/LLS_YAE_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-yae) |
+| LLS-CHAR-KOKONO | [Kokono](monographs/LLS_KOKONO_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-kokono) |
+| LLS-CHAR-SUNNY-YUUNA | [Hijirisawa Yuna](monographs/LLS_SUNNY-YUUNA_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-sunny-yuuna) |
+| LLS-CHAR-SUNNY-MAO | [Hiiragi Mao](monographs/LLS_SUNNY-MAO_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-sunny-mao) |
 | LLS-CHAR-HEADMISTRESS | [Yuigaoka’s chair](monographs/LLS_HEADMISTRESS_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-headmistress) |
 | LLS-CHAR-HANA | [Hazuki Hana](monographs/LLS_HANA_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-hana) |
 | LLS-CHAR-REN-FATHER | [Ren’s father](monographs/LLS_REN-FATHER_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-ren-father) |
 | LLS-CHAR-SAYA | [Saya](monographs/LLS_SAYA_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-saya) |
+| LLS-CHAR-ARIA | [Shibuya Aria](monographs/LLS_ARIA_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-aria) |
+| LLS-CHAR-KANON-MOTHER | [Kanon and Aria’s mother](monographs/LLS_KANON-MOTHER_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-kanon-mother) |
 
 ## Japanese television through S3E12
 
@@ -213,7 +223,7 @@ At the performance the direction of her advocacy changes. She asks her parents w
 
 ### Keke and Mengmeng's mother · `LLS-CHAR-KEKE-MOTHER` · `DEFERRED_EVIDENCE`
 
-The class introduction identifies Keke's mother as Japanese. Keke recalls expecting a scolding over a detour. In Shanghai her mother holds two lights and appears moved. Her parted lips make her a possible speaker of the soft name, though the accepted reading favors Mengmeng (S1E01 C98–119, CR0021, S3E06 W7 359–382 s, E338–342, F1218, CR3382, CR3484). The Chinese note praises balancing pursuits and invites discussion. It complicates Keke's fear of disappointing her parents, but the contribution of either parent to it is uncertain (S3E06 F287, F290, CR3426, CR3460). Reopen on an attributable answer from her to the choice of study and stage, or evidence of how she actually answers a competing demand. An expected reprimand is a daughter's forecast.
+Keke introduces her mother as Japanese (S1E01 C107). When the girls are picking beds, Keke credits her mother with teaching her thumb wrestling (S1E05 C361–362, State under Tang Keke). There is a boast about her own skill in the same breath. Neither the method of teaching nor the mother's response to a loss is known. In the Shanghai memory Keke expects a scolding if her mother learns of the detour. In Shanghai her mother holds two lights and appears moved. Her parted lips make her a possible speaker of the soft name, though the accepted reading favors Mengmeng (S1E01 C98–119, CR0021, S3E06 reconciliation L50, W7 359–382 s, E338–342, F1218, CR3382, CR3484). The Chinese note praises balancing pursuits and invites discussion. It complicates Keke's fear of disappointing her parents, but the contribution of either parent to it is uncertain (S3E06 F287, F290, CR3426, CR3460). Reopen on an attributable answer from her to the choice of study and stage, or evidence of how she actually answers a competing demand. An expected reprimand is a daughter's forecast.
 
 ### Keke and Mengmeng's father · `LLS-CHAR-KEKE-FATHER` · `DEFERRED_EVIDENCE`
 
@@ -231,7 +241,7 @@ These decisions use the same S3E12 boundary. Where the evidence supports only a 
 |---|---|---|
 | `LLS-CHAR-WIEN-PARENTS` · Margarete's parents, each | `DEFERRED_EVIDENCE` | Margarete reports contact from her parents. Permission to return with Kanon, instructions about studying under her and a subsequent family request for another year have real force. Her report and the chair's do not allocate the decisions to a particular parent. Revisit on an attributable choice, including who actually decides about return (S2E11 E550–567, S2E12 E0216–0234, CR2299, S3E01 E64–127, CR2548, CR2549). |
 | `LLS-CHAR-SUMIRE-SISTER` · Sumire's younger sister | `DEFERRED_EVIDENCE` | She calls Sumire to dinner, admonishes her on another occasion and wants the little horned figure at the shrine. Sumire says to eat first, and later refuses the request. The younger girl's wish is clear. How she chooses or answers resistance remains uncertain. Reopen on a sustained negotiation or a choice with another person (S1E10 C175–177, CR0736, S1E12 State on Sumire, Season 1 reconciliation “School, community and competition,” CR0940, S2E09 reconciliation “What the four give Sumire,” Season 2 reconciliation on the shrine). |
-| `LLS-CHAR-SUMIRE-MOTHER` · Sumire's mother | `DEFERRED_EVIDENCE` | Sumire says her mother taught her thumb wrestling. The distracting tactic against Keke belongs to Sumire. Recheck if the mother's way of teaching or her own work is shown. The dark-haired attendant selling charms has no established kinship (S1E05 18:26–19:23, State on Sumire, CR0352, S1E04 C254–257, CR0267). |
+| `LLS-CHAR-SUMIRE-MOTHER` · Sumire's mother | `DEFERRED_EVIDENCE` | Correction to this assignment in v1.4. Retained for traceability only. Keke names herself and credits her own mother. Sumire suggests the game, doubts Keke and wins. The exact distraction remains open (S1E05 C357–373, State under Tang Keke and Heanna Sumire, CR0352). The attendant selling charms has no established kinship (S1E04 C254–257, CR0267). Reassess if an action or interaction can be attributed to Sumire's mother. No identification is made here. |
 | `LLS-CHAR-KINAKO-MOTHER` · Kinako's mother | `DEFERRED_EVIDENCE` | The Hokkaido visit includes a report of her setting out food. At nationals she calls out. Who cooked remains unclear, as does her own attitude to Kinako's choice to study away from home. Revisit on an intervention of her own, including a response to Kinako's new responsibilities (S2E06 reconciliation on hospitality, CR1608, S3E11 E311–312, CR4102, CR4175). |
 | `LLS-CHAR-ONITSUKA-MOTHER` · Natsumi and Tomari's mother | `DEFERRED_EVIDENCE` | A cake offer reaches the distressed Natsumi and meets immediate refusal. The overlapping scolding about noise on a different occasion is unassigned. Reassess if either a further response to disappointment or independent household authority becomes attributable (S3E04 E197–205, E231–236, CR3058, CR3064, CR4462). |
 | `LLS-CHAR-MEI-PARENTS` · Mei's parents, each | `DEFERRED_EVIDENCE` | Mei says she was made to take piano lessons. Ren takes Mei's persistence as a sign she probably did not dislike playing. Neither identifies a particular parent's reason or response to resistance. Revisit if the pressure can be attributed and compared with another choice (S2E10 E183–208, NS0194–0211, CR2183, CR2501). |

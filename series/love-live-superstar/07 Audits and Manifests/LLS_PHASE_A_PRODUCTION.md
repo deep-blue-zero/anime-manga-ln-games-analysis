@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS_PHASE_A_PRODUCTION
 artifact_type: production_manifest
 generation: V2.5
-version: '2.5.2'
+version: '2.5.3'
 date: '2026-12-20'
 status: canonical
 source_boundary: Japanese television S1E01-S3E12 only
@@ -134,3 +134,25 @@ The checks of names and references included openings, middle and close, the five
 | J | 20,771 · `8f9264ac3fe85c74cec4b6ba148612bc30f0378967392d1b5d2e0c43631cb3f0` | 21,443 · `51d8d5207dc2708ccf48d238ae21137f6706d163749e2e8769a5c494aacc2f58` |
 | P | 143,254 · `a5582115fd28e7d6c87b60573f95a823f7974d1b854432bac040a2b1d6043a19` | 144,996 · `19f6861f61f26c9afda2fe02a0d8df75ab697bd804c924eded96c046042a02ef` |
 | V | 18,612 · `6e4ec86995efad054a2d4bb98fa26b8e1b306ec02a38a72c72cd278842d07cd4` | 19,738 · `78fe106338817846c57115a4abe0d61f21491aff4fd7e6a2100d385a30baf237` |
+
+### I · From scene to later judgment
+
+[Episode evidence](../05%20Specialist%20Synthesis/Independent%20AV%20V2.4/LLS_EPISODE_EVIDENCE_LEDGER.md) · [Japanese dialogue and address](../05%20Specialist%20Synthesis/Independent%20AV%20V2.4/LLS_JAPANESE_DIALOGUE_AND_ADDRESS_INDEX.md) · [Song and performance](../05%20Specialist%20Synthesis/Independent%20AV%20V2.4/LLS_SONG_AND_PERFORMANCE_INDEX.md) · [Visual motifs and callbacks](../05%20Specialist%20Synthesis/Independent%20AV%20V2.4/LLS_VISUAL_MOTIF_AND_CALLBACK_INDEX.md)
+
+[PR 1002](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1002) integrated the architecture through the four T portraits at [796cf49e9](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/796cf49e944211b0af228182cb2f00c6e8c19f53). The [evidence checkpoint](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/50687839950) and the [last head before integration](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/50690695046) passed their audits. The branch advanced to that merge without changes to the evidentiary basis.
+
+Accept these four independent indexes for specialist use, with each assertion subject to its witnesses and the distinctions below. Separate producer and critic contexts received only the 40 independent records and their own task materials. Both verified all 40 hashes. Both read the complete drafts and checked passages selectively across all episodes, the three checkpoints and the retrospective. The integrator has seen both routes. Only I records supply these corrections. All three roles used text. Reports of timing, imagery, hearing or measurement retain the earlier observers’ limits.
+
+- **E.** 278 scene rows, with time spans for retrieval. The confrontation in S1E04 starts with Kanon already tied. S2E01 affords Kinako a vocal break. In S2E06 Natsumi herself changes the thumbnail after Kinako goes. S3E02 places the sister identification separately from the application and before the roof. In S3E06 the handwritten Chinese note differs sharply from the Japanese on the image. The mother calls Keke twice. Withhold the parents’ own response to the final arrangement. In S3E08 the apology precedes the push. In S3E09 three people commission the work. A joint redraft remains unseen. Kinako’s claim on the last song for eleven differs from Tomari’s proposal for next year.
+- **J.** 168 entries and three tests of novelty. Restored the additional cue numbers for Mei’s refusal and thanks, the verb the headmistress repeats after changing its subject, and the conjecture that Mao completes for Yuuna. Affirmative practice responses at S3E04 L162 and L168 precede even the bench in Shanghai. Check what Tomari is agreeing to each time.
+- **P.** All 36 episodes, including fragmentary singing, returns, openings, endings and the consequences of omitting a performance. Corrected the work pairs in the opening, the order of Tomari’s forecast and jump, Mengmeng’s address to ten, the scope of Sumire’s wish to watch and the timing of Mao’s uncertainty. A recurring count broadly follows expansion. Keke on the application and Shiki at practice challenge a strict joining order. A title visible later in Keke’s memory cannot identify the earlier sound by itself.
+- **V.** 144 instances in 15 groups. Place the road and bus titles between passing and taking hands. Five on their backs in S2E01 differ from Kanon face down in S1E09. Keep the alternative readings of restricted playback, a change of focus, silence and returning music. A credible limit on the order of images of clasped hands leaves the correspondence itself intact.
+
+The reference review included beginnings, middles, endings and the relationships of each cohort, both champions, the families, classmates and school officers, including every direction of address in the farewells. The integrator corrected mistaken agency and order, restored named participants and narrowed ambiguous actions, including the drones and the hand at Mei’s cheek. Keep anonymity at the limit of face or speaker identification, the distinction between an office and a private request, and the unequal knowledge available to pupils, family and viewers. The changes, 42 passages in all, leave the original reports and their disagreements intact. The hashes precede the publication wrappers and source links.
+
+| Body | Received bytes · SHA-256 | Integrated bytes · SHA-256 |
+|---|---|---|
+| E | 130,094 · `332d95fd4e0283709c7f4998c5488c5aa6c9f16423bfa21eac079f1d123d790e` | 131,487 · `e6fb0a5fc72b55ff349c931ba7dbb42bc4149ff681e832c8d4554db3369c1a19` |
+| J | 85,891 · `96911515804c16bd131cf978d720ea6cd07926c17bb8adffe08d103eb98ba602` | 86,398 · `0acd12c5c1c2a78f2c052e05264269d1e3a05e9d2f368e39c70f43cbdce50073` |
+| P | 109,494 · `afaaff44dda0f75d9428a144187309985fa2356a4c61df9c5b1fcb75d2a20295` | 110,312 · `6277db364b5fd6a4860f39e19785853a42dd8a6fd35540dd8a964533038b80dd` |
+| V | 66,054 · `8732cf55b387143009b1c1d3522f1c0ac944a82e5d502139a14e2579dccc6004` | 66,146 · `c49dc20f6e972f7cccbb92b58d96a9c3b78801333a6e6698c664426f556cda6e` |

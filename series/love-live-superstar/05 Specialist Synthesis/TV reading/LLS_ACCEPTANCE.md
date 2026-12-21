@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-T-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.0'
+version: '1.4'
 date: '2026-12-20'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -121,3 +121,268 @@ The last revision also keeps the written opening なんですけど… distinct 
 | M-REN-FATHER | `ef037519c1db5585807ff8918093bafb33db901a1c5ce25803752600980a2f6f` | Same | `acb5264d3cea9e13e236c74451c474d5642a20a61b8cd92a4ac3a25ba324b78b` |
 | M-SAYA | `8b8a6819850621f24138546ad737cccd8c04b14909b8320f24f42a700142bff3` | Same | `f2b95ab07cbaf034ac1401bd2058c106f377fdbc50d10103a5a14ec176fc82b8` |
 | M-HEADMISTRESS | `0818a18f9d515ed4854f6a46c614569ba1f55024155efa8bf707f9f19ae56330` | `76ad5b6d6d86c8aa64dd4b5b4a51da68ef948204702c39d66712fa4cc591d887` | `7f1ca34d385ac02b7ed11572a5d78f9ebfca7b050ce13789a485da1a66e0246c` |
+
+## Competition, music, speech and staging
+
+The integrator wrote these four studies from the T record with the prior exposure disclosed above. A fresh critic limited to T read all four manuscripts and tested their evidence and mutual boundaries. The critic checked all 96 input hashes and located all 404 distinct claim decisions in those drafts. That count concerns routing. The semantic check used selected passages from the originals, amendments, season checkpoints, the five cumulative ledgers, AV indexes, later corrections and decisions. It included origins, middle cases, counterexamples and conclusions, and exchanges within and between the three intakes, the champions, families, helpers and officeholders. The integrator tested the objections against T, corrected the texts and checked selected Japanese subtitle events in their locked bundles. Neither role undertook new viewing, listening or signal measurement.
+
+Accept all four after the changes below. This establishes the specialist findings for testing by other T authors. It leaves the final confrontation of hypotheses and the full-series review to the completed set. The earlier [four-index delivery](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/12a85f3c5ca3c0540003e64b384ce0df7a89233b) passed its [integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/50692486937).
+
+### S08
+
+[Who gets to say it was good?](08_LOVE_LIVE_COMPETITION_TALENT_MERITOCRACY_AND_RECOGNITION.md) · Competition
+
+Keep the objection that the winner has an interest in changing what counts. In S2E11 Kanon can compare the desire to reach people while leaving Margarete’s question about technique unanswered. The parties to 一つになれたら remain implicit. The interview, Natsumi’s later report, Kanon reading an anonymous objection and the article give different people different powers. Corrected the order and the owner of each exclusionary wish (CR2238–2242, CR2250). No official ban follows. The warning about conflating speakers applies even when one of them reads the other aloud.
+
+Sumire initiates renewed effort after the first Tokyo loss, Ren agrees and Kanon specifies winning. Retained Yae’s apology and separated Chisato’s earlier appraisal from the later performance. Restored Sumire’s veto, the conditional change in the transfer offer and the difference between wanting a contest and requiring a declared win. The pupil petition cannot decide a tally. Margarete and Sumire recognize each other’s side or particular ability before the eleven answer. The two prizes both carry Liella!’s name. The change from school to group in accounts of precedent, and Mao’s かも before we see the evidence, prevent a stronger claim. Use CR4432–4433, CR4441, CR3643, CR3713–3714, CR4511–4512 and CR4788.
+
+### S09
+
+[The second entrance](09_MUSIC_SONG_PERFORMANCE_AND_DRAMATURGY.md) · Musical dramaturgy
+
+A song can commemorate decisions already made. That explains a great deal of the last school concert. It explains less about the answer coming from Kinako inside the roof number, or words heard in other singers’ mouths after her experiments. The four middle-year members have a practical reason to listen for a choral solution. Eleven verses or eleven successive centers invite different objections. The place and live status of the heard singing remain open.
+
+Restored Keke’s presence in the street, Chisato’s light and the limits on the causal sequence around Sumire’s repair. Distinguished Kanon’s apology from Yae’s, Kinako’s breath from Sumire’s judgment and Mei’s playing from accepting a commission. Under the enlarged Keke and Kanon the three backs are Natsumi’s, Kinako’s and **Ren’s**. They cannot stand for one younger intake. Corrected the Shanghai exchange. The trio gives its own name, the crowd calls Keke after she is running and her own introduction gets a further response. Shiki offers a palm to Mei before the late vocal prominence. Center need not mean a solo. Restored the intervening return of classroom material in S3E10 and the distinct spans for timing the final refrain. See CR0202–0207, CR1095, CR1453, CR2208, CR3012–3014, CR3407–3409, CR4703–4704 and CR4400–4402.
+
+### S10
+
+[Who finishes the sentence?](10_JAPANESE_VOICE_ADDRESS_MULTILINGUALISM_AND_CHARACTERIZATION.md) · Speech
+
+The exceptions to a simple progression from polite to familiar pass the test. Kinako can leave a habitual ending out when she addresses the school and use it with Ren as an officer. The written service record agrees with her earlier appointment even where her performed speech takes a different course (CR4784). Restored the concession Keke offers and Kanon echoes, Mei’s personality versus Shiki’s account of her speech, two listeners for Ren, the relay of the request for instruction and the wider public address of Keke’s Mandarin. Located Margarete’s announcement before the change of school year and kept two plausible accounts of the echo of Tomari’s phrasing. A phrase returned may show attention. It cannot by itself show why she stayed.
+
+The critic challenged four details unavailable at the required precision in the packet. The integrator checked the Japanese dialogue events in file order against the locked television subtitle members.
+
+- S3E12 E513–515, 18:30.61–18:33.51, supplies the three written groupings. The two scripts for the ending do not prove different pronunciations.
+- S3E11 E114–117 gives the switch to Japanese, full name with さん and Kanon’s restart. E115 begins at 05:38.631.
+- S1E04 C112–113 gives the repeated word and question mark at 07:04.66. Removed the assertion of a separate speaker from this evidence.
+- S3E07 E156 ends at 08:00.890. E157 begins at 08:02.600. This gives a caption interval only. The appeal, crash and smaller ending have their own listening basis (CR3509–3510, CR3577). Kept the ellipsis in the S2E06 response separate from any acoustic timing, and redirected the claim to CR1719 and CR1801.
+
+### S11
+
+[The view from the other side of the door](11_VISUAL_SPATIAL_GRAMMAR_CITY_SCHOOL_STAGE_AND_THRESHOLD.md) · Staging
+
+A familiar door can be difficult to go through even for a singer who commands an arena. That observation survives a more exact account of what Kanon fears losing if she returns. Corrected the order of the first welcome, the closed door, street and last ascent for Kinako. Gave Mei, Shiki and Natsumi separate relations to the second performance. The eight still imagine Kanon abroad. Later Keke wants her back. At graduation Aria suggests a visit, Keke invites Kanon for another purpose and Kanon peeks. Tomari and Margarete design the practice. Mei orders another set before recognizing the title from Shiki. The group’s authority to do this has a much firmer basis than any assertion that Kanon goes there to assess them (CR1013, CR1046, CR1057, CR2553, CR4252–4256, CR4346, CR4773).
+
+The city display can replace a singing pair with the ranking. It need never have shown Margarete. Kanon’s blank compose field is NS0123, 05:30.831, before the carrier bag. Named the readers and the hands at issue, including Ren’s arm behind Kinako. Kept the earlier and later Kanon, and the girl seen and the person seeing her, distinct. For the Tokyo approach the original floating-point signal and the 16-bit MP3 yield different runs of zeros. The two-second tail belongs elsewhere. The final spectator links precede the view of them. No copying order is established (CR2213, CR2296, CR4708, CR4712, CR4796, CR4771).
+
+### Joint disposition
+
+The naming audit caught mistakes of attribution, vague pronouns, missed names, chronology and leaks of viewer knowledge. Retain an anonymous poster, a temporarily unnamed pupil, the limits on voices in a blend and the official title 理事長, chairwoman or director. The project’s older English alias for that officer gives her no additional powers. Check future uses of the stable subject key against CR0504 and CR0596.
+
+Tokyo adjudication belongs here to S08, the performance of a shared working phrase to S09, responsibility for a reply to S10 and the visual distribution of space to S11. The same performance can support a case for widening responsibility and an objection about the people who take up most of the picture. Give the larger claims about concentration, pressure and graduation separate tests in S06, S12 and S13.
+
+| Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
+|---|---|---|
+| S08 | 21,502 · `6055b41353b0a8db428b31ae1f941cb69015742a6b8f5965d0a5420ff9d731af` | 23,204 · `f6c7128731084b57124e618df8f5dc956fa6411cac4e7f4b6eddf49967fd9a57` |
+| S09 | 31,052 · `7b704c31dcd1984b358a6f2239f6e599ca73010d45aafd677ac6527f22e54487` | 33,495 · `ab05b2f9bdfac8ad5d564f19a6052742a49737b57b9247b682e54c9083382847` |
+| S10 | 28,548 · `b95ae53ce22e6464cb322f0b563fbe7ea24748cca4806e23a74738d4d1cf16c0` | 30,776 · `31fe9d66c5e4023f643c83bde34c89eca95753597add436a483d6163eefe99c4` |
+| S11 | 30,316 · `bfa9471202d39cf3220f94ce11662ec5ee079b6e3ce4e7dd54738ba8c6812f27` | 32,495 · `515ed1152caf4bec3e3fec6d41b976681179a2adea78b4a6625bf1c6d5d8b90d` |
+
+## Two performers, three classmates and two people at home
+
+The integrator wrote these seven T portraits, with prior exposure to both runs and to planning, evidence and qualification work in both families. Attribution, sequence and the tests below use the T route and bounded returns to the locked Japanese caption members. Two other contexts tested the seven. The reader worked with one complete portrait at a time in the order below, without sources, recording the answers before opening the next. Earlier tests remained in that reader’s context. The source critic worked separately with T, checking its 96 inputs by digest, reading all seven and testing each against its own evidence. That check included selected Japanese cue text from the lock. Both reviewers were independent of the writer. Neither received the other review. No direct observation of a signal is claimed from a caption or a digest.
+
+### M-SUNNY-YUUNA
+
+**Self-containment · Pass with the Shanghai scene clarified.** The reader could identify the proposer of the call from Mao’s credit. The attribution matters more than the nickname.
+
+1. Yuna wants a second title to carry the island’s name. Success could take the remaining shows away from the island.
+2. Her friends get an advance look at a stage. Kanon’s offer to cheer gets a searching question. Approaching the beginners can wait.
+3. She can anticipate the venue consequences of advancing and her rivals’ hesitation after she loses. How the partners diagnosed the dance problem between them stays unclear.
+4. Public deference to entrants gives way to a familiar いいの？ with Kanon. After the falter comes the brightness of a self-deprecating joke.
+5. Keke can benefit in ways Yuna need never learn. Mao’s sadness gets a direct invitation to cheer.
+6. Bounded to practice, hosting, introductions, an evident interest in visitors and one instance of preparation. Keke’s response to the ice tells little of Yuna’s tastes.
+7. From champion to adviser after elimination to a returning spectator. Graduation is dated by later testimony. She can laugh and still name the loss.
+8. Imagine a friendly team offering to save its best for another day for the island’s sake. Expect a challenge. How much help she would give them against her is open.
+9. Obligation and sympathy can both explain the apology. Leave resentment, romance, building the stage and sustained coaching unassigned.
+
+**Fidelity · Accept after revision.** Restored the question about romance to the call with Kanon, the expressed interest in testing a doubt and Keke’s detour, drink, search and return to the screen. Keke tells her own friends about warmth. A shared public performance doesn’t give Yuna access to those words. Limited the transfer to trusted performers. Above all the offer of the light precedes Mao’s reflection. Its answer is spoken encouragement. The apparent handoff across the views and the meaning of cheering remain distinct (S1E03 C166–179, S1E05 C218–222, S2E03 D166–170, S2E09 E146–148, S2E12 E442–449 and NS436–440, CR2318, S3E06 CR3383, CR3427).
+
+### M-SUNNY-MAO
+
+**Self-containment · Pass after locating the three-chance advice.** The reader could follow the change in who might realize the dream. Two limits concern private decision and leisure.
+
+1. Mao wants their own name to last. Pride in what the island made for them includes credit to the people who helped.
+2. She can single out the Christmas performance. With the children after the loss she gets little further than addressing them.
+3. The pair distinguish cohesion from a power the beginners could supply themselves. Consultation is shared. Reconsidering who could give them their dream is specifically Mao’s move.
+4. Interview courtesy in でした, a challenge to Kanon left hanging on けど and familiarity with Yuna in しかたないさ.
+5. Chisato solicits criticism. Mao can make Kanon face a cost and admit distance from the stage to Yuna.
+6. Daily practice and a dinner remark about friendship. The latter could be tact or a mistake about Keke. No reliably private routine.
+7. Her tentative shift in what would count comes before the school confirms a second win.
+8. If a presenter gave the two sole credit for the stage, expect shared credit alongside pride. Whether she would correct the presenter directly is open.
+9. No individual assignment of complacency by fit with style. No borrowing Yuna’s tears. No secure romance or solo limit.
+
+**Fidelity · Accept after revision.** Mao is an island host at a meal Sumire has cooked. The hosts’ response to the quartet leaves the trio’s unaided achievement unresolved. Separated the technical work from the show. Restored Yuna as the source of the warning to Liella! on the earlier call. Mao can take a light before speaking about the stage. That gives us no subsequent answer to Yuna’s rally. She lost before Tokyo. The forecast now concerns a familiar former opponent after a defeat (S1E06 C160–180,345–346, reconciliation L150, LLS-MD-S1E06-02, LLS-MD-S1E06-04, S2E09 E181–192, CR2099–2102, S2E12 E442–449, CR2318, S3E11 CR4103, CR4199–4201).
+
+### M-NANAMI
+
+**Self-containment · Pass after giving the two groups their answers.** The cost of taking office came through especially well. The display and the petition needed their circumstances.
+
+1. Nanami wants the group to prosper and visitors to see other clubs. She wants time to consider her own future too.
+2. She directs attention to a display and asks for proposals. A direct question about loyalty to one group gives her pause.
+3. Faced with the empty box, she suggests a person, hears how few candidates Ren knows and asks for qualities instead.
+4. A long 下さ～い in the call for hands, a bare demand for signatures, a breath and a louder restart before the hall.
+5. Kanon limits what she can promise Keke. Yae and Kokono share the work and exposure. With Ren she changes the question.
+6. Cheering and work with friends recur. A probable camera assignment supplies neither a private pastime nor a preference for that work.
+7. A call after defeat, office and organizing, then a public intervention and insistence on a successor.
+8. With a smaller club waiting for the hall and an unscheduled encore proposed, expect a warning about attention. A lost chance to qualify could change the answer.
+9. No test of arithmetic from the title of treasurer. No proof of feed ownership or suppression of a vote.
+
+**Fidelity · Accept after revision.** S1E01 C295 concerns difficulty singing. Kept both reasons at group scope in all three classmates’ accounts. Nanami calls, Yae takes responsibility in an apology, and two shorter replies remain uncertain (S1E12 CR4428–4429). Restored the two results at the display, the stakes of the low count and the contestants’ own wishes. Retained Kanon’s report of attention costs. Yae praises Natsumi by name after Nanami ends the take. There is no warrant for a switch of performer. Preserved the voice separation at Keke’s reaction, the difference between the urgency and later tapping, and the limits on predicting whether Nanami actually gets the time she wants (S2E03 CR1217, S2E08 E206–241, S3E02 CR2734, S3E04 E52–56, CR3036, CR3163, S3E08 W45, CR3710–3713, S3E10 W18, W34, CR4546).
+
+### M-YAE
+
+**Self-containment · Pass after explaining the falling number.** Her apology and her account of the signatures can be reconstructed even if neither changes the outcome.
+
+1. She wants first place and seems to feel responsible. She can value the group’s existing achievement.
+2. She offers work. She also objects to Ren’s sense of burden in receiving it.
+3. Yae can explain what makes two seniors intimidating, report her own enjoyment and notice a mismatch in the figures. No answer about who solved it.
+4. Tremor in apologizing, expectation in the question about the award, a sentence left unfinished over the audience figures.
+5. Kanon can draw an apology, Ren an objection and Kokono can check Yae’s eagerness for results.
+6. Cheer, filming and offers to help leave off-duty routine and technical specialty largely untouched.
+7. The recollection of building a stage dates the help earlier than the disclosure. After the loss she answers. Before the later vote she can help organize.
+8. If a grateful singer apologized for another rehearsal, an objection and renewed offer are plausible. She may have no authority to commit her friends.
+9. The apology could be immediate kindness. Neither habitual guilt nor a decisive part in uniting the groups follows.
+
+**Fidelity · Accept after revision.** Removed the inference of three settled choices at recruitment. Yae’s offscreen apology stands despite the images of listeners. Gave the probable echo to Kanon and Kinako with the uncertainty of the untagged text. Identified Yae’s subject as Natsumi. Restricted impatience to a single good test and the forecast to reporting what the new audience actually asked. Private enthusiasm and an awkward report about viewers are compatible. The petition shows greater responsibility and leaves room for the singers’ own initiative (S1E01 C293–298, S1E12 C314, B367, S2E03 D528–529, CR1202, CR1218, S2E10 E607, S3E02 E556–557, S3E04 E56, S3E08 CR3711–3713).
+
+### M-KOKONO
+
+**Self-containment · Pass after specifying the threshold and the claim on the papers.** The distinction between forecasting and announcing survived.
+
+1. She wants a first achievement to count for the pupils of a very young school.
+2. Often a messenger, she ventures a bold private forecast. A public announcement has to wait.
+3. She interrupts, calls Kanon and gives the time. The audience is slipping under eight thousand. Yae names the difficulty.
+4. Collective formality in the broadcast, a sharp 気が早いよ to Yae and a trailing reminder to Kanon.
+5. Ren accepts her appeal to a school belonging to everyone. Yae can take a correction and also take up an unwelcome report.
+6. Likely phone work and an announcement give instances of service. Little purchase on favored equipment, career or leisure.
+7. Indistinct in recruitment, individually identifiable in a message and broadcast, then seeking written testimony from others.
+8. If Yae wanted to announce advancement while the school was still waiting, expect Kokono to check the timing. A direct order to announce early is untested.
+9. No formal appointment from the broadcast. Cheering intentions and signatures cannot give a head count of viewers or votes.
+
+**Fidelity · Accept after revision.** C295 supplies no personal explanation. Preserved the probable recognition of Ren’s labor and the stronger reply to Ren. The hoped-for guest opportunity requires likes. The last legible 7,997 on one falling display can coexist with 8,032 before singing. Kept Kokono at the start of the office approach by the report at W65, distinct from Yae named within E305. Added the apparent scope across three years. Joining friends collecting names is much better supported than starting an inquiry unaided (S2E08 CR2076, S2E09 E65–71, S3E02 reconciliation L40,82,90, CR2734, S3E08 CR3697–3698, CR3711–3712).
+
+### M-ARIA
+
+**Self-containment · Pass with three allusions expanded.** The reader could distinguish a habit of reading from one sustained experiment in the kitchen.
+
+1. Aria wants a dessert good enough for the shop and the judgment of Margarete, to whom she gives both credit and priority.
+2. She checks scraps overheard at home, sometimes intrusively. A request for a memory can get a sustained performance.
+3. She predicts wrongly from the time of day and size of the audience. Her experience as a spectator suggests a demonstration.
+4. Service courtesy with Kinako. With Kanon three blunt past endings in rapid succession and an affectionate qualification.
+5. Kanon can solicit testimony and resist advice. Margarete can impose a standard Aria will try to meet on her own.
+6. A reported reading habit, delight at the library, a use for an unexpectedly free evening. One dessert has narrower force.
+7. The advice reveals an earlier change in appreciation. The return to the kitchen lets us follow a new effort directly.
+8. Overhearing that Kanon was “finished with singing,” expect Aria to check if she means to quit. Leave her accuracy and the aftermath open.
+9. No grades, plumbing skill or vocation from the opportunities we see. Neither a joint menu item nor teasing settles attraction.
+
+**Fidelity · Accept after revision.** Distinguished the two represented ages of Kanon from the sister’s account. Located Kinako’s question beyond service at D289–304. The clock at D557 times text. D558 is Kanon’s echo. The State entry assigning scarcity to Aria needed correction. The episode reading already gave her the worldwide ambition. Mother supplies scarcity. Restored the stakes of goodbye, the visitor call, the missing book and the conjecture about excessive care in Vienna. No certain unison, rent, uninterrupted transfer of utensils or inferred first attendance. Kanon’s smile changes (S1E11 CR0789, CR0919, S2E01 CR1018, CR1039–1040, S2E12 original L339–341, CR2297, S3E01 E143–160, S3E02 CR2771, S3E07 F744, S3E09 E96–108,198–211,327, S3E12 CR4244).
+
+### M-KANON-MOTHER
+
+**Self-containment · Pass after clarifying two sounds in the welcome.** The reader could recover the appeal to reconsider and its potential to exert pressure.
+
+1. Mother values an ordinary day together enough to fear loneliness. She thinks she herself would go.
+2. Most interventions are short. Kanon’s visible distress can draw an extended appraisal.
+3. She notices the face behind a smile. The chance to stay looks simpler to her than it feels to Kanon. She probes the cost of going alone.
+4. A customer welcome, a domestic compliment and the familiarity of あんた with a reproach.
+5. Kanon can keep objecting and draw a new proposal. Aria can supply the first half of an argument and earn her own praise.
+6. Service, farewells, meals and watching the group recur. The everyday prospect matters. The food establishes a daughter’s tastes.
+7. Decision, setback and settled departure are different problems. The last conversation can end in an appeal to friends.
+8. With a packed bag and a glum face before optional practice, expect a question and more attention if the answer sounds too easy. No guarantee of privacy.
+9. A further refusal, paid replacement work or disagreement with her husband goes untested. Her account of Aria’s motives is hers.
+
+**Fidelity · Accept after revision.** Kept the possibility of pressure despite support for refusal. Ordinary provision can account for a favorite dinner. Distinguished spectatorship from judgment. Clarified the rhythm under the letter, the owl’s sound and probable thanks to a customer. Changed the timing at the counter. The light figure continues under the drink and the suggestion to make one, receding around the complaint. Kept Margarete’s plan with the viewer, the advice with Mother and the request with Kanon. Personal cost differs from costing a shift. Reduced confidence with Aria (S1E01 C6, S2E09 E204–209, S2E12 NS0436–0443,0680–0682, S3E01 E85–89,494–500, S3E02 E403–409, S3E12 W1–2, W18, W50, CR4230–4232, CR4332, CR4411).
+
+### Record of the seven checks
+
+The answers condense the isolated report with the corrected evidence limits. Its bounded answers concern ordinary life for the performers and classmates, private judgment for Mao and the independence of Yae’s reasoning. They are limits of exposure. The source critic returned every paper for revision. The integrator resolved those findings against T including the later voice and claim corrections and rechecked the affected readings. No claim of a blind rerun on the changed bodies.
+
+The producer and critic inspected introductions, substantial middle passages, conclusions and each major relationship for §15.6. The school chair and the unnamed mother warrant JUSTIFIED_ROLE_REFERENCE. Keep SOURCE_REQUIRED_ANONYMITY for uncertain early replies and KNOWLEDGE_BOUNDARY_REQUIRED for the remote listeners, the family’s advice and the signatories. Corrected AMBIGUOUS_REFERENT around Yuna’s two initiatives, Mao’s position as host, the visitor in the shop and Kanon’s smile. Corrected INCORRECT_IDENTITY_OR_ATTRIBUTION in naming the earlier record in error on Aria and her mother. Removed UNNECESSARY_GENERICIZATION in the echo of the title “superstar.” The speaker and evidence distinctions take priority over a tidy story of progress.
+
+The preceding analysis was published at `e002da1be2bc9274c3e7ec90839fd0f9bc8d656f`, [integration audit passed](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/50698172129). The repository’s subsequent reconciliation of main at `df0082ae1b666c5742d5caaa8af40d31bdf6067a` left this series unchanged and [passed its audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/50700002042).
+
+| Paper | Delivered for reading · SHA-256 | At fidelity check · SHA-256 | After integration · SHA-256 |
+|---|---|---|---|
+| M-SUNNY-YUUNA | `6ddc13fc196f35c92a927b2061e7a75b4ab953bf986839f4b520ebd8a5bc4042` | Same | `1b83892c9f29273aa28839e5a264f4b12383859f5608c7cf349124101c4c53c6` |
+| M-SUNNY-MAO | `817197c6581806c9729e70d6e7e24b9a1468f7b9bbcddba4b268fa71d4140528` | Same | `47f31b1e5bc93214e9fb37122bda3a9d4ad6fc46a9eb13fa009fc480b4b8b0eb` |
+| M-NANAMI | `95ce3907b912716885a7d1c07543ee9ff73ad053186ad0aeea34f8f2c904a777` | Same | `8ad0d54df94d071336126880d645edf27d2e75c9e5c4873824354b4dba5afa88` |
+| M-YAE | `d75e7bc644448aa4420121f81df70442d2e1c6e1dcfa3170d31a99b04c760564` | Same | `ef7533a33dce3e1ae1d8a2355ed0ad2cd0c772b6aab8d8892a1e13fd916a7edd` |
+| M-KOKONO | `4408bbecdce6949ac092ef2ff960acb405d0dd986a50ee7de2f5cda271f2c247` | Same | `fe0dcc16481d0531d53fd5f1c17febeff0a6e6435261ec70b2fe65cc055eccc2` |
+| M-ARIA | `6ffdb26402869b499be750c9422c76a2959bdaee7a7debd7be6cf1333ad361cd` | Same | `5806688b3b123f19852a4ba09f6bcc31a6990b9976ebbd9e90401232864f0cd3` |
+| M-KANON-MOTHER | `583dc74f2bccb11186a360225cf8bc6cb305d79531d1e231b8fdfb4ed24ab869` | Same | `41177b001908905b636104e4fc644f84835d49fdedac934e0b3292ae086a7b07` |
+
+## Kanon, Chisato and Ren
+
+One T specialist wrote these separately in the order below, having verified delivery of all 96 inputs. A second context saw only the portraits and the test instructions, read each in full and recorded the nine answers before opening the next. Earlier answers remained visible. A third context read all three and followed the claims back to T, including the later corrections and the coordinator’s selected text from Japanese captions. The source and isolated reports are separate. The answers below condense the isolated readings, identifying the limits they encountered. The source checks include the coordinator’s disposition of the findings and return to the evidence. T includes the earlier reconciliations. The coordinator has worked on preparation and integration for both families. No new signal inspection or blind rerun on the edited text.
+
+### M-KANON
+
+**Self-containment · Pass after clarifying the clues.** The reader could explain Kanon’s moves with Ren and Natsumi but wanted the steps from a smile to a room and something specific in the call that might prompt a journey. Also restored the actual challenge from Margarete and the four recruiters’ proposition.
+
+1. Kanon counts the cost of getting stuck to Keke, fears disappointing herself and discounts one success. Keke values having her beside her. The Tokyo loss can leave an unpaid debt to helpers even as they thank her.
+2. She can demand a hearing for Keke, presume to excuse Chisato and stall on a cold approach to Sumire. The notebook may stay private. A common stage is harder to surrender.
+3. She seeks evidence against Ren’s idea of regret and risks intruding. With Natsumi she asks Sumire to wait on a hunch. Sumire pays for the delay.
+4. Clipped protest and headphones at home. A formal approach to Sumire turns intimate. Elaborate courtesy over the phone, shouting for family and a voice thinning out on 一人 abroad.
+5. Keke’s old question returns as an accusation from someone she trusted. Chisato engineers a test and opposes staying. Margarete can give leaving a value to Yuigaoka. No one friend makes the decision.
+6. Food in song, talk to the owl, the particular coffee with milk and perhaps its maker. Fixing one leak proves little about regular work.
+7. A child’s fear comes to light. Sustaining the solo is new. Later she can urge a title effort to go on without her and give the six their practice space while seeking company herself.
+8. In the trio’s early weeks, imagine Tomari wanting to cancel an open rehearsal for a poor turnout. Expect Kanon to argue for singing to those present. A singer unable to start would change the problem.
+9. Keep a deleted message, exclusivity, household routine, professional teaching and living alone abroad unproved.
+
+**Fidelity · Accept after revision.** The two false starts and Chisato’s unfinished clause can trouble a friend without telling Kanon about a private condition. The photos give her a doubt, Ren supplies the remembered phrase and a desk at home figures in the key’s history (S1E06 C186–211, C289–297, S1E08 C133–205, CR0588–0589). Moved the offered bottle after the memory test, the challenge to the homework story after the classroom complaint and Chisato’s promise after Kinako’s offer. Restored Kanon’s liking for beginnings against the roof door, the cheek that receives the hand, Kinako’s **spoken** answer within the five’s song and the difference between proposing and assigning center (CR0270–0271, CR0621, CR0682–0683, CR0793, CR1050–1051, CR2308–2310, CR4454). Margarete initiates, Tomari takes up and Kanon hears more of the proposal than we do. The one-in-five calculation depends on a forecast. Chisato asks **about Margarete** after the clasp. We have no warrant to reconstruct what Kanon says next or to treat her lively report of novelty as proof of evasion (S3E02 14:55–15:07, CR4451, S3E07 E394–410, CR3524, CR3560, S3E11 E241–249, CR4144, CR4752). Kept qualified leads in the national song, the six’s agency in the ending and a more narrowly drawn hearing for someone like Keke.
+
+
+### M-CHISATO
+
+**Self-containment · Pass with four links supplied.** The method could be recovered even where the reader couldn’t tell what Chisato had asked, what Ren learned from the notebook, which ambition Chisato shared after the loss or how a request to the composers was resolved. Restored those steps and the substance of Tomari’s position.
+
+1. She wants absorption in dance and the standing to help her protector. A win can leave her worrying about having nothing more to aim at.
+2. Expect a harder step for a capable pupil. She can doubt the value of more practice, order rest or simply be with Kanon after the loss.
+3. Notice the glance and seek the rivals’ frank opinion. Compare footage and consult on practice. Sumire draws the stronger competitive inference. Learning a new job before customers fails as a treatment for a stalled voice.
+4. A joke about Chii-chan’s fees gives way to graciousness. Opposite clipped corrections in rehearsal. A trailing wish to hear Kanon sing. An appeal about Vienna comes high, then quiet.
+5. Kanon can tell her the help she thinks she has yet to give has already worked. Chisato challenges her, then promises to carry on. Ren sees private stakes, Mei’s refusal makes Chisato rethink her own.
+6. From the owl to the Shanghai tower, roundness brings pleasure. Shiki supplies the favorable taste judgment. The internet trick against cold gets one trial.
+7. Withdrawal paperwork discloses preparation. The transfer actually happens. She’ll try office with doubts intact and later let Kanon share a wait.
+8. Picture a pupil declining to lead warm-ups because she can spot a fault but can’t demonstrate like Chisato. Expect an offer to split the tasks. Her handling of a fear of scrutiny is harder to predict.
+9. No proven jealousy or romance. We lack the judged dance, response from the parents and terms of employment. Timing skill can coexist with missed fatigue.
+
+**Fidelity · Accept after revision.** Kept Chisato as the better-supported questioner at S1E08 C119, corrected the shoulder and garment actions, narrowed the inference about the response to the circle and retained the chair. C239 is 理事長 (CR0604–0605, CR0607, CR0674–0675, S1E11 C238–240). Distinguished intent to win from the promise to continue, the choreography offer from its subsequent defense and the joint reassurance from its contested speaker (CR4433, S2E06 E339–351, CR1721, CR4435, S2E12 CR2308–2311). The wall sighting precedes the ghost exchange and Kanon’s applause. Shiki says 無理. Restored the difference from dislike, Mei’s double conditional and request to work on a song, and the limits of Chisato’s access (CR2574, CR3737, CR2889, CR2901–2905). Rechecked why the composers agree to one song, the four’s message before asking for two helpers, the likely sixteen-count leader, Mei’s command before recognizing the office and the later musical redistribution (CR3632, CR3695, CR3835–3838, CR4253–4256, CR4321, CR4722). Ren approaches on both occasions. No hierarchy of confidantes or inference that Chisato sought her out.
+
+
+### M-REN
+
+**Self-containment · Pass after expanding the council and performance scenes.** The reader distinguished Hana’s testimony from its application, and office from the private help Ren comes to accept. Supplied the limits on Yae’s arithmetic and her actual reply, Chisato’s different answer to the center problem and what Margarete concedes.
+
+1. The founder’s daughter wants a durable school rooted in its neighborhood. A belief that she alone must sustain it can leave little room for Saya to stay. Pride in her course remains a separate possibility.
+2. Ren demands assurance from beginners, takes on an entire council’s duties and can also hand over keys despite her objections. Keke later fails to enlist her in excluding another club.
+3. She knows Hana performed and fears regret on the evidence of missing records. A severe restriction follows a tentative inference. Keke questions its certainty. Ren supplies the remembered phrase and begins the apology before hearing the discovery.
+4. A low plain ending on inferiority, recovered politeness about going elsewhere, quiet thanks at home, proper names with urgent orders in play, わたくし even with a dear friend.
+5. The chair overrules and withholds. Kanon offers to learn, Mei keeps a secret and later urges candor. Nanami prompts Ren to name someone herself. Kinako can both dispute a practice decision and ease the prospect of departure.
+6. A stated favorite, a very large parfait. Pleasure in play across homes and camp. Wearing a different uniform leaves course unchanged. An imagined food video can’t establish taste.
+7. Her reported isolation before Yuigaoka casts different light on her reputation. She comes to value continuity above competitive advantage and can steady another president’s microphone without delivering her address.
+8. Imagine Nanami proposing that Ren record a welcome after the council expands. Expect preparation and possible assent. Discovering a live feed already running could elicit protest. No certainty she’d manage to stop it.
+9. The father’s gifts, play with friends, early skating and a performance with Mei settle neither family finances, sleep habits, rank nor shares of a score. No established romance or future appointment.
+
+**Fidelity · Accept after revision.** Preserved the category and timing of Ren’s opposition, the council’s provisional role, the chair’s actual authority and her willingness to share the festival before the notebook is read in public. The office changes the weight of a question. It doesn’t confer a general veto (CR0020, CR0069–0072, CR0251–0253, CR0585, CR0591–0595). A later caption credits four in the stare. Their separate sounds stay open. At the primary school the four watch from the doors. Kanon’s sight of them is unknown. Restored the order of the father’s offer, the request to make contact and the applicant news (CR4422, CR0785–0791, S1E12 C044–050). Over Kinako’s objection Ren backs a change in practice. That matters for a guess about consulting a future pupil. Restored who sees the bench, who later hears, when the sorting starts, who proposes company and what the juniors accomplish (CR1088, CR1095, CR1909, CR1914, CR1921–1924, CR3632). Distinguished the strawberry from the invitation, Kinako’s page from her speech, the probable catch from the unobserved selection, 次期 from the evidence that she already represents the office, the graduating class’s persistence from Kanon’s memory of pauses and permission at school from appointment (CR3974, CR3993–3999, CR4171, CR4288, CR4356, CR4496).
+
+The source critic returned all three for repair across the fourteen duties. The §15.6 checks covered openings, sustained middle passages, conclusions and every major partner. Resolved INCORRECT_IDENTITY_OR_ATTRIBUTION around Chisato’s question and the wall scene, AMBIGUOUS_REFERENT in the cheek, founder and hand passages, and UNNECESSARY_GENERICIZATION of the watchers. Retained JUSTIFIED_ROLE_REFERENCE for unnamed parents, the chair, coach and teacher, SOURCE_REQUIRED_ANONYMITY for the unseen singer and uncertain calls, and KNOWLEDGE_BOUNDARY_REQUIRED at the rear doors, private conversations, phone and audition. These changes also narrow what can responsibly be carried to another case.
+
+
+The preceding T portraits and their decisions at `edafa9d700fd644202d3084126f49498660140dc` [passed the repository integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/50702104715) on the continuing branch after the repository integrated PR 1003 at `3dfde5c0b93cb4a61ebc703e422dd58a5c3d0fad`. These are publication checks separate from the findings above.
+
+| Paper | Delivered for reading · SHA-256 | At fidelity check · SHA-256 | After integration · SHA-256 |
+|---|---|---|---|
+| M-KANON | `9de2a6ea49bc35b7090754c5864143ac58f84231e3fa35f65c7ac37925410651` | Same | `e8337423819fddbfa91659bfd97eea576f8a12b985326942a24fd9748cd258f2` |
+| M-CHISATO | `7293f578e3de54f98300af650b3ee44eeb52377cce5426220b0902ced4791c40` | Same | `54e1ba00afdfc13f5c9a4656684adfe30cf1f20d72bfc22a265e5a10f92bbeea` |
+| M-REN | `2993a0860ca24c35f9f2f8a81f9255ba1ca65131676488f88fbaa70539d113c0` | Same | `4feaeed3fd0b777f0dee425f8d6a0d86c18e212f33788c5e34b80ea22321bd36` |
+
+## Whose mother taught the game? · Q v1.4
+
+**Correction and qualification review.** The initial T cast assessment and its first review attributed the lesson to Sumire’s mother. The Keke and Sumire specialist caught the misreading of State. On the coordinator’s return to the locked Japanese track, S1E05 C361–362 (18:54.29–18:59.67) supplies the speaker’s self-reference この可可, *this Keke*. She credits her own mother. State L364 is still inside Tang Keke’s entry. Heanna Sumire’s starts at L368. See also the [earlier reading](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d16d17060b5c942bd7da4fd5db55f68480e90045/series/love-live-superstar/02%20Episode%20Deep%20Readings/Season%201/LLS_S1E05_DEEP_READING_V2.md?plain=1#L622).
+
+The specialist separately rechecked both decisions. We withdraw the attribution to Sumire’s mother. Sumire proposes the game, expresses doubt and wins it. The deferred key remains to prevent reuse of the mistaken identification. Nothing identifies the shrine attendant as that relative. The lesson gives Keke and Mengmeng’s mother another setting, on Keke’s account. Against possible qualification, we still have only the prospect of a reprimand on the detour, an uncertain speaker at the Shanghai concert and unallocated parental decisions on the central question of study and song. Even taking the soft name as hers leaves the gap. Both remain deferred.
+
+**Extent.** Revised Q for these two identities. The episode, State and CR0267, CR0352, CR3382, CR3484 and CR4778 retain their findings, including the uncertainty about the exact feint. No change to portrait obligations. Checked the T papers and indexes for further use of the mistaken assignment. The specialist received the verified passage for the portraits in preparation. No fresh audio or picture claim.
+
+**Earlier publication.** The repository [integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/50704603238) passed at `36ba7b155b9709c7bb42c57ae7d72546a7a7a43c` for the preceding three portraits. The correction above has its own publication check.
