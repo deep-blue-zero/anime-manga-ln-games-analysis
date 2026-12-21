@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-revision: AV-2026-12-21D
+revision: AV-2026-12-21E
 ---
 
 # Character, Relationship, and Recognition Ledger
@@ -1105,6 +1105,15 @@ Use [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/T
 - **049–050, 056–057.** Correct the speaker to **Bowa**. On both occasions she articulates the realization about Queen, daughter of Liu Zhen (E11 W1375.333, E12 W138.875, dossier W142.167). No anonymous speaker or newly demonstrated knowledge on X's part. Her imagined joint plot supplies her with a motive for revenge. The documents establish neither that plot nor Qīng's responsibility for her loss (QR6, QR9).
 - **051–055, 058–059.** The food stays outside. Two men in succession give her reasons to look up. She opens the door after Liu says he will go to DOS. Qīng apologizes. Queen reaches out and credits her singing. The offer of luck comes up again on the eve. Queen answers `我马上回去` (E12 W720.667). No completed reunion here. Later Qīng gets to her first at the hospital. We see Queen's arms around her by W1262.292. Little Johnny holds Big Johnny. A further invitation to speak on the road gets as far as `原来` (QR7–8, QR11–12).
 
+### AV-2026-12-21E · Before the embrace
+
+Use [RL1–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md) for current application of the E13 and E14 entries.
+
+- **Recognition at work.** The guarded face fails Luo Li in the alley. Nuonuo herself calls for support and has time to notice the girl and her damaged equipment. At work she and Luo Li refuse Da Xiong's request. They collaborate on their own account. Luo Li thanks Nuonuo and praises her design. Nuonuo treats the work as repayment. Her own story of recruitment follows (RL5, 7–8).
+- **Two fathers.** Luo Tong first acknowledges negligence, then his personal ignorance of what his daughter does. She tries to hold him to continued absence. In Nuonuo's account, he can assess an applicant's qualifications even before confirming her identity. Nuonuo's own father was gone when she was three. Retain bereavement as her likely understanding (RL6, RL8).
+- **Taking a cue.** At the bar it is Luo Li who proposes the challenge. The altered reply comes back in the warehouse, then in E14 before the phone reactions, both voiced by Luo Li. Nuonuo appears to operate the door and cites the lesson as she leaves. Knowledge that the card will fail inside unproven. At W650–656 she gives Shindig the full accusation. Preserve strong contrary evidence (RL9, 11, 14, 16). Yan Mo's question at W773–776 conveys his reading of the line. The phone displays calling (RL18).
+- **Who can testify?** Nuonuo objects to using the unfinished equipment, helps it work and calls the test a success. At E14 W1232 her statement allows the possibility that she and colleagues would still be in danger. Withdraw a prediction of certain death. Her assertion of real heroism follows. Luo Tong apologizes. His daughter shows him the bead and asks what it is. He wants to know how she held it. Unclear what he knew about her equipment or what she knew about his concern beforehand (RL17, 22–25).
+
 ## P2-RR-01 — recognition is not the same as accurate identification
 
 A person may know someone's legal name and still fail to recognize them as a person.
@@ -1290,7 +1299,7 @@ Public evidence can correct private misrecognition.
 
 Examples:
 
-- Nuonuo's witnessed testimony changes Luo Tong's view of Luo Li.
+- Nuonuo's testimony draws an apology from Luo Tong. How far it changes his view of Luo Li remains open (RL25).
 - Lin's public confession reattributes acts previously credited to Original Nice.
 - FOCUS visibility constrains covert coercion.
 - public recognition of A-Hu makes his chosen herohood socially consequential.

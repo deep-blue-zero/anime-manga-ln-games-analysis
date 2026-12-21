@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-revision: AV-2026-12-21D
+revision: AV-2026-12-21E
 ---
 
 # Institutions, Media, Rankings, and Political Economy Ledger
@@ -944,6 +944,14 @@ Use [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/T
 - **048–049.** The announcer's report concerns entry. Public use of X after his victory coexists with Micky’s report about city records. **Micky** goes to the top of the tower. Liu Zhen receives his call. No further check of the tournament register follows. Compare the E12 display, SSS despite the unknowns, a bad relationship with Yan Mo, NINE suspected of association, an encounter recorded and another identity under investigation (QR5, QR8). Leave sponsorship, location of the winner and depth of official knowledge open.
 - **050–052, 056.** The former reporter in the dossier is 48. Queen is listed as 23. A shared surname and a named father are very different evidence from a meeting to fix a result. Liu's story that he made a copy of cabin sound through connections has no filmed transfer here. Queen identifies a custodian. Bowa can claim a place in the Commission's history by a different route. Her premeditation statement leaves the planner unnamed (QR6–7).
 - **053–055, 057.** The opponents debate who has standing to speak before Queen tells Bowa she is ineligible. Treat loss of a place among the ten as Queen’s assertion at W1182–1185. The printed nineteenth eve precedes the fight. The tournament is over by the time she awakens. Preserve the tension between reported absence through injury and a desire to compete (QR8–11).
+
+### AV-2026-12-21E · Whose findings?
+
+Use [RL1–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md) to qualify PE-E13-01–04 and PE-E14-01–07.
+
+- **Admission.** Luo Tong proposes a special application, visit and temporary storage. Da Xiong dates the lab's activity to Union Year 16. The reception decision is legible in the cut from table to desk. Preserve `有时候` and the roles of the different speakers in Nuonuo's account. In the lab even a temporary card can leave someone stranded (RL6–8, 14).
+- **Circulation.** The platform's first hero and an unbeaten record according to Zac, title graphic at E14 W363.375. Yan Mo and Zac put the ending of cooperation two ways. No legal terms or definite initiator. Retain strict management and control in Yan Mo's prescription and their separation in Zac's retort. Objection to an appeal on FOMO is audible. No verified blanket ban. Use Zac and mark the form of address separately (`扎总`, W301.208, JA45, NM-054, RL12–13, 18).
+- **Custody.** Nine occupied seats for the announcement. Three for the report on suppression. A much earlier collection by Luo Tong is consistent with an unanticipated application. Leave credit for discovering the property open. Keep the application to medicine conditional. The official voices agreement to inspect the wreck. A different voice says there is a way, then requires more work. The sequence supports a parallel. No verified identity of employer, coordination, ownership or contract (RL14, 24–28).
 
 ### Current source qualifications — E18 research display and E24 public ranking account
 

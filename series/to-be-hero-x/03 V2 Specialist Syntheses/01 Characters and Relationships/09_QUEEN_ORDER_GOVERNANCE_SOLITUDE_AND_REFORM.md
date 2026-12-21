@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 9
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; E20 motion audit; targeted AV evidence through the QR review of TBHX-AV-E11-001 and TBHX-AV-E11-002
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; E20 motion audit; targeted AV evidence through the QR review of TBHX-AV-E11-001 and TBHX-AV-E11-002, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH05
@@ -67,6 +67,7 @@ governing_artifacts:
 - VISUAL_AUDIO_MOTIF_AND_FORM_LEDGER.md
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
 - TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_NAME_LOCALIZATION_CROSSWALK.md
 - V1_TO_V2_REVISION_LEDGER.md
 primary_episode_artifacts:
@@ -84,7 +85,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-21
-revision: AV-2026-12-21D
+revision: AV-2026-12-21E
 ---
 
 # Queen: Order, Governance, Solitude, and Reform
@@ -381,7 +382,7 @@ The later vacation order keeps this ambiguity alive. Rest after injury can be ge
 
 ## 8. Gender, precedent, and the problem of causal ownership
 
-Queen changes the social field for women heroes. The series treats that effect as real. Female hero visibility increases; advertisements change; girls begin imagining herohood differently; Luo Li later remembers Queen’s speech as part of the origin of her own aspiration.
+Queen changes the social field for women heroes. The series treats that effect as real. Female hero visibility increases; advertisements change; girls begin imagining herohood differently; E13 lets us hear the young Luo Li declare her ambition with Queen on television.
 
 But Queen’s movement effect creates a problem of historical explanation.
 
@@ -398,7 +399,7 @@ Queen and Bowa are mirror figures because both resist **causal dispossession**:
 
 This symmetry is essential. Queen’s dignity claim cannot be defended while dismissing Bowa’s structurally similar grievance.
 
-E13 later supplies the most constructive answer. Young Luo Li sees Queen and decides she wants to become a hero. Queen genuinely enlarges the field of imaginable action. Yet Luo Li’s training, design, study, courage, and self-authored suit remain Luo Li’s work.
+E13 later supplies the most constructive answer. Young Luo Li watches Queen and says she wants to become a hero. Queen genuinely enlarges the field of imaginable action. Queen cannot take credit for Luo Li’s training or for the design Luo Li will credit to Nuonuo.
 
 The mature principle is:
 
@@ -927,11 +928,11 @@ But agency inside a designed field is not the same as full control over the fiel
 
 ## 27. E13: symbolic precedent without possession
 
-E13 shows young Luo Li watching Queen’s Union Year 28 speech and declaring that she will become a hero too.
+A child watches. E13 W170–194 cuts Queen’s account of how to give people direction down to a problem and the promise of better order. Compare E11 W315–350. The breathless leap from spectator to future hero happens **twice**. Her mother wants a second take (W194.500 and W214.542). There is good reason to think that second declaration is what we hear again at W239 as the sixteen-year-old is trying to get away ([RL2](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)).
 
-`S01E13 | source 00:02:50.750–00:03:08.120 | program +00:02:18.500–00:02:35.870 | CN 12–17 | contact sheet 009 | F-DLG/F-VIS/F-CHRON`
+`S01E13 | WEB 00:02:50.750–00:04:07 | programme +00:02:18.500–00:03:34.750 | P2-CR-CH07 | Mandarin sound at 1× and sampled pictures`
 
-This scene provides a concrete answer to the Queen/Bowa dispute.
+The girl will take up the invitation without winning the right to decide what even her first fan remembers about it. That makes a particularly good test of Queen's claim to know what an example can do.
 
 Queen’s public image can:
 
@@ -949,7 +950,7 @@ Luo Li’s path depends on:
 - engineering;
 - family conflict;
 - friendship with Nuonuo;
-- self-authored image design;
+- an idea of her own and a design she thanks her friend for (RL3, RL7),
 - courage in danger;
 - grief and later institutional struggle.
 
@@ -1453,7 +1454,7 @@ Rejected. She continues seeking frontline work, remains in the tournament field,
 
 ### E13 — symbolic precedent
 
-- Union Year 28 Queen broadcast and young Luo Li’s hero declaration: source `00:02:50.750–00:03:08.120`, program `+00:02:18.500–00:02:35.870`, CN 12–17, contact sheet 009.
+- Queen on television, Year 28, WEB 00:02:50.750–00:03:08.120. Continue through 00:04:07 for Luo Li's first declaration at W194.500, her mother's request at W206.208, the recorded take at W214.542, Year 39 at W225 and the sound of her younger self at W238.875–241.042 (RL2).
 
 ### E19 — strategic placement and chosen relation
 

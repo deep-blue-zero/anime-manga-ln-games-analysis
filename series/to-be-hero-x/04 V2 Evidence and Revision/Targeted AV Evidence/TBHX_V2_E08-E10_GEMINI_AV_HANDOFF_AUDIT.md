@@ -4,7 +4,7 @@ artifact_type: evidence_audit
 generation: V2
 status: canonical
 last_updated: 2026-12-21
-revision: AV-2026-12-21B
+revision: AV-2026-12-21E
 scope: E08–E10 Gemini handoff acceptance and post-freeze reconciliation
 source_boundary: October intake on still and text evidence, extended by December CY1–9 direct checks of selected Mandarin WEB passages with original-speed sound, ordered picture samples, native presentations, timing, credits and signal comparison
 created: 2026-10-25
@@ -16,6 +16,8 @@ superseded_by: []
 # E08–E10 Gemini handoff audit
 
 **Current route, AV-2026-12-21B.** Use the direct review at the end of this audit (CY1–9) for subsequent decisions and [the checkpoint](../../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E08-E10_DIRECT_AV_CHECKPOINT.md) for scope. The following receipt through the end of the October intake retains the original inspection limits.
+
+**Bounded revision AV-2026-12-21E.** For the second sign at E08 W1081.375–.792 and W1083.625 use [RL1 in the E13–14 return](TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md). No change to E09/E24.
 
 ## Receipt and evidence responsibility
 
@@ -180,7 +182,7 @@ Following independent criticism the principal also checked `p8wish` (0.425 Hz), 
 ### CY1 · Which years and numbers actually appear?
 
 - **E08.** N W50.750, W53.250 and W57.500. The news strap gives this morning at 9:26. The city carries `联合23年` and the accident is under investigation. This dates the report and reported crash. N W313.750–322.500, selected, establishes a debris field, a damaged mask-like object and the image of a pair in a ragged outline. Keep the merchandise orthography, complete article and responsibility open. A recognizable shape cannot supply a name or a cause. At W845 the upper caption gives 28 years since the Downfall. Its relation to Union 28 rests on the repeated address, including E13 W172.750 ([formal §18.7](TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md)). No single date for all intercut childhood scenes follows.
-- **Reject 4387 and 66 as verified readings of this comparison.** Qīng's display cycles through several glyphs. In consecutive native images W1063.500–1063.833, three open centres at W1063.583 give way to changing shapes. Five positions appear to wrap her wrist by W1063.667–.750 before the cut. The cue at W1066 says many digits. The edge, design and short hold preclude a secure whole number. Luo's two positions form in turn (N W1080.625, W1080.917 and W1081.208–.792 in steps of two presentations). By W1081.375 the first resembles the flagged 1 in E05. The second has opposing triangular notches and a midline slit. The same combination holds at W1083.625 and W1085. The caption confirms two places. Leave the exact pair open pending a secure correspondence for that second sign. Neither number sets a general threshold.
+- **Reject 4387 and 66 as verified readings of this comparison.** Qīng's display cycles through several glyphs. In consecutive native images W1063.500–1063.833, three open centres at W1063.583 give way to changing shapes. Five positions appear to wrap her wrist by W1063.667–.750 before the cut. The cue at W1066 says many digits. The edge, design and short hold preclude a secure whole number. Luo's two positions form in turn (N W1080.625, W1080.917 and W1081.208–.792 in steps of two presentations). By W1081.375 the first resembles the flagged 1 in E05. The second has opposing triangular notches and a midline slit. The same combination holds at W1083.625 and W1085. The caption confirms two places. The later comparison with E10 W578.625 in RL1 favours 8 in the second position. Probably 18. No published key. Neither number sets a general threshold.
 - **E09.** The glyph at N W759.333 supplies no clearer value than the paired audit. The expanded wrist after the recruiter's prompt (W1046, W1052) belongs to another event. The `联合36年` card is at W1088 (18:08) and fading by W1090 over the bell tower. Just before it, the pair are still discussing going somewhere to sit (W1086). Use Year 36 for the radio sequence it introduces. The proposed 17:52 falls within a recollection. No signature or independently dated recruitment follows from the cut.
 - **E10.** At N W418.750 `女王的意外败北` clearly identifies who lost. W419.750 gives `nobody` with `无名小卒` as the gloss. Behind the contest graphic we can recover `本届排位赛爆最大冷门` (W422.625) and the news strip’s `女王`, `意外败北` and `无名氏` (W423.208). The opponent is undisclosed **at this boundary**. W715.500 shows an angular openwork drive in a hand and a caption mentioning surviving cabin audio. The image supplies neither a file identifier nor the date or extent of anyone else's access.
 
@@ -344,7 +346,7 @@ These are the 18 channel decisions within `TBHX-AV-E08-001` (nine revisions, eig
 
 | Test | Prior | Channel decision | § | Claim keys | Scope |
 |---|---|---|---|---|---|
-| T029 | E08A-01/02/09 | T REVISE | CY1/7 | C04/M19 | Verify Union 23 on the news and the 28 years in the speech. Withdraw the asserted 4387 and 66. Keep the exact pair and the whole totals open. |
+| T029 | E08A-01/02/09 | T REVISE | CY1/7 | C04/M19 | Verify Union 23 on the news and the 28 years in the speech. Withdraw the asserted 4387 and 66. Luo probably 18 by later RL1. Full values unverified. |
 | T030 | E08A-03c/14 | T REVISE | CY1/7 | M19/C04 | Move the Year 36 card to the transition. No secure entry date. Retain the paired audit’s decision on civilian X and its limit on the wrist. |
 | T031 | E08A-05a/05b/16 | T STRENGTHEN | CY1/7 | N02/L07 | Queen loses to an unnamed opponent. The object resembles a drive. Leave file and child witness open. |
 | T032 | E08A-02 | V STRENGTHEN | CY2 | M10/F09/P11 | Hand release, clover, cover and jets with a cut. No separate launcher or diagnostic of the system. |
