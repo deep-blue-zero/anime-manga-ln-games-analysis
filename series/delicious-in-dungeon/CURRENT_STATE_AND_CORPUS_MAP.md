@@ -3,13 +3,13 @@ title: "Delicious in Dungeon — Current State and Corpus Map"
 artifact_id: DUNGEON_MESHI_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
 series: delicious-in-dungeon
-version: "1.0"
+version: "1.2"
 status: canonical
 authority_generation: DUNGEON_MESHI-INITIAL
-authority_scope: "Canonical foundation navigation, source admission and execution state"
-source_boundary: "NONE admitted; foundation metadata only"
+authority_scope: "Canonical foundation navigation, verified witness gate, active V01–V14 run state through V01 closeout"
+source_boundary: "V01 main narrative admitted (DM-JP-V01-W01 i0001–i0187, i0198–i0199; bonus i0188–i0197 excluded); V02–V14 byte-verified and unadmitted; V02 queued next"
 created: 2026-11-15
-last_updated: 2026-11-15
+last_updated: 2026-12-20
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -22,15 +22,26 @@ project_initialization:
   method_status: canonical
   architecture_status: canonical
   source_reconnaissance_complete: true
+  required_ledgers_initialized: true
   required_day_one_infrastructure_initialized: true
   required_day_one_infrastructure:
     - DUNGEON_MESHI_SOURCE_REGISTER.md
     - DUNGEON_MESHI_STATE_AND_EVIDENCE_LEDGER.md
     - DUNGEON_MESHI_CLAIM_AND_FORECAST_LEDGER.md
-  sequential_analysis_lock: CLOSED
-  next_permitted_operation: NONE_AWAITING_RUN_AUTHORIZATION
-source_admission: NONE
-run_authorization: NONE_AWAITING_RUN_AUTHORIZATION
+  sequential_analysis_lock: OPEN
+  next_permitted_operation: V02
+sequential_execution:
+  run_id: DM-RUN-20261220-V01-V14
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: V01
+  terminal_boundary: V14
+  committed_high_water_mark: V01
+  next_candidate_operation: V02
+  confirmation_between_units: false
+  run_state: active
+source_admission: V01_MAIN_NARRATIVE_ADMITTED
+run_authorization: OWNER_AUTHORIZED_CONTINUOUS_SEQUENTIAL_V01_V14_MAIN_NARRATIVE
 supplemental_execution:
   current_state: CLOSED_AWAITING_COMPONENT_ADMISSION
   other_narrative_admission: NOT_AUTHORIZED
@@ -41,7 +52,7 @@ recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 
 The canonical destination is `series/delicious-in-dungeon/`. This project follows Ryoko Kui’s manga **ダンジョン飯**, also called **Dungeon Meshi**, in Japanese. The collected manga is the governing narrative lane.
 
-**SEQUENTIAL_ANALYSIS_LOCK = CLOSED.** Source admission is **NONE**. The next permitted operation is **NONE_AWAITING_RUN_AUTHORIZATION**. No run, authorized start, terminal boundary, reading, prospective freeze or committed high-water mark exists. An authorized run also requires a verified witness and inspection capabilities and a mutually consistent OPEN entrypoint and active execution record before any substantive reading.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner-authorized run `DM-RUN-20261220-V01-V14` (`continuous_sequential`, Japanese main-narrative volumes `V01`–`V14`, `confirmation_between_units: false`) is **active** with `committed_high_water_mark: V01`. Both `next_permitted_operation` and `next_candidate_operation` are **V02**. Each volume is admitted only at its own sequential frontier, and independently scoped in-volume bonus narrative (`おまけ`) remains segregated and unadmitted under `CLOSED_AWAITING_COMPONENT_ADMISSION`.
 
 ## Start here
 
@@ -49,12 +60,27 @@ The canonical destination is `series/delicious-in-dungeon/`. This project follow
 | --- | --- |
 | [Analytical method](DUNGEON_MESHI_ANALYTICAL_METHOD.md) | Japanese page inspection, sequential disclosure, material causality and visual narration |
 | [Synthesis architecture](DUNGEON_MESHI_SYNTHESIS_ARCHITECTURE.md) | Cumulative state, independent source work, interpretation and acceptance |
-| [Source register](DUNGEON_MESHI_SOURCE_REGISTER.md) | Metadata reconnaissance, witness scope and pre-admission checks |
+| [Source register](DUNGEON_MESHI_SOURCE_REGISTER.md) | Byte-verified V01–V14 witness locks, spine maps, component segregation and capability verification |
 | [State and evidence ledger](DUNGEON_MESHI_STATE_AND_EVIDENCE_LEDGER.md) | Ordered party, material and disclosure state with visual and Japanese evidence |
 | [Claim and forecast ledger](DUNGEON_MESHI_CLAIM_AND_FORECAST_LEDGER.md) | Testable hypotheses, horizon-bound forecast adjudication and durable interpretation history |
 
-The available range is fourteen Japanese manga EPUB candidates, V01–V14. The register establishes enough administrative context for the INITIAL design. Its reconnaissance flag attests to title, medium and candidate inventory sufficient for architecture. Witness locks, actual component and page or prose coverage, and independent evidence-access verification are still pending.
+## Accepted sequential readings and checkpoints
 
-The analysis is built to trace how a group’s supply, route and care decisions interact with the rules it observes in the dungeon. A future first operation would begin with the first authorized main-narrative volume under the [initiation gate](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md) and [continuation policy](../../governance/source-policies/MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md). Anime, guidebooks, artbooks and other separate works require their own scope decisions.
+| Unit | Witness | Chapters and admitted occurrences | Canonical reading | Frozen checkpoint | Excluded in-volume bonus |
+| --- | --- | --- | --- | --- | --- |
+| `V01` | `DM-JP-V01-W01` | Chapters 1–7 (`第1話 水炊き` – `第7話 動く鎧 -2-`; `i0001`–`i0187`, `i0198`–`i0199`) | [V01 deep reading](readings/DUNGEON_MESHI_V01_DEEP_READING.md) | [V01 checkpoint](checkpoints/DUNGEON_MESHI_V01_CHECKPOINT.md) | `i0188`–`i0197` (`おまけ モンスターよもやま話 -1-`) |
+
+All fourteen Japanese KADOKAWA Harta Comix EPUB witnesses (`DM-JP-V01-W01` through `DM-JP-V14-W01`, 2,946 spine image occurrences at `1440x2048` right-to-left layout) passed fresh SHA-256, ZIP CRC, container and deterministic spine-mapping checks before gate opening, without exposing future narrative pages or later-volume tables of contents to analytical contexts. Independent foundation review verified all sixteen initiation duties across the existing method, architecture, source register and paired ledgers; no structural rebuild or extra ledger was needed.
+
+## Realized execution profile and multi-agent configuration
+
+- **Runtime and inspection lanes:** Google Antigravity on an owner-controlled Windows workstation (`NVIDIA GeForce RTX 3080 Ti` verified via `nvidia-smi` and `ffmpeg -hwaccel cuda`). `STILL_IMAGE` and Japanese `TEXT` reading are `VERIFIED` directly on native `1440x2048` single pages and full-height `2880x2048` right-to-left spread composites, including fine colophon print and furigana (`めし`). Single pages use bit-exact raw ZIP stream extraction (zero generation loss); right-to-left facing spreads use in-process chroma-4:4:4 (`subsampling=0`, `q=95`) RGB stitching after empirical probe comparison against `ffmpeg` CUDA `hstack` to preserve furigana crispness and eliminate per-pair process overhead.
+- **Standing multi-agent roles ([topology §4.1](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading)):** Every volume uses genuinely separate, read-only native subagent execution contexts restricted by technically enforced frontier staging (only the current volume’s admitted pages exist in the active staged frontier; unadmitted in-volume bonus ranges are quarantined outside the narrative directories, and subagents hold no shell or write tools):
+  1. **Principal analyst and integrator:** inspects 100% of required admitted pages in occurrence order, freezes prospective state before resolving pages, integrates all independent findings, and owns the atomic unit transaction.
+  2. **Ecology and material-causality specialist:** independently inspects represented dungeon ecology, harvesting and cooking mechanics, resource/route constraints, party labor, diagrams, and character claim-versus-demonstration gaps.
+  3. **Character, party and Japanese-expression specialist:** added on character- and dialogue-dense volumes (including V01 calibration) to recover directed relationships, group decision-making, low-salience everyday habits/preferences, secondary characters, Japanese pronouns/address/register, ruby and graphic SFX.
+  4. **Independent critical reviewer:** directly inspects diagnostic pages (including pre-draft and independently chosen out-of-list pages), challenges causal steps, locators, Japanese glosses, speaker attribution, knowledge horizons and lost character evidence, and checks named-subject referential clarity.
+
+The analysis traces how a group’s supply, route and care decisions interact with the rules it observes in the dungeon under the [initiation gate](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md) and [continuation policy](../../governance/source-policies/MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md). Anime, translations, guidebooks, artbooks, spin-offs and in-volume bonus narrative require separate scope decisions.
 
 Resume from this map and its governing documents. The project-local [series descriptor](.repository/series-registry.json) supplies routing metadata for repository housekeeping. Admitted source files and evidence derivatives stay in the source or working plane.
