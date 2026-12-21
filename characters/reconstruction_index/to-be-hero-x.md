@@ -110,7 +110,7 @@ Recorded assessments of subjects in the `to-be-hero-x` namespace of the [Charact
 
 #### Assessment `to-be-hero-x-queen-animated-series-specialist-09-20261122-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `to-be-hero-x:queen`
 - Scope: continuity `to-be-hero-x-animated-series`
 - Source boundary: Only the subject's one curated REVIEWED item at basis\_commit: 09\_QUEEN\_ORDER\_GOVERNANCE\_SOLITUDE\_AND\_REFORM.md \(74,423 bytes, status canonical, veto false\), Phase-3 specialist synthesis 9 of the To Be Hero X V2 corpus, centered on Liu Yuwei / Queen with Bowa, Lucky Cyan \(Qīng\), the Johnnies, DOS and X as relational context. Its source is the frozen Mandarin-primary Season 1 E01-E24 readings, the Phase-2 ledgers and claim register, the E20 motion audit and targeted clip TBHX-AV-E11-001; Queen's evidence is drawn from E11-E13, E19, E20 and E24. Read in full by the evaluator. The episode readings, ledgers and the project's pending Document 20 character model are not curated on this subject and were not used. The evaluator performed no audiovisual inspection.
@@ -118,7 +118,7 @@ Recorded assessments of subjects in the `to-be-hero-x` namespace of the [Charact
 - Basis commit: `38adfd7641eb51ac75f475b3e81edd1f65ab11b8`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `1b7146c50e53b2456d3e43d71fd168d915c7db1e9305e62b5298d02e0763d7b7`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\); evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Overall tier: historical `C` — specialist-supported interpretation without unconstrained simulation support
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative lines only, at a named stage, never presented as quotation.
   - `DIALOGUE` condition: Manifesto and political statements in the juridical lexicon \(rules, order, overthrow\) at Stage 2; refusal of false harmony with rivals; after E12, gratitude framed as what another person's expression made possible, never as luck or service.
@@ -149,6 +149,7 @@ Recorded assessments of subjects in the `to-be-hero-x` namespace of the [Charact
   - `voice-performance-open` (evidence-backed limitation): Vocal, musical and silence patterns across manifesto, collapse, recovery and command are a protected question.
 - Evidence at basis commit:
   - [`to-be-hero-x:queen@animated-series#09-queen-order-governance-solitude-and-reform`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/38adfd7641eb51ac75f475b3e81edd1f65ab11b8/series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/09_QUEEN_ORDER_GOVERNANCE_SOLITUDE_AND_REFORM.md)
+- Stale reason: reconstruction\_status.py currentness at main 4f7ca02121bff15f9e81ee3b7e252ca155b16cbe reports EFFECTIVELY\_STALE with reason EVIDENCE\_BYTES\_CHANGED. PR \#1025 \(series/to-be-hero-x, merged at 4f7ca02121bff15f9e81ee3b7e252ca155b16cbe\) revised the cited evidence item 09-queen-order-governance-solitude-and-reform \(series/to-be-hero-x/03 V2 Specialist Syntheses/01 Characters and Relationships/09\_QUEEN\_ORDER\_GOVERNANCE\_SOLITUDE\_AND\_REFORM.md\) of to-be-hero-x:queen@animated-series, so its committed bytes no longer match those hashed into this assessment's evidence set. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `to-be-hero-x:x@animated-series`
 
@@ -158,7 +159,7 @@ Recorded assessments of subjects in the `to-be-hero-x` namespace of the [Charact
 
 #### Assessment `to-be-hero-x-x-anime-s01e11-e24-monograph-20261026-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `to-be-hero-x:x`
 - Scope: continuity `to-be-hero-x-animated-series`
 - Source boundary: Only to-be-hero-x:x@animated-series\#15-x-zero-godhood-fate-and-the-limit-of-public-will, the canonical Phase-3 Specialist 15 monograph on X and Zero at basis\_commit, read in full as reviewed repository analysis of the frozen Mandarin-primary audiovisual first season, and used only for its section-2 'current X as person' \(the black-haired office worker who can adopt or refuse the public X presentation\); its claims about the X rank as an office, the public X image, Zero, Yan Mo, the Commission and public will are context, not assessed conduct. The project's current-state entrypoint was read for method and scope only. The episode deep readings, longitudinal ledgers, the X representational-sovereignty ledger, the video and motion audits, the E09/E24 coin-donor audit, the name crosswalk, the project character reconstruction method, any Document 20 model and the episodes themselves are not curated evidence on this subject and nothing is borrowed from them. No later season, adaptation or supplementary material is included, and the evaluator performed no audiovisual inspection.
@@ -166,7 +167,7 @@ Recorded assessments of subjects in the `to-be-hero-x` namespace of the [Charact
 - Basis commit: `f79e49071be39667e2fc5d5be5a5f3e9ae503589`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `c42ce92f6e2e6beaf4560a4799625d433a4a8babc74e063ec774615c0097cd04`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.0.0`)
-- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Overall tier: historical `E` — limited/local evidence suitable for bounded canon questions only
 - Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_READY
   - `CROSS_SCENARIO` bounds: chronology First-season E20-E24 as analyzed, from the office and home presentation through the E24 tournament entry, with E11 only as an offscreen result and E09 only as a retrospectively identified gift.; interlocutor Smile as private friend, A-Hu as adversarial confidant, Liang as opponent, unaware coworkers, institutional pursuers and young Qīng as unknowing recipient.; settings The office, home, Liang confrontation, neighborhood rescue, home invasion and pursuit, bar, shared history-space and tournament arena of the first season; Only the person, not the X office, the public X image or Zero; No complete mechanics, range, cost or reversibility of his representational/world-state power; No later season or supplementary material
 - Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` E; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` E; `NEGATIVE_EVIDENCE` E; `TEMPORAL_SPECIFICITY` E
@@ -180,3 +181,4 @@ Recorded assessments of subjects in the `to-be-hero-x` namespace of the [Charact
   - `uncurated-readings-ledgers-audits-and-episodes` (evidence gap): The episode deep readings, longitudinal ledgers, representational-sovereignty ledger, video and motion audits, the coin-donor audit, the name crosswalk, the project character reconstruction method, any Document 20 model and the audiovisual source are not curated evidence on this subject, so the monograph's timestamps and routes were not rechecked here. Missing support is not evidence of absence.
 - Evidence at basis commit:
   - [`to-be-hero-x:x@animated-series#15-x-zero-godhood-fate-and-the-limit-of-public-will`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/f79e49071be39667e2fc5d5be5a5f3e9ae503589/series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/15_X_ZERO_GODHOOD_FATE_AND_THE_LIMIT_OF_PUBLIC_WILL.md)
+- Stale reason: reconstruction\_status.py currentness at main 4f7ca02121bff15f9e81ee3b7e252ca155b16cbe reports EFFECTIVELY\_STALE with reason EVIDENCE\_BYTES\_CHANGED. PR \#1025 \(series/to-be-hero-x, merged at 4f7ca02121bff15f9e81ee3b7e252ca155b16cbe\) revised the cited evidence item 15-x-zero-godhood-fate-and-the-limit-of-public-will \(series/to-be-hero-x/03 V2 Specialist Syntheses/01 Characters and Relationships/15\_X\_ZERO\_GODHOOD\_FATE\_AND\_THE\_LIMIT\_OF\_PUBLIC\_WILL.md\) of to-be-hero-x:x@animated-series, so its committed bytes no longer match those hashed into this assessment's evidence set. A reassessment at a newer basis is required before any assessment of this subject applies.
