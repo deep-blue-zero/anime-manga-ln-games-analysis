@@ -192,9 +192,11 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `luo-li-e13-e14-direct-av-review`: ANIME EPISODE TBHX-S01E13, TBHX-S01E14; continuity `to-be-hero-x-animated-series`
   - `luo-li-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`10-luo-li-cuteness-technology-grief-and-self-authorship` — 10 LUO LI CUTENESS TECHNOLOGY GRIEF AND SELF AUTHORSHIP](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/10_LUO_LI_CUTENESS_TECHNOLOGY_GRIEF_AND_SELF_AUTHORSHIP.md)
+  - [`tbhx-e13-e14-direct-av-review-rl` — TBHX V2 E13–E14 AV audit RL1–29: What the equipment can make you do (Mandarin WEB review)](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md#what-the-equipment-can-make-you-do--mandarin-web-review-2026-12-21)
 
 <a id="original-nice"></a>
 
