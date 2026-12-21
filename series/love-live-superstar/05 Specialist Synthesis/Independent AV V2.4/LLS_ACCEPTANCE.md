@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-I-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.7'
+version: '1.8'
 date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -660,3 +660,42 @@ Opening, substantial middle and ending tested for attribution, including each of
 |---|---|---|
 | S05 | 50,241 · `094f60c84a2ca8bc3985f56022e10b465a1e1a15fa9e3598e053ace4e0db19c0` | 50,931 · `f4bd93eb99e10b3a2c793b33376bda9f7b930ccceb691e1a6dc6777c5f0b3f8b` |
 | S07 | 76,279 · `21618a31cc6b596c1f2efd2ad83b28b9a7a93c293a11d06ae56a859293528855` | 77,835 · `1fc2719b4ece6e73b9392c713c60fd70d7fc2799aad1c3a55871d17a7f001140` |
+
+## What the friends know and what the fans can do
+
+A cohort specialist and a separate critic each read both full essays and verified the forty frozen I inputs. The specialist used the five finding aids, portraits of the first two cohorts and S10. The critic had the papers and the underlying reports without that surrounding commentary or the writer's review. Both consulted the episode and retrospective evidence selectively. The integrator knows both reading histories, read both complete drafts and reviews, checked contested points against I and revised within I. These are text checks on reported inspections with the original uncertainties about voices, frames and measurements. The physical lines below refer to those independent reports.
+
+**Accept S03 and S04 for this research set after the following corrections.** The [entry and school papers](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/84ba642003577d79cb4aaaf126b298b1507d49f0) passed their [integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/50751801933) and entered main through [PR 1016](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1016). The two new papers are ready for the studies of leadership and the ensemble. Revisit interacting premises at whole-set review.
+
+### S03
+
+[Who else should know?](03_KEKE_SUMIRE_CHISATO_REN_FOUNDING_FIVE_RELATIONSHIP_ECOLOGY.md)
+
+Let a pair even the score between them and you can explain some of the most intimate reversals of the three years. But try to explain the cost of Sumire's bargain for Keke to four people outside the pair. Try giving Chisato's account of Kanon to the right listener when the person who can do most with it turns out to be a rival. The essay earns its third listener in the case of Ren too, with different people able to challenge her account of her mother and of her own obligations. A private recognition can stand on its own. A promise which other people will have to keep calls for a wider hearing. Evidence of an earlier disclosure, different recipient or express delegation would change that judgment where it applies.
+
+- Restored the glove contact, the onset of singing and accompaniment, Sumire's departure and the difference a continuing wish would make to the words associated with Hana. Marked the identification of Kokono and Yae as retrospective. Kanon, Chisato and Ren catch up as Keke reaches farther with the tiara. Don't credit them with seeing the entire offer. At the school hall the invitation is to hear Liella! Separately, keep the apology after defeat distinct from the call to clear up (S1E03 L168, L174, L178–181, L251–252, S1E04 L176–178, S1E08 L145, L148, L150–153, L393, S1E09 L163–164, L457, S2E03 L491, S1E10 L191, L194–195, S1E11 L193–194, L199, S1E12 L188–191, L418).
+- Put Kinako's insistence ahead of Kanon's full warning. Added Kanon's answer about earnings. Restored Ren's change of course and thanks. The actual question of who's behind whom is more difficult than the pairing of videos suggests. Sumire's reading of the vacancy rule needn't bind a judge. Distinguished the four singers' separate turns after the gift, the moment the three seniors come into view and what they could have heard (S2E02 L187–188, S2E05 L138, S2E07 L157–159, S2E09 L144–147, L171–172, L184–189, L249).
+- Kanon can represent Yuigaoka while Liella! itself is in jeopardy. Margarete, Chisato, the eight and Kanon have different shares in settling those two questions. Restored the errand that lets Chisato hear Kanon behind a door and Mei's part in asking Shiki to work on the song (S2E11 L257–262, S2E12 L146, L162–163, S3E03 L130–131, L134–135).
+- Mengmeng's initial expectation stays conjectural. Place the pause before Sumire stops and distinguish her appeal to Keke from the echo. Respect the three schoolmates' claim of majority support without supplying a score. Keep the Mandarin words to Sumire separate from Keke's call with Kanon despite Retro L310. The five's farewell and the music over the credits give different answers to the question of who gets to sing (S3E06 L141, L164–168, L194, L197–198, S3E08 L173, L187–188, S3E12 L127, L162–166, L204, L211–216, L270, L298, L307).
+
+Name and reference checks ran from the unsent message to the return call, through all ten ties among the five, Hana, Saya and the chair, the school friends, Mao and Yuuna, each apprentice, the Onitsukas and Margarete, Mengmeng and Keke's parents. Keep the apologizing pupil and four visitors unidentified. Preserve Hijirisawa Yuuna (聖澤悠奈) as in this reading's portrait and qualification in both papers. The critic's suggested spelling Yuna denotes the same person.
+
+### S04
+
+[How far behind?](04_SECOND_GENERATION_KINAKO_MEI_SHIKI_NATSUMI_ENTRY_AND_BELONGING.md)
+
+The claim for a very good fan club gets stronger when we see the idea the four come up with for the national final. They know how to give Kanon a present. It gets considerably weaker when Kinako and Natsumi seek instruction from the girl who would conceal them, or Mei sets a condition on taking the presidency of the club. A spectator can tell what would make a show worth seeing. It takes the disastrous proposal to sit one out to show how much leverage these particular spectators have acquired. There is no comparable result for the five in the same field, division of every production credit or performance by the six with which to settle the argument about ability.
+
+- Recovered the moment Natsumi notices a division she can exploit, limited the financial claim to views and distinguished what she credits to filming from what she might have heard of the seniors' advice. Give Shiki her uncaptioned encouragement as Natsumi hesitates backstage. Keep Shiki's two low utterances distinct in emphasis (S2E01 L164, L292, S2E05 L134–135, L165, S2E06 L144, L157, L165, L180, L497, S2E07 L136, L142, L144, L149).
+- As in S03, restore both possible comparisons on Chisato's phone and the uncertain time of arrival behind the tree. Resist attributing the four's offer to knowledge of Keke's risk. Separate an attributed photographer from the evidence of a post, and put Natsumi's first prize and Shiki's insistence on sweat in order (S2E09 L142, L144, L146–148, L184–189, L249, S2E10 L332, L337, S2E12 L175–177, L180–183).
+- The peak during Shiki's solo belongs to the song's mixed track. Give the little laugh on deck to the inspection's identification. A one-day invitation, an objection from Mei and a picture of three girls making a heart fall short of proving a collective plan to teach the two first-years. Tomari voices her earlier suspicion to Margarete. Restore the very small assent and leave both whispers unheard. Kanon approves a suggestion without demonstrable access to the earlier exchange (S3E03 L186, L223, S3E05 L180, S3E06 L209, L272, L282–283, S3E07 L138–140, L188, L277).
+- Bring Kokono, Yae and Nanami to the chair before the microphones. Put the bookmark just after the exercise and let the song accompany the drawing. Keep the two seniors' agreement distinct from a complete procedure and allow the combined writing, council and stage duties to count against the flattering story of promotion. Tomari and Margarete devise the workout. Mei and Shiki take office. Restore the farewell order and Kanon's invitation (S3E08 L173, L187–189, S3E10 L133–135, L146–148, L182–183, L293, S3E12 L137–138, L152–159).
+
+The check of speaker, listener and viewpoint covered the bench, the four with each other and the five, the three classmates, champions and families, Ren with Mei and with Kinako, Aria and Margarete, Tomari and Margarete as rivals and later trainers, and the six listening at the end. Preserve the unsigned delivery, the credited name before the family introduction, the unseen side of Tomari's door, the unresolved speaker at S3E07 cue 0246, the unidentified pupils in a photograph and Kinako's uncertain access to the memory of a loss.
+
+For H1 and H5, appointment by a senior coexists with resistance to what that senior recommends. For H2 the trip to Hokkaido and the approach to the last song are hard cases against a simple transfer of initiative. H3 and H6 must reckon with the chart, as well as with both titles. H4 has to explain a proposal to withdraw delivered just after the singing. H7 yields a practice, officers and a name but no judgment of the new group's sound. The shrine belongs in both essays for different reasons. One asks what changes for Sumire in hearing the four. The other asks who can afford to propose surrender now. Neither replaces the analysis of hierarchy across the whole ensemble. The two papers reference 630 distinct physical lines in 39 reports and 496 in 29 respectively, counting full cited ranges. These are locator checks.
+
+| Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
+|---|---|---|
+| S03 | 117,303 · `3e60753a8309cb7c0bb7de202f47e4bdca2252cc62df5e54477d3fe65c503cfc` | 118,639 · `f3b4bc39c661006fe2969cd02104067b4b860b4801614edcabf73affe1ae955c` |
+| S04 | 138,797 · `000cd6ff48a7293f8e0a03bed2b7d5d5a8573e2586bb0b2b4e48c13774b131a3` | 140,905 · `7ce1204a3fc8e621768323a919479891e01553809cdd5b507cb2f0ff89c0de82` |
