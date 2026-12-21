@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-I-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.12'
+version: '1.13'
 date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -1390,3 +1390,29 @@ The rival in Retro L367–383 explains the older girls' restraint very well. Yet
 | Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
 |---|---|---|
 | S12 | 200,435 · `8754d0b138ff4c2c33179f0ab69145cd2d2db2300d082a5ec9eaf7736d98df2f` | 206,940 · `9752747028c7afe969ab757f8d3acaa5b39b93085046e77cda5c0b275145803f` |
+
+## Who has time for Kinako?
+
+### S13
+
+[Have you got time after this?](13_ENDINGS_GRADUATION_FUTURE_AND_WHAT_CAN_CONTINUE.md)
+
+**Accept for this reading after revision.** Suppose the six bring back another cup. What does that tell us about how often Kinako hears from Kanon? Test the question against the evening Kanon opens the chat with Chisato, types nothing and closes it. On this occasion they’re still in the same neighborhood. No graduation or trip to Vienna needed (S2E12 L130–131, L137–138, frame 000278).
+
+The writer checked the final four episodes in depth and used selected passages from E, J, P, V, Q and S06–12. The version of S12 seen in part was `518e869a815d09318973c5389964dc6b8354b453a91e1815ffaa90bf8e25ee50`, before its last review and before six frame numbers were expanded. I checked the other inputs against their hashes and the edits against the use made of S12, especially Kinako’s acceptance, Kanon’s call and the wishes at the gate. A separate critic read the entire essay and checked the passages against the independent records, without consulting the other papers or the writer’s account of them. Both checked the forty hashes. I know both histories. I read the essay and reviews, checked the contested readings and read back the revisions. All three used TEXT. The channel claims stand on the earlier inspections. The revised references reach 543 distinct lines across all forty witnesses.
+
+All seven required corrections accepted, with further changes on the critic’s recommendations.
+
+- **Hana and Ren.** Restore whose hopes and where. Ren herself tells Kanon of the earlier school closing and of wanting to take up her mother’s work. It is what Hana made of that loss, read aloud by Kanon, that she needed to hear. Kinako’s keeping the graduates in touch is a possibility the essay entertains. It would be quite a different undertaking from keeping a wish alive in the same place (S1E07 L173–174, S1E08 L139, L148, L164–165, L392).
+- **Natsumi and Tomari.** Natsumi goes from *perhaps* to a declaration. Tomari is the one who asks Margarete to stay. Keep the switch out of polite forms and back, what Tomari *thinks* everybody else will feel, Margarete’s report of telling Kanon and the hypothetical call from Vienna (S2E06 L194, S2E07 L132, S3E04 L188–190, S3E11 L151–153, L173). Carry the whispered proposal and Tomari’s assent forward to the station and the request for the ribbon (S3E07 L138–140, S3E08 L188, S3E12 L152).
+- **Two strangers.** Kanon says she’ll have no acquaintances. Margarete says she had none either. Kanon has met the elder sister. Margarete’s childhood in Japan tells us nothing about whom she could have called when she came back. The kitchen offers one reading of what Kanon will miss (S3E02 L160, S3E09 L127, L129, S3E11 L140, L156, S3E12 L117–118, L122–124).
+- **Three appointments.** Kinako serves as secretary, thinks overnight about running for president and comes forward. We miss the procedure. The nod concerns center for Tokyo. Shiki addresses Mei as president of the club before she accepts. Mei’s condition for accepting recalls the first time Mei could ask Shiki to stay close. Leave the date and extent of Ren’s participation in running the school open (S2E04 L191–193, S2E08 L93, L117, S3E10 L134–135, L145–148, S3E12 L137, L140, L284, L330, S3 L153).
+- **Two promises.** The season reading and retrospective both concede the six their work and the founders, especially Kanon, the better part of the pleasures of the ending. Give this rival reading its full force. The younger girls can honor Chisato’s promise to keep the group going. Kanon offers Kinako an assurance only the friends themselves can make good on (S2E12 L162–164, S3E01 L137–138, S3E12 L137–138, L152–153, L159, S3 L523–525, Retro L391–396). The 8.64 seconds gained in the matched refrains belong to us as listeners. The eleven together in the credits have some 34 seconds (S3E12 L204–207, L213–216).
+
+The name and knowledge checks ran from the earlier callers, the chair and school supporters to the eleven in their changing positions at the district round, gate and last live. Restore Sumire’s check of the rules. Keep the voice apologizing offscreen, the scout and the four guests anonymous. Distinguish Chisato’s letter from an appointment with an employer, Aria’s advice from her mother’s, Keke’s Mandarin to Sumire from the invitation to Kanon, Mengmeng’s question from the two calls credited to Keke’s mother and all three from the missing answer. Preserve the episode reading of Tomari reaching, the difference between an account of who sings and the color of a caption, and the two possible divisions of the champions’ final thought. Yuuna and Mao have uses of their own for a result that can never put their island’s name on the cup (S1E12 L188–191, S2E09 L170–175, S3E06 L218–221, S3E09 L132, S3E11 L142–144, L172, L196, L491, S3E12 L127–134, L147, L307, L351, Retro L310, L327, L408).
+
+The critic tested all seven hypotheses and the division of work. Keep the account of the last two numbers here because who could hear whom matters for the argument. A performance for six differs from a performance by six. We still lack the latter. If the voices we hear together in the credits could be heard on the roof, the argument about the last meeting would have to change.
+
+| Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
+|---|---|---|
+| S13 | 112,512 · `996d1d1403e3a183c26ae9da37bc44bfd2bf66c7acad52ccba81558d7d3b2d9b` | 116,113 · `9366218f63d0544acf30c3317b9a0c7ffec5a44e5e2f8a7ddc0e602c8c5efcef` |
