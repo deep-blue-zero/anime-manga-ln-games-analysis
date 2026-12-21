@@ -3,12 +3,12 @@ title: "A Certain Scientific Railgun — Character, relationship and knowledge s
 artifact_id: RG_STATE_LEDGER
 artifact_type: longitudinal_state_ledger
 series: a-certain-scientific-railgun
-version: "1.17"
+version: "1.18"
 generation: INITIAL_BOOTSTRAP
 status: canonical
 authority_scope: active_sequential_state_ledger
 scope: "Character, relationship and knowledge states"
-source_boundary: "Japanese collected manga RG-JP-V01 complete + RG-JP-V02 complete + RG-JP-V03 main narrative V03_CH014-V03_CH017 admitted and integrated (510 main-chapter span pages through RG-JP-V03 @144::p142, segregating @118 non-diegetic swimsuit splash and skipping unadmitted V03_EXTRA_001 @109-@116 & V03_EXTRA_002-003 @145-@211); V03_RECONCILIATION authorized next; V04_CH018-V20_CH162 unread; bonus extras, V21, adaptations, translations, and all other A Certain franchise works excluded"
+source_boundary: "Japanese collected manga RG-JP-V01 complete + RG-JP-V02 complete + RG-JP-V03 complete and reconciled (510 main-chapter span pages through RG-JP-V03 @144::p142; 213/213 V03 spines accounted for with 75p V03_EXTRA_001-003 excluded/uninspected and checkpoints/RG_V03_CHECKPOINT.md frozen); V04_CH018 authorized next; V04_CH018-V20_CH162 unread; bonus extras, V21, adaptations, translations, and all other A Certain franchise works excluded"
 canonical_home: series/a-certain-scientific-railgun/RG_STATE_LEDGER.md
 supersedes: []
 superseded_by: []
