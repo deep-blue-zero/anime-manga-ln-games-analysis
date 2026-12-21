@@ -4,8 +4,8 @@ series: LLS
 artifact_id: LLS-A-I-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.3'
-date: '2026-12-20'
+version: '1.4'
+date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
 source_continuity: Japanese television
@@ -341,3 +341,61 @@ The preceding publication was `6947ec01129d31661ca689b96914a286f5c2a5fd`, [integ
 | M-NATSUMI | `643a8c5b65052dab88d0625e3a38cad027b5ad8951922801429e3e71bd79ab18` | Same | `941c9467389f674dda332bc81be2618344a6f54fc0dc3f342366f2ff18b594c1` |
 | M-TOMARI | `2817c4d34a506d6b8f2dcec46c7da12c1bcb630804063ca86b6212e6d83615d2` | Same | `be6ab77a7da9ce77fb95fc1f3e22db0ad2d87301515413ddef0e0d0d7b932aa9` |
 | M-WIEN | `54e44494d278525bcfc2660972bbc7551e376e3480cc6221fcf186bb68f681ca` | Same | `4a4d111ae2158ffffd4a208bbcbec7b02229adba768f5c83ebf8288c91a9f02e` |
+
+## Four ways to test a performance
+
+**S08 through S11 accepted for this research set after the repairs below.** One specialist wrote and read back the four papers. A separate critic read all four in full and tested them against the independent witnesses without the producer’s deliberations. Both worked in fresh I contexts, with only the 40 locked records and their internal finding aids as analytical inputs. Both confirmed the source digests. The writer resumed the language paper from disk after a restart and verified the packet again. The integrator, who knows both readings, read the papers and reviews and checked disputed passages in the I records. The claims about sound and image rely on those recorded inspections. No new listening, viewing, measurement or experiment in blindness. The dates, changes of resolution, speaker disputes and limits in those witnesses matter more than any apparent precision of our descriptions.
+
+Each paper follows its own question through all 36 episodes. The four judgments below refer to the texts supplied here, subject to the later test of the set as a whole. The search for names and referents covered the opening, substantial middle, ending and major relationships, especially the three classes working with one another, the school officers and helpers, the families, the island hosts and the girls on opposite sides of a contest. Yuuna (聖澤悠奈, also rendered Yuna) has the spelling of the qualification record.
+
+### S08
+
+[What second place can buy](08_LOVE_LIVE_COMPETITION_TALENT_MERITOCRACY_AND_RECOGNITION.md)
+
+Losing, earning recognition and getting to use a result are separate events. A title can be a poor demonstration of comparative merit yet matter enormously to Natsumi, to Chisato after the first national victory and to the group left to defend the second. Kept the skeptical reading of the later contests, with the unnamed four at Tokyo and the absence of comparable performances at nationals. The timing of the petition defeats a claim that the show alone persuaded the school. A like-for-like assessment, explicit family terms or an actual ballot would bear on questions that neither a stage image nor a trophy can answer (S3E08 L173, S3E08 L187–192, S3E10 L153–154, S3E11 L173, S3E11 L196–199).
+
+- Kanon uses the band as an analogy. Chisato points out that people saw the appeals. Ren credits Sumire’s high level before questioning her rank. The others can distribute the firsts among themselves. Kanon actually answers the challenge in the café. Ground her misgivings in the apology. Keep other people’s use of second place separate from Sumire’s interrupted claim about having to win (S1E01 L132, S1E04 L177, S1E10 L171, S1E12 L142–146, S2E01 L147).
+- Named the two on the call protected by Shiki. Restored the viewer vote and Keke’s visual argument for the remote qualifier. Locate Wien between spectators, with applause still dying away. Left both the reason for the vote and the procedures elsewhere in question. Preserve the extra street delay after Wien despite the two edited holds. Her public denial and private judgment on the listeners differ (S2E08 L128, S2E08 L144–145, S2E08 L167–169, S2E08 L198, S2E10 L178, S2E10 L191–192, S2E11 L148–149, S2E11 L200).
+- Separated Natsumi’s nightmare from the remembered marks and her verdict on whether she deserves a dream. Distinguished Tomari’s initial answer from the later silence, two written given names from abbreviations, two matching exercises from the quiet and further demand afterward, Kinako’s recommendation from an unseen selection, and a meeting for successful candidates from evidence of an employment contract (S2E06 L165, S2E06 L357, S3E04 L187–190, S3E04 L240–244, S3E09 L238, S3E09 L362, S3E10 L147, S3E12 L127–129).
+
+### S09
+
+[Who can pick up the tune?](09_MUSIC_SONG_PERFORMANCE_AND_DRAMATURGY.md)
+
+Does song mostly give us a finished version of a decision made earlier? The petition and the competing wishes take that possibility seriously. Sumire’s eyes change before the four offer to sit out, while her spoken refusal comes later. Ren hears Kinako, then credits her gift with pictures and words. Either scene would read differently with evidence of prior agreement. Keeping the order of sung lines apart from the order of pictured faces matters throughout, right through the last five on the roof and eleven in the credits (S2E09 L184–186, S2E09 L242, S2E09 L247, S3E10 L134–135, S3E10 L189, S3E12 L204–216).
+
+- Strengthened the solo reading of the early ending, marked the shooting star as a lyric image and distinguished Chisato reading her colored part from hearing a rehearsal. Restored the window, bells at removal of the crown, band at Sumire’s smile, singing credit and Kinako with the phone (S1E06 L147, S1E06 L254, S1E10 L135, S1E10 L203, S1E10 L241, S1E10 L253, S2E01 L153).
+- Ren announces the new members. Calls within the festival number can’t establish an audience response. The last of four partnerships leads into a collective entrance. Kanon reports Nanami’s concern. It’s the final view that gives us Wien’s back, and among three returns to earlier songs only two are audible replays. Her news at the gate precedes the cut home and the new introduction. Leave the source of the later piano by the footbridge open (S2E04 L263, S2E06 L252–254, S2E08 L133, S2E08 L190–191, S2E10 L177, S2E11 L339–345, S2E12 L188–189, S3E01 L258).
+- Restored three separate quantities for the stream, the order of the Shanghai pairings, Mei’s invitation and Shiki’s declaration in Chinese, piano under a silent video image and the late pause at practice. Identified Kanon’s childhood voice. Eleven verses leaves allocation open. Added Kanon’s objection to Sumire’s idea for the board, the direction of the last row of listeners and the earlier agreement on Mei. Keep incompatible estimates of the same opening, the stronger local comparison at the capo, disagreement over the order of hands, and the distinction between taking 18% longer and singing about 15% slower (S3E02 L144, S3E02 L168, S3E02 L182, S3E06 L281–283, S3E07 L154, S3E09 L238, S3E11 L161, S3E11 L189, S3E12 L137, S3E12 L140, S3E12 L163, S3E12 L207, S3E12 L213, Retro L145–148).
+
+
+### S10
+
+[Whose turn is it to finish the sentence?](10_JAPANESE_VOICE_ADDRESS_MULTILINGUALISM_AND_CHARACTERIZATION.md)
+
+Keke’s confidence in Kinako’s formal performance at graduation is handsomely repaid. A general key to sincerity or intimacy based on endings fares much worse. The same marked ending can accompany Keke’s declarations of dislike and love. Tomari can be furious and still use both the old kinship term and a polite close. It matters who gets to speak next. The restrictive counts for Ren, Tomari’s supposed first assent and the exception for Kanon in the earlier retrospective each have adverse instances. Different evidence about earlier practice, who hears a name or which voice picks up a pronoun would change specific readings (Retro L243–247, S1E01 L200–201, S2E09 L192–194, S2E09 L317, S2E09 L345, S3E01 L120, S3E04 L162, S3E08 L166–168).
+
+- Named Hana in the flash and the chair in both interventions. The naming shot lasts 3.93 seconds but speech has stopped for 4.85. Match the 3.92-second wait to the shot. Corrected the path of the dictionaries and Keke’s sequence of self-name, omitted subject, command and pronoun. Preserved two occasions on which a listener could register a first name and Sumire’s rebuke before collecting the tiara (S1E07 L164, S1E09 L171, S1E09 L175, S1E10 L187, S1E10 L190–191, S1E10 L195, S2E09 L189–190).
+- Named Kanon in the distant conversation, the two groups of faces during Keke’s address and the questioner and respondent at the audition meeting. The languages in the car, on paper, on the image and onstage remain distinct. Keep the calls from Keke’s mother without a verdict. Mao corrects herself after Yuuna’s argument. Prefer the local division of their last exchange with the other account visible. Named the help after defeat where warranted, retained the unidentified apologetic voice and distinguished Shiki and Kinako admitting the same offense to Mei (S1E12 L146, S1E12 L187–188, S2E08 L123, S3E05 L147, S3E06 L194, S3E06 L210, S3E06 L219–221, S3E11 L196, S3E12 L129, Retro L408).
+- Restored Mei as the one Shiki says dislikes attention, Natsumi’s answer when noticed, Wien’s question about jellyfish, Tomari’s proposal at school, and the two distinct replies when Kanon returns the brochure. Kept Kinako’s sung 僕 separate from spoken 私. Chisato proposes, Kinako objects and Ren replies. In chat Shiki reports no anger, Kinako adds worry and Mei gives further reassurance. Retained the invitation missing from the text, and the two plausible particles in Shiki’s last answer to Keke (S2E02 L162, S2E02 L246, S2E05 L181, S2E11 L267, S2E12 L182, S3E03 L137, S3E07 L137, S3E08 L156, S3E11 L351, S3E12 L305).
+
+### S11
+
+[A door gets a shot of its own](11_VISUAL_SPATIAL_GRAMMAR_CITY_SCHOOL_STAGE_AND_THRESHOLD.md)
+
+Efficient orientation, comedy and the pleasure of a star’s entrance explain many images. The decisive case is how long we can see five people lying still as a star while Chisato considers going on as five. Sumire questions the idea. Only then does focus shift past Kanon to the shut roof door. The separate return to a different door among eleven empty views now has a history of pupils outside as well as those within. Reversing those timings or showing the same emphasis at doors generally would weaken that account. The arch, summer picture and last leap keep the case for Kanon’s exceptional prominence alive (S2E01 L147, S2E01 L159, S2E01 L205, S3E11 L280, S3E12 L165–166).
+
+- Put Natsumi before Tomari in the remembered views, Kanon’s loud call before her whisper, water before the umbrella hides Sumire’s eyes and the question about Shanghai after the longer silence. Separated Keke’s glance from a bodily turn, duration of unscored speech from the two planes of focus, Kanon balancing on the boat from the dive, the several album pictures from one family identification, and the poster from the later empty box. Named Ren among the three behind the trees and Kanon in all three childhood pictures. Kinako hears practice before finding ten messages. Ren arrives near the end of the song (S1E04 L214–215, S1E05 L163–165, S1E07 L196–197, S1E11 L163–165, S2E01 L136, S2E09 L152–153, S2E09 L189, S3E07 L138, S3E10 L126–134, S3E10 L189).
+- Corrected Ren’s test broadcast and two responses to Kanon, the earlier star, the names on the board, the scuffle, the onlookers when Mei stops Shiki, the absent Tomari and the two girls joining palms. Distinguish what the camera conceals about earnings from what Kanon misses altogether. Named Kinako and Shiki at the fence. Restored Natsumi’s rebuke before the gesture and judgment, distinguished a smile shown to Tomari from the one on her screen and kept Tomari’s answer at the fountain separate from her silence later. The four speak and jump. Natsumi sings over the credits. Tomari apologizes before the push (S1E02 L157, S1E09 L150–153, S1E09 L376, S2E05 L174–178, S2E05 L190, S2E06 L164–165, S2E07 L153–154, S3E03 L124, S3E03 L131, S3E03 L184, S3E04 L189, S3E04 L226, S3E04 L240–245, S3E08 L166–167).
+- Restored the full opposition at the café, Yu Garden before the tower, Sumire’s suspicion and Kanon’s actual question, Keke’s missing reaction, the distant singer and expanding accompaniment, Sumire at practice, the unread envelope and the scope of the signatures. On the roof Wien observes beside Chisato. At the shrine she takes Kinako’s weight, then counts while dancing. Follow the detailed report of the four observers talking over the early beats despite the abbreviated account calling them silent. Retain the limits on who revised the plan, the imagined weather around young Kanon, unnamed adults, Kinako at the other door, Mei and Shiki in the lab, and incompatible shot orders at the end (S2E12 L189, S3E05 L155–157, S3E05 L171–172, S3E05 L181, S3E05 L194, S3E06 L168, S3E08 L187, S3E09 L103, S3E09 L186–187, S3E09 L375, S3E09 L518, S3E11 L189, S3E12 L145–147, S3E12 L163, S3E12 L213).
+
+### Scope of verification
+
+Competition asks who can act on a judgment, music follows the distribution of sounding parts and work, speech follows turn and listener, visual analysis follows what each vantage allows. Shared events were checked in those distinct capacities. Ethical consequences, distribution across the full ensemble and life after graduation have separate primary homes. The four revised bodies carry 237, 339, 463 and 486 source references respectively, counting repeated ranges. Their endpoints resolve in the frozen records. All 161 six-digit frame mentions occur within the cited passages. A matching number alone would be insufficient to establish action, a speaker or an order of events.
+
+| Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
+|---|---|---|
+| S08 | 68,243 · `4e5545ba27b4954156c25e73fb302ec75ab5eb748208adfba7cbf8e09819201b` | 69,780 · `95c99e98ad6268d1143101a0b4ce0beadd9369356c45d05338709afae64fc00e` |
+| S09 | 96,611 · `237013a5c93a6c2c027eab29e64b6224fc94da4fab031a242a2ad106e17e49c5` | 97,932 · `c58993717d697955495d10446aec4390837f28aa4d8c743bc093d5c8750c9872` |
+| S10 | 125,162 · `261a7d76d8ba4c01e9fd4f7530074c901161e65e4ab9e80201fdba4b01622dc2` | 126,907 · `582750ce304ed3679aca9b9b3234ea86e2bd8d7a6058f81ed68dced7b8ded292` |
+| S11 | 171,452 · `a0d8932b7c216ce9a25b0e7419d8ac2d4a2916d39b01ea7fc7bd2291f17db70d` | 172,855 · `38d7bfec25894f7969df92cd64b9f88b3f403e7177a8fd9d8d8d6ac5ecc1446e` |
