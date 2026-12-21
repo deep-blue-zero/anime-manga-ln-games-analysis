@@ -4,6 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
+last_updated: 2026-12-21
+targeted_revision: AV-2026-12-21C
 ---
 
 # Trust, Fear, and Power Mechanics Ledger
@@ -1283,13 +1285,17 @@ The stabilized model deliberately distinguishes:
 - **exceptions/anomalies** — cases that constrain over-generalization;
 - **protected unknowns** — mechanics the 24-episode source does not solve.
 
-## Current E05–E07 source qualification — 2026-10-24
+## Current E05–E07 source qualification — 2026-10-24, amended 2026-12-21
 
-`TBHX-AV-E05-001` independently verifies a local 0→1 display in E05-WEB:0 at 20:33.000 and solid 1 at 20:35.200. This strengthens `TF-031` and `P2-TF-09` as a locally displayed threshold without proving one believer equals one Trust point, a universal heroization threshold, or a duration. The frozen E05 negative about a displayed one is superseded in current interpretation, not edited in the episode body. The earlier non-finding about a numeric readout **proving Pomelo's exact contribution** remains valid at that narrower causal scope.
+**`TF-E07-01–05`, `P2-TF-08/21`.** Use the formal audit linked below, especially §§18.1, 18.3, 18.6–7. Read the E07 projection of **at least twenty percentage points** (W428.625) as a conditional sales argument. Publicity ties the move directly to the defeat of Zero (W985.708). With E24 W1021–1030 this supplies a strong candidate for `那场战斗`, superseding the earlier absence of a link. Keep the mechanical-arm test at W986.5 as hearsay. The veteran charges in a setting where costing him support can affect his chances. Neither a measured loss per refusal nor compulsion of the arm is shown.
 
-E07-WEB 22:32/22:35 native graph samples and Chinese news 22:32.12–22:41.12 strengthen `TF-E07-05` and `P2-TF-08` locally: E-Soul Trust consolidates with Yang surviving and the veteran dead. The producer's precise graph number, universal death-transfer arithmetic, and conservation remain unproven. The earlier E07 unknown-client non-finding is historical: `TBHX-AV-E07-002` now attributes the paid commission to Yan at high bounded retrospective confidence, while administrative release/disappearance details remain OPEN.
+At W1352–1361 the broadcaster attributes **merger** (`发生了合并`) to the Commission, then infers death. The joined graph and figure left standing support a local resolution. With Yang subsequently alive, keep the inference of the veteran's death and consolidation under Yang. Retire any implication of a measured sum, read-off death time or universal death transfer. Agreement of the news and screen can reflect a shared information source. `TBHX-AV-E07-002` supports the paid commission by inference and the joint disposal by action. Leave the administrative transfer open.
 
-Source identity, hashes, native locators, pre-edit findings `GAV-01/02/14/19`, and remaining continuous/audio obligations are in [the formal audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md); causal distinctions are in [the Yan audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_YAN_MO_RETROSPECTIVE_AV_EVIDENCE_AUDIT.md). No independent Codex continuous playback or listening is claimed.
+`TBHX-AV-E05-001`, `TF-031–033`, `P2-TF-09`. The suit has a discharge device (E05 W635–637). The grip, closing contacts and arcs at W1189–1198 precede the child's call. Qualify the earlier immediate-manifestation account. Yòuzi can recognize Yang's action while knowing the trick. At W1233 the graphic reads 0. A fully formed **1** holds from W1235.167 until W1235.750 (14 presentations), a later **1 on the wrist** W1284.333–1286.292 (47). This revises the negative on display, strengthens recognition as a local threshold and leaves the origin of the first spark, the number of believers and any contribution per person open. Compare A-Hu's `01` (TF-E23-11) on sequence, without assuming the same instrument.
+
+**`TF-034–036`, `P2-TF-07`.** Distress precedes the reveal of the phone in E06 W88–141. Reporting, attention and bodily load can converge without fixing their order of causation. Xia credits Shang's circuit with multiplying force (E07 W510–519). There is no measured multiplier. Nor does every arc have the same status. E06 W1295 shows spray, electricity remains visible after the raised weapon, and E07 W1204 isolates the lights going out at the shoe. Neither a complete outage in the assault nor the time available to intervene follows (`TBHX-AV-E06-001`, `E07-001`).
+
+Source identity, hashes, native locators, pre-edit findings `GAV-01/02/14/19`, and limits on direct audition and motion are in [the formal audit §§15–20](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md); causal distinctions are in [the Yan audit §9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_YAN_MO_RETROSPECTIVE_AV_EVIDENCE_AUDIT.md). W is Mandarin WEB time in seconds.
 
 ## Current E10 formal-naming correction — 2026-10-25
 
@@ -1298,6 +1304,25 @@ Source identity, hashes, native locators, pre-edit findings `GAV-01/02/14/19`, a
 For current use, this correction supersedes only the E10 naming wording in historical **`TF-E10-01`**, **`TF-E10-05`**, **E10 explicit non-findings**, and the E10 naming backreference in **`TF-E14-01`**. Their earlier text remains unchanged as prospective history; retrieve this current qualification rather than using those passages to quote `恐惧粒子` as this scene's formal name. The distinction between Fear's prior existence and its institutional naming, and the opposition between Fear and Trust, retain their existing evidence and scope.
 
 The correction does not alter `TF-E14-01`'s extraction, storage, containment and research claims, later particle/material manifestations, or `P2-TF-11/12`. Those remain governed by their own source evidence. It does not disprove particle terminology elsewhere, globally rename Fear particles, or settle Fear's physical ontology. The audit preserves the source limits and remaining continuous/audio obligations.
+
+## A test with a returning object · AV-2026-12-21B
+
+In [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) the following results qualify the episode entries (`P2-CR-M10`, `P2-CR-M19`).
+
+- **TF-041–045.** Two positions on Luo's wrist, many on Qīng's (E08 W1063–1085). Reject 4387 and 66 as established readings. A partly hidden and changing display supplies no mapping from people to units. Luo's description of luck as imperfect (W1424.125) can license a mistake between friends without establishing how often the power fails.
+- **TF-048–051.** In E09 the driver wakes before Luo calls attention to the jinx. He admits sleep after the collision. The cause of sleep, extent of control and director's possible protection remain open (W494–547). A report of luck from hearing a song is in circulation by W921.625. Ken can call attention to Trust even while the singer denies her ability to give luck (W1042–1054). Its component sources remain unknown.
+- **TF-E10-01/03/05–07.** Ken reports a new low and ranking risk. Withdraw a measured rank drop at W577–594. Liu Zhen's surprise about the speech meets Micky's distinction between existing Fear and a precipitating occasion (W839–850). Preserve it as Micky's account. Seventh place is reported and displayed after the reversal. The Commission names `恐惧` in voice and print (W1415–1430). Japanese 341 gives `恐怖粒子`. The dated correction above remains the record of the first check.
+- **TF-E10-04/08.** Spray and clover marks can accompany a tactic. The disc changes direction on its edge. A cut to the desk interrupts any demonstration of continuous guidance (W1091–1116). The later throw reuses the childhood game after Qīng has pressed at the console. Light and cabin sound follow water. The stand is low during the first calls. Luo lifts it again as they continue. The weapon coming down, the change in his eye, the later offer of a hand and their clasp are distinct events (W1181–1242, W1365–1396). Do not derive a guaranteed evasion radius, an electrical repair or a unique cure from this sequence.
+
+### AV-2026-12-21C · How much power is measured?
+
+For the following current qualifications see [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md). W counts seconds from WEB start.
+
+- **E01 TF-002–003, 006–008.** Packaging includes restraint and the enforced pose. Treat the explanation of becoming Nice and of sounding like him as a theory put to a public test. The shape and voice can be recognizable without proof of acoustic identity. The boss's account, Moon on dismissal letters and OBTV on the amplifier have different authority. The bulletin suspects a connection. Earlier uses of the device leave orders for this attack open (LL1–4).
+- **E02 TF-009–015.** A one-way connection can become a route to another destination. A single successful opening says little about permanent freedom. Xiao later expressly regrets leaving the transmitter (W481–491, W1193–1225, E04 W1376.708). Keep complaints about perfection at the level of experience. Keep `敬畏` in the appeal to Qishi even as Fear is offered to him (W1351–1383).
+- **E03 TF-016–020.** The firefighter has hands on the beam, the child on his thigh. He credits the child. A knee comes down while his arms stay up. There is a brief joint effort under the load and an interval where part of it rests against a structure. The public counts a promotion into the top ten before we hear tenth place. The upright bed amplifies a complaint. The bends near the boxes and his desire for rest qualify both absolute rigidity and proof of release (W923–944, W1044–1097, W1176–1270).
+- **E04 TF-026.** Correct the speaker and the strength of the claim. Shang De predicts loss of believers and exhaustion if exposure continues (W411–437). The boxing sequence gives the prediction force. His conclusion depends on circulation. Keep exact loss and the independent truth of the allegation open.
+- **E04 TF-021–025, 027.** God Eye likely makes both remarks at W718–726. The subject of the first can still be disputed. Lin has a white streak and light at the wrist, including W870.625. His rush, head contact and the visor warning about a target’s openings precede the cheer that uses his name. Later we have a closing fist and renewed force, the streak still visible and a report of Trust back at the former level (W1016–1137, W1269.875). Withdraw a demonstrated zero, a complete reversion to civilian appearance or a precise threshold for acting. See also LL8 on partial reattribution of the tears.
 
 ## P2-TF master rule table
 

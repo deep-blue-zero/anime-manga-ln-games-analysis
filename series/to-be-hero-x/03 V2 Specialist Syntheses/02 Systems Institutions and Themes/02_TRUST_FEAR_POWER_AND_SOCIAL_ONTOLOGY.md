@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 2
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, public-narrative, institution, relationship, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Document 01; motion audits where local mechanics depend on sequence or continuity
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, public-narrative, institution, relationship, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Document 01; motion audits where local mechanics depend on sequence or continuity, with selected Mandarin WEB returns in LL2–9
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-M01
@@ -147,7 +147,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-08-17
+last_updated: 2026-12-21
+revision: AV-2026-12-21C
 ---
 
 # Trust, Fear, Power, and Social Ontology
@@ -157,6 +158,8 @@ last_updated: 2026-08-17
 This is the second Phase-4 system and thematic synthesis in the *To Be Hero X* V2 corpus. Its task is to explain what kind of world the season constructs when social belief, fear, image, identity, institutions, and material power can become causally entangled.
 
 The document does not replace the canonical mechanics ledger. Exact bearer rules, episode-local evidence, and protected unknowns remain governed by `TRUST_FEAR_AND_POWER_MECHANICS_LEDGER.md`, motion audits, and Part I of `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md`. This synthesis instead asks what the demonstrated mechanics mean when treated as a world-model.
+
+**Revision AV-2026-12-21C.** For Lin's mixed appearance, the sequence of bodily changes and the qualification on Firm Man's posture use [LL1–11](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) with P2-TF-01–05 and 08. W counts seconds from WEB start.
 
 The central source terms are Mandarin `信赖 / 信赖值` and `恐惧 / 恐惧值`. They are retained as **Trust / Trust Value** and **Fear / Fear Value**. The suffix `值` indicates institutional quantification; it does not prove that the underlying relation is exhausted by a single number. The Japanese witness may use particle-oriented terminology in some scenes, but it cannot silently rewrite the Mandarin-primary ontology.
 
@@ -353,7 +356,7 @@ The ontology is therefore realist without being legitimist: socially produced ef
 
 Hero bodies in *To Be Hero X* are not neutral containers for powers. They are contested interfaces.
 
-Lin's body can move toward the Nice image while retaining Lin's memory and later return to his ordinary morphology while carrying heroic capability. Firm Man's posture becomes organized around the expectation that he never falls. Ghostblade's public silence hardens an absence into identity. Smile's grin functions as public sign, power condition, family wound, and later Fear-corruption surface. A-Hu's body changes with heroization while the person precedes the change.
+Lin's body can move toward the Nice image while retaining Lin's memory and later resemble his civilian self while retaining a white streak and fighting effectively (E04 W1136.750). Firm Man's posture becomes organized around the expectation that he never falls. Ghostblade's public silence hardens an absence into identity. Smile's grin functions as public sign, power condition, family wound, and later Fear-corruption surface. A-Hu's body changes with heroization while the person precedes the change.
 
 The body is therefore neither wholly private nor wholly owned by the public. It records:
 
@@ -425,7 +428,7 @@ If Trust merely increased an energy quantity, heroes with more Trust would do th
 
 Expectation can shape **what an ability means and how it behaves**.
 
-Xiao's mobility becomes coupled to the public romance structure. Firm Man's strength is inseparable from not falling. E-Soul's technique is organized by inherited signature expectation. Ghostblade's public silence changes the social and functional conditions around him. Smile's expression is not decorative while power remains independent; maintaining the smile is part of the full-power condition.
+Xiao's mobility becomes coupled to the public romance structure. For Firm Man, remaining upright can become an obligation even at rest. Going down on one knee with arms still raised complicates any binary rule (E03 W1075.250, LL7). E-Soul's technique is organized by inherited signature expectation. Ghostblade's public silence changes the social and functional conditions around him. Smile's expression is not decorative while power remains independent; maintaining the smile is part of the full-power condition.
 
 These cases imply that hero abilities are partly **semantic**. The public does not only supply fuel. It supplies a model of what the hero is expected to do, look like, endure, or never become.
 
@@ -439,7 +442,7 @@ A public image can therefore become a local law governing the bearer without bec
 
 ## 13. Self-belief is inhabitation, not a second meter
 
-Several characters speak as though belief in oneself matters. Queen says Trust comes from others but more from oneself. A-Sheng suggests that external Trust is useless if one cannot believe in oneself. Lin acts after public confidence collapses. A-Hu's awakening includes recognition that he has believed Xinya's words from the beginning.
+Several characters speak as though belief in oneself matters. Queen says Trust comes from others but more from oneself. A-Sheng suggests that external Trust is useless if one cannot believe in oneself. Lin acts through a loss of public confidence, with no clear minimum reading. A-Hu's awakening includes recognition that he has believed Xinya's words from the beginning.
 
 These scenes do not establish a second internal Trust Value.
 
@@ -661,7 +664,7 @@ The public expects Nice to remain available. Juān jiě and the hero organizatio
 
 The transformation is mechanically real. It does not make Lin identical to Original Nice.
 
-Lin retains memory, history, complicity, desire, and the capacity to refuse. Xiao Yueqing's private recognition—Lin is not Nice—preserves personal discontinuity against the office's demand for sameness. E04 then demonstrates that public recognition can be reattributed: Lin names himself, acts, and later regains heroic capability without being forced into the same Nice morphology.
+Lin retains memory, history, complicity, desire and the capacity to refuse. Xiao can distinguish him from the man he replaced. The eventual public correction takes a different course. Viewers question who cried at the wedding. The declaration of what he will risk, the attack on God Eye and the warning about a target’s openings all precede the named cheer. The cut to a closing fist and renewed force makes an argument for help. Lin was already acting. The report of Trust back at the old level comes much later (E04 W905–937, W1016–1117, W1266–1277, LL8).
 
 The case establishes several ontological rules at once:
 
