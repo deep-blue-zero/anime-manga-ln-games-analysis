@@ -3,12 +3,12 @@ title: "A Certain Scientific Railgun — Reconstruction pathway"
 artifact_id: RG_RECONSTRUCTION_CONTRACT
 artifact_type: character_reconstruction_design
 series: a-certain-scientific-railgun
-version: "1.2"
+version: "1.3"
 generation: INITIAL_BOOTSTRAP
 status: canonical
 authority_scope: active_sequential_reconstruction_contract
 scope: "Reconstruction pathway"
-source_boundary: "Japanese collected manga RG-JP-V01 V01_CH001-V01_CH002 admitted for sequential evidence capture only (spines 5-62); readiness remains NOT_ASSESSED; no subject dossiers, operational models, or capability grades authorized in RG-RUN-20261220-V01-V20"
+source_boundary: "Japanese collected manga RG-JP-V01 V01_CH001-V01_CH003 admitted for sequential evidence capture only (spines 5-88); readiness remains NOT_ASSESSED; no subject dossiers, operational models, or capability grades authorized in RG-RUN-20261220-V01-V20"
 canonical_home: series/a-certain-scientific-railgun/RG_RECONSTRUCTION_CONTRACT.md
 supersedes: []
 superseded_by: []
@@ -43,3 +43,4 @@ Before an authorized prediction test, freeze the model version, state selector, 
 
 - **`V01_CH001` (`RG-JP-V01` `@5`–`@42`, `2026-12-21` — `REVIEWED / NO_READINESS_ASSESSMENT_CHANGE`):** Prospective monograph- and future-dossier-supporting observations (ordinary-life habits, addressee-conditioned Japanese register/furigana, directed A->B / B->A relationships, capacity-vs-willingness non-action, and epistemic boundaries) were captured for `御坂美琴`, `白井黒子`, and `初春飾利` in [RG_V01_CH001_DEEP_READING.md](readings/RG_V01_CH001_DEEP_READING.md), [RG_STATE_LEDGER.md](RG_STATE_LEDGER.md) (`RG-S004`–`RG-S013`), and [RG_CLAIMS_AND_FORM.md](RG_CLAIMS_AND_FORM.md) (`RG-F001`–`RG-F007`). Readiness remains `NOT_ASSESSED`; zero dossiers, operational models, or grades created.
 - **`V01_CH002` (`RG-JP-V01` `@43`–`@62`, `2026-12-21` — `REVIEWED / NO_READINESS_ASSESSMENT_CHANGE`):** Prospective monograph- and future-dossier-supporting observations (ordinary physical vulnerabilities, bug phobia, pastel underwear/shorts layering, pride-driven epistemic misreading, non-esper protective dive, Uiharu's child-coaching tact, Kuroko's work-mode vs. hands-on hair-toweling care, and anonymous baseline for the dark-vested Judgment officer) were captured in [RG_V01_CH002_DEEP_READING.md](readings/RG_V01_CH002_DEEP_READING.md), [RG_STATE_LEDGER.md](RG_STATE_LEDGER.md) (`RG-S014`–`RG-S022`), and [RG_CLAIMS_AND_FORM.md](RG_CLAIMS_AND_FORM.md) (`RG-F008`–`RG-F013`). Readiness remains `NOT_ASSESSED`; zero dossiers, operational models, or grades created.
+- **`V01_CH003` (`RG-JP-V01` `@63`–`@88`, `2026-12-21` — `REVIEWED / NO_READINESS_ASSESSMENT_CHANGE`):** Prospective monograph- and future-dossier-supporting observations (Mikoto's curfew/dorm habits, iron-sand repertoire, restraint breach on assumed immunity, bare-handed flinch vulnerability, pillow-hugging sleep; Kuroko's untied-hair nightgown, `寮監` cover-up complicity, perceptive care, and serious jealous foreboding; plus strictly quarantined baseline for `[Spiky-Haired Boy / Cash-Card "トウマ" (@75)]` covering solo-living finances, altruistic bluffing, right-hand negation tests, and non-violent fake surrender) were captured in [RG_V01_CH003_DEEP_READING.md](readings/RG_V01_CH003_DEEP_READING.md), [RG_STATE_LEDGER.md](RG_STATE_LEDGER.md) (`RG-S023`–`RG-S029`), and [RG_CLAIMS_AND_FORM.md](RG_CLAIMS_AND_FORM.md) (`RG-F014`–`RG-F019`). Readiness remains `NOT_ASSESSED`; zero dossiers, operational models, or grades created.
