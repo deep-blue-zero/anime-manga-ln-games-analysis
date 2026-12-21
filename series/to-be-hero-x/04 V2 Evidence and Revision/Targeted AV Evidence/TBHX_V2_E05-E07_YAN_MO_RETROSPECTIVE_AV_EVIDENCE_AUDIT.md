@@ -4,11 +4,15 @@ artifact_type: evidence_audit
 generation: V2
 status: canonical
 scope: E05–E07 Yan Mo retrospective causal and institutional adjudication
-source_boundary: Targeted native WEB stills, supplied source-language and translation witnesses, frozen prospective readings, current ledgers, and attributed Gemini continuous AV reports; no independent Codex continuous playback or acoustic audition
+source_boundary: Targeted Mandarin WEB, original-speed sound with sampled moving image, native stills and signal tests per the companion formal audit §§15–20. Earlier written, still and attributed witnesses retain their stated limits.
+revision: AV-2026-12-21A
+last_updated: 2026-12-21
 created: 2026-10-24
 ---
 
 # E05–E07 Yan Mo retrospective audiovisual evidence audit
+
+> **Current amendment AV-2026-12-21A.** Read the current causal decisions in §9. §§1–8 below record the 2026-10-24 assessment, including its then-current source limits and outstanding requests. Where evidence has changed, the amendment governs.
 
 ## 1. Result and division of responsibility
 
@@ -93,3 +97,21 @@ The post-duel graph and news make succession materially successful for the survi
 | Exact release executor, investigator fate, exhaustive foresight, full brother trajectories | `OPEN` | Commission/coercion/disposal do not automatically settle every missing administrative or temporal link. |
 
 This completes the causal **adjudication of the received evidence**. The architecture's direct continuous/audio components remain accurately qualified by `AV-D02/04/07` in the companion audit. No new full-season work, frozen episode edit, character-registry update, source-pipeline change, or Phase 6–9 task follows from this receipt. Documents 18–20 must retrieve these bounded findings after further external arc bundles arrive.
+
+## 9. The limits of the order · AV-2026-12-21A
+
+The strongest case for Yan's control comes from the **answer he does not give**. A man has asked to see his brother. The next view lets us see the captive. We cannot simply transfer that privilege to the supplicant. The answer he needs is a guarantee that compliance can save a life. The later wider image puts the two bodies in the same coil.
+
+Use the [formal audit](TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§15–20 for the source identities, calibrated W clock in seconds, excerpt index, direct review, independent returns, alternatives and measured boundaries. These decisions refine §§3–8 under `TBHX-AV-E07-002`. The cited picture, Mandarin speech and sounds were checked on the WEB edition. Earlier scene placement in a retrospective cut supplies no date by itself.
+
+| Link | Reinspection | Decision |
+|---|---|---|
+| Authority to exclude | E05 W694–704, E07 W1289–1302, §§16.1, 18.6, 19 | **PRESERVE** the exclusion and retrospective attribution of the job offer. We now hear the judge's name Shang in E05 and can read 岩叔 in the credits and 岩莫 by E07. The judge's introduction cannot license a particular office for Yan. The phone scene cuts away without a heard acceptance. |
+| Access to the accused | E07 W306–355, §18.1 | **REVISE** “missing investigator” to the interlocutor's qualified account of disappearance. The voice connecting the anomalous list to an actual transfer is likely Qishi's. We see an image being destroyed in a private room while we hear the account. No official is shown carrying out the transfer. Order, executor and official's fate remain **OPEN**. |
+| The weapon and its target | E07 W1302–1314 against E06 W1294–1384, §§17.4, 18.6 | **STRENGTHEN** coercion through the weapon leaving the car, the threat and the plea through glass. **PRESERVE** the inference of intended Yang and actual Shang. Even the unusually distinct sound of metal reaching the ground cannot tell us which features of the figure the gunman recognized. |
+| Opportunity to intervene | E06 W1335–1355, E07 W1176–1214, §§17.4, 18.4 | **REVISE** any account requiring a visible complete power loss in the assault. The motorcycle spray at E06 W1295 was mislocated as electrical disruption. Arcs persist past the muzzle view. The **later** account singles out light dying at a foot. A declaration about hesitation there has great weight as self-judgment and very little as a measure of time available. |
+| Direct force | E07 W1313–1338, §18.6 | **STRENGTHEN** §6 to the joint disposal of both brothers. The turn from the gagged man's eye to the hoist, the thumb on the control, motor sound, muffled cries, two gagged men visible together at W1331.625 and the loss of both under the surface support intentional lethal immersion. The combination of identities is a high-confidence contextual inference. The actual capture of the second man, exact terminal physiology, and any promised terms beyond the threat are unshown here. |
+| Arranging a response | E07 W417–514, W542–646, W968–1018, W1104–1161 and W1362–1401, §§18.1–3, 18.6 | **STRENGTHEN** the relation between tactical advice and organized demand. A refusal, an accelerating warning about rank and a later charge without verbal explanation are quite compatible. Yan answers Yang's question about cost with an imperative to win. The shop windows match across loading and closure. A specific sale, price or exchange of real estate for publicity remains unverified. |
+| Defining the result | E07 W1338–1362, §18.6 | **REVISE** the scope of institutional attestation. The report attributes consolidation to the Commission. The broadcaster then draws the death inference. This second step needs the evidence of who survives. Neither clause concerns the brothers. |
+
+**Why preserve adaptation?** Consider the difference between the circuit, the introduction of a weapon, and the demand for a signature move. Xia names Shang as designer of a circuit. At the car we can tie a weapon to a threat from inside it. At the contest it takes other people to discover, repeat and enforce an expectation. The first distributes credit. The second concentrates responsibility without giving the instigator control over recognition at the scene. The third turns many people into effective participants without giving them a common intention. Treating all three as the realization of one will would erase precisely the differences that let us place the responsibility (`P2-CR-CH16/I13/CH03/I05/M05`, GAV-09–19, AV-D02/04/07).
