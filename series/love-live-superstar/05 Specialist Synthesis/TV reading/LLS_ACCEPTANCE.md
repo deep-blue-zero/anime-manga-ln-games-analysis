@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-T-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.16'
+version: '1.17'
 date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -1533,3 +1533,39 @@ I retained the critic's strongest rival across the seven tests. A regular calend
 | Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
 |---|---|---|
 | S01 | 124,339 · `9574dddb472d6d554d12cb4b919488c213199b8227df191df5f6bd30d25fda90` | 127,968 · `1e173c586b396d9128b4fc85612e7b7287fd1aaf8dcd4edc7bb0206390bebf98` |
+
+## Whose request would change a rehearsal?
+
+### S14
+
+[How much can a school announcement settle?](14_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md)
+
+**Accept with revisions for T.** An appointment can come as a surprise to the person who’s meant to exercise it. Mei gets terms of her own after hearing she is to take office. Kinako is already acting for the school when she needs help with a microphone. Neither scene shows us what refusing would cost. The best rival to an account of adaptable leadership is that the club has chiefly learned to accommodate people willing to do more.
+
+A T specialist tested particular claims from S01–13, E, J, P, V, Q, all 23 portraits and the shared behavioral study with its corrections. These inputs as published through `517c44e8efb93965f61cf4d0ff30a830c941a985` supplied arguments to test, never independent occasions. The fresh critic worked from S14 and T sources, returning to the evidence and countercases for all 308 distinct claim numbers in the submission and locating all 20 musical records. Both worked in TEXT, including the Q01 and Q02 speaker checks, after the episode and season decisions. I checked the 150 input identities, both complete accounts, the entire draft and all changes, going back to the decisions, relevant episode and cumulative passages and selected Japanese entries in the locked files. The revised text cites 334 distinct decisions. My exposure includes both readings.
+
+#### Six required revisions
+
+- **Wanting and working.** Natsumi tells Kinako about money against hardship and Kanon about the repeated failure of dreams. Filming three juniors gives her grounds for a judgment about *them*. Mei supplies evidence of Natsumi’s practice. Shiki adds her estimate of the enthusiasm. Natsumi says nine, sings and only then wonders if she has found a dream. There’s no scale here on which to rank her conviction below the others’ (S2E06 E264–277, E402–443, E493–500, E564–585, E624–630, CR1779–1780, CR1792, CR1800–1801).
+- **The language of office.** Kinako can keep っす when announcing a title to Ren, then pledge effort with ます in that room. She can use 申します in the earlier public address. Keep both occasions distinct from the farewell to the school and the appeal to Kanon (S3E10 E358–370, CR3998, S3E11 E282–293, CR4171, S3E12 E401–420, E495–518, CR4602–4603, CR4756).
+- **An invitation to come.** Margarete asks Kanon along. Kinako and Natsumi seek instruction from Margarete. There’s no assignment of a second teacher. A delivery of warm clothing sits well with both refusals. At the shrine Kinako and Margarete have traded places, and the teacher thanks her pupils in the wings (S3E09 E35–55, E327–367, E379–389, CR3780, CR3834–3838, CR4491).
+- **Less work.** Mei’s protest can get a phone lowered. Kinako can keep pages to herself. Even a day of training can go. A senior proposed the break and Kinako is the first we hear asking for lessons again. What’s missing is a beginner persuading a president to reduce the work of the *group* (S2E10 E209–244, E398–415, E460–473, CR2184–2185, CR2197, CR2199, S3E12 E187–222, CR4254–4256, CR4773). We haven't seen even the extra set completed.
+- **Speaking for three.** Kinako gives the reason for working apart when Natsumi tries out a different identity for them. Mei answers for herself, Shiki agrees. Don’t put their words back into an earlier consultation. At the later review of the video keep Ren’s question and the affirmative answer before Chisato’s judgment. They strongly support taking the gap here to be between years, even with a comparison against Margarete on the phone. Ren also asks whether five would be allowed. Sumire’s exception concerns unavoidable vacancies (S2E05 D652–676, CR1504, S2E06 E37–65, CR1707, CR1798, S2E09 E255–272, E376–385, CR2110, CR2122).
+- **Evidence on the cover.** Three intakes, each with its own apparent claim of majority support. No totals or school certification. The signatures are compatible with voting for either act. Preserve Nanami with the packet, Kokono’s earlier appeal for writing and Yae with the microphone. The request could put pressure on singers who had already been thinking about the same solution (S3E07 E394–410, CR3524, CR4478, S3E08 E304–312, E390–412, CR3635, CR3712–3713, CR4781).
+
+**A-T-S3E08-01.** I checked the two stills named at CR3712 at full size on 21 December 2026, 20:16 UTC. I had seen the first picture before. STILL_IMAGE, BUNDLE_MEDIATED, `blind_order_achieved: false`. The cover appears to give 一期生, 二期生, 三期生 separate rows, 過半数以上 repeated. These images cannot establish headcounts, grade eligibility or a result. No new sound or movement claim. Bundle SHA-256 `dc985b4bcae1c85d6e15892c620fd56d104efeb79d9accb037549eacd826a8dd`. F1150 at 1258.924 s, 143201 bytes, `6cd84d82967602e03228da76be6ff541124a1fbb7ae38122d2866af3d69bb083`. F1154 at 1265.750 s, 143568 bytes, `6fda610e923784bb3553f5cff891732ce34a09e52a3db751836c9e68c9b21d6b`.
+
+#### What would change the larger argument?
+
+All eight tables retain distinct jobs. The portraits follow the changes in one person. The directional examples here turn the relationship around. The yearly companies and the matched performances supply controls on those changes. The final questions can travel without importing another story.
+
+- Margarete and Tomari can take an idea to Kanon. Watching the eight on another occasion, all three turn away together when Margarete calls Kanon to practice. Only Kanon answers. Margarete wanted practice already. The ticket is reported. The whispers have no recoverable script. A prearranged outcome would weaken the inference about the effect of the festival. A wish to unite and a determination to compete can coexist (S3E03 E615–622, CR2922, CR3738, S3E07 CR3542, CR3560, S3E08 CR3646, CR3713).
+- Chisato elicits the visitors’ misgivings. Sunny Passion can imagine how formidable a group including her would be. Keke can favor recruiting her without knowing those views. Yuna’s later advice about treating every opportunity as the last begins **before** the falter. Keep the brighter turn as she casts herself as the meddling senior. Children come to thank the pair in person. Whether the remote listeners can hear them stays open (S1E05 C123–144, C205–226, CR0300, CR0311, CR0332, S2E09 E140–151, E183–198, CR2100–2101). Keep Sumire’s surprise about the night’s work and Margarete’s sustained objection in Shanghai preparations under [Q01](#q01) and [Q02](#q02).
+- H1 through H4 now distinguish work delegated to four and enlarged to six, an idea passing among Mei, Shiki, Kinako and Natsumi, authority gained in teaching and the first chance to keep a promise in music. If the decision was already made, we may be hearing its first fulfillment. To say the song prompted it would be harder. The simultaneous pitches cannot sort individual vocal parts. There’s no secure ordering of the two groups first taking hands (S3E08 E282–303, CR4480–4482, S3E11 E223–229, CR4081, CR4709, S3E12 CR4397, CR4400).
+- H5 through H7 separate having served as secretary from saying so, a chance to transfer from a decision and two titles from a third attempt. Tomari gives a starting point for her admiration. Keep its object open. She takes one ribbon, assents to the request about Liella! and hears Kanon extend the request to Margarete, who begins an objection (S2E08 E26–27, CR1982, S2E12 E500–510, CR2326, S3E11 CR4765, S3E12 E478–494, CR4750, CR4784).
+
+The reference checks covered all 23 people, their principal relationships and the unnamed family, institutional and audience roles. Keep Yae’s apology over listeners’ faces distinct from a known addressee, the chair’s report from a payment, Mei’s protest from proof of saved footage and Mengmeng’s hospitality from her parents’ agreement. The city is named in the earlier plan. Keke’s later decision about study and performance leaves the university’s location open (S1E12 CR4429, S3E06 CR3453, CR3460, CR4688, S3E12 CR4255, CR4585, CR4777).
+
+| Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
+|---|---|---|
+| S14 | 45,716 · `9ed5629aa0e2a9cab91dd65e9cfff62ca227b3fb8aa76acb94d37fbc494aaa9a` | 48,535 · `e431d9429c5be4c940413d3543b3fb5ec85d36c207b6b4829d45ff064433db81` |
