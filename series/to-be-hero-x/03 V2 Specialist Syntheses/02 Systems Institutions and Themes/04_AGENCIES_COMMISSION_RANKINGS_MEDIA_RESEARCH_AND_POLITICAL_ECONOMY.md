@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 4
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 institution, public-narrative, mechanics, personhood, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-03; targeted and episode-specific audiovisual evidence where visibility or operational sequence matters, with LL1–3 and LL8 for the opening arc and QR1–2 and QR5–8 for the DOS cases
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 institution, public-narrative, mechanics, personhood, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-03; targeted and episode-specific audiovisual evidence where visibility or operational sequence matters, with LL1–3 and LL8 for the opening arc and QR1–2 and QR5–8 for the DOS cases, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-I01
@@ -163,6 +163,7 @@ supporting_specialists:
 - 16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md
 supporting_evidence_artifacts:
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
+- TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
@@ -174,7 +175,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: '2026-08-17'
 last_updated: 2026-12-21
-revision: AV-2026-12-21D
+revision: AV-2026-12-21E
 ---
 # Agencies, Commission, Rankings, Media, Research, and Political Economy
 
@@ -305,7 +306,7 @@ The hero economy participates in the causal production of power by allocating:
 - ranking and office status;
 - access to publics large enough to generate further Trust or Fear.
 
-A management company that funds publicity is not only increasing the price of an existing asset. It may alter the social field from which the bearer's ability, constraint, and bodily presentation draw causal support. A platform recommendation is not only marketing. It can redirect which story becomes mechanically salient. A research institution that suppresses Fear through alien material is not merely studying the world from outside; it is intervening in the conditions under which ordinary hero physics operates.
+A management company that funds publicity is not only increasing the price of an existing asset. It may alter the social field from which the bearer's ability, constraint, and bodily presentation draw causal support. A platform recommendation is not only marketing. It can redirect which story becomes mechanically salient. In the Commission chamber a proposal to investigate the material credited with suppressing Fear raises the possibility of changing the conditions under which those powers operate.
 
 The political economy and metaphysics are therefore inseparable at the level of infrastructure.
 
@@ -834,7 +835,7 @@ A death can be processed while its causes remain distributed. Formal cooperation
 
 Several arcs initially appear to oppose institutional image to authentic self-expression. The mature corpus rejects that clean division.
 
-Lin's confession is genuine. Luo Li's authored hero design is genuine. Qīng's music is genuine. A-Hu's local protective telos is genuine. Queen's political speech is genuine. Their authenticity does not remove them from economic and institutional circulation.
+Lin's confession is genuine. Luo Li's commitment to the design she develops with Nuonuo is genuine. Qīng's music is genuine. A-Hu's local protective telos is genuine. Queen's political speech is genuine. Their authenticity does not remove them from economic and institutional circulation.
 
 Institutions can:
 
@@ -971,6 +972,12 @@ The lab also contains appearance-based routing failures, restricted information,
 
 Its meritocratic promise is real and incomplete. Luo Li can achieve recognition through engineering, but institutional recognition still depends on who receives access, whose body is considered credible, and what research questions are permitted.
 
+Consider the order of questioning in the flashback (E13 W1068–1155, [RL8–9](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)). A good impression qualifies a woman for reception at the very moment it counts against her technical qualifications. Luo Tong has read enough to object to HR's decision before checking the identity of the candidate in front of him. She will imitate him with those steps reversed. One can be the grateful beneficiary of personal intervention and have learned exactly what is wrong with needing it.
+
+A second comparison, E14 W388–479, W728–777, W1273–1375 (RL13–14, 18, 26–27). Zac invokes the justice of widening entry. Yan Mo wants strict management and control. When the alarm comes, Zac wants permission to post on FOMO. Yan Mo cuts him off. Zac can now point to the distance between management and control while the senior man's call is still going out. This is a glimpse of what it costs to argue about disclosure in an emergency. Leave the eventual fate of the post open.
+
+Count the chairs in the two reports on Project Zero. Nine occupied, then three. The first meeting hears about storage of Fear extracted in connection with the District 70 welfare home. Its members are asked to mobilize heroes. The second hears about an apparent means of suppression, the prospect of producing medicine and the need for secrecy. The smaller group can authorize a survey. The edit also gives us someone else issuing instructions, this time to the man who attacked the lab. Neither simultaneous action nor a common chain of command follows.
+
 Secrecy may protect dangerous material and prevent premature public amplification. It can also obscure subject treatment, accident responsibility, and the relation between official science and covert Fear experimentation.
 
 The lab is therefore not a simple benevolent-science/corrupt-conspiracy binary. It is the site where expertise becomes governance.
@@ -989,7 +996,7 @@ A program motivated by the Zero catastrophe may defensibly study:
 - bearer conditioning;
 - counter-power.
 
-Yan Mo and affiliated actors transform this knowledge into cultivation of future godhood. Research designed to understand or prevent totalized power becomes a method for manufacturing it.
+Elsewhere Yan Mo and affiliated actors turn research toward cultivation of future godhood. Compare the capacity to turn knowledge of a threat into a way to produce it. Retain separate attributions. Nothing in the E14 secret survey decision alone authorizes such a programme or places it under his control.
 
 This is not accidental mission drift alone. The same institutional capacities are dual-use:
 

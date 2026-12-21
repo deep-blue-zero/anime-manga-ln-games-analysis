@@ -3,11 +3,13 @@ series: TBHX
 artifact_type: evidence_audit
 generation: V2
 status: canonical
+last_updated: 2026-12-21
+revision: AV-2026-12-21E
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 scope: E13–E14 Gemini V1 receipt, claim adjudication, source-text corrections, and bounded formal evidence
-source_boundary: Supplied Gemini reports and derived Chinese/English witnesses, targeted native Bilibili stills, current claim authority, and separately supplied quote/name scans; no independent continuous playback or acoustic audition by Codex
+source_boundary: Supplied Gemini reports and derived Chinese/English witnesses, targeted native Bilibili stills, current claim authority, and separately supplied quote/name scans; initial intake without direct playback or audition. RL1–29 add Mandarin WEB 1× listening, sampled sequences, native images, signal tests, credits and local translation checks
 created: 2026-10-25
 evidence_id: TBHX-AV-E13-001
 ---
@@ -15,6 +17,8 @@ evidence_id: TBHX-AV-E13-001
 # E13–E14 Gemini handoff audit
 
 ## 1. Decision and responsibility
+
+> **AV-2026-12-21E.** For current decisions use RL1–29 below and [the direct review checkpoint](../../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E13-E14_DIRECT_AV_CHECKPOINT.md). The October intake and its matrix remain for comparison. In particular RL1 corrects the reading at W63.500 and follows the display beyond 10. RL3 and RL7 distinguish the aim at the mirror from the design that realizes it.
 
 The handoff strengthens the existing account of Luo Li's authored competence and the local exception introduced by extraterrestrial material. Two useful additions survive targeted primary-image checks: Luo Li's wrist display changes from **11 to 10** during the gym spectators' reassessment, and Luo Tong's briefing explicitly says **外星物质** and proposes future pharmaceutical use. Neither establishes a universal Trust conversion or a completed drug. Several proposed quotations, locators, titles, and canonical destinations require correction. Frozen episode bodies remain unchanged.
 
@@ -85,3 +89,567 @@ The producer routes `P5-D17-E13E14-01`, `P5-D18-E13E14-01`, and `P5-D20-E13E14-0
 | Expanded incidental OCR and subtitle-by-subtitle reconstruction | OPTIONAL for this bounded audit / PARTIAL | Preserve recoverable derivative records and inspect only where a substantive claim depends on them. |
 
 Named-subject review sampled the argument, both umbrella findings, all speaker-sensitive rows, and this closing routing. Luo Li, Wang Nuonuo, Luo Tong, Ghostblade/Wang Yi, and Shindig remain distinct agents. An unknown caller remains uncertain at the earlier scene boundary. No frozen reading, original checkpoint, or raw source member is edited by this record.
+
+## What the equipment can make you do · Mandarin WEB review, 2026-12-21
+
+**Amendment to `TBHX-AV-E13-001`.** Use RL1–29 for current decisions on the cases below. The original intake, exclusions and time labels remain visible above. Two changes matter at once. The number keeps dropping after the supposed end of the demonstration. Luo Li can already name her positive aim before she goes to the workshop with Nuonuo.
+
+For the short account, start with RL29. For the field test and its consequences, read RL23–28. For the disputed number, compare the pictures and measurements in RL1.
+
+One of Luo Li’s first successes is to make someone bow. He bows all right. He also takes the opportunity to offer her a love letter. There are things even a very good designer cannot specify about the result.
+
+### Reading the evidence
+
+| WEB | Programme zero at W | Bytes | Duration in seconds | SHA-256 |
+|---|---|---|---|---|
+| E13 | 32.25 | 1465717269 | 1519.999667 | `4fcee07e54c5c9f3257a385657419a42b9c358e5ce78630c4eb65f5a281c3494` |
+| E14 | 34 | 1635035858 | 1518.975667 | `24d1f7c7833d85ae531f37381e58627dd46bc3260b8bdeeb9d48e4e28ea669f1` |
+
+W counts seconds from file start on Bilibili. Add the in point to clip time. Subtract the programme zero only for the inventory clock. Both WEB streams 0 probe H.264 at 3840 × 1636, nominal 24 fps, with burned-in Simplified Chinese subtitles. Stream 1 in each is stereo AAC at 48 kHz tagged `und`, heard in Mandarin with some English. JA refers to the aligned Japanese reference and Chinese numbers to the reconstructed captions. Neither supplies exact WEB timings for other witnesses. The DB Blu-ray uses another clock B. Subtitle 3, global stream 6, supplies English Dubtitles in E14 only. Do not transfer those tags to the Mandarin voices.
+
+As in [formal §§15 and 18.4](TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), CAV denotes ordered timed picture samples with continuous original-speed audio from private NVENC copies in Video Understanding. AO means direct 1× listening. N locates individual native WEB pictures, including specified consecutive runs, to the millisecond as presented. AM identifies separate measurements. Other times locate passages, typically within a second. No claim of continuous full-frame viewing. Confidence high on the indicated printed texts, visible order and close listening findings unless qualified, medium on interpretation. A character can sound certain and be mistaken.
+
+| Record | E | W in–out (s) | Programme in at L0 | SHA-256 of private derivative |
+|---|---|---|---|---|
+| `d131` | 13 | 34–102 | 00:00:01.750 | `4931e819ea2958b3ac9b312504415b08b365e1800ec9270c010387e7c847bb93` |
+| `p1328` | 13 | 167–210 | 00:02:14.750 | `13f24b1060ab3a9b6a2405b0e3c20b1af98c6528a0da99d2d2a00436d7d7e148` |
+| `p13tv` | 13 | 205–287 | 00:02:52.750 | `2f4270e0fdc6901511324f7f7061e06c483a35304e367ab2d4b98650bfa497d2` |
+| `p13offer` | 13 | 279–379 | 00:04:06.750 | `43b6611ebd61a92644005f9ddad93c4356cb4cdf9d2b8affda60bbd1560bc20c` |
+| `p13plan` | 13 | 375–470 | 00:05:42.750 | `3a0e0d4c69622bcb3e1fab82dc19ca48fc25bafdcd3cd3e3d10d38f115ec2339` |
+| `p13make` | 13 | 466–555 | 00:07:13.750 | `b6e929e6c4387c3010d15117954c84b5c8c63766e807461c155afedab1522d21` |
+| `p13meet` | 13 | 551–657 | 00:08:38.750 | `f848a31f49c6d39a06b12fe53033b0c127684c21dba673dd4bd678acff3bf5f9` |
+| `p13case` | 13 | 653–760 | 00:10:20.750 | `4073f9990ea35f638145e0fbbd42006a9c0d3d67d7cd18febd0e6715b09aec86` |
+| `p13home` | 13 | 755–865 | 00:12:02.750 | `b4bf0d02f4c8b08d13a4bdf54fe3406882c4848059adf49fd7b5250bb446eade` |
+| `p13lab` | 13 | 864–975 | 00:13:51.750 | `634ffb4ee95aa132301c4efc8c34919b9799c82a9ae1e847a736bb56083e2d26` |
+| `p13w` | 13 | 971–1076 | 00:15:38.750 | `535386e2a3181337c7391349039be79530becf05b949596976ed9b3ff8aad5be` |
+| `p13job` | 13 | 1072–1195 | 00:17:19.750 | `479b0d39a8aa764fb66cb51ed1c57d6ad937ade68152083def2c20519b5a3a7a` |
+| `p13call` | 13 | 1191–1290 | 00:19:18.750 | `cd5865c3190337a3fa9e1dc8d83266efdbf7e9d354f1267b93ec45f16e183c70` |
+| `p13night` | 13 | 1286–1377 | 00:20:53.750 | `a209a23a8b2351eeab5c89a1e5cf1d9fcb4061c6f9c9d5925bcd599b9622ddf0` |
+| `p13ed` | 13 | 1373–1475 | 00:22:20.750 | `97d0b01a526c81b3fa8c1e85caeb48ef207767f4f7b1394be8e100e7cee8a49c` |
+| `p14recv` | 14 | 34–99 | 00:00:00.000 | `3d4aaa9398cb4e87357e891f94de652e027e5c236477cba96e38f2f80361a8d8` |
+| `p14open` | 14 | 177–271 | 00:02:23.000 | `20b03ca7dc380dacfaf08447eff77fe0ca62ce611fa3ade179fe05fe65a1cdbd` |
+| `p14lab` | 14 | 267–357 | 00:03:53.000 | `ede38f7fd9abbc2f24c72b4b14ca0bb6714b24479552851951ddf5cde64bff12` |
+| `c141` | 14 | 348–459 | 00:05:14.000 | `66f43452a28b282e3663ac266e237a77cad0b44272ecdafe9aa8064a5e09725a` |
+| `c142` | 14 | 455–562 | 00:07:01.000 | `9e0cb0b207786066499e600298797c8fe54573e25344355c7d980e57df756132` |
+| `c143` | 14 | 558–672 | 00:08:44.000 | `b7167c163543a816a591754726779bdf8d9191e16779b1b74333aacd836e6542` |
+| `c144` | 14 | 668–770 | 00:10:34.000 | `68d8af8da447dbf0905525bab4b37c8d363ea215d7375443e628adc5c3391b46` |
+| `c145` | 14 | 766–865 | 00:12:12.000 | `5a84ee37b63bca086d84518357e562569bb3ded83afde09f6c6b80c6392b28f3` |
+| `c146` | 14 | 861–966 | 00:13:47.000 | `d889807fc9b20558fc3e69db0ed8c5ed73cfa6de89f3e946bf2ba70c3e48bece` |
+| `c147` | 14 | 962–1076 | 00:15:28.000 | `aa133cf8e5e02f19699c5d88391d649976f8623ee0411c5dcf22aa02c76c41d3` |
+| `c148` | 14 | 1072–1184 | 00:17:18.000 | `500ca3407a8d0617434f1853469a056e65384ebb552c27f065dfa3f8cc921eb2` |
+| `p14after` | 14 | 1180–1284 | 00:19:06.000 | `1db31f35801470f5ffa575a550915b60fe7cb9d73706cbaaa290937ee2f011cd` |
+| `p14order` | 14 | 1280–1384 | 00:20:46.000 | `c06b32d328eb7b526389e0d5d555a3cc4b3bcfdfbe6f6d4579050b09ec2e43e8` |
+| `p14ed` | 14 | 1380–1475 | 00:22:26.000 | `2902554ff3a38076a3b8bae7fa68da747015cd08bc297a222b02923e5fc47487` |
+
+29 selections, 2,847 seconds with overlaps and 2,739 distinct. Counts match. Ordered WEB and derivative picture timestamps agree after the specified offsets to within 0.334 ms. Three 2 s comparisons of 12 kHz mono per selection peak at zero added lag within ±0.2 s (minimum 0.9956). These check playback alignment. Treat advertising, previews and voting separately. Only the indicated story and credit material enters the argument.
+
+The principal knew the questions and reviewed all 29 selections including returns to the earlier observers' windows. First joint passes at 0.55–1.12 Hz, additional listening and picture returns including 5 Hz in RL1, then N and AM. C followed `c141–148`, D followed `d131`. Observer J independently followed `p13offer`, `p13plan`, `p13make`, `p13home`, `p13w`, `p13job`, `p13night`, `p14after` and `p14order`, plus a short return to `p13call`. They worked from neutral questions and calibration checks before comparing readings. See the checkpoint for exposure, replays and limitations. Several views of one edition give us opportunities to disagree. They don't multiply the number of sources.
+
+**DB controls.** 4 s queries, 4 kHz mono, Mandarin WEB 1 against DB 3, normalized dot product, query mean removed, start search W−160 to W+8 or available file, second peak outside ±100 ms. Use these to locate translation events only. For shorter boundary checks see RL6 and RL19.
+
+| E | DB MKV SHA-256 | W start ranges | Queries and W−B in s | Lowest peak / highest second by range |
+|---|---|---|---|---|
+| 13 | `be8ffd8e77dff938593cbe8f7d60aa6dac10c08f6e2f9aa22e1f2849496c1070` | 34.25–830, 866–1466 | 68 at 30.999, 51 at 48.999 | .9989/.7967, .9991/.8625 |
+| 14 | `0a590fe262802ab6a727e5a7c60e9ab3ba679a441719c4b3339cf02999892ac2` | 36–813.5, 842–1454 | 80 at 30.999, 62 at 47.95725 | .9967/.7493, .8757/.8212 |
+
+For a check across the E14 closing exchange, start every twelve seconds W1310–1370. Best matches B1262.04275–1322.04275, r ≥ .918, next ≤ .551. Music can give strong competing peaks. Do not infer frame timing of words from dubbing. Treat line numbers in the aligned Japanese file as identifiers only. E14 JA247, for example, belongs with the exchange around W1117–1120.
+
+### RL1 · How much does the room see? (E13)
+
+`d131` W34–102. N W34.875 gives Union Year 39. By W42.5 four men are already watching. The count gets to fifty. The coach says `达标了` and offers a drink. The bottle and the brim overlap (N W52.375–52.625) and separate by W52.750. The hat lifts, hair fans out, four faces change. A rush, massed exclamation, a little intake and high tumbling sounds. Pink and glints replace the equipment behind her for a moment. Then we see the men again through the gap between head and arm. `原来是个萌妹子`, `看上去年龄好小啊` (W60.917, 62.458). The words offer us their new impression. **They have just had an opportunity to see the exercise itself.**
+
+**Replace the old endpoints in M13-01.** N W63.333 still shows the spectators. Every presentation checked from the cut to the wrist at W63.375 to the cut away at W65.417. The hand still grips the bar. `能拉得动吗` appears over the changing signs. The question concerns an action already in progress.
+
+| First and last W inclusive | Presentations | Visible form | Reading |
+|---|---:|---|---|
+| 63.375–64.083 | 18 | Flagged stem and a split sign with a low foot on the left | Probably 14. Reject 11 at 63.500. |
+| 64.125–64.167 | 2 | Right sign changes to a waisted form | Likely 13 |
+| 64.208–64.250 | 2 | Faint diagonals across the right sign | 12 by sequence, weak alone |
+| 64.292–64.375 | 3 | Two matching stems | 11 for about an eighth of a second |
+| 64.417–64.625 | 6 | Stem and hollow outline | 10, including 64.500 |
+| 64.667–65.375 | 18 | Single centred sign with joined top and interrupted left side | 9 for about three quarters of a second |
+
+**Why read the opening this way?** A first pass missed the changes. D independently saw a possible 19. Compare the opening sign with the lone final sign. The narrow slit of the first reaches the top. The last has a bridge there. The stronger test comes from [E10 CY1](TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md). On `p10deb` W571–581 we hear `还在跌` twice after the wrist. At N W577–578.667 the third bright position from the top cycles through ten shapes in 41 presentations. Start at the flagged one, the unmistakably hollow zero and the simultaneous change in the position to the left as zero rolls to nine. Assuming ordinary descending decimal order, the run reads as follows.
+
+| E10 W starts, in order | Likely values |
+|---|---|
+| 577.000, .167, .333, .500, .667, .875 | 7, 6, 5, 4, 3, 2 |
+| 578.042, .208, .375, .583 | 1, 0, 9, 8 |
+
+The E13 signs, read down the right column and into the single position, closely follow the 4 to 9 portion of this countdown. This is an inference from the operating display. It does **not** supply a published key, a verified starting value for the exercise, a full number for Qīng or a count of believers. A very short animation can cycle through values for effect. Even a correct reading of successive signs does not identify separate transfers of Trust.
+
+**One bounded revision to E08 CY1.** At W1081.250 on **Luo's** wrist the display briefly resembles 11. Both places change again. N W1081.375–1081.792, W1083.625. A flagged stem now accompanies a sign with two opposing triangular notches and a middle slit. Compare E10 W578.625. Read **probably 18** at the hold. Keep the rejection of 66. This concerns Luo in E08 only. No change to the donor findings or to the open E09 and E24 wrist question.
+
+<details>
+<summary>Shape check and limits of reproduction</summary>
+
+AM on colour crops at source size exported as high quality JPEG. For reproducibility, sample green minus red by bilinear interpolation. Let i run from −46 to 46, j from −72 to 72, u = i/76 + 0.5, v = j/120 + 0.5. Coordinates below are relative to the crop top left. Origins are as requested (4:2:0 cropping can round an odd coordinate down). They approximate perspective by hand. Apply the same mapping to all comparisons in a shot.
+
+- E10 origin (1494,472). x = 530 + 61u − 223v + 7uv, y = 230 + 101u + 93v − 5uv. Use the starts above except W578.625 for 8. Mask above halfway between the 3rd and 97th percentiles of the middle 75 × 123 samples.
+- E13 origin (1596,955). a = 497 + 151i/76 (385 instead of 497 after centring), b = 32 + 237j/120. x = .88295a − .46947b, y = .46947a + .88295b. Mask above 50.
+- E08 origin (2000,818). x = 286 + 89u − 30v, y = 118 + 15u + 157v at W1081.750. Add (2,3) at W1083.625. Mask above 30.
+
+Compare intersection over union against the ten E10 third-position masks. W63.500 favours 4 (.713) over 9 (.604). The lone W64.667 sign favours 9 (.774) over 8 (.642). The E08 second position favours 8 (.867, .865) over 2 (.792, .795). Those preferences persist with E13 thresholds 40 and 55 or E08 thresholds 20 and 40. The W64.208 sign **does not** pass this test for 2. It scores .758 against 2 and .773 against 8. Correlating the unthresholded central 77 × 121 samples even favours 3 there, weakly. The outline, oblique seams and sequence do the work for this one conjectural reading. Cropping out edges can also cost the E08 sign its diagnostic notches. The overlaps test the visual comparison. They are neither probabilities nor an independent source.
+
+</details>
+
+**Listening and effort.** At 1× a short high chirp comes near the end of the question. A separate wet, crunching sound accompanies the arm shot. The continuing bouncy music lets us hear a squeak, strained effort, then a sharper cry and impact. AM on decoded stereo at 48 kHz, unweighted 5 ms windows, gives a local peak at W64.770 (about −19 dBFS, −22 on the first difference), already over the single sign, and a much larger pair near W70.095 and W70.270 (−7 and −6). No one beep per step.
+
+At W65.500 the arm still looks much as it did at the cut. There is some flattening **within** that shot. AM as a check on the eye, using the 1860 × 1240 crop from (1110,92) at 416 pixels wide. Median vertical separation between the darkest mean RGB samples in rows 71–140 and 150–235 across x 217–243 is 108 pixels at W65.417, 107 at .500, 105 at .833, 103 at W66, 99 at W66.167 and 101 at .333. Posture, angle and the changing drawing all matter. This measures a contour on screen. The elbow lifts. Straining, still gripping at W69.917, a hand opening by W69.958, bar out of the top by W70.042. She folds, pants through the dying accents, puts her hands to her head and shouts `烦死了` (W75.500), `这个以貌取人的世界` (W77.292). Hear the tail ring into black. Repair Chinese 11, including `人`. JA13 (W65.08–69.40 by its own alignment) makes a joke about being so cute and runs ahead of the protest.
+
+Fatigue remains plausible. The cuts verify neither fifty complete repetitions nor constancy of load. The order of attention, question, falling display and difficulty, then her own explanation in RL3, makes a strong local case for the bodily cost of their assessment. The tiny part of the decline the earlier reading caught would make a very poor general rule.
+
+### RL2 · Two things a mother can keep (E13)
+
+`p1328` W170–210 and `p13tv` W205–247. Return to [QR1](TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md), `p1128` E11 W314–354. At N W172.750 the house is dated Union Year 28. Over birds, we hear Queen through a thin, slightly hollow channel. Her face appears in a tall window among dressing lights (N W181.833). Between the mention of conflict among heroes and `只有给予正确的引导` / only with the right guidance, E11 lets us hear the costs, the limits of institutional restraint and the difficulty of defining people's will. In the E13 room those intermediate sentences drop out. We get the promise of better order and the reason to become X as the scene takes us into the kitchen. There is no evidence the child heard only this much, or that the station did the cutting.
+
+Luo Li calls `妈妈`, stumbles over `我`, catches her breath, clenches both fists and pitches her ambition high (`我长大也要做英雄`, W194.500). Her mother practically sings her delight at how cute her daughter is. She asks for another take. Hear the soft, isolated `我` and a pause before the child sets her jaw and gives her answer, fists up again (N W214.542, phone frame and red recording control). The music carries across to the lit sofa at night. Union Year 39. Luo Li pulls out her address to her mother wearily and invokes being sixteen (N W225, 228.500). She asks her mother to stop using cute to describe her (W229.375–230.708). Her mother claims the honour of being her first fan. The bright, thin call for another take comes back under a sigh. The child's answer follows her older self up the stairs (N W241.042).
+
+**What comes back?** AM, normalised cross-correlation, mono mean of WEB stereo at 48 kHz, remove query mean, allow polarity as recorded, next peak outside ±125 ms. E13 W170.75–174.20, 178.72–181.30, 181.80–185.30 and 186.23–188.65 against E11 W303–370 peak at W315.162, 323.130, 342.046 and 346.188 (r .222, .287, .214, .144 vs .069, .101, .064, .081). The jump agrees with the audible omission. Within E13, search W235–243. The request at W205.90–208.65 and the second declaration at W213–215.40 peak at W236.953 and 239.441 (.241, .365 vs .079, .062). The first declaration W193.33–195.66 barely discriminates (.064 vs .062). Stronger evidence for replay of the prompted performance than for two separate childhood resolutions. Different mixes and other shared sounds preclude isolating any one voice by this test.
+
+Her mother has kept proof of an ambition and a version of Luo Li that she can summon at will. She need do nothing malicious for the girl climbing those stairs to feel the difference.
+
+### RL3 · A bow, an umbrella and a pair of scissors (E13)
+
+`p13tv` W242–287. On the blue-lit side of the cut there is exercise equipment, a tall mirror and a choice of representations. Luo Li already has the scissors in hand as she taps through `HAIR`. The short style comes up on an outline. Her own face returns with long hair. It dissolves into a brighter room and a pink stripe painted down the cheek (N W249.625, 256, 258.833, 260.292, 261.625). Read the card at W263.833 as **女汉子 / #13 TOUGH GIRL**, correcting the summary title. The following adventure is inset between consideration and decision. We have no date for it relative to the gym.
+
+**The device works.** Luo Li rehearses `我是英雄罗莉` with her crossbow (N W272.583). Her little voiced shot, a zip, whistle and smack join the room to the street. N W276.083 in the room, .125 outside, .750 tip against a forehead. The cut supplies the aim. It elides the actual trajectory. `p13offer` W279–350. `虎子 你没事吧` at W282.542, a companion addressing the boy in yellow. Compare Da Xiong's `胖虎` at W358.750. Japanese 46 and 72 use `パンフー` for both. Two ways of referring to one boy, legal name unknown. To Da Xiong she reports finding the basement laboratory at home and secretly taking materials to modify something (W288.750–291.250, repair the overlong lead on Chinese 34). She names the `磕头弩` (W299.750), attributes gravity to the tail and gets her demonstration. The lit end, electronic accents and his lowering head make the injury to his dignity funny. We see a boy driven into a bow. Repentance would be quite another result.
+
+**His choice of moment.** Bent forward, he reaches back with his hand. A companion goes into a bag. The delay, the grimace and the suggestion he is getting serious set us up for a weapon. What arrives has a heart on it. Hear him pant and force out a tender address (`罗妹妹`, W337.875). N and AO W339.292–348.542 restore what Chinese 47–49 truncate. `其实我经常欺负大雄 / 就是希望引起你的注意`. He claims that he kept bullying Da Xiong to catch **her** attention. He finds her so cute he has been too embarrassed to hand her the letter face to face. `而现在 时机刚好`. Now the time is just right. That last joke requires both the forced posture and his freedom to give it a new meaning. Reject the attribution to him here of a question about **her** motives for inventing.
+
+**The next offer.** At W355.625–358.750 Da Xiong praises her inventions and takes the bow as submission. Now she asks him whether a cute face rules out becoming a hero (W364.083), pointing to her own cheek by W374.542. `p13plan` W375–410. He stalls on `我觉得`, then almost shouts his own assessment with his eyes squeezed shut. W384.833–389.500 ends with the mismatch to people's image and `那也不能强求啊` / you can't force it. This can discourage her without amounting to an order to give up. A second stammer, hers this time (`你 你也`), and flight. Only after that reaction do we get the forecast, the extra one he has brought and the small stranded noun `伞` (W406.500). The viewer learns what she has run away from. A second declaration of love would miss the joke.
+
+**What she rejects.** In rain, W414–426, Luo Li connects a verdict of delicacy from looks to becoming ever weaker (`那我只会变得越来越柔弱`, W421.500), then to the endangered dream of following Queen. Her voice carries us back to the blue glass. She proposes short hair and becoming a tomboy (W429–433). Listen through the spaced piano notes for clicks, dry breaks and effort. Fine strands fall near the shoes (N W439.250–441.417). A much thicker lock is still between open blades at W441.583–445.250. A sharp intake. Fingers spread at W447.958, scissors clear of the hand by W448.292, metallic clatter before the cry at W449.250. Some trimming is plausible. A completed short cut is excluded here. So is a categorical claim that she never touched a hair.
+
+The hands meet the reflected pair (N W451.042). `凭什么要我屈服` is followed by long hair **and pink** (`喜欢粉色`, W452.875, missing between Chinese 72 and 73), her small stature and the question of why she should have to change. An OB mark, ripple and inset picture interrupt the reflection (W456.750–457.250). We can already hear the positive project, in a quicker, lower register. **`我一定要找到力与美兼得的办法`** (N W458.625). She is determined to find a way to have both strength and beauty. The news voice is coming in over the end. Restore this before Chinese 75. JA101 also keeps both. This revises the order in the frozen reading §15. The aim is hers here. She still has to find the form.
+
+W461–469. FOMO has announced a break with the hero `狂欢`. N W464.500 places his ascent to the top of the hero ranking competition fifteen years back. W467.625 pairs `SHINDIG` with `狂欢` and speaks of his mysterious present whereabouts. Keep the time since his victory separate from the length of any disappearance. The edit makes an introduction. It cannot establish who selected the channel or what Luo Li understood of the report.
+
+### RL4 · A face that has to explain itself (E13)
+
+`p13make` W466–555. Two splayed hands. The tiled ball in the news picture fills the interval between them. The face that becomes visible inside it is **Luo Li's** (W468.042, 472.875, 475.958). The big smile and the dash downstairs make a good case for borrowing an idea. The reflection does not transfer a power, a piece of equipment or the authorship of the suit.
+
+A rattling build and a pounding pulse give way to a little vocal leap, running feet and distant English speech under the mother's question (`又`, again, W481.958). A door slams. A high, tightly articulated English vocal with a hard beat follows Luo Li down the stairs. Hear the softer pitched line over the trips past the sofa, then the harder attack as we meet the figure on the roof. Distinguish the three bursts of Mandarin across that music.
+
+| N and AO W | Luo Li | What the cuts let us see |
+|---|---|---|
+| 494.625–501 | `我要 / 为自己设计一套战衣` | Her mouth, a workbench, an angular apparatus already suspended between mechanical arms. No round core visible as the object of discovery here. |
+| 503–513 | `创造一个全新的英雄人设` | Tape and spanners. Same view divided by the partition, mother on the right and Luo Li coming and going on the left. A box up, bags up, then two more boxes (504.417, 506.583, 508.833, 510.875). Her voice returns on the climb. |
+| 514–522.5 | `来打破人们心中的成见` | Heavy clank. Feet, bent leg and hands, rabbit ears, bow tie, visor through which we can see her eye. The end of Chinese 82 needs time **after** W520.500. |
+
+The viewer gets considerable evidence of work and almost none of how she put it all together. The jump to deployment has particular force because her sentence survives the omission. She will build a suit for herself, construct an entirely new hero persona and break prejudice. The English lyric overhead offers an ally (W520.917), then a best buddy just as we meet Wang Nuonuo (W531.625). A visual rhyme with the face on the news at W529 precedes this cut. Traffic noise swamps the vocal, Nuonuo starts, a vehicle sweeps by and we are left with a sigh. Hear the song in relation to a friendship yet to be made. There is no evidence of the two listening together.
+
+**First sight.** W541.125 the lights are still on at `BAGEL TOYS`. Darkness turns the window into a useful mirror. At W547 a man stands with his back to us among the reflected shapes. At W549 a white spectacle frame comes round the near edge while a similar figure is visible farther back. Treat this as a likely doubled view. Counting two men here is unsafe. `怎么又是他` (W550.500) expresses Nuonuo's recognition and alarm. Preserve the separate follower question in CL-E15-11.
+
+`p13meet` W551–582. Nuonuo's panting runs almost in time with her steps until a descending pair of legs hits with a crash. Facing the armour she reports `有变态在跟踪我` (W566.875, simplified `踪`). Slit eyes on the helmet fill out into orange patches with a chirrup. She screams `变态啊` again at close quarters. The raised palms and a shrill, filtered `等等` (W571.250) suggest that the armour itself needs clearing of suspicion. Hear Luo Li hurry through `我是来保护你的英雄` (W572.375). In the sudden musical space Nuonuo separates `你` from `是英雄` (W574.5–576). The reply becomes shorter, lower and more businesslike. Explain later. Get behind me. She does (W579–582, JA117–120).
+
+The mask delays one judgment. It hardly guarantees the next. The first job of a hero who has chosen her own appearance is to **tell somebody what she is**.
+
+### RL5 · Who helps whom? (E13)
+
+**Physical limits.** `p13meet` W582–657, `p13case` W653–697. White glasses, high collar, knife. A whistling approach from above, debris, a wall giving way. Nuonuo on the ground with her bag (W591–601.708). Cut from pink controls over Luo Li's eyes and a long high yell to the rear jets and a burst forward. The helmet takes a blow (around W626.35), a blade strikes sparks by the wall (W629.375), a long line whips across the space. Within that din, Nuonuo herself makes the call. N W638.958–646.208. Bagel Alley, Third Avenue, District 54. She uses `我们`, reports an attack by someone strange and asks for hero support. No audible answer identifies the service here.
+
+Tracking graphics over a blurred sweep (W662.958, `300 M` highlighted) do not guarantee a hit or supply a measured fighting distance. The helmet flies free (W666.33), pink hair and sparks replace it (W667.833), then the empty helmet rolls up near Nuonuo's feet. She sees the girl **during** the fight. The forceful running music dies back. N W678–680.333 at sixth-second intervals and AO. Braced against the wall with `TEST` visible on her shoulder, Luo Li gets out `死变态` and, after a catch of breath, `滚开`. His knife hand shifts, still raised. A low impact sound hangs over her stare. He retreats (W684–689). Keep the later account of Wang Yi's misreading in Specialist 11 §16. Nothing in this exchange tells the girls his name, or supplies a confession from him.
+
+**Two kinds of recognition.** Nuonuo asks what has happened. Between breaths Luo Li says she doesn't know. There is a buzz and snap, a blue flash at W697. By W701.667 Nuonuo has an arm across her back. Watch Nuonuo's mouth and hear the same voice through both `你还好吗` and `看来传导器被撞坏了` (N W703.5–706.208). She offers a tentative diagnosis of impact damage, already treating the suit as a piece of engineering.
+
+Luo Li gets her breath and thanks **her** (W707.375–708.333), then suggests asking the Commission to investigate (W711.875). Nuonuo's answer, `该说谢谢的人是我` (W715.583), returns the thanks. Only now does she marvel at such a cute girl under the hero shell (`没想到英雄外壳下 / 竟是一个这么可爱的女孩子`, W717.125–719.333). A little gasp and a sudden bowed sound, then the quiet `我先走了`. Nuonuo gets her apology out. It is the explanation that trails away (`我只是`, compare JA150). Heavy rattling steps. Luo Li retrieves the helmet and carries it low by the ear (W729–733.250). At W742.375 the two are still in the same frame, far apart.
+
+**Who is missing from Chinese 106–110?** Over the roofs we hear Nuonuo again. Da Xiong comes in over her. As she drops out the gym spectators come in under him. At W747.125 he occupies the top caption over her compliment. By W749.417 his mismatch argument plays above the men's commentary and at W752.625 his `那也不能强求啊` appears over `能拉得动吗`. These speakers cannot be reconstructed in order from the bottom line alone.
+
+AM as RL2, search E13 W744.5–754. Nuonuo W716.86–719.67 peaks at W746.014 (.680 vs .072). Da Xiong W384.22–386.35, 386.67–388.61 and 388.90–390.15 peak at W746.985, 749.435 and 751.665 (.568, .655, .795 vs .103, .118, .100). The men W60.54–61.97, 62.10–63.62 and 63.91–64.90 peak at W749.313, 750.873 and 752.683 (.379, .210, .619 vs .108, .099, .096). Three distinct offsets, audible overlap. **The edit makes an equivalence that the conduct of the three parties will not sustain.** The person who points out a possible fault and the men who doubt a feat before their eyes have come to sound painfully alike.
+
+### RL6 · Who says he did not know? (E13)
+
+`p13home` W755–844. A box, vans, a shout. Inside, the mother sees in all these inventions a talent inherited from Luo Tong (W762). He says **we** have been negligent, still treating her like a little child. Their daughter rushes in calling for her father about W769.5. Whether she heard the praise is unclear.
+
+**Repair the missing turns around Chinese 118.** N and AO W773–784, compare JA162–165, which run later. Luo Tong can speak of the inventions dismissively and still take personal responsibility. Hear the same low voice through the following break. His mouth moves, the mother turns. There is a cut and a sharp jump in pitch for Luo Li's retort.
+
+| N W | Speaker | What each makes of the neglect |
+|---|---|---|
+| 775.750, 778.750 | Luo Tong | `是我太专注工作 / 连自己的女儿在做些什么都一概不知`. So absorbed in work that he has no idea what his own daughter is doing. Restore the first clause. Reassign the second from daughter to father (frozen §13). |
+| 781.250, 783.250 | Luo Li | `你从前没管过 / 那现在也就别插手我的事`. He stayed out before. He should stay out now. The concession she wants from him is a future one. |
+
+At W785.792 the badge reads `LUOTONG`. His voice hardens on the safety limit and the double negative `不得不管`. He must intervene. The hardsub starts `但你`. The sound is closer to `当你`, uncertain. He brought things home for private research. What the past tense of clearance might suggest is complicated by an inset as he speaks (W787.5–797.5). Things are being packed up. The suspended angular apparatus is still there. No new discovery of a spherical core in this interval.
+
+She calls it confiscation of her heart's work (W798.208), appeals to an original intention to help more people, then asks where the danger is (W802.208–804.250). We have just seen a knife very near her face. It would take some work to dismiss **his** question about weapons as playthings, even without assuming he knows what happened in the street.
+
+At W810–818 Da Xiong is looking at the drawings. A sharp call. He lowers the sheet and answers `罗教授`. Now Luo Li calls him `大雄哥` and tells him to leave her materials alone. Her father's `你闹够了没有` cuts in. Hand on shoulder by W820.083, turn, hand lifts. At W823.417–828 he proposes serious work at Glimmer Lab (repair Chinese 128, discard stray `京`). Hear the pace ease. Hand on her shoulder again. Distinguish the special application he **will** submit, a visit with Da Xiong next week and storage for the time being (W830.958, 833.125, 837.625). The intake of breath and smile at W842 suit the prospect of access. Relief about storage works too. The visit follows. Blank permission to use the equipment never follows from this conversation.
+
+**The break.** N family at W843.167, centre black .208. Train at W844.583 after black .542. `脉动救我` (W849.625), bottle and concert imagery, product and X through W859.542, black .583. Tower emerging W861.333. Keep the fifteen seconds of branded picture out of both story and mechanics. AM normalised correlation of 4 kHz mono Mandarin, WEB 1 against DB 3. For .75 s from W842.500 and W860.750 the best matches are B811.501 and B811.751 (r .798 and .810, next outside ±100 ms .274 and .192). Subtract 30.999 s locally before and 48.999 after. **Eighteen** seconds of change across a fifteen-second commercial.
+
+### RL7 · Whose design? (E13)
+
+**Another prescription.** `p13lab` W864–975. Listen to Da Xiong fill the big, bright hall. `光明与真知 动脑与动手` above the action (N W869.417), `MENS ET MANUS LUX ET VERITAS` on the lighted ring (W875.500). He dates the work of the laboratory back to Union Year 16 and describes division by confidentiality (Chinese 135–138). His own `自由研学的沃土`, fertile ground for free study, is full of boxes. Luo Li tests the dust and asks what research value is left here (W889–898).
+
+Their heads appear in bright comic inserts over the warehouse. She squeals. Stars in the eyes, beams of light behind him. The huge white and blue machine is in view at W939.417. Listen to the sliding and tinkling sounds give way to something very like dead air. Her flat stare. A complaint rises to a scream. She tries to sound approving. He hears `虚伪`, insincerity (W961). Her mild plea for different tastes (`萝卜青菜各有所爱嘛`) meets a strangely familiar argument. Isn't this just what a mecha **should** look like? (W966.625, compare RL3).
+
+**Two engineers.** `p13w` W971–1076. The third voice teases Da Xiong about his masterpiece. `王诺诺` at W971. She critiques the looks, says neither MCU nor IMU is up to standard and offers the machine a career as warehouse guard. Hear the letters. The technical expansions in Chinese 166 are visual glosses (W982.542). There is no bench test before us.
+
+- W992–1002. Nuonuo recognizes the little inventor of Da Xiong's stories. Extend Chinese 169 through her surprised question about the armour that night. Did Luo Li really design and make it all herself? (W997.750–999). Luo Li responds by crediting **Nuonuo's** immediate recognition of the broken part (`传导器`, W1000.125, confirms RL5). Strong evidence for what each woman sees in the other. No independent certification of sole manufacture.
+- W1004–1020. Professor Luo has just transferred Nuonuo to help manage the warehouse. Pink and stars behind the new prospect of help. Da Xiong thinks the help is for him. The women loom over him and a doubled `不要` stops him short (W1016.625, badge `WANGNUONUO`). His raised arm comes down. Take their refusal seriously when deciding whose machine they go on to work on.
+- W1022.125, 1023.125. The pink lock screen beside the tools changes from 23:57 to 23:58. Rabbit, heart, cross and **DON'T UNDERESTIMATE ME**. The smaller line appears to give 15 June, Wednesday, no secure year. Nuonuo asks about a metal both malleable and hard. A mechanical grip presents a strip. Luo Li says where she found the material, her father's basement lab, and how it looked to her, `看着像是废料` / like scrap (W1032.250–1033.417). She takes the piece. Hear how the refit is going faster than expected. These are found advantages. Composition, deliberate supply and the path of any single piece into a working system remain unobserved.
+- **W1041.708–1053.875.** Nuonuo reports the signal restored. Follow the voice change, the moving mouth of the goggled girl on the right and the return to the smiling girl on the left. It is **Luo Li** who says `谢谢你的新设计`, thanks for your new design, and continues `让我见识到了力与美两者可以兼顾的造型` (W1044.958, 1046.667–1048.333). JA241 loses specificity. Nuonuo laughs and counts the work as returning a favour (`就当还你个人情呗`, W1051.708). Wires and a board, hands at work, little beeps. This is collaboration.
+
+Reverse the credit in frozen §15. **Luo Li already wanted both strength and beauty at the mirror. Here she thanks someone else for showing her what the combination can look like.** The earlier rabbit suit and Nuonuo's contribution to a new design both matter. Assigning every component to either girl or the whole refit to Da Xiong's machine would miss the change.
+
+### RL8 · The distance across a table (E13)
+
+W1054–1075. Luo Li is astonished that someone this good should work in a warehouse. Nuonuo had started at reception. Begin with `有时候` / sometimes, N W1068.792–1069.292, before Chinese 189–190 (W1070.042). First impressions often take the place of the résumé and affect interview criteria. The explanation continues over the dissolve. The placement requires neither contempt for reception work nor a rule about every applicant.
+
+**Three voices on qualifications.** `p13job` W1072–1156.
+
+1. A small figure at the far end of a table projects a confident voice towards us. `我叫王诺诺` then `主修电子信息辅修工造设计` (N W1074.958, 1076.625). Major and minor. JA250 combines the subjects as specializations and renders the second 工業デザイン. Preserve the written Mandarin `工造`. Let her reach the end of her ambition too. To give people a better future (W1083.167). Now the camera reverses. We can see neither interviewer's eyes.
+2. `小姑娘长这么漂亮 / 不像搞理工科的呀` (W1084.833, 1086.458). The man reads a mismatch between a pretty face and a technical field. The woman remembers a vacancy. The table becomes a desk. A man explains the starting position as familiarization, then describes the face the laboratory shows to others (`门面`, W1102.208). Hear the echo and the neatly balanced `笑迎八方客 / 诚待四海宾` (W1103.708, 1105.625). Two ways of welcoming people, exactly the function whose priority troubles her. Unclear if it is the same man. Her verdict, after a sigh, is irony.
+3. `罗同教授` (W1118.250). At reception Nuonuo asks the visitor about his appointment. The paper is **already** in his hand when we see him from the front. Hear the rebuke to HR, his assessment of her excellence in both subjects and his disbelief about reception. Only then, looking up, `这是你的简历吧` (W1136.875–1144.833). He checks the document with her. Her confirmation, his offered hand and question about a transfer (W1151.208), her quick gasp and thanks make an alternative imaginable. No grades or transcript independently visible.
+
+**Two fathers.** W1156–1195. In his daughter's estimation he might be late to notice even if she dismantled the house. Nuonuo defends him. Correct Chinese 218 to `一年都见不着几次` (W1166.458). Luo Li rarely sees him. How about Nuonuo's father? Listen to the space the strings fill before Nuonuo quietly answers. We see *Luo Li's* eye over `我三岁那年他就不在了` (W1173.917). A natural inference of bereavement from “gone” at three, sharpened to death by JA282, supported by the breathless apology and envy even of occasional meetings. This is her understanding here. Paternal absence gives them a new intimacy after a great deal of mutual help already.
+
+Nuonuo briskly changes the subject, offers water, suggests going home and thinks the job will be finished tomorrow. Hear the slosh. Luo Li draws the bottle in, calls her `诺诺姐` and very softly asks to be taken out for a drink (`p13call` W1191–1199, restore `喝一杯` after Chinese 230). Dot eyes, a questioning sound over a little wobble, a giggle. Cut straight to the toast.
+
+### RL9 · Learning a line (E13)
+
+`p13call` W1200–1290. A clink, a beat, two exhalations. From outside the window we see the girl at the far side of the table with the dark drink. She objects to the cola. Nuonuo, with the foaming mug and a line about beer, reminds her she is under age. Luo Li protests through a mouthful about the complete experience of working life (`完整的上班族生活嘛`, W1219.375, repair Chinese 237). Nuonuo warns her about **low tolerance** (`酒量`, W1223.625) and what can happen if she drinks too much. JA297 shifts the emphasis towards behaviour.
+
+Luo Li wants a photograph together first. Both beam on the pink phone (W1233.208). Shutter. The liquid rise in the music and the band of shadow across Nuonuo's eyes anticipate the white frames over the wall (W1241.958). The mug flies up. At W1243.417 Luo Li's hands are wide around it, at .458 they close. She catches the beer. No evidence here that she drinks it.
+
+**Turning the window round.** Nuonuo reports that someone seems to be watching. Luo Li asks if it could be the same man again (W1246.042–1248.583). Foot on table, red squeeze bottle, an English vocal rising to the front of the mix. Her argument about passivity takes shape as red lines on the glass. Restore `欺人太甚` (W1255.208), `就像上次那样` (W1262.125), the quoted `“怼” 回去` (W1265) and, crucially, the singular target in `一起向他宣战` (W1272.292). She believes fighting back made him retreat. She cannot know everything that made him leave. The window through which we have looked in on them now has an angry rabbit face looking out.
+
+- N consecutive W1273.792–1274.458. Luo Li offers an open hand, Nuonuo reaches up. Fingers overlap W1273.833–1274, **daylight again** W1274.042–.292, fingers hook at .333 and close by .458. The single close-up gives the clasp two chances. It cannot tell us whether either woman hesitates. Nuonuo uses the table too (W1275.583).
+- W1278–1289. Hear four attacks on `死变态 滚开`. Luo Li demonstrates, Nuonuo breaks it in two, takes a breath and goes again much louder. Joined voices the fourth time. Compare JA314–316. N W1281.208, 1283 and 1286.625 carry the line over changing postures, arms across shoulders and the final forward lean. The hard breathing of the cornered girl in RL5 has become part of a lesson, one they can perform together. A comic descending sound as the high collar disappears behind the wall. Keep identification separate from what either understands.
+
+**Taking another person's part.** `p13night` W1293–1342. The duet disintegrates. A loose laugh with hiccup-like catches. Luo Li has hold of a wrist at W1299.375, an upper arm by W1303.708 and the waist by W1314.917. An accusing finger comes towards us in between. Nuonuo begins her imitation of Luo Tong with the question he asked **last**, about the résumé. Now she can build to a shout about the absurdity of the appointment (W1306.792–1314, restore the ending after Chinese 261). Look back to RL8. She has taken the part of the one who **did** see her. HR is nowhere in sight. At W1320.542 the other guard seems to take the qualifications for his colleague's. The top line (`没想到你还是双修优等生啊`) runs across Luo Li's discovery of the dangers of drink. In the warehouse the top line belongs to Nuonuo again and the lower one to Luo Li (W1325.417).
+
+One cry of `罗莉` breaks through. Low chord, soft steps, turn. At W1332.833 Nuonuo leans out towards her, tells her she must become a hero and gives her back the declaration of war. **`向那些对我们有成见的人宣战`** (W1335). Both friends were already at risk in the earlier conversation. The direct challenge has widened from one suspected watcher to people prejudiced against them. Restore `给他们好看` at W1337. A rush and an intake, glints in Luo Li's eyes, then a hum and a firmly separated `一定` through W1341.7. Extend frozen §19 past W1340.380. Her friend knows how to challenge someone now. We are about to find out how easily she can pick the wrong person.
+
+### RL10 · A call, an entrance and two songs (E13)
+
+**Who hears whom?** `p13night` W1342–1377, `p13ed` W1373–1475. A buzz. Nuonuo asks who is calling, tells them to speak (`喂 说话 哪位啊`, W1348.208). Footsteps and small clicks. Both look at the phone, still in Nuonuo's hand (W1350.708). No intelligible reply. At W1351.458 we are already looking at a guard. We hear the yawn before and under a distant resonant laugh, then a second laugh with the beat, then another version of the question about identity. The guards think another drunk has arrived. Keep the first laugh on the lobby side of the edit. Neither its sound nor its position identifies the caller.
+
+`看来已经没人记得我了` (W1362.542). The visitor sounds amused at being forgotten. His voice has a confined, ringing edge. As he speaks of reliving old dreams he stretches the word that is also his name (`狂欢`, W1364.875). A bend right over, a pointed glove. The command to stop breaks into laughter, one guard bending, the other joining in (W1369–1373). Mandarin `先生们 女士们` then `派对 开始` (W1374.500, 1377.750, compare English in JA344). The raised hand, brightening exterior, blast and glassy crash take us into the throne image (W1381.625). The man on the news has found a way to get a second hearing.
+
+**Two music credits, two different kinds of recurrence.**
+
+- N W1398.625–1399.208, Mandarin cast includes 罗莉 钱琛, 王诺诺 聂曦映, 罗同 赵铭洲, 狂欢 杨天翔, and the double role 幼年大雄/罗莉母亲 贺文潇. These credits are evidence for names and roles. Assign individual turns by the scene. W1454.875 and 1455.500 give 英雄罗莉 主旋律 *Candy Mountain*, vocal 國土佳音, lyric nikiie, composition and arrangement 睦月周平. Distinguish the credited theme singer from the actor credit.
+- RL4 W481–535 and RL9 W1251–1282. Similar high, bright English delivery with a very fast attack over a pulsing low accompaniment. A secret between two people in the first lyric overlay, an objection to a prescribed shape in the second. The second entry times its lift to a sneaker and condiment bottle. Now there actually is someone to take the proffered hand. **Likely theme placements** by credit, subject, bilingual overlays, ear and shared backing. No release master or cue sheet compared. No secure singing by either character.
+- AM as RL2 on the half difference of the stereo channels with a causal third-order Butterworth high pass at 500 Hz. Search W468–538 for five successive two-second windows from W1273. All peak at the same relative position **780.509 s earlier** (r .249, .348, .356, .272, .298 vs .129, .197, .225, .250, .148). Same positions on the unfiltered difference. Only the last two agree on the stereo mean with a 750 Hz high pass. Before W1273 the difference gives scattered peaks. Best evidence for common material beneath different lines, weak for a repeated entire recording. Periodic drums can generate competing matches.
+- N W1454.875 gives `片尾曲` *KONTINUUM*, SennaRin, lyric Benjamin, composition and arrangement 泽野弘之. High confidence on placement. The breath, broken opening phrases, thick pulse and much barer rapid vocal near W1405–1417 return from [QR12](TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md). The framed face by the window at W1398.625 also recurs in E11 W1395.708 and E14 W1397.625. Reading it as a souvenir newly taken in RL9 would require evidence beyond the likeness. The pointed hand, white flash, return of colour and much heavier sound near W1419–1421 turn the emptied height into a fall. By W1465 the chair is empty. The song rings away. Exclude the preview from about W1470.
+
+### RL11 · A call heard from both ends (E14)
+
+`p14recv` W34–99. Sharp strings, little electronic sounds. Nuonuo with a badge, in headphones, waving (N W35.458, 37.292, 39.750). The light from one desk lamp barely reaches the edges of a map with threads and photographs. The pink-haired boxer is there too (W48.417). Bear in mind what somebody has to do to have all these views of a woman going about her business.
+
+The high collar, phone, blurred glyphs (W59.708–63.625). Ringing, a rush of strings, the familiar demand that someone speak. Cut to a canopied bed with dolls. A throat catches as the other woman's question comes through (W69.625). Turntable, flower shape, mouth in shadow. Breathing so close and loud that the thin, transmitted voices are almost lost. The panting outlasts both verdicts. Title, `即兴反击` / #14 IMPROMPTU COUNTERATTACK (W84.333). The score has done very little to make this look like a family home.
+
+`p14open` W182–235. **Correct both location and speaker in frozen E14 §3 A–B.**
+
+- We are back with the two women in storage. The bar declaration was Luo Li's. It is **here** that Nuonuo asks her to become a hero and extends the challenge to everyone prejudiced against them (N W185.583, 197, 199.583, 203.542). This time we hear her polite first greeting (`喂 您好`, W210.917) before the drawn-out `喂 说话 哪位啊`. Space between the two calls. Approaching steps, a rustle, then Luo Li leans in. Her mouth moves on `该不会是那个` (N W218.292–.875). Is it that…? Tinny inhalations and exhalations fill the pause almost on their own now. On the blue phone with the little orange charm, `未知号码`. The visible counter advances from 00:02 to 00:05 (W218.917–222.542). It is already well over two seconds since the first greeting. Do not use the counter to time this exchange.
+- **Luo Li speaks both reactions.** Hear the catch on `恶心` and the quieter, faster `的确够变态的`. Her mouth opens, shuts and opens again. Nuonuo's stays set (N W223.833, 224.250, 224.958, 225.500). JA7 tags both ロリ. In Nuonuo's hand the phone stays put while Luo Li raises a finger. Consecutive W226.250–.750. The finger enters from below, overlaps the red control W226.333, is clear by .583. The call icons fade to a portrait with teal hair and clover markings, a strong Lucky Cyan likeness. W226.750 exterior. W227.708 fire. The portrait suggests an affinity, like the emblem on Nuonuo’s shirt. It cannot identify the caller.
+- DB Dubtitles B34.16–48.17, 178.47–196.53. The English question becomes a demand for an answer and the second reaction an instruction to hang up. Neither change carries into Mandarin. The explosion comes perilously close to the end of the call in the edit. We know from RL10 that another man is in the building.
+
+**AM, method as RL2.** Search E14 W182–234. E13 W1322–26, 1332.3–34, 1334.5–38, 1342.2–46 and 1346.85–49 peak at W184.417, 194.801, 197.001, 204.617 and 213.058 (.812, .971, .964, .936, .997 against .156, .096, .080, .099, .106). The blast window W1378.5–81 peaks at W226.426 (.710 vs .133). Material returns in a different arrangement. Within E14, search W205–234. W65–67.1 peaks at W213.056 (.529 vs .076). Three adjoining queries W71.1–76.5 give weak, scattered matches outside the breath passage. Strong support for the same call. No claim of the same continuous recording under both views.
+
+### RL12 · When a guard wants to be heard (E14)
+
+`p14open` W228–271, `p14lab` W267–347. Two jolts. An alarm ringing insistently. The fallen rings, the staircase still illuminated (N W237.542, compare RL7). The next voices are particularly easy to lose.
+
+1. The guards have something to say of their own. `让你看不起我`. Take that for looking down on me. `当个保安还卡学历`, even security work has an education barrier (W241.542, 243.250). Hear the grievances under the hard, laughing English calls and sung syllables. The second runs below `来吧 来吧` as one baton swings back and the other man kicks the wall. At W244.542 sparks on the left. Compare the joke the two made out of Nuonuo's grievance at the door. The English adaptation gives centre stage to the intruder urging on the damage (DB B209.67–214.34). JA26–27 also lose the class complaint. We cannot tell whether the men have always felt this way.
+2. The researcher who comes to the door calls for a stop (`快住手`, W260.375). Hear the change while we are still looking at his face. A sudden grinning intake, a burst of laughter over that sung rhythm. Inside, the same man steps out with fists up. The guards follow the DJ into view. Two others watch (W264.375, 266.500, 274.125). The bearded one stops after `你是` and then calls him `英雄狂欢` (W279). Remembered after all. Hear the answer stretch out and echo above the cut to a very different building.
+3. Yan Mo also speaks before we see him. Restore the apology to `岩总` (W290.417). The escort identifies Treeman Group's `尚总` and, with a hesitation, FOMO's `扎总` (W296.792–301.208, JA40–45, DB B255.8–268.94 Rock, Shand, Zac). Let the footsteps go on. The man in shorts has time to take in the man in a suit. His smiling solicitude about elders' bedtimes, the low chuckle and adjustment of lapels, the return stroke `只有小孩子才会活在过去` (W319.917). Only children live in the past. Zac's brief laugh and breath before agreeing buy him room for the question that matters. How much closer is Yan Mo to his vision since leaving FOMO? (W326.667–330.500). The question stays unanswered. Yan Mo would sooner talk about the news he has seen.
+4. What news? `英雄狂欢彻底跟你们解除了合作关系` (W339.375). Yan Mo puts the hero first. Zac calls him the product of an era, first hero born on the platform (`诞生`, W344.875). After the cutaway he speaks of FOMO ending cooperation with him (W393.542–395.875). Two ways of making the break legible, no documents for its terms or proof of who initiated it. The dub loses the explicit reference to Yan Mo leaving (DB B294.96–300) and calls the hero the first product (B312.60).
+
+### RL13 · Shindig's two audiences (E14)
+
+`p14lab` W347–357, `c141` W348–423. The cut takes Zac at his word before we can ask what became of everyone who liked this DJ.
+
+| W | Image and address | Sound |
+|---|---|---|
+| 348–353 | Skewed video window, controls at the foot. Blond man with goggles. Chinese and English comments slide by. One describes a faster heartbeat (N W351.458). | From bare footfalls through a rushing sound to a pounding beat. Zac's voice continues across the screen. A DJ has attracted followers with a wild rhythm. |
+| 354–360 | Right hand at headphones, left arm up. `SHINDIG` on the stage and `SHINDIG：狂欢` above it. Audience hands echo his sign, the index and little finger raised (W354.083, 356.375, 359.917). | A yell and rising cheers under the fastest-X claim. **Zac** says the record still stands (JA59–60, DB B322.2, N W360.375). There is no stopwatch here. |
+| 360–368 | Tiled sphere against streaming lines (W360.708). A hand to the ear again. Black field with light, back to us, hand high against glass, now the right (W362.667, 364.125). **Between those two, N W363.375**. The raised hand against a title card, `NO. 01`, `HERO SHINDIG`, `TOP-HERO`, `史上最快登顶 英雄狂欢`. The graphic affirms the record in Chinese and English. It gives no elapsed time. He reaches out almost into our space (W368.083). | The last words of the record claim reach the helmet. A great rolling cry, a very short break then `跟上我的节奏` and `狂欢嗨起来` in great bursts of voice. Name into imperative again. |
+| 369–381 | Red light. Workers already moving. DJ arms wide. Grinning researcher with the curls, the bearded one from RL12 and a third with tools raised or driven down into equipment. A crack opens across our view (W372.583, 378.917, 379.625, 380.458). | Hammering bass, wordless sing-song and smashes. `有我在的地方就有派对`. Restore `尽情释放吧 / 砸烂烦恼 / 摧毁悲伤` (W375.958, 377.250, 378.917). Let go, smash your worries, destroy your sorrow. The last syllable stretches across the crashing. |
+| 381–388 | Shindig wants to heat the equipment (`加加温`, W383.917). On the three little tanks all needles point left (W384.625), approach vertical at **different angles** (W385.542), all point right (W386.875). Picture on the monitor breaking up. W387.292 red lab, .333 back overhead on blue carpet. | A sudden dip into a slower, hollow voice then a pitch climb, alarm and almost complete loss of the dense background. AM below. We can hear steps again. |
+
+**Two interpretations can travel together.** On the page we read a fan's description of a bodily effect. In the laboratory a command to let go sounds like the help the fan might have wanted. The destruction gives it a quite different force. The men's injuries to dignity in RL12 may give them reasons to want to break something. Nothing in the lab scene shows them being allowed to set the limits. Neither hand signs nor the timing of the cuts proves how closely the participants move together, precisely how Shindig affects matter or whether there was compulsion at that earlier concert.
+
+**AM.** 48 kHz WEB stereo, root mean square over both channels in successive 250 ms windows from W356, dBFS rounded, full band and below about 95 Hz (causal fourth-order Butterworth). At W384 −11/−15, W386 −22/−34, W387.25 −28/−41, W387.50 −34/−42, W388.25 −20/−38. The voice returns to the foreground without the earlier bass. This measures the mix. It cannot identify a separate effects channel or a diegetic off switch.
+
+**Who gets to call an end?** W388–424. Zac likens the split to turning a page and qualifies it with `也算是`. It might count as FOMO completing its first phase. Yan Mo's low, precisely divided response on uncontrolled growth includes a **positive prescription** (`还是需要严格的管理和控制`, W404.125, restore before Chinese 62). Zac takes a moment after `但那样`. The objection is that objectivity and justice would be impossible and the original hope that anyone could become a hero would suffer (W406.417, 410.167). Yan Mo grants opportunity and asks about the consequences of scandals for the very word hero (W414.625–420.875). The strained little breath in the pause, the change in Zac's mouth between W420.875, 422.542 and 424.458. No spoken rebuttal. Preserve the disagreement with DB B366.82–390, which supplies handpicking, boredom and etiquette. Each man's argument in Mandarin has something the other ought to value.
+
+### RL14 · Three tanks and a door (E14)
+
+**Inside the meeting.** `c141` W425–459, `c142` W455–482. The debate in RL13 took place on the way in. Door, rumble, nine occupied seats, two empty and Luo Tong standing in the opening of the table (N W431.917). Long approach with only footsteps and room sound to cover it. At one end the man with swept-back pale hair and spectacles smiles over his clasped hands beside the hard profile in red (W434.917). Zac waves, pink in the face. Hear how brightly he volunteers a trip to the toilet as his excuse.
+
+The central official in white (mouth W444.750, 447.125, 450.625, JA82 Commission executive, DB B408.62 `KING` as a **dub label only**) discloses the reason for the late summons.
+
+- The research project `第零号`, from last year. A breakthrough. Restore the line that the project has been conducted in secret, W447.125, between Chinese 73 and 74. A light, even voice with long spaces between clauses. Luo Tong is introduced as `博士` (W456.375, compare `教授` in RL8).
+- A chirp and an answering run of high notes as he offers one palm to a floating diagram (W458.792). He links the extraction and discovery of a substance with the destructive incident at the District 70 welfare home (W459.958, 463.417). Hear the break, **`恐惧`** (W465.208), another break. Just Fear here. JA87 gives `恐怖粒子`, DB B431.47 Fear. Keep this distinction through any comparison with E10. He reports storage and a year of study (W468.875).
+- White points against blue give place to black clouds in cylinders as an impact interrupts. The man who orders the doors locked and warns against a sample escaping at W476.458–479.958 has a ponytail and dark chin tuft. This is the **lab supervisor**. He asks whether the Commission has been notified. Luo Tong is still at the meeting as far as we know.
+
+**What the DJ has found.** The beat starts up again over the warning. A guard and the man with curls use red cylinders like battering rams (W481.083, 482.208, 485.875). The DJ's platform comes into focus behind them. Hear him punch out `设备加热已完成` as if he were the machine (W485.875), drop low to propose fireworks, end high. The numbered bank from RL13 vents with a hiss (W493.375). `给我 / 通通 / 燥起来`. One point and fire behind the crowd (W496.583), another and fire across the floor (W498.333–.750), both hands up, two index fingers, white flash (W501.917–502.583). The last yell crosses black to the three men behind the wall. N W503.792 black with caption, .833 blue room, W504.542 no fire at right, .583 fire. Do not make every angle a new explosion or every gesture a separate switch. The low, nearly whispered `原来藏在这儿呢` emerges with his helmet from the smoke (W513.458). **We have heard him find something before we hear Nuonuo say he has come for her.**
+
+**What she has learned.** W516–558, compare JA100–111. The pulsing music follows us to the shelves. Nuonuo gasps and runs. N consecutive W518.958–519.625. Her left index overlaps the lit panel at W519.250–.458, hand away by .500. She passes through. Luo Li calls out as the gap narrows (W522.542). Still visible W523.083, gone W523.125. Likely Nuonuo operates the door. How it closes and whether she knows Luo Li cannot get out are separate questions.
+
+- W525.750–527.833. `喂 诺诺姐 / 你要干吗 / 开门 / 开门啊`. Hear the change of side in the **same** voice on that last demand. The knocking and the shout seem to come through a great thickness.
+- W528.667–535.292. Nuonuo answers in a much lower register, certain it is that pervert, he has come for her. Then the words that give her enough confidence to act, `就像你教我的`. As you taught me. Restore before Chinese 93. The voice climbs through three projected acts. Face him, expose him, beat him. The last (`战胜他`) sounds muffled over Luo Li's face.
+- W536.958–546.958. Loud objection about danger and drink, another muffled demand to open up. Nuonuo denies drinking too much, hiccups, declares herself perfectly calm. She will not let the people around her be threatened as she has been (`我不能让身边的人跟我一样受到威胁`, W543.792). The catch in the voice invites laughter. The tightening face as she turns makes that harder to sustain.
+- W548.125–557.958. Keypad, white card over it, buzzer and `可恶`. Her temporary intern card will not even get Luo Li out of the warehouse (W552.750). She looks round. Two lit displays, ears rising between them. We see a way out before we see anyone take it.
+
+### RL15 · What it takes to make a man laugh (E14)
+
+`c143` W558–637. The DJ speaks in couplets. All that searching and now it's his for the taking. We look over the heads of two guards, past his hand to the dark clouds in glass. He has called this the final target for the trip (N W561.542, 563.708, 567.583–571.125). He does not say who sent him or name Fear. He still has a question about what's inside.
+
+1. **Holding the line.** The supervisor spreads both arms against the tanks. If what's in there gets out, the people here, *including you*, are done for (`这里的人 / 包括你都会完蛋`, W578.250, 578.875). His warning competes with an exaggerated wavering vowel from Shindig. White glove on the shirt at W579.542. Yank, rising fingers, hand under the jaw (W580, 584.708, 586). Strangled demand for release, a chuckle and then the better idea. `就让你 / 亲手为我打开它`. Have you open it for me yourself (W596.208–598.750). The order ends almost in a whisper. Hear the cough underneath. JA122 makes this a threat, DB B564.77 retains the demand.
+2. **Refusing.** Fingers clenched on Shindig's arm, blue bars, a fluttering electric sound. `做梦`, in your dreams, then the more explicit refusal to obey (W600.208, 601.958). The supervisor still wants out. A voice breaking on the first person. Even if he knew he wouldn't tell. Compare DB B573.28–576.66, which gives him another reason, the listener wouldn't understand.
+3. **Still refusing.** A giggle intrudes around W608. Grin, bulging veins, `就不告诉你`, twice and getting louder. A hand comes away from the arm. The bars fluctuate and fill (W609.583, 611.833, 613.125). Red eyes now clearly visible, `你杀了我呀` (W614.458). Go on, kill me. The very edges of his face split into colours (W616.625). Strident laughter over laughter. Shindig likes how this is going. More, twice, `再开心一点 再开心一点`.
+4. **Interruption.** Two captions share the frame (W621.833). Over the invitation to more happiness comes a sharp `放开他`. Let him go. The supervisor's arms drop. The music recedes. Nuonuo comes through the red opening between slumped men. She says she knows who he is and tells him to come after her (W624.083–627.958). A breath and a long open vowel. His answer is to ask her who she is (W630.875). **Then** the release. Consecutive N W631.625–.792, fingers at his neck through .667, glove empty at .708. No tank has been opened at the supervisor's hand.
+
+He had to laugh. He could still say no. Whether the laughter gives Shindig all he wants depends on which of his words we believe. The next order gets a much more useful response.
+
+### RL16 · Taking a name in vain (E14)
+
+`c143` W632–672 into `c144` W668–702. Listen to the room change under Nuonuo's approach. Shindig turns her threat into a question about his fame. Has meeting him made her nervous? (`见到我反而有些紧张了`, N W639.583). With the lighter beat back, every footfall is a potential punchline.
+
+- **What she wants to see.** Nuonuo lunges with two hands out. He swerves, they exchange sides (W644.625–645.583 at twelfth seconds). Possible brush. The second reach gives us purchase on the helmet (N W648.833 apart, .875 overlap, .917 grip, W649.750 `放手` at top). Restore the phone charge between Chinese 129 and 130, `天天跟踪我 / 电话骚扰我` (W650.708, 652.458). Following me daily. Harassing me by phone. Blue lines radiate past her as she tries to find out what sort of face he has.
+- **Who answers.** `你在说什么呀` at W656.708, what are you talking about? A shout for help and in comes the very man the DJ held by the throat, red eyes and two arms round her waist (W658.792–661.875). Hear Nuonuo switch to the plural, `我们女生不是好欺负的` (W665.792). We girls are no pushovers. **The separation plays twice.** W667.375 grip, .417 free hands, .625 still apart, .667 cut, together from overhead through .875, .917 apart. Better evidence for an overlap in the edit than for another successful lunge.
+- **What she can see without removing the helmet.** Does being pretty and kind necessarily make her an ornament (`花瓶`, W668.458)? `收起你们歧视的目光` (W673.958). Put those discriminatory looks away. The plural on the other side of the argument too. Even with that light globe on his head she can make out the leering in his eyes, she says (W677.375). By W678.333 the man holding her is smiling and voicing `灯球` as a separate top caption while she is still talking. Hear a second admiring echo (`闪耀的灯球`, W680.375), now over the DJ's glove at his ear. Less sure whose voice. DB B645.73–650.32 loses the echo. JA147 keeps it.
+- **What he hears.** Shindig's joking diagnosis is that she has already gone completely mad without his having to activate his ability (W683.917–685.125). No independent assay of its absence. Nuonuo gives him the two syllables `灯球` again. Ringing clang. A demand for clarity. Hear her repeat `谁疯了` with a vault in pitch and volume. A suspended beat, a catch of breath, then `要疯也是你把我逼疯的` (W694.833). If I'm mad you drove me to it. Music breaks off. His low, drawn out threat swells to a bellow over the right to give him a nickname (`谁允许你给我起绰号了`, W698.292–699.667).
+
+He could be pretending not to recognize her. He has already found a target unrelated to the woman in front of him. The scene gives us good reasons to doubt her attribution and excellent reasons to believe him dangerous. His own name makes a fine invitation for other people to lose control. The one someone else supplies him is an intolerable act of familiarity.
+
+### RL17 · Two fists and a reply (E14)
+
+`c144` W701–724. The differences between these two impacts matter more than the force assigned to either.
+
+| N W | Action in display order | 1× AO |
+|---|---|---|
+| 701.500, 702.083–703.625 consecutive | Shindig draws back his right arm. Against black speed lines his fist enters from the right (.125), bright bars on his arm. It seems to hang by Nuonuo's hair. She is still looking straight ahead at W703.250. Head to the left and eyes shut at .292. A streak from the right at .417, white across her face at .458. Fingers spread by .625. | Rush under the shout. Brief gasp. Very heavy impact. Neither that sound nor DB B672.30 [thwacks] specifies what hit what. |
+| 704.125, .167, .500–.875 | Glove open, Nuonuo still held. Cut overhead. View sweeps to fire at the far right. | Second blast, lingering rumble and falling debris. |
+| 707.250–709.917 | White and pink suit running from the smoke. Right fist drawn back behind the ears. | A very high answering yell. `给你起绰号怎么了` (W708.792). So what if we gave you a nickname? JA156 repeats the insult. DB B677.22 makes it a question about what made him angry. |
+| 709.917–710.417 | Paired square ports dark, bright at .958, dark again at W710.042, flare again, long jets from W710.208. Blue radial streaks replace the room. | Short mechanical attacks and a bright ripping sound. |
+| 711.208–711.792 consecutive | Globe fills screen. Starburst W711.500. Armoured knuckles against tiles W711.542, cracks spread, a hole under the fist by .708. Wide at .750 with fragments and a body already flying backwards. | Shout, glassy smash, low grunt, another crash against which we hear Nuonuo's voice very clearly. |
+
+Nuonuo is on the floor, free. She names Luo Li (W713.333), asks when she got the suit on and supplies the missing qualification after Chinese 145. `装备还没调试完呢` (W718.500). They haven't finished tuning the equipment. The rising music, a salute, an electronic wink and a little mew. See both faces at once at W721.667. By W722.417 almost all that remains of the luminous zigzag mouth is the shape of the real smile. We see through the visor as Luo Li calls this the perfect chance for a field test. We never saw her get out or get dressed. We cannot count the earlier flash as an equally well attested hit on Nuonuo or block by Luo Li.
+
+### RL18 · The busy signal (E14)
+
+`c144` W724–770, `c145` W766–778. Running feet over the music of the field test take the news straight into the meeting.
+
+1. The man at the door is breathless, barely able to link the attack on Glimmer Lab to the multiple explosions (W728.583, 731.958). Luo Tong wants to know who and what about Lab Zero (`那零号实验室`, W737.667). The reply runs right across his last syllables. Their people are on the way. There's still little information. The official in white cuts in very evenly. Recover `事态紧急` (W742.417) before the request to those present to send heroes (W744.708).
+2. `偏偏这个时候出问题`, of all times for something to go wrong. The line sounds like a continuation by the official (JA166–168, DB B710.96–716.38). It runs over **Shang De** receiving a lit phone from a hand just inside the frame (W747.917), then both him and **Micky**, with the latter lifting his own phone as the tempo picks up (W748.583–750.917). Neither man's lips establish that reaction as his. No evidence in this shot for whom either calls.
+3. **Zac** stands, raises an open hand and asks for permission to post on FOMO (W753.667). A brusque `省省吧` from beside him as he finishes the brand name. **Yan Mo**, phone already at his ear, wants less disorder, offers to contact Ghostblade and have him go over (`我联系默杀 / 让他跑一趟`, restore the second clause W760.167). Hearing a man in a position to intervene dismiss disclosure is valuable evidence. It falls short of a formal Commission ban or the fate of the post.
+4. The pause after the offer gives Zac a second chance. A buzzy pulse, a click. Restore the break after his light `看来`. `严格的管理还是做不到完美的控制` (W767.917, 769.458–771.625). Strict management still falls short of perfect control. Word for word back to the terms Yan Mo coupled in RL13, now driven apart. DB B736.57–742.53 loses that particular return.
+5. Music ebbs, a little tone and a very low, breathy voice stretched out over several seconds. Yan Mo's question is **why** Ghostblade would be talking to anyone else (`他为什么会跟其他人通话`, W773.917–776.125). His mouth looks shut as he looks down. Allow for inner speech. JA172–175 and DB B732.9 name a busy tone. The WEB phone at W774.958 and W776.875 shows `默杀`, `呼叫中…`, calling. It doesn't tell us who else might be on the line. Keep Nuonuo's earlier encounter and any later identification distinct.
+
+An emergency changes the price of the silence we heard at the start. It also lets the younger man come up with his retort. The problem of having people at one's disposal runs through both rooms.
+
+### RL19 · One success won't do (E14)
+
+`c145` W778–865. His mouth thrown wide, red eyes, the supervisor charges. A guard lifts both arms (N W778.625–780.250). The sounds of elation are very close to screams. No fresh verbal instructions.
+
+- **First pass.** Luo Li turns the supervisor aside and stops a baton on her left forearm (W783.500, 785.625–.667, first sparks at .667, W787.792). A bright ringing attack, a catch of breath, jets and two quick blows. From overhead a pink boot between two more men, the one on our left falling away as she swings round to the other (W791–792 at eighth seconds). A man raises a box with wires attached. The box fills the frame. After a crash and a little gap white fingers appear through the black. The suit bursts through, arms out wide, trailing wires (W792.958, 794.917, 796.708, 797.625).
+- **The limit.** Four crowd in, two low on the floor (W799.917, 801.625). Pink strokes where the girl was. A fast sequence of fists and boots with sharply separated thuds and cries (W802.333–806.958). The music thins to a pulse under her landing, a little rattle, panting and a horrible chuckle. **Six** gather again (W808.458–813.250, especially W811.333, two in caps, four in pale coats including the supervisor). Heads come up at different times, several eyes clearly red. Charging again at W816.208. Pink light behind her shoulders.
+- **Insert.** W817.958 blue floor, W818 logo (`脉动小剧场` by W818.875). Carriage, drink, brief concert vocal and bottle pitch. W834.917 black. Lab again W834.958. AM as RL6, .75 s at W817.375 and 834.875 peak at B786.376 and 786.91775 (.799 and .871 vs .260 and .286). Subtract 30.999 s before, 47.95725 s after. Do not read the 16.958 s interruption as more time to prepare for the attack.
+- **Second pass.** A rush. Two pink trails curve round the lab (W835.458, 837.750). Again the ports, a high sliding sound, the punch comes straight at us. The fist fills the frame to black (W844.167–.375). Group from behind at .417, flare W845.083, expanding ring at .125, bodies separating by .417. A deep impact with a high tearing edge, then a series of smaller hits as bodies come down near the crouching DJ (W846.333–847.792). The edit supports a cause. It **withholds** the point of contact we were given in RL17. Keep the exact path of the force open.
+
+The world seems to right itself for a moment with the return of the tune and a pair of little breath sounds. One side of the sphere is caved in (W850.583). A rolling flutter of the lips before `小妹妹`, little sister. Shindig first remarks how expensive the suit is, then what a waste for her to wear it (W856.875, 858.917, 860.875). Distinguish JA187 on power. Helmet at head height W863.167, face emerging below at .208, blond hair clear at .333. A grunt then the voice much clearer, `扒下来给我` (W864.792). Strip it off and give it to me.
+
+### RL20 · Following a beat (E14)
+
+`c146` W861–966. We can test Zac's story in a limited way. The DJ who could get people to follow him on a screen now has one prospective follower within arm's length.
+
+**Terms.** Why the suit? A new image and a chance at the top again (W866.542). Nuonuo points, now she's had a good look at him (`原来长这样 / 老娘可认清你了`, W869.875–871.250). She sounds almost drowsy until she raises her arm and calls on Luo Li to teach him a lesson (W873.917). What it costs to harass **us**. `我们` again. It carries over the angry pink eyes of the suit. An answer to the question of his appearance has hardly tested her explanation of his presence.
+
+Shindig offers Luo Li the honour of making a battle suit for the former number one (W880.833–883.250, compare DB B832.25, donation). She's already walking towards him. A sharp sliding sound, one real eye looking out through pink light, measured clunks of boots (W887.083). He won't force her, he says. He has a way to make her go mad for him **willingly** (`心甘情愿`, W893.958). Listen to him articulate it, syllable by syllable.
+
+| N W | Manipulation and reply | AO |
+|---|---|---|
+| 896.458–.583, 897.042–.083 | Finger on the tab on the back of his glove. It jumps to the other end of its slot with a yellow mark. Split picture of two banks of coloured bars. | Sharp click against the last words. Big low surge, crackle, high ringing edge. |
+| 900.375, 901.375–902.375 at eighth seconds, 902.917–906 | Girl still approaching, inset of a speaker cone pulsing in and out of focus. He reaches forward, spreads both arms, raises them high, points. | Restore `听这节奏多可爱` before Chinese 176. Listen to that lovely rhythm. The shout to join him swells and breaks up in a submerged, bubbling sound. |
+| 906.875–908.333 sampled every third frame, 908.417–910.875 | One pink boot, the other comes alongside. He holds the point. She stands facing him. | Two hard steps against laughter. The last laugh stretches and dies away. Her low, level `你在干吗` reaches us while he is still making a sound. |
+| 913.250–915 | Stricken face, mouth slack. He wants to know why she isn't responding. | A snap, an absurdly springy sound and a high questioning vowel. Most of the accompaniment has gone. The change in his voice is huge. It takes very little volume for her to get through. |
+| 916.667–922.125 | She stands there. He claps up high, pumps both fists, turns his back with arms up, turns again and leans in. | A squeak, then he supplies the beat himself. Restore `嗨起来 / 燥起来` before `随着我来摇摆` and `跟上我的节拍 / 举起你的手 一起嗨` after it. Hear the emphatic rhyming finals over little wet pops, the acceleration as he turns. Compare JA203–205, DB B867.99–873.12, different words. |
+
+**She raises a hand.** W922.125 down, .167 across his face, .333 palm at his cheek, .792 red lines there. A sharp crack in his prolonged last vowel. He tries again. W924.375 approaching palm, .417 and .458 yellow star on black, .500 head wrenched the other way. `嗨你个头嗨`. She throws the word back. He can still get `一起` out (W925.625). From behind him we see her arm switch sides with flashes at W927, 928 and 928.792 as his head rocks. The voice picks out exactly that movement (`摇头晃脑`, W927.708) and demands to know what sort of hero he is. The reference to his former rank at W929.458 sharpens the rebuke. Listen for the extra cracks over the next picture.
+
+**Loss of face.** The supervisor pushes himself up while Luo Li argues that Shindig has disgraced heroes (`真是把英雄的脸都丢尽了`, W930.667). A voice low down in the mix asks what happened to him (`我刚才怎么了`, W933.458, supervisor likely by picture and JA209, no clear lip view). DB B884.51 volunteers loss of bodily control. Leave the extent and cause of recovery open. When we see Shindig again he has a brilliant red hand mark. From W934.708 to W935.417 an open glove advances. Cut with a gap still visible. He raises his own hands and rattles out his demand to wait. Breath between pleas. `停 别打了` (W939.042). No exact count of blows, no proof that this last one lands.
+
+**What each thinks has happened.** Luo Li asks why he attacked the lab and kept harassing Nuonuo (W941.583, 944.375, repair Chinese 190 to `为什么要一直骚扰诺诺姐`). Recover his shouted `刚才是她先骚扰我的` (W946.750). She started it **just now**. The time limit changes what that answer can undo. His puzzled questions about why his ability failed sound quite different. Mouth set, quieter voice, an inward turn as music returns (W948.833–956.125, compare JA214–215 internal voice). His Trust is much reduced but still substantial, by his own estimate. Cyan signs appear, change and settle on a curved surface (W951.458, 952.792, 953.708, 955.625). Part of the string goes out of view. No complete numerical reading. Take Luo Li's accusation of quibbling and demand for an apology (W957.625–959.667) as a reply to the spoken protest. She needn't know what he thinks about Trust.
+
+**AM as RL13.** W897.25 −9/−11, W906 −10/−14, W907 −26/−29, W910.25 −17/−33, W911.25 −35/−39, W914.50 −17/−44, W916 −18/−43. A drop in bass, then speech and effects very exposed. Short impacts still have weight. Local peaks of full-band stereo RMS over 5 ms bins from W895 at W922.215 and W924.470, −7 and −8 dBFS. About 48 and 53 ms after the first indicated impact pictures, respectively. To test the offscreen continuation, high-pass the 48 kHz mono mean at 2.3 kHz (causal Butterworth 4), normalise by both norms and slide 85 ms from W933.595 through W918–938. Strongest other match, excluding ±250 ms, W928.008 (r .620), next W930.963 (.480). An attack recurs over the supervisor. No need to imagine a new point of contact at every noise.
+
+**Decision.** His exertion and his failure to recruit her are exceptionally clear. The beat leaving the mix doesn't tell us what reaches her ears. Her walk precedes his switch. Her refusal makes the equipment an attractive explanation, especially given what Luo Tong will say. We have no trial on the same person without it. Even the laughing man kept saying no.
+
+### RL21 · Two uses for the music (E14)
+
+`c147` W962–1046. Click, rattle, electrical shriek. A likeness to W896, no clear second operation of the tab. Sweat on Luo Li’s face, small intake of breath against a low, drawn-out `小姑娘`. He tells her she’s gone too far. This time he’s backing off, fists up, a bank of changing colours on each forearm. Stones lift around him.
+
+- **He distinguishes effects.** `虽然狂欢的能力对你不起作用 / 但是对我而言 / 它仍是强化的兴奋剂` (W971.750, 972.625, 975.458). Even if the ability has no effect on you, for me it’s still a stimulant that makes me stronger. The end comes out in a huge rough roar. N W975.250–976.708. Arms crossed, chest high, body doubles over, jacket turquoise at W976.125, orange at .167, dust, a much broader figure. Red eyes at W979.625. The colour cue and the sound give his explanation force. They can’t measure the gain.
+- **She can be moved.** N W981.750–.875. Hand closes around her wrist, white streak, cut inside the helmet. Eyes shut by W982.125. Rotation with her feet high (W983.292, .417), clear separation (.625), splayed in a crater (W987.167). The laugh and heavy pounding resume. His fist against her crossed arms (W989.083). Red text across her face (W990.667, see RL22). Two pink flares, escape from the wall and a return under power (W992.958, 993.958, 994.458, 996.208–998.250). A sharp rushing sound, a strong beat and a bright guitar line. He can catch her again, this time right across the visor (W999.542–.708). Apart by W1000.542.
+- **What the face can hide.** Jets again at W1008, sliding low at W1009.792. By W1010.917 he’s in the broken floor. At W1012.667–1013.500 her glowing pink mouth curves up at each end as she swings. He’s behind her at W1013.917. A great sweep of his arm, then she’s flying among shards. At W1018.458 we can see her open mouth and staring eye through the display. Compare the two readings of that face in RL23.
+- **She can hurt him too.** W1025.292–1029.917. Inverted fall, recovery, arm across his reddened cheek, a red streak from his mouth at W1027.417. Then he grins. Jets carry her up again at W1033.583. He can reach her in the air (W1037.292). The crashes keep coming. At W1043.583 we see an expanding cloud from down where Nuonuo is kneeling. Heavily accented blows and high, brittle clatter give way to little breaths.
+
+This is a poor setting for a clean test of insulation. If we take Shindig at his word, the same ability which failed to make her dance may be helping him throw her across the room.
+
+### RL22 · The two displays (E14)
+
+`c147` W1043–1076. Nuonuo rubs an eye (W1048.333). A sudden high `对了` (W1049.917). She knows what to do. Her finger moves with great assurance.
+
+| N W | What can be read or seen |
+|---|---|
+| 1050.958, 1052.125, 1052.875, 1053.958–1054.208 | `BODY METAL HARDNESS` over small print, a tap in the middle of concentric rings, a line drawing of the suit with its distinctive ears, then the figure down to its legs. Finger travels left. |
+| 1054.208, .250, .292, .333, .458, .875 | The diagram gives way first in part and then in full to `Weapons System`. `WEAPON 1 Missile` has `EMPTY` across it, `UNEQUIPPED` and `Amount N/A`. The card below is blue and also numbered 1. |
+| 1055–1055.792 | `WEAPON 1 Baseball bat`. `Damage Level` with two small icons and `X 2`, `EQUIPPED`, `Amount 1`. Finger moves from the right across the bat, bright flash. Compare `WEAPON NEW`, `UNEQUIPPED` and `+ ADD` below. She selects an existing weapon. |
+| 1055.833–1056.250, 1056.458, 1058.667 | A panel takes shape over the cards, percent sign by W1055.875. `LOADING`. 28 partly covered at W1056.208, 29% in full at .250, 31%, 58%. |
+| 1059.125–1068.458 | Back in the fight. He keeps coming, closing on her with one fist lit up. |
+| 1068.875, 1069.292 | Sweat, wide eye. `WARNING / DEATH HAZARD` on **Luo Li’s visor**, boxed `267 M` then `220 M` (read in horizontal reversal, compare boxed `300 M` at W982 and blurred warning at W990.667). What M measures is unclear. |
+| 1069.708–1071.875 | **Nuonuo’s phone**. 95%, then 96 at W1069.875, 97 at W1070.208, 98 at .500, 99 at .833, 100 at W1071.375. Image breaks up. `PROGRAM SUCCESS` fully formed W1071.667–.833. Cut to corridor at .875. |
+| 1072.208, 1073.125, 1074.542, 1075.750 | Pink jets down a dark passage. The same pattern of pale spots in dark cells and the fins at the handle as in the diagram. |
+
+**AO and AM.** Quick high strings and electronic notes. The laugh cuts through. Panting, an intake of breath, then the mix clears for a little ticking, rattling sound and a bright chime. Music and a rushing roar come flooding back. Compare local peaks above 3 kHz at W1069.925, 1070.145, .300, .420, .650, .920, 1071.205 and .315 (fourth-order causal Butterworth, stereo RMS over 5 ms bins from W1046, prominence ≥12 dB and separation ≥80 ms). Several within a single percentage point. Treat the ticking as part of the suspense. No one-to-one clock, launch site, exact simultaneity across cuts, new inventory item or literal damage multiplier established.
+
+### RL23 · Who says it worked? (E14)
+
+`c148` W1072–1122. The brilliant line through the darkness, the rolling and clicking sounds as the bat changes direction and the way the music opens up make a grand entrance for something Nuonuo thinks her friend can make do with for now.
+
+| N W | Pictures and 1× AO |
+|---|---|
+| 1078.125–.333, 1079.625–1081.750 | Wall, gap at .167, bang and shower of fragments. The bat turns slowly above them. Back to Nuonuo with the lit panel in her hands. |
+| 1083.625–1086.125 | She cups a hand by her mouth, `这个先将就用着吧`. Stress on the first two syllables, gap, the rest pours out. The bat is above Luo Li’s helmet. Compare DB B1035.24 which adds an instruction to hurt him. |
+| 1088.958–1089.750 consecutive | His long yell continues. Cut from the bright fist coming towards her to one open glove. Handle travels across it. Fingers open W1089.667, closed at .708 with a sharp snap. |
+| 1092.167–1094.833 | Both hands on the handle. Feet off the ground, bright back jets, bat over her shoulder against converging blue lines. High answering scream. Circles stand out from the patterned surface. |
+| 1094.833–1095.375 consecutive | Fist fills the space between them. At W1095 the bat is across his chest, little pink stars on it and red at his mouth. Reverse shows the fist beyond her head. Leave a separate fist impact open. Low choking sound, a long rolling crack. |
+| 1098–1101.625 | Three dark circles spark, light up and flare to white. Blast, his voice again, crackling rush. There’s a delay of several **screen** seconds from the first contact to the release. By W1101.375 she has followed through and the bat is clear. Leave the share of thrust open. |
+| 1103.833–1106.875 | Still short of the left cylinder, burst of white at .875. At W1104.250 he’s embedded in a radiating break in its wall. Blue arcs W1105.125, circle W1106.125, field of orange and black W1106.375, explosion in place W1106.875. A great crash followed by a much finer tinkling. |
+
+**AM.** Peaks above 2.2 kHz at W1089.775, 1095.035, 1098.745, 1104.015 and 1106.285 (method as RL22 from W1088, 9 dB and 190 ms). Compare the broad low thump under the first bat contact, with peaks below 95 Hz at W1095.170 and .390. The snap, crack, flare and collision have distinct positions in the mix. No separate effects stem or proof that she aimed to breach the cylinder.
+
+**What they say to one another.** As the boots come down, Nuonuo, fists up, calls the home run (`一记漂亮的本垒打终于让他消停咯`, W1110.375). She takes off herself. Both arms up, the hands and forearms briefly drawn apart in the air (W1111.958, 1112.125), down at her sides (W1112.417). Hear how long she holds that delighted last syllable. She thinks he’s finally quiet. DB B1062.02 adds an accolade for Luo Li. Save the Mandarin hero designation for RL25.
+
+A chuckle. The peaked mouth at W1113.500 has changed to a small smile as the helmet turns at W1114. Nuonuo runs in arms wide, wraps both around her friend (W1115.667–.750). A grunt of surprise, then gloved fingers spread against the yellow back (W1115.958–1116.250). The interval assigned to Chinese 204 (W1116.620–1119.620) begins with **another speaker**. Restore the missing thanks before the verdict.
+
+- **Luo Li** (`谢谢你 / 诺诺姐`, W1116.833, W1117.625). A soft high thank you with a little space before the address. Faces hidden at first. The addressee, voice change, return embrace and separation support the turn.
+- **Nuonuo** (`实战测试成功`, W1118.375). Field test successful. A breath, bright firm syllables and a punch on the last. Her lips close and reopen (N W1118.375, .750, W1119.042). JA247 names both speakers in this order. DB B1068.86 labels Luo Li on the first of two turns. The second line adds “First” to the description of the live test. Mandarin gives a verdict without numbering the test.
+
+Correct the attribution in frozen E14 §4.4 for current use. Luo Li proposes the test (RL17). The partner who warned the equipment was unfinished helps her finish the fight and gives the verdict. That’s an unusually specific form of recognition. It confers no rank and gives no assurance of safety.
+
+### RL24 · A warning under the verdict (E14)
+
+`c148` W1113–1184 and `p14after` W1259–1276. A change to the first listening impression and C’s report matters here.
+
+**AO.** An emphatic cadence, an orchestral swell, a little catch in the throat and the music seems to drop out from under us. Now the alarm is very clear. On return there’s a high ringing sound even under the end of the celebration. Can one distinguish it from the music?
+
+**AM.** Take the stereo mean at 48 kHz. Bandpass 2,250–5,000 Hz (SciPy Butterworth N=4, causal, from W1114). Slide 470 ms from W1122.520 over W1114–1280 and divide by both norms. The exposed ring has a prominent component near 2,780 Hz (200 ms Hann, W1122.8). Selected local correlation peaks, rounded to the nearest 0.01 ms to make the comparison reproducible.
+
+| W | r | Context |
+|---|---|---|
+| 1118.47125 | .295 | Under the spoken verdict. For just the second 100 ms of this match, .642. |
+| 1119.82083 | .497 | Music still prominent. |
+| 1121.17042 | .670 | Red light coming up. |
+| 1122.52000 | 1 | Reference, Shindig among shards. |
+| 1123.86958, 1125.21917 | .728, .979 | Breath and alarm. |
+| 1157.56092, 1158.91050, 1160.26008 | .686, .400, .694 | Across the closing door. |
+| 1173.77300 | .962 | In the exchange with Luo Tong. |
+| 1259.64908, 1260.99867, 1262.34825 | .604, .738, .820 | Back to the doors. |
+| 1273.14492, 1274.49450 | .813, .865 | Dissolve to the exterior. |
+
+The early weaker matches sit exactly on the local spacing of 64,780 samples (about 1.350 s). Strong evidence of recurrence under the voice. The alarm is **exposed** after the verdict, already in the mix during it. We can’t date the breach by this sound, assume a single unbroken loop or decide when the girls hear it.
+
+**Black drops.** The helmet turns first (W1120.208), Nuonuo opens her eyes and turns, the light goes red (W1121.042–.750). Shindig’s breathy `这又是什么` (W1125.125). Wet bubbling under the alarm. N W1126.333–1132.333 sampled at third seconds. Black beads hanging in the air, stretching into points, streaming towards him. He raises his hand, flinches, twists. Dark branches across his chest. A bead at his cheek sends out short tendrils. Separate the steps of the inference.
+
+1. The supervisor in white raises the alarm. Restore `泄漏了` between Chinese 206 and 207 (W1134.583). Something has leaked. Then he shouts for everyone to go. JA251 already supplies Fear particles.
+2. Nuonuo asks what it is and urges Luo Li to leave. N W1139.875, 1141.875, 1142.333. The visor still has its little double curve in the first two. By the third Nuonuo has taken hold of an arm and we see the back of the helmet. Treat the mouth as a design with some expressive range and a very uneven relation to the person behind it.
+3. Shindig reaches towards his head, a dark swelling by his eye, mouth wide (W1146.667, 1148.333). Rolling laughter breaks into something close to sobs. Face down at the foot of the broken vessel (W1152.958). Thin, distant, then a great swell into the slam. The girls are on the other side. Door covers the visor W1158.625–.667, halves together by W1159.208, loud impact around W1159.4, laughter still audible over the closed door. Compare the laughing captive. The visual rhyme is powerful. Keep the causes distinct.
+4. Restore `王诺诺` and `你们没事吧` after Chinese 210 (W1164.958, 1168.917). Luo Tong, likely already calling to her offscreen, asks how **they** are before asking about Area Zero (`第零区怎么样了`, W1170.375). A strained male answer, likely the supervisor, splits `恐惧 / 泄漏了` with a breath (W1172.042, 1173.167). The leak is now named. Strong contextual identification of the drops. No chemical test, assigned intention to cause the release or complete causal account of the laughter.
+
+**Who stops him?** Luo Tong directs the group to leave first. A high `爸` (W1178.042). A gold mask in view, helmet ears in the foreground. Luo Tong turns back at the call. The voice fits Luo Li (also JA264 and DB B1130.88), with no mouth to check. N W1183.042–.417 consecutive. Eyes narrow to lines, a bright cross replaces them at .167, face showing through a scatter of little shapes at .250, clear at .417. Hear the small bright electronic flourish. The helmet stays on.
+
+### RL25 · The hero in the room (E14)
+
+`p14after` W1180–1260. The alert recedes, there is a little clatter of feet. A startled `罗莉`. Luo Tong fires off questions about why she's here and what she's wearing, stoops, takes hold of both upper arms, asks if she's all right, and **only then** asks about the work at home (N W1185.125, 1186.333, 1188.250, 1190.083, 1192.333). DB B1136.97–1143.6 loses the check on her safety.
+
+**Passing through.** A panting voice interrupts with `罗教授` (W1195.208, restore before Chinese 221), the supervisor most likely. The principal culprit is still inside. Her father says Ghostblade is here and will clean up. Swish, footsteps and a great low impact. Grey hair and gold mask pass from the left behind the helmet into the space between father and daughter (W1199.958, 1200.875, 1202.750). Nuonuo looks over, her eyes move to the side (W1203.667, 1206.167). Thin ringing sound. Almost a whisper.
+
+`这就是MG的首席 / 联合会排名第五的英雄 / 默杀` (W1207.250, 1209.167, 1211.167). MG's leading hero, fifth in the Commission ranking. Very likely Nuonuo's perspective, also JA271–272 as thought, DB B1157.87 `[WANG]` with a hedge on fifth. Little visible movement of the lips. No indication the others heard. No acknowledged order, conversation by phone or act of cleaning up verified by this passage.
+
+**Who's playing?** Low thump. Luo Tong wants to know if she's been playing hero (`逞英雄`, W1215.958). He intended exposure to more fields of science (W1218.250). Hear him repeat `我不希望你再`, I don't want you to go on… The first time it's risk, the second the dream of being a hero (W1222.875, 1224.208). Fingers of one glove open W1225.167, folding .458, closed .583. A hard metallic snap. Think how much we are likely to read into the gesture at this point.
+
+**Nuonuo's intervention.** Hand to her chest, one arm extended behind Luo Li. Breath, `罗教授` (restore at W1227.708). If Luo Li hadn't arrived in time… W1229.583. Supply the end lost after Chinese 231.
+
+- `我和这些同事可能都还处在危险之中` (W1232.333). She and the colleagues here might all still be in danger. JA277 makes failed rescue much more definite. DB B1180.89–1183.06 adds the suit and says they'd still be trapped with him. The Mandarin line is the most cautious. She speaks for the others in their presence.
+- His head comes up (W1234.250–1235.250). Strings rising. She uses the respectful `您`. A breath. Louder on `罗莉她并不是在做英雄梦` (W1237.417). She gives him his precise words back. Then she turns to her friend (W1238.250–.750). `她是一个真正的英雄` (W1239.375). She's a real hero. Compare her injunction in RL9. What has become a statement of fact to her is still something she needs someone else to know.
+- Music and the sight of his eyes lowering and closing (W1240.750–1242.250). Exhalation. Very quiet now. `对不起 / 我只是担心` (W1243.250, 1244.375). Sorry. I was just worried. JA281 also apologizes. DB B1194.57–1195.82 substitutes qualified agreement and a claim as her father. He has listened. The object of apology, the extent of assent and any enduring reversal remain open.
+
+**What's in her hand?** A quiet `爸` (W1246.208). This is what worries you most, isn't it? And now we have another reading for that fist. At W1248.583 it's shut. At .625 a red speck and separate dark oval. Rounded black shape at .875, fingers extended W1249.083. His hand is still resting on her arm at .792. It's clear at .833. He pulls back. A moist crackling sound like the one at W1126. The likeness doesn't prove reuse of a recording.
+
+She still needs to ask `这到底是什么` (W1250.417). A thump, sharp intake and an abortive `你刚才`. He starts again, harsh, fast, astonished (`你刚才是怎么做到把它握在手里的`, W1254–1256.875). **How did she manage to hold it?** DB B1205.83–1207 adds impossibility and asks about picking it up. N W1256.792–1259.542 at quarter seconds. A bead with a moving red glint, a separate oval below like a shadow, no visible probing branch. He sees enough to change the question. She knows enough to show him. The two questions together are excellent evidence of a knowledge gap. They don't settle what either knew going in. Keep handling in armour, possible suspension, pickup unseen, no proof of bare contact or immunity.
+
+### RL26 · A discovery changes hands (E14)
+
+`p14after` W1259–1284, `p14order` W1280–1326. The doors are closed (W1260.417), then opening. Gold shows through by W1261.708. Heavy steps, ringing and an enormous rush of air. The mask looms larger (W1263.583, 1267.333). Turn the camera round and there's the console, the broken cylinder and glass on the ground. W1268.625–1269.875. Nobody on the patch of floor where Shindig lay in RL24. No visible departure, capture or blow by Ghostblade.
+
+**A second meeting.** Keep an eye on the centre of the picture. The structure of the tank gives way to that of the Commission building. Both are there at W1273.542–1274.208. The alarm gets as far as the exterior (RL24), then drums and music. By W1282.250–1283.625, eight seats empty, three occupied. The same central group as W448.500, with a very different audience for Luo Tong's second report. The edit supplies no exact duration between them.
+
+| W and speaker | Words and delivery | Limits |
+|---|---|---|
+| 1277.750, 1280.333, Luo Tong | Leakage of some Fear in the attack. Restore his measured qualification `但所幸未造成大面积的蔓延` after Chinese 241. Fortunately no widespread diffusion. | He gives no count or extent of local harm. JA286 already specifies particles. |
+| 1283.625–1297.417, Luo Tong | A surprise discovery, material that can **completely** suppress Fear. Stress on `完全`. Open palm, blue facets, an electronic sweep and the fragments become a ship (N W1288.958, W1290.667, .750, .833, .917). Restore `它是我在很多年前` before Chinese 244. He collected it many years ago in connection with the fall of an alien craft. The focus was the wreck itself. An oversight. | He claims collection. Nobody at the bench gets a mention in this report. It takes extra premises to make him claim sole discovery of the new property or deliberately suppress the girls' work. Compare RL7. No continuous tracking from the basement to a particular part of the suit. |
+| 1300.875, 1303.917, 1305.750, Luo Tong | `外星的物质可以无视我们这个世界所有的能量规律`. Alien matter can disregard all the energy laws of this world. A break, `包括恐惧`, including Fear, another break, lower, `甚至信赖`, even Trust. | The claim has got much bigger. Keep both levels attributed. JA294 supplies particles and Trust Value. |
+| 1306.875, 1309, 1311.875, central official | `什么`. Higher, sharper voice. Wouldn't that make abilities conferred by **Trust Value** ineffective? `不可思议`. Restore the last reaction after Chinese 251. Mouth changes at W1306.958–1307.083, 1308.125–.458, 1309.083–.458 and 1311.583–.958 give strong speaker support. | A listener's inference and expression of disbelief. DB B1258.42 opens with Trust, B1264.85 answers yes. No need to supply the extra assent in Mandarin. |
+| 1313.625, 1316.917, Luo Tong | Preserve M13-12–13. Use `外星` for Chinese 252. By exploiting the ability to isolate Trust **or** Fear, `我们就更有机会将它们提炼成可生产的药物`. A **better chance** of refining them into medicine that can be produced. | Even the referent of `它们` needs interpretation. JA297–298 envisages avoiding the effects, DB B1267.27–1270.14 isolating and incorporating both values. No definite ingredient, successful development, treatment or recipient. |
+| 1319.875, 1321.875, 1323.667, Luo Tong | `所以`. Hear how he carries all of this into an urgent request to conduct a **secret survey of the wreck**. The official turns to either side and back (W1319.542, 1322.500, 1323.667, 1325.250). | No audible discussion of how to use what they might learn. Wait for RL27 before recording any approval. |
+
+These distinctions matter to the politics of the scene. The girl arrived at the laboratory in search of means to have a fair hearing. The prospect before this very small group of listeners is a means of deciding whose hearing might count at all. The offer holds out some hope of escaping an imposed dependence. It could also make control over the means to do that extremely valuable. Neither possibility amounts to a demonstrated power to turn anybody's gift off.
+
+### RL27 · Two answers (E14)
+
+`p14order` W1325–1384. W1325.333 sun on the table, .375 black. Music falls away. A light grows in dark blue-green, industrial structures and a prone man. Hollow, very close breathing. A voice that had taken up the whole laboratory now has to fight for a syllable.
+
+**Shindig.** Restore `救救我` (N W1331.208) before Chinese 255. Help me. Pain, despair. Glossy black swellings on the arm, torn sleeve and glove to head at W1336.125. Hear the recoil into his next breath. `我不要被人遗忘` (W1337.667), I don't want to be forgotten, then `我是狂欢` (W1339.917). He lays claim to the fastest ascent to number one (W1340.750–1343.833). Compare the sound of his first remark about being forgotten (RL10) and the third-party evidence for the record (RL13). He's wearing the torn remains of a stage act. Someone's long shadow falls straight down the incline towards him.
+
+Heavy crunch of steps. Cloak and staff enter near left, he raises his face. He says he did as instructed (W1352). There's a distinction buried in two homophones.
+
+| N W | Words | Consequence |
+|---|---|---|
+| 1354.875 | `也发现他们在搞什么勾当了` | He says he's also found out what **they** are up to. Personal pronoun. No names, details or statement of findings. |
+| 1357.125, 1358.125, 1359.500 | `快 / 想想办法 / 别让它们再折磨我了` | Quick, think of a way. Don't let **them** torment me any more. Nonhuman pronoun. Restore the appeal in the middle before Chinese 263. |
+
+Spelling makes a distinction we can't hear. The red eye and black growths suggest a referent for the second. None is named. The squealing sound, then the effort to push out those words, everyone and everything before him hidden by a great backlit silhouette, a gold faceplate and a staff with a green luminous head (W1356.667–1360.417). `求求你了` (W1362.125, restore before Chinese 264). Then `求求组织给我点亮一盏明灯`. He begs the organization to light him a lamp. A gloved hand comes up at the bottom of frame (W1365.333). No light is handed over. Keep the possible figurative force. Compare JA309's light of salvation.
+
+**Three cuts.** Check N on either side of each boundary against the voices. The beat starts up as the central official speaks, continues through the reply, comes back to the hood with us.
+
+1. W1367.375 the hood in close view, `办法当然有`, of course there's a way. Low, level male voice over the last catches of breath. Hood through **W1368.250**, sunlit table **.292**. The higher, clipped voice addresses **Luo Tong** (W1368.458). The official in white opens and closes their mouth (W1368.583, 1369.250, 1370.833). `我们同意你前往飞船遗址勘察`. Collective approval to survey the site. No individual votes, undertaking on a drug or separate security arrangement.
+2. An emphatic `好`. Luo Tong intends to set off immediately. **W1375.167** his face with `我即刻就出发`, **.208** the hood with that subtitle for one frame, **.250** hood alone. Listen to the change back to the very contained lower voice and its pause before the comparative. `但你还得去完成一项更重要的任务` (W1375.875). But you still have to carry out a more important task. The subtitle overlap gives an unusually good reason to be careful about assigning dialogue on a single frame.
+3. **W1379.917** hood, **.958** very dark throne. No recipient named in the last instruction. Return of framing, voice and unfinished business strongly favour the plea from Shindig. JA310, 313 and DB B1318.61 and 1327.70 (both `[MASKED MAN]`) support separating the replies. No completed bargain, compliance, content of the assignment or synchronization of the exchanges.
+
+The scientist gets permission. The man who says he did as he was told gets told there's more to do. The music gives these two answers a common force. It doesn't put either of the men within earshot of the other.
+
+### RL28 · What begins before the throne (E14)
+
+`p14order` W1365–1384 and `p14ed` W1380–1475. Listen again to the pulse that seems to settle the decision at W1369. A great deal of the sound is familiar from the first seconds of the end song. Where does that association become secure?
+
+- **AM as RL2**, change to the stereo difference, 48 kHz, for short comparisons in the presence of dialogue. Search E13 W1350–1405 for successive 500 ms from E14 W1365. Scattered peaks until W1369. Of the **22** queries from W1369 up to W1380, **21** peak **12.20446 s later** in E13 (r .239–.846). Exception W1371.500, .214 elsewhere against .208 at that position. With a third-order 500 Hz high pass as in RL10, 21 again but the exception is W1371. The mono mean shows much more competition, including a very strong peak 6.623 s later over W1379–1382. There are real dangers in matching a repeating beat.
+- From W1380 all eight half seconds to W1384 peak at **+1.04167 s** on both difference and mean. Reverse the test on longer spans with mono as RL2. Query E13 W1383–1417 and 1419–1459 over E14 W1374–1472, maxima W1381.95833 and W1417.95833 (.9991 vs .6086 and .9989 vs .4056). Very strong evidence for the same ending track. The short runs favour use of its backing **already under the two answers**, with a change in placement as we reach the chair. No implication that either petitioner hears it.
+- **AO and picture.** Breath then the English vocal at about W1382. Near W1403 the sound thins dramatically. A rush of syllables, one dying almost to a whisper and a great intake. Hand, inverted figures, white, colour, much denser vocal (W1417–1421). Feathers through the return to the window (W1448), a feather in a closing hand (W1461–1462), empty seat (W1463–1466), decay into black. The preview is already on by W1469. The opening of a seat to a host of possible occupants acquires a particular edge after we've just seen what it costs to lose it.
+- **Credits.** N W1453.917 and 1454.500 give the same two music credits as RL10. High confidence *KONTINUUM*. A second *Candy Mountain* credit is insufficient to name every stretch of music in this fight. Distinguish the song from Shindig's rhythmic address and the music that leads us from one room to another.
+- **Another credit with real consequences.** N W1397.625 and .667 give the same four principal names as E13 (RL10), also `岩莫 刘北辰`, `联合会官员 刘芊含`, `阿扎 星潮`, `零号实验室负责人 亚捷` and **`刘真 金弦`**. Compare E11–12 QR12. The last pairing is evidence of a *role credited in this episode*. There is no clear turn addressed by that name in the passages inspected. The hooded speaker must now be considered a serious possibility. The card does not pair a role with a shot. Other speakers have no individual line assignment on this list, which includes an ensemble block. No identification by the sound of an actor. Preserve the lead for comparison with E16 and E18, and keep this figure distinct in the record from Ghostblade's passage in RL25.
+
+### RL29 · Decisions for reuse
+
+Twelve tests, nine revisions and three strengthened findings. T marks a text or referent check, V picture sequence, A listening and G credit with placement. Claim keys omit `P2-CR-`. Use the returns in place of the prior bindings, including corrections outside the short nominated windows. Confidence and live alternatives travel with each section.
+
+| Test | Prior | Channel decision | § | Claim keys | Scope |
+|---|---|---|---|---|---|
+| T045 | M13-05–07/17, AV §7.3 | V REVISE · A REVISE | RL12–18 | F06/N05/CH07 | Distinguish performance, incitement, forced laughter, spoken refusal and intervention. Restore guards and supervisor. No single condition of hearing or proof of uniform surrender. |
+| T046 | M13-09–10/17 | V REVISE · A REVISE | RL17, 19–24 | M10/M11/F06 | Distinguish glove control, physical effects, return blows, catches and elided contact. Correct the test verdict and the relation of alarm to acclaim. |
+| T047 | M13-10 | T STRENGTHEN | RL21–23 | M10/P13 | Existing bat, duplicate number, loading and success on Nuonuo's device. Separate hazard display. No proven multiplier, assembly or exact remote route. |
+| T067 | M13-02–04 | T REVISE · A REVISE | RL1–10 | P13/M10 | Separate the confessor's explanation and Da Xiong's advice from Luo Li's refusal to change and her aim of strength with beauty. Restore the parents' turns, transfer, employment and design credit. No single origin for the working equipment. |
+| T068 | M13-05–09/11/16 | T REVISE · A STRENGTHEN | RL10–28 | M11/I13/N05 | Restore missing requests. Locate caller conjectures, separate victory and safety, the father's apology, the two answers and the credited role. Keep M13-12–13 with scope corrections. No assignment of the mask from adjacent shots. |
+| T069 | M13-01 | V REVISE · A REVISE | RL1, 3, 5 | M04/M05/CH07 | Probable 14 through 11 and 10 to 9. Judge the steps and the arm separately. One audible accent cannot count the signs. Bounded returns to E08 and E10 only. |
+| T070 | M13-14/17 | G STRENGTHEN | RL4, 6, 9–10, 19–20, 23–24, 27–28 | F06/F16 | Theme credit, likely E13 placements, common ending and likely earlier use of the backing. Separate advertising and preview. |
+
+For M13-15 use RL3, 5, 8, 10, 12, 13, 25 and 28 with the provisional crosswalk. Keep the printed title, personal names, form of address, performance names and Japanese alternatives in their own fields. No separate person created from a variant. For M13-17 there is ample low sound, an audible thinning, sharply placed attacks and a surge as the bat arrives. Several sounds could pass for a record scratch or metallic break. Leave the exact sample, source instrument and any single last crack unresolved.
+
+**Comparison with Qīng.** A listener in [QR7](TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) can use a song to discover another voice in herself. There are commands in Qīng's music too, and there may well have been listeners who found a welcome release in Shindig's. Compare the raised hands in RL13 with the supervisor's laughter through his refusal in RL15. Compare Queen's account to her friend in the car with the supervisor's question from the floor. The crucial difference is the room a listener has to say what the experience did for them, contest it and leave. The supervisor's continued refusal and Luo Li's choice of exactly how to raise a hand are among the best reasons to be precise about what he has been made to do and what she hasn't.
+
+No change to the exclusions in §§2–3. Incidental OCR and reconstruction of every caption remain optional. No extrapolation to a general effect of alien material, complete history of the attacks on Nuonuo, identity of every follower, proof of a cover-up, named employer or settled interpretation of the lamp.
