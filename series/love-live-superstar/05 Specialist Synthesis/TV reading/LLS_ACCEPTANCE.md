@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-T-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.3'
+version: '1.4'
 date: '2026-12-20'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -376,3 +376,13 @@ The preceding T portraits and their decisions at `edafa9d700fd644202d3084126f494
 | M-KANON | `9de2a6ea49bc35b7090754c5864143ac58f84231e3fa35f65c7ac37925410651` | Same | `e8337423819fddbfa91659bfd97eea576f8a12b985326942a24fd9748cd258f2` |
 | M-CHISATO | `7293f578e3de54f98300af650b3ee44eeb52377cce5426220b0902ced4791c40` | Same | `54e1ba00afdfc13f5c9a4656684adfe30cf1f20d72bfc22a265e5a10f92bbeea` |
 | M-REN | `2993a0860ca24c35f9f2f8a81f9255ba1ca65131676488f88fbaa70539d113c0` | Same | `4feaeed3fd0b777f0dee425f8d6a0d86c18e212f33788c5e34b80ea22321bd36` |
+
+## Whose mother taught the game? · Q v1.4
+
+**Correction and qualification review.** The initial T cast assessment and its first review attributed the lesson to Sumire’s mother. The Keke and Sumire specialist caught the misreading of State. On the coordinator’s return to the locked Japanese track, S1E05 C361–362 (18:54.29–18:59.67) supplies the speaker’s self-reference この可可, *this Keke*. She credits her own mother. State L364 is still inside Tang Keke’s entry. Heanna Sumire’s starts at L368. See also the [earlier reading](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d16d17060b5c942bd7da4fd5db55f68480e90045/series/love-live-superstar/02%20Episode%20Deep%20Readings/Season%201/LLS_S1E05_DEEP_READING_V2.md?plain=1#L622).
+
+The specialist separately rechecked both decisions. We withdraw the attribution to Sumire’s mother. Sumire proposes the game, expresses doubt and wins it. The deferred key remains to prevent reuse of the mistaken identification. Nothing identifies the shrine attendant as that relative. The lesson gives Keke and Mengmeng’s mother another setting, on Keke’s account. Against possible qualification, we still have only the prospect of a reprimand on the detour, an uncertain speaker at the Shanghai concert and unallocated parental decisions on the central question of study and song. Even taking the soft name as hers leaves the gap. Both remain deferred.
+
+**Extent.** Revised Q for these two identities. The episode, State and CR0267, CR0352, CR3382, CR3484 and CR4778 retain their findings, including the uncertainty about the exact feint. No change to portrait obligations. Checked the T papers and indexes for further use of the mistaken assignment. The specialist received the verified passage for the portraits in preparation. No fresh audio or picture claim.
+
+**Earlier publication.** The repository [integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/50704603238) passed at `36ba7b155b9709c7bb42c57ae7d72546a7a7a43c` for the preceding three portraits. The correction above has its own publication check.
