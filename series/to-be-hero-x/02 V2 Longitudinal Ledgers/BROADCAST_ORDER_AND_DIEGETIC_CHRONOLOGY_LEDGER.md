@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-revision: AV-2026-12-21A.2
+revision: AV-2026-12-21B
 ---
 
 # Broadcast Order and Diegetic Chronology Ledger
@@ -910,6 +910,15 @@ The earlier episode sections remain valuable because they preserve what could be
 
 **Terminology today.** Read “Association” in the dated E10 correction as the Commission (`联合会`, NM-042). The naming of Fear stands.
 
+### When the audience is told · AV-2026-12-21B
+
+Use [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) for these corrections to the earlier episode records. The October naming erratum stands, with speech now also checked.
+
+- **E08 items 12–19, CH-E08-A/C/D.** Keep the childhood comparison qualitative. The proposal to break the spell precedes `6年后` (W1170.625). Performance follows. The outcome of the game comes back into view during the escape. The director’s threat falls *under* the credits (W1431–1455). Use the Mandarin dates in P2-CH-01 below over the Japanese-only caution.
+- **E09 items 5–18.** The driver startles awake before Luo invokes his own bad luck. During her first street performance the warm room interrupts Qīng's solitude. Use the paired E09/E24 audit for civilian X's coin. Qīng asks Ken to help find someone in Mandarin (W1080.875). Ken agrees (W1081.5–1083). The year card follows their discussion. **Withdraw item 18.** The radio introduces Lucky Cyan's music before her first concert (W1129–1131). It cannot establish that Luo hears the arena or the address. Between radio and arena the director leans in. Reserve the words at W1174.250–1177.042. The courtyard begins at W1329.667 with two further arena inserts. The red-eyed man at W1365.750 is the director.
+- **E10 items 1–4.** Broadcast first supplies DOS's pitch. The driver recalls the performance before the visit (W238–297). Leave the date of the pitch open. Qīng reports what she was told about Luo and disputes his death. Luo is inside (W325–362). The cut from him by the door to the director leaning in most likely **returns to the earlier E09 disclosure**. The matching room, mouth, eye and sound leading in outweigh the apparent order after the gate closes. The accusation reaches the viewer here. No exact account of what Luo heard then. Separate Liu Zhen’s earlier placement of the child from his later request for continued discretion.
+- **E10 items 8–14 and cautions.** The disc and search precede the console attempt. The stand comes down before Qīng uses the game. Water and renewed light precede the rush of cabin sounds, the family song and the return of the E09 room (W1091–1365). The room can explain familiarity without a proved memory. The clasp comes before the report of release and seventh place. The report names Fear. Micky’s warning carries into the warehouse. Shang De is identified there retrospectively by appearance. A glimpse of him does not date a research programme.
+
 Phase 2 therefore preserves two distinct maps:
 
 1. **broadcast revelation order** — how the viewer learned the world;
@@ -930,10 +939,12 @@ Where absolute dates remain unsupported, this section deliberately uses relative
 | Union Year 19 | Establishment of agencies and rise of FOMO in the presentation (E24 W1076–1088). DOS already exists. No general date of first incorporation follows. |
 | Union Year 20 | Wang Yi leaves the crowded family setting and adopts Ghostblade / `默杀` after MG recruitment. |
 | Union Year 22 | A-Sheng (阿生, NM-060) is Ghostblade's 175th completed mission; Ghostblade kills him. |
+| Union Year 23 | The crash is reported for that morning at 9:26 (E08 W50.750–57.500). The investigation is open. See also E10 W398.875. |
 | Union Year 26 | Liu Yuwei/Queen is attempting university entrance. |
 | Union Year 28 | Liu Yuwei graduates at fourteen. Queen's speech marks 28 years since the Downfall. Chinese upper captions already give the count in E08 W844.5 and the pledge W885.75, before E11 W315.75 and W357.5. E13 W172.75 sets the count against Year 28 in child Luo Li's story. |
 | Union Year 34 | FOMO and agencies are well established. News covers Shang De leaving MG to start Treeman and Yan Mo leaving FOMO for MG. Giving up shareholder status is reported, terms of divestment unknown (E11 W973–1057). E03 W231–233 and W292.5 place Firm Man's rescue and signing with Treeman in this year. The résumé gives District 27, the bulletin on what looks like that rescue gives 41 (E11 W1066.5–1073). His origin and fire service are in 29. |
-| Union Year 36 | Lucky Cyan is a rapidly rising singer/hero and sells out the District-20 Union Arena concert. Firm Man monument and Shang De on the platform, E03 W362. Shared year alone cannot order these events. |
+| Union Year 36 | The radio reports that Lucky Cyan’s coming first concert in District 20 has sold out (E09 W1088, W1129.500–1131). Firm Man monument and Shang De on the platform, E03 W362. Shared year alone cannot order these events. |
+| Union Year 38 | Queen returns (`联合38年 女王复出`, E12 W572.750, CY7). |
 | Approx. Union Year 38 | Project Zero begins “last year” relative to the Year-39 Luo Li/Glimmer sequence. This is a strong inference, not a printed year. |
 | Union Year 39 | Luo Li is sixteen; later Queen recovery/vacation material is also explicitly anchored to Year 39. |
 | Union Year 41 | Smile clipping E24 W93.917–94 (corresponding DB frames at 50.968–51.009 s). Likely also the context of the eve report. |
@@ -973,19 +984,20 @@ The founding account places the defeat in the year before the Commission. X's ac
 
 ### C. Lucky Cyan historical arc
 
-`aircraft disaster / child Qīng survives`
+`aircraft disaster in Year 23 / child Qīng survives`
 → `Liu Zhen removes and hides her`
 → `orphanage / sacred-symbol development`
 → `Luo arrives`
 → `Qīng rejects imposed sacred-hero role`
+→ `proposal and play of the game / six-year advance / performance and flight, with the game recalled`
 → `escape / street survival / busking`
-→ `DOS recruitment`
+→ `Ken's offer and conditional negotiations, entry date open`
 → `Lucky Cyan public rise`
-→ `Union Year 36 arena concert`
-→ `later crash-recording recovery / Fear outbreak / public narrative reversal`
+→ `Year 36 radio report and private approach to Luo / first arena concert / visit to the home`
+→ `District 70 crisis / recovery and playback of cabin audio / public reversal`
 → `Lucky Cyan reaches rank 7`.
 
-The exact interval between the crash and Y36 is not fully quantified in the source.
+The labels are thirteen year numbers apart. They leave the exact elapsed time, the duration of the negotiations and the calendar dates of the concert and crisis open.
 
 ### D. Queen / FOMO / Bowa historical arc
 

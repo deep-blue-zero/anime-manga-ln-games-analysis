@@ -11,14 +11,15 @@ status: canonical
 source_boundary: Mandarin-primary audiovisual Season 1 E01-E24; frozen episode readings, frame/contact-sheet evidence, motion/video audits, credits/epilogue audits, and the E24 future-facing credits-coda audit
 visual_status: Full-series formal stabilization complete
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03B preserves verified local audio/performance evidence but does not claim a fresh full-season acoustic audition
-audition_addendum: Original-speed Mandarin WEB excerpts and timing tests in §2C
+audition_addendum: Original-speed Mandarin WEB excerpts and timing tests in §§2C–2D
 legacy_id_policy: Phase-1 VF identifiers are episode-local and may repeat; current full-series findings use unique P2-VF identifiers
 targeted_av_evidence_ledger: TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
-post_t03b_addenda: 2
+post_t03b_addenda: 4
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-21
+revision: AV-2026-12-21B
 ---
 
 # Visual, Audio, Motif, and Form Ledger
@@ -143,6 +144,16 @@ The richest evidence for `P2-VF-06/13/20` here is **what each voice can reach**.
 Compare the same problem of attribution across the season. The E03 booklet W523.875 presents two opposed titles in two orientations. E24 W1048.125 places the distinctive design of the Year 36 monument in a scene labelled for the founding of the Commission (formal §18.7). E11 W1065–1073 gives an apparently familiar rescue a different district (E01–04 audit FM1–2). The picture in E19 W1282.5 gives us the listener, Yan, while E-Soul supplies a second reason (formal §18.8). Identical marks over eyes at E24 W63–68 accompany two different death reports. The cloth at W109.5–112.5 polishes an emblem, visualizing recovery for the company (E24 audit §6).
 
 Detailed results apply to the cited passages. The original deferrals in Part II record what was available then.
+
+## 2D. The same gesture twice · E08–10 · AV-2026-12-21B
+
+Use [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) for the sampled picture sequences, individual WEB presentations, 1× sound, credit checks and separate signal tests. These qualifications govern the episode numbers below (`P2-VF-06/09/20`).
+
+- **E08 VF-036 and E09 VF-044.** CY8 now supplies credit checks and comparisons of the sounds. Keep cue titles within the stated levels of confidence, especially the tentative daytime identification. See CY2, CY4 and CY5 for delivery and the changes of audience.
+- **E08 VF-031–033.** A small voice against the end of applause. A riff under the hood before the robe flies. What happens first in sound can take an entire change of posture to become clear in the picture (W1121–1138, W1250–1345). At the end of the number the believers ask about wishes. The return to the children delays the outcome of the game until that question has been raised. Luo can let her be wrong and laugh with her.
+- **E09 VF-037–042.** The bent arm above the pair at the wreck is compatible with protection. The cut and occlusion withhold the load (W513–547). A gentle performance at night contains the earlier warm room. The fuller sound by day crosses into scenes where the mouth cannot be producing it. It recedes abruptly at a phone (W930.5–931). By the radio a different absence matters. At W1174.250–1177.042 a mouth moves without intelligible words while the mixed track stays active. The song swells into a venue still in the future at the time of the announcement. Withdraw the literal relay in VF-041. From W1329.667 two returns to the stage divide the courtyard sequence. Black at W1366.583, new beat by W1368.
+- **VF-E10-01–05.** One tableau returns to disclose the accusation (W361–387). Another returns to show the geometry of the throw (W1212–1222). In between, equipment can pass from a tablet presentation to a usable tool through a set of cuts. The familiar clover turning, contact region, square cover, jets and a reverse recoil support an echo of E08 W1399–1416. No proof of the same ball, intact guitar or circuit.
+- **VF-E10-06–08.** Hands under the child multiply as the child turns back to them. Two requests can coincide in the ear while different people occupy the upper and lower captions. The goodnight reaches the old warm room before the return to Luo's tears in the hall. Release of the stand, offered palm and clasp come in that order (W1306–1396). Before the report can tell us about recovery we have heard him risk a joke. The report tells us about rank and the institution. No clear shot here identifies the director in a wheelchair. The warning that follows crosses to Shang De without assigning him Micky's voice (W1430–1457).
 
 
 ## 3. Representational regime taxonomy
@@ -754,11 +765,11 @@ Episode 1 begins with heroic presentation and an explicit instruction to stop th
 
 ### Broadcast sound creates presence without access
 
-Qīng's success reaches Luo through radio/broadcast while he remains spatially confined. The same sound connects them and confirms their separation. Broadcast can transport voice and song without restoring reciprocal relation.
+Luo hears Qīng's song on a programme announcing the concert to come (CY5). The cut can give us both audiences without putting a live relay in the room. It is possible to deliver her voice to him while keeping him out of reach of her address.
 
 ### Song can carry provenance
 
-`My Color` is explicitly named as Luo's original song and becomes the song Qīng carries. The guitar, song, and decision to become a hero are publicly attributed to an important absent friend. The music layer therefore preserves provenance even as public recognition recodes the performer.
+Luo claims `My Color`. Qīng publicly credits an absent friend with the guitar, a song and the determination to become a hero. The earlier conversation about originality returns after the cabin farewell. Its words acquire another significance even where the voices align closely. Keep authorship in the story open (CY4–8).
 
 ### Song can become public infrastructure
 
@@ -794,7 +805,7 @@ Motion confirms the pause between X's epic claim to defy fate and the mundane co
 |---|---|---|
 | E01 opening presentation | music belongs to a controllable media presentation | exact score style and later recurrence |
 | Yang / E-Soul | public speech, acting, chant, and rescue action are crosscut as competing hero stages | public/private vocal profile, chant dynamics, score bridge |
-| Qīng / Luo | song and guitar preserve relation, support labor, attract public belief, and become professional stage material | vocal technique, melodic analysis, full lyric audit, instrumentation |
+| Qīng / Luo | song and guitar preserve relation, support labor, attract public belief, and become professional stage material (CY2–8, including credit and reuse checks) | vocal technique, melodic analysis, full lyric audit, instrumentation |
 | DJ Shindig | rhythm/performance and coercive synchronization are structurally continuous | precise musical syntax, processing, motif recurrence |
 | Ghostblade | silence is a social and formal field; music becomes an accessibility channel | ambience, score withdrawal, silence duration, voice treatment |
 | E20 credits | aspirational song language is set against mixed ethical consequences | full lyric, melody, harmonic and mix analysis |

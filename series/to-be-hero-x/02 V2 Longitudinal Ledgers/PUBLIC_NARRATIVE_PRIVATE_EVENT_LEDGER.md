@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-revision: AV-2026-12-21A.1
+revision: AV-2026-12-21B
 ---
 
 # Public Narrative / Private Event Ledger
@@ -731,6 +731,15 @@ Use these decisions for the earlier records. Historical PN numbers require the e
 - **E07 PN-023–026.** At W306–355 the transfer is reported and the disappearance conjectured. At W996–1000 Yang asks what publicity costs. His participation in pressure on the veteran can coexist with ignorance of the coercion behind Shang Chao’s death. At W1331.625 we see both captives. At W1355–1361 the reporter attributes **merger** to the Commission and then draws a conclusion about death. Preserve both the strength and the limits of that inference. The visible resolution of one death can distract attention from two others.
 - **E08 PN-041, E11 PN-054, PN-E24-05–06.** The Downfall is public campaign material at E07 W985.708. Queen’s policy pledge competes with nearer conversation at E08 W885.75. It is easier to hear in E11 W357.5. The series can hide information by giving someone else the floor while leaving the words in view. The E24 cards W1021–1088 explicitly associate the Downfall with a defeat of Zero and the year before the Commission. The public can have the right name and date and still miss how the enemy came to be.
 - **PN-E24-01–02.** Separate Original Nice’s suicide report from the report of an attack killing Xiao Yueqing. The banner describes a hunt for the culprit before investigative results are published. Treeman promises justice for **her** (E24 W62–89). Lin's formal cooperation and the reversal of a scandal accompany the polishing of Treeman’s emblem (W105–112). Keep the terms and her private fate open. Approval for Liang follows public doubt. The announced ten precede the account below.
+
+### AV-2026-12-21B · An audience of one
+
+See [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) (`P2-CR-N02`, `P2-CR-N05`, `P2-CR-N09`). Use these corrections over the episode record.
+
+- **E09 PN-042–044.** Keep the institutional motive attributed. Luo reports a short period in public view. When the vehicle comes through, the driver himself says he fell asleep. The bystanders' suspicion about the Maiden earns no special access to the cause. Once she is away, hearing the song and touching her circulate as different routes to luck (W531–558, W919–943).
+- **E09 PN-045–047.** Withdraw the concert relay. Luo hears the song on a radio announcing a *future* concert (W1129–1131). The cut makes arena and radio feel close. Onstage Qīng leaves the friend unnamed. The driver after the show asks who she meant (E10 W253.750). A speech of gratitude can make a private debt public without delivering a message to the creditor.
+- **PN-E10-01/02/04.** Ken agrees to help find someone and Qīng says she sought clues. A search by DOS and complete ignorance by Luo remain unproved. At the gate Qīng disputes his death. The director says Luo heard it all. E10 W361–387 makes the accusation intelligible to the audience by returning to the private approach. Keep the manifest rumor attributed. Liu Zhen points to the stage speech. Micky distinguishes existing Fear from an occasion for it (W839–850).
+- **PN-E10-03/05/06.** A request to reach a wife and another to reach a daughter survive separately in the cabin. The crawl reports release of black-box material. The voice and yellow line gather the dead under `祝福`. Hope remains in other print. We have a report of seventh place and a reopened home, no secure picture of the director’s condition and no audit of who could hear the original. The Commission names Fear before we see Shang De in the warehouse (W1396–1457). The warning over the cut belongs to Micky.
 
 ### Current source qualification — E24 public replacement account
 

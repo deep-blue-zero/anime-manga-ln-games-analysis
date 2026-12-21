@@ -7,8 +7,9 @@ generation: V2
 phase: 2
 tranche: 03A
 status: active_provisional
-version: 2.2
+version: 2.3
 last_updated: 2026-12-21
+revision: AV-2026-12-21B
 source_boundary: Episode-primary Mandarin evidence through E24; aligned Japanese captions; official English/Japanese character pages; verified official Chinese naming/promotional materials
 first_systematic_audit: complete
 phase5_language_synthesis_pass: complete
@@ -139,15 +140,15 @@ The crosswalk remains `active_provisional`. Phase 7 must still perform the secon
 | NM-021 | 刘真 | Liú Zhēn | **Liu Zhen** | Liu Zhen | リウ・ジェン | personal name | E08 | direct / phonetic carryover | verified \| Stable. |
 | NM-022 | 院长 | Yuànzhǎng | **the Director** | Dean | 院長 | office/title | E08 | adapted / semantic localization | verified \| No personal name is established by E09. `Dean` is official EN localization; project may retain `the Director` in source-sensitive analysis. |
 | NM-023 | 赵主任 / 赵阿姨 | Zhào zhǔrèn / Zhào āyí | **Supervisor Zhao / Auntie Zhao** | unresolved | unresolved | title/address | E08 | address / relational surface | provisional \| Await official multilingual reconciliation. |
-| NM-024 | 洛 | Luò | **Luo** | Luo | ルオ | personal name | E08 | direct / phonetic carryover | verified \| Official EN stabilizes `Luo`; do not use speculative alternate spellings. |
-| NM-025 | 米基 | Mǐjī (phonetic source) | **Micky** | Micky | ミージー | personal name | E08 | adapted / semantic localization | verified \| Earlier V2 provisional `Mǐjī` is superseded for current prose by official EN **Micky**; source characters remain `米基`. |
-| NM-026 | 肯 | Kěn (phonetic source) | **Ken** | Ken | ケン | personal name | E09 | direct / phonetic carryover | verified \| Use official EN **Ken**; do not lexicalize the Chinese transliteration. |
+| NM-024 | 洛 | Luò | **Luo** | Luo | ルオ | personal name | E08 | direct / phonetic carryover | verified \| Official EN stabilizes `Luo`; do not use speculative alternate spellings. The E09 cast card (W1387) and E10 report by Qīng (W327.583) give 洛. Distinguish Luo Li. |
+| NM-025 | 米基 | Mǐjī (phonetic source) | **Micky** | Micky | ミージー | personal name | E08 | adapted / semantic localization | verified \| Earlier V2 provisional `Mǐjī` is superseded for current prose by official EN **Micky**; source characters remain `米基`. See E08 W928.625 and E10 W516.750. Reject 米奇 for the latter line. |
+| NM-026 | 肯 | Kěn (phonetic source) | **Ken** | Ken | ケン | personal name | E09 | direct / phonetic carryover | verified \| Use official EN **Ken**; do not lexicalize the Chinese transliteration. She is the DOS agent with the 肯 / KEN / 英雄经纪人 card at W1057.625. Correct the male references in E09 §§17, 28.6 and CL-062. The 米基助理 role credit alone leaves the name open. |
 | NM-027 | 刘宇唯 | Liú Yǔwéi | **Liu Yuwei** (personal) | Liu Yuwei / Queen | リウ・ユーウェイ / クイーン | personal name | visible E08; named E11 | direct / phonetic carryover | episode-primary verified by E11 \| E11 names her directly. Do not retroject the name or Queen equivalence into the frozen E08 body. |
 | NM-028 | 女王 | Nǚwáng | **Queen** | Queen | クイーン | hero identity | E10 | direct / phonetic carryover | episode-primary verified \| E10 Qīng directly addresses `女王前辈`; external official material supplies multilingual equivalence. Do not retroject the identity into the frozen E08 body. |
 | NM-029 | 微光实验室 | Wēiguāng Shíyànshì | **Glimmer Lab** | Glimmer Lab | 微光実験室 | organization | visible/name context E08; directly named E13 | institution / event / item translation | episode-primary verified by E13 \| E13 directly names the institution. Official English states that Glimmer Lab is operated by the Commission; that external institutional relation must not be retrojected into earlier prospective readings. |
 | NM-030 | DOS集团 | DOS jítuán | **DOS / DOS Group** | DOS | DOS | organization | E09 | institution / event / item translation | verified \| Prefer DOS in normal prose unless discussing the Mandarin organizational suffix. |
 | NM-031 | 女王前辈 | Nǚwáng qiánbèi | **Queen-senior / Queen (senior-address context)** | Queen | クイーン | relational address | E10 | address / relational surface | episode-primary verified \| Qīng's `前辈` marks Queen as a senior/preceding professional figure; do not create a separate identity key. E10 CN 144. |
-| NM-032 | 小青 | Xiǎo Qīng | **Xiǎo Qīng / little Qīng** | Cyan (contextual) | contextual | familiar diminutive | E10 | address / relational surface | episode-primary verified \| Familiar/private address for Qīng used in Liu/Micky discussion; not a hero identity. E10 CN 178 context. |
+| NM-032 | 小青 | Xiǎo Qīng | **Xiǎo Qīng / little Qīng** | Cyan (contextual) | contextual | familiar diminutive | by E08 | address / relational surface | episode-primary verified \| Familiar/private address for Qīng, heard during correction at E08 W1121.417. Also a third-person reference in Micky’s reply to Liu Zhen (E10 W849.5). No separate hero identity. |
 | NM-033 | 波娃 | Bōwá (source phonetic form) | **Bowa** | Bowa | ボワール | personal/hero name | E11 | adapted / semantic localization | episode-primary + official-EN verified \| DOS hero and later female X. Chinese, English, and Japanese surfaces diverge phonologically; identity equivalence is official, not inferred from similarity. |
 | NM-034 | 小强 | Xiǎoqiáng | **Little Johnny** (source: Xiǎoqiáng) | Xiao Qiang / Little Johnny | シャオチャン / リトルジョニー | personal/hero name | E11 | adapted / semantic localization | episode-primary + official-EN verified \| Official English and Japanese preserve both source-person and hero-group surfaces. Qīng uses `小强前辈`; keep source address in dialogue-sensitive work. |
 | NM-035 | 大强 | Dàqiáng | **Big Johnny** (source: Dàqiáng) | Da Qiang / Big Johnny | ダーチャン / ビッグジョニー | personal/family name | E11 | adapted / semantic localization | episode-primary + official-EN verified \| Little Johnny calls him his son; source and localizations retain different family/hero surfaces. |
@@ -308,6 +309,8 @@ Current synthesis uses the audited form; prospective history remains intact.
 The crosswalk has completed its v2.1 language/localization synthesis pass alongside `17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md`. It is the identity appendix for that document and the current retrieval authority for Mandarin-primary names, official English/Japanese surfaces, addresses, titles, organizations, and identity-state distinctions. It remains mutable and must not yet be frozen.
 
 **v2.2 · AV-2026-12-21A.** Earlier appearances in the [formal return](Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§16–20 revise the source column, keeping all 77 keys. W denotes native WEB seconds. “By” gives a bound from a verified occurrence, without certifying the absence of earlier signs. The cast cards for the inheritance arc are E05 W1401.5, E06 W1401 and E07 W1421. A credit can identify the form used by production independently of whether a character has heard it.
+
+**v2.3 · AV-2026-12-21B.** [CY1–9](Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) updates NM-024–026 and 032 in place. No key or localization class changes. Keep NM-022 as an office. A former hero career does not establish the director's name. Apply NM-027–028 retrospectively at E08 W934.667 (`爸`). The unidentified winner stays unnamed at E10 W418–424. Use the later identification of Shang De only for retrospective discussion of the warehouse.
 
 ### Phase 7 evidence-routing audit
 

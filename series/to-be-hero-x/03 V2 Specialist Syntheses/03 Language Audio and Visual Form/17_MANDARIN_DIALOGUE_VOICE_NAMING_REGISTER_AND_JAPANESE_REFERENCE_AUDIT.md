@@ -7,7 +7,7 @@ generation: V2
 phase: 5
 specialist_number: 17
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation and comparisons in §§4, 10–11, 15, 24, 26, 28, 35, 38–40 and 46 including original-speed Mandarin WEB excerpts; E01 native-frame alignment correction under TBHX-AV-E01-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation and comparisons in §§4, 10–11, 15, 24, 26, 28, 35, 38–40 and 46 including original-speed Mandarin WEB excerpts; E01 native-frame alignment correction under TBHX-AV-E01-001, with selected original-speed Mandarin WEB returns under TBHX-AV-E08-001 CY1–9
 canonical_home: 03 V2 Specialist Syntheses/03 Language Audio and Visual Form
 acoustic_scope: Lexical/discourse voice is canonical; pitch, timbre, breath, tempo, vocal placement, laughter, singing technique, and complete character-acoustic profiles remain outside this document unless directly auditioned in a cited local evidence artifact
 primary_claim_keys:
@@ -155,7 +155,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-18
 last_updated: 2026-12-21
-revision: AV-2026-12-21A
+revision: AV-2026-12-21B
 ---
 
 # Mandarin Dialogue, Voice, Naming, Register, and Japanese Reference Audit
@@ -171,7 +171,7 @@ The word **voice** has two different meanings and they must remain separate:
 1. **Discourse voice** — vocabulary, sentence type, self-reference, modality, address, register, metaphor, habitual contrast, and the social position from which a character speaks.
 2. **Acoustic voice** — pitch, timbre, breath, tempo, vocal placement, hesitation, laughter, crying, whisper, projection, overlap, and sung performance.
 
-This document is canonical for the first category. **Revision AV-2026-12-21A** draws on direct listening with sampled moving picture and native stills in selected passages (links in §§38–40). W is seconds on the Mandarin WEB source clock. Acoustic claims remain local to the audition record. Document 19 has the comparative responsibility. No uninterrupted full-season audition is claimed.
+This document is canonical for the first category. **Revision AV-2026-12-21B** extends A and draws on direct listening with sampled moving picture and native stills in selected passages (links in §§27, 38–40). W is seconds on the Mandarin WEB source clock. Acoustic claims remain local to the audition record. Document 19 has the comparative responsibility. No uninterrupted full-season audition is claimed.
 
 The governing thesis is:
 
@@ -454,6 +454,8 @@ The aligned Japanese track often uses `恐怖粒子`, foregrounding particles. M
 
 Compare the E03 W294.583 file on 魔影. The broken line in `恐怖分子` runs across an ordinary designation for a terrorist. A graphic fragment or a search for 分子 would be a bad basis for inferring a substance there. At E10 W1429–1430.2 the Commission's naming formula gives `恐惧` (E08A-06c).
 
+The presenter isolates `恐惧` in the act of naming (CY7). Japanese 341 gives `恐怖粒子`. Preserve the explicit particle reading on that track. The sound and text here do not require it in Mandarin.
+
 **SP17-06 — The Mandarin Fear vocabulary deliberately spans affect, quantification, contagion, research, and violence; a Japanese particle gloss is a secondary explanatory model, not a universal source correction.**
 
 ---
@@ -613,6 +615,8 @@ A story may contain true facts while omitting causal provenance or stripping the
 
 The language of `本意` and `契机` also matters. Intent and occasion are not the same as consequence. A character can have one original intention while an event becomes the occasion for a much larger public effect.
 
+Qīng wants the facts made clear. Micky asks whether what people are already passing around does not count as `事实` (E10 W617.750). Qīng objects to the distortion of her `本意`. Micky moves the test from giving an account of the crash to explaining why she was born lucky (W644.958–648.500). Even `是非`, right and wrong, depends in his account on how others imagine it. Japanese 154–156 shifts the emphasis toward ill will and what passes for truth. Later Micky distinguishes the Fear already there from the `契机`, the occasion Qīng gave it (W846.875–850). The distinction that limits her responsibility is available to the same man who questioned her ability to explain herself. See CY7 and §§27, 38–40.
+
 The mature English synthesis should therefore avoid using “truth” as a magical moral solvent. The source asks who tells, what is omitted, who can answer, and what the disclosure materially permits.
 
 ---
@@ -740,6 +744,12 @@ Her voice centers on fallibility and the burden of useful power. `能犯错的�
 
 Later, Qīng can accept entrusted hope without returning to Sacred Maiden captivity. The change is not from social meaning to pure self-creation, but from imposed obligation to a relation she can answer.
 
+**A condition, a report and a refusal.** In [the E08–10 review](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) CY2, `能` repeats in a list of ordinary liberties, including wearing what she likes (W1116.542). It returns in `能犯错` as the applause gives way to a much smaller voice (W1136–1138). In E09 she uses `能不能` to test what a powerful organization could do for her (§36). In E10 she insists `是属于我的真相 / 必须由我自己去拿回来` (W733.375–737). Both the voice and hardsub start with `是`. She can ask Ken for help finding somebody and still demand the right to retrieve the evidence herself.
+
+Onstage Qīng says `虽然他已经不在了` (E09 W1257.500). At the gate `洛不在了` comes within a report, `他们跟我说` (E10 W325.667–328). Let the next turn decide how far she endorses their account. The director takes up her `亲自` and supplies repentance as the purpose of the visit. She answers `我不相信他已经死了` (W332.167). Marking an absence, reporting another's words and disputing a death are different acts. Keep her belief at the earlier concert open (CY5, CY7).
+
+In the hall Luo can throw `都是托你的福` at her like a curse. Later a single strained turn belongs to Luo through the tease about her height. Qīng answers `讨厌`. Withdraw the intervening exchange in frozen E10 §27 (CY6 W1147–1160, W1391–1396). The teasing is evidence for what becomes possible between them again, with few words to spare.
+
 ---
 
 ## 28. Liu Yuwei / Queen and Bowa: rules, rupture, and competing legitimacy
@@ -756,9 +766,11 @@ Queen’s register is unusually explicit about institutions:
 
 The upper line at E08 W885.75 already carries `我将推翻信赖值体系` while the nearer conversation holds the ear. E11 W357.5 gives the pledge more space. Compare the 28-year formula above E08 W844.5, E11 W315.75 and the explicit date at E13 W172.75. A lost parallel caption can make a later episode seem to introduce a political position for the first time (formal §18.7).
 
+When Liu Zhen reaches the plan for her eighteenth year, Queen’s `爸` cuts across his `我们` (E08 W934.667, CY7). Reject `父亲` in this turn. The address and her claim to set the timetable herself occupy the same exchange. Japanese 205 has `パパ`, later on this clock.
+
 `不破不立` does not celebrate destruction as such. It argues that a failed structure may have to be broken before a new one can be established.
 
-Qīng’s `女王前辈` places Queen inside professional lineage rather than isolated sovereignty. `小青` later marks a familiar relation that her public Queen identity cannot fully explain.
+Qīng's `女王前辈` places Queen in a professional lineage. In E12 Queen thanks her as `小青` (CY7 W558–560). Compare the director addressing the child in E08 W1121.417 and Micky talking about her in E10 W849.500. The familiar form alone cannot specify which of these relationships is at work.
 
 Bowa’s self-description through `无所不用其极` is harsher than a generic line about trying hard. The Japanese witness softens it toward relentless effort. Mandarin better preserves the willingness to use every means.
 
@@ -900,7 +912,7 @@ The Japanese track is most useful when the Mandarin reconstruction is truncated,
 |---|---|---|---|
 | E05 | `自从父母离开我那天起` — since my parents left me | `両親が死んだ` makes death explicit | State that the parents died while noting the Mandarin euphemism |
 | E05 | truncated café belief thesis | fuller semantic direction | Paraphrase the thought; do not fabricate missing Chinese wording |
-| E09 | `我有个条件` — I have one condition | `人を捜せますか？` supplies “can you find someone?” | High-confidence semantic completion; Luo remains contextual inference, not a Chinese quote |
+| E09 | `但我有个条件 / 能不能帮我找个人` (W1078.958, 1080.875) | `人を捜せますか？` corroborates the request | Both lines heard and printed in Mandarin. Ken agrees. Luo remains the likely unnamed person. |
 | E23 | A-Hu’s outward speech | `トラがしゃべってるの？` confirms Xinya hears him speaking | Supports communicative-state change, not a full mechanics explanation |
 
 The rule is narrow: Japanese may establish a missing semantic object or clarify an event when the Mandarin layer is incomplete. It does not become the quoted Mandarin source.
@@ -948,8 +960,9 @@ A current English-facing synthesis should use the official English surface while
 
 Some Japanese lines change emphasis:
 
-- Qīng’s `能犯错的普通人` becomes a more general wish to be ordinary.
+- Qīng’s `能犯错的普通人` becomes a more general wish to be ordinary (E08 Japanese 259).
 - Bowa’s `无所不用其极` is softened toward relentless effort.
+- E10 Japanese 305–308 retains the wife request but loses the message to a daughter printed above a parallel line (CY6 W1320–1324). Japanese 332 has hope where the WEB presenter says `祝福`. Hope also occurs on the portrait and in the crawl. Preserve each surface (CY7 W1400–1411).
 - E18 `恐惧值` becomes particle-oriented `恐怖粒子`.
 - Shang De’s `武器 / 花瓶` becomes `マシン / 人形`.
 - E11’s Trust line foregrounds self-cultivation more strongly than the Mandarin balance between others and self.
@@ -977,7 +990,7 @@ Subtitle alignment and reconstruction can fail in four distinct ways:
 3. **Semantic overcompletion** — a plausible Japanese line tempts the analyst to manufacture exact Chinese wording.
 4. **Interval collapse** — one retained OCR caption occupies an interval containing several different native hardsubs, making a valid secondary passage appear unrelated.
 
-The E01 cue-134 reinspection demonstrates interval collapse rather than establishing a temporal mismatch; the E16 masked-handler issue demonstrates speaker-label overreach. The E09 condition line demonstrates the third risk: the Japanese supplies the missing object, but the Mandarin quote remains only `我有个条件`.
+E01 cue 134 shows interval collapse. E16's masked handler tests speaker labels. E09 provides a necessary check *before* semantic completion. Extend the WEB window past the old quotation boundary. The question itself survives, including `帮我`. What Japanese cannot supply is the missing proper name. Ken's card gives `肯` and `英雄经纪人` at W1057.625. A credit for `米基助理` alone could not do that work (CY7).
 
 A confident audit records the mismatch. It does not hide it for the sake of a smoother bilingual transcript.
 
@@ -1011,7 +1024,7 @@ The most recurrent semantic responsibilities are similarly heterogeneous:
 
 Twenty current English fields remain intentionally unresolved, pending, or inapplicable, mostly around minor persons, historical identities, addresses, items, and organizations. Japanese coverage is broader in some of those cases, but external Japanese aliases cannot manufacture absent Mandarin legal names.
 
-The Phase-5 synthesis pass took the crosswalk to **v2.1** without a row merger. **v2.2** keeps the 77 keys, advances source bounds and resolves the E21 reference at NM-008 (§38). The crosswalk remains `active_provisional` pending the Phase-7 claim-to-source audit and Phase-9 freeze.
+The Phase-5 synthesis pass took the crosswalk to **v2.1** without a row merger. **v2.2** keeps the 77 keys, advances source bounds and resolves the E21 reference at NM-008 (§38). **v2.3** keeps those keys and updates the E08–10 evidence, including Ken and `小青`. The crosswalk remains `active_provisional` pending the Phase-7 claim-to-source audit and Phase-9 freeze.
 
 ---
 
@@ -1167,6 +1180,8 @@ This requirement prevents a familiar analytical error: converting a memorable lo
 
 Formal §§15–20 supersede the October source limits for the cited passages of E05–E07. Use §20 for the remaining limits on AV-D01–07. The second concert view supports Xia Qing as listener. A distinct reaction by Lucky Cyan to the duel remains unverified. A singer’s ability to reach an audience acoustically would not establish that she can see the arena. Document 19 retains the sound and public-voice synthesis.
 
+CY1–9 supersede the intake limits only for the cited E08–10 passages and comparisons. In particular a mouth moves without intelligible words in E09. The E10 return makes an accusation available to viewers. It cannot put those words on the earlier soundtrack or certify how much Luo heard (CY5, CY7–8).
+
 The separate E05–E07 Yan causal audit now supplies that bounded adjudication, retaining the unresolved links of AV-D02/04/07 in formal §20 and Yan §9. Formal construction and causal responsibility cite overlapping sources with distinct responsibilities. No Phase 6–9 task begins from these receipts. The [remaining-arcs integration checkpoint](../../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAINING_ARCS_GEMINI_AV_INTEGRATION_CHECKPOINT.md) routes the newly supplied handoffs and their unresolved source checks.
 
 ---
@@ -1208,7 +1223,7 @@ This audit rejects the following shortcuts:
 | SP17-10 | Performance vocabulary separates artifice, imitation, role, and falsity. | E05–E06 dialogue | High |
 | SP17-11 | E24 causality grammar supports antecedence with resistance, not strict determinism. | Mandarin dialogue + JP witness | High |
 | SP17-12 | X/Zero contrast bounded ordinary role language against apotheotic totalization. | Mandarin dialogue + specialist synthesis | High |
-| SP17-13 | Japanese can complete missing semantic relation only when explicitly labeled as cross-track evidence. | alignment audit | High |
+| SP17-13 | Japanese can complete missing semantic relation only when explicitly labeled as cross-track evidence. | alignment audit after native check, E09 excluded as a completion | High |
 | SP17-14 | Japanese localization may shift metaphor or ontology while preserving scene function. | bilingual comparison | High |
 | SP17-15 | Canonical names must follow semantic responsibility rather than free alternation. | crosswalk + corpus policy | High |
 | SP17-16 | The strongest linguistic ethic is plural, revisable, bounded address: a person may be socially named without being exhausted by the name. | full-series synthesis | High |

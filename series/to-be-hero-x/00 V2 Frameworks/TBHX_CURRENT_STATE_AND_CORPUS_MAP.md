@@ -10,7 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-21
-revision: AV-2026-12-21A.2
+revision: AV-2026-12-21B
 ---
 
 # To Be Hero X V2 — Current State and Corpus Map
@@ -26,17 +26,17 @@ This is the canonical first-read routing surface for the active *To Be Hero X* V
 - **Future authorized episode readings:** [Architecture §10.8](TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md#standing-team-for-a-future-episode-reading) assigns independent episode work and review. [Method §7](TBHX_V2_ANALYTICAL_METHOD.md#7-canonical-episode-document-structure) records their evidence and the principal’s reconciliation.
 - **Sequential readings:** **E01–E24 canonical / prospectively frozen**.
 - **Current phase:** **Phase 5 — language, audio, visual-form, and character-modeling synthesis; active**.
-- **Phase 5 remains at 1/4.** Document 17 is canonical. Original-speed listening and moving-image review now support the named E05–E07 decisions and comparisons in §14. Documents 18 and 19 still require the remaining selected returns and synthesis. Begin 20 only after both are canonical.
+- **Phase 5 remains at 1/4.** Document 17 is canonical. Original-speed listening and moving-image review now support the named E05–E10 decisions and comparisons in §14. Documents 18 and 19 still require the remaining selected returns and synthesis. Begin 20 only after both are canonical.
 - **Completed Phase-5 synthesis:** **Document 17 — Mandarin dialogue, discourse voice, naming, register, and Japanese-reference audit**.
 - **Phase-4 progress:** **5/5 complete / formally closed**.
 - **Completed Phase-4 systems/thematic syntheses:** **Documents 01–05 canonical** — narrative architecture; Trust/Fear social ontology; heroism/legitimacy/dignity/coercion; institutions/political economy; and public narrative/branding/celebrity/myth/collective belief.
 - **Phase-3 specialist progress:** **11/11 complete / formally closed**.
 - **Phase 2:** **closed** after all longitudinal ledgers, claim-confidence stabilization, the V1→V2 audit, and the canonical closure checkpoint.
-- **Phase 3:** **closed** under `TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md`; all eleven architecture-defined character/relationship specialists are canonical, totaling 125,883 current whitespace-delimited words.
-- **Phase 4:** **closed** under `TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md`; all five architecture-defined system/thematic syntheses are canonical, totaling 54,168 current whitespace-delimited words.
+- **Phase 3:** **closed** under `TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md`; all eleven architecture-defined character/relationship specialists are canonical, totaling 127,605 current whitespace-delimited words.
+- **Phase 4:** **closed** under `TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md`; all five architecture-defined system/thematic syntheses are canonical, totaling 54,198 current whitespace-delimited words.
 - **Current claim authority:** Part I of `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md`, containing 145 canonical `P2-CR-*` keys.
 - **Completed Phase-3 specialists:** **06 revision 1.2 + 07 + 08 + 09 + 10 + 11 + 12 + 13 + 14 + 15 + 16**. Specialist 06 separates Lin’s cooperation, the reports of two deaths and the E24 dual entry; 07–15 stabilize the individual and paired character clusters; Specialist 16 closes the sequence by establishing **answerable interdependence** as the cross-arc relational standard across testimony, kinship, mentorship, care, rivalry, alliance, public recognition, and survivable separation.
-- **Next permitted work.** Complete the remaining original-speed sound and picture checks by claim class, then integrate accepted evidence into 18 and 19. The eleven Season 1 Gemini bundles have all been received. Use §14 and the [direct review receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md) for the outstanding claims and publication boundary.
+- **Next permitted work.** Review the remaining E01–04 and E11–14 evidence, then the E15–24 movements and sound. Use §14 and the [E08–10 receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E08-E10_DIRECT_AV_CHECKPOINT.md) for carried limits. All eleven handoffs are in. Integrate accepted results in 18 and 19 under architecture §10.5.
 - **Active evidence intake:** `TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md` under `04 V2 Evidence and Revision` now indexes 16 permanent packets: existing E11-001 and four E05–E07 entries, ten remaining-arc entries, and the paired E09/E24 coin-donor entry `TBHX-AV-E09-001`. The [remaining-arcs checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAINING_ARCS_GEMINI_AV_INTEGRATION_CHECKPOINT.md) records ten matrices, seven supplemental reports, exact inputs, current revisions and outstanding source debts; the [E05–E07 checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_GEMINI_AV_INTEGRATION_CHECKPOINT.md) retains its historical tranche receipt.
 - **V1 status:** `historical_legacy`; all forty imported hypotheses have final dispositions in `V1_TO_V2_REVISION_LEDGER.md`.
 - **Later TV source:** none inside the currently supplied 24-episode Season-1 corpus.
@@ -519,10 +519,10 @@ Canonical artifact:
 - `08_LUCKY_CYAN_HOPE_SURVIVORHOOD_AND_PUBLIC_NEED.md`
 - **Drive ID:** `1-PCA-DU56nUAceUQO__BxRTKsZNVjtOF`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/08_LUCKY_CYAN_HOPE_SURVIVORHOOD_AND_PUBLIC_NEED.md
-- **Current revision:** `AV-2026-10-25-E09-001` — E09/E24 coin-donor reconciliation; see [revision receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_ARCHITECTURE_V1_5_AND_E09_COIN_RECONCILIATION_CHECKPOINT.md#current-specialist-revisions).
-- **SHA-256:** `251e58185d7be4f7834121b672d217a4bc789a4bcebd725dc2aedaf6614f8a65`
-- **Bytes:** 61,116
-- **Current length:** 8,951 whitespace-delimited words
+- **Current revision** [AV-2026-12-21B](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E08-E10_DIRECT_AV_CHECKPOINT.md). Previous revision `AV-2026-10-25-E09-001` — E09/E24 coin-donor reconciliation; see [revision receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_ARCHITECTURE_V1_5_AND_E09_COIN_RECONCILIATION_CHECKPOINT.md#current-specialist-revisions).
+- **SHA-256:** `4a0d144491cf9deb0857b0c990677b7d890271c9ccb19f1b615916f863b6b89f`
+- **Bytes:** 70,964
+- **Current length:** 10,673 whitespace-delimited words
 
 Current governing proposition:
 
@@ -533,7 +533,7 @@ Major conclusions:
 - `我想做一个能犯错的普通人` makes fallibility a direct dignity claim.
 - The Sacred Maiden system is benevolent instrumentalization: sincere public benefit does not settle Qīng's obligation to provide herself as hope infrastructure.
 - Luo/Qīng is a de-totalizing relation built around opposite causal stigmas, survivable failure, shared music, and later recovered provenance.
-- `这是属于我的真相` is a claim to epistemic standing over a history used to define her, not relativism.
+- `是属于我的真相` is a claim to standing over a history used to define Qīng (E10 WEB 733.375–737, CY7).
 - The recorder restores the dead as intentional agents and distinguishes entrusted hope from extractive hope without proving a universal luck mechanism.
 - Queen explicitly recognizes Qīng's singing, not her luck utility, as what gave her strength and brought her out of gloom.
 - Later Lucky Cyan heroism distributes care through cooperation with Queen and the Johnnies rather than requiring Qīng to embody hope alone.
@@ -846,7 +846,7 @@ Canonical closure:
 - `TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md`
 - **Drive ID:** `1m5DrG9PMDsJWd8qNy3W3m8RSBSGsuGd8`
 - **Drive URL:** ../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md
-- **Closed specialist corpus:** 11/11 architecture-defined artifacts, 125,883 current whitespace-delimited words.
+- **Closed specialist corpus:** 11/11 architecture-defined artifacts, 127,605 current whitespace-delimited words.
 
 Phase 3 establishes:
 
@@ -1068,7 +1068,7 @@ Canonical closure artifact:
 - `TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md`
 - **Drive ID:** `1GwhBN5PBKPO1gZZgKWLhH0yPkb4hP6wC`
 - **Drive URL:** ../99%20V2%20Archive%20and%20Delivery/TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md
-- **Closed system/thematic corpus:** 5/5 architecture-defined artifacts, 54,168 current whitespace-delimited words.
+- **Closed system/thematic corpus:** 5/5 architecture-defined artifacts, 54,198 current whitespace-delimited words.
 
 Phase 4 establishes:
 
@@ -1090,10 +1090,10 @@ Canonical artifact:
 - **Drive ID:** `13z_uNfrjV7GBcO6XaZ5ivn01fdjC6jA7`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/03%20Language%20Audio%20and%20Visual%20Form/17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md
 - **Canonical home:** `03 V2 Specialist Syntheses/03 Language Audio and Visual Form`
-- **Current revision** [AV-2026-12-21A](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md) for Document 17. Prior `AV-2026-10-25` — bounded remaining-arc corrections; see [revision receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAINING_ARCS_GEMINI_AV_INTEGRATION_CHECKPOINT.md#current-specialist-revisions).
-- **SHA-256:** `614e856c1e58efdfa68f8e29adb38caa3cf475dd598599e847110a41878d793d`
-- **Bytes:** 75,086
-- **Current length:** 10,530 whitespace-delimited words
+- **Current revision** [AV-2026-12-21B](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E08-E10_DIRECT_AV_CHECKPOINT.md). Previous revision [AV-2026-12-21A](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md). Earlier revision `AV-2026-10-25` — bounded remaining-arc corrections; see [revision receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAINING_ARCS_GEMINI_AV_INTEGRATION_CHECKPOINT.md#current-specialist-revisions).
+- **SHA-256:** `0d91979064e69fa094ff4e4af50f7240e54b66da490fd67eb234d43d996851d0`
+- **Bytes:** 78,936
+- **Current length:** 11,120 whitespace-delimited words
 - **Claim routing:** 108 resolved `P2-CR-*` keys
 
 Current governing proposition:
@@ -1126,12 +1126,12 @@ Original completion checkpoint (archival):
 
 ### Naming/localization crosswalk — Phase-5 pass complete, not frozen
 
-`TBHX_NAME_LOCALIZATION_CROSSWALK.md` was updated in place to **v2.2**.
+`TBHX_NAME_LOCALIZATION_CROSSWALK.md` was updated in place to **v2.3**.
 
 - **Drive ID:** `1XU_L2r5wsDW9g-lWboaFlw3GvgbKmzb5`
 - **Status:** `active_provisional`
 - **Rows:** 77
-- **SHA-256:** `184adb8a58cf897eb9093994cf0aeeb22e62a24e2b4d26d6819786a93ab39572`
+- **SHA-256:** `a34078837c2ce190c8c2ef845f6343a41e96ef7bfedd5d803318fb7bb4c4e537`
 
 The Phase-5 pass preserves all row-level identity separations while formalizing four Japanese-reference functions: semantic completion, interpretive sharpening, independent localization, and source flattening/shift. Japanese remains a secondary semantic/timing witness, not Mandarin lexical authority. Phase 7 must still perform the second claim-to-source/locator audit; Phase 9 alone may freeze the crosswalk as archival `canonical` authority.
 
@@ -1187,7 +1187,15 @@ The [CH-E24-01 correction](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_CH_E24_
 
 - In the formal audit §§15–20 use original-speed Mandarin with time-ordered sampled picture, source frames and measurements, each at the resolution stated. Yang stays to protect Yòuzi. The call comes after contact and electrical effects. The regular 1 holds for 14 presentations, the separate wrist 1 for 47. The E06 waiting condition is audible. The proposed agency name is absent at its claimed location. Treat the assault, duel, remembered voices and Yan’s part in the disposal with the limits in §§17–18 and Yan §9.
 - Formal §§18.7–8, the E01–04 audit FM1–3 and E24 audit §6 bind the chronology in §5 to the witnesses. E07 headlines already link E-Soul with the defeat of Zero. X’s historical presentation puts that event in the year before the Commission. The 21st is secure as ordinal. The Year 41 Smile clipping is evidence for the eve, leaving the date of the contest open. Keep Firm Man’s conflicting rescue districts and separate the two death reports. The island report concerns Xiao Yueqing.
-- **Carry forward.** E07 individual response by Lucky Cyan (`AV-D03`), later call division, exact shot count and investigative chain remain open. No untested clock conversion, complete music attribution or season-wide audition follows. Continue by matrix, especially E08–10 D1/D3/D4 and E24 D01/D02/D04, with the intermediate and later arcs’ listening and movement limits. See formal §20.3 for the full E05–07 restrictions. Use only supported claims in 18–19.
+- **Carry forward.** E07 individual response by Lucky Cyan (`AV-D03`), later call division, exact shot count and investigative chain remain open. No untested clock conversion, complete music attribution or season-wide audition follows. See formal §20.3.
+
+### Direct review of E08–10 · 2026-12-21
+
+The [AV-2026-12-21B receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E08-E10_DIRECT_AV_CHECKPOINT.md) records 18 channel decisions and related returns under `TBHX-AV-E08-001`. Use [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) for W in seconds, sample rates, credits, methods and limits. The same 145 master keys govern. Specialist 08 and Document 17 are revised. The active crosswalk keeps 77 keys. The earlier paired ruling on civilian X stands.
+
+- Year 23 anchors the crash report. Year 36 introduces the radio announcement of a coming concert. Withdraw the live relay. E10 most likely returns to the private disclosure first seen and partly withheld in E09. Leave the earlier words open.
+- Ken’s offer elicits a request in Mandarin. The director tries to complete Qīng’s sentence at the gate. In the hall the game with Luo precedes playback, and recovery is under way before the clasp. The room conversation about the song returns after the family farewell. Neither first composition nor infant recall follows.
+- Carry `E08A-D1` for exact numbers and unverified print, `D3` for specific protection, object continuity and mechanism, `D4` for missing speech, song and performer limits. Use the verified parts of CY9 in 18–19. Next take the remaining early and middle matrices, then E15–24 including `E24-D01/D02/D04`. No phase advance.
 
 ## 15. Protected full-series questions
 
@@ -1217,7 +1225,7 @@ For current analysis:
 6. for public narrative, branding, celebrity, myth, collective belief, testimony, privacy, or public memory, read `05_PUBLIC_NARRATIVE_BRANDING_CELEBRITY_MYTH_AND_COLLECTIVE_BELIEF.md`;
 7. for Mandarin identity grammar, lexical/discourse voice, address, naming, register, translation discipline, or Japanese-reference comparison, read `17_MANDARIN_DIALOGUE_VOICE_NAMING_REGISTER_AND_JAPANESE_REFERENCE_AUDIT.md`;
 8. for hypothetical or novel-situation reconstruction of character behavior, personality, likely decision-making, and speech, read `TBHX_V2_CHARACTER_RECONSTRUCTION_METHOD.md` for how models are built and bounded; after Phase-5 completion, read `20_CHARACTER_BEHAVIOR_PERSONALITY_SPEECH_AND_SITUATIONAL_MODELING_REFERENCE.md`, then escalate to Documents 17–19 and direct audiovisual evidence when acoustic/gesture/timing precision matters, and to the relevant Phase-3 specialist for literary authority;
-9. for identity resolution across Mandarin, canonical V2 forms, official English, and Japanese surfaces, use `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.2;
+9. for identity resolution across Mandarin, canonical V2 forms, official English, and Japanese surfaces, use `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.3;
 10. for cross-arc relationship, alliance, mentorship, testimony, or recognition questions, read `16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md`;
 11. use `TBHX_V2_PHASE4_CLOSURE_CHECKPOINT.md` and `TBHX_V2_PHASE5_17_LANGUAGE_VOICE_NAMING_CHECKPOINT.md` to verify the current transition state;
 12. use `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md` Part I to identify current claim wording and topical home;

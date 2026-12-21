@@ -4,7 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
-targeted_revision: AV-2026-12-21A
+last_updated: 2026-12-21
+targeted_revision: AV-2026-12-21B
 ---
 
 # Trust, Fear, and Power Mechanics Ledger
@@ -1303,6 +1304,15 @@ Source identity, hashes, native locators, pre-edit findings `GAV-01/02/14/19`, a
 For current use, this correction supersedes only the E10 naming wording in historical **`TF-E10-01`**, **`TF-E10-05`**, **E10 explicit non-findings**, and the E10 naming backreference in **`TF-E14-01`**. Their earlier text remains unchanged as prospective history; retrieve this current qualification rather than using those passages to quote `恐惧粒子` as this scene's formal name. The distinction between Fear's prior existence and its institutional naming, and the opposition between Fear and Trust, retain their existing evidence and scope.
 
 The correction does not alter `TF-E14-01`'s extraction, storage, containment and research claims, later particle/material manifestations, or `P2-TF-11/12`. Those remain governed by their own source evidence. It does not disprove particle terminology elsewhere, globally rename Fear particles, or settle Fear's physical ontology. The audit preserves the source limits and remaining continuous/audio obligations.
+
+## A test with a returning object · AV-2026-12-21B
+
+In [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) the following results qualify the episode entries (`P2-CR-M10`, `P2-CR-M19`).
+
+- **TF-041–045.** Two positions on Luo's wrist, many on Qīng's (E08 W1063–1085). Reject 4387 and 66 as established readings. A partly hidden and changing display supplies no mapping from people to units. Luo's description of luck as imperfect (W1424.125) can license a mistake between friends without establishing how often the power fails.
+- **TF-048–051.** In E09 the driver wakes before Luo calls attention to the jinx. He admits sleep after the collision. The cause of sleep, extent of control and director's possible protection remain open (W494–547). A report of luck from hearing a song is in circulation by W921.625. Ken can call attention to Trust even while the singer denies her ability to give luck (W1042–1054). Its component sources remain unknown.
+- **TF-E10-01/03/05–07.** Ken reports a new low and ranking risk. Withdraw a measured rank drop at W577–594. Liu Zhen's surprise about the speech meets Micky's distinction between existing Fear and a precipitating occasion (W839–850). Preserve it as Micky's account. Seventh place is reported and displayed after the reversal. The Commission names `恐惧` in voice and print (W1415–1430). Japanese 341 gives `恐怖粒子`. The dated correction above remains the record of the first check.
+- **TF-E10-04/08.** Spray and clover marks can accompany a tactic. The disc changes direction on its edge. A cut to the desk interrupts any demonstration of continuous guidance (W1091–1116). The later throw reuses the childhood game after Qīng has pressed at the console. Light and cabin sound follow water. The stand is low during the first calls. Luo lifts it again as they continue. The weapon coming down, the change in his eye, the later offer of a hand and their clasp are distinct events (W1181–1242, W1365–1396). Do not derive a guaranteed evasion radius, an electrical repair or a unique cure from this sequence.
 
 ## P2-TF master rule table
 

@@ -5,6 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
+revision: AV-2026-12-21B
 ---
 
 # Character, Relationship, and Recognition Ledger
@@ -1076,6 +1077,15 @@ Corrections for current use of the earlier entries. W is elapsed Mandarin WEB ti
 - **CRR-030–032.** At E07 W510–519 Xia gives the circuit its author. The dangers of the double-edged move come from Yang (W578–598). Her dissent on the shore outlasts his low yes (W748–785). Shang’s offer of a VIP place returns on the soundtrack without putting him securely inside the helmet facing us (W1192–1203). Nor does the repetition give us Xia’s answer to his confession. The matched hands bring a third person into the duel as a loss shared by Xia and Yang. Compare the emptied room and tickets, W1220–1249 (formal §§18.2–5, `P2-CR-R10/F11`). This cannot establish what the singer sees.
 - **CRR-033–035.** Yang asks Yan what the publicity costs (W996–1000). He knows something of the work behind demand. His plea to Shang’s father and the suspicion reaching even Xia (W104–156, 268–355) make the audience’s later access to Yan’s methods especially damaging. They give us no proof that Yang already knew the same things. Keep the veteran’s pressure distinct from a willing handover, and the later proposal against Ghostblade distinct from knowledge of how Shang died ([Yan audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_YAN_MO_RETROSPECTIVE_AV_EVIDENCE_AUDIT.md) §9, formal §§18.1, 18.3, 18.6, 18.8, `P2-CR-CH03/CH16/I13`).
 - **Lin / Xiao and Nice** ([E24 audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6). At W63–89, the suicide revelation concerns Nice and the justice promise concerns Xiao. Lin is named as a partner in the search for truth. The claim about his agreement comes from Shang De. The second report (W104–112.5) presents official cooperation. It leaves Lin’s own account, the terms and Xiao’s fate open. E24-C10–11 complicate linear succession without giving Original Nice a retrospective voice in it (`P2-CR-CH01/CH02/I03`).
+
+### AV-2026-12-21B · Who gets to finish a sentence?
+
+Use [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) for these present readings (`P2-CR-R11`, `P2-CR-CH04`).
+
+- **E08 CRR-036–041.** The graduate's `爸` cuts across Liu Zhen's plural plans (W934.667). Identify Queen retrospectively. The director's protection against Zhao can coexist with correction, the demand to sing better and the threat under the credits. Luo makes room for a preference before he makes a game of it. The wish to be able to make a mistake is heard over his face (W1136–1138).
+- **E09 CR-036–041.** Luo's grip and injunction to run give Qīng a chance to get away. The director's hand on Luo's head before the vehicle hides them and his bent arm afterwards are compatible with protection and restraint (W505–547). No specific shielding load. At the fountain Qīng plays a song Luo claims. At the concert she credits an unnamed friend. The radio has already announced that concert as forthcoming. Withdraw any claim that Luo heard her address. Ken agrees to help find someone (W1080–1083). She and Qīng name no one.
+- **CRR-E10-01/02/04.** The director tries to finish Qīng's sentence for her. She disputes Luo's death. Luo is inside. The following accusation most likely returns to the earlier approach by the radio (W325–387). Do not let the director decide how much each knew. In the hall Qīng says she sought clues. A family practice of singing and the farewell make the couple's connection to Luo clear. The old room returns. The recognition question is old too. We hear a fresh exchange after the stand falls, when Luo teases and she replies `讨厌` (W1334–1396). Their trust in one another here leaves permanent recovery open.
+- **CRR-E10-03/05/06 and E12 CRR-053.** Queen’s reply reads `带我走出了阴霾` (E10 W676.750 and E12 W471.667). She identifies a route to surviving sound. In E12 she asks Liu Zhen about the copy he obtained (W430–434). He is her likely source for its location. No answer is heard before the cut. She names the custodian at W563–568. Ken warns Qīng against the trip. Micky permits it. Qīng has already volunteered.
 
 ## P2-RR-01 — recognition is not the same as accurate identification
 

@@ -5,6 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
+revision: AV-2026-12-21B
 ---
 
 # Hero Image, Personhood, and Identity Ledger
@@ -1036,6 +1037,15 @@ Read the following as corrections and qualifications for reuse of the episode en
 - **E03 HI-010–013.** Read the file at W292.5 beside the monument at W362 ([FM1–3](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md)). A professional record tells us what happens when the hero tries to sleep or use the toilet. It hides the personal name. The monument makes the restriction into an ideal. The dates allow us to see that becoming unable to fall and becoming the model tenth hero have a history, even with the rescue district disputed. Compare the later political value of his high visibility (E21 W443–450).
 - **E05 ID-05A to E07 HI-024–029** ([formal audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§16–18, `P2-CR-P10/CH03/CH16/M05`). Yang’s arm can light before Yòuzi calls. Yang has already stayed in danger for the child. The role name then calls out something more than the mechanism in the glove (E05 W1189–1236). At the steps Xia addresses an uncovered face as E-Soul. Shang calls that person Yang Cheng. Neither needs a public vote to do this (W1350–1378). In E07 W748–785 Yang answers for **himself**, then speaks of the one carrying thousands of people’s Trust in the **third person** before returning to a choice he can make. HI-027 stands with that qualification. The veteran’s refusal of rank as his purpose also survives his eventual appearance. We never hear him accept the terms during the pitch (W418–505). Keep death and a reported merger of Trust together. Retire the causal law implicit in E07 HI-029. The editing can make a settlement look inevitable while leaving the decisive act disputed.
 - **HI-E24-03 · REJECT legalization.** The [E24 audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6 (W63–89, 104–112.5) separates news of Nice’s suicide, the promise of justice for Xiao and formal cooperation with Lin. The name Lin reclaimed allows Treeman to clean its own badge. No grant of the Nice identity is specified. C10–11 distinguish a visibly fissured Nice entrant and an attributed report of dual entry from the unsettled question of the predecessor’s personal continuity. The contrast with E-Soul now has sharper edges. Two people can remain publicly distinguishable even when a firm has a stake in presenting both (`P2-CR-CH01/CH02/I03`).
+
+### AV-2026-12-21B · A public role and a private debt
+
+For current use of E08 HI-029–034, E09 HI-037–039 and HI-E10-01–05 see [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) (`P2-CR-P11`, `P2-CR-CH04`).
+
+1. Between correction of a girl's appearance and her plea to be able to make a mistake, the director can use an affectionate form of her name (E08 W1121–1138). Affection is compatible with discipline. The children's laughter after the unexpected spray makes a better case for fallibility than an exact reading of either wrist would.
+2. Ken gets a condition in Mandarin. On stage Qīng can tell an audience what a friend did for her without revealing his name (E09 W1078–1083, W1257–1271). E10 gives us a listener who still has to ask (W253.750). The driver understands her gratitude well enough to ask about its recipient.
+3. Ken has made independence itself a selling point. Later the agent wants another hero sent. `是属于我的真相 / 必须由我自己去拿回来` is the answer (E10 W733.375–737). Correct the opening of HI-E10-02. Micky sees a way back for the brand. Qīng insists on her own participation before he endorses it.
+4. Distinct passengers ask for messages to be carried. Both children are implicated in a family song without an established original writer. The presenter can gather plural wishes into one blessing and connect it to restored popularity without speaking for every passenger (W1277–1336, W1396–1419).
 
 ## P2-HI-01 — personhood is not identical to public legibility
 

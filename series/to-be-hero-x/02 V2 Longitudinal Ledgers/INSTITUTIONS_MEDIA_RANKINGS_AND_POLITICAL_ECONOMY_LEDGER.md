@@ -5,6 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
+revision: AV-2026-12-21B
 ---
 
 # Institutions, Media, Rankings, and Political Economy Ledger
@@ -916,6 +917,15 @@ The weight of evidence differs across these examples. Read them under `P2-CR-I02
 ### Current source qualification — E10 official naming
 
 Post-freeze naming erratum (2026-10-25; `TBHX-AV-E08-001`): the accepted native-frame checks at E10 WEB `00:23:49.000` and `00:23:50.200` show `联合会正式把它命名为`, followed by `恐惧`. The displayed official name in this scene is therefore **Fear (`恐惧`)**. This supersedes only the “names Fear Particles” wording in historical `IP-E10-06`; that row remains preserved as episode-local history. It does not settle particle terminology or imagery in other scenes. The institutional argument that public official naming lags Liu Zhen and Micky’s private strategic knowledge remains unchanged. See the [E08–E10 handoff audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md), native-observation table and `E08A-06c`.
+
+### AV-2026-12-21B · What the agency offers
+
+Read IM-032–037 and IP-E10-01–07 under [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md). W counts Mandarin WEB seconds. The Commission's naming of Fear is also heard at W1429–1430.25.
+
+- In E09 Luo reports a plan to raise heroes on hearsay. He also says the director once became a hero. Public visibility was brief (W161–186). The cover and dissolve in E09 and the fractured portrait in E10 support that career. Founding rationale, end of service and formal rank remain open.
+- Petitioners have found the singer before the agent steps in. At W1042–1088 Ken points to the wrist and presents a card after Qīng says she cannot bestow luck. The request to help find someone is in Mandarin. Ken agrees. Keep bargaining leverage separate from a signed contract and evidence of staff actually searching. On stage Qīng credits a friend, leaving him unnamed.
+- Ken is the one selling independence as desirable to an audience (E10 W93–108). She also reports a Trust low, the risk of dropping off the rankings and ticket refunds (W576–594). No secure exact rank on the tablet. The risk of seeming guilty counts against cancellation for Micky. He tests what a press conference could prove. Ken proposes sending someone else. Micky endorses the trip and sees an opening for recovery (W725–744). Keep their positions distinct from Qīng's purpose in making it.
+- An earlier request for discretion gives the director power over what he tells Luo. The return to the private approach at W361–387 is the best source for the charge. The radio scene alone supplies no words at the mouth close-up. After the crisis Micky's warning carries across a cut. Comparison with E03, E11 and E24 identifies Shang De at the warehouse. The pictured visitor neither delivers the warning nor discloses the extent of his interest. Keep any specific operation open.
 
 ### Current source qualifications — E18 research display and E24 public ranking account
 

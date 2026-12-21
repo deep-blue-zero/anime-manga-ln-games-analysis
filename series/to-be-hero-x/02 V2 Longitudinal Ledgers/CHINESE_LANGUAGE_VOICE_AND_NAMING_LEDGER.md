@@ -11,7 +11,7 @@ status: canonical
 source_boundary: Mandarin hardsub reconstruction and visible Chinese text through E24; aligned Japanese captions as secondary witness; official multilingual naming sources used only for crosswalk reconciliation; E01 and E10 post-freeze native hardsub samples under TBHX-AV-E01-001 and TBHX-AV-E08-001
 primary_language: Mandarin Chinese
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03A stabilizes lexical/register evidence but does not claim a fresh full-season acoustic audition
-targeted_revision: AV-2026-12-21A, Mandarin WEB listening and native text checks per §14
+targeted_revision: AV-2026-12-21B extends AV-2026-12-21A, Mandarin WEB listening and native text checks per §14
 crosswalk_file: TBHX_NAME_LOCALIZATION_CROSSWALK.md
 naming_policy_revision: 2026-08-16_phase2_t03a_first_systematic_audit
 supersedes: []
@@ -282,7 +282,7 @@ Zero’s vocabulary moves toward godhood, totality, sovereignty, history, and fa
 
 ## 11. Naming and localization policy after the first full audit
 
-Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.2.
+Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.3.
 
 Use one form per semantic responsibility rather than one form per character regardless of context:
 
@@ -380,6 +380,15 @@ The announcement at E05 W694–704 audibly names Shang Chao too. At E06 W1104.5,
 E07 cues 227–235 preserve calls of **尚超 / 夏晴**, confession, VIP invitation and Yang's declaration. Repeated audio separates the E05 presenter naming Shang from Shang addressing Xia and offering a VIP place (E07 W1196.41–1200.24). The frontal helmet at W1198.25 is one of two passing figures. Withdraw the earlier visual identification as Shang. Japanese labels favour him for the ensuing calls too. Their exact Mandarin division stays OPEN. The derived ASS `Name` statuses are QA metadata. An exact-match default cannot identify a speaker (formal §18.4).
 
 Source hashes, actual witness identities, rejected report claims, and cue-number corrections are in [formal audit §§2–3/5/7/9 and 15–20](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md). This is a current-source qualification; the prospective entries below remain preserved.
+
+### E08–10 · AV-2026-12-21B
+
+Apply these corrections to the preserved entries below and to the October limits for the cited passages. W is Mandarin WEB seconds. See [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) and Document 17 §§27–28, 36, 39–40.
+
+- **E08, NM-E08-05/06.** `爸` overlaps `我们` at W934.667. The correction of the timetable belongs to the graduate. `小青` already occurs at W1121.417. Recover `能穿想穿的衣服` at W1116.542 within Qīng's account of what she wants to be able to do. Keep `能犯错` (W1136.500–1138.250) where Japanese 259 generalizes. For the later spelling of Luo, Micky's name and Ken's agency see NM-024–026. Qīng tells Luo the director has compared her to a hero. It is Qīng who asks `为什么一定要是我` at W1108.375. Luo hopes to be a hero (W1095.750).
+- **E09 CL-062, 065–066.** Correct the pronoun for Ken. Her card at W1057.625 prints `肯`. E09 W1078.958–1082.5 gives `但我有个条件 / 能不能帮我找个人` in Mandarin, sound and picture. The Japanese question confirms it. Ken agrees. The person sought is unnamed, probably Luo. `联合36年` dates the succeeding tower and radio (W1088). `不久之后` puts the first concert ahead. Restore the last `运` in the earlier hearing rumor (W921.625). Treat `虽然他已经不在了` (W1257.500) as compatible with mourning. At the gate it is Qīng who reports `洛不在了` as something she has been told and says `我不相信他已经死了` (E10 W325.667–333).
+- **CL-E10-01–07.** Ken delivers the contrast with a self-reliant woman (W93–108) and warns against going (W725–732). Keep Qīng's proposed benefit as one possibility before interruption (W309–325). Micky asks about `事实` (W617.750). Qīng protests distortion of `本意`. Read `是属于我的真相 / 必须由我自己去拿回来` at W733.375–737. Withdraw initial `这`. Micky permits it and sees their best chance of a comeback (W742.875). In the later exchange he answers Liu Zhen with the distinction between existing Fear and `契机` (W846.875–850).
+- **CL-E10-09–10.** The Commission's `恐惧` is audible too. Japanese 341 gives `恐怖粒子`. The family sang to its child. The cabin performance opens low, most likely Luo's father. Leave the rest of the division open. The question about familiarity is from the earlier room. A lone teasing turn by Luo and Qīng's `讨厌` restore their ease only in part (W1391–1396). In the report read `祝福` in the voice and yellow line, `希望` also on other surfaces. Use `带` in Queen's `带我走出了阴霾` (E10 W676.750, E12 W471.667).
 
 ## 15. Prospective episode ledger — preserved
 
