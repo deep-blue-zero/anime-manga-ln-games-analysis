@@ -5,6 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
+revision: AV-2026-12-21A.1
 ---
 
 # Broadcast Order and Diegetic Chronology Ledger
@@ -895,9 +896,11 @@ This section is the **current Phase-2 routing authority** for chronology.
 
 **Post-freeze ordinal correction (2026-10-25; `TBHX-AV-E01-001`):** the final present-line convergence is the **21st ranking tournament**. This supersedes "twentieth" in the preserved `CH-E24-05` formulation above; the earlier episode records remain historical evidence. An independently decoded native Bilibili E04 frame at **source 00:24:28.000** displays `距离第21届排位赛还剩15天` and the English `15 DAYS LEFT UNTIL THE 21ST HEROES TOURNAMENT`, confirming E04 item 16. The native E20 frame at **source 00:23:55.580** instead displays `第20届排位赛暂停`: that suspension belongs to the earlier ruins-history point and must not be substituted for the later tournament's ordinal. These source locators use the distinct Bilibili WEB-DL clock, not the DB Blu-ray clock. The ordinal correction does not establish an absolute Union year or settle the full E01–E07 inter-arc order. The [E01–E04 handoff audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) records the received report's separate evidence limits.
 
-**Post-freeze E10 naming correction (2026-10-25; `TBHX-AV-E08-001`):** the current wording of the E10 naming event is that the Commission formally names the energy **`恐惧` / Fear**. This supersedes only the `恐惧粒子` / Fear Particles wording in preserved E10 sequence item 13 above; the episode-local record remains historical evidence. Independently decoded native Bilibili E10 stills at **WEB source 00:23:49.000** and **00:23:50.200** display `联合会正式把它命名为`, then `恐惧`. This is a correction to the displayed Chinese name in that scene, not an independent Mandarin-audio transcription or a claim that no other passage or adaptation uses particle terminology. The [E08–E10 handoff audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md), findings `E08A-06c` and `E08A-19`, preserves the source and verification limits. These locators use the Bilibili WEB-DL clock, not the DB Blu-ray clock.
+**Post-freeze E10 naming correction (2026-10-25; `TBHX-AV-E08-001`):** the current wording of the E10 naming event is that the Association formally names the energy **`恐惧` / Fear**. This supersedes only the `恐惧粒子` / Fear Particles wording in preserved E10 sequence item 13 above; the episode-local record remains historical evidence. Independently decoded native Bilibili E10 stills at **WEB source 00:23:49.000** and **00:23:50.200** display `联合会正式把它命名为`, then `恐惧`. This is a correction to the displayed Chinese name in that scene, not an independent Mandarin-audio transcription or a claim that no other passage or adaptation uses particle terminology. The [E08–E10 handoff audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md), findings `E08A-06c` and `E08A-19`, preserves the source and verification limits. These locators use the Bilibili WEB-DL clock, not the DB Blu-ray clock.
 
 The earlier episode sections remain valuable because they preserve what could be known at each prospective broadcast boundary. They are not rewritten away when later episodes reveal that an event occurred earlier.
+
+**Terminology today.** Read “Association” in the dated E10 correction as the Commission (`联合会`, NM-042). The naming of Fear stands.
 
 Phase 2 therefore preserves two distinct maps:
 
@@ -1026,6 +1029,8 @@ In the aftermath of the ruins, Yan cultivates Liang Long. The pendant's family h
 This is now the strongest full-series placement of E20–E23: **causally before E01 despite being broadcast near the end of the season.**
 
 ### G. Two successions in reverse order
+
+**AV-2026-12-21A.1 · `REVISE`.** The prior G placed Lin’s public disclosure before the E-Soul contest. The claim ledger §7.2 records the change to the likely event order and its dependence on the E19 identification (formal §18.8).
 
 **Yang Cheng.** The internally marked sixteen years lead to the stage actor and the anniversary contest. Placing adult Yang after the Year 34 company changes fits Yan's power at MG. The advertised 37 years of disuse since the blow against Zero would fit Year 37 if counted like Queen's interval. Treat both placements as inferences of different strength. The name's 34 years do not measure the same thing. Nor does Lucky Cyan's presence suffice to equate concerts.
 

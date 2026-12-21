@@ -103,7 +103,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-21
-revision: AV-2026-12-21A
+revision: AV-2026-12-21A.1
 ---
 
 # Narrative Architecture, Chronology, Perspective, and Recontextualization
@@ -126,6 +126,8 @@ A chronological rearrangement can be useful for causal study. It cannot replace 
 **Post-freeze revision (2026-10-25; `REVISE` E15 naming and later provenance):** A-Sheng is already named in E15's opening mission account. The native WEB frame at `00:01:33.000` reads `阿生是我完成的第175项任务` (A-Sheng was Ghostblade's 175th completed assignment). The [E15–E16 handoff audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) records that witness. The sentence below therefore replaces “anonymous mission target” with the distinction between an early named target and his later, fuller family biography; E17 does not disclose his name for the first time.
 
 **Revision AV-2026-12-21A.** The two successions have a probable order (§6). Read the calendars against their bearers and the news against its sources (§§14, 17, 25–26). W denotes seconds from Mandarin WEB start. Use the [formal audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§16–18, E01–04 audit FM1–3, [E24 audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6 and P2-CH-01–05 with `P2-CR-C01–08/C11`. These results revise current use of the prospective accounts.
+
+**Revision AV-2026-12-21A.1.** Qīng (`青`, Lucky Cyan) and Xia Qing (`夏晴`) are distinct. The naming crosswalk also governs the Commission and Treeman Group in this reading (NM-014, 019–020, 042, 068).
 
 The governing thesis is:
 
@@ -271,18 +273,18 @@ The viewer has more of the founding account at the duel than may first be appare
 
 Lucky Cyan's arc uses a different relation between chronology and public story.
 
-The air disaster comes first as traumatic origin and suppressed report. Liu Zhen hides the surviving child. The orphanage transforms Qings gift into a sacred public function. Luo helps create an escape and a musical relation. DOS later turns the self-authored musical life into a viable public career.
+The air disaster comes first as traumatic origin and suppressed report. Liu Zhen hides the surviving child. The orphanage transforms Qīng’s gift into a sacred public function. Luo helps create an escape and a musical relation. DOS later turns the self-authored musical life into a viable public career.
 
-The crisis in E10 depends on a false causal connection built from real fragments. Qing survived. Others died. Misfortune appears around her. The rumor does not invent every fact; it organizes correlation into a moral law. Fear then helps make the law self-confirming.
+The crisis in E10 depends on a false causal connection built from real fragments. Qīng survived. Others died. Misfortune appears around her. The rumor does not invent every fact; it organizes correlation into a moral law. Fear then helps make the law self-confirming.
 
-The flight recorder reverses the public trajectory not by revealing that the crash never happened, but by restoring the passengers as active persons who urged Qing to live. It changes the causal and relational meaning of survival.
+The flight recorder reverses the public trajectory not by revealing that the crash never happened, but by restoring the passengers as active persons who urged Qīng to live. It changes the causal and relational meaning of survival.
 
 This is a model of recontextualization rather than simple correction:
 
 - the visible event remains;
 - the earlier public story produced real Fear and violence;
 - the recovered evidence restores agency to the dead;
-- Qing can answer inherited hope rather than merely serve it.
+- Qīng can answer inherited hope rather than merely serve it.
 
 The arc makes material objects into temporal witnesses. The recorder carries a past relation into a public present where the original speakers can no longer defend themselves.
 
@@ -298,9 +300,9 @@ E11 moves through education, public doctrine, hero-system entry, FOMO developmen
 
 But the pledge is visible earlier. At E08 W885.75, while attending to a child, a viewer can read what Queen plans for the Trust system. At E11 W357.5 an audience gets to hear it clearly. At E13 W172.75 it is the opening of that address, the date card and a child's response that matter. The order here is one of changing emphasis, with a viewer's missed discovery built in as a possibility (formal §18.7).
 
-The unknown challenger then defeats Queen and becomes X before the system can explain who the bearer is. E12 begins with the media storm and Bowa's causally overconfident interpretation. Queen's private collapse follows, then Liu Zhen's confession, Qing's song, and Queen's return to action.
+The unknown challenger then defeats Queen and becomes X before the system can explain who the bearer is. E12 begins with the media storm and Bowa's causally overconfident interpretation. Queen's private collapse follows, then Liu Zhen's confession, Qīng’s song, and Queen's return to action.
 
-The architecture matters because Queen's recovery does not restore the earlier self. The later relation with Qing creates internal plurality after the narrative has shown the failure of solitary mastery.
+The architecture matters because Queen's recovery does not restore the earlier self. The later relation with Qīng creates internal plurality after the narrative has shown the failure of solitary mastery.
 
 The E11 targeted audiovisual evidence adds duration and bodily contraction to the defeat's significance. It does not prove Queen's political diagnosis false. It shows that the encounter reaches beneath doctrine into the survival strategy by which competence had become safety.
 
@@ -366,9 +368,9 @@ The public account is not wholly fabricated. Little Johnny does de-escalate Big 
 
 ## 12. E19-E20: convergence without homogenization
 
-E19 and E20 draw multiple arcs into the same causal zone: Queen and Qing, Ghostblade and the Johnnies, Luo Li and Luo Tong, Yan Mo, the research team, Original Nice, and the ruins.
+E19 and E20 draw multiple arcs into the same causal zone: Queen and Qīng, Ghostblade and the Johnnies, Luo Li and Luo Tong, Yan Mo, the research team, Original Nice, and the ruins.
 
-Crosscutting makes simultaneous or adjacent pressures comparable without proving identical mechanisms. Luo Li and Big Johnny enter formally parallel rage escalations, but the source does not establish one shared transformation equation. Queen and Qing later provide differentiated containment and restoration rather than one singular rescue.
+Crosscutting makes simultaneous or adjacent pressures comparable without proving identical mechanisms. Luo Li and Big Johnny enter formally parallel rage escalations, but the source does not establish one shared transformation equation. Queen and Qīng later provide differentiated containment and restoration rather than one singular rescue.
 
 E20's credits extend the convergence across time. The sequence includes mourning, hospital care, career withdrawal, public reassurance, merchandise, ranking changes, tournament delay, X continuity, and hidden conspiracy. These images do not occur on one uninterrupted evening.
 
@@ -393,7 +395,7 @@ E21-E23 belong causally before E01 even though they are broadcast after most of 
 - Nice's retaliation;
 - X's intervention;
 - A-Hu's local hero formation;
-- Tree Man coercion;
+- coercion by Treeman Group;
 - visible Fear contamination and Nice's accelerating identity collapse.
 
 E01 is therefore not the beginning of Original Nice's tragedy. It is the point at which the tragedy becomes publicly and institutionally actionable through death and substitution.
@@ -617,7 +619,7 @@ They create temporal bridges among:
 
 Screens do not merely display information. They allocate who becomes visible, at what scale, under which label, and before which audience.
 
-E01's advertising surfaces introduce Nice as a repeatable public image before the private crisis becomes legible. Ranking displays turn heterogeneous lives into comparable positions. Phones create immediate witness and immediate misinterpretation. FOMO amplifies emergent identity and converts it into competitive labor. FOCUS can make coercion costly while simplifying distributed causality. Association screens and chronology cards make official history administrable.
+E01's advertising surfaces introduce Nice as a repeatable public image before the private crisis becomes legible. Ranking displays turn heterogeneous lives into comparable positions. Phones create immediate witness and immediate misinterpretation. FOMO amplifies emergent identity and converts it into competitive labor. FOCUS can make coercion costly while simplifying distributed causality. Commission screens and chronology cards make official history administrable.
 
 The same medium can therefore perform opposite functions:
 
@@ -677,7 +679,7 @@ The formal ledger identifies several high-pressure examples:
 
 - public anniversary spectacle against ordinary rescue;
 - Luo Li and Big Johnny's parallel rage;
-- Queen's containment alongside Qings restoration;
+- Queen's containment alongside Qīng’s restoration;
 - the E20 social-afterlife montage;
 - the E24 domino sequence.
 
@@ -727,7 +729,7 @@ A seed is an antecedent condition. It can grow, fail, be redirected, or encounte
 
 - Original Nice and Lin respond differently to the Nice office;
 - Yang can inherit E-Soul and later remain accountable for new conduct;
-- Qing can carry entrusted hopes without returning to sacred captivity;
+- Qīng can carry entrusted hopes without returning to sacred captivity;
 - Luo Li can inherit science without inheriting Luo Tong's theory of control;
 - A-Hu can be socially authored without remaining the circus substitute;
 - X can inherit the apex office without repeating Zero, at least so far.
@@ -954,7 +956,7 @@ The season repeats several operations:
 
 These repetitions do not mean every arc says the same thing.
 
-Lin's substitution differs from Yang's inheritance. Qings sacred captivity differs from Smile's affective labor. Big Johnny's danger differs from X's catastrophic risk. A-Hu's answerable myth differs from Original Nice's totalized perfection.
+Lin's substitution differs from Yang's inheritance. Qīng’s sacred captivity differs from Smile's affective labor. Big Johnny's danger differs from X's catastrophic risk. A-Hu's answerable myth differs from Original Nice's totalized perfection.
 
 The repeated structures create comparative pressure. They let the season ask which variables change the ethical result:
 
@@ -1058,7 +1060,7 @@ This matrix is also a retrieval protocol. It prevents the largest or latest docu
 | Original Nice collapses under perfection pressure | Smile, Shang De, Liang, Fear engineering, A-Hu, E23 contamination | multicausal pre-E01 chain; exact final weighting open |
 | Lin is merely fake Nice | coercion, enjoyment, confession, action, public reattribution, E24 forked continuity | Lin becomes answerable without inheriting all of Original Nice |
 | E-Soul is a winner-take-all identity | testimony, equipment, veteran sincerity, founding memory | role can transmit practice while remaining bearer-contestable |
-| Qing's luck cost others their lives | flight recorder and passenger wishes | public causal overconnection revised; survival remains traumatic |
+| Qīng’s luck cost others their lives | flight recorder and passenger wishes | public causal overconnection revised; survival remains traumatic |
 | Queen's defeat disproves her politics | X's incomprehensibility and later bounded rule | diagnosis survives; sovereign mastery is destabilized |
 | Ghostblade's target is a mission number | A-Sheng family history | professional abstraction is exposed as excluded biography |
 | Big Johnny is monster/summon | family history and reciprocal protection | danger and personhood coexist |

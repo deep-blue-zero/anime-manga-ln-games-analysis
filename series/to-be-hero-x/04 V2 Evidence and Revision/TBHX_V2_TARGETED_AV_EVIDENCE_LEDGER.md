@@ -17,6 +17,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-16
 last_updated: 2026-12-21
+revision: AV-2026-12-21A.1
 ---
 
 # To Be Hero X V2 — Targeted Audiovisual Evidence Ledger
@@ -356,13 +357,15 @@ Archive SHA-256 `7114b52b2d873fb1505546f3962ba0b61317f4ca6e7b373be5525813a0fea21
 | Entry | Current transition | Accepted evidence / limitations | Propagation |
 |---|---|---|---|
 | `TBHX-AV-E05-001` | `REVISE / STRENGTHEN` | Regular 1 at 1235.167–1235.750 (14 presentations), wrist 1 at 1284.333–1286.292 (47). Contacts and arcs precede the cry. Stage lines recur in reverse order. No general equation. | Formal §16 → master, mechanics, form, 07, 17, 18–19 |
-| `TBHX-AV-E06-001` | `STRENGTHEN / REJECT` | Conditional support and negative waiting clause heard under rain. Japanese differs. Agency introduction absent at 795.50–797.62. At 1295 a splash. Arcs persist after muzzle view. Count and available reaction time open. | Formal §17 → master, Chinese, form, 07, 17, 18–19. Keep 16's relational reading. |
+| `TBHX-AV-E06-001` | `REVISE / STRENGTHEN / REJECT` | Revise indefinite waiting. The negative clause heard under rain strengthens Xia Qing’s conditional support. Japanese differs. Reject the agency introduction at 795.50–797.62 and the reading of the splash at 1295 as electrical failure. Arcs persist after muzzle view. Count and available reaction time open. | Formal §17 → master, Chinese, form, 07, 17, 18–19. Keep 16's relational reading. |
 | `TBHX-AV-E07-001` | `REVISE / OPEN` | Reuse of presenter and VIP lines in Yang's sequence. At 1198.250 a separate helmet passes. Later calls unresolved. Duel, song and empty chairs linked by cuts. Distinct Lucky Cyan alarm unverified. | Formal §§18–19 → master, Chinese, form, 07, 17, 18–20 |
-| `TBHX-AV-E07-002` | `REVISE / STRENGTHEN` | Yan's commission, coerced attack, two men bound and lowered together (1331.625), pressure on opponent. Intended Yang, actual Shang. Transfer order and foresight unresolved. Distinguish Commission account from reporter inference. | Yan §9 → master, institutions, mechanics, 07, 18–20 |
+| `TBHX-AV-E07-002` | `REVISE / STRENGTHEN` | Yan's commission, coerced attack, two men bound and lowered together (1331.625), pressure on opponent. Yang Cheng was Yan Mo’s probable target. Shang Chao died. Transfer order and foresight unresolved. Distinguish Commission account from reporter inference. | Yan §9 → master, institutions, mechanics, 07, 18–20 |
 
 **October receipt.** Both are completed analytical audits within their stated source scope. Codex used targeted contact sheets and individual native/source screenshots, text witnesses, and metadata; no independent continuous playback or audio audition is claimed. Producer reports retain attribution. Remaining obligations `AV-D01–07` explicitly cover continuous timing, shooting/voice turns, Cyan-specific concern, original-speed audio/music, release alignment, proposed agency line, and administrative/disposal detail. At this tranche receipt, full-season coverage remained external work; the later remaining-arc receipt below records the now-supplied bundles and still-open channel debts for Documents 18–20. Frozen episode bodies are unchanged.
 
 **Cross-episode result, formal §18.7.** `TBHX-AV-E07-002` connects the name's 34 years with publicity claiming the move after 37 years and explicitly linking the Downfall to Zero (W985.708). Read alongside `TBHX-AV-E08-001`, `E11-002`, `E13-001` and `E24-001`. E08 W844.5 and W885.75 already carry the elapsed years and pledge. E13 W172.75 displays Year 28. E24 W1021–1088 dates the Downfall to the year before the Commission. Revise `P2-CR-C03` and the associated chronology, public narrative, institutions, 01, 07, 17 and naming references. The campaign cannot date the duel securely.
+
+**Relative order, formal §18.8.** The stronger identification of Yang Cheng as the E19 E-Soul changes the chronology. `REVISE` P2-CH-02 G as recorded under C01, C05 and CH03 in the claim ledger §7.2. Very likely the duel predates Lin Ling’s succession. Leave room for an unshown change of bearer.
 
 ## Remaining-arc Gemini receipts — 2026-10-25
 

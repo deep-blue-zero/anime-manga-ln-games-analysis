@@ -10,6 +10,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-21
+revision: AV-2026-12-21A.1
 ---
 
 # To Be Hero X V2 — Current State and Corpus Map
@@ -42,7 +43,7 @@ This is the canonical first-read routing surface for the active *To Be Hero X* V
 
 Phase-1 episode bodies remain immutable prospective readings. Later knowledge routes through longitudinal ledgers, claim-revision surfaces, specialist synthesis, and evidence indexes rather than silently rewriting what each episode established at its original boundary.
 
-**Repository authority.** The current specialist metrics in §§12–14 use the Git files in this revision, including front matter. Older completion receipts and Drive identifiers retain their historical meaning. The analysis in [AV-2026-12-21A](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md) has branch authority pending integration. For publication, require a successful Repository integration audit on the exact head and, after merge, verify the change and audit on main.
+**Repository authority.** The current specialist metrics in §§12–14 use the Git files in this revision, including front matter. Older completion receipts and Drive identifiers retain their historical meaning. The [AV-2026-12-21A](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md) receipt describes the analysis at its own revision. For the subsequent corrections see §14. A change on a series branch has branch authority. Integrated authority requires verification on main. For publication, require a successful Repository integration audit on the exact head and, after merge, verify the change and audit on main.
 
 ## 2. Authority hierarchy
 
@@ -865,10 +866,10 @@ Canonical artifact:
 - **Drive ID:** `10CPoAoLbaC5RSPquqzPRW-6cAhu2BANc`
 - **Drive URL:** ../03%20V2%20Specialist%20Syntheses/02%20Systems%20Institutions%20and%20Themes/01_NARRATIVE_ARCHITECTURE_CHRONOLOGY_PERSPECTIVE_AND_RECONTEXTUALIZATION.md
 - **Canonical home:** `03 V2 Specialist Syntheses/02 Systems Institutions and Themes`
-- **Current revision** [AV-2026-12-21A](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md) for Document 01. Prior `AV-2026-10-25` — bounded remaining-arc corrections; see [revision receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAINING_ARCS_GEMINI_AV_INTEGRATION_CHECKPOINT.md#current-specialist-revisions).
-- **SHA-256:** `8e93a86c9f609a5b463c37bc7f3f6bd6a7a309c18dac9551c24601fa7c383d24`
-- **Bytes:** 76,167
-- **Current length:** 10,906 whitespace-delimited words
+- **Current revision** [AV-2026-12-21A.1](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_REVIEW_CHECKPOINT.md). See also [AV-2026-12-21A](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md) for Document 01. Prior `AV-2026-10-25` — bounded remaining-arc corrections; see [revision receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAINING_ARCS_GEMINI_AV_INTEGRATION_CHECKPOINT.md#current-specialist-revisions).
+- **SHA-256:** `1a5616e22751eb5db8cc00fb93e3a7cd4a2a21a03a27c1120300f5d6660ed8fc`
+- **Bytes:** 76,411
+- **Current length:** 10,936 whitespace-delimited words
 
 Current governing proposition:
 
@@ -1179,6 +1180,8 @@ This is targeted frame/text acceptance, not new continuous playback or acoustic 
 ### Direct review of E05–07 and comparisons · 2026-12-21
 
 The [direct review receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_CHECKPOINT.md) covers current changes to five specialists, the cumulative ledgers, crosswalk and existing evidence packets. E05–07 are ready for synthesis **within the bounds of formal §20**. The 16 packets and 145 master keys retain their identities.
+
+The [AV-2026-12-21A.1 review](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E05-E07_DIRECT_AV_REVIEW_CHECKPOINT.md) records the name and reference check, restores the original C03 entry and the dated E10 erratum, and aligns the packet decisions with the claim ledger. For the probable order of the successions use §7.2 of that ledger and P2-CH-02 G. The review leaves Phase 5 at 1/4. The next evidence work concerns the remaining arcs for Documents 18–19.
 
 - In the formal audit §§15–20 use original-speed Mandarin with time-ordered sampled picture, source frames and measurements, each at the resolution stated. Yang stays to protect Yòuzi. The call comes after contact and electrical effects. The regular 1 holds for 14 presentations, the separate wrist 1 for 47. The E06 waiting condition is audible. The proposed agency name is absent at its claimed location. Treat the assault, duel, remembered voices and Yan’s part in the disposal with the limits in §§17–18 and Yan §9.
 - Formal §§18.7–8, the E01–04 audit FM1–3 and E24 audit §6 bind the chronology in §5 to the witnesses. E07 headlines already link E-Soul with the defeat of Zero. X’s historical presentation puts that event in the year before the Commission. The 21st is secure as ordinal. The Year 41 Smile clipping is evidence for the eve, leaving the date of the contest open. Keep Firm Man’s conflicting rescue districts and separate the two death reports. The island report concerns Xiao Yueqing.

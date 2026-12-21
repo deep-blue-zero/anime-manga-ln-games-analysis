@@ -5,7 +5,7 @@ generation: V2
 status: canonical
 scope: E01–E04 Gemini handoff acceptance and post-freeze reconciliation
 source_boundary: Original intake, written checks and sampled pictures in the original matrix. FM1–3 add native E03 frames, local DB checks, and E11 and E21 sampled moving image with original-speed Mandarin WEB audio.
-revision: AV-2026-12-21A
+revision: AV-2026-12-21A.1
 last_updated: 2026-12-21
 created: 2026-10-25
 do_not_use_as_current_authority: false
@@ -167,7 +167,7 @@ The monument sequence at W362 shows **联合36年**, Shang De at the microphones
 
 That is **Firm Man**, `不倒`, the name in the E03 file, the man of the statue. E21 Japanese cue 73 (`ミスター・スタンド`, navigation W442.52) has exactly this rank and function. The next cue makes an enemy of the Commission where the Mandarin has the prospect of alarming it. Prefer the Mandarin for Yan's degree of commitment. This resolves the **reference here** (NM-008, frozen E21 Movement II and its protected question). The rank applies then. The warning leaves the Commission’s response unspecified. The E24 retirement item (W52.61, aligned Japanese cue 3) uses ミスター･スタンド, with a narrow middle dot. Check the date before carrying the rank across appearances.
 
-A sharp thump and wet sound just after Liang's complaint about X signal a change. Yan's hand opens against the tank, the fish leave the centre, then he turns. The hand lowers in the space he gives his answer. His criterion is someone in the ten yet outside public view. Liang's recognition comes with a sharp rise in pitch and a fall onto his back on the desk. The image that deprives Firm Man of the freedom to slump has given him a particular kind of political cover. The proposed victim is someone far longer established. Visibility, formal standing and protection vary independently (`P2-CR-I03–06/N07–08/M04`).
+A sharp thump and wet sound just after Liang's complaint about X signal a change. Yan's hand opens against the tank, the fish leave the centre, then he turns. The hand lowers in the space he gives his answer. His criterion is someone in the ten yet outside public view. Liang's recognition comes with a sharp rise in pitch and a fall onto his back on the desk. The image that deprives Firm Man of the freedom to slump has given him a particular kind of political cover. The criterion points to Smile. His long tenure in the top ten has outlasted the public attention that might have protected him. This identification uses the rest of E21 (Movement II and Specialist 13 §39). Visibility, formal standing and protection vary independently (`P2-CR-I03–06/N07–08/M04`).
 
 **Calendar control.** Compare `f213`, E21 W930–951 at 1 Hz, WEB still W948. X swallows and sounds positively grateful at the prospect of being displaced. He already wanted out last time and says `停赛一年`, a year's suspension, after the ruins incident. Preserve the interval as his account. Distinguish it from the two printed press dates and the ordinal of the event ([E24 audit §6](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md)). A suspension does not say when the first post-suspension contest must be held.
 
