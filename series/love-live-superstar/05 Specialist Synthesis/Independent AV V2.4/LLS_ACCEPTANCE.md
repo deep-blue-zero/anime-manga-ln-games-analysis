@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-I-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.14'
+version: '1.15'
 date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -1449,3 +1449,33 @@ I checked the writing on the same locked frame cited by the independent reader. 
 | Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
 |---|---|---|
 | S01 | 118,550 · `3a9fcd5829b50994c1077233502600f2d8f0564dbf9ee62a89144439fc2d4e29` | 124,474 · `bc461c2bc851ebd2e877eee4bef99968a5e17136fa75be7f9dbd960d78c30eee` |
+
+## A second hearing
+
+### S14
+
+[One phone, two performances](14_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md)
+
+**Accept after revision for the independent reading.** Why can the four at the shrine still do something about losing their places while Yuuna and Mao can only advise their successors? Put the time of the conversation beside the time of the result. A tournament deadline and the number of school years left could account for much of the difference. The show does give both rivals another hearing. Years before we see Keke discover them on a big screen, we have already watched her show them to Kanon and Chisato. We have no way of matching the recordings (S1E03 L155–157, S2E09 L130–135,184–186, S3E06 L157–159).
+
+The writer used all 40 written inspections and retrospectives, the five guides, 23 portraits, S01–13, the shared study and its test qualifications selectively. Baseline for those analytical inputs is `517c44e8efb93965f61cf4d0ff30a830c941a985`. The fresh critic worked from the paper and the original forty, checking the 368 distinct physical source lines cited in the submission. I checked the 93 input identities and ranges, read the entire submission, both accounts and the changes and returned to the decisive passages. TEXT. The reports supply the performed details. For the wording of the petition see the still check with S01. I have seen both routes. Repetition in a portrait, a paper and an index adds no independent witness.
+
+All six required repairs taken.
+
+- **Whom did Chisato mean?** Kanon's defense makes the first-years likely. Their shared steps were already possible. Chisato acknowledges that, then trails off. Her preceding sentence about a gap is complete without naming the other side. The inspection explicitly treats the two years as the terms of comparison twice and elsewhere takes the rival as the standard. Keep the two clips on the phone and the single performance on the laptop apart. The choreographic evidence the next year identifies a specific difficulty for Kinako and Natsumi. It cannot settle the earlier speech (S2E09 L94,144–147,249,402, S3E09 L130–132,209–210). This discovery also warrants checking the reach of the wording in the earlier portraits and S02.
+- **How many tries?** On the empty stage restore the hand and the five voices between Kanon's stalled breath and her eventual solo before the full house. Empty seats alone do little for her. What she can tell herself matters too (S1E03 L181, S1E11 L172,174–175,193–194,198–199).
+- **What did the four ask for?** A hearing, followed by an offer to withdraw. Mei declines the next performance. Natsumi names the five. Shiki and Kinako complete the request to see them win. Sumire's eyes are wet before that offer. Her objection comes after it. Leave a bluff possible. At the festival the opponents get different turns in a shared song, and both the petition and the intentions to seek eleven predate the announcement. Eligibility to appeal a contest result is a separate matter. Liella!'s own first loss stood (S1E12 L185–193, S2E09 L178,182,184–186,241–243,345, S3E08 L173,181–182,187–188).
+- **Who chose Kinako?** Nanami suggests a way past an empty box. Ren's nomination after seeing the drawing meets a real objection from Kinako. Keep what Ren praises, Kinako's run to the gate, the prepared text and the missing procedure distinct. Kinako can object over lyrics too. Both traits and circumstances help explain why she might be asked (S3E10 L129–130,134–135,145–147).
+- **Who heard Natsumi?** Kinako gets an answer about earnings and old age by the laptop. Kanon later gets the history of abandoned dreams. Even an accurate thumbnail can earn money (S2E06 L136–139,142,170,174–175).
+- **What does Sumire want to see?** Keke continuing to perform. Restore the object in the corridor and the subsequent echo. Test the possibility of romantic love against the hands at Sumire's cheeks, the interrupted protest and Keke's turn to 大好き. Strong affection leaves room for different accounts of the attachment. None supplies retroactive permission to tell (S2E01 L147, S2E09 L190,192–195, S3E06 L194,198,220).
+
+
+Further checks across the 23 people and twelve pairs. Mei takes Shiki's wrist, Shiki sends the message, Natsumi films and Mei objects. A startled plain reply and a formal ending during sobs can coexist. Tomari's later plain statement of desire includes her sister's dream. Margarete gives the goal aloud before the whisper. She echoes Tomari's wording when she reports her decision. Who else persuaded her stays open (S3E03 L129,137, S3E07 L140, S3E08 L166–168, S3E11 L152–153,173, S3E12 L137). Use Yae, Nanami and Kokono where the detailed correction distinguishes them. Keep the supporter apologizing, the pupil calling for help and personal names behind family roles at the limits of the reports (S1E12 L187–191,418,475, S2E03 L165–166,477,491, S3E08 L173,187,371,381). A cup caught by a classmate is enough.
+
+Keep the recorded language and the Japanese rendering distinct in Shanghai. Keke used 我 before the song. What changes within the address to her parents matters more than any claim to a first use. Attribute the two calls to the inspection. Her parents' attendance cannot establish what they agreed to. Even the audition sign and the shared starting line fall short of identifying an employer or proving contract terms (S3E06 L188,209–210,218–221, S3E12 L127–129,369,450). On institutional assent retain the agreement bearing five names, uncertainty about the other three, and one later entry under the existing rule. Preserve Mao's tentative wording and leave the order of hands open where the inspection disagrees with itself (S2E05 L135,138, S3E08 L187–192, S3E11 L196–198, S3E12 L163,213, compare Retro L408,422,628).
+
+Across the seven tests, authority to expand a writing team remains different from authority to admit the next singer. Kanon's narrative prominence persists alongside work completed without her. A graph, a win and a graduation tell us little alone about capacity, family permission or next year's practice. The strongest rival is prior intention. Keep it especially at the festival. The comparisons here ask what new evidence would change a judgment. They leave initiative counts to S06, contest design to S08, arrangements and wording to S09–10, space to S11 and the ethics and consequences to S12–13. The five ways of testing this argument elsewhere introduce no other series as evidence.
+
+| Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
+|---|---|---|
+| S14 | 49,224 · `6c6375bd38a25ba87d400dad58f6a50a05bcebb82ca4e912ccd43eab24c80091` | 51,633 · `aa35823d47ede2010f105acdfe4fe9dd074c1df9a985f79b04eb9cc5858427f3` |
