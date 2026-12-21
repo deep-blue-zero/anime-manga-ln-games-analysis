@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 4
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 institution, public-narrative, mechanics, personhood, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-03; targeted and episode-specific audiovisual evidence where visibility or operational sequence matters, with LL1–3 and LL8 for the opening arc
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 institution, public-narrative, mechanics, personhood, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-03; targeted and episode-specific audiovisual evidence where visibility or operational sequence matters, with LL1–3 and LL8 for the opening arc and QR1–2 and QR5–8 for the DOS cases
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-I01
@@ -174,7 +174,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: '2026-08-17'
 last_updated: 2026-12-21
-revision: AV-2026-12-21C
+revision: AV-2026-12-21D
 ---
 # Agencies, Commission, Rankings, Media, Research, and Political Economy
 
@@ -557,6 +557,10 @@ It offers:
 - material support for self-authored content.
 
 Qīng's professional musical life becomes more viable through this infrastructure. Queen receives support compatible with recovery and performance. Institutional interest and bearer interest can align.
+
+In [E11 W386–410 and W715–802 (QR1–2)](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) Ken warns of a risk attached to promoting Queen in the wake of a scandal. Micky has more than one woman in mind. A claim on the value of a whole movement becomes a claim on gratitude. When Micky tells her to thank Queen, Bowa asks if she is meant to concede the next X. She refuses. Only then does he put a hand on her shoulder to remind her who chose her. Queen calls it a threat. She wants to earn the title herself. Micky laughs off the idea with a claim to be keeping the peace. The force of the scene depends on how much is possible short of a binding order.
+
+What does Micky know when it comes to the man who defeats Queen? Micky reports a search of city records, Liu Zhen takes the result further than Micky will and Micky finds a staircase under vegetation. An information board can surround X with links and still print question marks and qualify the affiliation with NINE as suspected (E11 W1310–1347, E12 W672.500, QR5 and QR8). None of those surfaces speaks for every search available to the Commission.
 
 But alignment is not equality.
 

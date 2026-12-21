@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-revision: AV-2026-12-21C
+revision: AV-2026-12-21D
 ---
 
 # Broadcast Order and Diegetic Chronology Ledger
@@ -928,6 +928,15 @@ Use [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/T
 - **CH-013 and 018–021.** Use FM1–2 for Year 34. The crisis gets Nice into the ten. The bulletin that says last week and the display give tenth place. The lift makes the change of tenant audible. Xiao's words return after the doors close. Public talk of her survival answers an apparent hostage image. E04 W98.375 already includes doubt about its authenticity (LL7–8).
 - **E04 items 5–16.** Depletion is a conditional forecast. Item 7 combines speakers. Xiao’s words recur after Lin’s denial. The change in appearance has already begun. Exposure precedes the four presentations of the name and ordinary status. One conditional reattribution of the wedding precedes further ridicule. The named cheer comes after Lin has begun to reverse the fight. Report of recovery, answer to the dummy and disclosure of the trap follow the decisive lunge. The capture and rank report precedes Xiao’s own introduction. Add the interrupted offer and the attack before the fifteen-day card at W1468.500 (LL8–9).
 
+### Dates on other people’s screens · AV-2026-12-21D
+
+See [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) for current use of the earlier records. W counts seconds from WEB start.
+
+- **CH-E11-01–04.** Year 26 W49.542, Year 28 W247.417, fourteen W343.917. The sixteenth final is Bowa against Smile. The victory announcement crosses another rescue. Keep its ordinal separate from the unknown year, Queen's age of eighteen on entering the ten and the later Year 34 montage (QR1–2).
+- **CH-E11-08–09 and CH-E12-01–02.** The eighteenth final (W1180.750) and the stranger's victory over Queen in `联合36年排位赛` (E12 W67.500) identify the same event with high confidence. No need to assign that year to every reaction. The dossier gives her age as 23 (W142.167), a separate assertion. Bowa speaks in both accounts of the discovery. The apparent match in delivery has little signal support for an identical take. Keep the shooting inside her retrospect (QR5–6).
+- **CH-E12-03–05.** The story of an earlier disclosure comes out as Queen starts responding. Liu's location answer is missing. At the office she gives Qīng a lead on surviving cabin audio. Keep the identity of the recording heard in E10 open. The performance insert does not locate the earlier listening precisely. The Year 38 comeback is explicit (QR7–8).
+- **CH-E12-06–09.** W693.417 gives Year 38 and eve of the nineteenth, W702.875 `过两天`. Preserve the tension. By W1233.708 Queen is awake and the news concerns **last week's** event. Correct the claim that it is beginning. The link to the nineteenth is strong from sequence, injury and consecutive victory. The bulletin supplies no ordinal of its own. Year 39 begins for us at W1270.250. Do not date the hit on the quay or identify the figure on the road by counting back from her possible birthday (QR8–11).
+
 Phase 2 therefore preserves two distinct maps:
 
 1. **broadcast revelation order** — how the viewer learned the world;
@@ -952,8 +961,8 @@ Where absolute dates remain unsupported, this section deliberately uses relative
 | Union Year 26 | Liu Yuwei/Queen is attempting university entrance. |
 | Union Year 28 | Liu Yuwei graduates at fourteen. Queen's speech marks 28 years since the Downfall. Chinese upper captions already give the count in E08 W844.5 and the pledge W885.75, before E11 W315.75 and W357.5. E13 W172.75 sets the count against Year 28 in child Luo Li's story. |
 | Union Year 34 | FOMO and agencies are well established. News covers Shang De leaving MG to start Treeman and Yan Mo leaving FOMO for MG. Giving up shareholder status is reported, terms of divestment unknown (E11 W973–1057). E03 W231–233 and W292.5 place Firm Man's rescue and signing with Treeman in this year. The résumé gives District 27, the bulletin on what looks like that rescue gives 41 (E11 W1066.5–1073). His origin and fire service are in 29. |
-| Union Year 36 | The radio reports that Lucky Cyan’s coming first concert in District 20 has sold out (E09 W1088, W1129.500–1131). Firm Man monument and Shang De on the platform, E03 W362. Shared year alone cannot order these events. |
-| Union Year 38 | Queen returns (`联合38年 女王复出`, E12 W572.750, CY7). |
+| Union Year 36 | The radio reports that Lucky Cyan’s coming first concert in District 20 has sold out (E09 W1088, W1129.500–1131). Firm Man monument and Shang De on the platform, E03 W362. A post about Queen’s preparation dates her loss in the eighteenth final to this year (E12 W67.500, QR6). Shared year alone cannot order these events. |
+| Union Year 38 | Queen returns (`联合38年 女王复出`, E12 W572.750, CY7). The nineteenth eve carries the same year (QR8). |
 | Approx. Union Year 38 | Project Zero begins “last year” relative to the Year-39 Luo Li/Glimmer sequence. This is a strong inference, not a printed year. |
 | Union Year 39 | Luo Li is sixteen; later Queen recovery/vacation material is also explicitly anchored to Year 39. |
 | Union Year 41 | Smile clipping E24 W93.917–94 (corresponding DB frames at 50.968–51.009 s). Likely also the context of the eve report. |
@@ -1012,16 +1021,16 @@ The labels are thirteen year numbers apart. They leave the exact elapsed time, t
 
 `Queen education and public order doctrine Y26–Y28`
 → `entry into hero system / top-ten rise`
-→ `Bowa becomes second female X`
+→ `Bowa beats Smile in the sixteenth final, second woman to attain X`
 → `FOMO visibility transforms hero-production conditions`
-→ `Queen is defeated by an unknown challenger at the 18th tournament`
+→ `Queen is defeated by an unknown challenger at the 18th tournament, Year 36 according to the post`
 → `mysterious challenger becomes X`
-→ `Queen later confronts Bowa`
-→ `Queen is hospitalized and misses another X tournament`
+→ `Bowa attacks Queen before the nineteenth, Year 38`
+→ `Queen is hospitalized and misses the tournament`
 → `mysterious X retains the crown`
 → `Union Year 39 recovery/vacation stage`.
 
-Absolute year of the 18th tournament remains open.
+This is the order of the account. QR2 does not synchronize the three successes or date Bowa's victory to the later company news.
 
 ### E. Luo Li / Ghostblade / Glimmer / spacecraft convergence
 
@@ -1153,7 +1162,7 @@ The 24-episode source still leaves these unresolved:
 
 1. dates within Zero's career and the duration of the catastrophe, beyond the explicit year before the Commission, founding in its first year and later markers,
 2. exact limits of the Downfall relative to the defeat, the bearer and the advertised years of disuse,
-3. exact absolute year of the 18th ranking tournament;
+3. precise day of the eighteenth ranking tournament, reliability of the report and time of its reception,
 4. exact interval between E23's Nice collapse and E01's suicide;
 5. exact Union-year placement of E01–E07;
 6. calendar year of the twenty-first tournament itself,

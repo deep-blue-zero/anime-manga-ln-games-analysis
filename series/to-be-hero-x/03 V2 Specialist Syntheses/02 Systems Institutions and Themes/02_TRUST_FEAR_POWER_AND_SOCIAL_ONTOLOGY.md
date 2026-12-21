@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 2
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, public-narrative, institution, relationship, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Document 01; motion audits where local mechanics depend on sequence or continuity, with selected Mandarin WEB returns in LL2–9
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, public-narrative, institution, relationship, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Document 01; motion audits where local mechanics depend on sequence or continuity, with selected Mandarin WEB returns in LL2–9 and QR1–11
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-M01
@@ -148,7 +148,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-21
-revision: AV-2026-12-21C
+revision: AV-2026-12-21D
 ---
 
 # Trust, Fear, Power, and Social Ontology
@@ -252,7 +252,7 @@ The suffix `值` invites numerical thinking because the institutions of the sett
 
 But the source repeatedly shows cases in which the number is informative and incomplete.
 
-Yang's zero Trust is operationally relevant at the MG audition. It is also the result of a recognition economy that denies low-status people access to the visibility required to build Trust. Queen can possess greater Trust while Bowa displays greater or comparable combat effectiveness in a local contest. A-Hu's cyan `01` appears at an awakening threshold but does not prove one believer equals one point. Rank combines public standing, market value, office, and constitutional position rather than reporting raw combat power.
+Yang's zero Trust is operationally relevant at the MG audition. It is also the result of a recognition economy that denies low-status people access to the visibility required to build Trust. Queen finds Bowa formidably strong in spite of what she believes has happened to Trust (§26). A-Hu's cyan `01` appears at an awakening threshold but does not prove one believer equals one point. Rank combines public standing, market value, office, and constitutional position rather than reporting raw combat power.
 
 Quantification therefore performs two functions:
 
@@ -627,7 +627,7 @@ Rank can reflect:
 
 It therefore has real causal significance without being a transparent metaphysical measurement.
 
-Queen and Bowa show that lower Trust can coexist with formidable observed combat power. Luo Li's technical equipment complicates any assumption that raw social belief supplies every capability. A-Hu's rapid rise reflects a new public story, not a complete adjudication of his legal personhood, labor rights, or long-term strength. X can possess the apex office while remaining administratively opaque.
+Queen's surprise at Bowa makes it unsafe to predict combat performance from a reported decline in Trust. Luo Li's technical equipment complicates any assumption that raw social belief supplies every capability. A-Hu's rapid rise reflects a new public story, not a complete adjudication of his legal personhood, labor rights, or long-term strength. X can possess the apex office while remaining administratively opaque.
 
 Rank is better understood as an **institutional interface**. It translates social power into housing, prestige, employment, attention, risk, succession, and disciplinary visibility. It also supplies institutions with a way to compare bearers whose powers do not share one obvious scale.
 
@@ -727,9 +727,9 @@ E10 then shows Fear building around a causally overconnected rumor. The public t
 
 Queen's arc makes the limits of scalar thinking explicit.
 
-Queen possesses major public standing, political image, and rule authority. Bowa's lower Trust does not make her simply weaker in observed combat. Her body, training, grievance, and tactical exploitation of Queen's bounded rule matter.
+Listen for the unit of comparison ([E12 W984–989, QR9](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md), Japanese 201–202). The first clause names Trust Value and leaves its possessor implicit. In the second `她` tells us whose strength is in question. Queen very likely means Bowa in both. The comparison is with **before**. No value for Queen’s own Trust appears here. And the increase in strength is framed as a question. Queen knows how hard the fight is getting. We have neither two meters in the same shot nor a controlled test of what the opponent could do on another day.
 
-The rule field also demonstrates that socially sustained power can operate juridically. Queen does not merely emit more force. She imposes a bounded condition upon space and conduct. Bowa can identify and exploit gaps. Queen can later redirect the rule toward herself.
+The power that seems most like a law is unusually good at exposing the problem. After `停下`, a blade can come back. After `锁定`, Bowa is still moving. After `流星`, she can take both wrists. It would be easy to build three different accounts of why these things happen. Instead start from what Queen learns. She concedes a point and names the possibility of strengthening herself. The finishing attack makes that reading persuasive without showing an exact rule or cost (QR9–10). The wounds also have an ample immediate explanation in blows.
 
 Several conclusions follow:
 
@@ -737,7 +737,7 @@ Several conclusions follow:
 - quantity does not determine every matchup;
 - local constraints and loopholes remain possible;
 - political metaphor and mechanic can be isomorphic without becoming identical;
-- revisability is visible at the level of power use.
+- self-application has a better case here than any formula converting Fear, blood or conviction to strength.
 
 Queen's statement that Trust comes from others but more from oneself remains philosophical evidence about authorship and self-relation. It is not a demonstrated formula in which internal Trust numerically exceeds public Trust.
 
@@ -1212,7 +1212,7 @@ Fear appears as affect, narrative, measurable research value, contamination, eng
 
 **Disposition:** REJECT.
 
-Queen/Bowa, Luo Li's equipment, bearer-specific rules, and X all defeat monotonic scaling.
+Luo Li’s equipment, bearer-specific rules and X give us reasons to reject a simple ranking of power by Trust. Queen’s question about Bowa is a useful warning against that assumption. It supplies no measured exception (§26).
 
 ### “Self-belief is an internal Trust stat”
 
