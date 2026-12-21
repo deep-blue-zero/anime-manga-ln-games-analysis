@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-I-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.15'
+version: '1.16'
 date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -1479,3 +1479,87 @@ Across the seven tests, authority to expand a writing team remains different fro
 | Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
 |---|---|---|
 | S14 | 49,224 · `6c6375bd38a25ba87d400dad58f6a50a05bcebb82ca4e912ccd43eab24c80091` | 51,633 · `aa35823d47ede2010f105acdfe4fe9dd074c1df9a985f79b04eb9cc5858427f3` |
+
+## Who gets to finish the comparison?
+
+Look at the phone first. Liella! beside a single singer, Margarete. At the laptop Chisato has a sentence to finish about a considerable gap in ability. She gets to the end of it without naming the other term of 私たちと, “compared with us.” Kanon defends the four first-years. They did the very same steps. Chisato knows it. It’s her *next* thought that breaks off. Then Sumire puts winning on the table (S2E09 L94,144–148,249,402, cues 0172–0178).
+
+The report allows both comparisons. If Chisato means the soloist, Kanon changes the question. If Chisato means the first-years, Kanon knows where she’s going. Either way the proposed remedy will fall on the four. S02 now follows the comparison Kanon answers. Preserve the difficulty the speaker leaves us in. It’s important to Chisato’s portrait that she can notice how far someone has to go and still defend the right to make the attempt.
+
+### Five more readings of the portraits
+
+One fresh I critic read the revised texts in this order, each whole, recorded nine answers from each alone and sealed the 45 answers before consulting the sources and the earlier versions. Earlier bodies remained in context. Then the critic checked every answer for fidelity. The applications below are hypothetical. Keep the original reviews with these decisions.
+
+- **[Kanon](#m-kanon) · Self-containment accepted.** A junior who hates her own recorded introduction might get a private hearing and an offer to try again. The harder problem is distribution. Kanon can go on to take a public initiative on someone’s behalf. **Fidelity accepted with a correction to the answer about Ren.** Kanon hears “game” before she offers to serve. What she doesn’t have yet is the explanation of Ren’s exhaustion (S2E07 L157–158,162–164,167). And Keke’s later account to Sumire separates returning to Shanghai, university and performing again. Leave the site of study open (S3E12 L127–129,327,351, Retro L291,312).
+- **[Keke](#m-keke) · Self-containment accepted.** If a young singer fears wasting money spent on lessons, Keke can tell her what the singing has done for a listener. The very persistence that can keep somebody going can become an imposition. Nothing settles how Keke would negotiate the expense. **Fidelity accepted.** Five girls hear the concern about skill. Keke has a separate confidence to protect. She gives Sumire very little chance to finish. Keep the polite form in the first answer and the rise in the interruption. The form can’t tell us how quietly she started (S2E09 L144–154). In another interruption Keke has hold of Kanon’s wrist. The book passed on by Tomari can reach Natsumi’s schoolmates. The report credits Tomari with the repairs too (S3E04 L224–227,361,439).
+- **[Chisato](#m-chisato) · Self-containment accepted.** Two viable dance routines might get a practical trial. The speed of her decision about center after Kinako’s speech makes prolonged consultation less certain. **Fidelity accepted with a limit on the lesson.** The count falters as Keke collapses. Don’t infer a teaching plan from that. Try the program that follows the run and the greater challenge she can offer Sumire (S1E02 L138,145,149, S1E04 L168, S3E10 L145–148). Keep Chisato’s reading of the gap between years as the portrait’s preferred inference, with the soloist a live alternative.
+- **[Sumire](#m-sumire) · Self-containment accepted.** Give her a reason to want a junior to be remembered and she might show the girl how to hold attention. Little preparation time could favor a substitute. A paid rivalry would change the stakes. **Fidelity accepted.** Keep Sumire’s demand to win distinct from the terms we can actually recover through the phone and Keke’s side of the conversation (S1E10 L174–181,187, S2E01 L147). The shrine tests whether she can accept what she asked of the four. What they sing cannot settle the odds against Margarete (S2E09 L184–190, S2 L424).
+- **[Margarete](#m-wien) · Self-containment accepted.** She might rehearse a missed entrance with a novice at Kinako’s request yet resist the same invitation as a way to make friends. Keeping that pair for the last attempt is less certain. **Fidelity accepted with a correction to the order recovered from the portrait.** Kanon asks for everyone to shine after the commission and after Margarete’s criticism. Her request precedes the view of the plan. That distinction needed to be easier to recover. The girls seek out Margarete for help. She takes part in the exercise. We still can’t say who revised the formation (S3E09 L125–132,183–184,209–214,362,378).
+
+### A-I-S3E09-01
+
+**What had Kanon been told?**
+
+The critic’s third answer on Margarete exposed a problem that also runs through the frozen record. Read the account at S3E09 L130 against the argument at S3E09 L378. Does the display of a completed proposal provoke Kanon’s additional condition? I checked the locked Japanese captions and two stills on 21 December 2026 at 20:06 UTC, after reading the claims. I know both readings. This check uses the same episode, with no evidence taken from the other reading.
+
+- Cues 0271, 0273 and 0275, 13:35.066–13:47.210 with reactions. Keep Kinako inconspicuous. Natsumi’s shortcomings show beside Tomari. The difference in execution draws attention.
+- Cues 0277–0278, 13:49.145–13:58.857. Kanon asks what to do. Let everybody shine. At 838.000 s we see the back of the tablet. Kanon faces Margarete, hand raised.
+- Cues 0279–0280, 13:58.857–14:04.563. 私が決めるなら, “if it’s up to me,” then こうね, “like this.” At 842.216 s the chart is in view. The two girls’ names in red out beyond the ends, Kanon at the point facing the audience. The question about placing *both* out of the way follows. Kinako takes the criticism. Natsumi asks where to stand. Then the spoken assignment and their assent (0281–0289).
+
+Keep the change of brief. We can date this view of the drawing. We can’t tell when Margarete made it or rule out earlier knowledge on Kanon’s part. **E, S03, S05, S06 and S13** now distinguish these events, as do the portraits of Kanon, Chisato and Margarete. Chisato can ask for an independent judgment yet keep counting for the group. Kanon can give real discretion and then shrink from its cost. Neither inference requires an earlier view of the plan.
+
+<details>
+<summary>Inspection and limits</summary>
+
+TEXT and STILL_IMAGE, BUNDLE_MEDIATED, `blind_order_achieved: false`. No new hearing, movement or continuous timing claim. Use the independent account for the speakers. SHA-256 for the bundle is `8dd447b180ff37269f3df7681fcd112e2c0fed3aebe5ad4255f8e639b62fc71e`. Japanese S03E09.ja.corrected.srt, cues 0268–0290, `e2f44f25ad90a84feb7b8c85a789b32a0d8a79638c7f27b142ffafc51ebf9a15`. F000690, 203369 bytes, `ff8f4f8d52d5c08dac92ab6525b51f417db68e4dfec5199b1623896dab11309f`. F000695, 131052 bytes, `a046b49d52f9a2664315a41a63c75d9bc15c0a39c39f97e82f3079b31c5b9c40`.
+
+</details>
+
+### Two other places to keep the listener in view
+
+**S08.** Ren presumes to speak for Kanon. Sumire argues the kindness of an offer. Margarete wants a victory *over* the people who would make victory easier. A glimpse of Kanon at the end can’t give us the extent of her hearing. And Kanon presents the written application to join. She still has hold of it. She can tell the eight of a wish to be one team and tell Margarete of a wish to let more people hear her sing (S3E01 L157–161,181–186,190–195,369,484,513, S3E02 L132–133,140–141).
+
+**S10.** Compare Ren’s farewell to the sisters with the way she speaks to Kinako over the unfinished lyrics. The earlier request too can dispense with the polite ending. Her choice of a plain form especially for the farewell is less certain than the difference between the two replies that come back together (S3E10 L129,252, S3E12 L153,156–158,272,277, Retro L243).
+
+### What survives the corrections
+
+**Review of the changes.** A second I critic compared 13 pairs of texts and the two affected reconstruction drafts. The critic read the passages and counterexamples in the independent records first, then my account of the pictures and captions. The two required repairs are in. S13 now brings the groups together for practice before naming Kinako and Natsumi as the two who fall behind. In Margarete’s portrait two long pauses before Kinako answers leave room for the effect of the picture, the words and the question about both placements. The caption and stills have a direct route to the inspection above (S3E09 L127,130,183–186,243).
+
+The checks on names and attribution covered openings, middle arguments, endings, the relationships in the changes and every changed paragraph. **Keep the roles** when the dispute is over whether four first-years should perform. **Name the people** when the subject changes. Chisato has set a schedule for nine already through to the Tokyo round. Sumire’s ってことでしょ offers a reading of Chisato’s thought back to her. The four at the shrine can change Sumire’s mind. Leave open what she would predict about Liella! at nine. **Keep the limits on knowledge.** The five hear a worry about the group. They don’t all hear Keke’s terms for staying. Aria reports the visit to the café. The image of Margarete drinking belongs to Kanon (S2E09 L115,121–122,142–148,150–154,184–190,200).
+
+I checked all 24 revised passages, including the follow-up wording, against these findings and the separate portrait judgments. The individual tests stand within the limits above. The same assignment can test Kanon’s willingness to let another person carry on, Chisato’s willingness to share authority and Margarete’s willingness to teach. S03 asks how the three seniors make that assignment possible, S05 what it costs to receive it, S06 how the two juniors change the terms of working together and S13 how long this division of labor can last. The alternative of a purely social errand for Margarete has trouble explaining the room she gets to deliver an unwelcome answer. A commission for a particular job gives her no general power to decide. Kanon can still offer a jacket and stay out of the practice (S3E09 L129–132,209–214,375).
+
+Before any trials of the individual models, the critic also checked the effects on Kanon’s R07 and R15 and Chisato’s R19. The sequence changes what can have prompted Kanon’s request. It leaves the limits on delegation and on intervention intact. Keep the separate hypothetical applications at low confidence. No new case was tested in this review.
+
+<details>
+<summary>Reading order and revision checks</summary>
+
+The individual recall test used the following versions. Line references in the last column count from the first line of the working body. They locate all changes in that portrait from the last published version through this review.
+
+| Portrait | Read before the evidence check · bytes · SHA-256 | Lines affected |
+|---|---|---|
+| M-KANON | 85,425 · `a774b4b028c87cfa29a95b6f538c1831588cf2eae4c4d4b98c68d9b4cc10c799` | 135, 189, 209 |
+| M-KEKE | 120,386 · `5be3547bf719cecf46d7401f7a406eecbe7e3c3ea4991d63596e921dec59cb68` | 205, 207, 249 |
+| M-CHISATO | 100,728 · `6cc1f4e5e1cceb9df7029bfb1d2b34012b836803ae85f87cecb6c9b7e2c450f0` | 169, 265, 267 |
+| M-SUMIRE | 145,469 · `7cb690387b64fc8fd78a0e530e749930736085f0d12231b1af87966291df7b1c` | 311, 345 |
+| M-WIEN | 93,967 · `d1419c820abd5565f8113aae86a2d3ceeb559887496168ca51bc255c65f6e979` | 31, 101, 221, 223 |
+
+SHA-256 of the sealed recall record `aeb201ae068dc77c4b8bd7369fefe03fc6e1e08bcf58ade997a24a0fb0e44734`. Evidence review `1b97f0b45c5b70c782e47dcd4e5468077af17144255880507dc0018df610752d`. Additional review of changes `5dc3357a6c888b89137c1763fb21afc6630f0e28faef6862869fbe01aeab431e`.
+
+</details>
+
+| Body | Previous version · bytes · SHA-256 | Revised version · bytes · SHA-256 |
+|---|---|---|
+| [M-KANON](monographs/LLS_KANON_CHARACTER_MONOGRAPH.md) | 1.0 · 85,310 · `f9f65c3a1a4a28e4fd088bd372692f1e8a5061ed23e8e9e3fc61e379e1439c66` | 1.1 · 85,562 · `7a61fbeb66eb2ea8a9177c13f68c48962eddd0cfd826a1045944ba6e94b46ec1` |
+| [M-KEKE](monographs/LLS_KEKE_CHARACTER_MONOGRAPH.md) | 1.0 · 120,271 · `f7ae774ba9dd2f0db26b5d302394b3f17cab22466ec8745ba0da017abcabc747` | 1.1 · 120,367 · `47b56de6710ccb2ffbedcf24ab6c191f4790d4c306abca540eb6ee84bb26926c` |
+| [M-CHISATO](monographs/LLS_CHISATO_CHARACTER_MONOGRAPH.md) | 1.0 · 100,349 · `ecd5757b66bde7a4b98b4de8b46869b75bf33329c6b9903e266a7f4e072d4bd9` | 1.1 · 100,759 · `ed442177f7ee66d214ebeac043bb6cd3d9db705ea919a694e8f64a035dda3743` |
+| [M-SUMIRE](monographs/LLS_SUMIRE_CHARACTER_MONOGRAPH.md) | 1.0 · 145,397 · `14ce437d64bf808ae2f11decc163c16004f131bdf5bb5a0491bd2f936b8525de` | 1.1 · 145,522 · `45d80e2e1ae125ca5bc235257a8210f67cd145ee581239d35325e2db73ee401e` |
+| [M-WIEN](monographs/LLS_WIEN_CHARACTER_MONOGRAPH.md) | 1.0 · 93,801 · `4a4d111ae2158ffffd4a208bbcbec7b02229adba768f5c83ebf8288c91a9f02e` | 1.1 · 94,321 · `66f74370d702c20d4a27152f506ee7d20ddac36e54b5a4d3cd3f08d3eee2646f` |
+| [S08](08_LOVE_LIVE_COMPETITION_TALENT_MERITOCRACY_AND_RECOGNITION.md) | 1.0 · 69,780 · `95c99e98ad6268d1143101a0b4ce0beadd9369356c45d05338709afae64fc00e` | 1.1 · 69,941 · `e1c8bb94b856dacdf4d2bcafb10f3c333b950f0bd6fe971c397053ae6f3e62d9` |
+| [S10](10_JAPANESE_VOICE_ADDRESS_MULTILINGUALISM_AND_CHARACTERIZATION.md) | 1.0 · 126,907 · `582750ce304ed3679aca9b9b3234ea86e2bd8d7a6058f81ed68dced7b8ded292` | 1.1 · 127,143 · `11ab47685fd1e57af249789274ac2b55896931a3e106a1ca01297e0f551632fd` |
+| [S02](02_KANON_CENTER_LEADERSHIP_VOICE_AND_DECENTERING.md) | 1.0 · 133,720 · `c8dfa726a7b830f1790df1647ea03f0acbb8d2f9986bd559588655278a5e6210` | 1.1 · 133,858 · `f188cea7f4dfdc09bbfd727c40875608487e9f869085aa296d5a5a63333e7324` |
+| [E](LLS_EPISODE_EVIDENCE_LEDGER.md) | 1.1 · 131,523 · `b4de19bc7d1c9cfce7253032d3bbe45dc1aac726d6b1a6f0e12d23861d61324c` | 1.2 · 131,602 · `65102bc122777c6524b847df630acf49a95f9952816808eee7589851de80ff45` |
+| [S03](03_KEKE_SUMIRE_CHISATO_REN_FOUNDING_FIVE_RELATIONSHIP_ECOLOGY.md) | 1.0 · 118,639 · `f3b4bc39c661006fe2969cd02104067b4b860b4801614edcabf73affe1ae955c` | 1.1 · 118,720 · `514babe5164ad7dafb4375b89bdcbf3b6f6b62ac6725185bc4001fdb6f70f5f5` |
+| [S05](05_THIRD_GENERATION_TOMARI_WIEN_SUCCESSION_RIVALRY_AND_INHERITANCE.md) | 1.1 · 51,163 · `64ac55ebedc2b71fe7ba93ce23e8f6c6965ecdd6e7e61b70e64ba76ef943e650` | 1.2 · 51,279 · `d6ebd4d80db3e39ed62e0c66f9fb656c0499c0b49b557635b839c7ef09a962d6` |
+| [S06](06_LIELLA_AS_ENSEMBLE_COHORT_HIERARCHY_AND_SUCCESSION.md) | 1.1 · 192,478 · `5b9e06e93c0ad8211d9bf748a384ddb4395a3de279b475eefa5cfc8dd5c34694` | 1.2 · 192,541 · `98a1f8a1a82660f1ce887b0ad176563882d9fa3f9a329b14eecd8406711b752e` |
+| [S13](13_ENDINGS_GRADUATION_FUTURE_AND_WHAT_CAN_CONTINUE.md) | 1.0 · 116,113 · `9366218f63d0544acf30c3317b9a0c7ffec5a44e5e2f8a7ddc0e602c8c5efcef` | 1.1 · 116,201 · `854b13af0047ce3cab0803102a1d0e583a08f5b9d973500f3ca90c93375539da` |
