@@ -1,5 +1,11 @@
 # PACTRIH Study Changelog
 
+## 2026-12-21 — Dataset v23 / Interactive Atlas v4
+
+- Publish Go Gunhee with P8 A7 C8 T9 R6 I4 H4.
+- `assessment:solo-leveling:go-gunhee@original-korean-novel~inherited-v12.r1` supersedes `baseline:go-gunhee`. The v12 row is preserved.
+- Refit the PCA and Ward projection over 130 profiles. Among profiles already published, the cluster changes for 56 at k=8, 30 at k=10 and 14 at k=12.
+
 ## 2026-12-20 — Dataset v22 / Interactive Atlas v4
 
 - Publish Majima with P4 A2 C5 T7 R3 I8 H9.

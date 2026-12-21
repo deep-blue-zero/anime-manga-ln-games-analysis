@@ -64,6 +64,22 @@
         "H": 9
       },
       "description": "Majima arms civilians, holds a hostage in the line of fire and forces a lethal contest on his chosen rival to expose hidden authority. Within his own fight code he grants that rival a rest that costs him the advantage."
+    },
+    {
+      "baseline_id": "baseline:go-gunhee",
+      "predecessor_id": "baseline:go-gunhee",
+      "assessment_id": "assessment:solo-leveling:go-gunhee@original-korean-novel~inherited-v12.r1",
+      "csv_character": "Go Gunhee",
+      "scores": {
+        "P": 8,
+        "A": 7,
+        "C": 8,
+        "T": 9,
+        "R": 6,
+        "I": 4,
+        "H": 4
+      },
+      "description": "Go Gunhee builds the Hunter Association into a public counterweight to private hunter power and accepts a stronger hunter's refusals, but deals coldly and punitively with a counterpart who betrayed hunters under his protection."
     }
   ]
 }
