@@ -3,12 +3,12 @@ title: "A Certain Scientific Railgun — Current entrypoint"
 artifact_id: RG_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-scientific-railgun
-version: "1.15"
+version: "1.16"
 generation: INITIAL_BOOTSTRAP
 status: canonical
 authority_scope: active_sequential_run_entrypoint
 scope: "Current entrypoint"
-source_boundary: "Japanese collected manga witnesses RG-JP-V01 through RG-JP-V20 verified and bound; continuous sequential run authorized for eligible main-narrative chapters V01_CH001 through V20_CH162 with mandatory per-volume reconciliation; RG-JP-V01 fully reconciled (197/197 spines, checkpoints/RG_V01_CHECKPOINT.md frozen) + RG-JP-V02 V02_CH008-V02_CH012 accepted and integrated (164/164 pages); V02_PARATEXT_FRONT sealed pending V02 reconciliation; V02_CH013-V20_CH162 unread; bonus/omake extras, later local V21 acquisition, and all other franchise works/adaptations excluded"
+source_boundary: "Japanese collected manga witnesses RG-JP-V01 through RG-JP-V20 verified and bound; continuous sequential run authorized for eligible main-narrative chapters V01_CH001 through V20_CH162 with mandatory per-volume reconciliation; RG-JP-V01 fully reconciled (197/197 spines, checkpoints/RG_V01_CHECKPOINT.md frozen) + RG-JP-V02 V02_CH008-V02_CH013 accepted and integrated (189/189 main-chapter span pages, diegesis ending @190/p188 with @191-@193 segregated as unindexed terminal paratext); V02_RECONCILIATION next; V03_CH014-V20_CH162 unread; bonus/omake extras, later local V21 acquisition, and all other franchise works/adaptations excluded"
 canonical_home: series/a-certain-scientific-railgun/CURRENT_STATE_AND_CORPUS_MAP.md
 supersedes: []
 superseded_by: []
@@ -28,15 +28,15 @@ project_initialization:
     - RG_CLAIMS_AND_FORM.md
     - RG_RECONSTRUCTION_CONTRACT.md
   sequential_analysis_lock: open
-  next_permitted_operation: V02_CH013
+  next_permitted_operation: V02_RECONCILIATION
 sequential_execution:
   run_id: RG-RUN-20261220-V01-V20
   mode: continuous_sequential
   unit_type: chapter
   authorized_start: V01_CH001
   terminal_boundary: V20_CH162
-  committed_high_water_mark: V02_CH012
-  next_candidate_operation: V02_CH013
+  committed_high_water_mark: V02_CH013
+  next_candidate_operation: V02_RECONCILIATION
   confirmation_between_units: false
   run_state: active
 supplemental_execution:
@@ -48,7 +48,7 @@ supplemental_execution:
 
 Canonical root and continuing branch: `series/a-certain-scientific-railgun`. Japanese source identity: **とある魔術の禁書目録外伝 とある科学の超電磁砲**. This is a distinct manga project within the A Certain franchise, not an alias for another manga, a global franchise study or authorization to combine their character states.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN**. Active owner-authorized run `RG-RUN-20261220-V01-V20` operates in `continuous_sequential` mode across individual published main-narrative chapter units (`unit_type: chapter`) from `V01_CH001` (`第一話 七月十六日` in `RG-JP-V01`) through `V20_CH162` (`第162話` in `RG-JP-V20`, followed by mandatory `RG-JP-V20` full-volume reconciliation). Current locally accepted and integrated high-water mark: **`V02_CH012`** (`RG-JP-V01` fully reconciled & published as Tranche 1 PR `#1019` with exact-head `Repository integration audit` passing, awaiting merge into `main`; `RG-JP-V02` `V02_CH008`–`V02_CH012` locally accepted and integrated across 164/164 pages). Next permitted and candidate operation: **`V02_CH013`** (`第十三話` in `RG-JP-V02`). Supplemental and cross-franchise narrative admission remains `CLOSED` / `NOT_AUTHORIZED`.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN**. Active owner-authorized run `RG-RUN-20261220-V01-V20` operates in `continuous_sequential` mode across individual published main-narrative chapter units (`unit_type: chapter`) from `V01_CH001` (`第一話 七月十六日` in `RG-JP-V01`) through `V20_CH162` (`第162話` in `RG-JP-V20`, followed by mandatory `RG-JP-V20` full-volume reconciliation). Current locally accepted and integrated high-water mark: **`V02_CH013`** (`RG-JP-V01` fully reconciled & published as Tranche 1 PR `#1019` with exact-head `Repository integration audit` passing, awaiting merge into `main`; `RG-JP-V02` `V02_CH008`–`V02_CH013` locally accepted and integrated across 189/189 main-chapter span pages, diegesis ending `@190/p188` with `@191`–`@193` segregated as unindexed terminal paratext). Next permitted and candidate operation: **`V02_RECONCILIATION`** (full-volume container reconciliation of `RG-JP-V02` `195/195` spines & frozen `checkpoints/RG_V02_CHECKPOINT.md`, followed by `V03_CH014`). Supplemental and cross-franchise narrative admission remains `CLOSED` / `NOT_AUTHORIZED`.
 
 ## Active run scope, witness verification and boundaries
 
@@ -83,6 +83,7 @@ Pre-activation verification completed on 2026-12-21 satisfied `RG-SRC-01` throug
 | [readings/RG_V02_CH010_DEEP_READING.md](readings/RG_V02_CH010_DEEP_READING.md) | Accepted canonical deep reading of `V02_CH010` (`第10話：七月二十一日②`, `RG-JP-V02` `@67`–`@104`) |
 | [readings/RG_V02_CH011_DEEP_READING.md](readings/RG_V02_CH011_DEEP_READING.md) | Accepted canonical deep reading of `V02_CH011` (`第11話：七月二十四日①`, `RG-JP-V02` `@105`–`@136`) |
 | [readings/RG_V02_CH012_DEEP_READING.md](readings/RG_V02_CH012_DEEP_READING.md) | Accepted canonical deep reading of `V02_CH012` (`第12話：七月二十四日②`, `RG-JP-V02` `@137`–`@168`) |
+| [readings/RG_V02_CH013_DEEP_READING.md](readings/RG_V02_CH013_DEEP_READING.md) | Accepted canonical deep reading of `V02_CH013` (`第13話：七月二十四日③`, `RG-JP-V02` `@169`–`@193`, diegesis `@169`–`@190` + segregated `@191`–`@193` terminal paratext) |
 
 The [standing source-reading team](RG_SYNTHESIS_ARCHITECTURE.md#team-for-a-source-reading) applies to every chapter unit (`V01_CH001` onward) under the owner-confirmed cross-model allocation verified via runtime probes on 2026-12-21: Principal Analyst/Integrator (**Gemini Neon, Extra High**), Independent Institutional/Causal/Knowledge Specialist (**Gemini Neon, High**, escalating to **Extra High** on evidence-dense units), Independent Character/Relationship/Japanese-and-Visual-Form Specialist when warranted (**Gemini Carbon, High**), and Independent Source-First Critical Reviewer (**Gemini Carbon, High**), with non-narrative technical work confined to **Gemini Helium** (never used for analytical or review roles). Principal and reviewer run on distinct model families to reduce correlated errors, with Carbon assigned to verification-heavy critical review and Japanese/visual perception. Each unit closes atomically before the next unit opens, and each volume closes with complete-image reconciliation and a frozen `checkpoints/RG_Vnn_CHECKPOINT.md` artifact.
 
