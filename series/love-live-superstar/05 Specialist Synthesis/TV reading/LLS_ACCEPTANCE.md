@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-T-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.14'
+version: '1.15'
 date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -1482,3 +1482,27 @@ The name and reference checks covered the dinner and the two champions, the foun
 | Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
 |---|---|---|
 | S12 | 166,580 · `e7597d6d06de24339b44b973870d955efdfa709a40e54859c71bd4aa366813ce` | 172,641 · `2c828a23f09c7667ad9deb2135a0a5d5538d404ba19b481bbf2ac211074b36d6` |
+
+## Who would win a third title?
+
+### S13
+
+[Whose last song? Graduation and the future of Liella!](13_ENDINGS_GRADUATION_FUTURE_AND_WHAT_CAN_CONTINUE.md)
+
+**Accept for this reading after revision.** The four pupils prepared to watch their friends compete without them become the only members who could personally perform on all three winning sides if the club achieved the aim on the board next year. And the five graduates could become the people who started that run while going about their own business far away. That would be quite a reason to care about the result. Would it entitle them to choose who competes? Keep the annual limit, the two actual wins and the possibility of losing. A further title, a third appearance by any of the four, even the lineup for a first concert by the continuing club, all remain open (S2E09 CR2102, CR2133–2134, S2E12 CR2326, S3E11 CR4201–4202, S3E12 CR4351, CR4773).
+
+The writer used E, J, P, V, Q, 06–11 and both speaker checks. Only after reaching the return of the song in the credits did the writer receive 12, reading the whole argument before writing the conclusion. That was the text before review. I rechecked the objection about settling debts by passing care on against the accepted 12, including the repair on Kinako’s office. The critic read 13 against T evidence alone, without 12. Both used TEXT, including the prior inspections, and checked the 96 source identities. I know both readings. I read the paper and reviews, checked the input identities, returned to the relevant decisions and specific Japanese subtitle passages and rechecked the revisions. The 517 distinct claim references and 45 music references resolve.
+
+The critic required four changes and the check on 12. I took up the further suggestions too.
+
+- **Who asks whom?** The four ask Sumire together. Hearing them address her, we get two parts and room for the birds again. How much three other seniors heard before we see them is open. Recover Ren’s question about whether a smaller team could even compete and the limit of Sumire’s exception. Restore the turn from wanting to win to having to win, the children thanking both singers after the call and the quiet before the line of nine (S1E12 C171–174, S2E09 E183–200, E350–385, E489–505, CR2122, CR2143, S2 delta L124, CR2433, S2E12 from 17:00).
+- **Who could have heard?** Kanon’s phone is in the living room. Aria calls from out of view. Keke has grounds to return a call without having heard any singing. The mother proposes friends, Kanon chooses Keke. Keep Keke’s intention apart from a contract and the argument about a run apart from a working day (S3E12 E65–74, E148–175, CR4249, CR4339–4340, CR4346, CR4411).
+- **Who gets an answer?** We hear no applause between Kinako and Ren. The two starts to Tomari’s request for the ribbon make one request. Give Keke’s thought about what one loves no English possessor. Keep Shiki’s projected answer, the printed を and the possible hearing of は. The printed forms may have a common source (S3E12 E421–460, E519–522, B337, W70, CR4374, CR4378, CR4385, CR4612, CR4791).
+
+The review tested all seven hypotheses and the division of work with the neighboring papers. The most serious rival is a commemoration for viewers that leaves every practical choice intact. Hearing a question pass between singers in the credits lends the viewer a share in the return. It gives the six no demonstrated live verse. Retain separate cue intervals with music between them, the stronger aural warrant for the shape of the refrain than for the identity of every singer, and the evidence of a practice devised by Tomari and Margarete (S3E12 CR4250–4257, CR4397, CR4400–4404, CR4412, CR4721–4722).
+
+The name check kept Mei’s room probable, both suggestions Natsumi’s, the first praise turns anonymous, Yae’s later apology distinct, Yuna and Mao separate where warranted, and Nanami, Yae and Kokono in their different orders in office, class and gym. I also checked what Chisato borrows for Shiki, what we miss of Tomari and Margarete’s proposal, the order of the pass and its announcement, Kinako’s actual post under Ren, the chair’s spoken correction, the uncertain portrait and the five exchanges with six respondents. Keep Kinako’s intention to ask the five to repeat a year distinct from the plea we hear, and the proposal for a song at supper distinct from its eventual audience (CR1982, CR3542, CR3560, CR3645, CR3711, CR4143–4144, CR4157–4159, CR4267–4269, CR4272–4274, CR4373, CR4428–4433, CR4459, CR4478, CR4764, CR4781, CR4784).
+
+| Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
+|---|---|---|
+| S13 | 86,149 · `49be6d8e38a11fda32f217256c7a4ed9d70ed56b3b1c2c8fc6d846cd93980a3e` | 88,749 · `f39094d7c6bf985a3dc3e91e8de16c09c8764f9872cf9e8816e9ca7366c77ac9` |
