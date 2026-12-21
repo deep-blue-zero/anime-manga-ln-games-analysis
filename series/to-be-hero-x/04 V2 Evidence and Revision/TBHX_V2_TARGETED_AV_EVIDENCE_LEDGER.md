@@ -17,7 +17,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-16
 last_updated: 2026-12-21
-revision: AV-2026-12-21C
+revision: AV-2026-12-21D
 ---
 
 # To Be Hero X V2 — Targeted Audiovisual Evidence Ledger
@@ -162,12 +162,12 @@ Do not invent cue numbers or exact source milliseconds from a filename alone.
 
 ### Status
 
-- **Episode:** S01E11
+- **Episode:** S01E11 final and room, S01E12 for both supplied room stills
 - **Sequence:** eighteenth tournament final, Queen vs the unknown new X, followed by media reaction and Queen's private slump
 - **Intake date:** 2026-08-16
 - **Review reason:** test the earlier claim that X's victory is unusually destabilizing to Queen, and determine whether continuous motion/private aftermath supports a stronger psychological reading than the frozen E11 transcript/frame analysis alone
-- **Current transition:** **STRENGTHEN**
-- **Propagation state:** targeted evidence captured; formal addendum routed; claim-confidence and Queen specialist synthesis pending
+- **Current transition:** **REVISE** the action and episode, **STRENGTHEN** the crisis reading
+- **Propagation state:** AV-2026-12-21D through `TBHX-AV-E11-002`, F17–18, CH05–06 and 09. Keep the following intake inventory and checksums as received.
 
 ### 6.1 Evidence packet
 
@@ -219,12 +219,14 @@ Drive packet:
 
 Contact sheets are not substitutes for continuous video when sequence or causation matters.
 
+> **Locator correction.** See [QR5–7](Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md). The manifest and Drive hashes for excerpt and two PNGs agree with the original inventory. The filenames do not locate the PNGs. Use **E12 WEB 05:58.083** for CLOSE, **06:23.875** for OVERHEAD. E11 WEB 21:11.250–21:13.958 gives the hand action in the excerpt's aftermath. These are native comparisons against the authorized episodes, with the old sheet as a guide. No new viewing claim for the historical clip.
+
 ### 6.2 Pre-existing E11 claim state
 
 The frozen E11 reading already established several propositions that remain valid:
 
 1. Queen enters the tournament expecting to reach X through a system she understands and intends to reform.
-2. The unknown entrant is administratively illegible even though the tournament/public system can recognize him as X.
+2. At entry the name has yet to go on the register according to the announcer. After the win OBTV can call him X. Micky reports a failed search of city records. Keep all three distinct.
 3. Queen is defeated by a mechanism E11 does not explain.
 4. The encounter challenges Queen's assumption that control of the formal hierarchy is sufficient to make hero society governable.
 5. **The defeat does not by itself disprove Queen's political diagnosis.**
@@ -233,9 +235,9 @@ The pre-existing visual ledger also identifies the contrast between Queen's elab
 
 Those claims are preserved.
 
-### 6.3 Motion-confirmed additions
+### 6.3 The old motion report and the new tests
 
-The supplied clip strengthens the magnitude and embodiment of the event.
+A and B retain the intake assessment and its original evidence labels. For current use see QR5, including the loss of detail that prevents timing a blow or even establishing one. C and D replace the earlier reading of the aftermath.
 
 #### A. The final does not acquire the normal temporal grammar of a competitive exchange
 
@@ -253,41 +255,27 @@ This prolongation matters. The defeat is not visually contained as one lost matc
 
 **Evidence mode:** `AUDIOVISUAL_STRUCTURAL`.
 
-#### C. Queen's private body contracts after her public/sovereign image fails
+#### C. What her hand can still do
 
-The aftermath removes her crown, weapon, ceremonial costume, podium/rule geometry, and public posture. In private clothing she sits low on the floor despite a large, comfortable, status-coded room. Her knees are drawn inward, arms close around the body, and later her face is buried into the folded posture.
+E11 WEB W1271.250–1273.958, the thumb over rows of buttons on **a remote**. Clicks, BOOM, a comic talking about having chips and cola ready for the match (JA291, beer and snacks). After the next click there is still a bar of light across the face of the woman leaning back on the sofa. Only now can we hear what she makes of losing. Quiet `原来`, a space, `这就是失败` (W1302.708). Recognizing failure gives her a line of her own after a sequence in which everyone else seems entitled to tell her what it means. The exact switch operations escape us.
 
-The spatial reversal is unusually strong:
+#### D. What the stills cannot tell us
 
-> **Queen normally expands jurisdiction through rule and occupies public space as an authored sovereign image; after X, she contracts herself into the smallest available private bodily footprint.**
+E12 W50–68, bottles, tea things and a can on the table, then a phone. The defeat recurs as an image in a post. At W358.083 and W383.875 she is on the floor with her arms on her knees. The empty sofa helps make her look small. Hear Little Johnny's voice lose clarity across the doors and see one eye as he mentions Qīng. She folds in again. She has already looked up more fully before the disclosure by her father. A third change comes as he proposes to go to DOS. By W419.292 her imperative cuts through. Neither visitor has needed to enter.
 
-This is stronger evidence of destabilization than a transcript statement that she lost or was surprised.
+The bottles make a plausible sign of neglect. Withdraw claims of **drinking**, alcoholic contents, solitary drinking as a means of coping and a known duration between scenes. Refreshments in the joke belong to the comic. Neither the floor pictures nor the view of a phone beside bottles during the song shows Queen taking a drink. The later return to bottles, tea and exercise in Year 39 is a useful check against reading a condition straight from a prop.
 
-**Evidence mode:** `MOTION_CONFIRMED` + `FRAME_CONFIRMED` + `INTERPRETIVE`.
-
-#### D. Bottle imagery materially strengthens the coping/crisis reading
-
-Several bottle-like containers are visible on/around the low table and in the room, and continuous footage includes Queen handling/drinking from a bottle-shaped container during the slump sequence.
-
-The visual pattern strongly supports the inference that the scene is coding extended solitary drinking after the defeat.
-
-However, the current packet does **not** contain an independently verified label or dialogue line identifying the beverages as alcoholic. Therefore:
-
-- **fact:** multiple bottles/bottle-like containers are present and Queen drinks from one;
-- **inference:** the scene is strongly alcohol-coded;
-- **not yet promoted to fact:** exact beverage contents or degree of intoxication.
-
-**Evidence mode:** `MOTION_CONFIRMED` / `FRAME_CONFIRMED`; alcohol identification = `INTERPRETIVE`, medium-high confidence rather than direct lexical fact.
+**Evidence mode for C–D.** Native and sampled positions, 1× Mandarin WEB audition, interpretation. Refer to QR5–7 and QR11 for timing precision, viewing order and the limits on the inferred change.
 
 ### 6.4 Strongest warranted claim
 
-> **X's victory produces a rare crisis of control in Queen. The event does more than frustrate her tournament ambition: it confronts her with an actor whom neither her own rule-authority nor the institutions she intends to reform can adequately predict, classify, or explain. The immediate private aftermath renders that epistemic and sovereign failure bodily—Queen abandons the public Queen presentation, withdraws into a closed posture on the floor, and is surrounded by a visual field strongly coded as solitary drinking.**
+> **Queen is prepared to face Bowa. In her place comes a stranger, and after their match Queen cannot even say what happened. Her question goes unanswered. The bulletin supplies a result. She reaches for the remote, finds a joke and cuts it off. Follow the change of scale from the figure poised to command the arena to the woman who can barely raise her head when a friend calls.**
 
 A useful causal formulation is:
 
-`systemic diagnosis → confidence in self-authored ascent → encounter with administratively illegible X → instantaneous unexplained defeat → public system names result before cause is understood → private contraction / coping crisis`
+`confidence in ascent → unexplained defeat → exposure and ridicule → attempts to control what gets through → a reason to open the door`
 
-The clip therefore **strengthens**, rather than replaces, the E11 thesis that Queen's confrontation with X attacks the assumption of *controllable legibility* underneath her sovereign reform project.
+The sequence makes a crisis of control legible in Queen’s posture, in the devices that mediate public judgment and in who can reach her. The order describes presentation. The exact place of the song in her experience stays open.
 
 ### 6.5 What the packet does not establish
 
@@ -300,42 +288,29 @@ Do **not** infer from this sequence that:
 - Queen is alcohol-dependent;
 - the bottles' contents are textually confirmed alcohol;
 - Queen's later ideological development is caused only by X;
-- Qīng's subsequent intervention can already be characterized from this packet.
+- the door scene supplies a complete explanation of the change she credits to Qīng.
 
 The sequence establishes magnitude of destabilization, not a total psychological diagnosis.
 
 ### 6.6 Revision transition
 
-**Primary transition:** `STRENGTHEN`
+**Intake** · `STRENGTHEN` (legacy `STRENGTHENED`). The defeat challenges her expectation that she can understand and control her path to X.
 
-Legacy TBHX equivalent: `STRENGTHENED`.
-
-Earlier formulation:
-
-> X's defeat challenges Queen's assumption of controllable path/legibility.
-
-Current formulation:
-
-> X's defeat challenges that assumption **and produces a sustained, embodied private crisis of control**, making the epistemic wound psychologically concrete.
+**Current** · `REVISE` the gesture and episode, retain an embodied crisis on stronger grounds, `REJECT` the drinking inference as a basis for analysis. For the original ruling see the intake revision in history. Preserve packet identity and the older motion report within the limits above.
 
 ### 6.7 Downstream routing
 
 #### `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md`
 
-When stabilized, add a Queen/X claim transition for:
-
-- magnitude of destabilization;
-- distinction between political diagnosis and sovereign self-confidence;
-- evidence grade: motion-confirmed + frame-confirmed + interpretive;
-- alcohol-coded coping as a bounded inference rather than lexical fact.
+Use CH05–06 and F17–18 with this correction. Separate the magnitude of distress from the validity of the political diagnosis. For confidence on the repeated sound at the defeat use QR5.
 
 #### `VISUAL_AUDIO_MOTIF_AND_FORM_LEDGER.md`
 
-Add/retain a current Phase-2 formal proposition that Queen's post-X collapse is a strong case of **spatial contraction after representational/jurisdictional failure**: the public sovereign body loses crown, rule geometry, weapon, elevated posture, and legible control, then becomes physically small in private space.
+See §2A for contraction, interventions through screens, the closed doors and the return of touch.
 
 #### `09_QUEEN_ORDER_GOVERNANCE_SOLITUDE_AND_REFORM.md`
 
-Later specialist synthesis should use this sequence when distinguishing:
+The current specialist uses the sequence to distinguish
 
 - Queen's serious institutional diagnosis;
 - Queen's belief in sovereign mastery as the solution;
@@ -344,7 +319,7 @@ Later specialist synthesis should use this sequence when distinguishing:
 
 #### `CHARACTER_RELATIONSHIP_AND_RECOGNITION_LEDGER.md`
 
-No new Queen↔Qīng conclusion should be propagated from this packet alone. The following relational recovery belongs to a separate E12 targeted review if supplied.
+Use QR7 and QR11 for what Qīng does and what Queen credits to her. No entry by Qīng into the closed room. For the timing of the embrace, distinguish her reaching Queen from the later view of Queen embracing her.
 
 ---
 
@@ -375,7 +350,7 @@ The ten V1 bundles covering E01–E04 and E08–E24, together with seven separat
 |---|---|---|---|---|
 | `TBHX-AV-E01-001` | [E01–04 audit](Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) | `REVISE / STRENGTHEN` | LL1–11 restore E01 117/134, separate witnessed and public acts, revise the E04 attribution, poster and offer. Keep the 21st tournament and the limits on the attack. | P2-CR-CH01, CH02, L09, P09, R09, C08 and LL11 |
 | `TBHX-AV-E08-001` | [E08–10 audit CY1–9](Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) | `REVISE / STRENGTHEN / OPEN` | A coming concert, the director's accusation heard on return, family performance and two distinct messages. Commission names Fear. E09 words and shielding remain open. Civilian X and counter limits under `TBHX-AV-E09-001`. | Claim §12 C04/CH04/R11/P11/F06/F09/F16/N09 and CY9 → topical corrections, 08, 17 and 18–19 |
-| `TBHX-AV-E11-002` | [E11-E12 audit](Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) | `PRESERVE / REVISE` | Retain existing Queen crisis and relational recovery; reject compact speaker, tournament-history and exact-time errors; keep granular corrections distinct. | P2-CR-CH05/06, R03; existing E11-001 remains independent |
+| `TBHX-AV-E11-002` | [E11-E12 audit](Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) | `REVISE / STRENGTHEN / REJECT` | QR1–13 separate the rooms, calls, voices and attacks, restore Bowa's recognition and distinguish two songs. | P2-CR-CH05/06, C04, R16 and F17–18 in Part I §12 and QR13. Corrects §6 above. |
 | `TBHX-AV-E13-001` | [E13-E14 audit](Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md) | `STRENGTHEN / REVISE` | Native gym display 11→10 and extraterrestrial-material briefing support local constraint/exception; future drug proposal is not completed production. | P2-CR-M04/05/11, CH07; Documents 17–20 queue |
 | `TBHX-AV-E15-001` | [E15-E16 audit](Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) | `PRESERVE / REVISE` | Ah Sheng is already named in E15; later family biography remains a delayed disclosure. Reject invented late order, Year 37 and curated combat/conspiracy quotations. **Current substrate qualification:** depicted recruiter Shang De/MG and written *Because of you* credit recovered; acoustic interpretation remains open ([SUB-01/02](Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md#sub-01)). | P2-CR-C07, P14, R13, CH08; Specialist 01; Documents 17–20 queue |
 | `TBHX-AV-E17-001` | [E17-E18 audit](Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) | `PRESERVE / REVISE / OPEN` | Preserve family recognition and local Vortex failure. **Current substrate qualification:** recover the Year 18 card, real organ HUD, anonymous warning, tank UI and written *growL* credit; reject wrong organ mapping/named-message expansions while exact 0%-viability, 30/78, sender/operator and acoustics remain open ([SUB-03–06/09](Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md#sub-03)). | P2-CR-M05/11, I13, R12, CH09 |
@@ -397,6 +372,8 @@ The [integration checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAI
 **AV-2026-12-21B · `TBHX-AV-E08-001`.** The [direct review](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E08-E10_DIRECT_AV_CHECKPOINT.md) extends this packet in place. CY1–9 supply the observations, alternatives, methods, timings and 18 decisions. The earlier receipt describes intake only. Original-speed WEB audio now confirms the name `恐惧` too. `E08A-D1` supports only the dates, roles and local wording identified. `D2` remains satisfied for identity. `D3` supports the order of gestures and the two games. The director's protective intent and any load remain open. `D4` narrows E09's withheld speech to a loss of intelligibility with continuing sound and separates the interrupted courtyard from the ending beat. Keep the title and recording limits in CY8. `D5` remains optional. `D6` requires the separate publication checks.
 
 **AV-2026-12-21C · `TBHX-AV-E01-001`.** See [LL1–11](Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) with the [receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E01-E04_DIRECT_AV_CHECKPOINT.md). For E01A-D1 use the measured and heard sequence at the shore. Leave the exact projectile, shooter, wearer, orders and outcome open. D2 is satisfied for the caption runs and local audition. Individual voices in the second exchange remain qualified. D3 supports the specific labels, names and dates tested, including FM1–3, with location, official alias, company and legal name limits. D4 supports the specified movements and acoustic comparisons, including the waking sequence at the corrected location. Keep the remaining speaker, song, mechanism and hearing limits in LL11. D5 stays optional and D6 requires separate publication checks. No new packet.
+
+**AV-2026-12-21D · `TBHX-AV-E11-002`.** See [QR1–13](Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) and [the receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E11-E12_DIRECT_AV_CHECKPOINT.md). E11A-01b/c and 01d restore turns, tournament context and order of events. E11A-02a–c distinguish the broadcast from an inference about who knew, the use of luck from reports about it and self-enhancement from the two named attacks. The sound comparison supports a link to X. It gives neither the missing movement nor a law. Retain the producer history and earlier E11-001 intake values. No new packet.
 
 ## TBHX-AV-E09-001 — E09 nighttime coin donor and the E24 retrospective coin montage (2026-10-25)
 
@@ -421,7 +398,7 @@ This queue records sequences where continuous audiovisual review is likely to ch
 
 | Priority | Episode | Requested sequence | Primary analytical question | Intended routing |
 |---|---:|---|---|---|
-| **1** | E12 | Queen's continued slump through Qīng/Lucky Cyan's intervention and clear emotional turn | How does Qīng enter Queen's closed state; what changes in voice, posture, distance, music, light, and self-understanding? | Queen specialist; relationship/recognition; visual/audio ledger |
+| **1** | E12 | Queen's continued slump through Qīng/Lucky Cyan's intervention and clear emotional turn | How does Qīng reach Queen through song and later in person? See return 1 below. | Queen specialist; relationship/recognition; visual/audio ledger |
 | **2** | E10 | crash recorder / Luo testimony / Qīng recovery and public reversal | How do recording, music, faces, pauses, and media circulation restore provenance to the dead and to Qīng? | Lucky Cyan specialist; public narrative; audio/form |
 | **3** | E14 | DJ Shindig's takeover of Glimmer Lab from onset through Luo Li's resistance | Is coercive synchronization principally rhythmic, vocal, spatial, or all three; how does Luo Li change the medium of efficacy? | Luo Li specialist; audio/form; mechanics |
 | **4** | E15 | young Wang Yi noise/quiet formation plus an adult Ghostblade phone/silence sequence | What does negative space actually sound like, and how does silence force others to author meaning? | Ghostblade specialist; language/voice; audio/form |
@@ -432,6 +409,8 @@ This queue records sequences where continuous audiovisual review is likely to ch
 **Current returns, 2 and 5.** For 2 use CY6–7. A recording reaches the room before Luo has put down the stand. His reaction precedes touch. Distinguish cabin voices, their pictured counterparts, the earlier room and what people later hear reported. For 5 use CY2 and CY4–5 with CY8. Hear the E09 night number from first chords to decay, including the room, against an earlier partnership on stage and a later solo arena address. This answers the comparative question. No unbroken two-voice performance is established. A separate complete take remains outside this finding.
 
 **Return 6.** Withdraw the premise of a live response from Xiao to the disclosure. Use LL6 and LL8–9. His name can reach her privately in E02. Her earlier voice returns in the lift. He acknowledges what he enjoyed, names her as his reason and insists on protection through public disbelief. The attack and visor warning precede a viewer's named cheer. A supposed captive turns out to be a dummy. Xiao answers a question about her holiday at the shore. The different listeners matter to what he can achieve with a declaration.
+
+**Return 1.** QR5–7, QR11–12. Queen cuts off the comic. He reappears on Bowa’s handset. Queen’s own feed brings back her defeat. From the floor in daylight she listens through the doors and opens them to stop her father. At the office she credits Qīng's singing. Queen’s hand is still on Qīng’s head after the intervening images of performance, a phone in the blue room and the two figures in white. At the hospital it is Qīng who reaches her first. Hear how a promise made in the singular in E11 becomes an assurance of company in the plural. No secure clock for her earlier listening, duration of contact or complete recovery.
 
 ### Lower-priority rule
 

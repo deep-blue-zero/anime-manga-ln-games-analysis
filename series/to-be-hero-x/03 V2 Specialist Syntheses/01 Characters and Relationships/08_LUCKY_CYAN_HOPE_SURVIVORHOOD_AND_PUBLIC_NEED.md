@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 8
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; targeted AV through TBHX-AV-E11-001; later Qīng evidence through E21; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, with targeted Mandarin WEB returns under TBHX-AV-E08-001 CY1–9 including E12 comparisons
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; targeted AV through TBHX-AV-E11-001; later Qīng evidence through E21; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, with targeted Mandarin WEB returns under TBHX-AV-E08-001 CY1–9 including E12 comparisons, and TBHX-AV-E11-002 QR4–12
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH04
@@ -69,7 +69,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-21
-revision: AV-2026-12-21B
+revision: AV-2026-12-21D
 ---
 
 # Lucky Cyan: Hope, Survivorhood, and Public Need
@@ -113,7 +113,7 @@ The governing distinction is not autonomy versus relation. It is **answerable in
 
 The primary source spine is E08–E10. E11–E12 provide Queen/Qīng relational consequences; E16 demonstrates the travel of `My Color` beyond its originating relationship; E19–E21 show Lucky Cyan functioning inside larger institutional crises and care networks.
 
-`TBHX-AV-E11-001` directly strengthens Queen's post-X crisis but does not include a full motion-audited Qīng recovery sequence. Therefore this specialist may securely use E12's dialogue that Qīng's singing gave Queen strength and brought her out of gloom, while detailed audiovisual claims about the exact intervention remain bounded.
+**Revision AV-2026-12-21D.** Read [the E11–12 direct review (QR4–12)](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) for what reaches Queen. It corrects the earlier placement of the floor-level views in `TBHX-AV-E11-001`. E11 gives the television and remote. E12 gives the bottles, phone, closed door and later meeting. The intervals leave the time course of recovery open.
 
 **Revision AV-2026-12-21B.** [E08–10 direct review, CY1–9](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) governs the amended passages and bounded E12 comparison. W is seconds from the start of the Mandarin WEB file. The account below distinguishes dialogue, pictured action, audible delivery and interpretation. The earlier coin ruling stands. Season-wide musical and acoustic comparison belongs to Document 19.
 
@@ -815,7 +815,7 @@ Queen's answer helps weaken that equation from outside.
 
 ### 21.2 The direct AV boundary
 
-CY7 records the reply at E10 W672.958–679 with a hand on Qīng's head and verifies the words again at E12 W468.333–471.667. The reply itself names no song. CY8 supports `My Color` at E12 W503–557 from sound, lyric and credit. The earlier E11 packet covers the private collapse. The exact passage from hearing to recovery requires its own review.
+CY7 records the reply at E10 W672.958–679 with a hand on Qīng's head and verifies the words again at E12 W468.333–471.667. The reply itself names no song. CY8 supports `My Color` at E12 W503–557 from sound, lyric and credit. QR7 follows the hand. Queen can start to comfort Qīng before she says who comforted her. Only after we have heard the song and seen the women meet on white does the hand come away. The cut leaves open when Queen heard the performance in relation to her father's visit.
 
 ---
 
@@ -825,13 +825,15 @@ E12 gives Queen a remarkable interior formulation:
 
 > `因为我从她的歌声里 / 第一次听到了自己内心从未有过的声音`
 >
-> **Through her singing, for the first time I heard a voice within myself I had never heard before.**
+> **Through her singing, for the first time I heard a voice I’d never had within me.**
 
-Later she thanks Qīng for letting her feel/hear:
+In the car `让我感受到了` changes the sense to feeling (E12 W1350.875–1352.583, QR11).
 
 > `内心中的另一个声音` — **another voice inside my heart.**
 
 This is a major relational proposition for both characters.
+
+In the lobby Qīng wonders whether her luck works. Queen says there is no unique standard. Qīng agrees (E11 W1128–1138, QR4). Listen to the renewed offer of luck over the phone. Qīng insists. Queen says thank you. Has luck actually changed hands? What changes is the ease with which one of them can now promise to come back (E12 W710–721, QR8).
 
 Qīng does not replace Queen's judgment with her own.
 
@@ -855,7 +857,7 @@ E12 later gives a direct support proposition around Queen:
 
 > stop carrying everything alone; rest; we will stay by your side.
 
-Qīng physically embraces Queen in the scene.
+Qīng takes Queen in her arms. The singular promise in the lyric printed over Queen scolding Big Johnny in E11 becomes a plural promise in the hospital. At W1082.750 the singer will stay by someone’s side. At E12 W1258.833, `我们` will. The resemblance needs no conscious quotation. By W1262.292 we can see Queen holding her too, Little Johnny with Big Johnny a little way off (QR4, QR11–12).
 
 The ethical point is not dependence as a new total identity.
 
@@ -1358,7 +1360,7 @@ The following remain open and must not be resolved by specialist synthesis alone
 - whether the positive “carrier of hopes” public story later becomes another totalizing identity;
 - the exact contractual terms and exit rights of Qīng's relationship with DOS;
 - the full acoustic properties and recurring musical mechanics of `My Color` and Qīng's other songs;
-- the exact audiovisual sequence by which Qīng's music helps Queen recover after X;
+- where the hearing of the song fits in the days indoors, what sustained its effect and what more Queen might have said in the car (QR7, QR11),
 - the identity of the E16 closing phone partner unless independently source-secured elsewhere;
 - the exact limits of Lucky Cyan's healing, protection, purification, charm technology, and green field/object;
 - whether Qīng can permanently preserve an ordinary/fallible private sphere at her current hero visibility;
