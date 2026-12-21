@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-revision: AV-2026-12-21A.1
+revision: AV-2026-12-21A.2
 ---
 
 # Broadcast Order and Diegetic Chronology Ledger
@@ -806,17 +806,25 @@ This replaces any working chronology that treated E22 as the confirmed material 
 
 ### CH-E24-01 — E24 is the post-rewind convergence point
 
-Secure relative order:
+**AV-2026-12-21A.2 · `REVISE`.** The secure order begins with events. The E24 news then establishes the order of the reports. See [E24 §§6.2–3](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) and P2-CH-02 H for the evidence and limits.
 
 `E20 ruins sabotage`
 → `E21–E22 Smile/Liang/Nice crisis`
 → `E23 A-Hu incident and Nice Fear/identity collapse`
-→ `Original Nice / Xiao Yueqing dies by suicide in the already-broadcast E01 succession event`
-→ `Lin Ling succeeds him as Nice`
-→ `Tree Man formally contracts Lin`
-→ `Liang passes Association arbitration and enters rank 3`
-→ `top ten finalizes one day before the tournament`
-→ `E24 anti-X operation and tournament opening`.
+→ `Original Nice dies by suicide in E01, witnessed by Lin Ling`
+→ `Lin Ling succeeds him as Nice`.
+
+On the eve of the tournament the bulletin moves from one story to the next.
+
+`The suicide of Original Nice becomes news (WEB seconds 62–66)`
+→ `Xiao Yueqing is reported dead after an island attack (67–89)`
+→ `the report on Liang Long’s methods gives way to news of Lin Ling’s formal cooperation with Treeman Group (90–112)`
+→ `Yan Mo welcomes Liang Long’s approval by the Commission and third place (112–121)`
+→ `the news puts the field at ten (122–132)`.
+
+Shang De promises justice for Xiao Yueqing while the Commission’s findings are still unpublished. Her private fate remains open. The report supplies neither the terms of Lin Ling’s cooperation nor a final roster. See E24-C11 for the later report that Nice replaces E-Soul.
+
+The anti-X operation precedes the opening of the 21st tournament.
 
 E24 is therefore not another rewind arc. It reconnects the nonlinear season to its latest known diegetic point.
 
