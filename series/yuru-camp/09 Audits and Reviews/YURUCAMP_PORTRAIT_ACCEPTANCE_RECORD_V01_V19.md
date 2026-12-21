@@ -18,7 +18,7 @@ updated: '2026-12-21'
 
 # Individual portrait acceptance record, V01–V19
 
-This record documents how 14 individual character portraits at the V01–V19 boundary were reviewed and accepted on 2026-12-21. It is the acceptance and integration record that initiation policy §5.5.1 requires before a qualified person is recorded `COMPLETE_AT_BOUNDARY`. The [Character State Ledger](../04%20Longitudinal%20Ledgers/YURUCAMP_CHARACTER_STATE_LEDGER.md#individual-portrait-acceptance--v01v19-recorded-2026-12-21) references it from each person's qualification outcome.
+This record documents how 15 individual character portraits at the V01–V19 boundary were reviewed and accepted on 2026-12-21. It is the acceptance and integration record that initiation policy §5.5.1 requires before a qualified person is recorded `COMPLETE_AT_BOUNDARY`. The [Character State Ledger](../04%20Longitudinal%20Ledgers/YURUCAMP_CHARACTER_STATE_LEDGER.md#individual-portrait-acceptance--v01v19-recorded-2026-12-21) references it from each person's qualification outcome.
 
 It records reviews and their provenance. It adds no finding about the source. Where the inputs disagree, the disagreement is recorded, not resolved.
 
@@ -40,8 +40,7 @@ It records reviews and their provenance. It adds no finding about the source. Wh
 | YC-RIN-GRANDFATHER | [monograph](../05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-RIN-GRANDFATHER_V01_V19_CHARACTER_MONOGRAPH.md) |
 | YC-SAKI | [monograph](../05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-SAKI_V01_V19_CHARACTER_MONOGRAPH.md) |
 | YC-OGAWA | [monograph](../05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-OGAWA_V01_V19_CHARACTER_MONOGRAPH.md) (short portrait) |
-
-小谷 (`YC-ODANI`) has no portrait. His qualification outcome is recorded in the Character State Ledger.
+| YC-ODANI | [monograph](../05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-ODANI_V01_V19_CHARACTER_MONOGRAPH.md) (short portrait; accepted later on 2026-12-21, after the QA-K2 qualification ruling) |
 
 ## 2. Method
 
@@ -98,8 +97,11 @@ Grade counts are for the first fidelity review: S = SUPPORTED, SNQ, WL = WRONG_L
 | YC-RIN-GRANDFATHER | S FAIL (PARTIAL on Q1, Q6). S2 PASS; one round-2 one-line edit came after | PASS_WITH_CORRECTIONS. 64 claims: S 48, SNQ 9, WL 7, none failing; 16 corrections | F2 PASS_WITH_CORRECTIONS (1; 21 new claims checked) | coordinator diff, carriage returns stripped: only that edit | 75 |
 | YC-SAKI | S PASS, 0 deficiencies (4 minor notes); no S2 | FAIL. 52 claims: S 38, SNQ 12, WL 1, CON 1, MIS 0, UNS 0 | F2 PASS_WITH_CORRECTIONS (7) | coordinator diff: only those edits | 48 |
 | YC-OGAWA | S PASS (13 answered, 1 answered as unknown); no S2 | FAIL. 46 claims: S 36, SNQ 6, MIS 2, WL 1, CON 1, UNS 0 | F2 PASS_WITH_CORRECTIONS (1; the reviewer withdrew one item) | coordinator diff: only that edit; the coordinator confirmed that the short-portrait qualification still holds | 43 |
+| YC-ODANI | S FAIL (PARTIAL on Q1, Q2; also Q12). S2 PASS, 0 deficiencies | FAIL. 42 claims: S 27, SNQ 11, CON 2, WL 2, MIS 0, UNS 0; 13 required corrections | F2 PASS_WITH_CORRECTIONS (four wording fixes, including one overreach left from a first-round correction); applied verbatim in round 2; one optional item not applied | coordinator diff: exactly those 4 changed lines | 45 |
 
-**Outcome.** All 14 portraits meet the acceptance rule. Twelve first fidelity reviews failed and were corrected through the loop; two (Ena, the grandfather) began at PASS_WITH_CORRECTIONS. Seven first self-containment reads failed, and each passed on a fresh S2 read.
+**Outcome.** All 15 portraits meet the acceptance rule. Thirteen first fidelity reviews failed and were corrected through the loop; two (Ena, the grandfather) began at PASS_WITH_CORRECTIONS. Eight first self-containment reads failed, and each passed on a fresh S2 read.
+
+**小谷's review.** The fidelity reviewer settled these attributions within the pages it opened: the glasses man is 小谷, VERIFIED in V13 (V13/0020) and carried to V19 through V19/s050; on V19/s097 the contact-sharing proposal and the refusal announcement are his (PROBABLE), 「そういうものかなぁ」 is his (VERIFIED), and the farewell 「縁があったら…穴場キャンプ場でね」 is UNCERTAIN; V19/s089 is a thought, PROBABLE (strong); 「中学生」 at V13/0012 is a sincere guess, PROBABLE; V19/s092 「リンちゃんも!?」 is Aya's, PROBABLE (strong). It found the qualification holds narrowly, at PROBABLE, with test 3 resting on V13/0012–0013, V13/0018, V19/s058 and s066, s089 and s097. Writer and reviser: `claude-opus-5-5`, `high`; S and S2: `claude-sonnet-5-5`, `medium`; F and F2: `claude-opus-5-5`, `high` (where recorded).
 
 ## 4. Adjudications
 
@@ -123,21 +125,21 @@ Grade counts are for the first fidelity review: S = SUPPORTED, SNQ, WL = WRONG_L
 - V13/0053: the farewell is split; W begins it (VERIFIED) and M finishes it (PROBABLE).
 - No repository record is contradicted.
 
-**What it settled.** The 小川 portrait's attributions at s089 and s097 agree with the ruling, and the fidelity review settled independently in the same way. The ruling was later given to the second 小谷 qualification reader (QA-K2), which agreed with it on most balloons, disagreed on one s097 balloon, and raised the name-to-face grade to PROBABLE from V13/0013 and 0020 (Character State Ledger, 2026-12-21 section).
+**What it settled.** The 小川 portrait's attributions at s089 and s097 agree with the ruling, and the fidelity review settled independently in the same way. The ruling was later given to the second 小谷 qualification reader (QA-K2), which agreed with it on most balloons, disagreed on one s097 balloon, and raised the name-to-face grade to PROBABLE from V13/0013 and 0020 (Character State Ledger, 2026-12-21 section). The 小谷 portrait's fidelity review later found one credit in the ruling wrong: V19/s092 「リンちゃんも!?」 is Aya's (PROBABLE, strong), not the man's.
 
 ## 5. Disagreements recorded, not resolved
 
 - **V08/0139.** The Nadeshiko recheck (protester = Aoi) and the Chiaki review (= Akari) differ from the adjudication (P is not Aoi, PROBABLE; name UNCERTAIN). Both portraits follow the adjudication.
 - **Ema's tablet.** The Ema portrait says how she paid is not shown on the pages its writer opened. The independently reviewed purchasing ledger (row PT-A43, reviewer CORRECT) records at V14/0109 that her parents paid half as an entrance gift and she plans to repay the rest from wages.
-- **小川 at V19/s097, 「縁があったら…穴場キャンプ場でね」.** The 小川 portrait grades it VERIFIED to her; the pair adjudication grades it PROBABLE 小川; QA-K2 grades it UNCERTAIN and credits it to neither. The portrait also grades 「小谷君」 at V13/0013 VERIFIED as her line; QA-K2 grades that balloon PROBABLE. The portrait was not edited.
+- **小川 at V19/s097, 「縁があったら…穴場キャンプ場でね」.** The 小川 portrait grades it VERIFIED to her; the pair adjudication grades it PROBABLE 小川; QA-K2, the 小谷 portrait and its fidelity review grade it UNCERTAIN. The 小川 portrait also grades 「小谷君」 at V13/0013 VERIFIED as her line; QA-K2 grades that balloon PROBABLE. The portrait was not edited.
 - **The V09 reading on Toba's 「まだ本当に大変な目…」.** The Toba writer's notes treat a V09 reading claim as in error, while the blind-audit reconciliation (R35) already records the blind item as the error and lets the V09 reading stand.
 - **V14/0077 (Aoi, thought or speech).** The Aoi writer and the fidelity reviewer disagree; the reviewer says the page does not separate them.
 
 ## 6. Limits
 
-- **What self-containment readers could not check.** They saw only the text, by design, and judged nothing about accuracy. Where the acceptance list notes edits after S2 (Rin, Nadeshiko, Chiaki, Toba, Sakura, Ema, the grandfather), those edits were not re-read for self-containment; for Aoi the list does not say whether the two final wording fixes came before or after S2. Ena, Ayano, Akari, Mei, Saki and 小川 had no S2; Akari's revision added material on Q12 after S.
+- **What self-containment readers could not check.** They saw only the text, by design, and judged nothing about accuracy. Where the acceptance list notes edits after S2 (Rin, Nadeshiko, Chiaki, Toba, Sakura, Ema, the grandfather), those edits were not re-read for self-containment; for Aoi the list does not say whether the two final wording fixes came before or after S2; for 小谷, S2 read the first revision, and the four round-2 wording fixes came after it. Ena, Ayano, Akari, Mei, Saki and 小川 had no S2; Akari's revision added material on Q12 after S.
 - **What fidelity reviewers could not check.** Each reviewer sampled 36–69 claims, not every sentence. Each portrait lists its record-only claims (taken from project records without reopening the page). Contact sheets and page indexes located pages but were never evidence. Rin's last round compared three sentences with pages viewed earlier in the same recheck, without reopening them.
-- **Same authors, same reviewers.** For the 12 new portraits the reviser was the writer. Every recheck round was run by the same agent as the first fidelity review. Rechecks therefore tested corrections against a reviewer's own earlier reading, and could inherit its errors; the V08 case shows this happening and being caught only by an adjudicator. Rechecks were cued by the reviser's change lists.
+- **Same authors, same reviewers.** For the 13 new portraits the reviser was the writer. Every recheck round was run by the same agent as the first fidelity review. Rechecks therefore tested corrections against a reviewer's own earlier reading, and could inherit its errors; the V08 case shows this happening and being caught only by an adjudicator. Rechecks were cued by the reviser's change lists.
 - **Edits applied by the coordinator**, each named in the acceptance list and confirmed by diff:
   - Nadeshiko: an optional hedge in §13 suggested by the fidelity reviewer;
   - Chiaki: an optional PROBABLE speaker tag suggested by the fidelity reviewer;
@@ -145,7 +147,7 @@ Grade counts are for the first fidelity review: S = SUPPORTED, SNQ, WL = WRONG_L
   - Ema: removal of a duplicated §12 paragraph;
   - Mei: an optional glossary rewording;
   - line-ending normalisation to LF for several accepted copies.
-- **Edits made at integration** (2026-12-21, no change to any claim): pointers to working files outside this repository were rewritten as plain statements in the Ayano, Mei, 小川 and Toba monographs; the status lines on ID adoption in the Saki and 小川 monographs were updated to say the ledger adopted the IDs; front matter was set to `active_provisional` with an `acceptance_record` key; Documents 02 and 03 kept their front matter with `updated` set. The frozen copies are otherwise reproduced byte for byte after line-ending normalisation.
+- **Edits made at integration** (2026-12-21, no change to any claim): pointers to working files outside this repository were rewritten as plain statements in the Ayano, Mei, 小川 and Toba monographs; the status lines on ID adoption in the Saki, 小川 and 小谷 monographs (for 小谷 also the qualification-status paragraph and the source-routes line naming the ledger record) were updated to say the ledger adopted the IDs and recorded the outcomes; front matter was set to `active_provisional` with an `acceptance_record` key; Documents 02 and 03 kept their front matter with `updated` set. The frozen copies are otherwise reproduced byte for byte after line-ending normalisation.
 - **Coordinator.** The coordinator had seen earlier outcomes and records and is not independent.
 - **Isolation** was enforced by instructions, not a technical sandbox.
 
@@ -162,5 +164,6 @@ SHA-256 prefixes (16 hex) of the frozen accepted copies from which the repositor
 | YC-ENA | `941395b7302fdbdc` | YC-RIN-GRANDFATHER | `a5ed0e8d9eb0c458` |
 | YC-TOBA | `c7767dafda54610b` | YC-SAKI | `95d7e6465a2fa08b` |
 | YC-SAKURA | `b509a0d6b5074d32` | YC-OGAWA | `57ec8e8d54c19920` |
+| YC-ODANI | `323541e5ff8440d4` | | |
 
 The superseded round-2 Chiaki copy (`70a89cfc5e731a65`) is preserved outside the repository.
