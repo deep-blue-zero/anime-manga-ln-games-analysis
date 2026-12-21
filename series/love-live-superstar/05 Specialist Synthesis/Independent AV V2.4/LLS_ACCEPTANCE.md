@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-I-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.13'
+version: '1.14'
 date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -1416,3 +1416,36 @@ The critic tested all seven hypotheses and the division of work. Keep the accoun
 | Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
 |---|---|---|
 | S13 | 112,512 · `996d1d1403e3a183c26ae9da37bc44bfd2bf66c7acad52ccba81558d7d3b2d9b` | 116,113 · `9366218f63d0544acf30c3317b9a0c7ffec5a44e5e2f8a7ddc0e602c8c5efcef` |
+
+## Who can speak for a win?
+
+### S01
+
+[Who sang here last year?](01_SERIES_ARCHITECTURE_THREE_YEARS_AND_THE_CHANGING_MEANING_OF_LIELLA.md)
+
+**Accept after revision for the independent reading.** Keke corrects Sumire’s account of the first festival. Give the credit for singing to the two people who sang. Now try to explain their success without the girl who got the lights back on. The critic’s best test of the argument was to take the same trouble over the people gathered around Kinako when she speaks for the school.
+
+The writer read S13, used selected parts of S03–06 and E, J, P, V and Q and went back to all forty records at the relevant passages. The critic read the whole essay with the independent records alone. Both verified the forty digests. I verified the ten other inputs, read the whole submission and both accounts, tested the disputed points against the independent sources and read back the changes. TEXT throughout apart from my return to the writing in a single frame below. I was already familiar with both histories. The revised citations span 859 distinct lines of the forty records, including the interiors of ranges. They refer to the inspections already made.
+
+All twelve required corrections accepted, with further changes after checking the surrounding action.
+
+- **Whose reward?** The audience gives Kanon cause to celebrate. Ren proposes the concert. Distinguish Kokono’s pride, Yae’s “superstar” and Nanami’s wish for a win. Two of those classmates are identified among the students working the gym. No assignment of all the duties to all three. The first individual voice and the call from the crowd give Kinako something particularly her own even as Kanon gives everybody the center. Keep the missing festival performance missing (S2E03 L157–161, L164–171, L252–254, L260, L395, L407).
+- **Who broke the agreement to wait?** All five on the call, Chisato setting a higher target and Ren endorsing it. Those three girls who said yes have second thoughts at the swings. This gives Natsumi a job before Kanon travels alone. Restore the secret, the cut past the admission, Sumire’s question, the three juniors’ distinct answers backstage and Chisato’s later complaint. Even Natsumi’s first answer about her dream leaves room for doubt. The reflection in Tomari’s glasses gives the smoothie another value. We can’t date her subscription (S2E05 L196–198, S2E06 L123, L136–144, L157–158, L161–166, L171, L174–180, L194, L378, L479, L487–488, S2E10 L129, S3E04 L226).
+- **Whose chances?** Keke once appealed to Sumire’s record. Sumire now thinks the four can manage the steps and still put a win at risk. Weight Chisato’s comparisons by the pictures under discussion and Kanon’s answer. The depth of the bow and the reaction to Sumire’s shout matter to the reading of the four’s sincerity. We can’t place the arrival of the other listeners precisely. Keep the two attempts at “I hate you” (S1E10 L190–191, S2E09 L144–148, L185–194, L249, L380–381, L402).
+- **Whose hands?** Five hands make a star. Leave the side unspecified. Keep the board and poster distinct. In Hokkaido give Ren the notes she takes down, with no claim about the implement. At Kanon’s house Natsumi has doubts about the remaining seniors. It’s Chisato who goes after Margarete (S1E12 L196–203, L372–374, S2E02 L169–171, S2E10 L132, L136, L161–162, L281, S2E11 L247–249, L256–262).
+- **Who answers?** Restore the breath before the pause, the break in Tomari’s courtesy after her apology and the return of polite speech. Keep Natsumi’s two declarations distinct. In the next episode Kinako and Natsumi accept the places before they ask for help. Margarete invites Kanon too. Kanon stays. Specify whose shortcomings Margarete predicted beside Tomari. We miss the redrawing of the positions (S3E08 L156, L164–169, L330, L400, S3E09 L130–132, L199–205, L210, L214, L290, L315).
+- **Who was there?** Kanon remembers pleasure in the work and disappointment after it. Kinako missed the conversation in the park. She heard the question in the clubroom and saw the evidence of second place. Her speech can cover her time with the five. The impression of a memory older than her membership survives. She has also lost a contest alongside them. Finally, Tomari and Margarete train Kinako and Natsumi. The five have their own performance to give (S1E12 L184–185, S2E03 L147, L159, L164–166, S2E06 L137–138, S3E12 L137–139, L148, L357–358).
+
+The referential check followed the named agents and the extent of their knowledge through the festival, summer, council, qualifying and graduation scenes. Distinguish Chisato’s answering call, Hana’s smile and Ren’s clenched hand. Keep the chair in her capacity as chair, Saya’s part in the household, Aria’s initiative, the short-haired speaker, the offscreen apology and Margarete’s unnamed sister. Recognizing Mengmeng later doesn’t establish what Sumire could read or hear. Retain the uncertainty about the start of Keke’s run, the episode attribution of the calls to her mother and both accounts of Yuuna and Mao after the song. At supper distinguish Sumire’s idea, Chisato’s wish and Kanon’s proposal. At the gate neither the ribbon nor the council office predicts the spoken addresses. Check the worn pages in Natsumi’s arms and the sisters’ two replies. Keke and Sumire’s exchange and the episode reading carry more than the sign alone (S1E06 L169, S1E07 L164, L200–201, S1E08 L389, S1E09 L457, S1E12 L315, S2E09 L137–138, S3E05 L146–147, S3E06 L205–206, L221, L324, S3E11 L140, L196, L202, Retro L408, S3E12 L127–129, L140, L152–159, L163, L289, L327).
+
+The contradiction and responsibility checks covered H1–7. The school calendar explains much of the regularity. Yet the qualifying performances move and the ninth episodes keep testing who can speak for the entry. A sequence of private pairings could explain much of the intimacy. To understand Margarete’s willingness to follow Kinako, go back to Kinako asking to be taught. That reversal has a remembered occasion. A visual echo of Kanon seeking words on the beach has much less support as an act of imitation (S1E05 L175, S2E10 L132, S3E10 L139–141). Keep S01 responsible for what changes on each return. The cohort studies can tell us why each girl matters, and S13 what she can reasonably expect after graduation. The strongest objection survives the whole essay. Kanon keeps getting the best part, even the last leap. We see the six at work and hear eleven in the credits. We have yet to hear the six put on their own show.
+
+#### The three majorities · A-I-S3E08-01
+
+**Retain the distinction between a petition and a vote.** Does support “across all three years” mean one total, or a claim about each year? The shorter transcription at S3E08 L187 could suggest either. The separate rows matter for S02 and the portraits of Kanon and Margarete as well as this essay. Each of 一期生, 二期生 and 三期生 has its own 過半数以上. Keep the more specific reading. The page supplies no tally of votes for either act, no names to count and no administrative ruling. Compare S3E08 L187,407,419,445,486, S3 L193,356 and Retro L73,87,325,344–345.
+
+I checked the writing on the same locked frame cited by the independent reader. STILL_IMAGE, BUNDLE_MEDIATED, F001150 at 1258.924 s, 143201 bytes, SHA-256 `6cd84d82967602e03228da76be6ff541124a1fbb7ae38122d2866af3d69bb083`, bundle `dc985b4bcae1c85d6e15892c620fd56d104efeb79d9accb037549eacd826a8dd`. One still, 21 December 2026 at 17:34 UTC, after reading the claim (`blind_order_achieved: false`). I have seen both routes. No second witness, new sound or movement claim, or change to the frozen reading follows from this check.
+
+| Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
+|---|---|---|
+| S01 | 118,550 · `3a9fcd5829b50994c1077233502600f2d8f0564dbf9ee62a89144439fc2d4e29` | 124,474 · `bc461c2bc851ebd2e877eee4bef99968a5e17136fa75be7f9dbd960d78c30eee` |
