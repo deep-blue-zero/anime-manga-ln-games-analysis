@@ -192,7 +192,7 @@ Ena also:
 - gently corrects Aoi's invented account of a tombolo for Akari (V09/0064). The correcting speaker's face is off-panel; a dark-haired beanie chibi marks the call to Akari just before, so the speaker is PROBABLE Ena;
 - tells Akari in advance about a surprise party (V09/0085).
 
-All VERIFIED.
+All VERIFIED except the tombolo speaker, who is PROBABLE Ena.
 
 ### Reading others
 
@@ -266,7 +266,7 @@ With Ema, a younger stranger, she uses friendly plain speech from their first me
 | Ema | 絵真ちゃん | V16/s009, V17/s044 |
 | Akari | あかりちゃん | V09/0064 (PROBABLE speaker) |
 
-The table rows are VERIFIED. The move from 大垣さん to あきちゃん shows that she grew closer to Chiaki. The exact volume of the change is not fixed here.
+The table rows are VERIFIED, except the Akari row, whose speaker is PROBABLE. The move from 大垣さん to あきちゃん shows that she grew closer to Chiaki. The exact volume of the change is not fixed here.
 
 **Asymmetry with Rin.** She calls Rin by her bare given name, and Rin calls her by her bare surname (斉藤) throughout. VERIFIED. This asymmetry is observed, but neither character explains it on the page. It is not evidence of distance.
 
@@ -298,7 +298,7 @@ VERIFIED. **Rule for reuse:** a statement Ena makes inside a joke frame does not
 
 ### Naming a fact
 
-She also says plainly that a fact is being invented. At the end of V18, Aoi and Chiaki concoct a false etymology for Nadeshiko. From the doorway Ena remarks 「こうやって間違った歴史が作られて行くんだね」, and Rin agrees with 「うむ」 (V18/s162; JV58, CS72, RS70). VERIFIED. This is a bonus strip, so it is evidence of voice, not of plot.
+She also says plainly that a fact is being invented. At the end of V18, Aoi and Chiaki concoct a false etymology of わにわにする for Nadeshiko. From the doorway Ena remarks 「こうやって間違った歴史が作られて行くんだね」, and Rin agrees with 「うむ」 (V18/s162; JV58, CS72, RS70). VERIFIED. This is a bonus strip, so it is evidence of voice, not of plot.
 
 ## 7. Relationships
 

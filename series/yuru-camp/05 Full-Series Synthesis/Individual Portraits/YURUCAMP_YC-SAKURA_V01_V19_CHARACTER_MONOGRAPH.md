@@ -154,7 +154,7 @@ Rin invites both sisters to come and see the 笈形焼 site (「一緒に来る�
 - **An unexplained remark.** She tells Nadeshiko to thank Ema later. Nadeshiko asks what she means, and no answer follows (V19/s112) **[UNRES]**. Here she points Nadeshiko toward a kindness Nadeshiko does not know about. In V07 she asked that one be hidden from her.
 - **Ayano's arrival.** Rin and Ayano arrive, and Ayano collapses on the grass. Sakura says she has heard Ayano's Ōigawa story and that Ayano must have ridden recklessly again, using the bare name 「綾」 (V19/s120; BA-122/123/128). She suggests the three of them go to a hot spring if they are tired and offers to drive. She drops them off and tells them to call when they come out (V19/s121).
 - **Praise from the others.** Rin's evaluation follows: 「桜さんはほんといいお姉さんだな」. Nadeshiko adds 「自慢のお姉ちゃんです」 (V19/s121; JV64) **[ATTR]**.
-- **Waking them.** The three fall asleep in the rest room and never call. Sakura comes in, pinches Nadeshiko's cheeks awake (全然連絡来ないと思ったら), and wakes the others. She tells them their father has made the gyoza meal Nadeshiko had said she would make (V19/s125–126) **[OBS]**.
+- **Waking them.** The three fall asleep in the rest room and never call. Sakura comes in, pinches Nadeshiko's cheeks awake (全然連絡来ないと思ったら), and wakes the others. She tells them the sisters' father has made the gyoza meal Nadeshiko had said she would make (V19/s125–126) **[OBS]**.
 
 ### Bonus material
 

@@ -15,7 +15,7 @@ updated: '2026-12-21'
 
 # Place, season and travel ledger: V11–V19 (PLACE_B)
 
-> **Provenance (2026-12-21).** One principal reader built this ledger from full-size page reading. A separate independent reviewer, who swept all V18 and V19 contact sheets before reading the draft and opened 32 original pages, returned **ACCEPT_WITH_CORRECTIONS** (32 of 40 rows correct; the calendar sequence confirmed but lowered to PROBABLE). The principal answered the review in §8, reopening each page before applying a change. Both roles ran on `claude-opus-5-5` at effort `high` where recorded. Integrated on 2026-12-21 as `active_provisional`; the review response was not itself re-reviewed, and the statement in §7 that the status stays `draft_pending_review` describes the state before integration.
+> **Provenance (2026-12-21).** One principal reader built this ledger from full-size page reading. A separate independent reviewer, who swept all V18 and V19 contact sheets before reading the draft and opened 32 original pages, returned **ACCEPT_WITH_CORRECTIONS** (32 of 40 rows correct; the calendar sequence confirmed but lowered to PROBABLE). The principal answered the review in §8, reopening each page before applying a change. Both roles ran on `claude-opus-5-5` at effort `high` where recorded. Integrated on 2026-12-21 as `active_provisional`; the review response was not itself re-reviewed.
 
 ## 1. Purpose and scope
 
@@ -23,7 +23,7 @@ This ledger is the place, season and travel record that Document 08 needs. It al
 
 Everything here is MANGA_INTERNAL. Geography means geography as the pages show or state it. No real map, calendar, guidebook or distance table was consulted. Where a page names a real place, the name is recorded as printed. That is not a claim about the real place.
 
-The work was done by one principal reader (L-PLACE-B). The reader opened 127 distinct page images at full size, plus one crop of V18/s018: 115 in the first pass and 12 more while checking the review. One contact sheet was viewed as a finding aid only. They are listed in `scratch/opened_pages.txt`. Observations made while reading are in `scratch/notes.md`.
+The work was done by one principal reader (L-PLACE-B). The reader opened 127 distinct page images at full size, plus one crop of V18/s018: 115 in the first pass and 12 more while checking the review. One contact sheet was viewed as a finding aid only. The page list is kept with the working records outside this repository. The reader's working notes are kept with the working records outside this repository.
 
 Coverage is uneven, by design:
 - **Dense:** the V18–V19 Rin/Ayano tour, about 80 pages.
@@ -419,7 +419,7 @@ No page contradicted an errata entry (ER-007–ER-062) that this ledger relies o
 - **Paratext** (afterwords, margin notes, chapter titles) is marked PARA and is never treated as a story event.
 - **No outside sources.** Nothing real-world was used: no real distances, calendars, opening hours or road status. Weekday labels come only from V19/s073.
 - **Attribution limits.** Speaker identification in group scenes (V14/0140–0141, V18/s024, s059, s062, V19/s090) is PROBABLE or UNCERTAIN, as graded.
-- **Review.** One independent review (`../review/REVIEW.md`, ACCEPT_WITH_CORRECTIONS) has been answered in §8. Status stays `draft_pending_review` until the coordinator accepts it.
+- **Review.** One independent review (ACCEPT_WITH_CORRECTIONS; kept with the working records outside this repository) has been answered in §8. The coordinator accepted the corrected ledger on 2026-12-21, and it was integrated as `active_provisional`.
 - **Sheet-only items not confirmed.** The reviewer listed these from contact sheets only. They were not opened at full size and are not tabulated:
   - V18/s035 SAKUMA STORE;
   - V19/s015–s024 (152 road works, 青崩峠, 分杭峠, 美和湖, 高遠);
@@ -429,7 +429,7 @@ No page contradicted an errata entry (ER-007–ER-062) that this ledger relies o
 
 ## 8. Review response
 
-This answers `ledgers/PLACE_B/review/REVIEW.md` (verdict ACCEPT_WITH_CORRECTIONS). Before each change was made, the page was reopened at full size.
+This answers the independent review (verdict ACCEPT_WITH_CORRECTIONS), kept with the working records outside this repository. Before each change was made, the page was reopened at full size.
 
 | # | review item | action | page evidence (opened in this pass) | where applied |
 |---|---|---|---|---|

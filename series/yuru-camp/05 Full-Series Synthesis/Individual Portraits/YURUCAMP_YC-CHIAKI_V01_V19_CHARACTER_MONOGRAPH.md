@@ -51,9 +51,9 @@ Speaker attributions carry a grade where it matters: **VERIFIED** (the page sett
 - Kagamihara Nadeshiko (各務原なでしこ) is the newcomer who joins the circle in V01 and is its keenest cook (V01/0050, V15/0085).
 - Shima Rin (志摩リン) is a classmate who prefers to camp alone and rides a moped. She is not a circle member (V03/0147, V09/0136, V13/0123).
 - Saitō Ena (斉藤恵那) is a friend of Rin's and of the circle, with a small dog called Chikuwa (V03/0148, V03/0151, V12/0150).
-- Toba Minami (鳥羽美波) is a teacher who becomes the circle's adviser in V06 and often drives them (V06/0151, V14/0157).
-- Ōmachi-sensei (大町先生) is an earlier teacher contact who speaks about Chiaki to Toba (V04/0027, V07/0024).
-- Inuyama Akari (犬山あかり) is Aoi's younger sister. Chiaki, in mock narration, calls Aoi and Akari "tall-tale sisters", and Rin tells her she is reading too much into it (V08/0098).
+- Toba Minami (鳥羽美波; the given name is PROBABLE, from a chapter title only, V15/0034) is a teacher who becomes the circle's adviser in V04 (V04/0028) and often drives them (V06/0151, V14/0157).
+- Ōmachi-sensei (大町先生) is the 登山部 adviser who had approved the circle's fire, and who speaks about Chiaki to Toba (V04/0026–0027; V07/0024, where the colleague is PROBABLE 大町).
+- Akari (あかり; the surname 犬山 appears only on the V04/0182 cover board) is Aoi's younger sister. Chiaki, in mock narration, calls Aoi and Akari "tall-tale sisters", and Rin tells her she is reading too much into it (V08/0098).
 - Sakura (さくら) is Nadeshiko's elder sister. Chiaki cooks for her at Nadeshiko's home (V03/0096).
 - Mei is one of the first-year juniors who join from V14. She speaks in a clipped 〜っス style and owns a large white dog, Hanpen (V14/0137, V19/s148).
 
@@ -62,7 +62,7 @@ Speaker attributions carry a grade where it matters: **VERIFIED** (the page sett
 
 ## 1. Identity and circumstances
 
-**Name and address forms.** Her surname 大垣 is settled on the page: the circle's adviser calls her 「大垣」 (V04/0027), and a colleague refers to 「大垣たち」 and 「大垣なぁ…」 (V07/0024). Her given name 千明 appears in Shima Rin's speech (「む 千明」, V15/0137; 「千明 お土産は食べ物でいい?」, V05/0021). She is introduced to the protagonist with her full name: 「こっちが大垣千明」 (V01/0050, spoken by Aoi). Friends call her あきちゃん (Kagamihara Nadeshiko and Saitō Ena; V05/0021, V10/0068, V12/0150), as does Aoi's sister Akari (V09/0130), or あき (Aoi; V05/0021, V12/0033, V15/0085). A junior calls her あき先輩 (V14/0157). Shima Rin moves from 「大垣」 (V03/0128) to 「千明」 (V05/0021, V15/0137, V19/s021). The adviser Toba-sensei calls her 「大垣さん」 (V05/0083).
+**Name and address forms.** Her surname 大垣 is settled on the page: 大町先生, the 登山部 adviser, calls her 「大垣」 (V04/0027), and a colleague refers to 「大垣たち」 and 「大垣なぁ…」 (V07/0024). Her given name 千明 appears in Shima Rin's speech (「む 千明」, V15/0137; 「千明 お土産は食べ物でいい?」, V05/0021). She is introduced to the protagonist with her full name: 「こっちが大垣千明」 (V01/0050, spoken by Aoi). Friends call her あきちゃん (Kagamihara Nadeshiko and Saitō Ena; V05/0021, V10/0068, V12/0150), as does Aoi's sister Akari (V09/0130), or あき (Aoi; V05/0021, V12/0033, V15/0085). A junior calls her あき先輩 (V14/0157). Shima Rin moves from 「大垣」 (V03/0128) to 「千明」 (V05/0021, V15/0137, V19/s021). The adviser Toba-sensei calls her 「大垣さん」 (V05/0083).
 
 **School and club.** She is a high-school student and a founding-era member of 野クル: when Nadeshiko first arrives, the club consists of Chiaki and Aoi, and the two greet her together with arms raised: 「野クルへようこそー」 (V01/0050, Observed). By V14 there are first-year juniors who call her 先輩 (V14/0157), so she has moved up a year. **Unknown:** who founded the circle, when, and why; whether she holds a formal title. (Secondary records call her 部長; I did not find a page that settles this and do not rely on it.)
 
@@ -100,7 +100,7 @@ Observed across many scenes, Chiaki performs. She announces plans with gestures,
 
 ### 3.2 Inventiveness and appetite for trying things
 
-Her default response to a situation is to *make* something of it. Observed instances: a low-cost starter gear kit early on (V02/0160–0161, Observed: a ¥2,370 set bought cheaply at ツカモト in Kōfu); a ¥6,000 hexagon tarp bought after Christmas camp (CR74/ER-024; V06/0009 context); a sunrise-twice New Year plan (V05/0083); a cold-night survival plan (V06/0135); homemade sausage (V10/0067–0068, then V12/0147); a paracord bracelet made to pass time, then used as a bike-brake hold (V13/0156); a hammock for the clubroom (V16/s159, bonus strip); leathercraft covers (V19/s139–s142). A teacher's view, spoken to Toba, is that she has drive but does all sorts of things on sudden ideas: 「行動力はあるけど」「思いつきで色々やらかすんですよ」 (V07/0024, **Attributed**, speaker PROBABLE her earlier adviser). This is a view of her, not proof that her ideas are thoughtless; several of her ideas are reasoned (§4).
+Her default response to a situation is to *make* something of it. Observed instances: a low-cost starter gear kit early on (V02/0160–0161, Observed: a ¥2,370 set bought cheaply at ツカモト in Kōfu); a ¥6,000 hexagon tarp bought after Christmas camp (CR74/ER-024; V06/0009 context); a sunrise-twice New Year plan (V05/0083); a cold-night survival plan (V06/0135); homemade sausage (V10/0067–0068, then V12/0147); a paracord bracelet made to pass time, then used as a bike-brake hold (V13/0156); a hammock for the clubroom (V16/s159, bonus strip); leathercraft covers (V19/s139–s142). A teacher's view, spoken to Toba, is that she has drive but does all sorts of things on sudden ideas: 「行動力はあるけど」「思いつきで色々やらかすんですよ」 (V07/0024, **Attributed**, speaker PROBABLE 大町先生, the 登山部 adviser). This is a view of her, not proof that her ideas are thoughtless; several of her ideas are reasoned (§4).
 
 ### 3.3 Owning mistakes
 
@@ -114,7 +114,7 @@ The hōtō episode shows the gap between her outward and inner voice. Aloud she 
 
 Chiaki is the circle's convener, and the pages tie her strongly to group plans. Yet two scenes show a quieter side.
 
-- After Rin turns down her invitation to Christmas camp by phone (V03/0147), Chiaki tells Nadeshiko, who is sitting beside her, that she has been dumped by a stubborn solo camper 「やっぱフラれた」. Nadeshiko answers that it is a bit of a shame (「ちょっと残念。」) (V03/0148, Observed). Later, alone at night, she counts the people coming and says to herself 「しまりんともちょっとしてみたかったんだけどな キャンプ」 (V03/0151). This is solitary speech; the balloon is drawn as a speech balloon, not a thought bubble, with no listener present (Self-report; the qualification record grades it "PROBABLE thought" — I read it as a murmur to herself; either way it is private).
+- After Rin turns down her invitation to Christmas camp by phone (V03/0147), Chiaki tells Nadeshiko, who is sitting beside her, that she has been dumped by a stubborn solo camper 「やっぱフラれた」. Nadeshiko answers that it is a bit of a shame (「ちょっと残念。」) (V03/0148, Observed). Later, alone at night, Chiaki counts the people coming and says to herself 「しまりんともちょっとしてみたかったんだけどな キャンプ」 (V03/0151). This is solitary speech; the balloon is drawn as a speech balloon, not a thought bubble, with no listener present (Self-report; the qualification record grades it "PROBABLE thought" — I read it as a murmur to herself; either way it is private).
 - On her first solo camp she relaxes in a hammock and says 「まったりすんなぁ…」, then 「リンがソロキャンにハマる訳がなんか分かるわー」 (V13/0123, Self-report). That night she is frightened by noises outside the tent (V14/0034), and is cheered and also startled when Rin, unannounced, appears on a public webcam on her phone (V14/0038).
 
 **Inference:** she enjoys company and solitude both, and her taste for group activity is not a need to avoid being alone. The qualification record names this as one of her limiting features ("enjoys both solitude and company on her first solo camp").
@@ -189,7 +189,7 @@ These recur often enough to count as patterns (Inference unless marked).
 1. **Proposes, announces, convenes.** She invites people (V03/0147), announces trip themes (CR79/ER-029, V08), opens meetings with a reveal (V10/0006), and declares the club's goals (V12/0154, V14/0129). Aoi says that usually 「あきが企画して」 and the others don't know the plan, which is why turning the tables once is fun (V12/0033, Attributed; CR101/ER-045 — in V12 the plan and site were Aoi's, and Chiaki is kept in the dark).
 2. **Builds or buys gear and tests it.** Tarp, table, hammock, paracord, leather covers (references in §3.2).
 3. **Misses one timing or temperature detail, then laughs it off** (§4.2).
-4. **Adds safety caveats and practical provisions.** 「くれぐれもゆっくりな」 (V03/0129); energy bars and a reminder that long-distance cycling needs water and nutrition (V14/0157, Observed; CR115/116/ER-054); she tells the riders to watch for cars (ER-054). The earlier adviser says she always tells him before using fire 「火を使う時は一声かけてくれるしな 大垣」 (V04/0027, Attributed). In V10 she stops Nadeshiko improvising the dimensions of an alcohol stove because it involves fire (deep-reading record for V10/0007; not opened, consistent with V04/0027).
+4. **Adds safety caveats and practical provisions.** 「くれぐれもゆっくりな」 (V03/0129); energy bars and a reminder that long-distance cycling needs water and nutrition (V14/0157, Observed; CR115/116/ER-054); she tells the riders to watch for cars (ER-054). 大町先生, the 登山部 adviser who had approved the fire, says she always gives notice before using fire 「火を使う時は一声かけてくれるしな 大垣」 (V04/0027, Attributed). In V10 she stops Nadeshiko improvising the dimensions of an alcohol stove because it involves fire (deep-reading record for V10/0007; not opened, consistent with V04/0027).
 5. **Prepares food ahead.** For a camp she did the vegetable prep at home, because peeling slippery nagaimo at the site would have been hard 「長芋の皮むきとかヌルヌルしてここでやったら大変そうだったし」 (V15/0085, Self-report; the menu was Nadeshiko's design). The qualification record lists this as a converging trait.
 6. **Turns embarrassment into performance.** Comic outbursts (V02/0174, V05/0021) and mock-villainy (V12/0154) are her way of handling teasing or disappointment.
 7. **Keeps working.** She schedules shifts heavily and early (V05/0018, V15/0153). When the others assumed they would at least hang out over Golden Week, she apologises: 「すまんすまん」, they have already packed in shifts, and promises to plan a camp right after the holidays 「GW明けにキャンプ計画するから またどこか行こうぜ」 (V15/0153, Observed; speaker by glasses and icon, VERIFIED).
@@ -220,7 +220,7 @@ Rin: しまりん (V03/0128, V03/0147, V03/0151), later リン (V13/0090 message
 
 ### 6.4 Storytelling
 
-In V12 she retells a trip in dramatic "expedition" style. The corrected record (ER-046/CR102) is: Ena's dog Chikuwa did not go; Ena asked Chiaki to include him in the retelling; Chiaki relented, and an invented dog, はんぺん, appears in the tale. I did not open the retelling pages; I rely on the corrected ledger reading.
+In V12 she retells a trip in dramatic "expedition" style. The corrected record (ER-046/CR102) is: Ena's dog Chikuwa did not go; Ena asked Chiaki to include him in the retelling; Chiaki relented, and an invented dog, はんぺん, appears in the tale (a different dog from Mei's はんぺん, who first appears in V14). I did not open the retelling pages; I rely on the corrected ledger reading.
 
 ---
 
@@ -252,7 +252,7 @@ Ena calls her あきちゃん; she moves from 「斉藤」 to 「恵那」 (V03/
 
 ### 7.5 Toba Minami (adviser) and other teachers
 
-With adults she is polite-sporty and cooperative (§6.1). Toba, who has just become the circle's adviser, asks after the cold night to be consulted on campsite choices (V06/0151); Toba thereafter drives support (V14/0157, Chiaki rides in her car; V15 Karisaka chapter title 「千明と美波の雁坂のんあるキャンプ」, audit record V15/0034). Chiaki also eyes Toba's drinking with some unease — on her solo camp, recalling that Toba promised to handle tomorrow's food, she imagines Toba with sake and murmurs 「なんか不安だ…」 (V13/0123, Self-report). The earlier male teacher (PROBABLE the previous adviser, 大町先生 at V04/0027) both credits her care with fire and describes her as impulsive (V04/0027, V07/0024).
+With adults she is polite-sporty and cooperative (§6.1). Toba, the circle's adviser since V04/0028, asks after the cold night to be consulted on campsite choices (V06/0151); Toba thereafter drives support (V14/0157, Chiaki rides in her car; V15 Karisaka chapter title 「千明と美波の雁坂のんあるキャンプ」, audit record V15/0034). Chiaki also eyes Toba's drinking with some unease — on her solo camp, recalling that Toba promised to handle tomorrow's food, she imagines Toba with sake and murmurs 「なんか不安だ…」 (V13/0123, Self-report). 大町先生, the 登山部 adviser (V04/0026–0027; PROBABLE the same teacher at V07/0024), both credits her care with fire and describes her as impulsive (V04/0027, V07/0024).
 
 ### 7.6 Juniors
 
@@ -260,7 +260,7 @@ By V14 she acts as a senior: she counts that the circle now has enough members t
 
 ### 7.6a Inuyama Akari (Aoi's younger sister)
 
-Akari treats Chiaki as a familiar older figure to tease and wheedle. On a hill outing she challenges Nadeshiko to race to the top, and Chiaki insists on joining. The stake becomes 「ビリの人が二人にジュース」: whoever comes last buys juice for the other two (V08/0127–0129). Nadeshiko wins, and Akari, who also lost to her, complains that she could have gone easy. Chiaki comes last, so the debt is hers. Akari calls it in with 「ちゅー事であきちゃん」, and Chiaki concedes (V08/0132, V08/0135, V08/0139). Whether the juice was bought is not shown. The racer is identified as Akari only as PROBABLE, from her costume; the details are in §13. At a gift shop she suddenly demands the New Year money Chiaki has not given her, and Chiaki answers 「いつの話だよ。」 (V09/0130, Observed). Chiaki herself casts Aoi and Akari as "tall-tale sisters" in mock narration (V08/0098). **Inference (moderate):** Chiaki plays the good-natured, mock-put-upon elder with Akari. She grumbles but goes along with it, as when she accepts the juice debt.
+Akari treats Chiaki as a familiar older figure to tease and wheedle. On a hill outing she challenges Nadeshiko to race to the top, and Chiaki insists on joining. The stake becomes 「ビリの人が二人にジュース」: whoever comes last buys juice for the other two (V08/0127–0129). Nadeshiko wins, and Akari, who also lost to her (second place PROBABLE), complains that she could have gone easy. Chiaki comes last, so the debt is hers. Akari calls it in with 「ちゅー事であきちゃん」, and Chiaki concedes (V08/0132, V08/0135, V08/0139). Whether the juice was bought is not shown. The racer is identified as Akari only as PROBABLE, from her costume; the details are in §13. At a gift shop she suddenly demands the New Year money Chiaki has not given her, and Chiaki answers 「いつの話だよ。」 (V09/0130, Observed). Chiaki herself casts Aoi and Akari as "tall-tale sisters" in mock narration (V08/0098). **Inference (moderate):** Chiaki plays the good-natured, mock-put-upon elder with Akari. She grumbles but goes along with it, as when she accepts the juice debt.
 
 ### 7.7 Family
 
@@ -319,7 +319,7 @@ Not evidenced. She is a minor, and the only related material is a gag: when Aoi 
 
 **V01–V03: convener.** She welcomes Nadeshiko, pushes winter gear, cooks hōtō, and helps Rin by phone. She reaches out to Rin and is refused at first. Her hesitancy at that moment is the first sign of a softer interior.
 
-**V05–V07: big plans, visible misses, adult oversight.** Heavy work shifts; the double-sunrise miscalculation; forgotten poles; the cold night that brings Toba in as adviser with a request to be consulted (V06/0151). A teacher's comment that she acts on sudden ideas (V07/0024). The firewood miss (V07/0155).
+**V05–V07: big plans, visible misses, adult oversight.** Heavy work shifts; the double-sunrise miscalculation; forgotten poles; the cold night after which Toba, adviser since V04/0028, asks to be consulted (V06/0151). A teacher's comment that she acts on sudden ideas (V07/0024). The firewood miss (V07/0155).
 
 **V08–V10: mitigation and reflection.** She proposes a safer sightseeing method (V08/0013), originates and buys a gift (CR78), and in V10 restates the circle's back-to-basics creed after admitting they had been working too much (V10/0006). Sausage failure (V10/0067–0068). Haircut (V10/0045).
 

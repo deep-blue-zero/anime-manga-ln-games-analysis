@@ -39,7 +39,7 @@ The range is V01–V15. One V19 row continues the V01 nabe chain. Volumes V16–
 
 ## 2. Row conventions
 
-- **Locator.** Every row cites at least one raw page that this reader opened at full size; the list is in `scratch/opened_pages.txt`. Two pages were read as full-resolution crops of the cited region: V13/0123 and V15/0093. Page indexes and contact sheets were used only to find pages. Context marked "(sheet …)" is supporting context located on a contact sheet. It is not separately evidenced, and no row rests on it alone.
+- **Locator.** Every row cites at least one raw page that this reader opened at full size; the list is kept with the working records outside this repository. Two pages were read as full-resolution crops of the cited region: V13/0123 and V15/0093. Page indexes and contact sheets were used only to find pages. Context marked "(sheet …)" is supporting context located on a contact sheet. It is not separately evidenced, and no row rests on it alone.
 - **Mode.** Each note gives how the act reaches the reader:
   - `DB`: drawn behaviour.
   - `DS`: spoken line.
@@ -396,7 +396,7 @@ Until then, "ordinary flourishing" stays `UNSUPPORTED` as a thesis. The narrower
 
 ## 8. Review response
 
-Reviewer: LR-FOOD_RECIPROCITY (`../review/REVIEW.md`, verdict ACCEPT_WITH_CORRECTIONS). Every item below was checked by this reader on the page at full size before it was applied.
+Reviewer: LR-FOOD_RECIPROCITY (verdict ACCEPT_WITH_CORRECTIONS; the review is kept with the working records outside this repository). Every item below was checked by this reader on the page at full size before it was applied.
 
 | Item | Locator checked | Decision | What changed |
 |---|---|---|---|

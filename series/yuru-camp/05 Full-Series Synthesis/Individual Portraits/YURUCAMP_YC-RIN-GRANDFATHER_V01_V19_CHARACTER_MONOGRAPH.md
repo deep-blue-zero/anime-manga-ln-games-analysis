@@ -57,7 +57,7 @@ Most of what is known about him comes from three kinds of material: Rin's memori
 - A courier at his door calls 「新城さーん」 (V09/0157).
 - His given name never appears.
 
-**Kinship: Rin's maternal grandfather, father of Rin's mother 咲. VERIFIED, but only by combining pages; no single page states it outright.**
+**Kinship: Rin's maternal grandfather, father of Rin's mother 咲 (her name first appears at V08/0045; earlier pages do not name her). VERIFIED, but only by combining pages; no single page states it outright.**
 - 咲, on the phone, calls the other party 「父さん」 and speaks 「娘としては」 (V02/0107).
 - 咲 asks 「今お父さん来なかった？」 just after he leaves, while Rin's father is in the room (V08/0039).
 - He calls her 「咲」 by name at the family table (V08/0045).
@@ -118,7 +118,7 @@ Each trait below is followed by the evidence for it and the evidence against it.
 **Generous, but makes light of it.** *Inference, strong.*
 - He brings Rin a windscreen (V08/0037). Rin had understood it to be one he was not using (「使ってない とは聞いてたけど」), but it turns out to be new (V08/0040).
 - 咲 interprets: 「カッコつけてても孫に色々してあげたいのよ」 (V08/0040). That is her reading, not his own statement.
-- In V18 he sends Rin and Ayano off with local salted chicken and a wire mesh, which she later lays over the pot as a spatter screen (V18/s075–s077, s113).
+- In V18 he sends Rin and Ayano off with local salted chicken and a wire mesh, which Rin later lays over the pot as a spatter screen (V18/s075–s077, s113).
 - After his lapse, he offers photographs of the dog 「お詫びとして」 (V18/s149).
 - *Limit:* he never states the motive himself. "Making light of it" rests on 咲's reading plus the screen episode.
 
@@ -379,7 +379,7 @@ Two small movements show inside the character:
 1. **Joy at shared riding (V08/0053).** The sentence frames riding together as something he had not expected. It marks a new stage in his relationship with Rin. Whether he rode with her again after this is unknown.
 2. **Lapse, regret, reframing and apology (V18/s137–s149).** This is the only extended view of how he handles his own mistake: written apology, private regret about the channel he chose, self-consolation, then a second, more specific apology with a gift. It shows conduct under strain. It is not a change of character.
 
-**Not development:** the V19 dream in which a costumed figure drawn as him arrives on a motorcycle with the dog (V19/s071). That is dream content only. There is no actual visit (E19-07). Inside the dream, a figure says such characters were built by 綾's mind (「綾ちゃんの脳みそが…」, V19/s070).
+**Not development:** the V19 dream in which a costumed figure drawn as him arrives on a motorcycle with the dog (V19/s071). That is dream content only. There is no actual visit (E19-07). Inside the dream, a figure says such characters were built by Ayano's (綾's) mind (「綾ちゃんの脳みそが…」, V19/s070).
 
 ## 12. Operational profile (conditional; not a reconstruction model)
 

@@ -52,7 +52,7 @@ Speaker attributions carry VERIFIED, PROBABLE or UNCERTAIN. Lines graded UNCERTA
 - Afterwards she sits with them for coffee (V13/0018–0020).
 - Later the pair say goodbye from their van (V13/0053).
 
-**The second meeting is in V19, at a campsite whose management building was once a mountain lodge (s052).** Rin is camping there with Aya. The pair:
+**The second meeting is in V19, at a campsite whose management building was once a mountain lodge (s052).** Rin is camping there with Aya (土岐綾乃). The pair:
 - host both girls for dinner (s048–s066);
 - join them on a morning croissant run (s088–s096);
 - leave by van (s097–s098).
@@ -114,7 +114,7 @@ The source never supplies his given name, age, occupation or home, or the nature
 - *Self-report.* In V19 they learned about 野沢菜キムチ漬け (a spicy pickled-greens kimchi) from television and were latecomers to the trend (「後乗りした方」). That day they had driven to Matsumoto to buy it (s066).
 - *Self-report.* An acquaintance from 箕輪町 sometimes camps with them. That person attended student training camps at the old lodge (s054).
 - *Observed.* In V19 the pair arrive late because the van ran off the road and needed a roadside-assistance call. 小谷 tells the story without naming the culprit, and 小川 confesses that she did it (s051).
-- *Unknown.* His age, work, home and family; how he met 小川; and how much in-story time passes between the two meetings.
+- *Unknown.* His age, work, home and family; and how he met 小川.
 
 ## 3. Personality and disposition
 
@@ -157,9 +157,9 @@ The source never supplies his given name, age, occupation or home, or the nature
 
 ### Accommodating, with reluctance that shows only briefly
 
-- At 7 a.m. he had planned a slow morning. 小川 at once signs both of them up for the girls' croissant run (s089).
-- He reacts aloud with 「えっ」 (s089, PROBABLE his; the tail drops toward him).
-- Then comes his only recorded thought: he had meant to take it easy (s089). It has a blunt nub plus a detached circle, a forced smile and a sweat drop. Thought: PROBABLE. Thinker: VERIFIED.
+- At 7 a.m. (s088) 小川 signs both of them up for the girls' croissant run, without consulting him on the page (s089).
+- An audible 「えっ」 follows (s089; PROBABLE his, weak: the tail drops into the foreground where he stands, but does not reach him). It reads as surprise, not objection, and no one answers it.
+- Then comes his only recorded thought: he had meant to take it easy (s089). It has a blunt nub plus a detached circle, a forced smile and a sweat drop. Thought: PROBABLE. Thinker: VERIFIED. Nobody on the page hears or answers it.
 - He then goes along without further objection (s090–s091).
 
 ### Values, aims, fears and tensions, consolidated
@@ -169,7 +169,7 @@ The source never supplies his given name, age, occupation or home, or the nature
   - fairness to the people involved (V13/0018);
   - the preservation of places he likes (s053);
   - feeding and looking after guests (s054–s065).
-- **Stated aims.** These are small and immediate only: a slow morning (s089), and buying the kimchi-pickle (s066). No longer-range goal is shown.
+- **Stated aims.** These are small and immediate only: a slow morning (s089, thought only), and buying the kimchi-pickle (s066). No longer-range goal is shown.
 - **Fears.** None are shown or reported. The source gives no scene of danger, loss or embarrassment that centres on him.
 - **What he avoids** (*inference*):
   - harsh judgement of absent people (V13/0018);
@@ -178,7 +178,7 @@ The source never supplies his given name, age, occupation or home, or the nature
 - **Tensions in the record** (*inference*):
   - He teaches while disclaiming authority (V13/0018–0019).
   - He helps and hosts readily, yet deflects thanks for that help: Rin's thanks for the V13 rubbish help (V13/0017–0019) meet 「君を手伝っただけ」 (s050).
-  - He is reluctant in private but complies in public (s089).
+  - He prefers a slow morning in private but goes along in public; no one on the page learns of the preference (s089).
   - He proposes sharing contacts, then announces the refusal himself (s097, PROBABLE).
   - None of these is shown to trouble him.
 
@@ -214,7 +214,7 @@ The source never supplies his given name, age, occupation or home, or the nature
 
 ### How he prioritises
 
-- Where his comfort conflicts with 小川's plan, her plan prevails (s089).
+- Where his comfort differs from 小川's plan, he keeps the preference to himself and goes along (s089; the difference is never voiced, so nothing is overridden).
 - Where his social preference conflicts with her reasoning, her reasoning prevails (s097; his proposal and the announcement are PROBABLE, his doubt VERIFIED).
 - Where accuracy is at stake, he speaks up even against her (s058, s066).
 - *Inference:* he treats facts as worth correcting, and plans as hers to set.
@@ -300,9 +300,9 @@ This is written dialogue in balloons, not performed voice. Pitch, pace, accent a
 
 - *Observed.* She is his constant companion on every page where he appears. By V13 they have camped together for about a year (*self-report*). They buy food together (s066) and share the van (V19).
 - *Observed pattern.* She starts and decides:
-  - she joins the croissant run (s089);
+  - she signs them both up for the croissant run (s089);
   - she refuses to share contacts (s097).
-  - He voices doubt, aloud or privately, and complies (s089, s097).
+  - He goes along (s089, s097). At s097 he voices doubt (VERIFIED). At s089 his preference stays private (thought), and his only audible reaction is a surprised 「えっ」 (PROBABLE).
 - *Observed.* Correction runs both ways:
   - She corrects his guesses about Rin's age (V13/0012–0013) and holds her judgement against his charitable reading (V13/0018).
   - He corrects her pager theory and her complaint about TV (s058, s066).
@@ -356,7 +356,7 @@ Not evidenced. The source does not define his relationship with 小川.
 ### Capacity versus willingness
 
 - He clearly can disagree with 小川: he corrects her flatly on facts (s058, s066), and voices doubt about her reasoning (s097).
-- His compliance on plans (s089, s097) is therefore not shown to be an inability to object. *Inference:* it is a choice not to press.
+- His going along with her plans (s089, s097) is therefore not shown to be an inability to object. *Inference:* at s097 he chooses not to press a doubt he has voiced; at s089 he keeps a preference to himself.
 - The source does not show whether he would refuse her if the stakes were higher. Every instance is minor: a lost lie-in, or an exchange of contacts.
 
 ## 11. Development
@@ -366,7 +366,7 @@ Not evidenced. The source does not define his relationship with 小川.
   - hedged explainer;
   - self-effacing;
   - yields to 小川 on plans.
-- The source gives no in-story interval between the meetings, and no reflection by him on the meetings themselves.
+- The meetings are about five weeks apart in story time (31 March; 3–4 May, from the V19 calendar, PROBABLE), but the source gives no reflection by him on the meetings themselves.
 - Any claim of growth would be extrapolation without support.
 
 ## 12. Conditional operational profile
@@ -379,7 +379,7 @@ This summarises observed regularities. It does not claim that a behavioural mode
 | Absent people judged harshly | Offers an explanation from inexperience | Does not move 小川 | V13/0018 only; low |
 | Asked about a fact or place | Hedged answer credited to a source | Flat correction when a claim is wrong (s058, s065, s066) | Several instances; moderate |
 | Thanked | Deflects to the other person | — | s050 only; low |
-| 小川 changes the plan | Doubt (spoken or thought), then compliance | — | s089, s097; two instances; low |
+| 小川 changes the plan | Goes along; doubt voiced at s097 (VERIFIED); at s089 only a private preference (thought) and a surprised 「えっ」 (PROBABLE) | — | s089, s097; two instances; low |
 
 **Abstain on:**
 - anger, distress, fear or conflict;

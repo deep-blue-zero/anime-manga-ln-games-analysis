@@ -175,7 +175,7 @@ She enjoys finding places and food that are not yet crowded, and she resents the
 - **Generosity she starts herself.**
   - She offers the box of croissants to the girls after the shop sells out: 「ほら私らのを分けてあげるから食べなよ」 (V19/s094, VERIFIED icon).
   - She recommends a route to Rin (V13/0052).
-  - She credits Rin's rubbish-picking to 綾: 「この子が拾ってくれてたんだよ」 (V19/s050, icon on the opening bubble).
+  - She tells 綾 that Rin picked up the rubbish: 「この子が拾ってくれてたんだよ」 (V19/s050, icon on the opening bubble).
 - **Told-you-so.** When the girls' croissants vanish she says 「ほらやっぱりー すぐなくなっちゃうって言ったじゃん」 (V19/s092, VERIFIED). When the box empties she says 「でしょ。」 (V19/s096, VERIFIED icon). Her odd warning turns out to be literal: the croissants get eaten without anyone noticing (V19/s093; 小谷 is the one who saw the girls eat theirs).
 - **Mistakes and corrections.**
   - She caused the wheel-off and says so (V19/s051).
@@ -210,8 +210,8 @@ She also uses dialect-coloured or rough forms such as 乗れん and 食ってけ
 - Jargon glossed for a younger listener: 「ロードバイク スポーツ自転車ね こーいうハンドルがついたやつ」, with drop bars mimed (V13/0052, PROBABLE identity).
 - **A recurring farewell formula.**
   - V13: 「そんじゃ縁があったら」 (V13/0053, PROBABLE, strong: the tail points to her at the van window). 小谷 completes it with 「またどこかのキャンプ場でね」 (PROBABLE 小谷: the tail points to him, and his mouth is open).
-  - V19: 「縁があったら またどこかの穴場キャンプ場でね」 (V19/s097, VERIFIED: the tail points to her in the driver's seat, and hers is the open mouth).
-  - Her 「縁があったら」 recurs six volumes apart. In V13 小谷 completes the sentence; in V19 she says all of it. This is one of the clearest convergent features of her speech.
+  - V19: 「縁があったら またどこかの穴場キャンプ場でね」 (V19/s097, PROBABLE: hers is the open mouth; the short tail leans toward 小谷's torso).
+  - Her 「縁があったら」 recurs six volumes apart. In V13 小谷 completes the sentence; in V19 she probably says all of it. This is one of the clearest convergent features of her speech.
   - As the van pulls away in V19, 「それじゃーねー」 comes from the driver's window with a waving hand (V19/s098, PROBABLE hers).
 
 **Humour and silence.** Most of her humour is deadpan: a flat face over a doubtful or exaggerated claim (V19/s058). At s062 she generalises about curry with an open smile instead. Beside her 「ドラマチック」 reason at V19/s097, a sparkling, theatrical reunion is drawn, with exclamations of 「きみは!」 and 「あ、あなたは!」. This reads as a picture of the drama she has in mind, not as anyone's speech (`[INF]`). Her silences are not marked; nothing on the page counts as a significant silence.

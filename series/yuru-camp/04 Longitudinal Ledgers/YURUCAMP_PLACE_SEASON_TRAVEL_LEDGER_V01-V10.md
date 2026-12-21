@@ -367,7 +367,7 @@ The V06 deep reading's note that landscape symbolism is "not needed" is consiste
 
 ## 7. Coverage limits
 
-- **Sampling.** The sweep was targeted, not exhaustive. Contact sheets and project records were used to choose pages. In total 132 pages were opened at full size (116 in the first pass, 16 more during the review response) and 79 contact sheets were viewed; see `scratch/opened_pages.txt`. Many volumes have unswept stretches, especially:
+- **Sampling.** The sweep was targeted, not exhaustive. Contact sheets and project records were used to choose pages. In total 132 pages were opened at full size (116 in the first pass, 16 more during the review response) and 79 contact sheets were viewed; the page list is kept with the working records outside this repository. Many volumes have unswept stretches, especially:
   - V07 Ch35–36 (0005–0056) and Nadeshiko's solo camp (0105–0134);
   - V08 Ch41–42 (kinmedai and gift scenes);
   - V09 Ch47 and Ch50;
@@ -414,7 +414,7 @@ The V06 deep reading's note that landscape symbolism is "not needed" is consiste
 
 ## Review response
 
-Responds to `../review/REVIEW.md` (ACCEPT_WITH_CORRECTIONS). Each item was checked on the full-size page before it was applied. V08/0089 was opened at full size.
+Responds to the independent review (ACCEPT_WITH_CORRECTIONS), kept with the working records outside this repository. Each item was checked on the full-size page before it was applied. V08/0089 was opened at full size.
 
 | item | locator checked (full page) | decision | note |
 |---|---|---|---|

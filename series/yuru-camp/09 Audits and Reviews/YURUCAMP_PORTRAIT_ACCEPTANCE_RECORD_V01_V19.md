@@ -127,11 +127,13 @@ Grade counts are for the first fidelity review: S = SUPPORTED, SNQ, WL = WRONG_L
 
 **What it settled.** The 小川 portrait's attributions at s089 and s097 agree with the ruling, and the fidelity review settled independently in the same way. The ruling was later given to the second 小谷 qualification reader (QA-K2), which agreed with it on most balloons, disagreed on one s097 balloon, and raised the name-to-face grade to PROBABLE from V13/0013 and 0020 (Character State Ledger, 2026-12-21 section). The 小谷 portrait's fidelity review later found one credit in the ruling wrong: V19/s092 「リンちゃんも!?」 is Aya's (PROBABLE, strong), not the man's.
 
+**s089 after PR review (2026-12-21).** An independent readback noted that QA-K2 counted 小谷's private wish to laze as a preference 小川 overrode. A bounded recheck by the 小谷 fidelity reviewer (F3, Opus 5.5 high; V19/s089 reopened at full size) upheld it. 小川 signs the pair up unasked (VERIFIED); his 「えっ」 is surprise, not objection (PROBABLE his, weak); the thought is private, so nothing is overridden. The portrait's s089 wording was corrected at ten lines, using F3's replacement text verbatim. F3 re-applied test 3 without the override reading: a short portrait stays qualified at PROBABLE, with a narrower margin (Character State Ledger, 小谷 entry).
+
 ## 5. Disagreements recorded, not resolved
 
-- **V08/0139.** The Nadeshiko recheck (protester = Aoi) and the Chiaki review (= Akari) differ from the adjudication (P is not Aoi, PROBABLE; name UNCERTAIN). Both portraits follow the adjudication.
+- **V08/0139.** The adjudication ruled the pom-pom racer P not Aoi (PROBABLE) and left her name UNCERTAIN, because none of the 18 pages it opened prints a name. It asked for a naming page to be checked before any portrait relied on the name. The Akari and Chiaki portraits go one step further, as their fidelity reviews checked: P is Akari, PROBABLE, by costume continuity (striped pom-pom hat with horn-shaped clips, striped scarf, Kansai speech, あきちゃん for Chiaki) with pages that name her, chiefly V09/0130, where Nadeshiko addresses the same costume as あかりちゃん. The coordinator viewed V08/0139 and V09/0130 on 2026-12-21 and confirmed the match. Both portraits keep the name at PROBABLE and her second place at PROBABLE. The Nadeshiko recheck's earlier reading (protester = Aoi) is superseded by the adjudication.
 - **Ema's tablet.** The Ema portrait says how she paid is not shown on the pages its writer opened. The independently reviewed purchasing ledger (row PT-A43, reviewer CORRECT) records at V14/0109 that her parents paid half as an entrance gift and she plans to repay the rest from wages.
-- **小川 at V19/s097, 「縁があったら…穴場キャンプ場でね」.** The 小川 portrait grades it VERIFIED to her; the pair adjudication grades it PROBABLE 小川; QA-K2, the 小谷 portrait and its fidelity review grade it UNCERTAIN. The 小川 portrait also grades 「小谷君」 at V13/0013 VERIFIED as her line; QA-K2 grades that balloon PROBABLE. The portrait was not edited.
+- **小川 at V19/s097, 「縁があったら…穴場キャンプ場でね」.** The 小川 portrait now grades it PROBABLE hers (lowered from VERIFIED after the §15.6 check; §8); the pair adjudication grades it PROBABLE 小川; QA-K2, the 小谷 portrait and its fidelity review grade it UNCERTAIN. The 小川 portrait also grades 「小谷君」 at V13/0013 VERIFIED as her line; QA-K2 grades that balloon PROBABLE. Apart from the s097 grade, the portrait was not edited on this point.
 - **The V09 reading on Toba's 「まだ本当に大変な目…」.** The Toba writer's notes treat a V09 reading claim as in error, while the blind-audit reconciliation (R35) already records the blind item as the error and lets the V09 reading stand.
 - **V14/0077 (Aoi, thought or speech).** The Aoi writer and the fidelity reviewer disagree; the reviewer says the page does not separate them.
 
@@ -167,3 +169,58 @@ SHA-256 prefixes (16 hex) of the frozen accepted copies from which the repositor
 | YC-ODANI | `323541e5ff8440d4` | | |
 
 The superseded round-2 Chiaki copy (`70a89cfc5e731a65`) is preserved outside the repository.
+
+The identities above are those of the texts as accepted. The repository texts differ from them by the corrections listed in §8.
+
+## 8. Name-and-reference check (§15.6) and post-acceptance corrections
+
+Recorded 2026-12-21, after PR review noted that this round lacked the bounded check required by §15.6 of the analytical handoff contract.
+
+**Method.** Three checkers (`claude-opus-5-5`, effort `high`) each took a set of portraits and applied §15.6(1)–(3) to the integrated texts. Each read its portraits in full, which exceeds the minimum sample. None had seen the coordinator's notes or the reviews.
+- N1: Documents 02 and 03, 咲 and Rin's grandfather. It opened 14 pages.
+- N2: Chiaki, Aoi, Akari, Ena and Toba. It opened 20 pages.
+- N3: Ema, Mei, Ayano, Sakura, 小川 and 小谷. It opened 15 pages.
+
+Pages were opened only where an attribution or identity looked wrong or ambiguous. The coordinator also viewed V03/0148 and V04/0027, which confirmed the two largest attribution findings. All front-matter IDs match the Character State Ledger. Two names the 2026-12-04 record left unchecked are now page-checked:
+- 瑞浪: the V14/0132 badge, and Sakura's 「瑞浪さん…だったわよね」 at V16/s054;
+- 桜さん: V07/0012.
+
+**Classification (sampled scope above).**
+- `JUSTIFIED_ROLE_REFERENCE`: family and staff labels where the pages give no name (Rin's father, Nadeshiko's parents, the grandfather's neighbour, the 先輩 at V17/s044).
+- `SOURCE_REQUIRED_ANONYMITY`: the strangers who are never named stay unnamed.
+- `KNOWLEDGE_BOUNDARY_REQUIRED`: 咲 is unnamed before V08/0045, and the Rin and grandfather texts now say so; 遥 is unnamed in V18; Sakura before V07/0012; Ena as a stranger to Ema in V13.
+- `UNNECESSARY_GENERICIZATION`: 小川 and 小谷 appeared only as "a camper" or "the pair" in Rin's document and the Ayano portrait; Mei was unnamed in the Ema portrait where V14 names her; 遥 was "the classmate" in the Ayano portrait. Names were restored.
+- `AMBIGUOUS_REFERENT`: unclear "she" or "their" (Chiaki, the grandfather, Sakura); unglossed 綾, Aya and 瑞浪; "Mother's consent" in Rin's document, meaning Nadeshiko's mother; "Saki's album"; the two dogs called はんぺん; "a false etymology for Nadeshiko". All were resolved.
+- `INCORRECT_IDENTITY_OR_ATTRIBUTION`: corrected as listed below.
+
+**Substantive corrections (errata).** Each changes an attribution, grade or claim. Each was checked on the page by the checker named, and the two marked * were also viewed by the coordinator.
+1. **Chiaki, 大町* (N2; V04/0026–0028).** 大町先生 is the 登山部 adviser who approved the circle's fire, not the circle's earlier adviser, and 大町's gender is not established. Toba became the circle's adviser at V04/0028, not V06. Eight places were corrected. The full names 鳥羽美波 and 犬山あかり are now marked as paratext-only.
+2. **Aoi, V03/0148* (N2).** 「ちょっと残念。」 is Nadeshiko's; Aoi is not on the page. The claim that Aoi "accepts Rin's refusal" was removed in three places.
+3. **Toba, V08/0101 (N2).** 「お酒はまだだめです」 is spoken by a student who is PROBABLE Aoi, not Nadeshiko.
+4. **Toba, V18/s162 (N2).** The project record identifies the doorway figure as Ena (JV58). The audience is Nadeshiko, with Chiaki co-presenting.
+5. **Akari and Ena (N2).** Three lines that read as VERIFIED are PROBABLE: the ホラ吹き姉妹 speaker (Rin, V08/0092); the tombolo explainer (Ena, V09/0064); the 「なんだこの姉妹」 thinker (Rin, V09/0065). Ena's two summary sentences now carry these exceptions.
+6. **Aoi address table (N2).** The V18/s160 speaker is marked UNCERTAIN, as in the portrait's own §13.
+7. **Ema, Mei (N3; V14/0086, 0147, named at V14/0070 and 0128).** The V14 friend is Mei. The V13 friend and the V17 message partner remain PROBABLE Mei.
+8. **Ayano (N3; V18/s064).** The grandfather is minding a sick neighbour's dog, not his own.
+9. **小川 (N3; V19/s050, s097).** She tells 綾 that Rin picked up the rubbish; the old text could be read as crediting it to 綾. The V19/s097 farewell is lowered from VERIFIED to PROBABLE hers, because the short tail leans toward 小谷's torso.
+10. **Rin's document (N1, with the 小谷 fidelity review).** In the s097 exchange, 小谷 doubts 小川's reason aloud (VERIFIED) before announcing the nonexchange (PROBABLE); "adopts" was removed. The V19/s093 eyewitness is named as 小谷.
+11. **Nadeshiko's document (N1).** The routes table now gives the V08 opponent as PROBABLE Akari, matching its §7 and §13. The "child" reading is no longer marked for revisiting, because CR134 lets it stand.
+12. **小谷 (N3).** The meetings are about five weeks apart (31 March; 3–4 May, PROBABLE), in place of "no in-story interval".
+
+**Other corrections from PR review, 2026-12-21.**
+- 小谷, s089: wording corrected (§4.2).
+- §5, V08/0139: reconciled with the portraits, which identify P as PROBABLE Akari by costume.
+- Chiaki: Akari's second place is marked PROBABLE.
+- Purchasing ledger PT-A43: the ~¥10,000 price belongs to the earlier phone-linked pen tablet (CM140), so the later tablet's price is unknown.
+- Ledgers: wording about review status and working files was revised.
+
+**Referred, not changed.**
+- The V19/s064 detail of what 小川 holds: the 小谷 portrait has her ladling, the 小川 portrait has a jar. Either way it is the same person, and the page was not checked.
+- PACTRIH rows that cite Document 02's former heading anchor "11. Attention, memory and the limits of this account" are left to the PACTRIH assessor.
+
+**Limits.**
+- Each checker opened pages only where something looked wrong. Many cited locators were checked against records and the other portraits, not reopened.
+- N2 notes that the Aoi portrait's record-only routes were not reopened apart from V03/0148, which was wrong, so similar errors may remain.
+- The corrections themselves were not re-reviewed for self-containment or fidelity.
+
+The three checkers' records are kept with the working records outside this repository.

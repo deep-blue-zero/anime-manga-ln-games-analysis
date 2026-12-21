@@ -291,7 +291,6 @@ Each pattern is listed with its strength of support.
 - Observed: she invites Ena to a Christmas day camp, noting that a day camp needs no sleeping bag (V02/0174).
 - Observed: she invites Rin to the spring hanami camp, 「リンちゃんもこーへん?」 (V12/0065). Rin answers 「分かった 考えとくよ」.
 - Observed: she invites Mei to the outdoor circle (V14/0121). Mei is a junior who has just been worn out by a trial session (体験入部) with the cycling club (V14/0120).
-- Observed: she accepts Rin's earlier refusal without pressing (V03/0148, record).
 - Observed: she proposes group camping after hearing Nadeshiko's solo-trip debrief (V07/0135–0137, record).
 
 **Planning that comes into view only late** (moderate).
@@ -351,7 +350,7 @@ Each pattern is listed with its strength of support.
 | Aoi → Mei | メイちゃん | V15/0127 |
 | Aoi → Akari | あかり, あんた | V09/0065 |
 | Chiaki → Aoi | イヌ子 | V13/0154 |
-| Nadeshiko, Ena, Akari → Aoi | あおいちゃん | V18/s160; V08/0008 |
+| Nadeshiko, Ena, Akari → Aoi | あおいちゃん | V18/s160 (speaker UNCERTAIN, §13 item 11); V08/0008 (Akari) |
 | Rin → Aoi | 犬山さん, then bare あおい | V04/0114; first bare form V15/0121 |
 | Mei → Aoi | 先輩 | V14/0120 |
 
@@ -386,7 +385,7 @@ Each pattern is listed with its strength of support.
 - Observed: the V12 「パワハラ」 line and the club-activity remark belong to Nadeshiko, not Aoi (CR103, ER-047). Aoi assents and doubts juniors will join.
 
 **志摩リン (Rin).**
-- Observed: early on, Aoi is the one who thinks Rin may prefer quiet camping (V01/0102, reported) and who accepts Rin's refusal (V03/0148).
+- Observed: early on, Aoi is the one who thinks Rin may prefer quiet camping (V01/0102, reported).
 - Observed: Rin thanks her formally after the V04 meal (「犬山さんごちそうさま」, V04/0114).
 - Observed: by V15 Rin uses the bare 「あおい」 (V15/0121).
 - Observed: Aoi invites Rin directly in V12 (V12/0065).
@@ -545,7 +544,7 @@ This section states, as conditional tendencies, what the evidence supports about
 | 2 | Her action could cost someone else if she gets it wrong | weigh the risk, refrain and fetch competent help (V14/0077–0078) | the risk is only to herself, in which case she may test limits briefly, then back off (V13/0144–0146) | Moderate | technical outcomes; how she would act in a real emergency (never shown) |
 | 3 | She sets a physical or travel goal | frame it as provisional, offer stopping as an option, and still push a little (V19/s138, s143, s153, s156; V13/0147) | a companion asks to go on (V19/s153), in which case she follows | Strong (V13, V15, V19) | whether she ever pursues a hard goal competitively; none shown |
 | 4 | She is offered help or a gift | accept graciously with 「お言葉に甘えて」 and thanks (V13/0136, 0157) | none observed | Moderate | reciprocal gift behaviour in detail |
-| 5 | Someone is outside the group | invite them directly, lightly, and accept refusal (V02/0174; V03/0148; V12/0065; V14/0121) | none observed | Strong | persistent recruitment; pressure tactics, which are not shown |
+| 5 | Someone is outside the group | invite them directly and lightly (V02/0174; V12/0065; V14/0121) | none observed | Strong | persistent recruitment; pressure tactics, which are not shown |
 | 6 | Food is being prepared for a group | organise, direct, cook and pass on recipes (V04/0098; V17/s148), and comment on others' results (V12/0147) | a dish belongs to someone else's expertise (V10/0069, where she comments but does not diagnose) | Strong | recipes not shown |
 | 7 | Someone she trusts tells her an unusual fact | believe it, then react with surprise rather than resentment when it proves false (V13/0138, 0159; V14/0054; V19/s160) | the claim has already been flagged as a game | Moderate | serious betrayal, which is never shown |
 | 8 | A group setback or a loss | reframe it as worthwhile, or name the error plainly without blame (V10/0038; V06/0132; V15/0077, 0119) | none observed | Moderate | grief or serious failure, never shown |

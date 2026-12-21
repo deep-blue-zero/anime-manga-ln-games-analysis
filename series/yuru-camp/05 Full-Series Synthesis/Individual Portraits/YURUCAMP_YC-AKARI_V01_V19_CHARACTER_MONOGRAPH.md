@@ -113,14 +113,14 @@ Akari plays tricks on others and is tricked herself.
 - **The prank.** With Aoi, she plays a trick on the just-woken Nadeshiko (V08/0091) [O].
   - Aoi tells the story. The balloon tails run to her plain beanie: the camp is over and they are on the way home, Nadeshiko slept two days, and don't be downhearted, there are souvenirs and photos.
   - Akari's part is smaller. She greets the waking Nadeshiko with ようやく起きたわー (speaker icon). She probably also adds that they kept trying to wake her (ずっと起こしとった…; PROBABLE Akari, by the tail to her pom-pom hat).
-  - Rin calls them a pair of tall-tale sisters (ホラ吹き姉妹, V08/0092) [OI].
+  - Rin (PROBABLE, by the balloon tail to a back-turned figure in her hat) calls them a pair of tall-tale sisters (ホラ吹き姉妹, V08/0092) [OI].
   - Who planned the prank is not shown [UNK]. On this page Akari is the supporting partner.
 - **Mild teasing.** She picks a zombie film for the group and asks Nadeshiko, grinning, whether she is scared of that kind of thing (V09/0020) [O].
 - **The tombolo story.** She is fooled in turn. Aoi tells her that a tombolo (とんぼろ) is a kind of 豚トロ, a pork dish. Akari asks what it tastes like (V08/0097). That evening in the bath she is still imagining it as a dish (V08/0153, PROBABLE Akari). The next day she shouts that she is coming to eat it (V09/0057). On the island she looks for the food stall and wonders whether it is closed for the day (V09/0064) [O].
-- **The correction.** When Ena explains that a tombolo is a landform (V09/0064), Akari accepts the correction at once and turns on Aoi with 「うそやったんやな」 (V09/0065) [O].
+- **The correction.** When Ena (PROBABLE: the speaker's face is off-panel; an Ena chibi marks the call to Akari just before) explains that a tombolo is a landform (V09/0064), Akari accepts the correction at once and turns on Aoi with 「うそやったんやな」 (V09/0065) [O].
   - Aoi, in her own words, says she could not bring herself to tell Akari because Akari was looking forward to it so much. She then frames the disappointment as part of growing up [SR, Aoi].
   - Akari refuses the frame: she does not need to grow up, she wants to eat tombolo (V09/0065) [O].
-  - Rin's private reaction is bafflement at "these sisters" [OI].
+  - Rin's private reaction (PROBABLE, by the dark-beanie figure the thought balloon points to) is bafflement at "these sisters" [OI].
 - **Chiaki's over-reading.** Chiaki suggested that Akari's not knowing what a tombolo is might itself be a lie. Rin dismissed this as over-reading (V08/0098) [OI, rejected inside the story]. The pages give no support to the idea that Akari was pretending.
 
 - **The family jingisukan.** She is deceived a second time, together with Aoi. The jingisukan their grandmother made for years turns out to have been pork, not lamb (V14/0053–0054) [O]. Akari had spoken of the family as particular about jingisukan (V14/0047) [SR].
@@ -223,7 +223,7 @@ As Rin is about to ride home alone, Akari asks whether Rin is lonely. She offers
   - The exchanges are teasing on both sides [INF].
 - **Nadeshiko.** Nadeshiko is a co-enthusiast and rival. They share excitement about the capybara bath (V08/0058). Akari helps prank her (V08/0091), challenges her to a race (V08/0127) and teases her about horror films (V09/0020). The two nap side by side in sleeping bags at the hanami (V14/0060, Aoi's recollection) [O].
 - **Rin.** Rin teaches her to light a fire (V09/0005–0006; BA-054, VERIFIED Rin). Akari asks whether Rin is lonely and offers her plush (V09/0136; CR85) [O].
-- **Ena.** Ena gives her the surprise briefing (V09/0085) and corrects the tombolo story (V09/0064). Akari asks Ena directly about her dislike of lamb (V14/0051) [O].
+- **Ena.** Ena gives her the surprise briefing (V09/0085) and corrects the tombolo story (V09/0064, PROBABLE Ena). Akari asks Ena directly about her dislike of lamb (V14/0051) [O].
 - **Toba and other adults.** Toba agrees to take her if her parents permit, and prepares a sleeping bag (V08/0010; CS17) [O]. Toba stays with her when she sleeps in the car (V09/0097) [O]. With the Izu shop adults she is polite (V09/0113–0114) [O]. The project records name them 飯田; the name does not appear on those pages. The adult who asks about the group's plans and replies to her is the man in the vest. A woman with a corgi then offers to come along to 大室山, and Nadeshiko accepts. With her aunt she is retorting and sulky (V13/0138) [O].
 - **Friends of her own age.** She mentions a friend's house as an afternoon plan she dropped (V14/0046) [SR]. No friend appears [UNK].
 
@@ -318,6 +318,7 @@ This section is a reading aid for how she tends to respond under stated conditio
   - V05/0066, V05/0067 and V05/0071;
   - V09/0097, staying in the car;
   - V14/0047, the dinner-frequency line.
+  - V08/0092, V09/0064 and V09/0065: the ホラ吹き姉妹 speaker (Rin), the tombolo explainer (Ena) and the 「なんだこの姉妹」 thinker (Rin), each PROBABLE.
 
   The V14/0054 outcry is UNCERTAIN, and no claim here depends on it.
 - **Genre framing.** Nearly every observation is a comic beat. That does not make them unreliable as conduct. It does limit how far they show stable dispositions rather than gags built for the scene. Interior access is two PROBABLE thought balloons (V09/0085, V09/0086).

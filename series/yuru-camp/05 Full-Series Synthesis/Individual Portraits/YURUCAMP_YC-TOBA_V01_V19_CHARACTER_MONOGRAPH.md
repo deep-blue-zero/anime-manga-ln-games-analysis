@@ -206,7 +206,7 @@ Everything in this section is her own report unless marked otherwise.
 - Drinking by noon on 12/24, off duty (V04/0040–0041).
 - At the Christmas camp she falls asleep, then runs out of drink. When Rin goes shopping, she calls out for 日本酒 in a slur, and Rin refuses because she is under age (V04/0069, 0117–0119).
 - Drunk on the 飯田 father's 日本酒 at 山中湖 (V06/0152–0154).
-- A 25-day abstinence before Izu, enforced in the moment by Nadeshiko at the 干物 shop (V08/0101).
+- A 25-day abstinence before Izu, enforced in the moment by a student at the 干物 shop, PROBABLE Aoi (V08/0101).
 - A real beer drunk at the bath, PROBABLY by mistake, which required a 代行運転 that cost 「野口さんが3人」 (V08/0155–0156).
 - She breaks the abstinence at camp: 「4週間ぶりのおさけーっ!!」 (V09/0010).
 - She is handling a bottle stopper when her sister's text arrives, telling her to go easy because she drives tomorrow. She reacts with 「エスパーかしら!?」 (V09/0013). Whether she then held back is not shown.
@@ -328,13 +328,12 @@ Only her sister receives sustained plain speech (V09/0094–0096).
 - Observed:
   - She is the first to half-recognise Toba (V03/0028).
   - She makes the identification by message (V04/0032; CR66).
-  - She pulls Toba back from sake at the 干物 shop: 「お酒はまだだめです」 (V08/0101).
 
 **Ena.** Observed:
 - Ena briefed her on the Ise-ebi dish, which Toba cites when buying it (V08/0104).
 - Ena brings yakitori to Mizugaki (V12/0121–0122).
 
-**Aoi.** Observed: Aoi reports Toba's contingency offer to drive the riders and their bikes to the campsite if needed (V14/0141). While Aoi settles the next day's pickup point, Toba repeats her caution about the descent (V15/0123).
+**Aoi.** Observed: Aoi reports Toba's contingency offer to drive the riders and their bikes to the campsite if needed (V14/0141). While Aoi settles the next day's pickup point, Toba repeats her caution about the descent (V15/0123). A student PROBABLE to be Aoi pulls Toba back from sake at the 干物 shop: 「お酒はまだだめです」 (V08/0101).
 
 **Students in general.** Attributed: they treat her drinking as expected:
 - 「せんせーのみすぎー」 (V06/0154);
@@ -497,7 +496,7 @@ Specific uncertainties appear in the sections where they arise. The main open po
 - **Chiaki's six-pack report (V03/0028).** Single-source, and Chiaki herself marks it as hearsay (〜らしい).
 - **The 伊勢エビ scheme (V08/0103–0104).** The scheme is Chiaki's framing; whether it caused the abstinence is not shown.
 - **V12/0137–0138.** This is an embellished version of Toba in Chiaki's story. Chiaki retracts it, so it is not evidence of Toba's character.
-- **V18/s162.** A dark-haired figure peeks through a door while Aoi tells the students a false etymology. Who the figure is, and whether it is Toba, is UNCERTAIN, so it is not used.
+- **V18/s162.** A dark-haired figure peeks through a door with Rin while Aoi and Chiaki tell Nadeshiko a false etymology. The project record identifies the figure as Ena (JV58), not Toba, so it is not used.
 
 ## 14. Traceability
 

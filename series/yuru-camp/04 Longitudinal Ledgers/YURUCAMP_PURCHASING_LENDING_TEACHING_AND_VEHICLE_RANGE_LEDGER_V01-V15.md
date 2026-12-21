@@ -33,7 +33,7 @@ Method:
 - I swept contact sheets (`AUDIT\sheets\`) to find candidate pages.
 - I opened each row's anchor page at full size (`AUDIT\pages\`). Exceptions are marked "sheet only".
 - I did not use OCR, the web or Git.
-- Every full-size page opened is listed in `scratch\opened_pages.txt` (90 distinct pages, after the review response; four were reopened). The 65 sheets viewed are in `scratch\sheets_viewed.txt`, and working notes are in `scratch\notes.md`.
+- Every full-size page opened is listed in the reader's page list (90 distinct pages, after the review response; four were reopened). That list, the list of 65 contact sheets viewed and the working notes are kept with the working records outside this repository.
 
 ## 2. Row conventions
 
@@ -96,7 +96,7 @@ Method:
 | PT-A40 | V08/0156 | Designated-driver service after Toba drinks | Not shown | Toba (arranges, PROBABLE) | Not shown | conduct + caption | VERIFIED (service used); UNCERTAIN (payment) | CR81/ER-031 calls it "paid". Payment follows from the kind of service but is not drawn. |
 | PT-A41 | V11/0062 | Firewood at the campsite office | Not shown (sheet: 管理棟で購入) | Nadeshiko | Not shown | caption | PROBABLE (sheet only) | — |
 | PT-A42 | V11/0078 | Ayano's camping kit (down bag, mountain tent, air mat, headlamp) | Not shown; 「全部中古だからそこまでかからなかった」 | Ayano | Ayano, PROBABLE | own report | VERIFIED | A used-market strategy; compact gear is costly. CM19. |
-| PT-A43 | V14/0109 (→ V13/0097–0099) | Ema's drawing tablet | Price is at CM140 (~¥10,000; not re-opened); here: parents paid half as an 入学祝い, and she plans to repay the rest with wages | Ema | **Parents (half) and Ema's future wages**, by her own report | own report | VERIFIED (funding report) | Extends CM140. She has no job yet. Rin: 「この辺求人少ないから」. |
+| PT-A43 | V14/0109 (→ V13/0097–0099) | Ema's drawing tablet | Price unknown on the pages opened. CM140's ~¥10,000 is the phone-linked pen tablet she already uses in V13 (V13/0098), not this proper drawing tablet. Here: parents paid half as an 入学祝い, and she plans to repay the rest with wages | Ema | **Parents (half) and Ema's future wages**, by her own report | own report | VERIFIED (funding report) | Follows the wish at CM140 (V13/0098) for a proper tablet, which she then called too expensive; it does not take CM140's price. She has no job yet. Rin: 「この辺求人少ないから」. |
 | PT-A44 | V14/0114 | Mei's used road bike | 「中古だけどコミコミで12万円」 | Mei | **Mei's mother**, by Mei's report: 「お母さんに頼んで買ってもらった」; the refunded commuter rail pass is part of the case made | own report | VERIFIED | Justified as three years of commuting by bicycle. BA-082. |
 | PT-A45 | V02/0089 | Aoi's supermarket job (wage source) | — | Aoi 「先週から」 | Own wages | conduct (at the till) + dialogue | VERIFIED | First wage source shown in V01–V02. Rin: 「バイトがんばってね」. |
 | PT-A46 | V02/0102 | Hot chai | ¥400 sign; clerk 「はい 400円です」 | Sakura | Sakura (adult, for herself) | sign + clerk speech | VERIFIED | Minor. |
@@ -283,7 +283,7 @@ It does not support money being replaced by time. Whether the pattern continues 
 3. **BA-027 locator.** BA-027 cites V04/0059 for the firewood purchase. Raw V04/0059 is the A5-beef conversation. The firewood stall begins at raw V04/0061 (printed p.59), and Rin offers to pay at raw V04/0065. This is probably a mix-up between printed and raw page numbers. Follow the raw pages given in PT-A24 and PT-A25.
 4. **ER-021 confirmed.** The V05 Dec 31 site is an unnamed free site in 磐田市, ¥3,540 (V05/0049). The original record's "Nagisaen" naming has no support on the page.
 5. **CR81 / ER-031, "paid designated driver".** The service is shown (V08/0156), but payment is not drawn. "Paid" follows from the kind of service and is inferred.
-6. **CM140, extended rather than contradicted.** V14/0109 adds the tablet's funding: the parents paid half as an entrance gift, and the rest is to be repaid from wages.
+6. **CM140, extended rather than contradicted.** V14/0109 adds the funding of the proper tablet Ema wanted at CM140: the parents paid half as an entrance gift, and the rest is to be repaid from wages. CM140's ~¥10,000 price belongs to the earlier phone-linked pen tablet, so the new tablet's price is unknown (corrected 2026-12-21 after PR review).
 
 ## 9. Coverage limits
 
@@ -310,7 +310,7 @@ It does not support money being replaced by time. Whether the pattern continues 
 
 ## Review response
 
-The review is `review\REVIEW.md` (ACCEPT_WITH_CORRECTIONS). Each item was checked on the full-size page before being applied.
+The independent review (ACCEPT_WITH_CORRECTIONS) is kept with the working records outside this repository. Each item was checked on the full-size page before being applied.
 
 | # | review item | locator checked | response | change made |
 |---|---|---|---|---|

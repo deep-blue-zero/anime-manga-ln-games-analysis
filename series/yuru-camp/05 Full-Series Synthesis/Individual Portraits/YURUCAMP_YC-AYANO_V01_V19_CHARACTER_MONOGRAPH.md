@@ -239,9 +239,9 @@ promise and by her liking for hard roads (V16/s024).
 Rin was only thinking that the lawn looked good for camping (V19/s006, ER-056).
 [INF] She models Rin on a single past episode (V11/0043) and gets her wrong.
 
-**Credulity.** [OBS] A camper explains that people before the internet used
+**Credulity.** [OBS] A camper, 小川, explains that people before the internet used
 pagers to tap a network of human experts. Ayano answers 「へー」 and accepts it
-politely. The camper's companion says that is probably wrong (V19/s058). [INF]
+politely. The camper's companion, 小谷, says that is probably wrong (V19/s058). [INF]
 She takes plausible adult explanations at face value. This is one instance; the
 portrait does not generalise it beyond "readily accepts".
 
@@ -351,17 +351,17 @@ checking. Each, once, holds the other to a plan (V11/0049; V18/s103).
 have heard about her Ōigawa riding (V19/s120). Ayano is deferential and minimises
 it. Rin smooths it over (「まぁまぁ」).
 
-**The classmate.** [SELF] A classmate she befriended after a chance talk in the
+**The classmate (遥, named at V19/s015).** [SELF] A classmate she befriended after a chance talk in the
 school bicycle park. The classmate does not ride but loves roads (V18/s047). This
 is the main evidence that Ayano has school friendships of her own beyond
 Nadeshiko.
 
 **Rin's grandfather and strangers.** [OBS] She introduces herself politely, keeps
 her own preference for the 152 over his 151 advice, and makes the point with an
-analogy about discontinued sweets (V18/s057–062, ledger). She notices his dog
+analogy about discontinued sweets (V18/s057–062, ledger). She notices the dog he is minding for a neighbour
 first and starts the garage visit (V18/s063–072, ledger). She chats easily with
 other riders and campers (V18/s015–020, ledger; V19/s057–058). [OBS] After the
-campers leave, she says they should have swapped SNS contacts, since they had
+campers (小川 and 小谷) leave, she says they should have swapped SNS contacts, since they had
 become friends. Rin is content to leave it to chance (V19/s098).
 
 ## 9. Preferences and ordinary life
@@ -388,7 +388,7 @@ become friends. Rin is content to leave it to chance (V19/s098).
   [SELF] Camping comes in many styles (V18/s117–120, ledger). [SELF] At V05/0142
   she says she used to wonder what anyone saw in winter camping, and that after
   talking with the two she "sort of gets it a little".
-- **Media.** [OBS] She enjoys looking at Saki's album (V18/s073–074, ledger).
+- **Media.** [OBS] She enjoys looking at the album of old photographs of Rin's mother, 咲 (Saki) (V18/s073–074, ledger).
   [UNK] Her own hobbies outside riding, camping and food.
 
 **Stable and situational preferences.**
