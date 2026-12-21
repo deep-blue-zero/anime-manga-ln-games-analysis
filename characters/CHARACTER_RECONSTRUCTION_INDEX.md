@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 365; `STALE` 15; `SUPERSEDED` 59
+- Recorded totals: `CANDIDATE` 369; `STALE` 19; `SUPERSEDED` 63
 
 ## Namespaces
 
@@ -26,9 +26,9 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`ascendance-of-a-bookworm`](reconstruction_index/ascendance-of-a-bookworm.md) | 2 | 2 |
 | [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 3 | 6 |
 | [`azur-lane`](reconstruction_index/azur-lane.md) | 5 | 5 |
-| [`birdie-wing`](reconstruction_index/birdie-wing.md) | 17 | 17 |
+| [`birdie-wing`](reconstruction_index/birdie-wing.md) | 17 | 20 |
 | [`blue-archive`](reconstruction_index/blue-archive.md) | 6 | 7 |
-| [`chiramune`](reconstruction_index/chiramune.md) | 6 | 6 |
+| [`chiramune`](reconstruction_index/chiramune.md) | 7 | 7 |
 | [`classroom-of-the-elite`](reconstruction_index/classroom-of-the-elite.md) | 3 | 3 |
 | [`cornered-mouse`](reconstruction_index/cornered-mouse.md) | 4 | 4 |
 | [`cosmic-princess-kaguya`](reconstruction_index/cosmic-princess-kaguya.md) | 1 | 1 |
@@ -36,12 +36,14 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`genshin-impact`](reconstruction_index/genshin-impact.md) | 1 | 1 |
 | [`girls-band-cry`](reconstruction_index/girls-band-cry.md) | 1 | 1 |
 | [`harmony`](reconstruction_index/harmony.md) | 1 | 1 |
-| [`idoly-pride`](reconstruction_index/idoly-pride.md) | 4 | 4 |
+| [`idoly-pride`](reconstruction_index/idoly-pride.md) | 5 | 5 |
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
 | [`konosuba`](reconstruction_index/konosuba.md) | 63 | 63 |
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 3 | 6 |
-| [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 24 |
+| [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 25 |
+| [`maebashi-witches`](reconstruction_index/maebashi-witches.md) | 1 | 1 |
+| [`makeine`](reconstruction_index/makeine.md) | 2 | 2 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
 | [`medalist`](reconstruction_index/medalist.md) | 2 | 2 |
 | [`monogatari-series`](reconstruction_index/monogatari-series.md) | 2 | 2 |
@@ -52,12 +54,12 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`oreimo`](reconstruction_index/oreimo.md) | 5 | 5 |
 | [`peach-girl`](reconstruction_index/peach-girl.md) | 6 | 7 |
 | [`project-sekai`](reconstruction_index/project-sekai.md) | 9 | 10 |
-| [`psycho-pass`](reconstruction_index/psycho-pass.md) | 3 | 3 |
+| [`psycho-pass`](reconstruction_index/psycho-pass.md) | 4 | 4 |
 | [`re-zero`](reconstruction_index/re-zero.md) | 21 | 27 |
 | [`rent-a-girlfriend`](reconstruction_index/rent-a-girlfriend.md) | 3 | 3 |
 | [`sayonara-lara`](reconstruction_index/sayonara-lara.md) | 4 | 4 |
 | [`shiboyugi`](reconstruction_index/shiboyugi.md) | 10 | 10 |
-| [`shine-post`](reconstruction_index/shine-post.md) | 3 | 3 |
+| [`shine-post`](reconstruction_index/shine-post.md) | 5 | 5 |
 | [`shokugeki-no-soma`](reconstruction_index/shokugeki-no-soma.md) | 17 | 18 |
 | [`shuukura`](reconstruction_index/shuukura.md) | 1 | 3 |
 | [`silent-witch`](reconstruction_index/silent-witch.md) | 4 | 4 |
@@ -107,23 +109,26 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `azur-lane:st-louis@mobile-game` | [`azur-lane-st-louis-mobile-game-character-monograph-20261118-01`](reconstruction_index/azur-lane.md#azur-lane-st-louis-mobile-game-character-monograph-20261118-01) | `CANDIDATE` | `C` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
 | `azur-lane:taihou@mobile-game` | [`azur-lane-taihou-mobile-game-character-monograph-20261118-01`](reconstruction_index/azur-lane.md#azur-lane-taihou-mobile-game-character-monograph-20261118-01) | `CANDIDATE` | `B` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
 | `azur-lane:takao@mobile-game` | [`azur-lane-takao-mobile-game-character-monograph-20261119-01`](reconstruction_index/azur-lane.md#azur-lane-takao-mobile-game-character-monograph-20261119-01) | `CANDIDATE` | `B` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
-| `birdie-wing:aisha-kanbatta@television-anime` | [`birdie-wing-aisha-kanbatta-television-anime-monograph-20261219-01`](reconstruction_index/birdie-wing.md#birdie-wing-aisha-kanbatta-television-anime-monograph-20261219-01) | `CANDIDATE` | `C` | `c189ed261eb3a39e62b60b977d0880321f918b16` |
+| `birdie-wing:aisha-kanbatta@television-anime` | [`birdie-wing-aisha-kanbatta-television-anime-monograph-ledgers-20261219-01`](reconstruction_index/birdie-wing.md#birdie-wing-aisha-kanbatta-television-anime-monograph-ledgers-20261219-01) | `CANDIDATE` | `C` | `07d6c7433c120e2ee7668dac325f66ff0e5faa98` |
+| `birdie-wing:aisha-kanbatta@television-anime` | [`birdie-wing-aisha-kanbatta-television-anime-monograph-20261219-01`](reconstruction_index/birdie-wing.md#birdie-wing-aisha-kanbatta-television-anime-monograph-20261219-01) | `SUPERSEDED` | `C` | `c189ed261eb3a39e62b60b977d0880321f918b16` |
 | `birdie-wing:alan-harvey@television-anime` | [`birdie-wing-alan-harvey-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-alan-harvey-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `c495777c8b936ec84f794a68d89248fb6cd10d04` |
 | `birdie-wing:amane-shinjo@television-anime` | [`birdie-wing-amane-shinjo-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-amane-shinjo-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `702deeb3714391c243030224a4420a6d5f09a25a` |
 | `birdie-wing:aoi-amawashi@television-anime` | [`birdie-wing-aoi-amawashi-television-anime-monograph-ledgers-dyad-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-aoi-amawashi-television-anime-monograph-ledgers-dyad-20261215-01) | `CANDIDATE` | `B` | `0b4946733f1fafdf009e85b3d6b41b48ed8df615` |
 | `birdie-wing:eve@television-anime` | [`birdie-wing-eve-television-anime-monograph-ledgers-dyad-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-eve-television-anime-monograph-ledgers-dyad-20261215-01) | `CANDIDATE` | `B` | `d1988a06b8528269bd9a7b23320a38a46f22eb35` |
 | `birdie-wing:ichina-saotome@television-anime` | [`birdie-wing-ichina-saotome-television-anime-monograph-20261214-01`](reconstruction_index/birdie-wing.md#birdie-wing-ichina-saotome-television-anime-monograph-20261214-01) | `CANDIDATE` | `B` | `2a8585d08c2cab3b06a12143098d300b9e0d08eb` |
 | `birdie-wing:juha-hamilail@television-anime` | [`birdie-wing-juha-hamilail-television-anime-monograph-20261216-02`](reconstruction_index/birdie-wing.md#birdie-wing-juha-hamilail-television-anime-monograph-20261216-02) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
-| `birdie-wing:kaoruko-iijima@television-anime` | [`birdie-wing-kaoruko-iijima-television-anime-monograph-20261217-01`](reconstruction_index/birdie-wing.md#birdie-wing-kaoruko-iijima-television-anime-monograph-20261217-01) | `CANDIDATE` | `B` | `2e68b268656b0903919050016acc447ccf2d383b` |
+| `birdie-wing:kaoruko-iijima@television-anime` | [`birdie-wing-kaoruko-iijima-television-anime-monograph-ledgers-20261220-01`](reconstruction_index/birdie-wing.md#birdie-wing-kaoruko-iijima-television-anime-monograph-ledgers-20261220-01) | `CANDIDATE` | `B` | `185d4cace369227fbaac3279a600d4ee39087a02` |
+| `birdie-wing:kaoruko-iijima@television-anime` | [`birdie-wing-kaoruko-iijima-television-anime-monograph-20261217-01`](reconstruction_index/birdie-wing.md#birdie-wing-kaoruko-iijima-television-anime-monograph-20261217-01) | `SUPERSEDED` | `B` | `2e68b268656b0903919050016acc447ccf2d383b` |
 | `birdie-wing:kazuhiko-hodaka@television-anime` | [`birdie-wing-kazuhiko-hodaka-television-anime-monograph-20261215-02`](reconstruction_index/birdie-wing.md#birdie-wing-kazuhiko-hodaka-television-anime-monograph-20261215-02) | `CANDIDATE` | `C` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
 | `birdie-wing:kinue-jinguji@television-anime` | [`birdie-wing-kinue-jinguji-television-anime-monograph-20261217-03`](reconstruction_index/birdie-wing.md#birdie-wing-kinue-jinguji-television-anime-monograph-20261217-03) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
 | `birdie-wing:leo-millafoden@television-anime` | [`birdie-wing-leo-millafoden-television-anime-monograph-20261216-03`](reconstruction_index/birdie-wing.md#birdie-wing-leo-millafoden-television-anime-monograph-20261216-03) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
-| `birdie-wing:michael-barton@television-anime` | [`birdie-wing-michael-barton-television-anime-monograph-20261217-01`](reconstruction_index/birdie-wing.md#birdie-wing-michael-barton-television-anime-monograph-20261217-01) | `CANDIDATE` | `C` | `2e68b268656b0903919050016acc447ccf2d383b` |
+| `birdie-wing:michael-barton@television-anime` | [`birdie-wing-michael-barton-television-anime-monograph-20261217-01`](reconstruction_index/birdie-wing.md#birdie-wing-michael-barton-television-anime-monograph-20261217-01) | `STALE` | `C` | `2e68b268656b0903919050016acc447ccf2d383b` |
 | `birdie-wing:mizuho-himekawa@television-anime` | [`birdie-wing-mizuho-himekawa-television-anime-monograph-20261216-02`](reconstruction_index/birdie-wing.md#birdie-wing-mizuho-himekawa-television-anime-monograph-20261216-02) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
 | `birdie-wing:reiya-amuro@television-anime` | [`birdie-wing-reiya-amuro-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-reiya-amuro-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `0404760285ae41535718094dd2030ea0ab617288` |
 | `birdie-wing:rose-aleon@television-anime` | [`birdie-wing-rose-aleon-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-rose-aleon-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `0404760285ae41535718094dd2030ea0ab617288` |
 | `birdie-wing:seira-amawashi@television-anime` | [`birdie-wing-seira-amawashi-television-anime-monograph-20261215-01`](reconstruction_index/birdie-wing.md#birdie-wing-seira-amawashi-television-anime-monograph-20261215-01) | `CANDIDATE` | `B` | `702deeb3714391c243030224a4420a6d5f09a25a` |
-| `birdie-wing:vipere@television-anime` | [`birdie-wing-vipere-television-anime-monograph-20261219-01`](reconstruction_index/birdie-wing.md#birdie-wing-vipere-television-anime-monograph-20261219-01) | `CANDIDATE` | `B` | `c189ed261eb3a39e62b60b977d0880321f918b16` |
+| `birdie-wing:vipere@television-anime` | [`birdie-wing-vipere-television-anime-monograph-ledgers-20261219-02`](reconstruction_index/birdie-wing.md#birdie-wing-vipere-television-anime-monograph-ledgers-20261219-02) | `CANDIDATE` | `B` | `07d6c7433c120e2ee7668dac325f66ff0e5faa98` |
+| `birdie-wing:vipere@television-anime` | [`birdie-wing-vipere-television-anime-monograph-20261219-01`](reconstruction_index/birdie-wing.md#birdie-wing-vipere-television-anime-monograph-20261219-01) | `SUPERSEDED` | `B` | `c189ed261eb3a39e62b60b977d0880321f918b16` |
 | `blue-archive:aru@game` | [`blue-archive-aru-game-c001-distributed-20261024-01`](reconstruction_index/blue-archive.md#blue-archive-aru-game-c001-distributed-20261024-01) | `CANDIDATE` | `E` | `6a3afaaf1bb61e0993db379ab4074c46e9ea98dd` |
 | `blue-archive:kokuriko@game` | [`blue-archive-kokuriko-game-monograph-trio-synthesis-20261107-01`](reconstruction_index/blue-archive.md#blue-archive-kokuriko-game-monograph-trio-synthesis-20261107-01) | `CANDIDATE` | `E` | `0f3b661d66455030cb663d9486a11879f0911cf9` |
 | `blue-archive:midori@game` | [`blue-archive-midori-game-pavane-monograph-20261123-01`](reconstruction_index/blue-archive.md#blue-archive-midori-game-pavane-monograph-20261123-01) | `CANDIDATE` | `C` | `85301d53c984037162f87145ae571879a0ce8794` |
@@ -134,6 +139,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `chiramune:asuka-nishino@light-novel` | [`chiramune-asuka-nishino-light-novel-asuka-monograph-20261117-01`](reconstruction_index/chiramune.md#chiramune-asuka-nishino-light-novel-asuka-monograph-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
 | `chiramune:haru-aomi@light-novel` | [`chiramune-haru-aomi-light-novel-haru-monograph-20261117-01`](reconstruction_index/chiramune.md#chiramune-haru-aomi-light-novel-haru-monograph-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
 | `chiramune:kuranosuke-iwanami@light-novel` | [`chiramune-kuranosuke-iwanami-light-novel-monograph-20261214-01`](reconstruction_index/chiramune.md#chiramune-kuranosuke-iwanami-light-novel-monograph-20261214-01) | `CANDIDATE` | `C` | `a1297b8eb7090d2c79a360eeb567fd8df9d64233` |
+| `chiramune:nazuna-ayase@light-novel` | [`chiramune-nazuna-ayase-light-novel-monograph-20261221-01`](reconstruction_index/chiramune.md#chiramune-nazuna-ayase-light-novel-monograph-20261221-01) | `CANDIDATE` | `C` | `b9533107a57f7a7f235e87e1294d190256e32beb` |
 | `chiramune:saku-chitose@light-novel` | [`chiramune-saku-chitose-light-novel-saku-monograph-20261206-01`](reconstruction_index/chiramune.md#chiramune-saku-chitose-light-novel-saku-monograph-20261206-01) | `CANDIDATE` | `B` | `187888be19066e5ddb410ba432364d65520603e9` |
 | `chiramune:yua-uchida@light-novel` | [`chiramune-yua-uchida-light-novel-yua-monograph-20261115-01`](reconstruction_index/chiramune.md#chiramune-yua-uchida-light-novel-yua-monograph-20261115-01) | `CANDIDATE` | `C` | `7d8ece76cbefeea3eb1d7cd02d4ca99e41966d4a` |
 | `chiramune:yuzuki-nanase@light-novel` | [`chiramune-yuzuki-nanase-light-novel-yuzuki-monograph-20261123-01`](reconstruction_index/chiramune.md#chiramune-yuzuki-nanase-light-novel-yuzuki-monograph-20261123-01) | `CANDIDATE` | `B` | `2c737335c530e592df242ed5a376a57c59efd45d` |
@@ -159,6 +165,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `harmony:tuan-kirie@original-novel` | [`harmony-tuan-kirie-comparative-20261022-01`](reconstruction_index/harmony.md#harmony-tuan-kirie-comparative-20261022-01) | `CANDIDATE` | `E` | `1ac5215d216de2451fd3cf0ed667d90ad9df7cde` |
 | `idoly-pride:komiyama-ai@v2-cross-media` | [`idoly-pride-komiyama-ai-v2-p2-ledger-20261213-01`](reconstruction_index/idoly-pride.md#idoly-pride-komiyama-ai-v2-p2-ledger-20261213-01) | `CANDIDATE` | `B` | `5925705a086c9d0ed28b670191ae7c41da870310` |
 | `idoly-pride:nagase-kotono@v2-cross-media` | [`idoly-pride-nagase-kotono-v2-p2-ledger-20261117-01`](reconstruction_index/idoly-pride.md#idoly-pride-nagase-kotono-v2-p2-ledger-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
+| `idoly-pride:narumiya-suzu@v2-cross-media` | [`idoly-pride-narumiya-suzu-v2-cross-media-ledger-20261220-03`](reconstruction_index/idoly-pride.md#idoly-pride-narumiya-suzu-v2-cross-media-ledger-20261220-03) | `CANDIDATE` | `B` | `185d4cace369227fbaac3279a600d4ee39087a02` |
 | `idoly-pride:okuyama-sumire@v2-cross-media` | [`idoly-pride-okuyama-sumire-v2-p2-ledger-20261213-01`](reconstruction_index/idoly-pride.md#idoly-pride-okuyama-sumire-v2-p2-ledger-20261213-01) | `CANDIDATE` | `B` | `c994a5da9e57b201a755b44dd1a48cab4156c93f` |
 | `idoly-pride:suzumura-yu@v2-cross-media` | [`idoly-pride-suzumura-yu-v2-p2-ledger-20261213-01`](reconstruction_index/idoly-pride.md#idoly-pride-suzumura-yu-v2-p2-ledger-20261213-01) | `CANDIDATE` | `B` | `11840ba0ef5a24cd7bb051495f0726d8ee1b933e` |
 | `kamakura-sho:asumi-ogasawara@original-novel` | [`kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-02`](reconstruction_index/kamakura-sho.md#kamakura-sho-asumi-ogasawara-original-novel-ksoa-g1-v2-monograph-20261116-02) | `CANDIDATE` | `B` | `58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a` |
@@ -243,7 +250,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `lycoris-recoil:clarisse-akutsu@novels` | [`lycoris-recoil-clarisse-akutsu-novels-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-clarisse-akutsu-novels-monograph-20261127-01) | `CANDIDATE` | `B` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
 | `lycoris-recoil:doi-yoshiharu@novels` | [`lycoris-recoil-doi-yoshiharu-novels-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-doi-yoshiharu-novels-monograph-20261127-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
 | `lycoris-recoil:harukawa-fuki@television-anime` | [`lycoris-recoil-harukawa-fuki-tv-shorts-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-harukawa-fuki-tv-shorts-monograph-20261127-01) | `CANDIDATE` | `B` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
-| `lycoris-recoil:inoue-takina@television-anime` | [`lycoris-recoil-inoue-takina-tv-v2-monograph-ledgers-voice-20261125-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-inoue-takina-tv-v2-monograph-ledgers-voice-20261125-01) | `CANDIDATE` | `A` | `bf571a7d5d47cf845f6ead633eb41b568b6e9659` |
+| `lycoris-recoil:inoue-takina@television-anime` | [`lycoris-recoil-inoue-takina-tv-v2-monograph-ledgers-voice-20261125-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-inoue-takina-tv-v2-monograph-ledgers-voice-20261125-01) | `STALE` | `A` | `bf571a7d5d47cf845f6ead633eb41b568b6e9659` |
 | `lycoris-recoil:inoue-takina@television-anime` | [`lycoris-recoil-inoue-takina-tv-v2-ledgers-20261121-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-inoue-takina-tv-v2-ledgers-20261121-01) | `SUPERSEDED` | `B` | `2b23daa702fdcf41a4fc63df10ea2f8a389464d2` |
 | `lycoris-recoil:inoue-takina@television-anime` | [`lycoris-recoil-inoue-takina-tv-v2-monograph-ledgers-20261124-04`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-inoue-takina-tv-v2-monograph-ledgers-20261124-04) | `SUPERSEDED` | `A` | `d62c10a8f7dc216a0cb1ad1576e5cced9af81074` |
 | `lycoris-recoil:ito@novels` | [`lycoris-recoil-ito-novels-monograph-20261128-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-ito-novels-monograph-20261128-01) | `CANDIDATE` | `B` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
@@ -252,16 +259,20 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `lycoris-recoil:kurumi@television-anime` | [`lycoris-recoil-kurumi-tv-shorts-monograph-20261126-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-kurumi-tv-shorts-monograph-20261126-01) | `CANDIDATE` | `B` | `ed7035dd754ed1bbeb276627abbd82a2780d6cb0` |
 | `lycoris-recoil:kusunoki@television-anime` | [`lycoris-recoil-kusunoki-tv-shorts-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-kusunoki-tv-shorts-monograph-20261127-01) | `CANDIDATE` | `C` | `74cfe228d9e6b56b63c7f0a7225a025c230f5357` |
 | `lycoris-recoil:madame@novels` | [`lycoris-recoil-madame-novels-monograph-20261128-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-madame-novels-monograph-20261128-01) | `CANDIDATE` | `C` | `d843511dce905de8764d8494487417f7d355fa91` |
-| `lycoris-recoil:majima@television-anime` | [`lycoris-recoil-majima-tv-e04-e13-monograph-20261126-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-majima-tv-e04-e13-monograph-20261126-01) | `CANDIDATE` | `C` | `11b79bb6cf4bded643050ecd4e7fda18727316ea` |
+| `lycoris-recoil:majima@television-anime` | [`lycoris-recoil-majima-tv-e04-e13-monograph-20261220-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-majima-tv-e04-e13-monograph-20261220-01) | `CANDIDATE` | `C` | `53b4a860196416fd322362dc52da0619eb13b843` |
+| `lycoris-recoil:majima@television-anime` | [`lycoris-recoil-majima-tv-e04-e13-monograph-20261126-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-majima-tv-e04-e13-monograph-20261126-01) | `SUPERSEDED` | `C` | `11b79bb6cf4bded643050ecd4e7fda18727316ea` |
 | `lycoris-recoil:mika@television-anime` | [`lycoris-recoil-mika-tv-shorts-monograph-20261126-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-mika-tv-shorts-monograph-20261126-01) | `CANDIDATE` | `B` | `11b79bb6cf4bded643050ecd4e7fda18727316ea` |
 | `lycoris-recoil:mizukawa-kosuke@novels` | [`lycoris-recoil-mizukawa-kosuke-novels-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-mizukawa-kosuke-novels-monograph-20261127-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
 | `lycoris-recoil:nakahara-mizuki@television-anime` | [`lycoris-recoil-nakahara-mizuki-tv-shorts-monograph-20261126-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-nakahara-mizuki-tv-shorts-monograph-20261126-01) | `CANDIDATE` | `C` | `ed7035dd754ed1bbeb276627abbd82a2780d6cb0` |
-| `lycoris-recoil:nishikigi-chisato@television-anime` | [`lycoris-recoil-nishikigi-chisato-tv-v2-monograph-ledgers-voice-20261125-02`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-nishikigi-chisato-tv-v2-monograph-ledgers-voice-20261125-02) | `CANDIDATE` | `A` | `bf571a7d5d47cf845f6ead633eb41b568b6e9659` |
+| `lycoris-recoil:nishikigi-chisato@television-anime` | [`lycoris-recoil-nishikigi-chisato-tv-v2-monograph-ledgers-voice-20261125-02`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-nishikigi-chisato-tv-v2-monograph-ledgers-voice-20261125-02) | `STALE` | `A` | `bf571a7d5d47cf845f6ead633eb41b568b6e9659` |
 | `lycoris-recoil:nishikigi-chisato@television-anime` | [`lycoris-recoil-nishikigi-chisato-tv-v2-ledgers-20261121-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-nishikigi-chisato-tv-v2-ledgers-20261121-01) | `SUPERSEDED` | `B` | `2b23daa702fdcf41a4fc63df10ea2f8a389464d2` |
 | `lycoris-recoil:otome-sakura@television-anime` | [`lycoris-recoil-otome-sakura-tv-shorts-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-otome-sakura-tv-shorts-monograph-20261127-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
 | `lycoris-recoil:robota@television-anime` | [`lycoris-recoil-robota-tv-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-robota-tv-monograph-20261127-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
 | `lycoris-recoil:tokuda-kazuhiko@novels` | [`lycoris-recoil-tokuda-kazuhiko-novels-monograph-20261128-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-tokuda-kazuhiko-novels-monograph-20261128-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
-| `lycoris-recoil:yoshimatsu-shinji@television-anime` | [`lycoris-recoil-yoshimatsu-shinji-tv-shorts-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-yoshimatsu-shinji-tv-shorts-monograph-20261127-01) | `CANDIDATE` | `B` | `74cfe228d9e6b56b63c7f0a7225a025c230f5357` |
+| `lycoris-recoil:yoshimatsu-shinji@television-anime` | [`lycoris-recoil-yoshimatsu-shinji-tv-shorts-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-yoshimatsu-shinji-tv-shorts-monograph-20261127-01) | `STALE` | `B` | `74cfe228d9e6b56b63c7f0a7225a025c230f5357` |
+| `maebashi-witches:tsubaki@anime` | [`maebashi-witches-tsubaki-anime-v2-portrait-model-20261219-01`](reconstruction_index/maebashi-witches.md#maebashi-witches-tsubaki-anime-v2-portrait-model-20261219-01) | `CANDIDATE` | `E` | `07d6c7433c120e2ee7668dac325f66ff0e5faa98` |
+| `makeine:tsukinoki-koto@anime` | [`makeine-tsukinoki-koto-anime-s01-distributed-20261220-02`](reconstruction_index/makeine.md#makeine-tsukinoki-koto-anime-s01-distributed-20261220-02) | `CANDIDATE` | `C` | `9e6ed1227ae81ba0b7e828280b91cce936e23ee4` |
+| `makeine:yanami-anna@anime` | [`makeine-yanami-anna-anime-s01-distributed-20261220-04`](reconstruction_index/makeine.md#makeine-yanami-anna-anime-s01-distributed-20261220-04) | `CANDIDATE` | `C` | `5c8aa4dac5702b98128fe1f59d6c56176629dd2d` |
 | `mass-effect:commander-shepard@paragon-player-archetype` | [`mass-effect-paragon-shepard-archetype-20261023-01`](reconstruction_index/mass-effect.md#mass-effect-paragon-shepard-archetype-20261023-01) | `CANDIDATE` | `D` | `c5166e2059fd671dcaac2283fd72b4c04f88be06` |
 | `mass-effect:commander-shepard@renegade-player-archetype` | [`mass-effect-renegade-shepard-archetype-20261109-01`](reconstruction_index/mass-effect.md#mass-effect-renegade-shepard-archetype-20261109-01) | `CANDIDATE` | `D` | `5aa25a60a918015bb973776732340cf205f9d39e` |
 | `medalist:inori-yuitsuka@manga` | [`medalist-inori-yuitsuka-manga-v01-v15-monograph-20261118-01`](reconstruction_index/medalist.md#medalist-inori-yuitsuka-manga-v01-v15-monograph-20261118-01) | `CANDIDATE` | `C` | `3fe7c1f414e92b3555444bd1342cc3bb13fe0b26` |
@@ -359,6 +370,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `project-sekai:tsukasa@game` | [`project-sekai-tsukasa-game-generation-2-package-20261116-02`](reconstruction_index/project-sekai.md#project-sekai-tsukasa-game-generation-2-package-20261116-02) | `CANDIDATE` | `B` | `58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a` |
 | `project-sekai:tsukasa@game` | [`project-sekai-tsukasa-game-generation-2-package-20261116-01`](reconstruction_index/project-sekai.md#project-sekai-tsukasa-game-generation-2-package-20261116-01) | `SUPERSEDED` | `B` | `6fca4fab304d77d2c3d448e67b995fea480c37b0` |
 | `psycho-pass:ginoza-nobuchika@anime` | [`psycho-pass-ginoza-nobuchika-anime-s01ne-readings-20261204-01`](reconstruction_index/psycho-pass.md#psycho-pass-ginoza-nobuchika-anime-s01ne-readings-20261204-01) | `CANDIDATE` | `C` | `dd3fad3614a39e1346b92d56b8fd8eb6e3586732` |
+| `psycho-pass:makishima-shogo@anime` | [`psycho-pass-makishima-shogo-anime-s01ne-readings-20261221-01`](reconstruction_index/psycho-pass.md#psycho-pass-makishima-shogo-anime-s01ne-readings-20261221-01) | `CANDIDATE` | `C` | `b9533107a57f7a7f235e87e1294d190256e32beb` |
 | `psycho-pass:masaoka-tomomi@anime` | [`psycho-pass-masaoka-tomomi-anime-s01ne-readings-20261204-01`](reconstruction_index/psycho-pass.md#psycho-pass-masaoka-tomomi-anime-s01ne-readings-20261204-01) | `CANDIDATE` | `C` | `d52f5e3266774751c9d00df5f19c4115c9e3f8c8` |
 | `psycho-pass:tsunemori-akane@anime` | [`psycho-pass-tsunemori-akane-anime-s01ne-readings-20261203-01`](reconstruction_index/psycho-pass.md#psycho-pass-tsunemori-akane-anime-s01ne-readings-20261203-01) | `CANDIDATE` | `B` | `fbd2c92646d0e1098208776c6625c8648d10d0c5` |
 | `re-zero:anastasia-hoshin@light-novel` | [`re-zero-anastasia-hoshin-ln-v01-v25-model-20261118-01`](reconstruction_index/re-zero.md#re-zero-anastasia-hoshin-ln-v01-v25-model-20261118-01) | `CANDIDATE` | `C` | `bd3cf48ffe9720fd54551166a5321439c937e62b` |
@@ -408,6 +420,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `shine-post:homare@television-anime` | [`shine-post-homare-television-anime-v2-monograph-20261124-01`](reconstruction_index/shine-post.md#shine-post-homare-television-anime-v2-monograph-20261124-01) | `CANDIDATE` | `C` | `7d20d2aaa6412717da53d6470d87ad3edcb98741` |
 | `shine-post:hotaru@television-anime` | [`shine-post-hotaru-television-anime-v2-monograph-20261123-01`](reconstruction_index/shine-post.md#shine-post-hotaru-television-anime-v2-monograph-20261123-01) | `CANDIDATE` | `C` | `0714a2ec3b5ab57ef119380931d20bfc02941fd7` |
 | `shine-post:nanami@television-anime` | [`shine-post-nanami-television-anime-v2-monograph-20261124-01`](reconstruction_index/shine-post.md#shine-post-nanami-television-anime-v2-monograph-20261124-01) | `CANDIDATE` | `C` | `4e7e052152666f2e967e2b9049331905a7fb4c12` |
+| `shine-post:sato@television-anime` | [`shine-post-sato-television-anime-v2-monograph-20261221-01`](reconstruction_index/shine-post.md#shine-post-sato-television-anime-v2-monograph-20261221-01) | `CANDIDATE` | `E` | `7b2b7ef7dc22bf8d90beb8f66d9b3f4bc71b13cb` |
+| `shine-post:tokka@television-anime` | [`shine-post-tokka-television-anime-v2-monograph-20261221-01`](reconstruction_index/shine-post.md#shine-post-tokka-television-anime-v2-monograph-20261221-01) | `CANDIDATE` | `E` | `b9533107a57f7a7f235e87e1294d190256e32beb` |
 | `shokugeki-no-soma:aldini-takumi@manga` | [`shokugeki-no-soma-aldini-takumi-manga-bounded-model-20261106-01`](reconstruction_index/shokugeki-no-soma.md#shokugeki-no-soma-aldini-takumi-manga-bounded-model-20261106-01) | `CANDIDATE` | `C` | `ed16d08d72d08c45e8647d8daac749a8b6f7c6c5` |
 | `shokugeki-no-soma:arato-hisako@manga` | [`shokugeki-no-soma-arato-hisako-manga-v2-model-20261119-01`](reconstruction_index/shokugeki-no-soma.md#shokugeki-no-soma-arato-hisako-manga-v2-model-20261119-01) | `CANDIDATE` | `C` | `510efb922655cc94f14d6d2e431e4c38b932a099` |
 | `shokugeki-no-soma:hayama-akira@manga` | [`shokugeki-no-soma-hayama-akira-manga-bounded-model-20261115-01`](reconstruction_index/shokugeki-no-soma.md#shokugeki-no-soma-hayama-akira-manga-bounded-model-20261115-01) | `CANDIDATE` | `C` | `d0019f2f149d57a9f817238a899dff9248a2ca9f` |
