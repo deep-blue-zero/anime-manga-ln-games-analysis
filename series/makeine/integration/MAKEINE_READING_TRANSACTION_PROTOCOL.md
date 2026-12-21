@@ -3,7 +3,7 @@ title: "Makeine — Reading transaction protocol"
 artifact_id: MAKEINE_READING_TRANSACTION_PROTOCOL
 artifact_type: reading_transaction_protocol
 series: makeine
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,7 +13,7 @@ authority_generation: MAKEINE-INITIAL
 source_boundary: "NONE; bootstrap architecture and metadata reconnaissance only"
 canonical_home: series/makeine/integration/MAKEINE_READING_TRANSACTION_PROTOCOL.md
 created: 2026-12-01
-last_updated: 2026-12-01
+last_updated: 2026-12-20
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -68,7 +68,7 @@ For future anime-native observers, the packet excludes novel findings, comparati
 7. **Synchronize and accept.** Update all applicable cumulative homes, source/component coverage, claim dispositions, qualification triggers and accepted high-water state. When a ledger first contains accepted literary evidence, update its source boundary and evidence-eligibility metadata truthfully from the bootstrap `NONE` / `do_not_use_as_literary_evidence: true` state; governance-only method and protocol files retain their evidence exclusion. Record semantic acceptance and persistence separately. Required missing coverage or independent participation prevents the affected unit from being counted complete.
 8. **Persist and continue or stop.** Save a coherent accepted transaction under repository controls, verify the durable state and resume only from that state. Continue within the authorized bounded run without unnecessary renewed permission. Stop at its declared boundary, a material blocker or another actual policy gate; an ordinary unresolved interpretation is not by itself a reason to abandon an authorized run.
 
-The cumulative homes are `ledgers/MAKEINE_EVIDENCE_LOCATOR_INDEX.md`, `MAKEINE_CHARACTER_STATE_LEDGER.md`, `MAKEINE_RELATIONSHIP_LEDGER.md`, `MAKEINE_NARRATIVE_AND_LANGUAGE_LEDGER.md` and `MAKEINE_CLAIM_AND_DISCLOSURE_LEDGER.md`, all under `ledgers/`. Each applicable home receives a material delta or an explicit no-change disposition. Maintain `NOVEL`, `ANIME`, `PARATEXT` and `COMPARATIVE` attribution even when records share a file.
+The cumulative homes are `ledgers/MAKEINE_EVIDENCE_LOCATOR_INDEX.md`, `MAKEINE_CHARACTER_STATE_LEDGER.md`, `MAKEINE_RELATIONSHIP_LEDGER.md`, `MAKEINE_NARRATIVE_AND_LANGUAGE_LEDGER.md` and `MAKEINE_CLAIM_AND_DISCLOSURE_LEDGER.md`, all under `ledgers/`. Each applicable home receives a material delta or an explicit no-change disposition. Maintain `NOVEL`, `ANIME`, `DRAMA_CD`, `PARATEXT` and `COMPARATIVE` attribution even when records share a file.
 
 ## 5. Durable transaction and acceptance record
 
@@ -89,7 +89,7 @@ The durable record contains:
 
 Semantic acceptance asks whether the authorized unit and required channels were adequately inspected, independent contribution and critical review actually occurred, consequential claims remain within evidence, and cumulative state is coherent. Persistence acceptance asks whether the actual accepted files and state were saved and can be recovered. A write failure is not evidence that analytical work never occurred, but the next unit must not rely on an imaginary durable checkpoint.
 
-Readings live at `readings/novel/MAKEINE_<UNIT>_DEEP_READING.md` or the architecture's scoped anime path. Sample the introduction, middle and conclusion for clear named subjects and source attribution. Preserve source-required anonymity; avoid replacing established identities with generic archetypes or confusing narrator, thinker, speaker and recipient.
+Readings live at `readings/novel/MAKEINE_<UNIT>_DEEP_READING.md` or the architecture's corresponding anime or Drama CD path. Sample the introduction, middle and conclusion for clear named subjects and source attribution. Preserve source-required anonymity; avoid replacing established identities with generic archetypes or confusing narrator, thinker, speaker and recipient.
 
 ## 6. Novel boundary and later anime preparation
 

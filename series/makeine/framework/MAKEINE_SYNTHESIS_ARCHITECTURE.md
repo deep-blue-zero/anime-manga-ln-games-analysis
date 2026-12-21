@@ -3,7 +3,7 @@ title: "Makeine — Synthesis and corpus architecture"
 artifact_id: MAKEINE_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 series: makeine
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -13,7 +13,7 @@ authority_generation: MAKEINE-INITIAL
 source_boundary: "NONE; bootstrap architecture and metadata reconnaissance only"
 canonical_home: series/makeine/framework/MAKEINE_SYNTHESIS_ARCHITECTURE.md
 created: 2026-12-01
-last_updated: 2026-12-01
+last_updated: 2026-12-20
 recommended_reasoning_class: DEEP_SYNTHESIS
 architecture_lifecycle: INITIAL
 ---
@@ -22,7 +22,7 @@ architecture_lifecycle: INITIAL
 
 ## 1. Purpose, authority and limits
 
-This architecture governs a source-grounded literary and character study of the Japanese light novels, followed by an anime complement. It must preserve the novels' prose, disclosure and interiority while allowing the anime's performance and audiovisual form to support a separately attributed interpretation. Manga is outside the project. The architecture establishes questions and evidence responsibilities; it makes no character or narrative claims.
+This architecture governs a source-grounded literary and character study of the Japanese light novels, with separate anime and Drama CD analysis. It must preserve the novels' prose, disclosure and interiority while allowing the anime's performance and audiovisual form to support a separately attributed interpretation. Manga is outside the project. The architecture establishes questions and evidence responsibilities; it makes no character or narrative claims.
 
 The [analytical method](MAKEINE_ANALYTICAL_METHOD.md) governs inspection and interpretation. The [current map](../CURRENT_STATE_AND_CORPUS_MAP.md) is the only current entrypoint. The [initiation policy](../../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), [archive policy](../../../governance/source-policies/ARCHIVE_AUTHORITY_AND_SUPERSESSION_POLICY.md), [topology policy](../../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md) and [handoff contract](../../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md) control their respective responsibilities. No earlier Makeine architecture is superseded.
 
@@ -34,7 +34,7 @@ The [source register](../source-inventory/MAKEINE_SOURCE_REGISTER.md) distinguis
 
 | Object | Identity and permitted use |
 | --- | --- |
-| Narrative work | A main prose volume or an individually identified short story; the unit of content identity |
+| Narrative work | A main volume, short story or original audio drama. Link adaptations to the underlying story. |
 | Witness | A particular language, edition and component representation of a work |
 | Package | An EPUB or other container; may include multiple works, illustrations, advertisements and paratext |
 | Admitted unit | The source portion authorized for one reading transaction, with an explicit disclosure boundary |
@@ -47,7 +47,7 @@ Original Japanese text is the wording authority for the novel lane. In-volume il
 
 The initial proposed prose set is the held V01–V09, V08.5, SSS and unique narrative content in the held BOOKWALKER packages. `PREPARE_NOVEL_RUN` fixes the exact work-level membership, witness versions and order. V08.5 is not rounded to V08 or collapsed into SSS. Supplemental placement follows verified publication/disclosure requirements, not only story-world chronology. If placement cannot be safely determined, hold that supplement until the core numbered boundary is complete, record its retrospective status and do not rewrite earlier prospective captures.
 
-ARTWORKS remains paratext unless a particular embedded narrative is separately identified and admitted. The Official Anime Guide is held until the anime-native observation freeze. Drama CDs, promotional narratives, other unacquired works and future releases are outside the initial manifest. The project can expand through an authorized boundary amendment; none of these is a hidden prerequisite for the first finite prose pass.
+ARTWORKS remains paratext unless a particular embedded narrative is separately identified and admitted. The Official Anime Guide is held until the anime-native observation freeze. Drama CDs were outside the initial manifest. The 2026-12-20 scope amendment adds them as a separate audio source. The original runs remain closed. Other unacquired works, promotional narratives outside the agreed corpus and future releases remain outside the manifest.
 
 Anime is a separate medium-specific witness and claim stream, with its exact episode inventory and edition verified later. Even an author-associated adaptation addition does not automatically become an event in the novel continuity. Public reviews, earlier chat hypotheses and franchise familiarity cannot fill a missing witness. The manga has no planned lane or comparative role.
 
@@ -61,6 +61,7 @@ Anime is a separate medium-specific witness and claim stream, with its exact epi
 | Novel boundary closeout | Accept the entire agreed prose boundary, reconcile material gaps/claims and freeze a retrievable novel-only checkpoint and evidence snapshot |
 | Prepare anime run | Only after that novel closeout: verify the exact anime inventory, edition, Japanese language layer, audiovisual routes and independent observer packets; initialize the anime performance home and record a separately authorized run |
 | Anime-native pass | Observe the anime sequentially in fresh bounded contexts; maintain its own episode horizon and freeze its observations before any comparison feedback |
+| Drama CDs | Verify the acquired recordings and define the track list before opening a separate run. Attribute findings to `DRAMA_CD`. A dramatization can supply new performance evidence while depicting an event already covered in prose or anime. |
 | Adaptation reconciliation | After the declared anime-native pass is frozen, compare it with the retained novel snapshot; classify shared, transformed, omitted, added and unresolved material |
 | Synthesis and reconstruction | Undertake scoped specialist/portrait/model assignments when their evidence and authorization gates are met; reconcile material changes before release |
 
@@ -82,6 +83,7 @@ Only recurring responsibilities needed by the initial prose phase are initialize
 | Prose, language and disclosure | Focalization, wording, narrated/experienced time, comedy and framing, written speech, illustrations | [Narrative and language ledger](../ledgers/MAKEINE_NARRATIVE_AND_LANGUAGE_LEDGER.md) | Literary form, language and disclosure specialist work | Schema initialized; no formal findings |
 | Claims, rivals and forecasts | Evidence status, alternatives, boundary-specific predictions, revisions and downstream effects | [Claim and disclosure ledger](../ledgers/MAKEINE_CLAIM_AND_DISCLOSURE_LEDGER.md) | Evidence stabilization and source-bounded synthesis | Schema initialized; no claims |
 | Anime audiovisual form | Expression and motion, framing, voice, silence, sound and score/lyric use with verified channels and timestamps | Planned `ledgers/MAKEINE_ANIME_PERFORMANCE_LEDGER.md` | Anime form/performance specialist | Deferred; required before anime reading |
+| Drama CD narrative and performance | Track intervals, speaker attribution, delivery, sound cues and story identity | Evidence locator index and narrative and language ledger under `DRAMA_CD` | Source-specific character and relationship analysis | At admission |
 | Adaptation differences | Mapped work/scene and episode interval, changed disclosure/attribution, continuity status, competing explanations | Planned `ledgers/MAKEINE_ADAPTATION_CROSSWALK.md` | Comparative adaptation synthesis | Deferred; required before comparison |
 
 Chronology and character knowledge are fields of these existing homes, not a separate empty world-state database. Institutions, local setting and material constraints are captured where they affect observed choices or form. A separate cumulative home is warranted only if the evidence later gives them a recurring independent analytical responsibility.
@@ -126,6 +128,7 @@ Anticipated specialist questions are prose/focalization and disclosure; interper
 | --- | --- | --- |
 | Novel reading | `readings/novel/MAKEINE_<UNIT>_DEEP_READING.md` | Actual authorized unit transaction; work and witness IDs in metadata |
 | Anime reading | `readings/anime/MAKEINE_<INSTALLMENT>_<EPISODE>_DEEP_READING.md` | Actual subsequent authorized anime transaction |
+| Drama CD reading | `readings/drama-cd/MAKEINE_<UNIT>_DEEP_READING.md` | Authorized story with verified disc and track references |
 | Unit checkpoint | `checkpoints/MAKEINE_<STREAM>_<BOUNDARY>_CHECKPOINT.md` | Coherent accepted state and durable participation/reconciliation record |
 | Novel handoff freeze | `checkpoints/MAKEINE_NOVEL_BOUNDARY_CHECKPOINT.md` for the initial boundary | Entire finite agreed prose run accepted and reconciled; a later boundary gets a distinct ID |
 | Character portrait | `characters/<subject>/MAKEINE_<SUBJECT>_<STREAM>_<BOUNDARY>_CHARACTER_MONOGRAPH.md` | Real qualified subject and supported bounded portrait |

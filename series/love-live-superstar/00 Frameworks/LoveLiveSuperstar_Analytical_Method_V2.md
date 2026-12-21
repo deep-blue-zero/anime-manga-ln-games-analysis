@@ -3,9 +3,9 @@ title: Love Live! Superstar!! — Analytical Method V2
 series: LLS
 artifact_type: analytical_method
 scope: TV S1E01-S3E12
-generation: V2.4
-version: '2.4'
-date: '2026-11-26'
+generation: V2.5
+version: '2.5'
+date: '2026-12-20'
 status: canonical
 protocol_status: Governing sequential, audiovisual, character-modeling, and retrospective analytical protocol
 source_boundary: Japanese-audio television corpus; sequential semantic seal applies
@@ -53,6 +53,10 @@ A fourth principle is:
 A fifth principle is:
 
 > **Character analysis should remain reconstructable as behavior, not merely describable as theme. Episode readings must distinguish stable disposition, current developmental state, relationship-conditioned mode, situational trigger, perceived stakes, decision process, speech behavior, and counterexample so that later character modeling can remain evidence-grounded and time-indexed.**
+
+## Phase A at the television boundary
+
+Apply the [release contract](LLS_TELEVISION_AND_SUPPLEMENTARY_RELEASES.md) to retrospective work. Compare the independent AV and reconciled television products only after each set is reviewed and frozen. Preserve what the original observer could know. Carry exact witness, authority, observation route and contrary case with each important inference. Section VIII supplies questions to test. For conditional modeling this edition adopts Sections 4–11 and 15–17 of the [character reconstruction reference, v1.3](../../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md) within the scope below. The V2.4 preparation and S3E09 hold refer to historical stages. Present status belongs to the map.
 
 ## 0.1 V2.4 method family and adoption boundary
 
@@ -826,3 +830,7 @@ V2.3 adds musical dramaturgy as a native longitudinal analytical responsibility 
 ## V2.4 methodological revision — 2026-11-26
 
 Adopts a continuous-AV companion and claim-specific reconciliation profile, independent source-aware participation, per-worker capability/exposure records, human-facing current-unit synopses, and evidence captures for self-contained person-level monographs. Expands performed voice and embodied acting, segment-level musical diegesis, score/sound and cross-channel counterevidence. Corrects the analytical persistence route to Git while retaining external primary sources. This is a procedural amendment: no episode, backfill, prospective freeze, AV inspection or independent run is completed by its publication.
+
+## V2.5 retrospective amendment — 2026-12-20
+
+Separates synthesis of attested observations from new inspection. A behavioral transfer names its state, occasions, shared appraisal, contrary occasion, competing rule, altered conditions, response family, confidence, distance and possible disconfirmation. Use ordinary opportunities as controls. Keep reports, interpretations and projections distinct. The method grants no formal reconstruction status. No historical reader is credited with this later procedure.
