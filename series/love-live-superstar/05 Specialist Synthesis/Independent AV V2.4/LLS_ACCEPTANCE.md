@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-I-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.11'
+version: '1.12'
 date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -1362,3 +1362,31 @@ The relationship checks ranged from Kanon's work with Keke and Chisato, Sumire's
 | [S05](05_THIRD_GENERATION_TOMARI_WIEN_SUCCESSION_RIVALRY_AND_INHERITANCE.md) | 1.0 · 50,931 · `f4bd93eb99e10b3a2c793b33376bda9f7b930ccceb691e1a6dc6777c5f0b3f8b` | 1.1 · 51,163 · `64ac55ebedc2b71fe7ba93ce23e8f6c6965ecdd6e7e61b70e64ba76ef943e650` |
 | [S06](06_LIELLA_AS_ENSEMBLE_COHORT_HIERARCHY_AND_SUCCESSION.md) | 1.0 · 192,358 · `59b2c96235b55c0310e38bd0bffaadb8bdadfb3659ec2af24630ee067fec71e1` | 1.1 · 192,478 · `5b9e06e93c0ad8211d9bf748a384ddb4395a3de279b475eefa5cfc8dd5c34694` |
 | [S09](09_MUSIC_SONG_PERFORMANCE_AND_DRAMATURGY.md) | 1.0 · 97,932 · `c58993717d697955495d10446aec4390837f28aa4d8c743bc093d5c8750c9872` | 1.1 · 98,050 · `2d0daeb9cfc1fc4feb0dde2b29bef74af29d86316fb914eae9f1e0dd561950df` |
+
+## A friend who takes you at your word
+
+### S12
+
+[Will you go on watching?](12_ETHICS_OF_AMBITION_CARE_LEADERSHIP_AND_BECOMING_ADULT.md)
+
+**Accept for this reading after revision.** Ren ought to refuse Saya's offer to work for nothing. Even so, where does that leave Saya? S12 takes seriously what somebody stands to lose when a friend relieves her of an obligation. In a different household Keke could be right about the cost to her family and still be quite wrong about what her parents want. In each case the missing testimony matters more than the size of the sacrifice. And when it's Chisato who risks losing somebody, Ren can help with that part straight away. She goes out to see her (S1E07 L200–205, S3E06 L176–178, L184–185, L218–221, S2E12 L130–131).
+
+The writer used E, J, P, V, Q and S02–08. A separate critic read the full study with the I witnesses, without the other papers or the writer's review, checking its claims and the seven hypotheses in the method. Both verified the forty hashes. I read the study and reviews, checked the disputed passages and the use made of all seven specialists, and revised the text. These are TEXT readings of the written inspections. I know both histories. Line numbers here refer to the frozen I files. Following the repairs I checked 357 groups of citations reaching 1,018 distinct lines in all forty records. Six frame numbers now have their full leading zeroes.
+
+- A lifetime singing together is a thought experiment. The competition requires a solo without choosing Kanon. Keep Chisato's offer to take a call and give Kanon her moment alone with the child after the others have gone ahead. A successful solo makes a strong case for Chisato's judgment of ability. It can't establish how safe it was to leave Kanon to find out (S1E11 L179, L181–182, L191, L193–194, L198–199, L367, L424).
+- Restore the limits of the rule about rap, Kanon's part in naming the center, Keke's opposition and the authority she subsequently claims in entrusting Sumire with it. Keep the unknown voice at the first Tokyo loss anonymous. Separate Shiki's camera from the provenance of the posted photograph, Mei's message from Shiki's, agreement on the phone from doubts at the swings, a prediction about keeping up from one about surpassing the seniors. Distinguish Chisato catching Kanon's collar from the subsequent disclosure to the four (S1E10 L129–137, L190–191, S1E12 L188, L418, S2E05 L143, L178–182, L360, S2E06 L157, L161–165, S2E09 L188–190).
+- Restore Chisato's appeal to what Natsumi wants after Kanon's offer of memories. Give Margarete both sounds of irritation. Keep the wish read aloud by Natsumi distinct from Kanon's conditional objection. Later Kanon can see the four running without learning how Natsumi got them moving again (S2E10 L135–136, S2E11 L156–159, L167, S2E12 L134–138).
+- Mengmeng makes a specific plea. The parents' note and its Japanese rendering differ on the festival. The episode reports Keke's mother calling her name twice before the last question goes unanswered. Prefer that account to the broader silence in S3E12 L351 and Retro L327. Keep the Mandarin encouragement with Sumire after Keke ends the call with Kanon despite Retro L310. Take care with the proposed university and agency. Plans leave contracts open (S3E05 L192–194, S3E06 L144–146, L218–221, S3E12 L127–129, L368, S3 L536–537).
+- Distinguish who sent the message from who made Natsumi go back, four assigned writers from six contributors, the petition from the unseen procedure, the positions of Kinako and Natsumi from their membership. The episode credits Nanami with suggesting a way to choose someone to trust. Kinako's voice reaches Ren. Tomari can propose a future for Margarete without securing the agreement of four other people. Restore Shiki's presumption in addressing Mei as president and Mei's condition for accepting (S3E07 L129–131, S3E08 L149–151, L164–174, L187–192, S3E09 L129–132, S3E10 L130, L134–135, L189, L248, S3E11 L151–153, L173, S3E12 L137, L284).
+
+The same critic returned to the revised text (`b327c8073da1eb7026f19a0f67fa900939381d635285d14b12d7bd6a908ceb37`) and checked all 653 lines, including 173 changed paragraphs. I checked the seven further objections against the episode records and accepted all seven. Four pupils agree on Kanon before she can finish objecting. Keke makes Sumire's dress. Kanon and Chisato propose the video and Chisato films it. At the shrine the source reading considers a deliberate bid to make Sumire relent, then prefers a serious willingness to step aside. The first-years who practice at night in Hokkaido and the four eager to resume after playing overlap only in part (S1E11 L179, S1E10 L157, L161, L165–167, S2E09 L185–186, L379–381, S2E10 L134–136).
+
+Distinguish a critic's objection in the report on the finale from a claim by the show. Extend the exchange through 20:03 to include Margarete pulling free and promising to make it on her own if she must. Shiki reads the first of Sumire's group messages aloud. I also separated the time of the guitar passage from the two phone calls and made the reported difference between Shiki's spoken and captioned particles explicit. Rechecked all 26 final paragraph changes and the references (S3E12 L351, S2E11 L258–262, S3E07 L130, S3E12 L127, L134, L155, L256, L429).
+
+The reference check ran from the two disappointments in the Onitsuka household to the two sisters holding hands. It covered all eleven pupils as juniors, seniors or both, the chair, Hana, Saya, Aria, Margarete's elder sister, Mengmeng, Keke's schoolfriend and parents, Nanami, Yae and Kokono, Yuuna's dream and Mao's qualification. Keep Yuuna for 聖澤悠奈. Leave the repairer of the charm, the author of the wish for eleven and the identity of uncertain guests open (S3E04 L187–190, S2E09 L204, S3E07 L141, S3E11 L196, S3 L532, S3E12 L351, L163).
+
+The rival in Retro L367–383 explains the older girls' restraint very well. Yet somebody may have to be indiscreet to get an answer. Tomari risks telling Margarete what she wants from her. Even if Margarete had already decided to stay, it would matter to hear that. The critic caught the strongest objection to the close. Kanon has already admitted her fear to Margarete, told her mother whose company she was counting on and called Keke herself. The harder question is what she can say to the friend staying behind and whether she'll go on making the call (S3E11 L152–153, S3E12 L118, L122–124, L127, L134, L138).
+
+| Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
+|---|---|---|
+| S12 | 200,435 · `8754d0b138ff4c2c33179f0ab69145cd2d2db2300d082a5ec9eaf7736d98df2f` | 206,940 · `9752747028c7afe969ab757f8d3acaa5b39b93085046e77cda5c0b275145803f` |
