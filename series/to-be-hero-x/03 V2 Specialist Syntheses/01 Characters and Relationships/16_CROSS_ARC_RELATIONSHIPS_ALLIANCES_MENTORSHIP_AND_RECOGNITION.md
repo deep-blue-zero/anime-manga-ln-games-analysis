@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 16
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; canonical Specialists 06-15; targeted audiovisual and episode-specific motion evidence where those layers revise relationship interpretation; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits, with E01–04 direct returns in LL4–9 and E11–12 returns in QR2–11
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; canonical Specialists 06-15; targeted audiovisual and episode-specific motion evidence where those layers revise relationship interpretation; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits, with E01–04 direct returns in LL4–9 and E11–12 returns in QR2–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-R01
@@ -123,6 +123,7 @@ governing_artifacts:
 - TBHX_NAME_LOCALIZATION_CROSSWALK.md
 - V1_TO_V2_REVISION_LEDGER.md
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
+- TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 06_LIN_LING_NICE_MOON_AND_THE_REPLACEMENT_HERO.md
 - 07_YANG_CHENG_ESOUL_POMELO_AND_INHERITED_HEROISM.md
@@ -139,7 +140,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-21
-revision: AV-2026-12-21D
+revision: AV-2026-12-21E
 ---
 
 # Cross-Arc Relationships, Alliances, Mentorship, and Recognition
@@ -174,7 +175,7 @@ The document is reader-facing synthesis. It does not replace the narrower eviden
 
 The season's heroes are not autonomous essences waiting for public recognition to reveal what they already are.
 
-Lin becomes capable of separating himself from Nice because Moon, Wreck, Firm Man, and eventually the public provide different recognition channels. Yang becomes E-Soul through Yòuzi, Xia Qing, Shang Chao, the veteran bearer, equipment, staged contest, and public judgment. Qīng's escape from sacred utility depends on Luo, work, music, recorded testimony, DOS resources, and later Queen. Luo Li's self-authored armor depends on Nuonuo, Glimmer Lab, Luo Tong's science, alien material, and institutional access. A-Hu's hero telos becomes inhabitable through Xinya and the neighborhood before FOCUS and rank make it public.
+Lin becomes capable of separating himself from Nice because Moon, Wreck, Firm Man, and eventually the public provide different recognition channels. Yang becomes E-Soul through Yòuzi, Xia Qing, Shang Chao, the veteran bearer, equipment, staged contest, and public judgment. Qīng's escape from sacred utility depends on Luo, work, music, recorded testimony, DOS resources, and later Queen. Luo Li's self-authored armor depends on Nuonuo, Glimmer Lab, material taken in secret and institutional access. A-Hu's hero telos becomes inhabitable through Xinya and the neighborhood before FOCUS and rank make it public.
 
 The source therefore rejects a purity model of selfhood. A role shaped by others is not automatically false. A person influenced by a mentor is not therefore derivative. A community can help produce a hero without acquiring ownership of the bearer.
 
@@ -339,7 +340,7 @@ The source does not romanticize intimacy as the sole location of truth.
 
 Private actors can be possessive, obsolete, traumatized, surveillant, or materially dependent on the role they assign another person. Public evidence can contest them.
 
-Nuonuo's testimony changes Luo Tong's understanding of Luo Li because it carries witnessed conduct into a paternal relation organized around outdated knowledge. Lin's public confession reattributes acts that private management had assigned to Original Nice. Xia Qing's testimony grounds E-Soul in Yang's pre-fame practice. FOCUS visibility limits Treeman Group's capacity to coerce A-Hu's neighborhood in private. Public recognition of A-Hu makes the local relation politically consequential and harder to erase.
+Nuonuo's testimony about the rescue draws an apology from Luo Tong. It puts her account of his daughter's work alongside his own outdated picture of it (RL25). Lin's public confession reattributes acts that private management had assigned to Original Nice. Xia Qing's testimony grounds E-Soul in Yang's pre-fame practice. FOCUS visibility limits Treeman Group's capacity to coerce A-Hu's neighborhood in private. Public recognition of A-Hu makes the local relation politically consequential and harder to erase.
 
 The corrective power remains unstable. Public testimony can be cropped, sensationalized, branded, or converted into another total role. A-Hu's distributed neighborhood victory becomes one Civilian Hero. Nuonuo's witness can legitimate Luo Li while FOMO markets the language of self-authorship. Lin's confession can restore his name while producing `THE COMMONER` as a new commodity.
 
@@ -516,7 +517,7 @@ Making the other person's distress intelligible and answerable rather than merel
 
 Wang Yi is the clearest separation. He observes, tracks, and protects Nuonuo. He can kill for her and later shield the Johnnies. He does not thereby provide the ordinary presence or emotional answer Nuonuo lacked.
 
-Luo Tong is almost the inverse. He offers recognizable paternal concern and institutional safety, yet his professional absence and outdated model of Luo Li prevent him from seeing the scale of her current competence. His eventual recognition is real but late.
+Luo Tong is almost the inverse. He offers recognizable paternal concern and institutional safety, yet his professional absence and outdated model of Luo Li prevent him from seeing the scale of her current competence. He apologizes and finds himself asking how she did it. How much else he has taken in is an open question (RL25).
 
 Little Johnny's fatherhood to Big Johnny is built from time and verbal relation as much as protection. A-Sheng supplies domestic care, grief teaching, and concealment from research capture. Xinya gives belonging before heroic utility.
 
@@ -540,11 +541,15 @@ Wang Yi's absence is structurally concealed by surveillance. He accumulates accu
 
 Luo Tong is more publicly and institutionally present. He knows Luo Li as daughter but underestimates the present bearer of technical competence and heroic ambition. His problem is not secret knowledge without presence; it is obsolete knowledge with procedural authority.
 
+In E13 he names the failure himself. She would like to take his admission as grounds for continued nonintervention. When the same man turns up in Nuonuo's story he can apparently see right through another bad assignment. He can picture the young woman at reception in a technical post more readily than he can picture his daughter in a suit of armour. Nuonuo then defends him to the one person who can tell her how rarely she sees him (W775–784, W1118–1178, [RL6, RL8](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)).
+
+The reversal in E14 is expensive. Following Luo Li's example, Nuonuo has challenged a man with the power to get others to do what he wants. She has helped Luo Li beat him. She can now make a case for the girl to her father on the authority of a field test she questioned on the grounds that the tuning was unfinished. Listen for the one qualification. They **might** still be in danger. She has no such hesitation over whether Luo Li is a real hero (W528–547, W718, W1084–1119, W1227–1246, RL14, 17, 22–25).
+
 Their later revisions also differ.
 
 Wang Yi protects and leaves an interpretable trace, approaching presence without forcing jurisdiction. Spoken accountability remains open.
 
-Luo Tong responds to Nuonuo's testimony, entrusts more scientific responsibility, and dies protecting Nuonuo. His death creates a posthumous inheritance problem rather than a living reconciliation.
+Luo Tong apologizes after Nuonuo's testimony, entrusts more scientific responsibility, and dies protecting Nuonuo. His death creates a posthumous inheritance problem rather than a living reconciliation.
 
 The comparison blocks the generic category “overprotective father.”
 
@@ -584,7 +589,7 @@ Mentors in *To Be Hero X* do not merely teach techniques. They transmit possible
 - Shang Chao helps Yang imagine an E-Soul not reducible to imitation.
 - Xia Qing does not function as a formal mentor, but her recognition gives Yang an agency audit: is this role what *he* wants?
 - Liu Zhen gives Queen political language, Trust/Fear knowledge, and a model of serious public purpose.
-- Queen's televised ambition makes herohood imaginable to Luo Li.
+- Watching Queen on television, Luo Li declares her ambition. Her mother asks for another take (RL2).
 - Xinya offers A-Hu the possibility of becoming a protector rather than a clown.
 - A-Sheng teaches Xiao Qiang how grief may be carried without denial.
 - Yan Mo offers Liang a path from pain-bearer to god.
@@ -660,7 +665,7 @@ They provide:
 - crisis response;
 - access to public recognition.
 
-Those are real goods. Yang cannot become E-Soul through private sincerity alone. Luo Li's technology depends on laboratory infrastructure and alien materials. Qīng's public re-authoring uses DOS resources. A-Hu's rank creates protection and social audibility.
+Those are real goods. Yang cannot become E-Soul through private sincerity alone. Luo Li's technology depends on laboratory infrastructure and material very likely connected to the wreck (RL7, RL26). Qīng's public re-authoring uses DOS resources. A-Hu's rank creates protection and social audibility.
 
 The danger is that opportunity becomes debt.
 
@@ -1085,7 +1090,7 @@ It corrects when:
 
 - Lin's confession returns acts to his own name;
 - Xia Qing's testimony grounds E-Soul in Yang's conduct;
-- Nuonuo's witness changes Luo Tong's interpretation;
+- Nuonuo's testimony draws an apology from Luo Tong,
 - FOCUS exposure constrains covert coercion;
 - A-Hu's visibility makes disappearance more difficult.
 

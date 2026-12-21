@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-revision: AV-2026-12-21D
+revision: AV-2026-12-21E
 ---
 
 # Broadcast Order and Diegetic Chronology Ledger
@@ -936,6 +936,14 @@ See [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/T
 - **CH-E11-08–09 and CH-E12-01–02.** The eighteenth final (W1180.750) and the stranger's victory over Queen in `联合36年排位赛` (E12 W67.500) identify the same event with high confidence. No need to assign that year to every reaction. The dossier gives her age as 23 (W142.167), a separate assertion. Bowa speaks in both accounts of the discovery. The apparent match in delivery has little signal support for an identical take. Keep the shooting inside her retrospect (QR5–6).
 - **CH-E12-03–05.** The story of an earlier disclosure comes out as Queen starts responding. Liu's location answer is missing. At the office she gives Qīng a lead on surviving cabin audio. Keep the identity of the recording heard in E10 open. The performance insert does not locate the earlier listening precisely. The Year 38 comeback is explicit (QR7–8).
 - **CH-E12-06–09.** W693.417 gives Year 38 and eve of the nineteenth, W702.875 `过两天`. Preserve the tension. By W1233.708 Queen is awake and the news concerns **last week's** event. Correct the claim that it is beginning. The link to the nineteenth is strong from sequence, injury and consecutive victory. The bulletin supplies no ordinal of its own. Year 39 begins for us at W1270.250. Do not date the hit on the quay or identify the figure on the road by counting back from her possible birthday (QR8–11).
+
+### Two interrupted conversations · AV-2026-12-21E
+
+For CH-E13-01 and the following two local sequences use [RL1–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md). W denotes WEB seconds.
+
+- E13 W34.875 Year 39, W172.750 Year 28, W225 Year 39 and W228–231 sixteen. Two performances of the child's wish, a likely replay of the second. The street demonstration is inset at the mirror. Leave its exact date open. W464.500 fifteen years from Shindig's ascent, not necessarily his absence. W843–861 commercial break, change in local DB difference 18 s. No confirmed calendar year on the bench phone (RL1–3, 6–7).
+- E13 W1322–1382, E14 W34–84, W182–235. The call plays again from the far end and in a new arrangement around the women. Compare the lobby blast. The relative durations and positions of sound matches rule out transplanting the first edit to the second. No general synchronization by phone counter (RL10–11).
+- E14 sequence 4–10. Project Zero begun last year by report. Retain the inference of approximately Year 38. Pressure to control movement and speech precedes discovery of the leak. Ghostblade appears before Luo Tong's second report. The interior is empty where Shindig lay. No picture of departure. W1368.250–.292 and W1375.167–.208 switch petitions. Withdraw a proven simultaneous assignment. The survey gets approval. Luo Tong declares his intention to depart. Another instruction reaches the masked exchange, no content or location specified. Keep preview outside narrative even where it already appears by W1469 (RL14, 24–28).
 
 Phase 2 therefore preserves two distinct maps:
 

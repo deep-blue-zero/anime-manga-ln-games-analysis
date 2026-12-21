@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-I-S05
 artifact_type: specialist_synthesis
 generation: V2.5
-version: '1.1'
+version: '1.2'
 date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -159,7 +159,7 @@ There's also the example of Aria. Margarete can tell her very sharply to watch t
 
 Margarete puts Kinako and Natsumi out at the back on the ends. Kanon herself at front center, Margarete a row behind her. And the hardest detail to take in this perfectly serious proposal? 夏美先輩も冬毬の隣じゃ力不足. Beside Tomari, Natsumi too is out of her depth. In defense of an impartial standard Margarete has reproduced the arrangement on the post in the Onitsukas' house. Tomari's ability counts against her sister, precisely when the younger girl is becoming willing to work alongside her again. We don't have to imagine a deliberate reference on the part of Margarete, who was out in the hall for Natsumi's story, to feel the force of that comparison (S3E04 L185–187, S3E08 L170, S3E09 L130, S3E09 L209).
 
-Kanon wants a plan in which everyone can shine. Margarete doubts aloud that she should be deciding at all. After a long stretch without score, piano comes in on her memory of singing in the trio. She thought she'd learned how much heart mattered, as much as technique. At the door there are two people with a way forward, already in training clothes. Kinako and Natsumi want coaching. Kanon sends them off with Margarete. At night at another shrine, 穏田神社, it's Margarete supporting Kinako on her back and running the count practically at Chisato's tempo, doing the exercise beside both older girls (S3E09 L130–132, 14:37–18:25).
+It’s after the criticism and before we see the diagram that Kanon asks for a plan in which everyone can shine (S3E09 L130, cues 0271–0280, frame 000695). Later Margarete doubts aloud that she should be deciding at all. After a long stretch without score, piano comes in on her memory of singing in the trio. She thought she'd learned how much heart mattered, as much as technique. At the door there are two people with a way forward, already in training clothes. Kinako and Natsumi want coaching. Kanon sends them off with Margarete. At night at another shrine, 穏田神社, it's Margarete supporting Kinako on her back and running the count practically at Chisato's tempo, doing the exercise beside both older girls (S3E09 L130–132, 14:37–18:25).
 
 We might have expected the definitive answer to the question of how much better Liella! can be with two more people to come from one of these reversals, the difficult pupil turned teacher or her pupils' success. A different question gets an exact answer in the wings. Whose arrival does Margarete want the audience to notice? Margarete thanks the two second-years for teaching *her*. The grammar is scrupulously respectful. Then Tomari reaches with her right hand and takes Margarete's left. The account hears the voice rise and the delivery turn declarative as Margarete names precisely the two people whose effect she wants the audience to feel. 自分と冬毬. Herself and Tomari (S3E09 L132, S3E09 L239, S3E09 L275, S3E09 L296, 19:11–20:04).
 

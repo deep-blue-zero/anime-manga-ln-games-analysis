@@ -11,7 +11,7 @@ status: canonical
 source_boundary: Mandarin-primary audiovisual Season 1 E01-E24; frozen episode readings, frame/contact-sheet evidence, motion/video audits, credits/epilogue audits, and the E24 future-facing credits-coda audit
 visual_status: Full-series formal stabilization complete
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03B preserves verified local audio/performance evidence but does not claim a fresh full-season acoustic audition
-audition_addendum: Original-speed Mandarin WEB excerpts and timing tests in §§2A and 2C–2E
+audition_addendum: Original-speed Mandarin WEB excerpts and timing tests in §§2A and 2C–2F
 legacy_id_policy: Phase-1 VF identifiers are episode-local and may repeat; current full-series findings use unique P2-VF identifiers
 targeted_av_evidence_ledger: TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
 post_t03b_addenda: 5
@@ -19,7 +19,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-21
-revision: AV-2026-12-21D
+revision: AV-2026-12-21E
 ---
 
 # Visual, Audio, Motif, and Form Ledger
@@ -164,6 +164,15 @@ See [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/T
 - **E04 VF-025–032.** An advertisement changes purpose, a sentence changes loudness and apparent distance across four presentations and the screen giving us the name also carries doubts. A white streak survives the loss of the role. The woman who cheers is probably the one who had called for silence (W71.250, W614.708, W764, W1086–1110). The cheer answers an attack already under way. Lin still has to contend with an opponent when power seems to return. Keep the exact finishing blow open. At W1334.208 both poster states can be seen. The number crosses corners. `#04` and the English title persist over black (LL8).
 - **E04 VF-033.** Lin offers the device and still has it at W1455. Cyan trace, visible spray at W1450.708 and a measured rise in the report at W1450.777. The rise need not be the onset. The reverse shows spatter on Lin. A wet impact, rough ringing and a crested figure in an uncertain view. No launch, shooter, bearer or outcome established. Compare the low pulses and shrill break across E01–02 (LL5, LL9).
 - **LL10.** `INERTIA` near the end of E01 and near the start of E02. `KONTINUUM` at the ends of E02 and E03. The Nice theme appears to return as the crowd calls Lin's name. The same delay fits five blocks across the fights. It fails for the tested passage in the car. Song credits can persist over another piece of music.
+
+## 2F. What can a raised hand mean? · AV-2026-12-21E
+
+Use [RL1–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md) for current application of VF-E13 and VF-E14. Mandarin WEB seconds, timed picture samples, native returns and 1× listening. Keep the measurements separate from judgments of intent.
+
+- **VF-E13-01–02, 06.** The count, the rush of hair, faces, wrist, arm and release come in that order. The instrument passes through 11 and 10 on its way to 9. A high sound falls over the last sign. The earlier signs have no such separate accompaniment. E10 W577–579 gives a basis for interpreting shapes here and on Luo's wrist in E08. Over the roofs an alarmingly apt piece of editing makes Nuonuo sound like the men at the gym. At home a mother can call up her daughter's declaration again. A return of sound in both cases, a different cost each time (RL1–2, 5).
+- **03–05, 07.** Keep `兼得` at the mirror and `兼顾` at the bench. The women turn down the request to work for Da Xiong. Withdraw the identification of his prototype as their project. Hair comes free at the gym and again when the helmet comes off. Both times we have to ask how long an earlier impression can last. The news of Shindig's unknown whereabouts supplies a surface in which to see a possible new face. The later laugh comes over guards in the lobby. Compare two likely uses of *Candy Mountain* and the change in whose hand can be taken (RL3–5, 7, 9–10).
+- **VF-E14-01–04, 07.** Treat the repeated call as an edited comparison. The women hear breathing. We have heard threats, complaints and laughter by the time the meeting hears of the attack. A laugh cannot certify assent. Preserve the overlapping edit as hands separate, the interrupted punch, the bass dropping away before the slaps and a gap between an oncoming glove and its possible impact. Compare the returning attacks over a view of the supervisor. Keep phone and visor distinct. The weapon is already marked as equipped. The catch, swing and result leave questions of contact and power open (RL11–23).
+- **05–06.** An alarm recurs under a triumphant declaration by **Nuonuo**. Watch the bead above the glove in relation to the branches on Shindig. The tank gives way to the building in a dissolve. Two requests for help, one answer carried over the second face for a single frame in writing. A beat joins the two answers well before the ending title music is unambiguous (RL24–28).
 
 
 ## 3. Representational regime taxonomy
@@ -391,7 +400,7 @@ Signature poses, expected attacks, slogans, costume silhouettes, and facial expr
 
 ### 6.4 Authored costume is not false self
 
-Luo Li's suit is the clearest correction to costume skepticism. It retains the body and aesthetic others call disqualifying. The faceplate controls the order in which viewers receive evidence, allowing action to become legible before stereotype reasserts itself.
+Luo Li retains what others call disqualifying. Her faceplate lets an action develop before her face can interrupt it. The alley fight shows how soon that order can break down. The design she later thanks Nuonuo for answers a demand she can already articulate at the mirror (RL3–7).
 
 Qīng's later public performance similarly retains green hair, guitar, and music-centered identity even inside professional staging. Institutional use does not automatically erase every authored element.
 
@@ -431,7 +440,7 @@ For Wang Yi, Lucky Cyan's music becomes a way to approach Nuonuo's world despite
 
 ### 7.4 Performance as coercive synchronization
 
-DJ Shindig turns rhythm, imperatives, light, and crowd movement into forced collectivity. The same broad capacity of performance to align people can support shared hope or suppress individual response.
+DJ Shindig can still elicit laughter where his subject is openly refusing. Rhythmic alignment, the words that can turn a grievance into an invitation to destroy and the space in which an alternative answer is audible all matter (RL12–16).
 
 The Qīng/Shindig comparison is therefore useful but bounded:
 
@@ -489,7 +498,7 @@ Enclosure can protect, isolate, observe, discipline, or preserve intimacy. Its m
 
 Portals, doors, water surfaces, shutters, roads, stage entries, and representational thresholds recur around identity change.
 
-Xiao's wormholes begin as Nice-dependent relational architecture and open onto travel and the risk of being stranded. Luo Li's faceplate controls the threshold of recognition. E23's `01` block sits between relational belief and chosen declaration. X moves combat from pavement to wall and subjects from flat to volumetric space. E24 moves from bar to history-space and from causal archive to tournament.
+Xiao's wormholes begin as Nice-dependent relational architecture and open onto travel and the risk of being stranded. Luo Li's faceplate can delay recognition. E23's `01` block sits between relational belief and chosen declaration. X moves combat from pavement to wall and subjects from flat to volumetric space. E24 moves from bar to history-space and from causal archive to tournament.
 
 Thresholds matter because the season rarely treats transformation as a single completed state. Characters cross into roles, leave them, re-enter them, or become trapped when the threshold closes behind them.
 
@@ -552,7 +561,7 @@ Objects repeatedly carry information that public moving images omit. Their signi
 | **Mask** | E-Soul / Yang Cheng | repeatable hero form that can preserve recognition when voluntarily inhabited |
 | **Guitar and songs** | Luo -> Qīng -> public stage -> Wang Yi/Nuonuo | portable relation, labor, testimony, public recoding, and accessibility |
 | **Recorder / recovered sound trace** | Qīng arc | lets the dead or absent return as indexed persons rather than public functions |
-| **Faceplate and suit** | Luo Li | authored control over reading order; action becomes visible before stereotype |
+| **Faceplate and suit** | Luo Li | a choice of when to show a face, subject to interruption and collaboration |
 | **Phones** | Ghostblade family, spectators, news, platforms | available communication, failed communication, surveillance, circulation, and real-time moral framing |
 | **Knives** | butcher shop, Ghostblade, dining table | continuity of embodied technique across labor, violence, and protection; grandeur is stripped away |
 | **Notebook and flowers** | Wang Yi / Nuonuo / Zhang Lan | self-authored ordinary record that supplies provenance where speech failed |
@@ -787,7 +796,7 @@ Rumor begins attaching luck to music. Professional performance carries Qīng's i
 
 ### Rhythm can synchronize coercively
 
-DJ Shindig's dialogue and performance grammar turn commands into chant/song-like imperatives. The source supports a formal continuity between performance and power. Exact vocal processing, beat structure, instrumentation, and mix remain deferred.
+Compare the rise and fall in bass with Shindig's effort to supply a chant on his own and the cracks under and after it (RL13, 20–21). Those observations support a local comparison. Exact vocal processing, stems and any necessary relation between power and the beat remain open.
 
 ### Music can function as accessibility
 

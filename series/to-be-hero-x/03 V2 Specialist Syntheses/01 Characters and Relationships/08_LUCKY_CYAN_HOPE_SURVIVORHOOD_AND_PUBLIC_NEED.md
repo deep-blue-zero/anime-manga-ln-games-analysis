@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 8
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; targeted AV through TBHX-AV-E11-001; later Qīng evidence through E21; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, with targeted Mandarin WEB returns under TBHX-AV-E08-001 CY1–9 including E12 comparisons, and TBHX-AV-E11-002 QR4–12
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; targeted AV through TBHX-AV-E11-001; later Qīng evidence through E21; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, with targeted Mandarin WEB returns under TBHX-AV-E08-001 CY1–9 including E12 comparisons, and TBHX-AV-E11-002 QR4–12, with RL1 for the E08 wrist comparison
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH04
@@ -52,6 +52,7 @@ governing_artifacts:
 - VISUAL_AUDIO_MOTIF_AND_FORM_LEDGER.md
 - TBHX_NAME_LOCALIZATION_CROSSWALK.md
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
+- TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - V1_TO_V2_REVISION_LEDGER.md
 primary_episode_artifacts:
 - TBHX_V2_E08_DEEP_READING.md
@@ -69,7 +70,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-21
-revision: AV-2026-12-21D
+revision: AV-2026-12-21E
 ---
 
 # Lucky Cyan: Hope, Survivorhood, and Public Need
@@ -313,7 +314,7 @@ She does not demand that nobody ever interpret her luck.
 
 She asks for a social category in which error remains compatible with personhood.
 
-Luo imagines a bigger number and a future as a hero. Qīng has heard from the director that she already serves like one. Listen to who asks why it has to be her. Qīng's voice continues over a shot of Luo listening. Then she makes a list of what she would like to do (CY2, E08 W1093–1138). `能` makes room for friends, for wearing what she likes (`能穿想穿的衣服`, W1116.542), for everyday happiness. The dress clause is missing from the reconstructed Chinese. The director has his hand on her head as he objects to the colour of her hair. A moment later he raises a finger. He wants the song again, better this time. As the applause falls away we hear `我想做一个能犯错的普通人` over Luo's face. The last capacity depends in part on a listener. What will he do if something actually goes wrong?
+Luo imagines a bigger number and a future as a hero. The hold on **his** wrist probably reads 18 (E08 W1081.375–1081.792 and W1083.625, [comparison in RL1](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)). Leave the donor's wrist out of that comparison. Qīng has heard from the director that she already serves like one. Listen to who asks why it has to be her. Qīng's voice continues over a shot of Luo listening. Then she makes a list of what she would like to do (CY2, E08 W1093–1138). `能` makes room for friends, for wearing what she likes (`能穿想穿的衣服`, W1116.542), for everyday happiness. The dress clause is missing from the reconstructed Chinese. The director has his hand on her head as he objects to the colour of her hair. A moment later he raises a finger. He wants the song again, better this time. As the applause falls away we hear `我想做一个能犯错的普通人` over Luo's face. The last capacity depends in part on a listener. What will he do if something actually goes wrong?
 
 ### 6.1 Why fallibility matters
 
