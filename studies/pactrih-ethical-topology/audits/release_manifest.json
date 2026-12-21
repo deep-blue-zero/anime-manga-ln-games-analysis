@@ -1,6 +1,6 @@
 {
   "schema": "pactrih/reviewed-successor/v1",
-  "dataset_version": "v22",
+  "dataset_version": "v23",
   "atlas_version": "v4",
   "subject_count": 130,
   "unit_counts": {
@@ -31,8 +31,8 @@
   "historical_import_manifest": "audits/source_manifest.json",
   "generator": "scripts/build_atlas.py",
   "browser_acceptance": "audits/BROWSER_ACCEPTANCE.md",
-  "embedding_sha256": "0ecdcd1ed7a189decbf99cace9521ea12acfc7a82f0bec36d1817b3c08fd6126",
-  "release_date": "2026-12-20",
+  "embedding_sha256": "de6be7a2dc62ee998424986f492f78b87d73d0b64e1c9589d8f956577519a103",
+  "release_date": "2026-12-21",
   "v13_additions": {
     "rows": 17,
     "assessment_date": "2026-12-10",
@@ -47,8 +47,8 @@
       "sha256": "eae67519f4acce5a2ea02180fafb5399b7f60a4ff3abcb86a7c46dc946e1c88b"
     },
     "CHANGELOG.md": {
-      "bytes": 7204,
-      "sha256": "8d283c403115b64883dc14c27f51bcb7e0cc5f697f135c6d039d9543b478c263"
+      "bytes": 7594,
+      "sha256": "5b4f985728b5656aee613d732c1a8b1b1400af02ce7b089b94324a3ce6341836"
     },
     "README.md": {
       "bytes": 8874,
@@ -71,8 +71,8 @@
       "sha256": "f43a497435fe64ed9ba138f6fd53e1224f7d872c349547cd74f2dda3d143d4dd"
     },
     "audits/BROWSER_ACCEPTANCE.md": {
-      "bytes": 4187,
-      "sha256": "f073c3d8a25543974e5ff25dbd429f64b84c730748c2231b3beed9f626369c31"
+      "bytes": 4089,
+      "sha256": "5359609be55d3393af18d4c09bffaed0122c360bbc4140eacca45acc707032c5"
     },
     "audits/CROSS_REVIEW.md": {
       "bytes": 52572,
@@ -99,8 +99,8 @@
       "sha256": "e86c555036830982b3701a2de7e90bdcb09d48d285de9735b6ccd1902eb8c205"
     },
     "audits/projection_metadata.json": {
-      "bytes": 25363,
-      "sha256": "702b1554721d0dba81512fce4c4c1ad829b892f15422cad9e56baceb39c7bdd8"
+      "bytes": 25281,
+      "sha256": "05fc8b2d2b9f99f05766bd65fed9d233734b341406087165c78f656754f59cce"
     },
     "audits/source_manifest.json": {
       "bytes": 3349,
@@ -123,8 +123,8 @@
       "sha256": "3c688b7a985f650125d3269c5da1cd18185970a8681b8c683747594a513f0d40"
     },
     "interactive/atlas.html": {
-      "bytes": 43307,
-      "sha256": "e95c8c7833158f744f0711aa6d576377befcee57f3a263cc8a25f6b48dc5e805"
+      "bytes": 43949,
+      "sha256": "d0eafadd6f2309049f4e6e4ad375a1fdefa9d807b52775ec411d4943877b6f58"
     },
     "methodology/README.md": {
       "bytes": 828,
@@ -172,11 +172,11 @@
     },
     "scripts/validate_scores.py": {
       "bytes": 14941,
-      "sha256": "35d269af51e5a9e30f8a7d13555222da72e1ba7710973569514be700c995dcad"
+      "sha256": "e5a8761e9c9b26a4df5ad55f651003846d75b5c3af6e8e919c66827bcabc3f32"
     },
     "data/inherited_successors.json": {
-      "bytes": 2302,
-      "sha256": "a10d9f74f0769b9410cc30aabe8c56ab342f6e22b8455a64493c450cb7241ea5"
+      "bytes": 2929,
+      "sha256": "3e8211b96c9fdcdf0088a4718abdbf80c7793b1b6ce10a7035aceca53f280ae8"
     }
   }
 }
