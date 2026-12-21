@@ -2,16 +2,16 @@
 title: "Wandering Witch — Reading Boundary and Synthesis Register"
 artifact_id: WW_BOUNDARY_REGISTER
 artifact_type: reading_boundary_synthesis_register
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Transaction, gate, dependency, role-gap and handoff records; literary findings live in the readings and other registers"
-source_boundary: "Run WW-RUN-20261211-A active over Japanese main volumes 01–25; WW-TX-0001 closed at the end of WW-MAIN-V01; main volumes 02–25 unopened; 2014 Upper and Lower editions unadmitted"
+source_boundary: "Run WW-RUN-20261211-A active over Japanese main volumes 01–25; WW-TX-0001 closed at the end of WW-MAIN-V01; WW-TX-0002 closed at the end of WW-MAIN-V02; main volumes 03–25 unopened; 2014 Upper and Lower editions unadmitted"
 created: 2026-11-07
-last_updated: 2026-12-13
+last_updated: 2026-12-21
 ---
 
 # Reading boundary and synthesis register
@@ -262,6 +262,7 @@ The table above is the initialized state and is kept as written. Dependency stat
 | Transaction | Unit and witness | State | Entry frontier | Exit frontier | Dossier |
 |---|---|---|---|---|---|
 | WW-TX-0001 | `WW-MAIN-V01`, `WW-WV-0001` | CLOSED | No narrative admitted in any lane; no prior claims, forecasts or frozen expectations. Displays made before admission are listed in the source register under "Exposure before admission". Each participant declared the kind and extent of its outside familiarity under method section 11; the declarations are in section 2 of the record | End of WW-MAIN-V01 (s035): 36 of 36 spine members read, 26 of 26 images opened; questions and forecasts frozen (2026-12-13); no later volume opened | [transaction record](transactions/WW-TX-0001/WW_TX_0001_TRANSACTION_RECORD.md) |
+| WW-TX-0002 | `WW-MAIN-V02`, `WW-WV-0002` | CLOSED | End of WW-MAIN-V01 (s035) as closed by WW-TX-0001: the V01 reading, annex and cumulative rows, and the V01 forecasts WW-F-0301 to 0320. V02 not read before admission. Each participant declared its outside familiarity under method section 11; one specialist (S-RECUR) declared that it may have met later volumes; the declarations and the deviations are in sections 2 and 10 of the record | End of WW-MAIN-V02 (s038): 39 of 39 spine members read, 30 of 30 images opened; questions and forecasts WW-F-0601 to 0613 frozen (2026-12-21); no later volume opened | [transaction record](transactions/WW-TX-0002/WW_TX_0002_TRANSACTION_RECORD.md) |
 
 ## History
 
@@ -273,3 +274,5 @@ Append operation results with their actual input boundary. Preserve earlier hold
 | WW-BH-002 | 2026-12-11 | Recorded gate decisions WW-GR-0001 (W0, with the independent review's thirty-seven findings and their dispositions) and WW-GR-0002 (W1), gate and dependency states after source verification, two closeout amendments, and WW-TX-0001 as NOT_OPENED | Run WW-RUN-20261211-A active; lock OPEN; no transaction opened; no unit closed |
 | WW-BH-003 | 2026-12-13 | Closed WW-TX-0001 over WW-MAIN-V01: reading, register annex, transaction record and cumulative rows written | Exit frontier s035; 2,061 independent findings and 76 review findings disposed; eighteen debts listed with owners in section 10 of the record; no role gap row added; validation outcome is entered in the record by the coordinator |
 | WW-BH-004 | 2026-12-13 | Coordinator closeout of WW-TX-0001: recorded WW-GR-0003 (interruption, resumption and model change), filled the record's observed values and validation result, set verified quotation states in the V01 annex, preserved ten contribution files | High-water mark WW-MAIN-V01; next permitted operation WW-MAIN-V02; run active; no scope change |
+| WW-BH-005 | 2026-12-21 | Closed WW-TX-0002 over WW-MAIN-V02 by the principal: reading, register annex, transaction record with section 5 in part files, preserved contributions and cumulative rows written; the transaction row was absent from the table and was appended with its closed values | Exit frontier s038; 20 review findings and 3 addendum items disposed (19 ACCEPTED and 1 QUALIFIED among the findings; the addendum items ACCEPTED); 26 identity dispositions (17 CONFIRM, 9 KEEP_POSSIBLE); WW-R-0601 to 0613; debts listed with owners in section 10 of the record; no role gap row added; model and validation cells left for the coordinator |
+| WW-BH-006 | 2026-12-21 | Coordinator closeout of WW-TX-0002: filled the record's model cells and validation result, set verified quotation states in the V02 annex, recorded the checker's new blank-line report | High-water mark WW-MAIN-V02; next candidate WW-MAIN-V03 after the method and architecture review that the procedure schedules after V02; run active; no scope change |

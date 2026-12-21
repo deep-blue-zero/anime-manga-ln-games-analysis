@@ -2,7 +2,7 @@
 title: "Wandering Witch — Project Changelog"
 artifact_id: WW_PROJECT_CHANGELOG
 artifact_type: project_changelog
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +11,7 @@ authority_generation: WW-INITIAL
 authority_scope: "Dated history moved verbatim from the current entrypoint, and dated records of foundation changes; no literary findings"
 source_boundary: "Administrative history only"
 created: 2026-12-11
-last_updated: 2026-12-13
+last_updated: 2026-12-21
 do_not_use_as_literary_evidence: true
 ---
 
@@ -146,3 +146,15 @@ The following entrypoint paragraphs stood at version 1.2. They are preserved ver
 > **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **NONE**. The next permitted operation is **WW-MAIN-V01**. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).
 
 > No volume reading has been committed yet. There are no character studies, specialist studies, synthetic reconstructions or prior analytical generations. A later topical search must return through this authority route before using any derived output.
+
+## 2026-12-21 — WW-MAIN-V02 committed
+
+- `WW-TX-0002` closed. The second volume reading (main file and local-unit part), its register annex, the transaction record (section 5 in two part files) and nine preserved contributions were added, and the five registers were extended. The high-water mark moved to `WW-MAIN-V02`; the next candidate is `WW-MAIN-V03`, after the method and architecture review scheduled after this volume.
+- Every role was held by one context on Claude Opus 5.5 (high) for the whole volume. Edges the reviewer confirmed became `SAME_REFERENT_CONFIRMED` or `SAME_EVENT_RETOLD`, recorded in `WW-R-0601` to `WW-R-0613`; the other proposed identities stay possible.
+- Method and architecture are unchanged.
+
+The following entrypoint paragraphs stood at version 1.3. They are preserved verbatim; they are not current state.
+
+> **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **WW-MAIN-V01**. The next permitted operation is **WW-MAIN-V02**. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).
+
+> Committed volume readings: `WW-MAIN-V01` ([reading](readings/WW_MAIN_V01_READING.md), [its local-unit readings](readings/WW_MAIN_V01_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V01_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0001/WW_TX_0001_TRANSACTION_RECORD.md)). There are no character studies, specialist studies, synthetic reconstructions or prior analytical generations. A later topical search must return through this authority route before using any derived output.
