@@ -8,10 +8,10 @@ generation: V2
 phase: 2
 tranche: 03A
 status: canonical
-source_boundary: Mandarin hardsub reconstruction and visible Chinese text through E24; aligned Japanese captions as secondary witness; official multilingual naming sources used only for crosswalk reconciliation; E01 and E10 post-freeze native hardsub samples under TBHX-AV-E01-001 and TBHX-AV-E08-001
+source_boundary: Mandarin hardsub reconstruction and visible Chinese text through E24; aligned Japanese captions as secondary witness; official multilingual naming sources used only for crosswalk reconciliation; targeted WEB listening and native caption checks in §14, including E01 and E10 under TBHX-AV-E01-001 and TBHX-AV-E08-001
 primary_language: Mandarin Chinese
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03A stabilizes lexical/register evidence but does not claim a fresh full-season acoustic audition
-targeted_revision: AV-2026-12-21B extends AV-2026-12-21A, Mandarin WEB listening and native text checks per §14
+targeted_revision: AV-2026-12-21C extends AV-2026-12-21A and B, Mandarin WEB listening and native text checks
 crosswalk_file: TBHX_NAME_LOCALIZATION_CROSSWALK.md
 naming_policy_revision: 2026-08-16_phase2_t03a_first_systematic_audit
 supersedes: []
@@ -59,7 +59,7 @@ The most important repeated structure uses `是 / 就是 / 不是 / 谁`:
 - `你是谁不重要` — **who you are is not important**;
 - `现在的我就是奈斯` — **the present me is Nice**;
 - `你并不是奈斯` — **you are not Nice**;
-- `我其实不是奈斯` / `我并不是奈斯` — **I am actually not Nice**;
+- `我其实不是奈斯` / `我并不是奈斯` — **I’m actually not Nice / I’m not Nice**.
 - `我叫林凌 / 是一个普通人` — **my name is Lin Ling / I am an ordinary person**;
 - `我是奈斯` — **I am Nice**;
 - `我是谁` — **who am I?**
@@ -282,7 +282,7 @@ Zero’s vocabulary moves toward godhood, totality, sovereignty, history, and fa
 
 ## 11. Naming and localization policy after the first full audit
 
-Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.3.
+Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.4.
 
 Use one form per semantic responsibility rather than one form per character regardless of context:
 
@@ -318,7 +318,7 @@ A publication-grade Chinese quotation requires:
 - proper-noun check against visible text or crosswalk;
 - explanation of any material Japanese divergence.
 
-The alignment-exception records below remain historical evidence. The current E01 correction below supersedes ALE-001’s mismatch diagnosis; the other exceptions retain their stated limits. Plausible OCR is not automatically quotation-grade.
+Use §14 for the current E01 readings of ALE-001–003. Retain the alignment exceptions below as historical evidence.
 
 ## 13. What T03A resolves
 
@@ -389,6 +389,16 @@ Apply these corrections to the preserved entries below and to the October limits
 - **E09 CL-062, 065–066.** Correct the pronoun for Ken. Her card at W1057.625 prints `肯`. E09 W1078.958–1082.5 gives `但我有个条件 / 能不能帮我找个人` in Mandarin, sound and picture. The Japanese question confirms it. Ken agrees. The person sought is unnamed, probably Luo. `联合36年` dates the succeeding tower and radio (W1088). `不久之后` puts the first concert ahead. Restore the last `运` in the earlier hearing rumor (W921.625). Treat `虽然他已经不在了` (W1257.500) as compatible with mourning. At the gate it is Qīng who reports `洛不在了` as something she has been told and says `我不相信他已经死了` (E10 W325.667–333).
 - **CL-E10-01–07.** Ken delivers the contrast with a self-reliant woman (W93–108) and warns against going (W725–732). Keep Qīng's proposed benefit as one possibility before interruption (W309–325). Micky asks about `事实` (W617.750). Qīng protests distortion of `本意`. Read `是属于我的真相 / 必须由我自己去拿回来` at W733.375–737. Withdraw initial `这`. Micky permits it and sees their best chance of a comeback (W742.875). In the later exchange he answers Liu Zhen with the distinction between existing Fear and `契机` (W846.875–850).
 - **CL-E10-09–10.** The Commission's `恐惧` is audible too. Japanese 341 gives `恐怖粒子`. The family sang to its child. The cabin performance opens low, most likely Luo's father. Leave the rest of the division open. The question about familiarity is from the earlier room. A lone teasing turn by Luo and Qīng's `讨厌` restore their ease only in part (W1391–1396). In the report read `祝福` in the voice and yellow line, `希望` also on other surfaces. Use `带` in Queen's `带我走出了阴霾` (E10 W676.750, E12 W471.667).
+
+### E01–04 · AV-2026-12-21C
+
+Use [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) with Document 17 §§4–5, 19–20, 23–25 and 38–40. W counts seconds from WEB start. This extends the October erratum where indicated.
+
+- **CL-002, 004–005, 010 and ALE-001.** Restore the passive `我怎么就被自杀了` (E01 W424.792–426.500). Japanese 119 loses the passive. LL2 gives ten native displays in the cue 117 region and six around 134, including the turn back to Lin. Separate men commenting on the voice from the manager warning about Trust. Exact male speakers uncertain. The car equation is at W1271.167.
+- **ALE-002/003.** `潇月卿成了我生活中不可缺少的一部分` belongs to Lin before the laptop encouragement (W812–823). Repair cue 319 to `你看看你有什么可以被大家瞩目的地方` (W1150.500). Also recover `我真的能行吗` and `没有可能` before it, `认清现实` after the repeated `普通人` (LL4). Keep public address distinct from the name at W1172.708.
+- **CL-011, 018–021.** Breakfast denial, name at home, the work behind the ads and the proposal belong to distinct turns. A month and later a week intervene (E02 W552.917 and W663.708). The fist confirms what Wreck says conversation has already told him. Restore `他的拳` (W1028.458). The question of direction first gets a television answer. Keep the recruiter's `敬畏` (W1369.083) beside Fear. Apply NM-005–006 to the Qishi change.
+- **CL-014, 030–032.** In E03 keep `强迫症` in its conversational setting (W1272–1281). Restore `还给我` in Wolf Girl’s demand at W1022.417. Firm Man tells Lin `做自己就好` at W1316.125. In E04 W700.667 the extra `你` matters. The E02 statement of uncertainty and refusal belongs to Xiao again in E03 and E04. Use the signal comparisons in LL8.
+- **E04 table and cautions.** Read `我并不是奈斯` at W599.375. Keep `最新` in the caption at W544.917 against possible `最先` in speech. Restore `为了潇月卿` at W868.500 (cue 168), `使王八拳的小丑` at W988.250 (193) and `憎恨` at W1312.125 (252). At W991.125 retain written `为` and likely spoken `给`. The pitch `人人也皆可为英雄` loses `也` when Lin answers (W529.667, W995.833). For Wàngzǎi, Qishi and the FOMO handle see crosswalk v2.4.
 
 ## 15. Prospective episode ledger — preserved
 

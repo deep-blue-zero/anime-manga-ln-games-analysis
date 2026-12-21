@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-revision: AV-2026-12-21B
+revision: AV-2026-12-21C
 ---
 
 # Character, Relationship, and Recognition Ledger
@@ -1087,6 +1087,15 @@ Use [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TB
 - **CRR-E10-01/02/04.** The director tries to finish Qīng's sentence for her. She disputes Luo's death. Luo is inside. The following accusation most likely returns to the earlier approach by the radio (W325–387). Do not let the director decide how much each knew. In the hall Qīng says she sought clues. A family practice of singing and the farewell make the couple's connection to Luo clear. The old room returns. The recognition question is old too. We hear a fresh exchange after the stand falls, when Luo teases and she replies `讨厌` (W1334–1396). Their trust in one another here leaves permanent recovery open.
 - **CRR-E10-03/05/06 and E12 CRR-053.** Queen’s reply reads `带我走出了阴霾` (E10 W676.750 and E12 W471.667). She identifies a route to surviving sound. In E12 she asks Liu Zhen about the copy he obtained (W430–434). He is her likely source for its location. No answer is heard before the cut. She names the custodian at W563–568. Ken warns Qīng against the trip. Micky permits it. Qīng has already volunteered.
 
+### AV-2026-12-21C · Who can answer?
+
+See [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) and 06 §§8–10, 16 §§20–21 and 26. W counts Mandarin WEB seconds.
+
+- **E01–02 Lin and Xiao.** Separate the general encouragement on his laptop and the personal name over her image in the fight (LL4). At home she both prefers his name and uses it. `晚安 林凌` and the much later `晚安 潇月卿` come over views of Lin alone (E02 W528.125 and W549.875). Neither the earlier address in the fight nor his goodnight proves what she knew or heard.
+- **E02 Wreck.** Wreck cites conversation first. The fist confirms a difference after he hears that Nice took his own life (W882–887, W917–921, W1026–1032). Xiao offers herself as target and later strikes first in their joint counterattack. Her specific thanks concern how Lin has kept her company. The public gets the tears, without demonstrated access to those words (W1090–1160).
+- **CRR-016–021.** The girl braces the firefighter at the thigh. He says she gave him courage. In the present she reaches out again. Lin joins him under the load. Hearing Lin's denial later does not establish knowledge of how Nice was replaced (E03 W923–944, W1044–1096, W1290–1320). E04 W700.667 adds `你` to the E03 advice.
+- **E04 Lin, Xiao and the public.** In the lift we hear Xiao on what she refuses. In the fight Lin names Xiao as his reason. A viewer needs help with his name and cheers him. Withdraw a reply by Xiao. The apparent listener to his answer about direction proves a dummy. At the beach the actual Xiao answers a question about her holiday. The transmitter is offered and remains with him after the attack (W1455). Revise the claim that he restores her means of travel here.
+
 ## P2-RR-01 — recognition is not the same as accurate identification
 
 A person may know someone's legal name and still fail to recognize them as a person.
@@ -1291,7 +1300,7 @@ Another person becomes a witness.
 | Witness | Subject | Testimony function |
 |---|---|---|
 | Xiao Yueqing | Lin | distinguishes Lin from Original Nice and restores the real name privately |
-| Wreck | Original Nice / Lin | embodied familiarity exposes discontinuity |
+| Wreck | Original Nice / Lin | reports a difference in conversation, then appeals to the fist in confirmation |
 | Wolf Girl | Firm Man | preserves vulnerability and reciprocal origin against monument myth |
 | Xia Qing | Yang Cheng | grounds E-Soul conduct in Yang before fame |
 | Luo | Qing | preserves ordinary fallibility and shared origin |
@@ -1433,7 +1442,7 @@ Each exposes a different relation to authorship, rules, institutional legitimacy
 
 ### Nice / Wreck
 
-The nemesis script conceals friendship and supporting labor; Wreck's embodied familiarity later challenges substitution.
+The nemesis script conceals friendship and supporting labor. Wreck tests continuity against both words and blows (LL6).
 
 ### X / Commission
 
@@ -1476,7 +1485,7 @@ This is one of the strongest counter-models to both hero worship and institution
 
 | Relationship | Full-series state | Recognition achievement | Remaining limit |
 |---|---|---|---|
-| Lin ↔ Xiao Yueqing | private recognition, role disentanglement, unresolved later continuity | Lin's real name/person remains legible beneath Nice; Xiao's desire redirects public expectation | E24 reports Xiao dead; cause/private verification and relationship endpoint remain open |
+| Lin ↔ Xiao Yueqing | private recognition, role disentanglement, unresolved later continuity | Lin's real name/person remains legible beneath Nice; Lin asks for travel on her terms. The later device offer is interrupted | E24 reports Xiao dead; cause/private verification and relationship endpoint remain open |
 | Lin ↔ Juān jiě | coercive installation → partial mutual dependence → public boundary | Lin gains capacity to refuse and disclose | managerial accountability and long-term contract relation unresolved |
 | Lin ↔ Original Nice | successor and absent predecessor | Lin reattributes acts and refuses total identity equivalence | no consent at transfer. Fissured entrant’s personal continuity open |
 | Yang ↔ Xia Qing | childhood memory → recognition witness → agency audit | Xia grounds E-Soul in Yang's prior conduct | future romantic/partnership state unresolved |

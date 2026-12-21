@@ -6,10 +6,10 @@ scope: Lin Ling, Original Nice, Nice as role/brand/office, and Xiao Yueqing/Moon
 generation: V2
 phase: 3
 status: canonical
-revision: '1.2'
-revision_reason: 'AV-2026-12-21A separates the E24 news subjects, narrows Lin’s status and updates the visual evidence for the Nice entrant.'
-revision_supersedes_sha256: 9154207410dcddec460f6a8c832f1625a1a45486c53736d5569bb290d650097e
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; completed E20 and E22-E24 audiovisual/motion audits; E24 visual microsequence ledger; native E24-C10, C11 with SUB-08 and E24 opening audio and picture
+revision: '1.3'
+revision_reason: 'AV-2026-12-21C restores the different speakers, the order of recognition and the limits of the island offer in E01–04.'
+revision_supersedes_sha256: ff86c40f4bcd42fbe9675fc18eeed2fcbb990f9aaced164148557618881f5f16
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; completed E20 and E22-E24 audiovisual/motion audits; E24 visual microsequence ledger; native E24-C10, C11 with SUB-08 and E24 opening audio and picture, targeted E01–04 Mandarin WEB returns LL1–11
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH01
@@ -68,6 +68,7 @@ supporting_evidence_artifacts:
 - TBHX_V2_E24_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md
+- TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md
 e24_return_evidence_status: Separate Lin Ling and Nice presentations and visible fissures are frame-secure. Roster claims require E24-D02. Mechanism and personal continuity are unresolved.
 supersedes: []
 superseded_by: []
@@ -102,7 +103,9 @@ The source spine is deliberately narrow. E01-E04 govern Lin's replacement, Moon'
 
 **Revision 1.2.** The [E24 audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6 supplies the Mandarin news check (W in seconds from WEB start). C10 confirms the visible fissures of the earlier supplemental observation in the tournament itself. C11 and [SUB-08](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md) preserve a report of Nice replacing tenth-ranked E-Soul to qualify and of Treeman arranging the two entries. Use VM-E24-13 and C10 for the separate presentations, the post for the public explanation and neither for the return of a specific consciousness. The post’s own conjecture about Fear deserves its conditional.
 
-Current wording and confidence route through Part I of `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md`. Detailed claims about identity, recognition, public narrative, institutions, Mandarin wording, and form route to their respective Phase-2 topical ledgers. Exact episode-local interpretation remains subordinate to the frozen deep readings, and motion-dependent E22-E23 claims route to their completed video audits.
+**Revision 1.3.** Read the opening arc with [the Mandarin WEB review, LL1–11](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md). W counts seconds from file start. The distinction between a sentence and its speaker changes who gets to decide what a life after Nice might be. The distinction between an offer and its completion changes what we can say about Xiao's exit. See especially §§8–10 and 26.
+
+Current wording and confidence route through Part I of `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md`. Detailed claims about identity, recognition, public narrative, institutions, Mandarin wording, and form route to their respective Phase-2 topical ledgers. The frozen readings preserve each episode’s first horizon. Use the cited amendments for corrected particulars, and motion-dependent E22-E23 claims route to their completed video audits.
 
 The document does not claim a new full-season acoustic audition. Vocal-performance, music, mix, and silence claims remain bounded to what the cited episode/audit sources already establish.
 
@@ -143,7 +146,7 @@ The later arc does not simply reveal that “Lin was always the real hero.” In
 → `public separation of Lin Ling from Nice`
 → `apparent posthumous coexistence of Lin Ling and the prior Nice figure`.
 
-The moral high point occurs before the last step. In E04, Lin rejects Nice while doing so costs him status, body, power, and protection. He publicly names himself as an ordinary person, admits his enjoyment and complicity, and acts without knowing that the public will accept him. Only afterward does Trust return around Lin Ling rather than rewriting him into Original Nice's morphology.
+The moral high point occurs before the last step. In E04, Lin risks his standing, appearance, power and protection. He publicly names himself as an ordinary person, admits his enjoyment and complicity, and acts without knowing how the public will answer. Only later do we hear the crowd take up his name and Juān jiě report Trust back at its former level. He still looks recognizably like Lin (LL8).
 
 E24 then supplies **two** complications that prevent a clean emancipation ending. First, the opening gives Treeman a stake in Lin’s restored name. News of their cooperation can brighten the company’s image precisely because the man whose life the company appropriated has become independently credible.
 
@@ -175,7 +178,7 @@ Xiao Yueqing/Moon is indispensable to this contrast because she prevents Lin's a
 - the person publicly assigned as Nice's partner;
 - the worker whose intimacy is contractualized as content;
 - the bearer of a power made less free by fan expectations of inseparability;
-- the first person to detect that Lin is not Original Nice;
+- the first partner we hear tell Lin plainly that he is a different person,
 - the person who asks his real name and uses it;
 - a source of genuine inspiration and later genuine attachment;
 - and a person whose departure must remain valid even after affection becomes real.
@@ -345,7 +348,7 @@ Moon's public partnership supplies romance, domestic continuity, and emotional l
 
 The role therefore distributes identity labor outward.
 
-Wreck is the clearest early example. He was once Original Nice's friend and fellow hero aspirant. He accepted the “nemesis” role to support Nice's rise and treated that sacrifice as a displaced form of his own hero dream. When Nice later withdrew, Wreck lost not only a friendship but the derivative life project organized around it.
+Wreck is the clearest early example. He was once Original Nice's friend and fellow hero aspirant. He accepted the “nemesis” role to support Nice's rise and treated that sacrifice as a displaced form of his own hero dream. In his account, when Nice stopped answering, the friendship and the life he had built around it were both in jeopardy (E02 W680–742, W1026–1086, LL6).
 
 Moon's capture is more intimate and more extensive. Her mobility power is rewritten so that her public inseparability becomes literal spatial constraint. The office determines where she can go.
 
@@ -631,6 +634,8 @@ This pattern continues through his moral development. Lin's heroism does not eme
 
 Lin does not volunteer to inherit Nice. He is abducted after witnessing Original Nice's death, told that his identity is unimportant, styled and trained, and placed into public exposure before he has a meaningful exit.
 
+It takes very little to remove his claim to his old life. A week on, the FOCUS story of a fatal accident, the jump headline and his manager's story of pressure from a boss need agree only on the outcome. Lin sees his own face. `我怎么就被自杀了` makes even taking his own life something done to him. Juān jiě's figure of one view serves her argument that nobody cares. It cannot give us an independent readership count. The men have to hold his arms out. Across white cloth the same posture can greet an audience (E01 W412–445, LL1–2).
+
 Original Nice likewise cannot consent to the transfer after death.
 
 The first succession is therefore nonconsensual in both directions:
@@ -650,7 +655,9 @@ E01's final formula deserves to remain genuinely double-coded.
 
 **Capture reading:** the institution succeeds when the person whose life was declared irrelevant learns to express value through the office that replaced him.
 
-Both are true enough to remain active. The sentence's `现在的我`—the present me—suggests temporal self-interpretation rather than an eternal essence. Yet the emphatic `就是` equates him with the role at precisely the moment he moves into Nice's residence, rank hierarchy, and domestic arrangement.
+Both readings have a claim on him. The `现在的我` of the sentence gives him a present self. The emphatic `就是` equates that self with the role even before he reaches Nice's residence.
+
+The line comes in the car, with a pause after he concedes his manager is right. A dark-haired face in apparent reflection survives the equation (E01 W1266–1275, LL4). The role has given him standing to do something he wanted as a worker. It has so far given that worker very little standing to speak.
 
 The episode ends with more agency and deeper captivity.
 
@@ -658,7 +665,7 @@ The episode ends with more agency and deeper captivity.
 
 Lin's first major victory is real. He recovers the conviction that an unknown person can protect someone worth protecting and acts against a Fear-amplified threat. The fact that Juān jiě and Treeman benefit does not make his action fake.
 
-At the same time, success raises Trust, stabilizes substitution, and materially transforms him further into Nice. Heroism and institutional capture coexist.
+Success can shore up a substitution that took styling, training and a cheering public to establish. We saw the pale hair, the pose and the first responses of the wrist well before this victory (LL2). Heroism and institutional capture coexist.
 
 This is a recurring rule for the series:
 
@@ -672,41 +679,43 @@ Public Trust can reproduce a body and role. It cannot automatically reproduce re
 
 ### 8.1 Moon: intimate counter-recognition
 
-Moon immediately says:
+At breakfast Moon calls time on the performance (E02 W270–272, LL5).
 
 > `我们都别演了 / 你并不是奈斯`
 >
 > **Let us stop acting. You are not Nice.**
 
-Her recognition is grounded in proximity and relationship rather than public evidence. She does not need God Eye's data to know that the person is different.
+She has been close enough to the first Nice to have grounds for comparison. How she knows remains open. She recognizes the difference before Qishi traces it on his screens (LL3, LL5).
 
-More important, she does not stop at negation. She asks Lin's real name, says it sounds better than Nice, and addresses him as `林凌` before sleep. The name creates a private channel in which he can be known without serving the brand.
+More important, she asks his real name, prefers its sound and uses it across the gap between their rooms. The aperture that could bring the couple together can close. She can still address him (E02 W464–552, LL6). In E01 the name was already audible over her image in the fight (W1172.708). The earlier words on his laptop addressed dreamers at large. The fight makes them personal. It leaves her actual knowledge of his name in the venue uncertain (LL4).
 
 This is not magical restoration. Moon's recognition cannot return his body, dissolve the contract, or publicly repair attribution. It supplies relational evidence that a person remains available beneath the office.
 
 ### 8.2 Wreck: embodied relational memory
 
-Wreck recognizes the wrong person through combat familiarity. The body may look like Nice, but the history of movement, response, and relationship does not match.
+Wreck says the conversation has already told him this is not the Nice he knows (E02 W882–887). They have already traded blows. Lin then tells him of the suicide. Only after more fighting do we hear `果然` and the claim to know the other man's fist best (W1026–1032, LL6). The punch gives a friend confirmation. It cannot establish when suspicion first turned to certainty.
 
 His testimony is especially important because his own identity has been organized around Nice. He was assigned the nemesis role to strengthen the hero and invested his displaced hero dream in that supporting function. The replacement therefore inherits an operational obligation without inheriting the friendship that made the obligation meaningful.
 
 Lin accepts responsibility for confronting Wreck because the office has made the unresolved harm his problem. This is ethically significant but should not be confused with identity equivalence. One can inherit obligations created by an office without becoming the person who created them.
 
+Xiao gets in first, insisting on being the target. That could help the staging and endanger her at once. Later she reminds Lin that he still has her, and goes on the attack. He can put himself between her and Wreck. He cannot claim the whole task of keeping the two of them safe (LL6 W680–763, W900–1009).
+
 ### 8.3 Firm Man: recognition without forensic certainty
 
-After experiencing his own image liberation, Firm Man tells Lin:
+Firm Man offers him a way to live with the uncertainty (E03 W1316.125, LL7).
 
 > `不管是谁 / 做自己就好`
 >
 > **Whoever you are, be yourself.**
 
-The scene does not prove Firm Man understands the literal substitution scheme. Its force is practical rather than forensic. He accepts that a person may not be exhausted by the public hero identity and gives Lin permission to stop treating role continuity as the only meaningful future.
+The firefighter who credits a little girl with keeping him upright can now joke about bending. As a child she braced his thigh while he held the beam. In the present he goes down on one knee and she runs to him. The freedom to lie down is still something he looks forward to. When he takes Lin's denial seriously in the lift he knows something about living inside other people's demands (E03 W923–944, W1044–1096, W1200–1320, LL7). How much he understands of this particular substitution remains open.
 
-That recognition becomes causally important in E04 when Lin accepts becoming ordinary again.
+E04 recalls the advice as Lin weighs becoming ordinary again. Now `做你自己就好` gives the addressee an extra syllable of his own (`你`, W700.667, LL8).
 
 ### 8.4 God Eye: exposure without recognition
 
-God Eye detects discontinuity through data and publicizes the constructed Nice. His facts matter. Treeman's substitution is real; image cleanup includes memory destruction; the public has reason to know.
+God Eye detects a discontinuity and publicizes the constructed Nice. The heartbeat question, juxtaposed reports and `原来是你` give us a moment of recognition (E02 W1295–1313, LL3). Treeman's substitution is real. The public has reason to know. Even the proposed cleanup would take knowledge of Lin away from God Eye and Xiao (E04 W314–375, LL8). Successful erasure of either remains unproved.
 
 Yet God Eye treats contradiction as disqualification. A flawed, complicit, ordinary person cannot count as a hero within his perfectionist epistemology. He sees the fraud but not the person trying to answer it.
 
@@ -721,7 +730,7 @@ God Eye supplies truth as attack. Lin later supplies confession as answer.
 
 The public first recognizes Nice, then Lin-as-Nice, then Lin Ling. It misattributes, mythologizes, withdraws, and corrects.
 
-Mass recognition is not omniscient. It is also not incapable of epistemic repair. In E04, viewers reattribute prior acts from the brand to the disclosed person and begin cheering `林凌`.
+The woman with two green buns who called through a loudhailer for Nice to stay silent seems to be the very one turning to her friends with a conditional question (W71–74, W614.708, W764, W905.667). Someone has already scoffed at the idea that Lin has anything to do with Xiao. The woman asks who cried at the wedding if Nice was already dead. Taunts about playing hero without power follow. The woman with the tablet needs help with his name before she can cry `加油啊林凌`. Only after the fight do we get the much firmer `的确是他` from the trio (E04 W899–937, W1058–1112, W1263, LL8). They have learned who wept. They can still be wrong about what he knew of the staging.
 
 The public remains volatile and marketable. Its correction can immediately become a new archetype—ordinary hero, commoner, another valuable image. Still, the ability to correct attribution matters. Social authorship becomes less coercive when it follows a self-disclosed person rather than erasing one.
 
@@ -773,6 +782,8 @@ Her relation with Lin develops differently. He knows her first through public wo
 
 Genuine attachment grows inside imposed proximity. Moon says the days with Lin were happier than the preceding years. Lin asks whether they might continue some version of the relation voluntarily.
 
+Their respective contributions to the ads make it possible to thank each other. The edit turns the next `所以` into a reason for a proposal, with a week lost between cushion and bouquet (E02 W612–676, LL4). Later the wedding lets her thank him for having listened, in a voice close to us even as they recede. The outside spectators have a man carrying a bloodied woman. We have also heard her brisk correction about the prop blood bag. His distress has started before that correction. His knowledge of a plan leaves the extent of the surprise open (W1090–1160, LL6).
+
 The episode refuses to use that affection as retroactive justification for confinement, forced engagement content, or Juān jiě's belief that chemistry can be manufactured by locking people together.
 
 > **Real feeling can emerge under coercive conditions without making the coercion morally necessary or acceptable.**
@@ -791,17 +802,17 @@ Her strongest autonomy statement is:
 
 She does not owe the story a complete replacement destiny before refusal becomes legitimate. Negative freedom is sufficient to invalidate a role.
 
-Lin then uses a false public death narrative to solicit collective wishes that Moon be able to travel wherever she wants. The same social mechanism that constrained her is redirected toward a desire she owns. Her power becomes open movement again.
+By the time of that conversation Lin has already used the false story of her death to ask people to wish her free to travel. She can show him a different destination through the opening. The interview, his explanation and her demonstration support a change in where she can go (E02 W1188–1239, LL6). The island will test the difference between having that power and having the means at hand to use it.
 
 This is morally mixed. The strategy uses deception and public emotion. It also restores a material capacity for exit. The ethical difference lies less in factual purity than in whether narrative power follows or suppresses the affected person's direction.
 
-### 9.5 The island epilogue: returning mobility rather than claiming reward
+### 9.5 The island epilogue and an unfinished offer
 
-E04 ends in a warm, ordinary relational space after the city-scale confession. Moon narrates in the first person. Lin arrives and returns the spatial-transfer device she forgot.
+E04 gives Xiao a first-person introduction under the credits. Soon the traveler who wanted to be alone is writing for help. She regrets leaving the transmitter behind. Lin steps through with it, asks about the holiday and lets her have the whole absurd complaint. His hand is out. There is room between them (W1344–1449, LL9).
 
-The object matters. A weaker ending would use Moon as the reward proving Lin's authentic heroism. Instead, Lin hands her back the means to decide where she goes.
+A bright cyan trace, red spray and the crack of the report break into the exchange. The overhead view still leaves the pink device with Lin (W1450.583–1455). A crested figure stands by the water. The passage withholds the launch, the wearer's face and the outcome. It can make the first bedroom shock newly terrible without turning the nightmare into proof of foreknowledge (LL5, LL9).
 
-His protective orientation remains potentially dangerous if it becomes possession. The epilogue supplies the best available counterevidence: protection is made compatible with autonomy by restoring movement.
+His offer respects a choice that might take her away from him again. That is good evidence for what he is willing to do, much less for what she will be free to do. An argument for her autonomy cannot finish the transfer on her behalf.
 
 The formal romance label remains unresolved. Mutual affection and strong romantic coding are well supported. Permanent partnership, marriage, and Moon's later private fate are not.
 
@@ -822,29 +833,29 @@ Lin's identity formulas change in a disciplined sequence:
 - E01: `现在的我就是奈斯` — the present me is Nice;
 - E02: Moon says `你并不是奈斯` and names Lin privately;
 - E03: Lin says `我其实不是奈斯` in private;
-- E04: Lin confronts Juān jiě with `我並不是奈斯`;
+- E04: Lin confronts Juān jiě with `我并不是奈斯`;
 - E04: Lin publicly states `我叫林凌 / 是一个普通人`.
 
 The sequence matters. Lin does not leap directly from coercion to complete self-knowledge. He first receives recognition, then produces negation, then establishes a boundary, then names himself publicly.
 
 ### 10.2 Negative self-authorship before positive destiny
 
-When Juān jiě insists that he is Nice, Lin says he still does not know exactly what he wants. He knows what he does not want.
+When Juān jiě insists that he is Nice, Lin denies it. In the lift the voice that knows what to refuse while the future is still uncertain is **Xiao's**. Two parts of her speech from E02 recur with different spacing here and in E03. Lin's own voice rebukes him for a mistake and names what he wants, to become a real hero (LL6–8, especially E04 W599–640).
 
-This is not indecision as failure. It is a refusal to let the institution demand a complete replacement plan before respecting his boundary.
+Hearing one person's decision in the interval before another's gives them a relation more demanding than agreement. A bulletin once took over his answer as he hesitated. The glimpse of her on her pillow (E04 W645.208) recalls the night she preferred his own name (E02 W524.875). Can he now do as she did, and decide for himself?
 
-He knows:
+I read the following commitments in his conduct and subsequent account.
 
-- he does not want Nice as exhaustive identity;
-- he does not want top-ten ambition to speak before his own heart;
-- he does not want a perfect appearance purchased by erasure;
-- he does want to become a genuine hero, although the content is still emerging.
+- He does not want Nice as exhaustive identity.
+- He does not want top-ten ambition to speak before his own heart.
+- He does not want a perfect appearance purchased by erasure.
+- He does want to become a genuine hero, although the content is still emerging.
 
 Self-authorship begins as the right to stop.
 
 ### 10.3 The body loses grandeur as agency increases
 
-As Lin rejects Nice, the public Trust sustaining the perfect morphology collapses. His body returns toward ordinary Lin: less luminous, less iconic, less powerful.
+The loss of the Nice look takes time. Mixed hair precedes his denial. We still see white across his back in the lift, then a dark shirt in front of the crowd. We miss the exit. The light lock and belt remain. Light is still visible at his wrist as he commits to fighting for Xiao (E04 W586–665, W870.625, LL8). Neither a visible change nor the talk of lost power gives a secure reading of zero.
 
 The conventional superhero movement is downward. The agency movement is upward.
 
@@ -856,11 +867,11 @@ Lin accepts the possibility that reclaiming himself will make him weak, ordinary
 
 ### 10.4 Confession includes complicity
 
-Lin does not present himself as a pure victim.
+Lin does not present himself as a pure victim. He names himself before he calls himself ordinary. That pair of clauses reaches us four times across the broadcast. The death disclosure is distinct. Even four presentations cannot tell us how many times he had to find the breath to introduce himself (W765–800, LL8).
 
 He admits:
 
-- becoming Nice by accident and coercion;
+- becoming Nice by accident (the evidence of coercion comes from E01, LL1–2),
 - inheriting Trust that was not his;
 - imitating the role;
 - enjoying heroic achievement;
@@ -872,7 +883,7 @@ A personhood analysis that erased his complicity would replace one totalizing st
 
 ### 10.5 Action before recognition
 
-Lin's decisive ethical claim is:
+The WEB caption at W991.125 gives the following line. The strained voice sounds closer to `给` than printed `为` before `我叫好`. Keep the two witnesses separate (LL8).
 
 > `我不需要谁为我叫好`
 >
@@ -880,13 +891,13 @@ Lin's decisive ethical claim is:
 
 In a Trust world, the line does not deny social causality. It refuses to make public approval the reason for action.
 
-The sequence becomes:
+Read this as an order of moral dependence. Viewers have already begun arguing over the facts.
 
 `person`
 → `chosen commitment`
 → `action`
 → `recognition`
-→ `Trust and power`.
+→ `renewed support and reported Trust`.
 
 This reverses the replacement sequence:
 
@@ -895,15 +906,15 @@ This reverses the replacement sequence:
 → `role obligation`
 → `compelled action`.
 
-The public later amplifies the act, but it did not author the initial decision.
+Before the named cheer he is already lunging at God Eye, and the warning about openings in the target has begun. The cheer leads into a flare at the wrist and a fresh exchange of blows. It is possible to help someone do what he has already chosen to do. The cut cannot tell us how much power any one supporter gives him (W1024–1117, LL8).
 
 ### 10.6 The direction of the heart
 
-Lin answers Moon's earlier question about the direction of his heart. His heroic direction is not the moment he became Nice and not the achievement of top-ten rank. It is the emergence of a person in his heart whom he would protect at any cost.
+He gives God Eye the substance of his answer to Moon. The decisive moment came when there was someone in his heart whom he would protect at any cost. He rules out becoming Nice and reaching the top ten. When he finally says he has found his direction, the figure he takes for Xiao turns out to be a dummy (E04 W1000–1024, W1272–1290, LL8).
 
 The wording `我心里真正有了一个人` is strongly intimate. The subsequent protection language converts inward attachment into outward commitment.
 
-This is more ethically concrete than abstract ambition. It also carries a danger. Defining Moon as “the one I protect” could become another role imposed on her. The island epilogue partially answers that danger by returning her means of movement rather than fixing her beside him.
+Defining Moon as “the one I protect” could become another role imposed on her. The best test of that danger comes when he offers her the means to leave again (§9.5).
 
 The claim should therefore remain:
 
@@ -911,14 +922,14 @@ The claim should therefore remain:
 
 ### 10.7 Public reattribution and new capture
 
-The public begins cheering Lin's name. Trust rises to the prior Nice level without restoring Original Nice's morphology. This is the first strong case in the arc where social recognition amplifies a self-disclosed person rather than substituting one.
+Juān jiě reports to Shang De that Trust is back at the previous Nice level and proposes putting the blame on Qishi (W1266–1277). The crowd has been shouting Lin's name. The face it sees still carries the streak (LL8). Even if she is right about the level, a correction of the hero's identity need cost the agency very little.
 
 Yet the same media field immediately creates new capture risks:
 
-- agencies want to sign him;
-- Rank 10 persists;
-- public graphics render him as ordinary/commoner hero;
-- Juān jiě remains inside the apparatus that can monetize the rebound;
+- Zac wants to sign him (`阿扎-Zac`, E04 W1187.250). The question about a hero name is likely Micky’s (W1202–1210, Japanese 287–291). Yan Mo is probably watching in the library (compare E07 W1351–1361). He makes no audible offer there.
+- The report credits the victory with retaining tenth place.
+- On the shelter display No. 10 moves from lower left to upper right as `英雄奈斯` gives way to `普通人`. Keep the episode title `THE COMMONER` separate from any official alias (W1329–1339).
+- Juān jiě remains inside the apparatus that can monetize the rebound.
 - E24 uses news of Lin’s cooperation to rehabilitate Treeman’s image.
 - E24 later separately foregrounds **Lin Ling** and **Nice** in the tournament. That public distinction can itself become part of the company’s offer.
 
@@ -1105,7 +1116,7 @@ Once the hero is a brand:
 - bearer replacement becomes succession management;
 - Xiao becomes relational content;
 - Wreck becomes antagonistic labor;
-- memory erasure becomes image protection;
+- a proposal to erase memories becomes image protection (LL8),
 - confinement becomes chemistry production;
 - tragedy becomes engagement;
 - sincerity becomes valuable raw material.
@@ -1150,13 +1161,13 @@ The central cluster becomes clearer through characters who each test a different
 
 ### 14.1 Wreck — embodied memory against institutional continuity
 
-Wreck knows Original Nice through shared aspiration, friendship, assigned opposition, abandonment, and combat history. His body recognizes that Lin is not the same opponent.
+For Wreck, knowing how his friend talks, how he throws a punch and what it feels like to be left waiting for his call are inseparable. What he claims to have heard comes before his appeal to the fist (§8.2).
 
 He therefore exposes the limit of Trust transformation: appearance and power can be reproduced without reproducing relational history.
 
 Wreck is also a casualty of the brand. His own hero dream is redirected into supporting Nice through antagonism. The public sees a nemesis; the private history contains friendship and derivative vocation.
 
-For Lin, Wreck is the first proof that inheriting Nice means inheriting harm that cannot be solved by performing the role more accurately.
+For Lin, Wreck is painful proof that inheriting Nice means inheriting harm that cannot be solved by performing the role more accurately.
 
 ### 14.2 Firm Man — release through non-forensic acceptance
 
@@ -1176,7 +1187,7 @@ Lin's confession becomes ethically stronger because he speaks for himself, admit
 
 ### 14.4 The public — volatile but not incapable of recognition
 
-The public first misrecognizes Lin as Nice. It romanticizes his truthful denial. It rewards the brand. It later withdraws Trust and then chants Lin's name.
+The public reads a romance into Lin’s truthful denial of the relationship. In E04, spectators disagree even as some begin to give him credit. The eventual chant of his name has a history in questions, ridicule and a woman’s trouble remembering the name the episode has let us hear four times (§8.5).
 
 The public is neither a moral oracle nor a uniformly irrational mob. It is capable of revising attribution when new evidence becomes legible. Its recognition remains volatile and commodifiable.
 
@@ -1202,7 +1213,7 @@ Xiao's wormhole direction is rewritten by couple expectation. Original Nice and 
 
 ### 15.3 Trust can be reattributed
 
-E04 shows Trust moving toward Lin after public self-naming. He retains his visible ordinary body while regaining heroic capacity.
+E04 gives us a reported return to the earlier Trust level, renewed force in combat and a visibly mixed appearance. The evidence supports reattribution without measuring either the low point or the contribution of any single believer (LL8).
 
 This is crucial evidence that role-image morphology is not the only possible endpoint of public recognition.
 
@@ -1247,7 +1258,7 @@ The full-season language ledger identifies a chain of identity formulas:
 1. `你是谁不重要` — who you are is not important;
 2. `现在的我就是奈斯` — the present me is Nice;
 3. `你并不是奈斯` — you are not Nice;
-4. `我其实不是奈斯` / `我并不是奈斯` — I am actually not Nice;
+4. `我其实不是奈斯` / `我并不是奈斯` — I’m actually not Nice / I’m not Nice.
 5. `我叫林凌 / 是一个普通人` — my name is Lin Ling / I am an ordinary person;
 6. `我是奈斯` — I am Nice;
 7. `我是谁` — who am I?
@@ -1284,7 +1295,7 @@ When it collapses into `我是谁`, the source shows not that Nice discovers the
 
 ### 16.6 `内心的方向`
 
-Xiao's question and Lin's later answer use direction rather than destination. The language supports a model of self-authorship as orientation, not exhaustive self-knowledge.
+Xiao asks about direction. A television supplies an ambition while Lin falters. He eventually has his own answer, without evidence that she hears it (E02 W1244–1276, E04 W1272–1290, LL6, LL8).
 
 One can know what to refuse and where to move before possessing a complete identity blueprint.
 
@@ -1307,6 +1318,8 @@ After Lin is fired, Nice/Xiao advertisements surround him. The public image beco
 ### 17.3 Original Nice's signature pose at death
 
 Original Nice performs the recognizable hero gesture immediately before falling. The public sign remains legible at the edge of private annihilation.
+
+The two pointing hands have a little ping. The endorsement that survives on the display sticks on a syllable. The man who has just seen the fall stammers too (LL1). One failure of continuity is public, the other in the voice of a witness about to be removed.
 
 The image can survive the person because its repeatability is part of its value.
 
@@ -1337,19 +1350,19 @@ The medium is dual-use. The question is which narrative becomes visible and whet
 
 ### 17.6 Falling and rising
 
-Original Nice falls from the tower. Lin rises through ranking architecture. Firm Man's monument falls and Lin catches it. Lin later risks losing the Nice body and rank before public recognition returns.
+Original Nice falls. Lin rises through ranking architecture. In between, Firm Man goes to one knee and Lin joins him under the load. Later we see Lin bracing alone. Dust and a cut prevent an exact accounting of the handover. The news can give Nice the credit while showing Wolf Girl supporting the other man (E03 W1074–1193, LL7).
 
 Verticality links rank, prestige, burden, exposure, and collapse. Rising is not automatically liberation; falling is not automatically failure.
 
 ### 17.7 Luggage and the wormhole device
 
-Xiao's departure is represented through practical movement objects rather than romantic closure. Luggage and the returned device make freedom material.
+Luggage moves with Xiao. The transmitter stays behind. Its reappearance in Lin's hand on the beach makes the possibility of further travel visible. He still has it when she falls (LL6, LL9).
 
 The role's legitimacy is tested by whether it permits the person to go somewhere not already chosen by the story.
 
 ### 17.8 Ordinary embodiment after spectacle
 
-E04's strongest ethical claim occurs when Lin is visually ordinary. The crowd's Trust does not need to restore the perfect Nice morphology.
+Lin stakes his claim to be ordinary while still carrying visible traces of Nice. The crowd can cheer him and his blows can gain force without a full return to the perfect exterior (LL8).
 
 The form therefore makes ordinariness compatible with heroic efficacy.
 
@@ -1439,7 +1452,7 @@ The replacement arc is also the series' first systematic study of recognition. I
 | **Mass public recognition** | audience recognizes Nice | stable image, public deeds, role expectations, Trust allocation | bearer identity, private motive, relational history |
 | **Professional recognition** | Lin knows Xiao's advertising history | production provenance, media detail, hidden labor | reciprocal intimacy or private desire |
 | **Intimate counter-recognition** | Xiao identifies Lin as not Original Nice | discontinuity beneath bodily image; private person-name | complete moral knowledge of either bearer |
-| **Embodied relational memory** | Wreck recognizes the wrong opponent | history carried in movement, habit, timing, interaction | public proof or fair judgment of the substitute |
+| **Embodied relational memory** | Wreck appeals first to conversation and later to the fist | a break in familiar interaction (LL6) | a precise instant of discovery, public proof or fair judgment |
 | **Forensic/media recognition** | Qishi identifies the anomaly | recorded discontinuity, factual inconsistency | ethical authorship of disclosure |
 | **Self-recognition** | Lin names himself; Original Nice asks who he is | capacity to answer or failure of answer | social survivability without external support |
 
@@ -1519,7 +1532,7 @@ Personhood is relationally constituted but should not be relationally owned.
 | **Nice's partner** | relationship becomes labor and power constraint | materially narrowed | recognized through couple | accessory status |
 | **Private counter-recognizer** | distinguishes Lin from Nice | high relational agency | recognizes and is recognized by Lin | institution ignores refusal |
 | **Strategic performer** | uses staged injury/death | tactical agency | public accepts fiction | strategy can be recaptured as content |
-| **Exited traveler** | movement restored toward chosen direction | materially improved | private attachment persists | later status and safety unresolved |
+| **Exited traveler** | a changed destination, then stranded without the transmitter | real exit, interrupted offer | private attachment persists | LL9 leaves agency of the attack and outcome open |
 
 ### 20.4 Nice as non-personal continuity
 
@@ -1600,13 +1613,13 @@ The sequence proves that a false story can restore agency, but only under narrow
 
 ### 21.5 Lin names himself
 
-**Event:** Lin publicly claims his name, ordinary status, coercion, complicity, and intention.
+**Event.** Lin claims his name, ordinary status, accidental entry and complicity. We saw the coercion in E01.
 
 **Circulation:** screens and phones spread the fight and confession.
 
-**Uptake:** the crowd begins recognizing Lin.
+**Uptake.** A conditional attribution of the wedding tears precedes further ridicule, a named cheer and much later a more confident attribution (LL8).
 
-**Material feedback:** Trust returns to Lin without reinstating Nice morphology.
+**Material feedback.** Renewed force, a visible streak and the report of a return to the previous Trust level.
 
 **Recontextualization:** authenticity becomes a new recruitable image, keeping capture risk open.
 
@@ -1706,7 +1719,7 @@ The historical V1 synthesis identified the cluster's central direction accuratel
 | Performance is opposed to authenticity. | `REJECT` | Performance can be coerced, protective, relational, or self-authored. Artifice does not settle legitimacy. |
 | Xiao's arc is freedom from the fake relationship. | `STRENGTHEN/REVISE` | She reclaims material exit and ability direction; real affection survives without validating the coercive contract; negative freedom is sufficient standing. |
 | Lin and Xiao form the “real” romance replacing the branded one. | `DOWNGRADE` as closure claim | Strong mutual attachment and romantic coding are supported; final relationship status and Xiao's later fate remain unresolved. |
-| Wreck reveals the impostor. | `STRENGTHEN` | His embodied recognition also exposes antagonism as sacrificial labor and succession as inheritance of unresolved harm. |
+| Wreck reveals the impostor. | `STRENGTHEN` | His account of earlier suspicion and later bodily confirmation also exposes antagonism as sacrificial labor and succession as inheritance of unresolved harm. |
 | The public merely believes lies. | `REVISE` | Public narrative can absorb truth, revise attribution, restore agency, and create real mechanics; it is a causal institution rather than a simple deception field. |
 | Lin escapes the system by becoming himself. | `REJECT` as complete endpoint | He establishes a more legitimate order of action and recognition, but rank, contracts, agencies, and brand continuity remain capable of recapture. |
 
@@ -1816,7 +1829,7 @@ This would reproduce her accessory status. Moon's autonomy, departure, and mobil
 
 ### 25.6 “Protection is automatically ethical”
 
-Lin's protection language can become possessive if Moon's direction ceases to matter. The device-return epilogue supplies partial evidence against possession, not permanent proof.
+Lin's protection language can become possessive if Moon's direction ceases to matter. Offering the transmitter counts in his favor. Whether she could accept or use it remains open (§9.5).
 
 **Disposition:** preserve as open relational test.
 
@@ -1856,48 +1869,50 @@ The tournament securely separates Lin Ling and Nice as entrant identities, and C
 
 The following are high-value locators, not an exhaustive episode index. Program-relative time is included where the frozen episode reading supplies it. E21-E23 entries sometimes route through verified cue ranges or motion-audit source clips because those late episodes used supplemental video adjudication.
 
+Use LL1–11 for corrected attributions, the order of events and the native WEB clock (W). CN numbers refer to the local index and can span more than one utterance.
+
 | Topic | Locator | Evidence |
 |---|---|---|
-| Universal hero proposition / hidden labor context | `S01E01 | source 00:01:21.120–00:01:28.380 | program +00:00:27.620–+00:00:34.880 | CN 5–7` | Trust-era manifesto; everyone makes/can become heroes. |
-| Lin socially closed as ordinary | `S01E01 | source 00:02:15.750 | program +00:01:22.250 | CN 25` | boss defines Lin as unremarkable ordinary person. |
-| Original Nice suicide | `S01E01 | source approx. 00:04:10–00:05:20 | contact sheets 009–011` | signature-image bearer exits life; motive unresolved at E01. |
-| Institutional identity erasure | `S01E01 | source 00:05:34.500 | program +00:04:41.000 | CN 88` | `你是谁不重要`. |
-| Nice assignment | `S01E01 | source 00:06:37.880 | program +00:05:44.380 | CN 111` | `你就是奈斯了`. |
-| Lin's dispensability | `S01E01 | source 00:07:09.750 | program +00:06:16.250 | CN 119` | nobody cares whether Lin Ling lives or dies. |
-| Trust changes body | `S01E01 | source 00:07:21.120–00:07:53.000 | program +00:06:27.620–+00:06:59.500 | CN 124–132` | public identification becomes bodily substitution. |
-| Lin's factual denial / sincere admiration | `S01E01 | source 00:13:07.880–00:14:07.120 | program +00:12:14.380–+00:13:13.620 | CN 227–245` | truth becomes stronger romantic myth. |
-| Pre-role protective conviction | `S01E01 | source 00:18:59.250–00:20:04.620 | program +00:18:05.750–+00:19:11.120 | CN 317–337` | Lin recovers ordinary dream and protective intent. |
-| E01 Nice adoption | `S01E01 | source 00:21:11.120 | program +00:20:17.620 | CN 348` | `现在的我就是奈斯`. |
-| Moon detects substitution | `S01E02 | source 00:04:30.500 | program +00:03:37.250 | CN 25` | `你并不是奈斯`. |
-| Nice defined as brand | `S01E02 | source 00:04:57.000–00:05:02.250 | program +00:04:03.750–+00:04:09.000 | CN 33–35` | person becomes company's top brand, maintained at any cost. |
-| Moon rejects goddess/marriage role | `S01E02 | source 00:06:01.380–00:06:12.880 | program +00:05:08.130–+00:05:19.630 | CN 56–60` | private register and demand for freedom. |
-| “Why become him?” | `S01E02 | source 00:07:13.500 | program +00:06:20.250 | CN 77` | Moon questions total imitation. |
-| Moon as accessory | `S01E02 | source 00:08:13.000–00:08:16.380 | program +00:07:19.750–+00:07:23.130 | CN 92–93` | Trust and relationship role constrain movement. |
-| Private name exchange | `S01E02 | source 00:08:39.620–00:08:46.750 | program +00:07:46.370–+00:07:53.500 | CN 101–103` | Lin names himself; Moon values and uses the name. |
-| Hidden labor becomes recognition | `S01E02 | source 00:10:42.120–00:10:56.250 | program +00:09:48.870–+00:10:03.000 | CN 119–124` | Lin made Moon's advertisements; her public presence encouraged him. |
-| Wreck's displaced hero dream | `S01E02 | source approx. 00:17:20–00:18:00 | CN 209–225` | friendship/nemesis labor and embodied recognition of wrong bearer. |
-| Attachment plus farewell | `S01E02 | source 00:18:33.750–00:19:00.620 | program +00:17:40.500–+00:18:07.370 | CN 235–244` | happier days with Lin, but departure remains necessary. |
-| Restored mobility | `S01E02 | source 00:19:49.880–00:20:24.380 | program +00:18:56.630–+00:19:31.130 | CN 253–262` | public wishes redirected toward travel freedom. |
-| Negative freedom / heart direction | `S01E02 | source 00:20:36.750–00:20:47.000 | program +00:19:43.500–+00:19:53.750 | CN 265–267` | Moon knows what she refuses and asks Lin's direction. |
-| Firm Man gives practical permission | `S01E03 | source 00:21:30.250–00:21:55.750 | program +00:20:35.750–+00:21:01.250 | CN 258–270` | Lin says he is not Nice; Firm Man says be yourself. |
-| Herohood named as shackle | `S01E04 | source 00:04:49.620–00:04:59.880 | program +00:03:56.620–+00:04:06.880 | CN 37–42` | believers created appearance/power; Nice is a fetter one must bear. |
-| Managerial refusal | `S01E04 | source 00:09:58.500 | program +00:09:05.500 | CN 103` | `我並不是奈斯`. |
-| Boundary before complete self-knowledge | `S01E04 | source 00:10:18.250–00:10:38.620 | program +00:09:25.250–+00:09:45.620 | CN 105–111` | knows what he does not want; seeks genuine heroism. |
-| Public self-naming | `S01E04 | source 00:13:08.620–00:13:10.000 | program +00:12:15.620–+00:12:17.000 | CN 139–140` | `是一个普通人 / 我叫林凌`. |
-| Confession of complicity | `S01E04 | source 00:13:39.620–00:13:58.000 | program +00:12:46.620–+00:13:05.000 | CN 151–159` | inherited Trust, imitation, enjoyment, clinging, abandonment. |
-| Action before applause | `S01E04 | source 00:16:29.620–00:16:35.380 | program +00:15:36.620–+00:15:42.380 | CN 194–196` | no need for cheers; everyone can be hero. |
-| Positive relational direction | `S01E04 | source 00:16:48.250–00:17:01.250 | program +00:15:55.250–+00:16:08.250 | CN 200–204` | herohood not Nice/rank; person he would protect. |
-| Public reattribution | `S01E04 | source 00:18:29.380 | program +00:17:36.380 | CN 218` | first explicit public `加油啊林凌`. |
-| Trust returns around Lin | `S01E04 | source 00:20:05.750–00:21:25.500 | program +00:19:12.750–+00:20:32.500 | CN 231–245` | no formal alias needed; Lin reaches prior Nice Trust level and finds direction. |
-| Moon regains first-person space | `S01E04 | source 00:22:33.250 | program +00:21:40.250 | CN 257` | `我叫潇月卿`; island epilogue. |
-| Original Nice's authentic Smile lineage | `S01E21 | CN 109–118; commercial photoshoot sequence` | Smile teaches genuine smile; Nice identifies Smile as his hero. |
-| Shang De denies heroic telos | `S01E21 | post-photoshoot confrontation; Mandarin lines including 廉价的笑容 / 武器` | Nice defined as revenge instrument rather than hero. |
-| Nice's compromised protective choice | `S01E22 | motion audit clip source 00:05:40.368–00:11:25.378` | acts before clean winner; injects Liang, high-confidence protective motive, lacks omniscience. |
-| Smile death / Nice revenge | `S01E22 | motion audit clip source 00:13:56.885–00:18:43.324` | Liang kills Smile; Nice initiates grief-driven retaliation. |
-| Nice's bereavement / pendant | `S01E22 | motion audit clip source 00:21:33.532–00:22:56.199` | X retrieves pendant; Nice collapses into open grief. |
-| Fear infection and identity collapse | `S01E23 | motion audit clip source 00:18:55.712–00:23:31.042` | visible residue, `我是奈斯`, fear of Smile-like death, `害怕不再是英雄`, later `我是谁`. |
+| Universal hero proposition / hidden labor context | `S01E01 · source 00:01:21.120–00:01:28.380 · program +00:00:27.620–+00:00:34.880 · CN 5–7` | Trust-era manifesto; everyone makes/can become heroes. |
+| Lin socially closed as ordinary | `S01E01 · source 00:02:15.750 · program +00:01:22.250 · CN 25` | boss defines Lin as unremarkable ordinary person. |
+| Original Nice suicide | E01 W268–317, LL1 | Signature pose, step, fall and failure of the endorsement. Motive unresolved at E01. |
+| Institutional identity erasure | `S01E01 · source 00:05:34.500 · program +00:04:41.000 · CN 88` | `你是谁不重要`. |
+| Nice assignment | `S01E01 · source 00:06:37.880 · program +00:05:44.380 · CN 111` | `你就是奈斯了`. |
+| Lin's dispensability | E01 W412–432, LL2, CN 117–119 region | The passive `我怎么就被自杀了` and his manager's inference from a single reported view. |
+| Trust changes body | `S01E01 · source 00:07:21.120–00:07:53.000 · program +00:06:27.620–+00:06:59.500 · CN 124–132` | public identification becomes bodily substitution. |
+| Lin's factual denial / sincere admiration | `S01E01 · source 00:13:07.880–00:14:07.120 · program +00:12:14.380–+00:13:13.620 · CN 227–245` | truth becomes stronger romantic myth. |
+| Pre-role protective conviction | `S01E01 · source 00:18:59.250–00:20:04.620 · program +00:18:05.750–+00:19:11.120 · CN 317–337` | Lin recovers ordinary dream and protective intent. |
+| E01 Nice adoption | `S01E01 · source 00:21:11.120 · program +00:20:17.620 · CN 348` | `现在的我就是奈斯`. |
+| Moon detects substitution | `S01E02 · source 00:04:30.500 · program +00:03:37.250 · CN 25` | `你并不是奈斯`. |
+| Nice defined as brand | `S01E02 · source 00:04:57.000–00:05:02.250 · program +00:04:03.750–+00:04:09.000 · CN 33–35` | person becomes company's top brand, maintained at any cost. |
+| Moon rejects goddess/marriage role | `S01E02 · source 00:06:01.380–00:06:12.880 · program +00:05:08.130–+00:05:19.630 · CN 56–60` | private register and demand for freedom. |
+| “Why become him?” | `S01E02 · source 00:07:13.500 · program +00:06:20.250 · CN 77` | Moon questions total imitation. |
+| Moon as accessory | `S01E02 · source 00:08:13.000–00:08:16.380 · program +00:07:19.750–+00:07:23.130 · CN 92–93` | Trust and relationship role constrain movement. |
+| Private name exchange | E02 W518–552, LL6 | Lin supplies his name. Moon prefers and uses it. |
+| Hidden labor becomes recognition | `S01E02 · source 00:10:42.120–00:10:56.250 · program +00:09:48.870–+00:10:03.000 · CN 119–124` | Lin made Moon's advertisements; her public presence encouraged him. |
+| Wreck's displaced hero dream | E02 W882–887, W917–921, W1026–1086, LL6 | Conversation, news of the death, then the fist and the friendship. |
+| Attachment plus farewell | `S01E02 · source 00:18:33.750–00:19:00.620 · program +00:17:40.500–+00:18:07.370 · CN 235–244` | happier days with Lin, but departure remains necessary. |
+| Restored mobility | `S01E02 · source 00:19:49.880–00:20:24.380 · program +00:18:56.630–+00:19:31.130 · CN 253–262` | public wishes redirected toward travel freedom. |
+| Negative freedom / heart direction | `S01E02 · source 00:20:36.750–00:20:47.000 · program +00:19:43.500–+00:19:53.750 · CN 265–267` | Moon knows what she refuses and asks Lin's direction. |
+| Firm Man gives practical permission | `S01E03 · source 00:21:30.250–00:21:55.750 · program +00:20:35.750–+00:21:01.250 · CN 258–270` | Lin says he is not Nice; Firm Man says be yourself. |
+| Herohood named as shackle | `S01E04 · source 00:04:49.620–00:04:59.880 · program +00:03:56.620–+00:04:06.880 · CN 37–42` | believers created appearance/power; Nice is a fetter one must bear. |
+| Managerial refusal | E04 W599.375, LL8 | `我并不是奈斯`. |
+| Two voices in the lift | E02 W1232–1239, E03 W1323–1333, E04 W618–640, LL6–8 | Xiao's boundary, then in E04 Lin's wish to be a real hero. |
+| Public self-naming | E04 W783–797, LL8 | `我叫林凌 / 是一个普通人`. Old CN 139–140 crosses a repetition. |
+| Confession of complicity | `S01E04 · source 00:13:39.620–00:13:58.000 · program +00:12:46.620–+00:13:05.000 · CN 151–159` | inherited Trust, imitation, enjoyment, clinging, abandonment. |
+| Action before applause | E04 W989–996, LL8 | No need for cheers. Written `为`, likely heard `给`. The shorter slogan. |
+| Positive relational direction | `S01E04 · source 00:16:48.250–00:17:01.250 · program +00:15:55.250–+00:16:08.250 · CN 200–204` | herohood not Nice/rank; person he would protect. |
+| Public reattribution | E04 W905–937, W1058–1113, W1263, LL8 | The question about the wedding, `加油啊林凌` from the tablet holder and later assent. |
+| Trust and direction | E04 W1202–1210, W1265–1290, LL8 | Name without hero title. Recovery reported. Answer to a dummy. |
+| Moon regains first-person space | E04 W1354, W1376–1470, LL9 | `我叫潇月卿`, a stranded traveler. The offer is interrupted. |
+| Original Nice's authentic Smile lineage | `S01E21 · CN 109–118; commercial photoshoot sequence` | Smile teaches genuine smile; Nice identifies Smile as his hero. |
+| Shang De denies heroic telos | `S01E21 · post-photoshoot confrontation; Mandarin lines including 廉价的笑容 / 武器` | Nice defined as revenge instrument rather than hero. |
+| Nice's compromised protective choice | `S01E22 · motion audit clip source 00:05:40.368–00:11:25.378` | acts before clean winner; injects Liang, high-confidence protective motive, lacks omniscience. |
+| Smile death / Nice revenge | `S01E22 · motion audit clip source 00:13:56.885–00:18:43.324` | Liang kills Smile; Nice initiates grief-driven retaliation. |
+| Nice's bereavement / pendant | `S01E22 · motion audit clip source 00:21:33.532–00:22:56.199` | X retrieves pendant; Nice collapses into open grief. |
+| Fear infection and identity collapse | `S01E23 · motion audit clip source 00:18:55.712–00:23:31.042` | visible residue, `我是奈斯`, fear of Smile-like death, `害怕不再是英雄`, later `我是谁`. |
 | News and corporate recovery | S01E24 WEB W63–89, 104–112.5. See C02 §6 | Separate death reports, justice promised to Xiao Yueqing and formal cooperation with Lin. No specified Nice contract. |
-| Lin Ling / Nice dual entry | `S01E24 | VM-E24-13, tournament convergence` | E24 visual microsequence ledger separately foregrounds Lin Ling and Nice among entrants; linear succession model is insufficient. |
+| Lin Ling / Nice dual entry | `S01E24 · VM-E24-13, tournament convergence` | E24 visual microsequence ledger separately foregrounds Lin Ling and Nice among entrants; linear succession model is insufficient. |
 | Cracked Original-Nice-like morphology | S01E24 WEB W1334–1336.5 (C10). Compare the later FOCUS report (C11, SUB-08). | Visible fissures. Identity continuity and mechanism remain open. |
 
 ---

@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-revision: AV-2026-12-21B
+revision: AV-2026-12-21C
 ---
 
 # Hero Image, Personhood, and Identity Ledger
@@ -1047,6 +1047,15 @@ For current use of E08 HI-029–034, E09 HI-037–039 and HI-E10-01–05 see [CY
 3. Ken has made independence itself a selling point. Later the agent wants another hero sent. `是属于我的真相 / 必须由我自己去拿回来` is the answer (E10 W733.375–737). Correct the opening of HI-E10-02. Micky sees a way back for the brand. Qīng insists on her own participation before he endorses it.
 4. Distinct passengers ask for messages to be carried. Both children are implicated in a family song without an established original writer. The presenter can gather plural wishes into one blessing and connect it to restored popularity without speaking for every passenger (W1277–1336, W1396–1419).
 
+### AV-2026-12-21C · The right to be imperfect
+
+Use episode with local number. See [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) for Mandarin WEB returns.
+
+1. **E01 HI-001–006.** A gesture can survive a fall, and a new body can be trained into a gesture. The manager scarcely listens for Lin's name. We hear it over the image of the woman whose encouragement he remembers. The original message addresses dreamers in general. Leave her knowledge at the fight open (LL1–4).
+2. **E02 HI-007–012.** Xiao says the name to him at home. Both goodnights play over views of Lin (W528–550). Wreck hears a difference and later cites the fist. Even in private each party can test only part of the substitution. Qishi pieces it together from another pair of images (LL3, LL6).
+3. **E03 HI-010–014.** In public the firefighter can name his obligation to the child. The child gets to hear what he owes her. He can bend, go on one knee and welcome the prospect of rest. In private he can advise Lin to be himself on hearing only a denial of being Nice (LL7). Leave his knowledge of the full story open.
+4. **E04 ID-04A–C.** In the table above, assign `我并不是奈斯` to Lin and the remembered refusal to Xiao. Lin's admission of enjoying the role survives ridicule. The man risking his life is in action before his name returns from the crowd. A white streak survives and the shelter retains the number. Zac wants to sign Lin. Viewing by Yan Mo and a question from Micky are likely. Count one explicit recruitment interest. We see Lin’s face on display before `#04 林凌 THE COMMONER` carries across black. Distinguish this title from a formally adopted alias (LL8). Xiao gives her own name before the reunion. The offer of the device is interrupted (LL9).
+
 ## P2-HI-01 — personhood is not identical to public legibility
 
 The series repeatedly separates being a person from being socially recognized as one.
@@ -1161,9 +1170,9 @@ Unhealthy provenance becomes ownership:
 The right to say no is inadequate when leaving means social death, poverty, physical collapse, or continued mechanical capture.
 
 The series supplies several exit tests:
-- Firm Man can finally lie down and leave herohood;
+- Firm Man can contemplate lying down and leaving the role,
 - Qing needs material independence to escape the orphanage role;
-- Xiao Yueqing’s staged death helps her move again and get away. The later public report leaves her safety and continuing freedom open.
+- Xiao Yueqing’s staged death helps her get away. On the island she regrets leaving the device. Lin still has it after the attack (E04 W1455). Her safety and freedom remain open.
 - Ghostblade leaves MG but must still negotiate fatherhood and private presence;
 - X maintains employment, home, secrecy, and clock-out boundaries as an exit from continuous hero legibility;
 - Original Nice lacks a viable identity outside the role and collapses toward `我是谁`.
@@ -1265,9 +1274,9 @@ This is a behavioral ethic, not proof that X can never become dangerous.
 
 | Case | Socially legible image/role | Primary personhood threat | Person-preserving or corrective evidence | Phase-2 disposition |
 |---|---|---|---|---|
-| **Lin Ling / Nice** | replacement Nice; later Commoner/Lin hero | substitution, brand ownership, office continuity | memory, Xiao's private recognition, public confession, self-authored ordinary identity | **coerced role partially re-authored; new capture risk remains** |
-| **Xiao Yueqing / Moon** | perfect partner/accessory | relational assignment and mobility constraint | real-name recognition of Lin; staged exit; own desire to travel | **personhood restored through strategic narrative and exit** |
-| **Firm Man** | hero who never falls | situational virtue essentialized into permanent body law | relational memory; willingness to fall; retirement | **image loss becomes bodily/personhood liberation** |
+| **Lin Ling / Nice** | replacement Nice; later Lin under his own name | substitution, brand ownership, office continuity | memory, Xiao's private recognition, public confession, self-authored ordinary identity | **coerced role partially re-authored; new capture risk remains** |
+| **Xiao Yueqing / Moon** | perfect partner/accessory | relational assignment and mobility constraint | real-name recognition of Lin; staged exit; own desire to travel | **agency in the exit, independence at risk** |
+| **Firm Man** | hero who never falls | situational virtue made a standing physical demand | relational memory; willingness to fall; retirement | **image loss opens the prospect of bodily relief** |
 | **Yang Cheng / E-Soul** | inherited masked hero | contested office, engineered succession, social debt | conduct precedes reward; mask-off continuity; explicit invitation to revise role | **comparatively person-compatible inherited covenant, exit still historically under-tested** |
 | **Qing / Lucky Cyan** | Sacred Maiden; luck singer/hero | sacred utility, service entitlement, provenance suppression | fallibility claim; material exit; Luo relation; crash-recording reclamation; public provenance | **re-authored public identity under persistent mythology** |
 | **Queen / Liu Yuwei** | genius, order icon, female-X challenger | labels claiming causal credit; self-authorship becoming sovereignty | defeat, support, internal plurality, self-binding, revisability | **relational self-rule; legitimacy over others remains bounded** |
@@ -1302,7 +1311,7 @@ This is a behavioral ethic, not proof that X can never become dangerous.
 | Mode | Representative cases | Why comparatively compatible |
 |---|---|---|
 | **Chosen covenant** | Yang Cheng/E-Soul | role is inhabited as responsibility continuous with prior conduct |
-| **Public reclamation** | Lin | bearer names coercion/complicity and redirects recognition to disclosed person |
+| **Public reclamation** | Lin | bearer names coercion/complicity and invites recognition under his own name, initially contested |
 | **Contextual self-authorship** | Lucky Cyan | public role remains connected to hidden provenance and chosen purpose |
 | **Counter-image authorship** | Luo Li | constructed persona makes suppressed evidence visible without demanding bodily erasure |
 | **Relational self-rule** | Queen | support and revision are accepted without surrendering deliberation |

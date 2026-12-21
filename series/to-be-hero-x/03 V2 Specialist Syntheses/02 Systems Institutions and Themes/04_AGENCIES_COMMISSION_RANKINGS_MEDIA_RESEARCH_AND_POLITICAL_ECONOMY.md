@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 4
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 institution, public-narrative, mechanics, personhood, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-03; targeted and episode-specific audiovisual evidence where visibility or operational sequence matters
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 institution, public-narrative, mechanics, personhood, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-03; targeted and episode-specific audiovisual evidence where visibility or operational sequence matters, with LL1–3 and LL8 for the opening arc
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-I01
@@ -174,7 +174,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: '2026-08-17'
 last_updated: 2026-12-21
-revision: AV-2026-12-21A
+revision: AV-2026-12-21C
 ---
 # Agencies, Commission, Rankings, Media, Research, and Political Economy
 
@@ -187,6 +187,8 @@ Its subject is not one villainous organization. It is the institutional field fo
 The source boundary is the frozen Mandarin-primary audiovisual Season 1, Episodes 1-24. The Phase-2 institutions ledger remains the narrower authority for episode-local findings, organization-specific claims, and protected institutional unknowns. The current claim register governs wording and confidence. Phase-3 specialists and Phase-4 Documents 01-03 supply character, narrative, ontological, and normative controls. This document integrates those layers without inventing a complete legal code, ownership map, ranking algorithm, or corporate charter that Season 1 does not provide.
 
 **Revision AV-2026-12-21A.** For §§13, 15, 18, 21 and 24 read the [formal audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§18.1–3, 18.6–8, [Yan Mo audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_YAN_MO_RETROSPECTIVE_AV_EVIDENCE_AUDIT.md) §9, [E01–04 audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) FM1–3 and [E24 audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6 alongside `P2-CR-I02–09/I13` and P2-IN-16. W denotes seconds from Mandarin WEB start.
+
+**Revision AV-2026-12-21C.** For the limits of the Treeman proposal and the participants in the E04 broadcast see [LL1–11](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) and current corrections to IN-019–024.
 
 The governing thesis is:
 
@@ -270,7 +272,7 @@ The full-series institutional map can be organized by principal function.
 | Hero Tower | residence, access, prestige, visibility | spatialized status | material hierarchy and uncertain residency rules |
 | Ranking system | comparison, allocation, succession, public legibility | quantified position and office-like standing | scalar reduction, rivalry, replacement pressure, false moral interpretation |
 | Tournament | succession, Trust redistribution, anti-monopoly procedure, spectacle | mass attention and ceremonial legitimacy | agenda control, assassination, preemption, faction strategy |
-| Treeman Group / Nice organization | Nice brand production and continuity | brand history, public expectation, relationships, replacement capacity | bearer substitution, memory erasure, continuity of asset over continuity of person |
+| Treeman Group / Nice organization | Nice brand production and continuity | brand history, public expectation, relationships, replacement capacity | bearer substitution, proposed memory erasure, continuity of asset over continuity of person |
 | Mighty Glory (MG) | mature hero-IP management and succession strategy | capital, promotion, legal/technical coordination, incumbent reputation | engineered conflict, identity pressure, tactical manipulation |
 | DOS | talent development, image design, stage production, recovery, career infrastructure | professionalization and access | curated authenticity, asymmetric contract power, role capture |
 | FOMO | decentralized discovery, circulation, controversy, recommendation | attention allocation and viral scale | metric pressure, rumor, operational interference, rapid capture |
@@ -505,9 +507,11 @@ Original Nice is not merely an employee with a public persona. Nice includes:
 - institutional obligations;
 - commercial continuity.
 
-When Original Nice dies, the organization responds by preserving the office through Lin. Memory and body can be altered. Xiao Yueqing can be contractually folded into the replacement. Public continuity is treated as the primary good.
+When Original Nice dies, the organization responds by preserving the office through Lin. We see Lin restrained and styled (E01 W316–445). In E04 his manager proposes erasing God Eye’s and Xiao’s knowledge of his identity. Her confidence in the fighter she sends is considerably better attested than success against either witness (W314–376). Xiao Yueqing can be contractually folded into the replacement. Public continuity is treated as the primary good.
 
 The replacement is not economically irrational. Nice is a socially causal asset whose collapse could destroy contracts, Trust, livelihoods, and organizational standing. That is exactly why the case is ethically important. A real continuity problem becomes the justification for abducting one person, overwriting another's public history, and treating intimate relations as transferable production components.
+
+The crisis tests another asset. God Eye circulates allegations about Wàngzǎi's past in the ring. Shang De wants the feed stopped. The reply comes through the phone and we hear a closer male voice forecast power loss if the images keep circulating. The spectacle of the boxer's defeat makes a persuasive case for the cost of exposure. It supplies no audit of the loss. Treeman can put Lin's own advertisement on air against the exposer and later try to put the blame on Qishi while public attention has turned to Lin (E04 W411–545, W1273.125, LL8).
 
 The later E24 distinction between Lin Ling and Nice complicates linear succession further. The role can fork, persist, or be re-embodied under unresolved ontology. That makes the office's property claim even less secure. If the hero image can outlive and separate from bearers, institutional control over the image cannot by itself determine who owns the obligations attached to it.
 
@@ -567,6 +571,8 @@ The correct conclusion is not that curated authenticity is fake. It is that auth
 FOMO changes the structure of hero production.
 
 Watch the number being made persuasive in E11. The counter passes 13.7 and reaches 14.7 at W1003.125. The **14.7%** growth claim belongs to the pitch for ordinary people's opportunity, a statistic circulated without the data to check it. The Year 34 news sequence (W973–1057) shows just how permeable the corporate boundaries are. Shang De leaves MG to establish Treeman. Yan gives up shareholder status at FOMO according to a press question and is reported taking charge at MG. A move from platform to office can take an understanding of how to organize attention along with it. We learn no terms of sale and cannot assume common ownership.
+
+In E04 W1187–1210 a FOMO screen names Zac. He would like to sign the man in the fight. A line about someone else getting there first carries into a library where someone else is indeed watching, probably Yan Mo. Another voice asks what the hero is called, likely Micky's. Comparison with E07 establishes the library setting more firmly than its occupant (LL8). Count one explicit expression of recruitment interest. The speed with which an individual can become a prospect matters even when the competition is still in the recruiter’s head.
 
 Traditional offices once held stronger control over publicity, investment, and institutional access. FOMO allows emergent actors, rescues, controversies, and local events to become visible without first passing through the same office hierarchy.
 

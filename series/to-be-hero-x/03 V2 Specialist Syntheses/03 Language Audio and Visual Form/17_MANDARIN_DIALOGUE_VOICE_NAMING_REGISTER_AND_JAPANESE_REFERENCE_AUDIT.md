@@ -7,7 +7,7 @@ generation: V2
 phase: 5
 specialist_number: 17
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation and comparisons in §§4, 10–11, 15, 24, 26, 28, 35, 38–40 and 46 including original-speed Mandarin WEB excerpts; E01 native-frame alignment correction under TBHX-AV-E01-001, with selected original-speed Mandarin WEB returns under TBHX-AV-E08-001 CY1–9
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation and comparisons in §§4, 10–11, 15, 24, 26, 28, 35, 38–40 and 46 including original-speed Mandarin WEB excerpts; selected original-speed Mandarin WEB returns and native text checks under TBHX-AV-E01-001 LL1–11 and TBHX-AV-E08-001 CY1–9
 canonical_home: 03 V2 Specialist Syntheses/03 Language Audio and Visual Form
 acoustic_scope: Lexical/discourse voice is canonical; pitch, timbre, breath, tempo, vocal placement, laughter, singing technique, and complete character-acoustic profiles remain outside this document unless directly auditioned in a cited local evidence artifact
 primary_claim_keys:
@@ -155,7 +155,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-18
 last_updated: 2026-12-21
-revision: AV-2026-12-21B
+revision: AV-2026-12-21C
 ---
 
 # Mandarin Dialogue, Voice, Naming, Register, and Japanese Reference Audit
@@ -171,7 +171,7 @@ The word **voice** has two different meanings and they must remain separate:
 1. **Discourse voice** — vocabulary, sentence type, self-reference, modality, address, register, metaphor, habitual contrast, and the social position from which a character speaks.
 2. **Acoustic voice** — pitch, timbre, breath, tempo, vocal placement, hesitation, laughter, crying, whisper, projection, overlap, and sung performance.
 
-This document is canonical for the first category. **Revision AV-2026-12-21B** extends A and draws on direct listening with sampled moving picture and native stills in selected passages (links in §§27, 38–40). W is seconds on the Mandarin WEB source clock. Acoustic claims remain local to the audition record. Document 19 has the comparative responsibility. No uninterrupted full-season audition is claimed.
+This document is canonical for the first category. **Revision AV-2026-12-21C** extends A and B and draws on direct listening with sampled moving picture and native stills in selected passages (links in §§4, 27, 38–40). W is seconds on the Mandarin WEB source clock. Acoustic claims remain local to the audition record. Document 19 has the comparative responsibility. No uninterrupted full-season audition is claimed.
 
 The governing thesis is:
 
@@ -295,6 +295,10 @@ A publication-grade Mandarin quotation requires:
 
 The preserved alignment exceptions require explicit revision when source inspection changes their diagnosis. **E01 correction (`TBHX-AV-E01-001`, 2026-10-25):** legacy cue 134 retains the eye-color caption across an interval containing several changing Chinese hardsubs. Native WEB stills at 08:04.000–08:05.000 show the hair/voice comparison, at 08:09.000 Trust taking great effort to build, and at 08:13.000 its rapid destruction. The Japanese Trust text is therefore not established as unrelated: it can correspond to Chinese material omitted by the collapsed OCR cue. The supplied granular §5.2 and compact curated repair themselves disagree, so the latter is not accepted as a complete verbatim restoration. The [E01–E04 audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) and current language-ledger erratum preserve the source samples and earlier ALE-001 diagnosis. Other E01 and E04 strings contain OCR contamination around remembered names or insults. Japanese and context can establish broad sense without manufacturing a quote that was never securely reconstructed.
 
+**December return.** Use the two native lists in [LL2 of the opening-arc review](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md). Cue 117 swallows a change of speaker, a rebuke and a man's discovery of his own reported suicide. Cue 134 contains six displays. One observation about the eyes, one about hair and voice, a warning in three parts, then the beginning of a new thought. Keep the individual men behind the first two assessments qualified. Japanese 137–141 helps with the sequence. It cannot supply exact Mandarin word boundaries or turn the assessment of a voice into demonstrated vocal identity.
+
+Listen for “VCR” and the English title. The pictures at W111.625 and W113.333 give `视频` and `凸变英雄X`. The Chinese writing can be perfectly clear and still conceal a switch of language (LL1). At W812–823 separate his account of how much Xiao means in his life from her encouragement on the laptop (ALE-002). At W1150.500 a question in one caption combines `你看看你` with `有什么可以被大家瞩目的地方`, displayed separately at W130.708 and W132.250. Recover the question in ALE-003 from the picture and the voice, without assuming a repeat of the same recording (LL4).
+
 Spoken Mandarin `ta` also does not acoustically distinguish `他 / 她 / 它`. When the visible hardsub chooses a written pronoun, that is textual evidence, not phonetic evidence.
 
 At E06 W1104.5 Qishi's English **Bingo** is rendered `答对了` on the Mandarin picture. The sense is close. Quoting the hardsub as spoken Mandarin would erase the switch. At W1117–1118 the objection `天方夜谭` survives listening. Treat glyph verification, restoration of missing material and agreement with performance as three different tests (formal §17.2).
@@ -312,12 +316,14 @@ The season’s strongest recurring grammatical chain uses being, emphatic equiva
 - `你是谁不重要` — who you are is not important;
 - `现在的我就是奈斯` — the present me is Nice;
 - `你并不是奈斯` — you are not Nice;
-- `我其实不是奈斯` / `我并不是奈斯` — I am actually not Nice;
+- `我其实不是奈斯` / `我并不是奈斯` — I’m actually not Nice / I’m not Nice;
 - `我叫林凌 / 是一个普通人` — my name is Lin Ling / I am an ordinary person;
 - `我是奈斯` — I am Nice;
 - `我是谁` — who am I?
 
 The opening line `你是谁不重要` is not merely rude management language. It is the grammar of replaceability. The person’s biography becomes irrelevant so long as the role remains publicly continuous.
+
+A week later `我怎么就被自杀了` takes that loss of authority into the verb (E01 W424.792–426.500, LL2). Who gets to be the agent of `自杀`, killing oneself, if it can be done *to* you? Lin can object in the first person to an account in which he has ceased to exist. Japanese 119 keeps the incredulity at suicide and loses the jarring passive. Read the FOCUS item about a fatal accident, the jump headline and the manager's explanation separately.
 
 Lin’s E01 `现在的我就是奈斯` should not be rewritten as pure false consciousness. `现在的我` marks a present-tense appropriation under duress: the current self is taking up the role because action appears impossible otherwise. Later negation does not erase that moment; it makes the appropriation answerable.
 
@@ -599,6 +605,8 @@ Xiao Yueqing’s `我很清楚自己不想要什么` is one of the season’s mo
 
 The sentence refuses the demand that a person produce a complete replacement life before leaving an imposed arrangement.
 
+The voice travels farther than the woman. The E02 turn by the suitcase (W1232–1239) returns in pieces at the new tenth floor in E03 and in the lift in E04. Compare the repeated sound and changed spacing in LL8. The image can put Lin where Xiao stood, an employee unsure what comes after the job. Quoting her words as his at E04 W618–626 would take the decision away from the one person who has acted on it. His reply is to reproach himself and formulate a positive desire of his own.
+
 Qīng’s `我不是什么英雄` and the Japanese `ヒーローはやだって` similarly distinguish categorical denial from reluctance about one assignment. A-Hu’s `我不愿当小丑` rejects an imposed representational role before he has fully defined the hero he will become.
 
 Negative formulations are not analytically deficient. In a world where institutions speak for bearers, knowing the boundary may be the first available form of authorship.
@@ -612,6 +620,8 @@ Negative formulations are not analytically deficient. In a world where instituti
 E10 distinguishes `事实` and `真相`; E04 distinguishes factual exposure from self-authored confession.
 
 A story may contain true facts while omitting causal provenance or stripping the affected person of standing. God Eye reveals real substitution. Lin’s confession differs because he supplies his name, chronology, complicity, refusal, and subsequent action.
+
+At E04 W1293–1313 Lin sets `打假` against `造假`. The man in the business of exposing fakes has made a fake himself. God Eye’s `彼此彼此` returns the accusation before `憎恨` names the feeling (cue 252, W1312.125). The dummy lets Lin make the point in anger. It also lets God Eye appeal to a common experience. A moment earlier Lin addressed his answer about direction to the figure he took for Xiao. We get no acknowledgment from her (LL8).
 
 The language of `本意` and `契机` also matters. Intent and occasion are not the same as consequence. A character can have one original intention while an event becomes the occasion for a much larger public effect.
 
@@ -658,13 +668,13 @@ The Japanese `予定調和 / 巡り合わせ` strengthens the fate and arrangeme
 
 Lin’s register begins in subordinate creative labor: clients, revisions, payment, overtime, and managerial insult. The Nice body gives him public declarative formulas before he possesses secure authorship over them.
 
-His development can be tracked linguistically:
+Track the different speakers as well as the successive pronouns.
 
-`现在的我就是奈斯`
-→ `你并不是奈斯`
-→ `我其实不是奈斯`
-→ `我叫林凌`
-→ ordinary-person and real-hero language.
+`现在的我就是奈斯` (Lin, E01 W1271.167)
+→ `你并不是奈斯` (Xiao at breakfast in E02)
+→ `我其实不是奈斯` (Lin to Firm Man in E03, joined across a hesitation), then `我并不是奈斯` (Lin to Juān jiě, E04 W599.375)
+→ `我叫林凌` (publicly, E04 W783.917)
+→ `是一个普通人` (W785.875).
 
 Original Nice moves in the opposite direction:
 
@@ -675,6 +685,8 @@ aspiration and Smile’s teaching
 → `我是谁`.
 
 The distinction is not one bearer being real and the other fake. Lin becomes able to keep person and role distinguishable. Original Nice loses every stable identity outside the role.
+
+The new public introduction is almost as spare as the one at home (E02 W519–522, LL6). It adds a description. The boss had made being an ordinary person the end of an argument. Lin can start one there. Hear the name before the description on all four presentations (LL8). The manager will have to use that same name when she reports the recovery of Trust. The advertisement’s `人人也皆可为英雄` (W529.667) comes back shorter in his mouth under attack (`人人皆可为英雄`, W995.833). Whether he can be heroic has become a question for someone who knows what he is called.
 
 ---
 
@@ -692,6 +704,8 @@ Her most important statements are not romantic declarations but boundary claims:
 
 Official English foregrounds Moon as the hero-facing identity. Current analysis should use Xiao Yueqing when private personhood, consent, or relation is at issue.
 
+Her name is already in the fight. Restore `为了潇月卿` at E04 W868.500, after two conditional concessions about what Lin could lose. She will get to introduce herself, `我叫潇月卿`, in another place under the credits (W1354, LL8–9). Compare the viewer who needs reminding of Lin's name before she can cheer him. Assigning that cheer to Xiao would invent a reply.
+
 At E24 W62–89 the two death reports make names matter again. The report of suicide concerns Nice. The item on Xiao Yueqing names her as the subject of a different report and the beneficiary of the promise of justice. Attach `为潇月卿讨回公道` to Shang De's assurance. At W107.625 the bulletin gives Lin `正式和树人集团合作`. Translate as formal cooperation. Japanese `正式契約` narrows this to a contract. Neither supplies “as Nice” ([E24 audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6).
 
 ---
@@ -705,6 +719,8 @@ She can describe Nice as a brand, Xiao Yueqing as an accessory, coercion as cont
 `娟姐` itself locates her through a familiar-respectful senior-woman address. Official English Miss J supplies a stable role surface but loses the exact relation encoded by `姐`.
 
 Her voice is one of the clearest examples of institutional language sounding intimate without ceasing to be managerial.
+
+At E04 W418–436 she addresses `尚总`. The change in filtering matters as much as the title. We hear the impatient order to stop the broadcast at a distance, then her assurance at a distance. The much closer low voice forecasts the loss of the fighter's power. Give that warning to Shang De, with its condition (LL8). At W1273.125 her proposal to put the blame on Qishi is her own. Restore `把锅扣给启士` between the Trust report and the statement about attention.
 
 ---
 
@@ -937,6 +953,8 @@ The secondary witness is strongest when it helps select among several plausible 
 
 ## 38. Japanese reference function III: independent localization
 
+For Japanese keep the site and the aligned lines separate. In E04 cue 61 `トゥルーアイ` belongs to the remembered host introduction. Cue 65 uses `ゴッドアイ` when the manager is discussing the two people whose memories she wants to remove. Compare Mandarin `真相之眼 启士` in E01 (W614–616), the rejection of `启士` for `天眼` in E02 (W1378–1384) and E04's news strap W94.875 (LL3, LL8). The list below records official market labels.
+
 Many Japanese names are not phonetic reproductions of Mandarin. They are edition-specific adaptations:
 
 - `天眼` → `トゥルーアイ` while official English uses God Eye;
@@ -945,6 +963,8 @@ Many Japanese names are not phonetic reproductions of Mandarin. They are edition
 - `不倒` → `スタンド` while official English uses Firm Man;
 - `阿虎` → `トラ` while official English uses Ahu;
 - `默杀` → `黙殺` while official English uses Ghostblade.
+
+The E04 alignment also gives `クラッシャーボーイ` at 51 and `鉄拳` at 56. Mandarin has `忘仔` in the report and `铁拳` for the fighting reputation and in the cast list (LL8).
 
 These are not contradictions to solve by choosing the most literal label. They are evidence that hero identities are re-authored across markets.
 
@@ -976,6 +996,10 @@ The audit’s central discipline is to preserve the difference rather than harmo
 ---
 
 ## 40. Speaker labels, alignment, and false certainty
+
+**E01–04.** Use LL2–8. Qishi is `启士` on both the big name graphic and lower caption in E01 (W615.833), the cast card (W1257.917) and in the E04 comments. In E02 W882–887 Wreck says the conversation already gave him reason to distinguish his opponent. Restore `他的拳` before `只有我最了解` (W1028–1032). In E03 restore Wolf Girl's `还给我` (W1022.417). The adult she asks for can say `做自己就好`. In the E04 return hear `做你自己就好`. A recurring thought can change by a syllable.
+
+In E04 give God Eye the cheap-believers taunt and probably the preceding power-loss remark (W714–730). The speaker is clearer than the referent. Separate the request for the name, the named cheer (W1109.875) and the professional question about a hero name (Japanese 287–291 supports Micky). Keep `为` on the screen against probable `给` in the voice at W991.125. The meaning of the refusal to require applause is secure.
 
 **E05–E07 source controls.** See the [formal audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§15–20 and the limits in §46.
 
@@ -1024,7 +1048,7 @@ The most recurrent semantic responsibilities are similarly heterogeneous:
 
 Twenty current English fields remain intentionally unresolved, pending, or inapplicable, mostly around minor persons, historical identities, addresses, items, and organizations. Japanese coverage is broader in some of those cases, but external Japanese aliases cannot manufacture absent Mandarin legal names.
 
-The Phase-5 synthesis pass took the crosswalk to **v2.1** without a row merger. **v2.2** keeps the 77 keys, advances source bounds and resolves the E21 reference at NM-008 (§38). **v2.3** keeps those keys and updates the E08–10 evidence, including Ken and `小青`. The crosswalk remains `active_provisional` pending the Phase-7 claim-to-source audit and Phase-9 freeze.
+The Phase-5 synthesis pass took the crosswalk to **v2.1** without a row merger. **v2.2** keeps the 77 keys, advances source bounds and resolves the E21 reference at NM-008 (§38). **v2.3** keeps those keys and updates the E08–10 evidence, including Ken and `小青`. **v2.4** separates the FOMO handle and the later addresses, as well as two Japanese witnesses to Qishi’s designations. The crosswalk remains `active_provisional` pending the Phase-7 claim-to-source audit and Phase-9 freeze.
 
 ---
 
@@ -1087,7 +1111,7 @@ A first combined mention may make the mapping explicit: “Liang Long / Dragon B
 The following should not be “solved” for convenience:
 
 - X’s civilian/personal name;
-- the source-Chinese legal-name characters for Zac;
+- the source-Chinese legal-name characters for Zac beyond the handle `阿扎-Zac` and cast form `阿扎` at E04 W1187.250 and W1360.500;
 - Mandarin personal names for Xiao Qiang’s mother and the Johnnies’ manager;
 - the personal name behind the redaction on Firm Man's file (the E21 Japanese reference itself is resolved in §38),
 - the personal identity of the historical E-Soul credited in the Zero narrative;
@@ -1179,6 +1203,8 @@ A later acoustic claim becomes synthesis-grade only when the evidence record ide
 This requirement prevents a familiar analytical error: converting a memorable local delivery into a permanent character essence. Queen's collapse, Ghostblade's silence, Qīng's singing, and X's workmanlike refusal may each have strong local acoustic force while still requiring comparison across public, private, crisis, and recovery contexts.
 
 Formal §§15–20 supersede the October source limits for the cited passages of E05–E07. Use §20 for the remaining limits on AV-D01–07. The second concert view supports Xia Qing as listener. A distinct reaction by Lucky Cyan to the duel remains unverified. A singer’s ability to reach an audience acoustically would not establish that she can see the arena. Document 19 retains the sound and public-voice synthesis.
+
+LL1–11 extend the direct returns to selected E01–04 passages, especially §§4–5, 19–20, 23–25, 38 and 40 here. A printed claim of vocal resemblance and a recurrent recording are very different kinds of evidence. Keep both separate from an acoustic profile of a bearer.
 
 CY1–9 supersede the intake limits only for the cited E08–10 passages and comparisons. In particular a mouth moves without intelligible words in E09. The E10 return makes an accusation available to viewers. It cannot put those words on the earlier soundtrack or certify how much Luo heard (CY5, CY7–8).
 

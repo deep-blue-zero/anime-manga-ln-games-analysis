@@ -17,7 +17,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-16
 last_updated: 2026-12-21
-revision: AV-2026-12-21B
+revision: AV-2026-12-21C
 ---
 
 # To Be Hero X V2 — Targeted Audiovisual Evidence Ledger
@@ -373,7 +373,7 @@ The ten V1 bundles covering E01–E04 and E08–E24, together with seven separat
 
 | Permanent entry | Evidence packet / full matrix | Current transition | Accepted result / limits | Actual propagation / retrieval |
 |---|---|---|---|---|
-| `TBHX-AV-E01-001` | [E01-E04 audit](Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) | `REVISE / PRESERVE` | Correct E01 cue 134 interval-collapse diagnosis and current twenty-first tournament ordinal; preserve Moon fate and exact bearer uncertainty. | P2-CR-C08; language/Doc 17; chronology; Specialist 01 |
+| `TBHX-AV-E01-001` | [E01–04 audit](Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) | `REVISE / STRENGTHEN` | LL1–11 restore E01 117/134, separate witnessed and public acts, revise the E04 attribution, poster and offer. Keep the 21st tournament and the limits on the attack. | P2-CR-CH01, CH02, L09, P09, R09, C08 and LL11 |
 | `TBHX-AV-E08-001` | [E08–10 audit CY1–9](Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) | `REVISE / STRENGTHEN / OPEN` | A coming concert, the director's accusation heard on return, family performance and two distinct messages. Commission names Fear. E09 words and shielding remain open. Civilian X and counter limits under `TBHX-AV-E09-001`. | Claim §12 C04/CH04/R11/P11/F06/F09/F16/N09 and CY9 → topical corrections, 08, 17 and 18–19 |
 | `TBHX-AV-E11-002` | [E11-E12 audit](Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) | `PRESERVE / REVISE` | Retain existing Queen crisis and relational recovery; reject compact speaker, tournament-history and exact-time errors; keep granular corrections distinct. | P2-CR-CH05/06, R03; existing E11-001 remains independent |
 | `TBHX-AV-E13-001` | [E13-E14 audit](Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md) | `STRENGTHEN / REVISE` | Native gym display 11→10 and extraterrestrial-material briefing support local constraint/exception; future drug proposal is not completed production. | P2-CR-M04/05/11, CH07; Documents 17–20 queue |
@@ -395,6 +395,8 @@ The [integration checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAI
 **PR339 review follow-up (2026-10-25):** `TBHX-AV-E08-001` now propagates the E10 formal-naming qualification to all four affected topical homes: Chinese language, mechanics, chronology and institutions. The three newly qualified homes retain historical `TF-E10-01/05`, the E10 non-findings and `TF-E14-01` naming backreference, chronology E10 item 13, and `IP-E10-06`, with explicit current errata superseding their scene-specific Fear Particles wording. Source samples WEB 23:49.000/23:50.200 display `联合会正式把它命名为 / 恐惧`. These stills establish displayed text at the sampled moments; they do not disprove particle terminology elsewhere or certify acoustic delivery. The [checkpoint](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAINING_ARCS_GEMINI_AV_INTEGRATION_CHECKPOINT.md) records this review propagation.
 
 **AV-2026-12-21B · `TBHX-AV-E08-001`.** The [direct review](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E08-E10_DIRECT_AV_CHECKPOINT.md) extends this packet in place. CY1–9 supply the observations, alternatives, methods, timings and 18 decisions. The earlier receipt describes intake only. Original-speed WEB audio now confirms the name `恐惧` too. `E08A-D1` supports only the dates, roles and local wording identified. `D2` remains satisfied for identity. `D3` supports the order of gestures and the two games. The director's protective intent and any load remain open. `D4` narrows E09's withheld speech to a loss of intelligibility with continuing sound and separates the interrupted courtyard from the ending beat. Keep the title and recording limits in CY8. `D5` remains optional. `D6` requires the separate publication checks.
+
+**AV-2026-12-21C · `TBHX-AV-E01-001`.** See [LL1–11](Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) with the [receipt](../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E01-E04_DIRECT_AV_CHECKPOINT.md). For E01A-D1 use the measured and heard sequence at the shore. Leave the exact projectile, shooter, wearer, orders and outcome open. D2 is satisfied for the caption runs and local audition. Individual voices in the second exchange remain qualified. D3 supports the specific labels, names and dates tested, including FM1–3, with location, official alias, company and legal name limits. D4 supports the specified movements and acoustic comparisons, including the waking sequence at the corrected location. Keep the remaining speaker, song, mechanism and hearing limits in LL11. D5 stays optional and D6 requires separate publication checks. No new packet.
 
 ## TBHX-AV-E09-001 — E09 nighttime coin donor and the E24 retrospective coin montage (2026-10-25)
 
@@ -424,10 +426,12 @@ This queue records sequences where continuous audiovisual review is likely to ch
 | **3** | E14 | DJ Shindig's takeover of Glimmer Lab from onset through Luo Li's resistance | Is coercive synchronization principally rhythmic, vocal, spatial, or all three; how does Luo Li change the medium of efficacy? | Luo Li specialist; audio/form; mechanics |
 | **4** | E15 | young Wang Yi noise/quiet formation plus an adult Ghostblade phone/silence sequence | What does negative space actually sound like, and how does silence force others to author meaning? | Ghostblade specialist; language/voice; audio/form |
 | **5** | E09 | one musically complete Qīng/Luo performance, ideally including `My Color` context | How does relational musical space differ from later Lucky Cyan institutional performance? | Lucky Cyan specialist; Phase-5 music/voice |
-| **6** | E04 | Lin's public self-disclosure/reclamation with Xiao Yueqing reaction | At what audiovisual point does public performance become answerable self-authorship rather than dispossession? | Lin/Nice/Moon specialist; personhood; language/voice |
+| **6** | E04 | Lin's public disclosure, Xiao Yueqing in recollection, audience response and the dummy | At what audiovisual point does public performance become answerable self-authorship rather than dispossession? | Lin/Nice/Moon specialist; personhood; language/voice |
 | **7** | E16 | family/dinner sequence through onset of shared Fear contamination | Does individual distress visibly/sonically precede shared contamination, supporting amplification over invention? | mechanics; relationships; audio/form |
 
 **Current returns, 2 and 5.** For 2 use CY6–7. A recording reaches the room before Luo has put down the stand. His reaction precedes touch. Distinguish cabin voices, their pictured counterparts, the earlier room and what people later hear reported. For 5 use CY2 and CY4–5 with CY8. Hear the E09 night number from first chords to decay, including the room, against an earlier partnership on stage and a later solo arena address. This answers the comparative question. No unbroken two-voice performance is established. A separate complete take remains outside this finding.
+
+**Return 6.** Withdraw the premise of a live response from Xiao to the disclosure. Use LL6 and LL8–9. His name can reach her privately in E02. Her earlier voice returns in the lift. He acknowledges what he enjoyed, names her as his reason and insists on protection through public disbelief. The attack and visor warning precede a viewer's named cheer. A supposed captive turns out to be a dummy. Xiao answers a question about her holiday at the shore. The different listeners matter to what he can achieve with a declaration.
 
 ### Lower-priority rule
 

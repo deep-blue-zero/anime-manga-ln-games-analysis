@@ -11,15 +11,15 @@ status: canonical
 source_boundary: Mandarin-primary audiovisual Season 1 E01-E24; frozen episode readings, frame/contact-sheet evidence, motion/video audits, credits/epilogue audits, and the E24 future-facing credits-coda audit
 visual_status: Full-series formal stabilization complete
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03B preserves verified local audio/performance evidence but does not claim a fresh full-season acoustic audition
-audition_addendum: Original-speed Mandarin WEB excerpts and timing tests in §§2C–2D
+audition_addendum: Original-speed Mandarin WEB excerpts and timing tests in §§2C–2E
 legacy_id_policy: Phase-1 VF identifiers are episode-local and may repeat; current full-series findings use unique P2-VF identifiers
 targeted_av_evidence_ledger: TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
-post_t03b_addenda: 4
+post_t03b_addenda: 5
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-21
-revision: AV-2026-12-21B
+revision: AV-2026-12-21C
 ---
 
 # Visual, Audio, Motif, and Form Ledger
@@ -154,6 +154,17 @@ Use [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TB
 - **E09 VF-037–042.** The bent arm above the pair at the wreck is compatible with protection. The cut and occlusion withhold the load (W513–547). A gentle performance at night contains the earlier warm room. The fuller sound by day crosses into scenes where the mouth cannot be producing it. It recedes abruptly at a phone (W930.5–931). By the radio a different absence matters. At W1174.250–1177.042 a mouth moves without intelligible words while the mixed track stays active. The song swells into a venue still in the future at the time of the announcement. Withdraw the literal relay in VF-041. From W1329.667 two returns to the stage divide the courtyard sequence. Black at W1366.583, new beat by W1368.
 - **VF-E10-01–05.** One tableau returns to disclose the accusation (W361–387). Another returns to show the geometry of the throw (W1212–1222). In between, equipment can pass from a tablet presentation to a usable tool through a set of cuts. The familiar clover turning, contact region, square cover, jets and a reverse recoil support an echo of E08 W1399–1416. No proof of the same ball, intact guitar or circuit.
 - **VF-E10-06–08.** Hands under the child multiply as the child turns back to them. Two requests can coincide in the ear while different people occupy the upper and lower captions. The goodnight reaches the old warm room before the return to Luo's tears in the hall. Release of the stand, offered palm and clasp come in that order (W1306–1396). Before the report can tell us about recovery we have heard him risk a joke. The report tells us about rank and the institution. No clear shot here identifies the director in a wheelchair. The warning that follows crosses to Shang De without assigning him Micky's voice (W1430–1457).
+
+## 2E. A return can change the listener · AV-2026-12-21C
+
+See [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) for timed samples, direct audition at 1× and native checks. W counts seconds on the Mandarin WEB clock. The following limits govern reuse of the early record.
+
+- **E01 VF-001, 003–004, 007–010.** The boss can call for the music to stop. An advertisement can stutter after Nice steps off the ledge. Lin can stutter independently. Men hold his wrists as the open pose takes shape. In the fight a general message of encouragement gains his private name. The hand he has put to glass can meet another in the imagery. Keep the memory, the sounds available to us and any shout heard at the venue distinct (LL1–4).
+- **E01–02 VF-010, 013–019.** The blood seen on turning at the bed, the frontal view in the waking passage and the pictures recalled as he approaches the bed have different jobs. Two returns of ten pictures each at E02 W240.583–240.958 and W241.167–241.542, four dark ones between. The blood at the wedding can elicit a credible offer of treatment before Xiao identifies the prop. A television can complete an answer for Lin while he stands there. A different screen can help Qishi match two identities (LL3, LL5–6).
+- **E03 VF-012–018.** The child braces a thigh. At the monument the two men appear under the same load before the coverage singles out one. The second announcement makes the number precise and the lift can repeat it. In the near hush at W1015–1020 the skull face, white and return to volume leave the girl's cry exposed. The ensuing book view can put the woman back into the tale. Keep the remembered fire and the comic account of an upright bed distinct (LL7).
+- **E04 VF-025–032.** An advertisement changes purpose, a sentence changes loudness and apparent distance across four presentations and the screen giving us the name also carries doubts. A white streak survives the loss of the role. The woman who cheers is probably the one who had called for silence (W71.250, W614.708, W764, W1086–1110). The cheer answers an attack already under way. Lin still has to contend with an opponent when power seems to return. Keep the exact finishing blow open. At W1334.208 both poster states can be seen. The number crosses corners. `#04` and the English title persist over black (LL8).
+- **E04 VF-033.** Lin offers the device and still has it at W1455. Cyan trace, visible spray at W1450.708 and a measured rise in the report at W1450.777. The rise need not be the onset. The reverse shows spatter on Lin. A wet impact, rough ringing and a crested figure in an uncertain view. No launch, shooter, bearer or outcome established. Compare the low pulses and shrill break across E01–02 (LL5, LL9).
+- **LL10.** `INERTIA` near the end of E01 and near the start of E02. `KONTINUUM` at the ends of E02 and E03. The Nice theme appears to return as the crowd calls Lin's name. The same delay fits five blocks across the fights. It fails for the tested passage in the car. Song credits can persist over another piece of music.
 
 
 ## 3. Representational regime taxonomy
@@ -479,7 +490,7 @@ Enclosure can protect, isolate, observe, discipline, or preserve intimacy. Its m
 
 Portals, doors, water surfaces, shutters, roads, stage entries, and representational thresholds recur around identity change.
 
-Xiao's wormholes begin as Nice-dependent relational architecture and end as practical freedom. Luo Li's faceplate controls the threshold of recognition. E23's `01` block sits between relational belief and chosen declaration. X moves combat from pavement to wall and subjects from flat to volumetric space. E24 moves from bar to history-space and from causal archive to tournament.
+Xiao's wormholes begin as Nice-dependent relational architecture and open onto travel and the risk of being stranded. Luo Li's faceplate controls the threshold of recognition. E23's `01` block sits between relational belief and chosen declaration. X moves combat from pavement to wall and subjects from flat to volumetric space. E24 moves from bar to history-space and from causal archive to tournament.
 
 Thresholds matter because the season rarely treats transformation as a single completed state. Characters cross into roles, leave them, re-enter them, or become trapped when the threshold closes behind them.
 
@@ -538,7 +549,7 @@ Objects repeatedly carry information that public moving images omit. Their signi
 | Object / class | Principal route | Stabilized function |
 |---|---|---|
 | **Red scarf / statue** | Firm Man and Wolf Girl | mobile relational gift versus rigid civic doctrine; neither alone contains the whole person |
-| **Wormhole device and luggage** | Xiao Yueqing | ability shifts from Nice-dependent constraint to practical self-directed movement |
+| **Wormhole device and luggage** | Xiao Yueqing | ability shifts from Nice-dependent constraint to a new destination, with a return journey still at issue |
 | **Mask** | E-Soul / Yang Cheng | repeatable hero form that can preserve recognition when voluntarily inhabited |
 | **Guitar and songs** | Luo -> Qīng -> public stage -> Wang Yi/Nuonuo | portable relation, labor, testimony, public recoding, and accessibility |
 | **Recorder / recovered sound trace** | Qīng arc | lets the dead or absent return as indexed persons rather than public functions |
@@ -803,7 +814,7 @@ Motion confirms the pause between X's epic claim to defy fate and the mundane co
 
 | Case | Secure current function | What remains deferred |
 |---|---|---|
-| E01 opening presentation | music belongs to a controllable media presentation | exact score style and later recurrence |
+| E01 opening presentation | an order to silence the music enters the mix | exact boundary of the presentation (LL1, LL10) |
 | Yang / E-Soul | public speech, acting, chant, and rescue action are crosscut as competing hero stages | public/private vocal profile, chant dynamics, score bridge |
 | Qīng / Luo | song and guitar preserve relation, support labor, attract public belief, and become professional stage material (CY2–8, including credit and reuse checks) | vocal technique, melodic analysis, full lyric audit, instrumentation |
 | DJ Shindig | rhythm/performance and coercive synchronization are structurally continuous | precise musical syntax, processing, motif recurrence |

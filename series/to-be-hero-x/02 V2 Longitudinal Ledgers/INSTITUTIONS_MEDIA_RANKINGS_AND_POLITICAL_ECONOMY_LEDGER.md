@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-revision: AV-2026-12-21B
+revision: AV-2026-12-21C
 ---
 
 # Institutions, Media, Rankings, and Political Economy Ledger
@@ -927,6 +927,15 @@ Read IM-032–037 and IP-E10-01–07 under [CY1–9](../04%20V2%20Evidence%20and
 - Ken is the one selling independence as desirable to an audience (E10 W93–108). She also reports a Trust low, the risk of dropping off the rankings and ticket refunds (W576–594). No secure exact rank on the tablet. The risk of seeming guilty counts against cancellation for Micky. He tests what a press conference could prove. Ken proposes sending someone else. Micky endorses the trip and sees an opening for recovery (W725–744). Keep their positions distinct from Qīng's purpose in making it.
 - An earlier request for discretion gives the director power over what he tells Luo. The return to the private approach at W361–387 is the best source for the charge. The radio scene alone supplies no words at the mouth close-up. After the crisis Micky's warning carries across a cut. Comparison with E03, E11 and E24 identifies Shang De at the warehouse. The pictured visitor neither delivers the warning nor discloses the extent of his interest. Keep any specific operation open.
 
+### AV-2026-12-21C · Who is in a position to act?
+
+Read IN-019–024 with [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md), especially LL8. W counts seconds on the Mandarin WEB clock.
+
+- E01 W316–431. On a call to `尚总`, news of one man's death can become a remark about fans missing him. Later the manager can tell a living man how he died. Keep the distant party's knowledge and the reach of the second account open.
+- E04 W314–376, W411–486. Juān jiě proposes to erase God Eye's and Xiao's knowledge. Neither erasure is demonstrated. `忘仔` is Wàngzǎi, famous for `铁拳`, also a sobriquet and the cast designation (W1360.500). Keep the Japanese names in their own witness. Shang De orders interception of the broadcast about the boxer. The reply comes over the phone. His forecast of depletion depends on the spread of the allegations. The defeat makes it persuasive without verifying the precise loss or the charges.
+- W529–546. The agency uses an advertisement from the mailbox. `最新` on screen, probably `最先` in the reply. Leave its order in the queue open. Compare Juān jiě's later undertaking to blame Qishi while attention is elsewhere (W1273–1277).
+- W1187–1210. Zac wants to sign Lin. The line carries into another room. Current comparison with E07 supports Yan Mo as the library viewer. The question about the name sounds different again, likely Micky's. No acquisition by FOMO follows from that attention. The return to the old Trust level is a report to Shang De. Tenth place is retained according to the news. Separate the poster from the episode title at W1331–1339.
+
 ### Current source qualifications — E18 research display and E24 public ranking account
 
 Post-freeze qualification (2026-10-25; [SUB-06](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md#sub-06)): the supplied E18 frame at nominal WEB **17:20** shows a humanoid in a purple tank with `FUSION IN PROGRESS`, `LOADING` and experimental-data/completion-rate UI. This strengthens the visible research/engineering context. The image alone leaves operator, institutional ownership, production scale and the complete clone-production chain open; adjacency to another character or project cannot assign those responsibilities. Exact 30/78 telemetry is unverified.
@@ -1210,7 +1219,7 @@ Media therefore cannot be classified globally as emancipatory or corrupt.
 
 The same live visibility that protects Xinya's neighborhood can later convert distributed action into a singular A-Hu hero myth.
 
-The same investigative exposure that returns authorship to Lin can become coercive if the exposer seizes control over the subject's disclosure.
+God Eye can force the occasion of disclosure and lie about a hostage. Lin claims his part in the deceit in words of his own. Other people have to work out which of his deeds to credit to him (E04 LL8).
 
 The institutional test is:
 

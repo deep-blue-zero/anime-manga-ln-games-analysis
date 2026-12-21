@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-revision: AV-2026-12-21B
+revision: AV-2026-12-21C
 ---
 
 # Broadcast Order and Diegetic Chronology Ledger
@@ -919,6 +919,15 @@ Use [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TB
 - **E10 items 1–4.** Broadcast first supplies DOS's pitch. The driver recalls the performance before the visit (W238–297). Leave the date of the pitch open. Qīng reports what she was told about Luo and disputes his death. Luo is inside (W325–362). The cut from him by the door to the director leaning in most likely **returns to the earlier E09 disclosure**. The matching room, mouth, eye and sound leading in outweigh the apparent order after the gate closes. The accusation reaches the viewer here. No exact account of what Luo heard then. Separate Liu Zhen’s earlier placement of the child from his later request for continued discretion.
 - **E10 items 8–14 and cautions.** The disc and search precede the console attempt. The stand comes down before Qīng uses the game. Water and renewed light precede the rush of cabin sounds, the family song and the return of the E09 room (W1091–1365). The room can explain familiarity without a proved memory. The clasp comes before the report of release and seventh place. The report names Fear. Micky’s warning carries into the warehouse. Shang De is identified there retrospectively by appearance. A glimpse of him does not date a research programme.
 
+### The time it takes to answer · AV-2026-12-21C
+
+Use [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) for these qualifications, in Mandarin WEB seconds. Keep the early records as evidence of disclosure order.
+
+- **E01 items 5–12, CH-E01-A.** The fall and witness removal precede the new assignment. `一周后` (W412.875) accompanies the question about Nice and the discovery of the employee story. The laptop address to dreamers precedes the more personal soundtrack of the fight. Lin adopts Nice in the car. The bloody bedroom comes after the tower tour (LL1–5).
+- **E02 items 2 and 6–13.** The disputed wake comes at W224–246, well past the credits. The name exchange precedes `ONE MONTH LATER` (W552.917). The talk of making advertisements passes into the proposal with `一周后` (W663.708). At the wedding `一周前` takes us back to the planning (W763.750). These markers improve on “multiple days” without dating every scene or measuring uninterrupted confinement. Wreck claims recognition from conversation **before** the memory of the friendship. Lin discloses the suicide before the later appeal to the fist. Staged injury, prop disclosure, thanks, memorial request and demonstration of a changed destination precede the question of direction (LL4–6).
+- **CH-013 and 018–021.** Use FM1–2 for Year 34. The crisis gets Nice into the ten. The bulletin that says last week and the display give tenth place. The lift makes the change of tenant audible. Xiao's words return after the doors close. Public talk of her survival answers an apparent hostage image. E04 W98.375 already includes doubt about its authenticity (LL7–8).
+- **E04 items 5–16.** Depletion is a conditional forecast. Item 7 combines speakers. Xiao’s words recur after Lin’s denial. The change in appearance has already begun. Exposure precedes the four presentations of the name and ordinary status. One conditional reattribution of the wedding precedes further ridicule. The named cheer comes after Lin has begun to reverse the fight. Report of recovery, answer to the dummy and disclosure of the trap follow the decisive lunge. The capture and rank report precedes Xiao’s own introduction. Add the interrupted offer and the attack before the fifteen-day card at W1468.500 (LL8–9).
+
 Phase 2 therefore preserves two distinct maps:
 
 1. **broadcast revelation order** — how the viewer learned the world;
@@ -1066,7 +1075,8 @@ This is now the strongest full-series placement of E20–E23: **causally before 
 → `Lin is manufactured into Nice`
 → `Lin and Xiao Yueqing negotiate the inherited roles`
 → `Lin rejects and reworks Nice`
-→ `public disclosure and reallocation of Trust`.
+→ `public disclosure, contested reception and reported return of Trust`
+→ `island reunion and attack / 15 days to tournament 21 (LL9)`.
 
 ### H. Final convergence
 

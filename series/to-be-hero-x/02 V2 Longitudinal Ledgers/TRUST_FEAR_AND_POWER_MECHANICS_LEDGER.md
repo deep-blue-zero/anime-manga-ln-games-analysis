@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-targeted_revision: AV-2026-12-21B
+targeted_revision: AV-2026-12-21C
 ---
 
 # Trust, Fear, and Power Mechanics Ledger
@@ -1313,6 +1313,16 @@ In [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBH
 - **TF-048–051.** In E09 the driver wakes before Luo calls attention to the jinx. He admits sleep after the collision. The cause of sleep, extent of control and director's possible protection remain open (W494–547). A report of luck from hearing a song is in circulation by W921.625. Ken can call attention to Trust even while the singer denies her ability to give luck (W1042–1054). Its component sources remain unknown.
 - **TF-E10-01/03/05–07.** Ken reports a new low and ranking risk. Withdraw a measured rank drop at W577–594. Liu Zhen's surprise about the speech meets Micky's distinction between existing Fear and a precipitating occasion (W839–850). Preserve it as Micky's account. Seventh place is reported and displayed after the reversal. The Commission names `恐惧` in voice and print (W1415–1430). Japanese 341 gives `恐怖粒子`. The dated correction above remains the record of the first check.
 - **TF-E10-04/08.** Spray and clover marks can accompany a tactic. The disc changes direction on its edge. A cut to the desk interrupts any demonstration of continuous guidance (W1091–1116). The later throw reuses the childhood game after Qīng has pressed at the console. Light and cabin sound follow water. The stand is low during the first calls. Luo lifts it again as they continue. The weapon coming down, the change in his eye, the later offer of a hand and their clasp are distinct events (W1181–1242, W1365–1396). Do not derive a guaranteed evasion radius, an electrical repair or a unique cure from this sequence.
+
+### AV-2026-12-21C · How much power is measured?
+
+For the following current qualifications see [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md). W counts seconds from WEB start.
+
+- **E01 TF-002–003, 006–008.** Packaging includes restraint and the enforced pose. Treat the explanation of becoming Nice and of sounding like him as a theory put to a public test. The shape and voice can be recognizable without proof of acoustic identity. The boss's account, Moon on dismissal letters and OBTV on the amplifier have different authority. The bulletin suspects a connection. Earlier uses of the device leave orders for this attack open (LL1–4).
+- **E02 TF-009–015.** A one-way connection can become a route to another destination. A single successful opening says little about permanent freedom. Xiao later expressly regrets leaving the transmitter (W481–491, W1193–1225, E04 W1376.708). Keep complaints about perfection at the level of experience. Keep `敬畏` in the appeal to Qishi even as Fear is offered to him (W1351–1383).
+- **E03 TF-016–020.** The firefighter has hands on the beam, the child on his thigh. He credits the child. A knee comes down while his arms stay up. There is a brief joint effort under the load and an interval where part of it rests against a structure. The public counts a promotion into the top ten before we hear tenth place. The upright bed amplifies a complaint. The bends near the boxes and his desire for rest qualify both absolute rigidity and proof of release (W923–944, W1044–1097, W1176–1270).
+- **E04 TF-026.** Correct the speaker and the strength of the claim. Shang De predicts loss of believers and exhaustion if exposure continues (W411–437). The boxing sequence gives the prediction force. His conclusion depends on circulation. Keep exact loss and the independent truth of the allegation open.
+- **E04 TF-021–025, 027.** God Eye likely makes both remarks at W718–726. The subject of the first can still be disputed. Lin has a white streak and light at the wrist, including W870.625. His rush, head contact and the visor warning about a target’s openings precede the cheer that uses his name. Later we have a closing fist and renewed force, the streak still visible and a report of Trust back at the former level (W1016–1137, W1269.875). Withdraw a demonstrated zero, a complete reversion to civilian appearance or a precise threshold for acting. See also LL8 on partial reattribution of the tears.
 
 ## P2-TF master rule table
 

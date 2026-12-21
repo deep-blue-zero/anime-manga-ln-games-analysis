@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-revision: AV-2026-12-21B
+revision: AV-2026-12-21C
 ---
 
 # Public Narrative / Private Event Ledger
@@ -741,6 +741,16 @@ See [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TB
 - **PN-E10-01/02/04.** Ken agrees to help find someone and Qīng says she sought clues. A search by DOS and complete ignorance by Luo remain unproved. At the gate Qīng disputes his death. The director says Luo heard it all. E10 W361–387 makes the accusation intelligible to the audience by returning to the private approach. Keep the manifest rumor attributed. Liu Zhen points to the stage speech. Micky distinguishes existing Fear from an occasion for it (W839–850).
 - **PN-E10-03/05/06.** A request to reach a wife and another to reach a daughter survive separately in the cabin. The crawl reports release of black-box material. The voice and yellow line gather the dead under `祝福`. Hope remains in other print. We have a report of seventh place and a reopened home, no secure picture of the director’s condition and no audit of who could hear the original. The Commission names Fear before we see Shang De in the warehouse (W1396–1457). The warning over the cut belongs to Micky.
 
+### AV-2026-12-21C · Where public knowledge stops
+
+Use [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) for the following revisions. Keep episode prefixes for the repeated numbers. W counts Mandarin WEB seconds.
+
+- **E01 PN-001–009.** The posture presented to the crowd has been arranged at the wrists. Compare the public body of Nice with the other identity the agency has had to manage. The FOCUS account, larger jump headline and Juān jiě's version differ. Her readership figure belongs to her speech (W412–432, LL2). OBTV later reports suspected affiliation and an amplifier with a precedent. Keep direction by Spotlight open (W1243–1254).
+- **E02 PN-013–018.** Wreck hears a difference before Lin accounts for the death. The punch confirms it later. Lin has heard the exit plan. Still he offers to get Xiao treated before she identifies the prop blood bag (W1090–1110). Her thanks are specific. No speaker at the venue demonstrably relays them. Television supplies a goal just where his own answer should go (W1246–1266). Qishi's discovery, account of lost Trust and encounter with Spotlight come in private (W1287–1393).
+- **E03 PN-018–023.** A girl supports the firefighter at his thigh. The later report credits Nice. It can do so while showing her supporting Firm Man. The two men have been under the same weight together. Distinguish entering the ten at the scene from confirmation of tenth in later coverage (W923–944, W1044–1097, W1176–1193). The man leaving welcomes the prospect of lying down.
+- **E04 PN-018–021.** Someone in chat already doubts the captive’s identity (W98.375). The material on Wàngzǎi prompts a forecast by Shang De. The advertisement gets Lin's pitch on the air. His personal name and plea of ordinariness get four presentations, with good evidence of shared audio (W411–546, W783–797).
+- **E04 PN-022–025.** The woman questioning her companions appears to be the earlier loudhailer speaker. We hear a dismissal of Lin’s connection to Xiao, the conditional question about the wedding, then mockery of a hero without power. Stronger recognition comes after the cheer (W899–937, W1257–1265). Even a correct identification of the man crying leaves his motives open. The manager reports Trust recovery. God Eye admits the trap and claims ignorance about Xiao. The device at her double's mouth comes away. No demonstration of what he knew, or of a listener at the other end. A shelter carries the new picture at the old rank. Keep `#04` and the English title separate (W1266–1339).
+
 ### Current source qualification — E24 public replacement account
 
 Post-freeze qualification (2026-10-25; [SUB-08](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md#sub-08)): the FOCUS post during the live tournament presentation reports that **Nice replaces tenth-ranked E-Soul** and that **Treeman arranged Nice and Lin Ling's dual entry**. The rank glyph `第十` is legible in the retained full-resolution screenshot at **WEB 00:22:26.417** (supplied window mapping: nominal WEB 22:26). Preserve the reporting channel: the post describes a public eligibility/management account, while its explanation of Nice's apparent return invokes experts and **`可能` / possible Fear involvement**. That speculation is not an established private mechanism. The already supported separate presentations of Nice and Lin remain distinct from unresolved continuous Original Nice personhood or literal resurrection. Full current roster/order remains open under `E24-D02`; later promotional voting graphics do not supply a tournament-result table. This adds the source-qualified account to `P2-PN-05`'s E24 cases and `P2-PN-08`'s media distinction while preserving every prospective entry.
@@ -808,7 +818,7 @@ This is why public narrative is not downstream commentary. It is part of the wor
 |---|---|---|
 | **False + coercive** | Lin presented as uninterrupted Original Nice; Treeman Group’s claim to legitimate development; artificial-monster cleanup story | mechanically/politically powerful and personhood-erasing |
 | **False/staged + protective** | Xiao's fake death; A-Hu concealing anonymous X | ethically defensible only because it preserves another person's options/privacy rather than claiming ownership |
-| **True + reductive** | youngest genius; Firm Man never falls; Big Johnny dangerous; Nice operationally attacks Liang | factual accuracy does not supply adequate biography or causality |
+| **True + reductive** | youngest genius; Firm Man stood in the fire; Big Johnny dangerous; Nice operationally attacks Liang | factual accuracy does not supply adequate biography or causality |
 | **True + reparative** | Lin's public confession; crash-recorder testimony; Qīng crediting Luo as an unnamed friend at the E09 concert (PN-045–047); X showing Zero's hero origin | can restore provenance while remaining mediated and incomplete |
 | **Accurate exposure + authorship risk** | God Eye's Nice investigation | truth can still become coercive if disclosure is seized from the person whose identity is at stake |
 | **Mixed / administratively necessary** | Commission's Zero containment history | preserves real danger and institutional memory while falsifying the source of catastrophe |
@@ -823,7 +833,7 @@ No ethical theory of narrative in *TBHX* can rely on factual accuracy alone.
 | **Nice/Xiao perfect couple** | ideal romance and inseparability | contractual labor; Xiao wants exit | her power becomes Nice-only mobility | fandom authors relationship into mechanics |
 | **Wreck as nemesis** | villain attacks Nice | former friend assigned enemy role to support brand | relational history erased | supporting cast can be industrially scripted |
 | **Firm Man** | indomitable hero who never falls | situational courage aided by rescued girl; wants rest | the image constrains his body and raises the risk to an attacker | true heroic event becomes essentialized solitary legend |
-| **Lin confession** | Nice fraud / ordinary Lin | coerced substitution plus genuine heroic acts and complicity | Trust reallocates to Lin | disclosure can reattribute action without erasing responsibility |
+| **Lin confession** | Nice fraud / ordinary Lin | coerced substitution plus genuine heroic acts and complicity | a return of Trust is reported for Lin | disclosure can reattribute action without erasing responsibility |
 | **E-Soul succession** | old vs new hero referendum | kidnapping manipulation, agenda setting, hidden operator architecture | reported consolidation and inferred death | visible contest is real; conditions are causally opaque |
 | **Sacred Maiden** | blessing/goddess who gives hope | child wants friendship, mistakes, clothing, ordinary life | loved image becomes service obligation | benevolence and dehumanization coexist |
 | **Lucky Cyan crash myth** | survivor's luck paid by others' misfortune | disaster already underway; passengers urge her to live | rumor produces Fear-confirming harms; recorder reverses Trust | factual fragments become false through causal overconnection |
