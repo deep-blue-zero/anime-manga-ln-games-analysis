@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-targeted_revision: AV-2026-12-21C
+targeted_revision: AV-2026-12-21D
 ---
 
 # Trust, Fear, and Power Mechanics Ledger
@@ -1324,6 +1324,16 @@ For the following current qualifications see [LL1–11](../04%20V2%20Evidence%20
 - **E04 TF-026.** Correct the speaker and the strength of the claim. Shang De predicts loss of believers and exhaustion if exposure continues (W411–437). The boxing sequence gives the prediction force. His conclusion depends on circulation. Keep exact loss and the independent truth of the allegation open.
 - **E04 TF-021–025, 027.** God Eye likely makes both remarks at W718–726. The subject of the first can still be disputed. Lin has a white streak and light at the wrist, including W870.625. His rush, head contact and the visor warning about a target’s openings precede the cheer that uses his name. Later we have a closing fist and renewed force, the streak still visible and a report of Trust back at the former level (W1016–1137, W1269.875). Withdraw a demonstrated zero, a complete reversion to civilian appearance or a precise threshold for acting. See also LL8 on partial reattribution of the tears.
 
+### AV-2026-12-21D · What can a rule stop?
+
+For TF-054–067 apply [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) as follows. W counts Mandarin WEB seconds.
+
+- **054–058.** Correct the speech to `但更来源于自己` (QR1). E11 W851–884, Bowa's hand closes, she gains ground inside the gold, contact is uncertain and Queen thinks she nearly got through. A mew around the disruption supplies no mechanism. Keep the organizational account of Bowa’s rise, her claim for personal effort, the hypothesis of a concession she rejects and the report of 14.7% growth distinct (QR2–4).
+- **059–060.** Name pending at entry, X in public use, unsuccessful city search according to Micky. No proof the stranger is exempt from entry rules. No measurable threshold at the flash. The sound of the change recurs with X. Whether it belongs to a gesture in E11 remains open (QR5).
+- **061.** `REVISE` the asserted divergence to a perceived anomaly (E12 W984–989). A question most likely from Queen, about Bowa’s power. The first clause compares Trust Value with before and leaves its possessor implicit. No verified numerical history, comparison of the two women's current Trust or demonstration of how strength varies with Trust. QR9 includes effective blows from both.
+- **062–065.** Bowa specifies range and asserts the inevitability of a loophole. A returning edge threatens Queen even under apparent restraint. Opening a shield and calling for a lock do not guarantee that Bowa stops. Preserve `规则既能约束他人` / `当然也能强化自己`. The first call `流星` is followed by a counterattack. A shaft extends before the display of `速攻`. Hearing the latter over cries cannot give the precise onset of a rule. No demonstrated price in blood (QR9–10).
+- **066–067.** Compare the opening accusations and the emphatic label linking the researcher's case to Fear (E12 W606.875, QR8). Resist attributing Bowa's strength or the fate of either opponent to the color of an effect.
+
 ## P2-TF master rule table
 
 | ID | Stabilized rule | Authority | Important limits / exceptions |
@@ -1334,7 +1344,7 @@ For the following current qualifications see [LL1–11](../04%20V2%20Evidence%20
 | P2-TF-04 | **A bearer can reject, revise, or cease inhabiting a Trust-bearing identity; external Trust and bearer self-relation are separable.** | Lin rejecting Nice, Lucky Cyan, A-Sheng, A-Hu | The source does **not** establish a separate numeric “self-Trust meter.” |
 | P2-TF-05 | **A bearer's ability to receive/inhabit recognition affects effective use of a socially sustained identity.** | A-Sheng, A-Hu, Nice | This is a receptivity/self-relation model, not a proven multiplicative power equation. |
 | P2-TF-06 | **Trust can persist through social memory after withdrawal from active herohood.** | A-Sheng/Vortex discussion | Exact decay rate, whether memory alone is sufficient, and persistence duration remain open. |
-| P2-TF-07 | **Trust quantity is not a simple monotonic combat-power scale.** | Bowa/Queen comparison, equipment-mediated Luo Li, multiple specialist cases | Rank/Trust can correlate with capability and public success without determining every matchup. |
+| P2-TF-07 | **Trust quantity is not a simple monotonic combat-power scale.** | Queen's question about Bowa (QR9), equipment-mediated Luo Li, multiple specialist cases | Rank/Trust can correlate with capability and public success without determining every matchup. |
 | P2-TF-08 | **Trust can be redistributed, contested, or reassigned across competing bearers or disclosed identities.** | E-Soul succession, Lin/Nice, public-revelation cases | No universal transfer percentage or conservation law is established. |
 | P2-TF-09 | **Relational recognition can seed hero manifestation before mass recognition.** | Yang Cheng/Pomelo; A-Hu/Xinya | Do not convert this into “one believer = one Trust point.” |
 | P2-TF-10 | **Public belief can be mechanically effective even when the public causal story is false or incomplete.** | A-Hu E23; Lin/Nice image manufacture | Trust is not truth-sensitive in the ordinary epistemic sense. This does not imply any lie automatically produces Trust. |
@@ -1367,7 +1377,7 @@ The following cases prevent an overly simple “more Trust = more power = better
 | Lin Ling/Nice | A constructed identity can become materially real, then be rejected/re-authored. |
 | E-Soul succession | Trust can be contested between bearers and reallocates through live public interpretation. |
 | Lucky Cyan | Persistent public mythology can survive institutional exit; utility/sacralization can become coercive even when “positive.” |
-| Queen/Bowa | Lower Trust does not automatically mean weaker observed combat performance; rules have local limits and exploitable gaps. |
+| Queen/Bowa | The comparison with earlier Trust is a character's assessment. The fist and the returning edge make total restraint unsafe to assume (QR3, QR9–10). |
 | Luo Li | Equipment/material efficacy complicates any assumption that all hero effectiveness is directly generated by Trust. |
 | Ghostblade | Trust can harden an absence/trait into a restrictive public image rather than simply grant a new positive capability. |
 | A-Sheng | Social memory can sustain capability while the bearer says external Trust is functionally useless without self-belief/receptivity. |
