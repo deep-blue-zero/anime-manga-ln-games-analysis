@@ -4,6 +4,7 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
+last_updated: 2026-12-21
 ---
 
 # Public Narrative / Private Event Ledger
@@ -720,6 +721,16 @@ This section is the **current full-series Phase-2 authority** for the relation a
 
 Earlier entries remain the episode-by-episode record of what could be known prospectively. The Phase-2 model does not replace them with a single hidden “true story.” It stabilizes how the series itself treats narration as a causal layer.
 
+### Who supplies the missing verb? · AV-2026-12-21A
+
+Use these decisions for the earlier records. Historical PN numbers require the episode prefix. W is time in seconds from the start of the Mandarin WEB. See [E01–04 audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) FM1–3, [formal audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§15–20, [Yan Mo audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_YAN_MO_RETROSPECTIVE_AV_EVIDENCE_AUDIT.md) §9 and [E24 audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6 (`P2-CR-C03–08/N01–11/CH01–03`).
+
+- **E03 PN-018–022, E11 PN-057–058, E21 PN-E21-02–03.** The fire report ascribes the rescue to one man's strength. The dossier counts that event as the beginning of media attention. Even the district appears differently in the two records (E11 W1066.5–1073 gives 41, E03 W292.5 gives 27). The booklet W523.875 sets FALL MAN opposite FIRM MAN. The witness making the unbearable image fall can know something the file omits. At E21 W443–450 the same hero's standing makes him an expensive target. Yan predicts that an attack would alert the Commission. Retaliation remains hypothetical. Elsewhere in the earlier bulletin (E11 W1030.75) relinquishing shareholder status is public, the terms of any sale are not.
+- **E05 PN-029–033, E06 PN-020–022.** Yang begins chasing Yòuzi before the abduction. He continues after the blow at the alley. Electrical effects precede the call, the regular 1 follows it (E05 W1189–1236). Xia asks for a form of address and calls him E-Soul after seeing him unmasked. Shang calls him by name (W1350–1370). Withdraw the inference that Xia does not know his name. The later TV item attributes exoneration to the Commission and calls the assembly spontaneous (E06 W1221.25). The first tells us who can authorize an account. The second leaves room for organized advocacy and local dissent.
+- **E07 PN-023–026.** At W306–355 the transfer is reported and the disappearance conjectured. At W996–1000 Yang asks what publicity costs. His participation in pressure on the veteran can coexist with ignorance of the coercion behind Shang’s death. At W1331.625 we see both captives. At W1355–1361 the reporter attributes **merger** to the Commission and then draws a conclusion about death. Preserve both the strength and the limits of that inference. The visible resolution of one death can distract attention from two others.
+- **E08 PN-041, E11 PN-054, PN-E24-05–06.** The Downfall is public campaign material at E07 W985.708. Queen’s policy pledge competes with nearer conversation at E08 W885.75. It is easier to hear in E11 W357.5. The series can hide information by giving someone else the floor while leaving the words in view. The E24 cards W1021–1088 explicitly associate the Downfall with a defeat of Zero and the year before the Commission. The public can have the right name and date and still miss how the enemy came to be.
+- **PN-E24-01–02.** Separate Nice’s suicide report from the report of an attack killing Xiao Yueqing. The banner describes a hunt for the culprit before investigative results are published. Treeman promises justice for **her** (E24 W62–89). Lin's formal cooperation and the reversal of a scandal accompany the polishing of Treeman’s emblem (W105–112). Keep the terms and her private fate open. Approval for Liang follows public doubt. The announced ten precede the account below.
+
 ### Current source qualification — E24 public replacement account
 
 Post-freeze qualification (2026-10-25; [SUB-08](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md#sub-08)): the FOCUS post during the live tournament presentation reports that **Nice replaces tenth-ranked E-Soul** and that **Treeman arranged Nice and Lin Ling's dual entry**. The rank glyph `第十` is legible in the retained full-resolution screenshot at **WEB 00:22:26.417** (supplied window mapping: nominal WEB 22:26). Preserve the reporting channel: the post describes a public eligibility/management account, while its explanation of Nice's apparent return invokes experts and **`可能` / possible Fear involvement**. That speculation is not an established private mechanism. The already supported separate presentations of Nice and Lin remain distinct from unresolved continuous Original Nice personhood or literal resurrection. Full current roster/order remains open under `E24-D02`; later promotional voting graphics do not supply a tournament-result table. This adds the source-qualified account to `P2-PN-05`'s E24 cases and `P2-PN-08`'s media distinction while preserving every prospective entry.
@@ -801,9 +812,9 @@ No ethical theory of narrative in *TBHX* can rely on factual accuracy alone.
 | **Original Nice absent** | training/rest; Nice continues | suicide concealed; Lin coerced into replacement | Trust continuity and bodily substitution | concealment makes office continuity possible |
 | **Nice/Xiao perfect couple** | ideal romance and inseparability | contractual labor; Xiao wants exit | her power becomes Nice-only mobility | fandom authors relationship into mechanics |
 | **Wreck as nemesis** | villain attacks Nice | former friend assigned enemy role to support brand | relational history erased | supporting cast can be industrially scripted |
-| **Firm Man** | indomitable hero who never falls | situational courage aided by rescued girl; wants rest | public myth becomes bodily prison | true heroic event becomes essentialized solitary legend |
+| **Firm Man** | indomitable hero who never falls | situational courage aided by rescued girl; wants rest | the image constrains his body and raises the risk to an attacker | true heroic event becomes essentialized solitary legend |
 | **Lin confession** | Nice fraud / ordinary Lin | coerced substitution plus genuine heroic acts and complicity | Trust reallocates to Lin | disclosure can reattribute action without erasing responsibility |
-| **E-Soul succession** | old vs new hero referendum | kidnapping manipulation, agenda setting, hidden operator architecture | Trust consolidation after death | visible contest is real; conditions are causally opaque |
+| **E-Soul succession** | old vs new hero referendum | kidnapping manipulation, agenda setting, hidden operator architecture | reported consolidation and inferred death | visible contest is real; conditions are causally opaque |
 | **Sacred Maiden** | blessing/goddess who gives hope | child wants friendship, mistakes, clothing, ordinary life | loved image becomes service obligation | benevolence and dehumanization coexist |
 | **Lucky Cyan crash myth** | survivor's luck paid by others' misfortune | disaster already underway; passengers urge her to live | rumor produces Fear-confirming harms; recorder reverses Trust | factual fragments become false through causal overconnection |
 | **Queen/Bowa** | genius wave, self-made rival, conspiracy | symbolic precedent and individual effort both real; conspiracy unproven | competition and resentment intensify | causal credit is plural and politically contested |
@@ -814,8 +825,9 @@ No ethical theory of narrative in *TBHX* can rely on factual accuracy alone.
 | **Smile as monster** | Liang fights a monstrous attacker | Nice injects Liang; Liang redirects Fear; Smile is corrupted | Liang becomes apparent hero; Nice appears aggressor | locally accurate images compose causally false moral story |
 | **A-Hu hero** | singular hero acted alone | X, Xinya, neighborhood, media and A-Hu all causal | public Trust creates rank-eight hero | incomplete story is protective and metaphysically productive |
 | **Tree Man / Nice** | trusted hero guarantees development | coercive acquisition, opaque contracts, violent enforcement | residents may surrender property | hero reputation becomes transferable financial/legal collateral |
+| **Eve reports** | two death reports, cooperation, reviewed entry | withheld findings, no terms, disputed conduct | public repair of Treeman, Liang eligible | the speed of the montage can obscure both who died and who benefits |
 | **X as god-risk** | secretive unmanaged apex hero seeks to stand above all | private worker preserving boundaries and ordinary life; risk still real | preventive coalition violence | autonomy is narrated as sovereignty because institution lacks a category for bounded power |
-| **Zero founding myth** | external Demon King defeated by united heroes | first hero becomes god through Trust and turns tyrant | Association legitimacy and memory containment | selective truth externalizes heroism's own catastrophe |
+| **Zero founding myth** | external Demon King defeated by united heroes | first hero becomes god through Trust and turns tyrant | Commission legitimacy and memory containment | selective truth externalizes heroism's own catastrophe |
 | **E24 credits coda** | no settled diegetic story | future-facing opening-form paratext | creates anticipatory motif memory | earliest witness for later comparison, not chronology |
 
 ## P2-PN-06 — “the public” is segmented, not a single mind
@@ -955,7 +967,7 @@ It is:
 
 ## P2-PN-12 — the founding lie is political legitimation and possible affective containment
 
-The Association's Demon King Zero story is the full-series limit case.
+The Commission's Demon King Zero story is the full-series limit case.
 
 It preserves real elements:
 - catastrophic violence;
@@ -1056,7 +1068,7 @@ The 24-episode source does not solve:
 7. current public knowledge of A-Sheng's family and Big Johnny's extraterrestrial origin;
 8. the truth of Liang's claims about Smile's daughter/wife;
 9. whether Smile's death is publicly attributed in full to Liang, Fear, Nice, or institutional sabotage;
-10. how Tree Man publicly explains Original Nice's operational role and collapse;
+10. how Treeman publicly explains Original Nice's operational role and collapse;
 11. whether A-Hu's omitted helper is later revealed;
 12. how widely X's forbidden Zero history will circulate;
 13. whether the Association's memory suppression has directly measurable Trust/Fear effects;

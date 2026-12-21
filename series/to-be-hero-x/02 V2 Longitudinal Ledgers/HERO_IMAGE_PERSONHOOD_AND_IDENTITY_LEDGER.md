@@ -4,6 +4,7 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
+last_updated: 2026-12-21
 ---
 
 # Hero Image, Personhood, and Identity Ledger
@@ -1028,6 +1029,14 @@ This section is the **current full-series Phase-2 authority** for hero image, pe
 
 The episode entries above remain part of the project's prospective intellectual history. Where an earlier local formulation is narrower or unresolved, use the Phase-2 rule below while preserving the earlier entry as evidence of what was knowable at that broadcast boundary.
 
+### AV-2026-12-21A · Whose office is it?
+
+Read the following as corrections and qualifications for reuse of the episode entries. W counts seconds from the start of each Mandarin WEB file. Where numbers recur, episode forms part of the identifier.
+
+- **E03 HI-010–013.** Read the file at W292.5 beside the monument at W362 ([FM1–3](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md)). A professional record tells us what happens when the hero tries to sleep or use the toilet. It hides the personal name. The monument makes the restriction into an ideal. The dates allow us to see that becoming unable to fall and becoming the model tenth hero have a history, even with the rescue district disputed. Compare the later political value of his high visibility (E21 W443–450).
+- **E05 ID-05A to E07 HI-024–029** ([formal audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§16–18, `P2-CR-P10/CH03/CH16/M05`). Yang’s arm can light before Yòuzi calls. Yang has already stayed in danger for the child. The role name then calls out something more than the mechanism in the glove (E05 W1189–1236). At the steps Xia addresses an uncovered face as E-Soul. Shang calls that person Yang Cheng. Neither needs a public vote to do this (W1350–1378). In E07 W748–785 Yang answers for **himself**, then speaks of the one carrying thousands of people’s Trust in the **third person** before returning to a choice he can make. HI-027 stands with that qualification. The veteran’s refusal of rank as his purpose also survives his eventual appearance. We never hear him accept the terms during the pitch (W418–505). Keep death and a reported merger of Trust together. Retire the causal law implicit in E07 HI-029. The editing can make a settlement look inevitable while leaving the decisive act disputed.
+- **HI-E24-03 · REJECT legalization.** The [E24 audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6 (W63–89, 104–112.5) separates news of Nice’s suicide, the promise of justice for Xiao and formal cooperation with Lin. The name Lin reclaimed allows Treeman to clean its own badge. No grant of the Nice identity is specified. C10–11 distinguish a visibly fissured Nice entrant and an attributed report of dual entry from the unsettled question of the predecessor’s personal continuity. The contrast with E-Soul now has sharper edges. Two people can remain publicly distinguishable even when a firm has a stake in presenting both (`P2-CR-CH01/CH02/I03`).
+
 ## P2-HI-01 — personhood is not identical to public legibility
 
 The series repeatedly separates being a person from being socially recognized as one.
@@ -1144,7 +1153,7 @@ The right to say no is inadequate when leaving means social death, poverty, phys
 The series supplies several exit tests:
 - Firm Man can finally lie down and leave herohood;
 - Qing needs material independence to escape the orphanage role;
-- Xiao Yueqing's staged death frees her from contractual/public capture;
+- Xiao Yueqing’s staged death helps her move again and get away. The later public report leaves her safety and continuing freedom open.
 - Ghostblade leaves MG but must still negotiate fatherhood and private presence;
 - X maintains employment, home, secrecy, and clock-out boundaries as an exit from continuous hero legibility;
 - Original Nice lacks a viable identity outside the role and collapses toward `我是谁`.
@@ -1157,7 +1166,7 @@ Recognition protects personhood when the recognized subject can answer and revis
 
 Positive cases:
 - Xiao privately asks Lin's name;
-- Xia Qing and Pomelo recognize Yang through and without the mask;
+- Xia Qing and Yòuzi (Pomelo) recognize Yang through and without the mask.
 - Qing and Luo share inheritance without replacing one another;
 - Queen is changed by Qing without being assigned a new identity;
 - Xinya and A-Hu believe one another;
@@ -1166,7 +1175,7 @@ Positive cases:
 Limited cases:
 - Ghostblade studies Nuonuo but remains unable to establish reciprocal recognition;
 - public fans know hero images while lacking private relational history;
-- the Association knows X as risk while refusing to recognize the person who wants boundaries.
+- the Commission knows X as risk while refusing to recognize the person who wants boundaries.
 
 ## P2-HI-09 — danger, guilt, and dignity must remain analytically separable
 
@@ -1201,7 +1210,7 @@ This is why Qing's song can help Queen without owning Queen, and Xinya's belief 
 Nice and E-Soul demonstrate that a hero identity can function like a social office:
 - bearers can be replaced;
 - Trust can migrate;
-- institutional authorization can regularize succession;
+- management can make succession publicly credible without settling rights to a name,
 - surrounding relationships and enemies can be scripted around the office;
 - the role can outlive the body.
 

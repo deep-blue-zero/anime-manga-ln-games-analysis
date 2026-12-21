@@ -4,7 +4,9 @@ artifact_type: evidence_audit
 generation: V2
 status: canonical
 scope: E01–E04 Gemini handoff acceptance and post-freeze reconciliation
-source_boundary: Complete received README, arc report, all four granular reports, eight structured adjudication clusters and all26 curated correction candidates; complete supplemental quote-scan E01–E04 sections; targeted individual native Bilibili stills; no independent continuous playback or Mandarin audition
+source_boundary: Original intake, written checks and sampled pictures in the original matrix. FM1–3 add native E03 frames, local DB checks, and E11 and E21 sampled moving image with original-speed Mandarin WEB audio.
+revision: AV-2026-12-21A
+last_updated: 2026-12-21
 created: 2026-10-25
 do_not_use_as_current_authority: false
 supersedes: []
@@ -12,6 +14,8 @@ superseded_by: []
 ---
 
 # E01–E04 Gemini handoff audit
+
+> **Current amendment.** See FM1–3 for the date of the rescue, contradictory districts, the two printed titles, the company announcements and the E21 name. Keep the original matrix for the October pass.
 
 ## Responsibility and receipt
 
@@ -120,3 +124,51 @@ The subtitle discrepancy supplies a methodological correction of comparable impo
 ## Preservation and routing
 
 Preserve every frozen deep reading, original checkpoint, source archive and prior E05–E07 accepted record. The current evidence ledger routes `TBHX-AV-E01-001` here; the master claim ledger owns current wording for `P2-CR-CH02` and `P2-CR-C08`. The chronology ledger's current Phase-2 synthesis may supersede an incorrect ordinal while retaining the earlier episode-level wording as history. Document 17's current revision receipts must be refreshed if its bytes change. Phase-5 Documents 18–20 receive retrievable evidence obligations, not completion claims.
+
+## Direct amendment AV-2026-12-21A · Firm Man in the records
+
+**E01A-07/18–20, E11A-08–09 and E21 Movement II.** This principal review knew the proposals. E03 uses individual WEB originals at the stated W, seconds from file start. E11 and E21 add original-speed Mandarin audition with sampled moving picture and separate still returns. See the [E05–07 formal audit §15](TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) for the common method. WEB stream 1, 48 kHz stereo. Source SHA-256 below.
+
+| Episode | Programme zero W | SHA-256 |
+|---|---|---|
+| E03 | 54.5 | `98fa30d57568f77ef83426a3de085cd011f2e52c3f93f16c2cdbaf5aa1a1f838` |
+| E11 | 47 | `f111a496240b6a4770f3131e57703a309e0d61811d5b7d0897a35e4e9fcd2d67` |
+| E21 | 46.75 | `02839d472cb692fbafb17463d89c50c3c18b4a95882e41bf8d79399f22b88547` |
+
+| Record | E | W in–out (s) | Programme in at L0 | SHA-256 of private derivative |
+|---|---|---|---|---|
+| `p11f` | 11 | 971–1084 | 00:15:24.000 | `74121cb94aae3ed48be4384915f7117be85565ea13e9b53763d4e9adbff5e4bf` |
+| `p21f` | 21 | 378–510 | 00:05:31.250 | `de3c8b89b47b33a65c1ffde3fa581222515b302f2f7db5079f33ff354dc37e77` |
+| `f213` | 21 | 845–951 | 00:13:18.250 | `79ba2ffbae1fb18a83557a638beb5caa1ca18880700059c6925a150a41f469b6` |
+
+The intervals give context. Add local elapsed time to each start. Native-to-local packet counts agree (2,712, 3,168, 2,544 respectively) with timing residuals within 0.334 ms and zero-lag audio peaks above .998 on the three transport checks per excerpt. No evidence from the reports' off-clock quotations is required.
+
+### FM1 · One hero, two districts
+
+**T052 / E01A-D3 · STRENGTHEN dates, OPEN location.** The child among flames and the card **联合34年** coexist at E03 W231–233. At W292.5–292.75 read the résumé and the field above it separately. The **29th** is the district of origin and fire service. The text puts a rescue in **27** in Year 34 and expressly gives a **same-year signing** with Treeman. His recorded best rank is ten. Eating, sleeping and using the toilet are problems the document can fit in one cell under side effects of Trust. The redaction of his name next to this level of domestic detail is a measure of what counts as knowing a person here.
+
+There is a useful check on the reliability of the files themselves. The dossier on 魔影 (W294.583–295.083) allows an inference about a technology project to produce another speedy hero like E-Soul. It cannot name the engineer behind it with certainty. Its `恐怖分子` is an administrative label for a terrorist. It supplies no basis for reading every occurrence of 分子 as the particle vocabulary of Fear. For the obstructed bottom edges, compare DB241.408 and 243.535 (DB SHA-256 `7c519320ce287d275e4658769c9bf3b507c3e84b1644bb5f5f31cef642334aaa`, W minus 51.25 s locally, four-second 4 kHz mono matches at W278, 290 and 302, all > .999, pictures agree). The tiny chart ranges are ancillary. No rank value inferred from an obscured graph.
+
+The monument sequence at W362 shows **联合36年**, Shang De at the microphones and a 10 on Firm Man. W367.5–376 turns a statue into a declaration on behalf of heroes collectively. The child approaches with a ribbon (W378.5–381.25). When a child opens a booklet at W523–525.5 the two claims sit on the same cover, **FIRM MAN** in red, **FALL MAN** upside down in green, a wolf emblem on the facing page. At W523.875 the upper gloss contrasts holding up the world and falling in the end. These are two separately printed, oppositely oriented titles. Retire a literal “ambigram” if that means one inscription that changes its reading on rotation. E03 W1401.5 credits **不倒** and **蛊狼**. W1254.75 reads `一只大灰狼`. An animal in a count, a graphic challenge to a name and the personal identification of Wolf Girl are different kinds of evidence (NM-008–009). Other proposed identity leaks keep their original qualifications.
+
+### FM2 · News travels between rooms
+
+**E11A-08–09 · STRENGTHEN the shared history and the disagreement.** `p11f` W971–1084 covered at 1 Hz except for W1048–1055 inside the 2 Hz return W1046–1058. Sound replayed W1040–1080. Selected full WEB frames including W973, 983, 986, 1002, 1003.125, 1030.75, 1054.5 and 1066.5–1073 check the writing.
+
+- Year 34. FOCUS puts FOMO on screen. Another bulletin names Shang De, MG operations chief and director, leaving to start Treeman. The heading at W986 simplifies a transition the report describes as announced. Shang speaks of opportunity for ordinary people. Hands meet across a rapidly filling field of silhouettes. **14.7%** is the spoken claim about annual growth in new heroes. The red counter reads only **13.7** at W1002 before reaching **14.7** at W1003.125. A still taken too early could manufacture a contradiction. This is a promoter's statistic. The montage supplies no census.
+- The cut to press questions takes away the rising crowd sound. `放弃FOMO股东身份` (W1030.75) is giving up shareholder status. Zac's surprised echo and wish for Yan's success do not confirm the suggestions of scandal or a rupture. At W1048–1057 FOCUS prints `岩莫离开FOMO，全面接手MG所有事务` beneath **MIGHTY GLORY**. The voice reports his claim to operational control and a five-year ambition. The narrator's voice extends into the room with Queen and the Johnnies. **REVISE** sale as established transaction to reported departure and relinquishment. A price, method of divestment, transfer of all corporate property and joint founding of FOMO would each need separate support.
+- At W1060–1075, squeaks, a leap toward the remote and an abrupt change in the middle of the Liang Long item give the floor to a report of a fire **yesterday**. The Mandarin says `第四十一区`. The television itself shows `第41区`, with the raised arms, fallen beam and small girl the viewer knows from E03. The announcer credits one man's strength. Contrast the later rescue memory and the little hand that also helps. A call to Big Johnny cuts into the news, a foot is on the remote by W1074.75 and there is singing instead. The succession of items has a household cause. They need not share a single newsroom or air date.
+
+**Decision.** Use Year 34 for the rescue and signing on E03's own evidence, and Year 36 for the monument. Read the E11 report as a very likely return to the rescue, with conflicting districts **27 / 41**, neither an OCR hallucination. Neither retellings of a single mistake nor the possibility of a second fire let us fix the street. Separate the business transitions. Nothing here dates the first use of every power or proves that either executive caused the other's move. Preserve the respective prospective records, including `CH-E11-06/07`.
+
+### FM3 · A person protected by becoming a symbol
+
+**REVISE the E21 name hold, high.** In `p21f` W420–457 at 1 Hz and W455–471 at 2 Hz, with audio W408–477 and an additional pass W440–454 at 1 Hz, hear Liang Long impose a condition. He has to get into the top ten first. A deeper, more deliberate voice answers. The return to Yan's back, his hand and the aquarium continues the play of fingers against teeth. The hardsub at E21 **W443.75** reads `目前排名第十的英雄不倒`. At W445.25–446.25 he is `联合会的象征`. At W448.5 action against him would alert the entire Commission. The words, voice and response agree.
+
+That is **Firm Man**, `不倒`, the name in the E03 file, the man of the statue. E21 Japanese cue 73 (`ミスター・スタンド`, navigation W442.52) has exactly this rank and function. The next cue makes an enemy of the Commission where the Mandarin has the prospect of alarming it. Prefer the Mandarin for Yan's degree of commitment. This resolves the **reference here** (NM-008, frozen E21 Movement II and its protected question). The rank applies then. The warning leaves the Commission’s response unspecified. The E24 retirement item (W52.61, aligned Japanese cue 3) uses ミスター･スタンド, with a narrow middle dot. Check the date before carrying the rank across appearances.
+
+A sharp thump and wet sound just after Liang's complaint about X signal a change. Yan's hand opens against the tank, the fish leave the centre, then he turns. The hand lowers in the space he gives his answer. His criterion is someone in the ten yet outside public view. Liang's recognition comes with a sharp rise in pitch and a fall onto his back on the desk. The image that deprives Firm Man of the freedom to slump has given him a particular kind of political cover. The proposed victim is someone far longer established. Visibility, formal standing and protection vary independently (`P2-CR-I03–06/N07–08/M04`).
+
+**Calendar control.** Compare `f213`, E21 W930–951 at 1 Hz, WEB still W948. X swallows and sounds positively grateful at the prospect of being displaced. He already wanted out last time and says `停赛一年`, a year's suspension, after the ruins incident. Preserve the interval as his account. Distinguish it from the two printed press dates and the ordinal of the event ([E24 audit §6](TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md)). A suspension does not say when the first post-suspension contest must be held.
+
+These are `INDEPENDENTLY_VERIFIED` local observations and bounded `ACCEPTED_CLAIM` revisions. They leave the rest of D1–4 and all unidentified song cues to their own tests.

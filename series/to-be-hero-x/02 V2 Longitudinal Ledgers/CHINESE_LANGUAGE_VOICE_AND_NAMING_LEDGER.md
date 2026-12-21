@@ -11,12 +11,13 @@ status: canonical
 source_boundary: Mandarin hardsub reconstruction and visible Chinese text through E24; aligned Japanese captions as secondary witness; official multilingual naming sources used only for crosswalk reconciliation; E01 and E10 post-freeze native hardsub samples under TBHX-AV-E01-001 and TBHX-AV-E08-001
 primary_language: Mandarin Chinese
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03A stabilizes lexical/register evidence but does not claim a fresh full-season acoustic audition
+targeted_revision: AV-2026-12-21A, Mandarin WEB listening and native text checks per §14
 crosswalk_file: TBHX_NAME_LOCALIZATION_CROSSWALK.md
 naming_policy_revision: 2026-08-16_phase2_t03a_first_systematic_audit
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: 2026-10-25
+last_updated: 2026-12-21
 ---
 
 # Chinese Language, Voice, and Naming Ledger
@@ -281,7 +282,7 @@ Zero’s vocabulary moves toward godhood, totality, sovereignty, history, and fa
 
 ## 11. Naming and localization policy after the first full audit
 
-Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.0.
+Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.2.
 
 Use one form per semantic responsibility rather than one form per character regardless of context:
 
@@ -340,12 +341,23 @@ Remain open:
 - exact official English forms for several minor/historical identities;
 - source-Chinese legal-name characters for Zac;
 - Mandarin personal names for Xiao Qiang’s mother and the Johnnies’ manager;
-- whether E21 Japanese `ミスター・スタンド` is Firm Man or a distinct rank-ten bearer;
+- the exact course of the change from tenth place to reported retirement (E21 reference resolved under NM-008),
 - the historical E-Soul bearer credited against Zero;
 - exact linguistic/mechanical relation among Fear Value, material, particles, and infection language;
 - whether future material revises the official names or makes currently private/public distinctions obsolete.
 
 Future acoustic work must not be simulated from subtitle punctuation or translated dialogue.
+
+### What a turn adds to a line · AV-2026-12-21A
+
+W is native WEB time in seconds. Apply the following to the preserved records, with the formal audit linked below.
+
+- **CL-052, 055.** The appeal most likely by Shang De at E07 W83.5–87.5 binds everyone **until things settle down**. Later Yang says the present me is more than just me. At W769.5–778 the written `我` gives way to `他` carrying thousands of people's Trust, then returns to `我` for the choice. Compare Lin's equation in CL-010. A bearer can speak of his own public obligations in the third person, even while disputing the freedom to decline them. The Japanese carries 僕 into an unmarked subject (aligned 145–148). The written distinction comes from the screen (§12.2).
+- **CL-056–058, 086.** Xia explains Shang's circuit (E07 W510–519). Yan offers the opening. Yang objects that Diànguāng Zhǎn (电光斩) cuts both ways (W578–598). It is also Yang who asks what promotion costs (W996–1000). The command against the impostor remains role-relative. The E07 W1421 credit 岩莫 precedes the E11 news witness. Use the name and preserve the address 岩叔.
+- **Public inference.** Distinguish a projected gain of at least twenty percentage points (W428.625) from the reported merger `发生了合并` (W1355–1357). At W1357–1361 `也就是说` moves from a Commission statement to the reporter's conclusion about a death. Correct the damaged cue in frozen E07 §17 by reference.
+- **CL-080–081.** E08 W844.5 and W885.75 already display the elapsed 28 years and Queen's `推翻信赖值体系` above nearer conversation. E11 W315.75 and W357.5 give the repeated clauses greater prominence. Compare E13 W172.75 and the dating of the Downfall in E24. This revises access to the words without telling us which child attended to them (formal §18.7).
+- **NM-008.** The E21 Japanese `ミスター・スタンド` (cue 73) is the explicit Mandarin `不倒` (W443.75). `惊动` makes a warning about alerting the Commission. Reading it as a promise to make an enemy of it goes further (E01–04 audit FM3).
+- **Two subjects in a rush of speech.** At E24 W62–89 the suicide report concerns Nice. Xiao Yueqing is separately reported dead and named in the pledge of justice. The two cuts to faces with eyes crossed out make the lexical difference easy to miss. At W107.625 `正式和树人集团合作` reports formal cooperation by Lin. Japanese `正式契約` is stronger. Use the Mandarin for that decision (E24 audit §6, `P2-CR-CH01–02`).
 
 ### E01 received-source correction — 2026-10-25
 
@@ -357,15 +369,17 @@ This correction rests on individual native stills, not a fresh Mandarin audition
 
 `TBHX-AV-E08-001` / historical `CL-E10-09`: **REVISE** the source-specific claim that the formal naming scene displays `恐惧粒子`. Native WEB23:49.000 shows `联合会正式把它命名为`, and WEB23:50.200 displays **`恐惧`**, without `粒子`. This narrows what this scene names; it does not disprove particle language elsewhere or collapse Fear, Fear Value and material manifestations into one term. Preserve the older prospective entry below as history. The [E08–E10 audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) also records native Chinese text for the self-strengthening/passive-maiden persona contrast and charity-performance proposal; these are displayed-text witnesses, with exact speaker/acoustic performance still qualified.
 
-### E05–E07 received-source correction — 2026-10-24
+### E05–E07 received-source correction — 2026-10-24, amended 2026-12-21
 
-`TBHX-AV-E06-001`: the E06 Chinese rain passage (WEB 21:10.88–21:27.25; corrected cues 413–419) conditions wholehearted support on honest self-facing and negates indefinite waiting if he cannot. `但是` is displayed. The actual aligned Japanese lines 337–340 retain the affirmative waiting commitment; preserve that localization difference rather than letting it govern Mandarin meaning. Acoustic delivery remains unauditioned by Codex.
+`TBHX-AV-E06-001`: the E06 Chinese rain passage (WEB 21:10.88–21:27.25; corrected cues 413–419) conditions wholehearted support on honest self-facing and negates indefinite waiting if he cannot. `但是` is displayed. The actual aligned Japanese lines 337–340 retain the affirmative waiting commitment; preserve that localization difference rather than letting it govern Mandarin meaning. Direct listening at W1269–1288 confirms the negative. The pause around the conjunction and the quiet units of the second branch let her hold support and a limit together. She proposes running together afterwards. See formal §17.3 and CL-049 below.
 
 The native E06 introduction/addresses and E07 caller-ID screenshot 000296 at source 05:03.167 read **启士**, preserving crosswalk `NM-005`; the producer's claimed phone `启示` is rejected. Homophonic audio cannot choose glyphs. Preserve **岩莫 / Yan Mo / Rock** and address **岩叔** (`NM-017/018`). E05 corrected cue 274 / audio ledgerL-009 is a false name repair: native 11:39.500 shows **尚超** and Shang Chao, not `严谟先生`. Do not admit it as a written Yan variant or infer an executive title from it.
 
-E07 cues 227–235 preserve calls of **尚超 / 夏晴**, confession, VIP invitation, and Yang's no-more-hesitation line. A Yang-centered recollection is not Yang voicing every line. Pictured helmeted Shang and Japanese speaker tags support Shang for VIP/call context; exact Mandarin turns remain an audio obligation. The derived ASS `Name` statuses are QA metadata, not speakers. Audio-ledger exact-match defaults are not an audition receipt. The agency-name insertion at E06-WEB 13:15.50–13:17.62 remains OPEN rather than causing a canonical institutional renaming.
+The announcement at E05 W694–704 audibly names Shang Chao too. At E06 W1104.5, an answer heard as English **Bingo** is printed `答对了`. Agreement about being right is compatible with a change of language. The restored capacity objection `天方夜谭` around W1117–1118 is also audible (L-127). At the alleged agency introduction, E06 W795.50–797.62, both the opening and adjacent speech lack the proposed naming event. Reject L-092 there (formal §§16.1, 17.1–2).
 
-Source hashes, actual witness identities, rejected report claims, and cue-number corrections are in [formal audit §§2–3/5/7/9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md). This is a current-source qualification; the prospective entries below remain preserved.
+E07 cues 227–235 preserve calls of **尚超 / 夏晴**, confession, VIP invitation and Yang's declaration. Repeated audio separates the E05 presenter naming Shang from Shang addressing Xia and offering a VIP place (E07 W1196.41–1200.24). The frontal helmet at W1198.25 is one of two passing figures. Withdraw the earlier visual identification as Shang. Japanese labels favour him for the ensuing calls too. Their exact Mandarin division stays OPEN. The derived ASS `Name` statuses are QA metadata. An exact-match default cannot identify a speaker (formal §18.4).
+
+Source hashes, actual witness identities, rejected report claims, and cue-number corrections are in [formal audit §§2–3/5/7/9 and 15–20](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md). This is a current-source qualification; the prospective entries below remain preserved.
 
 ## 15. Prospective episode ledger — preserved
 

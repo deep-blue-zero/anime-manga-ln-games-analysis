@@ -6,10 +6,10 @@ scope: Lin Ling, Original Nice, Nice as role/brand/office, and Xiao Yueqing/Moon
 generation: V2
 phase: 3
 status: canonical
-revision: '1.1'
-revision_reason: 'E24 tournament entrant correction: Lin Ling and Nice are separately foregrounded; the Nice entrant is treated as an apparent cracked Original-Nice return while the return mechanism and continuity of personhood remain open.'
-revision_supersedes_sha256: 1e9fe87829c5880c1e3c73d034e5d0b7a5ff8295cede91ebb149803436ef4cc3
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; completed E20 and E22-E24 audiovisual/motion audits; E24 visual microsequence ledger; supplemental direct-view observation of the cracked Nice entrant
+revision: '1.2'
+revision_reason: 'AV-2026-12-21A separates the E24 news subjects, narrows Lin’s status and updates the visual evidence for the Nice entrant.'
+revision_supersedes_sha256: 9154207410dcddec460f6a8c832f1625a1a45486c53736d5569bb290d650097e
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; completed E20 and E22-E24 audiovisual/motion audits; E24 visual microsequence ledger; native E24-C10, C11 with SUB-08 and E24 opening audio and picture
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH01
@@ -66,12 +66,14 @@ primary_episode_artifacts:
 supporting_evidence_artifacts:
 - TBHX_V2_E24_VISUAL_MICROSEQUENCE_LEDGER.md
 - TBHX_V2_E24_VIDEO_EVIDENCE_AUDIT.md
-e24_return_evidence_status: Separate Lin Ling/Nice entrant presence is frame-secure; cracked Original-Nice-like morphology is supplemental direct-view evidence pending a targeted AV packet; resurrection/reincarnation mechanism and personal continuity are unresolved.
+- TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md
+e24_return_evidence_status: Separate Lin Ling and Nice presentations and visible fissures are frame-secure. Roster claims require E24-D02. Mechanism and personal continuity are unresolved.
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-08-17
+last_updated: 2026-12-21
 ---
 
 # Lin Ling, Nice, Moon, and the Replacement Hero
@@ -96,9 +98,9 @@ These orders must not be flattened. The series deliberately asks the viewer to j
 
 ### 0.1 Provenance and source routing
 
-The source spine is deliberately narrow. E01-E04 govern Lin's replacement, Moon's role, Wreck/Firm Man/God Eye recognition, and Lin's public confession. E21-E23 govern Original Nice's recovered prehistory through Smile, Shang De, Liang Long, Fear contamination, and identity collapse. E24 governs the later public/administrative regularization of Lin's status, the tournament convergence, and a late visual bifurcation in which **Lin Ling and Nice are separately foregrounded as entrants**.
+The source spine is deliberately narrow. E01-E04 govern Lin's replacement, Moon's role, Wreck/Firm Man/God Eye recognition, and Lin's public confession. E21-E23 govern Original Nice's recovered prehistory through Smile, Shang De, Liang Long, Fear contamination, and identity collapse. E24 governs the later news of Lin’s formal cooperation with Treeman, the tournament convergence, and a late visual bifurcation in which **Lin Ling and Nice are separately foregrounded as entrants**.
 
-The dual-entry distinction is already frame-secure in `TBHX_V2_E24_VISUAL_MICROSEQUENCE_LEDGER.md`, whose tournament sequence names Lin Ling and Nice separately. A supplemental direct-view observation supplied after this specialist's first freeze identifies the Nice entrant as visually matching Original Nice while marked by conspicuous crack-like lines across the face/body. Until that exact entrant sequence is preserved in the targeted AV evidence layer, the cracked morphology is treated as high-confidence provisional visual evidence. The document therefore uses **apparent Original Nice reappearance** or **cracked Nice entrant**, not “reincarnation” or “resurrection” as settled mechanism.
+**Revision 1.2.** The [E24 audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6 supplies the Mandarin news check (W in seconds from WEB start). C10 confirms the visible fissures of the earlier supplemental observation in the tournament itself. C11 and [SUB-08](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md) preserve a report of Nice replacing tenth-ranked E-Soul to qualify and of Treeman arranging the two entries. Use VM-E24-13 and C10 for the separate presentations, the post for the public explanation and neither for the return of a specific consciousness. The post’s own conjecture about Fear deserves its conditional.
 
 Current wording and confidence route through Part I of `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md`. Detailed claims about identity, recognition, public narrative, institutions, Mandarin wording, and form route to their respective Phase-2 topical ledgers. Exact episode-local interpretation remains subordinate to the frozen deep readings, and motion-dependent E22-E23 claims route to their completed video audits.
 
@@ -137,15 +139,15 @@ The later arc does not simply reveal that “Lin was always the real hero.” In
 → `public self-naming and confession`
 → `heroic action without guaranteed recognition`
 → `public reattribution`
-→ `formal institutional regularization`
+→ `news of formal cooperation`
 → `public separation of Lin Ling from Nice`
 → `apparent posthumous coexistence of Lin Ling and the prior Nice figure`.
 
 The moral high point occurs before the last step. In E04, Lin rejects Nice while doing so costs him status, body, power, and protection. He publicly names himself as an ordinary person, admits his enjoyment and complicity, and acts without knowing that the public will accept him. Only afterward does Trust return around Lin Ling rather than rewriting him into Original Nice's morphology.
 
-E24 then supplies **two** complications that prevent a clean emancipation ending. Its opening formally contracts Lin, clears the substitution scandal, and preserves the public Nice office. What began as identity fraud becomes institutionally authorized succession because the organization now controls the contract and the story.
+E24 then supplies **two** complications that prevent a clean emancipation ending. First, the opening gives Treeman a stake in Lin’s restored name. News of their cooperation can brighten the company’s image precisely because the man whose life the company appropriated has become independently credible.
 
-The tournament entrance then breaks the assumption that this succession remains linear. The E24 visual ledger separately foregrounds **Lin Ling** and **Nice** among the entrants. Supplemental direct viewing identifies the latter as an Original-Nice-like figure with a cracked face/body. At minimum, the public field now distinguishes Lin Ling from Nice strongly enough to present them side by side. If the cracked figure is personally continuous with Original Nice, succession has become coexistence; if he is a reconstruction, copy, reconstituted body, or other role-product, the same scene still proves that Nice can persist independently of Lin after having been transferred through him.
+The tournament entrance then breaks the assumption that this succession remains linear. The E24 visual ledger separately foregrounds **Lin Ling** and **Nice** among the entrants. C10 shows an Original-Nice-like figure with fissures on face, neck and torso. At minimum, the public field now distinguishes Lin Ling from Nice strongly enough to give each an entrance. If the cracked figure is personally continuous with Original Nice, succession has become coexistence; if he is a reconstruction, copy, reconstituted body, or other role-product, the same scene still proves that Nice can persist independently of Lin after having been transferred through him.
 
 The difference between replacement and legitimate succession can therefore be stated precisely:
 
@@ -283,7 +285,7 @@ This delayed recovery creates two ethical obligations for the synthesis:
 1. **Do not use Original Nice's victimization to erase Lin's coercion.** Lin was still abducted, transformed, publicly substituted, and told his own life did not matter.
 2. **Do not use Lin's later heroism to erase Original Nice's personhood.** Lin's legitimacy does not require the predecessor to have been morally empty.
 
-E24 then adds a third complication. Public institutions absorb death and succession into administrative continuity: Original Nice's collapse becomes material for Treeman's public moral posture, and Lin's fraud becomes a formal contract. But the late tournament sequence adds a **fourth** complication by separately foregrounding Lin Ling and Nice as entrants. The office that appeared to move from one dead bearer into one living successor is no longer representable as a simple one-body chain.
+E24 then adds a third complication. Nice’s suicide becomes news. Xiao Yueqing’s reported death gives Treeman a public cause to champion with Lin. His cooperation in turn becomes an asset for Treeman in the fraud scandal. But the late tournament sequence adds a **fourth** complication by separately foregrounding Lin Ling and Nice as entrants. The office that appeared to move from one dead bearer into one living successor is no longer representable as a simple one-body chain.
 
 Broadcast order therefore produces a progression in how the viewer understands succession:
 
@@ -291,7 +293,7 @@ Broadcast order therefore produces a progression in how the viewer understands s
 → `coerced replacement`
 → `self-authored heroism`
 → `recovered predecessor history`
-→ `institutional legalization of the succession`
+→ `corporate recovery through alliance with the former substitute`
 → `public bifurcation: Lin Ling and Nice coexist as distinct entrant identities`.
 
 The result is not a clean transfer of moral legitimacy from one bearer to another. It is a critique of how institutions make offices appear continuous by withholding discontinuities—and then, at the season endpoint, a complication of continuity itself. The story visually separates the person Lin fought to recover from the Nice identity he had once been forced to embody.
@@ -339,7 +341,7 @@ That social efficacy does not settle moral legitimacy. The same causal effective
 
 Nice cannot exist as an isolated hero image.
 
-Moon's public partnership supplies romance, domestic continuity, and emotional legitimacy. Wreck's assigned nemesis role supplies opposition and drama. Hidden advertising workers supply image production. Juān jiě supplies behavioral and narrative management. God Eye/True Eye supplies media challenge. Fans supply Trust and expectations. Rivals and rankings supply trajectory.
+Moon's public partnership supplies romance, domestic continuity, and emotional legitimacy. Wreck's assigned nemesis role supplies opposition and drama. Hidden advertising workers supply image production. Juān jiě supplies behavioral and narrative management. Qishi, later God Eye, supplies the media challenge. Fans supply Trust and expectations. Rivals and rankings supply trajectory.
 
 The role therefore distributes identity labor outward.
 
@@ -349,20 +351,19 @@ Moon's capture is more intimate and more extensive. Her mobility power is rewrit
 
 A mature critique of Nice must therefore ask not only whether the bearer is free, but whether the surrounding people remain able to define relationships outside the office.
 
-### 4.4 E24: fraud becomes succession legitimacy
+### 4.4 Whose reputation recovers?
 
-E24's public opening reports that Treeman has formally contracted Lin and cleared the earlier substitution scandal. The institution does not restore the predecessor, undo the deception, or dissolve the brand. It regularizes the new bearer.
+The news names Lin Ling, the ordinary-person hero. Paper hands join. A cloth polishes the Treeman emblem. The agency can borrow credibility from a man it once counted on keeping invisible (E24 W104–112.5). For the satire to work the public has to know who Lin is.
 
-This is a decisive distinction between **public authorization** and **ethical repair**.
+`正式和树人集团合作` gives the alliance official standing in the report. Japanese `正式契約` supplies a stronger reading. Even on that reading the parties could cooperate on an investigation, work under a new hero contract or have several arrangements. The reporter gives no terms and shows no act of licensing Lin as Nice.
 
-The formal contract can:
+The announcement can change three things at once.
 
-- clarify who is presently authorized to act as Nice;
-- stabilize ranking and business relations;
-- reduce public uncertainty;
-- convert an unauthorized replacement into recognized succession.
+- Lin becomes a named party to a relationship Treeman used to conceal.
+- A company under suspicion acquires a public ally.
+- An investigation can be advertised as a joint undertaking before its results are known.
 
-It cannot by itself:
+Even a genuine change in their relationship leaves the central injuries intact. Cooperation cannot by itself do any of the following.
 
 - supply Original Nice's unavailable consent;
 - undo Lin's initial coercion;
@@ -371,7 +372,7 @@ It cannot by itself:
 - guarantee Lin a future right to exit;
 - prevent the role from totalizing again.
 
-The office becomes legal before it becomes fully answerable.
+A damaged reputation can recover in the time it takes to clean a logo. We have no such measure for the restitution owed to any of the people who made it valuable.
 
 ### 4.5 E24: linear succession breaks into forked continuity
 
@@ -379,10 +380,10 @@ The tournament entrance requires a correction to the first version of this speci
 
 `TBHX_V2_E24_VISUAL_MICROSEQUENCE_LEDGER.md` records the convergence sequence as separately foregrounding **Lin Ling** and **Nice** among the entrants. That is enough to reject a model in which E24 merely ratifies Lin as the sole present bearer of a vacated Nice identity.
 
-A supplemental direct-view observation identifies the Nice entrant as resembling Original Nice and carrying crack-like lines across the face/body. Because the exact entrant frames have not yet been ingested into the targeted AV evidence layer, three evidence levels must remain distinct:
+The evidence now supports three distinct judgments.
 
 1. **Frame-secure:** Lin Ling and Nice are presented separately in the E24 tournament convergence.
-2. **High-confidence supplemental visual observation:** the Nice entrant visually reads as the returned Original Nice, with conspicuous cracking/fracture marks.
+2. **Visible damage.** At W1334, 1335.5 and 1336.5, C10 follows the entrance through to a recognizable Nice with dark fissures. The resemblance to Original Nice is strong.
 3. **Open mechanism:** Season 1 does not explain whether this is literal resurrection, reincarnation, Trust/Fear-mediated reconstitution, institutional reconstruction, duplication, image-body persistence, or another process.
 
 The safe analytical consequence is nevertheless large:
@@ -393,7 +394,7 @@ This is almost a literal externalization of Lin's E04 achievement. The equation 
 
 `Lin Ling ≠ Nice`.
 
-The scene therefore validates Lin's differentiation more strongly than a mere contract ever could. He does not need to erase Nice in order to count as Lin.
+The scene gives Lin’s differentiation a practical test. He can count as Lin even when Nice is in the competition.
 
 At the same time, the cracked return makes the ethics of exit more severe. If the entrant is personally continuous with Original Nice, then even bodily death did not guarantee release from the Nice identity. If it is instead a reconstruction or image-body continuation, the problem changes but does not disappear: the social office can apparently generate or preserve an embodied Nice after the original bearer's death and after Lin's differentiation from the role.
 
@@ -806,7 +807,7 @@ The formal romance label remains unresolved. Mutual affection and strong romanti
 
 ### 9.6 E24's reported death remains public narrative
 
-E24's opening public discourse reports Moon's death and Treeman promises justice. The current corpus does not independently verify her private fate or the full circumstances.
+The opening distinguishes the exposure of Nice’s suicide from the news of Moon’s death after an island attack. Shang De names Xiao Yueqing as the person owed justice (W63–89). That public use of her name must be kept apart from her exercise of it in E04. Her fate and the circumstances of the attack remain unresolved.
 
 A specialist synthesis must preserve this source boundary. The public report is a consequential in-world fact; it is not license to convert Moon into a dead motivator for Lin or to close her autonomy arc around an unverified institutional story.
 
@@ -918,8 +919,8 @@ Yet the same media field immediately creates new capture risks:
 - Rank 10 persists;
 - public graphics render him as ordinary/commoner hero;
 - Juān jiě remains inside the apparatus that can monetize the rebound;
-- E24 formally contracts him as Nice;
-- E24 later separately foregrounds **Lin Ling** and **Nice** in the tournament, proving that institutional authorization does not collapse their identities into one body.
+- E24 uses news of Lin’s cooperation to rehabilitate Treeman’s image.
+- E24 later separately foregrounds **Lin Ling** and **Nice** in the tournament. That public distinction can itself become part of the company’s offer.
 
 Lin's victory is therefore partial. He wins the right to answer the image. He does not end the economy that produces images around valuable acts.
 
@@ -1014,7 +1015,7 @@ E24's apparent reappearance does not retroactively supply consent to what happen
 
 ### 11.8 E24's cracked Nice: continuity without a settled mechanism
 
-The season endpoint adds a state that the initial specialist draft omitted. Lin Ling enters the tournament as Lin Ling while a distinct Nice is also foregrounded. Supplemental direct viewing identifies the latter as an Original-Nice-like body visibly marked by cracks.
+The season endpoint adds a state that the initial specialist draft omitted. Lin Ling enters the tournament as Lin Ling while a distinct Nice is also foregrounded. Native frames confirm the latter’s resemblance to Original Nice and the visible cracks (C10).
 
 The visual choice is important even before mechanism is known. The returned figure does not look like an untouched reset. Fracture is written onto the body that had previously been the surface of enforced perfection.
 
@@ -1439,7 +1440,7 @@ The replacement arc is also the series' first systematic study of recognition. I
 | **Professional recognition** | Lin knows Xiao's advertising history | production provenance, media detail, hidden labor | reciprocal intimacy or private desire |
 | **Intimate counter-recognition** | Xiao identifies Lin as not Original Nice | discontinuity beneath bodily image; private person-name | complete moral knowledge of either bearer |
 | **Embodied relational memory** | Wreck recognizes the wrong opponent | history carried in movement, habit, timing, interaction | public proof or fair judgment of the substitute |
-| **Forensic/media recognition** | True Eye/God Eye identifies anomaly | recorded discontinuity, factual inconsistency | ethical authorship of disclosure |
+| **Forensic/media recognition** | Qishi identifies the anomaly | recorded discontinuity, factual inconsistency | ethical authorship of disclosure |
 | **Self-recognition** | Lin names himself; Original Nice asks who he is | capacity to answer or failure of answer | social survivability without external support |
 
 ### 19.1 Public recognition is constitutive but shallow
@@ -1460,7 +1461,7 @@ The value of intimate recognition lies not in mystical access to truth but in pr
 
 ### 19.3 Forensics can expose without recognizing
 
-True Eye proves that technical investigation can identify the substitution. God Eye's later hostility shows that factual accuracy is not sufficient for personhood-preserving recognition.
+Qishi proves that technical investigation can identify the substitution. God Eye's later hostility shows that factual accuracy is not sufficient for personhood-preserving recognition.
 
 To recognize a person is not merely to classify the fraud correctly. It is to allow the affected person standing in the meaning of disclosure.
 
@@ -1609,9 +1610,9 @@ The sequence proves that a false story can restore agency, but only under narrow
 
 **Recontextualization:** authenticity becomes a new recruitable image, keeping capture risk open.
 
-### 21.6 Original Nice's death becomes justice narrative
+### 21.6 Two death reports give one company a speaking part
 
-Later institutional/public uses of Original Nice's death convert a concealed person-level collapse into claims that can support corporate identity, grievance, or continuity. The exact public attribution remains partly unresolved.
+The fact withheld at the start of this chapter becomes news. The word suicide belongs to Nice. The promise to seek justice belongs to Xiao Yueqing. The news gives Treeman the advantage of speaking on the second story even as the first might seem to make it answerable. The shift also brings Lin onside in public before we know what either party has conceded (E24 §6.2–3).
 
 ### 21.7 The tournament separates Lin Ling from Nice
 
@@ -1619,7 +1620,7 @@ Later institutional/public uses of Original Nice's death convert a concealed per
 
 **Public implication:** the same society that once required Lin to disappear into Nice can now recognize Lin and Nice simultaneously.
 
-**Supplemental visual implication:** the Nice entrant appears cracked and Original-Nice-like rather than as a clean duplicate of Lin's earlier transformed body.
+**Native visual evidence and interpretation:** the Nice entrant appears cracked and Original-Nice-like rather than as a clean duplicate of Lin's earlier transformed body.
 
 **Material/ethical consequence:** the succession story forks. Lin's public individuation is strengthened, while the Nice identity acquires renewed embodied presence independent of him.
 
@@ -1740,7 +1741,7 @@ The second question better explains why:
 | `P2-CR-CH01` | Lin's heroism becomes more legitimate as he can name himself, reject total equivalence, act from chosen relation, and inhabit public herohood without surrendering all private authorship. | High | dialogue + cross-episode interpretation | continuing institutional capture and formal Nice status remain unresolved |
 | `P2-CR-CH02` | Xiao's boundary-based autonomy and real affection coexist; affection does not legitimate the coercive couple system. | High | dialogue + mechanics + relationship evidence | later fate and final relationship status open |
 | `P2-CR-CH10` | Original Nice's genuine aspiration is colonized into an uninhabitable perfect/revenge persona. | High | dialogue + motion + chronology | exact suicide weighting open |
-| `SP06-E24-01` | E24 separately foregrounds Lin Ling and Nice as tournament entrants; supplemental direct viewing identifies the Nice figure as cracked and Original-Nice-like, requiring a forked-continuity model rather than simple linear succession. | High for dual-entry; provisional-high for cracked morphology | E24 visual microsequence ledger + supplemental direct view | do not claim reincarnation/resurrection mechanism or continuous consciousness |
+| `SP06-E24-01` | E24 separately foregrounds Lin Ling and Nice as tournament entrants; C10 shows the Nice figure as cracked and Original-Nice-like, requiring a forked-continuity model rather than simple linear succession. | High for separate presentation and fissures | VM-E24-13, E24-C10 and attributed report C11 | do not claim reincarnation/resurrection mechanism or continuous consciousness |
 | `P2-CR-P01` | Representation can be real and meaningful without owning the represented person. | High | full-series interpretation | no claim that every representation is coercive |
 | `P2-CR-P02` | Answerability is the positive personhood criterion. | High | cross-case normative synthesis | framework, not explicit in-world doctrine |
 | `P2-CR-P09` | Lin does not recover an untouched essence; he develops answerable role-inhabitation. | High | dialogue + trajectory | not completed emancipation |
@@ -1781,7 +1782,7 @@ Later documents may not use this cluster to assert that:
 
 ### 25.1 “Lin simply becomes a better brand”
 
-This counterreading is strong. Public circulation restores his power; agencies want him; Rank 10 remains; E24 contracts him as Nice.
+This counterreading is strong. Public circulation restores his power. Agencies want him. Rank 10 persists at the E04 boundary. Treeman profits in public even from news of his cooperation.
 
 It does not erase self-authorship because Lin rejects Nice before knowing that ordinary Lin will succeed. The later brand recaptures an act it did not initially author.
 
@@ -1825,9 +1826,9 @@ God Eye's evidence is often accurate, and public scrutiny of substitution is leg
 
 **Disposition:** revise from anti-truth to anti-totalizing exposure.
 
-### 25.8 “E24's contract completes ethical succession”
+### 25.8 “E24 completes ethical succession”
 
-Contract resolves institutional authorization, not original coercion, prior-bearer dignity, relational repair, or future exit.
+The opening withholds the terms of Lin’s cooperation. Original coercion, prior-bearer dignity, relational repair and future exit would still matter even if the parties had agreed on succession.
 
 **Disposition:** reject complete-legitimation claim.
 
@@ -1845,7 +1846,7 @@ Lin's mature self includes experience inside Nice, enjoyment of the role, inheri
 
 ### 25.11 “The cracked Nice proves reincarnation”
 
-The tournament securely separates Lin Ling and Nice as entrant identities, and supplemental direct viewing supports an Original-Nice-like cracked morphology. That does not establish what process produced the body, whether consciousness/memory are continuous, or whether the metaphysics are resurrection, reconstitution, reconstruction, duplication, or something else.
+The tournament securely separates Lin Ling and Nice as entrant identities, and C10 supports an Original-Nice-like cracked morphology. That does not establish what process produced the body, whether consciousness/memory are continuous, or whether the metaphysics are resurrection, reconstitution, reconstruction, duplication, or something else.
 
 **Disposition:** reject mechanism inflation. Preserve **apparent Original Nice reappearance** as the current bounded formulation.
 
@@ -1895,9 +1896,9 @@ The following are high-value locators, not an exhaustive episode index. Program-
 | Smile death / Nice revenge | `S01E22 | motion audit clip source 00:13:56.885–00:18:43.324` | Liang kills Smile; Nice initiates grief-driven retaliation. |
 | Nice's bereavement / pendant | `S01E22 | motion audit clip source 00:21:33.532–00:22:56.199` | X retrieves pendant; Nice collapses into open grief. |
 | Fear infection and identity collapse | `S01E23 | motion audit clip source 00:18:55.712–00:23:31.042` | visible residue, `我是奈斯`, fear of Smile-like death, `害怕不再是英雄`, later `我是谁`. |
-| Fraud becomes authorized succession | `S01E24 | opening public-administration sequence, Movement I / §3.2` | Treeman formally contracts Lin and clears substitution scandal. |
+| News and corporate recovery | S01E24 WEB W63–89, 104–112.5. See C02 §6 | Separate death reports, justice promised to Xiao Yueqing and formal cooperation with Lin. No specified Nice contract. |
 | Lin Ling / Nice dual entry | `S01E24 | VM-E24-13, tournament convergence` | E24 visual microsequence ledger separately foregrounds Lin Ling and Nice among entrants; linear succession model is insufficient. |
-| Cracked Original-Nice-like morphology | `S01E24 | tournament entrant sequence; supplemental direct-view observation, targeted AV packet pending` | apparent returned Nice body bears conspicuous crack-like marks; exact identity continuity and mechanism remain open. |
+| Cracked Original-Nice-like morphology | S01E24 WEB W1334–1336.5 (C10). Compare the later FOCUS report (C11, SUB-08). | Visible fissures. Identity continuity and mechanism remain open. |
 
 ---
 

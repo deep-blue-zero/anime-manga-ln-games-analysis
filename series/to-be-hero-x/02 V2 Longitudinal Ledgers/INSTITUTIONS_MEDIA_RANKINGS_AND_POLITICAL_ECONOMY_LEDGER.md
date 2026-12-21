@@ -4,7 +4,7 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
-last_updated: 2026-10-25
+last_updated: 2026-12-21
 ---
 
 # Institutions, Media, Rankings, and Political Economy Ledger
@@ -901,6 +901,18 @@ This section is the current **Phase-2 authority** for full-series institutional 
 
 The earlier episode-by-episode entries remain part of the project's prospective record. They preserve what each episode made legible at the time. When a later revelation changes the interpretation of an earlier institution, this section governs full-series retrieval while the earlier entry remains intact as historical analysis.
 
+### Who can commit whom? · AV-2026-12-21A
+
+Current decisions on the historical entries. W denotes seconds on the Mandarin WEB. See [E01–04 audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) FM1–3, [formal audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§15–20, [Yan Mo audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_YAN_MO_RETROSPECTIVE_AV_EVIDENCE_AUDIT.md) §9 and [E24 audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6. “Association” in the earlier analysis of 联合会 refers to the Commission (`P2-CR-L08`).
+
+- **IM-010–014, E21 visibility, P2-IN-03.** E03 W292.5 expressly records the rescue and signing with Treeman in Year 34. At W362 the number 10 and monument have the force of a public pledge in Year 36. At E21 W443–450 Yan names the tenth-ranked hero as Firm Man and treats targeting him as a way to alert the Commission. The rank attached to the monument, a best rank in the file and a present rank in a conversation answer different questions. The later retirement item matters. The same body deprived of ordinary rest can be an exceptionally expensive body to attack.
+- **IN-025–031, IP-022–026.** At E05 W694–704 Shang Chao is already on the panel. His personal recognition of Yang after the rescue should be distinguished from the institution's earlier knowledge of a highly rated performer with no Trust. The circuit mentioned at W635–637 and the later one Xia credits at E07 W510–519 give technical work a material role on both sides of recognition. A workplace collapsing, an offer and a later crime license a strong inference of paid recruitment. The acceptance itself is elided.
+- **IP-027–032.** The transfer is reported. The disappearance is conjectural (E07 W306–355). The sales pitch is at least **twenty percentage points** if the veteran wins (W428.625). Yang himself asks the cost of promotion (W996–1000). Yan makes winning the condition. Keep the coordinated pressure and probable expense. Neither an invoice nor a sale of the café is legible. The view that includes both bound men (W1331.625) goes further on the use of force than any evidence for who authorized the transfer. The Commission is cited for merger. The reporter makes the death inference.
+- **IP-041/045–047, P2-IN-09/17.** E24 W1021–1088 dates defeat, founding, tournament, DOS and agency growth separately (P2-CH-01). E08 W885.75 already makes Queen's proposed overthrow of the Trust system legible. E11 W973–1057 credits the new opportunity, gives the **14.7%** figure in a publicity context and distinguishes Shang De's departure from MG to start Treeman from Yan leaving FOMO to run MG. `放弃FOMO股东身份` leaves the form of divestment open. FOCUS can report on FOMO (compare E07 W1104.75). No ownership chart follows.
+- **E19 secrecy and P2-IN-14.** At W1277–1283 E-Soul adds a ranking reason for killing Ghostblade. Yan listens. A proposed killing can serve the planner and the prospective killer without requiring the same priorities. See formal §18.8 for the attribution to the later bearer.
+
+The weight of evidence differs across these examples. Read them under `P2-CR-I02–09/I13/CH03`. For the revision to IN-E24-07 see P2-IN-16 below.
+
 ### Current source qualification — E10 official naming
 
 Post-freeze naming erratum (2026-10-25; `TBHX-AV-E08-001`): the accepted native-frame checks at E10 WEB `00:23:49.000` and `00:23:50.200` show `联合会正式把它命名为`, followed by `恐惧`. The displayed official name in this scene is therefore **Fear (`恐惧`)**. This supersedes only the “names Fear Particles” wording in historical `IP-E10-06`; that row remains preserved as episode-local history. It does not settle particle terminology or imagery in other scenes. The institutional argument that public official naming lags Liu Zhen and Micky’s private strategic knowledge remains unchanged. See the [E08–E10 handoff audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md), native-observation table and `E08A-06c`.
@@ -930,7 +942,7 @@ This matters because the field can contain real checks and still produce coordin
 
 | Institution / layer | Confirmed full-series function | Principal assets or powers | Principal risks / limits |
 |---|---|---|---|
-| **Hero Association / 联合会** | Ranking governance, tournament administration, investigation, mediation, detention, crisis response, anti-apotheosis order, and public historical legitimacy | Ranking authority; Hero Tower; security jurisdiction; institutional memory; ability to certify or sanction hero status | Bureaucratic opacity; selective history; rule suspension; preemptive violence; conflation of unowned autonomy with sovereign threat |
+| **Commission / 联合会** | Ranking governance, tournament administration, investigation, mediation, detention, crisis response, anti-apotheosis order, and public historical legitimacy | Ranking authority; Hero Tower; security jurisdiction; institutional memory; ability to certify or sanction hero status | Bureaucratic opacity; selective history; rule suspension; preemptive violence; conflation of unowned autonomy with sovereign threat |
 | **Hero Tower** | Materializes ranking as residence, access, visibility, and status | Vertical allocation of prestige and living space | Converts public recognition into material hierarchy; exact universal residency rules remain open |
 | **Ranking system** | Makes heterogeneous heroes comparable; distributes status, office value, visibility, opportunity, and anti-monopoly succession | Quantified Trust-linked position; commercial and political legibility | Encourages rival elimination, career capture, spectacle, and false scalar interpretations |
 | **Ranking tournament** | Competitive spectacle, public Trust redistribution, succession procedure, and anti-apotheosis mechanism | Mass attention; ceremonial legitimacy; entry into top-ten order | Also becomes assassination market, agenda-setting environment, and trigger for preventive intervention |
@@ -1027,7 +1039,7 @@ The tournament packages constitutional succession and market competition as publ
 
 ### Strategic-violence function
 
-Yan Mo, Shang De, and earlier E-Soul actors treat rival removal as ranking mobility.
+E-Soul volunteers ranking advantage to Yan Mo as another reason for disposing of Ghostblade (E19 W1277–1283). Compare Yan seeking a way into the ten for Liang Long (E21 W420–471, FM3) and Shang De’s attempt to exploit the contest between Liang and Smile (IN-E22-02). The three can recognize similar opportunities from different positions.
 
 ### Stabilized conclusion
 
@@ -1178,8 +1190,8 @@ Across the series, media performs at least six institutional functions.
 | Function | Examples | Political consequence |
 |---|---|---|
 | **Hero production** | advertising, relationship content, stage events, costume/image design | makes a person legible as a Trust-bearing role |
-| **Agenda setting** | Yan Mo's publicity spending; FOMO recommendation | makes some expectations salient enough to become tactical facts |
-| **Verification / exposure** | God Eye, True Eye, dashcam evidence, FOCUS | can disrupt false simple stories and constrain covert violence |
+| **Agenda setting** | Yan Mo's promotion campaign; FOMO recommendation | makes some expectations salient enough to become tactical facts |
+| **Verification / exposure** | Qishi and his later God Eye persona, dashcam evidence, FOCUS | can disrupt false simple stories and constrain covert violence |
 | **Causal compression** | A-Hu singular hero story; Nice comeback; Firm Man myth | hides distributed labor and causality |
 | **Reputation repricing** | live spectator reactions, scandals, viral rescue | changes legitimacy and possibly power during events |
 | **Historical memory** | Demon King Zero account, memorials, institutional chronology | stabilizes constitutional legitimacy and possibly contains dangerous affect |
@@ -1353,7 +1365,7 @@ It also enables:
 
 - witness removal;
 - staged accidents;
-- covert detention transfers;
+- reported covert detention transfers;
 - research abuse;
 - bearer replacement;
 - historical falsification;
@@ -1380,7 +1392,7 @@ Several actors do not merely respond to crisis; they shape or exploit it.
 - Micky discusses redirecting suspicion and profiting from conflict.
 - Shang De uses fights and Fear to create ranking mobility.
 - development advertising creates inevitability before property control.
-- institutions metabolize death and scandal into arbitration, contracts, and stable ranking.
+- institutions metabolize death and scandal into arbitration, cooperation and interim ranking.
 
 The political-economy conclusion is not that every crisis is fabricated.
 
@@ -1392,11 +1404,11 @@ It is:
 
 E24 explicitly shows moral catastrophe becoming administratively legible.
 
-- Original Nice's suicide becomes succession procedure and a justice claim.
-- Lin's substitution becomes a formal contract.
-- Smile's death becomes Liang's arbitration and rank-3 entry.
+- The suicide report concerns Original Nice. Shang De promises justice for Xiao Yueqing, separately reported dead in an island attack (E24 W62–89). The unresolved investigation gives Treeman a public role alongside Lin.
+- Formal cooperation with Lin and a reported reversal of the fraud scandal accompany a polished Treeman logo (W105–112). Terms, signing as Nice, complete exoneration and Xiao Yueqing's private fate remain open.
+- Smile's death becomes Liang's approved entry at rank 3 (W112–121). The bulletin about ten entrants precedes the replacement report above. Neither the merits of the killing nor the ultimate order follows from the announcement.
 - X's apotheosis risk becomes intelligence, coalition planning, and preventive action.
-- Zero's catastrophe becomes the Association, Tower, ranking, tournament, offices, and official history.
+- Zero's catastrophe becomes the Commission, Tower, ranking, tournament, offices, and official history.
 
 Administration is necessary. Without it, no durable response to catastrophe exists.
 
@@ -1558,10 +1570,10 @@ The 24-episode corpus does not resolve:
 2. the exact governance and ownership of Hero Tower;
 3. the ranking algorithm, weighting, auditability, and appeal process;
 4. the full legal structure of hero offices and employment contracts;
-5. the precise institutional relationship among Association, Commission-like bodies, FOMO, FOCUS, MG, DOS, Treeman, Glimmer, and Spotlight;
+5. the precise institutional relationship among the Commission, FOMO, FOCUS, MG, DOS, Treeman, Glimmer, and Spotlight;
 6. who formally authorized each anti-X measure and what dissent existed inside the coalition;
 7. whether a formal kill order existed before E24;
-8. the exact accountability process for Original Nice's death, Lin's abduction, Xiao's confinement, or the Tree Man acquisition operation;
+8. the exact accountability process for Original Nice's death, Lin's abduction, Xiao's confinement, or the Treeman acquisition operation;
 9. the legal status of non-human heroes such as A-Hu and extraterrestrial persons such as Da Qiang;
 10. the full subject-protection regime for alien/Fear research;
 11. the exact economic benefits attached to each rank;

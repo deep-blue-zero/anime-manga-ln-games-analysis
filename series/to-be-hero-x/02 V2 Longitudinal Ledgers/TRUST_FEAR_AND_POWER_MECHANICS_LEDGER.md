@@ -4,6 +4,7 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
+targeted_revision: AV-2026-12-21A
 ---
 
 # Trust, Fear, and Power Mechanics Ledger
@@ -1283,13 +1284,17 @@ The stabilized model deliberately distinguishes:
 - **exceptions/anomalies** — cases that constrain over-generalization;
 - **protected unknowns** — mechanics the 24-episode source does not solve.
 
-## Current E05–E07 source qualification — 2026-10-24
+## Current E05–E07 source qualification — 2026-10-24, amended 2026-12-21
 
-`TBHX-AV-E05-001` independently verifies a local 0→1 display in E05-WEB:0 at 20:33.000 and solid 1 at 20:35.200. This strengthens `TF-031` and `P2-TF-09` as a locally displayed threshold without proving one believer equals one Trust point, a universal heroization threshold, or a duration. The frozen E05 negative about a displayed one is superseded in current interpretation, not edited in the episode body. The earlier non-finding about a numeric readout **proving Pomelo's exact contribution** remains valid at that narrower causal scope.
+**`TF-E07-01–05`, `P2-TF-08/21`.** Use the formal audit linked below, especially §§18.1, 18.3, 18.6–7. Read the E07 projection of **at least twenty percentage points** (W428.625) as a conditional sales argument. Publicity ties the move directly to the defeat of Zero (W985.708). With E24 W1021–1030 this supplies a strong candidate for `那场战斗`, superseding the earlier absence of a link. Keep the mechanical-arm test at W986.5 as hearsay. The veteran charges in a setting where costing him support can affect his chances. Neither a measured loss per refusal nor compulsion of the arm is shown.
 
-E07-WEB 22:32/22:35 native graph samples and Chinese news 22:32.12–22:41.12 strengthen `TF-E07-05` and `P2-TF-08` locally: E-Soul Trust consolidates with Yang surviving and the veteran dead. The producer's precise graph number, universal death-transfer arithmetic, and conservation remain unproven. The earlier E07 unknown-client non-finding is historical: `TBHX-AV-E07-002` now attributes the paid commission to Yan at high bounded retrospective confidence, while administrative release/disappearance details remain OPEN.
+At W1352–1361 the broadcaster attributes **merger** (`发生了合并`) to the Commission, then infers death. The joined graph and figure left standing support a local resolution. With Yang subsequently alive, keep the inference of the veteran's death and consolidation under Yang. Retire any implication of a measured sum, read-off death time or universal death transfer. Agreement of the news and screen can reflect a shared information source. `TBHX-AV-E07-002` supports the paid commission by inference and the joint disposal by action. Leave the administrative transfer open.
 
-Source identity, hashes, native locators, pre-edit findings `GAV-01/02/14/19`, and remaining continuous/audio obligations are in [the formal audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md); causal distinctions are in [the Yan audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_YAN_MO_RETROSPECTIVE_AV_EVIDENCE_AUDIT.md). No independent Codex continuous playback or listening is claimed.
+`TBHX-AV-E05-001`, `TF-031–033`, `P2-TF-09`. The suit has a discharge device (E05 W635–637). The grip, closing contacts and arcs at W1189–1198 precede the child's call. Qualify the earlier immediate-manifestation account. Yòuzi can recognize Yang's action while knowing the trick. At W1233 the graphic reads 0. A fully formed **1** holds from W1235.167 until W1235.750 (14 presentations), a later **1 on the wrist** W1284.333–1286.292 (47). This revises the negative on display, strengthens recognition as a local threshold and leaves the origin of the first spark, the number of believers and any contribution per person open. Compare A-Hu's `01` (TF-E23-11) on sequence, without assuming the same instrument.
+
+**`TF-034–036`, `P2-TF-07`.** Distress precedes the reveal of the phone in E06 W88–141. Reporting, attention and bodily load can converge without fixing their order of causation. Xia credits Shang's circuit with multiplying force (E07 W510–519). There is no measured multiplier. Nor does every arc have the same status. E06 W1295 shows spray, electricity remains visible after the raised weapon, and E07 W1204 isolates the lights going out at the shoe. Neither a complete outage in the assault nor the time available to intervene follows (`TBHX-AV-E06-001`, `E07-001`).
+
+Source identity, hashes, native locators, pre-edit findings `GAV-01/02/14/19`, and limits on direct audition and motion are in [the formal audit §§15–20](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md); causal distinctions are in [the Yan audit §9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_YAN_MO_RETROSPECTIVE_AV_EVIDENCE_AUDIT.md). W is Mandarin WEB time in seconds.
 
 ## Current E10 formal-naming correction — 2026-10-25
 

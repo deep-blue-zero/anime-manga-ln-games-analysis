@@ -11,13 +11,14 @@ status: canonical
 source_boundary: Mandarin-primary audiovisual Season 1 E01-E24; frozen episode readings, frame/contact-sheet evidence, motion/video audits, credits/epilogue audits, and the E24 future-facing credits-coda audit
 visual_status: Full-series formal stabilization complete
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03B preserves verified local audio/performance evidence but does not claim a fresh full-season acoustic audition
+audition_addendum: Original-speed Mandarin WEB excerpts and timing tests in §2C
 legacy_id_policy: Phase-1 VF identifiers are episode-local and may repeat; current full-series findings use unique P2-VF identifiers
 targeted_av_evidence_ledger: TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
 post_t03b_addenda: 2
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: 2026-10-25
+last_updated: 2026-12-21
 ---
 
 # Visual, Audio, Motif, and Form Ledger
@@ -129,6 +130,19 @@ The E17 hospital dashboard is real: the image at nominal WEB **04:45**, local PT
 The E18 phone image at nominal WEB **04:55**, local PTS 45 seconds, displays **`未知联系人 / 别做多余的事`** — an unknown contact and “Don't do anything unnecessary.” It does not name Vortex or Big Johnny. The recovered text supports an anonymous admonition; sender, intended intervention and native onset remain open. See [SUB-05](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md#sub-05).
 
 The E18 purple tank at nominal WEB **17:20**, local PTS 40 seconds, visibly contains a humanoid and displays **`FUSION IN PROGRESS`**, **`LOADING`** and **`EXPERIMENTAL DATA DETAILS`** with completion-rate UI. The scene exists despite the earlier failed locator; exact 30/78 values, production scale, operator/ownership and a complete clone-production chain remain unverified. These screen motifs support bounded technical/research staging without establishing its full mechanism. See [SUB-06](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md#sub-06).
+
+## 2C. Voice across a cut · E05–07 · AV-2026-12-21A
+
+The richest evidence for `P2-VF-06/13/20` here is **what each voice can reach**. Use the [formal audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§15–20 for inspection rates, 1× Mandarin WEB sound, original PTS, exact observations, credits and limits. W is source time in seconds. Qualify older VF numbers by episode.
+
+- **E05 VF-040–043, `TBHX-AV-E05-001`.** The veteran's pauses admit the noise of the assault. The two injunctions of the stage act recur in reverse order (W260–286 against W1241–1260). The boy's wet eye gives a bareheaded protector his helmet for an instant (W1198–1202). Contacts and arcs are already visible **before** the call. Distinguish that recognition from the regular 1 (14 presentations from W1235.167) and the later wrist view (47 from W1284.333). The child names E-Soul first. It is Xia who calls the title after Yang removes his helmet, before Shang reaches him with “Yang Cheng” (W1300–1379).
+- **E06 VF-044–049, `TBHX-AV-E06-001`.** Compare the roar before the exterior resolves, the short chant against the longer placards, the same crowd reduced to a news item (W1173–1227), rain audible through a boundary about waiting (W1269–1288) and the radical change of hearing distance over the bloodied helmet (W1355–1384). The black interval W1352.292–1355.125 has sound. The mixed track will not support a shot count. W1295 gives spray. Arcs continue on Yang after the muzzle view.
+- **E07 VF-037–039, `TBHX-AV-E07-001`.** The sharp switch at W842.875–843.250 belongs to the impact and the shift in finish. The roar becomes a chant for Lucky Cyan. The singing crosses into battle without a demonstrable sightline or distinct alarm. At W1198–1201 the VIP offer crosses other helmeted figures. A match to E05 W881.5 does more for attribution than the pictured mask. The sustained voice across the hands and the return to the torn room (W1219–1238) can relate people without reuniting them. Compare the *My Color* return in E12 W543. The name *Take Off* for the whole duel is unsafe.
+- **E07 VF-040–041, `TBHX-AV-E07-002`.** Follow the offer of a job, the threat, the unanswered plea, the motor and muffled cries giving way to bubbles (W1289–1338). Two captive faces are visible in one view. The English vocal outlasts the descent. It can continue into a different death report and the high view without making those events concurrent. The speaker at the window has a vantage on the outcome. The composition alone cannot establish his foreknowledge.
+
+Compare the same problem of attribution across the season. The E03 booklet W523.875 presents two opposed titles in two orientations. E24 W1048.125 places the distinctive design of the Year 36 monument in a scene labelled for the founding of the Commission (formal §18.7). E11 W1065–1073 gives an apparently familiar rescue a different district (E01–04 audit FM1–2). The picture in E19 W1282.5 gives us the listener, Yan, while E-Soul supplies a second reason (formal §18.8). Identical marks over eyes at E24 W63–68 accompany two different death reports. The cloth at W109.5–112.5 polishes an emblem, visualizing recovery for the company (E24 audit §6).
+
+Detailed results apply to the cited passages. The original deferrals in Part II record what was available then.
 
 
 ## 3. Representational regime taxonomy
@@ -279,7 +293,7 @@ Characters repeatedly become visible in a form that is causally effective before
 - Yang is excluded by a metric, then recognized through extra-institutional rescue;
 - Qīng's street music is reclassified as sacred luck;
 - A-Hu is made singular hero after distributed intervention;
-- Original Nice's death becomes a corporate justice story;
+- reports about Nice and Xiao Yueqing give Treeman a public role in seeking justice for her (E24 W63–89),
 - Smile's murder becomes Liang's qualification;
 - X is represented as would-be sovereign while his civilian labor boundary remains hidden.
 

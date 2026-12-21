@@ -7,7 +7,7 @@ generation: V2
 phase: 5
 specialist_number: 17
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits; E01 native-frame alignment correction under TBHX-AV-E01-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24 as represented by verified reconstructed Mandarin dialogue/visible text, aligned Japanese captions, episode deep readings, Phase-2 language and naming authorities, official multilingual naming sources, and prior source-grounded audiovisual notes; no fresh uninterrupted full-season acoustic audition is claimed; post-freeze E05–E07 AV reconciliation and comparisons in §§4, 10–11, 15, 24, 26, 28, 35, 38–40 and 46 including original-speed Mandarin WEB excerpts; E01 native-frame alignment correction under TBHX-AV-E01-001
 canonical_home: 03 V2 Specialist Syntheses/03 Language Audio and Visual Form
 acoustic_scope: Lexical/discourse voice is canonical; pitch, timbre, breath, tempo, vocal placement, laughter, singing technique, and complete character-acoustic profiles remain outside this document unless directly auditioned in a cited local evidence artifact
 primary_claim_keys:
@@ -154,8 +154,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-18
-last_updated: 2026-10-25
-revision: AV-2026-10-25
+last_updated: 2026-12-21
+revision: AV-2026-12-21A
 ---
 
 # Mandarin Dialogue, Voice, Naming, Register, and Japanese Reference Audit
@@ -171,7 +171,7 @@ The word **voice** has two different meanings and they must remain separate:
 1. **Discourse voice** — vocabulary, sentence type, self-reference, modality, address, register, metaphor, habitual contrast, and the social position from which a character speaks.
 2. **Acoustic voice** — pitch, timbre, breath, tempo, vocal placement, hesitation, laughter, crying, whisper, projection, overlap, and sung performance.
 
-This document is canonical for the first category. It does **not** claim a fresh, uninterrupted audition of all twenty-four episode audio tracks. The source catalog confirms that the verified bundles contain complete synchronized Mandarin audio and paired Japanese captions, but those audio binaries are not all materialized in the present working runtime. Fine acoustic claims therefore remain reserved for directly auditioned evidence, the required E05–E07 audiovisual-form microsequence audit, and Document 19.
+This document is canonical for the first category. **Revision AV-2026-12-21A** draws on direct listening with sampled moving picture and native stills in selected passages (links in §§38–40). W is seconds on the Mandarin WEB source clock. Acoustic claims remain local to the audition record. Document 19 has the comparative responsibility. No uninterrupted full-season audition is claimed.
 
 The governing thesis is:
 
@@ -296,6 +296,8 @@ A publication-grade Mandarin quotation requires:
 The preserved alignment exceptions require explicit revision when source inspection changes their diagnosis. **E01 correction (`TBHX-AV-E01-001`, 2026-10-25):** legacy cue 134 retains the eye-color caption across an interval containing several changing Chinese hardsubs. Native WEB stills at 08:04.000–08:05.000 show the hair/voice comparison, at 08:09.000 Trust taking great effort to build, and at 08:13.000 its rapid destruction. The Japanese Trust text is therefore not established as unrelated: it can correspond to Chinese material omitted by the collapsed OCR cue. The supplied granular §5.2 and compact curated repair themselves disagree, so the latter is not accepted as a complete verbatim restoration. The [E01–E04 audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) and current language-ledger erratum preserve the source samples and earlier ALE-001 diagnosis. Other E01 and E04 strings contain OCR contamination around remembered names or insults. Japanese and context can establish broad sense without manufacturing a quote that was never securely reconstructed.
 
 Spoken Mandarin `ta` also does not acoustically distinguish `他 / 她 / 它`. When the visible hardsub chooses a written pronoun, that is textual evidence, not phonetic evidence.
+
+At E06 W1104.5 Qishi's English **Bingo** is rendered `答对了` on the Mandarin picture. The sense is close. Quoting the hardsub as spoken Mandarin would erase the switch. At W1117–1118 the objection `天方夜谭` survives listening. Treat glyph verification, restoration of missing material and agreement with performance as three different tests (formal §17.2).
 
 This yields a practical rule:
 
@@ -427,6 +429,8 @@ The season differentiates:
 
 `背负着成千上万人的信赖` gives Trust a double valence: empowerment and burden. `背负` is to bear or carry. The bearer is strengthened by others’ reliance and simultaneously made responsible to it.
 
+Restore the subject at E07 W769.5–778. On the beach, `现在的我` leads through being more than himself to `他` carrying that burden, before `我` returns. Compare Lin in §5. Yang can refer to a public self in the third person for the duration of an obligation. A first-person paraphrase conveys the load while losing the movement. The hardsub gives the graph (formal §18.2).
+
 Japanese may translate these scenes through belief, trust, admiration, or confidence. The variation can be useful. It must not encourage the English synthesis to alternate among “popularity,” “faith,” and “reputation” as though they were source synonyms.
 
 ---
@@ -447,6 +451,8 @@ Japanese may translate these scenes through belief, trust, admiration, or confid
 Repeated verbs include `感染` and `吞没`. These verbs make Fear more than a reputation score while resisting a single purely medical interpretation.
 
 The aligned Japanese track often uses `恐怖粒子`, foregrounding particles. Mandarin E18 and related research scenes use `恐惧值`, foregrounding a quantified value. Particle behavior may be locally real, but the Japanese term cannot replace the Mandarin ontology.
+
+Compare the E03 W294.583 file on 魔影. The broken line in `恐怖分子` runs across an ordinary designation for a terrorist. A graphic fragment or a search for 分子 would be a bad basis for inferring a substance there. At E10 W1429–1430.2 the Commission's naming formula gives `恐惧` (E08A-06c).
 
 **SP17-06 — The Mandarin Fear vocabulary deliberately spans affect, quantification, contagion, research, and violence; a Japanese particle gloss is a secondary explanatory model, not a universal source correction.**
 
@@ -532,6 +538,8 @@ The correct analytical practice is not to leave every address untranslated. It i
 `尚总` and `扎总` illustrate a recurring error.
 
 `总` is an executive or boss-style title. It does not create a legal-name field. `尚总` addresses Shang De. `扎总` addresses the FOMO representative later identified in official English as Zac. The exact source-Chinese legal-name characters for Zac remain open.
+
+The distinctions have separate witnesses. The phone and office give the address (E01 W352.5, E03 W285.375). The E03 W1401.5 credit gives 尚德. E11 W1030.75 has a question about `放弃FOMO股东身份`. Giving up shareholder status does not specify a sale. The later banner at W1054.5 prints MIGHTY GLORY. See NM-010/011/036/056.
 
 Likewise, `老板` and `社长` are workplace titles. Official Japanese provides the external name surface `チョン・ヤオジン`, but the project must not back-form Chinese characters absent from episode-primary or official-Chinese evidence.
 
@@ -680,6 +688,8 @@ Her most important statements are not romantic declarations but boundary claims:
 
 Official English foregrounds Moon as the hero-facing identity. Current analysis should use Xiao Yueqing when private personhood, consent, or relation is at issue.
 
+At E24 W62–89 the two death reports make names matter again. The report of suicide concerns Nice. The item on Xiao Yueqing names her as the subject of a different report and the beneficiary of the promise of justice. Attach `为潇月卿讨回公道` to Shang De's assurance. At W107.625 the bulletin gives Lin `正式和树人集团合作`. Translate as formal cooperation. Japanese `正式契約` narrows this to a contract. Neither supplies “as Nice” ([E24 audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6).
+
 ---
 
 ## 25. Juān jiě and managerial speech
@@ -696,7 +706,7 @@ Her voice is one of the clearest examples of institutional language sounding int
 
 ## 26. Yang Cheng / E-Soul: shame, uprightness, covenant, and burden
 
-**E06 source correction (`TBHX-AV-E06-001`):** native Chinese rain hardsubs at WEB 21:10.88–21:27.25 / V2 cues 413–419 attach wholehearted support to honest self-facing, then explicitly refuse stopping to wait indefinitely if he cannot. `无条件` does not remove the surrounding conditional; `但是` is visibly subtitled. This corrects the older Japanese-dependent waiting interpretation without making E-Soul success a requirement of Xia's person-recognition. Her boundary preserves her agency as well as Yang's. Delivery and precise pauses remain acoustic debt.
+**E06 source correction (`TBHX-AV-E06-001`):** native Chinese rain hardsubs at WEB 21:10.88–21:27.25 / V2 cues 413–419 attach wholehearted support to honest self-facing, then explicitly refuse stopping to wait indefinitely if he cannot. `无条件` does not remove the surrounding conditional; `但是` is visibly subtitled. This corrects the older Japanese-dependent waiting interpretation without making E-Soul success a requirement of Xia's person-recognition. Her boundary preserves her agency as well as Yang's. The hesitation in Yang's approach, room on either side of Xia’s conjunction and her quiet segmented negative are audible at W1269–1288. Her proposal to run together keeps company available. The sound warrants no extra written particle after the pivot (formal §17.3).
 
 Yang’s early register is organized by shame, imitation, gratitude, and the desire to stand `堂堂正正`—uprightly and without shame—before E-Soul.
 
@@ -708,7 +718,9 @@ The veteran’s mask language treats the role as covenant:
 
 Xia Qing speaks in plural-person language: `另一个你`, “another you.” Shang Chao speaks in self-authorship language: `属于你的全新魂电`, an E-Soul of Yang’s own, `用你的方式`, in his own way.
 
-After succession, `背负` makes public Trust both power and weight. Yan Mo’s `设定了游戏规则` introduces an opposing discourse: agency can be engineered by arranging the environment in which choice becomes legible.
+Before the duel, `背负` makes public Trust both power and weight. Yan Mo’s `设定了游戏规则` introduces an opposing discourse: agency can be engineered by arranging the environment in which choice becomes legible.
+
+Keep the different objections distinct. Xia explains the circuit at E07 W510–519. Yang explains the danger just after Yan identifies an opening (W578–598) and asks his elder `岩叔` what the promotion costs (W996–1000). At W1355–1361 `发生了合并` belongs to the report of a statement on merger. `也就是说` introduces the broadcaster's conclusion that someone died. Preserve the change in authority even if translating the Japanese `統合` as consolidation (formal §§18.2–3 and 18.6).
 
 ---
 
@@ -741,6 +753,8 @@ Queen’s register is unusually explicit about institutions:
 - loopholes;
 - rupture;
 - rebuilding.
+
+The upper line at E08 W885.75 already carries `我将推翻信赖值体系` while the nearer conversation holds the ear. E11 W357.5 gives the pledge more space. Compare the 28-year formula above E08 W844.5, E11 W315.75 and the explicit date at E13 W172.75. A lost parallel caption can make a later episode seem to introduce a political position for the first time (formal §18.7).
 
 `不破不立` does not celebrate destruction as such. It argues that a failed structure may have to be broken before a new one can be established.
 
@@ -874,7 +888,7 @@ Both convert persons into projects, but their discourse differs:
 - Shang De devalues the existing person and imposes a product;
 - Yan Mo cultivates conditions in which the person appears to author the desired result.
 
-The E05–E07 Yan Mo retrospective evidence audit now adjudicates the received tranche: paid commission, coercion, disposal, assistance, and expectation engineering are distinguished from unresolved administrative links and foresight. Its continuous/audio source qualifications remain conditions on archival causal closure. This document preserves the established lexical model without promoting the stronger claim that he planned every contingency from the beginning.
+The E05–E07 Yan Mo retrospective evidence audit now adjudicates the received tranche: paid commission, coercion, disposal, assistance, and expectation engineering are distinguished from unresolved administrative links and foresight. In §9 the disposal of both captives is strengthened by direct inspection. Administrative orders and the limits of foresight remain open. This document preserves the established lexical model without promoting the stronger claim that he planned every contingency from the beginning.
 
 ---
 
@@ -924,11 +938,13 @@ These are not contradictions to solve by choosing the most literal label. They a
 
 A current English-facing synthesis should use the official English surface while preserving Mandarin when name semantics or person/role distinction matters. Japanese should be cited as the Japanese edition’s choice, not imported as a universal alias.
 
+**NM-008 resolved here.** At E21 W443.75 the Mandarin name of the hero currently in tenth place is `不倒`. His status as a symbol makes targeting him likely to alert (`惊动`) the Commission. Japanese cue 73 `ミスター・スタンド` is Firm Man in that discussion. The stronger language of making an enemy of the Commission in the following cue should stay with that witness. At E03 W523.875 the source art itself plays FIRM MAN against an inverted FALL MAN. The opposing titles make vulnerability readable without changing the name we use for the person ([E01–04 audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) FM1–3).
+
 ---
 
 ## 39. Japanese reference function IV: source flattening or shift
 
-**Additional localization shift:** the actual `s01e06.ja.reference-aligned.ass` lines 337–340 (21:12.02–21:29.84) affirm continued waiting even if he cannot face himself. Native Chinese negates that indefinite waiting; BD English events 350–354 agrees with Chinese. Preserve the disagreement and actual witness provenance; do not substitute the producer's reconstructed Japanese quotation or infer localization intent.
+**Additional localization shift:** the actual `s01e06.ja.reference-aligned.ass` lines 337–340 (21:12.02–21:29.84) affirm continued waiting even if he cannot face himself. Native Chinese negates that indefinite waiting; the BD English witness at events 350–354 agrees with Chinese. E06 lacks the separate third English SDH witness. Preserve the disagreement and actual witness provenance; do not substitute the producer's reconstructed Japanese quotation or infer localization intent.
 
 Some Japanese lines change emphasis:
 
@@ -948,7 +964,11 @@ The audit’s central discipline is to preserve the difference rather than harmo
 
 ## 40. Speaker labels, alignment, and false certainty
 
-**E05–E07 source-control cases:** the E07 recollection is Yang-centered at high visual-inference confidence, but pictured Shang and Japanese tags support Shang for the VIP/call context; exact voice turns await audition. Displayed 尚超/夏晴 cannot establish every speaker. QA statuses in ASS `Name` are not character labels. Native E06/E07 written forms read 启士, including E07 phone 05:03.167; reject the report's 启示 claim. E05 native 11:39.500 displays 尚超, contradicting the derived 严谟先生 insertion. Preserve canonical 岩莫/Yan Mo and 岩叔 address; no stronger executive title follows. The E06 proposed agency line remains OPEN. Audio-ledger default exact-match text is not proof of independent listening. See [formal audit §§3/7/9](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md).
+**E05–E07 source controls.** See the [formal audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§15–20 and the limits in §46.
+
+- E05 W699.5. A voice names the judge, Shang Chao, as the caption supplies 尚超. Reject `严谟先生` there. The credits use 岩叔 for the other man in E05 and E06 and 岩莫 in E07. His name is available earlier than E11’s business report.
+- E06 W795.50–797.62. Reject the alleged agency introduction at this location on both voice and picture. Qishi's written name is 启士 (E06 W1096.667, W1103.75, W1152.5 and E07 W306). A homophone cannot establish the variant 启示.
+- E07 W1192–1203. A remembered exchange belongs to Yang's sequence. The presenter's naming of Shang and Shang's offer to Xia match earlier sound. The frontal helmet passes. Withdraw that pictured identification as proof of speaker. Japanese favours Shang for the following calls, whose exact division remains open. The displayed names cannot divide those turns. ASS `Name` and exact-match defaults in the derived records do not identify a speaker or certify listening.
 
 Subtitle alignment and reconstruction can fail in four distinct ways:
 
@@ -991,7 +1011,7 @@ The most recurrent semantic responsibilities are similarly heterogeneous:
 
 Twenty current English fields remain intentionally unresolved, pending, or inapplicable, mostly around minor persons, historical identities, addresses, items, and organizations. Japanese coverage is broader in some of those cases, but external Japanese aliases cannot manufacture absent Mandarin legal names.
 
-No row-level identity merge was changed in this pass. The major work was to stabilize how the crosswalk is used and to make its Japanese-reference logic explicit. The companion crosswalk advances to **v2.1** with this Phase-5 language-synthesis pass recorded as complete. It remains `active_provisional`: Phase 7 must still perform the second claim-to-source/locator audit, and Phase 9 alone may freeze it as the archival release authority.
+The Phase-5 synthesis pass took the crosswalk to **v2.1** without a row merger. **v2.2** keeps the 77 keys, advances source bounds and resolves the E21 reference at NM-008 (§38). The crosswalk remains `active_provisional` pending the Phase-7 claim-to-source audit and Phase-9 freeze.
 
 ---
 
@@ -1056,7 +1076,7 @@ The following should not be “solved” for convenience:
 - X’s civilian/personal name;
 - the source-Chinese legal-name characters for Zac;
 - Mandarin personal names for Xiao Qiang’s mother and the Johnnies’ manager;
-- whether E21 Japanese `ミスター・スタンド` is Firm Man or a distinct rank-ten bearer;
+- the personal name behind the redaction on Firm Man's file (the E21 Japanese reference itself is resolved in §38),
 - the personal identity of the historical E-Soul credited in the Zero narrative;
 - official English surfaces for several historical and minor identities;
 - exact formal status of `平民英雄` as epithet versus registered hero name;
@@ -1145,9 +1165,9 @@ A later acoustic claim becomes synthesis-grade only when the evidence record ide
 
 This requirement prevents a familiar analytical error: converting a memorable local delivery into a permanent character essence. Queen's collapse, Ghostblade's silence, Qīng's singing, and X's workmanlike refusal may each have strong local acoustic force while still requiring comparison across public, private, crisis, and recovery contexts.
 
-The E05–E07 formal audit is now a completed analytical receipt within its declared still/text/metadata and producer-report boundary. It preserves findings for Documents 18–20 and explicitly leaves uninterrupted motion, precise timing, independent Mandarin/music audition, and Cyan-specific concern as source obligations AV-D01–06. The inspected concerned/isolated concert spectator is Xia Qing; do not silently use her as evidence of Cyan's concern. Document 19 still owns the full sound/public-voice synthesis. The remaining Gemini arc bundles are now received, while their source-qualified adjudications retain channel-specific verification debts. Receipt of season-wide candidates does not itself complete Documents 18–20 or close Phase 5.
+Formal §§15–20 supersede the October source limits for the cited passages of E05–E07. Use §20 for the remaining limits on AV-D01–07. The second concert view supports Xia Qing as listener. A distinct reaction by Lucky Cyan to the duel remains unverified. A singer’s ability to reach an audience acoustically would not establish that she can see the arena. Document 19 retains the sound and public-voice synthesis.
 
-The separate E05–E07 Yan causal audit now supplies that bounded adjudication, retaining AV-D02/04/07 for stronger continuous/audio/administrative claims. Formal construction and causal responsibility cite overlapping sources with distinct responsibilities. No Phase 6–9 task begins from these receipts. The [remaining-arcs integration checkpoint](../../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAINING_ARCS_GEMINI_AV_INTEGRATION_CHECKPOINT.md) routes the newly supplied handoffs and their unresolved source checks.
+The separate E05–E07 Yan causal audit now supplies that bounded adjudication, retaining the unresolved links of AV-D02/04/07 in formal §20 and Yan §9. Formal construction and causal responsibility cite overlapping sources with distinct responsibilities. No Phase 6–9 task begins from these receipts. The [remaining-arcs integration checkpoint](../../99%20V2%20Archive%20and%20Delivery/TBHX_V2_REMAINING_ARCS_GEMINI_AV_INTEGRATION_CHECKPOINT.md) routes the newly supplied handoffs and their unresolved source checks.
 
 ---
 
