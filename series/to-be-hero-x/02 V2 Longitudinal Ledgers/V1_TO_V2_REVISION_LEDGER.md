@@ -7,7 +7,9 @@ scope: V1 full-series synthesis against Mandarin-primary V2 E01-E24
 generation: V2
 phase: 2
 status: canonical
-source_boundary: Historical V1 synthesis `To Be Hero X Understanding.txt`; frozen Mandarin-primary E01-E24 deep readings; stabilized Phase-2 ledgers; 145-key V2 claim register; motion audits and targeted AV evidence through TBHX-AV-E11-001
+last_updated: 2026-12-21
+revision: AV-2026-12-21D
+source_boundary: Historical V1 synthesis `To Be Hero X Understanding.txt`; frozen Mandarin-primary E01-E24 deep readings; stabilized Phase-2 ledgers; 145-key V2 claim register; motion audits and targeted AV evidence through TBHX-AV-E11-001 at audit, with QR amendment in TBHX-AV-E11-002
 v1_source_file: To Be Hero X Understanding.txt
 v1_source_sha256: ab35123ddeab7a222d561c438441f56fa07ea845e0c91f93ca7efcf9fc8e527a
 v1_source_word_count: 4750
@@ -312,7 +314,9 @@ V1's praise of Qīng's non-instrumental care survives. V2 adds fallibility, mate
 
 ### 10.4 Queen
 
-V1 correctly understood Queen as a political thinker rather than a vain climber. V2 distinguishes legitimate self-authorship from dangerous sovereign authorship. The targeted E11 clip further strengthens the magnitude of X's destabilization: Queen's private spatial contraction and alcohol-coded coping field make the crisis bodily without proving that her political diagnosis is false.
+V1's reading of Queen as a political thinker survives (`HYP-020`). Her claim to say what her own labor means becomes a claim on everyone’s future. The crisis when she cannot explain a single exchange runs from sofa and remote in E11 to phone, floor and closed door in E12. Withdraw the later inference of solitary drinking (`P2-CR-F18`). Her diagnosis of hero society stands or falls on other grounds.
+
+**AV-2026-12-21D.** For current use of Part II `C-V1-50–67` see [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md). In 54–57 retain the public growth claim, the press question about leaving FOMO, the conflict over the fire district and the distinction between a register on entry and Micky's later report. In 60 **Bowa** recognizes the daughter. The line discloses no family knowledge on the part of X. In 61–63 keep `当然也能强化自己`, the question about strength relative to before, and the bulletin about last week's tournament. Compare `HYP-019/037` with QR12. There is now direct evidence for distinguishing two choices of song. That is a local gain in confidence. The forty primary transitions and historical record stand.
 
 ### 10.5 Luo Li
 

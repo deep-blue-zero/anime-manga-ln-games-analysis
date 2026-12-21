@@ -4,6 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
+last_updated: 2026-12-21
+revision: AV-2026-12-21D
 ---
 
 # Character, Relationship, and Recognition Ledger
@@ -12,7 +14,7 @@ status: "canonical"
 
 `TBHX-AV-E06-001` / `P2-CR-R10`: native Chinese hardsubs at E06-WEB 21:10.88–21:27.25 (V2 cues 413–419) promise wholehearted support **if Yang faces himself bravely and honestly** and refuse stopping to wait indefinitely if he cannot. The actual Japanese-reference track makes a different affirmative waiting commitment. Earlier Japanese-dependent episode entries below remain the history of the prior reading; they do not govern this corrected Chinese-primary interpretation.
 
-Xia's recognition does not require Yang to keep the E-Soul role, and her own future does not become Yang's property. This correction preserves care, testimony, disagreement, and agency on both sides. It establishes neither simple abandonment nor confirmed reciprocal romance. The mature recognition/exit model remains valid with this two-person boundary. See [formal audit §5](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), including direct displayed-text verification and remaining acoustic limits.
+Xia's recognition does not require Yang to keep the E-Soul role, and her own future does not become Yang's property. This correction preserves care, testimony, disagreement, and agency on both sides. It establishes neither simple abandonment nor confirmed reciprocal romance. The mature recognition/exit model remains valid with this two-person boundary. See [formal audit §§5 and 17.3](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md), now including original-speed Mandarin at W1269–1288 and direct source sound W1277–1287.5. Listen for the break around 但是 over the start of Yang’s turn. The negative remains audible. Her invitation to run together gives the distinction a practical form. No reciprocal promise is clear.
 
 ## Lin Ling ↔ Xiao Yueqing
 
@@ -1066,6 +1068,43 @@ The governing proposition is:
 
 A relation can resist public capture. It can also become the first instrument of capture.
 
+### AV-2026-12-21A · Limits of mutual knowledge
+
+Corrections for current use of the earlier entries. W is elapsed Mandarin WEB time in seconds. For the E17 note about an anonymous target, retain the correction already in NM-060. We can read A-Sheng’s name in E15 and learn whom he leaves behind in E17.
+
+- **CRR-016–019** ([E01–04 audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) FM1–3). Wolf Girl’s memory has political weight because the file and monument have made such different knowledge public. Even the bodily cost is in the record. What the account of signing and ascent omits is who gave him the courage to go on. Use E03 W231–233, 292.5, 362 for dates. Keep the district dispute out of the argument about reciprocity.
+- **E05 Yang / Shang, Yang / Yòuzi** ([formal audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§16–17). Shang Chao, presented at W694–704, names the **unmasked** rescuer after Xia has called him E-Soul (W1350–1378). The child, close enough to be held after the fight, praises a performance in two broken efforts (W1294–1297). Personal address has more than one form. The word a judge might use of acting can carry what it felt like to be there. No one else is shown receiving Yòuzi’s exact view (`P2-CR-P10`).
+- **CRR-030–032.** At E07 W510–519 Xia gives the circuit its author. The dangers of the double-edged move come from Yang (W578–598). Her dissent on the shore outlasts his low yes (W748–785). Shang’s offer of a VIP place returns on the soundtrack without putting him securely inside the helmet facing us (W1192–1203). Nor does the repetition give us Xia’s answer to his confession. The matched hands bring a third person into the duel as a loss shared by Xia and Yang. Compare the emptied room and tickets, W1220–1249 (formal §§18.2–5, `P2-CR-R10/F11`). This cannot establish what the singer sees.
+- **CRR-033–035.** Yang asks Yan what the publicity costs (W996–1000). He knows something of the work behind demand. His plea to Shang’s father and the suspicion reaching even Xia (W104–156, 268–355) make the audience’s later access to Yan’s methods especially damaging. They give us no proof that Yang already knew the same things. Keep the veteran’s pressure distinct from a willing handover, and the later proposal against Ghostblade distinct from knowledge of how Shang died ([Yan audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_YAN_MO_RETROSPECTIVE_AV_EVIDENCE_AUDIT.md) §9, formal §§18.1, 18.3, 18.6, 18.8, `P2-CR-CH03/CH16/I13`).
+- **Lin / Xiao and Nice** ([E24 audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6). At W63–89, the suicide revelation concerns Nice and the justice promise concerns Xiao. Lin is named as a partner in the search for truth. The claim about his agreement comes from Shang De. The second report (W104–112.5) presents official cooperation. It leaves Lin’s own account, the terms and Xiao’s fate open. E24-C10–11 complicate linear succession without giving Original Nice a retrospective voice in it (`P2-CR-CH01/CH02/I03`).
+
+### AV-2026-12-21B · Who gets to finish a sentence?
+
+Use [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) for these present readings (`P2-CR-R11`, `P2-CR-CH04`).
+
+- **E08 CRR-036–041.** The graduate's `爸` cuts across Liu Zhen's plural plans (W934.667). Identify Queen retrospectively. The director's protection against Zhao can coexist with correction, the demand to sing better and the threat under the credits. Luo makes room for a preference before he makes a game of it. The wish to be able to make a mistake is heard over his face (W1136–1138).
+- **E09 CR-036–041.** Luo's grip and injunction to run give Qīng a chance to get away. The director's hand on Luo's head before the vehicle hides them and his bent arm afterwards are compatible with protection and restraint (W505–547). No specific shielding load. At the fountain Qīng plays a song Luo claims. At the concert she credits an unnamed friend. The radio has already announced that concert as forthcoming. Withdraw any claim that Luo heard her address. Ken agrees to help find someone (W1080–1083). She and Qīng name no one.
+- **CRR-E10-01/02/04.** The director tries to finish Qīng's sentence for her. She disputes Luo's death. Luo is inside. The following accusation most likely returns to the earlier approach by the radio (W325–387). Do not let the director decide how much each knew. In the hall Qīng says she sought clues. A family practice of singing and the farewell make the couple's connection to Luo clear. The old room returns. The recognition question is old too. We hear a fresh exchange after the stand falls, when Luo teases and she replies `讨厌` (W1334–1396). Their trust in one another here leaves permanent recovery open.
+- **CRR-E10-03/05/06 and E12 CRR-053.** Queen’s reply reads `带我走出了阴霾` (E10 W676.750 and E12 W471.667). She identifies a route to surviving sound. In E12 she asks Liu Zhen about the copy he obtained (W430–434). He is her likely source for its location. No answer is heard before the cut. She names the custodian at W563–568. Ken warns Qīng against the trip. Micky permits it. Qīng has already volunteered.
+
+### AV-2026-12-21C · Who can answer?
+
+See [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) and 06 §§8–10, 16 §§20–21 and 26. W counts Mandarin WEB seconds.
+
+- **E01–02 Lin and Xiao.** Separate the general encouragement on his laptop and the personal name over her image in the fight (LL4). At home she both prefers his name and uses it. `晚安 林凌` and the much later `晚安 潇月卿` come over views of Lin alone (E02 W528.125 and W549.875). Neither the earlier address in the fight nor his goodnight proves what she knew or heard.
+- **E02 Wreck.** Wreck cites conversation first. The fist confirms a difference after he hears that Nice took his own life (W882–887, W917–921, W1026–1032). Xiao offers herself as target and later strikes first in their joint counterattack. Her specific thanks concern how Lin has kept her company. The public gets the tears, without demonstrated access to those words (W1090–1160).
+- **CRR-016–021.** The girl braces the firefighter at the thigh. He says she gave him courage. In the present she reaches out again. Lin joins him under the load. Hearing Lin's denial later does not establish knowledge of how Nice was replaced (E03 W923–944, W1044–1096, W1290–1320). E04 W700.667 adds `你` to the E03 advice.
+- **E04 Lin, Xiao and the public.** In the lift we hear Xiao on what she refuses. In the fight Lin names Xiao as his reason. A viewer needs help with his name and cheers him. Withdraw a reply by Xiao. The apparent listener to his answer about direction proves a dummy. At the beach the actual Xiao answers a question about her holiday. The transmitter is offered and remains with him after the attack (W1455). Revise the claim that he restores her means of travel here.
+
+### AV-2026-12-21D · Who recognizes whom?
+
+Use [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) for current readings of CRR-042–059. W counts seconds from WEB start.
+
+- **042–046, 048.** Ken invokes Liu Zhen on the golf course. Micky can lay a hand on Bowa as he reminds her that he chose her. Withdraw any verified arrangement to concede X. In Queen's encounters distinguish the rival who can almost get through her rule, the neighbor whose son she cannot stop watching and the stranger whose winning act she cannot describe. The tower visitor is Micky. The screen with Queen's name establishes no refusal (QR1–5).
+- **047.** Qīng admits uncertainty. Queen states the principle `幸运这件事本来就是辩证的`. Qīng agrees. Little Johnny invites an offer, Qīng ventures it, Queen declines. The change from `小强前辈` to `小强哥哥` is directed to the same man (E11 W1112–1155).
+- **049–050, 056–057.** Correct the speaker to **Bowa**. On both occasions she articulates the realization about Queen, daughter of Liu Zhen (E11 W1375.333, E12 W138.875, dossier W142.167). No anonymous speaker or newly demonstrated knowledge on X's part. Her imagined joint plot supplies her with a motive for revenge. The documents establish neither that plot nor Qīng's responsibility for her loss (QR6, QR9).
+- **051–055, 058–059.** The food stays outside. Two men in succession give her reasons to look up. She opens the door after Liu says he will go to DOS. Qīng apologizes. Queen reaches out and credits her singing. The offer of luck comes up again on the eve. Queen answers `我马上回去` (E12 W720.667). No completed reunion here. Later Qīng gets to her first at the hospital. We see Queen's arms around her by W1262.292. Little Johnny holds Big Johnny. A further invitation to speak on the road gets as far as `原来` (QR7–8, QR11–12).
+
 ## P2-RR-01 — recognition is not the same as accurate identification
 
 A person may know someone's legal name and still fail to recognize them as a person.
@@ -1200,7 +1239,7 @@ Several of the series' healthiest relationships recognize a person before instit
 - Wolf Girl knows Firm Man before the monument.
 - Luo knows Qing before Lucky Cyan.
 - A-Sheng and Xiao Qiang recognize Da Qiang as family before the village recognizes personhood.
-- Xinya treats A-Hu as family before the Association certifies him.
+- Xinya treats A-Hu as family before the Commission certifies him.
 - Nuonuo recognizes Luo Li's technical competence and witnessed heroism before formal hero legitimacy.
 - Xia Qing and Shang Chao recognize Yang's conduct before mass Trust stabilizes E-Soul.
 
@@ -1270,7 +1309,7 @@ Another person becomes a witness.
 | Witness | Subject | Testimony function |
 |---|---|---|
 | Xiao Yueqing | Lin | distinguishes Lin from Original Nice and restores the real name privately |
-| Wreck | Original Nice / Lin | embodied familiarity exposes discontinuity |
+| Wreck | Original Nice / Lin | reports a difference in conversation, then appeals to the fist in confirmation |
 | Wolf Girl | Firm Man | preserves vulnerability and reciprocal origin against monument myth |
 | Xia Qing | Yang Cheng | grounds E-Soul conduct in Yang before fame |
 | Luo | Qing | preserves ordinary fallibility and shared origin |
@@ -1279,7 +1318,7 @@ Another person becomes a witness.
 | Little Johnny | Big Johnny | asserts family/personhood against monster classification |
 | Xiao Qiang | A-Sheng / Da Qiang | restores biography and chosen kinship |
 | A-Hu | X | preserves civilian anonymity while later receiving forbidden history |
-| X | Zero history | offers counter-testimony to the Association's founding narrative |
+| X | Zero history | offers counter-testimony to the Commission's founding narrative |
 
 Testimony can fail, be disbelieved, or become another narrative capture. But the series consistently treats social recognition as something persons often **carry for one another**.
 
@@ -1410,13 +1449,15 @@ Each becomes part of the other's claim to E-Soul. Public recognition and hidden 
 
 Each exposes a different relation to authorship, rules, institutional legitimacy, and public desire.
 
+Bowa questions Queen’s right to speak after an alleged intrusion by a jinx. Queen returns the word `资格` before she raises the institutional issue of who can enter the contest. For the order and translation difference see QR9–10.
+
 ### Nice / Wreck
 
-The nemesis script conceals friendship and supporting labor; Wreck's embodied familiarity later challenges substitution.
+The nemesis script conceals friendship and supporting labor. Wreck tests continuity against both words and blows (LL6).
 
-### X / Association
+### X / Commission
 
-The Association defines X as unmanageable future sovereign. X defines the system as joint management of pieces. Their competing interpretations shape the political conflict.
+The Commission defines X as unmanageable future sovereign. X defines the system as joint management of pieces. Their competing interpretations shape the political conflict.
 
 ### X / Zero
 
@@ -1455,12 +1496,12 @@ This is one of the strongest counter-models to both hero worship and institution
 
 | Relationship | Full-series state | Recognition achievement | Remaining limit |
 |---|---|---|---|
-| Lin ↔ Xiao Yueqing | private recognition, role disentanglement, unresolved later continuity | Lin's real name/person remains legible beneath Nice; Xiao's desire redirects public expectation | E24 reports Xiao dead; cause/private verification and relationship endpoint remain open |
+| Lin ↔ Xiao Yueqing | private recognition, role disentanglement, unresolved later continuity | Lin's real name/person remains legible beneath Nice; Lin asks for travel on her terms. The later device offer is interrupted | E24 reports Xiao dead; cause/private verification and relationship endpoint remain open |
 | Lin ↔ Juān jiě | coercive installation → partial mutual dependence → public boundary | Lin gains capacity to refuse and disclose | managerial accountability and long-term contract relation unresolved |
-| Lin ↔ Original Nice | successor and absent predecessor | Lin reattributes acts and refuses total identity equivalence | Original Nice cannot answer; brand continuity still structures Lin |
+| Lin ↔ Original Nice | successor and absent predecessor | Lin reattributes acts and refuses total identity equivalence | no consent at transfer. Fissured entrant’s personal continuity open |
 | Yang ↔ Xia Qing | childhood memory → recognition witness → agency audit | Xia grounds E-Soul in Yang's prior conduct | future romantic/partnership state unresolved |
 | Yang ↔ Shang Chao | support, protection, posthumous infrastructure | Shang Chao recognizes Yang by name and materially supports him | death turns support into obligation and succession architecture |
-| Yang ↔ veteran E-Soul | contested inheritance and genuine rivalry | both commitments remain morally legible | succession resolves through death under hidden manipulation |
+| Yang ↔ veteran E-Soul | contested inheritance and genuine rivalry | both commitments remain morally legible | death and reported Trust merger amid manipulation. Exact causation open |
 | Qing ↔ Luo | mutual de-totalization, sacrifice, remembered provenance | each recognizes the other beyond blessing/jinx | Luo's current status and future reciprocity remain partly open |
 | Qing ↔ Director | rescue/care → projective possession → betrayal | initial care remains real | director cannot accept Qing's refusal of sacred utility |
 | Queen ↔ Bowa | mirror rivalry and governance divergence | each exposes limits in the other's authorship model | later relation after X/tournament remains open |
@@ -1477,7 +1518,7 @@ This is one of the strongest counter-models to both hero worship and institution
 | Liang ↔ unnamed evaluators | coercive endurance and trash classification | developmental origin of pain-worth logic becomes legible | identities and institutional setting remain open |
 | Liang ↔ Yan Mo | cultivation toward godhood | Yan Mo recognizes Liang as useful pain-bearer | relation serves project, not Liang's open-ended flourishing |
 | X ↔ Smile | private friendship and memorial relation | X is recognized outside public X; pendant recovery preserves provenance | final pendant disposition/family connection unresolved |
-| X ↔ Association | catastrophic-risk confrontation | both sides identify a real power/governance problem | no legitimate constitutional accommodation is found |
+| X ↔ Commission | catastrophic-risk confrontation | both sides identify a real power/governance problem | no legitimate constitutional accommodation is found |
 | X ↔ ordinary coworkers | anonymous reciprocal labor relation | X exists outside hero role in common social life | intimacy is limited; protection of this sphere remains precarious |
 | X ↔ A-Hu | adversarial trust / forbidden confidant | dissent and discretion coexist | future allegiance and disclosure consequences open |
 | Xinya ↔ A-Hu | family before utility → reciprocal chosen hero relation | recognition becomes self-authored commitment and audible reciprocity | institutional/market capture of A-Hu remains possible |
@@ -1575,20 +1616,20 @@ Nice/Smile is the clearest counterexample.
 The completed source does not resolve:
 
 1. Xiao Yueqing's private fate, cause of reported death, and final relation to Lin;
-2. the long-term Lin/Juān jiě working relationship after formal signing;
+2. the long-term Lin/Juān jiě working relationship after news of cooperation with Treeman,
 3. Xia Qing's later relationship to Yang after the E-Soul succession;
 4. the full identity/status of the veteran E-Soul and historical E-Soul continuity;
 5. Luo's current/future status and Qing's continuing relationship with him;
-6. Bowa's present relationship to Queen, X, or the Association after the historical arc;
+6. Bowa's present relationship to Queen, X, or the Commission after the historical arc;
 7. whether Wang Yi and Nuonuo achieve reciprocal reconciliation;
 8. whether Zhang Lan and Wang Yi communicate again;
 9. Nuonuo's final medical and relational state after the ruins;
 10. Luo Li's grief and long-term relation to Nuonuo after Luo Tong's death;
 11. long-term public/legal recognition of Little Johnny and Big Johnny's chosen family;
 12. X's intended use of Smile's pendant and contact with Smile's surviving family;
-13. A-Hu's future allegiance to X, the Association, or the local community;
+13. A-Hu's future allegiance to X, the Commission, or the local community;
 14. whether X's civilian coworkers ever learn his identity;
-15. whether X and the Association can develop a legitimate reciprocal constraint;
+15. whether X and the Commission can develop a legitimate reciprocal constraint;
 16. identities of Liang's childhood evaluators and exact relation to Yan Mo's later cultivation;
 17. whether Yan Mo's relation to Zero includes literal survival/resurrection or only structural/ideological continuity;
 18. which E24 coda figures/relations belong to future literal continuity;

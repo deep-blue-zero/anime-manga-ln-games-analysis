@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 16
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; canonical Specialists 06-15; targeted audiovisual and episode-specific motion evidence where those layers revise relationship interpretation; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; canonical Specialists 06-15; targeted audiovisual and episode-specific motion evidence where those layers revise relationship interpretation; post-freeze E05–E07 AV reconciliation within the formal and Yan audits' stated source limits, with E01–04 direct returns in LL4–9 and E11–12 returns in QR2–11
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-R01
@@ -138,8 +138,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-10-24
-revision: AV-2026-10-24
+last_updated: 2026-12-21
+revision: AV-2026-12-21D
 ---
 
 # Cross-Arc Relationships, Alliances, Mentorship, and Recognition
@@ -147,6 +147,8 @@ revision: AV-2026-10-24
 ## 0. Authority, scope, and reading rule
 
 This is the final numbered Phase-3 character and relationship specialist synthesis in the *To Be Hero X* V2 corpus. Specialists 06-15 establish the mature individual and cluster-level arguments. This document asks what becomes visible only when those arcs are read **relationally across the season**.
+
+**Revision AV-2026-12-21C.** Read the opening arc with [LL1–11](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) and Specialist 06 revision 1.3, especially §§8–10 there. W counts seconds from Mandarin WEB start.
 
 Its subject is not a hidden friendship network in which every important character secretly knows every other character. The source is more structurally interesting. It repeatedly shows that heroes are constituted through relations that may never become intimate:
 
@@ -387,7 +389,7 @@ This is why the source's best relations often move between scales rather than ch
 
 Many characters cannot become socially legible alone. Another person acts as witness.
 
-Moon distinguishes Lin from Original Nice and restores his personal name. Wreck's embodied memory exposes discontinuity that the replicated body conceals. Wolf Girl preserves Firm Man's vulnerability against monument myth. Xia Qing grounds Yang's E-Soul claim in conduct that predates fame. Luo preserves Qīng's ordinary fallibility; Qīng later acknowledges Luo's provenance. Nuonuo carries Luo Li's heroism and competence to Luo Tong. Little Johnny carries Big Johnny's family standing against monster classification. A-Hu preserves X's civilian anonymity while later receiving forbidden history. X carries counter-testimony about Zero into a field structured by the Commission's founding narrative.
+Moon distinguishes Lin from Original Nice and restores his personal name. For Wreck both talk and the feel of a punch can betray a break beneath an apparently continuous exterior. Wolf Girl preserves Firm Man's vulnerability against monument myth. Xia Qing grounds Yang's E-Soul claim in conduct that predates fame. Luo preserves Qīng's ordinary fallibility; Qīng later acknowledges Luo's provenance. Nuonuo carries Luo Li's heroism and competence to Luo Tong. Little Johnny carries Big Johnny's family standing against monster classification. A-Hu preserves X's civilian anonymity while later receiving forbidden history. X carries counter-testimony about Zero into a field structured by the Commission's founding narrative.
 
 Testimony is not infallible. Witnesses can misunderstand, omit, protect through deception, or become part of a new simplification. A-Hu's podium answer protects X while erasing the neighborhood's distributed causality. X's history-space gives A-Hu unusually strong witness standing while remaining authored through X's power.
 
@@ -691,6 +693,8 @@ The series' strongest intimate relationships resist a common narrative shortcut:
 
 Lin and Xiao develop genuine reciprocal recognition inside an imposed public romance. Xiao distinguishes Lin from Original Nice, asks for his name, and acknowledges that her days with him were happier. None of this makes confinement, forced content, marriage escalation, or contractual romantic labor acceptable.
 
+Xiao asks Lin his name and lets him answer for himself (E02 W464–468, W517–529). In E04 a spectator has to ask her companions. She can then cheer him as Lin (W1086–1112). When he tries to tell Xiao that he has found his direction, he is addressing a dummy (W1279–1290). We have no answer from her (LL6, LL8).
+
 Yang's attachment to Xia Qing is longstanding, and Xia's recognition of `另一个你` gives his performed self legitimacy without requiring permanent performance. Reciprocal romance remains unconfirmed; the ethical significance lies in recognition that survives failure of the role. The Chinese rain passage also protects Xia's own future: wholehearted support is conditional on honest self-facing, and she refuses to stop and wait indefinitely if he cannot do that. `TBHX-AV-E06-001` revises the earlier Japanese-dependent waiting interpretation. Recognition across role failure does not impose unlimited availability on the recognizer; this strengthens the two-sided exit and answerability standard. See [formal audit §5](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md).
 
 Qīng and Luo's relation carries intense attachment, sacrifice, music, and mutual de-totalization. Its exact romantic classification is less important than its refusal of the blessing/jinx categories that reduce each person to causal use.
@@ -705,7 +709,7 @@ The mature principle is:
 
 Many stories treat separation as proof that love failed. *To Be Hero X* repeatedly presents a different possibility.
 
-Xiao's departure from Lin preserves her freedom and forces the relationship to stop relying on the compulsory Nice/Moon script. Lin's return of the spatial-transfer device becomes symbolically important because protection gives back movement rather than fixing the protected person in place.
+Xiao leaves with her luggage. The transmitter stays behind. At the beach Lin holds it out. The attack comes while they are still apart and the overhead view leaves it with him (E02 W1232–1278, E04 W1432–1455, LL6, LL9). The offer matters because he might put a choice in her hands. Her ability to exercise it matters just as much. Calling the return complete would make his willingness to help the end of her story.
 
 Qīng's escape from sacred utility does not require denying that people cared for her or that her gift helped. It requires separation from the structure that made care conditional on continued service.
 
@@ -725,7 +729,7 @@ Friendship matters most when it preserves a person who is otherwise legible only
 
 ### Original Nice and Wreck
 
-Their early shared hero aspiration becomes the nemesis script. Wreck's labor supports Nice's Trust while consuming his own dream. Later embodied familiarity lets him recognize discontinuity beneath Lin's appearance.
+Their early shared hero aspiration becomes the nemesis script. Wreck's labor supports Nice's Trust while consuming his own dream. Later Wreck finds reasons in both conversation and combat to doubt the apparent continuity.
 
 ### Yang and Shang Chao
 
@@ -777,6 +781,10 @@ The rivalry becomes a mirror because both risk converting insight into unilatera
 
 Queen's later `不破不立` and self-binding rule use suggest a capacity for revision. Bowa's later relation remains open.
 
+They make almost the same refusal in Micky’s office. Bowa will not give Queen X. Queen does not want Bowa to give it to her. At the port Bowa repeats the refusal. Queen flings back a word Bowa has already used against her, `资格`, standing to say such a thing. Only then does Bowa threaten to kill her. The question of whether Bowa has standing to **enter** the tournament comes at the end, after she has announced what she plans to do once she has killed Queen ([E11 W762–802 and E12 W877–883, 1006–1017, 1172–1185, QR2 and QR9–10](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md)). To hear only a quarrel over rank is to miss how nearly the two women agree about gifts.
+
+What breaks that symmetry? Bowa takes the news of a father, the record of her own injury and the story of a bad-luck rival as sufficient to assign a debt. A real injury, a real father and a real conversation about luck make the suspicion intelligible. None establishes the conspiracy (QR4, QR6).
+
 The cross-arc significance is that rivalry can be a form of recognition without becoming agreement. Each makes the other's blind spot legible. Neither has yet produced a fully reciprocal institutional solution.
 
 ---
@@ -805,7 +813,7 @@ The Nice/Wreck relation reveals that a public rivalry may conceal another person
 
 Wreck accepts the nemesis role so Original Nice can gain Trust. He interprets that contribution as a secondary route toward his own hero dream. The role depends on apparent enmity, so public success requires private relation to remain invisible.
 
-As Nice withdraws, Wreck loses both friend and derivative vocation. Lin later inherits the antagonistic office without inheriting the original consent, memory, or grief.
+To hear Wreck tell it, every unanswered call puts both a friend and a vocation farther out of reach. Lin later inherits the antagonistic office without inheriting the original consent, memory, or grief.
 
 This relation demonstrates three cross-arc principles.
 
@@ -815,7 +823,7 @@ Second, institutional roles can transfer while relational history cannot.
 
 Third, an opponent may recognize the person more accurately than allies who know only the brand.
 
-Wreck's body remembers who Original Nice was. That familiarity makes substitution visible where public image does not.
+He says the conversation has already told him something is wrong. The fight is underway by then. Xiao is inviting attack and Lin will have to explain what happened to Nice. Only after that news does Wreck appeal to the evidence of a fist he knows better than anyone else (E02 W882–921, W1026–1032, LL6). Being able to recognize the difference gives him no way to call his old friend back.
 
 The nemesis relation is therefore not merely fake performance. It is a real friendship converted into antagonistic labor and later into evidentiary counter-memory.
 
@@ -928,7 +936,7 @@ The circle therefore differs from both hierarchy and therapy-as-authorship.
 - ordinary hospitality matters alongside exceptional power;
 - recovery does not require immediate return to public function.
 
-The long-term durability remains unshown, and the full audiovisual mechanics of Qīng's intervention remain open pending targeted review. Still, the relation supplies one of the season's clearest images of noncompetitive care.
+The timing of care matters. Little Johnny can leave the parcel without getting an answer. Liu Zhen can get a hearing before we know what he will tell her. The door opens when Queen calls him back. In the hospital it takes several cuts for us to see her return the embrace. And on the road she has barely begun to tell Qīng what the other voice said when the journey is interrupted (QR7 and QR11). It is possible to respond late, partially, or in a form the other person cannot yet use. Lasting repair remains open.
 
 ---
 

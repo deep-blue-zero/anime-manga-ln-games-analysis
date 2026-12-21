@@ -4,6 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
+last_updated: 2026-12-21
+revision: AV-2026-12-21D
 ---
 
 # Hero Image, Personhood, and Identity Ledger
@@ -1028,6 +1030,41 @@ This section is the **current full-series Phase-2 authority** for hero image, pe
 
 The episode entries above remain part of the project's prospective intellectual history. Where an earlier local formulation is narrower or unresolved, use the Phase-2 rule below while preserving the earlier entry as evidence of what was knowable at that broadcast boundary.
 
+### AV-2026-12-21A · Whose office is it?
+
+Read the following as corrections and qualifications for reuse of the episode entries. W counts seconds from the start of each Mandarin WEB file. Where numbers recur, episode forms part of the identifier.
+
+- **E03 HI-010–013.** Read the file at W292.5 beside the monument at W362 ([FM1–3](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md)). A professional record tells us what happens when the hero tries to sleep or use the toilet. It hides the personal name. The monument makes the restriction into an ideal. The dates allow us to see that becoming unable to fall and becoming the model tenth hero have a history, even with the rescue district disputed. Compare the later political value of his high visibility (E21 W443–450).
+- **E05 ID-05A to E07 HI-024–029** ([formal audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§16–18, `P2-CR-P10/CH03/CH16/M05`). Yang’s arm can light before Yòuzi calls. Yang has already stayed in danger for the child. The role name then calls out something more than the mechanism in the glove (E05 W1189–1236). At the steps Xia addresses an uncovered face as E-Soul. Shang calls that person Yang Cheng. Neither needs a public vote to do this (W1350–1378). In E07 W748–785 Yang answers for **himself**, then speaks of the one carrying thousands of people’s Trust in the **third person** before returning to a choice he can make. HI-027 stands with that qualification. The veteran’s refusal of rank as his purpose also survives his eventual appearance. We never hear him accept the terms during the pitch (W418–505). Keep death and a reported merger of Trust together. Retire the causal law implicit in E07 HI-029. The editing can make a settlement look inevitable while leaving the decisive act disputed.
+- **HI-E24-03 · REJECT legalization.** The [E24 audit](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6 (W63–89, 104–112.5) separates news of Nice’s suicide, the promise of justice for Xiao and formal cooperation with Lin. The name Lin reclaimed allows Treeman to clean its own badge. No grant of the Nice identity is specified. C10–11 distinguish a visibly fissured Nice entrant and an attributed report of dual entry from the unsettled question of the predecessor’s personal continuity. The contrast with E-Soul now has sharper edges. Two people can remain publicly distinguishable even when a firm has a stake in presenting both (`P2-CR-CH01/CH02/I03`).
+
+### AV-2026-12-21B · A public role and a private debt
+
+For current use of E08 HI-029–034, E09 HI-037–039 and HI-E10-01–05 see [CY1–9](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) (`P2-CR-P11`, `P2-CR-CH04`).
+
+1. Between correction of a girl's appearance and her plea to be able to make a mistake, the director can use an affectionate form of her name (E08 W1121–1138). Affection is compatible with discipline. The children's laughter after the unexpected spray makes a better case for fallibility than an exact reading of either wrist would.
+2. Ken gets a condition in Mandarin. On stage Qīng can tell an audience what a friend did for her without revealing his name (E09 W1078–1083, W1257–1271). E10 gives us a listener who still has to ask (W253.750). The driver understands her gratitude well enough to ask about its recipient.
+3. Ken has made independence itself a selling point. Later the agent wants another hero sent. `是属于我的真相 / 必须由我自己去拿回来` is the answer (E10 W733.375–737). Correct the opening of HI-E10-02. Micky sees a way back for the brand. Qīng insists on her own participation before he endorses it.
+4. Distinct passengers ask for messages to be carried. Both children are implicated in a family song without an established original writer. The presenter can gather plural wishes into one blessing and connect it to restored popularity without speaking for every passenger (W1277–1336, W1396–1419).
+
+### AV-2026-12-21C · The right to be imperfect
+
+Use episode with local number. See [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) for Mandarin WEB returns.
+
+1. **E01 HI-001–006.** A gesture can survive a fall, and a new body can be trained into a gesture. The manager scarcely listens for Lin's name. We hear it over the image of the woman whose encouragement he remembers. The original message addresses dreamers in general. Leave her knowledge at the fight open (LL1–4).
+2. **E02 HI-007–012.** Xiao says the name to him at home. Both goodnights play over views of Lin (W528–550). Wreck hears a difference and later cites the fist. Even in private each party can test only part of the substitution. Qishi pieces it together from another pair of images (LL3, LL6).
+3. **E03 HI-010–014.** In public the firefighter can name his obligation to the child. The child gets to hear what he owes her. He can bend, go on one knee and welcome the prospect of rest. In private he can advise Lin to be himself on hearing only a denial of being Nice (LL7). Leave his knowledge of the full story open.
+4. **E04 ID-04A–C.** In the table above, assign `我并不是奈斯` to Lin and the remembered refusal to Xiao. Lin's admission of enjoying the role survives ridicule. The man risking his life is in action before his name returns from the crowd. A white streak survives and the shelter retains the number. Zac wants to sign Lin. Viewing by Yan Mo and a question from Micky are likely. Count one explicit recruitment interest. We see Lin’s face on display before `#04 林凌 THE COMMONER` carries across black. Distinguish this title from a formally adopted alias (LL8). Xiao gives her own name before the reunion. The offer of the device is interrupted (LL9).
+
+### AV-2026-12-21D · What belongs to her?
+
+Current limits on HI-036–053. See [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) for the Mandarin WEB evidence.
+
+1. **036–039.** Queen brings her hand to her chest on `但更来源于自己` (E11 W270.750–273.250). Correct `於`. Her speech makes correct guidance a condition of a better order. The right to decide what her own work counts for is a stronger claim than the right to decide that for everyone. Compare what Micky claims for himself in a hand on Bowa's shoulder (QR1–2).
+2. **040–044.** Compare her imperative to Bowa and her broken starts about Big Johnny. Queen herself denies a unique measure of luck before declining an offer that could change the public credit for a win. Qīng agrees on the first point. As for the winner, X is in public use. Micky can report failure to find him in city records. Do not infer a later examination of the tournament register or a verdict about metaphysical standing (QR3–5).
+3. **045–049.** Bowa can speak of premeditation and the peril of the shot while leaving the planner unnamed. Her case against Queen draws on a correct identification of her father. Neither history supplies her with proof of joint action. Queen leaves a door closed to a friend, then opens to stop her father. We can follow the changes in posture without presuming incapacity. The friend she thanks at the office is a singer, the one shown seeing her on a phone is Queen (QR6–7).
+4. **050–053.** She answers Qīng and Little Johnny before Bowa attacks. Her own language allows for strengthening herself. Neither a cost-free alternative nor a willing withdrawal from the tournament is in evidence. Later Qīng checks the speed with which Queen has started talking about returning to work. This is what accepting another voice can sound like on a perfectly ordinary question (QR8–11).
+
 ## P2-HI-01 — personhood is not identical to public legibility
 
 The series repeatedly separates being a person from being socially recognized as one.
@@ -1142,9 +1179,9 @@ Unhealthy provenance becomes ownership:
 The right to say no is inadequate when leaving means social death, poverty, physical collapse, or continued mechanical capture.
 
 The series supplies several exit tests:
-- Firm Man can finally lie down and leave herohood;
+- Firm Man can contemplate lying down and leaving the role,
 - Qing needs material independence to escape the orphanage role;
-- Xiao Yueqing's staged death frees her from contractual/public capture;
+- Xiao Yueqing’s staged death helps her get away. On the island she regrets leaving the device. Lin still has it after the attack (E04 W1455). Her safety and freedom remain open.
 - Ghostblade leaves MG but must still negotiate fatherhood and private presence;
 - X maintains employment, home, secrecy, and clock-out boundaries as an exit from continuous hero legibility;
 - Original Nice lacks a viable identity outside the role and collapses toward `我是谁`.
@@ -1157,7 +1194,7 @@ Recognition protects personhood when the recognized subject can answer and revis
 
 Positive cases:
 - Xiao privately asks Lin's name;
-- Xia Qing and Pomelo recognize Yang through and without the mask;
+- Xia Qing and Yòuzi (Pomelo) recognize Yang through and without the mask.
 - Qing and Luo share inheritance without replacing one another;
 - Queen is changed by Qing without being assigned a new identity;
 - Xinya and A-Hu believe one another;
@@ -1166,7 +1203,7 @@ Positive cases:
 Limited cases:
 - Ghostblade studies Nuonuo but remains unable to establish reciprocal recognition;
 - public fans know hero images while lacking private relational history;
-- the Association knows X as risk while refusing to recognize the person who wants boundaries.
+- the Commission knows X as risk while refusing to recognize the person who wants boundaries.
 
 ## P2-HI-09 — danger, guilt, and dignity must remain analytically separable
 
@@ -1201,7 +1238,7 @@ This is why Qing's song can help Queen without owning Queen, and Xinya's belief 
 Nice and E-Soul demonstrate that a hero identity can function like a social office:
 - bearers can be replaced;
 - Trust can migrate;
-- institutional authorization can regularize succession;
+- management can make succession publicly credible without settling rights to a name,
 - surrounding relationships and enemies can be scripted around the office;
 - the role can outlive the body.
 
@@ -1246,9 +1283,9 @@ This is a behavioral ethic, not proof that X can never become dangerous.
 
 | Case | Socially legible image/role | Primary personhood threat | Person-preserving or corrective evidence | Phase-2 disposition |
 |---|---|---|---|---|
-| **Lin Ling / Nice** | replacement Nice; later Commoner/Lin hero | substitution, brand ownership, office continuity | memory, Xiao's private recognition, public confession, self-authored ordinary identity | **coerced role partially re-authored; new capture risk remains** |
-| **Xiao Yueqing / Moon** | perfect partner/accessory | relational assignment and mobility constraint | real-name recognition of Lin; staged exit; own desire to travel | **personhood restored through strategic narrative and exit** |
-| **Firm Man** | hero who never falls | situational virtue essentialized into permanent body law | relational memory; willingness to fall; retirement | **image loss becomes bodily/personhood liberation** |
+| **Lin Ling / Nice** | replacement Nice; later Lin under his own name | substitution, brand ownership, office continuity | memory, Xiao's private recognition, public confession, self-authored ordinary identity | **coerced role partially re-authored; new capture risk remains** |
+| **Xiao Yueqing / Moon** | perfect partner/accessory | relational assignment and mobility constraint | real-name recognition of Lin; staged exit; own desire to travel | **agency in the exit, independence at risk** |
+| **Firm Man** | hero who never falls | situational virtue made a standing physical demand | relational memory; willingness to fall; retirement | **image loss opens the prospect of bodily relief** |
 | **Yang Cheng / E-Soul** | inherited masked hero | contested office, engineered succession, social debt | conduct precedes reward; mask-off continuity; explicit invitation to revise role | **comparatively person-compatible inherited covenant, exit still historically under-tested** |
 | **Qing / Lucky Cyan** | Sacred Maiden; luck singer/hero | sacred utility, service entitlement, provenance suppression | fallibility claim; material exit; Luo relation; crash-recording reclamation; public provenance | **re-authored public identity under persistent mythology** |
 | **Queen / Liu Yuwei** | genius, order icon, female-X challenger | labels claiming causal credit; self-authorship becoming sovereignty | defeat, support, internal plurality, self-binding, revisability | **relational self-rule; legitimacy over others remains bounded** |
@@ -1283,7 +1320,7 @@ This is a behavioral ethic, not proof that X can never become dangerous.
 | Mode | Representative cases | Why comparatively compatible |
 |---|---|---|
 | **Chosen covenant** | Yang Cheng/E-Soul | role is inhabited as responsibility continuous with prior conduct |
-| **Public reclamation** | Lin | bearer names coercion/complicity and redirects recognition to disclosed person |
+| **Public reclamation** | Lin | bearer names coercion/complicity and invites recognition under his own name, initially contested |
 | **Contextual self-authorship** | Lucky Cyan | public role remains connected to hidden provenance and chosen purpose |
 | **Counter-image authorship** | Luo Li | constructed persona makes suppressed evidence visible without demanding bodily erasure |
 | **Relational self-rule** | Queen | support and revision are accepted without surrendering deliberation |

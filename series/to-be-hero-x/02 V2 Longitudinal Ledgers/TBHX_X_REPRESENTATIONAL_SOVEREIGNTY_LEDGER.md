@@ -5,8 +5,10 @@ scope: X_E20-E24
 scale: longitudinal_specialist
 responsibility: x_representational_world_state_mechanics
 status: active_provisional
+last_updated: 2026-12-21
+revision: AV-2026-12-21D
 generation: V2
-source_boundary: Chinese-original audiovisual evidence through complete Episode 24 targeted motion audit; E01-E24 sequential pass frozen
+source_boundary: Chinese-original audiovisual evidence through complete Episode 24 targeted motion audit; E01-E24 sequential pass frozen, E11 and E22–24 WEB comparison in QR5
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -234,11 +236,13 @@ The Association cannot rely on this contrast as a constitutional safeguard becau
 
 Later X evidence strengthens the retrospective current-layer reading of Queen's collapse after her loss.
 
+**AV-2026-12-21D** · [QR5 in TBHX-AV-E11-002](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md). At E11 WEB W1230.170 a crack survives the loss of visible detail as Queen lowers her weapon. Compare E23 W923.960 and 966.942, E24 W417.025, 500.088, 1098.005 and 1377.109. These are starts of closely matching stretches in a signal test. Listen to the surrounding passages before relating them to `X-RS-02`. No such strong match in the E22 splash test. See `RS-E24-05` on necessity.
+
 If X can change the representational state in which a combatant participates, Queen may have experienced not simply a stronger opponent but causal discontinuity outside her rule-model.
 
 Current retrospective claim:
 
-> **Queen's defeat is plausibly epistemically traumatic because X changes the level on which her rules would need to operate.**
+> **A recurrent sound links Queen’s missing interval with later scenes in which X changes the terms of an encounter. That possibility can sharpen her question without supplying an answer.**
 
 Frozen E11/E12 bodies remain immutable.
 
