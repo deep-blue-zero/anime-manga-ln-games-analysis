@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 366; `STALE` 19; `SUPERSEDED` 63
+- Recorded totals: `CANDIDATE` 368; `STALE` 19; `SUPERSEDED` 63
 
 ## Namespaces
 
@@ -28,7 +28,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`azur-lane`](reconstruction_index/azur-lane.md) | 5 | 5 |
 | [`birdie-wing`](reconstruction_index/birdie-wing.md) | 17 | 20 |
 | [`blue-archive`](reconstruction_index/blue-archive.md) | 6 | 7 |
-| [`chiramune`](reconstruction_index/chiramune.md) | 6 | 6 |
+| [`chiramune`](reconstruction_index/chiramune.md) | 7 | 7 |
 | [`classroom-of-the-elite`](reconstruction_index/classroom-of-the-elite.md) | 3 | 3 |
 | [`cornered-mouse`](reconstruction_index/cornered-mouse.md) | 4 | 4 |
 | [`cosmic-princess-kaguya`](reconstruction_index/cosmic-princess-kaguya.md) | 1 | 1 |
@@ -59,7 +59,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`rent-a-girlfriend`](reconstruction_index/rent-a-girlfriend.md) | 3 | 3 |
 | [`sayonara-lara`](reconstruction_index/sayonara-lara.md) | 4 | 4 |
 | [`shiboyugi`](reconstruction_index/shiboyugi.md) | 10 | 10 |
-| [`shine-post`](reconstruction_index/shine-post.md) | 4 | 4 |
+| [`shine-post`](reconstruction_index/shine-post.md) | 5 | 5 |
 | [`shokugeki-no-soma`](reconstruction_index/shokugeki-no-soma.md) | 17 | 18 |
 | [`shuukura`](reconstruction_index/shuukura.md) | 1 | 3 |
 | [`silent-witch`](reconstruction_index/silent-witch.md) | 4 | 4 |
@@ -139,6 +139,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `chiramune:asuka-nishino@light-novel` | [`chiramune-asuka-nishino-light-novel-asuka-monograph-20261117-01`](reconstruction_index/chiramune.md#chiramune-asuka-nishino-light-novel-asuka-monograph-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
 | `chiramune:haru-aomi@light-novel` | [`chiramune-haru-aomi-light-novel-haru-monograph-20261117-01`](reconstruction_index/chiramune.md#chiramune-haru-aomi-light-novel-haru-monograph-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
 | `chiramune:kuranosuke-iwanami@light-novel` | [`chiramune-kuranosuke-iwanami-light-novel-monograph-20261214-01`](reconstruction_index/chiramune.md#chiramune-kuranosuke-iwanami-light-novel-monograph-20261214-01) | `CANDIDATE` | `C` | `a1297b8eb7090d2c79a360eeb567fd8df9d64233` |
+| `chiramune:nazuna-ayase@light-novel` | [`chiramune-nazuna-ayase-light-novel-monograph-20261221-01`](reconstruction_index/chiramune.md#chiramune-nazuna-ayase-light-novel-monograph-20261221-01) | `CANDIDATE` | `C` | `b9533107a57f7a7f235e87e1294d190256e32beb` |
 | `chiramune:saku-chitose@light-novel` | [`chiramune-saku-chitose-light-novel-saku-monograph-20261206-01`](reconstruction_index/chiramune.md#chiramune-saku-chitose-light-novel-saku-monograph-20261206-01) | `CANDIDATE` | `B` | `187888be19066e5ddb410ba432364d65520603e9` |
 | `chiramune:yua-uchida@light-novel` | [`chiramune-yua-uchida-light-novel-yua-monograph-20261115-01`](reconstruction_index/chiramune.md#chiramune-yua-uchida-light-novel-yua-monograph-20261115-01) | `CANDIDATE` | `C` | `7d8ece76cbefeea3eb1d7cd02d4ca99e41966d4a` |
 | `chiramune:yuzuki-nanase@light-novel` | [`chiramune-yuzuki-nanase-light-novel-yuzuki-monograph-20261123-01`](reconstruction_index/chiramune.md#chiramune-yuzuki-nanase-light-novel-yuzuki-monograph-20261123-01) | `CANDIDATE` | `B` | `2c737335c530e592df242ed5a376a57c59efd45d` |
@@ -419,6 +420,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `shine-post:hotaru@television-anime` | [`shine-post-hotaru-television-anime-v2-monograph-20261123-01`](reconstruction_index/shine-post.md#shine-post-hotaru-television-anime-v2-monograph-20261123-01) | `CANDIDATE` | `C` | `0714a2ec3b5ab57ef119380931d20bfc02941fd7` |
 | `shine-post:nanami@television-anime` | [`shine-post-nanami-television-anime-v2-monograph-20261124-01`](reconstruction_index/shine-post.md#shine-post-nanami-television-anime-v2-monograph-20261124-01) | `CANDIDATE` | `C` | `4e7e052152666f2e967e2b9049331905a7fb4c12` |
 | `shine-post:sato@television-anime` | [`shine-post-sato-television-anime-v2-monograph-20261221-01`](reconstruction_index/shine-post.md#shine-post-sato-television-anime-v2-monograph-20261221-01) | `CANDIDATE` | `E` | `7b2b7ef7dc22bf8d90beb8f66d9b3f4bc71b13cb` |
+| `shine-post:tokka@television-anime` | [`shine-post-tokka-television-anime-v2-monograph-20261221-01`](reconstruction_index/shine-post.md#shine-post-tokka-television-anime-v2-monograph-20261221-01) | `CANDIDATE` | `E` | `b9533107a57f7a7f235e87e1294d190256e32beb` |
 | `shokugeki-no-soma:aldini-takumi@manga` | [`shokugeki-no-soma-aldini-takumi-manga-bounded-model-20261106-01`](reconstruction_index/shokugeki-no-soma.md#shokugeki-no-soma-aldini-takumi-manga-bounded-model-20261106-01) | `CANDIDATE` | `C` | `ed16d08d72d08c45e8647d8daac749a8b6f7c6c5` |
 | `shokugeki-no-soma:arato-hisako@manga` | [`shokugeki-no-soma-arato-hisako-manga-v2-model-20261119-01`](reconstruction_index/shokugeki-no-soma.md#shokugeki-no-soma-arato-hisako-manga-v2-model-20261119-01) | `CANDIDATE` | `C` | `510efb922655cc94f14d6d2e431e4c38b932a099` |
 | `shokugeki-no-soma:hayama-akira@manga` | [`shokugeki-no-soma-hayama-akira-manga-bounded-model-20261115-01`](reconstruction_index/shokugeki-no-soma.md#shokugeki-no-soma-hayama-akira-manga-bounded-model-20261115-01) | `CANDIDATE` | `C` | `d0019f2f149d57a9f817238a899dff9248a2ca9f` |
