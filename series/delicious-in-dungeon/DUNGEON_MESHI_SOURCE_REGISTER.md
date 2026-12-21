@@ -3,11 +3,11 @@ title: "Delicious in Dungeon — Source Register"
 artifact_id: DUNGEON_MESHI_SOURCE_REGISTER
 artifact_type: source_register
 series: delicious-in-dungeon
-version: "1.9"
+version: "1.10"
 status: canonical
 authority_generation: DUNGEON_MESHI-INITIAL
 authority_scope: "Bibliographic identity, byte-verified witness locks, component boundaries and sequential admission state"
-source_boundary: "Byte-bound Japanese EPUBs V01–V14 (DM-JP-V01-W01 to DM-JP-V14-W01); V01–V08 main narratives admitted and closed; bonus narratives unadmitted"
+source_boundary: "Byte-bound Japanese EPUBs V01–V14 (DM-JP-V01-W01 to DM-JP-V14-W01); V01–V09 main narratives admitted and closed; bonus narratives unadmitted"
 created: 2026-11-15
 last_updated: 2026-12-21
 supersedes: []
@@ -24,7 +24,7 @@ Ryoko Kui (九井諒子) wrote and drew **ダンジョン飯**, published by KAD
 
 | Candidate scope | Reported evidence | Current boundary |
 | --- | --- | --- |
-| Japanese collected manga V01–V14 | Fourteen live Japanese publisher EPUB candidates, matched to the November 15 ingest and layout records and independently rehashed on December 20, 2026 | Byte-bound (`DM-JP-V01-W01`–`DM-JP-V14-W01`); `V01`–`V08` main narratives admitted & closed (`V09` queued next; in-volume bonus narratives segregated) |
+| Japanese collected manga V01–V14 | Fourteen live Japanese publisher EPUB candidates, matched to the November 15 ingest and layout records and independently rehashed on December 20, 2026 | Byte-bound (`DM-JP-V01-W01`–`DM-JP-V14-W01`); `V01`–`V09` main narratives admitted & closed (`V10` queued next; in-volume bonus narratives segregated) |
 | Other-language editions | Bibliographic reference can identify an edition | No witness declared or admitted |
 | Anime, guidebooks, artbooks and spin-off material | Separate work or supplemental authority | Outside baseline |
 
@@ -50,8 +50,8 @@ Under owner-authorized run `DM-RUN-20261220-V01-V14` (`continuous_sequential`, `
 | `DM-JP-V06-W01` | V06 | ダンジョン飯 6巻 | 108,411,732 | `7f40e6b20475751566ebe2ed6560481e57f02bcff03de39c79ab6a613af6422c` | 215 | 107 | **Admitted & closed (`V06`)**: `i0001`–`i0203`, `i0210`–`i0215` 100% inspected; `i0204`–`i0209` bonus excluded |
 | `DM-JP-V07-W01` | V07 | ダンジョン飯 7巻 | 113,080,422 | `a0db4c963ab1fbce754f4cce0e1e6088f30af1638550701372193bf247b51961` | 223 | 111 | **Admitted & closed (`V07`)**: `i0001`–`i0213`, `i0218`–`i0223` 100% inspected; `i0214`–`i0217` bonus excluded |
 | `DM-JP-V08-W01` | V08 | ダンジョン飯 8巻 | 106,772,549 | `3f210d2c21eb8400d181e2edc734c82dafbcd0af16612a10bb6c40ef10929c82` | 207 | 103 | **Admitted & closed (`V08`)**: `i0001`–`i0197`, `i0202`–`i0207` 100% inspected; `i0198`–`i0201` bonus excluded |
-| `DM-JP-V09-W01` | V09 | ダンジョン飯 9巻 | 110,871,257 | `7b9c850f7ef7776fc752c512aafe59be8e884d392ee9fe30e44013e5f2e10b52` | 215 | 107 | Queued as next permitted frontier (`V09`) |
-| `DM-JP-V10-W01` | V10 | ダンジョン飯 10巻 | 121,109,187 | `a356919673cc74b4116eac2aaf7695a82b10d1a4727cce807408b1d2e7c921a8` | 231 | 115 | Byte-bound, unadmitted pending V09 closeout |
+| `DM-JP-V09-W01` | V09 | ダンジョン飯 9巻 | 110,871,257 | `7b9c850f7ef7776fc752c512aafe59be8e884d392ee9fe30e44013e5f2e10b52` | 215 | 107 | **Admitted & closed (`V09`)**: `i0001`–`i0205`, `i0210`–`i0215` 100% inspected; `i0206`–`i0209` bonus excluded |
+| `DM-JP-V10-W01` | V10 | ダンジョン飯 10巻 | 121,109,187 | `a356919673cc74b4116eac2aaf7695a82b10d1a4727cce807408b1d2e7c921a8` | 231 | 115 | Queued as next permitted frontier (`V10`) |
 | `DM-JP-V11-W01` | V11 | ダンジョン飯 11巻 | 123,072,005 | `daebfed49f348339beed51ab51f80e129075e9fed6ac9ab97e741f1ea407a8ff` | 223 | 111 | Byte-bound, unadmitted pending V10 closeout |
 | `DM-JP-V12-W01` | V12 | ダンジョン飯 12巻 | 131,054,490 | `658515bd2b531bbbc86250b1ce7f35001e08a5a7ce3e870d69c2803cf0cccc02` | 247 | 123 | Byte-bound, unadmitted pending V11 closeout |
 | `DM-JP-V13-W01` | V13 | ダンジョン飯 13巻 | 91,639,656 | `383093b98066441868280611fd6ec1eda03be0d2672b0ffc9194dfd2d187f2a5` | 183 | 91 | Byte-bound, unadmitted pending V12 closeout |
@@ -68,3 +68,4 @@ Under owner-authorized run `DM-RUN-20261220-V01-V14` (`continuous_sequential`, `
 - **`DM-JP-V06-W01` (`ダンジョン飯 6`) apparatus & boundary lock:** Colophon (`i0214`) records `HARTA COMIX`, `2018年4月13日 発行 / ver.002` from first print `2018年4月13日 初版初刷発行`, `初出 第36話〜第42話―ハルタ46号〜52号／おまけ―描き下ろし`, `発行者 山下直久`, `装丁 須田杏菜`. Paginated book block follows `p.visible = iNNNN - 2` across Chapters 36–42 (`i0007`–`i0202`, printed `005`–`200`, facing `i0203` `To Be Continued...`). Standalone bonus `おまけ モンスターよもやま話 -6-` (`i0204`–`i0209`, printed `202`–`207`) was physically segregated unread; `i0210`–`i0213` are non-narrative dust-jacket/board cover gallery spreads (`i0215` platform card).
 - **`DM-JP-V07-W01` (`ダンジョン飯 7`) apparatus & boundary lock:** Colophon (`i0222`) records `HARTA COMIX`, `2019年4月12日 発行 / 初版初刷発行`, `初出 第43話〜第49話―ハルタ53号〜59号／おまけ―描き下ろし`, `発行者 青柳昌行`, `編集 コミック＆キャラクター局 ハルタ編集部`, `装丁 須田杏菜`. Paginated book block follows `p.visible = iNNNN - 2` across Chapters 43–49 (`i0007`–`i0212`, printed `005`–`210`, facing `i0213` `To Be Continued...`). Standalone bonus `おまけ モンスターよもやま話 -7-` (`i0214`–`i0217`, printed `212`–`215`) was physically segregated unread; `i0218`–`i0221` are non-narrative dust-jacket/board cover gallery spreads (`i0223` platform card).
 - **`DM-JP-V08-W01` (`ダンジョン飯 8`) apparatus & boundary lock:** Colophon (`i0206`) records `HARTA COMIX`, `2019年9月14日 発行 / 初版初刷発行`, `初出 第50話～第56話―ハルタ60号～66号／おまけ―描き下ろし`, `発行者 青柳昌行`, `編集 コミック&キャラクター局 ハルタ編集部`, `装丁 須田杏菜`. Paginated book block follows `p.visible = iNNNN - 2` across Chapters 50–56 (`i0007`–`i0196`, printed `005`–`194`, facing `i0197` `To Be Continued...`). Standalone bonus `おまけ モンスターよもやま話 -8-` (`i0198`–`i0201`, printed `196`–`199`) was physically segregated unread; `i0202`–`i0205` are non-narrative dust-jacket/board cover gallery spreads (`i0207` platform card).
+- **`DM-JP-V09-W01` (`ダンジョン飯 9`) apparatus & boundary lock:** Colophon (`i0214`) records `HARTA COMIX`, `2020年5月15日 発行 / ver.001` (`初版初刷発行`), `©Ryoko Kui 2020`, `初出 第57話〜第62話―ハルタ67号〜 72号／おまけ―描き下ろし`, `発行者 青柳昌行`, `編集 ハルタ編集部`, `装丁 須田杏菜`. Paginated book block follows `p.visible = iNNNN - 2` across Chapters 57–62 (`i0007`–`i0204`, printed `005`–`202`, zero inter-chapter dividers, facing `i0205` `To Be Continued...`). Standalone bonus `おまけ モンスターよもやま話 -9-` (`i0206`–`i0209`, printed `204`–`207`) was physically segregated unread; `i0210`–`i0213` are non-narrative dust-jacket/board cover gallery spreads (`i0215` platform card).
