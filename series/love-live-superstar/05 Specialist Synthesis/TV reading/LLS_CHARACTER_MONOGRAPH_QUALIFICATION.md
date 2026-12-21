@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-T-Q
 artifact_type: character_monograph_qualification
 generation: V2.5
-version: '1.4'
+version: '1.5'
 date: '2026-12-20'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -23,12 +23,14 @@ do_not_use_as_literary_evidence: true
 
 > **T · Episode readings with accepted revisions** Research candidate · No current authority. Japanese television S1E01–S3E12 only, full spoilers. [Corpus map](../../01%20Source%20Lock%20and%20Inventory/LLS_CURRENT_STATE_AND_CORPUS_MAP.md) · [Evidence basis](../../07%20Audits%20and%20Manifests/LLS_PHASE_A_PRODUCTION.md)
 
-**Candidate decisions after review** 14 of 23 portraits accepted here. 9 still require acceptance. The assignment below retains the earlier decisions at dispatch. This table gives the later outcome for each reviewed person at the same television boundary. It confers no authority on the candidate set.
+**Candidate decisions after review** 17 of 23 portraits accepted here. 6 still require acceptance. The assignment below retains the earlier decisions at dispatch. This table gives the later outcome for each reviewed person at the same television boundary. It confers no authority on the candidate set.
 
 | Subject | Portrait | Outcome here | Checks |
 |---|---|---|---|
 | LLS-CHAR-KANON | [Shibuya Kanon](monographs/LLS_KANON_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-kanon) |
+| LLS-CHAR-KEKE | [Tang Keke](monographs/LLS_KEKE_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-keke) |
 | LLS-CHAR-CHISATO | [Arashi Chisato](monographs/LLS_CHISATO_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-chisato) |
+| LLS-CHAR-SUMIRE | [Heanna Sumire](monographs/LLS_SUMIRE_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-sumire) |
 | LLS-CHAR-REN | [Hazuki Ren](monographs/LLS_REN_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-ren) |
 | LLS-CHAR-NANAMI | [Nanami](monographs/LLS_NANAMI_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-nanami) |
 | LLS-CHAR-YAE | [Yae](monographs/LLS_YAE_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-yae) |
@@ -41,6 +43,7 @@ do_not_use_as_literary_evidence: true
 | LLS-CHAR-SAYA | [Saya](monographs/LLS_SAYA_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-saya) |
 | LLS-CHAR-ARIA | [Shibuya Aria](monographs/LLS_ARIA_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-aria) |
 | LLS-CHAR-KANON-MOTHER | [Kanon and Aria’s mother](monographs/LLS_KANON-MOTHER_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-kanon-mother) |
+| LLS-CHAR-MENGMENG | [Tang Mengmeng](monographs/LLS_MENGMENG_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-mengmeng) |
 
 ## Japanese television through S3E12
 
