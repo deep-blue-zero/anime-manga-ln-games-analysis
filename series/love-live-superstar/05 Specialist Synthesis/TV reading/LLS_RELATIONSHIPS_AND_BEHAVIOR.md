@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-T-MODEL
 artifact_type: behavioral_model
 generation: V2.5
-version: '1.0'
+version: '1.1'
 date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -51,6 +51,8 @@ This is a derived interpretation. For evidence return to the scene and its inspe
 - For WIEN.4, what Margarete denies is disliking **heat**. At S3E07 E309–310 she distinguishes taste from sensitivity. By E317 she can cry out and find pleasure in the very heat that makes drinking difficult (CR3518, CR3591). That leaves a great deal open about flavor. Give her the chance to explain herself.
 - For ARIA.3 the first taste may matter even in the absence of a verdict. Aria already calls her dish a success and credits Margarete as teacher. She needn’t doubt herself to ask her sister to wait. Kanon delivers the request. We never get a tasting or a sale we can follow through (S3E09 E292–301, E435–437, CR3774, CR3829, CR3862).
 - With NATSUMI.4 keep the phone pointed at Mei distinct from the one on which Natsumi plays Sumire’s old clip. The second occasion gives a strong reason against counting on Natsumi to stop at an objection. Playback has already begun. With Mei the phone comes down. What Natsumi may have saved, let alone what she might share later, remains open (S2E11 CR2251, S3E12 E210–216, CR4255, CR4350, CR4557).
+
+- **Later correction for KEKE.2.** Sumire marvels that this could have been made in a single night. Keke promises improvements, demonstrates the lights and declares them even. Use [the speaker check](LLS_ACCEPTANCE.md#q01) at S1E06 C282–284 in place of the attribution in CR0398. The scene still supports wanting a contribution other people can see. We don't know Keke's hours or who else worked on it. SUMIRE.3 can draw on recognition after the fact here. That gives us little evidence for anticipating another person's needs. The changes in the linked portraits and performance index follow the test. Its original inputs and answers stand as a historical record.
 
 **Tested text**
 

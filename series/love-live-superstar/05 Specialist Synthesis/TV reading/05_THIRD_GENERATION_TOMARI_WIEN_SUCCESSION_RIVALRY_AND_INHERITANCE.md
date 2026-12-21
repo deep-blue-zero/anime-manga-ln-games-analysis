@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-T-S05
 artifact_type: specialist_synthesis
 generation: V2.5
-version: '1.0'
+version: '1.1'
 date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -345,7 +345,7 @@ That third condition makes all the difference. We already knew she wanted to fin
 
 The downward look, the smaller voice and then the insistence as she looks up. The account once had too long an interval without backing here. What’s remarkable when the sound is followed more closely is the little quiet before the formality of 失礼します, the weight of sound coming back even under the end of her leave-taking. Kanon will be laughing and making a little circle. Margarete will be wondering aloud at the spectacle, in the most unflattering terms. Tomari for her part will be joining them in the decision where to go to cool down after a run. A very good day’s work. No decision whatever that her sister has been right (F432, F447, E216–240, CR3233, CR3325–3326, CR4467, Voice 3669).
 
-What would it cost to take entry just as seriously? Look at the first-years at the counter, the four seniors at the table, the tickets to Shanghai and the movement of Margarete right into Kanon’s space. Even Tomari has been provided for, to her surprise. Ren has tried to reach Keke. Sumire thinks this might have something to do with what Keke will do after school. Kanon has begun to respond. What of the fact that Kanon is *now* — 今は — no member of Liella!? Margarete has to tell her, twice over the remarkably short distance between two instances of あなた, to give her new situation its due. The earlier reading takes the ensuing proposal as part of Margarete’s remonstrance. I’d distinguish that attribution from the much better established two instances of address. Give Liella! the job. In the meantime the three should practice and improve, if they’re serious about getting in (F507, F510, E265–311, S3E05 §3.7, CR3236–3240, CR3327–3329).
+What would it cost to take entry just as seriously? Look at the first-years at the counter, the four seniors at the table, the tickets to Shanghai and the movement of Margarete right into Kanon’s space. Even Tomari has been provided for, to her surprise. Ren has tried to reach Keke. Sumire thinks this might have something to do with what Keke will do after school. Kanon has begun to respond. What of the fact that Kanon is *now* — 今は — no member of Liella!? Margarete has to tell her, twice over the remarkably short distance between two instances of あなた, to give her new situation its due. Margarete goes right on to the proposal. Give Liella! the job. If we’re serious about getting in, shouldn’t we spend the time practicing and improving? 私たちは, *we*. Tomari can hear that proposal. We still have to ask whom Margarete can speak for. Kanon starts an answer and trails off (F507, F510, F557, E265–311, S3E05 §3.7, CR3236–3240, CR3327–3329, [speaker check LLS-A-TV-S3E05-Q02](LLS_ACCEPTANCE.md#q02)).
 
 An appalling proposal if it meant leaving Keke to face an emergency unaided. A very good one with **seven other people** concerned for her and no word from Keke herself yet that there’s anything wrong. What reason other than the fondness of one of the three for Keke could possibly warrant the loss of that practice time to the rest? That’s the test of Kanon’s distinction between rival and enemy. Is Margarete entitled to regard these as two things that just might go together?
 

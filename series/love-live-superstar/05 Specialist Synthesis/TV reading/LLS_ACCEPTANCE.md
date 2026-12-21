@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-T-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.10'
+version: '1.11'
 date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -1293,3 +1293,104 @@ A CALIBRATED · B CALIBRATED
 | Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
 |---|---|---|
 | MODEL | 204,225 · `4488c3326238f02a41814488e1ea0088dcf652606c2c9d9c8057743189d56118` | 211,970 · `cdbf6d931e8c874de76ccf0b59dd9890d33a11c5b96cbf9cc61852e46d1e4228` |
+
+## T · Who gets the credit, who can spare the time
+
+A new use of two scenes in the ensemble history made the speakers consequential. The first question reaches an older claim about Keke. The second revisits the caution in [the friendship review](#s03). These are REQUIRED, narrowly scoped returns to the same locked Japanese television sources, 21 December. The resulting decisions apply within this research set. Keep the prior episode, comparison, Music and test witnesses intact. The AV index, claim history and cumulative records require disposition in the edition after both sets freeze.
+
+The integrator already knew the disputed accounts (`blind_order_achieved: false`). Each question went separately to a fresh source reader with a neutral interval, identity aids and local control, without the disputed readings or the integrator's findings. Each checked the Japanese, image and listening routes, wrote a control hearing before seeing the answer, returned an observation and froze it before claim release (`blind_order_achieved: true` for that order only). Each then challenged the competing assignments. The integrator independently inspected and replayed the relevant passages, checked source identity, read both observations and judgments, and tested alternatives. Same material throughout. Prior familiarity beyond these assignments is unknown. Local Codex, inherited configuration, GPT-6 family reported, exact build and effort unknown. DEEP_SYNTHESIS for these decisions.
+
+In both returns the channels were TEXT, STILL_IMAGE and BUNDLE_MEDIATED with separate Japanese listening. Times in seconds from program start, C or E by physical Dialogue entry in the corrected Japanese ASS. F numbers identify clean bundle stills. Sample numbers start at zero at each series of images, using seek plus relative presentation timestamp. Readable local crops at source pixel density supplemented the small overview images. Effective display resampling unknown. The complete Japanese mixed analysis MP3 supplied each listening excerpt in mono 16 kHz PCM. Control words, intervening replies, positions in the room and pictures agreed at the precision of the lines without an offset correction. No native continuous AV inspection, stem separation, exact synchronization, movement reconstruction, new musical analysis or speaker identification by actor. These citations are for the bounded observations. No original payload accompanies them.
+
+### Q01
+
+**LLS-A-TV-S1E06-Q01 · Sumire says how fast. Keke says what she will do next.** In S1E06 C279–288 a host has never seen anything like it. Sumire marvels at making this in one night. Keke promises to make it still better by tomorrow's performance, shows what the lights can do and declares her debt cleared. That gives Sumire the chance to admire work after the dispute over who made dinner. It also gives Keke a very good reason to address Sumire. We cannot tell how long Keke worked, who else helped, whether she did it for that reason or whether Sumire agreed they were square.
+
+- C282 (954.33–955.83). F819 alone allows either host. Both mouths are open. In interior samples the girl with the long purple hair has distinct open and shut outlines at 954.37, 954.66, 954.75, 954.95, 955.12 and 955.29. The other girl appears to smile. **Probably Hiiragi Mao**. Compare the introduction in S1E05 C107–108 (401.77–404.73), F418. The integrator also checked six samples per second across 401.58–405.08. Speaking shapes favor the blonde ponytail for Yuna's introduction first, the long purple hair for Mao's second. Preserve the qualification on the name. Leave any precise addressee and Yuna's uptake open.
+- C283 (955.83–958.67). The two remarks both start with こんな. Only this one says 一晩, one night. We heard a change of voice. In the F821 composition Sumire, in the red cap with a hand on the white oval, has a mouth gap at 956.12, 957.00 and 958.04 and a closed profile at 956.37, 957.21 and 958.58. Keke's back in F821 doesn't settle the question. Her mouth looks closed at 958.46 and 958.54. An unseen host could speak over someone else's reaction. That account has to explain both the voice change and the repeated interior evidence for Sumire.
+- C284 (958.67–961.42). Another voice, like the one with the phone in the next turn (F825). Keke has an open mouth at 958.88, 959.25, 959.63 and 960.00 with closed positions between, while Sumire's profile appears closed. The independent reader's diagnostic samples end at 960.25, before the still at F824 (961.46). That reader used the sound of one sustained reply and the following turn as well. The integrator checked further pictures through the end. The polite written マス helps less than the contrast of voices and faces.
+
+**REVISE** CR0398 (volume 01 L481 of the T claim ledger) and S1E06 reconciliation L106 on the reporting speaker. **REJECT** the assignment of the speed remark to Sunny Passion in the earlier S1E06 account L163, 488, 804 and the combined response at Music L2337–2351, LLS-MD-S1E06-02. **DOWNGRADE** independently established overnight work to Sumire's appraisal. **PRESERVE** the demonstration, the joke about repayment, the earlier dinner and the limits of the dance evidence. ANCHORED at line level with high confidence in the three depicted speakers. No change to other uncertain exchanges such as CR0426. This correction also governs the shorthand about overnight effects in the earlier portrait test. For the claim range under CHISATO.1, use CR0395–0397 and CR0399–0405 for the separate contest and friendship question.
+
+**Verification record.** Japanese stream 2. The control at 936–943 yielded ダンスで at C277. Listening covered 950–973 with overlapping excerpts and focused replays within 953–963. Full stills included F814, F816–817, F819, F821, F824–827. Overview at 6/s from 954.25 for six seconds, 320 × 180. Native face and profile crops at source cadence included 954.287–956.247 (158 × 104), 954.287–960.251 (110 × 82), 958.291–960.251 (180 × 110). Evidence identified by SHA-256.
+
+| Q01 | SHA-256 |
+|---|---|
+| S1E05 identity check · source | `54471794ad81ae8412ea47ee0ddbfaacba4f6e2bf611da6499dc83d483e208c4` |
+| S1E06 source | `0f08e694dc7122464bfeb010d6f246bb4bfdc43436d814a925ed54c3bf3e152a` |
+| Bundle | `e6e1d53f5f6cdd7a1a522572cce709b7651d0f24c221d23ed32c9b6a55bd076a` |
+| Japanese text | `1e1dc5a5e04af5f593236b57f137f1a5f5c7f9b09b70be7ad4eb1a6c755b74ec` |
+| Analysis audio | `f150cf8b01c1d7330acfb4dec0121950f09ca7e64987f1ac04b8453d44297057` |
+| Independent probe, 602 bytes | `306cc2ada213294fd3eeda9f4a91f537032946ba1406aa7fc0e0e652b59df4e2` |
+| Frozen observation O1–4, 8,432 bytes | `ec3b668bcc253292f933e891527a7ef94808f28300684360c1fec864a1f7597f` |
+| Subsequent judgment, 6,052 bytes | `a4b640871d3433d4e560e39d8b014718f3f45485ad18c9860dff7049d679ab77` |
+
+### Q02
+
+**LLS-A-TV-S3E05-Q02 · Margarete makes the whole proposal. Kanon starts an answer.** In S3E05 E305–310 Margarete puts a price on training time while the others are considering a trip to Shanghai. It matters that Kanon has heard a case for saving that time when she commits everybody. Tomari can hear it too. She has not thereby spoken or consented.
+
+- E296–304. The voice insisting that Kanon remember which club she belongs to differs from the lighter one answering that she knows. F551–552 and samples around 590.75–592.75 support the distinction. That answer precedes the proposal.
+- E305–306 (592.86–595.63) sets the condition of taking competition seriously. E307–308 (595.63–597.90) would leave the matter to Liella! E309 (597.90–599.94) proposes practice in the meantime and E310 (599.94–602.14) completes the question about improving. One projecting voice across the breaths. F554 shows Margarete with thumb and finger extended, F555 with hand to chest. Sampled mouth shapes on her face vary in each part, including 596.00–596.50 and 598.00–599.25. The plural 私たちは, the emphasis on レベルアップ and an arm extended toward Tomari's side (F557) make a second speaking part worth testing. Across the last clause Margarete's mouth is wide open at 599.97, 600.39, 600.77 and 601.14 and closed at 600.14, 600.64, 600.89 and 601.39. I hear none of the change of voice between Margarete and Tomari audible in the neighboring exchange E341–343. E336–343, F598–603 served only for identification.
+- E311 (602.14–604.08). A softer それは, “Well, that…”. Kanon's visor in F557 locates a small face. Closed at 602.60, open by 602.77, closed at 602.94, open again at 603.14, closed at 603.39. The silver bun obscures her later. Chisato as speaker fits poorly with those pictures and the voice heard earlier at E304. A different turn begins at E312. The check stops short of certifying the one-day proposal. Use the existing evidence in CR3241 for that.
+
+**STRENGTHEN** CR3240 (volume 06 L439) with Margarete through E310 and Kanon separately at E311. **REJECT** a speaking part for Tomari within the proposal. **PRESERVE** the turn order through the hesitation, the account in the S3E05 reconciliation L26 and the corresponding Behavior, Kanon, Tomari and ensemble attributions. **REVISE** the group wording in the friendship study, the caution in the study of Tomari and Margarete and the earlier review's reservation on dividing the voices. ANCHORED at line level, high confidence. The exact range of “we”, the listeners' response, any masked overlap and the rest of Kanon's thought stay open. Chisato, Ren, Sumire and Tomari are present. Comparing Tomari's account of serious practice to Margarete's 本気 does not supply Tomari with the line.
+
+**Verification record.** Japanese stream 1. The 544–550 probe yielded the invitation inference and its answer E278, E280, with E279 naming Margarete. Listened within 583–607 and 647–662, overlapping passes and replays including 592.4–603.8 and 654–661.93. F549–555, F557, F596, F598–600 and F602–603 amongst the stills. Overviews at 4/s from 583.5 and 647, 336 pixels wide, native diagnostic crops at source cadence from 599.6 (190 × 130 at 862,366) and 601.75 (116 × 94 at 880,398). The repeated interior contrasts together with the heard comparisons carry the decision.
+
+| Q02 | SHA-256 |
+|---|---|
+| S3E05 source | `7e4f65c61bf4713ed6e8b107b1fff2df10ffa9fe4cf2ae9df960127f91485a1f` |
+| Bundle | `e11f4e5389f90a002466808d1a06f7bff4da1e5368f1fb1f139a1c360344e39e` |
+| Japanese text | `a1e4c91db9d65626f29925a98c5f5c7d504a5cf9d56d44820919bcc9cc52a7c4` |
+| Analysis audio | `94532f706ddf6ee957c570a2d8095afdd78d96ae8d667adaa15a4d318e451836` |
+| Independent probe, 578 bytes | `81c586a5b8ba1565aa270a716f838871986c090a2f85e299d22361f80cb80338` |
+| Frozen observation Q02.1–4, 12,067 bytes | `8058f811e82761255b07b61ecbe754b9375a40ee582e59edd7ccf45913f94945` |
+| Subsequent judgment, 5,350 bytes | `f0fed7dadf76d3a77a62afc0f6dc0716cb931efc2f4b279f148ea238277d7b13` |
+
+### Second checks on the three portraits
+
+A new critical reader worked through the three revised portraits in order, separately recording answers to all nine questions for each before opening the next. The reader knew there was a speaker question. Earlier subjects remained in context. Only after the three readings did the reader use the Q01 findings, claim history and T packet, checking the 96 source identities and testing the affected claims and their consequences. TEXT only. The integrator tested the resulting edits again. Retain the prior nine answers under the corrections here. The new examples test use, with no observed outcomes.
+
+- **[Keke](#m-keke) · Self-containment accepted.** The spectator who can point to a performance she loved can offer a disappointed pupil a specific reason to try again. The portrait leaves us less sure she will ask before arranging help. Her treatment of Sumire's prospects and her restraint in the classroom pull in different directions. **Fidelity accepted after repair.** Use the host's view of the lights without putting her on the stage. Keke's promise and demonstration support her initiative even without a report of hours worked. Sumire asks Kanon to carry the apology. Kanon leaves “amateur” out of her summary. We cannot establish her motive for that omission (S1E04 C272–278, C294, CR0277).
+- **[Sumire](#m-sumire) · Self-containment accepted.** Asked to lead practice for a duet someone else will open, she might question the division and still demonstrate. Taking a promised part away quietly would change the odds. **Fidelity accepted after repair.** Sumire can notice an achievement, dispute how it should be credited and later treat recognition as a debt. None of that confers a right to decide for Keke (CR0390, CR0398 with Q01, CR2138–2143, CR3734). Named Kanon as the pupil Sumire sends home to get ready after Natsumi asks the question (S2E12 E529–546, CR2330).
+- **[Chisato](#m-chisato) · Self-containment accepted.** A junior who knows the routine but doubts her ability to demonstrate it might get the job of judging or counting while Chisato demonstrates. Less confidence about a first refusal or a conflict of commitments. **Fidelity accepted after repair.** Put the first lesson with Sumire before the vote (S1E04 C123–132, CR0258, LLS-MD-S1E04-07). Kanon recalls her own difficulty singing. Chisato prompts her to put that experience to use (C315–344, Voice L393). Distinguish Ren's accidental sight of the withdrawal form from what Chisato tells her (S1E06 CR0386, CR0394–0397). Nothing in the lighting exchange tests Sumire as a substitute dance teacher.
+
+The checks included each opening, substantial middle and close and every major relationship, from the sisters' claims on Keke to the prospect of separate dance work. Keep the chair's authority, unnamed scouts, the limits of hearing at a distance and uncertainty over private family terms. The same reader also tested the repairs to [S03](#s03) and the [performance index](LLS_SONG_AND_PERFORMANCE_INDEX.md). Keke can call the account settled without Sumire's agreement. The index marks the historical link and no longer infers who built the lights or who heard from proximity alone. A separate consistency critic found the residual caution in [S05](#s05). Q02 narrows that study and S03. In the Kanon portrait “the trio” is the natural reading of the proposal in the circumstances. Keep its exact reach and the response of the other two distinct. All changes follow the [model test](#model). Keep its tested body and all 28 then-used upstream bodies as witnesses. Use the revised directions above it for KEKE.2 and CHISATO.1. Nothing in the new evidence tests a hypothetical prediction.
+
+The second document-only and fidelity records have respective SHA-256 `251721148df40b8fdd4f0792ea26e9cc3a2a8d6d1cced9a274bed20ea0260aa2` and `a82abe3c4ab13c546c6e57194f89f435768ed2b0b4b928e5b4c25df990a3702c`.
+
+### S06
+
+[Room for one more](06_LIELLA_AS_ENSEMBLE_COHORT_HIERARCHY_AND_SUCCESSION.md)
+
+**Accepted for this set after revision.** A specialist in the company as a whole worked through the earlier studies and the T evidence. A separate critic read the full paper, challenged the counts, act assignments and account of succession, and returned to the 56 changed lines and 31 added claim decisions. Both used T reports as text. The integrator read the paper, checked the judgments, made the source returns above, reproduced the tables and resolved two final cautions.
+
+The strongest rival makes every apparent transfer an achievement of Kanon and her friends. It explains the privileged return to her beginning in the national number and the middle at the finish. It explains far less well how Margarete can teach after Kanon declines, or how Mei can make serving depend on a condition she sets herself while the seniors watch. The younger singers can already require things of one another. A seventh member able to negotiate her place might tell us how much freedom this company can offer a stranger. We have no such case.
+
+- For the first twelve selected exchanges Kanon figures in nine, the second twelve in six and the third twelve in four. A critic could give her eleven in the third year. Across all 128 combinations of the seven substitutions she makes 2–5 proposals and 2–6 replies and appears in 4–11 exchanges. Every version leaves at least one exchange wholly among members of the future six. That's a test of which choices survive a hostile selection, with no estimate of dialogue shares.
+- The 24 numbers give 144 places on the paper's rules, 88, 41 and 15 by intake. Give each entire number equal weight and divide it among those taking part and the shares become 15.162, 4.263 and 4.576, rounded individually. Margarete as rival matters enormously. Counting the people in the ending credits at the last school show changes the first intake's third-year share from 5.106 to 4.561. The eleven ending rosters offer all eleven three appearances apiece, yet dividing a bill with seven colleagues and singing alone still count differently. I reproduced each exclusion and alternative with fractions. No measure here of singing time, priority in the mix or allocation of solo passages.
+
+- From the opening through the school solo the readers separated practical invitations from outcomes, Keke's answer from what Chisato has already heard, the contest Ren knows about from what Kanon knows and the proposal to teach from the ability to do so. Preserve the unnamed pupil who might still prefer wind ensemble, the four unseen by Kanon at the school and the limit on what the seniors overhear (CR0394–0397, CR0780–0786, CR1097, CR2147–2150, CR4431–4433).
+- Ren proposes a school performance. Kanon would dispense with a single center for the day. Kinako reopens a decision. Mei knows a reason for Ren's difficulty. Chisato can identify the gap in the dancing and still reject Sumire's proposal to compete as five. Keep the Vienna offer, Kanon's answer to her friends outside the café and its later confirmation to the chair in order. The offices of council president and club president have different histories (S2E03 D513–539, D555–565, CR1237–1240, CR1916–1922, CR1982, CR2110, CR2123–2126, CR2133–2139, CR2253, CR2256–2258, CR2262, CR4784).
+- Count Shiki's written refusal as a response to Chisato even though it goes to Mei. Keep the rival pair's choices distinct, the voice across the cut probable, the three classmates' parts in the petition and appeal separate, and three successes for senior sponsorship distinct from three appointments. Natsumi's phone comes down at Mei's objection. Keep the earlier warning and the contested posting agreement in view. We don't know what she kept (CR2006–2009, CR2564–2566, CR2878, CR3510, CR3524, CR3711–3713, CR3891, CR3999–4000, CR4166–4168, CR4255, CR4350).
+- On the critic's return we narrowed Mengmeng's role once more. She wants the parents to see Keke. The offer to perform went to Liella! Booking the act remains open (S3E06 E15–26, CR3378, CR3386, CR4644). At S3E12 the apparent order of decision and exception in CR4349 can mislead. The integrator checked the locked text. Mei protests at E207 (419.88–421.92), then Shiki reports the earlier decision at E208–209 (421.92–424.05) as in CR4254. Keep both before the objection to filming and the condition for taking office.
+
+These checks ran from opening to close through every major relationship, including Kanon with Chisato and the two beginners, Keke with Sumire and their hosts, Kinako with Ren, Mei with Shiki, the sisters and the two young singers at graduation. Keep the family titles, uncertain choral example, unassigned brief replies and limited opportunity to hear. Retain tension between succession and attention under H1–2, unequal access and recognition under H3 and H6, choices of listener and allocation of musical work under H4–5, and practice alongside departure under H7. The new study compares power and participation across the intakes. Leave the detailed disputes within each to S03–05 and the musical and linguistic accounts to S09–10. The final body routes to 682 distinct claim decisions and 71 music entries.
+
+### Texts after the ensemble review
+
+SHA-256 of the analytical bodies. The model's new qualification precedes the sealed text and changes only the published framing.
+
+| Body | For review · bytes · SHA-256 | After integration · bytes · SHA-256 |
+|---|---|---|
+| S06 | 126,523 · `032de6fcc96c1f4f643e256df07848c6b34278e21e9e1916f190f28ff0da4b85` | 128,812 · `ad9b98a19a909fbdf6718dcf8b6b44fededa375024951a9466506d5c5c50c235` |
+
+| Body | Previous version · bytes · SHA-256 | Revised version · bytes · SHA-256 |
+|---|---|---|
+| [M-KEKE](monographs/LLS_KEKE_CHARACTER_MONOGRAPH.md) | 1.0 · 125,727 · `9603393285a94f7209639e8653b38cc122680204139bca9ef7f22b737583f04b` | 1.1 · 125,990 · `4d15281088b9a40ea97d9e56ff947da4b53f92bc73bad91eb6e3f7f333042b79` |
+| [M-SUMIRE](monographs/LLS_SUMIRE_CHARACTER_MONOGRAPH.md) | 1.0 · 142,735 · `499220a9584b0fcf8f06b67c6db62486428a9fb9a88e4373f6830dbaef6c5a82` | 1.1 · 142,928 · `9dfe625111bbe3cfe2bd54c4b18d143029525a128a10a5ef53da23e759757393` |
+| [M-CHISATO](monographs/LLS_CHISATO_CHARACTER_MONOGRAPH.md) | 1.0 · 103,567 · `54e1ba00afdfc13f5c9a4656684adfe30cf1f20d72bfc22a265e5a10f92bbeea` | 1.1 · 103,729 · `251965ede55ec1c1250caae4911719793eea8d97e5c90b12733376c028ec2fe4` |
+| [S03](03_KEKE_SUMIRE_CHISATO_REN_FOUNDING_FIVE_RELATIONSHIP_ECOLOGY.md) | 1.0 · 208,661 · `968012501f5be7c008665e846e27954f70b77a4121538057da2b4b0cf7d197c4` | 1.1 · 208,875 · `07b092401fb1fa476f87e29fdd7df32ea6895078fcf49eb8e23145067a934f86` |
+| [P](LLS_SONG_AND_PERFORMANCE_INDEX.md) | 1.0 · 144,996 · `19f6861f61f26c9afda2fe02a0d8df75ab697bd804c924eded96c046042a02ef` | 1.1 · 145,102 · `7f717c22a4b88daf31a26d1ac4f36cb172d88fc9c8514137c7eb3e42cd12381c` |
+| [S05](05_THIRD_GENERATION_TOMARI_WIEN_SUCCESSION_RIVALRY_AND_INHERITANCE.md) | 1.0 · 224,472 · `8ae0a9452c7ccf9a29d74a77ec694094fb615aca507275d1266771b89b2c6382` | 1.1 · 224,538 · `7d06394865b20b25199033a82aee0712ce3449c9ad7c122233976613d99186d3` |
+| [MODEL](LLS_RELATIONSHIPS_AND_BEHAVIOR.md) | 1.0 · 211,970 · `cdbf6d931e8c874de76ccf0b59dd9890d33a11c5b96cbf9cc61852e46d1e4228` | 1.1 · 211,970 · `cdbf6d931e8c874de76ccf0b59dd9890d33a11c5b96cbf9cc61852e46d1e4228` |
