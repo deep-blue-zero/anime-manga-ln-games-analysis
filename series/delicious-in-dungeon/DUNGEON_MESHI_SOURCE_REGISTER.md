@@ -3,13 +3,13 @@ title: "Delicious in Dungeon — Source Register"
 artifact_id: DUNGEON_MESHI_SOURCE_REGISTER
 artifact_type: source_register
 series: delicious-in-dungeon
-version: "1.0"
+version: "1.2"
 status: canonical
 authority_generation: DUNGEON_MESHI-INITIAL
-authority_scope: "Bibliographic identity, witnessed reconnaissance and candidate corpus admission"
-source_boundary: "NONE admitted; foundation metadata only"
+authority_scope: "Bibliographic identity, byte-verified witness locks, component boundaries and sequential admission state"
+source_boundary: "Byte-bound Japanese EPUBs V01–V14 (DM-JP-V01-W01 to DM-JP-V14-W01); V01 main narrative admitted and closed (i0001–i0187, i0198–i0199); bonus narrative unadmitted"
 created: 2026-11-15
-last_updated: 2026-11-15
+last_updated: 2026-12-20
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -24,7 +24,7 @@ Ryoko Kui (九井諒子) wrote and drew **ダンジョン飯**, published by KAD
 
 | Candidate scope | Reported evidence | Current boundary |
 | --- | --- | --- |
-| Japanese collected manga V01–V14 | Fourteen live Japanese publisher EPUB candidates, matched to the November 15 ingest and layout records | Inventory only, no admitted volumes |
+| Japanese collected manga V01–V14 | Fourteen live Japanese publisher EPUB candidates, matched to the November 15 ingest and layout records and independently rehashed on December 20, 2026 | Byte-bound (`DM-JP-V01-W01`–`DM-JP-V14-W01`); `V01` main narrative admitted & closed (`V02` queued next; in-volume bonus narrative segregated) |
 | Other-language editions | Bibliographic reference can identify an edition | No witness declared or admitted |
 | Anime, guidebooks, artbooks and spin-off material | Separate work or supplemental authority | Outside baseline |
 
@@ -35,3 +35,29 @@ The November 15 metadata reconciliation matched the live inventory, including fi
 Under an owner-authorized run, assign each verified source an opaque project witness key, identify edition, collected-volume unit and raw/analysis derivative correspondence privately, and verify the digest and package/index binding. Establish spine order, image occurrence order, spreads, duplicate/blank/cover roles and official chapter boundaries without spoiling any still-prospective reader. Classify main narrative, apparatus, bonus, preview and unresolved material by component, then admit only the authorized scope. Resolve material missing pages, misordering, problematic resolution or uncertain editions before source acceptance; report what remains unresolved. Authorization specifies both the ordered sequence and its terminal range.
 
 A future alternate translation may provide a separately authorized, explicitly aligned check. Anime performance, rewritten events, guide descriptions and isolated ancillary pages need their own provenance and authority. Preserve edition divergence at specific locators and keep unrelated material outside prospective inputs. Keep evidence files, raw filenames, acquisition details, private access identifiers and OCR corpora in the controlled evidence or working plane. Publish only eligible work identity, opaque locator keys, succinct descriptions and permitted short wording.
+
+## Run activation and byte-verified witness table (2026-12-20)
+
+Under owner-authorized run `DM-RUN-20261220-V01-V14` (`continuous_sequential`, `V01`–`V14` Japanese collected main narrative), non-narrative technical reconnaissance independently rehashed all fourteen supplied EPUB witnesses read-only, confirmed 100% SHA-256 and byte-length agreement with the November 15 import and layout receipts, verified clean ZIP CRCs, `mimetype`-first archive ordering, OPF container/manifest integrity (`株式会社ＫＡＤＯＫＡＷＡ`, `language: ja`, `page-progression-direction: rtl`), and built private one-based spine/image occurrence maps (`2,946` total occurrences, zero non-spine manifest images, zero imageless spine items, uniform `1440x2048` pixel dimensions per page) without exposing future-volume tables of contents or narrative pages to analytical contexts.
+
+| Witness key | Unit | Canonical Japanese title | Verified bytes | Verified SHA-256 | Spine images (`1440x2048`) | RTL spread pairs | Admission status |
+| --- | --- | --- | ---: | --- | ---: | ---: | --- |
+| `DM-JP-V01-W01` | V01 | ダンジョン飯 1巻 | 90,734,582 | `732183674ddb0735227aa74e05466f4f63babfcb581bbf564fd0cb2e3ed97fb6` | 199 | 99 | **Admitted & closed (`V01`)**: `i0001`–`i0187`, `i0198`–`i0199` 100% inspected; `i0188`–`i0197` bonus excluded |
+| `DM-JP-V02-W01` | V02 | ダンジョン飯 2巻 | 96,273,005 | `98efa0dbff8ee02441a66401fb0841ba0942a5daa1413bc738dc45472f8aa045` | 199 | 99 | Queued as next permitted frontier (`V02`) |
+| `DM-JP-V03-W01` | V03 | ダンジョン飯 3巻 | 97,363,768 | `5dbaf0f8ac2b3b48f57a5355b0e3cdaa2f7afb2ec19a1759103482e320098761` | 199 | 99 | Byte-bound, unadmitted pending V02 closeout |
+| `DM-JP-V04-W01` | V04 | ダンジョン飯 4巻 | 100,509,358 | `5ddaf8d1c1fdd2e20d95843ec04dd480ccd75d06e6967eb6cd463396287aaff2` | 199 | 99 | Byte-bound, unadmitted pending V03 closeout |
+| `DM-JP-V05-W01` | V05 | ダンジョン飯 5巻 | 107,216,283 | `6f21eeb01fb43850ffe026111b8605b47ecf9d6f715d641f6967d89807cc2f68` | 207 | 103 | Byte-bound, unadmitted pending V04 closeout |
+| `DM-JP-V06-W01` | V06 | ダンジョン飯 6巻 | 108,411,732 | `7f40e6b20475751566ebe2ed6560481e57f02bcff03de39c79ab6a613af6422c` | 215 | 107 | Byte-bound, unadmitted pending V05 closeout |
+| `DM-JP-V07-W01` | V07 | ダンジョン飯 7巻 | 113,080,422 | `a0db4c963ab1fbce754f4cce0e1e6088f30af1638550701372193bf247b51961` | 223 | 111 | Byte-bound, unadmitted pending V06 closeout |
+| `DM-JP-V08-W01` | V08 | ダンジョン飯 8巻 | 106,772,549 | `3f210d2c21eb8400d181e2edc734c82dafbcd0af16612a10bb6c40ef10929c82` | 207 | 103 | Byte-bound, unadmitted pending V07 closeout |
+| `DM-JP-V09-W01` | V09 | ダンジョン飯 9巻 | 110,871,257 | `7b9c850f7ef7776fc752c512aafe59be8e884d392ee9fe30e44013e5f2e10b52` | 215 | 107 | Byte-bound, unadmitted pending V08 closeout |
+| `DM-JP-V10-W01` | V10 | ダンジョン飯 10巻 | 121,109,187 | `a356919673cc74b4116eac2aaf7695a82b10d1a4727cce807408b1d2e7c921a8` | 231 | 115 | Byte-bound, unadmitted pending V09 closeout |
+| `DM-JP-V11-W01` | V11 | ダンジョン飯 11巻 | 123,072,005 | `daebfed49f348339beed51ab51f80e129075e9fed6ac9ab97e741f1ea407a8ff` | 223 | 111 | Byte-bound, unadmitted pending V10 closeout |
+| `DM-JP-V12-W01` | V12 | ダンジョン飯 12巻 | 131,054,490 | `658515bd2b531bbbc86250b1ce7f35001e08a5a7ce3e870d69c2803cf0cccc02` | 247 | 123 | Byte-bound, unadmitted pending V11 closeout |
+| `DM-JP-V13-W01` | V13 | ダンジョン飯 13巻 | 91,639,656 | `383093b98066441868280611fd6ec1eda03be0d2672b0ffc9194dfd2d187f2a5` | 183 | 91 | Byte-bound, unadmitted pending V12 closeout |
+| `DM-JP-V14-W01` | V14 | ダンジョン飯 14巻 | 103,312,151 | `d085d7d5f0e753d40baefbaa687373af11081144f676758f26c5c4b85fa72911` | 199 | 99 | Byte-bound, unadmitted pending V13 closeout |
+
+**Pre-admission apparatus and capability verification (`DM-JP-V01-W01`):**
+- Direct visual inspection of `DM-JP-V01-W01` bibliographic apparatus (`i0001`, `i0004`–`i0005`, `i0198`–`i0199`) by both the principal context and an independent read-only reviewer context confirmed complete legibility of Japanese lettering, small colophon print and furigana (`めし` over `飯`, `くいりょうこ` over `九井諒子`) at `1440x2048` single-page and `2880x2048` right-to-left spread resolutions.
+- Colophon (`i0198`) establishes `HARTA COMIX`, `ダンジョン飯 1`, author `九井諒子` (`©2015 Ryoko Kui`), digital edition issue `2015年1月15日 発行 / ver.004` produced from first print `2015年1月27日 初版初刷発行`, publisher `株式会社KADOKAWA`, editorial department `ハルタ編集部`, book design `須田杏菜`, and serialization provenance `初出 第1話～第7話―ハルタ11号～17号／おまけ―描き下ろし` (`i0199` digital platform card).
+- In `DM-JP-V01-W01`, printed page numbers relate to one-based spine occurrences across Chapters 1–7 by `iNNNN = p.visible + 2` (for example, `第1話 水炊き` opens at `i0007` / printed `005`, and `第7話 動く鎧 -2-` opens at `i0163` / printed `161` and closes at `i0187` / printed `185`). The standalone tankōbon bonus `おまけ モンスターよもやま話 -1-` (`i0188`–`i0197`, printed `186`–`195`) is physically segregated from the active narrative frontier under `CLOSED_AWAITING_COMPONENT_ADMISSION` and excluded from main-narrative evidence.
