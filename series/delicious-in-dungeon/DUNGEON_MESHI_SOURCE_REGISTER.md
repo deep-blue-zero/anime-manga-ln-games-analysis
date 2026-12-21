@@ -3,13 +3,13 @@ title: "Delicious in Dungeon — Source Register"
 artifact_id: DUNGEON_MESHI_SOURCE_REGISTER
 artifact_type: source_register
 series: delicious-in-dungeon
-version: "1.2"
+version: "1.3"
 status: canonical
 authority_generation: DUNGEON_MESHI-INITIAL
 authority_scope: "Bibliographic identity, byte-verified witness locks, component boundaries and sequential admission state"
-source_boundary: "Byte-bound Japanese EPUBs V01–V14 (DM-JP-V01-W01 to DM-JP-V14-W01); V01 main narrative admitted and closed (i0001–i0187, i0198–i0199); bonus narrative unadmitted"
+source_boundary: "Byte-bound Japanese EPUBs V01–V14 (DM-JP-V01-W01 to DM-JP-V14-W01); V01–V02 main narratives admitted and closed; bonus narratives unadmitted"
 created: 2026-11-15
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -24,7 +24,7 @@ Ryoko Kui (九井諒子) wrote and drew **ダンジョン飯**, published by KAD
 
 | Candidate scope | Reported evidence | Current boundary |
 | --- | --- | --- |
-| Japanese collected manga V01–V14 | Fourteen live Japanese publisher EPUB candidates, matched to the November 15 ingest and layout records and independently rehashed on December 20, 2026 | Byte-bound (`DM-JP-V01-W01`–`DM-JP-V14-W01`); `V01` main narrative admitted & closed (`V02` queued next; in-volume bonus narrative segregated) |
+| Japanese collected manga V01–V14 | Fourteen live Japanese publisher EPUB candidates, matched to the November 15 ingest and layout records and independently rehashed on December 20, 2026 | Byte-bound (`DM-JP-V01-W01`–`DM-JP-V14-W01`); `V01`–`V02` main narratives admitted & closed (`V03` queued next; in-volume bonus narratives segregated) |
 | Other-language editions | Bibliographic reference can identify an edition | No witness declared or admitted |
 | Anime, guidebooks, artbooks and spin-off material | Separate work or supplemental authority | Outside baseline |
 
@@ -43,8 +43,8 @@ Under owner-authorized run `DM-RUN-20261220-V01-V14` (`continuous_sequential`, `
 | Witness key | Unit | Canonical Japanese title | Verified bytes | Verified SHA-256 | Spine images (`1440x2048`) | RTL spread pairs | Admission status |
 | --- | --- | --- | ---: | --- | ---: | ---: | --- |
 | `DM-JP-V01-W01` | V01 | ダンジョン飯 1巻 | 90,734,582 | `732183674ddb0735227aa74e05466f4f63babfcb581bbf564fd0cb2e3ed97fb6` | 199 | 99 | **Admitted & closed (`V01`)**: `i0001`–`i0187`, `i0198`–`i0199` 100% inspected; `i0188`–`i0197` bonus excluded |
-| `DM-JP-V02-W01` | V02 | ダンジョン飯 2巻 | 96,273,005 | `98efa0dbff8ee02441a66401fb0841ba0942a5daa1413bc738dc45472f8aa045` | 199 | 99 | Queued as next permitted frontier (`V02`) |
-| `DM-JP-V03-W01` | V03 | ダンジョン飯 3巻 | 97,363,768 | `5dbaf0f8ac2b3b48f57a5355b0e3cdaa2f7afb2ec19a1759103482e320098761` | 199 | 99 | Byte-bound, unadmitted pending V02 closeout |
+| `DM-JP-V02-W01` | V02 | ダンジョン飯 2巻 | 96,273,005 | `98efa0dbff8ee02441a66401fb0841ba0942a5daa1413bc738dc45472f8aa045` | 199 | 99 | **Admitted & closed (`V02`)**: `i0001`–`i0185`, `i0194`–`i0199` 100% inspected; `i0186`–`i0193` bonus excluded |
+| `DM-JP-V03-W01` | V03 | ダンジョン飯 3巻 | 97,363,768 | `5dbaf0f8ac2b3b48f57a5355b0e3cdaa2f7afb2ec19a1759103482e320098761` | 199 | 99 | Queued as next permitted frontier (`V03`) |
 | `DM-JP-V04-W01` | V04 | ダンジョン飯 4巻 | 100,509,358 | `5ddaf8d1c1fdd2e20d95843ec04dd480ccd75d06e6967eb6cd463396287aaff2` | 199 | 99 | Byte-bound, unadmitted pending V03 closeout |
 | `DM-JP-V05-W01` | V05 | ダンジョン飯 5巻 | 107,216,283 | `6f21eeb01fb43850ffe026111b8605b47ecf9d6f715d641f6967d89807cc2f68` | 207 | 103 | Byte-bound, unadmitted pending V04 closeout |
 | `DM-JP-V06-W01` | V06 | ダンジョン飯 6巻 | 108,411,732 | `7f40e6b20475751566ebe2ed6560481e57f02bcff03de39c79ab6a613af6422c` | 215 | 107 | Byte-bound, unadmitted pending V05 closeout |
@@ -61,3 +61,4 @@ Under owner-authorized run `DM-RUN-20261220-V01-V14` (`continuous_sequential`, `
 - Direct visual inspection of `DM-JP-V01-W01` bibliographic apparatus (`i0001`, `i0004`–`i0005`, `i0198`–`i0199`) by both the principal context and an independent read-only reviewer context confirmed complete legibility of Japanese lettering, small colophon print and furigana (`めし` over `飯`, `くいりょうこ` over `九井諒子`) at `1440x2048` single-page and `2880x2048` right-to-left spread resolutions.
 - Colophon (`i0198`) establishes `HARTA COMIX`, `ダンジョン飯 1`, author `九井諒子` (`©2015 Ryoko Kui`), digital edition issue `2015年1月15日 発行 / ver.004` produced from first print `2015年1月27日 初版初刷発行`, publisher `株式会社KADOKAWA`, editorial department `ハルタ編集部`, book design `須田杏菜`, and serialization provenance `初出 第1話～第7話―ハルタ11号～17号／おまけ―描き下ろし` (`i0199` digital platform card).
 - In `DM-JP-V01-W01`, printed page numbers relate to one-based spine occurrences across Chapters 1–7 by `iNNNN = p.visible + 2` (for example, `第1話 水炊き` opens at `i0007` / printed `005`, and `第7話 動く鎧 -2-` opens at `i0163` / printed `161` and closes at `i0187` / printed `185`). The standalone tankōbon bonus `おまけ モンスターよもやま話 -1-` (`i0188`–`i0197`, printed `186`–`195`) is physically segregated from the active narrative frontier under `CLOSED_AWAITING_COMPONENT_ADMISSION` and excluded from main-narrative evidence.
+- **`DM-JP-V02-W01` (`ダンジョン飯 2`) apparatus & boundary lock:** Colophon (`i0198`) records `HARTA COMIX`, `2015年8月12日 発行 / ver.002` from first print `2015年8月24日 初版初刷発行`, `初出 第8話～第14話—ハルタ18号～24号／おまけ—描き下ろし`, `装丁 須田杏菜`. Paginated book block follows `p.visible = iNNNN - 2` across Chapters 8–14 (`i0007`–`i0185`, printed `005`–`183`). Standalone bonus `おまけ モンスターよもやま話 -2-` (`i0186`–`i0193`, printed `184`–`191`) was physically segregated unread; `i0194`–`i0197` are non-narrative dust-jacket/board cover gallery spreads.

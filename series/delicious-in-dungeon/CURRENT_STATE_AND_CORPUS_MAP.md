@@ -3,13 +3,13 @@ title: "Delicious in Dungeon — Current State and Corpus Map"
 artifact_id: DUNGEON_MESHI_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
 series: delicious-in-dungeon
-version: "1.3"
+version: "1.4"
 status: canonical
 authority_generation: DUNGEON_MESHI-INITIAL
-authority_scope: "Canonical foundation navigation, verified witness gate, active V01–V14 run state through V01 closeout and supplementary audit"
-source_boundary: "V01 main narrative admitted (DM-JP-V01-W01 i0001–i0187, i0198–i0199; bonus i0188–i0197 excluded); V02–V14 byte-verified and unadmitted; V02 queued next"
+authority_scope: "Canonical foundation navigation, verified witness gate, active V01–V14 run state through V02 closeout"
+source_boundary: "V01–V02 main narratives admitted (DM-JP-V01-W01 & DM-JP-V02-W01; in-volume bonuses excluded); V03–V14 byte-verified and unadmitted; V03 queued next"
 created: 2026-11-15
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -29,18 +29,18 @@ project_initialization:
     - DUNGEON_MESHI_STATE_AND_EVIDENCE_LEDGER.md
     - DUNGEON_MESHI_CLAIM_AND_FORECAST_LEDGER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: V02
+  next_permitted_operation: V03
 sequential_execution:
   run_id: DM-RUN-20261220-V01-V14
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V14
-  committed_high_water_mark: V01
-  next_candidate_operation: V02
+  committed_high_water_mark: V02
+  next_candidate_operation: V03
   confirmation_between_units: false
   run_state: active
-source_admission: V01_MAIN_NARRATIVE_ADMITTED
+source_admission: V01_V02_MAIN_NARRATIVE_ADMITTED
 run_authorization: OWNER_AUTHORIZED_CONTINUOUS_SEQUENTIAL_V01_V14_MAIN_NARRATIVE
 supplemental_execution:
   current_state: CLOSED_AWAITING_COMPONENT_ADMISSION
@@ -52,7 +52,7 @@ recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 
 The canonical destination is `series/delicious-in-dungeon/`. This project follows Ryoko Kui’s manga **ダンジョン飯**, also called **Dungeon Meshi**, in Japanese. The collected manga is the governing narrative lane.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner-authorized run `DM-RUN-20261220-V01-V14` (`continuous_sequential`, Japanese main-narrative volumes `V01`–`V14`, `confirmation_between_units: false`) is **active** with `committed_high_water_mark: V01`. Both `next_permitted_operation` and `next_candidate_operation` are **V02**. Each volume is admitted only at its own sequential frontier, and independently scoped in-volume bonus narrative (`おまけ`) remains segregated and unadmitted under `CLOSED_AWAITING_COMPONENT_ADMISSION`.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** The owner-authorized run `DM-RUN-20261220-V01-V14` (`continuous_sequential`, Japanese main-narrative volumes `V01`–`V14`, `confirmation_between_units: false`) is **active** with `committed_high_water_mark: V02`. Both `next_permitted_operation` and `next_candidate_operation` are **V03**. Each volume is admitted only at its own sequential frontier, and independently scoped in-volume bonus narrative (`おまけ`) remains segregated and unadmitted under `CLOSED_AWAITING_COMPONENT_ADMISSION`.
 
 ## Start here
 
@@ -69,6 +69,7 @@ The canonical destination is `series/delicious-in-dungeon/`. This project follow
 | Unit | Witness | Chapters and admitted occurrences | Canonical reading | Frozen checkpoint | Excluded in-volume bonus |
 | --- | --- | --- | --- | --- | --- |
 | `V01` | `DM-JP-V01-W01` | Chapters 1–7 (`第1話 水炊き` – `第7話 動く鎧 -2-`; `i0001`–`i0187`, `i0198`–`i0199`) | [V01 deep reading](readings/DUNGEON_MESHI_V01_DEEP_READING.md) ([supplementary audit & erratum](audits/DUNGEON_MESHI_V01_SUPPLEMENTARY_AUDIT.md)) | [V01 checkpoint](checkpoints/DUNGEON_MESHI_V01_CHECKPOINT.md) | `i0188`–`i0197` (`おまけ モンスターよもやま話 -1-`) |
+| `V02` | `DM-JP-V02-W01` | Chapters 8–14 (`第8話 キャベツ煮` – `第14話 水棲馬`; `i0001`–`i0185`, `i0194`–`i0199`) | [V02 deep reading](readings/DUNGEON_MESHI_V02_DEEP_READING.md) | [V02 checkpoint](checkpoints/DUNGEON_MESHI_V02_CHECKPOINT.md) | `i0186`–`i0193` (`おまけ モンスターよもやま話 -2-`) |
 
 All fourteen Japanese KADOKAWA Harta Comix EPUB witnesses (`DM-JP-V01-W01` through `DM-JP-V14-W01`, 2,946 spine image occurrences at `1440x2048` right-to-left layout) passed fresh SHA-256, ZIP CRC, container and deterministic spine-mapping checks before gate opening, without exposing future narrative pages or later-volume tables of contents to analytical contexts. Independent foundation review verified all sixteen initiation duties across the existing method, architecture, source register and paired ledgers; no structural rebuild or extra ledger was needed.
 
