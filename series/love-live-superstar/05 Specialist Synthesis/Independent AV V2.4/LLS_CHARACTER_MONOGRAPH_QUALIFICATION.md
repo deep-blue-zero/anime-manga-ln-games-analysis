@@ -4,8 +4,8 @@ series: LLS
 artifact_id: LLS-A-I-Q
 artifact_type: character_monograph_qualification
 generation: V2.5
-version: '1.4'
-date: '2026-12-20'
+version: '1.5'
+date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
 source_continuity: Japanese television
@@ -23,7 +23,7 @@ do_not_use_as_literary_evidence: true
 
 > **I · Independent AV records** Research candidate · No current authority. Japanese television S1E01–S3E12 only, full spoilers. [Corpus map](../../01%20Source%20Lock%20and%20Inventory/LLS_CURRENT_STATE_AND_CORPUS_MAP.md) · [Evidence basis](../../07%20Audits%20and%20Manifests/LLS_PHASE_A_PRODUCTION.md)
 
-**Candidate decisions after review** 12 of 23 portraits accepted here. 11 still require acceptance. The assignment below retains the earlier decisions at dispatch. This table gives the later outcome for each reviewed person at the same television boundary. It confers no authority on the candidate set.
+**Candidate decisions after review** 16 of 23 portraits accepted here. 7 still require acceptance. The assignment below retains the earlier decisions at dispatch. This table gives the later outcome for each reviewed person at the same television boundary. It confers no authority on the candidate set.
 
 | Subject | Portrait | Outcome here | Checks |
 |---|---|---|---|
@@ -38,6 +38,10 @@ do_not_use_as_literary_evidence: true
 | LLS-CHAR-NATSUMI | [Onitsuka Natsumi](monographs/LLS_NATSUMI_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-natsumi) |
 | LLS-CHAR-WIEN | [Wien Margarete](monographs/LLS_WIEN_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-wien) |
 | LLS-CHAR-TOMARI | [Onitsuka Tomari](monographs/LLS_TOMARI_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-tomari) |
+| LLS-CHAR-HEADMISTRESS | [Yuigaoka’s chair](monographs/LLS_HEADMISTRESS_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-headmistress) |
+| LLS-CHAR-HANA | [Hazuki Hana](monographs/LLS_HANA_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-hana) |
+| LLS-CHAR-REN-FATHER | [Ren’s father](monographs/LLS_REN-FATHER_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-ren-father) |
+| LLS-CHAR-SAYA | [Saya](monographs/LLS_SAYA_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-saya) |
 | LLS-CHAR-MENGMENG | [Tang Mengmeng](monographs/LLS_MENGMENG_CHARACTER_MONOGRAPH.md) | `COMPLETE_AT_BOUNDARY` | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-mengmeng) |
 
 When three classmates take on the student council’s work, Yae cannot get the figures to balance. Kokono has her arms full of files and can hardly believe Ren has been doing all this work all along. Nanami had already raised a different concern. As Kanon reports it, another Liella! concert would steal attention from the other clubs (S2E08 L131–133,156, cues 0134–0154, 0318–0320). “Supportive classmates” misses what each notices. Their differences survive outside that room. That is what makes a portrait of each possible.

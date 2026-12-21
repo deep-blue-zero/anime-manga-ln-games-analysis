@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-I-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.4'
+version: '1.5'
 date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -399,3 +399,86 @@ Competition asks who can act on a judgment, music follows the distribution of so
 | S09 | 96,611 · `237013a5c93a6c2c027eab29e64b6224fc94da4fab031a242a2ad106e17e49c5` | 97,932 · `c58993717d697955495d10446aec4390837f28aa4d8c743bc093d5c8750c9872` |
 | S10 | 125,162 · `261a7d76d8ba4c01e9fd4f7530074c901161e65e4ab9e80201fdba4b01622dc2` | 126,907 · `582750ce304ed3679aca9b9b3234ea86e2bd8d7a6058f81ed68dced7b8ded292` |
 | S11 | 171,452 · `a0d8932b7c216ce9a25b0e7419d8ac2d4a2916d39b01ea7fc7bd2291f17db70d` | 172,855 · `38d7bfec25894f7969df92cd64b9f88b3f403e7177a8fd9d8d8d6ac5ecc1446e` |
+
+## The chair, Hazuki Hana, Ren’s father and Saya
+
+Four individuals with very different kinds of testimony about one household. A single producer worked through the four in this order. A fresh reader answered all nine from each portrait alone before proceeding, with earlier encounters retained in context. A separate evidence critic read all four and tested the accounts of the people and their relationships against the frozen Japanese inspections, including the corrected observations and alternatives. Author and source reader both verified the forty hashes. These were text assignments. The integrator, familiar with both histories, used this reading’s own evidence to settle these cases. No additional inspection at source.
+
+### M-HEADMISTRESS
+
+**Self-containment · Pass.** Nine answers including a careful limit on private tastes. Made explicit which account reads her as a comrade of the performers. Neither supporting them onstage nor keeping the records makes her one of the three singers.
+
+1. Access to music has to coexist with pride in the school’s standards. Keeping faith with Hana can put pressure on Hana’s daughter.
+2. Sets a daunting test, recognizes an interest group after the lesser award, permits a transfer and rules on a campaign breach on the spot.
+3. Notices hesitation at the elementary school invitation. Knows about an excessive burden in the council. The audience has other evidence about Kanon’s fear and Ren’s sleep.
+4. Low question and polite interruption, drawn-out complaint, formal certification and quiet congratulations. The change of voice is real. Privileging one as uniquely candid remains a reading.
+5. She can invoke Hana in aid of students wanting space. Chisato gets a hearing after Kanon’s refusal. Nanami’s proposal is the students’ work.
+6. A verdict while eating, a robe for a ceremony and a great deal of practice reading forms. No favorite meal or leisure activity established.
+7. A friendship revealed late, greater freedom to choose a uniform, two clubs approved. Naming Hana at graduation recognizes a daughter’s accomplishment.
+8. The reader’s singer who hesitates about a solo could get a further question. Ability to see through a bright reassurance or secure more time from a host is a different matter. Similarly the exercise about Kinako earns a hearing more readily than an exception.
+9. No private history of grief or romance, confirmed musical training, guardian’s seal attribution, academy negotiation or known permission to pass on an address.
+
+**Fidelity · Pass after three repairs.** Put the question from Kanon and Ren between the complaint and the high call to prepare. Verified the order at S1E08 L171,282,525. The posted rule, morning offer, verdict and negative tally give real support to the penalty reading. No arithmetic required of the headmistress (S1E07 L138,160–161,232,393, S1 L86). Restored the second approach by Chisato, Keke, Sumire and Ren before their excuses to Kanon. The music bridges their conversation and the visit. The earlier hesitation and later thanks leave the extent of the adult’s prior understanding unresolved (S1E11 L97,182,184,422–424).
+
+§15.6 checks covered first petition and final hearing, both candidates, roof, friendship, photographs, seal, keys and boxes, declaration, workload, father’s offer, Kinako and the diploma. Named Nanami, Yae and Kokono together at the first petition. The search at home gives the deliberate trail hypothesis a better case. Preserved the evidence of continuing work including Yae at the sums and dated Ren’s intention to spring (S1E02 L134,408, S1E08 L152,414,419–420,532, S2E08 L153,156, S3E10 L130,328, S3E12 L140,290,382). Kept the hearings with Kanon, Chisato, the two representatives, Wien and the three petitioners distinct. No reconstruction of the private conversation or formal settlement.
+
+### M-HANA
+
+**Self-containment · Pass after clarification.** The reader could recover nine bounded answers and reasonably asked about identification of a costume. Traced the five-petaled ribbon from diary photograph to Keke’s handover. Gave separate grounds for recognizing the design at the festival. No reliance on identity of the garment.
+
+1. The attempt failed, yet the pleasure of doing something together had a local consequence. Hana wanted to make a school here.
+2. A recurring idea in recollection. She can be emphatic about her own task and reportedly ask a friend to exercise restraint about Ren’s.
+3. The movement from a collective verdict to a personal undertaking leaves the others’ opinions and the practicalities of founding a school open.
+4. Tender address to Ren, family self-reference, writing read out by Kanon, a remembered wish whose wording differs between caption and reported voice. No second speaker assumed in the pupils’ hearing.
+5. Friends give the project its point. Ren’s father opposed it. Saya’s wages give Ren occasion to invoke her mother’s judgment.
+6. A puppy, an album, memories of a livelier home. Too little to infer a regular ritual or customary tone with adults.
+7. A student becomes a founder. We learn later what she said to the child. The change at the festival is Ren’s.
+8. Asked by her daughter about the six pupils in uniform at the sides of the three in costume, Hana might include them in the happy memory. The reader declined to assign them tasks. A personal affirmation in the paper’s case of effort apparently wasted also has more support than a prescription.
+9. Private grief, terms of the parents’ disagreement, cause of death, daily management, technique and placement of the keys stay outside the claim.
+
+**Fidelity · Pass with additions.** The source reader found no required reversal. Extended the opening to the puppy, kept the discovery and handover distinct and used the corrected costume description (S1E07 L123–125, S1E08 L92,161,167–168,199,524). Added two uses of memory, the headmistress arguing for roof access and Saya’s pride on returning (S1E04 L223–224,365, S1E12 L163). Neither gives us Hana’s own answer.
+
+§15.6 checks ran from Chisato’s hearsay through the old school photographs, family, diary, the staircase account, school pledge, assembly, new singers, Chibi and the dialogue with the child, Aria’s question, Kinako, friend and diploma. Earlier testimony establishes the death which a later inspection in isolation was unwilling to infer. Preserve the unnamed performers, the difference between affection and delegated restraint, and the cost of the missing records alongside the case for a planned search.
+
+### M-REN-FATHER
+
+**Self-containment · Pass after clarification.** Recovered all nine within the strict limits of testimony. Added the change of custody that the reader missed in the case of the game room. A locked room might complicate an impulse to play. A phone makes another option available.
+
+1. A place abroad for Ren, possible support for Yuigaoka, pleasure and an apologetic purpose in the deliveries. What hardship he has in mind is unresolved.
+2. Offering to live together would have changed the distance itself. Ren refuses and later receives practical offers or gifts.
+3. Neither his knowledge of enrollment nor his route to learning about the games is given.
+4. His daughter supplies the terms of relation, the headmistress reports an intention. We cannot even call him taciturn.
+5. Disagreement with Hana and an overseas job both figure in Ren’s account. Ren can decide where to stay. None of these reports shows him deciding how she should regulate play.
+6. He figures in a fond memory of a noisy house. No disclosed ordinary day at home or favorite game.
+7. Helping sustain an existing school is compatible with having opposed its foundation. Graduation gives a new plan of Ren’s.
+8. A request for a small equipment contribution might bring a practical offer if he had the means. Neither that reader’s case nor the controller case predicts the amount paid or willingness to talk.
+9. No personal name, seal attribution, marriage settlement, inference of wealth, wage payment or guarantee of reconciliation.
+
+**Fidelity · Pass after repair.** The source check caught an overgeneralization about who could be listening. Four pupils overhear お父様. Saya is still there at the explanation with 父. The respectful form returns with the letter and in the account involving Mei. Take the difference as a possible indication of stance (S1E07 L201,315, S1E08 L113–114,309, S1E12 L133,303, S2E07 L283).
+
+§15.6 checks included Hana, Ren as child and pupil, the four visitors and imagined critics, Saya, Chibi, Mei and Keke’s part, news at the office, hypothetical call and graduation. Distinguished the time of the first-year reports from the time he made the offers. Named all four friends and clarified the three exclamations and the key (S2E07 L144–145,157–159,168,177,256,272). The lack of a personal name and of a graduation identification survives.
+
+### M-SAYA
+
+**Self-containment · Pass with clarification.** All nine answers available. The first protest marks the point at which the pupils can hear. Specified the limit on what we know about Saya’s earlier access and removed a prediction of immediate recognition.
+
+1. Concern for Ren’s company and pride in a job done well. The possible cost of losing employment matters too.
+2. Attentive welcome, sharp protest over dismissal, a later offer of service Ren can refuse.
+3. She can name what Ren stands to lose. Ordinary custody and concern about excess both fit the offer over the key.
+4. Humble service verbs, titles even in distress, a more personal address after resumption. Intercom sound gives a poor guide to her natural voice.
+5. Ren can refuse unpaid service, invoke her mother and keep her own key. Mei returns it. The visitors receive professional hospitality.
+6. Service across several visits, watching for news, attending the final. The equipment and the dessert tell little of her own tastes.
+7. Resumed employment, shared play for Ren, music audible through the door. Ren’s larger circle is easier to see than a change of temperament in Saya.
+8. The reader’s unexpected schoolmate might get a welcome and an offer to fetch Ren. A privacy instruction would test another capacity. In the controllers case helping is easier to predict than changing course once entrusted with them.
+9. Preserve the gaps about wages, childhood, guardianship, private life, emergency authority and length of service.
+
+**Fidelity · Pass with refinements.** Confirmed the interruption, envelope and first explanation (S1E07 L198–200,240). Named Mei on the opening page. Located the console in the report and lowered confidence for a reversal after an undertaking (S2E07 L142,144,177,272,451). The stadium evidence remains the episode’s frame 000940 with the season’s identification. The other frames in that composite season row cannot take its place (S3E11 L184–185, S3 L357).
+
+§15.6 checks covered the opening and return to piano, household, intercom, visitors, parents, tea, Chibi, the chair’s news, Keke and Mei, gate and later visitor, mother in the stands and proposed exceptional intervention. Kept the calls for help apart from Saya’s knowledge, the ranking apart from the song and the heard piano distinct from the band. No inferred private talk with either parent or certain graduation guest.
+
+| Paper | Delivered for reading · SHA-256 | At fidelity check · SHA-256 | After integration · SHA-256 |
+|---|---|---|---|
+| M-HEADMISTRESS | `65fc8edac9763151ddf11457ceeddb24a225a3b9d88b83f33885b814b309cbcf` | Same | `050862f80fbdb9e9bca0bc1f9df9dadd91670b7733ef76d6bcfddbaea1e9d08e` |
+| M-HANA | `a7fdc38542c6010efc5691e039128d31f25e6e40316db0a58578eb26d8cd5125` | Same | `d304b24d23b3ce01f3050a4eee0956dfc22442e5ce6948f8459414f344bab969` |
+| M-REN-FATHER | `09e6ae4471895808271fcefb44cfc360bb4b1c4d4f1aed1f8086af17c5d21fe9` | Same | `c791493ca8cb35ac0ad8bfe7895ebe9177794d03e6635c9e04939bf974749522` |
+| M-SAYA | `7f5a7670cb294c877d8fe9d5178cd47015a96c8711ad703f1dd6cc816a5997e7` | Same | `6fe1a5d2e2b6b14fa4a193f9ec8bc242d9cf4dd74a4680aca31cd0c4555b19a0` |
