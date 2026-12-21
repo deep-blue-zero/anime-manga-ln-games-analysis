@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 1
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 chronology, public-narrative, formal, personhood, institution, and claim authorities; canonical Phase-3 Specialists 06-16; motion audits and targeted audiovisual evidence where sequence or continuity matters, including E11–12 WEB QR1–11
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 chronology, public-narrative, formal, personhood, institution, and claim authorities; canonical Phase-3 Specialists 06-16; motion audits and targeted audiovisual evidence where sequence or continuity matters, including E11–12 WEB QR1–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-C01
@@ -85,6 +85,7 @@ governing_artifacts:
 - CHINESE_LANGUAGE_VOICE_AND_NAMING_LEDGER.md
 - TBHX_NAME_LOCALIZATION_CROSSWALK.md
 - TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md
 - TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md
 supporting_specialists:
@@ -104,7 +105,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-21
-revision: AV-2026-12-21D
+revision: AV-2026-12-21E
 ---
 
 # Narrative Architecture, Chronology, Perspective, and Recontextualization
@@ -317,11 +318,11 @@ Chronology and perspective therefore converge: the long historical account expla
 
 Luo Li's introduction makes evidentiary sequence explicit.
 
-Her appearance is repeatedly read before her engineering, strength, or intent. The almost-haircut dramatizes the demand that she erase something she likes in order to become legible as competent. Her self-designed hero persona changes the order of public reading: action and technical capability can arrive before facial stereotype.
+It is quite possible for the evidence to come first and still lose. At the gym four spectators have had time to see her exercise. Only after the hair comes down do we get the question of whether she could do it and the insert of the falling number. The film makes the same demand of us a little later. Which of two declarations did her mother keep? It sounds like the one made at her request (E13 W42–70, W194–241, [RL1–2](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)). We have just seen a child declare an ambition and a mother discover a way to replay it as often as she likes.
 
-E14 then tests the counter-image in practice. The suit does not simply reveal a hidden authentic self. It is a designed interface that allows Luo Li to contest the evidentiary order imposed upon her.
+There are productive returns too. At the mirror Luo Li claims both strength and beauty. At the bench the second version is a thank you to Nuonuo. In the warehouse, a challenge to one man in a bar comes back as a challenge to everyone prejudiced against them. The challenge in storage actually plays again in E14 (W197). Its echoes are harder to place. Listen as Nuonuo goes through a door alone and then makes the argument for her friend's heroism. To whom do those words now belong? (RL3, 7, 9, 11, 14, 25.)
 
-The arc also introduces Project Zero, DJ Shindig, Glimmer Lab, and extraterrestrial material. A personal question of gendered legibility becomes connected to research institutions and the broader Trust/Fear system.
+Compare the fate of a piece of scrap. By E14 W1291 a scientist can tell a small group of officials about an alien ship. The sequence that permits us to connect the two also lets us notice how much has dropped out on the way. Where is the work of either girl in the account of the discovery? Where in the exchange over the glove did we see proof of its full reach? The audience of the second report has institutional standing to approve a survey and strikingly little opportunity to see the evidence we have seen (RL7, 24–27).
 
 The narrative lesson is formal as well as thematic:
 

@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-targeted_revision: AV-2026-12-21D
+targeted_revision: AV-2026-12-21E
 ---
 
 # Trust, Fear, and Power Mechanics Ledger
@@ -1334,6 +1334,14 @@ For TF-054–067 apply [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targete
 - **062–065.** Bowa specifies range and asserts the inevitability of a loophole. A returning edge threatens Queen even under apparent restraint. Opening a shield and calling for a lock do not guarantee that Bowa stops. Preserve `规则既能约束他人` / `当然也能强化自己`. The first call `流星` is followed by a counterattack. A shaft extends before the display of `速攻`. Hearing the latter over cries cannot give the precise onset of a rule. No demonstrated price in blood (QR9–10).
 - **066–067.** Compare the opening accusations and the emphatic label linking the researcher's case to Fear (E12 W606.875, QR8). Resist attributing Bowa's strength or the fate of either opponent to the color of an effect.
 
+### AV-2026-12-21E · How to move a hand
+
+For current use of TF-E13 and TF-E14 apply [RL1–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md). W counts Mandarin WEB seconds.
+
+- **TF-E13-01–04 and TF-041.** For Luo in E08, probably 18 at W1081.375–.792 and W1083.625. E10 W577–578.667 gives a descending sequence of shapes. No total for Qīng. E13 W63.375–65.375 is probably 14, 13, a weak 12, brief 11, 10, then 9. W65.500 is early for the change of contour. Grip fails around W69.958. No conversion rule. Keep fatigue possible (RL1). A forced bow can still be used to make an offer. Luo Li's first suit predates the work with Nuonuo. No direct view of the installation of a particular piece of scrap (RL3–7).
+- **TF-E14-01–03.** Keep the first report at W465.208 as `恐惧`. Japanese 87 adds particles. A captive laughs against a spoken refusal. The DJ's demand for a raised hand receives a slap. Self-application in his explanation, mechanical effects and a blow that does move Luo Li are consistent with two uses of his ability. His estimate of remaining Trust is qualitative. Separate the glove control, the two displays, the existing bat and inconclusive counts and readings (RL14–15, 20–23).
+- **04–09.** Use RL24–27. Repeated sound under the verdict, then much more exposed. The supervisor calls out a leak. At W1172 the leak is named. Strong identification of the drops by context. Contrast branches reaching Shindig with a bead over an open glove. Pickup, bare contact and immunity unestablished. Local suppression fits. Credit alien provenance, complete suppression and extension even to Trust to Luo Tong. An official asks about disabling powers. Preserve medicine as a prospect and approval for a survey only. The plea about torment and the marks are grounds for concern, no complete mechanism.
+
 ## P2-TF master rule table
 
 | ID | Stabilized rule | Authority | Important limits / exceptions |
@@ -1356,7 +1364,7 @@ For TF-054–067 apply [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targete
 | P2-TF-16 | **Trust can reverse into Fear under catastrophic public moral reinterpretation.** | Zero history | E24 demonstrates rapid reversal at historical scale; it does not establish a universal numeric conversion equation or conservation law. |
 | P2-TF-17 | **Extremely concentrated Trust can produce godlike/apotheotic capability.** | E21 doctrine + Zero history | Exact threshold and whether all bearers could become godlike under identical Trust remain open. |
 | P2-TF-18 | **Trust and Fear coexist as cross-person causal forces that move consequences among people's lives/worlds.** | E24 X explanation + domino montage | This is explicit in-world explanation. It does not make every montage adjacency a literal one-step causal edge. |
-| P2-TF-19 | **The Trust/Fear system is not cosmologically total. Extraterrestrial material can suppress or ignore its local laws.** | E14–E18 | Exact material mechanism, range, and relation to Big Johnny's biology remain open. |
+| P2-TF-19 | **The possibility of material protection puts a real limit on confident generalization about Trust and Fear.** | E14 W896–990, W1126–1132 and W1248–1319 (RL20–26), compare E15–18 | Strong fit to the proposed material explanation. Preserve the breadth of Luo Tong's claim as his. Range, mechanism and relevance to Big Johnny open. |
 | P2-TF-20 | **Non-human personhood does not exclude Trust responsiveness.** | A-Hu | A-Hu proves at least one non-human bearer can receive mechanically effective social belief. Do not generalize all animals or extraterrestrial beings. |
 | P2-TF-21 | **Media/institutional systems are part of the mechanics environment because they allocate attention, expectation, reputation, and fear.** | FOMO, agencies, rankings, Tree Man/Nice, Association | Media does not “create power from nothing”; it changes the social conditions under which Trust/Fear accumulate. |
 | P2-TF-22 | **Visibility can constrain covert violence through anticipated public judgment.** | FOCUS/FOMO interventions, E23–E24 | This is a social-operational constraint, not a supernatural shield. |
@@ -1381,7 +1389,7 @@ The following cases prevent an overly simple “more Trust = more power = better
 | Luo Li | Equipment/material efficacy complicates any assumption that all hero effectiveness is directly generated by Trust. |
 | Ghostblade | Trust can harden an absence/trait into a restrictive public image rather than simply grant a new positive capability. |
 | A-Sheng | Social memory can sustain capability while the bearer says external Trust is functionally useless without self-belief/receptivity. |
-| Big Johnny / alien material | Local Trust/Fear physics has extraterrestrial exceptions. |
+| Big Johnny / alien material | Compare the reported properties of recovered material to later biological questions. Shared origin and identical properties are unproved. |
 | Smile | Fear can occupy the very identity sign that previously sustained heroic function. |
 | Liang | Fear itself can be received and returned as harm. |
 | A-Hu | One relational believer can be narratively/mechanically decisive; mass scale is not the only relevant dimension. |
