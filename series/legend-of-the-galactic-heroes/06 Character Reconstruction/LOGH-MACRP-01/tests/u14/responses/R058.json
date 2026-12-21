@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Yang",
+      "answer": "Yang’s name could rally people without persuasion from him. Julian already puts personal loyalty to Yang first. Yang resists political leadership and habitually deflects praise with jokes that can actually magnify his legend. I’d expect him to tolerate a familiar shorthand more readily than campaign for it. I can’t establish who proposed or settled the name, what was formally chosen, or what members used in practice. To credit Yang with deliberate persuasion I’d need some sign he steered the choice or urged that usage.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind response. Automatic general and workspace instructions were visible. Only the assigned packet informed this synthetic, noncanonical answer.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_MODEL_YANG.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched for Yang, name variants, fleet, naming and period markers, then closely read the entire supplied analysis, including the account of leadership, personal loyalties and humor.",
+    "recall": "Recognized the title and character. No independent recollection of the naming episode or other unprovided event informed the answer. No unprovided episode came to mind.",
+    "runtime": "Codex described as based on GPT-6. Exact runtime model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

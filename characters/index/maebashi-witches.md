@@ -12,25 +12,29 @@ Reviewed analysis subjects in the `maebashi-witches` namespace of the [Character
 
 - Entity ID: `maebashi-witches:azu`
 - Entity aliases:
-  - _None._
+  - 新里アズ (ja, ORIGINAL_SCRIPT)
+  - Niisato Azu (ja-latn, TRANSLITERATION)
 
 #### Subject: Maebashi Witches anime
 
 - Analysis subject ID: `maebashi-witches:azu@anime`
 - Series: `maebashi-witches`
 - Continuity: `maebashi-witches-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `maebashi-anime-series`: ANIME EPISODE: Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage.; continuity `maebashi-witches-anime`
   - `maebashi-v2-ledgers-e01-e12`: ANIME EPISODE 1–12 (inclusive); continuity `maebashi-witches-anime`
+  - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on the subject's scenes in E01–E12. This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
 - Reviewed current evidence:
   - [`azu-fran-comparison` — Azu × fran — IDOLY PRIDE](../../series/maebashi-witches/V1%20Analysis/05%20Comparative%20Analysis/MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md)
   - [`azu-v2-behavior-decision-ledger` — Niisato Azu E01-E12 behavioral events and conditional patterns MAEBASHI-V2-PAT-0004–0006 in the V2 behavior and decision ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md)
+  - [`azu-v2-character-monograph` — Niisato Azu — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_AZU_TV_E01-E12_CHARACTER_MONOGRAPH.md)
   - [`azu-v2-character-state-ledger` — Niisato Azu (MAEBASHI-V2-SUBJ-0002) subject-register entry and E01-E12 state-transition records in the V2 character state ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md)
   - [`azu-v2-directed-relationship-matrix` — Niisato Azu directed relationship records MAEBASHI-V2-REL-0001, 0006, 0007, 0009, 0013, 0016, 0020 and 0032 in the V2 directed relationship matrix](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md)
+  - [`azu-v2-reconstruction-model` — Niisato Azu — v0.2 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_AZU_RECONSTRUCTION_MODEL.md)
   - [`azu-v2-voice-register-ledger` — Niisato Azu E01-E12 utterance records and communication pattern MAEBASHI-V2-SPCH-0002 in the V2 Japanese voice and register ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md)
 
 <a id="choco"></a>
@@ -39,27 +43,80 @@ Reviewed analysis subjects in the `maebashi-witches` namespace of the [Character
 
 - Entity ID: `maebashi-witches:choco`
 - Entity aliases:
-  - _None._
+  - 三俣チョコ (ja, ORIGINAL_SCRIPT)
+  - 知代子 (ja, ORIGINAL_SCRIPT) — Her given name, used by her family.
+  - Choko (ja-latn, SPELLING) — Spelling used throughout the V2 analysis.
+  - Chiyoko (ja-latn, TRANSLITERATION) — Reading of 知代子.
+  - Mitsumata Choko (ja-latn, TRANSLITERATION)
 
 #### Subject: Maebashi Witches anime
 
 - Analysis subject ID: `maebashi-witches:choco@anime`
 - Series: `maebashi-witches`
 - Continuity: `maebashi-witches-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `maebashi-anime-series`: ANIME EPISODE: Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage.; continuity `maebashi-witches-anime`
   - `maebashi-v2-ledgers-e01-e12`: ANIME EPISODE 1–12 (inclusive); continuity `maebashi-witches-anime`
+  - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on the subject's scenes in E01–E12. This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
 - Reviewed current evidence:
   - [`choco-cyan-comparison` — Choco × Lucky Cyan — To Be Hero X](../../series/maebashi-witches/V1%20Analysis/05%20Comparative%20Analysis/MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md)
   - [`choco-kotone-comparison` — Comparative analysis](../../series/maebashi-witches/V1%20Analysis/05%20Comparative%20Analysis/MAEBASHI_CHOCO_KOTONE_COMPARATIVE_ANALYSIS.md)
   - [`choco-v2-behavior-decision-ledger` — Mitsumata Choko E01-E12 behavioral events and conditional patterns MAEBASHI-V2-PAT-0010–0012 in the V2 behavior and decision ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md)
+  - [`choco-v2-character-monograph` — Mitsumata Choko — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_CHOKO_TV_E01-E12_CHARACTER_MONOGRAPH.md)
   - [`choco-v2-character-state-ledger` — Mitsumata Choko (MAEBASHI-V2-SUBJ-0004) subject-register entry and E01-E12 state-transition records in the V2 character state ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md)
   - [`choco-v2-directed-relationship-matrix` — Mitsumata Choko directed relationship records MAEBASHI-V2-REL-0004, 0007, 0011a, 0011b, 0024 and 0029–0031 in the V2 directed relationship matrix](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md)
+  - [`choco-v2-reconstruction-model` — Mitsumata Choko — v0.2 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_CHOKO_RECONSTRUCTION_MODEL.md)
   - [`choco-v2-voice-register-ledger` — Mitsumata Choko E01-E12 utterance records and communication pattern MAEBASHI-V2-SPCH-0004 in the V2 Japanese voice and register ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md)
+
+<a id="choco-grandmother"></a>
+
+### Choko's grandmother
+
+- Entity ID: `maebashi-witches:choco-grandmother`
+- Entity aliases:
+  - チョコの祖母 (ja, ORIGINAL_SCRIPT) — Role label; she has no personal name in the admitted material.
+
+#### Subject: Maebashi Witches anime
+
+- Analysis subject ID: `maebashi-witches:choco-grandmother@anime`
+- Series: `maebashi-witches`
+- Continuity: `maebashi-witches-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on E07–E08. This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
+- Reviewed current evidence:
+  - [`choco-grandmother-v2-character-monograph` — Choko's grandmother — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_CHOKO_GRANDMOTHER_TV_E01-E12_CHARACTER_MONOGRAPH.md)
+  - [`choco-grandmother-v2-reconstruction-model` — Choko's grandmother — v0.3 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_CHOKO_GRANDMOTHER_RECONSTRUCTION_MODEL.md)
+
+<a id="choco-mother"></a>
+
+### Choko's mother
+
+- Entity ID: `maebashi-witches:choco-mother`
+- Entity aliases:
+  - チョコの母 (ja, ORIGINAL_SCRIPT) — Role label; she has no personal name in the admitted material.
+
+#### Subject: Maebashi Witches anime
+
+- Analysis subject ID: `maebashi-witches:choco-mother@anime`
+- Series: `maebashi-witches`
+- Continuity: `maebashi-witches-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on E07–E08 and the E11 recollection. This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
+- Reviewed current evidence:
+  - [`choco-mother-v2-character-monograph` — Choko's mother — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_CHOKO_MOTHER_TV_E01-E12_CHARACTER_MONOGRAPH.md)
+  - [`choco-mother-v2-reconstruction-model` — Choko's mother — v0.3 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_CHOKO_MOTHER_RECONSTRUCTION_MODEL.md)
 
 <a id="eiko"></a>
 
@@ -67,26 +124,53 @@ Reviewed analysis subjects in the `maebashi-witches` namespace of the [Character
 
 - Entity ID: `maebashi-witches:eiko`
 - Entity aliases:
-  - _None._
+  - 膳 栄子 (ja, ORIGINAL_SCRIPT)
+  - Zen Eiko (ja-latn, TRANSLITERATION)
 
 #### Subject: Maebashi Witches anime
 
 - Analysis subject ID: `maebashi-witches:eiko@anime`
 - Series: `maebashi-witches`
 - Continuity: `maebashi-witches-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `maebashi-anime-series`: ANIME EPISODE: Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage.; continuity `maebashi-witches-anime`
   - `maebashi-v2-ledgers-eiko-episodes`: ANIME EPISODE MAEBASHI-E01, MAEBASHI-E08, MAEBASHI-E09, MAEBASHI-E10, MAEBASHI-E11, MAEBASHI-E12; continuity `maebashi-witches-anime`
+  - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on the subject's scenes in E01 and E08–E12. This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
 - Reviewed current evidence:
   - [`eiko-oikura-comparison` — Eiko × Oikura Sodachi — Monogatari](../../series/maebashi-witches/V1%20Analysis/05%20Comparative%20Analysis/MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md)
   - [`eiko-v2-behavior-decision-ledger` — Zen Eiko E01-E12 behavioral events and conditional patterns MAEBASHI-V2-PAT-0017–0018 in the V2 behavior and decision ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md)
+  - [`eiko-v2-character-monograph` — Zen Eiko — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_EIKO_TV_E01-E12_CHARACTER_MONOGRAPH.md)
   - [`eiko-v2-character-state-ledger` — Zen Eiko (MAEBASHI-V2-SUBJ-0007) subject-register entry and E01-E12 state-transition records in the V2 character state ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md)
   - [`eiko-v2-directed-relationship-matrix` — Zen Eiko directed relationship records MAEBASHI-V2-REL-0010, 0034 and 0035 in the V2 directed relationship matrix](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md)
+  - [`eiko-v2-reconstruction-model` — Zen Eiko — v0.3 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_EIKO_RECONSTRUCTION_MODEL.md)
   - [`eiko-v2-voice-register-ledger` — Zen Eiko E01-E12 utterance records and communication pattern MAEBASHI-V2-SPCH-0007 in the V2 Japanese voice and register ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md)
+
+<a id="eiko-mother"></a>
+
+### Eiko's mother
+
+- Entity ID: `maebashi-witches:eiko-mother`
+- Entity aliases:
+  - 栄子の母 (ja, ORIGINAL_SCRIPT) — Credit by relationship; she has no personal name.
+
+#### Subject: Maebashi Witches anime
+
+- Analysis subject ID: `maebashi-witches:eiko-mother@anime`
+- Series: `maebashi-witches`
+- Continuity: `maebashi-witches-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on E01 and E09 recollections and E10–E12. This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
+- Reviewed current evidence:
+  - [`eiko-mother-v2-character-monograph` — Eiko's mother — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_EIKO_MOTHER_TV_E01-E12_CHARACTER_MONOGRAPH.md)
+  - [`eiko-mother-v2-reconstruction-model` — Eiko's mother — v0.2 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_EIKO_MOTHER_RECONSTRUCTION_MODEL.md)
 
 <a id="keroppe"></a>
 
@@ -94,26 +178,52 @@ Reviewed analysis subjects in the `maebashi-witches` namespace of the [Character
 
 - Entity ID: `maebashi-witches:keroppe`
 - Entity aliases:
-  - _None._
+  - ケロッペ (ja, ORIGINAL_SCRIPT)
 
 #### Subject: Maebashi Witches anime
 
 - Analysis subject ID: `maebashi-witches:keroppe@anime`
 - Series: `maebashi-witches`
 - Continuity: `maebashi-witches-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `maebashi-anime-series`: ANIME EPISODE: Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage.; continuity `maebashi-witches-anime`
   - `maebashi-v2-ledgers-e01-e12`: ANIME EPISODE 1–12 (inclusive); continuity `maebashi-witches-anime`
+  - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on the subject's scenes in E01–E12. This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
 - Reviewed current evidence:
   - [`keroppe-naoki-comparison` — Keroppe × Naoki — SHINE POST](../../series/maebashi-witches/V1%20Analysis/05%20Comparative%20Analysis/MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md)
   - [`keroppe-v2-behavior-decision-ledger` — Keroppe E01-E12 behavioral events and conditional patterns MAEBASHI-V2-PAT-0015–0016 in the V2 behavior and decision ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md)
+  - [`keroppe-v2-character-monograph` — Keroppe — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_KEROPPE_TV_E01-E12_CHARACTER_MONOGRAPH.md)
   - [`keroppe-v2-character-state-ledger` — Keroppe (MAEBASHI-V2-SUBJ-0006) subject-register entry and E01-E12 state-transition records in the V2 character state ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md)
   - [`keroppe-v2-directed-relationship-matrix` — Keroppe directed relationship records MAEBASHI-V2-REL-0005, 0011b and 0014–0016 in the V2 directed relationship matrix](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md)
+  - [`keroppe-v2-reconstruction-model` — Keroppe — v0.4 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_KEROPPE_RECONSTRUCTION_MODEL.md)
   - [`keroppe-v2-voice-register-ledger` — Keroppe E01-E12 utterance records and communication pattern MAEBASHI-V2-SPCH-0006 in the V2 Japanese voice and register ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md)
+
+<a id="kyouka-mother"></a>
+
+### Kyoka's mother
+
+- Entity ID: `maebashi-witches:kyouka-mother`
+- Entity aliases:
+  - キョウカの母 (ja, ORIGINAL_SCRIPT) — Role label; she is never named and signs a note 母.
+
+#### Subject: Maebashi Witches anime
+
+- Analysis subject ID: `maebashi-witches:kyouka-mother@anime`
+- Series: `maebashi-witches`
+- Continuity: `maebashi-witches-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on E06–E08. This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
+- Reviewed current evidence:
+  - [`kyouka-mother-v2-character-monograph` — Kyoka's mother — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_KYOKA_MOTHER_TV_E01-E12_CHARACTER_MONOGRAPH.md)
+  - [`kyouka-mother-v2-reconstruction-model` — Kyoka's mother — v0.2 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_KYOKA_MOTHER_RECONSTRUCTION_MODEL.md)
 
 <a id="kyouka"></a>
 
@@ -121,25 +231,30 @@ Reviewed analysis subjects in the `maebashi-witches` namespace of the [Character
 
 - Entity ID: `maebashi-witches:kyouka`
 - Entity aliases:
-  - _None._
+  - 北原キョウカ (ja, ORIGINAL_SCRIPT)
+  - Kyoka (ja-latn, SPELLING) — Spelling used throughout the V2 analysis.
+  - Kitahara Kyoka (ja-latn, TRANSLITERATION)
 
 #### Subject: Maebashi Witches anime
 
 - Analysis subject ID: `maebashi-witches:kyouka@anime`
 - Series: `maebashi-witches`
 - Continuity: `maebashi-witches-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `maebashi-anime-series`: ANIME EPISODE: Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage.; continuity `maebashi-witches-anime`
   - `maebashi-v2-ledgers-e01-e12`: ANIME EPISODE 1–12 (inclusive); continuity `maebashi-witches-anime`
+  - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on the subject's scenes in E01–E12. This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
 - Reviewed current evidence:
   - [`kyouka-queen-comparison` — Kyouka × Queen — To Be Hero X](../../series/maebashi-witches/V1%20Analysis/05%20Comparative%20Analysis/MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md)
   - [`kyouka-v2-behavior-decision-ledger` — Kitahara Kyoka E01-E12 behavioral events and conditional patterns MAEBASHI-V2-PAT-0007–0009 in the V2 behavior and decision ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md)
+  - [`kyouka-v2-character-monograph` — Kitahara Kyoka — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_KYOKA_TV_E01-E12_CHARACTER_MONOGRAPH.md)
   - [`kyouka-v2-character-state-ledger` — Kitahara Kyoka (MAEBASHI-V2-SUBJ-0003) subject-register entry and E01-E12 state-transition records in the V2 character state ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md)
   - [`kyouka-v2-directed-relationship-matrix` — Kitahara Kyoka directed relationship records MAEBASHI-V2-REL-0002, 0006, 0008, 0014, 0024, 0025 and 0028 in the V2 directed relationship matrix](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md)
+  - [`kyouka-v2-reconstruction-model` — Kitahara Kyoka — v0.4 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_KYOKA_RECONSTRUCTION_MODEL.md)
   - [`kyouka-v2-voice-register-ledger` — Kitahara Kyoka E01-E12 utterance records and communication pattern MAEBASHI-V2-SPCH-0003 in the V2 Japanese voice and register ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md)
 
 <a id="mai"></a>
@@ -148,26 +263,149 @@ Reviewed analysis subjects in the `maebashi-witches` namespace of the [Character
 
 - Entity ID: `maebashi-witches:mai`
 - Entity aliases:
-  - _None._
+  - 上泉マイ (ja, ORIGINAL_SCRIPT)
+  - Kamiizumi Mai (ja-latn, TRANSLITERATION)
 
 #### Subject: Maebashi Witches anime
 
 - Analysis subject ID: `maebashi-witches:mai@anime`
 - Series: `maebashi-witches`
 - Continuity: `maebashi-witches-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `maebashi-anime-series`: ANIME EPISODE: Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage.; continuity `maebashi-witches-anime`
   - `maebashi-v2-ledgers-e01-e12`: ANIME EPISODE 1–12 (inclusive); continuity `maebashi-witches-anime`
+  - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on the subject's scenes in E01–E12. This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
 - Reviewed current evidence:
   - [`mai-misuzu-comparison` — Mai × Misuzu Hataya — Gakuen Idolmaster](../../series/maebashi-witches/V1%20Analysis/05%20Comparative%20Analysis/MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md)
   - [`mai-v2-behavior-decision-ledger` — Kamiizumi Mai E01-E12 behavioral events and conditional patterns MAEBASHI-V2-PAT-0013–0014 in the V2 behavior and decision ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md)
+  - [`mai-v2-character-monograph` — Kamiizumi Mai — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_MAI_TV_E01-E12_CHARACTER_MONOGRAPH.md)
   - [`mai-v2-character-state-ledger` — Kamiizumi Mai (MAEBASHI-V2-SUBJ-0005) subject-register entry and E01-E12 state-transition records in the V2 character state ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md)
   - [`mai-v2-directed-relationship-matrix` — Kamiizumi Mai directed relationship records MAEBASHI-V2-REL-0003, 0008, 0009, 0011a, 0015, 0019 and 0021 in the V2 directed relationship matrix](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md)
+  - [`mai-v2-reconstruction-model` — Kamiizumi Mai — v0.2 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_MAI_RECONSTRUCTION_MODEL.md)
   - [`mai-v2-voice-register-ledger` — Kamiizumi Mai E01-E12 utterance records and communication pattern MAEBASHI-V2-SPCH-0005 in the V2 Japanese voice and register ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md)
+
+<a id="rinko"></a>
+
+### Rinko
+
+- Entity ID: `maebashi-witches:rinko`
+- Entity aliases:
+  - 三葉凛子 (ja, ORIGINAL_SCRIPT)
+  - Mitsuba Rinko (ja-latn, TRANSLITERATION)
+
+#### Subject: Maebashi Witches anime
+
+- Analysis subject ID: `maebashi-witches:rinko@anime`
+- Series: `maebashi-witches`
+- Continuity: `maebashi-witches-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on E02–E03, with the E12 performance image distinguished. This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
+- Reviewed current evidence:
+  - [`rinko-v2-character-monograph` — Mitsuba Rinko — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_RINKO_TV_E01-E12_CHARACTER_MONOGRAPH.md)
+  - [`rinko-v2-reconstruction-model` — Mitsuba Rinko — v0.4 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_RINKO_RECONSTRUCTION_MODEL.md)
+
+<a id="tokyo-witch"></a>
+
+### Tokyo flower-shop proprietor
+
+- Entity ID: `maebashi-witches:tokyo-witch`
+- Entity aliases:
+  - 悟りの魔女 (ja, ORIGINAL_SCRIPT) — E11 role credit, not a personal name; the series gives her no other name.
+
+#### Subject: Maebashi Witches anime
+
+- Analysis subject ID: `maebashi-witches:tokyo-witch@anime`
+- Series: `maebashi-witches`
+- Continuity: `maebashi-witches-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on the E11 waking encounter and the E11–E12 recollections. This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
+- Reviewed current evidence:
+  - [`tokyo-witch-v2-character-monograph` — The Tokyo flower-shop proprietor — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_TOKYO_WITCH_TV_E01-E12_CHARACTER_MONOGRAPH.md)
+  - [`tokyo-witch-v2-reconstruction-model` — The Tokyo flower-shop proprietor — v0.2 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_TOKYO_WITCH_RECONSTRUCTION_MODEL.md)
+
+<a id="tsubaki"></a>
+
+### Tsubaki
+
+- Entity ID: `maebashi-witches:tsubaki`
+- Entity aliases:
+  - 山田 椿 (ja, ORIGINAL_SCRIPT) — Credited on the E07 cast card; the name is never spoken.
+  - Yamada Tsubaki (ja-latn, TRANSLITERATION)
+
+#### Subject: Maebashi Witches anime
+
+- Analysis subject ID: `maebashi-witches:tsubaki@anime`
+- Series: `maebashi-witches`
+- Continuity: `maebashi-witches-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on the E06 coda arrival and the E07 visit. This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
+- Reviewed current evidence:
+  - [`tsubaki-v2-character-monograph` — Yamada Tsubaki — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_TSUBAKI_TV_E01-E12_CHARACTER_MONOGRAPH.md)
+  - [`tsubaki-v2-reconstruction-model` — Yamada Tsubaki — v0.4 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_TSUBAKI_RECONSTRUCTION_MODEL.md)
+
+<a id="yayoi"></a>
+
+### Yayoi
+
+- Entity ID: `maebashi-witches:yayoi`
+- Entity aliases:
+  - 三俣弥生 (ja, ORIGINAL_SCRIPT)
+  - Mitsumata Yayoi (ja-latn, TRANSLITERATION)
+
+#### Subject: Maebashi Witches anime
+
+- Analysis subject ID: `maebashi-witches:yayoi@anime`
+- Series: `maebashi-witches`
+- Continuity: `maebashi-witches-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on E07–E08. This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
+- Reviewed current evidence:
+  - [`yayoi-v2-character-monograph` — Mitsumata Yayoi — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_YAYOI_TV_E01-E12_CHARACTER_MONOGRAPH.md)
+  - [`yayoi-v2-reconstruction-model` — Mitsumata Yayoi — v0.2 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_YAYOI_RECONSTRUCTION_MODEL.md)
+
+<a id="yua"></a>
+
+### Yua
+
+- Entity ID: `maebashi-witches:yua`
+- Entity aliases:
+  - 保坂優愛 (ja, ORIGINAL_SCRIPT)
+  - Hosaka Yua (ja-latn, TRANSLITERATION)
+
+#### Subject: Maebashi Witches anime
+
+- Analysis subject ID: `maebashi-witches:yua@anime`
+- Series: `maebashi-witches`
+- Continuity: `maebashi-witches-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on E04–E05, with E10–E12 reports and representations tested separately. This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
+- Reviewed current evidence:
+  - [`yua-v2-character-monograph` — Hosaka Yua — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_YUA_TV_E01-E12_CHARACTER_MONOGRAPH.md)
+  - [`yua-v2-reconstruction-model` — Hosaka Yua — v0.2 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_YUA_RECONSTRUCTION_MODEL.md)
 
 <a id="yuina"></a>
 
@@ -175,7 +413,8 @@ Reviewed analysis subjects in the `maebashi-witches` namespace of the [Character
 
 - Entity ID: `maebashi-witches:yuina`
 - Entity aliases:
-  - _None._
+  - 赤城ユイナ (ja, ORIGINAL_SCRIPT)
+  - Akagi Yuina (ja-latn, TRANSLITERATION)
 
 #### Subject: Maebashi Witches anime
 
@@ -189,10 +428,36 @@ Reviewed analysis subjects in the `maebashi-witches` namespace of the [Character
 - Analytical coverage:
   - `maebashi-anime-series`: ANIME EPISODE: Completed-series specialist analysis drawing on Maebashi Witches Episodes 1-12; this describes the source boundary and does not assert continuous per-episode coverage.; continuity `maebashi-witches-anime`
   - `maebashi-v2-ledgers-e01-e12`: ANIME EPISODE 1–12 (inclusive); continuity `maebashi-witches-anime`
+  - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on the subject's scenes in E01–E12. This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
 - Reviewed current evidence:
   - [`yuina-role-analysis` — Character-role analysis](../../series/maebashi-witches/V1%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_YUINA_CHARACTER_ROLE_ANALYSIS.md)
   - [`yuina-sakuta-comparison` — Yuina × Sakuta Azusagawa — Rascal Does Not Dream](../../series/maebashi-witches/V1%20Analysis/05%20Comparative%20Analysis/MAEBASHI_CROSS_SERIES_INTERACTION_REFERENCE.md)
   - [`yuina-v2-behavior-decision-ledger` — Akagi Yuina E01-E12 behavioral events and conditional patterns MAEBASHI-V2-PAT-0001–0003 in the V2 behavior and decision ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md)
+  - [`yuina-v2-character-monograph` — Akagi Yuina — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_YUINA_TV_E01-E12_CHARACTER_MONOGRAPH.md)
   - [`yuina-v2-character-state-ledger` — Akagi Yuina (MAEBASHI-V2-SUBJ-0001) subject-register entry and E01-E12 state-transition records in the V2 character state ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_CHARACTER_STATE_LEDGER.md)
   - [`yuina-v2-directed-relationship-matrix` — Akagi Yuina directed relationship records MAEBASHI-V2-REL-0001–0005 and REL-0033 in the V2 directed relationship matrix](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_DIRECTED_RELATIONSHIP_MATRIX.md)
+  - [`yuina-v2-reconstruction-model` — Akagi Yuina — v0.2 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_YUINA_RECONSTRUCTION_MODEL.md)
   - [`yuina-v2-voice-register-ledger` — Akagi Yuina E01-E12 utterance records and communication pattern MAEBASHI-V2-SPCH-0001 in the V2 Japanese voice and register ledger](../../series/maebashi-witches/V2%20Analysis/03%20Longitudinal%20Ledgers/MAEBASHI_JAPANESE_VOICE_AND_REGISTER_LEDGER.md)
+
+<a id="yuina-mother"></a>
+
+### Yuina's mother
+
+- Entity ID: `maebashi-witches:yuina-mother`
+- Entity aliases:
+  - ユイナの母 (ja, ORIGINAL_SCRIPT) — Role label; she is never named.
+
+#### Subject: Maebashi Witches anime
+
+- Analysis subject ID: `maebashi-witches:yuina-mother@anime`
+- Series: `maebashi-witches`
+- Continuity: `maebashi-witches-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `maebashi-v2-portrait-and-model`: ANIME EPISODE: Dedicated V2 portrait and companion model at the Japanese TV E01–E12 boundary, with spoilers through E12; the analysis concentrates on E01, E10 and E11 (the E12 dream is excluded as evidence about her). This states the source boundary, not continuous per-episode coverage.; continuity `maebashi-witches-anime`
+- Reviewed current evidence:
+  - [`yuina-mother-v2-character-monograph` — Yuina's mother — V2 Japanese TV E01–E12 character portrait, including the practical profile under Decisions in context](../../series/maebashi-witches/V2%20Analysis/04%20Character%20and%20Specialist%20Analysis/MAEBASHI_YUINA_MOTHER_TV_E01-E12_CHARACTER_MONOGRAPH.md)
+  - [`yuina-mother-v2-reconstruction-model` — Yuina's mother — v0.3 conditional reconstruction model (companion to the V2 portrait)](../../series/maebashi-witches/V2%20Analysis/05%20Reconstruction%20Models/MAEBASHI_YUINA_MOTHER_RECONSTRUCTION_MODEL.md)

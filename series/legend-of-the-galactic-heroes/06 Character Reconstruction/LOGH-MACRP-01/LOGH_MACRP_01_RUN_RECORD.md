@@ -16,7 +16,13 @@ This is operational provenance only. It is never character evidence, never a sec
 
 ## 1. Start here
 
-**Stage 4 is active.** The [U13 review](drafts/LOGH_MACRP_01_U13_DISPOSITION_RECORD.md) traces ten adverse comparisons across five subjects. Tranche 20 freezes the five revised drafts, nineteen unchanged drafts and the common baseline for one fresh test. The T18 tally of 42 of 52 is historical. U13 confers no acceptance. All drafts remain noncurrent. [Plan](packets/u14/U14_TEST_PLAN.md) · [Freeze](tests/u14/FREEZE.json) · [Historical checks](tests/LOGH_MACRP_01_U13_AUDIT.md).
+**Completed under the owner’s amended scope.** Tranche 22 accepts all 52 subjects as bounded character references, 21 full and 31 compact. Only the copies in the architecture v1.1 homes become current through this acceptance tranche. The run folder remains noncurrent provenance. No further testing, reconstruction or portrait production is scheduled.
+
+[Character directory and portrait decisions](../LOGH_MONOGRAPH_QUALIFICATION_RECORD.md) · [Claim revisions](../../03%20Evidence%20and%20Crosswalk/LOGH_CLAIM_REVISION_LEDGER.md) · [Comparisons](../LOGH_DISCRIMINATION_MATRIX.md) · [Relationships](../LOGH_DIRECTED_RELATIONSHIP_TABLE.md) · [Japanese speech](../LOGH_JAPANESE_REGISTER_MATRICES.md)
+
+**Test history through tranche 21.** The [U14 comparison](tests/u14/RESULTS.md) gave 11 of 24. Another 23 accepted decisions carried forward. The historical total is **34 accepted and 18 withheld**. Littenheim’s 0.5 is untested. These decisions have not been rescored. Section 12.2 records the separate publication decision. The [review dispositions](drafts/LOGH_MACRP_01_U13_DISPOSITION_RECORD.md) and [historical qualification crosswalk](drafts/LOGH_MACRP_01_MONOGRAPH_QUALIFICATION_RECORD.md) retain their original scope.
+
+**History through tranche 18.** The decisions above supersede these earlier counts.
 
 **Tranche 18** corrects how the tests were counted (`tests/LOGH_MACRP_01_T18_CORRECTION_RECORD.md`); it runs no new test and re-scores nothing. The owner decided that the no-ground-truth ratings count under criterion (d), and abstention items are compared one by one. Annerose, Yang, Mittermeyer, Attenborough and Poplin, listed as accepted until then, are not. In tranche 4, 57 of the 142 probes had been given to a respondent context that also held a probe of the same exclusion group. They are now reported apart, and the sealed-masked result is 28/28/1 on 57 probes, not 44/47/2 on 93. Tranche 18 also records that the architecture change hold H2 waited for has landed. The paragraphs below describe the earlier tranches as they stood; their counts of accepted subjects are superseded by this one.
 
@@ -27,13 +33,13 @@ Tranche 16 records U12, the last test of the four plot-critical subjects under t
 
 Stage 4 continues under the owner's decisions of 2026-12-06 (below): hold H1 is resolved, a fresh sealed probe set for the ten Section 10.4 subjects (U3) is sealed (Section 10), and the independent review of the 17 compacts no reviewer sampled (U4) has returned two records, committed in tranche 5 (Section 6). Tranche 6 records the U4 dispositions. Of the 45 recommended fixes, 44 are accepted in full and one in part, and eight further bounds are applied. They form draft 0.3 of the 17 compacts, and the derived drafts are regenerated (`drafts/LOGH_MACRP_01_U4_DISPOSITION_RECORD.md`). Tranche 7 records U3: the ten subjects' drafts were frozen at the tranche 6 head, the fresh set was released, and the blind test was run with two judges per probe (`tests/LOGH_MACRP_01_U3_RESULTS_RECORD.md`). Three of the ten subjects now meet the acceptance criteria (Section 12.2). Tranche 8 records U5, the targeted source review of the rules behind the regressions in the 22 subjects not accepted. Five independent reviews recommended 45 fixes: 37 are accepted, 6 accepted in part, 1 not applied and 1 needs no change. They form draft 0.4 of the 22 models, and the derived drafts are regenerated (`drafts/LOGH_MACRP_01_U5_DISPOSITION_RECORD.md`). The 0.4 fixes are checked against the source but untested, and no acceptance changes. Tranche 9 records the owner's decisions on H2 and U6, the seal of the U6 set in two halves (Section 10), the check of the errata that rested on one specialist (Section 13), and the draft architecture v1.1 that route A calls for. Tranche 10 records U6: the 22 subjects' 0.4 drafts were frozen at the tranche 9 head, both halves of the set were released, and the blind test was run with two judges per probe in each half. Eight subjects now meet the acceptance criteria and fourteen do not (Section 12.2). The qualification record is updated for the acceptance results (owner decision D5). Tranche 11 records the owner's authorization of U8 and U9, their plans and packets, and the seal of the U9 set in two halves, published before any draft changes (Section 10). Tranche 12 records U8: three independent reviews recommended 24 fixes, of which 22 are accepted and 2 accepted in part. They form draft 0.5 of twelve of the fourteen subjects (Annerose and Rubinsky have no fix and stay at 0.4); the derived drafts are regenerated, and four finding errata (FE-16 to FE-19) are recorded (`drafts/LOGH_MACRP_01_U8_DISPOSITION_RECORD.md`). The 0.5 fixes are checked against the source, and no acceptance changes in tranche 12. Tranche 13 records U9: the fourteen subjects' drafts were frozen at the tranche 12 head, both halves of the set were released, and the blind test was run with two judges per probe in each half. Nine subjects now meet the acceptance criteria; four regress, and Littenheim is untested (Section 12.2). The qualification record is updated for the result (owner decision D5). Tranche 14 records the owner's decision on U10 and approval of the v1.1 draft, the U11 and U12 plans and packets, and the seal of the U12 set in two halves, published before any draft changes (Section 10). Tranche 15 records U11: the five review records, the reviewer inputs and receipts, the dispositions, draft 0.6 of the four subjects' models, revision 0.6 of the relationship table, register matrices and discrimination matrix, and finding erratum FE-20 (`drafts/LOGH_MACRP_01_U11_DISPOSITION_RECORD.md`). Draft 0.6 was made only after tranche 14's audit had passed. Tranche 16 records U12: the four subjects' drafts were frozen at the tranche 15 head, both halves of the set were released, and the blind test was run with two judges per probe in each half. None of the four is accepted under the plan's reading, and the stop rule closes the run for them (Section 12.2). The qualification record is updated for the result (owner decision D5). Tranche 17 corrects records after an independent, read-only audit of tranches 14–16a, which the owner commissioned and which ran outside the repository: it confirmed the strict U12 decision and found errors in published statements and counts. Each correction was checked against the committed data or the source before it was made; no response, judgment, score, draft or acceptance changed (U12 results record, Section 9; U11 disposition record, Section 11; qualification record, Section 5, where 0.6 statements that say more than their cited lines show carry cautions, since the drafts are frozen). Every output stays `draft_noncurrent`. Tranche 18 corrects the test counts and the acceptance list (above; `tests/LOGH_MACRP_01_T18_CORRECTION_RECORD.md`).
 
-**Next authorized action.** Verify the tranche 20 publication and audit before opening the sealed files. Check their integrity and eligibility, then run U14 once. Report all comparisons, scope, exclusions, acceptance and qualifications. Stop there. Promotion under architecture v1.1 requires a separate owner decision.
+**Next authorized action.** None in this run. Integration and audit follow the normal repository process. A later project requires separate authorization.
 
-Under the U12 stop rule, no further review, revision or test of Reinhard, Kircheis, Hilda or Oberstein is proposed in this run. Littenheim's draft stays noncurrent and untested (owner decision U10).
+**Historical stop conditions.** U12 ended testing for Reinhard, Kircheis, Hilda and Oberstein. U10 held Littenheim’s compact as an untested draft. The publication decision below releases the holds on current copies and leaves the test stops intact.
 
-The CI agent or the owner handles integration. PR #815 covered tranches through 18. PR #921 continues the work.
+The CI agent or the owner handles integration. PRs #815, #921 and #928 merged. Tranche 22 follows the verified merge of #928.
 
-**Open blockers and holds:**
+**Historical holds through tranche 21.** The acceptance tranche closes the remaining publication hold. No active run blocker remains.
 
 | Hold | Why | Next owner |
 |---|---|---|
@@ -57,6 +63,8 @@ None of these holds blocks independent analytical work, which continues as noncu
 - **H2, review of v1.1** (the same day): replying to "The one real judgment is yours: read the v1.1 draft and decide whether you're happy with it.", the owner wrote "Approved". This approves the draft's content. The architecture change landed on 2026-12-11 (hold H2).
 - **No-ground-truth ratings** (2026-12-13, before tranche 18): the principal reported the review findings that were open on the pull request and recommended counting the dropped ratings, because choosing the lenient reading after seeing the results would be hard to defend. Asked whether to prepare tranche 18 on that basis, the owner answered "Yes, count them". The principal had estimated that 43 subjects would remain accepted; the full recomputation gives 42.
 - **U13 and U14** (2026-12-13). “Once PR 815 merges, I authorize one bounded review and fresh testing cycle for the 24 subjects as recommended.” The merge condition was satisfied at `a9b0e2898970247eff3a6f18a02f211b5ab6eb5c`. No additional subjects, retries or promotion.
+- **Owner decision on publication, 13 December 2026 (Eastern time, 14 December UTC).** After U14 the owner explicitly approved all 52 references on the stated terms. “Yes, publish all 52 on those terms”. The purpose is to model people across the cast, including how they behave outside their public roles and political commitments. Under protocol §3.3 the deliverable is now a source-bounded reference for each subject. For publication only, the historical zero-regression requirement and the requirement of a fresh test for every subject end here. This replaces the U10 hold on Littenheim and the stop on promoting the four U12 subjects. Preserve the 34 accepted and 18 withheld decisions and their limitations. Mark Littenheim untested. Correct demonstrated errors or exclude them from use, identify remaining disputes and leave uncertain answers open. No new test cycle. The novels, the frozen synthesis and the v1.1 claim-revision route retain their authority.
+- **Extent of the change.** No subject, source unit, state or workstream is dropped. No valid source objection is waived. The existing independent review and test record supplies the comparison, with its exposure limits. Apply the decision only to new copies in the homes specified by architecture v1.1 Part XII. Keep the historical drafts, judgments and evidence records unchanged. Section 12.2 separates the publication decision from the earlier verdicts. Monograph qualification is a separate decision.
 
 The downgrade above still governs the 25 released probes. The fresh set gives the ten subjects a separate, unseen-probe test of the version frozen at its release. Its results (tranche 7) are in `tests/LOGH_MACRP_01_U3_RESULTS_RECORD.md`. U5 read those probes and every other released probe, so none of them can test draft 0.4. U6 is the fresh set for that test. Its results (tranche 10) are in `tests/LOGH_MACRP_01_U6_RESULTS_RECORD.md`. U8 read every U6 probe, so U9 is the fresh set for draft 0.5. Its results (tranche 13) are in `tests/LOGH_MACRP_01_U9_RESULTS_RECORD.md`. U11 reads every U9 probe, so U12 is the fresh set for draft 0.6. Its results (tranche 16) are in `tests/LOGH_MACRP_01_U12_RESULTS_RECORD.md`.
 
@@ -66,21 +74,21 @@ macrp_run:
   modes:                      # per subject; per-deficiency R/T split in Section 2 and Appendix A
     default_for_all_targets: "MACRP-T (with MACRP-R components)"
     targets: see Section 2 (52 subjects)
-  pass_state: active           # one U13 review and U14 test. Closed subjects stay closed.
-  accepted_subjects: []        # promoted subjects only; none promoted. Criteria met, unpromoted: Section 12.2
-  next_stage: "Stage 4. Verify tranche 20, release and test U14 once, record decisions and stop."
+  pass_state: completed
+  accepted_subjects: ["Reinhard", "Kircheis", "Annerose", "Hilda", "Yang", "Julian", "Frederica", "Mittermeyer", "Reuenthal", "Oberstein", "Müller", "Bittenfeld", "Kessler", "Lang", "Schönkopf", "Attenborough", "Cazellnu", "Bucock", "Merkatz", "Trunicht", "Rubinsky", "Kempf", "Mecklinger", "Wahlen", "Lutz", "Eisenach", "Fahrenheit", "Lennenkamp", "Lichtenlade", "Franz von Mariendorf", "Evangeline Mittermeyer", "Braunschweig", "Littenheim", "Benemünde", "Erwin Josef II", "Poplin", "Dwight Greenhill", "Bagdash", "Andrew Fork", "Murai", "Patrichev", "Fischer", "Mashengo", "Ivan Konev", "Boris Konev", "Jessica Edwards", "Karin", "Lebello", "Kesselring", "Boltik", "Dominique", "Kümmel"]  # reference acceptance under the owner amendment
+  next_stage: "None. The owner-authorized reference edition closes this run."
   project_root: series/legend-of-the-galactic-heroes
   canonical_entrypoint: "series/legend-of-the-galactic-heroes/05 Final Release/00_README.md"
   run_record_path: "series/legend-of-the-galactic-heroes/06 Character Reconstruction/LOGH-MACRP-01/LOGH_MACRP_01_RUN_RECORD.md"
-  held_artifacts: []          # the run holds no baseline artifact; it writes only new draft files under its own folder
+  held_artifacts: []
   governing_method: "series/legend-of-the-galactic-heroes/00 Frameworks/LOGH_Full_Series_Analytical_Method_v1.md (v1.0, legacy mature route)"
   governing_architecture: "series/legend-of-the-galactic-heroes/00 Frameworks/LOGH_Multi_Document_Synthesis_Architecture_v1.1.md (v1.1, canonical since 2026-12-11; the run was executed under v1.0)"
   reconstruction_method: "governance generic character-reconstruction method, as composed by the MACRP protocol v1.0"
   baseline_commit: 247ccac4c19ccb38e81359bfd8c22e8809a06a3b
   publication_branch: series/legend-of-the-galactic-heroes
-  pull_request: "Previous #815 merged. Continuation #921."
-  last_audited_head: 3df3fc7725d7217bf2c4f1a3b3e342f523ba1340
-  last_verified_checkpoint: "Tranche 19, published design digests before draft revision. Repository integration audit succeeded at this exact commit, run 49147273762, 531 tests."
+  pull_request: "PRs #815, #921 and #928 merged. Tranche 22 is the acceptance change on the publication branch."
+  last_audited_head: bf1aba88fac8ed99ff08f0212190e0c58cbc2203
+  last_verified_checkpoint: "PR #928 tip and merge verified, repository audits 49172917301 and 49173793621. The acceptance audit belongs to the subsequent publication head."
 ```
 
 ## 2. Authorization and scope
@@ -96,7 +104,7 @@ macrp_run:
 | Diagnostic units or selection rule (MACRP-T), and the reread test | Query-driven passage selection. See Section 4 and Appendix A §5. Reread test result: pending per specialist, at the tranche-2 check. |
 | MACRP-F gate route | Not applicable; not authorized. |
 | Workstreams in scope | All twelve (Section 5). |
-| Write paths inside the project root | `series/legend-of-the-galactic-heroes/06 Character Reconstruction/LOGH-MACRP-01/` only. |
+| Write paths inside the project root | Run provenance in `06 Character Reconstruction/LOGH-MACRP-01/`. The final acceptance tranche also covers the Part XII ledger, 52 models, three tables and qualification record, plus only the existing run registration in the entrypoint. |
 | Artifacts held as mutable owner | None of the baseline. Only the run's own new draft files. |
 | Run-specific acceptance criteria | Appendix A §8. |
 | Stop conditions | Appendix A §8. |
@@ -331,9 +339,11 @@ The reasoning settings are what the principal requested through the runtime's ef
 
 ## 6. Assignment packets and participation receipts
 
-**U13 and U14.** [Plans fixed before launch](packets/u13/U13_U14_PRELAUNCH.sha256), [source review packet](packets/u13/U13_REVIEW.md), [review input inventory](packets/u13/U13_REVIEW_INPUTS.json) and [design assignment](packets/u14/U14_DESIGN.md). Working-plane permissions are by packet. This roster is prospective until the corresponding receipts are recorded. The [audit note](tests/LOGH_MACRP_01_U13_AUDIT.md) qualifies earlier reporting without altering historical evidence.
+**U13 and U14.** [Plans fixed before launch](packets/u13/U13_U14_PRELAUNCH.sha256), [source review packet](packets/u13/U13_REVIEW.md), [review input inventory](packets/u13/U13_REVIEW_INPUTS.json) and [design assignment](packets/u14/U14_DESIGN.md). Working-plane permissions are by packet. The completion records below give the actual assignments. The [audit note](tests/LOGH_MACRP_01_U13_AUDIT.md) qualifies earlier reporting without altering historical evidence.
 
 **U13 completion.** RS checked language and chronology, RA checked source fidelity and coverage, and RB checked rival causes. Original [RS](reviews/U13_RS.md), [RA](reviews/U13_RA.md) and [RB](reviews/U13_RB.md) reports at `ed195d72c951845afbfa2cc36ef3d815137add21` precede reconciliation. The [dispositions](drafts/LOGH_MACRP_01_U13_DISPOSITION_RECORD.md) address all 26 findings, including 12 subject entries from ten historical comparisons. RA and RB each used the [delta packet](packets/u13/U13_VERIFY.md) once. Their [RA](reviews/U13_RA_CHECK.md) and [RB](reviews/U13_RB_CHECK.md) addenda are preserved separately from the [principal's decision](tests/u13_review/U13_VERIFICATION.md). No reader received U14 designs. U14 response and judgment receipts remain outstanding.
+
+**U14 completion.** The three [designers](probes/u14/) supplied nine files. There were 117 new [respondent](packets/u14/U14_RESPONDENT.md) contexts and 18 new [judge](packets/u14/U14_JUDGE.md) contexts. [Assignment and inputs](tests/u14/ADMINISTRATION.json), [submission receipts](tests/u14/receipts/submissions.jsonl), [respondent declarations](tests/u14/responses/), [judge receipts](tests/u14/receipts/judges.jsonl) and [full blind returns](tests/u14/judging/) document access, inspection, recall and limits. Each judge saw each assigned target once. The [audit guide](tests/u14/README.md) explains the original byte transport. The assignment descriptions that follow are historical.
 
 **Assignment packets.** They are committed in `packets/`, unaltered except that the local working-plane path prefix is redacted to `<scratchpad>/`.
 - **Specialists:** `SPECIALIST_COMMON.md` gives:
@@ -662,6 +672,8 @@ Both digests are SHA-256. Observation IDs are the distinct specialist-local IDs 
 
 **U13 delivery.** The five changes are Annerose 0.5, Yang 0.3, Attenborough 0.2, Mittermeyer 0.6 and Poplin 0.2 compact. The two mechanical projections and the discrimination matrix advance to 0.7. See the [disposition and additive errata FE-21 through FE-29](drafts/LOGH_MACRP_01_U13_DISPOSITION_RECORD.md), [review input check](tests/u13_review/verify_inputs.py) and [verification](tests/u13_review/U13_VERIFICATION.md). Earlier output descriptions below refer to the versions then in force.
 
+**U14 delivery.** [Test and decisions](tests/u14/RESULTS.md), [reproduction files](tests/u14/README.md), [qualification record](drafts/LOGH_MACRP_01_MONOGRAPH_QUALIFICATION_RECORD.md) §6. The nineteen supplement drafts and all 28 outside the cycle are unchanged. The five reviewed drafts remain at the tested freeze.
+
 The outputs below were committed in tranche 3, and the review fixes (draft 0.2) and Stage 4 records in tranche 4. The U4 review records followed in tranche 5. The U4 fixes followed in tranche 6: draft 0.3 of 17 compacts, revision 0.3 of the three cross-character drafts, and the U4 disposition record. The U3 test records followed in tranche 7. The U5 review records and their dispositions, draft 0.4 of the 22 subjects not accepted and revision 0.4 of the three cross-character drafts, followed in tranche 8. Tranche 9 adds the U6 packets, the erratum check under owner decision D4 and the draft architecture v1.1. Tranche 10 adds the U6 released probes, test records and results, and the qualification record's update for the acceptance results. Tranche 11 adds the U8 and U9 packets. Tranche 12 adds the U8 inputs, review records and dispositions, draft 0.5 of twelve of the fourteen subjects not accepted, and revision 0.5 of the three cross-character drafts. Tranche 13 adds the U9 released probes, test records and results, and the qualification record's update for the result. Tranche 14 adds the U11 and U12 packets and the U12 seal; tranche 15 the U11 review records, dispositions and draft 0.6 of four subjects, with revision 0.6 of the three cross-character drafts; tranche 16 the U12 released probes, test records and results, and the qualification record's update; tranche 17 record corrections after an independent audit. Every one is `draft_noncurrent` and outranks neither the source text nor the frozen release (protocol Section 9.3).
 
 | Output | Subjects and scope | Home | Draft path | Kind | Authority at acceptance |
@@ -945,9 +957,17 @@ Declared total of 55 probes (5 A, 2 C, 24 E, 24 G). Any shortfalls and their rea
 
 ### U14 · draft freeze before release
 
-At `d30317538b3d67d2aec90d1e730561fda9aa2383` the principal checked the 24 draft files against their Git blobs, the unchanged nineteen against the original roster, the thirteen baseline essays against `247ccac4c19ccb38e81359bfd8c22e8809a06a3b`, and the prelaunch packet hashes. The [freeze](tests/u14/FREEZE.json) has SHA-256 `716110d7d83937710dee93e67c4c03a5d7ac08381925afab13835a4f523792f4`. The test remains sealed until the audit of the exact pushed tranche 20 head succeeds. At release check the published design digests, manuscript integrity, prior encounters, source support, cross-disclosure, eligibility and one-probe isolation before administering anything. U14 [terminal rules](packets/u14/U14_TEST_PLAN.md) apply to this sample. No replacements.
+At `d30317538b3d67d2aec90d1e730561fda9aa2383` the principal checked the 24 draft files against their Git blobs, the unchanged nineteen against the original roster, the thirteen baseline essays against `247ccac4c19ccb38e81359bfd8c22e8809a06a3b`, and the prelaunch packet hashes. The [freeze](tests/u14/FREEZE.json) has SHA-256 `716110d7d83937710dee93e67c4c03a5d7ac08381925afab13835a4f523792f4`.
+
+### U14 · release and results
+
+The repository audit passed on `8025593cac80fd800bd3c407a98c1a6c7e1276a9` before the [release](tests/u14/RELEASE.json). All nine files matched the seals. [Eligibility](tests/u14/PRECHECK.json) and the [plan](packets/u14/U14_TEST_PLAN.md) govern this test. Separate contexts answered all 55 questions once per applicable arm, including all seven controls. Two source-aware judges assessed each question. The [blind checks](tests/u14/BLIND_CHECK.json) precede the key in Git. All 55 questions counted. The two panels recorded 26 losses to the essays across 18 distinct fields on 12 questions. The two panels agree on the direction of 222 of 235 field comparisons against the essays and 34 of 43 against the control. The acceptance rule treats every loss to the essays as material.
+
+See [results and limitations](tests/u14/RESULTS.md), [comparisons by item, field and judge](tests/u14/results/comparisons.jsonl), [exposure by input](tests/u14/results/exposure.jsonl), [comparison counts](tests/u14/results/counts.json) and [terminal decisions](tests/u14/results/decisions.json). No historical answer was rerun or rescored.
 
 ## 11. Baseline comparison
+
+**U13 and U14.** [Source dispositions](drafts/LOGH_MACRP_01_U13_DISPOSITION_RECORD.md) separate corrections from retained rules, answer errors and uncertainty. The [comparison](tests/u14/RESULTS.md) uses the thirteen frozen synthesis essays, the named drafts at the [freeze](tests/u14/FREEZE.json) and, on A and C, names and conditions alone. Section overlap and direct answer exposure are reported separately. Recognition was universal. The results describe this retrospective sample. No change to rule status and no cross-runtime comparison with earlier tests.
 
 The frozen release (documents 00–15 at `247ccac4…`) is compared with the run's drafts. Each change is reported at the evidence level its exposure supports (protocol Section 11). The tranche 4 test results describe draft 0.1. Draft 0.2 adds source-verified corrections only and is untested there (disposition record Section 7). For the ten Section 10.4 subjects, U3 tests the drafts as frozen at the tranche 6 head (`tests/LOGH_MACRP_01_U3_RESULTS_RECORD.md`). For the 22 subjects not accepted after tranche 7, U6 tests draft 0.4 as frozen at the tranche 9 head (`tests/LOGH_MACRP_01_U6_RESULTS_RECORD.md`). For the 14 not accepted after U6, U9 tests their drafts as frozen at the tranche 12 head: draft 0.5, or 0.4 for Annerose and Rubinsky (`tests/LOGH_MACRP_01_U9_RESULTS_RECORD.md`). For the four plot-critical subjects, U12 tests draft 0.6 as frozen at the tranche 15 head (`tests/LOGH_MACRP_01_U12_RESULTS_RECORD.md`). Counts measure process, not quality.
 
@@ -993,6 +1013,12 @@ The frozen release (documents 00–15 at `247ccac4…`) is compared with the run
 
 ### 12.1 Run-level criteria (protocol Section 12.1)
 
+**Final assessment.** The scope change recorded in Section 1 precedes this decision. The run retains its authorized targeted mode, independent reviews, traceable checks, comparisons, negative constraints, chronology and disclosure of exposure. The claim ledger precedes the current copies. Sections 12.2 and 13 close the publication and source issues below. The new references are untested as an edition. The component checks in the table describe the state through tranche 21.
+
+#### Historical assessment through tranche 21
+
+Tranche 21 adds the [U13 verification](tests/u13_review/U13_VERIFICATION.md) and [U14 comparison](tests/u14/RESULTS.md) to the earlier checks below. The source issues on Cazellnu and Benemünde remain open under §12.2(b). The earlier testing limitations and the distinction between draft acceptance and promotion remain in force.
+
 | Criterion | Met? | Evidence or blocker |
 |---|---|---|
 | 1 Authorized and bounded | Yes | Section 2; Appendix A |
@@ -1010,11 +1036,44 @@ The frozen release (documents 00–15 at `247ccac4…`) is compared with the run
 | 13 Authority treatment and publication | Yes, from tranche 5 | Every output is `draft_noncurrent`, and the tranches were published with exact-head audits (Section 14). The canonical entrypoint records the run under the key `character_reconstruction_runs` (hold H1 resolved, tranche 5) |
 | 14 Resumable state | Yes | Section 14 |
 | 15 Leads | Yes | Section 13 |
-| Run-specific | Per subject, below | Ten subjects do not meet the criteria, and promotion has not started, so `completed` cannot be set (Appendix A §8) |
+| Run-specific | Per subject, below | After U14, 18 subjects are withheld. Promotion has not started. The run cannot be `completed` (Appendix A §8). |
 
 **Name and reference check.** Reviewer A's boundary scan covered every locator token in the findings, the models, the drafts and the registers; no out-of-boundary code occurs. Its label audit covered the A2–A4 sample (Review A §3, §7).
 
 ### 12.2 Per-subject acceptance
+
+#### Publication after the owner decision
+
+**52 accepted as references.** Each subject in the Section 1 list has a separate linked entry in the [current directory](../LOGH_MONOGRAPH_QUALIFICATION_RECORD.md), with its modeled range, evidence limit and historical draft result. The original criterion (d) remains the comparison standard for the drafts. The owner made it advisory for this publication and allowed the untested 0.5 Littenheim compact. No result has been changed and no test was added.
+
+- For (a), (c) and (e), retain the prior per-subject findings, dispositions, review coverage and evidence limits. The run’s sampling and exposures are as recorded below. A short model supplies only the supported workstreams. No extrapolation from another subject fills a gap.
+- For (b), the two remaining source objections are corrected in the current copies. [Cazellnu](../models/LOGH_MODEL_CAZELLNU.md) asks Frederica directly. The advice to Julian concerns his own role (AE-03, M08-C06 §Ⅴ L355–483). The related Frederica and Julian rows are aligned. For [Benemünde](../models/LOGH_COMPACT_MODEL_BENEMUNDE.md), separate visible delight from conjecture upstairs and the request to wait at home from the hearing (G01-C06 §Ⅲ L215–235, 279–283). The earlier [U13 verification](tests/u13_review/U13_VERIFICATION.md) and [U14 source check](tests/u14/BLIND_SOURCE_CHECK.md) remain unchanged.
+- The four U12 copies incorporate the checked tranche 17 cautions, including the time of Reinhard’s promise, the scope of Hilda’s advice, the subject of Kircheis’s rumor and the speaker or observer in the Oberstein examples. The ledger governs R-005, R-007, R-048, R-064, R-073, R-096 and R-099 where earlier glosses are too broad. All D4 errata received the required check. Other single-finder proposals without a second check remain limits. For Kesselring, evidence for intimidation leaves compliance open.
+- Per-profile cautions distinguish reliance on a source passage from a respondent’s use of it. The 34/18 decision record, rating disagreements, the earlier exposure adjustments, five later copies carrying older comparisons and Littenheim’s lack of a fresh question remain visible. Finding corrections FE-01 through FE-29 are traceable by ID. No historical locator, draft, judgment or score was overwritten.
+- The current models follow the ledger. Their directions and speech sections were collected afresh, with eight relationship entries drawn from compact episodes or appraisals and nine comparison-only rows separated. The comparison matrix and qualification decisions follow the current roster. The 26 pending portrait obligations, two reassessments and 24 evidence deferrals are outside this run’s production scope.
+
+**Name and reference check for publication.** The directory follows the profile headings. The historical Neidhart and current Neidhardt designate the same Müller. Benemünde’s title follows FE-06. The two Konevs and both Greenhills are separately indexed. The check compared headers, the analytical body and its closure, the relationship rows and the source links against the approved inputs and the bounded corrections. The original locator scan and review limits above still apply.
+
+#### Historical decisions after U14
+
+**11 of the 24 tested drafts meet the run criteria.** Two of the five reviewed drafts regained acceptance. Nine of the nineteen unchanged drafts retained it. The other 28 decisions carry forward unchanged, 23 accepted and five withheld. Across the run, acceptance fell from 42 of 52 in tranche 18 to **34 of 52**. The remaining 18 drafts are withheld. None has been promoted.
+
+| Earlier position | Draft decision after U14 | Count | Subjects |
+| --- | --- | --- | --- |
+| Reviewed | Regained acceptance | 2 | Annerose, Poplin |
+| Reviewed | Still withheld | 3 | Attenborough, Mittermeyer, Yang |
+| Supplement | Still accepted | 9 | Andrew Fork, Dwight Greenhill, Eisenach, Kümmel, Lang, Lennenkamp, Mashengo, Merkatz, Patrichev |
+| Supplement | Newly withheld | 10 | Benemünde, Braunschweig, Bucock, Cazellnu, Jessica Edwards, Kesselring, Lebello, Mecklinger, Müller, Wahlen |
+
+See the [complete breakdown for all 24](tests/u14/RESULTS.md) for versions, tests, coverage, comparisons by judge, disagreements and reasons. The [decision register](tests/u14/results/decisions.json) includes the 28 outside this cycle. Among them, Reinhard, Kircheis, Hilda and Oberstein stay closed under U12, and Littenheim stays untested and closed.
+
+Criteria (a), (c) and (e) rest on the earlier independent reviews, recorded dispositions and unchanged bounds, with [U13 verification](tests/u13_review/U13_VERIFICATION.md) for the five changed drafts. The [pretest record](tests/u14/CRITERIA.json) withholds (b) for Cazellnu. His §7 routes a request through Julian. M08-C06 §Ⅴ L435–483 distinguishes the advice to Julian from Cazellnu's direct request to Frederica. The [blind source check](tests/u14/BLIND_SOURCE_CHECK.md) also withholds (b) for Benemünde. The compact conflates delight with a timed observation and assigns the request to wait to the wrong interaction. Both decisions precede decoding. No other change to (a), (b), (c) or (e).
+
+For (d), either judge's loss to the essays in any field attaches to every named subject, even on a joint question. The five require [U13 dispositions](drafts/LOGH_MACRP_01_U13_DISPOSITION_RECORD.md) of their earlier losses and complete clean coverage at this freeze. The nineteen require both E and G. Their prior co-administration caveats stand. A missing requirement blocks acceptance. Controls stay separate. No averaging, replacement or further iteration.
+
+#### Earlier checkpoints
+
+The remainder of §12.2 records the position at U13 and through tranche 18. Preserve the versions, table and alternative readings for audit. Only the decisions above and the 28 carryovers apply after U14.
 
 **U13 boundary.** No new score. The previously standing comparisons for the five [reviewed cases](drafts/LOGH_MACRP_01_U13_DISPOSITION_RECORD.md) require both a source disposition and a complete loss-free U14 result before reassessment. For the nineteen supplement subjects require E and G. The other 28 are outside this cycle. The [A-17 verification](tests/u13_review/U13_VERIFICATION.md) identifies an independent §12.2(b) issue with Cazellnu's unchanged route of request. It must be reported separately from the comparisons. The earlier decisions below retain their dates and scopes.
 
@@ -1146,7 +1205,9 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
 
 ## 13. Completion, remaining gaps and leads
 
-**Current completion boundary.** Stage 4 resumed in tranche 19. U13 is complete at tranche 20. The single U14 test and its terminal record remain. No promotion. The run cannot complete with required work unmet.
+**Current completion boundary.** All 52 references, three shared tables, the qualification record and the claim ledger are included. The explicit scope decision in Section 1 is the only relaxation of the original criteria. No required subject or source item remains blocked within that scope. All audit materials beneath this run retain their original authority. Future monographs and capability evaluations have separate owners.
+
+[Character directory and portrait decisions](../LOGH_MONOGRAPH_QUALIFICATION_RECORD.md) · [Claim revisions](../../03%20Evidence%20and%20Crosswalk/LOGH_CLAIM_REVISION_LEDGER.md) · [Comparisons](../LOGH_DISCRIMINATION_MATRIX.md) · [Relationships](../LOGH_DIRECTED_RELATIONSHIP_TABLE.md) · [Japanese speech](../LOGH_JAPANESE_REGISTER_MATRICES.md)
 
 **History through tranche 18.** `pass_state: blocked` (Section 1): the next steps are the owner's, and no other work is authorized. U11 and U12, run under the owner's U10 decision, are complete (tranches 15 and 16), and the U12 stop rule closes the run for the four subjects they covered. `completed` cannot be set, for two reasons: promotion has not started, and ten subjects do not meet the acceptance criteria (Section 12.2). The state was `blocked` at the close of tranche 4, `active` through tranches 5 and 6, and `blocked` from tranche 7. U5, authorized after tranche 7, was published only at its close (tranche 8), and the state stayed `blocked`. After tranche 8 the owner decided H2 and authorized U6, and the state was `active` in tranche 9. U6 closed in tranche 10, and the state was `blocked` again (H2's promotion change; U8). After tranche 10 the owner authorized U8 and U9, and the state was `active` in tranches 11 and 12. U9 closed in tranche 13, and the state was `blocked` again (H2's promotion change; U10). After tranche 13 the owner decided U10, and the state was `active` in tranches 14 and 15 (U11, U12). U12 closed in tranche 16, and the state was `blocked` again (H2's promotion change). That change landed on 2026-12-11. The state stays `blocked` after tranche 18: promotion needs the owner's go-ahead, and the subjects of U13 need the owner's decision.
 - **Done.** The run delivered its declared outputs as noncurrent drafts:
@@ -1171,7 +1232,7 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
   - the correction of the test counts, strata and acceptance list (tranche 18).
 - **Not done.** It registered itself in the canonical entrypoint only in tranche 5, after the owner approved hold H1. It promoted nothing: the architecture v1.1 landed on 2026-12-11 (H2), and the promotion of outputs under it has not started. In tranche 4 it did not apply the probe sets' exclusion rule, so 57 of the 142 probes give no clean comparison. For the ten subjects whose earlier probes were sealed after revision began, unseen-probe results come only from U3, which tested their frozen drafts; their 25 released probes stay retrospective. On the sealed probes, the revised models beat the baseline mainly where they already cite the outcome's source section; where they do not, the gain is small. U3, U6 and U9 show the same pattern. In U9, three of the four probes with a primary loss are on sections the draft does not cite; the fourth (Kircheis, U9-1-P05) is cited (Section 10; corrected in tranche 13a). U12 does not repeat that pattern: on the 18 probes that draft 0.6 cites only through U11, the revised arm neither gains much nor loses on the primary judgment (2/16/0 under both judges). The four plot-critical subjects close without an accepted model: each has a U12 loss, mostly in calibration or decoy handling (Section 12.2).
 
-**Unmet items, blockers and next owners.**
+**Historical blockers and dispositions through U14.** Read U2, U10 and the testing stops with the final publication decision above. The table preserves the earlier instructions.
 
 | Item | Blocker | Affected artifacts | Next owner | Next action |
 |---|---|---|---|---|
@@ -1187,16 +1248,19 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
 | U10 Five subjects not accepted after U9 | Reinhard, Kircheis, Hilda and Oberstein regress in U9; Littenheim is untested, because every usable passage for him is already a released probe's. Every U9 probe is now released and exposed to revisers | Those five subjects' drafts, which stay `draft_noncurrent` under protocol Sections 9.2 and 12.2 | — | **Decided 2026-12-08** (Section 1): Littenheim's draft stays noncurrent and untested; for Reinhard, Kircheis, Hilda and Oberstein, a coverage review (U11) and a fresh sealed test (U12) under a stop rule |
 | U11 Coverage review of the four plot-critical drafts | Resolved in tranche 15 as a review: five independent records under `packets/u11/U11_PLAN.md`, every recommended fix dispositioned (27 accepted, 43 in part, 3 not applied under the overfitting guard, as corrected in tranche 17), draft 0.6 of the four models (`drafts/LOGH_MACRP_01_U11_DISPOSITION_RECORD.md`). The U9 regressions stand as recorded; nothing is re-scored | The four subjects' drafts, which stay `draft_noncurrent` under protocol Sections 9.2 and 12.2 | — | None. Their acceptance is U12 |
 | U12 Test of draft 0.6 | Resolved in tranche 16: drafts frozen at the tranche 15 head, both halves released, blind test run with two judges per probe in each half (`tests/LOGH_MACRP_01_U12_RESULTS_RECORD.md`). None of the four subjects is accepted under the plan's reading; each has at least one U12 regression (Section 12.2) | The four subjects' drafts, which stay `draft_noncurrent` under protocol Sections 9.2 and 12.2 | Owner (optional) | None in this run: the stop rule closes it for these subjects, and their production obligation works from the frozen findings and the source (qualification record, Section 5). The owner may choose another reading of U12 (plan Section 6, point 5), which would change Section 12.2 and the qualification record, not the test |
-| U13 Five subjects removed by tranche 18 | U9-1-P09, P-025, P-032, P-090, P-095 and P-097 | Five drafts, all noncurrent | Principal | Source review and [disposition](drafts/LOGH_MACRP_01_U13_DISPOSITION_RECORD.md) delivered. Test pending |
-| U14 Fresh test for 24 | Five outstanding cases and nineteen T4-only subjects with co-administered E or G | [Roster](packets/u13/U13_ROSTER.jsonl) | Principal | Verify the freeze, test once and apply the [terminal rule](packets/u14/U14_TEST_PLAN.md) |
-| A-17 Agency and advice | M08-C06 §Ⅴ L435–483, [verification](tests/u13_review/U13_VERIFICATION.md) | Cazellnu and Frederica relationship rows, occurrence L54 | Owner | Carry the source qualification for Cazellnu. Frederica remains outside the 24. Neither draft is authorized for edits in this cycle |
+| U13 Five subjects removed by tranche 18 | U9-1-P09, P-025, P-032, P-090, P-095 and P-097 | Five drafts, all noncurrent | Principal | Source review and [disposition](drafts/LOGH_MACRP_01_U13_DISPOSITION_RECORD.md) delivered. Testing closed in U14 |
+| U14 Fresh test for 24 | Five outstanding cases and nineteen T4-only subjects with co-administered E or G | [Roster](packets/u13/U13_ROSTER.jsonl) | Principal | [Cycle complete](tests/u14/RESULTS.md). 11 of 24 meet the draft criteria. Stop |
+| A-17 Agency and advice | M08-C06 §Ⅴ L435–483, [verification](tests/u13_review/U13_VERIFICATION.md) | Cazellnu and Frederica relationship rows, occurrence L54 | Owner | Withhold Cazellnu under §12.2(b). Frederica remains outside the 24. Both drafts unchanged |
+| D3-P12 Timing and voice | G01-C06 §Ⅲ L215–235 and L279–283, [blind check](tests/u14/BLIND_SOURCE_CHECK.md) | Benemünde compact, S10-O096 and register projection | Owner | Withhold under §12.2(b). Record the issue without rewriting the evidence or draft |
 
 **Residual gaps and MACRP-F.** MACRP-F is not authorized. The residual gaps do not call for it.
 - **Uncited windows.** Review B's dominant finding: evidence in windows the models do not cite. That gap is closed by targeted rereads of named windows (MACRP-T), for example Wahlen in M07–M10 or Reinhard's corrections by living advisers.
 - **Gaps the source does not stage.** The qualification record defers 24 subjects for evidence the admitted text does not stage: unstaged families, thin interiority, no staged independent decision. No rereading supplies that.
 - **No portrait-level change.** No finding showed a portrait-level change that only a full sequential rereading could support.
 
-**Remaining limitations** (each evidence-backed):
+**Limitations after U14.** One answer per arm, universal recognition, the possibility of undetected recall and draft overlap constrain the [test](tests/u14/RESULTS.md). The supplement adds one E and one G for each of nineteen subjects. The older probes keep their exposure labels. No conclusion extends to untested changes.
+
+**Historical limitations through tranche 18**
 - latent knowledge cannot be excluded;
 - one judge per probe in tranche 4 (two in U3, U6, U9 and U12), and one response per arm;
 - 57 of the 142 tranche 4 probes were co-administered with a group partner, and 19 accepted subjects rest in part on them (Section 12.2);
@@ -1208,15 +1272,15 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
 - the voice rows misfire in use;
 - 24 subjects are deferred for monograph qualification for lack of staged evidence.
 
-**Discovery leads.** None canonical yet: every artifact is `draft_noncurrent`, and none becomes a discovery lead until promoted. For the record, once promoted:
-- **Per-subject models.** `drafts/models/LOGH_MACRP_01_MODEL_*.md` and `…_COMPACT_*.md`.
+**Discovery leads.** The 52 current models and three derived tables are candidates for registry reconciliation when this tranche is integrated. The directory identifies every character and the exact path. No registry entries are assigned by this run.
+- **Per-subject models.** `../models/LOGH_MODEL_*.md` and `../models/LOGH_COMPACT_MODEL_*.md` relative to this record.
   - Stable anchors: the numbered section headings, "States", "Decision rules", "Voice model (Japanese)", "Directed relationships", "Domains", "Counter-structure and abstention" and "Known limits".
   - Dimensions supported: psychology and decision mechanisms, voice and register, relationships, state change.
   - Coverage boundary: each header's state range, within M01–M10 and G01–G05 in Japanese.
-- **Cross-character drafts.** The discrimination matrix, the relationship table and the register matrices.
+- **Shared references.** The comparison matrix, relationship table and Japanese register matrices linked above. Use profile headings as stable anchors. The directory gives a path and a modeled range for each subject. Full profiles locate decisions, state and context in §§2–5, speech and relationships in §§6–7 and ordinary behavior and limits in §§8–10. For compacts use the listed supported workstreams, episode or state table and individual limitations. None of the profiles establishes performed voice.
 - **Unenrolled analysis.** The pass found no substantial existing analysis that the project has not enrolled.
 
-**Evaluation leads.** Unverified hints for the reconstruction evaluator. They state no tier or grade.
+**Evaluation leads.** All 52 current subjects are leads within their own boundaries. The following notes preserve the earlier comparison history and do not assign grades. Use the historical 34/18 decisions, including U14 and the untested compact, alongside the publication decision.
 - **Whose evidence changed:** all 52 subjects. Each now has a source-located model where the baseline had essay sections; 22 also have 0.2 corrections (disposition record §6), and the 17 U4 compacts have 0.3 corrections (U4 disposition record §9). The 22 subjects not accepted have 0.4 corrections (U5 disposition record §8), and twelve of the fourteen still not accepted after U6 have 0.5 corrections (U8 disposition record §8). Reinhard, Kircheis, Hilda and Oberstein have 0.6 corrections (U11 disposition record §8). Per-subject probes, strata, losses and review coverage are in Section 12.2. Exposure facts by stratum are in the results record §2.
 - **Tests with their exposure:**
   - Sealed-masked gains are qualified by the citation split and by latent knowledge.
@@ -1224,6 +1288,7 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
   - For the 22 subjects at draft 0.4, U6 gives unseen-probe results (`tests/LOGH_MACRP_01_U6_RESULTS_RECORD.md`).
   - For the 14 subjects not accepted after U6, U9 gives unseen-probe results for their drafts as frozen at the tranche 12 head (`tests/LOGH_MACRP_01_U9_RESULTS_RECORD.md`); Littenheim has none.
   - For Reinhard, Kircheis, Hilda and Oberstein, U12 gives unseen-probe results for draft 0.6 as frozen at the tranche 15 head (`tests/LOGH_MACRP_01_U12_RESULTS_RECORD.md`).
+  - [U14](tests/u14/RESULTS.md) tests the [24 frozen drafts](tests/u14/FREEZE.json) in the new runtime. [Item exposures](tests/u14/results/exposure.jsonl) include source-known cases and unanswered factual gaps. The two paired hypotheticals have no ground truth.
   - Post-index results are reported apart.
 - **New evidence-backed limits:** each model's "Known limits"; the qualification record's deferrals; voice rows that misfire in use (ten tranche 4 losses, and two U3 register losses: Kessler and Evangeline Mittermeyer); missed abstentions for Bittenfeld, Murai, Oberstein, Rubinsky and Trunicht. The five U5 reviews independently found the same kinds of draft defect behind the losses: voice rows without an addressee, setting or frequency condition; single instances stated as rules; retrieval gaps hardened into negative claims; and frozen observations never integrated (U5 disposition record §9).
 - **Remaining evidence gaps:** unstaged family and private life for most compacts; post-M09 interiority for Reinhard; Yang's duty-context register toward some seniors (narrowed in 0.2); the U5, U8 and U11 open leads (U5, U8 and U11 disposition records, §7).
@@ -1263,12 +1328,16 @@ Together with protocol Sections 10.4 and 12.1(9) as they apply to the subject.
 | 4 (continuation) | Tranche 18: test counts corrected after the review findings open on the pull request (`tests/LOGH_MACRP_01_T18_CORRECTION_RECORD.md`): every strict regression recomputed, with the no-ground-truth ratings (owner decision, Section 1) and each abstention item; 57 tranche 4 probes moved to the stratum `CO_ADMINISTERED`; acceptance 42 of 52; the bound on assumed consent corrected in the Mittermeyer and Evangeline Mittermeyer drafts and the relationship table; the architecture v1.1 recorded as landed (H2). The entrypoint key is refreshed in its own administrative commit. No response, judgment or published script changed | 2a2aed3d082a157a282f543d8d90bc9203996d93 (tranche 6841be51e7c3f81ddb3d5aaa3bdfba316a2941cf) | Repository integration audit succeeded on this exact head, 531 tests, run 49081075707 | principal | Owner decision recorded in §1 |
 | 4 (continuation) | PR #815 landed. Same project tree at the final PR head and merge. | 2c9e2f0bf4bae0b844e40733fc81e4cda6247483 and a9b0e2898970247eff3a6f18a02f211b5ab6eb5c | Successful audits on both commits, runs 49097358606 and 49098206376 | principal | Authorized U13 and U14 only |
 | 4 (continuation) | Tranche 19. U13 and U14 plans, case inventory, historical checks and U14 digests before revision | 3df3fc7725d7217bf2c4f1a3b3e342f523ba1340 (tranche 51a071ac6920aae7363ccb5fb55e627844e22926) | Repository integration audit succeeded on this exact head, 531 tests, run 49147273762 | principal | Original records before reconciliation |
-| 4 (continuation) | Tranche 20. Original reports ed195d72c951845afbfa2cc36ef3d815137add21, U13 dispositions, verification and freeze at draft commit d30317538b3d67d2aec90d1e730561fda9aa2383 | recorded after push | pending | principal | No U14 release until this exact publication passes |
+| 4 (continuation) | Tranche 20. Original reports ed195d72c951845afbfa2cc36ef3d815137add21, U13 dispositions, verification and freeze at draft commit d30317538b3d67d2aec90d1e730561fda9aa2383 | 8025593cac80fd800bd3c407a98c1a6c7e1276a9 (tranche c9b0dbff78e34bc12a3a35f802103c11d137ed91) | Repository integration audit succeeded on this exact head, 531 tests, run 49152645012 | principal | Release permitted after audit |
+| 4 (continuation) | PR #921 integrated the review and freeze. The project tree matched the audited tranche 20 tree. | 970a1b3fa0b5bfed7a1c1dd559390933151922fb and e7f866d6284d1135767d1732c763229039e1b0a7 | Repository integration audit succeeded on both commits, runs 49163326700 and 49164260338 | principal | U14 results in #928 |
+| 4 (continuation) | Tranche 21. U14 release, responses, judgments, comparisons, decisions and qualification | 65bc52d0197654cb77c6d5891da9bcbc6103148f (tranche 6289f858580b91cba26ce671de2436bf423b4085) | Repository integration audit succeeded on this exact head, 531 tests, run 49165966075 | principal | Stop pending owner decision |
+| 4 (integration) | Tranche 21 merged via #928 on 2026-12-13 UTC | 68c7e504c1dc8bb4ed6cedfaadd15481ba033774 → bf1aba88fac8ed99ff08f0212190e0c58cbc2203 | Repository audits 49172917301 and 49173793621 succeeded on the tip and merge | Publishing reviewer | Owner decision received |
+| 4 (acceptance) | Tranche 22 reference edition, scope recorded before acceptance | Scope db6bbb0636b27bc71dd2b1b701d8540591989694, ledger 023901679b4a0c9e9c42fc5f67ffebca366c2670, references 4d81cc37e3dca2f28d528d87e7425190a01e4191 | The publishing PR records the repository audit for the complete change, including administrative registration. No additional reconstruction test. | Publishing reviewer | None in this run |
 
-**Resumption.** Recover from this record, the branch and `main`. The working plane is outside Git and holds:
+**Resumption.** This cycle ends here. The published [replay](tests/u14/README.md) reconstructs the decisions from Git without another test. The working plane outside Git retains the following materials.
 - the source text;
 - the specialists' outputs before commit;
-- the sealed probe set.
+- the original custody copies of the released sets.
 
 A lost working plane does not invalidate earlier committed records. For this bounded cycle, record an unrecoverable missing contribution or seal as a gap. Do not regenerate a probe or answer.
 

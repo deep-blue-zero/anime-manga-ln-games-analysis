@@ -9,7 +9,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # Girls Band Cry V2 — Release manifest
@@ -18,13 +18,13 @@ Start at the [corpus map](../CURRENT_STATE_AND_CORPUS_MAP.md). The [integrated e
 
 ## What is counted
 
-The tree under `series/girls-band-cry/` contains **82 files** at this release. Of these, 64 have current V2 roles including this manifest. There are 61 canonical files and three working ledgers with active provisional authority. The other 18 comprise the V2 observation questionnaire retained for history, the sixteen V1 files and a repository receipt for the completed sequential run. The receipt records earlier states of the map. Read the live entrypoint for present authority. The V1 E13 file preserves a gap and an ending supplement.
+The tree under `series/girls-band-cry/` contains **110 files** at this release. Of these, 64 have current V2 roles including this manifest. There are 61 canonical files and three working ledgers with active provisional authority. Eighteen other prior files comprise the V2 observation questionnaire retained for history, the sixteen V1 files and a repository receipt for the completed sequential run. The remaining **28 files** are noncurrent provenance copies of the `INDEPENDENT_GEMINI_AV_V1` comparison set (frozen 2026-11-22) placed under `Gemini Independent AV/` subdirectories in `02`, `03`, `04`, `05` and `08`; every Markdown file carries `status: draft_noncurrent`, `do_not_use_as_current_authority: true` and `do_not_use_as_literary_evidence: true` and must not be cited as primary or literary evidence. The receipt records earlier states of the map. Read the live entrypoint for present authority. The V1 E13 file preserves a gap and an ending supplement.
 
-The method, architecture, Source Lock 1.0, V1 baseline, thirteen episode readings, four frozen checkpoints, sixteen V1 files and the run receipt match main at `bd5ee14566f7f892cff0cdc70711d910cc7ddb8a`. The [source inventory](../01%20Source%20Lock%20and%20Inventory/GBC_SOURCE_INVENTORY.md#13-supplemental-japanese-subtitles) now records the owner’s retroactive admission of two Japanese subtitle sets under §9. For corrections to the sequential record use the [adjudications](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) and the updated sections of the seven ledgers. This manifest counts Git contents only. The [source fingerprints](../06%20Evidence%20and%20Indexes/GBC_PRIMARY_SOURCE_LOCATOR_INDEX.md#source-fingerprints) identify the separate evidence. Source media, subtitle files and the outside analyst’s files remain outside the release.
+The method, architecture, Source Lock 1.0, V1 baseline, thirteen episode readings, four frozen checkpoints, sixteen V1 files and the run receipt match main at `bd5ee14566f7f892cff0cdc70711d910cc7ddb8a`. The [source inventory](../01%20Source%20Lock%20and%20Inventory/GBC_SOURCE_INVENTORY.md#13-supplemental-japanese-subtitles) now records the owner’s retroactive admission of two Japanese subtitle sets under §9. For corrections to the sequential record use the [adjudications](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) and the updated sections of the seven ledgers. This manifest counts Git contents only. The [source fingerprints](../06%20Evidence%20and%20Indexes/GBC_PRIMARY_SOURCE_LOCATOR_INDEX.md#source-fingerprints) identify the separate evidence. Source media, subtitle files, derived clips, raw working drafts and the outside analyst’s thirteen multi-agent checkpoints remain outside Git.
 
 ## How to verify this edition
 
-The tables cover **81 files and 3,997,338 bytes**. The only exclusion is `08 Audits and Manifests/GBC_V2_MANIFEST.md`, whose own identity is fixed by the enclosing Git commit. The aggregate SHA-256 is `53849bc984790ea2aa573fd04c522f58973b56ac86479bd8aaba8994d95d799e`. For each file in Git tree traversal order, concatenate its lowercase SHA-256, two ASCII spaces, its full path relative to the series root and one LF. Hash the UTF-8 result. Use raw Git blobs to avoid checkout conversions. The links below resolve within the same tree.
+The tables cover **109 files and 6,150,178 bytes**. The only exclusion is `08 Audits and Manifests/GBC_V2_MANIFEST.md`, whose own identity is fixed by the enclosing Git commit. The aggregate SHA-256 is `0653e5c2c337dc5793edd66ee3c64643e4a6bdd15e226f98974b1912db478e4b`. For each file in Git tree traversal order, concatenate its lowercase SHA-256, two ASCII spaces, its full path relative to the series root and one LF. Hash the UTF-8 result. Use raw Git blobs to avoid checkout conversions. The links below resolve within the same tree.
 
 From a checkout of the release, this Python check also prints the per-file values for locating a difference. For a later checkout replace `HEAD` with the release revision.
 
@@ -35,7 +35,7 @@ import subprocess
 revision = "HEAD"
 root = "series/girls-band-cry/"
 exclude = "08 Audits and Manifests/GBC_V2_MANIFEST.md"
-expected = "53849bc984790ea2aa573fd04c522f58973b56ac86479bd8aaba8994d95d799e"
+expected = "0653e5c2c337dc5793edd66ee3c64643e4a6bdd15e226f98974b1912db478e4b"
 listing = subprocess.check_output(["git", "ls-tree", "-rz", revision, "--", root])
 summary = hashlib.sha256()
 count = size = 0
@@ -50,7 +50,7 @@ for row in listing.rstrip(b"\0").split(b"\0"):
     count += 1
     size += len(blob)
     print(digest, len(blob), path)
-assert (count, size, summary.hexdigest()) == (81, 3997338, expected)
+assert (count, size, summary.hexdigest()) == (109, 6150178, expected)
 ```
 
 ## Release inventory
@@ -98,6 +98,24 @@ assert (count, size, summary.hexdigest()) == (81, 3997338, expected)
 | [`GBC_E12_DEEP_READING.md`](../02%20Sequential%20Readings/GBC_E12_DEEP_READING.md) | Episode reading | 26932 | `7e06c0bd57c76c6565a7c5b288a48971671243ec17a2e20f6efffa98b54c315f` |
 | [`GBC_E13_DEEP_READING.md`](../02%20Sequential%20Readings/GBC_E13_DEEP_READING.md) | Episode reading | 28275 | `a7164b9a736d2d69d3b1e58b302f96d46329d98664dedc2c53da60d4fe2d5057` |
 
+#### 02 Sequential Readings/Gemini Independent AV
+
+| File | Role | Bytes | SHA-256 of Git content |
+|---|---|---:|---|
+| [`E01_AV_READING.md`](../02%20Sequential%20Readings/Gemini%20Independent%20AV/E01_AV_READING.md) | Gemini draft_noncurrent reading | 90600 | `c49a31fca07b8426471adcf87e12d5b7f9d4014107af5b7da4a5e1ea47a8e0ec` |
+| [`E02_AV_READING.md`](../02%20Sequential%20Readings/Gemini%20Independent%20AV/E02_AV_READING.md) | Gemini draft_noncurrent reading | 96428 | `e5799ad250eb47657c2864a8661cb3a602c42e44742355a895941a41c873e0da` |
+| [`E03_AV_READING.md`](../02%20Sequential%20Readings/Gemini%20Independent%20AV/E03_AV_READING.md) | Gemini draft_noncurrent reading | 111022 | `3c36c2de8076b9cc78b35536f23e6d4c9a83483b32219916405355f5af62aaa5` |
+| [`E04_AV_READING.md`](../02%20Sequential%20Readings/Gemini%20Independent%20AV/E04_AV_READING.md) | Gemini draft_noncurrent reading | 99591 | `069af4d63f2c6ed37d250c30db9e3c80655154cc225e8b4b946c7df50c162fb8` |
+| [`E05_AV_READING.md`](../02%20Sequential%20Readings/Gemini%20Independent%20AV/E05_AV_READING.md) | Gemini draft_noncurrent reading | 87198 | `d156a7c900e250e643d43783c76063af90b44f1853c5a06604f4d022d478312c` |
+| [`E06_AV_READING.md`](../02%20Sequential%20Readings/Gemini%20Independent%20AV/E06_AV_READING.md) | Gemini draft_noncurrent reading | 94452 | `1c69cc773bb83f7d8a41d41ca28773533b041de432f96ff6e01951bc63945ce5` |
+| [`E07_AV_READING.md`](../02%20Sequential%20Readings/Gemini%20Independent%20AV/E07_AV_READING.md) | Gemini draft_noncurrent reading | 77187 | `5f9a9504928f62fff2bc7593452736e02542b0cb94c26e1c7598585af4220924` |
+| [`E08_AV_READING.md`](../02%20Sequential%20Readings/Gemini%20Independent%20AV/E08_AV_READING.md) | Gemini draft_noncurrent reading | 102343 | `6cda771a065d7109cf45bdaf347e1f6612b3f57a9cd942beeb70a5b26e7d98a5` |
+| [`E09_AV_READING.md`](../02%20Sequential%20Readings/Gemini%20Independent%20AV/E09_AV_READING.md) | Gemini draft_noncurrent reading | 92223 | `4481b3d7727b70ef4db5664c7d1eb10f3d7d29c9d6496cbdbbed46524d2cf1f7` |
+| [`E10_AV_READING.md`](../02%20Sequential%20Readings/Gemini%20Independent%20AV/E10_AV_READING.md) | Gemini draft_noncurrent reading | 82542 | `ec6fa6ea9334e4233eb1c928ed519a05c2525c0ffe00508339d4d011977f8d20` |
+| [`E11_AV_READING.md`](../02%20Sequential%20Readings/Gemini%20Independent%20AV/E11_AV_READING.md) | Gemini draft_noncurrent reading | 109462 | `0bf24f47ac9011c4c1a8ad19bfce59808f0a1ade1a07fae71e8c27a93c9f44fc` |
+| [`E12_AV_READING.md`](../02%20Sequential%20Readings/Gemini%20Independent%20AV/E12_AV_READING.md) | Gemini draft_noncurrent reading | 95106 | `82d47376c41935c00cf115190f5f6c772e106c679471276cd3dac1fe30069f10` |
+| [`E13_AV_READING.md`](../02%20Sequential%20Readings/Gemini%20Independent%20AV/E13_AV_READING.md) | Gemini draft_noncurrent reading | 96130 | `5e0d181c668e39f523d15afb633a650686089f601fc9fcbc144a78d2e4faa8e5` |
+
 ### 03 Longitudinal Ledgers
 
 | File | Role | Bytes | SHA-256 of Git content |
@@ -109,6 +127,19 @@ assert (count, size, summary.hexdigest()) == (81, 3997338, expected)
 | [`GBC_RELATIONSHIP_LEDGER.md`](../03%20Longitudinal%20Ledgers/GBC_RELATIONSHIP_LEDGER.md) | Working ledger | 26488 | `d6b9085e4818d45666942aa698aa778380516a969529d6bbde79ad1e19806c7a` |
 | [`GBC_V1_TO_V2_CLAIM_REVISION_LEDGER.md`](../03%20Longitudinal%20Ledgers/GBC_V1_TO_V2_CLAIM_REVISION_LEDGER.md) | Ledger | 66588 | `de02a317531ccefbd92301ba125f223b267c281bf8a81eeb2c8bc9be6e5eb412` |
 | [`GBC_VISUAL_FORM_AND_DIRECTION_LEDGER.md`](../03%20Longitudinal%20Ledgers/GBC_VISUAL_FORM_AND_DIRECTION_LEDGER.md) | Ledger | 15133 | `4d16d65222a8ff86b5b15ef935cc36cebc39488c05022c6b2667b9e48ccc9a4d` |
+
+#### 03 Longitudinal Ledgers/Gemini Independent AV
+
+| File | Role | Bytes | SHA-256 of Git content |
+|---|---|---:|---|
+| [`CHARACTER_STATE_HISTORY.md`](../03%20Longitudinal%20Ledgers/Gemini%20Independent%20AV/CHARACTER_STATE_HISTORY.md) | Gemini draft_noncurrent ledger | 59591 | `88a264932174b765903347607a77ec32e2226ec50eadf17a8d7d47188a0b1c79` |
+| [`DIRECTED_RELATIONSHIP_LEDGER.md`](../03%20Longitudinal%20Ledgers/Gemini%20Independent%20AV/DIRECTED_RELATIONSHIP_LEDGER.md) | Gemini draft_noncurrent ledger | 27378 | `2ea53338fcd020dc18c5026c74fd81a308e636804fdc9bebc158358f04612e02` |
+| [`EPISODE_COVERAGE_AND_PROVENANCE_LEDGER.md`](../03%20Longitudinal%20Ledgers/Gemini%20Independent%20AV/EPISODE_COVERAGE_AND_PROVENANCE_LEDGER.md) | Gemini draft_noncurrent ledger | 11668 | `9e0c824dfe44758a401505aaa718401855e2ab1972a2212c390d0116e403cd91` |
+| [`INTER_AGENT_DISAGREEMENTS_AND_ADJUDICATIONS.md`](../03%20Longitudinal%20Ledgers/Gemini%20Independent%20AV/INTER_AGENT_DISAGREEMENTS_AND_ADJUDICATIONS.md) | Gemini draft_noncurrent ledger | 56426 | `5c27d723de249d1cb85cc8b2a8a687add465acc95bd8c9b1d4255131bada89e2` |
+| [`MUSIC_AND_VOCAL_PERFORMANCE_LEDGER.md`](../03%20Longitudinal%20Ledgers/Gemini%20Independent%20AV/MUSIC_AND_VOCAL_PERFORMANCE_LEDGER.md) | Gemini draft_noncurrent ledger | 42188 | `b142146921d390ace7a737f3b3152606671097b49a02dc81beb77aab1f7cf2a4` |
+| [`NARRATIVE_CLAIMS_AND_REVISIONS_LEDGER.md`](../03%20Longitudinal%20Ledgers/Gemini%20Independent%20AV/NARRATIVE_CLAIMS_AND_REVISIONS_LEDGER.md) | Gemini draft_noncurrent ledger | 121481 | `9e3b4c58dd0ac5ec79c31433e7b12cff9932b34bd7227378a05666e463a502ca` |
+| [`UNRESOLVED_EVIDENCE_OBLIGATIONS.md`](../03%20Longitudinal%20Ledgers/Gemini%20Independent%20AV/UNRESOLVED_EVIDENCE_OBLIGATIONS.md) | Gemini draft_noncurrent ledger | 22597 | `da0da8edfc845368cdb32d84e6679332926066c6e94a2a7fb17fbe70c332afa8` |
+| [`VISUAL_AND_PERFORMANCE_MOTIFS_LEDGER.md`](../03%20Longitudinal%20Ledgers/Gemini%20Independent%20AV/VISUAL_AND_PERFORMANCE_MOTIFS_LEDGER.md) | Gemini draft_noncurrent ledger | 17173 | `a477c32ffda9e287d2b1511a20e4f9916e450f33a0faa0b4cb778de4fc1a1dbc` |
 
 ### 04 Specialist Synthesis
 
@@ -139,11 +170,25 @@ assert (count, size, summary.hexdigest()) == (81, 3997338, expected)
 | [`GBC_VISUAL_DIRECTION_CG_ACTING_AND_PERFORMANCE_FORM.md`](../04%20Specialist%20Synthesis/GBC_VISUAL_DIRECTION_CG_ACTING_AND_PERFORMANCE_FORM.md) | Specialist study | 18873 | `61de2f45e8cbe7ce96c9360165523c900d11fa67c18734a2397fec5dba42295a` |
 | [`GBC_YASUE_CHARACTER_MONOGRAPH.md`](../04%20Specialist%20Synthesis/GBC_YASUE_CHARACTER_MONOGRAPH.md) | Supporting portrait | 8417 | `ad794f29bd241dfb2ae72d2be71c7be5459945ed2c08e4fc58820d2cc6a92c03` |
 
+#### 04 Specialist Synthesis/Gemini Independent AV
+
+| File | Role | Bytes | SHA-256 of Git content |
+|---|---|---:|---|
+| [`SERIES_CHARACTER_RECONSTRUCTIONS.md`](../04%20Specialist%20Synthesis/Gemini%20Independent%20AV/SERIES_CHARACTER_RECONSTRUCTIONS.md) | Gemini draft_noncurrent synthesis | 207756 | `d6cdc1f844039ccaf5a8773a7d8b0d556d3e4bc035939884ca3eb2cbc9f9f2c8` |
+| [`SERIES_MUSICAL_DRAMATURGY_AND_AV_AUTHORSHIP.md`](../04%20Specialist%20Synthesis/Gemini%20Independent%20AV/SERIES_MUSICAL_DRAMATURGY_AND_AV_AUTHORSHIP.md) | Gemini draft_noncurrent synthesis | 75865 | `a02d90838e82aee1d70233a4ce06ad5407f5623dc57622bd83f64f940d0e0e07` |
+| [`SERIES_RELATIONSHIPS_AND_ENSEMBLE_SYNTHESIS.md`](../04%20Specialist%20Synthesis/Gemini%20Independent%20AV/SERIES_RELATIONSHIPS_AND_ENSEMBLE_SYNTHESIS.md) | Gemini draft_noncurrent synthesis | 87017 | `cfbfd97fb03e68d9d1a471bb2d7606bf5fa624b8a88118ec5931938a2cef1589` |
+
 ### 05 Full-Series Synthesis
 
 | File | Role | Bytes | SHA-256 of Git content |
 |---|---|---:|---|
 | [`GBC_FULL_SERIES_SYNTHESIS_V2.md`](../05%20Full-Series%20Synthesis/GBC_FULL_SERIES_SYNTHESIS_V2.md) | Series essay | 56349 | `6f19ac491138779e31b0f7b3a702768c5ef785ed5deb74b59f5a4836a1995f09` |
+
+#### 05 Full-Series Synthesis/Gemini Independent AV
+
+| File | Role | Bytes | SHA-256 of Git content |
+|---|---|---:|---|
+| [`SERIES_NARRATIVE_AND_THEMES_SYNTHESIS.md`](../05%20Full-Series%20Synthesis/Gemini%20Independent%20AV/SERIES_NARRATIVE_AND_THEMES_SYNTHESIS.md) | Gemini draft_noncurrent synthesis | 90551 | `a6ede110faf7af77be631c6c5b4a4e0b1a067f8bcae9cfcfa7695e827aaaffc3` |
 
 ### 06 Evidence and Indexes
 
@@ -163,6 +208,14 @@ assert (count, size, summary.hexdigest()) == (81, 3997338, expected)
 | [`GBC_GEMINI_REINSPECTION_QUEUE.md`](../08%20Audits%20and%20Manifests/GBC_GEMINI_REINSPECTION_QUEUE.md) | V2 historical | 35821 | `09fe1277dbc1338b289482cb29fa035b51aee7d645b0ea373c87f1eb59796ac9` |
 | [`GBC_INDEPENDENT_AV_RECONCILIATION.md`](../08%20Audits%20and%20Manifests/GBC_INDEPENDENT_AV_RECONCILIATION.md) | AV decisions | 186827 | `59d31f105df0c29a39be213f997d071f2f7e9cf2dbf0e8ce4831abe8df154b88` |
 | [`GBC_V2_FINAL_AUDIT.md`](../08%20Audits%20and%20Manifests/GBC_V2_FINAL_AUDIT.md) | final audit | 54076 | `e5ce1a503424e562533f36f63b89804cc6caaec73e38cc3ea0e35f90773292d2` |
+
+#### 08 Audits and Manifests/Gemini Independent AV
+
+| File | Role | Bytes | SHA-256 of Git content |
+|---|---|---:|---|
+| [`FINAL_INDEPENDENT_AUDIT.md`](../08%20Audits%20and%20Manifests/Gemini%20Independent%20AV/FINAL_INDEPENDENT_AUDIT.md) | Gemini draft_noncurrent audit | 58626 | `5ebbfee8dc657705e5a58bc181cd5b3e929e1f61e7f7e01c7d7b165a66815ed6` |
+| [`FREEZE_AND_HANDOFF_MANIFEST.md`](../08%20Audits%20and%20Manifests/Gemini%20Independent%20AV/FREEZE_AND_HANDOFF_MANIFEST.md) | Gemini draft_noncurrent freeze manifest | 36190 | `f1b995c046f4a0838e3b63ff83bda669972b8728f2eab7ee9ea4c67a78ab8e18` |
+| [`synthesis_session_registry.json`](../08%20Audits%20and%20Manifests/Gemini%20Independent%20AV/synthesis_session_registry.json) | Gemini provenance session registry | 1458 | `c168d83f01f69b04c7fb0668501fbab3d590fccb6e47293752a155c134db6a80` |
 
 ### 90 Legacy and Superseded/V1
 
@@ -189,4 +242,4 @@ assert (count, size, summary.hexdigest()) == (81, 3997338, expected)
 
 | File | Role | Bytes | SHA-256 of Git content |
 |---|---|---:|---|
-| [`CURRENT_STATE_AND_CORPUS_MAP.md`](../CURRENT_STATE_AND_CORPUS_MAP.md) | Entrypoint | 96232 | `bd24c1f2bf6ad636c2bf0b1611ecdd1b29d25c274743634ebe7ef521688657ed` |
+| [`CURRENT_STATE_AND_CORPUS_MAP.md`](../CURRENT_STATE_AND_CORPUS_MAP.md) | Entrypoint | 98823 | `2e6530b833f593628e8a7caaddc1cacad1f7a500c8cdad7c6278906b17344ae9` |

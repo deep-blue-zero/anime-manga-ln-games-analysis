@@ -2,40 +2,43 @@
 series: LLS
 artifact_type: corpus_map
 artifact_role: CURRENT_STATE_AND_CORPUS_MAP
-generation: V2.4
+generation: V2.5
 status: active_provisional
-source_boundary: technical source lock S1E01-S3E12; historical V2 through S3E08, GPT audit and reconciliation accepted through S3E01 (25/32 historical audits and 25/36 reconciliations), Season 2 checkpoint verified in main at 51e40ee, S3E01 publication and branch checks pending at preparation
+source_boundary: technical lock S1E01-S3E12, Japanese television episodes through S3E12, 32 historical audits, four new GPT readings, 36 reconciliations and three season checkpoints
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 mutable_in_place: true
 project_initialization:
   status: canonical
-  architecture_lifecycle: EVOLVING
+  architecture_lifecycle: STABILIZED
   governing_method: 00 Frameworks/LoveLiveSuperstar_Analytical_Method_V2.md
   synthesis_architecture: 00 Frameworks/LoveLiveSuperstar_Multi_Document_Architecture_V2.md
   method_status: canonical
   source_reconnaissance_complete: true
   required_ledgers_initialized: true
   sequential_analysis_lock: OPEN
-  next_permitted_operation: S3E02_AUDIT
+  next_permitted_operation: NONE
 sequential_execution:
   mode: continuous_sequential
   unit_type: episode
   authorized_start: S1E01
   terminal_boundary: S3E12
-  committed_high_water_mark: S3E01
-  analytically_accepted_high_water_mark: S3E01
-  next_candidate_operation: S3E02_AUDIT
-  checkpoint_publication: S3E01_pending_at_authoring
+  committed_high_water_mark: S3E12
+  analytically_accepted_high_water_mark: S3E12
+  next_candidate_operation: NONE
+  checkpoint_publication: S3E12_verified_merged_PR_968
+  season3_checkpoint_status: accepted_in_this_edition
   season1_checkpoint_status: accepted_committed_and_verified_merged
   season2_checkpoint_status: accepted_committed_and_verified_merged
-  next_reading_gate: Begin the S3E02 audit after the Repository integration audit passes for the final S3E01 branch head including any housekeeping child. PR review and merge may remain pending.
+  next_reading_gate: No further television unit. Supplementary admission requires separate authorization and supplied sources.
   confirmation_between_units: false
-  run_state: active
+  run_state: completed
 independent_av_run:
   run_id: LLS-V24-IND-AV-01
-  state: COMPLETED_FROZEN_AWAITING_RECONCILIATION
+  state: COMPLETED_FROZEN
+  state_at_freeze: COMPLETED_FROZEN_AWAITING_RECONCILIATION
+  subsequent_comparison: 36 episodes and three checkpoints reconciled in V2.4. Phase A separately covers the retrospective.
   authorized_scope: S1E01-S3E12
   accepted_units: 36
   committed_high_water_mark: S3E12
@@ -43,14 +46,24 @@ independent_av_run:
   run_state: completed
   pilot_status: PASSED_AND_CLOSED_S1E01
   source_capability: VERIFIED_ON_S1E01_PILOT
-  activation: ACTIVE_CONTINUOUS_SEQUENTIAL_INDEPENDENT_LANE
+  activation: COMPLETED
+  activation_at_start: ACTIVE_CONTINUOUS_SEQUENTIAL_INDEPENDENT_LANE
+supplemental_execution:
+  current_state: CLOSED_AWAITING_AUTHORIZATION
+  other_narrative_admission: NOT_AUTHORIZED
 ---
 
 # Love Live! Superstar!! — Current State and Corpus Map
 
-The [S3E01 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E01_GPT_AUDIT_RECONCILIATION_V2_4.md) brings accepted coverage to **25/32 historical audits and 25/36 reconciliations**. Mei names the gap in the group and Shiki proposes making it up in practice. Kanon hears the eight, applauds Margarete and offers her application to the second club. Margarete asks a startled question. Membership is still undecided. [S3E01 evidence](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e01-source-note). This record precedes publication of S3E01 and verification of the final branch head. Begin the S3E02 audit after the Repository integration audit passes for the final S3E01 branch head including any housekeeping child. PR review and merge may remain pending.
+## Television synthesis
 
-Preserved independent-lane closure: **V2.4 architecture adopted; independent audiovisual run `LLS-V24-IND-AV-01` COMPLETED AND FULLY FROZEN (`S1E01–S3E12`, 36/36 independent episode units, Season 1–3 independent checkpoints, and full S1–S3 independent retrospective synthesis all frozen in the `draft_noncurrent` lane prior to any cross-run V2 comparison). Existing V2 analysis remains through S3E08, musical-dramaturgy backfill through S3E02, and the S3E09 continuation hold remains ACTIVE.**
+**Phase A is authorized and in production.** The [two candidate assessments](../07%20Audits%20and%20Manifests/LLS_PHASE_A_PRODUCTION.md#5-qualification) set the portrait obligations. Consolidate each evidence set, prepare the portraits and test them on their own and against their witnesses. Read the [production manifest and input inventory](../07%20Audits%20and%20Manifests/LLS_PHASE_A_PRODUCTION.md) for responsibilities, order, review and freeze requirements. The [release contract](../00%20Frameworks/LLS_TELEVISION_AND_SUPPLEMENTARY_RELEASES.md) distinguishes the finished television reading from the analytical release. The latter still requires reviewed portraits, specialists, models, convergence and publication. No new unit is queued. Phase B awaits separate owner authorization and supplied materials. Phase C depends on accepted findings from Phase B.
+
+**The 36-episode run is complete through S3E12.** The [episode register](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md#episode-completion) links each audit or new reading to its reconciliation, decision range, music entries and audited publication. [S3E12](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/968) passed the [integration audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49532785277) at aec4f8522 with [no housekeeping change](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49534121545) and merged at [040476028](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/0404760285ae41535718094dd2030ea0ab617288).
+
+Read the [Season 3 checkpoint](../03%20Season%20Checkpoints/LLS_SEASON3_FROZEN_CHECKPOINT.md) with its [comparison and accepted changes](../03%20Season%20Checkpoints/LLS_SEASON3_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md). Liella!’s six continuing members already have a practice to run. The five graduating founders can still ask them to stop and listen. For the distinction between succession and a performance by the new group, see the [music comparison](../06%20Evidence%20and%20Indexes/LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#season-three-listeners). The [season evidence](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#season-three-review), [decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md#season-three-decisions) and [late caption checks](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#late-caption-reach) preserve the differences between the readings and the remaining limits. The checkpoint [merged in PR 971](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/971). [PR 977](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/977) disambiguated Ren’s two early Season 2 rules. Both changes are in the Phase A basis.
+
+**Historical independent-run closure.** V2.4 architecture adopted. Independent audiovisual run `LLS-V24-IND-AV-01` COMPLETED AND FULLY FROZEN (`S1E01–S3E12`, 36/36 independent episode units, Season 1–3 independent checkpoints, and full S1–S3 independent retrospective synthesis all frozen in the `draft_noncurrent` lane prior to any cross-run V2 comparison). At that closure V2 was at S3E08, Music at S3E02 and continuation still held. The subsequent audit is recorded below.
 
 ## Current authority
 
@@ -58,8 +71,8 @@ The canonical analytical root is `series/love-live-superstar/` in `deep-blue-zer
 
 | Responsibility | Governing route |
 |---|---|
-| Governing analytical method | [LoveLiveSuperstar_Analytical_Method_V2.md](../00%20Frameworks/LoveLiveSuperstar_Analytical_Method_V2.md), **V2.4** |
-| Synthesis/corpus architecture | [LoveLiveSuperstar_Multi_Document_Architecture_V2.md](../00%20Frameworks/LoveLiveSuperstar_Multi_Document_Architecture_V2.md), **V2.4** |
+| Governing analytical method | [LoveLiveSuperstar_Analytical_Method_V2.md](../00%20Frameworks/LoveLiveSuperstar_Analytical_Method_V2.md), **V2.5** |
+| Synthesis/corpus architecture | [LoveLiveSuperstar_Multi_Document_Architecture_V2.md](../00%20Frameworks/LoveLiveSuperstar_Multi_Document_Architecture_V2.md), **V2.5** |
 | Continuous-AV observation | [LoveLiveSuperstar_Continuous_AV_Companion_Method_V2.md](../00%20Frameworks/LoveLiveSuperstar_Continuous_AV_Companion_Method_V2.md) |
 | Claim-specific reconciliation | [LoveLiveSuperstar_AV_Reconciliation_Profile_V2.md](../00%20Frameworks/LoveLiveSuperstar_AV_Reconciliation_Profile_V2.md) |
 | Candidate run, responsibilities and activation checks | [LLS_V2_4_AV_EXECUTION_PLAN.md](../07%20Audits%20and%20Manifests/LLS_V2_4_AV_EXECUTION_PLAN.md) |
@@ -71,29 +84,29 @@ The canonical analytical root is `series/love-live-superstar/` in `deep-blue-zer
 ## Boundaries and gate state
 
 - Technical source inventory/lock: **S1E01–S3E12, 36/36 bundles**. Inventory-level reconnaissance is complete; this does not verify today's media accessibility or any worker's perceptual capability.
-- Current canonical episode/semantic boundary: **S1E01–S3E08, 32/36 readings**. S3E09–S3E12 are not admitted to this V2 reading sequence.
-- Musical-dramaturgy backfill: **S1E01–S3E02 complete, 26/32 admitted episodes**. Remaining backfill: **S3E03–S3E08, six episodes**.
-- Frozen Season-1 horizon: **S1E01–S1E12**. Frozen Season-2 horizon: **S1E01–S2E12**. Neither checkpoint is rewritten by this amendment.
-- **S3E09 continuation hold: ACTIVE.** Its existing backfill-plus-audit release condition remains binding.
-- **Prospective architecture gate: OPEN (`SEQUENTIAL_ANALYSIS_LOCK = OPEN`).** Independent V2.4 audiovisual run (`LLS-V24-IND-AV-01`, `S1E01–S3E12`, committed independent high-water mark `S3E12`, next unit `NONE`) completed in the noncurrent lane while preserving all 32 accepted historical V2 readings and the historical V2 S3E09 continuation hold.
-- **Independent AV candidate (`LLS-V24-IND-AV-01`) — COMPLETED_FROZEN_AWAITING_RECONCILIATION.** All 36 candidate readings retain their original source horizons and remain [draft_noncurrent](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/). The five cumulative homes contain accepted GPT reconciliation deltas through S3E01. The [second-season checkpoint delta](../03%20Season%20Checkpoints/LLS_SEASON2_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md) was integrated through [PR 914](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/914). Begin the S3E02 audit after the Repository integration audit passes for the final S3E01 branch head including any housekeeping child. PR review and merge may remain pending.
+- The admitted V2 episode evidence reaches **S3E12**. 32/32 historical audits, 4/4 new GPT readings and 36/36 reconciliations.
+- The [music readback](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md#music-continuation-release) verified 243 records across all 32 admitted episodes. All six assigned backfills are complete.
+- The three GPT checkpoints are frozen at S1E12, S2E12 and S3E12. The [Season 1](../03%20Season%20Checkpoints/LLS_SEASON1_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md), [Season 2](../03%20Season%20Checkpoints/LLS_SEASON2_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md) and [Season 3](../03%20Season%20Checkpoints/LLS_SEASON3_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md) deltas retain the earlier propositions alongside the accepted changes.
+- The S3E09 hold was released at [41affdc18](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/41affdc18e17bc3afcd98af6f50ec70dcc628b24) before the new readings. Historical hold statements below describe earlier checkpoints.
+- The architectural lock remains OPEN. The sequential run has reached its terminal boundary with no next unit. A further reading requires a new instruction.
+- **Independent AV run `LLS-V24-IND-AV-01`** remains frozen and [draft_noncurrent](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/). The comparisons retain the horizons of all 36 readings. The five cumulative homes contain the accepted updates. The separate independent retrospective has no authority in this run.
 - Newly accepted interpretations use **PRESERVE / STRENGTHEN / REVISE / DOWNGRADE / REJECT / OPEN** transitions. Existing readings, checkpoints and ledgers remain recoverable; AV observations are contestable evidence rather than automatic corrections.
 
 ## Existing musical-dramaturgy backfill
 
 - Migration trigger: S3E08 pilot showed that internal performance form can carry load-bearing dramatic information not preserved by plot/lyric-level episode prose.
-- The [Music event index](../06%20Evidence%20and%20Indexes/LLS_MUSICAL_DRAMATURGY_LEDGER.md) and [Volume 02, full analyses for S2E04–S3E01](../06%20Evidence%20and%20Indexes/LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md) form one ledger. The backfill reaches S3E02.
+- The [Music event index](../06%20Evidence%20and%20Indexes/LLS_MUSICAL_DRAMATURGY_LEDGER.md) and [Volume 02, full analyses for S2E04–S3E12](../06%20Evidence%20and%20Indexes/LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md) form one ledger. The backfill ends at S3E08. The complete episode sequence contains 287 musical events through S3E12.
 - Canonical home: `06 Evidence and Indexes`.
 - Working/reanalysis home: `04 Retrospective Music and Performance`.
 - Significance screening: **M0 incidental / M1 supportive / M2 diagnostic / M3 state-changing**.
 - Required backfill order: **S1E01 → ... → S1E12 → S2E01 → ... → S2E12 → S3E01 → ... → S3E08**.
 - Frozen Season-1 and Season-2 checkpoints remain immutable. Backfill pressure routes through **PRESERVE / STRENGTHEN / REVISE / DOWNGRADE / REJECT / OPEN**.
-- Unlock condition for S3E09: backfill ledger current through S3E08 + integration/readback audit complete.
-- Backfill completed: **S1E01-S3E02** (Season 1 and Season 2 complete; Season 3 current through S3E02 under V2.3).
+- The accepted ledger through S3E08 and the [integration and readback audit](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md#music-continuation-release) satisfy the two release conditions.
+- Backfill completed through **S3E08**. The first two seasons remain closed. The reconciled analyses through S3E08 use V2.4.
 
 Detailed backfill findings and their original source-verification records are preserved in [the project changelog](LLS_PROJECT_CHANGELOG.md#preserved-block-v23-musical-dramaturgy-backfill-record). The canonical analytical event home remains the musical-dramaturgy ledger.
 
-- Next backfill scope: **S3E03**.
+- The same ledger continues prospectively through **S3E12**. The backfill boundary stays at S3E08.
 
 
 ## Phase 0 completion
@@ -114,22 +127,22 @@ These are the recorded Phase-0 source-lock results, not a new V2.4 media-access 
 
 ## Accepted readings and frozen checkpoints
 
-The 32 accepted V2 readings remain under [02 Episode Deep Readings](../02%20Episode%20Deep%20Readings/): S1E01–S1E12, S2E01–S2E12 and S3E01–S3E08. Each retains its own original prospective boundary and actual historical method. V2.4 changes future execution requirements; it does not claim those historical readings already used independent specialists or continuous video.
+The 32 historical [V2 readings](../02%20Episode%20Deep%20Readings/) retain their original horizons and methods through S3E08. The new V2.4 continuation reaches the [S3E12 reading](../02%20Episode%20Deep%20Readings/Season%203/LLS_S3E12_DEEP_READING_V2.md). Read its frozen pre-comparison analysis with the [S3E12 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E12_GPT_AUDIT_RECONCILIATION_V2_4.md). For the complete accepted sequence use the [evidence index](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md) and [continuation](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md).
 
-[Season 1](../03%20Season%20Checkpoints/LLS_SEASON1_FROZEN_CHECKPOINT.md) remains frozen at S1E12; [Season 2](../03%20Season%20Checkpoints/LLS_SEASON2_FROZEN_CHECKPOINT.md) remains frozen at S2E12. Later interpretations enter attributable deltas, errata or successor analyses. In the noncurrent independent V2.4 lane (`LLS-V24-IND-AV-01`), candidate checkpoints are frozen at [LLS_SEASON1_INDEPENDENT_AV_CHECKPOINT_V2_4.md](../03%20Season%20Checkpoints/Independent%20AV%20V2.4/LLS_SEASON1_INDEPENDENT_AV_CHECKPOINT_V2_4.md) (`S1E01–S1E12`), [LLS_SEASON2_INDEPENDENT_AV_CHECKPOINT_V2_4.md](../03%20Season%20Checkpoints/Independent%20AV%20V2.4/LLS_SEASON2_INDEPENDENT_AV_CHECKPOINT_V2_4.md) (`S1E01–S2E12`, frozen prior to opening `S3E01`), and [LLS_SEASON3_INDEPENDENT_AV_CHECKPOINT_V2_4.md](../03%20Season%20Checkpoints/Independent%20AV%20V2.4/LLS_SEASON3_INDEPENDENT_AV_CHECKPOINT_V2_4.md) (`S1E01–S3E12`), together with the full-series independent retrospective synthesis [LLS_INDEPENDENT_AV_RETROSPECTIVE_SYNTHESIS_V2_4.md](../04%20Retrospective%20Music%20and%20Performance/Independent%20AV%20V2.4/LLS_INDEPENDENT_AV_RETROSPECTIVE_SYNTHESIS_V2_4.md) (`S1E01–S3E12`, frozen prior to any cross-run V2 comparison; all four `draft_noncurrent`, `do_not_use_as_current_authority: true`). The prior entrypoint's detailed episode and lifecycle history is preserved [verbatim in the changelog](LLS_PROJECT_CHANGELOG.md#preserved-block-v21v22-reading-lifecycle-and-checkpoint-record).
+The GPT checkpoints for [Season 1](../03%20Season%20Checkpoints/LLS_SEASON1_FROZEN_CHECKPOINT.md), [Season 2](../03%20Season%20Checkpoints/LLS_SEASON2_FROZEN_CHECKPOINT.md) and [Season 3](../03%20Season%20Checkpoints/LLS_SEASON3_FROZEN_CHECKPOINT.md) retain their own horizons. Later interpretations belong in attributable deltas. In the noncurrent independent V2.4 lane (`LLS-V24-IND-AV-01`), candidate checkpoints are frozen at [LLS_SEASON1_INDEPENDENT_AV_CHECKPOINT_V2_4.md](../03%20Season%20Checkpoints/Independent%20AV%20V2.4/LLS_SEASON1_INDEPENDENT_AV_CHECKPOINT_V2_4.md) (`S1E01–S1E12`), [LLS_SEASON2_INDEPENDENT_AV_CHECKPOINT_V2_4.md](../03%20Season%20Checkpoints/Independent%20AV%20V2.4/LLS_SEASON2_INDEPENDENT_AV_CHECKPOINT_V2_4.md) (`S1E01–S2E12`, frozen prior to opening `S3E01`), and [LLS_SEASON3_INDEPENDENT_AV_CHECKPOINT_V2_4.md](../03%20Season%20Checkpoints/Independent%20AV%20V2.4/LLS_SEASON3_INDEPENDENT_AV_CHECKPOINT_V2_4.md) (`S1E01–S3E12`), together with the full-series independent retrospective synthesis [LLS_INDEPENDENT_AV_RETROSPECTIVE_SYNTHESIS_V2_4.md](../04%20Retrospective%20Music%20and%20Performance/Independent%20AV%20V2.4/LLS_INDEPENDENT_AV_RETROSPECTIVE_SYNTHESIS_V2_4.md) (`S1E01–S3E12`, frozen prior to any cross-run V2 comparison; all four `draft_noncurrent`, `do_not_use_as_current_authority: true`). The prior entrypoint's detailed episode and lifecycle history is preserved [verbatim in the changelog](LLS_PROJECT_CHANGELOG.md#preserved-block-v21v22-reading-lifecycle-and-checkpoint-record).
 
 ## Existing character-modeling infrastructure
 
-The following mutable ledgers now have canonical homes under `06 Evidence and Indexes` and are updated through S3E08:
+The following mutable ledgers in `06 Evidence and Indexes` carry accepted updates through S3E12.
 
 - [LLS_CHARACTER_STATE_LEDGER.md](../06%20Evidence%20and%20Indexes/LLS_CHARACTER_STATE_LEDGER.md)
 - [LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md](../06%20Evidence%20and%20Indexes/LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md)
 - [LLS_CHARACTER_VOICE_MODEL_LEDGER.md](../06%20Evidence%20and%20Indexes/LLS_CHARACTER_VOICE_MODEL_LEDGER.md)
 - [LLS_RELATIONSHIP_CONDITIONING_MATRIX.md](../06%20Evidence%20and%20Indexes/LLS_RELATIONSHIP_CONDITIONING_MATRIX.md)
 
-They are **active_provisional** cumulative infrastructure. Episode deep readings remain the local interpretive authority; the ledgers normalize that evidence for longitudinal character reconstruction, speech modeling, and later novel-situation probes.
+The four character ledgers remain **active_provisional**. Read the episode analyses with their reconciliations for the original evidence and its corrections. The ledgers trace the changes across episodes.
 
-All four ledgers remain registered against both frozen seasonal authorities: [LLS_SEASON1_FROZEN_CHECKPOINT.md](../03%20Season%20Checkpoints/LLS_SEASON1_FROZEN_CHECKPOINT.md) and [LLS_SEASON2_FROZEN_CHECKPOINT.md](../03%20Season%20Checkpoints/LLS_SEASON2_FROZEN_CHECKPOINT.md). The musical-dramaturgy ledger is the fifth existing cumulative home and retains its distinct S3E02 backfill boundary.
+The four character ledgers are registered against all three [season checkpoints](#accepted-readings-and-frozen-checkpoints). The [Music ledger](../06%20Evidence%20and%20Indexes/LLS_MUSICAL_DRAMATURGY_LEDGER.md) is the fifth cumulative home. Its event index and [backfill status](#existing-musical-dramaturgy-backfill) distinguish retrospective coverage from the new readings.
 
 Modeling rule:
 
@@ -162,12 +175,12 @@ Derived analytical objects with independent value, such as annotated comparison 
 
 ## Analytical responsibility lanes
 
-- `00 Frameworks` — V2.4 governing method/architecture and AV companion/reconciliation profile.
+- `00 Frameworks` — V2.5 method, architecture and release contract, with the V2.4 AV companion and reconciliation profile.
 - `01 Source Lock and Inventory` — completed Phase 0 inventories, hashes, source locks, anomaly ledger, and this mutable current-state entrypoint.
 - `02 Episode Deep Readings` — canonical sealed sequential analyses, split by season.
-- `03 Season Checkpoints` — existing frozen S1/S2 prospective syntheses; S3 checkpoint remains future work.
+- `03 Season Checkpoints` — three frozen GPT checkpoints, their attributable deltas and the separate noncurrent AV accounts.
 - `04 Retrospective Music and Performance` — cross-episode recurrence/comparison, improved-tooling reanalysis, or genuine source-unavailable backfill; not a substitute for episode-local audio review.
-- `05 Specialist Synthesis` — planned individual character monographs plus cohort, institution, music, visual and ethics/future syntheses; qualification decisions route through the named audit home.
+- `05 Specialist Synthesis` — noncurrent research packages during Phase A and topical homes for the reviewed edition. The named audit home retains current qualification authority.
 - `06 Evidence and Indexes` — five existing cumulative ledgers plus the initialized AV evidence/reconciliation index and primary-source locator/claim-revision ledger.
 - `07 Audits and Manifests` — AV execution plan, character-monograph qualification decisions and later evidence/contradiction/release audits.
 - `08 Full-Series Synthesis and Release` — mature retrospective synthesis and final package.
@@ -184,15 +197,15 @@ The recoverable first-pass transcript-derived corpus is preserved under:
 
 ## Next operations and limits
 
-0. **The S3E02 audit is next.** Begin the S3E02 audit after the Repository integration audit passes for the final S3E01 branch head including any housekeeping child. PR review and merge may remain pending. The S3E09 hold remains in force through the S3E03–S3E08 music backfills and their integration readback. Stop after the required Season 3 closure, before supplements.
+**Sequential work has ended.** All 36 episode comparisons and three season checkpoints have reached the five cumulative homes. See [completion and remaining limits](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md#episode-completion). The separate 20 December 2026 instruction authorizes [Phase A](#television-synthesis) through release. It changes no source frontier. The architectural lock remains OPEN and both completed runs retain NONE as their next source operation.
 
-1. **Current active independent-lane operation: `NONE` (`LLS-V24-IND-AV-01` COMPLETED AND FULLY FROZEN across `S1E01–S3E12`, high-water mark `S3E12`).** Substantive pilot [LLS_S1E01_INDEPENDENT_AV_DEEP_READING_V2_4.md](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/LLS_S1E01_INDEPENDENT_AV_DEEP_READING_V2_4.md) and all subsequent episode units through `S3E12` (36/36), together with the Season 1–3 independent checkpoints and the full S1–S3 independent retrospective synthesis [LLS_INDEPENDENT_AV_RETROSPECTIVE_SYNTHESIS_V2_4.md](../04%20Retrospective%20Music%20and%20Performance/Independent%20AV%20V2.4/LLS_INDEPENDENT_AV_RETROSPECTIVE_SYNTHESIS_V2_4.md), passed full blind freeze, specialist integration, adversarial critical source verification, and readback under the [V2.4 execution plan](../07%20Audits%20and%20Manifests/LLS_V2_4_AV_EXECUTION_PLAN.md) and [AV evidence index](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md), establishing the complete frozen independent baseline ready for future governed cross-run V2 comparison.
-2. **The first outstanding music backfill is S3E03.** Complete the S3E02 audit before opening that unit. Keep each historical horizon intact through S3E08.
-3. **Forward V2 reading remains held at S3E08.** S3E09 is not the next permitted reading. Removing the original continuation hold requires backfill through S3E08 and the integration/readback audit; any subsequent reading also needs the applicable OPEN architecture gate, actual authorized bounds and capability checks. An independent-run folder, a provider reset, or a noncurrent label does not by itself admit S3E09–S3E12 or bypass this hold.
+1. **Current active independent-lane operation: `NONE` (`LLS-V24-IND-AV-01` COMPLETED AND FULLY FROZEN across `S1E01–S3E12`, high-water mark `S3E12`).** Substantive pilot [LLS_S1E01_INDEPENDENT_AV_DEEP_READING_V2_4.md](../02%20Episode%20Deep%20Readings/Independent%20AV%20V2.4/LLS_S1E01_INDEPENDENT_AV_DEEP_READING_V2_4.md) and all subsequent episode units through `S3E12` (36/36), together with the Season 1–3 independent checkpoints and the full S1–S3 independent retrospective synthesis [LLS_INDEPENDENT_AV_RETROSPECTIVE_SYNTHESIS_V2_4.md](../04%20Retrospective%20Music%20and%20Performance/Independent%20AV%20V2.4/LLS_INDEPENDENT_AV_RETROSPECTIVE_SYNTHESIS_V2_4.md), passed full blind freeze, specialist integration, adversarial critical source verification, and readback under the [V2.4 execution plan](../07%20Audits%20and%20Manifests/LLS_V2_4_AV_EXECUTION_PLAN.md) and [AV evidence index](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md), establishing the independent baseline. The 36 episode and three season comparisons are complete.
+2. Preserve all prior freezes, the decision history and the separate independent lane. For the current Season 3 reading use [the delta](../03%20Season%20Checkpoints/LLS_SEASON3_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md) with [the prior GPT freeze](../03%20Season%20Checkpoints/LLS_SEASON3_FROZEN_CHECKPOINT.md).
+3. The historical continuation lock ended after the verified S3E08 backfill and its [integration and readback audit](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md#music-continuation-release). The independent high-water mark has no role in admitting new V2 episodes.
 
 The historical S3E09 pressure-test questions remain available in [the preserved next-operation record](LLS_PROJECT_CHANGELOG.md#preserved-block-superseded-s3e09-next-operation-text-and-deferred-questions). Its old command to begin S3E09 is superseded by the present state above. Read those questions only in a context permitted to see the existing V2 conclusions; keep them out of the independent observation packet before its freeze barrier.
 
-Recommended reasoning for architectural reconciliation and music backfill: **`DEEP_SYNTHESIS`**, with actual model/surface/capability selection recorded at execution time under the repository reasoning and capability policies.
+The dated checkpoints below record earlier states of the project. For current conclusions follow the [episode and season register](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md#episode-completion). Earlier line locators belong to the editions in which they were made. Use the linked commits and stable record IDs when later corrections have shifted lines.
 
 ## Season 1 GPT reconciliation — latest current frontier
 
@@ -356,3 +369,125 @@ The [S3E01 decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATO
 The [Season 2 checkpoint](../03%20Season%20Checkpoints/LLS_SEASON2_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md) was committed at [c5896e3](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/c5896e38d7c93b0e73e8742a5c70a8a2a75009b1) and [passed before the S3E01 audit began](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49097935455). After main was brought into the series branch, [PR 914](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/914) passed [at e9e6736](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49107714302) and merged. The [main audit at 51e40ee](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49108494590) passed with the same Superstar tree.
 
 This record precedes publication of S3E01 and verification of the final branch head. Begin the S3E02 audit after the Repository integration audit passes for the final S3E01 branch head including any housekeeping child. PR review and merge may remain pending. The S3E09 hold remains in force through the S3E03–S3E08 music backfills and their integration readback. Stop after the required Season 3 closure, before supplements.
+
+## 2026-12-13 S3E02 reconciliation checkpoint
+
+The [S3E02 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E02_GPT_AUDIT_RECONCILIATION_V2_4.md) brings accepted coverage to **26/32 historical audits and 26/36 reconciliations**. Tomari, Kanon and Margarete perform as a trio. The counter shows viewers. The chance of a guest appearance depends on likes. The number gives Margarete a reason to talk about pleasure again and Tomari material for an inquiry she has yet to finish. [S3E02 evidence](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e02-source-note).
+
+The [S3E02 decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s3e02-accepted-source-specific-records) add 162 records, `LLS-CR-2690`–`LLS-CR-2851`. The transitions comprise 17 PRESERVE, 74 STRENGTHEN, 60 REVISE, 8 DOWNGRADE, 1 REJECT, 2 OPEN. The original readings and frozen season checkpoints retain their original bytes.
+
+The [S3E01 checkpoint](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/bfea03cbdde6a1b6712c4aef00e13ef68dbbce16) [passed before S3E02 opened](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49156879836). [PR 926](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/926) subsequently included main and passed [on its final head e71e619](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49159832173). Its [merge 05c6712](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49160731123) passed on main. All three have the same Superstar tree.
+
+This record precedes publication of S3E02 and verification of the final branch head. Begin the S3E03 audit after the Repository integration audit passes for the final S3E02 branch head including any housekeeping child. PR review and merge may remain pending. The S3E09 hold remains in force through the S3E03–S3E08 music backfills and their integration readback. Stop after the required Season 3 closure, before supplements.
+
+## 2026-12-13 S3E03 reconciliation checkpoint
+
+The [S3E03 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E03_GPT_AUDIT_RECONCILIATION_V2_4.md) brings accepted coverage to **27/32 historical audits and 27/36 reconciliations**. Chisato drops the requirement that a center should have the power to attract. Mei offers to help lead. Shiki steps into the light with seven others at Yoyogi. The trio cannot appear there as guests but can watch them. The final like count and who turns up for the next practice remain open. [S3E03 evidence](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e03-source-note).
+
+The [S3E03 decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e03-accepted-source-specific-records) add 175 records, `LLS-CR-2852`–`LLS-CR-3026`. The transitions comprise 6 PRESERVE, 92 STRENGTHEN, 59 REVISE, 9 DOWNGRADE, 5 REJECT, 4 OPEN. The original readings and frozen season checkpoints retain their original bytes.
+
+The [S3E02 checkpoint](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/76f587de02cd30bda7c17e72744063cb5077f77a) [passed before S3E03 opened](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49175399961). [Housekeeping](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49176233170) left that head unchanged. [PR 929](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/929) was open at admission. Its [later branch head](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49176809494) `c1419aef7` and [merge to main](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49178018710) `aed3c1e09` passed. The Superstar tree was unchanged. The automated review reported an exhausted code-review allowance and gave no substantive assessment.
+
+This record precedes publication of S3E03 and verification of the final branch head. Begin the S3E04 audit after the Repository integration audit passes for the final S3E03 branch head including any housekeeping child. PR review and merge may remain pending. The S3E09 hold remains in force through the S3E03–S3E08 music backfills and their integration readback. Stop after the required Season 3 closure, before supplements.
+
+## 2026-12-14 S3E04 reconciliation checkpoint
+
+The [S3E04 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E04_GPT_AUDIT_RECONCILIATION_V2_4.md) brings accepted coverage to **28/32 historical audits and 28/36 reconciliations**. The final made Natsumi want to sing there again. Hearing Shiki gives her a reason to look for a new light. Tomari passes on the book according to Kinako. The four put their reply on display. Natsumi asks to be watched, while the answer to that request and the choice of a single Yuigaoka entry remain open. [S3E04 evidence](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e04-source-note).
+
+The [S3E04 decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e04-accepted-source-specific-records) add 179 records, `LLS-CR-3027`–`LLS-CR-3205`. The transitions comprise 17 PRESERVE, 98 STRENGTHEN, 54 REVISE, 5 DOWNGRADE, 1 REJECT, 4 OPEN. The original readings and frozen season checkpoints retain their original bytes.
+
+The [S3E03 reading](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/aa590de25dd3a1f901aa1185335fc1bc04ddd7c0) [passed](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49192701785). The [index repair](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/5d3ac4b1b784e56537bc4c437c9626c5570341c0) [passed before S3E04 opened](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49193465945). [Housekeeping](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49194604131) left it unchanged. [PR 931](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/931) was then open. The [subsequent branch head](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49199480859) `b23cd64f5` and [merge](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49200400365) `a80d3cd36` also passed with the same Superstar tree.
+
+This record precedes publication of S3E04 and verification of the final branch head. Begin the S3E05 audit after the Repository integration audit passes for the final S3E04 branch head including any housekeeping child. PR review and merge may remain pending. The S3E09 hold remains in force through the S3E03–S3E08 music backfills and their integration readback. Stop after the required Season 3 closure, before supplements.
+
+## 2026-12-14 S3E05 reconciliation checkpoint
+
+The [S3E05 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E05_GPT_AUDIT_RECONCILIATION_V2_4.md) brings accepted coverage to **29/32 historical audits and 29/36 reconciliations**. Keke wants to see her three years through. Kanon argues for a victory obtained under good conditions for both groups and presses a teammate to travel. Keke’s solo answers the search. Her sister asks for participation in a festival, then for help. Kanon asks what she means. [S3E05 evidence](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e05-source-note).
+
+The [S3E05 decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e05-accepted-source-specific-records) add 167 records, `LLS-CR-3206`–`LLS-CR-3372`. The transitions comprise 23 PRESERVE, 81 STRENGTHEN, 47 REVISE, 8 DOWNGRADE, 5 REJECT, 3 OPEN. The original readings and frozen season checkpoints retain their original bytes.
+
+The [S3E04 reading](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/e3356d3076e86c3be7d8cfd01688f123e30d76e1) was followed by integration of intervening main and the [map correction](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/9026e2b672cd765b7deceb58c18425e86c7b5093). The [corrected head](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49236792378) passed and [housekeeping](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49237974040) left it unchanged. [PR 941](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/941) was open at admission of S3E05. The [merge into main](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49241387435) `d1c482cea` also passed with the same Superstar tree.
+
+This record precedes publication of S3E05 and verification of the final branch head. Begin the S3E06 audit after the Repository integration audit passes for the final S3E05 branch head including any housekeeping child. PR review and merge may remain pending. The S3E09 hold remains in force through the S3E03–S3E08 music backfills and their integration readback. Stop after the required Season 3 closure, before supplements.
+
+## 2026-12-14 S3E06 reconciliation checkpoint
+
+The [S3E06 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E06_GPT_AUDIT_RECONCILIATION_V2_4.md) brings accepted coverage to **30/32 historical audits and 30/36 reconciliations**. Keke tells her parents about university in Beijing and later asks them to keep watching her onstage. Kanon names Vienna for herself. A center for eight becomes the center of eleven in Shanghai. The exception is for today. [S3E06 evidence](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e06-source-note).
+
+The [S3E06 decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e06-accepted-source-specific-records) add 127 records, `LLS-CR-3373`–`LLS-CR-3499`. The transitions comprise 11 PRESERVE, 69 STRENGTHEN, 35 REVISE, 6 DOWNGRADE, 3 REJECT, 3 OPEN. The original readings and frozen season checkpoints retain their original bytes.
+
+The [S3E05 commit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/a621ac21711778a117e757ad8564e6aa16554f7c) passed the [branch audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49271326241) and was unchanged by [housekeeping](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49273254731). [PR 943](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/943) was open at admission of S3E06. The [final PR head](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49284422278) `c3f35648d` and [merge commit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49286006428) `f8f9b56ec` passed with the same Superstar tree.
+
+This record precedes publication of S3E06 and verification of the final branch head. Begin the S3E07 audit after the Repository integration audit passes for the final S3E06 branch head including any housekeeping child. PR review and merge may remain pending. The S3E09 hold remains in force through the S3E03–S3E08 music backfills and their integration readback. Stop after the required Season 3 closure, before supplements.
+
+## 2026-12-14 S3E07 reconciliation checkpoint
+
+The [S3E07 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E07_GPT_AUDIT_RECONCILIATION_V2_4.md) brings accepted coverage to **31/32 historical audits and 31/36 reconciliations**. Several of the eight argue for eleven. The school can enter one act. The three choose to challenge the eight. Wien and Tomari make a proposal to Kanon whose full content the audience does not hear. [S3E07 evidence](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e07-source-note).
+
+The [S3E07 decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e07-accepted-source-specific-records) add 111 records, `LLS-CR-3500`–`LLS-CR-3610`. The transitions comprise 9 PRESERVE, 55 STRENGTHEN, 36 REVISE, 9 DOWNGRADE, 0 REJECT, 2 OPEN. The original readings and frozen season checkpoints retain their original bytes.
+
+The [S3E06 commit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/08cf380ae1778ceca0248da5d4c01b3be45b70e2) passed the [branch audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49306114915) and was unchanged by [housekeeping](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49307873253). [PR 947](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/947) was open at admission of S3E07. It has since [merged](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/6ddfd2b039a0da4fc2127938bc84c45c1acb1556). The [final branch audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49333032919) at `db4333ecb` and the [main audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49335969631) passed. The series tree did not change.
+
+This record precedes publication of S3E07 and verification of the final branch head. Begin the S3E08 audit after the Repository integration audit passes for the final S3E07 branch head including any housekeeping child. PR review and merge may remain pending. The S3E09 hold remains in force through the S3E03–S3E08 music backfills and their integration readback. Stop after the required Season 3 closure, before supplements.
+
+## 2026-12-14 S3E08 reconciliation checkpoint
+
+The [S3E08 addendum](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E08_GPT_AUDIT_RECONCILIATION_V2_4.md) brings accepted coverage to **32/32 historical audits and 32/36 reconciliations**. The students ask for a common song and Kanon wants new material. One contest, two initiatives already under way before the festival and an invitation to enter together. Eleven give their group its public name. [S3E08 evidence](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e08-source-note).
+
+The [S3E08 decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e08-accepted-source-specific-records) add 120 records, `LLS-CR-3611`–`LLS-CR-3730`. The transitions comprise 16 PRESERVE, 51 STRENGTHEN, 45 REVISE, 3 DOWNGRADE, 3 REJECT, 2 OPEN. The original readings and frozen season checkpoints retain their original bytes.
+
+The [S3E07 commit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/6ca1de5909cce82ef19438ff2531006fe0caa34f) passed the [branch audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49354126303) and was unchanged by [housekeeping](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49356056512). [PR 951](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/951) merged during S3E08 work. The [integrated head](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/068fd0fbdcc7c566fe7fe08b6e1fae9a29eae157) passed its [audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49356058770).
+
+This record precedes publication of S3E08 and verification of the final branch head. Verify the published S3E08 branch head, including any housekeeping change, then complete the separate musical integration and readback audit. No S3E09 reading before the hold release. The S3E09 continuation hold is active. Stop after required Season 3 closure, before supplements.
+
+## 2026-12-14 · Release after the S3E08 music audit
+
+The [S3E08 branch audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49396526243) passed and [housekeeping](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49398241669) left the head unchanged. The [integration and readback audit](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md#music-continuation-release) releases the S3E09 hold. Verify the release commit on the branch and read it back before starting S3E09. Use the V2.4 prospective sequence through S3E12, then complete the required season checkpoint and stop before supplements.
+
+The [eight readback decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#post-s3e08-readback) include a separately verified English reply by Shiki in S2E12. The rest concern propagation of the accepted evidence into the musical indexes. Both earlier seasons retain their frozen checkpoints and attributable deltas. Earlier operational notes above describe the time when they were written.
+
+## 2026-12-15 S3E09 reconciliation checkpoint
+
+The [S3E09 reading](../02%20Episode%20Deep%20Readings/Season%203/LLS_S3E09_DEEP_READING_V2.md) and its [S3E09 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E09_GPT_AUDIT_RECONCILIATION_V2_4.md) bring accepted coverage to **32/32 historical audits, 1/4 new GPT readings and 33/36 reconciliations**. Nine events. Wien takes Kinako’s weight in a reversal of their first stretch, moves with the two pupils, then names them as teachers. She reaches for Tomari. Their competition song reworks the prior opening. No official result yet. [S3E09 evidence](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#s3e09-source-note).
+
+The [S3E09 decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e09-accepted-source-specific-records) add 136 records, `LLS-CR-3739`–`LLS-CR-3874`. The transitions comprise 13 PRESERVE, 48 STRENGTHEN, 62 REVISE, 10 DOWNGRADE, 1 REJECT, 2 OPEN. The original readings and frozen season checkpoints retain their original bytes.
+
+The [S3E08 audit and hold release](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/957) at `41affdc18` passed the [branch audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49401151931) with [no housekeeping change](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49402635475). The [merge](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/f53a5702b7db74d860274797366ea22f5317ebcc) preserved the series tree and [passed](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49405168665).
+
+This record precedes publication of S3E09 and verification of the final branch head. Begin the S3E10 reading after the Repository integration audit passes for the final S3E09 branch head including any housekeeping child. PR review and merge may remain pending. Stop after the Season 3 checkpoint and bounded synthesis. No supplemental evidence or new full-series synthesis.
+
+## 2026-12-15 S3E10 reconciliation checkpoint
+
+The [S3E10 reading](../02%20Episode%20Deep%20Readings/Season%203/LLS_S3E10_DEEP_READING_V2.md) and its [S3E10 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E10_GPT_AUDIT_RECONCILIATION_V2_4.md) bring accepted coverage to **32/32 historical audits, 2/4 new GPT readings and 34/36 reconciliations**. Fourteen musical events. Kinako finishes lyrics, takes student council office and performs at the center of 笑顔のPromise. A prepared page differs from the speech. Eleven qualify for nationals and answer her call. [S3E10 evidence](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#s3e10-source-note).
+
+The [S3E10 decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e10-accepted-source-specific-records) add 165 records, `LLS-CR-3875`–`LLS-CR-4039`. The transitions comprise 23 PRESERVE, 66 STRENGTHEN, 55 REVISE, 13 DOWNGRADE, 6 REJECT, 2 OPEN. The original readings and frozen season checkpoints retain their original bytes.
+
+[S3E09](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/960) passed on [b3a1661b1](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49432696477) and at final PR head [cdcd10fb4](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49436554981) with [no further housekeeping change](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49437687392). The [merge](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/7527e16c1da2f8c52375e5861be7887e0d3dfaeb) preserved the series tree.
+
+This record precedes publication of S3E10 and verification of the final branch head. Begin the S3E11 reading after the Repository integration audit passes for the final S3E10 branch head including any housekeeping child. PR review and merge may remain pending. Stop after the Season 3 checkpoint and bounded synthesis. No supplemental evidence or new full-series synthesis.
+
+## 2026-12-15 S3E11 reconciliation checkpoint
+
+The [S3E11 reading](../02%20Episode%20Deep%20Readings/Season%203/LLS_S3E11_DEEP_READING_V2.md) and its [S3E11 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E11_GPT_AUDIT_RECONCILIATION_V2_4.md) bring accepted coverage to **32/32 historical audits, 3/4 new GPT readings and 35/36 reconciliations**. Twelve musical events. Four listeners find a form for eleven. Margarete chooses membership, Chisato passes her audition and Liella! wins a second consecutive national title. The graduation notice is up. [S3E11 evidence](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#s3e11-source-note).
+
+The [S3E11 decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md#s3e11-accepted-source-specific-records) add 182 records, `LLS-CR-4040`–`LLS-CR-4221`. The transitions comprise 19 PRESERVE, 67 STRENGTHEN, 71 REVISE, 15 DOWNGRADE, 9 REJECT, 1 OPEN. The original readings and frozen season checkpoints retain their original bytes.
+
+[S3E10](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/963) passed the audit at [78381b9da](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49462941538) with [no housekeeping change](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49464071684). The later [f8fbcd9f8](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49477704553) preserved the series tree and passed. PR 963 remained open at preparation.
+
+This record precedes publication of S3E11 and verification of the final branch head. Begin the S3E12 reading after the Repository integration audit passes for the final S3E11 branch head including any housekeeping child. PR review and merge may remain pending. Stop after the Season 3 checkpoint and bounded synthesis. No supplemental evidence or new full-series synthesis.
+
+## 2026-12-15 S3E12 reconciliation checkpoint
+
+The [S3E12 reading](../02%20Episode%20Deep%20Readings/Season%203/LLS_S3E12_DEEP_READING_V2.md) and its [S3E12 reconciliation](../04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E12_GPT_AUDIT_RECONCILIATION_V2_4.md) bring accepted coverage to **32/32 historical audits, 4/4 new GPT readings and 36/36 reconciliations**. Nine musical events. Five graduate. Six practice, two plan and two take office. The last school performance finds listeners who will share a returning refrain over the credits. [S3E12 evidence](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#s3e12-source-note).
+
+The [S3E12 decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md#s3e12-accepted-source-specific-records) add 197 records, `LLS-CR-4222`–`LLS-CR-4418`. The transitions comprise 20 PRESERVE, 64 STRENGTHEN, 66 REVISE, 19 DOWNGRADE, 17 REJECT, 11 OPEN. The original readings and frozen season checkpoints retain their original bytes.
+
+[S3E11](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/966) passed the audit at [143fb9d06](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49496108130) with [no housekeeping change](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49497519100). The [integration head e459cf492](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49498873007) passed and merged at 3eca2bdd2. The checkout advanced through c05e2075a with the same title tree.
+
+This record precedes publication of S3E12 and verification of the final branch head. Prepare the Season 3 checkpoint and bounded season synthesis after the Repository integration audit passes for the final S3E12 branch head including any housekeeping child. PR review and merge may remain pending. Stop after the Season 3 checkpoint and bounded synthesis. No supplemental evidence or new full-series synthesis.
+
+## 15 December 2026 · Season 3 and episode closure
+
+[S3E12](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/968) passed at [aec4f8522](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/49532785277) and merged into main at [040476028](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/0404760285ae41535718094dd2030ea0ab617288). The title tree was unchanged on advancing to 878b2d8c9. That closes the last episode publication recorded as pending in the preceding entry.
+
+The [Season 3 checkpoint](../03%20Season%20Checkpoints/LLS_SEASON3_FROZEN_CHECKPOINT.md) is frozen before comparison with the independent season account. Use [the delta](../03%20Season%20Checkpoints/LLS_SEASON3_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md) with it. The [evidence](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#season-three-review) and [decisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md#season-three-decisions) cover the claims, rival readings and review. The [caption checks](../06%20Evidence%20and%20Indexes/LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#late-caption-reach) apply at their own earlier horizons. The [36-episode register](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md#episode-completion) identifies every reconciliation and the remaining limits. This is the end of the authorized reading sequence.

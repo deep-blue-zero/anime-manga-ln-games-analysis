@@ -159,6 +159,49 @@ Recorded assessments of subjects in the `solo-leveling` namespace of the [Charac
 - Superseded by: `solo-leveling-sung-jinwoo-original-korean-novel-v2-model-and-deep-dive-20261128-01`
 - Stale reason: reconstruction\_status.py currentness at main 51d0e99d78a1f60d8d1551a03c58f8e7291e2b27 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED, EVIDENCE\_UNRESOLVED and SUBJECT\_COVERAGE\_CHANGED. Discovery PR \#605 \(commit a971ab17\) added reviewed evidence solo-leveling:sung-jinwoo@original-korean-novel\#02-sung-jinwoo-character-deep-dive-v2 \(04 Specialist Synthesis/02\_SUNG\_JINWOO\_CHARACTER\_DEEP\_DIVE\_V2.md, canonical v2.0\) to the sung-jinwoo-reviewed-corpus coverage. PR \#618 \(commits e0610279 and 5fed305f\) then moved the V1 deep dive to 90 Legacy and Superseded/V1 Analysis/ with status superseded and retired the cited evidence item solo-leveling:sung-jinwoo@original-korean-novel\#02-sung-jinwoo-character-deep-dive from the row, so that reference no longer resolves. This assessment therefore no longer covers the subject's reviewed evidence set. A reassessment at a newer basis is required before any assessment of this subject applies.
 
+### Subject `solo-leveling:woo-jinchul@original-korean-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/solo-leveling/woo-jinchul@original-korean-novel.jsonl`](../reconstruction_capabilities/solo-leveling/woo-jinchul@original-korean-novel.jsonl)
+
+<a id="solo-leveling-woo-jinchul-original-korean-novel-reconstruction-model-20261214-01"></a>
+
+#### Assessment `solo-leveling-woo-jinchul-original-korean-novel-reconstruction-model-20261214-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `solo-leveling:woo-jinchul`
+- Scope: continuity `solo-leveling-original-korean-novel`
+- Source boundary: Only the single REVIEWED item curated on Woo Jinchul's discovery row at basis\_commit: series/solo-leveling/04 Specialist Synthesis/WOO\_JINCHUL\_CHARACTER\_RECONSTRUCTION\_MODEL.md \(status active\_provisional, veto false, V1\), read in full: evidence discipline and claim labels, executive model and six invariants, speech architecture, epistemic and emotional psychology, institutional model, relationship-conditioned registers, the reset-timeline stress test, decision model, developmental states A-F, do/do-not rules, the primary-source anchor map \(index\_split locators\), predictive propositions P1-P8, confidence profile and open questions. The model declares the Chugong Korean novel omnibus \(main story, side stories 1-21 and two postscripts\) as primary authority and uses Documents 05, 07, 11 and 13 of the specialist synthesis as assisting frameworks; manhwa evidence is excluded. It gives scene summaries and locators, not Korean quotations. Not curated and not used: SUNG\_JINWOO\_CHARACTER\_RECONSTRUCTION\_MODEL\_V2.md and 05\_HUMAN\_RELATIONSHIPS\_FAMILY\_AND\_COUNTER\_GAZES\_V2.md, which discuss him. The evaluator inspected no primary source; the model's own confidence labels are inputs, not conclusions.
+- Temporal boundary: The complete original Korean novel, including side stories and postscripts, in the model's developmental states: A surveillance and investigative officer; B Jinwoo-aware senior investigator; C post-Go successor, from Go Gunhee's death and the board's nomination; D world-crisis chairman, from the Seoul mega-Gate meeting; E reset-world detective without memories; F restored-memory police leader, from the memory return. Reset-world states E and F do not carry Association knowledge until the memory return.
+- Basis commit: `0f5736cedf5751e1e2d4d02f5c7aa2ee474a4447`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `2ba5988f5149724df718e59ad4e7581bec092afb254099421fa2875322af0d07`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: Speech function and register by listener and state only: questions before theories, report mode, command when delay is dangerous, respectful address to early Jinwoo and to Go, blunt boundary statements to politicians.
+  - `DIALOGUE` condition: No Korean surface forms, politeness endings or idiolect are claimed; output is illustrative, never quotation.
+  - `DIALOGUE` condition: Emotion shows as strain on composure, not theatrical expression.
+  - `CROSS_SCENARIO` condition: One named state A-F; reset-world E has no Association memory.
+  - `CROSS_SCENARIO` condition: The interlocutor is Jinwoo in a named phase, Go, a junior, a politician or powerful civilian, or a team in danger; a comparable new partner is a separate, lower-confidence condition.
+  - `CROSS_SCENARIO` condition: The situation is investigative, institutional, crisis or confidentiality-bound, with his office, the evidence state and the time pressure stated.
+  - `CROSS_SCENARIO` condition: Output predicts what he notices, asks, withholds and orders, including fear and the risk of personal trust in Jinwoo outrunning scrutiny.
+  - `CROSS_SCENARIO` bounds: chronology One stated developmental state A-F; E and F distinguished by the memory return.; interlocutor Jinwoo in a stated phase, Go Gunhee, a junior, a politician or powerful civilian, or a team under his command, in the relation the model gives.; settings Investigation, Gate or crisis command, Association or police administration, or a political meeting; His office, the evidence available to him and the time pressure stated; No romance, domestic or manhwa-only material
+  - `ETHICAL_DELIBERATION` condition: Institutional dilemmas: confidentiality and need-to-know, political misuse of hunters or police, crisis tradeoffs he must own.
+  - `ETHICAL_DELIBERATION` condition: Where personal trust in Jinwoo conflicts with oversight, predict the tension, not a settled outcome.
+  - `ETHICAL_DELIBERATION` condition: No personal-moral dilemmas outside his office.
+  - `PROFESSIONAL_CONTEXT` condition: Association investigator, field leader or chairman, or reset-world detective and police leader, in a named state.
+  - `PROFESSIONAL_CONTEXT` condition: Investigative reasoning, reporting and crisis command are best supported; political settings rest on one presidential meeting.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` B; `LONGITUDINAL_STATE` B; `VOICE_REGISTER` C; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` B; `INTERIORITY` C; `CONFLICT_BEHAVIOR` B; `ETHICAL_DELIBERATION` C; `HUMOR_PLAY` D; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `korean-idiolect-unvalidated` (evidence-backed limitation): Korean politeness, sentence endings and idiolect are not established; the utterance-length scan is preliminary and not validated stylometry.
+  - `manhwa-excluded` (evidence gap): Manhwa evidence, including body language and visual composure, is excluded.
+  - `no-primary-inspection` (evidence gap): The evaluator inspected no primary source and could not check the model's scene summaries against the Korean text.
+  - `private-and-romantic-life-thin` (evidence-backed limitation): Private domestic life is rated low and romantic behavior very low; the model forbids inventing them.
+  - `single-unvalidated-v1-model` (evidence-backed limitation): The only curated evidence is a V1 active\_provisional model that has not been tested against withheld primary scenes, gives summaries and locators rather than quotations, and lists hand-validation of attributed dialogue, fear-performance and confidence-update ledgers as V2 work.
+  - `trust-versus-scrutiny-unresolved` (evidence-backed limitation): Late unconditional personal trust in Jinwoo is flagged as stronger than ideal institutional scrutiny; the model does not establish where it would yield to a public danger.
+  - `uncurated-v2-syntheses` (evidence gap): SUNG\_JINWOO\_CHARACTER\_RECONSTRUCTION\_MODEL\_V2.md and 05\_HUMAN\_RELATIONSHIPS\_FAMILY\_AND\_COUNTER\_GAZES\_V2.md discuss Woo Jinchul \(36 and 28 mentions\) but are not curated on his row; neither is dedicated to him. The grades rest on the curated model.
+- Evidence at basis commit:
+  - [`solo-leveling:woo-jinchul@original-korean-novel#woo-jinchul-character-reconstruction-model`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/0f5736cedf5751e1e2d4d02f5c7aa2ee474a4447/series/solo-leveling/04%20Specialist%20Synthesis/WOO_JINCHUL_CHARACTER_RECONSTRUCTION_MODEL.md)
+
 ### Subject `solo-leveling:yoo-jinho@original-korean-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/solo-leveling/yoo-jinho@original-korean-novel.jsonl`](../reconstruction_capabilities/solo-leveling/yoo-jinho@original-korean-novel.jsonl)

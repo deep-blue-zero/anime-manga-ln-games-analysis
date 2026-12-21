@@ -2,7 +2,7 @@
 study: PACTRIH_ETHICAL_TOPOLOGY
 artifact_type: scoring_protocol
 scope: CSV_V13_CHARACTER_ADDITIONS
-generation: V1.0
+generation: V1.1
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -14,8 +14,8 @@ do_not_use_as_current_authority: false
 This protocol makes the seven established constructs and the evidence rules used
 for the 2026-12-10 additions recoverable. It does not rescore the inherited v12
 matrix, establish a psychometric scale, or grade reconstruction capability.
-The numerical authority remains [the CSV](../data/pactrih_scores.csv); assessment
-dossiers explain why the new ordinal estimates were chosen.
+The [published dataset](../data/README.md) gives the scores. Assessment dossiers
+explain why the new ordinal estimates were chosen.
 
 ## Constructs
 
@@ -24,10 +24,10 @@ dossiers explain why the new ordinal estimates were chosen.
 | P — Personhood recognition | Does this character recognize others as independently significant persons? | Recognition can coexist with cruelty, partiality or coercion. Warmth and accurate social prediction are insufficient by themselves. |
 | A — Autonomy respect | How far does this character honor other people's consent, refusal, boundaries and self-authorship? | The character's own freedom does not establish respect for others. Benevolent intentions and superior competence do not confer jurisdiction. |
 | C — Normative constraint | How reliably do duties, promises, loyalties, principles or other norms bind the character against immediate advantage? | Morally unsigned. A cruel code can strongly constrain its adherent. Rules imposed only on other people do not establish equally strong self-constraint. |
-| T — Transpersonal telos | How far is conduct organized around ends beyond immediate personal appetite and local relationships? | Morally unsigned. Public justice, collective survival and institutional projects differ from an intense private obsession. Relational ethics can be decent with low T. |
+| T — Transpersonal telos | How far is conduct organized around ends beyond immediate personal appetite and local relationships? | Morally unsigned. Public justice, collective survival and institutional projects differ from an intense private obsession. Read T from what consistently organizes a life as well as from choices between ends. A well-documented local life is a low reading, not a missing one. Relational ethics can be decent with low T. |
 | R — Moral reflexivity | Can the character recognize culpability, contradiction and competing claims, examine their own moral premises, and reconsider them? | Reflection is distinct from intelligence, anxiety or tactical adjustment. Genuine guilt and moral recognition can coexist with continuing wrongdoing; reform is evidence, not a prerequisite. |
-| I — Instrumentality | How readily are other people used as assets, leverage, resources or replaceable means? | Understanding or caring for someone does not rule out instrumental use. Cooperation and paid work are not automatically objectification. |
-| H — Harm permissiveness | How much serious harm will the character inflict, permit or accept for their ends? | Willingness differs from sadism, capability, victim count and historical scale. Coercion and serious nonphysical harm matter. A quiet genre supplies less evidence about extreme choices, not proof of H=0. |
+| I — Instrumentality | How readily are other people used as assets, leverage, resources or replaceable means? | Understanding or caring for someone does not rule out instrumental use. Cooperation and paid work are not automatically objectification. Benevolent management of people counts, and small everyday instances count at small magnitude. |
+| H — Harm permissiveness | How much serious harm will the character inflict, permit or accept for their ends? | Willingness differs from sadism, capability, victim count and historical scale. Coercion and serious nonphysical harm matter. Harm knowingly accepted differs from accident, negligence and poor judgment. Seriousness is what the harm means to the people involved, not narrative scale. A quiet genre supplies less evidence about extreme choices, not proof of H=0. |
 
 All axes use integer estimates from 0 to 10. Higher I and H mean greater
 instrumentality and harm permissiveness. Higher C, T or R is not a guarantee of

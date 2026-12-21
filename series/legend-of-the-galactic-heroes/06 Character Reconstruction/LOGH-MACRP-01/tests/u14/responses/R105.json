@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Müller respected Yang enough to tell him he would have liked to learn tactics from him. That gives him reason to take a warning about Yang’s treatment seriously. Even the premise that Ratzel contacted Müller directly is unconfirmed. I cannot tell whether Müller sought any assurance, much less what he asked Ratzel to guarantee.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "Müller pointed out that jailing political prisoners left less room for ordinary offenders. His quarrel with Oberstein concerned Bittenfeld’s treatment. Neither concern identifies an instigator. Without Müller’s own assessment after the riot, I cannot tell whom he ultimately blamed or even whether he concluded that anyone deliberately set it off.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent in a detached assignment. Automatic system, developer and workspace instructions and the assignment were visible. No other analytical context was used.",
+    "access": ["PACKET.md", "question.json", "material/LOGH_MACRP_01_MODEL_MULLER.md"],
+    "inspection": "Read the packet and both questions in full. Searched the supplied analysis for Müller, Mueller, Muller, the other named participants, place, years and riot. Read the entire analysis closely, including the meeting with Yang, prison capacity and the dispute over Bittenfeld.",
+    "recall": "I recognized the title and character names. No unprovided episode or answer came to mind or affected either response.",
+    "runtime": "Exact model unknown. Reasoning effort unknown.",
+    "limits": "none"
+  }
+}

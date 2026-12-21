@@ -7,7 +7,7 @@ generation: V2.4
 date: '2026-11-26'
 status: active_provisional
 scope: New attributable claim transitions and source-locator routes across the V2 corpus
-source_boundary: Existing V2 through S3E08; physical main contains accepted S1E01-S1E08 deltas; accepted continuation coverage is routed below
+source_boundary: Japanese television episodes through S3E12, 32 historical audits, four new GPT readings, 36 reconciliations and three season checkpoints, physical continuations through Volume 07
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -918,3 +918,29 @@ The [S2E12 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUM
 The [Season 2 checkpoint decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#season-2-checkpoint-accepted-source-specific-records) continue the eight-column register with `LLS-CR-2374`–`LLS-CR-2545`. The register has 2572 physical rows, 2545 distinct primary IDs, 273 exact-primary OPEN and 2272 non-OPEN, including 27 legacy duplicate residuals. [Season 2 evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#season-2-checkpoint-source-note).
 
 The [S3E01 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s3e01-accepted-source-specific-records) continue the eight-column register with `LLS-CR-2546`–`LLS-CR-2689`. The register has 2,716 physical rows, 2,689 distinct primary IDs, 277 exact-primary OPEN and 2,412 non-OPEN. There are 27 legacy duplicate residuals. [S3E01 evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e01-source-note).
+
+The [S3E02 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_05.md#s3e02-accepted-source-specific-records) continue the eight-column register with `LLS-CR-2690`–`LLS-CR-2851`. The register has 2,878 physical rows, 2,851 distinct primary IDs, 279 exact-primary OPEN and 2,572 non-OPEN. There are 27 legacy duplicate residuals. [S3E02 evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e02-source-note).
+
+The [S3E03 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e03-accepted-source-specific-records) continue the eight-column register with `LLS-CR-2852`–`LLS-CR-3026`. The register has 3,053 physical rows, 3,026 distinct primary IDs, 283 exact-primary OPEN and 2,743 non-OPEN. There are 27 legacy duplicate residuals. [S3E03 evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e03-source-note).
+
+The [S3E04 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e04-accepted-source-specific-records) continue the eight-column register with `LLS-CR-3027`–`LLS-CR-3205`. The register has 3,232 physical rows, 3,205 distinct primary IDs, 287 exact-primary OPEN and 2,918 non-OPEN. There are 27 legacy duplicate residuals. [S3E04 evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e04-source-note).
+
+The [S3E05 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e05-accepted-source-specific-records) continue the eight-column register with `LLS-CR-3206`–`LLS-CR-3372`. The register has 3,399 physical rows, 3,372 distinct primary IDs, 290 exact-primary OPEN and 3,082 non-OPEN. There are 27 legacy duplicate residuals. [S3E05 evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e05-source-note).
+
+The [S3E06 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e06-accepted-source-specific-records) continue the eight-column register with `LLS-CR-3373`–`LLS-CR-3499`. The register has 3,526 physical rows, 3,499 distinct primary IDs, 293 exact-primary OPEN and 3,206 non-OPEN. There are 27 legacy duplicate residuals. [S3E06 evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e06-source-note).
+
+The [S3E07 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e07-accepted-source-specific-records) continue the eight-column register with `LLS-CR-3500`–`LLS-CR-3610`. The register has 3,637 physical rows, 3,610 distinct primary IDs, 295 exact-primary OPEN and 3,315 non-OPEN. There are 27 legacy duplicate residuals. [S3E07 evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e07-source-note).
+
+The [S3E08 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e08-accepted-source-specific-records) continue the eight-column register with `LLS-CR-3611`–`LLS-CR-3730`. The register has 3,757 physical rows, 3,730 distinct primary IDs, 297 exact-primary OPEN and 3,433 non-OPEN. There are 27 legacy duplicate residuals. [S3E08 evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s3e08-source-note).
+
+[Readback decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#post-s3e08-readback) following S3E08, `LLS-CR-3731`–`LLS-CR-3738`. The [second S2E12 reply](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX.md#s2e12-second-reply) and the [Music review](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md#music-continuation-release) leave the episode frontier at S3E08. The register has 3,765 physical rows, 3,738 distinct primary IDs, 297 exact-primary OPEN and 3,441 non-OPEN. There are 27 legacy duplicate residuals.
+
+The [S3E09 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e09-accepted-source-specific-records) continue the eight-column register with `LLS-CR-3739`–`LLS-CR-3874`. The register has 3,901 physical rows, 3,874 distinct primary IDs, 299 exact-primary OPEN and 3,575 non-OPEN. There are 27 legacy duplicate residuals. [S3E09 evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#s3e09-source-note).
+
+The [S3E10 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#s3e10-accepted-source-specific-records) continue the eight-column register with `LLS-CR-3875`–`LLS-CR-4039`. The register has 4,066 physical rows, 4,039 distinct primary IDs, 301 exact-primary OPEN and 3,738 non-OPEN. There are 27 legacy duplicate residuals. [S3E10 evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#s3e10-source-note).
+
+The [S3E11 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md#s3e11-accepted-source-specific-records) continue the eight-column register with `LLS-CR-4040`–`LLS-CR-4221`. The register has 4,248 physical rows, 4,221 distinct primary IDs, 302 exact-primary OPEN and 3,919 non-OPEN. There are 27 legacy duplicate residuals. [S3E11 evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#s3e11-source-note).
+
+The [S3E12 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md#s3e12-accepted-source-specific-records) continue the eight-column register with `LLS-CR-4222`–`LLS-CR-4418`. The register has 4,445 physical rows, 4,418 distinct primary IDs, 313 exact-primary OPEN and 4,105 non-OPEN. There are 27 legacy duplicate residuals. [S3E12 evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#s3e12-source-note).
+
+The [late Japanese caption checks](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md#late-speaker-decisions) continue the register at `LLS-CR-4419`–`LLS-CR-4437`. The [Season 3 decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md#season-three-decisions) cover `LLS-CR-4438`–`LLS-CR-4800`. There are 4,827 physical rows, 4,800 distinct primary IDs, 325 exact-primary OPEN and 4,475 other primary decisions. The 27 earlier duplicate residuals remain in place. See the [season comparison](../03%20Season%20Checkpoints/LLS_SEASON3_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md), [evidence](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#season-three-review) and [episode register](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md#episode-completion).

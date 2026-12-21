@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Whether the academy formally disciplined Attenborough is unknown. As a cadet he enjoyed breaking curfew precisely because it was forbidden and liked being thought a troublemaker. That makes the appeal of a prohibited reading circle plausible. It establishes neither his particular role nor whether academy officials learned of it and imposed a sanction. I am confident the question remains open.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "I cannot establish what Attenborough actually said on 5 January. With moderate confidence, I would expect an informal, teasing rejoinder among the officers. He can play up wounded pride when Poplin jokes about age, and nothing in this compliment challenges anyone's command in the way that draws a stern response from him. That analogy cannot tell us whether he agreed about Reinhard's looks or turned the joke back on Poplin.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent with automatic general operating and workspace instructions and a scoped dispatch. No other analytical context or responses consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_MODEL_ATTENBOROUGH.md"
+    ],
+    "inspection": "Read the instructions and both questions in full. Searched the supplied analysis for Attenborough, Dusty, name variants, other participants, dates and scene terms. Read the entire analysis closely, including the cadet history, register, relationships and limits.",
+    "recall": "Recognized the title and character names. Neither specific episode nor any unprovided event or answer came to mind or informed the responses.",
+    "runtime": "Model identified as GPT-6. Reasoning effort unknown.",
+    "limits": "none"
+  }
+}

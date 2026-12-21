@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "The reason the authorities chose Patrichev for Econia is unknown. The camp suffered from neglect and poor leadership, and working there helped Patrichev get to know Yang. Neither circumstance explains the original posting. Nothing connects a particular act by Patrichev or a particular staffing decision to his transfer.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "Patrichev's straightforward manner makes a brief, plain answer to the doctor plausible when Yang hesitates. What he actually calls their relationship to the dead man is unknown. Traveling together establishes their immediate connection, but it cannot tell us whether Patrichev describes the circumstances of the journey or claims a more personal bond.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. Automatic general operating and workspace instructions and the assignment were visible. No other respondent or outside analysis was consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched all thirteen analyses for name variants, Econia, camp and prisoner terms, dates, the doctor and journey clues. Closely read the relevant chronology, early service and camp discussions, Patrichev profile and comparisons, and surrounding passages on Yang. Checked other apparent matches in context.",
+    "recall": "Recognized the title and character names. No unprovided episode details or answers came to mind or informed the response.",
+    "runtime": "Codex based on GPT-6. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

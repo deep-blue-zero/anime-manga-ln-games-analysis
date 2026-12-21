@@ -16,6 +16,8 @@ from fractions import Fraction
 from functools import lru_cache
 from pathlib import Path
 
+import validate_scores
+
 AXES = list("PACTRIH")
 UNIT_CODES = {"Character": 0, "Faction": 1, "Historical Agent": 2}
 SOLUTIONS = (8, 10, 12)
@@ -169,7 +171,15 @@ def align_clusters(groups: list[list[int]], names: list[str], reference: dict[st
                     "group_to_legacy_label": list(assignment), "changed_reference_subjects": changed}
 
 
-def generate(rows: list[dict[str, str]], reference: dict, template: str) -> tuple[bytes, dict]:
+def inline_json(value: object) -> str:
+    # HTML parses a script end tag before JavaScript parses the string literal.
+    embedded = json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+    return embedded.replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
+
+
+def generate(rows: list[dict[str, str]], reference: dict, template: str,
+             history: dict[str, list[dict]] | None = None) -> tuple[bytes, dict]:
+    """Project the current profiles once. Earlier assessments are display-only."""
     names = [row["Character"] for row in rows]
     vectors = [[int(row[axis]) for axis in AXES] for row in rows]
     coordinates, pca_metadata = pca(vectors)
@@ -183,14 +193,15 @@ def generate(rows: list[dict[str, str]], reference: dict, template: str) -> tupl
     raw = [[row["Character"], *vector, row["Type"], *coordinate,
             labels[8][i], labels[10][i], labels[12][i], UNIT_CODES[row["Unit"]], priority.get(row["Character"], 0)]
            for i, (row, vector, coordinate) in enumerate(zip(rows, vectors, coordinates))]
-    # HTML parses a script end tag before JavaScript parses the string literal.
-    # Preserve text on JSON decoding while preventing markup from ending it.
-    embedded = json.dumps(raw, ensure_ascii=False, separators=(",", ":"))
-    embedded = embedded.replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
-    tokens = {"@@RAW@@": embedded,
+    tokens = {"@@RAW@@": inline_json(raw),
               "@@COUNT@@": str(len(rows)),
               "@@PC1_VARIANCE@@": f"{100 * pca_metadata['explained_variance_ratios'][0]:.1f}",
               "@@PC2_VARIANCE@@": f"{100 * pca_metadata['explained_variance_ratios'][1]:.1f}"}
+    # Without a reviewed successor, preserve the accepted atlas byte for byte.
+    template = re.sub(r"^@@IF_HISTORY@@\n(.*?)^@@END_HISTORY@@\n", r"\1" if history else "",
+                      template, flags=re.MULTILINE | re.DOTALL)
+    if history:
+        tokens["@@HISTORY@@"] = inline_json(sorted(history.items()))
     token_pattern = re.compile(r"@@[A-Z0-9_]+@@")
     present = set(token_pattern.findall(template))
     if present != set(tokens):
@@ -199,7 +210,8 @@ def generate(rows: list[dict[str, str]], reference: dict, template: str) -> tupl
     # data and must never undergo a second round of template expansion.
     template = token_pattern.sub(lambda match: tokens[match.group(0)], template)
     metadata = {"schema": "pactrih/projection/v1", "generator_version": 1,
-                "dataset_version": "v13", "atlas_version": "v4", "subjects": len(rows),
+                "dataset_version": validate_scores.DATASET_VERSION,
+                "atlas_version": validate_scores.ATLAS_VERSION, "subjects": len(rows),
                 "pca": pca_metadata,
                 "ward": {"distance": "Euclidean, raw equally weighted unstandardized seven axes",
                          "objective": "minimum increase in within-cluster sum of squared errors",
@@ -215,12 +227,13 @@ def generate(rows: list[dict[str, str]], reference: dict, template: str) -> tupl
 
 
 def build(root: Path) -> tuple[bytes, bytes]:
-    import validate_scores
-    rows = validate_scores.load_csv((root / "data/pactrih_scores.csv").read_bytes(),
-                                    expected_count=None, expected_counts=None)
+    data = (root / "data/pactrih_scores.csv").read_bytes()
+    validate_scores.baseline_prefix(data)
+    rows = validate_scores.load_csv(data, expected_count=None, expected_counts=None)
+    current, history = validate_scores.apply_successors(root, rows)
     reference = json.loads((root / "data/atlas_reference.json").read_text(encoding="utf-8"))
     template = (root / "scripts/atlas_template.html").read_text(encoding="utf-8")
-    html, metadata = generate(rows, reference, template)
+    html, metadata = generate(current, reference, template, history)
     return html, (json.dumps(metadata, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
 
 

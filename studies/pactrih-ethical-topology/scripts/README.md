@@ -1,6 +1,6 @@
 # Scripts
 
-[build_atlas.py](build_atlas.py) generates the standalone v4 atlas and projection metadata from the canonical CSV, the maintained [HTML template](atlas_template.html), and the pinned [v3 reference](../data/atlas_reference.json). Without `--write` it checks byte-for-byte reproducibility. It never changes scores or acceptance pins. [validate_scores.py](validate_scores.py) independently checks the release and the preserved import lineage. Python 3.10+ and Node.js on PATH are required; no third-party Python package is needed. Run from the repository root:
+[build_atlas.py](build_atlas.py) generates the standalone v4 atlas and projection metadata from the [CSV and inherited successor history](../data/README.md), the maintained [HTML template](atlas_template.html), and the pinned [v3 reference](../data/atlas_reference.json). Without `--write` it checks byte-for-byte reproducibility. It never changes scores or acceptance pins. [validate_scores.py](validate_scores.py) independently checks the release and the preserved import lineage. Python 3.10+ and Node.js on PATH are required; no third-party Python package is needed. Run from the repository root:
 
 ```sh
 python studies/pactrih-ethical-topology/scripts/build_atlas.py
@@ -12,8 +12,8 @@ Validation checks independent current-release hashes, the verbatim 100-row prefi
 
 ## Deterministic projection specification
 
-The input order is CSV order; identity and all seven axes come solely from that
-file. Distances use raw, equally weighted, unstandardized P/A/C/T/R/I/H without
+The CSV fixes input order and identity. Apply the latest reviewed inherited
+successor where present before fitting the seven axes. Distances use raw, equally weighted, unstandardized P/A/C/T/R/I/H without
 inverting I/H. No fitting occurs separately by analysis unit or UI filter.
 
 **PCA.** Subtract each column mean and form the sample covariance matrix using
@@ -44,7 +44,7 @@ dynamic-programming assignment uses the lexicographically smallest label tuple
 when optima tie. Keep the existing palette indexed by that ID. Membership changes
 remain visible in the metadata; an ID is a display-continuity convention, not a
 permanent ethical class or a moral rank. The original priority-label flags are
-retained by exact identity; all 17 new rows default to ordinary labels.
+retained by exact identity; all later rows default to ordinary labels.
 
 **Compatibility and dependencies.** On the original 100-row prefix, this
 implementation reproduces every supplied PCA coordinate at v3's four-decimal
@@ -77,13 +77,33 @@ in [VALIDATION_REPORT.md](../audits/VALIDATION_REPORT.md).
 
 ## Reviewed update procedure
 
-1. Start from current main and the continuing `studies/pactrih-ethical-topology` branch under the live repository checklist. Preserve the adopted baseline in Git history. Obtain authorized evidence-backed additions or corrections; retain unaffected records verbatim. Never reconstruct scores from the methodological handoff.
-2. Update the CSV as the numerical source and recompute only the documented ethics-map formulas. The validator deliberately rejects a changed count, byte hash, or stale embedding. Do not suppress that failure or simply repin a changed file.
-3. Rebuild with `python studies/pactrih-ethical-topology/scripts/build_atlas.py --write`. Review the PCA and Ward outputs against the specification above, including changed fitted coordinates, memberships, ID alignment and priority labels. A future algorithm change requires its own evidence and tests; copying numerical rows alone is insufficient.
-4. Compare every identity, axis, description and unit with the CSV; review all derived metadata and changes. Only then update current-release pins/counts, the successor manifest, mutation tests, version records and receipt together in the study PR. Preserve the independent original-prefix pins and historical source manifest. Never represent old v12/v3 hashes as new data, or repin a change merely to suppress a failure.
-5. Run both commands above, then smoke-test the local HTML offline: ethics/PCA, each k=8/10/12 cluster view, every unit filter and marker, search/selection, four-profile radar, nearest-neighbor selection, labels and clear. Confirm no page errors or external requests. Run the live repository author preflight and required commit preparation, publish without force, and await housekeeping and the final-head integration audit. The CI agent/owner handles integration.
+Scores come only from a `REVIEWED` assessment in `maintenance/assessments/`. Never edit the CSV, the inherited successor history, the atlas, a pin or a hash by hand. Work on the continuing `studies/pactrih-ethical-topology` branch, from current main.
 
-The v13/v4 successor satisfies the generator requirement formerly left open by
-the frozen import. Every later release still needs evidence review, synchronized
-metadata, tests and the repository's exact-head audit. A successful generator
-run alone does not authorize or certify a new assessment.
+1. Supply a one-line ethical description for each unpublished review. Use the exact CSV name for an inherited correction.
+
+   ```sh
+   python studies/pactrih-ethical-topology/scripts/publish_release.py --date YYYY-MM-DD --type "Name=Description"
+   ```
+
+   [publish_release.py](publish_release.py) appends new profiles and replaces superseded post-v12 rows in place. For [an inherited correction](../methodology/ELIGIBILITY_AND_ASSESSMENT_PROTOCOL.md#6-correcting-an-inherited-row), it appends the review to `data/inherited_successors.json` and preserves the import. It advances the dataset version even for an unchanged vector, rebuilds the atlas and updates counts, pins, manifest and changelog together.
+
+   If review changes a score already included in the open PR, amend the pending assessment under its existing ID. Fetch and merge current `origin/main`, then rebuild with one `--type` per pending review across **all** runs in the PR.
+
+   ```sh
+   python studies/pactrih-ethical-topology/scripts/publish_release.py --rebuild-pending --date YYYY-MM-DD --type "Name=Description"
+   ```
+
+   The rebuild starts from the fetched release, checks that published ledger records are intact and replaces the draft releases with a single version following `main`. It regenerates the CSV, inherited corrections, atlas, pins, manifest and changelog together. Repeat steps 2–6. Use the ordinary command again when adding new assessments in a later run.
+2. Read the diff. Compare each new row or inherited successor with its assessment, and review the changed projection and clusters against the specification above.
+3. Check the atlas in a real browser, offline. This needs Node.js 22+ and Chrome or Chromium, and no packages:
+
+   ```sh
+   CHROME_PATH=/path/to/chrome node studies/pactrih-ethical-topology/scripts/check_atlas_browser.js OUTPUT_DIR
+   ```
+
+   [check_atlas_browser.js](check_atlas_browser.js) covers the views, filters, marker shapes, search, selection, radar, every scoped name, neighbors, labels, tooltip and clear, and fails on a page error or an outside request. Look at the screenshots it saves and inspect the v12 and subsequent values for any corrected character.
+4. Rewrite [BROWSER_ACCEPTANCE.md](../audits/BROWSER_ACCEPTANCE.md) with the atlas SHA-256, the environment and what you saw.
+5. Run `publish_release.py --refresh` to update the manifest's file fingerprints. Repeat it after any later edit to a listed file.
+6. Run the three commands at the top of this page, then the repository's author preflight. The validator refuses an atlas whose hash the browser record does not name.
+
+Keep the original-prefix pins and the historical source manifest unchanged. Never repin a file to silence a failure you have not explained. A change to the projection algorithm or the template is separate work and needs its own evidence and tests. A successful build does not certify an assessment; the owner's merge accepts and publishes it.

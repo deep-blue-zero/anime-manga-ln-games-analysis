@@ -49,6 +49,19 @@ For E06, the [E05/E06/E08 attribution recheck](../07%20Evidence%20and%20Indexes/
 
 The [owner listening return](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/OWNER_LISTENING_RETURN_20261123.md#speaker-and-wording-dispositions) supplies the later attribution for CHI-SOC-INIT-01. Chisato introduces Takina to the children at E01 C0237. E06 C0448 is Chisato’s interjection after Mizuki’s urging, distinct from the earlier Mizuki mixed-audio window and from Kurumi’s apology. Takina’s E12 C0115 reaction to Yoshimatsu’s offer is attributable to her on the same listening return.
 
+### 19 December 2026 · Who acts and what changes
+
+The [Japanese TV recheck](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/SOURCE_RECHECK_20261219.md) governs these uses of the rows below. The earlier observations and confidence ratings stay at their original boundary.
+
+| Current route | Evidence to carry forward |
+| --- | --- |
+| `CHI-MB-E10-001` | **Preserve** closing the shop and wanting to free the others’ time. **Revise** the portrait’s stronger assignment claim. Mizuki proposes the Vancouver visit. Kurumi decides to leave Japan. Chisato suggests Germany (C0030–0050). See also [the different obligations in E03, E06 and E08](../07%20Evidence%20and%20Indexes/TV%20Audiovisual%20Reconciliation/SOURCE_RECHECK_20261219.md#ordinary-commitments). |
+| `TAK-MB-E10-001/002/003` | **Preserve** the threat, the personal lead and coercion of a surviving prisoner. “Killing too many” at C0127 credibly invokes the E01 warehouse deaths (C0215–0217), without a personal count. Kusunoki names Majima as the target (E10 C0174). A defensive catch becomes control of a subdued man. The name Alan precedes the wrench and Takina releases the arm before drawing her own conclusion (C0132–0139). The order supplies no warrant for that injury. |
+| `CHI-MB-E12-002/003`, `CHI-LIFE-01` | **Strengthen** the protective shot. Having refused Yoshimatsu’s life, Chisato strikes and binds Himegama. Yoshimatsu fires at the hanging Takina. Chisato calls for him to stop, shoots, checks the wound, wants him to live and protects the departure. A likely live load and immediate need leave her exact aim and intended injury open (C0084–0091, C0109–0117, C0131–0178). |
+| `TAK-MB-E12-002/003`, `CHI-IDENTITY-CONTINUITY-01` | **Open** order during the ceiling cut (C0119). **Strengthen** subsequent action. Takina sends Chisato on at C0153, later fires after Yoshimatsu and Himegama, demands release and fires again while held at 10:10.026. No hit, desired wound, killing or extraction established. C0186 follows the empty weapon. Both women still value life together (C0190–0197). |
+| `TAK-MB-E13-002`, `TAK-PROTECT-INIT-01` | **Revise** the attack. Takina has Fuki’s agreement, shoots at door hardware, enters, calls and catches Chisato with lines (C0074–0081, C0217, C0228–0231, C0245–0246). Withdraw the attack on Majima here. |
+| `CHI-MB-E13-001`, `CHI-LIFE-01` | **Downgrade** what discrimination proves here. Chisato has reason to fear the countdown and is pinned at gunpoint. She pulls Majima over the edge with her and fires toward his head on cracking glass. Serious risk to both is foreseeable. A plan to kill, knowledge of rescue and control of lethality are unproved. His survival cannot verify her ammunition (C0207–0251, C0289). |
+
 ## 1. Responsibility
 
 This is the canonical cumulative home for V2 character-state snapshots and atomic behavioral observations that support reusable reconstruction.

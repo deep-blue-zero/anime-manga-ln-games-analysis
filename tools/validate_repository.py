@@ -52,6 +52,7 @@ from generate_reconstruction_index import (
 from completed_run_publication import CompletionProof, PROOF_NAME
 from audit_timing import AuditTimer, report_path, write_report
 from frozen_publication import frozen_publication_paths, publication_grants
+from pactrih_maintenance import validate_pactrih_domain
 from update_repository_indexes import ROUTING_OUTPUTS, expected_outputs
 
 
@@ -4275,6 +4276,17 @@ def reconstruction_output_isolation_errors(changed: set[str]) -> list[str]:
     return []
 
 
+def validate_pactrih_maintenance(root: Path, snapshot: GitSnapshot, kind: str, commit: str | None) -> list[str]:
+    """Check the PACTRIH study's append-only ledgers against integrated main history."""
+
+    try:
+        base = _reconstruction_integration_base(root, _reconstruction_target_commit(root, kind, commit), kind)
+        changed = None if base is None else _reconstruction_delta_paths(root, kind, base, commit)
+    except DomainError as exc:
+        return [f"unable to determine the PACTRIH integration base: {exc}"]
+    return validate_pactrih_domain(root, snapshot, base=base, changed=changed)
+
+
 def validate_reconstruction_domain(
     root: Path,
     snapshot: GitSnapshot,
@@ -4647,6 +4659,7 @@ def main() -> int:
                 "reconstruction", validate_reconstruction_domain, root, snapshot, kind, commit, authority
             )
             errors.extend(reconstruction_errors)
+            errors.extend(timer.call("pactrih", validate_pactrih_maintenance, root, snapshot, kind, commit))
             if args.phase == "current" and kind in {"index", "commit"}:
                 errors.extend(
                     timer.call(

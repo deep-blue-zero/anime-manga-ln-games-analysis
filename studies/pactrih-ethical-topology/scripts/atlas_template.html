@@ -148,9 +148,15 @@ svg { width:100%; height:auto; display:block; }
       <div class="card">
         <div class="section-title">Primary selection</div>
         <div id="primaryName">Select a point to inspect it.</div>
+@@IF_HISTORY@@
+        <h3 id="primaryReview" class="section-title" style="margin-top:12px;overflow-wrap:anywhere" hidden></h3>
+@@END_HISTORY@@
         <div id="primaryType" class="muted" style="font-size:12px;margin-top:4px"></div>
         <div id="primaryScores" class="scoregrid"></div>
         <div id="primaryMeta" class="muted" style="font-size:12px;margin-top:8px"></div>
+@@IF_HISTORY@@
+        <div id="primaryHistory" role="status" aria-label="Score history" style="overflow-wrap:anywhere"></div>
+@@END_HISTORY@@
       </div>
       <div class="card" style="margin-top:12px">
         <div class="section-title">Nearest PACTRIH neighbors</div>
@@ -177,7 +183,10 @@ svg { width:100%; height:auto; display:block; }
         <b>H</b><div>Harm permissiveness</div>
       </div>
       <div class="callout">
-        PCA and Ward clustering use the full seven-axis vectors. The ethics-map coordinates are Humane Regard = (P+A)/2 and Moral Structure = (C+T)/2. Scores are provisional ordinal interpretations; adjacent values are approximate. v4 adds 17 explicitly scoped character profiles and recomputes PCA and Ward clusters using a documented deterministic generator. Cluster IDs/colors preserve as much v3 membership as possible; they are not moral ranks. Earlier scores are unchanged. Psycho-Pass remains deferred. Historical agents are shown as triangles, factions as diamonds, and fictional characters/entities as circles. The historical scores are provisional broad-period agent profiles rather than doctrine-only scores.
+@@IF_HISTORY@@
+        Charts, clusters, comparisons and neighbors use one current profile per subject. Select a reassessed subject to see the original v12 scores and any earlier reviews.
+@@END_HISTORY@@
+        PCA and Ward clustering use the full seven-axis vectors. The ethics-map coordinates are Humane Regard = (P+A)/2 and Moral Structure = (C+T)/2. Scores are provisional ordinal interpretations; adjacent values are approximate. The first 100 entries were imported; every later entry is an explicitly scoped character profile. Each release recomputes PCA and Ward clusters using a documented deterministic generator, so points and colors can move when the cohort grows even though scores do not. Cluster IDs/colors preserve as much v3 membership as possible; they are not moral ranks. Historical agents are shown as triangles, factions as diamonds, and fictional characters/entities as circles. The historical scores are provisional broad-period agent profiles rather than doctrine-only scores.
       </div>
     </div>
   </div>
@@ -257,7 +266,32 @@ function update(){
   state.selected.forEach((n,i)=>{let b=document.createElement("button");b.className="chip";b.textContent=(state.primary===n?"● ":"")+n;b.style.borderColor=selColors[i];b.addEventListener("click",()=>{state.primary=n;update()});$("chips").appendChild(b)});
   drawScatter();drawRadar();drawPrimary();
 }
+@@IF_HISTORY@@
+const scoreHistory=new Map(@@HISTORY@@);
+function drawHistory(){
+  const versions=scoreHistory.get(state.primary), label=$("primaryReview"), history=$("primaryHistory");
+  label.hidden=!versions;
+  label.textContent=versions?"Current review · "+versions.at(-1).id:"";
+  clear(history);
+  if(!versions)return;
+  for(const {id,description,scores} of versions.slice(0,-1).reverse()){
+    const section=document.createElement("section");
+    section.className="callout";
+    const heading=document.createElement("h3");
+    heading.className="section-title";
+    heading.textContent=id==="v12"?"Original v12 scores":"Earlier review · "+id;
+    const grid=document.createElement("div");
+    grid.className="scoregrid";
+    grid.innerHTML=AX.map((a,i)=>`<div class="score"><span>${a}</span><b>${escapeHtml(scores[i])}</b></div>`).join("");
+    section.append(heading,description,grid);
+    history.appendChild(section);
+  }
+}
+@@END_HISTORY@@
 function drawPrimary(){
+@@IF_HISTORY@@
+  drawHistory();
+@@END_HISTORY@@
   if(!state.primary){$("primaryName").textContent="Select a point to inspect it.";$("primaryType").textContent="";$("primaryScores").innerHTML="";$("primaryMeta").textContent="";$("neighbors").textContent="Select a subject to compute seven-dimensional Euclidean neighbors.";return}
   const d=data.find(x=>x.Character===state.primary);$("primaryName").innerHTML=`<b>${escapeHtml(d.Character)}</b> <span class="muted">· ${d.unit}</span>`;$("primaryType").textContent=d.Type;
   $("primaryScores").innerHTML=AX.map(a=>`<div class="score"><span>${a}</span><b>${d[a]}</b></div>`).join("");

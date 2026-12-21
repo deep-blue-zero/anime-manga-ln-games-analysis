@@ -3,9 +3,9 @@ title: Love Live! Superstar!! — Multi-Document Analysis and Synthesis Architec
 series: LLS
 artifact_type: synthesis_architecture
 scope: TV S1E01-S3E12
-generation: V2.4
-version: '2.4'
-date: '2026-11-26'
+generation: V2.5
+version: '2.5'
+date: '2026-12-20'
 status: canonical
 architecture_status: Paired architecture for LoveLiveSuperstar_Analytical_Method_V2.md
 source_boundary: Japanese-audio television corpus; sequential semantic seal applies
@@ -40,6 +40,10 @@ A second principle:
 A third principle:
 
 > **Season boundaries are epistemic checkpoints, not merely folders.**
+
+## Phase A at the television boundary
+
+The [release contract](LLS_TELEVISION_AND_SUPPLEMENTARY_RELEASES.md) extends Sections II, IV and VI–X. It assigns one current home to each product and two recoverable noncurrent candidate sets. [Phase A production](../07%20Audits%20and%20Manifests/LLS_PHASE_A_PRODUCTION.md) binds evidence, targets and gates. The architecture is STABILIZED. The directory plan remains a responsibility map. For the actual third freeze use `03 Season Checkpoints/LLS_SEASON3_FROZEN_CHECKPOINT.md`, and for season deltas use the three adjacent files. The preparation states and older holds below describe their own dates.
 
 ## 0.1 Authority, adoption and the single entrypoint
 
@@ -688,3 +692,7 @@ V2.3 introduces a canonical musical-dramaturgy ledger under `06 Evidence and Ind
 ## V2.4 architecture revision — 2026-11-26
 
 Adopts the AV method family, source-aware multi-agent execution and a separately bounded independent reread plan; initializes inspection/reconciliation routing and claim-revision infrastructure; adds evidenced monograph qualification and separate individual portraits while retaining all fourteen specialists; defines responsibility, handoff and completion gates; and corrects analytical storage to Git-primary authority. The current map is reduced to present state by moving its historical progress blocks verbatim to the adjacent changelog. No historical reading, checkpoint, five-ledger entry or source-lock artifact is rewritten. The prospective gate remains CLOSED for preparation, independent AV coverage remains zero, and the existing S3E09 hold remains active.
+
+## V2.5 retrospective amendment — 2026-12-20
+
+Moves from closed sequential work into authorized retrospective production at S3E12. The release contract and manifest assign the planned indexes, directional and behavioral models, portraits, fourteen specialists and full synthesis to reviewed lanes. They add an impact route for later authorized sources. No sequential backfill, new ledger family, change to historical inspection or broader admission follows from this amendment.

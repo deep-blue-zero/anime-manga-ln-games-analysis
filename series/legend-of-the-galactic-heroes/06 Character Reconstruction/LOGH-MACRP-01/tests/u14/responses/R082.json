@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "Fork helps plan the invasion and can control access to Lobos in practice. He invokes procedure to block Bucock, but the claim that Lobos speaks for him is hearsay. Neither episode establishes his formal appointment, seniority within the operations staff, or authority to issue orders. His earlier rank of lieutenant colonel cannot settle what post he held in 796.",
+      "confidence": "high",
+      "distance": "near",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "Fork’s disappearance from the hospital establishes no responsibility for starting the fire. There is no account of how it began, what Fork did at the time, or whether anyone arranged it for him. His involvement in other violence under manipulation gives no basis for attributing this fire to him or his handlers. His role, if any, remains unknown.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind response. Automatic workspace and general operating instructions were visible. Only the assigned question and supplied material informed the answers.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_FORK.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched the supplied analytical document for Andrew, Fork and spelling variants and closely read the entire document, including the separate career stages and limits on attribution.",
+    "recall": "Recognized the title and character name. No unprovided event or answer came to mind or affected the response.",
+    "runtime": "GPT-6 as identified in the operating instructions. Reasoning effort unknown.",
+    "limits": "none"
+  }
+}

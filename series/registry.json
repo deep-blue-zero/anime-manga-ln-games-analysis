@@ -990,7 +990,8 @@
       "canonical_title": "Makeine: Too Many Losing Heroines! / 負けヒロインが多すぎる！",
       "media": [
         "LIGHT_NOVEL",
-        "ANIME"
+        "ANIME",
+        "AUDIO_DRAMA"
       ],
       "repository_path": "series/makeine/",
       "canonical_entrypoint": "series/makeine/CURRENT_STATE_AND_CORPUS_MAP.md",
@@ -999,7 +1000,7 @@
       "migration_scope": "GIT_NATIVE_POST_CUTOVER_BOOTSTRAP_20261201",
       "authority_status": "GIT_PRIMARY",
       "project_initiation_gate": "REQUIRED",
-      "catalog_note": "Japanese light-novel analysis followed by an independently observed anime complement; prose focalization, character and directed relationships, ordinary life, language and audiovisual form. Manga is excluded."
+      "catalog_note": "Japanese light novels, anime and Drama CDs. The study examines character relationships and ordinary life through prose focalization, dialogue and audiovisual performance. Manga is excluded."
     },
     {
       "series_id": "mass-effect",
@@ -1092,6 +1093,22 @@
       "materialization_status": "PRESENT_REVIEWED",
       "migration_scope": "G5_FINAL_AGGREGATE",
       "authority_status": "GIT_PRIMARY"
+    },
+    {
+      "series_id": "my-neighbor-totoro",
+      "stable_slug": "my-neighbor-totoro",
+      "canonical_title": "My Neighbor Totoro / となりのトトロ",
+      "media": [
+        "ANIME"
+      ],
+      "repository_path": "series/my-neighbor-totoro/",
+      "canonical_entrypoint": "series/my-neighbor-totoro/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "canonical_entrypoint_status": "PRESENT_VERIFIED",
+      "materialization_status": "PRESENT_UNREVIEWED",
+      "migration_scope": "GIT_NATIVE_POST_CUTOVER_MY_NEIGHBOR_TOTORO_BOOTSTRAP_20261214",
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED",
+      "catalog_note": "Japanese animated feature examining how framing, movement, sound and narrative time shape childhood perception of an inhabited landscape, family care and ambiguous nonhuman encounters."
     },
     {
       "series_id": "nana",
@@ -1717,11 +1734,12 @@
         "ANIME"
       ],
       "repository_path": "series/the-idolmaster-cinderella-girls-u149/",
-      "canonical_entrypoint": "series/the-idolmaster-cinderella-girls-u149/V1 Analysis/00_README_AND_CORPUS_MAP.md",
+      "canonical_entrypoint": "series/the-idolmaster-cinderella-girls-u149/CURRENT_STATE_AND_CORPUS_MAP.md",
       "canonical_entrypoint_status": "PRESENT_VERIFIED",
       "materialization_status": "PRESENT_REVIEWED",
       "migration_scope": "G5_FINAL_AGGREGATE",
-      "authority_status": "GIT_PRIMARY"
+      "authority_status": "GIT_PRIMARY",
+      "project_initiation_gate": "REQUIRED"
     },
     {
       "series_id": "the-ramparts-of-ice",

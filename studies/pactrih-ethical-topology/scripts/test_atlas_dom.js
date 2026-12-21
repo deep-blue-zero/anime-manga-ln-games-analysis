@@ -9,11 +9,16 @@ const { JSDOM, VirtualConsole } = require('jsdom');
 const study = path.resolve(__dirname, '..');
 const atlasPath = path.join(study, 'interactive/atlas.html');
 const csvPath = path.join(study, 'data/pactrih_scores.csv');
+const successorPath = path.join(study, 'data/inherited_successors.json');
 const html = fs.readFileSync(atlasPath, 'utf8');
 const csvText = fs.readFileSync(csvPath, 'utf8');
+const successorText = fs.readFileSync(successorPath, 'utf8');
+const projection = JSON.parse(fs.readFileSync(path.join(study, 'audits/projection_metadata.json'), 'utf8'));
+const variance = projection.pca.explained_variance_ratios.map(value => (100 * value).toFixed(1));
+const manifest = JSON.parse(fs.readFileSync(path.join(study, 'audits/release_manifest.json'), 'utf8'));
 const sha = s => crypto.createHash('sha256').update(s).digest('hex');
 const started = new Date().toISOString();
-const initialHashes = { atlas: sha(html), csv: sha(csvText) };
+const initialHashes = { atlas: sha(html), csv: sha(csvText), successors: sha(successorText) };
 const AX = ['P', 'A', 'C', 'T', 'R', 'I', 'H'];
 const newNames = [
   'Ernst Zimmerman (LN through V14)',
@@ -59,7 +64,18 @@ function readCSV(text) {
   });
 }
 const csv = readCSV(csvText);
-const byName = new Map(csv.map(d => [d.Character, d]));
+// Derive expectations independently from the accepted inputs, never from the HTML.
+const byName = new Map(csv.map(d => [d.Character, { ...d }]));
+const history = new Map();
+for (const { csv_character: name, assessment_id: id, scores, description } of JSON.parse(successorText).successors) {
+  const d = byName.get(name);
+  if (!history.has(name)) history.set(name, [{ id: 'v12', scores: AX.map(k => d[k]), description: d.Type }]);
+  history.get(name).push({ id, scores: AX.map(k => scores[k]), description });
+  Object.assign(d, scores, { Type: description });
+  d['Humane Regard'] = (d.P + d.A) / 2;
+  d['Moral Structure'] = (d.C + d.T) / 2;
+}
+const current = [...byName.values()];
 const rawMatch = html.match(/const raw=(\[[\s\S]*?\]);\s*const data=raw\.map/);
 assert.ok(rawMatch, 'Extractable JSON payload');
 const raw = JSON.parse(rawMatch[1]);
@@ -147,21 +163,21 @@ test('Offline unmodified source initialization and canonical payload parity', ()
   check(doc.title, 'PACTRIH Interactive Ethical Atlas v4', 'Version title');
   check(all('script').length, 1, 'Single inline script');
   check(all('script[src], link[rel="stylesheet"], img[src], iframe[src]').length, 0, 'No external document subresources');
-  check(csv.length, 117, 'Canonical row count'); check(raw.length, 117, 'Payload row count');
-  check(unitCounts, { All: 117, Character: 102, Faction: 7, 'Historical Agent': 8 }, 'Unit inventory');
+  check(csv.length, manifest.subject_count, 'Canonical row count'); check(raw.length, csv.length, 'Payload row count');
+  check(unitCounts, { All: manifest.subject_count, ...manifest.unit_counts }, 'Unit inventory');
   check(raw.map(r => r[0]), csv.map(d => d.Character), 'Payload order and full names match CSV');
   raw.forEach((r, i) => {
-    const d = csv[i];
+    const d = current[i];
     check(r.slice(1, 8), AX.map(k => d[k]), `Canonical vector: ${d.Character}`);
     check(r[8], d.Type, `Canonical type: ${d.Character}`);
     check(['Character', 'Faction', 'Historical Agent'][r[14]], d.Unit, 'Canonical analysis unit');
-    near(d['Humane Regard'], (d.P + d.A) / 2, 'CSV humane mean');
-    near(d['Moral Structure'], (d.C + d.T) / 2, 'CSV structure mean');
+    near(csv[i]['Humane Regard'], (csv[i].P + csv[i].A) / 2, 'CSV humane mean');
+    near(csv[i]['Moral Structure'], (csv[i].C + csv[i].T) / 2, 'CSV structure mean');
     ok([r[9], r[10]].every(Number.isFinite), 'Finite embedded PCA scores');
   });
-  check($('mCount').textContent, '117', 'Total count');
+  check($('mCount').textContent, String(csv.length), 'Total count');
   check(all('#subjectList option').map(e => e.value), csv.map(d => d.Character), 'Full searchable inventory');
-  check(markers().length, 117, 'Initial scatter marker count');
+  check(markers().length, csv.length, 'Initial scatter marker count');
   check(primary(), null, 'No initial primary'); check(labels(), [], 'No initial selected labels');
   expectRadar([]);
   check($('mProjection').textContent, 'Ethics map', 'Default projection');
@@ -173,18 +189,18 @@ for (const projection of ['ethics', 'pca']) {
     for (const unit of ['All', 'Character', 'Faction', 'Historical Agent']) {
       test(`Control matrix: ${projection}, k=${k}, unit=${unit}`, () => {
         reset(); change('projection', projection); change('colorBy', 'cluster'); change('clusterK', k); change('unitFilter', unit);
-        const shown = csv.filter(d => unit === 'All' || d.Unit === unit);
+        const shown = current.filter(d => unit === 'All' || d.Unit === unit);
         const points = markers(), clusterFills = new Map();
         check(points.length, unitCounts[unit], 'Filtered marker count');
-        check($('mCount').textContent, '117', 'Dataset counter remains total');
+        check($('mCount').textContent, String(csv.length), 'Dataset counter remains total');
         check($('mProjection').textContent, projection === 'ethics' ? 'Ethics map' : 'PCA', 'Projection metric');
         check($('mCluster').textContent, `k = ${k}`, 'Cluster metric');
         ok($('plotLegend').textContent.includes(`(${k}-cluster solution)`), 'Active cluster legend');
         check(all('#scatter .quad').length, projection === 'ethics' ? 4 : 0, 'Quadrants only on ethics map');
         check(all('#scatter .midline').length, projection === 'ethics' ? 2 : 0, 'Midlines only on ethics map');
         const text = $('scatter').textContent;
-        ok(text.includes(projection === 'ethics' ? 'Humane regard = (P + A) / 2' : 'PC1 (61.2% variance)'), 'X-axis description');
-        ok(text.includes(projection === 'ethics' ? 'Moral structure = (C + T) / 2' : 'PC2 (27.4% variance)'), 'Y-axis description');
+        ok(text.includes(projection === 'ethics' ? 'Humane regard = (P + A) / 2' : `PC1 (${variance[0]}% variance)`), 'X-axis description');
+        ok(text.includes(projection === 'ethics' ? 'Moral structure = (C + T) / 2' : `PC2 (${variance[1]}% variance)`), 'Y-axis description');
         points.forEach((el, i) => {
           const d = shown[i], r = payload.get(d.Character);
           check(hover(el), d.Character, 'Actual hover identifies marker');
@@ -225,7 +241,7 @@ test('Reflexivity color handler and tooltip event lifecycle', () => {
   ok($('plotLegend').textContent.startsWith('Color = moral reflexivity (R)'), 'Reflexivity legend restored');
   const colorByBand = new Map();
   markers().forEach((el, i) => {
-    const d = csv[i], band = d.R <= 2 ? 0 : d.R <= 4 ? 1 : d.R <= 6 ? 2 : d.R <= 8 ? 3 : 4;
+    const d = current[i], band = d.R <= 2 ? 0 : d.R <= 4 ? 1 : d.R <= 6 ? 2 : d.R <= 8 ? 3 : 4;
     const fill = el.getAttribute('fill');
     if (colorByBand.has(band)) check(fill, colorByBand.get(band), 'R threshold band shares fill');
     else colorByBand.set(band, fill);
@@ -302,6 +318,30 @@ for (const [i, name] of newNames.entries()) {
   });
 }
 
+for (const [name, versions] of history) {
+  test(`Current and prior assessments for ${name}`, () => {
+    reset(); search(name, true); expectRadar([name]);
+    const latest = versions.at(-1);
+    check($('primaryReview').hidden, false, 'Current review visible');
+    check($('primaryReview').textContent, 'Current review · ' + latest.id, 'Latest assessment ID');
+    check($('primaryType').textContent, latest.description, 'Current description');
+    check(all('#primaryScores b').map(e => Number(e.textContent)), latest.scores, 'Current scores');
+    const sections = all('#primaryHistory section');
+    check(sections.length, versions.length - 1, 'Each prior assessment shown once');
+    sections.forEach((section, i) => {
+      const previous = versions.at(-2 - i);
+      check(section.querySelector('h3').textContent, previous.id === 'v12' ? 'Original v12 scores' : 'Earlier review · ' + previous.id, 'History label');
+      ok(section.textContent.includes(previous.description), 'Earlier description preserved as text');
+      check(Array.from(section.querySelectorAll('.score b'), e => Number(e.textContent)), previous.scores, 'Earlier scores');
+    });
+    search(newNames[0]);
+    check($('primaryReview').hidden, true, 'No review label on unchanged subjects');
+    check($('primaryHistory').textContent, '', 'No stale history on unchanged subjects');
+    search(name); click($('clearSelection'));
+    check($('primaryHistory').textContent, '', 'No stale history after clear');
+  });
+}
+
 test('Four longest new labels retain scopes in simultaneous radar legends', () => {
   reset(); const names = [...newNames].sort((a,b) => b.length - a.length).slice(0,4);
   names.forEach(n => search(n)); expectRadar(names);
@@ -309,11 +349,11 @@ test('Four longest new labels retain scopes in simultaneous radar legends', () =
   ranges.slice(1).forEach(([start], i) => ok(start > ranges[i][1], 'No overlap in configured legend baseline ranges'));
 });
 
-test('Seven-axis nearest-neighbor values and buttons across all 17 new subjects', () => {
+test('Seven-axis nearest-neighbor values and buttons across scoped and reassessed subjects', () => {
   reset(); change('unitFilter', 'Historical Agent');
-  for (const name of newNames) {
+  for (const name of [...newNames, ...history.keys()]) {
     search(name); const d = byName.get(name);
-    const expected = csv.filter(n => n.Character !== name).map(n => ({name:n.Character, squared:AX.map(k => (n[k] - d[k]) ** 2).reduce((a,b) => a+b, 0)})).sort((a,b) => a.squared - b.squared).slice(0,5).map(n => ({...n,distance:Math.sqrt(n.squared)}));
+    const expected = current.filter(n => n.Character !== name).map(n => ({name:n.Character, squared:AX.map(k => (n[k] - d[k]) ** 2).reduce((a,b) => a+b, 0)})).sort((a,b) => a.squared - b.squared).slice(0,5).map(n => ({...n,distance:Math.sqrt(n.squared)}));
     const buttons = all('#neighbors .neighbor');
     check(buttons.length, 5, 'Five neighbors');
     check(buttons.map(b => b.querySelector('b').textContent), expected.map(n => n.name), 'Independent seven-axis distances and source-order ties');
@@ -334,7 +374,7 @@ test('Clear button resets primary, neighbors, labels and radar selection', () =>
   check(all('#primaryScores .score').length, 0, 'Scores cleared'); check(all('#neighbors .neighbor').length, 0, 'Neighbor buttons cleared');
   check($('neighbors').textContent, 'Select a subject to compute seven-dimensional Euclidean neighbors.', 'Neighbors prompt restored');
   ok($('radar').textContent.includes('Select up to four subjects'), 'Empty radar prompt');
-  check(all('#subjectList option').length, 117, 'Search inventory retained'); check(markers().length, 117, 'Markers retained');
+  check(all('#subjectList option').length, csv.length, 'Search inventory retained'); check(markers().length, csv.length, 'Markers retained');
 });
 
 async function finish() {
@@ -346,13 +386,14 @@ async function finish() {
     check(logs.filter(x => x.level === 'warn'), [], 'Console warnings');
     check(sha(fs.readFileSync(atlasPath, 'utf8')), initialHashes.atlas, 'Atlas not modified');
     check(sha(fs.readFileSync(csvPath, 'utf8')), initialHashes.csv, 'CSV not modified');
+    check(sha(fs.readFileSync(successorPath, 'utf8')), initialHashes.successors, 'Inherited successors not modified');
   });
   const passed = results.filter(r => r.status === 'PASS').length;
   const failed = results.filter(r => r.status === 'FAIL');
   const report = {
     started, finished:new Date().toISOString(), environment:{node:process.version, jsdom:require('jsdom/package.json').version},
     mode:'Offline jsdom execution of unchanged inline application JavaScript; not browser/rendering verification',
-    inputs:{atlas:'interactive/atlas.html',csv:'data/pactrih_scores.csv',sha256:initialHashes}, unitCounts,
+    inputs:{atlas:'interactive/atlas.html',csv:'data/pactrih_scores.csv',successors:'data/inherited_successors.json',sha256:initialHashes}, unitCounts,
     summary:{cases:results.length,passed,failed:failed.length,checks,newScopedLabels:wrapDetails.length},
     results,wrapDetails,runtimeErrors,jsdomErrors,console:logs,
     limitations:[

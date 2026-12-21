@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Annerose",
+      "answer": "The debt reading fits poorly. After Kircheis died, Annerose blamed herself and wanted Reinhard to fly free of her shadow. She had left him a way back when he was tired. Now she nurses him. She would likely ask gently what he dreamed and let him tell it, speaking to him by name as his sister. If his words suggest he was still striving for her sake, that could grieve her even as his affection comforts her. His precise words and her immediate reaction remain uncertain.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. Automatic exposure included general operating and workspace instructions and the assignment. No other responses or analyses were consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_MODEL_ANNEROSE.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched the supplied analysis for names, variants, relationship and scene terms, then read it in full with close attention to withdrawal, care, voice and the retrospective account of her wish.",
+    "recall": "I recognized the title and character names. No unprovided episode details or remembered answer came to mind or informed the response.",
+    "runtime": "GPT-6 per session instructions. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

@@ -1,0 +1,899 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/governance/schemas/pactrih-assessment-history.schema.json",
+  "title": "PACTRIH assessment history record",
+  "description": "Append-only assessment, evidence-review, transition and baseline-binding records. The CSV and its inherited successor history publish the current scores. A proposed assessment requires a REVIEWED transition and an owner-merged release.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/BASELINE"
+    },
+    {
+      "$ref": "#/$defs/ASSESSMENT"
+    },
+    {
+      "$ref": "#/$defs/EVIDENCE_REVIEW"
+    },
+    {
+      "$ref": "#/$defs/TRANSITION"
+    }
+  ],
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "subjectId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*:[a-z0-9][a-z0-9-]*@[a-z0-9][a-z0-9-]*$"
+    },
+    "profileId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*:[a-z0-9][a-z0-9-]*@[a-z0-9][a-z0-9-]*~[a-z0-9][a-z0-9-]*$"
+    },
+    "commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^20[0-9]{2}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+    },
+    "score": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10
+    },
+    "confidence": {
+      "enum": [
+        "LOW",
+        "MODERATE",
+        "HIGH"
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evidence_id",
+        "repository_path",
+        "anchor",
+        "artifact_sha256",
+        "role"
+      ],
+      "properties": {
+        "evidence_id": {
+          "$ref": "#/$defs/slug"
+        },
+        "repository_path": {
+          "type": "string",
+          "pattern": "^(series|studies)/.+"
+        },
+        "anchor": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "artifact_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "role": {
+          "enum": [
+            "PRIMARY_ANALYSIS",
+            "SEQUENTIAL_READING",
+            "CLAIM_RECORD",
+            "SPECIALIST_ANALYSIS",
+            "ROUTING"
+          ],
+          "description": "ROUTING records locate evidence and can never support an axis alone."
+        }
+      }
+    },
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evidence_id",
+        "finding"
+      ],
+      "properties": {
+        "evidence_id": {
+          "$ref": "#/$defs/slug"
+        },
+        "finding": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "context_id",
+        "model_family",
+        "configuration",
+        "context_description"
+      ],
+      "properties": {
+        "context_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{2,119}$"
+        },
+        "model_family": {
+          "$ref": "#/$defs/text"
+        },
+        "configuration": {
+          "$ref": "#/$defs/text"
+        },
+        "context_description": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "description": "One actual evaluator context. Use NOT_OBSERVABLE where the runtime does not expose a value; never guess."
+    },
+    "blindPosition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "score",
+        "rationale",
+        "confidence"
+      ],
+      "properties": {
+        "score": {
+          "$ref": "#/$defs/score"
+        },
+        "rationale": {
+          "$ref": "#/$defs/text"
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      }
+    },
+    "target": {
+      "type": "string",
+      "pattern": "^(assessment|baseline):[a-z0-9][a-z0-9:@~.-]*$"
+    },
+    "axisAssessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "score",
+        "rationale",
+        "supporting",
+        "contrary",
+        "alternative",
+        "confidence",
+        "limits",
+        "anchor_comparison"
+      ],
+      "properties": {
+        "score": {
+          "$ref": "#/$defs/score"
+        },
+        "rationale": {
+          "$ref": "#/$defs/text"
+        },
+        "supporting": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/citation"
+          }
+        },
+        "contrary": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/citation"
+          }
+        },
+        "alternative": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "score",
+            "reason_not_adopted"
+          ],
+          "properties": {
+            "score": {
+              "$ref": "#/$defs/score"
+            },
+            "reason_not_adopted": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        },
+        "limits": {
+          "$ref": "#/$defs/text"
+        },
+        "anchor_comparison": {
+          "$ref": "#/$defs/text"
+        }
+      }
+    },
+    "BASELINE": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_type",
+        "schema_version",
+        "baseline_id",
+        "csv_character",
+        "provenance_release",
+        "profile_id",
+        "analysis_subject_id",
+        "binding_status",
+        "binding_note",
+        "basis_commit",
+        "evidence",
+        "evidence_set_sha256"
+      ],
+      "properties": {
+        "record_type": {
+          "const": "BASELINE"
+        },
+        "schema_version": {
+          "const": "1"
+        },
+        "baseline_id": {
+          "type": "string",
+          "pattern": "^baseline:[a-z0-9][a-z0-9.-]*$"
+        },
+        "csv_character": {
+          "$ref": "#/$defs/text"
+        },
+        "provenance_release": {
+          "enum": [
+            "v12",
+            "v13"
+          ]
+        },
+        "profile_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/profileId"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "analysis_subject_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/subjectId"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "binding_status": {
+          "enum": [
+            "EVIDENCE_BOUND",
+            "IDENTITY_ONLY",
+            "UNBOUND"
+          ]
+        },
+        "binding_note": {
+          "$ref": "#/$defs/text"
+        },
+        "basis_commit": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/commit"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "evidence_set_sha256": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "ASSESSMENT": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_type",
+        "schema_version",
+        "assessment_id",
+        "profile_id",
+        "analysis_subject_id",
+        "csv_character",
+        "screening_id",
+        "relation",
+        "supersedes",
+        "continuity",
+        "temporal_scope",
+        "assessed_on",
+        "methodology_version",
+        "basis_commit",
+        "evidence",
+        "evidence_set_sha256",
+        "axes",
+        "independent",
+        "reconciliation",
+        "execution",
+        "limits"
+      ],
+      "properties": {
+        "record_type": {
+          "const": "ASSESSMENT"
+        },
+        "schema_version": {
+          "const": "1"
+        },
+        "assessment_id": {
+          "type": "string",
+          "pattern": "^assessment:[a-z0-9][a-z0-9:@~.-]*$"
+        },
+        "profile_id": {
+          "$ref": "#/$defs/profileId"
+        },
+        "analysis_subject_id": {
+          "$ref": "#/$defs/subjectId"
+        },
+        "csv_character": {
+          "$ref": "#/$defs/text"
+        },
+        "screening_id": {
+          "type": "string",
+          "pattern": "^screening:"
+        },
+        "relation": {
+          "enum": [
+            "INITIAL",
+            "ANALYTICAL_CORRECTION",
+            "EVIDENCE_UPDATE"
+          ],
+          "description": "Temporal development is a separate scoped profile, not a relation that replaces an earlier one."
+        },
+        "supersedes": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/target"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "continuity": {
+          "$ref": "#/$defs/text"
+        },
+        "temporal_scope": {
+          "$ref": "#/$defs/text"
+        },
+        "assessed_on": {
+          "$ref": "#/$defs/date"
+        },
+        "methodology_version": {
+          "$ref": "#/$defs/text"
+        },
+        "basis_commit": {
+          "$ref": "#/$defs/commit"
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "evidence_set_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "axes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "P",
+            "A",
+            "C",
+            "T",
+            "R",
+            "I",
+            "H"
+          ],
+          "properties": {
+            "P": {
+              "$ref": "#/$defs/axisAssessment"
+            },
+            "A": {
+              "$ref": "#/$defs/axisAssessment"
+            },
+            "C": {
+              "$ref": "#/$defs/axisAssessment"
+            },
+            "T": {
+              "$ref": "#/$defs/axisAssessment"
+            },
+            "R": {
+              "$ref": "#/$defs/axisAssessment"
+            },
+            "I": {
+              "$ref": "#/$defs/axisAssessment"
+            },
+            "H": {
+              "$ref": "#/$defs/axisAssessment"
+            }
+          }
+        },
+        "independent": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "principal",
+            "critic"
+          ],
+          "properties": {
+            "principal": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "P",
+                "A",
+                "C",
+                "T",
+                "R",
+                "I",
+                "H"
+              ],
+              "properties": {
+                "P": {
+                  "$ref": "#/$defs/blindPosition"
+                },
+                "A": {
+                  "$ref": "#/$defs/blindPosition"
+                },
+                "C": {
+                  "$ref": "#/$defs/blindPosition"
+                },
+                "T": {
+                  "$ref": "#/$defs/blindPosition"
+                },
+                "R": {
+                  "$ref": "#/$defs/blindPosition"
+                },
+                "I": {
+                  "$ref": "#/$defs/blindPosition"
+                },
+                "H": {
+                  "$ref": "#/$defs/blindPosition"
+                }
+              }
+            },
+            "critic": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "P",
+                "A",
+                "C",
+                "T",
+                "R",
+                "I",
+                "H"
+              ],
+              "properties": {
+                "P": {
+                  "$ref": "#/$defs/blindPosition"
+                },
+                "A": {
+                  "$ref": "#/$defs/blindPosition"
+                },
+                "C": {
+                  "$ref": "#/$defs/blindPosition"
+                },
+                "T": {
+                  "$ref": "#/$defs/blindPosition"
+                },
+                "R": {
+                  "$ref": "#/$defs/blindPosition"
+                },
+                "I": {
+                  "$ref": "#/$defs/blindPosition"
+                },
+                "H": {
+                  "$ref": "#/$defs/blindPosition"
+                }
+              }
+            }
+          }
+        },
+        "reconciliation": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "summary",
+            "axes",
+            "eligibility_reconsidered"
+          ],
+          "properties": {
+            "summary": {
+              "$ref": "#/$defs/text"
+            },
+            "axes": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "P": {
+                  "$ref": "#/$defs/text"
+                },
+                "A": {
+                  "$ref": "#/$defs/text"
+                },
+                "C": {
+                  "$ref": "#/$defs/text"
+                },
+                "T": {
+                  "$ref": "#/$defs/text"
+                },
+                "R": {
+                  "$ref": "#/$defs/text"
+                },
+                "I": {
+                  "$ref": "#/$defs/text"
+                },
+                "H": {
+                  "$ref": "#/$defs/text"
+                }
+              }
+            },
+            "eligibility_reconsidered": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        },
+        "execution": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "principal",
+            "critic",
+            "integrator",
+            "independence_class",
+            "critic_blinding"
+          ],
+          "properties": {
+            "principal": {
+              "$ref": "#/$defs/context"
+            },
+            "critic": {
+              "$ref": "#/$defs/context"
+            },
+            "integrator": {
+              "$ref": "#/$defs/context"
+            },
+            "independence_class": {
+              "enum": [
+                "SAME_MODEL_FAMILY",
+                "DIFFERENT_MODEL_FAMILIES",
+                "HUMAN_CRITIC"
+              ]
+            },
+            "critic_blinding": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        },
+        "limits": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "reopenings": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Axes re-decided after a review comment on the unmerged record. Omit when nothing was reopened.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "trigger",
+              "review_url",
+              "axes",
+              "question",
+              "prior",
+              "adjudicator",
+              "outcome"
+            ],
+            "properties": {
+              "trigger": {
+                "enum": [
+                  "PR_REVIEW"
+                ]
+              },
+              "review_url": {
+                "type": "string",
+                "pattern": "^https://github\\.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/[0-9]+#(issuecomment|pullrequestreview|discussion_r)-?[0-9]+$"
+              },
+              "axes": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "enum": [
+                    "P",
+                    "A",
+                    "C",
+                    "T",
+                    "R",
+                    "I",
+                    "H"
+                  ]
+                }
+              },
+              "question": {
+                "$ref": "#/$defs/text",
+                "description": "The fact or protocol question the adjudicator received, worded neutrally, with no score."
+              },
+              "prior": {
+                "type": "object",
+                "additionalProperties": false,
+                "minProperties": 1,
+                "properties": {
+                  "P": {
+                    "$ref": "#/$defs/score"
+                  },
+                  "A": {
+                    "$ref": "#/$defs/score"
+                  },
+                  "C": {
+                    "$ref": "#/$defs/score"
+                  },
+                  "T": {
+                    "$ref": "#/$defs/score"
+                  },
+                  "R": {
+                    "$ref": "#/$defs/score"
+                  },
+                  "I": {
+                    "$ref": "#/$defs/score"
+                  },
+                  "H": {
+                    "$ref": "#/$defs/score"
+                  }
+                },
+                "description": "The adopted score of each reopened axis before the reopening."
+              },
+              "adjudicator": {
+                "$ref": "#/$defs/context"
+              },
+              "outcome": {
+                "$ref": "#/$defs/text"
+              }
+            }
+          }
+        }
+      }
+    },
+    "EVIDENCE_REVIEW": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_type",
+        "schema_version",
+        "review_id",
+        "profile_id",
+        "analysis_subject_id",
+        "target_id",
+        "reviewed_on",
+        "methodology_version",
+        "basis_commit",
+        "evidence",
+        "evidence_set_sha256",
+        "evidence_difference",
+        "axis_effects",
+        "critic_finding",
+        "conclusion",
+        "rationale",
+        "execution"
+      ],
+      "properties": {
+        "record_type": {
+          "const": "EVIDENCE_REVIEW"
+        },
+        "schema_version": {
+          "const": "1"
+        },
+        "review_id": {
+          "type": "string",
+          "pattern": "^review:[a-z0-9][a-z0-9:@~.-]*$"
+        },
+        "profile_id": {
+          "$ref": "#/$defs/profileId"
+        },
+        "analysis_subject_id": {
+          "$ref": "#/$defs/subjectId"
+        },
+        "target_id": {
+          "$ref": "#/$defs/target"
+        },
+        "reviewed_on": {
+          "$ref": "#/$defs/date"
+        },
+        "methodology_version": {
+          "$ref": "#/$defs/text"
+        },
+        "basis_commit": {
+          "$ref": "#/$defs/commit"
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "evidence_set_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "evidence_difference": {
+          "$ref": "#/$defs/text"
+        },
+        "axis_effects": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "P": {
+              "$ref": "#/$defs/text"
+            },
+            "A": {
+              "$ref": "#/$defs/text"
+            },
+            "C": {
+              "$ref": "#/$defs/text"
+            },
+            "T": {
+              "$ref": "#/$defs/text"
+            },
+            "R": {
+              "$ref": "#/$defs/text"
+            },
+            "I": {
+              "$ref": "#/$defs/text"
+            },
+            "H": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        },
+        "critic_finding": {
+          "$ref": "#/$defs/text"
+        },
+        "conclusion": {
+          "enum": [
+            "NO_MATERIAL_EFFECT",
+            "SUPPORT_STRENGTHENED",
+            "REASSESSMENT_REQUIRED"
+          ]
+        },
+        "rationale": {
+          "$ref": "#/$defs/text"
+        },
+        "execution": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "reviewer",
+            "critic"
+          ],
+          "properties": {
+            "reviewer": {
+              "$ref": "#/$defs/context"
+            },
+            "critic": {
+              "$ref": "#/$defs/context"
+            }
+          }
+        }
+      }
+    },
+    "TRANSITION": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_type",
+        "schema_version",
+        "transition_id",
+        "analysis_subject_id",
+        "target_id",
+        "recorded_on",
+        "from",
+        "to",
+        "reason",
+        "cites",
+        "decision_record"
+      ],
+      "properties": {
+        "record_type": {
+          "const": "TRANSITION"
+        },
+        "schema_version": {
+          "const": "1"
+        },
+        "transition_id": {
+          "type": "string",
+          "pattern": "^transition:[a-z0-9][a-z0-9:@~.-]*$"
+        },
+        "analysis_subject_id": {
+          "$ref": "#/$defs/subjectId"
+        },
+        "target_id": {
+          "$ref": "#/$defs/target"
+        },
+        "recorded_on": {
+          "$ref": "#/$defs/date"
+        },
+        "from": {
+          "$ref": "#/$defs/state"
+        },
+        "to": {
+          "$ref": "#/$defs/state"
+        },
+        "reason": {
+          "$ref": "#/$defs/text"
+        },
+        "cites": {
+          "type": "array",
+          "minItems": 0,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "decision_record": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      }
+    },
+    "state": {
+      "enum": [
+        "CANDIDATE",
+        "INHERITED",
+        "REVIEWED",
+        "REASSESSMENT_REQUIRED",
+        "SUPERSEDED",
+        "WITHDRAWN"
+      ]
+    }
+  }
+}

@@ -131,6 +131,108 @@ Recorded assessments of subjects in the `shiboyugi` namespace of the [Character 
 - Evidence at basis commit:
   - [`shiboyugi:kinko@light-novel#shiboyugi-kinko-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/e308fc756f0ac153945fccd5b1e96f5dd414f275/series/shiboyugi/characters/SHIBOYUGI_KINKO_MONOGRAPH.md)
 
+### Subject `shiboyugi:kokutou@light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/shiboyugi/kokutou@light-novel.jsonl`](../reconstruction_capabilities/shiboyugi/kokutou@light-novel.jsonl)
+
+<a id="shiboyugi-kokutou-light-novel-sby-p003-monograph-20261209-01"></a>
+
+#### Assessment `shiboyugi-kokutou-light-novel-sby-p003-monograph-20261209-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `shiboyugi:kokutou`
+- Scope: continuity `japanese-light-novels`
+- Source boundary: Only the subject's single curated REVIEWED item at basis\_commit, read in full with its front matter: the canonical v1.0 standalone literary monograph SHIBOYUGI\_KOKUTOU\_MONOGRAPH.md \(SBY-P003\), repository analysis of the admitted Japanese main narratives and original visual layers of SBY-JP-V01-W01 through SBY-JP-V10-W01, located by spine member and paragraph. All her actions and dialogue are in V01 S12 \(Ghost House\); Yūki's later memory of the hazard is in the same section. The project entrypoint, character reconstruction contract and reconstruction readiness report were read only as method context and calibration. The shared V01 deep reading the monograph links is not curated on this subject \(the evidence-gaps report lists it as eligible\_unenrolled\), and no claim rests on it. No primary source was inspected.
+- Temporal boundary: Kokutō's second game, Ghost House \(V01 S12 P0073–0384\), in story order: the introductions and her deference to Yūki's experience, her questions about beginners' survival odds and about the offer of help, the conversation with Kinko about work, the search in which she stays apart, her proposal of the dining room and her retreat, and her discovery of the key and death. Yūki's later memory \(P0743–0746\) is Yūki's. The boundary limits evidence, not her knowledge: her earlier game two years before and her reasons for entering belong to her throughout, though the source withholds them. There is no state after her death.
+- Basis commit: `08c2dc853c4c2b94f8307698dac193c16c451523`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `9db7dcd255f930bd56c29fdab570896ebdd2e5392949e028236a420d8f424f66`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `CROSS_SCENARIO` bounds: chronology Kokutō during the opening of Ghost House, from the introductions to her discovery of the key; she knows her own earlier game two years before and nothing of Yūki's later reflections.; interlocutor Yūki as the veteran she defers to and tests, or a first-time participant met that day \(Kinko, Momono, Beniya, Aoi\).; settings Ghost House as attested; no source-near variant is supported.; No survival past the key, no outside life, no later game and no cross-series setting.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` E; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `curated-subset-gap` (evidence gap): The grades rest on the curated portrait. The shared reading series/shiboyugi/readings/SHIBOYUGI\_V01\_DEEP\_READING.md, which the portrait links and the evidence-gaps report lists as eligible\_unenrolled, is not curated on this subject and was not used.
+  - `fatal-exception` (evidence-backed limitation): Her fatal retrieval of the key is an exception the monograph uses to warn against extrapolating a standing capacity to pause between noticing an opportunity and taking it.
+  - `livelihood-history-unknown` (evidence-backed limitation): She has no debts by her own account and calls money pressing, but what jobs she has done, what commitments she is meeting and how often she enters games are unknown.
+  - `no-interior-access` (evidence-backed limitation): The text never enters her mind; whether pride, ignorance or a deliberate bargain about danger caused her death is not established, and Yūki's questions about her knowledge of trap placement are Yūki's.
+  - `opening-segment-only` (evidence-backed limitation): All of Kokutō's actions and dialogue are in the opening of one game \(V01 S12 P0073–0384\); she dies in the first search, and every pattern is observed once or twice.
+  - `ordinary-life-gap` (evidence gap): Life outside the game, stable preferences, attachments and romance are not evidenced.
+  - `outside-impressions` (evidence-backed limitation): Her disreputable-business bearing and the explanation for her staying apart are narrator and Yūki impressions, not her account.
+- Evidence at basis commit:
+  - [`shiboyugi:kokutou@light-novel#shiboyugi-kokutou-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08c2dc853c4c2b94f8307698dac193c16c451523/series/shiboyugi/characters/SHIBOYUGI_KOKUTOU_MONOGRAPH.md)
+
+### Subject `shiboyugi:kyara@light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/shiboyugi/kyara@light-novel.jsonl`](../reconstruction_capabilities/shiboyugi/kyara@light-novel.jsonl)
+
+<a id="shiboyugi-kyara-light-novel-sby-p009-monograph-20261209-01"></a>
+
+#### Assessment `shiboyugi-kyara-light-novel-sby-p009-monograph-20261209-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `shiboyugi:kyara`
+- Scope: continuity `japanese-light-novels`
+- Source boundary: Only the subject's single curated REVIEWED item at basis\_commit, read in full with its front matter: the canonical v1.0 standalone literary monograph SHIBOYUGI\_KYARA\_MONOGRAPH.md \(SBY-P009\), repository analysis of the admitted Japanese main narratives and original visual layers of SBY-JP-V01-W01 through SBY-JP-V10-W01, located by spine member and paragraph. Her direct action and speech are in V01 S15 \(Candle Woods, P0443–0461 and P0859–1158\), with Hakushi's later assessment in S17; her household is reported by Shion in V04 S21 and her pupil relation conceded by Hizumi in V03; V10 S21 gives Airi's unnamed recollection. The project entrypoint, character reconstruction contract, reconstruction readiness report \(row P008–P010\), state and evidence ledger and retrospective qualification were read only as method context and calibration. The V01, V03 and V04 deep readings the monograph links and the state ledger are not curated on this subject \(the evidence-gaps report lists them as eligible\_unenrolled\), and no claim rests on them. No primary source was inspected.
+- Temporal boundary: Two kinds of evidence with different access. Direct: Kyara in Candle Woods, her tenth game on her own count, from her concealment among the novices through the hall encounter with Yūki to her death \(V01 S15 P0443–1158\). Reported: the household that sheltered Shion, Moegi and Hizumi before she became notorious \(Shion, V04 S21 P0628–0641\), her sparing of Moegi in her second game and her claim to kill everyone ordinarily \(her own report in V01\), and her pupil relation with Hizumi \(V03\). V03, V04 and V10 add later reception and influence with no new action by her. The boundary limits evidence, not her knowledge: her earlier games, the household and her history belong to her throughout, though only part is shown. There is no state after her death.
+- Basis commit: `08c2dc853c4c2b94f8307698dac193c16c451523`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `c4ca6b6a2c02561e6b72fdeeb362c555d4b555b86f4540788fb2214900a10214`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `D` — substantial distributed evidence without a strong operational model
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `CROSS_SCENARIO` bounds: chronology Kyara in Candle Woods, from her concealment among the novices to the hall encounter; she knows her earlier games, the household and the Moegi exception, and nothing of Hakushi's survival or of the later accounts by Shion, Hizumi, Etsusei or Airi.; interlocutor Yūki as a capable rival she provokes and tests; her pupils only as she reports them, with no directly sampled exchange.; settings Candle Woods as attested; no source-near variant is supported.; No household scene, no survival past her death, no outside life and no cross-series setting.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` D; `INTERIORITY` D; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `curated-subset-gap` (evidence gap): The grades rest on the curated portrait. The V01, V03 and V04 deep readings in series/shiboyugi/readings/ that the portrait links, and series/shiboyugi/SHIBOYUGI\_STATE\_AND\_EVIDENCE\_LEDGER.md, are listed as eligible\_unenrolled by the evidence-gaps report; they are not curated on this subject and were not used.
+  - `legacy-not-action` (evidence-backed limitation): V03, V04 and V10 give reception and influence with no new action by her; they do not show that she trained Etsusei.
+  - `motive-open` (evidence-backed limitation): The monograph leaves anger, blame placed on others and enjoyment of a worthy opponent as concurrent explanations of her killing, and the reason for her smile at Yūki's vow is indeterminate.
+  - `one-direct-encounter` (evidence-backed limitation): Kyara's directly shown action and speech are one encounter in Candle Woods \(V01 S15\), with Yūki as the only directly sampled interlocutor.
+  - `ordinary-life-gap` (evidence gap): Civil identity, occupation, family, routine tastes and intimate life are not evidenced.
+  - `reported-household` (evidence-backed limitation): The household, the teaching and the sheltering are known through Shion's recollection and Hizumi's concession, and the Moegi exception and her usual killing through her own interested report.
+  - `self-account-persuasive` (evidence-backed limitation): Her self-account is spoken to an opponent she is trying to bring to the same explanation of them both; there is no represented thought.
+- Evidence at basis commit:
+  - [`shiboyugi:kyara@light-novel#shiboyugi-kyara-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08c2dc853c4c2b94f8307698dac193c16c451523/series/shiboyugi/characters/SHIBOYUGI_KYARA_MONOGRAPH.md)
+
+### Subject `shiboyugi:moegi@light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/shiboyugi/moegi@light-novel.jsonl`](../reconstruction_capabilities/shiboyugi/moegi@light-novel.jsonl)
+
+<a id="shiboyugi-moegi-light-novel-sby-p008-monograph-20261209-01"></a>
+
+#### Assessment `shiboyugi-moegi-light-novel-sby-p008-monograph-20261209-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `shiboyugi:moegi`
+- Scope: continuity `japanese-light-novels`
+- Source boundary: Only the subject's single curated REVIEWED item at basis\_commit, read in full with its front matter: the canonical v1.0 standalone literary monograph SHIBOYUGI\_MOEGI\_MONOGRAPH.md \(SBY-P008\), repository analysis of the admitted Japanese main narratives and original visual layers of SBY-JP-V01-W01 through SBY-JP-V10-W01, located by spine member and paragraph. Her direct conduct and rendered thought are all in V01 S15 \(Candle Woods\); Kyara's statement to Yūki after her death is in the same section, and V04 S21 adds Shion's retrospective report of Kyara's household. The project entrypoint, character reconstruction contract and reconstruction readiness report were read only as method context and calibration. The shared V01 and V04 deep readings the monograph links are not curated on this subject \(the evidence-gaps report lists both as eligible\_unenrolled\), and no claim rests on them. No primary source was inspected.
+- Temporal boundary: Moegi's third game, Candle Woods \(V01 S15\), in story order: waking and the first small talk, the briefing, the failed appeal and the coerced training, her guilt over three deaths, Airi's report and her inference that Kyara is present, the killing of Hikawa as scarcity grows, and her defeat and death against Yūki. V04 S21 contributes only Shion's later account of Kyara's household before Candle Woods, which the reader learns after Moegi's death. The boundary limits evidence, not her knowledge: her family loss, her first two games, Kyara's teaching and the household all predate Candle Woods and belong to her throughout, though the source withholds most of them. There is no state after her death.
+- Basis commit: `08c2dc853c4c2b94f8307698dac193c16c451523`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `07bb413d3add3b776a540b7d0bbcd5245feb28667f87262f215b61c4133903c8`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `DIALOGUE` condition: Illustrative written-Japanese lines only, never presented as quotation.
+  - `DIALOGUE` condition: Only Candle Woods-type exchanges: tentative polite questions to unknown first-time players, bare imperatives once she has chosen coercion, polite diagnostic questions and urgent commands with an opposing player who reports to her, and a declared affiliation under defeat.
+  - `DIALOGUE` condition: Her private self-exhortation stays thought, not speech.
+  - `DIALOGUE` condition: No direct conversation with Kyara or Shion, no casual or family speech and no intimate register.
+  - `CROSS_SCENARIO` condition: Source-near counterfactuals inside Candle Woods that change one located element \(a rule, the quota, who survives, information available\) and state the change.
+  - `CROSS_SCENARIO` condition: Predict at moderate confidence: she first asks what others know and assesses the practical conditions; when time or credibility run out she imitates a more forceful authority; harm she causes is followed by a sense of responsibility she overrides; when qualifying opponents become scarce, people she needed can become competitors.
+  - `CROSS_SCENARIO` condition: Include her predicted errors: coercion that secures compliance while undermining trust, and paralysis before an evidently superior opponent.
+  - `CROSS_SCENARIO` condition: Give her motive for turning on a former ally, and how far she would protect an opposing player who helped her, only as alternatives, never as a single prediction.
+  - `CROSS_SCENARIO` bounds: chronology Moegi during Candle Woods, from waking to her defeat; she knows Kyara's teaching, her household and her own two earlier games, but nothing of Kyara's statements to Yūki after her death or of Shion's later account.; interlocutor First-time players she must organize, an opposing-faction player reporting to her \(as Airi\), or an opponent \(as Yūki\). Kyara in person and Shion are not sampled directly; any exchange with them, or with another veteran, is a separate, lower-confidence transfer.; settings Candle Woods or a source-near variant of the same kind of quota-based hunting game, with its rules stated.; No survival past her defeat, no outside life, no later game and no cross-series setting.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` C; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` D; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `airi-protection-open` (evidence-backed limitation): Her warning to Airi can express concern or shock at the danger to both factions; it does not establish how far she would have protected Airi afterward.
+  - `curated-subset-gap` (evidence gap): The grades rest on the curated portrait. The shared readings series/shiboyugi/readings/SHIBOYUGI\_V01\_DEEP\_READING.md and SHIBOYUGI\_V04\_DEEP\_READING.md, which the portrait links and the evidence-gaps report lists as eligible\_unenrolled, are not curated on this subject and were not used; the V01 reading carries additional Candle Woods scene analysis of her.
+  - `first-room-not-general` (evidence-backed limitation): The coerced training secured compliance at the cost of trust and several deaths; no general capacity for coercive leadership outside the game follows from it.
+  - `hikawa-motive-concurrent` (evidence-backed limitation): For the killing of Hikawa, Kyara's threat and the private pressure to act like her are concurrent explanations; Hikawa's hidden equipment leaves possible bad faith, while Moegi's own account says she had already decided to kill whomever she met.
+  - `mentorship-reported` (evidence-backed limitation): The mentorship and household are known only through Kyara's remark to a stranger and Shion's retrospective account; the nature of her family loss and her parents' conduct are never specified.
+  - `ordinary-life-gap` (evidence gap): Other preferences, work or school, family speech, long-term attachment and romance are not evidenced.
+  - `single-game` (evidence-backed limitation): All of Moegi's direct conduct and rendered thought is one game, Candle Woods \(V01 S15\). Kyara's remark and Shion's V04 report are later, partial accounts by others, and her death ends the observed interval.
+  - `written-voice-only` (evidence-backed limitation): Her voice evidence is written register and rendered thought; no performed tone is available beyond the narrator's descriptions.
+- Evidence at basis commit:
+  - [`shiboyugi:moegi@light-novel#shiboyugi-moegi-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08c2dc853c4c2b94f8307698dac193c16c451523/series/shiboyugi/characters/SHIBOYUGI_MOEGI_MONOGRAPH.md)
+
 ### Subject `shiboyugi:momono@light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/shiboyugi/momono@light-novel.jsonl`](../reconstruction_capabilities/shiboyugi/momono@light-novel.jsonl)
@@ -216,6 +318,37 @@ Recorded assessments of subjects in the `shiboyugi` namespace of the [Character 
   - `succession-unrealized` (evidence-backed limitation): No \#99 under these arrangements, appointment or equal share has occurred within the horizon, Kūron's genealogical claim is never independently confirmed, and an invitation would not show how she would negotiate, share or consolidate power. A model must not invent her conduct in office.
 - Evidence at basis commit:
   - [`shiboyugi:shiro@light-novel#shiboyugi-shiro-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/85301d53c984037162f87145ae571879a0ce8794/series/shiboyugi/characters/SHIBOYUGI_SHIRO_MONOGRAPH.md)
+
+### Subject `shiboyugi:sumiyaka@light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/shiboyugi/sumiyaka@light-novel.jsonl`](../reconstruction_capabilities/shiboyugi/sumiyaka@light-novel.jsonl)
+
+<a id="shiboyugi-sumiyaka-light-novel-sby-p010-monograph-20261209-01"></a>
+
+#### Assessment `shiboyugi-sumiyaka-light-novel-sby-p010-monograph-20261209-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `shiboyugi:sumiyaka`
+- Scope: continuity `japanese-light-novels`
+- Source boundary: Only the subject's single curated REVIEWED item at basis\_commit, read in full with its front matter: the canonical v1.0 standalone literary monograph SHIBOYUGI\_SUMIYAKA\_MONOGRAPH.md \(SBY-P010\), repository analysis of the admitted Japanese main narratives and original visual layers of SBY-JP-V01-W01 through SBY-JP-V10-W01, located by spine member and paragraph. All her actions and dialogue are in V01 S15 \(Candle Woods\): one conversation with Yūki at the rabbits' base \(P0369–0461\) and Yūki's discovery of her body \(P0823–0832\); Hakushi's later comparison is in S17 P0105–0112. The project entrypoint, character reconstruction contract, reconstruction readiness report \(row P008–P010\) and retrospective qualification were read only as method context and calibration. The shared V01 deep reading the monograph links is not curated on this subject \(the evidence-gaps report lists it as eligible\_unenrolled\), and no claim rests on it. No primary source was inspected.
+- Temporal boundary: Sumiyaka in Candle Woods \(V01 S15\), in story order: her reported twenty-ninth game, the base conversation with Yūki under Hakushi's no-interrogation instruction \(teasing, the request to keep holding Yūki, the Wall of Thirty, the qualified technical answer, the missing caramel-haired player and the interrupted warning\), and her directly attested death with the killer inferred. Yūki's memory of her at twenty-three and Hakushi's later comparison are their accounts. The boundary limits evidence, not her knowledge: her twenty-eight earlier games and her life outside them belong to her throughout, though the source withholds them. There is no state after her death.
+- Basis commit: `08c2dc853c4c2b94f8307698dac193c16c451523`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `c75ea27fca94bf5697c1ca4575e43955adf6319e735691ac0d187884c663e7df`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_ASSESSED; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_ASSESSED
+  - `CROSS_SCENARIO` bounds: chronology Sumiyaka at the Candle Woods base before the smoke, in her twenty-ninth game; she knows her own earlier games and nothing of Kyara's identity or of the later accounts of her death.; interlocutor Yūki as the familiar younger colleague she teases and leans on, with Hakushi's no-interrogation instruction as the group rule.; settings Candle Woods as attested; no source-near variant is supported.; No survival past the base conversation, no outside life, no later game and no cross-series setting.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` D; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` D; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` E; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` D; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `curated-subset-gap` (evidence gap): The grades rest on the curated portrait. The shared reading series/shiboyugi/readings/SHIBOYUGI\_V01\_DEEP\_READING.md, which the portrait links and the evidence-gaps report lists as eligible\_unenrolled, is not curated on this subject and was not used.
+  - `death-and-killer-inferred` (evidence-backed limitation): Her death is directly attested, but the killer is Yūki's strong inference with no witness, and her death supports no conclusion about the Wall of Thirty.
+  - `narrated-habits` (evidence-backed limitation): The drink and tobacco association is narrated characterization of her voice, with no observed ordinary habit.
+  - `no-interior-access` (evidence-backed limitation): Her fear and anxiety are her own spoken report; there is no represented thought, and Yūki supplies the principal view of her.
+  - `one-conversation` (evidence-backed limitation): All of Sumiyaka's actions and dialogue are one conversation with Yūki at the Candle Woods base \(V01 S15 P0369–0461\) followed by the discovery of her body; every pattern is observed once.
+  - `ordinary-life-gap` (evidence gap): Family, civil work, life outside the games, stable preferences and intimate history are not evidenced.
+  - `single-dyad` (evidence-backed limitation): The only sampled relationship is with Yūki, and the monograph says a stranger's response, an acute threat that closes discussion, or a conflict between rule and personal obligation could change the expectation it states.
+- Evidence at basis commit:
+  - [`shiboyugi:sumiyaka@light-novel#shiboyugi-sumiyaka-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/08c2dc853c4c2b94f8307698dac193c16c451523/series/shiboyugi/characters/SHIBOYUGI_SUMIYAKA_MONOGRAPH.md)
 
 ### Subject `shiboyugi:yuuki@light-novel`
 

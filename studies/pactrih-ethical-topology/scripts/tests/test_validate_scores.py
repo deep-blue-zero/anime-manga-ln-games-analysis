@@ -4,6 +4,7 @@ import copy
 import csv
 import io
 import json
+import shutil
 import sys
 import tempfile
 import unittest
@@ -16,12 +17,78 @@ import validate_scores as validator
 ROOT = Path(__file__).resolve().parents[2]
 
 
+class SuccessorValidationTests(unittest.TestCase):
+    def setUp(self):
+        self.rows = validator.load_csv((ROOT / "data/pactrih_scores.csv").read_bytes())
+        self.name = self.rows[0]["Character"]
+        identity = {"csv_character": self.name, "profile_id": "fixture:a@tv~v12", "analysis_subject_id": "fixture:a@tv"}
+        scores = dict(zip(validator.AXES, [1, 2, 3, 5, 6, 7, 8]))
+        self.entry = {"baseline_id": "baseline:a", "predecessor_id": "baseline:a", "assessment_id": "assessment:a",
+                      "csv_character": self.name, "scores": scores, "description": "New reading"}
+        self.records = [
+            {**identity, "record_type": "BASELINE", "baseline_id": "baseline:a", "provenance_release": "v12",
+             "binding_status": "IDENTITY_ONLY"},
+            {"record_type": "TRANSITION", "target_id": "baseline:a", "from": "INHERITED",
+             "to": "REASSESSMENT_REQUIRED"},
+            {**identity, "record_type": "ASSESSMENT", "assessment_id": "assessment:a", "supersedes": "baseline:a",
+             "relation": "ANALYTICAL_CORRECTION", "axes": {k: {"score": v} for k, v in scores.items()}},
+            {"record_type": "TRANSITION", "target_id": "assessment:a", "from": "CANDIDATE", "to": "REVIEWED"},
+            {"record_type": "TRANSITION", "target_id": "baseline:a", "from": "REASSESSMENT_REQUIRED",
+             "to": "SUPERSEDED", "cites": ["assessment:a"]},
+        ]
+
+    def test_publication_recomputes_both_means_without_mutating_source(self):
+        original = copy.deepcopy(self.rows)
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            path = root / validator.successors.OVERLAY_PATH
+            path.parent.mkdir()
+            path.write_bytes(validator.successors.encode([self.entry]))
+            with patch.object(validator, "publication_records", return_value=self.records):
+                current, history = validator.apply_successors(root, self.rows)
+        self.assertEqual(self.rows, original)
+        self.assertEqual(current[1:], original[1:])
+        self.assertEqual((current[0]["Humane Regard"], current[0]["Moral Structure"]), ("1.5", "4.0"))
+        self.assertEqual(history[self.name], [
+            {"id": "v12", "scores": [int(original[0][a]) for a in validator.AXES], "description": original[0]["Type"]},
+            {"id": "assessment:a", "scores": list(self.entry["scores"].values()), "description": "New reading"}])
+
+    def test_publication_must_match_each_review_exactly_once(self):
+        for changes in ({"scores": {**self.entry["scores"], "H": 0}}, {"assessment_id": "assessment:other"},
+                        {"predecessor_id": "baseline:other"}, {"csv_character": self.rows[1]["Character"]}):
+            with self.subTest(changes=changes), self.assertRaises(ValueError):
+                validator.successors.effective_rows(self.rows, [{**self.entry, **changes}], self.records)
+        for entries in ([], [self.entry, self.entry]):
+            with self.subTest(count=len(entries)), self.assertRaises(ValueError):
+                validator.successors.effective_rows(self.rows, entries, self.records)
+
+    def test_unbound_ambiguous_or_premature_review_cannot_replace_a_score(self):
+        for index, changes in ((0, {"binding_status": "UNBOUND"}), (0, {"provenance_release": "v13"}),
+                               (2, {"profile_id": "fixture:a@tv~later"}), (2, {"relation": "INITIAL"}),
+                               (3, {"to": "WITHDRAWN"}), (4, {"cites": ["assessment:other"]})):
+            records = copy.deepcopy(self.records)
+            records[index].update(changes)
+            with self.subTest(changes=changes), self.assertRaises(ValueError):
+                validator.successors.effective_rows(self.rows, [self.entry], records)
+        for order in ([0, 1, 2], [0, 2, 1, 3, 4], [0, 1, 2, 4, 3]):
+            with self.subTest(order=order), self.assertRaises(ValueError):
+                validator.successors.effective_rows(self.rows, [self.entry], [self.records[i] for i in order])
+
+    def test_overlay_rejects_noncanonical_data_and_invalid_vectors(self):
+        data = validator.successors.encode([self.entry])
+        for invalid in (data.rstrip(), data.replace(b"/v1", b"/v2"), data.replace(b'"P": 1', b'"P": true'),
+                        data.replace(b'"P": 1', b'"P": 11'), data.replace(b'"P": 1,', b'')):
+            with self.subTest(data=invalid), self.assertRaises(ValueError):
+                validator.successors.decode(invalid)
+
+
 class SnapshotValidationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.csv_data = (ROOT / "data/pactrih_scores.csv").read_bytes()
         cls.html_data = (ROOT / "interactive/atlas.html").read_bytes()
-        cls.rows, cls.records, cls.script = validator.validate_pair(cls.csv_data, cls.html_data)
+        cls.rows = validator.load_csv(cls.csv_data)
+        _, cls.records, cls.script = validator.validate_pair(cls.csv_data, cls.html_data)
 
     def csv_bytes(self, rows, columns=None):
         stream = io.StringIO(newline="")
@@ -37,7 +104,7 @@ class SnapshotValidationTests(unittest.TestCase):
 
     def test_baseline_pins_parity_and_manifest(self):
         result = validator.validate_snapshot(ROOT, javascript=False)
-        self.assertEqual(result["subjects"], 117)
+        self.assertEqual(result["subjects"], validator.EXPECTED_ROWS)
         self.assertEqual(result["unit_counts"], validator.COUNTS)
 
     def test_original_csv_bytes_are_recoverable(self):
@@ -59,7 +126,7 @@ class SnapshotValidationTests(unittest.TestCase):
         rows[1]["Character"] = rows[0]["Character"]
         with self.assertRaisesRegex(validator.ValidationError, "Duplicate subjects"):
             validator.load_csv(self.csv_bytes(rows))
-        with self.assertRaisesRegex(validator.ValidationError, "Expected 117"):
+        with self.assertRaisesRegex(validator.ValidationError, f"Expected {validator.EXPECTED_ROWS}"):
             validator.load_csv(self.csv_bytes(self.rows + [self.rows[0]]))
 
     def test_derived_fields_and_unit_counts(self):
@@ -72,10 +139,10 @@ class SnapshotValidationTests(unittest.TestCase):
                 validator.load_csv(self.csv_bytes(rows))
 
     def test_stale_csv_score_and_unicode_description(self):
-        for field, value, message in (("R", "8", "R mismatch"),
-                                      ("Type", self.rows[0]["Type"] + " — altered", "description mismatch")):
+        for field, value, message in (("R", str((int(self.rows[-1]["R"]) + 1) % 11), "R mismatch"),
+                                      ("Type", self.rows[-1]["Type"] + " — altered", "description mismatch")):
             rows = copy.deepcopy(self.rows)
-            rows[0][field] = value
+            rows[-1][field] = value
             with self.subTest(field=field), self.assertRaisesRegex(validator.ValidationError, message):
                 validator.validate_pair(self.csv_bytes(rows), self.html_data)
 
@@ -106,7 +173,8 @@ class SnapshotValidationTests(unittest.TestCase):
             root = Path(directory)
             for name in ("data", "interactive", "audits", "scripts"):
                 (root / name).mkdir()
-            for name in ("data/atlas_reference.json", "scripts/atlas_template.html",
+            shutil.copytree(ROOT / "maintenance", root / "maintenance")
+            for name in ("data/atlas_reference.json", "scripts/atlas_template.html", validator.successors.OVERLAY_PATH,
                          "audits/source_manifest.json", "audits/projection_metadata.json"):
                 (root / name).write_bytes((ROOT / name).read_bytes())
             (root / "data/pactrih_scores.csv").write_bytes(self.csv_data)

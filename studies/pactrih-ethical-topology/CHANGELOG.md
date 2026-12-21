@@ -1,8 +1,77 @@
 # PACTRIH Study Changelog
 
-## Unreleased
+## 2026-12-21 — Dataset v23 / Interactive Atlas v4
 
-- No additional source admission or rescoring of inherited subjects is included.
+- Publish Go Gunhee with P8 A7 C8 T9 R6 I4 H4.
+- `assessment:solo-leveling:go-gunhee@original-korean-novel~inherited-v12.r1` supersedes `baseline:go-gunhee`. The v12 row is preserved.
+- Refit the PCA and Ward projection over 130 profiles. Among profiles already published, the cluster changes for 56 at k=8, 30 at k=10 and 14 at k=12.
+
+## 2026-12-20 — Dataset v22 / Interactive Atlas v4
+
+- Publish Majima with P4 A2 C5 T7 R3 I8 H9.
+- `assessment:lycoris-recoil:majima@television-anime~inherited-v12.r1` supersedes `baseline:majima`. The v12 row is preserved.
+- Refit the PCA and Ward projection over 130 profiles. Among profiles already published, the cluster changes for 65 at k=8, 30 at k=10 and 6 at k=12.
+
+## 2026-12-20 — Dataset v21 / Interactive Atlas v4
+
+- Publish Takina Inoue with P7 A4 C7 T4 R5 I6 H8.
+- Publish Chisato Nishikigi with P9 A7 C9 T7 R7 I3 H4.
+- Publish Rin Shima with P8 A8 C7 T3 R6 I2 H2.
+- `assessment:lycoris-recoil:inoue-takina@television-anime~inherited-v12.tv-r1` supersedes `baseline:takina-inoue`. The v12 row is preserved.
+- `assessment:lycoris-recoil:nishikigi-chisato@television-anime~inherited-v12.tv-r1` supersedes `baseline:chisato-nishikigi`. The v12 row is preserved.
+- `assessment:yuru-camp:shima-rin@manga~inherited-v12.r1` supersedes `baseline:rin-shima`. The v12 row is preserved.
+- Refit the PCA and Ward projection over 130 profiles. Among profiles already published, the cluster changes for 37 at k=8, 35 at k=10 and 46 at k=12.
+
+## 2026-12-17 — CSV v20 / Interactive Atlas v4
+
+- Publish Onitsuka Tomari (Love Live! Superstar!! TV, S3E01–S3E12): P8 A7 C7 T3 R6 I3 H2.
+- Refit the PCA and Ward projection over 130 profiles. Among profiles already published, the cluster changes for 0 at k=8, 0 at k=10 and 0 at k=12. That is an effect of the larger cohort; no other score changes.
+
+## 2026-12-16 — CSV v19 / Interactive Atlas v4
+
+- Publish Sakurakoji Kinako (Love Live! Superstar!! TV, S2E01–S3E12): P8 A7 C7 T5 R6 I2 H1.
+- Publish Yoneme Mei (Love Live! Superstar!! TV, S2E01–S3E12): P8 A7 C7 T4 R6 I2 H1.
+- Refit the PCA and Ward projection over 129 profiles. Among profiles already published, the cluster changes for 19 at k=8, 34 at k=10 and 13 at k=12. That is an effect of the larger cohort; no other score changes.
+
+## 2026-12-16 — CSV v18 / Interactive Atlas v4
+
+- Publish Awa Subaru (Girls Band Cry TV, E01–E13): P8 A6 C7 T3 R6 I5 H2.
+- Publish Hazuki Ren (Love Live! Superstar!! TV, S1E01–S3E12): P8 A6 C8 T8 R8 I3 H2.
+- Refit the PCA and Ward projection over 127 profiles. Among profiles already published, the cluster changes for 0 at k=8, 0 at k=10 and 0 at k=12. That is an effect of the larger cohort; no other score changes.
+
+## 2026-12-16 — CSV v17 / Interactive Atlas v4
+
+- Publish Kawaragi Momoka (Girls Band Cry TV, E01–E13): P8 A5 C7 T4 R7 I4 H2.
+- Publish Rupa (Girls Band Cry TV, E01–E13): P8 A8 C7 T3 R6 I3 H1.
+- Refit the PCA and Ward projection over 125 profiles. Among profiles already published, the cluster changes for 0 at k=8, 1 at k=10 and 1 at k=12. That is an effect of the larger cohort; no other score changes.
+
+## 2026-12-15 — CSV v16 / Interactive Atlas v4
+
+- Publish Iseri Nina (Girls Band Cry TV, E01–E13): P7 A5 C7 T3 R7 I4 H3.
+- Publish Yanami Anna (Makeine LN, V01–BW_V09): P8 A6 C6 T2 R6 I3 H2.
+- Refit the PCA and Ward projection over 123 profiles. Among profiles already published, the cluster changes for 0 at k=8, 1 at k=10 and 1 at k=12. That is an effect of the larger cohort; no other score changes.
+
+## 2026-12-15 — CSV v15 / Interactive Atlas v4
+
+- Publish Tamaki Shintarou (Makeine LN, V01–BW_V09): P8 A7 C7 T3 R6 I2 H1.
+- Publish Tsukinoki Koto (Makeine anime S1): P8 A6 C7 T3 R8 I3 H1.
+- Refit the PCA and Ward projection over 121 profiles. Among profiles already published, the cluster changes for 0 at k=8, 0 at k=10 and 0 at k=12. That is an effect of the larger cohort; no other score changes.
+
+## 2026-12-14 — Eligibility method 1.1
+
+- Correct the test for T. A well-documented local orientation now counts as evidence, and an explicit clash of ends is not required. Thin records still fail.
+- Say how to read I in ordinary settings, clarify H, and settle disagreements by what they are about instead of always taking the stricter finding.
+- Screen four deferred profiles again from unchanged evidence. Yanami Anna, Tamaki Shintarou and Tsukinoki Koto become eligible with limits; Miura Shiomi stays deferred on T. The first records are kept.
+- No score, dataset row or atlas value changes. See the [method review](audits/METHOD_REVIEW_2026-12-14.md).
+
+## 2026-12-14 — CSV v14 / Interactive Atlas v4
+
+- Publish Akagi Yuina (apprentice witch E01–E12): P8 A6 C6 T4 R7 I2 H1.
+- Publish Louis Miller (Barrier Mage, V01–V12): P6 A3 C6 T5 R4 I8 H6.
+- Refit the PCA and Ward projection over 119 profiles. Among profiles already published, the cluster changes for 20 at k=8, 5 at k=10 and 5 at k=12. That is an effect of the larger cohort; no other score changes.
+- Add the eligibility, assessment, currentness and calibration method, with append-only maintenance records and a pilot run.
+- Add a release script and a real-browser check, so that each assessment can be published by the PR that adds it. The validator now refuses an atlas without a recorded browser check.
+- State in the atlas notes that points and colors can move when the cohort grows.
 
 ## 2026-12-10 — CSV v13 / Interactive Atlas v4 character additions
 
