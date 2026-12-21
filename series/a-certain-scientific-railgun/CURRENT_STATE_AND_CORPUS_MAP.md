@@ -3,12 +3,12 @@ title: "A Certain Scientific Railgun — Current entrypoint"
 artifact_id: RG_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-scientific-railgun
-version: "1.1"
+version: "1.2"
 generation: INITIAL_BOOTSTRAP
 status: canonical
-authority_scope: initial_project_design_only
+authority_scope: active_sequential_run_entrypoint
 scope: "Current entrypoint"
-source_boundary: "Japanese manga metadata only; supplied volumes 01–20; no narrative pages admitted or inspected; other franchise works excluded"
+source_boundary: "Japanese collected manga witnesses RG-JP-V01 through RG-JP-V20 verified and bound; continuous sequential run authorized for eligible main-narrative chapters V01_CH001 through V20_CH162 with mandatory per-volume reconciliation; V01 front paratext s001-s004 technically inspected for gate verification; zero narrative chapters accepted yet; bonus/omake extras, later local V21 acquisition, and all other franchise works/adaptations excluded"
 canonical_home: series/a-certain-scientific-railgun/CURRENT_STATE_AND_CORPUS_MAP.md
 supersedes: []
 superseded_by: []
@@ -27,21 +27,38 @@ project_initialization:
     - RG_STATE_LEDGER.md
     - RG_CLAIMS_AND_FORM.md
     - RG_RECONSTRUCTION_CONTRACT.md
-  sequential_analysis_lock: closed
-  next_permitted_operation: NONE_AWAITING_RUN_AUTHORIZATION
+  sequential_analysis_lock: open
+  next_permitted_operation: V01_CH001
+sequential_execution:
+  run_id: RG-RUN-20261220-V01-V20
+  mode: continuous_sequential
+  unit_type: chapter
+  authorized_start: V01_CH001
+  terminal_boundary: V20_CH162
+  committed_high_water_mark: NONE_PRE_ADMISSION_BASELINE
+  next_candidate_operation: V01_CH001
+  confirmation_between_units: false
+  run_state: active
+supplemental_execution:
+  current_state: CLOSED
+  other_narrative_admission: NOT_AUTHORIZED
 ---
 
 # A Certain Scientific Railgun — current state
 
 Canonical root and continuing branch: `series/a-certain-scientific-railgun`. Japanese source identity: **とある魔術の禁書目録外伝 とある科学の超電磁砲**. This is a distinct manga project within the A Certain franchise, not an alias for another manga, a global franchise study or authorization to combine their character states.
 
-**SEQUENTIAL_ANALYSIS_LOCK = CLOSED**. `NONE_AWAITING_RUN_AUTHORIZATION` is the next permitted sequential operation. No `sequential_execution` exists, no owner run approval is recorded, and no narrative page, character model or synthesis has been produced. The admitted, read, integrated and reconstruction horizons are **EMPTY**. Canonical metadata concerns this current `INITIAL` design only; independent review and source verification cannot substitute for a bounded future run authorization.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN**. Active owner-authorized run `RG-RUN-20261220-V01-V20` operates in `continuous_sequential` mode across individual published main-narrative chapter units (`unit_type: chapter`) from `V01_CH001` (`第一話 七月十六日` in `RG-JP-V01`) through `V20_CH162` (`第162話` in `RG-JP-V20`, followed by mandatory `RG-JP-V20` full-volume reconciliation). Current verified high-water mark: `NONE_PRE_ADMISSION_BASELINE`. Next permitted and candidate operation: `V01_CH001`. Supplemental and cross-franchise narrative admission remains `CLOSED` / `NOT_AUTHORIZED`.
 
-## What reconnaissance establishes
+## Active run scope, witness verification and boundaries
 
-On 2026-11-07, live filenames/sizes were reconciled with the 2026-11-04 import manifest and propagation receipts: Japanese manga V01–20, with no numbering gap inside that available range. Earlier technical checks are reported provenance, not rerun checks. Remote byte identity, source purchase receipts, narrative completeness, chapter/page order and rendered readability were not independently verified. Import availability is not exhaustive official-series coverage. Do not fill missing Index or anime context from general familiarity; those are outside imported boundary.
+Owner instruction of 2026-12-20 authorizes satisfying the project initiation gate and executing a continuous first sequential reading of the twenty supplied Japanese collected tankōbon EPUB witnesses (`RG-JP-V01` through `RG-JP-V20`) without routine inter-unit confirmation, stopping only at the terminal authorized frontier (`V20_CH162` plus `V20` volume reconciliation) or a genuine blocker. Reviewed publication tranches are scheduled after `V01` (first-volume calibration), `V05`, `V10`, `V15` and `V20`.
 
-Twenty observed volumes justify resumable longitudinal infrastructure from the first unit, while no narrative arc, cast state or chronology is yet established. Preserve chapter arguments and volume transactions, with checkpoint freezes at source-earned causal/state boundaries and session handoffs. A sequence of volume synopses is inadequate: later synthesis must be able to recover causal chains, perspective changes and the visual construction of action or ordinary interaction across the supplied span. Existing franchise familiarity is a particular contamination risk because the manga shares a setting with other titled works whose evidence has not been read here.
+Pre-activation verification completed on 2026-12-21 satisfied `RG-SRC-01` through `RG-SRC-06` for this bounded run:
+
+- **Witness binding (`RG-SRC-01`):** All twenty Japanese publisher EPUB3 fixed-layout containers (`RG-JP-V01`–`RG-JP-V20`) passed independent SHA-256 digest and byte-length verification against private import and Drive propagation receipts, ZIP CRC checks, OPF manifest/spine completeness (`4,630` total spine slots and `4,630` native JPEG images; zero missing resources; zero DRM; `page-progression-direction="rtl"`). Private hashes and acquisition records remain outside public Git; reported retail provenance remains distinct from verified container facts. A later local `V21` container observed in the storage parent is outside the authorized `V01–V20` horizon and remains excluded and uninspected.
+- **Non-spoiler structural mapping (`RG-SRC-02`, `RG-SRC-04`):** An isolated technical mapping process decomposed all `4,630` spine slots across `RG-JP-V01`–`RG-JP-V20` without exposing `V02–V20` story titles, thumbnails or narrative pages to analytical contexts. The authorized main-narrative sequence comprises `165` numbered chapter units (`162` contiguous integer chapters `第1話`–`第162話` plus three mid-volume 2-kanji-formula serialized decimal subchapters `V17_CH132_5`, `V17_CH132_75` and `V18_CH137_5`). Individual published chapters are selected as `unit_type: chapter` because tankōbon chapter breaks define deterministic, non-spoiler-mapped prospective disclosure frontiers while mandatory end-of-volume checkpoints reconcile multi-chapter causal sequences and full container image dispositions. Twenty-six unnumbered bonus/omake/interlude spans (`番外編`, `おまけ4コマ劇場`, `幕間4コマ劇場`, `幕間挿話`, unnumbered short stories) and the back-of-volume standalone-phrase short `V20_CH162_5` (`第162.5話`) are segregated as unadmitted non-main-narrative material unless separately authorized.
+- **Perception, GPU backend and multi-agent isolation (`RG-SRC-03`, `RG-SRC-05`, `RG-SRC-06`):** Direct `STILL_IMAGE` inspection and fine-print Japanese kanji/kana/ruby legibility were verified on `RG-JP-V01` front paratext (`s001–s004`) in both the principal context and a separate read-only subagent context. Page extraction copies native publisher JPEG streams losslessly from each admitted chapter span on demand; diagnostic zoom/crop acceleration was verified on the local NVIDIA GeForce RTX 3080 Ti (`ffmpeg -hwaccel cuda`), with Python Pillow CPU canvas composition documented for sub-second lossless two-page RTL facing-spread stitching. Independent analytical participants run in separate read-only subagent contexts supplied strictly with prospective packets and scoped chapter image directories. Prior model-training familiarity with the A Certain franchise is disclosed as an analyst limitation and strictly quarantined; `A Certain Magical Index`, `Accelerator`, `Mental Out`, `Astral Buddy`, anime adaptations and translations supply zero evidence.
 
 ## Current routes
 
@@ -49,19 +66,31 @@ Twenty observed volumes justify resumable longitudinal infrastructure from the f
 |---|---|
 | [RG_MANGA_METHOD.md](RG_MANGA_METHOD.md) | Project-local manga reading and evidentiary acceptance |
 | [RG_SYNTHESIS_ARCHITECTURE.md](RG_SYNTHESIS_ARCHITECTURE.md) | Accumulation, sixteen duties, proportional artifact structure and completion gates |
-| [RG_SOURCE_AND_FRANCHISE_MAP.md](RG_SOURCE_AND_FRANCHISE_MAP.md) | Source rows, gaps, private-to-public provenance route and franchise admission boundaries |
-| [RG_STATE_LEDGER.md](RG_STATE_LEDGER.md) | Time, character, directional relation, knowledge and context states |
-| [RG_CLAIMS_AND_FORM.md](RG_CLAIMS_AND_FORM.md) | Claim history, counterreadings and visual/linguistic evidence retrieval |
+| [RG_SOURCE_AND_FRANCHISE_MAP.md](RG_SOURCE_AND_FRANCHISE_MAP.md) | Bound witness table, unit coverage rows, locator conventions and franchise boundaries |
+| [RG_STATE_LEDGER.md](RG_STATE_LEDGER.md) | Time, character, directional relation, knowledge and context states (`RG-Snnn`) |
+| [RG_CLAIMS_AND_FORM.md](RG_CLAIMS_AND_FORM.md) | Claim history (`RG-Cnnn`), Form/register rows (`RG-Fnnn`) and multi-agent unit transactions |
 | [RG_RECONSTRUCTION_CONTRACT.md](RG_RECONSTRUCTION_CONTRACT.md) | Future state-bounded evidence/model/evaluation pathway; no readiness finding |
 
-Required supporting records have operational schemas and source/control rows. Analytical records are empty because no narrative was read; no empty study/reading folders exist.
+The [standing source-reading team](RG_SYNTHESIS_ARCHITECTURE.md#team-for-a-source-reading) applies to every chapter unit (`V01_CH001` onward): principal analyst/integrator (full-unit `STILL_IMAGE` inspection, canonical deep reading and ledger transaction), independent institutional/causal/knowledge specialist, independent character/relationship/Japanese-and-visual-form specialist when warranted by unit density, and independent source-first critical reviewer. Each unit closes atomically before the next unit opens, and each volume closes with complete-image reconciliation and a frozen `checkpoints/RG_Vnn_CHECKPOINT.md` artifact.
 
-The [standing source-reading team](RG_SYNTHESIS_ARCHITECTURE.md#team-for-a-source-reading) applies from the first authorized unit. Its receipt belongs in the existing [unit transaction](RG_CLAIMS_AND_FORM.md#transaction-freeze-and-amendment).
+## Execution profile and resumption
 
-## Review, resumption and future admission
+```yaml
+execution_profile:
+  product_surface: "Google Antigravity"
+  tool_runtime_location: "owner-controlled local Windows workstation (isolated Railgun Git worktree and private campaign plane)"
+  observation_date: "2026-12-21"
+  inspection_lanes: [STILL_IMAGE, TEXT]
+  capability_scope: "Japanese fixed-layout manga EPUB3 native JPEG pages (844x1200 to 1441x2048), paired RTL facing spreads, and GPU/CPU diagnostic panel and ruby crops"
+  source_transport: "read-only local primary-source EPUB witnesses matched by SHA-256 to private import and Drive propagation manifests; scoped per-unit native JPEG extraction"
+  filesystem_read: "VERIFIED"
+  filesystem_write: "VERIFIED"
+  image_inspection: "VERIFIED"
+  audio_content_inspection: "NOT_APPLICABLE"
+  continuous_av_inspection: "NOT_APPLICABLE"
+  git_write: "VERIFIED"
+  gpu_processing_backend: "NVIDIA GeForce RTX 3080 Ti (driver 617.14) verified via ffmpeg -hwaccel cuda for diagnostic crop/scale probes; direct ZIP byte extraction preserves native JPEG streams without re-encoding; Pillow 12.2.0 CPU composition used for sub-second I/O-bound RTL two-page spread stitching"
+  inspection_method: "direct multimodal STILL_IMAGE page reading by principal and separate read-only subagent contexts; no ML OCR substitution"
+```
 
-Next bootstrap work is review of the full design and source-control mapping. Before any reading, bind the proposed witness fingerprints, verify chapter/image order and perception capability, record exact source/knowledge horizon and exposure, assign execution/review owners, and obtain a bounded run authorization with stop conditions. Keep all other franchise tracks unadmitted unless separately authorized; a purported prerequisite becomes an explicit claim-level gap, never permission to infer unread events.
-
-Use `BOUNDED_STANDARD` for metadata/locator reconciliation; `SUBSTANTIVE_ANALYSIS` for future readings and interpretive state updates; `DEEP_SYNTHESIS` for character/franchise conflict and reconstruction; `PREMIUM_QUALITY_FIRST` for architecture and integrated synthesis, with independent source/knowledge/visual-evidence review to reduce propagating errors. Resolve actual models and tools under current repository routing. Future manga interpretation requires actual `STILL_IMAGE` page inspection plus Japanese lettering; metadata-only access does not satisfy that capability.
-
-Resume from this entrypoint, the governing pair and all relevant current/historical source/state records, not chat summaries. Full source-facing readings survive handoffs intact. Publication, import success or completing a file list cannot advance the closed analysis frontier.
+Use `BOUNDED_STANDARD` for metadata/locator reconciliation; `SUBSTANTIVE_ANALYSIS` for sequential chapter readings, specialist passes, critical reviews and interpretive state updates; `DEEP_SYNTHESIS` for volume checkpoints, claim-conflict adjudication and future monograph/specialist work; `PREMIUM_QUALITY_FIRST` for milestone audits and future integrated synthesis. Stop on missing/corrupt witnesses, unresolved authority/concurrency conflict, broken context separation, source-boundary contamination, failed validation, or completion of `V20_CH162` and `V20` volume reconciliation. Resume from this entrypoint, the governing pair and committed ledgers/checkpoints, never from conversational recollection.
