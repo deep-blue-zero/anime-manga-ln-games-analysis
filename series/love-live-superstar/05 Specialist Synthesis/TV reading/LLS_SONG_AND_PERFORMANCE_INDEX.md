@@ -4,8 +4,8 @@ series: LLS
 artifact_id: LLS-A-T-P
 artifact_type: performance_index
 generation: V2.5
-version: '1.0'
-date: '2026-12-20'
+version: '1.1'
+date: '2026-12-21'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
 source_continuity: Japanese television
@@ -165,7 +165,7 @@ M1 supplies context, M2 supports a specific reading, and at M3 doing, hearing or
 | Event study | Work or action | Participants and listeners | Scope |
 |---|---|---|---|
 | [LLS-MD-S1E06-01](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d16d17060b5c942bd7da4fd5db55f68480e90045/series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_MUSICAL_DRAMATURGY_LEDGER.md#L2279) | titled lyric draft reaches a remote reader before the later repair | Kanon writing · Chisato reading/evaluating | M2 |
-| [LLS-MD-S1E06-02](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d16d17060b5c942bd7da4fd5db55f68480e90045/series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_MUSICAL_DRAMATURGY_LEDGER.md#L2324) | island trio independently builds and activates live-stage technical effects while Chisato is absent | Keke · Sumire · Kanon · Sunny Passion as observers/hosts | M2 |
+| [LLS-MD-S1E06-02](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d16d17060b5c942bd7da4fd5db55f68480e90045/series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_MUSICAL_DRAMATURGY_LEDGER.md#L2324) | Keke shows what the lights can do in Chisato's absence. Sumire remarks on the speed of the work. S1E06 C279–288, [LLS-A-TV-S1E06-Q01 corrects the historical entry](LLS_ACCEPTANCE.md#q01) | Keke · Sumire · probably Mao on novelty · Yuna present, hearing uncertain | M2 |
 | [LLS-MD-S1E06-03](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d16d17060b5c942bd7da4fd5db55f68480e90045/series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_MUSICAL_DRAMATURGY_LEDGER.md#L2376) | Chisato's solo-result threshold → competition victory → course-transfer decision | Chisato · Kanon as pre-result supporter · Ren as earlier witness | M3 |
 | [LLS-MD-S1E06-04](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d16d17060b5c942bd7da4fd5db55f68480e90045/series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_MUSICAL_DRAMATURGY_LEDGER.md#L2443) | non-ranked island community live / 常夏☆サンシャイン four-person performance | Kanon · Keke · Sumire · Chisato | M3 |
 
