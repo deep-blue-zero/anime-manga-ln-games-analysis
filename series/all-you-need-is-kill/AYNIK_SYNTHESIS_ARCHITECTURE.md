@@ -4,10 +4,10 @@ series: all-you-need-is-kill
 artifact_id: AYNIK_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
 generation: AYNIK-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "INITIAL two-lane light-novel and manga-adaptation longitudinal architecture and derived-use contract"
-source_boundary: "Japanese novel W01 mapped for bounded independent readings; MG 01-02 metadata only"
+source_boundary: "Japanese novel W01 and MG 01-02 mapped for bounded independent readings"
 canonical_home: series/all-you-need-is-kill/AYNIK_SYNTHESIS_ARCHITECTURE.md
 supersedes: []
 superseded_by: []
@@ -119,7 +119,19 @@ The owner authorized two independent readings of the same single LN witness. The
 
 The shared entrypoint records the next unit awaiting **canonical** acceptance. Each isolated worktree keeps its own progress under `independent/<RUN_ID>/` in a run manifest, source projection, four typed ledgers, readings and checkpoints. Use run-qualified IDs and `draft_noncurrent` authority with empty supersession lists and the current-authority veto. No campaign advances the other or edits shared state. For each tranche the principal applies the complete-unit contract, the specialist reads the full release independently and the separate reviewer checks primary evidence, including a diagnostic comparison and evidence outside the initial claims. Record the dispositions and coverage in the transaction. Commit the synchronized exit before releasing the next tranche.
 
-Review after LN-T01, at first accepted placement, at chapter exits (T04, T07, T10, T14), on other structural discoveries and at T15. Preserve the T14 narrative exit before opening held material. At T15 reconcile disclosure, iteration placement, people and directed edges within the run; audit the whole package, record an interpretive overview and obtain fresh independent closing review. Preserve disputed alternatives and freeze each evidence set separately. Neither runner consults the other branch or its output. Only a separately authorized reconciliation session may compare both frozen heads, verify them against the source and advance canonical findings. The MG and correspondence gates remain deferred, as do definitive studies, integration, modeling and release.
+Review after LN-T01, at first accepted placement, at chapter exits (T04, T07, T10, T14), on other structural discoveries and at T15. Preserve the T14 narrative exit before opening held material. At T15 reconcile disclosure, iteration placement, people and directed edges within the run; audit the whole package, record an interpretive overview and obtain fresh independent closing review. Preserve disputed alternatives and freeze each evidence set separately. Neither runner consults the other branch or its output. Only a separately authorized reconciliation session may compare both frozen heads, verify them against the source and advance canonical findings. The correspondence gate and canonical MG admission remain deferred, as do definitive studies, integration, modeling and release.
+
+### Independent manga stage
+
+The full project sequence lets the owner authorize manga volumes before the novel is complete, under quarantine and at their own horizon. The owner gave one such authorization on 2026-12-21, for the manga alone. This stage uses the [manga map](AYNIK_SOURCE_INVENTORY.md#manga-map-aynik-mg-map-1) and the [standing configuration](#independent-loop-and-battle-reading) in the manga lane. An open stage is a precondition and never by itself an authorization to read: each campaign needs a bounded owner instruction.
+
+A manga campaign keeps its progress and outputs in its own `independent/<RUN_ID>/` namespace, with run-qualified IDs, `draft_noncurrent` authority, empty supersession lists and the current-authority veto. It uses only the two bound manga witnesses. It does not open the novel, a novel campaign's output or another manga campaign's output while reading, and it discloses any earlier exposure to them. It advances no field of the shared entrypoint and edits no shared ledger.
+
+Published manga outputs follow the layout set by the first published campaign. `HANDOFF.md`, `RUN_MANIFEST.md` and the campaign's `AYNIK_`-prefixed ledgers sit at the namespace root. Readings go in `readings/` as `AYNIK_MG_Tnn_DEEP_READING.md`, reviews in `audits/` and checkpoints in `checkpoints/`. A run frozen under a different layout keeps its frozen source unchanged and records the path mapping in its published handoff.
+
+Quarantine runs in both directions. Participants in a novel campaign do not open manga pages or manga outputs before their own narrative freeze. No manga finding supplies, corrects or settles anything in the novel lane, and no novel finding does so for the manga. Review after MG-T01, at the volume exits MG-T04 and MG-T08, and on any structural discovery. Obtain a closing review from readers in fresh contexts and freeze the campaign's evidence set. Canonical MG acceptance waits for the novel source completion audit, and any comparison waits for the adaptation-correspondence gate. Each needs separate owner authorization.
+
+`AYNIK-MG-OPUS56-HIGH` finished before this stage was recorded. It is an already completed, independently frozen, noncurrent generation, not a run to be admitted here. The entrypoint's active novel run must not be used to pass its readings, although the structured fields alone would not prevent it. Its route to `main` is an exact owner-merged binding under the [initiation policy](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), §3.9.5. That binding currently requires the identity of a comparison commit, and this run made no comparison. The owner must settle that before a binding is proposed; no value may be invented to fill the field.
 
 ### Full project sequence
 
@@ -172,6 +184,7 @@ The entrypoint, method, architecture and current indexes change by targeted edit
 |---|---|---|
 | 1.0 | 2026-12-11 | INITIAL single-volume light-novel architecture with optional chapter-bounded tranches and a two-volume manga-adaptation lane; live-action film and other adaptations excluded; no narrative claims |
 | 1.1 | 2026-12-21 | Bounded independent novel stage, common map and separate progress records; preserved full-project gates |
+| 1.2 | 2026-12-22 | Bounded independent manga stage under quarantine, with a manga map; novel stage, correspondence gate and canonical sequence unchanged |
 
 ## 9. Execution and retrieval
 

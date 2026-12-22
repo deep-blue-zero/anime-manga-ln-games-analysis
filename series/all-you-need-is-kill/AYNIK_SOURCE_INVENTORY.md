@@ -4,10 +4,10 @@ series: all-you-need-is-kill
 artifact_id: AYNIK_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: AYNIK-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
-source_boundary: "AYNIK-LN-JP-W01 bound and mapped; title and isolated image probe only. MG 01-02 metadata only."
+source_boundary: "AYNIK-LN-JP-W01 bound and mapped; title and isolated image probe only. MG 01-02 bound and mapped; title, notice and colophon leaves only."
 canonical_home: series/all-you-need-is-kill/AYNIK_SOURCE_INVENTORY.md
 supersedes: []
 superseded_by: []
@@ -34,9 +34,9 @@ The package is about 1.2 MB, which suggests mostly reflowable text with few imag
 
 ## Manga lane
 
-Two Japanese EPUBs, titled "All You Need Is Kill 1" and "All You Need Is Kill 2" and filed as volumes 01 and 02 of the manga, language metadata `ja`, UUID identifiers, no ISBN and no date. Creator metadata is one string on both volumes, 桜坂洋┴竹内良輔┴安倍吉俊┴小畑健, in which ┴ appears to be the import's joining character between four names; the record states no roles. Publisher metadata reads 集英社 on both volumes, the same publisher as the novel's metadata in a shorter form. The packages are about 51 MB and 53 MB, which suggests fixed-layout image volumes, but page completeness, apparatus, colour pages and reading order are unverified.
+Two Japanese EPUBs, titled "All You Need Is Kill 1" and "All You Need Is Kill 2" and filed as volumes 01 and 02 of the manga, language metadata `ja`, UUID identifiers, no ISBN and no date. Creator metadata is one string on both volumes, 桜坂洋┴竹内良輔┴安倍吉俊┴小畑健, in which ┴ appears to be the import's joining character between four names; the record states no roles. Publisher metadata reads 集英社 on both volumes, the same publisher as the novel's metadata in a shorter form. The packages are about 51 MB and 53 MB, which suggests fixed-layout image volumes, which the [manga map](#manga-map-aynik-mg-map-1) confirms. Completeness against a print edition is unverified.
 
-General knowledge, not checked here, holds that the four names divide original story, composition or scenario, original character design and manga art, and that the manga was serialized in a Shueisha magazine and runs to two volumes. Creator roles, serialization and completeness are recorded only from inspected credits or a separately admitted bibliographic source. Which novel chapters each manga volume adapts, whether the manga adds, omits, compresses or reorders material, and whether further manga volumes exist, was not checked.
+General knowledge, not checked here, holds that the four names divide original story, composition or scenario, original character design and manga art, and that the manga was serialized in a Shueisha magazine and runs to two volumes. Creator roles, serialization and completeness are recorded only from inspected credits or a separately admitted bibliographic source. The title page of each volume (i0003) credits 桜坂洋 with 原作, 竹内良輔 with 構成, 安倍吉俊 with キャラクター原案 and 小畑健 with 漫画; names are given here in their metadata forms. These credits concern the manga only. Which novel chapters each manga volume adapts, whether the manga adds, omits, compresses or reorders material, and whether further manga volumes exist, was not checked.
 
 The import records' local author-folder names romanize the creators' names by Chinese readings of the characters. They are import artifacts, never name readings, and never evidence for how a name is read.
 
@@ -49,8 +49,8 @@ The title and package metadata say nothing about the story. General knowledge, n
 | Source alias | Lane | Unit | Witness class | Present | Admitted / inspected |
 |---|---|---|---|---|---|
 | AYNIK-LN-JP-W01 | LN | LN (single unnumbered volume) | Japanese light-novel EPUB | INSPECTION_ROUTE_VERIFIED (setup) | No narrative admitted / title and one isolated glyph probed |
-| AYNIK-MG-JP-V01-W01 | MG | MG-V01 | Japanese manga-adaptation EPUB | LISTED | NONE / NONE |
-| AYNIK-MG-JP-V02-W01 | MG | MG-V02 | Japanese manga-adaptation EPUB | LISTED | NONE / NONE |
+| AYNIK-MG-JP-V01-W01 | MG | MG-V01 | Japanese manga-adaptation EPUB | INSPECTION_ROUTE_VERIFIED (setup) | No canonical admission / notice, title page and colophon only |
+| AYNIK-MG-JP-V02-W01 | MG | MG-V02 | Japanese manga-adaptation EPUB | INSPECTION_ROUTE_VERIFIED (setup) | No canonical admission / title page only |
 
 The novel lane's unit label LN names the single package; it is not a volume number in the package. Volume 2 is the latest supplied manga volume. Whether either lane is complete as supplied, and whether further volumes, sequels, short stories or extras exist outside the supplied set, was not checked.
 
@@ -117,14 +117,49 @@ The reading view adds locator prefixes, `｜base《reading》` and `⟦…⟧` m
 
 Setup verified Japanese TEXT on S03 (including the creator's full-width space) and STILL_IMAGE on the isolated 128 × 128 I7 glyph. This disclosed typography, numerical markers and package structure only beyond the metadata and title. The credit line, other imagery, chapter labels and narrative remain for bounded inspection. Recheck the actual participant's route, including Japanese, before assignment. At T15 inspect original images, lettering and glyphs with surrounding text; report unreadable details and any unknown delivery scaling. A verified delivery route establishes no literary findings.
 
+## Manga map: AYNIK-MG-MAP-1
+
+The 2026-12-22 setup matched the byte count and SHA-256 of both supplied manga packages against the December 9 import and propagation manifests, verified ZIP CRCs and read the package and navigation files. Digests stay in the private receipt.
+
+| | MG-V01 | MG-V02 |
+|---|---:|---:|
+| Spine members, all linear | 219 | 218 |
+| Images, one to a spine member, each used once | 219 | 218 |
+| Stored size of every image | 764 × 1200 | 764 × 1200 |
+| Chapters by navigation order | 7 | 10 |
+| Images with measurable colour | i0001, i0219 | i0001, i0218 |
+
+`innnn` is the one-based position in the package spine, apparatus included. Page progression is right to left. The package gives the cover no side; from i0002 on, every even image is a right-hand page and every odd image a left-hand page. Read each pair with the even image first. The EPUB navigation document and the NCX agree on every target. Chapter numbers below are ordinals counted through both volumes. Chapter labels stay hidden until their own horizon. i0002 is the publisher's notice and i0003 the title page in each volume. The notice says that the work was re-edited for digital distribution, so these packages are not evidence of a print edition's pagination or colour.
+
+### Manga tranches
+
+Boundaries follow chapter starts. They were set from navigation targets and page counts and have no presumed story significance.
+
+| Operation | Volume / chapters | Exact release | Images |
+|---|---|---|---:|
+| MG-T01 | V01 / 1 | i0001–0003, i0005–0074 | 73 |
+| MG-T02 | V01 / 2–3 | i0075–0132 | 58 |
+| MG-T03 | V01 / 4–5 | i0133–0174 | 42 |
+| MG-T04 | V01 / 6–7 | i0175–0219, then held i0004 | 46 |
+| MG-T05 | V02 / 8–10 | i0001–0003, i0005–0066 | 65 |
+| MG-T06 | V02 / 11–13 | i0067–0130 | 64 |
+| MG-T07 | V02 / 14–15 | i0131–0168 | 38 |
+| MG-T08 | V02 / 16–17 | i0169–0218, then held i0004 | 51 |
+
+The partition covers all 437 images exactly once. The contents page of each volume (i0004) is held because it prints later chapter titles. `AYNIK-MG-OPUS56-HIGH` used the same boundaries but opened V01 i0004 in its first tranche.
+
+Use the method's manga locator. Some leaves between chapters are reported to quote the novel. Such a leaf is evidence of what the manga chose to print and where; it is never evidence of the novel's wording and cannot be used in the novel lane.
+
+The operator who prepared this map had already audited manga pages for `AYNIK-MG-OPUS56-HIGH` and so was not blind to the story. The map rests on package data. No narrative page was opened for it, and it states no story content.
+
 ## Control/gap rows
 
 | ID | Present state | Acceptance duty / consequence |
 |---|---|---|
-| AYNIK-SRC-01 | LN structure checked; no narrative reviewed. MG listed only | No narrative or completeness claim |
-| AYNIK-SRC-02 | LN bound to AYNIK-LN-MAP-1; both MG bindings pending | Verify the private receipt before each release; keep MG closed |
-| AYNIK-SRC-03 | Creator roles unstated; novel record names no illustrator, label, imprint or date; non-ISBN numeric identifier; manga creator string joined by an import character | Record roles, illustration credit, label, dates and relation to print editions only from inspected apparatus or a separately admitted bibliographic source |
-| AYNIK-SRC-04 | LN 22 members, 6 JPEG images and 2 PNG glyphs mapped | T15 STILL_IMAGE inspection required; MG counts unknown |
+| AYNIK-SRC-01 | LN and MG structure checked; no narrative reviewed for canonical use | No narrative or completeness claim |
+| AYNIK-SRC-02 | LN bound to AYNIK-LN-MAP-1; both MG packages bound to AYNIK-MG-MAP-1 | Verify the private receipt before each release; MG release only within the independent manga stage |
+| AYNIK-SRC-03 | Creator roles unstated for the novel and credited on the manga title pages; novel record names no illustrator, label, imprint or date; non-ISBN numeric identifier; manga creator string joined by an import character | Record roles, illustration credit, label, dates and relation to print editions only from inspected apparatus or a separately admitted bibliographic source |
+| AYNIK-SRC-04 | LN 22 members, 6 JPEG images and 2 PNG glyphs mapped | T15 STILL_IMAGE inspection required; MG 219 and 218 images mapped |
 | AYNIK-SRC-05 | LN four chapters, 31 sections; narrator structure unknown | Use the common release table; establish focalization at each horizon |
 | AYNIK-SRC-06 | Repetition-through-death premise, its count, rules and ending are general-knowledge expectations only | Iteration-placement record from the text before iteration-tagged states; narrated counts recorded as the narrator's statement; memory accounts kept apart from depicted events |
 | AYNIK-SRC-07 | Manga lane holds two volumes against one novel volume; adapted span, additions and reordering unknown | Adaptation-correspondence gate marking manga chapters with no novel counterpart; manga never supplies, corrects or overrides the novel; quarantine if read ahead of the novel span it adapts |
@@ -133,8 +168,8 @@ Setup verified Japanese TEXT on S03 (including the creator's full-width space) a
 | AYNIK-SRC-10 | LN apparatus mapped by member; contents pending | Respect delayed horizons; classify actual contents and exclude previews |
 | AYNIK-SRC-11 | Repeated death, war violence, injury and any romantic framing | Explicit images and excerpts stay in the evidence plane; Git carries locators and minimal non-explicit descriptions; ages only as the text states them |
 | AYNIK-SRC-12 | Translations and fan-reference material excluded | New witness and comparison scope required; contamination check at every checkpoint |
-| AYNIK-SRC-13 | LN setup probes passed; participant checks pending; MG unprobed | Verify each reader's Japanese TEXT and STILL_IMAGE access independently |
-| AYNIK-SRC-14 | Owner authorized independent LN readings and common setup only | [Current state](CURRENT_STATE_AND_CORPUS_MAP.md) governs the shared boundary; MG remains unauthorized |
+| AYNIK-SRC-13 | LN setup probes passed; participant checks pending; MG title page and notice delivered at stored size | Verify each reader's Japanese TEXT and STILL_IMAGE access independently |
+| AYNIK-SRC-14 | Owner authorized independent LN readings with common setup, and one independent manga-only reading | [Current state](CURRENT_STATE_AND_CORPUS_MAP.md) governs the shared boundary; no canonical MG admission, and no further MG reading without a bounded owner instruction |
 
 ## Update and history
 
@@ -148,5 +183,8 @@ Append `event_id | date | witness/control | old/new_state | evidence_basis | rol
 | AYNIK-SRC-E02 | 2026-12-21 | LN W01 LISTED → IDENTITY_BOUND; SRC-01/02 | Setup operator: byte count, two digest matches, CRC, OPF and complete spine |
 | AYNIK-SRC-E03 | 2026-12-21 | LN W01 IDENTITY_BOUND → INSPECTION_ROUTE_VERIFIED for setup; SRC-04/05/09/10/13 | Setup operator: AYNIK-LN-MAP-1, parser cross-check, S03 and isolated I7 probes; participant checks remain |
 | AYNIK-SRC-E04 | 2026-12-21 | SRC-14 no run → bounded LN authorization | Owner's dual-reading instruction and explicit shared setup approval; no admission or MG change |
+| AYNIK-SRC-E05 | 2026-12-22 | MG V01 and V02 W01 LISTED → IDENTITY_BOUND; SRC-01/02/04 | Setup operator: byte counts, digest matches in two manifests, CRC, complete spine and navigation |
+| AYNIK-SRC-E06 | 2026-12-22 | MG V01 and V02 W01 IDENTITY_BOUND → INSPECTION_ROUTE_VERIFIED for setup; SRC-03/13 | Setup operator: AYNIK-MG-MAP-1; V01 i0002–0003 and i0219 and V02 i0003 viewed; participant checks remain |
+| AYNIK-SRC-E07 | 2026-12-22 | SRC-14 LN only → LN and one independent MG reading | Owner's manga-only instruction of 2026-12-21, recorded after that reading had finished; no canonical admission |
 
 Record actual admission and inspection separately in each campaign's source projection. Keep these setup receipts stable until reconciliation.

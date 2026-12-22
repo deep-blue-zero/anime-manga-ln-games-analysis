@@ -48,9 +48,13 @@
       "pattern": "^20[0-9]{2}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
     },
     "score": {
-      "type": "integer",
-      "minimum": 0,
-      "maximum": 10
+      "description": "Ordinal estimate from 0 to 10 in steps of one half. Whole numbers are the calibration anchors. A record made under a method before PACTRIH-ASSESSMENT-1.2 holds whole numbers only, which the maintenance tool checks.",
+      "type": "number",
+      "enum": [
+        0, 0.5, 1, 1.5, 2, 2.5, 3,
+        3.5, 4, 4.5, 5, 5.5, 6, 6.5,
+        7, 7.5, 8, 8.5, 9, 9.5, 10
+      ]
     },
     "confidence": {
       "enum": [
@@ -156,6 +160,10 @@
         "rationale": {
           "$ref": "#/$defs/text"
         },
+        "intermediate_basis": {
+          "$ref": "#/$defs/text",
+          "description": "For a half-point score only: the evidence that neither adjacent whole score represents the disposition."
+        },
         "confidence": {
           "$ref": "#/$defs/confidence"
         }
@@ -164,6 +172,19 @@
     "target": {
       "type": "string",
       "pattern": "^(assessment|baseline):[a-z0-9][a-z0-9:@~.-]*$"
+    },
+    "disagreement": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "EVIDENTIARY",
+          "INTERPRETIVE",
+          "CALIBRATION",
+          "RESOLUTION_LIMIT"
+        ]
+      }
     },
     "axisAssessment": {
       "type": "object",
@@ -184,6 +205,10 @@
         },
         "rationale": {
           "$ref": "#/$defs/text"
+        },
+        "intermediate_basis": {
+          "$ref": "#/$defs/text",
+          "description": "For a half-point score only: the evidence that neither adjacent whole score represents the disposition."
         },
         "supporting": {
           "type": "array",
@@ -569,6 +594,34 @@
                 },
                 "H": {
                   "$ref": "#/$defs/text"
+                }
+              }
+            },
+            "disagreements": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "From PACTRIH-ASSESSMENT-1.2: what the two independent scores disagreed about, for each axis where they differ.",
+              "properties": {
+                "P": {
+                  "$ref": "#/$defs/disagreement"
+                },
+                "A": {
+                  "$ref": "#/$defs/disagreement"
+                },
+                "C": {
+                  "$ref": "#/$defs/disagreement"
+                },
+                "T": {
+                  "$ref": "#/$defs/disagreement"
+                },
+                "R": {
+                  "$ref": "#/$defs/disagreement"
+                },
+                "I": {
+                  "$ref": "#/$defs/disagreement"
+                },
+                "H": {
+                  "$ref": "#/$defs/disagreement"
                 }
               }
             },

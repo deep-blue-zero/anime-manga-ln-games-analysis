@@ -60,6 +60,7 @@ GUARDRAIL_ROOTS = (".github/", "crosswalk/", "provenance/", "governance/reposito
                    PACTRIH + "data/", PACTRIH + "interactive/", PACTRIH + "methodology/", PACTRIH + "scripts/",
                    PACTRIH + "maintenance/assessments/")
 GUARDRAIL_FILES = frozenset({"AGENTS.md", "LICENSE.md", "THIRD_PARTY_NOTICES.md", CONTROLLER,
+                             "tools/pactrih_scale.py",  # The permitted PACTRIH scores.
                              "governance/policies/NIGHTLY_ANALYTICAL_INTEGRATION.md",
                              PACTRIH + "audits/release_manifest.json",
                              PACTRIH + "maintenance/baseline_profiles.jsonl",

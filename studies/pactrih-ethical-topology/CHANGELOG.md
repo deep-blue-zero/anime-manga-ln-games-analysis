@@ -1,5 +1,18 @@
 # PACTRIH Study Changelog
 
+## 2026-12-22 — CSV v26 / Interactive Atlas v4
+
+- Publish Kagamihara Nadeshiko (Yuru Camp manga, V01–V19) with P8 A8 C6 T2 R5 I1 H1.
+- Refit the PCA and Ward projection over 133 profiles. Among profiles already published, the cluster changes for 0 at k=8, 0 at k=10 and 0 at k=12.
+
+## 2026-12-22 — Assessment method 1.2, half-point resolution
+
+- Allow scores from 0 to 10 in steps of 0.5 on every axis. This is a methodological extension. Axis definitions and directions do not change, and whole numbers stay the principal calibration anchors.
+- Say when a half point is right and when it is not. Two adjacent scores never justify the point between them. A half point records its own basis, and each scoring disagreement records its kind.
+- Teach the schemas, validators, statistics and atlas to carry half points exactly. Records made under 1.0 and 1.1 remain whole and valid as written.
+- No score, confidence, dataset row, coordinate or cluster changes. The dataset stays v25 and the atlas v4; only the atlas's note and number display differ. Every published score is still a whole number.
+- Half points have not been tested empirically. An [experiment protocol](methodology/HALF_POINT_CALIBRATION_EXPERIMENT.md) is proposed. See the [method review](audits/METHOD_REVIEW_2026-12-22.md).
+
 ## 2026-12-21 — CSV v25 / Interactive Atlas v4
 
 - Publish Laios (Delicious in Dungeon manga, V01–V14) with P8 A6 C7 T5 R7 I3 H4.

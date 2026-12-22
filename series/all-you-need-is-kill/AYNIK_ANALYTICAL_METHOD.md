@@ -4,10 +4,10 @@ series: all-you-need-is-kill
 artifact_id: AYNIK_ANALYTICAL_METHOD
 artifact_type: analytical_method
 generation: AYNIK-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "INITIAL light-novel method with a manga-adaptation lane; no narrative findings"
-source_boundary: "Japanese novel W01 mapped for bounded reading; MG 01-02 metadata only"
+source_boundary: "Japanese novel W01 and MG 01-02 mapped for bounded reading"
 canonical_home: series/all-you-need-is-kill/AYNIK_ANALYTICAL_METHOD.md
 supersedes: []
 superseded_by: []
