@@ -25,7 +25,7 @@ PACTRIH is a framework for comparing how fictional characters, groups and histor
 | **I** — Instrumentality | How readily do they use other people as leverage or as tools to reach a goal? |
 | **H** — Harm permissiveness | How much serious harm are they willing to cause or allow in pursuit of a goal? |
 
-Each axis is an estimate from **0 to 10**, in steps of 0.5. Whole numbers are the main calibration anchors, and a half point marks a judgment between two of them. It does not mean more certainty. As of dataset v24, every published score is a whole number. Higher means more of that trait, so a higher H means greater willingness to accept harm. There is no overall moral grade.
+Each axis is an estimate from **0 to 10**, in steps of 0.5. Whole numbers are the main calibration anchors, and a half point marks a judgment between two of them. It does not mean more certainty. As of dataset v25, every published score is a whole number. Higher means more of that trait, so a higher H means greater willingness to accept harm. There is no overall moral grade.
 
 For example, two organizers might devote years to protecting a neighborhood. One invites volunteers and accepts refusals. The other uses personal debts to pressure neighbors into helping. Both show a sustained commitment to the community (**T**), yet they differ in how they respect others’ choices (**A**) and use people to get things done (**I**).
 

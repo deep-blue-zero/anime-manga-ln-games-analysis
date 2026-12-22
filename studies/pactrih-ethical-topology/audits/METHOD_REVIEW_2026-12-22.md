@@ -56,7 +56,7 @@ reviewers and the owner have to catch that.
 ## Four recent disagreements
 
 These come from [PR 1035](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1035),
-read at commit `835f0eea8` while it was still open. They illustrate the rules.
+read at commit `835f0eea8` and published since then in dataset v25. They illustrate the rules.
 **They propose no value and change no assessment.** This file is withheld from
 scorers, so the names appear here and not in the protocols.
 
@@ -100,12 +100,13 @@ to extend there. The change adds none.
 - Earlier records keep their method version and are read under its rules. An
   earlier 5 is a whole score, not a rounded 4.5 or 5.5.
 - `5` stays `5` in every file. Nothing was rewritten as `5.0`.
-- Published scores stay as they are. Three unscored screenings made under 1.1
-  return once for rescreening. The rest of the queue is the same. This
-  was measured by running `queue` with each protocol at the same base,
-  `5c3a38200`.
-- An assessment started under 1.1 cannot be appended after this merges. **PR 1035
-  should therefore merge first.** If it does not, its assessments must be repeated
+- Published scores stay as they are. Five screenings made under 1.1 return once
+  for rescreening: Miura Shiomi, Choco's grandmother, Kagamihara Nadeshiko, Luo Li
+  and Queen. Queen had passed and was waiting for a reassessment, so that needs a
+  fresh screening first. The rest of the queue is the same. This was measured by
+  running `queue` with each protocol at the same base, `9f1fd1ce9`.
+- An assessment made under 1.1 cannot be appended after this merges. Any other open
+  study PR with new records should merge first, as PR 1035 did, or be repeated
   under 1.2.
 - A program that parses scores with an integer parser works on today's data and
   will fail on the first published half point. The
@@ -113,14 +114,14 @@ to extend there. The change adds none.
 
 ## Regression results
 
-Compared with `main` at `5c3a38200`. The study, its tools and its policies are
-the same at `e26f7e35e`, the commit this change starts from:
+Compared with `main` at `9f1fd1ce9`, dataset v25. An earlier comparison with
+dataset v24 gave the same result:
 
 | Check | Result |
 | --- | --- |
 | `pactrih_scores.csv` and `inherited_successors.json` | Byte-identical |
 | PCA means, loadings, variance, all coordinates, Ward merges and cluster labels in `projection_metadata.json` | Byte-identical |
-| Records embedded in the atlas for all 130 profiles | Identical. Only the template's script and note changed |
+| Records embedded in the atlas for all 132 profiles | Identical. Only the template's script and note changed |
 | `drift` report | Identical, plus one new column, `within_half_point` |
 | `coverage` report | Identical counts. Only the band label changed |
 
@@ -168,7 +169,7 @@ misplaced. It led to these changes:
 - **No empirical calibration.** Nobody has shown that evaluators can reproduce
   half points, or that these separate profiles better. Treat the resolution as
   provisional until the experiment is run.
-- **Mixed resolution.** All 130 current profiles have whole scores. A future half
+- **Mixed resolution.** All 132 current profiles have whole scores. A future half
   point beside them reflects a finer rule as well as a different character.
 - **Distances assume even spacing.** PCA, Ward and nearest neighbours already
   treated ordinal scores as evenly spaced. Half points do not make that truer.

@@ -47,7 +47,7 @@ four from each stratum:
 | Mixed | At least three axes from 4 to 6 |
 | Hard | Earlier evaluators differed, or confidence is low, on at least two axes |
 
-At dataset v24 the 36 profiles with bound evidence supply 7, 5, 15, 12 and 11
+At dataset v25 the 38 profiles with bound evidence supply 7, 5, 15, 13 and 13
 candidates, with overlap. Before scoring starts:
 
 1. Publish the eligible pool in the private run record. Exclude any profile whose
