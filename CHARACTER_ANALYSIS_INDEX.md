@@ -23,6 +23,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`classroom-of-the-elite`](characters/index/classroom-of-the-elite.md) | 8 |
 | [`cornered-mouse`](characters/index/cornered-mouse.md) | 4 |
 | [`cosmic-princess-kaguya`](characters/index/cosmic-princess-kaguya.md) | 1 |
+| [`delicious-in-dungeon`](characters/index/delicious-in-dungeon.md) | 4 |
 | [`fx-fighter-kurumi-chan`](characters/index/fx-fighter-kurumi-chan.md) | 8 |
 | [`genocidal-organ`](characters/index/genocidal-organ.md) | 2 |
 | [`genshin-impact`](characters/index/genshin-impact.md) | 1 |
@@ -179,6 +180,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Changli](characters/index/wuthering-waves.md#changli) | Wuthering Waves game | `wuthering-waves:changli@game` | — |
 | [Charlie](characters/index/konosuba.md#charlie) | Fantastic Days novelization, bounded character study | `konosuba:charlie@fantastic-days-novelization` | チャーリー |
 | [Chekera](characters/index/konosuba.md#chekera) | Original light-novel continuity, scoped current monograph | `konosuba:chekera@original-light-novel` | ちぇけら |
+| [Chilchuck](characters/index/delicious-in-dungeon.md#chilchuck) | Japanese manga | `delicious-in-dungeon:chilchuck@manga` | チルチャック |
 | [Child Emperor](characters/index/one-punch-man.md#child-emperor) | One Punch Man manga | `one-punch-man:child-emperor@manga` | — |
 | [Chisa](characters/index/wuthering-waves.md#chisa) | Wuthering Waves game | `wuthering-waves:chisa@game` | — |
 | [Chisaki / Overhaul](characters/index/my-hero-academia.md#chisaki) | My Hero Academia manga | `my-hero-academia:chisaki@manga` | — |
@@ -475,6 +477,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kōsaka Kirino](characters/index/oreimo.md#kosaka-kirino) | Oreimo original light novels | `oreimo:kosaka-kirino@original-light-novels` | — |
 | [Kōsaka Kyousuke](characters/index/oreimo.md#kosaka-kyousuke) | Oreimo original light novels | `oreimo:kosaka-kyousuke@original-light-novels` | — |
 | [Lady Nagant / Tsutsumi Kaina](characters/index/my-hero-academia.md#lady-nagant) | My Hero Academia manga | `my-hero-academia:lady-nagant@manga` | — |
+| [Laios Touden](characters/index/delicious-in-dungeon.md#laios-touden) | Japanese manga | `delicious-in-dungeon:laios-touden@manga` | ライオス; ライオス・トーデン |
 | [Lake Tranquility Girl (Dust 3)](characters/index/konosuba.md#dust03-lake-tranquility-girl) | Original light-novel continuity, bounded character study | `konosuba:dust03-lake-tranquility-girl@original-light-novel` | — |
 | [Lalatine](characters/index/konosuba.md#lilac-lalatine) | Original light-novel continuity, scoped cohort monograph | `konosuba:lilac-lalatine@original-light-novel` | ライラック・ロッド・ララティーナ; ララティーヌ |
 | [Lana Colette](characters/index/silent-witch.md#lana-colette) | Silent Witch Japanese light novels | `silent-witch:lana-colette@light-novel` | ラナ・コレット |
@@ -521,6 +524,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Mami Nanami](characters/index/rent-a-girlfriend.md#mami-nanami) | Main manga continuity | `rent-a-girlfriend:mami-nanami@manga` | — |
 | [Mamiya Kanoko](characters/index/watayuri.md#mamiya-kanoko) | Japanese manga | `watayuri:mamiya-kanoko@manga` | — |
 | [Mammon](characters/index/konosuba.md#mammon) | Original light-novel continuity, scoped Tier 2 cohort monograph | `konosuba:mammon@original-light-novel` | マモン |
+| [Marcille](characters/index/delicious-in-dungeon.md#marcille) | Japanese manga | `delicious-in-dungeon:marcille@manga` | マルシル |
 | [Mari Otsu](characters/index/sayonara-lara.md#mari-otsu) | Television anime continuity | `sayonara-lara:mari-otsu@anime` | — |
 | [Mary Harvey](characters/index/silent-witch.md#mary-harvey) | Silent Witch Japanese light novels | `silent-witch:mary-harvey@light-novel` | メアリー・ハーヴェイ |
 | [Masaoka Tomomi](characters/index/psycho-pass.md#masaoka-tomomi) | Psycho-Pass anime | `psycho-pass:masaoka-tomomi@anime` | 征陸智己 |
@@ -715,6 +719,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Sengoku Nadeko](characters/index/monogatari-series.md#sengoku-nadeko) | Monogatari Series original light novels | `monogatari-series:sengoku-nadeko@original-light-novels` | — |
 | [Senjōgahara Hitagi](characters/index/monogatari-series.md#senjogahara-hitagi) | Monogatari Series original light novels | `monogatari-series:senjogahara-hitagi@original-light-novels` | — |
 | [Sensei](characters/index/blue-archive.md#sensei) | Blue Archive game player-variable Sensei | `blue-archive:sensei@game-player-variable` | — |
+| [Senshi](characters/index/delicious-in-dungeon.md#senshi) | Japanese manga | `delicious-in-dungeon:senshi@manga` | イズガンダのセンシ; センシ |
 | [Serena](characters/index/konosuba.md#serena) | Original light-novel continuity, scoped current monograph | `konosuba:serena@original-light-novel` | セレスディナ; セレナ |
 | [Serika](characters/index/blue-archive.md#serika) | Blue Archive game | `blue-archive:serika@game` | — |
 | [Serizawa Momoka](characters/index/tokyo-7th-sisters.md#serizawa-momoka) | Tokyo 7th Sisters game | `tokyo-7th-sisters:serizawa-momoka@game` | — |
