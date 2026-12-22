@@ -3,12 +3,12 @@ title: "A Certain Scientific Railgun — Character, relationship and knowledge s
 artifact_id: RG_STATE_LEDGER
 artifact_type: longitudinal_state_ledger
 series: a-certain-scientific-railgun
-version: "1.31"
+version: "1.32"
 generation: INITIAL_BOOTSTRAP
 status: canonical
 authority_scope: active_sequential_state_ledger
 scope: "Character, relationship and knowledge states"
-source_boundary: "Japanese collected manga RG-JP-V01 through RG-JP-V04 complete & reconciled (802/802 spines) + RG-JP-V05 V05_CH024-V05_CH030 admitted and integrated (934 cumulative main-chapter span pages through RG-JP-V05 @237, diegesis terminating strictly at @232::image_s232/panel/3 '6巻に続く…', segregating @187 splash & @233-@237 unindexed terminal paratext; V05_PARATEXT_FRONT sealed pending V05_RECONCILIATION; V05_EXTRA_001 excluded); V06_CH031-V20_CH162 unread; bonus extras, V21, adaptations, translations, and all other A Certain franchise works excluded"
+source_boundary: "Japanese collected manga RG-JP-V01 through RG-JP-V05 complete & reconciled (1,047/1,047 spines accounted for, V01-V05 checkpoints frozen; 934 cumulative main-chapter span pages across V01_CH001-V05_CH030, 81p V03/V05 extras excluded); RG-JP-V06 queued (V06_PARATEXT_FRONT sealed; V06_EXTRA_001-005 excluded); V06_CH031-V20_CH162 unread; bonus extras, V21, adaptations, translations, and all other A Certain franchise works excluded"
 canonical_home: series/a-certain-scientific-railgun/RG_STATE_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -17,7 +17,7 @@ do_not_use_as_current_authority: false
 
 # A Certain Scientific Railgun — state ledger
 
-Current admitted narrative frontier: **`V05_CH030`** (`RG-JP-V01`–`RG-JP-V04` complete & reconciled + `RG-JP-V05` all `7/7` main-narrative chapters `V05_CH024`–`V05_CH030` accepted through `@232` diegesis / `@187` splash & `@233`–`@237` unindexed terminal paratext segregated, `V05_RECONCILIATION` next, `RG-RUN-20261220-V01-V20`). All rows below are append-only, bounded strictly to admitted `RG-JP-V01`–`RG-JP-V05` `@232` with zero external franchise or non-diegetic paratext transfers.
+Current admitted narrative frontier: **`V05_CH030`** (`RG-JP-V01`–`RG-JP-V05` complete & reconciled with frozen [checkpoints/RG_V05_CHECKPOINT.md](checkpoints/RG_V05_CHECKPOINT.md), `1,047/1,047` spines accounted for; `V06_CH031` authorized next, `RG-RUN-20261220-V01-V20`). All rows below are append-only, bounded strictly to admitted `RG-JP-V01`–`RG-JP-V05` `@232` with zero external franchise or non-diegetic paratext transfers.
 
 ## State and causality
 

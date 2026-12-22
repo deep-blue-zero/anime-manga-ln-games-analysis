@@ -3,12 +3,12 @@ title: "A Certain Scientific Railgun — Reconstruction pathway"
 artifact_id: RG_RECONSTRUCTION_CONTRACT
 artifact_type: character_reconstruction_design
 series: a-certain-scientific-railgun
-version: "1.28"
+version: "1.29"
 generation: INITIAL_BOOTSTRAP
 status: canonical
 authority_scope: active_sequential_reconstruction_contract
 scope: "Reconstruction pathway"
-source_boundary: "Japanese collected manga RG-JP-V01 through RG-JP-V04 complete & reconciled + RG-JP-V05 V05_CH024-V05_CH030 admitted for sequential evidence capture only (through RG-JP-V05 @232 diegesis / @187 splash & @233-@237 unindexed terminal paratext segregated; V05_PARATEXT_FRONT sealed pending V05_RECONCILIATION; V05_EXTRA_001 excluded); readiness remains NOT_ASSESSED; no subject dossiers, operational models, or capability grades authorized in RG-RUN-20261220-V01-V20"
+source_boundary: "Japanese collected manga RG-JP-V01 through RG-JP-V05 complete & reconciled (1,047/1,047 spines accounted for, V01-V05 checkpoints frozen; 934 main-chapter span pages admitted for sequential evidence capture only through RG-JP-V05 @232 diegesis); RG-JP-V06 queued (V06_PARATEXT_FRONT sealed; V06_EXTRA_001-005 excluded); readiness remains NOT_ASSESSED; no subject dossiers, operational models, or capability grades authorized in RG-RUN-20261220-V01-V20"
 canonical_home: series/a-certain-scientific-railgun/RG_RECONSTRUCTION_CONTRACT.md
 supersedes: []
 superseded_by: []
