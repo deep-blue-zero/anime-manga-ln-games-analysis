@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN event and world records"
-source_boundary: "W01 through T03"
+source_boundary: "W01 through T04"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_LOOP_BATTLE_AND_WORLD_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -105,3 +105,22 @@ Kiriya spends the remaining gun rounds; Rita displaces him, kills the approachin
 **W10–12 IT02.** P408–411, 444–451: 光学迷彩 screen perceived, effectiveness CONTESTED; no inferred enemy sensory range, intelligence source or precognition. Kiriya's ACCOUNT_BY_CHARACTER on caves, bombardment and human air control. Reports absence of 大口径機関砲, lists 口径二十ミリの機銃, 燃料気化グレネード弾, パイルドライバ and ロケットランチャ; 通信ケーブル conversation directly staged, 暗号通信 his account. P413 sex segregation of most front units and partner's service reported; no universal conclusion.
 
 **W13–14 IT03.** P524–526 civilian employment explained economically by Kiriya; parliamentary discussion by report, soldier contracting speculative joke. P510 injured exemption BELIEVED, P583 individual waiver TEXT_ESTABLISHED by order. No general exemption from deployment. C14.
+
+## [T04](readings/AYNIK_LN_T04_DEEP_READING.md) · LN MAIN · PL05–06
+
+**IT03 continuation · CT09.** P594–609 after treatment, 第十七中隊 exercising. About eight hours to platoon meeting 一八三〇 P608:2–5; expected detection then. By subtraction roughly 10:30 now, after the 09:00 assembly order, distinct from the 19:00 revelry P219. A longer exercise than P394 is possible if they started on time; no exact start. Nearly an hour running, estimated eight kilometers by P622, “one hour” since leaving comrades P669. No confirmation of pursuit or future meeting. **CT10** P680–682 and P698–701 match CT04/08 morning cues; exact day inferred from correspondence. Neither clock time nor duration of §7 verified. C16.
+
+**BT03 IT03.** Coast on the way to タテヤマ inside the supposed line, before scheduled sortie. P652–676 girl's earlier discovery reported, grandfather asks, Kiriya recognizes water color. Both civilians killed; ギタイ visible. Kiriya alone and without equipment considers the coastal gun; no firing by him depicted. Incoming スピア弾, no recall of third shot, consciousness ends. No unit engagement or outcome beyond this spot. No established counterpart at this beach. C19.
+
+| Passage · ESTABLISHED as depicted sequence | End and return · C16–17 |
+|---|---|
+| RST03 IT03 → IT04 | P676 loss of consciousness after attack, death inferred. P680 book, ヨナバル and forms. IT04 P680–694 later indexed by P722; ordinary speech and purposeful action, bodily restoration incomplete as evidence. No proof of specific beach recollection here. |
+| RST04 IT04 → IT05 | Kiriya's self-directed act P693–694, death strongly implied, result elided. IT05 P698–727 another opening with ヨナバル, ongoing. P719–724 distress, tactile memory and intent; attribution to this specific prior action plausible. No other carrier shown, no observed object or skill transfer, no confirmed mechanism in either transition. |
+
+**DIV07 IT03 P604, 669 vs IT02 P298–314.** Kiriya sees comrades exercising while free himself, FK05 partially borne out. His absence follows the accident and waiver. Different exercise observed; an ordinary change of phase could explain that detail. No counterfactual civilian survival claim. **DIV08 IT04 P682–694 vs IT03 P471–488.** Kiriya diverts request toward weapon, REPEATER_INTERVENTION; motive unresolved. **DIV09 IT05 P699–716 vs IT04 P682–694 and IT03 P481–488.** Formal answer then hypothetical, elicits different kind of refusal. KNOWLEDGE_CHANGE plausible for Kiriya; different question sufficient for ヨナバル. No attributed recognition from him. C16–17. No new proven practice success or explicit use of foreknowledge of the coastal attack.
+
+**LR03–04 · IT05.** P719:100–105 風が吹いたら in Kiriya's sweeping account of returning to life; no basis to isolate wind as cause. P720:25–27 ルール qualified by apparent inference. Limits BELIEVED: battlefield inescapable, another round takes nothing, immediately qualified by his list. Deliberate project P724 presupposes usable time, no proof of 無限の時間 P724:98–102. Repeated interruption and recognition supported; trigger, necessity and transfer AMBIGUOUS. **LP01** RST01–04: the book and request recur after radically different endings; first morning lacks equivalent depiction. Literary refrain or subjective ordering still possible. P719 generalizes over days without giving a new range of iterations; no additional ITB inferred.
+
+**Accounts IT03 narration · REVEALED_NOT_NEW · PARAPHRASE.** MEM15 treatment P600, dressing P623 PARTLY_CORROBORATED after P583, specifics Kiriya alone. MEM16 BACKSTORY childhood and enlistment P611, 615–617 PARTLY_CORROBORATED against MEM09 for his dissatisfaction, adds parents' position and acknowledges personal motive. MEM17 training march and screen P609, 658 UNCORROBORATED prior events; recognition current. C14, C18–19.
+
+**W15 IT03.** P594–603 ＪＰ and ＵＳ jurisdictions, ID and permission differences ACCOUNT_BY_CHARACTER, single gate opening observed. P651:49–51 銃殺刑 Kiriya's stated consequence of desertion, no proceeding. **W16** P610–626, 638–650: coastal guns observed, maintenance by report; evacuation, redeployment, sea rise, alleged signaling and enemy names filtered through Kiriya. Local absence of guards also supported by cigarette request. No proven communication to enemy. **W17** P642, 657–671: shell accounts and ecological explanation, training-based attribution, animal analogy and equipment judgments ACCOUNT_BY_CHARACTER. Dead fish and discolored water observed. **W18 IT04** P683–691 ヨナバル's claims about rank and equipment mixed with jokes; handgun present, not an exhaustive or verified loadout regulation. Compare fuller inventory P410 W10–11.

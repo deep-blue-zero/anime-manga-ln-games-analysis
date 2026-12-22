@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN person records only"
-source_boundary: "W01 through T03"
+source_boundary: "W01 through T04"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -117,3 +117,29 @@ Current morning in Kiriya's narration. Earlier events linked through MEM04–06 
 | IT03 E28 · 5 → 3, E29 · 3 → 5 | Delegates cleanup, repeats PT order. Protest then readback P573–589. E12–13 parallel, no transferred grievance. |
 
 **A09/X11 IT02** 3 → 1 おまえさん, refers to Rita as 電波スキー P420–422. Kiriya's polite objection P425. **A10/X12** 3 → 5 軍曹, っつう P428; squad 分隊長 and mock precision P435, unnamed speaker. **A11/X13 IT03** ケイジ P471 answered first by silence; 1 → 3 polite negative question P483 vs blunt dismissal P484. **A12/X14** 7 → 1 新人さん P537:13–16, indirect offer P546 turns to どっち P548; あたし P556, 579, polite apology to 5 P567. **A13/X15** 3 → 7 レイチェルちゃん P574:37–44, 580; 5 → 1 キリヤ P557, 583, → 3 plain name P573 then rank form P587. **X16** 1's narration names himself P492; private self-command P507, 513 differs from his brisk spoken はい P558.
+
+## [T04](readings/AYNIK_LN_T04_DEEP_READING.md) · LN MAIN · PL05–06
+
+**PE04 · A · 2026-12-21.** IT03 P0010 unnamed guard P594 (likely ＵＳ by P597), P0011 old fisherman and P0012 girl introduced P630–631, grandfather and granddaughter P664, 668. Her apparent school age P631 is an estimate, frailty his account P653. All carry UNKNOWN. 10 DEFERRED_EVIDENCE, only one decision. 11–12 DEFERRED_EVIDENCE for limited access despite their consequential collaboration. Reopen on another view. Retain parents, absent doctor and supposed activists as reported roles; no direct speech from them here. Existing qualifications unchanged. No biographies.
+
+| Time and subject | Change, knowledge and limit · Kiriya focalizes |
+|---|---|
+| IT03 S20/K19 · 1 after S17 | After treatment, pain, temptation, restraint, parting regret P594–605. BELIEVES guard may allow passage; knows only outcome. Deliberate flight, RESOURCE/ROLE. C17 |
+| S21/K20 · 1 | Confidence in endurance, doubt about defenses and anger at himself P607–627. MEMORY MEM16–17, SELF_REPORT HIGH. SUSPECTS signaling without proof. C18 |
+| S22/K21 · 1 | Accidentally identifies base P634–635 then CONCEALS desertion P651. Learns of local withdrawal P640–646 with limited comprehension; recognizes anomaly through training P657–659. Fear of execution. C19 |
+| S23/K22 · 11 and S24/K23 · 12 | Girl finds anomaly per grandfather, visibly prompts him P652–655. He seeks explanation, identifies unusual color P660. HIGH conduct, her understanding UNKNOWN despite Kiriya's P663 reconstruction. D15 |
+| S25/K24 · 1 | Paralysis, disbelief, recourse to remembered gun procedure, interrupted P666–676. BELIEVES breach impossible, direct evidence forces revision. INJURY/RESOURCE; no demonstrated new skill. C19 |
+| IT04 S26/K25 · 1, K26 · 3 | Request, silence, self-directed act P683–694. Kiriya expects ヨナバル to possess weapon, source UNKNOWN. ヨナバル supplies warning and returns to form; no demonstrated knowledge of intended act. C16 |
+| IT05 S27/K27 · 1, K28 · 3 | Sigh, hypothetical question, private extension and resolve P699–727. BELIEVES some rule exists and skill worth attempting. MEMORY/KNOWLEDGE, no acquisition yet. ヨナバル hears scenario, treats it as hypothetical; no confirmed carry. C20 |
+
+| Directed edges | Expression and limitation |
+|---|---|
+| IT03 E30 · 1 → 10; E31 · 10 → 1 | Presents identification, suppressed hostility, controlled exit. Guard compares and lets through P594–605; no evidence of collusion. |
+| E32 · 1 → company | Long look back and feeling suppressed P604–605, calls them dependable P669. Regret plausible, no decision to return. |
+| E33 · 11 → 1; E34 · 1 → 11 | Addresses soldier, assigns hope in Kiriya's perception, asks favors. Polite answers, guilt, silence P628–651, no response recorded to final question. Tobacco request also practical. |
+| E35 · 12 → 11; E36 · 11 → 12 | Holds on, watches, tugs; he praises vision and imagines a different future for her P631–632, 644, 652–655. Access to her mostly through him. |
+| IT04 E37 · 1 → 3; E38 · 3 → 1 | Redirects signature request; bunkmate obliges, warns, jokes, requests again P682–694. Trust with limits; no shared purpose shown. |
+| IT05 E39 · 1 → 3; E40 · 3 → 1 | Invites hypothetical answer, corrects interpretation, withholds final complication. ヨナバル reads nerves then shares refusal P702–716. Compare E20–21, no transfer assumed. |
+| E41 · 1 → 2 | Private conditional model of attainable skill P724; compare E03, E06. No IT05 meeting or response. |
+
+**A14/X17 IT03** 11 → 1 兵隊さん P628:2–5, 640, 646; 1 → 11 おじいさん P637, stammer and polite endings; regional forms P633–640, 648, 653–655. **A15/X18** private address 父さん、母さん P619, no reply. **A16/X19 IT04** 1 → 3 先輩 P683:2–3 and polite request; 3 → 1 おまえさん P691. **A17/X20 IT05** 1 → 3 了解であります P702 then denial, 先輩 P706, conditional hedges P708–710. 3 → 1 ケイジ P700 again; おまえ P711 interrupted. Same voice across occasions, different footing.

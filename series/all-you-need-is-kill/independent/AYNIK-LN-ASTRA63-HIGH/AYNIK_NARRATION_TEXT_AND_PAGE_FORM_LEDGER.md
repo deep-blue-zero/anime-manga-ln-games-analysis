@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN prose and apparatus observations"
-source_boundary: "W01 through T03"
+source_boundary: "W01 through T04"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -78,3 +78,19 @@ do_not_use_as_current_authority: true
 **FP01 · IT02/03.** Exact base matches P183–184/463–464, 195/471, 232/488 and 259–261/587–589. P192–193/465 altered length and emphasis; P257–258/585–586 differ before matching readback. Familiarity cue HIGH for reader; military formula and habitual banter suffice for some repetitions independently of a temporal explanation. C11.
 
 **SF05–08.** P401–426 IT02 boasts and speculative matchmaking over comms, no partner testimony. P454–459 threat, P498–501 recalled loss and stated deaths (IT03 about IT01–02); childhood pantomime P490–492 compares roles without endorsing sacrifice. IT03 P510–520 contemplated injury, P527–528 comic accidental collision and P550–571 performance followed by inspection. P523–526 gendered classification and hearsay, P546–550 narrated perception of pressure, no secure romance. C12–15. No numerical ages.
+
+## [T04](readings/AYNIK_LN_T04_DEEP_READING.md) · LN MAIN · PL05–06
+
+**N14–18** follow the five coverage rows. N14 gate before explanation P594–600. N15 remembered confidence vs present judgment P611, 619. N16 P643:8–9 七割 limits testimony, P663–664 girl's perception reconstructed by Kiriya, P675 third shot outside recall. P676 adds ぼくの to the P179 formula. N17 IT04 fifteen paragraphs of story after heading and space, no narrated result. N18 IT05 P719 compresses lives into a pattern, P722:20–20 ５ written from inside the action. No second narrator. FP01 extended: P680, 698 = P183, 463; P682, 700 = P195, 471; P701 = P472. P681 and P699 interrupt the pattern differently. No corresponding depiction of IT01 waking.
+
+| ID · scope | Exact form and import |
+|---|---|
+| TERM17 IT03 | P594:5–9 ＩＤカード, P596 ＪＰ / ＵＳ, P597:9–13 外出許可証, P599 ＩＤチェッカー. P600 ＥＲ. Gate vocabulary W15. |
+| TERM18 / RB18 IT03 | P610:50–57 五十七ミリ速射砲, P611:118–119r 命中 → あ, followed by たる. P615:25–29 沿岸警備隊; P668:7–11 絶対防衛線. W16. |
+| TERM19 / RB19 IT03 | P629:26–36 ジャパニーズネイティブ. Fisherman's P638:23–23r 家 → いい and P638:34–34r 行 → え. P640:40–44 ウミゲエロ glossed tentatively P642, alongside 伝導流砂 P642:76–79. No claim to a mapped dialect. |
+| TERM20 / RB20 IT04 | P683:5–9 ハンドガン, P691:8–9 伍長 with ご / ちよう. 豆鉄砲 P691:62–64 belittles its value against ギタイ. W18. |
+| T04a–b IT03 | Separate `em-sesame` spans on both kana each of やる P617:299–300 and だし P631:33–34, stylesheet filled sesame. Emphasis on efficacy before friends, then a food joke about the old man's appearance. Styling does not require a thematic connection. |
+| T04c IT03 | P670 rush of clauses and repeated kana, little punctuation toward end. Suggests overload, also a comic list of delays. |
+| T04d–e IT05 | P710:13–16 すごろく analogy, P719:180–182 トリガ before double dash, P722 numeral in 「」 distinct from section ８. Separate conditional paragraphs P725–727 suspend closure after declaration. C20 |
+
+**SF09–11.** P661–668 IT03 deaths of grandfather and girl, narrated speed and interrupted recognition; P673–676 Kiriya incapacitated. P693–694 IT04 self-directed act, result elided. Distinguish despair, possible experiment and narrative compression. Neither endorsement nor clinical diagnosis follows. P705–714 IT05 sexual analogy explicitly limited by speaker exchange; no age or conduct inferred. C16–20.
