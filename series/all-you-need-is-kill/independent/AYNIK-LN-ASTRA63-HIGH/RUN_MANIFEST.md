@@ -16,7 +16,7 @@ do_not_use_as_current_authority: true
 
 # AYNIK-LN-ASTRA63-HIGH
 
-**Local admission CLOSED to further source · accepted LN-T15 · longitudinal reconciliation and closing audit pending.**
+**Local admission CLOSED · accepted LN-T15 · independent novel reading frozen with retrospective corrections.**
 
 The owner authorized this independent, chapter-bounded reading from LN-T01 through LN-T15 with no routine confirmation between tranches. Its sole witness is the unnumbered Japanese novel AYNIK-LN-JP-W01. Follow the [single project entrypoint](../../CURRENT_STATE_AND_CORPUS_MAP.md), [method](../../AYNIK_ANALYTICAL_METHOD.md), [architecture](../../AYNIK_SYNTHESIS_ARCHITECTURE.md#independent-novel-stage) and [common partition](../../AYNIK_SOURCE_INVENTORY.md#tranches). Framework revision `29c56129143f40453ff0f2bdb5f73dbafac809f8` passed its exact audit. Experimental branch `agent/aynik-ln-astra63` incorporated its merge `4a80bef0dc214089fe74e6cf55d69ba8eb899b9f` before opening. Same framework and evidence controls. This file records one noncurrent contribution. No authority to consult the other reading, change shared ledgers, merge, publish a separate PR or reconcile the campaigns.
 
@@ -129,3 +129,9 @@ NONE → T01 ADMITTED, inspection pending. S03, S04, S13 and S14 P1–179 only. 
 2026-12-21 · T14 `a12a7f54b7bdce8874fbe8778adbfa8a7f78d45f`, unchanged at `61542b11d56424fb20e05ba3ca9f84178d12e19d` after unrelated main advance. W01, map, freeze and reserve verified. PRIOR_EXPOSURE_POSSIBLE. A unchanged; detached B `ses_d63e893f9ffehr27P3Nb8T6JqP`, C `ses_d63e83c42ffelPPqWKxyOoWtup`, fresh Astra High contexts, both probes passed.
 
 **W01 S01–02, S05–12, S21–22, I1–8 and navigation · ADMITTED → INSPECTED_FOR_DECLARED_SCOPE → accepted within run.** All three inspected all text and pictures in the release. B compared credits, pairs and disclosure. C independently checked images against earlier passages, then challenged the drafts. [Disagreements and corrections](readings/AYNIK_LN_T15_DEEP_READING.md#ledger-update-manifest--t15). Cumulative 2,779 paragraphs, 127,920 base characters, 2,667 ruby pairs, eight images. Review sample A $80.47 cumulative, T15 B $0.20 and C $1.13, all roles including setup $103.06. No new story placement. Further operations restricted to reconciliation within this run, fresh closing review, handoff and experimental publication.
+
+## Independent freeze
+
+2026-12-22 · T15 `5c9827f45a8d379a561be710f7997901277743a1`. All fifteen first-commit reading bytes and cumulative ledger bodies verified. W01 COMPLETE_FOR_DECLARED_SCOPE. [Final checkpoint and open questions](checkpoints/AYNIK_LN_RECONCILIATION.md) · [closing audit, AC01–02 and inspection receipts](audits/AYNIK_LN_CLOSING_REVIEW.md). Read the corrections with T11 and T14; the original files retain the accepted historical text.
+
+A unchanged. Fresh closing C `ses_d63e1da14ffeYEuALPdpYLzo9m` · `openai/gpt-6.3-astra#high` · PRIOR_EXPOSURE_POSSIBLE. Independent source comparison before drafts; diagnostic review of all four chapters, apparatus, ledgers and reconciliation. Conditional pass, then PASS after verified corrections. Closing reviewer estimated $3.42. No open inspection or review assignment within the authorized stage. The unresolved factual and interpretive alternatives travel with the evidence. Remaining permitted operations: transfer receipt, validation, experimental delivery and reporting. No further reading, integration or comparative work authorized here.
