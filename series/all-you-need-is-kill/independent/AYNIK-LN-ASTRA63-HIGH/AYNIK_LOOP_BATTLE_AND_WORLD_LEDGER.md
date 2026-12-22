@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN event and world records"
-source_boundary: "W01 through T10"
+source_boundary: "W01 through T11"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_LOOP_BATTLE_AND_WORLD_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -265,3 +265,25 @@ Kiriya spends the remaining gun rounds; Rita displaces him, kills the approachin
 **LP06** P87 ≈ P449 disclosure reprise vs S14 P369–392 repeated lines in changed enactment. **MEM50–54** PARAPHRASE: P329 technician assurance UNCORROBORATED; P390 Rita's meeting with actress UNCORROBORATED (movie report S14 P338); P437 マードック in Indonesia SELF_REPORT; P458 Rita remembers major at reception UNCORROBORATED; P489–491 prior imagining and Florida learning PARTLY_CORROBORATED P274. **MEM55** P506–508 inferred recall of question CORROBORATED S14 P104, S16 P581, no explicit account by Rita.
 
 **W48–55** in order. P310–314 Rita's bargain, morale performance, thirty percent impairment estimate by report, S14 P273–275 industrial dependence. P320 ordinary personnel unaware of recurrence but respect withdrawal. P321–329 building, danger assessed by Rita, assurance doubted, geographical counterfactual about Japan P324. P359–390 collecting, cost, senator, casualties and wartime production reported, movie distinct from depicted war. P416–430 staff access claimed; news of punishment. P455–469 cross-force authority negotiated, permission depicted. P476–477 reduced shared language, anecdote of excluded word. P502 old identification practice reported, no evidence of ink transfer.
+
+## [T11](readings/AYNIK_LN_T11_DEEP_READING.md) · LN MAIN · S20 · PL21–22
+
+**ITB06 STATED_COUNT P21–25** overlap, never add 157 new events. IT01 first accidental server kill by P0001; occasions 2–158 by P0002. Recurrence received by 1, no corresponding accumulation by 2 shown. **LR25–28** P21–24 past selves' real experiences available as memories by Rita's account filtered through Kiriya; electrical network involves Kiriya, other endpoint implicit. P25 active targeting asserted by Kiriya, mechanism and reach OPEN. P122–128 escape distinct from victory. P132–147 procedure believed followed, return demonstrated, transmission cessation unverified. C62–65.
+
+**CT34 BT16 IT15 battle 159 P4–136 DEPICTED.** P0001 familiar opening and nod, squad in crater, joking veterans, file remark, bombardment, Rita arrives, formally obtains release via フェレウ and platoon leader. P90–119 pair advance; P120–136 server sighted 42 minutes from start. Rita allocates roles, Kiriya anticipates ordinary irreversible combat; antenna destruction stated, backup loss announced, axe descending. No final impact, casualty list, exact end time or death shown. **RST13** P136–141 break to bed. Wall punch, manual 160 on left hand. P147–148 IT16 previous day relative to sortie, post-training 10:00; waking time and prior ink condition unknown. Carries frustration, strategy, coordination memory, previous tea effect, old face and lunch knowledge; no direct bodily inventory.
+
+**CT35–37 IT16** P145–171 first field to third P195. P240, 250 159 meals/views stated, P252–253 160th lunch and plum; no exact hour of lunch, no multiplication of depicted episodes, no Rita count of her own. P307–309 summary and projected following morning, no escape shown. **ITB07** meal counts overlap ITB06 and IT15; count from Kiriya's narration, identity of all diners across passes unknown. S14 P604–608, 673–698 vs S16 P282 complicate literal attendance for IT03–04 at lunch or battle. Preserve stated counts P21, 119, 240, 250–253 without inventing episodes.
+
+| Difference / use | Actual result and limits |
+|---|---|
+| DIV22 FK24 IT11→15 | S16 P521–534 vs P4–20, 45 familiar warning and nod, similar initiative. Joke shifts context. Foreknowledge of enemy approach plausible, no replicated casualty outcome established. Fear of irreversible loss distinct. |
+| DIV23 FK25 | S16 P584–603 vs P56–90 earlier contact relative to 72-minute record by P120. Release and pairing consistent with earlier planning. ニジョー alive at joke, later fate unknown. |
+| FK26–27 IT15 | P103–113 imitation anticipates Rita's choices, push, Rita soon leaves space for help. P122–147 recalled plan, expectation of exit fails. |
+| DIV24 FK28 IT15→16 | S18 P503–509, P145–171 earlier line and tears expected and recur by report. P158 frozen previous self vs new initiative P162. No proof of identical training or grip. |
+| DIV25 FK29 | P175–188 combat knowledge fails to predict social response. P216–240 similar conversation by report, she detects repetition, his lunch forecast followed by trip. Suggestion could cause outcome. |
+| DIV26–27 FK30 IT06→16 | S16 P303–311, 394–402 vs P252–306. Pit differs, strong taste now, known effect likely informs teasing, escalation surprises him. Former opponent encourages contest; no recollection by others required. |
+| DIV28 | P309 vs S14 P220 and S16 P290 summarized practice. Floor replaces upper bunk, cause inferred only. |
+
+**MEM56–63** PARAPHRASE, REVEALED_NOT_NEW. P23 childhood comic uncorroborated; P24–25 kill claim partly supported by S14 P169–179, later range unverified; P29–34 オキナワ shared by speakers; P68 rescue corroborated S14 P136–139; P145–158 cue corroborated S18 P503–509, immobility known only here; P186–188 planning and intimacy partly corroborated P108–124, earlier drama remembered; P201–224 sky corroborated S18 P134, similar earlier talk partly S14 P131; P272, 301 fight corroborated S16 P394–402.
+
+**W56–61** P27 crater attributed to prior bombing. P48–55 file and bombardment adjacent, cause unknown. P63–74 hierarchy and deference. P95–97 sensitivity to variation, ten-person comparison vs S18 P219 fifty unresolved. P114–128 species argument and 殲滅戦 doctrine from Kiriya. P243–251 song provenance hearsay; crowd and betting P299–302 depicted, no enforcement inferred.

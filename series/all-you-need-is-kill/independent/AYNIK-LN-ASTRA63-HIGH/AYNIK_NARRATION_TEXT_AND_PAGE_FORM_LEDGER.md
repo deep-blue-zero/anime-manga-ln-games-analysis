@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN prose and apparatus observations"
-source_boundary: "W01 through T10"
+source_boundary: "W01 through T11"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -185,3 +185,19 @@ do_not_use_as_current_authority: true
 | T10g / RB46–47 / FP15 | P498:2–5 一時間後. P501:98–103r 東洋人の微笑 → アルカイツクスマイル. P502:11–16 アラビア数字 represented :18–21 百五十九. P506:2–3 きみ, P508:26–27 無料. P509:2–5 不覚にも, :16–17r 牝犬 → ビツチ, :21–23 十九歳. |
 
 **SF28–30** P377–408 national stereotypes and screen caricatures filtered through speakers and Rita; P423–443 exposure to suffering and fear of leaving comrades to die; P485–509 physical distress, ethnic perception, tactical relief and tears. No clinical inference or assumed romantic reciprocity.
+
+## [T11](readings/AYNIK_LN_T11_DEEP_READING.md) · LN MAIN · S19–20
+
+**N67–80** by fourteen coverage rows. S19 heading, S20 first person Kiriya, P21–25 mediated teaching with distancing particles, apparent access to others' decisions P110–113 still filtered. P136 dash then P137–138 blanks and three ぼくは openings. P158 explicit prior self, P159 hypothetical, P224 Rita's inference, P250 retrospective sensory generalization vs detailed S16 P297, 394. P309 forward reach.
+
+| Entry | Form and limit |
+|---|---|
+| T11a / TERM48 / FP16 | S19 P1 bold 第四章　キラー・ケージ and S19 P2:6–16 killer Cage (font-080per). S20 P2 １, P5:2–7 百五十九回め, P6 キリヤ・ケイジ. P16:2–3 この sesame pair, P24:113–115 電気的. P25:38–42 二度め戦場 as printed. P27 ＧＰＳ. |
+| T11b / RB48–49 / TERM49 | P61:15–16r 牝犬 → ビツチ vs P62:49–51 ビッチ. P67 三〇一師団装甲化歩兵第十二連隊第三大隊第十七中隊第三小隊隊長. P68 ＵＳ, :125–126 准 / 尉 → じゅん / い vs S18 P457 じゆん / い. P71:17–19 イエス, P76:10–12 ジルバ. |
+| T11c / RB50–51 / FP17 | P102:119–120 and P159:92–93 女 / 性 → ひ / と. P108:14–21r オペレーティング → Ｏ, :23–26r システム → Ｓ, :64–67 フォロー. P112 肢 readings し then あし. P115–117 split declaration. P120:8–11 四十二分, P121:5–7 そいつ three sesame spans. |
+| T11d / TERM50 / RB52 | P128:7–9 殲滅戦, P130:37–39 缶切り, P131:61–63 同じ時. P134:2–9 バックアップ破壊. P141:15–17 百六十 in prose. P143 ２. P146:135–139 キーワード. P148:77–80r 基礎訓練 → Ｐ　　Ｔ. P152 ＰＴ. |
+| T11e / FP18 | P154:26–33 グリーン・ティー summarized. P157, 175 ＯＳ base. P161:14 人 in breathless thought, P165:8–13 はじめまして. P188:10–12 ビテオ as printed. P195:4–10 第三臨海演習場. P208:2–9 ピッツフィールド. |
+| T11f / TERM51 / RB53 / FP19 | P240:2–6 百五十九回, P248 統合軍 refrain with 〜♪ isolated by breaks, P252:23–27 百六十回め. P256:2–4 梅 / の / 実 → プ / ラ / ム. P268:52 ＊; P275:4–7 ウメボシ, P282:29–30 ＯＫ, P297:2–7 チキンレース. P301:101–105 離れところ preserved. P307:105–106r 牝犬 → ビツチ, P308:33–34 この sesame, P309:9–10 伍 / 長 → ご / ちよう. |
+| FP20 | Exact base/ruby repeats include S16 P526–529, 531–533 → P8–11, 13–15; S16 P521 → P45, P599 → P56; S18 P503 → P150. S16 P394 → P302 crowd variation. |
+
+**SF31–33** P16–25 death anxiety and bodily memory; P91–141 combat claims and interruption; P156–188 touch, request for release, attraction and loneliness. P299–306 public competition and gendered heckling. Separate perspectives and avoid imputing mutual intent.

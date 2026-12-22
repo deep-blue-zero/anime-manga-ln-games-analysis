@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN person records only"
-source_boundary: "W01 through T10"
+source_boundary: "W01 through T11"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -267,3 +267,25 @@ Current morning in Kiriya's narration. Earlier events linked through MEM04–06 
 **E115–118** P320–330 2 → comrades withdraws, comrades → 2 keep distance. P334–356 2 → 13 warning, permission, complies with request; 13 → 2 apologizes and asks for name. **E119–122** P358–414 13 → 2 explains; 2 → 13 asks then spares possession; 13 → 2 offers figure; 2 → 13 accepts. **E123–127** P416–447 13 → 2 seeks protection, 21 → 2 solicits attendance, 2 → 21 dismissal and teasing, 21 → 2 uncertain reception and retreat, 2 → 21 accompanies. **E128–131** H P448–470 1 → 2 glare, 2 → 1 particular interest, 2 → 6 petition, 6 → 2 assent. **E132–137** P473–509 2 → 1 whisper, 1 → 2 postpones, 2 → 1 waits, platoon leader → 1 rebuke, 1 → 2 tea answer, 2 → 1 tearful reaction (his perception unshown). No reciprocal affection inferred.
 
 **A36/X43** P334, 349, 352, 354 2 → 13 自分, 中尉 to シャスタ; 13 → 2 わたし, 普通に, polite demand, P412 似てませんよだ. **A37/X44** P417–443 21 → 2 きみ, 戦女神サマ, 2 → 21 おまえ, 自分. **A38/X45** P462–469 2 → 6 自分, であります, formal request and thanks. **A39/X46** P474–506 2 → 1 自分, 1 → 2 きみ and plain forms vs polite S14 P390. P483 キリヤ. Represented language P476–477.
+
+## [T11](readings/AYNIK_LN_T11_DEEP_READING.md) · LN MAIN · S20
+
+**PE11 · 2026-12-21 · A.** PL21–22. P0001 キリヤ・ケイジ P6, 67, 163, P0002 リタ・ヴラタスキ P21, 68, 164, P0003 ヨナバル・ジン伍長 P309, P0005 フェレウ軍曹 P307. P0020 ニジョー P84 named speaker. P0015 fourth company man identified by remembered jaw blow P272, 301, distinct from P0016 absent identification. 15 → QUALIFIED_PENDING for contrast and second tub; 20 retains DEFERRED_EVIDENCE, one joke. P0007 レイチェル by P272, 278 remains pending. Platoon leader by role, dancers and drama participants not new service identities. No new carrier beyond PL22.
+
+| State / knowledge | Basis and boundary |
+|---|---|
+| IT15 S93/K92 · 1 | P6–25 expects finality, fears future, reports explanation, doubts understanding. |
+| S94/K93 · 5; S95/K94 · 3 | P27–50 shared earlier battle, 5 hopeful, 3 skeptical. No access to rule shown. |
+| S96/K95 · 2; S97/K96 · 3; S98/K97 · 20 | P56–90 2 invokes name, gets 1 released. 3 surprised and uninformed, 20 jokes. |
+| S99/K98 · 1; S100/K99 · 2 | P100–124 learned anticipation, security, her adaptation inferred by him. Rita recalls plan and responsibilities. |
+| S101/K100 · 1 | P125–136 revises expectation of victory, anticipates lasting partnership. No reciprocal promise. |
+| IT16 S102/K101 · 1; S103/K102 · 2 | P139–159 failed escape, embarrassment, strategic repetition. She appears unfamiliar, cries. No shared history assumed. |
+| S104/K103 · 3; S105/K104 · 5 | P160 observers surprised or discreet, thoughts inferred. |
+| S106/K105 · 1; S107/K106 · 2 | P162–226 initiative, overfamiliarity, apology; she asks release, discloses sky memory, infers his exclusive recall. |
+| S108/K107 · 2; S109/K108 · 1 | P228–269 she wants prediction and he needs advice. He withholds taste, both deny sourness. |
+| S110/K109 · 7; S111/K110 · 15 | P272–305 7 clarifies, yields container, mixed smile by report. 15 joins crowd, brings second tub; no recollection or continuing antagonism demonstrated. |
+| S112/K111 · 1; S113/K112 · 2; S114/K113 · 3 | P303–309 Kiriya values bond, concedes, both talk. Rita's feelings available through behavior. 3 on floor in anticipation; knowledge unknown. |
+
+**E138–143 IT15** P29–45 5 → 3 recollection and warning, 3 → 5 teasing, 5 → 1 dance comparison, 1 → 5 literal objection. P57–60 2 → 1 greeting, 1 → 2 casual reply. **E144–150** P63–80 2 → 5 connection request, 5 → leader opens line, 2 → leader loan demand, leader → 2 assent, 5 → 1 permission and joke, 3 → 1 asks, 1 → 3 promises explanation. **E151–155** P83–124 20 → 1 cigarette joke, 2 → 1 appreciation of unit, 1 → 2 support, 2 → 1 reliance inferred and directions. **E156–161 IT16** P149–171 2 → 1 asks, 1 → 2 cue, 2 → 1 shirt grip, 1 → 2 wrist and introduction, 2 → 1 returns name, 1 → 2 leads escape. **E162–169** P177–240 2 → 1 release request, 1 → 2 apology, 2 → 1 sky, 1 → 2 praise, 2 → 1 inference, 1 → 2 confirms, 2 → 1 asks itinerary, 1 → 2 predicts. **E170–179** P255–307 1 → 2 withholds taste, 2 → 7 asks, 7 → 2 clarifies and permits, 2 → 1 challenge, 1 → 2 accepts, 2 → 1 claims victory and offers rematch after objection, 15 → pair supplies more, 1 → 2 yields, 1 → 2 speaks of unit, 2 → 1 further confidences.
+
+**A40/X47** P37–45 5 おれ to 3, 3 軍曹 and っす, mock complaint. **A41/X48** P64–80 2 自分 then full name to leader, 軍曹 to 5, 1 先輩 to probable 3. **A42/X49** P85–89, 122–127 2 おまえ, ケイジ, ばかもの, 1 casual. **A43/X50** IT16 P163–168 ぼく, hesitant names and はじめまして, P182 softened request, P201–238 2 自分, おまえ, ケイジ. **A44/X51** P274–285 full-name introduction to 7, レイチェル tentative clarification, ironic register parallel P73. P302 unassigned competing voices.
