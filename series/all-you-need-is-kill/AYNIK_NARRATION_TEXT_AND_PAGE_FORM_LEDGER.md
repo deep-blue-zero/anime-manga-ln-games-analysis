@@ -4,10 +4,10 @@ series: all-you-need-is-kill
 artifact_id: AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER
 artifact_type: text_and_visual_form_ledger
 generation: AYNIK-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "Focalization, temporal stance, narration, Latin-script/loanword/ruby, typography, military-term, illustration, manga page-form, battle-choreography, lettering and sensitive-framing schemas; zero observations"
-source_boundary: "LN mapping and delivery probes only; MG metadata only. No narrative findings."
+source_boundary: "LN and MG mapping and delivery probes only. No narrative findings."
 canonical_home: series/all-you-need-is-kill/AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -68,3 +68,4 @@ Append consequential records within the accepted unit transaction. Reclassify wi
 |---|---|---|---|
 | AYNIK-FH-001 | 2026-12-11 | Initialized narration and temporal-stance, script/ruby/gloss, typography, military-term, illustration, manga page-form, battle-choreography, rendering, lettering, sensitive-framing and pattern schemas | No narration, text or form finding |
 | AYNIK-FH-002 | 2026-12-21 | AYNIK-FA-001–003: LN route unprobed → [setup checks only](AYNIK_SOURCE_INVENTORY.md#novel-map-aynik-ln-map-1) | S03 and isolated I7 inspected; contextual checks and participant access pending. MG unchanged |
+| AYNIK-FH-003 | 2026-12-22 | AYNIK-FA-004: MG page order, page sides and colour unprobed → [setup checks only](AYNIK_SOURCE_INVENTORY.md#manga-map-aynik-mg-map-1) | Package data, title, notice and colophon leaves only; layout, reset marking and choreography remain unassessed for canonical use |
