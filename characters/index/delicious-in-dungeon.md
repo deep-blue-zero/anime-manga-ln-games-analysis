@@ -27,6 +27,7 @@ Reviewed analysis subjects in the `delicious-in-dungeon` namespace of the [Chara
   - `mainline-v01-v14`: MANGA VOLUME 1–14 (inclusive); continuity `delicious-in-dungeon-japanese-manga`
 - Reviewed current evidence:
   - [`reviewed-person-qualification` — Chilchuck row in the V01-V14 person-level qualification](../../series/delicious-in-dungeon/DUNGEON_MESHI_STATE_AND_EVIDENCE_LEDGER.md#person-level-qualification)
+  - [`reviewed-state-ledger-episodes` — Chilchuck rows in the V01-V14 episode-state table of the state and evidence ledger](../../series/delicious-in-dungeon/DUNGEON_MESHI_STATE_AND_EVIDENCE_LEDGER.md)
   - [`reviewed-v01` — Chilchuck analysis in V01 frozen deep reading](../../series/delicious-in-dungeon/readings/DUNGEON_MESHI_V01_DEEP_READING.md)
   - [`reviewed-v01-page-audit-erratum` — Chilchuck corrections in the V01 page-audit erratum](../../series/delicious-in-dungeon/audits/DUNGEON_MESHI_V01_PAGE_AUDIT_ERRATUM.md)
   - [`reviewed-v01-supplementary-audit-erratum` — DM-V01-ERR-01 i0176 speech reattribution in the V01 supplementary audit](../../series/delicious-in-dungeon/audits/DUNGEON_MESHI_V01_SUPPLEMENTARY_AUDIT.md#3-append-only-erratum-and-precision-register-frozen-v01-artifacts-unmodified)
@@ -78,6 +79,7 @@ Reviewed analysis subjects in the `delicious-in-dungeon` namespace of the [Chara
 - Reviewed current evidence:
   - [`reviewed-claim-ledger` — Laios Touden claim histories in the V01-V14 claim and forecast ledger](../../series/delicious-in-dungeon/DUNGEON_MESHI_CLAIM_AND_FORECAST_LEDGER.md)
   - [`reviewed-person-qualification` — Laios Touden row in the V01-V14 person-level qualification](../../series/delicious-in-dungeon/DUNGEON_MESHI_STATE_AND_EVIDENCE_LEDGER.md#person-level-qualification)
+  - [`reviewed-state-ledger-episodes` — Laios Touden rows in the V01-V14 episode-state table of the state and evidence ledger](../../series/delicious-in-dungeon/DUNGEON_MESHI_STATE_AND_EVIDENCE_LEDGER.md)
   - [`reviewed-v01` — Laios Touden analysis in V01 frozen deep reading](../../series/delicious-in-dungeon/readings/DUNGEON_MESHI_V01_DEEP_READING.md)
   - [`reviewed-v01-page-audit-erratum` — Laios Touden corrections in the V01 page-audit erratum](../../series/delicious-in-dungeon/audits/DUNGEON_MESHI_V01_PAGE_AUDIT_ERRATUM.md)
   - [`reviewed-v02` — Laios Touden analysis in V02 frozen deep reading](../../series/delicious-in-dungeon/readings/DUNGEON_MESHI_V02_DEEP_READING.md)
@@ -129,6 +131,7 @@ Reviewed analysis subjects in the `delicious-in-dungeon` namespace of the [Chara
 - Reviewed current evidence:
   - [`reviewed-claim-ledger` — Marcille claim histories in the V01-V14 claim and forecast ledger](../../series/delicious-in-dungeon/DUNGEON_MESHI_CLAIM_AND_FORECAST_LEDGER.md)
   - [`reviewed-person-qualification` — Marcille row in the V01-V14 person-level qualification](../../series/delicious-in-dungeon/DUNGEON_MESHI_STATE_AND_EVIDENCE_LEDGER.md#person-level-qualification)
+  - [`reviewed-state-ledger-episodes` — Marcille rows in the V01-V14 episode-state table of the state and evidence ledger](../../series/delicious-in-dungeon/DUNGEON_MESHI_STATE_AND_EVIDENCE_LEDGER.md)
   - [`reviewed-v01` — Marcille analysis in V01 frozen deep reading](../../series/delicious-in-dungeon/readings/DUNGEON_MESHI_V01_DEEP_READING.md)
   - [`reviewed-v01-page-audit-erratum` — Marcille corrections in the V01 page-audit erratum](../../series/delicious-in-dungeon/audits/DUNGEON_MESHI_V01_PAGE_AUDIT_ERRATUM.md)
   - [`reviewed-v02` — Marcille analysis in V02 frozen deep reading](../../series/delicious-in-dungeon/readings/DUNGEON_MESHI_V02_DEEP_READING.md)
@@ -180,6 +183,7 @@ Reviewed analysis subjects in the `delicious-in-dungeon` namespace of the [Chara
 - Reviewed current evidence:
   - [`reviewed-claim-ledger` — Senshi claim histories in the V01-V14 claim and forecast ledger](../../series/delicious-in-dungeon/DUNGEON_MESHI_CLAIM_AND_FORECAST_LEDGER.md)
   - [`reviewed-person-qualification` — Senshi row in the V01-V14 person-level qualification](../../series/delicious-in-dungeon/DUNGEON_MESHI_STATE_AND_EVIDENCE_LEDGER.md#person-level-qualification)
+  - [`reviewed-state-ledger-episodes` — Senshi rows in the V01-V14 episode-state table of the state and evidence ledger](../../series/delicious-in-dungeon/DUNGEON_MESHI_STATE_AND_EVIDENCE_LEDGER.md)
   - [`reviewed-v01` — Senshi analysis in V01 frozen deep reading](../../series/delicious-in-dungeon/readings/DUNGEON_MESHI_V01_DEEP_READING.md)
   - [`reviewed-v01-page-audit-erratum` — Senshi corrections in the V01 page-audit erratum](../../series/delicious-in-dungeon/audits/DUNGEON_MESHI_V01_PAGE_AUDIT_ERRATUM.md)
   - [`reviewed-v01-supplementary-audit-erratum` — DM-V01-ERR-01 i0176 speech reattribution in the V01 supplementary audit](../../series/delicious-in-dungeon/audits/DUNGEON_MESHI_V01_SUPPLEMENTARY_AUDIT.md#3-append-only-erratum-and-precision-register-frozen-v01-artifacts-unmodified)
