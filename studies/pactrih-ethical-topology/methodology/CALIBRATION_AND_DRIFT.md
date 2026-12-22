@@ -2,7 +2,7 @@
 study: PACTRIH_ETHICAL_TOPOLOGY
 artifact_type: calibration_protocol
 scope: BLIND_CALIBRATION_DRIFT_AND_PROJECTION_INTERPRETATION
-generation: V1.1
+generation: V1.2
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -52,14 +52,35 @@ Blinding has limits here. The CSV is public and may be in a model's training
 data, and famous characters carry reputations. Record any sign that an evaluator
 recognized the row.
 
+## Half points in calibration
+
+Anchor profiles scored under method 1.0 or 1.1 are whole because their evaluators
+had no finer choice. Those scores do not say where within a step the character
+would fall, and nobody may infer it. A 6.5 beside a published 6 is therefore not
+by itself a disagreement.
+
+- Judge a half point against the two whole scores around it, with the
+  [scoring rules](SCORING_PROTOCOL.md#scale-and-resolution). Evaluators in a blind
+  exercise see no published scores, so they argue from the axis definition and the
+  conduct.
+- Do not add definitions for the steps between whole scores. If evaluators cannot
+  say what separates 6, 6.5 and 7 for a profile, the half point is unsupported.
+- Do not read a gap of 0.5 as drift by itself, and do not split an established
+  score to match it.
+- Finer scores make exact matches rarer and gaps smaller without anyone judging
+  better or worse. Compare exercises only within one method version, or after
+  saying how the scale differed.
+
 ## Reading the indicators
 
 `drift` reports, per axis: signed deviation from the established score, exact
-and adjacent agreement, the widest gap, and spread between evaluators. It keeps
+agreement, agreement within 0.5 and within 1, the widest gap, and spread between
+evaluators. It keeps
 model family, method version and evidence scope beside every comparison.
 
 It marks an axis for investigation when one gap reaches three points, or when at
-least five comparisons exist and 80% lean the same way. These are practical
+least five comparisons exist and 80% lean the same way. A lean of 0.5 counts
+here, so read it beside the share within half a point. These are practical
 prompts, not significance tests. Scores are ordinal, so the mean of deviations
 is only a summary of direction.
 

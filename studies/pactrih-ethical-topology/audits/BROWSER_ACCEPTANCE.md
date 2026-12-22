@@ -11,13 +11,13 @@ do_not_use_as_current_authority: false
 
 # Atlas real-browser check
 
-**Passed on 22 December 2026 UTC** for dataset v25 and Atlas v4. The SHA-256 of [the tested file](../interactive/atlas.html) is `4013869fcc4e693da2806354ac664f3f88e1b8c636604e4e66f283782dc204f9`. This release adds two new scoped profiles, Laios and Marcille (Delicious in Dungeon manga, V01–V14). The six inherited successors of the previous check (Chisato Nishikigi, Takina Inoue, Rin Shima, Majima, Go Gunhee and Sung Jinwoo) are unchanged. A changed atlas needs a new check.
+**Passed on 22 December 2026** for dataset v25 and Atlas v4. The SHA-256 of [the tested file](../interactive/atlas.html) is `8492955d4391ee3f59d3a0db12be42d3a9c70ed62054933c0c48acf91c8253f4`. This build adds half-point display and one explanatory note. The dataset, all 132 embedded records, coordinates and clusters are the same as in the previous check. A changed atlas needs a new check.
 
-[The browser test](../scripts/check_atlas_browser.js) opened the local file in headless Chromium 159 (Chrome/159.0.8154.112) on Linux with Node.js 22.24.0, in a scheduled cloud session. The screenshots show the light color scheme. Neither the test nor the additional panel and history check, run with Playwright in the same Chromium, reported page or console errors or requests from the page. During the run the session's network proxy refused one connection that Chromium made on its own behalf, to its component-update host; the page itself made none.
+[The browser test](../scripts/check_atlas_browser.js) opened the local file in headless Chrome 159 (Chrome/159.0.8154.113) on Windows with Node.js 26.13.0. The screenshots show the dark color scheme. The test reported no page or console errors and no requests beyond the file itself.
 
 ## Inherited histories
 
-The test checked all six inherited reviews: each panel's review ID, description and current scores, the "Original v12 scores" entry and that both fit inside the panel. The additional Playwright check selected each character and read the panel from the page. The current reviews match the [successor records](../data/inherited_successors.json), and the original descriptions and vectors match the [published CSV](../data/pactrih_scores.csv). Each panel showed one current review above one original v12 entry. No earlier draft appeared in any history. The session looked at the history screenshot, which shows Sung Jinwoo's panel with all seven cells of both rows readable.
+The test checked all six inherited reviews: each panel's review ID, description and current scores, the "Original v12 scores" entry and that both fit inside the panel. The values below come from the [successor records](../data/inherited_successors.json), the [published CSV](../data/pactrih_scores.csv) and the embedded records, all unchanged since the previous check.
 
 | Character | Current review in P A C T R I H order | Original v12 | Regard / structure | Clusters at k = 8, 10, 12 |
 | --- | --- | --- | --- | --- |
@@ -28,11 +28,11 @@ The test checked all six inherited reviews: each panel's review ID, description 
 | Go Gunhee | 8 7 8 9 6 4 4 | 9 9 10 10 9 3 5 | 7.5 / 8.5 | 6, 7, 9 |
 | Sung Jinwoo | 7 4 7 6 5 7 8 | 8 8 8 8 7 4 7 | 5.5 / 6.5 | 4, 4, 5 |
 
-All six reviewed characters kept the same scores and cluster labels as in the previous check. Sung Jinwoo's nearest neighbors were again Takina Inoue (2.24), Tatsumaki (2.83), Louis Miller (3.16), Takumi Ichinose (3.32) and Amai Mask (3.46), and Go Gunhee's again Margaret Thatcher (1.73), Chisato Nishikigi (2.83), Sensei (3.00), Hazuki Ren (3.32) and Kureha Claret (3.61). Among all previously published profiles the changelog reports 10 label changes at k = 8, 0 at k = 10 and 0 at k = 12. No score changed. Cluster labels move with the cohort and are not ethical change.
+The scores, cluster labels and nearest neighbors are the same as in the previous check, because the embedded records are.
 
 ## New profiles
 
-The additional Playwright check selected Laios and Marcille and read their panels. Both match their rows in the [published CSV](../data/pactrih_scores.csv) and their assessments in `maintenance/assessments/delicious-in-dungeon/`. Neither has a score history, as expected for new profiles.
+The previous release added Laios and Marcille. Their embedded values are unchanged. An agent looked at Marcille's panel in the four-selection screenshot, which shows whole numbers and the values below.
 
 | Character | Scores in P A C T R I H order | Regard / structure | Clusters at k = 8, 10, 12 | Nearest neighbors |
 | --- | --- | --- | --- | --- |
@@ -41,12 +41,27 @@ The additional Playwright check selected Laios and Marcille and read their panel
 
 ## Views and controls
 
-- All 48 combinations of projection, color mode, cluster count and unit filter passed. The atlas displayed 117 characters, 7 factions and 8 historical agents. The marker shapes distinguished the three units. The PCA screenshot showed the 132 subjects colored by Ward cluster at k = 10. The axes reported 60.6% and 27.6% of variance.
-- Search found all 32 scoped additions. The four-selection screenshot drew radar profiles for Yoneme Mei, Onitsuka Tomari, Laios and Marcille, with Marcille in the primary panel showing P8 A6 C7 T6 R8 I3 H3 and her description; her nearest neighbors were Osaki Nana (1.41) and Laios (1.73). The session looked at the PCA, four-selection and history screenshots.
+- All 48 combinations of projection, color mode, cluster count and unit filter passed. The atlas displayed 117 characters, 7 factions and 8 historical agents. The marker shapes distinguished the three units. The axes reported 60.6% and 27.6% of variance.
+- Search found all 32 scoped additions. The four-selection screenshot drew radar profiles for Yoneme Mei, Onitsuka Tomari, Laios and Marcille, with Marcille in the primary panel showing P8 A6 C7 T6 R8 I3 H3 and her description; her nearest neighbors were Osaki Nana (1.41) and Laios (1.73). An agent looked at this screenshot.
 - The label counts were 0 for none, 4 for selected, 39 for priority and 132 for all.
+
+## Half points
+
+No published score is a half point, so the real atlas cannot show one. The same test also passed on a [disposable copy](../scripts/tests/half_point_fixture.py) with 133 subjects. It holds two synthetic profiles made of whole and half scores and was published through the real release script. An agent looked at its screenshots.
+
+| Place | Seen |
+| --- | --- |
+| Primary panel, new profile | P5.5 A6 C0.5 T9.5 R7 I2.5 H3.5, with Humane 5.75 and Structure 5.0 |
+| Primary panel, synthetic correction | P7.5 A4 C6.5 T6 R5 I0 H10, with Humane 5.75 and Structure 6.25, above the whole v12 scores |
+| Tooltip | Both vectors and both means, in the same form |
+| Ethics map | Each point at its exact means, including 5.75 and 6.25 |
+| Radar | Vertices between the grid lines, and no added grid lines |
+| Neighbors, clusters, unit filter, search, comparison | Both profiles took part like any other |
+
+The atlas has no filter, sort, histogram or export by score, so none was tested.
 
 ## Limits
 
-As in the prior release, labels overlap in dense areas of the ethics map. Long names can be clipped at the right edge of the plot. Search, the selection list and the primary panel still exposed the full names. No clipping affected the six reviewed history panels or the two new panels.
+As in the prior release, labels overlap in dense areas of the ethics map. Long names can be clipped at the right edge of the plot. Search, the selection list and the primary panel still exposed the full names. The test found no clipping in the six reviewed history panels.
 
-This check covered headless Chromium in the light color scheme. It did not test other browsers, mobile devices, the dark theme, keyboard-only use, screen readers or the hosted copy. Screenshots stayed outside the repository.
+This check covered headless Chrome in the dark color scheme. It did not test other browsers, mobile devices, the light theme, keyboard-only use, screen readers or the hosted copy. Screenshots stayed outside the repository.

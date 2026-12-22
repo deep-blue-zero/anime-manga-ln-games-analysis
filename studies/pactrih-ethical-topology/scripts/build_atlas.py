@@ -18,6 +18,7 @@ from pathlib import Path
 
 import validate_scores
 
+scale = validate_scores.scale
 AXES = list("PACTRIH")
 UNIT_CODES = {"Character": 0, "Faction": 1, "Historical Agent": 2}
 SOLUTIONS = (8, 10, 12)
@@ -29,7 +30,7 @@ def rounded(value: float, digits: int = 12) -> float:
     return 0.0 if result == 0 else result
 
 
-def pca(vectors: list[list[int]]) -> tuple[list[list[float]], dict]:
+def pca(vectors: list[list[int | float]]) -> tuple[list[list[float]], dict]:
     """Centered, unscaled covariance PCA via deterministic Jacobi rotations."""
     count, width = len(vectors), len(AXES)
     if count < 2 or any(len(row) != width for row in vectors):
@@ -91,15 +92,15 @@ def pca(vectors: list[list[int]]) -> tuple[list[list[float]], dict]:
     return coordinates, metadata
 
 
-def ward_partitions(vectors: list[list[int]], names: list[str],
+def ward_partitions(vectors: list[list[int | float]], names: list[str],
                     solutions: tuple[int, ...] = SOLUTIONS) -> tuple[dict[int, list[list[int]]], list[dict]]:
     """Ward minimum-SSE merging with exact rational costs and explicit ties."""
     if len(vectors) != len(names) or len(set(names)) != len(names):
         raise ValueError("Ward identities must be unique and match the vectors")
     if not solutions or min(solutions) < 1 or max(solutions) > len(vectors):
         raise ValueError("Invalid Ward cut")
-    # Each active value is (members, integer sums, sorted identity tuple).
-    active = {i: ([i], tuple(row), (names[i],)) for i, row in enumerate(vectors)}
+    # Each active value is (members, integer sums of half points, sorted identity tuple).
+    active = {i: ([i], tuple(map(scale.half_units, row)), (names[i],)) for i, row in enumerate(vectors)}
     queue = []
 
     def enqueue(left: int, right: int) -> None:
@@ -108,9 +109,10 @@ def ward_partitions(vectors: list[list[int]], names: list[str],
         a, sa, ka = active[left]
         b, sb, kb = active[right]
         na, nb = len(a), len(b)
-        # n_a*n_b/(n_a+n_b) * squared centroid distance, exactly.
+        # n_a*n_b/(n_a+n_b) * squared centroid distance, exactly. Sums count half
+        # points, so squared distances carry a factor of four.
         numerator = sum((nb * x - na * y) ** 2 for x, y in zip(sa, sb))
-        cost = Fraction(numerator, na * nb * (na + nb))
+        cost = Fraction(numerator, 4 * na * nb * (na + nb))
         heapq.heappush(queue, (cost, ka, kb, left, right))
 
     for i in range(len(vectors)):
@@ -181,7 +183,7 @@ def generate(rows: list[dict[str, str]], reference: dict, template: str,
              history: dict[str, list[dict]] | None = None) -> tuple[bytes, dict]:
     """Project the current profiles once. Earlier assessments are display-only."""
     names = [row["Character"] for row in rows]
-    vectors = [[int(row[axis]) for axis in AXES] for row in rows]
+    vectors = [[scale.parse_score(row[axis]) for axis in AXES] for row in rows]
     coordinates, pca_metadata = pca(vectors)
     partitions, merges = ward_partitions(vectors, names)
     anchors = reference["subjects"]

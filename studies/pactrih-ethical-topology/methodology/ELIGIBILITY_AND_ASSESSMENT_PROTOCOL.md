@@ -2,7 +2,7 @@
 study: PACTRIH_ETHICAL_TOPOLOGY
 artifact_type: assessment_protocol
 scope: ELIGIBILITY_SCREENING_AND_INDEPENDENT_ASSESSMENT
-generation: V1.1
+generation: V1.2
 status: active_provisional
 supersedes: []
 superseded_by: []
@@ -17,7 +17,7 @@ constructs and the 0–10 ordinal scale stay as defined in the
 [the CSV](../data/pactrih_scores.csv) are unaffected. A run that finds no
 character ready to score has done its job.
 
-Method version: `PACTRIH-ASSESSMENT-1.1`. Records cite this string, and the queue
+Method version: `PACTRIH-ASSESSMENT-1.2`. Records cite this string, and the queue
 reads it from this line. The [changelog](../CHANGELOG.md) says what each version
 changed.
 
@@ -240,15 +240,62 @@ Three separate contexts take part:
 the packet. It contains scope and evidence routes and lists what is withheld.
 Neither scorer may have screened the same profile.
 
-Each axis records an integer, a rationale, located support, contrary evidence,
-the nearest alternative score and why it lost, confidence, limits, and a
-comparison with calibration anchors. Anchors show how the scale has been used.
+Each axis records a score, a rationale, located support, contrary evidence,
+the nearest alternative score and why it lost, confidence and limits. The
+integrator adds a comparison with calibration anchors, which are published
+profiles that the blind scorers do not see. Anchors show how the scale has been used.
 They are never evidence about the new character.
 
-The integrator does not average. Where the two scores or the adopted score
-differ, the record says which evidence decided it. A difference of three or more
-cannot be adopted with high confidence. Both initial positions are kept
-permanently. Agreement is a fact about the evaluators, not proof.
+### Whole and half points
+
+A score runs from 0 to 10 in steps of 0.5. Whole numbers remain the
+principal calibration anchors. Either scorer may propose a half point from the start, and neither needs to. Follow the
+[rules and examples in the scoring protocol](SCORING_PROTOCOL.md#scale-and-resolution).
+Every half point that a scorer proposes or the integrator adopts carries an
+`intermediate_basis`, which says why neither adjacent whole score fits. A whole
+score has none. The alternative may be whole or half. It is the credible rival, so
+it is not always the nearest step, and its own reason for losing is enough.
+
+Write whole scores as `5`, never `5.0`.
+
+| Method version of the record | Scores allowed |
+| --- | --- |
+| `PACTRIH-ASSESSMENT-1.0`, `PACTRIH-ASSESSMENT-1.1` | Whole numbers from 0 to 10 |
+| `PACTRIH-ASSESSMENT-1.2` | 0 to 10 in steps of 0.5 |
+
+An earlier whole score is not a rounded half point. Its evaluators had no finer
+choice, and nobody may infer one for them. It changes only through a new
+assessment of evidence.
+
+### Integration
+
+The integrator does not average. For each axis where the two scores differ,
+first name the kind of disagreement in `reconciliation.disagreements`. The first
+three can occur together. The last stands alone.
+
+| Kind | They differ about | Settle it by |
+| --- | --- | --- |
+| `EVIDENTIARY` | What happened, what the character knew, or which conduct counts as evidence | Returning to the cited files |
+| `INTERPRETIVE` | What the agreed conduct means | Arguing both readings from the evidence. If neither wins, adopt the better supported one, keep the other as the alternative and lower the confidence |
+| `CALIBRATION` | Where on the scale the agreed conduct belongs | Comparing with the axis definition, then with published profiles |
+| `RESOLUTION_LIMIT` | Nothing but the step. The scores are at most one point apart, and both rationales describe the same place between them | A half point, if it meets every rule for one. Quote the words in each rationale that place the character there |
+
+A half point between the two positions needs `CALIBRATION` or `RESOLUTION_LIMIT`,
+and its own `intermediate_basis`. So does a whole score between two half points,
+except that it has no `intermediate_basis`. Neither can settle a dispute that is only about
+facts or meaning. If settling the facts or the reading still leaves conduct that
+sits between two whole scores, say so and add `CALIBRATION`. Naming a kind is not
+a reason. A half point that neither scorer proposed needs the same care even when
+they agree with each other: say what in the evidence both of them passed over.
+
+An adjudicator who reopens an axis follows the same rules. If the decision is a
+half point, the adjudicator also supplies its `intermediate_basis` and says which
+kind of disagreement remains, and the record is updated to match.
+
+Where the two scores or the adopted score differ, the record says which evidence
+decided it. A difference of three or more cannot be adopted with high confidence.
+Both initial positions are kept permanently. Agreement is a fact about the
+evaluators, not proof.
 
 If scoring shows that an axis lacks support, stop. Return to screening and
 record a superseding disposition.

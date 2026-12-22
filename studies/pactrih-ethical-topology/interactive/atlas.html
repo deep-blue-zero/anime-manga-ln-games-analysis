@@ -180,7 +180,7 @@ svg { width:100%; height:auto; display:block; }
       </div>
       <div class="callout">
         Charts, clusters, comparisons and neighbors use one current profile per subject. Select a reassessed subject to see the original v12 scores and any earlier reviews.
-        PCA and Ward clustering use the full seven-axis vectors. The ethics-map coordinates are Humane Regard = (P+A)/2 and Moral Structure = (C+T)/2. Scores are provisional ordinal interpretations; adjacent values are approximate. The first 100 entries were imported; every later entry is an explicitly scoped character profile. Each release recomputes PCA and Ward clusters using a documented deterministic generator, so points and colors can move when the cohort grows even though scores do not. Cluster IDs/colors preserve as much v3 membership as possible; they are not moral ranks. Historical agents are shown as triangles, factions as diamonds, and fictional characters/entities as circles. The historical scores are provisional broad-period agent profiles rather than doctrine-only scores.
+        PCA and Ward clustering use the full seven-axis vectors. The ethics-map coordinates are Humane Regard = (P+A)/2 and Moral Structure = (C+T)/2. Scores are provisional ordinal interpretations from 0 to 10; adjacent values are approximate. A half-point score such as 5.5 marks a judgment that falls between two whole-number anchors. It does not mean the score was measured more precisely or is more certain. The first 100 entries were imported; every later entry is an explicitly scoped character profile. Each release recomputes PCA and Ward clusters using a documented deterministic generator, so points and colors can move when the cohort grows even though scores do not. Cluster IDs/colors preserve as much v3 membership as possible; they are not moral ranks. Historical agents are shown as triangles, factions as diamonds, and fictional characters/entities as circles. The historical scores are provisional broad-period agent profiles rather than doctrine-only scores.
       </div>
     </div>
   </div>
@@ -217,6 +217,8 @@ function cColor(c){return clusterColors[(parseInt(c.slice(1))-1)%clusterColors.l
 function color(d){return state.colorBy==="R"?rColor(d.R):cColor(cl(d))}
 function radius(d){return 5+d.H*.76}
 function vals(d){return state.projection==="ethics"?[d.humane,d.structure]:[d.pc1,d.pc2]}
+// Means of half-point scores can end in .25 or .75. Show them exactly, never rounded.
+function mean(v){return v.toFixed(Number.isInteger(v*2)?1:2)}
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[m]))}
 
 function drawScatter(){
@@ -250,7 +252,7 @@ function drawScatter(){
   $("mProjection").textContent=state.projection==="ethics"?"Ethics map":"PCA";$("mCluster").textContent="k = "+state.clusterK;
   $("plotLegend").textContent=state.colorBy==="R"?"Color = moral reflexivity (R) · bubble size = H · circles = fictional characters/entities · diamonds = factions · triangles = historical agents.":`Color = Ward cluster (${state.clusterK}-cluster solution) · bubble size = H · circles = fictional characters/entities · diamonds = factions · triangles = historical agents.`;
 }
-function showTip(e,d){tip.innerHTML=`<b>${escapeHtml(d.Character)}</b><div class="muted">${escapeHtml(d.Type)}</div><div style="margin-top:4px">P${d.P} A${d.A} C${d.C} T${d.T} R${d.R} I${d.I} H${d.H}</div><div class="muted">Humane ${d.humane.toFixed(1)} · Structure ${d.structure.toFixed(1)} · ${cl(d)}</div>`;tip.style.display="block";moveTip(e)}
+function showTip(e,d){tip.innerHTML=`<b>${escapeHtml(d.Character)}</b><div class="muted">${escapeHtml(d.Type)}</div><div style="margin-top:4px">P${d.P} A${d.A} C${d.C} T${d.T} R${d.R} I${d.I} H${d.H}</div><div class="muted">Humane ${mean(d.humane)} · Structure ${mean(d.structure)} · ${cl(d)}</div>`;tip.style.display="block";moveTip(e)}
 function moveTip(e){const r=wrap.getBoundingClientRect();tip.style.left=Math.min(e.clientX-r.left+12,r.width-330)+"px";tip.style.top=Math.max(6,e.clientY-r.top+12)+"px"}
 function toggle(n){let i=state.selected.indexOf(n);if(i>=0){state.selected.splice(i,1);if(state.primary===n)state.primary=state.selected.at(-1)||null}else{if(state.selected.length>=4)state.selected.shift();state.selected.push(n);state.primary=n}update()}
 function select(n){if(!state.selected.includes(n)){if(state.selected.length>=4)state.selected.shift();state.selected.push(n)}state.primary=n;update()}
@@ -285,7 +287,7 @@ function drawPrimary(){
   if(!state.primary){$("primaryName").textContent="Select a point to inspect it.";$("primaryType").textContent="";$("primaryScores").innerHTML="";$("primaryMeta").textContent="";$("neighbors").textContent="Select a subject to compute seven-dimensional Euclidean neighbors.";return}
   const d=data.find(x=>x.Character===state.primary);$("primaryName").innerHTML=`<b>${escapeHtml(d.Character)}</b> <span class="muted">· ${d.unit}</span>`;$("primaryType").textContent=d.Type;
   $("primaryScores").innerHTML=AX.map(a=>`<div class="score"><span>${a}</span><b>${d[a]}</b></div>`).join("");
-  $("primaryMeta").textContent=`Humane ${d.humane.toFixed(1)} · Structure ${d.structure.toFixed(1)} · k8 ${d.cluster8} · k10 ${d.cluster10} · k12 ${d.cluster12}`;
+  $("primaryMeta").textContent=`Humane ${mean(d.humane)} · Structure ${mean(d.structure)} · k8 ${d.cluster8} · k10 ${d.cluster10} · k12 ${d.cluster12}`;
   const dist=(a,b)=>Math.sqrt(AX.reduce((s,k)=>s+(a[k]-b[k])**2,0));
   const nn=data.filter(x=>x!==d).map(x=>[x,dist(d,x)]).sort((a,b)=>a[1]-b[1]).slice(0,5);$("neighbors").innerHTML="";
   nn.forEach(([n,v])=>{let b=document.createElement("button");b.className="neighbor";b.innerHTML=`<b>${escapeHtml(n.Character)}</b> <span class="muted">· distance ${v.toFixed(2)}</span>`;b.addEventListener("click",()=>select(n.Character));$("neighbors").appendChild(b)})
