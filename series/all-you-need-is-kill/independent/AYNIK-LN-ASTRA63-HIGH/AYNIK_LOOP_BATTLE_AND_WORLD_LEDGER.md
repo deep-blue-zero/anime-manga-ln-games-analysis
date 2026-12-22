@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN event and world records"
-source_boundary: "W01 through T04"
+source_boundary: "W01 through T05"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_LOOP_BATTLE_AND_WORLD_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -124,3 +124,24 @@ Kiriya spends the remaining gun rounds; Rita displaces him, kills the approachin
 **Accounts IT03 narration · REVEALED_NOT_NEW · PARAPHRASE.** MEM15 treatment P600, dressing P623 PARTLY_CORROBORATED after P583, specifics Kiriya alone. MEM16 BACKSTORY childhood and enlistment P611, 615–617 PARTLY_CORROBORATED against MEM09 for his dissatisfaction, adds parents' position and acknowledges personal motive. MEM17 training march and screen P609, 658 UNCORROBORATED prior events; recognition current. C14, C18–19.
 
 **W15 IT03.** P594–603 ＪＰ and ＵＳ jurisdictions, ID and permission differences ACCOUNT_BY_CHARACTER, single gate opening observed. P651:49–51 銃殺刑 Kiriya's stated consequence of desertion, no proceeding. **W16** P610–626, 638–650: coastal guns observed, maintenance by report; evacuation, redeployment, sea rise, alleged signaling and enemy names filtered through Kiriya. Local absence of guards also supported by cigarette request. No proven communication to enemy. **W17** P642, 657–671: shell accounts and ecological explanation, training-based attribution, animal analogy and equipment judgments ACCOUNT_BY_CHARACTER. Dead fish and discolored water observed. **W18 IT04** P683–691 ヨナバル's claims about rank and equipment mixed with jokes; handgun present, not an exhaustive or verified loadout regulation. Compare fuller inventory P410 W10–11.
+
+## [T05](readings/AYNIK_LN_T05_DEEP_READING.md) · LN MAIN · S16 · PL07–09
+
+**CT11 E UNPLACED.** P6–15 full three hours, observers depart after about half an hour. P99 report in fifteen minutes, no synchronization. **CT12 ITB01 L** P123 一〇二九 before entry, P158 five minutes from entering to technician, P183 before noon; no exact meeting minute. **CT13** P76–78 first battlefield with Rita, second and third flight vs P121 second repetition escape and P257 first loop stare. Compare S14 P495–508 inclusive circuits. IT01 original, IT02 first return, IT03 second return fit paired evidence S14 P85–90, 354–395, 454–459, 594–676. “First battlefield where the loop began” P153 can name origin while excluding it from returns. Do not silently reconcile all counts. Q08.
+
+**ITB01 NARRATED_SUMMARY** Kiriya P144, 147, 151, 236, 257: unspecified repetitions include becoming used to battle, relying on the pile, repeated deaths through depletion, longstanding disuse of automatic aid by report. No exact count. L is the depicted later morning, within which these experiences are reported. No individual deaths, victories, rescues, resets or exact endpoints reconstructed. P115 seven repetitions counts an activity of unresolved extent; P263 spoken forty-seven identifies a mark, not an explicit block length. S14 P722 to S16 P263 difference 42 if same scale; no 42-event expansion. C21, C24.
+
+**DIV10 candidate UNPLACED** P6–12 vs remembered S14 P291 and IT02 S14 P322–395: Kiriya does not stare, Rita stays out, PT long. His proposed cause KNOWLEDGE_CHANGE through attention, OTHER_AGENT_CHOICE or unobserved command also plausible. FK06 plan to exploit it next time, no outcome. **DIV11 ITB01 L vs IT03** P121–143 recalled gate route S14 P594–609; different objective and entry into restricted area, not a repeat test of coastal survival. **FK07** P123–143 precise anticipation, guards distracted, entry succeeds. FOREKNOWLEDGE probable, origin UNKNOWN; perceived visually P139, status recognition uncertain. **FK08** P189–198 knows fault and brings component. Source unplaced; partial verbal confirmation, denial of actual theft. **FK09** P112–115 PRACTISED_SKILL straight running by report; later P236 long disuse reported, no observed comparative trial or proof all seven span returns. C22–25.
+
+**LR05–07.** P12 次のループに効果を持っていけない on strength work, BELIEVED by Kiriya without measured comparison. P82 一日おき anticipated alternation if he stays: a plan with exceptions already known (RST03–04). P254, 257 unlimited practice time presumed. Repeated practical learning plausible; no law of endless returns or guaranteed acquisition.
+
+| Memory accounts · T05 REVEALED_NOT_NEW · PARAPHRASE | Evidence and limits |
+|---|---|
+| MEM18–19 BACKSTORY | Ferrell speech P39–41 イシガキ around ten years ago, discomfort and losses. Kiriya narration P42–44 family and service. UNCORROBORATED. C23 |
+| MEM20 | Kiriya P76–78, 121, 257 earlier IT01–03 PARTLY_CORROBORATED CT13. His evaluation of being unlucky is current. C21 |
+| MEM21 | Kiriya P152–154 first battle axe CORROBORATED_BY_TEXT S14 P85–90, 97, 158–159 for use; composition and uniqueness less secure. C24 |
+| MEM22 | P156 report of three responses to replacement request, dates UNKNOWN. UNCORROBORATED. C24 |
+| MEM23 | シャスタ P217, 225–231 first axe and North Africa case. UNCORROBORATED past acts; present spares claimed. C25 |
+| MEM24–25 | Her recollections P239 first meeting with Rita, P251 manufacturing conversation, second explicitly uncertain. UNCORROBORATED by Rita. C25 |
+
+**BT04 BACKSTORY account** イシガキ MEM18; no depicted engagement or counted total. **BT05 ITB01** aggregated encounters P144–151, no firm unit-by-unit outcome. Standard equipment vs rare support by Kiriya's account; depleted resource changes the problem but earlier poor accuracy also consumed ammunition S14 P44–47, 83, 160. **W19–20 E** P14–18, 41–44 scar, older implants and suits, equipment disparities and priority immigration ACCOUNT_BY_CHARACTER. P53–69 Ferrell's economic and educational rationale, anecdotal sword totals expressly without records. **W21** P99–115 第一装備, no live fire promised; オートバランサ description, delay by report, veteran's practice per Kiriya; biological analogy neither external science nor independent test. **W22–24 L** P119–143 guarded ＵＳ area vs shared gate, actual passage qualifies claims of vigilance. P144–156 二十ミリ機銃, パイルドライバ, ドライバマガジン, ロケットランチャ; twenty-use limit reported, no kill tally. P154, 217–236 バトルアクス: シャスタ reports risk from inertia, spares and absence of automatic aid in Rita's suit, unique within her unit. Tank support reportedly rare P146; contrast specific air and artillery complaints S14 P15–17, 33. Distinguish Ferrell's switching, Kiriya's nonuse and Rita's absence of installation. P178–195 access and 外部記憶装置 paperwork claims in different voices. P259 paperwork promised, no witnessed processing.

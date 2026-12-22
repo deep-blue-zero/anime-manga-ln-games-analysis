@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN prose and apparatus observations"
-source_boundary: "W01 through T04"
+source_boundary: "W01 through T05"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -94,3 +94,18 @@ do_not_use_as_current_authority: true
 | T04d–e IT05 | P710:13–16 すごろく analogy, P719:180–182 トリガ before double dash, P722 numeral in 「」 distinct from section ８. Separate conditional paragraphs P725–727 suspend closure after declaration. C20 |
 
 **SF09–11.** P661–668 IT03 deaths of grandfather and girl, narrated speed and interrupted recognition; P673–676 Kiriya incapacitated. P693–694 IT04 self-directed act, result elided. Distinguish despair, possible experiment and narrative compression. Neither endorsement nor clinical diagnosis follows. P705–714 IT05 sexual analogy explicitly limited by speaker exchange; no age or conduct inferred. C16–20.
+
+## [T05](readings/AYNIK_LN_T05_DEEP_READING.md) · LN MAIN · S15–16
+
+**N19–24** follow the six coverage rows. N19 S15 Japanese bold and 80% Latin subtitle; Ferrell remains subject of a chapter narrated by Kiriya. N20 E P8 assertive before qualifications P9–10. N21 quoted history at P39–41, Kiriya's intervening background P42–44, observed smile before private recognition. Named self P76, ぼく P79 and a one-word pivot P80 move Kiriya from exemplar to exception in the account of luck. N22 P104–115 double break, explanatory analogy and unassigned count. N23 L disclosure of purpose deferred to P144, ammunition deaths P151. N24 apparent inner monologue P191 spoken by visitor, P239 and 251 two reports with different degrees of certainty. No interior access to 13; P263 shows what she can see.
+
+| Form · source layer | Interpretation |
+|---|---|
+| TERM21 / RB21 E | P6 基礎訓練 → `Ｐ　　Ｔ`, 前支え P7. フラグ P8:102–104 and 戦闘プログラム P12:74–80 cast contingencies as programmable. P10:164–166r 明後日 → あさつて. |
+| TERM22 / RB22 E | バーストイングリッシュ P18:36–46 vs S14 P373 高速英語 → バーストイングリツシユ, preserve small kana difference. Ferrell's 斬りおぼえる P45:8–13, 斬 → き; his own explanation P47, 59–63. |
+| TERM23 / RB23 | P99:7–10 第一装備. P106:88–95r オペレーティング → Ｏ and P106:97–100r システム → Ｓ on either side of ・. P108:172–178 オートバランサ. P111:143–144 古兵 → ふる / つわもの. P115:2–3 七回 without expressed object. |
+| TERM24 / RB24 L | P123:5–8 一〇二九 → ヒト / マル / フタ / キユウ. 歩哨 P119, 尉官 P127, 大尉 P141. P145 棘皮 ruby きよ / くひ vs S14 P88 きよく / ひ. Combined reading stable. |
+| TERM25 / RB25 L | P154:32–37 バトルアクス; P160:57–60 中尉待遇, P168:76–78 ＭＩＴ, ガンメタリックレッド; P189:10–15 外部記憶装置. P252:2–4r 戦女神 → ヴアルキリー recalls RB10 in conversation. |
+| T05a–d | P122:5–6 この marked filled sesame before 今日; P149 repeated 二十; P167, 201, 204 isolated motions; P263:13–15 四十七 in speech vs S14 P722 ５ in writing, P267:8–8 × upright in calendar analogy. Distinctive today, exhausting ceiling, comic compression, unequal access to meaning. |
+
+**SF12–14** E P28–41 insult, pain and reported losses, no inference about sexuality. L P151 repeated death summary; P182–208 mistaken overture, narrated harassment account and teasing, no diagnosis. P225–231 reported career-ending injury, survival explicit. No exact ages. C23–25.

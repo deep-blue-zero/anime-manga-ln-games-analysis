@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN person records only"
-source_boundary: "W01 through T04"
+source_boundary: "W01 through T05"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -143,3 +143,25 @@ Current morning in Kiriya's narration. Earlier events linked through MEM04–06 
 | E41 · 1 → 2 | Private conditional model of attainable skill P724; compare E03, E06. No IT05 meeting or response. |
 
 **A14/X17 IT03** 11 → 1 兵隊さん P628:2–5, 640, 646; 1 → 11 おじいさん P637, stammer and polite endings; regional forms P633–640, 648, 653–655. **A15/X18** private address 父さん、母さん P619, no reply. **A16/X19 IT04** 1 → 3 先輩 P683:2–3 and polite request; 3 → 1 おまえさん P691. **A17/X20 IT05** 1 → 3 了解であります P702 then denial, 先輩 P706, conditional hedges P708–710. 3 → 1 ケイジ P700 again; おまえ P711 interrupted. Same voice across occasions, different footing.
+
+## [T05](readings/AYNIK_LN_T05_DEEP_READING.md) · LN MAIN · S15–16
+
+**PE05 · A · 2026-12-21.** P0005 フェレウ軍曹 now **Sergeant Ferrell** S15 P1–2. S16 P18, 42, 44, 52 Kiriya reports Brazilian origin, Japanese Brazilian ancestry and 統合防疫軍ＪＰ service. No citizenship inference. P14, 16 and S14 P246 strengthen identification with senior sergeant reported dead S14 P33 IT01. Still inferential. P0013 シャスタ・レイル P160:20–27, 176, female civilian technician, 中尉待遇 P160:57–60 status equivalence; ancestry アメリカンネイティブ in narration. Physical data, cake preference, education and design history reported P160, 168; no inferred age or passport. P0014 unnamed man in MEM23. 13 QUALIFIED_PENDING for professional judgment and revision, reopen on further agency. 14 DEFERRED_EVIDENCE, reported incident only. Sentries, cleaner and officer temporary roles. No new proven carrier besides 1.
+
+| State and knowledge · Kiriya focalizes | Evidence and limits |
+|---|---|
+| E UNPLACED S28/K29 · 1 | Preoccupation, SUSPECTS leverage P8–12, seeks instruction P14–32. Fear acknowledged; memory informs answer. C22 |
+| S29/K30 · 5 | Dismisses, sits, instructs, notices smile, doubts earlier classification, orders training P26–41, 69–75, 92–103. ROLE/RELATIONSHIP. No proof he knows why Kiriya smiles. C23 |
+| S30/K31 · 1 | Notices smile after prompting, REMEMBERS_FROM_EARLIER_ITERATION P74–82, presents hypothetical career P87–89. Selective explanation HIGH, no public account of own repetitions. C23 |
+| S31 · 1 | P112–115 SKILL from learning on foot, straight running reported; temporal scope open. C24 |
+| ITB01 L S32/K32 · 1 | Anticipates movement, curbs impulse P123–139. Growing confidence, no proof against people. C24 |
+| S33/K33 · 1 | MEM21–22 and depletion motivate acquisition P144–158. Knows personal data from records P160; repair details from unknown source. CONCEALS rank and affiliation P177, latter disclosed P214. C25 |
+| S34/K34 · 13 | Startled, puzzled, identifies fault, denies taking anything P164–194. Needs chip; suspects unwanted overture. Concern and bargaining P197–223. C25 |
+| S35/K35 · 13 | Regret by testimony MEM23, explains danger, revises classification P225–255. Takes chip, permits transfer, sees number, asks, falls silent P258–270. No proven knowledge of returns. C25–26 |
+| S36/K36 · 1 | Learns of missing device and Rita's reported words P235–240, acknowledges widening gap P256–257; offers selective explanation of mark P264–269. C24–26 |
+
+**Directions E UNPLACED.** E42 1 → 2 plans instrumental stare despite hesitation P11–12, no reciprocal contact. E43 1 → 5 respects endurance, persists through ridicule, persuades, salutes P14–103; E44 5 → 1 teases, offers history, expresses doubt about his own judgment, relents. No shared time theory. E45 1 → 3/5/platoon leader and E46–48 respective responses P156 MEM22 UNPLACED; no relationship change inferred from undated rejection.
+
+**Directions ITB01 L.** E49 1 → 13 returns glasses, withholds status, performs her voice, controls chip, absolves her, explains need, thanks, deflects P169–270. Help and exploitation coexist. E50 13 → 1 bows, warns, presses about risk, identifies unusual persistence, grants, asks personal question. Conditional willingness already P217; technical and status authority despite leverage, no secure romance. E51 13 → 2 past fabrication on request P217, present defense and denial of fear P233–243. E52 2 → 13 past request and remarks known only through her MEM23–25, dates open. E53 1 → 2 rejects coldness P242; admiration now increases perceived distance P257. E54 13 → 14 past warning and continuing regret P225–231. Kiriya's reported Rita and Ferrell relationships never supply their own present knowledge.
+
+**A18/X21 E** 5 → 1 ハナタレ野郎 P22, おまえさん P45, ヒヨッコ P90; バーストイングリッシュ P18. 1 → 5 軍曹 P23, tentative request P25, 自分 P85 then ぼく P87, salute P102–103. **A19/X22 L** 1 → 13 name only P175, きみ P181, blunt 肯定だ P212, softer thanks P260. 13 → 1 どなた P174, polite accumulation P178–186, あなた P237, 249; P191 わたし belongs to 1's impersonation. **A20/X23** クレイジーリタ P76 privately, リタ・ヴラタスキ P238, 242 publicly, 戦女神 P252 as joking reference. **X24** comics P50, cake P160 and teasing P199–208: ordinary evidence, record-based preference and perceived harassment distinguished.
