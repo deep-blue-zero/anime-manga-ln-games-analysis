@@ -3,7 +3,7 @@ title: "A Certain Scientific Railgun — Current entrypoint"
 artifact_id: RG_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-scientific-railgun
-version: "1.46"
+version: "1.47"
 generation: INITIAL_BOOTSTRAP
 status: canonical
 authority_scope: active_sequential_run_entrypoint
@@ -78,8 +78,8 @@ Pre-activation verification completed on 2026-12-21 satisfied `RG-SRC-01` throug
 | [readings/RG_V01_CH004_DEEP_READING.md](readings/RG_V01_CH004_DEEP_READING.md) | Accepted canonical deep reading of `V01_CH004` (`第四話 七月十八日①`, `RG-JP-V01` `@89`–`@114`) |
 | [readings/RG_V01_CH005_DEEP_READING.md](readings/RG_V01_CH005_DEEP_READING.md) | Accepted canonical deep reading of `V01_CH005` (`第五話 七月十八日②`, `RG-JP-V01` `@115`–`@142`) |
 | [readings/RG_V01_CH006_DEEP_READING.md](readings/RG_V01_CH006_DEEP_READING.md) | Accepted canonical deep reading of `V01_CH006` (`第六話 七月十九日①`, `RG-JP-V01` `@143`–`@164`) |
-| [readings/RG_V01_CH007_DEEP_READING.md](readings/RG_V01_CH007_DEEP_READING.md) | Accepted canonical deep reading of `V01_CH007` (`第七話 七月十九日②`, `RG-JP-V01` `@165`–`@193`) |
-| [checkpoints/RG_V01_CHECKPOINT.md](checkpoints/RG_V01_CHECKPOINT.md) | Frozen Volume 01 full-container reconciliation, cross-model calibration audit, and prospective exit freeze (`RG-JP-V01`, `197/197` spines) |
+| [readings/RG_V01_CH007_DEEP_READING.md](readings/RG_V01_CH007_DEEP_READING.md) | Accepted canonical deep reading of `V01_CH007` (`第七話 七月十九日②`, `RG-JP-V01` `@165`–`@193`; `@172`/`@193` `Level Upper` evidentiary claims qualified via append-only linked erratum [RG-C406](RG_CLAIMS_AND_FORM.md#erratum-v01_ch007-pr1019) / `RG-S306`) |
+| [checkpoints/RG_V01_CHECKPOINT.md](checkpoints/RG_V01_CHECKPOINT.md) | Frozen Volume 01 full-container reconciliation, cross-model calibration audit, and prospective exit freeze (`RG-JP-V01`, `197/197` spines; `V01`-exit `Level Upper` verdicts qualified via append-only linked erratum [RG-C406](RG_CLAIMS_AND_FORM.md#erratum-v01_ch007-pr1019) / `RG-S306`) |
 | [readings/RG_V02_CH008_DEEP_READING.md](readings/RG_V02_CH008_DEEP_READING.md) | Accepted canonical deep reading of `V02_CH008` (`第8話：七月二十日`, `RG-JP-V02` `@5`–`@42`) |
 | [readings/RG_V02_CH009_DEEP_READING.md](readings/RG_V02_CH009_DEEP_READING.md) | Accepted canonical deep reading of `V02_CH009` (`第9話：七月二十一日①`, `RG-JP-V02` `@43`–`@66`) |
 | [readings/RG_V02_CH010_DEEP_READING.md](readings/RG_V02_CH010_DEEP_READING.md) | Accepted canonical deep reading of `V02_CH010` (`第10話：七月二十一日②`, `RG-JP-V02` `@67`–`@104`) |
