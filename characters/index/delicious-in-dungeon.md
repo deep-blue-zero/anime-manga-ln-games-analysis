@@ -63,6 +63,7 @@ Reviewed analysis subjects in the `delicious-in-dungeon` namespace of the [Chara
 - Analytical coverage:
   - `mainline-v01-v14`: MANGA VOLUME 1–14 (inclusive); continuity `delicious-in-dungeon-japanese-manga`
 - Reviewed current evidence:
+  - [`reviewed-claim-ledger` — Laios Touden claim histories in the V01-V14 claim and forecast ledger](../../series/delicious-in-dungeon/DUNGEON_MESHI_CLAIM_AND_FORECAST_LEDGER.md)
   - [`reviewed-person-qualification` — Laios Touden row in the V01-V14 person-level qualification](../../series/delicious-in-dungeon/DUNGEON_MESHI_STATE_AND_EVIDENCE_LEDGER.md#person-level-qualification)
   - [`reviewed-v01` — Laios Touden analysis in V01 frozen deep reading](../../series/delicious-in-dungeon/readings/DUNGEON_MESHI_V01_DEEP_READING.md)
   - [`reviewed-v02` — Laios Touden analysis in V02 frozen deep reading](../../series/delicious-in-dungeon/readings/DUNGEON_MESHI_V02_DEEP_READING.md)
@@ -99,6 +100,7 @@ Reviewed analysis subjects in the `delicious-in-dungeon` namespace of the [Chara
 - Analytical coverage:
   - `mainline-v01-v14`: MANGA VOLUME 1–14 (inclusive); continuity `delicious-in-dungeon-japanese-manga`
 - Reviewed current evidence:
+  - [`reviewed-claim-ledger` — Marcille claim histories in the V01-V14 claim and forecast ledger](../../series/delicious-in-dungeon/DUNGEON_MESHI_CLAIM_AND_FORECAST_LEDGER.md)
   - [`reviewed-person-qualification` — Marcille row in the V01-V14 person-level qualification](../../series/delicious-in-dungeon/DUNGEON_MESHI_STATE_AND_EVIDENCE_LEDGER.md#person-level-qualification)
   - [`reviewed-v01` — Marcille analysis in V01 frozen deep reading](../../series/delicious-in-dungeon/readings/DUNGEON_MESHI_V01_DEEP_READING.md)
   - [`reviewed-v02` — Marcille analysis in V02 frozen deep reading](../../series/delicious-in-dungeon/readings/DUNGEON_MESHI_V02_DEEP_READING.md)
@@ -136,6 +138,7 @@ Reviewed analysis subjects in the `delicious-in-dungeon` namespace of the [Chara
 - Analytical coverage:
   - `mainline-v01-v14`: MANGA VOLUME 1–14 (inclusive); continuity `delicious-in-dungeon-japanese-manga`
 - Reviewed current evidence:
+  - [`reviewed-claim-ledger` — Senshi claim histories in the V01-V14 claim and forecast ledger](../../series/delicious-in-dungeon/DUNGEON_MESHI_CLAIM_AND_FORECAST_LEDGER.md)
   - [`reviewed-person-qualification` — Senshi row in the V01-V14 person-level qualification](../../series/delicious-in-dungeon/DUNGEON_MESHI_STATE_AND_EVIDENCE_LEDGER.md#person-level-qualification)
   - [`reviewed-v01` — Senshi analysis in V01 frozen deep reading](../../series/delicious-in-dungeon/readings/DUNGEON_MESHI_V01_DEEP_READING.md)
   - [`reviewed-v02` — Senshi analysis in V02 frozen deep reading](../../series/delicious-in-dungeon/readings/DUNGEON_MESHI_V02_DEEP_READING.md)
