@@ -189,7 +189,7 @@ async function check(profile) {
   });
   await mouse('mouseMoved', spot);
   const tip = await run(() => { const box = document.getElementById('tooltip'); return { shown: getComputedStyle(box).display, text: box.textContent }; });
-  assert.equal(tip.shown, 'block'); assert.match(tip.text, /P\d+ A\d+ C\d+ T\d+ R\d+ I\d+ H\d+/);
+  assert.equal(tip.shown, 'block'); assert.match(tip.text, /P\d+(\.5)? A\d+(\.5)? C\d+(\.5)? T\d+(\.5)? R\d+(\.5)? I\d+(\.5)? H\d+(\.5)?/);
   await mouse('mousePressed', spot, { button: 'left', clickCount: 1 }); await mouse('mouseReleased', spot, { button: 'left', clickCount: 1 });
   assert.ok(tip.text.startsWith((await text('#primaryName')).split(' · ')[0].trim()), 'A click selects the point under the pointer');
 

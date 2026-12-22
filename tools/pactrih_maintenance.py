@@ -27,6 +27,7 @@ from pathlib import Path
 from typing import Any, Iterable, Mapping, MutableMapping, Sequence
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import pactrih_scale as scale  # noqa: E402
 import pactrih_successors as successors  # noqa: E402
 from character_index_core import (  # noqa: E402
     FULL_COMMIT_RE,
@@ -67,6 +68,8 @@ EXERCISES_PATH = MAINTENANCE + "calibration/exercises.jsonl"
 CSV_PATH = STUDY_ROOT + "data/pactrih_scores.csv"
 OVERLAY_PATH = STUDY_ROOT + successors.OVERLAY_PATH
 PROTOCOL_PATH = STUDY_ROOT + "methodology/ELIGIBILITY_AND_ASSESSMENT_PROTOCOL.md"
+# Records made under these methods used whole scores. Every later method allows halves.
+INTEGER_METHODS = frozenset({"PACTRIH-ASSESSMENT-1.0", "PACTRIH-ASSESSMENT-1.1"})
 METHOD_RE = re.compile(r"^Method version: `([A-Za-z0-9][A-Za-z0-9.-]*)`", re.MULTILINE)
 RELEASE_MANIFEST_PATH = STUDY_ROOT + "audits/release_manifest.json"
 POLICY_PATH = "governance/repository-controls/pactrih-assessment-policy.json"
@@ -114,10 +117,27 @@ RELEASE_FILES = frozenset(STUDY_ROOT + part for part in (
 SUBJECT_RE = re.compile(r"[a-z0-9][a-z0-9-]*:[a-z0-9][a-z0-9-]*@[a-z0-9][a-z0-9-]*")
 PROFILE_RE = re.compile(rf"({SUBJECT_RE.pattern})~[a-z0-9][a-z0-9-]*")
 # Screening is separated from scoring, so its prose may not carry a vector.
+SCORE_TEXT = r"(?:(?:10|[0-9])(?:\.[0-9]+|½)?|\.5|½)"
 SCORE_LEAK_RE = re.compile(
-    r"\b(?:10|[0-9])\s*/\s*10\b|\b[PACTRIH]\s*(?:=|:|~)\s*(?:10|[0-9])\b"
-    r"|\b(?i:scor(?:e|es|ed|ing))\b[^.\n]{0,24}\b(?:10|[0-9])\b"
+    rf"(?<!\w){SCORE_TEXT}\s*/\s*10\b|\b[PACTRIH]\s*(?:=|:|~)\s*{SCORE_TEXT}(?!\w)"
+    rf"|\b(?i:scor(?:e|es|ed|ing))\b[^.\n]{{0,24}}(?<!\w){SCORE_TEXT}(?!\w)"
 )
+
+
+def exact_numbers(data: bytes, label: str, *, lines: bool = True) -> bytes:
+    """Refuse a decimal that parsing would round, such as 5.4999999999999999999."""
+
+    def parse(token: str) -> float:
+        value = float(token)
+        check(str(value) == token, f"{label}: write the number {token} in its shortest exact form")
+        return value
+
+    for text in data.splitlines() if lines else [data]:
+        try:
+            json.loads(text, parse_float=parse)
+        except (json.JSONDecodeError, UnicodeDecodeError):
+            pass   # The strict decoder reports broken JSON.
+    return data
 
 
 def check(condition: bool, message: str) -> None:
@@ -306,7 +326,7 @@ def read_ledgers(entries: Mapping[str, bytes]) -> Ledgers:
     ledgers = Ledgers()
     for path in sorted(path for path in entries if is_ledger(path)):
         try:
-            rows = decode_jsonl_with_lines(entries[path], path)
+            rows = decode_jsonl_with_lines(exact_numbers(entries[path], path), path)
         except DomainError as exc:
             ledgers.errors.append(str(exc))
             continue
@@ -379,8 +399,8 @@ def effective_scores(scores: Mapping[str, dict[str, str]], overlay: list[dict[st
     return {row["Character"]: row for row in rows}
 
 
-def vector_of(row: Mapping[str, str]) -> dict[str, int]:
-    return {axis: int(row[axis]) for axis in AXES}
+def vector_of(row: Mapping[str, str]) -> dict[str, int | float]:
+    return {axis: scale.parse_score(row[axis]) for axis in AXES}
 
 
 def declared_method(data: bytes | None) -> str:
@@ -476,6 +496,55 @@ def screening_errors(record: Mapping[str, Any]) -> list[str]:
     return errors
 
 
+def resolution_errors(label: str, record: Mapping[str, Any],
+                      findings: Iterable[tuple[str, Mapping[str, Any]]],
+                      others: Iterable[tuple[str, Any]] = ()) -> list[str]:
+    """Check each score's spelling, its method's resolution and the case for a half point.
+
+    ``findings`` hold a score with its reasons; ``others`` are bare scores. Whether
+    the stated case is convincing is for the evaluators and the owner to judge.
+    """
+
+    findings = list(findings)
+    integer_only = record["methodology_version"] in INTEGER_METHODS
+    errors = []
+    for where, value in [*((where, item["score"]) for where, item in findings), *others]:
+        if not scale.is_score(value):
+            errors.append(f"{label}.{where}: {value!r} is not a score from {scale.DOMAIN}, written as 5 or 5.5")
+        elif scale.is_half(value) and integer_only:
+            errors.append(f"{label}.{where}: {record['methodology_version']} allows whole scores only")
+    for where, item in findings:
+        if scale.is_half(item["score"]) != ("intermediate_basis" in item):
+            errors.append(f"{label}.{where}: a half-point score needs an intermediate_basis, and a whole score has none")
+    return errors
+
+
+def disagreement_errors(label: str, record: Mapping[str, Any]) -> list[str]:
+    """Require the kind of each scoring disagreement, and refuse an unexplained midpoint."""
+
+    if record["methodology_version"] in INTEGER_METHODS:
+        return []
+    first, second = record["independent"]["principal"], record["independent"]["critic"]
+    kinds = record["reconciliation"].get("disagreements", {})
+    differing = {axis for axis in AXES if first[axis]["score"] != second[axis]["score"]}
+    errors = []
+    if set(kinds) != differing:
+        errors.append(f"{label}: disagreements must classify every axis where the independent scores differ, and no "
+                      f"other; expected {sorted(differing)}, found {sorted(kinds)}")
+    for axis in sorted(differing & set(kinds)):
+        low, high = sorted((first[axis]["score"], second[axis]["score"]))
+        adopted = record["axes"][axis]["score"]
+        if "RESOLUTION_LIMIT" in kinds[axis] and (
+                len(kinds[axis]) > 1 or high - low > 1 or not low <= adopted <= high):
+            errors.append(f"{label}.{axis}: RESOLUTION_LIMIT stands alone, covers positions at most one point apart "
+                          "and leaves the score between them")
+        if (low < adopted < high and (scale.is_half(adopted) or high - low <= 1)
+                and not {"CALIBRATION", "RESOLUTION_LIMIT"} & set(kinds[axis])):
+            errors.append(f"{label}.{axis}: a score chosen between two positions cannot settle a disagreement about "
+                          "evidence or meaning; resolve it, or name the calibration question that remains")
+    return errors
+
+
 def assessment_errors(record: Mapping[str, Any], screening: Mapping[str, Any] | None,
                       profile_contexts: set[str]) -> list[str]:
     label = record["assessment_id"]
@@ -496,6 +565,15 @@ def assessment_errors(record: Mapping[str, Any], screening: Mapping[str, Any] | 
                  if (item["repository_path"], item["artifact_sha256"]) not in screened]
         if extra:
             errors.append(f"{label}: evidence was not screened at these bytes: {sorted(extra)}")
+    independent = record["independent"]
+    errors.extend(resolution_errors(
+        label, record,
+        [*((axis, record["axes"][axis]) for axis in AXES),
+         *((f"{role}.{axis}", independent[role][axis]) for role in ("principal", "critic") for axis in AXES)],
+        [*((f"{axis}.alternative", record["axes"][axis]["alternative"]["score"]) for axis in AXES),
+         *((f"reopenings[{number}].prior.{axis}", value) for number, item in enumerate(record.get("reopenings", []), 1)
+           for axis, value in item["prior"].items())]))
+    errors.extend(disagreement_errors(label, record))
     execution = record["execution"]
     roles = {role: execution[role]["context_id"] for role in ("principal", "critic", "integrator")}
     if len(set(roles.values())) != 3:
@@ -694,6 +772,9 @@ def sequence_errors(ledgers: Ledgers, policy: Mapping[str, Any]) -> list[str]:
             contexts = [item["execution"]["context_id"] for item in record["evaluators"]]
             if len(contexts) != len(set(contexts)):
                 errors.append(f"{label}: blind evaluators must be separate contexts")
+            errors.extend(resolution_errors(label, record, (
+                (f"evaluators[{number}].{axis}", item["axes"][axis])
+                for number, item in enumerate(record["evaluators"], 1) for axis in AXES)))
         records[label] = record
     return errors
 
@@ -703,7 +784,7 @@ def admission_errors(ledgers: Ledgers, scores: Mapping[str, Mapping[str, str]]) 
 
     errors = []
     states = ledgers.states()
-    allowed: dict[str, dict[str, int] | None] = {}
+    allowed: dict[str, dict[str, int | float] | None] = {}
     for record in ledgers.of("BASELINE"):
         if record["csv_character"] not in scores and states[record["baseline_id"]] != "SUPERSEDED":
             errors.append(f"{record['baseline_id']}: canonical row {record['csv_character']!r} is missing")
@@ -739,7 +820,7 @@ def anchor_bank_errors(data: bytes | None, scores: Mapping[str, Mapping[str, str
             continue
         vector = vector_of(scores[name])
         for axis, rule in item["pattern"].items():
-            relation, bound = rule[:2], int(rule[2:])
+            relation, bound = rule[:2], scale.parse_score(rule[2:])
             if not (vector[axis] >= bound if relation == ">=" else vector[axis] <= bound):
                 errors.append(f"{ANCHOR_BANK_PATH}: {name!r} no longer shows {axis}{rule}")
         if item["blind_ready"] and not baselines.get(name, {}).get("evidence"):
@@ -1281,8 +1362,8 @@ def calibration_due(ledgers: Ledgers, bank: Mapping[str, Any], today: dt.date, i
 def drift_report(ledgers: Ledgers, scores: Mapping[str, Mapping[str, str]]) -> dict[str, Any]:
     """Summarize blind exercises. Differences are prompts to investigate, not corrections."""
 
-    per_axis: dict[str, list[int]] = {axis: [] for axis in AXES}
-    spread: dict[str, list[int]] = {axis: [] for axis in AXES}
+    per_axis: dict[str, list[int | float]] = {axis: [] for axis in AXES}
+    spread: dict[str, list[int | float]] = {axis: [] for axis in AXES}
     rows = []
     for record in ledgers.of("CALIBRATION"):
         if record["csv_character"] not in scores:
@@ -1310,6 +1391,7 @@ def drift_report(ledgers: Ledgers, scores: Mapping[str, Mapping[str, str]]) -> d
         summary[axis] = {
             "comparisons": count, "mean_signed_deviation": round(sum(values) / count, 3),
             "exact_agreement": round(sum(value == 0 for value in values) / count, 3),
+            "within_half_point": round(sum(abs(value) <= 0.5 for value in values) / count, 3),
             "adjacent_agreement": round(sum(abs(value) <= 1 for value in values) / count, 3),
             "largest_absolute_deviation": max(abs(value) for value in values),
             "mean_evaluator_spread": round(sum(spread[axis]) / len(spread[axis]), 3) if spread[axis] else None,
@@ -1346,7 +1428,7 @@ def coverage_report(scores: Mapping[str, Mapping[str, str]]) -> dict[str, Any]:
     candidate may be sought, admitted or scored to fill one.
     """
 
-    def band(value: int) -> str:
+    def band(value: int | float) -> str:
         return "L" if value <= 3 else "M" if value <= 6 else "H"
 
     vectors = [vector_of(row) for row in scores.values() if row["Unit"] == "Character"]
@@ -1356,7 +1438,7 @@ def coverage_report(scores: Mapping[str, Mapping[str, str]]) -> dict[str, Any]:
             count = Counter(band(vector[one]) + band(vector[two]) for vector in vectors)
             sparse[one + two] = [a + b for a in "LMH" for b in "LMH" if count[a + b] <= 1]
     return {"schema": "pactrih/coverage-report/v1", "individual_characters": len(vectors),
-            "bands": "L 0-3, M 4-6, H 7-10",
+            "bands": "L 0 to 3, M above 3 to 6, H above 6",
             "axes": {axis: dict(sorted(Counter(band(vector[axis]) for vector in vectors).items())) for axis in AXES},
             "regions_with_at_most_one_row": sparse}
 
@@ -1370,7 +1452,8 @@ def blind_packet(record: Mapping[str, Any]) -> dict[str, Any]:
     packet["evidence"] = [{key: item.get(key) for key in ("evidence_id", "repository_path", "anchor", "role")}
                           for item in record["evidence"]]
     packet["withheld"] = ["established or proposed scores", "type description", "other evaluators' findings",
-                          STUDY_ROOT + "data/", STUDY_ROOT + "audits/", STUDY_ROOT + "interactive/", MAINTENANCE]
+                          STUDY_ROOT + "data/", STUDY_ROOT + "audits/", STUDY_ROOT + "interactive/", MAINTENANCE,
+                          STUDY_ROOT + "CHANGELOG.md", STUDY_ROOT + "methodology/HALF_POINT_CALIBRATION_EXPERIMENT.md"]
     packet["packet_sha256"] = hashlib.sha256(
         json.dumps(packet, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
     return packet
@@ -1513,7 +1596,8 @@ def main(argv: Sequence[str] | None = None) -> int:
               f"no screening or evidence-bound baseline named {args.record}")
         output = blind_packet(record)
     elif args.command == "append":
-        print(append_record(root, decode_json(args.file.read_bytes(), str(args.file)), resolve(root, args.main)))
+        print(append_record(root, decode_json(exact_numbers(args.file.read_bytes(), str(args.file), lines=False),
+                                               str(args.file)), resolve(root, args.main)))
         return 0
     elif args.command in {"coverage", "drift"}:
         ledgers = read_ledgers(worktree_bytes(root))

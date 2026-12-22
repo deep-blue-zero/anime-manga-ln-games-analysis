@@ -68,7 +68,7 @@ The evaluator may choose a lower item for a stated analytical reason, such as a 
 4. Score twice, in separate contexts, the second blind to the first.
 5. Reconcile against evidence, never by averaging, and keep both originals.
 
-Validation enforces the order, the separate context IDs, all seven axes, integers from 0 to 10, evidence that was screened at the same bytes, and a written resolution wherever scores differ. It cannot judge whether a finding is right.
+Validation enforces the order, the separate context IDs, all seven axes, scores from 0 to 10 in steps of 0.5, a stated basis for every half point proposed or adopted, evidence that was screened at the same bytes, and a kind and written resolution wherever the independent scores differ. Records made under methods 1.0 and 1.1 allow whole scores only. Validation cannot judge whether a finding is right, or whether a half point is a disguised compromise.
 
 ## Changing the method
 

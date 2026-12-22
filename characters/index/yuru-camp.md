@@ -245,6 +245,7 @@ Reviewed analysis subjects in the `yuru-camp` namespace of the [Character Analys
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `camping-competence-ledger`: MANGA VOLUME: Camping competence ledger records table over the Japanese main manga V01–V19 source boundary. The subject's rows are distributed locatable entries, concentrated in V05, V08 and V16–V19, not a continuous reading.; continuity `yuru-camp-manga`
   - `character-state-ledger`: MANGA VOLUME: Character state ledger over the Japanese main manga V01–V19 source boundary. The subject's records are distributed across volumes rather than continuous; each record states its own support boundary.; continuity `yuru-camp-manga`
   - `food-ledger-table-d`: MANGA VOLUME: Food ledger Table D over the Japanese main manga V01–V15 source boundary. The subject's food acts are distributed locatable rows, not a continuous reading; pages not opened are not evidence of absence.; continuity `yuru-camp-manga`
   - `japanese-voice-ledger`: MANGA VOLUME: Japanese voice ledger over the Japanese main manga V01–V19 source boundary. The subject's excerpts are bounded samples distributed across volumes, each with its own raw-image or EPUB-spine locator.; continuity `yuru-camp-manga`
@@ -255,6 +256,7 @@ Reviewed analysis subjects in the `yuru-camp` namespace of the [Character Analys
   - `purchasing-ledger-vehicle-range`: MANGA VOLUME: Purchasing ledger Table D over the Japanese main manga V01–V15 source boundary. The subject's vehicle and range rows are distributed locatable entries (V01–V11), not a continuous reading.; continuity `yuru-camp-manga`
   - `relationship-state-ledger`: MANGA VOLUME: Relationship state ledger over the Japanese main manga V01–V19 source boundary. The subject's directed-tie records are distributed across volumes rather than continuous; each record states its own support boundary.; continuity `yuru-camp-manga`
 - Reviewed current evidence:
+  - [`camping-competence-ledger` — Camping competence ledger, Rin's competence, resource and travel-judgement rows (V01–V19)](../../series/yuru-camp/04%20Longitudinal%20Ledgers/YURUCAMP_CAMPING_COMPETENCE_AND_MATERIAL_CULTURE_LEDGER.md#domain-limited-competence-and-resource-records) — **active provisional authority**
   - [`character-state-ledger` — Character state ledger, YC-RIN records and portrait decision record (V01–V19)](../../series/yuru-camp/04%20Longitudinal%20Ledgers/YURUCAMP_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`claim-revision-ledger-cr132` — Claim-revision ledger CR132, V01 apologies (V01 Ch.3–4)](../../series/yuru-camp/04%20Longitudinal%20Ledgers/YURUCAMP_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md#cr132-v01-apologies) — **active provisional authority**
   - [`food-ledger-table-d` — Food ledger Table D, Rin's routine and characteristic food (V01–V15)](../../series/yuru-camp/04%20Longitudinal%20Ledgers/YURUCAMP_FOOD_RECIPROCITY_AND_HOSPITALITY_LEDGER_V01-V15.md#table-d--recipes-family-food-and-routine-dishes) — **active provisional authority**
@@ -311,8 +313,10 @@ Reviewed analysis subjects in the `yuru-camp` namespace of the [Character Analys
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `camping-competence-ledger`: MANGA VOLUME: Camping competence ledger records table over the Japanese main manga V01–V19 source boundary. The subject's rows are distributed locatable entries in V05, V10–V11 and V18–V19, not a continuous reading; other volumes are not absence findings.; continuity `yuru-camp-manga`
   - `manga-v05-v19-bounded`: MANGA VOLUME: Bounded portrait within the V01–V19 boundary: introduced V05/0127; material concentrated in V05, V10–V11, V16 and V18–V19, mostly trips with Rin or Nadeshiko. Other volumes are not absence findings.; continuity `yuru-camp-manga`
 - Reviewed current evidence:
+  - [`camping-competence-ledger` — Camping competence ledger, Ayano's gear, booking and shared-travel rows (V05–V19)](../../series/yuru-camp/04%20Longitudinal%20Ledgers/YURUCAMP_CAMPING_COMPETENCE_AND_MATERIAL_CULTURE_LEDGER.md#domain-limited-competence-and-resource-records) — **active provisional authority**
   - [`reviewed-individual-monograph` — Accepted individual monograph, Toki Ayano (V01–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-AYANO_V01_V19_CHARACTER_MONOGRAPH.md) — **active provisional authority**
 
 <a id="ogaki-chiaki"></a>

@@ -11,6 +11,8 @@ import json
 from collections import defaultdict
 from typing import Iterable
 
+import pactrih_scale as scale
+
 OVERLAY_PATH = "data/inherited_successors.json"
 SCHEMA = "pactrih/inherited-successors/v1"
 AXES = "PACTRIH"
@@ -36,8 +38,8 @@ def _validate_entry(entry: dict) -> None:
             raise ValueError(f"Expected one nonempty line for successor {field}")
     scores = entry["scores"]
     if (not isinstance(scores, dict) or scores.keys() != set(AXES)
-            or any(type(score) is not int or not 0 <= score <= 10 for score in scores.values())):
-        raise ValueError(f"{entry['assessment_id']}: expected seven integer scores in 0..10")
+            or not all(scale.is_score(score) for score in scores.values())):
+        raise ValueError(f"{entry['assessment_id']}: expected seven scores from {scale.DOMAIN}")
 
 
 def encode(entries: list[dict]) -> bytes:
@@ -153,13 +155,13 @@ def effective_rows(rows: list[dict[str, str]], entries: list[dict], records: Ite
             raise ValueError(f"{name}: incorrect inherited successor identity or predecessor")
         scores = entry["scores"]
         axes = assessment["axes"]
-        if axes.keys() != set(AXES) or any(type(axes[a].get("score")) is not int or axes[a]["score"] != scores[a]
+        if axes.keys() != set(AXES) or any(not scale.is_score(axes[a].get("score")) or axes[a]["score"] != scores[a]
                                           for a in AXES):
             raise ValueError(f"{name}: successor scores differ from the REVIEWED assessment")
         index = positions[name]
         result[index] = {**rows[index], **{axis: str(scores[axis]) for axis in AXES}, "Type": entry["description"],
-                         "Humane Regard": str((scores["P"] + scores["A"]) / 2),
-                         "Moral Structure": str((scores["C"] + scores["T"]) / 2)}
+                         "Humane Regard": scale.mean_text(scores["P"], scores["A"]),
+                         "Moral Structure": scale.mean_text(scores["C"], scores["T"])}
         indices[baseline_id] = offset
     for key, chain in chains.items():
         if len(chain) != indices[key] + 1:
