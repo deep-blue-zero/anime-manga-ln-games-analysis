@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 2
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, public-narrative, institution, relationship, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Document 01; motion audits where local mechanics depend on sequence or continuity
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, public-narrative, institution, relationship, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Document 01; motion audits where local mechanics depend on sequence or continuity, with selected Mandarin WEB returns in LL2–9 and QR1–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-M01
@@ -140,6 +140,7 @@ supporting_specialists:
 - 16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md
 supporting_evidence_artifacts:
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
+- TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E23_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E24_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E24_VISUAL_MICROSEQUENCE_LEDGER.md
@@ -147,7 +148,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-08-17
+last_updated: 2026-12-21
+revision: AV-2026-12-21E
 ---
 
 # Trust, Fear, Power, and Social Ontology
@@ -157,6 +159,8 @@ last_updated: 2026-08-17
 This is the second Phase-4 system and thematic synthesis in the *To Be Hero X* V2 corpus. Its task is to explain what kind of world the season constructs when social belief, fear, image, identity, institutions, and material power can become causally entangled.
 
 The document does not replace the canonical mechanics ledger. Exact bearer rules, episode-local evidence, and protected unknowns remain governed by `TRUST_FEAR_AND_POWER_MECHANICS_LEDGER.md`, motion audits, and Part I of `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md`. This synthesis instead asks what the demonstrated mechanics mean when treated as a world-model.
+
+**Revision AV-2026-12-21C.** For Lin's mixed appearance, the sequence of bodily changes and the qualification on Firm Man's posture use [LL1–11](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) with P2-TF-01–05 and 08. W counts seconds from WEB start.
 
 The central source terms are Mandarin `信赖 / 信赖值` and `恐惧 / 恐惧值`. They are retained as **Trust / Trust Value** and **Fear / Fear Value**. The suffix `值` indicates institutional quantification; it does not prove that the underlying relation is exhausted by a single number. The Japanese witness may use particle-oriented terminology in some scenes, but it cannot silently rewrite the Mandarin-primary ontology.
 
@@ -202,7 +206,7 @@ The series nevertheless resists the strongest possible social-constructivist cla
 - persons whose interiority exceeds public access;
 - inherited techniques and trained skill;
 - equipment and engineering;
-- extraterrestrial matter that can suppress local rules;
+- the possibility of shielding a wearer with extraterrestrial matter,
 - bearer-specific abilities;
 - X's unresolved higher-order authority.
 
@@ -249,7 +253,7 @@ The suffix `值` invites numerical thinking because the institutions of the sett
 
 But the source repeatedly shows cases in which the number is informative and incomplete.
 
-Yang's zero Trust is operationally relevant at the MG audition. It is also the result of a recognition economy that denies low-status people access to the visibility required to build Trust. Queen can possess greater Trust while Bowa displays greater or comparable combat effectiveness in a local contest. A-Hu's cyan `01` appears at an awakening threshold but does not prove one believer equals one point. Rank combines public standing, market value, office, and constitutional position rather than reporting raw combat power.
+Yang's zero Trust is operationally relevant at the MG audition. It is also the result of a recognition economy that denies low-status people access to the visibility required to build Trust. Queen finds Bowa formidably strong in spite of what she believes has happened to Trust (§26). A-Hu's cyan `01` appears at an awakening threshold but does not prove one believer equals one point. Rank combines public standing, market value, office, and constitutional position rather than reporting raw combat power.
 
 Quantification therefore performs two functions:
 
@@ -353,7 +357,7 @@ The ontology is therefore realist without being legitimist: socially produced ef
 
 Hero bodies in *To Be Hero X* are not neutral containers for powers. They are contested interfaces.
 
-Lin's body can move toward the Nice image while retaining Lin's memory and later return to his ordinary morphology while carrying heroic capability. Firm Man's posture becomes organized around the expectation that he never falls. Ghostblade's public silence hardens an absence into identity. Smile's grin functions as public sign, power condition, family wound, and later Fear-corruption surface. A-Hu's body changes with heroization while the person precedes the change.
+Lin's body can move toward the Nice image while retaining Lin's memory and later resemble his civilian self while retaining a white streak and fighting effectively (E04 W1136.750). Firm Man's posture becomes organized around the expectation that he never falls. Ghostblade's public silence hardens an absence into identity. Smile's grin functions as public sign, power condition, family wound, and later Fear-corruption surface. A-Hu's body changes with heroization while the person precedes the change.
 
 The body is therefore neither wholly private nor wholly owned by the public. It records:
 
@@ -425,7 +429,7 @@ If Trust merely increased an energy quantity, heroes with more Trust would do th
 
 Expectation can shape **what an ability means and how it behaves**.
 
-Xiao's mobility becomes coupled to the public romance structure. Firm Man's strength is inseparable from not falling. E-Soul's technique is organized by inherited signature expectation. Ghostblade's public silence changes the social and functional conditions around him. Smile's expression is not decorative while power remains independent; maintaining the smile is part of the full-power condition.
+Xiao's mobility becomes coupled to the public romance structure. For Firm Man, remaining upright can become an obligation even at rest. Going down on one knee with arms still raised complicates any binary rule (E03 W1075.250, LL7). E-Soul's technique is organized by inherited signature expectation. Ghostblade's public silence changes the social and functional conditions around him. Smile's expression is not decorative while power remains independent; maintaining the smile is part of the full-power condition.
 
 These cases imply that hero abilities are partly **semantic**. The public does not only supply fuel. It supplies a model of what the hero is expected to do, look like, endure, or never become.
 
@@ -439,7 +443,7 @@ A public image can therefore become a local law governing the bearer without bec
 
 ## 13. Self-belief is inhabitation, not a second meter
 
-Several characters speak as though belief in oneself matters. Queen says Trust comes from others but more from oneself. A-Sheng suggests that external Trust is useless if one cannot believe in oneself. Lin acts after public confidence collapses. A-Hu's awakening includes recognition that he has believed Xinya's words from the beginning.
+Several characters speak as though belief in oneself matters. Queen says Trust comes from others but more from oneself. A-Sheng suggests that external Trust is useless if one cannot believe in oneself. Lin acts through a loss of public confidence, with no clear minimum reading. A-Hu's awakening includes recognition that he has believed Xinya's words from the beginning.
 
 These scenes do not establish a second internal Trust Value.
 
@@ -624,7 +628,7 @@ Rank can reflect:
 
 It therefore has real causal significance without being a transparent metaphysical measurement.
 
-Queen and Bowa show that lower Trust can coexist with formidable observed combat power. Luo Li's technical equipment complicates any assumption that raw social belief supplies every capability. A-Hu's rapid rise reflects a new public story, not a complete adjudication of his legal personhood, labor rights, or long-term strength. X can possess the apex office while remaining administratively opaque.
+Queen's surprise at Bowa makes it unsafe to predict combat performance from a reported decline in Trust. Luo Li's technical equipment complicates any assumption that raw social belief supplies every capability. A-Hu's rapid rise reflects a new public story, not a complete adjudication of his legal personhood, labor rights, or long-term strength. X can possess the apex office while remaining administratively opaque.
 
 Rank is better understood as an **institutional interface**. It translates social power into housing, prestige, employment, attention, risk, succession, and disciplinary visibility. It also supplies institutions with a way to compare bearers whose powers do not share one obvious scale.
 
@@ -642,7 +646,7 @@ This is clearest in the repeated use of `人设`: constructed persona or charact
 
 - Original Nice's perfect `人设` is engineered through Fear.
 - Lucky Cyan's public presentation is professionally managed.
-- Luo Li deliberately creates a new hero `人设` to change the order in which competence is read.
+- Luo Li states the aim of a new hero `人设` and works with Nuonuo to change the order in which competence is read.
 - Xinya fabricates A-Hu's heroic future before it is physically available.
 
 Construction does not determine legitimacy. An imposed persona can become a prison. A self-authored persona can become a tool of resistance. A chosen persona can later be captured by the market. A false public story can create a real body.
@@ -661,7 +665,7 @@ The public expects Nice to remain available. Juān jiě and the hero organizatio
 
 The transformation is mechanically real. It does not make Lin identical to Original Nice.
 
-Lin retains memory, history, complicity, desire, and the capacity to refuse. Xiao Yueqing's private recognition—Lin is not Nice—preserves personal discontinuity against the office's demand for sameness. E04 then demonstrates that public recognition can be reattributed: Lin names himself, acts, and later regains heroic capability without being forced into the same Nice morphology.
+Lin retains memory, history, complicity, desire and the capacity to refuse. Xiao can distinguish him from the man he replaced. The eventual public correction takes a different course. Viewers question who cried at the wedding. The declaration of what he will risk, the attack on God Eye and the warning about a target’s openings all precede the named cheer. The cut to a closing fist and renewed force makes an argument for help. Lin was already acting. The report of Trust back at the old level comes much later (E04 W905–937, W1016–1117, W1266–1277, LL8).
 
 The case establishes several ontological rules at once:
 
@@ -724,9 +728,9 @@ E10 then shows Fear building around a causally overconnected rumor. The public t
 
 Queen's arc makes the limits of scalar thinking explicit.
 
-Queen possesses major public standing, political image, and rule authority. Bowa's lower Trust does not make her simply weaker in observed combat. Her body, training, grievance, and tactical exploitation of Queen's bounded rule matter.
+Listen for the unit of comparison ([E12 W984–989, QR9](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md), Japanese 201–202). The first clause names Trust Value and leaves its possessor implicit. In the second `她` tells us whose strength is in question. Queen very likely means Bowa in both. The comparison is with **before**. No value for Queen’s own Trust appears here. And the increase in strength is framed as a question. Queen knows how hard the fight is getting. We have neither two meters in the same shot nor a controlled test of what the opponent could do on another day.
 
-The rule field also demonstrates that socially sustained power can operate juridically. Queen does not merely emit more force. She imposes a bounded condition upon space and conduct. Bowa can identify and exploit gaps. Queen can later redirect the rule toward herself.
+The power that seems most like a law is unusually good at exposing the problem. After `停下`, a blade can come back. After `锁定`, Bowa is still moving. After `流星`, she can take both wrists. It would be easy to build three different accounts of why these things happen. Instead start from what Queen learns. She concedes a point and names the possibility of strengthening herself. The finishing attack makes that reading persuasive without showing an exact rule or cost (QR9–10). The wounds also have an ample immediate explanation in blows.
 
 Several conclusions follow:
 
@@ -734,7 +738,7 @@ Several conclusions follow:
 - quantity does not determine every matchup;
 - local constraints and loopholes remain possible;
 - political metaphor and mechanic can be isomorphic without becoming identical;
-- revisability is visible at the level of power use.
+- self-application has a better case here than any formula converting Fear, blood or conviction to strength.
 
 Queen's statement that Trust comes from others but more from oneself remains philosophical evidence about authorship and self-relation. It is not a demonstrated formula in which internal Trust numerically exceeds public Trust.
 
@@ -746,18 +750,14 @@ X's defeat of Queen adds another limit: the ranking system and public hierarchy 
 
 Luo Li's heroism prevents the ontology from collapsing into social belief alone.
 
-Her efficacy depends upon engineering, training, suit design, collaborators, Glimmer Lab, alien materials, technical labor, and institutional access. Trust and public image affect whether observers recognize her capacity, but recognition does not directly generate every mechanical function of the armor.
+A small experiment in how we explain failure. Four spectators have had the opportunity to see the exercise. A question about whether a girl this cute could do it, a display descending from probably 14 to 9, then a struggle and the loss of her grip (E13 W60–70, [RL1](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)). How would one tell fatigue from the material cost of that change in opinion? The edit takes us by way of the display from the talk to a detail of her arm. Her own later explanation endorses the connection. There is ample reason to infer local constraint. We have no way to assign increments of effort to changes in the number.
 
-Her suit changes the sequence of evidence:
+The suit lets other people see what she can do before they see her face. Even that modest description runs into two difficulties.
 
-`competence`
-→ `action`
-→ `person`
-→ `appearance`,
+- At the gym it may be possible to see ability **first** and still discount it. Luo Li has to struggle for the right to have a demonstration remembered. The sight of her face can still change the result.
+- At the rescue in the alley the prospective beneficiary is herself an engineer. She sees a damaged part and a girl. She says the very thing Luo Li has come to dread and helps build the equipment that will make another demonstration possible (E13 W638–753 and W1022–1052, RL5, RL7).
 
-rather than allowing appearance to preempt the evaluation of competence.
-
-This is a social intervention performed through technology. The faceplate, armor, devices, and materials do not escape representation. They reorganize how representation reaches the public.
+That work has distinct contributors. Luo Li chooses the aim before she meets Nuonuo. She thanks her new friend for the design. Nuonuo can arrange for a bat to arrive at just the right time. Luo Li can catch and use it. It would take quite a theory of Trust to dispense with either skill (RL3, RL7, RL21–23).
 
 The cold-open system that detects intense hostility beneath Original Nice's polished surface is equally important. Technology does not abolish subjectivity; it can make a hidden affective state legible. The device becomes ethically valuable when it supplements rather than claims sovereign replacement of human judgment.
 
@@ -879,11 +879,9 @@ Fear technology also makes responsibility distributed. A visible bearer may perf
 
 DJ Shindig demonstrates that performance can mediate both Trust and Fear.
 
-His spectacle uses rhythm, imperative language, stage address, synchronized bodies, and crowd formation. Under the Trust-linked register, performance can expand outward affect and support self-buffing. Under the later Fear register, the spectacle persists while its emotional substrate changes.
+Hear how easily a promise of relief turns into an instruction to smash something. The earlier concert gives us hands raised like his and a comment about a heart beating faster. At Glimmer the men have grievances of their own. There is reason to connect their actions with his command and reason to resist treating them as interchangeable. Most tellingly, a supervisor laughs as he clings, begs and still resists a demand. Speech can convey refusal through a body performing assent (E14 W241–388, W578–632, [RL12–15](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)).
 
-The Glimmer Lab attack makes coercion visible as forced collectivity. Staff become an audience not because they freely converge around a performance, but because the performance organizes their affect and movement.
-
-Luo Li resists by changing the medium of efficacy. She does not defeat rhythm through a more compelling performance. She uses devices, trajectories, timing, engineering, and anomalous material conditions.
+Luo Li supplies a second test. There's more than one way of moving her hand. The attempt to get her to follow along leaves her room to make an insulting reply. When Shindig acts upon himself instead, the blows can still send her flying (W896–990, RL20–21). That distinction is better evidence for a limit than anything we could deduce from who won. Nuonuo helps turn the fight. Her verdict on the field test coincides with an alarm (RL22–24).
 
 Shindig therefore reveals two important boundaries:
 
@@ -1032,25 +1030,25 @@ The ontology is therefore plural rather than reductionist. Social belief matters
 **SP02-11 - Heroic efficacy is socio-technical: equipment, engineering, media, performance, trained bodies, research, and institutional access mediate socially generated power rather than standing outside it.**
 
 ---
-## 40. Extraterrestrial material proves the system is local, not false
+## 40. What can the glove keep out?
 
-Alien material can suppress or ignore ordinary Trust/Fear effects. This is one of the most important negative findings in the season.
+At E14 W1126–1132 black drops reach Shindig and develop branches against him. W1248–1259 gives us time to compare a single bead above a glove. No comparable branching. The girl wants to know what it is. Her father wants to know how she held it. The gap between those two questions is the interval in which a discovery can be made ([RL24–26](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)).
 
-The correct conclusion is not that Trust/Fear was an illusion. The social forces have already produced bodies, abilities, constraints, institutions, research programs, and catastrophe. The exception establishes that their laws are **not cosmologically total**.
+The scientist claims complete suppression of Fear by a material he connects to an alien wreck. His account expands audibly in stages. By W1306 he has reached all local energy laws, even Trust. The consequence for powers conferred by Trust Value comes as a question from the official across the table. The answer we actually get is a prospect for medicine and a request to go to the site.
 
-A local physical or biological substrate may be required for ordinary Trust/Fear responsiveness. Extraterrestrial matter can interrupt that substrate under some conditions. The exact mechanism, range, permanence, and relation to different alien phenomena remain open.
+Put the failure to move Luo Li by command alongside the difference in what happens to the drops. An exception with a material basis is a strong explanation. Other possibilities include a limitation of Shindig's particular ability, other properties of the equipment or simply the conditions of exposure. There is no control on the same wearer, no view of pickup and no reason to extend a finding about one material to an entire class of beings. Retain the larger proposition as a challenge to any complete theory of power.
 
-This introduces ontological pluralism into the setting:
+Consider how many different kinds of things that theory would have to account for.
 
 - socially responsive terrestrial bodies and materials;
 - technical systems that amplify or measure the response;
-- extraterrestrial materials capable of suppression;
+- material from a wreck credited with suppression,
 - Big Johnny's unresolved biology;
 - X's higher-order representational/world-state authority.
 
 The exceptions discipline theory. They prevent the analyst from forcing every capability into one social-belief equation.
 
-**SP02-12 - Extraterrestrial suppression establishes that Trust/Fear is a real but locally conditioned causal regime rather than a cosmologically exhaustive law.**
+**SP02-12 · Strong evidence for a local exception. A material explanation fits. The extension to all local laws and to the whole reach of Trust remains a claim in the world.**
 
 ---
 
@@ -1157,7 +1155,7 @@ The season's world-model can be summarized without reducing it to one substance.
 | Public expectation | fans, crowds, movements, segmented publics | collective interpretation can affect power and constraint | public belief is true, unified, or democratic |
 | Institutional quantification | Trust Value, rank, tournament, research values | causal relations can be measured and governed | metrics exhaust the relation or moral worth |
 | Socio-technical mediation | suits, amplifiers, stages, platforms, recordings | power is co-produced by labor and infrastructure | technology is independent of social meaning |
-| Material exception | alien suppressor material, unresolved biology | local Trust/Fear laws have physical limits | one complete alien ontology |
+| Material exception | glove, bead, Luo Tong's account of the wreck | strong local evidence consistent with suppression | limits of Trust in general, a complete account of alien biology |
 | Higher-order world-state authority | X | representation and substrate can themselves be manipulated | unlimited omnipotence or universal time travel |
 | Apotheotic totalization | Zero | social power can become sovereign person-world | known threshold or inevitable outcome |
 
@@ -1209,7 +1207,7 @@ Fear appears as affect, narrative, measurable research value, contamination, eng
 
 **Disposition:** REJECT.
 
-Queen/Bowa, Luo Li's equipment, bearer-specific rules, and X all defeat monotonic scaling.
+Luo Li’s equipment, bearer-specific rules and X give us reasons to reject a simple ranking of power by Trust. Queen’s question about Bowa is a useful warning against that assumption. It supplies no measured exception (§26).
 
 ### “Self-belief is an internal Trust stat”
 
@@ -1241,7 +1239,7 @@ Mechanical reality does not settle truth, consent, or answerability.
 
 **Disposition:** REJECT.
 
-It establishes a local causal regime with material exceptions.
+An apparent material exception gives us a good reason to ask about conditions of exposure.
 
 ### “X explains every representational shift”
 
@@ -1303,7 +1301,7 @@ Trust can make an image bodily real. Fear can become a material and technologica
 
 But the series preserves a remainder that social recognition cannot exhaust.
 
-The person precedes or exceeds the current public category. Bodies retain history. Relationships preserve provenance. Equipment and material conditions matter. Alien matter interrupts the local laws. X exceeds the solved formula. A bearer can sometimes answer, revise, or leave the role.
+The person precedes or exceeds the current public category. Bodies retain history. Relationships preserve provenance. Equipment and material conditions matter. The prospect of shielding someone with matter from elsewhere now has serious evidence behind it. X exceeds the solved formula. A bearer can sometimes answer, revise, or leave the role.
 
 The resulting ontology is neither individualist nor collectivist in any simple sense. Persons are socially constituted without becoming social property. Publics are causally powerful without becoming morally sovereign. Institutions are necessary mediators without becoming neutral observers. Images are real without becoming complete.
 
@@ -1332,7 +1330,7 @@ Trust does not own the trusted person. Fear does not erase the feared person. Ra
 | `SP02-09` | Fear commonly gains bearer-specific form by amplifying, synchronizing, occupying, or externalizing pre-existing wounds and identity axes. |
 | `SP02-10` | Trust and Fear are interacting, non-zero-sum forces capable of coexistence, reversal, contamination, and bearer-specific redirection. |
 | `SP02-11` | Heroic efficacy is socio-technical and depends on labor, equipment, engineering, media, research, and institutional access as well as social belief. |
-| `SP02-12` | Extraterrestrial suppression establishes Trust/Fear as a real but locally conditioned causal regime rather than a cosmologically exhaustive law. |
+| `SP02-12` | A local exception fits the material hypothesis. The reach of suppression beyond the tested case is uncertain. |
 | `SP02-13` | A-Hu demonstrates that personhood precedes public legibility and that Trust can alter non-human bodily and communicative affordances without creating the whole person. |
 | `SP02-14` | Zero is apotheotic totalization in which mass Trust collapses hero role, personal justice, divine status, and sovereign jurisdiction into one person-world. |
 | `SP02-15` | X's representational/world-state sovereignty expands the ontology while remaining outside a solved ordinary Trust/Fear formula. |

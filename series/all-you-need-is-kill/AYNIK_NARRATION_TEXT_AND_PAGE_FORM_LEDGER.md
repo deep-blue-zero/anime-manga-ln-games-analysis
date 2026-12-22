@@ -4,10 +4,10 @@ series: all-you-need-is-kill
 artifact_id: AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER
 artifact_type: text_and_visual_form_ledger
 generation: AYNIK-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Focalization, temporal stance, narration, Latin-script/loanword/ruby, typography, military-term, illustration, manga page-form, battle-choreography, lettering and sensitive-framing schemas; zero observations"
-source_boundary: "Japanese novel (one unnumbered volume) and manga-adaptation volumes 01-02 metadata verified; no narrative admission or inspection"
+source_boundary: "LN mapping and delivery probes only; MG metadata only. No narrative findings."
 canonical_home: series/all-you-need-is-kill/AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -21,9 +21,9 @@ do_not_use_as_current_authority: false
 | Control | Current state | Limit |
 |---|---|---|
 | Narrative mode, narrators, focalizers and temporal stance verified | NONE | No section inspected |
-| Ruby, Latin-script, full-width/half-width and emphasis handling verified in the inspection route | NONE | Title is English wording inside a Japanese edition; text unverified |
-| Image-rendered text verified or excluded | NONE | No image or spine counts in the import manifest |
-| Illustrations inventoried / inspected | 0 / 0 | No illustration findings; novel package names no illustrator |
+| Ruby, Latin-script, full-width/half-width and emphasis handling verified in the inspection route | LN setup: base and reading cross-checked, span classes retained | Confirm wording and visual effect against markup and style in context |
+| Image-rendered text verified or excluded | Two inline glyphs located, I7 probed separately | Inspect both in context and check all image lettering at LN-T15 |
+| Illustrations inventoried / inspected | Six JPEG occurrences mapped / zero reviewed | Actual visual classes and credits pending |
 | Manga layout, reading order, colour, reset marking and battle choreography verified | NONE | Edition-specific; unverified |
 | Inspected form instances | 0 | No formal findings |
 | Sensitive-framing records | 0 | No findings |
@@ -67,3 +67,4 @@ Append consequential records within the accepted unit transaction. Reclassify wi
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | AYNIK-FH-001 | 2026-12-11 | Initialized narration and temporal-stance, script/ruby/gloss, typography, military-term, illustration, manga page-form, battle-choreography, rendering, lettering, sensitive-framing and pattern schemas | No narration, text or form finding |
+| AYNIK-FH-002 | 2026-12-21 | AYNIK-FA-001–003: LN route unprobed → [setup checks only](AYNIK_SOURCE_INVENTORY.md#novel-map-aynik-ln-map-1) | S03 and isolated I7 inspected; contextual checks and participant access pending. MG unchanged |

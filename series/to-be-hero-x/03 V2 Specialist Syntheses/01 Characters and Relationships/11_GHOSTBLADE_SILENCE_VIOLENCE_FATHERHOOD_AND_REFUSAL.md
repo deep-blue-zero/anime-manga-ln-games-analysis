@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 11
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E15-E16 with E17-E20 retrospective resolution and E19-E20 motion evidence
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E15-E16 with E17-E20 retrospective resolution and E19-E20 motion evidence, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH08
@@ -63,13 +63,15 @@ supporting_episode_artifacts:
 - TBHX_V2_E20_DEEP_READING.md
 - TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
+- TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 10_LUO_LI_CUTENESS_TECHNOLOGY_GRIEF_AND_SELF_AUTHORSHIP.md
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-08-17
+last_updated: 2026-12-21
+revision: AV-2026-12-21E
 ---
 
 # Ghostblade: Silence, Violence, Fatherhood, and Refusal
@@ -523,7 +525,7 @@ It is that feeling has been translated into operations without reciprocal access
 
 ## 13. Nuonuo: the truth of an absent father can coexist with the fact of a living one
 
-Nuonuo believes her father is dead.
+E13 W1173.917, [RL8](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md). Nuonuo says `我三岁那年他就不在了` over a picture of Luo Li's eye. Gone when she was three. The apology that follows, her envy and Japanese 282 all favour bereavement as her understanding.
 
 Later source reveals that this is factually false.
 
@@ -624,11 +626,13 @@ Her expressive, engineered, visible hero grammar is almost the formal opposite o
 
 More importantly, she repeatedly interrupts his tendency to act on prior classification.
 
-Wang Yi initially reads a threat around Nuonuo and moves through the old code: identify wrongdoer, eliminate problem.
+It looks like an old habit asserting itself. Wang Yi sees something that he takes for a threat around Nuonuo and acts to remove it. The identification and motive are retrospective readings.
 
-Luo Li's resistance forces a reevaluation.
+Luo Li offers resistance. His departure leaves her reason to think she has changed his mind.
 
 Later, her friendship with Nuonuo provides evidence that his daughter has relational authors outside the family.
+
+The girl who gives him pause in the alley is braced against a wall. Nuonuo has already asked for help for **us**. In E13 we can hear Luo Li gather enough breath to order him away and see him leave. We can also hear the conclusion she draws from his departure when she teaches the same words to Nuonuo. Give the girl credit for her resistance without giving her access to his reasons (W638–689, W1262–1289, RL5, RL9).
 
 Wang Yi can be irritated by the influence and still learn from it.
 
@@ -646,15 +650,11 @@ Wang Yi reaches the point where he understands that some answers can only be obt
 
 He tries contact.
 
-Because the call contains no legible paternal identity or explanation, Nuonuo experiences it as another threatening or perverse intrusion.
+Listen first to the other side of the call in E13–14 (RL9–11). The warehouse scene has two women learning a form of address from one another. The voice from the phone barely articulates anything over their demands to speak. The watcher has had ample opportunity to look. The women cannot even see a number.
 
-The scene is almost a miniature of the entire arc.
+E14 W218–227. Nuonuo holds the phone. Luo Li voices **both** disgust and the judgment of perversity. Luo Li reaches to end the call. One of Wang Yi's difficulties is that a friendship he will come to value gives the women excellent reasons to cut him off. Nuonuo will take the lesson with her through the door, then give the stranger with the globe on his head a very precise account of being followed and harassed (W525–547 and W650–656, RL14, RL16). We have already seen that man find something else.
 
-Intention is paternal.
-
-Medium is functional.
-
-Reception is fear.
+Keep the strength of the fear separate from the identification of its object. Preserve the question of other watchers. A second apparent answer arrives on foot. As the mask passes her Nuonuo can apparently place Ghostblade within MG and within the first five heroes. There is no acknowledgment of him as family here (W1199–1212, RL25).
 
 The missing layer is answerable context.
 
@@ -1414,7 +1414,7 @@ As Ghostblade, Wang Yi is often compositionally separated, dark, narrow, and con
 
 ### Phones as failed communication infrastructure
 
-Devices are repeatedly available while meaning fails: work interrupts marriage; silent calls frighten Nuonuo; a call involving Ghostblade is so unusual that Yan Mo notices it.
+Work interrupts marriage. Breath fills an unanswered demand to speak. Yan Mo appears astonished that Ghostblade could be on another call. His screen at E14 W774.958–776.875 gives `呼叫中`. Even the busy signal cannot supply the other party (RL18).
 
 ### Investigation board as relational substitution
 
