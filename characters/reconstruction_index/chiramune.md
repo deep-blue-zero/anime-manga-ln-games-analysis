@@ -145,6 +145,42 @@ Recorded assessments of subjects in the `chiramune` namespace of the [Character 
 - Evidence at basis commit:
   - [`chiramune:kuranosuke-iwanami@light-novel#reviewed-dedicated-analysis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/a1297b8eb7090d2c79a360eeb567fd8df9d64233/series/chiramune/04%20Character%20Analysis/Kuranosuke%20Iwanami/CHIRAMUNE_KURANOSUKE_CHARACTER_MONOGRAPH.md)
 
+### Subject `chiramune:nazuna-ayase@light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/chiramune/nazuna-ayase@light-novel.jsonl`](../reconstruction_capabilities/chiramune/nazuna-ayase@light-novel.jsonl)
+
+<a id="chiramune-nazuna-ayase-light-novel-monograph-20261221-01"></a>
+
+#### Assessment `chiramune-nazuna-ayase-light-novel-monograph-20261221-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `chiramune:nazuna-ayase`
+- Scope: continuity `chiramune-light-novel`
+- Source boundary: The one REVIEWED item curated on Nazuna Ayase's discovery row at basis\_commit, read in full: the cumulative character monograph through Volume 09.5 \(series/chiramune/04 Character Analysis/Nazuna Ayase/CHIRAMUNE\_NAZUNA\_CHARACTER\_MONOGRAPH.md, generation V0.1\), whose authority status is active\_provisional, so this record is provisional twice over. Its boundary is the Japanese main Volumes 01-09 and all admitted narrative supplements through Volume 09.5, with the V08 rough collection excluded from character-state inference. The monograph cites passage loci in V05, V06.5, V07, V08, Days of Endless Summer and V09.5 and quotes no Japanese wording. The evidence-gaps report lists no uncited file for this subject at basis\_commit. Not curated and not used: the V09.5 supplemental reading, which owns exact component placement, the sport, effort and mentorship specialist synthesis, which owns the comparative athletic model, and the relationship ledger. The evaluator inspected no primary source.
+- Temporal boundary: Japanese light novels through Volume 09.5, as cited: the V05 conversation with Yuko \(part0013\); the V06.5 Kanazawa trip \(p-0011, p-0017\); V07 class logistics and recruiting Atomu \(part0008\); the V08 class-play rule \(p-0011\); a Days of Endless Summer bonus challenge to Yuzuki \(p-0042, not placed in the calendar\); and V09.5 \(p-0026 to p-0030\), whose present frame encloses her middle-school prefectural quarterfinal against Yuzuki as memory and ends with the catch with Atomu. The middle-school defeat and her decision to stop predate the series and are her knowledge at every present state. Her roles in earlier volumes are summarized by the monograph without loci. Nothing after Volume 09.5 is used.
+- Basis commit: `b9533107a57f7a7f235e87e1294d190256e32beb`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `2484c0d33259814be37fc8e66f8e91e23fe1bb279697cc29e65da6236e2117a4`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `C` — specialist-supported interpretation without unconstrained simulation support
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `CROSS_SCENARIO` bounds: chronology Present states from V05 to the V09.5 present frame, with the middle-school defeat and her stopping as her knowledge throughout; nothing after Volume 09.5.; interlocutor Yuko as confidante, Yuzuki as former rival and friend, Atomu as teaser and teacher, Aomi as an admired continuation of the sport, and Saku as the centre of the group; other interlocutors are unsampled.; settings High-school life, class events and the Kanazawa trip as sampled; no change to world rules, her age or her family circumstances.
+  - `MUNDANE_SOCIAL` condition: Within her sampled friendships at a present state from V05 to the V09.5 frame: when Yuko or Yuzuki disguises a feeling or withholds effort, predict that she names it bluntly, presses for action and leaves the choice to them \(V05 part0013, DES p-0042\). Her pressure is not neutral: she has preferences and enjoys the drama.
+  - `MUNDANE_SOCIAL` condition: With Atomu, from the V09.5 present frame: teasing, attention and asking to be taught, without romance \(V095 p-0028, p-0030\).
+  - `MUNDANE_SOCIAL` condition: Not when Yuko's and Yuzuki's interests directly conflict: the evidence does not decide her response.
+  - `MUNDANE_SOCIAL` condition: Transfer to another friend in the group is a separate, lower-confidence condition. Output is illustrative, carries no exact wording, and treats her friendships as independent of Saku.
+  - `PROFESSIONAL_CONTEXT` condition: School institutional tasks only, read as this subject's professional context: in a class event that needs staffing or a decision, predict she recruits through her own relationships \(V07 part0008\) and builds a bounded procedure around a volatile decision \(V08 p-0011\).
+  - `PROFESSIONAL_CONTEXT` condition: Her procedural authority stops at private romantic outcomes \(§10\). No club, job or post-school setting is sampled.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` D; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` C; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `no-project-model` (evidence gap): No reconstruction model, prediction register, voice analysis or validation exists for this subject.
+  - `no-romance-with-atomu` (evidence-backed limitation): The catch with Atomu is not an athletic return and their chemistry is not a couple; no romantic coupling is supported.
+  - `open-competing-motives` (evidence-backed limitation): The monograph lists as open whether her support stays fair when Yuko's and Yuzuki's interests directly conflict, whether she chooses a practice of her own, how her relation with Atomu develops outside group logistics, and her life-course direction.
+  - `single-short-monograph` (evidence-backed limitation): The evidence is one short V0.1 monograph with active\_provisional authority. It summarizes her roles in earlier volumes without loci, cites no passage from Volumes 01-04, 06 or 09, and quotes no Japanese wording.
+  - `stopping-rule-unproven` (evidence-backed limitation): Her inference of a permanent ceiling from a short elite chain is understandable but unproven, and her account of Yuzuki choosing Aomi at first sight is interested retrospective testimony.
+  - `uncited-project-files` (evidence gap): Not curated on her row and not used: CHIRAMUNE\_V09\_5\_SUPPLEMENTAL\_READING.md \(22 mentions\), which owns exact component placement, CHIRAMUNE\_SPORT\_EFFORT\_MENTORSHIP\_AND\_INSTITUTIONAL\_AUTHORITY\_SYNTHESIS.md \(9\), which owns the comparative athletic model, and CHIRAMUNE\_RELATIONSHIP\_RECOGNITION\_AND\_INTIMACY\_LEDGER.md \(11\). They fall below the evidence-gaps thresholds. Grades rest on the monograph alone.
+- Evidence at basis commit:
+  - [`chiramune:nazuna-ayase@light-novel#reviewed-dedicated-analysis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/b9533107a57f7a7f235e87e1294d190256e32beb/series/chiramune/04%20Character%20Analysis/Nazuna%20Ayase/CHIRAMUNE_NAZUNA_CHARACTER_MONOGRAPH.md)
+
 ### Subject `chiramune:saku-chitose@light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/chiramune/saku-chitose@light-novel.jsonl`](../reconstruction_capabilities/chiramune/saku-chitose@light-novel.jsonl)

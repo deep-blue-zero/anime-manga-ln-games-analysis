@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 15
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; X-specific sovereignty ledger; primary close reading E20-E24 with E24 full-motion audit, and E11-E12 for X's first institutional/Queen encounter; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; X-specific sovereignty ledger; primary close reading E20-E24 with E24 full-motion audit, and E11-E12 for X's first institutional/Queen encounter; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, E11–12 Mandarin WEB QR5–8 with E22–24 sound controls
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH14
@@ -119,6 +119,7 @@ primary_episode_artifacts:
 - TBHX_V2_E24_DEEP_READING.md
 supporting_evidence_artifacts:
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
+- TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E21_RETROSPECTIVE_MOTION_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E23_VIDEO_EVIDENCE_AUDIT.md
@@ -134,8 +135,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-10-25
-revision: AV-2026-10-25-E09-001
+last_updated: 2026-12-21
+revision: AV-2026-12-21D
 ---
 
 # X and Zero: Godhood, Fate, and the Limit of Public Will
@@ -260,7 +261,7 @@ Collapsing these entities creates predictable errors. The ranked office is not i
 
 The season reveals X in layers.
 
-E11 first presents X through institutional failure. Queen loses to an opponent she cannot understand; the hero system recognizes the victor as X before the resident database can identify the person. The apex office is metaphysically and publicly real while bureaucratic personhood is missing.
+E11 gives the reigning X a striking public debut as a problem of identification. In the eighteenth final he defeats a woman who can neither describe the act nor explain the result. A name is already in public use by the time we hear how little the investigators have found.
 
 E20-E21 then demythologize the bearer. X appears as a black-haired office worker and later at home in sleepwear and glasses. Smile treats him as a friend rather than a theological object. The finger snap is linked to changing identity; X refuses because he does not work overtime.
 
@@ -290,7 +291,7 @@ Broadcast order thus refuses both early conclusions: X is neither merely a myste
 
 Queen's encounter with X is the first major warning that hero society can produce legitimacy faster than it can produce knowledge.
 
-The tournament result recognizes X. The public hierarchy changes. Yet the institution cannot answer the basic administrative question: who is the bearer?
+**AV-2026-12-21D.** Three claims, then an inference ([QR5, E11 W1176–1347](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md)). The announcer describes an unnamed entry to the tournament. OBTV can call the winner X. Micky reports a failed search of city records. Liu Zhen presses the point to nonexistence. Micky himself steps back from it and steps out onto the overgrown floor. That is where the evidence of an institutional failure becomes interesting. The floor for X can be reached by lift. Neither man gives us the winner's personal name. No final inspection of the tournament register or exhaustive test of the Commission's knowledge follows.
 
 This is not merely a comedy of bad records. It reveals a mismatch among four kinds of standing:
 
@@ -301,9 +302,9 @@ This is not merely a comedy of bad records. It reveals a mismatch among four kin
 
 Queen's political project assumes that the system can be made sufficiently intelligible for a competent reformer to master its rules. X's victory does not refute her diagnosis that volatile public power requires reform. It attacks her confidence that sovereign competence can fully know the field it intends to govern.
 
-The later targeted audiovisual evidence strengthens the magnitude of that attack. Queen's aftermath is a sustained private crisis of control rather than a brief tactical surprise. The specialist does not diagnose her clinically or establish exact beverage contents. Its relevance here is narrower:
+The crack that cuts across Queen's movement recurs when A-Hu encounters X in E23. A-Hu can at least identify a possible source for the sound. Queen can barely form the question. Her subsequent attempts to manage the media run across E11 and E12. The remote, the phone and the closed door each give her a way to decide how much of the outside world can reach her (QR5–7).
 
-> **X becomes a constitutional problem first through epistemic excess: the office exists before its governing institutions can identify, predict, or explain the person.**
+> **The office can be filled before the people who need to deal with the bearer know how to find him.**
 
 That problem will later make anti-X fear rational. It does not yet authorize preemptive killing.
 
@@ -313,13 +314,15 @@ That problem will later make anti-X fear rational. It does not yet authorize pre
 
 Queen is not primarily destabilized because somebody is stronger.
 
-Her politics and personality are organized around the belief that power can be made legible through disciplined rule. X defeats her before the contest becomes intelligible from her perspective. The institutional database then fails to restore the missing explanation.
+Her politics and personality are organized around the belief that power can be made legible through disciplined rule. X defeats her before the contest becomes intelligible from her perspective. A search for an identity cannot restore the missing explanation.
 
 The wound therefore has three layers:
 
 - **competitive:** she loses the tournament route to X;
 - **epistemic:** she cannot explain what happened;
-- **jurisdictional:** the system she intends to reform cannot identify its own apex bearer.
+- **jurisdictional** — victory counts even while people responsible for managing heroes struggle to identify the winner.
+
+The E12 analysis board can give X an SSS while attaching question marks to his attributes. It labels NINE only a suspected associate. It is Bowa who speaks on discovering Queen's parentage, in both episodes. Do not transfer her discovery to X (QR6 and QR8).
 
 This distinction is important because it foreshadows the Commission's later mistake. Queen's crisis teaches her that unclassifiable power exposes the limits of solitary sovereignty. The Commission instead treats unclassifiability as evidence that the bearer intends sovereignty.
 
@@ -852,7 +855,7 @@ This gives the finger snap a double meaning:
 - an execution/interface cue for some world-state operations;
 - a symbol of voluntary movement among socially legible selves.
 
-The snap is recurrent, not universal. E24 demonstrates operations without a clear snap prerequisite. Treating it as mandatory would mistake a visible cue for a complete mechanics law.
+The sound itself recurs. Compare the burst under E11's whitening at WEB 20:30 with E23 around 15:24 and 16:07 and E24 on the stairs, at the wall, by the monument and on the approach to the tournament (QR5, including the E22 control). In E11 the blow, the finger movement and the exact operation are all missing from the account we can give. We can recognize a sound without being able to specify a mechanism. Keep the cue distinct from a prerequisite.
 
 Role sovereignty means more than costume control. It means the bearer retains practical standing to determine when the public office is active and when the private person is not available to it.
 
@@ -1601,7 +1604,7 @@ The phrase is repeatedly prepared through identity change, overtime refusal, ord
 
 ### 48.2 Preferred primary-source routes
 
-1. **X's E11 tournament victory and database failure** — `TBHX_V2_E11_DEEP_READING.md`, Sections 16–18; Queen's targeted AV packet for the private aftermath.
+1. **E11 final, bulletin and identification problem.** `TBHX_V2_E11_DEEP_READING.md` §§16–18 as frozen. For current use see QR5–8 and Specialist 09 §§13–17.
 2. **Queen's relational response to the X-induced crisis** — `TBHX_V2_E12_DEEP_READING.md`, especially §§11–12 and §§27–28 on Qīng, the second inner voice, and revision of solitary authorship.
 3. **Commission affective homeostasis and Zero prehistory setup** — `TBHX_V2_E20_DEEP_READING.md`, Trust/Fear and institution sections.
 4. **X/Smile private identity scene, `换个身份`, and `绝不加班`** — `TBHX_V2_E21_DEEP_READING.md`, Section 7 and language audit §18.8.
