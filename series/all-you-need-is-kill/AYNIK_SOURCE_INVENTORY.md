@@ -4,10 +4,10 @@ series: all-you-need-is-kill
 artifact_id: AYNIK_SOURCE_INVENTORY
 artifact_type: source_inventory
 generation: AYNIK-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Bibliographic/witness controls and source gaps only"
-source_boundary: "Japanese novel (one unnumbered volume) and manga-adaptation volumes 01-02 metadata verified; no narrative admission or inspection"
+source_boundary: "AYNIK-LN-JP-W01 bound and mapped; title and isolated image probe only. MG 01-02 metadata only."
 canonical_home: series/all-you-need-is-kill/AYNIK_SOURCE_INVENTORY.md
 supersedes: []
 superseded_by: []
@@ -48,7 +48,7 @@ The title and package metadata say nothing about the story. General knowledge, n
 
 | Source alias | Lane | Unit | Witness class | Present | Admitted / inspected |
 |---|---|---|---|---|---|
-| AYNIK-LN-JP-W01 | LN | LN (single unnumbered volume) | Japanese light-novel EPUB | LISTED | NONE / NONE |
+| AYNIK-LN-JP-W01 | LN | LN (single unnumbered volume) | Japanese light-novel EPUB | INSPECTION_ROUTE_VERIFIED (setup) | No narrative admitted / title and one isolated glyph probed |
 | AYNIK-MG-JP-V01-W01 | MG | MG-V01 | Japanese manga-adaptation EPUB | LISTED | NONE / NONE |
 | AYNIK-MG-JP-V02-W01 | MG | MG-V02 | Japanese manga-adaptation EPUB | LISTED | NONE / NONE |
 
@@ -62,24 +62,79 @@ The manga is a separate adaptation lane, not a supplement to the novel. It canno
 
 Private source IDs, hashes, paths and receipts stay in the governed evidence plane. An authorized operator binds each alias to an actual immutable witness before use.
 
+## Novel map: AYNIK-LN-MAP-1
+
+The 2026-12-21 setup matched the supplied novel's byte count and SHA-256 against both December 9 manifests, verified ZIP CRCs and checked the OPF title, creator, publisher and language. All 22 spine references are linear. Page progression is right to left; use document order within each member. Reflow and mixed writing directions preclude fixed print-page claims. The EPUB navigation document, NCX and S07 contents links agree on four targets, in order, with unique fragments. Their labels stay hidden until the appropriate horizon.
+
+`Snn` is the one-based spine position. Each stem below expands to `item/xhtml/<stem>.xhtml`. `P` counts every body `p` in document order from one, including empty, break, image and heading paragraphs. Ranges are inclusive. `I` counts image occurrences across the spine from one. Classifications below describe packaging; check visible content at admission. Use original placement to discuss framing even when inspection was deliberately delayed.
+
+| Spine | Stem | Paragraphs | Component and route |
+|---|---|---:|---|
+| S01 | p-cover | 1 | Cover I1; hold |
+| S02 | p-fmatter-001 | 1 | Image I2; hold |
+| S03 | p-titlepage | 2 | Title and creator; T01 |
+| S04 | p-caution | 2 | Notice; T01 |
+| S05–06 | p-fmatter-002, p-fmatter-003 | 1 each | Images I3, I4; hold |
+| S07 | p-toc | 5 | Contents; hold labels |
+| S08 | p-tobira-001 | 1 | Front divider; hold |
+| S09–10 | p-fmatter-004, p-fmatter-005 | 3 each | Text and I5, I6 at P2 respectively; hold |
+| S11 | p-fmatter-006 | 11 | Front text; hold |
+| S12 | p-illustrator | 1 | Credit with inline glyph I7; hold in context |
+| S13, S15, S17, S19 | p-tobira-002 through p-tobira-005 | 2 each | Chapter openers, fragments id001 through id004; release only with corresponding first section |
+| S14, S16, S18, S20 | p-001 through p-004 | 727, 603, 509, 871 | Four bodies; no inline images |
+| S21 | p-author | 7 | Author apparatus, glyph I8 at P5; hold |
+| S22 | p-colophon | 22 | Colophon; hold |
+
+### Tranches
+
+Chapter numbers below are navigation ordinals. Standalone full-width numerals between break paragraphs mark the sections. Their P positions are S14: 2, 181, 296, 399, 461, 592, 678, 696; S16: 2, 117, 273, 452, 457, 465, 471, 478; S18: 2, 95, 176, 216, 291, 298, 302, 308, 445; S20: 2, 143, 311, 458, 563, 743. Each section includes the break immediately preceding its number. Grouping keeps adjacent short sections together within chapters; the first section stands alone for calibration. These divisions have no presumed story-time significance.
+
+| Operation | Chapter / sections | Exact release | Ruby pairs |
+|---|---|---|---:|
+| LN-T01 | 1 / 1 | S03, S04, S13, S14 P1–179 | 202 |
+| LN-T02 | 1 / 2–3 | S14 P180–397 | 266 |
+| LN-T03 | 1 / 4–5 | S14 P398–590 | 162 |
+| LN-T04 | 1 / 6–8 | S14 P591–727 | 171 |
+| LN-T05 | 2 / 1–2 | S15, S16 P1–271 | 223 |
+| LN-T06 | 2 / 3 | S16 P272–450 | 165 |
+| LN-T07 | 2 / 4–8 | S16 P451–603 | 154 |
+| LN-T08 | 3 / 1–3 | S17, S18 P1–214 | 277 |
+| LN-T09 | 3 / 4–7 | S18 P215–306 | 121 |
+| LN-T10 | 3 / 8–9 | S18 P307–509 | 175 |
+| LN-T11 | 4 / 1–2 | S19, S20 P1–309 | 259 |
+| LN-T12 | 4 / 3–4 | S20 P310–561 | 228 |
+| LN-T13 | 4 / 5 | S20 P562–741 | 172 |
+| LN-T14 | 4 / 6 | S20 P742–871; freeze narrative exit | 92 |
+| LN-T15 | Held apparatus | S01–02, S05–12, S21–22, I1–8 in context; verify navigation labels | 0 |
+
+The partition covers 2,779 paragraphs exactly once, including 2,710 in the four bodies. The body count of 126,715 base code points includes headings. The total across the spine is 127,920. T15 completes the bounded apparatus audit. Quarantine any outside-work preview or unexpected narrative supplement at identification and report the gap. Do not retroactively credit information found in T15 to an earlier prediction.
+
+### Inspection and locators
+
+The private receipt binds each member, image and range to the original bytes. Decode UTF-8 XHTML as XML without executing scripts. XML decoding resolves character references and line endings. Count `chars:a-b` as one-based inclusive Unicode code points of the paragraph's text nodes in order, retaining tails and whitespace and excluding `rt`, break and image elements. No Unicode normalization, transliteration or width folding. Pair each ruby base with its own `rt` in order; add `::ruby` to the base span. Cite a break or image by paragraph and occurrence, never an invented character. Expand S/P shorthand with the method's witness and member path. Use the original XHTML and linked CSS for attribution of layout, emphasis or direction.
+
+The reading view adds locator prefixes, `｜base《reading》` and `⟦…⟧` markers for breaks, images and span classes. These marks contribute no source coordinates. The index retains ancestor classes. Original XHTML retains all wrappers, links and IDs. Two XML parsers agreed on every base paragraph and all 2,667 ruby pairs. Byte checks covered all eight image resources. Small ZIP, XML and image checks used CPU processing; acceleration would add transfer overhead. No OCR or model inference was used for indexing.
+
+Setup verified Japanese TEXT on S03 (including the creator's full-width space) and STILL_IMAGE on the isolated 128 × 128 I7 glyph. This disclosed typography, numerical markers and package structure only beyond the metadata and title. The credit line, other imagery, chapter labels and narrative remain for bounded inspection. Recheck the actual participant's route, including Japanese, before assignment. At T15 inspect original images, lettering and glyphs with surrounding text; report unreadable details and any unknown delivery scaling. A verified delivery route establishes no literary findings.
+
 ## Control/gap rows
 
 | ID | Present state | Acceptance duty / consequence |
 |---|---|---|
-| AYNIK-SRC-01 | Three packages listed, content unreviewed | No narrative or completeness claim |
-| AYNIK-SRC-02 | Immutable witness binding, spine order and chapter maps pending | Bind each alias, actual spine order and chapter/section crosswalk |
+| AYNIK-SRC-01 | LN structure checked; no narrative reviewed. MG listed only | No narrative or completeness claim |
+| AYNIK-SRC-02 | LN bound to AYNIK-LN-MAP-1; both MG bindings pending | Verify the private receipt before each release; keep MG closed |
 | AYNIK-SRC-03 | Creator roles unstated; novel record names no illustrator, label, imprint or date; non-ISBN numeric identifier; manga creator string joined by an import character | Record roles, illustration credit, label, dates and relation to print editions only from inspected apparatus or a separately admitted bibliographic source |
-| AYNIK-SRC-04 | No image or spine counts in either import manifest; novel image content and possible image-rendered text unknown | Classify every spine member; route any image-rendered prose, diagrams or illustrations to STILL_IMAGE inspection before reading |
-| AYNIK-SRC-05 | Single unnumbered novel volume; internal chapter, section and narrator structure unknown | Map actual chapters and sections before the owner sets units or tranches; no tranche boundary from memory of another edition or adaptation |
+| AYNIK-SRC-04 | LN 22 members, 6 JPEG images and 2 PNG glyphs mapped | T15 STILL_IMAGE inspection required; MG counts unknown |
+| AYNIK-SRC-05 | LN four chapters, 31 sections; narrator structure unknown | Use the common release table; establish focalization at each horizon |
 | AYNIK-SRC-06 | Repetition-through-death premise, its count, rules and ending are general-knowledge expectations only | Iteration-placement record from the text before iteration-tagged states; narrated counts recorded as the narrator's statement; memory accounts kept apart from depicted events |
 | AYNIK-SRC-07 | Manga lane holds two volumes against one novel volume; adapted span, additions and reordering unknown | Adaptation-correspondence gate marking manga chapters with no novel counterpart; manga never supplies, corrects or overrides the novel; quarantine if read ahead of the novel span it adapts |
 | AYNIK-SRC-08 | Live-action film and any other adaptation widely known and excluded | No name, term, event, design or ending from any adaptation; contamination check at every checkpoint |
-| AYNIK-SRC-09 | Latin-script, loanword, numeral and ruby handling unverified | Verify that the inspection route preserves ruby base and reading layers, Latin script, full-width and half-width forms and emphasis before any wording or gloss claim |
-| AYNIK-SRC-10 | Apparatus unclassified | Separate covers, colour inserts, illustrations, character pages, afterwords, author's notes, publisher material and previews, with spoiler horizons |
+| AYNIK-SRC-09 | LN base, ruby and script preservation checked mechanically | Verify source forms, emphasis and glosses in context before asserting them |
+| AYNIK-SRC-10 | LN apparatus mapped by member; contents pending | Respect delayed horizons; classify actual contents and exclude previews |
 | AYNIK-SRC-11 | Repeated death, war violence, injury and any romantic framing | Explicit images and excerpts stay in the evidence plane; Git carries locators and minimal non-explicit descriptions; ages only as the text states them |
 | AYNIK-SRC-12 | Translations and fan-reference material excluded | New witness and comparison scope required; contamination check at every checkpoint |
-| AYNIK-SRC-13 | Text, ruby, image and Japanese inspection capability unprobed | Verify adequate Japanese TEXT with ruby, STILL_IMAGE for any illustrations and image-rendered text, and manga page and lettering inspection |
-| AYNIK-SRC-14 | No owner run; lock CLOSED | NONE_AWAITING_RUN_AUTHORIZATION |
+| AYNIK-SRC-13 | LN setup probes passed; participant checks pending; MG unprobed | Verify each reader's Japanese TEXT and STILL_IMAGE access independently |
+| AYNIK-SRC-14 | Owner authorized independent LN readings and common setup only | [Current state](CURRENT_STATE_AND_CORPUS_MAP.md) governs the shared boundary; MG remains unauthorized |
 
 ## Update and history
 
@@ -90,5 +145,8 @@ Append `event_id | date | witness/control | old/new_state | evidence_basis | rol
 | Event | Date | Transition | Basis |
 |---|---|---|---|
 | AYNIK-SRC-E01 | 2026-12-11 | UNRECORDED → METADATA_VERIFIED_CONTENT_UNREVIEWED | 2026-12-09 import records, Calibre import manifests and propagation manifests for both folders, and live folder listings |
+| AYNIK-SRC-E02 | 2026-12-21 | LN W01 LISTED → IDENTITY_BOUND; SRC-01/02 | Setup operator: byte count, two digest matches, CRC, OPF and complete spine |
+| AYNIK-SRC-E03 | 2026-12-21 | LN W01 IDENTITY_BOUND → INSPECTION_ROUTE_VERIFIED for setup; SRC-04/05/09/10/13 | Setup operator: AYNIK-LN-MAP-1, parser cross-check, S03 and isolated I7 probes; participant checks remain |
+| AYNIK-SRC-E04 | 2026-12-21 | SRC-14 no run → bounded LN authorization | Owner's dual-reading instruction and explicit shared setup approval; no admission or MG change |
 
-No source lock, spine map, page map or reading exists.
+Record actual admission and inspection separately in each campaign's source projection. Keep these setup receipts stable until reconciliation.

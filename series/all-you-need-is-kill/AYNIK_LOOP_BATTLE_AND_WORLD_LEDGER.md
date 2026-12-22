@@ -4,7 +4,7 @@ series: all-you-need-is-kill
 artifact_id: AYNIK_LOOP_BATTLE_AND_WORLD_LEDGER
 artifact_type: longitudinal_ledger
 generation: AYNIK-G1
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_scope: "Iteration, iteration-block, death-and-reset, memory-account, divergence, foreknowledge-and-practice, repetition-rule, battle, chronology and war/military-institution schemas; zero records"
 source_boundary: "Japanese novel (one unnumbered volume) and manga-adaptation volumes 01-02 metadata verified; no narrative admission or inspection"
@@ -53,7 +53,7 @@ Quote status is EXACT_VERIFIED/WORKING_TRANSCRIPTION/PARAPHRASE. A rule's, a cou
 
 ## Channel and update rules
 
-Every claim separates what the text establishes, what a narrator summarizes or counts, what a character remembers or asserts and what the analyst infers. A depicted earlier iteration is recorded at its own horizon; a later recollection of it appends a memory-account record and never rewrites what the earlier passage established. A divergence needs both a located later-iteration event and a located earlier counterpart, depicted or recalled; the absence of a recollection is not evidence that nothing differed. A rule established for one reset is not assumed for another unless the text says so, and military facts disclosed in one iteration are not assumed for another without evidence. Knowledge of time-loop conventions in other works, and of the live-action film or any other adaptation, is CONTEXT and cannot establish an iteration, a count, a rule, a battle, a memory or a character's knowledge. Patterns start only after recurrence.
+Every claim separates what the text establishes, what a narrator summarizes or counts, what a character remembers or asserts and what the analyst infers. A depicted earlier iteration is recorded at its own horizon; a later recollection of it appends a memory-account record and never rewrites what the earlier passage established. A divergence needs both a located later-iteration event and a located earlier counterpart, depicted or recalled; the absence of a recollection is not evidence that nothing differed. A rule established for one reset is not assumed for another unless the text says so, and military facts disclosed in one iteration are not assumed for another without evidence. Genre conventions can suggest questions only. Exclude film and other adaptation knowledge even as CONTEXT for story claims; disclose prior exposure as a contamination risk. Patterns start only after recurrence.
 
 Append consequential records within the accepted unit transaction. Reclassify with `revision_id | prior_record | date | old/new | reason/source_basis | affected_claims`, keeping the original record. At each checkpoint, test whether the film, another adaptation, fan-reference premise summaries or loop counts, or genre expectation has shaped any iteration, reset, battle, memory or world record and downgrade what the text does not support. Manga renderings of iterations, resets and battles stay in their own lane until the correspondence gate passes.
 
@@ -68,3 +68,4 @@ Append consequential records within the accepted unit transaction. Reclassify wi
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | AYNIK-LBH-001 | 2026-12-11 | Initialized iteration, iteration-block, death-and-reset, memory-account, divergence, foreknowledge-and-practice, repetition-rule, battle, chronology, war/military-institution and pattern schemas | No iteration, reset, battle, memory or world finding |
+| AYNIK-LBH-002 | 2026-12-21 | REVISE channel rule to match the claim ledger's adaptation exclusion | Foundation review only; no claims affected |
