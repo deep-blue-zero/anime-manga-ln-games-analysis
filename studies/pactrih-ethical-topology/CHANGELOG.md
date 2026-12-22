@@ -1,5 +1,10 @@
 # PACTRIH Study Changelog
 
+## 2026-12-22 — CSV v26 / Interactive Atlas v4
+
+- Publish Kagamihara Nadeshiko (Yuru Camp manga, V01–V19) with P8 A8 C6 T2 R5 I1 H1.
+- Refit the PCA and Ward projection over 133 profiles. Among profiles already published, the cluster changes for 0 at k=8, 0 at k=10 and 0 at k=12.
+
 ## 2026-12-22 — Assessment method 1.2, half-point resolution
 
 - Allow scores from 0 to 10 in steps of 0.5 on every axis. This is a methodological extension. Axis definitions and directions do not change, and whole numbers stay the principal calibration anchors.
