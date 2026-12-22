@@ -7,6 +7,7 @@ import datetime as dt
 import hashlib
 import io
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -390,6 +391,8 @@ class EvidenceTests(PactrihCase):
 
     def test_blind_packet_withholds_judgment(self):
         packet = pm.blind_packet(self.screening(qualitative_findings="SECRET", limits=["Volumes 1-3 only."]))
+        self.assertTrue({pm.STUDY_ROOT + "CHANGELOG.md", pm.STUDY_ROOT + "methodology/HALF_POINT_CALIBRATION_EXPERIMENT.md"}
+                        <= set(packet["withheld"]))
         self.assertNotIn("SECRET", json.dumps(packet))
         self.assertTrue({"axes", "gates", "disposition", "review"}.isdisjoint(packet))
 
@@ -851,6 +854,186 @@ class DriftTests(PactrihCase):
         self.assertTrue(report["axes"]["C"]["investigate"])
         self.assertEqual(report["axes"]["T"]["adjacent_agreement"], 1)
         self.assertFalse(report["axes"]["T"]["investigate"])
+
+
+class HalfPointTests(PactrihCase):
+    """Method 1.2 adds half points. Records made under earlier methods stay whole."""
+
+    METHOD = "PACTRIH-ASSESSMENT-1.2"
+    # Borrow the repository helpers without inheriting, and rerunning, their tests.
+    validate, write, activate, inherited_profile, correction, report = (
+        getattr(RepositoryTests, name)
+        for name in ("validate", "write", "activate", "inherited_profile", "correction", "report"))
+
+    def setUp(self):
+        super().setUp()
+        pins = mock.patch.multiple(pm.successors, V12_ROWS=1,
+                                   V12_SHA256=hashlib.sha256((CSV_HEADER + CSV_ROW).encode()).hexdigest())
+        pins.start()
+        self.addCleanup(pins.stop)
+
+    def screening(self, **changes):
+        return super().screening(**{"methodology_version": self.METHOD, **changes})
+
+    def assessment(self, **changes):
+        return super().assessment(**{"methodology_version": self.METHOD, **changes})
+
+    def scored(self, principal, critic, adopted, kinds=None, axis="T"):
+        """An otherwise agreed assessment with the given scores on one axis."""
+        record = self.assessment()
+        positions = record["independent"]
+        for finding, score in ((positions["principal"][axis], principal), (positions["critic"][axis], critic),
+                               (record["axes"][axis], adopted)):
+            finding["score"] = score
+            if type(score) is float:
+                finding["intermediate_basis"] = "Wider ends recur, yet most chosen effort stays local."
+        record["axes"][axis]["alternative"]["score"] = 3
+        record["reconciliation"]["axes"][axis] = "Chapter two decides it."
+        if kinds is not None:
+            record["reconciliation"]["disagreements"] = {axis: kinds}
+        return record
+
+    def exercise(self, score, method=METHOD):
+        evidence = self.evidence()
+        axes = {axis: {"score": 5, "rationale": "R", "confidence": "LOW"} for axis in pm.AXES}
+        axes["T"] = {**axes["T"], "score": score, **({"intermediate_basis": "Why"} if type(score) is float else {})}
+        return {"record_type": "CALIBRATION", "schema_version": "1", "exercise_id": "calibration:1",
+                "csv_character": "Old Person", "profile_id": PROFILE, "analysis_subject_id": SUBJECT,
+                "run_on": "2026-12-22", "methodology_version": method, "basis_commit": self.first,
+                "evidence": evidence, "evidence_set_sha256": pm.evidence_digest(PROFILE, evidence),
+                "evidence_scope_relation": "SAME_AS_ESTABLISHED", "packet_sha256": "0" * 64, "blinding": "Packet only.",
+                "evaluators": [{"execution": context("evaluator-a"), "axes": axes, "notes": "N"}],
+                "interpretation": "None.", "disposition": "NO_ACTION"}
+
+    def test_all_21_values_are_accepted_on_every_axis(self):
+        self.assertEqual(len(pm.scale.SCORES), 21)
+        seen = set()
+        for shift in range(21):   # Each record gives the seven axes seven different values.
+            record = self.assessment()
+            for number, axis in enumerate(pm.AXES):
+                value = pm.scale.SCORES[(shift + 3 * number) % 21]
+                seen.add((axis, value))
+                record["axes"][axis]["alternative"]["score"] = pm.scale.SCORES[(shift + 3 * number + 1) % 21]
+                for finding in (record["axes"][axis], *(record["independent"][role][axis] for role in ("principal", "critic"))):
+                    finding["score"] = value
+                    if type(value) is float:
+                        finding["intermediate_basis"] = "Neither whole neighbour fits."
+            self.assertEqual(self.problems(self.screening(), record), [], shift)
+        self.assertEqual(len(seen), 7 * 21)
+
+    def test_other_values_are_refused_wherever_a_score_is_recorded(self):
+        def alternative(record, value):
+            record["axes"]["T"]["alternative"]["score"] = value
+        places = {
+            "/axes/T/score": lambda record, value: record["axes"]["T"].update(score=value),
+            "/axes/T/alternative/score": alternative,
+            "/independent/principal/T/score": lambda record, value: record["independent"]["principal"]["T"].update(score=value),
+            "/independent/critic/T/score": lambda record, value: record["independent"]["critic"]["T"].update(score=value),
+        }
+        for place, put in places.items():
+            for value in (0.1, 5.25, 9.75, 5.0, 10.5, -0.5, 11, float("nan"), float("inf"), "5.5", True, None):
+                with self.subTest(place=place, value=value):
+                    record = self.assessment()
+                    put(record, value)
+                    problems = "\n".join(self.problems(self.screening(), record))
+                    self.assertTrue(f"instance={place}:" in problems or f"{value!r} is not a score from" in problems, problems)
+
+    def test_the_tool_refuses_other_values_without_the_schema(self):
+        for value in (0.1, 5.25, 9.75, 5.0, 10.5, -0.5, 11, float("nan"), float("inf"), "5.5", True, None):
+            record = self.assessment()
+            errors = pm.resolution_errors("a", record, [("T", {"score": value})])
+            self.assertIn("is not a score from", errors[0], value)
+
+    def test_a_decimal_that_parsing_would_round_is_refused(self):
+        for token in ("5.4999999999999999999", "5.50", "55e-1"):
+            with self.subTest(token=token), self.assertRaisesRegex(pm.DomainError, "shortest exact form"):
+                pm.exact_numbers(('{"score":' + token + '}\n').encode(), "ledger")
+        self.assertEqual(pm.exact_numbers(b'{"score":5.5}\n{"score":5}\n', "ledger"), b'{"score":5.5}\n{"score":5}\n')
+        self.put(pm.partition_path(self.assessment()), re.sub(r'"score": \d', '"score": 5.50', json.dumps(self.assessment()), count=1) + "\n")
+        self.assertIn("shortest exact form", "\n".join(pm.read_ledgers(pm.worktree_bytes(self.root)).errors))
+
+    def test_earlier_methods_stay_whole(self):
+        for method in ("PACTRIH-ASSESSMENT-1.0", "PACTRIH-ASSESSMENT-1.1"):
+            record = self.scored(6, 6, 5.5)
+            record["methodology_version"] = method
+            self.refuse("allows whole scores only", self.screening(methodology_version=method), record)
+            self.refuse("allows whole scores only", self.exercise(5.5, method))
+            # The classification is new in 1.2, so an older record without it stays valid.
+            old = self.scored(5, 6, 6)
+            old["methodology_version"] = method
+            self.assertEqual(self.problems(self.screening(methodology_version=method), old), [])
+
+    def test_a_half_point_states_why_neither_neighbour_fits(self):
+        record = self.scored(5.5, 5.5, 5.5)
+        self.assertEqual(self.problems(self.screening(), record), [])
+        for finding in (record["axes"]["T"], record["independent"]["principal"]["T"], record["independent"]["critic"]["T"]):
+            basis = finding.pop("intermediate_basis")
+            self.refuse("needs an intermediate_basis", self.screening(), record)
+            finding["intermediate_basis"] = basis
+        whole = self.scored(5, 5, 5)
+        whole["axes"]["T"]["intermediate_basis"] = "Unneeded."
+        self.refuse("a whole score has none", self.screening(), whole)
+
+    def test_each_disagreement_is_classified(self):
+        self.refuse("must classify every axis", self.screening(), self.scored(5, 6, 6))
+        self.refuse("must classify every axis", self.screening(), self.scored(6, 6, 6, ["CALIBRATION"]))
+        self.assertEqual(self.problems(self.screening(), self.scored(5, 6, 6, ["EVIDENTIARY", "INTERPRETIVE"])), [])
+        self.refuse("enum", self.screening(), self.scored(5, 6, 6, ["COMPROMISE"]))
+
+    def test_a_midpoint_cannot_settle_a_dispute_about_evidence_or_meaning(self):
+        for kinds in (["EVIDENTIARY"], ["INTERPRETIVE"], ["EVIDENTIARY", "INTERPRETIVE"]):
+            self.refuse("cannot settle a disagreement", self.screening(), self.scored(5, 6, 5.5, kinds))
+        for kinds in (["CALIBRATION"], ["RESOLUTION_LIMIT"], ["EVIDENTIARY", "CALIBRATION"]):
+            self.assertEqual(self.problems(self.screening(), self.scored(5, 6, 5.5, kinds)), [])
+        self.refuse("stands alone", self.screening(), self.scored(5, 6, 5.5, ["EVIDENTIARY", "RESOLUTION_LIMIT"]))
+        self.refuse("at most one point", self.screening(), self.scored(5, 7, 5.5, ["RESOLUTION_LIMIT"]))
+        self.refuse("leaves the score between them", self.screening(), self.scored(5, 6, 2, ["RESOLUTION_LIMIT"]))
+        self.refuse("cannot settle a disagreement", self.screening(), self.scored(4.5, 5.5, 5, ["EVIDENTIARY"]))
+        # Adopting a half point that one evaluator argued for is not a compromise.
+        self.assertEqual(self.problems(self.screening(), self.scored(5, 5.5, 5.5, ["EVIDENTIARY"])), [])
+
+    def test_a_reopened_half_point_keeps_its_prior(self):
+        record = self.scored(6, 6, 5.5)
+        record["reopenings"] = [{
+            "trigger": "PR_REVIEW", "review_url": OwnerReviewTests.URL, "axes": ["T"], "question": "What counts?",
+            "prior": {"T": 6.5}, "adjudicator": context("adjudicator"), "outcome": "Decided from the evidence."}]
+        self.assertEqual(self.problems(self.screening(), record), [])
+        rows = [(pm.partition_path(record), 1, record)]
+        self.assertEqual(pm.reopening_outcomes(pm.Ledgers(rows))["lowered"], 1)
+        record["reopenings"][0]["prior"]["T"] = 6.25
+        self.assertTrue(self.problems(self.screening(), record))
+
+    def test_append_preserves_half_points_exactly(self):
+        self.put(pm.PROTOCOL_PATH, PROTOCOL.format(self.METHOD))
+        record = self.scored(5, 6, 5.5, ["RESOLUTION_LIMIT"])
+        for item in (self.screening(), record):
+            pm.append_record(self.root, item, self.base)
+        line = (self.root / pm.partition_path(record)).read_bytes()
+        self.assertIn(b'"score":5.5,', line)
+        self.assertEqual(json.loads(line), record)
+        self.assertIn("already recorded", pm.append_record(self.root, record, self.base))
+
+    def test_a_published_half_point_reaches_every_report(self):
+        self.put(pm.PROTOCOL_PATH, PROTOCOL.format(self.METHOD))
+        self.inherited_profile()
+        records, entry = self.correction(score=6.5)
+        for vector in [records[3]["axes"], *records[3]["independent"].values()]:
+            for axis in pm.AXES:
+                vector[axis]["intermediate_basis"] = "Between the anchors."
+        records[0]["methodology_version"] = self.METHOD
+        self.write(*records)
+        self.publish_overlay([entry])
+        self.assertEqual(self.validate(), [])
+        self.assertEqual(self.report("coverage")["axes"]["C"], {"H": 1})
+        self.write(self.exercise(6))
+        drift = self.report("drift")["axes"]["T"]
+        self.assertEqual([drift[key] for key in ("mean_signed_deviation", "exact_agreement", "within_half_point",
+                                                 "adjacent_agreement", "largest_absolute_deviation", "investigate")],
+                         [-0.5, 0, 1, 1, 0.5, False])
+
+    def test_screening_still_cannot_hint_at_a_half_point(self):
+        for text in ("Suggests P=8.5.", "About 5.5/10.", "Would score about 6.5.", "P=7½", "scored 7½", "5½/10", "P=.5", "a score of .5"):
+            self.refuse("must not propose", self.screening(limits=[text]))
 
 
 if __name__ == "__main__":

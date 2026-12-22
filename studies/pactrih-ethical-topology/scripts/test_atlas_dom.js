@@ -14,6 +14,8 @@ const html = fs.readFileSync(atlasPath, 'utf8');
 const csvText = fs.readFileSync(csvPath, 'utf8');
 const successorText = fs.readFileSync(successorPath, 'utf8');
 const projection = JSON.parse(fs.readFileSync(path.join(study, 'audits/projection_metadata.json'), 'utf8'));
+// Halves average to quarters, which one decimal place would round.
+const mean = v => Number.isInteger(v * 2) ? v.toFixed(1) : v.toFixed(2);
 const variance = projection.pca.explained_variance_ratios.map(value => (100 * value).toFixed(1));
 const manifest = JSON.parse(fs.readFileSync(path.join(study, 'audits/release_manifest.json'), 'utf8'));
 const sha = s => crypto.createHash('sha256').update(s).digest('hex');
@@ -302,6 +304,21 @@ test('Actual marker toggles, four-profile cap, eviction, chip primary and desele
   click(findMarker(names[2])); click(findMarker(names[4])); expectRadar([]); check(primary(), null, 'Last toggle clears primary');
 });
 
+test('Every score and mean is shown exactly', () => {
+  reset();
+  markers().forEach((el, i) => {
+    const d = current[i], means = `Humane ${mean(d['Humane Regard'])} · Structure ${mean(d['Moral Structure'])} · `;
+    check(hover(el), d.Character, 'Tooltip subject');
+    ok($('tooltip').textContent.includes(AX.map(k => k + d[k]).join(' ') + means), `Tooltip scores and means: ${d.Character}`);
+    el.dispatchEvent(new win.MouseEvent('mouseleave'));
+  });
+  for (const d of current.filter(d => AX.some(k => !Number.isInteger(d[k])))) {
+    reset(); search(d.Character);
+    check(all('#primaryScores .score b').map(e => e.textContent), AX.map(k => String(d[k])), `Panel scores: ${d.Character}`);
+    ok($('primaryMeta').textContent.startsWith(`Humane ${mean(d['Humane Regard'])} · Structure ${mean(d['Moral Structure'])} · `), `Panel means: ${d.Character}`);
+  }
+});
+
 for (const [i, name] of newNames.entries()) {
   test(`Scoped profile and semantic wrap: ${name}`, () => {
     reset(); search(name, i % 2 === 1);
@@ -312,7 +329,7 @@ for (const [i, name] of newNames.entries()) {
     check(all('#primaryScores .score b').map(e => Number(e.textContent)), AX.map(k => d[k]), 'Sidebar canonical seven scores');
     check(labels(), [name], 'Full scoped scatter label'); expectRadar([name]);
     const r = payload.get(name);
-    check($('primaryMeta').textContent, `Humane ${d['Humane Regard'].toFixed(1)} · Structure ${d['Moral Structure'].toFixed(1)} · k8 C${r[11]} · k10 C${r[12]} · k12 C${r[13]}`, 'Primary means and all cluster memberships');
+    check($('primaryMeta').textContent, `Humane ${mean(d['Humane Regard'])} · Structure ${mean(d['Moral Structure'])} · k8 C${r[11]} · k10 C${r[12]} · k12 C${r[13]}`, 'Primary means and all cluster memberships');
     const lines = all('#radar .radar-title tspan').map(e => e.textContent);
     wrapDetails.push({ name, lines });
   });

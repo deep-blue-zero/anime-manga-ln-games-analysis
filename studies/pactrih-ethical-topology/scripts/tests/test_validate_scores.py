@@ -111,14 +111,14 @@ class SnapshotValidationTests(unittest.TestCase):
         source = b"\xef\xbb\xbf" + validator.baseline_prefix(self.csv_data).replace(b"\n", b"\r\n")
         self.assertEqual((len(source), validator.sha256(source)), validator.SOURCE_CSV_PIN)
 
-    def test_schema_and_integer_range(self):
+    def test_schema_and_score_domain(self):
         with self.assertRaisesRegex(validator.ValidationError, "headers differ"):
             validator.load_csv(self.csv_bytes(self.rows, list(reversed(validator.COLUMNS))))
-        for value in ("-1", "11", "7.5", "NaN", "True"):
+        for value in ("-1", "11", "7.25", "7.0", "NaN", "True"):
             with self.subTest(value=value):
                 rows = copy.deepcopy(self.rows)
                 rows[0]["R"] = value
-                with self.assertRaisesRegex(validator.ValidationError, "integer in 0..10"):
+                with self.assertRaisesRegex(validator.ValidationError, "R must be 0 to 10 in steps of 0.5"):
                     validator.load_csv(self.csv_bytes(rows))
 
     def test_duplicate_and_added_subject(self):
@@ -139,7 +139,7 @@ class SnapshotValidationTests(unittest.TestCase):
                 validator.load_csv(self.csv_bytes(rows))
 
     def test_stale_csv_score_and_unicode_description(self):
-        for field, value, message in (("R", str((int(self.rows[-1]["R"]) + 1) % 11), "R mismatch"),
+        for field, value, message in (("R", "0" if self.rows[-1]["R"] != "0" else "1", "R mismatch"),
                                       ("Type", self.rows[-1]["Type"] + " — altered", "description mismatch")):
             rows = copy.deepcopy(self.rows)
             rows[-1][field] = value

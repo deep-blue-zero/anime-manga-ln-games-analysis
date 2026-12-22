@@ -23,6 +23,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "tools"))
+import pactrih_scale as scale  # noqa: E402
 import pactrih_successors as successors  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -44,7 +45,7 @@ BASELINE_PINS = {
 PINS = {
     "data/inherited_successors.json": (3548, "9b24f53b7d4c405176809e5c4d439c6c7c90b1ad8d6b6fd100da37a19159d3fe"),
     "data/pactrih_scores.csv": (17371, "e0d099a18fa38a68da606ad1ffc34ac1be12761a6c46b25551f0c8b99b53021b"),
-    "interactive/atlas.html": (44581, "a29004ae11a39dfe12a0562022bfd89414c4b95f82d8447d2f91a03c4a0ff78c"),
+    "interactive/atlas.html": (44891, "385b8c4a3282a28c3a4a1429a7d29fabe0db80f7146e70ae7f8a20e1d77bed73"),
     "audits/projection_metadata.json": (25312, "80c03319ef9bd1a9195346cf7c4727d336abf23b8d516e2f75a5ba533fd50399"),
     "data/atlas_reference.json": (10689, "f408ee7eb38a4b4660963b4bf762a46f3c6ea5b08c2318cd454aab85a3b5e7f7"),
 }
@@ -93,8 +94,10 @@ def load_csv(data: bytes, *, expected_count: int | None = EXPECTED_ROWS,
     for row in rows:
         name = row["Character"]
         for axis in AXES:
-            check(re.fullmatch(r"(?:[0-9]|10)", row[axis]) is not None,
-                  f"{name}: {axis} must be an integer in 0..10")
+            try:
+                scale.parse_score(row[axis])
+            except ValueError as exc:
+                raise ValidationError(f"{name}: {axis} must be {scale.DOMAIN}") from exc
         for field, left, right in (("Humane Regard", "P", "A"), ("Moral Structure", "C", "T")):
             try:
                 value = Decimal(row[field])
@@ -166,7 +169,7 @@ def apply_successors(root: Path, rows: list[dict[str, str]]) -> tuple[list[dict[
         name = entry["csv_character"]
         if name not in history:
             row = original[name]
-            history[name] = [{"id": "v12", "scores": [int(row[axis]) for axis in AXES], "description": row["Type"]}]
+            history[name] = [{"id": "v12", "scores": [scale.parse_score(row[axis]) for axis in AXES], "description": row["Type"]}]
         history[name].append({"id": entry["assessment_id"], "scores": [entry["scores"][axis] for axis in AXES],
                               "description": entry["description"]})
     return current, history
@@ -181,7 +184,7 @@ def validate_pair(csv_data: bytes, html_data: bytes, *, root: Path = ROOT) -> tu
         check(isinstance(record, list) and len(record) == 16, f"Atlas row {index}: expected 16 fields")
         check(record[0] == row["Character"], f"Atlas row {index}: identity/order mismatch")
         for offset, axis in enumerate(AXES, 1):
-            check(type(record[offset]) is int and record[offset] == int(row[axis]),
+            check(scale.is_score(record[offset]) and record[offset] == scale.parse_score(row[axis]),
                   f"Atlas row {index}: {axis} mismatch")
         check(record[8] == row["Type"], f"Atlas row {index}: description mismatch")
         check(type(record[14]) is int and UNIT_CODES.get(record[14]) == row["Unit"],

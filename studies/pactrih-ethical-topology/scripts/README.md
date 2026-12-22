@@ -8,7 +8,7 @@ python studies/pactrih-ethical-topology/scripts/validate_scores.py
 python -m unittest discover -s studies/pactrih-ethical-topology/scripts/tests -p 'test_*.py'
 ```
 
-Validation checks independent current-release hashes, the verbatim 100-row prefix and its original v12 source hash, exact embedding parity, formulas, the complete deterministic PCA/Ward/template rebuild, standalone resources, and JavaScript syntax. Tests corrupt scores, descriptions, row order/counts, units, formulas, PCA metadata, encoding and JavaScript. They also test covariance/eigenvector identities, original-coordinate regression, every original cluster membership, exact Ward costs, tie behavior and byte reproducibility. These are explicit study preflight obligations; the global audit currently discovers only `tools/tests`.
+Validation checks independent current-release hashes, the verbatim 100-row prefix and its original v12 source hash, exact embedding parity, formulas, the complete deterministic PCA/Ward/template rebuild, standalone resources, and JavaScript syntax. Tests corrupt scores, descriptions, row order/counts, units, formulas, PCA metadata, encoding and JavaScript. They also test covariance/eigenvector identities, original-coordinate regression, every original cluster membership, exact Ward costs, tie behavior and byte reproducibility. Half-point tests build [a disposable copy of the study](tests/half_point_fixture.py) with two synthetic profiles and publish it through the real release path. No canonical file is touched. These are explicit study preflight obligations; the global audit currently discovers only `tools/tests`.
 
 ## Deterministic projection specification
 
@@ -29,8 +29,9 @@ The fitted means, loadings, eigenvalues and explained-variance ratios are in
 [projection_metadata.json](../audits/projection_metadata.json).
 
 **Ward.** Agglomerate the pair with the smallest increase in within-cluster
-sum of squared errors, `nA*nB/(nA+nB) * ||meanA-meanB||²`. Integer axis sums and
-member counts produce exact rational costs. Equal costs are resolved by the
+sum of squared errors, `nA*nB/(nA+nB) * ||meanA-meanB||²`. Axis sums are kept as whole numbers
+of half points, so they and the member counts produce exact rational costs. For
+whole scores the costs equal those of earlier releases. Equal costs are resolved by the
 lexicographic pair of sorted Unicode subject-name tuples. This rule does not
 depend on the incidental CSV order. Cuts stop at exactly 8, 10 or 12 active
 clusters; exact rational costs and node membership counts are retained in the
@@ -101,7 +102,7 @@ Scores come only from a `REVIEWED` assessment in `maintenance/assessments/`. Nev
    CHROME_PATH=/path/to/chrome node studies/pactrih-ethical-topology/scripts/check_atlas_browser.js OUTPUT_DIR
    ```
 
-   [check_atlas_browser.js](check_atlas_browser.js) covers the views, filters, marker shapes, search, selection, radar, every scoped name, neighbors, labels, tooltip and clear, and fails on a page error or an outside request. Look at the screenshots it saves and inspect the v12 and subsequent values for any corrected character.
+   [check_atlas_browser.js](check_atlas_browser.js) covers the views, filters, marker shapes, search, selection, radar, every scoped name, neighbors, labels, tooltip and clear, and fails on a page error or an outside request. To see half points in the atlas, run `python studies/pactrih-ethical-topology/scripts/tests/half_point_fixture.py EMPTY_DIR`, then the same check on the copy it builds. Look at the screenshots it saves and inspect the v12 and subsequent values for any corrected character.
 4. Rewrite [BROWSER_ACCEPTANCE.md](../audits/BROWSER_ACCEPTANCE.md) with the atlas SHA-256, the environment and what you saw.
 5. Run `publish_release.py --refresh` to update the manifest's file fingerprints. Repeat it after any later edit to a listed file.
 6. Run the three commands at the top of this page, then the repository's author preflight. The validator refuses an atlas whose hash the browser record does not name.

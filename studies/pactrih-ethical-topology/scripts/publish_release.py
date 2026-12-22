@@ -96,11 +96,12 @@ def released_csv(data: bytes, assessments: list[dict], types: dict[str, str], *,
         if published_ids is not None:
             if record["assessment_id"] in published_ids:
                 continue
-        elif name in position and all(int(rows[position[name] - 1][axis]) == scores[axis] for axis in scores):
+        elif name in position and all(rows[position[name] - 1][axis] == str(scores[axis]) for axis in scores):
             continue
         line = csv_line({"Character": name, **{axis: str(value) for axis, value in scores.items()},
-                         "Type": description(name, types), "Humane Regard": f"{(scores['P'] + scores['A']) / 2:.1f}",
-                         "Moral Structure": f"{(scores['C'] + scores['T']) / 2:.1f}", "Unit": "Character"})
+                         "Type": description(name, types),
+                         "Humane Regard": validator.scale.mean_text(scores["P"], scores["A"]),
+                         "Moral Structure": validator.scale.mean_text(scores["C"], scores["T"]), "Unit": "Character"})
         target = position.get(record["replaces"])
         if target is None:
             check(name not in position, f"{name}: the published row differs and this assessment does not supersede it")
