@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN event and world records"
-source_boundary: "W01 through T06"
+source_boundary: "W01 through T07"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_LOOP_BATTLE_AND_WORLD_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -173,3 +173,32 @@ Kiriya spends the remaining gun rounds; Rita displaces him, kills the approachin
 **MEM27–31 · T06 accounts, paraphrase.** 27 P341–342 Kiriya on IT01 tea and aid and IT02 PT, PARTLY_CORROBORATED S14 P104–112, 136–144, 394–396; motives his. 28 P395–399 Ferrell's recurrent phrase UNCORROBORATED, Kiriya interprets. 29 P362, 409 his memory of potatoes CORROBORATED_BY_TEXT S14 P523–542 IT03; no evidence of shared memory. 30 P427 school help BACKSTORY, 31 P440 ヨナバル's earlier complaints; new details UNCORROBORATED, rejection previously reported S14 P526. C28–31.
 
 **W25–27 M ACCOUNT_BY_CHARACTER.** P299 准士官 Rita and reported ＵＳ arrangements vs choice of venue; P315–322 crowned wolf, 第四中隊 and 第十七中隊 rivalry linked to rugby, morale and meal quality partly hearsay. P393–394 Kiriya's view of duty vs crowd betting and attempts to exclude interruption; no formal license or punishment shown. P426 フラワーライン base reportedly three years old. **LP02** P297/330, 371–402 successful narrow anticipation, changed conditions defeat wider plan; counterinstance gate P129–143 still succeeds. C28–29.
+
+## [T07](readings/AYNIK_LN_T07_DEEP_READING.md) · LN MAIN · S16 · PL12–13
+
+**ITB03 STATED_COUNT** P454–480, 590. Kiriya samples five occasions. 157 repetitions by circuit 158. No enumeration of the omitted lives; intervals of 11, 13, 31 and 4 between stated ordinals. Starts unknown, no depicted reset landing or evidence of observers of a return. P0001 likely subject of abbreviated casualty lines by parallelism, no named killer. Carry supported across block, exact adjacent transfer unknown.
+
+| Local ID · battle · clock · ending | Presented course by Kiriya, counts in source form |
+|---|---|
+| IT07 SUMMARY_ONLY BT07 CT18 RST06 | 九十九周め P454–455 戦死 at 45 minutes. No other details. |
+| IT08 SUMMARY_ONLY BT08 CT19 RST07 | 百十周め P459–463. Breakdown blamed on ヨナバル, quoted fragment, dies. 57 minutes ＫＩＡ probably Kiriya by pattern; subject omitted, could time ヨナバル. No verified simultaneity. |
+| IT09 SUMMARY_ONLY BT09 CT20 RST08 | 百二十三周め P467–469 headaches since about 50. 61 minutes ＫＩＡ. Compare IT01 S14 P55 at same minute, Kiriya then conscious. |
+| IT10 SUMMARY_ONLY BT10 CT21 RST09 | 百五十四周め P473–476 awareness interrupts at 80 minutes; explicit denial of own death, no exit, no direct observation past interruption. LR11 C33. |
+| IT11 ESTABLISHED as depicted BT11 CT22 | 百五十八周め P480. P485–486 north end コトイウシ島 concealed before action, five minutes to signal. P584 72 minutes into battle. Still in progress P603. No ending inferred. |
+
+**LR11–14.** P474 死ななかった and denial of escape STATED_BY_CHARACTER. Strong counterexample to own death as necessary, no positive rule. P543–544 unchanged body and altered ＯＳ BELIEVED, relative improvement supported FK14–16, no biological proof. P580 shared time lost BELIEVED by Kiriya; next day formulation does not date every reset. P585, 592 expects losses erased in hours and further todays, no proof. P603 opens other knowledge without establishing its basis. Q05, 11, 13–14.
+
+**BT11 IT11.** Platoon waits P485–522, ヨナバル and Ferrell. **DIV15/FK14** P523–534 familiar opening vs BT01 S14 P26–34, BT02 S14 P451–459. Kiriya takes initiative, avoids projectile, disregards leader, judges surprise thwarted. BOTH likely experience and trained reaction; target and changed trajectory unknown. **FK15** P547–549 reports three enemies through dust, then rescues one man and downs another enemy with one blow. Weapon success supported by P481, 514, 548. **DIV16/FK16** role reversal P548–568 vs S14 P82–115. New recipient ムラタ, conversation works to restore speech, injury contribution possible. No claim of same local event.
+
+**BT11 continued.** Fourth Company presence implies contact with main body and failing line to Kiriya P551. Rita's support and morale effect P573–578. **DIV17** P584–586 vs IT01 S14 P33, 107. Four named ＫＩＡ, seven wounded, none missing, exact reporting group uncertain. Platoon holds, rotor audible, Ferrell covers Kiriya, leader silent. Changed actions, support timing or ordinary variation possible. No full company count. **FK17/DIV18** P587–603 vs S14 P160–179: recognized opponent, different ammunition situation, deliberate approach with axe, understandable speech this time, no result or established signal trigger. No identification with P525 required. C35–39.
+
+| T07 memory · narration unless noted · PARAPHRASE | Earlier horizon and limits |
+|---|---|
+| MEM32 IT09 | P468 headache onset 五十周くらい and doctor's medicine. REVEALED_NOT_NEW onset, complaint PARTLY_CORROBORATED by P333. Q12, R27 |
+| MEM33–34 IT11 | P493 ヨナバル's spoken first engagement and P503 Kiriya at school before deployment. School background corroborated S14 P442, other details UNCORROBORATED, no demonstrated cross-carry by 3. P538 Kiriya remembers advice but cannot identify source. C34 |
+| MEM35 IT11 | P559, 581 one rescue, tea and promise. CORROBORATED_BY_TEXT IT01 S14 P82–115, 136–144 for encounter. Exclusivity less certain. C36 |
+| MEM36 IT11 | P585 ニジョー and poster, マーイエ's origin. REVEALED_NOT_NEW, S14 P193 and S16 P408 confirm poster context only. C37 |
+| MEM37 IT11 | P588–590 attacker and three charges PARTLY_CORROBORATED IT01 S14 P160–179; deflection at P174, outcome unknown. S14 P123–133 already anticipated death from existing injury. C38 |
+| MEM38 IT11 | P595 unfinished detective story PARTLY_CORROBORATED S14 P183–185, 223–226, 412. Nearly a year felt, compare P503 half a year since school and figurative century here. C38 |
+
+**W28–31 IT11 ACCOUNT_BY_CHARACTER.** P481–484 タングステンカーバイドのバトルアクス credited to Rita, P217 fabrication by シャスタ. Durability, weapon failures and sword anecdote per Kiriya. P514 Ferrell's rule of thumb favors 射撃, distinct from platoon leader's order P529. P541–542 三〇一師団装甲化歩兵第十二連隊第三大隊第十七中隊, オキナワ origin and operation 25,000 vs 146 exposed. 捨て石 is Kiriya's inference; orders and commanders' knowledge uncertain. P553–559 communication, hypothetical patent rights only. P574–578 guided air support, restored momentum and public image assessed by Kiriya; no independent measure. **LP03** ends by elapsed time P455, 463, 469 then different event P474 and continuing action P584. Selection limits trend. C33.

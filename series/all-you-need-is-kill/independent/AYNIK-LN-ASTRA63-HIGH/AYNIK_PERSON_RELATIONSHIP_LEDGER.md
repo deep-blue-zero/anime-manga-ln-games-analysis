@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN person records only"
-source_boundary: "W01 through T06"
+source_boundary: "W01 through T07"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -188,3 +188,26 @@ Current morning in Kiriya's narration. Earlier events linked through MEM04–06 
 **M E64 7 → 15** restrains, offers food, defends P356–368, 402, 412. **E65 15 → 7** cites grievance, rejects settlement P359, 367. **E66 7 → 1** glance, signal, intervention, acknowledgment of strength, personal offer P361–365, 402, 424, 436–439. **E67 1 → 7** excuses, returns food, compares to 8, refuses P362, 377, 427, 447. No evidence she remembers IT03. **E68–69** 1 → 8 P427 summer help BACKSTORY, 3 → 1 P440 complaints UNPLACED.
 
 **A21/X25 M** 15 → 1 兄ちゃん P312, てめえ P320, sarcastic ジェントルマン様 P331, 小僧 P369. 1 → 15 きみ P345:2–3 spoken vs P387, 391 private. **A22/X26** 7 → 15 あたし P364, intensified よしなさいってば P368; → 1 兵隊さん P420, あなた P424, 432, あたし P439. **A23/X27** 1 → 7 clipped わかってる P414, maxim P429, 悪いけど P447 echoes P349 to 15; likely 7's バカ P449. **X28** 1 names himself at P347, 362, 445 for authority, blame and limitation. Do not transfer private voice to public exchange.
+
+## [T07](readings/AYNIK_LN_T07_DEEP_READING.md) · LN MAIN · S16
+
+**PE07 · A · 2026-12-21.** P0016 ムラタ・コゴロー上等兵 P564, Fourth Company by P551, 556, 563. Keep separate from P0015 without direct identification. P0017 タナカ, P0018 マーイエ, P0019 ウベ, P0020 ニジョー P584–585. 16 DEFERRED_EVIDENCE one named interaction, 17–20 DEFERRED_EVIDENCE brief memories or list. Revisit any on new interaction. Preserve 1, 2, 3, 5 pending, 2 reopened for knowledge P603. Other unnamed officers, doctor and instructor kept by role. No additional verified carrier.
+
+| Occurrence · subject · Kiriya focalizes | Change and access |
+|---|---|
+| IT08 S47/K47 · 3 | P460–462 line collapse ascribed to him, fragment addressed to 1 then death. No demonstrated knowledge of murderer in book or return. |
+| IT09 S48/K48 · 1; IT10 S49/K49 · 1 | P468 burden and fear of persistence, cause UNKNOWN. P474–476 reports surviving and still trapped, brief resignation. C33 |
+| IT11 S50/K50 · 1 | P481, 486, 498–503 practised and tense despite giving an impression of calm; remembers school. C34 |
+| S51/K51 · 3 | P487–511 notices difference since yesterday, comments on axe and Rita, jokes. No proof of prior-pass knowledge. |
+| S52/K52 · 5 | P514–522 claims knowledge of competence but not origin, advises and interrupts banter. P532–534 apparent recognition of battlefield usefulness through 1's interpretation. P586 support. C35 |
+| S53/K53 · 1 | P524–546 chooses over leader's objection, fears, judges self and company, imagines enduring recurrence. CONCEALS noncompliance. C34–35 |
+| S54/K54 · 16 | P548–568 displaced, slow to speak then trades replies, names self, parts. Distress per observer, later outcome unknown. C36 |
+| S55/K55 · 1 | P572–582 relief at Rita, speculates about love and shared time, remembers one encounter. C37 |
+| S56/K56 · 1 | P584–598 deliberate painful recall of four men, recognizes target by memory, intends private milestone. No confirmation by another. C38 |
+| S57/K57 · 2; K58 · 1 | P573–578 combat as observed. P599–603 she asks, he hears. SUSPECTS recurrence plausible for 2, actual memory UNKNOWN. No reply. C39 |
+
+**E70–71 IT08** 1 → 3 assigns blame P460; 3 → 1 failing address P461. No such loss assigned to IT11. **E72–73 IT11** 3 → 1 personal advice and concern become teasing P487–510; 1 → 3 evasive agreement and correction P488–511. **E74–75** 5 → 3 mocks his desire for reassurance P516–522; 3 → 5 asks for warmth. **E76–77** 5 → 1 affirmation, caution and cover P514, 586; 1 → 5 acknowledges, seeks response, isolates him as useful P515, 532–535. **E78–79** leader → 1 objection then silence P529, 586; 1 → leader feigned compliance P530.
+
+**E80–81 IT11** 1 → 16 saves, needles, claims debt, wishes luck P548–568; 16 → 1 hostile response, self-identification and fist touch. No prior bond assumed. **E82** 1 → 2 applies her example, feels relief, contemplates unreturned attachment P559, 576–581. **E83** 2 → likely 1 asks count P603; no romantic inference. **E84** 1 → 17–20 resolves to remember even those he barely knew P585. No reciprocal knowledge.
+
+**A24/X29 IT08** 3 → 1 ケイジ P461 broken phrase. **A25/X30 IT11** 3 → 1 おまえさん P491, calls Rita 電波スキー P489. 1 → 3 そうですね P488, 490, 498, 500; corrective です P511. **A26/X31** 5 → 1 おめえ, キリヤ P514; 5 → 3 ヨナバル P516, 3 → 5 なんすか P517, 軍曹 P519. **A27/X32** 1 → 16 あんた P556 then introduction P565, 16 → 1 てめえ P560, name and rank P564, insult P566. **A28/X33** 1's private あの人 P581 vs three public and private labels in narration P602, 2's spoken おまえ P603. Compare IT01 S14 P137–142; no recalled address implied.

@@ -16,7 +16,7 @@ do_not_use_as_current_authority: true
 
 # AYNIK-LN-ASTRA63-HIGH
 
-**Local admission OPEN · continuous_sequential · active · accepted LN-T06 · next LN-T07 after commit.**
+**Local admission OPEN · continuous_sequential · active · accepted LN-T07 · next LN-T08 after commit.**
 
 The owner authorized this independent, chapter-bounded reading from LN-T01 through LN-T15 with no routine confirmation between tranches. Its sole witness is the unnumbered Japanese novel AYNIK-LN-JP-W01. Follow the [single project entrypoint](../../CURRENT_STATE_AND_CORPUS_MAP.md), [method](../../AYNIK_ANALYTICAL_METHOD.md), [architecture](../../AYNIK_SYNTHESIS_ARCHITECTURE.md#independent-novel-stage) and [common partition](../../AYNIK_SOURCE_INVENTORY.md#tranches). Framework revision `29c56129143f40453ff0f2bdb5f73dbafac809f8` passed its exact audit. Experimental branch `agent/aynik-ln-astra63` incorporated its merge `4a80bef0dc214089fe74e6cf55d69ba8eb899b9f` before opening. Same framework and evidence controls. This file records one noncurrent contribution. No authority to consult the other reading, change shared ledgers, merge, publish a separate PR or reconcile the campaigns.
 
@@ -75,3 +75,9 @@ NONE → T01 ADMITTED, inspection pending. S03, S04, S13 and S14 P1–179 only. 
 2026-12-21 · T05 `214729a26bdc2f687e80e3145c5f6f41d52c5f14`. Source, reserve, prior freeze and map verified. PRIOR_EXPOSURE_POSSIBLE. Fresh B `ses_d643a5300ffeabWdYPb25RBkaW`, C `ses_d6439f6f3ffeUgliq19JWZLARN`, same A. Astra High, probes including enlarged glyph and bounded isolation verified.
 
 **W01 S16 P272–450 · ADMITTED → INSPECTED_FOR_DECLARED_SCOPE → accepted within run.** All three read the full section. B examined the first quarrel, timing and agency. C compared the awakening, remembered deaths and counts independently before reviewing all five drafts. [Conditional acceptance, verified revisions and ledger updates](readings/AYNIK_LN_T06_DEEP_READING.md#ledger-update-manifest--t06). M continues; preceding battle only reported. F01/04/05 untested, F06 frozen. Cumulative 1,185 paragraphs, 55,282 base characters and 1,189 ruby pairs. No contextual images. Precommit estimate A $35.98 cumulative, T06 B $0.16 and C $1.30, $43.81 all roles including setup. Next S16 P451–603 only, chapter 2 checkpoint.
+
+## T07 transaction
+
+2026-12-21 · T06 `c5584b877bf6c4d48a89a3bca04c64d90a19301c`. Verified controls, prior exit, map and source. PRIOR_EXPOSURE_POSSIBLE. Same A, fresh B `ses_d64324882ffeg5OakX4X48WYvQ`, C `ses_d6431df4affeZrOiKuaGRFAspP`, verified Astra High, isolated packet and enlarged glyph probes.
+
+**W01 S16 P451–603 · ADMITTED → INSPECTED_FOR_DECLARED_SCOPE → accepted within run.** All three read the complete packet. B tested nondeath, recognition and tactical change. C inspected both endings and the rescue before challenging drafts. [Conditional acceptance, verified revisions and chapter exit](readings/AYNIK_LN_T07_DEEP_READING.md#ledger-update-manifest--t07). IT11 ongoing, question unanswered. F01 partial, F04 untested, F05–06 against, F07 frozen. S03–04, 13–16 complete. Cumulative 1,338 paragraphs, 61,989 base characters, 1,343 ruby pairs. No illustration in context. Precommit sample A $40.44 cumulative, T07 B $0.26 and C $1.15, $49.69 all roles including setup. Main advanced outside framework and series. Next S17 and S18 P1–214 under continuing controls.

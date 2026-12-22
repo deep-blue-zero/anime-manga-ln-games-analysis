@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN prose and apparatus observations"
-source_boundary: "W01 through T06"
+source_boundary: "W01 through T07"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -124,3 +124,18 @@ do_not_use_as_current_authority: true
 | T06b–d M | P304 isolated ぱく, bean P302 vs shrimp P372. P394:65–66 殴れ repeated in a crowd paragraph, P396:2–8 一秒を切り刻め isolated, P399:63–65 十コマ. P403:2–7 目をさました after double dash without paperback FP01. |
 
 **SF15–17.** P333, 444 V losses recalled, P333:159–161 偏頭痛 self-report in M; no diagnosis or shared mechanism. M P350 taunt, P355 appraisal, P387–393 counterfactuals vs actual restraint and injury P402. P426–449 interest and invitation without specified conduct. Preserve anger without presuming literal wish or knowledge.
+
+## [T07](readings/AYNIK_LN_T07_DEEP_READING.md) · LN MAIN · S16
+
+**N31–38** correspond in order to coverage rows. IT07–10 abbreviated first-person record, subject elision, embedded voice P461, marked exception at P474. IT11 P480 past introduction into scene, P534 attribution of thought, P542 conjectured staff knowledge, P578–581 broader theory becomes private accommodation. P590 confidence about identity despite uncertainty how. P599–603 hearing precedes attribution, then withheld reply. No direct access to Rita's interior.
+
+| Form | Source and effect |
+|---|---|
+| T07a / RB29 / TERM30 IT07–10 | Distinct fullwidth section numbers ４–７ vs 九十九周め P454:2–6, 百十周め P459:2–5, 百二十三周め P467:2–7, 百五十四周め P473:2–7. P455:11–12r 戦死 → ＫＩＡ vs base P463, 469 then 意識 P474. P461:16–18 もずく surrounded by uneven pauses. |
+| T07b / RB30 / TERM31 IT11 | ８ then 百五十八周め P480:2–7. P481 棘皮 → きよく / ひ. P489:15–18r 基礎訓練 → `Ｐ　　Ｔ` vs S14 P422 base ＰＴ, omits おまえさんに. P494:2–5 実力試験. P506 ゲージツ, P511:13–15 ヨサク. |
+| FP04–05 IT11 | P522 = S14 P451 base, adds 奴 → やつ. P553 echoes S14 P101 shoulder contact, P571 = S14 P173 base and ruby, P599 transposes S14 P167. Repetition can arise from shared practice or stock language; surroundings change. |
+| T07c / RB31 / TERM32 | P534:75–77 使える filled sesame, each character; 古兵 → ふる / つわもの there and P544. P541:27–29 捨て石. P544:23–30r オペレーティング → Ｏ, P544:32–35r システム → Ｓ. P545:63–71 キリング・マシーン, P582:17–18 ＯＳ. Relative bodily continuity, transformed action. |
+| T07d / RB32 / TERM33 | P547:19–22 ずんずん extends FP02. P564:10–12 上等兵. P573:2–3 この two sesame spans as P122 before 今日. P577:31–44 ソルジャ・オブ・ザ・ソルジャ, P578:116–117r 牝犬 → ビツチ revalued, P581:98–100 片想い. |
+| T07e / RB33 / TERM34 | P584:30–32 ＫＩＡ then :40–41r 負傷 → ＷＩＡ, :45–48r 行方不明 → ＭＩＡ, :50–50r 〇 → ゼロ. P586:75–78 独断先行. P590:46–50 百五十七回. 区切り P592:16–18, P595:2–4 bridges interruptions. P603:10–12 何周め asks for the form of the entries. |
+
+**SF18–20.** IT07–10 abbreviated losses and unresolved distress P454–476. IT11 immediate danger, fear, help, casualties and self-judgment P535–568, 584–585. No diagnosis, independent assessment of responsibility or endorsement inferred. P578–581 gendered epithet, speculation and possible affection; no reciprocity demonstrated.
