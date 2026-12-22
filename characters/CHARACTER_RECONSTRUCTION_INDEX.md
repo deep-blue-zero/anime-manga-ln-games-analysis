@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 369; `STALE` 20; `SUPERSEDED` 64
+- Recorded totals: `CANDIDATE` 370; `STALE` 20; `SUPERSEDED` 65
 
 ## Namespaces
 
@@ -43,7 +43,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 3 | 6 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 25 |
 | [`maebashi-witches`](reconstruction_index/maebashi-witches.md) | 1 | 1 |
-| [`makeine`](reconstruction_index/makeine.md) | 2 | 2 |
+| [`makeine`](reconstruction_index/makeine.md) | 3 | 3 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
 | [`medalist`](reconstruction_index/medalist.md) | 2 | 2 |
 | [`monogatari-series`](reconstruction_index/monogatari-series.md) | 2 | 2 |
@@ -67,7 +67,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`sound-euphonium`](reconstruction_index/sound-euphonium.md) | 1 | 1 |
 | [`the-idolmaster`](reconstruction_index/the-idolmaster.md) | 19 | 20 |
 | [`three-days-of-happiness`](reconstruction_index/three-days-of-happiness.md) | 5 | 5 |
-| [`to-be-hero-x`](reconstruction_index/to-be-hero-x.md) | 4 | 4 |
+| [`to-be-hero-x`](reconstruction_index/to-be-hero-x.md) | 4 | 5 |
 | [`tokyo-7th-sisters`](reconstruction_index/tokyo-7th-sisters.md) | 9 | 19 |
 | [`tomozaki`](reconstruction_index/tomozaki.md) | 18 | 22 |
 | [`uma-musume`](reconstruction_index/uma-musume.md) | 1 | 1 |
@@ -272,6 +272,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `lycoris-recoil:tokuda-kazuhiko@novels` | [`lycoris-recoil-tokuda-kazuhiko-novels-monograph-20261128-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-tokuda-kazuhiko-novels-monograph-20261128-01) | `CANDIDATE` | `C` | `9e592d68e2f0be8f35678370e017478d91e01b79` |
 | `lycoris-recoil:yoshimatsu-shinji@television-anime` | [`lycoris-recoil-yoshimatsu-shinji-tv-shorts-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-yoshimatsu-shinji-tv-shorts-monograph-20261127-01) | `STALE` | `B` | `74cfe228d9e6b56b63c7f0a7225a025c230f5357` |
 | `maebashi-witches:tsubaki@anime` | [`maebashi-witches-tsubaki-anime-v2-portrait-model-20261219-01`](reconstruction_index/maebashi-witches.md#maebashi-witches-tsubaki-anime-v2-portrait-model-20261219-01) | `CANDIDATE` | `E` | `07d6c7433c120e2ee7668dac325f66ff0e5faa98` |
+| `makeine:komari-chika@light-novel` | [`makeine-komari-chika-light-novel-monograph-model-v2-ledgers-20261222-01`](reconstruction_index/makeine.md#makeine-komari-chika-light-novel-monograph-model-v2-ledgers-20261222-01) | `CANDIDATE` | `B` | `c85de982b7720ddee8a34a5d0b83caad6bb57282` |
 | `makeine:tsukinoki-koto@anime` | [`makeine-tsukinoki-koto-anime-s01-distributed-20261220-02`](reconstruction_index/makeine.md#makeine-tsukinoki-koto-anime-s01-distributed-20261220-02) | `CANDIDATE` | `C` | `9e6ed1227ae81ba0b7e828280b91cce936e23ee4` |
 | `makeine:yanami-anna@anime` | [`makeine-yanami-anna-anime-s01-distributed-20261220-04`](reconstruction_index/makeine.md#makeine-yanami-anna-anime-s01-distributed-20261220-04) | `CANDIDATE` | `C` | `5c8aa4dac5702b98128fe1f59d6c56176629dd2d` |
 | `mass-effect:commander-shepard@paragon-player-archetype` | [`mass-effect-paragon-shepard-archetype-20261023-01`](reconstruction_index/mass-effect.md#mass-effect-paragon-shepard-archetype-20261023-01) | `CANDIDATE` | `D` | `c5166e2059fd671dcaac2283fd72b4c04f88be06` |
@@ -481,8 +482,9 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `three-days-of-happiness:shinbashi@original-novel` | [`three-days-of-happiness-shinbashi-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-shinbashi-original-novel-monograph-20261119-01) | `CANDIDATE` | `E` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
 | `three-days-of-happiness:substitute-watcher@original-novel` | [`three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01`](reconstruction_index/three-days-of-happiness.md#three-days-of-happiness-substitute-watcher-original-novel-monograph-20261119-01) | `CANDIDATE` | `E` | `92f1c00e429f2da8672403dd3afd8187d375381a` |
 | `to-be-hero-x:dragon-boy@animated-series` | [`to-be-hero-x-dragon-boy-animated-series-specialist-13-20261209-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-dragon-boy-animated-series-specialist-13-20261209-01) | `CANDIDATE` | `C` | `7b816be6bcb46277895c1b32064d951527bc2313` |
-| `to-be-hero-x:ghostblade@animated-series` | [`to-be-hero-x-ghostblade-animated-series-specialist-11-readings-20261205-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-ghostblade-animated-series-specialist-11-readings-20261205-01) | `CANDIDATE` | `C` | `d141989da13162e13d53a68b87a405e82837dfde` |
-| `to-be-hero-x:queen@animated-series` | [`to-be-hero-x-queen-animated-series-specialist-09-20261122-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-queen-animated-series-specialist-09-20261122-01) | `STALE` | `C` | `38adfd7641eb51ac75f475b3e81edd1f65ab11b8` |
+| `to-be-hero-x:ghostblade@animated-series` | [`to-be-hero-x-ghostblade-animated-series-specialist-11-readings-20261205-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-ghostblade-animated-series-specialist-11-readings-20261205-01) | `STALE` | `C` | `d141989da13162e13d53a68b87a405e82837dfde` |
+| `to-be-hero-x:queen@animated-series` | [`to-be-hero-x-queen-animated-series-specialist-09-qr-20261222-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-queen-animated-series-specialist-09-qr-20261222-01) | `CANDIDATE` | `C` | `c85de982b7720ddee8a34a5d0b83caad6bb57282` |
+| `to-be-hero-x:queen@animated-series` | [`to-be-hero-x-queen-animated-series-specialist-09-20261122-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-queen-animated-series-specialist-09-20261122-01) | `SUPERSEDED` | `C` | `38adfd7641eb51ac75f475b3e81edd1f65ab11b8` |
 | `to-be-hero-x:x@animated-series` | [`to-be-hero-x-x-anime-s01e11-e24-monograph-20261026-01`](reconstruction_index/to-be-hero-x.md#to-be-hero-x-x-anime-s01e11-e24-monograph-20261026-01) | `STALE` | `E` | `f79e49071be39667e2fc5d5be5a5f3e9ae503589` |
 | `tokyo-7th-sisters:aihara-miu@game` | [`tokyo-7th-sisters-aihara-miu-game-b0217-b0232-b0239-b0244-b0246-portfolio-20261124-01`](reconstruction_index/tokyo-7th-sisters.md#tokyo-7th-sisters-aihara-miu-game-b0217-b0232-b0239-b0244-b0246-portfolio-20261124-01) | `CANDIDATE` | `E` | `4e7e052152666f2e967e2b9049331905a7fb4c12` |
 | `tokyo-7th-sisters:aihara-miu@game` | [`tokyo-7th-sisters-aihara-miu-game-b0217-b0232-b0239-b0244-b0246-portfolio-20261106-01`](reconstruction_index/tokyo-7th-sisters.md#tokyo-7th-sisters-aihara-miu-game-b0217-b0232-b0239-b0244-b0246-portfolio-20261106-01) | `SUPERSEDED` | `E` | `2127e8fa66a1fed340e733fdca0f8b39d131bdc0` |
