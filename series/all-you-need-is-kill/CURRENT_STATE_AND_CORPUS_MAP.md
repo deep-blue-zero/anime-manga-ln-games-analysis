@@ -4,10 +4,10 @@ series: all-you-need-is-kill
 artifact_id: CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 generation: AYNIK-G1
-version: "1.0"
+version: "1.1"
 status: canonical
-authority_scope: "Single INITIAL two-lane light-novel and manga-adaptation route; no narrative or run authority"
-source_boundary: "Japanese novel (one unnumbered volume) and manga-adaptation volumes 01-02 metadata verified; no narrative admission or inspection"
+authority_scope: "INITIAL shared setup for two independent novel readings; no accepted narrative findings"
+source_boundary: "AYNIK-LN-JP-W01 only, LN-T01 through LN-T15. MG 01-02 remain metadata only and closed."
 canonical_home: series/all-you-need-is-kill/CURRENT_STATE_AND_CORPUS_MAP.md
 supersedes: []
 superseded_by: []
@@ -27,17 +27,26 @@ project_initialization:
     - AYNIK_LOOP_BATTLE_AND_WORLD_LEDGER.md
     - AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER.md
     - AYNIK_CLAIM_REVISION_LEDGER.md
-  sequential_analysis_lock: closed
-  next_permitted_operation: NONE_AWAITING_RUN_AUTHORIZATION
+  sequential_analysis_lock: open
+  next_permitted_operation: LN-T01
+sequential_execution:
+  mode: continuous_sequential
+  unit_type: chapter_tranche
+  authorized_start: LN-T01
+  terminal_boundary: LN-T15
+  committed_high_water_mark: NONE
+  next_candidate_operation: LN-T01
+  confirmation_between_units: false
+  run_state: active
 ---
 
 # All You Need Is Kill — current state
 
-**SEQUENTIAL_ANALYSIS_LOCK = CLOSED.** No run exists or is authorized; next narrative operation **NONE_AWAITING_RUN_AUTHORIZATION**. No sequential-execution block exists.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN** for the Japanese novel only. The owner authorized two independent continuous readings and their shared setup on 2026-12-21. The next common operation is **LN-T01**, chapter 1 section 1 with bounded front matter. The narrative ends at LN-T14. LN-T15 closes the [mapped apparatus](AYNIK_SOURCE_INVENTORY.md#tranches). No canonical unit has been accepted. MG remains closed.
 
-Canonical root `series/all-you-need-is-kill/`; identity All You Need Is Kill. The Japanese package title is itself the Latin-script "All You Need Is Kill"; no Japanese-script title is recorded. One work is supplied in two media in two primary-source folders. The novel lane holds one unnumbered light-novel volume, creator metadata 桜坂　洋, publisher metadata 株式会社 集英社; no illustrator, label or date is recorded. The manga lane holds two volumes of a manga adaptation with the same title, creator metadata 桜坂洋, 竹内良輔, 安倍吉俊 and 小畑健 joined in one string, publisher metadata 集英社. Creator roles are not recorded and are not assigned here. AYNIK-G1 is INITIAL procedural authority only; independent foundation review remains required. Canonical metadata is not owner approval or literary analysis.
+Canonical root `series/all-you-need-is-kill/`; identity All You Need Is Kill. The Japanese package title is itself the Latin-script "All You Need Is Kill"; no Japanese-script title is recorded. One work is supplied in two media in two primary-source folders. The novel lane holds one unnumbered light-novel volume, creator metadata 桜坂　洋, publisher metadata 株式会社 集英社; no illustrator, label or date is recorded in the import metadata. The manga lane holds two volumes of a manga adaptation with the same title, creator metadata 桜坂洋, 竹内良輔, 安倍吉俊 and 小畑健 joined in one string, publisher metadata 集英社. Creator roles are not recorded and are not assigned here.
 
-Three Japanese EPUBs are metadata-verified and all unadmitted and uninspected. The import manifests give no image or spine counts. The title and package metadata say nothing about the story. General knowledge, not checked here, describes a soldier who dies in battle and finds the same span of time beginning again, carrying memory and skill forward; that is the expectation the method and ledgers are prepared for, not a finding. Whether events repeat, how often, from what point, what is carried, who else knows or repeats, how repetition ends, which novel passages each manga volume adapts, and whether either lane is complete as supplied are all unverified. Witness binding, spine and chapter mapping, illustration, ruby, script and image checks and Japanese inspection capability remain pending.
+AYNIK-G1 remains INITIAL. The setup operator, independent of the bootstrap producer, reviewed the method, architecture, source controls, producer review and all four schemas. They preserve separate presentation and placement, memory and depiction, stated and verified counts, practice and disposition, disclosure and change, and directed knowledge and relationship states. The review aligned the loop ledger with the claim ledger's exclusion of adaptation knowledge, moved live lock status out of the method and clarified [independent progress and closure](AYNIK_SYNTHESIS_ARCHITECTURE.md#independent-novel-stage). No premise, iteration, person, rule or ending has been established. Retain possible prior exposure as a risk at every frontier.
 
 | Home | Responsibility |
 |---|---|
@@ -52,8 +61,8 @@ Three Japanese EPUBs are metadata-verified and all unadmitted and uninspected. T
 
 The 2014 live-action film adaptation, any other adaptation that may exist, translations, other editions and fan reference sites are excluded. The film is widely known and has its own names, setting, characters and resolution, so it is the main contamination risk, followed by fan summaries of the premise, loop counts and English terminology; that risk is disclosed and tested at each unit and checkpoint. Manga-lane evidence never supplies, corrects or overrides novel-lane evidence. A narrator's summary or count of iterations is that narrator's presentation, and a character's recollection of an earlier iteration is that character's account, not an established event. No readings, dossiers, models, syntheses or simulations exist; reconstruction is NOT_READY.
 
-Next work is independent foundation review and repository validation. A narrative run needs owner-defined units or chapter-bounded tranches, verified sources and gates, and consistent OPEN fields. Publication does not authorize it.
+Use the same AYNIK-LN-MAP-1 receipt and setup revision for both campaigns. The setup operator checked the bound source, structural map, Japanese title page and one isolated image glyph. No narrative was read. Before releasing a tranche, verify the owner's bounded instruction, exact witness, entering freeze, participant capabilities, independence and spend controls. The shared lock alone cannot release evidence.
 
-For future authorized readings, the [standing configuration](AYNIK_SYNTHESIS_ARCHITECTURE.md#independent-loop-and-battle-reading) assigns independent specialist work, critical review and reconciliation within one transaction record.
+For `AYNIK-LN-ASTRA63-HIGH` and `AYNIK-LN-OPUS56-HIGH`, use the [standing configuration](AYNIK_SYNTHESIS_ARCHITECTURE.md#independent-loop-and-battle-reading) in separate sessions and worktrees. Each principal advances only the committed manifest, freezes and ledger projections in that campaign's own `independent/` namespace. Recover the next release from that manifest after checking the shared bounds. Keep all independent outputs noncurrent. Do not exchange findings or inspect the other campaign. Canonical acceptance awaits both freezes and separate owner authorization for reconciliation.
 
 Resume through the method and architecture pair, source controls, the relevant ledgers and live governance. Future novel inspection requires verified Japanese TEXT with ruby and script forms preserved plus STILL_IMAGE for any illustrations and image-rendered text; the manga lane requires STILL_IMAGE plus Japanese TEXT. Only metadata access was used at bootstrap. Reasoning classes and execution ownership are in the architecture.
