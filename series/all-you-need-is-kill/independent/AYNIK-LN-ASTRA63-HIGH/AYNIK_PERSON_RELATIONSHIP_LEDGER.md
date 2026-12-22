@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN person records only"
-source_boundary: "W01 through T01"
+source_boundary: "W01 through T02"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -61,3 +61,30 @@ First records, no predecessors, transferred history or rendered evidence. Valid 
 | X05 | Kiriya on ヨナバル P28; Rita and Kiriya P104–110, 127–131 | Ordinary social irritation in recollection, tea customs and appreciation of sky inside combat. HIGH attribution. No direct calm barracks, leave or romantic scene. |
 
 **Scope event PE01 · A · 2026-12-21:** NONE → these four identities and three directed records; see T01 coverage and W01 locators above. Qualification at T01: 1 and 2 QUALIFIED_PENDING (distinct choices under pressure; seek other interlocutors and ordinary conduct); 3 and 4 DEFERRED_EVIDENCE (thin mediated access; reopen on direct action or speech). No monographs, self-containment or fidelity reviews yet. No new state crosses a boundary by default.
+
+## [T02](readings/AYNIK_LN_T02_DEEP_READING.md) · LN MAIN · UNPLACED
+
+Current morning in Kiriya's narration. Earlier events linked through MEM04–06 only. No carried edge assumed. **P0003** expands to ヨナバル・ジン P197:2–8, enlisted three years earlier than Kiriya, addressed as 伍長 P259:6–7. **P0005** バルトロメ・フェレウ P246:2–11, platoon's 最先任軍曹, effective organizer by report. Same office as P33; potential identity there, no explicit name in P33. **P0002** 准尉 P367:27–28, 統合防疫軍ＵＳ P368. HIGH for reported roles. No new verified ages, nationalities, underlying spellings or carry. **P0006** unnamed staff major 少佐 P314, decides permission P370–378; distinct from the higher 少将 whose complaint is reported P269. Retain temporary role labels for the latter, the company 准尉 counting P308, the platoon leader and the photographer.
+
+| State / knowledge | Event and reason | Channel and limits |
+|---|---|---|
+| S06/K06 · 1 | Wakes relieved, BELIEVES dream P187–191, then SUSPECTS a problem with timing P215–227, 294. KNOWLEDGE change as others contradict his schedule. | SELF_REPORT HIGH, present and MEM04. Apparent bodily continuity broken relative to S05, mechanism unknown C07. |
+| K07 · 1 → 5 | P252–255 anticipates security problem from MEM05; gives vague answer to surprised sergeant. | HIGH omission; possible CONCEALS, also genuine doubt. No proof of complete foreknowledge. |
+| S07/K08 · 1 | During PT, boredom and physical constraint prompt observation; BELIEVES identity from position P322–336, face previously unseen P348, 352, voice recognized P373. Revises judgment P397. | SELF_REPORT HIGH, RELATIONSHIP, situational. No evidence of gained combat skill. C08–09 |
+| S08/K09 · 2 | At exercise notices scrutiny, requests entry, quietly asks about it P354–389. KNOWS he was looking by observation. | OBSERVATION HIGH, ROLE and direct speech; motive beyond this OPEN. The public キリヤ P392 postdates her approach, no proof she knows his name earlier. |
+| S09 · 3 | Calm admission, objections, mock illness, frustration P249–250, 258–268, 281–289 | OBSERVATION HIGH, temporary resistance to discipline. Humor and genuine annoyance can coexist. C10 |
+| S10 · 5 and S11 · 6 | 5 communicates an order he says he cannot alter P257–285; 6 objects, consents and departs P374–394. | ROLE constraints, HIGH conduct. Kiriya reads deflation in the major. Unknown prior plan. C10 |
+
+| Directed event | Expression, response, private limit |
+|---|---|
+| E04 · 3 → 1 | Senior asks for another signature, notices alarm, offers low standard for success and mocks his own fitness P195–205, 215–239. Kiriya questions, then pushes back. Reassurance MODERATE, teasing also puts him on edge. |
+| E05 · 1 → 3 | Kiriya accepts the paper P210, disputes date, objects to slurs about the sergeant but is about to resume familiar gossip P238–245. Everyday familiarity HIGH; MEM04 help into the upper bunk cannot be assumed enacted here. Compare E01. |
+| E06 · 1 → 2 | Group resentment possible P348; private comparison and stare P349–355, evasion and apology P388–390. Moves toward tentative favorable judgment P397. HIGH revision, no secure romantic commitment. Compare E03 without importing it. |
+| E07 · 2 → 1 | Returns look, takes nearby place, quietly challenges him, appears unperturbed at reprimand P354–393. Interest in the stare HIGH, special history UNKNOWN. Compare E02. |
+| E08 · 2 → 6; E09 · 6 → 2 | Request, reasoned persistence and thanks vs surprise, objection, assent P366–380. Polite rank observance HIGH; leverage MODERATE. Command power not reversed. |
+| E10 · 5 → 1; E11 · 1 → 5 | Individual water reminder elicits acknowledgement P284–285; independently, Kiriya defends him to 3 P240–242. Consideration plausible; readiness also explains it. |
+| E12 · 5 → 3; E13 · 3 → 5 | Orders repetition and ignores illness; corporal repeats, protests and performs P257–287. Familiar insubordinate style within limits, no clear personal hostility. |
+
+**Address / expression.** A05/X06 3 → 1 ケイジ P195, おまえさん P205, 230; 1 → 3 questioning polite endings P198–204 despite suspicion. A06/X07 5 → 3 ヨナバル伍長 P259 elicits 復唱 P260; 3 shifts from そっすよ P249 to mock 痛いであります P281. A07/X08 2 → 6 自分 and formal permission formula P372–379; 2 → 1 same self-reference but plain questions P385–389. A08/X09 1 → 2 stammer and apology P388–390; compare T01's rougher direct speech under threat. HIGH, audible dialogue, represented English at P373. Changes of situation and knowledge prevent a simple voice-development claim. X10 group recreation: altered posters P193, rivalry and shared drinking expectation P318; no identified poster maker.
+
+**PE02 · A · 2026-12-21.** P0003 DEFERRED_EVIDENCE → QUALIFIED_PENDING on the new everyday relationship and conflict evidence; P0005 QUALIFIED_PENDING for his handling of the order, P0006 DEFERRED_EVIDENCE pending further decisions. Review all on placement. No study or modeling work.

@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN prose and apparatus observations"
-source_boundary: "W01 through T01"
+source_boundary: "W01 through T02"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -40,3 +40,22 @@ do_not_use_as_current_authority: true
 | TERM07a–d | P146:2–9 チーフ・ブリーダ → P146:12–21 カラミティー・ドッグ; P149:2–9 サーバ・アルファ, P149:32–33 ピザ | Sender, addressee confirmed by Rita's reply P150, operational name and delivery wording. W05; no expansion from elsewhere. |
 
 **SF01–03 (MAIN).** Kiriya's narrated generic death contrasts P8–11, retrospective loss of ヨナバル P26–32, and current danger to Kiriya P113–136, 169–179. Ages unstated. Fear of isolation, involuntary motion and concern about visibility connect these passages. Combat effectiveness, reassurance and a grim joke about resources do not establish cruelty, romance or approval of killing. C01/C03/C04. No contextual imagery admitted yet.
+
+## [T02](readings/AYNIK_LN_T02_DEEP_READING.md) · LN MAIN · UNPLACED
+
+**N05–08** in order follow the four T02 coverage rows, Kiriya HIGH. N05 a fiction embedded in narration, the page's content firmer than the claimed occasion of reading. N06 P290 記憶どおり limited by P292 ほとんど; P291 moves into the future on the strength of a remembered curse. N07 P322:40–42 二度め includes the dream. N08 apparent news exposition qualified after the fact P340; P395:2–6 記憶と違う gives the counterexample to P290. The two claims operate at different moments and scales. No access to Rita's thought.
+
+| ID | Source layers | Local consequence and limit |
+|---|---|---|
+| RB06 / TERM08 | P206:35–36r 酒保 → ＰＸ, compact ＰＸ P220, 248 | Narrator and barracks speech share an institutional shorthand for the store. W06. |
+| RB07 / TERM09 | P219:25–28 一九〇〇, readings ヒト / キユウ / マル / マル; P257:43–46 〇九〇〇, first マル; repeated P260 | Separate ruby per digit. ヨナバル gives the party military diction, then must repeat the sergeant's morning order. CT04. |
+| RB08 / TERM10 | P258:25–28r 基礎訓練 → `Ｐ　　Ｔ`, again P322; compact ＰＴ P291. 前支え P298:2–4 | Protest becomes narrated physical ordeal; expanded reading spacing may be compositional. W08. |
+| RB09 / TERM11 | P316:176–177r 戦死 → ＫＩＡ, compact P319 | Kiriya privately imagines an official casualty category for people irritating him. No actual loss or communicated plan. |
+| RB10 | P338:33–35r 戦女神 → ヴアルキリー | Public headline as remembered. P396 borrows divine language for defusing a punishment; possible joking inflation. W09. |
+| RB11 / TERM12 | P344:18–19r 牝犬 → ビツチ alongside クイーン・ビッチ P344:24–31. P351:46–47r 仔犬 → パピー. P366 restores the older label. | Preserve large ツ in ruby vs small ッ in base. Kiriya revises the animal comparison without wholly leaving it behind. Compare RB04. Group's クレイジーリタ電波スキー P189:2–13, 345. |
+| RB12 | P373:29–32r 高速英語 → バーストイングリツシユ | Speed and loanword gloss; the exchange is represented in Japanese. No reconstructed English script. Compare P103. |
+| RB13 | P314 幕舎 → テント; P365 幕 → テン and 舎 → ト | Same shelter term, different ruby segmentation. No semantic difference established. |
+| T02a–c | P304–311 hiragana calls and katakana responses, P328:2–11 isolated imagined title between breaks, P362–364 three miniature paragraphs | Group echo; a private mock title, not a new source; separated beats of Rita's walk and turn. The count reaches an audible eight hundred after shorter forms; no time conversion. |
+| TERM13 | P246 最先任軍曹; P259:6–7 伍長; P269:41–42 少将; P308 准尉; P314 少佐; P367:27–28 准尉 | Distinguish company counter from Rita, and higher complainant from officer granting permission. W08. |
+
+**SF04.** P332–352 Kiriya's gendered assessment and animal comparisons, P354–389 reversal when the person scrutinized speaks. No age or reciprocal attraction inferred. His speculation about recruiting imagery P342 is an argument he imagines making, not evidence of actual policy.

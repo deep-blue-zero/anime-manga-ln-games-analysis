@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN event and world records"
-source_boundary: "W01 through T01"
+source_boundary: "W01 through T02"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_LOOP_BATTLE_AND_WORLD_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -41,3 +41,26 @@ Kiriya spends the remaining gun rounds; Rita displaces him, kills the approachin
 **Earlier accounts, LN MAIN, disclosed T01, PARAPHRASE, REVEALED_NOT_NEW.** MEM01 Kiriya recalls ヨナバル's habits P28 and MEM02 his instructor's remark P63, both narrated; MEM03 Rita reports trouble trusting a book P108 and a novelist's comment P111 in speech. UNCORROBORATED as past incidents. No previous depiction, dated placement, earlier-pass claim or later corroboration at this horizon. See D01–02 and C01–03. The opening loss is retrospectively staged within BT01, not a memory of another traversal.
 
 **Boundary.** No IT, ITB, RST, LR, DIV or FK entry warranted. P133 is a prognosis, P179 a limit on testimony. Check PL01 and Q01–02 on fresh evidence. Nothing here transfers as an invariant.
+
+## [T02](readings/AYNIK_LN_T02_DEEP_READING.md) · LN MAIN · UNPLACED · PL02
+
+**CT04.** Morning before the scheduled first sortie, not Kiriya's initial sortie-day belief P191. ヨナバル denies postponement, drinking planned 一九〇〇 P215–219. フェレウ orders assembly 〇九〇〇 P257, 260 and refers to tomorrow P271, 282; major and Rita agree on the next day's operation P374–375. Distinguish time of assembly from unknown exact awakening time. **CT05.** P291 vs P394: three hours plus thirty minutes expected versus under an hour with no address. No exact finish. **CT06.** オキナワ loss a year and a half earlier P273, war duration about twenty years P339–342 in Kiriya's account. No calendar date.
+
+**Accounts · Kiriya · PARAPHRASE · disclosed here as REVEALED_NOT_NEW, not independently depicted past passes.**
+
+| ID | Remembered sequence | Present check and confidence |
+|---|---|---|
+| MEM04 | Earlier signature in speech P200; private recollection of drinking party, leaving, reading and helping ヨナバル into bed P220–226 | Document missing; paperback content matches, time of access UNCORROBORATED. No new signature shown. C07 |
+| MEM05 | Security consequences and explanation P253, 272–276; previous nonparticipation in conversation P292 | PARTLY_CORROBORATED P254–269, 278, limited by prior cues. Conversation already differs. C07/C10 |
+| MEM06 | Training, lecture and private curse P291–292; second-time formulation P322; earlier absence of exchanged look or Rita joining first specified P395 | UNCORROBORATED as prior event. Major anticipated P291 and observed P314; decorations unconfirmed. Present outcome departs from expectation P354–395. C07–09 |
+| MEM07 | Prior battle called dream P188–196, 352, voice recollected P373 | PARTLY_CORROBORATED as continuity of narration with BT01 P103–111. The face is new P348, 352. The original scene was depicted; its status as lived history remains OPEN. C04/C07 |
+
+**Comparison pending placement.** P252 vs MEM05: Kiriya speaks up with apparent anticipatory knowledge, sergeant notices, training still ordered. P322–395 vs MEM06: looking leads to being noticed; guest joins, training shortened. Possible KNOWLEDGE_CHANGE affecting attention and OTHER_AGENT_CHOICE; chance, mistaken comparison or a separately interested participant also fit. Kiriya registers both differences. No evidence he aimed to change the outcome. P205's multiple deaths are hypothetical; P322's 二度め counts experiences including a dream. Do not promote these to an iteration count, formal DIV/FK, RST or rule record before placement.
+
+**W06 · 酒保 and discipline.** P206–208, 248–269, 276. A custom of stealing liquor, advance responsibility statements and alleged tolerance coexist with a reported threat of penalties. Admission and assembly order directly heard; degree of official complicity uncertain. グルジア強襲作戦 P260 is ヨナバル's language in this dispute. No proof of a named combat operation here. C10.
+
+**W07 · フラワーライン前線基地.** P273–278, 343. Kiriya presents the island's recovery as urgent for トーキョー despite government relocation to ナガノ; reports 25,000 suit troops, a JP request for US participation, dependence on industrial supply and increased scrutiny. His explanation of US motives remains ACCOUNT_BY_CHARACTER. Reported US sequence 北アメリカ防疫戦 → 第二次ヨーロッパ防疫戦 → support in 北アフリカ防疫戦 → Japan. No new depicted battle.
+
+**W08 · training.** P298–316. 前支え demands sustained posture. Kiriya links the emphasis on endurance to mechanical assistance; punitive origin story attributed to others and doubted. Company exercise count 141 in the posture, three platoon leaders standing and commander watching. Compare BT01's 146 assigned: scopes differ; no missing-person inference. The staff major observing is distinct from the general blamed for the order. P315's chain is Kiriya's picture of inaccessible seniority. C10.
+
+**W09 · public Rita.** P337–348. Headlines, possible film project within the story, claim that battles involving her unit account for about half the enemy losses and abusive legends are mediated. P339–340 shifts the counting scope from the unit's reputed achievement in W04 to engagements involving it. No verified fraction, individual kill count, established cruelty or confirmation of the soldiers' propaganda hypothesis. C09.

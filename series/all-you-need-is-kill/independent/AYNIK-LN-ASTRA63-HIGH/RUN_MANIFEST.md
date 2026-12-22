@@ -16,7 +16,7 @@ do_not_use_as_current_authority: true
 
 # AYNIK-LN-ASTRA63-HIGH
 
-**Local admission OPEN · continuous_sequential · active · accepted LN-T01 · next LN-T02 after commit.**
+**Local admission OPEN · continuous_sequential · active · accepted LN-T02 · next LN-T03 after commit.**
 
 The owner authorized this independent, chapter-bounded reading from LN-T01 through LN-T15 with no routine confirmation between tranches. Its sole witness is the unnumbered Japanese novel AYNIK-LN-JP-W01. Follow the [single project entrypoint](../../CURRENT_STATE_AND_CORPUS_MAP.md), [method](../../AYNIK_ANALYTICAL_METHOD.md), [architecture](../../AYNIK_SYNTHESIS_ARCHITECTURE.md#independent-novel-stage) and [common partition](../../AYNIK_SOURCE_INVENTORY.md#tranches). Framework revision `29c56129143f40453ff0f2bdb5f73dbafac809f8` passed its exact audit. Experimental branch `agent/aynik-ln-astra63` incorporated its merge `4a80bef0dc214089fe74e6cf55d69ba8eb899b9f` before opening. Same framework and evidence controls. This file records one noncurrent contribution. No authority to consult the other reading, change shared ledgers, merge, publish a separate PR or reconcile the campaigns.
 
@@ -43,3 +43,11 @@ NONE → T01 ADMITTED, inspection pending. S03, S04, S13 and S14 P1–179 only. 
 **ADMITTED → INSPECTED_FOR_DECLARED_SCOPE → accepted within this run.** All three read every T01 paragraph. A reconciled once after C's conditional acceptance and passage checks. [Full reading, adjudication and ledger manifest](readings/AYNIK_LN_T01_DEEP_READING.md#ledger-update-manifest--t01). The chapter opening, title and caution are now inspected. Narrative coverage S14 P1–179 only. SRC-06 placement OPEN; SRC-03 and contextual images held; SRC-07/08/11/12 boundaries intact. No comparative claim, transferred memory or established recurrence. See Q01–02 and F01. Leave this exit intact.
 
 **Pilot decision.** Runtime estimates through the review and before final corrections: A $13.98 including setup, B $0.37, C $1.01, approximately $15.36 combined. Includes cache, tool continuations and one reported compaction. B separated target identity from causation; C's P23 comparison materially changed the central argument. Final staging and audit overhead accrue to the private record. The next 120,154 base characters include delayed apparatus. Even allowing several times the incremental cost of the pilot per comparable length, the measured run supports continuing under the monitored authorization. Reforecast at chapter exits and spending checkpoints; reserve separate closing and review work. Stop on control failure. No later narrative released before this commit.
+
+## T02 transaction
+
+2026-12-21 · T01 freeze `f990c51cc1c830f66ccf364a37e0931466c80955` retained byte for byte on incorporation of current main in `dc47b3d6d4522b7af19496a3504cffbdc7108e95`; no framework change. About $17.72 cumulative through pilot delivery. A verified the prior exit, source digest and map before release. PRIOR_EXPOSURE_POSSIBLE; committed PL01 OPEN, Q01–02 and F01 only as prospective background. No inherited traversal or presumed death. No later access.
+
+**W01 S14 P180–397 · ADMITTED → INSPECTED_FOR_DECLARED_SCOPE.** Same principal; fresh detached B `ses_d645b4d0cffeIcy30N0ar9WH9C` and C `ses_d645b0c6effeKh22qJdSzpG6r5`. Runtime Astra High and text, script-width, ruby and isolated glyph probes checked separately. All read the release. B tested timing, remembered versus enacted order and changed knowledge; C inspected the comparison before receiving A's reading, ledger deltas and B's positions. [T02 reading and dispositions](readings/AYNIK_LN_T02_DEEP_READING.md#ledger-update-manifest--t02).
+
+**Exit accepted within run.** Minor revisions verified. At review A $19.50 cumulative, T02 B $0.40 and C $0.86; all roles across both tranches approximately $22.14 including preflight. Through S14 P397 plus S03/04/13: 403 paragraphs, 18,983 base characters, 468 ruby pairs. No image release. PL02 open, F01 no opportunity, F02 frozen, Q01–03 pending. Next S14 P398–590 only. All exclusions and holds unchanged.
