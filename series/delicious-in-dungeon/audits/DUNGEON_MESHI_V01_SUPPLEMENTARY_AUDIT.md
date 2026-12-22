@@ -23,7 +23,7 @@ recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 
 ## 1. Audit Mandate, Reviewer Identity, and Inspection Coverage
 
-- **Purpose:** Because Volume 01 (`commit 05fe69e8b97201938131005d45d708d3eb44da99`) was originally drafted and reviewed while the principal and initial reviewer shared the same model family (`Gemini Carbon`), a fresh, completely independent critical reviewer context was dispatched post-closeout under the cross-family review directive to inspect V01's native diagnostic pages and test all material claims without reopening or rewriting frozen V01 artifacts.
+- **Purpose:** Because Volume 01 (originally committed at `05fe69e8b97201938131005d45d708d3eb44da99`, subsequently finalized with PR refinements through `c62bc066` and merged into `main` at `56217c895` while keeping the frozen V01 reading and checkpoint prose intact) was originally drafted and reviewed while the principal and initial reviewer shared the same model family (`Gemini Carbon`), a fresh, completely independent critical reviewer context was dispatched post-closeout under the cross-family review directive to inspect V01's native diagnostic pages and test all material claims without reopening or rewriting frozen V01 artifacts.
 - **Reviewer Configuration & Verified Identity:**
   - *Requested configuration:* `Gemini Carbon (High)` (`dm_critical_reviewer`, isolated read-only context; zero access to `_segregated_unadmitted_bonus/` or unadmitted volumes `V02`–`V14`).
   - *Host runtime verification:* Every planner turn logged `gemini-4-carbon-high`.
