@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 372; `STALE` 20; `SUPERSEDED` 65
+- Recorded totals: `CANDIDATE` 374; `STALE` 19; `SUPERSEDED` 66
 
 ## Namespaces
 
@@ -71,9 +71,9 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`to-be-hero-x`](reconstruction_index/to-be-hero-x.md) | 4 | 5 |
 | [`tokyo-7th-sisters`](reconstruction_index/tokyo-7th-sisters.md) | 9 | 19 |
 | [`tomozaki`](reconstruction_index/tomozaki.md) | 18 | 22 |
-| [`uma-musume`](reconstruction_index/uma-musume.md) | 1 | 1 |
+| [`uma-musume`](reconstruction_index/uma-musume.md) | 2 | 2 |
 | [`wuthering-waves`](reconstruction_index/wuthering-waves.md) | 2 | 2 |
-| [`yuru-camp`](reconstruction_index/yuru-camp.md) | 3 | 3 |
+| [`yuru-camp`](reconstruction_index/yuru-camp.md) | 3 | 4 |
 
 ## Recorded assessments
 
@@ -531,8 +531,10 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `tomozaki:tomozaki@light-novel` | [`tomozaki-tomozaki-ln-v12-model-20261112-01`](reconstruction_index/tomozaki.md#tomozaki-tomozaki-ln-v12-model-20261112-01) | `SUPERSEDED` | `C` | `870de40b0e25fbead978613f8389e8678ff63ee3` |
 | `tomozaki:umayahara-mitsu@light-novel` | [`tomozaki-umayahara-mitsu-ln-v12-model-20261109-01`](reconstruction_index/tomozaki.md#tomozaki-umayahara-mitsu-ln-v12-model-20261109-01) | `CANDIDATE` | `D` | `f582dbbb2a5c31c60868c7e39898268f54e8a6bb` |
 | `uma-musume:okita-trainer@road-to-the-top-film` | [`uma-musume-okita-trainer-road-to-the-top-film-monograph-20261205-01`](reconstruction_index/uma-musume.md#uma-musume-okita-trainer-road-to-the-top-film-monograph-20261205-01) | `CANDIDATE` | `C` | `dc7af9d70563cee14c257405cd51de4b65ad7a88` |
+| `uma-musume:tm-opera-o@road-to-the-top-film` | [`uma-musume-tm-opera-o-road-to-the-top-film-monograph-ledgers-20261222-01`](reconstruction_index/uma-musume.md#uma-musume-tm-opera-o-road-to-the-top-film-monograph-ledgers-20261222-01) | `CANDIDATE` | `C` | `762cf71358e3b36655dc6496066e785c58edba24` |
 | `wuthering-waves:augusta@game` | [`wuthering-waves-augusta-game-pre-av-deep-dive-20261119-01`](reconstruction_index/wuthering-waves.md#wuthering-waves-augusta-game-pre-av-deep-dive-20261119-01) | `CANDIDATE` | `C` | `cc0e909015692aa29cc1629031e516a4824ddc74` |
 | `wuthering-waves:iuno@game` | [`wuthering-waves-iuno-game-pre-av-deep-dive-20261119-01`](reconstruction_index/wuthering-waves.md#wuthering-waves-iuno-game-pre-av-deep-dive-20261119-01) | `CANDIDATE` | `C` | `75f290763feaa7bfef41770ed3991e4245358905` |
-| `yuru-camp:inuyama-aoi@manga` | [`yuru-camp-inuyama-aoi-manga-document04-20261123-01`](reconstruction_index/yuru-camp.md#yuru-camp-inuyama-aoi-manga-document04-20261123-01) | `STALE` | `C` | `7784263021a705eb404494d08711dfc22a6f8d89` |
+| `yuru-camp:inuyama-aoi@manga` | [`yuru-camp-inuyama-aoi-manga-monograph-doc04-doc05-20261222-01`](reconstruction_index/yuru-camp.md#yuru-camp-inuyama-aoi-manga-monograph-doc04-doc05-20261222-01) | `CANDIDATE` | `B` | `762cf71358e3b36655dc6496066e785c58edba24` |
+| `yuru-camp:inuyama-aoi@manga` | [`yuru-camp-inuyama-aoi-manga-document04-20261123-01`](reconstruction_index/yuru-camp.md#yuru-camp-inuyama-aoi-manga-document04-20261123-01) | `SUPERSEDED` | `C` | `7784263021a705eb404494d08711dfc22a6f8d89` |
 | `yuru-camp:kagamihara-nadeshiko@manga` | [`yuru-camp-kagamihara-nadeshiko-manga-document03-20261116-01`](reconstruction_index/yuru-camp.md#yuru-camp-kagamihara-nadeshiko-manga-document03-20261116-01) | `STALE` | `C` | `51d0e99d78a1f60d8d1551a03c58f8e7291e2b27` |
 | `yuru-camp:shima-rin@manga` | [`yuru-camp-shima-rin-manga-v01-v19-synthesis-20261025-01`](reconstruction_index/yuru-camp.md#yuru-camp-shima-rin-manga-v01-v19-synthesis-20261025-01) | `STALE` | `D` | `7a78b2072ed6a322d3c90cf0cedf511685d3e1e8` |
