@@ -96,6 +96,22 @@
         "H": 8
       },
       "description": "Sung Jinwoo protects his family and, increasingly, strangers, and releases a soldier he has no right to keep, but he judges and punishes on his own authority, using people as bait, leverage and conscripted dead."
+    },
+    {
+      "baseline_id": "baseline:queen-to-be-hero-x",
+      "predecessor_id": "baseline:queen-to-be-hero-x",
+      "assessment_id": "assessment:to-be-hero-x:queen@animated-series~inherited-v12.r1",
+      "csv_character": "Queen (To Be Hero X)",
+      "scores": {
+        "P": 7,
+        "A": 6,
+        "C": 7,
+        "T": 8,
+        "R": 6,
+        "I": 3,
+        "H": 3
+      },
+      "description": "Queen pursues reform of hero society and insists on earning every victory herself. Her care is real but reaches a small circle, and her plan to set rules for everyone never asks for their consent."
     }
   ]
 }

@@ -1,5 +1,11 @@
 # PACTRIH Study Changelog
 
+## 2026-12-22 — Dataset v26 / Interactive Atlas v4
+
+- Publish Queen (To Be Hero X) with P7 A6 C7 T8 R6 I3 H3.
+- `assessment:to-be-hero-x:queen@animated-series~inherited-v12.r1` supersedes `baseline:queen-to-be-hero-x`. The v12 row is preserved.
+- Refit the PCA and Ward projection over 132 profiles. Among profiles already published, the cluster changes for 0 at k=8, 0 at k=10 and 1 at k=12.
+
 ## 2026-12-21 — CSV v25 / Interactive Atlas v4
 
 - Publish Laios (Delicious in Dungeon manga, V01–V14) with P8 A6 C7 T5 R7 I3 H4.
