@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN propositions, no canonical promotion"
-source_boundary: "W01 through T11"
+source_boundary: "W01 through T12"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_CLAIM_REVISION_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -239,3 +239,24 @@ do_not_use_as_current_authority: true
 **R50–59 · 2026-12-21.** STRENGTHEN C50 by P24, no retroactive forecast credit; REVISE C12, C19 by P25; REVISE C51 by C62, C65; STRENGTHEN C58 to accepted; STRENGTHEN C60–61 by C66; PRESERVE C39 open cause; REVISE C34–37 by C64 and P16–20; REVISE C29–30 by C67–68; STRENGTHEN C48 skill distinction by P108–112; OPEN C55 application across ITB06. **Q27** surviving communication, endpoint and cause; **Q28** what 159 Rita told him and what 160 Rita can independently infer; **Q29** how the change affects their other commitments. **Q30** meal and battlefield totals vs interrupted early days.
 
 **F04 SUPPORTED** P141 manual inscription only. **F09 CONTRADICTED** for diagnostic recognition device P146, 154–156. P121 skill alone earns nothing. Cause of S16 P603 still open. **F10 SUPPORTED with scope limit** P149, 186, 224–225 positive evidence on 160; H by parallel and prior expectation only. **F11 LOW · PRIOR_EXPOSURE_POSSIBLE · frozen before synopsis:** next diagnostic explanation of failed escape implicates communication still possible beyond known enemy backups because another human is involved. Ordinary missed backup or timing alone against; further return alone no test.
+
+## [T12](readings/AYNIK_LN_T12_DEEP_READING.md) · LN MAIN · S20
+
+**PL23 · 2026-12-21 · A with C review · ACCEPTED IT16 continuation.** P313–316 SUMMARY habit, first waking distinguished from sleep before combat. P317–561 DEPICTED with retrospective comparisons, P531–538 and P560 summary within battle. Yesterday P338, plum P350, 159 occasions of memory P391, introduction P447–449, P309 forward reference. Rival fresh circuit lacks first-day signs or renewed introduction to Rita. No new clock number. P0001 retains past, P0002 can know tea from IT16 P154 alone (compare S14 P104, 108 book and S18 P506–508); P0013 locally unfamiliar with 1, no other new carrier demonstrated. P357, 379, 402, 418 BACKSTORY by report. P455 signals a later vantage, its position OPEN.
+
+| Claim | Route and reading | Rival and test |
+|---|---|---|
+| C70 MEMORY · SELF_REPORT HIGH as report | [Sleep](readings/AYNIK_LN_T12_DEEP_READING.md#what-happens-when-he-gets-some-sleep) P314–334 retained skill, habitual distress, exceptional rest. | Approximate year, selective routine. Compare actual awakenings, no verified physiology. |
+| C71 RELATIONSHIP · INFERENCE MODERATE · PROVISIONAL | [Door](readings/AYNIK_LN_T12_DEEP_READING.md#keeping-the-door) P367–375, 446–455. Pair displaced by singular; emphasis on exclusive return suggests private purpose. | Generous reassurance and ordinary privacy S18 P319, 334–337, 420–423. P510 still pairs them in his speech. Need actual explanation. |
+| C72 DIVERGENCE · OBSERVATION HIGH change / MODERATE cause | [Glass](readings/AYNIK_LN_T12_DEEP_READING.md#the-glass-holds) P384–411. Base attacked; Rita proposes enemy learning. | S14 P657–668, S18 P159–160 prior penetration possible. No direct warning contents. |
+| C73 CHARACTER · INFERENCE HIGH · SUPPORTED locally | [Dead man](readings/AYNIK_LN_T12_DEEP_READING.md#the-last-thing-he-saw) P466–473. Kiriya renews commitment in grief after P16, 128. | Assent under pressure. Test later opportunity and actual control separately. |
+| C74 CHARACTER · INFERENCE MODERATE · CONTESTABLE | [Ordinary people](readings/AYNIK_LN_T12_DEEP_READING.md#ordinary-people) P493–522. Two accounts of responsibility; Kiriya claims personal need and thinks of Rita. | Urgent escape project, defensive explanation to friend, relief from thought P455 vs S18 P497. No diagnosis. |
+| C75 BATTLE · INFERENCE HIGH · SUPPORTED contribution | [Flag](readings/AYNIK_LN_T12_DEEP_READING.md#a-moving-flag) P523–538, 560. Visible leader and partner gather survivors. | Prior organized defense P460, other troops and unseen orders. No sole credit or invincibility. |
+| C76 RELATIONSHIP · INFERENCE HIGH · SUPPORTED reversal | [Photograph](readings/AYNIK_LN_T12_DEEP_READING.md#a-better-photograph) S18 P423 vs P441–454, 539–559. Both supposedly safe interlocutors endangered, receive help. | H expectation local to Rita. No evidence either rescue ultimately succeeds. |
+| C77 ETHICS · INFERENCE MODERATE · PROVISIONAL | P549–559 choice to live strongly implied by conditional question and answer. | Could be asking for reassurance before choosing. Check later testimony, fate and intervention separately. |
+
+**D66–73** P313–316 REVEALED_NOT_NEW habit; P317–339 unexpected lodging; P350–383 gift history and exchange; P384–411 attack, explanation and plan; P424–455 earlier harassment reported, corrected location, unfamiliarity and unexamined insistence; P466–473 death and commitment; P493–522 friend revealed, need asserted; P531–561 collective action, photographer and recovery of front.
+
+**R60–68 · 2026-12-21.** R60 STRENGTHEN C20 practice through memory P316. R61 STRENGTHEN C69 opportunity only P323. R62 REVISE C56 expected safety by C76. R63 PRESERVE C65 failure unexplained. R64 PRESERVE C63 individual pursuit provisional despite P400. R65 STRENGTHEN C37 by response to ニジョー C73, now with no intended next practice. R66 STRENGTHEN C64 by P539. R67 REVISE C61 by actual aid P406 and singular reply P375, synchronization still open. R68 PRESERVE C40: recognition of photographer P542 gives no new evidence of responsibility for PT. **Q31** room, future and later narrator; **Q32** casualties, friends and photographer; **Q33** significance of needing the battlefield.
+
+**F11 NO_DIAGNOSTIC_OPPORTUNITY** P398–411 enemy adaptation compatible with several routes, P538 ordinary structure. Retain LOW. **F12 LOW · PRIOR_EXPOSURE_POSSIBLE · frozen before synopsis** next diagnostic explanation of the entry ban or singular assurance indicates Rita already anticipates a future Kiriya reaches without her. Mere risk of death or privacy alone against; silence untested.

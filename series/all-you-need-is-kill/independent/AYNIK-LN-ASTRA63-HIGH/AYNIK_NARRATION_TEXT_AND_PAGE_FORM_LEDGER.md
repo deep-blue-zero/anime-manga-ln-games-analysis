@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN prose and apparatus observations"
-source_boundary: "W01 through T11"
+source_boundary: "W01 through T12"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -201,3 +201,18 @@ do_not_use_as_current_authority: true
 | FP20 | Exact base/ruby repeats include S16 P526–529, 531–533 → P8–11, 13–15; S16 P521 → P45, P599 → P56; S18 P503 → P150. S16 P394 → P302 crowd variation. |
 
 **SF31–33** P16–25 death anxiety and bodily memory; P91–141 combat claims and interruption; P156–188 touch, request for release, attraction and loneliness. P299–306 public competition and gendered heckling. Separate perspectives and avoid imputing mutual intent.
+
+## [T12](readings/AYNIK_LN_T12_DEEP_READING.md) · LN MAIN · S20 · IT16 except stated recall
+
+**N81–92** follow twelve coverage rows. P313–316 earlier habit vs P317 particular awakening; P338 impressions, P354 self-correction, P387–388 reversed explanation, P455 hindsight with no position assigned. P482 reconstruction, P491–493 bodily anticipation, P519 unsaid addition, P530–538 summary and apostrophe, P559–560 cut to larger scale. No direct Rita interior.
+
+| Record | Form |
+|---|---|
+| T12a / TERM52 / FP21 | P311 ３, P314–315 ＤＪ. P315:6–7 しょ and P315:32–35 ほうめん as cues, P315:38–39 左手. P316:104–105 小脳. P323:2–8 スカイラウンジ. P332:2–3 一年 felt. |
+| T12b / TERM53 / RB54 | P346:12–21 モーニング・コーヒー, P355:29–34 合成フレーバ, P360:79–83 陶器できた retained. P367:24–31 グリーン・ティー. P374:13–14 戦争, P374:22–26 きみとぼく vs P375:7–13 おまえがいれば. P379 爺 → じい. |
+| T12c / TERM54 / RB55–56 | P389:51–54 グリーン. P390:5–6 敵 / 襲 → てき / しゆう. P391:19–23 百五十九回. P409:8–10r 格納庫 → ハンガ then base ハンガ, ＵＳ, ＪＰ. P424:86–90 ネイティブ. P428:11–13 ＭＩＴ. |
+| T12d / FP22 | P446:2–4 自分か, P446:19–20 誰も, P447:73–77 このループ, P449:10–15 はじめまして, P455:2–5 このとき. P458 ４. P461:32–36 第十七部隊, P461:79–84 十二分三十秒. P464:76–80 ヤバすぎて. P465:78–80 ＫＩＡ also P482. |
+| T12e / TERM55 / RB57 | P503:15–19 戦術的撤退. P514:2–3 vs P516:5–6 戦場. P518:2–3 適応. P523:38–49r ヘッドアップディスプレイ → Ｈ　　　Ｕ　　　Ｄ. P525:93–96 ファック four times. P528 exact S16 P360, common response. |
+| T12f / RB58–60 / FP23 | P531:20–21 旗 / 印 → はた / じるし. P538:37–39 ジルバ, P538:91–95 アンテナ搭 as printed, P538:120–121r 牝犬 → ビツチ and P538:125–126r 騎士 → ナイト. P542:51–52 ＰＴ. P546:20–21 准 / 尉 → じゆん / い vs P68. P546:30–37 ピューリッツァ賞. P551:40–41 ＥＲ. P557:2–7 生き残ったら, P558:2–3 約束, P559:2–5 鉄面女王. P560:8–13 二時間あまり. |
+
+**SF34–37** P317–339 overnight proximity, no prior conduct shown; P424–435 stereotyping and reported coercion; P465–493 casualty, magazine and possible injury, inferred agency; P539–559 pressured decision under immediate danger. Preserve uncertainty about assent and result.

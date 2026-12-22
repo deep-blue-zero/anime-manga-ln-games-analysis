@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN person records only"
-source_boundary: "W01 through T11"
+source_boundary: "W01 through T12"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -289,3 +289,24 @@ Current morning in Kiriya's narration. Earlier events linked through MEM04–06 
 **E138–143 IT15** P29–45 5 → 3 recollection and warning, 3 → 5 teasing, 5 → 1 dance comparison, 1 → 5 literal objection. P57–60 2 → 1 greeting, 1 → 2 casual reply. **E144–150** P63–80 2 → 5 connection request, 5 → leader opens line, 2 → leader loan demand, leader → 2 assent, 5 → 1 permission and joke, 3 → 1 asks, 1 → 3 promises explanation. **E151–155** P83–124 20 → 1 cigarette joke, 2 → 1 appreciation of unit, 1 → 2 support, 2 → 1 reliance inferred and directions. **E156–161 IT16** P149–171 2 → 1 asks, 1 → 2 cue, 2 → 1 shirt grip, 1 → 2 wrist and introduction, 2 → 1 returns name, 1 → 2 leads escape. **E162–169** P177–240 2 → 1 release request, 1 → 2 apology, 2 → 1 sky, 1 → 2 praise, 2 → 1 inference, 1 → 2 confirms, 2 → 1 asks itinerary, 1 → 2 predicts. **E170–179** P255–307 1 → 2 withholds taste, 2 → 7 asks, 7 → 2 clarifies and permits, 2 → 1 challenge, 1 → 2 accepts, 2 → 1 claims victory and offers rematch after objection, 15 → pair supplies more, 1 → 2 yields, 1 → 2 speaks of unit, 2 → 1 further confidences.
 
 **A40/X47** P37–45 5 おれ to 3, 3 軍曹 and っす, mock complaint. **A41/X48** P64–80 2 自分 then full name to leader, 軍曹 to 5, 1 先輩 to probable 3. **A42/X49** P85–89, 122–127 2 おまえ, ケイジ, ばかもの, 1 casual. **A43/X50** IT16 P163–168 ぼく, hesitant names and はじめまして, P182 softened request, P201–238 2 自分, おまえ, ケイジ. **A44/X51** P274–285 full-name introduction to 7, レイチェル tentative clarification, ironic register parallel P73. P302 unassigned competing voices.
+
+## [T12](readings/AYNIK_LN_T12_DEEP_READING.md) · LN MAIN · S20 · IT16
+
+**PE12 · 2026-12-21 · A · PL23.** P0001 キリヤ・ケイジ P449, P0002 リタ・ヴラタスキ P393, P0003 ヨナバル P493. P0013 シャスタ・レイル P424, ＭＩＴ P428, ancestry phrased ネイティブ・アメリカン vs S16 P160. P0020 ニジョー P468 strengthens identification of magazine reader S14 P216, 518; retain DEFERRED_EVIDENCE, remembered details and others' reactions outweigh direct action. P0021 ラルフ・マードック HIGH P542 via unique access S18 P14, 416; name absent here. P0025 possible teacher P379. Retain 1–3, 13, 21 QUALIFIED_PENDING for decisions and relationships. Reopen on further testimony. Unidentified injured, magazine subject, gift givers and party participants by role. No new carrier.
+
+| State / knowledge | Evidence and limits |
+|---|---|
+| S115/K114 · 1 | P313–339 habit from earlier days, rest and disorientation now; beauty and peace his judgment. |
+| S116/K115 · 2; S117/K116 · 1 | P340–383 she knows his tea line, beans and practice; he learns provenance, revises estimate. Their futures phrased differently. |
+| S118/K117 · 1; S119/K118 · 2 | P384–423 surprise, possible self-blame; she conjectures adaptation, recalls Illinois, restores confidence. |
+| S120/K119 · 13; S121/K120 · 2 | P424–445 13 reports coercion and weapons location, plans to hide. 2 learns, offers shelter. |
+| S122/K121 · 1; S123/K122 · 13; S124/K123 · 2 | P446–455 1 recalls asymmetry, does not ask himself why she insists; 13 learns identity, agrees; 2 insists, thanks. Purpose OPEN. |
+| S125/K124 · 20; S126/K125 · 1 | P466–473 dead when seen; last sight uncertain. Kiriya recognizes and grieves, recommits. |
+| S127/K126 · 1 | P474–493 reconstructs injury and panic, prepares for wrong arrival. |
+| S128/K127 · 3; S129/K128 · 1 | P493–522 worry, seeks joint escape. Kiriya insists on own need, thinks of Rita, leaves. Blood source and corporal's future unknown. |
+| S130/K129 · 1; S131/K130 · 2 | P523–539 doubts give way to exultation; she leads and he acts on perceived intention. |
+| S132/K131 · 21; S133/K132 · 2; S134/K133 · 1 | P539–561 21 asks options then personal question, 2 limits choice and promises, 1 protects and likely protests. Later front gives no individual outcome. |
+
+**E180–186** P329–383 2 → 1 comments on sleep, 1 → 2 asks for understanding, 2 → 1 makes coffee, 1 → 2 promises tea, 2 → 1 completes line, 1 → 2 joint confidence, 2 → 1 singular assurance. **E187–191** P395–423 1 → 2 alarm, 2 → 1 steadies and proposes plan, 1 → 2 accepts, 1 → 2 jokes, 2 → 1 rebukes. **E192–201** P424–455 13 → 2 alarm, 2 → 13 joke, 13 → 2 corrects and reports, 2 → 13 offers room, 2 → 13 requests exclusion, 13 → 1 notices, 1 → 13 introduces, 2 → 13 insists, 13 → 2 accepts, 2 → 13 thanks. **E202–206** P466–477 1 → 20 remembers, 2 → 1 prompts, 1 → 2 affirms, 2 → 1 offers time, 1 → 2 counters. **E207–216** P494–522 3 → 1 relief, 1 → 3 returns, 3 → 1 urges escape, 1 → 3 urges defense, 3 → 1 physical appeal, 1 → 3 breaks hold and asserts need, 3 → 1 fears madness, 1 → 3 asserts adaptation, 3 → 1 parting words, 1 → 3 ignores. **E217–226** P526–559 1 → 2 asks, 2 → 1 teaches, pair → dispersed soldiers gather, 1 → 21 shields, 2 → 21 recognizes encounter, 21 → 2 asks alternatives, 2 → 21 states choice, likely 1 → 2 protests, 21 → 2 seeks assurance, 2 → 21 promises and swings.
+
+**A45/X52** P335–375 2 おまえ, 1 きみ, 元祖 vs 本家. **A46/X53** P424–454 13 わたし, リタ and polite endings, 2 自分, この男, 1 plain name then はじめまして. **A47/X54** P495–518 1 先輩 and です, 3 おまえさん then おまえ, ケイジ. **A48/X55** P536–537 direct hostile address, P546–558 21 ヴラタスキ准尉, 女神 and おれ, 2 おまえ and 約束しよう.

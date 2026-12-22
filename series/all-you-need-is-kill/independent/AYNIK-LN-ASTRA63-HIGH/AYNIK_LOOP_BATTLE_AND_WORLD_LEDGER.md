@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN event and world records"
-source_boundary: "W01 through T11"
+source_boundary: "W01 through T12"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_LOOP_BATTLE_AND_WORLD_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -287,3 +287,22 @@ Kiriya spends the remaining gun rounds; Rita displaces him, kills the approachin
 **MEM56–63** PARAPHRASE, REVEALED_NOT_NEW. P23 childhood comic uncorroborated; P24–25 kill claim partly supported by S14 P169–179, later range unverified; P29–34 オキナワ shared by speakers; P68 rescue corroborated S14 P136–139; P145–158 cue corroborated S18 P503–509, immobility known only here; P186–188 planning and intimacy partly corroborated P108–124, earlier drama remembered; P201–224 sky corroborated S18 P134, similar earlier talk partly S14 P131; P272, 301 fight corroborated S16 P394–402.
 
 **W56–61** P27 crater attributed to prior bombing. P48–55 file and bombardment adjacent, cause unknown. P63–74 hierarchy and deference. P95–97 sensitivity to variation, ten-person comparison vs S18 P219 fifty unresolved. P114–128 species argument and 殲滅戦 doctrine from Kiriya. P243–251 song provenance hearsay; crowd and betting P299–302 depicted, no enforcement inferred.
+
+## [T12](readings/AYNIK_LN_T12_DEEP_READING.md) · LN MAIN · S20 · PL23
+
+**ITB08 SUMMARY** P314–316 waking switch, paperback, repeated forecast, deliberate numbering, departure and later night practice. Unspecified extent, no addition to total. **LR29–31** P314 death or sudden interruption according to Kiriya, P316 fatigue does not accumulate, skill and memories do; P398–411 Rita says enemy learns, plans exit and remaining fight; P455–471 determination to stop regardless of loss. Neither present ability to end recurrence nor previous failure mechanism established. No RST. **LP07** P471 comparison with S18 P318; continuity of intent possible despite unknown knowledge of intervening occasions.
+
+**CT38 IT16** P317–383 morning in lounge, ordinary sleep and coffee interrupted. **CT39 BT17** P384–456 attack on フラワーライン, no departure for コトイウシ島. Window damaged, both soldiers respond, decide to equip and seek server. シャスタ redirects them and agrees to control access; enforcement unseen. **CT40** P460–522 special forces already defending. P461 12:30 elapsed since exit includes 2:00 equipping Rita, 1:45 to maintenance, 6:15 to other hangar including two kills, 2:30 balance possibly first trip. P466–473 ニジョー dead, time and cause unseen. Open hangar, signs of injury, possible panic, ヨナバル encounter. P476–477 five offered, three claimed, P520 four spent. **CT41** P523–561 scattered forces, pair rally, photographer intervention, JP/US join a little over two hours from combat start, front around overhead sun. Continuing; no server found on page. Separate durations, no inferred exact clock.
+
+| Divergence / use | Evidence and qualification |
+|---|---|
+| DIV29 FK31 | ITB08 vs IT16 P317–334. Body check and familiar launch, wrong furniture. Room and sleep changed together, exact night open. |
+| DIV30 FK32 | S16 P485 IT11, IT15 P4 opening vs IT16 P384–404 including deployment contrast P391; P391 159 reported, Q30 still applies. Site and initiative changed, prior launch knowledge useless. Green initially dismissed P327–328 then evident P389. |
+| DIV31 FK33 | H S18 P323–329 vs P386–394, 442. Exposure correctly foreseen, resistance underestimated. P409, 437, 461 revised itinerary by live information. |
+| DIV32 FK34 | Prior meetings S16 P158–176, S18 P404–414 vs P447–454. Acquaintance with 1 absent by account; comparable charm plausible without transfer. |
+| DIV33 | IT11 S16 P584–585 vs IT15 P83–84 vs IT16 P466–473. Different evidentiary moments, two deaths reported or seen, intervening fate unknown. No matched cause. |
+| FK35–36 | P490–497 trained avoidance starts before recognition then halted. P531–539 cooperation survives changed site. P538 tower no evidence for server mechanism. |
+
+**MEM64–70** P314–316 habit partly supported S14 P183–192, 465, P141; P325 rumor unverified; P343 training report; P357, 379, 418 beans and teaching (possible shopkeeper S18 P110–115); P402 Illinois precedent S18 P159–160; P434 previous night by シャスタ only; P467 barracks S14 P216, 518 and P542 training S14 P319–323 corroborate motifs, specific occasions unplaced. REVEALED_NOT_NEW.
+
+**W62–68** P324–325 officer use vs rumored courting site. P354–362 substitutes, village gift and baggage restrictions by report. P384–394 tested glass locally. P424–451 coercion by account, private promise, presidential hypothetical. P462–487 command disruption inferred, expected strength at least ten thousand on base, 25 places per side by reckoning, equipment limits stated, prior conduct inferred. P523–535 icons and communication vs reputation, leadership without stated transfer of command. P549–560 urgent alternatives offered, result open.
