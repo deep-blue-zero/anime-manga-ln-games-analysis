@@ -1,0 +1,45 @@
+---
+title: "All You Need Is Kill — independent Astra reading transactions"
+series: all-you-need-is-kill
+artifact_id: AYNIK-LN-ASTRA63-HIGH-MANIFEST
+artifact_type: run_manifest
+generation: AYNIK-LN-ASTRA63-HIGH
+version: "1.0"
+status: draft_noncurrent
+authority_scope: "Run-local progress only; no canonical judgments"
+source_boundary: "AYNIK-LN-JP-W01, LN-T01 through LN-T15 by sequential admission only"
+canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/RUN_MANIFEST.md
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: true
+---
+
+# AYNIK-LN-ASTRA63-HIGH
+
+**Local admission OPEN · continuous_sequential · active · accepted LN-T01 · next LN-T02 after commit.**
+
+The owner authorized this independent, chapter-bounded reading from LN-T01 through LN-T15 with no routine confirmation between tranches. Its sole witness is the unnumbered Japanese novel AYNIK-LN-JP-W01. Follow the [single project entrypoint](../../CURRENT_STATE_AND_CORPUS_MAP.md), [method](../../AYNIK_ANALYTICAL_METHOD.md), [architecture](../../AYNIK_SYNTHESIS_ARCHITECTURE.md#independent-novel-stage) and [common partition](../../AYNIK_SOURCE_INVENTORY.md#tranches). Framework revision `29c56129143f40453ff0f2bdb5f73dbafac809f8` passed its exact audit. Experimental branch `agent/aynik-ln-astra63` incorporated its merge `4a80bef0dc214089fe74e6cf55d69ba8eb899b9f` before opening. Same framework and evidence controls. This file records one noncurrent contribution. No authority to consult the other reading, change shared ledgers, merge, publish a separate PR or reconcile the campaigns.
+
+## Source projection and controls
+
+2026-12-21 · A verified the private W01 binding and all 78 mapped files against AYNIK-LN-MAP-1. SRC-01/02 identity and order checked; 04/05 all members and section boundaries mapped; 09 paragraph, script and ruby preservation cross-checked; 10 held apparatus; 13 Japanese TEXT and STILL_IMAGE probes passed; 14 owner-authorized scope. Apply all other inventory exclusions unchanged. MG stays closed. Exclude adaptations even as context for story claims, other editions, translations, supplements, external sources and fan material. Delay navigation labels and I1–8 in context through the T14 narrative freeze. Definitive studies, modeling, correspondence, integration and release remain deferred.
+
+A is principal and integrator. B and C are separate native, packet-only contexts with no repository access or recursive tasks. B receives the full authorized text and entering state before seeing drafts. C first examines primary evidence, then tests the accounts. A verifies corrections, records dispositions and commits one synchronized exit. All three require `openai/gpt-6.3-astra#high`, checked in runtime records. Private request ledger and external session monitor include preflight, child usage and compaction. Owner confirmed grant-backed billing. Only estimates available; interruption can lag. Check expenditure, outstanding attempts, witness, prior exit, access and independence before dispatch. Stop for a failed gate. First decision after T01.
+
+IDs in this directory expand with `AYNIK-LN-ASTRA63-HIGH/` before local identifiers. Unit and ledger projections are confined to this run. A source locator uses the one-based S/P convention in the common map. Preserve historical predictions and exits by additive records.
+
+## T01 entering freeze · 2026-12-21
+
+NONE → T01 ADMITTED, inspection pending. S03, S04, S13 and S14 P1–179 only. No story evidence, assigned identities, iteration numbers, prior memory, rules or forecasts. The foundation anticipates repetition; that expectation receives no prediction credit. No chronology follows from chapter order. PRIOR_EXPOSURE_POSSIBLE for all three: training familiarity cannot be excluded. A additionally saw foundation expectations, structural counts and markers. All saw title metadata, S03 and the isolated I7 glyph without its surrounding credit. No contextual imagery. The two independent probe receipts distinguished the glyph's upper strokes and the title-page space, and separated artificial ruby and width examples.
+
+| Role | Runtime context | Responsibility |
+|---|---|---|
+| A | `ses_d649801d2ffdtwzcmu9XRPBiRx` | Full reading, claim tests and integration |
+| B | `ses_d646bbac7ffev8psUIl5yJM7Xp` | Independent placement, knowledge and alternatives, or the strongest supported adjacent issue |
+| C | `ses_d646b4aebffe3SPvxWArl46MEl` | Independent evidence, comparison, contrary cases and draft review |
+
+## T01 exit · 2026-12-21
+
+**ADMITTED → INSPECTED_FOR_DECLARED_SCOPE → accepted within this run.** All three read every T01 paragraph. A reconciled once after C's conditional acceptance and passage checks. [Full reading, adjudication and ledger manifest](readings/AYNIK_LN_T01_DEEP_READING.md#ledger-update-manifest--t01). The chapter opening, title and caution are now inspected. Narrative coverage S14 P1–179 only. SRC-06 placement OPEN; SRC-03 and contextual images held; SRC-07/08/11/12 boundaries intact. No comparative claim, transferred memory or established recurrence. See Q01–02 and F01. Leave this exit intact.
+
+**Pilot decision.** Runtime estimates through the review and before final corrections: A $13.98 including setup, B $0.37, C $1.01, approximately $15.36 combined. Includes cache, tool continuations and one reported compaction. B separated target identity from causation; C's P23 comparison materially changed the central argument. Final staging and audit overhead accrue to the private record. The next 120,154 base characters include delayed apparatus. Even allowing several times the incremental cost of the pilot per comparable length, the measured run supports continuing under the monitored authorization. Reforecast at chapter exits and spending checkpoints; reserve separate closing and review work. Stop on control failure. No later narrative released before this commit.
