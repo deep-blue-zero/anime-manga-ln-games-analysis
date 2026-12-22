@@ -21,3 +21,7 @@ first run of the assessment-maintenance method.
 method 1.1 and compares it with 1.0. Its
 [evaluator output](METHOD_REVIEW_2026-12-14.json) holds test estimates, which are
 not scores.
+
+[METHOD_REVIEW_2026-12-22.md](METHOD_REVIEW_2026-12-22.md) explains assessment
+method 1.2, which allows half points. It covers the impact assessment, compatibility,
+regression results and what remains untested.
