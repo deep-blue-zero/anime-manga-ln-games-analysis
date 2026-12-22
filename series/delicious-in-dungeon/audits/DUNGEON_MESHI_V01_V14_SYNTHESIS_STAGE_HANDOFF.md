@@ -3,7 +3,7 @@ title: "Delicious in Dungeon — V01–V14 Sequential Reading Completion and Syn
 artifact_id: DUNGEON_MESHI_V01_V14_SYNTHESIS_STAGE_HANDOFF
 artifact_type: analytical_stage_handoff
 series: delicious-in-dungeon
-version: "1.0"
+version: "1.1"
 status: canonical
 authority_generation: DUNGEON_MESHI-INITIAL
 authority_scope: "Canonical transfer record closing owner-authorized sequential run DM-RUN-20261220-V01-V14 (V01–V14 Japanese collected main narrative) and preparing future owner-authorized retrospective synthesis and character monographs"
@@ -19,6 +19,8 @@ recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 ---
 
 # Delicious in Dungeon — V01–V14 Synthesis-Stage Handoff (`DM-HANDOFF-V01-V14-SYNTHESIS`)
+
+> **Amendment, 2026-12-21 (Claude audit, second analytical run).** After this handoff was written, all fourteen readings were checked page by page. Read the page-audit errata listed in the [corpus map](../CURRENT_STATE_AND_CORPUS_MAP.md) and transitions `DM-T199`–`DM-T218` in the [claim ledger](../DUNGEON_MESHI_CLAIM_AND_FORECAST_LEDGER.md) before using sections 6–8. Where they differ from this record, they govern. Three statements below are withdrawn: that `ケン助` has zero appearances in the V14 narrative (a winged-hilt sword stays with Laios, `V14 i0047`–`i0177`, unnamed and not shown to be alive); that Yaad crowns Laios; and that Yaad, as Delgal, absolves Thistle (Thistle forgives "Delgal", `V14 i0136`). The rest of this record is the producer's original text.
 
 > **Transfer record only — not a second series entrypoint.** Resume always from [Current State and Corpus Map](../CURRENT_STATE_AND_CORPUS_MAP.md). This handoff conforms to the [analytical handoff contract](../../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md) and records completion of `DM-RUN-20261220-V01-V14` without authorizing new source admission, retrospective synthesis publication, or global index mutation on its own.
 
