@@ -48,8 +48,10 @@ Reviewed analysis subjects in the `yuru-camp` namespace of the [Character Analys
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `camping-competence-ledger`: MANGA VOLUME: Camping competence ledger records table over the Japanese main manga V01–V19 source boundary. The subject's rows are distributed locatable entries in V13 and V15–V17, not a continuous reading; other volumes are not absence findings.; continuity `yuru-camp-manga`
   - `manga-v13-v17`: MANGA VOLUME 13–17 (inclusive); continuity `yuru-camp-manga`
 - Reviewed current evidence:
+  - [`camping-competence-ledger` — Camping competence ledger, Ema's travel, kit, drawing and first-camp rows (V13–V17)](../../series/yuru-camp/04%20Longitudinal%20Ledgers/YURUCAMP_CAMPING_COMPETENCE_AND_MATERIAL_CULTURE_LEDGER.md#domain-limited-competence-and-resource-records) — **active provisional authority**
   - [`reviewed-individual-monograph` — Accepted individual monograph, Ema (V01–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-EMA_V01_V19_CHARACTER_MONOGRAPH.md) — **active provisional authority**
 
 <a id="inuyama-aoi"></a>
@@ -158,8 +160,10 @@ Reviewed analysis subjects in the `yuru-camp` namespace of the [Character Analys
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `camping-competence-ledger`: MANGA VOLUME: Camping competence ledger records table over the Japanese main manga V01–V19 source boundary. The subject's rows are distributed locatable entries in V14, V15 and V19, not a continuous reading; other volumes are not absence findings.; continuity `yuru-camp-manga`
   - `manga-v14-v15-v19`: MANGA VOLUME 14, 15, 19; continuity `yuru-camp-manga`
 - Reviewed current evidence:
+  - [`camping-competence-ledger` — Camping competence ledger, Mei's cycling and route-constraint rows (V14–V19)](../../series/yuru-camp/04%20Longitudinal%20Ledgers/YURUCAMP_CAMPING_COMPETENCE_AND_MATERIAL_CULTURE_LEDGER.md#domain-limited-competence-and-resource-records) — **active provisional authority**
   - [`reviewed-individual-monograph` — Accepted individual monograph, Nakatsugawa Mei (V01–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-MEI_V01_V19_CHARACTER_MONOGRAPH.md) — **active provisional authority**
 
 <a id="ogawa"></a>
