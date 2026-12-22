@@ -4,7 +4,7 @@ series: all-you-need-is-kill
 artifact_id: CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 generation: AYNIK-G1
-version: "1.1"
+version: "1.2"
 status: canonical
 authority_scope: "INITIAL shared setup for two independent novel readings; no accepted narrative findings"
 source_boundary: "AYNIK-LN-JP-W01 only, LN-T01 through LN-T15. MG 01-02 remain metadata only and closed."
@@ -42,7 +42,9 @@ sequential_execution:
 
 # All You Need Is Kill — current state
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN** for the Japanese novel only. The owner authorized two independent continuous readings and their shared setup on 2026-12-21. The next common operation is **LN-T01**, chapter 1 section 1 with bounded front matter. The narrative ends at LN-T14. LN-T15 closes the [mapped apparatus](AYNIK_SOURCE_INVENTORY.md#tranches). No canonical unit has been accepted. MG remains closed.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN** for the Japanese novel only. The owner authorized two independent continuous readings and their shared setup on 2026-12-21. The first unit awaiting canonical acceptance is **LN-T01**, chapter 1 section 1 with bounded front matter. The narrative ends at LN-T14. LN-T15 closes the [mapped apparatus](AYNIK_SOURCE_INVENTORY.md#tranches). No canonical unit has been accepted. MG remains closed.
+
+**Independent Astra reading · frozen 2026-12-22.** [AYNIK-LN-ASTRA63-HIGH](independent/AYNIK-LN-ASTRA63-HIGH/HANDOFF.md) covers W01 through LN-T15, including the apparatus. The 23 files retain `draft_noncurrent` status. Tag `AYNIK-LN-ASTRA63-HIGH-freeze` identifies the source commit `fad27152ce0e7835fc83dc13b77f05237819beb1` on `agent/aynik-ln-astra63`. Consult the [run manifest](independent/AYNIK-LN-ASTRA63-HIGH/RUN_MANIFEST.md) and [closing corrections](independent/AYNIK-LN-ASTRA63-HIGH/audits/AYNIK_LN_CLOSING_REVIEW.md#corrections-to-frozen-readings) together. Publication preserves the independent record without advancing the shared ledgers or authorizing comparison.
 
 Canonical root `series/all-you-need-is-kill/`; identity All You Need Is Kill. The Japanese package title is itself the Latin-script "All You Need Is Kill"; no Japanese-script title is recorded. One work is supplied in two media in two primary-source folders. The novel lane holds one unnumbered light-novel volume, creator metadata 桜坂　洋, publisher metadata 株式会社 集英社; no illustrator, label or date is recorded in the import metadata. The manga lane holds two volumes of a manga adaptation with the same title, creator metadata 桜坂洋, 竹内良輔, 安倍吉俊 and 小畑健 joined in one string, publisher metadata 集英社. Creator roles are not recorded and are not assigned here.
 
@@ -59,7 +61,7 @@ AYNIK-G1 remains INITIAL. The setup operator, independent of the bootstrap produ
 | [Claims/revisions](AYNIK_CLAIM_REVISION_LEDGER.md) | History, disclosure, iteration-placement, adaptation-correspondence, question and prediction schemas; zero claims |
 | [Producer review](AYNIK_BOOTSTRAP_REVIEW.md) | Transfer and receiving obligations |
 
-The 2014 live-action film adaptation, any other adaptation that may exist, translations, other editions and fan reference sites are excluded. The film is widely known and has its own names, setting, characters and resolution, so it is the main contamination risk, followed by fan summaries of the premise, loop counts and English terminology; that risk is disclosed and tested at each unit and checkpoint. Manga-lane evidence never supplies, corrects or overrides novel-lane evidence. A narrator's summary or count of iterations is that narrator's presentation, and a character's recollection of an earlier iteration is that character's account, not an established event. No readings, dossiers, models, syntheses or simulations exist; reconstruction is NOT_READY.
+The 2014 live-action film adaptation, any other adaptation that may exist, translations, other editions and fan reference sites are excluded. The film is widely known and has its own names, setting, characters and resolution, so it is the main contamination risk, followed by fan summaries of the premise, loop counts and English terminology; that risk is disclosed and tested at each unit and checkpoint. Manga-lane evidence never supplies, corrects or overrides novel-lane evidence. A narrator's summary or count of iterations is that narrator's presentation, and a character's recollection of an earlier iteration is that character's account, not an established event. No canonical readings, dossiers, models, syntheses or simulations exist; reconstruction is NOT_READY.
 
 Use the same AYNIK-LN-MAP-1 receipt and setup revision for both campaigns. The setup operator checked the bound source, structural map, Japanese title page and one isolated image glyph. No narrative was read. Before releasing a tranche, verify the owner's bounded instruction, exact witness, entering freeze, participant capabilities, independence and spend controls. The shared lock alone cannot release evidence.
 
