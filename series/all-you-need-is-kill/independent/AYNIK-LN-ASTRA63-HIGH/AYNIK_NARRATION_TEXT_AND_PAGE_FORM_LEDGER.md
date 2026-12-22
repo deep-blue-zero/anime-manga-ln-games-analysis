@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN prose and apparatus observations"
-source_boundary: "W01 through T14"
+source_boundary: "W01 through T15"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -245,3 +245,20 @@ do_not_use_as_current_authority: true
 | T14e / RB67 / FP29 | P858:52–55 ニセモノ. P864:15–16 女 / 性 → ひ / と as P102, 159. P870:11 青, ブルー. P871:50–52 青緑色, three co-referential object phrases marked by を (five occurrences including two embedded) then ぼくは and completion. |
 
 **SF42–44** P746–751 personal blame after death, P754–798 imagined injury and casualty accounts, P858–871 delayed tears and declared exposure to danger. Keep narrated estimates, intention and conduct separate. No diagnostic inference.
+
+## [T15](readings/AYNIK_LN_T15_DEEP_READING.md) · LN APPARATUS · W01
+
+**N118–126** correspond respectively to nine coverage rows. Edition voices only. No story-time authority. All eight original occurrences inspected in context after narrative freeze. [Details, coordinates, resolutions and limits](readings/AYNIK_LN_T15_DEEP_READING.md#delivery-and-limits). Image lettering WORKING_TRANSCRIPTION. Register IDs below distinct from claim revisions. Credit S12 P1, no assumed authorship of logo or typesetting.
+
+| Image / rendering | Place, class and register | Comparison, limit |
+|---|---|---|
+| IL01 / REG01 | I1 S01 P1 cover, painted, ochre machinery, dark hair and cheek dressing, English title, bilingual credits, red mark | Probable P0001 vs I5, date unknown. SF45 dressing only, no cause or battle reconstruction. |
+| IL02 / REG02 | I2 S02 P1 red imprint on white | Compare I1 lower right; publisher framing. |
+| IL03 / REG03 | I3 S05 P1 painted color insert, two soldiers, fence, separated hands and possible tally | Likely 1 and 2 before reader has story context. S18 P502 vs S20 P141, no assigned occasion. |
+| IL04 / REG04 | I4 S06 P1 painted diagonal pair with armor, tool and axe, title and credit | Likely 2 and 13, routine work possible. No depicted iteration assigned. |
+| IL05 / REG05 | I5 S09 P2 drawn monochrome face, lowered gaze | 1 by placement. No mind reading. |
+| IL06 / REG06 | I6 S10 P2 drawn monochrome face, forward gaze | 2 by placement. Parallel format, uneven disclosure C97. |
+| IL07 / REG07 | I7 S12 P1 inline gaiji after 安倍 | 𠮷 visual, shorter upper stroke. |
+| IL08 / REG08 | I8 S21 P5 heavier inline gaiji after 安倍 | Same structure, separate resource. Reading follows name in text. |
+
+**T15a / FP30** S07 P1 `CONTENTS of All You Need Is Kill`, P2–5 ordinal anchors then titles vs S13/15/17/19 P1–2 and two navigation documents. S08 divider. See [routes](readings/AYNIK_LN_T15_DEEP_READING.md#three-routes-through-four-headings). **T15b / TERM62** S09–11 bold names, fullwidth parentheses, Latin case PE15, descriptions at 80%, S10 P3 戦場の牝犬 without ruby, ＵＳ特殊部隊. S11 P5 doubled ＰＴ！, P8 ミツアミ vs S20 P424 みつあみ. **T15c / FP31** S12 P1:6–7 安倍, I7, 俊; S21 P5:1–2 安倍, I8, 俊 and parenthetical reading, not ruby. S21 P2:1–4 桜坂　洋. **T15d / FP32** S21 P3 fullwidth dates and 『』 titles; S21 P7 ＨＰ and Latin address. S22 P2 fullwidth ｅ, P5 ASCII year, P7 and P10 fullwidth dates, P9 「」, P14 `10` horizontal combination compare S20 P673, P16–19 ［］ header and fullwidth contact figures. No added ruby or asserted link destination visit.

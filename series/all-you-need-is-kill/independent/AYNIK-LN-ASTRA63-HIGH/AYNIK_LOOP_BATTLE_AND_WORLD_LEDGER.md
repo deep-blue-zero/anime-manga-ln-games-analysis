@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN event and world records"
-source_boundary: "W01 through T14"
+source_boundary: "W01 through T15"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_LOOP_BATTLE_AND_WORLD_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -341,3 +341,7 @@ Kiriya spends the remaining gun rounds; Rita displaces him, kills the approachin
 | DIV42 FK45 | P367–375, 414–423, 446 vs P823–871. Coffee abandoned, time passes as described, one drinks, tea offer unfulfilled. No evidence of calculated detention. |
 
 **MEM81–88** P749 少将 S14 P269, 314–316; P751 weak later memory; P781 body P466–468; P789 forgotten kick inferred; P799 training S16 P45–62 and P673; P801 earlier weapon conversations S16 P157–257 distinguished P447; P846 yesterday vs P717, Q37; P870 S14 P128–131 and P203–205. Earlier experiences, report and inference distinguished. **W74–80** P746–751 discipline vs honor, P752 reconstruction, P782 casualties, P797, 807–811 instruction and possible transfer, P813–818 naming practice conjecture, P823–849 access by ruse amid cleanup, P858–870 perceived need for hero and projected long war. No later facts inferred.
+
+## [T15](readings/AYNIK_LN_T15_DEEP_READING.md) · LN APPARATUS · W01 · PL26
+
+**W81–83** S09 P3 one fierce day repeated, reader premise only; S10 P3 ＵＳ特殊部隊 and S11 P5 platoon office match S14 P100, 246, 368; S11 P8, 11 work associations compare S16 P160, S18 P337, S14 P526. No new rule, number, chain of command or death. I3 hand marks compared S18 P502 and S20 P141, 148, 673. I4 equipment compared S16 P158–169. Neither warrants an event row. Preserve IT16 terminal outcome, CT50 and all F tests at T14.

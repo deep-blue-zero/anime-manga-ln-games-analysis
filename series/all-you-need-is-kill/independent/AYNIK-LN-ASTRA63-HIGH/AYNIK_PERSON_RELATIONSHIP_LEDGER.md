@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN person records only"
-source_boundary: "W01 through T14"
+source_boundary: "W01 through T15"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -350,3 +350,18 @@ Current morning in Kiriya's narration. Earlier events linked through MEM04–06 
 **E261–268** P749–791 30 → 1 praise, 1 → 30 withholds insult, 3 → 1 accuses and strikes, 1 → unknown attacker restrains self, 31 → 3 twice intervenes, 3 → 1 leaves without waiting, 5 → 1 asks forgiveness for 3 and reports losses, 1 → 3 silent friendship. **E269–275** P786–810 5 → 1 reports kick, 1 → 5 apologizes, 5 → 1 dismisses and asks about skill, 1 → 5 credits, 5 → 1 discounts and relays search, 1 → 5 asks about gear, 5 → 1 endorses replacement. **E276–283** P816–847 13 → 1 apology, 1 → 13 reassurance and query, 13 → 1 implements 2's exclusion request by handing over key, 1 → 13 thanks and asks color, 13 → 1 answers and jokes, 1 → 13 apologizes for expression, 13 → 1 asks duration, 1 → 13 answers. **E284–286** P856–871 1 → absent 2 attributes, promises victory, reserves red. Suggested rescue of 5 and possible injury to 31 in C90, no fabricated direct scenes.
 
 **A53/X60** P749 reported 貴君, P754 mock 英雄サマ, P762 コラ, P763, 769 injunction. **A54/X61** P786–799 おめえ, も repeated, 軍曹 and polite attribution, P803 ホンモノ. **A55/X62** P819–847 きみ, ぼく, あなた, わたし, mutual apologies. **A56/X63** P856–870 きみ, ぼく, full names, P871 あの人 shifts back to third person. No response.
+
+## [T15](readings/AYNIK_LN_T15_DEEP_READING.md) · LN APPARATUS · W01
+
+**PE15 · A · 2026-12-21 · PL26.** The [cast](readings/AYNIK_LN_T15_DEEP_READING.md#six-introductions) gives the following Latin forms. Exact pairs there. High-confidence name association in this edition, no back-projection of particular knowledge into a scene.
+
+| Person | Locator and label | Limit |
+|---|---|---|
+| P0001 | S09 P1–3 KIRIYA Keiji, I5 | Repetition introduced, no total. |
+| P0002 | S10 P1–3 Rita Vrataski, I6 | Epithet, elite service. History withheld. |
+| P0003 | S11 P1–2 YONABARU Jin | Senior, talk and mystery habit; no friendship outcome. |
+| P0005 | S11 P4–5 Bartolome Ferrell | Training emphasized. Compare mixed account S14 P246. |
+| P0013 | S11 P7–8 Shasta Raylle | Assigned technician, collection supported S18 P362–366. Retain civilian equivalence and forms of address separately. |
+| P0007 | S11 P10–11 Rachel Kisaragi | Nutritionist expressly here, qualified S14 P526; no attribution of P782 in S20. |
+
+No new state or reciprocal edge. Creator, publisher and production names in S12, S21–22 stay outside the story register. Keep prior eligibility and debts for closure.

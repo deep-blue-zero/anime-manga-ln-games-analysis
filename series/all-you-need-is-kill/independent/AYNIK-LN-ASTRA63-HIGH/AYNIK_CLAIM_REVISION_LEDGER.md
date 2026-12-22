@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN propositions, no canonical promotion"
-source_boundary: "W01 through T14"
+source_boundary: "W01 through T15"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_CLAIM_REVISION_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -304,3 +304,16 @@ do_not_use_as_current_authority: true
 **R82–95 · 2026-12-21.** R82 STRENGTHEN C80 by compatible result C87, necessity OPEN. R83 STRENGTHEN C54 by parallel cost C88. R84 STRENGTHEN C24, C29 by C89. R85 PRESERVE C35 rescue inference with comparable limits C90. R86 STRENGTHEN C37 P791, 871. R87 REVISE C74 grief and service without Rita C94. R88 STRENGTHEN C56 by P868 with cost of abandonment more explicit S18 P330. R89 STRENGTHEN C71 by C93, purpose open. R90 PRESERVE C77 photographer fate unknown. R91 STRENGTHEN C73 actual continuation, degree of control OPEN. R92 PRESERVE C84 death does not prove intended defeat. R93 REVISE C85 offer of company ends with solitary completion. R94 PRESERVE C86 motive still not stated. R95 PRESERVE C68 solo taste unreported. **Q37** P846 calendar difficulty. **Q38** attribution of kicks, casualties and inscription. **Q39** what she wanted kept, reason for visibility and future of the promises.
 
 **F13 PARTLY_SUPPORTED** P750, 795–810 specific succession before others, P815 parallel name in his reading, P830–835 he takes up visibility in company. Private tie P869–871, no public blue or explicit dedication. **F12** exclusion now supported, keep partial purpose verdict. End of narrative tests. No new forecast.
+
+## [T15](readings/AYNIK_LN_T15_DEEP_READING.md) · LN APPARATUS · W01
+
+**PL26 · 2026-12-21 · A with C review.** S01–02, S05–12, S21–22 edition framing, no additional story placement. I1, I3–6 scene time OPEN. I3 favors the recognition setting, possible H, also compatible in broad composition with IT16. No new narrative state, speaker or iteration. S07 and navigation anticipate titles. No forecast credit. D95–99 below are reader disclosures at edition position, inspected after T14.
+
+| Claim | Grounds | Limits |
+|---|---|---|
+| C96 NARRATION · INFERENCE MODERATE · PROVISIONAL | [Pairs](readings/AYNIK_LN_T15_DEEP_READING.md#one-soldier-two-pairs) I3–4 group Rita with probable Kiriya and Shasta in different modes of proximity. | Composition and routine service may suffice. Hand count uncertain. |
+| C97 DISCLOSURE · OBSERVATION HIGH · SUPPORTED | [Cast](readings/AYNIK_LN_T15_DEEP_READING.md#six-introductions) S09–10 P3 give one recurrence premise, one elite reputation. | No claim this is all a reader could infer or that the reader consulted the cast. |
+| C98 FORM · OBSERVATION HIGH · SUPPORTED | [Credit](readings/AYNIK_LN_T15_DEEP_READING.md#a-name-that-disappears-in-extraction) S12 P1, S21 P5: the two name images supply the missing glyph, consistent with enlarged I1. | Image transcription distinct from encoded base. I4 tiny. |
+| C99 EDITION · OBSERVATION HIGH as statement · SUPPORTED | [Dates](readings/AYNIK_LN_T15_DEEP_READING.md#which-book-is-dated) S22 P7, 9–10 electronic issue and named print basis. | No first-publication or actual print collation claim. |
+
+**D95–99** S01–06 I1–4 credits and pictured pairings; S07 titles; S08–11 cast and loop premise; S12 and S21 credits and readings; S22 edition statement. **R96–100 · 2026-12-21** R96 PRESERVE PL21–22, I3 cannot settle. R97 PRESERVE C80 despite omission in cast. R98 PRESERVE PE14 P0007 possible casualty, S11 P11 strengthens occupational identification only. R99 STRENGTHEN C95 comparison by reinspection of S14 P100 (attack invited in appearance to Kiriya; neither color motive nor future paint confirmed by I1). R100 PRESERVE C92, S07 P5 heading resolves neither author nor circulation. **Q40** I3 number, uniform lettering and exact event; precise small credit stroke limits. Narrative forecasts unchanged.
