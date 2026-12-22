@@ -11,7 +11,7 @@ status: canonical
 source_boundary: Mandarin hardsub reconstruction and visible Chinese text through E24; aligned Japanese captions as secondary witness; official multilingual naming sources used only for crosswalk reconciliation; targeted WEB listening and native caption checks in §14, including E01 and E10 under TBHX-AV-E01-001 and TBHX-AV-E08-001
 primary_language: Mandarin Chinese
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03A stabilizes lexical/register evidence but does not claim a fresh full-season acoustic audition
-targeted_revision: AV-2026-12-21C extends AV-2026-12-21A and B, Mandarin WEB listening and native text checks
+targeted_revision: AV-2026-12-21E extends AV-2026-12-21A through D, Mandarin WEB listening and native text checks
 crosswalk_file: TBHX_NAME_LOCALIZATION_CROSSWALK.md
 naming_policy_revision: 2026-08-16_phase2_t03a_first_systematic_audit
 supersedes: []
@@ -258,7 +258,7 @@ Her register is unusually explicit about rules, institutions, reform, and strate
 
 ### Luo Li / Loli
 
-Her central vocabulary concerns appearance, résumé substitution, first impressions, cute-image reduction, force, beauty, surrender, and declaration of war. `以貌取人` and `第一印象往往会代替简历` translate image politics into hiring and institutional legibility. Family diminutive `莉莉` preserves a private identity distinct from the official English hero surface Loli.
+Luo Li names the injury of `以貌取人`, claims strength and beauty together and proposes a declaration of war. Nuonuo supplies the comparison with hiring (`有时候 / 给人的第一印象往往会代替简历`) and returns the challenge in a new form (RL8–9). The family diminutive `莉莉` preserves a private identity distinct from the official English hero surface Loli.
 
 ### Wang Yi / Ghostblade
 
@@ -282,7 +282,7 @@ Zero’s vocabulary moves toward godhood, totality, sovereignty, history, and fa
 
 ## 11. Naming and localization policy after the first full audit
 
-Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.4.
+Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.5.
 
 Use one form per semantic responsibility rather than one form per character regardless of context:
 
@@ -399,6 +399,25 @@ Use [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/T
 - **CL-011, 018–021.** Breakfast denial, name at home, the work behind the ads and the proposal belong to distinct turns. A month and later a week intervene (E02 W552.917 and W663.708). The fist confirms what Wreck says conversation has already told him. Restore `他的拳` (W1028.458). The question of direction first gets a television answer. Keep the recruiter's `敬畏` (W1369.083) beside Fear. Apply NM-005–006 to the Qishi change.
 - **CL-014, 030–032.** In E03 keep `强迫症` in its conversational setting (W1272–1281). Restore `还给我` in Wolf Girl’s demand at W1022.417. Firm Man tells Lin `做自己就好` at W1316.125. In E04 W700.667 the extra `你` matters. The E02 statement of uncertainty and refusal belongs to Xiao again in E03 and E04. Use the signal comparisons in LL8.
 - **E04 table and cautions.** Read `我并不是奈斯` at W599.375. Keep `最新` in the caption at W544.917 against possible `最先` in speech. Restore `为了潇月卿` at W868.500 (cue 168), `使王八拳的小丑` at W988.250 (193) and `憎恨` at W1312.125 (252). At W991.125 retain written `为` and likely spoken `给`. The pitch `人人也皆可为英雄` loses `也` when Lin answers (W529.667, W995.833). For Wàngzǎi, Qishi and the FOMO handle see crosswalk v2.4.
+
+### E11–12 · AV-2026-12-21D
+
+Use [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) with Documents 09 and 17. W counts seconds from WEB start. Amend the local record in §15 as follows.
+
+- **CL-077–081.** Read `信赖来自于他人 但更来源于自己` (E11 W270.750–273.250). Keep `能够成为英雄`, `饮鸩止渴`, `只有给予正确的引导` and `才能建立更好的秩序`. Preserve displayed `励志` at W364.167, with the possible idiom `立志`. QR1 gives the hardsub repairs, including `谁说我想捧她一个人了` in Micky's reply.
+- **082–088.** `差点就让她突破了规则` (W883.833), a close call. **Queen** supplies `辩证的` and `没有唯一的衡量标准` about luck, **Qīng** assents (W1132–1138). Compare her `小强前辈` and `小强哥哥` before and after offering luck to Queen. For `你是他的女儿` assign the recognition to **Bowa** both times. Retain the separate English rendering in QR6.
+- **090–094, 101–102.** Keep `无所不用其极` and `超越和掠夺` beside `巧取豪夺`. At E12 W292.417 `这一枪虽然早有预谋` leaves agency implicit. Separate the charge of taking shortcuts (W731.542) from the jinx epithet (W879.542). Compare `你有什么资格说我` (W877.417) and `你根本没资格这么说` (W1008.542). The second returns an objection about the right to speak. JA207 turns it into an explicit correction of status. Lost eligibility appears later still (W1182–1185).
+- **095–098.** Bowa gives `一定范围内`, then `就必然会有漏洞`. Distinguish `流星` (W1077.333), `不破不立`, `规则既能约束他人` / `当然也能强化自己` and `速攻` (W1147.167–1147.917). See QR9–10 for the range missing from JA176–177, the unconfirmed imperative in JA197 and the different logic of JA226.
+- **099–100.** `第一次听到了自己内心从未有过的声音` concerns a first hearing of a voice she had never had within her (W555.167). With `让我感受到了` and `内心中的另一个声音` she credits Qīng with letting her **feel** another voice (W1350.875–1352.583). The Year 39 card at W1270.250 comes after the hospital. The answer in the car breaks off after `原来`.
+
+### E13–14 · AV-2026-12-21E
+
+Current corrections to LG-E13 and LN-E14. Use [RL1–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md) and Document 17 §29. W counts Mandarin WEB seconds.
+
+- **LG-E13-01–03, 05.** `以貌取人` at W77.292. The boy says **he** bullied Da Xiong for her attention. Restore `喜欢粉色` and `力与美兼得` at the mirror and `兼顾` in the thanks to Nuonuo beside the bench. Preserve the beneficiary `自己` and the target `成见` on either side of `英雄人设`. W775–784 the father admits ignorance, the daughter demands nonintervention (RL1, 3–4, 6–7).
+- **04, 06.** Nuonuo's `有时候` before `给人的第一印象往往会代替简历`. `电子信息` major and `工造设计` minor. `不在了` at three is her account of loss. Compare `一起向他宣战` in the bar to `向那些对我们有成见的人宣战` in storage. E14 `就像你教我的` takes the lesson up again. Both responses of disgust on the phone are Luo Li's (RL8–11, 14).
+- **LN-E14-01–04, 06.** At W404.125 restore `严格的管理和控制`. Zac takes it to pieces at W769.458. Retain `扎总` and Japanese 45 `ジャー代表` (69 speaker tag `アージャー`). `呼叫中` for the screen. Rank five from the sequence over Ghostblade (W1207–1212). At W1118.375 Nuonuo gives the verdict. She is also the one who answers `英雄梦` with `真正的英雄`. Keep `可能` in the counterfactual (RL12–13, 18, 23, 25).
+- **05, 07.** `恐惧` in the report at W465.208 (JA87 `恐怖粒子`) and when the leak is named. The extension to `甚至信赖` is Luo Tong's. `信赖值` belongs to the official's question. Restore `更有机会` in the prospect for medicine and the distinction of `他们` from `它们` in Shindig's plea. `组织` gives no proper name. A caption crosses onto the next face for a frame at W1375.208 (RL14, 24–28).
 
 ## 15. Prospective episode ledger — preserved
 

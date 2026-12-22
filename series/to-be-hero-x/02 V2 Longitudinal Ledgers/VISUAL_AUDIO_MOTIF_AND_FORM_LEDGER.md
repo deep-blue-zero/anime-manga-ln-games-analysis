@@ -11,7 +11,7 @@ status: canonical
 source_boundary: Mandarin-primary audiovisual Season 1 E01-E24; frozen episode readings, frame/contact-sheet evidence, motion/video audits, credits/epilogue audits, and the E24 future-facing credits-coda audit
 visual_status: Full-series formal stabilization complete
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03B preserves verified local audio/performance evidence but does not claim a fresh full-season acoustic audition
-audition_addendum: Original-speed Mandarin WEB excerpts and timing tests in §§2C–2E
+audition_addendum: Original-speed Mandarin WEB excerpts and timing tests in §§2A and 2C–2F
 legacy_id_policy: Phase-1 VF identifiers are episode-local and may repeat; current full-series findings use unique P2-VF identifiers
 targeted_av_evidence_ledger: TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
 post_t03b_addenda: 5
@@ -19,7 +19,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 last_updated: 2026-12-21
-revision: AV-2026-12-21C
+revision: AV-2026-12-21E
 ---
 
 # Visual, Audio, Motif, and Form Ledger
@@ -99,20 +99,19 @@ This progression does not mean the season steadily abandons one style for anothe
 | `P2-VF-18` | **Zero and X are formally opposed as totalized world-image versus revisable plurality.** | Zero's monumental/cruciform god form; X's multiple states and ordinary exits | The Commission cannot rely on personality alone as constitutional control. |
 | `P2-VF-19` | **The tournament converts heterogeneous lives and visual worlds into one commensurable ranked field.** | E24 common volumetric arena after causal montage | Do not infer that X causes every entrant's rendering or that commensuration is wholly illegitimate. |
 | `P2-VF-20` | **Sound and music can carry relation, role, synchronization, and public affect even where fine acoustic analysis remains deferred.** | Qīng/Luo songs, Shindig performance, broadcast sound, Ghostblade listening, credits-song structures | Full leitmotif, vocal, instrumentation, and mix claims remain for the later specialist pass. |
-| `P2-VF-21` | **Queen's immediate post-X collapse makes epistemic and jurisdictional failure spatially legible.** | Targeted E11 motion/still review: Queen moves from gold/white tournament regalia and upright rule-bearing posture to private clothing, floor-level contraction, face-hidden withdrawal, and a bottle-filled room after an unexplained defeat | Strengthens the magnitude of destabilization; does not prove her political diagnosis false, diagnose depression/alcohol dependence, or establish exact bottle contents. See `TBHX-AV-E11-001`. |
+| `P2-VF-21` | **Queen’s difficulty in making sense of her defeat changes how she occupies space.** | E11 regalia, unexplained defeat, sofa and remote. E12 face hidden at floor level, answering a visitor, reaching for Qīng. | Distinguish the two episodes, the two visits to the door and two credits given to song. Withdraw the drinking inference. See §2A. |
 
 
 ## 2A. Post-T03B targeted audiovisual addendum
 
 ### P2-VF-21 — Queen after X: contraction after failed legibility
 
-A later targeted review of the continuous E11 tournament-final/aftermath clip strengthens an earlier formal claim without reopening the prospective E11 body. Queen enters the X final in the season's most legible sovereign-author register: gold/white regalia, crown-like headpiece, staff/weapon, upright posture, and rule-bearing public identity. The unexplained defeat leaves her supine and visibly unable to interpret the event. The sequence then moves through public narration of the new X into a private room where Queen is out of hero presentation, seated low on the floor, folded around her knees, and eventually face-hidden. Multiple bottle-like containers occupy the same domestic field, and the continuous clip shows her handling/drinking from one.
+See `TBHX-AV-E11-001` and its correction in [QR1–13 of TBHX-AV-E11-002](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md). Samples and native presentations for movement and count, original-speed WEB sound for delivery. A further signal test appears in QR5. Four uses of `P2-VF-21` follow.
 
-The strongest formal inference is **spatial contraction after epistemic/jurisdictional failure**. Queen normally expands herself into public space through rule, geometry, rank, and authored presentation. After X, the body becomes small inside a large room. The scene therefore gives physical duration and spatial form to the conceptual wound already identified in E11: the system can name X before Queen or the bureaucracy can explain him.
-
-The bottle field strongly codes solitary drinking, but exact beverage contents remain an inference unless separately verified. Do not diagnose depression, dependence, or permanent ideological collapse from this sequence.
-
-Canonical evidence entry: `TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md` → `TBHX-AV-E11-001`.
+- **Three kinds of victory.** At the sixteenth final Bowa extends her hand to Smile. The announcement begins before the winner is named. We have time to see a child suspended above a roof and to worry about her. The last little drop is on a golf course. Queen saves a girl, Bowa wins a title and Micky can lay claim to a hole in one. Sound helps him appear to have managed all three outcomes. He missed nothing on the green. His control of the two women is another question (QR1–2, E11 W544–793, `P2-VF-13`).
+- **Where a contest should be.** Compare the fist still advancing inside the gold (QR3) with the eighteenth final (QR5). The small end approaches the ground, edges vanish and the view returns on closed eyes. A sharp crack under the whitening links the gap to six later examples in E23 and E24, much more securely than to the E22 splash. What the ear can recognize need have no visible cause here. Do not supply the strike, a visible finger snap, the completion of a rule or an exact duration in the world of the story (E11 W1229–1253, `P2-VF-15`).
+- **From the screen to the door.** Gold and white, the crown, the shaft, then a view of the winner on television. A remote in Queen's hand, a comic, a click. A shaft of light across her face. A post on a phone can still bring the humiliation back. Keep E11 W1271–1304 apart from E12 W50–68 and W358–419. In the second episode a sofa big enough for a recumbent adult looms above the woman folded on the floor. Bottles are visible. Withdraw the earlier claim of drinking. Voices seem to come through a wall, then clear as we join a speaker outside. She looks up in stages. The first glimpse of an eye comes as Little Johnny talks of Qīng. It takes the prospect of Liu leaving for DOS to elicit an answer (QR5–7).
+- **Two ways to return.** The office touch brackets a performance, a viewer, two figures against white and words across a song. The gift in the E11 lyric can be heard again in the plural when Qīng embraces her at the hospital. In between, Queen returns to public action. Gold contracts around one danger and spreads in response to another. In the fight, color can survive a passage into hatching. The earlier `流星` differs from `速攻`, whose 19 presentations as writing begin after the shaft is already advancing. No measure of attack speed follows. Correct VF-072 below. Queen has left the bed by W1206.250. She twice insists she must go. The bulletin places the tournament last week. She turns to the screen. Her breath is still audible under the announcer. There is time for an embrace to look painfully one-sided before we see her arms return (QR7–12, `P2-VF-20`).
 
 
 ## 2B. Post-freeze written-evidence qualification — E16–E18
@@ -165,6 +164,15 @@ See [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/T
 - **E04 VF-025–032.** An advertisement changes purpose, a sentence changes loudness and apparent distance across four presentations and the screen giving us the name also carries doubts. A white streak survives the loss of the role. The woman who cheers is probably the one who had called for silence (W71.250, W614.708, W764, W1086–1110). The cheer answers an attack already under way. Lin still has to contend with an opponent when power seems to return. Keep the exact finishing blow open. At W1334.208 both poster states can be seen. The number crosses corners. `#04` and the English title persist over black (LL8).
 - **E04 VF-033.** Lin offers the device and still has it at W1455. Cyan trace, visible spray at W1450.708 and a measured rise in the report at W1450.777. The rise need not be the onset. The reverse shows spatter on Lin. A wet impact, rough ringing and a crested figure in an uncertain view. No launch, shooter, bearer or outcome established. Compare the low pulses and shrill break across E01–02 (LL5, LL9).
 - **LL10.** `INERTIA` near the end of E01 and near the start of E02. `KONTINUUM` at the ends of E02 and E03. The Nice theme appears to return as the crowd calls Lin's name. The same delay fits five blocks across the fights. It fails for the tested passage in the car. Song credits can persist over another piece of music.
+
+## 2F. What can a raised hand mean? · AV-2026-12-21E
+
+Use [RL1–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md) for current application of VF-E13 and VF-E14. Mandarin WEB seconds, timed picture samples, native returns and 1× listening. Keep the measurements separate from judgments of intent.
+
+- **VF-E13-01–02, 06.** The count, the rush of hair, faces, wrist, arm and release come in that order. The instrument passes through 11 and 10 on its way to 9. A high sound falls over the last sign. The earlier signs have no such separate accompaniment. E10 W577–579 gives a basis for interpreting shapes here and on Luo's wrist in E08. Over the roofs an alarmingly apt piece of editing makes Nuonuo sound like the men at the gym. At home a mother can call up her daughter's declaration again. A return of sound in both cases, a different cost each time (RL1–2, 5).
+- **03–05, 07.** Keep `兼得` at the mirror and `兼顾` at the bench. The women turn down the request to work for Da Xiong. Withdraw the identification of his prototype as their project. Hair comes free at the gym and again when the helmet comes off. Both times we have to ask how long an earlier impression can last. The news of Shindig's unknown whereabouts supplies a surface in which to see a possible new face. The later laugh comes over guards in the lobby. Compare two likely uses of *Candy Mountain* and the change in whose hand can be taken (RL3–5, 7, 9–10).
+- **VF-E14-01–04, 07.** Treat the repeated call as an edited comparison. The women hear breathing. We have heard threats, complaints and laughter by the time the meeting hears of the attack. A laugh cannot certify assent. Preserve the overlapping edit as hands separate, the interrupted punch, the bass dropping away before the slaps and a gap between an oncoming glove and its possible impact. Compare the returning attacks over a view of the supervisor. Keep phone and visor distinct. The weapon is already marked as equipped. The catch, swing and result leave questions of contact and power open (RL11–23).
+- **05–06.** An alarm recurs under a triumphant declaration by **Nuonuo**. Watch the bead above the glove in relation to the branches on Shindig. The tank gives way to the building in a dissolve. Two requests for help, one answer carried over the second face for a single frame in writing. A beat joins the two answers well before the ending title music is unambiguous (RL24–28).
 
 
 ## 3. Representational regime taxonomy
@@ -392,7 +400,7 @@ Signature poses, expected attacks, slogans, costume silhouettes, and facial expr
 
 ### 6.4 Authored costume is not false self
 
-Luo Li's suit is the clearest correction to costume skepticism. It retains the body and aesthetic others call disqualifying. The faceplate controls the order in which viewers receive evidence, allowing action to become legible before stereotype reasserts itself.
+Luo Li retains what others call disqualifying. Her faceplate lets an action develop before her face can interrupt it. The alley fight shows how soon that order can break down. The design she later thanks Nuonuo for answers a demand she can already articulate at the mirror (RL3–7).
 
 Qīng's later public performance similarly retains green hair, guitar, and music-centered identity even inside professional staging. Institutional use does not automatically erase every authored element.
 
@@ -432,7 +440,7 @@ For Wang Yi, Lucky Cyan's music becomes a way to approach Nuonuo's world despite
 
 ### 7.4 Performance as coercive synchronization
 
-DJ Shindig turns rhythm, imperatives, light, and crowd movement into forced collectivity. The same broad capacity of performance to align people can support shared hope or suppress individual response.
+DJ Shindig can still elicit laughter where his subject is openly refusing. Rhythmic alignment, the words that can turn a grievance into an invitation to destroy and the space in which an alternative answer is audible all matter (RL12–16).
 
 The Qīng/Shindig comparison is therefore useful but bounded:
 
@@ -490,7 +498,7 @@ Enclosure can protect, isolate, observe, discipline, or preserve intimacy. Its m
 
 Portals, doors, water surfaces, shutters, roads, stage entries, and representational thresholds recur around identity change.
 
-Xiao's wormholes begin as Nice-dependent relational architecture and open onto travel and the risk of being stranded. Luo Li's faceplate controls the threshold of recognition. E23's `01` block sits between relational belief and chosen declaration. X moves combat from pavement to wall and subjects from flat to volumetric space. E24 moves from bar to history-space and from causal archive to tournament.
+Xiao's wormholes begin as Nice-dependent relational architecture and open onto travel and the risk of being stranded. Luo Li's faceplate can delay recognition. E23's `01` block sits between relational belief and chosen declaration. X moves combat from pavement to wall and subjects from flat to volumetric space. E24 moves from bar to history-space and from causal archive to tournament.
 
 Thresholds matter because the season rarely treats transformation as a single completed state. Characters cross into roles, leave them, re-enter them, or become trapped when the threshold closes behind them.
 
@@ -553,7 +561,7 @@ Objects repeatedly carry information that public moving images omit. Their signi
 | **Mask** | E-Soul / Yang Cheng | repeatable hero form that can preserve recognition when voluntarily inhabited |
 | **Guitar and songs** | Luo -> Qīng -> public stage -> Wang Yi/Nuonuo | portable relation, labor, testimony, public recoding, and accessibility |
 | **Recorder / recovered sound trace** | Qīng arc | lets the dead or absent return as indexed persons rather than public functions |
-| **Faceplate and suit** | Luo Li | authored control over reading order; action becomes visible before stereotype |
+| **Faceplate and suit** | Luo Li | a choice of when to show a face, subject to interruption and collaboration |
 | **Phones** | Ghostblade family, spectators, news, platforms | available communication, failed communication, surveillance, circulation, and real-time moral framing |
 | **Knives** | butcher shop, Ghostblade, dining table | continuity of embodied technique across labor, violence, and protection; grandeur is stripped away |
 | **Notebook and flowers** | Wang Yi / Nuonuo / Zhang Lan | self-authored ordinary record that supplies provenance where speech failed |
@@ -788,7 +796,7 @@ Rumor begins attaching luck to music. Professional performance carries Qīng's i
 
 ### Rhythm can synchronize coercively
 
-DJ Shindig's dialogue and performance grammar turn commands into chant/song-like imperatives. The source supports a formal continuity between performance and power. Exact vocal processing, beat structure, instrumentation, and mix remain deferred.
+Compare the rise and fall in bass with Shindig's effort to supply a chant on his own and the cracks under and after it (RL13, 20–21). Those observations support a local comparison. Exact vocal processing, stems and any necessary relation between power and the beat remain open.
 
 ### Music can function as accessibility
 

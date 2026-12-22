@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-revision: AV-2026-12-21C
+revision: AV-2026-12-21E
 ---
 
 # Public Narrative / Private Event Ledger
@@ -751,6 +751,23 @@ Use [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/T
 - **E04 PN-018–021.** Someone in chat already doubts the captive’s identity (W98.375). The material on Wàngzǎi prompts a forecast by Shang De. The advertisement gets Lin's pitch on the air. His personal name and plea of ordinariness get four presentations, with good evidence of shared audio (W411–546, W783–797).
 - **E04 PN-022–025.** The woman questioning her companions appears to be the earlier loudhailer speaker. We hear a dismissal of Lin’s connection to Xiao, the conditional question about the wedding, then mockery of a hero without power. Stronger recognition comes after the cheer (W899–937, W1257–1265). Even a correct identification of the man crying leaves his motives open. The manager reports Trust recovery. God Eye admits the trap and claims ignorance about Xiao. The device at her double's mouth comes away. No demonstration of what he knew, or of a listener at the other end. A shelter carries the new picture at the old rank. Keep `#04` and the English title separate (W1266–1339).
 
+### AV-2026-12-21D · A date in a taunt
+
+Use [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) to qualify PN-053–069. W counts Mandarin WEB seconds.
+
+- **053–058.** A perfect score or early degree can be verified independently of the stories people tell to account for it. The bar gives us the argument, the golf course an argument about the possible audience. Ken warns and Micky replies. The man who later credits Queen gets Bowa's challenge. She is the winner over Smile. She raises the prospect of ceding a future title in order to refuse it (QR1–2). Keep the company and district corrections above.
+- **059–062.** The name is still to be entered when the announcer introduces the challenger. OBTV calls him X. Micky reports the failure to identify him. A post questions Queen’s preparation, shows her down and dates his win (E12 W67.500). Accept Year 36 as the reported year while resisting the explanation. **Correct PN-062.** The words at E11 W1375.333 and E12 W138.875 are Bowa’s. Neither X speaking nor Bowa replaying a recording of him. On screen she has a stronger basis for the family connection than for the plot she imputes to the two men (QR5–6).
+- **063–065.** The story about the gun is a retrospect including an assertion about premeditation. Planner unknown. Liu's claim to have copied cabin audio, Queen’s question to him and her later answer at the office belong to different stages of recovering a public history. Her account of what singing did for her turns a public performance into a personal acknowledgment (QR6–7).
+- **066–069.** Queen wants to go. The news places the contest last week. Her breathing is still audible under the report. Preserve the exchange with Qīng at the hospital and the interruption on the road as different kinds of incompleteness. The arms do eventually come into view. The answer breaks off (QR11).
+
+### AV-2026-12-21E · Who has seen the demonstration?
+
+Apply [RL1–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md) to PN-E13 and PN-E14.
+
+- **PN-E13-01–06.** Four spectators already watching before the hair falls free. Count reaches fifty, standard met according to the coach. The mother's request for another take gives her a repeatable performance. Strength and beauty are already a positive aim before the news of the DJ. Nuonuo offers the comparison with a résumé after receiving thanks for her design (RL1–4, 7–9).
+- **PN-E13-07 and PN-E14-01–02.** Fifteen years back to the ascent. No length of absence established. E14 W363.375 supports Zac on the record, with no number of days. E13 gives us an unanswered demand to speak and laughter in a lobby. E14 gives us an unknown number, the attempted hang-up and a blast. Shindig's much later protest that she started it concerns the present encounter. Good reasons to doubt Nuonuo's attribution independent of his protest (RL10–16, 20).
+- **PN-E14-03–05.** The hero claim comes from a friend who helped win the fight. Distinguish her professional verdict, the warning already in the sound and her qualified claim about what would have happened without Luo Li (RL22–25). Revise the scope of suppression. Zac asks permission to post. Yan Mo cuts him off. Unknown fate of post. No general order established. FOMO's first phase is Zac's retrospective construction, qualified even as he makes it (RL13, RL18).
+
 ### Current source qualification — E24 public replacement account
 
 Post-freeze qualification (2026-10-25; [SUB-08](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md#sub-08)): the FOCUS post during the live tournament presentation reports that **Nice replaces tenth-ranked E-Soul** and that **Treeman arranged Nice and Lin Ling's dual entry**. The rank glyph `第十` is legible in the retained full-resolution screenshot at **WEB 00:22:26.417** (supplied window mapping: nominal WEB 22:26). Preserve the reporting channel: the post describes a public eligibility/management account, while its explanation of Nice's apparent return invokes experts and **`可能` / possible Fear involvement**. That speculation is not an established private mechanism. The already supported separate presentations of Nice and Lin remain distinct from unresolved continuous Original Nice personhood or literal resurrection. Full current roster/order remains open under `E24-D02`; later promotional voting graphics do not supply a tournament-result table. This adds the source-qualified account to `P2-PN-05`'s E24 cases and `P2-PN-08`'s media distinction while preserving every prospective entry.
@@ -1083,7 +1100,7 @@ The 24-episode source does not solve:
 2. the exact mastermind architecture behind every E-Soul detention/manipulation event;
 3. the complete truth of the aircraft disaster beyond the recovered testimony and suppression evidence;
 4. the exact long-term public interpretation of Lucky Cyan after E10;
-5. the exact cause/status of Bowa's kinship clue involving X;
+5. who obtained the information Bowa requested, what she learned beyond the kinship link and how much X knew independently (QR6),
 6. the full public account of the Glimmer/ruins deaths and later investigations;
 7. current public knowledge of A-Sheng's family and Big Johnny's extraterrestrial origin;
 8. the truth of Liang's claims about Smile's daughter/wife;

@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 1
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 chronology, public-narrative, formal, personhood, institution, and claim authorities; canonical Phase-3 Specialists 06-16; motion audits and targeted audiovisual evidence where sequence or continuity matters
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 chronology, public-narrative, formal, personhood, institution, and claim authorities; canonical Phase-3 Specialists 06-16; motion audits and targeted audiovisual evidence where sequence or continuity matters, including E11–12 WEB QR1–11, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-C01
@@ -84,6 +84,8 @@ governing_artifacts:
 - TRUST_FEAR_AND_POWER_MECHANICS_LEDGER.md
 - CHINESE_LANGUAGE_VOICE_AND_NAMING_LEDGER.md
 - TBHX_NAME_LOCALIZATION_CROSSWALK.md
+- TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md
 - TBHX_V2_PHASE3_CLOSURE_CHECKPOINT.md
 supporting_specialists:
@@ -103,7 +105,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
 last_updated: 2026-12-21
-revision: AV-2026-12-21A.1
+revision: AV-2026-12-21E
 ---
 
 # Narrative Architecture, Chronology, Perspective, and Recontextualization
@@ -128,6 +130,8 @@ A chronological rearrangement can be useful for causal study. It cannot replace 
 **Revision AV-2026-12-21A.** The two successions have a probable order (§6). Read the calendars against their bearers and the news against its sources (§§14, 17, 25–26). W denotes seconds from Mandarin WEB start. Use the [formal audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§16–18, E01–04 audit FM1–3, [E24 audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6 and P2-CH-01–05 with `P2-CR-C01–08/C11`. These results revise current use of the prospective accounts.
 
 **Revision AV-2026-12-21A.1.** Qīng (`青`, Lucky Cyan) and Xia Qing (`夏晴`) are distinct. The naming crosswalk also governs the Commission and Treeman Group in this reading (NM-014, 019–020, 042, 068).
+
+**Revision AV-2026-12-21D.** For the missing years in Queen’s story read [QR1–2, 5–8 and 11](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) and P2-CR-C04/C08. In particular, E12 tells us the year of a past tournament through a viewer's question about the loser.
 
 The governing thesis is:
 
@@ -300,11 +304,11 @@ E11 moves through education, public doctrine, hero-system entry, FOMO developmen
 
 But the pledge is visible earlier. At E08 W885.75, while attending to a child, a viewer can read what Queen plans for the Trust system. At E11 W357.5 an audience gets to hear it clearly. At E13 W172.75 it is the opening of that address, the date card and a child's response that matter. The order here is one of changing emphasis, with a viewer's missed discovery built in as a possibility (formal §18.7).
 
-The unknown challenger then defeats Queen and becomes X before the system can explain who the bearer is. E12 begins with the media storm and Bowa's causally overconfident interpretation. Queen's private collapse follows, then Liu Zhen's confession, Qīng’s song, and Queen's return to action.
+Queen expects Bowa and gets a stranger. The name X circulates even as Micky reports that he cannot find a civil identity. An arm comes up in a dark room. Queen is trying to do something about television. In E12 the same defeat has caught up with her on her phone. There is a date in a question at her expense. E11 calls the fight the eighteenth final. The post that questions her preparation puts the stranger’s victory in Year 36 (E11 W1180.750, E12 W67.500). Queen will have to live with a story about a moment out of which the decisive act itself has gone missing.
 
-The architecture matters because Queen's recovery does not restore the earlier self. The later relation with Qīng creates internal plurality after the narrative has shown the failure of solitary mastery.
+At the end of E11 Bowa has found out whose daughter Queen is. It takes E12 for us to see what she does with this discovery. The cut from a dossier to Bowa’s certainty about a plot makes a striking contrast with Queen lifting her head in stages as people come to her door. The cut leaves the time it took Bowa to reach that conviction open. Liu Zhen tells his daughter about the crash. Then Queen visits Qīng. We can put the conversation at the office in this sequence. The earlier hearing of the song is harder to place.
 
-The E11 targeted audiovisual evidence adds duration and bodily contraction to the defeat's significance. It does not prove Queen's political diagnosis false. It shows that the encounter reaches beneath doctrine into the survival strategy by which competence had become safety.
+There is a second piece of bad timing. Year 38, a printed eve, a friend talking about a couple of days, the attack. Queen wakes in hospital anxious to compete. She repeats her intention to go. The newsreader is talking about **last week**. She lifts her face, then moves toward the television as he reports the result. Take the pairing of the earlier defeat with a post and the later injury with this news bulletin seriously. The edit twice sets an audience’s ready account against Queen’s difficulty taking it in. Which words she hears in the ward remains open (QR8 and QR11).
 
 Chronology and perspective therefore converge: the long historical account explains why an apparently brief tournament loss has such disproportionate force.
 
@@ -314,11 +318,11 @@ Chronology and perspective therefore converge: the long historical account expla
 
 Luo Li's introduction makes evidentiary sequence explicit.
 
-Her appearance is repeatedly read before her engineering, strength, or intent. The almost-haircut dramatizes the demand that she erase something she likes in order to become legible as competent. Her self-designed hero persona changes the order of public reading: action and technical capability can arrive before facial stereotype.
+It is quite possible for the evidence to come first and still lose. At the gym four spectators have had time to see her exercise. Only after the hair comes down do we get the question of whether she could do it and the insert of the falling number. The film makes the same demand of us a little later. Which of two declarations did her mother keep? It sounds like the one made at her request (E13 W42–70, W194–241, [RL1–2](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)). We have just seen a child declare an ambition and a mother discover a way to replay it as often as she likes.
 
-E14 then tests the counter-image in practice. The suit does not simply reveal a hidden authentic self. It is a designed interface that allows Luo Li to contest the evidentiary order imposed upon her.
+There are productive returns too. At the mirror Luo Li claims both strength and beauty. At the bench the second version is a thank you to Nuonuo. In the warehouse, a challenge to one man in a bar comes back as a challenge to everyone prejudiced against them. The challenge in storage actually plays again in E14 (W197). Its echoes are harder to place. Listen as Nuonuo goes through a door alone and then makes the argument for her friend's heroism. To whom do those words now belong? (RL3, 7, 9, 11, 14, 25.)
 
-The arc also introduces Project Zero, DJ Shindig, Glimmer Lab, and extraterrestrial material. A personal question of gendered legibility becomes connected to research institutions and the broader Trust/Fear system.
+Compare the fate of a piece of scrap. By E14 W1291 a scientist can tell a small group of officials about an alien ship. The sequence that permits us to connect the two also lets us notice how much has dropped out on the way. Where is the work of either girl in the account of the discovery? Where in the exchange over the glove did we see proof of its full reach? The audience of the second report has institutional standing to approve a survey and strikingly little opportunity to see the evidence we have seen (RL7, 24–27).
 
 The narrative lesson is formal as well as thematic:
 
@@ -659,7 +663,7 @@ Retire the inferred Year 0. The first two cards in E24's public history carry `�
 
 Other protected unknowns include:
 
-- the exact year of the eighteenth ranking tournament;
+- the exact day of the eighteenth tournament and the interval from victory to the post reporting Year 36,
 - the exact Union-year placement of E01-E07;
 - the interval between E23's Nice collapse and E01's suicide;
 - the exact date of the twenty-first tournament;
@@ -1135,7 +1139,7 @@ The current source does not resolve:
 
 1. the precise chronology within the catastrophe before the Commission,
 2. the full span of the Downfall around the credited blow and the meaning of the different intervals for move and name,
-3. the exact date of the eighteenth tournament;
+3. the day of the eighteenth tournament within the reported Year 36 and its distance from the events on the phone,
 4. the exact Union-year placement of E01-E07;
 5. the precise interval between E23 and Original Nice's E01 suicide;
 6. the exact chronology of every E20 credits fragment;

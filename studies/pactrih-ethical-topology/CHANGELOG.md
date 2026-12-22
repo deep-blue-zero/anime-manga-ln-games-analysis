@@ -1,5 +1,17 @@
 # PACTRIH Study Changelog
 
+## 2026-12-21 — CSV v25 / Interactive Atlas v4
+
+- Publish Laios (Delicious in Dungeon manga, V01–V14) with P8 A6 C7 T5 R7 I3 H4.
+- Publish Marcille (Delicious in Dungeon manga, V01–V14) with P8 A6 C7 T6 R8 I3 H3.
+- Refit the PCA and Ward projection over 132 profiles. Among profiles already published, the cluster changes for 10 at k=8, 0 at k=10 and 0 at k=12.
+
+## 2026-12-21 — Dataset v24 / Interactive Atlas v4
+
+- Publish Sung Jinwoo with P7 A4 C7 T6 R5 I7 H8.
+- `assessment:solo-leveling:sung-jinwoo@original-korean-novel~inherited-v12.r1` supersedes `baseline:sung-jinwoo`. The v12 row is preserved.
+- Refit the PCA and Ward projection over 130 profiles. Among profiles already published, the cluster changes for 7 at k=8, 5 at k=10 and 8 at k=12.
+
 ## 2026-12-21 — Dataset v23 / Interactive Atlas v4
 
 - Publish Go Gunhee with P8 A7 C8 T9 R6 I4 H4.

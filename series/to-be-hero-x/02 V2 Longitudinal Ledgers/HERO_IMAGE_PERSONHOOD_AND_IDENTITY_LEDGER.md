@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-revision: AV-2026-12-21C
+revision: AV-2026-12-21E
 ---
 
 # Hero Image, Personhood, and Identity Ledger
@@ -1056,6 +1056,23 @@ Use episode with local number. See [LL1–11](../04%20V2%20Evidence%20and%20Revi
 3. **E03 HI-010–014.** In public the firefighter can name his obligation to the child. The child gets to hear what he owes her. He can bend, go on one knee and welcome the prospect of rest. In private he can advise Lin to be himself on hearing only a denial of being Nice (LL7). Leave his knowledge of the full story open.
 4. **E04 ID-04A–C.** In the table above, assign `我并不是奈斯` to Lin and the remembered refusal to Xiao. Lin's admission of enjoying the role survives ridicule. The man risking his life is in action before his name returns from the crowd. A white streak survives and the shelter retains the number. Zac wants to sign Lin. Viewing by Yan Mo and a question from Micky are likely. Count one explicit recruitment interest. We see Lin’s face on display before `#04 林凌 THE COMMONER` carries across black. Distinguish this title from a formally adopted alias (LL8). Xiao gives her own name before the reunion. The offer of the device is interrupted (LL9).
 
+### AV-2026-12-21D · What belongs to her?
+
+Current limits on HI-036–053. See [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) for the Mandarin WEB evidence.
+
+1. **036–039.** Queen brings her hand to her chest on `但更来源于自己` (E11 W270.750–273.250). Correct `於`. Her speech makes correct guidance a condition of a better order. The right to decide what her own work counts for is a stronger claim than the right to decide that for everyone. Compare what Micky claims for himself in a hand on Bowa's shoulder (QR1–2).
+2. **040–044.** Compare her imperative to Bowa and her broken starts about Big Johnny. Queen herself denies a unique measure of luck before declining an offer that could change the public credit for a win. Qīng agrees on the first point. As for the winner, X is in public use. Micky can report failure to find him in city records. Do not infer a later examination of the tournament register or a verdict about metaphysical standing (QR3–5).
+3. **045–049.** Bowa can speak of premeditation and the peril of the shot while leaving the planner unnamed. Her case against Queen draws on a correct identification of her father. Neither history supplies her with proof of joint action. Queen leaves a door closed to a friend, then opens to stop her father. We can follow the changes in posture without presuming incapacity. The friend she thanks at the office is a singer, the one shown seeing her on a phone is Queen (QR6–7).
+4. **050–053.** She answers Qīng and Little Johnny before Bowa attacks. Her own language allows for strengthening herself. Neither a cost-free alternative nor a willing withdrawal from the tournament is in evidence. Later Qīng checks the speed with which Queen has started talking about returning to work. This is what accepting another voice can sound like on a perfectly ordinary question (QR8–11).
+
+### AV-2026-12-21E · A face chosen together
+
+Use [RL1–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md) with HI-E13 and HI-E14.
+
+1. **HI-E13-01–03.** An earlier feat is open to discount when her hair comes down. Strands fall before she throws the scissors away. Long hair remains. Restore the pink, the demand for strength with beauty at the mirror, then thanks for the new design at the bench (RL1, 3, 7). Distinguish this demand from embracing every judgment of cuteness.
+2. **04–05.** The mask comes off during the fight. Nuonuo has already asked for help. She can see a girl and diagnose a fault and still give the very compliment Luo Li dreads. At recruitment, the woman's own account includes a qualification. First impressions can take the place of credentials. Luo Tong's intervention puts both this rule and its exceptions on view (RL5, RL8).
+3. **HI-E14-01–05.** Nuonuo has taken the challenge literally, misidentified an attacker on the strongest reading and said the equipment was unfinished. Her role in getting the bat to Luo Li, the verdict and the argument she makes for her friend each provide different grounds of recognition. Shindig wants a new suit too. Keep his effort to reclaim a rank distinct from the wish to have one's effort count at all. Hear `狂欢` as both name and invitation, `灯球` as a form of address he will not tolerate (RL10–17, 20–25, 27).
+
 ## P2-HI-01 — personhood is not identical to public legibility
 
 The series repeatedly separates being a person from being socially recognized as one.
@@ -1280,7 +1297,7 @@ This is a behavioral ethic, not proof that X can never become dangerous.
 | **Yang Cheng / E-Soul** | inherited masked hero | contested office, engineered succession, social debt | conduct precedes reward; mask-off continuity; explicit invitation to revise role | **comparatively person-compatible inherited covenant, exit still historically under-tested** |
 | **Qing / Lucky Cyan** | Sacred Maiden; luck singer/hero | sacred utility, service entitlement, provenance suppression | fallibility claim; material exit; Luo relation; crash-recording reclamation; public provenance | **re-authored public identity under persistent mythology** |
 | **Queen / Liu Yuwei** | genius, order icon, female-X challenger | labels claiming causal credit; self-authorship becoming sovereignty | defeat, support, internal plurality, self-binding, revisability | **relational self-rule; legitimacy over others remains bounded** |
-| **Luo Li** | cute girl / FOMO selfhood slogan | appearance capture; platform appropriation | self-authored armor; action-grounded recognition; refusal of self-erasure | **counter-image authorship with contested circulation** |
+| **Luo Li** | cute girl / FOMO selfhood slogan | appearance capture; platform appropriation | collaborative design to her aim; action-grounded recognition; refusal of self-erasure | **counter-image authorship with contested circulation** |
 | **Ghostblade / Wang Yi** | silent assassin | negative-space essentialization; institutional toolhood | self-authored traces; protective action; MG exit; restrained paternal presence | **partial re-legibility without completed reconciliation** |
 | **Little Johnny** | smiling mascot / summoner | grief practice commodified; career outlives original telos | family commitment; explicit dissatisfaction; continued protection | **successful image with deep emotional-labor capture** |
 | **Big Johnny** | monster / summon / mascot product | danger made total ontology; kinship erased | chosen sonhood; reciprocal protection; continuity across forms | **personhood secure relationally, public category unstable** |

@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-21
-revision: AV-2026-12-21C
+revision: AV-2026-12-21E
 ---
 
 # Character, Relationship, and Recognition Ledger
@@ -1096,6 +1096,24 @@ See [LL1–11](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/T
 - **CRR-016–021.** The girl braces the firefighter at the thigh. He says she gave him courage. In the present she reaches out again. Lin joins him under the load. Hearing Lin's denial later does not establish knowledge of how Nice was replaced (E03 W923–944, W1044–1096, W1290–1320). E04 W700.667 adds `你` to the E03 advice.
 - **E04 Lin, Xiao and the public.** In the lift we hear Xiao on what she refuses. In the fight Lin names Xiao as his reason. A viewer needs help with his name and cheers him. Withdraw a reply by Xiao. The apparent listener to his answer about direction proves a dummy. At the beach the actual Xiao answers a question about her holiday. The transmitter is offered and remains with him after the attack (W1455). Revise the claim that he restores her means of travel here.
 
+### AV-2026-12-21D · Who recognizes whom?
+
+Use [QR1–13](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) for current readings of CRR-042–059. W counts seconds from WEB start.
+
+- **042–046, 048.** Ken invokes Liu Zhen on the golf course. Micky can lay a hand on Bowa as he reminds her that he chose her. Withdraw any verified arrangement to concede X. In Queen's encounters distinguish the rival who can almost get through her rule, the neighbor whose son she cannot stop watching and the stranger whose winning act she cannot describe. The tower visitor is Micky. The screen with Queen's name establishes no refusal (QR1–5).
+- **047.** Qīng admits uncertainty. Queen states the principle `幸运这件事本来就是辩证的`. Qīng agrees. Little Johnny invites an offer, Qīng ventures it, Queen declines. The change from `小强前辈` to `小强哥哥` is directed to the same man (E11 W1112–1155).
+- **049–050, 056–057.** Correct the speaker to **Bowa**. On both occasions she articulates the realization about Queen, daughter of Liu Zhen (E11 W1375.333, E12 W138.875, dossier W142.167). No anonymous speaker or newly demonstrated knowledge on X's part. Her imagined joint plot supplies her with a motive for revenge. The documents establish neither that plot nor Qīng's responsibility for her loss (QR6, QR9).
+- **051–055, 058–059.** The food stays outside. Two men in succession give her reasons to look up. She opens the door after Liu says he will go to DOS. Qīng apologizes. Queen reaches out and credits her singing. The offer of luck comes up again on the eve. Queen answers `我马上回去` (E12 W720.667). No completed reunion here. Later Qīng gets to her first at the hospital. We see Queen's arms around her by W1262.292. Little Johnny holds Big Johnny. A further invitation to speak on the road gets as far as `原来` (QR7–8, QR11–12).
+
+### AV-2026-12-21E · Before the embrace
+
+Use [RL1–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md) for current application of the E13 and E14 entries.
+
+- **Recognition at work.** The guarded face fails Luo Li in the alley. Nuonuo herself calls for support and has time to notice the girl and her damaged equipment. At work she and Luo Li refuse Da Xiong's request. They collaborate on their own account. Luo Li thanks Nuonuo and praises her design. Nuonuo treats the work as repayment. Her own story of recruitment follows (RL5, 7–8).
+- **Two fathers.** Luo Tong first acknowledges negligence, then his personal ignorance of what his daughter does. She tries to hold him to continued absence. In Nuonuo's account, he can assess an applicant's qualifications even before confirming her identity. Nuonuo's own father was gone when she was three. Retain bereavement as her likely understanding (RL6, RL8).
+- **Taking a cue.** At the bar it is Luo Li who proposes the challenge. The altered reply comes back in the warehouse, then in E14 before the phone reactions, both voiced by Luo Li. Nuonuo appears to operate the door and cites the lesson as she leaves. Knowledge that the card will fail inside unproven. At W650–656 she gives Shindig the full accusation. Preserve strong contrary evidence (RL9, 11, 14, 16). Yan Mo's question at W773–776 conveys his reading of the line. The phone displays calling (RL18).
+- **Who can testify?** Nuonuo objects to using the unfinished equipment, helps it work and calls the test a success. At E14 W1232 her statement allows the possibility that she and colleagues would still be in danger. Withdraw a prediction of certain death. Her assertion of real heroism follows. Luo Tong apologizes. His daughter shows him the bead and asks what it is. He wants to know how she held it. Unclear what he knew about her equipment or what she knew about his concern beforehand (RL17, 22–25).
+
 ## P2-RR-01 — recognition is not the same as accurate identification
 
 A person may know someone's legal name and still fail to recognize them as a person.
@@ -1281,7 +1299,7 @@ Public evidence can correct private misrecognition.
 
 Examples:
 
-- Nuonuo's witnessed testimony changes Luo Tong's view of Luo Li.
+- Nuonuo's testimony draws an apology from Luo Tong. How far it changes his view of Luo Li remains open (RL25).
 - Lin's public confession reattributes acts previously credited to Original Nice.
 - FOCUS visibility constrains covert coercion.
 - public recognition of A-Hu makes his chosen herohood socially consequential.
@@ -1439,6 +1457,8 @@ Each becomes part of the other's claim to E-Soul. Public recognition and hidden 
 ### Queen / Bowa
 
 Each exposes a different relation to authorship, rules, institutional legitimacy, and public desire.
+
+Bowa questions Queen’s right to speak after an alleged intrusion by a jinx. Queen returns the word `资格` before she raises the institutional issue of who can enter the contest. For the order and translation difference see QR9–10.
 
 ### Nice / Wreck
 
