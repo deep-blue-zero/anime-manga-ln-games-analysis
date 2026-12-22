@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 371; `STALE` 20; `SUPERSEDED` 65
+- Recorded totals: `CANDIDATE` 372; `STALE` 20; `SUPERSEDED` 65
 
 ## Namespaces
 
@@ -32,6 +32,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`classroom-of-the-elite`](reconstruction_index/classroom-of-the-elite.md) | 3 | 3 |
 | [`cornered-mouse`](reconstruction_index/cornered-mouse.md) | 4 | 4 |
 | [`cosmic-princess-kaguya`](reconstruction_index/cosmic-princess-kaguya.md) | 1 | 1 |
+| [`delicious-in-dungeon`](reconstruction_index/delicious-in-dungeon.md) | 1 | 1 |
 | [`fx-fighter-kurumi-chan`](reconstruction_index/fx-fighter-kurumi-chan.md) | 8 | 9 |
 | [`genshin-impact`](reconstruction_index/genshin-impact.md) | 1 | 1 |
 | [`girls-band-cry`](reconstruction_index/girls-band-cry.md) | 1 | 1 |
@@ -152,6 +153,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `cornered-mouse:natsuki@manga` | [`cornered-mouse-natsuki-manga-monograph-20261031-01`](reconstruction_index/cornered-mouse.md#cornered-mouse-natsuki-manga-monograph-20261031-01) | `CANDIDATE` | `E` | `a19a4f04e45b0b401719ef28bc35496aa34e12e5` |
 | `cornered-mouse:okamura-tamaki@manga` | [`cornered-mouse-okamura-tamaki-manga-u10-monograph-20261031-01`](reconstruction_index/cornered-mouse.md#cornered-mouse-okamura-tamaki-manga-u10-monograph-20261031-01) | `CANDIDATE` | `D` | `a19a4f04e45b0b401719ef28bc35496aa34e12e5` |
 | `cosmic-princess-kaguya:sakayori-iroha@film` | [`cosmic-princess-kaguya-sakayori-iroha-film-cpk-int-distributed-20261115-01`](reconstruction_index/cosmic-princess-kaguya.md#cosmic-princess-kaguya-sakayori-iroha-film-cpk-int-distributed-20261115-01) | `CANDIDATE` | `C` | `37420811a01fed356ae09d34a57531c8a19292d4` |
+| `delicious-in-dungeon:chilchuck@manga` | [`delicious-in-dungeon-chilchuck-manga-v01-v14-readings-errata-20261222-01`](reconstruction_index/delicious-in-dungeon.md#delicious-in-dungeon-chilchuck-manga-v01-v14-readings-errata-20261222-01) | `CANDIDATE` | `D` | `5d98a07fc8fcd1c63cbf2905d0ec10ad235795ed` |
 | `fx-fighter-kurumi-chan:fukuga-ikuo@manga` | [`fx-fighter-kurumi-chan-fukuga-ikuo-manga-v01-v10-monograph-20261125-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-fukuga-ikuo-manga-v01-v10-monograph-20261125-01) | `CANDIDATE` | `C` | `9ca41fa087692ae99d6120163c4200d789c65af8` |
 | `fx-fighter-kurumi-chan:fukuga-kozue@manga` | [`fx-fighter-kurumi-chan-fukuga-kozue-manga-v01-v10-monograph-20261125-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-fukuga-kozue-manga-v01-v10-monograph-20261125-01) | `CANDIDATE` | `B` | `bf571a7d5d47cf845f6ead633eb41b568b6e9659` |
 | `fx-fighter-kurumi-chan:fukuga-kurumi@manga` | [`fx-fighter-kurumi-chan-fukuga-kurumi-manga-v01-v10-monograph-20261124-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-fukuga-kurumi-manga-v01-v10-monograph-20261124-01) | `CANDIDATE` | `B` | `3c0ad39a204028c5ec402952fa16c203a788ddd7` |
