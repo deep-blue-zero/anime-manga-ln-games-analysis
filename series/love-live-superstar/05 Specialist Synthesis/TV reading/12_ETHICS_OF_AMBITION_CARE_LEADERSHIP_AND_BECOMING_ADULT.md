@@ -4,8 +4,8 @@ series: LLS
 artifact_id: LLS-A-T-S12
 artifact_type: specialist_synthesis
 generation: V2.5
-version: '1.1'
-date: '2026-12-21'
+version: '1.2'
+date: '2026-12-22'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
 source_continuity: Japanese television
@@ -395,7 +395,7 @@ And yet it matters enormously that it’s **Kanon** who puts the next question t
 
 Only an answer from Keke could settle the question. Suppose she intends to study and go on singing. Suppose she intends to give it up. Has she earned the right to think differently from the girl who put it to Kanon? Most certainly. What Kanon can still do for her is wait. She says so, without saying just what for. Then, with her usual taste for haste, she sets to work alongside her teammates to get a crowd to call out Keke’s name (E257–286, CR3405–3407).
 
-The speed of the operation leaves the most interesting questions of permission unanswered. Tomari had good reason to think Mengmeng didn’t know about the separate groups. No booking for the three. Margarete came equipped with two lights bought yesterday. Of course she’s going to cheer. Does Tomari think she wanted to come all this way for nothing? Now Kanon announces she’s borrowing the stage, and before Liella! goes on, Margarete can join in the thanks and get in a plug for TomaKanoTe, the three of them. We’ve seen Keke running by the time the crowd has her name out. Give the girl credit for being on her way without that much prompting (E60–74, E203–209, E265–286, around 17:39–17:45, CR3386, CR3399, CR3406–3407, CR3452, CR3473).
+The speed of the operation leaves the most interesting questions of permission unanswered. Tomari had good reason to think Mengmeng didn’t know about the separate groups. The three have had no invitation to perform, Tomari reports. Margarete came equipped with two lights bought yesterday. Of course she’s going to cheer. Does Tomari think she wanted to come all this way for nothing? Now Kanon announces she’s borrowing the stage, and before Liella! goes on, Margarete can join in the thanks and get in a plug for TomaKanoTe, the three of them. We’ve seen Keke running by the time the crowd has her name out. Give the girl credit for being on her way without that much prompting (E60–74, E203–209, E265–286, around 17:39–17:45, CR3386, CR3399, CR3406–3407, CR3452, CR3473).
 
 And now another rapid decision, Chisato’s this time. Invite Kanon. Just today, here in Shanghai. Probably Ren’s startled voice first, then Mei’s objection about being rivals. Even Kanon barely gets to start an objection in the rush of affection. Chisato begins a thought about the very best moment. It’s very likely Sumire, standing beside Ren, who supplies the schoolwide company for the occasion. The next call to Keke is probably hers too. **One** occasion on which we’ll have all eleven. *絶対的LOVER* will even allow us to watch Natsumi arrange two other people’s wrists for a heart made with Tomari’s and Margarete’s hands, and presently there are two whole hearts that those two are making for themselves. I like the intimation that the girls might even know how to go on without her help. For all we know both arrangements were precisely prescribed (E287–300, F1008–1014, F1102, F1110, CR3408, CR3441, CR3475, CR3480, LLS-MD-S3E06-11).
 

@@ -4,8 +4,8 @@ series: LLS
 artifact_id: LLS-A-T-S01
 artifact_type: specialist_synthesis
 generation: V2.5
-version: '1.0'
-date: '2026-12-21'
+version: '1.1'
+date: '2026-12-22'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
 source_continuity: Japanese television
@@ -328,7 +328,7 @@ There’s a whole season’s worth of argument in the order of what follows.
 
 If we allow the promise to move forward by even a few minutes, it can look as if Kanon needed to know they’d go on before she could go. The actual order is much harder on the friends. She’s going. Can they bear to give her what she wants? In the first winter the championship pledge was rather vague about the personnel. Now there are two pledges and no possible way to keep them with the same people, as far as anybody there knows.
 
-Yuna has two penlights in time for *未来の音が聴こえる*. She asks Mao to cheer with her. Mao is feeling the distance from the stage. They end up with one each. This is how close the previous holders of the title can get to doing something about it this year. On the stage, in the closing sound of a number by nine, a linked line with Kanon in the middle. A chord dissolving into fireworks and applause. We can still hear breathing and a voice above the crowd. これ. *This.* Kanon can say what’s theirs while there’s still a very real possibility that it won’t be the championship. Then NO.1 and Liella! on the trophy and the joy of Keke announcing the victory to the group at school, a pleasure Sumire seems to think they’ve indulged in often enough (S2E12 E455–465, CR2318–2319, CR2324–2326, LLS-MD-S2E12-02 and LLS-MD-S2E12-05).
+Yuna has two penlights in time for *未来の音が聴こえる*. An offer, it seems, and a thank-you. Mao is feeling the distance from the stage. Yuna asks her to cheer with her. They end up with one each. This is how close the previous holders of the title can get to doing something about it this year. On the stage, in the closing sound of a number by nine, a linked line with Kanon in the middle. A chord dissolving into fireworks and applause. We can still hear breathing and a voice above the crowd. これ. *This.* Kanon can say what’s theirs while there’s still a very real possibility that it won’t be the championship. Then NO.1 and Liella! on the trophy and the joy of Keke announcing the victory to the group at school, a pleasure Sumire seems to think they’ve indulged in often enough (S2E12 E442–449, E455–465, CR2318–2319, CR2324–2326, LLS-MD-S2E12-02 and LLS-MD-S2E12-05).
 
 ## What to do with an extra year
 
