@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN person records only"
-source_boundary: "W01 through T02"
+source_boundary: "W01 through T03"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -88,3 +88,32 @@ Current morning in Kiriya's narration. Earlier events linked through MEM04–06 
 **Address / expression.** A05/X06 3 → 1 ケイジ P195, おまえさん P205, 230; 1 → 3 questioning polite endings P198–204 despite suspicion. A06/X07 5 → 3 ヨナバル伍長 P259 elicits 復唱 P260; 3 shifts from そっすよ P249 to mock 痛いであります P281. A07/X08 2 → 6 自分 and formal permission formula P372–379; 2 → 1 same self-reference but plain questions P385–389. A08/X09 1 → 2 stammer and apology P388–390; compare T01's rougher direct speech under threat. HIGH, audible dialogue, represented English at P373. Changes of situation and knowledge prevent a simple voice-development claim. X10 group recreation: altered posters P193, rivalry and shared drinking expectation P318; no identified poster maker.
 
 **PE02 · A · 2026-12-21.** P0003 DEFERRED_EVIDENCE → QUALIFIED_PENDING on the new everyday relationship and conflict evidence; P0005 QUALIFIED_PENDING for his handling of the order, P0006 DEFERRED_EVIDENCE pending further decisions. Review all on placement. No study or modeling work.
+
+## [T03](readings/AYNIK_LN_T03_DEEP_READING.md) · LN MAIN · PL03–04
+
+**PE03 · A · 2026-12-21.** PL03 places S01–05/K01–05/E01–03 in IT01 and S06–11/K06–09/E04–13 in IT02 for their depicted occasions. Memory subjects retain MEM dates. P0001 YES for experiential repetition and selective memory from IT01 and IT02, RST01–02; refers to himself as a man P535 and as approaching adulthood P492, no exact age. P0005 leads 分隊 P411 alongside role P246. P0007 レイチェル・キサラギ P524:8–17, female civilian at 第二食堂 by Kiriya's account, name tentative at first, レイチェル corroborated P574. P0008 unnamed 司書 P441 in BACKSTORY; P0009 ヨナバル's unnamed girlfriend P413 by report. Neither equated with P0007. No further verified personal attributes. All besides P0001 UNKNOWN for carry. Retain pending and deferred outcomes PE01–02; 7 QUALIFIED_PENDING for bargaining and independent action, revisit with another interlocutor; 8–9 DEFERRED_EVIDENCE pending direct access. No portraits.
+
+| Time · subject | State and knowledge · Kiriya focalizes, HIGH for speech or reported experience |
+|---|---|
+| IT02 · 1 S12/K10 after S07 | Chooses revelry over rereading P412 through MEMORY, MEM08. C08. Reconsiders enlistment motive P441–443 without resolving it. REVEALED_NOT_NEW MEM09. |
+| IT02 · 3 S13/K11 | Uses talk against nerves by his own account P428. Knows of contact during PT P422; speculates on Rita's interest. No access established to its content. C15 |
+| IT02 · 1 S14/K12 after S12 | REMEMBERS_FROM_EARLIER_ITERATION MEM14; still doubts, FOREKNOWS only as expectation, prepares to intervene P454–459. DIVERGENCE DIV04 ends opportunity. C12 |
+| IT03 · 1 S15/K13 after S14 | RESET. Checks surroundings and date, raises possibility P465–488; childhood recollection MEM10, rejects role P492. BELIEVES two deaths from felt knowledge P498–501, MEM11. No evidence he tells anyone that count. C11/13 |
+| IT03 · 3 K14 | Directly hears recurrence question P483, rejects, suggests nerves P484–488. His response alone cannot establish lack of earlier memories. C11 |
+| IT03 · 1 S16/K15 after S15 | MEMORY motivates avoidance. Predicts arrival from MEM12, applies existing instruction P507–520, rushes blindly. Arrival occurs; PT order confirmed, escape unresolved, FK04–05. C14 |
+| IT03 · 1 S17/K16 after S16 | INJURY and conflict. Stalls, performs pain, dizzy when standing, minimizes wound to sergeant P550–565. Receives exemption and order P583–590. No proof he understood injury extent before inspection. C14 |
+| IT03 · 7 S18/K17, 5 S19/K18 | 7 recognizes recruit by sight and exchange, asks help P534–548. 5 sees injury, hears accident accounts P562–569, arranges help and treatment P573–583. Neither shown learning motive for flight. C14 |
+
+| Directed edge | Private or expressed position and response |
+|---|---|
+| IT02 E14 · 1 → 3 | Asks about risk, rebukes language, quietly prepares protection P414–425, 454–457. E01 loss remembered by 1. Concern MODERATE; personal dread also. |
+| IT02 E15 · 3 → 1 | Admits stakes, teases, advises finding partner P416–426, gets resistance. E04 familiarity, no demonstrated prior-round perspective. |
+| IT02 E16 · 3 → 5, E17 · 5 → 3 | Talk defended to senior, objections to arrangements meet mock offer and threat P427–449, 451. Probable turns by rank and diction; squad also audible. Compare E12–13. |
+| BACKSTORY E18 · 1 → 8; IT02 E19 · 3 → 9 | Earlier disappointment, continuing speculation P441–442; anticipated grief P413–418. Mediated, no reverse speech. |
+| IT03 E20 · 1 → 3, E21 · 3 → 1 | Silence then agreement to sign, request for reassurance, willingness in thought to repeat talk P471–488, 502; bunkmate jokes, reassures, protests departure P514–517. Remembered exchange available to 1 only on present evidence. |
+| IT03 E22 · 7 → 1, E23 · 1 → 7 | Checks on him, apologizes then presses him; he takes blame, hesitates and temporizes P529–550. She explains cart accident, he confirms while retaining responsibility P567–569. No demonstrated attraction from her. |
+| IT03 E24 · 5 → 1, E25 · 1 → 5 | Inspection, reassurance and order vs feared encounter, admission and compliance P553–583, 590. Earlier water reminder E10 belongs to IT02. No evidence 5 knowingly assists an escape. |
+| IT03 E26 · 7 → 3, E27 · 3 → 7 | Prods him to help; familiar greeting, extravagant pledge P574–580. Kiriya remembers her through earlier pursuit; rejection by report MEM13. No inference of renewed courtship. |
+| IT03 E28 · 5 → 3, E29 · 3 → 5 | Delegates cleanup, repeats PT order. Protest then readback P573–589. E12–13 parallel, no transferred grievance. |
+
+**A09/X11 IT02** 3 → 1 おまえさん, refers to Rita as 電波スキー P420–422. Kiriya's polite objection P425. **A10/X12** 3 → 5 軍曹, っつう P428; squad 分隊長 and mock precision P435, unnamed speaker. **A11/X13 IT03** ケイジ P471 answered first by silence; 1 → 3 polite negative question P483 vs blunt dismissal P484. **A12/X14** 7 → 1 新人さん P537:13–16, indirect offer P546 turns to どっち P548; あたし P556, 579, polite apology to 5 P567. **A13/X15** 3 → 7 レイチェルちゃん P574:37–44, 580; 5 → 1 キリヤ P557, 583, → 3 plain name P573 then rank form P587. **X16** 1's narration names himself P492; private self-command P507, 513 differs from his brisk spoken はい P558.

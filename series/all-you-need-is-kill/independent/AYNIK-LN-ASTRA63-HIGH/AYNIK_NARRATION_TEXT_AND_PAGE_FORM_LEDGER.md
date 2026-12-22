@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN prose and apparatus observations"
-source_boundary: "W01 through T02"
+source_boundary: "W01 through T03"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -59,3 +59,22 @@ do_not_use_as_current_authority: true
 | TERM13 | P246 最先任軍曹; P259:6–7 伍長; P269:41–42 少将; P308 准尉; P314 少佐; P367:27–28 准尉 | Distinguish company counter from Rita, and higher complainant from officer granting permission. W08. |
 
 **SF04.** P332–352 Kiriya's gendered assessment and animal comparisons, P354–389 reversal when the person scrutinized speaks. No age or reciprocal attraction inferred. His speculation about recruiting imagery P342 is an argument he imagines making, not evidence of actual policy.
+
+## [T03](readings/AYNIK_LN_T03_DEEP_READING.md) · LN MAIN · PL03–04
+
+**N09–13** respectively the five coverage rows, Kiriya HIGH. N09 IT02 mixed private and squad voices, MEM08; N10 IT02 wager MEM09, P458:13–18 死ななかった immediately bounded by P459:18–20 なぜか and deferred impact. N11 IT03 repeated text with new attention; N12 IT03 self-naming around BACKSTORY, falls back on general explanation to an implied listener P499 before taking personal ownership P500–501 MEM11. The categorical count coexists with the conditional P508. N13 IT03 many narrated thoughts between corner and collision, no measured pause. Earlier N01–04 battle IT01, N05–08 present morning IT02 under PL03; titles and earlier embedded accounts retain their own scopes.
+
+| ID · placement | Exact layer, user and function |
+|---|---|
+| RB14 IT02/03 | Kiriya P412 and P508:89–92r 基礎訓練 → `Ｐ　　Ｔ`; compact ＰＴ P422, 454, 509–510, 583–584 in speech or narration. RB08 now part of his own escape calculations. |
+| RB15 IT03 | P501:198–199r 戦死 → ＫＩＡ. Compare RB09: category Kiriya wished on others now applied twice to himself. A personal count, no official document. |
+| RB16 / TERM14 IT03 | フェレウ P583:19–22r 緊急治療 → `Ｅ　Ｒ`, one ideographic space. Kiriya P590:25–26 ＥＲ. Treatment as order and destination W14. |
+| RB17 IT03 | P585:40–43 and P588 〇九〇〇 → マル / キユウ / マル / マル; P587 伍長 → ご / ちよう. RB07, TERM13. |
+| TERM15–16 IT02 | P408:87–90 光学迷彩; equipment W10–11 P408–411, P411:43–44 分隊, P435:23–24 ＯＳ in an unnamed man's proposed restart. No actual failure shown. |
+| T03a IT02 | P443:86–92 ネイビーブルー vs インディゴブルー extends 青臭い by comic literalization. No standardized measure of maturity. |
+| T03b IT03 | P492:9–11 ごっこ in 「」, P493:67–69 ループ, P495:16–17 二度, P507:48–50 三度め, P508:33–35 一周め and P508:50–52 二周め. Play, false waking, counting and then operational expectation; no printed counter outside narration. |
+| T03c IT03 | Short isolated paragraphs P504–506 compress flight imperative. P513:53–54 動け doubled; urgency or self-mockery. P465 ＤＪ, P585 ＰＸ preserve full width. |
+
+**FP01 · IT02/03.** Exact base matches P183–184/463–464, 195/471, 232/488 and 259–261/587–589. P192–193/465 altered length and emphasis; P257–258/585–586 differ before matching readback. Familiarity cue HIGH for reader; military formula and habitual banter suffice for some repetitions independently of a temporal explanation. C11.
+
+**SF05–08.** P401–426 IT02 boasts and speculative matchmaking over comms, no partner testimony. P454–459 threat, P498–501 recalled loss and stated deaths (IT03 about IT01–02); childhood pantomime P490–492 compares roles without endorsing sacrifice. IT03 P510–520 contemplated injury, P527–528 comic accidental collision and P550–571 performance followed by inspection. P523–526 gendered classification and hearsay, P546–550 narrated perception of pressure, no secure romance. C12–15. No numerical ages.

@@ -16,7 +16,7 @@ do_not_use_as_current_authority: true
 
 # AYNIK-LN-ASTRA63-HIGH
 
-**Local admission OPEN · continuous_sequential · active · accepted LN-T02 · next LN-T03 after commit.**
+**Local admission OPEN · continuous_sequential · active · accepted LN-T03 · next LN-T04 after commit.**
 
 The owner authorized this independent, chapter-bounded reading from LN-T01 through LN-T15 with no routine confirmation between tranches. Its sole witness is the unnumbered Japanese novel AYNIK-LN-JP-W01. Follow the [single project entrypoint](../../CURRENT_STATE_AND_CORPUS_MAP.md), [method](../../AYNIK_ANALYTICAL_METHOD.md), [architecture](../../AYNIK_SYNTHESIS_ARCHITECTURE.md#independent-novel-stage) and [common partition](../../AYNIK_SOURCE_INVENTORY.md#tranches). Framework revision `29c56129143f40453ff0f2bdb5f73dbafac809f8` passed its exact audit. Experimental branch `agent/aynik-ln-astra63` incorporated its merge `4a80bef0dc214089fe74e6cf55d69ba8eb899b9f` before opening. Same framework and evidence controls. This file records one noncurrent contribution. No authority to consult the other reading, change shared ledgers, merge, publish a separate PR or reconcile the campaigns.
 
@@ -51,3 +51,9 @@ NONE → T01 ADMITTED, inspection pending. S03, S04, S13 and S14 P1–179 only. 
 **W01 S14 P180–397 · ADMITTED → INSPECTED_FOR_DECLARED_SCOPE.** Same principal; fresh detached B `ses_d645b4d0cffeIcy30N0ar9WH9C` and C `ses_d645b0c6effeKh22qJdSzpG6r5`. Runtime Astra High and text, script-width, ruby and isolated glyph probes checked separately. All read the release. B tested timing, remembered versus enacted order and changed knowledge; C inspected the comparison before receiving A's reading, ledger deltas and B's positions. [T02 reading and dispositions](readings/AYNIK_LN_T02_DEEP_READING.md#ledger-update-manifest--t02).
 
 **Exit accepted within run.** Minor revisions verified. At review A $19.50 cumulative, T02 B $0.40 and C $0.86; all roles across both tranches approximately $22.14 including preflight. Through S14 P397 plus S03/04/13: 403 paragraphs, 18,983 base characters, 468 ruby pairs. No image release. PL02 open, F01 no opportunity, F02 frozen, Q01–03 pending. Next S14 P398–590 only. All exclusions and holds unchanged.
+
+## T03 transaction
+
+2026-12-21 · T02 `0253c7f588ba36d5cb7a12bab8429a8cfcddae30`. Published pilot `dc47b3d6d4522b7af19496a3504cffbdc7108e95` passed Repository integration audit. Verified map, W01 bytes, prior freeze, PL01–02 OPEN, F01–02 and cost reserve. PRIOR_EXPOSURE_POSSIBLE. B `ses_d6453919fffePqxNCeK7YL4pZ0`, C `ses_d64533988ffeskxrq4406cHi08`, independent Astra High contexts, same A and isolation. Both passed text and ruby. C initially read the isolated 128-pixel glyph as 吉. On one nearest-neighbor enlargement C measured the strokes and corrected to 𠮷 before release. A checked their order against the pixels. Use enlarged copies and original comparison for small lettering. No contextual illustration released.
+
+**W01 S14 P398–590 · ADMITTED → INSPECTED_FOR_DECLARED_SCOPE → accepted within run.** All three inspected the full release. B reconstructed both cuts, timing and agency; C independently checked the first placement and challenged the five drafts. Conditional acceptance followed by verified revisions. [Reading, dispositions and first placement checkpoint](readings/AYNIK_LN_T03_DEEP_READING.md#ledger-update-manifest--t03). PL03–04 index experience and earlier life; no independent mechanism. F01 pending, F02 partial, F03 frozen. Cumulative 596 paragraphs, 27,695 base characters, 630 ruby pairs. Sample before staging A $23.90 cumulative, T03 B $0.31 and C $0.88, $27.74 combined across all roles and stages. Controls active. Next S14 P591–727 only, then chapter checkpoint.

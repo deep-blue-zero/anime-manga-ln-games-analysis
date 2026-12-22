@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN event and world records"
-source_boundary: "W01 through T02"
+source_boundary: "W01 through T03"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_LOOP_BATTLE_AND_WORLD_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -64,3 +64,44 @@ Kiriya spends the remaining gun rounds; Rita displaces him, kills the approachin
 **W08 · training.** P298–316. 前支え demands sustained posture. Kiriya links the emphasis on endurance to mechanical assistance; punitive origin story attributed to others and doubted. Company exercise count 141 in the posture, three platoon leaders standing and commander watching. Compare BT01's 146 assigned: scopes differ; no missing-person inference. The staff major observing is distinct from the general blamed for the order. P315's chain is Kiriya's picture of inaccessible seniority. C10.
 
 **W09 · public Rita.** P337–348. Headlines, possible film project within the story, claim that battles involving her unit account for about half the enemy losses and abusive legends are mediated. P339–340 shifts the counting scope from the unit's reputed achievement in W04 to engagements involving it. No verified fraction, individual kill count, established cruelty or confirmation of the soldiers' propaganda hypothesis. C09.
+
+## [T03](readings/AYNIK_LN_T03_DEEP_READING.md) · LN MAIN · PL03–04
+
+**Placement index · 2026-12-21 · R04–08.** IT = local ordinal of experience, ESTABLISHED to that extent. Evidence layers below. Kiriya alone shows later recollection through IT03; no evidence yet about any later retention of IT03. Map prior records by event time, including embedded earlier accounts at their own times. No ITB: two attributed deaths P501 and hypothetical hundreds of conversations P502 do not narrate a block.
+
+| IT | Extent, people and marking |
+|---|---|
+| 01 | Kiriya's 一周め P508. Eve known through MEM04–06,12 only. BT01 with ヨナバル and Rita, CT01–03, W01–05 depicted or reported there. End P179 plus RST01. Exact start unknown. |
+| 02 | 二周め P508. Eve P183–397 CT04–05, W06–09 with ヨナバル, フェレウ, major and Rita; strategic history CT06 reported then. MEM07 concerns IT01. Evening MEM08, island BT02, end RST02. |
+| 03 | Third chance P507, repeated opening P463–465 and tomorrow confirmed P481–482. Kiriya, ヨナバル, レイチェル and フェレウ depicted. Ongoing at P590. |
+
+**RST01 IT01 → 02 · Kiriya.** P179 cut at unconsciousness, P183–191 intact at book; prior battle recalled as dream then counted as one of two deaths P501 (inferred pairing MODERATE; C04, C11, MEM07). **RST02 IT02 → 03.** P459 cut before impact; outcome recalled P498–501, return marked by P463–471, P481–482. HIGH for pairing with that shot. Breathing, speech and running possible; no comprehensive wound inventory. In both, HIGH eve of first sortie in barracks; exact reset instant, elapsed span, object transfer and skill retention UNKNOWN. Familiar book position alone cannot distinguish persistence from recreation. Selective knowledge and fear evident, bodily residue claimed, no established permanent injury. No independent evidence of other awareness. C11–12.
+
+**LR01–02.** P493:67–69 ループ first describes a dream trap. P508 時間がループしているなら is Kiriya's conditional, BELIEVED enough to act. A return to the eve twice is TEXT_ESTABLISHED as narrated experience. P501 二度戦死 (RB15) supports his count, not a statement of causal sufficiency. Trigger AMBIGUOUS: both follow apparent combat deaths, at different stages of BT01–02; dreams or another common event remain possible. No ceiling follows from 三度め P507. Q05.
+
+**Accounts disclosed T03 · Kiriya narrating · PARAPHRASE · REVEALED_NOT_NEW unless noted.**
+
+| ID | Event remembered and prior depiction | Check |
+|---|---|---|
+| MEM08 | IT02 P412 shortened PT and evening, recalls helping ヨナバル as in MEM04 | PARTLY_CORROBORATED against the same narrator's depiction P394 with Q04; party unshown. C08 |
+| MEM09 | BACKSTORY P441–443 librarian, enlistment and motives; training P440, 507, 511, 520 | UNCORROBORATED; causal hesitation explicit. C13 |
+| MEM10 | BACKSTORY P490–491 wartime childhood game | UNCORROBORATED; P492 present response. C13 |
+| MEM11 | IT03 P498–501 remembers impact after P459, adds felt knowledge, counts two deaths | PARTLY_CORROBORATED by depicted approach only. C11 |
+| MEM12 | IT03 P508 distinguishes prior activities on eve; IT01 nonparticipation P292, location first supplied P508; IT02 talking | PARTLY_CORROBORATED P228–245, 292; IT01 toilet detail new. C11 |
+| MEM13 | P524–526, 550 prior familiarity, pursuit as reason for recognition, rejection by report | PARTLY_CORROBORATED acquaintance P536–537, pursuit unverified. C14 |
+| MEM14 | IT02 P454 first shot in IT01; earlier depiction P26–27 | PARTLY_CORROBORATED recipient and time, screen and direction added. C12 |
+
+**BT02 · IT02 · CT07** next day implied by P401, 412, deployment plan and location. コトイウシ島 north, platoon lying in wait; Kiriya and ヨナバル linked, フェレウ leads squad. No new objective beyond ambush role. Signal P451–453. Expected first minute from MEM14, no independent stopwatch. Kiriya braces, becomes apparent recipient instead, ヨナバル escapes that loss; MEM11 supplies impact. No later battle outcome established. Compare BT01, DIV04, FK03. **CT08 IT03** morning before sortie, predicted minutes P508, appearance P552–555, 〇九〇〇 order P585/588 supports CT04 correspondence, no measured interval.
+
+| Divergence Kiriya notices | Use and outcome, proposed cause and rival |
+|---|---|
+| DIV01 IT01 MEM05/12 vs IT02 P252–255, 292 | FK01 FOREKNOWLEDGE security question. KNOWLEDGE_CHANGE with clues available; フェレウ surprised, basis withheld. Still ordered to PT. C07 |
+| DIV02 IT01 MEM06 vs IT02 P322–395 | FK02 expected lecturer P291/314/394 partially matches, no preventive action shown. Look, participation, shorter session. OTHER_AGENT_CHOICE possible, curiosity or ACCOUNT_ERROR viable. No intentional manipulation shown. Undermines certainty P454. C08–09 |
+| DIV03 IT01 MEM04 vs IT02 MEM08 | KNOWLEDGE_CHANGE avoids rereading, still helps bunkmate; prior degree of attendance uncertain. C11 |
+| DIV04 IT01 BT01 vs IT02 BT02 | FK03 FOREKNOWLEDGE from MEM14 prompts protective preparation P454–457, recipient changes P458–459. UNEXPLAINED, chance, posture (P34 vs unspecified), preparation or mistaken comparison. No warning or completed push depicted, P459 denies time. C12 |
+| DIV05 IT02 P195–219, 246–257 vs IT03 P471–488, 514–558 | FK04 Kiriya checks schedule then acts on predicted arrival P508. REPEATER_INTERVENTION changes where they meet, accident intervenes. ヨナバル hears hypothesis, no one shown learning basis. C11/C14 |
+| DIV06 IT02 P257–260, 298–314 vs IT03 P583–590 | FK05 expects PT and uses assumed injury exception P509–519. Order recurs with individual exemption. CHANCE plus command decision; ordinary practice possible. No evidence of actual session yet or successful escape. C14 |
+
+**W10–12 IT02.** P408–411, 444–451: 光学迷彩 screen perceived, effectiveness CONTESTED; no inferred enemy sensory range, intelligence source or precognition. Kiriya's ACCOUNT_BY_CHARACTER on caves, bombardment and human air control. Reports absence of 大口径機関砲, lists 口径二十ミリの機銃, 燃料気化グレネード弾, パイルドライバ and ロケットランチャ; 通信ケーブル conversation directly staged, 暗号通信 his account. P413 sex segregation of most front units and partner's service reported; no universal conclusion.
+
+**W13–14 IT03.** P524–526 civilian employment explained economically by Kiriya; parliamentary discussion by report, soldier contracting speculative joke. P510 injured exemption BELIEVED, P583 individual waiver TEXT_ESTABLISHED by order. No general exemption from deployment. C14.
