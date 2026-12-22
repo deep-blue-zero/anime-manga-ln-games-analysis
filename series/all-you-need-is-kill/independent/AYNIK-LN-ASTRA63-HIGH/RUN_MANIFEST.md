@@ -16,7 +16,7 @@ do_not_use_as_current_authority: true
 
 # AYNIK-LN-ASTRA63-HIGH
 
-**Local admission OPEN · continuous_sequential · active · accepted LN-T12 · next LN-T13 after commit.**
+**Local admission OPEN · continuous_sequential · active · accepted LN-T13 · next LN-T14 after commit.**
 
 The owner authorized this independent, chapter-bounded reading from LN-T01 through LN-T15 with no routine confirmation between tranches. Its sole witness is the unnumbered Japanese novel AYNIK-LN-JP-W01. Follow the [single project entrypoint](../../CURRENT_STATE_AND_CORPUS_MAP.md), [method](../../AYNIK_ANALYTICAL_METHOD.md), [architecture](../../AYNIK_SYNTHESIS_ARCHITECTURE.md#independent-novel-stage) and [common partition](../../AYNIK_SOURCE_INVENTORY.md#tranches). Framework revision `29c56129143f40453ff0f2bdb5f73dbafac809f8` passed its exact audit. Experimental branch `agent/aynik-ln-astra63` incorporated its merge `4a80bef0dc214089fe74e6cf55d69ba8eb899b9f` before opening. Same framework and evidence controls. This file records one noncurrent contribution. No authority to consult the other reading, change shared ledgers, merge, publish a separate PR or reconcile the campaigns.
 
@@ -111,3 +111,9 @@ NONE → T01 ADMITTED, inspection pending. S03, S04, S13 and S14 P1–179 only. 
 2026-12-21 · T11 `dc36506ba8e570497288b5882c5bd905f81cac43`. Source, map, prior exit and reserve verified. PRIOR_EXPOSURE_POSSIBLE. A unchanged, detached B `ses_d6403b704ffe6qoKXOiAIq5PZn`, C `ses_d64036a29ffeRaIR4fhWvJtJy4`. Verified Astra High and independent access probes.
 
 **W01 S20 P310–561 · ADMITTED → INSPECTED_FOR_DECLARED_SCOPE → accepted within run.** All three read the release. B reconstructed changed battlefield and endangered visitors. C independently inspected the attack, room and rescue and challenged the five drafts. [Conditional acceptance and revisions](readings/AYNIK_LN_T12_DEEP_READING.md#ledger-update-manifest--t12). IT16 continues. F11 untested, F12 frozen. Cumulative 2,412 paragraphs, 111,932 base characters, 2,403 ruby pairs, no contextual images. Precommit sample A $65.55 cumulative, T12 B $0.47 and C $1.48, all roles including setup $82.99. Next S20 P562–741 only.
+
+## T13 transaction
+
+2026-12-21 · T12 `0a2fae0c5ab0c598eb763196efbabd30687f7129`. W01, map, prior exit and reserve verified. PRIOR_EXPOSURE_POSSIBLE. A unchanged; fresh detached B `ses_d63fa9ec8ffeIrFysWRgn07wxz`, C `ses_d63fa5261ffeVoBfZlnq5yaQQN`, Astra High and independent probes verified.
+
+**W01 S20 P562–741 · ADMITTED → INSPECTED_FOR_DECLARED_SCOPE → accepted within run.** All three read the whole release. B tested the failure account, duel and last exchange. C independently examined the disclosure and decision then challenged five drafts. [Verdict and revisions](readings/AYNIK_LN_T13_DEEP_READING.md#ledger-update-manifest--t13). F11 supported as explanation, F12 partial, F13 frozen. IT16 remains open. Cumulative 2,592 paragraphs, 120,951 base characters, 2,575 ruby pairs, no contextual images. Review sample A $69.97 cumulative, T13 B $0.60 and C $1.57, all roles including setup $89.59. Next S20 P742–871 only, then freeze narrative.

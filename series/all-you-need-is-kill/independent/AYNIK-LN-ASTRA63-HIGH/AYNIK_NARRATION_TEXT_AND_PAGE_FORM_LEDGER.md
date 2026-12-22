@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN prose and apparatus observations"
-source_boundary: "W01 through T12"
+source_boundary: "W01 through T13"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -216,3 +216,18 @@ do_not_use_as_current_authority: true
 | T12f / RB58–60 / FP23 | P531:20–21 旗 / 印 → はた / じるし. P538:37–39 ジルバ, P538:91–95 アンテナ搭 as printed, P538:120–121r 牝犬 → ビツチ and P538:125–126r 騎士 → ナイト. P542:51–52 ＰＴ. P546:20–21 准 / 尉 → じゆん / い vs P68. P546:30–37 ピューリッツァ賞. P551:40–41 ＥＲ. P557:2–7 生き残ったら, P558:2–3 約束, P559:2–5 鉄面女王. P560:8–13 二時間あまり. |
 
 **SF34–37** P317–339 overnight proximity, no prior conduct shown; P424–435 stereotyping and reported coercion; P465–493 casualty, magazine and possible injury, inferred agency; P539–559 pressured decision under immediate danger. Preserve uncertainty about assent and result.
+
+## [T13](readings/AYNIK_LN_T13_DEEP_READING.md) · LN MAIN · S20 · IT16
+
+**N93–105** by thirteen coverage rows. Kiriya generalizes P566–569, 584, distinguishes impression P571, possibility P574. P604–605 narrative recognition lag. P618 retells self as recruit. P628 unseen faces, P644–645 guesses, P651 multiple times one place, P673 private decision, P678 modal shift, P700–704 causal retrospective, P717 revised yesterday, P734 counterfactual, P739 heard expression, P741 later knowledge.
+
+| Entry | Form |
+|---|---|
+| T13a / TERM56 | P563 ５ section. P566:72–75 土木機械. P570:21–22 はず, P570:63–67 百六十回め. P574:35–36 電波, P574:53–59 ギタイ・サーバ. P583:59–64 クライアント, P583:70–72 雰囲気. |
+| T13b / FP24 / TERM57 | P589:5–6 殺気, P590:62–63 ＯＳ, P591:41–47 ロックンロール. P597:32–34 地面空 begins run. P602 exact S16 P381. P604:2 敵 single sesame; P604:24–28 百五十九回. P612:24–29 受信アンテナ, P612:101–103 偏 / 頭 / 痛 → へん / ず / つう. P614:46–56 バックアップ・アンテナ. |
+| T13c / RB61–62 / FP25 | P619:13–16 百六十回. P625:17–18r 牝犬 → ビツチ, P627 ＰＴ, P627:31–32r 幕舎 → テント. P629:24–26 ＨＵＤ base. P630:2–9 チーフ・ブリーダ, P630:12–21 カラミティー・ドッグ. P630, 634 exact S14 P146, 148. P633:2–6 手出し無用. P643 one ideographic space. |
+| T13d / TERM58 / FP26 | P645:59–67 キリング・マシーン, P646 ＵＳ and ＪＰ, P649:11–14 第二食堂. P652:61–63 八時間. P663 check run together. P673:31–33 160 ASCII `tcy` vs P673:42 ５ fullwidth, both in 「」. P678:9–11 たぶん and P678:13–16 ぜったい. |
+| T13e / TERM59 / RB63 | P681:13–16 問いかけ, P684:17–22 チキンレース. P689:58–68 タングステンカーバイド, P689:70–73 シンバル, P691:14–15 螺 / 旋 → ら / せん. P696:39–43 百五十九回, P698:11–13 応える, P703:45–46 ＯＳ, P708:30–33 接触通信. |
+| T13f / FP27 / RB64 | P712:46–48 いつか, P717:49–51 フラグ, P721:17–20 見知らぬ, P724:2–4 選択権, P724:25–26 前に. P731:8–10 好きだ and P731:21–27 きみが死ぬまで, P731:28–33 そばにいよう. P735:15–24 ガンメタリックレッド, P740:2–4 赤い空, P741:11–12 最 / 期 → さい / ご. |
+
+**SF38–41** P589–624 attack and imposed selection; P671–682 willingness to die and later participation; P697–715 implied fatal injury, composure limits; P717–741 possible sacrifice, confession and dying words. No diagnosis, certainty of deliberate loss or endorsement inferred.

@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN person records only"
-source_boundary: "W01 through T12"
+source_boundary: "W01 through T13"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -310,3 +310,24 @@ Current morning in Kiriya's narration. Earlier events linked through MEM04–06 
 **E180–186** P329–383 2 → 1 comments on sleep, 1 → 2 asks for understanding, 2 → 1 makes coffee, 1 → 2 promises tea, 2 → 1 completes line, 1 → 2 joint confidence, 2 → 1 singular assurance. **E187–191** P395–423 1 → 2 alarm, 2 → 1 steadies and proposes plan, 1 → 2 accepts, 1 → 2 jokes, 2 → 1 rebukes. **E192–201** P424–455 13 → 2 alarm, 2 → 13 joke, 13 → 2 corrects and reports, 2 → 13 offers room, 2 → 13 requests exclusion, 13 → 1 notices, 1 → 13 introduces, 2 → 13 insists, 13 → 2 accepts, 2 → 13 thanks. **E202–206** P466–477 1 → 20 remembers, 2 → 1 prompts, 1 → 2 affirms, 2 → 1 offers time, 1 → 2 counters. **E207–216** P494–522 3 → 1 relief, 1 → 3 returns, 3 → 1 urges escape, 1 → 3 urges defense, 3 → 1 physical appeal, 1 → 3 breaks hold and asserts need, 3 → 1 fears madness, 1 → 3 asserts adaptation, 3 → 1 parting words, 1 → 3 ignores. **E217–226** P526–559 1 → 2 asks, 2 → 1 teaches, pair → dispersed soldiers gather, 1 → 21 shields, 2 → 21 recognizes encounter, 21 → 2 asks alternatives, 2 → 21 states choice, likely 1 → 2 protests, 21 → 2 seeks assurance, 2 → 21 promises and swings.
 
 **A45/X52** P335–375 2 おまえ, 1 きみ, 元祖 vs 本家. **A46/X53** P424–454 13 わたし, リタ and polite endings, 2 自分, この男, 1 plain name then はじめまして. **A47/X54** P495–518 1 先輩 and です, 3 おまえさん then おまえ, ケイジ. **A48/X55** P536–537 direct hostile address, P546–558 21 ヴラタスキ准尉, 女神 and おれ, 2 おまえ and 約束しよう.
+
+## [T13](readings/AYNIK_LN_T13_DEEP_READING.md) · LN MAIN · S20 · IT16
+
+**PE13 · A · 2026-12-21 · PL24.** P0001 キリヤ・ケイジ P571, 614, 709 and P0002 リタ・ヴラタスキ P599, 616, 705, retain QUALIFIED_PENDING, decisive acts C79–86. P0029 チーフ・ブリーダ by call P630–637, male voice P631, same call sign S14 P146, individual continuity unverified; DEFERRED_EVIDENCE absent further decision or identity. カラミティー・ドッグ addressed to 2. Major P627, P0015 Fourth Company opponent P651, P0003 ヨナバル and P0005 フェレウ P673 remembered; no new current states inferred. No new carrier or rank.
+
+| State / knowledge | Grounds |
+|---|---|
+| S135/K134 · 1; S136/K135 · 2 | P565–588 1 trusts her expertise, suspects undisclosed plan. Joint recognition per 1; she checks his memory, support unavailable. |
+| S137/K136 · 1; S138/K137 · 2 | P589–616 automatic resistance, identifies agent then enemy. She supplies human explanation, source of her knowledge of prior attempt unknown. |
+| S139/K138 · 1; S140/K139 · 2 | P617–628 bewilderment and disbelief; she announces selection and renews attack. |
+| S141/K140 · 29; S142/K141 · 2; S143/K142 · 1 | P629–645 caller reports success and accepts request, knowledge of stakes unknown. She refuses help. He protests after line closes and doubts purpose. |
+| S144/K143 · 1; S145/K144 · 2 | P646–670 1 tries to spare troops, fatigued and pressured, 2 learns evasions by his judgment. |
+| S146/K145 · 1 | P671–684 remembers secret, accepts possibility of loss, infers common reasoning. |
+| S147/K146 · 1; S148/K147 · 2 | P685–711 bodily response, he credits imitation, fears loss. She acknowledges defeat and strength. |
+| S149/K148 · 2; S150/K149 · 1 | P712–719 prior awareness reported by 2, death resolve dated by 1, remorse and apology. |
+| S151/K150 · 1; S152/K151 · 2 | P720–734 he seeks indefinite company then offers immediate company. She insists on urgency, invokes his character and accepts presence. |
+| S153/K152 · 1; S154/K153 · 2 | P735–741 her laugh inferred by sound; she dislikes red sky, last words. No direct access to her recollection. |
+
+**E227–233** P575–616 2 → 1 checks, 1 → 2 recites, 2 → 1 reports support gap, 1 → 2 signals success, 2 → 1 attack, 1 → 2 demands explanation, 2 → 1 discloses mutual obstruction. **E234–241** P622–649 1 → 2 objects, 2 → 1 imposes fight, 29 → 2 offers help, 2 → 29 refuses, 29 → 2 asks further wishes, 2 → 29 demands exclusion, 29 → 2 accepts, 1 → troops diverts fight. **E242–248** P655–711 2 → 1 anticipates, 1 → 2 reads a question and engages, 2 → 1 strikes, 1 → 2 wins by his account of anticipation, 1 → 2 calls, 2 → 1 opens contact, 2 → 1 acknowledges strength. **E249–260** P712–740 2 → 1 announces him as decided survivor, 1 → 2 apologizes, 2 → 1 declines apology, 1 → 2 offers repetition, 2 → 1 objects, 1 → 2 accepts unfamiliarity, 2 → 1 insists on ending, 1 → 2 protests, 2 → 1 invokes confidence, 1 → 2 declares and offers company, 2 → 1 accepts, 2 → 1 disputes color after his praise.
+
+**A49/X56** P575–578 question, ぼく and リタ, P612–623 full names in explanation and decision. **A50/X57** P630–639 formal call signs, 2 手出し無用, 1 repeated おい after disconnect. **A51/X58** P678 たぶん then ぜったい in thought. P709–726 2 おまえ and full name, 1 ぼくときみ and both names, 2 自分. **A52/X59** P728–741 short imperative, repeated だから, きみ vs S14 P139 おまえ, accepted company, 感傷的なやつ. Last disagreement attributed by alternation and voice.

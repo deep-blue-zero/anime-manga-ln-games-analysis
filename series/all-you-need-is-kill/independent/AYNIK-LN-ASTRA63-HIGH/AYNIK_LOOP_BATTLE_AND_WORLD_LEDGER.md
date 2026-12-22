@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN event and world records"
-source_boundary: "W01 through T12"
+source_boundary: "W01 through T13"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_LOOP_BATTLE_AND_WORLD_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -306,3 +306,23 @@ Kiriya spends the remaining gun rounds; Rita displaces him, kills the approachin
 **MEM64–70** P314–316 habit partly supported S14 P183–192, 465, P141; P325 rumor unverified; P343 training report; P357, 379, 418 beans and teaching (possible shopkeeper S18 P110–115); P402 Illinois precedent S18 P159–160; P434 previous night by シャスタ only; P467 barracks S14 P216, 518 and P542 training S14 P319–323 corroborate motifs, specific occasions unplaced. REVEALED_NOT_NEW.
 
 **W62–68** P324–325 officer use vs rumored courting site. P354–362 substitutes, village gift and baggage restrictions by report. P384–394 tested glass locally. P424–451 coercion by account, private promise, presidential hypothetical. P462–487 command disruption inferred, expected strength at least ten thousand on base, 25 places per side by reckoning, equipment limits stated, prior conduct inferred. P523–535 icons and communication vs reputation, leadership without stated transfer of command. P549–560 urgent alternatives offered, result open.
+
+## [T13](readings/AYNIK_LN_T13_DEEP_READING.md) · LN MAIN · S20 · PL24
+
+**CT42 BT17 continued** P565–588 front through base, third field, conditions contrasted with previous day, pair identify server, no air support by report, P0001 destroys antenna. No IT16 backup clearance or server death yet. **CT43 BT18 embedded** P589–645 rear attack, 1 identifies 2, explanation and imposed duel, traverses base from third to first ground, tent, barracks and hangar to special forces position, noninterference exchange. **CT44** P646–682 shared gate to second dining hall away from others. Eight hours from battle start P652, not duel. Damage, kitchen, returns and picks up axe. **CT45** P683–741 yesterday's contest spot, Kiriya nearly spent, Kiriya wins, Rita mortally wounded, contact and final words near sunset. No new RST. Escape, server and BT17 unresolved. No unsupported concurrent casualty outcomes.
+
+**ITB09 STATED_COUNT** P570 159 then 160, P604 and P696 159 actual battles, P619 160 repetitions, P673 present 160 and remembered ５, P676 159 remembered battlefields. Keep differences in nouns, current vs previous and Q30 attendance objection. No addition of 159 distinct events.
+
+**LR32–36** P567–569 Kiriya restates communications condition; P612 brain reception, gradual alteration and migraines by Rita; P614–616 reciprocal human backup account of 159 and only one escape; P712, 724 difference in progress implied; P720–734 proposal vs unfamiliarity, urgency and counterfactual. See C80, Q34. **LP08** P629–637 vs S14 P145–151 repeated call structure and altered content. **LP09** P707–741 vs S14 P101–144 Rita initiates both contacts; offer and recipient of company reversed. Reprises across distinct events.
+
+| Use or difference | Grounds and limits |
+|---|---|
+| DIV34 FK37 | P120–136 IT15 vs P574–589 IT16, similar roles but he recites, identifies jointly, no backup announcement here before attack. |
+| DIV35 FK38 | S14 P81–90 IT01 and P110–112 IT15 vs P589–605 IT16. Kick first read through rescue possibilities. Automatic defense precedes classification. |
+| DIV36 FK39 | IT15 P103–118 vs IT16 P655–656, 691–704. Mutual familiarity now exploited, acquired asymmetrically. Deliberate loss unverified. |
+| DIV37 FK40 | IT06 S16 P394–408 and IT16 P299–306 vs P649–691. Same site, distinct circumstances and crowds. Unlike earlier expedient acceptance of a blow, Kiriya refuses deliberate defeat. |
+| DIV38 FK41 | S14 P139 IT01, S16 P581 IT11 vs IT16 P731–732. Remembered offer becomes available to dying Rita. No reciprocal recall needed. |
+
+**MEM71–78** P570 earlier execution belief only, P573 yesterday corroborated P195, P618–619 compressed effort, P646 gate supported S16 P132–157, P651 eating behind her and fight supported S16 P296–311, 394–402 with reciprocity caution; P673 decision supported S14 P722–727; P684 P305–306 contest clarified; P707 vague echo S14 P26, 113 with no named referent. **MEM79–80** P712 prior awareness by speaker, P717 yesterday inferred by Kiriya. PARAPHRASE, REVEALED_NOT_NEW except new inference.
+
+**W69–73** P565–567 adaptive enemy vs limited tactics, precision claim with S18 P315 withdrawal caveat; P583–584 species account C78; P621–623 human need by Rita; P629–640 command deference and ordinary radio; P652–692 bodily and equipment limits distinguished. No independent scientific or operational conclusions.
