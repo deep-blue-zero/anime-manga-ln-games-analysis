@@ -35,7 +35,7 @@ The [V14 deep reading](../readings/DUNGEON_MESHI_V14_DEEP_READING.md) was compar
 | --- | --- | --- | --- |
 | `DM-V14-ERR-01` | `ケン助` never appears in the narrative pages. Laios carries a plain, inert broadsword, which finally leans on a stoneware jug (`i0177`). | Laios carries a sword with the winged hilt drawn on the cover and at `V13 i0072`: see `i0047`, `i0058`, `i0104`, `i0112`, `i0126` and `i0177`. The "jug" is the breastplate of Laios's own armour. | Overturns the "zero appearances" finding. No one names the sword and it never moves, so the sword is probably `ケン助`, and whether it is alive stays open. |
 | `DM-V14-ERR-02` | Yaad, as Delgal, absolves Thistle | "Delgal" apologizes: `わがままを言ってすまなかった` ("I'm sorry I was selfish", `i0136`, also `i0135`). The reply `いいんだ……` ("it's all right") is Thistle's. | Reverses the direction of forgiveness. |
-| `DM-V14-ERR-03` | Senshi plans to live alone on the island (`i0088`) | Senshi plans to leave the area: `自給自足ができそうな土地を探すつもりだ` ("I mean to look for land where I can be self-sufficient"), because the area will be noisy for a while. | Reverses the plan. |
+| `DM-V14-ERR-03` | Senshi plans to live alone on the island (`i0088`) | Senshi plans to leave the area: `自給自足ができそうな土地を探すつもりだ` ("I mean to look for land where I can be self-sufficient"), because the area will be noisy for a while. Senshi does also mean to eat alone again for now (`当面はまたひとりで食事を楽しみたい`). | Corrects the place, not the solitude. |
 | `DM-V14-ERR-04` | Laios accepts the crown from Yaad | Yaad says that the regalia sank with everything else (`i0109`). Laios appears bareheaded in the pelt, is hailed by the crowd (`i0114`), and cuts the speech short so that the food will not go cold (`i0117`–`i0118`). | No crown is handed over. |
 | `DM-V14-ERR-05` | Laios faces Flamela to stop Marcille's extradition | Pattadol speaks for the elves (`i0096`–`i0097`, `i0127`), and the queen's familiar silences Pattadol (`i0128`). Flamela sits at the table without a line. | Wrong speaker. |
 | `DM-V14-ERR-06` | `合意したのは島主であり俺ではない` | `引き渡す約束をしたのは島主であり俺ではない` ("the one who promised to hand them over was the island's lord, not me", `i0127`), then `俺は合意しない`. | Quotation. |
@@ -54,19 +54,19 @@ Smaller corrections: Chapter 95 shows preparations and early tasting, and the gr
 
 **`DM-V14-OVR-03` — Marcille weeps over Izutsumi's diet.** Vegetables are the pretext. The fear is of outliving a friend: `長生きできないんだから` / `もう二度と会えなくなっちゃう` ("you won't live long… and I'll never be able to see you again", `i0099`).
 
-**`DM-V14-OVR-04` — The Golden Country's people simply survive.** They notice that the veil protecting them is thinning, and one guesses that their lives will end with it (`i0052`). They help while there is still time.
+**`DM-V14-OVR-04` — The Golden Country's people simply survive.** They notice that the veil protecting them is thinning, and Yaad guesses that their lives will end with it (`i0052`). They help while there is still time.
 
 **`DM-V14-OVR-05` — Marcille's reflection on death is deflated by a joke.** The joke comes only after the reflection has reached its conclusion. See `DM-V14-SUP-02`.
 
 ## 4. Scenes that need to be restored
 
-- **`DM-V14-SUP-01` — Why Laios agrees to be king (`i0103`–`i0106`).** Laios wants to thank those who helped, even if the revival fails, by making a place where one can eat what one likes with those one likes: `好きな相手と一緒に好きなものを食べることができる` / `そんな場所を作りたい` (`i0105`). Laios also accepts responsibility (`i0106`), and invites Marcille to stay and share knowledge with the short-lived races, which Marcille gladly accepts *before* the confrontation with the elves (`i0125`–`i0126`).
+- **`DM-V14-SUP-01` — Why Laios agrees to be king (`i0103`–`i0106`, `i0109`).** Laios wants to thank those who helped, even if the revival fails, by making a place where one can eat what one likes with those one likes: `好きな相手と一緒に好きなものを食べることができる` / `そんな場所を作りたい` (`i0105`). Laios also accepts responsibility (`i0106`), and invites Marcille to stay and share knowledge with the short-lived races, which Marcille gladly accepts *before* the confrontation with the elves (`i0125`–`i0126`).
 - **`DM-V14-SUP-02` — Marcille can accept Falin's death (`i0158`–`i0160`).** `もしファリンの蘇生が失敗しても` / `大丈夫 今度は受けとめられる` ("even if Falin's revival fails, it's all right; this time I can accept it"), and it would not be the demon's fault (`i0159`). This frees Laios, who fears the curse, to say `試す` ("I'll try", `i0160`). It completes the arc that began with Marcille's forbidden magic.
-- **`DM-V14-SUP-03` — Falin chooses (`i0166`–`i0167`).** The lion asks whether Falin wants to eat more. Falin answers `もっと食べたい！` ("I want to eat more!"). The lion calls that the harder and crueller road, and lets Falin go. Mithrun had said that the revival would depend on Falin's will to live (`i0160`).
-- **`DM-V14-SUP-04` — Why Laios wears the lion (`i0115`).** Laios thinks that the winged lion's wish to make people happy was no lie, and does not want to erase it. This is the new king's judgement of the enemy.
+- **`DM-V14-SUP-03` — Falin wants more (`i0166`–`i0167`).** The lion asks whether Falin wants to eat more. Falin answers `もっと食べたい！` ("I want to eat more!"). The lion takes this as the choice of the harder and crueller road, life, and lets Falin go. Mithrun had said that the revival would depend on Falin's will to live (`i0160`).
+- **`DM-V14-SUP-04` — Why Laios wears the husk of the monster body, with its small lion head (`i0115`).** Laios thinks that, before the demon took its place, the winged lion really was the country's guardian beast. Laios also thinks that the lion's wish to make people happy was no lie, and does not want to erase it. This is the new king's judgement of the enemy.
 - **`DM-V14-SUP-05` — Shame and forgiveness (`i0037`–`i0042`, `i0120`).** Laios hides, sure of not being forgiven. Chilchuck kicks Laios out to the others, and Shuro embraces Laios with `よくやったな` ("well done"). At the feast Shuro eats as atonement for not protecting Falin and not fully trusting Laios.
-- **`DM-V14-SUP-06` — What the demon took from Marcille (`i0123`).** Marcille no longer wants to look after the hair that mattered so much, and has forgotten how to tie it. Chilchuck's braiding answers a loss.
-- **`DM-V14-SUP-07` — Thistle's last worry (`i0014`, `i0135`).** Yaad carries Thistle out because the blame was not Thistle's alone. Thistle's words to "Delgal" are about being late home and in time for supper.
+- **`DM-V14-SUP-06` — What the demon probably took from Marcille (`i0123`).** Laios asks whether the lion ate this wish, and Marcille answers `そう…かも？` ("maybe so?"). Marcille no longer wants to look after the hair that mattered so much, and has forgotten how to tie it. Chilchuck's braiding answers a loss.
+- **`DM-V14-SUP-07` — Thistle's last worry (`i0014`, `i0135`).** Yaad carries Thistle out because the blame was not Thistle's alone. Thistle tells "Delgal" that it was worrying when Delgal came home late, and is glad that Delgal is in time for supper.
 
 ## 5. Effect on claims
 
@@ -74,8 +74,8 @@ Smaller corrections: Chapter 95 shows preparations and early tasting, and the gr
 - `DM-C009` and `DM-T183`: Senshi leaves the area.
 - `DM-C008`, `DM-C017`, `DM-C020` and `DM-T191`: remove the crowning, and add the bluff and Laios's stated reason for ruling.
 - `DM-C016` and `DM-C022`: `i0159` is the turning point of Marcille's arc.
-- `DM-C023` and `DM-C025`: Falin's answer at `i0166` is the strongest direct evidence that eating means choosing to live.
+- `DM-C023` and `DM-C025`: Falin's answer at `i0166` is the strongest direct evidence for the link between wanting to eat and returning to life.
 
 ## 6. Limits
 
-Which hand Kabru takes at `i0069`, and what animal is roasted at `i0164`, were not settled. The speaker of the limbo scene at `i0164`–`i0165` remains unresolved, as the reading says. The bonus comic was not examined, and small panel-number offsets were not listed.
+What animal is roasted at `i0164` was not settled. The speaker of the limbo scene at `i0164`–`i0165` remains unresolved, as the reading says. The bonus comic was not examined, and small panel-number offsets were not listed.

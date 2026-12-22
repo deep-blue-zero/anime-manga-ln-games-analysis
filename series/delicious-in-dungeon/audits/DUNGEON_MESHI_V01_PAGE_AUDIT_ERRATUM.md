@@ -44,7 +44,7 @@ The [first supplementary audit](DUNGEON_MESHI_V01_SUPPLEMENTARY_AUDIT.md) sample
 | `DM-V01-ERR-08` | The bat's crash knocks Marcille into dissociation (synopsis, `DM-V01-O015`) | Laios gives the cause as the scream: `悲鳴を聞いたな` (`i0108 / panel 2`). Section 7.1 of the reading also says it follows the shriek. | The scream is the stated cause; the crash comes just before the reader sees its effect. |
 | `DM-V01-ERR-09` | Laios uses "an empty corridor helmet as a decoy" (`i0171`; `DM-V01-O022`) | The thrown helmet is the lion armor's own head. The armor chases it, puts it on and fails to seat it (`ガポ`, `ゴロリ`). | The scene shows the armor recovering its own lost part, which is stronger behavioral evidence than a decoy. |
 | `DM-V01-ERR-10` | The B2F novice party has four members (synopsis, `DM-V01-O011`, `DM-V01-O013`, §5.2; repeated in `P2`) | `i0069` shows five seated figures and the legs of a sixth. `i0090 / panel 5` shows at least five victims: one hooded by a flower, one bearded, one upended in a pitcher and two bound on the ground. | Say "at least five, apparently six". |
-| `DM-V01-ERR-11` | The Basilisk slashes the fleeing rookie's leg (`i0076`; `DM-V01-O012`) | The torn, bleeding wound is drawn at the raised forearm. | Location of the wound only. |
+| `DM-V01-ERR-11` | The Basilisk slashes the fleeing rookie's leg (`i0076`; `DM-V01-O012`) | The slashes and heavy blood are drawn on the rookie's back and side, which fits Laios's remark that fleeing like that is like asking to be kicked in the back. No leg wound is shown. | Location of the wound only. |
 
 **Smaller corrections (`DM-V01-ERR-12`).**
 
@@ -82,7 +82,7 @@ These are supplements to the argument, not a list of every unmentioned detail.
 - **`DM-V01-SUP-05` — Chapter 4's ending (`i0114`).** Senshi thanks Marcille with the Mandrake heads, as the most nutritious and tasty part. Marcille screams "I've had enough of eating monsters!" (`もう魔物食べるなんてこりッごり!!`). The earned name on `i0113` is therefore followed at once by comic refusal.
 - **`DM-V01-SUP-06` — Chapter 3's ending (`i0090`).** Over the wiped-out novices the narration states a paradox: without eating you cannot grow strong, and without strength you cannot eat (`飯を食わねば強くなれない 強くなければ飯は食えない`). The reading reports the wipeout but not the point drawn from it.
 - **`DM-V01-SUP-07` — Why Chilchuck is short-tempered, and why the offer is made (`i0125`, `i0137`).** Laios explains that carrying every companion's life sharpens Chilchuck's nerves (`仲間全員の命を預かるという気負い`). Senshi later regrets not being able to use the kitchen alone once they part (`この先お前達と別れる時……`). Chilchuck's offer to teach follows that remark; it is not only repayment for cooking lessons.
-- **`DM-V01-SUP-08` — Responsibility and affection at the outset (`i0017`–`i0018`).** Laios accepts blame for the disaster (`元々は俺の落ち度だ`, "it was my failing to begin with") before proposing to go alone; Marcille's refusal is grounded in love for Falin (`ファリンのことは私も大好きだもの`).
+- **`DM-V01-SUP-08` — Responsibility and affection at the outset (`i0017`–`i0018`).** Laios proposes to go down alone and gives as the reason that the failure was Laios's own (`元々は俺の落ち度だ`, "it was my failing to begin with"); Marcille's refusal is grounded in love for Falin (`ファリンのことは私も大好きだもの`).
 
 ## 5. Effect on claims
 

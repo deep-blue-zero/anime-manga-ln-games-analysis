@@ -50,15 +50,15 @@ The [V13 deep reading](../readings/DUNGEON_MESHI_V13_DEEP_READING.md) was compar
 
 ## 4. Scenes that need to be restored
 
-- **`DM-V13-SUP-01` — "You hate people" (`i0076`–`i0081`).** The lion accuses Laios of caring only for a few acquaintances, and then says `君は人間が嫌いだ` / `だからこそ魔物に惹かれる` ("you hate people, and that is why monsters draw you", `i0077`). Laios denies it, falters, and says that the fantasies were from childhood. To "you want to become a monster, don't you?" Laios shouts `そんなわけあるか!` ("as if!", `i0080`). The offer then includes a living Falin, at Marcille's deathbed beside the lion in Laios's shape (`妹と共に`, `i0081`), after the lion has said that a peaceful world would cost Falin's life (`i0079`). Laios is pressed, not simply granted a dream.
+- **`DM-V13-SUP-01` — "You hate people" (`i0076`–`i0081`).** The lion accuses Laios of caring only for a few acquaintances, and then says `君は人間が嫌いだ` / `だからこそ魔物に惹かれる` ("you hate people, and that is why monsters draw you", `i0077`). Laios denies it, falters, and says that the fantasies were from childhood. To "you want to become a monster, don't you?" Laios shouts `そんなわけあるか!` ("as if!", `i0080`). The offer then includes a living Falin, at Marcille's deathbed beside the lion in Laios's shape (`妹と共に`, `i0081`), after the lion has said that in a peaceful world Falin could never be revived (`i0079`). Laios is pressed, not simply granted a dream.
 - **`DM-V13-SUP-02` — Kabru's guilt (`i0123`).** Kabru breaks down over not having killed Laios: `何度もライオスを殺す機会はあったのに……` ("I had so many chances to kill Laios…"), and asks to be killed. Chilchuck overhears.
-- **`DM-V13-SUP-03` — What the demon wants for people (`i0133`).** It will take everyone to its own world: `もう誰一人死なせはしない！` ("I won't let a single person die any more!"), where all things are infinite and desire is satisfied for ever. It believes in this as a gift.
-- **`DM-V13-SUP-04` — Appetite as poison (`i0163`, `i0170`).** Laios tells the lion that appetite was a cruel poison for something with a bottomless stomach, and that it made the lion a prisoner in this world. The lion rages at being understood. Laios's last words to it are that it was meant to be a freer being and should not cling to this. The curse answers someone who has taken what it loved and called this a release.
+- **`DM-V13-SUP-03` — What the demon wants for people (`i0133`).** It will take everyone to its own world: `もう誰一人死なせはしない！` ("I won't let a single person die any more!"), where all things are infinite and desire is satisfied for ever. The demon presents this as a gift.
+- **`DM-V13-SUP-04` — Appetite as poison (`i0163`, `i0170`).** Laios tells the lion that appetite was a cruel poison for something with a bottomless stomach, and that it made the lion a prisoner in this world. The lion angrily denies it: `違う！` / `わかったような口をきくな!!` ("No! Don't talk as if you understood!"). Laios's last words to it are that it was meant to be a freer being and should not cling to this. The curse answers someone who has taken what it loved and called this a release.
 
 ## 5. Effect on claims
 
-- `DM-C021` and `DM-C024`: both sides believe that they are freeing the other. This should be stated.
-- `DM-C013`: the wish to kill Laios is now spoken aloud.
+- `DM-C021` and `DM-C024`: Laios presents the defeat as a release for the lion, and the lion presents endless satisfaction as a gift to people. This should be stated.
+- `DM-C013`: the regret at not having killed Laios is now spoken aloud.
 - `DM-C015`: the bedding scene shows closeness to Marcille, not to Senshi.
 
 ## 6. Limits

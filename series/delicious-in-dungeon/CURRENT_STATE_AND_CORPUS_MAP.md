@@ -67,7 +67,7 @@ The canonical destination is `series/delicious-in-dungeon/`. This project follow
 
 ## Second analytical run: Claude page audit
 
-On 2026-12-21 Claude (Anthropic, Opus 5.6) checked all fourteen readings against every main-narrative page, as a second analytical run independent of `DM-RUN-20261220-V01-V14`. The original readings and checkpoints are frozen and unchanged. Corrections are in one page-audit erratum per volume, linked beside each reading below, and are carried into both ledgers; claim changes are `DM-T199`–`DM-T218` in the [claim ledger](DUNGEON_MESHI_CLAIM_AND_FORECAST_LEDGER.md).
+On 2026-12-21 Claude (Anthropic, Opus 5.6) checked all fourteen readings against every main-narrative page, as a second analytical run independent of `DM-RUN-20261220-V01-V14`. Two specialist passes per volume (ecology and material causality; character and Japanese expression) were checked on the page by a coordinating auditor. Two further independent Claude reviewers then tested all 256 numbered findings against the pages, and the 37 that needed it were amended. All reviewers belong to the same model family, so this is not a cross-family review. The original readings and checkpoints are frozen and unchanged. Corrections are in one page-audit erratum per volume, linked beside each reading below, and are carried into both ledgers; claim changes are `DM-T199`–`DM-T218` in the [claim ledger](DUNGEON_MESHI_CLAIM_AND_FORECAST_LEDGER.md).
 
 **Cite each volume's reading together with its erratum.** Events, names and recipes are mostly reliable. The parts that most often needed correction are values read from nutrition charts, the identity of figures drawn from behind, and the motives that characters state for their own actions.
 

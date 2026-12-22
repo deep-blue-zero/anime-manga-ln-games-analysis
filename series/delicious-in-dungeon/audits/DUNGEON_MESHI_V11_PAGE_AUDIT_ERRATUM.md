@@ -40,7 +40,7 @@ The [V11 deep reading](../readings/DUNGEON_MESHI_V11_DEEP_READING.md) was compar
 | `DM-V11-ERR-05` | Kabru's change to `俺` comes at `i0206` | Kabru already says `俺` to Laios at `i0204`–`i0205`, when speaking of childhood and Utaya. At `i0206` the change is from `あなた` to `あんた`. | Register. |
 | `DM-V11-ERR-06` | `マルシル殿` is part of Mithrun's courtly trap | It is Pattadol's courtesy (`i0132`, `i0135`). Pattadol is as surprised as anyone by the answer. | Speaker. |
 
-**Smaller corrections (`DM-V11-ERR-07`).** Chilchuck is aghast at `i0209`, not tearful. Fleki's raven gashes Marcille's shoulder in passing and does not explode (`i0156`). Kabru's punch lands on Laios's left cheek (`i0208`). How Mithrun came to be inside the spider is explained at once: the lion threw Mithrun there by transfer magic (`i0181`).
+**Smaller corrections (`DM-V11-ERR-07`).** Chilchuck is aghast at `i0209`, not tearful. Fleki's raven gashes Marcille's shoulder in passing and does not explode (`i0156`). Kabru's punch lands on Laios's left cheek (`i0208`). How Mithrun came to be inside the spider is explained soon after: Kabru infers that the lion used transfer magic (`i0181`).
 
 ## 3. Interpretations the pages do not support as written
 
@@ -48,7 +48,7 @@ The [V11 deep reading](../readings/DUNGEON_MESHI_V11_DEEP_READING.md) was compar
 
 **`DM-V11-OVR-02` — The lifespan wish merges the floors.** The pages show a flash and a shimmer (`i0166`), and the merged floors only later (`i0192`–`i0193`). The one explanation printed is Laios's thought that Marcille did it so that everyone could help eat Falin (`i0194`). The reading calls this refuted. It remains open in this volume.
 
-**`DM-V11-OVR-03` — Thistle as already emptied of desire.** That is the result of Chapter 72, not the state in which Laios finds Thistle. In Chapter 71 Thistle listens, asks for more about monsters, admits to having perhaps overlooked something important (`i0060`), and looks forward to sharing the new way of feeding people with Delgal (`i0066`–`i0069`).
+**`DM-V11-OVR-03` — Thistle as already emptied of desire.** That is the result of Chapter 72, not the state in which Laios finds Thistle. In Chapter 71 Thistle listens, agrees with Laios and calls the talk useful (`i0060`), admits to having perhaps overlooked something important (`i0060`), and looks forward to sharing the new way of feeding people with Delgal (`i0066`–`i0069`).
 
 **`DM-V11-OVR-04` — The explosion as part of Laios's plan.** Laios says afterwards that the red dragon's breath was the one thing to avoid at all costs (`i0047`), and tells the explosion and the broken barrel as things that happened (`i0050`). The idea that Laios intended it is Thistle's guess (`まさかこれを狙って……`, `i0032`). The solution uses knowledge of dragons, but also luck.
 
@@ -58,7 +58,7 @@ The [V11 deep reading](../readings/DUNGEON_MESHI_V11_DEEP_READING.md) was compar
 
 - **`DM-V11-SUP-01` — How Kabru comes to confess (`i0196`–`i0211`).** Kabru stalls. Lycion exposes this: Kabru does not want Laios to meet the new lord, for fear that Laios will take Marcille's side. Laios refuses to stay out of it (`嫌だ`). Kabru concludes that Laios may become an enemy of humanity and that `殺すしかない` ("I have to kill Laios"), then asks what Kabru actually wants, and says `あんたと友達になりたかったんです!!` ("I wanted to be your *friend*!!"). Laios laughs it off as one more lie. *That* is what the punch answers. `でも殺したくないんだ` ("but I don't want to kill you", `i0209`) and a plea to stay follow. Laios still refuses, and offers the promise of a meal instead.
 - **`DM-V11-SUP-02` — Why Laios talks to Thistle (`i0053`).** Laios thinks that the party intruded first and threatened Thistle, and that killing to settle it does not feel right.
-- **`DM-V11-SUP-03` — The forgotten face (`i0075`).** As the lion eats, Thistle thinks `もう一度顔が見たい` ("I want to see that face once more"), then `誰の顔が？` ("whose face?") over an empty table. Delgal is already gone from memory.
+- **`DM-V11-SUP-03` — The forgotten face (`i0075`).** As the lion eats, Thistle thinks `もう一度顔が見たい` ("I want to see that face once more"), then `誰の顔が？` ("whose face?") over an empty table. The face is probably Delgal's, already gone from memory.
 - **`DM-V11-SUP-04` — The lion loves eating (`i0073`).** It finds food empty and quickly lost, therefore irreplaceable, and says that it has been wholly charmed by it. This is a motive, and it echoes the series' own argument about meals.
 - **`DM-V11-SUP-05` — The end of Chapter 72 (`i0091`–`i0092`).** Laios thanks Marcille. Marcille praises how far Laios has come. Both agree that things will go well, and drink together. It is the last calm moment before their separation.
 
