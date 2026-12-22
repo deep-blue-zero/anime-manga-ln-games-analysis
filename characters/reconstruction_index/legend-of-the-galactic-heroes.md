@@ -161,6 +161,95 @@ Recorded assessments of subjects in the `legend-of-the-galactic-heroes` namespac
 - Superseded by: `legend-of-the-galactic-heroes-reinhard-von-lohengramm-original-novels-monograph-doc04-doc10-macrp-20261214-01`
 - Stale reason: reconstruction\_status.py currentness at main 0f5736cedf5751e1e2d4d02f5c7aa2ee474a4447 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#935 \(character discovery, merged at 0f5736cedf5751e1e2d4d02f5c7aa2ee474a4447; curation commit 088ce5abfeab3626cfe6dcb6a5352608cb2407bc\) added the reviewed evidence item macrp-01-full-character-reference \(the subject's LOGH-MACRP-01 full character reference\) to the discovery row of legend-of-the-galactic-heroes:reinhard-von-lohengramm@original-novels and revised its coverage. The assessment's claims and evidence set no longer cover the subject's curated evidence. A reassessment at a newer basis is required before any assessment of this subject applies.
 
+### Subject `legend-of-the-galactic-heroes:walter-von-schonkopf@original-novels`
+
+- Registry file: [`characters/reconstruction_capabilities/legend-of-the-galactic-heroes/walter-von-schonkopf@original-novels.jsonl`](../reconstruction_capabilities/legend-of-the-galactic-heroes/walter-von-schonkopf@original-novels.jsonl)
+
+<a id="legend-of-the-galactic-heroes-walter-von-schonkopf-original-novels-macrp-full-reference-20261222-01"></a>
+
+#### Assessment `legend-of-the-galactic-heroes-walter-von-schonkopf-original-novels-macrp-full-reference-20261222-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `legend-of-the-galactic-heroes:walter-von-schonkopf`
+- Scope: continuity `legend-of-the-galactic-heroes-original-novels`
+- Source boundary: Only the single REVIEWED item curated on Walter von Schönkopf's discovery row at basis\_commit, read in full: the LOGH-MACRP-01 full character reference \(series/legend-of-the-galactic-heroes/06 Character Reconstruction/models/LOGH\_MODEL\_SCHONKOPF.md; status canonical, veto false, do\_not\_use\_as\_literary\_evidence true, reference\_version 1.0 from draft 0.5, historical draft decision accepted at U9 and carried at U14, reference\_retested false\). It gives states SK0-SK2 with selectors, dispositions, values, decision rules SKH-1 to SKH-8, an addressee- and state-conditioned Japanese voice model, directed relationships, domains, abstentions, known limits and baseline reconciliation rows, built from specialist finding records F-S07 \(primary\), F-S09, F-S12, F-S13 and F-S02 on the Japanese novels M01-M10 and G01-G05. G05-INTERVIEW, every adaptation and the unverified A/B-room hearsay are excluded. Not curated and not used: Doc 06 §V \(his dedicated ensemble portrait\), the directed relationship table, the register matrices, the claim revision ledger, the volume-by-volume evidence ledger and the qualification record. The evaluator inspected no primary source; the reference's draft decision and confidence labels are inputs, not conclusions.
+- Temporal boundary: G03 \(Rosen Ritter officer, Valérie\) and G02 \(Julian's diary\) to M10-C08 §Ⅳ \(death\), in states SK0 Rosen Ritter officer \(G03, before M01\), SK1 testing and serving Yang \(M01-C05 §Ⅱ to M08-C06\) and SK2 after Yang \(M08-C06 to M10-C08 §Ⅳ\). He first calls his daughter 「カリン」 at M10-C07 §Ⅴ. The reference cites G02 scenes without assigning them a state. His exile at six with his grandparents \(M04-C04 §Ⅴ\) belongs to every state.
+- Basis commit: `dfb13af6ef40716a24e8442c7d7c7853713e97f4`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `04cef85aa1cc3b427fb37d3bd493357e9b70f59e6b4b21b688b4b59140f2ede2`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: A stated state SK0-SK2 and an attested addressee: Yang, a peer in Yang's fleet \(Poplin, Attenborough, Cazellnu\), Julian \(坊や early, ユリアン later\), Karin at a stated stage, or a G03 superior.
+  - `DIALOGUE` condition: Japanese forms as the voice model gives them; 私 and honorific form to Yang, never おれ or plain style.
+  - `DIALOGUE` condition: Deflecting wit when personally exposed, seriousness only in the located kinds of moment; no unframed earnest declaration of attachment.
+  - `CROSS_SCENARIO` condition: One stated state SK0-SK2.
+  - `CROSS_SCENARIO` condition: Yang as chosen superior, Julian as pupil, peers in Yang's fleet, Karin, or a superior he judges weak; whether he would choose a new superior, and long service under one he does not respect, are open.
+  - `CROSS_SCENARIO` condition: Leave open whether curiosity or attachment drives a protective act; predict the act.
+  - `CROSS_SCENARIO` bounds: chronology A stated state between G03 and M10-C08 §Ⅳ, with Yang alive \(SK1\) or dead \(SK2\) and what he knows at that point.; interlocutor Yang as chosen superior, Julian as pupil, a peer in Yang's fleet, Karin as his daughter, or a superior he judges weak, in the relation the reference records.; settings Yang's fleet, Iserlohn command or a staff meeting; combat or covert protection; a private exchange with Karin or Julian; Whether the chosen superior's life is threatened, and whether the superior has declined a bold course, is stated; No full family history, homesickness or intensity of feeling for Karin is generated
+  - `MUNDANE_SOCIAL` condition: Banter with peers or Julian at idle, ceremonial or cover moments, with pocket whisky as a prop.
+  - `MUNDANE_SOCIAL` condition: Whether he likes the drink, homesickness and domestic routine are not supplied.
+  - `ETHICAL_DELIBERATION` condition: Conflicts among the chosen superior's life, that superior's wishes, the law or civilian control, and his own political project.
+  - `ETHICAL_DELIBERATION` condition: Predict argument followed by compliance, or covert protection, as SKH-1 and SKH-2 give; after Yang, a lean toward excluding the uncommitted and acceptance of Julian's override.
+  - `ETHICAL_DELIBERATION` condition: Do not settle whether curiosity or attachment is his motive.
+  - `PROFESSIONAL_CONTEXT` condition: Rosen Ritter command, the defence of Iserlohn, staff counsel to Yang, covert protection, teaching Julian shooting and close combat, or designing the succession with Cazellnu, in a stated state.
+  - `PROFESSIONAL_CONTEXT` condition: Argue then comply toward the chosen superior; upward insolence toward a superior he judges weak.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` B; `LONGITUDINAL_STATE` B; `VOICE_REGISTER` B; `MUNDANE_BEHAVIOR` D; `RELATIONSHIP_CONDITIONING` B; `INTERIORITY` C; `CONFLICT_BEHAVIOR` B; `ETHICAL_DELIBERATION` B; `HUMOR_PLAY` B; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `curated-subset-only` (evidence gap): Grades rest on one derived reference. evidence-gaps at basis\_commit lists five eligible\_unenrolled files: the directed relationship table \(42 mentions\), the claim revision ledger, the register matrices, the volume-by-volume evidence ledger and the qualification record. Doc 06 §V, a five-part Schönkopf portrait in the Republican ensemble synthesis, is below the report's mention threshold and is also uncited. Its enrolment could change the source-completeness, interiority and ethical-deliberation grades.
+  - `motive-and-feeling-abstained` (evidence-backed limitation): The reference abstains on whether curiosity or attachment drove the M06 rescue, on the intensity of his feeling for Karin and on homesickness, and limits interior evidence of attachment to M08-C06 and M10-C08.
+  - `reference-accepted-on-sampled-questions-only` (evidence-backed limitation): The reference derives from draft 0.5, accepted at U9 for the sampled questions and their stated limits, a decision carried at U14. The 1.0 edition has no new test and supplies no independent literary evidence.
+  - `service-under-unrespected-superior` (evidence gap): Long service under a superior he does not respect is a gap: G03 shows only short-range insolence alongside competent service.
+  - `single-crisis-rules` (evidence-backed limitation): SKH-4 to SKH-8 each rest on one scene or one crisis, and his failure to foresee Rockwell's opportunism is a single instance.
+- Evidence at basis commit:
+  - [`legend-of-the-galactic-heroes:walter-von-schonkopf@original-novels#macrp-01-full-character-reference`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/dfb13af6ef40716a24e8442c7d7c7853713e97f4/series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_SCHONKOPF.md)
+
+### Subject `legend-of-the-galactic-heroes:wolfgang-mittermeyer@original-novels`
+
+- Registry file: [`characters/reconstruction_capabilities/legend-of-the-galactic-heroes/wolfgang-mittermeyer@original-novels.jsonl`](../reconstruction_capabilities/legend-of-the-galactic-heroes/wolfgang-mittermeyer@original-novels.jsonl)
+
+<a id="legend-of-the-galactic-heroes-wolfgang-mittermeyer-original-novels-macrp-full-reference-20261222-01"></a>
+
+#### Assessment `legend-of-the-galactic-heroes-wolfgang-mittermeyer-original-novels-macrp-full-reference-20261222-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `legend-of-the-galactic-heroes:wolfgang-mittermeyer`
+- Scope: continuity `legend-of-the-galactic-heroes-original-novels`
+- Source boundary: Only the single REVIEWED item curated on Wolfgang Mittermeyer's discovery row at basis\_commit, read in full: the LOGH-MACRP-01 full character reference \(series/legend-of-the-galactic-heroes/06 Character Reconstruction/models/LOGH\_MODEL\_MITTERMEYER.md; status canonical, veto false, do\_not\_use\_as\_literary\_evidence true, reference\_version 1.0 from draft 0.6, historical draft decision withheld at U14, reference\_retested false\). It gives states MM1-MM4 with selectors, dispositions, values, decision rules MH-1 to MH-7, an addressee-conditioned Japanese voice model, directed relationships, domains, abstentions, known limits and baseline reconciliation rows, built from specialist finding records F-S04, F-S06, F-S11 and F-S13 \(primary\) and F-S05 on the Japanese novels M01-M10 and G01-G05. G05-INTERVIEW and every adaptation are excluded. Not curated and not used: Doc 05 §VIII \(his dedicated ensemble portrait\), Doc 04, the directed relationship table, the register matrices, the claim revision ledger, the volume-by-volume evidence ledger and the qualification record. The evaluator inspected no primary source; the reference's draft decision and confidence labels are inputs, not conclusions.
+- Temporal boundary: G01-C04 \(arrest after the execution of a noble's kinsman\) to M10-C10, in states MM1 gaiden officer \(G01-C04 to the end of G01\), MM2 senior admiral \(M01 to M09-C07, Reuenthal's revolt\), MM3 commander against the friend \(M09-C07 to M09-C08 §Ⅴ\) and MM4 after Reuenthal \(M09-C09 to M10-C10\). Felix's adoption \(M09-C09 §Ⅳ\) and the political-aptitude question \(M10-C01 §Ⅰ\) fall in MM4. Address to Reinhard changes with his office \(閣下, then 陛下\).
+- Basis commit: `dfb13af6ef40716a24e8442c7d7c7853713e97f4`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `22c3100e2c3150dfa1dff6bb2449842e95596a07993ff6890778a0b657853c45`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` CONDITIONAL; `PROFESSIONAL_CONTEXT` CONDITIONAL
+  - `DIALOGUE` condition: A stated state MM1-MM4 and an attested addressee: Reuenthal \(sober or drinking\), Reinhard \(閣下 or 陛下 by office\), a peer admiral, an offender or subordinate in a disciplinary capacity, or Evangeline only in exchanges of the sampled kinds.
+  - `DIALOGUE` condition: Japanese forms as the voice model gives them; no bare given name between him and Reuenthal; お前 to Reuenthal only when drinking.
+  - `DIALOGUE` condition: Jokes are tentative and often fall flat; no smooth lie and no confident political programme.
+  - `CROSS_SCENARIO` condition: One stated state MM1-MM4.
+  - `CROSS_SCENARIO` condition: Reuenthal, Reinhard, a peer admiral \(Müller, Kessler, Bayerlein\), subordinates under his command, or Evangeline in domestic scenes; a comparable new partner is a separate, lower-confidence condition.
+  - `CROSS_SCENARIO` condition: Apply MH-1 with its counterconditions, and keep disorder on his own side as a second source of anger; do not treat outrage as his only anger.
+  - `CROSS_SCENARIO` condition: Leave political office and his conduct as a father beyond infancy open.
+  - `CROSS_SCENARIO` bounds: chronology A stated state between G01-C04 and M10-C10, with what he knows at that point; Reuenthal alive and loyal before M09-C07.; interlocutor Reuenthal as friend, Reinhard as sovereign, a peer admiral, a subordinate under his command or Evangeline as wife, in the relation the reference records.; settings Imperial fleet command, an admirals' council, occupied territory or his household; Whether abuse of the defenceless, a threat to the friend or a peer's outburst is present is stated; No political career and no inner life of the marriage are generated
+  - `MUNDANE_SOCIAL` condition: The club with Reuenthal \(poker, black beer, banter\) or home with Evangeline \(her cooking, asking her judgment\).
+  - `MUNDANE_SOCIAL` condition: Plain living; tastes beyond those the reference lists are not supplied.
+  - `MUNDANE_SOCIAL` condition: Evangeline's interiority toward him is not generated.
+  - `ETHICAL_DELIBERATION` condition: Cases where the privileged or protected abuse the defenceless \(override\) or where coalition necessity or coercion of a government is at issue \(compliance with visible disgust\).
+  - `ETHICAL_DELIBERATION` condition: A forced choice between the Emperor or the state and the friend.
+  - `ETHICAL_DELIBERATION` condition: Predict his errors as well as his conduct: a burned line of retreat, action before allies are secured.
+  - `ROMANCE_RELATIONSHIP` condition: The established marriage with Evangeline, in the sampled kinds: devotion, praise of her cooking, asking her judgment, her restraint and teasing.
+  - `ROMANCE_RELATIONSHIP` condition: Assumed consent on a household decision is one episode \(MH-5\), weak as a policy.
+  - `ROMANCE_RELATIONSHIP` condition: Not courtship \(the yellow-rose proposal is a single historical act\) and not marital conflict.
+  - `PROFESSIONAL_CONTEXT` condition: Fleet command, admirals' councils, occupation command with standing discipline, or service to Reinhard in a stated state.
+  - `PROFESSIONAL_CONTEXT` condition: Correction uptake by source as MH-3 gives it.
+  - `PROFESSIONAL_CONTEXT` condition: Not political office, and not covert intelligence work, which he cannot perceive.
+- Dimension grades: `PSYCHOLOGICAL_MODEL` B; `LONGITUDINAL_STATE` B; `VOICE_REGISTER` B; `MUNDANE_BEHAVIOR` C; `RELATIONSHIP_CONDITIONING` B; `INTERIORITY` C; `CONFLICT_BEHAVIOR` B; `ETHICAL_DELIBERATION` C; `HUMOR_PLAY` C; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
+- Known limits:
+  - `abstained-domains` (evidence-backed limitation): The reference abstains on a political career, the inner life of his marriage beyond the scenes inspected and Evangeline's interiority toward him, and leaves open his conduct as a father beyond infancy, under long peace and in political office.
+  - `curated-subset-only` (evidence gap): Grades rest on one derived reference. evidence-gaps at basis\_commit lists seven eligible\_unenrolled files: the directed relationship table \(51 mentions\), Doc 04 \(42\), Doc 05 \(27\), the claim revision ledger, the volume-by-volume evidence ledger, the register matrices and the qualification record. None is dedicated to him, but Doc 05 §VIII is a six-part Mittermeyer portrait. Its enrolment could change the source-completeness, interiority and ethical-deliberation grades.
+  - `reference-withheld-and-untested` (evidence-backed limitation): The reference derives from draft 0.6, withheld at U14: on paired question D1-P17 one judge rejected an exclusive reading of his anger, which the reference now corrects, and the sample did not test the homecoming with Felix. The 1.0 edition has no new test and supplies no independent literary evidence.
+  - `single-episode-rules` (evidence-backed limitation): MH-2 rests on one long episode \(M07-C09 to M09\), MH-5 on one episode and is weak as a policy, MH-6 on one occupation and MH-7 on two disputes and the vigil.
+- Evidence at basis commit:
+  - [`legend-of-the-galactic-heroes:wolfgang-mittermeyer@original-novels#macrp-01-full-character-reference`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/dfb13af6ef40716a24e8442c7d7c7853713e97f4/series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_MITTERMEYER.md)
+
 ### Subject `legend-of-the-galactic-heroes:yang-wen-li@original-novels`
 
 - Registry file: [`characters/reconstruction_capabilities/legend-of-the-galactic-heroes/yang-wen-li@original-novels.jsonl`](../reconstruction_capabilities/legend-of-the-galactic-heroes/yang-wen-li@original-novels.jsonl)
