@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-I-FULL
 artifact_type: full_series_synthesis
 generation: V2.5
-version: '1.0'
+version: '1.1'
 date: '2026-12-22'
 status: draft_noncurrent
 source_boundary: Japanese television S1E01-S3E12 only
@@ -86,35 +86,35 @@ do_not_use_as_literary_evidence: false
 </details>
 
 <details>
-<summary>Twenty-three portraits</summary>
+<summary>Twenty-three portraits and their separate reconstruction models</summary>
 
-The portraits follow the lives and work of particular people.
+The portraits follow the lives and work of particular people. Each model asks how that person might respond to a change in circumstances. The associated test asks what a reader can infer with that model alone. No invented situation adds evidence to the story.
 
-| Literary portrait | Portrait checks |
-| --- | --- |
-| [Shibuya Kanon and the person who wants to hear her](monographs/LLS_KANON_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-kanon) |
-| [Tang Keke and the right to ask for another song](monographs/LLS_KEKE_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-keke) |
-| [Arashi Chisato keeps count](monographs/LLS_CHISATO_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-chisato) |
-| [Heanna Sumire and the girl who gets the part](monographs/LLS_SUMIRE_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-sumire) |
-| [Hazuki Ren and the noise in the house](monographs/LLS_REN_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-ren) |
-| [Sakurakoji Kinako and the work of asking for more](monographs/LLS_KINAKO_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-kinako) |
-| [Yoneme Mei has an excellent view of the stage](monographs/LLS_MEI_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-mei) |
-| [Wakana Shiki was here all along](monographs/LLS_SHIKI_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-shiki) |
-| [Onitsuka Natsumi and the trouble with a good picture](monographs/LLS_NATSUMI_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-natsumi) |
-| [Wien Margarete and the authority to teach](monographs/LLS_WIEN_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-wien) |
-| [What Onitsuka Tomari wants to keep](monographs/LLS_TOMARI_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-tomari) |
-| [Nanakusa Nanami (七草ナナミ) and the uses of a deadline](monographs/LLS_NANAMI_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-nanami) |
-| [Yae (ヤエ) has a word for Liella!](monographs/LLS_YAE_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-yae) |
-| [Kokono (ココノ) and the things a school can be proud of](monographs/LLS_KOKONO_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-kokono) |
-| [Yuuna (聖澤悠奈) saves the best for later](monographs/LLS_SUNNY-YUUNA_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-sunny-yuuna) |
-| [Mao (柊摩央) and the cost of a second victory](monographs/LLS_SUNNY-MAO_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-sunny-mao) |
-| [Yuigaoka’s headmistress and the uses of a mother’s name](monographs/LLS_HEADMISTRESS_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-headmistress) |
-| [Hazuki Hana and the school she could imagine after a defeat](monographs/LLS_HANA_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-hana) |
-| [The offers made by Hazuki Ren’s father](monographs/LLS_REN-FATHER_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-ren-father) |
-| [Saya and the sound from the next room](monographs/LLS_SAYA_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-saya) |
-| [Shibuya Aria (澁谷ありあ) has an opinion of her own](monographs/LLS_ARIA_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-aria) |
-| [Kanon and Aria’s mother (かのんの母) and the question she asks first](monographs/LLS_KANON-MOTHER_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-kanon-mother) |
-| [Tang Mengmeng finds her sister an audience](monographs/LLS_MENGMENG_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-mengmeng) |
+| Literary portrait | Portrait checks | Individual reconstruction | Checks and tests |
+| --- | --- | --- | --- |
+| [Shibuya Kanon and the person who wants to hear her](monographs/LLS_KANON_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-kanon) | [Shibuya Kanon · When to step forward](models/LLS_KANON_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-kanon) |
+| [Tang Keke and the right to ask for another song](monographs/LLS_KEKE_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-keke) | [Tang Keke · Who gets to count the cost](models/LLS_KEKE_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-keke) |
+| [Arashi Chisato keeps count](monographs/LLS_CHISATO_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-chisato) | [Arashi Chisato · How much help to leave in reach](models/LLS_CHISATO_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-chisato) |
+| [Heanna Sumire and the girl who gets the part](monographs/LLS_SUMIRE_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-sumire) | [Heanna Sumire and the terms of taking a part](models/LLS_SUMIRE_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-sumire) |
+| [Hazuki Ren and the noise in the house](monographs/LLS_REN_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-ren) | [Hazuki Ren and who can speak for the school](models/LLS_REN_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-ren) |
+| [Sakurakoji Kinako and the work of asking for more](monographs/LLS_KINAKO_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-kinako) | [Sakurakoji Kinako and the price of a place in the group](models/LLS_KINAKO_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-kinako) |
+| [Yoneme Mei has an excellent view of the stage](monographs/LLS_MEI_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-mei) | [Yoneme Mei · Who gets to see her care?](models/LLS_MEI_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-mei) |
+| [Wakana Shiki was here all along](monographs/LLS_SHIKI_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-shiki) | [Wakana Shiki · Getting somebody there](models/LLS_SHIKI_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-shiki) |
+| [Onitsuka Natsumi and the trouble with a good picture](monographs/LLS_NATSUMI_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-natsumi) | [Onitsuka Natsumi · Who still gets to try?](models/LLS_NATSUMI_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-natsumi) |
+| [Wien Margarete and the authority to teach](monographs/LLS_WIEN_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-wien) | [Wien Margarete · Whose judgment counts?](models/LLS_WIEN_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-wien) |
+| [What Onitsuka Tomari wants to keep](monographs/LLS_TOMARI_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-tomari) | [Onitsuka Tomari · What does it take to know?](models/LLS_TOMARI_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-tomari) |
+| [Nanakusa Nanami (七草ナナミ) and the uses of a deadline](monographs/LLS_NANAMI_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-nanami) | [Nanakusa Nanami (七草ナナミ) and the decision a friend can still make](models/LLS_NANAMI_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-nanami) |
+| [Yae (ヤエ) has a word for Liella!](monographs/LLS_YAE_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-yae) | [Yae (ヤエ) and the standard behind a compliment](models/LLS_YAE_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-yae) |
+| [Kokono (ココノ) and the things a school can be proud of](monographs/LLS_KOKONO_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-kokono) | [Kokono (ココノ) and who gets to say the effort was worthwhile](models/LLS_KOKONO_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-kokono) |
+| [Yuuna (聖澤悠奈) saves the best for later](monographs/LLS_SUNNY-YUUNA_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-sunny-yuuna) | [Yuuna (聖澤悠奈) of Sunny Passion and the chances still open](models/LLS_SUNNY-YUUNA_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-sunny-yuuna) |
+| [Mao (柊摩央) and the cost of a second victory](monographs/LLS_SUNNY-MAO_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-sunny-mao) | [Mao (柊摩央) of Sunny Passion and the cost of cheering](models/LLS_SUNNY-MAO_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-sunny-mao) |
+| [Yuigaoka’s headmistress and the uses of a mother’s name](monographs/LLS_HEADMISTRESS_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-headmistress) | [When Yuigaoka’s headmistress asks for an answer](models/LLS_HEADMISTRESS_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-headmistress) |
+| [Hazuki Hana and the school she could imagine after a defeat](monographs/LLS_HANA_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-hana) | [Hazuki Hana’s promises and the choices she leaves open](models/LLS_HANA_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-hana) |
+| [The offers made by Hazuki Ren’s father](monographs/LLS_REN-FATHER_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-ren-father) | [What Hazuki Ren’s father offers at a distance](models/LLS_REN-FATHER_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-ren-father) |
+| [Saya and the sound from the next room](monographs/LLS_SAYA_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-saya) | [When Saya speaks up for Hazuki Ren](models/LLS_SAYA_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-saya) |
+| [Shibuya Aria (澁谷ありあ) has an opinion of her own](monographs/LLS_ARIA_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-aria) | [Shibuya Aria and the point at which to stop insisting](models/LLS_ARIA_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-aria) |
+| [Kanon and Aria’s mother (かのんの母) and the question she asks first](monographs/LLS_KANON-MOTHER_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-kanon-mother) | [Kanon and Aria’s mother · Who should decide?](models/LLS_KANON-MOTHER_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-kanon-mother) |
+| [Tang Mengmeng finds her sister an audience](monographs/LLS_MENGMENG_CHARACTER_MONOGRAPH.md) | [Self-containment and fidelity](LLS_ACCEPTANCE.md#m-mengmeng) | [Tang Mengmeng and the chance to hear Keke](models/LLS_MENGMENG_RECONSTRUCTION.md) | [Use test](LLS_ACCEPTANCE.md#rc-mengmeng) |
 
 </details>
 
