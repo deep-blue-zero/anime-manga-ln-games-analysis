@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN prose and apparatus observations"
-source_boundary: "W01 through T13"
+source_boundary: "W01 through T14"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -231,3 +231,17 @@ do_not_use_as_current_authority: true
 | T13f / FP27 / RB64 | P712:46–48 いつか, P717:49–51 フラグ, P721:17–20 見知らぬ, P724:2–4 選択権, P724:25–26 前に. P731:8–10 好きだ and P731:21–27 きみが死ぬまで, P731:28–33 そばにいよう. P735:15–24 ガンメタリックレッド, P740:2–4 赤い空, P741:11–12 最 / 期 → さい / ご. |
 
 **SF38–41** P589–624 attack and imposed selection; P671–682 willingness to die and later participation; P697–715 implied fatal injury, composure limits; P717–741 possible sacrifice, confession and dying words. No diagnosis, certainty of deliberate loss or endorsement inferred.
+
+## [T14](readings/AYNIK_LN_T14_DEEP_READING.md) · LN MAIN · S20 · PL25
+
+**N106–117** twelve coverage rows. N106 P742–751 Kiriya retrospective; N107 P752–761 hypothetical movement; N108 P762–773 recognition; N109 P774–784 casualty hearsay; N110 P785–799 rising confidence; N111 P800–810 erased history; N112 P811–819 guesses; N113 P820–836 secondhand reports; N114 P837–847 time friction; N115 P848–855 material reading; N116 P856–864 apostrophe and resolve; N117 P865–871 intention and past completion.
+
+| Record | Form |
+|---|---|
+| T14a / TERM60 | P743 ６. P746:14–20 ギタイ・サーバ, P748:2–4 三日間, P749:21–22 少将 and ＰＴ. P750:7–17 ヴァルキリー卓礫撃破章, 卓 / 礫 → たく / れき as S18 P285. P751:114–118 らしかった. P752:69–71 ラスト. |
+| T14b / RB65 | P754:2–6 クンショー, P757:93–96 百六十回, P767:36 檻 → おり, P769 repeats S16 P368. P782:20–21 三千. P784:6–7 所 / 為 → せ / い. P786:19 も, P787–788 echoed. P797:62–64 三 / 味 / 線 → しや / み / せん. |
+| T14c / FP28 / RB66 | P801:31–32 この separately sesame as P16. P807:43–44 異動. P811 ＵＳ, ＪＰ. P814:2–12 `Killer Cage` then ASCII space, S19 P2 `killer Cage`. P815:46–47r 牝犬 → ビツチ. |
+| T14d / TERM61 | P823:33–35 三日間 vs P846:2–3 昨日. P831:2–4 目立ち. P849:6–14 ＢＩＯＨＡＺＡＲＤ fullwidth. P855:11 澱 → よど. |
+| T14e / RB67 / FP29 | P858:52–55 ニセモノ. P864:15–16 女 / 性 → ひ / と as P102, 159. P870:11 青, ブルー. P871:50–52 青緑色, three co-referential object phrases marked by を (five occurrences including two embedded) then ぼくは and completion. |
+
+**SF42–44** P746–751 personal blame after death, P754–798 imagined injury and casualty accounts, P858–871 delayed tears and declared exposure to danger. Keep narrated estimates, intention and conduct separate. No diagnostic inference.

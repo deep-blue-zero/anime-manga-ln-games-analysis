@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN person records only"
-source_boundary: "W01 through T13"
+source_boundary: "W01 through T14"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -331,3 +331,22 @@ Current morning in Kiriya's narration. Earlier events linked through MEM04–06 
 **E227–233** P575–616 2 → 1 checks, 1 → 2 recites, 2 → 1 reports support gap, 1 → 2 signals success, 2 → 1 attack, 1 → 2 demands explanation, 2 → 1 discloses mutual obstruction. **E234–241** P622–649 1 → 2 objects, 2 → 1 imposes fight, 29 → 2 offers help, 2 → 29 refuses, 29 → 2 asks further wishes, 2 → 29 demands exclusion, 29 → 2 accepts, 1 → troops diverts fight. **E242–248** P655–711 2 → 1 anticipates, 1 → 2 reads a question and engages, 2 → 1 strikes, 1 → 2 wins by his account of anticipation, 1 → 2 calls, 2 → 1 opens contact, 2 → 1 acknowledges strength. **E249–260** P712–740 2 → 1 announces him as decided survivor, 1 → 2 apologizes, 2 → 1 declines apology, 1 → 2 offers repetition, 2 → 1 objects, 1 → 2 accepts unfamiliarity, 2 → 1 insists on ending, 1 → 2 protests, 2 → 1 invokes confidence, 1 → 2 declares and offers company, 2 → 1 accepts, 2 → 1 disputes color after his praise.
 
 **A49/X56** P575–578 question, ぼく and リタ, P612–623 full names in explanation and decision. **A50/X57** P630–639 formal call signs, 2 手出し無用, 1 repeated おい after disconnect. **A51/X58** P678 たぶん then ぜったい in thought. P709–726 2 おまえ and full name, 1 ぼくときみ and both names, 2 自分. **A52/X59** P728–741 short imperative, repeated だから, きみ vs S14 P139 おまえ, accepted company, 感傷的なやつ. Last disagreement attributed by alternation and voice.
+
+## [T14](readings/AYNIK_LN_T14_DEEP_READING.md) · LN MAIN · S20 · IT16 and aftermath
+
+**PE14 · A · 2026-12-21 · PL25.** P0001 キリヤ・ケイジ P789, 861, P0002 リタ・ヴラタスキ P746, 863 death. P0003 ヨナバル P765, P0005 バルトロメ・フェレウ軍曹 P798, P0013 シャスタ・レイル P801 survive. Retain QUALIFIED_PENDING for those five. P0030 ヒゲの少将 P749 linked S14 P269 by 1, distinct from P0006. P0031 unnamed woman with left hand supported P766, possible P0009, never silently merge. Both DEFERRED_EVIDENCE single encounter, revisit with independent access. P0007 probable P782 dining casualty, keep attribution open. P0020 named P781. No verified outcome for P0021. Writer of inscription unknown.
+
+| State / knowledge | Grounds |
+|---|---|
+| S155/K154 · 1; S156/K155 · 30 | P746–753 limited recall, personal responsibility, remembered general praises, his feelings inferred. |
+| S157/K156 · 1; S158/K157 · 3; S159/K158 · 31 | P754–773 attack and restraint before recognition. 3 resents bearing. 31 restrains him, fear read by 1. 1 glad both alive. |
+| S160/K159 · 5; S161/K160 · 1 | P774–794 casualty reports, inferred kicks and potentially concurrent explanations for anger. 1 affirms friendship internally. |
+| S162/K161 · 5; S163/K162 · 1 | P795–810 questions training, suggests role. 1 privately distinguishes this 13, seeks suit. |
+| S164/K163 · 1; S165/K164 · 13 | P811–827 inscription, gratitude laced with blame in thought; she apologizes and reports successful exclusion. |
+| S166/K165 · 13; S167/K166 · 1 | P828–847 report of Rita's wish; joke, discomfort, reciprocal question, yesterday accepted as recent. |
+| S168/K167 · 1 | P848–857 reads ruse, recognizes traces, imagines solitude. |
+| S169/K168 · 1 | P858–871 addresses absent Rita, accepts task, defers tears, plans paint, drinks. 2's past wants attributed, no new reciprocal state. |
+
+**E261–268** P749–791 30 → 1 praise, 1 → 30 withholds insult, 3 → 1 accuses and strikes, 1 → unknown attacker restrains self, 31 → 3 twice intervenes, 3 → 1 leaves without waiting, 5 → 1 asks forgiveness for 3 and reports losses, 1 → 3 silent friendship. **E269–275** P786–810 5 → 1 reports kick, 1 → 5 apologizes, 5 → 1 dismisses and asks about skill, 1 → 5 credits, 5 → 1 discounts and relays search, 1 → 5 asks about gear, 5 → 1 endorses replacement. **E276–283** P816–847 13 → 1 apology, 1 → 13 reassurance and query, 13 → 1 implements 2's exclusion request by handing over key, 1 → 13 thanks and asks color, 13 → 1 answers and jokes, 1 → 13 apologizes for expression, 13 → 1 asks duration, 1 → 13 answers. **E284–286** P856–871 1 → absent 2 attributes, promises victory, reserves red. Suggested rescue of 5 and possible injury to 31 in C90, no fabricated direct scenes.
+
+**A53/X60** P749 reported 貴君, P754 mock 英雄サマ, P762 コラ, P763, 769 injunction. **A54/X61** P786–799 おめえ, も repeated, 軍曹 and polite attribution, P803 ホンモノ. **A55/X62** P819–847 きみ, ぼく, あなた, わたし, mutual apologies. **A56/X63** P856–870 きみ, ぼく, full names, P871 あの人 shifts back to third person. No response.

@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN event and world records"
-source_boundary: "W01 through T13"
+source_boundary: "W01 through T14"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_LOOP_BATTLE_AND_WORLD_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -326,3 +326,18 @@ Kiriya spends the remaining gun rounds; Rita displaces him, kills the approachin
 **MEM71–78** P570 earlier execution belief only, P573 yesterday corroborated P195, P618–619 compressed effort, P646 gate supported S16 P132–157, P651 eating behind her and fight supported S16 P296–311, 394–402 with reciprocity caution; P673 decision supported S14 P722–727; P684 P305–306 contest clarified; P707 vague echo S14 P26, 113 with no named referent. **MEM79–80** P712 prior awareness by speaker, P717 yesterday inferred by Kiriya. PARAPHRASE, REVEALED_NOT_NEW except new inference.
 
 **W69–73** P565–567 adaptive enemy vs limited tactics, precision claim with S18 P315 withdrawal caveat; P583–584 species account C78; P621–623 human need by Rita; P629–640 command deference and ordinary radio; P652–692 bodily and equipment limits distinguished. No independent scientific or operational conclusions.
+
+## [T14](readings/AYNIK_LN_T14_DEEP_READING.md) · LN MAIN · S20 · PL25
+
+**CT46 BT18 → BT17 IT16** P746–751 Rita dies confirmed; server kill HIGH Kiriya from P576, 746, 751, cleanup collective extent unresolved; victory SUMMARY only. His near-half tally reported, specific to attackers here; no exact total. P782 platoon ten dead, base at least 3,000 provisional per Ferrell. P781 ニジョー, reported unnamed woman; no individual additions to estimated total. P786–798 reconstructed interventions location and time UNKNOWN within battle. **CT47** P746–753 three days in confinement, court, rebuilding, half buildings burned, book lost. **CT48** P754–810 post-release encounters. **CT49** P811–847 maintenance, key handoff; P823 three days of exclusion overlaps confinement presumably, never sum. **CT50** P848–871 entry and drink. No RST. **ITB10** P757 160 repetitions STATED_COUNT yielding reflexes after P696's 159 prior engagements; no new ordinal.
+
+**LR37** P746–753, 823, 871 escape confirmed for this event; P846 contrary temporal datum Q37. **LR38** P749, 757, 795–801, 861 retains experience and practice across exit with patchy recall P751, 789. No continuing ability to repeat tested. **LP10** S14 P184, 464; P314 vs P752 paperback as marker destroyed. **LP11** S16 P368 exact P769, timing changes around punch.
+
+| Difference / knowledge | Anchor and limit |
+|---|---|
+| DIV39 FK42 | P132–141 IT15 vs P586–616, 746–751 IT16. Loss and reported server result, previous execution uncertain, changed location too. |
+| DIV40 FK43 | S16 P399–402 vs P754–773 takes blow successfully. Anticipated response, no knowledge of assailant's identity yet. |
+| DIV41 FK44 | S16 P132–157 vs P800–812. Erased acquaintance consciously separated, burnt boundary, no need for rehearsed entry. |
+| DIV42 FK45 | P367–375, 414–423, 446 vs P823–871. Coffee abandoned, time passes as described, one drinks, tea offer unfulfilled. No evidence of calculated detention. |
+
+**MEM81–88** P749 少将 S14 P269, 314–316; P751 weak later memory; P781 body P466–468; P789 forgotten kick inferred; P799 training S16 P45–62 and P673; P801 earlier weapon conversations S16 P157–257 distinguished P447; P846 yesterday vs P717, Q37; P870 S14 P128–131 and P203–205. Earlier experiences, report and inference distinguished. **W74–80** P746–751 discipline vs honor, P752 reconstruction, P782 casualties, P797, 807–811 instruction and possible transfer, P813–818 naming practice conjecture, P823–849 access by ruse amid cleanup, P858–870 perceived need for hero and projected long war. No later facts inferred.
