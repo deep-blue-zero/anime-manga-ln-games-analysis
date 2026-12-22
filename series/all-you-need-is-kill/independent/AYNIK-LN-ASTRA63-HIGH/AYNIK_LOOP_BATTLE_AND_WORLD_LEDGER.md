@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN event and world records"
-source_boundary: "W01 through T09"
+source_boundary: "W01 through T10"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_LOOP_BATTLE_AND_WORLD_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -248,3 +248,20 @@ Kiriya spends the remaining gun rounds; Rita displaces him, kills the approachin
 **LP05** P258–261 and S14 P169–179 with S16 P587–590: first encounter strongly parallel, earlier terminal action incomplete, later recognition remembered. New possible cause for variation in DIV15 and S14 P454–459, enemy adjustment or general sweep P227; no evidence of which choice changed. **MEM46–49** REVEALED_NOT_NEW, PARAPHRASE: Rita's recollection of sleeping in church P231 UNCORROBORATED, P246 burning village CORROBORATED P167. P265 later scholarly advice UNCORROBORATED; P282–283 voice and family news PARTLY_CORROBORATED for habit only P235. Exact party heard not transcribed.
 
 **W43–47.** P218–234 award criteria, rumor of coerced recruitment and actual veterans distinguished. P238–241 political motivation NARRATOR_PRESENTATION, historical comparison internal. P261–274 network explanation extends W39–42; P277 use of a network for research is a different context. P284–286 hundred-enemy award, creation for Rita by later report. P295–296 secret research, possible brain change CONJECTURAL in reported findings, presidential freedom on battlefield narrated. P275 disbelief scoped to earlier listeners. P277 整備兵 likely P0013 by S16 P158–160, 217, 251, specific encounter open.
+
+## [T10](readings/AYNIK_LN_T10_DEEP_READING.md) · LN MAIN · S18
+
+**CT31–33 IT12 H / IT15** PL19–20 same occasion. P319–330 before operation; room P331–443 before field by invitation, no elapsed time. P447–498 training eve of battle, one hour later dismissal, P499–509 exchange. Kiriya likely on circuit 159 by P502 and S16 P480, 590–603. **RST12 INFERRED gap** likely IT11 → IT15. If P502 has another referent, consider morning of IT11 by S16 P489. No death, endpoint, landing, duration, bodily evidence or intermediate speech established. Kiriya recalls tea by inference; Rita has history of previous conflict, first local today by her own account. No newly depicted battle, no reset on resuming H.
+
+**LR21–24** P315–316 ending the conflict requires stopping タキオン通信; enemy may withdraw after repeated failure and return in strength, NARRATOR_PRESENTATION. P317 おおよそ三十時間 approximate duration, consistent with P277 二日間 and P21 custom. P318 one repetition per operation DECISION: first sees losses, second decides, no guarantee of execution or limit. P489–496 Rita imagines a second accidental killer unable to share her time, anticipates offering advice; P491 restates count of 211 in battles, no extra episodes. P496 simile of daily recurrence after escape. C55, C61. P434 possible echo only.
+
+| Divergence and foreknowledge | Expected, observed, alternatives |
+|---|---|
+| DIV19 FK20 IT02 vs IT15 and S16 P6–12, 340 | P448–473 staring followed by participation again, motive to help independent P83–84. Learned use plausible for Kiriya, no access to intent here. Inference after divergence limited to this occasion. |
+| DIV20 FK21 | S14 P385–393 denial vs P474–484 deferred disclosure. Name and reprimand recur despite changed answer, waiting creates new opportunity P503–508. Planned appeal likely, no proof of rehearsal. |
+| DIV21 | S14 P394 under hour vs P498 hour later. Different reference points or rounding plausible. Major retires P499, contribution of Rita likely by P465–469, 487. No reason to transfer all afternoon events. |
+| FK22–23 | P328 trained aversion motivates choice of room, fellow soldiers keep distance P447; custom also explains it. P494 expects no interlocutor, answer P508 apparently defeats expectation. |
+
+**LP06** P87 ≈ P449 disclosure reprise vs S14 P369–392 repeated lines in changed enactment. **MEM50–54** PARAPHRASE: P329 technician assurance UNCORROBORATED; P390 Rita's meeting with actress UNCORROBORATED (movie report S14 P338); P437 マードック in Indonesia SELF_REPORT; P458 Rita remembers major at reception UNCORROBORATED; P489–491 prior imagining and Florida learning PARTLY_CORROBORATED P274. **MEM55** P506–508 inferred recall of question CORROBORATED S14 P104, S16 P581, no explicit account by Rita.
+
+**W48–55** in order. P310–314 Rita's bargain, morale performance, thirty percent impairment estimate by report, S14 P273–275 industrial dependence. P320 ordinary personnel unaware of recurrence but respect withdrawal. P321–329 building, danger assessed by Rita, assurance doubted, geographical counterfactual about Japan P324. P359–390 collecting, cost, senator, casualties and wartime production reported, movie distinct from depicted war. P416–430 staff access claimed; news of punishment. P455–469 cross-force authority negotiated, permission depicted. P476–477 reduced shared language, anecdote of excluded word. P502 old identification practice reported, no evidence of ink transfer.

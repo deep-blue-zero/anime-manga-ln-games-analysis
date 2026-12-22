@@ -16,7 +16,7 @@ do_not_use_as_current_authority: true
 
 # AYNIK-LN-ASTRA63-HIGH
 
-**Local admission OPEN · continuous_sequential · active · accepted LN-T09 · next LN-T10 after commit.**
+**Local admission OPEN · continuous_sequential · active · accepted LN-T10 · next LN-T11 after commit.**
 
 The owner authorized this independent, chapter-bounded reading from LN-T01 through LN-T15 with no routine confirmation between tranches. Its sole witness is the unnumbered Japanese novel AYNIK-LN-JP-W01. Follow the [single project entrypoint](../../CURRENT_STATE_AND_CORPUS_MAP.md), [method](../../AYNIK_ANALYTICAL_METHOD.md), [architecture](../../AYNIK_SYNTHESIS_ARCHITECTURE.md#independent-novel-stage) and [common partition](../../AYNIK_SOURCE_INVENTORY.md#tranches). Framework revision `29c56129143f40453ff0f2bdb5f73dbafac809f8` passed its exact audit. Experimental branch `agent/aynik-ln-astra63` incorporated its merge `4a80bef0dc214089fe74e6cf55d69ba8eb899b9f` before opening. Same framework and evidence controls. This file records one noncurrent contribution. No authority to consult the other reading, change shared ledgers, merge, publish a separate PR or reconcile the campaigns.
 
@@ -93,3 +93,9 @@ NONE → T01 ADMITTED, inspection pending. S03, S04, S13 and S14 P1–179 only. 
 2026-12-21 · T08 `caab41ca6be6032b85890586086ea5203c8ba0a2`. Verified source, map, prior exit and reserve. PRIOR_EXPOSURE_POSSIBLE. A unchanged, fresh B `ses_d641ef46dffeeLyuvV4pd6pVNP`, C `ses_d641e71c9ffekwjNxgqq1pmgHl`, verified Astra High and detached access probes.
 
 **W01 S18 P215–306 · ADMITTED → INSPECTED_FOR_DECLARED_SCOPE → accepted within run.** All three read the packet. B tested the first loop against earlier competence and later loss. C inspected the mechanism and relationship evidence before challenging all five drafts. [Conditional acceptance and corrections](readings/AYNIK_LN_T09_DEEP_READING.md#ledger-update-manifest--t09). IT13–14 and ITB05 local to Florida. F04 remains open, F08 contradicted, F09 frozen. Cumulative 1,646 paragraphs, 77,966 base characters, 1,741 ruby pairs, no contextual images. Precommit sample A $49.21 cumulative, T09 B $0.12 and C $0.87, all roles including setup $60.93. Next S18 P307–509, chapter checkpoint.
+
+## T10 transaction
+
+2026-12-21 · T09 `1c339bc770ee997673a988fcee6d24f8d3659a17`. Source, map, prior exit, reserve and model verified. PRIOR_EXPOSURE_POSSIBLE. A unchanged, fresh B `ses_d64176e47ffew8T85EujMGpCEi`, C `ses_d6416fc4affeVyIqwsORYB3cNS`, Astra High. Detached access probes passed.
+
+**W01 S18 P307–509 · ADMITTED → INSPECTED_FOR_DECLARED_SCOPE → accepted within run.** All three read the packet. B tested the choice to repeat, different exercise replies and paperback rival. C inspected the sequence and visitors, then reviewed all five drafts. [Conditional acceptance and revisions](readings/AYNIK_LN_T10_DEEP_READING.md#ledger-update-manifest--t10). [Chapter 3 checkpoint](readings/AYNIK_LN_T10_DEEP_READING.md#chapter-3-checkpoint): H resumed, IT12 and IT15 one encounter, numeral favors 159, IT11 rival preserved. F04 untested, F09 open with contrary evidence, F10 frozen. Cumulative 1,849 paragraphs, 87,550 base characters, 1,916 ruby pairs, no contextual images. Precommit sample A $55.00 cumulative, T10 B $0.61 and C $1.25, all roles including setup $68.58. Next S19 P1–2 and S20 P1–309 only.

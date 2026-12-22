@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN prose and apparatus observations"
-source_boundary: "W01 through T09"
+source_boundary: "W01 through T10"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -169,3 +169,19 @@ do_not_use_as_current_authority: true
 | T09e / TERM43 / RB40–41 / FP12 | P285:2–12 ヴァルキリー卓礫撃破章 (卓 / 礫 → たく / れき). P287:2–3 兄弟. P289:2–3r 戦鬼 → オーガ and :6–11 涙を流さない vs S16 P546. P291, 298, 302 fullwidth ５, ６, ７; P294:5–6r 牝犬 → ビツチ. P300 single line Europe, P304 fragment 北アフリカ. |
 
 **SF25–27** P224–227 analogies of risk, P232–242 rumor and losses, P276–289 grief and responsibility; P295 reported bodily research, P306 racialized contempt in close narration. No generalization to populations, clinical finding or direct confession.
+
+## [T10](readings/AYNIK_LN_T10_DEEP_READING.md) · LN MAIN · S18
+
+**N58–66** by nine coverage rows. Close third mostly Rita with general claims P314–318, 477, access to other reactions P419, 441. P448–451 resumes interrupted observation, P458 reception, P485–497 bodily attention to retrospective and counterfactual. P501–509 crucial asymmetry: only reader equipped to compare number to explicit prior circuit. P509 compressed titles and age, no statement of reason for crying.
+
+| Entry | Form and use |
+|---|---|
+| T10a / TERM44 / RB42 | ８ P308, P310:8–9 鵜飼, P312:97–104 ギブアンドテイク, P317:15–22 おおよそ三十時間, P318:16–19 一度だけ. Preserve 搭 P321:4 and 電波搭 P322:34–36. P328:67–74r オペレーティング → Ｏ, :76–79r システム → Ｓ. |
+| T10b / FP13 | P337:62–69 シャスタ・レイル :70–71 中尉; P349:10–11 to P354:9–12 シャスタ. P338, 346 ごいん isolated on second impact. P359:25–27 ヘンな three sesame spans vs P341, 342. |
+| T10c / TERM45 / RB43 | P375:7–19 ＭＡＤＥ　ＩＮ　ＣＨＩＮＡ two ideographic spaces. P387:28–29 本物. P394:13–14r 牝犬 → ビツチ. P398:111–113 ＭＩＴ. P414:7–9 お守り. P423:132r 家 → ホーム. |
+| T10d / TERM46 / RB44 | P428:8–11r 基礎訓練 → Ｐ　　Ｔ two U+3000 vs P430:12–13 ＰＴ. P434:9–11 二度め. ９ P445. P455:27–28r 幕舎 → テント. P457:25–26 准尉, P458:50–51 少将. |
+| T10e / FP14 | P449 matches P87; S14→S18 base and ruby identical P369→459, 370→460, 372→462, 374→463, 375→464, 377–379→467–469, 385→474, 387→478, 392→483. Replies differ P386→475, 388→479. |
+| T10f / TERM47 / RB45 | P476:27–37 バーストイングリッシュ vs P477:50–53r 高速英語 → バーストイングリツシユ. P489:26–29 合い言葉, P491:7–9 同じ時 and :57–61 二百十一回. |
+| T10g / RB46–47 / FP15 | P498:2–5 一時間後. P501:98–103r 東洋人の微笑 → アルカイツクスマイル. P502:11–16 アラビア数字 represented :18–21 百五十九. P506:2–3 きみ, P508:26–27 無料. P509:2–5 不覚にも, :16–17r 牝犬 → ビツチ, :21–23 十九歳. |
+
+**SF28–30** P377–408 national stereotypes and screen caricatures filtered through speakers and Rita; P423–443 exposure to suffering and fear of leaving comrades to die; P485–509 physical distress, ethnic perception, tactical relief and tears. No clinical inference or assumed romantic reciprocity.

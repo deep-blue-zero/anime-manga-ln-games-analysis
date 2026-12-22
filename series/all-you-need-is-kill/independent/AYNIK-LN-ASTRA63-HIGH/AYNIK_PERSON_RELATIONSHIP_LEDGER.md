@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN person records only"
-source_boundary: "W01 through T09"
+source_boundary: "W01 through T10"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -249,3 +249,21 @@ Current morning in Kiriya's narration. Earlier events linked through MEM04–06 
 **E101–102 BACKSTORY** man → 2 asks how P220; 2 → man offers analogy P222, perceived skepticism P230. **E103–104** 22 → 27 calls before operations P235; teammates → 22 teasing, no reverse edge from wife established. **E105–106** 22 → 2 treats as sister P236; 2 → 22 resents then accepts. **E107–108 IT13** 22 → 2 sits, offers story and reassurance; 2 → 22 silence, address, apology P243–256. **E109–111 ITB05 / IT14** 2 → military listeners disbelief P275, → mechanic requests axe P277, → 22 considers rescue and cost P280–287. No reciprocal awareness of loops. **E112–114 POST** president → 2 praise and battlefield privilege P286, 296; researchers → 2 examination and conjecture P295, 2 → comrades less talk P296. Earlier H E89 comparison now has family context.
 
 **A33/X39** 2 → man P222 rhetorical wife, P229 おまえ unquoted. **A34/X40** IT13 22 → 2 colloquial お袋 P249, 与太話 P253, わたし P255; 2 → 22 silence then 中尉 P252, 254 and 申し訳ありませんでした. **A35/X41** P286 president → 2 きみ, P287 private/narrated 兄弟 vs 妹 P236; P289 戦鬼 and P294 public name. **X42** P305–306 racialized forecast through Rita, no speech marks or spoken slur attributed.
+
+## [T10](readings/AYNIK_LN_T10_DEEP_READING.md) · LN MAIN · S18
+
+**PE10 · A · 2026-12-21.** PL19–20. P0002 nineteen P509 overrides S16 P309 supposition. P170–172 passport holder three years older; no proof P0001 knew her papers. 准尉 P457; P0013 シャスタ・レイル中尉 P337 higher, older relative to Rita, 機動ジャケット整備主任, ＭＩＴ P398; S16 P160 civilian equivalence retained. P0021 ラルフ・マードック P416, staff status self-reported. P0006 少佐 likely same office and person as in S14 P370; separate 少将 P458. P0001 キリヤ P483 identifies H recruit. Retain 1, 2, 13, 21 QUALIFIED_PENDING; 6 DEFERRED_EVIDENCE same situation. Unnamed actress, technician, senator, platoon leader by role; no separate people created from figures.
+
+| IT12 unless stated · state / knowledge | Evidence, change and limit |
+|---|---|
+| S79/K78 · 2 customary | P310–330 understands performance and cost, chooses single replay and protected distance. P320 unit respects behavior without general knowledge. |
+| S80/K79 · 2; S81/K80 · 13 | P334–381 recognizes visitor, adjusts register and judgment. シャスタ wants to share discovery and insists on familiar address, expertise on collecting. No demonstrated loop access. |
+| S82/K81 · 2; S83/K82 · 13 | P390–414 remembers actress, reconsiders request. Visitor explains scarcity, offers substitute. No representation mistaken for an independent person. |
+| S84/K83 · 21; S85/K84 · 2 | P416–447 photographer invokes privilege, wants comment, startled; Rita irritated by ease of talk and eventually goes. His comprehension of P434 doubtful. |
+| S86/K85 · 2; S87/K86 · 6 | P448–470 interest, remembered reception and formal appeal; major raises operation then permits, pressure by presentation. |
+| S88/K87 · 1 IT15; S89/K88 · 2 | P474–488 Kiriya defers, Rita agrees, conceals conversation, revises view of exercise. No refusal equivalent to IT02. |
+| S90/K89 · 2; S91/K90 · 1 IT15; S92/K91 · 2 | P489–509 hopes for then discounts companion, number opaque, Kiriya apparently recalls prior question and offers answer. Tears observed; recognition probable, shared memory open. |
+
+**E115–118** P320–330 2 → comrades withdraws, comrades → 2 keep distance. P334–356 2 → 13 warning, permission, complies with request; 13 → 2 apologizes and asks for name. **E119–122** P358–414 13 → 2 explains; 2 → 13 asks then spares possession; 13 → 2 offers figure; 2 → 13 accepts. **E123–127** P416–447 13 → 2 seeks protection, 21 → 2 solicits attendance, 2 → 21 dismissal and teasing, 21 → 2 uncertain reception and retreat, 2 → 21 accompanies. **E128–131** H P448–470 1 → 2 glare, 2 → 1 particular interest, 2 → 6 petition, 6 → 2 assent. **E132–137** P473–509 2 → 1 whisper, 1 → 2 postpones, 2 → 1 waits, platoon leader → 1 rebuke, 1 → 2 tea answer, 2 → 1 tearful reaction (his perception unshown). No reciprocal affection inferred.
+
+**A36/X43** P334, 349, 352, 354 2 → 13 自分, 中尉 to シャスタ; 13 → 2 わたし, 普通に, polite demand, P412 似てませんよだ. **A37/X44** P417–443 21 → 2 きみ, 戦女神サマ, 2 → 21 おまえ, 自分. **A38/X45** P462–469 2 → 6 自分, であります, formal request and thanks. **A39/X46** P474–506 2 → 1 自分, 1 → 2 きみ and plain forms vs polite S14 P390. P483 キリヤ. Represented language P476–477.
