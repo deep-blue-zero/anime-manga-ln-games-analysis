@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN prose and apparatus observations"
-source_boundary: "W01 through T05"
+source_boundary: "W01 through T06"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -109,3 +109,18 @@ do_not_use_as_current_authority: true
 | T05a–d | P122:5–6 この marked filled sesame before 今日; P149 repeated 二十; P167, 201, 204 isolated motions; P263:13–15 四十七 in speech vs S14 P722 ５ in writing, P267:8–8 × upright in calendar analogy. Distinctive today, exhausting ceiling, comic compression, unequal access to meaning. |
 
 **SF12–14** E P28–41 insult, pain and reported losses, no inference about sexuality. L P151 repeated death summary; P182–208 mistaken overture, narrated harassment account and teasing, no diagnosis. P225–231 reported career-ending injury, survival explicit. No exact ages. C23–25.
+
+## [T06](readings/AYNIK_LN_T06_DEEP_READING.md) · LN MAIN · S16 · PL10
+
+**N25–30** follow six coverage rows. N25 ITB02 list disclosed as approximate after double break. N26 M apparently exact observation interrupted by hostile observation of observer. N27 V inside M: P333 reports loss, P444 adds casualty and self-indictment. N28 crowd speech without individual assignment P394; remembered dictum P395–396 vs Kiriya's interpretation P397–399. N29 P402–408 echo waking, new setting. N30 maxim spoken, conditional alternative private, final voice behind speaker of refusal. Focalizer unchanged.
+
+| Feature | Exact forms and consequence |
+|---|---|
+| T06a / TERM26 ITB02 | Sixteen bare time entries P275–290, parentheses P283–284, 翌 prefix P290. P293:6–8 一日め in 「」, P293:11–14 だいたい limits precision. P295:75–78 アドリブ. |
+| RB26 / TERM27 M | 一一三六 P296:2–5 ヒト / ヒト / サン / ロク; 一一四三 P302 ヒト / ヒト / ヨン / サン; 一一四八 P337:34–37 ヒト / ヒト / ヨン / ハチ; 一五〇〇 P443:2–5 ヒト / ゴ / マル / マル. Compare bare P284. 准士官 P299:12–14 vs S14 P367 准尉. |
+| RB27 / TERM28 M | P302:238–239r 牝犬 → ビツチ, second occurrence unglossed. S14 P351 ironic contrast with 仔犬. P315:38–46 装甲化歩兵第四中隊. P347:73–75 古参兵 with こ / さん on 古参 and bare 兵 versus 古兵 P111. |
+| RB28 / TERM29 M | V casualty P333:82–84 ＫＩＡ in base as at S14 P319 vs S14 P316, 501 戦死 → ＫＩＡ, the latter his own losses. P393:107–110r 緊急治療 → `Ｅ　Ｒ`. P443:31–33 時間牢, 牢 → ろう. P444:53–59 スタンドプレイ self-criticism. |
+| FP02–03 M | P372:19–22 ずんずん, P392:17–18 ずん after P112 and Rita S14 P358–364. Weight of a step, now associated with training; no proof of same teacher. P376 equals P170; recipient and rescued object change. |
+| T06b–d M | P304 isolated ぱく, bean P302 vs shrimp P372. P394:65–66 殴れ repeated in a crowd paragraph, P396:2–8 一秒を切り刻め isolated, P399:63–65 十コマ. P403:2–7 目をさました after double dash without paperback FP01. |
+
+**SF15–17.** P333, 444 V losses recalled, P333:159–161 偏頭痛 self-report in M; no diagnosis or shared mechanism. M P350 taunt, P355 appraisal, P387–393 counterfactuals vs actual restraint and injury P402. P426–449 interest and invitation without specified conduct. Preserve anger without presuming literal wish or knowledge.

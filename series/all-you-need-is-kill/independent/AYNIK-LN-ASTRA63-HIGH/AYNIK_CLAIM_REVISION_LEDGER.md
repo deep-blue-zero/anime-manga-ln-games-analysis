@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN propositions, no canonical promotion"
-source_boundary: "W01 through T05"
+source_boundary: "W01 through T06"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_CLAIM_REVISION_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -118,3 +118,22 @@ do_not_use_as_current_authority: true
 **2026-12-21 revisions.** R13 C09 T02 via R07 → STRENGTHEN as hypothesis only C22; Q03 OPEN, Q04 preserve P9 one-hour shorthand. R14 C16 → REVISE by PL08: distinguish pass and return numbers, Q08 OPEN on language of P121/257. R15 C20 → STRENGTHEN practical learning C24, keep exact carry and cost OPEN Q06. R16 C03 → PRESERVE possibility of warmth supported by Kiriya's own P242 opinion, no independent access to earlier intent. **Q09** did the repeated training include seven returns or seven exercises? Seek named object or dated attempts. **Q10** source of repair information: previous meetings, record access or other means? C25–26.
 
 **F01 NO_DIAGNOSTIC_OPPORTUNITY:** P152–154 returns to Rita's axe, not the individual targeted S14 P169. **F04 NO_DIAGNOSTIC_OPPORTUNITY:** changed visible value with no event of re-marking or observation across boundary. **F05 LOW · PRIOR_EXPOSURE_POSSIBLE · T05 before synopsis:** first diagnostic use of newly acquired weapon will encounter bodily, balance or timing difficulty before reliable benefit (C24–25). Sustained effortless effectiveness against; no trial no opportunity. Strongly cued by warning, no credit for mere repetition of that warning.
+
+## [T06](readings/AYNIK_LN_T06_DEEP_READING.md) · W01 LN MAIN · S16
+
+**PL10 · 2026-12-21 · C review · ACCEPTED relative.** ITB02 P275–295, 323–325, 347, 409, indefinite recurring schedule and retrospective totals; overlaps ITB01 possible. IT06 (local key only, not numerical sixth) = M, depicted lunch and kitchen P296–450, distinct from L by accumulated experiences if counts comparable; V is the preceding account-only battle P333, 444–445. Linked by 前のループ and protection. No exit from M at blackout. P0001 CARRIES affect and memory V → M; training history broader. Others UNKNOWN. Numerical ordinal OPEN. **PL11 · same date/reviewer · ACCEPTED BACKSTORY** P427 during school before volunteering (S14 P441–442). P440 rejection history earlier than conversation, exact occasions OPEN.
+
+| Claim | Warrant | Rival and test |
+|---|---|---|
+| C27 CHRONOLOGY · INFERENCE HIGH sequence, MODERATE scale · PROVISIONAL | [First day](readings/AYNIK_LN_T06_DEEP_READING.md#the-business-of-having-time), PL10, CT14–17. Around eighty by reported experience. | Rhetorical totals and exceptional passes, CT16. A numbered account with a defined unit could alter the order relative to L. |
+| C28 DIVERGENCE · INFERENCE HIGH contribution · SUPPORTED | [Visible grief](readings/AYNIK_LN_T06_DEEP_READING.md#how-a-face-becomes-an-act). P333–334 and P359–364 connect Ferrell's loss and a new dispute through Kiriya's expression. | Reaction to repetitive food alone or unrelated rivalry could suffice; full explanation of first remark would discriminate. |
+| C29 SKILL · INFERENCE HIGH circumscribed · SUPPORTED | [Dividing a second](readings/AYNIK_LN_T06_DEEP_READING.md#what-can-fit-into-a-second). P371–394, 424. Evasion and restraint outside the suit. | Weaker opponent, crowd and chance. Performance under a different kind of pressure might fail; P402 already limits prediction. |
+| C30 RELATIONSHIP · INFERENCE MODERATE · CONTESTABLE | [Help](readings/AYNIK_LN_T06_DEEP_READING.md#who-comes-to-help). Rita's potential kindness and Kiriya's pride compete at P340–347. レイチェル acts independently P353–370, 402. | Kiriya may be avoiding embarrassment. A request and a demonstrated response needed for the rescue hypothesis. |
+| C31 CHARACTER · INFERENCE MODERATE · PROVISIONAL | [Evening](readings/AYNIK_LN_T06_DEEP_READING.md#the-offer-of-one-evening). P443–448 remembered cost to others now governs use of time. | Self-protection, duty, disinterest or inability to offer continuity. Check choices when these diverge. |
+| C32 LOOP_RULE · EVALUATION HIGH local · SUPPORTED | [Continuity](readings/AYNIK_LN_T06_DEEP_READING.md#a-bed-made-of-chairs). P402–424, 442. A loss of consciousness can be followed by same-day recovery. | Dream or unmarked repetition would need to explain the continuing pain, place and witness. No necessary trigger established. |
+
+**D23–26 REVEALED_NOT_NEW** to reader T06. Routine including supply P277; previous battle in two steps P333, 444; instruction P395–399; school and rejection P427, 440. **D27 NEW_EVENT** P359–365 Kiriya learns of earlier remark (remark itself earlier, date uncertain); P424 hears judgment; P436 invitation. No disclosure of repetition by P429.
+
+**2026-12-21 revisions.** R17 C21 → REVISE Q08: P409 and P76–78 vs P121 and S14 P507–508, 527 makes different numbering for one sequence likely. R18 C22 → STRENGTHEN repeated stare as report P340, 347. DOWNGRADE practical barrier suggested at T05 exit; no demonstration of necessary response. R19 C24 → STRENGTHEN via C29, Q06 partially answered for practical improvement only. R20 C13 via R11 → REVISE C31, add concern to prevent another's death to earlier self-preservation. R21 Q05 → PRESERVE uncertainty C32, disfavor blackout alone. **Q11** seek precise time of a return and scope of object restoration CT15–17. **Q12** what accounts for headaches? Compare P333 with S14 P347–348 only as report vs doubted gossip. Seek independent symptoms and timing.
+
+**F01, F04, F05 NO_DIAGNOSTIC_OPPORTUNITY** P281, 347 borrowing without axe performance; no relevant hand count or target report. Retain. **F06 LOW · PRIOR_EXPOSURE_POSSIBLE · T06 before synopsis.** At the next comparable battle choice Kiriya will limit a personal initiative on behalf of others (C31); unadjusted individual risk against, no comparable choice no opportunity. Already cued, no credit for intention alone.

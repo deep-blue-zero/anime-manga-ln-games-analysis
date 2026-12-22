@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN event and world records"
-source_boundary: "W01 through T05"
+source_boundary: "W01 through T06"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_LOOP_BATTLE_AND_WORLD_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -145,3 +145,31 @@ Kiriya spends the remaining gun rounds; Rita displaces him, kills the approachin
 | MEM24–25 | Her recollections P239 first meeting with Rita, P251 manufacturing conversation, second explicitly uncertain. UNCORROBORATED by Rita. C25 |
 
 **BT04 BACKSTORY account** イシガキ MEM18; no depicted engagement or counted total. **BT05 ITB01** aggregated encounters P144–151, no firm unit-by-unit outcome. Standard equipment vs rare support by Kiriya's account; depleted resource changes the problem but earlier poor accuracy also consumed ammunition S14 P44–47, 83, 160. **W19–20 E** P14–18, 41–44 scar, older implants and suits, equipment disparities and priority immigration ACCOUNT_BY_CHARACTER. P53–69 Ferrell's economic and educational rationale, anecdotal sword totals expressly without records. **W21** P99–115 第一装備, no live fire promised; オートバランサ description, delay by report, veteran's practice per Kiriya; biological analogy neither external science nor independent test. **W22–24 L** P119–143 guarded ＵＳ area vs shared gate, actual passage qualifies claims of vigilance. P144–156 二十ミリ機銃, パイルドライバ, ドライバマガジン, ロケットランチャ; twenty-use limit reported, no kill tally. P154, 217–236 バトルアクス: シャスタ reports risk from inertia, spares and absence of automatic aid in Rita's suit, unique within her unit. Tank support reportedly rare P146; contrast specific air and artillery complaints S14 P15–17, 33. Distinguish Ferrell's switching, Kiriya's nonuse and Rita's absence of installation. P178–195 access and 外部記憶装置 paperwork claims in different voices. P259 paperwork promised, no witnessed processing.
+
+## [T06](readings/AYNIK_LN_T06_DEEP_READING.md) · LN MAIN · S16 · PL10–11
+
+**ITB02 NARRATED_SUMMARY / STATED_COUNT** Kiriya's approximate schedule P275–295, changes from attempted seasoning to loss of differentiation P323–325, now passes guards easily. Unspecified start, some convergence with ITB01, no fixed number of repetitions of this schedule. **IT06 M ESTABLISHED locally** P296–450 at 第二食堂 through departure. 06 is a retrieval ID only. Previous battle V ACCOUNT_ONLY by Kiriya, no exact number for either. M ongoing. Kiriya, Rita, serving woman, Fourth Company man, other diners and レイチェル present; no access to other people's later recall.
+
+| Clock | Evidence and conflict |
+|---|---|
+| CT14 ITB02 | P275–290 〇六〇〇 to 翌〇一一二 over midnight. P283 previous battle, P284 一五〇〇 Ferrell. P281 一〇三〇 overlaps time required to approach シャスタ P123, 158; avoid identity of occasions. |
+| CT15 M | 11:36 P296, 11:43 P302, 11:48 P337. P333 under five subjective hours since Ferrell died. A 06:00 waking would put more than five and a half hours before this lunch even without earlier battle time. Template, subjective time or loose calculation; no repair. |
+| CT16 M | P323 主観時間 five months, about a month at seasoning phase. P325 八十回 identical meals in a generalizing sentence, P347 七十九回 battlefields, P409 七十九回 previous servings of mashed potatoes. Around eighty plausible; literal uninterrupted series hard to reconcile with IT03 departure and IT04 cut. P409 三回めの繰り返し for cart vs P121 二周めの繰り返し for desertion, both apparently IT03 by S14 P507–508, 527 and S16 P76–78. No exact conversion or elapsed days derived. |
+| CT17 M | P402 blow after 11:48, P442 nearly three, three hours out per レイチェル. Missed usual 13:00 slot. P443 一五〇〇 appointment salient, attendance not shown. P434 deployment tomorrow by agreement. |
+
+**BT06 V / MEM26** P333, 444–445 Kiriya's retrospective T06 narration REVEALED_NOT_NEW, UNCORROBORATED. Ferrell then reported alongside platoon leader protecting him, both lost, Ferrell before Kiriya. Kiriya blames an unspecified action. No exact location, weapon, order, relative sequence of protectors or proof of responsibility. Compare IT01 P33 S14, no identity of causes. **RST05** V → M Kiriya reports ＫＩＡ then remembers losses with grief, HIGH link, precise transition unshown. Head pain worse, bodily carry unresolved. No evidence of second carrier. C27–28, C31.
+
+**LR08–10.** ITB02 P294 翌々日 reset after theft BELIEVED; M P330 明日 stain gone without washing BELIEVED. Unclear whether different reference days, shorthand or inconsistency; neither restoration witnessed. ITB02 P295 stage without improvisation STATED_BY_CHARACTER qualified by あまり and M's inadvertent effect. LR07 extension P337 infinite time assumed, local loss costly. P398–399 subdivision is a model of attention, no external clock change established. P402–411, 442 M continuous awakening, no RST, C32.
+
+**DIV12 M** dispute absent from earlier loops per P334. Against routine P295–300, 323–325: emotional carry and OTHER_AGENT_CHOICE P333, 359–364, 418; rivalry and food possible. **DIV13** habitual party P287, 290 vs remembered reading S14 P412 IT01 and party IT02. Consistent with changed choice, exact individual events unknown. **DIV14 M** P337, 400–403, 442–448 lost time against CT14, appointment prioritized, no verified resulting loss of skill. C28–31.
+
+| Practice / prediction | Basis and result |
+|---|---|
+| FK10 ITB02 | P277, 281, 294 vs ITB01 P119–143, 195–204, 271; repeated access by report, no new test of theft source in L. |
+| FK11 M | P297 anticipated soup avoided; new splash P330. P302–308 habitual meal observation, no intervention. |
+| FK12 M | P340–347 apparent renewal of stare FK06. Rita's help anticipated by analogy to IT01–02, not sought or tested. |
+| FK13 M | P371–399 learned movement P112–115, successful reactive avoidance and restraint seen by 7. P400 expected company arrival unverified. P401–402 forecast of slight contact defeated by independent intervention, resolves to learn. |
+
+**MEM27–31 · T06 accounts, paraphrase.** 27 P341–342 Kiriya on IT01 tea and aid and IT02 PT, PARTLY_CORROBORATED S14 P104–112, 136–144, 394–396; motives his. 28 P395–399 Ferrell's recurrent phrase UNCORROBORATED, Kiriya interprets. 29 P362, 409 his memory of potatoes CORROBORATED_BY_TEXT S14 P523–542 IT03; no evidence of shared memory. 30 P427 school help BACKSTORY, 31 P440 ヨナバル's earlier complaints; new details UNCORROBORATED, rejection previously reported S14 P526. C28–31.
+
+**W25–27 M ACCOUNT_BY_CHARACTER.** P299 准士官 Rita and reported ＵＳ arrangements vs choice of venue; P315–322 crowned wolf, 第四中隊 and 第十七中隊 rivalry linked to rugby, morale and meal quality partly hearsay. P393–394 Kiriya's view of duty vs crowd betting and attempts to exclude interruption; no formal license or punishment shown. P426 フラワーライン base reportedly three years old. **LP02** P297/330, 371–402 successful narrow anticipation, changed conditions defeat wider plan; counterinstance gate P129–143 still succeeds. C28–29.

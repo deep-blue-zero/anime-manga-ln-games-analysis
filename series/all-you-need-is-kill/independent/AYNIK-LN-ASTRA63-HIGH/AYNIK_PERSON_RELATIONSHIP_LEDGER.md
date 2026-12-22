@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN person records only"
-source_boundary: "W01 through T05"
+source_boundary: "W01 through T06"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -165,3 +165,26 @@ Current morning in Kiriya's narration. Earlier events linked through MEM04–06 
 **Directions ITB01 L.** E49 1 → 13 returns glasses, withholds status, performs her voice, controls chip, absolves her, explains need, thanks, deflects P169–270. Help and exploitation coexist. E50 13 → 1 bows, warns, presses about risk, identifies unusual persistence, grants, asks personal question. Conditional willingness already P217; technical and status authority despite leverage, no secure romance. E51 13 → 2 past fabrication on request P217, present defense and denial of fear P233–243. E52 2 → 13 past request and remarks known only through her MEM23–25, dates open. E53 1 → 2 rejects coldness P242; admiration now increases perceived distance P257. E54 13 → 14 past warning and continuing regret P225–231. Kiriya's reported Rita and Ferrell relationships never supply their own present knowledge.
 
 **A18/X21 E** 5 → 1 ハナタレ野郎 P22, おまえさん P45, ヒヨッコ P90; バーストイングリッシュ P18. 1 → 5 軍曹 P23, tentative request P25, 自分 P85 then ぼく P87, salute P102–103. **A19/X22 L** 1 → 13 name only P175, きみ P181, blunt 肯定だ P212, softer thanks P260. 13 → 1 どなた P174, polite accumulation P178–186, あなた P237, 249; P191 わたし belongs to 1's impersonation. **A20/X23** クレイジーリタ P76 privately, リタ・ヴラタスキ P238, 242 publicly, 戦女神 P252 as joking reference. **X24** comics P50, cake P160 and teasing P199–208: ordinary evidence, record-based preference and perceived harassment distinguished.
+
+## [T06](readings/AYNIK_LN_T06_DEEP_READING.md) · LN MAIN · S16 · PL10–11
+
+**PE06 · A · 2026-12-21.** P0015 unnamed 第四中隊 soldier P312–315, 331. DEFERRED_EVIDENCE, one quarrel and inferred motives. Serving woman, other diner, crowd and unnamed platoon leader retained by role. P0007 レイチェル・キサラギ P355, 426 qualification and age difference conditional, S14 P526 only report. P0002 twenty-two or older per Kiriya's supposition P309, unverified. Retain 2, 5, 7 pending for evidence across occasions; reopen 15 if another context. All except Kiriya carry UNKNOWN.
+
+| Time and subject · Kiriya focalizes | State, knowledge, limit |
+|---|---|
+| ITB02 S37/K37 · 1 | P275–295 daily facility, BELIEVES ordinary world depends on him for change. Food differentiation lost by report P323–325. |
+| V S38/K38 · 1 | P333, 444–445 reports own overreach and protection. Full self-assessment belongs to M. Ferrell's and leader's decisions through 1 alone. |
+| M S39/K39 · 1 | P296–334 seeks distraction, REMEMBERS_FROM_EARLIER_ITERATION, grief and headache, learns how he looks. Bodily cause undetermined. C28 |
+| S40/K40 · 2 | Eats, catches, reacts, looks, leaves P298–309, 340, 402. Perception of PT connection inferred by 1, no explicit recognition. |
+| S41/K41 · 15 | P312–331, 336–369 knows earlier complaint, angry challenge; shame or attraction possible. P373–394 frustration and continued attacks, no later state supplied. |
+| S42/K42 · 1 | P340–347 anticipates help, declines to solicit. P359–363 learns complaint; accepts responsibility without proof. C30 |
+| S43/K43 · 7 | Acknowledges excess, restrains, intervenes again P353–370, 402; result unintended by 1. No evidence she knew his plan. |
+| S44/K44 · 1 | P371–402 SKILL, deliberate restraint, expected graze, surprise and injury. Awakens with discomfort P411. C29 |
+| S45/K45 · 7 | P412–424 believes 1 stronger, questions motive, offers evening, explains selectiveness, gives time P432–442. Likely angry P449. C31 |
+| S46/K46 · 1 | P425–448 recalls librarian, complaints, recent death and photograph; reappraises limits and chooses training. No witnessed correction. C31 |
+
+**Directed.** ITB02 E55 1 → 3 limits conversation yet assists P276, 287, 290, E56 1 → 13 borrowing P281 routine only. V E57–58 5 and leader → 1 protection per MEM26. M E59 1 → 5 loss minimized for self, training prioritized for mentor P333, 443–448. No present reciprocity. E60 1 → 2 observation, anticipated sympathy and withheld request P298–309, 340–347; E61 2 → 1 looks, no demonstrated interpretation. E62 15 → 1 challenge, E63 1 → 15 verbal resistance, evasion and spared retaliation P312–402; no later reconciliation.
+
+**M E64 7 → 15** restrains, offers food, defends P356–368, 402, 412. **E65 15 → 7** cites grievance, rejects settlement P359, 367. **E66 7 → 1** glance, signal, intervention, acknowledgment of strength, personal offer P361–365, 402, 424, 436–439. **E67 1 → 7** excuses, returns food, compares to 8, refuses P362, 377, 427, 447. No evidence she remembers IT03. **E68–69** 1 → 8 P427 summer help BACKSTORY, 3 → 1 P440 complaints UNPLACED.
+
+**A21/X25 M** 15 → 1 兄ちゃん P312, てめえ P320, sarcastic ジェントルマン様 P331, 小僧 P369. 1 → 15 きみ P345:2–3 spoken vs P387, 391 private. **A22/X26** 7 → 15 あたし P364, intensified よしなさいってば P368; → 1 兵隊さん P420, あなた P424, 432, あたし P439. **A23/X27** 1 → 7 clipped わかってる P414, maxim P429, 悪いけど P447 echoes P349 to 15; likely 7's バカ P449. **X28** 1 names himself at P347, 362, 445 for authority, blame and limitation. Do not transfer private voice to public exchange.
