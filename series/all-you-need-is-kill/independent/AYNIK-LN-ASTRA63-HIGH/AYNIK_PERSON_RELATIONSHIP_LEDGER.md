@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN person records only"
-source_boundary: "W01 through T07"
+source_boundary: "W01 through T08"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -211,3 +211,24 @@ Current morning in Kiriya's narration. Earlier events linked through MEM04–06 
 **E80–81 IT11** 1 → 16 saves, needles, claims debt, wishes luck P548–568; 16 → 1 hostile response, self-identification and fist touch. No prior bond assumed. **E82** 1 → 2 applies her example, feels relief, contemplates unreturned attachment P559, 576–581. **E83** 2 → likely 1 asks count P603; no romantic inference. **E84** 1 → 17–20 resolves to remember even those he barely knew P585. No reciprocal knowledge.
 
 **A24/X29 IT08** 3 → 1 ケイジ P461 broken phrase. **A25/X30 IT11** 3 → 1 おまえさん P491, calls Rita 電波スキー P489. 1 → 3 そうですね P488, 490, 498, 500; corrective です P511. **A26/X31** 5 → 1 おめえ, キリヤ P514; 5 → 3 ヨナバル P516, 3 → 5 なんすか P517, 軍曹 P519. **A27/X32** 1 → 16 あんた P556 then introduction P565, 16 → 1 てめえ P560, name and rank P564, insult P566. **A28/X33** 1's private あの人 P581 vs three public and private labels in narration P602, 2's spoken おまえ P603. Compare IT01 S14 P137–142; no recalled address implied.
+
+## [T08](readings/AYNIK_LN_T08_DEEP_READING.md) · LN MAIN · S18
+
+**PE08 · A · 2026-12-21.** P0002 childhood continuity by P97–105, 172. American girl P105, family resident in Illinois, parents lost at fifteen, adopted service name リタ・ヴラタスキ, birth name and elapsed service unknown. P8 准尉 consistent with S14 P367. Experiential recurrence YES P67, particular memories across H UNKNOWN. P0013 likely unnamed engineer P21 via S16 P160. P0021 ラルフ・マードック P21, press photographer P11–14, probable S14 P319, 323 photographer. P0022 アーサー・ヘンドリクス P89–90 American lieutenant and platoon leader, prior to H. P0023 father, P0024 mother, P0025 shopkeeper, P0026 passport owner in BACKSTORY. No other new carrier. 2 retains QUALIFIED_PENDING, 21 and 23 QUALIFIED_PENDING for independent choices and pressure on Rita's account, 22 and 24–26 DEFERRED_EVIDENCE (brief or mediated). Revisit on new history, agency or placement. Teacher, priest, mayor, clerk, unnamed recruit and tale participants kept by role pending identification. No portraits.
+
+| State / access | Change at disclosure horizon |
+|---|---|
+| H S58/K59 · 2 | P4–21 admires and assesses place; expects bombing. P31–36 severe familiar pain, cause unknown. C40–41 |
+| H S59/K60 · 21 | P14, 34–48 privileged observer denied some access, claims personal right to know, no demonstrated memory of other iterations. C40 |
+| H S60/K61 · 21; S61/K62 · 2 | P50–74 reports correlations, challenges 2, disbelieves her count. She distinguishes dreams and loops, disbelieves his report. No shared understanding. C41–42 |
+| H S62/K63 · 2 | P79–93 envy, responsibility, projected erasure, sympathy, memory and interest, regards him as a stranger; no identification supplied. C43–44 |
+| BACKSTORY S63/K64 · 2 | P104–138 imperfect self-appraisal, family and news knowledge, loves smell over taste. P139–157 wants options, excludes army, fails to understand laughter. C45 |
+| S64/K65 · 23; S65/K66 · 25 | P106, 113–151 rejects family career and wants successor; vendor offers alternative, withholds source of beans. C45 |
+| S66/K67 · 2; S67 · 23; S68 · 24 | P158–169 witness to father's defense and death, held by wounded mother, recalls childhood question. Distinguish what learned later P159. |
+| S69/K68 · 2 | P170–174 stolen passport, underage acceptance, adopts name, believes inheritance will permit extermination. New intent, no competence demonstrated here. C45 |
+
+**H E85–86** 2 → 21 P13–49, 60–74 teases, accuses, questions and dismisses. 21 → 2 P8–18, 32–48, 50–73 jokes, challenges and presses privileged familiarity; she participates selectively. **E87–89** 2 → company P79–84 envies and wishes relief, no observed reception. 2 → recruit likely 1 P86–93 interest, his gaze read as hostility, no mutual recognition. 2 → 22 prior killing reported, comparison now, no motive or reverse stance.
+
+**BACKSTORY E90–93** 23 → 2 P113–150 companionship, wants successor, opposes enlistment, protects family P164–167. 2 → 23 P134, 146–151, 167–174 trusts account, reassures, interprets legacy after loss. 24 → 2 holds and earlier rebukes P167–169. 2 → 24 remembers asking about heaven, fears for parents. **E94–97** 25 → 23 sells and disputes succession P116–149; 23 → 25 jokes and objects. 25 → 2 tests taste and offers work; 2 → 25 P124–155 challenges provenance, claims discretion, declines military prospect. **E98** 2 → 26 takes passport P170; reaction unknown. **E99–100** 2 → office applies despite age; clerk → 2 accepts on document P171. No assumption the clerk knows.
+
+**A29/X34 H** 21 → 2 ヴラタスキ准尉 P8 then きみ P52, 65; 2 → 21 おまえ P15, 35, 68, self 自分 P35, clipped imperatives and ironic courtesy P56, 64. Compare S14 P372–379 formal request elsewhere. **A30/X35 BACKSTORY** 2 → 25 P124–138 わ, もの, grants marks; 25 → 2 お嬢さん P125, わし P139. **A31/X36** 23 → 25 女房 P120, ひとり娘 P141; 25 → 23 あんた P119, 149; legalistic right P149 contrasts with banter. **A32/X37** 2 → 23 お父さん, あたし P146; P155 人並み refusal. **X38** P172–174 adult name in narration, private wish; no spoken oath or name change witnessed.

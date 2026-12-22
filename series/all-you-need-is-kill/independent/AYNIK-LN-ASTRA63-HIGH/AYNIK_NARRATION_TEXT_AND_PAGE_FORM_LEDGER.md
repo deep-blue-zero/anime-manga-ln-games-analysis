@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN prose and apparatus observations"
-source_boundary: "W01 through T07"
+source_boundary: "W01 through T08"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -139,3 +139,19 @@ do_not_use_as_current_authority: true
 | T07e / RB33 / TERM34 | P584:30–32 ＫＩＡ then :40–41r 負傷 → ＷＩＡ, :45–48r 行方不明 → ＭＩＡ, :50–50r 〇 → ゼロ. P586:75–78 独断先行. P590:46–50 百五十七回. 区切り P592:16–18, P595:2–4 bridges interruptions. P603:10–12 何周め asks for the form of the entries. |
 
 **SF18–20.** IT07–10 abbreviated losses and unresolved distress P454–476. IT11 immediate danger, fear, help, casualties and self-judgment P535–568, 584–585. No diagnosis, independent assessment of responsibility or endorsement inferred. P578–581 gendered epithet, speculation and possible affection; no reciprocity demonstrated.
+
+## [T08](readings/AYNIK_LN_T08_DEEP_READING.md) · LN MAIN · S17–18
+
+**N39–48** follow the ten coverage rows. Bilingual opener, third-person Rita access, speech and speculation, nested investigative report, remembered comparison, present habitual thought, unnamed girl's past, retrospection with later knowledge, storyteller and declarative terrestrial account. P97–101 question held across P102–103 blanks. P158–159 retrospective shift inside childhood. P178 addresses reader; P185–198 isolates debate with blank paragraphs, final pair of turns inferred. P203–204 possible seam. No attributed speech by Kiriya.
+
+| Record | W01 form and function |
+|---|---|
+| T08a / TERM35 | S17 P1 bold 第三章　戦場の牝犬, P2 `font-080per` Bitch of the Battlefield, Latin mixed case. Compare S14 P344 and S16 P578 ruby. S18 P2, 95, 176 fullwidth １, ２, ３. |
+| FP06–07 / RB34 | P4:2–26 same opening sentence and readings 輪 → りん, 郭 → かく as S14 P313, followed by different attention. P27–30 exact call/replies vs S14 P304–307, kana contrast retained. No certainty of synchronized occurrence. |
+| T08b / RB35 / TERM36 | P7 ＧＰＳ. P8:17–18 准尉 → じゆん / い. P19:85–89 マエササエ, P90:2–4 前支え (ruby まえ / ささ on first two), P76:79–80 馬歩 → まー / ぶ. P21:99–107 ラルフ・マードック. P31:103–105 偏頭痛 → へん / ず / つう. |
+| T08c / FP08 / TERM37 | P42:2–7 情報処理施設. P50:37–42 夢を見る人々; P59 ＵＳ and :40–41 前日. P72:2–3 この two sesame spans before 今日 as S16 P122, 573; :9–11 一回め, P81:8–15 繰り返していない, ＪＰ / ＵＳ, P84:30–31 ＰＴ. P89:2–12 アーサー・ヘンドリクス, P90:62–63 中尉. |
+| T08d / RB36 / TERM38 | P98:16–18 ＤＮＡ repeated P98, 104. P104:31–33 嘘泣き, P105:2–4 十五歳, :194–198 アメリカ人. P106:13–20 ピッツフィールド. Preserve 日曜雑貨 P110:36–39. P121 ＤＣ, :34–39 コナコーヒー. P146:31–33 あたし. P149:40–41 何人 → なん / ぴと. P153:33–34 無闇, P155:11–13 人並み. |
+| T08e / FP09 | P159:2–8 あとから知った. P163:37–40 三分の一 and :45–48 千五百人, repeated deaths after number. P170:41–47 難民パスポート, P172:41–43 名乗る, P174:33–35 父の血. Sky P134:123–125 recalls S14 P129–131 for reader; P167 color reverses. |
+| T08f / RB37 / TERM39 | P180:69–74 かもしれない, :75–78 おとぎ話, P181:80–81 仮に before ヒト. P182:7–10r 緑の爆弾 → テラフオーミング・ボム (full オ). P188:50–54 彼らの土地, P198:2–3 我々. P201:37–38 Ｇ型, :56–57 太陽. P205:72–75 土木機械. P207:78–81 ＮＡＴＯ. P209:2–3 それ two sesame spans, P214:21–23 ギタイ closes naming sequence. |
+
+**SF21–24.** P15–26 national stereotypes in banter and narration; P31–49 pain and image ethics; P89 reported killing, P158–174 losses, underage enlistment, private extermination wish. P187–214 colonial dispossession and ecological destruction in a conditional narrative. No clinical inference, external historical claim or endorsement.

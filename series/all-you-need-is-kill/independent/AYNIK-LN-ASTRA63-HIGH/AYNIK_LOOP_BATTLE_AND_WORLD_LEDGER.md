@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN event and world records"
-source_boundary: "W01 through T07"
+source_boundary: "W01 through T08"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_LOOP_BATTLE_AND_WORLD_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -202,3 +202,30 @@ Kiriya spends the remaining gun rounds; Rita displaces him, kills the approachin
 | MEM38 IT11 | P595 unfinished detective story PARTLY_CORROBORATED S14 P183–185, 223–226, 412. Nearly a year felt, compare P503 half a year since school and figurative century here. C38 |
 
 **W28–31 IT11 ACCOUNT_BY_CHARACTER.** P481–484 タングステンカーバイドのバトルアクス credited to Rita, P217 fabrication by シャスタ. Durability, weapon failures and sword anecdote per Kiriya. P514 Ferrell's rule of thumb favors 射撃, distinct from platoon leader's order P529. P541–542 三〇一師団装甲化歩兵第十二連隊第三大隊第十七中隊, オキナワ origin and operation 25,000 vs 146 exposed. 捨て石 is Kiriya's inference; orders and commanders' knowledge uncertain. P553–559 communication, hypothetical patent rights only. P574–578 guided air support, restored momentum and public image assessed by Kiriya; no independent measure. **LP03** ends by elapsed time P455, 463, 469 then different event P474 and continuing action P584. Selection limits trend. C33.
+
+## [T08](readings/AYNIK_LN_T08_DEEP_READING.md) · LN MAIN · S18
+
+**IT12 H · ESTABLISHED locally for Rita by PL14 · CT23.** P4–93 DEPICTED sortie eve in Japan, clear night projected; 三十時間 custom not a clock reading. Rita and マードック observe company, meet no identified second carrier. P72, 81 first occurrence by Rita's count, start unseen and ongoing at P93, subsequent recall unverified. IT12 is a retrieval ID independent of Kiriya's sequence. **ITB04 NARRATED_SUMMARY** P67 Rita-centered generalization about repeated involvement in battle loops, indefinite, no individual dates, starts, outcomes, transfer particulars or number of battles. No RST, matched DIV or demonstrated use of event foreknowledge. Do not transfer Kiriya's earlier clocks or the outcome of IT02.
+
+| Rule / comparison | Authority and countertest |
+|---|---|
+| LR15 H C41 | P67 戦闘のたびに general involvement strongly supported in narration, no independent universal quantifier check. P66–67 separation from dreams BELIEVED by Rita. |
+| LR16 H C41–42 | P72 一回め STATED_BY_CHARACTER; P81 繰り返していない. Exclusive future retention BELIEVED, trouble if the recruit also remembers. P70 denies today's report; P69 contrary testimony, need timing. |
+| LP04 C43–44 | Gaze and help. IT02 S14 P354–396; early training without stare S16 P8–12; M reported P340–347; IT11 P489 conversation reported. H P84–93 desire and gaze, no intervention depicted yet. IT03 S14 P583–590 orders recur despite individual exemption. Different choices or Rita's reading of need, no fixed rule. |
+
+**CT24–26 BACKSTORY.** P105 十五歳 parental loss. P158 四年後の冬 from shop conversation; childhood age about eleven by inference only. P149 right at eighteen as recited; P170–172 passport holder three years older, girl's own age below threshold. No precise date of service. P52–54 フロリダ and group commencement approximate coincidence by report, recent two or three years of growth. Relative to H, no date for P88–90.
+
+**BT12 BACKSTORY** P158–169 ピッツフィールド, イリノイ, winter. Alleged scouting party of three, watchman's shot precipitates attack, snow impedes relief. Three hours to 統合防疫軍 arrival by helicopter. Half village burned, 千五百人 dead called 三分の一 (vs P108 fewer than 4,000 earlier). Mayor, priest, shopkeeper and parents among losses. Father defending family accounts for two enemies, dies to third. Last enemy's outcome unstated here. Mother's injuries and cooling body, P105 establishes loss. P159 explicitly later knowledge, P160 counterfactual by report. No later pass established. C45.
+
+| Memory / report · PARAPHRASE · REVEALED_NOT_NEW | Channel and confidence |
+|---|---|
+| MEM39 H | P42–48, 83 Rita's accusation, evasion and own part in bringing マードック. PARTLY_CORROBORATED S14 P253, 257, 276–278 for other incident pattern only. C40 |
+| MEM40–41 H | P55–59, 69 interviews and phone check by マードック UNCORROBORATED. P65–66 Rita's prior dream admission confirmed in present dialogue only; P73 familiarity with counting talk. C42 |
+| MEM42 H | P88–90 Rita-centered account of former officer and killing UNCORROBORATED. C44 |
+| MEM43–45 BACKSTORY | Girl P124 Hawaii by television, P134 father's sky account, P169 mother's admonition. UNCORROBORATED histories, thematic parallel S14 P129–131. P104–174 broader retrospective narration with scenes, no named teller. C45 |
+
+**W32–35 H.** P7 ＧＰＳ bombing anticipated, ecological cost. P14, 21, 34–48 accompanied press, customary separation, access and censorship ACCOUNT_BY_CHARACTER or depicted limits. P19, 27–31, 76–77, 84, 90 roles and exercises: company 准尉 counting distinct from Rita; 146 in posture vs IT02 S14 P314 141, S16 P542 company strength 146. マエササエ / 前支え vs 馬歩; competing appraisals of utility. P50–74 夢を見る人々, antiwar group, intelligence claims, energy analogy, membership, defeat dreams and suggested message CONTESTED. No automatic identity with predecessor S14 P234.
+
+**W36–38 BACKSTORY.** P106–116 rural production, desertification, substitutions and regional disparities narrated; P121–131 last コナ sales claim UNVERIFIED. P149–153 enlistment right by speech, P170–172 wartime need, approval on recorded age, day of reconsideration depicted. P90 中尉, American special forces 小隊長 reported, no causal linkage to BT12.
+
+**W39–42 PL16 AMBIGUOUS.** P178–184, 200–202 remote society, journey of 40+ light travel years, resettlement and 緑の爆弾. P185–198 disagreement over irreversible costs. P205–207 unmanned arrival, 隕石 OFFICIAL_ACCOUNT within telling; eight parts, four ocean, three land (ＮＡＴＯ two, チャイナ one) and one orbital destroyed, only apparently a mother craft. P208–214 account of symbiosis, environmental change, competing explanations, adaptation, global war, 統合防疫軍 and name ギタイ. C46–47. No identified in-story hearer.
