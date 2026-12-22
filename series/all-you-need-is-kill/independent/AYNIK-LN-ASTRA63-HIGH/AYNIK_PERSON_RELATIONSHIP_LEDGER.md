@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN person records only"
-source_boundary: "W01 through T08"
+source_boundary: "W01 through T09"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_PERSON_RELATIONSHIP_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -232,3 +232,20 @@ Current morning in Kiriya's narration. Earlier events linked through MEM04–06 
 **BACKSTORY E90–93** 23 → 2 P113–150 companionship, wants successor, opposes enlistment, protects family P164–167. 2 → 23 P134, 146–151, 167–174 trusts account, reassures, interprets legacy after loss. 24 → 2 holds and earlier rebukes P167–169. 2 → 24 remembers asking about heaven, fears for parents. **E94–97** 25 → 23 sells and disputes succession P116–149; 23 → 25 jokes and objects. 25 → 2 tests taste and offers work; 2 → 25 P124–155 challenges provenance, claims discretion, declines military prospect. **E98** 2 → 26 takes passport P170; reaction unknown. **E99–100** 2 → office applies despite age; clerk → 2 accepts on document P171. No assumption the clerk knows.
 
 **A29/X34 H** 21 → 2 ヴラタスキ准尉 P8 then きみ P52, 65; 2 → 21 おまえ P15, 35, 68, self 自分 P35, clipped imperatives and ironic courtesy P56, 64. Compare S14 P372–379 formal request elsewhere. **A30/X35 BACKSTORY** 2 → 25 P124–138 わ, もの, grants marks; 25 → 2 お嬢さん P125, わし P139. **A31/X36** 23 → 25 女房 P120, ひとり娘 P141; 25 → 23 あんた P119, 149; legalistic right P149 contrasts with banter. **A32/X37** 2 → 23 お父さん, あたし P146; P155 人並み refusal. **X38** P172–174 adult name in narration, private wish; no spoken oath or name change witnessed.
+
+## [T09](readings/AYNIK_LN_T09_DEEP_READING.md) · LN MAIN · S18
+
+**PE09 · A · 2026-12-21.** P0002 newly sixteen P231 in earlier award context. P0022 アーサー・ヘンドリクス P235–236 → QUALIFIED_PENDING for daily attachments, distinct speech, leadership and importance to Rita; precise fate open. P0027 wife P235 and P0028 newborn associated with P282 DEFERRED_EVIDENCE, mediated, reopen on direct appearance. Unnamed man questioning Rita, general, president, scholar and researchers retained by role. Mechanic likely P0013 via S16 P158–160, 217, 251. The earlier passage applies both descriptors; this request omits her name.
+
+| State / access | Change, basis, limits |
+|---|---|
+| BACKSTORY S70/K69 · 2 | P218–231 already decorated, explains danger by domestic familiarity, would prefer another talent. No demonstrated loop learning yet. C48 |
+| S71/K70 · 2; S72/K71 · 22 | P232–236 likes unit despite language, accepts sibling treatment. Lieutenant calls wife, avoids coarse language in overview. No direct interior access to her from him. |
+| IT13 S73/K72 · 2; S74/K73 · 22 | P242–256 nausea, memory, silence, reentry into speech and battle. He identifies distress and moves to next soldier. No future rule knowledge established for either then. C49 |
+| S75/K74 · 2; ITB05 S76/K75 · 2 | P258–260 sense of difference before explanation. P261–275 acquires discrimination, struggles to explain, doesn't claim full particle knowledge. C50–51 |
+| IT14 S77/K76 · 2 | P276–283 receives death report, contemplates another outcome, remembers call. P282 wanted return home ascribed to 22, no account of his knowledge of risk to himself in a particular pass. C53 |
+| POST S78/K77 · 2 | P284–296 no tears, acclaim, examined, incredulous at report, fewer conversations, stores honors. P300–306 anticipates further exhaustion. No diagnosis. C54 |
+
+**E101–102 BACKSTORY** man → 2 asks how P220; 2 → man offers analogy P222, perceived skepticism P230. **E103–104** 22 → 27 calls before operations P235; teammates → 22 teasing, no reverse edge from wife established. **E105–106** 22 → 2 treats as sister P236; 2 → 22 resents then accepts. **E107–108 IT13** 22 → 2 sits, offers story and reassurance; 2 → 22 silence, address, apology P243–256. **E109–111 ITB05 / IT14** 2 → military listeners disbelief P275, → mechanic requests axe P277, → 22 considers rescue and cost P280–287. No reciprocal awareness of loops. **E112–114 POST** president → 2 praise and battlefield privilege P286, 296; researchers → 2 examination and conjecture P295, 2 → comrades less talk P296. Earlier H E89 comparison now has family context.
+
+**A33/X39** 2 → man P222 rhetorical wife, P229 おまえ unquoted. **A34/X40** IT13 22 → 2 colloquial お袋 P249, 与太話 P253, わたし P255; 2 → 22 silence then 中尉 P252, 254 and 申し訳ありませんでした. **A35/X41** P286 president → 2 きみ, P287 private/narrated 兄弟 vs 妹 P236; P289 戦鬼 and P294 public name. **X42** P305–306 racialized forecast through Rita, no speech marks or spoken slur attributed.

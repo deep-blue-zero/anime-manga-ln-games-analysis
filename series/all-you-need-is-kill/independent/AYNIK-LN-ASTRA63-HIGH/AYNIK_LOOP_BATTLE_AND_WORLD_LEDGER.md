@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN event and world records"
-source_boundary: "W01 through T08"
+source_boundary: "W01 through T09"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_LOOP_BATTLE_AND_WORLD_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -229,3 +229,22 @@ Kiriya spends the remaining gun rounds; Rita displaces him, kills the approachin
 **W36–38 BACKSTORY.** P106–116 rural production, desertification, substitutions and regional disparities narrated; P121–131 last コナ sales claim UNVERIFIED. P149–153 enlistment right by speech, P170–172 wartime need, approval on recorded age, day of reconsideration depicted. P90 中尉, American special forces 小隊長 reported, no causal linkage to BT12.
 
 **W39–42 PL16 AMBIGUOUS.** P178–184, 200–202 remote society, journey of 40+ light travel years, resettlement and 緑の爆弾. P185–198 disagreement over irreversible costs. P205–207 unmanned arrival, 隕石 OFFICIAL_ACCOUNT within telling; eight parts, four ocean, three land (ＮＡＴＯ two, チャイナ one) and one orbital destroyed, only apparently a mother craft. P208–214 account of symbiosis, environmental change, competing explanations, adaptation, global war, 統合防疫軍 and name ギタイ. C46–47. No identified in-story hearer.
+
+## [T09](readings/AYNIK_LN_T09_DEEP_READING.md) · LN MAIN · S18 · PL17–18
+
+**CT27–29.** BACKSTORY P219, 231 second operation and newly sixteen in award context; P237 半年 after joining special forces, approximate. P238–240 election approaching, second world war over a century earlier by narrative. P293–306 North America, Europe, North Africa, next island; cf. S14 P343. No invented dates. **BT13** P218–220 pre-loop engagement, Rita credited with ten or more by medal criterion; specific count, location, mission and losses unknown.
+
+**BT14 IT13 ESTABLISHED Florida onset** P238–260. 統合防疫軍ＵＳ seeks full control of フロリダ半島 amid electoral pressure. Armor, aircraft, over 100,000 scale of armored infantry commitment, terrible losses. Rita low on ammunition, broken パイルドライバ, takes battery, ヘンドリクス talks her back into action. She kills apparently ordinary but subjectively anomalous enemy. **RST10** P260 beginning of loop narrated retrospectively. No personal death, connection details, landing, injury state or duration shown. P261–267 later explanation; repeated memory and learning supported across ITB05. No carry by lieutenant established. C49–51.
+
+**ITB05 STATED_COUNT Florida** P274 二百十一回 required to realize conditions; P280 二百十一回め imagined redo, P283 二百十二回 voice heard. **CT30** one original plus 211 returns plausible; neither exact call frequency nor death count stated. P277 二日間 narrated compactly; no duration product. **FK18–19** P261 discrimination after innumerable fights, later explanations to others unsuccessful. P274–277 inferred use of cumulative knowledge in victory, solitary research, request for axe and fighting; first application, misses and individual stages unshown. No situated matched divergence. **IT14 SUMMARY_ONLY / BT15** P276–280 successful Florida passage. Rita survives into unrepeated tomorrow, ヘンドリクス among 28,000 dead by report. Final ordinal within lived sequence provisional, no fresh awakening described. **RST11** cessation for this episode; P293 onward no individual repeat shown. No basis to distribute other deaths across individual passes.
+
+| Rule · scope in explanatory account | Evidence, authority and limit |
+|---|---|
+| LR17 C50–51 | P260–265 ギタイ・サーバ provisional name for center. Its loss prompts network to warn past selves, P266 予兆 inserted in memory, changes conduct. NARRATOR_PRESENTATION, TEXT_ESTABLISHED as operative explanation. No requirement that a human die. |
+| LR18 C51–52 | P265–267 human electrical connection at killing permits reception as リアルな夢, clearer human memory by account. タキオン secondhand and imperfectly understood. No independent generalization to all sleepers, object carry or exact time span. |
+| LR19 C51 | P268–274 ordered conditions: antenna, all backups, center only after loss of past communication. Necessity asserted, success P277 consistent; relative order of first two untested, no demonstrated universal sufficiency. Enemy repeatedly revises action, no individual warning contents verified. |
+| LR20 C53 | P280 たったひとり and belief one must leave someone to die. Sole involvement here strongly narrated. Replacement deaths BELIEVED, no rule fixing casualty count. |
+
+**LP05** P258–261 and S14 P169–179 with S16 P587–590: first encounter strongly parallel, earlier terminal action incomplete, later recognition remembered. New possible cause for variation in DIV15 and S14 P454–459, enemy adjustment or general sweep P227; no evidence of which choice changed. **MEM46–49** REVEALED_NOT_NEW, PARAPHRASE: Rita's recollection of sleeping in church P231 UNCORROBORATED, P246 burning village CORROBORATED P167. P265 later scholarly advice UNCORROBORATED; P282–283 voice and family news PARTLY_CORROBORATED for habit only P235. Exact party heard not transcribed.
+
+**W43–47.** P218–234 award criteria, rumor of coerced recruitment and actual veterans distinguished. P238–241 political motivation NARRATOR_PRESENTATION, historical comparison internal. P261–274 network explanation extends W39–42; P277 use of a network for research is a different context. P284–286 hundred-enemy award, creation for Rita by later report. P295–296 secret research, possible brain change CONJECTURAL in reported findings, presidential freedom on battlefield narrated. P275 disbelief scoped to earlier listeners. P277 整備兵 likely P0013 by S16 P158–160, 217, 251, specific encounter open.

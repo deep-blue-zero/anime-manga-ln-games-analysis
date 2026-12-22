@@ -7,7 +7,7 @@ generation: AYNIK-LN-ASTRA63-HIGH
 version: "1.0"
 status: draft_noncurrent
 authority_scope: "Independent LN prose and apparatus observations"
-source_boundary: "W01 through T08"
+source_boundary: "W01 through T09"
 canonical_home: series/all-you-need-is-kill/independent/AYNIK-LN-ASTRA63-HIGH/AYNIK_NARRATION_TEXT_AND_PAGE_FORM_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -155,3 +155,17 @@ do_not_use_as_current_authority: true
 | T08f / RB37 / TERM39 | P180:69–74 かもしれない, :75–78 おとぎ話, P181:80–81 仮に before ヒト. P182:7–10r 緑の爆弾 → テラフオーミング・ボム (full オ). P188:50–54 彼らの土地, P198:2–3 我々. P201:37–38 Ｇ型, :56–57 太陽. P205:72–75 土木機械. P207:78–81 ＮＡＴＯ. P209:2–3 それ two sesame spans, P214:21–23 ギタイ closes naming sequence. |
 
 **SF21–24.** P15–26 national stereotypes in banter and narration; P31–49 pain and image ethics; P89 reported killing, P158–174 losses, underage enlistment, private extermination wish. P187–214 colonial dispossession and ecological destruction in a conditional narrative. No clinical inference, external historical claim or endorsement.
+
+## [T09](readings/AYNIK_LN_T09_DEEP_READING.md) · LN MAIN · S18
+
+**N49–57** by coverage rows. Third person close to Rita alternating with retrospective overview. P222 speech vs P226 thought and unmarked P229. P238 projects fame ahead. P261 shifts from a particular perception to acquired skill, P265 marks subsequent advice. P278–281 understanding and counterfactual, P282 remembered domestic news. P285 later hearsay. Compressed travel and projection, no new switch to Kiriya.
+
+| Form | Source, recurrence and limits |
+|---|---|
+| T09a / RB38 / TERM40 | ４ P216. P218:34–41 トール奮迅撃破章 (奮 / 迅 → ふん / じん), P219:2–7 トール撃破章. P219:97–99 二度め, P231:2–4 十六歳. P232:116–117r 戦死 → ＫＩＡ, P234:13–13r 潛 → くぐ. P235:30–31 中尉. |
+| T09b / RB39 / FP10 | P228:14–15 死線, compare S16 P536. P237:23–24 半年, P238 ＵＳ. P249:30–31 お茶 vs S14 P104 グリーン・ティー. P253:5–7 与太話 → よ / た / ばなし. P258:2–3 異質, P259 溺死体 with readings vs S14 P169 plain, S16 P590 with readings. |
+| T09c / TERM41 | P260:6–12 殺したときから. P262–264 paired concealment maxims then :32–33 仮に, :34–40 ギタイ・サーバ. P265:32–34 あとで, :45–48 タキオン. P266:16–17 予兆, P267:6–8 電気的, :58–63 タキオン通信. |
+| T09d / TERM42 / FP11 | P269–273 isolated 一、二、三、 with アンテナ P270:4–7 and バックアップ P271:4–9. P274:34–38 二百十一回, P276:52–55 二万八千, P277:66–68 二日間, :125–127 ＫＩＡ base. P280:119–124 二百十一回め and :217–219 見殺し; P283:2–6 二百十二回. |
+| T09e / TERM43 / RB40–41 / FP12 | P285:2–12 ヴァルキリー卓礫撃破章 (卓 / 礫 → たく / れき). P287:2–3 兄弟. P289:2–3r 戦鬼 → オーガ and :6–11 涙を流さない vs S16 P546. P291, 298, 302 fullwidth ５, ６, ７; P294:5–6r 牝犬 → ビツチ. P300 single line Europe, P304 fragment 北アフリカ. |
+
+**SF25–27** P224–227 analogies of risk, P232–242 rumor and losses, P276–289 grief and responsibility; P295 reported bodily research, P306 racialized contempt in close narration. No generalization to populations, clinical finding or direct confession.
