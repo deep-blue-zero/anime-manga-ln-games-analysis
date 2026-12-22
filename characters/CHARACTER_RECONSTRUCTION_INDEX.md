@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 374; `STALE` 19; `SUPERSEDED` 66
+- Recorded totals: `CANDIDATE` 376; `STALE` 19; `SUPERSEDED` 66
 
 ## Namespaces
 
@@ -41,7 +41,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
 | [`konosuba`](reconstruction_index/konosuba.md) | 63 | 63 |
-| [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 3 | 6 |
+| [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 5 | 8 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 25 |
 | [`maebashi-witches`](reconstruction_index/maebashi-witches.md) | 2 | 2 |
 | [`makeine`](reconstruction_index/makeine.md) | 3 | 3 |
@@ -245,6 +245,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `legend-of-the-galactic-heroes:paul-von-oberstein@original-novels` | [`legend-of-the-galactic-heroes-paul-von-oberstein-original-novels-macrp-full-reference-20261214-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-paul-von-oberstein-original-novels-macrp-full-reference-20261214-01) | `CANDIDATE` | `B` | `d1c482ceaa5b6058015c1c7c98af857b674f5bb9` |
 | `legend-of-the-galactic-heroes:reinhard-von-lohengramm@original-novels` | [`legend-of-the-galactic-heroes-reinhard-von-lohengramm-original-novels-monograph-doc04-doc10-macrp-20261214-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-reinhard-von-lohengramm-original-novels-monograph-doc04-doc10-macrp-20261214-01) | `CANDIDATE` | `B` | `a1297b8eb7090d2c79a360eeb567fd8df9d64233` |
 | `legend-of-the-galactic-heroes:reinhard-von-lohengramm@original-novels` | [`legend-of-the-galactic-heroes-reinhard-von-lohengramm-original-novels-monograph-doc04-doc10-20261206-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-reinhard-von-lohengramm-original-novels-monograph-doc04-doc10-20261206-01) | `SUPERSEDED` | `B` | `b477642a04756102962cbef6cefd2857f8ccb79b` |
+| `legend-of-the-galactic-heroes:walter-von-schonkopf@original-novels` | [`legend-of-the-galactic-heroes-walter-von-schonkopf-original-novels-macrp-full-reference-20261222-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-walter-von-schonkopf-original-novels-macrp-full-reference-20261222-01) | `CANDIDATE` | `B` | `dfb13af6ef40716a24e8442c7d7c7853713e97f4` |
+| `legend-of-the-galactic-heroes:wolfgang-mittermeyer@original-novels` | [`legend-of-the-galactic-heroes-wolfgang-mittermeyer-original-novels-macrp-full-reference-20261222-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-wolfgang-mittermeyer-original-novels-macrp-full-reference-20261222-01) | `CANDIDATE` | `B` | `dfb13af6ef40716a24e8442c7d7c7853713e97f4` |
 | `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | [`legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-macrp-20261214-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-macrp-20261214-01) | `CANDIDATE` | `B` | `d1c482ceaa5b6058015c1c7c98af857b674f5bb9` |
 | `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | [`legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-20261107-01) | `SUPERSEDED` | `C` | `589435c3ebada7c66aac6b44ed014876d9050423` |
 | `legend-of-the-galactic-heroes:yang-wen-li@original-novels` | [`legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-20261205-01`](reconstruction_index/legend-of-the-galactic-heroes.md#legend-of-the-galactic-heroes-yang-wen-li-original-novels-monograph-doc04-doc10-20261205-01) | `SUPERSEDED` | `B` | `68ebbf120f4f57c5dab2319488823886a378b833` |
