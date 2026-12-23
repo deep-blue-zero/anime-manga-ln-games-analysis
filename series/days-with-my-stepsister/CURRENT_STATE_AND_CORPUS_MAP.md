@@ -29,15 +29,15 @@ project_initialization:
     - GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md
     - GIMAI_TRANSACTION_AND_READINESS_REGISTER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: V01
+  next_permitted_operation: V02
 sequential_execution:
   run_id: GIMAI-RUN-01
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V18
-  committed_high_water_mark: NONE
-  next_candidate_operation: V01
+  committed_high_water_mark: V01
+  next_candidate_operation: V02
   confirmation_between_units: false
   run_state: active
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
@@ -49,7 +49,7 @@ do_not_use_as_literary_evidence: true
 
 Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/days-with-my-stepsister/`. Original-language light-novel project.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `GIMAI-RUN-01` is active: a continuous sequential reading of V01 through V18, one volume per transaction. No unit has been accepted. The next operation is V01.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `GIMAI-RUN-01` is active: a continuous sequential reading of V01 through V18, one volume per transaction. The committed high-water mark is **V01**. The next operation is V02.
 
 ## Read in this order
 
@@ -59,6 +59,14 @@ Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/da
 4. [Source inventory and lock](GIMAI_SOURCE_INVENTORY_AND_LOCK.md): witnesses, locators, side-story admission points.
 5. The ledgers needed for the task: [chronology and knowledge](GIMAI_CHRONOLOGY_AND_KNOWLEDGE_LEDGER.md), [character, relationship and voice](GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md), [claims and forecasts](GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md).
 6. [Transaction and readiness register](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md): authorization, decisions, transactions, open obligations.
+
+## Accepted units
+
+| Unit | Reading | Transaction record |
+|---|---|---|
+| V01 | [deep reading](readings/GIMAI_V01_DEEP_READING.md) | [record](transactions/GIMAI_TX_V01.md) |
+
+Readings are in Japanese with a short English orientation. Every reading was made by participants who declared general prior knowledge of the franchise, so forecasts carry little or no prospective credit; each record states the exposure.
 
 ## Run scope
 

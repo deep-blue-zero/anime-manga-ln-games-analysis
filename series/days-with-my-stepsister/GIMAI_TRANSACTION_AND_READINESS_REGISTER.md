@@ -48,6 +48,7 @@ Displayed text was limited to colophons, extraction statistics, the V01 contents
 
 | Unit | State | Reading | Record | Side stories admitted | Open obligations |
 |---|---|---|---|---|---|
+| V01 | ACCEPTED | [V01](readings/GIMAI_V01_DEEP_READING.md) | [TX](transactions/GIMAI_TX_V01.md) | なし | 画像の記述の検討：p227とp256以降は主担当だけが開き、検討者は表紙と口絵五点も開いていない。本文の未決：学校で他人として過ごす案の提案者、悠太の語りの身分、年齢の数え方、法律上の兄妹という発言の正確さ、特典の時期 |
 
 ## Checkpoints and reviews
 
