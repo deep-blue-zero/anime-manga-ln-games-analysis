@@ -29,15 +29,15 @@ project_initialization:
     - GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md
     - GIMAI_TRANSACTION_AND_READINESS_REGISTER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: V04
+  next_permitted_operation: V05
 sequential_execution:
   run_id: GIMAI-RUN-01
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V18
-  committed_high_water_mark: V03
-  next_candidate_operation: V04
+  committed_high_water_mark: V04
+  next_candidate_operation: V05
   confirmation_between_units: false
   run_state: active
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
@@ -49,7 +49,7 @@ do_not_use_as_literary_evidence: true
 
 Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/days-with-my-stepsister/`. Original-language light-novel project.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `GIMAI-RUN-01` is active: a continuous sequential reading of V01 through V18, one volume per transaction. The committed high-water mark is **V03**. The next operation is V04.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `GIMAI-RUN-01` is active: a continuous sequential reading of V01 through V18, one volume per transaction. The committed high-water mark is **V04**. The next operation is V05.
 
 ## Read in this order
 
@@ -67,6 +67,7 @@ Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/da
 | V01 | [deep reading](readings/GIMAI_V01_DEEP_READING.md) | [record](transactions/GIMAI_TX_V01.md) |
 | V02 | [deep reading](readings/GIMAI_V02_DEEP_READING.md) | [record](transactions/GIMAI_TX_V02.md) |
 | V03 | [deep reading](readings/GIMAI_V03_DEEP_READING.md) | [record](transactions/GIMAI_TX_V03.md) |
+| V04 | [deep reading](readings/GIMAI_V04_DEEP_READING.md) | [record](transactions/GIMAI_TX_V04.md) |
 
 Readings are in Japanese with a short English orientation. Every reading was made by participants who declared general prior knowledge of the franchise, so forecasts carry little or no prospective credit; each record states the exposure.
 

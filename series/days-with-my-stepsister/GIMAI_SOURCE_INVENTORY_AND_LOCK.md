@@ -90,7 +90,7 @@ The volume holds sixteen items. Two are fiction with a place in the story. The o
 
 | Item | Location | Kind | Characters | Latest main volume it depends on | Confidence | Admission in this run |
 |---|---|---|---|---|---|---|
-| `AD-S14` | `AD-028`, `AD-029` P1–P1435 | Fiction | 55,763 | V08 | PROBABLE | Inside the V08 transaction, after the V08 reading is frozen |
+| `AD-S14` | `AD-028`, `AD-029` P1–P1435 | Fiction | 55,763 | V08 | ESTABLISHED, with the qualification below | Inside the V08 transaction, after the V08 reading is frozen |
 | `AD-S16` | `AD-031`, `AD-032` P1–P45 | Fiction | 1,921 | V13 | ESTABLISHED | Inside the V13 transaction, after the V13 reading is frozen |
 | `AD-S01` | `AD-001` | Creator essay | 1,083 | V01 | ESTABLISHED | After V18 |
 | `AD-S02` | `AD-002`, `AD-003` | Creator essay | 3,964 | V01 | ESTABLISHED | After V18 |
@@ -111,7 +111,9 @@ Items are numbered in print order; the characters exclude ruby and image marks. 
 
 The placement reader read AD in full but only searched the main volumes, so a dependency on a later disclosure could have been missed; that is why several rows are `PROBABLE`. A comparison for repeated passages found quotations and single shared lines, and no duplicated text.
 
-Check before opening: no reader who still has main volumes to read opens a story on a `PROBABLE` row until a quarantined reader, who takes no part in any literary reading, has compared the story with the text of the later main volumes and confirmed both its story time and the latest disclosure it presupposes. The result is entered here as a boundary and a confidence, without content. If the check leaves doubt, the story stays closed until the next boundary at which it is safe, at the latest after V18. The check for `AD-S14` is due before the V08 transaction admits it.
+Check before opening: no reader who still has main volumes to read opens a story on a `PROBABLE` row until a quarantined reader, who takes no part in any literary reading, has compared the story with the text of the later main volumes and confirmed both its story time and the latest disclosure it presupposes. The result is entered here as a boundary and a confidence, without content. If the check leaves doubt, the story stays closed until the next boundary at which it is safe, at the latest after V18.
+
+Result, 2026-12-22: a second quarantined reader read both stories in full and searched V01 to V18 for every item they rely on, 41 for `AD-S14` and 12 for `AD-S16`. Both placements are confirmed: neither story presupposes anything first disclosed after its boundary, and neither falls later than the end of its boundary volume. Qualification for `AD-S14`: six of its items also appear in the main text only after V08. The reader judged them incidental, giving away nothing that a later volume holds back; that is a judgement of significance, not a search result. After `AD-S14` is read, a forecast or a claim of first disclosure that rests on a detail also found there says so and carries no prospective credit. The main volumes were searched, not read cover to cover, so a dependency that shares no name or term with them could have been missed.
 
 Rule: a story is admitted after the later of its story-time position and the latest main-volume disclosure it presupposes. If a principal finds, on reading, that a placement was wrong, the finding is recorded here and in the transaction; the reading is not backdated.
 

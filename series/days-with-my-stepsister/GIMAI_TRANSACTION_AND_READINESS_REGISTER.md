@@ -51,6 +51,7 @@ Displayed text was limited to colophons, extraction statistics, the V01 contents
 | V01 | ACCEPTED | [V01](readings/GIMAI_V01_DEEP_READING.md) | [TX](transactions/GIMAI_TX_V01.md) | なし | 画像の記述の検討：p227とp256以降は主担当だけが開き、検討者は表紙と口絵五点も開いていない。本文の未決：学校で他人として過ごす案の提案者、悠太の語りの身分、年齢の数え方、法律上の兄妹という発言の正確さ、特典の時期 |
 | V02 | ACCEPTED | [V02](readings/GIMAI_V02_DEEP_READING.md) | [TX](transactions/GIMAI_TX_V02.md) | なし | 画像：p261とp262-263の種類は[来歴台帳](GIMAI_SOURCE_INVENTORY_AND_LOCK.md#images-after-the-afterword)で決まり、この項は閉じた（p261は関連商品の広告、p262-263は次の巻の予告）。二つの画像、カバー全体、書店の告知は、V02の参加者の誰も開いていない。表紙、扉、目次、p011、口絵一点の記述は独立した検討を経ていない。本文の未決：火曜に書けなかった一語、栞と亜季子が言わずに終えたことがあるか、電池が切れた経緯、土曜の夕食と十時半の食い違い、学習支援の約束の行方、法律上の関係、特典の時期。V01からの未決も続く。栞の疲れについては言い方が一つ加わったが、V01のため息の理由は不明のまま |
 | V03 | ACCEPTED | [V03](readings/GIMAI_V03_DEEP_READING.md) | [TX](transactions/GIMAI_TX_V03.md) | なし | 検討：再確認の条件を入れた後の文は、置き換えの照合だけを受け、もう一度の検討は経ていない。画像：扉と目次は主担当だけが開いた。カバー全体と書店の告知は開いておらず、p260とp261はV04を読み終えるまで閉じておく。口絵の日記の塗りつぶされた語の判読は、三人が一致する。三人目は先の判読を知っていた。本文の未決：沙季の節の語りの現在、特典の時期、水着と月曜の夕食についての二つの節の食い違い。後の巻が決めうる問いは[主張台帳](GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md#open-questions)のGQ行にある |
+| V04 | ACCEPTED | [V04](readings/GIMAI_V04_DEEP_READING.md) | [TX](transactions/GIMAI_TX_V04.md) | なし | 検討：再確認の条件を入れた後の文は、照合と機械的な検査だけを受け、もう一度の検討は経ていない。画像：扉は主担当だけが開いた。目次の画像と文字画像は、主担当と語り担当だけが開いた。p263、カバー全体、書店の告知は誰も開いておらず、p263はV05を読み終えるまで閉じておく。本文の未決：月曜の沙季の内面、呼び名の「一か月」と日付の食い違い、土曜の授業、藤波の家族の人数、特典の時期。後の巻が決めうる問いは[主張台帳](GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md#open-questions)のGQ行にある |
 
 ## Checkpoints and reviews
 
