@@ -7,7 +7,7 @@ authority_state: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-completion_state: Y3V05_complete_character_monograph_production_in_progress
+completion_state: Y3V05_complete_character_monographs_complete_at_boundary
 source_boundary: Y3V05
 available_inventory_boundary: Y3V05
 completed_sequential_operation: Y3V05
@@ -27,8 +27,10 @@ project_initialization:
   sequential_analysis_lock: OPEN
 character_monographs:
   architecture_status: ADOPTED
-  eligibility_review_status: PERFORMED_THROUGH_Y3V05_INDEX_PENDING
-  production_status: IN_PROGRESS
+  eligibility_review_status: PERFORMED_THROUGH_Y3V05
+  production_status: COMPLETE_AT_BOUNDARY
+  assessed_boundary: Y3V05
+  index: 05 Character Monographs/COTE_CHARACTER_MONOGRAPH_INDEX.md
   required_for: Every character assessed as having sufficient evidence
 macrp_run:
   run_id: COTE-MACRP-R-2026-12-A
@@ -41,7 +43,7 @@ updated_at: '2026-12-22'
 
 The completed narrative-analysis boundary is **Y3V05**. Year 1 and Year 2 are closed at their recorded boundaries; Year 3 remains provisional. Japanese Y3V01–V05 have been read completely, each volume locally locked before the next supplied evidence. The owner authorized the single volume Y3V05 on 2026-12-22. A [forecast from the Y3V04 boundary](06%20Character%20Reconstruction/Prospective%20Validation/COTE_PREDICTION_REGISTER_Y3V05_FROM_Y3V04.md) was frozen before the volume was opened and is scored in the [validation ledger](06%20Character%20Reconstruction/Prospective%20Validation/COTE_PROSPECTIVE_VALIDATION_LEDGER.md). No volume after Y3V05 is authorized. Structural analytical readiness remains OPEN.
 
-The series now requires a detailed individual monograph for **every character with sufficient evidence**, covering known personal history, personality, behavior, written speech, preferences, and a bounded operational model. Eligibility has been assessed through Y3V05, and the portraits are being written and reviewed in run `COTE-MACRP-R-2026-12-A`. The layer is not complete until its index records every qualifying character as complete.
+The series now requires a detailed individual monograph for **every character with sufficient evidence**, covering known personal history, personality, behavior, written speech, preferences, and a bounded operational model. That layer is complete at Y3V05 for the 85 characters assessed: 49 qualify, and each has a reviewed portrait and a tested model; 36 are deferred with their reasons. Start at the [character monograph index](05%20Character%20Monographs/COTE_CHARACTER_MONOGRAPH_INDEX.md). The next volume reopens only the characters it affects.
 
 ## Governing method and architecture
 
@@ -75,8 +77,12 @@ At monograph acceptance, record the question-by-question reading of the portrait
 | Frozen Y3V04 local reading, provisional synthesis, seventeen predecessor ledger homes, evidence, and delivery records | [Through-Y3V04 corpus map](04%20Year%203%20Rolling%20Second%20Pass/COTE_Y3_CORPUS_MAP_THROUGH_Y3V04.md) |
 | Y3V05 local reading, current provisional synthesis, all seventeen cumulative ledger successors, evidence, and delivery records | [Through-Y3V05 corpus map](04%20Year%203%20Rolling%20Second%20Pass/COTE_Y3_CORPUS_MAP_THROUGH_Y3V05.md) |
 | Independent findings, adversarial review and rulings behind the Y3V05 reading (provenance) | [Y3V05 adjudication](08%20Audits%20and%20Manifests/COTE-Y3V05-READING-TRANSACTION/COTE_Y3_V05_ADJUDICATION.md) |
+| Who a character is: 49 portraits through Y3V05, 36 deferrals, names and identifiers | [Character monograph index](05%20Character%20Monographs/COTE_CHARACTER_MONOGRAPH_INDEX.md) |
+| Controlled reconstruction of a character (derivative, never evidence) | The model linked from the index, under the [reconstruction contract](00%20Frameworks%20and%20Methods/COTE_MACRP_INTEGRATION_AND_RECONSTRUCTION_CONTRACT_V1.md); test results and limits in the [validation record](08%20Audits%20and%20Manifests/COTE-MACRP-R-2026-12-A/COTE_CHARACTER_VALIDATION_RECORD.md) |
+| Known faults in earlier documents, checked against the source, and the open evidence queue | [Targeted evidence record](08%20Audits%20and%20Manifests/COTE-MACRP-R-2026-12-A/COTE_MACRP_T_TARGETED_EVIDENCE_RECORD.md) |
 | Inherited state and unchanged longitudinal responsibilities | [Year 3 entering-state and handoff register](04%20Year%203%20Rolling%20Second%20Pass/03%20Rolling%20Ledgers/COTE_Y3_ENTERING_STATE_AND_HANDOFF_REGISTER.md) |
-| Audited available source inventory | [Year 3 bootstrap source manifest](04%20Year%203%20Rolling%20Second%20Pass/00%20Corpus%20Administration/COTE_Y3_BOOTSTRAP_SOURCE_MANIFEST.json) |
+| Current source lock: the admitted Japanese Y3V05 | [Y3V05 source manifest](04%20Year%203%20Rolling%20Second%20Pass/04%20Source%20Maps%20and%20Support/COTE_Y3_V05_SOURCE_MANIFEST.json) |
+| Source inventory as audited before Y3V05 was opened (historical) | [Year 3 bootstrap source manifest](04%20Year%203%20Rolling%20Second%20Pass/00%20Corpus%20Administration/COTE_Y3_BOOTSTRAP_SOURCE_MANIFEST.json) |
 | Frozen Year 2 corpus and earlier-year routes | [Year 2 corpus map](03%20Year%202%20Definitive%20Second%20Pass/05%20Year-Level%20Synthesis/COTE_Y2_00_README_AND_CORPUS_MAP.md) |
 | Frozen integrated Year 2 argument | [Year 2 full synthesis](03%20Year%202%20Definitive%20Second%20Pass/05%20Year-Level%20Synthesis/COTE_Y2_FULL_SYNTHESIS.md) |
 
@@ -84,8 +90,8 @@ This series-level map is the current operational entrypoint from adoption of the
 
 ## Character-monograph work
 
-The [amendment](00%20Frameworks%20and%20Methods/COTE_CHARACTER_MONOGRAPH_ARCHITECTURE_V1.md) defines qualification, required coverage, claim ownership, storage, and modeling limits. The first substantive monograph operation reviews candidates across the completed corpus, including supporting characters and adults, records evidence and domain gaps, and produces the required portraits for qualifying characters within its declared scope. Pending qualifying characters remain explicit production obligations.
+The [amendment](00%20Frameworks%20and%20Methods/COTE_CHARACTER_MONOGRAPH_ARCHITECTURE_V1.md) defines qualification, required coverage, claim ownership, storage, and modeling limits. The first monograph operation, run `COTE-MACRP-R-2026-12-A`, reviewed candidates across the corpus through Y3V05, including supporting characters and adults, and produced a portrait for every one that qualified. No qualifying character is pending.
 
-The prospective home is `05 Character Monographs/`. Its local index is created with substantive eligibility assessments and links to actual monographs as they are completed. No index, candidate decisions, monograph files, or simulations are represented as already delivered by this amendment. Future updates to this current map must route that work when it exists and report its real completion state.
+Portraits and their [index](05%20Character%20Monographs/COTE_CHARACTER_MONOGRAPH_INDEX.md) are in `05 Character Monographs/`, models in `06 Character Reconstruction/Operational Models/`, and reviews, audits and test results in the [run directory](08%20Audits%20and%20Manifests/COTE-MACRP-R-2026-12-A/COTE_MACRP_R_2026_12_A_RUN_RECORD.md). After each new volume, triage every character it touches, update only what changed, and keep this map in step.
 
 Model readiness remains domain- and scenario-specific. Unknown history, preferences, or speech behavior stay unknown; a strong personal portrait is not evidence of universal simulation fidelity. No final Year 3 or all-series synthesis is implied by this new layer.
