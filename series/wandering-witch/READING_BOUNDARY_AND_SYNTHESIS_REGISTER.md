@@ -2,7 +2,7 @@
 title: "Wandering Witch — Reading Boundary and Synthesis Register"
 artifact_id: WW_BOUNDARY_REGISTER
 artifact_type: reading_boundary_synthesis_register
-version: "1.10"
+version: "1.11"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -338,3 +338,4 @@ Append operation results with their actual input boundary. Preserve earlier hold
 | WW-BH-015 | 2026-12-23 | Recorded the second correction batch of the checkpoint WW-CP-01, made after the character monographs | High-water mark WW-MAIN-V05; the checkpoint document stays frozen, and its errors are named in the list of errors in frozen files of the evidence register; run active; no gate opened and no scope change |
 | WW-BH-016 | 2026-12-23 | Principal closeout of WW-TX-0006: set the closed values of its transaction row (state, entry declarations, exit frontier, dossier); the row added at admission was updated, not repeated; the V06 edges were written to [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md) of the atlas, and no register was divided | High-water mark WW-MAIN-V06; next candidate WW-MAIN-V07; run active; no scope change; no new role gap; model cells and the coordinator's validation result in the record left for the coordinator |
 | WW-BH-017 | 2026-12-23 | Coordinator closeout of WW-TX-0006: filled the record's model cells and validation result, set verified quotation states in the V06 annex, corrected the entrypoint's sentence on character studies | High-water mark WW-MAIN-V06; next candidate WW-MAIN-V07; run active; no scope change |
+| WW-BH-018 | 2026-12-23 | Coordinator divided the story atlas again before WW-MAIN-V07, as WW-GR-0004 (4) requires: the blocks WW-X-0301 to 1226 stand in [part 3](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_03.md), an index in their old place | High-water mark WW-MAIN-V06; no analytical change; run active; no scope change |

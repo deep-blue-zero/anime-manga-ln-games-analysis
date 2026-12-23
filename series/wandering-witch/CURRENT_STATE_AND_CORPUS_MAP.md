@@ -2,7 +2,7 @@
 title: "Wandering Witch — Current State and Corpus Map"
 artifact_id: WW_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.10"
+version: "1.11"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -57,7 +57,7 @@ Begin here, then read the [analytical method](WW_ANALYTICAL_METHOD.md) and [synt
 | Initialized artifact | Responsibility |
 |---|---|
 | [Source and edition register](SOURCE_AND_EDITION_REGISTER.md) | Verified receipts for twenty-seven primary witnesses and five archived copies; retained audit-history contradiction; main/original/archived-copy partition; locator grammar |
-| [Story, disclosure and recurrence atlas](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS.md) and its [part 02](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md), which holds the recurrence edges from WW-MAIN-V05 on | Local narrative boundaries, chronology, knowledge, local rule systems and cautiously evidenced recurrence |
+| [Story, disclosure and recurrence atlas](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS.md) and its [part 02](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md), which holds the recurrence edges from WW-MAIN-V05 on, and [part 03](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_03.md), which holds those of WW-MAIN-V01 to V04 | Local narrative boundaries, chronology, knowledge, local rule systems and cautiously evidenced recurrence |
 | [Persona, relationship and voice ledger](PERSONA_RELATIONSHIP_AND_VOICE_LEDGER.md) | Named subjects as discovered, self-presentation, directed ties, Japanese expression and ordinary-life controls |
 | [Evidence, argument and revision register](EVIDENCE_ARGUMENT_AND_REVISION_REGISTER.md) | Deterministic evidence, competing local/cross-series arguments, revision and forecast history |
 | [Reading boundary and synthesis register](READING_BOUNDARY_AND_SYNTHESIS_REGISTER.md) | Unit transactions, freezes, role gaps, convergence, independent evaluation and full-output handoff |

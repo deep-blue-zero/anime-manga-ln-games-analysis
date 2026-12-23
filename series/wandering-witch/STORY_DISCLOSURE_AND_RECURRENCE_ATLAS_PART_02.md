@@ -3,13 +3,13 @@ title: "Wandering Witch — Story, Disclosure and Recurrence Atlas, Part 2: Recu
 artifact_id: WW_STORY_ATLAS_PART_02
 artifact_type: story_disclosure_recurrence_atlas_part
 part_of: WW_STORY_ATLAS
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
-authority_scope: "Full recurrence edges (WW-X) from WW-MAIN-V05 on, with the authority of the whole atlas; schemas, constraints, indexes and earlier edges are in the main file"
+authority_scope: "Full recurrence edges (WW-X) from WW-MAIN-V05 on, with the authority of the whole atlas; schemas, constraints and indexes are in the main file, earlier edges in part 3"
 source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004), WW-MAIN-V05 (WW-WV-0005) and WW-MAIN-V06 (WW-WV-0006) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 07–25 and the 2014 Upper and Lower editions unadmitted"
 created: 2026-12-23
 last_updated: 2026-12-23
@@ -17,7 +17,7 @@ last_updated: 2026-12-23
 
 # Story, disclosure and recurrence atlas, part 2
 
-This file is part 2 of the [story, disclosure and recurrence atlas](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS.md) and carries the same authority. It holds the full `WW-X` blocks from WW-MAIN-V05 on. The schemas, the closed list of relation types, the rules for updating, the `WW-T` blocks, the unit, rule and endpoint indexes, the edges WW-X-0301 to WW-X-1226 and the history of the whole register are in the main file.
+This file is part 2 of the [story, disclosure and recurrence atlas](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS.md) and carries the same authority. It holds the full `WW-X` blocks from WW-MAIN-V05 on. The schemas, the closed list of relation types, the rules for updating, the `WW-T` blocks, the unit, rule and endpoint indexes and the history of the whole register are in the main file. The edges WW-X-0301 to WW-X-1226 are in [part 3](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_03.md).
 
 ## Recurrence edges (WW-X), continued
 
