@@ -29,15 +29,15 @@ project_initialization:
     - GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md
     - GIMAI_TRANSACTION_AND_READINESS_REGISTER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: V16
+  next_permitted_operation: V17
 sequential_execution:
   run_id: GIMAI-RUN-01
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V18
-  committed_high_water_mark: V15
-  next_candidate_operation: V16
+  committed_high_water_mark: V16
+  next_candidate_operation: V17
   confirmation_between_units: false
   run_state: active
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
@@ -49,7 +49,7 @@ do_not_use_as_literary_evidence: true
 
 Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/days-with-my-stepsister/`. Original-language light-novel project.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `GIMAI-RUN-01` is active: a continuous sequential reading of V01 through V18, one volume per transaction. The committed high-water mark is **V15**. The next operation is V16.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `GIMAI-RUN-01` is active: a continuous sequential reading of V01 through V18, one volume per transaction. The committed high-water mark is **V16**. The next operation is V17.
 
 ## Read in this order
 
@@ -81,6 +81,7 @@ Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/da
 | AD-S16 (after V13) | [supplemental reading](readings/GIMAI_AD_S16_SUPPLEMENTAL_READING.md) | [section of the V13 record](transactions/GIMAI_TX_V13.md#side-story-ad-s16) |
 | V14 | [deep reading](readings/GIMAI_V14_DEEP_READING.md) | [record](transactions/GIMAI_TX_V14.md) |
 | V15 | [deep reading](readings/GIMAI_V15_DEEP_READING.md) | [record](transactions/GIMAI_TX_V15.md) |
+| V16 | [deep reading](readings/GIMAI_V16_DEEP_READING.md) | [record](transactions/GIMAI_TX_V16.md) |
 
 Readings are in English. Those of V01 to V06 were accepted in Japanese; a complete English version stands first in each, with the accepted text unchanged below it ([versions and checks](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#english-versions-of-the-accepted-readings)). From V07 they are written in English only. Every reading was made by participants who declared general prior knowledge of the franchise, so forecasts carry little or no prospective credit; each record states the exposure.
 
