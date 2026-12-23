@@ -2,11 +2,11 @@
 title: Manga / Anime Analytical Handoff and Integration Contract
 artifact_id: MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT
 artifact_type: analytical_handoff_integration_contract
-version: "1.3"
+version: "1.4"
 status: canonical
-scope: cross-session analytical transfer, evidence-state preservation, receipt, integration acceptance, and the named-subject and referential-clarity standard for analytical prose
+scope: cross-session analytical transfer, evidence-state preservation, receipt, integration acceptance, and analytical language, quotation, register and referential clarity
 created: 2026-09-13
-last_updated: 2026-11-15
+last_updated: 2026-12-23
 maintainer: ChatGPT + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -135,7 +135,7 @@ The receiving analyst may revise supported conclusions, but must identify a reas
 
 Before handoff, the producer verifies that delivered files exist, their identities and target paths are explicit, scope and limitations match actual work, output hashes/counts match the package, and pending obligations have a next owner.
 
-Read back the final delivered documents. Check for truncation, broken tables, missing sections, unresolved placeholders, corrupted names, unsupported locators, and accidental inclusion of internal operational material. Perform the name-and-reference check in section 15.6 on substantial analytical prose. Record known defects rather than passing them off as completed work.
+Read back the final delivered documents. Check for truncation, broken tables, missing sections, unresolved placeholders, corrupted names, unsupported locators, and accidental inclusion of internal operational material. Perform the editorial check in section 15.6 on substantial analytical prose. Record known defects rather than passing them off as completed work.
 
 A brief synopsis is useful as navigation, but must accompany rather than replace substantive outputs. The packet should say what must not be redone and what must still be tested.
 
@@ -161,7 +161,7 @@ The exact-head check required for publication is separate from a file hash. A ma
 
 ## 11. Semantic acceptance criteria
 
-Acceptance must evaluate the artifact's actual responsibility, not only syntax or length. At minimum check source-boundary accuracy, traceable consequential claims, epistemic distinctions, state/relationship specificity where relevant, counterevidence, required-channel closure, consistency with current eligible corpus state, preservation of incoming analytical substance, and, for substantial analytical prose, the named-subject and referential-clarity standard in section 15.
+Acceptance must evaluate the artifact's actual responsibility, not only syntax or length. At minimum check source-boundary accuracy, traceable consequential claims, epistemic distinctions, state/relationship specificity where relevant, counterevidence, required-channel closure, consistency with current eligible corpus state, preservation of incoming analytical substance, and, for substantial analytical prose, the complete writing standard in section 15.
 
 A full raw-source reread is not universally required. Verify the sources needed for high-impact new claims, quotations, contested conclusions, suspect locators, and representative checks appropriate to the artifact. Record the review scope; do not imply exhaustive verification when only a bounded audit was performed.
 
@@ -195,7 +195,9 @@ A handoff is inadequate when it supplies only a summary of a substantial monogra
 
 Repair the missing component or deliver truthfully bounded work. Do not solve a transfer defect by inventing evidence or flattening the analysis until it fits a convenient payload.
 
-## 15. Named subjects and referential clarity in analytical prose
+<a id="15-named-subjects-and-referential-clarity-in-analytical-prose"></a>
+
+## 15. Analytical language, quotations, register and referential clarity
 
 > **Analyze characters as identifiable individuals, not interchangeable narrative functions. Keep a role when it explains the story; keep anonymity when the source requires it.**
 
@@ -237,16 +239,49 @@ Where existing authority and protections permit the edit, a repair that only res
 
 ### 15.6 Editorial verification before semantic acceptance, authority promotion, or integration
 
-Before semantic acceptance, authority promotion, or integration of substantial analytical prose, perform a bounded name-and-reference check:
+Before semantic acceptance, authority promotion, or integration of substantial analytical prose, perform a bounded editorial check. Include the following name-and-reference check and review the same sample against sections 15.7–15.10.
 
 1. Sample the introduction or synopsis, at least one substantial middle section, and the concluding synthesis or exit state. For long, character-intensive documents, extend the sample to every major relationship and any section where actors could be confused.
 2. Ask: are known people consistently identifiable; are titles serving a purpose; is anyone reduced to a recurring archetype or functional label; are pronouns unambiguous; is concealment preserved where the source requires it; are speaker, thinker and recipient correctly attributed; does each description respect its knowledge boundary?
-3. Classify material findings as `JUSTIFIED_ROLE_REFERENCE`, `SOURCE_REQUIRED_ANONYMITY`, `KNOWLEDGE_BOUNDARY_REQUIRED`, `UNNECESSARY_GENERICIZATION`, `AMBIGUOUS_REFERENT` or `INCORRECT_IDENTITY_OR_ATTRIBUTION`, and repair only supported defects.
-4. Record the sampled scope and material findings in the producer closeout, acceptance or integration record.
+3. Classify material name and reference findings as `JUSTIFIED_ROLE_REFERENCE`, `SOURCE_REQUIRED_ANONYMITY`, `KNOWLEDGE_BOUNDARY_REQUIRED`, `UNNECESSARY_GENERICIZATION`, `AMBIGUOUS_REFERENT` or `INCORRECT_IDENTITY_OR_ATTRIBUTION`, and repair only supported defects.
+4. Check the language of exposition and the register appropriate to the artifact. Can a reader identify the evidence for each consequential inference in the sample? Include a quotation and its English rendering if present, extending the sample as needed. Check accuracy, attribution and any ambiguity that affects the argument. Section 11's source verification requirements still apply.
+5. Record the sampled scope, material findings and their disposition in the existing producer closeout, acceptance or integration record. Use the classifications in step 3 for name and reference findings only. Describe other issues in plain language. Correct material departures before acceptance or record the affected work as pending.
 
 A mechanical scanner may list candidate labels for review. It must not certify correctness by frequency counts, and it must not perform automatic substitution. The check requires human-readable semantic judgment.
 
+### 15.7 Language of analysis
+
+Write analytical exposition in English, including descriptive headings, summaries, arguments, conclusions and analytical commentary in tables and ledgers. Inspect sources directly in the languages and editions the project admits. The publication language imposes no translation step on source inspection. Retain canonical names, original titles, locators, identifiers and controlled vocabulary. Gloss significant foreign terms in English on first use.
+
+### 15.8 Quotations and translation
+
+Quote the verified wording of the source actually inspected. Follow each non-English direct quotation immediately with a parenthetical English translation. For example, an illustrative Japanese phrase is 「仕方がない」 (“It can't be helped”). English quotations need no duplicate rendering. Keep quotations brief, attributable and traceable under the project's citation and publication rules.
+
+Distinguish verbatim evidence from paraphrase and reconstruction. Identify a borrowed translation by edition or track. A single document-level note may identify analyst translations throughout. If only a localization is available, identify it and limit the claim accordingly. Never back-translate to supply an unattested original or silently substitute subtitles for spoken dialogue.
+
+Where an interpretation turns on register, wordplay, forms of address or an omitted subject, explain what the English rendering loses. Preserve plausible alternatives when the wording leaves a consequential question open. A choice made in translation cannot independently establish the interpretation it assumes.
+
+### 15.9 Register by analytical purpose
+
+Use clear academic prose in episode, chapter, volume and equivalent sequential readings. Identify what the source shows, who perceives or reports it, and how the evidence supports the interpretation. Qualify uncertain motives and address credible alternatives when they affect the conclusion. A useful test is whether a later reader could identify what evidence would change the judgment.
+
+For example, if a scene shows a speaker pausing before an answer, describe the timing and context. Explain what supports an inference of reluctance and whether another explanation remains plausible. Avoid narrating an inferred private struggle as an observed event.
+
+Monographs and syntheses may develop a more expansive critical voice. Keep audiovisual observations precise, ledger entries concise and operational models explicit about behavior and conditions. Figurative language may clarify an argument but cannot supply missing evidence. No uniform outline, jargon, sentence pattern or per-claim label is required.
+
+### 15.10 Applicability and preservation
+
+Apply these conventions to new analytical prose and substantive revisions, including work still awaiting initial acceptance. Limit review of previously accepted work to the revised scope. An explicit owner instruction may specify an exception for a named output. Record its scope in the existing project or acceptance record. The language of a source or earlier reading alone creates no exception.
+
+Source transcripts, raw evidence fields, machine syntax and creative passages retain their own conventions. The surrounding analysis follows this standard. Existing restrictions on source publication remain in force.
+
+This amendment requires no retrospective conversion and grants no edit authority. Respect section 15.5 and all existing freezes. In separately authorized translations, preserve claims, uncertainty, dissent, evidence locators and the original knowledge boundary. Record substantive reinterpretation separately under section 7 and the applicable correction procedure.
+
 ## Changelog
+
+### v1.4 - 2026-12-23 - Analytical writing conventions
+
+Extends section 15 and its existing editorial review to cover exposition, translation fidelity and register. Preserves sections 15.1–15.5 and the prior section 15 anchor.
 
 ### v1.3 - 2026-11-15 - Multi-agent source reading
 
