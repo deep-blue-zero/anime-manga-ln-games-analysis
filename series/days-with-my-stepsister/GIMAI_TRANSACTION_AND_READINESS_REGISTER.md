@@ -9,7 +9,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GIMAI-INITIAL
 authority_scope: "Bootstrap record, gate decisions, transaction rows, checkpoints and open obligations"
-source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and commentary excluded"
+source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and external commentary excluded; the author's essays in AD are a separate creator-statement lane, never evidence about a character"
 created: 2026-12-22
 last_updated: 2026-12-22
 do_not_use_as_literary_evidence: true
@@ -49,6 +49,7 @@ Displayed text was limited to colophons, extraction statistics, the V01 contents
 | Unit | State | Reading | Record | Side stories admitted | Open obligations |
 |---|---|---|---|---|---|
 | V01 | ACCEPTED | [V01](readings/GIMAI_V01_DEEP_READING.md) | [TX](transactions/GIMAI_TX_V01.md) | なし | 画像の記述の検討：p227とp256以降は主担当だけが開き、検討者は表紙と口絵五点も開いていない。本文の未決：学校で他人として過ごす案の提案者、悠太の語りの身分、年齢の数え方、法律上の兄妹という発言の正確さ、特典の時期 |
+| V02 | ACCEPTED | [V02](readings/GIMAI_V02_DEEP_READING.md) | [TX](transactions/GIMAI_TX_V02.md) | なし | 画像：p261、p262-263、カバー全体、書店の告知は誰も開いていない。表紙、扉、目次、p011、口絵一点の記述は独立した検討を経ていない。本文の未決：火曜に書けなかった一語、栞と亜季子が言いかけたこと、電池が切れた経緯、土曜の夕食と十時半の食い違い、学習支援の約束の行方、法律上の関係、特典の時期。V01からの未決も続く。栞の疲れについては言い方が一つ加わったが、V01のため息の理由は不明のまま |
 
 ## Checkpoints and reviews
 
@@ -56,6 +57,8 @@ Scheduled by [architecture section 9](GIMAI_SYNTHESIS_ARCHITECTURE.md#9-checkpoi
 
 | Boundary | Date | Finding | Change made |
 |---|---|---|---|
+| V02 | 2026-12-22 | The method captures what the source offers, and no blocker was found. Evidence reaches its ledgers except open questions, which had no identifiers or closure. All claims concern the two leads, and the ordinary-life and voice tables hold little on other people, although the readings do. Both reviews found novelty claims contradicted by the text, motives stated too firmly, everyday evidence omitted, and new errors introduced by corrections. Participants had no permission to search earlier volumes, and the sequence had no recheck step. The V01 claim rows nearly doubled in length in one volume. Assessment by the V02 reviewer from the two records and the ledgers; no volume was reread | From V03: targeted searches of admitted earlier volumes; a test of novelty, exclusivity and motive statements before review; corrections checked as new text; acceptance only after the recheck conditions close; an open-questions table; ledger rows that state the current position, with replaced wording kept in a dated history; ordinary-life, voice and tie rows for secondary people. Architecture 1.1 amends sections 5, 6 and 7. Existing rows are folded at V06, V12 and V18. Method and specialist roles unchanged |
+| Published foundation and V01 | 2026-12-22 | Review comments on [the first pull request](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1048): side-story placement needs a check for later disclosures before a prospective reader opens a story; closure of a side story was not spelled out; "commentary excluded" conflicted with the scheduled essays; some V01 knowledge rows stated testimony or non-disclosure as fact; the counting rule of GF-008 was not reproducible | Source lock: quarantined check before opening a `PROBABLE` story. Architecture sections 2 and 6 amended. Scope wording aligned. The ledger points were tested against the source; the result is in the [V02 record](transactions/GIMAI_TX_V02.md) |
 
 ## Later stages
 

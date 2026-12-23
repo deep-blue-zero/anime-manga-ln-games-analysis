@@ -9,7 +9,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GIMAI-INITIAL
 authority_scope: "Witness identity, structural coverage, admission points and locator rules"
-source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and commentary excluded"
+source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and external commentary excluded; the author's essays in AD are a separate creator-statement lane, never evidence about a character"
 created: 2026-12-22
 last_updated: 2026-12-22
 do_not_use_as_literary_evidence: true
@@ -94,7 +94,9 @@ The volume holds sixteen items. Two are fiction with a place in the story. The o
 
 Items are numbered in print order; the characters exclude ruby and image marks. The essays could be scheduled by the volume they depend on, but an author explaining a passage would steer every later reading of the same people. They are therefore held until the V18 reading is frozen, then analysed together as creator commentary: evidence of the author's stated intention, compared with what the readings found, and never used to settle what a character felt. Cover, contents page, title pages and colour plates of AD are withheld until then, except images inside the two stories.
 
-The placement reader read AD in full but only searched the main volumes, so an earlier dependency could have been missed; that is why several rows are `PROBABLE`. A comparison for repeated passages found quotations and single shared lines, and no duplicated text.
+The placement reader read AD in full but only searched the main volumes, so a dependency on a later disclosure could have been missed; that is why several rows are `PROBABLE`. A comparison for repeated passages found quotations and single shared lines, and no duplicated text.
+
+Check before opening: no reader who still has main volumes to read opens a story on a `PROBABLE` row until a quarantined reader, who takes no part in any literary reading, has compared the story with the text of the later main volumes and confirmed both its story time and the latest disclosure it presupposes. The result is entered here as a boundary and a confidence, without content. If the check leaves doubt, the story stays closed until the next boundary at which it is safe, at the latest after V18. The check for `AD-S14` is due before the V08 transaction admits it.
 
 Rule: a story is admitted after the later of its story-time position and the latest main-volume disclosure it presupposes. If a principal finds, on reading, that a placement was wrong, the finding is recorded here and in the transaction; the reading is not backdated.
 
