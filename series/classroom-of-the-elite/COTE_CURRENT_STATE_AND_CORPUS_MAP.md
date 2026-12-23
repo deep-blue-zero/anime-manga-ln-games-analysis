@@ -7,13 +7,13 @@ authority_state: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-completion_state: Y3V04_complete_character_monograph_layer_adopted_unpopulated
-source_boundary: Y3V04
+completion_state: Y3V05_complete_character_monograph_production_in_progress
+source_boundary: Y3V05
 available_inventory_boundary: Y3V05
-completed_sequential_operation: Y3V04
-next_sequential_operation: Y3V05
-continuation_authorized: true
-execution_mode: sequential_range
+completed_sequential_operation: Y3V05
+next_sequential_operation: null
+continuation_authorized: false
+execution_mode: completed_sequential_range
 authorized_start: Y3V05
 authorized_end: Y3V05
 SEQUENTIAL_ANALYSIS_LOCK: OPEN
@@ -27,8 +27,8 @@ project_initialization:
   sequential_analysis_lock: OPEN
 character_monographs:
   architecture_status: ADOPTED
-  eligibility_review_status: NOT_YET_PERFORMED
-  production_status: NOT_YET_STARTED
+  eligibility_review_status: PERFORMED_THROUGH_Y3V05_INDEX_PENDING
+  production_status: IN_PROGRESS
   required_for: Every character assessed as having sufficient evidence
 macrp_run:
   run_id: COTE-MACRP-R-2026-12-A
@@ -39,9 +39,9 @@ updated_at: '2026-12-22'
 
 # Classroom of the Elite — Current series state and corpus map
 
-The completed narrative-analysis boundary is **Y3V04**. Year 1 and Year 2 are closed at their recorded boundaries; Year 3 remains provisional. Japanese Y3V01–V04 have been read completely. The authorized sequential range Y3V02–Y3V04 is complete, with each predecessor locally locked before the next volume supplied evidence. The owner authorized one further volume, **Y3V05**, on 2026-12-22. It has not yet been read: a [forecast from the Y3V04 boundary](06%20Character%20Reconstruction/Prospective%20Validation/COTE_PREDICTION_REGISTER_Y3V05_FROM_Y3V04.md) was frozen first. No volume after Y3V05 is authorized.
+The completed narrative-analysis boundary is **Y3V05**. Year 1 and Year 2 are closed at their recorded boundaries; Year 3 remains provisional. Japanese Y3V01–V05 have been read completely, each volume locally locked before the next supplied evidence. The owner authorized the single volume Y3V05 on 2026-12-22. A [forecast from the Y3V04 boundary](06%20Character%20Reconstruction/Prospective%20Validation/COTE_PREDICTION_REGISTER_Y3V05_FROM_Y3V04.md) was frozen before the volume was opened and is scored in the [validation ledger](06%20Character%20Reconstruction/Prospective%20Validation/COTE_PROSPECTIVE_VALIDATION_LEDGER.md). No volume after Y3V05 is authorized. Structural analytical readiness remains OPEN.
 
-The series now requires a detailed individual monograph for **every character with sufficient evidence**, covering known personal history, personality, behavior, written speech, preferences, and a bounded operational model. The requirement is adopted; the systematic eligibility review and monograph production have not yet occurred. No character is recorded as qualified or rejected merely by adopting the rule.
+The series now requires a detailed individual monograph for **every character with sufficient evidence**, covering known personal history, personality, behavior, written speech, preferences, and a bounded operational model. Eligibility has been assessed through Y3V05, and the portraits are being written and reviewed in run `COTE-MACRP-R-2026-12-A`. The layer is not complete until its index records every qualifying character as complete.
 
 ## Governing method and architecture
 
@@ -72,7 +72,9 @@ At monograph acceptance, record the question-by-question reading of the portrait
 | Frozen Y3V01 local reading, provisional synthesis, seventeen predecessor ledger homes, evidence, and delivery records | [Through-Y3V01 corpus map](04%20Year%203%20Rolling%20Second%20Pass/COTE_Y3_CURRENT_STATE_AND_CORPUS_MAP.md) |
 | Frozen Y3V02 local reading, provisional synthesis, seventeen predecessor ledger homes, evidence, and delivery records | [Through-Y3V02 corpus map](04%20Year%203%20Rolling%20Second%20Pass/COTE_Y3_CORPUS_MAP_THROUGH_Y3V02.md) |
 | Frozen Y3V03 local reading, provisional synthesis, seventeen predecessor ledger homes, evidence, and delivery records | [Through-Y3V03 corpus map](04%20Year%203%20Rolling%20Second%20Pass/COTE_Y3_CORPUS_MAP_THROUGH_Y3V03.md) |
-| Y3V04 local reading, current provisional synthesis, all seventeen cumulative ledger successors, evidence, and delivery records | [Through-Y3V04 corpus map](04%20Year%203%20Rolling%20Second%20Pass/COTE_Y3_CORPUS_MAP_THROUGH_Y3V04.md) |
+| Frozen Y3V04 local reading, provisional synthesis, seventeen predecessor ledger homes, evidence, and delivery records | [Through-Y3V04 corpus map](04%20Year%203%20Rolling%20Second%20Pass/COTE_Y3_CORPUS_MAP_THROUGH_Y3V04.md) |
+| Y3V05 local reading, current provisional synthesis, all seventeen cumulative ledger successors, evidence, and delivery records | [Through-Y3V05 corpus map](04%20Year%203%20Rolling%20Second%20Pass/COTE_Y3_CORPUS_MAP_THROUGH_Y3V05.md) |
+| Independent findings, adversarial review and rulings behind the Y3V05 reading (provenance) | [Y3V05 adjudication](08%20Audits%20and%20Manifests/COTE-Y3V05-READING-TRANSACTION/COTE_Y3_V05_ADJUDICATION.md) |
 | Inherited state and unchanged longitudinal responsibilities | [Year 3 entering-state and handoff register](04%20Year%203%20Rolling%20Second%20Pass/03%20Rolling%20Ledgers/COTE_Y3_ENTERING_STATE_AND_HANDOFF_REGISTER.md) |
 | Audited available source inventory | [Year 3 bootstrap source manifest](04%20Year%203%20Rolling%20Second%20Pass/00%20Corpus%20Administration/COTE_Y3_BOOTSTRAP_SOURCE_MANIFEST.json) |
 | Frozen Year 2 corpus and earlier-year routes | [Year 2 corpus map](03%20Year%202%20Definitive%20Second%20Pass/05%20Year-Level%20Synthesis/COTE_Y2_00_README_AND_CORPUS_MAP.md) |

@@ -79,7 +79,7 @@ The following tokens have no registry entity yet:
 
 | Group | Tokens |
 |---|---|
-| Horikita-origin class | `KUSHIDA_KIKYO`, `HIRATA_YOSUKE`, `SUDO_KEN`, `SATO_MAYA`, `MATSUSHITA_CHIAKI`, `HASEBE_HARUKA`, `MIYAKE_AKITO`, `YUKIMURA_TERUHIKO` (alias Keisei), `SAKURA_AIRI`, `IKE_KANJI`, `SHINOHARA_SATSUKI`, `ONODERA_KAYANO`, `WANG_MEI_YU` (alias Mii-chan) |
+| Horikita-origin class | `KUSHIDA_KIKYO`, `HIRATA_YOSUKE`, `SUDO_KEN`, `SATO_MAYA`, `MATSUSHITA_CHIAKI`, `HASEBE_HARUKA`, `MIYAKE_AKITO`, `YUKIMURA_TERUHIKO` (alias Keisei), `SAKURA_AIRI`, `IKE_KANJI`, `SHINOHARA_SATSUKI`, `ONODERA_KAYANO`, `WANG_MEIYU` (alias Mii-chan) |
 | Ryūen-origin class | `SHIINA_HIYORI`, `IBUKI_MIO`, `ISHIZAKI_DAICHI`, `YAMADA_ALBERT`, `KATSURAGI_KOHEI` (transferred in) |
 | Ichinose-origin class | `KANZAKI_RYUJI`, `HIMENO_YUKI` |
 | Sakayanagi-origin class | `HASHIMOTO_MASAYOSHI`, `KITO_HAYATO`, `KAMURO_MASUMI`, `YAMAMURA_MIKI`, `MORISHITA_AI`, `SHIRAISHI_ASUKA`, `NISHIKAWA_RYOKO`, `SANADA_KOSEI`, `YOSHIDA` |

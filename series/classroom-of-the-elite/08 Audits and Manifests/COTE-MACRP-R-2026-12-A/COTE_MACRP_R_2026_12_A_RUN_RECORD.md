@@ -15,9 +15,9 @@ macrp_protocol_version: "1.1"
 
 ## 1. Start here
 
-**Current stage and state:** 1 Configuration and baseline / IN_PROGRESS
+**Current stage and state:** 3 Independent findings and portrait drafting / IN_PROGRESS
 
-**Next authorized action:** complete the separate Y3V05 sequential reading, then reconcile character evidence through Y3V05.
+**Next authorized action:** finish the drafts, independent reviews and sealed-probe validation, then promote accepted portraits. Drafts are held outside the repository until reviewed.
 
 **Open blockers and holds:** none.
 
@@ -47,7 +47,7 @@ macrp_run:
 | Configure or execute | Execute |
 | Subjects | Selection rule: every character the eligibility review records as qualified |
 | States | `@Y1`, `@Y2`, `@Y3V04`, `@Y3V05` |
-| Source boundary | Admitted Japanese corpus through Y3V04 at baseline. Y3V05 enters only through its own sequential reading and is an unintegrated delta until that reading is on `main` |
+| Source boundary | Admitted Japanese corpus through Y3V04 at baseline. Y3V05 entered only through its own sequential reading and is an unintegrated delta until that reading is on `main` |
 | Workstreams | All twelve |
 | Write paths | `00 Frameworks and Methods/` (one new amendment), `04 Year 3 Rolling Second Pass/` (new Y3V05 successors), `05 Character Monographs/`, `06 Character Reconstruction/`, this directory and the entrypoint |
 | Stop conditions | Protocol Section 15; the owner's standing pause at 95 percent of weekly model usage |
@@ -74,4 +74,6 @@ MACRP-F is outside this authorization.
 
 | Stage | State | Next action |
 |---|---|---|
-| 1 Configuration, amendment and forecast freeze | READY_FOR_HANDOFF | Open Y3V05 only after this tranche is pushed |
+| 1 Configuration, amendment and forecast freeze | COMPLETE | Commit `b9391c6adc72339a0b5961ce4ae000646668a673`, pushed before Y3V05 was opened |
+| 2 Separate Y3V05 sequential reading | COMPLETE_LOCALLY | [Delivery audit](../../04%20Year%203%20Rolling%20Second%20Pass/00%20Corpus%20Administration/COTE_Y3_V05_DELIVERY_AUDIT.md); an unintegrated delta until merged |
+| 3 Eligibility and drafting | IN_PROGRESS | 85 characters assessed: 49 qualified, 36 deferred |
