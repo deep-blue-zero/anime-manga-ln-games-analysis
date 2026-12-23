@@ -5,7 +5,7 @@ artifact_type: character_reconstruction_model_specification
 artifact_role: repository_level_representation_and_interoperability_standard
 version: "1.0"
 status: canonical
-scope: representation, serialization, organization, retrieval, validation records and maintenance of character reconstruction models, in any medium
+scope: representation, serialization, organization, retrieval, application records, validation records and maintenance of character reconstruction models, in any medium
 authority_scope: representation_of_reconstruction_models_only
 adoption: recommended_for_new_reconstruction_architectures_optional_for_existing_projects
 project_local_authority: false
@@ -41,7 +41,7 @@ Companions, neither of them normative: [worked examples](UNIFIED_CHARACTER_RECON
 |---|---|
 | How a character is analyzed: evidence classes, layers, rule maturity, confidence, distance, tests, failure modes | [Generic character reconstruction method](GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md) (below, "the Method"), or the project's adapted method |
 | How a multi-agent pass is authorized, run, reconciled, tested and accepted | [MACRP protocol](../source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md) |
-| **How a model is represented, serialized, linked, retrieved, versioned and migrated** | **This specification** |
+| **How a model is represented, serialized, linked, retrieved, applied, versioned and migrated** | **This specification** |
 | How well the corpus supports reconstructing a character: tiers, dimension grades, scenario readiness | [Capability specification](../../characters/RECONSTRUCTION_CAPABILITY_SPEC.md) and [its maintenance policy](../policies/CHARACTER_RECONSTRUCTION_MAINTENANCE.md) |
 | Which artifact is current | [Artifact authority](../../characters/README.md#artifact-authority) and the [archive authority policy](../source-policies/ARCHIVE_AUTHORITY_AND_SUPERSESSION_POLICY.md) |
 | What a source is, who admitted it, which lanes can support which claims | The project's source register, the [initiation policy](../source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md) and the [inspection-lane policy](../source-policies/MANGA_ANIME_MEDIUM_AND_INSPECTION_LANE_ROUTING_POLICY.md) |
@@ -49,6 +49,20 @@ Companions, neither of them normative: [worked examples](UNIFIED_CHARACTER_RECON
 | The integrated literary portrait | The [character monograph](../source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md#self-contained-character-monograph-standard) |
 
 A UCRM model is derived use under Method Section 1. It originates no literary claim. A new interpretation is accepted in its analytical home first, and the model follows (MACRP Section 9.3). Scenario outputs, simulated scenes and generated dialogue are derivative and are never evidence.
+
+### 1.1 Who needs which part
+
+| Task | What to read here |
+|---|---|
+| Sequential reading of a source, or writing a character monograph | Nothing, by default |
+| Choosing a model format for an architecture or a run | Sections 1 to 5, 24 and 25 |
+| Writing, converting or revising a model | All of it |
+| Checking structure or provenance | Sections 3 to 17, 18.4 and 19 to 24 |
+| Preparing context from an existing model (the **operator**) | Sections 8 to 10, 12 to 15, 17 and 18, and Method Section 11 on distance |
+| Answering a scenario from prepared context (the **respondent**) | The package, which carries the parts of Section 18 that a respondent needs |
+| Building tools | All of it, with the worked examples |
+
+The operator finds the model, confirms its standing through the repository's own authority rules, states the query, assembles the package and keeps the operator part. The respondent answers from the respondent part. If one agent does both jobs, its answer is recorded as given with sight of the operator part. This table removes nothing that [agent routing](../AGENT_ROUTING.md) requires, and adds no reading to any other task.
 
 ## 2. Precedence
 
@@ -58,7 +72,7 @@ A UCRM model is derived use under Method Section 1. It originates no literary cl
 4. A model that declares no conformance is governed by its project's own convention, unchanged.
 5. If this specification appears to conflict with a document it says governs a subject, that document prevails. Record the conflict through the [checklist's correction procedure](../policies/CHANGE_INTEGRATION_CHECKLIST.md#analytical-corrections-and-procedural-conflicts). Do not resolve it silently.
 
-## 3. Nine things that are recorded separately
+## 3. Ten things that are recorded separately
 
 Each answers a different question. A value of one MUST NOT be inferred from, or displayed as, a value of another.
 
@@ -70,6 +84,7 @@ Each answers a different question. A value of one MUST NOT be inferred from, or 
 | Confidence | How sure is the analysis, at that distance? | `HIGH`, `MODERATE`, `LOW`, `OPEN` (Method Section 11) | `support[].confidence` |
 | Evidence sufficiency | What does the evidence cover? | Coverage states (Section 8) | `coverage` |
 | Scenario determinacy | How many response families remain, in this scenario? | Section 18 | A scenario application, never a rule |
+| Permission | How far does the author allow the model to be used, in this scope? | Section 18 | `PERM` records |
 | Capability | How well is the character supported for reconstruction overall? | The evaluator's registry | **Never in a model** |
 | Artifact authority | Is this the file to use? | The authority quartet: `status`, `supersedes`, `superseded_by`, `do_not_use_as_current_authority` | `authority` |
 | Validation | What was tested, on which version, with what result? | Section 20 | Validation records |
@@ -104,15 +119,16 @@ The repository reads authority only from the first front-matter block of a Markd
 
 - the quartet, copied from the YAML `authority` component and equal to it;
 - `ucrm_schema_version`, `ucrm_conformance`, `ucrm_renderer` (name and version) and `ucrm_model_digest`;
-- `ucrm_evidence_digest` when evidence is in a sidecar.
+- `ucrm_evidence_digest` when evidence is in a sidecar. The front matter of a single-form model carries it too in that case.
 
 In both forms:
 
 1. **There is one place to edit each fact.** Editing generated Markdown by hand is a defect. If `MODEL.yaml` and `MODEL.md` disagree, that is a defect. It blocks acceptance and promotion, and in a file that is already current it is corrected through the ordinary authority route. No one may choose the more convenient reading. Authority itself is still decided only by the front matter and the authority graph.
 2. **A package MUST NOT be promoted to a current-eligible status** until the owner has approved a renderer that satisfies Section 23. Until then a package stays `draft_noncurrent`.
 3. **Authored prose is part of the canonical content.** In package form it is stored in the YAML and printed unchanged. A renderer MUST NOT compose interpretive sentences from fields.
-4. **A record's prose and its fields must agree.** A contradiction is a defect that blocks acceptance. Prose may say what no field can hold, and often should: it is where qualification and argument live. When it makes a claim about the character that no field or linked record carries, it cites its evidence IDs in the sentence.
-5. **Validation results stay outside the content digest.** Results obtained after publication go to the validation home named in `evidence_basis.validation_home`. They MUST NOT be written into the model file, because any change to a cited file makes capability assessments that cite it stale.
+4. **A record's prose and its fields must agree.** A contradiction is a defect that blocks acceptance. Prose may say what no field can hold, and often should: it is where qualification and argument live. When it makes a claim about the character that no field or linked record carries, it cites its evidence IDs in the sentence. Prose that limits how a record may be used is also given a field, or a `CTR`, `LIMIT` or `NOTE` record, because an undated explanation is withheld whole at an earlier cutoff.
+5. **Nothing substantive sits outside the digest.** Text between the records, called section commentary, may only help the reader find things, explain the layout, say how to read the page, or describe presentation in ways that change no meaning. A claim about the character, a qualification, a causal argument, a counterexample, a limit or an interpretive distinction belongs in a record, its explanation, a profile passage, a central tension or a `NOTE` (Section 9.4). The test: does the sentence say something about the character, or limit what a record says about them? A heading above a record gives its ID and title and adds nothing. In package form, commentary is stored in `section_commentary` under the same limit.
+6. **Validation results stay outside the content digest.** Results obtained after publication go to the validation home named in `evidence_basis.validation_home`. They MUST NOT be written into the model file, because any change to a cited file makes capability assessments that cite it stale.
 
 An accepted model SHOULD NOT be re-rendered merely for layout, for the same reason.
 
@@ -124,7 +140,7 @@ An accepted model SHOULD NOT be re-rendered merely for layout, for the same reas
 
 ```text
 STATE  HIST  KNOW  DISP  MOT  APPR  RULE  INT  REL  LIFE  ABIL  STRESS
-VOICE  CTR   LIMIT XFER  PERM ABST  READ  EV   VAL  REV   APP
+VOICE  CTR   LIMIT XFER  PERM ABST  READ  NOTE EV   VAL  REV   APP
 ```
 
 Whole-word prefixes are deliberate: `R1`, `D1`, `V00` and `Y1` already mean different things in different projects. A project with established record IDs MAY keep them by declaring the pattern for each type in `declarations.id_scheme`.
@@ -155,11 +171,14 @@ Front matter follows the repository's existing rules, including its boolean veto
 | Digest | Object |
 |---|---|
 | Record | The record as loaded, with its explanation, without `maturity`, `promoted_by`, `rev` and an evidence entry's `review`. Those record what was concluded about the content, so changing them must not void the test that led to the change |
-| Closure | `{canonicalization: "ucrm-closure/1.0", records, stubs, header}`. `records` and `stubs` are lists of `{id, digest}` in ID order. `header` holds `continuity`, `source_boundary`, `orders`, `branches` (or `null`), and the declared `persons` and `domains` that the closure names (Section 17.3) |
-| Model | `{canonicalization: "ucrm-model/1.0", header, records}`. `header` holds every component that is not a list of records, except `authority`. `records` lists `{id, digest}` in ID order for all records except `VAL` and `REV` |
-| Package | The delivered content without model identity, version, authority, conformance, `maturity` or `promoted_by` |
+| Closure | `{canonicalization: "ucrm-closure/1.0", records, stubs, provenance, header}`, for the static closure of Section 17.3. The first three are lists of `{id, digest}` in ID order. `header` holds `continuity`, `source_boundary`, `orders`, `branches` (or `null`), and the declared `persons` and `domains` whose `ref` is a value in any of its records or stubs, in declared order |
+| Model | `{canonicalization: "ucrm-model/1.0", header, records}`. `header` holds every component that is not a list of records, except `authority` and `section_commentary`, and without `identity.model_version`, which changes even when only a maturity does. `records` lists `{id, digest}` in ID order for all records except `VAL` and `REV` |
+| Passages | `{canonicalization: "ucrm-passages/1.0", passages}`: the `{key, text}` of each profile passage and central tension delivered, in document order |
+| Commentary | The list of section-commentary texts, as defined below |
+| Package | SHA-256 of the exact bytes given to the respondent. It says what was tested. It is never recomputed from a later version |
+| File | SHA-256 of the exact bytes of the model file. For a package, the list of `{name, digest}` for each of its files. This one leaves nothing out |
 
-In single form, a record's explanation is the text between its level-three heading line and its fenced block, without leading and trailing blank lines. Prose elsewhere is section commentary. It obeys Section 5, is never retrieved and is not in the model digest.
+In single form, a record's explanation is the text between its level-three heading line and its fenced block, without leading and trailing blank lines. Prose elsewhere is section commentary. It is never retrieved and is not in the model digest, which is why Section 5 limits what it may say. Its digest, where one is needed, is over the list of those text runs in document order, each without leading and trailing blank lines.
 
 Before tools exist, a commit, path and record ID identify the content.
 
@@ -220,25 +239,29 @@ Components appear in this order. "Core" components are required in every native 
 | `scenario_permissions` | How far the model may be used, by scope | `PERM` | Optional; Section 18 gives the default |
 | `abstention_conditions` | Questions the model declines | `ABST` | Where known |
 | `interpretation_history` | Rival, revised and rejected readings | `READ` | Where readings were contested |
+| `analytical_notes` | Arguments and qualifications that span several records | `NOTE` | Where needed |
 | `dimension_crosswalk` | Which records bear on each evaluator dimension (Method Section 12), without grades | | Optional |
 | `evidence_references` | Pointers to occurrences and claims | `EV` | Core, inline or sidecar |
 | `validation_records` | Tests and audits | `VAL` | Optional inline before publication, then external |
 | `revision_history` | Changes | `REV` | Core |
+| `section_commentary` | Package form only: `{section, text}` under the limit in Section 5 | | Optional |
 
 ### 9.1 Fields shared by all records
 
 | Field | Type | Rule |
 |---|---|---|
 | `id` | Record ID | Required |
-| `title` | Short text | Required on `STATE`, `RULE`, `REL`; otherwise optional. It MUST NOT reveal anything beyond the record's first support, because it is shown at every cutoff. Names of persons, meanings of domains and labels of positions obey the same rule |
+| `title` | Short text | Required on `STATE`, `RULE`, `REL`; otherwise optional. It says no more than the record does. It MUST NOT reveal anything beyond the record's first support, because it is shown at every cutoff. Names of persons, meanings of domains and labels of positions obey the same rule |
 | `status` | Epistemic status | The default for plain-text statements in the record. Required where the record asserts anything about the character |
 | `span` | Period (Section 10) | Required on every record that asserts something about the character |
 | `evidence` | List of `EV` IDs | Required, except where the record's own row says otherwise |
 | `counterevidence` | List of `EV` IDs | Optional |
 | `wording_needs` | List of `EV` IDs | Optional. The default for the record's plain-text statements (Section 9.2) |
 | `branch` | Branch ID | On records and evidence entries that belong to one branch. If omitted, the record belongs to the main line before any split |
-| `about` | List of record IDs | Optional. Refer to another record instead of restating it |
-| `explanation` | Authored prose, or a list of statements | Optional. In single form it is the prose beside the block. Plain prose needs every entry the record cites anywhere, including counterevidence and closing evidence, so it is withheld at earlier cutoffs (Section 17.2) |
+| `depends_on` | List of record IDs | Optional. The records without which this one would be misread or misapplied, where no other field already links them. A record named in this record's prose as a condition of it belongs here. They always travel with it (Section 17.3) |
+| `about` | List of record IDs | Optional. Related records that enrich this one. It can be used correctly without them |
+| `explanation` | Authored prose, or a list of statements | Optional. In single form it is the prose beside the block, or a list of statements in the block, never both. Use the list when one part of the explanation was warranted earlier than another. Plain prose needs every entry the record cites anywhere, including counterevidence and closing evidence, so it is withheld at earlier cutoffs (Section 17.2) |
+| `presentation_basis` | `{connection, alternatives}` | Required where a statement rests only on presentation (Section 16) |
 | `rev` | Quoted integer | Record revision. Omitted until the record is first revised; then `"2"` and up |
 | `revises` | `{record, kind, evidence}` | Section 21 |
 | `extensions` | Mapping | Section 16 |
@@ -286,20 +309,21 @@ The **executive profile** is authored prose of up to a few hundred words, printe
 | `HIST` | `event`, `meaning_to_character`† | Only events that later conduct depends on. The model is not a plot summary |
 | `KNOW` | `proposition`, `stance`, `story_truth`, `accessibility`, `acquired_by`, `reader_learns` (optional), `withheld_from` (optional) | Section 10.4. `accessibility` and `acquired_by` are not needed for `UNAWARE` |
 | `DISP` | `statement`†, `holds_across`, `bounds` | Needs recurrence. One occurrence is an observation |
-| `MOT` | `statement`†, `yields_to` (list of `{record, when†}`) | An unknown priority is an absence marker, never a guess |
+| `MOT` | `statement`†, `yields_to` (optional list of `{record, when†}`) | Omitted if no scene shows this motive giving way. A priority is never guessed |
 | `APPR` | `notices`, `reads_as`†, `misreads` (optional)† | May condition several rules |
 | `RULE` | Section 12 | |
 | `INT` | Section 14 | Core statement: `when` |
 | `REL` | Section 13 | |
 | `LIFE` | `statement`, `category`, `audience` | `category` uses MACRP Section 6.3. One choice is `SITUATIONAL_CHOICE` |
 | `ABIL` | `ability`, `shown` (`SHOWN`, `CLAIMED`, `NOT_SHOWN`), `limits`, `willingness`† | Can and will are separate claims |
-| `STRESS` | `conduct`, `onset`, `recovery` (`{conditions, helped_by, afterwards}`), `rule_modifiers` (optional) | Never the baseline |
+| `STRESS` | `conduct`, `onset`†, `recovery` (`{conditions, helped_by, afterwards}`), `rule_modifiers` (optional) | Never the baseline |
 | `CTR` | `what_happened`, `against` (rule or disposition IDs), `effect` (`BOUNDS`, `WEAKENS`, `OPEN`) | |
 | `LIMIT` | `statement`, `kind` (`EVIDENCE_BACKED`, `EVIDENCE_GAP`, `CARICATURE_GUARD`), `applies_to` (record IDs, domains or `GENERAL`) | The first two are the Method's two kinds of limit. `CARICATURE_GUARD` names a tempting error. Only `EVIDENCE_BACKED` says anything about the character, and it requires `evidence`; the others may name `records` instead |
-| `XFER` | `bridge`†, `source_rules`, `target`, `supported`, `unsupported`, `rivals`, `support` | The reasoning follows Method Section 11.1. Link the full argument if it lives elsewhere |
+| `XFER` | `bridge`†, `source_rules`, `target` (`{domains, conditions}`), `supported`, `unsupported`, `rivals`, `support` | The reasoning follows Method Section 11.1. Link the full argument if it lives elsewhere |
 | `PERM` | `reason`, `scope` (`{domains, toward, distance_through, states}`, the last two optional), `behavior`, `voice`, `records` | Section 18. No `evidence` or `span` of its own; both come from the `records` it names |
 | `ABST` | `question`, `why`, `missing`, `would_resolve`, `scope`, `records` | As `PERM` |
 | `READ` | `reading`, `disposition` (`PRESERVE`, `STRENGTHEN`, `REVISE`, `DOWNGRADE`, `REJECT`, `OPEN`), `reason`, `replaced_by`, `claim_record` | Points to the claim-revision ledger. It does not copy it |
+| `NOTE` | `records` (those it bears on), `bearing` (`QUALIFIES` or `CONTEXT`) | Authored argument, as long as it needs to be. Its explanation is its core statement. One that `QUALIFIES` travels with every record it names. One that gives `CONTEXT` is optional reading |
 
 **Do not restate.** If a fact already has a record, link to it. Repetition inside an argument in prose is fine; the same fact in two structured records will drift apart.
 
@@ -399,10 +423,12 @@ Each arrow is a link to an ID, and no layer is a substitute for the one before i
 | `locator` | The project's native locator, in the grammar for its medium (Section 11.4) |
 | `position` | Disclosure position, or an absence marker. For a `CLAIM` it is derived: the latest position in `rests_on`. Its continuity, branch and build must also be those of the entries it rests on |
 | `story_position` | When the depicted event happens, if that differs from where it is disclosed, as in a flashback |
-| `route` | `DS`, `DB`, `NI`, `RB`, `OS`, `PF` or `INF` (Method Section 4), or the project's mapped equivalent |
+| `route` | `DS`, `DB`, `NI`, `RB`, `OS`, `PF` or `INF` (Method Section 4), or the project's mapped equivalent. A `NOT_APPLICABLE` marker for a presentational feature that is none of these, such as music, editing or framing (Section 16) |
 | `source_voice` | Who speaks, narrates or reports. Required for `NI`, `RB` and `OS` |
 | `lane` | The lane in which the cited observation was made: `TEXT`, `STILL_IMAGE`, `BUNDLE_MEDIATED`, `CONTINUOUS_AV` |
-| `observation` | A short paraphrase of what the source presents |
+| `observed_as` | Required in the audiovisual lanes: `CAV`, `AO`, `AM`, `FRM`, `TXT` or `HL`, the observation classes of the [audiovisual method](GENERIC_CONTINUOUS_AUDIOVISUAL_ANALYTICAL_METHOD.md), or the project's equivalent. A measurement (`AM`) supports a measurement, not a description of how a voice sounds |
+| `attribution` | `CHARACTER_CONDUCT`, `PRESENTATION` or `UNRESOLVED` (Section 16). Required for manga and audiovisual entries. Omitted elsewhere, it means that the entry does not rest on presentation |
+| `observation` | A short paraphrase of what the source presents at that place. It reaches the respondent, so it mentions nothing disclosed later |
 | `inspection` | How this model's author reached it (Section 11.3) |
 | `record` | `{path, commit, anchor}` of the analytical record. Required for `CLAIM`, and for `inspection: PROJECT_RECORD` |
 | `rests_on` | Occurrence entries. Required for `CLAIM` |
@@ -438,7 +464,7 @@ UCRM imposes no coordinate grammar. Coordinates that depend on an extraction (pa
 ### 11.5 Counting support
 
 - Support is counted in distinct occurrences. Re-presentations, variants, several documents about one scene and several `CLAIM` entries resting on one occurrence count once.
-- `UNSUPPORTED`, `SECONDARY` and `UNVERIFIED` material cannot raise a rule above `OBSERVED`.
+- `UNSUPPORTED`, `SECONDARY` and `UNVERIFIED` material cannot raise a rule above `OBSERVED`. Neither can presentation (Section 16): a melody that returns in the score is not a second occasion on which the character acted. For the same reason it does not count toward the recurrence that a `DISP` record needs.
 - Generated text, model outputs, scenario answers and other reconstruction models, declared or not, are never evidence entries.
 - An entry used by several records is listed with all of them in the shared-evidence report (Section 23). When its reading changes, every one of them is reviewed.
 
@@ -455,13 +481,13 @@ A rule says: *when the character perceives this, in this state, toward this pers
 | `title`, `summary` | What the character tends to do, in plain words | Required | Required |
 | `applicability` | `{states, domains, toward, setting}`. `toward` is `[GENERAL]` or a list of persons | Required | Required |
 | `trigger` | `{perceives, requires_knowledge}`: the condition **as the character perceives it**, and the `KNOW` records it depends on | Required | Required |
-| `response` | `{likely, also_plausible, unlikely}`, each a list of statements | `likely` | `likely`, `unlikely` |
+| `response` | `{likely, also_plausible, unlikely}`, each a list of statements. If order matters, the statement says so | `likely` | `likely`, `unlikely` |
 | `maturity` | Method Section 10 | Required | Required |
 | `support` | List of `{distance, confidence, part, note}` | Required | Required |
 | `appraisal` | What the situation means to the character†, with optional `records` | Optional | Required |
-| `priorities` | `{favors, over, when†}`, using `MOT` or `DISP` IDs | Optional | Required |
+| `priorities` | `{favors, over, when†}`. Items are `MOT` or `DISP` IDs, or a short statement when no record fits | Optional | Required |
 | `counterconditions` | What inhibits, overrides or reverses it† | Optional | Required |
-| `characteristic_errors` | How the character typically gets this wrong† | Optional | Required |
+| `characteristic_errors` | How the character gets this wrong†, worded as often as it is shown | Optional | Optional |
 | `rivals` | List of `{key, explanation, predicts_differently, would_decide, evidence, against}` | Required | Required |
 | `disconfirmed_by` | Observations that would count against it, given an opportunity | Required | Required |
 | `promoted_by` | `VAL` IDs | | For `PROMOTED_POLICY` |
@@ -470,7 +496,7 @@ Method Section 10 asks every rule for an alternative explanation and a disconfir
 
 1. **An observation is not a rule.** What was seen once, or in one kind of context, stays `OBSERVED`, takes the short form above, applies to that kind of situation and recipient, and MUST NOT be worded as a disposition.
 2. **`CANDIDATE_POLICY`** needs recurrence across distinct occurrences and more than one context, or an explicit establishment in the source. **`PROMOTED_POLICY`** needs a qualifying test under MACRP Section 7.3, or the project's own standard.
-3. **A useful rule excludes something.** `unlikely` names a response that a reasonable reader would otherwise expect. If it, `rivals` or `disconfirmed_by` is absent-marked, the rule cannot be promoted, and the reading form shows the gap.
+3. **A useful rule excludes something.** `unlikely` names a response that a reasonable reader would otherwise expect. If it, `rivals` or `disconfirmed_by` is absent-marked, the rule cannot become `PROMOTED_POLICY`, and the reading form shows the gap.
 4. **`also_plausible` is another response. `rivals` is another explanation of the same response.** They are not interchangeable.
 5. **Confidence is given per distance.** When one prediction carries different confidences, `part` says what each covers: high that she will notice the injury, low on what she will say about it.
 6. **Unknown priority stays unknown.** If the evidence does not show which motive wins, `priorities` says so.
@@ -507,7 +533,7 @@ rule_modifiers:
 
 An `INT` record states what is known when two or more rules apply together:
 
-`rules` (two or more), `when`, `outcome`, `prevailing` (for `PREVAILS`), `note`.
+`rules` (two or more), `when`, `outcome`, `prevailing` (for `PREVAILS`), `note` (optional).
 
 | `outcome` | Meaning |
 |---|---|
@@ -547,10 +573,29 @@ The core is the same for every medium. A model lists the extensions it uses in `
 |---|---|
 | `prose` | `focalization`, `narrator_reliability`, `thought_speech_gap`, `representation` (direct speech, free indirect, summary) |
 | `manga` | `panel_evidence`, `expression`, `attribution_confidence`, `rendering_register` (comic distortion is framing, not event) |
-| `av` | `delivery`, `gesture_and_gaze`, `silence_and_timing`, `staging_or_editing`, `attribution` |
+| `av` | `delivery`, `gesture_and_gaze`, `silence_and_timing`, `staging_or_editing` |
 | `interactive` | `route`, `variant_or_event`, `agency`, `build`, `mechanic` |
 
-`av.attribution` separates `CHARACTER_CONDUCT` (what the character does in the story) from `PRESENTATION` (framing, cutting, music, animation or performance emphasis). Only the first supports a claim about the character. When the two cannot be separated, the value is `UNRESOLVED`.
+**Conduct, presentation and what they support.** A work characterizes people through what they do and also through how it shows them. This holds in every medium. Four things are kept apart:
+
+| What it is | How it is recorded |
+|---|---|
+| Conduct that takes place in the story, including how a line is audibly spoken, and a song that the character performs there | An `EV` with `attribution: CHARACTER_CONDUCT`. It can support a `DIRECT_OBSERVATION` of the conduct |
+| A feature of the presentation: nondiegetic score and its reprises, the arrangement or editing around a performance, cuts, framing, color, drawn emphasis; in prose, a narrator's irony, juxtaposition, chapter order | An `EV` with `attribution: PRESENTATION`. What is observed directly is that the work does this |
+| What that feature suggests about the character | A statement in a record, with the status `ANALYTICAL_INFERENCE` or `HYPOTHESIS`, citing the entry |
+| Conduct and presentation that cannot be separated, or sound whose place in or outside the story is unclear | `attribution: UNRESOLVED`. It supports what presentation supports, and no more |
+
+A dream, memory image or imagined conversation that the work gives as the character's own is depicted inner experience. It is recorded like narrated thought: the experience is the character's, and what is imagined did not happen.
+
+**Presentation is not by itself an event in the story, something the character knows, or direct evidence of an inner state. It may support a qualified inference about the character.** A reprise may tie a present moment to an earlier self. A cut may set stated confidence against visible hesitation. A silence may change what a polite line is doing. Such an inference is legitimate when:
+
+1. the observation was made in a lane that [the lane policy](../source-policies/MANGA_ANIME_MEDIUM_AND_INSPECTION_LANE_ROUTING_POLICY.md) allows for it;
+2. `presentation_basis.connection` says why this feature bears on this character here. It is a statement, with its own evidence where it asserts a further fact about the work. If no reason can be given, there is no inference to record;
+3. `presentation_basis.alternatives` names the serious rivals where the reading matters, and what each would lead one to expect elsewhere in the work: genre or production convention, emphasis for the audience, another character's viewpoint. A motif needs a plausible relation between its occurrences, not mere repetition;
+4. the wording says what the work suggests, and the status is never `DIRECT_OBSERVATION`;
+5. it stays in the continuity whose presentation it is. An adaptation's score says nothing about the novel's character.
+
+Some records assert that something happened, is known or can be done: `KNOW`, `HIST`, `CTR`, `ABIL` with `SHOWN` and `LIMIT` with `EVIDENCE_BACKED`. Presentation alone supports none of them. It may support any other record about the character, but not a statement in that record that an event took place, such as `STRESS.conduct`. Nondiegetic music, symbolic images, comic distortion, editing and performance conventions are never recorded as literal events. The [continuous audiovisual method](GENERIC_CONTINUOUS_AUDIOVISUAL_ANALYTICAL_METHOD.md) and the project's own method govern the analysis itself.
 
 `interactive.agency` separates `SCRIPTED`, `PLAYER_CHOICE`, `GAME_MECHANIC` and `AMBIENT_REPEAT`. A player's choice, a combat animation or a repeated idle line does not establish what the character prefers. The [game method](GENERIC_GAME_ANALYTICAL_METHOD.md) governs their use.
 
@@ -578,48 +623,75 @@ If only one position B is given, S and C are both B. In a nonlinear work both MU
 
 ### 17.2 Which records qualify
 
+**Records are judged as stored.** Links to records that do not qualify are removed only at step 12, so that a missing dependency is noticed and not erased.
+
 **Scope comes first, in every mode.** Discard every record and evidence entry of another continuity, of a branch that is neither the queried one nor an ancestor of it, or of a later build than the one asked about. A discarded entry counts as later than C in the steps below, and a record supported only by discarded entries is discarded too. Discarded records go to the operator's list. They are never `UNPLACED`, and the respondent is not told of them.
 
 **`AS_OF`**
 
 1. **Period.** `valid_from` ≤ S, and S comes before `valid_until`. An ending counts only if a `closed_by` entry is ≤ C. Otherwise the record is still open, and is flagged `REOPENED` for the operator. A record with the bound `AT_OR_BEFORE` is `UNPLACED` for any earlier S. Past `asserted_through`, a record is returned with the flag `BEYOND_ASSERTED_PERIOD`. A `CTR` that has begun is returned with its period even after that period ends.
 2. **Support.** At least one entry in the record's `evidence` is ≤ C.
-3. **Statements.** A statement is returned only if everything it needs is ≤ C. If the core statement is withheld, so is the record. The core statement is `summary` for `STATE`, `RULE` and `REL`, `when` for `INT`, and for other records the first field listed in Section 9.4 or 15. A `RULE` is also withheld if its trigger, or every `likely` response, is withheld. A rival or a modifier is returned whole or not at all, judged by the evidence it cites or, if it cites none, by the record's default.
+3. **Statements.** A statement is returned only if everything it needs is ≤ C. If the core statement is withheld, so is the record. `priorities` is returned whole or not at all, judged by its `when` or, if that is absent-marked, by the record's default. The core statement is `summary` for `STATE`, `RULE` and `REL`, `when` for `INT`, the explanation for `NOTE`, and for other records the first field listed in Section 9.4 or 15. A `RULE` is also withheld if its trigger, or every `likely` response, is withheld. A rival or a modifier is returned whole or not at all, judged by the evidence it cites or, if it cites none, by the record's default.
 4. **Everything that is not a statement is dated too.**
    - A code that states a conclusion (`outcome` with `prevailing`, `effect`, `category`, `shown`, `disposition` with `replaced_by`) needs every entry the record cites. Otherwise it reads "not established".
-   - `helped_by` and `mediated_by` go with the statement they belong to. Scopes such as `applicability` go with the core statement.
-   - Evidence entries later than C, and references to records that do not qualify, are removed from every list and shown only to the operator.
+   - The `stance` and `accessibility` of a `KNOW` record are dated by the record's `wording_needs`, like its plain text. If they are withheld they read `UNRESOLVED`, and step 9 uses that value. If access changes later, that is a new record.
+   - `helped_by` goes with the `conditions` of recovery, and `mediated_by` with its modifier. Scopes such as `applicability` go with the core statement.
+   - Evidence entries later than C are removed from every list and shown only to the operator.
 5. **What longer text needs.** A plain explanation or an extension needs every entry the record cites anywhere, and every entry it names. A profile passage or tension needs its own `evidence` or, if it has none, every entry cited by the records it names. `PERM` and `ABST` need every entry cited by the records they name, and one of those records must be in force at S. A `LIMIT` without evidence is treated in the same way if it names records. If it names none, it MUST give `wording_needs`.
-6. **Exceptions are never silently lost.** These limit a rule or a claim: counterconditions, `CTR`, `LIMIT`, `bounds`, `yields_to`, `INT` outcomes and modifiers. If one of them has some entry ≤ C but is withheld, the respondent is told: "an exception is attested at" those entries, "and its wording is not established here".
-7. **Strength.** If any support or counterevidence was removed, `support` is withheld as well, because it was judged on more. `maturity` is capped at `OBSERVED` when one occurrence remains, and at `CANDIDATE_POLICY` when the promoting test used later material. The operator sees `REASSESS_STRENGTH`.
-8. **Absence markers** describe the whole boundary. Before its end, their notes are replaced by "not established".
-9. **Knowledge.** If a rule needs a `KNOW` record that C does not disclose, the rule is withheld and the operator is told why. If the record is disclosed but the character does not hold it at S, the rule is returned with `KNOWLEDGE_NOT_HELD`: the character could not yet react to it.
-10. **Revisions.** `CORRECTION` replaces the older record at every cutoff. `REINTERPRETATION` replaces it only when its own evidence is ≤ C. With `SUCCESSOR_STATE`, each record is judged by its own period.
-11. **States.** A rule none of whose `applicability.states` covers S is flagged `OUTSIDE_STATED_STATE`. If no state qualifies, the package says that the state is not established at C. It does not borrow a neighboring one.
+6. **Exceptions are never silently lost.** These limit a rule or a claim: counterconditions, `CTR`, `LIMIT`, a `NOTE` that `QUALIFIES`, `bounds`, `yields_to`, modifiers, and an `INT` whose outcome is not `UNRESOLVED`. If one of them has some entry ≤ C but is withheld for its wording, the respondent is told, beside each record that it limits: "an exception or limit is attested at" those entries, "and its wording is not established here". If no entry is ≤ C, nothing had yet been shown, and only the operator is told. An item of `yields_to` is returned whole or not at all. The notice is itself a small piece of hindsight. It is accepted, because the alternative is a rule that looks unqualified.
+7. **Strength.** If any support or counterevidence was removed, `support` is withheld as well, because it was judged on more. `maturity` is capped at `OBSERVED` when one occurrence remains, and at `CANDIDATE_POLICY` when the promoting test used later material. The operator sees `REASSESS_STRENGTH`. The capped maturity is delivered with the rule. That `support` is missing tells an attentive respondent that something later bears on the rule. This too is accepted.
+8. **Absence markers** describe the whole boundary. Before its end, each reads `{absent: UNKNOWN, note: not established here}`, whatever its kind.
+9. **Knowledge.** Each `KNOW` record in `requires_knowledge` is tested.
+   - Not disclosed at C (steps 2 to 5 withhold the record), or discarded by scope: the rule is withheld, and the operator is told why.
+   - Disclosed, but not held at S: the rule is returned with `KNOWLEDGE_NOT_HELD` and the proposition concerned. It is not held if the record is not in force at S, if its `stance` is `UNAWARE`, or if its `accessibility` is `UNATTENDED`, `SUPPRESSED` or `LOST`.
+   - Its stance or accessibility is `UNRESOLVED` or absent-marked, or the record is `UNPLACED`: the rule is marked `BASIS_INCOMPLETE`.
+
+   A rule that depends on the character *not* knowing something says so in `perceives`, and names the record in `depends_on`.
+10. **Revisions.** `CORRECTION` replaces the older record at every cutoff, even one at which the new record is itself withheld: an error is not shown because its correction came late. `REINTERPRETATION` replaces it only when its own evidence is ≤ C. With `SUCCESSOR_STATE`, each record is judged by its own period.
+11. **States.** A rule is flagged `OUTSIDE_STATED_STATE` if none of its `applicability.states` is returned as in force at S. If no state qualifies, the package says that the state is not established at C. It does not borrow a neighboring one.
+12. **Links.** Only now are links to records that do not qualify removed. An `INT` that is left with fewer than two rules is withheld, and step 6 applies to it. The exception is a rule that has been disclosed and is missing only because S lies outside its period. An `INT` that has lost its prevailing rule, or one of its `JOINT` rules, keeps its other rules and has the outcome "not established". An `XFER` that has lost a source rule is withheld too. Repeat this step until nothing changes. A link inside something that steps 3 to 6 withheld is not a removed link, since those steps have dealt with it. If a removed link is mandatory (Section 17.3), its field reads "not established here", or "not in force at this point" if the target was disclosed and S lies outside its period. Targets that remain are kept, and so is the `when` of an item. Every rule whose closure contains that field is marked `BASIS_INCOMPLETE`. The respondent learns which field is affected. The operator also learns which record and why. `applicability.states` and `requires_knowledge` are exempt, because steps 9 and 11 deal with them. If a record has been replaced under step 10, a link to it leads to the replacement. A `SUCCESSOR_STATE` is different: the character has changed, so the rule's basis may have too. If one list names both the earlier and the later record, one that qualifies is enough.
 
 This is deliberately not the strict rule "all evidence at or before C". One project has compared the two. The strict rule declined seven of sixteen questions. A rule close to this one, without `wording_needs`, declined one. No answer stated a later fact, though one under the looser rule tied a feeling to a cause the story gives only later. The looser rule was written after the strict answers had been seen, and one agent wrote and scored the questions. That supports a default. It proves nothing about leaks.
 
 **`FORECAST`** returns a record only if everything it cites is ≤ C: support, counterevidence, `closed_by`, modifiers, statements and any `BOUNDARY`. Records that a later event closed are therefore absent, sometimes including the state itself, and the package says so. This filter reduces hindsight. It does not remove it, because the author chose and worded the records after reading on. A result obtained this way is `MASKED` at best (MACRP Section 10.3). Only a model frozen before the material was read supports a prospective claim.
 
-**`RETROSPECTIVE`** applies the same rules with C later than S, labels each item "true at S, disclosed at *position*", and returns the relevant `KNOW` records beside it, so that nothing is presented as known to the character merely because it was true. A statement or passage that needs an entry whose story position is after S describes a later event. It is labeled "later than S" and is not offered as true then.
+**`RETROSPECTIVE`** applies the same rules with C later than S, labels each item "true at S, disclosed at *position*", and returns the relevant `KNOW` records beside it, so that nothing is presented as known to the character merely because it was true.
+
+**In every mode, when C is later than S**, a statement or passage that needs an entry whose story position is after S describes a later event. It is labeled "later than S" and is not offered as true then.
 
 A record whose start is unknown or incomparable is `UNPLACED`. If it passes every other step at C, the respondent sees it in a separate list, not as fact at S. Otherwise only the operator does.
 
 ### 17.3 What must travel with a rule
 
-The unit of retrieval is a rule with its **closure**, taken over the records that qualify under Section 17.2.
+The unit of retrieval is a rule with its **closure**: everything needed to read it and apply it correctly. Any other record that the assembler selects, such as a relationship or a voice record, brings its closure in the same way. The field that makes a link decides what kind of link it is.
 
-| From | Always brings |
+| Link | Fields | Followed |
+|---|---|---|
+| **Mandatory**: without the target, the record is misread or misapplied | Those in the next table | To the end |
+| **Provenance**: what the evidence is, and what it rests on | Every evidence ID cited anywhere in a record or stub, then `rests_on`, `re_presentation_of` and `variant_of` | To the end |
+| **Optional**: enriches, but is not needed | `about`, links in prose, `revises` (toward the older record), `replaced_by`, `during`, a `NOTE` that gives `CONTEXT`, and `records` on a passage, `PERM`, `ABST`, `LIMIT` or `NOTE` | Never. The operator may add a record one step away, marked as context |
+
+| Each of these in the closure | Brings into the closure |
 |---|---|
-| `RULE` | All its own returned fields, including priorities, counterconditions, errors, the whole of each rival and the `part` of each confidence; the `STATE`, `KNOW`, `MOT`, `DISP` and `APPR` records it names; every `CTR` against it; every `LIMIT`, `ABST` and `PERM` whose scope covers it; the `INT` records that name it |
-| `INT` | The other rules, each as a **stub**: title, applicability, trigger, likely responses, counterconditions and maturity, with one line for each qualifying `CTR`, `EVIDENCE_BACKED` limit, and `CONDITION` or `SUSPEND` modifier on it. A stub is not followed further |
-| `DISP`, `MOT` brought in by a rule | Every `CTR` against it |
-| `REL`, `STATE`, `STRESS`, `VOICE` | The modifiers that touch a selected rule, when the person is present or the condition holds |
-| Any record | Its evidence entries, at least as ID, locator, position, route and inspection |
+| `RULE` | The records in `applicability.states`, `requires_knowledge`, `appraisal.records`, `priorities.favors` and `priorities.over`; every `PERM` and `ABST` whose scope covers it, and every `LIMIT` that applies to it; every `INT` that names it; every `REL`, `STATE`, `STRESS` or `VOICE` record with a modifier of it that applies |
+| `INT` | With `PREVAILS`, the prevailing rule. With `JOINT`, all its rules. Any other rule that it names comes as a **stub** |
+| `MOT` | The `record` of each `yields_to` |
+| `XFER` | Its `source_rules`; every `PERM`, `ABST` and `LIMIT` whose scope or `applies_to` includes one of its `target.domains` |
+| Any record | Its `depends_on`; every `CTR` against it; every `LIMIT` whose `applies_to` names it; every `NOTE` that names it and `QUALIFIES`; every `CORRECTION` or `REINTERPRETATION` of it |
 
-Apart from those lines, this is one step and not a chain. Records brought in this way bring their evidence and nothing more, so a closure stays about as large as what bears on the rule. `about` and explanation links are optional and not followed.
+**The closure is the smallest set that contains the starting records and satisfies this table.** Each record is taken once, and one already taken is not followed again. A cycle therefore ends, nothing is lost by it, and the order of work does not matter. Nothing outside the table expands the set. If a motive yields to a second and that one to a third, all three are delivered. A preference that shares a scene with the rule is not.
 
-The **static closure**, used for digests, applies the same table to the whole model without a scenario, includes every modifier of the rule, digests stubs as stubs (without maturity), and adds what the rule's meaning depends on in the header: the continuity, the source boundary, the orders, the branches, and the persons and domains it names.
+Terms used in the table:
+
+- A `PERM` or `ABST` scope **covers** a rule if they share a domain and a recipient. `GENERAL` on either side matches every recipient, and a dimension that the scope omits matches everything. If the scope lists `states`, one must be in force at S. In a query the scope must also fit the question: if persons are named, it covers one of them; and a domain asked about counts as the rule's own, so that a limit on the new domain is not lost in a transfer. A `LIMIT` **applies** to a rule if `applies_to` names the rule, one of its domains or `GENERAL`.
+- A modifier **applies** if its `REL` record is `toward` someone present or is `mediated_by` them, if its `VOICE` record has a profile for someone present, or if its `STATE` or `STRESS` record is in force. Whether `when` holds is left to the respondent. A modifier whose rule is not delivered, in full or as a stub, is left out.
+- A **stub** is `{id, title, applicability, trigger, likely, counterconditions, lines}`, with `likely` taken from the response. `lines` names every `CTR` against the rule, every `EVIDENCE_BACKED` limit that applies to it, every `NOTE` that names it and `QUALIFIES`, every record with a modifier of it that applies, and every `INT` that names it. The delivered stub adds the rule's maturity and marks, and one sentence for each line. A stub shows what the other rule would say and what might stop it. It is not followed, and it cannot support a prediction. To use that rule, select it. A rule that is in the closure is never also a stub.
+
+**Use in another domain.** If the question concerns a domain that is not in the rule's `applicability.domains`, the rule is being transferred. This holds for each rule delivered in full. Every `XFER` record that has it among its `source_rules` and that domain in `target.domains` then joins the starting records. If none qualifies, the rule is marked `NO_TRANSFER_RECORD`.
+
+**What is delivered, and what is only hashed.** Every record in the closure is delivered with all its returned fields: the whole of each rival, the `part` of each confidence and its explanation included. Evidence entries are delivered in short form: ID, kind, locator, position, route, `source_voice`, `attribution`, inspection and `observation`, with the IDs that a claim rests on and any `re_presentation_of`. Without the observations, a respondent could not judge how close the question is to the evidence. The full entries stay with the operator. Their complete content still counts in the digest below, so provenance is exact without filling the respondent's context.
+
+**The static closure**, used for digests, applies the same tables to the whole model without a query. Every modifier applies, `states` in a scope are ignored, and stored outcomes are used. `records` holds the closure without evidence entries, `stubs` holds the stubs with a `{id, digest}` for each line, and `provenance` holds every entry reached by provenance links from the records, the stubs and the records on their lines. A change to a second motive, to an exception to it or to an occurrence beneath a claim therefore changes the digest of every rule that depends on it. A change to an unrelated record does not. The static closure of a record on one branch leaves out records of branches exclusive with it. A closure with an unresolved link has no digest. For a transfer, the starting record is the `XFER`.
 
 ### 17.4 Assembly order
 
@@ -635,39 +707,101 @@ The **static closure**, used for digests, applies the same table to the whole mo
 10. Permission, distance, support and abstentions for this use.
 11. The package, with the ID and provenance of each item.
 
-Steps 1 to 4, 8 and 10 are mandatory. Text that the assembler writes itself, such as a list of what the question leaves open, names only circumstances found in the question or in the records returned. **They MUST NOT be dropped to save space, and a rule MUST NOT be delivered without its closure.** If the package is too large, whole rule groups are removed, least relevant first, and the package says which. If the mandatory part alone does not fit, assembly fails rather than returning a misleading subset.
+The assembler starts from the rules selected for the question, every `STATE` in force at S, every `REL` toward someone present, the `VOICE` and `STRESS` records in force, every `KNOW` record withheld from someone present, and any other record the operator selects. It delivers the closure of them all. Apart from what the operator added, none of this is optional.
+
+Steps 1 to 4, 8 and 10 are mandatory, and so is the closure of every record delivered. Text that the assembler writes itself, such as a list of what the question leaves open, names only circumstances found in the question or in the records returned.
+
+**When the package is too large**, in the unit that the operator names, optional context goes first, and then other records that the operator added. Then whole rule groups go, a group being a selected rule with whatever only its closure needs, in the reverse of the operator's order of relevance. A rule that another closure still needs stays. The package names each rule removed. Nothing mandatory is dropped, shortened or replaced by a stub to save space. If the first rule's group does not fit with the mandatory steps, assembly fails, and reports the size it needed. It does not return a misleading subset.
+
+**What withheld content looks like.** A required field that is withheld, or a required list that becomes empty, reads `{absent: UNKNOWN, note: not established here}`. For a rule, "required" follows its stored maturity. An optional one is left out. An ending not disclosed at C is delivered as `valid_until: null`. `wording_needs`, `closed_by`, `reader_learns`, `revises`, `rev`, `review` and `promoted_by` go only to the operator, because each can show that something changes later. So does `asserted_through`, until S has passed it.
+
+**The respondent part must also contain**, where they apply: the permission, as the strictest value that Section 18.4 gives for any selected rule; the states in force, or that none is established; records with no known date, in a list of their own; the marks on every record and stub, each with its field, and for `KNOWLEDGE_NOT_HELD` the proposition; notices of attested exceptions, identical ones once; pairs of rules, or of modifiers of one rule, whose interaction is not recorded; the label "later than S"; the capped maturity of each rule and stub; rules removed for size; and the IDs and titles of other records that qualified.
+
+**Keep the text that was delivered**, with its digest. The specification fixes what a package contains and not its layout, so two assemblers may word the same package differently.
 
 **Giving the whole model is allowed**, and is often simplest when it fits and C is the end of the boundary. It is not a substitute for an earlier cutoff: a respondent who holds the whole file and is told to answer as of V2 has been exposed to the rest, and the result is recorded that way. Shorter is not assumed to be better, nor longer harmless. Record what was delivered.
 
-**By hand, until tools exist:** list the records in force at S; strike everything whose evidence or wording is later than C; take the rules for the situation; follow the table above; read the result once looking only for later events. Record who did it.
+**By hand, until tools exist:** list the records in force at S; strike everything whose evidence or wording is later than C; take the rules for the situation; follow the tables in Section 17.3 until nothing new appears; mark what is missing; read the result once looking only for later events. Record who did it.
 
 ### 17.5 Two audiences
 
 A package has a **respondent part** and an **operator part**.
 
-- **Both** receive `KNOWLEDGE_NOT_HELD`, `OUTSIDE_STATED_STATE`, `BEYOND_ASSERTED_PERIOD`, "interaction not recorded", notices of an attested exception, records that qualified but were not selected (IDs and titles), and anything omitted for size.
-- **Only the operator** receives `REOPENED`, `REASSESS_STRENGTH`, discarded branches, and the counts, IDs and reasons for content withheld by the cutoff. Attached to a record, each of these tells the reader that something about it changes later.
+- **Both** receive the marks `KNOWLEDGE_NOT_HELD`, `OUTSIDE_STATED_STATE`, `BEYOND_ASSERTED_PERIOD`, `BASIS_INCOMPLETE` (with the field), `NO_TRANSFER_RECORD` and `UNPLACED`, "interaction not recorded", notices of an attested exception or limit, records that qualified but were not selected (IDs and titles), and anything omitted for size.
+- **Only the operator** receives `REOPENED`, `REASSESS_STRENGTH`, discarded branches, and the counts, IDs and reasons for content withheld by the cutoff, including missing dependencies. Attached to a record, each of these tells the reader that something about it changes later.
 - The respondent is told, once and for the whole package, that it is bounded at C and that anything not stated is not established at C.
-- The respondent part uses names and plain words beside every code and ID.
+- The respondent part carries Sections 18.1 to 18.3, and the meaning of the permission values that apply, printed in full. A link will do for a respondent who also works in the repository.
+- The respondent part uses names and plain words beside every code and ID: what a motive is, not only its number.
 
 ## 18. Applying a model to a scenario
 
-A scenario answer is derivative. It is never evidence and never changes the model.
+*Sections 18.1 to 18.3 are written for the respondent and stand alone. A scenario answer is derivative. It is never evidence and never changes the model.*
 
-An application (`APP`, kept outside the model's analytical components) records: the question; the assumptions made, including those the scenario left open; S, C and mode; the records used, by ID; distance; the response families and what separates them; what is unlikely; determinacy; permission; what would change the answer; and `ground_truth`, normally `NO_GROUND_TRUTH`.
+### 18.1 Answering
 
-**Determinacy** says how many response families remain once the scenario's conditions are applied. The names come from the [Classroom of the Elite project's behavioral reconstruction protocol](../../series/classroom-of-the-elite/00%20Frameworks%20and%20Methods/COTE_BEHAVIORAL_RECONSTRUCTION_PROTOCOL_THROUGH_Y2.md) ("COTE" below), the only place in the repository that had defined them:
+1. Answer from the package and the question. What the package does not state is not established at that point. If you recognize the work, say so, and do not use what you remember.
+2. A rule describes a tendency, seen from the character's side. It is not an instruction, and it fires only if the character would perceive its trigger.
+3. An executive-profile passage gives orientation. Predict from the records it names. If the question turns on something that the package lists and does not contain, such as another rule, answer what holds without it and name what is needed.
+4. Take the state, the person present and what the character knows before choosing a rule. Read each rule with its exceptions and modifiers.
+5. Check the marks on each rule (Section 18.2). Do not fill a marked gap with an assumption, unless you state the assumption and what follows if it is wrong.
+6. Give the response families that remain and what separates them, what is unlikely, the determinacy, the distance and confidence, the assumptions, and what would change the answer.
+7. Treat behavior and wording separately. Good evidence for what someone would decide is not evidence for how they would phrase it.
+
+A **response family** is a group of answers that come to the same choice. **Distance** is how far the question lies from the evidence shown: `D0` the attested situation, `D1` a close variant, `D2` a new situation in the same world, `D3` another setting, which also needs its chronology, relationships and setting stated (Method Section 11). If the package gives no confidence, judge the distance from the evidence and report confidence as `OPEN`.
+
+What someone did not do in one scene is not something they do not do.
+
+An evidence entry marked `PRESENTATION` describes how the work shows the character, such as a cut or a line of narration. It is not something the character did or knows. `UNRESOLVED` means that the two could not be told apart.
+
+### 18.2 What a marked rule can still do
+
+These marks come with the package:
+
+- `KNOWLEDGE_NOT_HELD`: at this point the character does not hold something that the rule needs.
+- `OUTSIDE_STATED_STATE`: the rule was stated for another phase of the character's life.
+- `BEYOND_ASSERTED_PERIOD`: the author claimed it only up to an earlier point.
+- `BASIS_INCOMPLETE`: something that the rule depends on, in the field named, is not established here.
+- `NO_TRANSFER_RECORD`: the rule comes from another area of life, and the model gives no reasoning for carrying it over.
+- `UNPLACED`: the record has no known date.
+
+A returned rule may **inform** the picture of the character. To **support a prediction** about the character, or to **decide** between response families, it needs more. These are three uses, not grades. The limits below are expressed through the existing permission and determinacy values, and no further label is reported.
+
+| Mark | Can it support a prediction? | Can it decide between families? |
+|---|---|---|
+| None | Yes, within the permission and distance | Yes |
+| `KNOWLEDGE_NOT_HELD` | No prediction that assumes the knowledge. It may say what would follow if the character learned it. Nor does it show that the character would act otherwise | No |
+| `OUTSIDE_STATED_STATE` | Only as a hypothesis, with a reason from the package why the mechanism should still hold in this state | No |
+| `NO_TRANSFER_RECORD` | Only as a hypothesis that is argued in the answer: what the two situations share, what differs, a rival reading, and what would count against it (Method Section 11.1) | No |
+| `BEYOND_ASSERTED_PERIOD` | Yes, on the stated assumption that nothing has changed | Only on that assumption |
+| `BASIS_INCOMPLETE` | Yes for what the rule still says. No for anything that rests on the missing field, such as why the character acts, or which motive wins | Not if the choice turns on the missing field |
+| An exception or limit is attested, wording not established | Yes | Not if the exception could apply here. It must be assumed to, unless the package shows otherwise |
+| Interaction not recorded, or recorded as `UNRESOLVED` | Yes, each rule for its own response | Not if the two responses exclude each other |
+| Confidence not established | Yes. Report the confidence as `OPEN`. A missing grade is never read as a good one | Yes, if the rest decides |
+| `UNPLACED` | No. It may inform | No |
+
+**For every mark, ask whether what is missing could reverse the answer.**
+
+- **If it could not**, say why, and answer.
+- **If it could**, narrow the claim, or keep the contrary family and name the missing condition (`BRANCHED`), or decline that point (`ABSTAIN_ON_CLOSURE`).
+
+Decline the point and not the whole question. A mark on one rule takes nothing from what other rules or limits support by themselves. It is usually still possible to say what is unlikely, what holds either way and which condition separates the families. Hedging where the evidence is adequate is a failure too (MACRP Section 10.4).
+
+### 18.3 Determinacy
+
+**Determinacy** says how many response families remain once the scenario's conditions are applied:
 
 | Value | Use when |
 |---|---|
 | `NARROWLY_DETERMINED` | One response family clearly dominates |
-| `BRANCHED` | Two or more remain, and the application names the condition that separates them |
+| `BRANCHED` | Two or more remain, and the answer names the condition that separates them |
 | `OPEN_FIELD` | The model excludes more than it selects |
-| `ABSTAIN_ON_CLOSURE` | Answering would settle something the evidence keeps open |
+| `ABSTAIN_ON_CLOSURE` | Answering would settle something the evidence keeps open, or needs evidence that is not here |
 
-It is a description of one answer. It is not confidence, a grade or a property of the rule, and it does not replace the reasoning that Method Section 11.1 asks for in words. An underdetermined scenario MUST return more than one family, or an abstention. The likeliest-sounding single answer is not a default.
+It describes one answer, or one part of an answer. It is not confidence, a grade or a property of the rule, and it does not replace the reasoning that Method Section 11.1 asks for in words. An underdetermined scenario MUST return more than one family, or an abstention. The likeliest-sounding single answer is not a default.
 
-**Permissions** (`PERM`) state in advance how far a model may be used in a scope. The names are again COTE's:
+### 18.4 Permission
+
+A `PERM` record states in advance how far a model may be used in a scope. Each column runs from the widest to the strictest. These names and those of Section 18.3 come from the [Classroom of the Elite project's behavioral reconstruction protocol](../../series/classroom-of-the-elite/00%20Frameworks%20and%20Methods/COTE_BEHAVIORAL_RECONSTRUCTION_PROTOCOL_THROUGH_Y2.md), the only place in the repository that had defined them.
 
 | `behavior` | | `voice` | |
 |---|---|---|---|
@@ -676,11 +810,15 @@ It is a description of one answer. It is not confidence, a grade or a property o
 | `STRUCTURAL_ONLY` | Role, obligations and exclusions, no personal motive | `VOICE_PARAPHRASE_ONLY` | What is conveyed, not the words |
 | `ABSTAIN_CHARACTER_SPECIFIC` | No character-specific prediction | `VOICE_ABSTAIN` | No line |
 
-**When no `PERM` record qualifies, the default is `CONTEXT_ANCHORED` and `VOICE_PARAPHRASE_ONLY`**, and the package says so. Silence is not permission.
+**When no `PERM` record qualifies, the default is `CONTEXT_ANCHORED` and `VOICE_PARAPHRASE_ONLY`**, and the package says so. Silence is not permission. If several qualify, or if one that the cutoff withholds is stricter than the default, the strictest value holds. The respondent is given the value and no reason. Under `CONTEXT_ANCHORED`, a transfer to another domain can be offered only as a hypothesis.
 
-Behavior and voice are always given separately. Good evidence for what someone would decide is not evidence for how they would phrase it. A permission is the author's bound on use, not the evaluator's scenario readiness, and it MUST NOT be reported as one.
+Behavior and voice are always given separately. A permission is the author's bound on use, not the evaluator's scenario readiness, and it MUST NOT be reported as one. No mark widens it.
 
-**Worked examples** are allowed when they show how records combine. They are labeled hypothetical, sit after the analytical sections, cite the records they use and are excluded from retrieval unless asked for. Prefer pairs in which one condition changes.
+### 18.5 Recording an application
+
+An application (`APP`) is kept outside the model file, normally beside the validation records. It records: the question; the assumptions made, including those the scenario left open; S, C and mode; the records used, by ID, with their marks and how each mark was handled; distance; the response families and what separates them; what is unlikely; determinacy; permission; what would change the answer; and `ground_truth`, normally `NO_GROUND_TRUTH`.
+
+**Worked examples** are allowed when they show how records combine. They are labeled hypothetical, kept in a companion document as applications are, and cite the records they use. Prefer pairs in which one condition changes.
 
 ---
 
@@ -703,8 +841,8 @@ Analytical checks use the Method Section 17 results per record. Operational test
 | Field | Content |
 |---|---|
 | `id`, `layer`, `method` | `method` names the check: a tool and version, `FIDELITY_AUDIT`, `ADVERSARIAL_REVIEW`, or `MACRP_TEST_A` to `MACRP_TEST_G` (not to be confused with the modes MACRP-R, -T and -F) |
-| `target` | `model_id`, `model_version`, `commit`, `model_digest`, and either `records` (each with its `closure_digest`) or `WHOLE_MODEL` |
-| `delivery` | For operational tests: retrieval contract, query and package digest, or `FULL_MODEL` |
+| `target` | `model_id`, `model_version`, `commit`, `file_digest`, `model_digest`, `bound_to` (one or more of `FILE`, `MODEL`, `CLOSURE`), and either `records` (each with its `closure_digest` and, for a rule, the `maturity` it had) or `WHOLE_MODEL` |
+| `delivery` | For operational tests: retrieval contract; assembler and version, or `BY_HAND`; query; starting records; any size limit; passages digest; package digest; and where the delivered text is kept. For a whole model given as it stands: `FULL_MODEL`, the package digest and the commentary digest |
 | `performed_by` | Role; `AUTHOR` or `NON_AUTHOR`; what the person or agent had already seen, including the draft and the author's conclusions |
 | `exposure` | The three facts of MACRP Section 10.3: outcome, latent knowledge, probe |
 | `question` | Link to the frozen question or audit scope |
@@ -717,21 +855,34 @@ Analytical checks use the Method Section 17 results per record. Operational test
 
 Reviewers who share a model, a context or the author's conclusions are not independent merely because they are separate sessions. Record what was shared.
 
+**What a result is bound to** is stated in `target.bound_to`, and depends on what was tested. At least:
+
+| Result | Bound to |
+|---|---|
+| Structural, and any finding about authority, conformance, maturity, promotion or evidence review | `FILE`: the file digest |
+| Analytical, on named records | `CLOSURE`: the closure digest of each |
+| Operational, on an assembled package | `CLOSURE`: the list of starting records and the closure digest of each, the passages digest, the query, and the contract and assembler |
+| Operational, on `FULL_MODEL` | `MODEL`: the model digest and the commentary digest |
+| Any other `WHOLE_MODEL` result | `MODEL`: the model digest |
+
 **When a result still applies** is computed from digests, never typed:
 
 | State | Condition |
 |---|---|
-| `CURRENT` | The model digest is the one tested |
-| `CARRIED` | A later version, in which every tested record's closure digest is unchanged. For an operational test, the package digest (Section 7) is unchanged too |
-| `HISTORICAL` | Anything else. The result describes the earlier version only |
-| `UNBOUND` | The result names no exact content, as with most existing records |
+| `CURRENT` | Everything it is bound to is unchanged, and the model digest is the one tested |
+| `CARRIED` | The model digest has changed, and everything the result is bound to has not |
+| `HISTORICAL` | Something it is bound to has changed, including the assembler. The result describes the earlier version only |
+| `UNBOUND` | The result does not give every digest that its kind requires, as with most existing records |
 
-- A `WHOLE_MODEL` result never carries to a different digest.
+- A structural result, and any `WHOLE_MODEL` result, therefore never carries.
+- **Maturity, promotion links and evidence reviews are outside every digest except the file digest**, so that entering a conclusion does not void the test it came from. The price is that no earlier result vouches for them. After any change to one, the structural check is run again.
+- **A promotion needs a qualifying result**: one that `promoted_by` names, that is `VALID`, that the rule survived, whose exposure MACRP Section 7.3 or the project's own promotion standard accepts, and that is `CURRENT` or `CARRIED` for this rule. If it has become `HISTORICAL`, recompute the closure at the tested commit and compare:
+  - the closure is identical, and only something else that was delivered or hashed has changed: the rule is unchanged and the promotion stands;
+  - only the header differs, for example because the boundary was widened or a volume that no entry in the closure uses was divided into chapters: the rule is unchanged under MACRP Section 7.3. The promotion stands if a `REV` entry records who judged that the change does not bear on the rule, and why;
+  - a record or evidence entry differs: the rule is changed. It returns to `CANDIDATE_POLICY` or `OBSERVED` until it is retested. This is strict, and it includes changes that turn out not to matter. The pilot reports how often it happens.
 - A changed date is a change. It alters what an `AS_OF` query returns.
-- For a native model, a rule counts as "unchanged" under MACRP Section 7.3 only if its closure is unchanged too.
-- Promoting a rule on the strength of a test does not void that test, because maturity is outside every digest.
-- A rule whose meaning changes loses the results that promoted it, and returns to `CANDIDATE_POLICY` or `OBSERVED` until it is retested.
-- **Independently verified** is a statement about one model digest, made in the validation home and never in the model. It requires an error-free run of an approved validator and a published source audit by someone other than the author. The audit covers every rule above `OBSERVED` and a stated sample of the rest. It says who checked what. It is not a conformance level, a grade or a claim of accuracy beyond what was checked.
+- For a native model, a rule counts as "unchanged" under MACRP Section 7.3 only if the records and evidence in its closure are unchanged too. A change to the header alone is the case above.
+- **Independently verified** is a statement about one file digest, made in the validation home and never in the model. It requires an error-free run of an approved validator and a published source audit by someone other than the author. The audit covers every rule above `OBSERVED` and a stated sample of the rest. It says who checked what. It is not a conformance level, a grade or a claim of accuracy beyond what was checked.
 - Retest when a result is needed for a use and is `HISTORICAL`. A model without current results is usable, and says so.
 
 ## 21. Revision
@@ -749,10 +900,11 @@ Reviewers who share a model, a context or the author's conclusions are not indep
 | `PRIOR_STATE_REVEALED`: something already true is disclosed | New record with an early period and late evidence, linked by `REINTERPRETATION` if it replaces a reading | Usually `REVISE` | Historical for what it replaces |
 | `REJECTED`: the reading is withdrawn | Record removed, ID retired, `READ` record added | `REJECT` | Historical |
 | `RELATIONSHIP_CHANGED` | As `DEVELOPMENT`, on the `REL` record | None; both stand | As `DEVELOPMENT` |
-| `DOMAIN_ADDED`: a newly examined area of life | New record. An existing rule is widened only with evidence from the new domain, and the extension starts at its own maturity | A new claim | Kept for unchanged records only |
+| `DOMAIN_ADDED`: a newly examined area of life | New record. An existing rule is widened only with evidence from the new domain, and the extension is a record of its own, with its own maturity, so that an earlier cutoff does not show it | A new claim | Kept for unchanged records only |
+| `MATURITY_REVIEWED`: a rule promoted or returned, or a changed header judged not to bear on it | Kept, `rev` unchanged | None | Unaffected, except structural ones |
 | `REPRESENTATION_ONLY`: the same content in another form | Kept, or mapped one to one | `PRESERVE` | Section 21.3 |
 
-A closing date or added counterexample changes a record's closure, so results that depended on it become historical. That is intended: it prompts someone to ask whether they still hold.
+A closing date or added counterexample changes a record's closure, so results that depended on it become historical. That is intended: it prompts someone to ask whether they still hold. For a promoted rule, Section 20 says what follows.
 
 The transitions follow MACRP Section 8.1, which governs if this table seems to say otherwise.
 
@@ -800,13 +952,14 @@ Both forms use these section headings, in this order and with this wording. In s
 | 9. Ordinary life and personal preferences | `ordinary_life_preferences` |
 | 10. Competencies, limits and willingness | `abilities_and_willingness` |
 | 11. Stress, conflict and recovery | `stress_responses` |
-| 12. Scenario application | `domain_transfer`, `scenario_permissions`, `abstention_conditions`, applications |
-| 13. Counterexamples and limitations | `counterexamples`, `negative_constraints`, `interpretation_history`, `dimension_crosswalk` |
+| 12. Scenario application | `domain_transfer`, `scenario_permissions`, `abstention_conditions`, and a link to any worked applications |
+| 13. Counterexamples and limitations | `counterexamples`, `negative_constraints`, `interpretation_history`, `dimension_crosswalk`, `analytical_notes` |
 | 14. Evidence navigation | `evidence_references`, or a link to the sidecar |
 | 15. Validation and revision history | A link to the validation home, `revision_history` |
 
 - Section 3 may be empty. Any other section with no records prints its coverage state and note. It is not omitted, because an absent heading looks like an oversight.
 - Rules, relationships and states are presented as titled entries: authored explanation first, then the fields as a short list or compact table. Uniform short records (evidence, preferences, knowledge) are presented as tables.
+- A `NOTE` may stand beside the records it bears on. A renderer prints it in the section of the first record it names.
 - Statements show their evidence IDs and any status other than the record's default. Generated output also shows the derived first and last support.
 - Names are written out. IDs support the prose and never replace it, so that a reader can follow the argument without a lookup table.
 - The reading form MUST NOT be a single long YAML block. In single form, a block holds one record, or a run of short records belonging to that section.
@@ -826,19 +979,19 @@ No tool, schema file or CI check is introduced by version 1.0. This section fixe
 |---|---|---|---|
 | `validate_character_model` | A model in either form, with sidecars | A report listing errors and warnings by code and record ID | Load single-form blocks in document order and join list components; reject a header component given twice; reject every field these tables do not list; apply Sections 7 to 16; exit nonzero on any error |
 | `render_character_model` | `MODEL.yaml` and sidecars | `MODEL.md` | Be deterministic: the same bytes for the same input and version, with no dates, paths or environment in the output. Print authored prose unchanged. Emit the front matter in Section 5 |
-| `resolve_character_state` | A model and a query | The qualifying records, with flags | Implement Section 17.2 exactly, and never guess at an incomparable position |
-| `assemble_reconstruction_context` | A model, a query, a size limit | A package with respondent and operator parts, and a digest | Implement Sections 17.3 to 17.5. Fail rather than break closure |
-| `audit_model_provenance` | A model and a repository snapshot | A provenance report | Check that paths, commits and anchors exist, count distinct occurrences, list shared evidence, list evidence-bound fields without their own evidence, and compute validation states |
+| `resolve_character_state` | A model and a query | The qualifying records, with flags | Implement Section 17.2 exactly, judge records as stored, and never guess at an incomparable position |
+| `assemble_reconstruction_context` | A model, a query, a size limit | A package with respondent and operator parts, and the digests that Section 20 needs | Implement Sections 17.3 to 17.5. Report every missing mandatory link. Fail rather than break closure |
+| `audit_model_provenance` | A model and a repository snapshot | A provenance report | Check that paths, commits and anchors exist, count distinct occurrences, list shared evidence, list evidence-bound fields without their own evidence, report the size of each rule's closure, and compute validation states |
 
-**Errors** (nonconforming): invalid serialization; missing required field without an absence marker; unknown vocabulary value or core key; duplicate or unresolved ID; evidence-bound field without evidence; `valid_until` without `closed_by`; typed derived date; `KNOWS` with a truth other than `TRUE`; maturity above `OBSERVED` on one occurrence without explicit establishment; `PROMOTED_POLICY` without `promoted_by`; empty `wording_needs`, or one that names an entry the statement does not cite; a typed `CLAIM` position that differs from the derived one, or a `CLAIM` that mixes branches or continuities; a record named in a `REV` entry without the matching `rev`; a `LIMIT` with no evidence, records or `wording_needs`; `PERFORMED_VOICE` without an entry in a permitted lane; a missing `coverage` entry; `CLAIM` without `rests_on`; `EVIDENCE_BACKED` limit without evidence; rendered file that differs from its source; quartet mismatch.
+**Errors** (nonconforming): invalid serialization; missing required field without an absence marker; unknown vocabulary value or core key; duplicate or unresolved ID; evidence-bound field without evidence; `valid_until` without `closed_by`; typed derived date; `KNOWS` with a truth other than `TRUE`; maturity above `OBSERVED` on one occurrence without explicit establishment; `PROMOTED_POLICY` without `promoted_by`, or with a result that does not qualify under Section 20 (a header change that no one has judged is only a warning); empty `wording_needs`, or one that names an entry the statement does not cite; a typed `CLAIM` position that differs from the derived one, or a `CLAIM` that mixes branches or continuities; a record named in a `REV` entry without the matching `rev`, except under `MATURITY_REVIEWED`; a `LIMIT` with no evidence, records or `wording_needs`; `PERFORMED_VOICE` without an entry in a permitted lane and observation class; a `DIRECT_OBSERVATION` about the character, or one of the records that Section 16 excludes, that rests only on `PRESENTATION` and `UNRESOLVED` entries; a statement that rests only on them in a record without `presentation_basis.connection`; an explanation given both beside the block and in it; an empty `route` marker on an entry not attributed to `PRESENTATION` or `UNRESOLVED`; a `NOTE` without an explanation; a missing `coverage` entry; `CLAIM` without `rests_on`; `EVIDENCE_BACKED` limit without evidence; rendered file that differs from its source; quartet mismatch.
 
-**Warnings** (a person decides): text that names a position later than the record's cited evidence; a record whose wording needs all of a long evidence list; evidence shared by records that were not reviewed together; one paraphrase reused for many locators; a rule with no counterexample, rival or excluded response of substance; a model whose evidence is all crisis; unbound validation; an unplaced record.
+**Warnings** (a person decides): text that names a position later than the record's cited evidence; a record whose wording needs all of a long evidence list; evidence shared by records that were not reviewed together; one paraphrase reused for many locators; a rule with no counterexample, rival or excluded response of substance; a model whose evidence is all crisis; unbound validation; an unplaced record; section commentary that cites evidence, names a declared person together with a claim, or runs past a short paragraph; `presentation_basis` without `alternatives`; a promotion whose closure header has changed without a recorded judgment; a record ID named in prose and in no link field; a heading that says more than the record's title; a required `KNOW` record with `stance: UNAWARE`; in a model of ten or more rules, a closure that holds more than half of the records.
 
 **Existing tools.** Reuse the restricted YAML loader, canonical serializer and authority parser in `tools/character_index_core.py`. The repository validator already checks links, encoding, secrets, publication hazards and the authority graph; do not duplicate it. A UCRM check should enter CI as a warning for declared native models, become an error only by a separate governance change, and never run against models that declare no conformance.
 
 **Enforceable now, by reading:** forms, authority, IDs, the separation of axes, absence states, evidence entries, permissions, revision entries and hand-assembled packages. **Needs tools before it can be relied on:** package form as current authority, computed digests and validation states, automated retrieval and independent verification.
 
-**Never enforceable by a program:** that a passage supports its sentence, that wording owes nothing to later reading, that a rival is a serious one, or that a model is worth having. A vague model can satisfy every check here. That is why fidelity review is separate and is not optional before a model is offered as mature (Method Section 17).
+**Never enforceable by a program:** that a passage supports its sentence, that wording owes nothing to later reading, that a rival is a serious one, that commentary is free of substance, that an author has declared every dependency, or that a model is worth having. A vague model can satisfy every check here. That is why fidelity review is separate and is not optional before a model is offered as mature (Method Section 17).
 
 ## 24. Conformance and adoption
 
@@ -850,15 +1003,15 @@ Conformance has one declared level. A native model declares it as `ucrm_conforma
 | `COMPATIBLE` | Transitional. The model keeps its own format, and a written mapping gives each of its record types, IDs and vocabularies a UCRM equivalent, lists what has none, and states its temporal guarantee: `DATED_STATEMENTS`, `DATED_RECORDS` or `UNDATED` |
 | `NATIVE` | The model meets every MUST in this specification, in either form |
 
-Independent verification is not a level. It belongs to one digest and lives with the validation records (Section 20).
+Independent verification is not a level. It belongs to one file digest and lives with the validation records (Section 20).
 
 `conformance_checked_by` is `MANUAL` or the tool and version. In a native model, `deviations` lists departures from a SHOULD, with the reason. Size is not a criterion. A minor character with one state, two evidence entries and no rule can be native.
 
 **Adoption**
 
-1. Once this specification is on `main`, a **new architecture** that includes reconstruction SHOULD adopt it, and in any case states its model format. A project that already has an architecture and no model convention MAY adopt it for new models.
+1. Once this specification is on `main`, it is recommended for a **new architecture** that includes reconstruction. That is not a condition of initiation, and choosing otherwise needs no justification under this document. A project that already has an architecture and no model convention MAY adopt it for new models.
 2. Projects with an established convention keep it, and their models keep their authority, until the project explicitly decides to migrate. **No mass migration is authorized.**
-3. A MACRP run that issues models in a project with no model convention SHOULD consider UCRM and record the choice. Other runs may. It is never a reason to rewrite a model outside the run's scope.
+3. A MACRP run that issues models in a project with no model convention SHOULD consider UCRM and record the choice (MACRP Section 9.5). Other runs may. It is never a reason to rewrite a model outside the run's scope.
 4. A compatibility mapping is documentation. It changes no model and no assessment, and it adds no condition to how the model's existing results are kept.
 5. No assessment, discovery row or source boundary changes because a model adopted or did not adopt UCRM.
 
@@ -869,13 +1022,35 @@ Each phase needs its own approval. None starts because this document exists.
 | Phase | Delivers | Done when |
 |---|---|---|
 | 1 Governance | This specification, examples, registration | Reviewed and merged by the owner |
-| 2 Schemas and validator | JSON Schemas, `validate_character_model`, `audit_model_provenance`, seeded-defect tests | Every error above is caught by a test, and the synthetic model passes |
-| 3 Rendering | `render_character_model`, golden files | Two runs on two platforms give identical bytes. The owner may then approve package form as current |
-| 4 Time and context | `resolve_character_state`, `assemble_reconstruction_context` | The cases in Section 10.5 and the closure rules have tests |
-| 5 Pilot | Conversions of a few models beside the originals, as noncurrent drafts, with the serialization experiment in the design record | Independent equivalence review and published results, including negative ones |
-| 6 Adoption | Compatibility mappings, project decisions, CI promotion | Decided from the pilot's results |
+| 2 First pilot conversion | One model converted by hand beside its original, as a noncurrent draft | Its costs and losses are reported against the questions below, and the standard is simplified or kept |
+| 3 Schemas and validator | JSON Schemas, `validate_character_model`, `audit_model_provenance`, seeded-defect tests | Every error above is caught by a test, and the synthetic model passes |
+| 4 Rendering | `render_character_model`, golden files | Two runs on two platforms give identical bytes. The owner may then approve package form as current |
+| 5 Time and context | `resolve_character_state`, `assemble_reconstruction_context` | The cases in Section 10.5 and the closure rules have tests |
+| 6 Further pilots | The other conversions, one at a time, with the serialization experiment in the design record | Independent equivalence review and published results, including negative ones |
+| 7 Adoption | Compatibility mappings, project decisions, CI promotion | Decided from the pilot's results |
 
-Candidates for the pilot are Ayanokōji Kiyotaka, Yang Wen-li, Nishikigi Chisato and Shibuya Kanon, because their models differ most in form. This specification converts none of them.
+**The main open question is whether the added structure is worth its cost.** Everything after phase 1 should be judged by it. The first pilot conversion needs no tool, because the single form can be written and retrieved by hand. It comes before any tool, so that the cost is known before anything is built on the format. It should also try two savings that a reviewer proposed: one line that lists every required field for which nothing is recorded, in place of repeated absence markers, and model-level defaults for the evidence fields that rarely vary.
+
+Recommended pilot order. Each step is approved separately, and an unfavorable result at one step is a reason to simplify the standard before the next:
+
+1. **Yang Wen-li**: compactness, readability, and how well existing tables map.
+2. **Ayanokōji Kiyotaka**: long chronology, evidence by statement, dated retrieval, and carrying results across versions.
+3. **Nishikigi Chisato**: behavior that depends on information and on the person, and conditional response families.
+4. **Shibuya Kanon**: audiovisual characterization, rival explanations, developmental continuity and transfer between domains.
+
+This specification converts none of them. The pilot reports each of these separately, since a gain in one can hide a loss in another:
+
+| Question | Measures |
+|---|---|
+| What does it cost to store? | Size of the canonical model, by part |
+| What does the respondent receive? | Size of the delivered package, for each question; size of each rule's closure |
+| What does it cost to make and keep? | Effort to write, to convert, and to make and propagate one specified correction; errors introduced by doing so |
+| What does it cost to use? | Effort to retrieve and to answer |
+| Can people read it? | Time and accuracy of a reader who finds an answer in it |
+| Is it accurate? | Provenance errors found; later facts leaked; meaning lost or sharpened in conversion; promotions lost to changes that did not matter |
+| Does it help? | Behavioral fidelity; calibration; abstention, both too much and too little |
+
+**Stored size and delivered size are different things.** A longer canonical model can be justified if retrieval reliably delivers a smaller and more relevant package. If it does not, it is only longer. If a simpler form does as well at clearly lower cost, that result counts against this specification, and the specification should shrink.
 
 **No claim is made that UCRM improves reconstruction.** That is what the pilot is for.
 
@@ -889,8 +1064,8 @@ Candidates for the pilot are Ayanokōji Kiyotaka, Yang Wen-li, Nishikigi Chisato
 4. **Say what is missing, and say which kind of missing.**
 5. **Dates come from evidence. Never type a derived one.**
 6. **True at S, shown at C and known to the character are three different things.**
-7. **A rule never travels without its exceptions.**
-8. **When the evidence does not decide, neither does the model.**
+7. **A rule never travels without its exceptions, or without what it depends on.**
+8. **When the evidence does not decide, neither does the model.** What is missing is marked, and the answer is no wider than what remains.
 9. **A result belongs to the exact content that was tested.**
 10. **Well-formed is not the same as true.**
 
@@ -905,4 +1080,4 @@ Candidates for the pilot are Ayanokōji Kiyotaka, Yang Wen-li, Nishikigi Chisato
 
 # Revision history
 
-- **1.0 (2026-12-23):** Initial specification.
+- **1.0 (2026-12-23):** Initial specification. Amended before its first merge, after external review: complete closure over mandatory links, limits on what a marked rule can support, presentation as evidence, no substantive text outside the digest, results bound to what was delivered, reading by task, and a pilot that measures cost.

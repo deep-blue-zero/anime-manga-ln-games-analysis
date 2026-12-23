@@ -42,7 +42,7 @@ ucrm_conformance_checked_by: MANUAL
 
 ## 1. Identity, authority and scope
 
-Mio is the lamp keeper's apprentice at a river landing. The model covers the four volumes of an invented novel. An invented stage adaptation is excluded. V3 is divided by chapter, because Mio forms a mistaken belief and acts on it within that one volume.
+The model covers the four volumes of an invented novel. An invented stage adaptation is excluded. V3 is divided by chapter, because the records need finer dates there. Records are explained above their blocks, and evidence is listed in Section 14.
 
 ```yaml ucrm
 schema_version: "ucrm/1.0"
@@ -85,7 +85,7 @@ coverage:
   personal_history: {state: PARTIAL, note: One childhood scene}
   knowledge_and_beliefs: {state: PARTIAL, note: Only the belief about Ren}
   stable_dispositions: {state: UNKNOWN, note: Recurrence across states was not assessed}
-  motives_and_values: {state: PARTIAL, note: Which motive wins is not shown}
+  motives_and_values: {state: PARTIAL, note: One occasion shows which motive wins}
   appraisal_mechanisms: {state: COVERED}
   decision_rules: {state: PARTIAL, note: Lamp duty only}
   directed_relationships: {state: PARTIAL, note: Ren only. Conduct toward Oda is in RULE-02}
@@ -131,7 +131,7 @@ executive_profile:
 ```yaml ucrm
 central_tensions:
   - key: a
-    text: "She answers for the lamp, and she tells no one when it may be failing."
+    text: "She answers for the lamp, and until she has looked she tells no one that it may be failing."
     records: [MOT-01, RULE-01]
     evidence: [EV-03, EV-04]
 ```
@@ -179,7 +179,7 @@ developmental_states:
 ```
 
 <a id="HIST-01"></a>
-### HIST-01: The warning nobody answered
+### HIST-01: A childhood evening at the landing
 
 This happened in her childhood, and the reader learns of it only in V3. At a V2 cutoff the model must not use it, even though it already lies in her past.
 
@@ -195,13 +195,14 @@ personal_history:
 ```
 
 <a id="KNOW-01"></a>
-### KNOW-01: What she thinks Ren did
+### KNOW-01: Who told Oda
 
 Three things are kept apart: she believes it (from V3, ch. 2), it is false, and the reader finds that out only in V4.
 
 ```yaml ucrm
 knowledge_and_beliefs:
   - id: KNOW-01
+    title: Who told Oda
     status: DIRECT_OBSERVATION
     proposition: Ren told Oda that she had left the lamp unwatched.
     stance: BELIEVES
@@ -228,16 +229,22 @@ motives_and_values:
   - id: MOT-01
     status: ANALYTICAL_INFERENCE
     statement: {text: She wants the lamp never to fail through her., status: ANALYTICAL_INFERENCE, evidence: [EV-03, EV-04]}
-    yields_to: {absent: UNOBSERVED, note: No scene makes her give this up}
+    yields_to:
+      - {record: MOT-03, when: {text: "There is fog, and someone is out on the river.", status: ANALYTICAL_INFERENCE, evidence: [EV-11]}}
     span: {valid_from: V2, valid_until: null}
     evidence: [EV-03, EV-04]
   - id: MOT-02
     rev: "2"
     status: HYPOTHESIS
     statement: {text: She wants Oda to think her reliable., status: HYPOTHESIS, evidence: [EV-02]}
-    yields_to: {absent: UNKNOWN, note: Not tested against MOT-01}
     span: {valid_from: V1, valid_until: null}
     evidence: [EV-02]
+  - id: MOT-03
+    status: HYPOTHESIS
+    statement: {text: She wants nobody on the river to be hurt., status: HYPOTHESIS, evidence: [EV-06, EV-11], wording_needs: [EV-11]}
+    span: {valid_from: V4, valid_until: null}
+    evidence: [EV-06, EV-11]
+    wording_needs: [EV-11]
 ```
 
 ## 6. Decision mechanisms
@@ -270,7 +277,7 @@ decision_rules:
     counterconditions:
       - {key: d, text: "In thick fog, with someone on the water, she rang for help first.", status: DIRECT_OBSERVATION, evidence: [EV-11]}
     characteristic_errors:
-      - {key: e, text: She works on alone until she is hurt., status: DIRECT_OBSERVATION, evidence: [EV-08]}
+      - {key: e, text: Once she worked on alone until she was hurt., status: DIRECT_OBSERVATION, evidence: [EV-08]}
     rivals:
       - key: f
         explanation: She is simply following an apprentice's routine.
@@ -320,6 +327,22 @@ decision_rules:
     evidence: [EV-01, EV-02]
 ```
 
+<a id="NOTE-01"></a>
+### NOTE-01: The order in which she acts
+
+RULE-01 is about the order in which she does things. She can trim and replace a wick, so going to the lamp first is also the quickest way to mend it. Once Ren is beside her in V2 she says at once what is wrong. The rule should not be read as secrecy, or as distrust of everyone else.
+
+```yaml ucrm
+analytical_notes:
+  - id: NOTE-01
+    title: The order in which she acts
+    status: ANALYTICAL_INFERENCE
+    records: [RULE-01]
+    bearing: QUALIFIES
+    span: {valid_from: V2, valid_until: null}
+    evidence: [EV-03, EV-05]
+```
+
 ```yaml ucrm
 rule_interactions:
   - id: INT-01
@@ -335,7 +358,7 @@ rule_interactions:
 ## 7. Directed relationships
 
 <a id="REL-01"></a>
-### REL-01: Mio toward Ren, at the lamp
+### REL-01: Toward Ren, at the lamp
 
 ```yaml ucrm
 directed_relationships:
@@ -356,7 +379,7 @@ directed_relationships:
 ```
 
 <a id="REL-02"></a>
-### REL-02: Mio toward Ren, at a distance
+### REL-02: Toward Ren, at a distance
 
 ```yaml ucrm
 directed_relationships:
@@ -365,7 +388,7 @@ directed_relationships:
     status: ANALYTICAL_INFERENCE
     toward: PERSON-ren
     summary: She avoids Ren and gives him no reason.
-    trust: {text: Withdrawn. She thinks that he reported her., status: DIRECT_OBSERVATION, evidence: [EV-07]}
+    trust: {text: Withdrawn. She thinks that he reported her., status: ANALYTICAL_INFERENCE, evidence: [EV-07]}
     rule_modifiers:
       - rule: RULE-01
         operation: SHIFT_THRESHOLD
@@ -374,6 +397,7 @@ directed_relationships:
         mediated_by: []
     span: {valid_from: V3-3, valid_until: V4, closed_by: [EV-10]}
     evidence: [EV-07, EV-08]
+    depends_on: [KNOW-01]
     revises: {record: REL-01, kind: SUCCESSOR_STATE, evidence: [EV-08]}
 ```
 
@@ -387,6 +411,7 @@ The source is prose. Nothing here describes how she sounds.
 ```yaml ucrm
 communication_profiles:
   - id: VOICE-01
+    title: Written speech
     status: ANALYTICAL_INFERENCE
     layer: WRITTEN_SPEECH
     language_basis: ORIGINAL
@@ -434,7 +459,7 @@ stress_responses:
   - id: STRESS-01
     status: DIRECT_OBSERVATION
     conduct: {text: She works alone until she sprains her wrist., evidence: [EV-08]}
-    onset: {text: She believes that Ren has reported her., evidence: [EV-07]}
+    onset: {text: She believes that Ren has reported her., status: ANALYTICAL_INFERENCE, evidence: [EV-07]}
     recovery:
       conditions: {text: Oda tells her what he saw., evidence: [EV-09]}
       helped_by: [PERSON-oda]
@@ -445,6 +470,26 @@ stress_responses:
 ```
 
 ## 12. Scenario application
+
+```yaml ucrm
+domain_transfer:
+  - id: XFER-01
+    status: HYPOTHESIS
+    source_rules: [RULE-01]
+    target: {domains: [market], conditions: Something at her own stall seems wrong}
+    bridge: {text: "She may treat her stall as she treats the lamp, as something to see to herself first.", status: HYPOTHESIS}
+    supported: She checks the stall herself before asking anyone.
+    unsupported: That she would hide the fault or blame herself for it.
+    rivals:
+      - key: a
+        explanation: The lamp matters to her because of what depends on it, and nothing depends on a stall.
+        predicts_differently: She would simply ask a neighbor.
+        would_decide: Something broken at the stall on a busy day.
+        evidence: [EV-04]
+    support: [{distance: D2, confidence: LOW, part: The whole transfer}]
+    span: {valid_from: V2, valid_until: null}
+    evidence: [EV-03]
+```
 
 ```yaml ucrm
 scenario_permissions:
@@ -565,7 +610,7 @@ A disposable prototype read Part A, checked it and produced the packages, the re
 
 ## 1. One question at two cutoffs
 
-The question is the same. The packages differ because her relationship to Ren differs, and because the reader knows less at V2. They run to about 770 and 880 words. Part A is about 3,300.
+The question is the same. The packages differ because her relationship to Ren differs, and because the reader knows less at V2. As printed they run to about 990 and 1180 words. Sections 18.1 to 18.3, which a respondent also receives, add about 1,000, so roughly 2,000 and 2,200 are delivered. Part A is about 3,500. For a model this small, retrieval saves little.
 
 ### As of V2
 
@@ -577,7 +622,7 @@ The question is the same. The packages differ because her relationship to Ren di
 >
 > - Mio notices a change in the light even in the middle of something else. A lamp that flickers is, to her, already her fault, and she goes to look at it alone.
 > - What she has told people has depended on who asked. When Ren found her at the ladder in V2, she said plainly what was broken. When Oda asked in V1 about a lamp she had not yet checked, she told him it was fine.
-> - She answers for the lamp, and she tells no one when it may be failing.
+> - She answers for the lamp, and until she has looked she tells no one that it may be failing.
 >
 > **State**
 >
@@ -597,10 +642,11 @@ The question is the same. The packages differ because her relationship to Ren di
 > - Applies: STATE-01; lamp-duty; toward general; at or near the landing
 > - Trigger: The light changes, or she thinks it may have.
 > - Appraisal: If the lamp fails, it is her doing. [source attributed, EV-04]
-> - Priorities: Favors MOT-01. When: *unknown* (not established here)
+> - Priorities: Favors she wants the lamp never to fail through her (MOT-01). When: not established here
 > - Likely: She walks out and inspects the lamp herself. [EV-01, EV-03]
 > - Also plausible: She leaves what she is doing without giving a reason. [EV-03]
 > - Unlikely: She first reports a possible fault to Oda. [EV-01, EV-02]
+> - Unless: not established here
 > - Rival explanation: She is simply following an apprentice's routine. It would differ in this: She would report as soon as she had looked, whatever she found. What would decide: A fault she cannot mend, with Oda close by. [EV-01]
 > - Would count against it: She suspects a fault and tells someone before looking.
 > - Maturity: recurs, not tested (`CANDIDATE_POLICY`)
@@ -610,6 +656,7 @@ The question is the same. The packages differ because her relationship to Ren di
 >
 > - Notices (APPR-01): A change in the light, even while she is busy with something else. Reads it as: Something she has failed to do. [source attributed, EV-04]
 > - Motive (MOT-01): She wants the lamp never to fail through her. [EV-03, EV-04]
+> - Read with it (NOTE-01): RULE-01 is about the order in which she does things. She can trim and replace a wick, so going to the lamp first is also the quickest way to mend it. Once Ren is beside her in V2 she says at once what is wrong. The rule should not be read as secrecy, or as distrust of everyone else. [EV-03, EV-05]
 >
 > **Toward Ren**
 >
@@ -620,12 +667,14 @@ The question is the same. The packages differ because her relationship to Ren di
 >
 > - Caution (LIMIT-01): Do not write her as a loner who dislikes help.
 > - Not known (INT-01): what she does when Ren and Oda are both present and ask about the lamp.
-> - The other rule named there (RULE-02, seen once or in one context (`OBSERVED`), toward Oda only): Oda asks about the lamp and she does not know the answer. Likely: She says the lamp is fine, then goes to look. [EV-01, EV-02]
+> - The other rule named there (RULE-02, seen once or in one context (`OBSERVED`), toward Oda only; shown so that the open case is clear, not for use): Oda asks about the lamp and she does not know the answer. Likely: She says the lamp is fine, then goes to look. [EV-01, EV-02]
 >
 > **Written speech (VOICE-01)**
 >
 > - Short sentences. Names of parts and tools rather than feelings.
 > - To Ren: plain. She says what is broken and what to hold. [EV-05]
+> - To Oda: polite and closed. She answers, and adds nothing. [EV-02]
+> - Caution: "It's fine" to Oda does not mean that she has looked. [EV-02]
 >
 > **Permission**
 >
@@ -633,11 +682,18 @@ The question is the same. The packages differ because her relationship to Ren di
 >
 > **Also available, not included**
 >
-> - ABIL-01 (an ability), LIFE-01 (a preference), MOT-02 (a motive)
+> - ABIL-01 (an ability), LIFE-01 (a preference), MOT-02 (a motive), XFER-01 (a transfer to another domain)
 >
-> **Evidence**: EV-01 (V1, ch. 2, lamp scene; shown action; source opened); EV-02 (V1, ch. 2, office scene; speech; source opened); EV-03 (V2, ch. 1, market; shown action; source opened); EV-04 (V2, ch. 1, on the pier; narrated thought; source opened); EV-05 (V2, ch. 1, ladder; shown action; source opened); EV-14 (Claim SYN-CLAIM-03; analysis; project record)
+> **Evidence**
+>
+> - EV-01 (V1, ch. 2, lamp scene; shown action; source opened): The light dips. She walks down the pier and inspects the lamp by herself.
+> - EV-02 (V1, ch. 2, office scene; speech; source opened): Oda asks about the lamp. She says it is fine before she has looked.
+> - EV-03 (V2, ch. 1, market; shown action; source opened): She sees the lamp flicker from her stall, leaves and trims the wick.
+> - EV-04 (V2, ch. 1, on the pier; narrated thought; source opened): She thinks that if it goes out it will be because of her.
+> - EV-05 (V2, ch. 1, ladder; shown action; source opened): Ren finds her. She tells him that the wick is bad and has him hold the ladder.
+> - EV-14 (Claim SYN-CLAIM-03; analysis; project record): Twice she inspects before she reports.
 
-A supported answer: she tells him what is wrong with the lamp and lets him help. That is `NARROWLY_DETERMINED`, because the question matches the condition of the relationship record. It still rests on one scene. The package gives no confidence grade, because the author's grade took the V4 fog scene into account. Whether she says why it matters to her is not left open: the package says that she does not.
+A supported answer: she tells him what is wrong with the lamp and lets him help. That is `NARROWLY_DETERMINED`, because the question matches the condition of the relationship record. It still rests on one scene. The package gives no confidence grade, so confidence is `OPEN`. Whether she also explains why it matters to her is not shown.
 
 ### As of V3, chapter 3
 
@@ -650,7 +706,7 @@ A supported answer: she tells him what is wrong with the lamp and lets him help.
 > - Mio notices a change in the light even in the middle of something else. A lamp that flickers is, to her, already her fault, and she goes to look at it alone.
 > - What she has told people has depended on who asked. When Ren found her at the ladder in V2, she said plainly what was broken. When Oda asked in V1 about a lamp she had not yet checked, she told him it was fine.
 > - The childhood scene suggests one reason for keeping things to herself: she once gave a warning, and nobody came.
-> - She answers for the lamp, and she tells no one when it may be failing.
+> - She answers for the lamp, and until she has looked she tells no one that it may be failing.
 >
 > **State**
 >
@@ -658,7 +714,7 @@ A supported answer: she tells him what is wrong with the lamp and lets him help.
 >
 > **What she believes or knows**
 >
-> - KNOW-01: she believes this: Ren told Oda that she had left the lamp unwatched. Whether it is true in the story: not established here. Not told to Ren.
+> - KNOW-01: she believes this: Ren told Oda that she had left the lamp unwatched. How she came to it: Her own guess, after Oda mentioned the lamp. Whether it is true in the story: not established here. Not told to Ren.
 >
 > **Not stated in the question**
 >
@@ -670,11 +726,12 @@ A supported answer: she tells him what is wrong with the lamp and lets him help.
 > - Applies: STATE-01; lamp-duty; toward general; at or near the landing
 > - Trigger: The light changes, or she thinks it may have.
 > - Appraisal: If the lamp fails, it is her doing. [source attributed, EV-04]
-> - Priorities: Favors MOT-01. When: *unknown* (not established here)
+> - Priorities: Favors she wants the lamp never to fail through her (MOT-01). When: not established here
 > - Likely: She walks out and inspects the lamp herself. [EV-01, EV-03]
 > - Also plausible: She leaves what she is doing without giving a reason. [EV-03]
 > - Unlikely: She first reports a possible fault to Oda. [EV-01, EV-02]
-> - Typical error: She works on alone until she is hurt. [direct observation, EV-08]
+> - Unless: not established here
+> - Known error: Once she worked on alone until she was hurt. [direct observation, EV-08]
 > - Rival explanation: She is simply following an apprentice's routine. It would differ in this: She would report as soon as she had looked, whatever she found. What would decide: A fault she cannot mend, with Oda close by. [EV-01]
 > - Would count against it: She suspects a fault and tells someone before looking.
 > - Maturity: recurs, not tested (`CANDIDATE_POLICY`)
@@ -684,26 +741,30 @@ A supported answer: she tells him what is wrong with the lamp and lets him help.
 >
 > - Notices (APPR-01): A change in the light, even while she is busy with something else. Reads it as: Something she has failed to do. [source attributed, EV-04]
 > - Motive (MOT-01): She wants the lamp never to fail through her. [EV-03, EV-04]
+> - Read with it (NOTE-01): RULE-01 is about the order in which she does things. She can trim and replace a wick, so going to the lamp first is also the quickest way to mend it. Once Ren is beside her in V2 she says at once what is wrong. The rule should not be read as secrecy, or as distrust of everyone else. [EV-03, EV-05]
 >
 > **Toward Ren**
 >
-> - Toward Ren, at a distance (REL-02): She avoids Ren and gives him no reason. Trust: Withdrawn. She thinks that he reported her. [direct observation, EV-07]
+> - Toward Ren, at a distance (REL-02): She avoids Ren and gives him no reason. Trust: Withdrawn. She thinks that he reported her. [EV-07]
 > - Effect on RULE-01, the response comes more or less readily: She works alone with him in reach and does not ask. [direct observation, EV-08] When: She believes that he reported her (KNOW-01). [EV-07]
 >
 > **Under strain**
 >
-> - STRESS-01: She works alone until she sprains her wrist. [EV-08] Onset: She believes that Ren has reported her. [EV-07]
+> - STRESS-01: She works alone until she sprains her wrist. [EV-08] Onset: She believes that Ren has reported her. [analytical inference, EV-07] Recovery: not established here.
 >
 > **Limits and interactions**
 >
 > - Caution (LIMIT-01): Do not write her as a loner who dislikes help.
 > - Not known (INT-01): what she does when Ren and Oda are both present and ask about the lamp.
-> - The other rule named there (RULE-02, seen once or in one context (`OBSERVED`), toward Oda only): Oda asks about the lamp and she does not know the answer. Likely: She says the lamp is fine, then goes to look. [EV-01, EV-02]
+> - The other rule named there (RULE-02, seen once or in one context (`OBSERVED`), toward Oda only; shown so that the open case is clear, not for use): Oda asks about the lamp and she does not know the answer. Likely: She says the lamp is fine, then goes to look. [EV-01, EV-02]
 >
 > **Written speech (VOICE-01)**
 >
 > - Short sentences. Names of parts and tools rather than feelings.
 > - How she speaks to Ren at this point is not established.
+> - To Oda: polite and closed. She answers, and adds nothing. [EV-02]
+> - Caution: A speech about her childhood addressed to Oda would sound wrong. [EV-02, EV-06]
+> - Caution: "It's fine" to Oda does not mean that she has looked. [EV-02]
 >
 > **Permission**
 >
@@ -711,11 +772,21 @@ A supported answer: she tells him what is wrong with the lamp and lets him help.
 >
 > **Also available, not included**
 >
-> - ABIL-01 (an ability), HIST-01 (A childhood evening at the landing), LIFE-01 (a preference), MOT-02 (a motive), READ-01 (a contested reading)
+> - ABIL-01 (an ability), HIST-01 (A childhood evening at the landing), LIFE-01 (a preference), MOT-02 (a motive), READ-01 (a contested reading), XFER-01 (a transfer to another domain)
 >
-> **Evidence**: EV-01 (V1, ch. 2, lamp scene; shown action; source opened); EV-02 (V1, ch. 2, office scene; speech; source opened); EV-03 (V2, ch. 1, market; shown action; source opened); EV-04 (V2, ch. 1, on the pier; narrated thought; source opened); EV-05 (V2, ch. 1, ladder; shown action; source opened); EV-06 (V3, ch. 1, flashback; narrated thought; source opened); EV-07 (V3, ch. 2, stairs; narrated thought; source opened); EV-08 (V3, ch. 3, repair; shown action; source opened); EV-14 (Claim SYN-CLAIM-03; analysis; project record)
+> **Evidence**
+>
+> - EV-01 (V1, ch. 2, lamp scene; shown action; source opened): The light dips. She walks down the pier and inspects the lamp by herself.
+> - EV-02 (V1, ch. 2, office scene; speech; source opened): Oda asks about the lamp. She says it is fine before she has looked.
+> - EV-03 (V2, ch. 1, market; shown action; source opened): She sees the lamp flicker from her stall, leaves and trims the wick.
+> - EV-04 (V2, ch. 1, on the pier; narrated thought; source opened): She thinks that if it goes out it will be because of her.
+> - EV-05 (V2, ch. 1, ladder; shown action; source opened): Ren finds her. She tells him that the wick is bad and has him hold the ladder.
+> - EV-06 (V3, ch. 1, flashback; narrated thought; source opened): As a child she reports the lamp out. No one comes. A boat hits the pier.
+> - EV-07 (V3, ch. 2, stairs; narrated thought; source opened): She decides that Ren must have told Oda.
+> - EV-08 (V3, ch. 3, repair; shown action; source opened): She passes Ren without speaking, works on the lamp alone and sprains her wrist.
+> - EV-14 (Claim SYN-CLAIM-03; analysis; project record): Twice she inspects before she reports.
 
-A supported answer: she carries on alone and does not ask him for help. That is again `NARROWLY_DETERMINED` and again rests on one scene. What she says if Ren speaks first is `OPEN_FIELD`. The package records no speech to him at this point, and it does not offer her V2 frankness as if it still held. The question does not say whether her wrist has healed, so an answer that depends on it must state an assumption. The package does not say that her belief is mistaken. It says only that this is not established here.
+A supported answer: she does not ask him for help. That much is `NARROWLY_DETERMINED`, on one scene. If he only waits, she carries on alone. What she does if he simply takes the ladder, and what she says if he speaks first, are `OPEN_FIELD`. The package records no speech to him at this point, and it does not offer her V2 frankness as if it still held. The question does not say whether her wrist has healed, so an answer that depends on it must state an assumption. The package does not say that her belief is mistaken. It says only that this is not established here.
 
 ### What the operator sees, and the respondent does not (V2)
 
@@ -729,6 +800,8 @@ Flags: STATE-01: `REOPENED`, RULE-01: `REASSESS_STRENGTH`, REL-01: `REOPENED`, V
 | INT-01 (statements) | 1 withheld |
 | KNOW-01 | starts later |
 | LIMIT-02 | wording needs later evidence |
+| MOT-01 (statements) | 1 withheld |
+| MOT-03 | starts later |
 | PERM-01 | depends on later evidence |
 | READ-01 | wording needs later evidence |
 | REL-02 | starts later |
@@ -737,19 +810,37 @@ Flags: STATE-01: `REOPENED`, RULE-01: `REASSESS_STRENGTH`, REL-01: `REOPENED`, V
 | STRESS-01 | starts later |
 | VOICE-01 (statements) | 2 withheld |
 
+The operator is also told of each missing dependency. There is none here.
+
 HIST-01 is the case to notice. That evening already lies in Mio's past at V2, but the novel has not yet told the reader. A writer working from the V2 package cannot use the memory. One who wants it must ask in `RETROSPECTIVE` mode and accept that it is later knowledge.
+
+### The marks, and what they change
+
+| Case | Mark on RULE-01 | What the respondent may say (Section 18.2) |
+|---|---|---|
+| V1, the same question | `BASIS_INCOMPLETE`, field `priorities.favors`: the motive had not yet been shown. Maturity is `OBSERVED`, since one occurrence is left | On the one occasion shown, she went to look by herself. Why is not established |
+| V4, the same question | `OUTSIDE_STATED_STATE`: the state the rule was recorded for has ended | That she still checks alone is a hypothesis at most. The answer keeps the contrary family and rests on STATE-02. ABST-01 leaves open whether a new habit has formed |
+| V2, something seems wrong at her market stall | None, because XFER-01 covers the market and joins the package | Looking first is a hypothesis with its rival, at D2 and low confidence. That she would hide the fault is not supported |
+
+In each case the answer is narrower. In none is it empty.
+
+### What the closure of RULE-01 contains
+
+The static closure holds 15 of the model's 25 records other than evidence and revision entries: ABST-01, APPR-01, CTR-01, INT-01, KNOW-01, LIMIT-01, LIMIT-02, MOT-01, MOT-03, NOTE-01, PERM-01, REL-01, REL-02, RULE-01, STATE-01. RULE-02 is a stub, because the interaction is unresolved, and 12 evidence entries are hashed. MOT-03 is two steps away: the rule favors MOT-01, and MOT-01 gives way to MOT-03 in fog. A change to MOT-03 or to the scene beneath it therefore changes this rule's digest. LIFE-01, about her tea, is not reached, and a change to it does not.
+
+This model is small and is nearly all about one lamp, so the proportion says nothing about real models. The pilot has to measure that.
 
 ## 2. Three modes at V2
 
 | Mode | Records returned | Not returned |
 |---|---|---|
-| `AS_OF` V2 | ABIL-01, APPR-01, INT-01, LIFE-01, LIMIT-01, MOT-01, MOT-02, REL-01, RULE-01, RULE-02, STATE-01, VOICE-01 | HIST-01, LIMIT-02, PERM-01, READ-01, and records that begin later |
-| `FORECAST` V2 | ABIL-01, APPR-01, LIFE-01, LIMIT-01, MOT-01, MOT-02, RULE-02 | Also INT-01, REL-01, RULE-01, STATE-01, VOICE-01: each cites, or was closed by, something after V2 |
-| `RETROSPECTIVE` V2, seen from V4 | ABIL-01, APPR-01, HIST-01, INT-01, LIFE-01, LIMIT-01, LIMIT-02, MOT-01, MOT-02, PERM-01, READ-01, REL-01, RULE-01, RULE-02, STATE-01, VOICE-01 | Records whose period does not include V2 |
+| `AS_OF` V2 | ABIL-01, APPR-01, INT-01, LIFE-01, LIMIT-01, MOT-01, MOT-02, NOTE-01, REL-01, RULE-01, RULE-02, STATE-01, VOICE-01, XFER-01 | HIST-01, LIMIT-02, PERM-01, READ-01, and records that begin later |
+| `FORECAST` V2 | ABIL-01, APPR-01, LIFE-01, LIMIT-01, MOT-02, NOTE-01, RULE-02 | Also INT-01, MOT-01, REL-01, RULE-01, STATE-01, VOICE-01, XFER-01: each cites, or was closed by, something after V2, or has lost its source rule (XFER-01) |
+| `RETROSPECTIVE` V2, seen from V4 | ABIL-01, APPR-01, HIST-01, INT-01, LIFE-01, LIMIT-01, LIMIT-02, MOT-01, MOT-02, NOTE-01, PERM-01, READ-01, REL-01, RULE-01, RULE-02, STATE-01, VOICE-01, XFER-01 | Records whose period does not include V2 |
 
 `FORECAST` loses the main rule, because the V3 repair is part of its evidence, and it loses the state, because a V4 event closed it. The package must then say that the state is not established. That is the price of a stricter filter, and the reason it is not the default.
 
-The retrospective view returns RULE-01 with its fog exception and the profile passage about the bell. Both rest on V4 events, so both are labeled "later than S".
+The retrospective view returns RULE-01 with its fog exception and the profile passage about the bell. Both rest on V4 events, so both are labeled "later than S". The motive's link to MOT-03 is not yet in force at V2, so RULE-01 carries `BASIS_INCOMPLETE` for `MOT-01.yields_to`.
 
 ## 3. The same rule in a generated reading form
 
@@ -762,12 +853,12 @@ In package form RULE-01 would sit in `MODEL.yaml`. The renderer would print the 
 | Applies | STATE-01; lamp-duty; toward general; at or near the landing |
 | Trigger | The light changes, or she thinks it may have. |
 | Appraisal | If the lamp fails, it is her doing. [source attributed, EV-04] |
-| Priorities | Favors MOT-01. When: *unknown* (Whether MOT-02 also drives this is not shown) |
+| Priorities | Favors she wants the lamp never to fail through her (MOT-01). When: *unknown* (Whether MOT-02 also drives this is not shown) |
 | Likely | She walks out and inspects the lamp herself. [EV-01, EV-03] |
 | Also plausible | She leaves what she is doing without giving a reason. [EV-03] |
 | Unlikely | She first reports a possible fault to Oda. [EV-01, EV-02] |
 | Unless | In thick fog, with someone on the water, she rang for help first. [direct observation, EV-11] |
-| Typical error | She works on alone until she is hurt. [direct observation, EV-08] |
+| Known error | Once she worked on alone until she was hurt. [direct observation, EV-08] |
 | Rival explanation | She is simply following an apprentice's routine. It would differ in this: She would report as soon as she had looked, whatever she found. What would decide: A fault she cannot mend, with Oda close by. [EV-01] |
 | Would count against it | She suspects a fault and tells someone before looking. |
 | Maturity | recurs, not tested (`CANDIDATE_POLICY`) |
@@ -781,7 +872,7 @@ ucrm_schema_version: "ucrm/1.0"
 ucrm_conformance: NATIVE
 ucrm_conformance_checked_by: MANUAL
 ucrm_renderer: none approved yet
-ucrm_model_digest: 4f3ccbb65446462f0c2a5681dd4dfca23d2908665cd7a8f0fddf8db3074353a4
+ucrm_model_digest: 068ebaa4fa7b0ad94ab9975772bf74cc656817410a2a88c646608773c9ddc23a
 ```
 
 ## 4. A substantive revision
@@ -794,7 +885,7 @@ Version 1.0 of RULE-02 said that she "tells people that things are fine before s
 | ID | Kept: the same scene and the same response, within narrower bounds |
 | Claim transition | `DOWNGRADE` |
 | Records sharing the evidence | MOT-02 lowered to `HYPOTHESIS`; VOICE-01 and INT-01 checked and unchanged |
-| Earlier results | Any result for RULE-02 becomes `HISTORICAL`. So does one for RULE-01, whose closure includes RULE-02 as a stub. A result for LIFE-01 would be `CARRIED`, since nothing it depends on changed |
+| Earlier results | Any result for RULE-02 becomes `HISTORICAL`. So does one for RULE-01, whose closure includes RULE-02 as a stub. A result for LIFE-01 would be `CARRIED`, since nothing it depends on changed. A structural result never carries |
 
 The fourth row is the one that is easy to skip. If only RULE-02 had been edited, MOT-02 would still have claimed the broader motive from the same scene.
 
@@ -809,11 +900,13 @@ The first record is real. It reports what the prototype did to this page, and no
   target:
     model_id: SYNTH_MIO_THROUGH_V4
     model_version: "1.1"
-    commit: {absent: NOT_APPLICABLE, note: Checked before publication; the digest identifies the content}
-    model_digest: 4f3ccbb65446462f0c2a5681dd4dfca23d2908665cd7a8f0fddf8db3074353a4
+    commit: {absent: NOT_APPLICABLE, note: Checked before publication}
+    file_digest: {absent: NOT_APPLICABLE, note: This page cannot contain its own digest. A real record is kept in the validation home}
+    model_digest: 068ebaa4fa7b0ad94ab9975772bf74cc656817410a2a88c646608773c9ddc23a
+    bound_to: [FILE]
     records: WHOLE_MODEL
   performed_by: {role: Specification author, relation: AUTHOR, had_seen: Everything}
-  result: 38 records loaded, no errors
+  result: 41 records loaded, no errors
   validity: VALID
   limitations: Shows that the page is well-formed. Says nothing about whether the model is any good.
 ```
@@ -828,13 +921,23 @@ The second shows the shape of an operational record. **No such test was run**, s
     model_id: SYNTH_MIO_THROUGH_V4
     model_version: "1.1"
     commit: <full commit>
-    model_digest: 4f3ccbb65446462f0c2a5681dd4dfca23d2908665cd7a8f0fddf8db3074353a4
+    file_digest: <digest>
+    model_digest: 068ebaa4fa7b0ad94ab9975772bf74cc656817410a2a88c646608773c9ddc23a
+    bound_to: [CLOSURE]
     records:
-      - {id: RULE-01, closure_digest: 384413d85c0056e6368f851b7634df4bdb8948f48f69a6c4c34b9eebb1aee502}
-  delivery: {contract: ucrm-retrieval/1.0, query: AS_OF V2 and AS_OF V3-3, package_digest: <digest>}
+      - {id: RULE-01, closure_digest: 428c6a461d83be619cb6f35e92a4c100ea33a2985a3deed933b7c930f04fe9e4, maturity: CANDIDATE_POLICY}
+      - <the same for each other starting record>
+  delivery:
+    contract: ucrm-retrieval/1.0
+    assembler: <name and version, or BY_HAND>
+    query: AS_OF V2 with PERSON-ren
+    starting_records: [RULE-01, STATE-01, REL-01, VOICE-01]
+    passages_digest: 478f635185110b66db93cb673e0143d7c68d5f4fc928826903dca4d4883a6bfb
+    package_digest: <digest of the delivered text>
+    delivered_text: <path and commit>
   performed_by: {role: <judge>, relation: NON_AUTHOR, had_seen: <inputs>}
   exposure: {outcome: NO_GROUND_TRUTH, latent: EXCLUDED_BY_DESIGN, probe: <value>}
-  question: <link to the frozen pair, which changes only the cutoff>
+  question: <link to the frozen question. Each delivery of a pair has its own record>
   result: <judgment in words>
   calibration: <value>
   validity: <value>
