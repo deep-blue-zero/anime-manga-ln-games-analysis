@@ -2,7 +2,7 @@
 title: "Wandering Witch — Source and Edition Register"
 artifact_id: WW_SOURCE_REGISTER
 artifact_type: source_edition_register
-version: "1.7"
+version: "1.8"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -158,7 +158,7 @@ A locator resolves through the witness version, the extraction version and two n
 | Spine member | `sSSS` is the zero-based position in the package spine; the member path is recorded in each volume's coverage table |
 | Block | `bBBBB` is the block number within that spine member |
 | Form | `〔V01 s009.b0012〕`, or a range within one spine member `〔V01 s009.b0012–0015〕`, written with an en dash or a hyphen |
-| Quotation | A `「…」` or `『…』` span immediately followed by its locator. The outer pair is the analyst's wrapper. Those brackets are reserved for source quotations; terms and titles use `〈…〉` |
+| Quotation | A `「…」` or `『…』` span immediately followed by its locator. The outer pair is the analyst's wrapper. Those brackets are reserved for source quotations; terms and titles use `〈…〉`. From `WW-MAIN-V07` an English translation in parentheses stands between the span and its locator (`WW-GR-0006`, 2026-12-23) |
 | Matching text | Ruby base text without its reading, compared without regard to whitespace or quotation brackets |
 | Images | Cited by member path, with the placement block where relevant |
 

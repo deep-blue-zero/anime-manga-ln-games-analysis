@@ -2,7 +2,7 @@
 title: "Wandering Witch — Project Changelog"
 artifact_id: WW_PROJECT_CHANGELOG
 artifact_type: project_changelog
-version: "1.9"
+version: "1.10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -241,3 +241,9 @@ The following entrypoint paragraphs stood at version 1.9. They are preserved ver
 
 - The main file of the story atlas was near the split point of `WW-GR-0004` (4). The full blocks of the recurrence edges `WW-X-0301` to `WW-X-1226` (WW-MAIN-V01 to V04) moved without a change of wording to `STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_03.md`; an index of them stands in their old place. The entrypoint's table links to the new part (entrypoint version 1.11).
 - No analytical content, method or architecture changed.
+
+## 2026-12-23 — English analytical prose with translated quotations
+
+- On the owner's instruction the run applies sections 15.6 to 15.10 of the handoff contract (version 1.4). `WW-GR-0006` in the boundary register records the decision; section 3 of the method (version 1.4) and the locator grammar of the source register carry it.
+- It applies from `WW-MAIN-V07`, which was in review when the instruction came. Material accepted before stays in Japanese and unchanged.
+- `WW-MAIN-V07` was admitted as `WW-TX-0007` (OPEN).
