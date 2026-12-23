@@ -2,11 +2,11 @@
 title: Manga / Anime Multi-Agent Character Reconstruction Pass (MACRP) Protocol
 artifact_id: MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL
 artifact_type: character_reconstruction_pass_protocol
-version: "1.1"
+version: "1.2"
 status: canonical
 scope: corpus-wide, owner-invoked post-analysis operation for deepening the character evidence and reconstruction models of a mature series or study, in any medium
 created: 2026-11-24
-last_updated: 2026-12-20
+last_updated: 2026-12-23
 maintainer: Claude + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -37,6 +37,7 @@ A project needs no amendment to become eligible. It adopts the protocol for a ru
 | Responsibility | Governing document, which remains binding |
 |---|---|
 | Model structure, evidence classes, voice, conditioning, confidence and distance, validation records, failure modes | [Generic character reconstruction method](../analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md), or the project's own adapted reconstruction method |
+| Format for newly authored standalone models and native UCRM conformance | [UCRM authoring guide](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md) for authors, [format reference](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_REFERENCE.md) for field requirements, and [implementation appendix](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md) for dated packets and validation |
 | Monograph qualification, coverage, self-containment and fidelity acceptance | [Initiation policy Section 5.5.1](MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md#self-contained-character-monograph-standard) |
 | Independent participation in substantive source readings | [Topology policy Section 4.1](MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading) |
 | Run authorization, atomic units, high-water marks, prospective discipline, recovery | [Continuation policy](MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md) |
@@ -358,7 +359,7 @@ A pass prefers mechanisms to descriptive traits. Use the generic method's decisi
 
 Three levels illustrate the preference. *Insufficient*: a pair of trait adjectives. *Better*: a recurring behavior with its typical cost. *Preferred*: the conditions under which the character favors that behavior, the appraisals and competing priorities that select it, the later developmental states that constrain it, and the people toward whom it changes. Do not fabricate conditional precision to fill the preferred form. A mechanism compatible with every behavior predicts nothing.
 
-**Promotion.** A rule reaches `PROMOTED_POLICY` only by surviving a `HELD_OUT` or `PROSPECTIVE` test, or a **rule holdout**: a `MASKED` test, sealed from revisers, on occurrences that were not used to derive or revise that rule. A rule holdout is possible even in a fully read work. It records its outcome class as `MASKED`, never as `HELD_OUT`. A `SOURCE_KNOWN_RETROSPECTIVE` result, the rule's own supporting occurrences and a reviser-exposed probe never promote a rule. The latent-knowledge status is recorded and weighed. A project's established promotion standard governs its own statuses, and the pass records the exposure of whatever test promoted a rule. Rule status is not a tier criterion. A rule left at `CANDIDATE_POLICY` is not a regression; the comparison reports status changes with their reasons. Test results attach to rule IDs. A rule the pass preserves unchanged keeps its earlier results, labeled with the model version tested, and a changed rule does not.
+**Promotion.** A rule reaches `PROMOTED_POLICY` only by surviving a `HELD_OUT` or `PROSPECTIVE` test, or a **rule holdout**: a `MASKED` test, sealed from revisers, on occurrences that were not used to derive or revise that rule. A rule holdout is possible even in a fully read work. It records its outcome class as `MASKED`, never as `HELD_OUT`. A `SOURCE_KNOWN_RETROSPECTIVE` result, the rule's own supporting occurrences and a reviser-exposed probe never promote a rule. The latent-knowledge status is recorded and weighed. A project's established promotion standard governs its own statuses, and the pass records the exposure of whatever test promoted a rule. Rule status is not a tier criterion. A rule left at `CANDIDATE_POLICY` is not a regression; the comparison reports status changes with their reasons. Test results attach to rule IDs. A rule the pass preserves unchanged keeps its earlier results, labeled with the model version tested, and a changed rule does not. For a native UCRM model, a rule keeps its promotion only if the rule and its supporting records and evidence are unchanged. Check whether the original test result still applies under the [validation rules](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md#validation-records).
 
 **Cognitive-behavioral reconstruction.** Where the evidence permits, reconstruct how attention, interpretation and appraisal, emotional response, motivational activation, deliberation or habit, behavioral selection, communicative expression, external feedback and subsequent revision or resistance connect. This is an analytical model, not a sequence every character consciously runs. Mark each link the evidence does not support as unknown. Preserve whether the character deliberates explicitly, acts by habit or impulse, or acts with incomplete awareness.
 
@@ -422,13 +423,15 @@ A new or generally revised monograph meets the self-contained standard and passe
 
 ### 9.5 Model versions
 
+A pass that authors a new standalone model uses the [UCRM authoring guide](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md) and [model template](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_TEMPLATE.md) unless the project architecture names a different format. Record the format in the run record. When revising an existing model, keep its format unless the project has explicitly included conversion in the scope of the pass.
+
 Follow the project's convention for revising models, subject to these limits:
 
 - **Frozen release.** A target in a frozen, final or archival release is analytically immutable (routing Section 8.2). The pass issues a successor, which stays `draft_noncurrent` with both supersession arrays empty, as `characters/README.md` requires of a draft. Promotion is one atomic, owner-reviewed governance change under routing Section 8.2, never a commit on the pass's own branch. In a single commit it promotes the accepted successor and sets its `supersedes`, and marks the predecessor `superseded` with the reciprocal `superseded_by` and the veto flag, changing nothing else in the frozen artifact. No intermediate state ever has only one side changed. Until that change lands, the successor remains a valid draft, the predecessor remains current, and the run records the pending step and its owner.
 - **Byte lock.** A target explicitly declared byte-immutable, hash-locked or archival-locked, or a `NONE_FROZEN` object, receives no edit at all. Reciprocal supersession would change its bytes, so its successor stays `draft_noncurrent`. The run records the blocker and asks the owner for the route, for example a separate routing record the architecture adopts. It never leaves two current artifacts for one subject.
 - **Recorded hash.** A hash that an audit or manifest merely records is not a lock. The audit remains the record of the bytes it examined, and the manifest is refreshed by its owning process.
 
-Where the project has no convention, issue a new version that supersedes the old one, with reciprocal authority links (generic method Section 13), rather than rewriting a model a capability assessment may cite. A revision that makes an assessment stale is never blocked by it; the evaluator reconciles. Every new or revised artifact carries the complete authority quartet.
+Where the project has no revision convention, issue a new version that supersedes the old one, with reciprocal authority links (generic method Section 13), rather than rewriting a model a capability assessment may cite. A revision that makes an assessment stale is never blocked by it; the evaluator reconciles. Every new or revised artifact carries the complete authority quartet.
 
 ## 10. Independent review and reconstruction testing
 
@@ -613,6 +616,10 @@ An owner instruction names the mode, the project, and the subjects or a selectio
 When an instruction omits an element its mode requires (Section 3.1), the agent configures the run, records the gap and proposes the missing element, and does not execute beyond what the instruction covers.
 
 ## Changelog
+
+### v1.2 - 2026-12-23 - Model representation
+
+Sections 1.2 and 9.5 identify the default format for new standalone models and how a pass records a project alternative. Section 7.3 routes reuse of test results for native UCRM models to the implementation appendix.
 
 ### v1.1 - 2026-12-20 - Cross-domain behavioral inference
 

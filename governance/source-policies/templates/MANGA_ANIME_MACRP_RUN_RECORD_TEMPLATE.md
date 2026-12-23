@@ -2,11 +2,11 @@
 title: Manga / Anime MACRP Adoption and Run Record Template
 artifact_id: MANGA_ANIME_MACRP_RUN_RECORD_TEMPLATE
 artifact_type: macrp_run_record_template
-version: "1.1"
+version: "1.2"
 status: canonical
 scope: reusable operational template for one Multi-Agent Character Reconstruction Pass run; not a populated run record
 created: 2026-11-24
-last_updated: 2026-12-20
+last_updated: 2026-12-23
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 canonical_home: governance/source-policies/templates/MANGA_ANIME_MACRP_RUN_RECORD_TEMPLATE.md
@@ -33,7 +33,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: true
 do_not_use_as_literary_evidence: true
-macrp_protocol_version: "1.1"
+macrp_protocol_version: "1.2"
 ```
 
 # <Project> MACRP run <run ID>
@@ -62,6 +62,8 @@ macrp_run:
   held_artifacts: []              # paths this run holds as mutable owner, once execution is authorized
   governing_method: null          # path and version
   governing_architecture: null    # path and version
+  model_format: null              # new model: UCRM or the format named in governing_architecture
+                                  # revision: existing format unless this pass explicitly includes conversion
   reconstruction_method: null     # project method, or the generic method if adopted
   baseline_commit: null           # full SHA on main
   publication_branch: null        # series/<slug> or studies/<slug>
