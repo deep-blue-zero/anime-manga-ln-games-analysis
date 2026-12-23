@@ -512,6 +512,7 @@ Kept from V03 under [architecture section 7](GIMAI_SYNTHESIS_ARCHITECTURE.md#7-c
 | 2026-12-23 | GA-046, GA-047, GA-048 | Kept; new; new | The trip; the agreement of April 30; the promise of April 25 |
 | 2026-12-23 | GP-030, GP-031, GP-032, GK-205, GK-206, GK-207, narrating position of V14 | New rows | V14: four fellow students, Ruka Akihiro, the calendar, the overlapping accounts, what stays untold |
 | 2026-12-23 | Introductions | Brought up to date | V14: the accepted boundary of the three ledgers; which claims have a live test, now GC-034 alone among the tests with an end; the balance of the forecasts, recounted from the rows |
+| 2026-12-23 | GK-207 | Corrected | After a comment on the published V14: those who do not know that the two are stepsiblings are the four new acquaintances at the universities and not "the friends of both". The reading and GK-169 had it right; the old cell is in the row history of the chronology ledger. No claim, forecast or result is touched |
 
 ## Row history
 
