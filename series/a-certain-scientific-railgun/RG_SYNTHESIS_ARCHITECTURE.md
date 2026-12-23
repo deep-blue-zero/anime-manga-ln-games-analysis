@@ -3,7 +3,7 @@ title: "A Certain Scientific Railgun — Governing synthesis architecture"
 artifact_id: RG_SYNTHESIS_ARCHITECTURE
 artifact_type: project_synthesis_architecture
 series: a-certain-scientific-railgun
-version: "1.3"
+version: "1.4"
 generation: INITIAL_BOOTSTRAP
 status: canonical
 authority_scope: initial_project_design_only
@@ -29,7 +29,7 @@ Twenty observed volumes justify resumable longitudinal infrastructure from the f
 |---|---|---|
 | `RG_SOURCE_AND_FRANCHISE_MAP.md` | Which exact witnesses/units exist and can be admitted; what franchise edges remain unproven? | Required source/gap rows now |
 | `RG_STATE_LEDGER.md` | What changed for whom, in what time/knowledge/relationship/frame? | Required schema; no analytical rows |
-| `RG_CLAIMS_AND_FORM.md` | Which claims survive counterevidence, and how do visual/Japanese form instances support them? | Required schema; no analytical rows |
+| `RG_CLAIMS_AND_FORM.md` | Which claims survive counterevidence, and how do visual/Japanese form instances support them? (Active register + immutable 3-volume archive shards under `ledgers/` per §7 v1.4) | Required schema; no analytical rows |
 | `RG_RECONSTRUCTION_CONTRACT.md` | What evidence and independent evaluation would support a bounded derived model? | Required design; no subject/model readiness |
 | `readings/RG_Vnn_<unit>_DEEP_READING.md` | Full source-facing causal, psychological, formal and counterreading argument | Authorized actual units only |
 | `checkpoints/RG_<boundary>_CHECKPOINT.md` | Frozen prospective state and unresolved questions at a meaningful boundary | Real causal/knowledge/session boundaries; not arbitrary summary quotas |
@@ -139,3 +139,4 @@ No unit type is designated in advance as eligible for the reduced configuration 
 - **2026-11-14 — v1.2:** Adopted the initiation-policy §5.5.1 self-contained character monograph standard: §4 sets qualification, its record and the canonical monograph home; §§2–3 and §6 route qualified characters to individual monographs and gates; the method adds prospective monograph-supporting capture. No roster, qualification result, monograph, source admission or authorization is created, and the INITIAL lifecycle and CLOSED lock are unchanged.
 
 - **2026-11-17 — v1.3.** Recorded the standing source-reading team, independent page review and transaction evidence for future authorized units. Specialist work follows each unit's load-bearing evidence, review covers every material finding, and no unit type is pre-designated for the reduced configuration.
+- **2026-12-22 — v1.4 (`architecture_lifecycle: EVOLVING`).** Source-earned volume-tranche archive partitioning for longitudinal ledgers (`RG_CLAIMS_AND_FORM.md`, and `RG_STATE_LEDGER.md` once approaching threshold): when an active cumulative ledger nears the repository `1 MiB` (`1,048,576`-byte) review threshold during `RG-RUN-20261220-V01-V20`, completed multi-volume spans are partitioned byte-for-byte into immutable canonical archive shards under `ledgers/` (`ledgers/RG_CLAIMS_AND_FORM_V01_V03.md` covering `RG-C001`–`RG-C171` / `RG-F001`–`RG-F103` / `V01`–`V03` transactions; `ledgers/RG_CLAIMS_AND_FORM_V04_V06.md` covering `RG-C172`–`RG-C395` / `RG-F104`–`RG-F206` / `V04`–`V06` transactions; future `V07_V09`+ shards rolling cleanly at volume reconciliation boundaries). Active root ledgers retain the full schema, an Archive Partition Index table with exact ID crosswalks, stable anchor-forwarding stubs for any frozen reading links (`#unit-transaction-v01_ch002`/`006`/`007`), and all active-tranche appends, with zero altered historical rows, zero broken links, and zero exceptions requested against repository-wide file-size controls.
