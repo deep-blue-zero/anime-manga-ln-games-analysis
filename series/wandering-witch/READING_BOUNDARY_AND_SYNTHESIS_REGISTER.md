@@ -2,7 +2,7 @@
 title: "Wandering Witch — Reading Boundary and Synthesis Register"
 artifact_id: WW_BOUNDARY_REGISTER
 artifact_type: reading_boundary_synthesis_register
-version: "1.13"
+version: "1.14"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -355,3 +355,4 @@ Append operation results with their actual input boundary. Preserve earlier hold
 | WW-BH-019 | 2026-12-23 | Recorded the gate decision WW-GR-0006 (English analytical prose with translated quotations) on the owner's instruction, and the admission of WW-MAIN-V07 (WW-TX-0007, OPEN) | High-water mark WW-MAIN-V06; accepted Japanese material unchanged; run active; no scope change |
 | WW-BH-020 | 2026-12-23 | Principal closeout of WW-TX-0007: set the closed values of its transaction row (state, entry declarations, exit frontier, dossier); the row added at admission was updated, not repeated; the V07 edges were written to [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md) of the atlas, and no register was divided | High-water mark WW-MAIN-V07; next candidate WW-MAIN-V08; run active; no scope change; no new role gap; model cells and the coordinator's validation result in the record left for the coordinator |
 | WW-BH-021 | 2026-12-23 | Coordinator closeout of WW-TX-0007: filled the record's model cells and validation result, set verified quotation states in the V07 annex | High-water mark WW-MAIN-V07; next candidate WW-MAIN-V08; run active; no scope change |
+| WW-BH-022 | 2026-12-23 | Coordinator divided the evidence, argument and revision register before the next volume, as WW-GR-0004 (4) requires: the revisions stand in [part 2](EVIDENCE_ARGUMENT_AND_REVISION_REGISTER_PART_02.md), an index in their old place | High-water mark WW-MAIN-V07; no analytical change; run active; no scope change |
