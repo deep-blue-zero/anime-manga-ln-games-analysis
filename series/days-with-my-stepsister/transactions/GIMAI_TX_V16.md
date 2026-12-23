@@ -663,3 +663,19 @@ The reviewer read the corrected reading from beginning to end, the whole record 
 **The principal's editorial check of the final text.** Every person is named where the text names one, and no designation by role was added. The sentences in new words were looked up for speaker and for thought or speech; none was found to depart from its passage. The Japanese quotations and their translations are those that the reviewer compared. No unresolved case of the six classes is known.
 
 **Disposition.** Accepted after both parts of the editorial check.
+
+## Addition: GF-065 when the order of telling is unknown
+
+Added on 2026-12-23, after a comment on the published record. The comment asked what follows if the text states that both Yuta and somebody else have told Saki of the act and does not say who was first.
+
+The frozen words already decide it, and they are not changed: "That somebody else told her first counts only if the text shows or states it". Three cases follow.
+
+| What the text of V17 or V18 gives | Result by the frozen rule | What the result does not show |
+|---|---|---|
+| Both have told her; the order is shown or stated, and Yuta was first | Hit | - |
+| Both have told her; the order is shown or stated, and the other was first | Miss | - |
+| Both have told her; the order is neither shown nor stated | Hit | That Yuta was first. The sentence in bold predicts this, and the text would leave it open |
+
+In the third case the result is entered as "hit by the rule, order unknown". It counts in the balance as the rule says, and it is not cited as support for the statement that he told her before anyone else.
+
+*Exposure:* when this was written, V17 had been read by all four participants of its transaction, and those whose sheets were complete had found no scene in which anybody tells her. Nobody had opened V18. The addition explains the rule; it is no new forecast and earns no credit for foresight.

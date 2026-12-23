@@ -538,6 +538,7 @@ Kept from V03 under [architecture section 7](GIMAI_SYNTHESIS_ARCHITECTURE.md#7-c
 | 2026-12-23 | GK-020, GK-169 | New evidence | The four new friends learn that the two are stepsiblings 〔V16-012-P196–P202〕 |
 | 2026-12-23 | GP-035, GR-049, GL-095, GK-211, GK-212, GK-213, narrating position of V16 | New rows | V16: Torigoe, Saki and her friends, living alone, the calendar, overlapping accounts, what stays untold. GP-036 (the game circle) and GV-059 (polite forms) were proposed; at the review the first was dropped and the second merged into GV-053. The numbers stay free |
 | 2026-12-23 | Introductions | Brought up to date | V16: the accepted boundary of the three ledgers; which claims have a live test, with GF-065; the balance |
+| 2026-12-23 | GF-065 | Explained, not changed | After a comment on the published V16: if the text states that both Yuta and somebody else told Saki and leaves the order open, the frozen words give a hit, since an earlier telling by somebody else counts only if it is shown or stated. Such a hit would be entered with "order unknown" and would not show that he was first. Written after V17 had been read, in which no telling was found, and before V18 was opened; no credit for foresight attaches to it ([addition](transactions/GIMAI_TX_V16.md#addition-gf-065-when-the-order-of-telling-is-unknown)) |
 
 ## Row history
 
