@@ -2,14 +2,14 @@
 title: "Wandering Witch — Current State and Corpus Map"
 artifact_id: WW_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.9"
+version: "1.10"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Current routing, lock and run state for the INITIAL architecture; literary findings live in the readings and registers, not here"
-source_boundary: "Japanese main volumes 01–25 byte-verified and structurally mapped; run WW-RUN-20261211-A active with committed high-water mark WW-MAIN-V05; 2014 Upper and Lower editions unadmitted"
+source_boundary: "Japanese main volumes 01–25 byte-verified and structurally mapped; run WW-RUN-20261211-A active with committed high-water mark WW-MAIN-V06; 2014 Upper and Lower editions unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-23
 project_initialization:
@@ -29,15 +29,15 @@ project_initialization:
     - EVIDENCE_ARGUMENT_AND_REVISION_REGISTER.md
     - READING_BOUNDARY_AND_SYNTHESIS_REGISTER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: WW-MAIN-V06
+  next_permitted_operation: WW-MAIN-V07
 sequential_execution:
   run_id: WW-RUN-20261211-A
   mode: continuous_sequential
   unit_type: volume
   authorized_start: WW-MAIN-V01
   terminal_boundary: WW-MAIN-V25
-  committed_high_water_mark: WW-MAIN-V05
-  next_candidate_operation: WW-MAIN-V06
+  committed_high_water_mark: WW-MAIN-V06
+  next_candidate_operation: WW-MAIN-V07
   confirmation_between_units: false
   run_state: active
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
@@ -48,7 +48,7 @@ do_not_use_as_literary_evidence: true
 
 The canonical project is **Wandering Witch: The Journey of Elaina / 魔女の旅々**, also routed from the evidence-library alias **Elaina**, at `series/wandering-witch/`. The manifest attributes the work to **白石 定規 / Jougi Shiraishi**. The architecture lifecycle is INITIAL. Findings about the story and its characters live in the readings and registers routed below, never in this entrypoint.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **WW-MAIN-V05**. The full checkpoint after that volume, `WW-CP-01`, is committed as a [frozen document](checkpoints/WW_CP_01_CHECKPOINT.md), and its changes stand in the registers, with later corrections in `WW-R-9059` and the rows after it. Rules it led to are in gate decision `WW-GR-0005` of the [boundary register](READING_BOUNDARY_AND_SYNTHESIS_REGISTER.md#gate-decisions) and govern from `WW-MAIN-V06` on. The checkpoint qualified twenty-five subjects for a character monograph. All twenty-five are written, reviewed and committed under `studies/subjects/`; the table `Monograph qualification` in the [persona ledger](PERSONA_RELATIONSHIP_AND_VOICE_LEDGER.md) links each one, and the [acceptance record](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md) states how it was reviewed. The next permitted operation is **WW-MAIN-V06**. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **WW-MAIN-V06**. The full checkpoint after `WW-MAIN-V05`, `WW-CP-01`, is committed as a [frozen document](checkpoints/WW_CP_01_CHECKPOINT.md), and its changes stand in the registers, with later corrections in `WW-R-9059` and the rows after it. Rules it led to are in gate decision `WW-GR-0005` of the [boundary register](READING_BOUNDARY_AND_SYNTHESIS_REGISTER.md#gate-decisions) and govern from `WW-MAIN-V06` on. The checkpoint qualified twenty-five subjects for a character monograph. All twenty-five are written, reviewed and committed under `studies/subjects/`; the table `Monograph qualification` in the [persona ledger](PERSONA_RELATIONSHIP_AND_VOICE_LEDGER.md) links each one, and the [acceptance record](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md) states how it was reviewed. The next permitted operation is **WW-MAIN-V07**. The next full checkpoint follows `WW-MAIN-V10`. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).
 
 ## Current authority and corpus route
 
@@ -64,7 +64,7 @@ Begin here, then read the [analytical method](WW_ANALYTICAL_METHOD.md) and [synt
 
 Each completed volume adds three further artifacts under the homes that [architecture section 5.2](WW_SYNTHESIS_ARCHITECTURE.md#52-standing-reading-configuration-and-physical-layout) defines: the full reading at `readings/WW_MAIN_Vnn_READING.md`, the volume register annex at `registers/WW_MAIN_Vnn_REGISTER_ANNEX.md`, and the transaction dossier at `transactions/WW-TX-00nn/`. The five registers above stay the cumulative current views: they route to every annex row, hold in full every record that rests on more than one unit, and own all revisions.
 
-Committed volume readings: `WW-MAIN-V01` ([reading](readings/WW_MAIN_V01_READING.md), [its local-unit readings](readings/WW_MAIN_V01_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V01_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0001/WW_TX_0001_TRANSACTION_RECORD.md)); `WW-MAIN-V02` ([reading](readings/WW_MAIN_V02_READING.md), [its local-unit readings](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V02_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0002/WW_TX_0002_TRANSACTION_RECORD.md)); `WW-MAIN-V03` ([reading](readings/WW_MAIN_V03_READING.md), [its local-unit readings](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V03_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0003/WW_TX_0003_TRANSACTION_RECORD.md)); `WW-MAIN-V04` ([reading](readings/WW_MAIN_V04_READING.md), [its local-unit readings](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V04_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0004/WW_TX_0004_TRANSACTION_RECORD.md)); `WW-MAIN-V05` ([reading](readings/WW_MAIN_V05_READING.md), [its local-unit readings](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V05_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0005/WW_TX_0005_TRANSACTION_RECORD.md)). There are no character studies, specialist studies, synthetic reconstructions or prior analytical generations. A later topical search must return through this authority route before using any derived output.
+Committed volume readings: `WW-MAIN-V01` ([reading](readings/WW_MAIN_V01_READING.md), [its local-unit readings](readings/WW_MAIN_V01_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V01_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0001/WW_TX_0001_TRANSACTION_RECORD.md)); `WW-MAIN-V02` ([reading](readings/WW_MAIN_V02_READING.md), [its local-unit readings](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V02_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0002/WW_TX_0002_TRANSACTION_RECORD.md)); `WW-MAIN-V03` ([reading](readings/WW_MAIN_V03_READING.md), [its local-unit readings](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V03_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0003/WW_TX_0003_TRANSACTION_RECORD.md)); `WW-MAIN-V04` ([reading](readings/WW_MAIN_V04_READING.md), [its local-unit readings](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V04_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0004/WW_TX_0004_TRANSACTION_RECORD.md)); `WW-MAIN-V05` ([reading](readings/WW_MAIN_V05_READING.md), [its local-unit readings](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V05_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0005/WW_TX_0005_TRANSACTION_RECORD.md)); `WW-MAIN-V06` ([reading](readings/WW_MAIN_V06_READING.md), [its local-unit readings](readings/WW_MAIN_V06_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V06_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0006/WW_TX_0006_TRANSACTION_RECORD.md)). Twenty-five character portraits at the boundary of `WW-MAIN-V05` stand under `studies/subjects/`, listed in the persona ledger's table `Monograph qualification`. There are no specialist studies, synthetic reconstructions or prior analytical generations. A later topical search must return through this authority route before using any derived output.
 
 ## Run authorization and scope
 

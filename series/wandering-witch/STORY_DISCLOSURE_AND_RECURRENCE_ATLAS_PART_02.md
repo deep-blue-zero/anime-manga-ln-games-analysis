@@ -3,14 +3,14 @@ title: "Wandering Witch — Story, Disclosure and Recurrence Atlas, Part 2: Recu
 artifact_id: WW_STORY_ATLAS_PART_02
 artifact_type: story_disclosure_recurrence_atlas_part
 part_of: WW_STORY_ATLAS
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Full recurrence edges (WW-X) from WW-MAIN-V05 on, with the authority of the whole atlas; schemas, constraints, indexes and earlier edges are in the main file"
-source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004) and WW-MAIN-V05 (WW-WV-0005) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 06–25 and the 2014 Upper and Lower editions unadmitted"
+source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004), WW-MAIN-V05 (WW-WV-0005) and WW-MAIN-V06 (WW-WV-0006) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 07–25 and the 2014 Upper and Lower editions unadmitted"
 created: 2026-12-23
 last_updated: 2026-12-23
 ---
@@ -878,3 +878,260 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 - **Confidence:** 高い。
 - **Route:** [V05 境界の全体検査](checkpoints/WW_CP_01_CHECKPOINT.md) の 5.4 節。
 - **Allowed scope of generalization:** 名の一致で人を結ばない例として使う。
+
+## Recurrence edges (WW-X) of WW-MAIN-V06
+
+Rows WW-X-1801 to WW-X-1823 relate units of WW-MAIN-V06, some to units of V01 to V05. Chapter numbers are V06 chapters unless another volume is written. They are mechanical copies of section L of the V06 annex. The route of every row is [V06 精読](readings/WW_MAIN_V06_READING_LOCAL_UNITS.md) D, at the units the row names; [V06 精読](readings/WW_MAIN_V06_READING.md) E; [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) L. The three edges marked `SAME_REFERENT_CONFIRMED` (WW-X-1807, 1809, 1814) settle only that the narrator bears the name イレイナ (WW-R-0901); each has the reviewer's disposition, recorded in section 6 of the [transaction record](transactions/WW-TX-0006/WW_TX_0006_TRANSACTION_RECORD.md), and a `WW-R` row (WW-R-1803 to 1805) in the [evidence register](EVIDENCE_ARGUMENT_AND_REVISION_REGISTER.md). From this volume on the name tier follows WW-GR-0005 (1); the confirmations of V01 to V05 stand as recorded.
+
+### WW-X-1801 — 第一章の語り手（WW-SUB-340）と WW-SUB-001、名の段
+
+- **Units:** WW-U-1801（V06 第一章〈競箒〉）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** 名の段。ドロシーが呼ぶ名イレイナ〔V06 s011.b0007〕、灰色の髪、魔女、旅人〔V06 s011.b0070〕〔V06 s011.b0081〕〔V06 s011.b0198〕、自分のほうきに言葉を語らせたこと〔V06 s011.b0400–0401〕。物に話させる手だては、既刊の語り手も持つ〔V03 s017.b0026–0033〕〔V03 s019.b0097〕〔V04 s030.b0094–0097〕。
+- **Meaningful variation:** 魔女名は章に出ない。名は、本人の区間ではなくドロシーの区間で先に出る。
+- **Counterinstances:** 髪の色の語が章の中で揺れる。イレイナは、ドロシーの髪を薄い紫と書き〔V06 s011.b0097〕、後で自分と似た色と書く〔V06 s011.b0416〕。揺れるのはドロシーの髪を言う語で、語り手の灰色の髪〔V06 s011.b0070〕を言う語ではないので、髪という支えを少し弱めるだけである。確度は髪だけに立たないので、動かさない。魔女名がないことは、支えの不足であり、反例ではない。
+- **Competing grouping:** 同じ名の別の魔女。それを除く材料が章にない。どの術で語らせたかは書かれず、物と話せるようにする薬は、第三巻でほかの人の手にも渡っている〔V03 s017.b0041–0058〕〔V03 s019.b0034〕。よく似た別の魔女がいることは、第三巻が示す〔V03 s028.b0232–0234〕。昔の境遇の一致（WW-X-1803）は、それ自体が可能なので使わない。
+- **Confidence:** とても高い。訳は、名に、髪と身分と、ほうきに語らせる手だてが合い、別の人を立てる材料が見つからないこと。確認としないのは、章が術を名指さず、WW-GR-0005 (1)(a) の、別の持ち主を除く材料にならないこと。査読は初め CONFIRM としたが、閉じる点検で取り下げた（A-01）。
+- **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、性向の一般化には使わない。確認でない縁は、可能な縁として確度を添えて使う。
+
+### WW-X-1802 — 第一章の語り手（WW-SUB-340）と既刊の語り手、旅路の段
+
+- **Units:** WW-U-1801（V06 第一章〈競箒〉）。
+- **Relation type:** UNRESOLVED
+- **Evidence of identity or analogy:** 旅路の段。旅人だと名乗り、昔の境遇を思い出すが、第三巻第十四章の〈私〉たちが分け合う範囲を出ない。〔V06 s011.b0130〕〔V06 s011.b0198〕
+- **Meaningful variation:** 切られた髪とロストルフの時の戻りには、触れない。
+- **Counterinstances:** 両方の段を分ける材料が、章にない。
+- **Competing grouping:** 第三巻第十四章に集まった別の〈私〉〔V03 s032.b0531–0533〕。
+- **Confidence:** 未決。訳は、WW-GR-0005 (2) の、〈私〉たちの間で異なる出来事が章に一つも出ないこと。
+- **Allowed scope of generalization:** 未決のまま記す。これに頼る主張を立てない。条件として引く時は、条件だと書く。
+
+### WW-X-1803 — 〈昔の私の境遇〉と、第一巻第九章の十四歳の頃
+
+- **Units:** WW-U-1801（V06 第一章〈競箒〉）、WW-U-0309（V01 第九章）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** 出来事。若さのために周りの大人に疎まれたという過去が、第一巻第九章の、十四歳で試験に受かり、故郷の魔女に退けられた過去に当たる。〔V06 s011.b0120–0130〕〔V01 s019.b0026–0028〕〔V01 s019.b0176〕
+- **Meaningful variation:** 第一巻では場面と感情として、この章では、人の話を聞いて思い当たる一言として現れる。相手の少女は選手で、弟子入りの話ではない。
+- **Counterinstances:** 語り手は出来事を名指さず、気のせいかもしれないと弱める。
+- **Competing grouping:** 若い才ある者が疎まれたという、ほかの折の経験。
+- **Confidence:** 高い。訳は、若さゆえに疎まれるという中身が合い、既刊にほかの候補を見つけていないこと。確認としないのは、出来事を特定する語がないこと。WW-X-1801 の支えには使わない。
+- **Allowed scope of generalization:** 可能な縁として、確度を添えて使う。この縁だけを根拠に、別の縁を確認に上げない。
+
+### WW-X-1804 — 第一章のほうき（WW-SUB-346）と、第四章のほうき（WW-SUB-360）
+
+- **Units:** WW-U-1801（V06 第一章〈競箒〉）、WW-U-1804（V06 第四章〈病と魔女とほうきの物語〉）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** 物の同定。どちらもイレイナの持ち物で、語り手の魔法で話し、丁寧な敬体で主に説く。〔V06 s011.b0400–0401〕〔V06 s020.b0030〕〔V06 s020.b0040〕
+- **Meaningful variation:** 第一章では、姿は書かれず、前の日の言葉が引かれるだけである。第四章では、人の姿で働く。
+- **Counterinstances:** 第一章の術が、人の姿にする魔法か、言葉だけの魔法かは書かれない。言葉だけの例は既刊にある〔V04 s030.b0095–0097〕。
+- **Competing grouping:** 持ち主の旅路の段が別なら、ほうきも別でありうる。第三巻第七章の終わりは、フランの話の後、彼女がその魔法を使わなくなったと書く〔V03 s019.b0174〕。旅路の段が同じ時だけ、第一章の術が人の姿にする魔法なら、下限として使えるが、同じ術かは分からない。
+- **Confidence:** 中。訳は、持ち主の旅路の段に掛かること。WW-X-1811 と同じ条件に掛かるので、互いの裏づけには数えない。
+- **Allowed scope of generalization:** 可能な縁として、確度を添えて使う。この縁だけを根拠に、別の縁を確認に上げない。
+
+### WW-X-1805 — 第二章の語り手（WW-SUB-349）と WW-SUB-001、名の段
+
+- **Units:** WW-U-1802（V06 第二章〈盗人と母〉）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** 名の段。男の母に名を問われ、イレイナと答える。魔女のブローチを示し、旅人だと言う。〔V06 s014.b0021–0022〕〔V06 s014.b0113〕〔V06 s014.b0117〕
+- **Meaningful variation:** 魔女名も、髪の色も、固有の過去や物や関係も書かれない。
+- **Counterinstances:** 見つけた限りない。
+- **Competing grouping:** 同じ名の別の魔女。それを除く材料が章にない。よく似た別の魔女がいることは、第三巻が示す〔V03 s028.b0232–0234〕。
+- **Confidence:** とても高い。訳は、本人が名乗ること。確認としないのは、WW-GR-0005 (1)(a) の、別の持ち主を除く材料がないこと。本人の名乗りと、旅人だという言葉があるので、名と身分だけの WW-X-1816 より一段高く置く。
+- **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、性向の一般化には使わない。確認でない縁は、可能な縁として確度を添えて使う。
+
+### WW-X-1806 — 第二章の語り手（WW-SUB-349）と既刊の語り手、旅路の段
+
+- **Units:** WW-U-1802（V06 第二章〈盗人と母〉）。
+- **Relation type:** UNRESOLVED
+- **Evidence of identity or analogy:** 旅路の段。名のほかに、経歴に触れる文がない。〔V06 s014.b0113〕〔V06 s014.b0117〕
+- **Meaningful variation:** 切られた髪とロストルフの時の戻りには、触れない。
+- **Counterinstances:** 分ける材料が、章にない。
+- **Competing grouping:** 第三巻第十四章に集まった別の〈私〉〔V03 s032.b0531–0533〕。
+- **Confidence:** 未決。訳は、〈私〉たちの間で異なる出来事が章に一つも出ないこと。
+- **Allowed scope of generalization:** 未決のまま記す。これに頼る主張を立てない。条件として引く時は、条件だと書く。
+
+### WW-X-1807 — 第三章の語り手（WW-SUB-352）と WW-SUB-001、名の段
+
+- **Units:** WW-U-1803（V06 第三章〈誠実な政治家〉）。
+- **Relation type:** SAME_REFERENT_CONFIRMED
+- **Evidence of identity or analogy:** 名の段。手紙が灰の魔女イレイナと訴え、灰色の髪と瑠璃色の瞳の写真が付く。写るのは〈私〉で、結びの三人称も魔女名で呼ぶ。〔V06 s017.b0007–0008〕〔V06 s017.b0104–0107〕〔V06 s017.b0345–0346〕〔V06 s019.b0004〕
+- **Meaningful variation:** 名は、本人の書いた偽の手紙に出る。名乗りの場面ではない。
+- **Counterinstances:** 手紙は悪女に仕立てる偽りの文書である。名については、国の人々も魔女の入国を知っている〔V06 s017.b0009〕。
+- **Competing grouping:** 同じ名と魔女名を、別人が借りている。偽る理由は示されず、結びの三人称がこれを退ける。よく似た別の魔女の例は第三巻にある〔V03 s028.b0232–0234〕。
+- **Confidence:** 確認。訳は、名と魔女名の組がそろい、本人の手紙に寄らない結びの三人称も魔女名で呼ぶこと。査読の処分は CONFIRM（名の段のみ）、確認の行は WW-R-1803。
+- **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、性向の一般化には使わない。
+
+### WW-X-1808 — 第三章の語り手（WW-SUB-352）と既刊の語り手、旅路の段
+
+- **Units:** WW-U-1803（V06 第三章〈誠実な政治家〉）。
+- **Relation type:** UNRESOLVED
+- **Evidence of identity or analogy:** 旅路の段。大人になる前に魔女として旅に出たと言うが、〈私〉たちが分け合う経歴である。〔V06 s017.b0045〕
+- **Meaningful variation:** 切られた髪とロストルフの時の戻りには、触れない。
+- **Counterinstances:** 分ける材料が、章にない。
+- **Competing grouping:** 第三巻第十四章に集まった別の〈私〉〔V03 s032.b0531–0533〕。
+- **Confidence:** 未決。訳は、〈私〉たちの間で異なる出来事が章に一つも出ないこと。
+- **Allowed scope of generalization:** 未決のまま記す。これに頼る主張を立てない。条件として引く時は、条件だと書く。
+
+### WW-X-1809 — 第四章の語り手（WW-SUB-359）と WW-SUB-001、名の段
+
+- **Units:** WW-U-1804（V06 第四章〈病と魔女とほうきの物語〉）。
+- **Relation type:** SAME_REFERENT_CONFIRMED
+- **Evidence of identity or analogy:** 名の段。ほうきが名を呼び〔V06 s020.b0017〕〔V06 s020.b0030〕、本人は自分のほうきを自分の魔法で人の姿にする〔V06 s020.b0040〕。その魔法は、第三巻の語り手が自分で作った〔V03 s017.b0026–0033〕〔V03 s019.b0097〕〔V03 s021.b0362〕。
+- **Meaningful variation:** 既刊では本人か他人が呼ぶ名を、この章では、自分の物が呼ぶ。魔女名は出ない。
+- **Counterinstances:** 見つけた限りない。
+- **Competing grouping:** 同じ名で、同じ魔法を使う別の魔女。同じ魔法を自分で作って自分のほうきに掛けた別の人の材料はない。持ち歩く〈ニケの冒険譚〉〔V06 s022.b0008〕は、ほかの人も読む本なので、退ける材料に数えない。よく似た別の魔女の例は第三巻にある〔V03 s028.b0232–0234〕。
+- **Confidence:** 確認。訳は、名に、本人が作った魔法を自分のほうきに掛けるという材料が添うこと。師のフランも、人の姿にするものは作ったことがないと書き（薬と受け取っての言葉）〔V03 s019.b0022〕、ほかの使い手は、第一巻から第六巻に見つからない。ほうきが既刊のほうきと同じか（WW-X-1811）には依らない。査読の処分は CONFIRM（名の段のみ）、確認の行は WW-R-1804。
+- **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、性向の一般化には使わない。
+
+### WW-X-1810 — 第四章の語り手（WW-SUB-359）と既刊の語り手、旅路の段
+
+- **Units:** WW-U-1804（V06 第四章〈病と魔女とほうきの物語〉）。
+- **Relation type:** UNRESOLVED
+- **Evidence of identity or analogy:** 旅路の段。困った時にいつもほうきに頼ると言うことは、第三巻第九章の後の旅に合うが、その章の語り手が〈私〉たちのだれかは決まっていない。〔V06 s022.b0203〕〔V03 s023.b0016–0024〕
+- **Meaningful variation:** 第三巻では、口に出さないと決めた礼と願いを、この章では声に出す〔V06 s022.b0205–0206〕。
+- **Counterinstances:** 切られた髪とロストルフの時の戻りには、触れない。
+- **Competing grouping:** 第三巻第十四章に集まった別の〈私〉〔V03 s032.b0531–0533〕。
+- **Confidence:** 未決。訳は、〈私〉たちの間で異なるとされた出来事が章に出ないこと。ほうきとの関係が分かれるかは、本文が言わない。
+- **Allowed scope of generalization:** 未決のまま記す。これに頼る主張を立てない。条件として引く時は、条件だと書く。
+
+### WW-X-1811 — 第四章のほうき（WW-SUB-360）と、既刊の人の姿のほうき（WW-SUB-188、WW-SUB-278）
+
+- **Units:** WW-U-1804（V06 第四章〈病と魔女とほうきの物語〉）、WW-U-0909（V03 第九章）、WW-U-1209、WW-U-1210（V04 第九章、第十章）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** 物の同定。持ち主の名、持ち主に似た姿、自分は物だという名乗り、ほかの物の声を聞くこと。〔V06 s020.b0018〕〔V06 s020.b0030〕〔V06 s022.b0111〕〔V03 s021.b0038〕〔V03 s021.b0047〕〔V04 s025.b0262–0265〕
+- **Meaningful variation:** 既刊で書かれる桃色の髪は、この章に出ない。第四巻では、こんな時にしか呼ばれないと皮肉を言い〔V04 s030.b0095〕、この章では、語り手がいつも頼ると認める〔V06 s022.b0203〕。第三巻では口にされない礼〔V03 s023.b0025–0029〕が、この章では声に出る〔V06 s022.b0205–0206〕。
+- **Counterinstances:** 髪の色が書かれないこと。書かれないだけで、違うとは言われない。
+- **Competing grouping:** 持ち主の旅路の段が別で、似た姿のほうきがそれぞれにある。
+- **Confidence:** 中。訳は、WW-SUB-188 と WW-SUB-278 を結ぶ WW-X-1221 と同じ条件に掛かること。それより強くする材料は、この章にない。
+- **Allowed scope of generalization:** 可能な縁として、確度を添えて使う。この縁だけを根拠に、別の縁を確認に上げない。
+
+### WW-X-1812 — 第五章の語り手（WW-SUB-367）と WW-SUB-001、名の段
+
+- **Units:** WW-U-1805（V06 第五章〈呪われた奴隷〉）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** 名の段。旅人のイレイナと名乗り、灰色の髪、瑠璃色の瞳、魔女が添う。〔V06 s023.b0006–0008〕〔V06 s023.b0033〕
+- **Meaningful variation:** 魔女名も、固有の過去も、物も、関係も出ない。
+- **Counterinstances:** 見つけた限りない。
+- **Competing grouping:** 同じ名の、よく似た別の魔女。よく似た別の魔女の例は第三巻にある〔V03 s028.b0232–0234〕。
+- **Confidence:** とても高い。訳は、本人の名乗りに、髪と瞳と身分が添うこと。姿と身分は確認の材料にならない（WW-GR-0005 (1)）。
+- **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、性向の一般化には使わない。確認でない縁は、可能な縁として確度を添えて使う。
+
+### WW-X-1813 — 第五章の語り手（WW-SUB-367）と既刊の語り手、旅路の段
+
+- **Units:** WW-U-1805（V06 第五章〈呪われた奴隷〉）。
+- **Relation type:** UNRESOLVED
+- **Evidence of identity or analogy:** 旅路の段。旅人だと言うほか、経歴に触れる文がない。〔V06 s023.b0033〕
+- **Meaningful variation:** 切られた髪とロストルフの時の戻りには、触れない。
+- **Counterinstances:** 分ける材料が、章にない。
+- **Competing grouping:** 第三巻第十四章に集まった別の〈私〉〔V03 s032.b0531–0533〕。
+- **Confidence:** 未決。訳は、〈私〉たちの間で異なる出来事が章に一つも出ないこと。
+- **Allowed scope of generalization:** 未決のまま記す。これに頼る主張を立てない。条件として引く時は、条件だと書く。
+
+### WW-X-1814 — 第六章の語り手（WW-SUB-373）と WW-SUB-001、名の段
+
+- **Units:** WW-U-1806（V06 第六章〈こども魔女のイレイナさん〉）。
+- **Relation type:** SAME_REFERENT_CONFIRMED
+- **Evidence of identity or analogy:** 名の段。灰の魔女イレイナと名乗り、縮む前に、協会の仕事を受けた灰の魔女として役所に迎えられる。縮んだ後も、プリシラが昨日の魔女と見分ける。〔V06 s026.b0004〕〔V06 s026.b0088–0092〕〔V06 s028.b0060–0062〕〔V06 s028.b0280〕
+- **Meaningful variation:** 名乗る〈私〉は縮んだ姿である。元の姿に戻る前と後で、同じ〈私〉が語り続ける。
+- **Counterinstances:** 年と姿の変化を仕掛けにする章なので、名乗りだけでは足りない。
+- **Competing grouping:** 縮んだ〈私〉が別人である。昨日までの記憶〔V06 s026.b0013〕と、相手の見分けがこれを退ける。よく似た別の魔女の例は第三巻にある〔V03 s028.b0232–0234〕。
+- **Confidence:** 確認。訳は、名と魔女名と、協会を通した身元がそろい、変化の前後で記憶と相手の見分けが続くこと。査読の処分は CONFIRM（名の段のみ）、確認の行は WW-R-1805。
+- **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、性向の一般化には使わない。
+
+### WW-X-1815 — 第六章の語り手（WW-SUB-373）と既刊の語り手、旅路の段
+
+- **Units:** WW-U-1806（V06 第六章〈こども魔女のイレイナさん〉）。
+- **Relation type:** UNRESOLVED
+- **Evidence of identity or analogy:** 旅路の段。猫の体質を知っていることは、第二巻第十四章の後の旅に合うが、同じ〈私〉だとは言えない。〔V06 s028.b0192〕〔V02 s033.b0083〕
+- **Meaningful variation:** 切られた髪とロストルフの時の戻りには、触れない。
+- **Counterinstances:** 体質は体に属し、〈私〉たちが分け合いうる。
+- **Competing grouping:** 第三巻第十四章に集まった別の〈私〉〔V03 s032.b0531–0533〕。
+- **Confidence:** 未決。訳は、〈私〉たちの間で異なるとされた出来事が章に出ないこと。
+- **Allowed scope of generalization:** 未決のまま記す。これに頼る主張を立てない。条件として引く時は、条件だと書く。
+
+### WW-X-1816 — 第七章の語り手（WW-SUB-379）と WW-SUB-001、名の段
+
+- **Units:** WW-U-1807（V06 第七章〈女心を知るためには〉）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** 名の段。名を尋ねられ、イレイナと答える。魔女である。〔V06 s031.b0034〕〔V06 s031.b0047–0048〕
+- **Meaningful variation:** 髪も瞳も、魔女名も、旅人という語も、固有の過去も出ない。
+- **Counterinstances:** 見つけた限りない。
+- **Competing grouping:** 同じ名の別の魔女。それを除く材料が章にない。よく似た別の魔女の例は第三巻にある〔V03 s028.b0232–0234〕。
+- **Confidence:** 高い。訳は、本人の答えだけに立つこと。WW-X-1805、WW-X-1812 より一段低く置く訳は、髪や瞳が書かれないことではない（姿は確認の材料に数えない）。二つの章では、名乗りに旅人だという言葉が添う。この章では、名を問う男に一言答えるだけで、名を支える文がほかに一つもない。差は小さい。
+- **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、性向の一般化には使わない。確認でない縁は、可能な縁として確度を添えて使う。
+
+### WW-X-1817 — 第七章の語り手（WW-SUB-379）と既刊の語り手、旅路の段
+
+- **Units:** WW-U-1807（V06 第七章〈女心を知るためには〉）。
+- **Relation type:** UNRESOLVED
+- **Evidence of identity or analogy:** 旅路の段。名のほかに、経歴に触れる文がない。〔V06 s031.b0048〕
+- **Meaningful variation:** 切られた髪とロストルフの時の戻りには、触れない。
+- **Counterinstances:** 分ける材料が、章にない。
+- **Competing grouping:** 第三巻第十四章に集まった別の〈私〉〔V03 s032.b0531–0533〕。
+- **Confidence:** 未決。訳は、〈私〉たちの間で異なる出来事が章に一つも出ないこと。
+- **Allowed scope of generalization:** 未決のまま記す。これに頼る主張を立てない。条件として引く時は、条件だと書く。
+
+### WW-X-1818 — 第八章の語り手（WW-SUB-384）と WW-SUB-001、名の段
+
+- **Units:** WW-U-1808（V06 第八章〈アリアドネの七日間〉）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** 名の段。名を答え、灰色の長い髪、瑠璃色の瞳、旅人、魔女が添う。地の文が偽名だと断るのは、アリアドネの側だけである。〔V06 s034.b0007〕〔V06 s036.b0004〕〔V06 s036.b0038〕〔V06 s036.b0632〕〔V06 s036.b0677〕
+- **Meaningful variation:** この章のイレイナは生徒を装う。偽ると書かれるのは身分だけである。二人だけの相談の席でも、翌日の食卓でも、同じ名で呼ばれる〔V06 s036.b0503〕〔V06 s038.b0011〕。相棒がその名を知る道は、本人の口のほかに見えないので、別の証言には数えない。
+- **Counterinstances:** 偽名と年の変化を仕掛けにする章なので、名だけでは足りない。
+- **Competing grouping:** 名も偽っている。その印はないが、確かめる人もいない。同じ名の別の魔女。それを除く材料は、荷から出る若返りの薬のほかになく、薬の縁（WW-X-1820）はそれ自体が可能なので、使わない。よく似た別の魔女の例は第三巻にある〔V03 s028.b0232–0234〕。
+- **Confidence:** とても高い。訳は、本人の答えに、髪と瞳と身分が添い、偽名の印が相棒の側にだけあること。確認としないのは、別の持ち主を除く材料がないこと。WW-X-1820 には依らない。
+- **Allowed scope of generalization:** 名の段の同一だけ（名イレイナを持つ者。WW-R-0901）。旅路の連続、性向の一般化には使わない。確認でない縁は、可能な縁として確度を添えて使う。
+
+### WW-X-1819 — 第八章の語り手（WW-SUB-384）と既刊の語り手、旅路の段
+
+- **Units:** WW-U-1808（V06 第八章〈アリアドネの七日間〉）。
+- **Relation type:** UNRESOLVED
+- **Evidence of identity or analogy:** 旅路の段。本来は旅人だと言うほか、既刊の出来事に触れる文を、見つけた限り持たない。〔V06 s036.b0038〕
+- **Meaningful variation:** 切られた髪とロストルフの時の戻りには、触れない。同じ巻の第六章との縁は WW-X-1821 に分ける。
+- **Counterinstances:** 数年前に制服を着たという一言〔V06 s036.b0039〕は、既刊のどの出来事とも結べない（WW-OE-1843）。
+- **Competing grouping:** 第三巻第十四章に集まった別の〈私〉〔V03 s032.b0531–0533〕。
+- **Confidence:** 未決。訳は、〈私〉たちの間で異なる出来事が章に一つも出ないこと。
+- **Allowed scope of generalization:** 未決のまま記す。これに頼る主張を立てない。条件として引く時は、条件だと書く。
+
+### WW-X-1820 — 第六章の薬瓶（WW-SUB-378）と、第八章の薬瓶（WW-SUB-390）
+
+- **Units:** WW-U-1806（V06 第六章〈こども魔女のイレイナさん〉）、WW-U-1808（V06 第八章〈アリアドネの七日間〉）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** 物の同定。渡した人（少女）、渡し方（強引）、効き目（若返り）、置き場所（荷）の四つが合う。〔V06 s028.b0372–0383〕〔V06 s030.b0002–0009〕〔V06 s036.b0654–0657〕
+- **Meaningful variation:** 第六章では、一口で一歳若返ると作り手が言う。第八章では、歳を若く見せる薬と言われ、量も長さも書かれない。
+- **Counterinstances:** 第八章は、国も少女も名指さず、同じ品だとも言わない。一週間という効き目〔V06 s028.b0253〕は、初めの薬についての答えなので、支えに数えない。
+- **Competing grouping:** 別の国の別の少女から受け取った、別の薬。同じ事情の品がもう一つあったという材料は、巻の中に見つけていない。
+- **Confidence:** 高い。訳は、四つの一致が独立の事情であること。確認としないのは、単一の物だと本文が言わないこと。ほかの縁を強める支えには使わない。
+- **Allowed scope of generalization:** 可能な縁として、確度を添えて使う。この縁だけを根拠に、別の縁を確認に上げない。
+
+### WW-X-1821 — 第六章の語り手（WW-SUB-373）と第八章の語り手（WW-SUB-384）、旅路の段
+
+- **Units:** WW-U-1806（V06 第六章〈こども魔女のイレイナさん〉）、WW-U-1808（V06 第八章〈アリアドネの七日間〉）。
+- **Relation type:** POSSIBLE_SAME_REFERENT
+- **Evidence of identity or analogy:** 旅路の段。荷に入れた薬が、荷から出る。〔V06 s030.b0009〕〔V06 s036.b0654–0656〕
+- **Meaningful variation:** 間の日数も道も書かれない。季節は離れている。第六章は真冬〔V06 s026.b0022〕、第八章は夏の終わり〔V06 s034.b0005〕で、同じ旅なら少なくとも半年ほどが間に入る。
+- **Counterinstances:** 二つの章をつなぐ文は、この一つのほかに見つけていない。
+- **Competing grouping:** 別の旅の二人の〈私〉が、それぞれに似た薬を受け取った。
+- **Confidence:** 高い。訳は WW-X-1820 と同じ支えに立つこと。互いの裏づけには数えない。WW-GR-0005 (2) の、本文が切れ目のない一つの旅として結ぶ章には当たらない。確認にはしない。
+- **Allowed scope of generalization:** 可能な縁として、確度を添えて使う。この縁だけを根拠に、別の縁を確認に上げない。
+
+### WW-X-1822 — 第五章の母（WW-SUB-370）と第八章の母（WW-SUB-385）：娘のもとへ行く母
+
+- **Units:** WW-U-1805（V06 第五章〈呪われた奴隷〉）、WW-U-1808（V06 第八章〈アリアドネの七日間〉）。
+- **Relation type:** SITUATION_VARIATION
+- **Evidence of identity or analogy:** 場面の比べ。どちらの母も、離れた娘のもとへ行き、娘は、相手が母だと分からないまま向き合う。〔V06 s025.b0170–0173〕〔V06 s025.b0281–0287〕〔V06 s036.b0663–0671〕〔V06 s036.b0699–0704〕
+- **Meaningful variation:** 第五章では、娘を守るための行いが敵の行いに見え、母は娘の手で死に、娘は真相を知らされない。第八章では、母は姿を変えて近づき、自分で名乗り、娘と帰る。第五章の母は、奴隷市では騒ぎを避けて名乗らず〔V06 s025.b0271–0273〕、娘の家で名乗ったかは書かれない。第八章の母が名を偽るのは、潜り込むためである。
+- **Counterinstances:** 第五章の母が墓の人だということは、推論である（WW-C-1812、とても高い）。第八章の母は、助ける人（語り手）と一緒に行く。
+- **Competing grouping:** 親子の別れと再会は、短い話によくある筋で、二つを並べたのは読み手である。二つの章をつなぐ言葉は、本文にない。
+- **Confidence:** 中から高。似ることは二つの点（娘のもとへ行くこと、娘が分からないこと）で確かめられる。並べて読ませるつもりがあったかは、言わない。
+- **Allowed scope of generalization:** 型と語の比較だけ。人の同一、出来事の前後、性向の一般化の証拠には使わない。
+
+### WW-X-1823 — 第三章のネックレスと、第四章のネックレス
+
+- **Units:** WW-U-1803（V06 第三章〈誠実な政治家〉）、WW-U-1804（V06 第四章〈病と魔女とほうきの物語〉）。
+- **Relation type:** UNRESOLVED
+- **Evidence of identity or analogy:** 物の比べ。隣り合う章に、どちらも宝石か飾りのネックレスが出る。〔V06 s017.b0107〕〔V06 s022.b0086〕
+- **Meaningful variation:** 第三章の品は、語り手が幸運の品として売る（見せる）物で、第四章の品は、男が店で綺麗だと思って買った物である〔V06 s022.b0155〕。
+- **Counterinstances:** 同じ品だと結ぶ言葉も、売り手や国の一致も、見つけた限りない。否定の結果として置く。
+- **Competing grouping:** 別々の品。読者が並びから結びつけるだけである。
+- **Confidence:** 未決。同じ品だとする材料がなく、別の品だと決める文もない。
+- **Allowed scope of generalization:** 未決のまま記す。これに頼る主張を立てない。条件として引く時は、条件だと書く。

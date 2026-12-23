@@ -2,14 +2,14 @@
 title: "Wandering Witch — Story, Disclosure and Recurrence Atlas"
 artifact_id: WW_STORY_ATLAS
 artifact_type: story_disclosure_recurrence_atlas
-version: "1.8"
+version: "1.9"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Cumulative index of local units, rules and open endpoints, with the full sequence constraints and recurrence edges; the edges from WW-MAIN-V05 on are in part 2 (WW_STORY_ATLAS_PART_02); the local arguments live in the readings and the unit rows in the annexes"
-source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004) and WW-MAIN-V05 (WW-WV-0005) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 06–25 and the 2014 Upper and Lower editions unadmitted"
+source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004), WW-MAIN-V05 (WW-WV-0005) and WW-MAIN-V06 (WW-WV-0006) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 07–25 and the 2014 Upper and Lower editions unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-23
 ---
@@ -67,6 +67,8 @@ At checkpoint, retrieve the full local arguments behind central cross-unit claim
 *State after 2026-12-21 (WW-TX-0004).* The initialized table is still kept as written. WW-AA-001: narrative is admitted for WW-MAIN-V01 to WW-MAIN-V04; V04 adds ten local units, one for each numbered chapter. WW-AA-002: in V04 each numbered chapter is one local unit; chapter 1 is a fragment of the line with アムネシア whose main part is chapters 7 to 10, and chapters 7 to 10 are separate units joined by edges; no presumption carries over to later volumes. WW-AA-003: V04 adds WW-T-1201 to 1210 and 26 edges (WW-X-1201 to 1226). Each V04 narrator has its own subject identifier; nine edges are confirmed at the name tier and four at the journey tier, which together place the narrators of chapters 1 and 6 to 10 on one journey within V04 (WW-R-1206 to 1218). This settles nothing about the journey tier of earlier volumes (WW-R-0901); no complete travel order and no rule of wider scope follow. WW-AA-004: unchanged.
 
 *State after 2026-12-23 (WW-TX-0005).* The initialized table is still kept as written. WW-AA-001: narrative is admitted for WW-MAIN-V01 to WW-MAIN-V05; V05 adds nine local units, one for each numbered chapter. WW-AA-002: in V05 each numbered chapter is one local unit; four pairs of chapters are linked by their titles and by edges, and each chapter stays a separate unit; no presumption carries over to later volumes. WW-AA-003: V05 adds WW-T-1501 to 1516 and 67 edges (WW-X-1501 to 1567). Nineteen edges are confirmed (WW-R-1507 to 1525): five give a narrator the name イレイナ, two join the narrators of two chapters within V05, eleven concern other persons, one a map. Chapters 4, 6 (main part) and parts of chapter 9 are narrated by other persons, and three narrators are never named. No confirmed edge joins a V05 narrator named イレイナ to a narrator of an earlier volume at the journey tier; no complete travel order and no rule of wider scope follow. WW-AA-004: unchanged.
+
+*State after 2026-12-23 (WW-TX-0006).* The initialized table is still kept as written. WW-AA-001: narrative is admitted for WW-MAIN-V01 to WW-MAIN-V06; V06 adds eight local units, one for each chapter. WW-AA-002: in V06 each chapter is one local unit; no presumption carries over to later volumes. WW-AA-003: V06 adds WW-T-1801 to 1810 and 23 edges (WW-X-1801 to 1823): 3 confirmed at the name tier (WW-R-1803 to 1805), 10 possible, 9 unresolved, 1 `SITUATION_VARIATION`. No edge of V06 is confirmed at the journey tier; no complete travel order and no rule of wider scope follow. WW-AA-004: unchanged.
 
 ## Local unit index
 
@@ -137,6 +139,14 @@ One line per local unit. `Annex` and `Reading` route to the full record and the 
 | WW-U-1507 | V05 第七章〈幸せの黄色い花〉 | 枯れた花畑と黄色い花を持つ男 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) B | [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D WW-U-1507 |
 | WW-U-1508 | V05 第八章〈とある少女の未来語り〉 | 市街ローレントの予言者アネモネ | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) B | [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D WW-U-1508 |
 | WW-U-1509 | V05 第九章〈二人の弟子〉 | クノーツでの入れ替わりと、二組の師弟 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) B | [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D WW-U-1509 |
+| WW-U-1801 | V06 第一章〈競箒〉 | ほうきの競技と、ドロシーの組 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) B | [V06 精読](readings/WW_MAIN_V06_READING_LOCAL_UNITS.md) D WW-U-1801 |
+| WW-U-1802 | V06 第二章〈盗人と母〉 | 盗賊の男と、その母 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) B | [V06 精読](readings/WW_MAIN_V06_READING_LOCAL_UNITS.md) D WW-U-1802 |
+| WW-U-1803 | V06 第三章〈誠実な政治家〉 | 大統領選挙と、ローリーとマシュー | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) B | [V06 精読](readings/WW_MAIN_V06_READING_LOCAL_UNITS.md) D WW-U-1803 |
+| WW-U-1804 | V06 第四章〈病と魔女とほうきの物語〉 | 病む語り手と、人の姿のほうきの日記 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) B | [V06 精読](readings/WW_MAIN_V06_READING_LOCAL_UNITS.md) D WW-U-1804 |
+| WW-U-1805 | V06 第五章〈呪われた奴隷〉 | 迷いの森の家と、一週間前の宿屋 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) B | [V06 精読](readings/WW_MAIN_V06_READING_LOCAL_UNITS.md) D WW-U-1805 |
+| WW-U-1806 | V06 第六章〈こども魔女のイレイナさん〉 | 縮んだ語り手とプリシラ、マッチの街 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) B | [V06 精読](readings/WW_MAIN_V06_READING_LOCAL_UNITS.md) D WW-U-1806 |
+| WW-U-1807 | V06 第七章〈女心を知るためには〉 | インキュバスの男への助言 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) B | [V06 精読](readings/WW_MAIN_V06_READING_LOCAL_UNITS.md) D WW-U-1807 |
+| WW-U-1808 | V06 第八章〈アリアドネの七日間〉 | ラトリタ共和国の学園の七日間 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) B | [V06 精読](readings/WW_MAIN_V06_READING_LOCAL_UNITS.md) D WW-U-1808 |
 
 ## Sequence constraints (WW-T)
 
@@ -1243,6 +1253,118 @@ Rows WW-T-1501 to WW-T-1516 relate units of WW-MAIN-V05, some to units of V01 to
 - **Admitted frontier:** WW-MAIN-V05 の巻末（s034）。
 - **Mode:** PROSPECTIVE_AT_BOUNDARY。
 - **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1509。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
+
+Rows WW-T-1801 to WW-T-1810 relate units of WW-MAIN-V06, some to units of V02 and V03. Chapter numbers in them are V06 chapters unless another volume is written. They are mechanical copies of section L of the V06 annex. The route of every row is [V06 精読](readings/WW_MAIN_V06_READING_LOCAL_UNITS.md) D, at the units the row names; [V06 精読](readings/WW_MAIN_V06_READING.md) E; [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) L. WW-T-1804, 1807 and 1810 hold only on the condition their titles state.
+
+### WW-T-1801 — 第一章冒頭の散歩は、登録の拒みと出会いより後
+
+- **Events related:** 第一章の冒頭の散歩、登録を断られること、占いの店での出会い。
+- **Order of telling:** WW-U-1801（V06 第一章）の中。散歩〔V06 s011.b0007–0025〕を先に、拒みと出会い〔V06 s011.b0032–0092〕を後に語る。
+- **Story-time relation and uncertainty:** 拒みと出会い → 散歩。散歩で二人はもう連れ立ち、イレイナが頼みの中身を尋ねる。状態：INFERENCE、高い。訳は、問いの中身が出会いを前提にすること。
+- **Supporting evidence:** 〔V06 s011.b0022〕〔V06 s011.b0032–0092〕
+- **Contrary evidence:** 次のイレイナの区間は、改めての依頼から始まる〔V06 s011.b0097〕。
+- **Feasible alternative orderings:** 散歩が依頼の直後か、同じ依頼を相手の側から書いたものかは決まらない。どちらでも、出会いより後である。
+- **Admitted frontier:** WW-MAIN-V06 の巻末（s042）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+
+### WW-T-1802 — 第一章の、同じ朝の二つの版
+
+- **Events related:** ドロシーが見た朝と、イレイナが問い詰めた朝。
+- **Order of telling:** WW-U-1801（V06 第一章）の中。ドロシーの区間〔V06 s011.b0276–0314〕を先に、イレイナの区間〔V06 s011.b0318–0419〕を後に語る。
+- **Story-time relation and uncertainty:** 同じ朝の同じ出来事を、二人の側から語る。状態：INFERENCE、とても高い。訳は、笑い合うことと、ほうきがイレイナの手にあることが、二つの版で合うこと。
+- **Supporting evidence:** 〔V06 s011.b0303–0304〕〔V06 s011.b0405–0411〕
+- **Contrary evidence:** 遠くから見たドロシーの版には、言葉が届かない。二つの版の始まりと終わりは同じ長さではない。
+- **Feasible alternative orderings:** 別の朝とする並びは、書き置きの後の流れに置き場がない。
+- **Admitted frontier:** WW-MAIN-V06 の巻末（s042）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+
+### WW-T-1803 — 第三章の章の内の時
+
+- **Events related:** 数年前の不貞と失脚、夫の帰り、依頼、偽の手紙、取材、離婚、選挙。
+- **Order of telling:** WW-U-1803（V06 第三章）の中。記者の朝から始め、依頼と手紙の作者を後で明かす。
+- **Story-time relation and uncertainty:** 不貞の露見と失脚 → 今年の夫の帰り → 初日の依頼 → 二日目の手紙 → 三日目の早朝に記者が読む → 取材と新聞 → 離婚 → 語り手がコーヒーを飲む → 語り手が去る → 数日後にマシューが勝つ。状態：本文の日の数え方と会話によるものは高い、離婚から選挙までの長さは未決。
+- **Supporting evidence:** 〔V06 s017.b0004〕〔V06 s017.b0126–0136〕〔V06 s017.b0162–0221〕〔V06 s017.b0251–0253〕〔V06 s017.b0304–0317〕〔V06 s017.b0343–0372〕〔V06 s019.b0004〕
+- **Contrary evidence:** 取材の時の地の文は、手紙の作者を知らない形で書かれる。順ではなく、語り方の食い違いである（WW-C-1807）。
+- **Feasible alternative orderings:** 見つけた限り、起きた順を替える別の並びはない。離婚の日は言われない。
+- **Admitted frontier:** WW-MAIN-V06 の巻末（s042）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+
+### WW-T-1804 — 第三巻第九章は、第四章より前（旅路の段が同じ時だけ）
+
+- **Events related:** 第三巻第九章で語り手が初めて自分のほうきを人の姿にすることと、第四章でほうきに看病を頼むこと。
+- **Order of telling:** WW-U-0909（V03 第九章）、WW-U-1804（V06 第四章）。
+- **Story-time relation and uncertainty:** 第三巻第九章 → 第四章。状態：INFERENCE、旅路の段が同じという条件の下で高い。訳は、前者で、それまで自分の持ち物にこの魔法を使わなかったと言い、後者で、頼ることが習いになっていること。条件（WW-X-1810）は未決である。
+- **Supporting evidence:** 〔V03 s023.b0016–0020〕〔V06 s022.b0203〕〔V06 s020.b0040〕
+- **Contrary evidence:** 第三巻の言は、語り手の思い返しによる。
+- **Feasible alternative orderings:** 二つの章の語り手が別の〈私〉なら、前後は言えない。同じ条件に掛かる WW-T-1807 と、互いの裏づけには数えない。
+- **Admitted frontier:** WW-MAIN-V06 の巻末（s042）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+
+### WW-T-1805 — 第五章の章の内の時
+
+- **Events related:** 国の滅び、奴隷市、ユースティアの年月、宿屋の夜、魔女の死、森の一日。
+- **Order of telling:** WW-U-1805（V06 第五章）の中。森の家の話を先に、宿屋の夜〔V06 s025.b0188–0247〕を後に語る。
+- **Story-time relation and uncertainty:** 国の滅び → 奴隷市 → ユースティアの年月 → 宿屋の夜 → 魔女の死 → 森の一日。状態：INFERENCE、高い。訳は、それぞれの区間が、前の出来事を済んだこととして語ること。
+- **Supporting evidence:** 〔V06 s025.b0170〕〔V06 s025.b0188〕〔V06 s025.b0280〕〔V06 s025.b0305〕
+- **Contrary evidence:** 国が滅びた訳と時は、二つの証言で食い違うところがある。順は両方で同じである。
+- **Feasible alternative orderings:** 宿屋の夜と魔女の死の間の日数は、数えられない。順を替える並びは見つけた限りない。
+- **Admitted frontier:** WW-MAIN-V06 の巻末（s042）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+
+### WW-T-1806 — 第六章の章の内の時
+
+- **Events related:** 前日の出会いと依頼、縮んだ朝、マッチ売り、路地、役所、別れ。
+- **Order of telling:** WW-U-1806（V06 第六章）の中。縮んだ朝のあらすじ〔V06 s026.b0003–0016〕を先に、前日〔V06 s026.b0020–0149〕を後に語る。黒丸の区間は、白丸の区間と短く重なる。
+- **Story-time relation and uncertainty:** 前日 → 縮んだ朝 → 三日間のマッチ売り → プリシラの反撃と路地 → 役所 → 別れ。状態：とても高い。訳は、語り手が戻ることを断り、朝に追いつくこと。
+- **Supporting evidence:** 〔V06 s026.b0014–0020〕〔V06 s026.b0149〕〔V06 s028.b0089〕〔V06 s028.b0289〕
+- **Contrary evidence:** あらすじは、終わりに自分で取り消される〔V06 s026.b0010–0013〕。
+- **Feasible alternative orderings:** 順を替える並びは見つけた限りない。
+- **Admitted frontier:** WW-MAIN-V06 の巻末（s042）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+
+### WW-T-1807 — 第二巻第十四章は、第六章より前（旅路の段が同じ時だけ）
+
+- **Events related:** 第二巻第十四章で、語り手が自分の猫の体質を初めて知ることと、第六章で、初めから知っていること。
+- **Order of telling:** WW-U-0615（V02 第十四章）、WW-U-1806（V06 第六章）。
+- **Story-time relation and uncertainty:** 第二巻第十四章 → 第六章。状態：INFERENCE、旅路の段が同じという条件の下で高い。訳は、前者で体質を知らなかったと書き、後者で体質として語ること。条件（WW-X-1815）は未決である。
+- **Supporting evidence:** 〔V02 s033.b0083〕〔V06 s028.b0192〕
+- **Contrary evidence:** 第六章は、いつ知ったかを言わない。
+- **Feasible alternative orderings:** 別の〈私〉がほかの折に体質を知ったなら、前後は言えない。同じ条件に掛かる WW-T-1804 と、互いの裏づけには数えない。
+- **Admitted frontier:** WW-MAIN-V06 の巻末（s042）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+
+### WW-T-1808 — 第七章の章の内の時
+
+- **Events related:** 宿での出会い、街での手本、一週間、夜の街、後日の噂。
+- **Order of telling:** WW-U-1807（V06 第七章）の中。語る順と起きた順は同じである。
+- **Story-time relation and uncertainty:** 出会いと手本 → 一週間ほど → 出国の夜 → いつとも知れない後日の噂。状態：とても高い。訳は、本文の時の語。
+- **Supporting evidence:** 〔V06 s031.b0210–0211〕〔V06 s031.b0261〕
+- **Contrary evidence:** 記されていない。順を乱す語を探して、見つけた限りない。
+- **Feasible alternative orderings:** 噂を聞いた日は、後のどの章とも結べない。
+- **Admitted frontier:** WW-MAIN-V06 の巻末（s042）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+
+### WW-T-1809 — 第八章の日の順
+
+- **Events related:** 一か月前の家出、一日目から七日目まで。
+- **Order of telling:** WW-U-1808（V06 第八章）の中。語る順は、六日目の昼、三日目の昼、一か月前の昼、三日目の夜、四日目の夕方と夜、五日目の夕方と夜、六日目の昼、一日目の昼、六日目の昼、七日目の昼である。
+- **Story-time relation and uncertainty:** 一か月前 → 一日目 → （二日目は書かれない）→ 三日目 → 四日目 → 五日目 → 六日目 → 七日目。状態：とても高い。訳は、日付の見出し。
+- **Supporting evidence:** 〔V06 s034.b0003〕〔V06 s034.b0076〕〔V06 s036.b0186〕〔V06 s036.b0211〕〔V06 s036.b0240〕〔V06 s036.b0290〕〔V06 s036.b0312〕〔V06 s036.b0489〕〔V06 s036.b0511〕〔V06 s036.b0614〕〔V06 s036.b0673〕〔V06 s038.b0002〕
+- **Contrary evidence:** 五日目の夕方に、出会って六日ほどと言う〔V06 s036.b0408〕。見出しで数えれば五日目で、概数と読む。セラの手伝いの始まりは、一か月前と一週間前で食い違う（WW-OE-1838）。
+- **Feasible alternative orderings:** 六日目の昼を、三日目の教室での物思いとする読みは、一日目と七日目の見出しに合わない。
+- **Admitted frontier:** WW-MAIN-V06 の巻末（s042）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+
+### WW-T-1810 — 第六章は、第八章より前（WW-X-1820 が保たれる時だけ）
+
+- **Events related:** 第六章で若返りの薬を渡されることと、第八章でイレイナが若く見せる薬を荷から出すこと。
+- **Order of telling:** WW-U-1806（V06 第六章）、WW-U-1808（V06 第八章）。
+- **Story-time relation and uncertainty:** 第六章 → 第八章。状態：INFERENCE、高い。訳は、荷に入れた物が荷から出ること。WW-X-1820 の強さを上限とする。
+- **Supporting evidence:** 〔V06 s028.b0383〕〔V06 s030.b0009〕〔V06 s036.b0654–0657〕
+- **Contrary evidence:** 第八章は、国も少女も名指さない。前後が言える時も、続きではない。真冬〔V06 s026.b0022〕から夏の終わり〔V06 s034.b0005〕まで、少なくとも半年ほどが間に入る。
+- **Feasible alternative orderings:** 二つの薬が別の品なら、前後は言えない。間にほかの章が入るかも言えない。
+- **Admitted frontier:** WW-MAIN-V06 の巻末（s042）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
 
 ## Recurrence edges (WW-X)
 
@@ -5525,9 +5647,10 @@ Rows WW-X-1201 to WW-X-1226 relate units of WW-MAIN-V04, some to units of V01 an
 - **Relation type:** POSSIBLE_SAME_REFERENT
 - **Evidence of identity or analogy:** WW-SUB-278 と第三巻第九章の語り手のほうき（〈わたくし〉、桃色の髪、持ち主にそっくり）の縁。POSSIBLE_SAME_REFERENT、中（持ち主の旅路の段に依る）。S-RECUR 総合の訂正に拠る。第三巻の行は E 節で開き直して確かめた。追記：第十章でも WW-SUB-278 を使う（語り手が〈私と同じ旅路を辿ってきた私のほうき〉と呼ぶ〔V04 s030.b0101〕）。 〔V04 s025.b0262–0265〕〔V03 s021.b0038〕〔V03 s021.b0047〕
   - 追記 — 査読の後：査読の処置：第 18 行 KEEP_POSSIBLE（中）
-- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
-- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
-- **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
+  - 追記 — WW-TX-0006（2026-12-23）：第六巻第四章に、人の姿のほうきが三たび出る〔V06 s020.b0030〕〔V06 s020.b0040〕。呼び方の表記は第四巻と同じで、病む持ち主を見守る。目覚めた語り手は、どうしようもなくなった時にはいつも助けを求めてしまうと言う〔V06 s022.b0203〕。前にも呼んだことを含む言い方だが、いつかは言わない。縁は WW-X-1811（中）である。WW-X-1221 の強さは動かない。
+- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。 追記 — WW-TX-0006（2026-12-23。欄を立てていないという部分に代わる）：呼び方の表記が違う。第三巻は〈イレイナさま〉〔V03 s021.b0047〕、第四巻は〈イレイナ様〉〔V04 s025.b0255〕である。第三巻のほうきは、持ち主を助け出すために一夜だけ人の姿になり、持ち主を騙す。第四巻のほうきは、持ち主の連れを守り、第十章では元の姿のまま話す。
+- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。 追記 — WW-TX-0006（2026-12-23。欄を立てていないという部分に代わる）：同じ持ち主の同じ魔法なら、別の機会や別のほうきでも、似た姿と話し方になりうる。第四巻の本文は、前に人の姿になったことに触れない。ただし、こんな時にしか呼び出されないと言い、前にも呼ばれたことは含ませる〔V04 s030.b0095〕。
+- **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。 追記 — WW-TX-0006（2026-12-23。欄を立てていないという部分に代わる）：旅路の違う別の〈私〉の、別のほうきである〔V03 s032.b0518–0519〕。
 - **Confidence:** 中（第 18 行、KEEP_POSSIBLE）。
 - **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1209。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1210。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
@@ -5672,8 +5795,33 @@ Rows WW-X-1201 to WW-X-1226 relate units of WW-MAIN-V04, some to units of V01 an
 | WW-X-9002 | WW-U-1501、WW-U-1508、WW-U-0914 | 第五巻第一章と第八章の語り手と、第三巻第十四章の主人公 | POSSIBLE_SAME_REFERENT（旅路の段） |
 | WW-X-9003 | WW-U-1207、WW-U-0914 | 第四巻の日記の題と、第三巻の本の題 | LEXICAL_SIMILARITY |
 | WW-X-9004 | WW-U-0310、WW-U-1509 | 第一巻第十章のミナと、第五巻のミナ | DISTINCT_REFERENT |
+| WW-X-1801 | WW-U-1801 | 第一章の語り手（WW-SUB-340）と WW-SUB-001、名の段 | POSSIBLE_SAME_REFERENT |
+| WW-X-1802 | WW-U-1801 | 第一章の語り手（WW-SUB-340）と既刊の語り手、旅路の段 | UNRESOLVED |
+| WW-X-1803 | WW-U-1801、WW-U-0309 | 〈昔の私の境遇〉と、第一巻第九章の十四歳の頃 | POSSIBLE_SAME_REFERENT |
+| WW-X-1804 | WW-U-1801、WW-U-1804 | 第一章のほうき（WW-SUB-346）と、第四章のほうき（WW-SUB-360） | POSSIBLE_SAME_REFERENT |
+| WW-X-1805 | WW-U-1802 | 第二章の語り手（WW-SUB-349）と WW-SUB-001、名の段 | POSSIBLE_SAME_REFERENT |
+| WW-X-1806 | WW-U-1802 | 第二章の語り手（WW-SUB-349）と既刊の語り手、旅路の段 | UNRESOLVED |
+| WW-X-1807 | WW-U-1803 | 第三章の語り手（WW-SUB-352）と WW-SUB-001、名の段 | SAME_REFERENT_CONFIRMED |
+| WW-X-1808 | WW-U-1803 | 第三章の語り手（WW-SUB-352）と既刊の語り手、旅路の段 | UNRESOLVED |
+| WW-X-1809 | WW-U-1804 | 第四章の語り手（WW-SUB-359）と WW-SUB-001、名の段 | SAME_REFERENT_CONFIRMED |
+| WW-X-1810 | WW-U-1804 | 第四章の語り手（WW-SUB-359）と既刊の語り手、旅路の段 | UNRESOLVED |
+| WW-X-1811 | WW-U-1804、WW-U-0909、WW-U-1209、WW-U-1210 | 第四章のほうき（WW-SUB-360）と、既刊の人の姿のほうき（WW-SUB-188、WW-SUB-278） | POSSIBLE_SAME_REFERENT |
+| WW-X-1812 | WW-U-1805 | 第五章の語り手（WW-SUB-367）と WW-SUB-001、名の段 | POSSIBLE_SAME_REFERENT |
+| WW-X-1813 | WW-U-1805 | 第五章の語り手（WW-SUB-367）と既刊の語り手、旅路の段 | UNRESOLVED |
+| WW-X-1814 | WW-U-1806 | 第六章の語り手（WW-SUB-373）と WW-SUB-001、名の段 | SAME_REFERENT_CONFIRMED |
+| WW-X-1815 | WW-U-1806 | 第六章の語り手（WW-SUB-373）と既刊の語り手、旅路の段 | UNRESOLVED |
+| WW-X-1816 | WW-U-1807 | 第七章の語り手（WW-SUB-379）と WW-SUB-001、名の段 | POSSIBLE_SAME_REFERENT |
+| WW-X-1817 | WW-U-1807 | 第七章の語り手（WW-SUB-379）と既刊の語り手、旅路の段 | UNRESOLVED |
+| WW-X-1818 | WW-U-1808 | 第八章の語り手（WW-SUB-384）と WW-SUB-001、名の段 | POSSIBLE_SAME_REFERENT |
+| WW-X-1819 | WW-U-1808 | 第八章の語り手（WW-SUB-384）と既刊の語り手、旅路の段 | UNRESOLVED |
+| WW-X-1820 | WW-U-1806、WW-U-1808 | 第六章の薬瓶（WW-SUB-378）と、第八章の薬瓶（WW-SUB-390） | POSSIBLE_SAME_REFERENT |
+| WW-X-1821 | WW-U-1806、WW-U-1808 | 第六章の語り手（WW-SUB-373）と第八章の語り手（WW-SUB-384）、旅路の段 | POSSIBLE_SAME_REFERENT |
+| WW-X-1822 | WW-U-1805、WW-U-1808 | 第五章の母（WW-SUB-370）と第八章の母（WW-SUB-385）：娘のもとへ行く母 | SITUATION_VARIATION |
+| WW-X-1823 | WW-U-1803、WW-U-1804 | 第三章のネックレスと、第四章のネックレス | UNRESOLVED |
 
 WW-X-9001 to WW-X-9004 were added at the checkpoint WW-CP-01 (2026-12-23). `DISTINCT_REFERENT` is the relation type that WW-GR-0005 (4) adds to the closed list above.
+
+WW-X-1801 to WW-X-1823 were added at the closeout of WW-TX-0006 (2026-12-23); they stand after the checkpoint rows because rows are appended in the order of writing.
 
 ## Local rule index (WW-LW)
 
@@ -5858,6 +6006,32 @@ Every rule below is `LOCAL_ONLY` unless its annex record says otherwise. The lab
 | WW-LW-1528 | WW-U-1509 | 島国の物の保管の決まりと、協会の直ちの送付、謝礼の要求と、次回からは壊せという返信 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
 | WW-LW-1529 | WW-U-1509 | クノーツの反魔法の掲示と住民の視線 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
 | WW-LW-1530 | WW-U-1509 | 協会の職務の割り振り（運搬、潜入捜査） | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1801 | WW-U-1801 | 綱に触れれば退場、攻撃の魔法は禁止 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1802 | WW-U-1801 | 五十周年の回は二人一組 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1803 | WW-U-1801 | 競技のほうきは会場に預ける | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1804 | WW-U-1801 | 亀裂のあるほうきは思うように飛ばない | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1805 | WW-U-1801 | 選手は賭けに加われず、払い戻しもない | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1806 | WW-U-1802 | たいていの賊はブローチで引く（語り手の経験則） | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1807 | WW-U-1803 | この国に魔法使いは一人もいない | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1808 | WW-U-1803 | 名を売る理屈（ローリーの言） | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1809 | WW-U-1804 | どんな病も治せる魔女は知られない（語り手の知る範囲） | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1810 | WW-U-1804 | 人の姿のほうきの魔法。時の限りがあり、物の声を聞く | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1811 | WW-U-1804 | 特効薬は一人の薬剤師に頼る（老婆の言） | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1812 | WW-U-1805 | 迷いの森には、よほどの事情がなければ入らない | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1813 | WW-U-1805 | 呪いは、掛けた者が解くか死ぬまで消えない | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1814 | WW-U-1805 | 体液に毒を含ませる呪い。触れるだけなら害はない | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1815 | WW-U-1805 | 奴隷の売り買いと、店への戻し | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1816 | WW-U-1806 | 協会は、所属しない魔女にも急ぐ時は頼む | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1817 | WW-U-1806 | 初めの薬。一週間ほどで切れ、解除薬で戻る。記憶は残り、魔力は下がる | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1818 | WW-U-1806 | 作り直した薬は一口で一歳（作り手の言、この章では試されない） | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1819 | WW-U-1806 | 好きな妄想を見せるマッチ。操られた人とネコにも効く | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1820 | WW-U-1807 | 淫魔の生き方と、この国の店 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1821 | WW-U-1807 | 男性の淫魔は警戒され、客が取れない | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1822 | WW-U-1808 | 学園の作り：半々、マント、自分で決める時間割 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1823 | WW-U-1808 | 魔法を使えない生徒の不利：授業と就職 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1824 | WW-U-1808 | 教師の採用：受付の後の試験、席は二つ | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1825 | WW-U-1808 | ヴィヴィアンの薬。未完成、毒になる材料 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-1826 | WW-U-1808 | 若く見せる薬。七日目の昼には切れている | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
 
 ## Open endpoint index (WW-OE)
 
@@ -6154,7 +6328,7 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-0693 | WW-U-0615 | 黒い子猫は生まれ変わりか | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
 | WW-OE-0694 | WW-U-0615 | 別れた猫のその後と〈最期〉 | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
 | WW-OE-0695 | WW-U-0615 | 〈戻るという約束〉の国はどこか | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
-| WW-OE-0696 | WW-U-0615 | 猫を拒む体質と、猫を避けるという予定は後に言われるか | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
+| WW-OE-0696 | WW-U-0615 | 猫を拒む体質と、猫を避けるという予定は後に言われるか | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E 追記 — WW-TX-0006（2026-12-23）：第六巻第六章で、語り手は「私はネコがだめな体質」〔V06 s028.b0192〕と言い、猫のそばでくしゃみをする〔V06 s028.b0177–0178〕。問いの前の半分（体質が後に言われるか）には、名の段で同じ名の語り手について、答えの候補が出る（WW-X-1814）。後の半分（猫を避けるという予定）には、触れる文がない。第三巻で出された答えの案は、同じ一回の出来事かが決まらないので取り下げられた。ここでは、出来事の同一を使わず、体質が言われることだけを使う。OPEN のまま。 |
 | WW-OE-0697 | WW-U-0615 | 人々は猫が喋ることを知っていたか | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
 | WW-OE-0698 | WW-U-0615 | 〈一番の理由〉のほかの理由 | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
 | WW-OE-0704 | WW-U-0615 | 入国の門の兵士と、脱出の時の門番は同じ人か | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
@@ -6223,10 +6397,10 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-0961 | WW-U-0909 | 本が倒れたイレイナに何をしたか | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
 | WW-OE-0962 | WW-U-0909 | 〈数日の間お休みしていた旅人稼業〉と〈数週間〉の関係 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
 | WW-OE-0963 | WW-U-0909 | 〈その魔法を自分の所有物に使うことはありませんでした〉の範囲と、第七章の杖 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
-| WW-OE-0964 | WW-U-0909 | 〈声は届かないものです〉という理由づけ | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
-| WW-OE-0965 | WW-U-0909 | ほうきが再び人の姿で話すか、〈相棒〉と呼ばれるか | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E 2026-12-23、WW-CP-01：WW-X-1221（中）が立つ場合の候補は、人の姿で話すほうき〔V04 s025.b0262〕（WW-R-9072）。OPEN のまま |
+| WW-OE-0964 | WW-U-0909 | 〈声は届かないものです〉という理由づけ | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E 追記 — WW-TX-0006（2026-12-23）：第六巻第四章で、人の姿のほうきは、物の声は家主に届かないと書き〔V06 s022.b0064〕、すぐ後で、届いているのかもしれないと言い〔V06 s022.b0066〕、また、届かないと書く〔V06 s022.b0069〕。向きは物から人へである。章の終わりでは、語り手が、元の姿のほうきに声に出して頼む〔V06 s022.b0206〕。返事はない。届くかどうかは決まらない。OPEN のまま。 |
+| WW-OE-0965 | WW-U-0909 | ほうきが再び人の姿で話すか、〈相棒〉と呼ばれるか | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E 2026-12-23、WW-CP-01：WW-X-1221（中）が立つ場合の候補は、人の姿で話すほうき〔V04 s025.b0262〕（WW-R-9072）。OPEN のまま 追記 — WW-TX-0006（2026-12-23）：後の巻の候補：第四巻第九章と第十章（WW-X-1221）に加えて、第六巻第四章〔V06 s020.b0030–0041〕。人の姿で話すという半分は、WW-X-1811 が保たれる時だけ答えられる。〈相棒〉という呼び名は、第六巻でほうきに使われない（語で探した）。OPEN のまま。 |
 | WW-OE-0966 | WW-U-0909 | 物たちが運び出されることを救いと受けとめたか | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
-| WW-OE-0967 | WW-U-0909 | ほうきの話し方は台本に由来するか、イレイナが予想して台本を書いたか | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
+| WW-OE-0967 | WW-U-0909 | ほうきの話し方は台本に由来するか、イレイナが予想して台本を書いたか | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E 追記 — WW-TX-0006（2026-12-23）：第六巻第四章のほうきは、台本のない用事で、同じ自称と文末で話し、日記も同じ調子で書く〔V06 s020.b0029–0030〕〔V06 s022.b0192–0193〕。同じほうきなら（WW-X-1811、中）、話し方は台本だけに由来するのではない。OPEN のまま。 |
 | WW-OE-0968 | WW-U-0909 | 黒丸の規則の言い方 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
 | WW-OE-0969 | WW-U-0910 | 申し出の結果 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
 | WW-OE-0970 | WW-U-0910 | 金貨の数と、語られない取り立て | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
@@ -6250,7 +6424,7 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-0988 | WW-U-0912 | 発案者、師匠、ニケ、イレイナの母の同一性 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
 | WW-OE-0989 | WW-U-0912 | 〈マイラブリーエンジェル〉の照応 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
 | WW-OE-0990 | WW-U-0912 | 瓦礫の〈イレ〉の書き手 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
-| WW-OE-0991 | WW-U-0912 | 〈魔法統括協会〉と〈魔法統括教会〉の表記 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
+| WW-OE-0991 | WW-U-0912 | 〈魔法統括協会〉と〈魔法統括教会〉の表記 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E 追記 — WW-TX-0006（2026-12-23）：第六巻第六章でも、二つの表記が隣り合う。プリシラの台詞は〈魔法統括教会〉〔V06 s028.b0064〕、すぐ後の地の文は〈魔法統括協会〉〔V06 s028.b0065〕と書く。この巻のほかの所は、役人の台詞も地の文も〈協会〉と書く〔V06 s026.b0090〕〔V06 s026.b0092–0093〕〔V06 s028.b0168〕〔V06 s028.b0298〕〔V06 s030.b0019〕。〈教会〉はこの一度だけである。話す人で分けているのか、誤記なのかは、この二行からは決まらない。OPEN のまま。 |
 | WW-OE-0992 | WW-U-0912 | 統合後の国の行方 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
 | WW-OE-0993 | WW-U-0912 | サヤが自分の提案の結果を知るか | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
 | WW-OE-0994 | WW-U-0912 | 撤去の原因 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
@@ -6396,6 +6570,50 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-1556 | WW-U-1509 | 島国の返信の書き手と、毎回の中身 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
 | WW-OE-1557 | WW-U-1509 | シーラは箱の危険を知ってサヤを先に行かせたか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
 | WW-OE-9001 | WW-U-0314、WW-U-0611、WW-U-1504 | フランはいつ、どこの学校の先生になり、書きながらの旅はどこに入るか | OPEN | [V05 境界の全体検査](checkpoints/WW_CP_01_CHECKPOINT.md) の 4 節の項目 1 |
+| WW-OE-1801 | WW-U-1801 | 二人一組の規則の狙い | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1802 | WW-U-1801 | 亀裂がいつ、どのようにできたか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1803 | WW-U-1801 | シェリーへの制裁の中身 | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1804 | WW-U-1801 | 母の治療の結果 | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1805 | WW-U-1801 | 母が顔を曇らせ、目を伏せた訳 | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1806 | WW-U-1801 | ドロシーは細工を知るか、察したか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1807 | WW-U-1801 | イレイナが券を買った時 | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1808 | WW-U-1802 | 耳打ちの中身と、母の本心 | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1809 | WW-U-1802 | 母が新しい仕事について行くか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1810 | WW-U-1802 | 男の新しい職と、前に襲われた人がいたか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1811 | WW-U-1803 | 夫婦の間柄と、涙の演説の本心 | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1812 | WW-U-1803 | ローリーの目的 | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1813 | WW-U-1803 | ネックレスの商いは本当か、撮らせるための芝居か | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1814 | WW-U-1803 | 薬の筋を、だれがいつ打ち合わせたか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1815 | WW-U-1803 | 選挙までの日数 | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1816 | WW-U-1803 | 語り手は、マシューが今も指示を求めていることを知るか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1817 | WW-U-1804 | 誤解が解けた場面 | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1818 | WW-U-1804 | ほかの病人に薬が渡ったか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1819 | WW-U-1804 | 元の姿のほうきが、イレイナの声を聞いたか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1820 | WW-U-1804 | 日記はだれの帳面か | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1821 | WW-U-1805 | 魔女が来た日の会話と意図 | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1822 | WW-U-1805 | 殺し方 | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1823 | WW-U-1805 | ジュリオは、イレイナの否みを信じたか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1824 | WW-U-1805 | イレイナが森に入った訳 | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1825 | WW-U-1805 | イレイナが墓の人に気づいた時 | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1826 | WW-U-1805 | ユースティアの身分 | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1827 | WW-U-1806 | プリシラは、出会いの時に相手が遣わされた魔女だと知っていたか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1828 | WW-U-1806 | 路地の罰の中身 | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1829 | WW-U-1806 | マッチの中毒の人々はどうなったか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1830 | WW-U-1806 | 作り直した薬は、だれがいつ使うか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1831 | WW-U-1806 | 黒丸の三人称の語り手はだれか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1832 | WW-U-1806 | プリシラは薬の金を返したか、説教は効いたか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1833 | WW-U-1807 | 初めの嘆きは、本気か、聞かせるためか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1834 | WW-U-1807 | サキュバスたちは、捜している魔女を見つけるか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1835 | WW-U-1807 | イレイナは、普段からこの手口を使うか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1836 | WW-U-1807 | 男は、自分を何と呼ぶか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1837 | WW-U-1808 | 二日目に何があったか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1838 | WW-U-1808 | セラの手伝いは、一か月前からか、一週間前からか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1839 | WW-U-1808 | 母を喜ばせたいという理由は、母に伝わったか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1840 | WW-U-1808 | ヴィヴィアンの責めと、セラの体はどうなるか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1841 | WW-U-1808 | 学園の差は変わるか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1842 | WW-U-1808 | セラはどの道に進むか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1843 | WW-U-1808 | 数年前に着た制服は、どこのものか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1844 | WW-U-1808 | 若返りの薬は残っているか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
 
 Rows WW-OE-0601 to WW-OE-0704: state at the end of WW-MAIN-V02 (s038), 2026-12-21. These are their first states, so no `WW-R` row stands behind them; all are recorded as `OPEN`. The V01 endpoints above keep their 2026-12-13 states: where a V02 unit bears on one of them (WW-OE-0488, 0489, 0490), the route is the V02 edge or annex row named in the V02 reading, and the state is not changed here.
 
@@ -6404,6 +6622,8 @@ Rows WW-OE-0901 to WW-OE-1012: state at the end of WW-MAIN-V03 (s037), 2026-12-2
 Rows WW-OE-1201 to WW-OE-1266: state at the end of WW-MAIN-V04 (s036), 2026-12-21. These are their first states, so no `WW-R` row stands behind them; all are recorded as `OPEN`. Where a later V04 unit bears on a V04 endpoint, the annex row carries a later addition (追記) and the state is still recorded as `OPEN`. The rows of V01 to V03 above keep their states: where a V04 unit bears on one of them (WW-OE-0988, 1000, 1003), the material is recorded in WW-R-1201, 1203 and 1204 of the [evidence register](EVIDENCE_ARGUMENT_AND_REVISION_REGISTER.md), which change no state.
 
 Rows WW-OE-1501 to WW-OE-1557: state at the end of WW-MAIN-V05 (s034), 2026-12-23. These are their first states. Three are recorded as `PARTLY_ADDRESSED` because a later chapter of the same volume answers one part of the question and the reviewer confirmed the edge that carries the answer: WW-OE-1501 and 1502 (whose house, and who the listener is; WW-R-1514) and WW-OE-1506 (who wrote the second letter; WW-R-1524). The rest of each of the three stays open; all others are `OPEN`. The rows of V01 to V04 above keep their states: where a V05 unit bears on one of them (WW-OE-0306, 0466, 0491, 0988, 1003, 1262), the material is recorded in WW-R-1502 to 1506 of the [evidence register](EVIDENCE_ARGUMENT_AND_REVISION_REGISTER.md), which change no state.
+
+Rows WW-OE-1801 to WW-OE-1844: state at the end of WW-MAIN-V06 (s042), 2026-12-23. These are their first states, so no `WW-R` row stands behind them; all are recorded as `OPEN`. The rows of V01 to V05 above keep their states: where a V06 unit bears on one of them (WW-OE-0696, 0964, 0965, 0967, 0991), a dated addition stands in its Routes cell and closes nothing. The full list of the earlier rows that were looked at is in the [transaction record](transactions/WW-TX-0006/WW_TX_0006_TRANSACTION_RECORD.md).
 
 ## Knowledge and evidence routes
 
@@ -6414,6 +6634,7 @@ Rows WW-OE-1501 to WW-OE-1557: state at the end of WW-MAIN-V05 (s034), 2026-12-2
 | WW-MAIN-V03 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) C（WW-K-0901〜0956） | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) J（WW-E-0901〜1057） |
 | WW-MAIN-V04 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) C（WW-K-1201〜1229） | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) J（WW-E-1201〜1305） |
 | WW-MAIN-V05 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) C（WW-K-1501〜1535） | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) J（WW-E-1501〜1617） |
+| WW-MAIN-V06 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) C（WW-K-1801〜1832） | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) J（WW-E-1801〜1892） |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -6427,3 +6648,4 @@ Rows WW-OE-1501 to WW-OE-1557: state at the end of WW-MAIN-V05 (s034), 2026-12-2
 | WW-AH-008 | 2026-12-23 | Recorded the units, constraints, edges, rules and endpoints of WW-MAIN-V05 (WW-TX-0005) | 9 unit lines; WW-T-1501 to 1516; WW-X-1501 to 1567 (67 edges: 19 SAME_REFERENT_CONFIRMED with reviewer dispositions and WW-R-1507 to 1525, 22 POSSIBLE_SAME_REFERENT, 3 UNRESOLVED as candidates of SAME_EVENT_RETOLD, 10 FORMAL_RHYME, 11 LEXICAL_SIMILARITY, 2 SITUATION_VARIATION); 30 rule lines; 57 endpoint lines (54 OPEN, 3 PARTLY_ADDRESSED); routes to the V05 annex knowledge and evidence tables; a dated state line under the administrative table; register divided under WW-GR-0004 (4): the V05 edges are in part 2 with an index here, earlier edges not moved; earlier rows and text unchanged |
 | WW-AH-009 | 2026-12-23 | Applied the checkpoint WW-CP-01 | WW-X-9001 to 9004 (blocks in [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md)) and WW-OE-9001 added; the tier field added to ten narrator edges of V01 and V02; fields of edges and constraints of V01 to V05 changed as WW-R-9019 to 9036, 9038, 9044, 9051 and 9057 name them, WW-R-9038 covering 65 mechanical repairs; no other row changed |
 | WW-AH-010 | 2026-12-23 | Applied the second correction batch of WW-CP-01, after the character monographs | Fields of edges, constraints, rules and endpoints changed as WW-R-9059 to 9061, 9063, 9065, 9067, 9070, 9072, 9074, 9076, 9078 to 9080, 9082, 9084, 9085, 9087, 9088, 9091, 9093 name them, and in [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md) as WW-R-9063, 9090; WW-X-1517, 1518 and 1560 lowered, and the ceiling note of 1559 changed with its strength kept; WW-OE-1554 closed; no new edge |
+| WW-AH-011 | 2026-12-23 | Recorded the units, constraints, edges, rules and endpoints of WW-MAIN-V06 (WW-TX-0006) | 8 unit lines; WW-T-1801 to 1810; index lines of WW-X-1801 to 1823 (blocks in [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md): 3 SAME_REFERENT_CONFIRMED at the name tier with reviewer dispositions and WW-R-1803 to 1805, 10 POSSIBLE_SAME_REFERENT, 9 UNRESOLVED, 1 SITUATION_VARIATION); 26 rule lines; 44 endpoint lines (all OPEN); routes to the V06 annex knowledge and evidence tables; dated additions to WW-X-1221 (four fields) and to the Routes cells of WW-OE-0696, 0964, 0965, 0967 and 0991; a dated state line under the administrative table; earlier rows and text unchanged |
