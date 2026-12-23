@@ -769,3 +769,21 @@ Added on 2026-12-23, after V13 had been published for review. The sections above
 | Reading, section 12 | "The fear of debt (GC-003): not met, narrowly"; "they were not decided by the same measure" | Read: unresolved. The claim stands and gains nothing, as the reading says. GC-032 alone was decided |
 
 No sentence in the argument of the reading rests on this test, and its section 4 is not touched.
+
+## Addition: the two readers' own entries on AD-S16
+
+Added on 2026-12-23, after a comment on the published record. The architecture asks each participant in a side story for a score sheet of their own, written before anyone compares. The section "Side story AD-S16" gives only the joint result. Both participants had made their entries in their first notes, saved before either opened the other's; they follow word for word.
+
+**Reader and writer:**
+
+- GC-034, GQ-046: no word of a brother or a club; no evidence. That she cannot invent an engagement 〔AD-032-P31〕 concerns this one lie and is no statement about V04.
+- GQ-005, GQ-009, GQ-038: not touched. GQ-048: nothing on a bar.
+
+**Reviewer:**
+
+- **GC-034 and GQ-046** (the brother; the club). GC-034 does not require the main text: it admits a side story taken in after AD-S14. But nobody here mentions brother or sister, a club at school or the friend who married. Neither met nor triggered; it runs on to V18.
+- **GQ-009 and GQ-038** (the park; why she asked in the car): not touched.
+- **GC-002, GC-038, GF-056, GF-057**, which run to V14: the people concerned do not appear. Nothing to score.
+- **Portrait of Shiori:** none of what it lacks is supplied.
+
+**What is missing.** These are entries in running notes and not sheets in the prescribed form: they do not quote the words of each rule, and the reader's leave out the rules on which they are silent. Nothing has been supplied afterward. On GC-034, the one running test that this story can reach, both had the same result: no mention, nothing to score.
