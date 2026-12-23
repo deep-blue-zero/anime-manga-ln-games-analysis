@@ -67,6 +67,21 @@ SHA-256 is of the EPUB file. Titles are shown with digit width and spacing norma
 
 The exact classification of each member is recorded in the transaction that reads it.
 
+## Images after the afterword
+
+Classified on 2026-12-22 by a quarantined reader who opened all 85 of them, takes no part in any literary reading, and passed on no content. In V07, V09 and V15, which have no afterword heading, the images after the last chapter were counted. None is a scene, comic or prose passage of its volume.
+
+| Class | Images | Treatment |
+|---|---:|---|
+| Preview of a later volume of this series | 17 | Stays closed until the volume it previews has been read: V01 p260-261; V02 p262-263; V03 p260 and p261; V04 p263; V05 p293; V06 p295; V07 p295; V08 p294-295; V10 p294-295; V11 p326-327; V12 p288-289; V13 p292-293; V14 p290-291; V16 p294-295; V17 p288-289; V18 p288-289. The last previews nothing in this set |
+| Advertisement for a related product of this series | 17 | Apparatus. V02 p261 and V03 p262-263 are of this class |
+| Advertisement for another series | 10 | Apparatus |
+| Store notice | 18 | Apparatus, the same file in every volume |
+| Full jacket | 18 | The synopsis is apparatus. The author's short comment on each jacket is a creator statement and is read with the creator commentary after V18 |
+| Message from the illustrator or another contributor | 5 | V01 p255 to p259, already read and recorded in the V01 transaction as creator statements |
+
+This completes the classification that the V02 record left open for p261 and p262-263. It also confirms that record's reading of the inline character image at `V02-008-P165`: the image shows 葛. The same character stands at `V01-006-P122`. Inline character images in later volumes are listed for the principal of each volume.
+
 ## Side volume: admission of another days
 
 On 2026-12-22 the owner extended the run to include AD, with its stories admitted at the appropriate points in the chronology where these can be established. Placement was made by one quarantined reader who takes no part in any literary reading. This table deliberately carries no titles, names or events. The full reasoning is held outside Git until every story is admitted, then summarized here.

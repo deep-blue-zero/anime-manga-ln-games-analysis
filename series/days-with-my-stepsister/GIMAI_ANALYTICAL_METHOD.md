@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Analytical Method"
 artifact_id: GIMAI_ANALYTICAL_METHOD
 artifact_type: analytical_method
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -27,6 +27,8 @@ This method governs how each source unit of 義妹生活 is read. It is paired w
 - The digital bonus short story inside a volume's EPUB belongs to that volume's witness. It is read after the main text, under its own heading, with its own chronology question.
 - The semantic boundary of a reading is everything admitted up to and including the current unit. No participant uses later volumes, adaptations, reception or remembered knowledge of the franchise. Each participant states prior exposure before reading, and a compromised judgment loses prospective credit.
 - Side-volume stories (AD) are read only at the admission point recorded in the [source lock](GIMAI_SOURCE_INVENTORY_AND_LOCK.md), after the main volume they follow is frozen.
+
+Writing that appears only inside an illustration, such as a diary page, letter or screen, is evidence of what the volume shows the reader. Test its writer, its time and each detail of its content separately against the prose. A supported element may be used, citing the prose that supports it; it is never dated or attributed beyond that support. An unsupported element, such as a missing date or a struck-out word, is recorded as an observation. It may be named as a rival or an open question, but it decides no claim or forecast. If a later volume supplies the support, the observation is reopened from that volume on; frozen outcomes do not change. A document that the prose itself transcribes is prose.
 
 ## 2. Five separate orders
 
@@ -109,3 +111,8 @@ A reading is an argument supported by evidence, not a chapter recap. It names it
 ## 13. Completion
 
 A unit is complete when every spine member is accounted for, the whole narrative has been read by the principal, independent contributions and review are reconciled, quotations and locators pass the mechanical check, the ledgers named by the architecture are updated, the exit freeze exists, and the transaction record says what remains unresolved. A passing validator is not evidence that a reading is right.
+
+## Revision history
+
+- 1.0, 2026-12-22: initial method.
+- 1.1, 2026-12-22: section 1 gains the rule on writing that appears only inside an illustration. It arose from a page in V03 and was worded after that page had been seen, so it applies from V04.
