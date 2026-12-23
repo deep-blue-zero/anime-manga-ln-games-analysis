@@ -2,16 +2,16 @@
 title: "Days with My Stepsister — Analytical Method"
 artifact_id: GIMAI_ANALYTICAL_METHOD
 artifact_type: analytical_method
-version: "1.0"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GIMAI-INITIAL
 authority_scope: "Rules for reading the admitted Japanese prose; no literary findings"
-source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and commentary excluded"
+source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and external commentary excluded; the author's essays in AD are a separate creator-statement lane, never evidence about a character"
 created: 2026-12-22
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 architecture_lifecycle: INITIAL
 do_not_use_as_literary_evidence: true
 ---
@@ -27,6 +27,8 @@ This method governs how each source unit of 義妹生活 is read. It is paired w
 - The digital bonus short story inside a volume's EPUB belongs to that volume's witness. It is read after the main text, under its own heading, with its own chronology question.
 - The semantic boundary of a reading is everything admitted up to and including the current unit. No participant uses later volumes, adaptations, reception or remembered knowledge of the franchise. Each participant states prior exposure before reading, and a compromised judgment loses prospective credit.
 - Side-volume stories (AD) are read only at the admission point recorded in the [source lock](GIMAI_SOURCE_INVENTORY_AND_LOCK.md), after the main volume they follow is frozen.
+
+Writing that appears only inside an illustration, such as a diary page, letter or screen, is evidence of what the volume shows the reader. Test its writer, its time and each detail of its content separately against the prose. A supported element may be used, citing the prose that supports it; it is never dated or attributed beyond that support. An unsupported element, such as a missing date or a struck-out word, is recorded as an observation. It may be named as a rival or an open question, but it decides no claim or forecast. If a later volume supplies the support, the observation is reopened from that volume on; frozen outcomes do not change. A document that the prose itself transcribes is prose.
 
 ## 2. Five separate orders
 
@@ -88,7 +90,7 @@ Before a volume is opened, the entering state and open questions are already fro
 
 ## 12. Required contents of a volume reading
 
-Analytical prose is written in Japanese, because the wording under study is Japanese and the interpretation should not pass through a translation. Titles, metadata, identifiers and governing documents are in English. Each reading opens with a short English orientation for navigation.
+Readings are written in English. Interpretation works from the Japanese text, and quotations stay in Japanese where the wording carries the point, with a gloss. V01 to V06 were first written and accepted in Japanese; each receives a complete English version, which stands first and is the primary text, with the accepted Japanese below it unchanged. From V07 the reading is written in English only. New ledger entries and transaction records are in English from V07. Registered forecasts and conditions keep the wording in which they were frozen.
 
 1. Receipt: witness, coverage of every spine member, inspection state of illustrations, exposure statement.
 2. Entering state.
@@ -109,3 +111,9 @@ A reading is an argument supported by evidence, not a chapter recap. It names it
 ## 13. Completion
 
 A unit is complete when every spine member is accounted for, the whole narrative has been read by the principal, independent contributions and review are reconciled, quotations and locators pass the mechanical check, the ledgers named by the architecture are updated, the exit freeze exists, and the transaction record says what remains unresolved. A passing validator is not evidence that a reading is right.
+
+## Revision history
+
+- 1.0, 2026-12-22: initial method.
+- 1.1, 2026-12-22: section 1 gains the rule on writing that appears only inside an illustration. It arose from a page in V03 and was worded after that page had been seen, so it applies from V04.
+- 1.2, 2026-12-23: English becomes the primary language of the readings, at the owner's direction (section 12). Version 1.1 had prescribed Japanese prose with a short English orientation.
