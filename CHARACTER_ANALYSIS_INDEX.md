@@ -23,6 +23,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`classroom-of-the-elite`](characters/index/classroom-of-the-elite.md) | 8 |
 | [`cornered-mouse`](characters/index/cornered-mouse.md) | 4 |
 | [`cosmic-princess-kaguya`](characters/index/cosmic-princess-kaguya.md) | 1 |
+| [`days-with-my-stepsister`](characters/index/days-with-my-stepsister.md) | 2 |
 | [`delicious-in-dungeon`](characters/index/delicious-in-dungeon.md) | 4 |
 | [`fx-fighter-kurumi-chan`](characters/index/fx-fighter-kurumi-chan.md) | 8 |
 | [`genocidal-organ`](characters/index/genocidal-organ.md) | 2 |
@@ -132,6 +133,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Aru](characters/index/blue-archive.md#aru) | Blue Archive game | `blue-archive:aru@game` | — |
 | [Arue](characters/index/konosuba.md#arue) | Original light-novel continuity, scoped current monograph | `konosuba:arue@original-light-novel` | あるえ |
 | [Asagumo Chihaya](characters/index/makeine.md#asagumo-chihaya) | Makeine light novel | `makeine:asagumo-chihaya@light-novel` | 朝雲 千早 |
+| [Asamura Yuta](characters/index/days-with-my-stepsister.md#asamura-yuta) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:asamura-yuta@original-light-novels` | 浅村悠太; Asamura Yuta |
 | [Ashigaru](characters/index/tomozaki.md#ashigaru) | Bottom-Tier Character Tomozaki light novel | `tomozaki:ashigaru@light-novel` | 足軽 |
 | [Assassin (Yorimichi 4)](characters/index/konosuba.md#yorimichi04-retired-assassin) | Original light-novel continuity, bounded source-specific study | `konosuba:yorimichi04-retired-assassin@original-light-novel` | — |
 | [Asui Tsuyu](characters/index/my-hero-academia.md#asui-tsuyu) | My Hero Academia manga | `my-hero-academia:asui-tsuyu@manga` | — |
@@ -148,6 +150,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Ayane](characters/index/blue-archive.md#ayane) | Blue Archive game | `blue-archive:ayane@game` | — |
 | [Ayano Mitsuki](characters/index/makeine.md#ayano-mitsuki) | Makeine light novel | `makeine:ayano-mitsuki@light-novel` | 綾野 光希 |
 | [Ayanokōji Kiyotaka](characters/index/classroom-of-the-elite.md#ayanokoji-kiyotaka) | Classroom of the Elite original light novels through Year 2 | `classroom-of-the-elite:ayanokoji-kiyotaka@original-light-novels-through-year-2` | — |
+| [Ayase Saki](characters/index/days-with-my-stepsister.md#ayase-saki) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:ayase-saki@original-light-novels` | 綾瀬沙季; Ayase Saki |
 | [Azu](characters/index/maebashi-witches.md#azu) | Maebashi Witches anime | `maebashi-witches:azu@anime` | 新里アズ; Niisato Azu |
 | [Azusa](characters/index/blue-archive.md#azusa) | Blue Archive game | `blue-archive:azusa@game` | — |
 | [Bagdash](characters/index/legend-of-the-galactic-heroes.md#bagdash) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:bagdash@original-novels` | — |

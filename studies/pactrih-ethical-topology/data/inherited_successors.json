@@ -96,6 +96,22 @@
         "H": 8
       },
       "description": "Sung Jinwoo protects his family and, increasingly, strangers, and releases a soldier he has no right to keep, but he judges and punishes on his own authority, using people as bait, leverage and conscripted dead."
+    },
+    {
+      "baseline_id": "baseline:rin-shima",
+      "predecessor_id": "assessment:yuru-camp:shima-rin@manga~inherited-v12.r1",
+      "assessment_id": "assessment:yuru-camp:shima-rin@manga~inherited-v12.r2",
+      "csv_character": "Rin Shima",
+      "scores": {
+        "P": 8,
+        "A": 8,
+        "C": 7,
+        "T": 2,
+        "R": 6,
+        "I": 1,
+        "H": 1
+      },
+      "description": "Leaves others' choices with them and owns her small faults; a local life of chosen solitude, friendship and travel, with rare covert care"
     }
   ]
 }
