@@ -77,7 +77,7 @@ Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/da
 | V10 | [deep reading](readings/GIMAI_V10_DEEP_READING.md) | [record](transactions/GIMAI_TX_V10.md) |
 | V11 | [deep reading](readings/GIMAI_V11_DEEP_READING.md) | [record](transactions/GIMAI_TX_V11.md) |
 | V12 | [deep reading](readings/GIMAI_V12_DEEP_READING.md) | [record](transactions/GIMAI_TX_V12.md); [checkpoint after V12](transactions/GIMAI_CHECKPOINT_V12.md) |
-| V13 | [deep reading](readings/GIMAI_V13_DEEP_READING.md) | [record](transactions/GIMAI_TX_V13.md) |
+| V13 | [deep reading](readings/GIMAI_V13_DEEP_READING.md); section 12 is corrected on GC-003, whose test ended unresolved | [record](transactions/GIMAI_TX_V13.md); [correction](transactions/GIMAI_TX_V13.md#correction-after-publication-the-test-of-gc-003) |
 | AD-S16 (after V13) | [supplemental reading](readings/GIMAI_AD_S16_SUPPLEMENTAL_READING.md) | [section of the V13 record](transactions/GIMAI_TX_V13.md#side-story-ad-s16) |
 
 Readings are in English. Those of V01 to V06 were accepted in Japanese; a complete English version stands first in each, with the accepted text unchanged below it ([versions and checks](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#english-versions-of-the-accepted-readings)). From V07 they are written in English only. Every reading was made by participants who declared general prior knowledge of the franchise, so forecasts carry little or no prospective credit; each record states the exposure.

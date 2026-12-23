@@ -741,3 +741,31 @@ The reviewer's row in the table of participants and the paragraph in the editori
 One morning, told from one side; two people have read it, and they read the same forty-five paragraphs, so that their agreement on the reversal and on the date is no second line of evidence. The writer did not read the accepted readings of V01 to V12 for this section; statements about those volumes rest on the ledgers, on searches and on the passages cited. The live rows on Shiori and Kudo were read in part.
 
 **Ledger rows entered with this section.** New: GK-204 and the narrating position of AD-032. Replaced: GP-007, GP-027, GR-019 and GR-044, eight cells; the old cells stand in the row history. The introductions of the three ledgers now name AD-S16.
+
+## Correction after publication: the test of GC-003
+
+Added on 2026-12-23, after V13 had been published for review. The sections above and the V13 reading are left as they were accepted; this section corrects them.
+
+**The point.** A comment on [pull request 1063](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1063) observes that the rule counts only help "that by the text costs the giver something", and that this record left out Yuta's lunch because no cost is named but let in Taichi's breakfast although "the text does not say so". The result may then not be called decided. The observation is right, and so is the conclusion.
+
+**What counts as an occasion.** The sentence that the text does not say so was too strong. In the scene itself Yuta says of the housework that the family now shares its 「負担」 ("burden") 〔V13-003-P49〕, after more than half a year of breakfasts 〔V13-003-P13〕. When the rule was tried on earlier volumes before V13 was opened, a supper that Taichi cooked counted as well 〔V11-006-P310–P312〕. The breakfast is therefore an occasion. If cooking as such is enough, Yuta's lunch is the first of the two and the breakfast the second; if the text has to call the work a burden, the breakfast is the first and Akiko's leave the second. Neither the lunch nor the leave shows debt.
+
+**What remains open.** Everything hangs on 「すみません、毎日作ってもらっちゃって」 ("I'm sorry, having you cook for us every day") 〔V13-003-P20〕. Taichi answers that people help each other when they are busy 〔V13-003-P21〕, and a little later calls it gratitude 〔V13-003-P42〕. The rule exempts a plain thank-you and says nothing of an apology. If an apology for a daily burden shows debt, the condition is not met; if one of the four things that the rule names has to be recognizable as such, it is met. Three readers scored the first and one the second. To decide it now would be to complete the rule after the passage is known.
+
+**Result: unresolved.** "Not met, narrowly, and decided" is withdrawn. The four score sheets stay as they are. The claim that Saki's fear of debt goes on has not fallen, and this test gives it no support; its MODERATE rests on passages before V13. No occasion of V14 can be among the first two. Should V14 return to the breakfast, that is reported beside this result and does not change it; this is fixed before V14 is opened.
+
+| Place | Sentence or cell | Now |
+|---|---|---|
+| Score sheet, introduction | "The decided results stand in the sections after the sheet" | Not for GC-003 |
+| "GC-003: the fear of debt", table | Cost of the daily cooking: "None in words" | The housework is called a burden in the same scene; "Yes, narrowly" is the answer of three readers |
+| The same, result | "not met, narrowly, and decided"; "the text does not say so" | Unresolved; see above |
+| The same, result | December 20 and December 31 "would decide, both without debt" | They do not decide, since the breakfast counts. For December 31 "without debt" was too sure: Saki tells Yuta that he can go on studying 〔V13-005-P112〕, which may give his time as the reason for declining |
+| The same, last paragraph | "the test cannot fail any more" | It has ended without a result |
+| "The two disputed results, taken together" | "both results have been decided on the side that keeps a claim of this series"; "Neither result raises a confidence" | Only GC-032 has been decided so. What each measure would have given stays right |
+| "Which claims have a live test after V13" | GC-003 is "decided" | Ended, unresolved |
+| "Disagreements" | GC-003: "Not met, narrowly" | Unresolved |
+| "Limits and open obligations" | GC-003 "not met, narrowly"; "Both were decided"; "Decided but running by their words" | Unresolved; only GC-032 and GC-001 (LOW) are meant |
+| "Independent review", finding 6, and "The live rules" | "the result stays, narrowly"; "both are decided" | Unresolved |
+| Reading, section 12 | "The fear of debt (GC-003): not met, narrowly"; "they were not decided by the same measure" | Read: unresolved. The claim stands and gains nothing, as the reading says. GC-032 alone was decided |
+
+No sentence in the argument of the reading rests on this test, and its section 4 is not touched.
