@@ -3,14 +3,14 @@ title: Generic Character Reconstruction Method
 artifact_id: GENERIC_CHARACTER_RECONSTRUCTION_METHOD
 artifact_type: generic_character_reconstruction_method_reference
 artifact_role: reusable_corpus_level_analytical_reference_method
-version: "1.3"
+version: "1.4"
 status: canonical
 scope: source-bounded, time-indexed character modeling and validation in any medium, and new-project reconstruction bootstrap
 authority_scope: this_reusable_reference_only
 adoption: opt_in
 project_local_authority: false
 created: 2026-10-24
-last_updated: 2026-12-20
+last_updated: 2026-12-22
 maintainer: Claude + user
 source_boundary: "Methodological reference only; no series findings or primary-source evidence"
 do_not_use_as_current_authority: false
@@ -76,6 +76,8 @@ Per subject and state, keep three artifacts separate:
 The monograph is optional for reconstruction: a model may be built for a subject whose evidence does not support a literary portrait, and this method does not require a model to wait on one; the project's dependency graph decides the order. That optionality is not a loophole for the literary corpus. It does not permit accepting as current a new or revised monograph that fails the standard, and an evidence ledger and model do not replace the monograph of a character who qualifies in a project whose purpose includes literary person-level synthesis. A monograph's compact operational profile is a reader-facing summary of tendencies; it is not the Part III model and claims no validation.
 
 Validation records (Part V) attach to the model they test.
+
+This method says what a model contains and how it is reasoned. How a model is written down, addressed, dated, retrieved and versioned is the subject of the [Unified Character Reconstruction Model specification](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md), for models that declare it. Conformance to that specification is not evidence of fidelity, and it changes nothing in this method.
 
 ---
 
@@ -410,6 +412,7 @@ To test reconstruction itself:
 
 - [Character reconstruction capability specification](../../characters/RECONSTRUCTION_CAPABILITY_SPEC.md): dimensions, scenario readiness, known limits, evidence eligibility, and artifact authority.
 - [Character reconstruction maintenance policy](../policies/CHARACTER_RECONSTRUCTION_MAINTENANCE.md): the evaluator's role and process.
+- [Unified Character Reconstruction Model specification](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md): how a model is represented, retrieved and revised.
 - [Character discovery maintenance policy](../policies/CHARACTER_DISCOVERY_MAINTENANCE.md): how artifacts become curated evidence items.
 - [Multi-Agent Character Reconstruction Pass protocol](../source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md): the post-analysis operation that applies this method to deepen a mature project's character evidence and models.
 - [Generic multi-document synthesis architecture template](GENERIC_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_TEMPLATE.md): reconstruction placement, timing, and artifact split in a project's architecture.
@@ -418,6 +421,7 @@ To test reconstruction itself:
 
 # Revision history
 
+- **1.4 — 2026-12-22:** Section 3 and the repository context name the Unified Character Reconstruction Model specification as the owner of model representation. The method itself is unchanged.
 - **1.3 — 2026-12-20** • Sections 11.1 and 16.1 connect cross-domain behavioral inference to existing rules, evidence and tests. The [worked examples](CROSS_DOMAIN_BEHAVIORAL_INFERENCE_EXAMPLES.md) illustrate the method only.
 - **1.2 — 2026-11-24:** Repository context links the Multi-Agent Character Reconstruction Pass protocol, which applies this method in post-analysis passes. The method itself is unchanged.
 - **1.1 — 2026-11-14:** Section 3 distinguishes a monograph's optionality for reconstruction from the literary obligations of the self-contained character monograph standard (initiation Section 5.5.1). The separation of literary interpretation, operational models and independent evaluation is unchanged.

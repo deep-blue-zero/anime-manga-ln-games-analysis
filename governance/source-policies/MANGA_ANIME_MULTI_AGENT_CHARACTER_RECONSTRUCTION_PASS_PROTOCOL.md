@@ -2,11 +2,11 @@
 title: Manga / Anime Multi-Agent Character Reconstruction Pass (MACRP) Protocol
 artifact_id: MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL
 artifact_type: character_reconstruction_pass_protocol
-version: "1.1"
+version: "1.2"
 status: canonical
 scope: corpus-wide, owner-invoked post-analysis operation for deepening the character evidence and reconstruction models of a mature series or study, in any medium
 created: 2026-11-24
-last_updated: 2026-12-20
+last_updated: 2026-12-23
 maintainer: Claude + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -37,6 +37,7 @@ A project needs no amendment to become eligible. It adopts the protocol for a ru
 | Responsibility | Governing document, which remains binding |
 |---|---|
 | Model structure, evidence classes, voice, conditioning, confidence and distance, validation records, failure modes | [Generic character reconstruction method](../analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md), or the project's own adapted reconstruction method |
+| Representation, addressing, dating, retrieval and revision of a model that declares UCRM conformance | [Unified Character Reconstruction Model specification](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md) |
 | Monograph qualification, coverage, self-containment and fidelity acceptance | [Initiation policy Section 5.5.1](MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md#self-contained-character-monograph-standard) |
 | Independent participation in substantive source readings | [Topology policy Section 4.1](MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading) |
 | Run authorization, atomic units, high-water marks, prospective discipline, recovery | [Continuation policy](MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md) |
@@ -358,7 +359,7 @@ A pass prefers mechanisms to descriptive traits. Use the generic method's decisi
 
 Three levels illustrate the preference. *Insufficient*: a pair of trait adjectives. *Better*: a recurring behavior with its typical cost. *Preferred*: the conditions under which the character favors that behavior, the appraisals and competing priorities that select it, the later developmental states that constrain it, and the people toward whom it changes. Do not fabricate conditional precision to fill the preferred form. A mechanism compatible with every behavior predicts nothing.
 
-**Promotion.** A rule reaches `PROMOTED_POLICY` only by surviving a `HELD_OUT` or `PROSPECTIVE` test, or a **rule holdout**: a `MASKED` test, sealed from revisers, on occurrences that were not used to derive or revise that rule. A rule holdout is possible even in a fully read work. It records its outcome class as `MASKED`, never as `HELD_OUT`. A `SOURCE_KNOWN_RETROSPECTIVE` result, the rule's own supporting occurrences and a reviser-exposed probe never promote a rule. The latent-knowledge status is recorded and weighed. A project's established promotion standard governs its own statuses, and the pass records the exposure of whatever test promoted a rule. Rule status is not a tier criterion. A rule left at `CANDIDATE_POLICY` is not a regression; the comparison reports status changes with their reasons. Test results attach to rule IDs. A rule the pass preserves unchanged keeps its earlier results, labeled with the model version tested, and a changed rule does not.
+**Promotion.** A rule reaches `PROMOTED_POLICY` only by surviving a `HELD_OUT` or `PROSPECTIVE` test, or a **rule holdout**: a `MASKED` test, sealed from revisers, on occurrences that were not used to derive or revise that rule. A rule holdout is possible even in a fully read work. It records its outcome class as `MASKED`, never as `HELD_OUT`. A `SOURCE_KNOWN_RETROSPECTIVE` result, the rule's own supporting occurrences and a reviser-exposed probe never promote a rule. The latent-knowledge status is recorded and weighed. A project's established promotion standard governs its own statuses, and the pass records the exposure of whatever test promoted a rule. Rule status is not a tier criterion. A rule left at `CANDIDATE_POLICY` is not a regression; the comparison reports status changes with their reasons. Test results attach to rule IDs. A rule the pass preserves unchanged keeps its earlier results, labeled with the model version tested, and a changed rule does not. In a model that declares native UCRM conformance, a rule is unchanged only if the records it depends on are unchanged too (UCRM Section 20).
 
 **Cognitive-behavioral reconstruction.** Where the evidence permits, reconstruct how attention, interpretation and appraisal, emotional response, motivational activation, deliberation or habit, behavioral selection, communicative expression, external feedback and subsequent revision or resistance connect. This is an analytical model, not a sequence every character consciously runs. Mark each link the evidence does not support as unknown. Preserve whether the character deliberates explicitly, acts by habit or impulse, or acts with incomplete awareness.
 
@@ -421,6 +422,8 @@ Operational models and reconstruction profiles are derived use (generic method S
 A new or generally revised monograph meets the self-contained standard and passes its separate self-containment and fidelity reviews (initiation Section 5.5.1) and the named-subject check (handoff Section 15.6). One subject at one boundary has one current portrait. A revision keeps the earlier-boundary portrait recoverable through the architecture's revision route. A monograph's operational profile does not claim that a separate model exists or has been validated. A pass records changed qualification outcomes in the project's qualification home. It neither discharges nor hides a monograph production obligation outside its scope.
 
 ### 9.5 Model versions
+
+Where a project has no model convention, a run that issues models should consider the [UCRM specification](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md) and record its choice. An established convention stands unless the project decides otherwise, and converting a model is never by itself within a run's scope.
 
 Follow the project's convention for revising models, subject to these limits:
 
@@ -613,6 +616,10 @@ An owner instruction names the mode, the project, and the subjects or a selectio
 When an instruction omits an element its mode requires (Section 3.1), the agent configures the run, records the gap and proposes the missing element, and does not execute beyond what the instruction covers.
 
 ## Changelog
+
+### v1.2 - 2026-12-23 - Model representation
+
+Sections 1.2 and 9.5 refer to the UCRM specification for how a declaring model is represented. Section 7.3 states the stricter condition such a model accepts before a rule keeps earlier results. Eligibility, modes, roles, the test battery and acceptance are unchanged.
 
 ### v1.1 - 2026-12-20 - Cross-domain behavioral inference
 
