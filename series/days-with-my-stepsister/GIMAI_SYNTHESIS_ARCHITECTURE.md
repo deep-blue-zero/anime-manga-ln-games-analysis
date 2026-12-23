@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Synthesis and Corpus Architecture"
 artifact_id: GIMAI_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -94,7 +94,7 @@ Participants receive the current source unit, the governing pair and the accepte
 ## 6. Atomic transaction
 
 1. Recover the high-water mark and entering freeze; admit exactly one volume.
-2. Independent first passes by principal and specialists; source-first selection by the reviewer.
+2. Independent first passes by principal and specialists; source-first selection by the reviewer. From V13 each of the four also writes a score sheet before anyone compares: for every rule that is due, the result, the passage and the words of the rule that decide it, from the live row alone. The four sheets go unchanged into one table of the transaction record. In a side story each participant of its configuration writes one, for the rules that reach that text. Whoever changes a result afterward quotes the words of the rule that require the change.
 3. Integrated reading by the principal, using the specialists' contributions. Before review the principal tests every sentence that says something is first, only or new, and every sentence that states a cause or motive, against the source including admitted earlier units, then keeps, narrows or labels it. Before a new or changed ledger row is frozen, the admitted volumes are searched backward for passages that contradict it, and located sentences of the reading that no ledger row covers are listed and given a home or a reason. A forecast that a subject will merely not be spoken of is not made: it is met whenever the subject does not come up.
 4. Review of the candidate, then a recorded disposition of every finding: adopted, qualified, rejected with reason, or open. Corrected wording is new text: it is checked against its passage and a likely counterexample, and no forecast may be capable of being both met and defeated by the same event. The reviewer then rechecks the corrections and lists any remaining conditions.
 5. Mechanical check of quotations, locators and spine coverage.
@@ -110,7 +110,11 @@ Claims have stable identifiers `GC-nnn`; forecasts `GF-nnn`; chronology entries 
 
 From V03 a ledger row states the current position, with at most three locators in a cell. A cell may hold four or five where each carries something the others do not: a different person, date or half of a claim, an exception, or a passage restored at a review. A cell that would need more is split or folded. A volume adds to an existing row only when its state, its confidence or its strongest rival changes, or when a fact in it does. Wording and evidence that are replaced move unchanged to the dated history of the same file. Ordinary-life and voice rows are kept one to a person and subject, and secondary people receive such rows, and tie rows, whenever a reading develops them. Longer rows from V01 and V02 are folded in this way at V06, V12 and V18 at the latest.
 
-From V07 a registered weakening condition is treated as a test, like a frozen forecast. For every live claim a volume bears on, the result is entered against the wording as registered: met, partly met, not met or not testable. A result that is met bears on the claim's state and confidence. Only then may a better condition be registered, dated and in force from the next unit. A condition is never dropped or reworded because it turned out to be met.
+From V07 a registered weakening condition is treated as a test, like a frozen forecast. For every live claim a volume bears on, the result is entered against the wording as registered: met, partly met, not met or not testable; a rule that counts says "not scored" where its number is not reached. A result that is met bears on the claim's state and confidence. Only then may a better condition be registered, dated and in force from the next unit. A condition is never dropped or reworded because it turned out to be met.
+
+From V13 four further rules hold. (1) Every live condition gets its own result line in the transaction record. For an older condition without an end the line names the nearest passage in the volume, or says "nothing". (2) A rule that counts states the order of looking: what one event decides alone, what two decide, and when it is not scored; it is tried on exactly one event for and one against. A gap found later is closed by a dated sentence after the registered words, in force from a unit that nobody has opened. (3) A result supports a claim only if the test could still have failed when it ran and a passage is named that could have made it fail. When a condition is met, what remains of the claim keeps only the confidence that its own evidence gives it. When a rule is renewed with a longer window, the record says whether that makes the claim easier or harder to keep. (4) `OPEN` means that a claim can be revised, not that a test is running; the register says which claims have a live test, and the list is brought up to date with every volume that closes or registers one.
+
+The governing argument of a volume stays in its reading. It receives a claim row only if it says something that a later volume could contradict and that no live claim says already.
 
 A question the evidence leaves open, and which a later volume could settle, is entered under open questions in the claim register, with where it opened, the evidence so far, what would settle it, and its state.
 
@@ -124,7 +128,7 @@ Relationship studies are written when a tie raises questions no single portrait 
 
 ## 9. Checkpoints
 
-A review follows V02, to test whether the method and ledgers capture what the source offers. Checkpoints follow V06, V12 and V18. Each asks whether evidence is reaching its home, whether claims rest on one viewpoint only, whether secondary people and ordinary life are being lost, and whether a ledger or specialist is needed or unneeded. The outcome is a row in the transaction register. A review can lead to a dated amendment here; it does not stop the run unless it finds a blocker.
+A review follows V02, to test whether the method and ledgers capture what the source offers. Checkpoints follow V06, V12 and V18. Each asks whether evidence is reaching its home, whether claims rest on one viewpoint only, whether secondary people and ordinary life are being lost, and whether a ledger or specialist is needed or unneeded. The outcome is a row in the transaction register and, from the checkpoint after V12, a public record beside the transaction records. A review can lead to a dated amendment here; it does not stop the run unless it finds a blocker.
 
 ## 10. Order of later work and completion gates
 
@@ -151,3 +155,4 @@ A ledger or specialist is added when a dimension recurs, accumulates evidence of
 - 1.1, 2026-12-22: amendments from the review after V02 to sections 5 (targeted searches of admitted units), 6 (tests before review, recheck of corrections, condition for acceptance) and 7 (open questions, new identifiers, length and history of ledger rows). In force from V03. The method is unchanged. Section 6, step 7 now sets out how a side story is closed, and section 2 excludes external commentary only, following a review of the published foundation.
 - 1.2, 2026-12-23: amendments from the checkpoint after V06 to section 7 (results of registered weakening conditions) and section 6, step 3 (search backward before a row is frozen; forecasts that a subject will not come up). In force from V07. The method is unchanged.
 - 1.3, 2026-12-23: section 7 allows four or five locators in a cell under a stated condition. When the rows were folded after V06, 29 cells kept four or five so that no support was lost; the rule had no such exception.
+- 1.4, 2026-12-23: amendments from the [checkpoint after V12](transactions/GIMAI_CHECKPOINT_V12.md) to section 6, step 2 (score sheets written before any comparison), section 7 (a result line for every live condition, order of looking, what a result can support, meaning of `OPEN`, no automatic claim row for the argument of a volume) and section 9 (a public record of the checkpoint). In force from V13. The method is unchanged.

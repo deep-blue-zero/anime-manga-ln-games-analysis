@@ -70,13 +70,13 @@ Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/da
 | V04 | [deep reading](readings/GIMAI_V04_DEEP_READING.md) | [record](transactions/GIMAI_TX_V04.md) |
 | V05 | [deep reading](readings/GIMAI_V05_DEEP_READING.md) | [record](transactions/GIMAI_TX_V05.md) |
 | V06 | [deep reading](readings/GIMAI_V06_DEEP_READING.md) | [record](transactions/GIMAI_TX_V06.md) |
-| V07 | [deep reading](readings/GIMAI_V07_DEEP_READING.md) | [record](transactions/GIMAI_TX_V07.md) |
-| V08 | [deep reading](readings/GIMAI_V08_DEEP_READING.md) | [record](transactions/GIMAI_TX_V08.md) |
+| V07 | [deep reading](readings/GIMAI_V07_DEEP_READING.md) | [record](transactions/GIMAI_TX_V07.md); [erratum](transactions/GIMAI_TX_V08.md#erratum-to-the-v07-record) |
+| V08 | [deep reading](readings/GIMAI_V08_DEEP_READING.md); section 12 is corrected on GF-040, a miss and not a hit | [record](transactions/GIMAI_TX_V08.md); [correction](transactions/GIMAI_TX_V08.md#correction-after-publication) |
 | AD-S14 (after V08) | [supplemental reading](readings/GIMAI_AD_S14_SUPPLEMENTAL_READING.md) | [section of the V08 record](transactions/GIMAI_TX_V08.md#side-story-ad-s14) |
 | V09 | [deep reading](readings/GIMAI_V09_DEEP_READING.md) | [record](transactions/GIMAI_TX_V09.md) |
 | V10 | [deep reading](readings/GIMAI_V10_DEEP_READING.md) | [record](transactions/GIMAI_TX_V10.md) |
 | V11 | [deep reading](readings/GIMAI_V11_DEEP_READING.md) | [record](transactions/GIMAI_TX_V11.md) |
-| V12 | [deep reading](readings/GIMAI_V12_DEEP_READING.md) | [record](transactions/GIMAI_TX_V12.md) |
+| V12 | [deep reading](readings/GIMAI_V12_DEEP_READING.md) | [record](transactions/GIMAI_TX_V12.md); [checkpoint after V12](transactions/GIMAI_CHECKPOINT_V12.md) |
 
 Readings are in English. Those of V01 to V06 were accepted in Japanese; a complete English version stands first in each, with the accepted text unchanged below it ([versions and checks](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#english-versions-of-the-accepted-readings)). From V07 they are written in English only. Every reading was made by participants who declared general prior knowledge of the franchise, so forecasts carry little or no prospective credit; each record states the exposure.
 
