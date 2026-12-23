@@ -1,0 +1,144 @@
+---
+title: "Days with My Stepsister — Synthesis and Corpus Architecture"
+artifact_id: GIMAI_SYNTHESIS_ARCHITECTURE
+artifact_type: synthesis_architecture
+version: "1.0"
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+authority_generation: GIMAI-INITIAL
+authority_scope: "Rules for accumulating, reviewing, revising and synthesizing readings; no literary findings"
+source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and commentary excluded"
+created: 2026-12-22
+last_updated: 2026-12-22
+architecture_lifecycle: INITIAL
+do_not_use_as_literary_evidence: true
+---
+
+
+# Days with My Stepsister: synthesis and corpus architecture
+
+## 1. Purpose and authority
+
+This document says what corpus the readings build and how it is kept honest. It depends on the [analytical method](GIMAI_ANALYTICAL_METHOD.md) and is governed by the [initiation](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), [continuation](../../governance/source-policies/MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md), [topology](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md) and archive policies. No earlier architecture exists. Lock and run state are stated only in the [entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md).
+
+The central design problem is to keep several people's partial accounts of the same shared days separate while still building a cumulative understanding of each person and of what they work out between them.
+
+## 2. Source model
+
+| Lane | Contents | Rule |
+|---|---|---|
+| Main | V01–V18, Japanese EPUB, one volume per atomic transaction, in numeric order | The only lane that advances the high-water mark |
+| Volume bonus | The digital bonus story inside each EPUB | Part of that volume's witness, read last and kept under its own heading |
+| Side volume | AD, *another days*, divided into sixteen neutrally numbered items | The two stories are admitted at the points fixed in the source lock, inside the transaction of the main volume each follows, after that volume's reading is frozen. The author's essays in the same volume are creator commentary and are read together after V18 |
+| Apparatus | Afterwords, previews, notices, colophon, covers | Inventoried; creator statements stay creator statements |
+| Excluded | Anime, manga, web and YouTube material, translations, commentary | Admitted only by an owner-authorized revision of this section and the source lock |
+
+The side volume was issued after most of the main volumes, so its stories may have been written with later knowledge. Story time decides where a story is considered; the latest event or disclosure it presupposes can only move that point later, never earlier. A story whose place cannot be established is read after V18. Evidence from AD is always cited as AD and never backdated into a frozen volume reading. If a story contradicts a main volume, record both and open a `CONTRADICTION` claim.
+
+A later adaptation lane would get its own witness identities, readings and state records. It would be compared with the prose corpus, not merged into one continuity.
+
+## 3. Artifacts
+
+| Artifact | Responsibility | State |
+|---|---|---|
+| [Entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) | Present authority, lock, run, next operation | Mutable |
+| [Source inventory and lock](GIMAI_SOURCE_INVENTORY_AND_LOCK.md) | Witness identity, hashes, coverage classes, AD admission table, locator rules | Mutable; receipts append-only |
+| [Chronology and knowledge ledger](GIMAI_CHRONOLOGY_AND_KNOWLEDGE_LEDGER.md) | Story calendar, narrating positions, overlapping accounts, who knows what and when | Mutable |
+| [Character, relationship and voice ledger](GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md) | People, directed ties, agreements, ordinary life, voice, monograph qualification | Mutable |
+| [Claim, evidence and forecast register](GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md) | Cross-volume claims, revisions, counterevidence, themes, prospective forecasts and outcomes | Mutable; history append-only |
+| [Transaction and readiness register](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md) | Bootstrap record, gate decisions, one row per transaction, checkpoints, open obligations | Append-only rows |
+| `readings/GIMAI_Vnn_DEEP_READING.md` | The integrated volume reading | Frozen at acceptance |
+| `readings/GIMAI_AD_Snn_SUPPLEMENTAL_READING.md` | The reading of one side story, or of adjoining stories sharing an admission point | Frozen at acceptance |
+| `readings/GIMAI_AD_CREATOR_COMMENTARY.md` | Analysis of the author's essays after V18, compared with the readings | Frozen at acceptance |
+| `transactions/GIMAI_TX_Vnn.md` | Participants, exposure, independent findings, review, reconciliation, limits | Frozen at acceptance |
+
+The last four classes come into being only with real content. Volume readings use `artifact_type: deep_reading`; side-story readings and the creator commentary use `canonical_chronological_supplemental_reading`.
+
+## 4. Responsibility matrix
+
+| Dimension | Captured in each reading | Cumulative home | Final destination | State |
+|---|---|---|---|---|
+| Focalization, overlapping accounts | Yes | Chronology and knowledge ledger | Narration specialist | Initialized |
+| Story calendar and disclosure order | Yes | Chronology and knowledge ledger | Full synthesis | Initialized |
+| Character state and development | Yes | Character ledger | Monographs | Initialized |
+| Directed relationships and agreements | Yes | Character ledger | Relationship specialist, monographs | Initialized |
+| Ordinary life and preferences | Yes, always | Character ledger | Monographs, ordinary-life specialist | Initialized |
+| Japanese voice | Yes | Character ledger | Voice specialist, monographs | Initialized |
+| Family, school, work and money as settings | When present | Character ledger; claims if cross-volume | Social-setting section of synthesis | Initialized |
+| Themes | Yes | Claim register | Full synthesis | Initialized |
+| Claims, revisions, counterevidence | Yes | Claim register | All later work | Initialized |
+| Forecasts and outcomes | Yes | Claim register | Method review | Initialized |
+| Illustrations | When inspected | Reading only, unless a claim needs them | Local evidence | Local |
+| Coverage and reconstruction readiness | Yes | Transaction register; character ledger | Readiness audits | Initialized |
+
+Story-time state and disclosure-time knowledge are separate columns in the ledgers. A fact revealed in V06 about an event in V02 is entered with both positions.
+
+## 5. Multi-agent reading configuration
+
+This is the standing configuration required by topology section 4.1. Roles are not tied to a provider. Every participant works in a separately initialized context with its own access to the source.
+
+| Role | Work in each volume |
+|---|---|
+| Principal and integrator | Reads the entire admitted volume and opens its illustrations; writes first-pass notes before seeing other contributions; writes the integrated reading; reconciles every contribution and review finding; is the only analyst who writes shared ledgers |
+| Character and relationship specialist | Characterization, cognition, action, directed relationships, negotiations, ordinary conduct, secondary characters, counterexamples |
+| Narration, chronology and Japanese specialist | Focalization, differing accounts, knowledge boundaries, dates and elapsed time, form, original wording |
+| Independent critical reviewer | Chooses and records diagnostic passages from the source before seeing the draft; then tests material claims, locators, attribution, chronology, coverage, missing ordinary-life evidence and unresolved ambiguity |
+| Coordinator | Admission, assignments, mechanical checks of quotations and locators, repository validation, commits and the entrypoint. Contributes no interpretation |
+
+Side stories: an AD story of about ten thousand characters or fewer is a bounded unit eligible for the reduced configuration, a principal plus one independent participant who contributes and reviews. Longer side stories, and the creator commentary taken as a whole, use the full configuration. Main volumes never use the reduced one.
+
+Participants receive the current source unit, the governing pair and the accepted ledgers up to the previous unit. They are not given later units, and the coordinator does not describe them.
+
+## 6. Atomic transaction
+
+1. Recover the high-water mark and entering freeze; admit exactly one volume.
+2. Independent first passes by principal and specialists; source-first selection by the reviewer.
+3. Integrated reading by the principal, using the specialists' contributions.
+4. Review of the candidate, then a recorded disposition of every finding: adopted, qualified, rejected with reason, or open.
+5. Mechanical check of quotations, locators and spine coverage.
+6. Name-and-reference check, ledger updates, exit freeze.
+7. Admit and read any side stories assigned to this point.
+8. Preflight, one commit for the whole transaction, and advance of the high-water mark and both next-operation fields.
+
+A transaction that fails step 4 or 5 does not advance. A disagreement that the evidence does not settle is recorded as open, not averaged.
+
+## 7. Claims, corrections and conflicting sources
+
+Claims have stable identifiers `GC-nnn`; forecasts `GF-nnn`; chronology entries `GK-nnn`; people `GP-nnn`; directed ties `GR-nnn`; agreements `GA-nnn`. Identifiers are never reused. A frozen reading is corrected by a dated entry in the claim register, or by an attributable erratum, never by editing it. Current interpretation is the latest state in the register, with the earlier wording kept.
+
+Contradictions are classified before they are resolved: difference of viewpoint, ignorance, concealment, error of memory, later textual change, side-story retrospection, or genuine inconsistency.
+
+## 8. People, monographs and reconstruction
+
+Person-level synthesis is within scope. The [self-contained monograph standard](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md#self-contained-character-monograph-standard) applies. Qualification decisions are recorded in the character ledger with the standard outcome vocabulary, at checkpoints and no later than specialist readiness. Any person with differentiated evidence is assessed, including parents, friends, colleagues and teachers. Monographs will live at `monographs/GIMAI_<PERSON>_CHARACTER_MONOGRAPH.md`. They draw on the ledgers and must return to the source for load-bearing claims.
+
+Relationship studies are written when a tie raises questions no single portrait answers. Machine-facing reconstruction material comes after the monographs, is time-indexed, states what is unknown, and claims no capability grade. Neither kind is produced during sequential admission.
+
+## 9. Checkpoints
+
+A review follows V02, to test whether the method and ledgers capture what the source offers. Checkpoints follow V06, V12 and V18. Each asks whether evidence is reaching its home, whether claims rest on one viewpoint only, whether secondary people and ordinary life are being lost, and whether a ledger or specialist is needed or unneeded. The outcome is a row in the transaction register. A review can lead to a dated amendment here; it does not stop the run unless it finds a blocker.
+
+## 10. Order of later work and completion gates
+
+1. **Sequential completion:** V18, both side stories and the creator commentary closed.
+2. **Ledger reconciliation:** claims, chronology and open obligations audited.
+3. **Specialist readiness:** qualification recorded for every person with differentiated evidence, and role gaps named.
+4. **Specialists and monographs:** anticipated topics are narration and differing accounts; negotiation, family and care; Japanese voice; ordinary life. Each may be confirmed, merged or dropped on the evidence.
+5. **Full synthesis readiness:** specialists reconciled, no qualified person without a monograph unless listed as outstanding.
+6. **Validation and release:** self-containment and fidelity reviews, then any freeze.
+
+Reaching V18 authorizes none of the later stages by itself. A frozen evidence snapshot is handed to a fresh synthesis session under the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md).
+
+## 11. Reasoning classes and ownership
+
+Volume and side-story readings and their review: `SUBSTANTIVE_ANALYSIS`. Checkpoints, monographs and specialists: `DEEP_SYNTHESIS`. Full synthesis and architecture review: `PREMIUM_QUALITY_FIRST`. Hashing, extraction and checks: `ROUTINE_FAST`. Sequential work runs locally beside the sources; retrospective synthesis may move to a fresh session anywhere the evidence can be read.
+
+## 12. Amendment
+
+A ledger or specialist is added when a dimension recurs, accumulates evidence of its own and has no adequate home. The change is dated here and noted in the transaction register. Earlier volumes are re-read only when a material gap cannot be repaired from the readings and targeted source checks.
+
+## Revision history
+
+- 1.0, 2026-12-22: initial architecture.
