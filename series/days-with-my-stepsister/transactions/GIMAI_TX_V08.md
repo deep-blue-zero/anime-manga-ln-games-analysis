@@ -8,8 +8,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GIMAI-INITIAL
-authority_scope: "Receipt, contributions, dispositions and open obligations for V08"
-source_boundary: "Japanese EPUB witness V08; nothing later admitted"
+authority_scope: "Receipt, contributions, dispositions and open obligations for V08, and separately for the side story AD-S14 admitted after the V08 reading was frozen"
+source_boundary: "Japanese EPUB witness V08, nothing later admitted; for the section on AD-S14 alone, also that one story of the side volume"
 created: 2026-12-23
 last_updated: 2026-12-23
 ---
@@ -773,3 +773,42 @@ There were four required conditions, A to D, with seven replacements, and four o
 - Rows entered on 2026-12-23, after the review: GC-034, GQ-046, GK-185 to GK-187, the narrating position of AD-029, GP-027, GR-044, GL-070. Live rows made stale and replaced: GP-007, GR-008, GR-012, GR-019, GV-009, and the theme row on people sized up by their looks; the old cells stand in the row histories. Consistent and unchanged: GP-001, GP-010, GP-011. In the monograph table the gap "family and private life" for Shiori and the gap on Yuta as seen by others are partly filled; both are left to the review at V12.
 
 **Located sentences of parts 5, 6 and 8 of the reading that no row covers.** The lecture as a lesson in being heard 〔AD-029-P199–P204〕, the false reason given for the course 〔AD-029-P149〕, the novel's plot 〔AD-029-P675–P698〕, the breaking off of the sentence about his face 〔AD-029-P1282〕, the young man's list of novelists 〔AD-029-P1024–P1028〕, the washroom speech 〔AD-029-P981–P991〕, make-up 〔AD-029-P70–P72〕, Sakamoto's answer to Kudo 〔AD-029-P277–P282〕, the mother's gossip 〔AD-029-P1215–P1226〕, the manager's praise of seriousness 〔AD-029-P564〕. They serve the reading of this story, and no later volume needs them to be understood.
+
+## Correction after publication
+
+Added on 2026-12-23, after V08 and the side story had been published for review. The sections above and the V08 reading are left as they were accepted; only the scope and source boundary in the front matter now name AD-S14. This section corrects them.
+
+### Why a second review was made
+
+A comment on the published version made two points. It doubted that GF-040 meets its own rule. And it held that the first reviewer's judgments could not be called independent as long as they were only searched for traces of the opened jacket. Both points are accepted.
+
+A second reviewer, who had opened no full jacket, no preview and nothing after V08, then worked in two stages. In the first, V08 was read completely and in order, and the four forecasts and every registered condition were scored from a sheet that held only the wording frozen before V08. In the second, the results were compared with the reading and this record. The assignment had told the second reviewer that the score of GF-040 was doubted, though not what the score was; for this forecast the second scoring is therefore not blind. The second reviewer declared general prior knowledge of the franchise. After the first stage was saved, two searches in the register also showed entries on AD-S14; they were not used.
+
+| Judged again | Result |
+|---|---|
+| GF-039, GF-041, GF-042 | The same as in this record |
+| GF-040 | Missed, narrowly; this record had "met, narrowly" |
+| Every registered condition | The same result |
+| Findings 1 to 10 of the first review, one serious and nine medium | Each stands by the source alone |
+| Findings 11 to 24, all minor | Not opened one by one |
+| Thesis | Stands as INFERENCE, MODERATE; its strongest rival, tiredness, is treated fairly |
+
+For the judgments in this table the confidence rests on the second review. For findings 11 to 24 it rests on the first reviewer, whose exposure is stated above, and on the principal's own test at the source.
+
+### GF-040 is a miss
+
+The forecast asks that Taichi or Akiko say aloud that the two have become closer, or that something between them has changed. By its rule, getting along well, with no word of change, does not count. The only candidate is Akiko's remark on June 7: 「ふたりとも去年より雰囲気がやわらかくなったわね。仲良くやれていそうでよかった」 〔V08-013-P20〕 ("You've both grown softer than last year, haven't you. I'm glad you seem to be getting along"). Its first sentence states a change, in the air of each of them. Its second speaks of how they get along, and states no change. In V03 she had said the thing itself outright: 「すっかり仲良くなったわね」 〔V03-004-P75〕 ("you've become such good friends"). Since a parent is present with both, the forecast is missed and not unscored.
+
+The strongest objection is kept. Spoken as one remark, just after the two have used their new names 〔V08-013-P15–P20〕, her words can imply that they have grown closer, and Yuta thinks of the distance between them 〔V08-013-P23〕. But he draws on what the parents, by the same paragraph, do not know. The second reviewer put the confidence in the miss at about 65 per cent.
+
+The scoring table above also says that Saki takes the remark as one about the two together. This is shown of Yuta only. Saki's answer, that a year has passed 〔V08-013-P21〕, leaves it open.
+
+**What is to be read differently.** The result for V08 is two met, one missed and one not scored, and there is no credit for foresight for GF-040. In section 12 of the reading, "Three are met" is to be read as "Two are met, one is missed", and "None of the three hits" as "Neither of the two hits". The text of the forecast is unchanged. No claim rests on this result.
+
+### Limits of the thesis named by the second reviewer
+
+None of these overturns the thesis or calls for a change of its wording, but later volumes should be read with them in mind.
+
+- "Lose" and "returns" suggest that the two used to ask the second question. Whether they did was not searched in V01 to V07.
+- Saki's question about his mother 〔V08-012-P515〕 may itself be borrowed: just before it, Kudo had spoken to her of people unlucky in their parents 〔V08-012-P394〕.
+- On June 1 the first move is his telling 〔V08-011-P165–P168〕, and the question comes after it.
