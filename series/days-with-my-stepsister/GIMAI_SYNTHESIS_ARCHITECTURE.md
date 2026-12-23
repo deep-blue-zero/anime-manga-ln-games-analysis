@@ -2,14 +2,14 @@
 title: "Days with My Stepsister — Synthesis and Corpus Architecture"
 artifact_id: GIMAI_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GIMAI-INITIAL
 authority_scope: "Rules for accumulating, reviewing, revising and synthesizing readings; no literary findings"
-source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and commentary excluded"
+source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and external commentary excluded; the author's essays in AD are a separate creator-statement lane, never evidence about a character"
 created: 2026-12-22
 last_updated: 2026-12-22
 architecture_lifecycle: INITIAL
@@ -33,7 +33,7 @@ The central design problem is to keep several people's partial accounts of the s
 | Volume bonus | The digital bonus story inside each EPUB | Part of that volume's witness, read last and kept under its own heading |
 | Side volume | AD, *another days*, divided into sixteen neutrally numbered items | The two stories are admitted at the points fixed in the source lock, inside the transaction of the main volume each follows, after that volume's reading is frozen. The author's essays in the same volume are creator commentary and are read together after V18 |
 | Apparatus | Afterwords, previews, notices, colophon, covers | Inventoried; creator statements stay creator statements |
-| Excluded | Anime, manga, web and YouTube material, translations, commentary | Admitted only by an owner-authorized revision of this section and the source lock |
+| Excluded | Anime, manga, web and YouTube material, translations, external commentary | Admitted only by an owner-authorized revision of this section and the source lock |
 
 The side volume was issued after most of the main volumes, so its stories may have been written with later knowledge. Story time decides where a story is considered; the latest event or disclosure it presupposes can only move that point later, never earlier. A story whose place cannot be established is read after V18. Evidence from AD is always cited as AD and never backdated into a frozen volume reading. If a story contradicts a main volume, record both and open a `CONTRADICTION` claim.
 
@@ -89,24 +89,28 @@ This is the standing configuration required by topology section 4.1. Roles are n
 
 Side stories: an AD story of about ten thousand characters or fewer is a bounded unit eligible for the reduced configuration, a principal plus one independent participant who contributes and reviews. Longer side stories, and the creator commentary taken as a whole, use the full configuration. Main volumes never use the reduced one.
 
-Participants receive the current source unit, the governing pair and the accepted ledgers up to the previous unit. They are not given later units, and the coordinator does not describe them.
+Participants receive the current source unit, the governing pair and the accepted ledgers up to the previous unit. From V03 they may also make targeted searches in the source of admitted earlier units, to test a comparison, a count or a claim that something is new; what was searched, and why, is stated in the transaction record. They are not given later units, and the coordinator does not describe them.
 
 ## 6. Atomic transaction
 
 1. Recover the high-water mark and entering freeze; admit exactly one volume.
 2. Independent first passes by principal and specialists; source-first selection by the reviewer.
-3. Integrated reading by the principal, using the specialists' contributions.
-4. Review of the candidate, then a recorded disposition of every finding: adopted, qualified, rejected with reason, or open.
+3. Integrated reading by the principal, using the specialists' contributions. Before review the principal tests every sentence that says something is first, only or new, and every sentence that states a cause or motive, against the source including admitted earlier units, then keeps, narrows or labels it.
+4. Review of the candidate, then a recorded disposition of every finding: adopted, qualified, rejected with reason, or open. Corrected wording is new text: it is checked against its passage and a likely counterexample, and no forecast may be capable of being both met and defeated by the same event. The reviewer then rechecks the corrections and lists any remaining conditions.
 5. Mechanical check of quotations, locators and spine coverage.
 6. Name-and-reference check, ledger updates, exit freeze.
-7. Admit and read any side stories assigned to this point.
+7. Side stories assigned to this point are admitted only after step 6, so the main volume's exit freeze stays as it was. Each is its own bounded unit within the transaction: confirmation of the placement as the source lock requires; independent contribution and review in the configuration that applies, with the reason recorded when it is the reduced one; mechanical and name checks; a separate frozen reading; and an explicit outcome in the ledgers and forecasts, marked with the item's own identifier. The next main volume opens from the ledgers as they stand after the story.
 8. Preflight, one commit for the whole transaction, and advance of the high-water mark and both next-operation fields.
 
-A transaction that fails step 4 or 5 does not advance. A disagreement that the evidence does not settle is recorded as open, not averaged.
+A unit is marked accepted only when the conditions of the recheck are closed. A transaction that fails step 4 or 5 does not advance. A disagreement that the evidence does not settle is recorded as open, not averaged.
 
 ## 7. Claims, corrections and conflicting sources
 
-Claims have stable identifiers `GC-nnn`; forecasts `GF-nnn`; chronology entries `GK-nnn`; people `GP-nnn`; directed ties `GR-nnn`; agreements `GA-nnn`. Identifiers are never reused. A frozen reading is corrected by a dated entry in the claim register, or by an attributable erratum, never by editing it. Current interpretation is the latest state in the register, with the earlier wording kept.
+Claims have stable identifiers `GC-nnn`; forecasts `GF-nnn`; chronology entries `GK-nnn`; people `GP-nnn`; directed ties `GR-nnn`; agreements `GA-nnn`; open questions `GQ-nnn`; ordinary-life rows `GL-nnn`; voice rows `GV-nnn`. Identifiers are never reused. A frozen reading is corrected by a dated entry in the claim register, or by an attributable erratum, never by editing it. Current interpretation is the latest state in the register, with the earlier wording kept.
+
+From V03 a ledger row states the current position, with at most three locators in a cell. A volume adds to an existing row only when its state, its confidence or its strongest rival changes, or when a fact in it does. Wording and evidence that are replaced move unchanged to the dated history of the same file. Ordinary-life and voice rows are kept one to a person and subject, and secondary people receive such rows, and tie rows, whenever a reading develops them. Longer rows from V01 and V02 are folded in this way at V06, V12 and V18 at the latest.
+
+A question the evidence leaves open, and which a later volume could settle, is entered under open questions in the claim register, with where it opened, the evidence so far, what would settle it, and its state.
 
 Contradictions are classified before they are resolved: difference of viewpoint, ignorance, concealment, error of memory, later textual change, side-story retrospection, or genuine inconsistency.
 
@@ -142,3 +146,4 @@ A ledger or specialist is added when a dimension recurs, accumulates evidence of
 ## Revision history
 
 - 1.0, 2026-12-22: initial architecture.
+- 1.1, 2026-12-22: amendments from the review after V02 to sections 5 (targeted searches of admitted units), 6 (tests before review, recheck of corrections, condition for acceptance) and 7 (open questions, new identifiers, length and history of ledger rows). In force from V03. The method is unchanged. Section 6, step 7 now sets out how a side story is closed, and section 2 excludes external commentary only, following a review of the published foundation.
