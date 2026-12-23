@@ -11,9 +11,9 @@ do_not_use_as_current_authority: false
 
 # Atlas real-browser check
 
-**Passed on 23 December 2026** for dataset v28 and Atlas v4. The SHA-256 of [the tested file](../interactive/atlas.html) is `0ee0398616f8e293c1f5e2647d08b4fa6c9ec37cc4275833e2feda9802f5258a`. This build adds three new profiles (Asamura Yuta, Ayase Saki and Aragaki Ayase), the last with the dataset's first published half point (R 6.5), and refits the projection over 136 profiles. A changed atlas needs a new check.
+**Passed on 23 December 2026** for dataset v29 and Atlas v4. The SHA-256 of [the tested file](../interactive/atlas.html) is `45d1fd27a7638a5788fee15a6975a128a543bb4f68649d72390fe3008ebc09b2`. This build adds four new Project SEKAI profiles (Aoyagi Toya, Azusawa Kohane, Tenma Saki and Shinonome Akito) and refits the projection over 140 profiles. A changed atlas needs a new check.
 
-[The browser test](../scripts/check_atlas_browser.js) opened the local file in headless Chrome for Testing 159 (Chrome/159.0.8154.112) on Linux with Node.js 22.24.0, in the scheduled run's cloud environment. It reported no page or console errors and no requests beyond the file itself. The environment's proxy refused one connection from Chromium's own update service during the run; the page made none. After the test, an agent opened the same file in the same browser through Playwright, selected Asamura Yuta, Ayase Saki, Aragaki Ayase and Rin Shima in turn, and read each primary panel and, for the three new profiles, its neighbor list. That pass also saw no page error and no outside request.
+[The browser test](../scripts/check_atlas_browser.js) opened the local file in headless Chrome for Testing 159 (Chrome/159.0.8154.112) on Linux with Node.js 22.24.0, in the scheduled run's cloud environment. It reported no page or console errors and no requests beyond the file itself. The environment's proxy refused one connection from Chromium's own update service during the run; the page made none. After the test, an agent opened the same file in the same browser through Playwright, selected Aoyagi Toya, Azusawa Kohane, Tenma Saki, Shinonome Akito and Rin Shima in turn, and read each primary panel and its neighbor list. That pass also saw no page error and no outside request.
 
 ## Inherited histories
 
@@ -28,29 +28,30 @@ The test checked all six inherited reviews: each panel's review ID, description 
 | Go Gunhee | 8 7 8 9 6 4 4 | 9 9 10 10 9 3 5 | 7.5 / 8.5 | 6, 7, 9 |
 | Sung Jinwoo | 7 4 7 6 5 7 8 | 8 8 8 8 7 4 7 | 5.5 / 6.5 | 4, 4, 5 |
 
-An agent looked at Rin Shima's panel. It shows the current review `assessment:yuru-camp:shima-rin@manga~inherited-v12.r2` (P8 A8 C7 T2 R6 I1 H1, Humane 8.0, Structure 4.5, clusters 7, 8, 4) above the earlier review `…inherited-v12.r1` (P8 A8 C7 T3 R6 I2 H2) and the original v12 scores (P9 A10 C7 T2 R8 I1 H0), each with its own description. Her neighbor list was not re-read in this release. An agent also looked at Sung Jinwoo's history panel in the inherited-history screenshot: current review P7 A4 C7 T6 R5 I7 H8 above the original v12 scores.
+An agent read Rin Shima's panel in this release: current scores P8 A8 C7 T2 R6 I1 H1, with neighbors Kagamihara Nadeshiko (1.41), Tamaki Shintarou (1.73), Hitori Gotoh (2.00), Rupa (2.24) and Yoneme Mei (2.45). In the previous release an agent saw the current review `assessment:yuru-camp:shima-rin@manga~inherited-v12.r2` above the earlier review `…inherited-v12.r1` and the original v12 scores; the history panel was not reopened by hand this time, though the test rechecked it. An agent also looked at Sung Jinwoo's history panel in the inherited-history screenshot: current review P7 A4 C7 T6 R5 I7 H8 above the original v12 scores.
 
 ## New profiles
 
-The release appended three rows. An agent read each primary panel in the browser.
+The release appended four rows. An agent read each primary panel and neighbor list in the browser.
 
 | Character | Scores in P A C T R I H order | Regard / structure | Clusters at k = 8, 10, 12 | Nearest neighbors |
 | --- | --- | --- | --- | --- |
-| Asamura Yuta (Days with My Stepsister LN, V01–V07) | 8 7 7 2 8 2 1 | 7.5 / 4.5 | 7, 8, 4 | Ayase Saki (0.00), Asa Takumi and Tsukinoki Koto (1.73), Hitori Gotoh (2.00), Tamaki Shintarou (2.24) |
-| Ayase Saki (Days with My Stepsister LN, V01–V07) | 8 7 7 2 8 2 1 | 7.5 / 4.5 | 7, 8, 4 | Asamura Yuta (0.00), Asa Takumi and Tsukinoki Koto (1.73), Hitori Gotoh (2.00), Tamaki Shintarou (2.24) |
-| Aragaki Ayase (Oreimo LN, V01–V12) | 7 3 6 2 6.5 5 3 | 5.0 / 4.0 | 4, 4, 5 | Iseri Nina (2.69), Kushida Kikyō (3.04), Kogane Mochiko (3.35), Kaori Miyazono and Kawaragi Momoka (3.50) |
+| Aoyagi Toya (Project SEKAI game, main story–EVENT_0222) | 8 7 8 4 7 2 2 | 7.5 / 6.0 | 7, 8, 4 | Hestia, Fujita Kotone, Yoneme Mei and Tenma Saki (1.73), Tamaki Shintarou (2.00) |
+| Azusawa Kohane (Project SEKAI game, main story–EVENT_0222) | 8 8 7 5 6 1 1 | 8.0 / 6.0 | 7, 8, 4 | Sakurakoji Kinako (1.41), Yoneme Mei and Tenma Saki (1.73), Saki Yoshida and Hestia (2.24) |
+| Tenma Saki (Project SEKAI game, main story–EVENT_0222) | 8 7 7 4 7 1 1 | 7.5 / 5.5 | 7, 8, 4 | Yoneme Mei (1.41), Akagi Yuina, Tamaki Shintarou, Sakurakoji Kinako and Azusawa Kohane (1.73) |
+| Shinonome Akito (Project SEKAI game, main story–EVENT_0222) | 7 6 8 5 6 2 2 | 6.5 / 6.5 | 7, 8, 4 | Sakurakoji Kinako and Aoyagi Toya (2.00), Hestia and Yoneme Mei (2.24), Saki Yoshida (2.65) |
 
-Asamura Yuta and Ayase Saki were assessed by separate scorer pairs and reached the same vector, so their points coincide on both projections and each is the other's neighbor at distance 0. Among profiles published earlier, no cluster label changed at k = 8, 10 or 12.
+All four fall in the same cluster at each k as the local everyday-humanism group. Among profiles published earlier, no cluster label changed at k = 8, 10 or 12; PCA positions move only because the cohort grew, not because any score changed.
 
 ## Views and controls
 
-- All 48 combinations of projection, color mode, cluster count and unit filter passed. The atlas displayed 121 characters, 7 factions and 8 historical agents, and the marker shapes distinguished the three units.
-- Search found all 36 scoped names. The four-selection screenshot drew radar profiles for Kagamihara Nadeshiko, Asamura Yuta, Ayase Saki and Aragaki Ayase, with Aragaki Ayase in the primary panel showing P7 A3 C6 T2 R6.5 I5 H3, Humane 5.0 and Structure 4.0. An agent looked at this screenshot and at the PCA cluster view.
-- The label counts were 0 for none, 4 for selected, 39 for priority and 136 for all.
+- All 48 combinations of projection, color mode, cluster count and unit filter passed. The atlas displayed 125 characters, 7 factions and 8 historical agents, and the marker shapes distinguished the three units.
+- Search found all 40 scoped names. The four-selection screenshot drew radar profiles for Shinonome Akito, Azusawa Kohane, Tenma Saki and Aoyagi Toya, with Aoyagi Toya in the primary panel showing P8 A7 C8 T4 R7 I2 H2, Humane 7.5 and Structure 6.0. An agent looked at this screenshot and at the PCA cluster view.
+- The label counts were 0 for none, 4 for selected, 39 for priority and 140 for all.
 
 ## Half points
 
-Aragaki Ayase's R 6.5 is the first published half point. In the real atlas an agent saw it in her primary panel as "6.5" beside whole scores on the other axes, and her radar's R vertex drawn between grid lines with no added grid line; her ethics-map point is unaffected because R is not one of its coordinates. The tooltip and the synthetic-correction cases were not retested on the real atlas; the record below is from an earlier check, on a [disposable copy](../scripts/tests/half_point_fixture.py) with 133 subjects holding two synthetic profiles of whole and half scores, published through the real release script. An agent looked at its screenshots then.
+Aragaki Ayase's R 6.5 remains the only published half point; this release adds none. In the v28 check an agent saw it in her primary panel as "6.5" beside whole scores on the other axes, and her radar's R vertex drawn between grid lines with no added grid line; her ethics-map point is unaffected because R is not one of its coordinates. The tooltip and the synthetic-correction cases were not retested on the real atlas; the record below is from an earlier check, on a [disposable copy](../scripts/tests/half_point_fixture.py) with 133 subjects holding two synthetic profiles of whole and half scores, published through the real release script. An agent looked at its screenshots then.
 
 | Place | Seen |
 | --- | --- |
