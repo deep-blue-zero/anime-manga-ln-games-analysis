@@ -3,14 +3,14 @@ title: "Wandering Witch — Story, Disclosure and Recurrence Atlas, Part 3: Recu
 artifact_id: WW_STORY_ATLAS_PART_03
 artifact_type: story_disclosure_recurrence_atlas_part
 part_of: WW_STORY_ATLAS
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Full recurrence edges (WW-X) of WW-MAIN-V01 to WW-MAIN-V04, with the authority of the whole atlas; schemas, constraints and indexes are in the main file, later edges in part 2"
-source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004), WW-MAIN-V05 (WW-WV-0005) and WW-MAIN-V06 (WW-WV-0006) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 07–25 and the 2014 Upper and Lower editions unadmitted"
+source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004), WW-MAIN-V05 (WW-WV-0005), WW-MAIN-V06 (WW-WV-0006) and WW-MAIN-V07 (WW-WV-0007) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 08–25 and the 2014 Upper and Lower editions unadmitted"
 created: 2026-12-23
 last_updated: 2026-12-23
 ---
@@ -3631,6 +3631,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Evidence of identity or analogy:** WW-SUB-201 と WW-SUB-001 の縁。POSSIBLE_SAME_REFERENT。名の段はとても高く、確認の案を査読に回す。旅路の段は UNRESOLVED（第十四章に複数のイレイナ）。〔V03 s025.b0008〕〔V03 s025.b0089〕〔V03 s025.b0140〕〔V03 s032.b0069–0070〕
   - 追記 — 巻の段階の検定で確認の案を取り下げる。POSSIBLE_SAME_REFERENT のまま、名の段はとても高く、旅路の段は UNRESOLVED（WW-X-0998 の条件つき）。第十一章の語り手と第十三章の語り手を同時に WW-SUB-001 と確認すると二人が同じ人になり、第十四章が示す経歴の違いと矛盾する。〔V03 s025.b0266–0268〕〔V03 s032.b0519〕〔V03 s032.b0402〕
   - 追記 — 査読の後：第 2 行、名の段は CONFIRM、旅路の段は UNRESOLVED。SAME_REFERENT_CONFIRMED、名の段（WW-R-0918）。旅路の段は WW-X-0998 に依存する。巻の段階の取り下げは、名の段と旅路の段を分けない確認の案についてのもので、その判断は保つ。
+  - Added — WW-TX-0007 (2026-12-23): イレイナ seven years earlier, in V07, says that she has experience of going back in time 〔V07 s035.b0152〕. A possible edge to WW-SUB-201 has been set at WW-X-2126 (medium to high). Type and strength of this row are not changed.
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** 同じ名の別の〈私〉（第十四章）。それは名の段の確認を妨げない（WW-R-0901）。旅路の段は Evidence の追記と Confidence のとおり。
@@ -3901,7 +3902,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 
 - **Units:** WW-U-0911（第十一章）、WW-U-0914（第十四章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** WW-SUB-228（短髪の私）と WW-SUB-201（第十一章の語り手）の縁。POSSIBLE_SAME_REFERENT、高い。根拠は、ロストルフで十年遡り誰も救われなかったという本人だけの出来事の記憶と、第十一章の結びとほぼ同じ言い回し。対抗：十年を遡った〈私〉がほかにもいた。WW-OE-1002 が未決のまま成り立つ。〔V03 s032.b0402〕〔V03 s032.b0476〕〔V03 s027.b0049〕〔V03 s025.b0211〕
+- **Evidence of identity or analogy:** WW-SUB-228（短髪の私）と WW-SUB-201（第十一章の語り手）の縁。POSSIBLE_SAME_REFERENT、高い。根拠は、ロストルフで十年遡り誰も救われなかったという本人だけの出来事の記憶と、第十一章の結びとほぼ同じ言い回し。対抗：十年を遡った〈私〉がほかにもいた。WW-OE-1002 が未決のまま成り立つ。〔V03 s032.b0402〕〔V03 s032.b0476〕〔V03 s027.b0049〕〔V03 s025.b0211〕 Added — WW-TX-0007 (2026-12-23): The one remark in V07 that she has experience of going back in time 〔V07 s035.b0152〕 does not distinguish which 〈私〉 (“I”) who went back in time is which. See WW-X-2126. Type and strength of this row are not changed.
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** 十年を遡った〈私〉がほかにもいた。
@@ -3927,6 +3928,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Relation type:** UNRESOLVED
 - **Evidence of identity or analogy:** WW-SUB-201（第十一章の語り手）と WW-SUB-219（第十三章の語り手）、WW-SUB-227。UNRESOLVED。読者が同じ人と見がちな縁を本文が支えない：第十四章の語り手の記憶（二丁目のエステル、観光だけ）は第十一章の語り（二丁目殺人鬼、遡り）と両立しない。欠けている証拠：他の〈私〉が本物か偶像か（WW-OE-1002）、各章がどの〈私〉の日記か。〔V03 s032.b0398〕〔V03 s032.b0519〕〔V03 s025.b0033〕〔V03 s027.b0049〕
   - 追記 — 査読の後：第 7 行、UNRESOLVED のまま、強さは低い。第十四章の証言は、第十一章と第十三章を一人の経験とする読みを支えないが、ありえないとまでは言えない。夢の外の〈私〉の数は本文が閉じない〔V03 s032.b0190〕（R-07）。
+  - Added — WW-TX-0007 (2026-12-23): WW-X-2126 extends to the side of WW-SUB-201 only and does not reach WW-SUB-219 and WW-SUB-227. Stays UNRESOLVED.
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
@@ -4027,6 +4029,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Relation type:** SAME_REFERENT_CONFIRMED
 - **Evidence of identity or analogy:** WW-SUB-228（第十四章の短髪の私）と WW-SUB-001 の縁、名の段。POSSIBLE_SAME_REFERENT、とても高い。主人公の私が別れ際に「どういたしまして。イレイナさん」〔V03 s032.b0569〕と名で呼び返す相手で、短髪の私も主人公の私を名で呼ぶ〔V03 s032.b0567〕。名の段の確認の案を閉じの確認に回す（査読 R-02、同定の表の第 4 行）。旅路の段は WW-X-0998 で第十一章の語り手と結ぶ。
   - 追記 — 閉じの確認：CONFIRM（名の段）。SAME_REFERENT_CONFIRMED、名の段（WW-R-0923）。単位の中で魔女名は付かないので、名だけによる（WW-R-0901 の改めた定式）。
+  - Added — WW-TX-0007 (2026-12-23): Whether the person who makes the one remark in V07 about having experience of going back in time 〔V07 s035.b0152〕 is this 〈私〉 (“I”) with short hair is not decided by the text (rival of WW-X-2126). Type and strength of this row are not changed.
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** 同じ名の別の〈私〉（第十四章）。それは名の段の確認を妨げない（WW-R-0901）。旅路の段は Evidence の追記と Confidence のとおり。

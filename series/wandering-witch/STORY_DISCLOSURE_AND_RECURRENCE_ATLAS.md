@@ -2,14 +2,14 @@
 title: "Wandering Witch — Story, Disclosure and Recurrence Atlas"
 artifact_id: WW_STORY_ATLAS
 artifact_type: story_disclosure_recurrence_atlas
-version: "1.10"
+version: "1.11"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Cumulative index of local units, rules and open endpoints, with the full sequence constraints and recurrence edges; the edges from WW-MAIN-V05 on are in part 2 (WW_STORY_ATLAS_PART_02) and those of WW-MAIN-V01 to V04 in part 3 (WW_STORY_ATLAS_PART_03); the local arguments live in the readings and the unit rows in the annexes"
-source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004), WW-MAIN-V05 (WW-WV-0005) and WW-MAIN-V06 (WW-WV-0006) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 07–25 and the 2014 Upper and Lower editions unadmitted"
+source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004), WW-MAIN-V05 (WW-WV-0005), WW-MAIN-V06 (WW-WV-0006) and WW-MAIN-V07 (WW-WV-0007) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 08–25 and the 2014 Upper and Lower editions unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-23
 ---
@@ -69,6 +69,8 @@ At checkpoint, retrieve the full local arguments behind central cross-unit claim
 *State after 2026-12-23 (WW-TX-0005).* The initialized table is still kept as written. WW-AA-001: narrative is admitted for WW-MAIN-V01 to WW-MAIN-V05; V05 adds nine local units, one for each numbered chapter. WW-AA-002: in V05 each numbered chapter is one local unit; four pairs of chapters are linked by their titles and by edges, and each chapter stays a separate unit; no presumption carries over to later volumes. WW-AA-003: V05 adds WW-T-1501 to 1516 and 67 edges (WW-X-1501 to 1567). Nineteen edges are confirmed (WW-R-1507 to 1525): five give a narrator the name イレイナ, two join the narrators of two chapters within V05, eleven concern other persons, one a map. Chapters 4, 6 (main part) and parts of chapter 9 are narrated by other persons, and three narrators are never named. No confirmed edge joins a V05 narrator named イレイナ to a narrator of an earlier volume at the journey tier; no complete travel order and no rule of wider scope follow. WW-AA-004: unchanged.
 
 *State after 2026-12-23 (WW-TX-0006).* The initialized table is still kept as written. WW-AA-001: narrative is admitted for WW-MAIN-V01 to WW-MAIN-V06; V06 adds eight local units, one for each chapter. WW-AA-002: in V06 each chapter is one local unit; no presumption carries over to later volumes. WW-AA-003: V06 adds WW-T-1801 to 1810 and 23 edges (WW-X-1801 to 1823): 3 confirmed at the name tier (WW-R-1803 to 1805), 10 possible, 9 unresolved, 1 `SITUATION_VARIATION`. No edge of V06 is confirmed at the journey tier; no complete travel order and no rule of wider scope follow. WW-AA-004: unchanged.
+
+*State after 2026-12-23 (WW-TX-0007).* The initialized table is still kept as written. WW-AA-001: narrative is admitted for WW-MAIN-V01 to WW-MAIN-V07; V07 adds ten local units, one for each chapter. WW-AA-002: in V07 each chapter is one local unit; chapters 7 to 10 are one continued story kept as four units, and no presumption carries over to later volumes. WW-AA-003: V07 adds WW-T-2101 to 2112 and 30 edges (WW-X-2101 to 2130). Of these, 10 are confirmed as the same referent and 4 as the same event retold, 9 are possible and 7 unresolved. No complete travel order and no rule of wider scope follow. WW-AA-004: unchanged.
 
 ## Local unit index
 
@@ -147,6 +149,16 @@ One line per local unit. `Annex` and `Reading` route to the full record and the 
 | WW-U-1806 | V06 第六章〈こども魔女のイレイナさん〉 | 縮んだ語り手とプリシラ、マッチの街 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) B | [V06 精読](readings/WW_MAIN_V06_READING_LOCAL_UNITS.md) D WW-U-1806 |
 | WW-U-1807 | V06 第七章〈女心を知るためには〉 | インキュバスの男への助言 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) B | [V06 精読](readings/WW_MAIN_V06_READING_LOCAL_UNITS.md) D WW-U-1807 |
 | WW-U-1808 | V06 第八章〈アリアドネの七日間〉 | ラトリタ共和国の学園の七日間 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) B | [V06 精読](readings/WW_MAIN_V06_READING_LOCAL_UNITS.md) D WW-U-1808 |
+| WW-U-2101 | V07 chapter 1 〈昔々、あるところに〉 (Long, Long Ago, in a Certain Place) | A second-hand bookshop, and an old tale that breaks off where it begins | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) B | [V07 reading](readings/WW_MAIN_V07_READING_LOCAL_UNITS.md) D WW-U-2101 |
+| WW-U-2102 | V07 chapter 2 〈嘘まみれのシャロン様〉 (シャロン-sama, Covered in Lies) | A girl who falsely calls herself a witch, and putting down robbers | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) B | [V07 reading](readings/WW_MAIN_V07_READING_LOCAL_UNITS.md) D WW-U-2102 |
+| WW-U-2103 | V07 chapter 3 〈目には見えないもの〉 (What the Eyes Cannot See) | A person who cannot see, and a person whose eyes turn people to stone | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) B | [V07 reading](readings/WW_MAIN_V07_READING_LOCAL_UNITS.md) D WW-U-2103 |
+| WW-U-2104 | V07 chapter 4 〈石膏像と魔女たちの話〉 (The Story of the Plaster Statue and the Witches) | One statue of a goddess and three narrators | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) B | [V07 reading](readings/WW_MAIN_V07_READING_LOCAL_UNITS.md) D WW-U-2104 |
+| WW-U-2105 | V07 chapter 5 〈美人だけの村〉 (The Village of Beauties Only) | A village before the harvest festival | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) B | [V07 reading](readings/WW_MAIN_V07_READING_LOCAL_UNITS.md) D WW-U-2105 |
+| WW-U-2106 | V07 chapter 6 〈分かり合えない人とケモノの物語〉 (The Tale of a Human and a Beast Who Cannot Understand Each Other) | The dragon whose seal has come undone, and a witch | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) B | [V07 reading](readings/WW_MAIN_V07_READING_LOCAL_UNITS.md) D WW-U-2106 |
+| WW-U-2107 | V07 chapter 7 〈星霜の旅々：田舎に厳しい都会の秋〉 (Journeys of the Passing Years: The City's Autumn, Hard on Country Folk) | アルテ picks up the watch | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) B | [V07 reading](readings/WW_MAIN_V07_READING_LOCAL_UNITS.md) D WW-U-2107 |
+| WW-U-2108 | V07 chapter 8 〈星霜の旅々：悠久の刻〉 (Journeys of the Passing Years: The Everlasting Hours) | The library of four hundred years ago, and the owner of the watch | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) B | [V07 reading](readings/WW_MAIN_V07_READING_LOCAL_UNITS.md) D WW-U-2108 |
+| WW-U-2109 | V07 chapter 9 〈星霜の旅々：花咲く記憶〉 (Journeys of the Passing Years: Memories in Bloom) | The golem's attack seven years earlier | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) B | [V07 reading](readings/WW_MAIN_V07_READING_LOCAL_UNITS.md) D WW-U-2109 |
+| WW-U-2110 | V07 chapter 10 〈星霜の旅々：おともだち〉 (Journeys of the Passing Years: Friends) | The watch is thrown away, and the teacher leaves | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) B | [V07 reading](readings/WW_MAIN_V07_READING_LOCAL_UNITS.md) D WW-U-2110 |
 
 ## Sequence constraints (WW-T)
 
@@ -1366,6 +1378,140 @@ Rows WW-T-1801 to WW-T-1810 relate units of WW-MAIN-V06, some to units of V02 an
 - **Admitted frontier:** WW-MAIN-V06 の巻末（s042）。
 - **Mode:** PROSPECTIVE_AT_BOUNDARY。
 
+Rows WW-T-2101 to WW-T-2112 relate units of WW-MAIN-V07, some to V06 chapter 8. Chapter numbers in them are V07 chapters unless another volume is written. They are mechanical copies of section L of the V07 annex, with the same routes as the edges. WW-T-2101, 2108 and 2111 hold only as far as the edges they name. WW-T-2111 keeps the conflict of the seasons between V06 and V07 open and lists the possible orders.
+
+### WW-T-2101 — The scene of chapter 1 is before the awakening in chapter 6
+
+- **Events related:** The meeting in the shop in chapter 1, and the dragon's awakening, the journey and the meeting again in chapter 6.
+- **Order of telling:** Told in the order WW-U-2101 (chapter 1), then the recollection in WW-U-2106 (chapter 6).
+- **Story-time relation and uncertainty:** Chapter 1 → request → awakening. Status: INFERENCE, very high. Reason: the recollection says that that day was the day of the request. The strength of WW-X-2104 is the upper limit.
+- **Supporting evidence:** 〔V07 s025.b0352–0385〕〔V07 s023.b0093–0095〕
+- **Contrary evidence:** Neither the name of the country nor the request appears in chapter 1. For the length of the journey there is only the narrator's own statement 〔V07 s011.b0011〕.
+- **Feasible alternative orderings:** If the two scenes in the shop are different occasions, nothing can be said about before and after. The number of days between is not written.
+- **Admitted frontier:** End of WW-MAIN-V07 (s042).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2102 — Chapter 2 is in early summer
+
+- **Events related:** The whole of chapter 2.
+- **Order of telling:** WW-U-2102 (chapter 2).
+- **Story-time relation and uncertainty:** A few days in early summer 〔V07 s012.b0003–0004〕. Before or after the other chapters: UNRESOLVED.
+- **Supporting evidence:** 〔V07 s012.b0003–0004〕〔V07 s014.b0495〕
+- **Contrary evidence:** No sentence is found that touches on the events of another chapter.
+- **Feasible alternative orderings:** It can be placed before or after any of the chapters.
+- **Admitted frontier:** End of WW-MAIN-V07 (s042).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2103 — Order within chapter 3
+
+- **Events related:** The past of the two, the commission at the palace, the meeting in the forest, the talk with ルイス (Ruisu) before entering the house, supper, エルフリーデ's (Erufurīde) wish, the help and the letter, the parting on the following day.
+- **Order of telling:** WW-U-2103 (chapter 3). The letter is placed at the beginning; the past, and the talk before entering the house, come later.
+- **Story-time relation and uncertainty:** The order written above. Status: OBSERVATION. The season is spring 〔V07 s015.b0033〕. Whether the time when the letter is opened in the palace is before or after the parting is not written. Before or after the other chapters: UNRESOLVED.
+- **Supporting evidence:** 〔V07 s015.b0005–0027〕〔V07 s017.b0238–0241〕〔V07 s017.b0282–0288〕
+- **Contrary evidence:** The order of telling and the order of happening differ, so whether the two talks are before or after supper is not settled by the order of the narration alone.
+- **Feasible alternative orderings:** The scene in which the letter is read can be placed either before or after the parting.
+- **Admitted frontier:** End of WW-MAIN-V07 (s042).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2104 — The three times of chapter 4
+
+- **Events related:** The carrying of the statue by フラン (Furan) and the master, サヤ's (Saya) repair, イレイナ's (Ireina) visit.
+- **Order of telling:** WW-U-2104 (chapter 4). Told in the order サヤ, イレイナ, フラン.
+- **Story-time relation and uncertainty:** Carrying → about twenty years → repair (midsummer) → a few days → visit. Status: OBSERVATION. That it is after V02 chapter 8: INFERENCE, medium to high. Reason: サヤ's hair ornament and witch name 〔V02 s022.b0151〕〔V07 s020.b0033–0034〕.
+- **Supporting evidence:** 〔V07 s018.b0010〕〔V07 s018.b0049〕〔V07 s020.b0013〕〔V07 s020.b0033–0034〕
+- **Contrary evidence:** No sentence is found that connects it with any other scene of V02 or with any other chapter of this volume.
+- **Feasible alternative orderings:** If the time when サヤ became a witch is not known, the order relative to V02 loosens.
+- **Admitted frontier:** End of WW-MAIN-V07 (s042).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2105 — The statue was given about twenty years ago
+
+- **Events related:** The giving of the statue, the time of フラン's training, the beginning of the custom in V03.
+- **Order of telling:** WW-U-2104 (chapter 4), V03 chapter 12.
+- **Story-time relation and uncertainty:** About twenty years ago 〔V07 s018.b0049〕 and ten-odd years 〔V03 s028.b0147〕. Both are approximate numbers. Before or after within the journey: UNRESOLVED.
+- **Supporting evidence:** 〔V07 s018.b0049〕〔V03 s028.b0147〕
+- **Contrary evidence:** Both numbers are rounded.
+- **Feasible alternative orderings:** The numbers fit whether the carrying of the statue is before or after the writing on the wall.
+- **Admitted frontier:** End of WW-MAIN-V07 (s042).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2106 — Chapter 5 is soon after the journey began
+
+- **Events related:** The village of beauties only, and the meeting with the old woman in a town later.
+- **Order of telling:** WW-U-2105 (chapter 5).
+- **Story-time relation and uncertainty:** Beginning of the journey → interval of time → town. The scene in the village is likely to be the earliest of イレイナ's stories in this volume: INFERENCE, medium. Reason: there are only the narrator's own words about the time 〔V07 s021.b0003–0004〕.
+- **Supporting evidence:** 〔V07 s021.b0003–0004〕〔V07 s021.b0225–0232〕
+- **Contrary evidence:** She says only that she had forgotten it for a long time, and no mention of the village is found in the earlier volumes 〔V07 s021.b0226〕. There is no date by which it could be compared with the beginning of the journey and the number of years given for the brooch 〔V01 s009.b0232–0233〕.
+- **Feasible alternative orderings:** Chapters 1, 2 and 3 can also be placed at an early time.
+- **Admitted frontier:** End of WW-MAIN-V07 (s042).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2107 — Order of chapter 6
+
+- **Events related:** The sealing, the rebuilding of the country of the wall, the request in the shop, the awakening and the three days' journey, the meeting again, the manuscript, the present.
+- **Order of telling:** WW-U-2106 (chapter 6), WW-U-2101 (chapter 1). Told in the order legend, journey, telling of the past, meeting again, recollection.
+- **Story-time relation and uncertainty:** From the sealing to the awakening, four hundred years 〔V07 s023.b0040〕. Request → awakening → journey → meeting again → a few days later. Status: OBSERVATION. Before or after the other chapters, except chapter 1: UNRESOLVED.
+- **Supporting evidence:** 〔V07 s023.b0040〕〔V07 s025.b0241〕〔V07 s025.b0362–0385〕〔V07 s025.b0450–0457〕
+- **Contrary evidence:** The number of years is also given as about four hundred 〔V07 s023.b0003〕.
+- **Feasible alternative orderings:** The interval from the request to the awakening is not written.
+- **Admitted frontier:** End of WW-MAIN-V07 (s042).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2108 — Order of chapter 7, and its place before or after V06 chapter 8
+
+- **Events related:** The day at the age of eight, entering the academy, the announcement of failure, the watch, the work in the shop, リナリア's (Rinaria) question. The seven days of V06 chapter 8.
+- **Order of telling:** WW-U-2107 (chapter 7), V06 chapter 8.
+- **Story-time relation and uncertainty:** The day at the age of eight is seven years ago, entering the academy half a year ago 〔V07 s027.b0054〕. V06 chapter 8 → chapter 7: INFERENCE, medium to high from this chapter alone. With chapter 9 it rises to very high (WW-X-2123, WW-T-2111).
+- **Supporting evidence:** 〔V07 s027.b0004〕〔V07 s027.b0054〕〔V07 s029.b0195〕〔V07 s027.b0067〕〔V06 s036.b0058〕
+- **Contrary evidence:** The difference between the courses is a conjecture about how the institution changed.
+- **Feasible alternative orderings:** Without chapter 9 the reverse order also remains.
+- **Admitted frontier:** End of WW-MAIN-V07 (s042).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2109 — The two strands of chapter 8
+
+- **Events related:** The present on the side of the teacher and the owner of the bakery, アルテ (Arute) and リナリア four hundred years ago, the present of chapter 6.
+- **Order of telling:** WW-U-2108 (chapter 8). Told alternately, with white circles and black circles.
+- **Story-time relation and uncertainty:** アルテ and リナリア spend ten hours, and in the present about sixty-seven hours pass 〔V07 s030.b0158–0167〕. The collapse of the academy happens during that time. Relative to the present of chapter 6, a little before or about the same time: low certainty.
+- **Supporting evidence:** 〔V07 s030.b0158–0167〕〔V07 s032.b0044〕〔V07 s032.b0223–0251〕
+- **Contrary evidence:** The four hundred years are an approximate number in both cases 〔V07 s023.b0003〕〔V07 s023.b0040〕〔V07 s030.b0158〕.
+- **Feasible alternative orderings:** The present of chapter 6 can be placed either before or after the present of chapter 8 (WW-OE-2130).
+- **Admitted frontier:** End of WW-MAIN-V07 (s042).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2110 — Calendar order of the serial; seven years earlier happens once
+
+- **Events related:** The attack and the rescue seven years earlier, the taking home of the sand, the collapse of the academy, the sending to seven years earlier.
+- **Order of telling:** WW-U-2107, WW-U-2108, WW-U-2109 (chapters 7 to 9).
+- **Story-time relation and uncertainty:** The one day seven years earlier exists only once and is told from different positions. Status: INFERENCE, high. Reason: the acts that come from the future agree with the memory and the history told earlier (WW-LW-2120, WW-C-2119).
+- **Supporting evidence:** 〔V07 s027.b0010–0045〕〔V07 s029.b0232〕〔V07 s033.b0003〕〔V07 s035.b0039–0042〕〔V07 s035.b0241–0250〕〔V07 s035.b0306–0329〕
+- **Contrary evidence:** There is no sentence that says the past cannot be changed.
+- **Feasible alternative orderings:** An order in which the past was rewritten once and the memories changed together with it. No trace of the time before the change is found.
+- **Admitted frontier:** End of WW-MAIN-V07 (s042).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2111 — The attack of seven years earlier comes a few days after V06 chapter 8
+
+- **Events related:** The seven days of V06 chapter 8, and the one day seven years earlier in chapter 9.
+- **Order of telling:** WW-U-2109 (chapter 9), V06 chapter 8 (WW-U-1808).
+- **Story-time relation and uncertainty:** V06 chapter 8 → a few days → attack → seven years → chapters 7 to 10. Status: INFERENCE. For the order: very high. For the interval being a few days: high.
+- **Supporting evidence:** The sentence that she had been pretending to be a student until the other day 〔V07 s035.b0111〕, the words “so you had not yet left the country” 〔V07 s035.b0175〕, the words about a few days before 〔V07 s035.b0202〕.
+- **Contrary evidence:** The words for the season do not agree. The sixth day in V06 is the end of summer 〔V06 s034.b0005〕; the attack seven years earlier is at the time when summer is drawing near 〔V07 s035.b0300〕 (WW-OE-2135).
+- **Feasible alternative orderings:** (1) The interval is a few days as stated, and either one of the phrases for the season is loose or there is a discrepancy between the two volumes. (2) If the seasons are as stated, the interval becomes about nine months. The sentence that the stay had been more than long enough 〔V07 s035.b0087〕 fits; the other day and a few days before do not. (3) A second stay in another year. This too does not fit the other day and a few days before, nor the words “so you had not yet left”. (1) is adopted, but which phrase is loose is not decided. The interval of about half a year from midwinter to the end of summer in WW-T-1810 and WW-X-1821 shrinks to about five months if the season of V07 is adopted. The order does not change either way.
+- **Admitted frontier:** End of WW-MAIN-V07 (s042).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2112 — The last return in time reaches the same time as the beginning of chapter 7
+
+- **Events related:** The throwing of the watch from the window, the finding of the watch in chapter 7, the rebuilding, the resignation, leaving the country.
+- **Order of telling:** WW-U-2107 (chapter 7), WW-U-2110 (chapter 10).
+- **Story-time relation and uncertainty:** The throwing and the finding are at the same time. In the present the order is: coming back, the last return in time, the rebuilding, the resignation and the farewell party (which of these two is first is not written), leaving the country 〔V07 s036.b0022〕〔V07 s036.b0042〕〔V07 s036.b0093–0117〕〔V07 s038.b0007–0013〕. Status: OBSERVATION and INFERENCE, very high (WW-X-2129).
+- **Supporting evidence:** 〔V07 s036.b0057–0089〕〔V07 s027.b0126–0138〕〔V07 s036.b0094–0096〕〔V07 s038.b0001–0010〕
+- **Contrary evidence:** The point of arrival is said to be a few days before 〔V07 s036.b0062〕, but since the beginning of chapter 7 the absence of about sixty-seven hours 〔V07 s030.b0167〕 and the few days after it have passed. The words a few days are taken to be loose.
+- **Feasible alternative orderings:** The reading that the thrown watch hit a different country bumpkin on a different night. It is weak, because the place, the sound and the cry agree.
+- **Admitted frontier:** End of WW-MAIN-V07 (s042).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
 ## Recurrence edges (WW-X)
 
 *Second division, 2026-12-23.* The full blocks WW-X-0301 to WW-X-1226 were moved from this place to [part 3 of this atlas](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_03.md), word for word, because this file was near the limit of WW-GR-0004 (4). Part 3 carries `part_of` and the authority of the whole. The table below is its index; it was taken by script from the blocks, and the blocks govern: a type with a condition, a tier or a strength is shown there in full.
@@ -1818,16 +1964,48 @@ Rows WW-T-1801 to WW-T-1810 relate units of WW-MAIN-V06, some to units of V02 an
 | WW-X-1815 | WW-U-1806 | 第六章の語り手（WW-SUB-373）と既刊の語り手、旅路の段 | UNRESOLVED |
 | WW-X-1816 | WW-U-1807 | 第七章の語り手（WW-SUB-379）と WW-SUB-001、名の段 | POSSIBLE_SAME_REFERENT |
 | WW-X-1817 | WW-U-1807 | 第七章の語り手（WW-SUB-379）と既刊の語り手、旅路の段 | UNRESOLVED |
-| WW-X-1818 | WW-U-1808 | 第八章の語り手（WW-SUB-384）と WW-SUB-001、名の段 | POSSIBLE_SAME_REFERENT |
+| WW-X-1818 | WW-U-1808 | 第八章の語り手（WW-SUB-384）と WW-SUB-001、名の段 | SAME_REFERENT_CONFIRMED |
 | WW-X-1819 | WW-U-1808 | 第八章の語り手（WW-SUB-384）と既刊の語り手、旅路の段 | UNRESOLVED |
 | WW-X-1820 | WW-U-1806、WW-U-1808 | 第六章の薬瓶（WW-SUB-378）と、第八章の薬瓶（WW-SUB-390） | POSSIBLE_SAME_REFERENT |
 | WW-X-1821 | WW-U-1806、WW-U-1808 | 第六章の語り手（WW-SUB-373）と第八章の語り手（WW-SUB-384）、旅路の段 | POSSIBLE_SAME_REFERENT |
 | WW-X-1822 | WW-U-1805、WW-U-1808 | 第五章の母（WW-SUB-370）と第八章の母（WW-SUB-385）：娘のもとへ行く母 | SITUATION_VARIATION |
 | WW-X-1823 | WW-U-1803、WW-U-1804 | 第三章のネックレスと、第四章のネックレス | UNRESOLVED |
+| WW-X-2101 | WW-U-2101, WW-U-2106 | The narrator of chapter 1 (WW-SUB-391) and WW-SUB-001, name tier | POSSIBLE_SAME_REFERENT |
+| WW-X-2102 | WW-U-2101 | The narrator of chapter 1 (WW-SUB-391) and the narrators of the earlier volumes, journey tier | UNRESOLVED |
+| WW-X-2103 | WW-U-2101, WW-U-2106 | The narrator of chapter 1 (WW-SUB-391) and the narrator of chapter 6 (WW-SUB-412) | SAME_REFERENT_CONFIRMED |
+| WW-X-2104 | WW-U-2101, WW-U-2106 | The meeting in the second-hand bookshop, told twice | SAME_EVENT_RETOLD |
+| WW-X-2105 | WW-U-2102 | The narrator of chapter 2 (WW-SUB-393) and WW-SUB-001, name tier | POSSIBLE_SAME_REFERENT |
+| WW-X-2106 | WW-U-2102 | The narrator of chapter 2 (WW-SUB-393) and the narrators of the earlier volumes, journey tier | UNRESOLVED |
+| WW-X-2107 | WW-U-2103 | The narrator of chapter 3 (WW-SUB-397) and WW-SUB-001, name tier | SAME_REFERENT_CONFIRMED |
+| WW-X-2108 | WW-U-2103 | The narrator of chapter 3 (WW-SUB-397) and the narrators of the earlier volumes, journey tier | UNRESOLVED |
+| WW-X-2109 | WW-U-2104, WW-U-0609 | The second narrator of chapter 4 (WW-SUB-402) and WW-SUB-001, name tier | SAME_REFERENT_CONFIRMED |
+| WW-X-2110 | WW-U-2104 | The second narrator of chapter 4 (WW-SUB-402) and the narrators of the earlier volumes, journey tier | UNRESOLVED |
+| WW-X-2111 | WW-U-2104, WW-U-0609 | The 〈ぼく〉 (“I”) of chapter 4 and サヤ (WW-SUB-002), name tier | SAME_REFERENT_CONFIRMED |
+| WW-X-2112 | WW-U-2104, WW-U-1504 | The third narrator of chapter 4 (WW-SUB-424) and フラン (WW-SUB-003), name tier | POSSIBLE_SAME_REFERENT |
+| WW-X-2113 | WW-U-2104, WW-U-1504 | The master of chapter 4 (WW-SUB-403) and the master of フラン in V05 (WW-SUB-308) | POSSIBLE_SAME_REFERENT |
+| WW-X-2114 | WW-U-2104, WW-U-0912 | The master of chapter 4 (WW-SUB-403) and the master of V03 chapter 12 (WW-SUB-213) | POSSIBLE_SAME_REFERENT |
+| WW-X-2115 | WW-U-2105 | The narrator of chapter 5 (WW-SUB-407) and WW-SUB-001, name tier | POSSIBLE_SAME_REFERENT |
+| WW-X-2116 | WW-U-2105 | The narrator of chapter 5 (WW-SUB-407) and the narrators of the earlier volumes, journey tier | UNRESOLVED |
+| WW-X-2117 | WW-U-2106 | The narrator of chapter 6 (WW-SUB-412) and WW-SUB-001, name tier | POSSIBLE_SAME_REFERENT |
+| WW-X-2118 | WW-U-2106 | The narrator of chapter 6 (WW-SUB-412) and the narrators of the earlier volumes, journey tier | UNRESOLVED |
+| WW-X-2119 | WW-U-2107, WW-U-1808 | The Republic of ラトリタ and its National Academy, V06 chapter 8 and chapters 7 to 10 | SAME_REFERENT_CONFIRMED |
+| WW-X-2120 | WW-U-2107, WW-U-2108, WW-U-1808 | The owner of the bakery (WW-SUB-419) and エリザベス of V06 (WW-SUB-385), and the shop | SAME_REFERENT_CONFIRMED |
+| WW-X-2121 | WW-U-2108, WW-U-2107, WW-U-2109, WW-U-2110 | The teacher of the remedial lessons (WW-SUB-418) and WW-SUB-001, name tier | SAME_REFERENT_CONFIRMED |
+| WW-X-2122 | WW-U-2108, WW-U-2110 | The teacher of the remedial lessons (WW-SUB-418) and the narrators of the earlier volumes, journey tier | UNRESOLVED |
+| WW-X-2123 | WW-U-2109, WW-U-2110, WW-U-1808 | The travelling witch of seven years earlier (WW-SUB-418) and the narrator of V06 chapter 8 (WW-SUB-384), journey tier | SAME_REFERENT_CONFIRMED |
+| WW-X-2124 | WW-U-2108, WW-U-2106 | ナターシャ, the witch of four hundred years ago (WW-SUB-420), and ナターシャ, the shopkeeper of the second-hand bookshop (WW-SUB-392) | SAME_REFERENT_CONFIRMED |
+| WW-X-2125 | WW-U-2109, WW-U-1808 | ヴィヴィアン of chapter 9 (WW-SUB-423) and ヴィヴィアン of V06 (WW-SUB-387) | SAME_REFERENT_CONFIRMED |
+| WW-X-2126 | WW-U-2109, WW-U-0911, WW-U-0914 | The travelling witch of seven years earlier (WW-SUB-418) and the narrator of V03 chapter 11 (WW-SUB-201), journey tier | POSSIBLE_SAME_REFERENT |
+| WW-X-2127 | WW-U-2107, WW-U-2109 | The rescue of the eight-year-old アルテ, told three times | SAME_EVENT_RETOLD |
+| WW-X-2128 | WW-U-2107, WW-U-2109 | The golem's attack seven years earlier: the lesson, the teacher's account and the scene itself | SAME_EVENT_RETOLD |
+| WW-X-2129 | WW-U-2107, WW-U-2110 | The falling watch, from below and from above | SAME_EVENT_RETOLD |
+| WW-X-2130 | WW-U-2107, WW-U-2108, WW-U-2109, WW-U-2110 | The watch アルテ found and リナリア's watch (WW-SUB-422) | POSSIBLE_SAME_REFERENT |
 
 WW-X-9001 to WW-X-9004 were added at the checkpoint WW-CP-01 (2026-12-23). `DISTINCT_REFERENT` is the relation type that WW-GR-0005 (4) adds to the closed list above.
 
 WW-X-1801 to WW-X-1823 were added at the closeout of WW-TX-0006 (2026-12-23); they stand after the checkpoint rows because rows are appended in the order of writing.
+
+WW-X-2101 to WW-X-2130 were added at the closeout of WW-TX-0007 (2026-12-23), after the V06 rows, in the order of writing.
 
 ## Local rule index (WW-LW)
 
@@ -2038,6 +2216,33 @@ Every rule below is `LOCAL_ONLY` unless its annex record says otherwise. The lab
 | WW-LW-1824 | WW-U-1808 | 教師の採用：受付の後の試験、席は二つ | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
 | WW-LW-1825 | WW-U-1808 | ヴィヴィアンの薬。未完成、毒になる材料 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
 | WW-LW-1826 | WW-U-1808 | 若く見せる薬。七日目の昼には切れている | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) D |
+| WW-LW-2101 | WW-U-2101 | Standing and reading in the second-hand bookshop, and the shopkeeper | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2102 | WW-U-2102 | Without the aptitude magic cannot be used | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2103 | WW-U-2102 | Home-made signs of a witch are accepted | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2104 | WW-U-2102 | A request that does not state its conditions | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2105 | WW-U-2103 | Conditions of the eyes that turn people to stone | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2106 | WW-U-2103 | The country uses a power, sends it away and calls it back | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2107 | WW-U-2103 | The poison, and the false purpose | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2108 | WW-U-2103 | The two cures also take away the power | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2109 | WW-U-2104 | The country that loves history | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2110 | WW-U-2104 | Something to talk about gathers people | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2111 | WW-U-2104 | Without the lost part it cannot be put back as it was | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2112 | WW-U-2105 | Who can live in the village, and the man's half year | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2113 | WW-U-2105 | The harvest festival and the change of village head | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2114 | WW-U-2105 | A village that relies on people from outside | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2115 | WW-U-2106 | The four hundred years of the seal, and the magic that changes the body | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2116 | WW-U-2106 | Making a trade of the memory of a disaster | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2117 | WW-U-2106 | How the country of the wall came about | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2118 | WW-U-2106 | The age and the magic of elves | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2119 | WW-U-2107 | Rules of the pocket watch (アルテ's trials) | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2120 | WW-U-2107 | What is done in the past, and the result known beforehand | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2121 | WW-U-2107 | Subjects and equipment of the academy | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2122 | WW-U-2107 | Buying and selling the golem's sand | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2123 | WW-U-2108 | Rules of the reversal watch (as リナリア and the watch explain them) | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2124 | WW-U-2108 | The upper limit of the sand under the floor | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2125 | WW-U-2109 | How to defeat the golem of sand | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2126 | WW-U-2109 | The instruction not to say that one comes from the future | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2127 | WW-U-2110 | The equipment of the academy stops | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
 
 ## Open endpoint index (WW-OE)
 
@@ -2402,9 +2607,9 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-0960 | WW-U-0909 | 物の国の変化の原因 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
 | WW-OE-0961 | WW-U-0909 | 本が倒れたイレイナに何をしたか | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
 | WW-OE-0962 | WW-U-0909 | 〈数日の間お休みしていた旅人稼業〉と〈数週間〉の関係 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
-| WW-OE-0963 | WW-U-0909 | 〈その魔法を自分の所有物に使うことはありませんでした〉の範囲と、第七章の杖 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
+| WW-OE-0963 | WW-U-0909 | 〈その魔法を自分の所有物に使うことはありませんでした〉の範囲と、第七章の杖 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E Added — WW-TX-0007 (2026-12-23): In V07 chapter 8 the teacher of the serial says that she ordinarily talks with things of her own to pass the time 〔V07 s032.b0054〕. Whether this is a habit begun after the words of V03 or the habit of another 〈私〉 (“I”) remains undecided (WW-X-2122 is undecided). Stays OPEN. |
 | WW-OE-0964 | WW-U-0909 | 〈声は届かないものです〉という理由づけ | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E 追記 — WW-TX-0006（2026-12-23）：第六巻第四章で、人の姿のほうきは、物の声は家主に届かないと書き〔V06 s022.b0064〕、すぐ後で、届いているのかもしれないと言い〔V06 s022.b0066〕、また、届かないと書く〔V06 s022.b0069〕。向きは物から人へである。章の終わりでは、語り手が、元の姿のほうきに声に出して頼む〔V06 s022.b0206〕。返事はない。届くかどうかは決まらない。OPEN のまま。 |
-| WW-OE-0965 | WW-U-0909 | ほうきが再び人の姿で話すか、〈相棒〉と呼ばれるか | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E 2026-12-23、WW-CP-01：WW-X-1221（中）が立つ場合の候補は、人の姿で話すほうき〔V04 s025.b0262〕（WW-R-9072）。OPEN のまま 追記 — WW-TX-0006（2026-12-23）：後の巻の候補：第四巻第九章と第十章（WW-X-1221）に加えて、第六巻第四章〔V06 s020.b0030–0041〕。人の姿で話すという半分は、WW-X-1811 が保たれる時だけ答えられる。〈相棒〉という呼び名は、第六巻でほうきに使われない（語で探した）。OPEN のまま。 |
+| WW-OE-0965 | WW-U-0909 | ほうきが再び人の姿で話すか、〈相棒〉と呼ばれるか | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E 2026-12-23、WW-CP-01：WW-X-1221（中）が立つ場合の候補は、人の姿で話すほうき〔V04 s025.b0262〕（WW-R-9072）。OPEN のまま 追記 — WW-TX-0006（2026-12-23）：後の巻の候補：第四巻第九章と第十章（WW-X-1221）に加えて、第六巻第四章〔V06 s020.b0030–0041〕。人の姿で話すという半分は、WW-X-1811 が保たれる時だけ答えられる。〈相棒〉という呼び名は、第六巻でほうきに使われない（語で探した）。OPEN のまま。 Added — WW-TX-0007 (2026-12-23): In V07 the broom does not speak. The place where the teacher says that she talks with things of her own 〔V07 s032.b0054〕 does not name the broom either. Stays OPEN. |
 | WW-OE-0966 | WW-U-0909 | 物たちが運び出されることを救いと受けとめたか | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
 | WW-OE-0967 | WW-U-0909 | ほうきの話し方は台本に由来するか、イレイナが予想して台本を書いたか | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E 追記 — WW-TX-0006（2026-12-23）：第六巻第四章のほうきは、台本のない用事で、同じ自称と文末で話し、日記も同じ調子で書く〔V06 s020.b0029–0030〕〔V06 s022.b0192–0193〕。同じほうきなら（WW-X-1811、中）、話し方は台本だけに由来するのではない。OPEN のまま。 |
 | WW-OE-0968 | WW-U-0909 | 黒丸の規則の言い方 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
@@ -2615,11 +2820,50 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-1837 | WW-U-1808 | 二日目に何があったか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
 | WW-OE-1838 | WW-U-1808 | セラの手伝いは、一か月前からか、一週間前からか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
 | WW-OE-1839 | WW-U-1808 | 母を喜ばせたいという理由は、母に伝わったか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
-| WW-OE-1840 | WW-U-1808 | ヴィヴィアンの責めと、セラの体はどうなるか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
-| WW-OE-1841 | WW-U-1808 | 学園の差は変わるか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-1840 | WW-U-1808 | ヴィヴィアンの責めと、セラの体はどうなるか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E Added — WW-TX-0007 (2026-12-23): In V07 chapter 9 ヴィヴィアン seven years earlier, as a member of the teaching staff, makes the student withdraw and fights 〔V07 s035.b0187–0192〕 (WW-X-2125, confirmed). Whether she was held to account, and what became of セラ (Sera), is not written. Stays OPEN. |
+| WW-OE-1841 | WW-U-1808 | 学園の差は変わるか | PARTLY_ADDRESSED (WW-R-2121, 2026-12-23) | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E Added — WW-TX-0007 (2026-12-23): At the academy seven years later the two courses are a thing of the past 〔V07 s027.b0067〕. The rule on expulsion remains 〔V07 s027.b0056〕. How the difference ended, and who changed it, is not written. That the courses became one answers only the difference in the institution; what became of the students' looking down on one another is not found in the serial. |
 | WW-OE-1842 | WW-U-1808 | セラはどの道に進むか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
 | WW-OE-1843 | WW-U-1808 | 数年前に着た制服は、どこのものか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
 | WW-OE-1844 | WW-U-1808 | 若返りの薬は残っているか | OPEN | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) E |
+| WW-OE-2101 | WW-U-2101 | The narrator's name | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2102 | WW-U-2102 | When シャロン noticed the help | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2103 | WW-U-2102 | What was done about the stolen clothes, and whether the country learns the truth | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2104 | WW-U-2102 | Whether the robbers stopped | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2105 | WW-U-2102 | What シャロン does when she is next asked | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2106 | WW-U-2103 | Whether the cures worked | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2107 | WW-U-2103 | The reason why the people of the village died | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2108 | WW-U-2103 | The king's reaction, how the war went, the people turned to stone | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2109 | WW-U-2103 | When the two learned of each other's research | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2110 | WW-U-2104 | Who the master is [suspected outside knowledge] | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2111 | WW-U-2104 | How イレイナ came to know the origin of the statue | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2112 | WW-U-2104 | サヤ's reputation, and what became of the statue | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2113 | WW-U-2104 | The statue's original face | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2114 | WW-U-2105 | The man's end | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2115 | WW-U-2105 | The boys born in the village | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2116 | WW-U-2105 | The old woman at the stall and the meat | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2117 | WW-U-2105 | Whether イレイナ thought of letting the man know | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2118 | WW-U-2105 | What became of the women who left the village | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2119 | WW-U-2106 | Whether ルシェーラ wished for the human body, and whether she forgave | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2120 | WW-U-2106 | The side of the people who were harmed | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2121 | WW-U-2106 | Whether ルシェーラ, too, is of mixed parentage | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2122 | WW-U-2106 | The reason why the narrator did not take her there directly | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2123 | WW-U-2106 | The difference between the life spans of the two | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2124 | WW-U-2107 | Who dropped the watch | CLOSED_BY_LATER_DISCLOSURE (WW-R-2120) | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E. WW-X-2129 |
+| WW-OE-2125 | WW-U-2107 | The rescuer of seven years earlier | CLOSED_BY_LATER_DISCLOSURE (WW-R-2118) | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E. WW-X-2127 |
+| WW-OE-2126 | WW-U-2107 | Where the golem of seven years earlier came from | CLOSED_BY_LATER_DISCLOSURE (WW-R-2119) | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E. WW-X-2128 |
+| WW-OE-2127 | WW-U-2107 | The reason why リナリア knows, and the reason why she asks | PARTLY_ADDRESSED | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E. Part of the answer is in chapter 8 〔V07 s030.b0069–0083〕 |
+| WW-OE-2128 | WW-U-2108 | Why the teacher is teaching at this academy | CLOSED_BY_LATER_DISCLOSURE | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E. The answer is in her own narration in chapter 10 〔V07 s036.b0098–0104〕 |
+| WW-OE-2129 | WW-U-2108 | Whether the warning about the sand was passed on to the academy | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2130 | WW-U-2108 | Whether chapter 6 comes before or after the serial | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2131 | WW-U-2109 | Whether リナリア noticed that the girl she saved is アルテ | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2132 | WW-U-2109 | Whether it is right to send the disaster to the past | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2133 | WW-U-2109 | The discrepancy between the teacher's words that it is hard to believe and what she heard seven years earlier | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2134 | WW-U-2109 | Whether ヴィヴィアン is at the academy seven years later | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2135 | WW-U-2109 | The discrepancy of season between the two volumes | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2136 | WW-U-2110 | Where the second watch went | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2137 | WW-U-2110 | Whether the disaster could have been prevented | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2138 | WW-U-2110 | Whether the two noticed that they themselves made the beginning | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2139 | WW-U-2110 | What the teacher's seven years of travelling contained | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
 
 Rows WW-OE-0601 to WW-OE-0704: state at the end of WW-MAIN-V02 (s038), 2026-12-21. These are their first states, so no `WW-R` row stands behind them; all are recorded as `OPEN`. The V01 endpoints above keep their 2026-12-13 states: where a V02 unit bears on one of them (WW-OE-0488, 0489, 0490), the route is the V02 edge or annex row named in the V02 reading, and the state is not changed here.
 
@@ -2631,6 +2875,8 @@ Rows WW-OE-1501 to WW-OE-1557: state at the end of WW-MAIN-V05 (s034), 2026-12-2
 
 Rows WW-OE-1801 to WW-OE-1844: state at the end of WW-MAIN-V06 (s042), 2026-12-23. These are their first states, so no `WW-R` row stands behind them; all are recorded as `OPEN`. The rows of V01 to V05 above keep their states: where a V06 unit bears on one of them (WW-OE-0696, 0964, 0965, 0967, 0991), a dated addition stands in its Routes cell and closes nothing. The full list of the earlier rows that were looked at is in the [transaction record](transactions/WW-TX-0006/WW_TX_0006_TRANSACTION_RECORD.md).
 
+Rows WW-OE-2101 to WW-OE-2139: state at the end of WW-MAIN-V07 (s042), 2026-12-23. These are their first states. Five questions of chapters 7 and 8 are answered in whole or in part by a later chapter of the same volume. WW-OE-2128 (why the teacher is at the academy) is recorded as `CLOSED_BY_LATER_DISCLOSURE`, because she says it herself in chapter 10, and WW-OE-2127 (how リナリア knows, and why she asks) as `PARTLY_ADDRESSED`. WW-OE-2124, 2125 and 2126 are closed, because the reviewer confirmed the edges that carry the answers (WW-R-2120, 2118, 2119). All others are `OPEN`. WW-OE-1841 of V06 moves to `PARTLY_ADDRESSED`, since WW-X-2119 is confirmed (WW-R-2121); WW-OE-0963, 0965 and 1840 keep their states and have dated additions in their Routes cells. No other earlier row changes its state.
+
 ## Knowledge and evidence routes
 
 | Volume | Annex knowledge table | Annex evidence table |
@@ -2641,6 +2887,7 @@ Rows WW-OE-1801 to WW-OE-1844: state at the end of WW-MAIN-V06 (s042), 2026-12-2
 | WW-MAIN-V04 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) C（WW-K-1201〜1229） | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) J（WW-E-1201〜1305） |
 | WW-MAIN-V05 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) C（WW-K-1501〜1535） | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) J（WW-E-1501〜1617） |
 | WW-MAIN-V06 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) C（WW-K-1801〜1832） | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) J（WW-E-1801〜1892） |
+| WW-MAIN-V07 | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) C (WW-K-2101 to 2138) | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) J (WW-E-2101 to 2211) |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -2656,3 +2903,4 @@ Rows WW-OE-1801 to WW-OE-1844: state at the end of WW-MAIN-V06 (s042), 2026-12-2
 | WW-AH-010 | 2026-12-23 | Applied the second correction batch of WW-CP-01, after the character monographs | Fields of edges, constraints, rules and endpoints changed as WW-R-9059 to 9061, 9063, 9065, 9067, 9070, 9072, 9074, 9076, 9078 to 9080, 9082, 9084, 9085, 9087, 9088, 9091, 9093 name them, and in [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md) as WW-R-9063, 9090; WW-X-1517, 1518 and 1560 lowered, and the ceiling note of 1559 changed with its strength kept; WW-OE-1554 closed; no new edge |
 | WW-AH-011 | 2026-12-23 | Recorded the units, constraints, edges, rules and endpoints of WW-MAIN-V06 (WW-TX-0006) | 8 unit lines; WW-T-1801 to 1810; index lines of WW-X-1801 to 1823 (blocks in [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md): 3 SAME_REFERENT_CONFIRMED at the name tier with reviewer dispositions and WW-R-1803 to 1805, 10 POSSIBLE_SAME_REFERENT, 9 UNRESOLVED, 1 SITUATION_VARIATION); 26 rule lines; 44 endpoint lines (all OPEN); routes to the V06 annex knowledge and evidence tables; dated additions to WW-X-1221 (four fields) and to the Routes cells of WW-OE-0696, 0964, 0965, 0967 and 0991; a dated state line under the administrative table; earlier rows and text unchanged |
 | WW-AH-012 | 2026-12-23 | Moved the blocks WW-X-0301 to 1226 to [part 3](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_03.md) (WW-GR-0004 (4)) | 353 blocks with the introductory paragraphs of their volumes, compared byte for byte; an index of them stands in their place; no wording, type or strength changed |
+| WW-AH-013 | 2026-12-23 | Recorded the units, constraints, edges, rules and endpoints of WW-MAIN-V07 (WW-TX-0007) | 10 unit lines; WW-T-2101 to 2112; index lines of WW-X-2101 to 2130 (blocks in [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md): 10 SAME_REFERENT_CONFIRMED and 4 SAME_EVENT_RETOLD with reviewer dispositions and WW-R-2101 to 2103 and 2110 to 2120, 9 POSSIBLE_SAME_REFERENT, 7 UNRESOLVED); 27 rule lines; 39 endpoint lines (34 OPEN, 1 PARTLY_ADDRESSED, 4 CLOSED_BY_LATER_DISCLOSURE); routes to the V07 annex knowledge and evidence tables; WW-X-1818 set to SAME_REFERENT_CONFIRMED (WW-R-2109) and WW-OE-1841 to PARTLY_ADDRESSED (WW-R-2121); dated additions to WW-X-1559, 1818 and 1819 in part 2, to WW-X-0976, 0998, 1000 and 1008 in [part 3](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_03.md), and to the Routes cells of WW-OE-0963, 0965, 1840 and 1841; a dated state line under the administrative table; new rows and additions in English (WW-GR-0006); earlier rows and text otherwise unchanged |
