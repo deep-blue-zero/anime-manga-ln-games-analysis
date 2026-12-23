@@ -17,7 +17,7 @@ last_updated: 2026-12-23
 
 # Claim, evidence and forecast register
 
-Claims that matter beyond one volume live here. History is append-only. Accepted boundary: V13, with the side story AD-S14 admitted after V08, entered 2026-12-23. What comes from the side story is marked AD-S14.
+Claims that matter beyond one volume live here. History is append-only. Accepted boundary: V13, with the side stories AD-S14, admitted after V08, and AD-S16, admitted after V13, entered 2026-12-23. What comes from a side story is marked with its identifier.
 
 Since the fold after V12 every live row of the claims, the themes and the open questions is in English. Japanese stands in them as quotation, as the original wording of a theme question, and as the registered wording of older conditions, with the English beside it. Forecast rows, the revision log and the row history stay in the language in which they were entered; new entries are in English from V07. Where a folded row gives a statement without a locator, or says that a passage is cited in the row history, the locator is still valid: it stands in that row's entries in the history whose reason begins "Folded after V12" or, for older detail, "Folded after V06". Rows changed at V07 shorten older detail in the same way; it stands in the entries whose reason begins "V07". The same holds for rows changed at V08 and V10.
 
@@ -490,6 +490,13 @@ Kept from V03 under [architecture section 7](GIMAI_SYNTHESIS_ARCHITECTURE.md#7-c
 | 2026-12-23 | GF-058, GF-059 | Never frozen | Drafted at V13, on who tells Yuta what Akiko's "rehearsal" meant and on Saki's surname in what she says about her certificate, and dropped at the closing. After two rewritings of the rules each still had a possible ending that two readers could score differently. The questions stay open as GQ-052 and GQ-051; the numbers are not used again. V13 freezes no forecast |
 | 2026-12-23 | GQ-006, GQ-015, GQ-034, GQ-040 | State | V13: the online friend is Maaya (INFERENCE、HIGH); the parents still not told; Saki means to tell them |
 | 2026-12-23 | Introductions | Brought up to date | V13: which claims have a live test; the balance of the forecasts, recounted from the rows; from V13 the replaced State and Outcome cells are kept in the row history |
+| 2026-12-23 | GP-027 | CORRECTION | The row said that Okamoto and Sakamoto are not found in V01 to V08. They were searched for by surname only. Two unnamed students of V08 answer to them in height, voice, given name, build and university 〔V08-012-P166–P201〕; the identification is INFERENCE、HIGH. Found at AD-S16. Erratum at the end of the [V08 record](transactions/GIMAI_TX_V08.md#erratum-to-the-section-on-ad-s14) |
+| 2026-12-23 | GC-034, GQ-046 | Unchanged | AD-S16 counts under the rule and mentions no brother or sister, no club and no such friend. Nothing is scored; the test runs to the end of V18 |
+| 2026-12-23 | GC-001, GC-002, GC-003, GC-038, GF-056 | Unchanged | AD-S16: the running tests are limited to the main text |
+| 2026-12-23 | GQ-005, GQ-009, GQ-038, GQ-048 | Unchanged | AD-S16 says nothing that bears on them |
+| 2026-12-23 | GP-007, GR-019, GR-044 | Changed | AD-S16: one scene added; replaced cells are in the row history |
+| 2026-12-23 | GK-204, narrating position of AD-032 | New rows | AD-S16 |
+| 2026-12-23 | Introductions | Brought up to date | AD-S16: the accepted boundary of the three ledgers names both side stories. Replaced wording: "with the side story AD-S14 admitted after V08"; "What comes from the side story is marked AD-S14" |
 
 ## Row history
 

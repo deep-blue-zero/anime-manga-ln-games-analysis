@@ -8,8 +8,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GIMAI-INITIAL
-authority_scope: "Receipt, contributions, dispositions and open obligations for V13"
-source_boundary: "Japanese EPUB witness V13; nothing later admitted"
+authority_scope: "Receipt, contributions, dispositions and open obligations for V13, and separately for the side story AD-S16 admitted after the V13 reading was frozen"
+source_boundary: "Japanese EPUB witness V13, nothing later admitted; for the section on AD-S16 alone, also that one story of the side volume"
 created: 2026-12-23
 last_updated: 2026-12-23
 ---
@@ -604,3 +604,140 @@ Each was tested at its source or, where it concerns a rule, on invented endings.
 **The reviewer's editorial check, second part.** Read: the whole corrected reading. Compared with the Japanese: 〔V13-007-P3–P35、V13-010-P98–P175、V13-010-P186–P220、V13-011-P3–P18、V13-008-P430–P442、V13-004-P42–P50、V13-012-P45〕. `UNNECESSARY_GENERICIZATION`, one: condition E. `AMBIGUOUS_REFERENT` and `INCORRECT_IDENTITY_OR_ATTRIBUTION`: none found. The role names, the anonymous listeners and the limits of knowledge are justified. The quotations entered after the review are right in wording, sense and place, and the register is academic throughout.
 
 **Read a second time at the closing, by the reviewer:** the words added at the last reading, the section "New forecasts" and this section, the lines in the revision log and the introductions of the claim register. **Not read a second time by anyone:** the wording of the corrections made after that, and the quotations that neither part of the editorial check names. The reviewer did not check the counts of forms of address, the coverage table, or the unchanged halves of long rows at their sources.
+
+## Side story AD-S16
+
+Reading: [GIMAI_AD_S16_SUPPLEMENTAL_READING.md](../readings/GIMAI_AD_S16_SUPPLEMENTAL_READING.md). Witness: side volume *another days*, short story 『読売栞のキャンパスライフ　─３２００円の一矢─』 ("Shiori Yomiuri's Campus Life: One Arrow Back for 3,200 Yen") 〔AD-031-P2〕, text 〔AD-032-P1–P45〕. Entering state: V13 as frozen above. Nothing before this section was changed because of the story, except that the header now names it. Translations are the analyst's own.
+
+The story is about 1,900 characters long and was read in a reduced configuration: one person read it and wrote the reading, a second reviewed it. There was no specialist and no second round of review.
+
+### Participants and exposure
+
+| Participant | Read | Prior knowledge, as declared | Exposure and consequence |
+|---|---|---|---|
+| Reader and writer | The whole story in order, again beside the finished reading; the V13 reading in full; the live ledger rows on Shiori Yomiuri, Eiha Kudo and their ties, in part; the AD-S14 reading; the AD-S14 section of the V08 record in part; the source at the passages cited | A series of videos came first, a manga and an animated version exist, the novels go on after V13. Nothing of this story | **Read out of order:** the story came before the V13 reading and the ledger rows. Comparisons with the entering state were therefore made afterward, with the story in mind; the reading says so. Saw the file name of the reviewer's notes and opened them only after the review was finished |
+| Reviewer | The whole story in order, and notes of its own finished before any file of the writer's was opened; the V13 reading; about the first half of the AD-S14 reading; the live rows on Shiori, Kudo and the two friends; then the draft, this section and the proposed rows | Video, manga and animated versions exist, and the novels go on after V13. Nothing of this story | The story was read before the V13 reading, as by the writer. Saw the names of the work folders of later volumes and opened none |
+
+The writer opened neither V14 or anything later, nor the rest of the side volume, nor the note on the placement of the side stories.
+
+### Coverage
+
+| Part | Content | Paragraphs |
+|---|---|---|
+| Title leaf | "Bonus for an e-book edition", title | 〔AD-031-P1–P2〕 |
+| A, the sweet shop | Kudo's surprise, the definition of a maiden, two friends, the giant heart | 〔AD-032-P1–P30〕 |
+| B, the café | The invitation accepted, the parfait, the price, the accusation, the apology | 〔AD-032-P31–P45〕 |
+
+No picture belongs to the unit.
+
+**Searches in V01 to V13 and AD-S14, by word, each followed by reading the passages used**
+
+| Words searched | Purpose and result |
+|---|---|
+| 「工藤」 ("Kudo"), 「准教授」 ("associate professor"), 「センセ」 ("teacher", clipped), 「恩師」 ("teacher to whom one owes much"); Shiori's surname with "-kun" in its three spellings | Scenes of the two and forms of address. Kudo says 「読売クン」 ("Yomiuri-kun") from V03 on; 「恩師」 ("teacher to whom one owes much") is said of Kudo in 〔V11-005-P383〕 |
+| 「すまな」 ("sorry", stem), 「申し訳」 ("no excuse"), 「ごめん」 ("sorry"), 「悪かった」 ("my fault"), 「失礼」 ("excuse me"), 「詫び」 ("amends"), 「謝」 ("apologize"), in the chapters with Kudo | Whether Kudo apologizes elsewhere: to Saki 〔V04-011-P354、V10-019-P41〕 and in passing to Yuta 〔V11-005-P43、V11-005-P107〕. To Shiori, none found |
+| 「凹」 ("dent"), 「一矢」 ("one arrow"), 「乙女」 ("maiden"), 「身を許」 ("give oneself"), 「パフェ」 ("parfait"), 「３２００」 ("3,200"), 「倫理感」 ("sense of ethics"), also in its usual spelling | Wording of the joke. The arrow in 〔V04-011-P315〕. The rest has no bearing on it |
+| 「バレンタイン」 ("Valentine"), 「友チョコ」 ("friend chocolate"), 「義理チョコ」 ("obligation chocolate"), 「腐れ縁」 ("a tie one can't shake off") | Chocolate in V07; the last expression does not occur |
+| Shiori with 「卒業」 ("graduation"), 「就活」 ("job hunting"), 「就職」 ("employment"), 「内定」 ("job offer"); weekdays in V13 | Date |
+| 「岡本」 ("Okamoto"), 「坂本」 ("Sakamoto"), also in kana; 「しず」 ("Shizu"), 「静」 ("Shizuka"); the friends' pet names; 「ハスキー」 ("husky"), 「長身」 ("tall"), 「背の高い」 ("tall"), 「小動物」 ("small animal"), 「小さな女性」 ("small woman"), 「幼馴染」 ("childhood friend"); 「女子大生」 ("woman student"), 「大学の友達」 ("friend from university"), 「大学の知り合い」 ("acquaintance from university"), 「ゼミ」 ("seminar"), 「サークル」 ("club"), 「同期」 ("same year"), 「ふたり組」 ("pair") | The two friends of AD-S14. One place, 〔V08-012-P163–P201〕; see the correction below |
+
+A passage in other wording can have been missed.
+
+### Placement
+
+**A weekday from February 8 (Tuesday) to February 10 (Thursday) in the winter of V13** (DERIVED; week HIGH; the day is not decided).
+
+| Sign | Passage | Speaks for |
+|---|---|---|
+| Early February, a weekday, ten in the morning | 〔AD-032-P1、AD-032-P11、AD-032-P32〕 | The first ten days of the month, Monday to Friday |
+| Less than a week to Valentine's Day | 〔AD-032-P13〕 | From the 8th on |
+| The day itself comes "once the new week begins" | 〔AD-032-P14〕 | A February 14 early in a week |
+| Shiori is about to graduate | 〔AD-032-P5、AD-032-P45〕; last year at the shop in V10 〔V10-007-P407〕; second year at university in the April of the school year before V01 〔AD-029-P647〕 | The winter of V13 |
+| February 27 a Sunday, March 1 a Tuesday | 〔V13-007-P1、V13-008-P1〕 | February 14 a Monday |
+
+*Rejected:* the winter of V07, whose February 14 is a Sunday, with Shiori's job hunt still ahead 〔V07-003-P188〕 (HIGH). The story names no year.
+
+### Findings
+
+| No. | Finding | Passage | Status |
+|---|---|---|---|
+| 1 | The joke turns on who says what the other is up to: Kudo of Shiori's visit to the shop, Shiori of Kudo's treat in the café | 〔AD-032-P16、AD-032-P27、AD-032-P42〕 | INFERENCE, MODERATE |
+| 2 | One verb joins beginning and end, first of Shiori, then of Kudo | 〔AD-032-P4、AD-032-P43〕 | OBSERVATION |
+| 3 | Strongest rival: a story of affection between teacher and pupil. Accepted as the ground, not as the point of the plot | 〔AD-032-P5–P6、AD-032-P44–P45〕 | INFERENCE, MODERATE |
+| 4 | That Shiori does not trust Kudo's ethics in the least is the narration's exaggeration, not her statement | 〔AD-032-P45〕 against 〔AD-032-P6〕 | OBSERVATION for who speaks; that it exaggerates is INFERENCE, HIGH |
+| 5 | Kudo's dismay may be acted; her thoughts are not given | 〔AD-032-P43–P44〕 | UNRESOLVED |
+| 6 | The two unnamed friends are Okamoto and Sakamoto | 〔AD-032-P24–P26〕 | INFERENCE, MODERATE |
+| 7 | The two students at the gate in V08 are Okamoto and Sakamoto | 〔V08-012-P166–P201〕 | INFERENCE, HIGH; correction below |
+| 8 | "No reason of love" is said of one purchase and settles nothing about 〔V11-010-P223〕 | 〔AD-032-P27–P28〕 | OBSERVATION, with a limit |
+
+**Repeated, not new.** Teasing, treating, the form of address, Shiori's sexual jokes, and a small revenge on Kudo, which Saki has in V10 〔V10-019-P42〕. **Conflicts with the main volumes or AD-S14:** none found. "For the first time" 〔AD-032-P43〕 stands beside Kudo's dejection before her own teacher 〔V11-005-P94〕; Shiori was not present, and the narration is on her side.
+
+### Conditions and forecasts
+
+- GC-001, GC-002, GC-003, GC-038: the running tests are limited to the main text. Untouched.
+- GF-056: limited to the main text. Untouched.
+- GC-034 and GQ-046: a side story admitted after AD-S14 counts. No one mentions a brother or sister, Shiori's clubs or that friend; nothing to score. The sentence that she cannot pretend to have plans 〔AD-032-P31〕 is the narration's. It is worded as a trait but concerns one kind of excuse, and it is no mention.
+- GQ-005, GQ-009, GQ-038, GQ-048: nothing.
+- No new claim and no forecast.
+
+### Correction to the V08 record
+
+The search in the AD-S14 section of the V08 record had missed the two friends, because it looked for their surnames only. The correction, with the grounds for and against the identification, stands at the end of that record: [erratum](GIMAI_TX_V08.md#erratum-to-the-section-on-ad-s14). Row GP-027 is corrected with it.
+
+### Independent review
+
+The reviewer wrote notes on the story before opening anything of the writer's. They found the same reversal, the same week and the same two friends, each with its uncertainty. The verdict on the draft was: accept after corrections, thirteen of them required, six optional, and two texts for this record. Each was tested at its passage.
+
+| No. | Concerns | Disposition |
+|---|---|---|
+| 1 | Section 2: Shiori does not ask what is so strange; Kudo asks whether she knows where she is | Right 〔AD-032-P7–P16〕. Entered as proposed |
+| 2 | Section 3: "who may define whom" is wider than the text, in which only the maiden is defined | Right 〔AD-032-P16、AD-032-P27、AD-032-P42〕. Entered as proposed. The opening now says the same |
+| 3 | Section 3: what the blow strikes, and what gives the absurd charge a footing | Right 〔AD-032-P45、V04-011-P82–P89〕. Entered, with "as the narration puts it", since section 4 calls the distrust the narration's exaggeration |
+| 4 | Section 3: that the reader sees Shiori to be open to the taste she names was an effect told as fact | Right on this. Entered in other words. The proposed "what delights her is the fruit and the layers" is **refused**: the hearts are the last item of the same delighted list, joined to it by 「しかも」 ("what's more") 〔AD-032-P37〕 |
+| 5 | Section 3: the rival lacked its best passages | Right 〔AD-032-P5–P6、V03-006-P307〕. Entered as proposed |
+| 6 | Section 1: the title was never quoted | Right 〔AD-031-P2〕. Entered as proposed |
+| 7 | Section 8: the sentence on plans is worded as a trait | Right 〔AD-032-P31〕. Entered as proposed |
+| 8 | This record, finding 1: follows from 2 | Entered as proposed |
+| 9 | This record, conditions: follows from 7 | Entered as proposed |
+| 10 | Erratum: a point against was missing, and "shrill" was too strong | Right 〔AD-029-P91、AD-029-P116–P117、V08-012-P187–P188〕. Entered as proposed |
+| 11 | GP-027: the same | Entered as proposed |
+| 12 | Section 6: one earlier case is no pattern | Right 〔V10-019-P41–P42〕. Entered as proposed |
+| 13 | Section 9: follows from 2 | Entered as proposed |
+| a | Section 2: "engagement" can be misread | Entered as proposed |
+| b | Section 1: why three days and no others | Entered as proposed 〔AD-032-P1、AD-032-P13〕 |
+| c | Section 5: friends before university | Right 〔AD-029-P22、AD-029-P913〕. Entered in other words, one sentence earlier, beside the thought that it limits |
+| d | This record, finding 3: further passages | Entered as proposed |
+| e | GR-019: the teasing begins earlier | Entered as proposed 〔AD-032-P14〕 |
+| f | GP-007: the job offers | Right 〔V11-003-P273〕. Entered as proposed, but before the other matters of V11, for the order of time |
+
+The reviewer's row in the table of participants and the paragraph in the editorial check are entered as written.
+
+### Editorial check (contract section 15.6)
+
+**Scope.** By the writer: the whole reading, read once more beside the whole story. Older passages were tested where the reading cites them.
+
+| Passage | Tested for | Result |
+|---|---|---|
+| 「週が明ければ」 ("once the new week begins") 〔AD-032-P14〕 | Whether it fixes the day | It fixes the week only |
+| 「凹まされて」 ("flattened") 〔AD-032-P4〕 | Same verb as in P43 | Yes, there causative and passive: she is made so by Kudo |
+| 「初めてわかりやすく凹んだ」 ("was, for the first time, plainly flattened") 〔AD-032-P43〕 | To what "first" belongs | It can go with "plainly": she may have been cast down before, less plainly. The reading claims no more than Shiori's side |
+| 「わたし、パフェひとつで、身を許したりはしませんよ？」 ("I don't go giving myself to anyone for one parfait, you know?") 〔AD-032-P42〕 | Person left out | "To anyone" adds a word but decides nothing; named in section 4 |
+| 「３２００円分だけ」 ("just 3,200 yen's worth") 〔AD-032-P45〕 | "Only" or "as much as" | Both fit; "just" keeps both |
+| 「腐れ縁でも友は友」 ("a tie you can't shake off, but a friend is a friend") 〔AD-032-P26〕 | Said or thought | Thought |
+| 「まあ──そうですけど」 ("well... that is so, but") 〔AD-032-P28〕 | What is conceded | Kudo's conclusion about this visit |
+| 「欠片も」 ("in the least") 〔AD-032-P45〕 | Whose judgment | The narration's |
+| 「一矢報いることができたろうか」 ("have I managed to strike one blow back?") 〔V04-011-P315〕 | Who asks | Saki, in her narration |
+
+**Names and references.** "The two friends" and "the two students" are `SOURCE_REQUIRED_ANONYMITY`; the names are given beside them as inference. "Teacher" and "pupil" are `JUSTIFIED_ROLE_REFERENCE`, since the joke rests on them. No other finding.
+
+**Corrected at this reading.** That Kudo "has beaten her in every argument" is now Shiori's feeling. That Shiori's revenge is new became that none of hers was found before. A sentence on the word "campus life" in the title was cut as a guess.
+
+**By the reviewer, independently.** Read: the whole reading, this section and the rows, beside the whole story. All quotations were compared with the Japanese, among them 〔AD-032-P4、AD-032-P14、AD-032-P26、AD-032-P28、AD-032-P35、AD-032-P42、AD-032-P43、AD-032-P45、V04-011-P315〕: wording, speaker and translation are right. The older passages on which the date, the two friends and the comparisons with V03, V04, V07, V08, V10 and V11 rest were reopened. Names and references: no finding beyond the writer's. Language: "engagement" could be misread. Register: one effect on Shiori had been told as fact, and one generalization rested on a single case. The eight old cells were compared by script with the live ledger and are identical. Not checked: the word searches as a whole, of which only those on apologies, the arrow and the friends' names were repeated; the V08 record beyond the lines on the two friends; the second half of the AD-S14 reading, except by word search.
+
+**Disposition.** Accepted on 2026-12-23, after the corrections listed under "Independent review". The writer then read the whole reading once more from start to end, and every changed sentence beside its passage. No second person has read the corrected text.
+
+### Limits
+
+One morning, told from one side; two people have read it, and they read the same forty-five paragraphs, so that their agreement on the reversal and on the date is no second line of evidence. The writer did not read the accepted readings of V01 to V12 for this section; statements about those volumes rest on the ledgers, on searches and on the passages cited. The live rows on Shiori and Kudo were read in part.
+
+**Ledger rows entered with this section.** New: GK-204 and the narrating position of AD-032. Replaced: GP-007, GP-027, GR-019 and GR-044, eight cells; the old cells stand in the row history. The introductions of the three ledgers now name AD-S16.

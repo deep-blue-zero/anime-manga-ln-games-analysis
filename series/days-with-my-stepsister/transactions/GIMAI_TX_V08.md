@@ -812,3 +812,17 @@ None of these overturns the thesis or calls for a change of its wording, but lat
 - "Lose" and "returns" suggest that the two used to ask the second question. Whether they did was not searched in V01 to V07.
 - Saki's question about his mother 〔V08-012-P515〕 may itself be borrowed: just before it, Kudo had spoken to her of people unlucky in their parents 〔V08-012-P394〕.
 - On June 1 the first move is his telling 〔V08-011-P165–P168〕, and the question comes after it.
+
+## Erratum to the section on AD-S14
+
+Added on 2026-12-23, at the reading of the side story AD-S16. The table of searches in the section "Side story AD-S14" above says that the two friends do not occur in V01 to V08. The search had been made for the surnames 「岡本」 ("Okamoto") and 「坂本」 ("Sakamoto") only, and for these it is right. Two unnamed students who answer to the friends do occur. On June 1 of V08 they see Saki at the gate of the university, take her between them and lead her to Kudo's door 〔V08-012-P166–P201〕.
+
+For the identification:
+
+- One is very tall and somewhat husky 〔V08-012-P168、V08-012-P171〕, as Okamoto is 〔AD-029-P80〕. Her companion calls her 「しずちゃん」 ("Shizu") 〔V08-012-P175〕; Okamoto's given name is 静, read Shizuka, and Sakamoto calls her by it 〔AD-029-P122〕.
+- The other is small. Both texts compare her with a small animal 〔V08-012-P168、AD-029-P91〕.
+- They are students of the same university and belong to Kudo's seminar 〔V08-012-P199〕; the two friends attend Kudo's lecture with Shiori 〔AD-029-P270〕.
+
+Against it: no surname is given; the name is a short form, not the one used in AD-S14; Saki finds the small one airy 〔V08-012-P177〕, while Shiori finds Sakamoto noisy as soon as she speaks, though she adds that both friends differ from what they look like 〔AD-029-P91〕; the tall one makes a suggestive remark 〔V08-012-P187–P188〕, while the Okamoto of AD-S14 has to have such an expression explained to her 〔AD-029-P116–P117〕. The signs for it weigh more: INFERENCE, HIGH.
+
+Row GP-027 said the same as the table and is corrected. Finding C-24 above, that two students bring Saki to the door, stands; it can now be connected with AD-S14. That the two students of V03 are the friends remains unsupported: they are not described 〔V03-006-P198、V03-006-P259〕. The AD-S14 reading does not say that the friends are missing from the main volumes and needs no erratum. No claim, forecast or score changes. The text above stays as it was accepted.
