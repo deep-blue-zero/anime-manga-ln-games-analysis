@@ -353,8 +353,8 @@ Quoted text is from the register. "Sufficiency" asks whether the record at Y3V04
 - **Trigger:** Met only through its second limb, class A discussing Ike's state `COTE:Y3V05:spine12:para0128–para0131`; `COTE:Y3V05:spine13:para0227–para0233`. Ike has no scene.
 - **(a)** `UNDERDETERMINED`. Sudō warns that seeing Kiyotaka might set Ike off `COTE:Y3V05:spine12:para0168`. That is Sudō's guess.
 - **(b)** `UNDERDETERMINED`. Sudō checks on him `COTE:Y3V05:spine13:para0133`; `COTE:Y3V05:spine13:para0231` and keeps Kiyotaka away `COTE:Y3V05:spine12:para0165`, but he does not know what to say `COTE:Y3V05:spine12:para0131` and goes out for a change of mood `COTE:Y3V05:spine12:para0177`. Nothing shows him stopping violence or withdrawal.
-- **(c)** `SUPPORTED`, but only because no departure is reported. It was nearly certain within a few days at sea.
-- **Overall score:** `UNDERDETERMINED`. **Rival:** `PARTIALLY_SUPPORTED`, giving weight to (c) and to Sudō's visits.
+- **(c)** `UNDERDETERMINED`. Sudō goes to see him in the middle of the volume, but no scene or statement gives his standing at its end, and silence about a departure is not evidence. *Rescored 2026-12-22 from `SUPPORTED` after independent review of the published ledger; the frozen forecast is unchanged.*
+- **Overall score:** `UNDERDETERMINED`. **Rival:** `PARTIALLY_SUPPORTED`, giving weight to Sudō's visits.
 - **Sufficiency:** The forecast missed what Sudō does reveal: he fears he is getting used to losing classmates `COTE:Y3V05:spine12:para0131`. That lies outside the envelope the entry gave him.
 - **Model implication:** Leave Ike unchanged. For Sudō, add unease at his own calm and a view that A lacked the resolve to push others down `COTE:Y3V05:spine12:para0154`, which he is not sure is right `COTE:Y3V05:spine12:para0159`.
 
@@ -415,16 +415,16 @@ Quoted text is from the register. "Sufficiency" asks whether the record at Y3V04
 
 - **Entries that received a decision:** 17 (12 supported, 5 partial). The other nine say nothing for or against the models.
 - **Supported entries with a limited scope:** P1-04, P2-02 and P2-09 rest on one tested part each. P2-03 rests on two of three. P2-07 is narrow.
-- **Supported entries close to a base rate:** P2-03 and P2-09(a). P2-11(c) is also near-certain but does not carry its entry.
+- **Supported entries close to a base rate:** P2-03 and P2-09(a). P2-11(c) was near-certain within a few days at sea, and the volume does not show it.
 
 **Lettered parts: 19** (P1-04, P2-02, P2-03, P2-06, P2-09, P2-11, P2-12).
 
 | Score | Count | Parts |
 |---|---|---|
-| `SUPPORTED` | 9 | P1-04(b); P2-02(a); P2-03(a), (b); P2-06(a), (c); P2-09(a); P2-11(c); P2-12(c) |
+| `SUPPORTED` | 8 | P1-04(b); P2-02(a); P2-03(a), (b); P2-06(a), (c); P2-09(a); P2-12(c) |
 | `PARTIALLY_SUPPORTED` | 1 | P2-12(a) |
 | `CONTRADICTED` | 2 | P2-06(b); P2-12(b) |
-| `UNDERDETERMINED` | 2 | P2-11(a), (b) |
+| `UNDERDETERMINED` | 3 | P2-11(a), (b), (c) |
 | `NOT_TESTED` | 5 | P1-04(a); P2-02(b); P2-03(c); P2-09(b), (c) |
 
 **Abstentions: 6.** Declining was justified in all six. Side commitments: one supported (P2-16), three not tested (P1-14, P1-15, P2-15), one not behavioural (P1-16), one with none offered (P2-14).

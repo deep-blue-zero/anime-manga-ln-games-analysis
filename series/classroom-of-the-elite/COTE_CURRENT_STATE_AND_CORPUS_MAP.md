@@ -81,7 +81,8 @@ At monograph acceptance, record the question-by-question reading of the portrait
 | Controlled reconstruction of a character (derivative, never evidence) | The model linked from the index, under the [reconstruction contract](00%20Frameworks%20and%20Methods/COTE_MACRP_INTEGRATION_AND_RECONSTRUCTION_CONTRACT_V1.md); test results and limits in the [validation record](08%20Audits%20and%20Manifests/COTE-MACRP-R-2026-12-A/COTE_CHARACTER_VALIDATION_RECORD.md) |
 | Known faults in earlier documents, checked against the source, and the open evidence queue | [Targeted evidence record](08%20Audits%20and%20Manifests/COTE-MACRP-R-2026-12-A/COTE_MACRP_T_TARGETED_EVIDENCE_RECORD.md) |
 | Inherited state and unchanged longitudinal responsibilities | [Year 3 entering-state and handoff register](04%20Year%203%20Rolling%20Second%20Pass/03%20Rolling%20Ledgers/COTE_Y3_ENTERING_STATE_AND_HANDOFF_REGISTER.md) |
-| Audited available source inventory | [Year 3 bootstrap source manifest](04%20Year%203%20Rolling%20Second%20Pass/00%20Corpus%20Administration/COTE_Y3_BOOTSTRAP_SOURCE_MANIFEST.json) |
+| Current source lock: the admitted Japanese Y3V05 | [Y3V05 source manifest](04%20Year%203%20Rolling%20Second%20Pass/04%20Source%20Maps%20and%20Support/COTE_Y3_V05_SOURCE_MANIFEST.json) |
+| Source inventory as audited before Y3V05 was opened (historical) | [Year 3 bootstrap source manifest](04%20Year%203%20Rolling%20Second%20Pass/00%20Corpus%20Administration/COTE_Y3_BOOTSTRAP_SOURCE_MANIFEST.json) |
 | Frozen Year 2 corpus and earlier-year routes | [Year 2 corpus map](03%20Year%202%20Definitive%20Second%20Pass/05%20Year-Level%20Synthesis/COTE_Y2_00_README_AND_CORPUS_MAP.md) |
 | Frozen integrated Year 2 argument | [Year 2 full synthesis](03%20Year%202%20Definitive%20Second%20Pass/05%20Year-Level%20Synthesis/COTE_Y2_FULL_SYNTHESIS.md) |
 
