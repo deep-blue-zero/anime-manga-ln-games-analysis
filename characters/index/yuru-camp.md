@@ -209,9 +209,11 @@ Reviewed analysis subjects in the `yuru-camp` namespace of the [Character Analys
   - _None._
 - Analytical coverage:
   - `camping-competence-ledger`: MANGA VOLUME: Camping competence ledger records table over the Japanese main manga V01–V19 source boundary. The subject's rows are distributed locatable entries in V04–V06, V08–V09, V13 and V16–V17, not a continuous reading; other volumes are not absence findings.; continuity `yuru-camp-manga`
+  - `food-ledger-table-d`: MANGA VOLUME: Food ledger Table D over the Japanese main manga V01–V15 source boundary. The subject's food acts are distributed locatable rows in V04, V09, V10, V12 and V13, not a continuous reading; pages not opened are not evidence of absence.; continuity `yuru-camp-manga`
   - `manga-v01-v19`: MANGA VOLUME 1–19 (inclusive); continuity `yuru-camp-manga`
 - Reviewed current evidence:
   - [`camping-competence-ledger` — Camping competence ledger, Ena's planning, craft, pet-gear and work rows (V04–V17)](../../series/yuru-camp/04%20Longitudinal%20Ledgers/YURUCAMP_CAMPING_COMPETENCE_AND_MATERIAL_CULTURE_LEDGER.md#domain-limited-competence-and-resource-records) — **active provisional authority**
+  - [`food-ledger-table-d` — Food ledger Table D, Ena's routine and characteristic food (V04–V13)](../../series/yuru-camp/04%20Longitudinal%20Ledgers/YURUCAMP_FOOD_RECIPROCITY_AND_HOSPITALITY_LEDGER_V01-V15.md#table-d--recipes-family-food-and-routine-dishes) — **active provisional authority**
   - [`relationship-synthesis-document05-ema-ena-nadeshiko` — Document05 §8 Ema, Ena and Nadeshiko (V13–V17)](../../series/yuru-camp/05%20Full-Series%20Synthesis/05_RELATIONSHIPS_FAMILIARITY_RECIPROCITY_AND_SHARED_HISTORY.md#8-ema-ena-and-nadeshiko-participation-alters-the-arrangement-before-it-fixes-an-identity) — **active provisional authority**
   - [`relationship-synthesis-document05-rin-ena` — Document05 §4 Rin and Ena (V02–V18)](../../series/yuru-camp/05%20Full-Series%20Synthesis/05_RELATIONSHIPS_FAMILIARITY_RECIPROCITY_AND_SHARED_HISTORY.md#4-rin-and-ena-mediation-that-leaves-room-for-authorship) — **active provisional authority**
   - [`reviewed-individual-monograph` — Accepted individual monograph, Saitō Ena (V01–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-ENA_V01_V19_CHARACTER_MONOGRAPH.md) — **active provisional authority**
@@ -350,8 +352,10 @@ Reviewed analysis subjects in the `yuru-camp` namespace of the [Character Analys
   - _None._
 - Analytical coverage:
   - `camping-competence-ledger`: MANGA VOLUME: Camping competence ledger records table over the Japanese main manga V01–V19 source boundary. The subject's rows are distributed locatable entries in V03–V06, V08, V10, V12–V16 and V19, not a continuous reading; other volumes are not absence findings.; continuity `yuru-camp-manga`
+  - `food-ledger-table-d`: MANGA VOLUME: Food ledger Table D over the Japanese main manga V01–V15 source boundary. The subject's food acts are distributed locatable rows in V03, V04, V10 and V12–V15, not a continuous reading; pages not opened are not evidence of absence.; continuity `yuru-camp-manga`
   - `manga-v01-v19`: MANGA VOLUME 1–19 (inclusive); continuity `yuru-camp-manga`
 - Reviewed current evidence:
   - [`camping-competence-ledger` — Camping competence ledger, Chiaki's route, cooking, craft, planning and work rows (V03–V19)](../../series/yuru-camp/04%20Longitudinal%20Ledgers/YURUCAMP_CAMPING_COMPETENCE_AND_MATERIAL_CULTURE_LEDGER.md#domain-limited-competence-and-resource-records) — **active provisional authority**
+  - [`food-ledger-table-d` — Food ledger Table D, Chiaki's routine and characteristic food (V03–V15)](../../series/yuru-camp/04%20Longitudinal%20Ledgers/YURUCAMP_FOOD_RECIPROCITY_AND_HOSPITALITY_LEDGER_V01-V15.md#table-d--recipes-family-food-and-routine-dishes) — **active provisional authority**
   - [`reviewed-individual-monograph` — Accepted individual monograph, Ōgaki Chiaki (V01–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-CHIAKI_V01_V19_CHARACTER_MONOGRAPH.md) — **active provisional authority**
   - [`reviewed-synthesis-document04-chiaki` — Document04 shared character synthesis, §2 Ōgaki Chiaki (V01–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/04_OGAKI_CHIAKI_INUYAMA_AOI_AND_SAITOU_ENA.md) — **active provisional authority**
