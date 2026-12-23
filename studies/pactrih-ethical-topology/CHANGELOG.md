@@ -1,5 +1,12 @@
 # PACTRIH Study Changelog
 
+## 2026-12-23 — CSV v28 / Interactive Atlas v4
+
+- Publish Asamura Yuta (Days with My Stepsister LN, V01–V07) with P8 A7 C7 T2 R8 I2 H1.
+- Publish Ayase Saki (Days with My Stepsister LN, V01–V07) with P8 A7 C7 T2 R8 I2 H1.
+- Publish Aragaki Ayase (Oreimo LN, V01–V12) with P7 A3 C6 T2 R6.5 I5 H3.
+- Refit the PCA and Ward projection over 136 profiles. Among profiles already published, the cluster changes for 0 at k=8, 0 at k=10 and 0 at k=12.
+
 ## 2026-12-23 — Dataset v27 / Interactive Atlas v4
 
 - Publish Laios (Delicious in Dungeon manga, V01–V14) with P7 A6 C6 T4 R7 I3 H3.
