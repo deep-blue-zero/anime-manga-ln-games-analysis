@@ -2,7 +2,7 @@
 title: "Wandering Witch — Reading Boundary and Synthesis Register"
 artifact_id: WW_BOUNDARY_REGISTER
 artifact_type: reading_boundary_synthesis_register
-version: "1.15"
+version: "1.16"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -359,3 +359,4 @@ Append operation results with their actual input boundary. Preserve earlier hold
 | WW-BH-022 | 2026-12-23 | Coordinator divided the evidence, argument and revision register before the next volume, as WW-GR-0004 (4) requires: the revisions stand in [part 2](EVIDENCE_ARGUMENT_AND_REVISION_REGISTER_PART_02.md), an index in their old place | High-water mark WW-MAIN-V07; no analytical change; run active; no scope change |
 | WW-BH-023 | 2026-12-23 | Principal closeout of WW-TX-0008: set the closed values of its transaction row (state, entry declarations, exit frontier, dossier); the row added at admission was updated, not repeated; the V08 edges were written to [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md) of the atlas | High-water mark WW-MAIN-V08; next candidate WW-MAIN-V09; run active; no scope change; no new role gap; model cells and the coordinator's validation result in the record left for the coordinator |
 | WW-BH-024 | 2026-12-23 | Coordinator closeout of WW-TX-0008: filled the record's model cells and validation result, set verified quotation states in the V08 annex | High-water mark WW-MAIN-V08; next candidate WW-MAIN-V09; run active; no scope change |
+| WW-BH-025 | 2026-12-23 | Coordinator divided the persona ledger before the next volume, as WW-GR-0004 (4) requires: the state routes and the tie index stand in [part 2](PERSONA_RELATIONSHIP_AND_VOICE_LEDGER_PART_02.md) | High-water mark WW-MAIN-V08; no analytical change; run active; no scope change |
