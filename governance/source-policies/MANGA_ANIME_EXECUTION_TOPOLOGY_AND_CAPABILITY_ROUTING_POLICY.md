@@ -2,11 +2,11 @@
 title: Manga / Anime Execution Topology and Capability Routing Policy
 artifact_id: MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY
 artifact_type: execution_topology_capability_policy
-version: "1.4"
+version: "1.5"
 status: canonical
 scope: corpus-wide execution-stage allocation, capability verification, operator responsibilities, and multi-agent analytical participation in source readings
 created: 2026-09-13
-last_updated: 2026-12-05
+last_updated: 2026-12-23
 maintainer: ChatGPT + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
@@ -101,6 +101,8 @@ Select specialist responsibilities by source medium, analytical objectives, evid
 **Reduced configuration.** An unusually bounded unit may combine the specialist and review responsibilities in one separate independent context, only when genuine independence, source verification, review quality and the applicable acceptance criteria remain satisfied, and the reason is recorded in the unit's transaction record. An architecture may name unit types eligible for it, such as a recurring class of very short live-service units; each use still records its reason. A reduced configuration is not a waiver of independence: no substantive reading has less than a principal plus one genuinely independent, source-aware participant who both contributes and reviews.
 
 The project's architecture records its standing configuration (initiation Section 3.7). A unit may depart from that standing configuration with a recorded reason, but only to another configuration this section permits.
+
+Before contributors draft or review analytical prose, the principal communicates the applicable [handoff contract](MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md) section 15 requirements. Include them directly in detached assignments whose recipients cannot consult the repository. Share writing conventions without disclosing another reader's conclusions. The integrator checks the combined reading under section 15.6 using the existing transaction record.
 
 #### 4.1.3 Genuine independence
 
@@ -288,6 +290,10 @@ Changes to source fidelity, stage ownership, or promotion responsibility require
 - [O5] OpenAI Help Center, *File Uploads FAQ*, checked 2026-09-13: `https://help.openai.com/en/articles/8555545-file-uploads-faq`
 
 ## Changelog
+
+### v1.5 - 2026-12-23 - Analytical writing assignments
+
+Section 4.1.2 carries the writing standard into specialist assignments and integrated review.
 
 ### v1.4 - 2026-12-05 - GPU preference for local media processing
 
