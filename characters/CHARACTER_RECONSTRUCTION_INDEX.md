@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 376; `STALE` 19; `SUPERSEDED` 66
+- Recorded totals: `CANDIDATE` 375; `STALE` 20; `SUPERSEDED` 67
 
 ## Namespaces
 
@@ -55,7 +55,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`oreimo`](reconstruction_index/oreimo.md) | 5 | 5 |
 | [`peach-girl`](reconstruction_index/peach-girl.md) | 6 | 7 |
 | [`project-sekai`](reconstruction_index/project-sekai.md) | 9 | 10 |
-| [`psycho-pass`](reconstruction_index/psycho-pass.md) | 5 | 5 |
+| [`psycho-pass`](reconstruction_index/psycho-pass.md) | 5 | 6 |
 | [`re-zero`](reconstruction_index/re-zero.md) | 21 | 27 |
 | [`rent-a-girlfriend`](reconstruction_index/rent-a-girlfriend.md) | 3 | 3 |
 | [`sayonara-lara`](reconstruction_index/sayonara-lara.md) | 4 | 4 |
@@ -377,7 +377,8 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `project-sekai:tsukasa@game` | [`project-sekai-tsukasa-game-generation-2-package-20261116-02`](reconstruction_index/project-sekai.md#project-sekai-tsukasa-game-generation-2-package-20261116-02) | `CANDIDATE` | `B` | `58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a` |
 | `project-sekai:tsukasa@game` | [`project-sekai-tsukasa-game-generation-2-package-20261116-01`](reconstruction_index/project-sekai.md#project-sekai-tsukasa-game-generation-2-package-20261116-01) | `SUPERSEDED` | `B` | `6fca4fab304d77d2c3d448e67b995fea480c37b0` |
 | `psycho-pass:ginoza-nobuchika@anime` | [`psycho-pass-ginoza-nobuchika-anime-s01ne-readings-20261204-01`](reconstruction_index/psycho-pass.md#psycho-pass-ginoza-nobuchika-anime-s01ne-readings-20261204-01) | `CANDIDATE` | `C` | `dd3fad3614a39e1346b92d56b8fd8eb6e3586732` |
-| `psycho-pass:kogami-shinya@anime` | [`psycho-pass-kogami-shinya-anime-s01ne-readings-20261221-01`](reconstruction_index/psycho-pass.md#psycho-pass-kogami-shinya-anime-s01ne-readings-20261221-01) | `CANDIDATE` | `B` | `4f7ca02121bff15f9e81ee3b7e252ca155b16cbe` |
+| `psycho-pass:kogami-shinya@anime` | [`psycho-pass-kogami-shinya-anime-s01ne-readings-20261223-01`](reconstruction_index/psycho-pass.md#psycho-pass-kogami-shinya-anime-s01ne-readings-20261223-01) | `CANDIDATE` | `B` | `45642414b07ceb59f5589574c2fbaf844e2caae2` |
+| `psycho-pass:kogami-shinya@anime` | [`psycho-pass-kogami-shinya-anime-s01ne-readings-20261221-01`](reconstruction_index/psycho-pass.md#psycho-pass-kogami-shinya-anime-s01ne-readings-20261221-01) | `SUPERSEDED` | `B` | `4f7ca02121bff15f9e81ee3b7e252ca155b16cbe` |
 | `psycho-pass:makishima-shogo@anime` | [`psycho-pass-makishima-shogo-anime-s01ne-readings-20261221-01`](reconstruction_index/psycho-pass.md#psycho-pass-makishima-shogo-anime-s01ne-readings-20261221-01) | `CANDIDATE` | `C` | `b9533107a57f7a7f235e87e1294d190256e32beb` |
 | `psycho-pass:masaoka-tomomi@anime` | [`psycho-pass-masaoka-tomomi-anime-s01ne-readings-20261204-01`](reconstruction_index/psycho-pass.md#psycho-pass-masaoka-tomomi-anime-s01ne-readings-20261204-01) | `CANDIDATE` | `C` | `d52f5e3266774751c9d00df5f19c4115c9e3f8c8` |
 | `psycho-pass:tsunemori-akane@anime` | [`psycho-pass-tsunemori-akane-anime-s01ne-readings-20261203-01`](reconstruction_index/psycho-pass.md#psycho-pass-tsunemori-akane-anime-s01ne-readings-20261203-01) | `CANDIDATE` | `B` | `fbd2c92646d0e1098208776c6625c8648d10d0c5` |
@@ -536,7 +537,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `uma-musume:tm-opera-o@road-to-the-top-film` | [`uma-musume-tm-opera-o-road-to-the-top-film-monograph-ledgers-20261222-01`](reconstruction_index/uma-musume.md#uma-musume-tm-opera-o-road-to-the-top-film-monograph-ledgers-20261222-01) | `CANDIDATE` | `C` | `762cf71358e3b36655dc6496066e785c58edba24` |
 | `wuthering-waves:augusta@game` | [`wuthering-waves-augusta-game-pre-av-deep-dive-20261119-01`](reconstruction_index/wuthering-waves.md#wuthering-waves-augusta-game-pre-av-deep-dive-20261119-01) | `CANDIDATE` | `C` | `cc0e909015692aa29cc1629031e516a4824ddc74` |
 | `wuthering-waves:iuno@game` | [`wuthering-waves-iuno-game-pre-av-deep-dive-20261119-01`](reconstruction_index/wuthering-waves.md#wuthering-waves-iuno-game-pre-av-deep-dive-20261119-01) | `CANDIDATE` | `C` | `75f290763feaa7bfef41770ed3991e4245358905` |
-| `yuru-camp:inuyama-aoi@manga` | [`yuru-camp-inuyama-aoi-manga-monograph-doc04-doc05-20261222-01`](reconstruction_index/yuru-camp.md#yuru-camp-inuyama-aoi-manga-monograph-doc04-doc05-20261222-01) | `CANDIDATE` | `B` | `762cf71358e3b36655dc6496066e785c58edba24` |
+| `yuru-camp:inuyama-aoi@manga` | [`yuru-camp-inuyama-aoi-manga-monograph-doc04-doc05-20261222-01`](reconstruction_index/yuru-camp.md#yuru-camp-inuyama-aoi-manga-monograph-doc04-doc05-20261222-01) | `STALE` | `B` | `762cf71358e3b36655dc6496066e785c58edba24` |
 | `yuru-camp:inuyama-aoi@manga` | [`yuru-camp-inuyama-aoi-manga-document04-20261123-01`](reconstruction_index/yuru-camp.md#yuru-camp-inuyama-aoi-manga-document04-20261123-01) | `SUPERSEDED` | `C` | `7784263021a705eb404494d08711dfc22a6f8d89` |
 | `yuru-camp:kagamihara-nadeshiko@manga` | [`yuru-camp-kagamihara-nadeshiko-manga-document03-20261116-01`](reconstruction_index/yuru-camp.md#yuru-camp-kagamihara-nadeshiko-manga-document03-20261116-01) | `STALE` | `C` | `51d0e99d78a1f60d8d1551a03c58f8e7291e2b27` |
 | `yuru-camp:shima-rin@manga` | [`yuru-camp-shima-rin-manga-v01-v19-synthesis-20261025-01`](reconstruction_index/yuru-camp.md#yuru-camp-shima-rin-manga-v01-v19-synthesis-20261025-01) | `STALE` | `D` | `7a78b2072ed6a322d3c90cf0cedf511685d3e1e8` |
