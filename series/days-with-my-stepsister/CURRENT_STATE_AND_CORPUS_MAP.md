@@ -1,0 +1,83 @@
+---
+title: "Days with My Stepsister — Current State and Corpus Map"
+artifact_id: GIMAI_CURRENT_STATE
+artifact_type: current_state_and_corpus_map
+version: "1.0"
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+authority_generation: GIMAI-INITIAL
+authority_scope: "Current routing, lock and run state; literary findings live in the readings and ledgers"
+source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and commentary excluded"
+created: 2026-12-22
+last_updated: 2026-12-22
+project_initialization:
+  status: canonical
+  architecture_lifecycle: INITIAL
+  governing_method: GIMAI_ANALYTICAL_METHOD.md
+  synthesis_architecture: GIMAI_SYNTHESIS_ARCHITECTURE.md
+  method_status: canonical
+  architecture_status: canonical
+  source_reconnaissance_complete: true
+  required_day_one_infrastructure_initialized: true
+  required_ledgers_initialized: true
+  required_day_one_infrastructure:
+    - GIMAI_SOURCE_INVENTORY_AND_LOCK.md
+    - GIMAI_CHRONOLOGY_AND_KNOWLEDGE_LEDGER.md
+    - GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md
+    - GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md
+    - GIMAI_TRANSACTION_AND_READINESS_REGISTER.md
+  sequential_analysis_lock: OPEN
+  next_permitted_operation: V01
+sequential_execution:
+  run_id: GIMAI-RUN-01
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: V01
+  terminal_boundary: V18
+  committed_high_water_mark: NONE
+  next_candidate_operation: V01
+  confirmation_between_units: false
+  run_state: active
+recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
+do_not_use_as_literary_evidence: true
+---
+
+
+# Days with My Stepsister: current entrypoint
+
+Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/days-with-my-stepsister/`. Original-language light-novel project.
+
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `GIMAI-RUN-01` is active: a continuous sequential reading of V01 through V18, one volume per transaction. No unit has been accepted. The next operation is V01.
+
+## Read in this order
+
+1. This file.
+2. [Analytical method](GIMAI_ANALYTICAL_METHOD.md): how a unit is read.
+3. [Synthesis architecture](GIMAI_SYNTHESIS_ARCHITECTURE.md): what the readings build, who takes part, and when a unit is closed.
+4. [Source inventory and lock](GIMAI_SOURCE_INVENTORY_AND_LOCK.md): witnesses, locators, side-story admission points.
+5. The ledgers needed for the task: [chronology and knowledge](GIMAI_CHRONOLOGY_AND_KNOWLEDGE_LEDGER.md), [character, relationship and voice](GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md), [claims and forecasts](GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md).
+6. [Transaction and readiness register](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md): authorization, decisions, transactions, open obligations.
+
+## Run scope
+
+| Term | Value |
+|---|---|
+| Units | V01 to V18 in numeric order, one atomic transaction each |
+| Side volume | Two stories of AD, `AD-S14` in the V08 transaction and `AD-S16` in the V13 transaction; the author's essays in AD together in the V18 transaction. See the [admission table](GIMAI_SOURCE_INVENTORY_AND_LOCK.md#side-volume-admission-of-another-days) |
+| Not included | Adaptations, web and YouTube material, translations, commentary, monographs, specialist studies, full synthesis |
+| Stops | V18 closed; owner interruption; a genuine blocker; exhausted execution allowance |
+
+An interrupted run resumes from the committed high-water mark in this file's front matter, after checking that the reading, record and ledger rows for that unit exist. Unfinished work on the next unit is not evidence of completion.
+
+## Execution profile
+
+| Field | Recorded state, 2026-12-22 |
+|---|---|
+| Arrangement | `LOCAL_ONLY`, with separately initialized agent contexts for principal, specialists and reviewer |
+| Text | Verified: Japanese prose with ruby, emphasis, blank paragraphs and stable paragraph ordinals extracted from every witness |
+| Still image | Verified: an illustration of V01 opened and described by the coordinator. Each principal records which images were opened |
+| Audio and video | Not needed |
+| Independent contexts | Verified: a separate context read the source without the coordinator's working state |
+| Model and effort | Recorded per transaction, only as observed |
