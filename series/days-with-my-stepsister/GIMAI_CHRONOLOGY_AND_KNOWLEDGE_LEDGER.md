@@ -17,9 +17,9 @@ last_updated: 2026-12-23
 
 # Chronology and knowledge ledger
 
-Rules are in the [method](GIMAI_ANALYTICAL_METHOD.md), sections 2 and 3. Story time and disclosure position are separate columns throughout. Accepted boundary: V06, entered 2026-12-23.
+Rules are in the [method](GIMAI_ANALYTICAL_METHOD.md), sections 2 and 3. Story time and disclosure position are separate columns throughout. Accepted boundary: V07, entered 2026-12-23.
 
-Rows folded after V06 are in English; other rows stay in the Japanese in which they were accepted until they next change, and new entries are in English from V07. Where a folded row gives a statement without a locator, or says that a passage is cited in the row history, the locator is still valid: it stands in that row's entry in the history whose reason begins "Folded after V06".
+Rows folded after V06 are in English; other rows stay in the Japanese in which they were accepted until they next change, and new entries are in English from V07. Where a folded row gives a statement without a locator, or says that a passage is cited in the row history, the locator is still valid: it stands in that row's entry in the history whose reason begins "Folded after V06". Rows changed at V07 shorten older detail in the same way; it stands in the entries whose reason begins "V07".
 
 ## Story calendar
 
@@ -85,6 +85,16 @@ Rows folded after V06 are in English; other rows stay in the Japanese in which t
 | GK-131 | 1月1日（金） | STATED | 二人で湖へ行く。夜、悠太が祖父の前で弁護し、沙季が立ち聞きする | 〔V06-017-P154–P156、V06-017-P194–P219、V06-018-P16–P22〕 | 帰りは二日と推定する〔V06-013-P6〕 |
 | GK-132 | 11月1日から序章まで、12月14日から18日、21日から23日、25日から30日 | DERIVED | ほとんど語られない | 〔V06-002-P61〕 | 十八日は、真綾が沙季を誘ったとだけ知れる〔V06-008-P66〕 |
 | GK-133 | 三が日を過ぎた冬休みの朝からの一週間 | UNCERTAIN（日） | 特典『睦月の７日間』。米を買いに行き、餅を食べ続ける | 〔V06-022-P1、V06-022-P20–P21、V06-022-P44–P49〕 | 長野から戻った後である〔V06-022-P21、V06-022-P30〕。沙季は「浅村くん」と呼ぶ〔V06-022-P22〕 |
+| GK-154 | January, after the winter vacation, to February 11; February 13 and 15 | DERIVED | Not narrated. Known from later mention: since the second half of January Saki has taken long shifts on days off, and for about a month she has practiced listening and speaking in English | 〔V07-003-P183、V07-005-P161〕 | Weekdays run on correctly from V06: January 1 is a Friday, February 12 a Friday |
+| GK-155 | February 12 (Friday) | STATED | Maru jokes about couples; Yuta recalls New Year's night. After school Saki gives him handmade chocolate with Maaya beside her | 〔V07-002-P3、V07-002-P61–P65、V07-002-P70–P123〕 | The defense of New Year's Day was told in V06 |
+| GK-156 | February 14 (Sunday) | STATED | Akiko gives her chocolates. Taichi drives Saki to work, ten to six; Yuta has cram school and then works with Shiori. Late in the evening come the obligation chocolate and the chili | 〔V07-003-P3–P326、V07-004-P5–P204〕 | Their shifts hardly overlap on such days 〔V07-003-P183–P184〕 |
+| GK-157 | February 16 (Tuesday) | STATED | Last school day before the trip. Saki visits an embassy after school. Supper in English; at night the two kiss in her room | 〔V07-005-P115、V07-006-P127、V07-005-P248–P284〕 | After nine in the evening 〔V07-005-P235〕 |
+| GK-158 | February 17 (Wednesday), day 1 of the trip | STATED | Up at four, train at half past five, flight at nine. Singapore, a museum, the hotel. In the evening neither writes to the other | 〔V07-007-P4–P40、V07-007-P332–P353、V07-008-P136–P147〕 | One hour's difference in time 〔V07-007-P178–P179〕 |
+| GK-159 | February 18 (Thursday), day 2 | STATED | The two groups meet at the zoo and stay together. At supper Melissa speaks to Saki, and later at the hotel shop. Maaya learns of the romance in the bath. At night two plain messages | 〔V07-009-P66、V07-010-P163–P172、V07-010-P433–P499〕 | Yuta's second message goes out at about half past ten 〔V07-009-P374〕 |
+| GK-160 | February 19 (Friday), day 3, by day | STATED | Saki is at the park with friends. Yuta wakes to an empty battery, looks for a present and buys two key rings. Yuka Makihara (牧原由香), of the class next to his, has collapsed; he, Yoshida and the leader of her group take her back to the hotel. She says that she can walk, and Yoshida carries her | 〔V07-011-P103–P118、V07-012-P12–P13、V07-012-P118–P189〕 | She leaves for the beach a little after three; where that falls in his account is not told. The hours on his side do not add up to the time of sunset without a long search; the text does not say how long it was |
+| GK-161 | February 19, until sunset at about 19:20 | STATED for the sunset 〔V07-011-P233〕 | He sees her two messages at the hotel and leaves in a taxi. She writes that she would like him to come; he runs. The complaint, the embrace and the kiss on the bridge. On the way back they decide to stop hiding in unnatural ways | 〔V07-012-P198–P216、V07-012-P239–P243、V07-013-P43–P45〕 | Order: he has set out before the last message is sent |
+| GK-162 | February 20 (Saturday), day 4 | STATED | Flight home. She sleeps on his shoulder in the train. Neither is shown telling the other what it meant. They greet both parents at the door in one voice | 〔V07-013-P76–P95、V07-014-P18–P53〕 | Taichi has a day off; Akiko has not yet left for work 〔V07-014-P45〕 |
+| GK-163 | A morning of the spring equinox, and the next day | UNCERTAIN (date) | Bonus story. Late snow; Saki has overslept and the others have made breakfast | 〔V07-017-P1–P14、V07-017-P48〕 | Called a holiday and followed at once by a school day, which does not fit a year whose February 14 is a Sunday. Placed after the trip by the season only |
 
 ## Narrating positions
 
@@ -120,6 +130,12 @@ Rows folded after V06 are in English; other rows stay in the Japanese in which t
 | V06-003、005、007、009、011、013、015、017 | 悠太 | 日付つき一人称 | おおむね当日の知識。後からの視点を匂わせる文がある | 〔V06-009-P207、V06-013-P630〕 |
 | V06-004、006、008、010、012、016、018 | 沙季 | 日付つき一人称。日記とは示されない | 当日の現在から動く。最後の節は、悠太の節の終わりより先へ進む | 〔V06-004-P164、V06-018-P56〕 |
 | V06-022 | 悠太 | 日付のない一人称短編 | 不明 | 〔V06-022-P1〕 |
+| V07-001 | A voice without a name | Epigraph | Unknown | 〔V07-001-P4〕 |
+| V07-002 | Yuta | First person, dated in the text | The day itself, with a memory of New Year's night | 〔V07-002-P3、V07-002-P61–P65〕 |
+| V07-003、005、007、009、012、013 | Yuta | First person under a date | Mostly what he knew that day. A few sentences look back from some days later | 〔V07-003-P25、V07-007-P45、V07-012-P289〕 |
+| V07-004、006、008、010、011、014 | Saki | First person under a date. Not shown to be a diary | Mostly the present of the day. Once she explains to an outsider who is meant | 〔V07-006-P136、V07-010-P515〕 |
+| V07-011 before V07-012 | Saki, then Yuta | On February 19 her section stands first, as on September 26 | The reader waits with her and learns the cause afterward | 〔V07-011-P1、V07-012-P1、V04-011-P3〕 |
+| V07-017 | Saki | First person without a date | Unknown | 〔V07-017-P1–P4〕 |
 
 ## Overlapping accounts
 
@@ -164,6 +180,9 @@ Rows folded after V06 are in English; other rows stay in the Japanese in which t
 | GK-137 | 二十四日の居間 | 悠太〔V06-011-P112–P116〕、沙季〔V06-012-P153–P155〕 | 並んで座り、映画が流れる | 悠太：間の距離への迷い | 沙季は隣に座ったとだけ書く |
 | GK-138 | 31 December in Nagano | Yuta 〔V06-013-P514–P530、V06-013-P618–P630〕, Saki 〔V06-016-P84–P90〕 | The joke about marriage 〔V06-013-P274–P279、V06-016-P49–P54〕, playing with the children, the word 「次」 ("next time") | Yuta: the making up that Mika asked for. Saki: that she was glad of the "next time" 〔V06-016-P110–P113〕, and her prayer | Yuta thinks he hid how much the joke shook him; Saki sees through him 〔V06-013-P279、V06-016-P54〕. What happened when they were asked to make up cannot be settled from either account |
 | GK-139 | 元日の夜 | 悠太〔V06-017-P173–P232〕、沙季〔V06-018-P15–P56〕 | 祖父の前の弁護 | 悠太：祖父の言葉の全体。沙季：立ち聞き、触れること、礼 | 悠太の節は、沙季に触れられたことを語らない |
+| GK-164 | The night of New Year's Day, told again | Saki 〔V06-018-P53–P56〕, Yuta 〔V07-002-P61–P65〕 | She touches him and thanks him as 「悠太くん」 | Saki: that he hesitantly called her name in return. Yuta: that he found it risky and unlike her, and dear | He says that she said nothing more and went back to her bedding, and leaves out his answer |
+| GK-165 | The kiss of February 16 | Yuta 〔V07-005-P255–P284〕, Saki 〔V07-006-P199–P213〕 | She fetches him, both say that they want to, they kiss | Yuta: the words of both. Saki: her fear of using him, and that she was reluctant to part | He takes the pressure of her fingers for a signal to stop; she had not meant it. No scene shows her telling him of the fear, or him learning of it |
+| GK-166 | The bridge on February 19 | Saki 〔V07-011-P316–P328〕, Yuta 〔V07-012-P262–P291〕 | His apology, "I waited so much", the embrace, "I'm happy to see you" | Saki: that his face twisted and that she saw her mother's in it. Yuta: that she called it unfair to throw only her feelings at him, that he welcomed it, and the kiss | Her section does not mention the kiss, then or on the way home. The words between the complaint and the embrace differ |
 
 ## Knowledge states
 
@@ -219,12 +238,18 @@ One row per consequential fact. "Reader" is the reader of the main text in discl
 | GK-145 | 悠太は、亜季子が再婚を後悔しないかと恐れている（SELF_REPORT） | V06-002 | 悠太。沙季：本人から〔V06-002-P107–P117〕 | 太一と亜季子：知る場面はない。沙季が、母の正直な言葉〔V06-012-P96–P98〕と、母が太一には愚痴を言い、娘には見せてこなかったこと〔V05-010-P122–P127〕を、悠太に言う場面はない | 沙季が渡さない理由は不明 |
 | GK-146 | 悠太は、実母の様子を見たくなくて湖を見つけた。実母は浮気の相手と再婚した（SELF_REPORT） | V06-017 | 悠太〔V06-017-P101、V06-017-P179〕 | 沙季：偶然の暇つぶしだと聞く〔V06-017-P99–P102〕 | 悠太が言う場面はない（GF-035） |
 | GK-147 | 腕輪は亜季子の贈り物である。腕時計は両親からとみられるが、手紙の書き手の名は出ない | V06-011、V06-012 | 沙季〔V06-012-P176–P188〕、悠太〔V06-011-P254–P261〕 | 悠太：腕輪の由来を聞かない〔V06-017-P148–P153〕。時計のことを沙季に話す場面もない | 話す場面はない |
-| GK-148 | 悠太は、祖父の前で、亜季子と沙季を弁護した | V06-017 | 祖父母、太一〔V06-017-P194–P219〕。沙季：襖越しに途中から聞く〔V06-018-P16–P22〕 | 悠太：聞かれたと知る場面はない。亜季子：知る場面はない | 沙季が悠太に言う場面はない（GF-033） |
+| GK-148 | Yuta defended Akiko and Saki before his grandfather | V06-017 | The grandparents and Taichi 〔V06-017-P194–P219〕. Saki: through the sliding door, from partway on 〔V06-018-P16–P22〕. Yuta knows by February 12 that she had heard him; how he learned it is not told 〔V07-002-P62〕 | Akiko: no scene shows her learning of it | No scene shows Saki telling him that she had heard (GF-033) |
 | GK-149 | 二十日の外食は二人だけだった | V06-007 | 悠太と沙季 | 太一と亜季子：勤め先の人たちとの会だと聞く〔V06-007-P105–P108〕。亜季子は沙季の好物を教える〔V06-007-P109–P111〕 | 沙季は、許可を取った食事だと語る〔V06-008-P115〕 |
 | GK-150 | Saki intends to become independent once she is out of high school | V06-012 | Akiko: has seen through her 〔V06-012-P183〕. Yuta: that she wants to be independent, from Saki herself on 8 and 9 June 〔V01-005-P481–P487〕; in August from Akiko as well, who expects Saki to leave home at graduation, in about two years 〔V03-010-P50〕; in September he thinks he remembers Saki saying that she would live alone after graduating 〔V04-003-P160〕 | Saki: no scene shows her learning that Akiko talked to Yuta about it. Yuta told her in August that he understands she wants to be independent 〔V03-006-P462〕. Taichi: no scene shows him learning of it | By Saki's account she had never, as far as she knew, said so plainly to her mother 〔V06-012-P184〕 |
 | GK-151 | 沙季は映画で泣いた。ビーフシチューは両親の離婚の日の味だった | V06-010 | 沙季〔V06-010-P100–P107、V06-010-P147–P154〕。悠太：涙だけは見ている〔V06-009-P199–P201〕 | 悠太：幼い頃に近所の店で気に入った味だとは、亜季子と沙季から聞く〔V06-007-P101、V06-009-P118〕。離婚の日の味だと知る場面はない | 話す場面はない。映画の後の帰り道は描かれない |
 | GK-152 | 十九日の昼、沙季と真綾は、予備校を出る悠太を店から見た | V06-008 | 沙季と真綾〔V06-008-P41–P50〕 | 悠太：手を振る真綾に気づかない〔V06-008-P50–P53〕。後で聞く場面はない | 話す場面はない |
-| GK-153 | 悠太には、恋人とは断言しない、特別な相手がいる | V05-009 | 藤波：十月に悠太から、恋人ではないが前に進んだと聞く〔V05-009-P73–P79〕。十二月には「例のカノジョさん」と呼ぶ〔V06-005-P37〕 | 藤波：相手が義妹だと聞く場面はない | 悠太は正さない〔V06-005-P38〕 |
+| GK-153 | Yuta has someone special, whom he does not call a girlfriend outright | V05-009 | Fujinami: hears from Yuta in October that they are not lovers but have moved forward 〔V05-009-P73–P79〕; in December she speaks of "that girlfriend of yours" 〔V06-005-P37〕. Maru: writes of "everyone who has a lover" on February 19 〔V07-012-P248〕 | Fujinami: no scene shows her learning that the person is his stepsister | He does not correct Fujinami. On the plane he no longer denies it to Maru |
+| GK-167 | Saki was jealous of Yuta's evening with Shiori on February 14 (SELF_REPORT) | V07-004 | Saki 〔V07-004-P143–P144〕 | Yuta: the odd act stays a riddle 〔V07-003-P326〕. Shiori: jokes about a jealous little sister, and is not shown to know | No scene shows it told |
+| GK-168 | Maaya and Maru arrange that the two groups meet at the zoo | V07-009, V07-010 | Maaya and Maru. Saki: from Maaya on that morning 〔V07-010-P4–P19〕; of Maru's part in it, by inference 〔V07-010-P496〕 | Yuta: takes her puzzled face for surprise at meeting him; thinks of an arrangement and gives the thought up 〔V07-009-P168–P176〕. He does not learn what her remark about the sloth meant, that time passes slowly and easily with him 〔V07-010-P87〕 | Whether it was done for the couple nobody says |
+| GK-169 | Yuta and Saki love each other: who has been told, or knows | V04 onward | Maaya: from Saki, on the night of the 18th 〔V07-010-P435–P450〕. Maru: by the 19th, by a way that is not told 〔V07-012-P248〕. Yuta: from Saki, that Maaya knows 〔V07-013-P43〕 | Taichi and Akiko: not told in any scene. Ryoko Sato: hears only that Saki has an older brother. Shinjo and Kudo: as in V05 | The two mean not to hide it in unnatural ways |
+| GK-170 | Melissa asked Saki which of the boys were her lovers, and she denied having any | V07-010 | Saki and Melissa 〔V07-010-P163–P172〕 | Yuta: sees a clap on the shoulder and a wry smile 〔V07-009-P316〕 | No scene shows it told |
+| GK-171 | Saki held back on the 19th because she feared to sound like her birth father (SELF_REPORT) | V07-011 | Saki 〔V07-011-P42–P61〕 | Yuta: notes only that he has read her message 〔V07-012-P116〕 | No scene shows it told |
+| GK-172 | Why Yuta was late: a present, a sick girl, no message sent | V07-012 | Yuta. Maru, Yoshida and Makihara know of the way to the hotel 〔V07-012-P158–P189〕; Maru also suggested the present 〔V07-012-P91–P99〕 | Saki: takes it that he had a reason 〔V07-011-P316〕 | No scene shows it told (GQ-039) |
 
 ## Row history
 
@@ -311,3 +336,11 @@ Wording of accepted rows that was replaced, kept as it stood. The findings behin
 | 2026-12-23 | GK-150 | Who knows, since when, by what means | 亜季子：見抜いている〔V06-012-P183〕。悠太：自立したいことは、六月に沙季本人から〔V01-005-P481–P487、V01-006-P340〕。八月に亜季子からも、卒業までだと聞く〔V03-010-P50〕。九月には、卒業したら一人暮らしをすると沙季が言っていた気がすると思い返す〔V04-003-P160〕 | Folded after V06 and put into English; meaning unchanged |
 | 2026-12-23 | GK-150 | Who does not know or is mistaken | 沙季：亜季子が悠太に話したことを知る場面はない。独立したいのはわかっていると、悠太から八月に言われている〔V03-006-P462〕。太一：知る場面はない | Folded after V06 and put into English; meaning unchanged |
 | 2026-12-23 | GK-150 | Status | 母には、はっきり言ったことがないはずだと沙季は言う〔V06-012-P184〕 | Folded after V06 and put into English; meaning unchanged |
+| 2026-12-23 | GK-148 | Fact | 悠太は、祖父の前で、亜季子と沙季を弁護した | V07: Yuta knows that he was overheard; put into English |
+| 2026-12-23 | GK-148 | Who knows, since when, by what means | 祖父母、太一〔V06-017-P194–P219〕。沙季：襖越しに途中から聞く〔V06-018-P16–P22〕 | V07: Yuta knows that he was overheard; put into English |
+| 2026-12-23 | GK-148 | Who does not know or is mistaken | 悠太：聞かれたと知る場面はない。亜季子：知る場面はない | V07: Yuta knows that he was overheard; put into English |
+| 2026-12-23 | GK-148 | Status | 沙季が悠太に言う場面はない（GF-033） | V07: Yuta knows that he was overheard; put into English |
+| 2026-12-23 | GK-153 | Fact | 悠太には、恋人とは断言しない、特別な相手がいる | V07: Maru speaks of a lover; put into English |
+| 2026-12-23 | GK-153 | Who knows, since when, by what means | 藤波：十月に悠太から、恋人ではないが前に進んだと聞く〔V05-009-P73–P79〕。十二月には「例のカノジョさん」と呼ぶ〔V06-005-P37〕 | V07: Maru speaks of a lover; put into English |
+| 2026-12-23 | GK-153 | Who does not know or is mistaken | 藤波：相手が義妹だと聞く場面はない | V07: Maru speaks of a lover; put into English |
+| 2026-12-23 | GK-153 | Status | 悠太は正さない〔V06-005-P38〕 | V07: Maru speaks of a lover; put into English |

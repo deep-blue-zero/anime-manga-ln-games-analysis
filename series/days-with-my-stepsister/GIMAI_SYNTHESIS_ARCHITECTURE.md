@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Synthesis and Corpus Architecture"
 artifact_id: GIMAI_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -108,7 +108,7 @@ A unit is marked accepted only when the conditions of the recheck are closed. A 
 
 Claims have stable identifiers `GC-nnn`; forecasts `GF-nnn`; chronology entries `GK-nnn`; people `GP-nnn`; directed ties `GR-nnn`; agreements `GA-nnn`; open questions `GQ-nnn`; ordinary-life rows `GL-nnn`; voice rows `GV-nnn`. Identifiers are never reused. A frozen reading is corrected by a dated entry in the claim register, or by an attributable erratum, never by editing it. Current interpretation is the latest state in the register, with the earlier wording kept.
 
-From V03 a ledger row states the current position, with at most three locators in a cell. A volume adds to an existing row only when its state, its confidence or its strongest rival changes, or when a fact in it does. Wording and evidence that are replaced move unchanged to the dated history of the same file. Ordinary-life and voice rows are kept one to a person and subject, and secondary people receive such rows, and tie rows, whenever a reading develops them. Longer rows from V01 and V02 are folded in this way at V06, V12 and V18 at the latest.
+From V03 a ledger row states the current position, with at most three locators in a cell. A cell may hold four or five where each carries something the others do not: a different person, date or half of a claim, an exception, or a passage restored at a review. A cell that would need more is split or folded. A volume adds to an existing row only when its state, its confidence or its strongest rival changes, or when a fact in it does. Wording and evidence that are replaced move unchanged to the dated history of the same file. Ordinary-life and voice rows are kept one to a person and subject, and secondary people receive such rows, and tie rows, whenever a reading develops them. Longer rows from V01 and V02 are folded in this way at V06, V12 and V18 at the latest.
 
 From V07 a registered weakening condition is treated as a test, like a frozen forecast. For every live claim a volume bears on, the result is entered against the wording as registered: met, partly met, not met or not testable. A result that is met bears on the claim's state and confidence. Only then may a better condition be registered, dated and in force from the next unit. A condition is never dropped or reworded because it turned out to be met.
 
@@ -150,3 +150,4 @@ A ledger or specialist is added when a dimension recurs, accumulates evidence of
 - 1.0, 2026-12-22: initial architecture.
 - 1.1, 2026-12-22: amendments from the review after V02 to sections 5 (targeted searches of admitted units), 6 (tests before review, recheck of corrections, condition for acceptance) and 7 (open questions, new identifiers, length and history of ledger rows). In force from V03. The method is unchanged. Section 6, step 7 now sets out how a side story is closed, and section 2 excludes external commentary only, following a review of the published foundation.
 - 1.2, 2026-12-23: amendments from the checkpoint after V06 to section 7 (results of registered weakening conditions) and section 6, step 3 (search backward before a row is frozen; forecasts that a subject will not come up). In force from V07. The method is unchanged.
+- 1.3, 2026-12-23: section 7 allows four or five locators in a cell under a stated condition. When the rows were folded after V06, 29 cells kept four or five so that no support was lost; the rule had no such exception.
