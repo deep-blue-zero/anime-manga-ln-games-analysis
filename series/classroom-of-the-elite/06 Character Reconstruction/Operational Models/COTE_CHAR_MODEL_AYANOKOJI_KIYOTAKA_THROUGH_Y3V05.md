@@ -2,11 +2,11 @@
 title: "Ayanokōji Kiyotaka: reconstruction model through Year 3 Volume 5"
 series: "Classroom of the Elite / ようこそ実力至上主義の教室へ"
 artifact_type: character_reconstruction_model
-status: active_provisional
-authority_state: accepted_at_boundary_Y3V05
+status: superseded
+authority_state: superseded_at_same_boundary_by_correction
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: ["series/classroom-of-the-elite/06 Character Reconstruction/Operational Models/COTE_CHAR_MODEL_AYANOKOJI_KIYOTAKA_THROUGH_Y3V05_V1_1.md"]
+do_not_use_as_current_authority: true
 character_id: COTE_CHAR_AYANOKOJI_KIYOTAKA
 source_boundary: Y3V05
 model_version: '1.0'
