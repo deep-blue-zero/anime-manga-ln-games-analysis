@@ -2,16 +2,16 @@
 title: "Wandering Witch — Reading Boundary and Synthesis Register"
 artifact_id: WW_BOUNDARY_REGISTER
 artifact_type: reading_boundary_synthesis_register
-version: "1.6"
+version: "1.7"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Transaction, gate, dependency, role-gap and handoff records; literary findings live in the readings and other registers"
-source_boundary: "Run WW-RUN-20261211-A active over Japanese main volumes 01–25; WW-TX-0001 closed at the end of WW-MAIN-V01; WW-TX-0002 closed at the end of WW-MAIN-V02; WW-TX-0003 closed at the end of WW-MAIN-V03; WW-TX-0004 closed at the end of WW-MAIN-V04; main volumes 05–25 unopened; 2014 Upper and Lower editions unadmitted"
+source_boundary: "Run WW-RUN-20261211-A active over Japanese main volumes 01–25; WW-TX-0001 closed at the end of WW-MAIN-V01; WW-TX-0002 closed at the end of WW-MAIN-V02; WW-TX-0003 closed at the end of WW-MAIN-V03; WW-TX-0004 closed at the end of WW-MAIN-V04; WW-TX-0005 closed at the end of WW-MAIN-V05; main volumes 06–25 unopened; 2014 Upper and Lower editions unadmitted"
 created: 2026-11-07
-last_updated: 2026-12-21
+last_updated: 2026-12-23
 ---
 
 # Reading boundary and synthesis register
@@ -276,6 +276,7 @@ The table above is the initialized state and is kept as written. Dependency stat
 | WW-TX-0002 | `WW-MAIN-V02`, `WW-WV-0002` | CLOSED | End of WW-MAIN-V01 (s035) as closed by WW-TX-0001: the V01 reading, annex and cumulative rows, and the V01 forecasts WW-F-0301 to 0320. V02 not read before admission. Each participant declared its outside familiarity under method section 11; one specialist (S-RECUR) declared that it may have met later volumes; the declarations and the deviations are in sections 2 and 10 of the record | End of WW-MAIN-V02 (s038): 39 of 39 spine members read, 30 of 30 images opened; questions and forecasts WW-F-0601 to 0613 frozen (2026-12-21); no later volume opened | [transaction record](transactions/WW-TX-0002/WW_TX_0002_TRANSACTION_RECORD.md) |
 | WW-TX-0003 | `WW-MAIN-V03`, `WW-WV-0003` | CLOSED | End of WW-MAIN-V02 (s038) as closed by WW-TX-0002: the V01 and V02 readings, annexes and cumulative rows, the forecasts WW-F-0301 to 0320 and 0601 to 0613, and the mechanics adopted in WW-GR-0004. V03 not read before admission. Each participant declared its outside familiarity under method section 11; the declarations and the deviations are in sections 2 and 10 of the record. This row was not added at admission, as WW-GR-0004 (8) requires; the principal appended it at closeout | End of WW-MAIN-V03 (s037): 38 of 38 spine members read, 28 of 28 images opened; questions and forecasts WW-F-0901 to 0910 frozen (2026-12-21); no later volume opened | [transaction record](transactions/WW-TX-0003/WW_TX_0003_TRANSACTION_RECORD.md) |
 | WW-TX-0004 | `WW-MAIN-V04`, `WW-WV-0004` | CLOSED | End of WW-MAIN-V03 (s037) as closed by WW-TX-0003: the V01 to V03 readings, annexes and cumulative rows, the forecasts still open, and the mechanics adopted in WW-GR-0004. V04 not read before admission. Each participant declared its outside familiarity under method section 11; the declarations and the deviations are in sections 2 and 10 of the record. Added by the coordinator at admission on 2026-12-21, as WW-GR-0004 (8) requires; the principal set the closed values at closeout | End of WW-MAIN-V04 (s036): 37 of 37 spine members read, 25 of 25 images opened; questions and forecasts WW-F-1201 to 1214 frozen (2026-12-21); no later volume opened | [transaction record](transactions/WW-TX-0004/WW_TX_0004_TRANSACTION_RECORD.md) |
+| WW-TX-0005 | `WW-MAIN-V05`, `WW-WV-0005` | CLOSED | End of WW-MAIN-V04 (s036) as closed by WW-TX-0004: the V01 to V04 readings, annexes and cumulative rows, the forecasts still open, and the mechanics adopted in WW-GR-0004. V05 not read before admission. Each participant declared its outside familiarity under method section 11; the declarations and the deviations are in sections 2 and 10 of the record. Added by the coordinator at admission on 2026-12-21, as WW-GR-0004 (8) requires; the principal set the closed values at closeout | End of WW-MAIN-V05 (s034): 35 of 35 spine members read, 25 of 25 images opened; questions and forecasts WW-F-1501 to 1516 frozen (2026-12-23); no later volume opened | [transaction record](transactions/WW-TX-0005/WW_TX_0005_TRANSACTION_RECORD.md) |
 
 ## History
 
@@ -294,3 +295,5 @@ Append operation results with their actual input boundary. Preserve earlier hold
 | WW-BH-009 | 2026-12-21 | Coordinator closeout of WW-TX-0003: filled the record's model cells and validation result, set verified quotation states in the V03 annex, replaced working-folder names in three preserved contributions, relabelled two split forecast rows | High-water mark WW-MAIN-V03; next candidate WW-MAIN-V04; run active; no scope change |
 | WW-BH-010 | 2026-12-21 | Principal closeout of WW-TX-0004: set the closed values of its transaction row (state, exit frontier, dossier); the row added at admission was updated, not repeated | High-water mark WW-MAIN-V04; next candidate WW-MAIN-V05; run active; no scope change; no new role gap; model cells and the coordinator's validation result in the record left for the coordinator |
 | WW-BH-011 | 2026-12-21 | Coordinator closeout of WW-TX-0004: filled the record's model cells and validation result, set verified quotation states in the V04 annex | High-water mark WW-MAIN-V04; next candidate WW-MAIN-V05; run active; no scope change |
+| WW-BH-012 | 2026-12-23 | Principal closeout of WW-TX-0005: set the closed values of its transaction row (state, entry declarations, exit frontier, dossier); the row added at admission was updated, not repeated; with the V05 edges the story atlas would have passed the 768 KiB limit of WW-GR-0004 (4) and was divided, the V05 edges standing in [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md) | High-water mark WW-MAIN-V05; next candidate WW-MAIN-V06; run active; no scope change; no new role gap; model cells and the coordinator's validation result in the record left for the coordinator |
+| WW-BH-013 | 2026-12-23 | Coordinator closeout of WW-TX-0005: filled the record's model cells and validation result, set verified quotation states in the V05 annex, corrected the entrypoint's V04 entry | High-water mark WW-MAIN-V05; next is the full checkpoint after WW-MAIN-V05; run active; no scope change |

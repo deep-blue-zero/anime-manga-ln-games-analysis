@@ -2,16 +2,16 @@
 title: "Wandering Witch — Story, Disclosure and Recurrence Atlas"
 artifact_id: WW_STORY_ATLAS
 artifact_type: story_disclosure_recurrence_atlas
-version: "1.5"
+version: "1.6"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
-authority_scope: "Cumulative index of local units, rules and open endpoints, with the full sequence constraints and recurrence edges; the local arguments live in the readings and the unit rows in the annexes"
-source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003) and WW-MAIN-V04 (WW-WV-0004) only; main volumes 05–25 and the 2014 Upper and Lower editions unadmitted"
+authority_scope: "Cumulative index of local units, rules and open endpoints, with the full sequence constraints and recurrence edges; the edges from WW-MAIN-V05 on are in part 2 (WW_STORY_ATLAS_PART_02); the local arguments live in the readings and the unit rows in the annexes"
+source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004) and WW-MAIN-V05 (WW-WV-0005) only; main volumes 06–25 and the 2014 Upper and Lower editions unadmitted"
 created: 2026-11-07
-last_updated: 2026-12-21
+last_updated: 2026-12-23
 ---
 
 # Story, disclosure and recurrence atlas
@@ -65,6 +65,8 @@ At checkpoint, retrieve the full local arguments behind central cross-unit claim
 *State after 2026-12-21 (WW-TX-0003).* The initialized table is still kept as written. WW-AA-001: narrative is admitted for WW-MAIN-V01 to WW-MAIN-V03; V03 adds fourteen local units, one for each numbered chapter. WW-AA-002: in V03 each numbered chapter is one local unit; the three chapters headed 物々語 are separate units joined by edges, and no presumption carries over to later volumes. WW-AA-003: V03 adds WW-T-0901 to 0914 and 108 edges (WW-X-0901 to 1008); its chapter fourteen shows several narrators who all bear the name イレイナ, so a confirmed narrator edge now settles the name tier only (WW-R-0901), and no complete travel order and no rule of wider scope follow. WW-AA-004: unchanged.
 
 *State after 2026-12-21 (WW-TX-0004).* The initialized table is still kept as written. WW-AA-001: narrative is admitted for WW-MAIN-V01 to WW-MAIN-V04; V04 adds ten local units, one for each numbered chapter. WW-AA-002: in V04 each numbered chapter is one local unit; chapter 1 is a fragment of the line with アムネシア whose main part is chapters 7 to 10, and chapters 7 to 10 are separate units joined by edges; no presumption carries over to later volumes. WW-AA-003: V04 adds WW-T-1201 to 1210 and 26 edges (WW-X-1201 to 1226). Each V04 narrator has its own subject identifier; nine edges are confirmed at the name tier and four at the journey tier, which together place the narrators of chapters 1 and 6 to 10 on one journey within V04 (WW-R-1206 to 1218). This settles nothing about the journey tier of earlier volumes (WW-R-0901); no complete travel order and no rule of wider scope follow. WW-AA-004: unchanged.
+
+*State after 2026-12-23 (WW-TX-0005).* The initialized table is still kept as written. WW-AA-001: narrative is admitted for WW-MAIN-V01 to WW-MAIN-V05; V05 adds nine local units, one for each numbered chapter. WW-AA-002: in V05 each numbered chapter is one local unit; four pairs of chapters are linked by their titles and by edges, and each chapter stays a separate unit; no presumption carries over to later volumes. WW-AA-003: V05 adds WW-T-1501 to 1516 and 67 edges (WW-X-1501 to 1567). Nineteen edges are confirmed (WW-R-1507 to 1525): five give a narrator the name イレイナ, two join the narrators of two chapters within V05, eleven concern other persons, one a map. Chapters 4, 6 (main part) and parts of chapter 9 are narrated by other persons, and three narrators are never named. No confirmed edge joins a V05 narrator named イレイナ to a narrator of an earlier volume at the journey tier; no complete travel order and no rule of wider scope follow. WW-AA-004: unchanged.
 
 ## Local unit index
 
@@ -126,6 +128,15 @@ One line per local unit. `Annex` and `Reading` route to the full record and the 
 | WW-U-1208 | V04 第八章〈勇者と飛竜と生贄と〉 | 台座の剣の村と飛竜の生贄 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) B | [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D WW-U-1208 |
 | WW-U-1209 | V04 第九章〈街は氷に覆われて〉 | 氷に覆われた国とルーデラの手紙 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) B | [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D WW-U-1209 |
 | WW-U-1210 | V04 第十章〈忘却帰郷のアムネシア〉 | エストの忘却帰郷の刑とアムネシアの帰郷 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) B | [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D WW-U-1210 |
+| WW-U-1501 | V05 第一章〈とある魔女の過去語り〉 | 秋の古民家で、聞き手に旅の話を始める夜 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) B | [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D WW-U-1501 |
+| WW-U-1502 | V05 第二章〈城下街フリージア：クチナシの伝書鳩〉 | 筆談の局員と郵便局の帽子、誤配の恋文 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) B | [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D WW-U-1502 |
+| WW-U-1503 | V05 第三章〈城下街フリージア：籠の中のプルメリア〉 | 塔の王女と大怪盗の恋文、記者との出奔 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) B | [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D WW-U-1503 |
+| WW-U-1504 | V05 第四章〈二人の師匠〉 | フランとシーラの師匠、骨董堂の捕縛と魔女名 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) B | [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D WW-U-1504 |
+| WW-U-1505 | V05 第五章〈かわいいは正義〉 | 可愛い人を祭り上げる国と名のない語り手 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) B | [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D WW-U-1505 |
+| WW-U-1506 | V05 第六章〈新婚旅行と幸せの百合の花〉 | 姉妹と新婚の二人、噂の百合の花 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) B | [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D WW-U-1506 |
+| WW-U-1507 | V05 第七章〈幸せの黄色い花〉 | 枯れた花畑と黄色い花を持つ男 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) B | [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D WW-U-1507 |
+| WW-U-1508 | V05 第八章〈とある少女の未来語り〉 | 市街ローレントの予言者アネモネ | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) B | [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D WW-U-1508 |
+| WW-U-1509 | V05 第九章〈二人の弟子〉 | クノーツでの入れ替わりと、二組の師弟 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) B | [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D WW-U-1509 |
 
 ## Sequence constraints (WW-T)
 
@@ -1037,6 +1048,200 @@ Rows WW-T-1201 to WW-T-1210 relate units of WW-MAIN-V04. Chapter numbers in them
 - **Admitted frontier:** WW-MAIN-V04 の巻末（s036）。
 - **Mode:** PROSPECTIVE_AT_BOUNDARY。
 - **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1207。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1210。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
+
+Rows WW-T-1501 to WW-T-1516 relate units of WW-MAIN-V05, some to units of V01 to V04. Chapter numbers in them are V05 chapters unless another volume is written. The argument is in [V05 精読](readings/WW_MAIN_V05_READING.md) E and in the unit readings of [the local-units part](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md); the annex holds a frozen copy (section L). No single travel order follows from them: WW-T-1502 stays open (leaning to a night inside the stay of chapter 8), and WW-T-1505, 1508 and 1514 are unresolved. The fields for contrary evidence and alternatives were written from the reading when the rows were copied here. The reviewer checked them in the second closure check; the correction made after it (WW-T-1501) has not been checked again.
+
+### WW-T-1501 — 第四巻第十章の別れは、第一章の枠の夜より前
+
+- **Events related:** 第四巻第十章の別れは、第一章の枠の夜より前。
+- **Order of telling:** 語られる単位：WW-U-1210（V04 第十章〈忘却帰郷のアムネシア〉）、WW-U-1501（V05 第一章）。
+- **Story-time relation and uncertainty:** 第四巻第十章の別れ → 第一章の枠の夜。間の長さは不明。状態：INFERENCE。
+- **Supporting evidence:** 〔V05 s011.b0033〕〔V05 s011.b0037〕
+- **Contrary evidence:** 語り手が第四巻第十章の語り手と同じ旅路にいることは、高いにとどまる（WW-X-1502、査読の第 11 行）。第三巻第十四章の後では、別の〈私〉という読みが原理として残る。
+- **Feasible alternative orderings:** 別の〈私〉の夜なら、この制約は立たない。冒頭の話が別の別れであっても（WW-X-1503）、名の出る別れ〔V05 s011.b0033〕〔V05 s011.b0037〕はこの夜より前に残る。間の長さは不明（WW-OE-1504）。
+- **Admitted frontier:** WW-MAIN-V05 の巻末（s034）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1501。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
+
+### WW-T-1502 — 第一章の夜は、第八章の滞在の中か、その後の再訪か
+
+- **Events related:** 第一章の夜は、第八章の滞在の中か、その後の再訪か。
+- **Order of telling:** 語られる単位：WW-U-1508（V05 第八章）、WW-U-1501（V05 第一章）。
+- **Story-time relation and uncertainty:** 第八章の初対面 → 第一章の枠の夜。滞在の中（甲）か再訪（乙）か。甲に傾く。追記：第八章の単位は WW-U-1508。状態：OPEN（甲に傾く。WW-OE-1501）。
+- **Supporting evidence:** 〔V05 s011.b0035–0038〕〔V05 s025.b0126〕〔V05 s025.b0372–0386〕
+- **Contrary evidence:** 再訪の側に、第一章の呼び捨て〔V05 s011.b0046〕と第八章の終わりまでの〈さん〉付け〔V05 s025.b0584〕の差がある。
+- **Feasible alternative orderings:** 甲：滞在の中の一夜。乙：別れの後の再訪。どちらも残り、甲に傾く（査読の第 17 行）。甲なら、滞在が別れの後であることが要る（WW-T-1512 で満たされる）。
+- **Admitted frontier:** WW-MAIN-V05 の巻末（s034）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1508。[V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1501。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
+
+### WW-T-1503 — 第三章は、第二章と同じ滞在の続き
+
+- **Events related:** 第三章は、第二章と同じ滞在の続き。
+- **Order of telling:** 語られる単位：WW-U-1502（V05 第二章）、WW-U-1503（V05 第三章）。
+- **Story-time relation and uncertainty:** 同じ滞在の続き。第二章の入国を一日目として、第三章は三日目から始まり、パレードの日に出国。追記：祭の時の手がかり〔V05 s012.b0049〕〔V05 s012.b0312〕〔V05 s012.b0435〕は概数として両立する。季節の手がかりは第二章の寒空の語だけで弱く〔V05 s012.b0084〕、第三章に季節の語はない。状態：INFERENCE。
+- **Supporting evidence:** 〔V05 s012.b0049〕〔V05 s013.b0003〕〔V05 s013.b0516–0519〕
+- **Contrary evidence:** 季節の手がかりは第二章にしかない。
+- **Feasible alternative orderings:** 日の数え方は概数で、一、二日の幅が残る。続きであることは動かない（WW-X-1510）。
+- **Admitted frontier:** WW-MAIN-V05 の巻末（s034）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1502。[V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1503。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
+
+### WW-T-1504 — 第三巻第十三章は、第四章の枠の現在より前
+
+- **Events related:** 第三巻第十三章は、第四章の枠の現在より前。
+- **Order of telling:** 語られる単位：WW-U-0913（V03 第十三章〈切り裂き魔〉）、WW-U-1504（V05 第四章）。
+- **Story-time relation and uncertainty:** 第三巻第十三章 → この章の枠の現在。下限は高い。去年の訪問と今年の訪問の間に入るという幅は中（煙管の問い）。追記：第四章の枠の季節は晩秋で、新月の夜である。状態：INFERENCE。
+- **Supporting evidence:** 〔V05 s015.b0014〕〔V05 s015.b0027〕〔V05 s015.b0040–0041〕〔V03 s029.b0019〕
+- **Contrary evidence:** 弟子に会ったという言には場所も中身もない（WW-X-1516）。
+- **Feasible alternative orderings:** シーラが別の機会に会っていれば、第三巻第十三章との前後は立たない。去年と今年の訪問の間という幅は中。
+- **Admitted frontier:** WW-MAIN-V05 の巻末（s034）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1504。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
+
+### WW-T-1505 — 第三巻第十二章の旅と、第四章の回想の旅の前後
+
+- **Events related:** 第三巻第十二章の旅と、第四章の回想の旅の前後。
+- **Order of telling:** 語られる単位：WW-U-0912（V03 第十二章〈旅人が刻む壁〉）、WW-U-1504（V05 第四章）。
+- **Story-time relation and uncertainty:** 第三巻第十二章の見習いのフランの旅と、この章の回想の旅。前後は書かれない。状態：UNRESOLVED。
+- **Supporting evidence:** 〔V05 s015.b0054〕〔V05 s019.b0040〕〔V03 s028.b0071〕
+- **Contrary evidence:** 前後を決める文がない。
+- **Feasible alternative orderings:** 第三巻第十二章の旅が先、第四章の回想が先、の二つとも残る。シーラが加わる前か後かも書かれない。
+- **Admitted frontier:** WW-MAIN-V05 の巻末（s034）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1504。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
+
+### WW-T-1506 — 第六章の本体は、第四巻の別れの後
+
+- **Events related:** 第六章の本体は、第四巻の別れの後。
+- **Order of telling:** 語られる単位：WW-U-1207（V04 第七章〈忘却紀行のアムネシア〉）、WW-U-1208（V04 第八章〈勇者と飛竜と生贄と〉）、WW-U-1209（V04 第九章〈街は氷に覆われて〉）、WW-U-1210（V04 第十章〈忘却帰郷のアムネシア〉）、WW-U-1506（V05 第六章）。
+- **Story-time relation and uncertainty:** 第四巻の出会いの直前から一か月ほど後。第四巻の別れから一、二週間ほど後（INFERENCE、中）。季節は春。状態：INFERENCE、中。
+- **Supporting evidence:** 〔V05 s021.b0005〕〔V05 s021.b0236〕〔V05 s021.b0303〕
+- **Contrary evidence:** 故郷を探す語が第六章に現れないこと（WW-OE-1262）。
+- **Feasible alternative orderings:** 出会いから数えて一か月ほどという記憶が概数なので、別れからの長さは一、二週間より長くも短くもなりうる（査読の第 36 行、中のまま）。
+- **Admitted frontier:** WW-MAIN-V05 の巻末（s034）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1506。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
+
+### WW-T-1507 — 第六章の本体は、第二巻第三章の後
+
+- **Events related:** 第六章の本体は、第二巻第三章の後。
+- **Order of telling:** 語られる単位：WW-U-0604（V02 第三章〈逃げる王女。追うのは誰か〉）、WW-U-1506（V05 第六章）。
+- **Story-time relation and uncertainty:** 第二巻第三章の後、二人の結婚の後の新婚旅行。状態：INFERENCE。
+- **Supporting evidence:** 〔V02 s016.b0062〕〔V05 s021.b0157〕
+- **Contrary evidence:** 記録していない。
+- **Feasible alternative orderings:** 二人の結婚から新婚旅行までの長さは不明。
+- **Admitted frontier:** WW-MAIN-V05 の巻末（s034）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1506。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
+
+### WW-T-1508 — 第六章の最後の区間と、本体の前後
+
+- **Events related:** 第六章の最後の区間と、本体の前後。
+- **Order of telling:** 語られる単位：WW-U-1506（V05 第六章）。
+- **Story-time relation and uncertainty:** 前後は決まらない。口上が先なら第四巻の後半の同行の間には置けない。状態：UNRESOLVED。
+- **Supporting evidence:** 〔V05 s021.b0067〕〔V05 s023.b0047〕
+- **Contrary evidence:** 語り直しか続きかを示す時の語がない。
+- **Feasible alternative orderings:** 口上が先で噂が後、噂が先で口上が後、の二つとも残る。口上が先なら、第四巻後半の同行の間には置けない。
+- **Admitted frontier:** WW-MAIN-V05 の巻末（s034）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1506。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
+
+### WW-T-1509 — 第六章の最後の区間と、第七章の冒頭は、同じ造花の商売の間
+
+- **Events related:** 第六章の最後の区間と、第七章の冒頭は、同じ造花の商売の間。
+- **Order of telling:** 語られる単位：WW-U-1506（V05 第六章）、WW-U-1507（V05 第七章）。
+- **Story-time relation and uncertainty:** 同じ造花の商売の間と読める（POSSIBLE、中から高）。前後は決まらない。状態：POSSIBLE、中から高。
+- **Supporting evidence:** 〔V05 s023.b0047〕〔V05 s024.b0004〕
+- **Contrary evidence:** どちらの語り手も名がなく、同じ人であること（WW-X-1531）に依る。
+- **Feasible alternative orderings:** 第六章の結びが先、第七章の冒頭が先、別の時の別の商売、の三つが残る。
+- **Admitted frontier:** WW-MAIN-V05 の巻末（s034）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1506。[V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1507。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
+
+### WW-T-1510 — 第七章の章の内の時
+
+- **Events related:** 第七章の章の内の時。
+- **Order of telling:** 語られる単位：WW-U-1507（V05 第七章）。
+- **Story-time relation and uncertainty:** 章の内の時。異変の始まりは訪問の約四週間前、全滅は二週間前、章の出来事は一日。状態：SELF_REPORT（作中の人物の言）。
+- **Supporting evidence:** 〔V05 s024.b0054〕〔V05 s024.b0152–0157〕〔V05 s024.b0188〕
+- **Contrary evidence:** 数は作中の人物の言で、確かめる手段がない。
+- **Feasible alternative orderings:** 訪問の約四週間前という始まりは、枯れ始めてから茶色になるまで二週間という男の話〔V05 s024.b0157〕と、全滅が二週間前という言〔V05 s024.b0054〕を足した概数である。
+- **Admitted frontier:** WW-MAIN-V05 の巻末（s034）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1507。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
+
+### WW-T-1511 — 第八章の章の内の時
+
+- **Events related:** 第八章の章の内の時。
+- **Order of telling:** 語られる単位：WW-U-1508（V05 第八章）。
+- **Story-time relation and uncertainty:** 章の内の時。秋の満月の夜の到着から、何日かの調査、ある日の午後の資料閲覧、その夜の対話、その日の出発まで。状態：OBSERVATION。
+- **Supporting evidence:** 〔V05 s025.b0168〕〔V05 s025.b0276〕〔V05 s025.b0294〕〔V05 s025.b0337〕〔V05 s025.b0366〕〔V05 s025.b0511〕
+- **Contrary evidence:** 去った日の朝の区間は、対話の前の朝か、日付の変わった後の朝かが決まらない（WW-OE-1543）。
+- **Feasible alternative orderings:** 調査の日数は決まらない。
+- **Admitted frontier:** WW-MAIN-V05 の巻末（s034）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1508。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
+
+### WW-T-1512 — 第八章は、第四巻第八章と第十章の別れの後
+
+- **Events related:** 第八章は、第四巻第八章と第十章の別れの後。
+- **Order of telling:** 語られる単位：WW-U-1208（V04 第八章〈勇者と飛竜と生贄と〉）、WW-U-0914（V03 第十四章〈ありとあらゆるありふれた灰の魔女の物語〉）、WW-U-1210（V04 第十章〈忘却帰郷のアムネシア〉）、WW-U-1508（V05 第八章）。
+- **Story-time relation and uncertainty:** 第四巻第八章と第三巻第十四章の出来事 → この章の読み聞かせ。さらに第四巻第十章の別れ → この章。飛竜の話の後も同行は続いて春に入り、この章は秋で語り手は一人なので、同行の間に置けない。第一章の宣言には頼らない。WW-T-1502 は決めない。状態：INFERENCE、高い（WW-X-1542 と WW-R-1216 に依る）。
+- **Supporting evidence:** 〔V05 s025.b0269〕〔V05 s025.b0314〕〔V05 s025.b0113〕〔V05 s025.b0168〕〔V04 s024.b0355–0356〕〔V04 s025.b0003〕〔V04 s030.b0602〕〔V04 s032.b0012–0013〕
+- **Contrary evidence:** 第三巻第十四章の後では、別の〈私〉という読みが原理として残る。
+- **Feasible alternative orderings:** 別の〈私〉の旅なら、この制約は立たない。飛竜の話の後、別れの前に一人で泊まったという並びは、季節と同行の両方に合わない。
+- **Admitted frontier:** WW-MAIN-V05 の巻末（s034）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1508。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
+
+### WW-T-1513 — 第四章の枠の現在は、第九章の前
+
+- **Events related:** 第四章の枠の現在は、第九章の前。
+- **Order of telling:** 語られる単位：WW-U-1504（V05 第四章）、WW-U-1509（V05 第九章）。
+- **Story-time relation and uncertainty:** 第四章の枠の現在 → この章。前後は高い。根拠は、フランがシーラの弟子を第四章で初めて聞き、この章では知っていたこと。煙管は根拠にしない。同じ年の一続きは POSSIBLE、中。状態：前後は INFERENCE、高い。同じ年は POSSIBLE、中。
+- **Supporting evidence:** 〔V05 s015.b0020–0022〕〔V05 s019.b0082–0085〕〔V05 s027.b0007〕〔V05 s029.b0298〕〔V05 s029.b0422〕
+- **Contrary evidence:** 第九章は第四章の訪問に触れない。
+- **Feasible alternative orderings:** 同じ年の旅行の続きか、後の年の別の旅行か。前者は中（査読の第 36 行）。
+- **Admitted frontier:** WW-MAIN-V05 の巻末（s034）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1504。[V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1509。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
+
+### WW-T-1514 — 第八章と第九章の前後
+
+- **Events related:** 第八章と第九章の前後。
+- **Order of telling:** 語られる単位：WW-U-1508（V05 第八章）、WW-U-1509（V05 第九章）。
+- **Story-time relation and uncertainty:** 第八章とこの章の前後は決まらない。配置は時の順の証拠にしない。状態：UNRESOLVED。
+- **Supporting evidence:** 〔V05 s025.b0183〕〔V05 s027.b0020〕〔V05 s029.b0553〕
+- **Contrary evidence:** どちらも秋で、互いに触れない。
+- **Feasible alternative orderings:** 第八章が先、第九章が先、の二つとも残る。配置は証拠にしない。
+- **Admitted frontier:** WW-MAIN-V05 の巻末（s034）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1508。[V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1509。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
+
+### WW-T-1515 — 第九章は、第一巻第一章、第二巻第八章、第三巻第十三章の後
+
+- **Events related:** 第九章は、第一巻第一章、第二巻第八章、第三巻第十三章の後。
+- **Order of telling:** 語られる単位：WW-U-0301（V01 第一章〈魔法使いの国〉）、WW-U-0609（V02 第八章〈正直者の国〉）、WW-U-0913（V03 第十三章〈切り裂き魔〉）、WW-U-1509（V05 第九章）。
+- **Story-time relation and uncertainty:** 第一巻第一章、第二巻第八章、第三巻第十三章 → この章。第四巻との前後の手がかりはない。状態：INFERENCE。
+- **Supporting evidence:** 〔V05 s029.b0047〕〔V05 s029.b0176〕〔V05 s029.b0431〕〔V05 s029.b0436〕
+- **Contrary evidence:** 手がかりは、第三巻第十四章の〈私〉たちが分け合う範囲に入る（WW-X-1551）。
+- **Feasible alternative orderings:** 第四巻の前、後、のどちらも残る。
+- **Admitted frontier:** WW-MAIN-V05 の巻末（s034）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1509。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
+
+### WW-T-1516 — 第九章の章の内の時
+
+- **Events related:** 第九章の章の内の時。
+- **Order of telling:** 語られる単位：WW-U-1509（V05 第九章）。
+- **Story-time relation and uncertainty:** 章の中の時。到着の日に入れ替わりと騒ぎ、翌日にミナとの会話、後日に返信、別れ。翌日の会話の時点で入れ替わりが解けていたかは書かれない。状態：OBSERVATION。
+- **Supporting evidence:** 〔V05 s029.b0236〕〔V05 s029.b0390〕〔V05 s029.b0411〕〔V05 s029.b0451〕
+- **Contrary evidence:** 翌日の会話の時に、入れ替わりが解けていたかが書かれない。
+- **Feasible alternative orderings:** 返信が届くまでの日数は決まらない。
+- **Admitted frontier:** WW-MAIN-V05 の巻末（s034）。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1509。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
 
 ## Recurrence edges (WW-X)
 
@@ -5378,6 +5583,78 @@ Rows WW-X-1201 to WW-X-1226 relate units of WW-MAIN-V04, some to units of V01 an
 - **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1210。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比と系列への反例だけ。同一の証拠にせず、系列の一般化を広げない。
 
+*Division into parts, 2026-12-23 (WW-TX-0005).* With the V05 edges this file would have passed 768 KiB, so the register is divided as WW-GR-0004 (4) of the [boundary register](READING_BOUNDARY_AND_SYNTHESIS_REGISTER.md#gate-decisions) requires. Nothing already recorded was moved: the full blocks WW-X-0301 to WW-X-1226 stay above. The full blocks from WW-X-1501 on are in [part 2 of this atlas](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md), which carries `part_of` and the authority of the whole. The table below is the index of part 2; it carries identifiers, units, a label and the relation type, and the blocks govern.
+
+| ID | Units | Label | Relation type (block in [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md)) |
+|---|---|---|---|
+| WW-X-1501 | WW-U-1501 | 第一章の語り手（WW-SUB-293）と WW-SUB-001、名の段 | SAME_REFERENT_CONFIRMED |
+| WW-X-1502 | WW-U-1501、WW-U-1210 | 第一章の語り手（WW-SUB-293）と第四巻第十章の語り手（WW-SUB-282）、旅路の段 | POSSIBLE_SAME_REFERENT |
+| WW-X-1503 | WW-U-1501、WW-U-1210 | 第一章冒頭の別れの話と、第四巻第十章の別れ | UNRESOLVED（SAME_EVENT_RETOLD の候補） |
+| WW-X-1504 | WW-U-1501 | 聞き手の目録の各項と既刊の章 | POSSIBLE_SAME_REFERENT |
+| WW-X-1505 | WW-U-1501、WW-U-1508 | 第一章の聞き手（WW-SUB-294）と第八章のアネモネ（WW-SUB-328） | SAME_REFERENT_CONFIRMED |
+| WW-X-1506 | WW-U-1502 | 第二章の語り手（WW-SUB-295）と WW-SUB-001、名の段 | SAME_REFERENT_CONFIRMED |
+| WW-X-1507 | WW-U-1502、WW-U-0609 | 語り手の想起する、書いて話す人と、第二巻第八章のエイヘミア（WW-SUB-089） | POSSIBLE_SAME_REFERENT |
+| WW-X-1508 | WW-U-1502、WW-U-0615 | 猫を避けるという申告と、第二巻第十四章の猫を拒む体質 | LEXICAL_SIMILARITY |
+| WW-X-1509 | WW-U-1503 | 第三章の語り手（WW-SUB-302）と WW-SUB-001、名の段 | SAME_REFERENT_CONFIRMED |
+| WW-X-1510 | WW-U-1502、WW-U-1503 | 第二章の語り手（WW-SUB-295）と第三章の語り手（WW-SUB-302）、旅路の段 | SAME_REFERENT_CONFIRMED |
+| WW-X-1511 | WW-U-1502、WW-U-1503 | 二通の恋文の書き手（WW-SUB-299）と王女プルメリア（WW-SUB-301） | SAME_REFERENT_CONFIRMED（二通目の書き手に限る。一通目は POSSIBLE_SAME_REFERENT、高い） |
+| WW-X-1512 | WW-U-1503 | 記者アイリス（WW-SUB-303）と大怪盗アヤメ（WW-SUB-304） | POSSIBLE_SAME_REFERENT |
+| WW-X-1513 | WW-U-1501、WW-U-1503 | 第一章の聞き手の形容と、第三章の王女の自己規定 | LEXICAL_SIMILARITY |
+| WW-X-1514 | WW-U-1504 | 第四章の語り手と、フラン（WW-SUB-003） | SAME_REFERENT_CONFIRMED |
+| WW-X-1515 | WW-U-1504、WW-U-0913 | 第四章のシーラと、第三巻第十三章のシーラ（WW-SUB-220） | SAME_REFERENT_CONFIRMED |
+| WW-X-1516 | WW-U-1504、WW-U-0913 | シーラがフランの弟子に会ってサヤに話した件と、第三巻第十三章 | UNRESOLVED（SAME_EVENT_RETOLD の候補） |
+| WW-X-1517 | WW-U-1504、WW-U-0912 | 第四章の師匠（WW-SUB-308）と、第三巻第十二章のフランの師（WW-SUB-213） | POSSIBLE_SAME_REFERENT |
+| WW-X-1518 | WW-U-1504、WW-U-0907 | 第四章の師匠（WW-SUB-308）と、第三巻第七章の手紙の受け手（WW-SUB-172）〔外部知識の混入の疑い〕 | POSSIBLE_SAME_REFERENT |
+| WW-X-1519 | WW-U-1504、WW-U-0309 | 師匠の魔女名の由来の答えと、第一巻のフランの答え | FORMAL_RHYME |
+| WW-X-1520 | WW-U-1504 | 星屑と夜闇の魔女名の交差の由来 | FORMAL_RHYME |
+| WW-X-1521 | WW-U-1505 | 第五章の名のない語り手（WW-SUB-313）と WW-SUB-001 | POSSIBLE_SAME_REFERENT |
+| WW-X-1522 | WW-U-1506 | 第六章のアムネシアと、第四巻のアムネシア（WW-SUB-235） | SAME_REFERENT_CONFIRMED |
+| WW-X-1523 | WW-U-1506 | 第六章のアヴィリアと、第四巻のアヴィリア（WW-SUB-283） | SAME_REFERENT_CONFIRMED |
+| WW-X-1524 | WW-U-1506 | ショコラが渡した地図と、第四巻第九章の地図 | SAME_REFERENT_CONFIRMED |
+| WW-X-1525 | WW-U-1506、WW-U-0604 | 第六章のショコラとロザミアと、第二巻第三章の二人（WW-SUB-066、WW-SUB-065） | SAME_REFERENT_CONFIRMED |
+| WW-X-1526 | WW-U-1506、WW-U-0604 | 名を尋ねる時はまず名乗れという言の、第二巻と第六章 | FORMAL_RHYME |
+| WW-X-1527 | WW-U-1506 | 第六章の最後の区間の語り手（WW-SUB-317）と WW-SUB-001 | POSSIBLE_SAME_REFERENT |
+| WW-X-1528 | WW-U-1506 | 幸せの百合の噂の文言と、最後の区間の口上 | LEXICAL_SIMILARITY |
+| WW-X-1529 | WW-U-1506 | アムネシアの引くイレイナの警句と、最後の区間の語り手の自称 | FORMAL_RHYME |
+| WW-X-1530 | WW-U-1501、WW-U-1506 | 恋に恋する乙女の句の三度の使用 | LEXICAL_SIMILARITY |
+| WW-X-1531 | WW-U-1506、WW-U-1507 | 第六章の最後の区間の語り手（WW-SUB-317）と第七章の語り手（WW-SUB-321）、旅路の段 | POSSIBLE_SAME_REFERENT |
+| WW-X-1532 | WW-U-1507 | 第七章の語り手（WW-SUB-321）と WW-SUB-001 | POSSIBLE_SAME_REFERENT |
+| WW-X-1533 | WW-U-1506、WW-U-1507 | 方角を言いよどむ口上と、噂で聞いた触れ込み | FORMAL_RHYME |
+| WW-X-1534 | WW-U-1507、WW-U-1504 | 第七章の協会の魔女（WW-SUB-325）と、シーラ（WW-SUB-220） | POSSIBLE_SAME_REFERENT |
+| WW-X-1535 | WW-U-1507、WW-U-0302 | 森と魔法と修業についての、第七章の語り手の言と第一巻第二章の語り手の言 | SITUATION_VARIATION |
+| WW-X-1536 | WW-U-1506、WW-U-1507 | 第六章の題と第七章の題 | FORMAL_RHYME |
+| WW-X-1537 | WW-U-1505、WW-U-1507 | 第五章と第七章の名のない語り手の、先回りする言い方 | LEXICAL_SIMILARITY |
+| WW-X-1538 | WW-U-1508 | 第八章の語り手（WW-SUB-327）と WW-SUB-001、名の段 | SAME_REFERENT_CONFIRMED |
+| WW-X-1539 | WW-U-1501、WW-U-1508 | 第一章の語り手（WW-SUB-293）と第八章の語り手（WW-SUB-327）、旅路の段 | SAME_REFERENT_CONFIRMED |
+| WW-X-1540 | WW-U-1508、WW-U-0609 | 第八章のネックレスと、第二巻第八章のネックレス | POSSIBLE_SAME_REFERENT |
+| WW-X-1541 | WW-U-1508、WW-U-0914 | 十六人の私の話と、第三巻第十四章 | UNRESOLVED（SAME_EVENT_RETOLD の候補） |
+| WW-X-1542 | WW-U-1508、WW-U-1208 | 飛竜と宿屋のお姉さんの話と、第四巻第八章 | POSSIBLE_SAME_REFERENT |
+| WW-X-1543 | WW-U-1508、WW-U-0304、WW-U-0901 | 金欠の時に占い師を装う金策 | SITUATION_VARIATION |
+| WW-X-1544 | WW-U-1506、WW-U-1508 | 商売の挨拶の重なり | LEXICAL_SIMILARITY |
+| WW-X-1545 | WW-U-1506、WW-U-1508 | 噂だけが先に広まることを言う二つの文 | FORMAL_RHYME |
+| WW-X-1546 | WW-U-1501、WW-U-1508 | 出会いと別れの語の、抒情から金策への転用 | LEXICAL_SIMILARITY |
+| WW-X-1547 | WW-U-1501、WW-U-1503、WW-U-1508 | 役を背負った少女を普通の少女に戻す結び | LEXICAL_SIMILARITY（副に THEMATIC_ANALOGY） |
+| WW-X-1548 | WW-U-1504、WW-U-1508 | 金の亡者の語と、第四章の娘の文 | LEXICAL_SIMILARITY |
+| WW-X-1549 | WW-U-1503、WW-U-1508 | 権力の側の依頼に現れる拒否権の語 | LEXICAL_SIMILARITY |
+| WW-X-1550 | WW-U-1509 | 第九章の白丸の区間の語り手（WW-SUB-334）と WW-SUB-001、名の段 | SAME_REFERENT_CONFIRMED |
+| WW-X-1551 | WW-U-1509、WW-U-0301、WW-U-0609、WW-U-0314 | 第九章の語り手（WW-SUB-334）と、第一巻第一章、第二巻第八章、第一巻第十四章の語り手、旅路の段 | POSSIBLE_SAME_REFERENT |
+| WW-X-1552 | WW-U-1509、WW-U-1508、WW-U-0609 | 第九章のペンダントと、第八章と第二巻第八章のネックレス | POSSIBLE_SAME_REFERENT |
+| WW-X-1553 | WW-U-1509 | 第九章のサヤと、WW-SUB-002 | SAME_REFERENT_CONFIRMED |
+| WW-X-1554 | WW-U-1509、WW-U-0301 | 第九章のミナ（WW-SUB-335）と、第一巻第一章のサヤの妹 | SAME_REFERENT_CONFIRMED |
+| WW-X-1555 | WW-U-1509、WW-U-1504、WW-U-0913 | 第九章のシーラと、WW-SUB-220 | SAME_REFERENT_CONFIRMED |
+| WW-X-1556 | WW-U-1509、WW-U-1504 | 第九章のフランと、WW-SUB-003 | SAME_REFERENT_CONFIRMED |
+| WW-X-1557 | WW-U-1509、WW-U-1504 | 第九章の骨董堂の頭領（WW-SUB-336）と、第四章の首領（WW-SUB-309） | POSSIBLE_SAME_REFERENT |
+| WW-X-1558 | WW-U-1509、WW-U-1504 | 第九章の骨董堂の手下たち（WW-SUB-337）と、第四章の骨董堂（WW-SUB-310） | POSSIBLE_SAME_REFERENT（組織） |
+| WW-X-1559 | WW-U-1509、WW-U-1504、WW-U-0313 | 第四章の師匠（WW-SUB-308）と、語り手の母（WW-SUB-026）〔外部知識の混入の疑い〕 | POSSIBLE_SAME_REFERENT |
+| WW-X-1560 | WW-U-1509、WW-U-0314 | 師匠（WW-SUB-308）と、〈ニケの冒険譚〉の作者 | POSSIBLE_SAME_REFERENT |
+| WW-X-1561 | WW-U-1509、WW-U-1504 | 第九章の返信の書き手（WW-SUB-338）と、第四章の島国の偉いお方（WW-SUB-312） | POSSIBLE_SAME_REFERENT |
+| WW-X-1562 | WW-U-1509、WW-U-0314 | 母のもとに帰ってほしいというフランの頼み、第一巻と第九章 | FORMAL_RHYME |
+| WW-X-1563 | WW-U-1509、WW-U-1504 | 第四章と第九章の自由の街クノーツ | POSSIBLE_SAME_REFERENT（場所） |
+| WW-X-1564 | WW-U-1509、WW-U-1504 | 第四章の題と第九章の題 | FORMAL_RHYME |
+| WW-X-1565 | WW-U-1509、WW-U-1210 | 語り手のフランへの好意の語と、第四巻第十章のアムネシアの同じ語 | LEXICAL_SIMILARITY |
+| WW-X-1566 | WW-U-1509、WW-U-0313、WW-U-0912 | 〈ニケの冒険譚〉の五冊と、既刊の巻数の記述 | POSSIBLE_SAME_REFERENT（作中の書物） |
+| WW-X-1567 | WW-U-1509、WW-U-1504 | 星屑と夜闇の、名としての交差と、髪の比喩としての当て方 | FORMAL_RHYME |
+
 ## Local rule index (WW-LW)
 
 Every rule below is `LOCAL_ONLY` unless its annex record says otherwise. The label names the rule's subject and widens nothing.
@@ -5531,6 +5808,36 @@ Every rule below is `LOCAL_ONLY` unless its annex record says otherwise. The lab
 | WW-LW-1223 | WW-U-1210 | 処刑の役は、記憶を失う前の因縁の深い順に回る（アヴィリアの言） | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
 | WW-LW-1224 | WW-U-1210 | 語り手の解けない氷（凍った街の氷を真似る、時間を止める、杖の一打で解ける）とネズミへの変身 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
 | WW-LW-1225 | WW-U-1210 | 魔女の血は永遠の若さの源になる（エリミアの主張、検証されない） | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) D |
+| WW-LW-1501 | WW-U-1501 | 二人の間の語りの習い：日記の話を一つずつ語り、聞いた話は退けられる | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1502 | WW-U-1502 | 局員は書面でやり取りするという〈決まり〉（クチナシの言） | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1503 | WW-U-1502 | 局員用の帽子の効果（手紙でしか話さない、仕事のことしか考えない、自分で外せない、過労死の恐れ） | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1504 | WW-U-1502 | 局長の罰（昼食抜き、減給）と求人の食い違い | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1505 | WW-U-1503 | 王女と国王の依頼は拒めない | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1506 | WW-U-1503 | 王女は侵入の後から塔の上に住まわされ、予告状の後は兵士が見張り、手紙を出せず受け取れない | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1507 | WW-U-1503 | 侵入の件は公にされず、内々に処理された | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1508 | WW-U-1503 | 王女の不在は表向き病気療養とされる | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1509 | WW-U-1504 | 師匠の三日の課題 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1510 | WW-U-1504 | 島国の道具の持ち出しの禁止と、だから島国に返す必要があったという師匠の言。次回からは見つけ次第破壊せよという、返した後の島国の求め | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1511 | WW-U-1504 | 骨董堂の罪はコソ泥で、懲役数年ほど | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1512 | WW-U-1504 | 位と胸の印（何もつけない魔導士、見習いのコサージュ、魔女のブローチ） | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1513 | WW-U-1504 | 年に一度の訪問と旅行 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1514 | WW-U-1505 | 可愛い人を見つけると祭り上げて拝む文化（伝聞の形、作動は観察できる） | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1515 | WW-U-1505 | 可愛ければ何でも許される | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1516 | WW-U-1505 | 流行の交代 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1517 | WW-U-1506 | 幸せの百合の花の噂の規則。一度も働くところを示されない | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1518 | WW-U-1506 | ロザミアの国では女性同士の結婚が普通。アムネシアの〈普通〉の自問 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1519 | WW-U-1507 | 不幸の花の規則（協会の判定の三重の伝聞） | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1520 | WW-U-1507 | 立ち入り禁止の札（協会の助言に従う） | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1521 | WW-U-1507 | 森の魔力 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1522 | WW-U-1508 | 予言は当たる | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1523 | WW-U-1508 | 予見の範囲。昔話の〈すべて〉と本人の〈光景だけ〉 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1524 | WW-U-1508 | 街の二層の態度。畏れの常識と、信じたふり、不幸になったふりの慣習 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1525 | WW-U-1508 | 治安維持局と領主。巡回、紹介状、資料 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1526 | WW-U-1509 | 飴は食べた者どうしの中身を入れ替え、一日で戻り、予備はない（頭領の言） | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1527 | WW-U-1509 | 箱の煙の効果（三重の伝聞）、一日もたないこと、もう一度開けると戻ること | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1528 | WW-U-1509 | 島国の物の保管の決まりと、協会の直ちの送付、謝礼の要求と、次回からは壊せという返信 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1529 | WW-U-1509 | クノーツの反魔法の掲示と住民の視線 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
+| WW-LW-1530 | WW-U-1509 | 協会の職務の割り振り（運搬、潜入捜査） | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) D |
 
 ## Open endpoint index (WW-OE)
 
@@ -6011,12 +6318,71 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-1264 | WW-U-1210 | 刑の文言の〈一日おき〉と、観察される毎日の喪失（CONTRADICTION、弱い） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
 | WW-OE-1265 | WW-U-1210 | 〈大好き〉の範囲（友情か恋愛か、本文は区別しない） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
 | WW-OE-1266 | WW-U-1210 | 国民のアヴィリアが記憶の保持の願いに含まれた理由（国民は消されないという第七章の文言との関係） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1501 | WW-U-1501 | 古民家はだれの家か、語り手がなぜそこにいるか | PARTLY_ADDRESSED | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E。WW-R-1514 |
+| WW-OE-1502 | WW-U-1501 | 聞き手はだれで、なぜ旅の話を聞きたがるか | PARTLY_ADDRESSED | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E。WW-R-1514 |
+| WW-OE-1503 | WW-U-1501 | 枠の宣言がどの章にまで及ぶか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1504 | WW-U-1501 | アムネシアとの別れから枠の秋までの時の長さ | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1505 | WW-U-1502 | 果たし状の後に何があったか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1506 | WW-U-1502 | 恋文の書き手と届いた理由（第三章で書き手が明かされる） | PARTLY_ADDRESSED | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E。WW-R-1524 |
+| WW-OE-1507 | WW-U-1502 | 帽子の前の着用者のその後 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1508 | WW-U-1502 | 帽子と魔法なしで鳩が郵便を担えるか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1509 | WW-U-1503 | 大怪盗の本名と宛先の名。住所の出所の揺れを含む | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1510 | WW-U-1503 | 感謝の声の話者 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1511 | WW-U-1503 | 国の統治のこれからと、元国王や兵士から語り手への咎め | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1512 | WW-U-1503 | 連れ出しは告白の日の続きか、パレードの日か | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1513 | WW-U-1503 | 同じ恋文の二つの版の差 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1514 | WW-U-1503 | 王女の髪を切った経緯 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1515 | WW-U-1503 | 予告された未来：クチナシへの手紙、真相を語る日、王女の帰還 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1516 | WW-U-1504 | 師匠の娘はだれか〔外部知識の混入の疑い〕 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1517 | WW-U-1504 | 師匠の名と現在 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1518 | WW-U-1504 | 今日は何の日か | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1519 | WW-U-1504 | 師匠の課題とナイフの教えの意図 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1520 | WW-U-1504 | シーラの唾は陽動か素行か | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1521 | WW-U-1504 | ダッシュだけの台詞と、背中の震えの主 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1522 | WW-U-1504 | イレイナがこの国でサヤの話をした訪問（既刊の本文に語られない） | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1523 | WW-U-1504 | 島国の返信は逐語の文面か、語り手の戯画的な要約か | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1524 | WW-U-1505 | 好き放題と詐欺的行為の中身、だれが損をしたか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1525 | WW-U-1505 | 話をしましょうという語りかけはだれに向くか。第一章の枠との関係 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1526 | WW-U-1505 | この話の時。時を決める語も季節の語もない | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1527 | WW-U-1506 | 冒頭の三人称の区間の語り手 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1528 | WW-U-1506 | 噂の出所 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1529 | WW-U-1506 | 最後の区間の時と場所 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1530 | WW-U-1506 | ロザミアが交流をどう知ったか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1531 | WW-U-1506 | アヴィリアの赤面の理由（語り手が伏せる） | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1532 | WW-U-1507 | 元の管理者が語り手を送った意図 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1533 | WW-U-1507 | だれかが男に危険を告げたか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1534 | WW-U-1507 | 語り手が真相を知った後、男に知らせたか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1535 | WW-U-1507 | 案内板を折った者 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1536 | WW-U-1507 | 男の生死 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1537 | WW-U-1507 | 語り手の曝露 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1538 | WW-U-1507 | 屋敷をだれが任せたか（任されたと奪われた） | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1539 | WW-U-1508 | 没収された財布と水晶は返されたか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1540 | WW-U-1508 | 語り手は領主にアネモネの正体を告げたか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1541 | WW-U-1508 | アネモネは正体を明かし、街の人と暮らすか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1542 | WW-U-1508 | 結びの〈何も見えない〉の意味 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1543 | WW-U-1508 | 去った日の朝の区間の時（対話の前の朝が有力、日付の変わった後の朝が対抗）と、対決の後の予言者 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1544 | WW-U-1508 | 人質の件の後に予言者が毎日現れるようになった理由。語り手の魔法を光景として見ていたか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1545 | WW-U-1508 | 兵と毒の話と、感謝のふりの慣習の時の関係。誇張か、態度の移りか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1546 | WW-U-1508 | 人質の件の自己成就（HYPOTHESIS、中） | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1547 | WW-U-1508 | 指名手配が会う準備になる理由 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1548 | WW-U-1509 | フランの師匠の名と、作者、母との同一は本巻で名指されない〔外部知識の混入の疑い〕 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1549 | WW-U-1509 | 頭領は第四章の首領と同じ人か。年を取らない描写 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1550 | WW-U-1509 | 箱を開けた時の朦朧の原因と、語り手が煙で平常心を保てた理由 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1551 | WW-U-1509 | 地の文へのサヤの応答は、語りの水準の越境か、声に出した言への応答か | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1552 | WW-U-1509 | ミナの秘密がサヤに知られるか、姉妹の今後。ミナ自身の理由 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1553 | WW-U-1509 | 盗まれた金の行方 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1554 | WW-U-1509 | シーラの月のブローチの意味 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1555 | WW-U-1509 | 頭領の身体に直接聞いたことの中身 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1556 | WW-U-1509 | 島国の返信の書き手と、毎回の中身 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1557 | WW-U-1509 | シーラは箱の危険を知ってサヤを先に行かせたか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
 
 Rows WW-OE-0601 to WW-OE-0704: state at the end of WW-MAIN-V02 (s038), 2026-12-21. These are their first states, so no `WW-R` row stands behind them; all are recorded as `OPEN`. The V01 endpoints above keep their 2026-12-13 states: where a V02 unit bears on one of them (WW-OE-0488, 0489, 0490), the route is the V02 edge or annex row named in the V02 reading, and the state is not changed here.
 
 Rows WW-OE-0901 to WW-OE-1012: state at the end of WW-MAIN-V03 (s037), 2026-12-21. These are their first states, so no `WW-R` row stands behind them; all are recorded as `OPEN`. The rows of V01 and V02 above keep their states: where a V03 unit bears on one of them, the route is the V03 edge or annex row named in the V03 reading. WW-OE-0696 and WW-OE-0655 in particular stay as they were (WW-X-0963, 0988); the review withdrew the proposed answer to WW-OE-0696.
 
 Rows WW-OE-1201 to WW-OE-1266: state at the end of WW-MAIN-V04 (s036), 2026-12-21. These are their first states, so no `WW-R` row stands behind them; all are recorded as `OPEN`. Where a later V04 unit bears on a V04 endpoint, the annex row carries a later addition (追記) and the state is still recorded as `OPEN`. The rows of V01 to V03 above keep their states: where a V04 unit bears on one of them (WW-OE-0988, 1000, 1003), the material is recorded in WW-R-1201, 1203 and 1204 of the [evidence register](EVIDENCE_ARGUMENT_AND_REVISION_REGISTER.md), which change no state.
+
+Rows WW-OE-1501 to WW-OE-1557: state at the end of WW-MAIN-V05 (s034), 2026-12-23. These are their first states. Three are recorded as `PARTLY_ADDRESSED` because a later chapter of the same volume answers one part of the question and the reviewer confirmed the edge that carries the answer: WW-OE-1501 and 1502 (whose house, and who the listener is; WW-R-1514) and WW-OE-1506 (who wrote the second letter; WW-R-1524). The rest of each of the three stays open; all others are `OPEN`. The rows of V01 to V04 above keep their states: where a V05 unit bears on one of them (WW-OE-0306, 0466, 0491, 0988, 1003, 1262), the material is recorded in WW-R-1502 to 1506 of the [evidence register](EVIDENCE_ARGUMENT_AND_REVISION_REGISTER.md), which change no state.
 
 ## Knowledge and evidence routes
 
@@ -6026,6 +6392,7 @@ Rows WW-OE-1201 to WW-OE-1266: state at the end of WW-MAIN-V04 (s036), 2026-12-2
 | WW-MAIN-V02 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) C（WW-K-0601〜0663） | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) J（WW-E-0601〜0814） |
 | WW-MAIN-V03 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) C（WW-K-0901〜0956） | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) J（WW-E-0901〜1057） |
 | WW-MAIN-V04 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) C（WW-K-1201〜1229） | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) J（WW-E-1201〜1305） |
+| WW-MAIN-V05 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) C（WW-K-1501〜1535） | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) J（WW-E-1501〜1617） |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -6036,3 +6403,4 @@ Rows WW-OE-1201 to WW-OE-1266: state at the end of WW-MAIN-V04 (s036), 2026-12-2
 | WW-AH-005 | 2026-12-21 | Recorded the units, constraints, edges, rules and endpoints of WW-MAIN-V03 (WW-TX-0003) | 14 unit lines; WW-T-0901 to 0914; WW-X-0901 to 1008 (108 edges: 9 SAME_REFERENT_CONFIRMED at the name tier and 1 for a kind of invention, 1 SAME_EVENT_RETOLD, with reviewer dispositions and WW-R-0913 to 0923); 37 rule lines; 112 endpoint lines (all OPEN); routes to the V03 annex knowledge and evidence tables; a dated state line under the administrative table; earlier rows and text unchanged |
 | WW-AH-006 | 2026-12-21 | Treated the reviewer's second closure addendum on the V03 rows (WW-TX-0003) | Units of WW-X-0914, 0922, 0928, 0943, 0960, 0976 and 0990 mark chapter 14 as the place of the journey-tier condition, not an end of the edge; WW-X-0919 set to FORMAL_RHYME, medium, with chapter 8 added to its Units; WW-U-0301 added to the Units of WW-X-0930; Competing grouping filled for WW-X-0963 and 0964 from their records; not reviewed again; earlier rows and text unchanged |
 | WW-AH-007 | 2026-12-21 | Recorded the units, constraints, edges, rules and endpoints of WW-MAIN-V04 (WW-TX-0004) | 10 unit lines; WW-T-1201 to 1210; WW-X-1201 to 1226 (26 edges: 9 SAME_REFERENT_CONFIRMED at the name tier and 4 at the journey tier, with reviewer dispositions and WW-R-1206 to 1218; one edge the reading types NOT_SAME_REFERENT recorded as UNRESOLVED, one match of a stated dislike as LEXICAL_SIMILARITY); 25 rule lines; 66 endpoint lines (all OPEN); routes to the V04 annex knowledge and evidence tables; a dated state line under the administrative table; earlier rows and text unchanged |
+| WW-AH-008 | 2026-12-23 | Recorded the units, constraints, edges, rules and endpoints of WW-MAIN-V05 (WW-TX-0005) | 9 unit lines; WW-T-1501 to 1516; WW-X-1501 to 1567 (67 edges: 19 SAME_REFERENT_CONFIRMED with reviewer dispositions and WW-R-1507 to 1525, 22 POSSIBLE_SAME_REFERENT, 3 UNRESOLVED as candidates of SAME_EVENT_RETOLD, 10 FORMAL_RHYME, 11 LEXICAL_SIMILARITY, 2 SITUATION_VARIATION); 30 rule lines; 57 endpoint lines (54 OPEN, 3 PARTLY_ADDRESSED); routes to the V05 annex knowledge and evidence tables; a dated state line under the administrative table; register divided under WW-GR-0004 (4): the V05 edges are in part 2 with an index here, earlier edges not moved; earlier rows and text unchanged |

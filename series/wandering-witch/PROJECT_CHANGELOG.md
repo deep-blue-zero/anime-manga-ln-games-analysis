@@ -2,7 +2,7 @@
 title: "Wandering Witch — Project Changelog"
 artifact_id: WW_PROJECT_CHANGELOG
 artifact_type: project_changelog
-version: "1.4"
+version: "1.5"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +11,7 @@ authority_generation: WW-INITIAL
 authority_scope: "Dated history moved verbatim from the current entrypoint, and dated records of foundation changes; no literary findings"
 source_boundary: "Administrative history only"
 created: 2026-12-11
-last_updated: 2026-12-21
+last_updated: 2026-12-23
 do_not_use_as_literary_evidence: true
 ---
 
@@ -187,3 +187,17 @@ The following entrypoint paragraphs stood at version 1.5. They are preserved ver
 > **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **WW-MAIN-V03**. The next permitted operation is **WW-MAIN-V04**. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).
 
 > Committed volume readings: `WW-MAIN-V01` ([reading](readings/WW_MAIN_V01_READING.md), [its local-unit readings](readings/WW_MAIN_V01_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V01_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0001/WW_TX_0001_TRANSACTION_RECORD.md)); `WW-MAIN-V02` ([reading](readings/WW_MAIN_V02_READING.md), [its local-unit readings](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V02_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0002/WW_TX_0002_TRANSACTION_RECORD.md)); `WW-MAIN-V03` ([reading](readings/WW_MAIN_V03_READING.md), [its local-unit readings](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V03_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0003/WW_TX_0003_TRANSACTION_RECORD.md)). There are no character studies, specialist studies, synthetic reconstructions or prior analytical generations. A later topical search must return through this authority route before using any derived output.
+
+## 2026-12-23 — WW-MAIN-V05 committed
+
+- `WW-TX-0005` closed under the rules of `WW-GR-0004`. The fifth volume reading (main file and local-unit part), its register annex, the transaction record with its section 5 in part files, and the preserved contributions were added, and the five registers were extended. The high-water mark moved to `WW-MAIN-V05`. The full checkpoint after `WW-MAIN-V05` comes next, before `WW-MAIN-V06` is admitted.
+- Nineteen confirmation rows were added (`WW-R-1507` to `WW-R-1525`).
+- Correction: the entrypoint at version 1.6 listed `WW-MAIN-V03` twice, once with the annex and transaction record of `WW-MAIN-V04`, and had no entry for `WW-MAIN-V04`. The coordinator's closeout script caused this. The list is rebuilt in version 1.7 with one entry per volume. No analytical content was affected.
+- The atlas passed the split point set by `WW-GR-0004` (4): the V05 recurrence edges are in `STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md`, and the entrypoint's table links to it.
+- Method and architecture are unchanged.
+
+The following entrypoint paragraphs stood at version 1.6. They are preserved verbatim, including the error corrected above; they are not current state.
+
+> **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **WW-MAIN-V04**. The next permitted operation is **WW-MAIN-V05**, followed by the full checkpoint that the run procedure schedules after `WW-MAIN-V05`. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).
+
+> Committed volume readings: `WW-MAIN-V01` ([reading](readings/WW_MAIN_V01_READING.md), [its local-unit readings](readings/WW_MAIN_V01_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V01_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0001/WW_TX_0001_TRANSACTION_RECORD.md)); `WW-MAIN-V02` ([reading](readings/WW_MAIN_V02_READING.md), [its local-unit readings](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V02_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0002/WW_TX_0002_TRANSACTION_RECORD.md)); `WW-MAIN-V03` ([reading](readings/WW_MAIN_V03_READING.md), [its local-unit readings](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V04_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0004/WW_TX_0004_TRANSACTION_RECORD.md)); `WW-MAIN-V03` ([reading](readings/WW_MAIN_V03_READING.md), [its local-unit readings](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V03_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0003/WW_TX_0003_TRANSACTION_RECORD.md)). There are no character studies, specialist studies, synthetic reconstructions or prior analytical generations. A later topical search must return through this authority route before using any derived output.
