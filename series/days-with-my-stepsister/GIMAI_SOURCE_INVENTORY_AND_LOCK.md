@@ -9,7 +9,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GIMAI-INITIAL
 authority_scope: "Witness identity, structural coverage, admission points and locator rules"
-source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and commentary excluded"
+source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and external commentary excluded; the author's essays in AD are a separate creator-statement lane, never evidence about a character"
 created: 2026-12-22
 last_updated: 2026-12-22
 do_not_use_as_literary_evidence: true
@@ -67,6 +67,21 @@ SHA-256 is of the EPUB file. Titles are shown with digit width and spacing norma
 
 The exact classification of each member is recorded in the transaction that reads it.
 
+## Images after the afterword
+
+Classified on 2026-12-22 by a quarantined reader who opened all 85 of them, takes no part in any literary reading, and passed on no content. In V07, V09 and V15, which have no afterword heading, the images after the last chapter were counted. None is a scene, comic or prose passage of its volume.
+
+| Class | Images | Treatment |
+|---|---:|---|
+| Preview of a later volume of this series | 17 | Stays closed until the volume it previews has been read: V01 p260-261; V02 p262-263; V03 p260 and p261; V04 p263; V05 p293; V06 p295; V07 p295; V08 p294-295; V10 p294-295; V11 p326-327; V12 p288-289; V13 p292-293; V14 p290-291; V16 p294-295; V17 p288-289; V18 p288-289. The last previews nothing in this set |
+| Advertisement for a related product of this series | 17 | Apparatus. V02 p261 and V03 p262-263 are of this class |
+| Advertisement for another series | 10 | Apparatus |
+| Store notice | 18 | Apparatus, the same file in every volume |
+| Full jacket | 18 | The synopsis is apparatus. The author's short comment on each jacket is a creator statement and is read with the creator commentary after V18 |
+| Message from the illustrator or another contributor | 5 | V01 p255 to p259, already read and recorded in the V01 transaction as creator statements |
+
+This completes the classification that the V02 record left open for p261 and p262-263. It also confirms that record's reading of the inline character image at `V02-008-P165`: the image shows 葛. The same character stands at `V01-006-P122`. Inline character images in later volumes are listed for the principal of each volume.
+
 ## Side volume: admission of another days
 
 On 2026-12-22 the owner extended the run to include AD, with its stories admitted at the appropriate points in the chronology where these can be established. Placement was made by one quarantined reader who takes no part in any literary reading. This table deliberately carries no titles, names or events. The full reasoning is held outside Git until every story is admitted, then summarized here.
@@ -75,7 +90,7 @@ The volume holds sixteen items. Two are fiction with a place in the story. The o
 
 | Item | Location | Kind | Characters | Latest main volume it depends on | Confidence | Admission in this run |
 |---|---|---|---|---|---|---|
-| `AD-S14` | `AD-028`, `AD-029` P1–P1435 | Fiction | 55,763 | V08 | PROBABLE | Inside the V08 transaction, after the V08 reading is frozen |
+| `AD-S14` | `AD-028`, `AD-029` P1–P1435 | Fiction | 55,763 | V08 | ESTABLISHED, with the qualification below | Inside the V08 transaction, after the V08 reading is frozen |
 | `AD-S16` | `AD-031`, `AD-032` P1–P45 | Fiction | 1,921 | V13 | ESTABLISHED | Inside the V13 transaction, after the V13 reading is frozen |
 | `AD-S01` | `AD-001` | Creator essay | 1,083 | V01 | ESTABLISHED | After V18 |
 | `AD-S02` | `AD-002`, `AD-003` | Creator essay | 3,964 | V01 | ESTABLISHED | After V18 |
@@ -94,7 +109,11 @@ The volume holds sixteen items. Two are fiction with a place in the story. The o
 
 Items are numbered in print order; the characters exclude ruby and image marks. The essays could be scheduled by the volume they depend on, but an author explaining a passage would steer every later reading of the same people. They are therefore held until the V18 reading is frozen, then analysed together as creator commentary: evidence of the author's stated intention, compared with what the readings found, and never used to settle what a character felt. Cover, contents page, title pages and colour plates of AD are withheld until then, except images inside the two stories.
 
-The placement reader read AD in full but only searched the main volumes, so an earlier dependency could have been missed; that is why several rows are `PROBABLE`. A comparison for repeated passages found quotations and single shared lines, and no duplicated text.
+The placement reader read AD in full but only searched the main volumes, so a dependency on a later disclosure could have been missed; that is why several rows are `PROBABLE`. A comparison for repeated passages found quotations and single shared lines, and no duplicated text.
+
+Check before opening: no reader who still has main volumes to read opens a story on a `PROBABLE` row until a quarantined reader, who takes no part in any literary reading, has compared the story with the text of the later main volumes and confirmed both its story time and the latest disclosure it presupposes. The result is entered here as a boundary and a confidence, without content. If the check leaves doubt, the story stays closed until the next boundary at which it is safe, at the latest after V18.
+
+Result, 2026-12-22: a second quarantined reader read both stories in full and searched V01 to V18 for every item they rely on, 41 for `AD-S14` and 12 for `AD-S16`. Both placements are confirmed: neither story presupposes anything first disclosed after its boundary, and neither falls later than the end of its boundary volume. Qualification for `AD-S14`: six of its items also appear in the main text only after V08. The reader judged them incidental, giving away nothing that a later volume holds back; that is a judgement of significance, not a search result. After `AD-S14` is read, a forecast or a claim of first disclosure that rests on a detail also found there says so and carries no prospective credit. The main volumes were searched, not read cover to cover, so a dependency that shares no name or term with them could have been missed.
 
 Rule: a story is admitted after the later of its story-time position and the latest main-volume disclosure it presupposes. If a principal finds, on reading, that a placement was wrong, the finding is recorded here and in the transaction; the reading is not backdated.
 

@@ -9,7 +9,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GIMAI-INITIAL
 authority_scope: "Current routing, lock and run state; literary findings live in the readings and ledgers"
-source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and commentary excluded"
+source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and external commentary excluded; the author's essays in AD are a separate creator-statement lane, never evidence about a character"
 created: 2026-12-22
 last_updated: 2026-12-22
 project_initialization:
@@ -29,15 +29,15 @@ project_initialization:
     - GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md
     - GIMAI_TRANSACTION_AND_READINESS_REGISTER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: V02
+  next_permitted_operation: V05
 sequential_execution:
   run_id: GIMAI-RUN-01
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V18
-  committed_high_water_mark: V01
-  next_candidate_operation: V02
+  committed_high_water_mark: V04
+  next_candidate_operation: V05
   confirmation_between_units: false
   run_state: active
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
@@ -49,7 +49,7 @@ do_not_use_as_literary_evidence: true
 
 Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/days-with-my-stepsister/`. Original-language light-novel project.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `GIMAI-RUN-01` is active: a continuous sequential reading of V01 through V18, one volume per transaction. The committed high-water mark is **V01**. The next operation is V02.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `GIMAI-RUN-01` is active: a continuous sequential reading of V01 through V18, one volume per transaction. The committed high-water mark is **V04**. The next operation is V05.
 
 ## Read in this order
 
@@ -65,6 +65,9 @@ Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/da
 | Unit | Reading | Transaction record |
 |---|---|---|
 | V01 | [deep reading](readings/GIMAI_V01_DEEP_READING.md) | [record](transactions/GIMAI_TX_V01.md) |
+| V02 | [deep reading](readings/GIMAI_V02_DEEP_READING.md) | [record](transactions/GIMAI_TX_V02.md) |
+| V03 | [deep reading](readings/GIMAI_V03_DEEP_READING.md) | [record](transactions/GIMAI_TX_V03.md) |
+| V04 | [deep reading](readings/GIMAI_V04_DEEP_READING.md) | [record](transactions/GIMAI_TX_V04.md) |
 
 Readings are in Japanese with a short English orientation. Every reading was made by participants who declared general prior knowledge of the franchise, so forecasts carry little or no prospective credit; each record states the exposure.
 
@@ -74,7 +77,7 @@ Readings are in Japanese with a short English orientation. Every reading was mad
 |---|---|
 | Units | V01 to V18 in numeric order, one atomic transaction each |
 | Side volume | Two stories of AD, `AD-S14` in the V08 transaction and `AD-S16` in the V13 transaction; the author's essays in AD together in the V18 transaction. See the [admission table](GIMAI_SOURCE_INVENTORY_AND_LOCK.md#side-volume-admission-of-another-days) |
-| Not included | Adaptations, web and YouTube material, translations, commentary, monographs, specialist studies, full synthesis |
+| Not included | Adaptations, web and YouTube material, translations, external commentary, monographs, specialist studies, full synthesis |
 | Stops | V18 closed; owner interruption; a genuine blocker; exhausted execution allowance |
 
 An interrupted run resumes from the committed high-water mark in this file's front matter, after checking that the reading, record and ledger rows for that unit exist. Unfinished work on the next unit is not evidence of completion.
