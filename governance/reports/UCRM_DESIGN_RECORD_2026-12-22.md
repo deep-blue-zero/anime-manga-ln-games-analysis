@@ -311,6 +311,21 @@ On 2026-12-23 the owner clarified the purpose of the standard in the review of P
 
 The [authoring guide](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md), [blank template](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_TEMPLATE.md) and [Mio example](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_EXAMPLE_MIO.md) show the model an author saves. The author writes each profile passage once in Markdown and connects it to structured records. A dated scenario packet contains only material eligible for the question. The [format reference](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_REFERENCE.md) defines the fields. Packet builders and reviewers use the [implementation appendix](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md) for retrieval and validation.
 
+### Later review findings
+
+| Finding (automated review comments on PR #1059) | Disposition |
+|---|---|
+| A knowledge or state check could use a record that had been corrected | Accepted in `d4e1dfd20`. Revisions are resolved before any check |
+| A permission, abstention or limit could change without changing the rule's digest | Accepted in `d4e1dfd20`. Its basis is part of the static closure |
+| An operational result could survive a correction to the evidence beneath a delivered profile paragraph, because only the paragraph's words were hashed | Accepted. Confirmed on the Mio model: HIST-01 supports a profile paragraph and is outside RULE-01's closure. Results are now also bound to a passage-basis digest |
+| The pull request description was out of date | Accepted |
+
+The passage basis covers the records a paragraph names and their evidence. It does not cover everything those records depend on. Following every link would end results for changes the paragraph does not mention, and in a small model it would approach the whole.
+
+A disposable script loaded the standalone Mio model, reproduced its published model and V2 passages digests, and passed 11 of 11 cases for the new digest. They cover changed wording, period, locator, descriptor, abstention basis and added correction, each with the paragraph unchanged; an unrelated record; a paragraph that was not delivered; a maturity change; a reworded paragraph; and a rewrapped one. The author of the amendment wrote the cases and no second reader has checked it. The script is not in the repository.
+
+The same amendment restored the condition in MACRP Section 7.3 to every record a rule depends on. The interim wording, "supporting records", could be read to leave out exceptions and motives.
+
 ### First pilot on Yang Wen-li
 
 The following comparison is proposed for a separately authorized pilot. It has not been run. Use the [Yang Wen-li model](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_YANG.md) at a recorded commit. The model records tests against draft 0.3 and marks reference v1.0 as untested.

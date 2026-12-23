@@ -23,6 +23,7 @@ Front matter follows the repository's existing rules, including its boolean veto
 | Closure | `{canonicalization: "ucrm-closure/1.0", records, stubs, qualification, provenance, header}` for the [static closure](#dependency-traversal). The four lists hold `{id, digest}` in ID order. `header` holds `continuity`, `source_boundary`, `orders`, `branches` (or `null`), and the declared `persons` and `domains` whose `ref` is a value in its records, stubs or qualification dependencies, in declared order |
 | Model | `{canonicalization: "ucrm-model/1.0", header, records}`. `header` holds every component that is not a list of records, except `authority` and `section_commentary`, and without `identity.model_version`, which changes even when only a maturity does. `records` lists `{id, digest}` in ID order for all records except `VAL` and `REV` |
 | Passages | `{canonicalization: "ucrm-passages/1.0", passages}`: the `{component, key, text}` of each profile passage and central tension delivered, in document order. `component` is `executive_profile` or `central_tensions` |
+| Passage basis | `{canonicalization: "ucrm-passage-basis/1.0", passages, qualification, provenance}` for the same delivered passages. `passages` holds each descriptor as stored, with its `component` and without `text`, in document order. `qualification` and `provenance` hold `{id, digest}` in ID order, as defined under [Passage basis](#passage-basis) |
 | Commentary | The list of section-commentary texts, as defined below |
 | Scenario packet (`package_digest`) | SHA-256 of the exact bytes given to the respondent. Retain the delivered bytes as the test receipt |
 | File | In single form with no sidecars, SHA-256 of the exact model file bytes. For multiple files, hash the canonical JSON array of `{name, digest}` in filename order, one entry per canonical content file. Include the Markdown authority carrier, canonical model YAML where used, evidence sidecars and any canonical changelog. Names are repository-relative paths and each digest covers the file’s exact bytes. External validation receipts and scenario packets are separate artifacts |
@@ -129,6 +130,15 @@ Terms used in the table:
 - `qualification` contains full record digests for the basis, scope states and voice periods reached by qualification links, including those from stub-line records. Follow further qualification dependencies and effective revision targets. Omit IDs already present in `records`. If an ID appears only as a stub it also appears with its full digest in `qualification`. The stub covers a projection and the qualification check relies on the full record.
 - `provenance` contains all evidence cited by full records, qualification dependencies, stubs and their lines. Follow `rests_on`, `re_presentation_of` and `variant_of` transitively, deduplicating by ID. For the static digest retain in-scope revision alternatives that could become effective at different cutoffs. The four lists and the referenced header data form the closure digest defined above. A change to a permission’s basis can invalidate a test even when that basis was never respondent-facing.
 
+<a id="passage-basis"></a>
+
+**Passage basis for validation.** A delivered profile paragraph or tension may rest on records that no starting record depends on. The passages digest covers only its words, so a second digest covers what those words rest on.
+
+- `qualification` contains the full record digest of every record that a delivered passage names, whether or not the passage also gives explicit `evidence`. Follow qualification links from those records, and any in-scope `CORRECTION` or `REINTERPRETATION` of them, with the visited-ID rule above. Do not follow their other mandatory links. The paragraph rests on the records it names.
+- `provenance` contains the evidence that the descriptors and those records cite, followed to the end as in the static closure.
+
+A corrected record, period, locator or occurrence beneath a paragraph therefore ends the result even if the paragraph reads the same. Rewrapping the paragraph changes neither digest. The operator computes this. It adds nothing to the packet and selects no record for delivery.
+
 ### Assembly order
 
 1. Model identity, version, authority and conformance.
@@ -177,7 +187,7 @@ A scenario packet has a **respondent part** and an **operator part**.
 |---|---|
 | `id`, `layer`, `method` | `method` names the check: a tool and version, `FIDELITY_AUDIT`, `ADVERSARIAL_REVIEW`, or `MACRP_TEST_A` to `MACRP_TEST_G` (not to be confused with the modes MACRP-R, -T and -F) |
 | `target` | `model_id`, `model_version`, `commit`, `file_digest`, `model_digest`, `bound_to` (one or more of `FILE`, `MODEL`, `CLOSURE`), and either `records` (each with its `closure_digest` and, for a rule, the `maturity` it had) or `WHOLE_MODEL` |
-| `delivery` | For operational tests: retrieval contract; assembler and version, or `BY_HAND`; query; starting records; any size limit; passages digest; scenario packet digest (`package_digest`); and where the delivered text is kept. For a whole model given as it stands: `FULL_MODEL`, the scenario packet digest and the commentary digest |
+| `delivery` | For operational tests: retrieval contract; assembler and version, or `BY_HAND`; query; starting records; any size limit; passages digest; passage-basis digest; scenario packet digest (`package_digest`); and where the delivered text is kept. For a whole model given as it stands: `FULL_MODEL`, the scenario packet digest and the commentary digest |
 | `performed_by` | Role; `AUTHOR` or `NON_AUTHOR`; what the person or agent had already seen, including the draft and the author's conclusions |
 | `exposure` | The three facts of MACRP Section 10.3: outcome, latent knowledge, probe |
 | `question` | Link to the frozen question or audit scope |
@@ -196,7 +206,7 @@ Reviewers who share a model, a context or the author's conclusions are not indep
 |---|---|
 | Structural, and any finding about authority, conformance, maturity, promotion or evidence review | `FILE`: the file digest |
 | Analytical, on named records | `CLOSURE`: the closure digest of each |
-| Operational, on an assembled scenario packet | `CLOSURE`: the list of starting records and the closure digest of each, the passages digest, the query, and the contract and assembler |
+| Operational, on an assembled scenario packet | `CLOSURE`: the list of starting records and the closure digest of each, the passages digest, the passage-basis digest, the query, and the contract and assembler |
 | Operational, on `FULL_MODEL` | `MODEL`: the model digest and the commentary digest |
 | Any other `WHOLE_MODEL` result | `MODEL`: the model digest |
 

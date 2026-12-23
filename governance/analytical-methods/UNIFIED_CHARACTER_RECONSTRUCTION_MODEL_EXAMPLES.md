@@ -244,6 +244,7 @@ The following cases use the same fixture. Where a row varies a record, the varia
 | Reinterpretation and state. Make the replacement a `REINTERPRETATION` disclosed at V4. Separately, check the unmodified STATE-01 and its V4 `SUCCESSOR_STATE`, STATE-02. | At V3-3 the rule still uses the accessible belief in the old KNOW-01. At a V4 cutoff it uses the disclosed reinterpretation. For the actual state transition, a V4 scenario uses STATE-02 and marks RULE-01 `OUTSIDE_STATED_STATE`. Its old state is a period in Mio’s life, so the rule’s state link stays with that period. |
 | Corrected state. In a separate V2 variant, add an in-scope `CORRECTION` of STATE-01 covering the same period. Keep the stored `RULE-01.applicability.states: [STATE-01]`. | If the correction qualifies at V2, use it as the rule’s state basis. If its first supporting evidence is V4, suppress the erroneous original state at V2. No state then qualifies and RULE-01 carries `OUTSIDE_STATED_STATE`. |
 | A permission depends on a record outside the delivered set. In a variant, use `PERM-01.records: [ABIL-01]` for a V2 question. Then add V3-3 evidence EV-08 to ABIL-01. | Before the change, its V2 evidence qualifies and PERM-01 permits `VOICE_REGISTER_ONLY`. After the change, its complete basis extends past V2 and the default is `VOICE_PARAPHRASE_ONLY`. Adding EV-08 changes RULE-01’s static digest even when the respondent never sees ABIL-01. Only the operator needs its full qualification record. |
+| The evidence beneath a delivered paragraph changes. At V4, start from RULE-01 and deliver profile paragraph `c`, which rests on HIST-01 and EV-06. In a variant, correct the locator of EV-06 and leave the paragraph as it is. Separately, rewrap the paragraph. | HIST-01 is outside RULE-01’s closure, and the passages digest is unchanged. The passage-basis digest changes, so an earlier operational result becomes `HISTORICAL`. Rewrapping alone changes neither digest. |
 | Permission distance. At C = V4 and S = V2, test PERM-01 for lamp duty, first at D2, then at D3. | At D2 the record qualifies for `VOICE_REGISTER_ONLY`. At D3 its `distance_through: D2` excludes it. The default permits a paraphrase, subject to the independent behavioral limits for a distant transfer. If the distance is unknown, the bounded permission cannot justify a broader voice. |
 | A later witness describes an earlier event. At S = V3-3 compare C = V3-3 and C = V4. | At the first cutoff Mio believes Ren reported her and the story truth is unresolved. At the later cutoff the reader has heard Oda say he saw the lamp himself and Ren told him nothing. The testimony and Mio learning the answer are later than S. A retrospective statement about Oda’s information when he mentioned the lamp can give `about_story_position: V3-2`, `status: SOURCE_ATTRIBUTED` and `evidence: [EV-07, EV-09]`. EV-09 retains Oda as the speaker at V4. Mio still believed Ren had reported her at S. |
 
@@ -316,7 +317,7 @@ VAL-01 preserves the historical structural check on version 1.1, when the model 
   limitations: Shows that the page is well-formed. Says nothing about whether the model is any good.
 ```
 
-VAL-02 illustrates an operational test record for version 1.2. The model, file, RULE-01 closure and V2 passage digests below were computed from the standalone fixture. The remaining placeholders show what a real test would have to capture. No respondent or judge ran this test.
+VAL-02 illustrates an operational test record for version 1.2. The model, file, RULE-01 closure, V2 passages and V2 passage-basis digests below were computed from the standalone fixture. The remaining placeholders show what a real test would have to capture. No respondent or judge ran this test.
 
 ```yaml
 - id: VAL-02
@@ -338,6 +339,7 @@ VAL-02 illustrates an operational test record for version 1.2. The model, file, 
     query: {subject: SYNTH_MIO_THROUGH_V4, continuity: synthetic-novel, mode: AS_OF, story_position: V2, evidence_cutoff: V2, distances: {RULE-01: D1}, persons: [PERSON-ren], domains: [lamp-duty], situation: "The lamp dips. Ren finds Mio at the lamp."}
     starting_records: [RULE-01, STATE-01, REL-01, VOICE-01]
     passages_digest: 23387f5b7b436752a619b897e9122faec4bf03902f1a3628a5950305af287a56
+    passage_basis_digest: 87a274a0278249062f31832b20eb2d479ff5c1c8f36990d21e0dae7ee77ed43c
     package_digest: <digest of the delivered text>
     delivered_text: <path and commit>
   performed_by: {role: <judge>, relation: NON_AUTHOR, had_seen: <inputs>}
