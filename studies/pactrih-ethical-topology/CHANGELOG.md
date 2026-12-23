@@ -1,5 +1,13 @@
 # PACTRIH Study Changelog
 
+## 2026-12-23 — CSV v29 / Interactive Atlas v4
+
+- Publish Shinonome Akito (Project SEKAI game, main story–EVENT_0222) with P7 A6 C8 T5 R6 I2 H2.
+- Publish Azusawa Kohane (Project SEKAI game, main story–EVENT_0222) with P8 A8 C7 T5 R6 I1 H1.
+- Publish Tenma Saki (Project SEKAI game, main story–EVENT_0222) with P8 A7 C7 T4 R7 I1 H1.
+- Publish Aoyagi Toya (Project SEKAI game, main story–EVENT_0222) with P8 A7 C8 T4 R7 I2 H2.
+- Refit the PCA and Ward projection over 140 profiles. Among profiles already published, the cluster changes for 0 at k=8, 0 at k=10 and 0 at k=12.
+
 ## 2026-12-23 — CSV v28 / Interactive Atlas v4
 
 - Publish Asamura Yuta (Days with My Stepsister LN, V01–V07) with P8 A7 C7 T2 R8 I2 H1.
