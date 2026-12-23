@@ -71,7 +71,7 @@ Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/da
 | V05 | [deep reading](readings/GIMAI_V05_DEEP_READING.md) | [record](transactions/GIMAI_TX_V05.md) |
 | V06 | [deep reading](readings/GIMAI_V06_DEEP_READING.md) | [record](transactions/GIMAI_TX_V06.md) |
 
-Readings are in Japanese with a short English orientation. Every reading was made by participants who declared general prior knowledge of the franchise, so forecasts carry little or no prospective credit; each record states the exposure.
+Readings are in English. Those of V01 to V06 were accepted in Japanese; a complete English version stands first in each, with the accepted text unchanged below it ([versions and checks](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#english-versions-of-the-accepted-readings)). From V07 they are written in English only. Every reading was made by participants who declared general prior knowledge of the franchise, so forecasts carry little or no prospective credit; each record states the exposure.
 
 ## Run scope
 
