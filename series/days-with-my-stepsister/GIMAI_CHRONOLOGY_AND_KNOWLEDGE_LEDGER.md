@@ -189,7 +189,7 @@ One row per consequential fact. "Reader" is the reader of the main text in discl
 | GK-053 | 沙季の現代文は38点だった | V02-004 | 悠太：木曜、沙季から〔V02-004-P203〕 | 真綾と両親が点数を知るかは書かれない | ― |
 | GK-054 | 沙季は現代文の再テストを受ける | V02-004 | 悠太：木曜、沙季から〔V02-004-P229〕。真綾：遅くとも月曜。仮の追試問題を作る〔V02-008-P388〕 | 両親が知るかは書かれない | 火曜に94点で合格〔V02-009-P87〕 |
 | GK-070 | 悠太は、沙季を好きだと自覚する（SELF_REPORT） | V03-009 | 悠太：木曜〔V03-009-P271〕。V04：藤波は、好きになってはいけない人がいると聞く。相手は知らされない〔V04-013-P167〕。沙季は月曜に本人から〔V04-015-P72–P97〕。V05：新庄は三十日に悠太から聞く〔V05-011-P65〕。藤波は、好きな人との仲が進んだと聞く〔V05-009-P78–P79〕 | 沙季：目に気持ちを読み取るが、自分の心の鏡だと退ける〔V03-011-P297–P298〕。亜季子：月曜の否定を受け入れたと悠太は見る〔V03-006-P84–P89〕。V04：真綾は尋ねて否定される〔V04-009-P121–P125〕。両親：知る場面はない | 沙季には告げる。両親には、二人で隠す〔V04-015-P174–P181〕 |
-| GK-071 | 沙季は、悠太に惹かれていると独白で言う（SELF_REPORT） | V03-011 | 沙季：一か月前に嫉妬を自覚し、惹かれていると言う〔V03-011-P18–P28〕。V04：工藤は、沙季から聞く〔V04-011-P225–P228〕。新庄は推し、沙季は否定しない〔V04-014-P240–P245〕。V05：真綾は、二人の恋愛を応援すると言い、沙季は打ち消す〔V05-004-P104–P105〕 | 悠太：好意を感じるが、兄へのものと読み直す〔V03-009-P365、V03-009-P412〕。両親、真綾、栞：知る様子は示されない。V04：悠太は月曜に、嬉しいことと嫉妬することを聞くが、種類はわからないと言われる〔V04-015-P155–P166〕。V05：沙季は、好きだとは告げず、悠太のことを考えていると言う〔V05-009-P240〕。両親：知る場面はない | 悠太には、わからないという形で明かす。両親には、二人で隠す |
+| GK-071 | 沙季は、悠太に惹かれていると独白で言う（SELF_REPORT） | V03-011 | 沙季：一か月前に嫉妬を自覚し、惹かれていると言う〔V03-011-P18–P28〕。V04：工藤は、沙季から聞く〔V04-011-P225–P228〕。新庄は推し、沙季は否定しない〔V04-014-P240–P245〕。V05：真綾は、二人の恋愛を応援すると言い、沙季は打ち消す〔V05-004-P104–P105〕。栞は十月、悠太を意識していると思うと沙季に言う。推測で、沙季は認めない〔V05-004-P188–P191〕 | 悠太：好意を感じるが、兄へのものと読み直す〔V03-009-P365、V03-009-P412〕。両親：知る様子は示されない。真綾と栞も、V03では示されない。V04：悠太は月曜に、嬉しいことと嫉妬することを聞くが、種類はわからないと言われる〔V04-015-P155–P166〕。V05：沙季は、好きだとは告げず、悠太のことを考えていると言う〔V05-009-P240〕。両親：知る場面はない | 悠太には、わからないという形で明かす。両親には、二人で隠す |
 | GK-072 | 真綾の誘いは悠太も含むもので、沙季はそれを悠太に伝えなかった | V03-005（伝聞）、V03-011 | 沙季〔V03-011-P47–P53〕。悠太：日曜に丸から誘いを知る〔V03-005-P113–P118〕 | 悠太：真綾から連絡がない理由を旅行と納得し〔V03-007-P259–P260〕、沙季が伝えなかった理由を知る場面はない。真綾：伝わっていなかったと知る場面はない | 沙季は、伝えなかった本当の理由を話さない。真綾に断ったかはGQ-024 |
 | GK-073 | 亜季子が、沙季の息抜きを悠太に頼んだ | V03-006 | 亜季子と悠太〔V03-006-P98–P99〕 | 沙季：知る場面はない。悠太が明かすのは、子どもの頃の話を聞いたことだけ〔V03-006-P456〕 | 悠太が沙季に告げる場面はない |
 | GK-074 | 沙季が髪を切ったのは、栞のような女性らしさを消すためである（SELF_REPORT） | V03-011 | 沙季〔V03-011-P317–P322〕 | 悠太：兄妹だという警告と推す〔V03-010-P101–P103〕。両親：理由を知る場面はない | 沙季が話さない |
@@ -226,7 +226,7 @@ One row per consequential fact. "Reader" is the reader of the main text in discl
 
 ## Row history
 
-Wording of accepted rows that was replaced, kept as it stood. The findings behind the entries of 2026-12-22 whose reason is in English are in the [V02 record](transactions/GIMAI_TX_V02.md#corrections-to-v01-ledger-rows); those whose reason names V04 are in the [V04 record](transactions/GIMAI_TX_V04.md#independent-review); those whose reason names V05 are in the [V05 record](transactions/GIMAI_TX_V05.md#findings-from-the-character-and-relationship-specialist); the others are in the [V03 record](transactions/GIMAI_TX_V03.md#recheck-of-the-corrected-text).
+Wording of accepted rows that was replaced, kept as it stood. The findings behind the entries of 2026-12-22 whose reason is in English are in the [V02 record](transactions/GIMAI_TX_V02.md#corrections-to-v01-ledger-rows); those whose reason names V04 are in the [V04 record](transactions/GIMAI_TX_V04.md#independent-review); those whose reason names V05, except GK-099 and GK-120, are in the [V05 record](transactions/GIMAI_TX_V05.md#findings-from-the-character-and-relationship-specialist); the entries of 2026-12-23 for GK-099 and GK-120 are in the [V06 record](transactions/GIMAI_TX_V06.md#findings-and-dispositions); those whose reason names V06の後の点検 are in the [revision log](GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md#revision-log) of the claim register; the others are in the [V03 record](transactions/GIMAI_TX_V03.md#recheck-of-the-corrected-text).
 
 | Date | ID | Column | Replaced wording | Reason |
 |---|---|---|---|---|
@@ -256,3 +256,5 @@ Wording of accepted rows that was replaced, kept as it stood. The findings behin
 | 2026-12-23 | GK-120 | Fact | 沙季は太一の前で、悠太が好きだと言いかけてやめた | V05の本文では、言葉は胸の内にとどまる〔V05-010-P156–P157〕 |
 | 2026-12-23 | GK-120 | Who does not know or is mistaken | 太一：不良の話と受け取る〔V05-010-P151〕。悠太：この会話のことを聞く場面はない | V06で悠太が会話のことを聞いた〔V06-002-P90–P94〕 |
 | 2026-12-23 | GK-120 | Status | 沙季が言わない | 会話の全体が描かれていない日があるので、場面がないと書く |
+| 2026-12-23 | GK-071 | Who knows, since when, by what means | 沙季：一か月前に嫉妬を自覚し、惹かれていると言う〔V03-011-P18–P28〕。V04：工藤は、沙季から聞く〔V04-011-P225–P228〕。新庄は推し、沙季は否定しない〔V04-014-P240–P245〕。V05：真綾は、二人の恋愛を応援すると言い、沙季は打ち消す〔V05-004-P104–P105〕 | V06の後の点検（R9）。主張台帳の変更記録、GQ-038にある |
+| 2026-12-23 | GK-071 | Who does not know or is mistaken | 悠太：好意を感じるが、兄へのものと読み直す〔V03-009-P365、V03-009-P412〕。両親、真綾、栞：知る様子は示されない。V04：悠太は月曜に、嬉しいことと嫉妬することを聞くが、種類はわからないと言われる〔V04-015-P155–P166〕。V05：沙季は、好きだとは告げず、悠太のことを考えていると言う〔V05-009-P240〕。両親：知る場面はない | V06の後の点検（R9）。主張台帳の変更記録、GQ-038にある |
