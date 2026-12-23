@@ -73,9 +73,11 @@ Reviewed analysis subjects in the `yuru-camp` namespace of the [Character Analys
   - _None._
 - Analytical coverage:
   - `camping-competence-ledger`: MANGA VOLUME: Camping competence ledger records table over the Japanese main manga V01–V19 source boundary. The subject's rows are distributed locatable entries in V04, V06, V13–V17 and V19, not a continuous reading; other volumes are not absence findings.; continuity `yuru-camp-manga`
+  - `food-ledger-table-d`: MANGA VOLUME: Food ledger Table D over the Japanese main manga V01–V15 source boundary. The subject's food acts are distributed locatable rows in V04, V12, V14 and V15, not a continuous reading; pages not opened are not evidence of absence.; continuity `yuru-camp-manga`
   - `manga-v01-v19`: MANGA VOLUME 1–19 (inclusive); continuity `yuru-camp-manga`
 - Reviewed current evidence:
   - [`camping-competence-ledger` — Camping competence ledger, Aoi's cooking, cycling, repair and planning rows (V04–V19)](../../series/yuru-camp/04%20Longitudinal%20Ledgers/YURUCAMP_CAMPING_COMPETENCE_AND_MATERIAL_CULTURE_LEDGER.md#domain-limited-competence-and-resource-records) — **active provisional authority**
+  - [`food-ledger-table-d` — Food ledger Table D, Aoi's routine and characteristic food (V04–V15)](../../series/yuru-camp/04%20Longitudinal%20Ledgers/YURUCAMP_FOOD_RECIPROCITY_AND_HOSPITALITY_LEDGER_V01-V15.md#table-d--recipes-family-food-and-routine-dishes) — **active provisional authority**
   - [`relationship-synthesis-document05-aoi-mei` — Document05 §7 Aoi and Mei (V13–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/05_RELATIONSHIPS_FAMILIARITY_RECIPROCITY_AND_SHARED_HISTORY.md#7-aoi-and-mei-co-learning-with-a-changing-distribution-of-initiative) — **active provisional authority**
   - [`reviewed-individual-monograph` — Accepted individual monograph, Inuyama Aoi (V01–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-AOI_V01_V19_CHARACTER_MONOGRAPH.md) — **active provisional authority**
   - [`reviewed-synthesis-document04-aoi` — Document04 shared character synthesis, §3 Inuyama Aoi (V01–V19)](../../series/yuru-camp/05%20Full-Series%20Synthesis/04_OGAKI_CHIAKI_INUYAMA_AOI_AND_SAITOU_ENA.md) — **active provisional authority**
