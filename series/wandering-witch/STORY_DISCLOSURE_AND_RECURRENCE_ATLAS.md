@@ -2,14 +2,14 @@
 title: "Wandering Witch — Story, Disclosure and Recurrence Atlas"
 artifact_id: WW_STORY_ATLAS
 artifact_type: story_disclosure_recurrence_atlas
-version: "1.6"
+version: "1.7"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Cumulative index of local units, rules and open endpoints, with the full sequence constraints and recurrence edges; the edges from WW-MAIN-V05 on are in part 2 (WW_STORY_ATLAS_PART_02); the local arguments live in the readings and the unit rows in the annexes"
-source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004) and WW-MAIN-V05 (WW-WV-0005) only; main volumes 06–25 and the 2014 Upper and Lower editions unadmitted"
+source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004) and WW-MAIN-V05 (WW-WV-0005) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 06–25 and the 2014 Upper and Lower editions unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-23
 ---
@@ -31,7 +31,7 @@ This atlas relates source-established local units without replacing their full a
 | Local rule/condition `WW-LW-nnnn` | Unit/setting; asserted rule and speaker; observed operation/enforcement; exceptions; who benefits/is constrained; resources/choices; evaluation positions; evidence; whether any cross-unit generalization is supported |
 | Open endpoint `WW-OE-nnnn` | Unit; unresolved event/motive/outcome; explicitly absent evidence versus genuine alternatives; character/reader knowledge; future test allowed only within run; linked claim/dispute; closure history |
 
-Recurrence relation types are `SAME_REFERENT_CONFIRMED / POSSIBLE_SAME_REFERENT / SAME_EVENT_RETOLD / FORMAL_RHYME / THEMATIC_ANALOGY / SITUATION_VARIATION / LEXICAL_SIMILARITY / UNRESOLVED`. A candidate link cannot be silently promoted because a synthesis prefers continuity. Same title/name or similar social function is insufficient alone.
+Recurrence relation types are `SAME_REFERENT_CONFIRMED / POSSIBLE_SAME_REFERENT / SAME_EVENT_RETOLD / FORMAL_RHYME / THEMATIC_ANALOGY / SITUATION_VARIATION / LEXICAL_SIMILARITY / DISTINCT_REFERENT / UNRESOLVED`. `DISTINCT_REFERENT` was added by `WW-GR-0005` (4). A candidate link cannot be silently promoted because a synthesis prefers continuity. Same title/name or similar social function is insufficient alone.
 
 Epistemic modes are `PROSPECTIVE_AT_BOUNDARY / RETROSPECTIVE_WITHIN_ADMITTED_BOUNDARY / EDITION_COMPARATIVE / UNRESOLVED`. Keep the earlier reader's uncertainty even after a later source resolves identity. A main/original comparison stores paired witness identities and cannot overwrite main-lane state.
 
@@ -247,7 +247,7 @@ Rows WW-T-0301 to WW-T-0314 relate units of WW-MAIN-V01. Chapter numbers in them
 - **Order of telling:** 第一章が先。
 - **Story-time relation and uncertainty:** WW-X-0305 が成り立つなら、第六章は第一章より後である。
 - **Supporting evidence:** 語り手が、以前に出会った東洋出身の魔女見習いを思い出す〔V01 s016.b0114〕。
-- **Contrary evidence:** 名がない。後日談との前後は、成り立っても決まらない。
+- **Contrary evidence:** 名がない。WW-X-0305 が成り立てば、見習いという呼び名〔V01 s016.b0114〕から、後日談より後と推せる（条件つき、中）。別れの時の見込みか、緩い呼び方という読みは残る。
 - **Feasible alternative orderings:** WW-X-0305 が成り立たなければ、決まらない。
 - **Admitted frontier:** V01 の巻末。
 - **Mode:** INFERENCE（条件付き）。確度は中。
@@ -299,9 +299,9 @@ Rows WW-T-0301 to WW-T-0314 relate units of WW-MAIN-V01. Chapter numbers in them
 
 Rows WW-T-0601 to WW-T-0638 relate units of WW-MAIN-V02, some to units of V01. Chapter numbers in them are V02 chapters unless 第一巻 is written. The argument is in [V02 精読](readings/WW_MAIN_V02_READING.md) E and in the unit readings of [the local-units part](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md); the annex holds a frozen copy (section L). The V02 records were built from the principal's one-line rows and their locators: where a field says that the row has no such field, the full argument is in the route and the gap is an evidence debt of the reading (V02 精読 K).
 
-### WW-T-0601 — この雨宿りと以後の章の前後（この単位では未決
+### WW-T-0601 — この雨宿りと以後の章の前後
 
-- **Events related:** この雨宿りと以後の章の前後（この単位では未決。 〔V02 s011.b0004〕〔V02 s011.b0020–0022〕
+- **Events related:** この雨宿りと以後の章の前後。 〔V02 s011.b0004〕〔V02 s011.b0020–0022〕
 - **Order of telling:** 語られる単位：プロローグ。
 - **Story-time relation and uncertainty:** この雨宿りと以後の章の前後（この単位では未決。U16 で見直す）
 - **Supporting evidence:** 〔V02 s011.b0004〕〔V02 s011.b0020–0022〕
@@ -402,7 +402,7 @@ Rows WW-T-0601 to WW-T-0638 relate units of WW-MAIN-V02, some to units of V01. C
 - **Story-time relation and uncertainty:** 墓の前の別れと、役人への報告。語る順は報告が先、出来事の順は別れが先と見る（中から高）。対抗は、報告が先で再訪は見込み
 - **Supporting evidence:** 〔V02 s019.b0585〕〔V02 s019.b0604〕〔V02 s019.b0608〕〔V02 s019.b0627〕
 - **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある。
-- **Feasible alternative orderings:** この行の記録には別の並びの欄を立てていない。論証は Route の節にある。
+- **Feasible alternative orderings:** 対抗は、報告が先で再訪は見込み。
 - **Admitted frontier:** WW-MAIN-V02 の巻末（s038）。
 - **Mode:** PROSPECTIVE_AT_BOUNDARY。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0607。
@@ -419,9 +419,9 @@ Rows WW-T-0601 to WW-T-0638 relate units of WW-MAIN-V02, some to units of V01. C
 - **Mode:** PROSPECTIVE_AT_BOUNDARY。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0607。
 
-### WW-T-0611 — この日と、ほかのすべての章との前後（未決
+### WW-T-0611 — この日と、ほかのすべての章との前後
 
-- **Events related:** この日と、ほかのすべての章との前後（未決。 〔V02 s021.b0004〕
+- **Events related:** この日と、ほかのすべての章との前後。 〔V02 s021.b0004〕
 - **Order of telling:** 語られる単位：第七章。
 - **Story-time relation and uncertainty:** この日と、ほかのすべての章との前後（未決。手がかりなし）
 - **Supporting evidence:** 〔V02 s021.b0004〕
@@ -450,7 +450,7 @@ Rows WW-T-0601 to WW-T-0638 relate units of WW-MAIN-V02, some to units of V01. C
 - **Story-time relation and uncertainty:** 第一巻第十四章が先、この章が後。INFERENCE、高い。残る可能性は冗談か忘却
 - **Supporting evidence:** 〔V01 s029.b0157〕〔V02 s022.b0147–0153〕
 - **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある。
-- **Feasible alternative orderings:** この行の記録には別の並びの欄を立てていない。論証は Route の節にある。
+- **Feasible alternative orderings:** 残る可能性は冗談か忘却。
 - **Admitted frontier:** WW-MAIN-V02 の巻末（s038）。
 - **Mode:** PROSPECTIVE_AT_BOUNDARY。INFERENCE。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0609。[V02 精読](readings/WW_MAIN_V02_READING.md) E。
@@ -546,7 +546,7 @@ Rows WW-T-0601 to WW-T-0638 relate units of WW-MAIN-V02, some to units of V01. C
 - **Story-time relation and uncertainty:** 会話の再会は第一巻第十四章の再会。INFERENCE、高い。〈私もね〉が第一巻の会話に続く。別の再会の可能性は残る
 - **Supporting evidence:** 〔V02 s025.b0004–0005〕〔V01 s029.b0284–0287〕〔V01 s031.b0003–0008〕〔V01 s031.b0048–0049〕
 - **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある。
-- **Feasible alternative orderings:** この行の記録には別の並びの欄を立てていない。論証は Route の節にある。
+- **Feasible alternative orderings:** 別の再会の可能性は残る。
 - **Admitted frontier:** WW-MAIN-V02 の巻末（s038）。
 - **Mode:** PROSPECTIVE_AT_BOUNDARY。INFERENCE。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0611。[V02 精読](readings/WW_MAIN_V02_READING.md) E。
@@ -554,9 +554,9 @@ Rows WW-T-0601 to WW-T-0638 relate units of WW-MAIN-V02, some to units of V01. C
 ### WW-T-0622 — 本屋の場面は第一巻第十四章より後
 
 - **Events related:** 本屋の場面は第一巻第十四章より後。 〔V02 s025.b0062–0064〕
-- **Order of telling:** 語られる単位：第十章。
-- **Story-time relation and uncertainty:** 本屋の場面は第一巻第十四章より後。第八章、第九章との前後は未決
-- **Supporting evidence:** 〔V02 s025.b0062–0064〕
+- **Order of telling:** 語られる単位：第十章。 追記 — WW-CP-01（2026-12-23、WW-R-9031）：WW-U-0314（第一巻第十四章）。
+- **Story-time relation and uncertainty:** 本屋の場面は第一巻第十四章より後。第八章、第九章との前後は未決 追記 — WW-CP-01（2026-12-23、WW-R-9031）：WW-T-0621 と WW-X-0676 を条件とする。INFERENCE、高い。
+- **Supporting evidence:** 〔V02 s025.b0062–0064〕 追記 — WW-CP-01（2026-12-23、WW-R-9031）：〔V01 s031.b0048–0049〕。
 - **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある。
 - **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
 - **Admitted frontier:** WW-MAIN-V02 の巻末（s038）。
@@ -590,7 +590,7 @@ Rows WW-T-0601 to WW-T-0638 relate units of WW-MAIN-V02, some to units of V01. C
 ### WW-T-0625 — 第一巻第十四章、第十章、第十一章の順
 
 - **Events related:** 第一巻第十四章、第十章、第十一章の順。 〔V02 s026.b0178〕〔V02 s025.b0004〕
-- **Order of telling:** 語られる単位：第十章、第十一章。
+- **Order of telling:** 語られる単位：第十章、第十一章。 追記 — WW-CP-01（2026-12-23、WW-R-9031）：WW-U-0314。
 - **Story-time relation and uncertainty:** 第一巻第十四章、第十章、第十一章の順。第十章の会話の同定（WW-T-0621）を条件とする
 - **Supporting evidence:** 〔V02 s026.b0178〕〔V02 s025.b0004〕
 - **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある。
@@ -734,7 +734,7 @@ Rows WW-T-0601 to WW-T-0638 relate units of WW-MAIN-V02, some to units of V01. C
 ### WW-T-0637 — エピローグはプロローグの後
 
 - **Events related:** エピローグはプロローグの後。 〔V02 s034.b0013–0016〕
-- **Order of telling:** 語られる単位：エピローグ。
+- **Order of telling:** 語られる単位：エピローグ。 追記 — WW-CP-01（2026-12-23、WW-R-9031）：WW-U-0601。
 - **Story-time relation and uncertainty:** エピローグはプロローグの後（本文が明示）。どれだけ後か、間にどの章が入るかは書かれない。WW-T-0601 の一部だけが決まる
 - **Supporting evidence:** 〔V02 s034.b0013–0016〕
 - **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある。
@@ -786,7 +786,8 @@ Rows WW-T-0901 to WW-T-0914 relate units of WW-MAIN-V03, some to units of V01 an
 - **Events related:** 初めての酒による順の制約：語り手が酒を飲む、または飲んだことに触れる単位は、同じ人で言明が正しい場合に限り、第四章より後。
 - **Order of telling:** 語られる単位：WW-U-0904（第四章）。
 - **Story-time relation and uncertainty:** 初めての酒による順の制約：語り手が酒を飲む、または飲んだことに触れる単位は、同じ人で言明が正しい場合に限り、第四章より後。第一巻と第二巻には該当がない。〔V03 s014.b0071–0072〕〔V03 s016.b0125〕
-  - 注（主任、第四章の R1）：第一巻と第二巻の本文に酒の語の行はなく、黒丸もない（主任の検索。WW-E-0941）。
+  - 注（主任、第四章の R1）：第一巻と第二巻の本文には酒の語の行が五つあるが、語り手が飲む行はない。黒丸はない（主任の検索。WW-E-0941）。
+  - 追記 — WW-CP-01（2026-12-23、WW-R-9031）：第三巻の後の章では、夢の中の酒〔V03 s032.b0510〕だけが見つかった。
 - **Supporting evidence:** 〔V03 s014.b0071–0072〕〔V03 s016.b0125〕
 - **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
@@ -804,7 +805,7 @@ Rows WW-T-0901 to WW-T-0914 relate units of WW-MAIN-V03, some to units of V01 an
 - **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
 - **Admitted frontier:** WW-MAIN-V03 の巻末（s037）。
-- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。 追記 — WW-CP-01（2026-12-23、WW-R-9031）：名の段は確認。この順は旅路の段に依り、そこは UNRESOLVED。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0905。[V03 精読](readings/WW_MAIN_V03_READING.md) E。
 
 ### WW-T-0905 — 第六章の本体と結部の相対の順：本体の一年後が結部で、語りの時点は結部の再会より後
@@ -828,7 +829,7 @@ Rows WW-T-0901 to WW-T-0914 relate units of WW-MAIN-V03, some to units of V01 an
 - **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
 - **Admitted frontier:** WW-MAIN-V03 の巻末（s037）。
-- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。 追記 — WW-CP-01（2026-12-23、WW-R-9031）：年齢の手がかりで、順の行ではない。十四歳と十八歳前後の語り手を一人の年の上に並べることは旅路の段に依り、そこは UNRESOLVED。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0906。[V03 精読](readings/WW_MAIN_V03_READING.md) E。
 
 ### WW-T-0907 — 第七章の時の位置：第五章の数日後に最初の手紙、数日で魔法の完成、その後に杖の一件
@@ -864,7 +865,7 @@ Rows WW-T-0901 to WW-T-0914 relate units of WW-MAIN-V03, some to units of V01 an
 - **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
 - **Admitted frontier:** WW-MAIN-V03 の巻末（s037）。
-- **Mode:** PROSPECTIVE_AT_BOUNDARY。
+- **Mode:** PROSPECTIVE_AT_BOUNDARY。 追記 — WW-CP-01（2026-12-23、WW-R-9031）：名の段は確認。この順は旅路の段に依り、そこは UNRESOLVED。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0909。[V03 精読](readings/WW_MAIN_V03_READING.md) E。
 
 ### WW-T-0910 — 第十章の時の位置：滞在三日目の夜、数日後、更に数日後
@@ -883,7 +884,7 @@ Rows WW-T-0901 to WW-T-0914 relate units of WW-MAIN-V03, some to units of V01 an
 
 - **Events related:** 第十一章の時の位置：十一年前にエステルが国を離れ、十年前に事件、三年前に処刑。
 - **Order of telling:** 語られる単位：WW-U-0911（第十一章）、WW-U-0309（第一巻第九章）。
-- **Story-time relation and uncertainty:** 第十一章の時の位置：十一年前にエステルが国を離れ、十年前に事件、三年前に処刑。章の中は十二時、十年前の五時から六時、結びの三時。語り手は十八歳で、第一巻第一章より後である見込みが高い（INFERENCE、中。WW-X-0976 に依存）。〔V03 s025.b0005〕〔V03 s025.b0039–0047〕〔V03 s025.b0111〕〔V03 s025.b0161〕〔V03 s025.b0264–0266〕〔V03 s027.b0083〕〔V01 s019.b0025–0026〕
+- **Story-time relation and uncertainty:** 第十一章の時の位置：十一年前にエステルが国を離れ、十年前に事件、三年前に処刑。章の中は十二時、十年前の五時から六時、結びの三時。語り手は十八歳で、第一巻第一章より後と推す（INFERENCE、中。WW-X-0976 に依存）。〔V03 s025.b0005〕〔V03 s025.b0039–0047〕〔V03 s025.b0111〕〔V03 s025.b0161〕〔V03 s025.b0264–0266〕〔V03 s027.b0083〕〔V01 s019.b0025–0026〕
 - **Supporting evidence:** 〔V03 s025.b0005〕〔V03 s025.b0039–0047〕〔V03 s025.b0111〕〔V03 s025.b0161〕〔V03 s025.b0264–0266〕〔V03 s027.b0083〕〔V01 s019.b0025–0026〕
 - **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
@@ -891,11 +892,11 @@ Rows WW-T-0901 to WW-T-0914 relate units of WW-MAIN-V03, some to units of V01 an
 - **Mode:** PROSPECTIVE_AT_BOUNDARY。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0911。[V03 精読](readings/WW_MAIN_V03_READING.md) E。
 
-### WW-T-0912 — 第十二章の時の位置：第一の区間（発案）、第二の区間（フランの見習いの初め、壁は既に文字で埋まる）、第三の区間（発案から十数年後）、数日から数週間の後の撤去
+### WW-T-0912 — 第十二章の時の位置：第一の区間（発案）、第二の区間（フランの見習いの初め、壁には既に数えきれない文字がある）、第三の区間（発案から十数年後）、数日から数週間の後の撤去
 
-- **Events related:** 第十二章の時の位置：第一の区間（発案）、第二の区間（フランの見習いの初め、壁は既に文字で埋まる）、第三の区間（発案から十数年後）、数日から数週間の後の撤去。
+- **Events related:** 第十二章の時の位置：第一の区間（発案）、第二の区間（フランの見習いの初め、壁には既に数えきれない文字がある）、第三の区間（発案から十数年後）、数日から数週間の後の撤去。
 - **Order of telling:** 語られる単位：WW-U-0912（第十二章）。
-- **Story-time relation and uncertainty:** 第十二章の時の位置：第一の区間（発案）、第二の区間（フランの見習いの初め、壁は既に文字で埋まる）、第三の区間（発案から十数年後）、数日から数週間の後の撤去、第四の区間（撤去の後、老役人は十数年ぶりと言う）。季節の語はない。〔V03 s028.b0054〕〔V03 s028.b0061〕〔V03 s028.b0089–0090〕〔V03 s028.b0147〕〔V03 s028.b0232〕〔V03 s028.b0246〕〔V03 s028.b0252〕〔V03 s028.b0258〕
+- **Story-time relation and uncertainty:** 第十二章の時の位置：第一の区間（発案）、第二の区間（フランの見習いの初め、壁には既に数えきれない文字がある）、第三の区間（発案から十数年後）、数日から数週間の後の撤去、第四の区間（撤去の後、老役人は十数年ぶりと言う）。季節の語はない。〔V03 s028.b0054〕〔V03 s028.b0061〕〔V03 s028.b0089–0090〕〔V03 s028.b0147〕〔V03 s028.b0232〕〔V03 s028.b0246〕〔V03 s028.b0252〕〔V03 s028.b0258〕 追記 — WW-CP-01（2026-12-23、WW-R-9031）：見習いの頃の壁は〔V03 s028.b0089〕。書く所がなくなるのは、第三の区間の後である〔V03 s028.b0246–0249〕。
 - **Supporting evidence:** 〔V03 s028.b0054〕〔V03 s028.b0061〕〔V03 s028.b0089–0090〕〔V03 s028.b0147〕〔V03 s028.b0232〕〔V03 s028.b0246〕〔V03 s028.b0252〕〔V03 s028.b0258〕
 - **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
@@ -989,14 +990,14 @@ Rows WW-T-1201 to WW-T-1210 relate units of WW-MAIN-V04. Chapter numbers in them
 - **Mode:** PROSPECTIVE_AT_BOUNDARY。
 - **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1205。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
 
-### WW-T-1206 — 第六章は第七章より前（SELF_REPORT と門番の確認、〈ここ最近〉で直前かは不明）
+### WW-T-1206 — 第六章は第七章より前（SELF_REPORT と門番の確認、〈ここ最近〉、日記の上では直前）
 
-- **Events related:** 第六章は第七章より前（SELF_REPORT と門番の確認、〈ここ最近〉で直前かは不明）。
+- **Events related:** 第六章は第七章より前（SELF_REPORT と門番の確認、〈ここ最近〉、日記の上では直前）。
 - **Order of telling:** 語られる単位：WW-U-1206（第六章）、WW-U-1207（第七章）。
-- **Story-time relation and uncertainty:** 第六章は第七章より前（SELF_REPORT と門番の確認、〈ここ最近〉で直前かは不明）。季節は春先（状態：SELF_REPORT）。〔V04 s018.b0006〕〔V04 s021.b0304–0305〕
+- **Story-time relation and uncertainty:** 第六章は第七章より前（SELF_REPORT と門番の確認、〈ここ最近〉、日記の上では直前）。季節は春先（状態：SELF_REPORT）。〔V04 s018.b0006〕〔V04 s021.b0304–0305〕
 - **Supporting evidence:** 〔V04 s018.b0006〕〔V04 s021.b0304–0305〕
 - **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
-- **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
+- **Feasible alternative orderings:** 日記の上では、第七章の直前に訪れた国である〔V04 s021.b0302–0305〕。国でない所への立ち寄りは除けない。
 - **Admitted frontier:** WW-MAIN-V04 の巻末（s036）。
 - **Mode:** PROSPECTIVE_AT_BOUNDARY。
 - **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1206。[V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1207。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
@@ -1017,7 +1018,7 @@ Rows WW-T-1201 to WW-T-1210 relate units of WW-MAIN-V04. Chapter numbers in them
 
 - **Events related:** 第八章の時：二日。
 - **Order of telling:** 語られる単位：WW-U-1201（第一章）、WW-U-1204（第四章）、WW-U-1207（第七章）、WW-U-1208（第八章）、WW-U-1209（第九章）。
-- **Story-time relation and uncertainty:** 第八章の時：二日。一日目は到着から夜、二日目は朝の誤解と出発（枠の朝と結びの朝は同じ）。第七章の出会いからかれこれ一週間。第四章の宿の後。第一章、第九章との前後は未決。〔V04 s022.b0045〕〔V04 s024.b0025〕〔V04 s024.b0032〕〔V04 s024.b0114〕
+- **Story-time relation and uncertainty:** 第八章の時：二日。一日目は到着から夜、二日目は朝の誤解と出発（枠の朝と結びの朝は同じ）。第七章の出会いからかれこれ一週間。第四章の宿の後（中から高。WW-X-1211 に依る）。第一章、第九章との前後は未決。〔V04 s022.b0045〕〔V04 s024.b0025〕〔V04 s024.b0032〕〔V04 s024.b0114〕
 - **Supporting evidence:** 〔V04 s022.b0045〕〔V04 s024.b0025〕〔V04 s024.b0032〕〔V04 s024.b0114〕
 - **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
 - **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
@@ -1029,7 +1030,7 @@ Rows WW-T-1201 to WW-T-1210 relate units of WW-MAIN-V04. Chapter numbers in them
 
 - **Events related:** 第九章の時：春先の一日（入国から出国まで。アムネシアが眠った記述はない）。
 - **Order of telling:** 語られる単位：WW-U-1207（第七章）、WW-U-1208（第八章）、WW-U-1209（第九章）、WW-U-1210（第十章）。
-- **Story-time relation and uncertainty:** 第九章の時：春先の一日（入国から出国まで。アムネシアが眠った記述はない）。第七章の出会いから一週間そこそこ。第八章との前後は未決（第八章が先が中）。第十章の前。〔V04 s025.b0003〕〔V04 s025.b0019〕〔V04 s025.b0058〕〔V04 s025.b0383〕
+- **Story-time relation and uncertainty:** 第九章の時：春先の一日（入国から出国まで。アムネシアが眠った記述はない）。第七章の出会いから一週間そこそこ。第八章との前後は未決。第十章の前。〔V04 s025.b0003〕〔V04 s025.b0019〕〔V04 s025.b0058〕〔V04 s025.b0383〕
 - **Supporting evidence:** 〔V04 s025.b0003〕〔V04 s025.b0019〕〔V04 s025.b0058〕〔V04 s025.b0383〕
 - **Contrary evidence:** この行の記録には反対の証拠の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
 - **Feasible alternative orderings:** 並びの決まらない部分は開いたまま（行の記述のとおり）。
@@ -1263,6 +1264,7 @@ Rows WW-X-0301 to WW-X-0352 relate units of WW-MAIN-V01. Chapter numbers in them
 
 - **Units:** WW-U-0303、WW-U-0305（WW-SUB-008）と、WW-U-0308、WW-U-0307（WW-SUB-001）。
 - **Relation type:** SAME_REFERENT_CONFIRMED（査読の処分を受けた）
+- **Tier:** 名の段：確認。旅路の段：共有（WW-GR-0005 の (2)、WW-R-9037）。2026-12-23。
 - **Evidence of identity or analogy:** 第八章の語り手が、巨漢を会った人として言い、相手も認める〔V01 s018.b0183–0185〕。兄弟を、自分を騙そうとした二人と呼び、出会った頃は手品師だったと言って、否定されない〔V01 s018.b0189〕〔V01 s018.b0265–0266〕。その語り手は、第七章の国に滞在した〔V01 s018.b0007〕。第七章の語り手は、名を名乗る〔V01 s017.b0008〕。
 - **Meaningful variation:** 第三章の本文には、名も、魔女の印もない。第五章には名がないが、語り手が自分を魔女と言い〔V01 s015.b0035〕、巨漢も魔女のお嬢さんと呼ぶ〔V01 s015.b0129〕。
 - **Counterinstances:** 見つからない。
@@ -1275,11 +1277,11 @@ Rows WW-X-0301 to WW-X-0352 relate units of WW-MAIN-V01. Chapter numbers in them
 
 - **Units:** WW-U-0304（WW-SUB-011）と、名のある章（WW-SUB-001）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** 灰色の髪の魔女と、そう、私です、という名乗り〔V01 s014.b0328–0329〕が、第一章〔V01 s009.b0007–0009〕と合う。旅人〔V01 s014.b0100〕、三角帽子〔V01 s014.b0113〕、杖。
+- **Evidence of identity or analogy:** 灰色の髪の魔女と、そう、私です、という名乗り〔V01 s014.b0328–0329〕が、第一章〔V01 s009.b0007–0009〕と合う。旅人〔V01 s014.b0100〕、三角帽子〔V01 s014.b0113〕、杖。 追記 — WW-CP-01（2026-12-23、WW-R-9021）：上に挙げた名乗りの型は、独立の支えにも補いにも数えない〔V03 s028.b0138–0140〕〔V05 s027.b0011–0012〕。
 - **Meaningful variation:** 地の文の悪態がやや強い。
 - **Counterinstances:** 名も、ブローチという語も、ほかの章への言及もない。
-- **Competing grouping:** 同じ名乗り方をする別の灰色の髪の魔女。足場はない。
-- **Confidence:** 高。確認ではない。
+- **Competing grouping:** 同じ名乗り方をする別の灰色の髪の魔女。第一巻に足場はないが、第三巻は、灰色の髪の別の旅の魔女〔V03 s028.b0071〕と、似た昔の旅の魔女〔V03 s028.b0232–0234〕を出す。
+- **Confidence:** 中から高。確認ではない。 理由：髪と身分と三角帽子〔V01 s014.b0113〕だけで、瞳の色もブローチもない。帽子は魔女一般の装いである。
 - **Route:** [V01 精読](readings/WW_MAIN_V01_READING.md) E 3。
 - **Allowed scope of generalization:** 第四章を証拠に使う主張には、この条件を添える。パンを買う台詞の一致（WW-X-0342）は、同定の証拠に数えない。
 
@@ -1338,8 +1340,8 @@ Rows WW-X-0301 to WW-X-0352 relate units of WW-MAIN-V01. Chapter numbers in them
 - **Evidence of identity or analogy:** 旅の魔女〔V01 s024.b0061〕、星のブローチと三角帽子〔V01 s024.b0151〕、ほうき〔V01 s022.b0006〕、敬体の一人称。
 - **Meaningful variation:** ミナと見間違われる人である。容姿の記述は、ほとんどない。
 - **Counterinstances:** 名も、ほかの章への言及もない。
-- **Competing grouping:** 別の旅する魔女。足場はない。
-- **Confidence:** 高。確認ではない。
+- **Competing grouping:** 別の旅する魔女。第一巻に足場はないが、第三巻は、似た昔の旅の魔女〔V03 s028.b0232–0234〕を出す（WW-R-9019、2026-12-23）。
+- **Confidence:** 中。確認ではない。 理由：外見も参照もなく、身分とブローチだけ。同じ種類の WW-X-0609、0646 と揃える。
 - **Route:** [V01 精読](readings/WW_MAIN_V01_READING.md) E 3。
 - **Allowed scope of generalization:** 第十章を証拠に使う主張には、この条件を添える。
 
@@ -1347,7 +1349,7 @@ Rows WW-X-0301 to WW-X-0352 relate units of WW-MAIN-V01. Chapter numbers in them
 
 - **Units:** WW-U-0311（WW-SUB-033）と、名のある章（WW-SUB-001）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** 灰色の髪、瑠璃色の瞳、星のブローチ〔V01 s025.b0007〕、名乗りの一文〔V01 s025.b0009〕。第十四章の結びの像と、語が重なる〔V01 s031.b0333–0335〕。口絵が、この章の二つの文と名を、同じ面に刷る〔V01 画像 images/00002.jpeg、配置 s002.b0001〕。
+- **Evidence of identity or analogy:** 灰色の髪、瑠璃色の瞳、星のブローチ〔V01 s025.b0007〕、名乗りの一文〔V01 s025.b0009〕。第十四章の結びの像と、語が重なる〔V01 s031.b0333–0335〕。口絵が、この章の二つの文と名を、同じ面に刷る〔V01 画像 images/00002.jpeg、配置 s002.b0001〕。 追記 — WW-CP-01（2026-12-23、WW-R-9021）：上に挙げた名乗りの型は、独立の支えにも補いにも数えない〔V03 s028.b0138–0140〕〔V05 s027.b0011–0012〕。
 - **Meaningful variation:** 名を問われて答えたと書くが、答えを省く〔V01 s025.b0032–0033〕。
 - **Counterinstances:** 本文に名がない。口絵は刊行の側の証拠で、本文の根拠とは分けて数える。
 - **Competing grouping:** 別の灰色の髪の魔女。足場はない。
@@ -1385,7 +1387,7 @@ Rows WW-X-0301 to WW-X-0352 relate units of WW-MAIN-V01. Chapter numbers in them
 - **Relation type:** POSSIBLE_SAME_REFERENT（仮説）
 - **Evidence of identity or analogy:** 本の作者の名は筆名〔V01 s027.b0010〕。ニケは最後に、田舎で普通の女性として暮らす〔V01 s031.b0014〕。母は魔法に熟練し〔V01 s027.b0036〕、旅の装いと心得と予備の帽子を持つ〔V01 s027.b0120–0133〕。師は、旅の理由として、まず母の影響を考える〔V01 s029.b0395〕。
 - **Meaningful variation:** 母は、ニケの名を、娘が口にした後に手本として使う〔V01 s027.b0020〕。自分の過去は語らない。
-- **Counterinstances:** 語り手は母を二度、魔道士と呼ぶ〔V01 s009.b0119〕〔V01 s027.b0036〕。本は〈随分と昔の小説〉だと言われる〔V01 s031.b0019〕。結ぶ文はない。
+- **Counterinstances:** 語り手は母を二度、魔道士と呼ぶ〔V01 s009.b0119〕〔V01 s027.b0036〕。本は〈随分と昔の小説〉だと言われる〔V01 s031.b0019〕。結ぶ文はない。 追記 — WW-CP-01（2026-12-23、WW-R-9023）：魔道士の語には二つの意味がある〔V01 s009.b0119–0120〕。
 - **Competing grouping:** 用意のよい有能な母親と、再訪で母と話した師〔V01 s029.b0388〕。どの材料も、単独で説明がつく。
 - **Confidence:** 中。〔外部知識の混入の疑い〕
 - **Route:** [V01 精読](readings/WW_MAIN_V01_READING.md) E 3、F 3。
@@ -1515,6 +1517,7 @@ Rows WW-X-0301 to WW-X-0352 relate units of WW-MAIN-V01. Chapter numbers in them
 
 - **Units:** WW-U-0301、0306、0307、0309、0312、0313、0314。
 - **Relation type:** SAME_REFERENT_CONFIRMED（査読の処分を受けた）
+- **Tier:** 名の段：確認。旅路の段：共有（WW-GR-0005 の (2)、WW-R-9037）。2026-12-23。
 - **Evidence of identity or analogy:** どの章も、本文が同じ名を与える〔V01 s009.b0172〕〔V01 s016.b0031〕〔V01 s017.b0008〕〔V01 s019.b0005〕〔V01 s026.b0063〕〔V01 s027.b0059〕〔V01 s029.b0014〕。第一、九、十二、十四章で、魔女名も合う〔V01 s009.b0123〕〔V01 s021.b0006〕〔V01 s026.b0246〕〔V01 s029.b0018〕。故郷の名が、第七、九、十三、十四章で合う〔V01 s017.b0010〕〔V01 s027.b0011〕〔V01 s031.b0109〕。
 - **Meaningful variation:** 第六章と第七章には、魔女名が出ない。第十二章は、故郷の名を言わない〔V01 s026.b0061〕。
 - **Counterinstances:** 見つからない。
@@ -1780,12 +1783,12 @@ Rows WW-X-0301 to WW-X-0352 relate units of WW-MAIN-V01. Chapter numbers in them
 - **Units:** 話の中の旅の魔女（WW-SUB-036）〔V01 s025.b0252–0262〕と、WW-SUB-026、WW-SUB-045。
 - **Relation type:** UNRESOLVED
 - **Evidence of identity or analogy:** 旅の魔女である。語り手と瓜二つだったと言われる〔V01 s025.b0259〕。
-- **Meaningful variation:** 女性の話は、一人の申告である。時期も、名も、言われない。
+- **Meaningful variation:** 女性の話は、一人の申告である。名は言われない。時期は、女性の年恰好と当時の年頃から、語り手の親の世代の若い頃と推せるだけである〔V01 s025.b0058〕〔V01 s025.b0259〕〔外部知識の混入の疑い〕。
 - **Counterinstances:** 語り手は、母を思い出さない。ニケの本の話にも、触れない。
 - **Competing grouping:** 母の若い頃。よく似た他人。本の中の人との重ね合わせ。
 - **Confidence:** 結びつきの確度は低。〔外部知識の混入の疑い〕
 - **Route:** [V01 精読](readings/WW_MAIN_V01_READING.md) E 3、F 3。
-- **Allowed scope of generalization:** 足りない証拠：名、時期、または母の経歴。結ばない。
+- **Allowed scope of generalization:** 足りない証拠：名、確かな時期、または母の経歴。結ばない。
 
 ### WW-X-0346 — 北の大国
 
@@ -1817,7 +1820,7 @@ Rows WW-X-0301 to WW-X-0352 relate units of WW-MAIN-V01. Chapter numbers in them
 - **Relation type:** UNRESOLVED
 - **Evidence of identity or analogy:** 第三章の巨漢は、語り手の行き先の国の出だと言う〔V01 s013.b0031〕。
 - **Meaningful variation:** 第五章では、この先の国に竜がいると言う。第八章では、故郷へ帰る〔V01 s018.b0241〕。
-- **Counterinstances:** 三つの国が同じか、別かを言う文がない。
+- **Counterinstances:** 三つの国が同じか、別かを言う文がない。 追記 — WW-CP-01（2026-12-23、WW-R-9027）：同じ国とする読みに不利な行：〔V01 s013.b0034〕〔V01 s018.b0007〕〔V01 s018.b0008〕。
 - **Competing grouping:** 同じ国。別々の国。
 - **Confidence:** 決まらない。
 - **Route:** [V01 精読](readings/WW_MAIN_V01_READING.md) E 3。
@@ -1840,7 +1843,7 @@ Rows WW-X-0301 to WW-X-0352 relate units of WW-MAIN-V01. Chapter numbers in them
 - **Units:** 第五章〔V01 s015.b0163〕、第八章〔V01 s018.b0241〕〔V01 s018.b0269〕、第十一章〔V01 s025.b0267〕。
 - **Relation type:** FORMAL_RHYME
 - **Evidence of identity or analogy:** 昔話の結びを、今の出来事に付ける。
-- **Meaningful variation:** 第五章と第八章では、語り手が、めでたくない結末に付ける。第十一章では、女性が、自分の話に付ける。
+- **Meaningful variation:** 第五章では、語り手が、めでたくない結末に付ける〔V01 s015.b0162–0163〕。第八章の二例は、滑稽な大団円に付ける〔V01 s018.b0241〕〔V01 s018.b0269〕。第十一章では、女性が、自分の話に付ける。
 - **Counterinstances:** 重い結末の章では、語り手はこの句を使わない。
 - **Competing grouping:** 皮肉。話を閉じる合図。
 - **Confidence:** 高。
@@ -1878,11 +1881,11 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 - **Units:** WW-U-0601（プロローグ）、WW-U-0301（第一巻第一章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** WW-SUB-052 と WW-SUB-001。 主任が査読に示した材料：雲のような色の髪、黒のローブと三角帽子、星のブローチ、魔女で旅人、折り返す名乗り〔V02 s011.b0007–0010〕〔V02 s011.b0021–0022〕。 査読の処分と主任の扱い：受け入れる。強さは変わらない。第二十三行の確認で第二十四行の灰色の髪が及ぶが、確認には上げない。 〔V02 s011.b0008–0010〕〔V01 s009.b0007–0009〕
+- **Evidence of identity or analogy:** WW-SUB-052 と WW-SUB-001。 主任が査読に示した材料：雲のような色の髪、黒のローブと三角帽子、星のブローチ、魔女で旅人、折り返す名乗り〔V02 s011.b0007–0010〕〔V02 s011.b0021–0022〕。 査読の処分と主任の扱い：受け入れる。強さは変わらない。第二十三行の確認で第二十四行の灰色の髪が及ぶが、確認には上げない。 〔V02 s011.b0008–0010〕〔V01 s009.b0007–0009〕 追記 — WW-CP-01（2026-12-23、WW-R-9021）：上に挙げた名乗りの型は、独立の支えにも補いにも数えない〔V03 s028.b0138–0140〕〔V05 s027.b0011–0012〕。
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
-- **Competing grouping:** 同じ身なりの別の旅の魔女。本文に兆しはないが、名もない。別番号のまま。巻の段で添えた物語の外の材料：口絵の紹介文がプロローグの一文とイレイナの名を一つの紙面に並べる〔V02 画像 images/00002.jpeg〕〔V02 s011.b0010〕。版の側の表示なので根拠に加えない。
-- **Confidence:** 高い。査読の第1行 KEEP_POSSIBLE。
+- **Competing grouping:** 同じ身なりの別の旅の魔女。第二巻の本文に兆しはないが、名もない。第三巻は、灰色の髪の別の魔女〔V03 s028.b0071〕と、似た昔の旅の魔女〔V03 s028.b0232–0234〕を出す（WW-R-9020、2026-12-23）。別番号のまま。巻の段で添えた物語の外の材料：口絵の紹介文がプロローグの一文とイレイナの名を一つの紙面に並べる〔V02 画像 images/00002.jpeg〕〔V02 s011.b0010〕。版の側の表示なので根拠に加えない。
+- **Confidence:** 中から高（査読の時は高い）。査読の第1行 KEEP_POSSIBLE。 理由：髪と身分と装い。装いは魔女一般の印で、灰色の髪の別の魔女を除けない。0746 と、WW-X-0745 により一緒に動かす。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0601。[V02 精読](readings/WW_MAIN_V02_READING.md) G、I。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -1914,6 +1917,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 - **Units:** WW-U-0602（第一章）、WW-U-0307（第一巻第七章）、WW-U-0314（第一巻第十四章）。
 - **Relation type:** SAME_REFERENT_CONFIRMED
+- **Tier:** 名の段：確認。旅路の段：共有（WW-GR-0005 の (2)、WW-R-9037）。2026-12-23。
 - **Evidence of identity or analogy:** 第一章の語り手と第一巻のイレイナ。 主任が査読に示した材料：門での名乗り、旅の魔女、若さ〔V02 s012.b0018–0020〕。 査読の処分と主任の扱い：SAME_REFERENT_CONFIRMED（WW-R-0601）。 〔V02 s012.b0018–0020〕〔V01 s017.b0008〕〔V01 s029.b0014〕
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
@@ -1963,10 +1967,10 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0602（第一章）、WW-U-0306（第一巻第六章）。
 - **Relation type:** THEMATIC_ANALOGY
 - **Evidence of identity or analogy:** 軽い言葉が後に重く働く輪郭。 〔V02 s012.b0131〕〔V02 s012.b0160〕〔V01 s016.b0248〕
-- **Meaningful variation:** 弱い。
+- **Meaningful variation:** 未試験。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 行に程度を記さない（種類による）。
+- **Confidence:** 弱い。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0602。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -2034,6 +2038,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 - **Units:** WW-U-0604（第三章）、WW-U-0309（第一巻第九章）、WW-U-0312（第一巻第十二章）。
 - **Relation type:** SAME_REFERENT_CONFIRMED
+- **Tier:** 名の段：確認。旅路の段：共有（WW-GR-0005 の (2)、WW-R-9037）。2026-12-23。
 - **Evidence of identity or analogy:** 第三章の語り手と WW-SUB-001。 主任が査読に示した材料：名と魔女名の両方の名乗り〔V02 s014.b0193〕。第一巻の授与の場面と合う〔V01 s021.b0006〕。 査読の処分と主任の扱い：SAME_REFERENT_CONFIRMED（WW-R-0602）。 〔V02 s014.b0193〕〔V01 s021.b0006〕〔V01 s026.b0246〕
 - **Meaningful variation:** 名と魔女名の両方が合う
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
@@ -2178,11 +2183,11 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 - **Units:** WW-U-0606（第五章）、WW-U-0313（第一巻第十三章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** WW-SUB-071 と WW-SUB-001。 主任が査読に示した材料：灰色の髪、魔女で旅人、名乗り、母親のお下がりの服〔V02 s018.b0007–0009〕〔V02 s018.b0203〕。第一巻の旅立ちの服と合う〔V01 s027.b0118–0120〕。 査読の処分と主任の扱い：受け入れる。経歴の一致は強さを上げるが、確認の根拠にしない。 〔V02 s018.b0007〕〔V02 s018.b0203〕〔V01 s027.b0118–0120〕
-- **Meaningful variation:** 経歴の一致。対抗する分け方は、母の服を着る別の灰色の髪の魔女で、本文にその兆しはない。査読の第五行 KEEP_POSSIBLE（とても高い。確認に上げない）
+- **Evidence of identity or analogy:** WW-SUB-071 と WW-SUB-001。 主任が査読に示した材料：灰色の髪、魔女で旅人、名乗り、母親のお下がりの服〔V02 s018.b0007–0009〕〔V02 s018.b0203〕。第一巻の旅立ちの服と合う〔V01 s027.b0118–0120〕。 査読の処分と主任の扱い：受け入れる。経歴の一致は強さを上げるが、確認の根拠にしない。 〔V02 s018.b0007〕〔V02 s018.b0203〕〔V01 s027.b0118–0120〕 追記 — WW-CP-01（2026-12-23、WW-R-9021）：上に挙げた名乗りの型は、独立の支えにも補いにも数えない〔V03 s028.b0138–0140〕〔V05 s027.b0011–0012〕。
+- **Meaningful variation:** 経歴の一致。対抗する分け方は、母の服を着る別の灰色の髪の魔女で、本文にその兆しはない。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 母の服を着る別の灰色の髪の魔女。兆しはない。お下がりがどの服かは明示されない
-- **Confidence:** とても高い。査読の第5行 KEEP_POSSIBLE。
+- **Confidence:** とても高い。査読の第5行 KEEP_POSSIBLE。 追記 — WW-CP-01（2026-12-23、WW-R-9038）：確認に上げない。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0606。[V02 精読](readings/WW_MAIN_V02_READING.md) E。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -2190,11 +2195,11 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 - **Units:** WW-U-0606（第五章）、WW-U-0601（プロローグ）、WW-U-0604（第三章）。
 - **Relation type:** FORMAL_RHYME
-- **Evidence of identity or analogy:** 名乗りの句の三度目。 〔V02 s018.b0007–0010〕〔V02 s011.b0021–0022〕〔V02 s014.b0011–0014〕
+- **Evidence of identity or analogy:** 名乗りの句の三度目。 〔V02 s018.b0007–0010〕〔V02 s011.b0021–0022〕〔V02 s014.b0011–0014〕 追記 — WW-CP-01（2026-12-23、WW-R-9038）：WW-X-0602、WW-X-0615 に続く。
 - **Meaningful variation:** 称えるのは自由で、無言だけが続く
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** WW-X-0602、WW-X-0615 に続く。
+- **Confidence:** 程度を記さない。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0606。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -2262,6 +2267,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 - **Units:** WW-U-0607（第六章）、WW-U-0307（第一巻第七章）。
 - **Relation type:** SAME_REFERENT_CONFIRMED
+- **Tier:** 名の段：確認。旅路の段：共有（WW-GR-0005 の (2)、WW-R-9037）。2026-12-23。
 - **Evidence of identity or analogy:** 第六章の語り手と WW-SUB-001。 主任が査読に示した材料：役人の呼び方、本人の名乗り、灰色の髪の魔女〔V02 s019.b0103–0109〕〔V02 s019.b0164〕。 査読の処分と主任の扱い：SAME_REFERENT_CONFIRMED（WW-R-0603）。 〔V02 s019.b0103〕〔V02 s019.b0109〕〔V02 s019.b0164〕〔V01 s017.b0008〕
 - **Meaningful variation:** 名と身分と髪。魔女名は出ない
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
@@ -2419,7 +2425,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0608（第七章）、WW-U-0312（第一巻第十二章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
 - **Evidence of identity or analogy:** WW-SUB-085 と WW-SUB-001。 主任が査読に示した材料：魔女で旅人、ほうき、丁寧な毒舌、〈もはや〉の意味の〈よもや〉〔V02 s021.b0008〕〔V02 s021.b0033〕。灰の魔女と名乗る章と同じ言葉の癖〔V01 s026.b0015〕〔V01 s026.b0364〕。 査読の処分と主任の扱い：受け入れる。高いから下げる（R-02）。〈よもや〉は同定の支えから外す（R-03）。 〔V02 s021.b0008〕〔V02 s021.b0033〕〔V01 s026.b0246〕
-- **Meaningful variation:** 対抗は別の旅の魔女
+- **Meaningful variation:** 未試験。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 別の旅の魔女。名、髪、服、ブローチがない。言葉の癖は、書き手の癖でもありうる。別番号のまま
 - **Confidence:** 中程度。査読の第9行 KEEP_POSSIBLE。
@@ -2455,10 +2461,10 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0608（第七章）、WW-U-0310（第一巻第十章）、WW-U-0312（第一巻第十二章）。
 - **Relation type:** FORMAL_RHYME
 - **Evidence of identity or analogy:** 不在の人の手紙（第一巻第十章、第十二章）。 〔V02 s021.b0099–0101〕〔V01 s024.b0093–0094〕〔V01 s024.b0108–0110〕〔V01 s026.b0378–0379〕
-- **Meaningful variation:** 弱い。ここでは宛名の人が読んだと書かれない
+- **Meaningful variation:** ここでは宛名の人が読んだと書かれない。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 行に程度を記さない（種類による）。
+- **Confidence:** 弱い。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0608。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -2467,7 +2473,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0608（第七章）、WW-U-0606（第五章）、WW-U-0607（第六章）。
 - **Relation type:** THEMATIC_ANALOGY
 - **Evidence of identity or analogy:** 親が残したものを子が受け取る（第五章、第六章）。 〔V02 s021.b0095〕〔V02 s018.b0203〕〔V02 s019.b0187〕
-- **Meaningful variation:** 低い。並びの効果にとどめる
+- **Meaningful variation:** 並びの効果にとどめる。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
 - **Confidence:** 低い。
@@ -2490,6 +2496,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 - **Units:** WW-U-0609（第八章）、WW-U-0309（第一巻第九章）。
 - **Relation type:** SAME_REFERENT_CONFIRMED
+- **Tier:** 名の段：確認。旅路の段：共有（WW-GR-0005 の (2)、WW-R-9037）。2026-12-23。
 - **Evidence of identity or analogy:** 第八章の語り手と WW-SUB-001。 主任が査読に示した材料：サヤの呼び方、地の文の魔女名、偽の文書の名〔V02 s022.b0135〕〔V02 s022.b0153〕〔V02 s022.b0307〕。帽子を譲った過去〔V02 s022.b0131〕。 査読の処分と主任の扱い：SAME_REFERENT_CONFIRMED（WW-R-0604）。 〔V02 s022.b0135〕〔V02 s022.b0153〕〔V01 s021.b0006〕
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
@@ -2514,11 +2521,11 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 - **Units:** WW-U-0609（第八章）、WW-U-0301（第一巻第一章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** 会いに行く、待つ、という言葉（第一巻第一章の後日談）。 〔V01 s011.b0030–0033〕〔V02 s022.b0494–0497〕
-- **Meaningful variation:** 査読の処分を得ていないので確認にしない）。同じ約束が本人に届く。成就は部分的
+- **Evidence of identity or analogy:** 会いに行く、待つ、という言葉（第一巻第一章の後日談）。 〔V01 s011.b0030–0033〕〔V02 s022.b0494–0497〕 追記 — WW-CP-01（2026-12-23、WW-R-9038）：指すものは約束。
+- **Meaningful variation:** 同じ約束が本人に届く。成就は部分的。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 別の人、物または出来事とする分け方。本文はそれを退けない。
-- **Confidence:** 指すものは約束。
+- **Confidence:** 程度を記さない。査読の処分を得ていないので確認にしない。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0609。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -2551,7 +2558,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0609（第八章）、WW-U-0312（第一巻第十二章）。
 - **Relation type:** SITUATION_VARIATION
 - **Evidence of identity or analogy:** 代償を払う大きな術（第一巻第十二章のミラロゼ）。 〔V01 s026.b0380〕〔V01 s026.b0387〕〔V02 s022.b0243–0244〕〔V02 s022.b0420〕
-- **Meaningful variation:** 低い。戻り方は同じでない
+- **Meaningful variation:** 戻り方は同じでない。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
 - **Confidence:** 低い。
@@ -2610,6 +2617,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 - **Units:** WW-U-0610（第九章）。
 - **Relation type:** SAME_REFERENT_CONFIRMED
+- **Tier:** 名の段：確認。旅路の段：共有（WW-GR-0005 の (2)、WW-R-9037）。2026-12-23。
 - **Evidence of identity or analogy:** 第九章の語り手と WW-SUB-001。 主任が査読に示した材料：男への名乗り〔V02 s024.b0041〕。第一巻第一章の治療、懇願、ブローチを自分の経験として思い出し、ブローチを指で確かめる〔V02 s024.b0050–0053〕〔V01 s009.b0105〕〔V01 s009.b0270–0271〕〔V01 s009.b0461–0462〕。 査読の処分と主任の扱い：SAME_REFERENT_CONFIRMED（WW-R-0606）。 〔V02 s024.b0041〕〔V02 s024.b0050–0053〕
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
@@ -2623,7 +2631,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0610（第九章）、WW-U-0301（第一巻第一章）。
 - **Relation type:** SITUATION_VARIATION
 - **Evidence of identity or analogy:** 怪我を治した相手に頼まれる一件（第一巻第一章）。語り手が自分で似ていると言う。 〔V02 s024.b0050–0053〕〔V01 s009.b0105〕〔V01 s009.b0270–0271〕〔V01 s009.b0452〕〔V01 s009.b0461–0462〕
-- **Meaningful variation:** 参照される出来事は同じ、場面どうしは。今度の頼み手は身分と目的を隠す
+- **Meaningful variation:** 参照される出来事は同じ、場面どうしは SITUATION_VARIATION。今度の頼み手は身分と目的を隠す。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
 - **Confidence:** 行に程度を記さない（種類による）。
@@ -2632,7 +2640,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 ### WW-X-0664 — 仲の悪い隣どうしと強すぎる武器
 
-- **Units:** WW-U-0610（第九章）、WW-U-0603（第二章）、WW-U-0604（第三章）、WW-U-0307（第一巻第七章）。
+- **Units:** WW-U-0610（第九章）、WW-U-0603（第二章）、WW-U-0604（第三章）。
 - **Relation type:** SITUATION_VARIATION
 - **Evidence of identity or analogy:** 仲の悪い隣どうしと強すぎる武器（この巻の第二章、第三章）。 〔V02 s013.b0142〕〔V02 s016.b0059–0061〕〔V02 s024.b0264–0268〕〔V01 s017.b0219〕
 - **Meaningful variation:** 結末は三通りで、旅人が和解させる型は立たない。第一巻第七章は一つの国の二つの文化で、ここに入れない
@@ -2683,10 +2691,10 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0610（第九章）、WW-U-0608（第七章）、WW-U-0609（第八章）。
 - **Relation type:** FORMAL_RHYME
 - **Evidence of identity or analogy:** 文書が噓や真相を運ぶ（第七章、第八章）。 〔V02 s021.b0099–0101〕〔V02 s022.b0306〕〔V02 s024.b0125–0129〕
-- **Meaningful variation:** 弱い。配列の模様
+- **Meaningful variation:** 配列の模様。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 行に程度を記さない（種類による）。
+- **Confidence:** 弱い。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0610。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -2731,7 +2739,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0610（第九章）、WW-U-0603（第二章）。
 - **Relation type:** FORMAL_RHYME
 - **Evidence of identity or analogy:** 恩恵の敬語〈差し上げる〉（第二章）。 〔V02 s024.b0174〕〔V02 s024.b0217〕〔V02 s024.b0258〕〔V02 s013.b0131〕
-- **Meaningful variation:** 第二章は台詞、ここは地の文
+- **Meaningful variation:** 第二章は台詞に二度、地の文に一度〔V02 s013.b0151〕。第九章は地の文に多く、台詞にもある〔V02 s024.b0250〕。WW-X-0742 を見る。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
 - **Confidence:** 行に程度を記さない（種類による）。
@@ -2767,7 +2775,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0610（第九章）、WW-U-0301（第一巻第一章）。
 - **Relation type:** UNRESOLVED
 - **Evidence of identity or analogy:** 傷を治す魔法（第一巻第一章の時間逆転の魔法）。 〔V02 s024.b0026–0027〕〔V01 s009.b0099–0100〕〔V01 s009.b0105〕
-- **Meaningful variation:** 同じ魔法かは。
+- **Meaningful variation:** 同じ魔法かは UNRESOLVED。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 結ぶ読み。支えが欠けるので採らない。
 - **Confidence:** 行に程度を記さない（種類による）。
@@ -2779,10 +2787,10 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0611（第十章）、WW-U-0309（第一巻第九章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
 - **Evidence of identity or analogy:** 第十章の語り手（WW-SUB-100）と WW-SUB-001。 主任が査読に示した材料：〈私の師匠たるフラン先生〉と再会し、今も旅をする魔女〔V02 s025.b0004〕〔V02 s025.b0055〕〔V02 s025.b0070〕。第一巻でフランの弟子はイレイナ〔V01 s019.b0267〕〔V01 s019.b0319〕。再会の会話が第一巻の会話に続く〔V01 s031.b0003–0008〕。 査読の処分と主任の扱い：受け入れる。フランの弟子が一人だと本文は言わない。 〔V02 s025.b0004〕〔V02 s025.b0070〕〔V01 s019.b0319〕
-- **Meaningful variation:** とても高い（査読の第十四行 KEEP_POSSIBLE、同じ強さ）。
+- **Meaningful variation:** 未試験。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** フランの別の弟子で旅をする人。第一巻の生徒たちは旅人ではない。名も外見も出ない
-- **Confidence:** とても高い。査読の第14行 KEEP_POSSIBLE。
+- **Confidence:** とても高い。査読の第14行 KEEP_POSSIBLE。 追記 — WW-CP-01（2026-12-23、WW-R-9038）：査読は強さを変えなかった。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0611。[V02 精読](readings/WW_MAIN_V02_READING.md) C、E、I、J。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -2803,7 +2811,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0611（第十章）、WW-U-0314（第一巻第十四章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
 - **Evidence of identity or analogy:** 師との再会（第一巻第十四章）。 〔V02 s025.b0004–0005〕〔V01 s029.b0284–0287〕〔V01 s031.b0003–0008〕〔V01 s031.b0048–0049〕
-- **Meaningful variation:** SAME_EVENT_RETOLD は査読の処分を得ていないので立てない）。INFERENCE、高い。会話は第一巻の隙間を補う
+- **Meaningful variation:** SAME_EVENT_RETOLD は査読の処分を得ていないので立てない。INFERENCE、高い。会話は第一巻の隙間を補う。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 別の人、物または出来事とする分け方。本文はそれを退けない。
 - **Confidence:** 高い。同じ出来事の別の場面と見る。
@@ -2815,10 +2823,10 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0611（第十章）、WW-U-0313（第一巻第十三章）、WW-U-0314（第一巻第十四章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
 - **Evidence of identity or analogy:** 〈ニケの冒険譚〉（同じ作品）。 〔V02 s025.b0005〕〔V01 s027.b0008〕〔V01 s027.b0013–0016〕〔V01 s031.b0003–0015〕
-- **Meaningful variation:** とても高い（題の一致。査読の処分を得ていないので確認にしない）。師と弟子の憧れが同じ本に由来する。WW-X-0311 に材料を一つ加えるが、決め手ではない
+- **Meaningful variation:** 師と弟子の憧れが同じ本に由来する。WW-X-0311 に材料を一つ加えるが、決め手ではない。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 別の人、物または出来事とする分け方。本文はそれを退けない。
-- **Confidence:** とても高い。
+- **Confidence:** とても高い。 追記 — WW-CP-01（2026-12-23、WW-R-9038）：題の一致。査読の処分を得ていないので確認にしない。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0611。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -2851,10 +2859,10 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0611（第十章）、WW-U-0608（第七章）。
 - **Relation type:** SITUATION_VARIATION
 - **Evidence of identity or analogy:** 〈伝説〉の名と、入れ物の中の紙（第七章の伝説のギャンブラー）。 〔V02 s025.b0029〕〔V02 s021.b0038〕〔V02 s021.b0101〕
-- **Meaningful variation:** 弱い。
+- **Meaningful variation:** 未試験。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 行に程度を記さない（種類による）。
+- **Confidence:** 弱い。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0611。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -2874,11 +2882,11 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 - **Units:** WW-U-0611（第十章）、WW-U-0309（第一巻第九章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** フランの〈放浪者〉の名乗り（第一巻）。 〔V01 s021.b0010〕〔V02 s025.b0005〕
+- **Evidence of identity or analogy:** フランの〈放浪者〉の名乗り（第一巻）。 〔V01 s021.b0010〕〔V02 s025.b0005〕 追記 — WW-CP-01（2026-12-23、WW-R-9038）：指すものは師のかつての旅。
 - **Meaningful variation:** かつての旅（時期は書かれない）で、全くの作り話ではなかったと分かる。矛盾しない
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 別の人、物または出来事とする分け方。本文はそれを退けない。
-- **Confidence:** 指すものは師のかつての旅。
+- **Confidence:** 程度を記さない。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0611。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -2911,7 +2919,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0612（第十一章）、WW-U-0611（第十章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
 - **Evidence of identity or analogy:** 三冊の本（第十章）。 〔V02 s025.b0081〕〔V02 s026.b0178〕
-- **Meaningful variation:** 高い。題は出ない。別の本の読みは残る
+- **Meaningful variation:** 題は出ない。別の本の読みは残る。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 別の人、物または出来事とする分け方。本文はそれを退けない。
 - **Confidence:** 高い。
@@ -3038,12 +3046,12 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0612。[V02 精読](readings/WW_MAIN_V02_READING.md) E。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
-### WW-X-0698 — FORMAL_RHYME
+### WW-X-0698 — 傍点の働き：第十一章と第六章
 
 - **Units:** WW-U-0612（第十一章）、WW-U-0610（第九章）、WW-U-0607（第六章）。
 - **Relation type:** FORMAL_RHYME
-- **Evidence of identity or analogy:** FORMAL_RHYME。 〔V02 s026.b0126〕〔V02 s024.b0207〕〔V02 s019.b0484〕
-- **Meaningful variation:** 傍点が裏の意味の印ではない例（第九章の傍点のない〈事故〉と並ぶ）。第六章の〈事故〉に近い働き
+- **Evidence of identity or analogy:** 傍点の働き：第十一章と第六章。 〔V02 s026.b0126〕〔V02 s024.b0207〕〔V02 s019.b0484〕
+- **Meaningful variation:** 第十一章の傍点〔V02 s026.b0126〕は裏の意味の印ではなく、第六章の傍点〔V02 s019.b0484〕は裏の意味の印である。第九章の同じ語には傍点がない〔V02 s024.b0207〕。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
 - **Confidence:** 行に程度を記さない（種類による）。
@@ -3066,6 +3074,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 - **Units:** WW-U-0612（第十一章）。
 - **Relation type:** SAME_REFERENT_CONFIRMED
+- **Tier:** 名の段：確認。旅路の段：共有（WW-GR-0005 の (2)、WW-R-9037）。2026-12-23。
 - **Evidence of identity or analogy:** 第十一章の語り手と WW-SUB-001。 主任が査読に示した材料：調査員への名乗り〔V02 s026.b0085〕。旅人〔V02 s026.b0084〕。前の章の三冊の本〔V02 s026.b0178〕。 査読の処分と主任の扱い：SAME_REFERENT_CONFIRMED（WW-R-0608）。第四行の強さは上げない。 〔V02 s026.b0085〕〔V02 s026.b0178〕
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
@@ -3078,6 +3087,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 - **Units:** WW-U-0613（第十二章）。
 - **Relation type:** SAME_REFERENT_CONFIRMED
+- **Tier:** 名の段：確認。旅路の段：共有（WW-GR-0005 の (2)、WW-R-9037）。2026-12-23。
 - **Evidence of identity or analogy:** 第十二章の語り手と WW-SUB-001。 主任が査読に示した材料：名乗り〈灰の魔女イレイナ〉〔V02 s027.b0126〕。 査読の処分と主任の扱い：SAME_REFERENT_CONFIRMED（WW-R-0609）。 〔V02 s027.b0126〕
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
@@ -3110,7 +3120,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0613。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
-### WW-X-0704 — 同じ国への再訪。この巻で唯一。第六章の〈もう戻らない〉、第一巻第六章の〈また来ま
+### WW-X-0704 — 同じ国への再訪
 
 - **Units:** WW-U-0613（第十二章）、WW-U-0607（第六章）、WW-U-0306（第一巻第六章）。
 - **Relation type:** SITUATION_VARIATION
@@ -3172,7 +3182,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 ### WW-X-0709 — 過ぎた場面の挿絵を後の場面の途中に置く
 
-- **Units:** WW-U-0613（第十二章）。
+- **Units:** WW-U-0613（第十二章）。 追記 — WW-CP-01（2026-12-23、WW-R-9038）：WW-U-0604（第三章）。
 - **Relation type:** FORMAL_RHYME
 - **Evidence of identity or analogy:** 過ぎた場面の挿絵を後の場面の途中に置く（第三章）。 〔V02 画像 images/00024.jpeg、配置 s028.b0001〕〔V02 画像 images/00012.jpeg、配置 s015.b0001〕
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
@@ -3184,7 +3194,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 ### WW-X-0710 — 狩る側が狩られる側に似る
 
-- **Units:** WW-U-0613（第十二章）。
+- **Units:** WW-U-0613（第十二章）。 追記 — WW-CP-01（2026-12-23、WW-R-9038）：WW-U-0612（第十一章）。
 - **Relation type:** THEMATIC_ANALOGY
 - **Evidence of identity or analogy:** 狩る側が狩られる側に似る（第十一章の題）。 〔V02 s027.b0302–0305〕〔V02 s010.b0014〕
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
@@ -3199,7 +3209,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0613（第十二章）、WW-U-0604（第三章）。
 - **Relation type:** SITUATION_VARIATION
 - **Evidence of identity or analogy:** 初めの枠を捨てるのが遅い（第三章の恋人の取り違え）。 〔V02 s027.b0122–0150〕〔V02 s014.b0259–0261〕
-- **Meaningful variation:** 中程度。
+- **Meaningful variation:** 未試験。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
 - **Confidence:** 中程度。
@@ -3211,10 +3221,10 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0613（第十二章）、WW-U-0608（第七章）、WW-U-0610（第九章）。
 - **Relation type:** FORMAL_RHYME
 - **Evidence of identity or analogy:** 書かれたものによる後出しの説明（第七章の手紙、第九章の手紙）。 〔V02 s029.b0049–0078〕〔V02 s021.b0099–0101〕〔V02 s024.b0238–0241〕
-- **Meaningful variation:** 弱い。
+- **Meaningful variation:** 未試験。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 行に程度を記さない（種類による）。
+- **Confidence:** 弱い。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0613。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -3222,11 +3232,11 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 - **Units:** WW-U-0614（第十三章）、WW-U-0314（第一巻第十四章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** 第十三章の語り手（WW-SUB-125）と WW-SUB-001。 主任が査読に示した材料：雲と同じような色の髪、瑠璃色の瞳、黒のローブと三角帽子、星のブローチ、魔女で旅人、名乗りの型〔V02 s030.b0006–0010〕。第一巻の結びの灰色の髪と瑠璃色の瞳〔V01 s031.b0335〕。 査読の処分と主任の扱い：受け入れる。瞳の色が加わるが、名も経歴の一致もない。 〔V02 s030.b0006–0010〕〔V01 s031.b0335〕
-- **Meaningful variation:** 高い（査読の第十九行 KEEP_POSSIBLE、同じ強さ）。
+- **Evidence of identity or analogy:** 第十三章の語り手（WW-SUB-125）と WW-SUB-001。 主任が査読に示した材料：雲と同じような色の髪、瑠璃色の瞳、黒のローブと三角帽子、星のブローチ、魔女で旅人、名乗りの型〔V02 s030.b0006–0010〕。第一巻の結びの灰色の髪と瑠璃色の瞳〔V01 s031.b0335〕。 査読の処分と主任の扱い：受け入れる。瞳の色が加わるが、名も経歴の一致もない。 〔V02 s030.b0006–0010〕〔V01 s031.b0335〕 追記 — WW-CP-01（2026-12-23、WW-R-9021）：上に挙げた名乗りの型は、独立の支えにも補いにも数えない〔V03 s028.b0138–0140〕〔V05 s027.b0011–0012〕。
+- **Meaningful variation:** 未試験。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ身なりの別の旅の魔女。兆しはない。経歴の一致はない。巻の段で添えた物語の外の材料：あとがきが〈雪国と砂漠〉の旅人をイレイナと呼ぶ〔V02 s035.b0008〕。本文の〈砂漠〉は兵士の台詞だけで〔V02 s030.b0133〕、語り手のいる場所とは書かれない。根拠に加えない。
-- **Confidence:** 高い。査読の第19行 KEEP_POSSIBLE。
+- **Confidence:** 高い。査読の第19行 KEEP_POSSIBLE。 追記 — WW-CP-01（2026-12-23、WW-R-9038）：査読は強さを変えなかった。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0614。[V02 精読](readings/WW_MAIN_V02_READING.md) E。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -3234,7 +3244,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 - **Units:** WW-U-0614（第十三章）、WW-U-0601（プロローグ）、WW-U-0604（第三章）。
 - **Relation type:** FORMAL_RHYME
-- **Evidence of identity or analogy:** 名乗りの型（WW-X-0601、WW-X-0688）。 〔V02 s030.b0009–0011〕〔V02 s011.b0013〕〔V02 s014.b0011–0014〕
+- **Evidence of identity or analogy:** 名乗りの型（WW-X-0601、WW-X-0688）。 〔V02 s030.b0009–0011〕〔V02 s011.b0021–0022〕〔V02 s014.b0011–0014〕
 - **Meaningful variation:** 問いの前に惨状が置かれ、冗談がない
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
@@ -3268,13 +3278,13 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 ### WW-X-0717 — 対立する二者の間に立つ
 
-- **Units:** WW-U-0614（第十三章）、WW-U-0610（第九章）。
+- **Units:** WW-U-0614（第十三章）、WW-U-0610（第九章）。 追記 — WW-CP-01（2026-12-23、WW-R-9038）：WW-U-0603（第二章）。
 - **Relation type:** SITUATION_VARIATION
 - **Evidence of identity or analogy:** 対立する二者の間に立つ（第二章、第九章）。 〔V02 s030.b0136〕〔V02 s030.b0145〕〔V02 s024.b0233–0258〕
-- **Meaningful variation:** 弱い。第二章の語り手は未確認
+- **Meaningful variation:** 第二章の語り手は未確認。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 行に程度を記さない（種類による）。
+- **Confidence:** 弱い。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0614。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -3295,10 +3305,10 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0614（第十三章）、WW-U-0602（第一章）。
 - **Relation type:** FORMAL_RHYME
 - **Evidence of identity or analogy:** 本当に言いたいことを相手の前で言わず、地の文に置く（第一章の結び）。 〔V02 s030.b0151–0152〕〔V02 s012.b0178–0179〕
-- **Meaningful variation:** 弱い。
+- **Meaningful variation:** 未試験。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 行に程度を記さない（種類による）。
+- **Confidence:** 弱い。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0614。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -3331,10 +3341,10 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0614（第十三章）、WW-U-0302（第一巻第二章）。
 - **Relation type:** SITUATION_VARIATION
 - **Evidence of identity or analogy:** 託された物を運ぶか返すか（第一巻第二章の花束）。 〔V02 s030.b0107〕〔V01 s012.b0059〕
-- **Meaningful variation:** WW-X-0301 により POSSIBLE_SAME_REFERENT、高。確認ではない）
+- **Meaningful variation:** 第一巻の側の語り手は WW-SUB-004。WW-X-0301 により POSSIBLE_SAME_REFERENT、高。確認ではない。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 第一巻の側の語り手は WW-SUB-004。
+- **Confidence:** 程度を記さない。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0614。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -3366,6 +3376,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 - **Units:** WW-U-0615（第十四章）。
 - **Relation type:** SAME_REFERENT_CONFIRMED
+- **Tier:** 名の段：確認。旅路の段：共有（WW-GR-0005 の (2)、WW-R-9037）。2026-12-23。
 - **Evidence of identity or analogy:** 第十四章の語り手と WW-SUB-001。 主任が査読に示した材料：名乗り〈イレイナといいます〉〈灰の魔女です〉〔V02 s031.b0060〕〔V02 s031.b0127〕。 査読の処分と主任の扱い：SAME_REFERENT_CONFIRMED（WW-R-0610）。 〔V02 s031.b0060〕〔V02 s031.b0127〕
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
@@ -3379,10 +3390,10 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0615（第十四章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
 - **Evidence of identity or analogy:** ルシエ（WW-SUB-132）と、口調を作る村が送った工作員。 主任が査読に示した材料：村は工作員を送り丸め込まれた〔V02 s031.b0046〕。ルシエは村から偵察に来た〔V02 s031.b0186–0188〕。語り手の〈どこかで聞いた話〉〔V02 s031.b0189〕。一か月後に同じ村にいて〈今回も村の意向〉〔V02 s033.b0261〕。 査読の処分と主任の扱い：受け入れる。番号はまとめない。〈今回も〉は語り手の推量。 〔V02 s031.b0046〕〔V02 s031.b0186–0189〕〔V02 s033.b0261〕
-- **Meaningful variation:** 高い（査読の第二十一行 KEEP_POSSIBLE、番号はまとめない）。
+- **Meaningful variation:** 未試験。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 村が別の工作員も送った読み。本文に兆しはない。本文は同じ人だと言わない
-- **Confidence:** 高い。査読の第21行 KEEP_POSSIBLE。
+- **Confidence:** 高い。査読の第21行 KEEP_POSSIBLE。 追記 — WW-CP-01（2026-12-23、WW-R-9038）：番号はまとめない。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0615。[V02 精読](readings/WW_MAIN_V02_READING.md) F、J。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -3394,9 +3405,9 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Meaningful variation:** 番号は別のまま。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 似た毛並みの別の子猫に、同じ名を贈った読み。尾の数は書かれない
-- **Confidence:** 確認。査読の第22行 CONFIRM。
+- **Confidence:** 未決。査読の第 22 行が確認したのは、二つを結ばない扱いである。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0615。[V02 精読](readings/WW_MAIN_V02_READING.md) B、J。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
-- **Allowed scope of generalization:** 査読の第二十二行が結ばない扱いを確認）
+- **Allowed scope of generalization:** 生まれ変わりの証拠にも、別の猫の証拠にもしない。
 
 ### WW-X-0728 — 印刷されない名の二つの評の文
 
@@ -3415,10 +3426,10 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0615（第十四章）、WW-U-0613（第十二章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
 - **Evidence of identity or analogy:** 〈戻るという約束〉の国と第十二章の国。 〔V02 s033.b0248〕〔V02 s029.b0017〕〔V02 s029.b0021–0023〕
-- **Meaningful variation:** HYPOTHESIS（低い〜中程度）。〈約束〉の語と合わない
+- **Meaningful variation:** 〈約束〉の語と合わない。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 別の人、物または出来事とする分け方。本文はそれを退けない。
-- **Confidence:** 行に程度を記さない（種類による）。
+- **Confidence:** HYPOTHESIS、低いから中。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0615。[V02 精読](readings/WW_MAIN_V02_READING.md) C、J。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -3460,13 +3471,13 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 ### WW-X-0733 — 死と再び生まれること
 
-- **Units:** WW-U-0615（第十四章）。
+- **Units:** WW-U-0615（第十四章）。 追記 — WW-CP-01（2026-12-23、WW-R-9027）：WW-U-0613（第十二章）。
 - **Relation type:** SITUATION_VARIATION
 - **Evidence of identity or analogy:** 死と再び生まれること（第十二章の題）。 〔V02 s033.b0049–0054〕〔V02 s010.b0015〕〔V02 s010.b0017〕
-- **Meaningful variation:** 弱い。第十二章には再生がない
+- **Meaningful variation:** 第十二章では、死者がグールとして再び動き、性分の一部が残るとされる〔V02 s029.b0084–0096〕。第十四章の死と新しい子猫とは、同じ人が続くかどうかの示され方が違う。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 行に程度を記さない（種類による）。
+- **Confidence:** 弱い。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0615。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -3511,10 +3522,10 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0615（第十四章）、WW-U-0609（第八章）。
 - **Relation type:** THEMATIC_ANALOGY
 - **Evidence of identity or analogy:** 噓（第八章の噓のつけない国）。 〔V02 s033.b0201〕〔V02 s022.b0008〕
-- **Meaningful variation:** 弱い。
+- **Meaningful variation:** 未試験。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 行に程度を記さない（種類による）。
+- **Confidence:** 弱い。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0615。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -3618,11 +3629,11 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 - **Units:** WW-U-0616（エピローグ）、WW-U-0314（第一巻第十四章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** エピローグの語り手（WW-SUB-141）と WW-SUB-001。 主任が査読に示した材料：灰色の髪、魔女でほうきの旅人、黒のローブと三角帽子、星のブローチ〔V02 s034.b0009〕、名乗りの型〔V02 s034.b0034–0035〕。第一巻の結びの灰色の髪〔V01 s031.b0335〕。巻の結びの一行が第一巻と同文〔V01 s031.b0341〕。 査読の処分と主任の扱い：受け入れる。巻の結びの同文は巻の作りの型で、同一を言わない。 〔V02 s034.b0009〕〔V01 s031.b0335〕
-- **Meaningful variation:** 高い（査読の第二十四行 KEEP_POSSIBLE、同じ強さ）。灰色の髪が初めて明記される
+- **Evidence of identity or analogy:** エピローグの語り手（WW-SUB-141）と WW-SUB-001。 主任が査読に示した材料：灰色の髪、魔女でほうきの旅人、黒のローブと三角帽子、星のブローチ〔V02 s034.b0009〕、名乗りの型〔V02 s034.b0034–0035〕。第一巻の結びの灰色の髪〔V01 s031.b0335〕。巻の結びの一行が第一巻と同文〔V01 s031.b0341〕。 査読の処分と主任の扱い：受け入れる。巻の結びの同文は巻の作りの型で、同一を言わない。 〔V02 s034.b0009〕〔V01 s031.b0335〕 追記 — WW-CP-01（2026-12-23、WW-R-9021）：上に挙げた名乗りの型は、独立の支えにも補いにも数えない〔V03 s028.b0138–0140〕〔V05 s027.b0011–0012〕。
+- **Meaningful variation:** 灰色の髪が初めて明記される。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
-- **Competing grouping:** 同じ身なりの別の旅の魔女。兆しはない。名はない。巻の段で添えた物語の外の材料：第一行と同じ口絵の紹介文〔V02 画像 images/00002.jpeg〕。根拠に加えない。
-- **Confidence:** 高い。査読の第24行 KEEP_POSSIBLE。
+- **Competing grouping:** 同じ身なりの別の旅の魔女。第二巻の本文に兆しはない。名はない。第三巻は、灰色の髪の別の魔女〔V03 s028.b0071〕と、似た昔の旅の魔女〔V03 s028.b0232–0234〕を出す（WW-R-9020、2026-12-23）。巻の段で添えた物語の外の材料：第一行と同じ口絵の紹介文〔V02 画像 images/00002.jpeg〕。根拠に加えない。
+- **Confidence:** 中から高（査読の時は高い）。査読の第24行 KEEP_POSSIBLE。 理由は 0601 と同じ。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0616。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -3631,7 +3642,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0616（エピローグ）、WW-U-0601（プロローグ）。
 - **Relation type:** SAME_REFERENT_CONFIRMED
 - **Evidence of identity or analogy:** エピローグの樹は、プロローグの樹。 〔V02 s034.b0005–0006〕〔V02 s034.b0013–0014〕〔V02 s011.b0004–0005〕
-- **Meaningful variation:** 語り手の記憶による。第二十三行と一体）。丘の上と平原の言い方の差は、同じ平原の中の小さな丘と読めば合う。雨宿りの縁は WW-X-0767 に分けた
+- **Meaningful variation:** 語り手の記憶による。第二十三行と一体。丘の上と平原の言い方の差は、同じ平原の中の小さな丘と読めば合う。雨宿りの縁は WW-X-0767 に分けた。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 別の指示物か別の機会とする分け方。査読の処分とともに退けた（取引記録 第 6 節）。
 - **Confidence:** 確認。査読の補遺 CONFIRM、WW-R-0613。
@@ -3667,10 +3678,10 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0616（エピローグ）、WW-U-0615（第十四章）。
 - **Relation type:** FORMAL_RHYME
 - **Evidence of identity or analogy:** 〈ありふれ〉て〈けれど〉良いという評価の運び（第十四章の名）。 〔V02 s034.b0019–0020〕〔V02 s033.b0296〕
-- **Meaningful variation:** 弱い。
+- **Meaningful variation:** 未試験。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 行に程度を記さない（種類による）。
+- **Confidence:** 弱い。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0616。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -3679,10 +3690,10 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0616（エピローグ）、WW-U-0614（第十三章）。
 - **Relation type:** LEXICAL_SIMILARITY
 - **Evidence of identity or analogy:** 〈誰にでもなく〉呟く（第十三章の謝罪）。 〔V02 s034.b0030〕〔V02 s030.b0152〕
-- **Meaningful variation:** 対照の意図は HYPOTHESIS、低い
+- **Meaningful variation:** 対照の意図は HYPOTHESIS、低い。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 低い。
+- **Confidence:** 一致の程度は記さない。対照の意図は低い。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0616。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -3691,10 +3702,10 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0616（エピローグ）、WW-U-0609（第八章）。
 - **Relation type:** FORMAL_RHYME
 - **Evidence of identity or analogy:** 自分の感情を〈旅人〉の役割の言葉で言う（第八章）。 〔V02 s034.b0023〕〔V02 s022.b0476〕
-- **Meaningful variation:** 弱い。
+- **Meaningful variation:** 未試験。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 行に程度を記さない（種類による）。
+- **Confidence:** 弱い。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0616。[V02 精読](readings/WW_MAIN_V02_READING.md) F。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -3712,7 +3723,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 
 ### WW-X-0754 — プロローグとエピローグの帯は同じ作り。番号付きの章とは違う
 
-- **Units:** WW-U-0616（エピローグ）。
+- **Units:** WW-U-0616（エピローグ）。 追記 — WW-CP-01（2026-12-23、WW-R-9038）：WW-U-0601（プロローグ）、WW-U-0615（第十四章）。
 - **Relation type:** FORMAL_RHYME
 - **Evidence of identity or analogy:** プロローグとエピローグの帯は同じ作り（札の中に題）。番号付きの章とは違う。 〔V02 画像 images/00028.jpeg、配置 s034.b0001〕〔V02 画像 images/00008.jpeg、配置 s011.b0001〕〔V02 画像 images/00026.jpeg、配置 s031.b0001〕
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
@@ -3751,10 +3762,10 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0616（エピローグ）、WW-U-0615（第十四章）、WW-U-0614（第十三章）。
 - **Relation type:** SITUATION_VARIATION
 - **Evidence of identity or analogy:** 行き先を決めずに発つ（第十四章）。 〔V02 s034.b0024〕〔V02 s033.b0202〕〔V02 s030.b0119〕
-- **Meaningful variation:** 弱い。地図で決める章もある
+- **Meaningful variation:** 地図で決める章もある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 行に程度を記さない（種類による）。
+- **Confidence:** 弱い。
 - **Route:** [V02 精読](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md) D の WW-U-0616。[V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -3823,7 +3834,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0613（第十二章）、WW-U-0302（第一巻第二章）。
 - **Relation type:** SITUATION_VARIATION
 - **Evidence of identity or analogy:** 看板を返す行いと第一巻第二章の花束。 〔V02 s029.b0099〕〔V01 s012.b0248–0254〕
-- **Meaningful variation:** 低い。死者の国を去る時の小さな行い（第一巻の側の語り手は WW-SUB-004。WW-X-0301 により POSSIBLE_SAME_REFERENT、高。確認ではない）
+- **Meaningful variation:** 死者の国を去る時の小さな行い（第一巻の側の語り手は WW-SUB-004。WW-X-0301 により POSSIBLE_SAME_REFERENT、高。確認ではない）。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
 - **Confidence:** 低い。
@@ -3835,7 +3846,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0314（第一巻第十四章）、WW-U-0602（第一章）。
 - **Relation type:** UNRESOLVED
 - **Evidence of identity or analogy:** 第一巻の結びの〈魔法使いだらけの国〉と第一章の国。 〔V01 s031.b0338〕〔V02 s012.b0004–0007〕〔V02 s012.b0042〕
-- **Meaningful variation:** 続きと示す言葉がなく、空は雲がなく、この巻は雨
+- **Meaningful variation:** 続きと示す言葉がなく、空は雲がなく、この巻は雨上がりの曇り空〔V02 s012.b0004–0008〕
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 結ぶ読み。支えが欠けるので採らない。
 - **Confidence:** 行に程度を記さない（種類による）。
@@ -3871,7 +3882,7 @@ Rows WW-X-0601 to WW-X-0767 relate units of WW-MAIN-V02, many of them to units o
 - **Units:** WW-U-0616（エピローグ）、WW-U-0601（プロローグ）。
 - **Relation type:** SAME_EVENT_RETOLD
 - **Evidence of identity or analogy:** エピローグの語り手の言う雨宿りは、プロローグの雨宿りと同じ出来事。 〔V02 s034.b0013–0014〕〔V02 s011.b0004〕〔V02 s011.b0020〕
-- **Meaningful variation:** WW-X-0747 から分けた）。エピローグの〈雨が降ったから〉は後からの要約で、プロローグで止まった理由の独立の証拠ではない。間の章が二つの訪れの間に起きたとは言わない
+- **Meaningful variation:** WW-X-0747 から分けた。エピローグの〈雨が降ったから〉は後からの要約で、プロローグで止まった理由の独立の証拠ではない。間の章が二つの訪れの間に起きたとは言わない。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V02 精読 K の債務）。
 - **Competing grouping:** 別の指示物か別の機会とする分け方。査読の処分とともに退けた（取引記録 第 6 節）。
 - **Confidence:** 確認。査読の補遺 CONFIRM、WW-R-0613。
@@ -3884,7 +3895,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 
 - **Units:** WW-U-0901（第一章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** WW-SUB-142 と WW-SUB-001 の縁。POSSIBLE_SAME_REFERENT、高い。外見、身分、名乗りの句。対抗：同じ外見の別の旅の魔女（巻の段階で第十四章の条件とあわせて再検定する）。〔V03 s011.b0005–0008〕〔V03 s011.b0015–0016〕
+- **Evidence of identity or analogy:** WW-SUB-142 と WW-SUB-001 の縁。POSSIBLE_SAME_REFERENT、高い。外見、身分、名乗りの句。対抗：同じ外見の別の旅の魔女（巻の段階で第十四章の条件とあわせて再検定する）。〔V03 s011.b0005–0008〕〔V03 s011.b0015–0016〕 追記 — WW-CP-01（2026-12-23、WW-R-9021）：上に挙げた名乗りの型は、独立の支えにも補いにも数えない〔V03 s028.b0138–0140〕〔V05 s027.b0011–0012〕。 追記 — WW-CP-01（2026-12-23、WW-R-9021）：型の反例は同じ巻の中に既にある（WW-X-0902 の追記）。
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** 同じ外見の別の旅の魔女（巻の段階で第十四章の条件とあわせて再検定する）。
@@ -3892,7 +3903,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0901。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
-### WW-X-0902 — 名乗りの句（外からの描写、だれかという問い、〈そう、私です
+### WW-X-0902 — 名乗りの句（外からの描写、だれかという問い、〈そう、私です。〉）
 
 - **Units:** WW-U-0901（第一章）、WW-U-0902（第二章）、WW-U-0903（第三章）、WW-U-0904（第四章）、WW-U-0906（第六章）、WW-U-0909（第九章）、WW-U-0911（第十一章）、WW-U-0912（第十二章）、WW-U-0913（第十三章）、WW-U-0914（第十四章）、WW-U-0301（第一巻第一章）、WW-U-0601（第二巻プロローグ）、WW-U-0614（第二巻第十三章）。
 - **Relation type:** FORMAL_RHYME
@@ -3906,10 +3917,11 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
   - 追記 — 第十三章：標準形〈そう、私です。〉、鏡の前の〈……誰これ〉（第九章の〈私ですけど〉と同じく自分を他人のように見る）、オークションの〈…………私です、多分。いえ、ほぼ間違いなく。〉（本人の一部の髪がだれのものかを問う変形）。〔V03 s029.b0012–0013〕〔V03 s031.b0065〕〔V03 s031.b0229–0230〕〔V03 s021.b0291〕
   - 追記 — 第十四章：定型〈その魔女は、一体誰か。〉〈そう、私です。〉が目の前の別の〈私〉を指し、直後に〈私ではない私でした〉。定型が字義どおりに成り立ち、同一化が破れる。〔V03 s032.b0058–0061〕
   - 注（主任、第四章の R1）：第四章では名乗りの句が一章に二度出る（WW-E-0939、WW-E-0952）。
+  - 追記 — WW-CP-01（2026-12-23、WW-R-9030）：後の巻の例：〔V05 s027.b0011–0012〕〔V05 s029.b0145–0146〕。
 - **Meaningful variation:** 違いは自分への悪い評が問いに入ること。
 - **Counterinstances:** 追記 — 名乗りの句を持たない単位として WW-U-0903 を記録する（反例の欄）。 ほかの反例の欄は立てていない（V03 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 行の記述のとおり（Evidence の節）。
+- **Confidence:** 型として記録する。確度は立てていない。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0901。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0902。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0903。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -3921,7 +3933,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 行の記述のとおり（Evidence の節）。
+- **Confidence:** 型として記録する。確度は立てていない。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0901。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -3929,7 +3941,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 
 - **Units:** WW-U-0902（第二章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** WW-SUB-144 と WW-SUB-001 の縁。POSSIBLE_SAME_REFERENT、高い。外見と名乗りの句。〔V03 s012.b0007–0010〕〔V03 s012.b0013–0014〕
+- **Evidence of identity or analogy:** WW-SUB-144 と WW-SUB-001 の縁。POSSIBLE_SAME_REFERENT、高い。外見と名乗りの句。〔V03 s012.b0007–0010〕〔V03 s012.b0013–0014〕 追記 — WW-CP-01（2026-12-23、WW-R-9021）：上に挙げた名乗りの型は、独立の支えにも補いにも数えない〔V03 s028.b0138–0140〕〔V05 s027.b0011–0012〕。 追記 — WW-CP-01（2026-12-23、WW-R-9021）：型の反例は同じ巻の中に既にある（WW-X-0902 の追記）。
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
@@ -3961,16 +3973,16 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0901。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0902。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
-### WW-X-0907 — 一人残った女性が死者のそばにいて国を出ると言う
+### WW-X-0907 — 一人残った女性が死者のそばにいて国を出ることを口にする
 
 - **Units:** WW-U-0902（第二章）、WW-U-0312（第一巻第十二章）。
 - **Relation type:** SITUATION_VARIATION
-- **Evidence of identity or analogy:** 一人残った女性が死者のそばにいて国を出ると言う。SITUATION_VARIATION。第一巻第十二章（WW-U-0312、ミラロゼ）。原因と同行の求めが違う。〔V03 s012.b0128–0130〕〔V01 s026.b0410–0412〕
-  - 注（主任、第二章の R1）：ミラロゼとの比較の差分は、原因の有無と同行の求めの有無。
-- **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
+- **Evidence of identity or analogy:** 一人残った女性が死者のそばにいて国を出ることを口にする。SITUATION_VARIATION。第一巻第十二章（WW-U-0312、ミラロゼ）。ミラロゼは旅と同行を口にし、すぐ冗談だと引く〔V01 s026.b0414〕。〔V03 s012.b0128–0130〕〔V01 s026.b0410–0414〕
+  - 注（主任、第二章の R1）：ミラロゼとの比較の差分は、原因の有無と同行の求めの有無（冗談として引かれる）。
+- **Meaningful variation:** ミラロゼは自分で国を滅ぼし、これからのことはまだ何も考えていないと言う〔V01 s026.b0414〕。シャルロッテは滅びの原因ではなく、国を出て行くと言い切る〔V03 s012.b0130〕。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 行の記述のとおり（Evidence の節）。
+- **Confidence:** 型として記録する。確度は立てていない。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0902。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -4035,7 +4047,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
-- **Confidence:** 行の記述のとおり（Evidence の節）。
+- **Confidence:** 型として記録する。確度は立てていない（UNRESOLVED）。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0903。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 本文が支えない結びつきの記録。結びつきの証拠に使わない。
 
@@ -4048,7 +4060,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
-- **Confidence:** 中。 後の扱い：追記 — 査読の後：第 15 行の処分に従い、中から低いに下げる。
+- **Confidence:** 低い（査読の第 15 行。前は中）。 後の扱い：追記 — 査読の後：第 15 行の処分に従い、中から低いに下げる。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0901。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0903。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -4175,7 +4187,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Meaningful variation:** 違い：第一巻の我慢の一か月が、放任と自主性の思い込みとして軽く言い直される。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
-- **Confidence:** 行の記述のとおり（Evidence の節）。 後の扱い：追記 — 査読の後：第 26 行、KEEP_POSSIBLE、高い。
+- **Confidence:** 高い。 後の扱い：追記 — 査読の後：第 26 行、KEEP_POSSIBLE、高い。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0905。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -4267,9 +4279,9 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 
 ### WW-X-0931 — 表向きの評判と実際の差（第三章の記事を改変する国、第四章の産地の偽装、第六章の訳アリの材料）
 
-- **Units:** WW-U-0904（第四章）、WW-U-0906（第六章）。
+- **Units:** WW-U-0903（第三章）、WW-U-0904（第四章）、WW-U-0906（第六章）。
 - **Relation type:** THEMATIC_ANALOGY
-- **Evidence of identity or analogy:** 表向きの評判と実際の差（第三章の記事を改変する国、第四章の産地の偽装、第六章の訳アリの材料）。THEMATIC_ANALOGY、中。仕組みは違い、結ぶ語はない。〔V03 s016.b0054〕〔V03 s018.b0158〕〔V03 s018.b0167〕
+- **Evidence of identity or analogy:** 表向きの評判と実際の差（第三章の記事を改変する国、第四章の産地の偽装、第六章の訳アリの材料）。THEMATIC_ANALOGY、中。仕組みは違い、結ぶ語はない。〔V03 s016.b0054〕〔V03 s018.b0158〕〔V03 s018.b0167〕 追記 — WW-CP-01（2026-12-23、WW-R-9030）：第三章の所在：〔V03 s013.b0004–0008〕。
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
@@ -4302,15 +4314,16 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0902。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0906。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
-### WW-X-0934 — 冷たい行いを恩恵の形で言う〈差し上げる〉（第一章、第四章、第六章）
+### WW-X-0934 — 冷たい行いを恩恵の形で言う〈差し上げる〉（第三巻）
 
-- **Units:** WW-U-0901（第一章）、WW-U-0904（第四章）、WW-U-0906（第六章）、WW-U-0910（第十章）、WW-U-0913（第十三章）。
+- **Units:** WW-U-0901（第一章）、WW-U-0904（第四章）、WW-U-0906（第六章）、WW-U-0908（第八章）、WW-U-0909（第九章）、WW-U-0910（第十章）、WW-U-0911（第十一章）、WW-U-0912（第十二章）、WW-U-0913（第十三章）。
 - **Relation type:** LEXICAL_SIMILARITY
 - **Evidence of identity or analogy:** 冷たい行いを恩恵の形で言う〈差し上げる〉（第一章、第四章、第六章）。LEXICAL_SIMILARITY、中。同一の証拠にしない。〔V03 s011.b0055〕〔V03 s016.b0105〕〔V03 s018.b0022〕〔V03 s018.b0026〕〔V03 s018.b0216〕
   - 追記 — 第十章に〈差し上げる〉が六例あり、後半の四例は住民を欺く段取りに集まる。第三巻の分布は第一章三、第四章一、第六章三、第八章一、第九章九（大半はほうき）、第十章六。LEXICAL_SIMILARITY、中。同一の証拠にしない。〔V03 s024.b0035〕〔V03 s024.b0046〕〔V03 s024.b0136〕〔V03 s024.b0139〕〔V03 s024.b0142〕〔V03 s024.b0143〕
   - 追記 — 第十三章の〈差し上げる〉三例。〔V03 s029.b0029〕〔V03 s031.b0323〕〔V03 s031.b0339〕
+  - 追記 — WW-CP-01（2026-12-23、WW-R-9030）：第十一章〔V03 s025.b0067〕と第十二章〔V03 s028.b0049〕を足し、二十八行。
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
-- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
+- **Counterinstances:** 第十二章の例〔V03 s028.b0049〕は、語り手の癖とする読みの反例。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
 - **Confidence:** 中。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0901。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0904。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0906。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
@@ -4376,7 +4389,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0905。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0906。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
-### WW-X-0940 — 同じ短い句が章の中で枠を作る（第二章の〈相変わらずに
+### WW-X-0940 — 同じ短い句が章の中で枠を作る（第二章の〈相変わらずに。〉、第六章の〈普通ですね〉）
 
 - **Units:** WW-U-0902（第二章）、WW-U-0906（第六章）、WW-U-0914（第十四章）。
 - **Relation type:** FORMAL_RHYME
@@ -4435,7 +4448,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Evidence of identity or analogy:** WW-SUB-172 と WW-SUB-026（イレイナの母）の縁。POSSIBLE_SAME_REFERENT、高い。根拠：内側の語り手の親であること、女性的な口調。補い：第一巻の母の魔法の熟練、フランが翌年ロベッタで母に会ったこと。対抗：父（WW-SUB-025）。WW-X-0943 の処分に依存する。〔V03 s019.b0008〕〔V03 s019.b0040〕〔V03 s019.b0179〕〔V01 s027.b0036〕〔V01 s029.b0388〕
   - 追記 — 査読の後：第 24 行、高いのまま、根拠を組み直す（R-04）。主な支えは第一巻の修行の規則〔V01 s009.b0120–0122〕で、受け手はフランの師なので魔女で、女性である蓋然性が高い。口調は補いにとどめる。反対の材料は、第一巻の語り手が母を魔道士とは思えないほど熟練していたと言う文〔V01 s027.b0036〕。
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
-- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
+- **Counterinstances:** 追記の中の反対の材料〔V01 s027.b0036〕。魔道士の語には二つの意味がある〔V01 s009.b0119–0120〕ので、反対の力は弱い。
 - **Competing grouping:** 父（WW-SUB-025）。
 - **Confidence:** 高い。 後の扱い：追記 — 査読の後：第 24 行、高いのまま、根拠を組み直す（R-04）。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0907。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
@@ -4478,7 +4491,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0907。[V03 精読](readings/WW_MAIN_V03_READING.md) E、I。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** この辺が結ぶ指示物または出来事の同一だけ。解釈や性向の一般化には使わない。
 
-### WW-X-0948 — 黒丸が一人称の内側から外側の枠への戻りを記す（第四章、第七章）
+### WW-X-0948 — 黒丸はイレイナの語りでない区間を記す（第三巻）
 
 - **Units:** WW-U-0904（第四章）、WW-U-0907（第七章）、WW-U-0909（第九章）、WW-U-0912（第十二章）、WW-U-0913（第十三章）、WW-U-0914（第十四章）。
 - **Relation type:** FORMAL_RHYME
@@ -4488,6 +4501,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
   - 追記 — 第十三章の黒丸一つの後は、作中の人物として特定されない三人称の声（WW-SUB-226）でシーラとサヤを語る。黒丸はイレイナの語りでない区間を記すとだけ言え、〈作中のイレイナ以外の人物の語り〉とまでは一般化しない（S-NARR の限定）。白丸五は語り手の区間の区切り。〔V03 s031.b0376–0379〕〔V03 s031.b0404〕
   - 追記 — 第十四章は白丸十一だけで黒丸がない。短髪の私が日記を語り始める箇所にも黒丸は来ない。規則に反しないが確証もしない。〔V03 s032.b0029–0031〕〔V03 s032.b0526–0530〕
   - 注（主任、第七章の R1）：第三巻の黒丸は s016 に一つ、s019 に一つ、s021（第九章）に七つ、s028 に三つ、s031 に一つ。働きは巻の段階で確かめる。
+  - 追記 — WW-CP-01（2026-12-23、WW-R-9030）：WW-C-1223、WW-F-0901、WW-F-1204 を見る。
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
@@ -4553,7 +4567,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
-- **Confidence:** 行の記述のとおり（Evidence の節）。 後の扱い：追記 — 査読の後：第 18 行、縁の強さは中から高。
+- **Confidence:** 中から高。 後の扱い：追記 — 査読の後：第 18 行、縁の強さは中から高。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0908。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0914。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -4680,7 +4694,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** 型の一致（猫に心を奪われる国から、猫を拒む体質で抜けた）だけで、第二巻第十四章の同じ一回の出来事ではないという束ね方（追記の〈二つに分ける〉）。第三巻の〈私〉は〈私〉ごとの旅路を持ちうる（WW-X-0999）。
-- **Confidence:** 行の記述のとおり（Evidence の節）。 後の扱い：追記 — 査読の後：第 28 行、KEEP_POSSIBLE、高い。 注（主任、第九章の R1、査読の後に改めた）：第九章の語り手が猫を拒む体質で脱出できたと振り返ることは、台帳の WW-OE-0696 への答えに使わない。
+- **Confidence:** 高い。 後の扱い：追記 — 査読の後：第 28 行、KEEP_POSSIBLE、高い。 注（主任、第九章の R1、査読の後に改めた）：第九章の語り手が猫を拒む体質で脱出できたと振り返ることは、台帳の WW-OE-0696 への答えに使わない。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0909。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -4693,7 +4707,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** 型の一致だけで、第二巻第十二章の同じ一回の出来事ではないという束ね方（追記の〈二つに分ける〉）。第十四章の回し読みでは、グールのまま死者の楽園から逃げなかった〈私〉もいる〔V03 s032.b0523〕。
-- **Confidence:** 行の記述のとおり（Evidence の節）。 後の扱い：追記 — 査読の後：第 29 行、KEEP_POSSIBLE、高い。
+- **Confidence:** 高い。 後の扱い：追記 — 査読の後：第 29 行、KEEP_POSSIBLE、高い。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0909。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0914。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -4767,11 +4781,11 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
-- **Confidence:** 行の記述のとおり（Evidence の節）。
+- **Confidence:** 身分の段は中。名と外見の段は評価できない。旅路の段は UNRESOLVED。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0910。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0914。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
-### WW-X-0971 — 語り手が自分の知識や魔女の肩書を使い、事実と違う形で金を得る（第一章の偽の占い、第一巻第四章の旅の占い師と〈半額〉の看板、第六章の果物のちらつかせ
+### WW-X-0971 — 語り手が自分の知識や魔女の肩書を使い、事実と違う形で金を得る（第一章の偽の占い、第一巻第四章の旅の占い師と〈半額〉の看板、第六章の果物のちらつかせ、第十章の分け前と退治の申し出）
 
 - **Units:** WW-U-0901（第一章）、WW-U-0906（第六章）、WW-U-0909（第九章）、WW-U-0910（第十章）、WW-U-0911（第十一章）、WW-U-0304（第一巻第四章）。
 - **Relation type:** SITUATION_VARIATION
@@ -4814,7 +4828,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 
 - **Units:** WW-U-0903（第三章）、WW-U-0909（第九章）、WW-U-0910（第十章）。
 - **Relation type:** FORMAL_RHYME
-- **Evidence of identity or analogy:** 読み手への呼びかけ（第三章の記事の文体、第九章の手紙の〈あなた〉、第十章の〈想像してみてください〉〈とお思いでしょうが〉）。FORMAL_RHYME、中。第十章だけが語り手の地の文から作中にいない読み手に向く。〔V03 s013.b0004–0008〕〔V03 s021.b0004–0006〕〔V03 s024.b0042〕〔V03 s024.b0070〕
+- **Evidence of identity or analogy:** 読み手への呼びかけ（第三章の記事の文体、第九章の手紙の〈あなた〉、第十章の〈想像してみてください〉〈とお思いでしょうが〉）。FORMAL_RHYME、中。挙げた三つの章の中では、第十章だけが、語り手の地の文から作中にいない読み手に向く。巻の中では第十四章にも例がある〔V03 s032.b0443〕。〔V03 s013.b0004–0008〕〔V03 s021.b0004–0006〕〔V03 s024.b0042〕〔V03 s024.b0070〕
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
@@ -4822,7 +4836,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0903。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0909。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0910。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
-### WW-X-0975 — 計略の伏せと後出し（第五章の罠、第六章の〈そう、私です
+### WW-X-0975 — 計略の伏せと後出し（第五章の罠、第六章の〈そう、私です。〉、第九章のほうきに託す計画、第十章の伏せた指示と最後の申し出）
 
 - **Units:** WW-U-0905（第五章）、WW-U-0906（第六章）、WW-U-0909（第九章）、WW-U-0910（第十章）、WW-U-0914（第十四章）。
 - **Relation type:** FORMAL_RHYME
@@ -4873,7 +4887,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0911。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
-### WW-X-0979 — 〈私は（、）怖かったのです
+### WW-X-0979 — 〈私は（、）怖かったのです。〉（第九章の結び、第十一章の結び）
 
 - **Units:** WW-U-0909（第九章）、WW-U-0911（第十一章）。
 - **Relation type:** FORMAL_RHYME
@@ -4938,9 +4952,9 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 
 - **Units:** WW-U-0912（第十二章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** WW-SUB-212（第一の区間の旅の魔女）と台帳の WW-SUB-045（ニケ、主人公または作者の筆名）の縁。POSSIBLE_SAME_REFERENT、中。根拠は出典の一行と、第四の区間の伝聞〈作中の魔女が訪れ〉〈作者が実際に訪れ〉。抜粋の〈私〉と作者が同じ人かは明言されない。〔外部知識の混入の疑い〕〔V03 s028.b0057〕〔V03 s028.b0205–0207〕
+- **Evidence of identity or analogy:** WW-SUB-212（第一の区間の旅の魔女）と台帳の WW-SUB-045（ニケ、主人公または作者の筆名）の縁。POSSIBLE_SAME_REFERENT、中。根拠は出典の一行と、第四の区間の伝聞〈作中の魔女が訪れ〉〈作者が実際に訪れ〉。抜粋の〈私〉と作者が同じ人かは明言されない。〔外部知識の混入の疑い〕〔V03 s028.b0057〕〔V03 s028.b0205–0207〕 追記 — WW-CP-01（2026-12-23、WW-R-9023）：WW-X-1517、1518、1560 を見る。強さは上げない。0986（中）と、1517、1518（高い）は、三つを一緒に見直す。
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
-- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
+- **Counterinstances:** 年の計算：風習は始まって十数年〔V03 s028.b0147〕。師匠は壁がまっさらな時に来て、フランと来た時は二十代の半ば〔V03 s028.b0071〕〔V03 s028.b0090〕。イレイナは十八歳〔V03 s025.b0111〕。発案が娘の誕生より前なら、十数年の上の端にしか入らない。
 - **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
 - **Confidence:** 中。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0912。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
@@ -4950,9 +4964,9 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 
 - **Units:** WW-U-0912（第十二章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** WW-SUB-212 と WW-SUB-213（師匠）の縁。POSSIBLE_SAME_REFERENT、中。根拠は師匠の自慢〈そう、私よ〉と、前に来た時は壁がまっさらだったという言。フランは聞き流す。台詞の文末の一致は証拠にしない。対抗：誇張または騙り。〔外部知識の混入の疑い〕〔V03 s028.b0088–0092〕〔V03 s028.b0037〕〔V03 s028.b0094〕
+- **Evidence of identity or analogy:** WW-SUB-212 と WW-SUB-213（師匠）の縁。POSSIBLE_SAME_REFERENT、中。根拠は師匠の自慢〈そう、私よ〉と、前に来た時は壁がまっさらだったという言。フランは聞き流す。台詞の文末の一致は証拠にしない。対抗：誇張または騙り。〔外部知識の混入の疑い〕〔V03 s028.b0088–0092〕〔V03 s028.b0037〕〔V03 s028.b0094〕 追記 — WW-CP-01（2026-12-23、WW-R-9023）：WW-X-1517、1518、1560 を見る。強さは上げない。0986（中）と、1517、1518（高い）は、三つを一緒に見直す。
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
-- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
+- **Counterinstances:** 年の計算：風習は始まって十数年〔V03 s028.b0147〕。師匠は壁がまっさらな時に来て、フランと来た時は二十代の半ば〔V03 s028.b0071〕〔V03 s028.b0090〕。イレイナは十八歳〔V03 s025.b0111〕。発案が娘の誕生より前なら、十数年の上の端にしか入らない。
 - **Competing grouping:** 誇張または騙り。
 - **Confidence:** 中。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0912。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
@@ -4962,9 +4976,9 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 
 - **Units:** WW-U-0907（第七章）、WW-U-0912（第十二章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** WW-SUB-213 と WW-SUB-172（第七章の手紙の受け手、フランの先生、イレイナの親）の縁。POSSIBLE_SAME_REFERENT、中。根拠は〈先生〉の呼称とフランが〈一番弟子〉と呼ばれること。フランの師が一人とは書かれない。WW-X-0944 を経て WW-SUB-026 に及ぶ。老役人の見間違いとサヤの筆跡の推測は補いで、同定の根拠にしない。〔外部知識の混入の疑い〕〔V03 s028.b0071〕〔V03 s028.b0083〕〔V03 s019.b0008〕〔V03 s019.b0025〕〔V03 s028.b0159〕〔V03 s028.b0232–0234〕
+- **Evidence of identity or analogy:** WW-SUB-213 と WW-SUB-172（第七章の手紙の受け手、フランの先生、イレイナの親）の縁。POSSIBLE_SAME_REFERENT、中。根拠は〈先生〉の呼称とフランが〈一番弟子〉と呼ばれること。フランの師が一人とは書かれない。WW-X-0944 を経て WW-SUB-026 に及ぶ。老役人の見間違いとサヤの筆跡の推測は補いで、同定の根拠にしない。〔外部知識の混入の疑い〕〔V03 s028.b0071〕〔V03 s028.b0083〕〔V03 s019.b0008〕〔V03 s019.b0025〕〔V03 s028.b0159〕〔V03 s028.b0232–0234〕 追記 — WW-CP-01（2026-12-23、WW-R-9023）：WW-X-1517、1518、1560 を見る。強さは上げない。0986（中）と、1517、1518（高い）は、三つを一緒に見直す。
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
-- **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
+- **Counterinstances:** 年の計算：風習は始まって十数年〔V03 s028.b0147〕。師匠は壁がまっさらな時に来て、フランと来た時は二十代の半ば〔V03 s028.b0071〕〔V03 s028.b0090〕。イレイナは十八歳〔V03 s025.b0111〕。発案が娘の誕生より前なら、十数年の上の端にしか入らない。
 - **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
 - **Confidence:** 中。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0907。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0912。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
@@ -4979,7 +4993,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
-- **Confidence:** 行の記述のとおり（Evidence の節）。 後の扱い：追記 — 査読の後：第 30 行、KEEP_POSSIBLE、高い。
+- **Confidence:** 高い。 後の扱い：追記 — 査読の後：第 30 行、KEEP_POSSIBLE、高い。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0912。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0914。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -4995,13 +5009,13 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0912。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
-### WW-X-0989 — 分かれて張り合う共同体が、似ているから争い、同じだと知る（第一巻の米派とパン派の国、第二巻第三章の二つの都、第三巻第十二章の壁の国）
+### WW-X-0989 — 分かれて張り合う共同体（第一巻の米派とパン派の国、第二巻第三章の二つの都、第三巻第十二章の壁の国）
 
 - **Units:** WW-U-0912（第十二章）、WW-U-0914（第十四章）、WW-U-0307（第一巻第七章）、WW-U-0604（第二巻第三章）。
 - **Relation type:** SITUATION_VARIATION
-- **Evidence of identity or analogy:** 分かれて張り合う共同体が、似ているから争い、同じだと知る（第一巻の米派とパン派の国、第二巻第三章の二つの都、第三巻第十二章の壁の国）。SITUATION_VARIATION、中。差：第十二章だけが〈まるで鏡のように〉と言う。S-RECUR の挙げる第三巻の第四章、第八章は主任が照合していない。〔V01 s017.b0037〕〔V02 s014.b0095〕〔V03 s028.b0123〕〔V03 s028.b0266〕
+- **Evidence of identity or analogy:** 分かれて張り合う共同体（第一巻の米派とパン派の国、第二巻第三章の二つの都、第三巻第十二章の壁の国）。SITUATION_VARIATION、中。差：第十二章だけが〈まるで鏡のように〉と言う。S-RECUR の挙げる第三巻の第四章、第八章は主任が照合していない。〔V01 s017.b0037〕〔V02 s014.b0095〕〔V03 s028.b0123〕〔V03 s028.b0266〕
   - 追記 — 第十四章：同じ二人の〈私〉が互いを鏡に映して戦い、勝敗でなく力尽きて和解する（第十二章の〈まるで鏡のように〉似た国、第八章の終戦）。SITUATION_VARIATION、中。〔V03 s032.b0345〕〔V03 s032.b0443–0453〕〔V03 s032.b0481–0483〕〔V03 s028.b0123〕
-- **Meaningful variation:** 差：第十二章だけが〈まるで鏡のように〉と言う。
+- **Meaningful variation:** 差：第十二章だけが〈まるで鏡のように〉と言う。 追記 — WW-CP-01（2026-12-23、WW-R-9030）：似ているから争うと言うのは第二巻〔V02 s014.b0095〕、同じだったと知るのは第三巻〔V03 s028.b0266〕、第一巻は侮辱から争う〔V01 s017.b0173–0174〕〔V01 s017.b0205〕。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
 - **Confidence:** 中。
@@ -5031,7 +5045,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
-- **Confidence:** 行の記述のとおり（Evidence の節）。
+- **Confidence:** 高い。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0913。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0914。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -5039,7 +5053,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 
 - **Units:** WW-U-0913（第十三章）、WW-U-0301（第一巻第一章）、WW-U-0609（第二巻第八章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** シーラと、第二巻でサヤが〈灰に近い感じの言葉〉を選んでもらった〈先生〉。POSSIBLE_SAME_REFERENT、中。競合：第一巻第一章では語り手が数日サヤの〈先生〉になった。見習いの間の先生と正式な魔女の後の師匠が同じかは書かれない。〔V03 s031.b0384〕〔V02 s022.b0154〕〔V01 s009.b0387〕
+- **Evidence of identity or analogy:** シーラと、第二巻でサヤが〈灰に近い感じの言葉〉を選んでもらった〈先生〉。POSSIBLE_SAME_REFERENT、中。競合：第一巻第一章では語り手が数日サヤの〈先生〉になった。見習いの間の先生と正式な魔女の後の師匠が同じかは書かれない。〔V03 s031.b0384〕〔V02 s022.b0154〕〔V01 s009.b0387〕 追記 — WW-CP-01（2026-12-23、WW-R-9029）：妹を帰らせたのはシーラである〔V05 s029.b0438〕。中のまま。
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
@@ -5079,7 +5093,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Meaningful variation:** 差：被害の重さ（殺人と断髪）、語り手の応答（恐怖と怒り）。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
-- **Confidence:** 中、同じ漢字の LEXICA。
+- **Confidence:** 中、同じ漢字の LEXICAL の一致つき。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0911。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0913。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 類比として記すだけで、同一や規則の証拠にしない。
 
@@ -5124,7 +5138,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 
 - **Units:** WW-U-0913（第十三章）、WW-U-0914（第十四章）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** WW-SUB-227 と WW-SUB-219（第十三章の語り手）の縁。POSSIBLE_SAME_REFERENT、高い。根拠は、髪を切られ翌日に犯人を捕まえたという記憶と、髪を戻したこと（短髪の私は戻さず、ほかの私は切られていない）。WW-OE-1002 が未決のまま成り立つ。〔V03 s032.b0385〕〔V03 s032.b0389〕〔V03 s032.b0391〕〔V03 s031.b0346〕
+- **Evidence of identity or analogy:** WW-SUB-227 と WW-SUB-219（第十三章の語り手）の縁。POSSIBLE_SAME_REFERENT、高い。根拠は、髪を切られ翌日に犯人を捕まえたという記憶と、髪を戻したこと（短髪の私は戻さず、ほかの私は切られていない）。WW-OE-1002 が未決のまま成り立つ。〔V03 s032.b0385〕〔V03 s032.b0389〕〔V03 s032.b0391〕〔V03 s031.b0346〕 追記 — WW-CP-01（2026-12-23、WW-R-9026）：WW-X-1541 と 9002 を見る。高いのまま。
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
@@ -5141,7 +5155,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
-- **Confidence:** 行の記述のとおり（Evidence の節）。 後の扱い：追記 — 査読の後：第 7 行、UNRESOLVED のまま、強さは低い。
+- **Confidence:** 低い。 後の扱い：追記 — 査読の後：第 7 行、UNRESOLVED のまま、強さは低い。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0911。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0914。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 本文が支えない結びつきの記録。結びつきの証拠に使わない。
 
@@ -5154,7 +5168,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
-- **Confidence:** 行の記述のとおり（Evidence の節）。 後の扱い：追記 — 査読の後：第 31 行、KEEP_POSSIBLE、中。
+- **Confidence:** 中。 後の扱い：追記 — 査読の後：第 31 行、KEEP_POSSIBLE、中。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0902。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0914。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -5228,7 +5242,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
-- **Confidence:** 行の記述のとおり（Evidence の節）。 後の扱い：追記 — 査読の後：第 32 行、記憶の持ち主ごとに分ける。
+- **Confidence:** 主人公の記憶は中から高、回し読みの台詞は中。 後の扱い：追記 — 査読の後：第 32 行、記憶の持ち主ごとに分ける。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0914。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -5398,7 +5412,7 @@ Rows WW-X-1201 to WW-X-1226 relate units of WW-MAIN-V04, some to units of V01 an
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V04 精読 K の債務）。
 - **Competing grouping:** 別の旅の魔女。
-- **Confidence:** 中から高（第 6 行、KEEP_POSSIBLE）。
+- **Confidence:** 中から高（第 6 行、KEEP_POSSIBLE）。 追記 — WW-CP-01（2026-12-23、WW-R-9022）：再検討は OPEN。強さは中から高のまま、習慣の一致が語り手に固有かを確かめる。
 - **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1205。[V04 精読](readings/WW_MAIN_V04_READING.md) E。[V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** これに頼る主張には条件として添える。確認として使わない。
 
@@ -5654,6 +5668,12 @@ Rows WW-X-1201 to WW-X-1226 relate units of WW-MAIN-V04, some to units of V01 an
 | WW-X-1565 | WW-U-1509、WW-U-1210 | 語り手のフランへの好意の語と、第四巻第十章のアムネシアの同じ語 | LEXICAL_SIMILARITY |
 | WW-X-1566 | WW-U-1509、WW-U-0313、WW-U-0912 | 〈ニケの冒険譚〉の五冊と、既刊の巻数の記述 | POSSIBLE_SAME_REFERENT（作中の書物） |
 | WW-X-1567 | WW-U-1509、WW-U-1504 | 星屑と夜闇の、名としての交差と、髪の比喩としての当て方 | FORMAL_RHYME |
+| WW-X-9001 | WW-U-1207、WW-U-0609 | 第四巻第七章の飾りと、サヤの贈った飾り | POSSIBLE_SAME_REFERENT（物） |
+| WW-X-9002 | WW-U-1501、WW-U-1508、WW-U-0914 | 第五巻第一章と第八章の語り手と、第三巻第十四章の主人公 | POSSIBLE_SAME_REFERENT（旅路の段） |
+| WW-X-9003 | WW-U-1207、WW-U-0914 | 第四巻の日記の題と、第三巻の本の題 | LEXICAL_SIMILARITY |
+| WW-X-9004 | WW-U-0310、WW-U-1509 | 第一巻第十章のミナと、第五巻のミナ | DISTINCT_REFERENT |
+
+WW-X-9001 to WW-X-9004 were added at the checkpoint WW-CP-01 (2026-12-23). `DISTINCT_REFERENT` is the relation type that WW-GR-0005 (4) adds to the closed list above.
 
 ## Local rule index (WW-LW)
 
@@ -5850,7 +5870,7 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-0303 | WW-U-0301 | 〈最初から疑っていた〉の実態 | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
 | WW-OE-0304 | WW-U-0301 | 括弧のない六行はサヤの耳に届いたか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
 | WW-OE-0305 | WW-U-0301 | サヤの好意の性質 | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
-| WW-OE-0306 | WW-U-0301 | サヤの妹はなぜ先に帰ったか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
+| WW-OE-0306 | WW-U-0301 | サヤの妹はなぜ先に帰ったか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E 注（2026-12-23、WW-CP-01、WW-R-9036）：同じ疑問への語り手の答えが二つある。孤独の大切さを伝えるため〔V01 s009.b0493〕と、愛想を尽かしたから〔V05 s029.b0440〕。シーラの説明はどちらとも違う〔V05 s029.b0438〕。 |
 | WW-OE-0307 | WW-U-0301 | 二人は再会するか。〈一人前〉は何を指すか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E。WW-X-0329 |
 | WW-OE-0308 | WW-U-0301 | 宝石は本物だったか。冷遇はどこまでブローチの不在によるか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
 | WW-OE-0309 | WW-U-0301 | 返還の動作、別れ、出国の日。語りの時点と媒体 | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
@@ -6339,7 +6359,7 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-1519 | WW-U-1504 | 師匠の課題とナイフの教えの意図 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
 | WW-OE-1520 | WW-U-1504 | シーラの唾は陽動か素行か | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
 | WW-OE-1521 | WW-U-1504 | ダッシュだけの台詞と、背中の震えの主 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
-| WW-OE-1522 | WW-U-1504 | イレイナがこの国でサヤの話をした訪問（既刊の本文に語られない） | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1522 | WW-U-1504 | イレイナがこの国でサヤの話をした訪問（サヤの名が出たとは書かれない） | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E 注（2026-12-23、WW-CP-01、WW-R-9035）：第一の読みは V01 第十四章の滞在〔V01 s031.b0048–0049〕。OPEN のまま。 |
 | WW-OE-1523 | WW-U-1504 | 島国の返信は逐語の文面か、語り手の戯画的な要約か | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
 | WW-OE-1524 | WW-U-1505 | 好き放題と詐欺的行為の中身、だれが損をしたか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
 | WW-OE-1525 | WW-U-1505 | 話をしましょうという語りかけはだれに向くか。第一章の枠との関係 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
@@ -6348,7 +6368,7 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-1528 | WW-U-1506 | 噂の出所 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
 | WW-OE-1529 | WW-U-1506 | 最後の区間の時と場所 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
 | WW-OE-1530 | WW-U-1506 | ロザミアが交流をどう知ったか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
-| WW-OE-1531 | WW-U-1506 | アヴィリアの赤面の理由（語り手が伏せる） | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1531 | WW-U-1506 | アヴィリアの赤面の理由（語り手が伏せる） | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E 2026-12-23、WW-CP-01：別冊の証拠の二つ目は WW-R-9057 が外す。 |
 | WW-OE-1532 | WW-U-1507 | 元の管理者が語り手を送った意図 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
 | WW-OE-1533 | WW-U-1507 | だれかが男に危険を告げたか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
 | WW-OE-1534 | WW-U-1507 | 語り手が真相を知った後、男に知らせたか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
@@ -6375,6 +6395,7 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-1555 | WW-U-1509 | 頭領の身体に直接聞いたことの中身 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
 | WW-OE-1556 | WW-U-1509 | 島国の返信の書き手と、毎回の中身 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
 | WW-OE-1557 | WW-U-1509 | シーラは箱の危険を知ってサヤを先に行かせたか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-9001 | WW-U-0314、WW-U-0611、WW-U-1504 | フランはいつ、どこの学校の先生になり、書きながらの旅はどこに入るか | OPEN | [V05 境界の全体検査](checkpoints/WW_CP_01_CHECKPOINT.md) の 4 節の項目 1 |
 
 Rows WW-OE-0601 to WW-OE-0704: state at the end of WW-MAIN-V02 (s038), 2026-12-21. These are their first states, so no `WW-R` row stands behind them; all are recorded as `OPEN`. The V01 endpoints above keep their 2026-12-13 states: where a V02 unit bears on one of them (WW-OE-0488, 0489, 0490), the route is the V02 edge or annex row named in the V02 reading, and the state is not changed here.
 
@@ -6404,3 +6425,4 @@ Rows WW-OE-1501 to WW-OE-1557: state at the end of WW-MAIN-V05 (s034), 2026-12-2
 | WW-AH-006 | 2026-12-21 | Treated the reviewer's second closure addendum on the V03 rows (WW-TX-0003) | Units of WW-X-0914, 0922, 0928, 0943, 0960, 0976 and 0990 mark chapter 14 as the place of the journey-tier condition, not an end of the edge; WW-X-0919 set to FORMAL_RHYME, medium, with chapter 8 added to its Units; WW-U-0301 added to the Units of WW-X-0930; Competing grouping filled for WW-X-0963 and 0964 from their records; not reviewed again; earlier rows and text unchanged |
 | WW-AH-007 | 2026-12-21 | Recorded the units, constraints, edges, rules and endpoints of WW-MAIN-V04 (WW-TX-0004) | 10 unit lines; WW-T-1201 to 1210; WW-X-1201 to 1226 (26 edges: 9 SAME_REFERENT_CONFIRMED at the name tier and 4 at the journey tier, with reviewer dispositions and WW-R-1206 to 1218; one edge the reading types NOT_SAME_REFERENT recorded as UNRESOLVED, one match of a stated dislike as LEXICAL_SIMILARITY); 25 rule lines; 66 endpoint lines (all OPEN); routes to the V04 annex knowledge and evidence tables; a dated state line under the administrative table; earlier rows and text unchanged |
 | WW-AH-008 | 2026-12-23 | Recorded the units, constraints, edges, rules and endpoints of WW-MAIN-V05 (WW-TX-0005) | 9 unit lines; WW-T-1501 to 1516; WW-X-1501 to 1567 (67 edges: 19 SAME_REFERENT_CONFIRMED with reviewer dispositions and WW-R-1507 to 1525, 22 POSSIBLE_SAME_REFERENT, 3 UNRESOLVED as candidates of SAME_EVENT_RETOLD, 10 FORMAL_RHYME, 11 LEXICAL_SIMILARITY, 2 SITUATION_VARIATION); 30 rule lines; 57 endpoint lines (54 OPEN, 3 PARTLY_ADDRESSED); routes to the V05 annex knowledge and evidence tables; a dated state line under the administrative table; register divided under WW-GR-0004 (4): the V05 edges are in part 2 with an index here, earlier edges not moved; earlier rows and text unchanged |
+| WW-AH-009 | 2026-12-23 | Applied the checkpoint WW-CP-01 | WW-X-9001 to 9004 (blocks in [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md)) and WW-OE-9001 added; the tier field added to ten narrator edges of V01 and V02; fields of edges and constraints of V01 to V05 changed as WW-R-9019 to 9036, 9038, 9044, 9051 and 9057 name them, WW-R-9038 covering 65 mechanical repairs; no other row changed |

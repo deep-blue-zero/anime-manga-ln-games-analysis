@@ -2,7 +2,7 @@
 title: "Wandering Witch — Project Changelog"
 artifact_id: WW_PROJECT_CHANGELOG
 artifact_type: project_changelog
-version: "1.5"
+version: "1.6"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -201,3 +201,14 @@ The following entrypoint paragraphs stood at version 1.6. They are preserved ver
 > **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **WW-MAIN-V04**. The next permitted operation is **WW-MAIN-V05**, followed by the full checkpoint that the run procedure schedules after `WW-MAIN-V05`. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).
 
 > Committed volume readings: `WW-MAIN-V01` ([reading](readings/WW_MAIN_V01_READING.md), [its local-unit readings](readings/WW_MAIN_V01_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V01_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0001/WW_TX_0001_TRANSACTION_RECORD.md)); `WW-MAIN-V02` ([reading](readings/WW_MAIN_V02_READING.md), [its local-unit readings](readings/WW_MAIN_V02_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V02_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0002/WW_TX_0002_TRANSACTION_RECORD.md)); `WW-MAIN-V03` ([reading](readings/WW_MAIN_V03_READING.md), [its local-unit readings](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V04_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0004/WW_TX_0004_TRANSACTION_RECORD.md)); `WW-MAIN-V03` ([reading](readings/WW_MAIN_V03_READING.md), [its local-unit readings](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md), [register annex](registers/WW_MAIN_V03_REGISTER_ANNEX.md), [transaction record](transactions/WW-TX-0003/WW_TX_0003_TRANSACTION_RECORD.md)). There are no character studies, specialist studies, synthetic reconstructions or prior analytical generations. A later topical search must return through this authority route before using any derived output.
+
+## 2026-12-23 — Full checkpoint WW-CP-01 after WW-MAIN-V05
+
+- The scheduled full checkpoint is committed as a [frozen document](checkpoints/WW_CP_01_CHECKPOINT.md), written by a separately commissioned analyst. Two independent audits of the V01 to V05 registers (71 findings) preceded it, and an independent evaluator tested it in three rounds before its changes were applied and read the registers once more afterwards. Its row is `WW-CP-01` in the [boundary register](READING_BOUNDARY_AND_SYNTHESIS_REGISTER.md).
+- `WW-GR-0005`, the decision that `WW-GR-0004` deferred, is adopted by the coordinating session. It sets rules on identity, register fields and the revision of claims, and governs from `WW-MAIN-V06` on. Method and architecture text are unchanged; where they differ from it, `WW-GR-0005` governs until they are amended.
+- The changes the checkpoint led to stand in the five registers as `WW-R-9001` to `WW-R-9058`: fifteen claims received a second version, five claims, four edges and one open endpoint are new, four edges were lowered in strength, and two forecast results of `WW-MAIN-V05` were corrected (`WW-F-0609` is open again, `WW-F-0610` has weak support). Errors in frozen files are named there; the frozen files themselves are unchanged.
+- Twenty-five subjects are qualified for a character monograph and seventy-five are deferred for want of evidence. The monographs are written and reviewed next. `WW-MAIN-V06` is admitted after they are committed.
+
+The following entrypoint paragraph stood at version 1.7. It is preserved verbatim; it is not current state.
+
+> **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **WW-MAIN-V05**. The next permitted operation is **WW-MAIN-V06**, after the full checkpoint that the run procedure schedules after `WW-MAIN-V05` has been committed. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).

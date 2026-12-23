@@ -3,14 +3,14 @@ title: "Wandering Witch — Story, Disclosure and Recurrence Atlas, Part 2: Recu
 artifact_id: WW_STORY_ATLAS_PART_02
 artifact_type: story_disclosure_recurrence_atlas_part
 part_of: WW_STORY_ATLAS
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Full recurrence edges (WW-X) from WW-MAIN-V05 on, with the authority of the whole atlas; schemas, constraints, indexes and earlier edges are in the main file"
-source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004) and WW-MAIN-V05 (WW-WV-0005) only; main volumes 06–25 and the 2014 Upper and Lower editions unadmitted"
+source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004) and WW-MAIN-V05 (WW-WV-0005) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 06–25 and the 2014 Upper and Lower editions unadmitted"
 created: 2026-12-23
 last_updated: 2026-12-23
 ---
@@ -41,7 +41,7 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 - **Relation type:** POSSIBLE_SAME_REFERENT
 - **Evidence of identity or analogy:** WW-SUB-293 と第四巻第十章の語り手 WW-SUB-282 の縁（旅路の段）。POSSIBLE_SAME_REFERENT、高い。根拠は語り手の記憶の中の別れの話と、第八章を経る別の道筋（WW-X-1539、WW-X-1542、WW-R-1216）。対抗は第三巻第十四章の別の〈私〉。 〔V05 s011.b0003〕〔V05 s011.b0033〕〔V05 s011.b0037〕〔V05 s025.b0314〕
 - **Meaningful variation:** 第四巻では別れの場面として、第一章では語り終えた話として現れる。
-- **Counterinstances:** 第三巻第十四章は、同じ名をもち記憶の一部を分け合う〈私〉が複数いることを示す（WW-U-0914）。
+- **Counterinstances:** 第三巻第十四章は、同じ名をもち記憶の一部を分け合う〈私〉が複数いることを示す（WW-U-0914）。 追記 — WW-CP-01（2026-12-23、WW-R-9024）：WW-X-1502、1540、1542、1551、1552 の五つは同じ対抗（別の〈私〉が同じ国で同じ人に会った〔V03 s032.b0531〕）を分け合う。数えて強めない。
 - **Competing grouping:** 第三巻第十四章の別の〈私〉が、似た別れを経て語っている。
 - **Confidence:** 高い（査読の第 11 行、KEEP_POSSIBLE）。
 - **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1501。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
@@ -183,7 +183,7 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 
 - **Units:** WW-U-1504（V05 第四章）。
 - **Relation type:** SAME_REFERENT_CONFIRMED
-- **Evidence of identity or analogy:** この章の語り手と WW-SUB-003 の縁。名、魔女名、弟子イレイナ、先生になった進路。 〔V05 s015.b0055〕〔V05 s017.b0247〕〔V05 s019.b0042〕〔V05 s019.b0062〕〔V01 s019.b0079〕
+- **Evidence of identity or analogy:** この章の語り手と WW-SUB-003 の縁。名、魔女名、弟子イレイナ、学校の先生であること。着任の時は〔V01 s029.b0305〕と〔V05 s019.b0062〕が合うか決まらないので、支えに数えない（WW-OE-9001）。 〔V05 s015.b0055〕〔V05 s017.b0247〕〔V05 s019.b0042〕〔V05 s019.b0062〕〔V01 s019.b0079〕
 - **Meaningful variation:** 既刊では弟子の目で見られたフランが、ここでは自分で語り、見習いの時を回想する。
 - **Counterinstances:** 記録していない。
 - **Competing grouping:** 本文に材料のある対抗はない。
@@ -497,7 +497,7 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 - **Relation type:** POSSIBLE_SAME_REFERENT
 - **Evidence of identity or analogy:** 語り手の言う、再会したサヤに貰ったネックレスと、第二巻第八章のネックレス。POSSIBLE_SAME_REFERENT、高い。国の名は出ない。 〔V05 s025.b0287–0289〕〔V02 s022.b0465–0466〕〔V02 s022.b0483〕
 - **Meaningful variation:** 第二巻ではサヤが押し付ける物、第八章では語り手が今も身につける物として出る。
-- **Counterinstances:** 贈られた国の名が第八章に出ない。サヤとの再会は一度とは限らない。
+- **Counterinstances:** 贈られた国の名が第八章に出ない。サヤとの再会は一度とは限らない。 追記 — WW-CP-01（2026-12-23、WW-R-9024）：WW-X-1502、1540、1542、1551、1552 の五つは同じ対抗（別の〈私〉が同じ国で同じ人に会った〔V03 s032.b0531〕）を分け合う。数えて強めない。
 - **Competing grouping:** 別の再会の時に貰った別の飾りか、別の〈私〉が貰った対の品。
 - **Confidence:** 高い（査読の第 14 行、KEEP_POSSIBLE）。
 - **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1508。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
@@ -509,7 +509,7 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 - **Relation type:** UNRESOLVED（SAME_EVENT_RETOLD の候補。査読が確認した語り直しではないので、その型は立てない）
 - **Evidence of identity or analogy:** 十六人の私の話と第三巻第十四章。題と数の一致だけの言及で、中身は語られない。話の一致は確かだが、十六人の全員が分け合う話なので、語り手がどの私かは決めない。 〔V05 s025.b0269〕〔V03 s032.b0192〕
 - **Meaningful variation:** 第三巻では章の全体で語られ、第八章では題と数だけが挙がる。
-- **Counterinstances:** 第三巻第十四章の全員が同じ出来事を経ているので、語り手を一人に絞れない。
+- **Counterinstances:** 第三巻第十四章の全員が同じ出来事を経ているので、語り手を一人に絞れない。 追記 — WW-CP-01（2026-12-23、WW-R-9026）：第一章の髪の話と合わせると、三つの条件の下で二人に絞れる（WW-X-9002）。十六人の話だけでは絞れないことは変わらない。V05 では旅の話の形で語られる〔V05 s025.b0269〕。
 - **Competing grouping:** 話は同じで、語っているのは十六人のうちの別の一人。
 - **Confidence:** 話の一致は確か。語り手がどの〈私〉かは決めない。語り直しの候補（査読の第 14 行、KEEP_POSSIBLE）。
 - **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1508。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
@@ -521,7 +521,7 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 - **Relation type:** POSSIBLE_SAME_REFERENT
 - **Evidence of identity or analogy:** 飛竜と宿屋のお姉さんの話と第四巻第八章。POSSIBLE_SAME_REFERENT、高い。語り手 WW-SUB-327 と WW-SUB-272 を旅路の段で結ぶ手がかりで、WW-T-1512 はこの縁に依る。 〔V05 s025.b0314〕〔V04 s024.b0209〕〔V04 s024.b0228–0234〕
 - **Meaningful variation:** 第四巻では店員と飛竜の恋と、失敗した作戦が場面で語られ、第八章では二人が結ばれた話として一言に縮められる。
-- **Counterinstances:** 第八章の要約に国や店の名がない。
+- **Counterinstances:** 第八章の要約に国や店の名がない。 追記 — WW-CP-01（2026-12-23、WW-R-9024）：WW-X-1502、1540、1542、1551、1552 の五つは同じ対抗（別の〈私〉が同じ国で同じ人に会った〔V03 s032.b0531〕）を分け合う。数えて強めない。
 - **Competing grouping:** 飛竜と宿の人をめぐる、似た別の話。
 - **Confidence:** 高い（査読の第 14 行、KEEP_POSSIBLE）。WW-T-1512 はこの縁に依る。
 - **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1508。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
@@ -629,7 +629,7 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 - **Relation type:** POSSIBLE_SAME_REFERENT
 - **Evidence of identity or analogy:** 語り手と第一巻第一章、第二巻第八章、第一巻第十四章の語り手の縁（旅路の段）。高い。対抗は第三巻第十四章の〈私〉たちで、手がかりはすべてその共有の範囲に入る（WW-U-0914）。この縁は名の段の縁から導かない。 〔V05 s029.b0353〕〔V05 s029.b0431〕〔V05 s029.b0436〕〔V05 s029.b0511–0516〕〔V01 s009.b0273〕〔V03 s032.b0531–0533〕
 - **Meaningful variation:** 既刊では場面として、第九章では想起と会話の中の言及として現れる。
-- **Counterinstances:** 手がかりはすべて、第三巻第十四章の〈私〉たちが共有する範囲に入る〔V03 s032.b0531–0533〕
+- **Counterinstances:** 手がかりはすべて、第三巻第十四章の〈私〉たちが共有する範囲に入る〔V03 s032.b0531–0533〕 追記 — WW-CP-01（2026-12-23、WW-R-9024）：WW-X-1502、1540、1542、1551、1552 の五つは同じ対抗（別の〈私〉が同じ国で同じ人に会った〔V03 s032.b0531〕）を分け合う。数えて強めない。
 - **Competing grouping:** 第三巻第十四章に集まった別の〈私〉。
 - **Confidence:** 高い（査読の第 15 行、KEEP_POSSIBLE）。名の段の縁から導かない。
 - **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1509。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
@@ -641,7 +641,7 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 - **Relation type:** POSSIBLE_SAME_REFERENT
 - **Evidence of identity or analogy:** サヤが渡したペンダントと、第八章のネックレス、第二巻第八章のネックレス（WW-X-1540）。POSSIBLE_SAME_REFERENT、中から高。語が違う。 〔V05 s029.b0176–0179〕〔V05 s025.b0287〕
 - **Meaningful variation:** 第九章ではペンダント、ほかの二章ではネックレスという。
-- **Counterinstances:** 語の違い。第九章と第八章の前後も決まらない（WW-T-1514）。
+- **Counterinstances:** 語の違い。第九章と第八章の前後も決まらない（WW-T-1514）。 追記 — WW-CP-01（2026-12-23、WW-R-9024）：WW-X-1502、1540、1542、1551、1552 の五つは同じ対抗（別の〈私〉が同じ国で同じ人に会った〔V03 s032.b0531〕）を分け合う。数えて強めない。
 - **Competing grouping:** サヤが渡した飾りが二つある。
 - **Confidence:** 中から高（査読の第 33 行、KEEP_POSSIBLE）。
 - **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1509。[V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1508。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
@@ -725,7 +725,7 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 - **Relation type:** POSSIBLE_SAME_REFERENT
 - **Evidence of identity or analogy:** 師匠 WW-SUB-308 と語り手の母 WW-SUB-026。POSSIBLE_SAME_REFERENT、中から高。道筋は二つ。第三巻の手紙の受け手を経るもの（WW-X-1518、WW-X-0944）と、第四章の娘の文、似ているという言、傍点の位置。鎖は WW-X-1518 の高いを超えない。母への言及そのものは第一巻の頼みの繰り返し〔外部知識の混入の疑い〕 〔V03 s019.b0008〕〔V03 s019.b0025〕〔V05 s015.b0055–0058〕〔V05 s019.b0034–0035〕〔V05 s029.b0485〕〔V05 s029.b0531〕〔V01 s027.b0036〕
 - **Meaningful variation:** 第四章の師匠は娘をもつ魔女、既刊の母は娘を送り出す人として現れる。第九章では傍点を付けたフランの言葉の中にだけ出る。
-- **Counterinstances:** 第四章は師匠の娘の名を伏せ〔V05 s019.b0034〕、第九章は師匠の娘に触れない。第九章の母への言及そのものは、第一巻の頼みの繰り返しである。
+- **Counterinstances:** 第四章は師匠の娘の名を伏せ〔V05 s019.b0034〕、第九章は師匠の娘に触れない。第九章の母への言及そのものは、第一巻の頼みの繰り返しである。 追記 — WW-CP-01（2026-12-23、WW-R-9023）：年の計算：風習は始まって十数年〔V03 s028.b0147〕。師匠は壁がまっさらな時に来て、フランと来た時は二十代の半ば〔V03 s028.b0071〕〔V03 s028.b0090〕。イレイナは十八歳〔V03 s025.b0111〕。発案が娘の誕生より前なら、十数年の上の端にしか入らない。
 - **Competing grouping:** 師匠は語り手に似た別の人で、手紙の受け手とも母とも別である。
 - **Confidence:** 中から高。上限は WW-X-1518 の高い（査読の第 31 行、KEEP_POSSIBLE）〔外部知識の混入の疑い〕
 - **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1509。[V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1504。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
@@ -826,3 +826,55 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 - **Confidence:** 型の対比として記録する。確度は立てていない。査読に問う行には入れていない。
 - **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1509。[V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1504。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 型と語の比較だけ。人の同一、出来事の前後、性向の一般化の証拠には使わない。
+
+## Recurrence edges of the checkpoint WW-CP-01
+
+*Added 2026-12-23.* WW-X-9001 to WW-X-9004 join units of different volumes. WW-X-9004 uses the relation type `DISTINCT_REFERENT`, which WW-GR-0005 (4) of the [boundary register](READING_BOUNDARY_AND_SYNTHESIS_REGISTER.md#gate-decisions) adds to the closed list. The section numbers in the Route field are those of the [checkpoint document](checkpoints/WW_CP_01_CHECKPOINT.md).
+
+### WW-X-9001 — 第四巻第七章の飾りと、サヤの贈った飾り
+
+- **Units:** WW-U-1207、WW-U-0609。群：WW-X-0991、1540、1552。
+- **Relation type:** POSSIBLE_SAME_REFERENT（物）
+- **Evidence of identity or analogy:** 私服の灰色の髪の女性が、高価そうな飾りを一つだけ下げている〔V04 s021.b0032–0033〕。サヤは二つ買い、一つを語り手に渡した〔V02 s022.b0465–0466〕。
+- **Meaningful variation:** 第四巻では、贈り手も由来も言われない。
+- **Counterinstances:** 飾りの形は書かれない。貰い物だとも言われない。
+- **Competing grouping:** 別に買った飾り。別の〈私〉の飾り。
+- **Confidence:** 中（第四巻の突き合わせの記録と同じ）。独立の評価の第一回は、記録すべき縁であることを支持した。
+- **Route:** [V05 境界の全体検査](checkpoints/WW_CP_01_CHECKPOINT.md) の 5.4 節。
+- **Allowed scope of generalization:** 四つの縁は、飾りを着けた姿か貰った出来事を言う行だけを集めた一群である。どれも〈私〉たちが共にする範囲に入るので、数えて旅路の段を強めない。
+
+### WW-X-9002 — 第五巻第一章と第八章の語り手と、第三巻第十四章の主人公
+
+- **Units:** WW-U-1501、WW-U-1508、WW-U-0914。WW-SUB-293、327 と WW-SUB-227。
+- **Relation type:** POSSIBLE_SAME_REFERENT（旅路の段）
+- **Evidence of identity or analogy:** 二つの章の語り手は一人で（WW-X-1539）、髪を切られた話を自分の話に挙げ〔V05 s011.b0024〕、十六人の話を自分の話として語る〔V05 s025.b0269〕。十六人のうち、髪を切られたのは主人公と短髪の私だけである〔V03 s032.b0385–0391〕。第八章の髪は長く〔V05 s025.b0036〕、主人公は髪を戻している〔V03 s031.b0346〕。
+- **Meaningful variation:** 第三巻では集まりの中の一人、第五巻では一人の聞き手に話す旅人である。
+- **Counterinstances:** 〈私〉たちは互いの日記を読み合った〔V03 s032.b0522–0528〕ので、他人の話を持ちうる。第五巻は髪の話を題でしか言わない。
+- **Competing grouping:** 短髪の私（WW-SUB-228）が後で髪を伸ばした。別の〈私〉が他人の話を語った。
+- **Confidence:** 中から高。三つの条件の上に立つ。髪の話が赤いレンガの国のことであること、話が本人の経験であること、語り手が十六人の一人であること。第二回の評価が、この強さを支持した。
+- **Route:** [V05 境界の全体検査](checkpoints/WW_CP_01_CHECKPOINT.md) の 8.4.3 節。
+- **Allowed scope of generalization:** V05 の語り手だけに使う。V01 と V02 の旅路の段には及ぼさない。
+
+### WW-X-9003 — 第四巻の日記の題と、第三巻の本の題
+
+- **Units:** WW-U-1207、WW-U-0914。
+- **Relation type:** LEXICAL_SIMILARITY
+- **Evidence of identity or analogy:** 日記の題〔V04 s021.b0311〕と、十六人が作った本の題〔V03 s032.b0542〕が同じである。
+- **Meaningful variation:** 一方は一人の日記、他方は十六人の日記を集めた本。
+- **Counterinstances:** 日記がいつその題を得たかは書かれない。
+- **Competing grouping:** 同じ名の二つの物で、本の題が日記に移った。または、日記の題が先にあった。
+- **Confidence:** 題の一致は高い。物の同一は言わない。
+- **Route:** [V05 境界の全体検査](checkpoints/WW_CP_01_CHECKPOINT.md) の 5.4 節。
+- **Allowed scope of generalization:** 物の同一にも、語り手の旅路の段にも使わない。WW-OE-1003 と WW-R-1201 から引く。
+
+### WW-X-9004 — 第一巻第十章のミナと、第五巻のミナ
+
+- **Units:** WW-U-0310、WW-U-1509。WW-SUB-029 と WW-SUB-335。
+- **Relation type:** DISTINCT_REFERENT
+- **Evidence of identity or analogy:** 第一巻のミナはアベルの恋人で、村に父がいる〔V01 s024.b0176〕。第五巻のミナはサヤの妹である〔V05 s029.b0436–0442〕。
+- **Meaningful variation:** 名だけが同じ。
+- **Counterinstances:** 見つからない。
+- **Competing grouping:** 同じ人。来歴と家族が合わないので退ける。
+- **Confidence:** 高い。
+- **Route:** [V05 境界の全体検査](checkpoints/WW_CP_01_CHECKPOINT.md) の 5.4 節。
+- **Allowed scope of generalization:** 名の一致で人を結ばない例として使う。

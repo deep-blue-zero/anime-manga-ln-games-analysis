@@ -2,7 +2,7 @@
 title: "Wandering Witch — Current State and Corpus Map"
 artifact_id: WW_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.7"
+version: "1.8"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -48,7 +48,7 @@ do_not_use_as_literary_evidence: true
 
 The canonical project is **Wandering Witch: The Journey of Elaina / 魔女の旅々**, also routed from the evidence-library alias **Elaina**, at `series/wandering-witch/`. The manifest attributes the work to **白石 定規 / Jougi Shiraishi**. The architecture lifecycle is INITIAL. Findings about the story and its characters live in the readings and registers routed below, never in this entrypoint.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **WW-MAIN-V05**. The next permitted operation is **WW-MAIN-V06**, after the full checkpoint that the run procedure schedules after `WW-MAIN-V05` has been committed. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **WW-MAIN-V05**. The full checkpoint after that volume, `WW-CP-01`, is committed as a [frozen document](checkpoints/WW_CP_01_CHECKPOINT.md), and its changes stand in the registers. Rules it led to are in gate decision `WW-GR-0005` of the [boundary register](READING_BOUNDARY_AND_SYNTHESIS_REGISTER.md#gate-decisions) and govern from `WW-MAIN-V06` on. The checkpoint qualified twenty-five subjects for a character monograph (table `Monograph qualification` in the [persona ledger](PERSONA_RELATIONSHIP_AND_VOICE_LEDGER.md)). The next permitted operation is **WW-MAIN-V06**, after the monographs of these subjects have been accepted and committed. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).
 
 ## Current authority and corpus route
 
