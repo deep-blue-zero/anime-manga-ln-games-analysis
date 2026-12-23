@@ -178,7 +178,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 
 #### Assessment `project-sekai-ichika-game-generation-2-package-20261122-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `project-sekai:ichika`
 - Scope: continuity `project-sekai-game`
 - Source boundary: Only the subject's three curated REVIEWED items at basis\_commit, each read in full with its front matter: the canonical V1 Leo/need main-story causal synthesis \(Japanese leo\_01\_00-leo\_01\_20, 1,746 records, at the EVENT\_0213 lock\), and the canonical Generation 2 Ichika \(Hoshino Ichika\) monograph and reconstruction model through EVENT\_0222 at the PJSK\_SOURCE\_20261030T035133Z\_EVENT\_0222 lock, located by story, event, card and area locators. Speech is the original-Japanese textual register; no performed voice or audiovisual analysis is admitted. The uncurated Ichika evidence index and its six-lane retrospective fit audit were read only as method context and calibration; the event readings, ledgers and Generation 1 files are not curated on this subject and no claim rests on them. The package's R4 readiness label is project-local and was not adopted. No primary source was inspected.
@@ -186,7 +186,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 - Basis commit: `2c737335c530e592df242ed5a376a57c59efd45d`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `c0ded1548624f4a2f610683c6c998c76350fe4f6571a41069421a61ba47113f9`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\); evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative written-Japanese lines only, never presented as quotation; select state, recipient and mode before wording.
   - `DIALOGUE` condition: Use 「私」 and given names without honorifics for Saki, Honami and Shiho; 「アオイさん」 and polite, specific appreciation for Aoi; polite narration for the public band account.
@@ -224,6 +224,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
   - [`project-sekai:ichika@game#reviewed-model-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/2c737335c530e592df242ed5a376a57c59efd45d/series/project-sekai/05_CHARACTER_RECONSTRUCTION/HOSHINO_ICHIKA/PJSK_HOSHINO_ICHIKA_RECONSTRUCTION_MODEL.md)
   - [`project-sekai:ichika@game#reviewed-monograph-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/2c737335c530e592df242ed5a376a57c59efd45d/series/project-sekai/05_CHARACTER_RECONSTRUCTION/HOSHINO_ICHIKA/PJSK_HOSHINO_ICHIKA_CHARACTER_MONOGRAPH.md)
   - [`project-sekai:ichika@game#reviewed-shared-synthesis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/2c737335c530e592df242ed5a376a57c59efd45d/series/project-sekai/02_MAIN_STORY_FOUNDATIONS/LEO_NEED/PJSK_LEO_NEED_MAIN_STORY_SYNTHESIS.md)
+- Stale reason: reconstruction\_status.py currentness at main 17b0d4c6c4dbe199ca8594828c55ed39df2b4b26 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#1068 \(commit 495f3e70, merged at 17b0d4c6\) added the reviewed evidence item project-sekai:ichika@game\#reviewed-evidence-index-through-event-0222 \(HOSHINO\_ICHIKA/PJSK\_HOSHINO\_ICHIKA\_EVIDENCE\_INDEX.md\) and joined it to the coverage reviewed-dedicated-package-through-event-0222. The evidence this assessment cites is unchanged, but the discovery row's reviewed evidence and coverage no longer match its basis. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `project-sekai:minori@game`
 
