@@ -74,7 +74,7 @@ All roles were filled by Claude models. They worked in separate contexts, which 
 
 ## What the disputes changed
 
-The principal's thesis, that Kiyotaka's method "no longer needs him", was withdrawn. Likeness between Ishigami's trap and Kiyotaka's Volume 4 design is in the text; transmission and dispensability are not. The present thesis separates giving someone a choice from respecting it. Claims that Nanase struck first, that Horikita postponed the disclosure on principle and that the guard knew the truth were removed or narrowed. Kiyotaka's reason for sheltering Nanase, the first proposer of the bait plan, the handicap's original purpose and the phone that holds the footage of Hiyori remain open.
+The principal's thesis, that Kiyotaka's method "no longer needs him", was withdrawn. Likeness between Ishigami's trap and Kiyotaka's Volume 4 design is in the text; transmission and dispensability are not. The present thesis separates giving someone a choice from respecting it. Claims that Nanase struck first, that Horikita postponed the disclosure on principle and that the guard knew the truth were removed or narrowed. Kiyotaka's reason for sheltering Nanase, the handicap's original purpose and the phone that holds the footage of Hiyori remain open.
 
 The acceptance review then listed 68 replacements in the finished package, 49 of them factual or of attribution or order. All were applied. The reviewer notes that the rulings adopted many of its own earlier findings, so its agreement with them is not a second opinion. Ledger claims were sampled, not checked exhaustively.
 

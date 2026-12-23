@@ -2,7 +2,7 @@
 title: MACRP integration and reconstruction contract — Binding amendment to the COTE synthesis architecture
 series: Classroom of the Elite
 artifact_type: synthesis_architecture
-version: '1.0'
+version: '1.1'
 status: canonical
 authority_state: canonical
 supersedes: []
@@ -85,7 +85,7 @@ The following tokens have no registry entity yet:
 | Sakayanagi-origin class | `HASHIMOTO_MASAYOSHI`, `KITO_HAYATO`, `KAMURO_MASUMI`, `YAMAMURA_MIKI`, `MORISHITA_AI`, `SHIRAISHI_ASUKA`, `NISHIKAWA_RYOKO`, `SANADA_KOSEI`, `YOSHIDA` |
 | Younger cohort | `NANASE_TSUBASA`, `AMASAWA_ICHIKA`, `YAGAMI_TAKUYA`, `HOSEN_KAZUOMI`, `UTOMIYA_RIKU`, `TSUBAKI_SAKURAKO`, `ISHIGAMI_KYO` |
 | Seniors | `HORIKITA_MANABU`, `TACHIBANA_AKANE`, `KIRYUIN_FUKA`, `KIRIYAMA_IKUTO` |
-| Adults | `CHABASHIRA_SAE`, `HOSHINOMIYA_CHIE`, `MASHIMA_TOMONARI`, `SAKAGAMI`, `SAKAYANAGI_CHAIRMAN`, `TSUKISHIRO`, `AYANOKOJI_ATSUOMI`, `MATSUO_EIICHIRO` |
+| Adults | `CHABASHIRA_SAE`, `HOSHINOMIYA_CHIE`, `MASHIMA_TOMOYA`, `SAKAGAMI`, `SAKAYANAGI_CHAIRMAN`, `TSUKISHIRO`, `AYANOKOJI_ATSUOMI`, `MATSUO_EIICHIRO` |
 
 Listing a token is not an eligibility finding. The master table, with Japanese names and aliases, lives in the monograph index once that index exists. Verify each Japanese name against the source when its entry is created.
 
@@ -109,8 +109,11 @@ A finer selector may name any source code, as in `@Y2V05`. Evidence order is the
 
 **Retrieval modes.**
 
-- `AS_OF(B)` returns only items with `evidence_through` at or before B and a story period that covers B. If `closed_by` is later than B, the item is returned as still open. If an item and its revision both qualify, return the revision. This is the default and the only mode allowed for predictions.
+- `AS_OF(B)` asks who the person was at B. It returns an item when its story period covers B and at least one passage it cites lies at or before B. If `closed_by` is later than B, the item is returned as still open. If an item and its revision both qualify, return the revision. From a returned item use only the wording dated at or before B, and undated wording that its passages up to B can carry. When `evidence_through` is later than B, part of the support came later: judge the strength again from the passages up to B, so that one occurrence is an observation and not a rule. This is the default.
+- `FORECAST(B)` returns only items with `evidence_through` at or before B, whole or not at all. It is the only mode allowed for predictions, because even the way an item is worded may owe something to later volumes.
 - `RETRO(S, seen from B)` returns state S as later evidence explains it. Every use carries the label `RETRO` and may not be described as what was known at S.
+
+*Revised 2026-12-22, after testing.* `AS_OF` first carried the strict condition that now belongs to `FORECAST`. A reader who applied it to the letter lost almost every rule and state at mid-year points, because one later citation withdrew the whole item. The [validation record](../08%20Audits%20and%20Manifests/COTE-MACRP-R-2026-12-A/COTE_CHARACTER_VALIDATION_RECORD.md) reports the results under both readings. The Volume 5 predictions were made before any model existed and are not affected.
 
 **Contamination rules.**
 
@@ -377,3 +380,4 @@ Create each file only when it has real content; the validation ledger opens with
 ## Revision history
 
 - **1.0 — 2026-12-22:** Initial amendment.
+- **1.1 — 2026-12-22:** `AS_OF` and `FORECAST` separated after testing (section 4). Adult identifier `MASHIMA_TOMONARI` corrected to `MASHIMA_TOMOYA` before its first use in a published portrait or model.

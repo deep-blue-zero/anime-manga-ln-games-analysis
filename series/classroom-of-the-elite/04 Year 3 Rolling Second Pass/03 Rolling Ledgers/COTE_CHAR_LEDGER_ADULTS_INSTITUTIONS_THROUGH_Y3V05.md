@@ -64,7 +64,7 @@ current_lookup_supersedes:
 
 V3 and V4 showed teachers confirming rules that produced ugly results and leaving the allocation of harm to pupils. This exam asks little of anyone, so adult conduct can be seen where the pressure is mild: approving an odd request, keeping one pupil in a room, guarding a corridor, and deciding what to do with a pupil who breaks in. The recurring question is what a correct procedure can assure other people of. The rules themselves are recorded in the institution and exam ledger.
 
-## Mashima Tomonari: official restraint with small leaks
+## Mashima Tomoya: official restraint with small leaks
 
 Mashima explains the exam as a light one, takes a phone call and learns that the juniors have already agreed on their handicap. His surprise is plain, and his voice drops when he asks whether it was really approved [E039](../04%20Source%20Maps%20and%20Support/COTE_Y3_V05_EVIDENCE_AND_LOCATOR_LEDGER.md#y3v05-e039). He then says that if there is no problem under the rules and it was approved above him, he has no objection, and he carries it out (`COTE:Y3V05:spine12:para0956`). Whatever he thought, he gives the third-years only the decision. When Ichinose asks whether it came out of real discussion, he can vouch for the paperwork and nothing more [E040](../04%20Source%20Maps%20and%20Support/COTE_Y3_V05_EVIDENCE_AND_LOCATOR_LEDGER.md#y3v05-e040).
 
@@ -72,7 +72,7 @@ In the cabin he is attentive. He brings dinner himself, invites Kiyotaka to orde
 
 Twice he says more than he should. He mentions that one choice of competitor was disputed, and admits 「……今のは余計だったな」 (`COTE:Y3V05:spine15:para0465`). He then starts to name whoever is coordinating class C, stops, and withholds it; only after that does Kiyotaka say he will not ask [E082](../04%20Source%20Maps%20and%20Support/COTE_Y3_V05_EVIDENCE_AND_LOCATOR_LEDGER.md#y3v05-e082). These are small lapses in an easy conversation. They are not favouritism with any effect, since Kiyotaka cannot use the information. On the last day he will not say anything about Nanase [E134](../04%20Source%20Maps%20and%20Support/COTE_Y3_V05_EVIDENCE_AND_LOCATOR_LEDGER.md#y3v05-e134).
 
-This is an addition to a figure earlier ledgers described mainly through his office. It does not show him using that office to contest a decision.
+Earlier ledgers described him mainly through his office, but his private side is not new. He is teased about dating in Year 1 (`COTE:Y1V04:spine23:para0011`), drinks with his old schoolmates (`COTE:Y2V04.5:spine16:para0187`–`para0226`) and asks Kiyotaka for help with a woman he likes (`COTE:Y2V09.5:spine12:para0267`–`para0296`). What V5 adds is his care for an isolated pupil. V5 does not show him using his office to contest a decision, as he had undertaken to do at the end of Year 1 (`COTE:Y1V11.5:spine12:para0775`–`para0804`).
 
 ## Hoshinomiya, Chabashira and Sakagami
 
@@ -109,7 +109,8 @@ Amasawa's father appears again only through what Nanase told her. Amasawa now al
 
 ## Boundary summary
 
-- **Revised:** Mashima gains an ordinary, considerate and slightly indiscreet side. The school is shown limiting a handicap as well as granting one.
+- **Continued:** Mashima's ordinary side was already visible in Years 1 and 2; V5 adds his care for an isolated pupil and two small indiscretions.
+- **Revised:** The school is shown limiting a handicap as well as granting one.
 - **Continued:** legality is checked, purpose is not. V4 reached that finding over a known victim; here it recurs in a harmless-looking request that later serves as a trap.
 - **Open:** Nanase's punishment. Kiyotaka expects that immediate expulsion is unlikely, because the wording leaves room; that is a forecast.
 - **No change in V5:** Tsukishiro, Shirogane, Atsuomi, Chairman Sakayanagi, Shiba and Horikita Manabu take no new action. Manabu and Nagumo are recalled once, as council presidents with more presence than Horikita (`COTE:Y3V05:spine12:para0813`). The student council does no business.
