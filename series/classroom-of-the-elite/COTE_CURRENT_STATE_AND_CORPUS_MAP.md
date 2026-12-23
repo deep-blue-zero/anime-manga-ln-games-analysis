@@ -9,18 +9,18 @@ superseded_by: []
 do_not_use_as_current_authority: false
 completion_state: Y3V04_complete_character_monograph_layer_adopted_unpopulated
 source_boundary: Y3V04
-available_inventory_boundary: Y3V04
+available_inventory_boundary: Y3V05
 completed_sequential_operation: Y3V04
-next_sequential_operation: null
-continuation_authorized: false
-execution_mode: completed_sequential_range
-authorized_start: Y3V02
-authorized_end: Y3V04
+next_sequential_operation: Y3V05
+continuation_authorized: true
+execution_mode: sequential_range
+authorized_start: Y3V05
+authorized_end: Y3V05
 SEQUENTIAL_ANALYSIS_LOCK: OPEN
 project_initialization:
   status: COMPLETE
   governing_method: 04 Year 3 Rolling Second Pass/00 Corpus Administration/COTE_Y3_ANALYTICAL_METHOD_ADOPTION.md
-  synthesis_architecture: 00 Frameworks and Methods/COTE_CHARACTER_MONOGRAPH_ARCHITECTURE_V1.md
+  synthesis_architecture: 00 Frameworks and Methods/COTE_MACRP_INTEGRATION_AND_RECONSTRUCTION_CONTRACT_V1.md
   method_status: canonical
   synthesis_architecture_status: canonical
   required_ledgers_initialized: true
@@ -30,12 +30,16 @@ character_monographs:
   eligibility_review_status: NOT_YET_PERFORMED
   production_status: NOT_YET_STARTED
   required_for: Every character assessed as having sufficient evidence
-updated_at: '2026-09-12'
+macrp_run:
+  run_id: COTE-MACRP-R-2026-12-A
+  pass_state: active
+  run_record: 08 Audits and Manifests/COTE-MACRP-R-2026-12-A/COTE_MACRP_R_2026_12_A_RUN_RECORD.md
+updated_at: '2026-12-22'
 ---
 
 # Classroom of the Elite — Current series state and corpus map
 
-The completed narrative-analysis boundary is **Y3V04**. Year 1 and Year 2 are closed at their recorded boundaries; Year 3 remains provisional. Japanese Y3V01–V04 have been read completely. The authorized sequential range Y3V02–Y3V04 is complete, with each predecessor locally locked before the next volume supplied evidence. No later volume has been read or is authorized by this completed range. Further sequential reading awaits a new instruction; structural analytical readiness remains OPEN.
+The completed narrative-analysis boundary is **Y3V04**. Year 1 and Year 2 are closed at their recorded boundaries; Year 3 remains provisional. Japanese Y3V01–V04 have been read completely. The authorized sequential range Y3V02–Y3V04 is complete, with each predecessor locally locked before the next volume supplied evidence. The owner authorized one further volume, **Y3V05**, on 2026-12-22. It has not yet been read: a [forecast from the Y3V04 boundary](06%20Character%20Reconstruction/Prospective%20Validation/COTE_PREDICTION_REGISTER_Y3V05_FROM_Y3V04.md) was frozen first. No volume after Y3V05 is authorized.
 
 The series now requires a detailed individual monograph for **every character with sufficient evidence**, covering known personal history, personality, behavior, written speech, preferences, and a bounded operational model. The requirement is adopted; the systematic eligibility review and monograph production have not yet occurred. No character is recorded as qualified or rejected merely by adopting the rule.
 
@@ -46,17 +50,18 @@ The series now requires a detailed individual monograph for **every character wi
 | Source reading and analytical method | [Year 3 method V2](00%20Frameworks%20and%20Methods/COTE_Y3_ANALYTICAL_METHOD_V2.md), incorporated in full by the [typed method adoption](04%20Year%203%20Rolling%20Second%20Pass/00%20Corpus%20Administration/COTE_Y3_ANALYTICAL_METHOD_ADOPTION.md) |
 | Corpus structure, temporal boundaries, and claim homes | [Complete base architecture v1.1](00%20Frameworks%20and%20Methods/COTE_Multi_Document_Synthesis_Architecture_v1.md) **together with** the binding [character-monograph amendment](00%20Frameworks%20and%20Methods/COTE_CHARACTER_MONOGRAPH_ARCHITECTURE_V1.md), which incorporates that complete base |
 | Architecture used for the delivered Y3V01 package | [Frozen architecture adoption](04%20Year%203%20Rolling%20Second%20Pass/00%20Corpus%20Administration/COTE_Y3_SYNTHESIS_ARCHITECTURE_ADOPTION.md); retained as the record of that release |
+| Character identity, state boundaries, operational models, forecast scoring, validation and rolling maintenance | [MACRP integration and reconstruction contract](00%20Frameworks%20and%20Methods/COTE_MACRP_INTEGRATION_AND_RECONSTRUCTION_CONTRACT_V1.md), a binding amendment that incorporates the base architecture and the monograph amendment |
 | Behavioral reconstruction | [Protocol through Year 2](00%20Frameworks%20and%20Methods/COTE_BEHAVIORAL_RECONSTRUCTION_PROTOCOL_THROUGH_Y2.md), still bounded at Y2SL; a later monograph does not automatically extend its calibration |
 
 `SEQUENTIAL_ANALYSIS_LOCK = OPEN`
 
-The established method, complete base architecture, and populated longitudinal infrastructure remain in force. The new monograph layer adds a required synthesis responsibility without resetting this mature project. It requires no empty ledgers or portraits at adoption. OPEN records structural readiness; it is separate from authorization to read another volume. The new entrypoint's `project_initialization.synthesis_architecture` identifies the binding amendment because that artifact incorporates the entire base and states the added obligation.
+The established method, complete base architecture, and populated longitudinal infrastructure remain in force. The new monograph layer adds a required synthesis responsibility without resetting this mature project. It requires no empty ledgers or portraits at adoption. OPEN records structural readiness; it is separate from authorization to read another volume. The entrypoint's `project_initialization.synthesis_architecture` identifies the most recent binding amendment, the reconstruction contract, because it incorporates both the entire base and the monograph amendment.
 
 ### Standing assignments for a future authorized Year 3 volume
 
 The principal reads the complete admitted Japanese witness, retains the entering forecasts, and owns the final reading, affected successor-ledger updates and delivery audit. Give an independent specialist the authorized source and bounded entry state before sharing a draft. Have that reader follow a consequential exchange across private focalization, public classroom performance and what the class or an individual ally could actually know. Capture audience, Japanese wording/register, alternatives and contrary conduct, including ordinary personal interactions when they change the interpretation of strategy. A distinct reviewer checks decisive passages against the witness, tests a plausible rival account of agency or class succession and reports unresolved disagreement. Verify direct Japanese TEXT access and direct STILL_IMAGE access wherever a visual finding matters. Disclose prior year, later volume or adaptation exposure; protect first-encounter judgments from later outcomes.
 
-In the volume reading and its existing delivery audit, record assignments, actual inspected spans and channels, locators, independent returns and the principal's reasoned dispositions and affected claim homes. Route independent close reading and review to `SUBSTANTIVE_ANALYSIS`. Escalate to `DEEP_SYNTHESIS` when competing accounts would change class succession, private knowledge or multiple ledger claims. Mechanical locator checks can use `BOUNDED_STANDARD`; Japanese source access and repository publication ownership are separate requirements. Only for an unusually bounded unit may the independent specialist also review, in a context separate from the principal. Record the reason and how independent access and critical scrutiny were preserved. At review, compare the integrated account with the evidence returns and restore any consequential detail lost in compression. Hold the affected decision if capability or independence is missing. After prospective captures are frozen, put a unit-end-spoiler synopsis near the front of the completed reading, after the entry orientation. Label it as the current-volume story synopsis and describe the opening class position and stakes, the relevant participants, their choices, consequential reversals and the exit state. Keep private information, reported claims and visible conduct distinct. Match detail to the unit and cite retrievable evidence for material turns. Withhold the completed synopsis from earlier-horizon assignments. Frozen Year 1/2 and Y3V01 packages retain their recorded methods and verdicts. The next Japanese volume still needs its own authorization.
+In the volume reading and its existing delivery audit, record assignments, actual inspected spans and channels, locators, independent returns and the principal's reasoned dispositions and affected claim homes. Route independent close reading and review to `SUBSTANTIVE_ANALYSIS`. Escalate to `DEEP_SYNTHESIS` when competing accounts would change class succession, private knowledge or multiple ledger claims. Mechanical locator checks can use `BOUNDED_STANDARD`; Japanese source access and repository publication ownership are separate requirements. Only for an unusually bounded unit may the independent specialist also review, in a context separate from the principal. Record the reason and how independent access and critical scrutiny were preserved. At review, compare the integrated account with the evidence returns and restore any consequential detail lost in compression. Hold the affected decision if capability or independence is missing. After prospective captures are frozen, put a unit-end-spoiler synopsis near the front of the completed reading, after the entry orientation. Label it as the current-volume story synopsis and describe the opening class position and stakes, the relevant participants, their choices, consequential reversals and the exit state. Keep private information, reported claims and visible conduct distinct. Match detail to the unit and cite retrievable evidence for material turns. Withhold the completed synopsis from earlier-horizon assignments. Frozen Year 1/2 and Y3V01 packages retain their recorded methods and verdicts. Each further Japanese volume needs its own authorization.
 
 At monograph acceptance, record the question-by-question reading of the portrait alone and the separate source-fidelity check of its main claims in the local qualification/acceptance record. Preserve the binding amendment's production duties, evidence boundaries and distinct modeling route.
 
