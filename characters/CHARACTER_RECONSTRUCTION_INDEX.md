@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 375; `STALE` 20; `SUPERSEDED` 67
+- Recorded totals: `CANDIDATE` 376; `STALE` 20; `SUPERSEDED` 67
 
 ## Namespaces
 
@@ -40,7 +40,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`idoly-pride`](reconstruction_index/idoly-pride.md) | 5 | 5 |
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
 | [`kimishinu`](reconstruction_index/kimishinu.md) | 3 | 3 |
-| [`konosuba`](reconstruction_index/konosuba.md) | 63 | 63 |
+| [`konosuba`](reconstruction_index/konosuba.md) | 64 | 64 |
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 5 | 8 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 25 |
 | [`maebashi-witches`](reconstruction_index/maebashi-witches.md) | 2 | 2 |
@@ -218,6 +218,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `konosuba:luna@original-light-novel` | [`konosuba-luna-original-light-novel-monograph-20261201-02`](reconstruction_index/konosuba.md#konosuba-luna-original-light-novel-monograph-20261201-02) | `CANDIDATE` | `C` | `08da738a70cc3207b6727a82d766e3c61c433ccc` |
 | `konosuba:mammon@original-light-novel` | [`konosuba-mammon-ln-main17-u012-monograph-20261026-01`](reconstruction_index/konosuba.md#konosuba-mammon-ln-main17-u012-monograph-20261026-01) | `CANDIDATE` | `E` | `c1ce63553e42527cebd7e6e4a665429c69619c88` |
 | `konosuba:maxwell@original-light-novel` | [`konosuba-maxwell-original-light-novel-monograph-20261209-01`](reconstruction_index/konosuba.md#konosuba-maxwell-original-light-novel-monograph-20261209-01) | `CANDIDATE` | `C` | `ec8d2a3f3ab9b5e96a84198931fc2e5068652bf2` |
+| `konosuba:megumi@original-light-novel` | [`konosuba-megumi-original-light-novel-monograph-20261223-01`](reconstruction_index/konosuba.md#konosuba-megumi-original-light-novel-monograph-20261223-01) | `CANDIDATE` | `E` | `45642414b07ceb59f5589574c2fbaf844e2caae2` |
 | `konosuba:megumin@original-light-novel` | [`konosuba-megumin-ln-main17-expanded-staged-20261027-01`](reconstruction_index/konosuba.md#konosuba-megumin-ln-main17-expanded-staged-20261027-01) | `CANDIDATE` | `C` | `e4d8b828a35c4ec8043fae0d6f1bdeaacdadd5da` |
 | `konosuba:melvirei@original-light-novel` | [`konosuba-melvirei-original-light-novel-monograph-20261212-01`](reconstruction_index/konosuba.md#konosuba-melvirei-original-light-novel-monograph-20261212-01) | `CANDIDATE` | `E` | `1af40d293764d210f1d73dcbc8d3fbcbd478d84e` |
 | `konosuba:metal-mora@trpg-advanced-supplied-scenario` | [`konosuba-metal-mora-trpg-advanced-supplied-scenario-calibration-20261027-01`](reconstruction_index/konosuba.md#konosuba-metal-mora-trpg-advanced-supplied-scenario-calibration-20261027-01) | `CANDIDATE` | `E` | `81ec13bbdce71fdbb44d6bbad45f680925781f84` |
