@@ -47,8 +47,16 @@ Reviewed analysis subjects in the `oreimo` namespace of the [Character Analysis 
   - _None._
 - Analytical coverage:
   - `aragaki-ayase-reviewed-corpus`: LIGHT_NOVEL VOLUME: Dedicated character section within the canonical core-cast monograph covering the twelve original Japanese light novels.; continuity `oreimo-original-light-novels`
+  - `aragaki-ayase-volume-readings`: LIGHT_NOVEL VOLUME V02, V04, V06, V07, V09, V10, V12; continuity `oreimo-original-light-novels`
 - Reviewed current evidence:
   - [`oreimo-core-character-deep-dive` — OREIMO CORE CHARACTER DEEP DIVE](../../series/oreimo/V1%20Analysis/04%20Character%20Deep%20Dives/OREIMO_CORE_CHARACTER_DEEP_DIVE.md)
+  - [`oreimo-v02-ayase-idealization-possession` — Oreimo V2: Ayase, love as idealization and possession](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V02_DEEP_READING.md#7-ayase-love-as-idealization-and-possession)
+  - [`oreimo-v04-ayase-controlling-care` — Oreimo V4: Ayase’s care remains controlling](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V04_DEEP_READING.md#6-ayases-care-remains-controlling)
+  - [`oreimo-v06-ayase-trusts-kyousuke` — Oreimo V6: Ayase increasingly trusts Kyousuke](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V06_DEEP_READING.md#5-ayase-increasingly-trusts-kyousuke)
+  - [`oreimo-v07-ayase-hostile-trust` — Oreimo V7: Ayase’s interrogation reveals hostile trust](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V07_DEEP_READING.md#13-ayases-interrogation-reveals-hostile-trust)
+  - [`oreimo-v09-ayase-interior-voice` — Oreimo V9: Ayase’s interior voice, moral certainty as self-deception](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V09_DEEP_READING.md#27-ayases-interior-voice-moral-certainty-as-self-deception)
+  - [`oreimo-v10-ayase-confession` — Oreimo V10: Ayase’s confession](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V10_DEEP_READING.md#24-ayases-confession)
+  - [`oreimo-v12-ayase-route-closed` — Oreimo V12: Ayase’s route is closed with full emotional weight](../../series/oreimo/V1%20Analysis/02%20Sequential%20Volume%20Readings/OREIMO_V12_DEEP_READING.md#9-ayases-route-is-closed-with-full-emotional-weight)
 
 <a id="goko-ruri"></a>
 
