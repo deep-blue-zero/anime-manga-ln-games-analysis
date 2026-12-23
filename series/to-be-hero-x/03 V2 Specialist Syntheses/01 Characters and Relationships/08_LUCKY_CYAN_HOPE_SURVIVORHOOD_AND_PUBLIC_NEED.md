@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 8
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; targeted AV through TBHX-AV-E11-001; later Qīng evidence through E21; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; targeted AV through TBHX-AV-E11-001; later Qīng evidence through E21; post-freeze paired-source E09/E24 coin-donor audit TBHX-AV-E09-001 within its still-frame and text limits, with targeted Mandarin WEB returns under TBHX-AV-E08-001 CY1–9 including E12 comparisons, and TBHX-AV-E11-002 QR4–12, with RL1 for the E08 wrist comparison
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH04
@@ -52,6 +52,7 @@ governing_artifacts:
 - VISUAL_AUDIO_MOTIF_AND_FORM_LEDGER.md
 - TBHX_NAME_LOCALIZATION_CROSSWALK.md
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
+- TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - V1_TO_V2_REVISION_LEDGER.md
 primary_episode_artifacts:
 - TBHX_V2_E08_DEEP_READING.md
@@ -68,8 +69,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-10-25
-revision: AV-2026-10-25-E09-001
+last_updated: 2026-12-21
+revision: AV-2026-12-21E
 ---
 
 # Lucky Cyan: Hope, Survivorhood, and Public Need
@@ -101,7 +102,7 @@ Other crucial figures include:
 - **Liu Zhen (刘真)** — journalist/father figure whose concealment of the survivor begins as protection and whose withheld truth later becomes a dangerous vacuum;
 - **the orphanage director** — a genuinely caring guardian whose failure is precisely that benevolence becomes jurisdiction over Qīng's future;
 - **Supervisor Zhao** — a clearer early case of monetized exploitation;
-- **Micky and DOS** — institutions that curate Qīng's image while sometimes giving her resources she can redirect toward her own purposes;
+- **Ken, Micky and DOS** — the agent who offers Qīng a career, the boss who weighs the public risk, and the organization whose resources Qīng hopes to put to her own use.
 - **Queen** — a later recognizer who explicitly values Qīng's singing rather than magical utility and becomes evidence that support can change another person without possessing her;
 - **Little Johnny and Big Johnny** — later relations through which Lucky Cyan's care becomes practical rather than sacred spectacle.
 
@@ -113,9 +114,9 @@ The governing distinction is not autonomy versus relation. It is **answerable in
 
 The primary source spine is E08–E10. E11–E12 provide Queen/Qīng relational consequences; E16 demonstrates the travel of `My Color` beyond its originating relationship; E19–E21 show Lucky Cyan functioning inside larger institutional crises and care networks.
 
-`TBHX-AV-E11-001` directly strengthens Queen's post-X crisis but does not include a full motion-audited Qīng recovery sequence. Therefore this specialist may securely use E12's dialogue that Qīng's singing gave Queen strength and brought her out of gloom, while detailed audiovisual claims about the exact intervention remain bounded.
+**Revision AV-2026-12-21D.** Read [the E11–12 direct review (QR4–12)](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) for what reaches Queen. It corrects the earlier placement of the floor-level views in `TBHX-AV-E11-001`. E11 gives the television and remote. E12 gives the bottles, phone, closed door and later meeting. The intervals leave the time course of recovery open.
 
-The specialist does not claim a full musical/acoustic audit. Melody, instrumentation, harmony, vocal timbre, mix, and leitmotif mechanics remain Phase-5 responsibilities unless already established in the frozen evidence.
+**Revision AV-2026-12-21B.** [E08–10 direct review, CY1–9](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) governs the amended passages and bounded E12 comparison. W is seconds from the start of the Mandarin WEB file. The account below distinguishes dialogue, pictured action, audible delivery and interpretation. The earlier coin ruling stands. Season-wide musical and acoustic comparison belongs to Document 19.
 
 ---
 
@@ -155,13 +156,13 @@ E10 makes the crisis explicit. A rumor tells the public that Qīng's luck is zer
 
 Qīng's answer is not to insist that all social stories are false. She says:
 
-> `这是属于我的真相 / 必须由我自己去拿回来`
+> `是属于我的真相 / 必须由我自己去拿回来`
 >
-> **This is my truth; I have to retrieve it myself.**
+> **It’s the truth that belongs to me. I have to go and get it back myself.**
 
-The claim is epistemic rather than relativistic. Her history has been used to define her while evidence about that history was withheld from her. Retrieving the recorder restores her standing as a participant in the interpretation of her own life.
+The claim is epistemic rather than relativistic. Her history has been used to define her while evidence about that history was withheld from her. Retrieving the surviving audio restores her standing as a participant in the interpretation of her own life.
 
-The recorder then revises the earlier anti-burden thesis. The passengers did not merely become resources consumed by Qīng's luck. Facing death, they intentionally entrust wishes, messages, love, and continued life to the surviving child. Their hope is not extractive in the same sense as the later Sacred Maiden system because it is directed toward **her continued future**, not toward owning that future.
+Several passengers facing death direct wishes and messages toward a future they will miss. The recording gives the survivor a different relation to the dead. She can be the child someone wants to live on their behalf. The Sacred Maiden system lays claim to how she must live. The voices in the cabin leave much more for her to decide.
 
 The mature distinction becomes:
 
@@ -172,7 +173,7 @@ Qīng does not become free by proving she owes nobody anything. She becomes free
 
 Her later relationship with Queen confirms the point. Qīng apologizes for failing to bring luck. Queen replies:
 
-> `是你的歌声给了我力量 / 帶我走出了阴霾`
+> `是你的歌声给了我力量 / 带我走出了阴霾`
 >
 > **Your singing gave me strength and brought me out of the gloom.**
 
@@ -313,6 +314,8 @@ She does not demand that nobody ever interpret her luck.
 
 She asks for a social category in which error remains compatible with personhood.
 
+Luo imagines a bigger number and a future as a hero. The hold on **his** wrist probably reads 18 (E08 W1081.375–1081.792 and W1083.625, [comparison in RL1](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)). Leave the donor's wrist out of that comparison. Qīng has heard from the director that she already serves like one. Listen to who asks why it has to be her. Qīng's voice continues over a shot of Luo listening. Then she makes a list of what she would like to do (CY2, E08 W1093–1138). `能` makes room for friends, for wearing what she likes (`能穿想穿的衣服`, W1116.542), for everyday happiness. The dress clause is missing from the reconstructed Chinese. The director has his hand on her head as he objects to the colour of her hair. A moment later he raises a finger. He wants the song again, better this time. As the applause falls away we hear `我想做一个能犯错的普通人` over Luo's face. The last capacity depends in part on a listener. What will he do if something actually goes wrong?
+
 ### 6.1 Why fallibility matters
 
 Fallibility protects:
@@ -365,6 +368,8 @@ Luo's experiment is one of the corpus's strongest examples of ethical environmen
 
 He deliberately creates a situation in which Qīng can choose, fail, and discover that the world does not end.
 
+There is a limit even to our ability to declare a failure (CY2). We see the clover strike near the centre of a cover. We cannot follow the whole path to the point Luo describes. A cut and a different ceiling fitting separate impact from water. What we can hear clearly is his willingness to let luck be imperfect (W1424.125). Their laughter settles what kind of company they can be to each other before anyone settles what her power did.
+
 This should be contrasted with Yan Mo's later choice architecture.
 
 Both design settings.
@@ -403,11 +408,15 @@ Music begins as something she can do **with and from a relation she values**.
 
 That difference does not make every later musical performance automatically free. It gives music provenance that can be used to judge later capture.
 
+The ceremony makes that distinction hard to hear at first. The riff starts under the hood. Then skates and flying fabric change the terms of the performance. Luo plays while Qīng takes the prominent vocal. It is possible to make music together without taking equal turns at the microphone. Questions about unanswered petitions and a stop order at the vocal tail or after it tell us what the listeners feel entitled to ask for (CY2, E08 W1250–1370). The street supplies the reverse test. At E09 W919–943 even listening has become a rumored way to get lucky. She can change the conditions of performance faster than she can change what people come for (CY4).
+
 ---
 
 ## 9. Escape requires material infrastructure
 
 Qīng's departure from the orphanage is not complete liberation at the moment she crosses a boundary.
+
+Under the E08 credits she and Luo run hand in hand. Then a gate slams and a possessive threat follows them (CY2). E09 subjects that gesture of release to a much harder test. Luo holds the director and tells Qīng to run. One hand comes down to Luo’s head. After the crash a bent arm above the pair could be protective. The vehicle cuts across our view. We cannot assign the arm a load or the director one continuous intention. The driver says he fell asleep. People outside are already wondering what to do without the Maiden (CY3, W488–558). Her departure can be an act of trust in Luo and still cost them time together that neither agreed to give up.
 
 She must survive.
 
@@ -465,11 +474,11 @@ Micky's organization can provide:
 - logistical support;
 - investigative reach;
 - access to hero work;
-- resources Qīng can use in searching for Luo.
+- the possibility of help in a search.
 
 The asymmetry is real. DOS also understands image strategy and later explicitly discusses `人设`—persona/image construction.
 
-But Qīng is not simply dragged back into captivity. She can negotiate, set purposes, redirect resources, and reject an attempted return to Sacred Maiden coding.
+Ken’s offer finds Qīng expecting another request for a blessing. She says she can no longer give luck. Ken directs her to her wrist and hands her a card (`肯`, Hero Agent, E09 W1057.625). Qīng remembers Luo’s aspiration and comes back with a condition. `能不能帮我找个人`. Ken agrees. The person almost certainly is Luo. Neither woman names him in that turn. The Year 36 card belongs to the ensuing radio passage. A signature, date of entry and resources actually committed to a search remain offscreen (CY1, CY7).
 
 This supports the category **resource-dependent consent**:
 
@@ -481,17 +490,19 @@ That is ethically different from either free-market fantasy or total coercion.
 
 DOS learns that audiences can value traits Qīng actually possesses. It can package those traits professionally.
 
+Ken gets to describe Qīng's emancipation before Qīng does. To hear Ken tell it, the audience wants an independent, self-reliant woman (CY7, E10 W93–108). The singer's protest at the prospect of fighting and Micky's demonstration of the bow leave us room to doubt how much of this particular future she chose at the outset.
+
 Authenticity therefore becomes marketable.
 
 This does not make Qīng's self-understanding fake. It means self-authorship requires continued vigilance because institutions can monetize precisely what previously functioned as resistance.
 
 ### 11.2 Aligned interest is not altruism
 
-In E10 DOS supports Qīng's attempt to recover the recorder partly because the truth could reverse the scandal.
+In E10 Ken proposes sending another hero. District 70 and Qīng’s low Trust are reasons to spare her the trip. When Qīng insists on going, Ken appeals to Micky. He permits it and calls it their best chance to turn things around (CY7, W725–744). DOS has more than one interest and more than one voice.
 
 Qīng wants the evidence for personal, relational, and ethical reasons.
 
-DOS wants reputational recovery.
+Micky can see a chance of reputational recovery.
 
 The same action serves both.
 
@@ -557,21 +568,23 @@ This is why E10's `事实` versus `真相` distinction matters. Facts can be ind
 
 ### 13.1 Qīng as trigger, not origin
 
-The episode explicitly resists making her the sole source of District 70's Fear. Existing grievance, panic, uncertainty, and negative affect are already present. Qīng's scandal provides an organizing occasion.
+Liu Zhen expresses surprise at what the concert speech appears to have set off. Micky distinguishes Fear already there from a `契机`, an occasion for it (CY7, E10 W839–850). His later pleasure in the rewards of preparation gives us a reason to take that distinction seriously and a reason to question his neutrality. It leaves both the underlying mechanism and the extent of his planning open.
 
 This is consistent with the mature Fear model: Fear can amplify, synchronize, and give material direction to preexisting negative affect rather than inventing every emotion from nothing.
 
 ---
 
-## 14. `这是属于我的真相`: epistemic personhood
+## 14. `是属于我的真相`: epistemic personhood
 
 Queen tells Qīng that evidence from the air disaster still exists.
 
 Qīng refuses to let someone else retrieve it for her:
 
-> `这是属于我的真相`
+> `是属于我的真相`
 >
 > `必须由我自己去拿回来`
+
+The first line begins with `是` on both the soundtrack and the picture. Qīng speaks quietly as she turns, then with more force after the sound of steps (E10 W733.375–737, CY7). The shift from `我的` to `我自己` takes us from a relation to the evidence to a demand about who will act.
 
 “My truth” does not mean truth is subjective property.
 
@@ -588,6 +601,8 @@ A person can be dispossessed not only when someone lies about her, but when inst
 ### 14.1 Truth recovery is action, not merely disclosure
 
 Qīng enters a dangerous space, confronts the public story, and retrieves provenance. Truth is not a passive object delivered by a benevolent authority. The recovery process itself re-establishes agency.
+
+The act has two parts. At the console Qīng fits a piece resembling the drive Liu Zhen offered the director. She presses down. The screen lights before Luo’s blow. Later she asks him to remember the game, opens her own hand and sends the clover flying. Water, the damaged display lighting up, then the sounds of a cabin in trouble. Luo holds the stand low across his legs. He raises it again as the cries continue. She has put a lesson in happy uncertainty to a frightening use. Neither a particular electrical repair nor a timed miracle is needed to see the risk of trusting him to listen (E10 W1181–1242, CY6).
 
 ---
 
@@ -606,6 +621,8 @@ The crucial direction is intentional:
 > `就让这孩子连我的那份一起活下去吧`
 >
 > **Let this child live my share as well.**
+
+One person asks for a message to his wife. A woman's request concerning her daughter crosses the other voices. At W1323.250 the upper caption sends the mother far away while the lower one anticipates the child's escape. Listen to the different recipients before gathering these voices under one rubric of hope. The baby reaches back toward converging palms. That reversal can carry the weight of a collective appeal without proving unanimity or turning a recording of sound into pictures (CY6).
 
 The recorder does not scientifically prove the universal mechanism of Qīng's luck.
 
@@ -653,7 +670,7 @@ The mature rule is:
 
 ## 17. Luo's parents: shared inheritance without ownership
 
-The recorder reveals that the adults whose family song and wishes reach Qīng are Luo's parents.
+The couple’s account of singing to their child, the goodnights to Qīng and then to Luo and the cut back to the room make the family link unusually strong. The aligned Japanese also identifies the parents. Preserve those different kinds of evidence. A low voice leads in the cabin. Both parents take part in the song's family history. How many are singing at each instant is harder to tell (CY6, E10 W1277–1365).
 
 This does not make Qīng their replacement child.
 
@@ -663,9 +680,9 @@ It does not make their later relationship cosmically predetermined.
 
 Instead, both children inherit different sides of one relational history.
 
-Qīng receives the song and their wish that she live.
+Qīng is a listener as a baby. The cries give way to delight.
 
-Luo receives the family memory and later carries the melody without fully understanding its route.
+Luo's parents say they often sang to him. Later he can play the tune himself.
 
 When they meet, their relationship reconnects those inheritances without collapsing one person into the other.
 
@@ -675,19 +692,19 @@ This is why Qīng/Luo is not simply romance, friendship, or fate symbolism. It i
 
 ## 18. `My Color`: circular relational inheritance
 
-`My Color` is formally powerful because its authorship is distributed.
+The authorship of `My Color` is a question the children play with before it becomes urgent for the audience.
 
-Luo experiences it as his original composition while also feeling that the melody was somehow already inside him.
+In the warm room Luo claims the song and gestures toward his temple. Qīng finds the tune familiar and accuses him, laughing, of plagiarism. Later she credits a friend in public with writing a song (E09 W625–658 and W1257–1266, CY4–5). These are two interested witnesses and one good joke.
 
-Qīng finds it familiar because she heard the family song in the air-disaster context.
+When the parents' goodnight leads into the room in E10, we hear much the same exchange over changed backing. The new information belongs first to the viewer. The programme does not give Qīng a fresh declaration of recognition in the hall. Childhood hearing offers one moving explanation for her familiarity. The scene cannot certify an infant memory, an act of unconscious copying by Luo or the first writer in the story. Keep the credited composition and arrangement by DAIKI (AWSM.) separate (CY6, CY8).
 
-The melody therefore travels:
+The possible routes of transmission include
 
-`Luo's parents` → `child Luo / family memory`
+`Luo's parents` → `a song sung to their child`
 
 and separately:
 
-`Luo's parents` → `child Qīng / survival memory`
+`Luo's parents` → `the infant Qīng in the cabin`
 
 then later:
 
@@ -711,7 +728,7 @@ This makes music one of the series' counter-archives: a form through which memor
 
 ### 18.2 Acoustic boundary
 
-The current corpus securely establishes the song's narrative provenance and visible performance role. It does not yet authorize detailed claims about harmony, orchestration, vocal placement, motif transformation, or mix. Those belong to the later dedicated music/sound specialist synthesis.
+The question that joins these passages can sound very different the second time even where the voices align closely. In CY8 the E09 room and E10 reprise give a strong signal match. The corresponding test from cabin to E12 performance is weak. The family history can travel further than the same recorded sound. Document 19 has the responsibility to compare arrangements, delivery and audience across the season.
 
 ---
 
@@ -725,7 +742,7 @@ It becomes a means of economic survival after escape.
 
 It becomes part of public image.
 
-It participates in conflict.
+A guitar also enters the design of her combat equipment. The common design and her repeated use of an instrument carry the association even where the cuts leave the hardware's continuity uncertain (CY6–7).
 
 It returns as a route through which memory and relation are recovered.
 
@@ -741,9 +758,9 @@ Likewise, private history does not prevent it from becoming publicly consequenti
 
 ## 20. Public rehabilitation: a better story is still a story
 
-After the recorder becomes public, the narrative polarity flips.
+The bulletin reports the release of black-box material. The public story reverses. We cannot tell who released how much, or who actually heard the recording (CY7, E10 W1396–1431).
 
-Qīng is no longer framed primarily as the thief of others' fortune. She becomes the carrier of wishes and survivor entrusted with hope.
+The portrait gives `希望与祝福`. The lower line and voice say `祝福`, blessings. The difference matters. A sign of what the passengers wanted can become a new claim about what gives Qīng power. The report connects her revival in public favor to renewed Trust and seventh place.
 
 This new story is better grounded.
 
@@ -775,7 +792,7 @@ Queen answers:
 >
 > `是你的歌声给了我力量`
 >
-> `帶我走出了阴霾`
+> `带我走出了阴霾`
 
 Quite the opposite: **your singing gave me strength and brought me out of the gloom.**
 
@@ -799,7 +816,7 @@ Queen's answer helps weaken that equation from outside.
 
 ### 21.2 The direct AV boundary
 
-The targeted E11 evidence establishes Queen's unusually severe private collapse after X. It does not yet contain the full Qīng intervention. E12 dialogue securely establishes that Qīng's song helped bring Queen out of gloom. Detailed timing, vocal delivery, physical approach, and exact audiovisual mechanism remain available for future targeted review.
+CY7 records the reply at E10 W672.958–679 with a hand on Qīng's head and verifies the words again at E12 W468.333–471.667. The reply itself names no song. CY8 supports `My Color` at E12 W503–557 from sound, lyric and credit. QR7 follows the hand. Queen can start to comfort Qīng before she says who comforted her. Only after we have heard the song and seen the women meet on white does the hand come away. The cut leaves open when Queen heard the performance in relation to her father's visit.
 
 ---
 
@@ -809,13 +826,15 @@ E12 gives Queen a remarkable interior formulation:
 
 > `因为我从她的歌声里 / 第一次听到了自己内心从未有过的声音`
 >
-> **Through her singing, for the first time I heard a voice within myself I had never heard before.**
+> **Through her singing, for the first time I heard a voice I’d never had within me.**
 
-Later she thanks Qīng for letting her feel/hear:
+In the car `让我感受到了` changes the sense to feeling (E12 W1350.875–1352.583, QR11).
 
 > `内心中的另一个声音` — **another voice inside my heart.**
 
 This is a major relational proposition for both characters.
+
+In the lobby Qīng wonders whether her luck works. Queen says there is no unique standard. Qīng agrees (E11 W1128–1138, QR4). Listen to the renewed offer of luck over the phone. Qīng insists. Queen says thank you. Has luck actually changed hands? What changes is the ease with which one of them can now promise to come back (E12 W710–721, QR8).
 
 Qīng does not replace Queen's judgment with her own.
 
@@ -839,7 +858,7 @@ E12 later gives a direct support proposition around Queen:
 
 > stop carrying everything alone; rest; we will stay by your side.
 
-Qīng physically embraces Queen in the scene.
+Qīng takes Queen in her arms. The singular promise in the lyric printed over Queen scolding Big Johnny in E11 becomes a plural promise in the hospital. At W1082.750 the singer will stay by someone’s side. At E12 W1258.833, `我们` will. The resemblance needs no conscious quotation. By W1262.292 we can see Queen holding her too, Little Johnny with Big Johnny a little way off (QR4, QR11–12).
 
 The ethical point is not dependence as a new total identity.
 
@@ -964,9 +983,15 @@ Qīng carries the guitar and song.
 
 Qīng seeks material independence partly so she can return to him.
 
+Before they meet in the hall, when could either have heard the other explain the separation? In E09 the radio announces a future concert. The director leans in. A mouth moves and we lose the words. On stage Qīng says her friend is gone. Even a driver who heard her speech asks who she meant. At the gate she reports having been told the same thing about Luo and expressly refuses to believe he is dead. Inside, the director tells the bandaged Luo he has heard it all. His account of what Luo knows is as interested as his earlier attempt to finish Qīng’s sentence for her (CY5, CY7, E09 W1129–1187, W1257 and E10 W253–370).
+
+The return to the speaking mouth makes a charge audible to us. The girl who survived was on his parents’ plane. Others pay for her luck. It is a persuasive retrospective link, with no exact transcript of the E09 gap. By the hall Luo can turn `托你的福` into an accusation himself. Qīng says she looked for clues. The tragedy requires very little certainty about what each knew of the other’s efforts (CY6, W1120–1160).
+
 The recorder reveals shared parental provenance.
 
 Qīng later attempts to help Luo escape his own jinx identity.
+
+He opens a hand, lets the stand fall and offers her a way up. His face has already begun to change. After the clasp he teases her about how little she has grown, his voice still breaking. Her `讨厌` is almost a murmur (CY6, E10 W1365–1397). They can risk being ridiculous again. Neither the touch alone nor a declaration of permanent recovery would explain the work of those seconds.
 
 Their relation therefore creates value that is not easily represented as transfer from one to the other.
 
@@ -992,7 +1017,9 @@ His acceptance of Luo despite stigma is morally significant.
 
 His later betrayal is therefore more revealing.
 
-He comes to treat Qīng's public function as part of the orphanage's moral purpose and his own unrealized heroic dream. Care becomes possession when the protected person is no longer allowed to define the limits of the protection.
+He comes to treat Qīng's public function as part of the orphanage's moral purpose and his own frustrated hope of a lasting hero career. Care becomes possession when the protected person is no longer allowed to define the limits of the protection.
+
+Luo says the director became a hero and was only briefly in the public eye (E09 W177–185). His plan to raise heroes reaches Luo as hearsay. The framed portrait under a crack (E10 W509–542) makes lost distinction visible. It gives us grounds to take his wounded ambition seriously while leaving his motives at the founding of the home open (CY7).
 
 This is a recurring full-series rule:
 
@@ -1006,17 +1033,17 @@ The director's failure is not absence of affection. It is the belief that affect
 
 Liu's original concealment is understandable under danger. But E10/E12 show the cost of keeping Qīng outside the evidence field for too long.
 
-His later route through Queen is comparatively less possessive:
+He says he wanted Qīng to live in peaceful anonymity. We have to weigh that defense alongside his request that the director keep concealing her origins. Later several hands and voices enter the history of the evidence (CY7, E10 W504–549 and W700–726).
 
-- he reveals information;
-- Queen passes the evidentiary route to Qīng;
-- Qīng chooses to retrieve the truth herself.
+- Liu Zhen offers the director a drive. The cut leaves its acceptance offscreen.
+- Queen tells Qīng where to look. Liu Zhen tells Queen of the copy in E12. She asks where it is. He is her likely source for the location. Before we hear an answer the scene cuts to Micky challenging Qīng (CY7, E12 W427–435, W563–568).
+- Qīng chooses to go herself.
 
 The structure matters.
 
 Liu does not solve Qīng's identity crisis by announcing the correct interpretation on her behalf.
 
-He helps return access to evidence.
+His earlier preservation of evidence can help her regain access without establishing that he planned this route through Queen.
 
 This is a better model of stewardship:
 
@@ -1113,7 +1140,7 @@ DOS's explicit persona language demonstrates that hero image can be professional
 
 Fact and truth are separated to show that accurate fragments can be organized into a false causal whole.
 
-### 32.5 `这是属于我的真相`
+### 32.5 `是属于我的真相`
 
 The possessive marks standing in relation to one's own history, not subjective ownership of reality.
 
@@ -1252,9 +1279,9 @@ Rejected. Shared provenance deepens the relation but does not establish romantic
 | `SP08-04` | Qīng's exit is material as well as psychological; work and self-support are part of autonomy. | E09 F-DLG/INT | High | Full economic conditions not exhaustively known. |
 | `SP08-05` | Lucky Cyan is contested re-authoring rather than pure self-creation or pure institutional capture. | E09-E10 F-DLG/INT | High | Long-term durability open. |
 | `SP08-06` | Qīng's E10 claim to “my truth” is epistemic standing over a history others use to define her, not relativism. | E10 F-DLG/INT | High | Exact luck ontology remains open. |
-| `SP08-07` | The cabin recorder restores the dead as intentional agents and supports entrusted hope rather than zero-sum extraction. | E10 F-DLG/F-NARR | High | Does not scientifically prove universal luck mechanics. |
-| `SP08-08` | Qīng/Luo share provenance through Luo's parents and `My Color` without either owning the other's inheritance. | E10 F-DLG/INT | High | Future relationship open. |
-| `SP08-09` | Queen's recognition of Qīng through song rather than luck is a strong de-totalizing relation. | E12 F-DLG/INT | High | Full intervention AV pending. |
+| `SP08-07` | The cabin voices restore individual last wishes, weakening the charge of theft. | CY6–7 F-DLG/F-NARR | High | Unanimity, quantified transfer and complete public release unproved. |
+| `SP08-08` | The family performance and the reprise of `My Color` give Qīng and Luo a shared history without a claim on one another. | CY4–6/8 F-DLG/INT | High link | Childhood recall, first composition in the story and future relationship open. |
+| `SP08-09` | Queen recognizes Qīng through her singing even after the loss. | CY7–8 E10/E12 F-DLG/INT | High | Reply gives no title. Keep the precise recovery process separate. |
 | `SP08-10` | Later Lucky Cyan heroism distributes care inside cooperative systems rather than requiring her to embody hope alone. | E19-E20 F-DLG/F-VIS/INT | High broad / Medium-High exact mechanics | Exact healing/shielding mechanics open. |
 | `SP08-11` | Visibility is simultaneously capture risk and protection against erasure. | E09-E21 cross-case | High | Effect varies by context. |
 | `SP08-12` | One of the first coins of Qīng's post-escape self-support is an anonymous, unclaimed gift from X in civilian presentation, identified retrospectively by E24 (`TBHX-AV-E09-001`); it stands outside the petition economy of the Sacred Maiden role. | E09 F-VIS/F-DLG + E24 F-VIS/F-DLG/REV + INT | High identity / Medium-High interpretation | Qīng's knowledge of the giver, X's motive and any coin mechanism remain open. |
@@ -1262,6 +1289,8 @@ Rejected. Shared provenance deepens the relation but does not establish romantic
 ---
 
 ## 38. Primary-source locator route
+
+For the passages below use [CY1–9](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E08-E10_GEMINI_AV_HANDOFF_AUDIT.md) alongside the frozen readings. CY5–7 govern the order of the radio and concert, the gate encounter, the reply about truth, the two games, the return to the room and the limits of the cabin record.
 
 ### E08
 
@@ -1286,19 +1315,19 @@ Rejected. Shared provenance deepens the relation but does not establish romantic
 - DOS `人设` / curated image — §3;
 - guitar relation → infrastructure → weapon/restoration — §4;
 - return to orphanage/private obligation — §5;
-- zero-sum luck story — §§6–10;
+- the accusation about luck in an earlier encounter, disclosed on return — CY5, CY7 and §§6–10.
 - `事实` / `真相` — §12;
 - Queen recognizes Qīng outside luck function — §14;
-- `这是属于我的真相 / 必须由我自己去拿回来` — §15;
+- `是属于我的真相 / 必须由我自己去拿回来` — CY7 W733.375–737 corrects §15.
 - interest alignment with DOS — §16;
-- Luo confrontation and reciprocal recovery — §§21–22;
-- cabin recorder and intentional bequeathal — §§23–24;
-- Luo's parents / `My Color` circular inheritance — §§25–26;
+- Luo’s charge and Qīng’s answer, the game and the return of cabin sounds — CY6 and §§21–22.
+- cabin voices and distinct requests — CY6 and §§23–24.
+- Luo's parents, `My Color` and the earlier room — CY6, CY8 and §§25–26.
 - public rehabilitation and remaining mythic compression — §§28–29.
 
 ### E12
 
-- Queen: `是你的歌声给了我力量 / 帶我走出了阴霾` — `TBHX_V2_E12_DEEP_READING.md`, §11;
+- Queen’s `是你的歌声给了我力量 / 带我走出了阴霾` — `TBHX_V2_E12_DEEP_READING.md`, §11 with CY7 picture check.
 - Queen hears a new/other voice within herself through Qīng's song — §§12, 28;
 - Qīng/Queen/Little Johnny support circle — §§24, 27–28.
 
@@ -1332,7 +1361,7 @@ The following remain open and must not be resolved by specialist synthesis alone
 - whether the positive “carrier of hopes” public story later becomes another totalizing identity;
 - the exact contractual terms and exit rights of Qīng's relationship with DOS;
 - the full acoustic properties and recurring musical mechanics of `My Color` and Qīng's other songs;
-- the exact audiovisual sequence by which Qīng's music helps Queen recover after X;
+- where the hearing of the song fits in the days indoors, what sustained its effect and what more Queen might have said in the car (QR7, QR11),
 - the identity of the E16 closing phone partner unless independently source-secured elsewhere;
 - the exact limits of Lucky Cyan's healing, protection, purification, charm technology, and green field/object;
 - whether Qīng can permanently preserve an ordinary/fallible private sphere at her current hero visibility;

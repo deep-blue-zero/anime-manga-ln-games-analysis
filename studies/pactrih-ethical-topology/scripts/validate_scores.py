@@ -23,6 +23,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "tools"))
+import pactrih_scale as scale  # noqa: E402
 import pactrih_successors as successors  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -30,9 +31,9 @@ AXES = list("PACTRIH")
 COLUMNS = ["Character", *AXES, "Type", "Humane Regard", "Moral Structure", "Unit"]
 UNIT_CODES = {0: "Character", 1: "Faction", 2: "Historical Agent"}
 # publish_release.py updates DATASET_VERSION, COUNTS and PINS together.
-DATASET_VERSION = "v23"
+DATASET_VERSION = "v26"
 ATLAS_VERSION = "v4"
-COUNTS = {"Character": 115, "Faction": 7, "Historical Agent": 8}
+COUNTS = {"Character": 118, "Faction": 7, "Historical Agent": 8}
 BASELINE_COUNTS = {"Character": 85, "Faction": 7, "Historical Agent": 8}
 BASELINE_ROWS = 100
 EXPECTED_ROWS = sum(COUNTS.values())
@@ -42,10 +43,10 @@ BASELINE_PINS = {
     "interactive/atlas.html": (33741, "e2c491c34ee6f47e2dd0bebfec5f21eef09baf38236c5aacb3645c7ca38429d6"),
 }
 PINS = {
-    "data/inherited_successors.json": (2929, "3e8211b96c9fdcdf0088a4718abdbf80c7793b1b6ce10a7035aceca53f280ae8"),
-    "data/pactrih_scores.csv": (17371, "e0d099a18fa38a68da606ad1ffc34ac1be12761a6c46b25551f0c8b99b53021b"),
-    "interactive/atlas.html": (43949, "d0eafadd6f2309049f4e6e4ad375a1fdefa9d807b52775ec411d4943877b6f58"),
-    "audits/projection_metadata.json": (25281, "05fc8b2d2b9f99f05766bd65fed9d233734b341406087165c78f656754f59cce"),
+    "data/inherited_successors.json": (3548, "9b24f53b7d4c405176809e5c4d439c6c7c90b1ad8d6b6fd100da37a19159d3fe"),
+    "data/pactrih_scores.csv": (18058, "a9735ec2d12e45b61fbd3942779e5d6271331cad420c6abf098bb6f5e677dd59"),
+    "interactive/atlas.html": (45620, "a172cbdbf47885fa346e233f36dad94aae21b1d5706993b03f32c8a3a22fea1d"),
+    "audits/projection_metadata.json": (25540, "0509b12c7c8326bc003c4af30b07925da006ca0d3161c21addac820f1ded4db5"),
     "data/atlas_reference.json": (10689, "f408ee7eb38a4b4660963b4bf762a46f3c6ea5b08c2318cd454aab85a3b5e7f7"),
 }
 SOURCE_CSV_PIN = (12658, "32d23e61134df1336af482e976e2006bb7a1321415b8b01cd13fdcf785d73f59")
@@ -93,8 +94,10 @@ def load_csv(data: bytes, *, expected_count: int | None = EXPECTED_ROWS,
     for row in rows:
         name = row["Character"]
         for axis in AXES:
-            check(re.fullmatch(r"(?:[0-9]|10)", row[axis]) is not None,
-                  f"{name}: {axis} must be an integer in 0..10")
+            try:
+                scale.parse_score(row[axis])
+            except ValueError as exc:
+                raise ValidationError(f"{name}: {axis} must be {scale.DOMAIN}") from exc
         for field, left, right in (("Humane Regard", "P", "A"), ("Moral Structure", "C", "T")):
             try:
                 value = Decimal(row[field])
@@ -166,7 +169,7 @@ def apply_successors(root: Path, rows: list[dict[str, str]]) -> tuple[list[dict[
         name = entry["csv_character"]
         if name not in history:
             row = original[name]
-            history[name] = [{"id": "v12", "scores": [int(row[axis]) for axis in AXES], "description": row["Type"]}]
+            history[name] = [{"id": "v12", "scores": [scale.parse_score(row[axis]) for axis in AXES], "description": row["Type"]}]
         history[name].append({"id": entry["assessment_id"], "scores": [entry["scores"][axis] for axis in AXES],
                               "description": entry["description"]})
     return current, history
@@ -181,7 +184,7 @@ def validate_pair(csv_data: bytes, html_data: bytes, *, root: Path = ROOT) -> tu
         check(isinstance(record, list) and len(record) == 16, f"Atlas row {index}: expected 16 fields")
         check(record[0] == row["Character"], f"Atlas row {index}: identity/order mismatch")
         for offset, axis in enumerate(AXES, 1):
-            check(type(record[offset]) is int and record[offset] == int(row[axis]),
+            check(scale.is_score(record[offset]) and record[offset] == scale.parse_score(row[axis]),
                   f"Atlas row {index}: {axis} mismatch")
         check(record[8] == row["Type"], f"Atlas row {index}: description mismatch")
         check(type(record[14]) is int and UNIT_CODES.get(record[14]) == row["Unit"],

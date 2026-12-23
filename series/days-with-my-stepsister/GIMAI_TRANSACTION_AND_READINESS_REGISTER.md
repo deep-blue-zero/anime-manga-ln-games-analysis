@@ -1,0 +1,67 @@
+---
+title: "Days with My Stepsister — Transaction and Readiness Register"
+artifact_id: GIMAI_TRANSACTION_AND_READINESS_REGISTER
+artifact_type: transaction_and_readiness_register
+version: "1.0"
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+authority_generation: GIMAI-INITIAL
+authority_scope: "Bootstrap record, gate decisions, transaction rows, checkpoints and open obligations"
+source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and external commentary excluded; the author's essays in AD are a separate creator-statement lane, never evidence about a character"
+created: 2026-12-22
+last_updated: 2026-12-22
+do_not_use_as_literary_evidence: true
+---
+
+
+# Transaction and readiness register
+
+## Bootstrap record
+
+| Field | Value |
+|---|---|
+| Date and generation | 2026-12-22, GIMAI-INITIAL |
+| Base | Current `main` at bootstrap; no earlier root, branch, pull request or alias for this title was found in the registries, tree or branch list |
+| Method and architecture | [method](GIMAI_ANALYTICAL_METHOD.md), [architecture](GIMAI_SYNTHESIS_ARCHITECTURE.md) |
+| Entrypoint | [CURRENT_STATE_AND_CORPUS_MAP.md](CURRENT_STATE_AND_CORPUS_MAP.md) |
+| Day-one infrastructure | Source lock, chronology ledger, character ledger, claim register, this register: initialized with schemas and no findings |
+| Substantive findings at bootstrap | None |
+| Lock at the end of bootstrap | OPEN |
+| Next permitted operation | V01 |
+
+## Gate decisions
+
+| ID | Date | Decision | Basis |
+|---|---|---|---|
+| G-01 | 2026-12-22 | Run GIMAI-RUN-01 authorized: `continuous_sequential`, V01 through V18, no confirmation between units | Owner's written assignment |
+| G-02 | 2026-12-22 | AD included in the run, its stories admitted at chronologically appropriate points where these can be established. This replaces the assignment's earlier inventory-only treatment of AD | Owner's later instruction during bootstrap |
+| G-03 | 2026-12-22 | Fourteen of AD's sixteen items proved to be the author's nonfiction, without story time. The two stories are admitted after V08 and V13; the essays are held until V18 is frozen, so that the author's explanations do not steer prospective readings | Coordinator's application of G-02 to the quarantined placement report; open to owner change |
+| G-04 | 2026-12-22 | Lock opened after source verification, capability checks and creation of the governing pair and ledgers | Initiation policy sections 3 and 15 |
+
+## Coordinator exposure at bootstrap
+
+Displayed text was limited to colophons, extraction statistics, the V01 contents list, afterword opening and cover, and about fifteen V01 paragraphs shown while checking extraction. No narrative text, section heading or illustration of V02 to V18 or AD was displayed to the coordinator. The quarantined placement reader read AD and searched the main volumes; that context is barred from every reading and review.
+
+## Transactions
+
+| Unit | State | Reading | Record | Side stories admitted | Open obligations |
+|---|---|---|---|---|---|
+| V01 | ACCEPTED | [V01](readings/GIMAI_V01_DEEP_READING.md) | [TX](transactions/GIMAI_TX_V01.md) | なし | 画像の記述の検討：p227とp256以降は主担当だけが開き、検討者は表紙と口絵五点も開いていない。本文の未決：学校で他人として過ごす案の提案者、悠太の語りの身分、年齢の数え方、法律上の兄妹という発言の正確さ、特典の時期 |
+| V02 | ACCEPTED | [V02](readings/GIMAI_V02_DEEP_READING.md) | [TX](transactions/GIMAI_TX_V02.md) | なし | 画像：p261とp262-263の種類は[来歴台帳](GIMAI_SOURCE_INVENTORY_AND_LOCK.md#images-after-the-afterword)で決まり、この項は閉じた（p261は関連商品の広告、p262-263は次の巻の予告）。二つの画像、カバー全体、書店の告知は、V02の参加者の誰も開いていない。表紙、扉、目次、p011、口絵一点の記述は独立した検討を経ていない。本文の未決：火曜に書けなかった一語、栞と亜季子が言わずに終えたことがあるか、電池が切れた経緯、土曜の夕食と十時半の食い違い、学習支援の約束の行方、法律上の関係、特典の時期。V01からの未決も続く。栞の疲れについては言い方が一つ加わったが、V01のため息の理由は不明のまま |
+| V03 | ACCEPTED | [V03](readings/GIMAI_V03_DEEP_READING.md) | [TX](transactions/GIMAI_TX_V03.md) | なし | 検討：再確認の条件を入れた後の文は、置き換えの照合だけを受け、もう一度の検討は経ていない。画像：扉と目次は主担当だけが開いた。カバー全体と書店の告知は開いておらず、p260とp261はV04を読み終えるまで閉じておく。口絵の日記の塗りつぶされた語の判読は、三人が一致する。三人目は先の判読を知っていた。本文の未決：沙季の節の語りの現在、特典の時期、水着と月曜の夕食についての二つの節の食い違い。後の巻が決めうる問いは[主張台帳](GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md#open-questions)のGQ行にある |
+| V04 | ACCEPTED | [V04](readings/GIMAI_V04_DEEP_READING.md) | [TX](transactions/GIMAI_TX_V04.md) | なし | 検討：再確認の条件を入れた後の文は、照合と機械的な検査だけを受け、もう一度の検討は経ていない。画像：扉は主担当だけが開いた。目次の画像と文字画像は、主担当と語り担当だけが開いた。p263、カバー全体、書店の告知は誰も開いておらず、p263はV05を読み終えるまで閉じておく。本文の未決：月曜の沙季の内面、呼び名の「一か月」と日付の食い違い、土曜の授業、藤波の家族の人数、特典の時期。後の巻が決めうる問いは[主張台帳](GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md#open-questions)のGQ行にある |
+
+## Checkpoints and reviews
+
+Scheduled by [architecture section 9](GIMAI_SYNTHESIS_ARCHITECTURE.md#9-checkpoints): review after V02; checkpoints after V06, V12 and V18.
+
+| Boundary | Date | Finding | Change made |
+|---|---|---|---|
+| V02 | 2026-12-22 | The method captures what the source offers, and no blocker was found. Evidence reaches its ledgers except open questions, which had no identifiers or closure. All claims concern the two leads, and the ordinary-life and voice tables hold little on other people, although the readings do. Both reviews found novelty claims contradicted by the text, motives stated too firmly, everyday evidence omitted, and new errors introduced by corrections. Participants had no permission to search earlier volumes, and the sequence had no recheck step. The V01 claim rows nearly doubled in length in one volume. Assessment by the V02 reviewer from the two records and the ledgers; no volume was reread | From V03: targeted searches of admitted earlier volumes; a test of novelty, exclusivity and motive statements before review; corrections checked as new text; acceptance only after the recheck conditions close; an open-questions table; ledger rows that state the current position, with replaced wording kept in a dated history; ordinary-life, voice and tie rows for secondary people. Architecture 1.1 amends sections 5, 6 and 7. Existing rows are folded at V06, V12 and V18. Method and specialist roles unchanged |
+| Published foundation and V01 | 2026-12-22 | Review comments on [the first pull request](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1048): side-story placement needs a check for later disclosures before a prospective reader opens a story; closure of a side story was not spelled out; "commentary excluded" conflicted with the scheduled essays; some V01 knowledge rows stated testimony or non-disclosure as fact; the counting rule of GF-008 was not reproducible | Source lock: quarantined check before opening a `PROBABLE` story. Architecture sections 2 and 6 amended. Scope wording aligned. The ledger points were tested against the source; the result is in the [V02 record](transactions/GIMAI_TX_V02.md) |
+
+## Later stages
+
+Specialists, monographs, reconstruction material and full synthesis: not started, not authorized by this run.

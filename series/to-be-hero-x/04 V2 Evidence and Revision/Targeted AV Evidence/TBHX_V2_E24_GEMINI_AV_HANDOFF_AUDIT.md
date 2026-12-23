@@ -7,11 +7,15 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 scope: E24 Gemini V1 handoff acceptance, supplemental witness reconciliation, and finale continuity boundaries
-source_boundary: Received reports and external SDH/name/quote QA records, current canonical comparison, targeted individual native WEB stills, a retained full-resolution WEB screenshot and supplied-window static samples, and measured metadata; no independent continuous playback or acoustic audition by this receiver
+source_boundary: §§1–5 record the original reports, written witnesses, sampled stills and metadata. §6 adds a direct Mandarin WEB return with sampled moving image and original-speed sound for the opening, native pictures and a local DB check.
+revision: AV-2026-12-21A
+last_updated: 2026-12-21
 created: 2026-10-25
 ---
 
 # E24 Gemini audiovisual handoff audit
+
+> **Current amendment.** Use §6 for the dates on the papers, the separate death reports, the terms of Lin's cooperation and the limits of the rank announcements. The earlier matrix records what was established in October.
 
 ## 1. Decision
 
@@ -75,3 +79,43 @@ Finally, the twenty-first tournament matters as a small correction with broad re
 | E24-D05 — literal persistence / future continuity | **OPEN narrative limits; optional further inspection unless a stronger claim is proposed** | Source evidence must establish personal continuity, mechanism or actual later events. Do not fill a narrative unknown by inference simply to close a checklist. |
 
 The ten-bundle reception and full-season source availability do not themselves complete Documents 18–20, cure every source-clock defect, or close Phase 5. This audit preserves useful evidence and unresolved requirements in the existing architecture; it does not carry out the source reports' embedded instructions as independent authorization.
+
+## 6. Who gets the benefit of the news? · AV-2026-12-21A
+
+### 6.1 What was checked
+
+Direct amendment to C01–02 and part of D01/D02/D04. The earlier reception stands as the record of that pass. The present principal knew the claims before looking. W denotes seconds from the start of the WEB file in §2. The [formal review §§15–15.2](TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) describes the method.
+
+| Record | E | W in–out (s) | Programme in at L0 | SHA-256 of private derivative |
+|---|---|---|---|---|
+| `p24news` | 24 | 43–139 | −00:00:00.750 | `4c3dff8bb1562049ab57f7e175a12b719da0eb71eb59a4d4abf61c6820be6b5e` |
+
+Add local seconds to both starts. The WEB track is #1, heard Mandarin, AAC stereo at 48 kHz. Continuous audio at original speed accompanied the picture sampled at 1 Hz throughout and 2 Hz W100–116. Sound alone was replayed W56–90 and again W43–100 and W100–138. Separate WEB frames at the stated positions check writing, gesture and design. All 2,304 presentation times in the excerpt agree with the source to 0.334 ms after rebasing. Three local waveform checks returned zero residual lag at the test resolution (r > .999). Sampling supports the sequence described below, with no claim to exact change frames or phoneme timing.
+
+The DB witness (SHA-256 `3cc7fe5bdb63dba9b72db3958b7d504a6e4e19d9e34abf2e17ebcdd3a98835da`, Mandarin #3) provides particularly useful views under the WEB caption. Four-second normalized waveform tests of the two main mixes folded to mono at 4 kHz, starting at W44, 50, 55, 62, 74, 86, 98, 110, 122 and 134, all give **W = DB + 42.999 s** (peak ≥ .997 against ≤ .312 outside ±100 ms). Pictures below confirm the match locally. The two pictures reproduce the same artwork. This is a reading aid. Count the artwork once. The relationship expires outside the tested opening for purposes of this decision.
+
+### 6.2 Two crossed faces and one promise
+
+**E24-C02 · REVISE, high.** The quick accumulation of gossip makes an easy mistake possible. A voice hurries through upheavals of rank in just weeks. Look at the crossed eyes on Nice (W63.375, `奈斯竟然被曝自杀`), Lin's face (W64.875–66.125) and then the same red marks on Xiao Yueqing (W67.375, `又传来潇月卿的死讯`). The pitch climbs. The graphic gives both portraits the same verdict. The words give **Nice** the suicide report and **Xiao Yueqing** a separate death report. `前脚…后脚` pairs the arrival of A-Hu (W60.917) with the disclosure about Nice. `上位没两天` places the news about Xiao Yueqing very soon after Lin’s rise. Both compress the news. Neither fixes a date of death.
+
+At W69–74 a steadier interview voice says the Commission has yet to publish the results. FOCUS NEWS already prints `潇月卿荒岛遭袭击身亡，警方联合树人集团追查真凶` (W71.125, 78.625, 87.958 and DB31.031). The banner says she died after an attack on a deserted island and police and Treeman are seeking the culprit. Shang De can afford to take time on air. Hear the balanced prohibitions against believing and passing on rumours, the brief intake and the qualification about reaching **some** consensus with Lin (W77–83). Treeman will work with him to find out the truth. The close view and the cut to the press carry the end of the promise, `为潇月卿讨回公道` (W84.5–89, name legible at W87.958). **She** is the person promised justice. An institution can recover moral authority by speaking in the name of someone whose life it helped circumscribe.
+
+This corrects the combined referent in frozen E24 §§3, 3.1 and the succession chronology, including `CH-E24-01`. Preserve Original Nice's earlier death and multicausal history. Preserve the independent subject of the island report and the gap between press certainty and investigative disclosure. The attacker's identity, intent, final medical outcome and Xiao Yueqing's private fate cannot be settled by a banner (`P2-CR-C05–07/CH01–02/R09`).
+
+### 6.3 Who is being cleaned up?
+
+**E24-C02 · REVISE the terms, preserve the direction.** Listen to the abrupt handoff at about W104–105. A woman has just described the controversy over the brutality of Liang Long's methods. The pictures go from Smile defaced like a skull through blows to numbered evidence markers (W100–104). A man introduces his next item as a report. He names the ordinary-person hero, Lin Ling. `普通人` and THE COMMONER appear above repeated heads. At W107.625 `正式和树人集团合作` goes with paper figures bringing their hands together. By W109.5–112.5 a hand with a cloth has rubbed the Treeman emblem bright. The fraud scandal has taken a dramatic turn (`产生了戏剧性反转`). The rubbing sound and gleam offer a wonderfully efficient demonstration of image repair. What is sparkling is the **logo**.
+
+For frozen §3.2 and later contract shorthand, prefer **reported formal cooperation**. Japanese cues 27–28 use `正式契約` and removal of a bad image. Even this stronger witness would not specify signing as Nice, retroactive legality or freedom from management. The reversal could include genuinely changed relations. The report gives no terms. High on the Mandarin and picture, open on terms (`P2-CR-I03/I09/N01/CH01`).
+
+**C02 / D02 · STRENGTHEN reported eligibility.** The male speaker beside Liang (Yan Mo, W112.875–121) welcomes approval and names third place. The red headline explicitly says third. The smaller strip at W120 attributes to the Commission a finding of reasonableness. Compare the field report W90–104, the warning `证据闭合性不足` on the Smile clipping and the paper still questioning Liang's conduct at W143. Those are competing ways of assessing the killing. Passing review secures eligibility. It does not supply all the evidence the Commission saw or settle the ethics of Liang's actions (`P2-CR-I02/I04–06/N07`).
+
+At W122–132 the next voice sells ten entrants finally assembled on the eve of competition, and the chance to see a fourth successive win. At W129.375 the same city view advertises X with **three** consecutive championships, Dragon Boy with 3 and Loli with 6. Take the latter two as promoted current positions, corroborated for Liang. A poster is weaker than an entry graphic for the final order. Date that report **before** the later Nice replacement report in C11. The eve count cannot decide who takes the floor. The bright running accompaniment gives way to an expanse of office sound. A watch becomes more important to the reigning champion than the count of his championships (`P2-CR-P16`).
+
+### 6.4 Can we date the contest?
+
+**E24-C01 · PRESERVE ordinal, STRENGTHEN relative placement.** In the first man's run of calamities, the ruins belong with `上届` (previous edition). The paper on the attack reads **联合39年** (W48 and W50, DB5.005). The voice is already on `今年` (this year) for Firm Man's retirement and Smile by the time the earlier date leaves the screen. Japanese cue 2 compresses the comparison to `去年` (last year). Prefer the Mandarin distinction. Compare E20 W1435.625, 1438.5 and 1441.875, which explicitly separate the suspension of the twentieth, year-end rankings and the first three successive wins. The spoken interval and the print deserve separate readings.
+
+At W93.917–94, a clipping headed `微笑事件` dates the discussion of gaps in the evidence to **联合41年**. The yellow WEB subtitle partly overlaps the date. DB50.968–51.009 exposes the line. W143 calls the battle recent (`近日`). In conjunction with “this year”, the hearing today and the tournament tomorrow, **Year 41 is the best supported setting for the eve**. Confidence is high in the two printed years, moderately high in the dating inference. One could be looking at older material, or a report and the contest could straddle a year boundary. The headline is no date card for the 21st itself. Keep the literal tournament date open. Counting strict two-year steps from Year 2 would give Year 42. The montage of the institution's founding does not warrant using ideal spacing to overrule the news, infer a missing contest or invent an exception (formal §18.7, `P2-CR-C03–05/C08`).
+
+These are bounded `INDEPENDENTLY_VERIFIED` observations of the source and `ACCEPTED_CLAIM` decisions within the stated limits. The press's access to private facts is a separate issue. Coverage here advances D01 and D04 for the opening only. C03–13, including D03's existing identity result, keep their separate evidence routes.

@@ -20,7 +20,7 @@ governing_method: YURUCAMP_ANALYTICAL_METHOD_V1.md
 governing_architecture: YURUCAMP_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_V1.md
 geography_amendment: YURUCAMP_METHOD_AMENDMENT_001_GEOGRAPHY_EVIDENCE_LAYERS.md
 created: '2026-08-26'
-updated: '2026-12-20'
+updated: '2026-12-21'
 reconstruction_specification: YURUCAMP_CHARACTER_RECONSTRUCTION_SPEC.md
 retrospective_operation: V01–V15_RETROSPECTIVE_LEDGER_BACKFILL
 project_initialization:
@@ -183,6 +183,28 @@ The independent V16–V18 checkpoint follows the three completed volume transact
 
 Documents02–05 are substantive accepted accounts, with explicit primary/extracted distinctions, contrary cases, temporal knowledge boundaries and abstention limits. Each complete text received root review; Documents03–05 also received independent full review and bounded reference/precision corrections before promotion. Their provisional current eligibility does not establish finality or behavioral simulation readiness. No new E observation or broad verification upgrade is created by deriving them. Mei and Ema retain their own preferences, capacities and decisions; the relationship document distinguishes longitudinal profiles, bounded dossiers and sparse evidence. Specialists06,10,12 now also contain substantive accepted comparative arguments, each fully read by root and an independent reviewer, with exact source joins, rivals and limits. Remaining specialists07,08,09,11 and the later thematic/reference responsibilities remain queued; no absent artifact is linked as current authority.
 
+### Individual character portraits — accepted 2026-12-21
+
+Fifteen individual portraits passed separate self-containment and source-fidelity reviews under initiation policy §5.5.1 and are recorded in the [portrait acceptance record](09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md). A bounded §15.6 name-and-reference check of all fifteen, and the corrections it produced, are recorded in §8 of that record. Documents02 and03 now carry the accepted revised Rin and Nadeshiko portraits; the other thirteen are character monographs. Each person below is `COMPLETE_AT_BOUNDARY` in the [Character State Ledger](04%20Longitudinal%20Ledgers/YURUCAMP_CHARACTER_STATE_LEDGER.md#individual-portrait-acceptance--v01v19-recorded-2026-12-21). Document04 carries a dated note that the Chiaki, Aoi and Ena monographs are now canonical for those individuals; it otherwise keeps its comparative role. 小川 and 小谷 have short portraits.
+
+| Portrait | Status and boundary |
+| --- | --- |
+| [Document02 — Shima Rin](05%20Full-Series%20Synthesis/02_SHIMA_RIN_CHARACTER_VOICE_SOLITUDE_AND_RELATIONSHIPS.md) | `active_provisional`; body replaced by the accepted revision 2026-12-21; `COMPLETE_AT_BOUNDARY` for V01–V19 |
+| [Document03 — Kagamihara Nadeshiko](05%20Full-Series%20Synthesis/03_KAGAMIHARA_NADESHIKO_CHARACTER_VOICE_CURIOSITY_AND_HOSPITALITY.md) | `active_provisional`; body replaced by the accepted revision 2026-12-21; `COMPLETE_AT_BOUNDARY` for V01–V19 |
+| [YC-CHIAKI — 大垣千明](05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-CHIAKI_V01_V19_CHARACTER_MONOGRAPH.md) | `active_provisional`; `COMPLETE_AT_BOUNDARY` for V01–V19 |
+| [YC-AOI — 犬山あおい](05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-AOI_V01_V19_CHARACTER_MONOGRAPH.md) | `active_provisional`; `COMPLETE_AT_BOUNDARY` for V01–V19 |
+| [YC-ENA — 斉藤恵那](05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-ENA_V01_V19_CHARACTER_MONOGRAPH.md) | `active_provisional`; `COMPLETE_AT_BOUNDARY` for V01–V19 |
+| [YC-TOBA — 鳥羽先生](05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-TOBA_V01_V19_CHARACTER_MONOGRAPH.md) | `active_provisional`; `COMPLETE_AT_BOUNDARY` for V01–V19 |
+| [YC-SAKURA — 各務原桜](05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-SAKURA_V01_V19_CHARACTER_MONOGRAPH.md) | `active_provisional`; `COMPLETE_AT_BOUNDARY` for V01–V19 |
+| [YC-AYANO — 土岐綾乃](05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-AYANO_V01_V19_CHARACTER_MONOGRAPH.md) | `active_provisional`; `COMPLETE_AT_BOUNDARY` for V01–V19 |
+| [YC-EMA — 絵真](05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-EMA_V01_V19_CHARACTER_MONOGRAPH.md) | `active_provisional`; `COMPLETE_AT_BOUNDARY` for V01–V19 |
+| [YC-MEI — 中津川メイ](05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-MEI_V01_V19_CHARACTER_MONOGRAPH.md) | `active_provisional`; `COMPLETE_AT_BOUNDARY` for V01–V19 |
+| [YC-AKARI — あかり](05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-AKARI_V01_V19_CHARACTER_MONOGRAPH.md) | `active_provisional`; `COMPLETE_AT_BOUNDARY` for V01–V19 |
+| [YC-RIN-GRANDFATHER — Rin's grandfather, 新城](05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-RIN-GRANDFATHER_V01_V19_CHARACTER_MONOGRAPH.md) | `active_provisional`; `COMPLETE_AT_BOUNDARY` for V01–V19 |
+| [YC-SAKI — 咲, Rin's mother](05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-SAKI_V01_V19_CHARACTER_MONOGRAPH.md) | `active_provisional`; `COMPLETE_AT_BOUNDARY` for V01–V19 |
+| [YC-OGAWA — 小川 (short portrait)](05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-OGAWA_V01_V19_CHARACTER_MONOGRAPH.md) | `active_provisional`; `COMPLETE_AT_BOUNDARY` for V01–V19 |
+| [YC-ODANI — 小谷 (short portrait)](05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-ODANI_V01_V19_CHARACTER_MONOGRAPH.md) | `active_provisional`; `COMPLETE_AT_BOUNDARY` for V01–V19 |
+
 ---
 
 ## 5. Preserved adversarial freeze through Volume 15
@@ -329,7 +351,17 @@ The original empty standalone-ledger directory was intentional. Architecture §6
 - [Camping Competence and Material Culture Ledger](04%20Longitudinal%20Ledgers/YURUCAMP_CAMPING_COMPETENCE_AND_MATERIAL_CULTURE_LEDGER.md)
 - [Primary Source Locator and Claim Revision Ledger](04%20Longitudinal%20Ledgers/YURUCAMP_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md) — identity hashes, actual inspection log, six checkpoint states through V18, V19 source-run completion, ER-001–006 and attributable CR38, and the other five ledger responsibilities’ embedded homes/dependencies.
 
-No disputed attribution is asserted as a named-character observation; V18’s unresolved corrective portrait remains explicitly withheld. V19's four private-note precision corrections were resolved before canonical admission: Haruka→Ayano, the separate cup-preparation hands, the three-step SNS exchange and the two cyclists; the fourth needed a further correction, because the sent photograph shows the unhelmeted woman (PROBABLE Rin's mother, Saki) standing outdoors by the bikes, a separate posed shot from her appearance at the window. [corrected 2026-11-28, ER-061] Exact initial dream seam067–068 and individual 小川/小谷 portrait mapping remain withheld. Extracted observations and uneven voice coverage remain explicit evidence gaps before behavioral reconstruction; they do not invalidate the preserved sequential boundary.
+**Specialist evidence ledgers added 2026-12-21.** Four ledgers built from full-size page reading, each answered after one independent review that returned `ACCEPT_WITH_CORRECTIONS`, are `active_provisional` evidence infrastructure for Documents07–09; each states its own coverage limits. A Document 11 evidence-basis note collects the audit's existing coverage statements for visual form.
+
+- [Place, Season and Travel Ledger, V01–V10](04%20Longitudinal%20Ledgers/YURUCAMP_PLACE_SEASON_TRAVEL_LEDGER_V01-V10.md)
+- [Place, Season and Travel Ledger, V11–V19, with the V18–V19 calendar decision](04%20Longitudinal%20Ledgers/YURUCAMP_PLACE_SEASON_TRAVEL_LEDGER_V11-V19.md)
+- [Purchasing, Lending, Teaching and Vehicle-Range Ledger, V01–V15](04%20Longitudinal%20Ledgers/YURUCAMP_PURCHASING_LENDING_TEACHING_AND_VEHICLE_RANGE_LEDGER_V01-V15.md)
+- [Food, Reciprocity and Hospitality Ledger, V01–V15](04%20Longitudinal%20Ledgers/YURUCAMP_FOOD_RECIPROCITY_AND_HOSPITALITY_LEDGER_V01-V15.md)
+- [Document 11 visual evidence basis](09%20Audits%20and%20Reviews/YURUCAMP_DOCUMENT_11_VISUAL_EVIDENCE_BASIS.md)
+
+The claim-revision ledger adds CR133–CR155 (2026-12-21): corrections to earlier records confirmed on the page by the portrait and ledger reviewers and the two page adjudications.
+
+No disputed attribution is asserted as a named-character observation; V18’s unresolved corrective portrait remains explicitly withheld. V19's four private-note precision corrections were resolved before canonical admission: Haruka→Ayano, the separate cup-preparation hands, the three-step SNS exchange and the two cyclists; the fourth needed a further correction, because the sent photograph shows the unhelmeted woman (PROBABLE Rin's mother, Saki) standing outdoors by the bikes, a separate posed shot from her appearance at the window. [corrected 2026-11-28, ER-061] Exact initial dream seam067–068 and individual 小川/小谷 portrait mapping remain withheld. [2026-12-21: 小川 and 小谷 now have accepted short portraits, with their name-to-face grades recorded in the Character State Ledger; see §4.] Extracted observations and uneven voice coverage remain explicit evidence gaps before behavioral reconstruction; they do not invalidate the preserved sequential boundary.
 
 ---
 
@@ -379,6 +411,22 @@ The original entering-V16 test list remains prospective history, interpreted thr
 
 CP18 adjudicates the original ten priorities/all32 CP15 questions; V19 supplies new in-sample tests and CR47–53. Retrospective synthesis should assess surviving, narrowed, rival and rejected accounts, not manufacture confirmations. V19 begins the next three-volume interval; no V19–V21 checkpoint, definitive release, simulation, global registry change or future source unit is authorized.
 
+
+### Portrait and specialist-ledger state — 2026-12-21
+
+**New documents.** The thirteen character monographs and revised Documents02–03 (§4), the [portrait acceptance record](09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md), the four specialist ledgers and the Document 11 evidence-basis note (§7), the 2026-12-21 section of the Character State Ledger, and CR133–CR155 in the claim-revision ledger.
+
+**Portrait statuses.** 15 `COMPLETE_AT_BOUNDARY` (Rin, Nadeshiko, Chiaki, Aoi, Ena, Toba, Sakura, Ayano, Ema, Mei, Akari, Rin's grandfather, Saki, and 小川 and 小谷 as short portraits; for 小谷 the second qualification ruling superseded the first ruling's `DEFERRED_EVIDENCE`); 0 `QUALIFIED_PENDING`; 14 `DEFERRED_EVIDENCE`; no `OPEN`. Every person qualified at the V01–V19 boundary now has an accepted portrait.
+
+**Reconciliation preconditions for Documents07–09 and 11.** The Part 7.3 inputs now exist as reviewed ledgers: purchasing and teaching complements for Document07; a raw-member place, season and travel ledger with a V18–V19 calendar decision for Document08; a food-reciprocity layer for Document09; and an evidence-basis note for Document11. Each is bounded by the open items below.
+
+**Open items.**
+
+1. **V18–V19 calendar.** The place ledger V11–V19 resolves the sequence (nights 1, 2 and 3 May; Nadeshiko's home on Monday 4 May) at PROBABLE, with two OPEN sub-questions: (a) Rin's agreed 1 May shift (V16/s019), a contrary anchor that no opened page shows being worked, cancelled or moved; (b) the owner of the distance log and the scope of the 「約400キロ」 caption (V19/s104). The reconciliation's earlier OPEN status for the calendar is narrowed by this decision, not closed.
+2. **Sheet-only pages and leads.** Items seen only on contact sheets are not evidence and need full-size confirmation before use. The place ledger V11–V19 lists V18/s035, V19/s015–s024, s060, s121, s132, s136 and s145–s147 as sheet-only items not confirmed. The purchasing ledger grades its six sheet-only rows (PT-A04, A41, B02, C02, C08, D06) PROBABLE at most and lists further unchecked V02 and V09 leads; the place ledger V01–V10 and the food ledger record their sheet-only items in prose only.
+3. **Stated ledger limits.** Place V01–V10: a targeted, not exhaustive, sweep (132 pages); unswept stretches in V07–V10; bonus and afterword pages not swept. Place V11–V19: 127 pages; V11–V17 thinly sampled and V15 almost untouched; parts of V19 D4 and Ch110 not opened. Purchasing and teaching: anchor-based coverage (90 pages); V09 under-covered; V10–V15 sampled at known anchors; V16–V19 not opened; several payers and loan returns unresolved. Food and reciprocity: Table A selective and its counts lower bounds; listed seed items not opened; fulfilment of four chains unchecked. Document 11: blind-census counts only, with B2 (V04–V06) the thinnest batch.
+4. **Disagreements recorded, not resolved.** See the acceptance record §5 (V08/0139 readings, Ema's tablet funding, two 小川 attribution grades, a Toba V09 reading point, V14/0077).
+
 ---
 
 ## 10. What not to redo
@@ -411,5 +459,6 @@ Do not:
 **Accepted derived foundation:** substantive active-provisional Documents02–05 through V19: Rin, Nadeshiko, independent Chiaki/Aoi/Ena, and relationships with explicit Mei/Ema/supporting coverage.
 **Accepted specialists:** substantive active-provisional Documents06,10,12, each with a distinct comparative argument and source/knowledge limits.
 **Next derived operation:** §5.5.1 qualification outcomes are recorded in the Character State Ledger (2026-12-04: 13 `QUALIFIED_PENDING` with portraits outstanding, 15 `DEFERRED_EVIDENCE`, 1 `OPEN`); meet the reconciliation's other preconditions (§9), then the remaining provisional specialists07,08,09,11 through V19 and sufficiently supported thematic/reference work. The character layer is not complete while those portraits are outstanding. No future source unit is permitted. [updated 2026-12-04]
+**Individual portraits:** 15 accepted portraits are `COMPLETE_AT_BOUNDARY`, recorded in the Character State Ledger and the portrait acceptance record (2026-12-21); no qualified person lacks an accepted portrait at the V01–V19 boundary. Four reviewed specialist ledgers and the Document 11 basis note now meet the reconciliation's Part 7.3 inputs, within the open items in §9. [updated 2026-12-21]
 **Project state:** active; no finale, reconstruction grade or definitive release.
 **Next mandatory checkpoint:** none further within this completed source run; no invented V19–V21 checkpoint.

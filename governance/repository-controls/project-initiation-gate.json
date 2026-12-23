@@ -93,6 +93,31 @@
         "series/cosmic-princess-kaguya/independent/CPK-B1-SOL61/PUBLICATION_README.md": "a00b61d402afaa5a0a8d7605d0abbb6a8fea9db92e265fb66e324c5464708242"
       },
       "authorization": "Bounded retrospective publication of the independent F01 reading and subsequent comparison explicitly requested by the owner. This exact grant becomes operative only after separate owner review and merge to main. Covers the 16-file noncurrent independent envelope only; grants no new source run, authority promotion, canonical correction or public exposure of private history. Original/publication mappings were recovered from byte-exact archival Git originals; the original local freeze predates exposure and the archival Git commits do not."
+    },
+    "series/all-you-need-is-kill/independent/AYNIK-MG-OPUS56-HIGH/PUBLICATION_MANIFEST.json": {
+      "project_root": "series/all-you-need-is-kill/",
+      "canonical_entrypoint": "series/all-you-need-is-kill/CURRENT_STATE_AND_CORPUS_MAP.md",
+      "scope_prefixes": [
+        "series/all-you-need-is-kill/independent/AYNIK-MG-OPUS56-HIGH/",
+        "series/all-you-need-is-kill/independent/AYNIK-LNMG-CMP-OPUS56/"
+      ],
+      "manifest_schema": "AYNIK-MG-OPUS56-publication-derivative/1",
+      "manifest_sha256": "0eef7651049eb029f5fa25330ad3031db1f4a45762473178738889802f7e3ca1",
+      "frozen_commit": "a5137543ebaea163a4b69c70c1d9339b6c81eb8d",
+      "frozen_corpus_tree": "773cdd73b737a8476717c8f7d54fcee4bc3ff95c",
+      "comparison_commit": "a2003d48ec99eebfcc317126a7e7a6005924d183",
+      "comparison_v1_boundary": "81655d7bea3043b87c4b6ff72e4991b8b7688a73",
+      "source_boundary": "series/all-you-need-is-kill/independent/AYNIK-MG-OPUS56-HIGH/provenance/SOURCE_BOUNDARY.json",
+      "source_boundary_sha256": "a8784716ed9486a1d1789332b67a90aa600b3a6218ffd575ccf44b15f954afbe",
+      "generations": [
+        "AYNIK-MG-OPUS56-HIGH",
+        "AYNIK-LNMG-CMP-OPUS56"
+      ],
+      "provenance_files": {
+        "series/all-you-need-is-kill/independent/AYNIK-MG-OPUS56-HIGH/PUBLICATION_README.md": "4f03105784eb95d771d546de46eeb388a2cfcedcfbf17d12dd709eb02f9f47a3",
+        "series/all-you-need-is-kill/independent/AYNIK-MG-OPUS56-HIGH/provenance/SOURCE_BOUNDARY.json": "a8784716ed9486a1d1789332b67a90aa600b3a6218ffd575ccf44b15f954afbe"
+      },
+      "authorization": "Publication of the completed independent AYNIK-MG-OPUS56-HIGH manga reading and the later AYNIK-LNMG-CMP-OPUS56 novel-manga comparison, requested by the owner on 2026-12-22. This exact grant becomes operative only after separate owner review and merge to main. It covers this 49-file noncurrent envelope only. All 46 artifacts were mapped to their original Git blobs. comparison_v1_boundary names the frozen novel reading AYNIK-LN-OPUS56-HIGH that was compared. It grants no source admission, authority promotion, passage of the adaptation-correspondence gate, canonical correction or publication of private history."
     }
   }
 }

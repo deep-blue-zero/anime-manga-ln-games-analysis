@@ -80,6 +80,22 @@
         "H": 4
       },
       "description": "Go Gunhee builds the Hunter Association into a public counterweight to private hunter power and accepts a stronger hunter's refusals, but deals coldly and punitively with a counterpart who betrayed hunters under his protection."
+    },
+    {
+      "baseline_id": "baseline:sung-jinwoo",
+      "predecessor_id": "baseline:sung-jinwoo",
+      "assessment_id": "assessment:solo-leveling:sung-jinwoo@original-korean-novel~inherited-v12.r1",
+      "csv_character": "Sung Jinwoo",
+      "scores": {
+        "P": 7,
+        "A": 4,
+        "C": 7,
+        "T": 6,
+        "R": 5,
+        "I": 7,
+        "H": 8
+      },
+      "description": "Sung Jinwoo protects his family and, increasingly, strangers, and releases a soldier he has no right to keep, but he judges and punishes on his own authority, using people as bait, leverage and conscripted dead."
     }
   ]
 }

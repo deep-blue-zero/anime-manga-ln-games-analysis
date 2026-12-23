@@ -18,6 +18,8 @@ do_not_use_as_current_authority: false
 
 # Ōgaki Chiaki, Inuyama Aoi and Saitō Ena
 
+> **Note (2026-12-21).** Accepted individual monographs now exist for each subject of this document: [Ōgaki Chiaki](Individual%20Portraits/YURUCAMP_YC-CHIAKI_V01_V19_CHARACTER_MONOGRAPH.md), [Inuyama Aoi](Individual%20Portraits/YURUCAMP_YC-AOI_V01_V19_CHARACTER_MONOGRAPH.md) and [Saitō Ena](Individual%20Portraits/YURUCAMP_YC-ENA_V01_V19_CHARACTER_MONOGRAPH.md). For each person's individual portrait at the V01–V19 boundary, those monographs are canonical; see the [portrait acceptance record](../09%20Audits%20and%20Reviews/YURUCAMP_PORTRAIT_ACCEPTANCE_RECORD_V01_V19.md). This document is otherwise unchanged and keeps its comparative role.
+
 Substantive provisional character reference based on complete V19 transaction a2843050 and the separately committed older-primary admission 662e4d11. All 12 bounded complements and ER-006 are now canonical ledger inputs; their old story epochs and later admission remain distinct. It is a character reference through a current corpus boundary, not a finished-series account or a behavioral model.
 
 ## 1. Responsibility, evidence and temporal boundaries

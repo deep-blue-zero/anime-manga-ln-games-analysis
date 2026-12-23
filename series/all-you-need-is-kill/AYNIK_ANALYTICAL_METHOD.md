@@ -4,10 +4,10 @@ series: all-you-need-is-kill
 artifact_id: AYNIK_ANALYTICAL_METHOD
 artifact_type: analytical_method
 generation: AYNIK-G1
-version: "1.0"
+version: "1.2"
 status: canonical
 authority_scope: "INITIAL light-novel method with a manga-adaptation lane; no narrative findings"
-source_boundary: "Japanese novel (one unnumbered volume) and manga-adaptation volumes 01-02 metadata verified; no narrative admission or inspection"
+source_boundary: "Japanese novel W01 and MG 01-02 mapped for bounded reading"
 canonical_home: series/all-you-need-is-kill/AYNIK_ANALYTICAL_METHOD.md
 supersedes: []
 superseded_by: []
@@ -19,11 +19,11 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 ## Read the supplied edition
 
-The governing source is the Japanese light novel "All You Need Is Kill", supplied as one unnumbered EPUB, creator metadata 桜坂　洋 (role not stated in the package record), publisher metadata 株式会社 集英社. A second lane holds two volumes of a manga adaptation with the same Latin-script title, creator metadata 桜坂洋, 竹内良輔, 安倍吉俊 and 小畑健 (roles not stated), publisher metadata 集英社. [The source inventory](AYNIK_SOURCE_INVENTORY.md) separates what is listed from what has been inspected; nothing has been inspected.
+The governing source is the Japanese light novel "All You Need Is Kill", supplied as one unnumbered EPUB, creator metadata 桜坂　洋 (role not stated in the package record), publisher metadata 株式会社 集英社. A second lane holds two volumes of a manga adaptation with the same Latin-script title, creator metadata 桜坂洋, 竹内良輔, 安倍吉俊 and 小畑健 (roles not stated), publisher metadata 集英社. [The source inventory](AYNIK_SOURCE_INVENTORY.md) separates what is listed from what has been inspected.
 
 This method analyzes the supplied volumes. It does not import the 2014 live-action film, any other adaptation that may exist, translations, other editions, or fan reference sites and their premise summaries, character lists, loop counts, timelines and terminology. The film is widely known and has its own names, setting, characters and resolution, so it is the main contamination risk. An analyst who has seen the film, another adaptation or fan material, or has read about the work, discloses that exposure before each unit and tests the reading against it as a contamination risk, not as evidence. English wording, names or terms remembered from an adaptation or translation cannot establish Japanese wording, names, genders, ranks, terms or story facts.
 
-The [architecture](AYNIK_SYNTHESIS_ARCHITECTURE.md) defines where findings accumulate. This method adapts the [generic novel method](../../governance/analytical-methods/GENERIC_NOVEL_ANALYTICAL_METHOD.md) for the novel lane and the [generic manga method](../../governance/analytical-methods/GENERIC_MANGA_ANALYTICAL_METHOD.md) for the manga lane. All narrative sources are unadmitted and the lock is CLOSED. A future reading needs owner-defined units, bound witnesses, verified inspection access and consistent OPEN state.
+The [architecture](AYNIK_SYNTHESIS_ARCHITECTURE.md) defines where findings accumulate. This method adapts the [generic novel method](../../governance/analytical-methods/GENERIC_NOVEL_ANALYTICAL_METHOD.md) for the novel lane and the [generic manga method](../../governance/analytical-methods/GENERIC_MANGA_ANALYTICAL_METHOD.md) for the manga lane. Check the [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) for the lock and authorized scope. Each reading needs owner-defined units, bound witnesses, verified inspection access and consistent OPEN state.
 
 ## Prospective units, lanes and orders
 

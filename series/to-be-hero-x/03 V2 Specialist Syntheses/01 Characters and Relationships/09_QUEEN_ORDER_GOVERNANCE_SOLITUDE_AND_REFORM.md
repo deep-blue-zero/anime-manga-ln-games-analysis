@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 9
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; E20 motion audit; targeted AV evidence through TBHX-AV-E11-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; E20 motion audit; targeted AV evidence through the QR review of TBHX-AV-E11-001 and TBHX-AV-E11-002, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH05
@@ -66,6 +66,8 @@ governing_artifacts:
 - CHINESE_LANGUAGE_VOICE_AND_NAMING_LEDGER.md
 - VISUAL_AUDIO_MOTIF_AND_FORM_LEDGER.md
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
+- TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_NAME_LOCALIZATION_CROSSWALK.md
 - V1_TO_V2_REVISION_LEDGER.md
 primary_episode_artifacts:
@@ -82,7 +84,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-08-17
+last_updated: 2026-12-21
+revision: AV-2026-12-21E
 ---
 
 # Queen: Order, Governance, Solitude, and Reform
@@ -98,14 +101,16 @@ Queen is unusually easy to misread because the series gives her both a coherent 
 The source spine is deliberately broad but controlled:
 
 - **E11** governs Liu Yuwei’s intellectual formation, political manifesto, DOS recruitment, Queen/Bowa rivalry, bounded rule mechanics, the Johnnies, Qīng, and the first defeat by X.
-- **`TBHX-AV-E11-001`** governs the magnitude and bodily form of the post-X collapse.
-- **E12** governs Queen’s isolation, Qīng’s non-instrumental intervention, Bowa’s assault, `不破不立`, self-directed rule use, the loss of the summit, hospital support, and Queen’s explicit account of childhood self-reliance.
+- **[The E11–12 return (QR1–13)](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md)** in `TBHX-AV-E11-002` corrects the earlier scope of `TBHX-AV-E11-001`. Use it for the rooms, turns of speech, public timing and sequence tests below. W counts seconds on each Mandarin WEB file.
+- **E12** governs Queen’s isolation, Qīng’s non-instrumental intervention, Bowa’s assault, `不破不立`, self-directed rule use, the missed tournament, hospital support, and Queen’s explicit account of childhood self-reliance.
 - **E13** governs Queen’s later role as symbolic precedent for Luo Li while preserving the distinction between influence and ownership of another person’s achievement.
 - **E19** governs Queen’s continued vulnerability, active choice to seek companionship, and the distinction between strategic placement and personal agency.
 - **E20 plus its motion audit** governs the mature emergency form of her rule-authority: bounded containment preceding Lucky Cyan’s restorative intervention.
 - **E24** governs the current Season-1 endpoint, where Queen remains part of the common tournament field rather than standing above it.
 
 This document does not replace the source, frozen episode readings, motion audits, topical ledgers, or claim register. It organizes their current conclusions into a continuous argument. Where the evidence distinguishes fact, inference, and interpretation, this synthesis preserves those boundaries.
+
+**AV-2026-12-21D.** The hand with the remote matters twice. Queen can end a comic’s version of her defeat. She cannot stop the same act reaching Bowa. What happens when a voice reaches Queen without her permission, or when she decides to go on listening, gives a different measure of her power. See §§12–25, SP09-06–10 and [the revision record](../../99%20V2%20Archive%20and%20Delivery/TBHX_V2_E11-E12_DIRECT_AV_CHECKPOINT.md).
 
 The central terms are:
 
@@ -151,7 +156,7 @@ The recovery does not give her a finished constitution. It gives her new capacit
 
 - to receive ordinary care without treating it as theft of merit;
 - to distinguish Qīng’s expression from Qīng’s utility;
-- to pass evidence to another person without taking over that person’s truth;
+- to tell another person where to look for evidence without taking over that person’s truth;
 - to act horizontally even when doing so costs vertical advancement;
 - to accept that bounded rules have loopholes;
 - to break and rebuild rules;
@@ -167,6 +172,8 @@ The mature Queen is therefore not “cured” of politics. She is politically un
 ## 2. Liu Yuwei before Queen: urgency, purpose, and the refusal of passive status
 
 E11 introduces Liu Yuwei before the public hero identity exists. Other examinees see a child taking a university entrance examination and classify her as anomalous. She finishes about thirty minutes after the test begins and explains that she must complete university in two years.
+
+It is the proctor who gives us the half hour. Only after Liu Yuwei leaves does the tablet give us her score of 120/120 (Year 26, W113.083–141.750, QR1). The score gets the last word in this room. Two years later she takes it back.
 
 The scene does not primarily establish intelligence. It establishes **time-directed purpose**.
 
@@ -208,9 +215,11 @@ Her broader claim is:
 
 Then:
 
-> `信赖来自于他人但更来源於自己`
+> `信赖来自于他人 但更来源于自己`
 >
 > **Trust comes from others, but even more from oneself.**
+
+The hand comes to her chest on the second clause. Two raised fingers go with her timetable. Restore `能够成为英雄` between belief and changing the world (W270.750–281.792, QR1). Heroism is a means she chose.
 
 The line should not be converted into an unsupported numeric mechanics formula. It is a normative theory of personhood and legitimacy. Social recognition matters, but external recognition should not possess final jurisdiction over the meaning of the life recognized.
 
@@ -241,6 +250,8 @@ and:
 > **people’s will cannot, by its nature, be fixed or finally defined.**
 
 `S01E11 | source approximately 00:05:15.000 onward | program +00:04:28.000 | CN 36+ | sheets 013–014 | F-DLG/F-INST`
+
+Two of the speech’s sharpest accusations are easy to lose in the compressed text. The disputes bring disaster upon people under heroic protection. Even the Commission’s remedies amount to drinking poison to slake thirst (W325.958–332.417). Then the telling qualification. What cannot be defined can, she believes, still receive `正确的引导`, correct guidance (W338.875–345.708, QR1). She has left room for interpretation. She has already decided who is fit to interpret.
 
 The first ten episodes have already supplied empirical support:
 
@@ -304,7 +315,7 @@ She has not yet established:
 - correction mechanisms outside her own judgment;
 - peaceful transfer or removal;
 - protection against the ruler’s own misclassification;
-- an institutional answer to the fact that every bounded rule produces edge cases and loopholes.
+- an institutional answer to challenges at the limits of a rule, including Bowa’s objection below.
 
 Her proposed revolution therefore contains a constitutional absence: Queen knows what she would replace, but not yet what would constrain the replacer.
 
@@ -326,13 +337,15 @@ Queen’s power reveals both the appeal and the limit of juridical imagination.
 
 A good rule can stop immediate violence. A rule cannot by itself decide whether the authority issuing it has standing, whether the boundary is fair, whether the excluded case deserves accommodation, or whether the rule’s benefits are distributed justly.
 
-Bowa nearly breaks Queen’s E11 rule. E12 later identifies `漏洞`—loopholes—as a structural feature of bounded rule. The series does not reject law. It rejects the fantasy that law can eliminate the need for interpretation, contest, and revision.
+Bowa's fist advances in the light. Queen herself thinks Bowa came close to breaking the rule (E11 W851–886, QR3). In E12 Bowa claims that every rule has a `漏洞`, a loophole. History and interpretation are already at work in the apparently simplest case of her power. Did Queen stop a blow? Did Bowa get free? The interruption leaves room for both readings.
 
 ---
 
 ## 7. DOS: sincere politics becomes institutional capital
 
 Micky hears Queen’s manifesto and immediately understands its market and movement value. He sees that bold speech can generate recognition and waves. He sees a female hero field ready for change. DOS signs Queen and supports her ascent.
+
+Ken, the assistant, is already thinking about how a scandal might change the cost of promoting a woman. Micky’s answer changes the number of women in the proposition (E11 W386–410, QR1). He can treat the risk to one person as a reason to invest in several. That answer tells us something quite different from a secret instruction about Liu Zhen.
 
 The correct interpretation is not that DOS fabricated Queen’s beliefs.
 
@@ -369,11 +382,13 @@ The later vacation order keeps this ambiguity alive. Rest after injury can be ge
 
 ## 8. Gender, precedent, and the problem of causal ownership
 
-Queen changes the social field for women heroes. The series treats that effect as real. Female hero visibility increases; advertisements change; girls begin imagining herohood differently; Luo Li later remembers Queen’s speech as part of the origin of her own aspiration.
+Queen changes the social field for women heroes. The series treats that effect as real. Female hero visibility increases; advertisements change; girls begin imagining herohood differently; E13 lets us hear the young Luo Li declare her ambition with Queen on television.
 
 But Queen’s movement effect creates a problem of historical explanation.
 
 Micky tells Bowa to thank Queen for the wave that helped make her X. Bowa concedes that Queen’s rise affected her Trust but insists that she also made enormous efforts herself.
+
+The viewer has seen Bowa win. The announcement of victory over Smile in the sixteenth final crosses a roof where Queen is saving a girl. Micky gets his hole in one (W544–713, QR2). The montage gives him the satisfaction of bringing three enterprises to a successful end, although only one of the three actions is his. In the office the problem becomes tactile. Bowa's question about handing over X is a refusal. Micky's hand on her shoulder comes afterwards. He reminds her who picked her (W762–802). No verified forfeit.
 
 The dispute is not whether social influence exists. It is whether influence becomes an explanation so total that the influenced person’s labor disappears.
 
@@ -384,7 +399,7 @@ Queen and Bowa are mirror figures because both resist **causal dispossession**:
 
 This symmetry is essential. Queen’s dignity claim cannot be defended while dismissing Bowa’s structurally similar grievance.
 
-E13 later supplies the most constructive answer. Young Luo Li sees Queen and decides she wants to become a hero. Queen genuinely enlarges the field of imaginable action. Yet Luo Li’s training, design, study, courage, and self-authored suit remain Luo Li’s work.
+E13 later supplies the most constructive answer. Young Luo Li watches Queen and says she wants to become a hero. Queen genuinely enlarges the field of imaginable action. Queen cannot take credit for Luo Li’s training or for the design Luo Li will credit to Nuonuo.
 
 The mature principle is:
 
@@ -400,6 +415,8 @@ Bowa’s grievance is not merely jealousy. E12 gives it a bodily history: fighti
 
 Her language is ethically harsher than a simple work ethic. She describes advancement through `无所不用其极`—resorting to every possible means—and `掠夺`—seizing or plundering. Yet she condemns Queen’s advancement through `巧取豪夺`, treating Queen’s networks and support as illegitimate acquisition.
 
+By Bowa's account the shot nearly killed her. She also calls it premeditated. The small repeated movement of her fingers above the phone can make a signal seem quite possible, yet the word for premeditation names no planner (W278–298, QR6). She can insist on the reality of a cost without telling us who set the price.
+
 The asymmetry is revealing:
 
 - Bowa’s suffering converts seizure into earned victory.
@@ -413,7 +430,7 @@ Bowa therefore turns an important demand for recognition into a proprietary theo
 
 This cannot ground a public office. Suffering deserves recognition, but it does not grant permanent ownership of X or license violence against rivals.
 
-Bowa is also correct that Queen’s path includes advantages Bowa did not possess in the same form: family relations, DOS sponsorship, symbolic capital, and movement leadership. Queen’s theory can underweight unequal starting conditions and embodied labor.
+Bowa identifies a real asymmetry of access. Queen's father was a reporter with connections. Queen has DOS sponsorship and the public authority of a movement. But Micky has chosen Bowa too. At the end of E11 it is Bowa who recognizes whose daughter Queen is. The documents in E12 give her a father’s name and the satisfaction of seeing her suspicion confirmed (QR6). That is a long way from catching the two men in a plot. Her grievance deserves more credit than her explanation.
 
 The conflict does not yield a simple winner in political philosophy. It gives Queen the capacity for revision that Bowa presently lacks.
 
@@ -453,6 +470,8 @@ Her answer is simple:
 >
 > **Too cute.**
 
+Little Johnny is still telling Queen how much he admires her speech when her own voice breaks into fragments. What she can barely bring herself to say concerns his son. The question about control comes in short bursts. A star appears in her eye as she finds her answer, `太可爱了` (W906–926, QR3). Her hand recoils from a quick pink tongue. Seconds later she has Big Johnny against her cheek.
+
 The moment should not be promoted into a mechanic by which cuteness nullifies her rule power. Its significance is psychological and philosophical.
 
 Queen’s project assumes that sufficiently disciplined authorship can organize the self and then the world. Big Johnny reveals that the self is not fully transparent to the consciousness claiming to govern it.
@@ -469,11 +488,11 @@ The later phrase `内心中的另一个声音` deepens the same insight. Queen�
 
 ## 12. Queen and Qīng before the crisis: causal humility
 
-Qīng introduces herself through the public hero identity Lucky Cyan and then offers the familiar personal form `小青`. She explains that she does not always know whether her luck works and that luck is `辩证的`—relational or dialectical—without one standard of measurement.
+Qīng introduces herself through the public hero identity Lucky Cyan and offers the familiar `小青`. She admits that most of the time she cannot even tell if her luck works.
 
-Queen agrees.
+It is **Queen** who calls luck `辩证的` and denies that it has any single standard of measurement. Qīng looks up and agrees (W1128.750–1137.333, QR4).
 
-This is a quietly important exchange because Queen recognizes Qīng as a thinker rather than a metaphysical service.
+That order makes Queen’s next turn a surprise. A woman who has just denied that luck has a single measure wants to control exactly how the credit for a future win will be assigned.
 
 Little Johnny suggests that Qīng bless Queen before the tournament. Queen refuses because she does not want her future achievement of X explained as good luck.
 
@@ -482,7 +501,7 @@ The refusal contains both strength and weakness.
 Strength:
 
 - Queen recognizes the danger of causal stories that erase work and purpose;
-- she refuses to instrumentalize Qīng;
+- she declines to use Qīng’s offer for a victory;
 - she wants responsibility for the outcome.
 
 Weakness:
@@ -497,16 +516,16 @@ Qīng’s later intervention does not defeat Queen by proving that luck caused h
 
 ## 13. X is not merely stronger than Queen; he is illegible to her model
 
-The eighteenth tournament is supposed to be the culmination of Queen’s political path. She expects a known rivalry and instead meets an unknown man whose name is not yet entered in the Commission’s hero roster.
+In the eighteenth final Queen expects a known rival. She gets an unknown man. The announcer says he barely made the top ten and gives the missing name as the state of the register on entry (E11 W1176–1214, QR5).
 
-He defeats opponents almost instantaneously. He defeats Queen before she can understand what has happened. Public recognition names him X even while administrative systems cannot identify the person.
+Television describes almost instantaneous victories and has no trouble giving the stranger a name, X. It is Micky who reports the failure to find him in city records, Liu Zhen who takes this to mean he does not exist, Micky again who objects to the inference and steps out at the top of the tower (W1255–1347). The tournament register never comes back into view.
 
 This creates a constitutional contradiction:
 
 - the tournament can recognize an office-holder;
 - the public can invest him with the apex title;
-- the bureaucracy cannot establish ordinary identity provenance;
-- Queen’s own rule-authority cannot create a meaningful contest.
+- an agency head can still report failure to identify him in ordinary records,
+- Queen cannot even give a coherent account of her own defeat.
 
 X therefore attacks more than her rank.
 
@@ -528,27 +547,13 @@ The mature claim is not that X disproves reform. Hero society remains unstable. 
 
 ## 14. The targeted AV evidence: defeat becomes an embodied crisis of control
 
-The frozen E11 reading established Queen’s incomprehension and the institutional-legibility problem. The later targeted clip `TBHX-AV-E11-001` strengthens the magnitude.
+Look for three things that ought to touch (QR5–7). The end of a weapon and the ground. A finger and the button on a remote. A mouth and a bottle. Each would tell us something about control. None supplies the proof once asked of it.
 
-The supplied sequence covers the tournament final, media conversion of the unknown entrant into X, and Queen’s private aftermath. It shows:
+In E11 Queen brings the shaft down. The meeting of tip and ground is lost in the light. A crack, closed eyes, the sky. Now there is space between her and the crown, between her and the weapon. The crack has a remarkably close counterpart in later scenes of X at work (QR5). An acoustic association does not give Queen, or us, the missing exchange.
 
-- Queen entering in full authored public regalia;
-- almost no usable competitive exchange through which she can interpret the opponent;
-- Queen left supine and visibly unable to understand what happened;
-- public media naming the result before cause is available;
-- the removal of crown, weapon, ceremonial silhouette, and elevated posture in private;
-- Queen sitting low on the floor in a large status-coded room;
-- knees drawn inward, arms closed around the body, face eventually buried;
-- multiple bottle-like containers in the room;
-- Queen drinking from a bottle-shaped container.
+She can do something about his image. On the sofa she raises a remote. Television supplies a comic who makes her humiliation into a threat to **his** livelihood. He even mentions the refreshments. Another click. A strip of light across the face, the hand down, a breath. She finds the words for failure (W1268–1303). The comic can still reach Bowa.
 
-The evidence supports a **STRENGTHEN** transition:
-
-> **X’s victory produces a sustained private crisis of control, not momentary competitive disappointment.**
-
-The bottles and drinking behavior strongly code the scene as solitary drinking. Exact beverage contents are not lexically confirmed. The source does not establish intoxication, dependence, or a clinical diagnosis.
-
-That evidentiary restraint matters. The sequence’s force does not depend on labeling Queen with a disorder. Its force lies in the reversal of her public spatial grammar.
+It takes E12 to put us on the floor beside the sofa. Bottles in the blue light, fingers working a phone. In daylight an overhead view, tea things and long-necked bottles, a body almost closed upon itself. A voice outside says she has been in there for days. These are the grounds for judging the crisis sustained. The earlier inference of solitary drinking depended on misplacing two views and misreading the object in her hand. Withdraw it. What she saw and heard, and how long she can bear to go on looking, matter far more to this history of control.
 
 ---
 
@@ -560,14 +565,14 @@ Her politics address the world. Her hero presentation uses crown, gold-and-white
 
 After X, she contracts.
 
-The room is large; she occupies the floor. Furniture remains available; she closes around her own body. Public signs of control disappear. The sovereign image gives way to a private person attempting to reduce exposure.
+On the sofa a lap, a hand and a cushion can fill the screen. In the overhead view the large room leaves her very little space in our field of vision. The furniture is still available. She folds around her knees beside it (E12 W358–384).
 
 The form can be summarized:
 
 `public expansion / rule / legibility`
-→ `instantaneous unexplained defeat`
+→ `unexplained gap in the contest`
 → `media names outcome without cause`
-→ `private contraction / withdrawal / alcohol-coded coping`.
+→ `screen cut short / exposure renewed / withdrawal`.
 
 This is not a symbolic punishment for ambition. It is a psychologically coherent wound for someone whose identity rests on competence, explanation, and deliberate control.
 
@@ -583,7 +588,7 @@ Her crisis is therefore simultaneously:
 - bodily;
 - relational.
 
-The targeted AV evidence makes that intersection source-secure.
+There is an important exception to this pattern. Even here Queen keeps looking. A phone can carry an accusation about her preparation. It can also carry a song.
 
 ---
 
@@ -621,6 +626,8 @@ Queen’s development therefore cannot be reduced to “learning to have friends
 
 E12 begins Queen’s recovery with Little Johnny outside her closed door. He leaves food, says that he and Big Johnny miss her, warns her not to believe the rumors, and directs attention toward Qīng’s need for the trust of those around her.
 
+Little Johnny’s clear voice at the door sounds duller inside. Queen’s eye comes into view when he talks about Qīng. Then the face disappears again. It rises farther when her father calls. She lifts it again at his proposal to go to DOS (W358–419, QR7). Only now the latch and `等等`. The long route to that first audible answer makes it very hard to award the work of bringing her out of isolation to one visitor.
+
 This is a formal counter-image to sovereignty.
 
 Little Johnny does not force entry. He does not solve Queen’s theory. He does not demand gratitude. He preserves the boundary while remaining present.
@@ -639,7 +646,7 @@ This does not replace institutions. It reveals a relational good institutions an
 
 ---
 
-## 18. Qīng recognizes expression rather than utility
+## 18. What Queen can give back to Qīng
 
 When Queen visits Qīng, Qīng apologizes for failing to give her good luck. Queen rejects the premise:
 
@@ -647,11 +654,11 @@ When Queen visits Qīng, Qīng apologizes for failing to give her good luck. Que
 >
 > `是你的歌声给了我力量`
 >
-> `帶我走出了阴霾`
+> `带我走出了阴霾`
 >
 > **Quite the opposite. Your singing gave me strength and brought me out of the gloom.**
 
-`S01E12 | source 00:07:47.500–00:07:50.880 | program +00:06:58.250–00:07:01.630 | CN 78–80 | sheet 014 | F-DLG`
+`E12 W464–473, especially W471.417 | Chinese 78–80 with the native ending | QR7`
 
 The scene is important for both women.
 
@@ -667,32 +674,36 @@ The scene therefore provides an alternative to both Bowa’s zero-sum merit theo
 
 ## 19. `内心中的另一个声音`: relation reveals interior plurality
 
-Queen says that through Qīng’s song she heard a voice within herself she had never heard before:
+Queen describes what she heard in Qīng’s singing.
 
 > `因为我从她的歌声里`
 >
 > `第一次听到了自己内心从未有过的声音`
+>
+> **Through her singing, for the first time I heard a voice I’d never had within me.**
 
-Later:
+On the road Queen changes the verb.
 
 > `让我感受到了`
 >
 > `内心中的另一个声音`
 >
-> **You let me feel/hear another voice inside my heart.**
+> **You let me feel another voice inside me.**
 
-`S01E12 | source 00:09:11.380–00:09:13.750 and 00:22:25.250–00:22:33.120 | program +00:08:22.130–00:08:24.500 and +00:21:36.000–00:21:43.870 | CN 89–90, 181–184 | sheets 016, 062 | F-DLG`
+`E12 W551.750–555.167 and W1350.875–1352.583 | Chinese 89–90 and 181–184 with native timing | QR7, QR11`
 
 The line is not an abdication of autonomy.
 
-Qīng does not give Queen an external command. She makes a previously inaccessible internal possibility audible.
+Qīng gives no command. The words leave room for a discovery, but also for the making of something new. The novelty in `从未有过` concerns what Queen has had within her as well as what she has heard.
 
-This produces a richer model of selfhood:
+Notice the pronouns. In front of Qīng, Queen says *your* singing. Over the performance she speaks of *her* singing. In the blue room she is alone with the song. Against white she can face its singer. Only after this detour do we see the hand come off Qīng’s head. Three settings and two ways of talking about one person fit into the interval between touch and release. The song is very likely *My Color* (QR12). Its history in the relationship with Luo exceeds anything Queen claims to know.
 
-- the self is relationally formed;
-- the self contains more than its reigning self-description;
-- another person can reveal an internal possibility without owning it;
-- reflective endorsement remains Queen’s task.
+The scene leaves room for a more complicated picture of selfhood.
+
+- a self takes shape in company,
+- a person may discover more than fits a prevailing account of who she is,
+- another person can help awaken a possibility without owning it,
+- Queen will still have to decide what claim this voice has on her.
 
 The discovery is politically consequential. A ruler who believes the self is singular and transparent is more likely to treat dissent as error. A person who accepts internal plurality can begin to understand that political plurality is not necessarily disorder.
 
@@ -700,15 +711,15 @@ E12 does not prove that Queen reaches democratic pluralism. It gives her the psy
 
 ---
 
-## 20. Passing evidence without taking over another person’s truth
+## 20. Where to look for a recording
 
-Liu Zhen reveals that he found Qīng after the crash and that the Commission buried the event’s information. He tells Queen that a surviving cabin recording remains with the orphanage director. Queen passes that route to Qīng. Qīng still chooses to retrieve the evidence herself.
+Liu Zhen says he found Qīng after the crash, that the Commission buried the information and that he got a copy of cabin audio through connections. His daughter asks where it is. Cut to Micky. Only after her thanks to Qīng do we hear **Queen** identify the orphanage director as custodian (W425–434, W558–568, QR7). Her father is a likely source. The cut denies us his answer. Neither the kind of recorder nor the identity of the copies is clear.
 
 The sequence models a comparatively legitimate transfer of capacity:
 
 `Liu Zhen possesses concealed knowledge`
-→ `he gives Queen a route`
-→ `Queen gives Qīng the route`
+→ `he reveals the existence of a copy`
+→ `Queen names a custodian in Qīng’s presence`
 → `Qīng decides and acts`
 → `Qīng recovers her own provenance`.
 
@@ -726,16 +737,18 @@ That distinction will matter in assessing Queen’s later governance. The strong
 
 After the relational opening, E12 shows Queen re-entering hero work through direct rescue. Civilians recognize her and say they are saved. The sequence occurs before she regains a path to X.
 
+The car comes down wheels first. Just as the immediate emergency seems over, the road erupts. A caption links a researcher's error, condemnation and Fear. Queen has to face a danger that public judgment itself helped produce (W582–670, QR8). The end of the spectacle gives us cheers. What became of the researcher is harder to say.
+
 The narrative order is:
 
 `defeat`
 → `isolation`
 → `care and testimony`
 → `recognition of Qīng`
-→ `evidence-sharing`
+→ `a lead on the surviving cabin audio`
 → `public rescue`
 → `Bowa confrontation`
-→ `loss of tournament opportunity`.
+→ `injuries that rule out competing for X this time`.
 
 Heroism becomes horizontal before it can become vertical again.
 
@@ -743,29 +756,31 @@ This does not prove that systemic ambition is morally inferior to local rescue. 
 
 > **A political project loses moral content if the climb toward future authority requires ignoring the person endangered now.**
 
-Queen’s intervention against Bowa costs her the summit. That cost is evidence of maturation because she chooses the immediate obligation without assurance that it advances her long-term project.
+When Qīng insists on giving luck this time, Queen thanks her and says she is coming back (W719–721). The words make the coming cost specific. Queen has a place to go tonight as well as an office to contest. The attack interrupts both prospects. Bowa imposes the fight. The moral interest lies in how Queen responds under that constraint. There is no clean choice offered between a safe departure and a heroic sacrifice.
 
 ---
 
 ## 22. Bounded rules, loopholes, and the end of perfect order
 
-Bowa identifies Queen’s ability precisely:
+Bowa offers her own account of the limit.
 
 > `你的能力是在一定范围内制定规则`
 >
 > **Your ability is to establish rules within a certain range.**
 
-Then:
+She tells Queen to remember the wider principle (`但你别忘了` / `只要是规则`).
 
 > `就必然会有漏洞`
 >
 > **Then there will necessarily be loopholes.**
 
-`S01E12 | source 00:13:59.500–00:14:07.250 | program +00:13:10.250–00:13:18.000 | CN 111–113 | sheet 034 | F-DLG/F-MECH`
+`E12 W840.042, 843.625, 844.875, 846.208 | extend Chinese 111–113 | QR9`
 
 The critique is tactical and constitutional.
 
-A bounded rule produces:
+Bowa can laugh, turn and speak inside the gold. An edge moves through metal and comes back to hurt Queen. What has got through? The weapon, a moving object, something beyond the boundary, or an adversary who was never altogether immobilized? Even the imperative `停下` leaves the object to be understood. The scene proves the danger of assuming total control long before it explains the opening.
+
+Politically, take Bowa’s maxim as a challenge. A jurisdiction requires someone to answer for each of the following.
 
 - an inside and outside;
 - edge conditions;
@@ -775,11 +790,11 @@ A bounded rule produces:
 - opportunities for evasion;
 - questions about who bears the cost.
 
-Bowa uses the insight destructively, but the insight remains valid.
+Bowa is a dangerous person to take advice from. Her attack shows why the question still deserves an answer.
 
-There is no perfect rule because no rule can eliminate the changing field to which it applies.
+A ruler confident that every foreseeable case has been covered must still decide what to do when the field changes. In the fight, exactly how Bowa finds an opening remains unclear.
 
-Queen’s mature response is not to deny imperfection. She accepts it.
+The argument also turns on who can speak. After Queen invokes a Commission penalty, Bowa disputes her standing (`资格`). Bowa says she won’t just hand X over. Queen throws the objection back. Then Bowa threatens to kill her. Only later does Queen invoke the narrower question of eligibility (W877, 1006.708–1015.125, 1182.708–1184.125). It is possible to be wrong about one’s rights and right about an opponent’s weakness.
 
 ---
 
@@ -799,17 +814,17 @@ She continues:
 
 > `规则既能约束他人`
 >
-> `强化自己`
+> `当然也能强化自己`
 >
-> **Rules can constrain others and strengthen oneself.**
+> **You can use rules to restrain others. Of course you can also use them to strengthen yourself.**
 
-`S01E12 | source 00:18:52.620–00:19:01.750 | program +00:18:03.370–00:18:12.500 | CN 132–136 | sheets 055–056 | F-DLG/F-MECH`
+`E12 W1131.375–1142 | Chinese 131–136 with the native connective | QR10`
 
 This produces two genuine developments.
 
 First, **revisability** enters her theory of order. A rule is no longer a final solution but an object that may need to be broken and rebuilt.
 
-Second, **self-application** enters her power. Rule-authority can be directed inward as discipline or strengthening rather than only outward as control.
+Second, she names **self-application**. The `当然`, “of course”, makes the extension sound obvious just when she needs to prove it. `流星` left Bowa able to catch both wrists. Now a shaft, already advancing as `速攻` appears, pierces her. Self-strengthening is the strong reading of that conjunction of speech and action. How it works remains open.
 
 Neither development is sufficient for legitimate government.
 
@@ -827,19 +842,19 @@ The Phase-2 identity category therefore rightly shifts from **sovereign authorsh
 
 ---
 
-## 24. Winning the ethical encounter and losing X
+## 24. Missing the chance to compete for X
 
-Queen stops Bowa but is seriously injured and unconscious for days. She wakes as the tournament begins and tries to leave the hospital. The mysterious X has already retained the crown.
+Queen stops Bowa but is seriously hurt. When she wakes she thinks she can still go. The nurse cannot finish telling her what has happened in the days she was unconscious. Already out of bed, Queen twice insists she must go. Her breath catches under a man's voice. The newsreader is reporting **last week’s** tournament. The mysterious X has retained the crown in her absence (W1193–1240, QR11).
 
 The structure refuses compensatory triumph.
 
-Queen does not receive X as a reward for making the right local choice. She pays for the choice with the loss of the path she organized her life around.
+The public explanation is injury. It gives no account of the work of stopping Bowa, or of what it meant to Queen to try to go anyway.
 
 This creates a demanding test of political vocation:
 
-> **Can Queen continue to care about reform after heroism has cost her the office through which she planned to enact it?**
+> **Can Queen sustain a politics of reform when the injuries she takes in a fight keep her from competing for the office on which she has pinned it?**
 
-A purely instrumental politics would treat the Bowa intervention as a mistake because it prevented the greater project. A purely anti-political reading would say the local rescue proves the project should be abandoned.
+To call it a mistake to stop Bowa assumes Queen could have walked away. To count the title as her sacrifice assumes she would have won it. Neither follows. At W835.792 the fight has already left a mark on her. No single blow can be made to account for her absence (QR9–11).
 
 The episode endorses neither simplification.
 
@@ -849,19 +864,21 @@ It shows that legitimate politics must remain answerable to immediate persons ev
 
 ## 25. Hospital support: authorship without solitary burden
 
-After the tournament opportunity is lost, Queen is told:
+Qīng speaks close to Queen’s ear.
 
-> `別再給自己那么大压力`
+> `别再给自己那么大压力`
 >
 > `独自一人承担一切了`
 >
+> `好好休息`
+>
 > `我们会一直在你身边陪着你的`
 >
-> **Stop putting so much pressure on yourself and carrying everything alone. We will remain beside you.**
+> **Stop putting so much pressure on yourself and carrying everything alone. Rest. We will remain beside you.**
 
-`S01E12 | source 00:20:48.880–00:20:59.620 | program +00:19:59.630–00:20:10.370 | CN 158–161 | sheet 060 | F-DLG/F-VIS`
+E12 WEB W1248–1260, including W1252.583, W1256.417 and W1258.833 (QR11).
 
-Qīng embraces Queen.
+Qīng already has both arms around her when Queen’s hands are still down. Close views of eyes, wet cheek, breath. At `好好休息` we still cannot see how she answers. By W1262.292 she is holding Qīng too (QR11). The edit gives Queen time to receive something before we see her give it back.
 
 The scene’s moral claim is not that Queen should become dependent in a totalizing way. It is that solitary burden is not identical with autonomy.
 
@@ -878,13 +895,13 @@ and still remain the person who decides what those forms of support mean.
 
 This is **answerable interdependence**.
 
-The long-term durability of the recovery circle remains open. The full audiovisual mechanics of Qīng’s initial intervention were not separately motion-audited in the current targeted packet. The dialogue and still evidence nevertheless establish the relation’s direction securely.
+In Year 39 it is Qīng’s turn to have to wait. She wants to know what that other voice said. Queen begins `原来`. The impact interrupts the answer (W1352–1359). A woman determined to finish university in two years has run out of time to finish one sentence. The friendship has made it possible to ask. The result is still open.
 
 ---
 
 ## 26. Care and management remain entangled inside DOS
 
-Queen wants to return to assignments and public visibility. DOS orders a vacation.
+Queen wants to return to assignments and public visibility. Ken relays a summons. We hear about an arranged vacation from Qīng in the car (W1278–1313, QR11).
 
 The arrangement can be read as:
 
@@ -911,11 +928,11 @@ But agency inside a designed field is not the same as full control over the fiel
 
 ## 27. E13: symbolic precedent without possession
 
-E13 shows young Luo Li watching Queen’s Union Year 28 speech and declaring that she will become a hero too.
+A child watches. E13 W170–194 cuts Queen’s account of how to give people direction down to a problem and the promise of better order. Compare E11 W315–350. The breathless leap from spectator to future hero happens **twice**. Her mother wants a second take (W194.500 and W214.542). There is good reason to think that second declaration is what we hear again at W239 as the sixteen-year-old is trying to get away ([RL2](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)).
 
-`S01E13 | source 00:02:50.750–00:03:08.120 | program +00:02:18.500–00:02:35.870 | CN 12–17 | contact sheet 009 | F-DLG/F-VIS/F-CHRON`
+`S01E13 | WEB 00:02:50.750–00:04:07 | programme +00:02:18.500–00:03:34.750 | P2-CR-CH07 | Mandarin sound at 1× and sampled pictures`
 
-This scene provides a concrete answer to the Queen/Bowa dispute.
+The girl will take up the invitation without winning the right to decide what even her first fan remembers about it. That makes a particularly good test of Queen's claim to know what an example can do.
 
 Queen’s public image can:
 
@@ -933,7 +950,7 @@ Luo Li’s path depends on:
 - engineering;
 - family conflict;
 - friendship with Nuonuo;
-- self-authored image design;
+- an idea of her own and a design she thanks her friend for (RL3, RL7),
 - courage in danger;
 - grief and later institutional struggle.
 
@@ -1252,11 +1269,11 @@ The unknown X’s comparatively plain presentation destabilizes Queen’s carefu
 
 ### 37.5 Supine defeat and floor-level contraction
 
-The targeted clip converts epistemic failure into bodily form. Queen’s public verticality collapses into a closed private posture.
+The change runs across episodes. From the scattered regalia to the sofa in E11, then to the body drawn in on itself beside the sofa in E12 (QR5–7).
 
-### 37.6 Bottles as bounded coping evidence
+### 37.6 A change of channel
 
-Multiple bottles and direct drinking strongly support alcohol coding. Exact contents and diagnosis remain open.
+Follow the objects in Queen's hands. The remote puts a brief end to a joke. The phone can carry both ridicule and the means to come back. The nearby bottles in E12 supply no parallel act of drinking.
 
 ### 37.7 Closed room to open road
 
@@ -1367,7 +1384,7 @@ Too strong. It proves a comparatively legitimate emergency practice: local, resp
 
 ### ALT-09-10 — “The bottles prove alcoholism or clinical depression”
 
-Rejected. The scene strongly codes solitary drinking and severe withdrawal; exact substance, dependence, intoxication, and diagnosis remain unsupported.
+Reject the premise of a witnessed drink. The E12 bottles, Queen's withdrawal and the report of days indoors do not establish use, contents or diagnosis (QR5–7).
 
 ### ALT-09-11 — “Queen and Qīng are canonically romantic”
 
@@ -1389,10 +1406,10 @@ Rejected. She continues seeking frontline work, remains in the tournament field,
 | `SP09-04` | Bowa and Queen share a causal-credit grievance but diverge through revisability versus proprietary violence. | `F-DLG/INT` | High | relationships/personhood |
 | `SP09-05` | X destabilizes Queen’s assumption of complete legibility rather than refuting reform itself. | `F-DLG/F-VIS/INT` | High | `P2-CR-CH05` |
 | `SP09-06` | The post-X sequence is a sustained embodied crisis of control. | `F-MOTION/F-VIS/INT` | High | `P2-CR-CH06`, `F17` |
-| `SP09-07` | The aftermath is strongly alcohol-coded without supporting diagnosis or exact substance claims. | `F-MOTION/F-VIS/INF` | High visual / Medium-High inference | `P2-CR-F18` |
+| `SP09-07` | The E11 remote and E12 phone support different responses to the media. The bottles establish neither use nor contents. | `F-VIS/INT/REV` | High on objects, moderate on interpretation | `P2-CR-F18`, QR5–7 |
 | `SP09-08` | Qīng changes Queen through expression and interior disclosure, not magical utility or identity replacement. | `F-DLG/INT` | High | `P2-CR-R16`, `R15` |
 | `SP09-09` | `不破不立` and self-directed rules revise Queen toward self-binding, corrigible authority. | `F-DLG/F-MECH/INT` | High | `P2-CR-P12` |
-| `SP09-10` | Stopping Bowa at the cost of X makes local responsibility a constraint on vertical political ambition. | `F-DLG/F-INST/INT` | High | character/institutions |
+| `SP09-10` | Injuries in the fight cost Queen her chance to compete for X at the nineteenth tournament. Leave a voluntary choice between distinct courses of action open. | `F-DLG/F-INST/INT` | High on absence, moderate on the ethical test | character/institutions, QR8–11 |
 | `SP09-11` | E13 establishes symbolic precedent without causal ownership of Luo Li’s achievement. | `F-DLG/F-VIS/INT` | High | public/personhood |
 | `SP09-12` | E20 gives Queen’s most legitimate rule form: bounded emergency containment open to restorative cooperation. | `F-MOTION/F-VIS/INT` | High | form/institutions |
 | `SP09-13` | Queen/Cyan’s E20 cooperation models distributed functions rather than one sovereign solution. | `F-MOTION/INT` | Medium-High | `R16`, form ledger |
@@ -1410,36 +1427,34 @@ Rejected. She continues seeking frontline work, remains in the tournament field,
 - Downfall/hero-instability manifesto: source approximately `00:05:15.000` onward, program `+00:04:28.000`, CN 36+;
 - `制定规则`, `推翻信赖值体系`, `新规`, `秩序`: manifesto continuation, sheets 013–015;
 - Queen/Bowa causal-credit conflict: E11 DOS/movement montage and confrontation;
-- bounded gold rule field and `突破了规则`: Bowa confrontation;
+- bounded gold rule field and `差点就让她突破了规则`, E11 W851–886 (QR3)
 - Big Johnny/cuteness response: post-confrontation Johnnies sequence;
-- Queen/Qīng luck discussion and refusal of blessing: Hero Tower sequence;
+- Queen and Qīng discuss luck in the lobby, E11 W1128–1155 (QR4)
 - Queen vs unknown X and administrative identity failure: late tournament and investigation sequence.
 
 ### Targeted AV — post-X collapse
 
-- `TBHX-AV-E11-001`;
-- supplied clip nominal source range `00:19:48.644–00:21:40.297`;
-- evidence packet: `04 V2 Evidence and Revision/Targeted AV Evidence/TBHX_E11_QUEEN_X_AFTERMATH/`;
-- use clip-local offsets for motion claims pending Phase-7 canonical locator backfill.
+- QR5, E11 W1176–1347 for the eighteenth final, whitening, bulletin, remote, calls and visit. Compare QR6–7 for E12 W50–155 and 337–570.
+- Keep `TBHX-AV-E11-001` as the original intake. The two room pictures match E12 W358.083 and 383.875. Use native times above for current work.
 
 ### E12 — revision and relational recovery
 
-- closed-door/Little Johnny care: source `00:06:06.500–00:06:11.250`, CN 46–47, sheet 012;
+- two visitors, parcel and door at W337–422 (QR7)
 - Liu Zhen confession and Commission burial: source `00:06:31.000–00:07:03.250`, CN 53–66, sheets 012–013;
-- Queen says Qīng’s song gave her strength: source `00:07:47.500–00:07:50.880`, CN 78–80, sheet 014;
-- first internal-voice formulation: source `00:09:11.380–00:09:13.750`, CN 89–90, sheet 016;
-- cabin-recording route: source `00:09:23.120–00:09:26.000`, CN 93–94, sheet 017;
+- strength from the singing at W464–473 (QR7 and QR12)
+- first internal voice at W551.750 and 555.167 (QR7)
+- Queen on custody through W567.250 (QR7)
 - return to public rescue: source `00:09:54.500–00:10:00.000`, CN 95–98, sheets 018–019;
-- bounded rule and loophole: source `00:13:59.500–00:14:07.250`, CN 111–113, sheet 034;
-- `不破不立` and self-directed rule: source `00:18:52.620–00:19:01.750`, CN 132–136, sheets 055–056;
-- lost tournament crown: source `00:20:31.880–00:20:39.120`, CN 157, sheet 059;
-- hospital support: source `00:20:48.880–00:20:59.620`, CN 158–161, sheet 060;
+- range and loophole at W835–870 (QR9)
+- two attacks W1077, W1131–1149 (QR10)
+- missed tournament W1224–1240 (QR11)
+- hospital support W1244–1264 (QR11)
 - childhood self-reliance: source `00:22:06.000–00:22:15.250`, CN 176–178, sheet 061;
 - `内心中的另一个声音`: source `00:22:25.250–00:22:33.120`, CN 181–184, sheet 062.
 
 ### E13 — symbolic precedent
 
-- Union Year 28 Queen broadcast and young Luo Li’s hero declaration: source `00:02:50.750–00:03:08.120`, program `+00:02:18.500–00:02:35.870`, CN 12–17, contact sheet 009.
+- Queen on television, Year 28, WEB 00:02:50.750–00:03:08.120. Continue through 00:04:07 for Luo Li's first declaration at W194.500, her mother's request at W206.208, the recorded take at W214.542, Year 39 at W225 and the sound of her younger self at W238.875–241.042 (RL2).
 
 ### E19 — strategic placement and chosen relation
 
@@ -1472,7 +1487,7 @@ The following remain open after Specialist 09:
 6. Can Queen accept correction imposed by institutions or persons she does not already trust?
 7. What are the full syntax, cost, duration, and resistance limits of her rule power?
 8. How does self-directed strengthening relate mechanically to outward constraint?
-9. Why did Bowa’s effective combat power rise while Trust declined?
+9. What prompts Queen's apparent comparison of past and present Trust and increasing strength? What, if anything, would measurements show (QR9)?
 10. What is Bowa’s later status and whether any reciprocal repair becomes possible?
 11. What is the long-term Queen/Qīng relationship?
 12. Is the recovery circle durable outside crisis?
@@ -1481,7 +1496,7 @@ The following remain open after Specialist 09:
 15. Does Queen develop a constitutional answer to X rather than only a competitive one?
 16. How would Queen govern non-hero citizens and low-Trust persons whose interests are not legible through rank?
 17. What detailed vocal, musical, and silence patterns distinguish Queen’s public manifesto voice, private collapse, recovery, and later emergency command?
-18. What are the exact contents of the bottles in the E11 aftermath? The current source does not establish them lexically.
+18. Were the bottles in the E12 room used at all? If so, by whom and for what? The contents are unclear.
 
 ---
 
@@ -1497,7 +1512,7 @@ Bowa reveals that rule encounters embodied labor, unequal opportunity, grievance
 
 Recovery does not restore the old Queen.
 
-Little Johnny leaves food outside a closed door. Qīng’s song reaches Queen without claiming her. Liu Zhen gives her concealed knowledge. Queen passes evidence onward without taking over Qīng’s act. Bowa exposes loopholes. Queen accepts `不破不立` and turns rules inward. She stops immediate violence and loses the summit. The hospital scene distinguishes authorship from carrying everything alone. E13 shows that Queen can inspire another girl without owning her future. E20 finally gives rule-authority a mature practical form: not world-remaking sovereignty, but a bounded golden space that interrupts catastrophic escalation and remains open to Lucky Cyan’s restorative green.
+Little Johnny leaves food outside a closed door. Qīng’s song reaches Queen without claiming her. Liu Zhen gives her concealed knowledge. Queen tells Qīng where to look for cabin audio without taking over Qīng’s act. Bowa argues that all rules have loopholes. Queen accepts `不破不立` and turns rules inward. She stops Bowa. Injuries in the fight keep her from competing for X. The hospital scene distinguishes authorship from carrying everything alone. E13 shows that Queen can inspire another girl without owning her future. E20 finally gives rule-authority a mature practical form: not world-remaking sovereignty, but a bounded golden space that interrupts catastrophic escalation and remains open to Lucky Cyan’s restorative green.
 
 The image suggests the best constitutional metaphor available for Queen at the end of Season 1:
 
