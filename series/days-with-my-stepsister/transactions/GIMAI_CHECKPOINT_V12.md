@@ -335,3 +335,24 @@ Scope: this record, including the section on people, and the changed English cel
 - The older conditions were searched for by words only, and V07 to V12 were not read through for them.
 - The first sorter's fifty-two scenes were not sorted a third time. Only the counts and the agreement were recomputed.
 - An independent reviewer, who took no part in the readings or in this checkpoint, tested the changes at the source; the corrections stand in the text above. The corrected sentences themselves were not reviewed again. The folding of long rows, which follows, includes a recheck of every row with a registered condition.
+
+## Addendum, 2026-12-23: the long rows folded
+
+The three ledgers were shortened to their position at V12 and put into English where they still stood in Japanese. This is a change of form. No finding, state, confidence, rule or forecast row was meant to change, and every replaced cell stands word for word in the history of its ledger.
+
+| Ledger | Rows folded | Corrected after the fidelity check |
+|---|---|---|
+| People, ties, agreements, ordinary life, voice | 238, five more merged | 17 required points in 15 rows |
+| Chronology and knowledge | 175 | 7 required points in 6 rows |
+| Claims, themes, questions | 80 | 19 required points |
+
+**How it was checked.** One analyst folded each ledger; another, who had not folded it, compared every changed cell with the old one and opened the source where a cell could be read in two ways. All rules in force from V13 were compared word for word and had not changed; all 56 forecast rows are identical.
+
+**What went wrong.** Shortening removed more than length: the only passage or date behind a statement, an exception that limits a claim, or the border between two dated states that then read as one lasting state. In GC-035 and GC-036 the ended rules had been cut so far that their results could no longer be derived. No script had found these errors, since each row was formally complete. All required corrections are entered; the corrected cells were tested by script, not by a further reader.
+
+**Corrected on the same occasion.**
+
+- GK-169 and GK-070, after the public review of `08c13bf`: the row had let Yuta's awareness of August 27 stand for a settled judgment about the kind of feeling. It now keeps the two apart and points to GC-022. No claim or result changes.
+- GQ-005: the manager passes on what Shiori said and did not hear it from her directly 〔V04-012-P142〕. The older row had made it her own statement to him.
+
+**New IDs.** Rows of V01 and V02 that had none now carry GL-074 to GL-088 and GV-045 to GV-055.
