@@ -1,5 +1,13 @@
 # PACTRIH Study Changelog
 
+## 2026-12-23 — Dataset v27 / Interactive Atlas v4
+
+- Publish Laios (Delicious in Dungeon manga, V01–V14) with P7 A6 C6 T4 R7 I3 H3.
+- Publish Marcille (Delicious in Dungeon manga, V01–V14) with P8 A6 C6 T5 R8 I2 H3.
+- Publish Rin Shima with P8 A8 C7 T2 R6 I1 H1.
+- `assessment:yuru-camp:shima-rin@manga~inherited-v12.r2` supersedes `assessment:yuru-camp:shima-rin@manga~inherited-v12.r1`. The v12 row is preserved.
+- Refit the PCA and Ward projection over 133 profiles. Among profiles already published, the cluster changes for 12 at k=8, 2 at k=10 and 2 at k=12.
+
 ## 2026-12-22 — CSV v26 / Interactive Atlas v4
 
 - Publish Kagamihara Nadeshiko (Yuru Camp manga, V01–V19) with P8 A8 C6 T2 R5 I1 H1.
