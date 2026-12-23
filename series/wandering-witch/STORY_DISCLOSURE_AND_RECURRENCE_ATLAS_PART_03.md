@@ -3,14 +3,14 @@ title: "Wandering Witch — Story, Disclosure and Recurrence Atlas, Part 3: Recu
 artifact_id: WW_STORY_ATLAS_PART_03
 artifact_type: story_disclosure_recurrence_atlas_part
 part_of: WW_STORY_ATLAS
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Full recurrence edges (WW-X) of WW-MAIN-V01 to WW-MAIN-V04, with the authority of the whole atlas; schemas, constraints and indexes are in the main file, later edges in part 2"
-source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004), WW-MAIN-V05 (WW-WV-0005), WW-MAIN-V06 (WW-WV-0006) and WW-MAIN-V07 (WW-WV-0007) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 08–25 and the 2014 Upper and Lower editions unadmitted"
+source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004), WW-MAIN-V05 (WW-WV-0005), WW-MAIN-V06 (WW-WV-0006), WW-MAIN-V07 (WW-WV-0007) and WW-MAIN-V08 (WW-WV-0008) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 09–25 and the 2014 Upper and Lower editions unadmitted"
 created: 2026-12-23
 last_updated: 2026-12-23
 ---
@@ -175,7 +175,7 @@ Rows WW-X-0301 to WW-X-0352 relate units of WW-MAIN-V01. Chapter numbers in them
 - **Evidence of identity or analogy:** 会いたい人がいたから、ロベッタに来た。その国で、師が会った記録のある人は、母である〔V01 s029.b0388〕。両親は師に依頼をした〔V01 s019.b0229〕。
 - **Meaningful variation:** 第九章では、師は相手を言わない。
 - **Counterinstances:** ロベッタの住民は、ほかにもいる。会いたいという同じ動詞が後でイレイナに向けられるが〔V01 s029.b0337〕、語の一致で、根拠にならない。
-- **Competing grouping:** ほかの住民。言いたくない私事のかわし。
+- **Competing grouping:** ほかの住民。言いたくない私事のかわし。 Added — WW-TX-0008 (2026-12-23): V08 gives a new rival, イレイナ herself, whom フラン had met as a girl 〔V08 s034.b0553–0554〕 (WW-X-2443, low to medium). Type and strength are not changed (WW-R-2402).
 - **Confidence:** 低から中。〔外部知識の混入の疑い〕
 - **Route:** [V01 精読](readings/WW_MAIN_V01_READING.md) E 3、F 2。
 - **Allowed scope of generalization:** 事実としては使わない。
@@ -2982,7 +2982,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 
 - **Units:** WW-U-0905（第五章）、WW-U-0309（第一巻第九章）、WW-U-0314（第一巻第十四章）。
 - **Relation type:** SITUATION_VARIATION
-- **Evidence of identity or analogy:** 蝶々を追うフラン（第一巻の出会い、別れの場所、再会の会話、第五章の修行の日常）。SITUATION_VARIATION、中。〔V01 s019.b0040〕〔V01 s021.b0014〕〔V01 s031.b0251〕〔V01 s031.b0255〕〔V03 s017.b0017〕
+- **Evidence of identity or analogy:** 蝶々を追うフラン（第一巻の出会い、別れの場所、再会の会話、第五章の修行の日常）。SITUATION_VARIATION、中。〔V01 s019.b0040〕〔V01 s021.b0014〕〔V01 s031.b0251〕〔V01 s031.b0255〕〔V03 s017.b0017〕 Added — WW-TX-0008 (2026-12-23): フラン as a girl means to catch a rare butterfly if she finds one 〔V08 s032.b0072〕, イレイナ tells her of a teacher who runs after butterflies 〔V08 s034.b0446〕, and the grown フラン recalls it 〔V08 s034.b0563〕. The type stays SITUATION_VARIATION.
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
 - **Counterinstances:** この行の記録には反例の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
 - **Competing grouping:** 同じ指示物か同じ出来事とする束ね方。この辺の種類はそれを採らない。
@@ -3754,7 +3754,7 @@ Rows WW-X-0901 to WW-X-1008 relate units of WW-MAIN-V03, many of them to units o
 - **Relation type:** POSSIBLE_SAME_REFERENT
 - **Evidence of identity or analogy:** WW-SUB-213 と WW-SUB-172（第七章の手紙の受け手、フランの先生、イレイナの親）の縁。POSSIBLE_SAME_REFERENT、中。根拠は〈先生〉の呼称とフランが〈一番弟子〉と呼ばれること。フランの師が一人とは書かれない。WW-X-0944 を経て WW-SUB-026 に及ぶ。老役人の見間違いとサヤの筆跡の推測は補いで、同定の根拠にしない。〔外部知識の混入の疑い〕〔V03 s028.b0071〕〔V03 s028.b0083〕〔V03 s019.b0008〕〔V03 s019.b0025〕〔V03 s028.b0159〕〔V03 s028.b0232–0234〕 追記 — WW-CP-01（2026-12-23、WW-R-9023）：WW-X-1517、1518、1560 を見る。強さは上げない。0986 と 1517、1518 は一緒に見直した。1517 は中、1518 は中から高、1560 は中から高である（WW-R-9063、2026-12-23）。
 - **Meaningful variation:** この行の記録には差の欄を立てていない。論証は Route の節にある。
-- **Counterinstances:** 年の計算：風習は始まって十数年〔V03 s028.b0147〕。師匠は壁がまっさらな時に来て、フランと来た時は二十代の半ば〔V03 s028.b0071〕〔V03 s028.b0090〕。イレイナは十八歳〔V03 s025.b0111〕。発案が娘の誕生より前なら、十数年の上の端にしか入らない。
+- **Counterinstances:** 年の計算：風習は始まって十数年〔V03 s028.b0147〕。師匠は壁がまっさらな時に来て、フランと来た時は二十代の半ば〔V03 s028.b0071〕〔V03 s028.b0090〕。イレイナは十八歳〔V03 s025.b0111〕。発案が娘の誕生より前なら、十数年の上の端にしか入らない。 Added — WW-TX-0008 (2026-12-23): The years of V08: the travelling witch of V08 leaves twenty-two years before 〔V08 s032.b0213〕〔V08 s034.b0573–0576〕, the town was left before イレイナ was born, by hearsay 〔V08 s032.b0235〕, and the witch then travels for some years with フラン 〔V08 s034.b0576〕. For a daughter who is eighteen in V03 〔V03 s025.b0111〕 a narrow span is left. This bears on the row only through WW-X-2438, WW-X-1517 and WW-X-0944. Type and strength are not changed (WW-R-2402).
 - **Competing grouping:** この行の記録には対抗の欄を立てていない。論証は Route の節にある。
 - **Confidence:** 中。
 - **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0907。[V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0912。[V03 精読](readings/WW_MAIN_V03_READING.md) E。[V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) L。

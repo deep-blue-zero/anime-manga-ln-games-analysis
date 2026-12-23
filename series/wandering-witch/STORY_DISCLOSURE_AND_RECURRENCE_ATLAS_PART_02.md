@@ -3,14 +3,14 @@ title: "Wandering Witch — Story, Disclosure and Recurrence Atlas, Part 2: Recu
 artifact_id: WW_STORY_ATLAS_PART_02
 artifact_type: story_disclosure_recurrence_atlas_part
 part_of: WW_STORY_ATLAS
-version: "1.5"
+version: "1.6"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Full recurrence edges (WW-X) from WW-MAIN-V05 on, with the authority of the whole atlas; schemas, constraints and indexes are in the main file, earlier edges in part 3"
-source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004), WW-MAIN-V05 (WW-WV-0005), WW-MAIN-V06 (WW-WV-0006) and WW-MAIN-V07 (WW-WV-0007) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 08–25 and the 2014 Upper and Lower editions unadmitted"
+source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004), WW-MAIN-V05 (WW-WV-0005), WW-MAIN-V06 (WW-WV-0006), WW-MAIN-V07 (WW-WV-0007) and WW-MAIN-V08 (WW-WV-0008) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 09–25 and the 2014 Upper and Lower editions unadmitted"
 created: 2026-12-23
 last_updated: 2026-12-23
 ---
@@ -223,7 +223,7 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 - **Meaningful variation:** 台詞の中では、第三巻は先生、この章は師匠と呼ぶ。第三巻の地の文には師匠の語もある〔V03 s028.b0082〕。この章ではシーラが加わる。
 - **Counterinstances:** 呼び方の差と、二つの旅の前後が書かれないこと（WW-T-1505）。第三巻の師には、娘もほかの弟子も出ない。師匠の娘をイレイナとみる時は、年の合う幅が狭い〔V03 s028.b0071〕〔V03 s028.b0147〕（計算は WW-X-0986。娘を別の人とみる時には効かない。WW-R-9063）。
 - **Competing grouping:** フランが見習いの間に、二人の師に続けて就いた。
-- **Confidence:** 中（WW-R-9063、2026-12-23。前は高い。査読の第 22 行、KEEP_POSSIBLE）。
+- **Confidence:** 中（WW-R-9063、2026-12-23。前は高い。査読の第 22 行、KEEP_POSSIBLE）。 Added — WW-TX-0008 (2026-12-23): High (WW-R-2402; before, medium). The master of V05 is the travelling witch of V08 (WW-X-2438, confirmed), whose hair is a pale grey 〔V08 s032.b0087〕, as that of the teacher in V03 is grey 〔V03 s028.b0071〕. The strain of the years 〔V03 s028.b0147〕 remains. The type stays POSSIBLE_SAME_REFERENT.
 - **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1504。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 可能な縁として、確度を添えて使う。この縁だけを根拠に、別の縁を確認に上げない。
 
@@ -723,9 +723,9 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 
 - **Units:** WW-U-1509（V05 第九章）、WW-U-1504（V05 第四章）、WW-U-0313（V01 第十三章〈旅の始まり〉）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** 師匠 WW-SUB-308 と語り手の母 WW-SUB-026。POSSIBLE_SAME_REFERENT、中から高。道筋は二つ。第三巻の手紙の受け手を経るもの（WW-X-1518、WW-X-0944）と、第四章の娘の文、似ているという言。傍点は、母を指す語を強めるだけなので、支えに数えない（WW-R-9063、2026-12-23。前は、傍点の位置も挙げた）。鎖は WW-X-1518 の中から高を超えない（WW-R-9063、2026-12-23。前は、上限を高いとした）。母への言及そのものは第一巻の頼みの繰り返し〔外部知識の混入の疑い〕 〔V03 s019.b0008〕〔V03 s019.b0025〕〔V05 s015.b0055–0058〕〔V05 s019.b0034–0035〕〔V05 s029.b0485〕〔V05 s029.b0531〕〔V01 s027.b0036〕 Added — WW-TX-0007 (2026-12-23): The face of the statue in V07 chapter 4 was modelled on the master of フラン at her own instance 〔V07 s020.b0153–0157〕, and サヤ sees that face as exactly like that of the witch with grey hair whom she reveres 〔V07 s018.b0047–0049〕. The edge between that master and WW-SUB-308 is possible (WW-X-2113, high), and the material too does not go beyond that upper limit. Likeness shows neither kinship nor identity. Type and strength are not changed (WW-R-2105) [suspected outside knowledge].
+- **Evidence of identity or analogy:** 師匠 WW-SUB-308 と語り手の母 WW-SUB-026。POSSIBLE_SAME_REFERENT、中から高。道筋は二つ。第三巻の手紙の受け手を経るもの（WW-X-1518、WW-X-0944）と、第四章の娘の文、似ているという言。傍点は、母を指す語を強めるだけなので、支えに数えない（WW-R-9063、2026-12-23。前は、傍点の位置も挙げた）。鎖は WW-X-1518 の中から高を超えない（WW-R-9063、2026-12-23。前は、上限を高いとした）。母への言及そのものは第一巻の頼みの繰り返し〔外部知識の混入の疑い〕 〔V03 s019.b0008〕〔V03 s019.b0025〕〔V05 s015.b0055–0058〕〔V05 s019.b0034–0035〕〔V05 s029.b0485〕〔V05 s029.b0531〕〔V01 s027.b0036〕 Added — WW-TX-0007 (2026-12-23): The face of the statue in V07 chapter 4 was modelled on the master of フラン at her own instance 〔V07 s020.b0153–0157〕, and サヤ sees that face as exactly like that of the witch with grey hair whom she reveres 〔V07 s018.b0047–0049〕. The edge between that master and WW-SUB-308 is possible (WW-X-2113, high), and the material too does not go beyond that upper limit. Likeness shows neither kinship nor identity. Type and strength are not changed (WW-R-2105) [suspected outside knowledge]. Added — WW-TX-0008 (2026-12-23): The girl フラン finds the travelling witch of V08 very like イレイナ, who denies it 〔V08 s034.b0336–0339〕〔V08 s034.b0514〕; that witch is the master of V05 (WW-X-2438, confirmed). Both here and in V05 〔V05 s029.b0484–0485〕 it is フラン who raises the likeness; in V05 the narration of イレイナ follows it up, in suppositions only 〔V05 s029.b0489–0493〕. Likeness shows neither kinship nor identity. Type and strength are not changed (WW-R-2402) [suspected outside knowledge].
 - **Meaningful variation:** 第四章の師匠は娘をもつ魔女、既刊の母は娘を送り出す人として現れる。第九章では傍点を付けたフランの言葉の中にだけ出る。
-- **Counterinstances:** 第四章は師匠の娘の名を伏せ〔V05 s019.b0034〕、第九章は師匠の娘に触れない。第九章の母への言及そのものは、第一巻の頼みの繰り返しである。 追記 — WW-CP-01（2026-12-23、WW-R-9023）：年の計算：風習は始まって十数年〔V03 s028.b0147〕。師匠は壁がまっさらな時に来て、フランと来た時は二十代の半ば〔V03 s028.b0071〕〔V03 s028.b0090〕。イレイナは十八歳〔V03 s025.b0111〕。発案が娘の誕生より前なら、十数年の上の端にしか入らない。
+- **Counterinstances:** 第四章は師匠の娘の名を伏せ〔V05 s019.b0034〕、第九章は師匠の娘に触れない。第九章の母への言及そのものは、第一巻の頼みの繰り返しである。 追記 — WW-CP-01（2026-12-23、WW-R-9023）：年の計算：風習は始まって十数年〔V03 s028.b0147〕。師匠は壁がまっさらな時に来て、フランと来た時は二十代の半ば〔V03 s028.b0071〕〔V03 s028.b0090〕。イレイナは十八歳〔V03 s025.b0111〕。発案が娘の誕生より前なら、十数年の上の端にしか入らない。 Added — WW-TX-0008 (2026-12-23): The years of V08: the travelling witch of V08 leaves twenty-two years before 〔V08 s032.b0213〕〔V08 s034.b0573–0576〕, the town was left before イレイナ was born, by hearsay 〔V08 s032.b0235〕, and the witch then travels for some years with フラン 〔V08 s034.b0576〕. For a daughter who is eighteen in V03 〔V03 s025.b0111〕 a narrow span is left (WW-R-2402).
 - **Competing grouping:** 師匠は語り手に似た別の人で、手紙の受け手とも母とも別である。
 - **Confidence:** 中から高。WW-X-1518 と同じ強さである。師匠は女性なので〔V05 s017.b0015〕〔V05 s019.b0023〕、1518 が正しければ、この縁が外れることはほとんどない（WW-R-9063、2026-12-23。前は、上限を 1518 の高いとした。査読の第 31 行、KEEP_POSSIBLE）〔外部知識の混入の疑い〕
 - **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1509。[V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1504。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
@@ -1148,7 +1148,7 @@ Rows WW-X-2101 to WW-X-2130 relate units of WW-MAIN-V07, some to units of V02, V
 - **Meaningful variation:** Neither the name, nor the word witch, nor the hair, nor the eyes are found in chapter 1.
 - **Counterinstances:** Apart from status and manner of speaking there is no material.
 - **Competing grouping:** Another witch who closely resembles the Witch of Ash (〈灰の魔女〉) 〔V03 s028.b0232–0234〕, or simply another travelling witch.
-- **Confidence:** Medium. Reason: it falls under the case of the common scale in which there are only status and manner of speaking. The status comes from chapter 6, so it depends on WW-X-2103.
+- **Confidence:** Medium. Reason: it falls under the case of the common scale in which there are only status and manner of speaking. The status comes from chapter 6, so it depends on WW-X-2103. Added — WW-TX-0008 (2026-12-23): High (WW-R-2401; before, medium). The narrator of this chapter is that of chapter 6 (WW-X-2103, confirmed), and WW-X-2117 is raised to high through V08. The type stays POSSIBLE_SAME_REFERENT, name tier.
 - **Allowed scope of generalization:** Identity at the name tier only (a bearer of the name イレイナ; WW-R-0901). Not used for continuity of the journey or for generalising about disposition. An edge that is not confirmed is used as a possible edge, with its confidence stated.
 
 ### WW-X-2102 — The narrator of chapter 1 (WW-SUB-391) and the narrators of the earlier volumes, journey tier
@@ -1157,7 +1157,7 @@ Rows WW-X-2101 to WW-X-2130 relate units of WW-MAIN-V07, some to units of V02, V
 - **Relation type:** UNRESOLVED
 - **Evidence of identity or analogy:** Journey tier. No sentence is found that touches on an event of the earlier volumes. There is only the narrator's own statement about the length of the journey 〔V07 s011.b0011〕.
 - **Meaningful variation:** It does not touch on the events that separate the several 〈私〉 of V03 chapter 14 (the hair that was cut, the return in time).
-- **Counterinstances:** The name tier is medium, so there is also no material that would raise the journey tier alone.
+- **Counterinstances:** The name tier is medium, so there is also no material that would raise the journey tier alone. Added — WW-TX-0008 (2026-12-23): The name tier is now high (WW-X-2101, WW-R-2401). No event that separates the several who say “I” is added. The type stays UNRESOLVED.
 - **Competing grouping:** Another 〈私〉 of those gathered in V03 chapter 14 〔V03 s032.b0531–0533〕.
 - **Confidence:** Undecided. Reason: not one of the events that separate the several 〈私〉 appears.
 - **Allowed scope of generalization:** Recorded as undecided. No claim that relies on it is set up. Where it is cited as a condition, it is said to be a condition.
@@ -1276,7 +1276,7 @@ Rows WW-X-2101 to WW-X-2130 relate units of WW-MAIN-V07, some to units of V02, V
 
 - **Units:** WW-U-2104 (V07 chapter 4), V05 chapter 4.
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** That the disciple is フラン, the form of address that withholds the name, the handling of money 〔V07 s020.b0102–0108〕〔V05 s015.b0055–0058〕〔V05 s019.b0029–0034〕.
+- **Evidence of identity or analogy:** That the disciple is フラン, the form of address that withholds the name, the handling of money 〔V07 s020.b0102–0108〕〔V05 s015.b0055–0058〕〔V05 s019.b0029–0034〕. Added — WW-TX-0008 (2026-12-23): A likeness to イレイナ is told of the master of V05 there 〔V05 s029.b0484–0485〕 and in V08 〔V08 s034.b0336–0339〕 (WW-X-2438, confirmed for WW-SUB-308). No event of V07 chapter 4 is mentioned there. Type and strength are not changed (WW-R-2402).
 - **Meaningful variation:** In chapter 4 the face remains in the statue 〔V07 s020.b0153–0157〕. No mention of the face is found in V05.
 - **Counterinstances:** There is no sentence that says フラン had only one master.
 - **Competing grouping:** フラン had two travelling masters.
@@ -1287,7 +1287,7 @@ Rows WW-X-2101 to WW-X-2130 relate units of WW-MAIN-V07, some to units of V02, V
 
 - **Units:** WW-U-2104 (V07 chapter 4), V03 chapter 12.
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** A journey of フラン and the master alone together 〔V07 s020.b0105〕〔V03 s028.b0061〕〔V03 s028.b0083–0091〕, and a face that can be mistaken for イレイナ's 〔V07 s018.b0047–0048〕〔V07 s020.b0153–0157〕〔V03 s028.b0232–0234〕.
+- **Evidence of identity or analogy:** A journey of フラン and the master alone together 〔V07 s020.b0105〕〔V03 s028.b0061〕〔V03 s028.b0083–0091〕, and a face that can be mistaken for イレイナ's 〔V07 s018.b0047–0048〕〔V07 s020.b0153–0157〕〔V03 s028.b0232–0234〕. Added — WW-TX-0008 (2026-12-23): A likeness to イレイナ is told of the travelling witch of V08 as well 〔V08 s034.b0336–0339〕 (WW-X-2439, high). No event of V07 chapter 4 is mentioned there. Type and strength are not changed.
 - **Meaningful variation:** In V03 it is the writing on the wall, here the carrying of a statue.
 - **Counterinstances:** No clear mark, such as the handling of money, is found in V03. That the travelling witch of V03 is フラン's master is an inference from the story of how the wall began. The edge WW-X-2112, that フラン of chapter 4 is フラン of the earlier volumes, is likewise a possible edge.
 - **Competing grouping:** Another master of フラン.
@@ -1324,7 +1324,7 @@ Rows WW-X-2101 to WW-X-2130 relate units of WW-MAIN-V07, some to units of V02, V
 - **Meaningful variation:** Neither the name, nor the hair, nor the eyes are found in the text of the chapter. フラン uses the self-introduction formula as well 〔V07 s020.b0144–0145〕, so it adds nothing.
 - **Counterinstances:** The colour plate and the illustrations treat this person as イレイナ 〔V07 画像 images/00002.jpeg、配置 s002.b0001〕, but that is not counted as support from the text.
 - **Competing grouping:** Another witch who closely resembles the Witch of Ash 〔V03 s028.b0232–0234〕, or simply another travelling witch.
-- **Confidence:** Medium. Reason: it falls under the case of the common scale in which there are only status and manner of speaking.
+- **Confidence:** Medium. Reason: it falls under the case of the common scale in which there are only status and manner of speaking. Added — WW-TX-0008 (2026-12-23): High (WW-R-2401; before, medium), through WW-X-2408: the narrator of V08 chapter 2, who bears the name, knows of a very old former mage and of one of the dragon people who slept through most of four hundred years 〔V08 s014.b0460–0467〕, and the narrator of V07 chapter 6 brought two such persons together. Neither is named in V08. The type stays POSSIBLE_SAME_REFERENT, name tier.
 - **Allowed scope of generalization:** Identity at the name tier only (a bearer of the name イレイナ; WW-R-0901). Not used for continuity of the journey or for generalising about disposition. An edge that is not confirmed is used as a possible edge, with its confidence stated.
 
 ### WW-X-2118 — The narrator of chapter 6 (WW-SUB-412) and the narrators of the earlier volumes, journey tier
@@ -1333,7 +1333,7 @@ Rows WW-X-2101 to WW-X-2130 relate units of WW-MAIN-V07, some to units of V02, V
 - **Relation type:** UNRESOLVED
 - **Evidence of identity or analogy:** Journey tier. No sentence is found that touches on an event of the earlier volumes.
 - **Meaningful variation:** It is connected only with chapter 1 (WW-X-2103).
-- **Counterinstances:** The name tier is medium.
+- **Counterinstances:** The name tier is medium. Added — WW-TX-0008 (2026-12-23): The name tier is now high (WW-X-2117, WW-R-2401). By WW-X-2408 (possible, high) the link reaches the narrator of V08 chapter 2 and no further. The type stays UNRESOLVED.
 - **Competing grouping:** Another 〈私〉 of V03 chapter 14 〔V03 s032.b0531–0533〕.
 - **Confidence:** Undecided. Reason: not one of the events that separate the several 〈私〉 appears.
 - **Allowed scope of generalization:** Recorded as undecided. No claim that relies on it is set up. Where it is cited as a condition, it is said to be a condition.
@@ -1469,3 +1469,502 @@ Rows WW-X-2101 to WW-X-2130 relate units of WW-MAIN-V07, some to units of V02, V
 - **Competing grouping:** Two separate articles from the beginning.
 - **Confidence:** Medium to high. Reason: the words of both point to one article, but there is no sentence that makes sure of it. Which of the two the thrown one is: UNRESOLVED.
 - **Allowed scope of generalization:** Used as a possible edge, with its confidence stated. No other edge is raised to confirmed on the basis of this edge alone.
+
+## Recurrence edges (WW-X) of WW-MAIN-V08
+
+Rows WW-X-2401 to WW-X-2445 relate units of WW-MAIN-V08, some to units of earlier volumes. Chapter numbers are V08 chapters unless another volume is written. They are mechanical copies of section L of the V08 annex. The route of every row is [V08 reading](readings/WW_MAIN_V08_READING_LOCAL_UNITS.md) D, at the units the row names; [V08 reading](readings/WW_MAIN_V08_READING.md) E 3; [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) L. Nineteen rows are confirmed by the critical review, each with its WW-R row (WW-R-2407 to 2425). No confirmed row joins narrators of different volumes at the journey tier.
+
+### WW-X-2401 — The narrator of chapter 1 (WW-SUB-425) and the grown フラン (Furan) of chapter 7 (WW-SUB-003)
+
+- **Units:** WW-U-2401, WW-U-2407.
+- **Relation type:** POSSIBLE_SAME_REFERENT; name tier and journey tier.
+- **Exact identity or analogy evidence:** A day fixed long before, on which a comet of twenty-two years is due 〔V08 s011.b0003–0007〕〔V08 s011.b0015〕; a woman who taught the speaker much 〔V08 s011.b0010〕; the same words of long expectation 〔V08 s011.b0005〕〔V08 s034.b0553〕; the promise to come 〔V08 s034.b0478〕〔V08 s034.b0549〕. In support, a badly fitting door in rooms of フラン 〔V05 s015.b0006〕〔V01 s029.b0361〕.
+- **Meaningful variation:** Chapter 1 names nobody; chapter 7 does not mention the departure.
+- **Counterinstances:** The days “began on this day” 〔V08 s011.b0011〕, while those with イレイナ end on a day of the comet; フラン has met イレイナ since, as her teacher 〔V01 s019.b0312〕.
+- **Competing grouping:** A traveller without a name; the woman as フラン's master.
+- **Confidence:** Very high. Reason: day, wait, teaching and wording agree and no other person in the volume fits. Not confirmed (reviewer: KEEP_POSSIBLE): chapter 1 names nobody and does not say that the circled day is the comet's, and the comet is announced to everybody 〔V08 s011.b0015〕, so that (b) is not met in the text of both units.
+- **Allowed scope of generalization:** This pair only.
+
+### WW-X-2402 — The awaited woman of chapter 1 (WW-SUB-426) and イレイナ (Ireina) of chapter 7 (WW-SUB-453)
+
+- **Units:** WW-U-2401, WW-U-2407.
+- **Relation type:** POSSIBLE_SAME_REFERENT; name tier.
+- **Exact identity or analogy evidence:** She taught the narrator 〔V08 s011.b0010–0012〕; フラン comes on the day for her sake 〔V08 s034.b0549–0554〕.
+- **Meaningful variation:** Of the three faces imagined only surprise is reported 〔V08 s011.b0009〕〔V08 s034.b0542〕.
+- **Counterinstances:** The sentence on the beginning 〔V08 s011.b0011〕; showing the world's breadth fits the master too 〔V08 s011.b0012〕〔V08 s036.b0001–0015〕.
+- **Competing grouping:** The travelling witch, WW-SUB-454. No meeting with her on that day is told or promised, as far as found.
+- **Confidence:** High; depends on WW-X-2401.
+- **Allowed scope of generalization:** This pair only.
+
+### WW-X-2403 — The narrator of chapter 1 (WW-SUB-425) and WW-SUB-001
+
+- **Units:** WW-U-2401.
+- **Relation type:** UNRESOLVED on the chapter alone; a negative result recorded because a reader is drawn to it.
+- **Exact identity or analogy evidence:** The polite first person who speaks of a journey. Manner only.
+- **Meaningful variation:** A calendar, a worn door and a wait of years 〔V08 s011.b0003〕〔V08 s011.b0007〕〔V08 s011.b0016〕.
+- **Counterinstances:** On the night of the comet イレイナ meant to be alone and expected nobody 〔V08 s034.b0530〕〔V08 s034.b0542〕; in chapter 6 she knows of the people's expectation by hearsay 〔V08 s028.b0207–0208〕.
+- **Competing grouping:** WW-X-2401.
+- **Confidence:** After chapter 7 the edge is hard to maintain (high). Missing evidence: any name, status or shared event.
+- **Allowed scope of generalization:** No statement on イレイナ may use chapter 1.
+
+### WW-X-2404 — The narrator of chapter 2 (WW-SUB-427) and WW-SUB-001
+
+- **Units:** WW-U-2402; earlier volumes.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (a); name tier. Disposition CONFIRM of the critical review; WW-R-2407.
+- **Exact identity or analogy evidence:** Name and witch name in her own mouth 〔V08 s012.b0080〕, both in the guard's 〔V08 s012.b0122〕.
+- **Meaningful variation:** None that bears on the name.
+- **Counterinstances:** None found.
+- **Competing grouping:** Another witch of the same two names; none in the eight volumes read, apart from the several “I” of V03 chapter 14, who share both.
+- **Confidence:** Very high.
+- **Allowed scope of generalization:** Name tier only.
+
+### WW-X-2405 — The narrator of chapter 2 and the earlier narrators, one line of experience
+
+- **Units:** WW-U-2402; V01 to V07.
+- **Relation type:** UNRESOLVED; journey tier.
+- **Exact identity or analogy evidence:** The reaction to cats known since V02 〔V02 s033.b0079–0084〕 and ended here 〔V08 s014.b0397–0399〕.
+- **Meaningful variation:** The reaction may be shared by all who bear the name.
+- **Counterinstances:** None found.
+- **Competing grouping:** Tellers who share a past 〔V03 s032.b0531–0533〕.
+- **Confidence:** Undecided. Missing: an event that the text says differs among them.
+- **Allowed scope of generalization:** None.
+
+### WW-X-2406 — The old woman of four hundred years (WW-SUB-431) and ナターシャ (Natāsha, WW-SUB-392)
+
+- **Units:** WW-U-2402; V07 chapter 6.
+- **Relation type:** POSSIBLE_SAME_REFERENT; the only tier of an unnamed person mentioned.
+- **Exact identity or analogy evidence:** A mage of enormous skill, four hundred years old, in a country near by 〔V08 s014.b0460–0464〕; the aged ナターシャ 〔V07 s025.b0408–0420〕.
+- **Meaningful variation:** No name. She is recommended because she may know a little about a body that neither ages nor dies 〔V08 s014.b0460〕.
+- **Counterinstances:** Long life is common among the elves of V07 〔V07 s025.b0232〕. ナターシャ had already lived alone for a long time when the event of four hundred years ago came 〔V07 s025.b0407–0408〕, while the woman of V08 is said to be four hundred years old 〔V08 s014.b0464〕; a round number would explain it.
+- **Competing grouping:** Another old mage.
+- **Confidence:** Very high, with WW-X-2407 on the same page; the two share evidence and do not count as mutual support. Not confirmed (reviewer: KEEP_POSSIBLE): no name and no event.
+- **Allowed scope of generalization:** This pair only.
+
+### WW-X-2407 — The sleeper of the dragon people (WW-SUB-432) and ルシェーラ (Rushēra, WW-SUB-413)
+
+- **Units:** WW-U-2402; V07 chapter 6.
+- **Relation type:** POSSIBLE_SAME_REFERENT.
+- **Exact identity or analogy evidence:** Four hundred years old and asleep for most of them 〔V08 s014.b0467〕; the dragon sealed for four hundred years 〔V07 s025.b0041–0043〕.
+- **Meaningful variation:** No name.
+- **Counterinstances:** That the two women belong together is not said. Four hundred is a round number.
+- **Competing grouping:** Another long sleeper.
+- **Confidence:** Very high. Not confirmed (reviewer: KEEP_POSSIBLE), for the same reason as WW-X-2406.
+- **Allowed scope of generalization:** This pair only.
+
+### WW-X-2408 — The narrator of chapter 2 and the narrator of V07 chapter 6 (WW-SUB-412)
+
+- **Units:** WW-U-2402; V07 chapter 6.
+- **Relation type:** POSSIBLE_SAME_REFERENT; journey tier.
+- **Exact identity or analogy evidence:** Both know the two women 〔V08 s014.b0460–0467〕〔V07 s025.b0448–0459〕.
+- **Meaningful variation:** The narrator of V07 chapter 6 has no name.
+- **Counterinstances:** None found.
+- **Competing grouping:** Another travelling witch who met the two.
+- **Confidence:** High; depends on WW-X-2406 and WW-X-2407. WW-R-2401 changes WW-X-2117 accordingly.
+- **Allowed scope of generalization:** This pair only.
+
+### WW-X-2409 — The narrator of chapter 3 (WW-SUB-433) and WW-SUB-001
+
+- **Units:** WW-U-2403; earlier volumes.
+- **Relation type:** POSSIBLE_SAME_REFERENT; name tier.
+- **Exact identity or analogy evidence:** Name and calling of a travelling witch in her own mouth 〔V08 s017.b0136〕.
+- **Meaningful variation:** The witch name is missing.
+- **Counterinstances:** None found.
+- **Competing grouping:** Another travelling witch of this name. The excluding material is thin: calling and manner.
+- **Confidence:** Very high. Not confirmed (reviewer: KEEP_POSSIBLE): ground (a) asks for material that excludes another bearer, and rows of the same kind in earlier volumes stand as possible, very high.
+- **Allowed scope of generalization:** Name tier only.
+
+### WW-X-2410 — The narrator of chapter 3 and the other narrators named イレイナ
+
+- **Units:** WW-U-2403; WW-U-2402 and earlier volumes.
+- **Relation type:** UNRESOLVED; journey tier.
+- **Exact identity or analogy evidence:** None beyond the name 〔V08 s017.b0136〕.
+- **Meaningful variation:** No event of her past is mentioned.
+- **Counterinstances:** None found.
+- **Competing grouping:** Tellers who share a past 〔V03 s032.b0531–0533〕.
+- **Confidence:** Undecided. Missing: any reference to another episode.
+- **Allowed scope of generalization:** None.
+
+### WW-X-2411 — The people of the two capitals and the people of ビエラ (Biera)
+
+- **Units:** WW-U-2403, WW-U-2407.
+- **Relation type:** POSSIBLE_SAME_REFERENT (descent of a group).
+- **Exact identity or analogy evidence:** A white flower that clouds the mind and an odd beast carry the gravest fines 〔V08 s017.b0062–0069〕; the ruined country had seen unknown flowers and creatures 〔V08 s034.b0392〕〔V08 s034.b0423〕; bans and books kept from readers in both.
+- **Meaningful variation:** Two states with a wall and a settled contempt, against one forest country.
+- **Counterinstances:** No one speaks of an origin; the beast is said to live in the region 〔V08 s017.b0067〕, and where it comes from is not said; some twenty years are short; the flight itself is a guess of イレイナ's 〔V08 s034.b0573–0575〕; smell and effect of the two flowers differ (WW-X-2412).
+- **Competing grouping:** Unrelated countries of similar motif.
+- **Confidence:** Low to medium from the story. The author's remark that one can more or less guess what became of the people 〔V08 s037.b0048〕 is a separate support and no narrative evidence.
+- **Allowed scope of generalization:** This pair only.
+
+### WW-X-2412 — The moonlight flower and the white flower of the shrine
+
+- **Units:** WW-U-2403, WW-U-2407.
+- **Relation type:** POSSIBLE_SAME_REFERENT (kind of plant).
+- **Exact identity or analogy evidence:** White, with a clouding smoke or smell 〔V08 s017.b0086〕〔V08 s017.b0129–0132〕〔V08 s032.b0177–0183〕; a sleeping drug made of white flowers 〔V08 s034.b0396〕.
+- **Meaningful variation:** Named and smoked here; nameless there. The smell is pleasant in the field 〔V08 s017.b0132〕 and strange in the shrine 〔V08 s032.b0177〕; the smoke brings visions and dependence 〔V08 s017.b0086〕, the drug sleep 〔V08 s034.b0396〕.
+- **Counterinstances:** Whether the smell of the shrine comes from flowers or candles is left open by the girl 〔V08 s032.b0195〕.
+- **Competing grouping:** Two plants.
+- **Confidence:** Low to medium.
+- **Allowed scope of generalization:** This pair only.
+
+### WW-X-2413 — サヤ of chapter 4 and WW-SUB-002
+
+- **Units:** WW-U-2404; V01 chapter 1 and later units.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (a); name tier. Disposition CONFIRM of the critical review; WW-R-2408.
+- **Exact identity or analogy evidence:** Name; pupil of the Witch of the Dark Night; taught in the country of mages by a grey-haired witch 〔V08 s018.b0004〕〔V08 s022.b0012〕〔V01 s009.b0502–0505〕.
+- **Meaningful variation:** None that bears on the name.
+- **Counterinstances:** None found.
+- **Competing grouping:** None in the eight volumes.
+- **Confidence:** Very high.
+- **Allowed scope of generalization:** Name tier only.
+
+### WW-X-2414 — シーラ of chapter 4 and WW-SUB-220
+
+- **Units:** WW-U-2404; V05 chapters 4 and 9, earlier units of WW-SUB-220.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (a); name tier. Disposition CONFIRM of the critical review; WW-R-2409.
+- **Exact identity or analogy evidence:** Name, witch name, pupil サヤ, pipe 〔V08 s018.b0004–0005〕.
+- **Meaningful variation:** Says 〈私〉 here 〔V08 s020.b0006〕 and 〈あたし〉 in V03 and V05 〔V03 s029.b0036〕〔V05 s015.b0027〕.
+- **Counterinstances:** The change of pronoun. The text gives no reason for it, and it excludes nobody.
+- **Competing grouping:** None found.
+- **Confidence:** Very high.
+- **Allowed scope of generalization:** Name tier only.
+
+### WW-X-2415 — アムネシア of chapter 4 and WW-SUB-235
+
+- **Units:** WW-U-2404; V04 chapter 10, V05 chapter 6.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (a); name tier. Disposition CONFIRM of the critical review; WW-R-2410.
+- **Exact identity or analogy evidence:** Name, daily loss of memory, the way home with a witch, the sister, the uniform 〔V08 s020.b0103–0104〕〔V08 s022.b0015–0018〕.
+- **Meaningful variation:** Travels with her sister and looks for work.
+- **Counterinstances:** None found.
+- **Competing grouping:** None found.
+- **Confidence:** Very high.
+- **Allowed scope of generalization:** Name tier only.
+
+### WW-X-2416 — ユーリィ of chapter 4 and WW-SUB-237
+
+- **Units:** WW-U-2404; V04 chapter 2.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (a); name tier. Disposition CONFIRM of the critical review; WW-R-2411.
+- **Exact identity or analogy evidence:** Name, former organisation, coffee and its result, the loved word 〈ハードボイルド〉 (hard-boiled) 〔V08 s020.b0031–0042〕〔V04 s012.b0143〕.
+- **Meaningful variation:** Mafia here 〔V08 s020.b0040〕, spies in V04 〔V04 s014.b0125〕.
+- **Counterinstances:** The year without coffee 〔V04 s014.b0215〕.
+- **Competing grouping:** None found.
+- **Confidence:** Very high.
+- **Allowed scope of generalization:** Name tier only.
+
+### WW-X-2417 — シャロン of chapter 4 and WW-SUB-394
+
+- **Units:** WW-U-2404; V07 chapter 2.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (a); name tier. Disposition CONFIRM of the critical review; WW-R-2412.
+- **Exact identity or analogy evidence:** Name; a girl who dresses as a witch and is none; her “I” 〔V08 s020.b0118–0119〕〔V08 s020.b0131〕〔V07 s014.b0047〕.
+- **Meaningful variation:** Hired as a mage here.
+- **Counterinstances:** None found.
+- **Competing grouping:** None found.
+- **Confidence:** Very high.
+- **Allowed scope of generalization:** Name tier only.
+
+### WW-X-2418 — The outside narrator of chapter 4 (WW-SUB-437) and WW-SUB-001
+
+- **Units:** WW-U-2404.
+- **Relation type:** UNRESOLVED; a negative result, recorded because the manner invites the link.
+- **Exact identity or analogy evidence:** Polite and rude manner; the author's remark that the prose is styled as if she read aloud 〔V08 s037.b0038〕.
+- **Meaningful variation:** Speaks of イレイナ from outside 〔V08 s022.b0033〕; no “I”.
+- **Counterinstances:** Enters the thoughts of several persons 〔V08 s020.b0033–0035〕〔V08 s022.b0073–0082〕. Whether a first person of an earlier volume does so was not searched.
+- **Competing grouping:** A narrator who is nobody in the story.
+- **Confidence:** Undecided; low for identity within the story. Missing: a self-reference.
+- **Allowed scope of generalization:** No statement on イレイナ may use the voice of this chapter.
+
+### WW-X-2419 — The witch who refused part-timer C (WW-SUB-440) and WW-SUB-001
+
+- **Units:** WW-U-2404.
+- **Relation type:** POSSIBLE_SAME_REFERENT; name tier.
+- **Exact identity or analogy evidence:** Grey hair and travel, in the narrator's report of his story 〔V08 s022.b0076〕.
+- **Meaningful variation:** The narrator names イレイナ in the same chapter and not here.
+- **Counterinstances:** No such courtship was found in the volumes read.
+- **Competing grouping:** Another witch of this appearance 〔V04 s014.b0159–0163〕.
+- **Confidence:** Medium to high (hair and status).
+- **Allowed scope of generalization:** This pair only.
+
+### WW-X-2420 — サヤ's witch (WW-SUB-441) and アムネシア's helper (WW-SUB-442)
+
+- **Units:** WW-U-2404; V01 chapter 1, V04 chapter 10.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (b); name tier. The row stands on WW-X-2415 and on V04 chapter 10, not on this unit alone. The journey tier is UNRESOLVED. Disposition CONFIRM of the critical review; WW-R-2413.
+- **Exact identity or analogy evidence:** The narration names the first and withholds the second 〔V08 s022.b0033–0034〕. The event is the way home of a girl who loses her memory day by day, with a travelling witch 〔V08 s022.b0015–0016〕; V04 gives it to イレイナ by name 〔V04 s028.b0087〕〔V04 s028.b0243〕. For サヤ's witch the name stands in the narration of V08.
+- **Meaningful variation:** The two women suspect it and do not ask 〔V08 s024.b0212–0213〕.
+- **Counterinstances:** None found at the name tier.
+- **Competing grouping:** Two of the several “I” of V03 chapter 14, which bears on the journey tier.
+- **Confidence:** Very high, on the condition of WW-X-2415.
+- **Allowed scope of generalization:** Name tier only.
+
+### WW-X-2421 — サヤ's witch (WW-SUB-441) and WW-SUB-001
+
+- **Units:** WW-U-2404; V01 chapter 1.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (a); name tier. The journey tier is UNRESOLVED. Disposition CONFIRM of the critical review; WW-R-2414.
+- **Exact identity or analogy evidence:** Name in the narration, with the teaching of サヤ in the country of mages 〔V08 s022.b0012〕〔V08 s022.b0033〕〔V01 s009.b0502–0505〕.
+- **Meaningful variation:** Absent from the story.
+- **Counterinstances:** None found.
+- **Competing grouping:** None at the name tier.
+- **Confidence:** Very high.
+- **Allowed scope of generalization:** Name tier only.
+
+### WW-X-2422 — The narrator of chapter 5 (WW-SUB-443) and WW-SUB-001
+
+- **Units:** WW-U-2405; earlier volumes.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (a); name tier. Disposition CONFIRM of the critical review; WW-R-2415.
+- **Exact identity or analogy evidence:** Name in speech 〔V08 s025.b0144〕 with knowledge of アヴィリア's past 〔V08 s025.b0104〕.
+- **Meaningful variation:** The witch name is missing.
+- **Counterinstances:** None found.
+- **Competing grouping:** None at the name tier.
+- **Confidence:** Very high.
+- **Allowed scope of generalization:** Name tier only.
+
+### WW-X-2423 — The narrators of chapters 5 and 2, one line of experience
+
+- **Units:** WW-U-2402, WW-U-2405.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (b); journey tier, for these two units only. Disposition CONFIRM of the critical review; WW-R-2416.
+- **Exact identity or analogy evidence:** The other day, by chance, she lost the constitution that rejects cats 〔V08 s025.b0015〕; that is told of herself by the narrator of chapter 2 〔V08 s014.b0397–0399〕.
+- **Meaningful variation:** Later in the chapter she still speaks of that constitution as hers 〔V08 s025.b0214〕.
+- **Counterinstances:** The sentence just named speaks of the constitution as present. It may be a joke, a slip or a remnant, and stays as counterevidence.
+- **Competing grouping:** Tellers who share a past 〔V03 s032.b0531–0533〕.
+- **Confidence:** Very high. The event is single, accidental and recent, and it is told by the person whose body it changed.
+- **Allowed scope of generalization:** This pair of units only. Nothing follows for another volume.
+
+### WW-X-2424 — アヴィリア of chapter 5 and WW-SUB-283
+
+- **Units:** WW-U-2405; V04 chapter 10, V05 chapter 6.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (a); name tier. Disposition CONFIRM of the critical review; WW-R-2417.
+- **Exact identity or analogy evidence:** Name, エスト (Esuto), sister アムネシア, search for a home, her ending 〈なのです〉 〔V08 s025.b0098–0104〕〔V04 s028.b0261–0263〕.
+- **Meaningful variation:** None that bears on the name.
+- **Counterinstances:** None found.
+- **Competing grouping:** None found.
+- **Confidence:** Very high.
+- **Allowed scope of generalization:** Name tier only.
+
+### WW-X-2425 — The deed in the newspaper and the capture of the gang
+
+- **Units:** WW-U-2404, WW-U-2405.
+- **Relation type:** SAME_EVENT_RETOLD. Disposition CONFIRM of the critical review; WW-R-2418.
+- **Exact identity or analogy evidence:** Two persons, an evil organisation destroyed in this country at the time of the campaign 〔V08 s025.b0562–0565〕〔V08 s024.b0182〕.
+- **Meaningful variation:** The paper calls both mages and knows nothing of the shot.
+- **Counterinstances:** The variation just named.
+- **Competing grouping:** Another capture in the same country at the same time.
+- **Confidence:** Very high.
+- **Allowed scope of generalization:** This event only.
+
+### WW-X-2426 — The narrator of chapter 5 and the narrators who met アヴィリア, ユーリィ and シャロン
+
+- **Units:** WW-U-2405; V04, V07.
+- **Relation type:** UNRESOLVED; journey tier.
+- **Exact identity or analogy evidence:** She remembers having met them 〔V08 s025.b0104〕〔V08 s025.b0567〕.
+- **Meaningful variation:** No detail that only one narrator could have.
+- **Counterinstances:** None found.
+- **Competing grouping:** Tellers who share a past.
+- **Confidence:** Undecided. Missing: an event that differs among them.
+- **Allowed scope of generalization:** None.
+
+### WW-X-2427 — The café that barred ユーリィ and the shop of ココ
+
+- **Units:** WW-U-2404, WW-U-2405.
+- **Relation type:** POSSIBLE_SAME_REFERENT (place).
+- **Exact identity or analogy evidence:** A maid with cat ears, a heart in ketchup 〔V08 s020.b0051–0054〕〔V08 s025.b0052〕〔V08 s025.b0262〕; the same country.
+- **Meaningful variation:** The name of the shop is not given in chapter 4.
+- **Counterinstances:** A country fond of themed cafés.
+- **Competing grouping:** Another such shop.
+- **Confidence:** Medium to high.
+- **Allowed scope of generalization:** This pair only.
+
+### WW-X-2428 — The two in the newspaper picture, and ユーリィ (WW-SUB-237) and シャロン (WW-SUB-394)
+
+- **Units:** WW-U-2404, WW-U-2405.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (b), through the event of WW-X-2425; name tier. Disposition CONFIRM of the critical review; WW-R-2419.
+- **Exact identity or analogy evidence:** Two whom she has met before 〔V08 s025.b0567〕; the deed of chapter 4 〔V08 s024.b0182〕.
+- **Meaningful variation:** Unnamed in chapter 5; called mages.
+- **Counterinstances:** None found.
+- **Competing grouping:** Two other captors.
+- **Confidence:** Very high; depends on WW-X-2425.
+- **Allowed scope of generalization:** Name tier only.
+
+### WW-X-2429 — The narrator of chapter 6 (WW-SUB-447) and WW-SUB-001
+
+- **Units:** WW-U-2406; earlier volumes.
+- **Relation type:** POSSIBLE_SAME_REFERENT; name tier.
+- **Exact identity or analogy evidence:** Name in the mouths of two persons, with hair and calling 〔V08 s028.b0027〕〔V08 s030.b0262〕.
+- **Meaningful variation:** The chapter exchanges names, though not hers.
+- **Counterinstances:** The rule that (a) alone does not confirm where names are the device.
+- **Competing grouping:** A witch who bears the name falsely; nothing points to it.
+- **Confidence:** Very high. Not confirmed (reviewer: KEEP_POSSIBLE): the rule speaks of the chapter and not of the person, and nothing else in the unit excludes another bearer.
+- **Allowed scope of generalization:** Name tier only.
+
+### WW-X-2430 — The narrator of chapter 6 and those of chapters 2, 3 and 5
+
+- **Units:** WW-U-2402, WW-U-2403, WW-U-2405, WW-U-2406.
+- **Relation type:** UNRESOLVED; journey tier.
+- **Exact identity or analogy evidence:** Poor supper, matches, bargaining 〔V08 s028.b0033–0061〕; no event of another chapter.
+- **Meaningful variation:** None that decides.
+- **Counterinstances:** None found.
+- **Competing grouping:** Tellers who share a past.
+- **Confidence:** Undecided. Missing: a shared event.
+- **Allowed scope of generalization:** None.
+
+### WW-X-2431 — The comet in chapters 1 and 6
+
+- **Units:** WW-U-2401, WW-U-2406.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (b), for the object only. That both chapters wait for the same return stays POSSIBLE_SAME_REFERENT (event). Disposition CONFIRM of the critical review; WW-R-2420.
+- **Exact identity or analogy evidence:** A comet with a period of twenty-two years, expected soon 〔V08 s011.b0015〕〔V08 s028.b0207〕.
+- **Meaningful variation:** A pamphlet there, hearsay here.
+- **Counterinstances:** None found.
+- **Competing grouping:** Another return of the same comet.
+- **Confidence:** Very high for the object; high for the same return.
+- **Allowed scope of generalization:** These units, and chapter 7 through WW-X-2432.
+
+### WW-X-2432 — The comet of chapters 1, 6 and 7
+
+- **Units:** WW-U-2401, WW-U-2406, WW-U-2407.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (b), for the object only. That it is the same return stays POSSIBLE_SAME_REFERENT (event). Disposition CONFIRM of the critical review; WW-R-2421.
+- **Exact identity or analogy evidence:** Period of twenty-two years in all three 〔V08 s011.b0015〕〔V08 s028.b0207〕〔V08 s032.b0213〕.
+- **Meaningful variation:** Pamphlet, hearsay, goods and sight.
+- **Counterinstances:** None found.
+- **Competing grouping:** Another return for one of the chapters.
+- **Confidence:** Very high for the object. Same return: chapters 1 and 7 very high, chapters 6 and 7 high.
+- **Allowed scope of generalization:** These units.
+
+### WW-X-2433 — フラン of chapter 7 and WW-SUB-003
+
+- **Units:** WW-U-2407; V01 chapter 9 and later units.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (a) and (c); name tier. Disposition CONFIRM of the critical review; WW-R-2422.
+- **Exact identity or analogy evidence:** Name, witch name, teacher of イレイナ 〔V08 s034.b0057–0062〕〔V08 s034.b0546–0549〕〔V01 s019.b0319〕.
+- **Meaningful variation:** Birth and beginnings differ from V05 (WW-X-2442).
+- **Counterinstances:** The difference just named; it bears on the story and not on the bearer of the name.
+- **Competing grouping:** None at the name tier.
+- **Confidence:** Very high.
+- **Allowed scope of generalization:** Name tier only.
+
+### WW-X-2434 — The narrator of the white sections (WW-SUB-453) and WW-SUB-001
+
+- **Units:** WW-U-2407; earlier volumes.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (a); name tier. Disposition CONFIRM of the critical review; WW-R-2423.
+- **Exact identity or analogy evidence:** Name and witch name, with the Witch of Stardust as teacher 〔V08 s032.b0259〕〔V08 s034.b0048〕〔V08 s034.b0062〕.
+- **Meaningful variation:** None that bears on the name.
+- **Counterinstances:** None found.
+- **Competing grouping:** None at the name tier.
+- **Confidence:** Very high.
+- **Allowed scope of generalization:** Name tier only.
+
+### WW-X-2435 — The narrators of chapters 7 and 2, one line of experience
+
+- **Units:** WW-U-2402, WW-U-2407.
+- **Relation type:** POSSIBLE_SAME_REFERENT; journey tier.
+- **Exact identity or analogy evidence:** An undying mage in her diary 〔V08 s034.b0230〕; マトリシカ (Matorishika), who cannot die and has learnt magic 〔V08 s012.b0054〕〔V08 s014.b0179–0182〕.
+- **Meaningful variation:** One line, no name, reported by フラン.
+- **Counterinstances:** None found.
+- **Competing grouping:** Tellers who share a past 〔V03 s032.b0531–0533〕; another undying person.
+- **Confidence:** Very high. Not confirmed (reviewer: KEEP_POSSIBLE): the line has no name, is reported by フラン, and stands beside persons whom no chapter shows.
+- **Allowed scope of generalization:** This pair of units only.
+
+### WW-X-2436 — The narrator of chapter 7 and those of chapters 3, 5 and 6
+
+- **Units:** WW-U-2403, WW-U-2405, WW-U-2406, WW-U-2407.
+- **Relation type:** UNRESOLVED; journey tier.
+- **Exact identity or analogy evidence:** The diary names a friend and an adventurer that cannot be placed 〔V08 s034.b0230〕.
+- **Meaningful variation:** None that decides.
+- **Counterinstances:** None found.
+- **Competing grouping:** Tellers who share a past.
+- **Confidence:** Undecided. Missing: an event of those chapters.
+- **Allowed scope of generalization:** None.
+
+### WW-X-2437 — The farewell in V01 and in chapter 7
+
+- **Units:** WW-U-2407; V01 chapter 14.
+- **Relation type:** FORMAL_RHYME, marked by the text itself.
+- **Exact identity or analogy evidence:** The same words; the narration says that they were her teacher's 〔V08 s034.b0480–0481〕〔V01 s031.b0323〕.
+- **Meaningful variation:** Speaker and hearer have changed places.
+- **Counterinstances:** The traveller of chapter 6 says the first half 〔V08 s030.b0233〕.
+- **Competing grouping:** A common phrase.
+- **Confidence:** Very high for the echo.
+- **Allowed scope of generalization:** These two scenes; WW-C-2415.
+
+### WW-X-2438 — The travelling witch (WW-SUB-454) and the master of V05 (WW-SUB-308)
+
+- **Units:** WW-U-2407; V05 chapter 4.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (b); a person without a name. Disposition CONFIRM of the critical review; WW-R-2424.
+- **Exact identity or analogy evidence:** The master with whom フラン was travelling when she met her younger fellow disciple 〔V08 s034.b0576〕〔V05 s015.b0055–0109〕.
+- **Meaningful variation:** Here a described appearance; no name in either.
+- **Counterinstances:** The two accounts of the beginning (WW-X-2442) concern how フラン came to her and not who she is.
+- **Competing grouping:** Two masters one after another; フラン speaks of one 〔V08 s034.b0570–0576〕.
+- **Confidence:** Very high. It stands or falls with WW-X-2441, since both rest on one event.
+- **Allowed scope of generalization:** This person, who stays without a name. Nothing on kinship follows.
+
+### WW-X-2439 — The travelling witch (WW-SUB-454) and the teacher of V03 chapter 12 (WW-SUB-213)
+
+- **Units:** WW-U-2407; V03 chapter 12.
+- **Relation type:** POSSIBLE_SAME_REFERENT; person.
+- **Exact identity or analogy evidence:** Grey hair, status, teacher of フラン 〔V08 s032.b0087〕〔V03 s028.b0061〕〔V03 s028.b0071–0072〕.
+- **Meaningful variation:** None that decides.
+- **Counterinstances:** The ten-odd years counted there 〔V03 s028.b0147〕 strain with the twenty-two years.
+- **Competing grouping:** Another teacher.
+- **Confidence:** High. WW-X-1517 asks the same question of the same person, since WW-X-2438 is confirmed, and is brought to the same strength (WW-R-2402).
+- **Allowed scope of generalization:** This pair only.
+
+### WW-X-2440 — The travelling witch (WW-SUB-454) and the mother of イレイナ (WW-SUB-026)
+
+- **Units:** WW-U-2407; V03 chapter 7; WW-X-1518, WW-X-0944 and WW-X-1559.
+- **Relation type:** POSSIBLE_SAME_REFERENT; person.
+- **Exact identity or analogy evidence:** Likeness seen by the girl and denied by イレイナ 〔V08 s034.b0336–0339〕〔V08 s034.b0514〕. In V05 the grown フラン calls her master very like イレイナ in strength, cleverness and greed for money 〔V05 s029.b0484–0485〕; both times it is フラン who raises the likeness. In V05 the narration of イレイナ follows it up, in suppositions only 〔V05 s029.b0489–0493〕; in V08 she denies it. The chain of earlier rows: the master of V05 and the recipient of the letter, WW-SUB-172 (WW-X-1518); that recipient, whose daughter is イレイナ 〔V03 s019.b0008〕, and the mother (WW-X-0944); master and mother (WW-X-1559).
+- **Meaningful variation:** The chapter states no kinship.
+- **Counterinstances:** The denials; no name. The years leave a narrow span: the witch leaves twenty-two years before 〔V08 s032.b0213〕〔V08 s034.b0573–0576〕, the town was left before イレイナ was born 〔V08 s032.b0235〕, the witch then travels for some years with フラン 〔V08 s034.b0576〕, and イレイナ is eighteen already in V03 〔V03 s025.b0111〕. The span is narrower the longer she has travelled since.
+- **Competing grouping:** Mere likeness.
+- **Confidence:** Medium to high at most, not above WW-X-1518 [suspected outside knowledge]. S-RECUR proposed confirmation; the reviewer rejects it.
+- **Allowed scope of generalization:** This pair only; no sentence on イレイナ's family may rest on it.
+
+### WW-X-2441 — The younger fellow disciple and シーラ (WW-SUB-220)
+
+- **Units:** WW-U-2407; V05 chapter 4.
+- **Relation type:** SAME_REFERENT_CONFIRMED under (b); name tier, through the event of WW-X-2438. Disposition CONFIRM of the critical review; WW-R-2425.
+- **Exact identity or analogy evidence:** Met on the travels of フラン and her master 〔V08 s034.b0576〕; in V05 the master takes シーラ on the road as the younger fellow disciple 〔V05 s015.b0105–0109〕.
+- **Meaningful variation:** Unnamed here; the event supplies the person.
+- **Counterinstances:** None found.
+- **Competing grouping:** A further disciple.
+- **Confidence:** Very high. It stands or falls with WW-X-2438.
+- **Allowed scope of generalization:** This pair only.
+
+### WW-X-2442 — How フラン became a disciple, in V05 and V08
+
+- **Units:** WW-U-2407; V05 chapter 4.
+- **Relation type:** UNRESOLVED; contradiction as told.
+- **Exact identity or analogy evidence:** Asks on the day she flees, had never met a mage 〔V08 s032.b0095〕〔V08 s034.b0570〕; in V05 a home without a witch, failed examinations, taken along in passing 〔V05 s019.b0002–0004〕〔V05 s019.b0062〕.
+- **Meaningful variation:** Speaker and hearer: there to シーラ, here to nobody 〔V08 s032.b0004〕.
+- **Counterinstances:** Both accounts are フラン's own.
+- **Competing grouping:** A harmless version for シーラ; an adopted home; disagreement of the volumes.
+- **Confidence:** Undecided. Missing: a sentence that refers to the other account.
+- **Allowed scope of generalization:** No biography may join the two.
+
+### WW-X-2443 — The person フラン wanted to see at all costs, and イレイナ
+
+- **Units:** WW-U-2407; V01 chapter 9.
+- **Relation type:** POSSIBLE_SAME_REFERENT; person.
+- **Exact identity or analogy evidence:** A wish on coming to ロベッタ (Robetta) 〔V01 s021.b0012〕; years of looking forward 〔V08 s034.b0553–0554〕.
+- **Meaningful variation:** None that decides.
+- **Counterinstances:** None found.
+- **Competing grouping:** Her master (WW-X-0313).
+- **Confidence:** Low to medium.
+- **Allowed scope of generalization:** This pair only.
+
+### WW-X-2444 — The newcomer and the singer in the visions, and the sister of the orphanage (WW-SUB-455)
+
+- **Units:** WW-U-2407.
+- **Relation type:** POSSIBLE_SAME_REFERENT; person.
+- **Exact identity or analogy evidence:** A newcomer asks for the orphanage 〔V08 s034.b0160〕; a woman sings with children there 〔V08 s032.b0249–0252〕; the sister had moved to the country 〔V08 s032.b0028〕.
+- **Meaningful variation:** No name, no looks in common.
+- **Counterinstances:** None found.
+- **Competing grouping:** Other women of the orphanage.
+- **Confidence:** Low to medium.
+- **Allowed scope of generalization:** This chapter only.
+
+### WW-X-2445 — A teacher who has met her pupil in another time and conceals it
+
+- **Units:** WW-U-2407; V07 chapter 9.
+- **Relation type:** SITUATION_VARIATION; no identity is claimed by this row.
+- **Exact identity or analogy evidence:** In V07 the grown イレイナ has sent her pupil into the past with the order to keep silent, and the pupil finds that the teacher of the past would believe her 〔V07 s035.b0146〕〔V07 s035.b0151–0156〕. In V08 the grown フラン has kept silent for years about the week in the ruin 〔V08 s034.b0553–0559〕. Both times the silent teacher is called 〈性悪〉 (ill-natured) 〔V07 s035.b0155〕〔V08 s034.b0558〕.
+- **Meaningful variation:** イレイナ is the teacher in V07 and the pupil in V08. In V07 the one who mocks the unknown teacher is that teacher herself, earlier; in V08 the reproach is returned at once 〔V08 s034.b0559〕.
+- **Counterinstances:** Two cases only. In V08 both have kept silent, each for a time; in V07 the pupil keeps the order only in part.
+- **Competing grouping:** Any story of travel through time needs somebody who knows more.
+- **Confidence:** Medium that the second case answers the first; high for the likeness of situation.
+- **Allowed scope of generalization:** These two scenes. No rule on teachers in the series.

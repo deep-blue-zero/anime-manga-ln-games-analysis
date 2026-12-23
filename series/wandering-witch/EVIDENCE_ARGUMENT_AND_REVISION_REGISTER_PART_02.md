@@ -3,14 +3,14 @@ title: "Wandering Witch — Evidence, Argument and Revision Register, Part 2: Re
 artifact_id: WW_ARGUMENT_REGISTER_PART_02
 part_of: WW_ARGUMENT_REGISTER
 artifact_type: evidence_argument_revision_register
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Full revision rows (WW-R) of all volumes and of the checkpoint WW-CP-01, with the authority of the whole register; schemas, claims, forecasts, the index and the history are in the main file"
-source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004), WW-MAIN-V05 (WW-WV-0005), WW-MAIN-V06 (WW-WV-0006) and WW-MAIN-V07 (WW-WV-0007) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 08–25 and the 2014 Upper and Lower editions unadmitted"
+source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004), WW-MAIN-V05 (WW-WV-0005), WW-MAIN-V06 (WW-WV-0006), WW-MAIN-V07 (WW-WV-0007) and WW-MAIN-V08 (WW-WV-0008) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 09–25 and the 2014 Upper and Lower editions unadmitted"
 created: 2026-12-23
 last_updated: 2026-12-23
 ---
@@ -2348,3 +2348,291 @@ WW-R-1501 to WW-R-1525 come from WW-MAIN-V05 (WW-TX-0005). WW-R-1501 to 1506 add
 - **Affected atlas, persona, study and model routes:** WW-OE-1841 in the index of open endpoints in the atlas.
 - **Propagation status:** Written in LOOKING_BACK, in the record of the integration. Copied into the cumulative registers when the volume is closed. In the field for the addition, the matter of looking down was added. Copied on 2026-12-23 (closeout of WW-TX-0007).
 - **Reviewer and date:** The independent critical review ruled that it stands, 2026-12-23 (questions 14, 23). Written by the principal.
+
+*Added 2026-12-23 (WW-TX-0008).* WW-R-2401 to 2426 come from WW-MAIN-V08. WW-R-2401 raises WW-X-2117 and WW-X-2101; WW-R-2402 raises WW-X-1517 and adds material to WW-SUB-308, WW-X-0313, 0986, 1559 and 2113; WW-R-2403 to 2405 give new versions of WW-C-9002, 1824 and 1825; WW-R-2406 closes WW-OE-0696 at the name tier; WW-R-2407 to 2425 confirm nineteen V08 edges; WW-R-2426 closes WW-OE-0489 at the name tier. The edges are in [part 2 of the atlas](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md). The rows are mechanical copies of section I of the [V08 reading](readings/WW_MAIN_V08_READING.md); only the date of copying was added to the field Propagation status. The letters C, D, E, F and J in them are sections of that reading, and “annex L” is section L of the [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md). The review dispositions are in section 6 of the [transaction record](transactions/WW-TX-0008/WW_TX_0008_TRANSACTION_RECORD.md), and the question numbers are those of the list put to the reviewer, which stands in the same record.
+
+### WW-R-2401 — WW-X-2117 and WW-X-2101 raised to high
+
+- **Former version, formulation and boundary:** WW-X-2117 (the narrator of V07 chapter 6, WW-SUB-412, and WW-SUB-001, name tier) and WW-X-2101 (the narrator of V07 chapter 1, WW-SUB-391, and WW-SUB-001, name tier). Both POSSIBLE_SAME_REFERENT, medium. To the end of V07.
+- **Transition:** REVISE. It rests on WW-X-2408, which the review keeps as possible, high.
+- **Revised formulation:** POSSIBLE_SAME_REFERENT, high, name tier. The narrator of V08 chapter 2, who is named イレイナ, knows the very old former mage of a country near by and one of the dragon people who has slept for most of four hundred years. The narrator of V07 chapter 6 brought two such persons together. To WW-X-2118 (journey tier) a note is added that the link reaches V08 chapter 2 and no further; its type stays UNRESOLVED. WW-X-2101 goes to high as well, since WW-X-2103 confirms that the narrators of V07 chapters 1 and 6 are one person, so that both rows ask one question. The support comes from V08; WW-X-2103 only carries it from one chapter to the other. In WW-X-2102 and WW-X-2118 the remark that the name tier is medium is brought up to date; both stay UNRESOLVED.
+- **Decisive evidence:** 〔V08 s014.b0460–0467〕〔V07 s025.b0041–0043〕〔V07 s025.b0408–0420〕.
+- **Competing interpretation disposition:** Neither person is named in V08, and long life is common among the elves of V07 〔V07 s025.b0232〕. Two such persons known to one traveller make chance unlikely; that is why the row goes to high and not to confirmed.
+- **Affected atlas, persona, study and model routes:** WW-X-2101, WW-X-2102, WW-X-2117 and WW-X-2118 in the atlas; WW-SUB-391 and WW-SUB-412 in the persona ledger; WW-C-1824, WW-C-1825 and WW-C-2117 (the weight of WW-U-2106).
+- **Propagation status:** Written in the reading. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Accepted by the independent critical review as worded, 2026-12-23 (question 13); WW-X-2101 and 2102 added by the closure check (A-02). Written by the principal.
+
+### WW-R-2402 — Material on フラン's master added to six rows, and WW-X-1517 raised to high
+
+- **Former version, formulation and boundary:** WW-SUB-308, WW-X-0313 (low to medium), WW-X-0986 (medium), WW-X-1517 (medium), WW-X-1559 (medium to high) and WW-X-2113 (high). To the end of V07.
+- **Transition:** REVISE for WW-X-1517, PRESERVE for the other five.
+- **Revised formulation:** WW-X-1517 (the master of V05 and the teacher of V03 chapter 12) goes from medium to high; its type stays POSSIBLE_SAME_REFERENT. The master of V05 is the travelling witch of V08 (WW-X-2438, confirmed), so that WW-X-1517 and WW-X-2439 ask one question and must have one strength. The new ground is her hair: grey, as that of the teacher in V03. V08 is the first to describe it; in V05 the narrator only supposes it 〔V05 s029.b0491〕. The strain of the years remains 〔V03 s028.b0147〕. Type, strength and scope of the other five are unchanged. To WW-SUB-308 is added what the text of V08 says of her appearance: pale grey hair, eyes of lapis blue and a star-shaped brooch; to the girl she seems to be past twenty, and her exact age cannot be told. To WW-X-0313 is added a rival, that the person whom フラン wanted to see at all costs was イレイナ (WW-X-2443). To WW-X-1559 is added that the girl フラン finds this witch very like イレイナ, who denies it; the likeness as such stands in that row already, from V05 〔V05 s029.b0484–0485〕, and both times it is フラン who raises it; in V05 the narration of イレイナ follows it up, in suppositions only 〔V05 s029.b0489–0493〕. To WW-X-1559 and WW-X-0986 is added a counterinstance, the years: she leaves twenty-two years before the present of V08, the town was left before イレイナ was born, and she then travels for some years with フラン, while イレイナ is eighteen already in V03; a narrow span is left for the birth of a daughter who is イレイナ [suspected outside knowledge]. To WW-X-2113 is added that a likeness to イレイナ is told of the master of V05, in V05 itself 〔V05 s029.b0484–0485〕 and again in V08 〔V08 s034.b0336–0339〕.
+- **Decisive evidence:** 〔V08 s032.b0087〕〔V03 s028.b0071〕〔V08 s034.b0336–0339〕〔V08 s034.b0514〕〔V08 s034.b0570〕〔V08 s034.b0576〕〔V05 s029.b0484–0491〕; for the years 〔V08 s032.b0213〕〔V08 s032.b0235〕〔V03 s025.b0111〕.
+- **Competing interpretation disposition:** Likeness shows neither kinship nor identity. A second grey-haired teacher of フラン is not excluded, so that WW-X-1517 is not confirmed.
+- **Affected atlas, persona, study and model routes:** The six rows; WW-X-2439; WW-OE-0397, WW-OE-1517, WW-OE-1548. The portraits of WW-SUB-003 and WW-SUB-308 are not edited; the points are in the [transaction record](transactions/WW-TX-0008/WW_TX_0008_TRANSACTION_RECORD.md).
+- **Propagation status:** Written in the reading. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Accepted with changes by the independent critical review, 2026-12-23 (questions 15, 16). The changes are the strength of WW-X-1517 and the years; both are carried out here. The clauses on V05 chapter 9 were added after the last check of the consistency reader (C-01); no strength changes through them. Written by the principal.
+
+### WW-R-2403 — WW-C-9002 revised to v4: tested on V08, two kinds added, one rule of counting for all named narrators
+
+- **Former version, formulation and boundary:** WW-C-9002.v3. Medium. From V01 to the end of V07.
+- **Transition:** REVISE.
+- **Revised formulation:** The scope is extended to V08. Two false reports with knowledge remain the count. Added are the sentence that is false by one use of a name and exact by another, and the correction of a named narrator by a second one. The rule of counting is changed: v3 kept the segments of フラン in V07 chapter 4 and of アルテ in V07 chapter 7 for comparison, v4 counts every narrator who has a name. The reason is that the claim speaks of narrators who have a name, that フラン in V08 chapter 7 is one, and that v3 itself drew on V07 chapter 9, which アルテ tells in part 〔V07 s035.b0146–0156〕. The sentence of v3 that reports on the narrator's own knowledge can sometimes not be told from withholding had dropped out of the text before the review and stands again. Confidence and discriminator are unchanged. The full text is WW-C-9002.v4. By the same rule V05 chapter 4, told by フラン, belongs to the units; it is named there as not yet gone through.
+- **Decisive evidence:** 〔V08 s030.b0091〕〔V08 s030.b0370–0373〕; 〔V08 s034.b0175〕〔V08 s034.b0261〕〔V08 s034.b0267〕.
+- **Competing interpretation disposition:** If the summary of the mornings is taken strictly, it reports a habit that did not hold on two days, and the discriminator is touched. It is not counted, because a summary promises no single day. If the stabbing is counted by the names of birth, it is a third false report with knowledge, and the count of two falls while the discriminator is still not met, since the act took place.
+- **Affected atlas, persona, study and model routes:** WW-C-9002.v3 in the register of claims. WW-C-2411, WW-C-2414. The way WW-F-1808 and WW-F-2111 are counted.
+- **Propagation status:** Written in the reading. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Independent critical review, 2026-12-23 (question 22; finding R-01): no case of V08 meets the discriminator; the unannounced change of the counting rule and the dropped sentence were objected to. Both are answered here. Written by the principal.
+
+### WW-R-2404 — WW-C-1824 revised to v3: scope extended to V08; the printed condition met once, a sharper one set from V09
+
+- **Former version, formulation and boundary:** WW-C-1824.v2. High as narration, low as personality. V06 and V07.
+- **Transition:** REVISE.
+- **Revised formulation:** Chapters 2, 5 and 6 of V08 are added. The condition of v2, that the narrator names what was withheld, is met as printed for the circumstances in V08 chapter 5. A sharper condition, that it be met for the decisive fact, begins with V09. The full text is WW-C-1824.v3.
+- **Decisive evidence:** 〔V08 s014.b0391–0394〕〔V08 s025.b0382〕〔V08 s030.b0356–0361〕.
+- **Competing interpretation disposition:** That the announcement in chapter 5 does not count, because it leaves out what is decisive, was the view of the text before the review; it changed the condition after the hit and is given up. What follows from the hit is a narrator who can play openly with what she holds back, shown in one chapter.
+- **Affected atlas, persona, study and model routes:** WW-C-1824.v2 in the register of claims; WW-C-2407, a special case.
+- **Propagation status:** Written in the reading. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Accepted with the change on the condition by the independent critical review, 2026-12-23 (question 23; finding R-34). Written by the principal.
+
+### WW-R-2405 — WW-C-1825 revised to v3: scope extended to V08
+
+- **Former version, formulation and boundary:** WW-C-1825.v2. Medium. V06 and V07.
+- **Transition:** REVISE.
+- **Revised formulation:** Chapters 2, 5, 6 and 7 of V08 are added. The last sentence of the proposition now names profit beside harm. The full text is WW-C-1825.v3.
+- **Decisive evidence:** 〔V08 s030.b0165–0167〕〔V08 s034.b0132〕〔V08 s034.b0276–0278〕〔V08 s014.b0438–0452〕.
+- **Competing interpretation disposition:** That the light reasons are simply true remains possible for each case but that of the nights, where another narrator saw what she did.
+- **Affected atlas, persona, study and model routes:** WW-C-1825.v2 in the register of claims; WW-C-2414, WW-C-2418.
+- **Propagation status:** Written in the reading. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Accepted by the independent critical review, 2026-12-23 (question 24). Written by the principal.
+
+### WW-R-2406 — State of WW-OE-0696 set to CLOSED_BY_LATER_DISCLOSURE at the name tier
+
+- **Former version, formulation and boundary:** WW-OE-0696 (whether the constitution that rejects cats, and the plan to avoid cats, are spoken of later). OPEN. To the end of V07.
+- **Transition:** REVISE. It rests on WW-X-2404 and WW-X-2422, which the review confirmed at the name tier.
+- **Revised formulation:** CLOSED_BY_LATER_DISCLOSURE, name tier. The bearer of the same name says in V08 that the reaction has vanished and that from now on she need not be on her guard with cats. The row asks whether reaction and plan are spoken of later, and both are. Whether she is the one who made the plan in V02 stays open at the journey tier, and no sentence says that the reaction will not return (WW-OE-2406).
+- **Decisive evidence:** 〔V02 s033.b0084〕〔V08 s014.b0397–0399〕〔V08 s025.b0015〕; between them 〔V06 s028.b0177–0178〕〔V06 s028.b0192〕.
+- **Competing interpretation disposition:** Another bearer of the name with the same constitution. At the journey tier this stays possible and is noted with the row.
+- **Affected atlas, persona, study and model routes:** WW-OE-0696 in the index of open endpoints in the atlas; WW-OE-2406.
+- **Propagation status:** Written in the reading. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** The independent critical review, 2026-12-23 (question 25): the row may close at the name tier, with a note on the journey tier. Written by the principal.
+
+### WW-R-2407 — WW-X-2404 set to SAME_REFERENT_CONFIRMED (the narrator of chapter 2, name tier)
+
+- **Former version, formulation and boundary:** WW-X-2404. Before the review proposed as SAME_REFERENT_CONFIRMED, very high; not confirmed.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED. Name tier only. The journey tier stays UNRESOLVED as WW-X-2405.
+- **Decisive evidence:** Name and witch name in her own mouth 〔V08 s012.b0080〕 and in the guard's 〔V08 s012.b0122〕.
+- **Competing interpretation disposition:** A second Witch of Ash with the name イレイナ. V03 chapter 14 supplies such persons for the journey tier only; nothing in the chapter suggests one.
+- **Affected atlas, persona, study and model routes:** D chapter 2, E 3, F 1; WW-R-2406. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 1). Written by the principal.
+
+### WW-R-2408 — WW-X-2413 set to SAME_REFERENT_CONFIRMED (サヤ (Saya) of chapter 4)
+
+- **Former version, formulation and boundary:** WW-X-2413. Before the review proposed as SAME_REFERENT_CONFIRMED, very high; not confirmed.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED. Name tier only.
+- **Decisive evidence:** The name with her master, the Witch of the Dark Night 〔V08 s018.b0004〕, and with the lesson from a grey-haired witch in the country of mages 〔V08 s022.b0012〕〔V01 s009.b0502–0506〕.
+- **Competing interpretation disposition:** Another mage of this name; none was found who had this lesson.
+- **Affected atlas, persona, study and model routes:** D chapter 4, E 3; WW-SUB-002. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 7). Written by the principal.
+
+### WW-R-2409 — WW-X-2414 set to SAME_REFERENT_CONFIRMED (シーラ (Shīra) of chapter 4)
+
+- **Former version, formulation and boundary:** WW-X-2414. Before the review proposed as SAME_REFERENT_CONFIRMED, very high; not confirmed.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED. Name tier only.
+- **Decisive evidence:** Name, witch name and disciple 〔V08 s018.b0004〕, the pipe 〔V08 s018.b0005〕.
+- **Competing interpretation disposition:** That she says 〈私〉 here 〔V08 s020.b0006〕 and 〈あたし〉 in V05 〔V05 s015.b0027〕 is a matter of presentation and excludes nobody.
+- **Affected atlas, persona, study and model routes:** D chapter 4, E 3; WW-SUB-220. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 7). Written by the principal.
+
+### WW-R-2410 — WW-X-2415 set to SAME_REFERENT_CONFIRMED (アムネシア (Amuneshia) of chapter 4)
+
+- **Former version, formulation and boundary:** WW-X-2415. Before the review proposed as SAME_REFERENT_CONFIRMED, very high; not confirmed.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED. Name tier only.
+- **Decisive evidence:** The name 〔V08 s020.b0104〕 with the daily loss of memory, the way home with a witch, the sister, the uniform of her order 〔V08 s022.b0015–0018〕.
+- **Competing interpretation disposition:** Another person of the same name and history; none was found.
+- **Affected atlas, persona, study and model routes:** D chapter 4, E 3; WW-SUB-235; WW-X-2420, which rests on this row. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 7). Written by the principal.
+
+### WW-R-2411 — WW-X-2416 set to SAME_REFERENT_CONFIRMED (ユーリィ (Yūri) of chapter 4)
+
+- **Former version, formulation and boundary:** WW-X-2416. Before the review proposed as SAME_REFERENT_CONFIRMED, very high; not confirmed.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED. Name tier only.
+- **Decisive evidence:** The name with the criminal organisation that she has left, the coffee and its result, and the wish to pass for hard-boiled 〔V08 s020.b0031–0042〕〔V04 s012.b0143〕; the way to the country of mages 〔V08 s020.b0044〕.
+- **Competing interpretation disposition:** Mafia here, spies in V04 〔V04 s014.b0125〕: a matter of presentation. The coffee “after a year” 〔V04 s014.b0215〕 bears on the date and not on the person.
+- **Affected atlas, persona, study and model routes:** D chapter 4, E 2, E 3; WW-SUB-237; WW-X-2428. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 7). Written by the principal.
+
+### WW-R-2412 — WW-X-2417 set to SAME_REFERENT_CONFIRMED (シャロン (Sharon) of chapter 4)
+
+- **Former version, formulation and boundary:** WW-X-2417. Before the review proposed as SAME_REFERENT_CONFIRMED, very high; not confirmed.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED. Name tier only.
+- **Decisive evidence:** The name with the “I” 〈ボク〉 〔V08 s020.b0119〕, the star brooch 〔V08 s020.b0118〕, and the dress of a witch on a girl who is none 〔V08 s020.b0131〕〔V07 s014.b0047〕.
+- **Competing interpretation disposition:** Another girl in costume with this name; none was found.
+- **Affected atlas, persona, study and model routes:** D chapter 4, E 3; WW-SUB-394; WW-X-2428; WW-F-2104 in J. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 7). Written by the principal.
+
+### WW-R-2413 — WW-X-2420 set to SAME_REFERENT_CONFIRMED (サヤ's witch and アムネシア's helper)
+
+- **Former version, formulation and boundary:** WW-X-2420. Before the review proposed as SAME_REFERENT_CONFIRMED, very high; not confirmed.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED. Name tier only; the journey tier is UNRESOLVED. The row stands on WW-X-2415 and on V04 chapter 10.
+- **Decisive evidence:** The narration names the first 〔V08 s022.b0033〕 and withholds the second 〔V08 s022.b0034〕. The way home with a daily loss of memory 〔V08 s022.b0015–0016〕 is one event, and in V04 it is イレイナ, the Witch of Ash, who brings her home 〔V04 s028.b0087〕〔V04 s028.b0243〕.
+- **Competing interpretation disposition:** Two of the several “I” of V03 chapter 14 〔V03 s032.b0531–0533〕, which bears on the journey tier.
+- **Affected atlas, persona, study and model routes:** D chapter 4, F 1; WW-SUB-441, 442. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 8). Written by the principal.
+
+### WW-R-2414 — WW-X-2421 set to SAME_REFERENT_CONFIRMED (サヤ's witch and WW-SUB-001)
+
+- **Former version, formulation and boundary:** WW-X-2421. Before the review proposed as SAME_REFERENT_CONFIRMED, very high; not confirmed.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED. Name tier only; the journey tier is UNRESOLVED.
+- **Decisive evidence:** The name in the narration 〔V08 s022.b0033〕 with the lesson in the country of mages 〔V08 s022.b0012〕〔V01 s009.b0502–0506〕.
+- **Competing interpretation disposition:** None at this tier.
+- **Affected atlas, persona, study and model routes:** D chapter 4, F 1; WW-SUB-441. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 8). Written by the principal.
+
+### WW-R-2415 — WW-X-2422 set to SAME_REFERENT_CONFIRMED (the narrator of chapter 5, name tier)
+
+- **Former version, formulation and boundary:** WW-X-2422. Before the review proposed as SAME_REFERENT_CONFIRMED, very high; not confirmed.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED. Name tier only. The journey tier to the earlier volumes stays UNRESOLVED as WW-X-2426.
+- **Decisive evidence:** The name 〔V08 s025.b0144〕 with what she knows of the wait of アヴィリア (Aviria) in the city of faith 〔V08 s025.b0104〕.
+- **Competing interpretation disposition:** A bearer of the name who has this only from hearsay. The narrator speaks of it as what she knows of the person before her 〔V08 s025.b0104〕.
+- **Affected atlas, persona, study and model routes:** D chapter 5, E 3, F 1; WW-R-2406. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 3). Written by the principal.
+
+### WW-R-2416 — WW-X-2423 set to SAME_REFERENT_CONFIRMED (the narrators of chapters 2 and 5, journey tier)
+
+- **Former version, formulation and boundary:** WW-X-2423. Before the review POSSIBLE_SAME_REFERENT, very high, with the question to the reviewer whether (b) is met.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED. One line of experience, for these two chapters only. Nothing follows for another volume.
+- **Decisive evidence:** She tells as her own, by chance and lately, the loss of the reaction to cats 〔V08 s025.b0015〕; that is the event of 〔V08 s014.b0397–0399〕.
+- **Competing interpretation disposition:** Tellers who share a past 〔V03 s032.b0531–0533〕 share early events; this one is late, accidental, and told by the person whose body it changed. The phrase that speaks of the reaction as present 〔V08 s025.b0214〕 stays as counterevidence; a joke, a slip or a remnant would explain it.
+- **Affected atlas, persona, study and model routes:** D chapters 2 and 5, C, E 2, E 3, F 1; WW-T-2409; WW-C-2407. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 14). Written by the principal.
+
+### WW-R-2417 — WW-X-2424 set to SAME_REFERENT_CONFIRMED (アヴィリア (Aviria) of chapter 5)
+
+- **Former version, formulation and boundary:** WW-X-2424. Before the review proposed as SAME_REFERENT_CONFIRMED, very high; not confirmed.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED. Name tier only.
+- **Decisive evidence:** The name 〔V08 s025.b0098〕 with the sister アムネシア, the wait in the city of faith and the search for a new home 〔V08 s025.b0103–0104〕.
+- **Competing interpretation disposition:** None found.
+- **Affected atlas, persona, study and model routes:** D chapter 5, E 3; WW-SUB-283. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 9). Written by the principal.
+
+### WW-R-2418 — WW-X-2425 set to SAME_EVENT_RETOLD (the deed in the newspaper)
+
+- **Former version, formulation and boundary:** WW-X-2425. Before the review proposed as SAME_EVENT_RETOLD, very high; not confirmed.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_EVENT_RETOLD. This one event only.
+- **Decisive evidence:** Two persons who put an end to an evil organisation in a café 〔V08 s025.b0562–0565〕; the capture by シャロン and ユーリィ 〔V08 s024.b0182〕. Country and campaign are the same.
+- **Competing interpretation disposition:** Another capture in the same country at the same time. The picture shows two whose looks and poses fit these two, and one of them only looks like a witch 〔V08 s025.b0564〕.
+- **Affected atlas, persona, study and model routes:** D chapters 4 and 5, C, E 1, E 2; WW-T-2410. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 10). Written by the principal.
+
+### WW-R-2419 — WW-X-2428 set to SAME_REFERENT_CONFIRMED (the two in the newspaper picture)
+
+- **Former version, formulation and boundary:** WW-X-2428. Before the review proposed as SAME_REFERENT_CONFIRMED, very high; not confirmed.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED. Name tier only, through the event of WW-X-2425.
+- **Decisive evidence:** イレイナ knows both faces 〔V08 s025.b0564–0567〕; the deed is that of chapter 4 〔V08 s024.b0182〕.
+- **Competing interpretation disposition:** Two other captors. Without the event the picture alone would give appearance only.
+- **Affected atlas, persona, study and model routes:** D chapters 4 and 5; WW-SUB-237, WW-SUB-394. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 10). Written by the principal.
+
+### WW-R-2420 — WW-X-2431 set to SAME_REFERENT_CONFIRMED (the comet of chapters 1 and 6, as an object)
+
+- **Former version, formulation and boundary:** WW-X-2431. Before the review proposed as SAME_REFERENT_CONFIRMED, very high, for the object; not confirmed.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED for the object. That both chapters wait for the same return stays POSSIBLE_SAME_REFERENT, high.
+- **Decisive evidence:** A period of twenty-two years and a return expected now 〔V08 s011.b0015〕〔V08 s028.b0207〕.
+- **Competing interpretation disposition:** Two comets of the same period in one region: not excluded in words, suggested by nothing.
+- **Affected atlas, persona, study and model routes:** D chapters 1 and 6, C; WW-LW-2401; WW-T-2413. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 11). Written by the principal.
+
+### WW-R-2421 — WW-X-2432 set to SAME_REFERENT_CONFIRMED (the comet of chapters 1, 6 and 7, as an object)
+
+- **Former version, formulation and boundary:** WW-X-2432. Before the review proposed as SAME_REFERENT_CONFIRMED, very high, for the object; not confirmed.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED for the object. That it is the same return stays POSSIBLE_SAME_REFERENT.
+- **Decisive evidence:** The same period in all three 〔V08 s011.b0015〕〔V08 s028.b0207〕〔V08 s032.b0213〕.
+- **Competing interpretation disposition:** As for WW-X-2431.
+- **Affected atlas, persona, study and model routes:** D chapter 7, C, E 2; WW-LW-2401; WW-T-2416. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 11). Written by the principal.
+
+### WW-R-2422 — WW-X-2433 set to SAME_REFERENT_CONFIRMED (フラン (Furan) of chapter 7)
+
+- **Former version, formulation and boundary:** WW-X-2433. Before the review proposed as SAME_REFERENT_CONFIRMED, very high; not confirmed.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED. Name tier only.
+- **Decisive evidence:** Name, witch name and the relation of teacher, by the pupil's own recognition 〔V08 s034.b0057–0062〕〔V08 s034.b0544–0549〕〔V01 s019.b0319〕.
+- **Competing interpretation disposition:** The two accounts of her beginnings (WW-X-2442) concern what is told of one person and not who she is.
+- **Affected atlas, persona, study and model routes:** D chapter 7, E 3, F 2; WW-SUB-003; WW-C-2417. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 6). Written by the principal.
+
+### WW-R-2423 — WW-X-2434 set to SAME_REFERENT_CONFIRMED (the narrator of the white sections of chapter 7, name tier)
+
+- **Former version, formulation and boundary:** WW-X-2434. Before the review proposed as SAME_REFERENT_CONFIRMED, very high; not confirmed.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED. Name tier only. The journey tier to chapters 3, 5 and 6 stays UNRESOLVED as WW-X-2436; to chapter 2 it stays possible (WW-X-2435).
+- **Decisive evidence:** Name and witch name in her own mouth 〔V08 s034.b0048〕, with the Witch of Stardust as teacher 〔V08 s034.b0062〕.
+- **Competing interpretation disposition:** None at this tier.
+- **Affected atlas, persona, study and model routes:** D chapter 7, E 3, F 1; WW-SUB-453. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 4). Written by the principal.
+
+### WW-R-2424 — WW-X-2438 set to SAME_REFERENT_CONFIRMED (the travelling witch and the master of V05)
+
+- **Former version, formulation and boundary:** WW-X-2438. Before the review proposed as SAME_REFERENT_CONFIRMED, very high; not confirmed.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED. A person without a name; nothing on kinship follows. It stands or falls with WW-X-2441.
+- **Decisive evidence:** フラン becomes her disciple, travels with her for some years, and on the way they meet a younger fellow disciple 〔V08 s034.b0570–0576〕; V05 tells that meeting on the road 〔V05 s015.b0055–0109〕.
+- **Competing interpretation disposition:** Two masters one after another. フラン speaks of one, from the flight to the meeting.
+- **Affected atlas, persona, study and model routes:** D chapter 7, F 3; WW-SUB-308, WW-SUB-454; WW-R-2402. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 15). Written by the principal.
+
+### WW-R-2425 — WW-X-2441 set to SAME_REFERENT_CONFIRMED (the younger fellow disciple and シーラ (Shīra))
+
+- **Former version, formulation and boundary:** WW-X-2441. Before the review POSSIBLE_SAME_REFERENT, very high.
+- **Transition:** REVISE (stands by the ruling CONFIRM of the critical review).
+- **Revised formulation:** SAME_REFERENT_CONFIRMED. Name tier, through the event of WW-X-2438, with which it stands or falls.
+- **Decisive evidence:** The meeting on the way 〔V08 s034.b0576〕; in V05 the master presents シーラ to フラン as the younger fellow disciple 〔V05 s015.b0105–0109〕.
+- **Competing interpretation disposition:** A further disciple. The word has no name beside it here; the event supplies the person.
+- **Affected atlas, persona, study and model routes:** D chapter 7; WW-SUB-220. Annex L.
+- **Propagation status:** After the ruling the type was changed in the reading and the annex. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** Ruling CONFIRM of the independent critical review, 2026-12-23 (question 15). Written by the principal.
+
+### WW-R-2426 — State of WW-OE-0489 set to CLOSED_BY_LATER_DISCLOSURE at the name tier
+
+- **Former version, formulation and boundary:** WW-OE-0489 (whether the promise to meet again is kept). OPEN. To the end of V07.
+- **Transition:** REVISE. It rests on WW-X-2433 and WW-X-2434, which the review confirmed at the name tier.
+- **Revised formulation:** CLOSED_BY_LATER_DISCLOSURE, name tier. In V08 the bearer of the name イレイナ returns the farewell of V01 as words that her teacher once said to her, and after that フラン comes and sits down beside her. The meeting therefore lies after the farewell. V05 had already told a meeting of the two; that it lies after the farewell is probable there and not said. Whether the イレイナ of V08 is the one who stood at the gate in V01 stays open at the journey tier.
+- **Decisive evidence:** 〔V01 s031.b0323〕〔V08 s034.b0480–0481〕〔V08 s034.b0541–0551〕; before it 〔V05 s029.b0265–0275〕〔V05 s029.b0551〕, with 〔V05 s015.b0004〕〔V05 s015.b0025〕 for the order.
+- **Competing interpretation disposition:** Another “I” of V03 chapter 14, with the same name and the same teacher 〔V03 s032.b0531–0533〕. At the journey tier this stays possible and is noted with the row.
+- **Affected atlas, persona, study and model routes:** WW-OE-0489 in the index of open endpoints in the atlas; WW-X-2437, whose type does not change.
+- **Propagation status:** Written in the reading. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
+- **Reviewer and date:** The independent critical review, 2026-12-23 (closure check, A-01). Written by the reviewer, entered by the principal.

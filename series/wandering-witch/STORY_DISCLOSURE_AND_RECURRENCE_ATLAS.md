@@ -2,14 +2,14 @@
 title: "Wandering Witch — Story, Disclosure and Recurrence Atlas"
 artifact_id: WW_STORY_ATLAS
 artifact_type: story_disclosure_recurrence_atlas
-version: "1.11"
+version: "1.12"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Cumulative index of local units, rules and open endpoints, with the full sequence constraints and recurrence edges; the edges from WW-MAIN-V05 on are in part 2 (WW_STORY_ATLAS_PART_02) and those of WW-MAIN-V01 to V04 in part 3 (WW_STORY_ATLAS_PART_03); the local arguments live in the readings and the unit rows in the annexes"
-source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004), WW-MAIN-V05 (WW-WV-0005), WW-MAIN-V06 (WW-WV-0006) and WW-MAIN-V07 (WW-WV-0007) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 08–25 and the 2014 Upper and Lower editions unadmitted"
+source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004), WW-MAIN-V05 (WW-WV-0005), WW-MAIN-V06 (WW-WV-0006), WW-MAIN-V07 (WW-WV-0007) and WW-MAIN-V08 (WW-WV-0008) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 09–25 and the 2014 Upper and Lower editions unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-23
 ---
@@ -71,6 +71,8 @@ At checkpoint, retrieve the full local arguments behind central cross-unit claim
 *State after 2026-12-23 (WW-TX-0006).* The initialized table is still kept as written. WW-AA-001: narrative is admitted for WW-MAIN-V01 to WW-MAIN-V06; V06 adds eight local units, one for each chapter. WW-AA-002: in V06 each chapter is one local unit; no presumption carries over to later volumes. WW-AA-003: V06 adds WW-T-1801 to 1810 and 23 edges (WW-X-1801 to 1823): 3 confirmed at the name tier (WW-R-1803 to 1805), 10 possible, 9 unresolved, 1 `SITUATION_VARIATION`. No edge of V06 is confirmed at the journey tier; no complete travel order and no rule of wider scope follow. WW-AA-004: unchanged.
 
 *State after 2026-12-23 (WW-TX-0007).* The initialized table is still kept as written. WW-AA-001: narrative is admitted for WW-MAIN-V01 to WW-MAIN-V07; V07 adds ten local units, one for each chapter. WW-AA-002: in V07 each chapter is one local unit; chapters 7 to 10 are one continued story kept as four units, and no presumption carries over to later volumes. WW-AA-003: V07 adds WW-T-2101 to 2112 and 30 edges (WW-X-2101 to 2130). Of these, 10 are confirmed as the same referent and 4 as the same event retold, 9 are possible and 7 unresolved. No complete travel order and no rule of wider scope follow. WW-AA-004: unchanged.
+
+*State after 2026-12-23 (WW-TX-0008).* The initialized table is still kept as written. WW-AA-001: narrative is admitted for WW-MAIN-V01 to WW-MAIN-V08; V08 adds seven local units, one for each chapter. WW-AA-002: in V08 each chapter is one local unit; chapter 1 is kept as a unit although its story is told in chapter 7, and no presumption carries over to later volumes. WW-AA-003: V08 adds WW-T-2401 to 2419 and 45 edges (WW-X-2401 to 2445). Of these, 18 are confirmed as the same referent and 1 as the same event retold, 16 are possible and 8 unresolved; 1 is a formal rhyme and 1 a variation of a situation. No complete travel order and no rule of wider scope follow. WW-AA-004: unchanged.
 
 ## Local unit index
 
@@ -159,6 +161,13 @@ One line per local unit. `Annex` and `Reading` route to the full record and the 
 | WW-U-2108 | V07 chapter 8 〈星霜の旅々：悠久の刻〉 (Journeys of the Passing Years: The Everlasting Hours) | The library of four hundred years ago, and the owner of the watch | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) B | [V07 reading](readings/WW_MAIN_V07_READING_LOCAL_UNITS.md) D WW-U-2108 |
 | WW-U-2109 | V07 chapter 9 〈星霜の旅々：花咲く記憶〉 (Journeys of the Passing Years: Memories in Bloom) | The golem's attack seven years earlier | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) B | [V07 reading](readings/WW_MAIN_V07_READING_LOCAL_UNITS.md) D WW-U-2109 |
 | WW-U-2110 | V07 chapter 10 〈星霜の旅々：おともだち〉 (Journeys of the Passing Years: Friends) | The watch is thrown away, and the teacher leaves | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) B | [V07 reading](readings/WW_MAIN_V07_READING_LOCAL_UNITS.md) D WW-U-2110 |
+| WW-U-2401 | V08 chapter 1 〈大切な人のための大切な日〉 (An Important Day for an Important Person) | A narrator without a name leaves a room to meet a woman without a name | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) B | [V08 reading](readings/WW_MAIN_V08_READING_LOCAL_UNITS.md) D WW-U-2401 |
+| WW-U-2402 | V08 chapter 2 〈不死の病〉 (The Sickness of Not Dying) | A mage who cannot die, a poisoned pond and an epidemic | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) B | [V08 reading](readings/WW_MAIN_V08_READING_LOCAL_UNITS.md) D WW-U-2402 |
+| WW-U-2403 | V08 chapter 3 〈よそはよそ〉 (Others Are Others) | Two capitals and one white flower | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) B | [V08 reading](readings/WW_MAIN_V08_READING_LOCAL_UNITS.md) D WW-U-2403 |
+| WW-U-2404 | V08 chapter 4 〈悪の組織へようこそ〉 (Welcome to the Evil Organisation) | A theme café, a den of evil and a stray shot | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) B | [V08 reading](readings/WW_MAIN_V08_READING_LOCAL_UNITS.md) D WW-U-2404 |
+| WW-U-2405 | V08 chapter 5 〈猫耳喫茶へようこそ〉 (Welcome to the Cat-Ear Café) | A shop with cat ears and a powder | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) B | [V08 reading](readings/WW_MAIN_V08_READING_LOCAL_UNITS.md) D WW-U-2405 |
+| WW-U-2406 | V08 chapter 6 〈フレデリカ〉 (フレデリカ, Furederika) | Twin sisters and an exchanged memory | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) B | [V08 reading](readings/WW_MAIN_V08_READING_LOCAL_UNITS.md) D WW-U-2406 |
+| WW-U-2407 | V08 chapter 7 〈星屑が降る夜〉 (The Night Stardust Falls) | A girl of twenty-two years before in the ruin of her country | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) B | [V08 reading](readings/WW_MAIN_V08_READING_LOCAL_UNITS.md) D WW-U-2407 |
 
 ## Sequence constraints (WW-T)
 
@@ -1512,6 +1521,236 @@ Rows WW-T-2101 to WW-T-2112 relate units of WW-MAIN-V07, some to V06 chapter 8. 
 - **Admitted frontier:** End of WW-MAIN-V07 (s042).
 - **Mode:** PROSPECTIVE_AT_BOUNDARY.
 
+Rows WW-T-2401 to WW-T-2419 relate units of WW-MAIN-V08, some to units of earlier volumes. Chapter numbers in them are V08 chapters unless another volume is written. They are mechanical copies of section L of the V08 annex, with the same routes as the edges. A row whose confidence names an edge holds only as far as that edge.
+
+### WW-T-2401 — Chapter 1 and the night of chapter 7
+
+- **Units or events related:** The departure of chapter 1; the reunion of chapter 7.
+- **Order of telling:** First and last story of the volume.
+- **Story-time relation with its uncertainty:** The departure lies a few days before the circled date 〔V08 s011.b0003〕, the reunion on the night of the comet 〔V08 s034.b0430–0431〕. That the circled date is the comet's day is an inference.
+- **Supporting evidence:** 〔V08 s011.b0015–0016〕〔V08 s034.b0553〕
+- **Contrary evidence:** None found; the date is not named.
+- **Feasible alternative orderings:** An earlier or later return of the comet, if WW-X-2401 fails.
+- **Confidence:** Very high, dependent on WW-X-2401.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2402 — Chapter 2 after V07 chapter 6
+
+- **Units or events related:** WW-U-2402; V07 chapter 6.
+- **Order of telling:** V07 before V08.
+- **Story-time relation with its uncertainty:** The address of the old woman presupposes the meeting. Conditional on WW-X-2406 to WW-X-2408.
+- **Supporting evidence:** 〔V08 s014.b0460–0467〕〔V07 s025.b0448–0459〕
+- **Contrary evidence:** In V06 the narrator has never heard of a witch who can cure any illness 〔V06 s020.b0010〕; this orders nothing.
+- **Feasible alternative orderings:** Knowledge by hearsay.
+- **Confidence:** High on the condition.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2403 — Scenes with the reaction to cats before chapter 2
+
+- **Units or events related:** WW-U-2402; V02, V03, V05 and V06, scenes in which イレイナ rejects cats.
+- **Order of telling:** Earlier volumes first.
+- **Story-time relation with its uncertainty:** If the cure lasts and one person lives all of them, those scenes lie earlier.
+- **Supporting evidence:** 〔V08 s014.b0397–0399〕〔V02 s033.b0079–0084〕〔V03 s021.b0274〕〔V05 s012.b0048〕〔V06 s028.b0177–0192〕
+- **Contrary evidence:** None found.
+- **Feasible alternative orderings:** A cure only for a time; different lines of experience.
+- **Confidence:** Medium. Two conditions are unproved.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2404 — Chapter 3 after the fall of ビエラ
+
+- **Units or events related:** WW-U-2403; the end of ビエラ.
+- **Order of telling:** Chapter 3 before chapter 7.
+- **Story-time relation with its uncertainty:** Later than the fall, only if WW-X-2411 holds; otherwise undated.
+- **Supporting evidence:** 〔V08 s017.b0003〕〔V08 s032.b0235〕
+- **Contrary evidence:** None found.
+- **Feasible alternative orderings:** Any place in the journey.
+- **Confidence:** Medium, on the condition.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2405 — Chapter 4 between two parts of V04 chapter 2
+
+- **Units or events related:** WW-U-2404; V04 chapter 2, departure of ユーリィ and the scene a year later.
+- **Order of telling:** V04 before V08.
+- **Story-time relation with its uncertainty:** After the departure and before the scene in which サヤ is her friend.
+- **Supporting evidence:** 〔V08 s020.b0044〕〔V08 s020.b0076〕〔V04 s014.b0174〕〔V04 s014.b0181–0197〕; the country of mages admits mages only, as in V01 〔V01 s009.b0022〕.
+- **Contrary evidence:** The thought that she may not have drunk coffee for a year 〔V04 s014.b0215〕. V04 tells how she came to know サヤ at the examinations and mentions no earlier collision 〔V04 s014.b0192–0194〕; since no names are exchanged here 〔V08 s020.b0074–0078〕, both can stand.
+- **Feasible alternative orderings:** None that keeps サヤ unknown to her.
+- **Confidence:** High.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2406 — Chapter 4 after V04 chapter 10
+
+- **Units or events related:** WW-U-2404; V04 chapter 10; V05 chapter 6.
+- **Order of telling:** V04, V05, V08.
+- **Story-time relation with its uncertainty:** After アムネシア's return home; the order with V05 chapter 6 is open.
+- **Supporting evidence:** 〔V08 s022.b0015–0018〕
+- **Contrary evidence:** None found.
+- **Feasible alternative orderings:** Before or after V05 chapter 6 〔V05 s021.b0055〕.
+- **Confidence:** High for the first relation.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2407 — ユーリィ's visit to a café with cat ears before chapter 4
+
+- **Units or events related:** WW-U-2404, WW-U-2405.
+- **Order of telling:** Told in chapter 4; the shop appears in chapter 5.
+- **Story-time relation with its uncertainty:** Earlier than the day of chapter 4.
+- **Supporting evidence:** 〔V08 s020.b0051–0054〕
+- **Contrary evidence:** None found.
+- **Feasible alternative orderings:** Before or during the stay of chapter 5's narrator.
+- **Confidence:** High; that it is the shop of chapter 5 depends on WW-X-2427.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2408 — Chapter 4 and V07 chapter 2
+
+- **Units or events related:** WW-U-2404; V07 chapter 2.
+- **Order of telling:** V07 before V08.
+- **Story-time relation with its uncertainty:** Open.
+- **Supporting evidence:** 〔V08 s020.b0131〕〔V07 s014.b0481〕
+- **Contrary evidence:** None.
+- **Feasible alternative orderings:** Either order.
+- **Confidence:** Undecided. Missing: any mention of the one in the other.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2409 — Chapter 2 before chapter 5
+
+- **Units or events related:** WW-U-2402, WW-U-2405.
+- **Order of telling:** Chapter 2, then 5.
+- **Story-time relation with its uncertainty:** Chapter 5 follows by a short time. One person lives both (WW-X-2423, confirmed).
+- **Supporting evidence:** 〔V08 s025.b0015〕
+- **Contrary evidence:** The later mention of the constitution as hers 〔V08 s025.b0214〕.
+- **Feasible alternative orderings:** None found.
+- **Confidence:** Very high.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2410 — The day of chapter 4 and the stay of chapter 5
+
+- **Units or events related:** WW-U-2404, WW-U-2405.
+- **Order of telling:** Chapter 4, then 5.
+- **Story-time relation with its uncertainty:** The day of chapter 4 lies before the last scene of chapter 5; before or during a stay of at least about a week.
+- **Supporting evidence:** 〔V08 s025.b0324〕〔V08 s025.b0534〕〔V08 s025.b0562–0565〕
+- **Contrary evidence:** None found.
+- **Feasible alternative orderings:** Before her arrival; during her stay.
+- **Confidence:** Very high for the first relation, dependent on WW-X-2425.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2411 — Chapter 5 after the earlier meetings
+
+- **Units or events related:** WW-U-2405; meetings with シーラ (Shīra), アヴィリア, ユーリィ and シャロン in V03 or V05, V04 and V07.
+- **Order of telling:** Earlier volumes first.
+- **Story-time relation with its uncertainty:** Later than all of them; within about a year of V04 chapter 2.
+- **Supporting evidence:** 〔V08 s025.b0104〕〔V08 s025.b0171〕〔V08 s025.b0567〕〔V04 s012.b0040〕〔V04 s014.b0174〕〔V08 s012.b0006〕
+- **Contrary evidence:** None found.
+- **Feasible alternative orderings:** A shared past of several tellers.
+- **Confidence:** High for the order, medium for the year.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2412 — The night at the fire and the comet
+
+- **Units or events related:** WW-U-2406; the comet.
+- **Order of telling:** Within the chapter.
+- **Story-time relation with its uncertainty:** About ten days before the comet; the end of the chapter some days later.
+- **Supporting evidence:** 〔V08 s028.b0207〕〔V08 s030.b0356〕〔V08 s030.b0498〕
+- **Contrary evidence:** None found.
+- **Feasible alternative orderings:** A loose “about”.
+- **Confidence:** High.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2413 — The departure of chapter 1 and the end of chapter 6
+
+- **Units or events related:** WW-U-2401, WW-U-2406.
+- **Order of telling:** Chapter 1, then 6.
+- **Story-time relation with its uncertainty:** At about the end of chapter 6 or later, if both wait for the same return.
+- **Supporting evidence:** 〔V08 s011.b0003〕〔V08 s028.b0207〕〔V08 s030.b0498〕
+- **Contrary evidence:** None found.
+- **Feasible alternative orderings:** Another return.
+- **Confidence:** Medium.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2414 — Four years of travel
+
+- **Units or events related:** WW-U-2406; statements on age and training in V01 and V04.
+- **Order of telling:** Earlier volumes first.
+- **Story-time relation with its uncertainty:** イレイナ supposes that she has travelled for about four years 〔V08 s028.b0180–0181〕; that is not earlier than those statements.
+- **Supporting evidence:** 〔V01 s019.b0025–0026〕〔V04 s028.b0091–0093〕
+- **Contrary evidence:** The figure is a guess made to match the traveller's four years.
+- **Feasible alternative orderings:** An earlier point in the journey.
+- **Confidence:** Low to medium.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2415 — Chapter 2 before chapter 7
+
+- **Units or events related:** WW-U-2402, WW-U-2407.
+- **Order of telling:** Chapter 2, then 7.
+- **Story-time relation with its uncertainty:** Earlier, if WW-X-2435 holds.
+- **Supporting evidence:** 〔V08 s034.b0230〕
+- **Contrary evidence:** None found.
+- **Feasible alternative orderings:** None on the condition.
+- **Confidence:** High, on the condition.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2416 — Chapter 6 before chapter 7
+
+- **Units or events related:** WW-U-2406, WW-U-2407.
+- **Order of telling:** Chapter 6, then 7.
+- **Story-time relation with its uncertainty:** A few days earlier, if one person lives both, since イレイナ can have lived through one return only.
+- **Supporting evidence:** 〔V08 s028.b0207〕〔V08 s030.b0498〕〔V08 s032.b0235〕〔V08 s034.b0189〕〔V08 s034.b0430–0431〕
+- **Contrary evidence:** The calendar is tight.
+- **Feasible alternative orderings:** Two tellers, or two returns.
+- **Confidence:** High, on the condition.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2417 — The order of フラン's life
+
+- **Units or events related:** WW-U-2407; V01, V03, V05.
+- **Order of telling:** Out of order over the volumes.
+- **Story-time relation with its uncertainty:** The week in the ruin, return, flight, years with the master (V03, V05), teaching of イレイナ (V01), reunion.
+- **Supporting evidence:** 〔V08 s034.b0189〕〔V08 s034.b0487〕〔V08 s034.b0570–0576〕〔V01 s019.b0229–0237〕; ages five, ten and thirteen 〔V08 s032.b0018〕〔V08 s032.b0038〕〔V08 s032.b0037〕
+- **Contrary evidence:** WW-X-2442.
+- **Feasible alternative orderings:** The examinations of V05 before the years with the master.
+- **Confidence:** High for the order, open for the beginning.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2418 — Chapters 5 and 7
+
+- **Units or events related:** WW-U-2405, WW-U-2407.
+- **Order of telling:** Chapter 5, then 7.
+- **Story-time relation with its uncertainty:** Open; the diary mentions a friend without a name. Chapter 6 lies a few days before chapter 7 (WW-T-2416), so that the place of chapter 5 beside chapter 6 is open in the same way. Fixed is only that chapter 5 follows chapter 2 (WW-T-2409).
+- **Supporting evidence:** 〔V08 s034.b0230〕
+- **Contrary evidence:** None.
+- **Feasible alternative orderings:** Either order.
+- **Confidence:** Undecided. Missing: an event of chapter 5 in chapter 7.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
+### WW-T-2419 — Six days in the ruin
+
+- **Units or events related:** WW-U-2407.
+- **Order of telling:** In order, in two voices.
+- **Story-time relation with its uncertainty:** イレイナ arrives six days before the day of the comet; the girl leaves on that day at dusk.
+- **Supporting evidence:** 〔V08 s034.b0189〕〔V08 s034.b0271〕〔V08 s034.b0430–0431〕〔V08 s034.b0477–0483〕
+- **Contrary evidence:** None found.
+- **Feasible alternative orderings:** None.
+- **Confidence:** High.
+- **Admitted frontier:** End of WW-MAIN-V08 (s040).
+- **Mode:** PROSPECTIVE_AT_BOUNDARY.
+
 ## Recurrence edges (WW-X)
 
 *Second division, 2026-12-23.* The full blocks WW-X-0301 to WW-X-1226 were moved from this place to [part 3 of this atlas](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_03.md), word for word, because this file was near the limit of WW-GR-0004 (4). Part 3 carries `part_of` and the authority of the whole. The table below is its index; it was taken by script from the blocks, and the blocks govern: a type with a condition, a tier or a strength is shown there in full.
@@ -2000,12 +2239,59 @@ Rows WW-T-2101 to WW-T-2112 relate units of WW-MAIN-V07, some to V06 chapter 8. 
 | WW-X-2128 | WW-U-2107, WW-U-2109 | The golem's attack seven years earlier: the lesson, the teacher's account and the scene itself | SAME_EVENT_RETOLD |
 | WW-X-2129 | WW-U-2107, WW-U-2110 | The falling watch, from below and from above | SAME_EVENT_RETOLD |
 | WW-X-2130 | WW-U-2107, WW-U-2108, WW-U-2109, WW-U-2110 | The watch アルテ found and リナリア's watch (WW-SUB-422) | POSSIBLE_SAME_REFERENT |
+| WW-X-2401 | WW-U-2401, WW-U-2407 | The narrator of chapter 1 (WW-SUB-425) and the grown フラン (Furan) of chapter 7 (WW-SUB-003) | POSSIBLE_SAME_REFERENT |
+| WW-X-2402 | WW-U-2401, WW-U-2407 | The awaited woman of chapter 1 (WW-SUB-426) and イレイナ (Ireina) of chapter 7 (WW-SUB-453) | POSSIBLE_SAME_REFERENT |
+| WW-X-2403 | WW-U-2401 | The narrator of chapter 1 (WW-SUB-425) and WW-SUB-001 | UNRESOLVED |
+| WW-X-2404 | WW-U-2402 | The narrator of chapter 2 (WW-SUB-427) and WW-SUB-001, name tier | SAME_REFERENT_CONFIRMED |
+| WW-X-2405 | WW-U-2402 | The narrator of chapter 2 and the earlier narrators, one line of experience | UNRESOLVED |
+| WW-X-2406 | WW-U-2402, WW-U-2106 | The old woman of four hundred years (WW-SUB-431) and ナターシャ (Natāsha, WW-SUB-392) | POSSIBLE_SAME_REFERENT |
+| WW-X-2407 | WW-U-2402, WW-U-2106 | The sleeper of the dragon people (WW-SUB-432) and ルシェーラ (Rushēra, WW-SUB-413) | POSSIBLE_SAME_REFERENT |
+| WW-X-2408 | WW-U-2402, WW-U-2106 | The narrator of chapter 2 and the narrator of V07 chapter 6 (WW-SUB-412), journey tier | POSSIBLE_SAME_REFERENT |
+| WW-X-2409 | WW-U-2403 | The narrator of chapter 3 (WW-SUB-433) and WW-SUB-001, name tier | POSSIBLE_SAME_REFERENT |
+| WW-X-2410 | WW-U-2403, WW-U-2402 | The narrator of chapter 3 and the other narrators named イレイナ, journey tier | UNRESOLVED |
+| WW-X-2411 | WW-U-2403, WW-U-2407 | The people of the two capitals and the people of ビエラ (Biera) | POSSIBLE_SAME_REFERENT |
+| WW-X-2412 | WW-U-2403, WW-U-2407 | The moonlight flower and the white flower of the shrine | POSSIBLE_SAME_REFERENT |
+| WW-X-2413 | WW-U-2404, WW-U-0301 | サヤ of chapter 4 and WW-SUB-002 | SAME_REFERENT_CONFIRMED |
+| WW-X-2414 | WW-U-2404, WW-U-1504, WW-U-1509 | シーラ of chapter 4 and WW-SUB-220 | SAME_REFERENT_CONFIRMED |
+| WW-X-2415 | WW-U-2404, WW-U-1210, WW-U-1506 | アムネシア of chapter 4 and WW-SUB-235 | SAME_REFERENT_CONFIRMED |
+| WW-X-2416 | WW-U-2404, WW-U-1202 | ユーリィ of chapter 4 and WW-SUB-237 | SAME_REFERENT_CONFIRMED |
+| WW-X-2417 | WW-U-2404, WW-U-2102 | シャロン of chapter 4 and WW-SUB-394 | SAME_REFERENT_CONFIRMED |
+| WW-X-2418 | WW-U-2404 | The outside narrator of chapter 4 (WW-SUB-437) and WW-SUB-001 | UNRESOLVED |
+| WW-X-2419 | WW-U-2404 | The witch who refused part-timer C (WW-SUB-440) and WW-SUB-001 | POSSIBLE_SAME_REFERENT |
+| WW-X-2420 | WW-U-2404, WW-U-0301, WW-U-1210 | サヤ's witch (WW-SUB-441) and アムネシア's helper (WW-SUB-442) | SAME_REFERENT_CONFIRMED |
+| WW-X-2421 | WW-U-2404, WW-U-0301 | サヤ's witch (WW-SUB-441) and WW-SUB-001, name tier | SAME_REFERENT_CONFIRMED |
+| WW-X-2422 | WW-U-2405 | The narrator of chapter 5 (WW-SUB-443) and WW-SUB-001, name tier | SAME_REFERENT_CONFIRMED |
+| WW-X-2423 | WW-U-2402, WW-U-2405 | The narrators of chapters 5 and 2, one line of experience | SAME_REFERENT_CONFIRMED |
+| WW-X-2424 | WW-U-2405, WW-U-1210, WW-U-1506 | アヴィリア of chapter 5 and WW-SUB-283 | SAME_REFERENT_CONFIRMED |
+| WW-X-2425 | WW-U-2404, WW-U-2405 | The deed in the newspaper and the capture of the gang | SAME_EVENT_RETOLD |
+| WW-X-2426 | WW-U-2405 | The narrator of chapter 5 and the narrators who met アヴィリア, ユーリィ and シャロン, journey tier | UNRESOLVED |
+| WW-X-2427 | WW-U-2404, WW-U-2405 | The café that barred ユーリィ and the shop of ココ | POSSIBLE_SAME_REFERENT |
+| WW-X-2428 | WW-U-2404, WW-U-2405 | The two in the newspaper picture, and ユーリィ (WW-SUB-237) and シャロン (WW-SUB-394) | SAME_REFERENT_CONFIRMED |
+| WW-X-2429 | WW-U-2406 | The narrator of chapter 6 (WW-SUB-447) and WW-SUB-001, name tier | POSSIBLE_SAME_REFERENT |
+| WW-X-2430 | WW-U-2402, WW-U-2403, WW-U-2405, WW-U-2406 | The narrator of chapter 6 and those of chapters 2, 3 and 5, journey tier | UNRESOLVED |
+| WW-X-2431 | WW-U-2401, WW-U-2406 | The comet in chapters 1 and 6, as an object | SAME_REFERENT_CONFIRMED |
+| WW-X-2432 | WW-U-2401, WW-U-2406, WW-U-2407 | The comet of chapters 1, 6 and 7, as an object | SAME_REFERENT_CONFIRMED |
+| WW-X-2433 | WW-U-2407, WW-U-0309 | フラン of chapter 7 and WW-SUB-003 | SAME_REFERENT_CONFIRMED |
+| WW-X-2434 | WW-U-2407 | The narrator of the white sections (WW-SUB-453) and WW-SUB-001, name tier | SAME_REFERENT_CONFIRMED |
+| WW-X-2435 | WW-U-2402, WW-U-2407 | The narrators of chapters 7 and 2, one line of experience | POSSIBLE_SAME_REFERENT |
+| WW-X-2436 | WW-U-2403, WW-U-2405, WW-U-2406, WW-U-2407 | The narrator of chapter 7 and those of chapters 3, 5 and 6, journey tier | UNRESOLVED |
+| WW-X-2437 | WW-U-2407, WW-U-0314 | The farewell in V01 and in chapter 7 | FORMAL_RHYME |
+| WW-X-2438 | WW-U-2407, WW-U-1504 | The travelling witch (WW-SUB-454) and the master of V05 (WW-SUB-308) | SAME_REFERENT_CONFIRMED |
+| WW-X-2439 | WW-U-2407, WW-U-0912 | The travelling witch (WW-SUB-454) and the teacher of V03 chapter 12 (WW-SUB-213) | POSSIBLE_SAME_REFERENT |
+| WW-X-2440 | WW-U-2407, WW-U-0907 | The travelling witch (WW-SUB-454) and the mother of イレイナ (WW-SUB-026) | POSSIBLE_SAME_REFERENT |
+| WW-X-2441 | WW-U-2407, WW-U-1504 | The younger fellow disciple and シーラ (WW-SUB-220) | SAME_REFERENT_CONFIRMED |
+| WW-X-2442 | WW-U-2407, WW-U-1504 | How フラン became a disciple, in V05 and V08 | UNRESOLVED |
+| WW-X-2443 | WW-U-2407, WW-U-0309 | The person フラン wanted to see at all costs, and イレイナ | POSSIBLE_SAME_REFERENT |
+| WW-X-2444 | WW-U-2407 | The newcomer and the singer in the visions, and the sister of the orphanage (WW-SUB-455) | POSSIBLE_SAME_REFERENT |
+| WW-X-2445 | WW-U-2407, WW-U-2109 | A teacher who has met her pupil in another time and conceals it | SITUATION_VARIATION |
 
 WW-X-9001 to WW-X-9004 were added at the checkpoint WW-CP-01 (2026-12-23). `DISTINCT_REFERENT` is the relation type that WW-GR-0005 (4) adds to the closed list above.
 
 WW-X-1801 to WW-X-1823 were added at the closeout of WW-TX-0006 (2026-12-23); they stand after the checkpoint rows because rows are appended in the order of writing.
 
 WW-X-2101 to WW-X-2130 were added at the closeout of WW-TX-0007 (2026-12-23), after the V06 rows, in the order of writing.
+
+WW-X-2401 to WW-X-2445 were added at the closeout of WW-TX-0008 (2026-12-23), after the V07 rows, in the order of writing.
 
 ## Local rule index (WW-LW)
 
@@ -2243,6 +2529,30 @@ Every rule below is `LOCAL_ONLY` unless its annex record says otherwise. The lab
 | WW-LW-2125 | WW-U-2109 | How to defeat the golem of sand | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
 | WW-LW-2126 | WW-U-2109 | The instruction not to say that one comes from the future | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
 | WW-LW-2127 | WW-U-2110 | The equipment of the academy stops | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) D |
+| WW-LW-2401 | WW-U-2401 | The comet of twenty-two years | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2402 | WW-U-2402 | マトリシカ's body cannot die or age | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2403 | WW-U-2402 | What her blood heals | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2404 | WW-U-2402 | The pond of the witch イリス | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2405 | WW-U-2403 | Entry and fines of the Western Capital | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2406 | WW-U-2403 | The moonlight flower | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2407 | WW-U-2403 | The beast ワースタム (Wāsutamu) | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2408 | WW-U-2404 | The campaign against evil organisations | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2409 | WW-U-2404 | The attraction-style café | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2410 | WW-U-2404 | The den and its code word | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2411 | WW-U-2404 | Star and moon brooch together | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2412 | WW-U-2405 | The shop of ココ | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2413 | WW-U-2405 | Cat people and their ears | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2414 | WW-U-2405 | The powder called matatabi (silvervine) | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2415 | WW-U-2405 | The reward for private mages | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2416 | WW-U-2406 | Twins in パラストメイラ | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2417 | WW-U-2406 | Money and standing at the gate | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2418 | WW-U-2406 | Copying consciousness and memory | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2419 | WW-U-2406 | Expulsion and self-defence | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2420 | WW-U-2407 | The midnight prayer | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2421 | WW-U-2407 | The rite of the shrine | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2422 | WW-U-2407 | Silence towards outsiders | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2423 | WW-U-2407 | Strange events and passage through time | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
+| WW-LW-2424 | WW-U-2407 | Visions of the past in the ruin | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) D |
 
 ## Open endpoint index (WW-OE)
 
@@ -2346,16 +2656,16 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-0394 | WW-U-0308 | 巨漢と兄弟はなぜその場にいたのか。どこから降りてきたのか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
 | WW-OE-0395 | WW-U-0308 | 同じ台詞が二行続く箇所の話者 | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
 | WW-OE-0396 | WW-U-0308 | 語り手はその後どこへ向かったか。目指していた国に着いたか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
-| WW-OE-0397 | WW-U-0309 | フランが会いたかった人は誰か。会えたのか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E。WW-X-0313 |
-| WW-OE-0398 | WW-U-0309 | フランの国はどこで、どんな地位にあるのか | PARTLY_ADDRESSED | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E。WW-X-0315 |
+| WW-OE-0397 | WW-U-0309 | フランが会いたかった人は誰か。会えたのか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E。WW-X-0313 Added — WW-TX-0008 (2026-12-23): a new rival, イレイナ herself (WW-X-2443, low to medium). State unchanged. |
+| WW-OE-0398 | WW-U-0309 | フランの国はどこで、どんな地位にあるのか | PARTLY_ADDRESSED | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E。WW-X-0315 Added — WW-TX-0008 (2026-12-23): the country of her birth is ビエラ (Biera) 〔V08 s032.b0006〕; whether that is the home of V05 is open (WW-X-2442). State unchanged. |
 | WW-OE-0399 | WW-U-0309 | 再訪の約束は果たされたか | PARTLY_ADDRESSED | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E。WW-X-0329 |
 | WW-OE-0400 | WW-U-0309 | 依頼を知った彼女は両親をどう思い、その後何を話したか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
 | WW-OE-0401 | WW-U-0309 | 種明かしの後、彼女が残ると決めた経緯 | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
 | WW-OE-0402 | WW-U-0309 | 故郷の魔女たちが断った理由 | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
 | WW-OE-0403 | WW-U-0309 | 森の魔女の噂は誰が流し、誰が彼女に伝えたか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
-| WW-OE-0404 | WW-U-0309 | 一か月と試験はどこまで設計だったか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
-| WW-OE-0405 | WW-U-0309 | 教える必要がないという答えの意味 | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
-| WW-OE-0406 | WW-U-0309 | フランの初対面の言葉のうち、どれが騙しだったか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
+| WW-OE-0404 | WW-U-0309 | 一か月と試験はどこまで設計だったか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E Added — WW-TX-0008 (2026-12-23): フラン knew イレイナ from the week in the ruin 〔V08 s034.b0553–0559〕. Whether that entered into the plan is not said. State unchanged. |
+| WW-OE-0405 | WW-U-0309 | 教える必要がないという答えの意味 | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E Added — WW-TX-0008 (2026-12-23): a further reading, that she had met her as an accomplished teacher of magic 〔V08 s034.b0553–0559〕. No sentence says so. State unchanged. |
+| WW-OE-0406 | WW-U-0309 | フランの初対面の言葉のうち、どれが騙しだったか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E Added — WW-TX-0008 (2026-12-23): she knew イレイナ and did not say so 〔V08 s034.b0553–0559〕. Which sentences of V01 were pretence is not said. State unchanged. |
 | WW-OE-0407 | WW-U-0309 | 最後の勝利はなぜ起きたか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
 | WW-OE-0408 | WW-U-0309 | 当時の帽子と語る今の帽子の関係 | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E。WW-X-0321 |
 | WW-OE-0409 | WW-U-0309 | 故郷には戻らないという言葉の範囲 | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
@@ -2433,12 +2743,12 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-0481 | WW-U-0314 | フランはなぜ、まず母の影響かと聞いたのか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
 | WW-OE-0482 | WW-U-0314 | フーラが自分のことでもあるとは、どういう意味か | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E。WW-X-0311 |
 | WW-OE-0483 | WW-U-0314 | 母、ニケ、第九章の会いたかった人は同じ人か | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E。WW-X-0312、WW-X-0313 |
-| WW-OE-0484 | WW-U-0314 | 語っている今のイレイナは、母と師のことに気づいているか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
+| WW-OE-0484 | WW-U-0314 | 語っている今のイレイナは、母と師のことに気づいているか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E Added — WW-TX-0008 (2026-12-23): three denials of the likeness, without comment 〔V08 s034.b0337–0339〕〔V08 s034.b0378〕 (WW-K-2433; compare WW-K-1528 of V05). State unchanged [suspected outside knowledge]. |
 | WW-OE-0485 | WW-U-0314 | 書斎で語られた旅の話は何だったか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
 | WW-OE-0486 | WW-U-0314 | 花が降らなければ、黙って去っていたか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
 | WW-OE-0487 | WW-U-0314 | 長居をしないという、もとの方針の理由は何か | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
 | WW-OE-0488 | WW-U-0314 | 思い出を避ける考えと、忘れないという約束はどちらが残るか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
-| WW-OE-0489 | WW-U-0314 | また会うという約束は果たされるか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E。WW-X-0329 |
+| WW-OE-0489 | WW-U-0314 | また会うという約束は果たされるか | CLOSED_BY_LATER_DISCLOSURE (name tier; WW-R-2426, 2026-12-23) | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E。WW-X-0329 Added — WW-TX-0008 (2026-12-23): in V08 the bearer of the same name returns the farewell as words of her teacher 〔V08 s034.b0480–0481〕 (WW-X-2437), and afterwards the two meet 〔V08 s034.b0541–0551〕. V05 had told a meeting 〔V05 s029.b0265–0275〕 whose place after the farewell is probable only. Whether this is the イレイナ of V01 stays open at the journey tier. |
 | WW-OE-0490 | WW-U-0314 | 結びに挙がる三つの国は何か | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
 | WW-OE-0491 | WW-U-0314 | 母のもとに帰るのはいつか | OPEN | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) E |
 | WW-OE-0601 | WW-U-0601 | どこへ向かう途中か、いつのことか、雨がいつ上がり、いつ発ったか | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
@@ -2539,7 +2849,7 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-0693 | WW-U-0615 | 黒い子猫は生まれ変わりか | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
 | WW-OE-0694 | WW-U-0615 | 別れた猫のその後と〈最期〉 | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
 | WW-OE-0695 | WW-U-0615 | 〈戻るという約束〉の国はどこか | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
-| WW-OE-0696 | WW-U-0615 | 猫を拒む体質と、猫を避けるという予定は後に言われるか | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E 追記 — WW-TX-0006（2026-12-23）：第六巻第六章で、語り手は「私はネコがだめな体質」〔V06 s028.b0192〕と言い、猫のそばでくしゃみをする〔V06 s028.b0177–0178〕。問いの前の半分（体質が後に言われるか）には、名の段で同じ名の語り手について、答えの候補が出る（WW-X-1814）。後の半分（猫を避けるという予定）には、触れる文がない。第三巻で出された答えの案は、同じ一回の出来事かが決まらないので取り下げられた。ここでは、出来事の同一を使わず、体質が言われることだけを使う。OPEN のまま。 |
+| WW-OE-0696 | WW-U-0615 | 猫を拒む体質と、猫を避けるという予定は後に言われるか | CLOSED_BY_LATER_DISCLOSURE (name tier; WW-R-2406, 2026-12-23) | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E 追記 — WW-TX-0006（2026-12-23）：第六巻第六章で、語り手は「私はネコがだめな体質」〔V06 s028.b0192〕と言い、猫のそばでくしゃみをする〔V06 s028.b0177–0178〕。問いの前の半分（体質が後に言われるか）には、名の段で同じ名の語り手について、答えの候補が出る（WW-X-1814）。後の半分（猫を避けるという予定）には、触れる文がない。第三巻で出された答えの案は、同じ一回の出来事かが決まらないので取り下げられた。ここでは、出来事の同一を使わず、体質が言われることだけを使う。OPEN のまま。 Added — WW-TX-0008 (2026-12-23): in V08 the bearer of the same name tells that the reaction is gone 〔V08 s014.b0397–0399〕 and that from now on she can do without caution 〔V08 s025.b0015〕. Whether she is the one who made the plan in V02 stays open at the journey tier; whether the loss lasts is WW-OE-2406. |
 | WW-OE-0697 | WW-U-0615 | 人々は猫が喋ることを知っていたか | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
 | WW-OE-0698 | WW-U-0615 | 〈一番の理由〉のほかの理由 | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
 | WW-OE-0704 | WW-U-0615 | 入国の門の兵士と、脱出の時の門番は同じ人か | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
@@ -2647,7 +2957,7 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-1000 | WW-U-0913 | シーラとの再会、サヤがイレイナを追うか | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
 | WW-OE-1001 | WW-U-0913 | 犯人の魔女の自称の真偽 | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
 | WW-OE-1002 | WW-U-0914 | 他の〈私〉は本物か偶像か | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
-| WW-OE-1003 | WW-U-0914 | 巻（作中の本〈魔女の旅々〉）は多くのイレイナの日記の本か | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
+| WW-OE-1003 | WW-U-0914 | 巻（作中の本〈魔女の旅々〉）は多くのイレイナの日記の本か | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E Added — WW-TX-0008 (2026-12-23): she has a diary, some volumes long 〔V08 s034.b0228–0230〕. No title is given. State unchanged. |
 | WW-OE-1004 | WW-U-0914 | 再現された街はだれの記憶か | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
 | WW-OE-1005 | WW-U-0914 | 追い出された他の私たちのその後と目覚め | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
 | WW-OE-1006 | WW-U-0914 | 短髪の私が髪を取り戻すか | OPEN | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) E |
@@ -2661,7 +2971,7 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-1202 | WW-U-1201 | 故郷の〈霞のように存在が空虚〉の意味と、語り手の情報源 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
 | WW-OE-1203 | WW-U-1201 | 第一章の時の位置（第八章・第九章との前後）と、夏の手がかりと春の旅の緊張 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
 | WW-OE-1204 | WW-U-1201 | 〈しばらくは〉忘れないという答えの対象と動機（四つの読み） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
-| WW-OE-1205 | WW-U-1202 | 毒は意図か習慣か | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1205 | WW-U-1202 | 毒は意図か習慣か | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E Added — WW-TX-0008 (2026-12-23): in V08 she vomits after coffee in several cafés, and no medicine is mentioned 〔V08 s020.b0036–0038〕〔V08 s020.b0054〕; once the smell of a poison is the cause 〔V08 s022.b0088–0090〕. State unchanged. |
 | WW-OE-1206 | WW-U-1202 | ユーリィは依頼が作り事で解雇が芝居だったと悟ったか、魔女と父の協力を知ったか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
 | WW-OE-1207 | WW-U-1202 | ボスが娘の成長を見届けられないという理由 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E 2026-12-23、WW-CP-01：本人が言うのは、この世界が汚れていることと、だから離れたいのかと言われて認めることまで。候補に行の支えはない（WW-R-9079）。OPEN のまま |
 | WW-OE-1208 | WW-U-1202 | ボスの昔の灰色の髪の魔女はだれか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
@@ -2693,7 +3003,7 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-1234 | WW-U-1207 | アムネシアが本来魔法使いだったか（能力の欠如か記憶の欠如か） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
 | WW-OE-1235 | WW-U-1207 | アルベッドの記録に〈灰の魔女イレイナ〉の名で残る拘束と銅貨の迷惑料のその後 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
 | WW-OE-1236 | WW-U-1207 | 結びの〈忘れました〉の意味（からかい、照れ、配慮、第一章との対照） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
-| WW-OE-1237 | WW-U-1207 | 日記〈魔女の旅々〉と読者の読む語りの関係（E 節） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1237 | WW-U-1207 | 日記〈魔女の旅々〉と読者の読む語りの関係（E 節） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E Added — WW-TX-0008 (2026-12-23): one entry of the diary gives as a meeting what V08 chapter 2 tells at length 〔V08 s034.b0230〕 (WW-X-2435, very high). State unchanged. |
 | WW-OE-1238 | WW-U-1207 | アムネシアのネックレスの贈り主 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
 | WW-OE-1239 | WW-U-1208 | 最後の頁を誰が書いたか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
 | WW-OE-1240 | WW-U-1208 | アムネシアが夜に最高級の部屋で何を見たか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
@@ -2718,7 +3028,7 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-1259 | WW-U-1210 | 新聞の照合（傷と刀）がどう作られたか | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
 | WW-OE-1260 | WW-U-1210 | エリミアの刑 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
 | WW-OE-1261 | WW-U-1210 | 地下の研究と汚染の始末、近隣の国への補償 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
-| WW-OE-1262 | WW-U-1210 | アムネシアの新しい故郷と、約束の手紙 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
+| WW-OE-1262 | WW-U-1210 | アムネシアの新しい故郷と、約束の手紙 | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E Added — WW-TX-0008 (2026-12-23): アムネシア (Amuneshia) travels with her sister in search of a new home 〔V08 s022.b0017〕 and looks for short work 〔V08 s022.b0042〕; none is found or named. State unchanged. |
 | WW-OE-1263 | WW-U-1210 | ネックレスの〈親愛なるアムネシアへ〉の贈り主（刑の小道具か贈り物か） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
 | WW-OE-1264 | WW-U-1210 | 刑の文言の〈一日おき〉と、観察される毎日の喪失（CONTRADICTION、弱い） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
 | WW-OE-1265 | WW-U-1210 | 〈大好き〉の範囲（友情か恋愛か、本文は区別しない） | OPEN | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) E |
@@ -2770,7 +3080,7 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-1545 | WW-U-1508 | 兵と毒の話と、感謝のふりの慣習の時の関係。誇張か、態度の移りか | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
 | WW-OE-1546 | WW-U-1508 | 人質の件の自己成就（HYPOTHESIS、中） | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
 | WW-OE-1547 | WW-U-1508 | 指名手配が会う準備になる理由 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
-| WW-OE-1548 | WW-U-1509 | フランの師匠の名と、作者、母との同一は本巻で名指されない〔外部知識の混入の疑い〕 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
+| WW-OE-1548 | WW-U-1509 | フランの師匠の名と、作者、母との同一は本巻で名指されない〔外部知識の混入の疑い〕 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E Added — WW-TX-0008 (2026-12-23): the girl フラン finds the travelling witch like イレイナ, who denies it three times 〔V08 s034.b0336–0339〕〔V08 s034.b0378〕; no name is given (WW-OE-2426). State unchanged [suspected outside knowledge]. |
 | WW-OE-1549 | WW-U-1509 | 頭領は第四章の首領と同じ人か。年を取らない描写 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
 | WW-OE-1550 | WW-U-1509 | 箱を開けた時の朦朧の原因と、語り手が煙で平常心を保てた理由 | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
 | WW-OE-1551 | WW-U-1509 | 地の文へのサヤの応答は、語りの水準の越境か、声に出した言への応答か | OPEN | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) E |
@@ -2829,12 +3139,12 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-2102 | WW-U-2102 | When シャロン noticed the help | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
 | WW-OE-2103 | WW-U-2102 | What was done about the stolen clothes, and whether the country learns the truth | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
 | WW-OE-2104 | WW-U-2102 | Whether the robbers stopped | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
-| WW-OE-2105 | WW-U-2102 | What シャロン does when she is next asked | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2105 | WW-U-2102 | What シャロン does when she is next asked | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E Added — WW-TX-0008 (2026-12-23): she lets herself be flattered into a commission 〔V08 s020.b0130–0136〕. Whether that is later than V07 chapter 2 is open (WW-T-2408). State unchanged. |
 | WW-OE-2106 | WW-U-2103 | Whether the cures worked | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
 | WW-OE-2107 | WW-U-2103 | The reason why the people of the village died | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
 | WW-OE-2108 | WW-U-2103 | The king's reaction, how the war went, the people turned to stone | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
 | WW-OE-2109 | WW-U-2103 | When the two learned of each other's research | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
-| WW-OE-2110 | WW-U-2104 | Who the master is [suspected outside knowledge] | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2110 | WW-U-2104 | Who the master is [suspected outside knowledge] | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E Added — WW-TX-0008 (2026-12-23): the name of フラン's master is withheld again 〔V08 s034.b0570〕. State unchanged [suspected outside knowledge]. |
 | WW-OE-2111 | WW-U-2104 | How イレイナ came to know the origin of the statue | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
 | WW-OE-2112 | WW-U-2104 | サヤ's reputation, and what became of the statue | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
 | WW-OE-2113 | WW-U-2104 | The statue's original face | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
@@ -2864,6 +3174,45 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-2137 | WW-U-2110 | Whether the disaster could have been prevented | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
 | WW-OE-2138 | WW-U-2110 | Whether the two noticed that they themselves made the beginning | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
 | WW-OE-2139 | WW-U-2110 | What the teacher's seven years of travelling contained | OPEN | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) E |
+| WW-OE-2401 | WW-U-2401 | Who the two persons are | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E. Chapter 7 makes both persons probable, WW-X-2401 (very high) and WW-X-2402 (high); neither is confirmed |
+| WW-OE-2402 | WW-U-2401 | In what sense the days together began on this day | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2403 | WW-U-2402 | Why マトリシカ cannot die | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2404 | WW-U-2402 | Whether she visits the old woman, and whether she stops harming herself | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2405 | WW-U-2402 | Whether the statue is removed and the pond recovers | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2406 | WW-U-2402 | Whether イレイナ's reaction to cats is gone for good | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2407 | WW-U-2402 | Whether and how マトリシカ agreed, and when the plan was formed | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2408 | WW-U-2403 | Whether the arrested merchant is the one the official awaits, and what became of him | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2409 | WW-U-2403 | Why the East does not tell, and what イレイナ thinks of the answer | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2410 | WW-U-2404 | Whether サヤ and アムネシア learn that their witch bears one name, and why neither asks | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2411 | WW-U-2404 | Why サヤ's hat seems familiar to ユーリィ | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2412 | WW-U-2404 | What became of the injured | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2413 | WW-U-2404 | Whether サヤ or the Association learns what the shot did | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2414 | WW-U-2405 | Why she still speaks of the rejecting constitution as hers | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2415 | WW-U-2405 | What ミスティ is charged with | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2416 | WW-U-2405 | Whether anything follows for the guests | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2417 | WW-U-2405 | Whether and of whom アヴィリア is jealous | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2418 | WW-U-2405 | Whether ココ learns of the disguise | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2419 | WW-U-2405 | ミスティ's motive and penalty | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2420 | WW-U-2406 | What becomes of the traveller, her name and her eye | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2421 | WW-U-2406 | What the parents are told, and whether they learn of the exchange | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2422 | WW-U-2406 | Whether the sister at home understood the address at the table | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2423 | WW-U-2406 | Whose wish the last request is | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2424 | WW-U-2406 | How the traveller remembers the childhood as herself | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2425 | WW-U-2406 | Whether the life she took has given the sister at home what she wanted | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2426 | WW-U-2407 | Name of the travelling witch and her relation to イレイナ [suspected outside knowledge] | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2427 | WW-U-2407 | What became of the people of ビエラ | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2428 | WW-U-2407 | Whether the sacrifices had any effect | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2429 | WW-U-2407 | When and to whom the opening is told | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2430 | WW-U-2407 | Cause of the passage and of the return | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2431 | WW-U-2407 | Why フラン kept silent towards her pupil | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2432 | WW-U-2407 | Which account of フラン's beginnings holds | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2433 | WW-U-2407 | The diary's friend and the adventurer who frees slaves | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2434 | WW-U-2407 | The witch and the mage seen near the gate | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2435 | WW-U-2407 | How far the two travel together | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2436 | WW-U-2407 | “A way of not going back to the past” | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2437 | WW-U-2407 | Where the bones are | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2438 | WW-U-2407 | Whether the comet is gone | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
+| WW-OE-2439 | WW-U-2407 | Whether フラン used what she had read in the diary | OPEN | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) E |
 
 Rows WW-OE-0601 to WW-OE-0704: state at the end of WW-MAIN-V02 (s038), 2026-12-21. These are their first states, so no `WW-R` row stands behind them; all are recorded as `OPEN`. The V01 endpoints above keep their 2026-12-13 states: where a V02 unit bears on one of them (WW-OE-0488, 0489, 0490), the route is the V02 edge or annex row named in the V02 reading, and the state is not changed here.
 
@@ -2877,6 +3226,8 @@ Rows WW-OE-1801 to WW-OE-1844: state at the end of WW-MAIN-V06 (s042), 2026-12-2
 
 Rows WW-OE-2101 to WW-OE-2139: state at the end of WW-MAIN-V07 (s042), 2026-12-23. These are their first states. Five questions of chapters 7 and 8 are answered in whole or in part by a later chapter of the same volume. WW-OE-2128 (why the teacher is at the academy) is recorded as `CLOSED_BY_LATER_DISCLOSURE`, because she says it herself in chapter 10, and WW-OE-2127 (how リナリア knows, and why she asks) as `PARTLY_ADDRESSED`. WW-OE-2124, 2125 and 2126 are closed, because the reviewer confirmed the edges that carry the answers (WW-R-2120, 2118, 2119). All others are `OPEN`. WW-OE-1841 of V06 moves to `PARTLY_ADDRESSED`, since WW-X-2119 is confirmed (WW-R-2121); WW-OE-0963, 0965 and 1840 keep their states and have dated additions in their Routes cells. No other earlier row changes its state.
 
+Rows WW-OE-2401 to WW-OE-2439: state at the end of WW-MAIN-V08 (s040), 2026-12-23. These are their first states, so no `WW-R` row stands behind them; all are recorded as `OPEN`. Chapter 7 makes the two persons of WW-OE-2401 probable, but the edges that would carry the answer (WW-X-2401, 2402) are not confirmed.
+
 ## Knowledge and evidence routes
 
 | Volume | Annex knowledge table | Annex evidence table |
@@ -2888,6 +3239,7 @@ Rows WW-OE-2101 to WW-OE-2139: state at the end of WW-MAIN-V07 (s042), 2026-12-2
 | WW-MAIN-V05 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) C（WW-K-1501〜1535） | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) J（WW-E-1501〜1617） |
 | WW-MAIN-V06 | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) C（WW-K-1801〜1832） | [V06 別冊](registers/WW_MAIN_V06_REGISTER_ANNEX.md) J（WW-E-1801〜1892） |
 | WW-MAIN-V07 | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) C (WW-K-2101 to 2138) | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) J (WW-E-2101 to 2211) |
+| WW-MAIN-V08 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) C (WW-K-2401 to 2435) | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) J (WW-E-2401 to 2449) |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -2904,3 +3256,4 @@ Rows WW-OE-2101 to WW-OE-2139: state at the end of WW-MAIN-V07 (s042), 2026-12-2
 | WW-AH-011 | 2026-12-23 | Recorded the units, constraints, edges, rules and endpoints of WW-MAIN-V06 (WW-TX-0006) | 8 unit lines; WW-T-1801 to 1810; index lines of WW-X-1801 to 1823 (blocks in [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md): 3 SAME_REFERENT_CONFIRMED at the name tier with reviewer dispositions and WW-R-1803 to 1805, 10 POSSIBLE_SAME_REFERENT, 9 UNRESOLVED, 1 SITUATION_VARIATION); 26 rule lines; 44 endpoint lines (all OPEN); routes to the V06 annex knowledge and evidence tables; dated additions to WW-X-1221 (four fields) and to the Routes cells of WW-OE-0696, 0964, 0965, 0967 and 0991; a dated state line under the administrative table; earlier rows and text unchanged |
 | WW-AH-012 | 2026-12-23 | Moved the blocks WW-X-0301 to 1226 to [part 3](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_03.md) (WW-GR-0004 (4)) | 353 blocks with the introductory paragraphs of their volumes, compared byte for byte; an index of them stands in their place; no wording, type or strength changed |
 | WW-AH-013 | 2026-12-23 | Recorded the units, constraints, edges, rules and endpoints of WW-MAIN-V07 (WW-TX-0007) | 10 unit lines; WW-T-2101 to 2112; index lines of WW-X-2101 to 2130 (blocks in [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md): 10 SAME_REFERENT_CONFIRMED and 4 SAME_EVENT_RETOLD with reviewer dispositions and WW-R-2101 to 2103 and 2110 to 2120, 9 POSSIBLE_SAME_REFERENT, 7 UNRESOLVED); 27 rule lines; 39 endpoint lines (34 OPEN, 1 PARTLY_ADDRESSED, 4 CLOSED_BY_LATER_DISCLOSURE); routes to the V07 annex knowledge and evidence tables; WW-X-1818 set to SAME_REFERENT_CONFIRMED (WW-R-2109) and WW-OE-1841 to PARTLY_ADDRESSED (WW-R-2121); dated additions to WW-X-1559, 1818 and 1819 in part 2, to WW-X-0976, 0998, 1000 and 1008 in [part 3](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_03.md), and to the Routes cells of WW-OE-0963, 0965, 1840 and 1841; a dated state line under the administrative table; new rows and additions in English (WW-GR-0006); earlier rows and text otherwise unchanged |
+| WW-AH-014 | 2026-12-23 | Recorded the units, constraints, edges, rules and endpoints of WW-MAIN-V08 (WW-TX-0008) | 7 unit lines; WW-T-2401 to 2419; index lines of WW-X-2401 to 2445 (blocks in [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md): 18 SAME_REFERENT_CONFIRMED and 1 SAME_EVENT_RETOLD with reviewer dispositions and WW-R-2407 to 2425, 16 POSSIBLE_SAME_REFERENT, 8 UNRESOLVED, 1 FORMAL_RHYME, 1 SITUATION_VARIATION); 24 rule lines; 39 endpoint lines, all OPEN; WW-X-2117, WW-X-2101 and WW-X-1517 raised to high (WW-R-2401, 2402); WW-OE-0696 and WW-OE-0489 closed at the name tier (WW-R-2406, 2426); dated additions to WW-X-0313, 0925, 0986, 1559, 2102, 2113, 2114 and 2118 and to thirteen endpoints |

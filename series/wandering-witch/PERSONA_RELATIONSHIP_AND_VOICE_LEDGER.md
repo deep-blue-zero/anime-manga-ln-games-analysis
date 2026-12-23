@@ -2,14 +2,14 @@
 title: "Wandering Witch — Persona, Relationship and Voice Ledger"
 artifact_id: WW_PERSONA_LEDGER
 artifact_type: persona_relationship_voice_ledger
-version: "1.10"
+version: "1.11"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Cumulative subject identities, subject state routes and directed tie index; the full state, tie, voice and opportunity rows live in the annexes and their interpretation in the readings"
-source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004), WW-MAIN-V05 (WW-WV-0005), WW-MAIN-V06 (WW-WV-0006) and WW-MAIN-V07 (WW-WV-0007) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 08–25 and the 2014 Upper and Lower editions unadmitted"
+source_boundary: "WW-MAIN-V01 (WW-WV-0001), WW-MAIN-V02 (WW-WV-0002), WW-MAIN-V03 (WW-WV-0003), WW-MAIN-V04 (WW-WV-0004), WW-MAIN-V05 (WW-WV-0005), WW-MAIN-V06 (WW-WV-0006), WW-MAIN-V07 (WW-WV-0007) and WW-MAIN-V08 (WW-WV-0008) only, with the checkpoint WW-CP-01 at the end of WW-MAIN-V05; main volumes 09–25 and the 2014 Upper and Lower editions unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-23
 ---
@@ -78,6 +78,8 @@ Checkpoint review asks whether coverage overrepresents one narrator mode, dramat
 
 *State after 2026-12-23 (WW-TX-0007).* The initialized table is still kept as written. WW-PA-001: WW-MAIN-V07 adds 34 subjects (WW-SUB-391 to 424), each with its basis in the text. WW-SUB-002 is used again directly for chapter 4, on the basis recorded in its V07 line and in WW-X-2111. The フラン of chapter 4 has a separate identifier, WW-SUB-424, joined to WW-SUB-003 by the possible edge WW-X-2112. WW-SUB-001 is joined to seven V07 narrators, each of whom has a separate identifier, by name-tier edges (WW-X-2101, 2105, 2107, 2109, 2115, 2117, 2121; WW-R-0901, WW-GR-0005 (1)). WW-PA-002: 51 directed ties and 50 voice rows are recorded for V07 in its annex. WW-PA-003: unchanged; no model or independent test exists.
 
+*State after 2026-12-23 (WW-TX-0008).* The initialized table is still kept as written. WW-PA-001: WW-MAIN-V08 adds 34 subjects (WW-SUB-425 to 458), each with its basis in the text. WW-SUB-002, 003, 220, 235, 237, 283 and 394 are used again directly, on the basis recorded in their V08 lines and in WW-X-2413 to 2417, 2424 and 2433. WW-SUB-001 is joined to the narrators of chapters 2, 3, 5, 6 and 7, each of whom has a separate identifier, by name-tier edges (WW-X-2404, 2409, 2422, 2429, 2434; WW-R-0901). WW-PA-002: 39 directed ties and 45 voice rows are recorded for V08 in its annex. WW-PA-003: unchanged; no model or independent test exists.
+
 ## Subject identity register (WW-SUB)
 
 Subjects WW-SUB-001 to WW-SUB-051 were first recorded from WW-MAIN-V01 (WW-TX-0001). A name is given only as far as the text establishes it. Chapter numbers are chapters of V01. An identifier is never merged or renumbered: where two identifiers prove to be one person, both stay and a `WW-X` edge in the [atlas](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS.md) joins them. "Allowed naming" holds at the end of V01.
@@ -95,6 +97,7 @@ Subjects WW-SUB-001 to WW-SUB-051 were first recorded from WW-MAIN-V01 (WW-TX-00
 - **WW-MAIN-V05（2026-12-23 に追記）:** WW-R-0901 の名の段の指示対象として使う。第五巻の、名イレイナを持つ語り手には単位ごとの番号を与え、名の段の縁で結ぶ。WW-SUB-293（第一章、WW-X-1501）、295（第二章、1506）、302（第三章、1509）、327（第八章、1538）、334（第九章の白丸の区間、1550）。どれも SAME_REFERENT_CONFIRMED（名の段。WW-R-1507〜1511）。名の出ない第五章、第六章の最後の区間、第七章の語り手（WW-SUB-313、317、321）は POSSIBLE_SAME_REFERENT のまま（WW-X-1521 中、1527 高い、1532 中から高）。旅路の段で確認したのは、第二章と第三章（WW-X-1510、WW-R-1512）、第一章と第八章（WW-X-1539、WW-R-1513）の二組だけで、既刊の語り手との旅路の段は決めない（WW-X-1502、1542、1551）。名だけが出る単位の根拠：WW-U-1504 フランの地の文とシーラの台詞の名、フランの弟子という関係。〔V05 s015.b0004〕〔V05 s015.b0025〕〔V05 s015.b0031〕 WW-U-1506 アムネシアの言う名と、出会いの記憶。〔V05 s021.b0056〕〔V05 s021.b0303〕〔V05 s023.b0011〕〔V05 s023.b0033〕 V05 の境界での呼び方：名の段ではイレイナ。旅路の同一を言う時は縁を添える。
 - **WW-MAIN-V06（2026-12-23 に追記）:** WW-R-0901 の名の段の指示対象として使う。第六巻の語り手には単位ごとの番号を与え、名の段の縁で結ぶ。SAME_REFERENT_CONFIRMED（名の段だけ）は、WW-SUB-352（第三章、WW-X-1807、WW-R-1803）、WW-SUB-359（第四章、WW-X-1809、WW-R-1804）、WW-SUB-373（第六章、WW-X-1814、WW-R-1805）。POSSIBLE_SAME_REFERENT は、WW-SUB-340（第一章、WW-X-1801、とても高い）、WW-SUB-349（第二章、WW-X-1805、とても高い）、WW-SUB-367（第五章、WW-X-1812、とても高い）、WW-SUB-379（第七章、WW-X-1816、高い）、WW-SUB-384（第八章、WW-X-1818、とても高い）。既刊の語り手との旅路の段は、八つとも UNRESOLVED である（WW-X-1802、WW-X-1806、WW-X-1808、WW-X-1810、WW-X-1813、WW-X-1815、WW-X-1817、WW-X-1819）。V06 の境界での呼び方：名の段ではイレイナ。可能の縁の単位では、縁を添える。
 - **WW-MAIN-V07 (added 2026-12-23):** Used as the referent of the name tier of WW-R-0901. The narrators of V07 who bear the name イレイナ, and the narrators who are travelling witches without a name, have been given an identifier for each unit and are connected by edges at the name tier. SAME_REFERENT_CONFIRMED are WW-SUB-397 (chapter 3, WW-X-2107, WW-R-2101), WW-SUB-402 (the Witch of Ash of chapter 4, WW-X-2109, WW-R-2103), WW-SUB-418 (the teacher of chapters 7 to 10, WW-X-2121, WW-R-2114). POSSIBLE_SAME_REFERENT are WW-SUB-393 (chapter 2, WW-X-2105, very high), WW-SUB-407 (chapter 5, WW-X-2115, very high), WW-SUB-391 (chapter 1, WW-X-2101, medium), WW-SUB-412 (chapter 6, WW-X-2117, medium). At the journey tier WW-X-2102, WW-X-2106, WW-X-2108, WW-X-2110, WW-X-2116, WW-X-2118 and WW-X-2122 are UNRESOLVED. The teacher of the serial has an edge at the journey tier, WW-X-2123 (SAME_REFERENT_CONFIRMED, WW-R-2115), only with the narrator of V06 chapter 8 (WW-SUB-384). Naming at the boundary of V07: イレイナ at the name tier. In units with a possible edge the edge is added. The narrators of chapters 1 and 6 have no name and are therefore called the narrator.
+- **WW-MAIN-V08 (added 2026-12-23):** Used as the referent of the name tier of WW-R-0901. The narrators of V08 who bear the name イレイナ have an identifier for each unit and are connected by edges at the name tier. SAME_REFERENT_CONFIRMED are WW-SUB-427 (chapter 2, WW-X-2404, WW-R-2407), WW-SUB-443 (chapter 5, WW-X-2422, WW-R-2415), WW-SUB-453 (chapter 7, WW-X-2434, WW-R-2423), and サヤ's teacher, spoken of in chapter 4, WW-SUB-441 (WW-X-2421, WW-R-2414), with WW-SUB-442 through WW-X-2420 (WW-R-2413). POSSIBLE_SAME_REFERENT are WW-SUB-433 (chapter 3, WW-X-2409, very high), WW-SUB-447 (chapter 6, WW-X-2429, very high) and WW-SUB-440 (WW-X-2419, medium to high). With the narrator of chapter 1 (WW-X-2403) and the outside narrator of chapter 4 (WW-X-2418) the link is UNRESOLVED. At the journey tier the narrators of chapters 2 and 5 are joined with each other (WW-X-2423, confirmed, WW-R-2416) and with that of chapter 7 as possible, very high (WW-X-2435); WW-X-2405, 2410, 2426, 2430 and 2436 are UNRESOLVED. The narrator of chapter 2 is joined to that of V07 chapter 6 as possible, high (WW-X-2408).
 
 ### WW-SUB-002
 
@@ -108,6 +111,7 @@ Subjects WW-SUB-001 to WW-SUB-051 were first recorded from WW-MAIN-V01 (WW-TX-00
 - **WW-MAIN-V04（2026-12-21 に追記）:** WW-U-1202（一年後の区間）と WW-U-1203 で使う。各単位の根拠：WW-U-1202 ユーリィの地の文の名指し〈サヤさん〉、一人称〈ぼく〉、黒髪、魔女、この国でイレイナに会ったという言。既刊のサヤの名の段と特徴に合う。旅路の段の支えは WW-X-1204、1205〔V04 s014.b0181–0213〕。 WW-U-1203 語り手の地の文の名指し〈サヤさん〉、一人称〈ぼく〉、魔法を教わる関係、魔女見習いを志す段階。既刊のサヤの名の段と特徴に合う〔V04 s015.b0003〕〔V04 s015.b0010〕〔V04 s015.b0013〕。 査読の〈査読に問うこと〉の第 15 行で、この使い方は確かとされた。第一巻第一章の国との縁 WW-X-1204 と、第一巻第一章でサヤを教えた滞在との縁 WW-X-1208 は POSSIBLE_SAME_REFERENT、中から高。V04 の境界での呼び方：サヤ。
 - **WW-MAIN-V05（2026-12-23 に追記）:** WW-U-1504（名だけ）と WW-U-1509（章頭と黒丸の区間の語り手を含む）で使う。各単位の根拠：WW-U-1504 名、シーラの弟子、イレイナが見習いになるのを手伝った子というフランの記憶。〔V05 s015.b0023–0031〕 WW-U-1509 名乗りの名、〈ぼく〉、肩ほどの黒い髪と黒い瞳、東洋の出身らしさ、協会の魔女、シーラの弟子、土下座の記憶。〔V05 s027.b0011–0012〕〔V05 s027.b0077〕〔V05 s027.b0143〕〔V05 s029.b0044–0047〕〔V05 s029.b0273〕 第九章の縁 WW-X-1553 は SAME_REFERENT_CONFIRMED（WW-R-1520）。妹はミナ（WW-SUB-335、WW-X-1554、WW-R-1521）。渡した飾りの縁 WW-X-1540（高い）と 1552（中から高）は POSSIBLE_SAME_REFERENT のまま。V05 の境界での呼び方：サヤ。
 - **WW-MAIN-V07 (added 2026-12-23):** Used in WW-U-2104 as the narrator of the first segment of chapter 4. Basis: the witch name in the heading 〔V07 s018.b0003〕, the Witch of Charcoal of whom the official speaks 〔V07 s020.b0033〕, the name サヤ that the Witch of Ash gives in the narration 〔V07 s020.b0078〕, 〈ぼく〉 (“I”, mostly used by boys and men), the witch with grey hair whom she reveres 〔V07 s018.b0047〕. On the side of the earlier volumes, that she gives her name as the Witch of Charcoal 〔V02 s022.b0151〕, and the witch name written side by side with the name 〔V02 s022.b0307〕. The edge is WW-X-2111 (SAME_REFERENT_CONFIRMED, WW-R-2102). In her own segment the name does not appear. Naming at the boundary of V07: サヤ.
+- **WW-MAIN-V08 (added 2026-12-23):** Used in WW-U-2404. Basis: name, 〈ぼく〉, the Association, her master, the teacher in the country of mages 〔V08 s018.b0004〕〔V08 s022.b0012〕. The edge is WW-X-2413 (SAME_REFERENT_CONFIRMED, name tier, WW-R-2408). Naming at the boundary of V08: サヤ.
 
 ### WW-SUB-003
 
@@ -120,6 +124,7 @@ Subjects WW-SUB-001 to WW-SUB-051 were first recorded from WW-MAIN-V01 (WW-TX-00
 - **WW-MAIN-V03（2026-12-21 に追記）:** WW-U-0905、0907、0912（第二の区間、見習いの頃）で使う。各単位の根拠：WW-U-0905 名〈フラン先生〉、魔女名〈星屑の魔女〉、語り手の師、両親の依頼による教育〔V03 s017.b0005–0006〕〔V03 s017.b0013〕。黒髪〔V03 s017.b0006〕は取り消された冒頭の中なので根拠に数えない。WW-U-0907 内側の名〈フラン先生〉、ポストの〈星屑の魔女どの〉、語り手の師であること、手紙の台詞と内側の台詞の一致と、手紙を書き始める場面〔V03 s019.b0008〕〔V03 s019.b0013〕〔V03 s019.b0106–0107〕〔V03 s019.b0122〕。WW-U-0912 名〈フラン〉、師を〈先生〉と呼ぶ、魔女見習い、〈夜闇《やあん》のように黒く〉（第一巻の初出の形容と同じ）〔V03 s028.b0061〕〔V03 s028.b0072〕〔V03 s028.b0080–0083〕〔V01 s019.b0039〕。 査読の同定の表の第 22 行で、この使い方は CONFIRM。V03 の境界での呼び方：フラン。
 - **WW-MAIN-V05（2026-12-23 に追記）:** WW-U-1504（一人称の語り手）と WW-U-1509 で使う。各単位の根拠：WW-U-1504 師匠の呼びかけと紹介、本人の名乗り、魔女名〈星屑の魔女〉、師匠の言の中の黒い髪、学校の先生であること（着任の時は WW-OE-9001）、愛弟子イレイナ。縁は WW-X-1514。〔V05 s015.b0004〕〔V05 s015.b0025〕〔V05 s015.b0055〕〔V05 s015.b0109〕〔V05 s017.b0247〕〔V05 s019.b0042〕〔V05 s019.b0062〕 WW-U-1509 フラン先生の呼び方、夜闇の比喩の黒い髪、星のブローチ、シーラとの姉弟子と妹弟子の関係。〔V05 s029.b0266〕〔V05 s029.b0274〕〔V05 s029.b0421〕〔V05 s029.b0478〕 縁は SAME_REFERENT_CONFIRMED（WW-X-1514、WW-R-1515。WW-X-1556、WW-R-1523）。師匠（WW-SUB-308）と第三巻の人物との縁 WW-X-1517（中）と WW-X-1518（中から高。どちらも WW-R-9063）〔外部知識の混入の疑い〕は POSSIBLE_SAME_REFERENT のまま。V05 の境界での呼び方：フラン。
 - **WW-MAIN-V07 (added 2026-12-23):** Not used in the rows of this volume. The edge WW-X-2112 to the narrator of the third segment of chapter 4, a person who gives the name フラン (WW-SUB-424), is name tier, POSSIBLE_SAME_REFERENT, very high. It is not confirmed because there is neither a witch name nor a single unrepeatable event.
+- **WW-MAIN-V08 (added 2026-12-23):** Used in WW-U-2407. Basis: name in her own mouth; witch name and relation of teacher in イレイナ's narration; the promise repeated 〔V08 s034.b0057–0062〕〔V08 s034.b0478〕〔V08 s034.b0549〕. The edge is WW-X-2433 (SAME_REFERENT_CONFIRMED, name tier, WW-R-2422). As narrator of chapter 1 (WW-SUB-425) she is possible, very high (WW-X-2401). The two accounts of how she became a disciple, in V05 and in V08, are UNRESOLVED (WW-X-2442). Naming at the boundary of V08: フラン; “the girl” before 〔V08 s034.b0057〕.
 
 ### WW-SUB-004
 
@@ -306,6 +311,7 @@ Subjects WW-SUB-001 to WW-SUB-051 were first recorded from WW-MAIN-V01 (WW-TX-00
 - **Allowed naming at this frontier:** イレイナの母。第九章の時点では、もう一人の親。
 - **WW-MAIN-V05（2026-12-23 に追記）:** WW-U-1509 で、フランの言葉の中にだけ使う。根拠：WW-U-1509 フランの〈あなたのお母さん〉の語。〔V05 s029.b0531〕 師匠（WW-SUB-308）との縁 WW-X-1559 は POSSIBLE_SAME_REFERENT、中から高〔外部知識の混入の疑い〕。V05 の境界での呼び方：イレイナの母。師匠と同じ人だとは書かない。
 - **WW-MAIN-V07 (added 2026-12-23):** Not used in the rows of this volume. The mother appears neither in a scene nor in anyone's words (as far as found). To the edge WW-X-1559, with the master (WW-SUB-308), the material on the face of the statue is added (WW-R-2105). Type and strength are not changed [suspected outside knowledge].
+- **WW-MAIN-V08 (added 2026-12-23):** Not used in the rows of this volume. The edge WW-X-2440 to the travelling witch of chapter 7 (WW-SUB-454) is POSSIBLE_SAME_REFERENT, medium to high at most. To WW-X-1559 the likeness and, as a counterinstance, the years are added (WW-R-2402) [suspected outside knowledge].
 
 ### WW-SUB-027
 
@@ -1815,6 +1821,7 @@ Subjects WW-SUB-142 to WW-SUB-233 were first recorded from WW-MAIN-V03 (WW-TX-00
 - **Allowed naming at this frontier:** 第二の区間のフランの師匠。
 - **WW-MAIN-V05（2026-12-23 に追記）:** この巻の行では使わない。第四章の師匠（WW-SUB-308）との縁 WW-X-1517 は POSSIBLE_SAME_REFERENT、中（WW-R-9063）。
 - **WW-MAIN-V07 (added 2026-12-23):** Not used in the rows of this volume. The edge WW-X-2114 to the master of chapter 4 (WW-SUB-403) is POSSIBLE_SAME_REFERENT, medium to high.
+- **WW-MAIN-V08 (added 2026-12-23):** Not used in the rows of this volume. The edge WW-X-2439 to the travelling witch of chapter 7 (WW-SUB-454) is POSSIBLE_SAME_REFERENT, high. WW-X-1517, to the master of V05 (WW-SUB-308), is raised from medium to high (WW-R-2402).
 
 ### WW-SUB-214
 
@@ -1872,6 +1879,7 @@ Subjects WW-SUB-142 to WW-SUB-233 were first recorded from WW-MAIN-V03 (WW-TX-00
 - **Identity status across units:** WW-U-0913 だけ。ほかの単位では使っていない。
 - **Allowed naming at this frontier:** シーラ。
 - **WW-MAIN-V05（2026-12-23 に追記）:** WW-U-1504 と WW-U-1509 で使う。各単位の根拠：WW-U-1504 名と魔女名〈夜闇の魔女〉、第三巻と同じ髪の比喩、煙管、弟子サヤ、協会の職。第三巻第十三章と照らした（WW-X-1515）。〔V05 s015.b0008〕〔V05 s015.b0011〕〔V05 s015.b0013–0016〕〔V05 s015.b0023〕〔V05 s019.b0062〕 WW-U-1509 呼ばれる名、星屑の比喩の金の髪、星と月のブローチ、煙管、サヤの師匠という呼び方。〔V05 s027.b0007〕〔V05 s029.b0264〕〔V05 s029.b0267〕〔V05 s029.b0273〕 縁は SAME_REFERENT_CONFIRMED（WW-X-1515、WW-R-1525。WW-X-1555、WW-R-1522）。煙管は縁の根拠に数えない。第七章の協会の魔女（WW-SUB-325）との縁 WW-X-1534 は低い。魔女名は本文の〈夜闇の魔女〉を採り、口絵の紹介文の違いは口絵の誤りとする（査読の第 46 行）。V05 の境界での呼び方：シーラ。
+- **WW-MAIN-V08 (added 2026-12-23):** Used in WW-U-2404. Basis: name, witch name, pupil, pipe 〔V08 s018.b0004–0005〕. The edge is WW-X-2414 (SAME_REFERENT_CONFIRMED, name tier, WW-R-2409). In WW-U-2407 she is the younger fellow disciple, unnamed there (WW-X-2441, SAME_REFERENT_CONFIRMED, WW-R-2425). Naming at the boundary of V08: シーラ.
 
 ### WW-SUB-221
 
@@ -1995,6 +2003,7 @@ Subjects WW-SUB-234 to WW-SUB-292 were first recorded from WW-MAIN-V04 (WW-TX-00
 - **Identity status across units:** 使用の根拠は次のとおり。WW-U-1207：名、白い髪と黒のカチューシャ、翡翠色の瞳、白を基調としたローブ、一日で記憶を失う状態、故郷エストへの旅、〈イレイナさん〉の呼びかけが第一章と一致。名はネックレスの文字からの過去の自分の推論。門番に〈灰の魔女、イレイナ〉と呼ばれたのは記録の取り違えによる（WW-X-1218）〔V04 s021.b0004–0007〕〔V04 s021.b0237〕〔V04 s021.b0386〕。 WW-U-1208：名乗り、短く白い髪、毎日記憶を失う状態、日記、エストへの旅、〈イレイナさん〉の呼びかけが第七章と一致〔V04 s022.b0013〕〔V04 s022.b0040–0049〕〔V04 s024.b0052〕。 WW-U-1209：名、騎士の格好、サーベル、毎日記憶を失う状態、エストへの旅が一致。区間の語りでほうきを〈ほうきさん〉、語り手を〈イレイナさん〉と呼ぶ〔V04 s025.b0101–0106〕〔V04 s025.b0318〕〔V04 s025.b0335〕。 WW-U-1210：記憶を取り戻した本人が〈わたしはアムネシアで、正統騎士団の一員で、妹がいて〉と言う。同行の連続〔V04 s028.b0022–0026〕〔V04 s030.b0168〕〔V04 s030.b0406〕。
 - **Allowed naming at this frontier:** Reference の欄の呼び方。名を補わない。
 - **WW-MAIN-V05（2026-12-23 に追記）:** WW-U-1501（語り手の話の中だけ）と WW-U-1506（白丸の区間の語り手）で使う。各単位の根拠：WW-U-1501 聞き手と地の文が名を与える。抱擁による別れと、相手が自分の過去と未来のために旅立つという中身が第四巻第十章〔V04 s030.b0623–0624〕〔V04 s032.b0012–0013〕と合う（WW-X-1503）。〔V05 s011.b0003〕〔V05 s011.b0033〕〔V05 s011.b0037〕 WW-U-1506 名乗りかけの名とショコラの呼ぶ名、白い短い髪と黒のカチューシャ、サーベル、エスト、記憶の回復、日記、イレイナとの出会いの記憶。縁は WW-X-1522。〔V05 s021.b0015–0016〕〔V05 s021.b0055〕〔V05 s021.b0225〕〔V05 s021.b0294〕〔V05 s021.b0302–0303〕 第一章での使用は INFERENCE、高いで、別れの縁 WW-X-1503 は語り直しの候補のまま（UNRESOLVED）である。第六章の縁 WW-X-1522 は SAME_REFERENT_CONFIRMED（名と旅路の段、WW-R-1516）。V05 の境界での呼び方：アムネシア。
+- **WW-MAIN-V08 (added 2026-12-23):** Used in WW-U-2404. Basis: name, white hair and hairband, daily loss of memory, the way home with a witch, the sister, the order's uniform 〔V08 s020.b0103–0104〕〔V08 s022.b0015–0018〕. The edge is WW-X-2415 (SAME_REFERENT_CONFIRMED, name tier, WW-R-2410). Naming at the boundary of V08: アムネシア.
 
 ### WW-SUB-236
 
@@ -2011,6 +2020,7 @@ Subjects WW-SUB-234 to WW-SUB-292 were first recorded from WW-MAIN-V04 (WW-TX-00
 - **Alias or hidden-identity boundary:** ほかの主体と結ぶ縁はない。
 - **Identity status across units:** WW-U-1202 だけ。ほかの単位では使っていない。
 - **Allowed naming at this frontier:** Reference の欄の呼び方。名を補わない。
+- **WW-MAIN-V08 (added 2026-12-23):** Used in WW-U-2404. Basis: name, former criminal organisation, coffee and its result, 〈ハードボイルド〉 〔V08 s020.b0031–0042〕. The edge is WW-X-2416 (SAME_REFERENT_CONFIRMED, name tier, WW-R-2411). She is one of the two in the newspaper picture of chapter 5 (WW-X-2428, SAME_REFERENT_CONFIRMED, WW-R-2419). Naming at the boundary of V08: ユーリィ.
 
 ### WW-SUB-238
 
@@ -2383,6 +2393,7 @@ Subjects WW-SUB-234 to WW-SUB-292 were first recorded from WW-MAIN-V04 (WW-TX-00
 - **Identity status across units:** WW-U-1210 だけ。ほかの単位では使っていない。
 - **Allowed naming at this frontier:** Reference の欄の呼び方。名を補わない。
 - **WW-MAIN-V05（2026-12-23 に追記）:** WW-U-1506（黒丸の区間の語り手）で使う。根拠：WW-U-1506 名乗り、白い長い髪と黒のリボン、魔法使い、市民の世話を焼く仕事の自己申告、〈なのです〉。縁は WW-X-1523。〔V05 s021.b0013〕〔V05 s021.b0150〕〔V05 s021.b0171〕 縁 WW-X-1523 は SAME_REFERENT_CONFIRMED（名と旅路の段、WW-R-1517）。V05 の境界での呼び方：アヴィリア。
+- **WW-MAIN-V08 (added 2026-12-23):** Used in WW-U-2405. Basis: name, エスト (Esuto), the sister アムネシア, the search for a home, 〈なのです〉 〔V08 s025.b0098–0104〕. The edge is WW-X-2424 (SAME_REFERENT_CONFIRMED, name tier, WW-R-2417). Naming at the boundary of V08: アヴィリア.
 
 ### WW-SUB-284
 
@@ -2586,6 +2597,7 @@ Subjects WW-SUB-293 to WW-SUB-339 were first recorded from WW-MAIN-V05 (WW-TX-00
 - **Identity status across units:** WW-U-1504 と WW-U-1509 で使う。後の単位の根拠は次のとおり。WW-U-1509：フランの〈私の師匠〉の呼び方と、同じ師匠の下の姉弟子と妹弟子という言。〔V05 s029.b0421〕〔V05 s029.b0478〕〔V05 s029.b0495〕〔V05 s029.b0527〕
 - **Allowed naming at this frontier:** 師匠。名を補わない。手紙の受け手、母、書物の作者と同じだと書く時は、縁と確度を添える。
 - **WW-MAIN-V07 (added 2026-12-23):** Not used in the rows of this volume. The edge WW-X-2113 to the master of chapter 4 (WW-SUB-403) is POSSIBLE_SAME_REFERENT, high. When the masters of the two units are written about as one person, this edge is added. The name does not appear in this volume either (WW-OE-2110) [suspected outside knowledge].
+- **WW-MAIN-V08 (added 2026-12-23):** The rows of this volume stand under WW-SUB-454, the travelling witch of chapter 7. The edge WW-X-2438 is SAME_REFERENT_CONFIRMED (WW-R-2424); it stands or falls with WW-X-2441. Added for her appearance: pale grey hair, eyes of lapis blue and a star-shaped brooch; to the girl she seems to be past twenty, and her exact age cannot be told 〔V08 s032.b0087〕 (WW-R-2402). The name does not appear in this volume either (WW-OE-2426) [suspected outside knowledge].
 
 ### WW-SUB-309
 
@@ -3257,6 +3269,7 @@ Subjects WW-SUB-391 to WW-SUB-424 were first recorded from WW-MAIN-V07 (WW-TX-00
 - **Alias or hidden-identity boundary:** The name does not appear. Edges: WW-X-2101 (POSSIBLE_SAME_REFERENT), WW-X-2102 (UNRESOLVED), WW-X-2103 (SAME_REFERENT_CONFIRMED).
 - **Identity status across units:** WW-U-2101 only. Not used in any other unit. Has an identifier separate from that of the narrator of chapter 6 (WW-SUB-412) and is connected with it by WW-X-2103 (journey tier between these two chapters only, confirmed, WW-R-2110). The edge WW-X-2101 to WW-SUB-001 is POSSIBLE_SAME_REFERENT (name tier, medium). At the journey tier it is WW-X-2102, UNRESOLVED.
 - **Allowed naming at this frontier:** The narrator of chapter 1, or the narrator. When イレイナ (Ireina) is written, WW-X-2101 and its confidence (medium) are added. Identity at the name tier only (a bearer of the name イレイナ; WW-R-0901). Not used for continuity of the journey or for generalising about disposition. An edge that is not confirmed is used as a possible edge, with its confidence stated.
+- **WW-MAIN-V08 (added 2026-12-23):** Not used in the rows of this volume. WW-X-2101, to WW-SUB-001, goes from medium to high with WW-X-2117, since the narrator of V07 chapter 6 is the same person (WW-X-2103, WW-R-2401).
 
 ### WW-SUB-392
 
@@ -3265,6 +3278,7 @@ Subjects WW-SUB-391 to WW-SUB-424 were first recorded from WW-MAIN-V07 (WW-TX-00
 - **Alias or hidden-identity boundary:** In chapter 1 the name is withheld; in chapter 6 the narrator tells the scene again as that of the day of the first visit, and she gives her name herself 〔V07 s025.b0352–0359〕. Edges: WW-X-2104 (SAME_EVENT_RETOLD; the two scenes are the same event), WW-X-2124 (SAME_REFERENT_CONFIRMED; ナターシャ four hundred years ago, WW-SUB-420).
 - **Identity status across units:** Used in WW-U-2101 and WW-U-2106. Basis in the later unit: WW-U-2106, she gives her name herself 〔V07 s025.b0359〕, ルシェーラ (Rushēra) recognises her 〔V07 s025.b0340–0343〕. The use as the same person as the shopkeeper of chapter 1 stands on the same support as WW-X-2104 (confirmed, WW-R-2111). Not used on the side of chapter 8.
 - **Allowed naming at this frontier:** ナターシャ. When what the reader knows at the point of chapter 1 is discussed, the shopkeeper. When connected with the person of four hundred years ago, WW-X-2124 is added.
+- **WW-MAIN-V08 (added 2026-12-23):** Not used in the rows of this volume. The edge WW-X-2406 to the old woman of four hundred years in chapter 2 (WW-SUB-431) is POSSIBLE_SAME_REFERENT, very high.
 
 ### WW-SUB-393
 
@@ -3281,6 +3295,7 @@ Subjects WW-SUB-391 to WW-SUB-424 were first recorded from WW-MAIN-V07 (WW-TX-00
 - **Alias or hidden-identity boundary:** She does not falsify the name. What she falsifies is the status of being a witch, and she discloses this herself to the narrator within the chapter 〔V07 s014.b0025–0047〕. No edge is set up in this volume.
 - **Identity status across units:** WW-U-2102 only. Not used in any other unit.
 - **Allowed naming at this frontier:** シャロン. When scenes in front of the country and the robbers are written about, シャロン, who calls herself a witch.
+- **WW-MAIN-V08 (added 2026-12-23):** Used in WW-U-2404. Basis: name, 〈ボク〉, dresses as a witch and is none 〔V08 s020.b0118–0119〕〔V08 s020.b0131〕. The edge is WW-X-2417 (SAME_REFERENT_CONFIRMED, name tier, WW-R-2412). She is one of the two in the newspaper picture of chapter 5 (WW-X-2428, SAME_REFERENT_CONFIRMED, WW-R-2419). Naming at the boundary of V08: シャロン.
 
 ### WW-SUB-395
 
@@ -3425,6 +3440,7 @@ Subjects WW-SUB-391 to WW-SUB-424 were first recorded from WW-MAIN-V07 (WW-TX-00
 - **Alias or hidden-identity boundary:** The name does not appear. The colour plate and the illustrations treat her as イレイナ, but this is not counted as basis in the text. Edges: WW-X-2103 (SAME_REFERENT_CONFIRMED), WW-X-2117 (POSSIBLE_SAME_REFERENT), WW-X-2118 (UNRESOLVED).
 - **Identity status across units:** WW-U-2106 only. Not used in any other unit. Connected with the narrator of chapter 1 (WW-SUB-391) by WW-X-2103 (confirmed, WW-R-2110). The edge WW-X-2117 to WW-SUB-001 is POSSIBLE_SAME_REFERENT (name tier, medium). At the journey tier it is WW-X-2118, UNRESOLVED.
 - **Allowed naming at this frontier:** The narrator of chapter 6, or the narrator. When イレイナ is written, WW-X-2117 and its confidence (medium) are added. Identity at the name tier only (a bearer of the name イレイナ; WW-R-0901). Not used for continuity of the journey or for generalising about disposition. An edge that is not confirmed is used as a possible edge, with its confidence stated.
+- **WW-MAIN-V08 (added 2026-12-23):** Not used in the rows of this volume. The edge WW-X-2408 to the narrator of chapter 2 (WW-SUB-427) is POSSIBLE_SAME_REFERENT, high. By it WW-X-2117, to WW-SUB-001, goes from medium to high (WW-R-2401).
 
 ### WW-SUB-413
 
@@ -3433,6 +3449,7 @@ Subjects WW-SUB-391 to WW-SUB-424 were first recorded from WW-MAIN-V07 (WW-TX-00
 - **Alias or hidden-identity boundary:** That she was a dragon rests on her own words and on what ナターシャ tells 〔V07 s025.b0362–0377〕. No edge is set up in this volume.
 - **Identity status across units:** WW-U-2106 only. Not used in any other unit.
 - **Allowed naming at this frontier:** ルシェーラ. When the time before the sealing is written about, the ancient dragon.
+- **WW-MAIN-V08 (added 2026-12-23):** Not used in the rows of this volume. The edge WW-X-2407 to the sleeper of the dragon people in chapter 2 (WW-SUB-432) is POSSIBLE_SAME_REFERENT, very high.
 
 ### WW-SUB-414
 
@@ -3522,6 +3539,280 @@ Subjects WW-SUB-391 to WW-SUB-424 were first recorded from WW-MAIN-V07 (WW-TX-00
 - **Identity status across units:** WW-U-2104 only. Not used in any other unit. The edge WW-X-2112 to WW-SUB-003 is POSSIBLE_SAME_REFERENT (name tier, very high). Since there is neither a witch name nor a single unrepeatable event, it is not confirmed.
 - **Allowed naming at this frontier:** フラン. When connected with フラン of the earlier volumes, WW-X-2112 and its confidence (very high) are added.
 
+Subjects WW-SUB-425 to WW-SUB-458 were first recorded from WW-MAIN-V08 (WW-TX-0008). Chapter numbers are chapters of V08. Each narrator who bears the name イレイナ (Ireina) has a separate identifier and is joined to WW-SUB-001 by a name-tier edge, as WW-R-0901 requires. The unnamed narrator of chapter 1 also has a separate identifier and is joined to フラン (Furan), WW-SUB-003, by a possible edge. フラン of chapter 7 is entered under WW-SUB-003 itself, on the ground given in her V08 line. WW-SUB-448 and WW-SUB-449 bear each other's names of birth. The edges are in the [atlas, part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md). "Allowed naming" holds at the end of V08. The fields were composed after the review, from the subject rows of the annex and the edges as disposed.
+
+### WW-SUB-425
+
+- **Reference as the text establishes it:** Narrator of chapter 1, unnamed.
+- **First unit and basis there:** WW-U-2401 (chapter 1). The first person of the chapter; waits for one day; leaves a room with a badly fitting door. Joined to フラン (Furan) of chapter 7 by WW-X-2401. 〔V08 s011.b0003–0020〕
+- **Alias or hidden-identity boundary:** The name is withheld, and chapter 7 makes フラン (Furan) very probable. Edges: WW-X-2401 (POSSIBLE_SAME_REFERENT, very high), WW-X-2403 (UNRESOLVED).
+- **Identity status across units:** WW-U-2401 only. Not used in any other unit. No tier confirmed; WW-X-2401, very high.
+- **Allowed naming at this frontier:** “the narrator of chapter 1”. An edge that is not confirmed is used as a possible edge, with its confidence stated. No name is supplied.
+
+### WW-SUB-426
+
+- **Reference as the text establishes it:** The woman to be met, 〈彼女〉 (she), unnamed, absent.
+- **First unit and basis there:** WW-U-2401 (chapter 1). The narrator's words only. Joined to イレイナ (Ireina) of chapter 7 by WW-X-2402. 〔V08 s011.b0008–0012〕
+- **Alias or hidden-identity boundary:** The name is withheld, and chapter 7 makes イレイナ (Ireina) highly probable. Edges: WW-X-2402 (POSSIBLE_SAME_REFERENT, high).
+- **Identity status across units:** WW-U-2401 only. Not used in any other unit. No tier confirmed; WW-X-2402, high.
+- **Allowed naming at this frontier:** “the woman to be met”. An edge that is not confirmed is used as a possible edge, with its confidence stated. No name is supplied.
+
+### WW-SUB-427
+
+- **Reference as the text establishes it:** Narrator of chapter 2, イレイナ.
+- **First unit and basis there:** WW-U-2402 (chapter 2). Name and witch name in her own mouth and the guard's. 〔V08 s012.b0080〕〔V08 s012.b0122〕
+- **Alias or hidden-identity boundary:** Edges: WW-X-2404 (SAME_REFERENT_CONFIRMED, WW-R-2407), WW-X-2405 (UNRESOLVED), WW-X-2408 (POSSIBLE_SAME_REFERENT, high), WW-X-2410 (UNRESOLVED), WW-X-2423 (SAME_REFERENT_CONFIRMED, WW-R-2416), WW-X-2430 (UNRESOLVED), WW-X-2435 (POSSIBLE_SAME_REFERENT, very high).
+- **Identity status across units:** WW-U-2402 only. Not used in any other unit. Name tier, WW-X-2404 (confirmed); journey tier: with chapter 5 WW-X-2423 (confirmed), otherwise open.
+- **Allowed naming at this frontier:** イレイナ, as narrator of chapter 2. When connected with WW-SUB-001: Identity at the name tier only (a bearer of the name イレイナ; WW-R-0901). Not used for continuity of the journey or for generalising about disposition. An edge that is not confirmed is used as a possible edge, with its confidence stated.
+
+### WW-SUB-428
+
+- **Reference as the text establishes it:** マトリシカ (Matorishika).
+- **First unit and basis there:** WW-U-2402 (chapter 2). Gives her name in the letter and in speech. 〔V08 s012.b0015〕〔V08 s012.b0050〕
+- **Alias or hidden-identity boundary:** No edge is set up in this volume.
+- **Identity status across units:** WW-U-2402 only. Not used in any other unit. Local; no earlier bearer of the name was found.
+- **Allowed naming at this frontier:** マトリシカ.
+
+### WW-SUB-429
+
+- **Reference as the text establishes it:** Official of アンルーニー (Anrūnī), unnamed.
+- **First unit and basis there:** WW-U-2402 (chapter 2). Office, the same man on both days. 〔V08 s012.b0175–0181〕〔V08 s014.b0253〕
+- **Alias or hidden-identity boundary:** No edge is set up in this volume.
+- **Identity status across units:** WW-U-2402 only. Not used in any other unit. Local to this unit.
+- **Allowed naming at this frontier:** “the official”. No name is supplied.
+
+### WW-SUB-430
+
+- **Reference as the text establishes it:** イリス (Irisu), witch, dead.
+- **First unit and basis there:** WW-U-2402 (chapter 2). Name in the official's account and on her book. 〔V08 s014.b0020–0024〕〔V08 s014.b0089〕
+- **Alias or hidden-identity boundary:** Dead before the chapter; known from what the official tells and from her book. No edge is set up in this volume.
+- **Identity status across units:** WW-U-2402 only. Not used in any other unit. Local to this unit.
+- **Allowed naming at this frontier:** イリス.
+
+### WW-SUB-431
+
+- **Reference as the text establishes it:** Old woman of four hundred years, unnamed.
+- **First unit and basis there:** WW-U-2402 (chapter 2). Description only. 〔V08 s014.b0460–0464〕
+- **Alias or hidden-identity boundary:** Known from what イレイナ tells of her; not present. Edges: WW-X-2406 (POSSIBLE_SAME_REFERENT, very high).
+- **Identity status across units:** WW-U-2402 only. Not used in any other unit. POSSIBLE, WW-X-2406.
+- **Allowed naming at this frontier:** By description only. An edge that is not confirmed is used as a possible edge, with its confidence stated. No name is supplied.
+
+### WW-SUB-432
+
+- **Reference as the text establishes it:** One of the dragon people who slept for most of four hundred years, unnamed.
+- **First unit and basis there:** WW-U-2402 (chapter 2). Description only. 〔V08 s014.b0467〕
+- **Alias or hidden-identity boundary:** Known from what イレイナ tells; not present. Edges: WW-X-2407 (POSSIBLE_SAME_REFERENT, very high).
+- **Identity status across units:** WW-U-2402 only. Not used in any other unit. POSSIBLE, WW-X-2407.
+- **Allowed naming at this frontier:** By description only. An edge that is not confirmed is used as a possible edge, with its confidence stated. No name is supplied.
+
+### WW-SUB-433
+
+- **Reference as the text establishes it:** Narrator of chapter 3, イレイナ.
+- **First unit and basis there:** WW-U-2403 (chapter 3). Name in her own mouth at the second gate; one continuous first person. Witch name absent. 〔V08 s017.b0123〕〔V08 s017.b0136〕
+- **Alias or hidden-identity boundary:** The witch name does not appear. Edges: WW-X-2409 (POSSIBLE_SAME_REFERENT, very high), WW-X-2410 (UNRESOLVED), WW-X-2430 (UNRESOLVED), WW-X-2436 (UNRESOLVED).
+- **Identity status across units:** WW-U-2403 only. Not used in any other unit. Name tier POSSIBLE, WW-X-2409, very high; journey tier open.
+- **Allowed naming at this frontier:** イレイナ, as narrator of chapter 3. When connected with WW-SUB-001: Identity at the name tier only (a bearer of the name イレイナ; WW-R-0901). Not used for continuity of the journey or for generalising about disposition. An edge that is not confirmed is used as a possible edge, with its confidence stated.
+
+### WW-SUB-434
+
+- **Reference as the text establishes it:** Merchant arrested in the Western Capital, unnamed.
+- **First unit and basis there:** WW-U-2403 (chapter 3). The same man at the fine and the arrest. 〔V08 s017.b0051–0054〕〔V08 s017.b0082–0104〕
+- **Alias or hidden-identity boundary:** No edge is set up in this volume.
+- **Identity status across units:** WW-U-2403 only. Not used in any other unit. Local to this unit.
+- **Allowed naming at this frontier:** “the merchant”. No name is supplied.
+
+### WW-SUB-435
+
+- **Reference as the text establishes it:** Official before the Eastern Capital, unnamed.
+- **First unit and basis there:** WW-U-2403 (chapter 3). Office and one conversation. 〔V08 s017.b0134–0183〕
+- **Alias or hidden-identity boundary:** No edge is set up in this volume.
+- **Identity status across units:** WW-U-2403 only. Not used in any other unit. Local to this unit.
+- **Allowed naming at this frontier:** “the official”. No name is supplied.
+
+### WW-SUB-436
+
+- **Reference as the text establishes it:** Gate guard of the Western Capital, unnamed.
+- **First unit and basis there:** WW-U-2403 (chapter 3). Said to be the same at entry and exit. 〔V08 s017.b0004–0014〕〔V08 s017.b0111–0119〕
+- **Alias or hidden-identity boundary:** No edge is set up in this volume.
+- **Identity status across units:** WW-U-2403 only. Not used in any other unit. Local to this unit.
+- **Allowed naming at this frontier:** “the gate guard”. No name is supplied.
+
+### WW-SUB-437
+
+- **Reference as the text establishes it:** Narrator of chapter 4, outside the story, unnamed.
+- **First unit and basis there:** WW-U-2404 (chapter 4). One continuous third-person voice without an “I” of its own. 〔V08 s020.b0120〕〔V08 s022.b0033〕
+- **Alias or hidden-identity boundary:** Stands outside the story; no self-reference. Edges: WW-X-2418 (UNRESOLVED).
+- **Identity status across units:** WW-U-2404 only. Not used in any other unit. Outside the story; WW-X-2418, UNRESOLVED.
+- **Allowed naming at this frontier:** “the narrator of chapter 4”. No name is supplied.
+
+### WW-SUB-438
+
+- **Reference as the text establishes it:** Manager of the den, unnamed.
+- **First unit and basis there:** WW-U-2404 (chapter 4). Office and address by his men through the chapter. 〔V08 s022.b0003–0005〕〔V08 s024.b0149–0158〕
+- **Alias or hidden-identity boundary:** No edge is set up in this volume.
+- **Identity status across units:** WW-U-2404 only. Not used in any other unit. Local to this unit.
+- **Allowed naming at this frontier:** “the manager”. No name is supplied.
+
+### WW-SUB-439
+
+- **Reference as the text establishes it:** Part-timer C of the den.
+- **First unit and basis there:** WW-U-2404 (chapter 4). The label of the narration. 〔V08 s022.b0065–0086〕〔V08 s024.b0069〕
+- **Alias or hidden-identity boundary:** No edge is set up in this volume.
+- **Identity status across units:** WW-U-2404 only. Not used in any other unit. Local to this unit.
+- **Allowed naming at this frontier:** “part-timer C”.
+
+### WW-SUB-440
+
+- **Reference as the text establishes it:** The witch who refused part-timer C, unnamed.
+- **First unit and basis there:** WW-U-2404 (chapter 4). Grey hair and travel, in the narrator's account of his grudge. 〔V08 s022.b0076–0081〕
+- **Alias or hidden-identity boundary:** Known from the narrator's account of part-timer C's grudge 〔V08 s022.b0073–0083〕. Edges: WW-X-2419 (POSSIBLE_SAME_REFERENT, medium to high).
+- **Identity status across units:** WW-U-2404 only. Not used in any other unit. POSSIBLE, WW-X-2419.
+- **Allowed naming at this frontier:** “the witch who refused him”. An edge that is not confirmed is used as a possible edge, with its confidence stated. No name is supplied.
+
+### WW-SUB-441
+
+- **Reference as the text establishes it:** サヤ's teacher and acquaintance, absent; named イレイナ (Ireina) by the narration.
+- **First unit and basis there:** WW-U-2404 (chapter 4). As in the field Reference. 〔V08 s022.b0012〕〔V08 s022.b0033〕
+- **Alias or hidden-identity boundary:** Edges: WW-X-2420 (SAME_REFERENT_CONFIRMED, WW-R-2413), WW-X-2421 (SAME_REFERENT_CONFIRMED, WW-R-2414).
+- **Identity status across units:** WW-U-2404 only. Not used in any other unit. Name tier, WW-X-2421 (confirmed).
+- **Allowed naming at this frontier:** イレイナ, as サヤ's teacher. When connected with WW-SUB-001: Identity at the name tier only (a bearer of the name イレイナ; WW-R-0901). Not used for continuity of the journey or for generalising about disposition.
+
+### WW-SUB-442
+
+- **Reference as the text establishes it:** The witch who helped アムネシア (Amuneshia), absent, unnamed in the unit.
+- **First unit and basis there:** WW-U-2404 (chapter 4). As in the field Reference. 〔V08 s022.b0015–0016〕〔V08 s024.b0209–0212〕
+- **Alias or hidden-identity boundary:** The unit withholds the name; V04 chapter 10 supplies it. Edges: WW-X-2420 (SAME_REFERENT_CONFIRMED, WW-R-2413).
+- **Identity status across units:** WW-U-2404 only. Not used in any other unit. Name tier through V01 and V04, WW-X-2420 (confirmed).
+- **Allowed naming at this frontier:** “the witch who helped her”; the unit withholds the name. When connected with WW-SUB-001: Identity at the name tier only (a bearer of the name イレイナ; WW-R-0901). Not used for continuity of the journey or for generalising about disposition. No name is supplied.
+
+### WW-SUB-443
+
+- **Reference as the text establishes it:** Narrator of chapter 5, イレイナ (Ireina).
+- **First unit and basis there:** WW-U-2405 (chapter 5). Name in her own mouth, knowledge of アヴィリア's past, one continuous first person. 〔V08 s025.b0012〕〔V08 s025.b0104〕〔V08 s025.b0144〕
+- **Alias or hidden-identity boundary:** Edges: WW-X-2422 (SAME_REFERENT_CONFIRMED, WW-R-2415), WW-X-2423 (SAME_REFERENT_CONFIRMED, WW-R-2416), WW-X-2426 (UNRESOLVED), WW-X-2430 (UNRESOLVED), WW-X-2436 (UNRESOLVED).
+- **Identity status across units:** WW-U-2405 only. Not used in any other unit. Name tier, WW-X-2422 (confirmed); journey tier: with chapter 2 WW-X-2423 (confirmed), otherwise open.
+- **Allowed naming at this frontier:** イレイナ, as narrator of chapter 5. When connected with WW-SUB-001: Identity at the name tier only (a bearer of the name イレイナ; WW-R-0901). Not used for continuity of the journey or for generalising about disposition.
+
+### WW-SUB-444
+
+- **Reference as the text establishes it:** ココ (Koko), owner of the shop.
+- **First unit and basis there:** WW-U-2405 (chapter 5). Gives her name. 〔V08 s025.b0044〕
+- **Alias or hidden-identity boundary:** No edge is set up in this volume.
+- **Identity status across units:** WW-U-2405 only. Not used in any other unit. Local to this unit.
+- **Allowed naming at this frontier:** ココ.
+
+### WW-SUB-445
+
+- **Reference as the text establishes it:** ミスティ (Misuti), first in the ranking.
+- **First unit and basis there:** WW-U-2405 (chapter 5). Named by ココ. 〔V08 s025.b0058–0059〕
+- **Alias or hidden-identity boundary:** No edge is set up in this volume.
+- **Identity status across units:** WW-U-2405 only. Not used in any other unit. Local to this unit.
+- **Allowed naming at this frontier:** ミスティ.
+
+### WW-SUB-446
+
+- **Reference as the text establishes it:** Guest of ミスティ from whom the powder is taken, unnamed.
+- **First unit and basis there:** WW-U-2405 (chapter 5). The same man at the table, at the till and in the backward step. 〔V08 s025.b0362–0364〕〔V08 s025.b0488–0521〕
+- **Alias or hidden-identity boundary:** No edge is set up in this volume.
+- **Identity status across units:** WW-U-2405 only. Not used in any other unit. Local to this unit.
+- **Allowed naming at this frontier:** “the guest”. No name is supplied.
+
+### WW-SUB-447
+
+- **Reference as the text establishes it:** Narrator of chapter 6, イレイナ (Ireina).
+- **First unit and basis there:** WW-U-2406 (chapter 6). Name in the mouths of the traveller and the sister at home, with hair and calling; no witch name; one continuous first person. 〔V08 s028.b0027〕〔V08 s028.b0042〕〔V08 s030.b0262〕
+- **Alias or hidden-identity boundary:** The witch name does not appear. Edges: WW-X-2429 (POSSIBLE_SAME_REFERENT, very high), WW-X-2430 (UNRESOLVED), WW-X-2436 (UNRESOLVED).
+- **Identity status across units:** WW-U-2406 only. Not used in any other unit. Name tier POSSIBLE, WW-X-2429, very high; journey tier open.
+- **Allowed naming at this frontier:** イレイナ, as narrator of chapter 6. When connected with WW-SUB-001: Identity at the name tier only (a bearer of the name イレイナ; WW-R-0901). Not used for continuity of the journey or for generalising about disposition. An edge that is not confirmed is used as a possible edge, with its confidence stated.
+
+### WW-SUB-448
+
+- **Reference as the text establishes it:** The traveller, called フレデリカ (Furederika), born ルナリーク (Runarīku).
+- **First unit and basis there:** WW-U-2406 (chapter 6). Bandaged left eye, her own account, confirmed by the attacker's words; the name alone does not identify. 〔V08 s028.b0072〕〔V08 s028.b0094〕〔V08 s030.b0361–0363〕〔V08 s030.b0352〕
+- **Alias or hidden-identity boundary:** Has borne the name フレデリカ (Furederika) since the day of the stabbing, four years before 〔V08 s030.b0363〕〔V08 s030.b0376〕; by birth ルナリーク (Runarīku). The exchange is first betrayed by a name 〔V08 s030.b0352〕 and explained at 〔V08 s030.b0361–0396〕. No edge is set up in this volume.
+- **Identity status across units:** WW-U-2406 only. Not used in any other unit. Local to this unit.
+- **Allowed naming at this frontier:** “the traveller, called フレデリカ”.
+
+### WW-SUB-449
+
+- **Reference as the text establishes it:** The sister at home, called ルナリーク, born フレデリカ.
+- **First unit and basis there:** WW-U-2406 (chapter 6). Both eyes open, place in the family and the state, the same two passages. 〔V08 s030.b0265–0267〕〔V08 s030.b0352〕〔V08 s030.b0361–0373〕
+- **Alias or hidden-identity boundary:** Has borne the name ルナリーク (Runarīku) since the day of the stabbing, four years before 〔V08 s030.b0363〕〔V08 s030.b0373–0375〕; by birth フレデリカ (Furederika). The exchange is first betrayed by a name 〔V08 s030.b0352〕 and explained at 〔V08 s030.b0361–0396〕. No edge is set up in this volume.
+- **Identity status across units:** WW-U-2406 only. Not used in any other unit. Local to this unit.
+- **Allowed naming at this frontier:** “the sister at home, called ルナリーク”.
+
+### WW-SUB-450
+
+- **Reference as the text establishes it:** Father of the sisters, unnamed.
+- **First unit and basis there:** WW-U-2406 (chapter 6). Kinship in the account. 〔V08 s030.b0048–0050〕〔V08 s030.b0082–0101〕
+- **Alias or hidden-identity boundary:** No edge is set up in this volume.
+- **Identity status across units:** WW-U-2406 only. Not used in any other unit. Local to this unit.
+- **Allowed naming at this frontier:** “the father”. No name is supplied.
+
+### WW-SUB-451
+
+- **Reference as the text establishes it:** Mother of the sisters, unnamed.
+- **First unit and basis there:** WW-U-2406 (chapter 6). Kinship in the account. 〔V08 s030.b0051〕〔V08 s030.b0085–0087〕
+- **Alias or hidden-identity boundary:** No edge is set up in this volume.
+- **Identity status across units:** WW-U-2406 only. Not used in any other unit. Local to this unit.
+- **Allowed naming at this frontier:** “the mother”. No name is supplied.
+
+### WW-SUB-452
+
+- **Reference as the text establishes it:** Soldier who takes over the prisoners and refuses イレイナ's account, unnamed.
+- **First unit and basis there:** WW-U-2406 (chapter 6). Office, one conversation. 〔V08 s030.b0477–0483〕
+- **Alias or hidden-identity boundary:** No edge is set up in this volume.
+- **Identity status across units:** WW-U-2406 only. Not used in any other unit. Local to this unit.
+- **Allowed naming at this frontier:** “the soldier”. No name is supplied.
+
+### WW-SUB-453
+
+- **Reference as the text establishes it:** イレイナ (Ireina), narrator of the white sections and writer of the diary.
+- **First unit and basis there:** WW-U-2407 (chapter 7). Name and witch name in her own mouth. 〔V08 s032.b0259〕〔V08 s034.b0048〕〔V08 s034.b0235–0273〕
+- **Alias or hidden-identity boundary:** Edges: WW-X-2402 (POSSIBLE_SAME_REFERENT, high), WW-X-2434 (SAME_REFERENT_CONFIRMED, WW-R-2423), WW-X-2435 (POSSIBLE_SAME_REFERENT, very high), WW-X-2436 (UNRESOLVED), WW-X-2443 (POSSIBLE_SAME_REFERENT, low to medium).
+- **Identity status across units:** WW-U-2407 only. Not used in any other unit. Name tier, WW-X-2434 (confirmed); journey tier WW-X-2435, WW-X-2436.
+- **Allowed naming at this frontier:** イレイナ, as narrator in chapter 7. When connected with WW-SUB-001: Identity at the name tier only (a bearer of the name イレイナ; WW-R-0901). Not used for continuity of the journey or for generalising about disposition. An edge that is not confirmed is used as a possible edge, with its confidence stated.
+
+### WW-SUB-454
+
+- **Reference as the text establishes it:** The travelling witch, unnamed, later フラン's master.
+- **First unit and basis there:** WW-U-2407 (chapter 7). Grey-haired witch of the library, the same in the visions and in the sky, called master by the grown フラン. 〔V08 s032.b0086–0087〕〔V08 s034.b0320〕〔V08 s034.b0512–0514〕〔V08 s034.b0570〕
+- **Alias or hidden-identity boundary:** The name is withheld throughout. Edges: WW-X-2438 (SAME_REFERENT_CONFIRMED, WW-R-2424), WW-X-2439 (POSSIBLE_SAME_REFERENT, high), WW-X-2440 (POSSIBLE_SAME_REFERENT, medium to high at most).
+- **Identity status across units:** WW-U-2407 only. Not used in any other unit. WW-X-2438 (confirmed) to WW-SUB-308; WW-X-2439, WW-X-2440 POSSIBLE.
+- **Allowed naming at this frontier:** “the travelling witch”; “フラン's master”. An edge that is not confirmed is used as a possible edge, with its confidence stated. No name is supplied.
+
+### WW-SUB-455
+
+- **Reference as the text establishes it:** Sister of the orphanage, unnamed.
+- **First unit and basis there:** WW-U-2407 (chapter 7). フラン's narration. 〔V08 s032.b0018〕〔V08 s032.b0026–0048〕
+- **Alias or hidden-identity boundary:** Edges: WW-X-2444 (POSSIBLE_SAME_REFERENT, low to medium).
+- **Identity status across units:** WW-U-2407 only. Not used in any other unit. Local; WW-X-2444.
+- **Allowed naming at this frontier:** “the sister of the orphanage”. An edge that is not confirmed is used as a possible edge, with its confidence stated. No name is supplied.
+
+### WW-SUB-456
+
+- **Reference as the text establishes it:** Librarian of ビエラ, unnamed.
+- **First unit and basis there:** WW-U-2407 (chapter 7). Office; フラン recognises the one she had spoken with; that the informer is the same person rests on the office. 〔V08 s032.b0059–0061〕〔V08 s034.b0204–0212〕〔V08 s032.b0257〕
+- **Alias or hidden-identity boundary:** No edge is set up in this volume.
+- **Identity status across units:** WW-U-2407 only. Not used in any other unit. Local; the join of two scenes rests on the office.
+- **Allowed naming at this frontier:** “the librarian”. No name is supplied.
+
+### WW-SUB-457
+
+- **Reference as the text establishes it:** Chief of ビエラ, unnamed.
+- **First unit and basis there:** WW-U-2407 (chapter 7). Office and formula; that it is the same person in both years is not said. 〔V08 s032.b0042〕〔V08 s032.b0174〕
+- **Alias or hidden-identity boundary:** No edge is set up in this volume.
+- **Identity status across units:** WW-U-2407 only. Not used in any other unit. Local; one person in both years is not said.
+- **Allowed naming at this frontier:** “the chief”. No name is supplied.
+
+### WW-SUB-458
+
+- **Reference as the text establishes it:** Seller of comet bread, unnamed.
+- **First unit and basis there:** WW-U-2407 (chapter 7). イレイナ's narration. 〔V08 s032.b0216〕〔V08 s032.b0225–0233〕
+- **Alias or hidden-identity boundary:** No edge is set up in this volume.
+- **Identity status across units:** WW-U-2407 only. Not used in any other unit. Local to this unit.
+- **Allowed naming at this frontier:** “the seller”. No name is supplied.
+
 ## Subject state routes
 
 One dated entry per volume under each subject. An entry names the annex rows and the boundary they belong to; it describes nobody. `WW-V` rows are listed under the speaker only. `WW-REL` rows are listed by direction. The competing causes of a state are in the line "Appraisal and motive alternatives" of the `WW-PS` rows named after "Rival causes", and in the `WW-OE` rows named there.
@@ -3567,6 +3858,9 @@ One dated entry per volume under each subject. An entry names the annex rows and
 - **2026-12-23, WW-MAIN-V07, boundary at the end of the volume (s042).** [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) F, G, H, I.
   - The narrators of V07 have an identifier for each unit, and their rows are in the route of each (WW-R-0901). There is no row of V07 to be placed under this identifier.
 
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - The narrators of V08 have an identifier for each unit, and their rows stand in their own routes (WW-R-0901). No row of V08 is placed under this number.
+
 ### 状態の経路 — WW-SUB-002（サヤ）
 
 - **2026-12-13、WW-MAIN-V01、巻末（s035）の境界。** [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-PS-0303 の正誤は WW-R-9076。
@@ -3593,6 +3887,9 @@ One dated entry per volume under each subject. An entry names the annex rows and
   - WW-U-2104: WW-PS-2112. WW-V-2113, 2116. WW-OP-2109. WW-REL-2116 (from this person). WW-REL-2117 (to this person). Rival causes: WW-PS-2112.
   - This use depends on WW-X-2111 (confirmed, WW-R-2102).
 
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2404: WW-PS-2406. WW-V-2413, 2416. WW-OP-2408, 2409. WW-REL-2407, 2408, 2412 (from this person). WW-REL-2406, 2409 (to this person). Rival causes: WW-PS-2406.
+
 ### 状態の経路 — WW-SUB-003（フラン）
 
 - **2026-12-13、WW-MAIN-V01、巻末（s035）の境界。** [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) の F、G、H、I。
@@ -3611,6 +3908,9 @@ One dated entry per volume under each subject. An entry names the annex rows and
 - **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-OP-1513、WW-PS-1515、WW-V-1546 の正誤は WW-R-9077。
   - WW-U-1504：WW-PS-1515〜1516。WW-V-1516、1520〜1521。WW-OP-1512〜1513、1516。WW-REL-1520、1523、1525（この人から）。WW-REL-1521〜1522（この人へ）。Rival causes：WW-PS-1515〜1516。
   - WW-U-1509：WW-PS-1543。WW-V-1546、1548。WW-REL-1553（この人から）。WW-REL-1554（この人へ）。WW-REL-1555（双方）。Rival causes：WW-PS-1543。
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2407: WW-PS-2418, 2419, 2420. WW-V-2433, 2434, 2435, 2437, 2438, 2439, 2443. WW-OP-2423, 2424, 2425, 2426, 2428. WW-REL-2429, 2432, 2433, 2435, 2438 (from this person). WW-REL-2430, 2431, 2434, 2436, 2437 (to this person). Rival causes: WW-PS-2418, 2419, 2420.
 
 ### 状態の経路 — WW-SUB-004（第二章の語り手）
 
@@ -4491,6 +4791,9 @@ Voice rows of V02 whose speaker has no single subject identifier (a group, sever
   - WW-U-1504：WW-PS-1517〜1518。WW-V-1517、1520。WW-OP-1515〜1516。WW-REL-1521、1524（この人から）。WW-REL-1520、1522（この人へ）。Rival causes：WW-PS-1517〜1518。
   - WW-U-1509：WW-PS-1542。WW-V-1545。WW-OP-1549。WW-REL-1556（この人から）。WW-REL-1555（双方）。Rival causes：WW-PS-1542。
 
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2404: WW-V-2417. WW-REL-2406 (from this person). WW-REL-2407 (to this person).
+
 ### 状態の経路 — WW-SUB-221（人形店の店主、切り裂き魔）
 
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
@@ -4566,6 +4869,10 @@ Voice rows of V03 whose speaker has no single subject identifier (a frame voice,
   - WW-U-1501：WW-REL-1503（この人へ）。
   - WW-U-1506：WW-PS-1523〜1524。WW-V-1525。WW-OP-1518〜1519、1523。WW-REL-1530、1536（この人から）。WW-REL-1531、1535（この人へ）。WW-REL-1534（双方）。Rival causes：WW-PS-1523〜1524。
 
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2404: WW-PS-2407. WW-V-2416. WW-OP-2411. WW-REL-2409, 2413 (from this person). WW-REL-2408 (to this person). Rival causes: WW-PS-2407.
+  - WW-U-2405: WW-REL-2417 (to this person).
+
 ### 状態の経路 — WW-SUB-236（第二章の白丸の語り手）
 
 - **2026-12-21、WW-MAIN-V04、巻末（s036）の境界。** [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-OP-1202、WW-PS-1203 の正誤は WW-R-9078。
@@ -4575,6 +4882,9 @@ Voice rows of V03 whose speaker has no single subject identifier (a frame voice,
 
 - **2026-12-21、WW-MAIN-V04、巻末（s036）の境界。** [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-OP-1202、WW-PS-1204、WW-V-1204 の正誤は WW-R-9078。WW-V-1210 の正誤は WW-R-9079。
   - WW-U-1202：WW-PS-1204。WW-V-1204〜1205、1208、1210。（WW-OP-1202 は WW-SUB-236 の行に移す。WW-R-9078、2026-12-23）WW-REL-1204、1206、1210（この人から）。WW-REL-1203、1205、1209（この人へ）。Rival causes：WW-PS-1204。
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2404: WW-PS-2408. WW-V-2415. WW-OP-2410. WW-REL-2411 (from this person). WW-REL-2410 (to this person). Rival causes: WW-PS-2408.
 
 ### 状態の経路 — WW-SUB-238（ボス）
 
@@ -4809,6 +5119,9 @@ Voice rows of V03 whose speaker has no single subject identifier (a frame voice,
 
 - **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-PS-1234、WW-V-1277、WW-REL-1252、1253、1536 と、局所単位の年の順の正誤は WW-R-9049、9053〜9056。
   - WW-U-1506：WW-PS-1525。WW-V-1526。WW-OP-1522。WW-REL-1531（この人から）。WW-REL-1530（この人へ）。Rival causes：WW-PS-1525。
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2405: WW-PS-2413. WW-V-2424. WW-REL-2416 (from this person). WW-REL-2415 (to this person). Rival causes: WW-PS-2413.
 
 ### 状態の経路 — WW-SUB-284（薔薇の魔女エリミア）
 
@@ -5373,6 +5686,9 @@ Rows of the V06 annex section H with a speaker who has no subject identifier (th
 - **2026-12-23, WW-MAIN-V07, boundary at the end of the volume (s042).** [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) F, G, H, I.
   - WW-U-2102: WW-PS-2104. WW-V-2103, 2106. WW-OP-2102, 2103, 2104. WW-REL-2104, 2105, 2108 (from this person). WW-REL-2103, 2106, 2107 (to this person). Rival causes: WW-PS-2104.
 
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2404: WW-PS-2409. WW-V-2413, 2418. WW-OP-2410. WW-REL-2410 (from this person). WW-REL-2411 (to this person). Rival causes: WW-PS-2409.
+
 ### State route — WW-SUB-395 (the leader of the robbers)
 
 - **2026-12-23, WW-MAIN-V07, boundary at the end of the volume (s042).** [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) F, G, H, I.
@@ -5534,6 +5850,178 @@ Rows of the V06 annex section H with a speaker who has no subject identifier (th
   - WW-U-2104: WW-PS-2114. WW-V-2114, 2115, 2116. WW-OP-2111. WW-REL-2118 (from this person). WW-REL-2119 (to this person). Rival causes: WW-PS-2114.
 
 Rows of the V07 annex sections G and H whose speaker or one end has no single subject identifier are not listed under that party: WW-REL-2105 to 2108 (the robbers and the people of the country beside a named end), WW-REL-2120 (a statue), WW-REL-2125 (the women of the village), WW-V-2129 (the father of アルテ beside アルテ) and WW-V-2149 (a gate guard, listed under no subject). WW-REL-2147 and WW-REL-2151 hold both directions in one row.
+
+### State route — WW-SUB-425 (the narrator of chapter 1)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2401: WW-PS-2401. WW-V-2401, 2402, 2403. WW-OP-2401. WW-REL-2401 (from this person). Rival causes: WW-PS-2401.
+
+### State route — WW-SUB-426 (the woman to be met)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2401: WW-REL-2401 (to this person).
+
+### State route — WW-SUB-427 (イレイナ, the narrator of chapter 2)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2402: WW-PS-2402, 2403. WW-V-2404, 2407, 2408. WW-OP-2402, 2403, 2404. WW-REL-2402 (from this person). WW-REL-2403 (to this person). Rival causes: WW-PS-2402, 2403.
+
+### State route — WW-SUB-428 (マトリシカ)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2402: WW-PS-2404. WW-V-2405, 2406. WW-REL-2403 (from this person). WW-REL-2402 (to this person). Rival causes: WW-PS-2404.
+
+### State route — WW-SUB-429 (the official of アンルーニー)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2402: WW-OP-2402.
+
+### State route — WW-SUB-430 (イリス)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - No row of F has this person as its subject, no row of G as an end of the tie, no row of H as the speaker and no row of I as the one who acts.
+
+### State route — WW-SUB-431 (the old woman of four hundred years)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - No row of F has this person as its subject, no row of G as an end of the tie, no row of H as the speaker and no row of I as the one who acts.
+
+### State route — WW-SUB-432 (the sleeper of the dragon people)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - No row of F has this person as its subject, no row of G as an end of the tie, no row of H as the speaker and no row of I as the one who acts.
+
+### State route — WW-SUB-433 (イレイナ, the narrator of chapter 3)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2403: WW-PS-2405. WW-V-2410, 2411, 2412. WW-OP-2405, 2406, 2407. Rival causes: WW-PS-2405.
+
+### State route — WW-SUB-434 (the merchant)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - No row of F has this person as its subject, no row of G as an end of the tie, no row of H as the speaker and no row of I as the one who acts.
+
+### State route — WW-SUB-435 (the official of the Eastern Capital)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2403: WW-V-2409. WW-REL-2405 (from this person).
+
+### State route — WW-SUB-436 (the gate guard of the Western Capital)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - No row of F has this person as its subject, no row of G as an end of the tie, no row of H as the speaker and no row of I as the one who acts.
+
+### State route — WW-SUB-437 (the narrator of chapter 4)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2404: WW-V-2414, 2418.
+
+### State route — WW-SUB-438 (the manager of the den)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2404: WW-V-2415.
+
+### State route — WW-SUB-439 (part-timer C)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2404: WW-REL-2414 (from this person).
+
+### State route — WW-SUB-440 (the witch who refused part-timer C)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2404: WW-REL-2414 (to this person).
+
+### State route — WW-SUB-441 (イレイナ, サヤ's teacher in chapter 4)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2404: WW-REL-2412 (to this person).
+
+### State route — WW-SUB-442 (the witch who helped アムネシア)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2404: WW-REL-2413 (to this person).
+
+### State route — WW-SUB-443 (イレイナ, the narrator of chapter 5)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2405: WW-PS-2410, 2411, 2412. WW-V-2419, 2420, 2422, 2423. WW-OP-2412, 2413, 2414, 2415. WW-REL-2415, 2417, 2420 (from this person). WW-REL-2416, 2419 (to this person). Rival causes: WW-PS-2410, 2411, 2412.
+
+### State route — WW-SUB-444 (ココ)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2405: WW-V-2421. WW-REL-2419 (from this person). WW-REL-2420 (to this person).
+
+### State route — WW-SUB-445 (ミスティ)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2405: WW-REL-2418 (from this person). WW-REL-2421 (to this person).
+
+### State route — WW-SUB-446 (the guest of ミスティ)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - No row of F has this person as its subject, no row of G as an end of the tie, no row of H as the speaker and no row of I as the one who acts.
+
+### State route — WW-SUB-447 (イレイナ, the narrator of chapter 6)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2406: WW-PS-2414, 2415. WW-V-2425, 2426, 2429, 2430, 2432. WW-OP-2416, 2418, 2419, 2420. WW-REL-2426, 2428 (from this person). WW-REL-2427 (to this person). Rival causes: WW-PS-2414, 2415.
+
+### State route — WW-SUB-448 (the traveller, called フレデリカ)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2406: WW-PS-2416. WW-V-2425, 2431, 2432. WW-OP-2417, 2419. WW-REL-2422, 2427 (from this person). WW-REL-2423, 2425, 2426 (to this person). Rival causes: WW-PS-2416.
+
+### State route — WW-SUB-449 (the sister at home, called ルナリーク)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2406: WW-PS-2417. WW-V-2427, 2431. WW-REL-2423 (from this person). WW-REL-2422, 2424, 2428 (to this person). Rival causes: WW-PS-2417.
+
+### State route — WW-SUB-450 (the father of the sisters)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2406: WW-REL-2424, 2425 (from this person).
+
+### State route — WW-SUB-451 (the mother of the sisters)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2406: WW-REL-2424, 2425 (from this person).
+
+### State route — WW-SUB-452 (the soldier of パラストメイラ)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - No row of F has this person as its subject, no row of G as an end of the tie, no row of H as the speaker and no row of I as the one who acts.
+
+### State route — WW-SUB-453 (イレイナ, the narrator of the white sections of chapter 7)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2407: WW-PS-2421, 2422. WW-V-2434, 2436, 2437, 2439, 2440, 2442, 2443, 2444, 2445. WW-OP-2422, 2428. WW-REL-2431, 2434, 2439 (from this person). WW-REL-2432, 2433 (to this person). Rival causes: WW-PS-2421, 2422.
+
+### State route — WW-SUB-454 (the travelling witch)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2407: WW-PS-2423. WW-OP-2421, 2427. WW-REL-2430 (from this person). WW-REL-2429, 2439 (to this person). Rival causes: WW-PS-2423.
+
+### State route — WW-SUB-455 (the sister of the orphanage)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2407: WW-REL-2436 (from this person). WW-REL-2435 (to this person).
+
+### State route — WW-SUB-456 (the librarian of ビエラ)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - No row of F has this person as its subject, no row of G as an end of the tie, no row of H as the speaker and no row of I as the one who acts.
+
+### State route — WW-SUB-457 (the chief of ビエラ)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - WW-U-2407: WW-V-2435.
+
+### State route — WW-SUB-458 (the seller of comet bread)
+
+- **2026-12-23, WW-MAIN-V08, boundary at the end of the volume (s040).** [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) F, G, H, I.
+  - No row of F has this person as its subject, no row of G as an end of the tie, no row of H as the speaker and no row of I as the one who acts.
+
+Rows of the V08 annex sections G, H and I in which a speaker or one end has no single subject identifier are not listed under that party: WW-REL-2404 (People of the West); WW-REL-2404 (people of the East); WW-REL-2405 (people of the West); WW-REL-2418 (her colleagues); WW-REL-2421 (Guests); WW-V-2428 (Several); WW-REL-2437 (Townspeople of ビエラ); WW-REL-2438 (her native country); WW-V-2441 (Several); WW-REL-2414 (all mages, beside WW-SUB-440). In WW-V-2406 the guard, in WW-V-2409 the soldier and in WW-V-2412, 2421 and 2433 the people beside the named speaker have no identifier in the route. In WW-V-2418 the persons other than WW-SUB-394 who think in round brackets are not named in the row and have no route for it.
 
 ## State and knowledge rows added at the checkpoint (WW-CP-01)
 
@@ -6192,6 +6680,45 @@ One line per direction. The state is a short paraphrase of the opening of the an
 | イレイナ, the teacher of the serial (WW-SUB-418) → アルテ (WW-SUB-416) and リナリア (WW-SUB-417) | V07, WW-U-2110 | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) G WW-REL-2149 | Parts with a wish |
 | アルテ (WW-SUB-416) and リナリア (WW-SUB-417) → イレイナ, the teacher of the serial (WW-SUB-418) | V07, WW-U-2110 | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) G WW-REL-2150 | The farewell is spoken while they are asleep |
 | アルテ (WW-SUB-416) ↔ リナリア (WW-SUB-417) | V07, WW-U-2110 | [V07 annex](registers/WW_MAIN_V07_REGISTER_ANNEX.md) G WW-REL-2151 | Beside each other |
+| Narrator of chapter 1 (WW-SUB-425) → the awaited woman (WW-SUB-426) | V08, WW-U-2401 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2401 | On the way to her |
+| イレイナ (WW-SUB-427) → マトリシカ (WW-SUB-428) | V08, WW-U-2402 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2402 | Parted with the word that they may meet some day |
+| マトリシカ (WW-SUB-428) → イレイナ (WW-SUB-427) | V08, WW-U-2402 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2403 | Promises to try a little longer |
+| People of the West → people of the East | V08, WW-U-2403 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2404 | Unchanged |
+| Official of the East (WW-SUB-435) → people of the West | V08, WW-U-2403 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2405 | Unchanged |
+| シーラ (WW-SUB-220) → サヤ (WW-SUB-002) | V08, WW-U-2404 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2406 | Unmoved by the report |
+| サヤ (WW-SUB-002) → シーラ (WW-SUB-220) | V08, WW-U-2404 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2407 | Reports in full good faith |
+| サヤ (WW-SUB-002) → アムネシア (WW-SUB-235) | V08, WW-U-2404 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2408 | Friendly |
+| アムネシア (WW-SUB-235) → サヤ (WW-SUB-002) | V08, WW-U-2404 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2409 | Friendly |
+| シャロン (WW-SUB-394) → ユーリィ (WW-SUB-237) | V08, WW-U-2404 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2410 | Partners in a deed |
+| ユーリィ (WW-SUB-237) → シャロン (WW-SUB-394) | V08, WW-U-2404 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2411 | Partners in a deed; the picture in chapter 5 shows both |
+| サヤ (WW-SUB-002) → イレイナ (Ireina, absent, WW-SUB-441) | V08, WW-U-2404 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2412 | Unchanged |
+| アムネシア (WW-SUB-235) → the witch who helped her (absent, WW-SUB-442) | V08, WW-U-2404 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2413 | Unchanged |
+| Part-timer C (WW-SUB-439) → the witch who refused him (WW-SUB-440), and all mages | V08, WW-U-2404 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2414 | Under arrest |
+| イレイナ (WW-SUB-443) → アヴィリア (WW-SUB-283) | V08, WW-U-2405 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2415 | Friendly |
+| アヴィリア (WW-SUB-283) → イレイナ (WW-SUB-443) | V08, WW-U-2405 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2416 | Friendly |
+| イレイナ (WW-SUB-443) → アムネシア (WW-SUB-235) | V08, WW-U-2405 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2417 | Put off for now |
+| ミスティ (WW-SUB-445) → her colleagues | V08, WW-U-2405 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2418 | Ended by arrest |
+| ココ (WW-SUB-444) → イレイナ (WW-SUB-443) | V08, WW-U-2405 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2419 | Wants her as the new first in rank and loses her; no reproach is shown |
+| イレイナ (WW-SUB-443) → ココ (WW-SUB-444) | V08, WW-U-2405 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2420 | Parted |
+| Guests → ミスティ (WW-SUB-445) | V08, WW-U-2405 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2421 | Not shown after the arrest |
+| The traveller (WW-SUB-448) → the sister at home (WW-SUB-449) | V08, WW-U-2406 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2422 | Refused by an attack with an icicle |
+| The sister at home (WW-SUB-449) → the traveller (WW-SUB-448) | V08, WW-U-2406 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2423 | Has won the case |
+| Parents (WW-SUB-450, WW-SUB-451) → the elder daughter (WW-SUB-449 as a child) | V08, WW-U-2406 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2424 | Think that they have expelled her |
+| Parents (WW-SUB-450, WW-SUB-451) → the younger daughter (WW-SUB-448 as a child) | V08, WW-U-2406 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2425 | Do not know whom they lost |
+| イレイナ (WW-SUB-447) → the traveller (WW-SUB-448) | V08, WW-U-2406 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2426 | Parts from her before the closed gate |
+| The traveller (WW-SUB-448) → イレイナ (WW-SUB-447) | V08, WW-U-2406 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2427 | Parts from her |
+| イレイナ (WW-SUB-447) → the sister at home (WW-SUB-449) | V08, WW-U-2406 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2428 | Leaves her in her place, against her will |
+| フラン, the girl (WW-SUB-003) → the travelling witch (WW-SUB-454) | V08, WW-U-2407 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2429 | Asks to become her pupil |
+| The travelling witch (WW-SUB-454) → フラン, the girl (WW-SUB-003) | V08, WW-U-2407 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2430 | Later her master |
+| イレイナ (WW-SUB-453) → フラン, the girl (WW-SUB-003) | V08, WW-U-2407 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2431 | Parted at dusk |
+| フラン, the girl (WW-SUB-003) → イレイナ (WW-SUB-453) | V08, WW-U-2407 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2432 | A promise to meet |
+| フラン, grown (WW-SUB-003) → イレイナ (WW-SUB-453) | V08, WW-U-2407 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2433 | Leaves the ruin with her; how far is open (WW-OE-2435) |
+| イレイナ (WW-SUB-453) → フラン, grown (WW-SUB-003) | V08, WW-U-2407 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2434 | Leaves the ruin with her; how far is open (WW-OE-2435) |
+| フラン, the girl (WW-SUB-003) → the sister of the orphanage (WW-SUB-455) | V08, WW-U-2407 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2435 | The sister is dead |
+| The sister of the orphanage (WW-SUB-455) → フラン, the girl (WW-SUB-003) | V08, WW-U-2407 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2436 | The sister is chosen first, the girl later all the same |
+| Townspeople of ビエラ → フラン, the girl (WW-SUB-003) | V08, WW-U-2407 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2437 | Scattered, by イレイナ's guess |
+| フラン, grown (WW-SUB-003) → her native country | V08, WW-U-2407 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2438 | Leaves it |
+| イレイナ (WW-SUB-453) → the travelling witch (WW-SUB-454) | V08, WW-U-2407 | [V08 annex](registers/WW_MAIN_V08_REGISTER_ANNEX.md) G WW-REL-2439 | Learns later that this is her teacher's master |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -6207,3 +6734,4 @@ One line per direction. The state is a short paraphrase of the opening of the an
 | WW-PH-010 | 2026-12-23 | Applied the second correction batch of WW-CP-01, after the character monographs | WW-PS-9001 to 9011 and WW-K-9001 added in a new section; WW-SUB blocks, state routes and tie lines corrected as WW-R-9059, 9061, 9063 to 9066, 9068 to 9072, 9074 to 9080, 9082, 9083, 9085, 9086, 9088, 9089 name them; truncated subject labels repaired (WW-R-9075); the table Monograph qualification is unchanged |
 | WW-PH-011 | 2026-12-23 | Recorded the subjects, state routes and directed ties of WW-MAIN-V06 (WW-TX-0006) | WW-SUB-340 to 390 (51 blocks); V06 additions to WW-SUB-001 (the name-tier edges and their states) and to 188 and 278 (edge only); a V06 route entry for 001 and 51 new route sections, 20 of them without a row; 2 voice rows with a speaker without an identifier named; 49 tie lines (WW-REL-1801 to 1849); a dated state line under the administrative table; no monograph qualification; earlier rows and text unchanged |
 | WW-PH-012 | 2026-12-23 | Recorded the subjects, state routes and directed ties of WW-MAIN-V07 (WW-TX-0007) | WW-SUB-391 to 424 (34 blocks); V07 additions to WW-SUB-001 (the name-tier edges and their states), to 002 (basis of its use) and to 003, 026, 201, 213, 308, 384, 385 and 387 (edges only); V07 route entries for 001 and 002 and 34 new route sections; the rows without a single subject at every end listed; 51 tie lines (WW-REL-2101 to 2151); a dated state line under the administrative table; no monograph qualification; new rows and additions in English (WW-GR-0006); earlier rows and text unchanged |
+| WW-PH-013 | 2026-12-23 | Recorded the subjects, state routes and directed ties of WW-MAIN-V08 (WW-TX-0008) | WW-SUB-425 to 458 (34 blocks); V08 additions to fifteen earlier subjects (WW-SUB-001, 002, 003, 026, 213, 220, 235, 237, 283, 308, 391, 392, 394, 412, 413); state routes; 39 tie lines |
