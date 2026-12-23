@@ -2,7 +2,7 @@
 title: "Wandering Witch — Evidence, Argument and Revision Register"
 artifact_id: WW_ARGUMENT_REGISTER
 artifact_type: evidence_argument_revision_register
-version: "1.7"
+version: "1.8"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -358,7 +358,22 @@ WW-C-0389.v1 to WW-C-0408.v1 rest on units of WW-MAIN-V01. Chapter numbers are c
 - **Discriminator:** 母か師が、本の作者を名指すこと。作者が別の人として現れること。
 - **Selection rule:** 母、本、師のどれかについて、経歴か同定に関わることを言う行を集めた。
 - **Route:** [V01 精読](readings/WW_MAIN_V01_READING.md) E 3。F 3。J。この像を前提に、母の行いを説明しない。 [V05 境界の全体検査](checkpoints/WW_CP_01_CHECKPOINT.md) の 8 節と 13.3 節。
-- **Current authority:** WW-CP-01 の版（v2、2026-12-23）。前の版は WW-C-0404.v1。改訂は WW-R-9005。
+- **Current authority:** WW-CP-01 の版（v2、2026-12-23）。前の版は WW-C-0404.v1。改訂は WW-R-9005。 後の版は WW-C-0404.v3（WW-R-9062、2026-12-23）。
+
+### WW-C-0404.v3
+
+- **Proposition:** 第一巻は、イレイナの母、ニケの冒険譚の作者、フランの師を、一人の旅の魔女とみる像を四つの章に分けて置き、読者を組み立てに導く。本文はそれを言わない。第五巻の終わりでは、〈フランの師〉に当たる番号が三つある。第三巻第七章の手紙の受け手（WW-SUB-172）、第三巻第十二章の師匠（WW-SUB-213）、第五巻第四章の師匠（WW-SUB-308）である。213 との縁（WW-X-0986、1517、どちらも中）は、像の辺に数えない。像は、四つの辺に分けて扱う。一、手紙の受け手とイレイナの母。手紙は受け手がイレイナの親であることまで言い、母であることは高い、可能（WW-X-0944）。二、手紙の受け手と第四章の師匠。中から高、可能（WW-X-1518）。三、第四章の師匠と作者。中から高、可能（WW-X-1560）。四、第四章の師匠と母。中から高、可能（WW-X-1559）。どれも確認ではないので、この人々を一人と書かない。
+- **Scope class and boundary:** CROSS_UNIT。V01 の WW-U-0301、0309、0313、0314。第十一章の旅の魔女は入れない。四つの辺は V05 の終わりまで。
+- **Corpus and knowledge boundary:** V01 の本文と、挙げた V03、V05 の行。〔外部知識の混入の疑い〕
+- **Warrant class:** HYPOTHESIS（像）、OBSERVATION（材料の配置）。
+- **Confidence and reason:** 中（像が正しいこと）。高（読者を導く配置であること）。像は、外部の知識がなくても材料から組み立てられるが、主任は無関係だと保証できない。 四つの辺は、それぞれの縁の強さに従う。辺を並べて、像の強さを上げない。第二と第四の辺は同じ文に立ち、第三の辺は別の、もう一段の推論である（WW-R-9063）。
+- **Support:** WW-X-0311〜0313、0944、1518、1559、1560。〔V01 s021.b0012〕〔V01 s027.b0010〕〔V01 s027.b0036〕〔V01 s029.b0395〕〔V01 s031.b0002–0018〕〔V03 s019.b0008〕〔V05 s029.b0484–0504〕。
+- **Counterevidence:** 娘は母を魔道士と呼ぶ〔V01 s027.b0036〕〔V01 s009.b0119〕。本の作者に家族がいるとは、どこにも書かれない。母の腕と用意は、よく備えた親のものとしても説明がつく。 魔道士の語は、魔法の使える人全体を指すこともある〔V01 s009.b0119〕ので、この反証は弱い。壁の年の計算は、発案が娘の誕生より前なら、一人とする読みに不利である（WW-R-9023）。フランは師匠と作者を並べて言う〔V05 s029.b0504〕ので、二人とも読める。
+- **Strongest rival:** フーラはフランが自分になぞらえた人物にすぎず、母は、本を買い与えただけの読者である。
+- **Discriminator:** 母か師が、本の作者を名指すこと。作者が別の人として現れること。
+- **Selection rule:** 母、本、師のどれかについて、経歴か同定に関わることを言う行を集めた。
+- **Route:** [V01 精読](readings/WW_MAIN_V01_READING.md) E 3。F 3。J。この像を前提に、母の行いを説明しない。 [V05 境界の全体検査](checkpoints/WW_CP_01_CHECKPOINT.md) の 8 節と 13.3 節。強さは、その二つの節ではなく WW-R-9063 による。
+- **Current authority:** WW-CP-01 の版（v3、2026-12-23）。前の版は WW-C-0404.v2。改訂は WW-R-9062。
 
 ### WW-C-0405.v1
 
@@ -990,7 +1005,7 @@ WW-C-0915.v1 to WW-C-0922.v1 rest on units of WW-MAIN-V03 (WW-TX-0003). Chapter 
 - **Corpus and knowledge boundary:** V03 の本文と画像。第一巻と第二巻の本文と台帳は、挙げた所在と行に限る。
 - **Warrant class:** INFERENCE、HYPOTHESIS。
 - **Confidence and reason:** 手がかりが結ばれないことは INFERENCE、高い。連鎖そのものは HYPOTHESIS、中（WW-OE-0988）。
-- **Support:** 〔V03 s019.b0008〕〔V03 s028.b0091〕〔V03 s028.b0159〕〔V03 s028.b0207〕〔V03 s028.b0232–0234〕。 追記 — WW-CP-01（2026-12-23、WW-R-9016）：V05 の問い〔V05 s029.b0495–0523〕。母か父かは言わない。
+- **Support:** 〔V03 s019.b0008〕〔V03 s028.b0091〕〔V03 s028.b0159〕〔V03 s028.b0207〕〔V03 s028.b0232–0234〕。 追記 — WW-CP-01（2026-12-23、WW-R-9016）：V05 の問い〔V05 s029.b0495–0523〕。母か父かは言わない。 追記 — WW-CP-01（2026-12-23、WW-R-9092）：V05 の師匠が手紙の受け手（WW-SUB-172）と同じ人なら、師匠は女性なので〔V05 s017.b0015〕〔V05 s019.b0023〕、親は母である（推論、WW-R-9092）〔外部知識の混入の疑い〕。
 - **Counterevidence:** 第十二章の第四の区間の語り手（名なし、第 20 行）の落胆を、母の足跡が壊れていたことへの落胆と読む読みは、連鎖が正しい場合にだけ成り立つ。
 - **Strongest rival:** 四つの状況証拠が重なって強まる（S_RECUR、S_FORM、第 24 行）。〔外部知識の混入の疑い〕
 - **Discriminator:** この行の記録には決め手の欄を立てていない。論証は Route の節にある（V03 精読 K の債務）。
@@ -1472,7 +1487,24 @@ WW-C-0915.v1 to WW-C-0922.v1 rest on units of WW-MAIN-V03 (WW-TX-0003). Chapter 
 - **Selection rule:** 旅人として良い、良くないと言って行いを決める文を、五つの主精読の人物の節から集めた。旅人として、貰い物、贈り物の三語では五巻の本文を引き、この決まりを言う例はほかになかった。ほかの言い方は探していない。誘いを断る例は別に数えた。
 - **Dependencies:** WW-C-0397。二つの場面の語り手が同じ旅路の人であることは、共有される過去の中で言える。
 - **Route:** [V05 境界の全体検査](checkpoints/WW_CP_01_CHECKPOINT.md) の 3.2.2 節。
-- **Current authority:** WW-CP-01 の版（v1、2026-12-23）。第二回の評価の後に文面を直した。第三回の評価が文面を確かめた（2026-12-23）。
+- **Current authority:** WW-CP-01 の版（v1、2026-12-23）。第二回の評価の後に文面を直した。第三回の評価が文面を確かめた（2026-12-23）。 後の版は WW-C-9003.v2（WW-R-9091、2026-12-23）。
+
+### WW-C-9003.v2
+
+- **Proposition:** 贈り物は思い出して悲しくなるので受け取らない、という旅人の決まりは、二度言われる。二度目は、その場で外れて飾りを受け取る。一度目は、去って避けようとするうちに花が降り、受け取ったとは書かれない。
+- **Scope class and boundary:** SUBJECT（語り手）。V01 と V02 の二つの場面。決まり一般には広げない。
+- **Units drawn on:** WW-U-0314、WW-U-0609。
+- **Corpus and knowledge boundary:** V01 から V05 の本文。画像は台帳の注記による。
+- **Warrant class:** OBSERVATION。
+- **Confidence and reason:** 高い（二例の中身）。外れるのは一例なので、型とは言わない。
+- **Support:** 〔V01 s031.b0290–0299〕〔V01 s031.b0302–0315〕〔V02 s022.b0474–0483〕。後の巻で飾りを着けている〔V05 s025.b0287〕〔V05 s029.b0176〕。
+- **Counterevidence:** 第四巻の別れでは、贈り物の話に、要らないと答える〔V04 s030.b0618–0619〕。理由は言わず、相手も物を持っていない〔V04 s030.b0621〕ので、決まりの例には数えない。言ったとおりに断る例は、第一巻の滞在と同行の誘いに五つあり（WW-C-0397）、第二巻にもある〔V02 s019.b0621–0622〕（WW-R-9059）。五巻の全部は数えていない。旅を続けるという決まりは五巻で崩れない〔V04 s030.b0600–0601〕〔V05 s025.b0511〕。
+- **Strongest rival:** 飾りを受け取るのは、相手がサヤだからで、決まりが緩んだからではない。
+- **Discriminator:** 関係の浅い相手からの贈り物に、同じ理由が言われる場面。
+- **Selection rule:** 旅人として良い、良くないと言って行いを決める文を、五つの主精読の人物の節から集めた。旅人として、貰い物、贈り物の三語では五巻の本文を引き、この決まりを言う例はほかになかった。ほかの言い方は探していない。誘いを断る例は別に数えた。
+- **Dependencies:** WW-C-0397。二つの場面の語り手が同じ旅路の人であることは、共有される過去の中で言える。
+- **Route:** [V05 境界の全体検査](checkpoints/WW_CP_01_CHECKPOINT.md) の 3.2.2 節。二度とも外れると書くその節の文は、WW-R-9091 が改めた。
+- **Current authority:** WW-CP-01 の版（v2、2026-12-23）。前の版は WW-C-9003.v1。改訂は WW-R-9091。
 
 ### WW-C-9004.v1
 
@@ -1487,7 +1519,7 @@ WW-C-0915.v1 to WW-C-0922.v1 rest on units of WW-MAIN-V03 (WW-TX-0003). Chapter 
 - **Strongest rival:** 語り手は本当に気付いておらず、読者だけが結んでいる。
 - **Discriminator:** 語り手が、師か作者か母を名指して同じ人だと言うか、別の人だと言うこと。
 - **Selection rule:** 母、師の師、作者のどれかの経歴か素性を言う行を、五巻から集めた。
-- **Dependencies:** WW-C-0387、0404.v2、0921、WW-X-0944、1518、1559、1560。
+- **Dependencies:** WW-C-0387、0404.v3（WW-R-9062、2026-12-23。前は v2）、0921、WW-X-0944、1518、1559、1560。
 - **Route:** [V05 境界の全体検査](checkpoints/WW_CP_01_CHECKPOINT.md) の 3.3.1 節と 5.3.1 節。
 - **Current authority:** WW-CP-01 の版（v1、2026-12-23）。第二回の評価が文面を見た。
 
@@ -1507,6 +1539,91 @@ WW-C-0915.v1 to WW-C-0922.v1 rest on units of WW-MAIN-V03 (WW-TX-0003). Chapter 
 - **Dependencies:** WW-T-0613、1506、1507、1515。V04 の第一章と第十章の順は、本文が決める（検査の文書の 3.5 節）。WW-X-1551。
 - **Route:** [V05 境界の全体検査](checkpoints/WW_CP_01_CHECKPOINT.md) の 3.5 節。
 - **Current authority:** WW-CP-01 の版（v1、2026-12-23）。第二回の評価の後に文面を直した。第三回の評価が文面を確かめた（2026-12-23）。
+
+### WW-C-0911.v2
+
+- **Proposition:** 原因を取り違えた救済の物語である。エステルは、変えられないと承知の上で、救えた世界があるという慰めを求めて遡る。救うべき人の像が誤っていたことでその慰めを奪われ、三年前に親友を処刑した人が、今度は十年前の少女を殺しかけ、記憶を失う。イレイナは止められなかった恐怖を引き受け、やり直しを戒める留保つきの結論に至る。批判の面として、その結論は、動けなかった人の事後の言葉でもある。
+- **Scope class and boundary:** LOCAL_UNIT。WW-U-0911 の内だけ。
+- **Units drawn on:** WW-U-0911。
+- **Corpus and knowledge boundary:** V01 から V05 の本文。この主張は一つの単位の中だけで立つ。
+- **Warrant class:** INFERENCE。
+- **Confidence and reason:** 中から高。出来事は本文にあり、批判の面は本文が言わない。
+- **Support:** WW-E-1029、WW-E-1031、WW-E-1033、WW-E-1034。〔V03 s025.b0174〕〔V03 s025.b0176〕〔V03 s027.b0039–0046〕。
+- **Counterevidence:** セレナの申告の真偽が決まらない（WW-OE-0977）。
+- **Strongest rival:** セレナの側（虐待を隠した家庭と、殺人者を消費する国）の物語。
+- **Discriminator:** 虐待の申告の真偽。
+- **Selection rule:** WW-U-0911 の中で、エステルの遡る理由と、二人のセレナへの行いを言う行を集めた。
+- **Dependencies:** WW-X-0982。WW-OE-0977、WW-OE-0981。
+- **Route:** [V03 精読](readings/WW_MAIN_V03_READING_LOCAL_UNITS.md) D の WW-U-0911。改訂の理由は、この台帳の、Current authority が名指す WW-R。
+- **Current authority:** WW-CP-01 の版（v2、2026-12-23）。前の版は WW-C-0911.v1（別冊、凍結）。改訂は WW-R-9073。
+
+### WW-C-1209.v2
+
+- **Proposition:** 漁を許す一言は、魚の毒の知識によって、街区を守る手に反転する。国王は、毒見の前に同意し、誓約書を交わしている。毒見は、誓いの後に出た国王の疑いを消し、食べられるのがアトリたちだけだという事実を隠したままにする。
+- **Scope class and boundary:** LOCAL_UNIT。V04 第六章の取引の内だけ。
+- **Units drawn on:** WW-U-1206。
+- **Corpus and knowledge boundary:** V01 から V05 の本文。この主張は一つの単位の中だけで立つ。
+- **Warrant class:** INFERENCE。
+- **Confidence and reason:** 中から高。順と、交渉の前にヴィオラが語り手に明かした説明は、本文にある〔V04 s020.b0065〕〔V04 s020.b0098–0118〕。国王が手を引くことは語り手の見込みで〔V04 s020.b0134〕、どの手が止めたかも書かれない。
+- **Support:** 〔V04 s020.b0047〕〔V04 s020.b0056〕〔V04 s020.b0059〕〔V04 s020.b0066〕〔V04 s020.b0068–0088〕〔V04 s020.b0092–0094〕〔V04 s020.b0100–0104〕〔V04 s020.b0118〕。
+- **Counterevidence:** 毒の説明は、交渉の前に語り手に向けたヴィオラの言葉だけによる。語られるのは交渉の場面の後である。
+- **Strongest rival:** 国王を止めたのは魚ではなく、真相を書いた手紙である〔V04 s020.b0132–0133〕。
+- **Discriminator:** 手紙を読んだ後の国王の振る舞いの記述。
+- **Selection rule:** 第六章の取引の場面と、その後に語られる説明の場面を、続けて読んで集めた。
+- **Dependencies:** WW-K-1214。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1206。改訂の理由は、この台帳の、Current authority が名指す WW-R。
+- **Current authority:** WW-CP-01 の版（v2、2026-12-23）。前の版は WW-C-1209.v1（別冊、凍結）。改訂は WW-R-9081。
+
+### WW-C-1210.v2
+
+- **Proposition:** 最初の衝突は、脅しを意味する、敬礼に似た合図が原因だろう、とヴィオラは推し量る。どちらがどう取ったかは言わない。読みは二つある。(a) 兵の敬礼を、アトリたちが脅しと読んだ。(b) アトリの側が、脅しの合図を兵に向けた。(a) と (b) の区別は読み手のものである。
+- **Scope class and boundary:** LOCAL_UNIT。V04 第六章の内だけ。
+- **Units drawn on:** WW-U-1206。
+- **Corpus and knowledge boundary:** V01 から V05 の本文。この主張は一つの単位の中だけで立つ。
+- **Warrant class:** HYPOTHESIS（原因が合図だという所はヴィオラの推測。(a) と (b) は読み手の推測）。
+- **Confidence and reason:** 全体は低から中。(a) だけなら中から高。別冊の行が本文と欄で分けていた強さを、この形にそろえる。
+- **Support:** 〔V04 s018.b0194〕〔V04 s018.b0251〕〔V04 s020.b0016–0017〕〔V04 s020.b0141–0150〕。b0194 は、住民が敵意と受け取ったことの支えで、本当に敵意があったとみれば対抗になる。
+- **Counterevidence:** 兵の側の記述がなく、推測はヴィオラ一人のもの〔V04 s020.b0150〕。
+- **Strongest rival:** 住民が好戦的だという国の側の説明〔V04 s018.b0179〕、兵が荒らしに来たという住民の側の説明〔V04 s018.b0242〕、向こうが先に敵意を向けたという説明〔V04 s018.b0194〕。
+- **Discriminator:** 兵の側から見た衝突の記述。
+- **Selection rule:** 第六章で、衝突の起こりを言う台詞を集めた。
+- **Dependencies:** WW-LW-1211。
+- **Route:** [V04 精読](readings/WW_MAIN_V04_READING_LOCAL_UNITS.md) D の WW-U-1206。改訂の理由は、この台帳の、Current authority が名指す WW-R。
+- **Current authority:** WW-CP-01 の版（v2、2026-12-23）。前の版は WW-C-1210.v1（別冊、凍結）。改訂は WW-R-9081。
+
+### WW-C-1524.v2
+
+- **Proposition:** 別れの日の予言は、泣くことと出ていくことの光景では当たり、見方の向きだけが逆だった、と語り手は言う。それは、泣く理由が予言の暗い見通しとは違った、という意味に取れる。これからも不幸な予言を続けるという中身が当たったかは決まらない。
+- **Scope class and boundary:** LOCAL_UNIT。V05 第八章の、アネモネの最後の予言だけ。
+- **Units drawn on:** WW-U-1508。
+- **Corpus and knowledge boundary:** V01 から V05 の本文。この主張は一つの単位の中だけで立つ。
+- **Warrant class:** INFERENCE。
+- **Confidence and reason:** 中から高。光景の一致と、見方が逆だという評があることは、本文にあり、高い〔V05 s025.b0580–0581〕。中から高なのは、予言の意味が外れたという解釈である。評は語り手のもので、泣く理由は一つに決まらない。
+- **Support:** 〔V05 s025.b0487〕〔V05 s025.b0506–0507〕〔V05 s025.b0569–0577〕〔V05 s025.b0579–0581〕。
+- **Counterevidence:** 旅人が去った日の朝にも予言をする姿が書かれる〔V05 s025.b0522〕。対話の前の朝とみる方が有力で、別れの後の朝とも読める（WW-OE-1543）。その後は書かれない。
+- **Strongest rival:** 予言は意味でも当たった。本人は、見送って泣き、予言を続けると言っていた。
+- **Discriminator:** 別れの後のアネモネの記述（WW-OE-1541、WW-OE-1543）。
+- **Selection rule:** 第八章で、アネモネが自分の未来を言う台詞と、その後の出来事を並べた。
+- **Dependencies:** WW-OE-1541、WW-OE-1543。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1508。改訂の理由は、この台帳の、Current authority が名指す WW-R。
+- **Current authority:** WW-CP-01 の版（v2、2026-12-23）。前の版は WW-C-1524.v1（別冊、凍結）。改訂は WW-R-9084。
+
+### WW-C-1502.v2
+
+- **Proposition:** 書面で話すという決まりは、帽子が生む振る舞いを、本人が規則として語り直したものと読める。説明書の推奨が、職場で決まりとして伝わったという読みと並ぶ。
+- **Scope class and boundary:** LOCAL_UNIT。V05 第二章の郵便局の決まりだけ。
+- **Units drawn on:** WW-U-1502。
+- **Corpus and knowledge boundary:** V01 から V05 の本文。この主張は一つの単位の中だけで立つ。
+- **Warrant class:** INFERENCE。
+- **Confidence and reason:** 中。帽子が書面の会話を生むことは、あとがきが言う〔V05 s012.b0379〕ので、疑わない。中なのは、決まりという言葉を本人が立てたという所である。局長の許可、帽子が取れた後の声、あとがきの三つの経路は、職場で決まりとして伝わったという対抗とも両立する。
+- **Support:** 〔V05 s012.b0148〕〔V05 s012.b0249〕〔V05 s012.b0377–0381〕〔V05 s012.b0391〕。
+- **Counterevidence:** 本人は規則と書く〔V05 s012.b0148〕。許可の言葉は、仕事の間の決まりを前提にしても読める〔V05 s012.b0249〕。
+- **Strongest rival:** 説明書の推奨〔V05 s012.b0377〕が、職場で決まりとして伝わった。
+- **Discriminator:** クチナシが決まりをだれから聞いたか、帽子を被る前に知っていたかの記述。規則を定めた文書か局長の命令の記述。
+- **Selection rule:** 第二章で、書面で話すことの理由を言う行を集めた。
+- **Dependencies:** WW-LW-1502。
+- **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1502。改訂の理由は、この台帳の、Current authority が名指す WW-R。
+- **Current authority:** WW-CP-01 の版（v2、2026-12-23）。前の版は WW-C-1502.v1（別冊、凍結）。改訂は WW-R-9087。
 
 ## Annex claim index
 
@@ -1642,19 +1759,19 @@ Claims resting on one unit, WW-C-0301.v1 to WW-C-0388.v1. Five of that range (03
 | WW-C-0908.v1 | WW-U-0908 | 二つの〈十年〉とベンチの生き物 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) K |
 | WW-C-0909.v1 | WW-U-0909 | 物と人の間の声 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) K |
 | WW-C-0910.v1 | WW-U-0910 | 名乗りと呼び名、売られるもの | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) K |
-| WW-C-0911.v1 | WW-U-0911 | 遡る救済の取り違え | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) K |
+| WW-C-0911.v1 | WW-U-0911 | 遡る救済の取り違え | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) K。今の版は WW-C-0911.v2（この台帳の本文、WW-R-9073、2026-12-23） |
 | WW-C-0912.v1 | WW-U-0912 | 外来者の文字と壁 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) K |
 | WW-C-0913.v1 | WW-U-0913 | 髪の取り違えと怒り | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) K |
 | WW-C-0914.v1 | WW-U-0914 | 本の成立の枠 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) K |
 | WW-C-1201.v1 | WW-U-1201 | 慰めの論理と忘れる当人 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
 | WW-C-1203.v1 | WW-U-1202 | 二日目の知識の差し控え | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
-| WW-C-1204.v1 | WW-U-1202 | ユーリィの〈毒〉 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1204.v1 | WW-U-1202 | ユーリィの〈毒〉 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K。文の限りは WW-R-9078 |
 | WW-C-1205.v1 | WW-U-1203 | 修行の勧めと嫌いなもの | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
 | WW-C-1206.v1 | WW-U-1204 | 口頭の報告と遡りの語りの省略 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
 | WW-C-1207.v1 | WW-U-1204 | 伝説の読み替えと加害の口実 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
 | WW-C-1208.v1 | WW-U-1205 | 二つの落ちと評価の語 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
-| WW-C-1209.v1 | WW-U-1206 | 漁の許しと毒見の誓約 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
-| WW-C-1210.v1 | WW-U-1206 | 最初の衝突の原因の推測 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
+| WW-C-1209.v1 | WW-U-1206 | 漁の許しと毒見の誓約 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K。今の版は WW-C-1209.v2（この台帳の本文、WW-R-9081、2026-12-23） |
+| WW-C-1210.v1 | WW-U-1206 | 最初の衝突の原因の推測 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K。今の版は WW-C-1210.v2（この台帳の本文、WW-R-9081、2026-12-23） |
 | WW-C-1211.v1 | WW-U-1207 | 書かない決意と日記の取り違え | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
 | WW-C-1212.v1 | WW-U-1207 | 身分の処罰と記録の証拠 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
 | WW-C-1213.v1 | WW-U-1208 | 狂言と剣の儀式 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
@@ -1665,7 +1782,7 @@ Claims resting on one unit, WW-C-0301.v1 to WW-C-0388.v1. Five of that range (03
 | WW-C-1220.v1 | WW-U-1210 | 帰郷から冤罪の解消への連鎖 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
 | 同（WW-C-1221.v1） | WW-U-1210 | 記憶の保持の願いと語りの存在条件 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) K |
 | WW-C-1501.v1 | WW-U-1501 | 日記が典拠か、視線を避ける小道具か | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) K |
-| WW-C-1502.v1 | WW-U-1502 | 書面の決まりと帽子 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) K |
+| WW-C-1502.v1 | WW-U-1502 | 書面の決まりと帽子 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) K。今の版は WW-C-1502.v2（この台帳の本文、WW-R-9087、2026-12-23） |
 | WW-C-1503.v1 | WW-U-1502 | 括弧の切り替えと筋の転換点 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) K |
 | WW-C-1504.v1 | WW-U-1503 | アイリスと大怪盗を名で結ばない書き方 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) K |
 | WW-C-1505.v1 | WW-U-1503 | 結果を先に置く並べ替えの区切り | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) K |
@@ -1685,7 +1802,7 @@ Claims resting on one unit, WW-C-0301.v1 to WW-C-0388.v1. Five of that range (03
 | WW-C-1520.v1 | WW-U-1508 | 章頭の昔話の再掲 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) K |
 | WW-C-1521.v1 | WW-U-1508 | 領主の言と感謝の後出し | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) K |
 | WW-C-1522.v1 | WW-U-1508 | 語り手の自己規定と読者への虚偽 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) K |
-| WW-C-1524.v1 | WW-U-1508 | 予言の光景と意味 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) K |
+| WW-C-1524.v1 | WW-U-1508 | 予言の光景と意味 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) K。今の版は WW-C-1524.v2（この台帳の本文、WW-R-9084、2026-12-23） |
 | WW-C-1525.v1 | WW-U-1508 | 慰めないという規定と励ます行為 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) K |
 | WW-C-1526.v1 | WW-U-1509 | 名乗りの型とサヤ | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) K |
 | WW-C-1527.v1 | WW-U-1509 | 一人称と記号は意識に従う | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) K |
@@ -2426,7 +2543,7 @@ WW-R-1501 to WW-R-1525 come from WW-MAIN-V05 (WW-TX-0005). WW-R-1501 to 1506 add
 - **Competing interpretation disposition:** 依存：第 23、31、32 行。〔外部知識の混入の疑い〕昇格と閉じは提案しない。
 - **Affected atlas, persona, study and model routes:** WW-OE-0988 と WW-OE-0466（師匠、ニケ、母の同一）、精読 I 節〈改訂の案（WW-R）〉。
 - **Propagation status:** 読みに書き、閉じる段でこの記録に写した。元の行は変えていない。
-- **Reviewer and date:** 独立の査読は、この案を〈査読に問うこと〉の独立の行としては受けていない。依存する縁の行の処分（第 23、31、32 行）だけがある。2026-12-23。
+- **Reviewer and date:** 独立の査読は、この案を〈査読に問うこと〉の独立の行としては受けていない。依存する縁の行の処分（第 23、31、32 行）だけがある。2026-12-23。 2026-12-23 の追記：1518 と 1560 の強さは WW-R-9063 が中から高に下げた。
 
 ### WW-R-1504 — WW-OE-0491（母のもとに帰るのはいつか） に第五巻の資料を足す
 
@@ -2621,7 +2738,7 @@ WW-R-1501 to WW-R-1525 come from WW-MAIN-V05 (WW-TX-0005). WW-R-1501 to 1506 add
 - **Transition:** REVISE。
 - **Revised formulation:** SAME_REFERENT_CONFIRMED。
 - **Decisive evidence:** ミナ本人が「私が姉さんを置いていったあと魔法を教えた」〔V05 s029.b0431〕と言う。第一巻のサヤは妹について「そしてあの子だけ先に帰りました」〔V01 s009.b0287〕と言う。第一巻では妹本人の言葉はなく、姉の言だけである。
-- **Competing interpretation disposition:** 妹が二人いたという読みには、本文の材料がない。第一巻第十章のミナ（WW-SUB-029）は、村の男の娘で姉も東国の出身もなく、名が同じだけの別の人とする。
+- **Competing interpretation disposition:** 妹が二人いたという読みには、本文の材料がない。第一巻第十章のミナ（WW-SUB-029）は、村の男の娘で姉も東国の出身もなく、名が同じだけの別の人とする。 追記 — WW-CP-01（2026-12-23、WW-R-9089）：第一巻のミナに姉や東国の出身がないとは書かれていない。書かれないだけである（WW-R-9089）。
 - **Affected atlas, persona, study and model routes:** D_U09、E 節、F 節、別冊 L。依る行は WW-OE-0306。
 - **Propagation status:** 読みと別冊に反映し、取引を閉じる段で累積の地図の縁と論証台帳の改訂の記録に写した。
 - **Reviewer and date:** 第五巻の第二段の査読、〈査読に問うこと〉の第 28 行、CONFIRM。2026-12-22。
@@ -2725,7 +2842,7 @@ WW-R-1501 to WW-R-1525 come from WW-MAIN-V05 (WW-TX-0005). WW-R-1501 to 1506 add
 - **Competing interpretation disposition:** 一人とする読みは、どの辺も確認でないので採らない。〔外部知識の混入の疑い〕
 - **Affected atlas, persona, study and model routes:** 論証の台帳の主張。これに依る総合と肖像。凍結した文の誤りは、検査の文書の 8.8 節。
 - **Propagation status:** 2026-12-23 に適用した。論証の台帳の WW-C-0404（Current authority）、WW-C-0404.v2（新しい版の全文）。凍結した文は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
-- **Reviewer and date:** 独立の監査の所見を、検査の分析者が原文で開き直して受けた（2026-12-23）。第二回の評価の後に文面を直した。第三回の評価が文面を確かめた（2026-12-23）。
+- **Reviewer and date:** 独立の監査の所見を、検査の分析者が原文で開き直して受けた（2026-12-23）。第二回の評価の後に文面を直した。第三回の評価が文面を確かめた（2026-12-23）。 2026-12-23 の追記：四つの辺のうち二つの強さは WW-R-9062 が下げ、今の版は v3 である。
 
 ### WW-R-9006 — WW-C-0639 を v2 に改める
 
@@ -2923,7 +3040,7 @@ WW-R-1501 to WW-R-1525 come from WW-MAIN-V05 (WW-TX-0005). WW-R-1501 to 1506 add
 - **Competing interpretation disposition:** 三つを一人とする読みは残るが、数えて強めない。
 - **Affected atlas, persona, study and model routes:** 地図。WW-OE-0466、0988。
 - **Propagation status:** 2026-12-23 に適用した。地図の WW-X-0984（Counterinstances、Evidence of identity or analogy）、WW-X-0985（Counterinstances、Evidence of identity or analogy）、WW-X-0986（Counterinstances、Evidence of identity or analogy）、WW-X-0944（Counterinstances）、WW-X-0312（Counterinstances）。地図の第二部の WW-X-1559（Counterinstances）。
-- **Reviewer and date:** 独立の評価の第一回は向きを支持した（2026-12-23）。第二回の評価の後に文面を直した。第三回の評価が文面を確かめた（2026-12-23）。
+- **Reviewer and date:** 独立の評価の第一回は向きを支持した（2026-12-23）。第二回の評価の後に文面を直した。第三回の評価が文面を確かめた（2026-12-23）。 2026-12-23 の追記：ここで見直すとした三つの強さは WW-R-9063 が定めた。
 
 ### WW-R-9024 — 第五巻の旅路の段の五つの縁
 
@@ -3310,6 +3427,393 @@ WW-R-1501 to WW-R-1525 come from WW-MAIN-V05 (WW-TX-0005). WW-R-1501 to 1506 add
 - **Propagation status:** 2026-12-23 に適用した。累積の台帳に変える欄はない。凍結した文は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
 - **Reviewer and date:** 肖像 283 の書き手の報告（第 9、10、11 項。第 10 項は査読が一部だけ認めた）。忠実性の査読の裁定に従い、検査の分析者が開き直した（2026-12-23）。第三回の評価が文面を確かめた（2026-12-23）。
 
+*Added 2026-12-23 (WW-CP-01, after the character monographs).* WW-R-9059 to WW-R-9093 are the second correction batch of the checkpoint. The checkpoint document is frozen: its errors are named in the last table of the list of errors in frozen files below. The rows of the table `Monograph qualification` that some of these revisions name are corrected by the rows appended when the monographs are placed. Two evaluators read the draft of this batch in two parts, and each read its part again after it was applied. The small changes they then asked for are in; that last wording was not shown to them again.
+
+### WW-R-9059 — 同行を申し出たのはエリーゼで、断ったのはイレイナである
+
+- **Former version, formulation and boundary:** V02 別冊の WW-OP-0625 は、同行の申し出を断る機会の主をエリーゼとする。WW-OE-0638 は、断る理由を持つ人をエリーゼとする。WW-REL-0636（イレイナからエリーゼへ）は〈同行の申し出を断られる〉、WW-REL-0637（エリーゼからイレイナへ）は〈同行を断る〉と書く。四つとも向きが逆である。
+- **Transition:** REVISE（向きを逆にする）。
+- **Revised formulation:** 旅に戻ると言うイレイナに、エリーゼが寂しいと言い、ついていくことを申し出る。イレイナが断る。WW-OP-0625：決めるのは WW-SUB-001、相手は WW-SUB-077。機会は〈申し出を受けて断る〉。行の番号は変えない（肖像 077 がこの番号に依る）。WW-OE-0638：理由を持つ人はイレイナ。問いの文と OPEN は変えない。WW-REL-0636：〈同行の申し出を断る〉。WW-REL-0637：〈同行を申し出て断られ、軽口で引く〉。
+- **Decisive evidence:** 〔V02 s019.b0618〕〔V02 s019.b0619〕〔V02 s019.b0621〕〔V02 s019.b0622〕〔V02 s019.b0623〕。
+- **Competing interpretation disposition:** 逆に読む余地はない。b0623 はイレイナに名で呼びかける台詞で、断られた側の言葉である。V02 局所単位の有向の関係の文と、取引記録 WW-TX-0002 は、向きを正しく書いている。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 001 と 077 の経路、関係の表、地図の開いた端の表。WW-C-0397 が数える V01 の五つの誘いは動かない。検査の文書の 3.2.2 節の、同行の申し出を断るという文は V01 の例に限るので変えない。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-SUB-077 の経路（V02）（WW-OP）、WW-SUB-001 の経路（V02）（WW-OP）、WW-REL-0636（道の欄）、WW-REL-0637（道の欄）。地図の WW-OE-0638（道の欄）。凍結した文は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 077 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9060 — WW-T-0609 の反対の証拠の欄
+
+- **Former version, formulation and boundary:** WW-T-0609（墓の前の別れと、役人への報告）。反対の証拠の欄が立っていない。
+- **Transition:** REVISE（欄だけ。順と強さは変えない）。
+- **Revised formulation:** 欄の文を書く。語る順のほかに前後を示す言葉がないこと、支えの二つの行がほかの意味にも取れることを挙げる。強さは中から高のまま。
+- **Decisive evidence:** 〔V02 s019.b0581–0604〕〔V02 s019.b0608–0642〕〔V02 s019.b0585〕〔V02 s019.b0604〕。
+- **Competing interpretation disposition:** 報告が先で、再訪は見込みだという読みは残る。二つの行の見込みとも取れる所が、その読みを支える。
+- **Affected atlas, persona, study and model routes:** 地図の WW-T-0609。肖像 077。
+- **Propagation status:** 2026-12-23 に適用した。地図の WW-T-0609（Contrary evidence）。
+- **Reviewer and date:** 肖像 077 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。欄の文は、肖像 077 の締めの査読の 6 節 C の文である。
+
+### WW-R-9061 — エリーゼについての、そのほかの行と文
+
+- **Former version, formulation and boundary:** WW-REL-0643 は、父が〈一人前になったら弓をやると約束した〉とする。WW-REL-0644 は、相手が両親を殺したとする。WW-LW-0613 は、エリーゼが食事と金を敵の施しと見るとする。WW-V-0648 は、呼び方が魔女さんから名へ移るとし、WW-REL-0637 も同じことを書く。WW-REL-0638 と 0642 は、報酬が渡されたと読める。V02 精読と局所単位は、妹の死を認めたことを、断らずに事実として書く。
+- **Transition:** REVISE（狭める）。
+- **Revised formulation:** 0643：父は、帰ったら弓を教えると言う。一人前になることは、本人の側の思いである。0644：攫おうとしてもみ合い、二人が足を滑らせて死んだという、役人の話である。0613：本人の思いは、贈られた物が国の人々に駄目にされた、というところにある。施しそのものを敵と見るとは言えない。0648、0637：名は初めから出るので、呼び方の移りとは言わない。所在は〔V02 s019.b0562〕〔V02 s019.b0615〕。0638、0642：渡すのは頼まれた段までで、渡した場面はない。妹の死を認めたことは、墓と埋葬の頼みからの推論（中から高）として書く。
+- **Decisive evidence:** 〔V02 s019.b0187–0188〕〔V02 s019.b0475–0478〕〔V02 s019.b0211〕〔V02 s019.b0055–0062〕〔V02 s019.b0246〕〔V02 s019.b0266〕〔V02 s019.b0562〕〔V02 s019.b0615〕〔V02 s019.b0591–0595〕〔V02 s019.b0576〕〔V02 s019.b0613〕〔V02 s019.b0635〕。
+- **Competing interpretation disposition:** 妹の死については、本人がはっきり言葉にする所がない。認めていないという読みは弱いが、消えない。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 077 の経路と関係の表。地図の規則の表。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-REL-0637（道の欄）、WW-REL-0643（道の欄）、WW-REL-0644（道の欄）、WW-REL-0638（道の欄）、WW-REL-0642（道の欄）、WW-SUB-077 の経路（V02）。地図の WW-LW-0613（道の欄）。凍結した文は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 077 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9062 — WW-C-0404 を v3 に改める〔外部知識の混入の疑い〕
+
+- **Former version, formulation and boundary:** WW-C-0404.v2。第二の辺（手紙の受け手と第四章の師匠）と第三の辺（第四章の師匠と作者）を高いとする。
+- **Transition:** DOWNGRADE。
+- **Revised formulation:** 二つの辺を中から高に下げる。第四の辺（第四章の師匠と母）は中から高のまま、第一の辺（受け手と母）は高いのまま。V03 第十二章の師との縁（中）は、像の辺に数えない。像の強さ（中）は変えない。全文は論証の台帳の WW-C-0404.v3。
+- **Decisive evidence:** WW-R-9063 の所在。
+- **Competing interpretation disposition:** 四つの辺がどれも立つ時にだけ一人になる。辺を並べて強さを上げない。
+- **Affected atlas, persona, study and model routes:** WW-R-9005、9023。WW-C-0921、9004。人物の台帳の 003、172、213、308。
+- **Propagation status:** 2026-12-23 に適用した。論証の台帳の WW-C-0404.v3 の全文、WW-C-0404.v2（Current authority）、WW-C-9004.v1（Dependencies）、WW-R-9005（行の終わり）。
+- **Reviewer and date:** 肖像 308 の書き手の報告と締めの査読。検査の分析者が四つの縁を一度に見直した（2026-12-23）。
+
+### WW-R-9063 — 第五巻第四章の師匠の四つの縁の強さを、一緒に定め直す〔外部知識の混入の疑い〕
+
+- **Former version, formulation and boundary:** WW-X-1517（V03 第十二章の師と）高い。WW-X-1518（V03 第七章の手紙の受け手と）高い。WW-X-1559（イレイナの母と）中から高で、上限を 1518 の高いに置く。WW-X-1560（〈ニケの冒険譚〉の作者と）高い。
+- **Transition:** DOWNGRADE（1517、1518、1560。1559 の強さは変えず、上限の注だけを改める）。四つとも POSSIBLE_SAME_REFERENT のまま。
+- **Revised formulation:** 1517 は中。1518、1559、1560 は中から高。1518 と 1559 の違いは次のとおり。1518 は、師匠が手紙の受け手だという縁である。受け手がイレイナの親であることは手紙が言う〔V03 s019.b0008〕が、母だとは言わない。1559 は、その師匠がイレイナの母だという、もう一段先の縁である。二つが同じ強さになるのは、師匠が女性なので〔V05 s017.b0015〕〔V05 s019.b0023〕、1518 が正しければ 1559 が外れることはほとんどないからである。似ているという言〔V05 s029.b0484–0485〕は、二つの縁の両方を同じ向きに支えるので、片方にだけ足して差を作らない。母を指す語の傍点〔V05 s029.b0531〕は、1559 の支えから外す。その語を強めるだけで、師匠と母が同じ人だとは言わないからである。縁と食い違わないとだけ言える。語り手が自分のほうが似ていると言う所の傍点〔V05 s029.b0490〕は、これとは別で、似ている向きを言うだけである。支えから外しても、1559 の強さは 1518 と師匠の性から出るので、変わらない。1560 は、これらに続く別の推論で、1518 の強さに足さない。0986（V03 第十二章の師と受け手、中）は変えない。
+- **Decisive evidence:** 1518：弟子の一致〔V03 s019.b0025〕〔V03 s019.b0051〕〔V05 s015.b0055–0060〕、娘〔V05 s019.b0034–0035〕、フランの師として出る人がほかにないこと〔V05 s019.b0004〕〔V05 s019.b0041–0042〕。高いとしないのは、同じ人だと言う文がなく、娘が名指されないからである。1517：見習いのフランと旅をする師〔V03 s028.b0071〕。呼び方は、第三巻では先生、第五巻では師匠である〔V03 s028.b0083〕〔V03 s028.b0119〕〔V05 s015.b0080〕。第十二章の師には娘もほかの弟子も出ない。1560：教えた人と憧れた魔女を並べて問う台詞〔V05 s029.b0495〕〔V05 s029.b0504〕、語り手の推し〔V05 s029.b0489–0493〕、第一巻のフランの言〔V01 s031.b0013–0015〕。二つの事柄を並べただけとも読め、作者は公にされない〔V05 s029.b0510–0513〕。第三巻の壁の話は、第十二章の師と作者を結ぶ〔V03 s028.b0091〕〔V03 s028.b0207〕が、第五巻の師匠には、師たちを一人とみる判断を通してしか届かないので、支えに数えない。
+- **Competing interpretation disposition:** 師匠は、受け手とも母とも作者とも別の、似た人だという読みが残る。1517 には、二人の師に続けて就いたという読みが残る。第三巻の地の文にも師匠の語はある〔V03 s028.b0082〕〔V03 s028.b0085〕ので、呼び方の差は台詞の間の差に限る。
+- **Affected atlas, persona, study and model routes:** 地図の第二部の四つの縁。地図の WW-X-0984〜0986。WW-C-0404.v3。人物の台帳の 003、172、213、308 と資格の 213。検査の文書の 5.3.1 節と 7.4.2 節。
+- **Propagation status:** 2026-12-23 に適用した。論証の台帳の WW-R-9023（行の終わり）、WW-R-1503（行の終わり）。人物の台帳の WW-SUB-003（WW-MAIN-V05）、WW-SUB-172（WW-MAIN-V05）、WW-SUB-213（WW-MAIN-V05）、WW-SUB-308（Alias or hidden-identity boundary）。地図の WW-X-0984（Evidence of identity or analogy）、WW-X-0985（Evidence of identity or analogy）、WW-X-0986（Evidence of identity or analogy）。地図の第二部の WW-X-1517（Evidence of identity or analogy、Meaningful variation、Counterinstances、Confidence）、WW-X-1518（Evidence of identity or analogy、Confidence）、WW-X-1559（Evidence of identity or analogy、Confidence）、WW-X-1560（Evidence of identity or analogy、Confidence）。資格の表の 213 の行の誤りは、肖像を置く時に足す新しい行で正す。今ある行は変えていない。凍結した文と検査の文書は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 308 の書き手の報告と、忠実性の査読の二度の裁定（1517、1518、1559 と、締めの査読の C-06 の 1560）。検査の分析者が原文を開き直し、四つを一緒に決めた（2026-12-23）。査読の結論と同じである。肖像の突き合わせの三人目の検査者も、1560 を中から高とし、傍点を支えに数えないとする。V05 の独立の査読は 1517、1518、1560 を高いで認めていた。適用の前に、評価者がこの下げを読み、四つの強さを支持した。
+
+### WW-R-9064 — 308、238、204 の状態の行を足す
+
+- **Former version, formulation and boundary:** V05 別冊の WW-PS-1519 は、師匠（308）の五つの場面を一行にまとめ、反証と対抗する原因の欄が空に近い。V04 別冊には 238 の、V03 別冊には 204 の状態の行がない。V03 別冊の WW-K-0942 は、抱かれた時の語り手の推測だけを書く。
+- **Transition:** REVISE（行を足す。WW-PS-1519 は凍結したまま、五行への入り口として読む）。
+- **Revised formulation:** 人物の台帳に WW-PS-9001〜9005（308）、9006〜9009（238）、9010〜9011（204）と WW-K-9001 を置く。202 と 196 には、まだ状態の行がない。
+- **Decisive evidence:** 各行の所在。
+- **Competing interpretation disposition:** どの行も、二つ以上の原因を並べ、選ばない。WW-PS-9008 だけは、本気でなかったと推せる（中）。計画をイレイナと決めた後だからである。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 308、238、204 の経路と資格の行。検査の文書の 7.3 節と 7.7 節と 11 節。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-PS-9001〜9011、WW-K-9001、WW-SUB-308 の経路（V05）、WW-SUB-238 の経路（V04）、WW-SUB-204 の経路（V03）。資格の表の 238 の行の誤りは、肖像を置く時に足す新しい行で正す。今ある行は変えていない。凍結した文と検査の文書は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 三つの肖像の書き手が下書きした行を、検査の分析者が原文で一つずつ試し、短く書き直した（2026-12-23）。
+
+### WW-R-9065 — 第九章の台詞の話し手と、父の同意
+
+- **Former version, formulation and boundary:** 人物の台帳の WW-SUB-026 は、V01 第九章の〔V01 s019.b0006〕と〔V01 s019.b0017〕を母の台詞と確かめられるとする。WW-V-0427 は、どちらの親かを決めておらず、誤りはない。WW-OE-0470 は、父の同意を言うのは母の言葉だけだとする。WW-LW-0344、WW-PS-0360、WW-REL-0387 と V01 精読 F 3 も、父自身の言に触れない。
+- **Transition:** REVISE（狭める）。
+- **Revised formulation:** 二つの台詞は、口調と、話すのが二人だけであることからの強い推論で、母のものとする（高い）。名指されるのは父の問い〔V01 s019.b0013–0014〕だけである。〔V01 s019.b0005〕が父のものであることは決めない。同意については、父自身が、約束はしたかもしれないと言う〔V01 s027.b0053〕。約束があったことを半ば認める言葉で、だれが約束したか、いつ同意したかは言わない。WW-OE-0470 は OPEN のまま。
+- **Decisive evidence:** 〔V01 s019.b0005–0018〕〔V01 s027.b0052–0053〕〔V01 s027.b0061–0066〕。
+- **Competing interpretation disposition:** 黙ったのは、同意した覚えがないまま言い負かされたからだという読みは残る。V01 局所単位 2708 行は b0053 を正しく引いている。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 025 と 026。地図の WW-OE-0470 と WW-LW-0344。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-SUB-026（Identity status across units）、WW-REL-0387（道の欄）、WW-SUB-025 の経路（V01）、WW-SUB-026 の経路（V01）。地図の WW-OE-0470（道の欄）、WW-LW-0344（道の欄）。凍結した文は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 026 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9066 — アベルの単位の時と、偽の恋人への応じ方
+
+- **Former version, formulation and boundary:** 資格の表と検査の文書は、アベルの単位を一晩の会話とし、偽の恋人に話を合わせたと書く。WW-OP-0382 は、試してから打ち明けるとする。WW-REL-0355 と V01 局所単位は、手と口づけを求めて試したと、事実として書く。
+- **Transition:** REVISE（狭める）。
+- **Revised formulation:** 夕食より前の、一度の面会である。初めは恋人として応じ、本物ではないと自分から告げる。いつ偽物と知ったかは書かれない（WW-OE-0420、OPEN）。試したというのは、語り手の受けた感じと本人の冗談からの読み（中）にとどめる。村人に疎まれているというのは、本人の見方である。
+- **Decisive evidence:** 〔V01 s024.b0031〕〔V01 s024.b0148〕〔V01 s024.b0188〕〔V01 s024.b0056〕〔V01 s024.b0045〕〔V01 s024.b0050〕〔V01 s024.b0176〕。
+- **Competing interpretation disposition:** 初めから知っていて芝居をしたという読みは残る。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 028 の経路、関係の表、資格の行。検査の文書の 7.3 節と 7.5 節。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-REL-0355（道の欄）、WW-SUB-028 の経路（V01）。資格の表の 028 の行の誤りは、肖像を置く時に足す新しい行で正す。今ある行は変えていない。凍結した文と検査の文書は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 028 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9067 — アベルの手紙が明かすもの（WW-X-0333）
+
+- **Former version, formulation and boundary:** 地図の WW-X-0333、V01 別冊の同じ行、V01 精読は、アベルの手紙は開けば事情を明かすとする。
+- **Transition:** REVISE（狭める）。
+- **Revised formulation:** 本人の話では、手紙は、気持ちと、死ぬ見込みと、幸せを願うことを伝える。作り話だったことまで書いたとは言わない。文面は示されない。縁の型と強さは変えない。
+- **Decisive evidence:** 〔V01 s024.b0110〕。
+- **Competing interpretation disposition:** 書いてあったが言わなかった、という見込みは消えない。
+- **Affected atlas, persona, study and model routes:** 地図の WW-X-0333。
+- **Propagation status:** 2026-12-23 に適用した。地図の WW-X-0333（Meaningful variation）。凍結した文は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 028 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。締めの査読が三つの所を確かめた。
+
+### WW-R-9068 — ショコラとロザミア：嫉妬の原因と、口調と、怯え
+
+- **Former version, formulation and boundary:** V05 別冊の WW-PS-1526 の反証の欄と V05 局所単位は、隠したことが嫉妬を生んだとする。検査の文書の 3.4 節の表は、二つの巻で二人の口調が変わらないと読める。V02 別冊の WW-PS-0609 は反証の欄を空とし、王子の名に怯えたとする。
+- **Transition:** REVISE（原因の向きを逆にし、残りは狭める）。
+- **Revised formulation:** WW-PS-1526：嫉妬は、旅人と親しく過ごしたことに向く。隠しても防げなかった。隠したことが落ち込みをどれだけ重くしたかは決まらない。3.4 節：変わらないのは語尾と敬語の型で、自称の書き方と呼びかけの語は違う。WW-PS-0609：怯えたのは王子の姿を見た時である。反証は、落ち着いた行い〔V02 s014.b0366〕と、怖いという言葉〔V02 s014.b0298–0299〕〔V02 s014.b0329〕が並ぶこと。
+- **Decisive evidence:** 〔V05 s021.b0252–0258〕〔V05 s021.b0379〕〔V05 s021.b0407〕〔V02 s014.b0194〕〔V05 s021.b0175〕〔V02 s014.b0321〕〔V05 s021.b0386〕〔V02 s014.b0284–0287〕〔V02 s014.b0298–0299〕。
+- **Competing interpretation disposition:** 隠さなければ嫉妬しなかったという読みには、行の支えがない。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 066 の経路。検査の文書の 3.4 節。WW-X-1525 の確認は口調に依らないので変えない。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-SUB-066 の経路（V02）、WW-SUB-066 の経路（V05）。凍結した文と検査の文書は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 066 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9069 — エイヘミアの評の持ち主と、国王の側の行い
+
+- **Former version, formulation and boundary:** WW-PS-0625 は、策士という評をサヤのものとし、剣の攻撃を受けたのを本人とし、反証と内面の欄を空とする。WW-REL-0653 と関係の表は、国王が彼女を追放し、詫びたとする。WW-K-0634 は所在が足りない。WW-K-0635 と WW-E-0691 は、筆談なので剣の規則の保証がないとする。V02 精読 92 行は、用がなくなって追い出されたとする。
+- **Transition:** REVISE（評の持ち主と、詫びの相手を逆にし、残りは狭める）。
+- **Revised formulation:** WW-PS-0625：策士は語り手の語〔V02 s022.b0249〕、重いはサヤの語〔V02 s022.b0270〕。剣に当たるのはサヤで、彼女の知らせは当たった後に来る〔V02 s022.b0377–0383〕。反証は、噓を禁じる剣を作りながら噓をついたこと〔V02 s022.b0251–0252〕と、捨てられた後の思い〔V02 s022.b0269〕。内面は、語り手のまとめの中にある〔V02 s022.b0240〕。WW-REL-0653：詫びは国の人々に向く〔V02 s022.b0446〕。彼女については、職に戻したこと〔V02 s022.b0449〕だけが言われる。追放はされた側の言葉で、だれが決めたかは言わない〔V02 s022.b0264〕。WW-K-0634：所在に〔V02 s022.b0253〕を足す。WW-K-0635、WW-E-0691：筆談でも規則は効く。字を後から消すか、手を加えた場合は、保証がない〔V02 s022.b0067〕〔V02 s022.b0086–0089〕〔V02 s022.b0320–0321〕。92 行：能なしとみなされて、と書く〔V02 s022.b0264〕。
+- **Decisive evidence:** 上の所在。
+- **Competing interpretation disposition:** 王が追放を決めたという読みは自然だが、行の支えがない。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 089 と 090 の経路、関係の表。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-REL-0653（境界の状態、道の欄）、WW-SUB-089 の経路（V02）。凍結した文は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 089 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9070 — ネコ神さまの場面の所在と、経路から落ちた行
+
+- **Former version, formulation and boundary:** 資格の表と検査の文書は、〔V02 s033.b0174–0182〕を追われて慌てる場面とし、来歴の語りを b0040 から始める。人物の台帳の 131 の経路には、話し方の八行と関係の四行がない。関係の表の四行は、番号のない猫とする。経路の注は、三つの話し方の行を話し手の決まらない行に入れる。WW-V-0745 は、語りの一文を台詞とする。WW-LW-0634 は、力の届く範囲と、離れた後のことを強く書く。V02 局所単位は、人々の前で鳴く場面に牢の行を引き、昔の名を初めて人に言ったと書く。
+- **Transition:** REVISE。
+- **Revised formulation:** 取り乱すのは、投げられた時である〔V02 s033.b0159–0180〕。来歴は〔V02 s033.b0034–0068〕。経路に WW-V-0734〜0736、0740〜0741、0743、0745〜0746、WW-REL-0684、0689（この人から）、0685、0688（この人へ）を足す。関係の表の猫は WW-SUB-131 である。WW-V-0745：〔V02 s033.b0072〕は語りの文なので、話すという印を外す。WW-LW-0634：愛情を注ぐのは人々の殆どである〔V02 s033.b0061〕。猫が離れた後に愛情が消え、人々が次々と国を離れたことは、語り手が後でルシエから聞く〔V02 s033.b0265〕ので、猫の話だけが支えではない。局所単位：人々の前で鳴くのは〔V02 s031.b0269–0275〕である（〔V02 s031.b0368〕は牢）。昔の名については、呼ばれなくなった名を語り手に言ったとだけ書く〔V02 s033.b0226–0236〕。初めてとは言わない。
+- **Decisive evidence:** 上の所在。
+- **Competing interpretation disposition:** WW-X-0727 の UNRESOLVED は、ほかの単位の猫との縁の話で、第十四章の中の話し手を揺らさない。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 131 と 136 の経路、関係の表、資格の行。検査の文書の 7.3 節。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-SUB-131 の経路（V02）（単位の行）、V02 の話し方の注（経路の注）、WW-REL-0684（向き）、WW-REL-0685（向き）、WW-REL-0688（向き）、WW-REL-0689（向き）。地図の WW-LW-0634（道の欄）。資格の表の 131 の行の誤りは、肖像を置く時に足す新しい行で正す。今ある行は変えていない。凍結した文と検査の文書は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 131 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9071 — サビーネの招きと、受けた叱りと、王女であった時
+
+- **Former version, formulation and boundary:** WW-REL-0920 は、サビーネが謝罪を受けるとし、イレイナを招くとする。WW-REL-0919 は二つの所在が合わない。WW-PS-0915 は、語り手を招いたとする。V03 精読 74 行と 285 行は、旅の後に王女になったと読める。V03 局所単位は、語る順、返事の相手、裏門で見たことの効き目、招いた人を、本文より強く書く。検査の文書の 7.3 節は、普通の国にするという考えと、裏での手立てを書く。
+- **Transition:** REVISE（狭める）。
+- **Revised formulation:** WW-REL-0920：〔V03 s018.b0129–0131〕は叱る言葉で、謝罪を受ける場面ではない。招いた人は書かれず、招待されとだけある〔V03 s018.b0337〕。味見役に呼んだことは、イレイナが言い当て、サビーネが認める〔V03 s018.b0359–0360〕。WW-REL-0919：勧めは〔V03 s018.b0269〕、承知は〔V03 s018.b0283〕、招きは〔V03 s018.b0337〕。WW-PS-0915：王宮で迎える、と書く。V03 精読：初めて会った時から王女である〔V03 s018.b0235–0241〕。局所単位：常体の問い〔V03 s018.b0127〕は名乗り〔V03 s018.b0112〕の後である。相手を名で呼ぶ〔V03 s018.b0264〕より前、と書く。語り手の相槌〔V03 s018.b0348〕は、旅人の見方の話〔V03 s018.b0347〕への返事で、普通が一番という言葉〔V03 s018.b0351〕への返事ではない。裏門で見た仕組み〔V03 s018.b0158〕が考えを変えたというのは推論（低から中）である。安い菓子の手立ては語り手に明かし、国の人々に明かすかは書かれない〔V03 s018.b0356–0358〕。7.3 節：普通の国が幸せだという考えと、安い材料で菓子を広める手立て。
+- **Decisive evidence:** 上の所在。
+- **Competing interpretation disposition:** サビーネの計らいで招かれたという読みは残る（低から中。WW-OE-0933）。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 165 の経路、関係の表。検査の文書の 7.3 節。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-REL-0920（道の欄）、WW-REL-0919（道の欄）、WW-SUB-165 の経路（V03）。凍結した文と検査の文書は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 165 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9072 — ほうきの噓の所在、礼と詫び、物に戻ること
+
+- **Former version, formulation and boundary:** 資格の表と検査の文書は、人に噓をつく所を〔V03 s021.b0490–0553〕とする。人物の台帳の 188 は、ほかの主体と結ぶ縁はないとする。WW-PS-0923 と WW-REL-0938 は、詫びを遮ったこと、物に戻ることを事実として書く。WW-REL-0937、WW-OP-0927、WW-K-0934 は、感謝を口にしないとする。WW-OP-0925、WW-E-1018 と V03 局所単位も、遮られた言葉を詫びとする。WW-V-0942 と V03 局所単位は、偽りの身分の台詞の語尾を〈ですわ〉とする。WW-OE-0965 には、後の巻の候補がない。
+- **Transition:** REVISE（狭める）。
+- **Revised formulation:** 噓の所在は〔V03 s021.b0509–0551〕と〔V03 s021.b0572〕である。縁は WW-X-1221（中、WW-SUB-278 と）がある。遮られた言葉の中身は書かれず、それを詫びと取るのは、ほうき自身の推し量りである〔V03 s021.b0646–0649〕〔V03 s021.b0654〕。物に戻る場面はなく、願いを言う所で切れ、同じ章の結びで戻っていたと分かる〔V03 s021.b0647–0659〕〔V03 s023.b0030–0031〕。助けた礼は門の外で口にする〔V03 s021.b0646〕。口にしないのは、ふだん運んでくれることへの感謝〔V03 s023.b0022–0026〕である。WW-V-0942 の語尾は〈ですの〉〔V03 s021.b0223〕と〈ませんわ〉〔V03 s021.b0238〕〔V03 s021.b0503〕〔V03 s021.b0505〕〔V03 s021.b0539〕で、初めの四つは身分を偽る前〔V03 s021.b0509〕にあり、残る一つはベッドに言う。WW-OE-0965：WW-X-1221 が立つ場合（中）の候補として、V04 の人の姿で話すほうき〔V04 s025.b0262〕を足す。ほうきの姿で話す所〔V04 s030.b0087〕は、人の姿の答えにはならない。OPEN のまま。
+- **Decisive evidence:** 上の所在。
+- **Competing interpretation disposition:** 遮られた言葉が詫びであった見込みは高い。前の手紙に詫びがある〔V03 s021.b0027–0028〕からである。それでも、地の文が事実として言うのではない。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 188、187 の経路、関係の表、資格の行。地図の WW-OE-0965。検査の文書の 7.3 節。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-SUB-188（Alias or hidden-identity boundary）、WW-REL-0938（境界の状態、道の欄）、WW-REL-0937（道の欄）、WW-SUB-187 の経路（V03）、WW-SUB-188 の経路（V03）。地図の WW-OE-0965（道の欄）。資格の表の 188 の行の誤りは、肖像を置く時に足す新しい行で正す。今ある行は変えていない。凍結した文と検査の文書は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 188 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。詫びの点は、肖像の突き合わせの検査者も挙げた。
+
+### WW-R-9073 — WW-C-0911 を v2 に改める
+
+- **Former version, formulation and boundary:** WW-C-0911.v1（V03 別冊）。エステルが親友を二度殺しかけたとする。V03 局所単位 2023 行も同じ。
+- **Transition:** REVISE（出来事の数え方。中心の読みと強さは変えない）。
+- **Revised formulation:** 一度目は、三年前に親友を処刑した。殺しかけたのではない。二度目は、十年前の少女の首を絞め、時間切れで離れた。全文は論証の台帳の WW-C-0911.v2。
+- **Decisive evidence:** 〔V03 s025.b0174〕〔V03 s025.b0176〕〔V03 s027.b0039–0046〕。
+- **Competing interpretation disposition:** 少女と親友を同じ人とみるかは WW-X-0982 による。ほかの対抗は v1 のまま。
+- **Affected atlas, persona, study and model routes:** 論証の台帳の索引。人物の台帳の 202。
+- **Propagation status:** 2026-12-23 に適用した。論証の台帳の WW-C-0911.v2 の全文、WW-C-0911.v1（道の欄）。凍結した文は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 202 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9074 — エステルの住む所、処刑の命、帰った後の記憶、ほか
+
+- **Former version, formulation and boundary:** WW-REL-0955 は、エステルが国を離れて暮らすとし、王が処刑を命じたとする。WW-REL-0951 は、処刑を国王の命とし、抱く所を〔V03 s025.b0354〕とする。WW-REL-0950 は、何も覚えていないとし、やる気のないのをエステルの応対とする。WW-REL-0949 は、処刑を知る所を〔V03 s025.b0119〕とする。WW-V-0955 は、〈きみ〉から名へ移るとする。WW-LW-0926 は、魔力の源を足りなく書く。V03 局所単位は、漢字の単数の自称を二例とし、エステルが仲良しの家族を知っていたと書く。
+- **Transition:** REVISE（狭める）。
+- **Revised formulation:** 0955：国に住む〔V03 s025.b0078–0105〕。離れたのは修行の五年〔V03 s025.b0161–0163〕である。王と国民は急かしたとだけ言われる〔V03 s025.b0176〕。〔V03 s025.b0164〕は、王が務めに招く行である。0951：抱くのは〔V03 s025.b0333〕。0950：イレイナの名は覚えている〔V03 s027.b0063〕。忘れたのは、セレナと、遡ったことである〔V03 s027.b0070〕。やる気がないと言われるのはイレイナである〔V03 s025.b0095–0098〕。0949：処刑を聞くのは〔V03 s025.b0174–0176〕。0955（話し方）：〈きみ〉と名は並んで使われる〔V03 s025.b0140〕〔V03 s025.b0149〕〔V03 s027.b0063〕。0926：血と、削って溜めた魔力と、今ある魔力の全部〔V03 s025.b0192–0196〕。鐘は〔V03 s027.b0042–0046〕。WW-K-0942、WW-REL-0952：少女が後で確かに悟る所は WW-K-9001 に置く。局所単位：漢字の単数は三例〔V03 s025.b0287〕〔V03 s025.b0372〕〔V03 s025.b0374〕。仲良しと書かれるのは二人の友人関係〔V03 s025.b0159–0160〕で、一家についてのエステルの言葉はない。WW-X-0982：黒い布が、語られた計画〔V03 s025.b0277〕〔V03 s025.b0391〕と少女の認めた計画〔V03 s025.b0460–0462〕で合うことを記録に足す。強さは変えない。
+- **Decisive evidence:** 上の所在。
+- **Competing interpretation disposition:** 王の側が実質は命じたという読みは残るが、本文の言葉は急かす段までである。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 202 の経路、関係の表。地図の WW-LW-0926 と WW-X-0982。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-REL-0955（境界の状態、道の欄）、WW-REL-0950（境界の状態、道の欄）、WW-REL-0951（道の欄）、WW-REL-0949（道の欄）、WW-SUB-202 の経路（V03）。地図の WW-X-0982（Evidence of identity or analogy）、WW-LW-0926（道の欄）。凍結した文は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 202 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9075 — 少女セレナの計画、説明、エステルへの見方、番号の札
+
+- **Former version, formulation and boundary:** WW-REL-0954 と WW-OP-0943 は、強盗を装って殺したとする。人物の台帳の WW-SUB-206 は、母が少女の申告の中だけに出るとする。WW-REL-0952 は、行いの順が前後する。検査の文書の 7.3 節の 204 は、虐げられて壊れたという本人の説明とし、エステルをどう思っていたかの材料を一つだけ挙げる。人物の台帳の札のいくつかは、括弧の途中で切れている。
+- **Transition:** REVISE（文を狭める。札は機械の直し）。
+- **Revised formulation:** 0954、0943：両親を殺したと言い、強盗を装う計画だったと認める〔V03 s025.b0452〕〔V03 s025.b0461–0462〕。語り手が見た時は変装していない〔V03 s025.b0442〕。布は荷から出る〔V03 s025.b0465–0466〕。206：父と母は、語り手の話にも両親として出る〔V03 s025.b0378〕。倒れていた三人〔V03 s025.b0434〕の中にいることは、問いと答え〔V03 s025.b0450〕〔V03 s025.b0452〕からの推論である。0952：刺した後で弱いと言い〔V03 s025.b0434〕〔V03 s025.b0448〕、親友はいないと言い〔V03 s025.b0471〕、もっと真面目に刺せばよかったと言い〔V03 s025.b0498〕、絞められて人殺しと言う〔V03 s027.b0010〕。7.3 節：虐げられていたから殺したという本人の説明。壊れていたと少女について言うのは語り手である〔V03 s025.b0487〕。エステルへの見方の材料は、名を思い出すこと〔V03 s025.b0471–0474〕のほかに、弱いという評〔V03 s025.b0448–0449〕、言い当てて喜ぶこと〔V03 s025.b0475–0477〕、笑いながら名を呼ぶこと〔V03 s025.b0498〕〔V03 s025.b0506〕、人殺しという言葉〔V03 s027.b0010〕がある。ただし、それは十年後のエステルに向く。子どもの頃のエステルをどう思っていたかは、名を思い出す所しか材料がない。
+- **Decisive evidence:** 上の所在。
+- **Competing interpretation disposition:** 壊れてたという本人の言葉〔V03 s025.b0456〕は、家を言うのか自分を言うのか決まらない。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 203、204、206、208 の行、経路の見出し、関係の表、資格の行。検査の文書の 7.3 節。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-SUB-206（First unit and basis there）、WW-SUB-182（Allowed naming at this frontier）、WW-SUB-192（Allowed naming at this frontier）、WW-SUB-199（Allowed naming at this frontier）、WW-SUB-200（Allowed naming at this frontier）、WW-SUB-203（Allowed naming at this frontier）、WW-SUB-208（Allowed naming at this frontier）、WW-SUB-218（Allowed naming at this frontier）、WW-SUB-232（Allowed naming at this frontier）、WW-SUB-203 の経路（見出し）、WW-REL-0934（札）、WW-REL-0936（札）、WW-REL-0939（札）、WW-REL-0940（札）、WW-REL-0941（札）、WW-REL-0946（札）、WW-REL-0948（札）、WW-REL-0951（札）、WW-REL-0955（札）、WW-REL-0956（札）、WW-SUB-175 の経路（見出し）、WW-SUB-182 の経路（見出し）、WW-SUB-192 の経路（見出し）、WW-SUB-199 の経路（見出し）、WW-SUB-208 の経路（見出し）、WW-SUB-218 の経路（見出し）、WW-SUB-232 の経路（見出し）、WW-SUB-169（Allowed naming at this frontier）、WW-SUB-175（Allowed naming at this frontier）、WW-REL-0929（札）、WW-REL-0954（道の欄）、WW-REL-0952（道の欄）、WW-SUB-204 の経路（V03）。資格の表の 204 の行の誤りは、肖像を置く時に足す新しい行で正す。今ある行は変えていない。凍結した文と検査の文書は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 204 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。札の切れは、検査の分析者が同じ形を台帳の全体で探して足した。
+
+### WW-R-9076 — サヤ：教え子の時と、第五巻の振る舞い
+
+- **Former version, formulation and boundary:** WW-PS-1206 は、サヤを後輩の魔女とし、修行と言われて挑むとする。WW-REL-1213 は、先輩として慕い、勧めに従うとする。WW-PS-1540 は、自分は人気の魔女と思い込むとし、語り手と戦うとする。WW-PS-0303 は、隠したことを、偽りの陳述ではなく、真である文の選び方によるとする。WW-OE-1209 には、イレイナが前にサヤへもハンカチを渡したことが挙がっていない。
+- **Transition:** REVISE（狭める）。
+- **Revised formulation:** 1206：魔女見習いを目指す教え子である〔V04 s015.b0013〕。語り手の分のきのこも皿に移され、二人ぶんほどになった皿に絶望する〔V04 s015.b0015–0020〕。1213：魔法を教わる相手〔V04 s015.b0003〕で、渡されて絶望する所で段が切れ、食べたかは書かれない〔V04 s015.b0019–0020〕。数日後に食い違いに気付いて言い返す〔V04 s015.b0029–0032〕。1540：楽な仕事と喜び〔V05 s027.b0010〕、かわいいという声に振り返る〔V05 s027.b0085–0088〕。語り手とは同じ側に立って推し量りを出す〔V05 s029.b0109–0116〕。戦わないとは言わない〔V05 s029.b0243〕。0303：在りかについて噓の答えをした文はない、とだけ言う。相手を誤らせうる言葉はある〔V01 s009.b0216〕〔V01 s009.b0225〕。妹に甘えてきたという語り手の解釈は、後の巻の本人の言葉〔V05 s027.b0171〕が、甘えていたという部分だけを支える。1209：イレイナが、初めて会った日にサヤへハンカチを渡したこと〔V01 s009.b0085–0086〕を足す。OPEN のまま。
+- **Decisive evidence:** 上の所在。
+- **Competing interpretation disposition:** サヤが初めから騙したという読みも、好意だけで弁護する読みも採らない。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 002 の経路、関係の表。地図の WW-OE-1209。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-REL-1213（道の欄）、WW-SUB-002 の経路（V01）、WW-SUB-002 の経路（V04）、WW-SUB-002 の経路（V05）。地図の WW-OE-1209（道の欄）。凍結した文は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 002 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9077 — フラン：捕まった時の行いと、経歴の表
+
+- **Former version, formulation and boundary:** WW-V-1546 は、三つの台詞をイレイナとシーラに向けたものとし、常体は最後だけとする。WW-OP-1513、WW-PS-1515 と V05 局所単位は、一人で待って捕まるとする。WW-PS-0631 は、書いた時期が書かれないとだけ言う。検査の文書の 8.6.2 節は、シーラが加わってから半年とし、魔女名を貰う時を故郷に帰る頃とし、国に魔法使いが多いことを二つの学校を別とみる材料にする。
+- **Transition:** REVISE（狭める）。
+- **Revised formulation:** 1546：〔V05 s029.b0328〕はイレイナの身体のサヤに、〔V05 s029.b0424〕はサヤに、〔V05 s029.b0550〕は語り手に向く。常体は後の二つに混じる。1513、1515：一人で新聞から情報を探り〔V05 s017.b0123〕、向こうから来るなら好都合だと言い〔V05 s017.b0138–0141〕、話の途中で囲まれる〔V05 s017.b0149–0153〕。0631：国王が荷を買ったのは十年くらい前という話〔V02 s025.b0092〕があるので、書いたのはそれより前になる（伝聞）。8.6.2 節：半年は、シーラが見習いになった後の旅の長さである〔V05 s019.b0038–0040〕。加わってから見習いになるまでの長さは、すぐとだけ書かれる。魔女名は、師匠が故郷へ戻った頃に貰う〔V05 s019.b0041〕。魔法使いが多いこと〔V01 s029.b0100〕は、魔女がいないこと〔V05 s019.b0002〕と食い違わないので、別とみる材料としては弱い。二つの章の部屋の作りは合う〔V01 s029.b0361〕〔V01 s029.b0371〕〔V05 s015.b0004〕〔V05 s015.b0006〕。訪ねた国の部屋が V05 の語りの部屋だとみる材料で（WW-R-9035）、故郷の学校かどうかは決めない。
+- **Decisive evidence:** 上の所在。
+- **Competing interpretation disposition:** 二つの学校が同じか別かは決まらないまま（WW-OE-9001）。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 003 の経路。検査の文書の 8.6.2 節。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-SUB-003 の経路（V02）、WW-SUB-003 の経路（V05）。凍結した文と検査の文書は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 003 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9078 — ユーリィの章：日付、コーヒー、涙、手紙、向き
+
+- **Former version, formulation and boundary:** WW-OP-1202 は、語り手のしたことをユーリィの選びとする。WW-PS-1204 は、毒と信じたコーヒーを押しつけるとし、涙を三度否認するとする。WW-PS-1203 は、語り手を看板娘、口説かれる日々とし、反対の証拠にほかの人の行いを挙げる。V04 局所単位は、喫茶店の再会を翌日、人形を見張って吐くのを五日間、出したコーヒーにクスリが入っていたとし、見届けられないという言葉をボスの本心のように書く。WW-REL-1204 は敵意から憧れ、WW-REL-1206 は依存から自立とする。WW-K-1204 は、クスリを吐き気の原因と決める。WW-C-1204.v1 は、対抗の欄に命題と同じことを書く。V04 の主精読は、父の噓を知りながら受け入れると書く。検査の文書と資格の表は、自分の語りを二つの区間、再会を翌日とし、構えを冷たい殺し屋とする。
+- **Transition:** REVISE（狭める。担い手は改める）。
+- **Revised formulation:** OP-1202：選ぶのは語り手（WW-SUB-236）で、相手は男である〔V04 s012.b0097–0099〕。毒の誤信ではなく、匂いで気付いた語り手の対処を示す〔V04 s012.b0087〕。PS-1204：薬の入ったコーヒーを出す〔V04 s012.b0064〕。本人が毒という語を使うのは、後でコーヒー一般について言う所〔V04 s012.b0121〕だけで、毒入りと言うのは語り手である〔V04 s012.b0098〕。涙の否認は、三つの場面の五つの台詞にある〔V04 s012.b0244〕〔V04 s012.b0247〕〔V04 s014.b0052〕〔V04 s014.b0182〕〔V04 s014.b0184〕。内面の語りではなく、台詞である。手紙は、初めはイレイナの物として受け取り〔V04 s014.b0104–0111〕、一年後に中身で父の物と知る〔V04 s014.b0176–0178〕。PS-1203：客である〔V04 s012.b0041〕〔V04 s012.b0056〕。口説かれるのは初日の一度である〔V04 s012.b0068–0100〕。手紙を書いたのはボス、渡したのは語り手である。日付：再会は、ユーリィが解雇を告げられた日と同じ日である〔V04 s014.b0007〕〔V04 s014.b0040〕。吐くと書かれるのは四日目までで、五日目は店に来ることだけが書かれる〔V04 s012.b0151–0155〕。REL-1204：解雇の日には、一生恨むと言う〔V04 s014.b0043〕。一年後には恨みの言葉はなく、教わったことを認め〔V04 s014.b0197〕、ハンカチを持つ〔V04 s014.b0201〕。憧れは推論に置く。REL-1206：自立は、旅先の言葉〔V04 s014.b0192〕〔V04 s014.b0217〕からの推論である。K-1204：自分のクスリが原因だという読みは推論（中から高）で、何の薬か、なぜ吐くかは開いたままにする（WW-OE-1205）。二つの行は、この形で両立する。V-1204：〔V04 s012.b0252〕は地の文ではなく、語り手への台詞である。V-1206：〔V04 s014.b0028〕はユーリィへの台詞である。LW-1203：〔V04 s012.b0026〕はユーリィの地の文、〔V04 s012.b0060〕は店員に化けたユーリィの台詞で、店長と客の言ではない。別冊と局所単位の〈見届けられない〉は、本人の言い方の引き写しで、理由は WW-OE-1207 のまま。主精読：受け取った時の噓は、封筒の中身についてのイレイナの言葉である〔V04 s014.b0178〕。父の芝居まで悟ったかは WW-OE-1206 のまま開く。噓で娘を守るという所は、読みの印を付ける。WW-C-1204.v1：対抗は、本当に毒を盛ったという読みに読み替える。命題と強さは変えない。
+- **Decisive evidence:** 上の所在。
+- **Competing interpretation disposition:** クスリが原因でないという読みは、日課の後に吐くという順〔V04 s012.b0008–0011〕で弱い。それでも、地の文は原因を言わない。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 236、237 の経路、関係の表、資格の行。論証の台帳の索引。検査の文書の 7.3 節。
+- **Propagation status:** 2026-12-23 に適用した。論証の台帳の WW-C-1204.v1（道の欄）。人物の台帳の WW-SUB-237 の経路（V04）、WW-SUB-236 の経路（V04）、WW-REL-1204（道の欄）、WW-REL-1206（道の欄）、WW-SUB-238 の経路（V04）。地図の WW-LW-1203（道の欄）。資格の表の 237 の行の誤りは、肖像を置く時に足す新しい行で正す。今ある行は変えていない。凍結した文と検査の文書は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 237 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。WW-K-1204 の点は、肖像の突き合わせの検査者も挙げた。
+
+### WW-R-9079 — ボスの手紙の話し方と、見届けられないという言葉
+
+- **Former version, formulation and boundary:** WW-V-1210 は、〔V04 s014.b0235〕をユーリィの語りとする。WW-OE-1207 は、見届けられない理由の候補に病、身の危険、組織の事情を挙げる。
+- **Transition:** REVISE（担い手を改める。開いた所は変えない）。
+- **Revised formulation:** 〔V04 s014.b0235〕は、ボスの手紙の追伸である〔V04 s014.b0232–0236〕。同じ決まり文句を、娘の語り〔V04 s014.b0218〕と父の手紙が分け合う。WW-OE-1207：本人が言うのは、この世界が汚れていることと、だから離れたいのかと言われて認めることまでである〔V04 s014.b0142–0145〕。三つの候補のどれにも行の支えはない。OPEN のまま。
+- **Decisive evidence:** 上の所在。
+- **Competing interpretation disposition:** なし。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 238 の経路。地図の WW-OE-1207。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-SUB-238 の経路（V04）、WW-SUB-237 の経路（V04）。地図の WW-OE-1207（道の欄）。凍結した文は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 238 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9080 — ヴィオラの章：接近と拒み、王の頼み、口調、手話の通訳
+
+- **Former version, formulation and boundary:** WW-REL-1226 は、アトリがヴィオラに近づき、好意をもつとする。WW-REL-1225 は、拒まれた後の接近を書かない。WW-REL-1228 は、語り手への依頼とする。WW-REL-1231 と WW-PS-1217 は、国王が命じ、国への忠誠があるとする。WW-V-1233 と局所単位は、長音が真剣な八つの発話で落ちるとする。WW-V-1237 は、毒の言い方の対を足りなく書く。WW-LW-1211 と局所単位は、手話の意味がすべてヴィオラを通るとする。局所単位は、国王がアトリに試食させるとする。WW-COV-1205 に、口絵のヴィオラの紹介文の記載がない。
+- **Transition:** REVISE（狭める）。
+- **Revised formulation:** 1226：思いは拒む〔V04 s018.b0317〕〔V04 s018.b0321〕〔V04 s020.b0013〕。返事〔V04 s018.b0322〕と、調査の付き合い〔V04 s018.b0202–0203〕は続ける。〔V04 s018.b0214〕は人から聞いた話である。1225：拒まれても近づき続ける〔V04 s018.b0232〕〔V04 s020.b0030–0034〕〔V04 s020.b0083〕〔V04 s020.b0116〕。毒見の役にアトリを出すのもヴィオラである〔V04 s020.b0068〕。1228：おねだりは、和解の交渉を引き受ける時に長へ向けて言う〔V04 s018.b0273–0280〕。語り手には、髪を撫でる触れ方もある〔V04 s018.b0122〕。1231、PS-1217：命令でも忠誠でもなく、弱みを握られた頼みである〔V04 s018.b0158〕〔V04 s018.b0167〕〔V04 s018.b0180〕〔V04 s018.b0186–0187〕。1233：ふざけた台詞でも長音のないものがあり〔V04 s018.b0120〕〔V04 s020.b0028〕〔V04 s020.b0030〕〔V04 s020.b0033〕、毒の説明の初めの台詞には付く〔V04 s020.b0100–0104〕。毒の説明で落ちるのは〔V04 s020.b0107〕〔V04 s020.b0111〕〔V04 s020.b0118〕である。真剣さの印とみる強さは中とする。1237：毒の言い方の対は〔V04 s020.b0077〕と〔V04 s020.b0111〕、語り手は〔V04 s020.b0092〕。1211：解説を通るのは一部である〔V04 s018.b0312–0320〕〔V04 s020.b0004〕〔V04 s020.b0127〕〔V04 s020.b0146–0148〕。二人のやりとり〔V04 s018.b0321–0346〕には通訳が書かれない。試食：ヴィオラが言い出し、国王は料理を命じる〔V04 s020.b0068–0069〕。COV-1205：口絵にヴィオラの紹介文があることを添える（台詞ではない。美少女考古学者の名乗りに〈自称〉と付き、優れた学者だが性格に難があるという趣旨）〔V04 画像 images/00004.jpeg、配置 s004.b0001〕。
+- **Decisive evidence:** 上の所在。
+- **Competing interpretation disposition:** 長音が落ちることを真剣さの印とみる読みは残る。反例のため、一つで使わない。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 259、261 の経路、関係の表。地図の WW-LW-1211。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-REL-1226（道の欄）、WW-REL-1225（道の欄）、WW-REL-1228（道の欄）、WW-REL-1231（道の欄）、WW-SUB-258 の経路（V04）、WW-SUB-261 の経路（V04）。地図の WW-LW-1211（道の欄）、WW-U-1206（道の欄）。凍結した文は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 261 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。口絵は、第二の評価者と検査の分析者がそれぞれ開いて読んだ。
+
+### WW-R-9081 — WW-C-1209 と WW-C-1210 を v2 に改める
+
+- **Former version, formulation and boundary:** WW-C-1209.v1 は、毒見が誓約を成り立たせるとし、強さを命題の中で高い、強さの欄で中から高とする。対抗の欄は命題と同じである。WW-C-1210.v1 も、対抗の欄が命題と同じで、強さが二つある。V04 局所単位 804 行と主精読 142 行は、毒見が誓いを成り立たせるとする。
+- **Transition:** REVISE。
+- **Revised formulation:** 1209：国王は毒見の前に、同意し〔V04 s020.b0056〕、誓約書を交わしている〔V04 s020.b0059〕。疑いは誓いの後に出て〔V04 s020.b0066〕、毒見はその疑いを消す〔V04 s020.b0068–0088〕。強さは中から高にそろえる。対抗は、手紙の真相が国王を止めた、という読み。1210：ヴィオラが言うのは、合図が原因だろうということまでで、どちらがどう取ったかの二つの読みは、読み手のものと分ける。強さは低から中にそろえ、対抗に、住民が好戦的だから、兵が荒らしに来たから、向こうが先に敵意を向けたから、の三つを置く。全文は論証の台帳の v2。
+- **Decisive evidence:** 〔V04 s020.b0056〕〔V04 s020.b0059〕〔V04 s020.b0066〕〔V04 s020.b0068–0088〕〔V04 s020.b0132–0133〕〔V04 s018.b0179〕〔V04 s018.b0194〕〔V04 s018.b0242〕〔V04 s020.b0150〕。
+- **Competing interpretation disposition:** 1209 では、毒見がなければ国王が誓いを破ったかもしれない、という読みは残る。
+- **Affected atlas, persona, study and model routes:** 論証の台帳の索引。
+- **Propagation status:** 2026-12-23 に適用した。論証の台帳の WW-C-1210.v2 の全文、WW-C-1209.v2 の全文、WW-C-1209.v1（道の欄）、WW-C-1210.v1（道の欄）。凍結した文は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 261 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9082 — シーラ：内面の声、月のブローチ、修行と妹、〈あんた〉、伏せ字の暴露
+
+- **Former version, formulation and boundary:** 資格の行と 7.3 節は、内面の語りは一度もないとする。WW-OE-1554 は、月のブローチの意味を位の印か私物かで開く。V05 主精読は、サヤが妹に頼るのを見て二人を離したと書く。検査の文書の B-16 は、弟子を早く魔女にするために妹を帰らせたと書く。WW-V-1517 は、〈あんた〉を和解の後だけとする。WW-K-1530、V05 主精読、V05 局所単位は、暴露を後ろの人に気付かなかった結果とする。
+- **Transition:** REVISE（狭める）。WW-OE-1554 は閉じる（CLOSED_BY_LATER_DISCLOSURE。答えは前の巻にあるが、使える値の中でいちばん近い）。
+- **Revised formulation:** 内面：本人の語りは一度もない。V03 の三人称の声が短く内面に触れる〔V03 s031.b0394〕〔V03 s031.b0404–0405〕。ブローチ：協会に登録した人が着ける印である〔V02 s022.b0057〕〔V02 s022.b0160〕。シーラは協会の魔女である〔V03 s029.b0036〕。位の印でも私物でもない。修行：すぐ魔女になるための修行をさせたかったから帰らせた、とだけ言う〔V05 s029.b0438〕。だれの修行かは書かれない。妹を見て離したのではなく、人に頼る傾向があると言う。〈あんた〉：フランに〈あんた〉と言う前に、親しくない協会の役員に〈あんたら〉と言う〔V05 s017.b0056〕。複数で相手も違うので反証ではなく、関係の指標とみる読みの対抗の材料として足す。暴露：シーラは、目の前にイレイナがいるのに、と言う〔V05 s029.b0314〕。後ろのサヤが見えていないというのは、語り手の推し量りである〔V05 s029.b0320〕。本人の前だったと言う台詞〔V05 s029.b0323〕が、うっかりか、わざとかは決まらない。
+- **Decisive evidence:** 上の所在。
+- **Competing interpretation disposition:** うっかりという読みが素直である。からかいの流れ〔V05 s029.b0314〕〔V05 s029.b0321〕があるので、わざとという読みも残す。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 220 の資格の行。地図の WW-OE-1554。検査の文書の 7.3 節と、付録の写しではない評価の節の B-16。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-SUB-220 の経路（V05）。地図の WW-OE-1554（道の欄、状態）。資格の表の 220 の行の誤りは、肖像を置く時に足す新しい行で正す。今ある行は変えていない。凍結した文と検査の文書は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 220 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9083 — 師匠の名付けの場面と、挿絵
+
+- **Former version, formulation and boundary:** 検査の文書の 7.3 節と 9.1 節の E1-1 は、魔女名の意味を当てられて拗ねるとする。WW-V-1519 は、卑語を弟子への言葉とする。人物の台帳の WW-SUB-308 は、名も容姿も出ないとする。
+- **Transition:** REVISE（狭める）。
+- **Revised formulation:** すねて黙るのは、たとえが通じないと言われた時である〔V05 s019.b0050–0053〕。シーラに意味を推し量られると、頰が赤くなる〔V05 s019.b0053–0054〕。卑語〔V05 s017.b0003〕は依頼の相手へ向く。挿絵〔V05 画像 images/00013.jpeg、配置 s016.b0001〕に師匠が描かれるという読みは、低から中の推論で、イレイナとみる読みもある。検査の分析者は画像を開いていない。
+- **Decisive evidence:** 〔V05 s019.b0050–0054〕〔V05 s017.b0003〕。
+- **Competing interpretation disposition:** 挿絵の人は決めない。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 308。検査の文書の 7.3 節と 9.1 節の E1-1。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-SUB-308（Reference as the text establishes it）、WW-SUB-308 の経路（V05）。凍結した文と検査の文書は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 308 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9084 — WW-C-1524 を v2 に改める
+
+- **Former version, formulation and boundary:** WW-C-1524.v1（V05 別冊）。予言は光景で当たり、意味で外れる、高い。
+- **Transition:** REVISE（命題を狭め、強さを中から高に下げる）。
+- **Revised formulation:** 別れの予言に限る。泣くことと出ていくことは当たり、向きが逆だと語り手が言う。これからも不幸な予言を続けるという中身は、当たったか決まらない。泣く理由は、街の人が分かっていると告げられたことで、別れと切り離せない。全文は論証の台帳の v2。
+- **Decisive evidence:** 〔V05 s025.b0506–0507〕〔V05 s025.b0569–0577〕〔V05 s025.b0579–0581〕。
+- **Competing interpretation disposition:** 予言は意味でも当たったという読みは、続きの中身が決まらない限り残る。
+- **Affected atlas, persona, study and model routes:** 論証の台帳の索引。
+- **Propagation status:** 2026-12-23 に適用した。論証の台帳の WW-C-1524.v2 の全文、WW-C-1524.v1（道の欄）。地図の WW-LW-1522（道の欄）。凍結した文は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 328 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9085 — アネモネ：第一章の夜の材料、〈かも〉の用例、関係の向き、言い直しの札
+
+- **Former version, formulation and boundary:** WW-T-1502 は、甲と乙の材料を一つずつ挙げる。WW-V-1536 は、語り手の評を本人の発話の用例に入れる。WW-REL-1545 は、不吉な言葉で警告し、気づかいとする。V05 局所単位 1065 行は、告白の全体を SELF_REPORT とする。
+- **Transition:** REVISE（狭める）。WW-T-1502 は材料を足し、傾きは変えない。
+- **Revised formulation:** T-1502：乙の側の弱い材料に、昼から話していること〔V05 s011.b0011〕と空腹〔V05 s011.b0045〕がある。第八章では、昼は別れて調べ、話は夕食の後である〔V05 s025.b0255–0258〕。甲の側に、昨日聞いたという台詞〔V05 s011.b0021〕、その日に語った話〔V05 s011.b0033〕を足す。最後の夜には話がほとんど語り尽くされていたこと〔V05 s025.b0372–0373〕は、前からの範囲の中にある。V-1536：〔V05 s025.b0177〕と〔V05 s025.b0488〕は語り手の評で、評の所在に〔V05 s025.b0211〕を足す。発話の用例は〔V05 s025.b0188〕〔V05 s025.b0455〕〔V05 s025.b0480〕〔V05 s025.b0487〕〔V05 s025.b0490〕〔V05 s025.b0506〕。間は、ダッシュ、読点、点線の三つの形で入る。昔話の中で引かれる予言〔V05 s025.b0010〕〔V05 s025.b0015〕〔V05 s025.b0020〕〔V05 s025.b0024〕と、役人の娘への予言〔V05 s025.b0297〕に〈かも〉はない。REL-1545：感謝されない形を自分で選ぶ〔V05 s025.b0475–0479〕。局所単位：本人の言葉と示す印は〔V05 s025.b0466〕までで、〔V05 s025.b0467–0479〕は地の文の言い切りである。
+- **Decisive evidence:** 上の所在。
+- **Competing interpretation disposition:** 地の文の言い切りも、本人の話の言い直しと読むのが自然である。札の限りを示すだけで、中身は変えない。
+- **Affected atlas, persona, study and model routes:** 地図の WW-T-1502。人物の台帳の 328 の経路。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-REL-1545（道の欄）、WW-SUB-328 の経路（V05）。地図の WW-T-1502（Supporting evidence、Contrary evidence）。凍結した文は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 328 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9086 — クチナシ：礼の言葉、文通、知った時、関係の状態
+
+- **Former version, formulation and boundary:** WW-PS-1505、WW-REL-1506 と V05 局所単位は、罰に感謝を書くとする。局所単位は、筆談の語に社畜を挙げ、語り手一人への礼はないとする。WW-PS-1514 は、だるいと本人が書くとする。WW-K-1503 は、効果を語り手から知るとする。WW-REL-1506 は、縁は切れたとする。WW-REL-1508 には、鳩との後の材料がない。検査の文書の 7.3 節の 296 は、怠けたいと言うとし、二つの単位が WW-X-1510 で確認済みとする。
+- **Transition:** REVISE（狭める）。
+- **Revised formulation:** 礼の文字〔V05 s012.b0255〕は、給料の約束と昼食を抜く罰を合わせた台詞〔V05 s012.b0254〕の直後である。罰への感謝とみるのは、語り手の評〔V05 s012.b0256〕である。社畜は語り手の言葉〔V05 s012.b0212〕で、筆談の丁寧体は局長に対してだけという限りも、語り手への筆談〔V05 s012.b0021〕〔V05 s012.b0023〕〔V05 s012.b0447〕〔V05 s012.b0449〕で外れる。語り手への礼は〔V05 s012.b0150〕にある。だるいは語り手の要約〔V05 s013.b0475〕で、本人が書くのは〔V05 s013.b0078〕。効果をいつ知ったかは書かれず、遅くとも新聞を読み上げられた時である〔V05 s012.b0437–0444〕（推論）。局長との縁は、自首したと伝えられる所〔V05 s012.b0435–0444〕までが書かれる。鳩とは、後の章で捜し物を頼み〔V05 s013.b0267〕、怠けを見る〔V05 s013.b0530–0532〕。WW-X-1510 が結ぶのは二つの章の語り手で、クチナシは名と手紙で結ばれる〔V05 s012.b0307〕〔V05 s013.b0335〕。休む暇がないと言う人〔V05 s012.b0021〕〔V05 s012.b0163〕である。
+- **Decisive evidence:** 上の所在。
+- **Competing interpretation disposition:** 帽子の下での礼を罰への感謝とみる読みは、語り手の評として残る。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 296 の経路、関係の表。検査の文書の 7.3 節。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-REL-1506（境界の状態、道の欄）、WW-REL-1508（道の欄）、WW-SUB-296 の経路（V05）。凍結した文と検査の文書は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 296 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9087 — WW-C-1502 を v2 に改め、強さを中に下げる
+
+- **Former version, formulation and boundary:** WW-C-1502.v1 と WW-LW-1502（V05 別冊）。書面の決まりは、帽子が生む振る舞いを本人が規則として語り直したもの、中から高。
+- **Transition:** DOWNGRADE。
+- **Revised formulation:** 三つの経路は、どれも、説明書の推奨が職場で決まりとして伝わったという対抗と両立する。局長の言葉〔V05 s012.b0249〕は、仕事を忘れよと言った上で話すのを許すので、仕事の間の決まりがあることとも合う。強さは中とする。全文は論証の台帳の v2。
+- **Decisive evidence:** 〔V05 s012.b0249〕〔V05 s012.b0377〕。
+- **Competing interpretation disposition:** 決まりという言葉の出どころについては、対抗と命題が並んで残る。帽子の働きは動かない。WW-C-1538.v2 の八つの強さは、もう中なので変えない。
+- **Affected atlas, persona, study and model routes:** 論証の台帳の索引。地図の WW-LW-1502。
+- **Propagation status:** 2026-12-23 に適用した。論証の台帳の WW-C-1502.v2 の全文、WW-C-1502.v1（道の欄）。地図の WW-LW-1502（道の欄）。凍結した文は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 296 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9088 — プルメリア：誤配を知らないこと、結末の場所、父への言葉、恋の札
+
+- **Former version, formulation and boundary:** WW-K-1508、WW-PS-1511、V05 局所単位 347 行は、王女が誤配を知らなかったとする。WW-REL-1513、WW-U-1503 と関係の表は、国を出たとする。WW-REL-1515 は元国王から王女への行で、逆の向きを父への手紙だけとする。WW-OP-1511 は、処刑を待つ選択肢を挙げる。局所単位 403 行は、恋愛の感情を本文が確かに示すとする。検査の文書の 7.3 節は、第二章をチラシの名だけとする。
+- **Transition:** REVISE（狭める）。
+- **Revised formulation:** 誤配を知らないというのは、語り手の推し量りである〔V05 s013.b0392–0393〕。二人が歩くのは、同じ国の大通りである〔V05 s013.b0516–0519〕〔V05 s013.b0545〕。出たのは城である。語り手は、王女がこの日を最後に国から消えたと言う〔V05 s013.b0446〕が、表向きの名目は病気療養で〔V05 s013.b0447〕、二人が国を出る場面は書かれない。父について王女は、号外は父の作らせた物で自分の意思ではないと言い〔V05 s013.b0149–0151〕、心配をかけたと言い〔V05 s013.b0426〕、許しがないとうつむく〔V05 s013.b0461–0462〕。処刑は王女の言葉で〔V05 s013.b0406〕、父は死刑まではいかないと言う〔V05 s013.b0187〕。恋の言葉は文面に強くある〔V05 s013.b0367〕〔V05 s013.b0376〕〔V05 s013.b0383〕が、本人は色恋に興味がないと言う〔V05 s013.b0402〕ので、手紙の外では名を付けない。打ち明ける段にも語尾の〈わ〉は五つの台詞にあり〔V05 s013.b0400〕〔V05 s013.b0402〕〔V05 s013.b0407〕〔V05 s013.b0419〕〔V05 s013.b0426〕、減るとは言えない。第二章には、写真と〔V05 s012.b0055–0056〕、評判と〔V05 s012.b0059–0061〕、二通目の手紙〔V05 s012.b0293〕がある。
+- **Decisive evidence:** 上の所在。
+- **Competing interpretation disposition:** 本人の否認は照れとも読め、語り手は真に受けない〔V05 s013.b0403–0404〕〔V05 s013.b0453〕。恋愛という読みは、強い推論として残る。
+- **Affected atlas, persona, study and model routes:** 人物の台帳の 301 の関係の表。検査の文書の 7.3 節。
+- **Propagation status:** 2026-12-23 に適用した。人物の台帳の WW-REL-1513（境界の状態、道の欄）、WW-REL-1515（道の欄）、WW-SUB-301 の経路（V05）。地図の WW-U-1503（道の欄）。凍結した文と検査の文書は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 301 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9089 — ミナ：第一巻の同じ名の人と、箱を守る行い
+
+- **Former version, formulation and boundary:** WW-R-1521 の対抗の欄と V05 主精読 785 行、V05 局所単位 1189 行は、第一巻のミナに姉も東国の出身もないとする。WW-OP-1551 は、煙の前の行動なので愛着の証拠になるとする。
+- **Transition:** REVISE（狭める）。WW-X-1554 と WW-X-9004 は変えない。
+- **Revised formulation:** 第一巻のミナに姉や東国の出身があるかは、書かれない。別の人とみる材料は、村の男の娘で、北の国へ行ったまま所在が分からないことである。姿の材料が別の人とみる側に付くのは、第十章の語り手を灰色の髪のイレイナとみる時だけである（WW-X-0308、可能、中）。その章は、語り手の髪の色を書かない。第一巻のミナは、第十章の語り手と瓜二つだと言われ〔V01 s022.b0084〕、第五巻のミナは黒髪である〔V05 s029.b0081〕。二人のミナが似るとは書かれない。WW-OP-1551：愛着の証拠とみる強さは中とし、箱と任務を守るという対抗〔V05 s027.b0142–0161〕を置く。
+- **Decisive evidence:** 上の所在。
+- **Competing interpretation disposition:** 第一巻のミナとの同名は、なお偶然とみる。
+- **Affected atlas, persona, study and model routes:** 論証の台帳の WW-R-1521。
+- **Propagation status:** 2026-12-23 に適用した。論証の台帳の WW-R-1521（Competing interpretation disposition）。人物の台帳の WW-SUB-335 の経路（V05）。凍結した文は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 335 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9090 — 十六人の数え方（WW-X-9002 と三つの条件）
+
+- **Former version, formulation and boundary:** WW-X-9002 と検査の文書の 3.1.3 節と 8.4.3 節は、十六人のうち髪を切られたのは二人とし、語り手が十六人の一人であることを条件とする。
+- **Transition:** REVISE（数の言い方を狭める。強さと条件の数は変えない）。
+- **Revised formulation:** 数えた十六人は、初めの十四人と二人で〔V03 s032.b0190–0192〕、短髪の〈私〉は後から来る〔V03 s032.b0278–0287〕〔V03 s032.b0338〕。髪を切られた二人は、集まった〈私〉のうちの主人公と短髪の〈私〉で〔V03 s032.b0385–0391〕、短髪の〈私〉は数えた十六人に入らない。条件は、語り手が、集まった〈私〉の一人であること、と読み替える。
+- **Decisive evidence:** 〔V03 s032.b0190–0192〕〔V03 s032.b0385–0391〕。
+- **Competing interpretation disposition:** 第八章の言う十六人〔V05 s025.b0269〕を、短髪の〈私〉も含むゆるい数え方とみる読みは残る。どちらでも、残るのは二人である。
+- **Affected atlas, persona, study and model routes:** 地図の第二部の WW-X-9002。検査の文書の 3.1.3 節と、8.4.3 節の二つの所。
+- **Propagation status:** 2026-12-23 に適用した。地図の第二部の WW-X-9002（Evidence of identity or analogy、Confidence）、WW-X-1541（Competing grouping）。検査の文書は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 001 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9091 — WW-C-9003 を v2 に改める：決まりが外れるのは一度
+
+- **Former version, formulation and boundary:** WW-C-9003.v1。贈り物は受け取らないという決まりは、二例とも、その場で外れる。検査の文書の 3.2.2 節も、二度とも受け取るとする。
+- **Transition:** REVISE（二例のうち一例を外す）。
+- **Revised formulation:** 決まりを言うのは二度で、貰って外れるのは、飾りの一度だけである〔V02 s022.b0474–0483〕。第一巻では、貰う前に去ろうと考えていて〔V01 s031.b0290–0299〕、花は降って過ぎる〔V01 s031.b0302–0315〕。受け取ったとは書かれない。全文は論証の台帳の v2。
+- **Decisive evidence:** 上の所在。
+- **Competing interpretation disposition:** 花を浴びて喜ぶことを、受け取ったとみる読みは残る。その場合も、物は残らない。
+- **Affected atlas, persona, study and model routes:** 論証の台帳の WW-C-9003.v1。検査の文書の 3.2.2 節。
+- **Propagation status:** 2026-12-23 に適用した。論証の台帳の WW-C-9003.v2 の全文、WW-C-9003.v1（Current authority）。地図の WW-X-0656（Meaningful variation）。凍結した文と検査の文書は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 001 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9092 — フランの師が母であること（WW-C-0921 の条件）
+
+- **Former version, formulation and boundary:** WW-C-0921.v1 と検査の文書の 3.6 節は、母か父かは言わないとする。
+- **Transition:** REVISE（欄だけを狭める。命題と強さは変えない）。
+- **Revised formulation:** V05 の師匠は女性である〔V05 s017.b0015〕〔V05 s019.b0023〕。V05 の師匠が、V03 第七章の手紙の受け手（WW-SUB-172）と同じ人なら、親は母である。同一が中から高の推論（WW-X-1518）なので、母というのも推論に置く。〔外部知識の混入の疑い〕
+- **Decisive evidence:** 〔V03 s019.b0008〕〔V05 s017.b0015〕〔V05 s019.b0023〕。
+- **Competing interpretation disposition:** フランに二人の師がいたという読みでは、父も残る。
+- **Affected atlas, persona, study and model routes:** 論証の台帳の WW-C-0921。検査の文書の 3.6 節。
+- **Propagation status:** 2026-12-23 に適用した。論証の台帳の WW-C-0921.v1（Support）。検査の文書は書き換えず、この節の終わりの〈凍結した文の正誤〉の表に挙げた。
+- **Reviewer and date:** 肖像 026 の書き手の報告。忠実性の査読が原文で確かめ、検査の分析者が開き直した（2026-12-23）。
+
+### WW-R-9093 — 別の旅の魔女の足場：四つの縁の対抗の欄
+
+- **Former version, formulation and boundary:** WW-X-0301、WW-X-0309、WW-X-0626、WW-X-0713 の対抗の欄は、別の旅の魔女の足場、または兆しがないとする。
+- **Transition:** REVISE（欄だけ）。縁の強さは変えない。WW-X-0308 は WW-R-9019 で直してある。
+- **Revised formulation:** 第三巻は、灰色の髪の別の魔女〔V03 s028.b0071〕と、似た昔の旅の魔女〔V03 s028.b0232–0234〕を出す。足場がないと言えるのは、それぞれの巻の中だけである。
+- **Decisive evidence:** 〔V03 s028.b0071〕〔V03 s028.b0232–0234〕。
+- **Competing interpretation disposition:** 第三巻の二つの所が同じ人を指すかは決めない。どちらも、これらの場面の旅人だという材料はない。
+- **Affected atlas, persona, study and model routes:** 地図の四つの縁。
+- **Propagation status:** 2026-12-23 に適用した。地図の WW-X-0301（Competing grouping）、WW-X-0309（Competing grouping）、WW-X-0626（Competing grouping、Meaningful variation）、WW-X-0713（Competing grouping）。
+- **Reviewer and date:** 前の適用の報告の 6.3 節で残した点。検査の分析者が原文を開いた（2026-12-23）。
+
 ### 凍結した文の正誤（WW-CP-01、本文は書き換えない）
 
 凍結した精読、別冊、取引記録、寄与は書き換えない。次の文は、右の WW-R が名指す。
@@ -3344,6 +3848,128 @@ WW-R-1501 to WW-R-1525 come from WW-MAIN-V05 (WW-TX-0005). WW-R-1501 to 1506 add
 | V05 別冊 901、2795 行、V05 局所単位 849 行 | WW-OE-1531、WW-REL-1536 | 9057、9056 |
 | V05 別冊 1597、1599、3266 行、V05 局所単位 857 行 | 不殺の言と行 | 9050 |
 
+次は、肖像の仕事の後の訂正が名指す文である。書いた本人、忠実性の査読、突き合わせの検査の報告を、検査の分析者が原文で開き直した（2026-12-23）。適用の前に、第二の評価者が全部の行を開いて見た。
+
+| 凍結した所 | 誤り | 名指す WW-R |
+|---|---|---|
+| V01 別冊 960、1199、2168、3244 行 | WW-LW-0344、WW-OE-0470、WW-PS-0360、WW-REL-0387 | 9065 |
+| V01 別冊 2892、3756 行 | WW-REL-0355、WW-OP-0382 | 9066 |
+| V01 別冊 5710 行 | WW-X-0333 | 9067 |
+| V01 別冊 1256 行 | WW-PS-0303 | 9076 |
+| V01 精読 593 行 | 父の言い分 | 9065 |
+| V01 精読 360 行 | アベルの手紙 | 9067 |
+| V01 局所単位 1959、2064 行 | 疎まれていること（本人の見方）、試したこと | 9066 |
+| V02 別冊 808、2000、2011、2810 行 | WW-OE-0638、WW-REL-0636、WW-REL-0637、WW-OP-0625 | 9059 |
+| V02 別冊 497、2011、2022、2066、2077、2088、2658 行 | WW-LW-0613、WW-REL-0637、WW-REL-0638、WW-REL-0642、WW-REL-0643、WW-REL-0644、WW-V-0648 | 9061 |
+| V02 別冊 1005 行 | WW-PS-0609 | 9068 |
+| V02 別冊 332、333、1261、2187、2971 行 | WW-K-0634、WW-K-0635、WW-PS-0625、WW-REL-0653、WW-E-0691 | 9069 |
+| V02 別冊 728、2764 行 | WW-LW-0634、WW-V-0745 | 9070 |
+| V02 別冊 1357 行 | WW-PS-0631 | 9077 |
+| V02 別冊 3646 行 | WW-X-0656 | 9091 |
+| V02 精読 341、647 行 | 妹の死を認めたこと | 9061 |
+| V02 精読 92 行 | 追い出された訳 | 9069 |
+| V02 精読 333 行 | 決まりが外れる数 | 9091 |
+| V02 局所単位 1039 行 | 妹の死を認めたこと | 9061 |
+| V02 局所単位 2171、2285 行 | 鳴く場面の所在、昔の名 | 9070 |
+| V02 局所単位 1311 行 | 決まりが外れる数 | 9091 |
+| V03 別冊 313 行 | WW-K-0942 | 9064 |
+| V03 別冊 1081、1617、1628 行 | WW-PS-0915、WW-REL-0919、WW-REL-0920 | 9071 |
+| V03 別冊 305、806、1209、1815、1826、2355、2423、2425、2597 行 | WW-K-0934、WW-OE-0965、WW-PS-0923、WW-REL-0937、WW-REL-0938、WW-V-0942、WW-OP-0925、WW-OP-0927、WW-E-1018 | 9072 |
+| V03 別冊 2760 行 | WW-C-0911.v1 | 9073 |
+| V03 別冊 606、1947、1958、1969、2013、2368 行 | WW-LW-0926、WW-REL-0949、WW-REL-0950、WW-REL-0951、WW-REL-0955、WW-V-0955 | 9074 |
+| V03 別冊 1980、2002、2441 行 | WW-REL-0952、WW-REL-0954、WW-OP-0943 | 9075 |
+| V03 精読 74、285 行 | 王女であった時 | 9071 |
+| V03 局所単位 881、949、967、1047 行 | 裏門の知識の効き目、問いの順、招いた人、返事の相手 | 9071 |
+| V03 局所単位 1482、1486、1512、1545 行 | 詫び、偽りの身分の語尾 | 9072 |
+| V03 局所単位 2023 行 | 出来事の数 | 9073 |
+| V03 局所単位 1904、1961 行 | 一家の仲、自称の数 | 9074 |
+| V04 別冊 811、1012、2098 行 | WW-OE-1209、WW-PS-1206、WW-REL-1213 | 9076 |
+| V04 別冊 320、385、928、956、1936、1972、2987、2989、3078、3294 行 | WW-K-1204、WW-LW-1203、WW-PS-1203、WW-PS-1204、WW-REL-1204、WW-REL-1206、WW-V-1204、WW-V-1206、WW-OP-1202、WW-C-1204.v1 | 9078 |
+| V04 別冊 809、2993 行 | WW-OE-1207、WW-V-1210 | 9079 |
+| V04 別冊 35、193、529、1320、2314、2332、2368、2422、3016、3020 行 | WW-COV-1205、WW-U-1206、WW-LW-1211、WW-PS-1217、WW-REL-1225、WW-REL-1226、WW-REL-1228、WW-REL-1231、WW-V-1233、WW-V-1237 | 9080 |
+| V04 別冊 3394、3414 行 | WW-C-1209.v1、WW-C-1210.v1 | 9081 |
+| V04 精読 334 行 | だれの噓か | 9078 |
+| V04 精読 142 行 | 毒見と誓いの順 | 9081 |
+| V04 局所単位 162、196、200、203、216、220、258 行 | 再会の日、クスリの同定、吐いた日の数、毒の同定、読みの印 | 9078 |
+| V04 局所単位 765、787、828 行 | 通訳の範囲、言い出した人、長音の範囲と強さ | 9080 |
+| V04 局所単位 804 行 | 毒見と誓いの順、強さ | 9081 |
+| V05 別冊 918、4045、4046、4087、4088 行 | 開いた端の行の中の 1560 の強さ、WW-X-1517、WW-X-1518、WW-X-1559、WW-X-1560 | 9063 |
+| V05 別冊 1435 行 | WW-PS-1519 | 9064 |
+| V05 別冊 1631 行 | WW-PS-1526 | 9068 |
+| V05 別冊 2023 行 | WW-PS-1540 | 9076 |
+| V05 別冊 1323、3240、3260 行 | WW-PS-1515、WW-V-1546、WW-OP-1513 | 9077 |
+| V05 別冊 318、924、3211 行 | WW-K-1530、WW-OE-1554、WW-V-1517 | 9082 |
+| V05 別冊 3213 行 | WW-V-1519 | 9083 |
+| V05 別冊 705、3848 行 | WW-LW-1522、WW-C-1524.v1 | 9084 |
+| V05 別冊 2957、3230、4009 行 | WW-REL-1545、WW-V-1536、WW-T-1502 | 9085 |
+| V05 別冊 291、1043、1295、2255、2291 行 | WW-K-1503、WW-PS-1505、WW-PS-1514、WW-REL-1506、WW-REL-1508 | 9086 |
+| V05 別冊 345、3444 行 | WW-LW-1502、WW-C-1502.v1 | 9087 |
+| V05 別冊 117、296、1211、2381、2417、3258 行 | WW-U-1503、WW-K-1508、WW-PS-1511、WW-REL-1513、WW-REL-1515、WW-OP-1511 | 9088 |
+| V05 別冊 3298 行 | WW-OP-1551 | 9089 |
+| V05 精読 225、235、237、599 行 | 1517、1518、1559、1560 の強さ | 9063 |
+| V05 精読 355 行 | 暴露の原因、離した理由 | 9082 |
+| V05 精読 135 行 | 予言の当たり外れ | 9084 |
+| V05 精読 245 行 | 決まりの強さ | 9087 |
+| V05 精読 785 行 | 書かれないこと | 9089 |
+| V05 局所単位 519、1229 行 | 1518、1560 の強さ | 9063 |
+| V05 局所単位 857 行 | 嫉妬の原因 | 9068 |
+| V05 局所単位 509、527 行 | 捕まった時の行い | 9077 |
+| V05 局所単位 561、1219、1341 行 | 対抗の材料〈あんたら〉、暴露の原因、ブローチの意味 | 9082 |
+| V05 局所単位 1075、1151 行 | 予言の当たり外れの限り、予言の当たり外れ | 9084 |
+| V05 局所単位 1065 行 | 札の限り | 9085 |
+| V05 局所単位 223、239、241 行 | だれの言葉か、礼の所在、礼の向き | 9086 |
+| V05 局所単位 173 行 | 決まりの強さ | 9087 |
+| V05 局所単位 347、381、403 行 | 推し量りの主、語尾の〈わ〉、恋の札 | 9088 |
+| V05 局所単位 1189 行 | 書かれないこと | 9089 |
+
+次は、凍結した [検査の文書](checkpoints/WW_CP_01_CHECKPOINT.md) の文の正誤である（2026-12-23）。文書は書き換えない。左の文は文書にそのまま残り、今の読みは右の文と、名指す WW-R にある。文の一部だけを写した所がある。その残りの部分は、この訂正では判断していない。
+
+文書の 13 節の写しと、9 節、14 節、15 節の処分の記録には、表に挙げていない所にも、古い強さと古い言い方が残る（例えば、WW-X-1518 と WW-X-1560 の高い、贈り物が二度とも受け取られること）。13 節の新しい行の写しには、後の版が入っていない。今の文は台帳にある。
+
+| 検査の文書の所 | 文書にある文 | 正しい文 | 名指す WW-R |
+|---|---|---|---|
+| 3.1.3 節の三つの群の後の段落（148 行） | 髪を切られたことも、十六人のうち二人だけの出来事である | 髪を切られたことも、集まった〈私〉のうち二人だけの出来事である | 9090 |
+| 3.2.2 節（182 行） | 二度とも、その後で受け取る。二度目は、 | 一度目は、去ろうとするうちに花が降り、受け取ったとは書かれない〔V01 s031.b0299–0315〕。二度目は、その後で受け取り、 | 9091 |
+| 3.2.2 節（183 行） | 見つけた限り二度言われ、二度ともその場で外れる。 | 見つけた限り二度言われ、貰って外れるのは二度目だけである。 | 9091 |
+| 3.4 節の表、恋人から新婚の旅行者への行（276 行） | 二人の口調 | 語尾と敬語の型。自称の書き方〔V02 s014.b0194〕〔V05 s021.b0175〕と呼びかけの語〔V02 s014.b0321〕〔V05 s021.b0386〕は違う | 9068 |
+| 3.6 節の表（330 行） | 源の文が言う〔V03 s019.b0008〕。母か父かは言わない | 源の文が言う〔V03 s019.b0008〕。その文は母か父かを言わない。V05 の師匠が手紙の受け手（WW-SUB-172）と同じ人なら母である〔V05 s017.b0015〕〔V05 s019.b0023〕（推論）〔外部知識の混入の疑い〕 | 9092 |
+| 3.6.4 節の 3（342 行） | 贈り物を受け取らないという旅人の決まりは、見つけた二例とも、言われたその場で外れる。 | 贈り物を受け取らないという旅人の決まりは、二度言われ、貰って外れるのは一度だけである。 | 9091 |
+| 5.3.1 節の 5（693 行） | V05 の師匠と、V03 の師（WW-X-1517、高い）、手紙の受け手（WW-X-1518、高い）。 | V05 の師匠と、V03 の師（WW-X-1517、中）、手紙の受け手（WW-X-1518、中から高）。 | 9063 |
+| 5.3.1 節の 6（694 行） | V05 の師匠と、作者（WW-X-1560、高い）。 | V05 の師匠と、作者（WW-X-1560、中から高）。 | 9063 |
+| 5.3.1 節、7 の道（700 行） | 行が上限を WW-X-1518 の高いに置き、中から高にとどめたのは正しい。 | 行の中から高は変えない。1518 も中から高に下げたので、二つは同じ強さになる。受け手がイレイナの親で、師匠が女性なので、受け手だとすれば母でないことはほとんどない。母の語の傍点〔V05 s029.b0531〕は、第二の道の材料に数えない。 | 9063 |
+| 5.3.1 節、強さの不揃い（702 行） | 強さの不揃いが一つある（2026-12-23 の追記）。V05 の師匠は、V03 の師と高い（1517）、手紙の受け手とも高い（1518）で結ばれる。 | V05 の師匠は、V03 の師と中（1517）、手紙の受け手と中から高（1518）で結ばれる。0986 の中と合うので、不揃いはない。 | 9063 |
+| 5.3.1 節、強さの不揃い（702 行） | V05 の二つで 0986 を上げてはならない。三つを一緒に見直す。 | V05 の二つで 0986 を上げてはならない。三つは一緒に見直した。1517 は中、1518 は中から高、0986 は中のままである。 | 9063 |
+| 5.3.1 節、結論（704 行） | 母と受け手（高い）、師匠と受け手（高い）、師匠と作者（高い）の三本を別々に保ち | 母と受け手（高い）、師匠と受け手（中から高）、師匠と作者（中から高）の三本を別々に保ち | 9063 |
+| 7.3 節の 220、欠け（1048 行） | 内面の語りは一度もない。V03 の囮 | 本人の語りは一度もない。内面は V03 の三人称の声が短く触れる〔V03 s031.b0394〕〔V03 s031.b0404–0405〕。V03 の囮 | 9082 |
+| 7.3 節の 296、反例（1077 行） | 怠けたいと言うのに、誤配の処理の後で | 辞めたいと書くのに〔V05 s013.b0078〕、誤配の処理の後で | 9086 |
+| 7.3 節の 296、同一（1079 行） | 二つの単位の旅路の段は WW-X-1510 で確認済み。 | 二つの単位は、名と手紙で結ぶ〔V05 s012.b0307〕〔V05 s013.b0335〕。WW-X-1510 が結ぶのは語り手である。 | 9086 |
+| 7.3 節の 301、単位（1095 行） | V05 1503（1502 はチラシの名だけ）。 | V05 1503。1502 には、写真と評判〔V05 s012.b0055–0061〕と、二通目の手紙〔V05 s012.b0293〕が出る。 | 9088 |
+| 7.3 節の 237、理由（1106 行） | 二つの区間に自分の語りがある。 | 四つの区間に自分の語りがある〔V04 s012.b0003〕〔V04 s012.b0104〕〔V04 s014.b0004〕〔V04 s014.b0172〕。 | 9078 |
+| 7.3 節の 237、理由（1106 行） | 翌日は語り手と過ごし〔V04 s014.b0043–0116〕 | 同じ日に語り手と過ごし〔V04 s014.b0043–0116〕 | 9078 |
+| 7.3 節の 237、反例（1107 行） | 冷たい殺し屋の構えは、涙を否認する言葉の繰り返しで崩れる〔V04 s012.b0244〕〔V04 s014.b0182–0185〕 | スパイを気取る構え〔V04 s012.b0161〕〔V04 s012.b0231〕は、涙を否認する言葉の繰り返しで崩れる〔V04 s012.b0244〕〔V04 s014.b0182–0185〕 | 9078 |
+| 7.3 節の 308、反例（1127 行） | 二人を共にあるものとして名付け、意味を当てられて拗ねること〔V05 s019.b0050–0054〕 | 二人を共にあるものとして名付け〔V05 s019.b0050〕、意味を推し量られて赤くなること〔V05 s019.b0053–0054〕 | 9083 |
+| 7.3 節の 188、理由（1136 行） | 人に噓をつき〔V03 s021.b0490–0553〕 | 人に噓をつき〔V03 s021.b0509–0551〕〔V03 s021.b0572〕 | 9072 |
+| 7.3 節の 238、注意（1150 行） | 人を殺すかどうかは、語り手の推量による所がある〔V04 s014.b0143〕。状態の行がない（7.7 節）。 | 人を殺すかどうかは、語り手の推量による所がある〔V04 s014.b0143〕。状態の行は WW-PS-9006〜9009。 | 9064 |
+| 7.3 節の 131、理由（1166 行） | 追われて慌て〔V02 s033.b0174–0182〕 | 投げられて取り乱し〔V02 s033.b0159–0180〕 | 9070 |
+| 7.3 節の 131、理由（1166 行） | 飼い猫だった来歴を語り〔V02 s033.b0040–0068〕 | 飼い猫だった来歴を語り〔V02 s033.b0034–0068〕 | 9070 |
+| 7.3 節の 204、反例（1197 行） | 虐げられて壊れたという本人の説明〔V03 s025.b0452–0456〕 | 虐げられていたから殺したという本人の説明〔V03 s025.b0452–0456〕 | 9075 |
+| 7.3 節の 204、欠け（1198 行） | エステルをどう思っていたかは、いないと言った親友としてすぐ名を思い出すこと〔V03 s025.b0471–0474〕しか材料がない。 | 子どもの頃のエステルをどう思っていたかは、いないと言った親友としてすぐ名を思い出すこと〔V03 s025.b0471–0474〕しか材料がない。十年後のエステルへの言葉は別にある〔V03 s025.b0448–0449〕〔V03 s025.b0475–0477〕〔V03 s025.b0498〕〔V03 s025.b0506〕〔V03 s027.b0010〕。 | 9075 |
+| 7.3 節の 165、反例（1217 行） | 普通の国にするという考えと、その裏で菓子を広める手立て〔V03 s018.b0349–0357〕 | 普通の国が幸せだという考えと、安い材料で菓子を広める手立て〔V03 s018.b0349–0357〕 | 9071 |
+| 7.3 節の 028、理由（1226 行） | 偽の恋人に話を合わせ〔V01 s024.b0020–0058〕 | 偽の恋人に応じ、相手が本物ではないことを、自分から告げ〔V01 s024.b0020–0058〕 | 9066 |
+| 7.3 節の 028、注意（1230 行） | **注意：** 一晩の会話だけである。 | **注意：** 夕食より前の、一度の面会だけである。 | 9066 |
+| 7.4.2 節の表の 213（1258 行） | 308 との縁は高いの可能（WW-X-1517）。 | 308 との縁は中の可能（WW-X-1517）。 | 9063 |
+| 7.5 節の表の D（1317 行） | 028 は一晩の会話 | 028 は一度の面会 | 9066 |
+| 7.7 節の 2（1336 行） | 196 と 204 も同じである。 | 状況ごとの状態の行がないのは、202 と 196 である。238、204、308 の行は WW-PS-9001〜9011 として足した。 | 9064 |
+| 評価の記録、WW-X-9002 の節（1598 行） | 二つを合わせれば、十六人のうちで残るのは二人である。 | 二つを合わせれば、集まった〈私〉のうちで残るのは二人である。 | 9090 |
+| 評価の記録、三つの条件（1604 行） | V05 の語り手が、あの十六人の中にいること。 | V05 の語り手が、あの日に集まった〈私〉の中にいること。 | 9090 |
+| 評価の記録の B-16（1622 行） | シーラは、弟子を早く魔女にするために妹を帰らせたと言う〔V05 s029.b0438〕。 | シーラは、すぐ魔女になるための修行をさせたかったから帰らせたと言う〔V05 s029.b0438〕。だれの修行かは言わない。 | 9082 |
+| 8.6.2 節の表（1709 行） | シーラが加わってから半年ほど三人で旅をした。師匠が故郷に帰る頃に魔女名を受け、旅の後は故郷に戻って先生になった | シーラが見習いになってから半年ほど三人で旅をした。師匠が故郷へ戻った頃に魔女名を受け、旅の後は故郷に戻って先生になった | 9077 |
+| 8.6.2 節の表（1711 行） | 小説に憧れて、旅をしながら書いていた時期があり、金に困っていた | 小説に憧れて、旅をしながら書いていた時期があり、金に困っていた。書いた物は十年くらい前に売られている〔V02 s025.b0092〕（伝聞） | 9077 |
+| 8.6.2 節、二つの学校（1714 行） | 別とする側の材料は、V01 の国に魔法使いがそれなりに多く〔V01 s029.b0100〕、語り手が故郷と言わないことで、推論は中にとどまる。 | 別とする側の材料は、語り手が V01 の国をフランの故郷と言わないことで、推論は中にとどまる。V01 の部屋と V05 の部屋の作りは合う〔V01 s029.b0371〕〔V05 s015.b0004〕（WW-R-9035）。これは、V05 の語りの場所が V01 の国だとみる材料で、故郷かどうかは決めない。 | 9077 |
+| 評価の記録の E1-1（1914 行） | 魔女名の意味を当てられると、拗ねて黙り、頰を赤くする〔V05 s019.b0050–0054〕。 | 魔女名のたとえが通じないとすねて黙り〔V05 s019.b0051–0053〕、意味を推し量られると頰を赤くする〔V05 s019.b0053–0054〕。 | 9083 |
+| 11 節の表（2292 行） | 238、202、204、196、308 の状況ごとの状態の行 | 202、196 の状況ごとの状態の行（238、204、308 は足した） | 9064 |
+| 11 節の表（2291 行） | `WW-X-0986`、1517、1518 の強さの釣り合い、WW-X-1212 の再検討 | WW-X-1212 の再検討。0986、1517、1518 の強さは定めた（中、中、中から高） | 9063 |
+
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | WW-EH-001 | 2026-11-07 | Initialized evidence, argument, revision, dispute and forecast schemas | No invented literary thesis, source excerpt or prediction |
@@ -3355,3 +3981,4 @@ WW-R-1501 to WW-R-1525 come from WW-MAIN-V05 (WW-TX-0005). WW-R-1501 to 1506 add
 | WW-EH-007 | 2026-12-21 | Recorded the claims, forecasts and revisions of WW-MAIN-V04 (WW-TX-0004) | WW-C-1202, 1218, 1219, 1221 and 1222 to 1227 in full (v1); 18 index lines for the annex claims; WW-F-1201 to 1214 frozen; V04 results written in the Result cells of the open forecasts of V01 to V03 (none closed); WW-R-1201 to 1205 (V04 material added to earlier rows, PRESERVE) and WW-R-1206 to 1218 (nine name-tier and four journey-tier edges confirmed); a dated state line under the administrative table; no dispute row; earlier rows and text unchanged except the appended Result cells |
 | WW-EH-008 | 2026-12-23 | Recorded the claims, forecasts and revisions of WW-MAIN-V05 (WW-TX-0005) | WW-C-1506, 1523, 1528, 1530, 1532, 1533 and 1535 to 1539 in full (v1); 28 index lines for the annex claims; WW-F-1501 to 1516 frozen; V05 results written in the Result cells of the open forecasts of V01 to V04 (30 closed, 24 left open); WW-R-1501 to 1506 (V05 material added to earlier rows, PRESERVE) and WW-R-1507 to 1525 (five name-tier edges, two journey-tier edges within V05, twelve other edges confirmed); a dated state line under the administrative table; no dispute row; earlier rows and text unchanged except the Result cells |
 | WW-EH-009 | 2026-12-23 | Applied the checkpoint WW-CP-01 | WW-C-9001.v1 to 9005.v1 and fifteen v2 claims (0390, 0391, 0393, 0404, 0639, 0642, 0643, 0644, 0646, 0649, 0653, 0915, 1506, 1530, 1538) in full, the v1 rows kept with a pointer; fields of earlier claims changed as WW-R-9016 to 9018 and 9041 to 9042 name them; WW-F-0609 reopened, WW-F-0610 and 0905 results amended; a dated line added to WW-R-0901, 0902, 0908 and 1216; WW-R-9001 to 9058 and the list of errors in frozen files; no other row changed |
+| WW-EH-010 | 2026-12-23 | Applied the second correction batch of WW-CP-01, after the character monographs | WW-C-0404.v3, 0911.v2, 1209.v2, 1210.v2, 1502.v2, 1524.v2 and 9003.v2 in full, the earlier versions kept with a pointer; strengths of 0404 (two of its links), 1502 and 1524 lowered; WW-R-9059 to 9093, a third list of errors in frozen files and a list of errors in the frozen checkpoint document; dated sentences added to WW-R-1503, 1521, 9005 and 9023; the Support field of WW-C-0921, the Dependencies field of WW-C-9004 and index cells of annex claims changed as WW-R-9062, 9073, 9078, 9081, 9084, 9087, 9091, 9092 name them; two evaluators read this batch in two parts before it was applied and asked for listed changes; each read its part again after it was applied, and the small changes they then asked for are in; no other row changed |

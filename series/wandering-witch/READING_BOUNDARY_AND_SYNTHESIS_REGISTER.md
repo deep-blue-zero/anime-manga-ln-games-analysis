@@ -2,7 +2,7 @@
 title: "Wandering Witch — Reading Boundary and Synthesis Register"
 artifact_id: WW_BOUNDARY_REGISTER
 artifact_type: reading_boundary_synthesis_register
-version: "1.8"
+version: "1.9"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -312,7 +312,7 @@ The table above is the initialized state and is kept as written. Dependency stat
 | Discrepancies | 矛盾の審査の 22 項。監査の所見 71（受け入れ 65、条件つき 6）。評価の第一回の所見 37（受け入れ 36、条件つき 1）、第二回の所見 33（受け入れ 30、条件つき 3）。第三回の替え 24 と注 1（全部受け入れ）。肖像の仕事が見つけた台帳の誤り（WW-R-9040〜9058） |
 | Role gaps | 画像を開き直していない。紙の版との比べはない。五巻の全部を通読した読み手は、この検査にいない |
 | Full reconciliation output and remaining limits | 文書の 3 節から 12 節 |
-| State | 第二回の評価は ACCEPTABLE_AFTER_LISTED_CHANGES。その後に変えた文を、第三回の評価が CONFIRMED_WITH_LISTED_REPLACEMENTS とした。替えは全部当て、留め置く行はない。適用の前に、評価者が替え 24 の全部を確かめ、適用してよいとした。2026-12-23 に、WW-GR-0005 と一つの取引で当てた。適用の後に、同じ評価者が台帳を確かめ（第四回）、挙げた直しを全部当てた。 |
+| State | 第二回の評価は ACCEPTABLE_AFTER_LISTED_CHANGES。その後に変えた文を、第三回の評価が CONFIRMED_WITH_LISTED_REPLACEMENTS とした。替えは全部当て、留め置く行はない。適用の前に、評価者が替え 24 の全部を確かめ、適用してよいとした。2026-12-23 に、WW-GR-0005 と一つの取引で当てた。適用の後に、同じ評価者が台帳を確かめ（第四回）、挙げた直しを全部当てた。 肖像の仕事の後の訂正（2026-12-23）は WW-R-9059〜9093 と、論証の台帳の〈凍結した文の正誤〉の節にある。文書は書き換えない。二人の評価者が、適用の前に分けて見た。 |
 
 ## History
 
@@ -334,3 +334,4 @@ Append operation results with their actual input boundary. Preserve earlier hold
 | WW-BH-012 | 2026-12-23 | Principal closeout of WW-TX-0005: set the closed values of its transaction row (state, entry declarations, exit frontier, dossier); the row added at admission was updated, not repeated; with the V05 edges the story atlas would have passed the 768 KiB limit of WW-GR-0004 (4) and was divided, the V05 edges standing in [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md) | High-water mark WW-MAIN-V05; next candidate WW-MAIN-V06; run active; no scope change; no new role gap; model cells and the coordinator's validation result in the record left for the coordinator |
 | WW-BH-013 | 2026-12-23 | Coordinator closeout of WW-TX-0005: filled the record's model cells and validation result, set verified quotation states in the V05 annex, corrected the entrypoint's V04 entry | High-water mark WW-MAIN-V05; next is the full checkpoint after WW-MAIN-V05; run active; no scope change |
 | WW-BH-014 | 2026-12-23 | Recorded the gate decision WW-GR-0005 and the checkpoint WW-CP-01, and applied the register changes of the checkpoint to the atlas, the evidence register and the persona ledger | High-water mark WW-MAIN-V05; the [checkpoint document](checkpoints/WW_CP_01_CHECKPOINT.md) stands with the registers; run active; no gate opened and no scope change |
+| WW-BH-015 | 2026-12-23 | Recorded the second correction batch of the checkpoint WW-CP-01, made after the character monographs | High-water mark WW-MAIN-V05; the checkpoint document stays frozen, and its errors are named in the list of errors in frozen files of the evidence register; run active; no gate opened and no scope change |

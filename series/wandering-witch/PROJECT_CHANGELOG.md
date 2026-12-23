@@ -2,7 +2,7 @@
 title: "Wandering Witch — Project Changelog"
 artifact_id: WW_PROJECT_CHANGELOG
 artifact_type: project_changelog
-version: "1.6"
+version: "1.7"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -212,3 +212,14 @@ The following entrypoint paragraphs stood at version 1.6. They are preserved ver
 The following entrypoint paragraph stood at version 1.7. It is preserved verbatim; it is not current state.
 
 > **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **WW-MAIN-V05**. The next permitted operation is **WW-MAIN-V06**, after the full checkpoint that the run procedure schedules after `WW-MAIN-V05` has been committed. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).
+
+## 2026-12-23 — Character portraits and second correction batch at WW-CP-01
+
+- The twenty-five subjects that the checkpoint qualified each have an individual portrait under `studies/subjects/`. Each was written from the source and the registers, then reviewed twice in separate contexts: once from the portrait alone for self-containment, and once against the source for fidelity. The finished portraits were then compared with each other. The [acceptance record](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md) gives the counts and the limits, among them that most of the last small changes were put in with the reviewers' wording and not read by them again. The persona ledger's table `Monograph qualification` has a new row for each, and a corrected row for `WW-SUB-213`, which stays deferred.
+- The portrait work found errors in the registers. `WW-R-9059` to `WW-R-9093` correct them: seven claims have a new version (two of them, `WW-C-1502` and `WW-C-1524`, lower in strength), twelve state and knowledge rows are new, three recurrence edges are lowered (`WW-X-1517`, `WW-X-1518`, `WW-X-1560`), and one open endpoint is closed (`WW-OE-1554`). The most consequential correction is `WW-R-9059`: it is エリーゼ who offers to travel together and イレイナ who refuses. Two independent evaluators tested the batch before it was applied and looked at the applied state afterwards.
+- The checkpoint document, the volume annexes and the readings are frozen and unchanged. Their errors are named in the errata tables of the [argument register](EVIDENCE_ARGUMENT_AND_REVISION_REGISTER.md).
+- With this, the condition for admitting `WW-MAIN-V06` is met.
+
+The following entrypoint paragraph stood at version 1.8. It is preserved verbatim; it is not current state.
+
+> **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `WW-RUN-20261211-A` is **active**: a continuous sequential reading of the Japanese main volumes `WW-MAIN-V01` through `WW-MAIN-V25`, one volume per transaction. The committed high-water mark is **WW-MAIN-V05**. The full checkpoint after that volume, `WW-CP-01`, is committed as a [frozen document](checkpoints/WW_CP_01_CHECKPOINT.md), and its changes stand in the registers. Rules it led to are in gate decision `WW-GR-0005` of the [boundary register](READING_BOUNDARY_AND_SYNTHESIS_REGISTER.md#gate-decisions) and govern from `WW-MAIN-V06` on. The checkpoint qualified twenty-five subjects for a character monograph (table `Monograph qualification` in the [persona ledger](PERSONA_RELATIONSHIP_AND_VOICE_LEDGER.md)). The next permitted operation is **WW-MAIN-V06**, after the monographs of these subjects have been accepted and committed. The open lock is a precondition for the authorized run and admits nothing by itself. No owner architecture approval, owner acceptance of findings, literary synthesis acceptance, reconstruction readiness or promotion of the architecture beyond INITIAL is claimed. Earlier entrypoint text is kept verbatim in the [project changelog](PROJECT_CHANGELOG.md).

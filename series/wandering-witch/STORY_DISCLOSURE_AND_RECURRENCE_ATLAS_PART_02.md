@@ -3,7 +3,7 @@ title: "Wandering Witch — Story, Disclosure and Recurrence Atlas, Part 2: Recu
 artifact_id: WW_STORY_ATLAS_PART_02
 artifact_type: story_disclosure_recurrence_atlas_part
 part_of: WW_STORY_ATLAS
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -219,11 +219,11 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 
 - **Units:** WW-U-1504（V05 第四章）、WW-U-0912（V03 第十二章〈旅人が刻む壁〉）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** 師匠 WW-SUB-308 と第三巻第十二章のフランの師匠 WW-SUB-213。POSSIBLE_SAME_REFERENT、高い。根拠は見習いの時期のフランの旅の連れ。呼び方が先生と師匠で違う。フランの師が一人とは書かれない。追記：第三巻第十二章では先生、この章では師匠と呼ぶ。 〔V05 s019.b0004〕〔V03 s028.b0071〕〔V03 s028.b0083〕
-- **Meaningful variation:** 第三巻では先生、この章では師匠と呼ぶ。この章ではシーラが加わる。
-- **Counterinstances:** 呼び方の差と、二つの旅の前後が書かれないこと（WW-T-1505）。
+- **Evidence of identity or analogy:** 師匠 WW-SUB-308 と第三巻第十二章のフランの師匠 WW-SUB-213。POSSIBLE_SAME_REFERENT、中（WW-R-9063、2026-12-23。前は高い）。根拠は見習いの時期のフランの旅の連れ。呼び方が先生と師匠で違う。フランの師が一人とは書かれない。追記：第三巻第十二章では先生、この章では師匠と呼ぶ。 〔V05 s019.b0004〕〔V03 s028.b0071〕〔V03 s028.b0083〕
+- **Meaningful variation:** 台詞の中では、第三巻は先生、この章は師匠と呼ぶ。第三巻の地の文には師匠の語もある〔V03 s028.b0082〕。この章ではシーラが加わる。
+- **Counterinstances:** 呼び方の差と、二つの旅の前後が書かれないこと（WW-T-1505）。第三巻の師には、娘もほかの弟子も出ない。師匠の娘をイレイナとみる時は、年の合う幅が狭い〔V03 s028.b0071〕〔V03 s028.b0147〕（計算は WW-X-0986。娘を別の人とみる時には効かない。WW-R-9063）。
 - **Competing grouping:** フランが見習いの間に、二人の師に続けて就いた。
-- **Confidence:** 高い（査読の第 22 行、KEEP_POSSIBLE）。
+- **Confidence:** 中（WW-R-9063、2026-12-23。前は高い。査読の第 22 行、KEEP_POSSIBLE）。
 - **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1504。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 可能な縁として、確度を添えて使う。この縁だけを根拠に、別の縁を確認に上げない。
 
@@ -231,11 +231,11 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 
 - **Units:** WW-U-1504（V05 第四章）、WW-U-0907（V03 第七章〈物々語：賢しい弟子と生ける物〉）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** 師匠 WW-SUB-308 と第三巻第七章の手紙の受け手 WW-SUB-172。POSSIBLE_SAME_REFERENT、高い。根拠は最初の弟子フランと娘。娘の名は出ない。WW-SUB-026 へは WW-X-0944 を経る〔外部知識の混入の疑い〕 〔V05 s015.b0055–0058〕〔V05 s019.b0034–0035〕〔V03 s019.b0008〕〔V03 s019.b0025〕
+- **Evidence of identity or analogy:** 師匠 WW-SUB-308 と第三巻第七章の手紙の受け手 WW-SUB-172。POSSIBLE_SAME_REFERENT、中から高（WW-R-9063、2026-12-23。前は高い）。根拠は最初の弟子フランと娘。娘の名は出ない。WW-SUB-026 へは WW-X-0944 を経る〔外部知識の混入の疑い〕 〔V05 s015.b0055–0058〕〔V05 s019.b0034–0035〕〔V03 s019.b0008〕〔V03 s019.b0025〕
 - **Meaningful variation:** 第三巻では手紙の宛先として、この章では回想の場面の人物として現れる。
 - **Counterinstances:** 娘の名はこの章に出ない。
 - **Competing grouping:** フランを一番弟子と呼ぶ人が、母である師匠とは別にいる。最初の弟子と娘という二つの点だけでは除けない。
-- **Confidence:** 高い（査読の第 23 行、KEEP_POSSIBLE）〔外部知識の混入の疑い〕
+- **Confidence:** 中から高（WW-R-9063、2026-12-23。前は高い。査読の第 23 行、KEEP_POSSIBLE）。受け手との縁だけを言う。母との縁は WW-X-1559〔外部知識の混入の疑い〕
 - **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1504。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 可能な縁として、確度を添えて使う。この縁だけを根拠に、別の縁を確認に上げない。
 
@@ -510,7 +510,7 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 - **Evidence of identity or analogy:** 十六人の私の話と第三巻第十四章。題と数の一致だけの言及で、中身は語られない。話の一致は確かだが、十六人の全員が分け合う話なので、語り手がどの私かは決めない。 〔V05 s025.b0269〕〔V03 s032.b0192〕
 - **Meaningful variation:** 第三巻では章の全体で語られ、第八章では題と数だけが挙がる。
 - **Counterinstances:** 第三巻第十四章の全員が同じ出来事を経ているので、語り手を一人に絞れない。 追記 — WW-CP-01（2026-12-23、WW-R-9026）：第一章の髪の話と合わせると、三つの条件の下で二人に絞れる（WW-X-9002）。十六人の話だけでは絞れないことは変わらない。V05 では旅の話の形で語られる〔V05 s025.b0269〕。
-- **Competing grouping:** 話は同じで、語っているのは十六人のうちの別の一人。
+- **Competing grouping:** 話は同じで、語っているのは、集まった〈私〉のうちの別の一人（WW-R-9090。前は、十六人のうちの別の一人）。
 - **Confidence:** 話の一致は確か。語り手がどの〈私〉かは決めない。語り直しの候補（査読の第 14 行、KEEP_POSSIBLE）。
 - **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1508。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 語り直しの候補として、確度を添えて使う。語り手の旅路の段は決めない。
@@ -723,11 +723,11 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 
 - **Units:** WW-U-1509（V05 第九章）、WW-U-1504（V05 第四章）、WW-U-0313（V01 第十三章〈旅の始まり〉）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** 師匠 WW-SUB-308 と語り手の母 WW-SUB-026。POSSIBLE_SAME_REFERENT、中から高。道筋は二つ。第三巻の手紙の受け手を経るもの（WW-X-1518、WW-X-0944）と、第四章の娘の文、似ているという言、傍点の位置。鎖は WW-X-1518 の高いを超えない。母への言及そのものは第一巻の頼みの繰り返し〔外部知識の混入の疑い〕 〔V03 s019.b0008〕〔V03 s019.b0025〕〔V05 s015.b0055–0058〕〔V05 s019.b0034–0035〕〔V05 s029.b0485〕〔V05 s029.b0531〕〔V01 s027.b0036〕
+- **Evidence of identity or analogy:** 師匠 WW-SUB-308 と語り手の母 WW-SUB-026。POSSIBLE_SAME_REFERENT、中から高。道筋は二つ。第三巻の手紙の受け手を経るもの（WW-X-1518、WW-X-0944）と、第四章の娘の文、似ているという言。傍点は、母を指す語を強めるだけなので、支えに数えない（WW-R-9063、2026-12-23。前は、傍点の位置も挙げた）。鎖は WW-X-1518 の中から高を超えない（WW-R-9063、2026-12-23。前は、上限を高いとした）。母への言及そのものは第一巻の頼みの繰り返し〔外部知識の混入の疑い〕 〔V03 s019.b0008〕〔V03 s019.b0025〕〔V05 s015.b0055–0058〕〔V05 s019.b0034–0035〕〔V05 s029.b0485〕〔V05 s029.b0531〕〔V01 s027.b0036〕
 - **Meaningful variation:** 第四章の師匠は娘をもつ魔女、既刊の母は娘を送り出す人として現れる。第九章では傍点を付けたフランの言葉の中にだけ出る。
 - **Counterinstances:** 第四章は師匠の娘の名を伏せ〔V05 s019.b0034〕、第九章は師匠の娘に触れない。第九章の母への言及そのものは、第一巻の頼みの繰り返しである。 追記 — WW-CP-01（2026-12-23、WW-R-9023）：年の計算：風習は始まって十数年〔V03 s028.b0147〕。師匠は壁がまっさらな時に来て、フランと来た時は二十代の半ば〔V03 s028.b0071〕〔V03 s028.b0090〕。イレイナは十八歳〔V03 s025.b0111〕。発案が娘の誕生より前なら、十数年の上の端にしか入らない。
 - **Competing grouping:** 師匠は語り手に似た別の人で、手紙の受け手とも母とも別である。
-- **Confidence:** 中から高。上限は WW-X-1518 の高い（査読の第 31 行、KEEP_POSSIBLE）〔外部知識の混入の疑い〕
+- **Confidence:** 中から高。WW-X-1518 と同じ強さである。師匠は女性なので〔V05 s017.b0015〕〔V05 s019.b0023〕、1518 が正しければ、この縁が外れることはほとんどない（WW-R-9063、2026-12-23。前は、上限を 1518 の高いとした。査読の第 31 行、KEEP_POSSIBLE）〔外部知識の混入の疑い〕
 - **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1509。[V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1504。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 可能な縁として、確度を添えて使う。この縁だけを根拠に、別の縁を確認に上げない。
 
@@ -735,11 +735,11 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 
 - **Units:** WW-U-1509（V05 第九章）、WW-U-0314（V01 第十四章〈王立セレステリア〉）。
 - **Relation type:** POSSIBLE_SAME_REFERENT
-- **Evidence of identity or analogy:** 師匠 WW-SUB-308 と〈ニケの冒険譚〉の作者。POSSIBLE_SAME_REFERENT、高い。材料はフランの一つの問い、作者と師匠を並べる言、語り手の推し、第一巻のフーラの言。 〔V05 s029.b0491–0495〕〔V05 s029.b0504〕〔V01 s031.b0013–0015〕
+- **Evidence of identity or analogy:** 師匠 WW-SUB-308 と〈ニケの冒険譚〉の作者。POSSIBLE_SAME_REFERENT、中から高（WW-R-9063、2026-12-23。前は高い）。材料はフランの一つの問い、作者と師匠を並べる言、語り手の推し、第一巻のフーラの言。 〔V05 s029.b0491–0495〕〔V05 s029.b0504〕〔V01 s031.b0013–0015〕
 - **Meaningful variation:** 第一巻では作者は筆名だけで現れ〔V01 s027.b0010〕、第九章では作者がフランの師匠と並べられる。
 - **Counterinstances:** フランは作者が師匠だとは言わず、語り手の推しも確認されない。
 - **Competing grouping:** フランは師匠と作者を別の人として、謎かけのために並べた。
-- **Confidence:** 高い（査読の第 32 行、KEEP_POSSIBLE）。
+- **Confidence:** 中から高（WW-R-9063、2026-12-23。前は高い。査読の第 32 行、KEEP_POSSIBLE）。WW-X-1518 とは別の、もう一段の推論で、互いの強さに足さない。
 - **Route:** [V05 精読](readings/WW_MAIN_V05_READING_LOCAL_UNITS.md) D の WW-U-1509。[V05 精読](readings/WW_MAIN_V05_READING.md) E。[V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) L。
 - **Allowed scope of generalization:** 可能な縁として、確度を添えて使う。この縁だけを根拠に、別の縁を確認に上げない。
 
@@ -847,11 +847,11 @@ Rows WW-X-1501 to WW-X-1567 relate units of WW-MAIN-V05, some to units of V01 to
 
 - **Units:** WW-U-1501、WW-U-1508、WW-U-0914。WW-SUB-293、327 と WW-SUB-227。
 - **Relation type:** POSSIBLE_SAME_REFERENT（旅路の段）
-- **Evidence of identity or analogy:** 二つの章の語り手は一人で（WW-X-1539）、髪を切られた話を自分の話に挙げ〔V05 s011.b0024〕、十六人の話を自分の話として語る〔V05 s025.b0269〕。十六人のうち、髪を切られたのは主人公と短髪の私だけである〔V03 s032.b0385–0391〕。第八章の髪は長く〔V05 s025.b0036〕、主人公は髪を戻している〔V03 s031.b0346〕。
+- **Evidence of identity or analogy:** 二つの章の語り手は一人で（WW-X-1539）、髪を切られた話を自分の話に挙げ〔V05 s011.b0024〕、十六人の話を自分の話として語る〔V05 s025.b0269〕。集まった〈私〉のうち、髪を切られたのは主人公と短髪の私だけである（WW-R-9090。前は、十六人のうちとした）〔V03 s032.b0385–0391〕。第八章の髪は長く〔V05 s025.b0036〕、主人公は髪を戻している〔V03 s031.b0346〕。
 - **Meaningful variation:** 第三巻では集まりの中の一人、第五巻では一人の聞き手に話す旅人である。
 - **Counterinstances:** 〈私〉たちは互いの日記を読み合った〔V03 s032.b0522–0528〕ので、他人の話を持ちうる。第五巻は髪の話を題でしか言わない。
 - **Competing grouping:** 短髪の私（WW-SUB-228）が後で髪を伸ばした。別の〈私〉が他人の話を語った。
-- **Confidence:** 中から高。三つの条件の上に立つ。髪の話が赤いレンガの国のことであること、話が本人の経験であること、語り手が十六人の一人であること。第二回の評価が、この強さを支持した。
+- **Confidence:** 中から高。三つの条件の上に立つ。髪の話が赤いレンガの国のことであること、話が本人の経験であること、語り手が、集まった〈私〉の一人であること（WW-R-9090。短髪の私は、数えた十六人に入らない）。第二回の評価が、この強さを支持した。
 - **Route:** [V05 境界の全体検査](checkpoints/WW_CP_01_CHECKPOINT.md) の 8.4.3 節。
 - **Allowed scope of generalization:** V05 の語り手だけに使う。V01 と V02 の旅路の段には及ぼさない。
 

@@ -2,7 +2,7 @@
 title: "Wandering Witch — Persona, Relationship and Voice Ledger"
 artifact_id: WW_PERSONA_LEDGER
 artifact_type: persona_relationship_voice_ledger
-version: "1.7"
+version: "1.8"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -111,7 +111,7 @@ Subjects WW-SUB-001 to WW-SUB-051 were first recorded from WW-MAIN-V01 (WW-TX-00
 - **Allowed naming at this frontier:** フラン。第一章の時点の読者の知識を論じる時は、先生、または師。
 - **WW-MAIN-V02（2026-12-21 に追記）:** WW-U-0611 で使う。根拠：名、〈先生〉、弟子との再会、ニケの冒険譚への好み〔V02 s025.b0004–0005〕。縁は SAME_REFERENT_CONFIRMED（WW-X-0677、WW-R-0607）。その単位の語り手（WW-SUB-100）は名が出ないので、弟子をイレイナとは書かない（WW-X-0676、POSSIBLE_SAME_REFERENT）。V02 の境界での呼び方：フラン。
 - **WW-MAIN-V03（2026-12-21 に追記）:** WW-U-0905、0907、0912（第二の区間、見習いの頃）で使う。各単位の根拠：WW-U-0905 名〈フラン先生〉、魔女名〈星屑の魔女〉、語り手の師、両親の依頼による教育〔V03 s017.b0005–0006〕〔V03 s017.b0013〕。黒髪〔V03 s017.b0006〕は取り消された冒頭の中なので根拠に数えない。WW-U-0907 内側の名〈フラン先生〉、ポストの〈星屑の魔女どの〉、語り手の師であること、手紙の台詞と内側の台詞の一致と、手紙を書き始める場面〔V03 s019.b0008〕〔V03 s019.b0013〕〔V03 s019.b0106–0107〕〔V03 s019.b0122〕。WW-U-0912 名〈フラン〉、師を〈先生〉と呼ぶ、魔女見習い、〈夜闇《やあん》のように黒く〉（第一巻の初出の形容と同じ）〔V03 s028.b0061〕〔V03 s028.b0072〕〔V03 s028.b0080–0083〕〔V01 s019.b0039〕。 査読の同定の表の第 22 行で、この使い方は CONFIRM。V03 の境界での呼び方：フラン。
-- **WW-MAIN-V05（2026-12-23 に追記）:** WW-U-1504（一人称の語り手）と WW-U-1509 で使う。各単位の根拠：WW-U-1504 師匠の呼びかけと紹介、本人の名乗り、魔女名〈星屑の魔女〉、師匠の言の中の黒い髪、学校の先生であること（着任の時は WW-OE-9001）、愛弟子イレイナ。縁は WW-X-1514。〔V05 s015.b0004〕〔V05 s015.b0025〕〔V05 s015.b0055〕〔V05 s015.b0109〕〔V05 s017.b0247〕〔V05 s019.b0042〕〔V05 s019.b0062〕 WW-U-1509 フラン先生の呼び方、夜闇の比喩の黒い髪、星のブローチ、シーラとの姉弟子と妹弟子の関係。〔V05 s029.b0266〕〔V05 s029.b0274〕〔V05 s029.b0421〕〔V05 s029.b0478〕 縁は SAME_REFERENT_CONFIRMED（WW-X-1514、WW-R-1515。WW-X-1556、WW-R-1523）。師匠（WW-SUB-308）と第三巻の人物との縁 WW-X-1517（高い）と WW-X-1518（高い）〔外部知識の混入の疑い〕は POSSIBLE_SAME_REFERENT のまま。V05 の境界での呼び方：フラン。
+- **WW-MAIN-V05（2026-12-23 に追記）:** WW-U-1504（一人称の語り手）と WW-U-1509 で使う。各単位の根拠：WW-U-1504 師匠の呼びかけと紹介、本人の名乗り、魔女名〈星屑の魔女〉、師匠の言の中の黒い髪、学校の先生であること（着任の時は WW-OE-9001）、愛弟子イレイナ。縁は WW-X-1514。〔V05 s015.b0004〕〔V05 s015.b0025〕〔V05 s015.b0055〕〔V05 s015.b0109〕〔V05 s017.b0247〕〔V05 s019.b0042〕〔V05 s019.b0062〕 WW-U-1509 フラン先生の呼び方、夜闇の比喩の黒い髪、星のブローチ、シーラとの姉弟子と妹弟子の関係。〔V05 s029.b0266〕〔V05 s029.b0274〕〔V05 s029.b0421〕〔V05 s029.b0478〕 縁は SAME_REFERENT_CONFIRMED（WW-X-1514、WW-R-1515。WW-X-1556、WW-R-1523）。師匠（WW-SUB-308）と第三巻の人物との縁 WW-X-1517（中）と WW-X-1518（中から高。どちらも WW-R-9063）〔外部知識の混入の疑い〕は POSSIBLE_SAME_REFERENT のまま。V05 の境界での呼び方：フラン。
 
 ### WW-SUB-004
 
@@ -294,7 +294,7 @@ Subjects WW-SUB-001 to WW-SUB-051 were first recorded from WW-MAIN-V01 (WW-TX-00
 - **Reference as the text establishes it:** イレイナの母。第九章では〈もう一人の親〉で、母という語はない。
 - **First unit and basis there:** WW-U-0309。二人とだけ書かれる〔V01 s019.b0007〕〔V01 s019.b0018〕、台詞〔V01 s019.b0006〕〔V01 s019.b0017〕、フランが両親と呼ぶ〔V01 s019.b0224〕。
 - **Alias or hidden-identity boundary:** 名は出ない。ニケか（WW-X-0312）、フランの会いたい人か（WW-X-0313）、第十一章の旅の魔女か（WW-X-0345）は確かめられていない〔外部知識の混入の疑い〕。
-- **Identity status across units:** 三つの単位で SAME_REFERENT_CONFIRMED（WW-X-0325）。WW-U-0313：お母さんという呼びかけ〔V01 s027.b0015〕〔V01 s027.b0046〕。第九章の台詞〔V01 s019.b0006〕〔V01 s019.b0017〕は、父が別に示されるので、母のものと確かめられる。WW-U-0314：フランの話の中のお母様〔V01 s029.b0388–0395〕。
+- **Identity status across units:** 三つの単位で SAME_REFERENT_CONFIRMED（WW-X-0325）。WW-U-0313：お母さんという呼びかけ〔V01 s027.b0015〕〔V01 s027.b0046〕。第九章の台詞〔V01 s019.b0006〕〔V01 s019.b0017〕は、口調と、話すのが二人だけであることから、母のものと強く推せる（高い）。名指されるのは父の問い〔V01 s019.b0013–0014〕だけである（WW-R-9065、2026-12-23。前は、確かめられるとした）。WW-U-0314：フランの話の中のお母様〔V01 s029.b0388–0395〕。
 - **Allowed naming at this frontier:** イレイナの母。第九章の時点では、もう一人の親。
 - **WW-MAIN-V05（2026-12-23 に追記）:** WW-U-1509 で、フランの言葉の中にだけ使う。根拠：WW-U-1509 フランの〈あなたのお母さん〉の語。〔V05 s029.b0531〕 師匠（WW-SUB-308）との縁 WW-X-1559 は POSSIBLE_SAME_REFERENT、中から高〔外部知識の混入の疑い〕。V05 の境界での呼び方：イレイナの母。師匠と同じ人だとは書かない。
 
@@ -1448,7 +1448,7 @@ Subjects WW-SUB-142 to WW-SUB-233 were first recorded from WW-MAIN-V03 (WW-TX-00
 - **First unit and basis there:** WW-U-0906（第六章）。語り手の観察〔V03 s018.b0019〕〔V03 s018.b0025〕〔V03 s018.b0030–0032〕。
 - **Alias or hidden-identity boundary:** 集団で、一人の名はない。ほかの主体と結ぶ縁はない。
 - **Identity status across units:** WW-U-0906 だけ。ほかの単位では使っていない。
-- **Allowed naming at this frontier:** 広場の貧困層（果実売りの子供、靴磨き、芸人、呼び込みの者。名を補わない。
+- **Allowed naming at this frontier:** 広場の貧困層（果実売りの子供、靴磨き、芸人、呼び込みの者）。名を補わない。
 
 ### WW-SUB-170
 
@@ -1473,7 +1473,7 @@ Subjects WW-SUB-142 to WW-SUB-233 were first recorded from WW-MAIN-V03 (WW-TX-00
 - **Alias or hidden-identity boundary:** 名は出ない。縁：WW-X-0944（POSSIBLE_SAME_REFERENT）、WW-X-0986（POSSIBLE_SAME_REFERENT）。
 - **Identity status across units:** WW-U-0907 だけ。ほかの単位では使っていない。
 - **Allowed naming at this frontier:** 手紙の受け手。名を補わない。
-- **WW-MAIN-V05（2026-12-23 に追記）:** この巻の行では使わない。第四章の師匠（WW-SUB-308）との縁 WW-X-1518 は POSSIBLE_SAME_REFERENT、高い〔外部知識の混入の疑い〕。
+- **WW-MAIN-V05（2026-12-23 に追記）:** この巻の行では使わない。第四章の師匠（WW-SUB-308）との縁 WW-X-1518 は POSSIBLE_SAME_REFERENT、中から高（WW-R-9063）〔外部知識の混入の疑い〕。
 
 ### WW-SUB-173
 
@@ -1497,7 +1497,7 @@ Subjects WW-SUB-142 to WW-SUB-233 were first recorded from WW-MAIN-V03 (WW-TX-00
 - **First unit and basis there:** WW-U-0907（第七章）。語り手の使役の記述〔V03 s019.b0128–0133〕。
 - **Alias or hidden-identity boundary:** 集団で、一人の名はない。ほかの主体と結ぶ縁はない。
 - **Identity status across units:** WW-U-0907 だけ。ほかの単位では使っていない。
-- **Allowed naming at this frontier:** 人にされたほかの物（皿、雑巾、魔導書、マグカップ。名を補わない。
+- **Allowed naming at this frontier:** 人にされたほかの物（皿、雑巾、魔導書、マグカップ）。名を補わない。
 
 ### WW-SUB-176
 
@@ -1553,7 +1553,7 @@ Subjects WW-SUB-142 to WW-SUB-233 were first recorded from WW-MAIN-V03 (WW-TX-00
 - **First unit and basis there:** WW-U-0908（第八章）。看板、ほのめかし、広場の見物〔V03 s020.b0144–0152〕〔V03 s020.b0158〕。
 - **Alias or hidden-identity boundary:** 集団で、一人の名はない。ほかの主体と結ぶ縁はない。
 - **Identity status across units:** WW-U-0908 だけ。ほかの単位では使っていない。
-- **Allowed naming at this frontier:** セリアルの街の人々（集団。名を補わない。
+- **Allowed naming at this frontier:** セリアルの街の人々（集団）。名を補わない。
 
 ### WW-SUB-183
 
@@ -1599,7 +1599,7 @@ Subjects WW-SUB-142 to WW-SUB-233 were first recorded from WW-MAIN-V03 (WW-TX-00
 
 - **Reference as the text establishes it:** 人の姿にされたイレイナのほうき（〈わたくし〉の語り手）。
 - **First unit and basis there:** WW-U-0909（第九章）。手紙を読んで目覚めた者、本人の〈ほうきでございます〉、持ち主の名〔V03 s021.b0032〕〔V03 s021.b0047〕〔V03 s021.b0154〕。
-- **Alias or hidden-identity boundary:** 名は Reference の欄のとおり。ほかの主体と結ぶ縁はない。
+- **Alias or hidden-identity boundary:** 名は Reference の欄のとおり。V04 の人の姿のほうき（WW-SUB-278）との可能の縁がある（WW-X-1221、中）。（WW-R-9072、2026-12-23。前は、ほかの主体と結ぶ縁はないとした）
 - **Identity status across units:** WW-U-0909 だけ。ほかの単位では使っていない。
 - **Allowed naming at this frontier:** 人の姿にされたイレイナのほうき。
 
@@ -1633,7 +1633,7 @@ Subjects WW-SUB-142 to WW-SUB-233 were first recorded from WW-MAIN-V03 (WW-TX-00
 - **First unit and basis there:** WW-U-0909（第九章）。ほうきの語りの中の発話〔V03 s021.b0149〕〔V03 s021.b0226–0228〕〔V03 s021.b0427〕〔V03 s021.b0538〕〔V03 s021.b0581〕。
 - **Alias or hidden-identity boundary:** 集団で、一人の名はない。ほかの主体と結ぶ縁はない。
 - **Identity status across units:** WW-U-0909 だけ。ほかの単位では使っていない。
-- **Allowed naming at this frontier:** 物の国の物たち（集団。名を補わない。
+- **Allowed naming at this frontier:** 物の国の物たち（集団）。名を補わない。
 
 ### WW-SUB-193
 
@@ -1689,7 +1689,7 @@ Subjects WW-SUB-142 to WW-SUB-233 were first recorded from WW-MAIN-V03 (WW-TX-00
 - **First unit and basis there:** WW-U-0910（第十章）。〔V03 s024.b0131〕〔V03 s024.b0137〕。
 - **Alias or hidden-identity boundary:** 集団で、一人の名はない。ほかの主体と結ぶ縁はない。
 - **Identity status across units:** WW-U-0910 だけ。ほかの単位では使っていない。
-- **Allowed naming at this frontier:** 街の住民（集団。名を補わない。
+- **Allowed naming at this frontier:** 街の住民（集団）。名を補わない。
 
 ### WW-SUB-200
 
@@ -1697,7 +1697,7 @@ Subjects WW-SUB-142 to WW-SUB-233 were first recorded from WW-MAIN-V03 (WW-TX-00
 - **First unit and basis there:** WW-U-0910（第十章）。〔V03 s024.b0104〕〔V03 s024.b0107〕。
 - **Alias or hidden-identity boundary:** 集団で、一人の名はない。ほかの主体と結ぶ縁はない。
 - **Identity status across units:** WW-U-0910 だけ。ほかの単位では使っていない。
-- **Allowed naming at this frontier:** 夜道の被害者（集団。名を補わない。
+- **Allowed naming at this frontier:** 夜道の被害者（集団）。名を補わない。
 
 ### WW-SUB-201
 
@@ -1721,7 +1721,7 @@ Subjects WW-SUB-142 to WW-SUB-233 were first recorded from WW-MAIN-V03 (WW-TX-00
 - **First unit and basis there:** WW-U-0911（第十一章）。〔V03 s025.b0039–0047〕〔V03 s025.b0159–0176〕。
 - **Alias or hidden-identity boundary:** 名は Reference の欄のとおり。縁：WW-X-0982（POSSIBLE_SAME_REFERENT）。
 - **Identity status across units:** WW-U-0911 だけ。ほかの単位では使っていない。
-- **Allowed naming at this frontier:** セレナ（Ａの世界。
+- **Allowed naming at this frontier:** セレナ（Ａの世界）。
 
 ### WW-SUB-204
 
@@ -1742,7 +1742,7 @@ Subjects WW-SUB-142 to WW-SUB-233 were first recorded from WW-MAIN-V03 (WW-TX-00
 ### WW-SUB-206
 
 - **Reference as the text establishes it:** セレナの母。
-- **First unit and basis there:** WW-U-0911（第十一章）。セレナの申告の中だけ〔V03 s025.b0454〕。
+- **First unit and basis there:** WW-U-0911（第十一章）。少女の申告〔V03 s025.b0454〕と、語り手の話〔V03 s025.b0378〕。倒れていた三人〔V03 s025.b0434〕の一人であることは推論（WW-R-9075、2026-12-23。前は、申告の中だけとした）。
 - **Alias or hidden-identity boundary:** 名は Reference の欄のとおり。ほかの主体と結ぶ縁はない。
 - **Identity status across units:** WW-U-0911 だけ。ほかの単位では使っていない。
 - **Allowed naming at this frontier:** セレナの母。
@@ -1761,7 +1761,7 @@ Subjects WW-SUB-142 to WW-SUB-233 were first recorded from WW-MAIN-V03 (WW-TX-00
 - **First unit and basis there:** WW-U-0911（第十一章）。〔V03 s025.b0034〕〔V03 s025.b0065〕〔V03 s025.b0176〕。
 - **Alias or hidden-identity boundary:** 集団で、一人の名はない。ほかの主体と結ぶ縁はない。
 - **Identity status across units:** WW-U-0911 だけ。ほかの単位では使っていない。
-- **Allowed naming at this frontier:** ロストルフの住民（集団。名を補わない。
+- **Allowed naming at this frontier:** ロストルフの住民（集団）。名を補わない。
 
 ### WW-SUB-209
 
@@ -1802,7 +1802,7 @@ Subjects WW-SUB-142 to WW-SUB-233 were first recorded from WW-MAIN-V03 (WW-TX-00
 - **Alias or hidden-identity boundary:** 名は Reference の欄のとおり。縁：WW-X-0985（POSSIBLE_SAME_REFERENT）、WW-X-0986（POSSIBLE_SAME_REFERENT）。
 - **Identity status across units:** WW-U-0912 だけ。ほかの単位では使っていない。
 - **Allowed naming at this frontier:** 第二の区間のフランの師匠。
-- **WW-MAIN-V05（2026-12-23 に追記）:** この巻の行では使わない。第四章の師匠（WW-SUB-308）との縁 WW-X-1517 は POSSIBLE_SAME_REFERENT、高い。
+- **WW-MAIN-V05（2026-12-23 に追記）:** この巻の行では使わない。第四章の師匠（WW-SUB-308）との縁 WW-X-1517 は POSSIBLE_SAME_REFERENT、中（WW-R-9063）。
 
 ### WW-SUB-214
 
@@ -1842,7 +1842,7 @@ Subjects WW-SUB-142 to WW-SUB-233 were first recorded from WW-MAIN-V03 (WW-TX-00
 - **First unit and basis there:** WW-U-0912（第十二章）。〔V03 s028.b0217〕〔V03 s028.b0247–0254〕。
 - **Alias or hidden-identity boundary:** 集団で、一人の名はない。ほかの主体と結ぶ縁はない。
 - **Identity status across units:** WW-U-0912 だけ。ほかの単位では使っていない。
-- **Allowed naming at this frontier:** 国の住民（集団。名を補わない。
+- **Allowed naming at this frontier:** 国の住民（集団）。名を補わない。
 
 ### WW-SUB-219
 
@@ -1955,7 +1955,7 @@ Subjects WW-SUB-142 to WW-SUB-233 were first recorded from WW-MAIN-V03 (WW-TX-00
 - **First unit and basis there:** WW-U-0914（第十四章）。知的な私の紹介〔V03 s032.b0207–0245〕。
 - **Alias or hidden-identity boundary:** 集団で、一人の名はない。ほかの主体と結ぶ縁はない。
 - **Identity status across units:** WW-U-0914 だけ。ほかの単位では使っていない。
-- **Allowed naming at this frontier:** 王宮の私たち（集団。名を補わない。
+- **Allowed naming at this frontier:** 王宮の私たち（集団）。名を補わない。
 
 ### WW-SUB-233
 
@@ -2567,9 +2567,9 @@ Subjects WW-SUB-293 to WW-SUB-339 were first recorded from WW-MAIN-V05 (WW-TX-00
 
 ### WW-SUB-308
 
-- **Reference as the text establishes it:** フランとシーラの師匠（名も容姿も出ない）。
+- **Reference as the text establishes it:** フランとシーラの師匠（名は出ず、本文に容姿の記述もない。挿絵〔V05 画像 images/00013.jpeg、配置 s016.b0001〕に描かれるという読みは低から中。WW-R-9083）。
 - **First unit and basis there:** WW-U-1504（第四章）。語り手の師匠という役割、最初の弟子フランと二人目シーラ、娘をもつこと。縁は WW-X-1517、1518〔外部知識の混入の疑い〕〔V05 s015.b0054–0055〕〔V05 s017.b0017〕〔V05 s017.b0047〕〔V05 s019.b0023〕〔V05 s019.b0034–0035〕〔V05 s019.b0041〕
-- **Alias or hidden-identity boundary:** 縁：WW-X-1517（POSSIBLE_SAME_REFERENT）、WW-X-1518（POSSIBLE_SAME_REFERENT）〔外部知識の混入の疑い〕、WW-X-1559（POSSIBLE_SAME_REFERENT）〔外部知識の混入の疑い〕、WW-X-1560（POSSIBLE_SAME_REFERENT）。
+- **Alias or hidden-identity boundary:** 縁：WW-X-1517（POSSIBLE_SAME_REFERENT）、WW-X-1518（POSSIBLE_SAME_REFERENT）〔外部知識の混入の疑い〕、WW-X-1559（POSSIBLE_SAME_REFERENT）〔外部知識の混入の疑い〕、WW-X-1560（POSSIBLE_SAME_REFERENT）。 追記 — WW-CP-01（2026-12-23、WW-R-9063）：強さは、1517 が中、1518、1559、1560 が中から高。1518 は手紙の受け手まで、1559 はイレイナの母まで、1560 は本の作者まで言う。
 - **Identity status across units:** WW-U-1504 と WW-U-1509 で使う。後の単位の根拠は次のとおり。WW-U-1509：フランの〈私の師匠〉の呼び方と、同じ師匠の下の姉弟子と妹弟子という言。〔V05 s029.b0421〕〔V05 s029.b0478〕〔V05 s029.b0495〕〔V05 s029.b0527〕
 - **Allowed naming at this frontier:** 師匠。名を補わない。手紙の受け手、母、書物の作者と同じだと書く時は、縁と確度を添える。
 
@@ -2840,7 +2840,7 @@ One dated entry per volume under each subject. An entry names the annex rows and
 - **2026-12-21、WW-MAIN-V02、巻末（s038）の境界。** [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0602：WW-PS-0602。WW-V-0604、0606〜0607、0763。WW-OP-0602〜0606。WW-REL-0601、0604（この人から）。WW-REL-0602（この人へ）。Rival causes：WW-PS-0602。
   - WW-U-0604：WW-PS-0607。WW-V-0616〜0621、0766〜0767。WW-OP-0610〜0614。WW-REL-0619、0621〜0622（この人から）。WW-REL-0620、0623〜0624（この人へ）。Rival causes：WW-PS-0607。
-  - WW-U-0607：WW-PS-0617。WW-V-0635〜0638、0640、0643〜0645、0770、0772。WW-OP-0619〜0620、0622〜0624、0626、0690。WW-REL-0636、0641（この人から）。WW-REL-0637、0642（この人へ）。Rival causes：WW-PS-0617。
+  - WW-U-0607：WW-PS-0617。WW-V-0635〜0638、0640、0643〜0645、0770、0772。WW-OP-0619〜0620、0622〜0626、0690。WW-REL-0636、0641（この人から）。WW-REL-0637、0642（この人へ）。Rival causes：WW-PS-0617。
   - WW-U-0609：WW-PS-0623。WW-V-0656、0658〜0663、0775。WW-OP-0631〜0635。WW-REL-0650、0654〜0655（この人から）。WW-REL-0651（この人へ）。Rival causes：WW-PS-0623。
   - WW-U-0610：WW-PS-0627。WW-V-0666〜0669、0671〜0673、0675。WW-OP-0636〜0643。WW-REL-0657、0659、0663（この人から）。WW-REL-0658、0660（この人へ）。Rival causes：WW-PS-0627。
   - WW-U-0612：WW-PS-0633。WW-V-0688〜0689、0691〜0700、0777。WW-OP-0649〜0655。WW-REL-0669、0673（この人から）。WW-REL-0668、0672（この人へ）。Rival causes：WW-PS-0633。
@@ -2862,7 +2862,7 @@ One dated entry per volume under each subject. An entry names the annex rows and
 
 ### 状態の経路 — WW-SUB-002（サヤ）
 
-- **2026-12-13、WW-MAIN-V01、巻末（s035）の境界。** [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-13、WW-MAIN-V01、巻末（s035）の境界。** [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-PS-0303 の正誤は WW-R-9076。
   - WW-U-0301：WW-PS-0303。WW-V-0304、0306、0314。WW-OP-0302、0304、0305。WW-REL-0302（この人から）。WW-REL-0301（この人へ）。Rival causes：WW-PS-0303。
   - WW-U-0313：WW-REL-0389（この人へ）。
   - WW-U-0314：WW-REL-0396（この人へ）。
@@ -2874,11 +2874,11 @@ One dated entry per volume under each subject. An entry names the annex rows and
   - WW-U-0912：WW-V-0962。WW-OP-0947〜0948。WW-REL-0960〜0961（この人から）。
   - WW-U-0913：WW-V-0971。WW-OP-0962。WW-REL-0968（この人から）。WW-REL-0967（この人へ）。
 
-- **2026-12-21、WW-MAIN-V04、巻末（s036）の境界。** [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-21、WW-MAIN-V04、巻末（s036）の境界。** [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-PS-1206 の正誤は WW-R-9076。
   - WW-U-1202：WW-V-1209。WW-REL-1209、1211（この人から）。WW-REL-1210（この人へ）。
   - WW-U-1203：WW-PS-1206。WW-V-1213。WW-REL-1213（この人から）。WW-REL-1212（この人へ）。Rival causes：WW-PS-1206。
 
-- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-PS-1540 の正誤は WW-R-9076。
   - WW-U-1504：WW-REL-1526（この人から）。WW-REL-1524（この人へ）。
   - WW-U-1509：WW-PS-1540。WW-V-1542、1547。WW-OP-1539、1550。WW-REL-1547、1550（この人から）。WW-REL-1548〜1549、1556（この人へ）。Rival causes：WW-PS-1540。
 
@@ -2889,7 +2889,7 @@ One dated entry per volume under each subject. An entry names the annex rows and
   - WW-U-0309：WW-PS-0337。WW-V-0429、0430、0432、0433、0435、0436、0439〜0441、0444。WW-OP-0369〜0371。WW-REL-0348、0352（この人から）。WW-REL-0347、0351（この人へ）。Rival causes：WW-PS-0337。
   - WW-U-0314：WW-PS-0364、0365。WW-V-0534〜0538、0540、0543、0544。WW-OP-0426〜0428。WW-REL-0391、0394、0397、0401（この人から）。WW-REL-0390（この人へ）。Rival causes：WW-PS-0364、0365。
 
-- **2026-12-21、WW-MAIN-V02、巻末（s038）の境界。** [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-21、WW-MAIN-V02、巻末（s038）の境界。** [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-PS-0631 の正誤は WW-R-9077。
   - WW-U-0611：WW-PS-0631。WW-V-0676〜0678、0680〜0681。WW-REL-0665（この人から）。WW-REL-0664、0666（この人へ）。Rival causes：WW-PS-0631。
 
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
@@ -2897,7 +2897,7 @@ One dated entry per volume under each subject. An entry names the annex rows and
   - WW-U-0907：WW-PS-0917。WW-V-0933。WW-OP-0915。WW-REL-0924、0926（この人から）。WW-REL-0925、0927（この人へ）。Rival causes：WW-PS-0917。
   - WW-U-0912：WW-V-0961。WW-REL-0959（この人から）。WW-REL-0958（この人へ）。
 
-- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-OP-1513、WW-PS-1515、WW-V-1546 の正誤は WW-R-9077。
   - WW-U-1504：WW-PS-1515〜1516。WW-V-1516、1520〜1521。WW-OP-1512〜1513、1516。WW-REL-1520、1523、1525（この人から）。WW-REL-1521〜1522（この人へ）。Rival causes：WW-PS-1515〜1516。
   - WW-U-1509：WW-PS-1543。WW-V-1546、1548。WW-REL-1553（この人から）。WW-REL-1554（この人へ）。WW-REL-1555（双方）。Rival causes：WW-PS-1543。
 
@@ -3014,13 +3014,13 @@ One dated entry per volume under each subject. An entry names the annex rows and
 
 ### 状態の経路 — WW-SUB-025（イレイナの父）
 
-- **2026-12-13、WW-MAIN-V01、巻末（s035）の境界。** [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-13、WW-MAIN-V01、巻末（s035）の境界。** [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-PS-0360 の正誤は WW-R-9065。
   - WW-U-0309：WW-PS-0338。WW-V-0427。WW-OP-0372。WW-REL-0350、0351（この人から）。WW-REL-0349、0352（この人へ）。Rival causes：WW-PS-0338。
   - WW-U-0313：WW-PS-0360。WW-V-0514。WW-OP-0416。WW-REL-0385、0387（この人から）。WW-REL-0384、0386（この人へ）。Rival causes：WW-PS-0360。
 
 ### 状態の経路 — WW-SUB-026（イレイナの母）
 
-- **2026-12-13、WW-MAIN-V01、巻末（s035）の境界。** [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-13、WW-MAIN-V01、巻末（s035）の境界。** [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-V-0427 の話し手の見込みは WW-R-9065。
   - WW-U-0309：WW-PS-0338。WW-V-0427。WW-OP-0372。WW-REL-0350、0351（この人から）。WW-REL-0349、0352（この人へ）。Rival causes：WW-PS-0338。
   - WW-U-0313：WW-PS-0359。WW-V-0509、0511、0516〜0519、0523〜0525。WW-OP-0414、0415。WW-REL-0383、0386（この人から）。WW-REL-0382、0387（この人へ）。Rival causes：WW-PS-0359。
   - WW-U-0314：WW-REL-0395、0397（この人へ）。
@@ -3032,7 +3032,7 @@ One dated entry per volume under each subject. An entry names the annex rows and
 
 ### 状態の経路 — WW-SUB-028（アベル）
 
-- **2026-12-13、WW-MAIN-V01、巻末（s035）の境界。** [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-13、WW-MAIN-V01、巻末（s035）の境界。** [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-OP-0382 の正誤は WW-R-9066。
   - WW-U-0310：WW-PS-0342、0343。WW-V-0452、0455〜0459、0462。WW-OP-0381、0382。WW-REL-0355、0356、0359（この人から）。WW-REL-0354、0357、0358（この人へ）。Rival causes：WW-PS-0342、0343。
 
 ### 状態の経路 — WW-SUB-029（ミナ）
@@ -3208,10 +3208,10 @@ Voice rows of V01 whose speaker has no subject identifier (unnamed passers-by, o
 
 ### 状態の経路 — WW-SUB-066（ショコラ王女）
 
-- **2026-12-21、WW-MAIN-V02、巻末（s038）の境界。** [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-21、WW-MAIN-V02、巻末（s038）の境界。** [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-PS-0609 の正誤は WW-R-9068。
   - WW-U-0604：WW-PS-0609。WW-V-0616、0622〜0623、0766。WW-REL-0614〜0615、0620（この人から）。WW-REL-0613、0616〜0617、0619（この人へ）。Rival causes：WW-PS-0609。
 
-- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-PS-1526 の正誤は WW-R-9068。
   - WW-U-1506：WW-PS-1526。WW-V-1527。WW-OP-1520。WW-REL-1532（この人から）。WW-REL-1533（この人へ）。WW-REL-1534（双方）。Rival causes：WW-PS-1526。
 
 ### 状態の経路 — WW-SUB-067（風車の都の国王）
@@ -3261,8 +3261,8 @@ Voice rows of V01 whose speaker has no subject identifier (unnamed passers-by, o
 
 ### 状態の経路 — WW-SUB-077（エリーゼ）
 
-- **2026-12-21、WW-MAIN-V02、巻末（s038）の境界。** [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) の F、G、H、I。
-  - WW-U-0607：WW-PS-0615〜0616。WW-V-0637、0642、0647〜0648、0771。WW-OP-0625。WW-REL-0634、0637、0639（この人から）。WW-REL-0635〜0636、0638、0640、0643〜0644（この人へ）。Rival causes：WW-PS-0615〜0616。
+- **2026-12-21、WW-MAIN-V02、巻末（s038）の境界。** [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-OP-0625 の正誤は WW-R-9059。WW-V-0648 の正誤は WW-R-9061。
+  - WW-U-0607：WW-PS-0615〜0616。WW-V-0637、0642、0647〜0648、0771。WW-OP-0625（断られた側。決めた人は WW-SUB-001。WW-R-9059）。WW-REL-0634、0637、0639（この人から）。WW-REL-0635〜0636、0638、0640、0643〜0644（この人へ）。Rival causes：WW-PS-0615〜0616。
 
 ### 状態の経路 — WW-SUB-078（ミリーナ）
 
@@ -3306,7 +3306,7 @@ Voice rows of V01 whose speaker has no subject identifier (unnamed passers-by, o
 
 ### 状態の経路 — WW-SUB-089（エイヘミア）
 
-- **2026-12-21、WW-MAIN-V02、巻末（s038）の境界。** [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-21、WW-MAIN-V02、巻末（s038）の境界。** [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-PS-0625 の正誤は WW-R-9069。
   - WW-U-0609：WW-PS-0625。WW-V-0657、0659、0774。WW-REL-0652（この人から）。WW-REL-0653〜0654（この人へ）。Rival causes：WW-PS-0625。
 
 ### 状態の経路 — WW-SUB-090（国王）
@@ -3406,8 +3406,8 @@ Voice rows of V01 whose speaker has no subject identifier (unnamed passers-by, o
 
 ### 状態の経路 — WW-SUB-131（ネコ神さま）
 
-- **2026-12-21、WW-MAIN-V02、巻末（s038）の境界。** [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) の F、G、H、I。
-  - WW-U-0615：WW-PS-0643。WW-OP-0687。Rival causes：WW-PS-0643。
+- **2026-12-21、WW-MAIN-V02、巻末（s038）の境界。** [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-V-0745 の正誤は WW-R-9070。
+  - WW-U-0615：WW-PS-0643。WW-V-0734〜0736、0740〜0741、0743、0745〜0746。WW-OP-0687。WW-REL-0684、0689（この人から）。WW-REL-0685、0688（この人へ）。Rival causes：WW-PS-0643。
 
 ### 状態の経路 — WW-SUB-132（ルシエ）
 
@@ -3434,7 +3434,7 @@ Voice rows of V01 whose speaker has no subject identifier (unnamed passers-by, o
 - **2026-12-21、WW-MAIN-V02、巻末（s038）の境界。** [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0616：WW-PS-0646。WW-V-0750〜0761。WW-OP-0688〜0689。Rival causes：WW-PS-0646。
 
-Voice rows of V02 whose speaker has no single subject identifier (a group, several speakers, a sign or a letter, or a speaker the text does not fix, such as the cat of chapter 14 where WW-X-0727 is unresolved): WW-V-0614、WW-V-0639、WW-V-0641、WW-V-0650、WW-V-0653、WW-V-0655、WW-V-0664、WW-V-0670、WW-V-0674、WW-V-0686、WW-V-0687、WW-V-0705、WW-V-0707、WW-V-0716、WW-V-0736、WW-V-0743、WW-V-0745、WW-V-0773. V02 subjects with no state, voice, opportunity or tie row of their own: WW-SUB-060、WW-SUB-061、WW-SUB-062、WW-SUB-063、WW-SUB-074、WW-SUB-081、WW-SUB-083、WW-SUB-088、WW-SUB-092、WW-SUB-093、WW-SUB-095、WW-SUB-096、WW-SUB-101、WW-SUB-102、WW-SUB-105、WW-SUB-108、WW-SUB-109、WW-SUB-110、WW-SUB-111、WW-SUB-112、WW-SUB-113、WW-SUB-114、WW-SUB-119、WW-SUB-120、WW-SUB-121、WW-SUB-122、WW-SUB-123、WW-SUB-124、WW-SUB-127、WW-SUB-130、WW-SUB-135、WW-SUB-137、WW-SUB-138、WW-SUB-139、WW-SUB-140; their identity blocks are above.
+Voice rows of V02 whose speaker has no single subject identifier (a group, several speakers, a sign or a letter, or a speaker the text does not fix): WW-V-0614、WW-V-0639、WW-V-0641、WW-V-0650、WW-V-0653、WW-V-0655、WW-V-0664、WW-V-0670、WW-V-0674、WW-V-0686、WW-V-0687、WW-V-0705、WW-V-0707、WW-V-0716、WW-V-0773. V02 subjects with no state, voice, opportunity or tie row of their own: WW-SUB-060、WW-SUB-061、WW-SUB-062、WW-SUB-063、WW-SUB-074、WW-SUB-081、WW-SUB-083、WW-SUB-088、WW-SUB-092、WW-SUB-093、WW-SUB-095、WW-SUB-096、WW-SUB-101、WW-SUB-102、WW-SUB-105、WW-SUB-108、WW-SUB-109、WW-SUB-110、WW-SUB-111、WW-SUB-112、WW-SUB-113、WW-SUB-114、WW-SUB-119、WW-SUB-120、WW-SUB-121、WW-SUB-122、WW-SUB-123、WW-SUB-124、WW-SUB-127、WW-SUB-130、WW-SUB-135、WW-SUB-137、WW-SUB-138、WW-SUB-139、WW-SUB-140; their identity blocks are above.
 
 ### 状態の経路 — WW-SUB-142（第一章の語り手）
 
@@ -3533,7 +3533,7 @@ Voice rows of V02 whose speaker has no single subject identifier (a group, sever
 
 ### 状態の経路 — WW-SUB-165（サビーネ）
 
-- **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-PS-0915 の正誤は WW-R-9071。
   - WW-U-0906：WW-PS-0914〜0915。WW-V-0929。WW-REL-0920（この人から）。WW-REL-0919、0921（この人へ）。Rival causes：WW-PS-0914〜0915。
 
 ### 状態の経路 — WW-SUB-166（スイーツ店の男たち）
@@ -3571,7 +3571,7 @@ Voice rows of V02 whose speaker has no single subject identifier (a group, sever
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0907：WW-V-0937。WW-REL-0929（この人から）。WW-REL-0929（この人へ）。
 
-### 状態の経路 — WW-SUB-175（人にされたほかの物（皿、雑巾、魔導書、マグカップ）
+### 状態の経路 — WW-SUB-175（人にされたほかの物（皿、雑巾、魔導書、マグカップ））
 
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0907：WW-REL-0929（この人から）。WW-REL-0929（この人へ）。
@@ -3596,7 +3596,7 @@ Voice rows of V02 whose speaker has no single subject identifier (a group, sever
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0908：WW-REL-0932（この人へ）。
 
-### 状態の経路 — WW-SUB-182（セリアルの街の人々（集団）
+### 状態の経路 — WW-SUB-182（セリアルの街の人々（集団））
 
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0908：WW-OP-0920。WW-REL-0934〜0935（この人から）。WW-REL-0934、0936（この人へ）。
@@ -3618,12 +3618,12 @@ Voice rows of V02 whose speaker has no single subject identifier (a group, sever
 
 ### 状態の経路 — WW-SUB-187（第九章の語り手）
 
-- **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-OP-0927 の正誤は WW-R-9072。
   - WW-U-0909：WW-PS-0922、0924。WW-V-0943〜0944。WW-OP-0922〜0923、0926〜0927。WW-REL-0937、0943（この人から）。WW-REL-0938、0941〜0942（この人へ）。Rival causes：WW-PS-0922、0924。
 
 ### 状態の経路 — WW-SUB-188（人の姿にされたイレイナのほうき）
 
-- **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-OP-0925、WW-PS-0923、WW-V-0942 の正誤は WW-R-9072。
   - WW-U-0909：WW-PS-0923。WW-V-0942。WW-OP-0924〜0925。WW-REL-0938〜0939（この人から）。WW-REL-0937（この人へ）。Rival causes：WW-PS-0923。
 
 ### 状態の経路 — WW-SUB-189（空飛ぶ本）
@@ -3641,7 +3641,7 @@ Voice rows of V02 whose speaker has no single subject identifier (a group, sever
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0909：WW-REL-0940（この人へ）。
 
-### 状態の経路 — WW-SUB-192（物の国の物たち（集団）
+### 状態の経路 — WW-SUB-192（物の国の物たち（集団））
 
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0909：WW-V-0947。WW-REL-0940〜0941（この人から）。WW-REL-0939（この人へ）。
@@ -3676,7 +3676,7 @@ Voice rows of V02 whose speaker has no single subject identifier (a group, sever
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0910：WW-V-0952。WW-REL-0947（この人へ）。
 
-### 状態の経路 — WW-SUB-199（街の住民（集団）
+### 状態の経路 — WW-SUB-199（街の住民（集団））
 
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0910：WW-V-0951。WW-REL-0948（この人から）。WW-REL-0946（この人へ）。
@@ -3688,17 +3688,17 @@ Voice rows of V02 whose speaker has no single subject identifier (a group, sever
 
 ### 状態の経路 — WW-SUB-202（エステル）
 
-- **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-V-0955 の正誤は WW-R-9074。
   - WW-U-0911：WW-V-0955。WW-OP-0941〜0942。WW-REL-0950〜0951（この人から）。WW-REL-0949、0952、0955（この人へ）。
 
-### 状態の経路 — WW-SUB-203（セレナ（Ａの世界）
+### 状態の経路 — WW-SUB-203（セレナ（Ａの世界））
 
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0911：WW-REL-0951、0956（この人へ）。
 
 ### 状態の経路 — WW-SUB-204（十年前の少女セレナ）
 
-- **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：状況ごとの行は WW-PS-9010〜9011、WW-K-9001（WW-R-9064）。 2026-12-23、WW-CP-01：WW-OP-0943 の正誤は WW-R-9075。
   - WW-U-0911：WW-V-0956。WW-OP-0943。WW-REL-0952、0954（この人から）。WW-REL-0951、0953（この人へ）。
 
 ### 状態の経路 — WW-SUB-205（セレナの父）
@@ -3716,7 +3716,7 @@ Voice rows of V02 whose speaker has no single subject identifier (a group, sever
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0911：WW-V-0957。
 
-### 状態の経路 — WW-SUB-208（ロストルフの住民（集団）
+### 状態の経路 — WW-SUB-208（ロストルフの住民（集団））
 
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0911：WW-V-0958。WW-REL-0955〜0956（この人から）。
@@ -3761,7 +3761,7 @@ Voice rows of V02 whose speaker has no single subject identifier (a group, sever
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0912：WW-V-0965。WW-REL-0963（この人から）。WW-REL-0962（この人へ）。
 
-### 状態の経路 — WW-SUB-218（国の住民（集団）
+### 状態の経路 — WW-SUB-218（国の住民（集団））
 
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0912：WW-OP-0950。WW-REL-0964（この人から）。WW-REL-0964（この人へ）。
@@ -3776,7 +3776,7 @@ Voice rows of V02 whose speaker has no single subject identifier (a group, sever
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0913：WW-V-0969。WW-OP-0959〜0961。WW-REL-0966〜0967（この人から）。WW-REL-0965（この人へ）。
 
-- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-V-1517 の正誤は WW-R-9082。
   - WW-U-1504：WW-PS-1517〜1518。WW-V-1517、1520。WW-OP-1515〜1516。WW-REL-1521、1524（この人から）。WW-REL-1520、1522（この人へ）。Rival causes：WW-PS-1517〜1518。
   - WW-U-1509：WW-PS-1542。WW-V-1545。WW-OP-1549。WW-REL-1556（この人から）。WW-REL-1555（双方）。Rival causes：WW-PS-1542。
 
@@ -3825,7 +3825,7 @@ Voice rows of V02 whose speaker has no single subject identifier (a group, sever
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0914：WW-V-0978。WW-REL-0974（この人から）。WW-REL-0975（この人へ）。
 
-### 状態の経路 — WW-SUB-232（王宮の私たち（集団）
+### 状態の経路 — WW-SUB-232（王宮の私たち（集団））
 
 - **2026-12-21、WW-MAIN-V03、巻末（s037）の境界。** [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) の F、G、H、I。
   - WW-U-0914：WW-V-0979。WW-REL-0980（この人から）。
@@ -3857,18 +3857,18 @@ Voice rows of V03 whose speaker has no single subject identifier (a frame voice,
 
 ### 状態の経路 — WW-SUB-236（第二章の白丸の語り手）
 
-- **2026-12-21、WW-MAIN-V04、巻末（s036）の境界。** [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) の F、G、H、I。
-  - WW-U-1202：WW-PS-1203。WW-V-1205、1207。WW-OP-1203〜1204。WW-REL-1203、1208（この人から）。WW-REL-1204、1207、1211（この人へ）。Rival causes：WW-PS-1203。
+- **2026-12-21、WW-MAIN-V04、巻末（s036）の境界。** [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-OP-1202、WW-PS-1203 の正誤は WW-R-9078。
+  - WW-U-1202：WW-PS-1203。WW-V-1205、1207。WW-OP-1202〜1204。WW-REL-1203、1208（この人から）。WW-REL-1204、1207、1211（この人へ）。Rival causes：WW-PS-1203。
 
 ### 状態の経路 — WW-SUB-237（ユーリィ）
 
-- **2026-12-21、WW-MAIN-V04、巻末（s036）の境界。** [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) の F、G、H、I。
-  - WW-U-1202：WW-PS-1204。WW-V-1204〜1205、1208、1210。WW-OP-1202。WW-REL-1204、1206、1210（この人から）。WW-REL-1203、1205、1209（この人へ）。Rival causes：WW-PS-1204。
+- **2026-12-21、WW-MAIN-V04、巻末（s036）の境界。** [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-OP-1202、WW-PS-1204、WW-V-1204 の正誤は WW-R-9078。WW-V-1210 の正誤は WW-R-9079。
+  - WW-U-1202：WW-PS-1204。WW-V-1204〜1205、1208、1210。（WW-OP-1202 は WW-SUB-236 の行に移す。WW-R-9078、2026-12-23）WW-REL-1204、1206、1210（この人から）。WW-REL-1203、1205、1209（この人へ）。Rival causes：WW-PS-1204。
 
 ### 状態の経路 — WW-SUB-238（ボス）
 
-- **2026-12-21、WW-MAIN-V04、巻末（s036）の境界。** [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) の F、G、H、I。
-  - WW-U-1202：WW-V-1206。WW-REL-1205、1207（この人から）。WW-REL-1206、1208（この人へ）。
+- **2026-12-21、WW-MAIN-V04、巻末（s036）の境界。** [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：状況ごとの行は WW-PS-9006〜9009（WW-R-9064）。 2026-12-23、WW-CP-01：WW-V-1206 の正誤は WW-R-9078。
+  - WW-U-1202：WW-V-1206、1210（手紙の追伸、WW-R-9079）。WW-REL-1205、1207（この人から）。WW-REL-1206、1208（この人へ）。
 
 ### 状態の経路 — WW-SUB-239（語り手を口説いた男）
 
@@ -3967,7 +3967,7 @@ Voice rows of V03 whose speaker has no single subject identifier (a frame voice,
 
 ### 状態の経路 — WW-SUB-258（第六章の語り手）
 
-- **2026-12-21、WW-MAIN-V04、巻末（s036）の境界。** [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-21、WW-MAIN-V04、巻末（s036）の境界。** [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-V-1237 の正誤は WW-R-9080。
   - WW-U-1206：WW-PS-1216。WW-V-1230〜1231、1234、1237〜1239。WW-OP-1213〜1219。WW-REL-1227、1229（この人から）。WW-REL-1228、1230、1232（この人へ）。Rival causes：WW-PS-1216。
 
 ### 状態の経路 — WW-SUB-259（アトリ）
@@ -3982,7 +3982,7 @@ Voice rows of V03 whose speaker has no single subject identifier (a frame voice,
 
 ### 状態の経路 — WW-SUB-261（ヴィオラ）
 
-- **2026-12-21、WW-MAIN-V04、巻末（s036）の境界。** [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-21、WW-MAIN-V04、巻末（s036）の境界。** [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-PS-1217、WW-V-1233、WW-V-1237 の正誤は WW-R-9080。
   - WW-U-1206：WW-PS-1217。WW-V-1232〜1233、1236〜1237。WW-OP-1220〜1221。WW-REL-1225、1228（この人から）。WW-REL-1226〜1227、1231〜1232（この人へ）。Rival causes：WW-PS-1217。
 
 ### 状態の経路 — WW-SUB-262（古都ローリアの国王）
@@ -4163,7 +4163,7 @@ Rows of the V04 annex sections G, H and I whose speaker, subject or one end has 
 
 ### 状態の経路 — WW-SUB-296（クチナシ）
 
-- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-PS-1505、WW-PS-1514 の正誤は WW-R-9086。
   - WW-U-1502：WW-PS-1505〜1506。WW-V-1504、1506。WW-REL-1505〜1506、1508（この人から）。WW-REL-1504、1507、1509（この人へ）。Rival causes：WW-PS-1505〜1506。
   - WW-U-1503：WW-PS-1514。WW-V-1515。WW-REL-1517（この人から）。WW-REL-1516（この人へ）。Rival causes：WW-PS-1514。
 
@@ -4189,7 +4189,7 @@ Rows of the V04 annex sections G, H and I whose speaker, subject or one end has 
 
 ### 状態の経路 — WW-SUB-301（王女プルメリア）
 
-- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-OP-1511、WW-PS-1511 の正誤は WW-R-9088。
   - WW-U-1503：WW-PS-1510〜1511。WW-V-1508〜1509、1513。WW-OP-1510〜1511。WW-REL-1512〜1513（この人から）。WW-REL-1511、1514〜1515（この人へ）。Rival causes：WW-PS-1510〜1511。
 
 ### 状態の経路 — WW-SUB-302（第三章の語り手）
@@ -4224,7 +4224,7 @@ Rows of the V04 annex sections G, H and I whose speaker, subject or one end has 
 
 ### 状態の経路 — WW-SUB-308（フランとシーラの師匠）
 
-- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：状況ごとの行は WW-PS-9001〜9005（WW-R-9064）。 2026-12-23、WW-CP-01：WW-PS-1519 の正誤は WW-R-9064。WW-V-1519 の正誤は WW-R-9083。
   - WW-U-1504：WW-PS-1519。WW-V-1519。WW-OP-1514。WW-REL-1522（この人から）。WW-REL-1523（この人へ）。Rival causes：WW-PS-1519。
 
 ### 状態の経路 — WW-SUB-309（骨董堂の首領）
@@ -4324,7 +4324,7 @@ Rows of the V04 annex sections G, H and I whose speaker, subject or one end has 
 
 ### 状態の経路 — WW-SUB-328（アネモネ）
 
-- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-V-1536 の正誤は WW-R-9085。
   - WW-U-1508：WW-PS-1535〜1536。WW-V-1536。WW-OP-1536〜1538。WW-REL-1542、1545（この人から）。WW-REL-1543〜1544（この人へ）。Rival causes：WW-PS-1535〜1536。
 
 ### 状態の経路 — WW-SUB-329（市街ローレントの領主）
@@ -4359,7 +4359,7 @@ Rows of the V04 annex sections G, H and I whose speaker, subject or one end has 
 
 ### 状態の経路 — WW-SUB-335（ミナ）
 
-- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。
+- **2026-12-23、WW-MAIN-V05、巻末（s034）の境界。** [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) の F、G、H、I。 2026-12-23、WW-CP-01：WW-OP-1551 の正誤は WW-R-9089。
   - WW-U-1509：WW-PS-1541。WW-V-1543。WW-OP-1551。WW-REL-1549、1551（この人から）。WW-REL-1550、1552（この人へ）。Rival causes：WW-PS-1541。
 
 ### 状態の経路 — WW-SUB-336（骨董堂の頭領）
@@ -4384,11 +4384,33 @@ Rows of the V04 annex sections G, H and I whose speaker, subject or one end has 
 
 Rows of the V05 annex sections G and H whose speaker or one end has no single subject identifier (the reader, wizards as a group, a paired narration, several speakers that include one without an identifier, or a chapter title): WW-REL-1527、WW-REL-1557、WW-V-1523、WW-V-1530、WW-V-1540. A row with one identified party is listed under that party only; the others are not listed under any subject.
 
+## State and knowledge rows added at the checkpoint (WW-CP-01)
+
+三つの巻の別冊は、三人の振る舞いを一行にまとめるか、行を持たない。別冊は凍結しているので、状況ごとの行をここに置く（WW-R-9064、2026-12-23）。どれも一つの単位の内だけの行で、性格の行ではない。内面の欄の〈―〉は、本文に本人の語りがないことを言う。
+
+| 行 | 主体、単位 | 状況と相手 | 自己の言 | 振る舞い | 地の文の内面 | ほかの人の報告 | 反証 | 対抗する原因 | 所在 |
+|---|---|---|---|---|---|---|---|---|---|
+| WW-PS-9001 | WW-SUB-308、WW-U-1504 | 二人目の弟子を加える。フランに向けて | 相談の形で言い、決めていたと認める | フランの会ったことのない人を弟子にすると、迎えに行く前に告げる | ― | フラン：そういう人だ | 決めた後に言うだけで、相談ではない | 気遣い／手順を踏んだだけ | 〔V05 s015.b0055–0076〕 |
+| WW-PS-9002 | WW-SUB-308、WW-U-1504 | シーラを選んだ訳を問われる。フランに向けて | 料理が上手いからだと答える | 真面目な顔で間を置いてから答える | ― | フラン：胃袋をつかまれた | 答えの前の顔つきと、答えの軽さが合わない | 本音／冗談／話をそらした | 〔V05 s017.b0011–0020〕 |
+| WW-PS-9003 | WW-SUB-308、WW-U-1504 | 協会の役員の依頼を受ける。役員と弟子に向けて | ― | 報酬を先に尋ね、額には興味のない顔をし、遠くを見てから受け、弟子に渡す | ― | フラン：金の亡者。興味のない顔をしても、内では喜んでいる〔V05 s017.b0049〕 | 額ではなく中身を聞いた後で、遠くを見てから受ける〔V05 s017.b0068–0070〕 | 金／道具への心当たり／弟子の教育／手間を省く | 〔V05 s017.b0043–0076〕 |
+| WW-PS-9004 | WW-SUB-308、WW-U-1504 | 競わせる課題を出す。弟子二人に向けて | 好きに解釈するよう言う | 決まりを明るく説明し、破門の課題かと問われても、そうともそうでないとも言わない | ― | フラン：脅しと受け取る | 明るい調子 | 教育／からかい／無頓着 | 〔V05 s017.b0082–0089〕 |
+| WW-PS-9005 | WW-SUB-308、WW-U-1504 | 魔女名を与える。弟子二人に向けて | 対になる名の意味を、たとえで言う | たとえが通じずにすね、シーラに意味を推し量られて赤くなる | ― | フラン：恐らくは正しい。付け方は安直 | 金の亡者という評では説明できない | 弟子への情／格好のよさへのこだわり | 〔V05 s019.b0042–0058〕 |
+| WW-PS-9006 | WW-SUB-238、WW-U-1202 | 部下を使う。ユーリィに向けて | ― | 任務を与え、報告を問い直し、叱る | ― | ユーリィ：睨まれた。冷たい〔V04 s012.b0129〕 | 後の打ち明け（WW-PS-9007） | 作り事を守る／ふだんの長としての態度 | 〔V04 s012.b0015–0035〕〔V04 s012.b0106–0124〕〔V04 s012.b0152–0154〕 |
+| WW-PS-9007 | WW-SUB-238、WW-U-1202 | 協力を頼む。イレイナに向けて | 名乗り、計画とその理由と昔話を語る | コーヒーの件の翌日に会う。手紙を託したことは、後で渡る封筒と中身からの推論〔V04 s014.b0104–0105〕〔V04 s014.b0176–0178〕 | ― | イレイナ：深刻そうに見える。手を汚した人だという推量〔V04 s014.b0143〕 | 成長を見届けられないという訳の、その先を言わない（WW-OE-1207） | ユーリィのため／自分が離れたい | 〔V04 s014.b0121–0170〕 |
+| WW-PS-9008 | WW-SUB-238、WW-U-1202 | 切り捨てる。ユーリィに向けて | 本気だと言う〔V04 s014.b0021〕。娘同然なので、手に掛けるのは忍びないと言う〔V04 s014.b0028〕 | 責め、銃を向け、自分で手を下すと脅し、国の外へ行けと言う | ― | ユーリィ：冷酷と殺意を見る | 銃の前にイレイナと計画を決めていた（WW-PS-9007） | 本気／本気でなかった（後の方と推せる。中） | 〔V04 s014.b0006–0036〕 |
+| WW-PS-9009 | WW-SUB-238、WW-U-1202 | 一年後に読まれる手紙。ユーリィに向けて | 会いに来いと書く | 祝い、追伸でふざける | ― | ユーリィ：手紙を読んで泣くことを認めない〔V04 s014.b0182–0185〕 | 文面の多くは示されない | 父の情／照れ／いつもの軽口 | 〔V04 s014.b0175–0178〕〔V04 s014.b0232–0236〕 |
+| WW-PS-9010 | WW-SUB-204、WW-U-0911 | 街の路地で、知らない人に抱きしめられ、話しかけられる。エステルに向けて（イレイナが居合わせる） | 用事があると言い、敬語で軽口をきく | 初めは怯え〔V03 s025.b0334–0335〕、すぐ軽口で返し、噓で話を切り上げ、振り返りながら離れる〔V03 s025.b0350〕 | ― | 語り手：年のわりにしっかりしている〔V03 s025.b0340〕。噓で切り上げた〔V03 s025.b0347〕。荷物を持っていた〔V03 s025.b0331〕 | 怯えた様子と、すぐ返す軽口が合わない | 本物の怯え／装い | 〔V03 s025.b0334–0350〕〔V03 s025.b0354〕。WW-E-1029 |
+| WW-PS-9011 | WW-SUB-204、WW-U-0911 | 両親を殺した後の路地裏。イレイナとエステルに向けて | 虐げられていたから殺したと言い、計画を認め、殺すのは楽しいと言う | エステルを刺し、目撃者を消そうとし、痛めつけられて笑う | ― | 語り手：ずっと前から壊れていた〔V03 s025.b0487〕 | 首を絞められると、笑い声はやがて悲鳴になる〔V03 s027.b0003–0009〕〔V03 s027.b0024〕 | 虐待の結果／楽しみ／その両方。訴えの真偽は決まらない（WW-OE-0977） | 〔V03 s025.b0452–0456〕〔V03 s025.b0457–0508〕〔V03 s025.b0489〕〔V03 s027.b0003–0024〕。WW-E-1031、1032 |
+
+| 行 | 単位 | 知る人 | 知ること | 状態 | 経路 | 所在 | 確かさ | つながる行 |
+|---|---|---|---|---|---|---|---|---|
+| WW-K-9001 | WW-U-0911 | WW-SUB-204 | 足元の人が十年後のエステルであること | 路地裏で推し当てる。後にその名で呼ぶ | イレイナの沈黙を、はいと取る | 〔V03 s025.b0475–0477〕〔V03 s025.b0506〕 | 高い。抱かれた時に気づいていたかは語り手の推測（WW-K-0942） | WW-REL-0952 |
+
 ## Monograph qualification
 
 Assessed at the checkpoint WW-CP-01, 2026-12-23. The schema is the row "Monograph qualification" above. The label 〈検査の文書〉 is the [checkpoint document](checkpoints/WW_CP_01_CHECKPOINT.md). `QUALIFIED_PENDING` is the outcome of all 25 qualified subjects; `COMPLETE_AT_BOUNDARY` is set when a portrait is placed. The latest row of a subject is current.
 
-全部の行に共通：証人は本編の日本語版 WW-WV-0001〜0005。評価の境界は WW-MAIN-V05 の終わり。肖像の道と受け入れの参照はまだない。節の番号は、検査の文書の節である。
+全部の行に共通：証人は本編の日本語版 WW-WV-0001〜0005。評価の境界は WW-MAIN-V05 の終わり。肖像の道と受け入れの参照は、COMPLETE_AT_BOUNDARY の行にある。節の番号は、検査の文書の節である。
 
 | Subject | Outcome | Rationale and largest gaps | Next review trigger |
 |---|---|---|---|
@@ -4492,6 +4514,32 @@ Assessed at the checkpoint WW-CP-01, 2026-12-23. The schema is the row "Monograp
 | `WW-SUB-305` | DEFERRED_EVIDENCE | 297 郵便局長、305 元国王（V05 1502、1503）：T3 と T4。297 は自首の理由が書かれない。305 は娘を知らなかったと認める〔V05 s013.b0496〕が、来歴も判断の理由も薄い | 本人が別の場面で、別の相手に、または自分の言葉で理由を語る単位 |
 | `WW-SUB-329` | DEFERRED_EVIDENCE | 329 ローレントの領主（V05 1508）：T3。礼を言う統治者の役だけ | 本人が別の場面で、別の相手に、または自分の言葉で理由を語る単位 |
 | `WW-SUB-228` | DEFERRED_EVIDENCE | 短髪の私：T4 と T5。001 の肖像の中で、並び立つ〈私〉として扱う | 旅路の段の別の〈私〉を語る単位 |
+| `WW-SUB-001` イレイナ | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-001](studies/subjects/WW-SUB-001_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-001)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | 名のある新しい単位。WW-X-1551 の再審。WW-C-0390 と WW-C-0394 の改訂。 |
+| `WW-SUB-002` サヤ | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-002](studies/subjects/WW-SUB-002_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-002)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | 妹との関係の新しい単位。脇の人物の旅路の段は WW-GR-0005 の (2) による。書き方は、検査の文書の 8.6.3 節に従う（2026-12-23）。 |
+| `WW-SUB-003` フラン | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-003](studies/subjects/WW-SUB-003_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-003)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | 経歴の開いた端の処置。師の名が出る単位。 |
+| `WW-SUB-026` イレイナの母 | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-026](studies/subjects/WW-SUB-026_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-026)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | 縁のどれかが確認か棄却になった時。母が直接に話す単位。 |
+| `WW-SUB-028` アベル | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-028](studies/subjects/WW-SUB-028_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-028)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある。上の行の直し：偽の恋人に応じ、相手が本物ではないことを、自分から告げ〔V01 s024.b0020–0058〕（WW-R-9066、2026-12-23。前は、話を合わせるとした） ／ 注意：夕食より前の、一度の面会だけである（WW-R-9066） | 新しい単位は見込めない。T1 の乙の読み方が改められた時。 |
+| `WW-SUB-040` ミラロゼ | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-040](studies/subjects/WW-SUB-040_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-040)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | 再び現れる単位。 |
+| `WW-SUB-066` ショコラ | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-066](studies/subjects/WW-SUB-066_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-066)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | 二人の新しい単位。 |
+| `WW-SUB-077` エリーゼ | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-077](studies/subjects/WW-SUB-077_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-077)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | 国に戻ったかどうかが分かる単位。 |
+| `WW-SUB-089` エイヘミア | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-089](studies/subjects/WW-SUB-089_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-089)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | 再び現れる単位。 |
+| `WW-SUB-131` ネコ神さま | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-131](studies/subjects/WW-SUB-131_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-131)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある。上の行の直し：投げられて取り乱し〔V02 s033.b0159–0180〕（WW-R-9070、2026-12-23。前は、追われて慌てるとした） ／ 飼い猫だった来歴を語り〔V02 s033.b0034–0068〕 | 再び現れる単位。 |
+| `WW-SUB-165` サビーネ | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-165](studies/subjects/WW-SUB-165_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-165)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | 王女の国の単位。 |
+| `WW-SUB-188` ほうき | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-188](studies/subjects/WW-SUB-188_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-188)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある。上の行の直し：人に噓をつき〔V03 s021.b0509–0551〕〔V03 s021.b0572〕（所在は WW-R-9072） | WW-X-1221 の再審。 |
+| `WW-SUB-202` エステル | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-202](studies/subjects/WW-SUB-202_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-202)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | 時計郷が再び出る単位。 |
+| `WW-SUB-204` 少女セレナ | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-204](studies/subjects/WW-SUB-204_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-204)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある。上の行の直し：子どもの頃のエステルをどう思っていたかは、いないと言った親友としてすぐ名を思い出すこと〔V03 s025.b0471–0474〕しか材料がない。十年後のエステルへの言葉は別にある〔V03 s025.b0448–0449〕〔V03 s025.b0475–0477〕〔V03 s025.b0498〕〔V03 s025.b0506〕〔V03 s027.b0010〕（WW-R-9075） | 時計郷が再び出る単位。 |
+| `WW-SUB-220` シーラ | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-220](studies/subjects/WW-SUB-220_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-220)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある。上の行の直し：本人の語りは一度もない。内面は V03 の三人称の声が短く触れる〔V03 s031.b0394〕〔V03 s031.b0404–0405〕（WW-R-9082） | 本人の語り、または弟子の妹との関係の単位。 |
+| `WW-SUB-235` アムネシア | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-235](studies/subjects/WW-SUB-235_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-235)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | 姉妹の新しい単位。旧い国の来歴。 |
+| `WW-SUB-237` ユーリィ | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-237](studies/subjects/WW-SUB-237_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-237)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある。上の行の直し：四つの区間に自分の語りがある〔V04 s012.b0003〕〔V04 s012.b0104〕〔V04 s014.b0004〕〔V04 s014.b0172〕 ／ 同じ日に語り手と過ごし〔V04 s014.b0043–0116〕（区間の数と日は WW-R-9078） | 再び現れる単位。 |
+| `WW-SUB-238` ユーリィの育ての親 | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-238](studies/subjects/WW-SUB-238_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-238)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある。上の行の直し：状態の行は WW-PS-9006〜9009（2026-12-23、WW-R-9064） | ユーリィとともに現れる単位。 |
+| `WW-SUB-261` ヴィオラ | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-261](studies/subjects/WW-SUB-261_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-261)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | 水没街区か王国の単位。 |
+| `WW-SUB-283` アヴィリア | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-283](studies/subjects/WW-SUB-283_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-283)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | 姉妹の新しい単位。 |
+| `WW-SUB-296` クチナシ | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-296](studies/subjects/WW-SUB-296_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-296)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | 手紙のやり取りが出る単位。 |
+| `WW-SUB-301` プルメリア | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-301](studies/subjects/WW-SUB-301_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-301)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | 大怪盗の素性が書かれる単位。 |
+| `WW-SUB-308` フランとシーラの師匠 | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-308](studies/subjects/WW-SUB-308_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-308)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | 名が出る単位。縁のどれかが決まった時。 |
+| `WW-SUB-328` アネモネ | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-328](studies/subjects/WW-SUB-328_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-328)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | その後の街の単位。 |
+| `WW-SUB-335` ミナ | COMPLETE_AT_BOUNDARY | 2026-12-23。肖像：[WW-SUB-335](studies/subjects/WW-SUB-335_MONOGRAPH.md)。自己完結性と忠実さの受け入れは、[受け入れの記録](checkpoints/WW_CP_01_PORTRAIT_ACCEPTANCE.md#ww-sub-335)の別々の欄にある。欠けは、上の QUALIFIED_PENDING の行と、肖像の限りの節にある | 姉妹の新しい単位。 |
+| `WW-SUB-213` | DEFERRED_EVIDENCE | 213 V03 第十二章の師匠（V03 0912）：T1。弟子との一つの訪問だけ〔V03 s028.b0061–0092〕。308 との縁は中の可能（WW-X-1517、WW-R-9063）。〔外部知識の混入の疑い〕 | 縁の処置 |
 
 資格あり 25 行、証拠待ち 75 行。語り手の番号 45、合わせた 294（328 へ）と 299（301 へ）、評価しなかった 192 には行を作らない。
 
@@ -4557,7 +4605,7 @@ One line per direction. The state is a short paraphrase of the opening of the an
 | フラン（WW-SUB-003） → 両親（WW-SUB-025、WW-SUB-026） | V01、WW-U-0309 | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) G WW-REL-0352 | 書かれない |
 | イレイナ（WW-SUB-001） → 故郷の魔女たち（集合。主体識別子なし） | V01、WW-U-0309 | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) G WW-REL-0353 | 怖気付いたのだという説明を聞いた後の見方は書かれない |
 | 語り手（WW-SUB-027） → アベル（WW-SUB-028） | V01、WW-U-0310 | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) G WW-REL-0354 | 手に冷たさが残ったまま北へ飛ぶ |
-| アベル（WW-SUB-028） → 語り手（WW-SUB-027） | V01、WW-U-0310 | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) G WW-REL-0355 | 笑って詫びるところで止まる |
+| アベル（WW-SUB-028） → 語り手（WW-SUB-027） | V01、WW-U-0310 | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) G WW-REL-0355、WW-R-9066 | 笑って詫びるところで止まる |
 | アベル（WW-SUB-028） → ミナ（WW-SUB-029） | V01、WW-U-0310 | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) G WW-REL-0356 | 幸せになったと結論している |
 | ミナ（WW-SUB-029） → アベル（WW-SUB-028） | V01、WW-U-0310 | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) G WW-REL-0357 | 不明 |
 | ミナの父（WW-SUB-030）、白ひげの老人（WW-SUB-031） → アベル（WW-SUB-028） | V01、WW-U-0310 | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) G WW-REL-0358 | 最後の夜の手はずの前で止まる |
@@ -4589,7 +4637,7 @@ One line per direction. The state is a short paraphrase of the opening of the an
 | イレイナ（WW-SUB-001） → 父（WW-SUB-025） | V01、WW-U-0313 | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) G WW-REL-0384 | 泣く父を見て、挨拶する |
 | 父（WW-SUB-025） → イレイナ（WW-SUB-001） | V01、WW-U-0313 | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) G WW-REL-0385 | 声にならない見送り |
 | 母（WW-SUB-026） → 父（WW-SUB-025） | V01、WW-U-0313 | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) G WW-REL-0386 | 泣く夫を撫でながら娘に話す |
-| 父（WW-SUB-025） → 母（WW-SUB-026） | V01、WW-U-0313 | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) G WW-REL-0387 | 撫でられる |
+| 父（WW-SUB-025） → 母（WW-SUB-026） | V01、WW-U-0313 | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) G WW-REL-0387、WW-R-9065 | 撫でられる |
 | イレイナ（WW-SUB-001） → ニケ（WW-SUB-045） | V01、WW-U-0313 | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) G WW-REL-0388 | 旅に出る。名は最後の場面に出ない |
 | イレイナ（WW-SUB-001） → サヤ（WW-SUB-002）（帽子の来歴から後に読む） | V01、WW-U-0313 | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) G WW-REL-0389 | この章のイレイナは、まだサヤを知らない |
 | イレイナ（WW-SUB-001） → フラン（WW-SUB-003） | V01、WW-U-0314 | [V01 別冊](registers/WW_MAIN_V01_REGISTER_ANNEX.md) G WW-REL-0390 | 見ないまま笑って、はいと答える |
@@ -4640,15 +4688,15 @@ One line per direction. The state is a short paraphrase of the opening of the an
 | 語り手（WW-SUB-071） → 母 | V02、WW-U-0606 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0633 | 変化なし |
 | エリーゼ（WW-SUB-077） → ミリーナ（WW-SUB-078） | V02、WW-U-0607 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0634 | 墓の前で家族三人に語る |
 | ミリーナ（WW-SUB-078） → エリーゼ（役人の話による）（WW-SUB-077） | V02、WW-U-0607 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0635 | 死者 |
-| イレイナ（WW-SUB-001） → エリーゼ（WW-SUB-077） | V02、WW-U-0607 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0636 | 別れ |
-| エリーゼ（WW-SUB-077） → イレイナ（WW-SUB-001） | V02、WW-U-0607 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0637 | 〈クソ正直だね〉と別れる |
-| 役人（WW-SUB-079） → エリーゼ（WW-SUB-077） | V02、WW-U-0607 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0638 | 本当の気持ちが伝わったかは開く（WW-OE-0636） |
+| イレイナ（WW-SUB-001） → エリーゼ（WW-SUB-077） | V02、WW-U-0607 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0636、WW-R-9059 | 別れ |
+| エリーゼ（WW-SUB-077） → イレイナ（WW-SUB-001） | V02、WW-U-0607 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0637、WW-R-9059、WW-R-9061 | 〈クソ正直だね〉と別れる |
+| 役人（WW-SUB-079） → エリーゼ（WW-SUB-077） | V02、WW-U-0607 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0638、WW-R-9061 | 本当の気持ちが伝わったかは開く（WW-OE-0636） |
 | エリーゼ（WW-SUB-077） → 国の人々 | V02、WW-U-0607 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0639 | 意志だけで、実行は示されない |
 | 国の人々 → エリーゼ（WW-SUB-077） | V02、WW-U-0607 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0640 | 書かれない |
 | イレイナ（WW-SUB-001） → 役人（WW-SUB-079） | V02、WW-U-0607 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0641 | 様子を問われても言わない |
-| 役人（WW-SUB-079） → イレイナ（WW-SUB-001） | V02、WW-U-0607 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0642 | 報酬の放棄を受ける |
-| 父 → エリーゼ（WW-SUB-077） | V02、WW-U-0607 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0643 | 墓の前で〈もう一人前だよ〉と応じられる |
-| 商人たち（WW-SUB-080） → エリーゼの家族（WW-SUB-077） | V02、WW-U-0607 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0644 | 自白 |
+| 役人（WW-SUB-079） → イレイナ（WW-SUB-001） | V02、WW-U-0607 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0642、WW-R-9061 | 報酬の放棄を受ける |
+| 父 → エリーゼ（WW-SUB-077） | V02、WW-U-0607 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0643、WW-R-9061 | 墓の前で〈もう一人前だよ〉と応じられる |
+| 商人たち（WW-SUB-080） → エリーゼの家族（WW-SUB-077） | V02、WW-U-0607 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0644、WW-R-9061 | 自白 |
 | 男 → 父 | V02、WW-U-0608 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0645 | 叫び |
 | 父 → 男 | V02、WW-U-0608 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0646 | 手紙は投げられる |
 | 語り手（WW-SUB-085） → 男 | V02、WW-U-0608 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0647 | 哀れみ |
@@ -4657,7 +4705,7 @@ One line per direction. The state is a short paraphrase of the opening of the an
 | イレイナ（WW-SUB-001） → サヤ（WW-SUB-002） | V02、WW-U-0609 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0650 | 〈旅をしながら気長に待ちますね〉 |
 | サヤ（WW-SUB-002） → イレイナ（WW-SUB-001） | V02、WW-U-0609 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0651 | また会うと約す |
 | エイヘミア（WW-SUB-089） → 国王（WW-SUB-090） | V02、WW-U-0609 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0652 | 慰め |
-| 国王（WW-SUB-090） → エイヘミア（WW-SUB-089） | V02、WW-U-0609 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0653 | 詫び |
+| 国王（WW-SUB-090） → エイヘミア（WW-SUB-089） | V02、WW-U-0609 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0653、WW-R-9069 | 復職。王の思いは書かれない |
 | イレイナ（WW-SUB-001） → エイヘミア（WW-SUB-089） | V02、WW-U-0609 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0654 | 書かれない |
 | イレイナ（WW-SUB-001） → 国王（WW-SUB-090） | V02、WW-U-0609 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0655 | 剣は折れる |
 | 民衆（WW-SUB-094） → 国王（WW-SUB-090） | V02、WW-U-0609 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0656 | まばらな拍手 |
@@ -4688,12 +4736,12 @@ One line per direction. The state is a short paraphrase of the opening of the an
 | 兵士（WW-SUB-128） → 語り手（WW-SUB-125） | V02、WW-U-0614 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0681 | 頼みは果たされない |
 | 語り手（WW-SUB-125） → 兵士（WW-SUB-128） | V02、WW-U-0614 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0682 | 果たさない |
 | 兵士（WW-SUB-128） → 狩りの人々（WW-SUB-129） | V02、WW-U-0614 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0683 | 見つけるかは開く（WW-OE-0687） |
-| 猫 → 語り手（WW-SUB-001） | V02、WW-U-0615 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0684 | 別れ |
-| 語り手（WW-SUB-001） → 猫 | V02、WW-U-0615 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0685 | 名を残す |
+| ネコ神さま（WW-SUB-131） → 語り手（WW-SUB-001） | V02、WW-U-0615 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0684 | 別れ |
+| 語り手（WW-SUB-001） → ネコ神さま（WW-SUB-131） | V02、WW-U-0615 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0685 | 名を残す |
 | ルシエ（WW-SUB-132） → 語り手（WW-SUB-001） | V02、WW-U-0615 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0686 | 礼 |
 | 語り手（WW-SUB-001） → ルシエ（WW-SUB-132） | V02、WW-U-0615 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0687 | 別れ |
-| 人々（WW-SUB-136） → 猫 | V02、WW-U-0615 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0688 | 離れる |
-| 猫 → 人々（WW-SUB-136） | V02、WW-U-0615 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0689 | 去る |
+| 人々（WW-SUB-136） → ネコ神さま（WW-SUB-131） | V02、WW-U-0615 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0688 | 離れる |
+| ネコ神さま（WW-SUB-131） → 人々（WW-SUB-136） | V02、WW-U-0615 | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) G WW-REL-0689 | 去る |
 | 第一章の語り手（WW-SUB-142） → 相談の女性（WW-SUB-143） | V03、WW-U-0901 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0901 | 後日は新聞の読み手の位置 |
 | 相談の女性（WW-SUB-143） → 第一章の語り手（WW-SUB-142） | V03、WW-U-0901 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0902 | 書かれない |
 | 第二章の語り手（WW-SUB-144） → シャルロッテ（WW-SUB-145） | V03、WW-U-0902 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0903 | 別れた |
@@ -4712,8 +4760,8 @@ One line per direction. The state is a short paraphrase of the opening of the an
 | 第五章の語り手（WW-SUB-161） → フラン（WW-SUB-003） | V03、WW-U-0905 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0916 | 問いが宙に浮く |
 | フラン（WW-SUB-003） → 第五章の語り手（WW-SUB-161） | V03、WW-U-0905 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0917 | 沈黙 |
 | 薬で喋る小瓶（WW-SUB-162） → 第五章の語り手（WW-SUB-161）、フラン（WW-SUB-003） | V03、WW-U-0905 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0918 | 書かれない |
-| 第六章の語り手（WW-SUB-164） → サビーネ（WW-SUB-165） | V03、WW-U-0906 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0919 | 一年後に客として招かれる |
-| サビーネ（WW-SUB-165） → 第六章の語り手（WW-SUB-164） | V03、WW-U-0906 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0920 | 再会 |
+| 第六章の語り手（WW-SUB-164） → サビーネ（WW-SUB-165） | V03、WW-U-0906 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0919、WW-R-9071 | 一年後に客として招かれる |
+| サビーネ（WW-SUB-165） → 第六章の語り手（WW-SUB-164） | V03、WW-U-0906 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0920、WW-R-9071 | 再会 |
 | スイーツ店の男たち（WW-SUB-166） → 噂の悪女と、取り違えた サビーネ（WW-SUB-165） | V03、WW-U-0906 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0921 | 書かれない |
 | 第六章の語り手（WW-SUB-164） → WW-SUB-166（店の人々） | V03、WW-U-0906 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0922 | 悪女として追われる |
 | スイーツの国の兵士団（WW-SUB-167）、正門の兵士（WW-SUB-168） → 第六章の語り手（WW-SUB-164） | V03、WW-U-0906 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0923 | 出国を許す |
@@ -4722,34 +4770,34 @@ One line per direction. The state is a short paraphrase of the opening of the an
 | フラン（WW-SUB-003） → 第七章の内側の語り手（WW-SUB-171） | V03、WW-U-0907 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0926 | 救った後 |
 | 第七章の内側の語り手（WW-SUB-171） → フラン（WW-SUB-003） | V03、WW-U-0907 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0927 | 懲りる |
 | 手紙の受け手（WW-SUB-172） → 第七章の内側の語り手（WW-SUB-171） | V03、WW-U-0907 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0928 | 会わない |
-| 第七章の内側の語り手（WW-SUB-171） ↔ 人になったポスト（WW-SUB-173）、人になった語り手の杖（WW-SUB-174）、人にされたほかの物（皿、雑巾、魔導書、マグカップ（WW-SUB-175） | V03、WW-U-0907 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0929 | 杖は杖に戻る |
+| 第七章の内側の語り手（WW-SUB-171） ↔ 人になったポスト（WW-SUB-173）、人になった語り手の杖（WW-SUB-174）、人にされたほかの物（皿、雑巾、魔導書、マグカップ）（WW-SUB-175） | V03、WW-U-0907 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0929 | 杖は杖に戻る |
 | 第八章の語り手（WW-SUB-177） → ノールド（WW-SUB-178） | V03、WW-U-0908 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0930 | 帰りにベンチを通るが、ノールドは書かれない |
 | ノールド（WW-SUB-178） → 第八章の語り手（WW-SUB-177） | V03、WW-U-0908 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0931 | 書かれない |
 | ノールド（WW-SUB-178） → ノールドの妻（WW-SUB-180） | V03、WW-U-0908 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0932 | 待機のまま |
 | ノールド（WW-SUB-178） → ベンチの毛むくじゃらの生き物（WW-SUB-179） | V03、WW-U-0908 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0933 | 空のベンチ（WW-OE-0947） |
-| セリアルの街の人々（集団（WW-SUB-182） ↔ 呪われた向こうの国の魔女たち（WW-SUB-185） | V03、WW-U-0908 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0934 | 交流 |
+| セリアルの街の人々（集団）（WW-SUB-182） ↔ 呪われた向こうの国の魔女たち（WW-SUB-185） | V03、WW-U-0908 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0934 | 交流 |
 | セリアル（WW-SUB-182）→ 向こうの国 | V03、WW-U-0908 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0935 | 返答は書かれない（WW-OE-0949） |
-| 第八章の語り手（WW-SUB-177） → セリアルの街の人々（集団（WW-SUB-182） | V03、WW-U-0908 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0936 | 〈まあ、私にはあまり関係ありませんけど |
-| 第九章の語り手（WW-SUB-187） → 人の姿にされたイレイナのほうき（WW-SUB-188） | V03、WW-U-0909 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0937 | 信じることを選ぶ |
-| 人の姿にされたイレイナのほうき（WW-SUB-188） → 第九章の語り手（WW-SUB-187） | V03、WW-U-0909 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0938 | 物に戻る |
-| 人の姿にされたイレイナのほうき（WW-SUB-188） → 物の国の物たち（集団（WW-SUB-192） | V03、WW-U-0909 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0939 | 物たちは運び出される（WW-OE-0966） |
-| 物の国の物たち（集団（WW-SUB-192） → 人間（WW-SUB-191、物の国の元の住民（WW-SUB-193）） | V03、WW-U-0909 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0940 | 巨人の破壊 |
-| 物の国の物たち（集団（WW-SUB-192） → 第九章の語り手（WW-SUB-187） | V03、WW-U-0909 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0941 | 書かれない |
+| 第八章の語り手（WW-SUB-177） → セリアルの街の人々（集団）（WW-SUB-182） | V03、WW-U-0908 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0936 | 〈まあ、私にはあまり関係ありませんけど |
+| 第九章の語り手（WW-SUB-187） → 人の姿にされたイレイナのほうき（WW-SUB-188） | V03、WW-U-0909 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0937、WW-R-9072 | 信じることを選ぶ |
+| 人の姿にされたイレイナのほうき（WW-SUB-188） → 第九章の語り手（WW-SUB-187） | V03、WW-U-0909 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0938、WW-R-9072 | 願いを言う所で切れる。同じ章の結びでは物に戻っている |
+| 人の姿にされたイレイナのほうき（WW-SUB-188） → 物の国の物たち（集団）（WW-SUB-192） | V03、WW-U-0909 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0939 | 物たちは運び出される（WW-OE-0966） |
+| 物の国の物たち（集団）（WW-SUB-192） → 人間（WW-SUB-191）、物の国の元の住民（WW-SUB-193） | V03、WW-U-0909 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0940 | 巨人の破壊 |
+| 物の国の物たち（集団）（WW-SUB-192） → 第九章の語り手（WW-SUB-187） | V03、WW-U-0909 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0941 | 書かれない |
 | 修理場の魔法使いの老人（WW-SUB-190） → 第九章の語り手（WW-SUB-187） | V03、WW-U-0909 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0942 | WW-OE-0958 |
 | 第九章の語り手（WW-SUB-187） → 数週間後の商人たち（WW-SUB-194） | V03、WW-U-0909 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0943 | 別れる |
 | 第十章の語り手（WW-SUB-195） → 〈狼男〉を名乗る男（WW-SUB-196） | V03、WW-U-0910 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0944 | 男に知らせずに退治を売り込む |
 | 〈狼男〉を名乗る男（WW-SUB-196） → 第十章の語り手（WW-SUB-195） | V03、WW-U-0910 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0945 | 一流の狼男を気取る |
-| 第十章の語り手（WW-SUB-195） → 街の住民（集団（WW-SUB-199） | V03、WW-U-0910 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0946 | 諾否は書かれない |
+| 第十章の語り手（WW-SUB-195） → 街の住民（集団）（WW-SUB-199） | V03、WW-U-0910 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0946 | 諾否は書かれない |
 | 〈狼男〉を名乗る男（WW-SUB-196） → 男の父（WW-SUB-197）、男の母（WW-SUB-198） | V03、WW-U-0910 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0947 | 決別 |
-| 街の住民（集団（WW-SUB-199） → 〈狼男〉を名乗る男（WW-SUB-196） | V03、WW-U-0910 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0948 | 退治を求める側へ |
-| 第十一章の語り手（WW-SUB-201） → エステル（WW-SUB-202） | V03、WW-U-0911 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0949 | 去る |
-| エステル（WW-SUB-202） → 第十一章の語り手（WW-SUB-201） | V03、WW-U-0911 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0950 | 何も覚えていない |
-| エステル（WW-SUB-202） → セレナ（Ａの世界（WW-SUB-203）、十年前の少女セレナ（WW-SUB-204） | V03、WW-U-0911 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0951 | 記憶を失う |
-| 十年前の少女セレナ（WW-SUB-204） → エステル（WW-SUB-202） | V03、WW-U-0911 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0952 | WW-OE-0978 |
+| 街の住民（集団）（WW-SUB-199） → 〈狼男〉を名乗る男（WW-SUB-196） | V03、WW-U-0910 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0948 | 退治を求める側へ |
+| 第十一章の語り手（WW-SUB-201） → エステル（WW-SUB-202） | V03、WW-U-0911 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0949、WW-R-9074 | 去る |
+| エステル（WW-SUB-202） → 第十一章の語り手（WW-SUB-201） | V03、WW-U-0911 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0950、WW-R-9074 | 名は覚えている。遡ったこととセレナを忘れる |
+| エステル（WW-SUB-202） → セレナ（Ａの世界）（WW-SUB-203）、十年前の少女セレナ（WW-SUB-204） | V03、WW-U-0911 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0951、WW-R-9074 | 記憶を失う |
+| 十年前の少女セレナ（WW-SUB-204） → エステル（WW-SUB-202） | V03、WW-U-0911 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0952、WW-R-9075 | WW-OE-0978 |
 | 第十一章の語り手（WW-SUB-201） → 十年前の少女セレナ（WW-SUB-204） | V03、WW-U-0911 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0953 | 鐘で戻る |
-| 十年前の少女セレナ（WW-SUB-204） → セレナの父（WW-SUB-205）、セレナの母（WW-SUB-206） | V03、WW-U-0911 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0954 | WW-OE-0977、WW-OE-0978 |
-| ロストルフの国王（WW-SUB-209）、ロストルフの住民（集団（WW-SUB-208） → エステル（WW-SUB-202） | V03、WW-U-0911 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0955 | エステルは国を離れて暮らす |
-| ロストルフの住民（集団（WW-SUB-208） → セレナ（Ａの世界（WW-SUB-203） | V03、WW-U-0911 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0956 | 続く |
+| 十年前の少女セレナ（WW-SUB-204） → セレナの父（WW-SUB-205）、セレナの母（WW-SUB-206） | V03、WW-U-0911 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0954、WW-R-9075 | WW-OE-0977、WW-OE-0978 |
+| ロストルフの国王（WW-SUB-209）、ロストルフの住民（集団）（WW-SUB-208） → エステル（WW-SUB-202） | V03、WW-U-0911 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0955、WW-R-9074 | エステルは国に住む |
+| ロストルフの住民（集団）（WW-SUB-208） → セレナ（Ａの世界）（WW-SUB-203） | V03、WW-U-0911 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0956 | 続く |
 | 第一の区間の語り手（WW-SUB-212） → 第一の区間の左側の役人（WW-SUB-214）、第一の区間の右側の役人（WW-SUB-215） | V03、WW-U-0912 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0957 | 風習が始まる |
 | 第二の区間のフランの師匠（WW-SUB-213） → フラン（WW-SUB-003） | V03、WW-U-0912 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0958 | 書かれない |
 | フラン（WW-SUB-003） → 第二の区間のフランの師匠（WW-SUB-213） | V03、WW-U-0912 | [V03 別冊](registers/WW_MAIN_V03_REGISTER_ANNEX.md) G WW-REL-0959 | 書かれない |
@@ -4778,16 +4826,16 @@ One line per direction. The state is a short paraphrase of the opening of the an
 | 語り手（WW-SUB-234） → 同行者（WW-SUB-235） | V04、WW-U-1201 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1201 | 旅の連れ |
 | 同行者（WW-SUB-235） → 語り手（WW-SUB-234） | V04、WW-U-1201 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1202 | 約束を受け取った側 |
 | 語り手（WW-SUB-236） → ユーリィ（WW-SUB-237） | V04、WW-U-1202 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1203 | 去った後も手紙で関わる |
-| ユーリィ（WW-SUB-237） → 語り手（WW-SUB-236） | V04、WW-U-1202 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1204 | 恩人として結ぶか不明 |
+| ユーリィ（WW-SUB-237） → 語り手（WW-SUB-236） | V04、WW-U-1202 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1204、WW-R-9078 | 恩人として結ぶか不明 |
 | ボス（WW-SUB-238） → ユーリィ（WW-SUB-237） | V04、WW-U-1202 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1205 | 見届けられない |
-| ユーリィ（WW-SUB-237） → ボス（WW-SUB-238） | V04、WW-U-1202 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1206 | 手紙で知る |
+| ユーリィ（WW-SUB-237） → ボス（WW-SUB-238） | V04、WW-U-1202 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1206、WW-R-9078 | 手紙で知る |
 | ボス（WW-SUB-238） → 語り手（WW-SUB-236） | V04、WW-U-1202 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1207 | 依頼の完了 |
 | 語り手（WW-SUB-236） → ボス（WW-SUB-238） | V04、WW-U-1202 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1208 | V04 精読 D の〈有向の関係〉に記す |
 | サヤ（WW-SUB-002） → ユーリィ（WW-SUB-237） | V04、WW-U-1202 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1209 | V04 精読 D の〈有向の関係〉に記す |
 | ユーリィ（WW-SUB-237） → サヤ（WW-SUB-002） | V04、WW-U-1202 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1210 | V04 精読 D の〈有向の関係〉に記す |
 | サヤ（WW-SUB-002） → 不在の語り手（WW-SUB-236） | V04、WW-U-1202 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1211 | V04 精読 D の〈有向の関係〉に記す |
 | 語り手（WW-SUB-242） → サヤ（WW-SUB-002） | V04、WW-U-1203 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1212 | 見抜かれる |
-| サヤ（WW-SUB-002） → 語り手（WW-SUB-242） | V04、WW-U-1203 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1213 | V04 精読 D の〈有向の関係〉に記す |
+| サヤ（WW-SUB-002） → 語り手（WW-SUB-242） | V04、WW-U-1203 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1213、WW-R-9076 | V04 精読 D の〈有向の関係〉に記す |
 | 語り手（WW-SUB-244） → マリー（WW-SUB-245） | V04、WW-U-1204 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1214 | 金貨の行方は開く |
 | マリー（WW-SUB-245） → 語り手（WW-SUB-244） | V04、WW-U-1204 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1215 | V04 精読 D の〈有向の関係〉に記す |
 | マリー（WW-SUB-245） → 彼氏（WW-SUB-246） | V04、WW-U-1204 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1216 | 別れの宣言 |
@@ -4799,13 +4847,13 @@ One line per direction. The state is a short paraphrase of the opening of the an
 | 語り手（WW-SUB-253） → 読書家（WW-SUB-255） | V04、WW-U-1205 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1222 | V04 精読 D の〈有向の関係〉に記す |
 | 読書家（WW-SUB-255） → 語り手（WW-SUB-253） | V04、WW-U-1205 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1223 | V04 精読 D の〈有向の関係〉に記す |
 | 語り手（WW-SUB-253） → この国の女性たち | V04、WW-U-1205 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1224 | V04 精読 D の〈有向の関係〉に記す |
-| ヴィオラ（WW-SUB-261） → アトリ（WW-SUB-259） | V04、WW-U-1206 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1225 | V04 精読 D の〈有向の関係〉に記す |
-| アトリ（WW-SUB-259） → ヴィオラ（WW-SUB-261） | V04、WW-U-1206 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1226 | V04 精読 D の〈有向の関係〉に記す |
+| ヴィオラ（WW-SUB-261） → アトリ（WW-SUB-259） | V04、WW-U-1206 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1225、WW-R-9080 | V04 精読 D の〈有向の関係〉に記す |
+| アトリ（WW-SUB-259） → ヴィオラ（WW-SUB-261） | V04、WW-U-1206 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1226、WW-R-9080 | V04 精読 D の〈有向の関係〉に記す |
 | 語り手（WW-SUB-258） → ヴィオラ（WW-SUB-261） | V04、WW-U-1206 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1227 | V04 精読 D の〈有向の関係〉に記す |
-| ヴィオラ（WW-SUB-261） → 語り手（WW-SUB-258） | V04、WW-U-1206 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1228 | V04 精読 D の〈有向の関係〉に記す |
+| ヴィオラ（WW-SUB-261） → 語り手（WW-SUB-258） | V04、WW-U-1206 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1228、WW-R-9080 | V04 精読 D の〈有向の関係〉に記す |
 | 語り手（WW-SUB-258） → アトリ（WW-SUB-259） | V04、WW-U-1206 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1229 | V04 精読 D の〈有向の関係〉に記す |
 | アトリ（WW-SUB-259） → 語り手（WW-SUB-258） | V04、WW-U-1206 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1230 | V04 精読 D の〈有向の関係〉に記す |
-| 国王（WW-SUB-262） → ヴィオラ（WW-SUB-261） | V04、WW-U-1206 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1231 | V04 精読 D の〈有向の関係〉に記す |
+| 国王（WW-SUB-262） → ヴィオラ（WW-SUB-261） | V04、WW-U-1206 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1231、WW-R-9080 | V04 精読 D の〈有向の関係〉に記す |
 | 族長（WW-SUB-260） → 語り手（WW-SUB-258）、ヴィオラ（WW-SUB-261） | V04、WW-U-1206 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1232 | V04 精読 D の〈有向の関係〉に記す |
 | 語り手（WW-SUB-265） → アムネシア（WW-SUB-235） | V04、WW-U-1207 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1233 | 同行 |
 | アムネシア（WW-SUB-235） → 語り手（WW-SUB-265） | V04、WW-U-1207 | [V04 別冊](registers/WW_MAIN_V04_REGISTER_ANNEX.md) G WW-REL-1234 | 同行 |
@@ -4841,16 +4889,16 @@ One line per direction. The state is a short paraphrase of the opening of the an
 | 第一章の語り手（WW-SUB-293） → アムネシア（WW-SUB-235） | V05、WW-U-1501 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1503 | 別れた後 |
 | 第二章の語り手（WW-SUB-295） → クチナシ（WW-SUB-296） | V05、WW-U-1502 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1504 | 局員は解かれた |
 | クチナシ（WW-SUB-296） → 第二章の語り手（WW-SUB-295） | V05、WW-U-1502 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1505 | 結びの感謝は〈皆〉に向く |
-| クチナシ（WW-SUB-296） → 郵便局長（WW-SUB-297） | V05、WW-U-1502 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1506 | 縁は切れた |
+| クチナシ（WW-SUB-296） → 郵便局長（WW-SUB-297） | V05、WW-U-1502 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1506、WW-R-9086 | 自首したと伝えられる所まで |
 | 郵便局長（WW-SUB-297） → クチナシ（WW-SUB-296） | V05、WW-U-1502 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1507 | 自首 |
-| クチナシ（WW-SUB-296） → 伝書鳩（WW-SUB-300） | V05、WW-U-1502 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1508 | 話し相手と見込む |
+| クチナシ（WW-SUB-296） → 伝書鳩（WW-SUB-300） | V05、WW-U-1502 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1508、WW-R-9086 | 話し相手と見込む |
 | 伝書鳩（WW-SUB-300） → クチナシ（WW-SUB-296） | V05、WW-U-1502 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1509 | 帽子をつけない |
 | 第二章の語り手（WW-SUB-295） → 郵便局長（WW-SUB-297） | V05、WW-U-1502 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1510 | 自首の後は伝聞だけ |
 | 第三章の語り手（WW-SUB-302） → 王女（WW-SUB-301） | V05、WW-U-1503 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1511 | 去った後は声を掛けない |
 | 王女（WW-SUB-301） → 第三章の語り手（WW-SUB-302） | V05、WW-U-1503 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1512 | 託した後に去る |
-| 王女（WW-SUB-301） → 大怪盗（WW-SUB-304） | V05、WW-U-1503 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1513 | 国を出て記者と歩く |
+| 王女（WW-SUB-301） → 大怪盗（WW-SUB-304） | V05、WW-U-1503 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1513、WW-R-9088 | 城を出て、国の大通りを記者と歩く |
 | 大怪盗（WW-SUB-304） → 王女（WW-SUB-301） | V05、WW-U-1503 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1514 | アイリスと同じ人なら並んで歩く（WW-X-1512） |
-| 元国王（WW-SUB-305） → 王女（WW-SUB-301） | V05、WW-U-1503 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1515 | 手紙を受け取る |
+| 元国王（WW-SUB-305） → 王女（WW-SUB-301） | V05、WW-U-1503 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1515、WW-R-9088 | 手紙を受け取る |
 | 第三章の語り手（WW-SUB-302） → クチナシ（WW-SUB-296） | V05、WW-U-1503 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1516 | 手紙の約束（WW-OE-1515） |
 | クチナシ（WW-SUB-296） → 第三章の語り手（WW-SUB-302） | V05、WW-U-1503 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1517 | 手紙を待つ |
 | 第三章の語り手（WW-SUB-302） → アイリス（WW-SUB-303） | V05、WW-U-1503 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1518 | 別れ |
@@ -4880,7 +4928,7 @@ One line per direction. The state is a short paraphrase of the opening of the an
 | アネモネ（WW-SUB-328） → 第八章の語り手（WW-SUB-327） | V05、WW-U-1508 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1542 | 泣いて見送る |
 | 第八章の語り手（WW-SUB-327） → アネモネ（WW-SUB-328） | V05、WW-U-1508 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1543 | 再会の約束はない |
 | 領主（WW-SUB-329）、街の人々（WW-SUB-333） → 予言者（WW-SUB-328） | V05、WW-U-1508 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1544 | 礼を言いたい |
-| 予言者（WW-SUB-328） → 街の人々（WW-SUB-333） | V05、WW-U-1508 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1545 | 続けたかは書かれない |
+| 予言者（WW-SUB-328） → 街の人々（WW-SUB-333） | V05、WW-U-1508 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1545、WW-R-9085 | 続けたかは書かれない |
 | 領主（WW-SUB-329） → 第八章の語り手（WW-SUB-327） | V05、WW-U-1508 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1546 | 語り手が報告したかは書かれない |
 | サヤ（WW-SUB-002） → 第九章の語り手（WW-SUB-334） | V05、WW-U-1509 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1547 | 引きずられて帰る |
 | 第九章の語り手（WW-SUB-334） → サヤ（WW-SUB-002） | V05、WW-U-1509 | [V05 別冊](registers/WW_MAIN_V05_REGISTER_ANNEX.md) G WW-REL-1548 | 愛されていると濁して認める |
@@ -4905,3 +4953,4 @@ One line per direction. The state is a short paraphrase of the opening of the an
 | WW-PH-007 | 2026-12-21 | Recorded the subjects, state routes and directed ties of WW-MAIN-V04 (WW-TX-0004) | WW-SUB-234 to 292 (59 blocks); V04 additions to WW-SUB-001 (the confirmed V04 narrators at the name tier and the journey-tier edges) and 002; V04 route entries for 001 and 002 and 59 new route sections; 13 rows without a single subject listed; 61 tie lines (WW-REL-1201 to 1261); a dated state line under the administrative table; no monograph qualification; earlier rows and text unchanged |
 | WW-PH-008 | 2026-12-23 | Recorded the subjects, state routes and directed ties of WW-MAIN-V05 (WW-TX-0005) | WW-SUB-293 to 339 (47 blocks); V05 additions to WW-SUB-001, 002, 003, 026, 065, 066, 220, 235 and 283 (basis of each use) and to 029, 089, 172, 213, 272 and 282 (edges only); V05 route entries for 001, 002, 003, 065, 066, 220, 235 and 283 and 47 new route sections; 5 rows without a single subject at every end listed; 57 tie lines (WW-REL-1501 to 1557); a dated state line under the administrative table; no monograph qualification; earlier rows and text unchanged |
 | WW-PH-009 | 2026-12-23 | Applied the checkpoint WW-CP-01 | Monograph qualification: 25 subjects `QUALIFIED_PENDING`, 75 `DEFERRED_EVIDENCE`; WW-SUB-001, 003, 011 and 040, six state routes and five tie lines corrected as WW-R-9019, 9020, 9025, 9037, 9040, 9041, 9045 to 9050 and 9052 to 9056 name them; no other row changed |
+| WW-PH-010 | 2026-12-23 | Applied the second correction batch of WW-CP-01, after the character monographs | WW-PS-9001 to 9011 and WW-K-9001 added in a new section; WW-SUB blocks, state routes and tie lines corrected as WW-R-9059, 9061, 9063 to 9066, 9068 to 9072, 9074 to 9080, 9082, 9083, 9085, 9086, 9088, 9089 name them; truncated subject labels repaired (WW-R-9075); the table Monograph qualification is unchanged |
