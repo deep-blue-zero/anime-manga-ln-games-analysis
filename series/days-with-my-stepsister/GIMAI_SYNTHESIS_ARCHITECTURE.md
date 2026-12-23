@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Synthesis and Corpus Architecture"
 artifact_id: GIMAI_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +11,7 @@ authority_generation: GIMAI-INITIAL
 authority_scope: "Rules for accumulating, reviewing, revising and synthesizing readings; no literary findings"
 source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and external commentary excluded; the author's essays in AD are a separate creator-statement lane, never evidence about a character"
 created: 2026-12-22
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 architecture_lifecycle: INITIAL
 do_not_use_as_literary_evidence: true
 ---
@@ -95,7 +95,7 @@ Participants receive the current source unit, the governing pair and the accepte
 
 1. Recover the high-water mark and entering freeze; admit exactly one volume.
 2. Independent first passes by principal and specialists; source-first selection by the reviewer.
-3. Integrated reading by the principal, using the specialists' contributions. Before review the principal tests every sentence that says something is first, only or new, and every sentence that states a cause or motive, against the source including admitted earlier units, then keeps, narrows or labels it.
+3. Integrated reading by the principal, using the specialists' contributions. Before review the principal tests every sentence that says something is first, only or new, and every sentence that states a cause or motive, against the source including admitted earlier units, then keeps, narrows or labels it. Before a new or changed ledger row is frozen, the admitted volumes are searched backward for passages that contradict it, and located sentences of the reading that no ledger row covers are listed and given a home or a reason. A forecast that a subject will merely not be spoken of is not made: it is met whenever the subject does not come up.
 4. Review of the candidate, then a recorded disposition of every finding: adopted, qualified, rejected with reason, or open. Corrected wording is new text: it is checked against its passage and a likely counterexample, and no forecast may be capable of being both met and defeated by the same event. The reviewer then rechecks the corrections and lists any remaining conditions.
 5. Mechanical check of quotations, locators and spine coverage.
 6. Name-and-reference check, ledger updates, exit freeze.
@@ -109,6 +109,8 @@ A unit is marked accepted only when the conditions of the recheck are closed. A 
 Claims have stable identifiers `GC-nnn`; forecasts `GF-nnn`; chronology entries `GK-nnn`; people `GP-nnn`; directed ties `GR-nnn`; agreements `GA-nnn`; open questions `GQ-nnn`; ordinary-life rows `GL-nnn`; voice rows `GV-nnn`. Identifiers are never reused. A frozen reading is corrected by a dated entry in the claim register, or by an attributable erratum, never by editing it. Current interpretation is the latest state in the register, with the earlier wording kept.
 
 From V03 a ledger row states the current position, with at most three locators in a cell. A volume adds to an existing row only when its state, its confidence or its strongest rival changes, or when a fact in it does. Wording and evidence that are replaced move unchanged to the dated history of the same file. Ordinary-life and voice rows are kept one to a person and subject, and secondary people receive such rows, and tie rows, whenever a reading develops them. Longer rows from V01 and V02 are folded in this way at V06, V12 and V18 at the latest.
+
+From V07 a registered weakening condition is treated as a test, like a frozen forecast. For every live claim a volume bears on, the result is entered against the wording as registered: met, partly met, not met or not testable. A result that is met bears on the claim's state and confidence. Only then may a better condition be registered, dated and in force from the next unit. A condition is never dropped or reworded because it turned out to be met.
 
 A question the evidence leaves open, and which a later volume could settle, is entered under open questions in the claim register, with where it opened, the evidence so far, what would settle it, and its state.
 
@@ -147,3 +149,4 @@ A ledger or specialist is added when a dimension recurs, accumulates evidence of
 
 - 1.0, 2026-12-22: initial architecture.
 - 1.1, 2026-12-22: amendments from the review after V02 to sections 5 (targeted searches of admitted units), 6 (tests before review, recheck of corrections, condition for acceptance) and 7 (open questions, new identifiers, length and history of ledger rows). In force from V03. The method is unchanged. Section 6, step 7 now sets out how a side story is closed, and section 2 excludes external commentary only, following a review of the published foundation.
+- 1.2, 2026-12-23: amendments from the checkpoint after V06 to section 7 (results of registered weakening conditions) and section 6, step 3 (search backward before a row is frozen; forecasts that a subject will not come up). In force from V07. The method is unchanged.

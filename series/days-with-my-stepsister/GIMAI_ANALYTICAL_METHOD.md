@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Analytical Method"
 artifact_id: GIMAI_ANALYTICAL_METHOD
 artifact_type: analytical_method
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +11,7 @@ authority_generation: GIMAI-INITIAL
 authority_scope: "Rules for reading the admitted Japanese prose; no literary findings"
 source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and external commentary excluded; the author's essays in AD are a separate creator-statement lane, never evidence about a character"
 created: 2026-12-22
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 architecture_lifecycle: INITIAL
 do_not_use_as_literary_evidence: true
 ---
@@ -90,7 +90,7 @@ Before a volume is opened, the entering state and open questions are already fro
 
 ## 12. Required contents of a volume reading
 
-Analytical prose is written in Japanese, because the wording under study is Japanese and the interpretation should not pass through a translation. Titles, metadata, identifiers and governing documents are in English. Each reading opens with a short English orientation for navigation.
+Readings are written in English. Interpretation works from the Japanese text, and quotations stay in Japanese where the wording carries the point, with a gloss. V01 to V06 were first written and accepted in Japanese; each receives a complete English version, which stands first and is the primary text, with the accepted Japanese below it unchanged. From V07 the reading is written in English only. New ledger entries and transaction records are in English from V07. Registered forecasts and conditions keep the wording in which they were frozen.
 
 1. Receipt: witness, coverage of every spine member, inspection state of illustrations, exposure statement.
 2. Entering state.
@@ -116,3 +116,4 @@ A unit is complete when every spine member is accounted for, the whole narrative
 
 - 1.0, 2026-12-22: initial method.
 - 1.1, 2026-12-22: section 1 gains the rule on writing that appears only inside an illustration. It arose from a page in V03 and was worded after that page had been seen, so it applies from V04.
+- 1.2, 2026-12-23: English becomes the primary language of the readings, at the owner's direction (section 12). Version 1.1 had prescribed Japanese prose with a short English orientation.
