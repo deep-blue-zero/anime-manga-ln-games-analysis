@@ -80,7 +80,7 @@ V4 stated that she contributed a condition to Ryūen's threat and that her sense
 
 This qualifies the V4 formula. Agency was never denied there, but her part was described mainly as strengthening his design. In her own telling she is a co-author. Three cautions remain:
 
-1. Who first proposed it is unsettled. Amasawa, listening, takes it that Ryūen had the idea and Hiyori accepted knowingly. Hiyori's "I asked" may mean the plan, the role or the terms.
+1. Ryūen had the gamble in mind before he telephoned her; in the narrated call she asked to be given orders before he had stated it, and he then gave them (`COTE:Y3V04:spine18:para0157`–`para0171`); he later said that he had ordered it (`COTE:Y3V04:spine18:para0256`). Amasawa, listening in Volume 5, likewise takes it that the idea was his and that Hiyori accepted knowingly. Hiyori's "I asked" fits her offer to be ordered; it does not show that she proposed the role.
 2. Her taking responsibility does not remove his. Ichinose, from outside, faults his method; Ishizaki trusts Ryūen and still hated the thought of losing her [E109](../04%20Source%20Maps%20and%20Support/COTE_Y3_V05_EVIDENCE_AND_LOCATOR_LEDGER.md#y3v05-e109).
 3. This is a choice made inside an exam that had to expel someone.
 

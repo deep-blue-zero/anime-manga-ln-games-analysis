@@ -15,9 +15,9 @@ macrp_protocol_version: "1.1"
 
 ## 1. Start here
 
-**Current stage and state:** 3 Independent findings and portrait drafting / IN_PROGRESS
+**Current stage and state:** 6 Validation and acceptance / COMPLETE_LOCALLY, awaiting repository review
 
-**Next authorized action:** finish the drafts, independent reviews and sealed-probe validation, then promote accepted portraits. Drafts are held outside the repository until reviewed.
+**Next authorized action:** review and merge the pull request. After that, only the next authorized volume or an item of the [open evidence queue](COTE_MACRP_T_TARGETED_EVIDENCE_RECORD.md) reopens this work.
 
 **Open blockers and holds:** none.
 
@@ -26,8 +26,8 @@ macrp_run:
   run_id: COTE-MACRP-R-2026-12-A
   modes: {all_subjects: MACRP-R, named_deficiencies_found_by_validation: MACRP-T}
   pass_state: active
-  accepted_subjects: []
-  next_stage: independent findings
+  accepted_subjects: all 49 characters recorded COMPLETE_AT_BOUNDARY in 05 Character Monographs/COTE_CHARACTER_MONOGRAPH_INDEX.md
+  next_stage: repository review
   project_root: series/classroom-of-the-elite
   canonical_entrypoint: series/classroom-of-the-elite/COTE_CURRENT_STATE_AND_CORPUS_MAP.md
   governing_method: 00 Frameworks and Methods/COTE_Y3_ANALYTICAL_METHOD_V2.md
@@ -62,13 +62,21 @@ MACRP-F is outside this authorization.
 
 **Diagnosis:** see the [gap analysis](COTE_ARCHITECTURE_GAP_ANALYSIS_MACRP_2026-12-22.md). The principal limitations are evidence extracted but not integrated at the person level, and missing operational artifacts. Both call for MACRP-R.
 
-## 4. Participants so far
+## 4. Participants
 
 | Role | Context | Material inspected | Latent knowledge |
 |---|---|---|---|
-| Coordinator and integrator | Main session | Governance, COTE methods, corpus maps, Y3V04 audits; no Y3V05 content | Recognized the work; no recall after Y3V04 |
+| Coordinator and integrator | Main session | Governance, COTE methods, corpus maps, Y3V04 audits; no Y3V05 content until the forecasts were frozen. Single passages of Volume 5 later, to check corrections | Recognized the work; no recall after Y3V04 |
 | Forecasters 1 and 2 | Two separate packet-only contexts | The Y3V04 packet described in the [prediction register](../../06%20Character%20Reconstruction/Prospective%20Validation/COTE_PREDICTION_REGISTER_Y3V05_FROM_Y3V04.md) | Recognized the work; no recall after Y3V04 |
 | Architecture reviewer | Separate context | Governance and COTE architecture | Not material to its task |
+| Y3V05 readers, ledger writers, adjudicator and acceptance reviewer | Separate contexts, listed in the [adjudication](../COTE-Y3V05-READING-TRANSACTION/COTE_Y3_V05_ADJUDICATION.md) | The complete Japanese volume or their assigned parts | Not shown the forecasts |
+| Eligibility reviewer | Separate context | Corpus through Y3V04, then Y3V05 | Cannot be excluded |
+| Portrait and model authors | One to three characters per context | Japanese passages through Y3V05, with the evidence router as a map | Cannot be excluded |
+| Portrait reviewers (Reviewer B) | Contexts that wrote none of the documents they reviewed | Portrait alone, then source | Cannot be excluded |
+| Rule auditors (Reviewer A) | Ten contexts, no access to the first reviews or test results | Model and source | Cannot be excluded |
+| Question designer, readers and judges | Separate contexts, none of them an author | See the [validation record](COTE_CHARACTER_VALIDATION_RECORD.md) | Cannot be excluded; measured with an unaided reader |
+| Targeted evidence checker | Separate context | 71 disputed points against the source | Cannot be excluded |
+| Prepublication auditor | Separate context that wrote none of the release | The assembled release, six portraits read whole, four models read whole, all locators by script | Cannot be excluded |
 
 ## 5. Checkpoints
 
@@ -76,4 +84,9 @@ MACRP-F is outside this authorization.
 |---|---|---|
 | 1 Configuration, amendment and forecast freeze | COMPLETE | Commit `b9391c6adc72339a0b5961ce4ae000646668a673`, pushed before Y3V05 was opened |
 | 2 Separate Y3V05 sequential reading | COMPLETE_LOCALLY | [Delivery audit](../../04%20Year%203%20Rolling%20Second%20Pass/00%20Corpus%20Administration/COTE_Y3_V05_DELIVERY_AUDIT.md); an unintegrated delta until merged |
-| 3 Eligibility and drafting | IN_PROGRESS | 85 characters assessed: 49 qualified, 36 deferred |
+| 3 Eligibility and drafting | COMPLETE | 85 characters assessed: 49 qualified, 36 deferred |
+| 4 Independent review | COMPLETE | [Reviews](Character%20Reviews/) of all 49, corrections applied |
+| 5 Sealed test, rule audit and earlier-point test | COMPLETE | [Validation record](COTE_CHARACTER_VALIDATION_RECORD.md), [rule audits](Rule%20Audits/) |
+| 6 Targeted evidence (MACRP-T) | COMPLETE for the queue; open items listed | [Targeted evidence record](COTE_MACRP_T_TARGETED_EVIDENCE_RECORD.md) |
+| 7 Prepublication audit | COMPLETE | 32 findings, none blocking; accepted and applied, except two where the audit was already met or the date proved right on rereading. 43 portraits had only mechanical checks in this audit |
+| 8 Publication | READY_FOR_PULL_REQUEST | Merging is for the repository's own gate. Until then nothing here is integrated on `main` |
