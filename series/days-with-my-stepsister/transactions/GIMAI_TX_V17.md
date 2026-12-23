@@ -625,3 +625,21 @@ The reviewer compared the corrected reading, this record and the rows with the s
 **The principal's editorial check of the final text.** Every person is named where the text names one, and no designation by role was added. Five unclear references, listed above, were found in the last reading and corrected. The sentences in new words were looked up for speaker and for thought or speech; none was found to depart from its passage. The two Japanese quotations added with the recheck, 〔V17-009-P196〕 and 「悠太」 ("Yuta") 〔V17-014-P219〕, are exact. No unresolved case of the six classes is known.
 
 **Disposition.** Accepted after both parts of the editorial check.
+
+## Addition: GF-066, miss or not scored, and what a hit shows
+
+Added on 2026-12-23, after a comment on the published record. The comment is right on both points. The frozen rule is not changed.
+
+**1. Miss or not scored.** Where no qualifying words of Akiko's fall, the frozen rule gives a miss only if the text shows or states that she has been told, or has learned, that the two are a couple. Otherwise the forecast is not scored. The table of the twenty endings calls nos. 13, 14 and 15 misses without saying whether this is established. Read by the rule they are as follows.
+
+| Ending | She is shown or said to have learned it, or to have been told | Neither is shown nor stated |
+|---|---|---|
+| 13 The narration: "she must have known all along" | Miss | Not scored; a supposition of the narrator does not state it |
+| 14 She says with a laugh "a mother knows everything", about the two | Miss | Not scored |
+| 15 The same, followed by "just joking, I had no idea" | Miss | Not scored |
+
+The same distinction holds for every other ending in this record that is called a miss and does not say whether she has learned it, those of the review and the recheck included: for example, that she knew only of his feeling, or that Saki had somebody but not whom. The sentence that each of the forty-four endings gives one result is true only when this fact is given with the ending.
+
+**2. What a hit shows.** The rule tests her words. It counts "knew", "noticed", "guessed" and "thought" alike, and ending 19 is a hit even if her memory deceives her. The sentence under "Basis", and in the ledger row, that a hit supports the reading that she knew, is therefore too short. A hit shows that she says so. With the result are to be entered, apart from the score: which of these things she says of herself; from what time on; and what else in the text speaks for or against it. GQ-016 is to be answered from her words and those grounds, and not from the score.
+
+*Exposure:* the comment asked for this clarification before V18 is opened. That was no longer possible. When this was written, V18 had been read by three of the four participants of its transaction, and their results for GF-066 had been seen by the coordinator, who writes this. All three had entered a hit, on words of hers that follow a telling; the first point decides nothing there. The addition explains the rule; it is no new forecast and earns no credit for foresight.

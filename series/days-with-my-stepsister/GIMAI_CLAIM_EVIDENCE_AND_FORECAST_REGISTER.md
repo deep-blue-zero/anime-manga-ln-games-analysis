@@ -550,6 +550,7 @@ Kept from V03 under [architecture section 7](GIMAI_SYNTHESIS_ARCHITECTURE.md#7-c
 | 2026-12-23 | GA-048, GA-051, GA-054 | Not kept by Saki herself; lapsed and resumed; replaced | See the rows |
 | 2026-12-23 | GP-037, GR-050, GA-055 to GA-057, GL-096, GL-097, GV-060, GK-214, GK-215, GK-217, narrating position of V17 | New rows | The child; Saki and Yume; three agreements; ordinary life; broken sentences; calendar, overlapping accounts, knowledge. GP-036 and GV-057 to GV-059 stay free; GA-058, GA-059, GK-216 and GL-098, used only in the draft and merged or dropped, are not used again |
 | 2026-12-23 | GP-001 to GP-004, GP-009, GP-029 to GP-033, GP-035; GR-001 to GR-003, GR-005, GR-015, GR-016, GR-048; GV-042; GK-196, GK-213; two theme rows | New evidence | V17 |
+| 2026-12-23 | GF-066 | Explained, not changed | After a comment on the published V17: without qualifying words of Akiko's the frozen rule gives a miss only if the text shows or states that she has learned of the tie, and otherwise no score; three of the twenty test endings had omitted this. A hit shows that she says she had known, noticed or supposed it, and does not by itself prove that she had; what she says of herself, since when, and the other grounds are to be entered apart from the score, and GQ-016 is to be answered from them. Written after V18 had been read by three of its four participants, whose hits the coordinator had seen; no credit for foresight attaches to it ([addition](transactions/GIMAI_TX_V17.md#addition-gf-066-miss-or-not-scored-and-what-a-hit-shows)) |
 
 ## Row history
 
