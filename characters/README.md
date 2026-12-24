@@ -99,6 +99,14 @@ Within each scope, alias identity is the tuple `(folded NFC value, lower-case la
 
 Rows sharing one `character_entity_id` must agree exactly on `preferred_name`, the complete canonicalized `entity_aliases` set, `franchise_id`, and namespace. `subject_aliases` is deliberately row-local and is excluded from entity-drift checks.
 
+### Name evidence and stable identifiers
+
+Apply the [Japanese name evidence rule](../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md#152-knowledge-boundaries-concealment-and-aliases) before new enrollment and when changing an existing record's preferred name, aliases or identity metadata. Use reviewed project name evidence, or independently verify an attributable official naming reference for the relevant continuity; record the actual source locator, edition/track or official URL and status in the existing alias `note`, row `notes` or reviewed project evidence note. A cast list, official profile or publisher listing may establish a naming fact, but cannot qualify analytical enrollment by itself or admit a new narrative source. Keep the original script, the verified kana reading where available, and the project's transliteration as applicable aliases, with adaptation-specific forms scoped to the relevant subject. Do not label a guessed reading, fan spelling or project romanization as official.
+
+For a new permanent ID, prefer the verified official English or Latin-script name when available for the relevant continuity. Otherwise use a consistent, explicitly labeled transliteration of a verified reading. For a genuinely unnamed subject, or where the reading/spelling remains unresolved, use a stable, unambiguous descriptive ASCII slug only when the identity itself is established and the label will not collapse distinct people; otherwise defer enrollment and record the unresolved naming question. Preserve all source-script forms and supported conflicting variants with provenance and scope rather than inventing or conflating identities.
+
+Do not rename or migrate an existing entity/subject ID solely because a better reading or official spelling is found. Use the existing canonicalized entity/subject alias rules to correct supported display metadata; any ID change or identity split/merge requires a separately authorized owner decision. Existing records are not subject to a mass audit or re-romanization: apply the check on new enrollment and substantive name/identity revisions, and surface material discrepancies encountered during ordinary review. No schema change or automated pronunciation inference is required.
+
 ## Repository materialization and curation
 
 The durable repository field is:
