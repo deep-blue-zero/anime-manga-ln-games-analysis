@@ -2,8 +2,8 @@
 
 ## 2026-12-24 — CSV v32 / Interactive Atlas v4
 
-- Publish Elaina (Wandering Witch LN, V01–V08 named chapters) with P7 A5 C5 T3 R5 I5 H4.
-- Publish Saya (Wandering Witch LN, V01–V08) with P7 A4 C5 T3 R4 I4 H3.
+- Publish Elaina (Wandering Witch LN, V01–V08 named chapters) with P7 A5 C5 T2 R5 I5 H4.
+- Publish Saya (Wandering Witch LN, V01–V08) with P6 A4 C5 T3 R4 I3 H3.
 - Refit the PCA and Ward projection over 147 profiles. Among profiles already published, the cluster changes for 0 at k=8, 0 at k=10 and 0 at k=12.
 
 ## 2026-12-24 — CSV v31 / Interactive Atlas v4

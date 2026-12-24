@@ -11,9 +11,9 @@ do_not_use_as_current_authority: false
 
 # Atlas real-browser check
 
-**Passed on 24 December 2026** for dataset v32 and Atlas v4. The SHA-256 of [the tested file](../interactive/atlas.html) is `02a9eae63c6e6ff7401b429a73a71c5060e6fed41cfa3331eedc2c497bf2de53`. This build adds two new profiles, Elaina and Saya (Wandering Witch), and refits the projection over 147 profiles. A changed atlas needs a new check.
+**Passed on 24 December 2026** for dataset v32 and Atlas v4. The SHA-256 of [the tested file](../interactive/atlas.html) is `f945176c8271254b00df6220718d3bbf541e9c26e587ab63bc1ec10031739c27`. This build adds two new profiles, Elaina and Saya (Wandering Witch), and refits the projection over 147 profiles. It replaces an earlier v32 draft in the same PR, whose scores changed after review. A changed atlas needs a new check.
 
-[The browser test](../scripts/check_atlas_browser.js) opened the local file in headless Chrome for Testing 159 (Chrome/159.0.8154.112) on Linux with Node.js 22.24.0, in the scheduled run's cloud environment. It reported no page or console errors and no requests beyond the file itself. After the test, an agent opened the same file in the same browser build through Playwright, selected Elaina, Saya and Rin Shima in turn, and read each primary panel and its neighbor list. That pass also saw no page error and no outside request.
+[The browser test](../scripts/check_atlas_browser.js) opened the local file in headless Chrome for Testing 159 (Chrome/159.0.8154.112) on Linux with Node.js 22.24.0, in the scheduled run's cloud environment. It reported no page or console errors and no requests beyond the file itself. The environment's proxy refused one connection from Chromium's own update service during the run; the page made none. After the test, an agent opened the same file in the same browser build through Playwright, selected Elaina, Saya and Rin Shima in turn, and read each primary panel and its neighbor list. That pass also saw no page error and no outside request.
 
 ## Inherited histories
 
@@ -36,15 +36,15 @@ The release appended two rows. An agent read each primary panel and neighbor lis
 
 | Character | Scores in P A C T R I H order | Regard / structure | Clusters at k = 8, 10, 12 | Nearest neighbors |
 | --- | --- | --- | --- | --- |
-| Elaina (Wandering Witch LN, V01–V08 named chapters) | 7 5 5 3 5 5 4 | 6.0 / 4.0 | 4, 4, 4 | Leen (1.73), Saya (2.00), Kushida Kikyō, Reira Serizawa and Kogane Mochiko (2.24) |
-| Saya (Wandering Witch LN, V01–V08) | 7 4 5 3 4 4 3 | 5.5 / 4.0 | 4, 4, 4 | Leen (1.73), Elaina (2.00), Aragaki Ayase (3.20), Kushida Kikyō and Reira Serizawa (3.32) |
+| Elaina (Wandering Witch LN, V01–V08 named chapters) | 7 5 5 2 5 5 4 | 6.0 / 3.5 | 4, 4, 4 | Leen (2.00), Kogane Mochiko (2.45), Kushida Kikyō (2.83), Aragaki Ayase (2.87), Saya (3.00) |
+| Saya (Wandering Witch LN, V01–V08) | 6 4 5 3 4 3 3 | 5.0 / 4.0 | 4, 4, 4 | Leen (2.24), Elaina (3.00), Aragaki Ayase (3.77), Kushida Kikyō and Reira Serizawa (3.87) |
 
 No profile published earlier changed its cluster label at k = 8, 10 or 12. PCA positions still move slightly because the cohort grew, not because any score changed.
 
 ## Views and controls
 
 - All 48 combinations of projection, color mode, cluster count and unit filter passed. The atlas displayed 132 characters, 7 factions and 8 historical agents, and the marker shapes distinguished the three units.
-- Search found all 47 scoped names. The four-selection screenshot drew radar profiles for Tenma Tsukasa, Leen, Elaina and Saya, with Saya in the primary panel showing P7 A4 C5 T3 R4 I4 H3, Humane 5.5 and Structure 4.0. An agent looked at this screenshot and at the PCA cluster view. The labels of Elaina and Saya overlap in it, because their points are close together.
+- Search found all 47 scoped names. The four-selection screenshot drew radar profiles for Tenma Tsukasa, Leen, Elaina and Saya, with Saya in the primary panel showing P6 A4 C5 T3 R4 I3 H3, Humane 5.0 and Structure 4.0. An agent looked at this screenshot and at the PCA cluster view.
 - The label counts were 0 for none, 4 for selected, 39 for priority and 147 for all.
 
 ## Half points
