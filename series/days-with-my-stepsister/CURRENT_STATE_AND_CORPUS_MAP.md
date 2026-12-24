@@ -56,7 +56,7 @@ Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/da
 
 **SEQUENTIAL_ANALYSIS_LOCK = OPEN; no sequential run is active.** The last one, `GIMAI-RUN-02`, was an editorial repair only and is completed. The owner authorized it on 2026-12-23 to take the first person out of the twenty-one accepted readings. It read no source, admitted no new unit and changed no claim; its bounds V01 to V18 name the readings it reworded, together with the two side stories and the creator commentary ([record](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#editorial-repair-register-of-the-readings)).
 
-**The synthesis run `GIMAI-SYN-01` is active.** The owner authorized it on 2026-12-24. It admits no source and does not move the high-water mark. It begins with an independent audit of the evidence, which is a gate, and goes on to four studies, the character monographs, the relationship studies, the full synthesis and operational models. Its [record](transactions/GIMAI_SYNTHESIS_RUN_01.md) states the evidence basis, the gates and the state of every artifact.
+**The synthesis run `GIMAI-SYN-01` is active.** The owner authorized it on 2026-12-24. It admits no source and does not move the high-water mark. Its gate, an independent [audit of the evidence](audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md), was passed on 2026-12-24; from there it goes on to four studies, the character monographs, the relationship studies, the full synthesis and operational models. Its [record](transactions/GIMAI_SYNTHESIS_RUN_01.md) states the evidence basis, the gates and the state of every artifact.
 
 **The reading run `GIMAI-RUN-01` is completed and stays so.** The continuous sequential reading of V01 through V18, one volume per transaction, has reached its terminal boundary. The committed high-water mark is **V18**. Both side stories and the author's essays in the side volume are read as well. There is no next sequential operation: an open lock authorizes nothing by itself, and a further volume needs a new decision of the owner. V18 is the last volume of this corpus; nothing here says that it is the last of the series. The synthesis run starts from the [handoff](transactions/GIMAI_CHECKPOINT_V18.md#handoff-to-a-synthesis).
 
@@ -67,7 +67,8 @@ Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/da
 3. [Synthesis architecture](GIMAI_SYNTHESIS_ARCHITECTURE.md): what the readings build, who takes part, and when a unit is closed.
 4. [Source inventory and lock](GIMAI_SOURCE_INVENTORY_AND_LOCK.md): witnesses, locators, side-story admission points.
 5. The ledgers needed for the task: [chronology and knowledge](GIMAI_CHRONOLOGY_AND_KNOWLEDGE_LEDGER.md), [character, relationship and voice](GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md), [claims and forecasts](GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md).
-6. [Transaction and readiness register](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md): authorization, decisions, transactions, open obligations.
+6. [Readiness audit](audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md): overtaken statements in the frozen records, verified timeline and table of address, and what a later author must know.
+7. [Transaction and readiness register](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md): authorization, decisions, transactions, open obligations.
 
 ## Accepted units
 

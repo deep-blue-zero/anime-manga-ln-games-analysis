@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Synthesis run GIMAI-SYN-01"
 artifact_id: GIMAI_SYNTHESIS_RUN_01
 artifact_type: transaction_record
-version: "0.1"
+version: "0.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -26,7 +26,7 @@ The owner authorized this run by a written assignment on 2026-12-24. It turns th
 | Evidence snapshot named by the [checkpoint after V18](GIMAI_CHECKPOINT_V18.md#the-evidence-snapshot) | `ebd1b5116a8b834b3809489e00a15ab6808b8ff9` |
 | Admitted after the snapshot | The rewording of the twenty-one readings (`9a089f7fe`, `525546046`; no claim changed), the participants' notes (merge `aa2cd8f56`), the closing of `GIMAI-RUN-02` (`ec5106faf`) |
 | Audited state | `ec5106faf`; its ledgers and claim register are those of the snapshot |
-| Basis for authorship | Set at the audit gate; see [State](#state) |
+| Basis for authorship | The ledgers and the claim register in the commit that adds the accepted [readiness audit](../audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md), with the bounds stated there |
 | Source witnesses | The nineteen EPUBs of the [source lock](../GIMAI_SOURCE_INVENTORY_AND_LOCK.md). All nineteen SHA-256 values were recomputed on 2026-12-24 and agree with it |
 | Method and architecture | [Method](../GIMAI_ANALYTICAL_METHOD.md) 1.4; [architecture](../GIMAI_SYNTHESIS_ARCHITECTURE.md) 1.6 |
 | Governance | `main` at `5ef05f4a5`: handoff contract 1.5 with the impersonal analytical voice (pull request 1076, merged 2026-12-24), initiation policy 1.13 with the monograph standard, generic character reconstruction method |
@@ -40,7 +40,7 @@ Every participant works in a separately initialized context of one model family,
 |---|---|
 | Coordinator | Scope, scheduling, evidence routing, mechanical checks, state, repository. Authors no study, monograph or model |
 | Evidence auditors | Eleven lanes, none of which authors a later artifact. Blind source packets precede the wording of the claims they test |
-| Evidence integrator | The only writer of the shared ledgers during the audit |
+| Evidence integrators | Three, each for its own rows, and a second reader for what they had left open; they hand in exact replacements, which one script enters |
 | Authors | One accountable author for each artifact, working from the source and the audited ledgers |
 | Reviewers | One independent reviewer for each artifact, who chooses diagnostic passages and rival readings from the source before opening the draft |
 | Synthesis principal | A fresh context that has written none of the preceding artifacts |
@@ -60,15 +60,23 @@ Authors and reviewers propose ledger changes; only the integrator of a phase ent
 
 | Phase | Artifact | State | Notes |
 |---|---|---|---|
-| I | Readiness audit | IN_PROGRESS | Eleven lanes dispatched 2026-12-24 |
+| I | Readiness audit | ACCEPTED | Eleven lanes, integration, second reading and two independent reviews, 2026-12-24 ([review](GIMAI_SYN_REVIEW_PHASE_I.md)) |
 | II | Narration, focalization and epistemic asymmetry | PLANNED | |
 | II | Negotiation, family, intimacy and care | PLANNED | |
 | II | Japanese voice and linguistic characterization | PLANNED | |
 | II | Ordinary life, material conditions and social institutions | PLANNED | |
-| III | Monographs: Yuta, Saki, Akiko, Taichi, Maaya, Maru, Shiori, Kozono, Kudo, Ruka, Melissa, Fujinami, Mayu, Kikuchi | PLANNED | Fujinami, Mayu and Kikuchi are reassessed at the audit gate |
+| III | Monographs: Yuta, Saki, Akiko, Taichi, Maaya, Maru, Shiori, Kozono, Kudo, Ruka, Melissa, Fujinami, Mayu, Kikuchi | PLANNED | The fourteen of the assignment. Fujinami, Mayu and Kikuchi were reassessed at the audit gate and confirmed, narrowly |
+| III | Monographs added: Kyoka, Yoshida, Nakamura | PLANNED | Raised at the audit gate; an expansion of the plan, written after the fourteen. One that is not written is listed here as outstanding |
 | IV | Yuta and Saki; Akiko and Taichi; the household; Maaya and Maru; other attachments and boundaries | PLANNED | |
 | V | Full series synthesis | PLANNED | |
 | VI | Models: Yuta, Saki, Akiko, Taichi, Maaya, Maru, Shiori; others only where the evidence supports use | PLANNED | |
+
+## Deviations from the assignment
+
+| Date | Deviation | Ground |
+|---|---|---|
+| 2026-12-24 | Seventeen monographs in place of fourteen, and thirty-four artifacts in place of thirty-one | The audit and its review raised Kyoka, Yoshida and Nakamura ([decision](GIMAI_SYN_REVIEW_PHASE_I.md#qualification)) |
+| 2026-12-24 | The row histories of the claim register and the chronology ledger were divided from them | Size limit of the repository; the owner agreed |
 
 ## Resuming
 
