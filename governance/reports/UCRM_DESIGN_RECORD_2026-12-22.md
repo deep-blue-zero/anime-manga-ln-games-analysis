@@ -1,6 +1,6 @@
-# UCRM v1.0: design record, 2026-12-22, amended 2026-12-23
+# UCRM v1.0: design record, 2026-12-22, amended 2026-12-23 and 2026-12-24
 
-This record explains how the [UCRM specification](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md) came to say what it says. It is a report. It sets no rule and is not evidence about any character. Sections 1 to 6 describe the first version, with later changes noted. Section 7 covers the amendments that followed the external review. Sections 1–10 record the design and tests as of `2f69a79e8`. The [authoring and adoption amendment](#11-authoring-and-adoption-amendment) describes the current proposal and a first pilot. [Section 12](#12-three-local-trials) covers the changes made after three local trials.
+This record explains how the [UCRM specification](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md) came to say what it says. It is a report. It sets no rule and is not evidence about any character. Sections 1 to 6 describe the first version, with later changes noted. Section 7 covers the amendments that followed the external review. Sections 1–10 record the design and tests as of `2f69a79e8`. The [authoring and adoption amendment](#11-authoring-and-adoption-amendment) describes the current proposal and a first pilot. [Section 12](#12-three-local-trials) covers the changes made after three local trials and in the review that followed them.
 
 **Original proposal at `2f69a79e8`.** Approve the specification as the repository's standard for representing reconstruction models that declare it. It binds only those models. It is recommended for a new architecture that includes reconstruction, without obliging one to justify another choice, and optional everywhere else. Short amendments to three governing documents, one template and the routing table register it. No model is converted, no assessment changes, and no tool, schema or CI check is added.
 
@@ -358,3 +358,16 @@ The same amendment settled what "this specification" covers, one name for each d
 A second agent of the same model family then read the amendment against the Mio model and found eight gaps in it. Among them: two different tests for “no rule applies”, a count with no defined basis, limits lost from a packet without a rule, and a scope item whose removal would have widened a rule. All eight were corrected.
 
 A disposable script applied the new rules to the Mio model and passed all 19 cases. The published model and passages digests are unchanged, since the Mio model was not edited. The author wrote the cases.
+
+### Changes on 2026-12-24
+
+**Checking the evidence.** The author wrote another local model outside the repository, of Ayase Saki (*Days with My Stepsister*, the novels). Its first draft passed the structural checks with 31 factual errors. None was traced to a mistake in the project's ledgers or readings, and at least nine contradicted the ledgers. Five of the scenes had no row in the ledger extracts that were compared. The authoring guide now asks for each entry to be compared with the ledgers and readings first, and then with the source. The author's checkers are agents of the same model family. The model has not been compared with any other, so this trial says nothing about whether the format helps.
+
+**Two review findings.** The review of `1f14c0e89` found two gaps in the retrieval rules. Both were confirmed and accepted.
+
+| Finding | Change |
+|---|---|
+| If a rule fitted one of two domains, the packet could omit the beliefs, permissions, abstentions and limits for the other. A domain without a rule had no distance | Coverage is decided for each domain. An uncovered domain brings its own records, with or without a transfer record, and has its own distance. Permission is given for each domain, because one strictest value for the whole packet would let a restriction on one domain close the other. An unknown distance never counts as in range |
+| A `setting` withheld for its date read “not established here”, and the rule stayed unmarked, so it could be used as if it had no limit | The rule carries `BASIS_INCOMPLETE` for that field. It supports a prediction only where the question matches the occasions behind it, and elsewhere a hypothesis. The same holds if no recipient or domain is left. A list that keeps an item needs no mark, because the rule then claims less |
+
+The author added one case that the review did not raise: a domain whose only rule is removed for size is treated as uncovered, and the packet says why. The worked examples include the cases that the review asked for. A disposable script passed 18 of 18 cases for these changes, and the 19 earlier cases still pass. The author wrote the cases and is the only one to have checked these two corrections. The Mio model and its published digests are unchanged.
