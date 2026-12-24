@@ -1,5 +1,13 @@
 # PACTRIH Study Changelog
 
+## 2026-12-24 — CSV v30 / Interactive Atlas v4
+
+- Publish Momoi Airi (Project SEKAI game, main story–EVENT_0222) with P8 A7 C7 T6 R7 I2 H2.
+- Publish Otori Emu (Project SEKAI game, main story–EVENT_0222) with P8 A6 C7 T7 R6 I2 H1.
+- Publish Kusanagi Nene (Project SEKAI game, main story–EVENT_0222) with P8 A7 C7 T4 R6 I2 H1.
+- Publish Tenma Tsukasa (Project SEKAI game, main story–EVENT_0222) with P8 A7 C8 T6 R7 I2 H3.
+- Refit the PCA and Ward projection over 144 profiles. Among profiles already published, the cluster changes for 16 at k=8, 18 at k=10 and 27 at k=12.
+
 ## 2026-12-23 — CSV v29 / Interactive Atlas v4
 
 - Publish Shinonome Akito (Project SEKAI game, main story–EVENT_0222) with P7 A6 C8 T5 R6 I2 H2.
