@@ -20,15 +20,48 @@ Reviewed analysis subjects in the `wandering-witch` namespace of the [Character 
 - Analysis subject ID: `wandering-witch:elaina@light-novel`
 - Series: `wandering-witch`
 - Continuity: `wandering-witch-japanese-light-novels`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `v01-reading`: LIGHT_NOVEL VOLUME: Japanese GA Novel main volume 1 (WW-MAIN-V01) only, read prospectively at the volume boundary. Chapters 2, 4, 10 and 11 count as Elaina's only under the reading's §E 3 identity condition. Main volumes 2–25, the 2014 editions, adaptations and translations are not covered.; continuity `wandering-witch-japanese-light-novels`
+  - `v01-reading`: LIGHT_NOVEL VOLUME: Japanese GA Novel main volume 1 (WW-MAIN-V01), read prospectively at the volume boundary. Chapters 2, 4, 10 and 11 count as Elaina's only under the reading's §E 3 identity condition. Volumes 2–8 are covered by the entries below; main volumes 9–25, the 2014 editions, adaptations and translations are not covered.; continuity `wandering-witch-japanese-light-novels`
+  - `v01-v05-monograph`: LIGHT_NOVEL VOLUME: Character portrait at the WW-MAIN-V05 boundary, covering the named chapters of main volumes 1–5 at the name tier (journey-tier identity not decided). Unnamed narrators enter only as conditional material in its §十三.; continuity `wandering-witch-japanese-light-novels`
+  - `v02-v08-readings`: LIGHT_NOVEL VOLUME: Japanese GA Novel main volumes 2–8 (WW-MAIN-V02 to V08), each read prospectively at its volume boundary. Within each volume, claims are added across chapters only for narrators linked to Elaina at the name tier by the reading's confirmed edges; unnamed-narrator chapters are marked as supplementary. Main volumes 9–25 are not covered.; continuity `wandering-witch-japanese-light-novels`
 - Reviewed current evidence:
   - [`v01-annex-directed-ties` — Elaina: V01 directed relationship rows (WW-REL, §G)](../../series/wandering-witch/registers/WW_MAIN_V01_REGISTER_ANNEX.md#g-%E6%9C%89%E5%90%91%E3%81%AE%E9%96%A2%E4%BF%82ww-rel)
   - [`v01-annex-persona-state` — Elaina: V01 persona and state rows (WW-PS, §F)](../../series/wandering-witch/registers/WW_MAIN_V01_REGISTER_ANNEX.md#f-%E4%BA%BA%E7%89%A9%E3%81%A8%E7%8A%B6%E6%85%8Bww-ps)
   - [`v01-annex-voice-rows` — Elaina: V01 Japanese voice rows (WW-V, §H)](../../series/wandering-witch/registers/WW_MAIN_V01_REGISTER_ANNEX.md#h-%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%AE%E5%A3%B0ww-v)
   - [`v01-reading-character-state` — Elaina: V01 deep reading, person and voice state (§F 1)](../../series/wandering-witch/readings/WW_MAIN_V01_READING.md#f-1-%E3%82%A4%E3%83%AC%E3%82%A4%E3%83%8A)
   - [`v01-reading-voice-map` — Elaina: V01 deep reading, map of the narrating voice (§F 7)](../../series/wandering-witch/readings/WW_MAIN_V01_READING.md#f-7-%E5%A3%B0%E3%81%AE%E8%A6%8B%E5%8F%96%E3%82%8A%E5%9B%B3)
+  - [`v02-reading-narrator-state` — Elaina: V02 deep reading, narrator and person state (§F 語り手 (the narrator))](../../series/wandering-witch/readings/WW_MAIN_V02_READING.md#%E8%AA%9E%E3%82%8A%E6%89%8B)
+  - [`v03-reading-narrator-state` — Elaina: V03 deep reading, narrator and person state (§F 語り手 (the narrator))](../../series/wandering-witch/readings/WW_MAIN_V03_READING.md#%E8%AA%9E%E3%82%8A%E6%89%8B)
+  - [`v04-reading-narrator-state` — Elaina: V04 deep reading, narrator and person state (§F 語り手 (the narrator))](../../series/wandering-witch/readings/WW_MAIN_V04_READING.md#%E8%AA%9E%E3%82%8A%E6%89%8B)
+  - [`v05-reading-narrator-state` — Elaina: V05 deep reading, narrator and person state (§F 語り手（イレイナ、名のある五つの章）)](../../series/wandering-witch/readings/WW_MAIN_V05_READING.md#%E8%AA%9E%E3%82%8A%E6%89%8B%E3%82%A4%E3%83%AC%E3%82%A4%E3%83%8A%E5%90%8D%E3%81%AE%E3%81%82%E3%82%8B%E4%BA%94%E3%81%A4%E3%81%AE%E7%AB%A0)
+  - [`v06-reading-narrator-state` — Elaina: V06 deep reading, narrator and person state (§F 1 イレイナ)](../../series/wandering-witch/readings/WW_MAIN_V06_READING.md#f-1-%E3%82%A4%E3%83%AC%E3%82%A4%E3%83%8A)
+  - [`v07-reading-narrator-state` — Elaina: V07 deep reading, narrator and person state (§F 1 イレイナ)](../../series/wandering-witch/readings/WW_MAIN_V07_READING.md#f-1-%E3%82%A4%E3%83%AC%E3%82%A4%E3%83%8A)
+  - [`v08-reading-narrator-state` — Elaina: V08 deep reading, narrator and person state (§F 1 イレイナ)](../../series/wandering-witch/readings/WW_MAIN_V08_READING.md#f-1-%E3%82%A4%E3%83%AC%E3%82%A4%E3%83%8A)
+  - [`ww-sub-001-monograph` — Elaina: character portrait WW-SUB-001 at the WW-MAIN-V05 boundary](../../series/wandering-witch/studies/subjects/WW-SUB-001_MONOGRAPH.md)
+
+<a id="saya"></a>
+
+### Saya
+
+- Entity ID: `wandering-witch:saya`
+- Entity aliases:
+  - 炭の魔女 (ja, ALTERNATIVE) — Witch name from V02 chapter 8 (portrait WW-SUB-002 §1).
+  - サヤ (ja, ORIGINAL_SCRIPT) — Name as the text establishes it (self-introduction, V01 chapter 1; persona ledger WW-SUB-002). The romanization Saya is the project's own (V07 reading).
+
+#### Subject: Wandering Witch Japanese light novels
+
+- Analysis subject ID: `wandering-witch:saya@light-novel`
+- Series: `wandering-witch`
+- Continuity: `wandering-witch-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v01-v05-monograph`: LIGHT_NOVEL VOLUME: Character portrait at the WW-MAIN-V05 boundary, covering her appearances in main volumes 1–5 (V01 ch. 1, V02 ch. 8, V03 ch. 12–13, V04 ch. 2–3, V05 ch. 9). Main volumes 6–25, the 2014 editions, adaptations and translations are not covered.; continuity `wandering-witch-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ww-sub-002-monograph` — Saya: character portrait WW-SUB-002 at the WW-MAIN-V05 boundary](../../series/wandering-witch/studies/subjects/WW-SUB-002_MONOGRAPH.md)
