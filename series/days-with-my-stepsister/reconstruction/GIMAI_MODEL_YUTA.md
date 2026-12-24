@@ -27,7 +27,7 @@ continuity: "light novel, main line; first-person sections by Yuta, sections by 
 source_boundary: "V01-V18; AD admitted by the assignment, not read again for this model (section 15)"
 temporal_boundary: "V01-003 (an evening before 2020-06-07) to V18-010 (after 2023-10-12)"
 basis_commit: ebd1b5116a8b834b3809489e00a15ab6808b8ff9
-model_version: "1.1"
+model_version: "1.2"
 inspection_lanes: [Japanese prose, accepted monographs and studies of this series, readiness audit]
 excluded_evidence: "anime, manga, web and YouTube material, translations, outside commentary; the author's essays and afterwords (creator statements); the full synthesis (in review when this was written, not opened)"
 ```

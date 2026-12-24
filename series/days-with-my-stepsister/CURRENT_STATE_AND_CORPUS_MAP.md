@@ -56,7 +56,7 @@ Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/da
 
 **SEQUENTIAL_ANALYSIS_LOCK = OPEN; no sequential run is active.** The last one, `GIMAI-RUN-02`, was an editorial repair only and is completed. The owner authorized it on 2026-12-23 to take the first person out of the twenty-one accepted readings. It read no source, admitted no new unit and changed no claim; its bounds V01 to V18 name the readings it reworded, together with the two side stories and the creator commentary ([record](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#editorial-repair-register-of-the-readings)).
 
-**The synthesis run `GIMAI-SYN-01` is active.** The owner authorized it on 2026-12-24. It admits no source and does not move the high-water mark. Its gate, an independent [audit of the evidence](audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md), was passed on 2026-12-24. The four studies, the seventeen character monographs, the five relationship studies and the full synthesis listed below are accepted; of the seven operational models three are accepted and four are in work. Its [record](transactions/GIMAI_SYNTHESIS_RUN_01.md) states the evidence basis, the gates and the state of every artifact.
+**The synthesis run `GIMAI-SYN-01` is active.** The owner authorized it on 2026-12-24. It admits no source and does not move the high-water mark. Its gate, an independent [audit of the evidence](audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md), was passed on 2026-12-24. The four studies, the seventeen character monographs, the five relationship studies and the full synthesis listed below are accepted; of the seven operational models four are accepted and three are in work. Its [record](transactions/GIMAI_SYNTHESIS_RUN_01.md) states the evidence basis, the gates and the state of every artifact.
 
 **The reading run `GIMAI-RUN-01` is completed and stays so.** The continuous sequential reading of V01 through V18, one volume per transaction, has reached its terminal boundary. The committed high-water mark is **V18**. Both side stories and the author's essays in the side volume are read as well. There is no next sequential operation: an open lock authorizes nothing by itself, and a further volume needs a new decision of the owner. V18 is the last volume of this corpus; nothing here says that it is the last of the series. The synthesis run starts from the [handoff](transactions/GIMAI_CHECKPOINT_V18.md#handoff-to-a-synthesis).
 
@@ -112,6 +112,7 @@ Models for answering how a person would act or speak in a dated state, with rule
 | Person | Model | States |
 |---|---|---|
 | Yuta | [GIMAI_MODEL_YUTA](reconstruction/GIMAI_MODEL_YUTA.md) | Fourteen, June 2020 to October 2023 |
+| Saki | [GIMAI_MODEL_SAKI](reconstruction/GIMAI_MODEL_SAKI.md) | Fifteen, June 2020 to October 2023 |
 | Akiko | [GIMAI_MODEL_AKIKO](reconstruction/GIMAI_MODEL_AKIKO.md) | Five, June 2020 to August 2023 |
 | Taichi | [GIMAI_MODEL_TAICHI](reconstruction/GIMAI_MODEL_TAICHI.md) | Six, June 2020 to August 2023 |
 

@@ -27,7 +27,7 @@ continuity: "light novel, main line; seen in sections told by Yuta and by Saki; 
 source_boundary: "V01-V18; AD searched, does not name her"
 temporal_boundary: "V01-003 (an evening before 2020-06-07) to V18-009 (evening of 2023-08-07)"
 basis_commit: ebd1b5116a8b834b3809489e00a15ab6808b8ff9
-model_version: "1.1"
+model_version: "1.2"
 inspection_lanes: [Japanese prose, accepted monograph and studies of this series, ledgers, readiness audit]
 excluded_evidence: "anime, manga, web and YouTube material, translations, outside commentary; the author's essays and afterwords (creator statements)"
 ```

@@ -27,7 +27,7 @@ continuity: "light novel, main line; seen by Yuta and by Saki, never by himself"
 source_boundary: "V01-V18; the two AD stories in scope (S14, S16) do not name him"
 temporal_boundary: "V01-003 (an evening before 2020-06-07) to V18-009 (morning of 2023-08-07); one later glimpse, V18-010-P4"
 basis_commit: 74e254ea02d8d645957056684b74b6dadc30c639
-model_version: "1.1"
+model_version: "1.2"
 inspection_lanes: [Japanese prose, accepted monograph and studies of this series, ledgers, readiness audit]
 excluded_evidence: "anime, manga, web and YouTube material, translations, outside commentary; essays and afterwords; the model of Akiko (not opened)"
 ```
