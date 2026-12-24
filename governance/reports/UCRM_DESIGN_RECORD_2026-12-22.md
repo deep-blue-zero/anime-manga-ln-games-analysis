@@ -357,4 +357,4 @@ The same amendment settled what "this specification" covers, one name for each d
 
 A second agent of the same model family then read the amendment against the Mio model and found eight gaps in it. Among them: two different tests for “no rule applies”, a count with no defined basis, limits lost from a packet without a rule, and a scope item whose removal would have widened a rule. All eight were corrected.
 
-A disposable script applied the new rules to the Mio model and passed all 18 cases. The published model and passages digests are unchanged, since the Mio model was not edited. The author wrote the cases.
+A disposable script applied the new rules to the Mio model and passed all 19 cases. The published model and passages digests are unchanged, since the Mio model was not edited. The author wrote the cases.

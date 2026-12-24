@@ -637,7 +637,7 @@ Identify the model and query, then give the qualifying state and profile, releva
 
 Beside each rule, name the occasions that it rests on and give their number: the scenes, up to S and shown by C, in which the character does what the rule’s summary says. Several entries from one scene count once. An entry cited only for a consequence, an error or an exception does not count. List an occasion that falls after S separately, as later than S.
 
-**No rule applies** when none is returned for the question, or when every rule returned carries `KNOWLEDGE_NOT_HELD`, `OUTSIDE_STATED_STATE`, `NO_TRANSFER_RECORD` or `UNPLACED`. Say so, and keep any marked rule with its mark. Start from the beliefs, dispositions, motives and appraisals that the state names in `about`, with any others in force that bear on the question. Test permissions, abstentions and limits against the question’s domain and the persons present, because there is no rule to lead to them. If none matches, use the default permissions (Section 18.4).
+**No rule applies** when none is returned for the question, or when every rule returned carries `KNOWLEDGE_NOT_HELD`, `OUTSIDE_STATED_STATE` or `UNPLACED`, or carries `NO_TRANSFER_RECORD` for every domain of the question. A rule that fits one of two domains does apply, to that one. Say so, and keep any marked rule with its mark. Start from the beliefs, dispositions, motives and appraisals that the state names in `about`, with any others in force that bear on the question. Test permissions, abstentions and limits against the question’s domain and the persons present, because there is no rule to lead to them. If none matches, use the default permissions (Section 18.4).
 
 ### 17.5 Two audiences
 
