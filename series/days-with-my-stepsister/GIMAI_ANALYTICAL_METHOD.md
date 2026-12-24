@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Analytical Method"
 artifact_id: GIMAI_ANALYTICAL_METHOD
 artifact_type: analytical_method
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -108,7 +108,7 @@ Readings are written in English. Interpretation works from the Japanese text, an
 12. Dispositions of earlier claims and forecasts.
 13. Exit freeze and limits.
 
-A reading is an argument supported by evidence, not a chapter recap. From V12 it is written in clear academic prose under the whole of [section 15 of the handoff contract](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md): it says what the text shows, who perceives or reports it, and how that supports the interpretation. It never narrates an inferred feeling as an observed event.
+A reading is an argument supported by evidence, not a chapter recap. From V12 it is written in clear academic prose under the whole of [section 15 of the handoff contract](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md): it says what the text shows, who perceives or reports it, and how that supports the interpretation. It never narrates an inferred feeling as an observed event. It does not speak in the first person: its subject is the text, the evidence or the interpretation, not the analyst.
 
 ## 13. Completion
 
@@ -120,3 +120,4 @@ A unit is complete when every spine member is accounted for, the whole narrative
 - 1.1, 2026-12-22: section 1 gains the rule on writing that appears only inside an illustration. It arose from a page in V03 and was worded after that page had been seen, so it applies from V04.
 - 1.2, 2026-12-23: English becomes the primary language of the readings, at the owner's direction (section 12). Version 1.1 had prescribed Japanese prose with a short English orientation.
 - 1.3, 2026-12-23: sections 10, 12 and 13 adopt the analytical writing conventions of section 15 of the handoff contract (version 1.4), at the owner's direction, in force from V12, which was still awaiting acceptance. The accepted readings and records of V01 to V11 and of the side story `AD-S14` are not rewritten.
+- 1.4, 2026-12-23: at the owner's direction no reading, study or synthesis speaks in the first person, and all accepted readings, those of V01 to V11 and `AD-S14` included, were reworded accordingly ([record](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#editorial-repair-register-of-the-readings)). Section 10 now says so.
