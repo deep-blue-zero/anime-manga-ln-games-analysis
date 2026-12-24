@@ -2,16 +2,16 @@
 title: Manga / Anime Analytical Handoff and Integration Contract
 artifact_id: MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT
 artifact_type: analytical_handoff_integration_contract
-version: "1.5"
+version: "1.6"
 status: canonical
 scope: cross-session analytical transfer, evidence-state preservation, receipt, integration acceptance, and analytical language, quotation, register and referential clarity
 created: 2026-09-13
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 maintainer: ChatGPT + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 canonical_home: governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md
-drafted_against_commit: aa2cd8f56db10adada0fa510fbabf0e61c289f4c
+drafted_against_commit: 3b16421dec2d0f8dc91088c981791eb87b348dc9
 supersedes: null
 superseded_by: null
 ---
@@ -223,6 +223,12 @@ A source-facing reconstruction may keep an initially unnamed figure unnamed when
 
 Do not resolve an identity the evidence treats as inference; keep it marked as inference. Do not invent names for unnamed characters. Do not replace an alias before the identity relationship is established at the relevant boundary. Do not expose a secret identity in a passage meant to preserve first-encounter knowledge. Do not conflate characters who occupy similar roles. Preserve meaningful changes of name, title or persona. Do not give a character, or an earlier passage, knowledge that arrives only later. Intentional anonymity, mistaken identity and concealment are narrative phenomena, not prose defects.
 
+**Japanese name readings and official spellings.** Treat the written name, its Japanese reading, and its official Latin-script or English spelling as separate, evidence-bearing facts. For each newly introduced or substantively revised name, preserve the original script exactly as attested; verify the kana reading using source furigana/ruby, an attributable official Japanese name/profile listing, or an unambiguous spoken identification of that same person in authorized material. An ordinary kanji reading, dictionary, automated transcription, fan database, or model inference is not proof of a personal-name reading. A spoken witness establishes only what can actually be heard and attributed, not the spelling by itself.
+
+Prefer an official English or Latin-script spelling verified for the applicable work, medium, continuity and edition (for example, the licensed light-novel spelling for that light-novel subject). An approved verified kana reading may be romanized consistently when no official spelling is verified; label it as project transliteration, not official localization. Record the forms, whether each is verified, transliterated, disputed or unknown, and an exact source locator or attributable official metadata reference in the existing project name/identity ledger, reading or acceptance record. Official naming metadata establishes only the named form, not narrative admission, identity across adaptations or any new character fact. Do not acquire otherwise unauthorized sources, consult future narrative material to settle a prospective name, or silently resolve conflicting readings/spellings. Preserve disagreements with source/continuity qualifiers and use the source-script name or an unambiguous descriptive reference while unresolved. A descriptive reference is not an invented name.
+
+Keep established identities and their identifiers stable; apply the registry-specific rules in [Character discovery: name evidence](../../characters/README.md#name-evidence-and-stable-identifiers). If a spelling or reading correction changes identity or attribution, use the substantive correction route rather than an editorial substitution.
+
 ### 15.3 Attribution
 
 A reader should be able to tell which named person acted, who observed it, who formed a belief or inference, who spoke and who received the communication, who was affected by a decision, and whether an invoked title matters to the interpretation. Avoid sequences in which one descriptor, such as the girl, the teacher or the prince, could refer to different people without an explicit transition. A causal sentence must keep its actual agent.
@@ -242,7 +248,7 @@ Where existing authority and protections permit the edit, a repair that only res
 Before semantic acceptance, authority promotion, or integration of substantial analytical prose, perform a bounded editorial check. Include the following name-and-reference check and review the same sample against sections 15.7–15.10.
 
 1. Sample the introduction or synopsis, at least one substantial middle section, and the concluding synthesis or exit state. For long, character-intensive documents, extend the sample to every major relationship and any section where actors could be confused.
-2. Ask: are known people consistently identifiable; are titles serving a purpose; is anyone reduced to a recurring archetype or functional label; are pronouns unambiguous; is concealment preserved where the source requires it; are speaker, thinker and recipient correctly attributed; does each description respect its knowledge boundary?
+2. Ask: are known people consistently identifiable; are titles serving a purpose; is anyone reduced to a recurring archetype or functional label; are pronouns unambiguous; is concealment preserved where the source requires it; are speaker, thinker and recipient correctly attributed; does each description respect its knowledge boundary? For newly introduced or substantively revised Japanese names, check the recorded original form, reading, official spelling or labeled transliteration, source locator, and unresolved status against section 15.2; a name is not verified merely by repeated use.
 3. Classify material name and reference findings as `JUSTIFIED_ROLE_REFERENCE`, `SOURCE_REQUIRED_ANONYMITY`, `KNOWLEDGE_BOUNDARY_REQUIRED`, `UNNECESSARY_GENERICIZATION`, `AMBIGUOUS_REFERENT` or `INCORRECT_IDENTITY_OR_ATTRIBUTION`, and repair only supported defects.
 4. Check the language of exposition and the register appropriate to the artifact, including the prohibition on first-person analytical narration in section 15.9. Distinguish analyst self-reference from attributed quotations and necessary operational provenance; verify that any editorial conversion preserves the strength and basis of the claim. Can a reader identify the evidence for each consequential inference in the sample? Include a quotation and its English rendering if present, extending the sample as needed. Check accuracy, attribution and any ambiguity that affects the argument. Section 11's source verification requirements still apply.
 5. Record the sampled scope, material findings and their disposition in the existing producer closeout, acceptance or integration record. Use the classifications in step 3 for name and reference findings only. Describe other issues in plain language. Correct material departures before acceptance or record the affected work as pending.
@@ -284,6 +290,10 @@ Source transcripts, raw evidence fields, machine syntax and creative passages re
 This amendment requires no retrospective conversion and grants no edit authority. Respect section 15.5 and all existing freezes. In separately authorized translations, preserve claims, uncertainty, dissent, evidence locators and the original knowledge boundary. Record substantive reinterpretation separately under section 7 and the applicable correction procedure.
 
 ## Changelog
+
+### v1.6 - 2026-12-24 - Japanese name evidence
+
+Adds source-bound verification of Japanese names, readings and official spellings to section 15.2 and its existing editorial acceptance check. Preserves stable IDs, knowledge boundaries, disputed forms and frozen artifacts; no retrospective conversion or source admission is authorized.
 
 ### v1.5 - 2026-12-23 - Impersonal analytical voice
 
