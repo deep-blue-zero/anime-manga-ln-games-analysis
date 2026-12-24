@@ -2,7 +2,7 @@
 title: "Wandering Witch — Analytical Method"
 artifact_id: WW_ANALYTICAL_METHOD
 artifact_type: analytical_method
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +11,7 @@ authority_generation: WW-INITIAL
 authority_scope: "INITIAL method rules and attributed source metadata only; no literary findings"
 source_boundary: "Design boundary: Japanese main volumes 01–25 plus separate 2014 Upper and Lower editions; this document admits no narrative and records no findings"
 created: 2026-11-07
-last_updated: 2026-12-11
+last_updated: 2026-12-23
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -53,7 +53,11 @@ The deterministic route of this section is written in one fixed grammar, defined
 
 In analytical prose the brackets `「…」` and `『…』` are reserved for quotations from the source, and every such span is immediately followed by its locator. Terms, concepts, emphasis and titles use `〈…〉`, so that a quotation whose locator is missing can be found mechanically. The outer bracket pair is the analyst's wrapper and is not part of the matched text. The sentence that introduces a quotation says whether the words are narration, a person's speech or a person's thought, and whose. `（中略）` marks an omission. A locator without a quotation is a paraphrase pointer. A quotation is `EXACT_VERIFIED` only after a mechanical second retrieval finds it in the cited blocks of the locked witness; until then it is a `WORKING_TRANSCRIPTION`. An image is cited by its member path and, where relevant, the block where it is placed.
 
+*The next paragraph governed the work accepted before 2026-12-23 and stays as its record. Its first sentence, and its sentence on gloss alternatives, are replaced by the amendment below; its safeguards against supplied subjects stand.*
+
 Analytical prose for this project is written in Japanese: readings, annex rows, contributions, checkpoints, studies and monographs. The safeguards of this section apply to a Japanese paraphrase exactly as they apply to an English gloss. A paraphrase must not erase ambiguity over who speaks, knows, judges or acts: whenever the analyst supplies a subject, agent, speaker or thinker that the Japanese leaves unstated, the paraphrase marks it as supplied and gives the competing parse where one exists. Where a schema asks for gloss alternatives, the equivalent in Japanese prose is the set of alternative readings of the cited wording. An English gloss, if one is ever used for a bounded purpose, stays distinguished from exact wording as before. Controlled vocabulary, record identifiers, front-matter keys and the governing documents themselves stay in their defined English forms so that validators and later readers find them.
+
+*Amendment of 2026-12-23, on the owner's instruction (`WW-GR-0006`).* From `WW-MAIN-V07` analytical prose is written in English under sections 15.6 to 15.10 of the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md). The source is inspected in Japanese as before. A direct quotation gives the Japanese, then at once an English translation in parentheses, then the locator: `「…」 (“…”) 〔V07 s009.b0012〕`. The quotation is what is verified; the translation is the analyst's and proves nothing by itself. The safeguards of this section apply to a translation and to an English paraphrase: English must name subjects that Japanese leaves out, so a supplied subject, agent, speaker or thinker is marked as supplied wherever it bears on a claim, with the competing parse where one exists. Where an interpretation turns on register, a form of address, wordplay or an omission, the text says what the translation loses. The marks of this section keep their use: `「…」` and `『…』` for located source quotations, `〈…〉` for Japanese terms, titles and concepts, glossed in English at the first use. Names stay in the canonical form of the persona ledger, with a reading in Latin letters at the first mention.
 
 ## 4. First read the local narrative in depth
 
@@ -159,3 +163,4 @@ Every analyst who reads an admitted unit is a model or person who may already kn
 | 1.1 | 2026-11-13, metadata synchronized 2026-11-14 | Current-unit story synopsis contract in section 9 |
 | 1.2 | 2026-11-17 | Independent reading and challenge responsibility in section 9 |
 | 1.3 | 2026-12-11 | Section 3: locator grammar, quotation brackets reserved for source quotations, and Japanese as the analytical language, with the ambiguity safeguard extended to Japanese paraphrase. Section 8: the edition rule made unconditional and a dated note on the archived copies. Section 11: the exposure declaration. Lock statements moved to the entrypoint. Assertion classes and output responsibilities are unchanged. Replaced sentences are kept verbatim in the project changelog |
+| 1.4 | 2026-12-23 | Section 3: English analytical prose with translated quotations from `WW-MAIN-V07`, on the owner's instruction (`WW-GR-0006`); the earlier language paragraph kept as the record of the accepted work |
