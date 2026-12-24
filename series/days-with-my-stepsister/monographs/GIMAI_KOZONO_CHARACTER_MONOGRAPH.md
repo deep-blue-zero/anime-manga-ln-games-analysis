@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Erina Kozono: Being Liked as Work"
 artifact_id: GIMAI_KOZONO_CHARACTER_MONOGRAPH
 artifact_type: character_monograph
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -46,7 +46,7 @@ At lunch Kozono notices an oddity. Saki says of her lunch that "family" made it,
 
 Saki judges in this hour that the girl closes in 「仲良くなれなきゃ死んじゃうって勢いで」 ("as if she'd die if she couldn't make friends") and does not seem to look at the other person 〔V09-005-P281〕. The first half comes close to what Kozono will say in earnest. The second is contradicted within minutes. Kozono looks up from her lunch and asks whether she has been a nuisance and whether she should not have asked about the family 〔V09-005-P285–P288〕, and Saki has to note that the girl is in a way perceptive 〔V09-005-P289〕. On being told that Saki does not like such talk, she promises to leave it 〔V09-005-P291〕, and keeps to it. On going back to work she says Ayase-san instead of Saki-senpai 〔V09-005-P297〕.
 
-The reason for the change of name is not given, and Saki puzzles over it after work 〔V09-005-P376–P378〕. By the following weeks Saki has noticed that the newcomer keeps a distance on purpose, and puts it down to her own coolness 〔V09-013-P274〕. Kozono's own later word agrees with her: she had come to believe that Ayase-san disliked her 〔V10-012-P217〕. These first weeks show the whole movement of the manner. She comes very near, very fast; when she sees that it is unwelcome she apologizes, stops, and takes herself back further than she was asked to.
+The reason for the change of name is not given, and Saki puzzles over it after work 〔V09-005-P376–P378〕. On July 22 Saki has the impression that the newcomer has lately been keeping a distance on purpose, and supposes that her own uneasiness with the girl is the cause 〔V09-013-P274〕. Kozono's own later word agrees with her: she had come to believe that Ayase-san disliked her 〔V10-012-P217〕. These first weeks show the whole movement of the manner. She comes very near, very fast; when she sees that it is unwelcome she apologizes, stops, and takes herself back further than she was asked to.
 
 ## What she says of herself
 

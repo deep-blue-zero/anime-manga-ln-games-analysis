@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Who Tells, What Goes Unsaid, and What Can Be Known"
 artifact_id: GIMAI_SPECIALIST_NARRATION_FOCALIZATION_AND_EPISTEMIC_ASYMMETRY
 artifact_type: specialist_synthesis
-version: "1.4"
+version: "1.5"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -162,7 +162,7 @@ V14 gives her sections again, but the turning point of the volume, April 30, is 
 
 From V15 the shares are even enough that one may forget how the turning points are divided. Yuta alone tells September 28 of V04, April 30 of V14, the evening with Kozono, December 2 of V17, on which Akiko announces her pregnancy, and August 5 of V18, when he speaks to her of marriage. Saki alone tells June 1 of V08 as far as the new names go, and August 7 of V18. The consequence for August is severe. On August 5 her answer is reported and her trembling is reported 〔V18-008-P427、V18-008-P448、V18-008-P508〕; what went through her mind is not. On August 7 Yuta argues with Akiko in a way that Saki finds unlike him 〔V18-009-P306–P309〕, and she sees 「怒りを押し殺したような目」 ("eyes that seem to be holding down anger") 〔V18-009-P310〕. She connects this with his mother's leaving and calls it perhaps the one sore point he has 〔V18-009-P316–P319〕. That is her explanation. It fits what he says 〔V18-009-P314〕 and what he had thought in July 〔V18-007-P107–P109〕, but he gives no account of that evening himself.
 
-The calls go one step further. There are only words and, for silence, rows of dots. In the first call after his move she says that the corridor has grown long 〔V16-007-P22–P24〕, he does not answer 〔V16-007-P25〕, and she has to ask what his silence means 〔V16-007-P26〕. In December of V17 he starts a sentence about her, breaks off and asks after her mother instead 〔V17-005-P36–P40〕. The reader is for a few pages where the two now are themselves: with a voice and no face. No inner state should be assigned to a pause in a call unless a neighbouring section supports it.
+The calls go one step further. There are only words and, for silence, rows of dots. In the first recorded call after his move she says that the corridor has grown long 〔V16-007-P22–P24〕, he does not answer 〔V16-007-P25〕, and she has to ask what his silence means 〔V16-007-P26〕. In December of V17 he starts a sentence about her, breaks off and asks after her mother instead 〔V17-005-P36–P40〕. The reader is for a few pages where the two now are themselves: with a voice and no face. No inner state should be assigned to a pause in a call unless a neighbouring section supports it.
 
 ## 9. What stays outside, and what the reader is led to believe
 

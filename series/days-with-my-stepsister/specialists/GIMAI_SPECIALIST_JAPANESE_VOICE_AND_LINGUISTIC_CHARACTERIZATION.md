@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Japanese Voice and Linguistic Characterization"
 artifact_id: GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION
 artifact_type: specialist_synthesis
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -146,7 +146,7 @@ At the points of decision his syntax changes. The first declaration, on Septembe
 
 ### 4.2 Saki: the label, the bargain and the voice in the diary
 
-Saki's typical sentence names a thing and stops. In the first call after he has moved out she hears what he had for supper and says 「栄養……」 ("Nutrition ...") 〔V16-007-P12〕, then 「野菜」 ("Vegetables") 〔V16-007-P14〕, and then checks washing, drying and taking in as separate items 〔V16-007-P32–P36〕. When feelings are to be discussed she treats them in the same way. In the conversation that follows his first declaration she goes through the points as at a meeting: 「続き。私は浅村くんが他の女の子と仲良くしていたら嫉妬するし」 ("Next. If you are friendly with other girls I get jealous, and ...") 〔V04-015-P164〕, and closes the point with a question, これは、どう？ ("How about this one?"). The dryness is not a lack of feeling, since the content of the list is jealousy. The list is the means by which she can say it.
+Saki's typical sentence names a thing and stops. In the first recorded call after he has moved out she hears what he had for supper and says 「栄養……」 ("Nutrition ...") 〔V16-007-P12〕, then 「野菜」 ("Vegetables") 〔V16-007-P14〕, and then checks washing, drying and taking in as separate items 〔V16-007-P32–P36〕. When feelings are to be discussed she treats them in the same way. In the conversation that follows his first declaration she goes through the points as at a meeting: 「続き。私は浅村くんが他の女の子と仲良くしていたら嫉妬するし」 ("Next. If you are friendly with other girls I get jealous, and ...") 〔V04-015-P164〕, and closes the point with a question, これは、どう？ ("How about this one?"). The dryness is not a lack of feeling, since the content of the list is jealousy. The list is the means by which she can say it.
 
 The second habit is the balance sheet. She dislikes a favor without a return and says so in words of fairness: 「あんまりもらいっぱなしっていうのもアンフェアだよね」 ("It isn't fair if I only ever receive") 〔V01-005-P506〕. The words ずるい and フェア in her mouth are treated in section 6. The third is a humor that arrives without any sign. The corridor of the flat has become 「無駄に長い」 ("needlessly long") since he left 〔V16-007-P22〕; on first hearing, in August, the nickname that a friend has made from 浅村, she takes its first syllables for 朝, "morning", and goes on through the day, 「アサムー、ヒルムー、ヨルムー……」 ("Morning-moo, noon-moo, night-moo ...") 〔V16-006-P161〕; when they begin their life in a shared flat she declares that this is a 義婚生活, a "marriage-in-law life", by exchanging one character of the title word 義妹生活 〔V18-010-P39–P42〕. Yuta is taken by surprise each time 〔V16-007-P23、V16-006-P162–P163、V18-010-P41〕.
 
