@@ -56,7 +56,7 @@ Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/da
 
 **SEQUENTIAL_ANALYSIS_LOCK = OPEN; no sequential run is active.** The last one, `GIMAI-RUN-02`, was an editorial repair only and is completed. The owner authorized it on 2026-12-23 to take the first person out of the twenty-one accepted readings. It read no source, admitted no new unit and changed no claim; its bounds V01 to V18 name the readings it reworded, together with the two side stories and the creator commentary ([record](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#editorial-repair-register-of-the-readings)).
 
-**The synthesis run `GIMAI-SYN-01` is active.** The owner authorized it on 2026-12-24. It admits no source and does not move the high-water mark. Its gate, an independent [audit of the evidence](audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md), was passed on 2026-12-24. The four studies, the seventeen character monographs and the five relationship studies listed below are accepted; the full synthesis and operational models follow. Its [record](transactions/GIMAI_SYNTHESIS_RUN_01.md) states the evidence basis, the gates and the state of every artifact.
+**The synthesis run `GIMAI-SYN-01` is active.** The owner authorized it on 2026-12-24. It admits no source and does not move the high-water mark. Its gate, an independent [audit of the evidence](audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md), was passed on 2026-12-24. The four studies, the seventeen character monographs, the five relationship studies and the full synthesis listed below are accepted; operational models follow. Its [record](transactions/GIMAI_SYNTHESIS_RUN_01.md) states the evidence basis, the gates and the state of every artifact.
 
 **The reading run `GIMAI-RUN-01` is completed and stays so.** The continuous sequential reading of V01 through V18, one volume per transaction, has reached its terminal boundary. The committed high-water mark is **V18**. Both side stories and the author's essays in the side volume are read as well. There is no next sequential operation: an open lock authorizes nothing by itself, and a further volume needs a new decision of the owner. V18 is the last volume of this corpus; nothing here says that it is the last of the series. The synthesis run starts from the [handoff](transactions/GIMAI_CHECKPOINT_V18.md#handoff-to-a-synthesis).
 
@@ -104,6 +104,10 @@ Self-contained portraits as of V18, each readable without another file. The [rec
 | [Kyoka Mizukami](monographs/GIMAI_KYOKA_CHARACTER_MONOGRAPH.md) | Names for everybody; readiness to apologize, and habits that stay |
 | [Masaya Yoshida](monographs/GIMAI_YOSHIDA_CHARACTER_MONOGRAPH.md) | Wishes said aloud, and the one thing left unsaid |
 | [Hironobu Nakamura](monographs/GIMAI_NAKAMURA_CHARACTER_MONOGRAPH.md) | The loud adviser who shares his table; signs read, causes missed |
+
+## Accepted full synthesis
+
+[A Greeting and the Right to Refuse](synthesis/GIMAI_SERIES_SYNTHESIS.md) argues one reading of V01 to V18 and AD, weighs its rivals, and answers the seven questions of the V18 checkpoint. It can be read without another file ([record of the reviews](transactions/GIMAI_SYN_REVIEW_PHASE_V.md)).
 
 ## Accepted relationship studies
 

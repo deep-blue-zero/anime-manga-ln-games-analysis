@@ -46,6 +46,7 @@ do_not_use_as_literary_evidence: true
 | G-09 | 2026-12-24 | Phase II of GIMAI-SYN-01 closed: the four specialist studies are accepted after one independent [review](transactions/GIMAI_SYN_REVIEW_PHASE_II.md) each, revision and recheck; what they found is entered in the ledgers | Coordinator, on the reviewers' judgment |
 | G-10 | 2026-12-24 | Phase III of GIMAI-SYN-01 closed: seventeen character monographs are accepted after independent [review](transactions/GIMAI_SYN_REVIEW_PHASE_III.md), revision and recheck, with separate results for self-containment and fidelity; what they found is entered in the ledgers | Coordinator, on the reviewers' judgment |
 | G-11 | 2026-12-24 | Phase IV of GIMAI-SYN-01 closed: five relationship studies are accepted after independent [review](transactions/GIMAI_SYN_REVIEW_PHASE_IV.md), revision and recheck, with separate results for self-containment and fidelity; what they found is entered in the ledgers | Coordinator, on the reviewers' judgment |
+| G-12 | 2026-12-24 | Phase V of GIMAI-SYN-01 closed: the full series synthesis is accepted after two independent [reviews](transactions/GIMAI_SYN_REVIEW_PHASE_V.md), revision, recheck and a search of its absolute statements | Coordinator, on the reviewers' judgment |
 
 ## Coordinator exposure at bootstrap
 

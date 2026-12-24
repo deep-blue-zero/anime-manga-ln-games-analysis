@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Synthesis run GIMAI-SYN-01"
 artifact_id: GIMAI_SYNTHESIS_RUN_01
 artifact_type: transaction_record
-version: "0.5"
+version: "0.6"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -68,7 +68,7 @@ Authors and reviewers propose ledger changes; only the integrator of a phase ent
 | III | Monographs: Yuta, Saki, Akiko, Taichi, Maaya, Maru, Shiori, Kozono, Kudo, Ruka, Melissa, Fujinami, Mayu, Kikuchi | ACCEPTED | The fourteen of the assignment, 2026-12-24 ([review](GIMAI_SYN_REVIEW_PHASE_III.md)); paths and subjects in the [entry page](../CURRENT_STATE_AND_CORPUS_MAP.md#accepted-character-monographs) |
 | III | Monographs added: Kyoka, Yoshida, Nakamura | ACCEPTED | Raised at the audit gate; an expansion of the plan, 2026-12-24 ([review](GIMAI_SYN_REVIEW_PHASE_III.md)) |
 | IV | Yuta and Saki; Akiko and Taichi; the household; Maaya and Maru; other attachments and boundaries | ACCEPTED | 2026-12-24 ([review](GIMAI_SYN_REVIEW_PHASE_IV.md)); paths in the [entry page](../CURRENT_STATE_AND_CORPUS_MAP.md#accepted-relationship-studies) |
-| V | Full series synthesis | PLANNED | |
+| V | [Full series synthesis](../synthesis/GIMAI_SERIES_SYNTHESIS.md) | ACCEPTED | 2026-12-24 ([review](GIMAI_SYN_REVIEW_PHASE_V.md)) |
 | VI | Models: Yuta, Saki, Akiko, Taichi, Maaya, Maru, Shiori; others only where the evidence supports use | PLANNED | |
 
 ## Deviations from the assignment
