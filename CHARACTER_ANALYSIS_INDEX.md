@@ -199,7 +199,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Cielo](characters/index/konosuba.md#cielo) | Fantastic Days novelization, bounded character study | `konosuba:cielo@fantastic-days-novelization` | シエロ |
 | [Claire](characters/index/konosuba.md#claire) | Original light-novel continuity, bounded character study | `konosuba:claire@original-light-novel` | クレア |
 | [Clarisse Akutsu](characters/index/lycoris-recoil.md#clarisse-akutsu) | Lycoris Recoil novels (Asaura) | `lycoris-recoil:clarisse-akutsu@novels` | クラリス・アクツ |
-| [Clavis Shepherd](characters/index/genocidal-organ.md#clavis-shepherd) | Original novel, bounded comparative ethics | `genocidal-organ:clavis-shepherd@original-novel` | — |
+| [Clavis Shepherd](characters/index/genocidal-organ.md#clavis-shepherd) | Original novel | `genocidal-organ:clavis-shepherd@original-novel` | — |
 | [Cliff Grimoire](characters/index/mushoku-tensei.md#cliff) | Japanese light-novel continuity | `mushoku-tensei:cliff@light-novel` | — |
 | [Commander Shepard](characters/index/mass-effect.md#commander-shepard) | Paragon Shepard player archetype | `mass-effect:commander-shepard@paragon-player-archetype` | Paragon Shepard |
 | [Commander Shepard](characters/index/mass-effect.md#commander-shepard) | Renegade Shepard player archetype | `mass-effect:commander-shepard@renegade-player-archetype` | Renegade Shepard |
@@ -391,7 +391,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Jinhsi](characters/index/wuthering-waves.md#jinhsi) | Wuthering Waves game | `wuthering-waves:jinhsi@game` | — |
 | [Jiro Kyoka](characters/index/my-hero-academia.md#jiro-kyoka) | My Hero Academia manga | `my-hero-academia:jiro-kyoka@manga` | — |
 | [Job Trunicht](characters/index/legend-of-the-galactic-heroes.md#job-trunicht) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:job-trunicht@original-novels` | — |
-| [John Paul](characters/index/genocidal-organ.md#john-paul) | Original novel, bounded comparative ethics | `genocidal-organ:john-paul@original-novel` | — |
+| [John Paul](characters/index/genocidal-organ.md#john-paul) | Original novel | `genocidal-organ:john-paul@original-novel` | — |
 | [Jougasaki Mika](characters/index/the-idolmaster.md#jougasaki-mika) | Cinderella Girls mobile games | `the-idolmaster:jougasaki-mika@cinderella-girls-mobile-games` | — |
 | [Jougasaki Rika](characters/index/the-idolmaster.md#jougasaki-rika) | Cinderella Girls mobile games | `the-idolmaster:jougasaki-rika@cinderella-girls-mobile-games` | — |
 | [João Lebello](characters/index/legend-of-the-galactic-heroes.md#joao-lebello) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:joao-lebello@original-novels` | — |
