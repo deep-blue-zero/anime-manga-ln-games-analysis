@@ -271,7 +271,7 @@ Two points concern no row and are for a synthesis:
 
 ## The evidence snapshot
 
-The evidence is frozen for a synthesis at the commit that enters this sentence. It follows the commit that records run `GIMAI-RUN-01` as completed and adds the narrowing of GC-007. A record cannot contain the identifier of its own commit; the last commit in the history of this file that changes this section is the one meant. A synthesis names it with its identifier, and names every later correction that it uses.
+The evidence is frozen for a synthesis at the commit that enters this sentence. It follows the commit that records run `GIMAI-RUN-01` as completed and the one that narrows GC-007. It adds four replaced cells that were missing in the row history of the chronology ledger (GK-027, GK-100, GK-144, GK-152); a comment on the published record had named the first, and an exact comparison of all changed cells found the others. A record cannot contain the identifier of its own commit; the last commit in the history of this file that changes this section is the one meant. A synthesis names it with its identifier, and names every later correction that it uses.
 
 ## Editorial check (contract section 15.6)
 

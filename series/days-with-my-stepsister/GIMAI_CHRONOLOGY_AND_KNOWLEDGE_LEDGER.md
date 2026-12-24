@@ -1251,3 +1251,7 @@ Wording of accepted rows that was replaced, kept as it stood. The findings behin
 | 2026-12-23 | GK-074 | Who does not know or is mistaken | Yuta: he conjectures that it is a warning that they are brother and sister 〔V03-010-P101–P103〕. The parents: no scene shows them learning the reason | Tested up to V18 after the folding |
 | 2026-12-23 | GK-074 | Status | Saki does not speak of it | Tested up to V18 after the folding |
 | 2026-12-23 | GK-100 | Status | Yuta does not say so | Tested up to V18 after the folding |
+| 2026-12-23 | GK-027 | Status | Continues | Tested up to V18 after the folding; this entry was missing and was added later |
+| 2026-12-23 | GK-100 | Who does not know or is mistaken | Saki: no scene shows her hearing of it | Tested up to V18 after the folding; this entry was missing and was added later |
+| 2026-12-23 | GK-144 | Status | Passed on only in part | Tested up to V18 after the folding; this entry was missing and was added later |
+| 2026-12-23 | GK-152 | Status | No scene shows it told | Tested up to V18 after the folding; this entry was missing and was added later |
