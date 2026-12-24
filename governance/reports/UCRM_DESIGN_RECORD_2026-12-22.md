@@ -350,9 +350,11 @@ On 2026-12-23 the author wrote three noncurrent UCRM models outside the reposito
 | Titles, names, scopes, triggers and forms of address gave later events away. They cite nothing, so no check on IDs or dates saw it | The rule for wording without its own evidence, `wording_needs` on single scope items and recipient profiles, and a full reading of every packet before publication |
 | `wording_needs` was easy to overlook on the record or the statement | One stated order of lookup, and a warning for a record that is hidden only because the field is missing |
 | Evidence entries took 40 to 44 percent of each model, much of it repeated source details | Shared evidence fields |
-| A rule with few scenes behind it led a reader to the wrong answer in a scene with higher stakes | The packet gives the number of occurrences, and Section 18.1 says what a rule with a narrow basis cannot decide |
+| A rule with few scenes behind it led a reader to the wrong answer in a scene with higher stakes | The packet names the occasions behind each rule and counts them, and Section 18.1 says what a rule with a narrow basis cannot decide |
 | One model was first written from captions. Checking it against the project's audiovisual records corrected speakers, a place and the size of an audience | The audiovisual check |
 
 The same amendment settled what "this specification" covers, one name for each document, two references that no longer pointed at their target, a circular step in the assembly order, and the meaning of the two default permissions in the authoring guide.
 
-A disposable script applied the new rules to the Mio model and passed all 15 cases. The published model and passages digests are unchanged, since the Mio model was not edited. The author wrote the cases.
+A second agent of the same model family then read the amendment against the Mio model and found eight gaps in it. Among them: two different tests for “no rule applies”, a count with no defined basis, limits lost from a packet without a rule, and a scope item whose removal would have widened a rule. All eight were corrected.
+
+A disposable script applied the new rules to the Mio model and passed all 18 cases. The published model and passages digests are unchanged, since the Mio model was not edited. The author wrote the cases.

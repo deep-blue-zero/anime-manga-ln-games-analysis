@@ -1,6 +1,6 @@
 # UCRM worked examples
 
-The [standalone model of Hazama Mio](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_EXAMPLE_MIO.md) describes a character who tends a landing lamp in *The Lantern Post*. The novel, its characters and its sources are invented. The [authoring template](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_TEMPLATE.md) gives the same layout for a new model. The [authoring guide](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md) and its [implementation contract](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md) govern the format and retrieval rules.
+The [standalone model of Hazama Mio](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_EXAMPLE_MIO.md) describes a character who tends a landing lamp in *The Lantern Post*. The novel, its characters and its sources are invented. The [authoring template](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_TEMPLATE.md) gives the same layout for a new model. The [authoring guide](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md), the [field reference](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_REFERENCE.md) and the [implementation contract](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md) govern the format and retrieval rules.
 
 ## 1. One question at two cutoffs
 
@@ -46,7 +46,7 @@ Both scenario packets ask about `lamp-duty`, with `PERSON-ren`, in the invented 
 > - An apprentice’s routine could explain the same conduct. If so, she would report as soon as she had looked, whatever she found. A fault she cannot mend while Oda is close by would distinguish the two explanations. [EV-01]
 > - Telling someone about a suspected fault before she looks would count against the rule.
 > - Maturity: recurs, not tested (`CANDIDATE_POLICY`)
-> - Rests on two occurrences so far (EV-01, EV-03).
+> - Rests on two occasions so far (EV-01, EV-03).
 > - Confidence: not established here
 >
 > **What the rule draws on**
@@ -132,7 +132,7 @@ Mio tells Ren what is wrong with the lamp and lets him help. That response is `N
 > - An apprentice’s routine could explain the same conduct. If so, she would report as soon as she had looked, whatever she found. A fault she cannot mend while Oda is close by would distinguish the two explanations. [EV-01]
 > - Telling someone about a suspected fault before she looks would count against the rule.
 > - Maturity: recurs, not tested (`CANDIDATE_POLICY`)
-> - Rests on three occurrences so far (EV-01, EV-03, EV-08).
+> - Rests on two occasions so far (EV-01, EV-03).
 > - Confidence: not established here
 >
 > **What the rule draws on**

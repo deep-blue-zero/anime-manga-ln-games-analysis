@@ -106,7 +106,7 @@ A model has these logical parts. They are responsibilities, not mandatory filena
 | Validation records | Results bound to exact content (Section 20) | `VALIDATION.jsonl` |
 | Change history | What changed, why and on what evidence (Section 21) | Inline `revision_history`, or `CHANGELOG.md` |
 
-Project-local filenames are kept. Evidence entries SHOULD move to a sidecar when they exceed about 60, or when several models share them.
+Project-local filenames are kept. Evidence entries SHOULD move to a sidecar when they exceed about 60, or when several models share them. In a sidecar that several models share, write every entry in full, without `use`, so that the same bytes mean the same evidence to each model.
 
 ## 5. Two forms, one authority
 
@@ -237,9 +237,9 @@ The table defines the logical components. Section 22 sets their order in Markdow
 | `wording_needs` | List of `EV` IDs | Optional. The default for the record's plain-text statements (Section 9.2). Consider it whenever the record cites entries from more than one position: without it, the text waits for the latest of them |
 | `branch` | Branch ID | On records and evidence entries that belong to one branch. If omitted, the record belongs to the main line before any split |
 | `depends_on` | List of record IDs | Optional. The records without which this one would be misread or misapplied, where no other field already links them. A record named in this record's prose as a condition of it belongs here. They always travel with it (Section 17.3) |
-| `about` | List of record IDs | Optional. Related records that enrich this one. It can be used correctly without them. On a `STATE`, name the `KNOW`, `DISP`, `MOT` and `APPR` records that matter most in that state. A packet starts from them when no rule applies (Section 17.4) |
+| `about` | List of record IDs | Optional. Related records that enrich this one. It can be used correctly without them. On a `STATE`, name the `KNOW`, `DISP`, `MOT` and `APPR` records that matter most in that state. A packet starts from them when no rule applies, and they are then required (Section 17.4) |
 | `explanation` | Authored prose, or a list of statements | Optional. In single form it is the prose beside the block, or a list of statements in the block, never both. Use the list when one part of the explanation was warranted earlier than another. Plain prose needs every entry the record cites anywhere, including counterevidence and closing evidence, so it is withheld at earlier cutoffs (Section 17.2). `explanation_needs` changes this |
-| `explanation_needs` | List of `EV` IDs | Optional, beside a plain explanation. The entries that the prose needs as worded, in place of every entry the record cites. It includes every entry the prose names. A record that has ended usually needs it: its closing evidence is otherwise required too, and the prose stays hidden for the whole time the record was in force. Leave the ending out of such prose, or write the explanation as a list and give the ending its own statement |
+| `explanation_needs` | List of `EV` IDs | Optional, beside a plain explanation. The entries that the prose needs as worded, in place of every entry the record cites. List only entries that the record or its prose cites, and include every entry the prose names. `BOUNDARY` is allowed, as in `wording_needs`. A record that has ended usually needs it: its closing evidence is otherwise required too, and the prose stays hidden for the whole time the record was in force. Leave the ending out of such prose, or write the explanation as a list and give the ending its own statement |
 | `presentation_basis` | `{connection, alternatives}` | Required where a statement rests only on presentation (Section 16) |
 | `rev` | Quoted integer | Record revision. Omitted until the record is first revised; then `"2"` and up |
 | `revises` | `{record, kind, evidence}` | Section 21 |
@@ -262,7 +262,7 @@ note: Two scenes, different recipients.
 - `wording_needs` names the evidence without which the text, as worded, would not be warranted. Look for it on the statement first, then on the record. A full statement with its own `evidence` does not inherit the record's value. If neither applies, every entry listed for the statement is needed. It is never empty, and names only entries that the statement or record cites, or `BOUNDARY` (below). This is an author's judgment, and dated retrieval depends on it: a rule recorded from V1 to V8 with no `wording_needs` is invisible at V7.
 - A sentence about what the source does **not** show, such as "no scene puts them together", describes the whole boundary. Write it with `wording_needs: [BOUNDARY]`, so that it is returned only when the cutoff is the end of the boundary, or as an absence marker.
 - **Some fields are evidence-bound**, marked † below. They assert an inner state, a cause or an exception, which is where unsupported wording was most often found. In a native model such a field MUST be a full statement with its own `evidence`, or carry the status `HYPOTHESIS`, `UNRESOLVED` or `UNSUPPORTED`, or hold an absence marker. If the record cites only one evidence entry, plain text is enough, because there is nothing to confuse.
-- **Some wording has no evidence list of its own**: titles, names, `applicability`, and the `address`, `register` and `features` of a recipient profile. At a cutoff it arrives with the rest of its record, and no check can see that it gives a later event away. Word it from what the record's core statement needs. If one item of `applicability`, or one recipient profile, was first shown later, give that item its own `wording_needs`, as in `toward: [PERSON-oda, {value: PERSON-ren, wording_needs: [EV-07]}]`. Write `perceives` or `notices` as a full statement in the same case. In `declarations.persons`, use the name the reader has when the person first appears.
+- **Some wording has no evidence list of its own**: titles, names, `applicability`, and the `address`, `register` and `features` of a recipient profile when they are written as plain text without an `evidence` list. At a cutoff it arrives with the rest of its record, and no check can see that it gives a later event away. Word it from what the record's core statement needs. If one item of `applicability`, or one recipient profile, was first shown later, give that item its own `wording_needs`, as in `toward: [PERSON-oda, {value: PERSON-ren, wording_needs: [EV-07]}]`. A `setting` narrows the rule, so before its evidence it reads “not established here” instead of disappearing. Write `perceives` or `notices` as a full statement in the same case. In `declarations.persons`, use the name the reader has when the person first appears.
 - A full statement may give `about_story_position` in the declared story order when the proposition concerns a different time from its witness. Date the underlying occurrence in the evidence entry. A later witness can describe an earlier event.
 - Split a sentence whose parts have different evidence or different dates. "Trusts her until V2, then avoids her" is two statements, and usually two records.
 
@@ -635,7 +635,9 @@ Select the records for the question, then follow their mandatory links until no 
 
 Identify the model and query, then give the qualifying state and profile, relevant knowledge, scenario conditions, rules, modifiers, counterexamples, voice and permissions. Include the short evidence observations that let a respondent judge the distance from what the source shows. If space runs short, remove optional material first, then whole rule groups. If the first rule cannot fit with its required context, report the size needed.
 
-Beside each rule, give the number of distinct occurrences that support it by C. If no rule applies to the question at S, say so, and start from the beliefs, dispositions, motives and appraisals that the state names in `about`, with any others in force that bear on the question.
+Beside each rule, name the occasions that it rests on and give their number: the scenes, up to S and shown by C, in which the character does what the rule’s summary says. Several entries from one scene count once. An entry cited only for a consequence, an error or an exception does not count. List an occasion that falls after S separately, as later than S.
+
+**No rule applies** when none is returned for the question, or when every rule returned carries `KNOWLEDGE_NOT_HELD`, `OUTSIDE_STATED_STATE`, `NO_TRANSFER_RECORD` or `UNPLACED`. Say so, and keep any marked rule with its mark. Start from the beliefs, dispositions, motives and appraisals that the state names in `about`, with any others in force that bear on the question. Test permissions, abstentions and limits against the question’s domain and the persons present, because there is no rule to lead to them. If none matches, use the default permissions (Section 18.4).
 
 ### 17.5 Two audiences
 
@@ -659,7 +661,7 @@ A **response family** is a group of answers that come to the same choice. **Dist
 
 What someone did not do in one scene is not something they do not do.
 
-Look at how many occurrences a rule rests on, and at what they have in common. A scenario packet that lists no exception shows only that none was recorded by then. If the question differs from those occurrences in what is at stake, in who is present or in what is asked of the character, the rule does not decide between response families by itself. Keep the contrary family, and say what would bring it about.
+Look at how many occasions a rule rests on, and at what they have in common. A scenario packet that lists no exception shows only that none was recorded by then. If the question goes beyond what those occasions have in common, for example in what is at stake, in who is present or in what is asked of the character, the rule does not decide between response families by itself. Keep the contrary family, and say what would bring it about.
 
 An evidence entry marked `PRESENTATION` describes how the work shows the character, such as a cut or a line of narration. It is not something the character did or knows. `UNRESOLVED` means that the two could not be told apart.
 
@@ -678,7 +680,7 @@ A returned rule may **inform** the picture of the character. To **support a pred
 
 | Mark | Can it support a prediction? | Can it decide between families? |
 |---|---|---|
-| None | Yes, within the permission and distance | Yes, unless the question goes beyond what its occurrences have in common (Section 18.1) |
+| None | Yes, within the permission and distance | Yes, unless the question goes beyond what its occasions have in common (Section 18.1) |
 | `KNOWLEDGE_NOT_HELD` | No prediction that assumes the knowledge. It may say what would follow if the character learned it. Nor does it show that the character would act otherwise | No |
 | `OUTSIDE_STATED_STATE` | Only as a hypothesis, with a reason from the scenario packet why the mechanism should still hold in this state | No |
 | `NO_TRANSFER_RECORD` | Only as a hypothesis that is argued in the answer: what the two situations share, what differs, a rival reading, and what would count against it (Method Section 11.1) | No |
@@ -920,4 +922,4 @@ The proposed conversions remain unrun. [Three local trials](../reports/UCRM_DESI
 
 # Revision history
 
-- **1.0 (2026-12-23):** Initial specification. Amended before its first merge, after external review: complete closure over mandatory links, limits on what a marked rule can support, presentation as evidence, no substantive text outside the digest, results bound to what was delivered, reading by task, and a pilot that measures cost. The pre-merge authoring revision adds a single-form template and complete synthetic model, moves technical contracts into an appendix, and specifies profile extraction, dated selection, permission matching and the adoption default. A last pre-merge amendment follows three local trials: shared evidence fields, `explanation_needs`, wording without its own evidence, packets without a rule, the number of occurrences behind a rule, and the audiovisual check.
+- **1.0 (2026-12-23):** Initial specification. Amended before its first merge, after external review: complete closure over mandatory links, limits on what a marked rule can support, presentation as evidence, no substantive text outside the digest, results bound to what was delivered, reading by task, and a pilot that measures cost. The pre-merge authoring revision adds a single-form template and complete synthetic model, moves technical contracts into an appendix, and specifies profile extraction, dated selection, permission matching and the adoption default. A last pre-merge amendment follows three local trials: shared evidence fields, `explanation_needs`, wording without its own evidence, packets without a rule, the occasions behind a rule, and the audiovisual check.
