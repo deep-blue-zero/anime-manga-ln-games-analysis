@@ -1,5 +1,10 @@
 # PACTRIH Study Changelog
 
+## 2026-12-24 — CSV v31 / Interactive Atlas v4
+
+- Publish Leen (KonoSuba LN, MAIN02 and Dust V01–V07, continuation) with P7 A5 C6 T3 R4 I4 H4.
+- Refit the PCA and Ward projection over 145 profiles. Among profiles already published, the cluster changes for 18 at k=8, 18 at k=10 and 4 at k=12.
+
 ## 2026-12-24 — CSV v30 / Interactive Atlas v4
 
 - Publish Momoi Airi (Project SEKAI game, main story–EVENT_0222) with P8 A7 C7 T6 R7 I2 H2.
