@@ -515,3 +515,31 @@ No outcome of the [qualification table](../GIMAI_CHARACTER_RELATIONSHIP_AND_VOIC
 - *Without anything new:* Shiori, only alluded to, and Kozono, not named in the main text.
 
 **Disposition.** Accepted after both parts of the editorial check. The creator commentary, that is, the author's essays in the side volume and his comments on the jackets, belongs to the transaction of V18 and is still open; it is read together, against the finished readings, and changes none of them silently.
+
+## Addition: what Akiko's being at a loss shows
+
+Added on 2026-12-23 at the checkpoint after V18, after a comment on the published record. The sections above stand as they were accepted. This section corrects one sentence of "GF-066, apart from the score", which says of Akiko's words at 〔V18-009-P208〕 that they show that she had known of the couple and had not thought through what it would mean for Akari.
+
+**1. No earlier knowledge.** She says 「どうしていいか、わからないわ……」 ("I don't know what to do…") 〔V18-009-P208〕 after the two have told her 〔V18-009-P118–P122〕. To be at a loss then says nothing about what she knew before.
+
+**2. What was not settled for her.** The line alone does not show this either. It rests on what follows. She says that it is not as if she had never imagined such a day, and that there had been much talk even before she married Taichi 〔V18-009-P213〕; with whom, and which day she means, she does not say outright. She had thought that she would be glad if the two seriously wished to be together 〔V18-009-P229〕. As Saki puts it in her narration, now that it had come to this something had arisen with which her mother did not know how to deal 〔V18-009-P230〕. It is the question of Akari: Akiko has been calling them big sister and big brother before the child without being aware of it 〔V18-009-P234–P237〕, and asks how she is to explain their relation to her 〔V18-009-P252〕. When she asks this, she has no answer to it. That she had never thought of it before does not follow, and she does not say so.
+
+**3. What does not change.** That she had supposed the two to be a couple rests on her own words 〔V18-009-P126、V18-009-P141〕 and has the confidence given under GQ-016. The hit of GF-066, its credit LOW and GQ-016 stand as they are.
+
+## Erratum to the reading of V18
+
+Added on 2026-12-23 at the checkpoint after V18. The accepted [reading](../readings/GIMAI_V18_DEEP_READING.md) is not edited.
+
+**The sentence.** Section 3 of the reading says of Akiko: "She and Taichi had talked of such a day even before they married." The passage does not say this. Her words are 「それこそ、太一さんと再婚する前にも何度も話したし」 ("indeed, even before I remarried, to Taichi, it was talked about many times") 〔V18-009-P213〕. 「太一さんと」 ("to Taichi") belongs to the remarrying. With whom she had talked, and about what exactly, she leaves open; the next sentence reminds Saki that she used to say she wanted to leave home after high school.
+
+**What the parents did weigh, by her account.** They had also considered marrying only once both children had got into university 〔V18-009-P216〕. Taichi thought that, with the examinations in view, it might be better to live together early; school was nearer, and Saki would have a room of her own 〔V18-009-P218–P220〕. When Yuta asks whether somebody of the other sex so near might not have kept them from studying, she quotes Taichi's trust in his son and his promise that the homes would be separated if there was even a little trouble 〔V18-009-P223–P227〕. What trouble he had in mind is not said. That the parents had spoken of a love between the two is thus not told; that a risk of this kind had been on their minds is a possible inference.
+
+**The same misreading elsewhere.**
+
+- In section 5 of the reading, the row "That the parents had foreseen such a day" in the table of who knows what. Read instead: that the parents had weighed a later marriage and, by Akiko's account, a separation of the homes in case of trouble 〔V18-009-P216–P227〕.
+- In this record, C-13, "The parents had reckoned with such a day before they married". The same limit holds.
+- In the register, GQ-033, corrected now; and one clause of GQ-031, which had been worded at this checkpoint.
+
+**A second limit.** The reading introduces what Akiko tells with the words "Akiko then tells what neither had known". For Saki this is too wide. In V08 she narrates that her mother had told her of similar plans, to live apart until graduation or to wait with the marriage until she had finished university 〔V08-012-P26〕. What was new to her on August 7 is not said.
+
+**What does not change.** No claim, forecast, score or state rests on any of these sentences. That Akiko had imagined such a day stands in her own words 〔V18-009-P213〕.
