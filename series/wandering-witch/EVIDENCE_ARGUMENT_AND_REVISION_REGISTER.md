@@ -2,7 +2,7 @@
 title: "Wandering Witch — Evidence, Argument and Revision Register"
 artifact_id: WW_ARGUMENT_REGISTER
 artifact_type: evidence_argument_revision_register
-version: "1.12"
+version: "1.13"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -2360,6 +2360,23 @@ WW-F-1801 to 1812 are copied from section J of [V06 精読](readings/WW_MAIN_V06
 
 WW-F-2101 to 2115 are copied from section J of the [V07 reading](readings/WW_MAIN_V07_READING.md), with the condition for failing written after the prediction; the judgement boundary is the one each condition names (the end of V08 or V09). WW-F-2101 leans on the afterword of V07 and is counted apart from the other fourteen. The V07 results of the open forecasts of V01 to V06 are written in English after the earlier text of each Result cell and give the wording of section J; the word 未判定 (not yet judged) in the cells of WW-F-1801 to 1812 is kept as the state at the end of V06. V07 closes 18 forecasts: WW-F-1504, 1801, 1802, 1810 and 1811 were supported; WW-F-1501 to 1503, 1505, 1510 to 1516, 1807 and 1809 failed. The question, the rival and the confidence of every forecast are unchanged.
 
+*Note on the wording of WW-F-2109 and WW-F-2113, added 2026-12-23 after the review of pull request 1071.* In both, the printed condition for failing is not the denial of the prediction: a text can leave both unfulfilled. (WW-F-2107 had the opposite fault; there both were fulfilled.) The frozen words are not altered. Only text after the end of WW-MAIN-V07, where the two were frozen, is counted. The outcomes are read as follows.
+
+| Forecast | Case | Prediction | Printed condition for failing | Outcome |
+|---|---|---|---|---|
+| WW-F-2109 | A scene at the academy or the bakery | fulfilled | not met | came true |
+| WW-F-2109 | No scene in that country | not fulfilled | met | failed |
+| WW-F-2109 | A scene in that country, but neither at the academy nor at the bakery | not fulfilled | not met | indeterminate |
+| WW-F-2113 | In a story told by イレイナ in her teens, a sentence on a promise or a plan to return to the academy | fulfilled | not met | came true |
+| WW-F-2113 | No sentence on the disaster seven years later or on returning to the academy | not fulfilled | met | failed |
+| WW-F-2113 | A sentence that touches on the disaster, with none on returning | not fulfilled | not met | indeterminate |
+| WW-F-2113 | A sentence on returning, but told by another narrator or by an older イレイナ | not fulfilled | not met | indeterminate |
+| WW-F-2113 | A sentence on returning told by イレイナ in her teens that is neither a promise nor a plan, for example that she did not go back | not fulfilled | not met | indeterminate |
+
+If several cases occur, a fulfilled prediction decides. A scene at the bakery outside that country would fulfil the prediction of WW-F-2109 and its condition for failing together; it would be reported as such and not counted.
+
+*Indeterminate* means that the forecast did not come true and did not fail as printed. It closes at the end of its term in that state, unless the result depends on an open row (WW-GR-0005 (5)), counts neither as a success nor as a failure, and supports no claim; the prediction is not widened afterwards so that the case would fit it. The same reading applies to WW-F-2110, 2114 and 2115, and in marginal cases to 2103 and 2111: where neither the prediction nor the printed condition is fulfilled, the outcome is indeterminate. The review proposed that this be fixed before V09 is read. That was no longer possible: the run had already read V09 in a transaction that is not part of this publication (WW-TX-0009), so the note is not a safeguard set before exposure. It follows from the printed words alone, and the results for V09 belong to that transaction.
+
 WW-F-2401 to 2411 are copied from section J of the [V08 reading](readings/WW_MAIN_V08_READING.md), with the condition for failing written after the prediction; the judgement boundary is the one each condition names (the end of V09 or V10). WW-F-2402 has no object, and is not counted, if WW-F-2401 fails; WW-F-2403 shares its result with WW-F-2105 should that one come true in V09. The V08 results of 43 earlier forecasts are written after the earlier text of each Result cell and come from the tables of the same section; the words not yet judged in the cells of WW-F-2101 to 2115 are kept as the state at the end of V07. V08 closes 12 forecasts: WW-F-1806, 2101, 2104, 2106, 2108 and 2112 came true; WW-F-1803, 1804, 1805, 1808, 1812 and 2107 failed. The question, the rival and the confidence of every forecast are unchanged.
 
 ## Revisions (WW-R)
@@ -2590,6 +2607,7 @@ WW-F-2401 to 2411 are copied from section J of the [V08 reading](readings/WW_MAI
 | WW-R-2424 | WW-X-2438 set to SAME_REFERENT_CONFIRMED (the travelling witch and the master of V05) |
 | WW-R-2425 | WW-X-2441 set to SAME_REFERENT_CONFIRMED (the younger fellow disciple and シーラ (Shīra)) |
 | WW-R-2426 | State of WW-OE-0489 set to CLOSED_BY_LATER_DISCLOSURE at the name tier |
+| WW-R-2701 | State of WW-OE-0655 set to CLOSED_BY_LATER_DISCLOSURE at the name tier |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -2607,3 +2625,4 @@ WW-F-2401 to 2411 are copied from section J of the [V08 reading](readings/WW_MAI
 | WW-EH-012 | 2026-12-23 | Recorded the claims, forecasts and revisions of WW-MAIN-V07 (WW-TX-0007) | WW-C-2101 and 2117 to 2119 in full (v1), and WW-C-9002.v3, 1824.v2 and 1825.v2, the earlier versions kept in Japanese with a pointer; 15 index lines for the annex claims; WW-F-2101 to 2115 frozen; V07 results added to the Result cells of 46 open forecasts of V01 to V06 (18 closed); WW-R-2101 to 2103 and 2105 to 2121, WW-R-2104 unused; dated additions to WW-C-0391.v2, 0397.v1, 0402.v1, 0405.v1, 0639.v2, 0641.v1, 0643.v2, 0649.v2, 0651.v1, 1536.v1, 1826.v1 and 9001.v1; a dated state line under the administrative table; no dispute row; new rows and additions in English (WW-GR-0006); other earlier rows and text unchanged |
 | WW-EH-013 | 2026-12-23 | Moved the revisions to [part 2](EVIDENCE_ARGUMENT_AND_REVISION_REGISTER_PART_02.md) (WW-GR-0004 (4)) | 196 blocks with their introductory paragraphs and the list of errors in frozen texts, compared byte for byte; an index stands in their place; no wording changed |
 | WW-EH-014 | 2026-12-23 | Recorded the claims, forecasts and revisions of WW-MAIN-V08 (WW-TX-0008) | WW-C-2401, 2407, 2418 and 2419 in full (v1), and WW-C-9002.v4, 1824.v3 and 1825.v3, the earlier versions kept with a pointer; 15 index lines for the annex claims; WW-F-2401 to 2411 frozen; V08 results added to the Result cells of 43 forecasts (12 closed); WW-R-2401 to 2426 in part 2 with index lines; dated additions to WW-C-1826.v1, 9001.v1, 9004.v1, 9005.v1, 2101.v1 and 2118.v1 |
+| WW-EH-016 | 2026-12-23 | After the review of pull request 1071: added a note on the wording of WW-F-2109 and WW-F-2113, and brought WW-R-2701 forward from WW-TX-0009 | The outcomes set out for the two forecasts, and the same reading named for WW-F-2103, 2110, 2111, 2114 and 2115; frozen words, results and confidence unchanged; index line of WW-R-2701 added, its block in [part 2](EVIDENCE_ARGUMENT_AND_REVISION_REGISTER_PART_02.md). The number WW-EH-015 belongs to WW-TX-0009 |

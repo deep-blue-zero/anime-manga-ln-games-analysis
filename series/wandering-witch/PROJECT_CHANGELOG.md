@@ -2,7 +2,7 @@
 title: "Wandering Witch — Project Changelog"
 artifact_id: WW_PROJECT_CHANGELOG
 artifact_type: project_changelog
-version: "1.14"
+version: "1.15"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -287,3 +287,10 @@ The following entrypoint paragraphs stood at version 1.13. They are preserved ve
 
 - The ledger was near the split point of `WW-GR-0004` (4). The subject state routes and the directed tie index moved without a change of wording to `PERSONA_RELATIONSHIP_AND_VOICE_LEDGER_PART_02.md`; a note stands in the place of each. The entrypoint's table links to the new part.
 - No analytical content, method or architecture changed.
+
+## 2026-12-23 — Corrections after the review of pull request 1071
+
+- `WW-F-2109` and `WW-F-2113`: a note in the evidence register sets out the cases that neither the prediction nor its printed condition for failing covers, and calls them indeterminate; the same reading is named for five more forecasts with a term. The frozen words are unchanged. The note was written after the run had read `WW-MAIN-V09` locally and says so.
+- `WW-OE-0655`, whether サヤ and イレイナ meet again, is closed at the name tier (`WW-R-2701`). The journey tier stays open (`WW-X-1551`). The row was decided in `WW-TX-0009` on passages of V02, V03 and V05 and is brought forward word for word; nothing else of that transaction is published here.
+- `WW-GR-0007` records the owner's authorizations for publication, and the entrypoint links to it. The instruction of 2026-12-11 is kept as given.
+- No reading, annex, portrait or other frozen artifact changed. Method and architecture are unchanged.

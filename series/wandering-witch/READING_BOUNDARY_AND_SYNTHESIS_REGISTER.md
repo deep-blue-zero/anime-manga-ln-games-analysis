@@ -2,14 +2,14 @@
 title: "Wandering Witch — Reading Boundary and Synthesis Register"
 artifact_id: WW_BOUNDARY_REGISTER
 artifact_type: reading_boundary_synthesis_register
-version: "1.16"
+version: "1.17"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Transaction, gate, dependency, role-gap and handoff records; literary findings live in the readings and other registers"
-source_boundary: "Run WW-RUN-20261211-A active over Japanese main volumes 01–25; WW-TX-0001 closed at the end of WW-MAIN-V01; WW-TX-0002 closed at the end of WW-MAIN-V02; WW-TX-0003 closed at the end of WW-MAIN-V03; WW-TX-0004 closed at the end of WW-MAIN-V04; WW-TX-0005 closed at the end of WW-MAIN-V05; checkpoint WW-CP-01 recorded at that boundary; WW-TX-0006 closed at the end of WW-MAIN-V06; WW-TX-0007 closed at the end of WW-MAIN-V07; WW-TX-0008 closed at the end of WW-MAIN-V08; main volumes 09–25 unopened; 2014 Upper and Lower editions unadmitted"
+source_boundary: "Run WW-RUN-20261211-A active over Japanese main volumes 01–25; WW-TX-0001 closed at the end of WW-MAIN-V01; WW-TX-0002 closed at the end of WW-MAIN-V02; WW-TX-0003 closed at the end of WW-MAIN-V03; WW-TX-0004 closed at the end of WW-MAIN-V04; WW-TX-0005 closed at the end of WW-MAIN-V05; checkpoint WW-CP-01 recorded at that boundary; WW-TX-0006 closed at the end of WW-MAIN-V06; WW-TX-0007 closed at the end of WW-MAIN-V07; WW-TX-0008 closed at the end of WW-MAIN-V08; main volumes 09–25 not admitted in this publication; 2014 Upper and Lower editions unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-23
 ---
@@ -298,6 +298,23 @@ The table above is the initialized state and is kept as written. Dependency stat
 | How V07 is brought into English | The dispositions after the review are finished in Japanese, so that they can be compared with the review. The English version is then written from that text with the source open, and compared with it for claims, uncertainty, dissent, attribution, locators and knowledge boundary before it is accepted. A change of meaning found on the way is recorded as a correction, not made silently |
 | Mechanical checks | The quotation checker accepts the translation between quotation and locator, and can report a located quotation that has none. A second script lists Japanese running text left in an English artifact. Neither judges a translation |
 
+### WW-GR-0007 — Publication authorizations by the owner
+
+| Field | Content |
+|---|---|
+| Kind | Record of later owner authorizations for remote writes, which `WW-GR-0002` reserved to the owner. It opens no gate and changes no source scope, unit order, evidence rule or stop between volumes |
+| Standing instruction | `WW-GR-0002` is unchanged: local commits only, unless the owner later authorizes more. Each row below authorizes what it names and nothing further |
+| What is not an authorization | An open or draft pull request, a passing audit or preflight, and a review. None of them stands in place of the owner's words |
+| Recorded by, date | The coordinating session, 2026-12-23, after the review of pull request 1071 asked for the link. The authorizations were given to that session on the dates below |
+
+| Date | The owner's words | What it covers | Carried out |
+|---|---|---|---|
+| 2026-12-13 | "Push your volume 1 analysis and raise a PR" and "Just open the PR" | `WW-MAIN-V01` (`WW-TX-0001`) and the foundation it rests on | Pull request 922, merged into `main` by the owner's account on 2026-12-13 |
+| 2026-12-23 | "Push volumes 2 through 8 and raise a PR" | `WW-MAIN-V02` to `WW-MAIN-V08` (`WW-TX-0002` to `WW-TX-0008`), with the checkpoint `WW-CP-01`, its portraits, and the gate decisions and divisions of registers made in that range | Pull request 1071, opened as a draft at `96ff955` |
+| 2026-12-23 | "Mark the PR as ready for review and address comments." | The corrections after the review of pull request 1071, and its change from draft to ready | The commit that adds this row; then the change of state |
+
+No row covers a volume after `WW-MAIN-V08`, a merge into `main`, or acceptance of findings.
+
 ## Reading transactions
 
 | Transaction | Unit and witness | State | Entry frontier | Exit frontier | Dossier |
@@ -360,3 +377,4 @@ Append operation results with their actual input boundary. Preserve earlier hold
 | WW-BH-023 | 2026-12-23 | Principal closeout of WW-TX-0008: set the closed values of its transaction row (state, entry declarations, exit frontier, dossier); the row added at admission was updated, not repeated; the V08 edges were written to [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md) of the atlas | High-water mark WW-MAIN-V08; next candidate WW-MAIN-V09; run active; no scope change; no new role gap; model cells and the coordinator's validation result in the record left for the coordinator |
 | WW-BH-024 | 2026-12-23 | Coordinator closeout of WW-TX-0008: filled the record's model cells and validation result, set verified quotation states in the V08 annex | High-water mark WW-MAIN-V08; next candidate WW-MAIN-V09; run active; no scope change |
 | WW-BH-025 | 2026-12-23 | Coordinator divided the persona ledger before the next volume, as WW-GR-0004 (4) requires: the state routes and the tie index stand in [part 2](PERSONA_RELATIONSHIP_AND_VOICE_LEDGER_PART_02.md) | High-water mark WW-MAIN-V08; no analytical change; run active; no scope change |
+| WW-BH-028 | 2026-12-23 | Recorded WW-GR-0007: the owner's authorizations for the publication of WW-MAIN-V01 and of WW-MAIN-V02 to V08 | High-water mark of this publication WW-MAIN-V08; run active; no gate opened and no scope change. The numbers WW-BH-026 and 027 belong to WW-TX-0009 |

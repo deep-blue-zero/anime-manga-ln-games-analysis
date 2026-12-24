@@ -2,7 +2,7 @@
 title: "Wandering Witch — Story, Disclosure and Recurrence Atlas"
 artifact_id: WW_STORY_ATLAS
 artifact_type: story_disclosure_recurrence_atlas
-version: "1.12"
+version: "1.13"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -2807,7 +2807,7 @@ State at the end of WW-MAIN-V01 (s035), 2026-12-13. These are the first states r
 | WW-OE-0652 | WW-U-0609 | 門での一言の話し手と、規則との関係 | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
 | WW-OE-0653 | WW-U-0609 | サヤの先生は誰か | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
 | WW-OE-0654 | WW-U-0609 | エイヘミアの恋と、剣の条件についての噓を王は知るか | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
-| WW-OE-0655 | WW-U-0609 | 二人はまた会うか | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
+| WW-OE-0655 | WW-U-0609 | 二人はまた会うか | CLOSED_BY_LATER_DISCLOSURE (name tier; WW-R-2701, 2026-12-23) | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E Added 2026-12-23 after the review of pull request 1071 (WW-R-2701, from WW-TX-0009): in V05 chapter 9 bearers of the two names meet, at first in exchanged bodies 〔V05 s029.b0046–0047〕, after an earlier reunion 〔V05 s029.b0431〕 and with a pendant サヤ had given 〔V05 s029.b0176〕. That this lies after V02 chapter 8 is an inference (WW-T-1515). Whether this イレイナ is the one of V02 stays open at the journey tier (WW-X-1551). |
 | WW-OE-0656 | WW-U-0610 | 金貨百枚の行方 | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
 | WW-OE-0657 | WW-U-0610 | 男の国の企みは本当か | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
 | WW-OE-0658 | WW-U-0610 | 集落の死者の数と身元 | OPEN | [V02 別冊](registers/WW_MAIN_V02_REGISTER_ANNEX.md) E |
@@ -3257,3 +3257,4 @@ Rows WW-OE-2401 to WW-OE-2439: state at the end of WW-MAIN-V08 (s040), 2026-12-2
 | WW-AH-012 | 2026-12-23 | Moved the blocks WW-X-0301 to 1226 to [part 3](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_03.md) (WW-GR-0004 (4)) | 353 blocks with the introductory paragraphs of their volumes, compared byte for byte; an index of them stands in their place; no wording, type or strength changed |
 | WW-AH-013 | 2026-12-23 | Recorded the units, constraints, edges, rules and endpoints of WW-MAIN-V07 (WW-TX-0007) | 10 unit lines; WW-T-2101 to 2112; index lines of WW-X-2101 to 2130 (blocks in [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md): 10 SAME_REFERENT_CONFIRMED and 4 SAME_EVENT_RETOLD with reviewer dispositions and WW-R-2101 to 2103 and 2110 to 2120, 9 POSSIBLE_SAME_REFERENT, 7 UNRESOLVED); 27 rule lines; 39 endpoint lines (34 OPEN, 1 PARTLY_ADDRESSED, 4 CLOSED_BY_LATER_DISCLOSURE); routes to the V07 annex knowledge and evidence tables; WW-X-1818 set to SAME_REFERENT_CONFIRMED (WW-R-2109) and WW-OE-1841 to PARTLY_ADDRESSED (WW-R-2121); dated additions to WW-X-1559, 1818 and 1819 in part 2, to WW-X-0976, 0998, 1000 and 1008 in [part 3](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_03.md), and to the Routes cells of WW-OE-0963, 0965, 1840 and 1841; a dated state line under the administrative table; new rows and additions in English (WW-GR-0006); earlier rows and text otherwise unchanged |
 | WW-AH-014 | 2026-12-23 | Recorded the units, constraints, edges, rules and endpoints of WW-MAIN-V08 (WW-TX-0008) | 7 unit lines; WW-T-2401 to 2419; index lines of WW-X-2401 to 2445 (blocks in [part 2](STORY_DISCLOSURE_AND_RECURRENCE_ATLAS_PART_02.md): 18 SAME_REFERENT_CONFIRMED and 1 SAME_EVENT_RETOLD with reviewer dispositions and WW-R-2407 to 2425, 16 POSSIBLE_SAME_REFERENT, 8 UNRESOLVED, 1 FORMAL_RHYME, 1 SITUATION_VARIATION); 24 rule lines; 39 endpoint lines, all OPEN; WW-X-2117, WW-X-2101 and WW-X-1517 raised to high (WW-R-2401, 2402); WW-OE-0696 and WW-OE-0489 closed at the name tier (WW-R-2406, 2426); dated additions to WW-X-0313, 0925, 0986, 1559, 2102, 2113, 2114 and 2118 and to thirteen endpoints |
+| WW-AH-016 | 2026-12-23 | After the review of pull request 1071: set the state of WW-OE-0655 (WW-R-2701, brought forward from WW-TX-0009) | Closed at the name tier; the journey tier stays open with WW-X-1551. No edge, constraint or reading changed. The number WW-AH-015 belongs to WW-TX-0009 |

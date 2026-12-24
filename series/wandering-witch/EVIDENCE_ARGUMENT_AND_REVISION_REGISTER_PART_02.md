@@ -3,7 +3,7 @@ title: "Wandering Witch — Evidence, Argument and Revision Register, Part 2: Re
 artifact_id: WW_ARGUMENT_REGISTER_PART_02
 part_of: WW_ARGUMENT_REGISTER
 artifact_type: evidence_argument_revision_register
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -2636,3 +2636,16 @@ WW-R-1501 to WW-R-1525 come from WW-MAIN-V05 (WW-TX-0005). WW-R-1501 to 1506 add
 - **Affected atlas, persona, study and model routes:** WW-OE-0489 in the index of open endpoints in the atlas; WW-X-2437, whose type does not change.
 - **Propagation status:** Written in the reading. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0008).
 - **Reviewer and date:** The independent critical review, 2026-12-23 (closure check, A-01). Written by the reviewer, entered by the principal.
+
+*Added 2026-12-23, after the review of pull request 1071.* WW-R-2701 was decided in WW-TX-0009, the transaction on WW-MAIN-V09, and accepted there by the independent critical review. It is brought forward word for word, because the question and every passage it rests on belong to V02, V03 and V05. No finding on V09 comes with it. The rest of that transaction, WW-R-2702 included, is not part of this publication; the word “closeout” in the field Propagation status means the closeout of WW-TX-0009. Four things are to be read with the row. The order of the two chapters is an inference (WW-T-1515). WW-X-1550 is confirmed at the name tier only, WW-X-1553 for サヤ at both tiers (WW-R-1520). That the pendant of V05 is the necklace of V02 is possible, not confirmed (WW-X-1552). In this publication only the atlas row WW-OE-0655 was changed; the persona ledger was not, and WW-OE-0307 stays OPEN although V02 chapter 8 tells a reunion 〔V02 s022.b0131–0135〕, because its revision is WW-R-2702.
+
+### WW-R-2701 — State of WW-OE-0655 set to CLOSED_BY_LATER_DISCLOSURE at the name tier
+
+- **Former version, formulation and boundary:** WW-OE-0655 (V02 chapter 8: whether サヤ and イレイナ meet again). OPEN. To the end of V08.
+- **Transition:** REVISE.
+- **Revised formulation:** CLOSED_BY_LATER_DISCLOSURE, name tier. In V05 chapter 9 bearers of the two names meet, after an earlier second meeting and with the pendant that サヤ had given. Whether the イレイナ of V05 is the one who promised in V02 to wait stays open at the journey tier (WW-X-1551).
+- **Decisive evidence:** The promise 〔V02 s022.b0484–0497〕; the meeting 〔V05 s029.b0046–0047〕, the pendant 〔V05 s029.b0176〕, the second meeting known to the sister 〔V05 s029.b0431〕. The order stands in WW-T-1515, the persons in WW-X-1550 and WW-X-1553 (confirmed at the name tier).
+- **Competing interpretation disposition:** Another “I” of the same name may be the narrator of V05. V03 chapter 14 has several, and all of them met サヤ a second time in the country of honest people 〔V03 s032.b0531〕, so that whichever of them narrates had that meeting behind her. The rival concerns the journey tier and not the name tier. V03 chapter 12 has the two in one country at different times and no meeting, which is why V03 left the row open. A text that set V05 chapter 9 before V02 chapter 8 would reverse the row.
+- **Affected atlas, persona, study and model routes:** WW-OE-0655 in the atlas; WW-OE-0307 (WW-R-2702); WW-SUB-001 and WW-SUB-002 in the persona ledger. WW-X-1551 is not changed.
+- **Propagation status:** Written in the reading. To be copied into the cumulative registers at closeout. Copied on 2026-12-23 (closeout of WW-TX-0009).
+- **Reviewer and date:** Accepted by the independent critical review, 2026-12-23. Written by the principal.

@@ -2,7 +2,7 @@
 title: "Wandering Witch — Current State and Corpus Map"
 artifact_id: WW_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.15"
+version: "1.16"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -82,6 +82,10 @@ On 2026-12-11 the owner authorized run `WW-RUN-20261211-A` under the [continuati
 
 The authorization was conditional on source admission, foundation verification and the initiation gate. It is not acceptance of future findings, not reconstruction readiness and not promotion of the architecture to STABILIZED. The owner's words are quoted in `WW-GR-0002`, which also marks the terms that are the coordinator's own readings. A later change of runtime and model, with no change of scope, is recorded in `WW-GR-0003`.
 
+The row on repository writes above is the instruction of 2026-12-11 and is kept as it was given. The owner's later authorizations for publication, of `WW-MAIN-V01` on 2026-12-13 and of `WW-MAIN-V02` to `V08` on 2026-12-23, are quoted with their extent in `WW-GR-0007` of the [boundary register](READING_BOUNDARY_AND_SYNTHESIS_REGISTER.md#gate-decisions). A draft or open pull request, an audit or a passing check is not itself an authorization.
+
+This entrypoint describes the run as published, to the end of `WW-MAIN-V08`. `WW-MAIN-V09` has since been read locally in `WW-TX-0009`, which is not part of this publication.
+
 Checkpoint cadence, set before reading under [architecture section 5](WW_SYNTHESIS_ARCHITECTURE.md#5-sequential-accumulation-local-volume-checkpoint): a method and architecture review after `WW-MAIN-V02`; full checkpoints after `WW-MAIN-V05`, `V10`, `V15`, `V20` and `V25`; and an immediate checkpoint on a major recurrence, a narrator reclassification or a source identity problem. Each is a condition of the next admission: `WW-MAIN-V03`, `V06`, `V11`, `V16` and `V21` are not admitted until the review or checkpoint before them is committed. The review after V02 is made by the coordinating session with an independent reviewer and is recorded as a gate decision. A full checkpoint is written by a separately commissioned analyst, tested by an independent evaluator, and recorded as a `WW-CP` row and a frozen document; it assesses monograph qualification and reviews the method and architecture.
 
 At the terminal boundary, the closeout of `WW-MAIN-V25` records `run_state: completed`, both next-operation fields `NONE` and the high-water mark `WW-MAIN-V25`, and leaves the lock OPEN. How that state passes validation depends on publication. If the owner authorizes publication before V25 closes, the run is published while still active and then closes by the ordinary route. Otherwise the run exists only on a local branch, and the commit that first records `completed` is the one commit of the run expected to fail author preflight, on the single message that a completed run cannot admit a reading; the next commit adds the portable completion proof that the initiation policy describes, and preflight must then pass in full. The stages after the terminal boundary admit no source.
@@ -110,7 +114,7 @@ Every volume reading follows [architecture section 5.1](WW_SYNTHESIS_ARCHITECTUR
 | How STILL_IMAGE was tested | Two image members of `WW-MAIN-V01` opened with the file-reading tool and described, including their lettering: one in the coordinating context, one in each of two independent contexts. No audio or continuous-video lane is needed or tested |
 | Filesystem read and write | Source directory read-only use verified; working directory write verified |
 | Source transport | Local files, read-only; deterministic extraction to an untracked cache |
-| Git write | Approved identity configured; the gate commit is the first local commit; remote publication not assigned |
+| Git write | Approved identity configured; the gate commit is the first local commit; remote publication only as authorized in `WW-GR-0007` |
 | Reasoning classes | Readings and interpretive register updates `SUBSTANTIVE_ANALYSIS`; checkpoints, monographs and specialist studies `DEEP_SYNTHESIS`; architecture review and continuous synthesis `PREMIUM_QUALITY_FIRST`; locator mapping `BOUNDED_STANDARD`; hashing and extraction `ROUTINE_FAST` by script |
 | Model and effort | Recorded per participant in each transaction record, only as observed |
 
