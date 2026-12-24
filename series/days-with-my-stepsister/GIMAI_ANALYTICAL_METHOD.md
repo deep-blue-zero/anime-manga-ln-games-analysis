@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Analytical Method"
 artifact_id: GIMAI_ANALYTICAL_METHOD
 artifact_type: analytical_method
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -84,6 +84,8 @@ A locator is `Vnn-SSS-Pn`: volume, spine member, and the ordinal of the paragrap
 
 Quote only the words that carry the evidence, normally one clause or sentence and never consecutive paragraphs. Every quotation is checked mechanically against the witness, with ruby omitted unless the ruby matters. Bulk text, images and extraction caches stay outside Git.
 
+From V12 a Japanese quotation is followed directly by an English translation in parentheses, and then by its locator. The translations are the analyst's own, and each reading says so once. Where an argument rests on register, wordplay, a form of address or an omitted subject, the reading says what the English does not show. A choice made in translating never proves the reading it assumes.
+
 ## 11. Prospective discipline
 
 Before a volume is opened, the entering state and open questions are already frozen by the previous transaction. V01 has an empty entering state. At the end of each volume the principal writes an exit freeze: established state, live hypotheses with rivals, and located forecasts that a later volume could confirm or defeat. A freeze is never edited; later evidence is recorded against it as an outcome.
@@ -106,14 +108,15 @@ Readings are written in English. Interpretation works from the Japanese text, an
 12. Dispositions of earlier claims and forecasts.
 13. Exit freeze and limits.
 
-A reading is an argument supported by evidence, not a chapter recap. It names its subjects under [section 15 of the handoff contract](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md).
+A reading is an argument supported by evidence, not a chapter recap. From V12 it is written in clear academic prose under the whole of [section 15 of the handoff contract](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md): it says what the text shows, who perceives or reports it, and how that supports the interpretation. It never narrates an inferred feeling as an observed event.
 
 ## 13. Completion
 
-A unit is complete when every spine member is accounted for, the whole narrative has been read by the principal, independent contributions and review are reconciled, quotations and locators pass the mechanical check, the ledgers named by the architecture are updated, the exit freeze exists, and the transaction record says what remains unresolved. A passing validator is not evidence that a reading is right.
+A unit is complete when every spine member is accounted for, the whole narrative has been read by the principal, independent contributions and review are reconciled, quotations and locators pass the mechanical check, the ledgers named by the architecture are updated, the editorial check of section 15.6 of the handoff contract is recorded, the exit freeze exists, and the transaction record says what remains unresolved. A passing validator is not evidence that a reading is right.
 
 ## Revision history
 
 - 1.0, 2026-12-22: initial method.
 - 1.1, 2026-12-22: section 1 gains the rule on writing that appears only inside an illustration. It arose from a page in V03 and was worded after that page had been seen, so it applies from V04.
 - 1.2, 2026-12-23: English becomes the primary language of the readings, at the owner's direction (section 12). Version 1.1 had prescribed Japanese prose with a short English orientation.
+- 1.3, 2026-12-23: sections 10, 12 and 13 adopt the analytical writing conventions of section 15 of the handoff contract (version 1.4), at the owner's direction, in force from V12, which was still awaiting acceptance. The accepted readings and records of V01 to V11 and of the side story `AD-S14` are not rewritten.
