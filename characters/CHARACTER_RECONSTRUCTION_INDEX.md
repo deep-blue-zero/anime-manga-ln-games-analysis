@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 371; `STALE` 29; `SUPERSEDED` 68
+- Recorded totals: `CANDIDATE` 372; `STALE` 29; `SUPERSEDED` 68
 
 ## Namespaces
 
@@ -72,6 +72,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`tokyo-7th-sisters`](reconstruction_index/tokyo-7th-sisters.md) | 9 | 19 |
 | [`tomozaki`](reconstruction_index/tomozaki.md) | 18 | 22 |
 | [`uma-musume`](reconstruction_index/uma-musume.md) | 3 | 3 |
+| [`wandering-witch`](reconstruction_index/wandering-witch.md) | 1 | 1 |
 | [`wuthering-waves`](reconstruction_index/wuthering-waves.md) | 2 | 2 |
 | [`yuru-camp`](reconstruction_index/yuru-camp.md) | 3 | 4 |
 
@@ -541,6 +542,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `uma-musume:admire-vega@road-to-the-top-film` | [`uma-musume-admire-vega-road-to-the-top-film-monograph-ledgers-synthesis-20261223-02`](reconstruction_index/uma-musume.md#uma-musume-admire-vega-road-to-the-top-film-monograph-ledgers-synthesis-20261223-02) | `CANDIDATE` | `C` | `2696d4326fe460028d6ecb3246171a3766737ad5` |
 | `uma-musume:okita-trainer@road-to-the-top-film` | [`uma-musume-okita-trainer-road-to-the-top-film-monograph-20261205-01`](reconstruction_index/uma-musume.md#uma-musume-okita-trainer-road-to-the-top-film-monograph-20261205-01) | `CANDIDATE` | `C` | `dc7af9d70563cee14c257405cd51de4b65ad7a88` |
 | `uma-musume:tm-opera-o@road-to-the-top-film` | [`uma-musume-tm-opera-o-road-to-the-top-film-monograph-ledgers-20261222-01`](reconstruction_index/uma-musume.md#uma-musume-tm-opera-o-road-to-the-top-film-monograph-ledgers-20261222-01) | `CANDIDATE` | `C` | `762cf71358e3b36655dc6496066e785c58edba24` |
+| `wandering-witch:saya@light-novel` | [`wandering-witch-saya-light-novel-ww-sub-002-monograph-20261224-01`](reconstruction_index/wandering-witch.md#wandering-witch-saya-light-novel-ww-sub-002-monograph-20261224-01) | `CANDIDATE` | `C` | `ac745d6d4b7f67e4ad8e5bbc47faf76357fb63a9` |
 | `wuthering-waves:augusta@game` | [`wuthering-waves-augusta-game-pre-av-deep-dive-20261119-01`](reconstruction_index/wuthering-waves.md#wuthering-waves-augusta-game-pre-av-deep-dive-20261119-01) | `CANDIDATE` | `C` | `cc0e909015692aa29cc1629031e516a4824ddc74` |
 | `wuthering-waves:iuno@game` | [`wuthering-waves-iuno-game-pre-av-deep-dive-20261119-01`](reconstruction_index/wuthering-waves.md#wuthering-waves-iuno-game-pre-av-deep-dive-20261119-01) | `CANDIDATE` | `C` | `75f290763feaa7bfef41770ed3991e4245358905` |
 | `yuru-camp:inuyama-aoi@manga` | [`yuru-camp-inuyama-aoi-manga-monograph-doc04-doc05-20261222-01`](reconstruction_index/yuru-camp.md#yuru-camp-inuyama-aoi-manga-monograph-doc04-doc05-20261222-01) | `STALE` | `B` | `762cf71358e3b36655dc6496066e785c58edba24` |
