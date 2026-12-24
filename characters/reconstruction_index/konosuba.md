@@ -1655,6 +1655,37 @@ Recorded assessments of subjects in the `konosuba` namespace of the [Character R
 - Evidence at basis commit:
   - [`konosuba:maxwell@original-light-novel#current-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/ec8d2a3f3ab9b5e96a84198931fc2e5068652bf2/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_MAXWELL_CHARACTER_MONOGRAPH.md)
 
+### Subject `konosuba:megumi@original-light-novel`
+
+- Registry file: [`characters/reconstruction_capabilities/konosuba/megumi@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/megumi@original-light-novel.jsonl)
+
+<a id="konosuba-megumi-original-light-novel-monograph-20261223-01"></a>
+
+#### Assessment `konosuba-megumi-original-light-novel-monograph-20261223-01`
+
+- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Entity: `konosuba:megumi`
+- Scope: continuity `original-light-novel`
+- Source boundary: The one reviewed item curated on konosuba:megumi@original-light-novel at basis\_commit: the active\_provisional series/konosuba/05 Specialist Synthesis/KONOSUBA\_MEGUMI\_CHARACTER\_MONOGRAPH.md, read in full, a Tier 2 monograph of the visiting magician Megumi in Yorimichi 1 \(YORI-01 U024, text/part0022.html, paragraphs P1-472\) that claims paragraph and ruby scope only, with no image or whole-edition credit and no new primary reading. The cohort evidence index it links, series/konosuba/08 Evidence and Indexes/KONOSUBA\_YORIMICHI01\_VISITORS\_COHORT43\_EVIDENCE\_INDEX.md, is the only file evidence-gaps lists for her; it was read to bound the claims and is not used as evidence. The evaluator inspected no primary source.
+- Temporal boundary: YORI-01 U024 only, in the monograph's paragraph order: the meal and name exchange \(P62, P86\), sympathy for Kazuma's account \(P100, P113\), the next-day check against other accounts and the interrupted near-apology \(P180-196\), the guild's reported praise \(P254\), the rule objection \(P272\), the reinforcement proposal \(P337\), the reaction to Explosion \(P384-385\), the reputational explanation with Rakuresu \(P425-427\), the reported family legacy \(P449\) and her account at P465. Nothing before or after U024 is evidenced.
+- Basis commit: `45642414b07ceb59f5589574c2fbaf844e2caae2`
+- Evidence set: `CHARACTER_EVIDENCE_SET_V1` `57ad6d00fe2d9d7a24fab5fcc32cee703393918f7db5340c6ab8ccc2aae085b5`
+- Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
+- Overall tier: provisional `E` — limited/local evidence suitable for bounded canon questions only
+- Scenario readiness: `DIALOGUE` NOT_READY; `CROSS_SCENARIO` NOT_READY; `MUNDANE_SOCIAL` NOT_READY; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` NOT_READY
+  - `CROSS_SCENARIO` bounds: chronology YORI-01 U024 from the meal to her account at P465; nothing earlier or later.; interlocutor Kazuma as a persuasive informant, Ozuma and Rakuresu as her companions, the principal party as a stronger group and Megumin as a resembling magician, as sampled; the refusal applies to any counterpart.; settings The Yorimichi 1 visit, the challenge and the wolf hunt as the monograph records them; No domestic, family or mission setting; No inferred reincarnator inheritance or spell inventory
+- Dimension grades: `PSYCHOLOGICAL_MODEL` E; `LONGITUDINAL_STATE` E; `VOICE_REGISTER` E; `MUNDANE_BEHAVIOR` E; `RELATIONSHIP_CONDITIONING` E; `INTERIORITY` NOT_ASSESSED; `CONFLICT_BEHAVIOR` E; `ETHICAL_DELIBERATION` E; `HUMOR_PLAY` NOT_ASSESSED; `SOURCE_COMPLETENESS` D; `NEGATIVE_EVIDENCE` C; `TEMPORAL_SPECIFICITY` C
+- Known limits:
+  - `attribution-boundaries` (evidence-backed limitation): The untagged group insults at P207-211 cannot all be assigned to her, the final collective prostration belongs to Kazuma's party \(P472\), the guild's praise of her finishing blow \(P254\) is a report rather than a displayed casting, and her reinforcement proposal \(P337\) is not carried out. The scene's comedy turns on the principals meeting more conventional doubles and proves no fixed trait of hers.
+  - `checking-and-pressure` (evidence-backed limitation): She both checks Kazuma's account against other accounts \(P180, P186\) and falters into a near-apology under his anger \(P182-194\) until Ozuma interrupts \(P196\). A model must keep both: she is neither simply credulous nor a consistently rigorous investigator, and the near-apology is not a completed retraction.
+  - `no-interior-access` (evidence gap): No interior narration of hers is analyzed; her reactions are outward \(tears at P100 and P113, sweat and backward movement at P384-385\) or her own spoken explanations.
+  - `not-megumin` (evidence-backed limitation): Megumi is distinct from Megumin; the name and party-position resemblance belong to the encounter, and Megumin's performance and obsession must not be imported. Her grandfather's Japanese origin is Kazuma's inference \(P87\), and the magical legacy she continues is her own unfinished report \(P449\).
+  - `one-unit-no-model` (evidence-backed limitation): Every claim comes from YORI-01 U024. The monograph's scope decision says the sequence earns a Tier 2 monograph but does not isolate a generative policy distinct from ordinary sympathy, evidence checking and group loyalty, and asks for evidence separating her responses to a persuasive stranger, a trusted companion and an authority under comparable stakes before modeling.
+  - `outside-unit` (evidence gap): Nothing before or after U024 is evidenced: her response to the prostration, any completed moral revision, the content and outcome of her grandfather's wishes, and any later appearance.
+  - `uncurated-cohort-index` (evidence gap): The cohort index series/konosuba/08 Evidence and Indexes/KONOSUBA\_YORIMICHI01\_VISITORS\_COHORT43\_EVIDENCE\_INDEX.md \(active\_provisional\), the only file evidence-gaps lists for her, is not curated on this subject. Its Megumi row and row 447 restate the monograph's locators and add no reading. Grades rest on the monograph.
+- Evidence at basis commit:
+  - [`konosuba:megumi@original-light-novel#expanded-cohort-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/45642414b07ceb59f5589574c2fbaf844e2caae2/series/konosuba/05%20Specialist%20Synthesis/KONOSUBA_MEGUMI_CHARACTER_MONOGRAPH.md)
+
 ### Subject `konosuba:megumin@original-light-novel`
 
 - Registry file: [`characters/reconstruction_capabilities/konosuba/megumin@original-light-novel.jsonl`](../reconstruction_capabilities/konosuba/megumin@original-light-novel.jsonl)

@@ -14,7 +14,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 
 #### Assessment `project-sekai-airi-game-generation-2-package-20261121-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `project-sekai:airi`
 - Scope: continuity `project-sekai-game`
 - Source boundary: Only the subject's five curated REVIEWED items at basis\_commit, each read in full with its front matter: the canonical V1 MORE MORE JUMP! main-story synthesis \(Japanese mmj\_01\_00-mmj\_01\_20 at the EVENT\_0213 lock\); the canonical EVENT\_0005 and EVENT\_0011 MMJ deep readings, each a discrete event envelope; and the canonical Generation 2 Airi \(Momoi Airi\) monograph and reconstruction model through EVENT\_0222 at the PJSK\_SOURCE\_20261030T035133Z\_EVENT\_0222 lock, located by story, event, card, area and My SEKAI locators. Speech is the original-Japanese textual register; no performed voice or audiovisual analysis is admitted. Later event readings cited by the monograph \(E0153, E0168, E0176, E0190, E0198, E0206, E0209, E0213, E0214\), ledgers, the evidence index and Generation 1 files are not curated on this subject and no claim rests on them beyond what the curated items state. The package's R4 readiness label is project-local and was not adopted. No primary source was inspected.
@@ -22,7 +22,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 - Basis commit: `ceaf6e27f4ab956a72e9f59ffcfc9085b2b0aa9a`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `cb4ec1f3b04cb30d32895b0477a96ff93aceb8b6365de69e8f78bbf9112d3e6b`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative written-Japanese lines only, never presented as quotation; select state, recipient, task and aim before wording.
   - `DIALOGUE` condition: Use わたし; keep アンタ to a close, emphatic quartet exchange, not a universal address; address Mao as 佐原さん and Kanade as 宵崎さん in the sampled exchanges; polite requests to production staff.
@@ -61,6 +61,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
   - [`project-sekai:airi@game#reviewed-model-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/ceaf6e27f4ab956a72e9f59ffcfc9085b2b0aa9a/series/project-sekai/05_CHARACTER_RECONSTRUCTION/MOMOI_AIRI/PJSK_MOMOI_AIRI_RECONSTRUCTION_MODEL.md)
   - [`project-sekai:airi@game#reviewed-monograph-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/ceaf6e27f4ab956a72e9f59ffcfc9085b2b0aa9a/series/project-sekai/05_CHARACTER_RECONSTRUCTION/MOMOI_AIRI/PJSK_MOMOI_AIRI_CHARACTER_MONOGRAPH.md)
   - [`project-sekai:airi@game#reviewed-shared-synthesis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/ceaf6e27f4ab956a72e9f59ffcfc9085b2b0aa9a/series/project-sekai/02_MAIN_STORY_FOUNDATIONS/MMJ/PJSK_MMJ_MAIN_STORY_SYNTHESIS.md)
+- Stale reason: reconstruction\_status.py currentness at main 778cea4624d00c64a1e62ce6b64c371d73ef177e reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#1070 \(commit 87b400da, merged at bb1a01860060cd7eea7cb6f2691c91e8c12d2a72\) added the reviewed evidence item project-sekai:airi@game\#reviewed-evidence-index-through-event-0222 \(MOMOI\_AIRI/PJSK\_MOMOI\_AIRI\_EVIDENCE\_INDEX.md\) and joined it to the coverage reviewed-dedicated-package-through-event-0222. The evidence this assessment cites is unchanged, but the discovery row's reviewed evidence and coverage no longer match its basis. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `project-sekai:emu@game`
 
@@ -70,7 +71,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 
 #### Assessment `project-sekai-emu-game-generation-2-package-20261119-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `project-sekai:emu`
 - Scope: continuity `project-sekai-game`
 - Source boundary: Only the subject's three curated REVIEWED items at basis\_commit, each read in full with its front matter: the canonical V1 Wonderlands×Showtime main-story causal synthesis \(Japanese wonder\_01\_00-wonder\_01\_20 at the EVENT\_0213 lock\), and the canonical Generation 2 Emu \(Otori Emu\) monograph and reconstruction model through EVENT\_0222 at the PJSK\_SOURCE\_20261030T035133Z\_EVENT\_0222 lock, located by story, event and My SEKAI locators; the My SEKAI material remains undated conditional-encounter evidence. Speech is the original-Japanese textual register; no performed voice or audiovisual analysis is admitted. The WxS textual-register remediation audit \(Emu scene tests E1-E6\) was read only as method context and calibration; the event readings, ledgers and Generation 1 files are not curated on this subject and no claim rests on them. The model's R4 readiness label is project-local and was not adopted. No primary source was inspected.
@@ -78,7 +79,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 - Basis commit: `d970f85e940160938343d27cdcbc2826d1199885`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `a8d2a0a09c4e0152dc04aafc39e3aab5e63303866b270722468f514e1ad3ffff`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative written-Japanese lines only, never presented as quotation; select state, recipient, authorization, role and aim before wording.
   - `DIALOGUE` condition: 「あたし」 remains possible in serious polite advocacy; formal 「私」 or 「私達」 belong to the located institutional and impersonation scenes and are not mechanically assigned to every formal setting.
@@ -114,6 +115,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
   - [`project-sekai:emu@game#reviewed-model-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d970f85e940160938343d27cdcbc2826d1199885/series/project-sekai/05_CHARACTER_RECONSTRUCTION/OTORI_EMU/PJSK_OTORI_EMU_RECONSTRUCTION_MODEL.md)
   - [`project-sekai:emu@game#reviewed-monograph-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d970f85e940160938343d27cdcbc2826d1199885/series/project-sekai/05_CHARACTER_RECONSTRUCTION/OTORI_EMU/PJSK_OTORI_EMU_CHARACTER_MONOGRAPH.md)
   - [`project-sekai:emu@game#reviewed-shared-synthesis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d970f85e940160938343d27cdcbc2826d1199885/series/project-sekai/02_MAIN_STORY_FOUNDATIONS/WXS/PJSK_WXS_MAIN_STORY_SYNTHESIS.md)
+- Stale reason: reconstruction\_status.py currentness at main 778cea4624d00c64a1e62ce6b64c371d73ef177e reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#1070 \(commit 4c6220aa, merged at bb1a01860060cd7eea7cb6f2691c91e8c12d2a72\) added the reviewed evidence item project-sekai:emu@game\#reviewed-evidence-index-through-event-0222 \(OTORI\_EMU/PJSK\_OTORI\_EMU\_EVIDENCE\_INDEX.md\) and joined it to the coverage reviewed-dedicated-package-through-event-0222. The evidence this assessment cites is unchanged, but the discovery row's reviewed evidence and coverage no longer match its basis. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `project-sekai:haruka@game`
 
@@ -123,7 +125,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 
 #### Assessment `project-sekai-haruka-game-generation-2-package-20261119-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `project-sekai:haruka`
 - Scope: continuity `project-sekai-game`
 - Source boundary: Only the subject's five curated REVIEWED items at basis\_commit, each read in full with its front matter: the canonical V1 MORE MORE JUMP! main-story synthesis \(Japanese mmj\_01\_00-mmj\_01\_20 at the EVENT\_0213 lock\); the canonical EVENT\_0005 and EVENT\_0011 MMJ deep readings, each a discrete event envelope; and the canonical Generation 2 Haruka \(Kiritani Haruka\) monograph and reconstruction model through EVENT\_0222 at the PJSK\_SOURCE\_20261030T035133Z\_EVENT\_0222 lock, located by story, event, card and My SEKAI locators. Speech is the original-Japanese textual register; no performed voice or audiovisual analysis is admitted. The EVENT\_0222 readiness matrix was read only as method context; later event readings, ledgers, the evidence index and Generation 1 files are not curated on this subject and no claim rests on them. The package's R4 readiness label is project-local and was not adopted. No primary source was inspected.
@@ -131,7 +133,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 - Basis commit: `d970f85e940160938343d27cdcbc2826d1199885`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `fd9b40086da0de26801e414d9671c00a44db5aee56b33cbfe1c2d6826ba12067`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative written-Japanese lines only, never presented as quotation; select state, recipient, mode and aim before wording.
   - `DIALOGUE` condition: Use 私 with clear reasons, qualifications such as 思う and direct requests in planning; specific advice followed by a question with Minori; senior-directed courtesy toward Airi at formation.
@@ -169,6 +171,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
   - [`project-sekai:haruka@game#reviewed-model-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d970f85e940160938343d27cdcbc2826d1199885/series/project-sekai/05_CHARACTER_RECONSTRUCTION/KIRITANI_HARUKA/PJSK_KIRITANI_HARUKA_RECONSTRUCTION_MODEL.md)
   - [`project-sekai:haruka@game#reviewed-monograph-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d970f85e940160938343d27cdcbc2826d1199885/series/project-sekai/05_CHARACTER_RECONSTRUCTION/KIRITANI_HARUKA/PJSK_KIRITANI_HARUKA_CHARACTER_MONOGRAPH.md)
   - [`project-sekai:haruka@game#reviewed-shared-synthesis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d970f85e940160938343d27cdcbc2826d1199885/series/project-sekai/02_MAIN_STORY_FOUNDATIONS/MMJ/PJSK_MMJ_MAIN_STORY_SYNTHESIS.md)
+- Stale reason: reconstruction\_status.py currentness at main 778cea4624d00c64a1e62ce6b64c371d73ef177e reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#1070 \(commit 87b400da, merged at bb1a01860060cd7eea7cb6f2691c91e8c12d2a72\) added the reviewed evidence item project-sekai:haruka@game\#reviewed-evidence-index-through-event-0222 \(KIRITANI\_HARUKA/PJSK\_KIRITANI\_HARUKA\_EVIDENCE\_INDEX.md\) and joined it to the coverage reviewed-dedicated-package-through-event-0222. The evidence this assessment cites is unchanged, but the discovery row's reviewed evidence and coverage no longer match its basis. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `project-sekai:ichika@game`
 
@@ -178,7 +181,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 
 #### Assessment `project-sekai-ichika-game-generation-2-package-20261122-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `project-sekai:ichika`
 - Scope: continuity `project-sekai-game`
 - Source boundary: Only the subject's three curated REVIEWED items at basis\_commit, each read in full with its front matter: the canonical V1 Leo/need main-story causal synthesis \(Japanese leo\_01\_00-leo\_01\_20, 1,746 records, at the EVENT\_0213 lock\), and the canonical Generation 2 Ichika \(Hoshino Ichika\) monograph and reconstruction model through EVENT\_0222 at the PJSK\_SOURCE\_20261030T035133Z\_EVENT\_0222 lock, located by story, event, card and area locators. Speech is the original-Japanese textual register; no performed voice or audiovisual analysis is admitted. The uncurated Ichika evidence index and its six-lane retrospective fit audit were read only as method context and calibration; the event readings, ledgers and Generation 1 files are not curated on this subject and no claim rests on them. The package's R4 readiness label is project-local and was not adopted. No primary source was inspected.
@@ -186,7 +189,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 - Basis commit: `2c737335c530e592df242ed5a376a57c59efd45d`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `c0ded1548624f4a2f610683c6c998c76350fe4f6571a41069421a61ba47113f9`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\); evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative written-Japanese lines only, never presented as quotation; select state, recipient and mode before wording.
   - `DIALOGUE` condition: Use 「私」 and given names without honorifics for Saki, Honami and Shiho; 「アオイさん」 and polite, specific appreciation for Aoi; polite narration for the public band account.
@@ -224,6 +227,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
   - [`project-sekai:ichika@game#reviewed-model-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/2c737335c530e592df242ed5a376a57c59efd45d/series/project-sekai/05_CHARACTER_RECONSTRUCTION/HOSHINO_ICHIKA/PJSK_HOSHINO_ICHIKA_RECONSTRUCTION_MODEL.md)
   - [`project-sekai:ichika@game#reviewed-monograph-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/2c737335c530e592df242ed5a376a57c59efd45d/series/project-sekai/05_CHARACTER_RECONSTRUCTION/HOSHINO_ICHIKA/PJSK_HOSHINO_ICHIKA_CHARACTER_MONOGRAPH.md)
   - [`project-sekai:ichika@game#reviewed-shared-synthesis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/2c737335c530e592df242ed5a376a57c59efd45d/series/project-sekai/02_MAIN_STORY_FOUNDATIONS/LEO_NEED/PJSK_LEO_NEED_MAIN_STORY_SYNTHESIS.md)
+- Stale reason: reconstruction\_status.py currentness at main 17b0d4c6c4dbe199ca8594828c55ed39df2b4b26 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#1068 \(commit 495f3e70, merged at 17b0d4c6\) added the reviewed evidence item project-sekai:ichika@game\#reviewed-evidence-index-through-event-0222 \(HOSHINO\_ICHIKA/PJSK\_HOSHINO\_ICHIKA\_EVIDENCE\_INDEX.md\) and joined it to the coverage reviewed-dedicated-package-through-event-0222. The evidence this assessment cites is unchanged, but the discovery row's reviewed evidence and coverage no longer match its basis. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `project-sekai:minori@game`
 
@@ -233,7 +237,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 
 #### Assessment `project-sekai-minori-game-generation-2-package-20261119-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `project-sekai:minori`
 - Scope: continuity `project-sekai-game`
 - Source boundary: Only the subject's five curated REVIEWED items at basis\_commit, each read in full with its front matter: the canonical V1 MORE MORE JUMP! main-story synthesis \(Japanese mmj\_01\_00-mmj\_01\_20 at the EVENT\_0213 lock\); the canonical EVENT\_0005 and EVENT\_0011 MMJ deep readings, each a discrete event envelope; and the canonical Generation 2 Minori \(Hanasato Minori\) monograph and reconstruction model through EVENT\_0222 at the PJSK\_SOURCE\_20261030T035133Z\_EVENT\_0222 lock, located by story, event, card, area and My SEKAI locators. Speech is the original-Japanese textual register; no performed voice or audiovisual analysis is admitted. The EVENT\_0222 readiness matrix was read only as method context; later event readings, ledgers, the evidence index and Generation 1 files are not curated on this subject and no claim rests on them. The package's R4 readiness label is project-local and was not adopted. No primary source was inspected.
@@ -241,7 +245,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 - Basis commit: `d970f85e940160938343d27cdcbc2826d1199885`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `716cee80e1966400881ed092b9abbf4d9a50ee088331c42cd5732f551ee70463`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative written-Japanese lines only, never presented as quotation; select state, recipient, task and aim before wording.
   - `DIALOGUE` condition: Use わたし; address Haruka as 遥ちゃん only after the main-story permission; keep polite さん address to a moved public recipient such as Hikarin.
@@ -279,6 +283,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
   - [`project-sekai:minori@game#reviewed-model-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d970f85e940160938343d27cdcbc2826d1199885/series/project-sekai/05_CHARACTER_RECONSTRUCTION/HANASATO_MINORI/PJSK_HANASATO_MINORI_RECONSTRUCTION_MODEL.md)
   - [`project-sekai:minori@game#reviewed-monograph-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d970f85e940160938343d27cdcbc2826d1199885/series/project-sekai/05_CHARACTER_RECONSTRUCTION/HANASATO_MINORI/PJSK_HANASATO_MINORI_CHARACTER_MONOGRAPH.md)
   - [`project-sekai:minori@game#reviewed-shared-synthesis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d970f85e940160938343d27cdcbc2826d1199885/series/project-sekai/02_MAIN_STORY_FOUNDATIONS/MMJ/PJSK_MMJ_MAIN_STORY_SYNTHESIS.md)
+- Stale reason: reconstruction\_status.py currentness at main 778cea4624d00c64a1e62ce6b64c371d73ef177e reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#1070 \(commit 87b400da, merged at bb1a01860060cd7eea7cb6f2691c91e8c12d2a72\) added the reviewed evidence item project-sekai:minori@game\#reviewed-evidence-index-through-event-0222 \(HANASATO\_MINORI/PJSK\_HANASATO\_MINORI\_EVIDENCE\_INDEX.md\) and joined it to the coverage reviewed-dedicated-package-through-event-0222. The evidence this assessment cites is unchanged, but the discovery row's reviewed evidence and coverage no longer match its basis. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `project-sekai:nene@game`
 
@@ -288,7 +293,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 
 #### Assessment `project-sekai-nene-game-generation-2-package-20261116-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `project-sekai:nene`
 - Scope: continuity `project-sekai-game`
 - Source boundary: Only the subject's three curated REVIEWED items at basis\_commit, each read in full with its front matter: the canonical V1 Wonderlands×Showtime main-story causal synthesis \(Japanese main story wonder\_01\_00–wonder\_01\_20, source lock PJSK\_SOURCE\_20260822T184634Z\_EVENT\_0213\), and the canonical Generation 2 Kusanagi Nene character monograph and reconstruction model \(source lock PJSK\_SOURCE\_20261030T035133Z\_EVENT\_0222, admitted Japanese textual event, card, area and supplemental analysis through EVENT\_0222\). Locators are those recorded in the admitted analysis; no primary transcript or audiovisual performance was inspected. Event readings, longitudinal ledgers, the subject's evidence index, the supplemental scene audit and Generation 1 are referenced by these files but not curated on the row and were not used. The project-local R4\_MATURE\_RECONSTRUCTION label is not inherited.
@@ -296,7 +301,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 - Basis commit: `51d0e99d78a1f60d8d1551a03c58f8e7291e2b27`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `2485e26e52848cb8d94f457541a9b6913a151733caa69e218e3848a05213fd13`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative written-Japanese lines only, never presented as quotation; select domain \(acting, singing, direction, social approach, game\) and recipient before wording.
   - `DIALOGUE` condition: Use 「わたし」 as self-reference; 「私」 and romantic address belong to Heart's performed role and never to Nene's everyday speech.
@@ -333,6 +338,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
   - [`project-sekai:nene@game#reviewed-model-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/51d0e99d78a1f60d8d1551a03c58f8e7291e2b27/series/project-sekai/05_CHARACTER_RECONSTRUCTION/KUSANAGI_NENE/PJSK_KUSANAGI_NENE_RECONSTRUCTION_MODEL.md)
   - [`project-sekai:nene@game#reviewed-monograph-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/51d0e99d78a1f60d8d1551a03c58f8e7291e2b27/series/project-sekai/05_CHARACTER_RECONSTRUCTION/KUSANAGI_NENE/PJSK_KUSANAGI_NENE_CHARACTER_MONOGRAPH.md)
   - [`project-sekai:nene@game#reviewed-shared-synthesis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/51d0e99d78a1f60d8d1551a03c58f8e7291e2b27/series/project-sekai/02_MAIN_STORY_FOUNDATIONS/WXS/PJSK_WXS_MAIN_STORY_SYNTHESIS.md)
+- Stale reason: reconstruction\_status.py currentness at main 778cea4624d00c64a1e62ce6b64c371d73ef177e reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#1070 \(commit 4c6220aa, merged at bb1a01860060cd7eea7cb6f2691c91e8c12d2a72\) added the reviewed evidence item project-sekai:nene@game\#reviewed-evidence-index-through-event-0222 \(KUSANAGI\_NENE/PJSK\_KUSANAGI\_NENE\_EVIDENCE\_INDEX.md\) and joined it to the coverage reviewed-dedicated-package-through-event-0222. The evidence this assessment cites is unchanged, but the discovery row's reviewed evidence and coverage no longer match its basis. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `project-sekai:rui@game`
 
@@ -342,7 +348,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 
 #### Assessment `project-sekai-rui-game-generation-2-package-20261116-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `project-sekai:rui`
 - Scope: continuity `project-sekai-game`
 - Source boundary: Only the subject's three curated REVIEWED items at basis\_commit, each read in full with its front matter: the canonical V1 Wonderlands×Showtime main-story causal synthesis \(Japanese main story wonder\_01\_00–wonder\_01\_20, source lock PJSK\_SOURCE\_20260822T184634Z\_EVENT\_0213\), and the canonical Generation 2 Kamishiro Rui character monograph and reconstruction model \(source lock PJSK\_SOURCE\_20261030T035133Z\_EVENT\_0222, admitted Japanese textual event, card, area and supplemental analysis through EVENT\_0222\). Locators are those recorded in the admitted analysis; no primary transcript or audiovisual performance was inspected. Event readings, historical ledger states, the subject's evidence index, the supplemental scene audit, the execution record and Generation 1 are referenced by these files but not curated on the row and were not used. The project-local R4\_MATURE\_RECONSTRUCTION label is not inherited.
@@ -350,7 +356,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 - Basis commit: `51d0e99d78a1f60d8d1551a03c58f8e7291e2b27`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `65505cccf5e9877134989de5860069c87415033df8c8b244953e786f9d527a07`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative written-Japanese lines only, never presented as quotation; fix state, recipient, what Rui knows, whether he has permission and the active relationship before wording.
   - `DIALOGUE` condition: Use 「僕」 as self-reference; 「祖父」／「拓海」 and other film-role lines are performed speech, and parenthesized planning is private thought, not dialogue.
@@ -391,6 +397,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
   - [`project-sekai:rui@game#reviewed-model-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/51d0e99d78a1f60d8d1551a03c58f8e7291e2b27/series/project-sekai/05_CHARACTER_RECONSTRUCTION/KAMISHIRO_RUI/PJSK_KAMISHIRO_RUI_RECONSTRUCTION_MODEL.md)
   - [`project-sekai:rui@game#reviewed-monograph-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/51d0e99d78a1f60d8d1551a03c58f8e7291e2b27/series/project-sekai/05_CHARACTER_RECONSTRUCTION/KAMISHIRO_RUI/PJSK_KAMISHIRO_RUI_CHARACTER_MONOGRAPH.md)
   - [`project-sekai:rui@game#reviewed-shared-synthesis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/51d0e99d78a1f60d8d1551a03c58f8e7291e2b27/series/project-sekai/02_MAIN_STORY_FOUNDATIONS/WXS/PJSK_WXS_MAIN_STORY_SYNTHESIS.md)
+- Stale reason: reconstruction\_status.py currentness at main 778cea4624d00c64a1e62ce6b64c371d73ef177e reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#1070 \(commit 4c6220aa, merged at bb1a01860060cd7eea7cb6f2691c91e8c12d2a72\) added the reviewed evidence item project-sekai:rui@game\#reviewed-evidence-index-through-event-0222 \(KAMISHIRO\_RUI/PJSK\_KAMISHIRO\_RUI\_EVIDENCE\_INDEX.md\) and joined it to the coverage reviewed-dedicated-package-through-event-0222. The evidence this assessment cites is unchanged, but the discovery row's reviewed evidence and coverage no longer match its basis. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `project-sekai:shizuku@game`
 
@@ -400,7 +407,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 
 #### Assessment `project-sekai-shizuku-game-generation-2-package-20261122-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `project-sekai:shizuku`
 - Scope: continuity `project-sekai-game`
 - Source boundary: Only the subject's five curated REVIEWED items at basis\_commit, each read in full with its front matter: the canonical V1 MORE MORE JUMP! main-story synthesis \(Japanese mmj\_01\_00-mmj\_01\_20 at the EVENT\_0213 lock\); the canonical EVENT\_0005 and EVENT\_0011 MMJ deep readings, each a discrete event envelope \(EVENT\_0011 with its cards and fifteen linked undated areas\); and the canonical Generation 2 Hinomori Shizuku monograph and reconstruction model through EVENT\_0222 at the PJSK\_SOURCE\_20261030T035133Z\_EVENT\_0222 lock, located by story, event, card, area and My SEKAI locators. Speech is the original-Japanese textual register; no performed voice or audiovisual analysis is admitted. Later event readings cited by the monograph \(E0111, E0117, E0130, E0151, E0156, E0183, E0206, E0207, E0209, E0213\), ledgers, the evidence index and Generation 1 files are not curated on this subject and no claim rests on them beyond what the curated items state. The package's R4 readiness label is project-local and was not adopted. No primary source was inspected.
@@ -408,7 +415,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 - Basis commit: `2c737335c530e592df242ed5a376a57c59efd45d`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `51e1af650122f701e8f1ba49eab448ea7101ff9677800d411741bedec97e8627`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, single counting of uncertainty, dialogue constrained-use test, chronology splits, relationship-transfer safeguards and control-state attribution\); evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Written Japanese register only, as illustration, never quotation; no claim about breath, pitch, timing or vocal softness.
   - `DIALOGUE` condition: Use the located forms for the located recipients \(アリサちゃん, 遥ちゃん, 朝比奈さん, しぃちゃん, Luka-chan\) and honor the chronology of title permissions: senior titles are dropped only after membership.
@@ -447,6 +454,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
   - [`project-sekai:shizuku@game#reviewed-model-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/2c737335c530e592df242ed5a376a57c59efd45d/series/project-sekai/05_CHARACTER_RECONSTRUCTION/HINOMORI_SHIZUKU/PJSK_HINOMORI_SHIZUKU_RECONSTRUCTION_MODEL.md)
   - [`project-sekai:shizuku@game#reviewed-monograph-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/2c737335c530e592df242ed5a376a57c59efd45d/series/project-sekai/05_CHARACTER_RECONSTRUCTION/HINOMORI_SHIZUKU/PJSK_HINOMORI_SHIZUKU_CHARACTER_MONOGRAPH.md)
   - [`project-sekai:shizuku@game#reviewed-shared-synthesis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/2c737335c530e592df242ed5a376a57c59efd45d/series/project-sekai/02_MAIN_STORY_FOUNDATIONS/MMJ/PJSK_MMJ_MAIN_STORY_SYNTHESIS.md)
+- Stale reason: reconstruction\_status.py currentness at main 778cea4624d00c64a1e62ce6b64c371d73ef177e reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#1070 \(commit 87b400da, merged at bb1a01860060cd7eea7cb6f2691c91e8c12d2a72\) added the reviewed evidence item project-sekai:shizuku@game\#reviewed-evidence-index-through-event-0222 \(HINOMORI\_SHIZUKU/PJSK\_HINOMORI\_SHIZUKU\_EVIDENCE\_INDEX.md\) and joined it to the coverage reviewed-dedicated-package-through-event-0222. The evidence this assessment cites is unchanged, but the discovery row's reviewed evidence and coverage no longer match its basis. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 ### Subject `project-sekai:tsukasa@game`
 
@@ -456,7 +464,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 
 #### Assessment `project-sekai-tsukasa-game-generation-2-package-20261116-02`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `project-sekai:tsukasa`
 - Scope: continuity `project-sekai-game`
 - Source boundary: Only the subject's three curated REVIEWED items at basis\_commit, each read in full with its front matter: the canonical V1 Wonderlands×Showtime main-story causal synthesis \(Japanese wonder\_01\_00-wonder\_01\_20 at the EVENT\_0213 lock\), and the canonical Generation 2 Tsukasa monograph and reconstruction model through EVENT\_0222 at the PJSK\_SOURCE\_20261030T035133Z\_EVENT\_0222 lock, located by story, event, card, area and My SEKAI locators; the My SEKAI material remains undated conditional-encounter evidence. Speech is the original-Japanese textual register; no performed voice or audiovisual analysis is admitted. The project reconstruction method and the WxS textual-register remediation audit \(Tsukasa scene tests T1-T6\) were read only as method context and calibration; the uncurated evidence index, event readings, ledgers and Generation 1 files are not curated on this subject and no claim rests on them. The model's R4 readiness label is project-local and was not adopted. No primary source was inspected.
@@ -464,7 +472,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
 - Basis commit: `58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `6b245a574431fe0fd768702d041c103f0bfa3f723036b4d8c581d720205ba0a5`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, including the owner calibration rulings; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` NOT_READY; `ROMANCE_RELATIONSHIP` NOT_ASSESSED; `PROFESSIONAL_CONTEXT` CONDITIONAL
   - `DIALOGUE` condition: Illustrative written-Japanese lines only, never presented as quotation; select state, recipient, information and aim before wording.
   - `DIALOGUE` condition: Use the register table's observed alternatives under the historical state, recipient, available information and immediate aim jointly. 「僕」 and 「オレ」 are both attested; the single early deferential 「僕」 is not a frequency rule, 「オレ」 is not invariant, and addressee alone does not select a pronoun. No later developmental origin for politeness is inferred.
@@ -497,6 +505,7 @@ Recorded assessments of subjects in the `project-sekai` namespace of the [Charac
   - [`project-sekai:tsukasa@game#reviewed-monograph-through-event-0222`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a/series/project-sekai/05_CHARACTER_RECONSTRUCTION/TENMA_TSUKASA/PJSK_TENMA_TSUKASA_CHARACTER_MONOGRAPH.md)
   - [`project-sekai:tsukasa@game#reviewed-shared-synthesis`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/58340ff57a3ae0e5f7b3d97996ba9ad47cc24d4a/series/project-sekai/02_MAIN_STORY_FOUNDATIONS/WXS/PJSK_WXS_MAIN_STORY_SYNTHESIS.md)
 - Supersedes: `project-sekai-tsukasa-game-generation-2-package-20261116-01`
+- Stale reason: reconstruction\_status.py currentness at main 778cea4624d00c64a1e62ce6b64c371d73ef177e reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#1070 \(commit 4c6220aa, merged at bb1a01860060cd7eea7cb6f2691c91e8c12d2a72\) added the reviewed evidence item project-sekai:tsukasa@game\#reviewed-evidence-index-through-event-0222 \(TENMA\_TSUKASA/PJSK\_TENMA\_TSUKASA\_EVIDENCE\_INDEX.md\) and joined it to the coverage reviewed-dedicated-package-through-event-0222. The evidence this assessment cites is unchanged, but the discovery row's reviewed evidence and coverage no longer match its basis. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 <a id="project-sekai-tsukasa-game-generation-2-package-20261116-01"></a>
 
