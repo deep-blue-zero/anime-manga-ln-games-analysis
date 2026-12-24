@@ -22,7 +22,7 @@ The translations from the Japanese are the analyst's own; no published translati
 
 Codes: GC is a claim, GF a forecast, GQ an open question, GP a person, GR a tie, GA an agreement, GL a row on ordinary life, GV on voice, GK on time or knowledge. Their full wording stands in the [register](../GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md), the [ledger of people](../GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md) and the [chronology ledger](../GIMAI_CHRONOLOGY_AND_KNOWLEDGE_LEDGER.md).
 
-Three things come later and have a marked place below: the [folding of the long rows](#to-be-entered-the-folding-of-the-long-rows), the [record on the author's essays](#to-be-entered-the-authors-essays) and the [evidence snapshot](#to-be-entered-the-evidence-snapshot).
+Three sections were written by the coordinator after the review of this record: the [folding of the long rows](#the-folding-of-the-long-rows), the [author's essays](#the-authors-essays) and the [evidence snapshot](#the-evidence-snapshot). A second reader has since compared them with the working files and the live rows, without opening an essay; nobody else has read the sentences corrected after that.
 
 ## Participants and what they had read
 
@@ -180,7 +180,7 @@ The principal read the scenes of all six and put the same three questions to eac
 7. *Which text to trust.* Accepted readings are frozen. Corrections stand in later records and in the revision log, among them those on GF-040 (V08), GC-003 (V13) and Akiko (V18). Several records name sentences that had no second reader in their final wording. Quote the source, and not a reading.
 8. *What the agreement of readers is worth.* The text is one Japanese witness. All readers, reviewers included, belong to one model family, and no person has reread the work. The comments on the pull request were made, by their own statement, without opening the Japanese.
 9. *Whom the claims leave out.* Apart from GC-034 every claim is about the two leads. The other people and ordinary life stand in the ledger of people, and fewer than half of the passages on ordinary life in the readings of V13 to V18 have a row there.
-10. *What stands apart.* The author's essays and jacket comments are read separately. They are statements of the creator and settle nothing about a character.
+10. *What stands apart.* The author's essays and jacket comments are [read separately](../readings/GIMAI_AD_CREATOR_COMMENTARY.md). They are statements of the creator and settle nothing about a character.
 
 ### What is settled
 
@@ -244,17 +244,32 @@ None of these may be smoothed over.
 - The word "first", "only" or "never", unless the row names a search.
 - The confidence levels in the rows on people, ties, agreements and knowledge. Their changes since V12 were not reviewed here.
 
-## To be entered: the folding of the long rows
+## The folding of the long rows
 
-*Open.* The long rows of the ledgers are to be folded after this record, as at V06 and V12. The numbers of rows folded, the way the folded cells were checked and the corrections that followed will be entered here. The points of this checkpoint were entered before the folding, so that a sentence true of V08 or V14 is not turned into one about V18.
+Three agents folded the long rows on 2026-12-23, each on a copy of one ledger: 60 rows in the ledger of people, 38 in the register and 16 in the chronology ledger, 184 cells in all. The points of this checkpoint had been entered before, so that a sentence true of V08 or V14 is not turned into one about V18. Every replaced cell stands whole in the row history. That of the ledger of people had outgrown the size the repository admits and now stands, unchanged, in [a file of its own](../GIMAI_CHARACTER_LEDGER_ROW_HISTORY.md). No forecast row was touched, the registered conditions stand word for word, and no confidence rose.
 
-## To be entered: the author's essays
+The ledgers became clearer rather than short: the folding alone shortened the live parts by about five, three and less than one percent. Later corrections took back a part of this, and the live part of the chronology ledger is now about eight percent longer than before the folding. The rows on Yuta and Saki (GP-001, GP-002, GR-001, GR-002) still have cells of more than 250 words, because what is left are limits and separate steps.
 
-*Open.* The separate record on the author's essays in the side volume and jacket comments belongs to the transaction of V18 and was not finished when this was written. The principal of this checkpoint has not seen it. What follows from it for the handoff will be entered here.
+**Fidelity check.** Two further agents compared all 184 cells, old against new, and opened the source where a cell could be read in two ways. They asked for 37 corrections and proposed 17 more; all are entered. What had gone wrong was mostly of four kinds: a limit in time made wider, two reasons made into one (GP-001), "nothing found" turned into "there is nothing" (GC-023), and a passage cut to a part while its sentence stayed whole. The last kind is frequent; a sentence at the head of the ledger of people says how to read such a row.
 
-## To be entered: the evidence snapshot
+**Knowledge rows that had stopped early.** The check left open whether the matters of two folded rows are told later (GK-200, GK-203). A search by script then found 62 rows on who knows what that ended with a volume before V18. All 62 were then tested up to V18. In 24 of them the matter, or a part of it, is told, learned or settled later. Examples: at Atami in V12 Saki tells Yuta that she fears she may hurt him as her father hurt her mother (GK-171), and in V18 that she worries about being a mother (GK-196). The rows are corrected. The search went by names and key words, and the scenes found were read; something told in quite other words can have been missed. "Not found up to V18" therefore does not mean "never told". No result of a forecast is contradicted. The result of GC-024 stays, and its row now says what the text leaves open about the months.
 
-*Open.* The commit at which the evidence is frozen for a synthesis will be named here, after the folding and the record on the essays.
+The 70 replacements from this test were read against the source by a further agent before they were published. This reader also searched, in other words, for fifteen of the 33 rows in which nothing had been found, drawn by a fixed seed, and found nothing. In two rows with a finding an earlier telling had been missed and was added (GK-167, GK-194).
+
+## The author's essays
+
+The author's fourteen essays and the comments on the eighteen jackets are compared with the finished readings in a [supplemental reading](../readings/GIMAI_AD_CREATOR_COMMENTARY.md); its [record](GIMAI_TX_V18.md#creator-commentary-record) stands with V18. They are evidence of stated intention. They changed no score, no frozen reading and no confidence.
+
+The comparison led back to passages that some live rows lacked. Nine additions were entered in eleven rows, each resting on the volumes alone: in GC-004, GC-005, GC-006, GC-010, GC-012, GC-017, GC-018, GC-024, GQ-042, GP-001 and GR-002. The weightiest separates the reasons for holding back by time and person (GC-006, GC-024). The passages were reviewed twice; the final sentence in GC-024 and the second replacement in GQ-042 had no second reader.
+
+Two points concern no row and are for a synthesis:
+
+1. *The closed room.* Some weighty talks take place in closed rooms, the elevator of V02 〔V02-009-P142–P145、V02-011-P168〕 and Saki's locked room in V04 〔V04-015-P131–P133〕; others in the open 〔V03-011-P272–P281、V07-011-P307–P326、V12-008-P301–P307〕. A closed room is no guarantee of openness: in the elevator both hide the main thing.
+2. *The title word.* It can be read in Japanese as life with a stepsister and as life as one. For Saki it is a role in V03 〔V03-011-P337–P339〕 and something to be ended in V13 〔V13-014-P23〕, and in V18 Yuta gives it a new name 〔V18-010-P97〕.
+
+## The evidence snapshot
+
+The evidence is frozen for a synthesis at the commit that enters this sentence, the one that records run `GIMAI-RUN-01` as completed. A record cannot contain the identifier of its own commit; the first commit in the history of this file that has this section is the one meant. A synthesis names it with its identifier, and names every later correction that it uses.
 
 ## Editorial check (contract section 15.6)
 

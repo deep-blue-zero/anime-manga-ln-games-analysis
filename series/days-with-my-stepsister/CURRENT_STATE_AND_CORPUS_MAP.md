@@ -29,7 +29,7 @@ project_initialization:
     - GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md
     - GIMAI_TRANSACTION_AND_READINESS_REGISTER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: AD_CREATOR_COMMENTARY
+  next_permitted_operation: NONE
 sequential_execution:
   run_id: GIMAI-RUN-01
   mode: continuous_sequential
@@ -37,9 +37,9 @@ sequential_execution:
   authorized_start: V01
   terminal_boundary: V18
   committed_high_water_mark: V18
-  next_candidate_operation: AD_CREATOR_COMMENTARY
+  next_candidate_operation: NONE
   confirmation_between_units: false
-  run_state: active
+  run_state: completed
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 do_not_use_as_literary_evidence: true
 ---
@@ -49,7 +49,7 @@ do_not_use_as_literary_evidence: true
 
 Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/days-with-my-stepsister/`. Original-language light-novel project.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `GIMAI-RUN-01` is active: a continuous sequential reading of V01 through V18, one volume per transaction. The committed high-water mark is **V18**, the terminal boundary: every main volume of the corpus and both side stories are accepted. One part of the V18 transaction is still open: the author's essays and jacket comments, read together against the finished readings. The run is not completed before it is accepted. V18 is the last volume of this corpus; nothing here says that it is the last of the series.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN; run `GIMAI-RUN-01` is completed.** The continuous sequential reading of V01 through V18, one volume per transaction, has reached its terminal boundary. The committed high-water mark is **V18**. Both side stories and the author's essays in the side volume are read as well. There is no next operation: an open lock authorizes nothing by itself, and a synthesis, a monograph or a further volume needs a new decision of the owner. V18 is the last volume of this corpus; nothing here says that it is the last of the series. A synthesis starts from the [handoff](transactions/GIMAI_CHECKPOINT_V18.md#handoff-to-a-synthesis).
 
 ## Read in this order
 
@@ -84,6 +84,7 @@ Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/da
 | V16 | [deep reading](readings/GIMAI_V16_DEEP_READING.md) | [record](transactions/GIMAI_TX_V16.md) |
 | V17 | [deep reading](readings/GIMAI_V17_DEEP_READING.md) | [record](transactions/GIMAI_TX_V17.md) |
 | V18 | [deep reading](readings/GIMAI_V18_DEEP_READING.md) | [record](transactions/GIMAI_TX_V18.md); [erratum](transactions/GIMAI_TX_V18.md#erratum-to-the-reading-of-v18); [checkpoint after V18](transactions/GIMAI_CHECKPOINT_V18.md) |
+| Author's essays and jacket comments (after V18) | [supplemental reading](readings/GIMAI_AD_CREATOR_COMMENTARY.md) | [section of the V18 record](transactions/GIMAI_TX_V18.md#creator-commentary-record) |
 
 Readings are in English. Those of V01 to V06 were accepted in Japanese; a complete English version stands first in each, with the accepted text unchanged below it ([versions and checks](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#english-versions-of-the-accepted-readings)). From V07 they are written in English only. Every reading was made by participants who declared general prior knowledge of the franchise, so forecasts carry little or no prospective credit; each record states the exposure.
 
@@ -96,7 +97,7 @@ Readings are in English. Those of V01 to V06 were accepted in Japanese; a comple
 | Not included | Adaptations, web and YouTube material, translations, external commentary, monographs, specialist studies, full synthesis |
 | Stops | V18 closed; owner interruption; a genuine blocker; exhausted execution allowance |
 
-An interrupted run resumes from the committed high-water mark in this file's front matter, after checking that the reading, record and ledger rows for that unit exist. Unfinished work on the next unit is not evidence of completion.
+The run ended at its terminal boundary on 2026-12-23. For any later run: an interrupted run resumes from the committed high-water mark in this file's front matter, after checking that the reading, record and ledger rows for that unit exist. Unfinished work on the next unit is not evidence of completion.
 
 ## Execution profile
 

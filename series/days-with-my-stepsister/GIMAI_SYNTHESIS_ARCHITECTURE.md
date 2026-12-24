@@ -47,6 +47,7 @@ A later adaptation lane would get its own witness identities, readings and state
 | [Source inventory and lock](GIMAI_SOURCE_INVENTORY_AND_LOCK.md) | Witness identity, hashes, coverage classes, AD admission table, locator rules | Mutable; receipts append-only |
 | [Chronology and knowledge ledger](GIMAI_CHRONOLOGY_AND_KNOWLEDGE_LEDGER.md) | Story calendar, narrating positions, overlapping accounts, who knows what and when | Mutable |
 | [Character, relationship and voice ledger](GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md) | People, directed ties, agreements, ordinary life, voice, monograph qualification | Mutable |
+| [Row history of the character ledger](GIMAI_CHARACTER_LEDGER_ROW_HISTORY.md) | Replaced cells of that ledger, kept as they stood; divided from it on 2026-12-23 for size | Append-only |
 | [Claim, evidence and forecast register](GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md) | Cross-volume claims, revisions, counterevidence, themes, prospective forecasts and outcomes | Mutable; history append-only |
 | [Transaction and readiness register](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md) | Bootstrap record, gate decisions, one row per transaction, checkpoints, open obligations | Append-only rows |
 | `readings/GIMAI_Vnn_DEEP_READING.md` | The integrated volume reading | Frozen at acceptance |

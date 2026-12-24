@@ -8,8 +8,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GIMAI-INITIAL
-authority_scope: "Receipt, contributions, dispositions and open obligations for V18"
-source_boundary: "Japanese EPUB witness V18, nothing later admitted"
+authority_scope: "Receipt, contributions, dispositions and open obligations for V18, and separately for the creator commentary read after the V18 reading was frozen"
+source_boundary: "Japanese EPUB witness V18, nothing later admitted; for the section on the creator commentary alone, also the author's essays in the side volume and comments on the jackets of V01 to V18"
 created: 2026-12-23
 last_updated: 2026-12-23
 ---
@@ -514,7 +514,7 @@ No outcome of the [qualification table](../GIMAI_CHARACTER_RELATIONSHIP_AND_VOIC
 - *Not in the table so far:* Kikuchi, who tells of his own past; Akari; Torigoe, Mori, Yume and Aizawa, each with a scene that shows more than a function.
 - *Without anything new:* Shiori, only alluded to, and Kozono, not named in the main text.
 
-**Disposition.** Accepted after both parts of the editorial check. The creator commentary, that is, the author's essays in the side volume and his comments on the jackets, belongs to the transaction of V18 and is still open; it is read together, against the finished readings, and changes none of them silently.
+**Disposition.** Accepted after both parts of the editorial check. The creator commentary, that is, the author's essays in the side volume and the author's comments on the jackets, belongs to the transaction of V18 and is still open; it is read together, against the finished readings, and changes none of them silently.
 
 ## Addition: what Akiko's being at a loss shows
 
@@ -543,3 +543,277 @@ Added on 2026-12-23 at the checkpoint after V18. The accepted [reading](../readi
 **A second limit.** The reading introduces what Akiko tells with the words "Akiko then tells what neither had known". For Saki this is too wide. In V08 she narrates that her mother had told her of similar plans, to live apart until graduation or to wait with the marriage until she had finished university 〔V08-012-P26〕. What was new to her on August 7 is not said.
 
 **What does not change.** No claim, forecast, score or state rests on any of these sentences. That Akiko had imagined such a day stands in her own words 〔V18-009-P213〕.
+
+## Revision log
+
+| Date | Place | Change | Reason |
+|---|---|---|---|
+| 2026-12-23 | "For the checkpoint: persons whom V18 changes", disposition | "his comments on the jackets" now reads "the author's comments on the jackets" | The author's pronoun is not known to us. A word is corrected, not a finding |
+| 2026-12-23 | Next section | The record on the creator commentary, called "still open" in the same disposition, is added | It was accepted after this record |
+
+## Creator commentary: record
+
+Text: [the author's own statements](../readings/GIMAI_AD_CREATOR_COMMENTARY.md). Witness: the side volume *another days* (AD), items AD-S01 to AD-S13 and AD-S15, and the comment by the author on each of the eighteen full jackets. The work was done after the reading and the score sheet of V18 had been frozen, as the source lock provides. The translations are the analyst's own; no published translation was used. A locator such as 〔AD-021-P85〕 names the part and the paragraph of the side volume. The jackets are images without paragraph numbers and are cited in words, as 〔jacket V05〕; quotations from them rest on the image, and no checking program covers them.
+
+### Coverage
+
+The three readers named in this table are the principal and the two specialists. The independent reviewer read the same parts whole before opening any file of theirs.
+
+| Source | Content | Read by |
+|---|---|---|
+| AD-001 | S01, foreword | All three readers, whole |
+| AD-002 to AD-009 | S02 to S05, episodes 1 to 4, with title pictures and inserts | All three, whole |
+| AD-010 to AD-013 | S06, episode 5, with the double page AD-012 | All three, whole |
+| AD-014 to AD-021 | S07 to S10, episodes 6 to 9, with pictures | All three, whole |
+| AD-022 to AD-027 | S11 to S13, episodes 10 to 12, with pictures | All three, whole |
+| AD-030 | S15, afterword | All three, whole |
+| Jackets V01 to V18 | One comment each, on the front flap under 著者 ("author") and the author's name; no separate signature | The principal, the narration specialist and the reviewer, all eighteen, enlarged, with certainty |
+
+The pictures of these parts are title drawings, character sheets and reprints from V01 to V04 with captions. One caption makes a claim: a double page from V02 is headed 「運命の分岐点」 ("the fork of destiny"), a heading that the essay repeats 〔AD-011-P63〕. No picture is used as evidence. The captions are unsigned.
+
+Not used: the synopses on the jackets, the cover and the pages of advertisement and warning, and every page that previews a later volume. The two stories of the side volume (S14, S16) have their own places in the chronology. For this comparison only a few lines of S14 were opened again, of which two are cited 〔AD-029-P580、AD-029-P605〕. The afterwords had been read with their volumes, and five passages are cited here as further statements by the author 〔V03-012-P4、V04-016-P3、V11-013-P3、V12-012-P3、V12-012-P12〕.
+
+### Dates and basis
+
+The colophon dates the side volume February 25, 2025, the day of V13. That the first versions were written week by week between July and the early autumn of 2024 is INFERENCE, HIGH, from the author's own remarks 〔AD-001-P8、AD-021-P3〕 and the afterwords of V11 and V12 〔V11-013-P3、V12-012-P3〕. No date of broadcast was looked up. The printed text mixes a layer from the weeks of the broadcast 〔AD-021-P114〕 with a later one 〔AD-021-P3〕; the extent of the revision is unknown. The author had seen all twelve episodes before the first was shown 〔AD-027-P128〕, so an essay on an early episode can presuppose a later one. V11 is presupposed by name 〔AD-017-P12、AD-025-P36〕. V12 is not named. It belongs to the same months as the essays and is no independent witness for them.
+
+### Participants and exposure
+
+| Participant | Read before the essays | Prior knowledge | Exposure and limits |
+|---|---|---|---|
+| Principal analyst, who integrated the findings | Claims, open questions and person rows; the closing sections of all eighteen readings and parts of four | That an anime and a video version exist; that the two stay together | Forecast rows and the tables of voices, ties and agreements not read in full. Synopses of the jackets of V01 to V04 were in view, those of V05 to V18 not; none was used. The warning page, the contents and the colophon of the side volume were seen. After writing down separate results the principal read both specialist notes and the readings and rows concerned |
+| Character and relationship specialist | The live rows for persons, ties, agreements, claims and questions; very long cells in part | That other versions exist, and the premise | No accepted reading, no forecast and neither side story opened. Searches also returned one line of the author's notes at the end of V14 and two lines of the afterword of V17; none was used |
+| Narration, chronology and language specialist | Source lock, chronology, voice table, claims and questions | That other versions exist | Forecasts, tables of persons and ties and the volume readings not read. The opening lines of the side volume before AD-001 not read. Cites the author's note on another book at the end of V14 〔V14-020-P10、V14-020-P12〕, which is not a preview |
+| Independent reviewer | Claims, open questions and person rows, long rows in part; of the accepted readings only passages of V01 to V04 | That novels, an anime and videos exist | Read the essays and jackets and wrote separate notes before opening any file of the other three. The synopsis of the jacket of V01 was in view and was not used. No closed file or preview was opened. Read afterwards: the reading, this record and the proposals whole, the notes of the other three in the parts concerned |
+
+All four knew the claims before they read the essays. The comparison was never blind, and the first three say that this may have made them quicker to see agreement. No participant used memory of the anime, of interviews or of reviews. Where an essay reports a scene of the anime, the report was not checked.
+
+**Slips.** Of the principal: the synopses of four jackets in view; the warning page, contents and colophon of the side volume seen; and a search program that returned at most twelve results for each volume without saying so, found and repaired before the draft was finished. Of the character specialist: one line of the author's notes at the end of V14 and two lines of the afterword of V17 returned by searches. Of the narration specialist: none reported, apart from what was left unread. Of the reviewer: the synopsis of one jacket in view. None of this was used. No closed preview was opened, and no participant reports a disclosure from beyond V18.
+
+### Contributions and dispositions
+
+| Contribution | From | Disposition |
+|---|---|---|
+| Agreement gathers where the essay describes an act, disagreement where it gives a cause, a first time or a past | Character specialist | Stood in section 1 of the draft as the leading result, INFERENCE, MODERATE. Withdrawn after the review: eight of fifteen differences fit it, five of seven agreements also concern a cause or an intention, and the cases were chosen. Section 1 now claims no pattern |
+| Love as bound to break: the evidence for and against in V03, V06, V08 and V18 | All three; most fully the character specialist. The narration specialist separated Yuta's evidence from Saki's | Section 4.1. V18-008-P93–P100 was weighed as later than the essay. Yuta's sentence that he had never imagined an ending before December 31 of V06 〔V06-013-P75–P76〕 was found by the principal in the last check; none of the three notes has it |
+| Akiko's work | All three | Section 4.2. The calculation from "more than ten years" and the dating in V16 〔V16-004-P76〕 were added by the principal |
+| V08 retells the turns at cooking the author's way 〔V08-005-P10〕 | Character specialist | Taken over; it changed the principal's result. Saki's account in V18 〔V18-009-P416〕 was added by the principal |
+| The scope of the statements about method; the share of each narrator; the exactness of the three marked quotations from the novel | Narration specialist | Section 6, shortened; shares not reported there |
+| The aquarium of V14 | Narration specialist | Section 6, INFERENCE, MODERATE, with two rivals |
+| The elevator as a closed room | All three | Section 5, after a search of the reading of V02 for the room |
+| Order of word and look in V03; what Saki knew on the Sunday of V04 | Principal and character specialist; the first also the narration specialist | Sections 4.10 and 4.11 |
+| Jackets as one running joke | Principal and narration specialist | Section 10 |
+| Fujinami's parents, Kudo's motives | Character specialist, principal | Table in section 4.12 |
+
+### Disagreements among the participants
+
+1. **Who cooks.** The principal had a contradiction between author and novel; the narration specialist took the author's version for the anime's arrangement; the character specialist found that the novel has both. Tested again: V01 and V02 have the trade 〔V01-005-P510–P526、V02-009-P112〕, V08 the turns 〔V08-005-P10〕. The third view is adopted. That the essay's version may be the anime's remains possible and is stated.
+2. **The wider sense of the pact.** The principal held at first that it is foreign to V01 and V02. Tested again, this is wrong: Yuta ascribes it to Saki in V02 〔V02-004-P224〕. The difference is confined to the wording of the first meeting.
+3. **The title.** The principal had written that no reading had noticed a second sense. The reading of V03 sees the word become the name of a role. Only the pair "with" and "as" was missing.
+4. **"Lies".** One view was that the author's word contradicts the claim on partial explanations. The principal then found that the reading of V02 reports the lie too, and that Saki uses the word herself 〔V02-011-P170、V02-011-P173〕. This is treated as two descriptions of one act.
+5. **Whether Yuta was blind.** Weight was given to the author by one side and to the prohibition by the other. The passage has both in succession 〔V02-007-P379–P384〕.
+6. **The jacket of V14.** The loss of the word "sister" beside Saki's giving up "brother" was a LOW hypothesis for the narration specialist and a mere resemblance for the principal. Both advised against using it, and the reading does not mention it.
+
+Dropped as only apparent, because the author speaks of the anime: the first oversleeping 〔AD-019-P33〕, the butterfly at the crossing 〔AD-007-P24〕, Yuta's clear conscience before the pool 〔AD-021-P59〕, Saki's tears 〔AD-027-P86〕 and the spoken line about expecting 〔AD-027-P96〕. The relation without a label 〔AD-027-P123〕 stood in this list in the draft; the review showed that the afterword of V04 says much the same of the novel, and it is now in section 4.12.
+
+### Sentences tested
+
+| Sentence | Test | Result |
+|---|---|---|
+| No volume tells of a change in Akiko's work | Words for bartender, hostess and the night trade, and for changing jobs, in all volumes | Kept, as a result of a search |
+| In V01 Yuta never says that Saki steers him by her expectation | Every occurrence of 期待 ("expect") in V01 | Kept |
+| In V03 neither thinks of loving first and parting afterwards | Words for breaking and parting in V03; the passages read through | Limited to the passages named |
+| No reading mentions the closed room of the elevator | The reading of V02, searched in both languages; its section on the scene read | Overturned in part in the review: the reading of V02 calls the elevator cramped and least like a story; that it is closed and does not move it does not say |
+| The novel has no aquarium before V14 | Words for aquarium, tank and tropical fish, V01 to V13 | Kept, as a result of a search |
+| Saki gives only her own feelings as the reason for the word "brother" | V03 and V08 read at the passages | Kept for V03 and V08. In V18 she names the settled household and the belief that she loved alone 〔V18-003-P114、V18-003-P118〕 |
+
+A word search shows only that the word is absent. The principal's search program had until the last check returned no more than twelve results for each volume. The searches in this table were then repeated in full. None of the results was overturned; three passages came to light that strengthen or change the text 〔V06-013-P75–P76、V16-004-P76、V18-009-P416〕.
+
+### The principal's own check of the draft
+
+Every sentence that says what the author or a scene states was compared once with its source. Twenty-two errors or overstatements were found and corrected in the reading, and one wrong place in the proposals. The weightier ones:
+
+- the fear of parting had been called a disposition of both over the whole series, though Yuta says in V06 that the thought is new;
+- the pact had been placed on the "first evening" and Yuta's description on "the next day"; the pact belongs to the first meeting, his description to the day she moves in;
+- the feeling of each for the other had been placed in V03, though Saki's is older;
+- the thanks in the elevator were "half meant"; Saki says 「いちおう本音のつもり」 ("meant to be how I really feel, more or less") 〔V02-009-P108〕;
+- the author's comparison with the checking of answers had been applied to V02 as well; it is said of V01 〔AD-005-P7〕;
+- the essay's brother of Shiori had been taken to prove a plan at the time of V04; it proves one for 2024;
+- the line "big brother" that the author explains for Akiko is the anime's wording and was not so marked;
+- the mother's look that Saki remembers was "disappointed"; the text says 「少し困ったような顔」 ("a slightly troubled look") 〔V03-011-P162〕;
+- Yuta's explanation in V12 had been presented as later support, though V12 and the essay belong to the same months.
+
+One observation was added in the check: on the way home it is almost too dark for either to see the other's face 〔V03-011-P273–P274〕, which speaks against the essay's account of a look that Saki noticed there.
+
+### Editorial check, first part: the draft (contract section 15.6)
+
+**Scope.** The opening (sections 1 and 2), one large middle section (4.1 to 4.6) and the end (sections 11 to 13), read as a reader without Japanese; quotations and translations throughout.
+
+| Quotation | Result |
+|---|---|
+| 「正解でも何でもなく」 ("not the correct answer or anything of the kind") 〔AD-021-P6〕 | Correct; the clause runs on in Japanese |
+| 「いつか絶対に壊れる関係」 ("a relationship that will, some day, certainly break") 〔AD-021-P85〕 | Correct |
+| 「少しでも関係が壊れる可能性」 ("even the slightest chance of the relationship breaking") 〔V03-011-P320〕 | "The relationship" is as open as 関係; said in the text |
+| 「壊れるくらいなら友人も恋人もいらない」 ("if it's going to break, I want neither friends nor a lover") 〔V08-012-P523〕 | Correct; the subject of "break" is left out in Japanese and supplied by "it" |
+| 「恋人同士になったからこそ出てくる」 ("that comes up precisely because we had become a couple") 〔V18-008-P93〕 | The subject "we" is supplied |
+| 「それはふつうに『兄と妹だから』じゃない？」 ("Isn't it simply 'because we're brother and sister'?") 〔V18-008-P99〕 | Correct; "we're" is supplied |
+| 「それ、俺がいちばん嫌いなタイプの女だよ」 ("that's the kind of woman I dislike most") 〔V01-009-P246〕 | Correct; "woman" kept against the essay's 「人間」 ("person") 〔AD-007-P56〕 |
+| 「最後までハッキリとは」 ("clearly, to the very end") 〔AD-005-P5〕 | The end of what is open in Japanese; said in the text |
+| 「あらためて悠太のことが好きだし」 ("once again [saw that] she loves Yuta") 〔AD-027-P47〕 | 好き ("like", "love") is rendered by "loves", as the essay speaks of romance; the brackets mark the verb supplied from the end of the sentence |
+| 「もともと分担制ではあったものの」 ("divided by turns from the start, but") 〔V08-005-P10〕 | 分担制 is a system of divided shares; "by turns" follows the days of duty named in the same sentence |
+
+Findings by class: JUSTIFIED_ROLE_REFERENCE for "the author", used throughout because the text is about authorship, for "the principal" and "the specialists" in the record, and for the anime's sound director, whose name adds nothing here. AMBIGUOUS_REFERENT: "they" for the author stood beside "they" for the couple in section 6; rewritten. INCORRECT_IDENTITY_OR_ATTRIBUTION: none left after the corrections above. SOURCE_REQUIRED_ANONYMITY, KNOWLEDGE_BOUNDARY_REQUIRED and UNNECESSARY_GENERICIZATION: none found; every person of the novel has a name at first mention, with a word on who they are.
+
+**Disposition.** Corrected in the text. The second part, on the final text, follows the independent review.
+
+### Independent review
+
+**Exposure and scope.** The reviewer's exposure is in the table of participants. In the first step the reviewer read all essays and jackets and wrote down twenty-four passages and fourteen likely mistakes. In the second step the reviewer compared the reading, this record and the proposals with the sources: well over sixty citations in all sections, among them every passage of V06, V08, V10, V16 and V18 cited in sections 4.1 and 4.2, all of 4.3 and 4.5 to 4.11, and nearly every citation of an essay. One scene of low prominence was read in full, the parting at Shinjuku station 〔V03-011-P249–P269〕. Fifteen negative statements were searched again; one was overturned in part. Not checked: the jackets a second time, the specialists' notes outside the parts concerned, the readings of V05 to V18, and changes in the live rows after the search.
+
+**Verdict.** Accept after corrections: eighteen required points, of which four are serious. The judgment of section 4.1 stands. No score, frozen reading or confidence is touched.
+
+**Diagnostic passages chosen before the draft was read**, condensed:
+
+| No. | Passage | In the text |
+|---|---|---|
+| 1 | The diary as a check of the answers, and its limit 〔AD-005-P7、AD-007-P2、V02-011-P179〕 | 4.4 |
+| 2 | What was named at the end of V04 〔AD-027-P123、V04-015-P173、V04-016-P3〕 | Missing in the draft; now 4.12 |
+| 3 | Whether the pact was withdrawn in V04 〔AD-027-P116–P117、V04-015-P61、V04-015-P68、V18-005-P337〕 | 7, corrected |
+| 4 | Two accounts of the pact by the same author 〔AD-017-P17、AD-027-P116、V18-008-P527–P528〕 | 4.6, completed |
+| 5 | Why the two hold back 〔AD-021-P83–P86、V03-010-P57–P60、V03-011-P314、V18-003-P120–P122、V18-008-P74–P80〕 | 4.1, completed |
+| 6 | Saki's certainty after Shinjo's question 〔AD-027-P47、V04-014-P228、V04-014-P245、V04-015-P157〕 | 4.11 |
+| 7 | Akiko's working life 〔AD-019-P6、V10-014-P62、V10-014-P181–P182〕 | 4.2 |
+| 8 | Who cooks, and why 〔AD-015-P9、V08-005-P10、V08-005-P15〕 | 4.8, completed |
+| 9 | "Lies" in the week of V02 〔AD-017-P16、V02-009-P108、V02-011-P170〕 | 4.5 |
+| 10 | The refusal in V01 〔AD-007-P55–P56、V01-009-P246–P265〕 | 4.3 |
+| 11 | "Big brother" on the way home 〔AD-021-P70–P71、V03-011-P276–P304〕 | 4.10 |
+| 12 | The sudden love, with and without a cause 〔AD-021-P33、AD-021-P46、V03-009-P256、V03-009-P274〕 | 6 |
+| 13 | The end of the diary as completed trust 〔AD-021-P116、V03-011-P334、V05-010-P98、V06-002-P124〕 | 8 |
+| 14 | Saki's "thought" and her armor 〔AD-007-P6–P10、V01-005-P441、V01-009-P264〕 | 4.12, the armor only |
+| 15 | Shiori in the park 〔AD-011-P47、V02-006-P397–P439、V11-010-P223〕 | 4.9 |
+| 16 | Shiori's brother 〔AD-011-P11、V04-005-P217〕 | 4.9 |
+| 17 | The single word that Saki would not write 〔AD-017-P42–P43、V02-011-P179、V02-012-P4〕 | Not treated; no harm in the reviewer's view |
+| 18 | Why she changed her mind about the pool 〔AD-019-P44、V03-007-P135、V03-011-P158–P163〕 | 6, now also 11 |
+| 19 | What Akiko meant and what Maaya believed 〔AD-021-P91、V03-010-P49、AD-025-P4〕 | 7 and 11 |
+| 20 | Kudo as devil 〔AD-025-P38、V08-012-P338、V08-012-P466〕 | 4.12 |
+| 21 | Fujinami as a counterpart 〔AD-027-P55、AD-027-P61、V04-013-P294、V04-013-P316〕 | 5 and 4.12 |
+| 22 | The two senses of the title 〔AD-021-P105、V03-011-P337、V03-012-P4〕 | 5 |
+| 23 | The elevator as a brain 〔AD-015-P34–P36、V02-009-P77、V02-011-P168〕 | 5, corrected |
+| 24 | Who writes this I-novel 〔AD-003-P3、AD-009-P37、AD-005-P5–P6〕 | 6 |
+
+**Findings and dispositions.** Every required point was tested at its source before it was entered.
+
+| Point | Finding | Disposition |
+|---|---|---|
+| R1, serious | V18 gives the author two voices, and section 4.1 reported one. Yuta says aloud that the prospect of a parting kept them from telling their parents, and Saki agrees 〔V18-008-P76–P80〕. In June he had seen in her first thought of a parting the shadow of her parents' divorce 〔V18-003-P121〕, the cause the essay names 〔AD-021-P85〕 | ADOPTED in sections 1, 4.1 and 12 and in proposal 2, with Yuta's words, her answer and his "not the only cause". The cause named by the essay had itself been missing from our summary and was added. The limit stays: all this concerns their time as a couple. Added by the principal: Yuta, too, had believed that he loved alone 〔V18-003-P119〕 |
+| R2, serious | The essay says that its explanation of the elevator is one of the novel's intention 〔AD-015-P34〕; the text called the version unnamed | ADOPTED, section 5 |
+| R3, serious | The reading of V02 does speak of the cramped elevator, as the place least like a story 〔V02-009-P76–P77〕. Only that it is closed and does not move was missed | ADOPTED, section 5 and "Sentences tested". Section 1 says no more than that and stays |
+| R4, serious | The general result does not hold: eight of fifteen differences fit it, two differences concern an act or an arrangement itself, and five of seven agreements also concern a cause or an intention. The cases were chosen | ADOPTED and carried further. The reviewer offered a narrower wording as INFERENCE, LOW. It was not taken: a count of chosen cases supports no rule in any wording. Section 1 says what was compared, names three partings and claims no pattern |
+| R5, medium | Missing: in the afterword of V04 the author calls the bond of the two hard to name 〔V04-016-P3〕. It is a statement on the novel made in the year of the volume. The row on Maaya compared two different things | ADOPTED, section 4.12, in place of Maaya. QUALIFIED: the essay itself grants a name at need, stepsiblings who get on especially well 〔AD-027-P123〕, and the row says so |
+| R6, medium | The author does not simply side with V08: skill is their reason, kindness that of V08, and there Taichi begins to cook only in the following April 〔V08-005-P14–P15〕 | ADOPTED, section 4.8 and proposal 4 |
+| R7, medium | V08-006-P296–P297 concerns what made the work worthwhile to Akiko, not the order of job and divorce. Akiko's remark that she became very busy when Saki entered middle school 〔V03-006-P91〕 is the nearest support for the essay | ADOPTED, section 4.2. It is added that by the same remark Saki then began to spare her, which the essay also says. The ledger has the same phrase about V08; see proposal 5 |
+| R8, medium | At the station Saki had noticed a glance of Yuta's 〔V03-011-P251–P253〕 | ADOPTED, section 4.10 and proposal 6 |
+| R9, medium | The best passages for the author on the refusal were missing 〔V01-003-P71、V01-005-P224〕 | ADOPTED, section 4.3. The conclusion stands |
+| R10, medium | The author's second account of the pact was missing 〔AD-027-P116〕 | ADOPTED, section 4.6 |
+| R11, medium | The author claims the step of allowing expectation for the novel too, and grants that no line says so 〔AD-027-P116–P117〕 | ADOPTED, section 7 |
+| R12, medium | Yuta's thoughts about his parents' peace belong to the day after the pool 〔V03-010-P1–P5、V03-010-P56–P60〕 | ADOPTED, section 4.1 |
+| R13, minor | The position of Fujinami's foster mother is in V04 〔V04-013-P349〕 and does not stand on the author's word alone | ADOPTED, struck from section 8 |
+| R14, minor | On the flap of V14 the sister has vanished, on that of V15 the word | ADOPTED, section 10 |
+| R15, minor | GQ-019 was missing in section 11 | ADOPTED |
+| R16, minor | The reviewer was missing from the exposure statement | ADOPTED, section 13 and above |
+| P1, medium | Proposal 2 would have repeated the imbalance of R1 | ADOPTED, proposal 2 and section 12 |
+| P2, minor | Saki's reason for "brother" is not constant | ADOPTED, now proposal 9 |
+
+| Optional point | Disposition |
+|---|---|
+| O1, V18-003-P118 in 4.10; O2, Saki's own doubt by the essay 〔AD-021-P70〕; O3, what exactly is new to Yuta in V06; O4, the tank among the traces of the past 〔AD-019-P55〕; O5, a devil who is not wicked; O6, "ordinary people"; O8, "something near this"; O9, "largely" | ADOPTED |
+| O7, that the writer has the most inside information 〔AD-021-P6〕 | ADOPTED, as a statement of the same paragraph, not of the same sentence |
+| Cuts C1, C2, C4, C6, C7, C9, C10 | ADOPTED. What they removed stands in this record or elsewhere in the text |
+| Cut C3, that nobody is simply good or bad | REFUSED in the main: it is a statement of the author on the method of the novel, and the caution after it is needed. Half a sentence of our own praise was struck |
+| Cut C5, Akiko's lower income and Saki's considerateness | REFUSED: with V03-006-P91 it is what connects the essay to the volume. Corrected: Saki "believes" and does not "know" |
+| Cut C8, on our register in 4.4 | REFUSED: without it the reader does not learn that the author's second statement comes close to our claim |
+| Proposals 1, 4, 7, 8 | Additions ADOPTED; 7 is limited to GP-001. The addition to 8, the afterword of V04, was taken out again at the recheck |
+| Proposals 9 and 10 of the draft | WITHDRAWN as advised: a loose summary is no conflict, and the second point is in the knowledge rows already |
+
+### The principal's second check
+
+After the corrections every sentence about the author or a scene was compared with its source once more. Eight further errors or omissions were found, six in the reading and two in the proposals and the ledger:
+
+- the dead battery had been counted among the true parts of Saki's explanation in V02. The phone does stay dark 〔V02-009-P152〕, but her diary calls the battery an excuse and says that a message would have had to explain her lateness 〔V02-011-P157、V02-011-P163〕. This speaks for the author's harder word;
+- Saki's armor was "purely" defense; the essay says that it leans to defense 〔AD-007-P7〕;
+- Saki "cannot deny" that she loves her brother; the text had left out that she then answers "as a brother" 〔V04-014-P245〕;
+- Saki "knows why" her mother's income fell; the essay says what she thinks 〔AD-019-P6〕;
+- the jacket of V02 was said to state a fact about the author; it is part of the joke;
+- the row on the remarriage cited a range that begins with a sentence in which Akiko does not say with whom she had talked 〔V18-009-P213〕; it now begins where she names Taichi 〔V18-009-P216–P227〕;
+- in proposal 7, what overlaps with the childhood photograph in V12 is her face as she stretched 〔V12-008-P400〕, not her smile;
+- the phrase in GQ-042 that Saki "turns it round" can be read as a change of dates; noted in proposal 5.
+
+**Recheck.** The reviewer compared the sentences worded anew with essay and volume and accepted the text after small corrections. The weightiest: Saki herself names the adjusting on the day she moves in 〔V01-004-P143〕, so that section 4.6 and proposal 1 had dated it too late, and GQ-042 must lose its sentence that no order of events is given. The afterword of V04 was taken out of the sentence for GC-018, against the reviewer's own earlier advice, because nothing that rests on the author's word alone enters a row. The judgment and the confidence of section 4.1 stand. On the refused cuts and the qualified points R5 and O7 the reviewer agrees with the principal. The sentences compared were these: section 1, first paragraph and first bullet; section 2, on the writer's inside information; section 4.1, the words quoted from V18, the sentence on Yuta's like belief, and the conclusion; section 4.2, on V03; section 4.3, on the earlier passages; section 4.5, on the battery; section 4.11, "as a brother"; section 4.12, the row on the bond; section 5, on the reading of V02; section 11, the row on the remarriage; section 12, item 2; and the final wording of all eleven proposals. In sections 4.6, 4.8, 4.10 and 6 the reviewer's wording had been changed only slightly.
+
+**Disposition of the recheck.** Twenty required and five optional pairs. Each was tested at its source; none is refused, and four are entered in other words.
+
+| Pair | Subject | Disposition |
+|---|---|---|
+| 1, 2, 4, 5, 6, 15 | Section 4.1: which of Saki's two reasons Yuta shares, and that both voices bear out the fear. Section 4.5: the battery as an excuse. Section 2: what is said about open versions. Section 4.3: "excessive" expectations. Section 4.2: "birth father" | Entered as worded |
+| 3 and 7, medium | Section 4.6 and proposal 1: Saki names the adjusting 〔V01-004-P143〕 | Entered, QUALIFIED. That she "agrees" with Yuta's description is not said: the description is his narration 〔V01-004-P152–P153〕, and her words are that it would be easier if all mankind could do so 〔V01-004-P154〕. The text says that she wishes everybody did. Carried to section 12, item 1, which had the same gap |
+| 10, medium | Proposal 5 replaces the sentence that no order of events is given | Entered as worded |
+| 8, 9, 11 to 14 | Proposals 2, 3, 8, 10 and 11 | Entered as worded |
+| 16 to 18 | This record | Entered as worded; the first sentence of the recheck and the third part of the editorial check are the reviewer's |
+| Optional 1 | Kudo's idiom, by its sense | Entered in other words: "an excess of kindness", since the idiom blames the excess and not the goodwill |
+| Optional 2, 3, 5 | V18 in the first row of section 7; novel and anime alike avoid good and bad; the heading of proposal 9 | Entered as worded |
+| Optional 4 | One sentence in place of two in 4.2 | Entered with the name Akiko, because "she" would have pointed to Saki |
+
+**Corrected by the principal in the same pass.** In three places "he" or "his", said of Yuta, stood so near "the author says" that it could be taken for the author, whose pronoun is not known to us; the name now stands there (sections 1, 4.7 and 6). To keep the length, four sentences were shortened and one was struck that the introduction already has; no statement was lost. Read by nobody else in their final wording: the sentence on Saki's words in 4.6, item 1 of section 12, the rendering of Kudo's idiom in 4.12, the shortened sentences in sections 1, 4.1 and 6, the sentence of proposal 2 for GC-024, and the second sentence of proposal 5, which replaces a clause on V08 in GQ-042.
+
+### Editorial check, second part: the final text (contract section 15.6)
+
+**Scope.** The whole reading, read once from beginning to end after the changes; all new quotations; names and references throughout.
+
+| Quotation or rendering | Result |
+|---|---|
+| 「だから親父たちには言えなかった」 ("that's why we couldn't tell our parents") 〔V18-008-P79〕 | 親父たち is Yuta's word for his father and Akiko; "our parents" is used because he speaks for both. The subject "we" is supplied from the sentence that follows |
+| 「私も同じだった」 ("it was the same for me") 〔V18-008-P80〕 | Correct |
+| 「兄妹とも恋人とも呼びがたい二人の関係」 ("a relationship of the two that can hardly be called either siblings or lovers") 〔V04-016-P3〕 | Correct |
+| 「兄として、だから」 ("as a brother, that is") 〔V04-014-P245〕 | Correct; an unfinished sentence in Japanese |
+| "probably not the only cause for either of them" 〔V18-008-P79〕 | Renders お互いに ("for each of us") and the guess in だろう ("probably") |
+| "without a label, at most that of stepsiblings who get on especially well" 〔AD-027-P123〕 | "At most" renders あえて言うなら ("if one must say it") |
+
+Findings by class: AMBIGUOUS_REFERENT: two, "they" for the couple beside "the author" in section 1 and "them" for the author in section 6; both rewritten. INCORRECT_IDENTITY_OR_ATTRIBUTION: none found beyond the errors listed above. JUSTIFIED_ROLE_REFERENCE: "the author", "the principal", "the specialists", "the reviewer". SOURCE_REQUIRED_ANONYMITY, KNOWLEDGE_BOUNDARY_REQUIRED and UNNECESSARY_GENERICIZATION: none noted by the principal; the reviewer names cases of the first two below.
+
+### Editorial check, third part: the independent reviewer (contract section 15.6)
+
+**Scope.** The opening (sections 1 and 2), the middle (sections 4.1 to 4.12) and the end (sections 10 to 13) of the final text, read as a reader without Japanese; sections 5 to 9 for names and versions. Ten quotations tested against the Japanese.
+
+| Quotation | Result |
+|---|---|
+| 「だから親父たちには言えなかった」 ("that's why we couldn't tell our parents") 〔V18-008-P79〕 | Accurate. "We" and "our" are supplied; Saki's answer bears them out |
+| 「私も同じだった」 ("it was the same for me") 〔V18-008-P80〕 | Accurate |
+| 「今まで想像もしたことのなかった可能性」 ("a possibility I had never even imagined until now") 〔V06-013-P75〕 | Accurate; the possibility itself is named in the next paragraph |
+| 「兄として、だから」 ("as a brother, that is") 〔V04-014-P245〕 | Accurate; the Japanese is more hurried and breaks off |
+| 「兄妹とも恋人とも呼びがたい二人の関係」 ("a relationship of the two that can hardly be called either siblings or lovers") 〔V04-016-P3〕 | Accurate |
+| 「ある意味、約束を破ったと言えるだろう」 ("in a sense, broke the promise") 〔V01-009-P257〕 | The guess in だろう ("one could probably say") is left to "in a sense"; acceptable |
+| 「真剣にわからなかった」 ("honestly didn't understand") 〔V02-007-P379〕 | Accurate |
+| 「奇妙な密室状態」 ("a strange locked-room state") 〔V02-009-P145〕 | 密室 is a closed or a locked room; "locked" fits the prison in the same sentence |
+| 「老婆心からの忠告」 ("advice from an old woman's kindness") 〔V04-011-P348〕 | A literal rendering of an idiom for overanxious goodwill; it does not say that Kudo is old. A plainer rendering was proposed |
+| 「あくまでも一要素でしかなく」 ("no more than one element") 〔AD-021-P83〕 | Accurate |
+
+**Names and references, by class.**
+
+- JUSTIFIED_ROLE_REFERENCE: "the author", as authorship is the subject; "their parents" where Taichi and Akiko are meant together; "the principal", "the specialists" and "the reviewer" in the record.
+- SOURCE_REQUIRED_ANONYMITY: Shiori's brother and the relatives of Fujinami's parents, who have no name in the passages cited.
+- KNOWLEDGE_BOUNDARY_REQUIRED: one place, section 9, where Kudo's advice reaches Yuta without her name. The text names her for the reader and says that he does not learn it.
+- UNNECESSARY_GENERICIZATION: none found.
+- AMBIGUOUS_REFERENT: two. "Her father" in section 4.2 could be taken for Taichi; now "her birth father". "It was the same for him" in section 4.1 seemed to cover both of Saki's reasons; now limited to the second.
+- INCORRECT_IDENTITY_OR_ATTRIBUTION: one, in section 4.6. The method was ascribed to Yuta alone, though Saki gives it its name 〔V01-004-P143〕. Corrected.
+
+**In plain words.** The register is academic and even, without praise or special pleading. A reader without Japanese can follow the text; section 4.6 is the densest place. Every inference of weight has its passages beside it and its strongest rival near it. Quotations are short, and no essay is retold. Novel and anime are kept apart wherever a conclusion depends on it.
+
+**Disposition.** Acceptable after the corrections of the recheck.
+
+### Effect and proposed revisions
+
+No score, no frozen reading, no confidence and no status of a question changes through these statements. What rests on the author's word alone enters no row. Proposed for the ledgers and the synthesis, each carried by the volumes, and numbered in this record in this order: the pact in two steps; the reasons for holding back, kept apart by time and person; Saki's own word "lie" in V02; the three accounts of how the cooking was first divided; the order of Akiko's bar work and the divorce; the order of word and look in V03; the late explanations of the awareness at the pool; the summer without a name; Saki's differing reasons for the word "brother"; and, for the synthesis alone, two motifs, the closed room and the title, with their counterexamples. These are eleven proposals; the first nine are entered in the ledgers separately. Two more, on when Fujinami left home and on the moment of incomprehension before Yuta's prohibition, were withdrawn after the review.
+
+The following stand as the author's stated intention and are not admitted as facts: Akiko's earlier work, Shiori's intended confession, the ethical ground of the refusal of Fujinami's parents, the diary as evidence, Taichi's income, and what Saki would have done if Yuta had accepted.
+
+**Disposition.** Accepted on 2026-12-23, after the independent review, its recheck and the three parts of the editorial check. The reading is frozen with this acceptance.
