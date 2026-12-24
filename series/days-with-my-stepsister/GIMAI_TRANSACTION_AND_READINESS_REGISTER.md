@@ -39,6 +39,7 @@ do_not_use_as_literary_evidence: true
 | G-02 | 2026-12-22 | AD included in the run, its stories admitted at chronologically appropriate points where these can be established. This replaces the assignment's earlier inventory-only treatment of AD | Owner's later instruction during bootstrap |
 | G-03 | 2026-12-22 | Fourteen of AD's sixteen items proved to be the author's nonfiction, without story time. The two stories are admitted after V08 and V13; the essays are held until V18 is frozen, so that the author's explanations do not steer prospective readings | Coordinator's application of G-02 to the quarantined placement report; open to owner change |
 | G-04 | 2026-12-22 | Lock opened after source verification, capability checks and creation of the governing pair and ledgers | Initiation policy sections 3 and 15 |
+| G-05 | 2026-12-23 | Run GIMAI-RUN-02 authorized, limited to the [editorial repair](#editorial-repair-register-of-the-readings) of the twenty-one accepted readings: the rewording is published while the run is active, and a second pull request closes it. No source is read and no unit is added | Owner's instruction |
 
 ## Coordinator exposure at bootstrap
 
@@ -98,6 +99,18 @@ The English was written afterwards and was not part of the review at acceptance.
 | V04 | `87df9b05cea7a562b9fcf2489490f800d97f34fb` | `0c0ce16aa8e3b039d947d6eb07422c39f7490943` | 2026-12-23, all sections: faithful; 2 required and 4 optional changes, all made |
 | V05 | `7166edfc58210a172982a9bea214916e01547244` | `503ef95df7507b7a6ed4aadd847b1e38f56bae1c` | 2026-12-23, all sections: complete; 4 required and 3 optional changes, all made; one erratum to the Japanese, logged |
 | V06 | `2e04f20d38e355267d0210079af0d99ed07a7be8` | `5441cdb9a2db3daae2b74636101c13f08dca8918` | 2026-12-23, all sections: complete; 9 required and 4 optional changes, all made |
+
+## Editorial repair: register of the readings
+
+On 2026-12-23 the owner found that the readings present the analyst as an individual interpreter ("I read V18 as", "better than mine does"), which does not suit literary analysis and the academic register of section 15.9 of the handoff contract. At the owner's direction all twenty-one accepted readings were repaired under section 15.5: V01 to V18, the side stories AD-S14 and AD-S16, and the creator commentary.
+
+- **What changed.** Sentences in the first person, singular or plural, were reworded so that the volume, the scene, the character or the evidence is the subject: 504 passages in twenty readings, and in V18 the opening and sections 1, 4, 5 and 9 to 13. The main interpretation is now called "the central argument", "the central interpretation" or "the thesis", as fits each file. One heading of the creator commentary, "What we had not seen", is now "What the readings had not seen", and its header says "the accepted readings" instead of "our readings". In V05 and V16 a pronoun for the novelist, which is not known to the project, was removed.
+- **What did not change.** Claims, confidence, labels, forecasts, scores, quotations, their translations and locators. The accepted Japanese of V01 to V06 is untouched and still governs. Sentences corrected by an erratum stand as they were, and the errata still apply.
+- **Versions.** V01 to V06 are now version 1.2, all others 1.1. The earlier wording is in the history of the repository; the last commit with it is `aa2cd8f56`.
+- **Check.** Four writers reworded twenty readings and the principal analyst reworded V18. The principal analyst read the changes of the four writers beside the old wording and corrected four of them. A script compared locators, quotations, labels, numbers and links of every file with the earlier version. The new wording of V18 has had no second reader.
+- **From now on.** Later readings, studies and syntheses of this project do not speak in the first person. Transaction records and ledgers were not part of this repair.
+- **Why a run was needed.** The validator treats every changed reading as an admission, which needs an active run, and `GIMAI-RUN-01` is completed. Its record was not reopened. The policy on runs is written with new readings in mind; using a run for a repair of wording is an application of it that the owner approved for this case.
+- **For a synthesis.** The evidence snapshot named in the [V18 checkpoint](transactions/GIMAI_CHECKPOINT_V18.md#the-evidence-snapshot) holds the earlier wording. The repair changes no evidence, but quotations from a reading should follow the current version.
 
 ## Later stages
 

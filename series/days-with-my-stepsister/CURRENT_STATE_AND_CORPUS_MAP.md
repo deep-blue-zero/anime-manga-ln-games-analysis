@@ -29,17 +29,17 @@ project_initialization:
     - GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md
     - GIMAI_TRANSACTION_AND_READINESS_REGISTER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: NONE
+  next_permitted_operation: EDITORIAL_REGISTER_REPAIR
 sequential_execution:
-  run_id: GIMAI-RUN-01
+  run_id: GIMAI-RUN-02
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V18
   committed_high_water_mark: V18
-  next_candidate_operation: NONE
+  next_candidate_operation: EDITORIAL_REGISTER_REPAIR
   confirmation_between_units: false
-  run_state: completed
+  run_state: active
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 do_not_use_as_literary_evidence: true
 ---
@@ -49,7 +49,9 @@ do_not_use_as_literary_evidence: true
 
 Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/days-with-my-stepsister/`. Original-language light-novel project.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN; run `GIMAI-RUN-01` is completed.** The continuous sequential reading of V01 through V18, one volume per transaction, has reached its terminal boundary. The committed high-water mark is **V18**. Both side stories and the author's essays in the side volume are read as well. There is no next operation: an open lock authorizes nothing by itself, and a synthesis, a monograph or a further volume needs a new decision of the owner. V18 is the last volume of this corpus; nothing here says that it is the last of the series. A synthesis starts from the [handoff](transactions/GIMAI_CHECKPOINT_V18.md#handoff-to-a-synthesis).
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN; run `GIMAI-RUN-02` is active, for an editorial repair only.** The owner authorized it on 2026-12-23 to take the first person out of the twenty-one accepted readings. It reads no source, admits no new unit and changes no claim; its bounds V01 to V18 name the readings it may reword, together with the two side stories and the creator commentary ([record](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#editorial-repair-register-of-the-readings)). When the reworded readings are on `main`, a separate change records this run as completed.
+
+**The reading run `GIMAI-RUN-01` is completed and stays so.** The continuous sequential reading of V01 through V18, one volume per transaction, has reached its terminal boundary. The committed high-water mark is **V18**. Both side stories and the author's essays in the side volume are read as well. There is no next reading: an open lock authorizes nothing by itself, and a synthesis, a monograph or a further volume needs a new decision of the owner. V18 is the last volume of this corpus; nothing here says that it is the last of the series. A synthesis starts from the [handoff](transactions/GIMAI_CHECKPOINT_V18.md#handoff-to-a-synthesis).
 
 ## Read in this order
 
@@ -90,6 +92,8 @@ Readings are in English. Those of V01 to V06 were accepted in Japanese; a comple
 
 ## Run scope
 
+This table describes the reading run, `GIMAI-RUN-01`.
+
 | Term | Value |
 |---|---|
 | Units | V01 to V18 in numeric order, one atomic transaction each |
@@ -97,7 +101,7 @@ Readings are in English. Those of V01 to V06 were accepted in Japanese; a comple
 | Not included | Adaptations, web and YouTube material, translations, external commentary, monographs, specialist studies, full synthesis |
 | Stops | V18 closed; owner interruption; a genuine blocker; exhausted execution allowance |
 
-The run ended at its terminal boundary on 2026-12-23. For any later run: an interrupted run resumes from the committed high-water mark in this file's front matter, after checking that the reading, record and ledger rows for that unit exist. Unfinished work on the next unit is not evidence of completion.
+The reading run ended at its terminal boundary on 2026-12-23. For any later run: an interrupted run resumes from the committed high-water mark in this file's front matter, after checking that the reading, record and ledger rows for that unit exist. Unfinished work on the next unit is not evidence of completion.
 
 ## Execution profile
 

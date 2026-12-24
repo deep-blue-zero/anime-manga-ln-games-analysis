@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — AD-S16 Supplemental Reading"
 artifact_id: GIMAI_AD_S16_SUPPLEMENTAL_READING
 artifact_type: canonical_chronological_supplemental_reading
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -20,11 +20,11 @@ Shiori Yomiuri, the older colleague of Yuta Asamura and Saki Ayase at the bookst
 
 ## 1. Witness, date and exposure
 
-AD stands for the side volume *another days*, V01 to V13 for the main volumes, and 〔AD-032-P12〕 for the twelfth paragraph of a text. The story has a title leaf 〔AD-031-P1–P2〕 and forty-five short paragraphs 〔AD-032-P1–P45〕, without a picture. The leaf calls it a bonus story written for an e-book edition and gives the title 『読売栞のキャンパスライフ　─３２００円の一矢─』 ("Shiori Yomiuri's Campus Life: One Arrow Back for 3,200 Yen") 〔AD-031-P2〕. All translations are my own.
+AD stands for the side volume *another days*, V01 to V13 for the main volumes, and 〔AD-032-P12〕 for the twelfth paragraph of a text. The story has a title leaf 〔AD-031-P1–P2〕 and forty-five short paragraphs 〔AD-032-P1–P45〕, without a picture. The leaf calls it a bonus story written for an e-book edition and gives the title 『読売栞のキャンパスライフ　─３２００円の一矢─』 ("Shiori Yomiuri's Campus Life: One Arrow Back for 3,200 Yen") 〔AD-031-P2〕. All translations are the analyst's own.
 
-I read the story whole and in order before I read the V13 reading and the rows on its two characters in our ledgers, the running tables of what the volumes establish. The order should have been the other way round. What I compare with V13 was therefore looked up afterward, with the story already in mind. I knew nothing of the story beforehand.
+The analyst read the story whole and in order before turning to the V13 reading and to the rows on its two characters in the project's ledgers, the running tables of what the volumes establish. The order should have been the other way round. The material for comparison with V13 was therefore looked up afterward, with the story already in mind. Nothing of the story was known to the analyst beforehand.
 
-Capital letters mark the kind of a statement and my confidence in it: INFERENCE is a conclusion of mine, and HIGH, MODERATE and LOW say how firmly I hold it. What stands without a mark is what the text says.
+Capital letters mark the kind of a statement and the confidence placed in it: INFERENCE is a conclusion drawn by the analyst, and HIGH, MODERATE and LOW say how firmly it is held. What stands without a mark is what the text says.
 
 **When it takes place.** On a weekday from Tuesday, February 8, to Thursday, February 10, in the winter of V13. (DERIVED, that is, worked out from several passages; HIGH for the week. Which of the three days it is, the text does not say.)
 
@@ -51,13 +51,13 @@ The wording marks the reversal. At the start it is Shiori who is regularly 「�
 
 **Two hearts lie on the way.** Beside Shiori in the shop stands a giant heart of chocolate, sold as a gift of mere obligation. She would like it for a moment, as a prank, and finds it too heavy to pass off as a joke, physically as well 〔AD-032-P29〕. Upstairs the hearts are strawberries, and she asks in thought which maiden designed such a parfait 〔AD-032-P37〕. By Kudo's definition a maiden is someone who loves; Shiori uses the word for a taste in sweets, and makes fun of that taste in the same breath in which she marvels at the parfait. The story makes nothing further of the hearts.
 
-**The strongest rival** says that the reversal is only the wrapping, and that this is a story of affection. A teacher meets a pupil who will soon be gone, teases her as she always has, and buys her something far too expensive. Kudo herself says that it is nothing but a treat and that she had felt she had gone too far 〔AD-032-P44〕. Much in this is right. Shiori respects Kudo 〔AD-032-P6〕. In V03 she had told Yuta that Kudo now and then invites students and that few of them keep her company 〔V03-006-P307〕; Shiori still does. The narration names the coming graduation near the beginning and again at the end 〔AD-032-P5、AD-032-P45〕, and it calls Kudo 「恩師」 ("the teacher to whom one owes much") in the very sentence that celebrates her defeat 〔AD-032-P45〕. But neither of the two speaks of parting. What the plot builds up to and what the title names is the blow. I take the affection as the ground on which such a blow can be struck without harm, and the blow as the story.
+**The strongest rival** says that the reversal is only the wrapping, and that this is a story of affection. A teacher meets a pupil who will soon be gone, teases her as she always has, and buys her something far too expensive. Kudo herself says that it is nothing but a treat and that she had felt she had gone too far 〔AD-032-P44〕. Much in this is right. Shiori respects Kudo 〔AD-032-P6〕. In V03 she had told Yuta that Kudo now and then invites students and that few of them keep her company 〔V03-006-P307〕; Shiori still does. The narration names the coming graduation near the beginning and again at the end 〔AD-032-P5、AD-032-P45〕, and it calls Kudo 「恩師」 ("the teacher to whom one owes much") in the very sentence that celebrates her defeat 〔AD-032-P45〕. But neither of the two speaks of parting. What the plot builds up to and what the title names is the blow. The affection is best understood as the ground on which such a blow can be struck without harm, and the blow as the story.
 
 One can also doubt that the blow lands. Kudo likes to act, and her dismay might be a performance in answer to one. The narration, which stays on Shiori's side, says that it was real and that she succeeded. Kudo's thoughts are not given, and the point stays open.
 
 ## 4. How it is told
 
-The narration speaks of Shiori in the third person and thinks in her voice. Sentences that could only be hers stand in it without quotation marks: the wail that she seems never once to have won, right up to graduation 〔AD-032-P5〕, 「なにこれ」 ("what is this") over the menu 〔AD-032-P35〕, the cry at the price 〔AD-032-P40〕. In the side story "Good-bye" (AD-S14 in our records), set nearly three years earlier, she told everything herself. Here the last paragraph can step away from her and report her triumph in the tone of a chronicle, with her full name and Kudo's title and university 〔AD-032-P45〕. The solemn form for so small a victory is the last joke.
+The narration speaks of Shiori in the third person and thinks in her voice. Sentences that could only be hers stand in it without quotation marks: the wail that she seems never once to have won, right up to graduation 〔AD-032-P5〕, 「なにこれ」 ("what is this") over the menu 〔AD-032-P35〕, the cry at the price 〔AD-032-P40〕. In the side story "Good-bye" (AD-S14 in the project's records), set nearly three years earlier, she told everything herself. Here the last paragraph can step away from her and report her triumph in the tone of a chronicle, with her full name and Kudo's title and university 〔AD-032-P45〕. The solemn form for so small a victory is the last joke.
 
 It also limits what the sentence proves. That Shiori does not trust her teacher's ethics 「欠片も」 ("in the least") 〔AD-032-P45〕 is the narration's exaggeration. Shiori has not said it. Near the beginning the same narration had reported that she respects her 〔AD-032-P6〕.
 
@@ -67,7 +67,7 @@ It also limits what the sentence proves. That Shiori does not trust her teacher'
 
 **Shiori's own balance.** In V03 she had told Yuta that she meant to beat Kudo one day 〔V03-006-P328〕. Now, near the end, she looks back and feels that she has never won a war of words 〔AD-032-P5〕. She respects Kudo, and hates always to lose; the narration keeps the two apart, 「それはそれ、これはこれ」 ("that is one thing, this is another") 〔AD-032-P6〕. The main volumes let her say the second; that she also respects her could be gathered, for example, from the way she thanks her for a lesson 〔V03-006-P256〕.
 
-**Kudo giving way to her.** At the open campus of V04 Kudo had granted Shiori one good point and then disposed of her with a three-day extension for a report 〔V04-011-P91、V04-011-P121–P124〕. In the scenes that I looked up I found none in which she apologizes to her. That she can be cast down is not new to the reader: Yuta had seen her crestfallen before her own old teacher 〔V11-005-P94〕. Shiori was not there, so that the "for the first time" of this story, which is told from her side, contradicts nothing.
+**Kudo giving way to her.** At the open campus of V04 Kudo had granted Shiori one good point and then disposed of her with a three-day extension for a report 〔V04-011-P91、V04-011-P121–P124〕. In the scenes looked up for this reading, none was found in which she apologizes to her. That she can be cast down is not new to the reader: Yuta had seen her crestfallen before her own old teacher 〔V11-005-P94〕. Shiori was not there, so that the "for the first time" of this story, which is told from her side, contradicts nothing.
 
 **Two friends.** Shiori is looking for friend chocolate, for two people who have been clamoring for it. 「腐れ縁でも友は友」 ("a tie you can't shake off, but a friend is a friend"), she thinks, and adds that before university she had not expected to have friends for whom she would feel like doing this 〔AD-032-P26〕. That does not mean that she had none: "Good-bye" mentions friends from high school 〔AD-029-P22、AD-029-P913〕. All this she says to herself. To Kudo she speaks only of two nuisances 〔AD-032-P24〕.
 
@@ -79,11 +79,11 @@ They are probably Okamoto and Sakamoto, the two fellow students of "Good-bye" (I
 
 Most of the story is known. Kudo pays for sweets and enjoys an argument, as in V03 〔V03-006-P261〕. She calls Shiori 「読売クン」 ("Yomiuri-kun") and talks like a professor on a stage. Shiori jokes about sex, as she does with Yuta, here for once at the expense of someone above her. Even that has a forerunner: at the open campus she had muttered that Kudo was picking up girls again 〔V04-011-P108〕.
 
-The plot itself has two relatives. In V04 Saki, arguing with Kudo, slips in a remark about women's universities, at one of which Kudo teaches, and wonders whether she has returned an arrow, 「一矢報いることができたろうか」 ("have I managed to strike one blow back?") 〔V04-011-P313–P315〕. In the bonus story of V10 Kudo invites Saki to tea, draws confessions out of her by teasing, and gives her good advice by way of apology; Saki takes her revenge by ordering the most expensive tea 〔V10-019-P41–P42〕. That Kudo teases a younger woman too far, makes amends, and is paid back in the coin of the café has thus been told before and is not a discovery of this story. That it is Shiori who does it I have not found before.
+The plot itself has two relatives. In V04 Saki, arguing with Kudo, slips in a remark about women's universities, at one of which Kudo teaches, and wonders whether she has returned an arrow, 「一矢報いることができたろうか」 ("have I managed to strike one blow back?") 〔V04-011-P313–P315〕. In the bonus story of V10 Kudo invites Saki to tea, draws confessions out of her by teasing, and gives her good advice by way of apology; Saki takes her revenge by ordering the most expensive tea 〔V10-019-P41–P42〕. That Kudo teases a younger woman too far, makes amends, and is paid back in the coin of the café has thus been told before and is not a discovery of this story. No earlier instance was found in which it is Shiori who does it.
 
 ## 7. Contradictions and open points
 
-I found no contradiction with V01 to V13 or with "Good-bye."
+No contradiction was found with V01 to V13 or with "Good-bye."
 
 Open are: whether Shiori buys anything; whether she eats the parfait; whether Kudo had meant the treat as an apology from the start, as one may take 〔AD-032-P44〕, or says so only when accused; what Kudo was doing in the shop; where Shiori will work, and whether she is still at the bookstore. She had offers by September 〔V11-003-P273〕.
 
@@ -97,7 +97,7 @@ The [claim register](../GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md) holds sta
 - **What tired Shiori in V01, what she left unsaid in the park in V02, why she asked Yuta in V10 whether he and Saki were lovers (GQ-005, GQ-009, GQ-038):** nothing.
 - **Whether the regular at Akiko's bar is Kudo (GQ-048):** nothing.
 
-I propose no new claim and no forecast.
+No new claim and no forecast is proposed.
 
 ## 9. What this reading holds, and its limits
 
@@ -105,4 +105,4 @@ I propose no new claim and no forecast.
 
 **Held as interpretation.** That the joke turns on who says what the other is up to (MODERATE). That the accusation is a joke (HIGH: nothing in Kudo's conduct in this story suggests an advance, and the glare goes with a dessert). That the two friends are Okamoto and Sakamoto (MODERATE).
 
-**Limits.** The story shows one morning, from Shiori's side. It cannot carry an account of what she feels for anyone, or of what the years with Kudo have meant to either of them. The comparisons rest on passages that I looked up and on searches for words; "I found none" means no more than that.
+**Limits.** The story shows one morning, from Shiori's side. It cannot carry an account of what she feels for anyone, or of what the years with Kudo have meant to either of them. The comparisons rest on passages looked up for this reading and on searches for words; "none was found" means no more than that.
