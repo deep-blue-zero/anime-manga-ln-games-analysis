@@ -29,17 +29,17 @@ project_initialization:
     - GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md
     - GIMAI_TRANSACTION_AND_READINESS_REGISTER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: V08
+  next_permitted_operation: NONE
 sequential_execution:
   run_id: GIMAI-RUN-01
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V18
-  committed_high_water_mark: V07
-  next_candidate_operation: V08
+  committed_high_water_mark: V18
+  next_candidate_operation: NONE
   confirmation_between_units: false
-  run_state: active
+  run_state: completed
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 do_not_use_as_literary_evidence: true
 ---
@@ -49,7 +49,7 @@ do_not_use_as_literary_evidence: true
 
 Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/days-with-my-stepsister/`. Original-language light-novel project.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Run `GIMAI-RUN-01` is active: a continuous sequential reading of V01 through V18, one volume per transaction. The committed high-water mark is **V07**. The next operation is V08.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN; run `GIMAI-RUN-01` is completed.** The continuous sequential reading of V01 through V18, one volume per transaction, has reached its terminal boundary. The committed high-water mark is **V18**. Both side stories and the author's essays in the side volume are read as well. There is no next operation: an open lock authorizes nothing by itself, and a synthesis, a monograph or a further volume needs a new decision of the owner. V18 is the last volume of this corpus; nothing here says that it is the last of the series. A synthesis starts from the [handoff](transactions/GIMAI_CHECKPOINT_V18.md#handoff-to-a-synthesis).
 
 ## Read in this order
 
@@ -70,7 +70,21 @@ Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/da
 | V04 | [deep reading](readings/GIMAI_V04_DEEP_READING.md) | [record](transactions/GIMAI_TX_V04.md) |
 | V05 | [deep reading](readings/GIMAI_V05_DEEP_READING.md) | [record](transactions/GIMAI_TX_V05.md) |
 | V06 | [deep reading](readings/GIMAI_V06_DEEP_READING.md) | [record](transactions/GIMAI_TX_V06.md) |
-| V07 | [deep reading](readings/GIMAI_V07_DEEP_READING.md) | [record](transactions/GIMAI_TX_V07.md) |
+| V07 | [deep reading](readings/GIMAI_V07_DEEP_READING.md) | [record](transactions/GIMAI_TX_V07.md); [erratum](transactions/GIMAI_TX_V08.md#erratum-to-the-v07-record) |
+| V08 | [deep reading](readings/GIMAI_V08_DEEP_READING.md); section 12 is corrected on GF-040, a miss and not a hit | [record](transactions/GIMAI_TX_V08.md); [correction](transactions/GIMAI_TX_V08.md#correction-after-publication) |
+| AD-S14 (after V08) | [supplemental reading](readings/GIMAI_AD_S14_SUPPLEMENTAL_READING.md) | [section of the V08 record](transactions/GIMAI_TX_V08.md#side-story-ad-s14); [erratum](transactions/GIMAI_TX_V08.md#erratum-to-the-section-on-ad-s14) |
+| V09 | [deep reading](readings/GIMAI_V09_DEEP_READING.md) | [record](transactions/GIMAI_TX_V09.md) |
+| V10 | [deep reading](readings/GIMAI_V10_DEEP_READING.md) | [record](transactions/GIMAI_TX_V10.md) |
+| V11 | [deep reading](readings/GIMAI_V11_DEEP_READING.md) | [record](transactions/GIMAI_TX_V11.md) |
+| V12 | [deep reading](readings/GIMAI_V12_DEEP_READING.md) | [record](transactions/GIMAI_TX_V12.md); [checkpoint after V12](transactions/GIMAI_CHECKPOINT_V12.md) |
+| V13 | [deep reading](readings/GIMAI_V13_DEEP_READING.md); section 12 is corrected on GC-003, whose test ended unresolved | [record](transactions/GIMAI_TX_V13.md); [correction](transactions/GIMAI_TX_V13.md#correction-after-publication-the-test-of-gc-003) |
+| AD-S16 (after V13) | [supplemental reading](readings/GIMAI_AD_S16_SUPPLEMENTAL_READING.md) | [section of the V13 record](transactions/GIMAI_TX_V13.md#side-story-ad-s16) |
+| V14 | [deep reading](readings/GIMAI_V14_DEEP_READING.md) | [record](transactions/GIMAI_TX_V14.md) |
+| V15 | [deep reading](readings/GIMAI_V15_DEEP_READING.md) | [record](transactions/GIMAI_TX_V15.md) |
+| V16 | [deep reading](readings/GIMAI_V16_DEEP_READING.md) | [record](transactions/GIMAI_TX_V16.md) |
+| V17 | [deep reading](readings/GIMAI_V17_DEEP_READING.md) | [record](transactions/GIMAI_TX_V17.md) |
+| V18 | [deep reading](readings/GIMAI_V18_DEEP_READING.md) | [record](transactions/GIMAI_TX_V18.md); [erratum](transactions/GIMAI_TX_V18.md#erratum-to-the-reading-of-v18); [checkpoint after V18](transactions/GIMAI_CHECKPOINT_V18.md) |
+| Author's essays and jacket comments (after V18) | [supplemental reading](readings/GIMAI_AD_CREATOR_COMMENTARY.md) | [section of the V18 record](transactions/GIMAI_TX_V18.md#creator-commentary-record) |
 
 Readings are in English. Those of V01 to V06 were accepted in Japanese; a complete English version stands first in each, with the accepted text unchanged below it ([versions and checks](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#english-versions-of-the-accepted-readings)). From V07 they are written in English only. Every reading was made by participants who declared general prior knowledge of the franchise, so forecasts carry little or no prospective credit; each record states the exposure.
 
@@ -83,7 +97,7 @@ Readings are in English. Those of V01 to V06 were accepted in Japanese; a comple
 | Not included | Adaptations, web and YouTube material, translations, external commentary, monographs, specialist studies, full synthesis |
 | Stops | V18 closed; owner interruption; a genuine blocker; exhausted execution allowance |
 
-An interrupted run resumes from the committed high-water mark in this file's front matter, after checking that the reading, record and ledger rows for that unit exist. Unfinished work on the next unit is not evidence of completion.
+The run ended at its terminal boundary on 2026-12-23. For any later run: an interrupted run resumes from the committed high-water mark in this file's front matter, after checking that the reading, record and ledger rows for that unit exist. Unfinished work on the next unit is not evidence of completion.
 
 ## Execution profile
 
