@@ -224,10 +224,11 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `logh-doc07-dominique-section`: LIGHT_NOVEL VOLUME: Doc 07 §VI synthesis from her M04-C03 introduction to her post-Fire Festival testimony (M10-C10), as a specialist synthesis rather than a modeled reference range.; continuity `legend-of-the-galactic-heroes-original-novels`
+  - `logh-doc07-dominique-section`: LIGHT_NOVEL VOLUME: Doc 07 §VI synthesis from her M04-C03 introduction to her post-Fire Festival testimony (M10-C10), with §X.2 on her performed voice from that introduction to her later bluntness toward Rubinsky, as a specialist synthesis rather than a modeled reference range.; continuity `legend-of-the-galactic-heroes-original-novels`
   - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): M04-C03 to M10-C10 §Ⅰ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
 - Reviewed current evidence:
   - [`logh-doc07-dominique` — Doc 07 §VI: Dominique Saint-Pierre, gendered access, observation and survival](../../series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md#vi-dominique-saint-pierr%C3%A9-gendered-access-observation-and-survival)
+  - [`logh-doc07-dominique-voice` — Doc 07 §X.2: Dominique's performed voice](../../series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md#2-dominiques-performed-voice)
   - [`macrp-01-compact-character-reference` — Compact Dominique Saint-Pierre character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_DOMINIQUE.md)
 
 <a id="dusty-attenborough"></a>
@@ -846,7 +847,7 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
 - Series: `legend-of-the-galactic-heroes`
 - Continuity: `legend-of-the-galactic-heroes-original-novels`
 - Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
