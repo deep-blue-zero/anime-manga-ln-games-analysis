@@ -11,7 +11,7 @@ authority_generation: GIMAI-INITIAL
 authority_scope: "Current routing, lock and run state; literary findings live in the readings and ledgers"
 source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and external commentary excluded; the author's essays in AD are a separate creator-statement lane, never evidence about a character"
 created: 2026-12-22
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 project_initialization:
   status: canonical
   architecture_lifecycle: INITIAL
@@ -29,7 +29,7 @@ project_initialization:
     - GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md
     - GIMAI_TRANSACTION_AND_READINESS_REGISTER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: EDITORIAL_REGISTER_REPAIR
+  next_permitted_operation: NONE
 sequential_execution:
   run_id: GIMAI-RUN-02
   mode: continuous_sequential
@@ -37,9 +37,9 @@ sequential_execution:
   authorized_start: V01
   terminal_boundary: V18
   committed_high_water_mark: V18
-  next_candidate_operation: EDITORIAL_REGISTER_REPAIR
+  next_candidate_operation: NONE
   confirmation_between_units: false
-  run_state: active
+  run_state: completed
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 do_not_use_as_literary_evidence: true
 ---
@@ -49,9 +49,9 @@ do_not_use_as_literary_evidence: true
 
 Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/days-with-my-stepsister/`. Original-language light-novel project.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN; run `GIMAI-RUN-02` is active, for an editorial repair only.** The owner authorized it on 2026-12-23 to take the first person out of the twenty-one accepted readings. It reads no source, admits no new unit and changes no claim; its bounds V01 to V18 name the readings it may reword, together with the two side stories and the creator commentary ([record](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#editorial-repair-register-of-the-readings)). The active state authorizes the publication of those twenty-one versions and nothing else. When they are on `main`, a separate change records this run as completed; it is due before any other work here.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN; no run is active.** The last one, `GIMAI-RUN-02`, was an editorial repair only and is completed. The owner authorized it on 2026-12-23 to take the first person out of the twenty-one accepted readings. It read no source, admitted no new unit and changed no claim; its bounds V01 to V18 name the readings it reworded, together with the two side stories and the creator commentary ([record](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#editorial-repair-register-of-the-readings)).
 
-**The reading run `GIMAI-RUN-01` is completed and stays so.** The continuous sequential reading of V01 through V18, one volume per transaction, has reached its terminal boundary. The committed high-water mark is **V18**. Both side stories and the author's essays in the side volume are read as well. There is no next reading: an open lock authorizes nothing by itself, and a synthesis, a monograph or a further volume needs a new decision of the owner. V18 is the last volume of this corpus; nothing here says that it is the last of the series. A synthesis starts from the [handoff](transactions/GIMAI_CHECKPOINT_V18.md#handoff-to-a-synthesis).
+**The reading run `GIMAI-RUN-01` is completed and stays so.** The continuous sequential reading of V01 through V18, one volume per transaction, has reached its terminal boundary. The committed high-water mark is **V18**. Both side stories and the author's essays in the side volume are read as well. There is no next operation: an open lock authorizes nothing by itself, and a synthesis, a monograph or a further volume needs a new decision of the owner. V18 is the last volume of this corpus; nothing here says that it is the last of the series. A synthesis starts from the [handoff](transactions/GIMAI_CHECKPOINT_V18.md#handoff-to-a-synthesis).
 
 ## Read in this order
 

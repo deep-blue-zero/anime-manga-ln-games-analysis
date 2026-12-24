@@ -40,6 +40,7 @@ do_not_use_as_literary_evidence: true
 | G-03 | 2026-12-22 | Fourteen of AD's sixteen items proved to be the author's nonfiction, without story time. The two stories are admitted after V08 and V13; the essays are held until V18 is frozen, so that the author's explanations do not steer prospective readings | Coordinator's application of G-02 to the quarantined placement report; open to owner change |
 | G-04 | 2026-12-22 | Lock opened after source verification, capability checks and creation of the governing pair and ledgers | Initiation policy sections 3 and 15 |
 | G-05 | 2026-12-23 | Run GIMAI-RUN-02 authorized, limited to the [editorial repair](#editorial-repair-register-of-the-readings) of the twenty-one accepted readings: the rewording is published while the run is active, and a second pull request closes it. No source is read and no unit is added | Owner's instruction |
+| G-06 | 2026-12-24 | Run GIMAI-RUN-02 completed: the reworded readings are on `main` through pull request 1077. No operation follows | Bounds of G-05 reached |
 
 ## Coordinator exposure at bootstrap
 
