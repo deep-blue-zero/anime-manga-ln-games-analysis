@@ -14,7 +14,7 @@ Recorded assessments of subjects in the `yuru-camp` namespace of the [Character 
 
 #### Assessment `yuru-camp-inuyama-aoi-manga-monograph-doc04-doc05-20261222-01`
 
-- Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
+- Recorded status: `STALE` — historical record; not current readiness
 - Entity: `yuru-camp:inuyama-aoi`
 - Scope: continuity `yuru-camp-manga`
 - Source boundary: Only the three items curated on yuru-camp:inuyama-aoi@manga at basis\_commit, read as reviewed repository analysis: the accepted individual monograph \(series/yuru-camp/05 Full-Series Synthesis/Individual Portraits/YURUCAMP\_YC-AOI\_V01\_V19\_CHARACTER\_MONOGRAPH.md\) in full; §3 of Document 04 \(05 Full-Series Synthesis/04\_OGAKI\_CHIAKI\_INUYAMA\_AOI\_AND\_SAITOU\_ENA.md\), with its §1 boundaries and its §5-§6 comparison and coverage as they concern her; and §7 of Document 05 \(05\_RELATIONSHIPS\_FAMILIARITY\_RECIPROCITY\_AND\_SHARED\_HISTORY.md, anchor 7-aoi-and-mei-co-learning-with-a-changing-distribution-of-initiative\). Where Document 04 and the monograph differ, the monograph is followed. The project's ledgers, deep readings, checkpoints, blind audit and other subjects' portraits are not curated on this subject, and nothing is borrowed from them. The evaluator inspected no primary source.
@@ -22,7 +22,7 @@ Recorded assessments of subjects in the `yuru-camp` namespace of the [Character 
 - Basis commit: `762cf71358e3b36655dc6496066e785c58edba24`
 - Evidence set: `CHARACTER_EVIDENCE_SET_V1` `66da17397dbd7463c9f23c2c0b2dbab61e69cfdbf65006010291f4ce959afc0a`
 - Method: characters/RECONSTRUCTION\_CAPABILITY\_SPEC.md and governance/policies/CHARACTER\_RECONSTRUCTION\_MAINTENANCE.md at basis\_commit, applying the owner calibration rulings recorded there \(B/C boundary, tier judged within declared scope, single counting of uncertainty, productive uncertainty versus insufficiency, dialogue constrained-use test, derived models as one line of evidence, chronology splits, relationship-transfer safeguards\) and step 2's evidence-gaps check; evidence-located calibration with countercases, explicit gaps and no model-readiness inheritance. (version `calibration-1.1.0`)
-- Overall tier: provisional `B` — strong inferential model with explicit bounded uncertainty
+- Overall tier: historical `B` — strong inferential model with explicit bounded uncertainty
 - Scenario readiness: `DIALOGUE` CONDITIONAL; `CROSS_SCENARIO` CONDITIONAL; `MUNDANE_SOCIAL` CONDITIONAL; `ETHICAL_DELIBERATION` CONDITIONAL; `ROMANCE_RELATIONSHIP` NOT_READY; `PROFESSIONAL_CONTEXT` NOT_READY
   - `DIALOGUE` condition: Short written Japanese lines in one located state, using the attested Western-type forms and self-reference \(私, うちら\), never generic exaggerated Kansai and never the grandmother's maxim as her own voice.
   - `DIALOGUE` condition: Interlocutors and registers sampled in the address table: Chiaki \(あき; teasing\), Nadeshiko \(なでしこちゃん\), Rin \(志摩さん early, リンちゃん later\), Ena \(斉藤さん, then 恵那ちゃん\), Mei \(メイちゃん; senior-to-junior beginner\), Akari \(あかり, あんた\), a teacher \(polite\).
@@ -56,6 +56,7 @@ Recorded assessments of subjects in the `yuru-camp` namespace of the [Character 
   - [`yuru-camp:inuyama-aoi@manga#reviewed-individual-monograph`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/762cf71358e3b36655dc6496066e785c58edba24/series/yuru-camp/05%20Full-Series%20Synthesis/Individual%20Portraits/YURUCAMP_YC-AOI_V01_V19_CHARACTER_MONOGRAPH.md)
   - [`yuru-camp:inuyama-aoi@manga#reviewed-synthesis-document04-aoi`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/762cf71358e3b36655dc6496066e785c58edba24/series/yuru-camp/05%20Full-Series%20Synthesis/04_OGAKI_CHIAKI_INUYAMA_AOI_AND_SAITOU_ENA.md)
 - Supersedes: `yuru-camp-inuyama-aoi-manga-document04-20261123-01`
+- Stale reason: reconstruction\_status.py currentness at main 45642414b07ceb59f5589574c2fbaf844e2caae2 reports EFFECTIVELY\_STALE with reasons EVIDENCE\_MEMBERSHIP\_CHANGED and SUBJECT\_COVERAGE\_CHANGED. PR \#1045 \(merged at e12a4b9c\) added the reviewed evidence item yuru-camp:inuyama-aoi@manga\#camping-competence-ledger \(YURUCAMP\_CAMPING\_COMPETENCE\_AND\_MATERIAL\_CULTURE\_LEDGER.md\) with coverage camping-competence-ledger, and PR \#1047 \(merged at 45642414\) added yuru-camp:inuyama-aoi@manga\#food-ledger-table-d \(YURUCAMP\_FOOD\_RECIPROCITY\_AND\_HOSPITALITY\_LEDGER\_V01-V15.md\) with coverage food-ledger-table-d. The evidence this assessment cites is unchanged, but the discovery row's reviewed evidence and coverage no longer match its basis. A reassessment at a newer basis is required before any assessment of this subject applies.
 
 <a id="yuru-camp-inuyama-aoi-manga-document04-20261123-01"></a>
 

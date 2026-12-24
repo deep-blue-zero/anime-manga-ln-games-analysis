@@ -2,16 +2,16 @@
 title: "Wandering Witch — Source and Edition Register"
 artifact_id: WW_SOURCE_REGISTER
 artifact_type: source_edition_register
-version: "1.2"
+version: "1.10"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: WW-INITIAL
 authority_scope: "Witness identity, verification, admission and coverage state; no literary findings"
-source_boundary: "Thirty-two EPUB files byte-verified on 2026-12-11; twenty-five main witnesses structurally mapped; WW-MAIN-V01 admitted and inspected (WW-TX-0001); admission proceeds one main volume per transaction; 2014 Upper and Lower editions unadmitted"
+source_boundary: "Thirty-two EPUB files byte-verified on 2026-12-11; twenty-five main witnesses structurally mapped; WW-MAIN-V01, WW-MAIN-V02, WW-MAIN-V03, WW-MAIN-V04, WW-MAIN-V05, WW-MAIN-V06, WW-MAIN-V07 and WW-MAIN-V08 admitted and inspected (WW-TX-0001, WW-TX-0002, WW-TX-0003, WW-TX-0004, WW-TX-0005, WW-TX-0006, WW-TX-0007, WW-TX-0008); admission proceeds one main volume per transaction; 2014 Upper and Lower editions unadmitted"
 created: 2026-11-07
-last_updated: 2026-12-13
+last_updated: 2026-12-23
 ---
 
 # Source and edition register
@@ -41,13 +41,13 @@ Presence and byte identity for every row were verified on 2026-12-11; the receip
 | Public local key | Source unit | Language basis | Lane | Current immutable bytes | Project admission / inspection |
 |---|---|---|---|---|---|
 | WW-MAIN-V01 | Main V01 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | ADMITTED / COMPLETE_FOR_DECLARED_COMPONENTS |
-| WW-MAIN-V02 | Main V02 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | AUTHORIZED_NOT_ADMITTED / NOT_INSPECTED |
-| WW-MAIN-V03 | Main V03 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | AUTHORIZED_NOT_ADMITTED / NOT_INSPECTED |
-| WW-MAIN-V04 | Main V04 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | AUTHORIZED_NOT_ADMITTED / NOT_INSPECTED |
-| WW-MAIN-V05 | Main V05 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | AUTHORIZED_NOT_ADMITTED / NOT_INSPECTED |
-| WW-MAIN-V06 | Main V06 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | AUTHORIZED_NOT_ADMITTED / NOT_INSPECTED |
-| WW-MAIN-V07 | Main V07 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | AUTHORIZED_NOT_ADMITTED / NOT_INSPECTED |
-| WW-MAIN-V08 | Main V08 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | AUTHORIZED_NOT_ADMITTED / NOT_INSPECTED |
+| WW-MAIN-V02 | Main V02 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | ADMITTED / COMPLETE_FOR_DECLARED_COMPONENTS |
+| WW-MAIN-V03 | Main V03 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | ADMITTED / COMPLETE_FOR_DECLARED_COMPONENTS |
+| WW-MAIN-V04 | Main V04 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | ADMITTED / COMPLETE_FOR_DECLARED_COMPONENTS |
+| WW-MAIN-V05 | Main V05 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | ADMITTED / COMPLETE_FOR_DECLARED_COMPONENTS |
+| WW-MAIN-V06 | Main V06 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | ADMITTED / COMPLETE_FOR_DECLARED_COMPONENTS |
+| WW-MAIN-V07 | Main V07 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | ADMITTED / COMPLETE_FOR_DECLARED_COMPONENTS |
+| WW-MAIN-V08 | Main V08 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | ADMITTED / COMPLETE_FOR_DECLARED_COMPONENTS |
 | WW-MAIN-V09 | Main V09 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | AUTHORIZED_NOT_ADMITTED / NOT_INSPECTED |
 | WW-MAIN-V10 | Main V10 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | AUTHORIZED_NOT_ADMITTED / NOT_INSPECTED |
 | WW-MAIN-V11 | Main V11 | ja, reported | Main, run WW-RUN-20261211-A | VERIFIED | AUTHORIZED_NOT_ADMITTED / NOT_INSPECTED |
@@ -158,7 +158,7 @@ A locator resolves through the witness version, the extraction version and two n
 | Spine member | `sSSS` is the zero-based position in the package spine; the member path is recorded in each volume's coverage table |
 | Block | `bBBBB` is the block number within that spine member |
 | Form | `〔V01 s009.b0012〕`, or a range within one spine member `〔V01 s009.b0012–0015〕`, written with an en dash or a hyphen |
-| Quotation | A `「…」` or `『…』` span immediately followed by its locator. The outer pair is the analyst's wrapper. Those brackets are reserved for source quotations; terms and titles use `〈…〉` |
+| Quotation | A `「…」` or `『…』` span immediately followed by its locator. The outer pair is the analyst's wrapper. Those brackets are reserved for source quotations; terms and titles use `〈…〉`. From `WW-MAIN-V07` an English translation in parentheses stands between the span and its locator (`WW-GR-0006`, 2026-12-23) |
 | Matching text | Ruby base text without its reading, compared without regard to whitespace or quotation brackets |
 | Images | Cited by member path, with the placement block where relevant |
 
@@ -210,9 +210,23 @@ One line per admitted witness. The full component table is in the annex, section
 | Witness | Narrative members | Other components | Image members inspected of total | Debts | Annex |
 |---|---|---|---|---|---|
 | WW-MAIN-V01 (WW-WV-0001) | 18, all read | 9 illustration, 4 front matter, 1 table of contents, 1 afterword, 1 colophon, 2 unresolved (s033 creator notes, s034 reader-mail address); all inspected; no bonus, preview or advertisement | 26 of 26 | No comparison with a print copy, so doubtful spellings and blank-line breaks are unresolved; symbols in the guide images not decoded; component type of s033 and s034 open | [WW-COV-0301 to 0336](registers/WW_MAIN_V01_REGISTER_ANNEX.md) |
+| WW-MAIN-V02 (WW-WV-0002) | 19, all read | 5 illustration, 10 front matter, 1 table of contents, 1 afterword, 1 colophon, 2 unresolved (s036 creator notes, s037 reader guide); all inspected; no bonus, preview or advertisement | 30 of 30 (cover and images 00001 to 00029; 00001 is blank) | No comparison with a print copy; the cover's place in the reading order is unresolved; the reader-guide code image not decoded; component type of s036 and s037 open | [WW-COV-0601 to 0639](registers/WW_MAIN_V02_REGISTER_ANNEX.md) |
+| WW-MAIN-V03 (WW-WV-0003) | 18, all read | 10 illustration, 5 front matter, 1 table of contents, 1 afterword, 1 preview or advertisement (s036 reader guide), 1 colophon, 1 unresolved (s035 author and artist notes); all inspected; no bonus | 28 of 28 (cover and images 00001 to 00027; 00001 is blank) | No comparison with a print copy (layout, colour, whether 00005 and 00006 face each other); the QR code in the reader guide not decoded; chapter titles are in the title images and the table of contents, not in the chapter text; component type of s035 open | [WW-COV-0901 to 0938](registers/WW_MAIN_V03_REGISTER_ANNEX.md) |
+| WW-MAIN-V04 (WW-WV-0004) | 16, all read | 11 illustration (5 colour frontispiece, 6 in-text), 5 front matter, 1 table of contents, 1 afterword, 1 bonus (s034 author and artist notes), 1 preview or advertisement (s035 reader guide; rival type bonus), 1 colophon; all inspected | 25 of 25 (cover and images 00001 to 00024; 00001 is blank) | No comparison with a print copy (the indent at the head of chapter 3); the frontispiece 00004 reads 〈信徒の都〉 where the text has 〈信仰の都〉, recorded from the review and not resolved; the QR code in the reader guide not decoded; chapter titles are in the title images and the table of contents, not in the chapter text | [WW-COV-1201 to 1237](registers/WW_MAIN_V04_REGISTER_ANNEX.md) |
+| WW-MAIN-V05 (WW-WV-0005) | 13, all read | 12 illustration (5 colour frontispiece, 7 in-text), 5 front matter, 1 table of contents, 1 afterword, 1 bonus (s032 author and artist notes), 1 preview or advertisement (s033 reader guide), 1 colophon; all inspected | 25 of 25 (cover and images 00001 to 00024; 00001 is blank) | No comparison with a print copy; the frontispiece 00003 gives シーラ the witch name 〈星屑の魔女〉 where the text of chapter 4 gives it to フラン and gives シーラ 〈夜闇の魔女〉: the text is followed, the cause is not decided; the QR code in the reader guide not decoded; chapter titles are in the title images and the table of contents, not in the chapter text | [WW-COV-1501 to 1535](registers/WW_MAIN_V05_REGISTER_ANNEX.md) |
+| WW-MAIN-V06 (WW-WV-0006) | 18, all read | 15 illustration (5 colour frontispiece, 10 in-text), 5 front matter, 1 table of contents, 1 afterword, 1 bonus (s040 author and artist notes), 1 preview or advertisement (s041 reader guide), 1 colophon; all inspected | 27 of 27 (cover and images 00001 to 00026; 00001 is blank) | No comparison with a print copy; the frontispiece 00003 gives ドロシー fourteen years where the text of chapter 1 gives fifteen, and the frontispiece 00004 calls アリアドネ a pupil, which chapter 8 shows to be a pretence, and ヴィヴィアン a witch, which no line of the text says: the text is followed; the QR code in the reader guide not decoded; chapter titles are in the title images and the table of contents, not in the chapter text | [WW-COV-1801 to 1843](registers/WW_MAIN_V06_REGISTER_ANNEX.md) |
+| WW-MAIN-V07 (WW-WV-0007) | 18, all read | 15 illustration (5 colour frontispiece, 10 in-text), 4 front matter (cover, title page, rights, artist), 1 unresolved (a white page), 1 table of contents, 1 afterword, 1 bonus (s040 author and artist notes), 1 preview or advertisement (s041 address for letters), 1 colophon; all inspected | 29 of 29 (cover and images 00001 to 00028; 00001 is blank) | No comparison with a print copy; the frontispiece calls the narrator of a line of chapter 6 イレイナ, which no line of that chapter does, and places アルテ in a 〈魔法科〉, where the text of chapter 7 says that the courses are a thing of the past: the text is followed; the QR code in s041 not decoded; the title of chapter 2 is written with 嘘 in the contents and title image and with 噓 in the text; chapter titles are in the title images and the table of contents, not in the chapter text | [WW-COV-2101 to 2143](registers/WW_MAIN_V07_REGISTER_ANNEX.md) |
+| WW-MAIN-V08 (WW-WV-0008) | 16, all read | 15 illustration (5 colour plates, 10 in-text), 5 front matter (cover, a white page, title page, rights, artist), 1 table of contents, 1 afterword, 3 back matter filed as colophon (author and artist notes, address for letters, colophon); all inspected; the member counts are those of the annex table | 26 of 26 (00001 to 00026; 00001 is blank, 00026 is the cover) | No comparison with a print copy; the square code in s039 not decoded; the pictures not compared with those of the earlier volumes; seven places that look like misprints of this witness are listed in section K of the reading, and nothing is built on them | [WW-COV-2401 to 2441](registers/WW_MAIN_V08_REGISTER_ANNEX.md) |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | WW-SH-001 | 2026-11-07 | Initialized from current campaign metadata and attributed historical manifest | 27 reported current witnesses; stale audit contradiction and five gaps retained; no narrative admission |
 | WW-SH-002 | 2026-12-11 | Fresh bounded verification of all thirty-two EPUB files and structural mapping of the twenty-five main witnesses | 32 witness versions and 5 variant relations recorded; locator grammar WW-LOC-1 defined; main witnesses AUTHORIZED_NOT_ADMITTED under run WW-RUN-20261211-A; gap states updated without rewriting the initialized table; no narrative read analytically, and every pre-admission display is listed under "Exposure before admission" |
 | WW-SH-003 | 2026-12-13 | Admitted and inspected WW-MAIN-V01 under WW-TX-0001 | 36 spine members and 26 images inspected; inventory row and coverage line updated; no byte, locator or edition relation changed; volumes 02–25 and the 2014 editions unchanged |
+| WW-SH-004 | 2026-12-21 | Admitted and inspected WW-MAIN-V02 under WW-TX-0002 | 39 spine members and 30 images inspected; inventory row and coverage line updated; no byte, locator or edition relation changed; volumes 03–25 and the 2014 editions unchanged |
+| WW-SH-005 | 2026-12-21 | Admitted and inspected WW-MAIN-V03 under WW-TX-0003 | 38 spine members and 28 images inspected; inventory row and coverage line updated; no byte, locator or edition relation changed; volumes 04–25 and the 2014 editions unchanged |
+| WW-SH-006 | 2026-12-21 | Admitted and inspected WW-MAIN-V04 under WW-TX-0004 | 37 spine members and 25 images inspected; inventory row and coverage line updated; no byte, locator or edition relation changed; volumes 05–25 and the 2014 editions unchanged |
+| WW-SH-007 | 2026-12-23 | Admitted and inspected WW-MAIN-V05 under WW-TX-0005 | 35 spine members and 25 images inspected; inventory row and coverage line updated; no byte, locator or edition relation changed; volumes 06–25 and the 2014 editions unchanged |
+| WW-SH-008 | 2026-12-23 | Admitted and inspected WW-MAIN-V06 under WW-TX-0006 | 43 spine members and 27 images inspected; inventory row and coverage line updated; no byte, locator or edition relation changed; volumes 07–25 and the 2014 editions unchanged |
+| WW-SH-009 | 2026-12-23 | Admitted and inspected WW-MAIN-V07 under WW-TX-0007 | 43 spine members and 29 images (cover and 00001 to 00028) inspected; inventory row and coverage line updated; no byte, locator or edition relation changed; volumes 08–25 and the 2014 editions unchanged |
+| WW-SH-010 | 2026-12-23 | Admitted and inspected WW-MAIN-V08 under WW-TX-0008 | 41 spine members and 26 images inspected; inventory row and coverage line updated; no byte, locator or edition relation changed; volumes 09–25 and the 2014 editions unchanged |
