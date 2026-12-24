@@ -850,7 +850,7 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `logh-doc07-kesselring-section`: LIGHT_NOVEL VOLUME: Doc 07 §IV synthesis from his M04-C03 introduction to his death in the countertrap (M04), as a specialist synthesis rather than a modeled reference range.; continuity `legend-of-the-galactic-heroes-original-novels`
+  - `logh-doc07-kesselring-section`: LIGHT_NOVEL VOLUME: Doc 07 §IV synthesis from its focal M04-C03 material to his death in the countertrap (M04), as a specialist synthesis rather than a modeled reference range.; continuity `legend-of-the-galactic-heroes-original-novels`
   - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): M03-C03 to M04-C09 §Ⅱ (death). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
 - Reviewed current evidence:
   - [`logh-doc07-kesselring` — Doc 07 §IV: Rupert Kesselring, inherited manipulation and the refusal to remain unofficial](../../series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md#iv-rupert-kesselring-inherited-manipulation-and-the-refusal-to-remain-unofficial)
