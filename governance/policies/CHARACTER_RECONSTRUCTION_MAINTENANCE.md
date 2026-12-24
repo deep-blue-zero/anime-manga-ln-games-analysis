@@ -212,6 +212,7 @@ These rulings record how the owner reads the specification's tier definitions af
 - A model derived from a monograph is one line of evidence, not independent corroboration. Derivation from analytical evidence is expected and is not a deficiency.
 - A generated response is noncanonical by nature. For `DIALOGUE` and voice, ask whether the evidence constrains the output enough for the declared use. "Illustrative, never quotation" bounds the use of output; it is not a finding that output is unsupported. A project's caveat that some strings are retrieval aids applies only to the strings it names.
 - A useful model predicts the character's mistakes and overreach, not only prudent or ethical conduct.
+- Evaluate romantic and relationship readiness by the source-supported behavior within the declared scope. Neither adolescence nor lack of an established reciprocal relationship independently determines readiness. Distinguish supported nonsexual relational behavior from unsupported reciprocity, private experiences and extrapolation beyond the evidence. Apply content-safety restrictions separately to actual generated outputs; do not use runtime refusals as evidence of a character's capabilities.
 - For each overall tier, the calibration note explains both why the next tier up would overclaim and why the next tier down would understate what the evidence shows. Earlier candidates are not precedent; these rulings are.
 
 **Safeguards that stay.**
