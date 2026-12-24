@@ -39,6 +39,7 @@ do_not_use_as_literary_evidence: true
 | G-02 | 2026-12-22 | AD included in the run, its stories admitted at chronologically appropriate points where these can be established. This replaces the assignment's earlier inventory-only treatment of AD | Owner's later instruction during bootstrap |
 | G-03 | 2026-12-22 | Fourteen of AD's sixteen items proved to be the author's nonfiction, without story time. The two stories are admitted after V08 and V13; the essays are held until V18 is frozen, so that the author's explanations do not steer prospective readings | Coordinator's application of G-02 to the quarantined placement report; open to owner change |
 | G-04 | 2026-12-22 | Lock opened after source verification, capability checks and creation of the governing pair and ledgers | Initiation policy sections 3 and 15 |
+| G-05 | 2026-12-23 | Run GIMAI-RUN-02 authorized, limited to the [editorial repair](#editorial-repair-register-of-the-readings) of the twenty-one accepted readings: the rewording is published while the run is active, and a second pull request closes it. No source is read and no unit is added | Owner's instruction |
 
 ## Coordinator exposure at bootstrap
 
@@ -98,6 +99,52 @@ The English was written afterwards and was not part of the review at acceptance.
 | V04 | `87df9b05cea7a562b9fcf2489490f800d97f34fb` | `0c0ce16aa8e3b039d947d6eb07422c39f7490943` | 2026-12-23, all sections: faithful; 2 required and 4 optional changes, all made |
 | V05 | `7166edfc58210a172982a9bea214916e01547244` | `503ef95df7507b7a6ed4aadd847b1e38f56bae1c` | 2026-12-23, all sections: complete; 4 required and 3 optional changes, all made; one erratum to the Japanese, logged |
 | V06 | `2e04f20d38e355267d0210079af0d99ed07a7be8` | `5441cdb9a2db3daae2b74636101c13f08dca8918` | 2026-12-23, all sections: complete; 9 required and 4 optional changes, all made |
+
+## Editorial repair: register of the readings
+
+On 2026-12-23 the owner found that the readings present the analyst as an individual interpreter ("I read V18 as", "better than mine does"), which does not suit literary analysis and the academic register of section 15.9 of the handoff contract. Version 1.5 of the contract has since ruled the first person out expressly, without calling for older work to be converted. At the owner's direction all twenty-one accepted readings were repaired, and the repair is recorded here as section 15.5 asks: V01 to V18, the side stories AD-S14 and AD-S16, and the creator commentary.
+
+- **What changed.** Sentences in the first person, singular or plural, were reworded so that the volume, the scene, the character or the evidence is the subject: 504 passages in twenty readings, and in V18 the opening and sections 1, 4, 5 and 9 to 13. The main interpretation is now called "the central argument", "the central interpretation" or "the thesis", as fits each file. One heading of the creator commentary, "What we had not seen", is now "What the readings had not seen", and its header says "the accepted readings" instead of "our readings". In V05 and V16 a pronoun for the novelist, which is not known to the project, was removed.
+- **What did not change.** Claims, confidence, labels, forecasts, scores, quotations, their translations and locators. The accepted Japanese of V01 to V06 is untouched and still governs. Sentences corrected by an erratum stand as they were, and the errata still apply.
+- **Versions.** V01 to V06 are now version 1.2, all others 1.1. The earlier wording is in the history of the repository; the last commit with it is `aa2cd8f56`.
+- **Check.** Four writers reworded twenty readings, whose changes the principal analyst read beside the old wording, and the principal analyst reworded V18. An independent review of the published proposal (pull request 1077) then found that some sentences had become stronger than the originals ("I cannot refute this" had become "cannot be refuted") and that some no longer said who had read, opened or known something. All changed sentences were searched for both faults, and three further readers, none of whom had written any of the wording, compared every changed passage of all twenty-one readings, V18 included, with its original. They asked for nineteen corrections, thirteen of them required, and all are entered. The readers did not reread the novels; one correction, in V11, was checked against its paragraph there. A script compared locators, quotations, labels, numbers and links of every file with the earlier version.
+- **From now on.** Later readings, studies and syntheses of this project do not speak in the first person. Transaction records and ledgers were not part of this repair.
+- **For a synthesis.** The evidence snapshot named in the [V18 checkpoint](transactions/GIMAI_CHECKPOINT_V18.md#the-evidence-snapshot) holds the earlier wording. The repair changes no evidence, but quotations from a reading should follow the current version.
+
+### The rule that was set aside, and why
+
+- **The rule.** The [architecture](GIMAI_SYNTHESIS_ARCHITECTURE.md#7-claims-corrections-and-conflicting-sources) freezes a reading at its acceptance and has it corrected by an entry in the claim register or an erratum, never by editing. Contract section 15.5 allows a recorded editorial repair only where the existing authority permits the edit, and section 15.10 gives none of its own. The project's rule did not permit it.
+- **The authority.** The owner directed the repair of the twenty-one readings on 2026-12-23 and then authorized run `GIMAI-RUN-02` for it. That instruction is the exception. It covers the versions in the table below and nothing else; the rule stands for every other file, for every later edit of these files, and for every change of a claim.
+- **The control that refused it.** The first local snapshot of the repair, never published, was stopped by `tools/validate_repository.py` with this message: `FAIL: series/days-with-my-stepsister/CURRENT_STATE_AND_CORPUS_MAP.md: new sequential admission requires an active authorized run; OPEN alone is insufficient`. The check compares each reading with `main` and cannot tell new wording from a new reading. It is not defective: it asked for an authorization that was missing.
+- **Why no ordinary route served.** An erratum leaves the text that is read as it was, and here the fault ran through more than five hundred passages. A second set of twenty-one readings of the same type meets the same check, and one of another type would leave two texts of each reading, with every existing link leading to the old one. A change of the validator or of the policy reaches beyond this project. What remained was an exception with narrow bounds.
+- **What the active state means.** `run_state: active` authorizes the publication of these twenty-one versions. It admits no unit, reopens no volume and is not a second reading of V01 to V18. The next operation it names, `EDITORIAL_REGISTER_REPAIR`, ends when these versions are on `main`. The one step that then remains is the closing change: it sets the run to completed and both next operations to `NONE`, and it is due before any other work in this project.
+- **What stays frozen.** The earlier versions, by commit and blob; the record of `GIMAI-RUN-01`; the transaction records; the forecasts as registered; and the evidence snapshot after V18.
+
+The earlier versions are those of commit `aa2cd8f56db10adada0fa510fbabf0e61c289f4c`. A blob is the identity that Git computes from the content of a file.
+
+| Reading | Earlier version | Its blob | Repaired version | Its blob |
+|---|---|---|---|---|
+| [V01](readings/GIMAI_V01_DEEP_READING.md) | 1.1 | `5597cb61a267e6d76ea36cb3f1be4559a8885d4d` | 1.2 | `7bd5273d5fd8cb296801f03dd7bd8cc2d80beaa5` |
+| [V02](readings/GIMAI_V02_DEEP_READING.md) | 1.1 | `e2fbab1aba39c28db2b0dfbee00ff2dfdfe01ff5` | 1.2 | `a9041732727c5f5619925455e38e12b6c056c122` |
+| [V03](readings/GIMAI_V03_DEEP_READING.md) | 1.1 | `62d8a74b27a10b158b78f14db17376fafe80cfd7` | 1.2 | `493fe1e2ca3f53b133844cebb3cd2a521471f5c8` |
+| [V04](readings/GIMAI_V04_DEEP_READING.md) | 1.1 | `ac90b79bf63dd9fefa7340a27fe74ec2eda3e148` | 1.2 | `71dcdb997c189d0c825868568e41a46524ce2b9a` |
+| [V05](readings/GIMAI_V05_DEEP_READING.md) | 1.1 | `1c395a0b1fcee89d30d2b8b504d0fc37df2869e3` | 1.2 | `b07954a8317e6c42b4c813367638ad08fd2db6ee` |
+| [V06](readings/GIMAI_V06_DEEP_READING.md) | 1.1 | `fcadb41fb467fdd67e634cc674101d7f4ce4b468` | 1.2 | `7858b7ce083756091a08ec5b04360a98426e3cec` |
+| [V07](readings/GIMAI_V07_DEEP_READING.md) | 1.0 | `cfe7887cc39114544003661e9513e085225eeca9` | 1.1 | `5ab34a156918a5e2c5c0acdb4f46f0dc0d1f5895` |
+| [V08](readings/GIMAI_V08_DEEP_READING.md) | 1.0 | `fe464e654a6c9a1cc7e9343c43e752da2fb4691a` | 1.1 | `f84c8ae07b08b64437592f1724e8463a96ab19e5` |
+| [AD-S14](readings/GIMAI_AD_S14_SUPPLEMENTAL_READING.md) | 1.0 | `7726457185c4f0c647e3ea452d6e9bbe2ea50fad` | 1.1 | `1df251d8150fbf364708cca55b805d57785285c2` |
+| [V09](readings/GIMAI_V09_DEEP_READING.md) | 1.0 | `38baa750a4b4a89fae91bca5add8fcfd8b5d2452` | 1.1 | `46d739b45136a05f80d68fe28a7e9b8c43b91808` |
+| [V10](readings/GIMAI_V10_DEEP_READING.md) | 1.0 | `02498d2fe58601ce90f3f1140b2d2e1ea2535581` | 1.1 | `6461eb2b87ccd7e8a5484cdea2eaad7a60c418a4` |
+| [V11](readings/GIMAI_V11_DEEP_READING.md) | 1.0 | `2fde414dcfd7eb1fa2186485f925d5f7b8173d3b` | 1.1 | `b9b6b0761054134fdbe060c5af2807ba61bcb606` |
+| [V12](readings/GIMAI_V12_DEEP_READING.md) | 1.0 | `5778e4f4ad7bb3fe99b7b44e99b7b18b211ba5eb` | 1.1 | `daed53c3b1ad6a6827376a9de1804d196820067b` |
+| [V13](readings/GIMAI_V13_DEEP_READING.md) | 1.0 | `cfaaea7caa18eaee799c42be0bf41727686cdcf0` | 1.1 | `9a7edfb4dc18c083373efe151999af147cb1eaab` |
+| [AD-S16](readings/GIMAI_AD_S16_SUPPLEMENTAL_READING.md) | 1.0 | `f376d6003110b63815757d193c1da461184c5b32` | 1.1 | `5cb651cb0817c0e27b51fce00c5f188bbaff579a` |
+| [V14](readings/GIMAI_V14_DEEP_READING.md) | 1.0 | `24a9a75850f5639e03470d750b4aae82ad3ef6f7` | 1.1 | `f7aa9c59c5539b7d4bde376d6f2c35335edd2267` |
+| [V15](readings/GIMAI_V15_DEEP_READING.md) | 1.0 | `6060798769c18f2287d8e1b38816c3cd04e2f335` | 1.1 | `a3c93a0ca41abd4e4ef752e93c3da376873f3111` |
+| [V16](readings/GIMAI_V16_DEEP_READING.md) | 1.0 | `53feb1e124181e646e0009d0232e35f81580f448` | 1.1 | `143a53c0fdbcf79c3df02fd7dcdf90b499e33fd7` |
+| [V17](readings/GIMAI_V17_DEEP_READING.md) | 1.0 | `fc42ae4351f7689ac9ecde76a40867320438dfc0` | 1.1 | `84164bc92f81fb29766728666d30e4dd5dafde41` |
+| [V18](readings/GIMAI_V18_DEEP_READING.md) | 1.0 | `e4f6b9b0376a856868638f888c652fcf2b51bfef` | 1.1 | `e503a26d89ed9a1cf018ae4f13d32947191c5348` |
+| [Creator commentary](readings/GIMAI_AD_CREATOR_COMMENTARY.md) | 1.0 | `53a70439a1f33c9c4babfe2caa0f82ff8643d722` | 1.1 | `0f56562ce03a3f671768433ffddd4b2b2542e265` |
 
 ## Later stages
 
