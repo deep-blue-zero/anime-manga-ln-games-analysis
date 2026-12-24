@@ -2,7 +2,7 @@
 title: Manga / Anime Analytical Handoff and Integration Contract
 artifact_id: MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT
 artifact_type: analytical_handoff_integration_contract
-version: "1.4"
+version: "1.5"
 status: canonical
 scope: cross-session analytical transfer, evidence-state preservation, receipt, integration acceptance, and analytical language, quotation, register and referential clarity
 created: 2026-09-13
@@ -11,7 +11,7 @@ maintainer: ChatGPT + user
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
 canonical_home: governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md
-drafted_against_commit: b331a3b746622760db394ac1a79367263236336f
+drafted_against_commit: aa2cd8f56db10adada0fa510fbabf0e61c289f4c
 supersedes: null
 superseded_by: null
 ---
@@ -244,7 +244,7 @@ Before semantic acceptance, authority promotion, or integration of substantial a
 1. Sample the introduction or synopsis, at least one substantial middle section, and the concluding synthesis or exit state. For long, character-intensive documents, extend the sample to every major relationship and any section where actors could be confused.
 2. Ask: are known people consistently identifiable; are titles serving a purpose; is anyone reduced to a recurring archetype or functional label; are pronouns unambiguous; is concealment preserved where the source requires it; are speaker, thinker and recipient correctly attributed; does each description respect its knowledge boundary?
 3. Classify material name and reference findings as `JUSTIFIED_ROLE_REFERENCE`, `SOURCE_REQUIRED_ANONYMITY`, `KNOWLEDGE_BOUNDARY_REQUIRED`, `UNNECESSARY_GENERICIZATION`, `AMBIGUOUS_REFERENT` or `INCORRECT_IDENTITY_OR_ATTRIBUTION`, and repair only supported defects.
-4. Check the language of exposition and the register appropriate to the artifact. Can a reader identify the evidence for each consequential inference in the sample? Include a quotation and its English rendering if present, extending the sample as needed. Check accuracy, attribution and any ambiguity that affects the argument. Section 11's source verification requirements still apply.
+4. Check the language of exposition and the register appropriate to the artifact, including the prohibition on first-person analytical narration in section 15.9. Distinguish analyst self-reference from attributed quotations and necessary operational provenance; verify that any editorial conversion preserves the strength and basis of the claim. Can a reader identify the evidence for each consequential inference in the sample? Include a quotation and its English rendering if present, extending the sample as needed. Check accuracy, attribution and any ambiguity that affects the argument. Section 11's source verification requirements still apply.
 5. Record the sampled scope, material findings and their disposition in the existing producer closeout, acceptance or integration record. Use the classifications in step 3 for name and reference findings only. Describe other issues in plain language. Correct material departures before acceptance or record the affected work as pending.
 
 A mechanical scanner may list candidate labels for review. It must not certify correctness by frequency counts, and it must not perform automatic substitution. The check requires human-readable semantic judgment.
@@ -267,6 +267,12 @@ Use clear academic prose in episode, chapter, volume and equivalent sequential r
 
 For example, if a scene shows a speaker pausing before an answer, describe the timing and context. Explain what supports an inference of reluctance and whether another explanation remains plausible. Avoid narrating an inferred private struggle as an observed event.
 
+**Analytical voice and grammatical person.** Use an impersonal, third-person academic voice in all substantial analytical exposition covered by this section, including sequential readings, character reconstructions, relationship studies, monographs and syntheses. Do not use first-person singular or plural analyst narration (for example, "I argue," "I read this as," "my interpretation," or the editorial "we"). Present arguments through the evidence, the analysis or explicitly identified analytical judgments, not the rhetorical identity of an authoring model. Preserve attribution of observations, inferences, hypotheses, competing interpretations, uncertainty and confidence. Impersonal prose does not require passive voice or imply that an inference is an established fact.
+
+This prohibition does not apply to attributed source quotations, character dialogue, narrator speech or their faithful translations, or to clearly demarcated methodological and operational records where first-person attribution is necessary to document actual inspection, actions, independent contributions or analytical provenance. Prefer precise, objective descriptions of those procedures and retain relevant distinctions between observers. Do not remove or obscure necessary provenance to satisfy the voice standard.
+
+For example, replace "I interpret the pause as reluctance" with "The pause supports an inference of reluctance," retaining the evidence and any alternative explanations. Replace "I did not find an earlier occurrence" with "A search of the admitted earlier material did not identify an occurrence," retaining the actual search scope and limitations. Do not convert a bounded negative finding into proof of absence. Editorial conversion must preserve the claim, evidentiary basis, locators, knowledge boundary, uncertainty, counterarguments and substantive reasoning. Apply section 15.10; no retrospective rewrite or new edit authority is implied.
+
 Monographs and syntheses may develop a more expansive critical voice. Keep audiovisual observations precise, ledger entries concise and operational models explicit about behavior and conditions. Figurative language may clarify an argument but cannot supply missing evidence. No uniform outline, jargon, sentence pattern or per-claim label is required.
 
 ### 15.10 Applicability and preservation
@@ -278,6 +284,10 @@ Source transcripts, raw evidence fields, machine syntax and creative passages re
 This amendment requires no retrospective conversion and grants no edit authority. Respect section 15.5 and all existing freezes. In separately authorized translations, preserve claims, uncertainty, dissent, evidence locators and the original knowledge boundary. Record substantive reinterpretation separately under section 7 and the applicable correction procedure.
 
 ## Changelog
+
+### v1.5 - 2026-12-23 - Impersonal analytical voice
+
+Specifies third-person analytical exposition in section 15.9 and checks it in section 15.6. Preserves source quotations, necessary methodological and operational provenance, epistemic distinctions, and existing applicability and freeze protections. No retrospective conversion is required.
 
 ### v1.4 - 2026-12-23 - Analytical writing conventions
 
