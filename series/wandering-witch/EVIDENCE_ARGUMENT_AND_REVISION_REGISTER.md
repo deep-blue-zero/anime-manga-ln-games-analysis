@@ -2362,16 +2362,16 @@ WW-F-2101 to 2115 are copied from section J of the [V07 reading](readings/WW_MAI
 
 *Note on the wording of WW-F-2109 and WW-F-2113, added 2026-12-23 after the review of pull request 1071.* In both, the printed condition for failing is not the denial of the prediction: a text can leave both unfulfilled. (WW-F-2107 had the opposite fault; there both were fulfilled.) The frozen words are not altered. Only text after the end of WW-MAIN-V07, where the two were frozen, is counted. The outcomes are read as follows.
 
-| Forecast | Case | Prediction | Printed condition for failing | Outcome |
+| Case | Forecast | Prediction | Printed condition for failing | Outcome |
 |---|---|---|---|---|
-| WW-F-2109 | A scene at the academy or the bakery | fulfilled | not met | came true |
-| WW-F-2109 | No scene in that country | not fulfilled | met | failed |
-| WW-F-2109 | A scene in that country, but neither at the academy nor at the bakery | not fulfilled | not met | indeterminate |
-| WW-F-2113 | In a story told by イレイナ in her teens, a sentence on a promise or a plan to return to the academy | fulfilled | not met | came true |
-| WW-F-2113 | No sentence on the disaster seven years later or on returning to the academy | not fulfilled | met | failed |
-| WW-F-2113 | A sentence that touches on the disaster, with none on returning | not fulfilled | not met | indeterminate |
-| WW-F-2113 | A sentence on returning, but told by another narrator or by an older イレイナ | not fulfilled | not met | indeterminate |
-| WW-F-2113 | A sentence on returning told by イレイナ in her teens that is neither a promise nor a plan, for example that she did not go back | not fulfilled | not met | indeterminate |
+| A scene at the academy or the bakery | WW-F-2109 | fulfilled | not met | came true |
+| No scene in that country | WW-F-2109 | not fulfilled | met | failed |
+| A scene in that country, but neither at the academy nor at the bakery | WW-F-2109 | not fulfilled | not met | indeterminate |
+| In a story told by イレイナ in her teens, a sentence on a promise or a plan to return to the academy | WW-F-2113 | fulfilled | not met | came true |
+| No sentence on the disaster seven years later or on returning to the academy | WW-F-2113 | not fulfilled | met | failed |
+| A sentence that touches on the disaster, with none on returning | WW-F-2113 | not fulfilled | not met | indeterminate |
+| A sentence on returning, but told by another narrator or by an older イレイナ | WW-F-2113 | not fulfilled | not met | indeterminate |
+| A sentence on returning told by イレイナ in her teens that is neither a promise nor a plan, for example that she did not go back | WW-F-2113 | not fulfilled | not met | indeterminate |
 
 If several cases occur, a fulfilled prediction decides. A scene at the bakery outside that country would fulfil the prediction of WW-F-2109 and its condition for failing together; it would be reported as such and not counted.
 
