@@ -43,6 +43,7 @@ do_not_use_as_literary_evidence: true
 | G-06 | 2026-12-24 | Run GIMAI-RUN-02 completed: the reworded readings are on `main` through pull request 1077. No operation follows | Bounds of G-05 reached |
 | G-07 | 2026-12-24 | Synthesis run [GIMAI-SYN-01](transactions/GIMAI_SYNTHESIS_RUN_01.md) authorized: audit of the evidence as a gate, then studies, monographs, relationship studies, full synthesis and operational models. No source is admitted; the high-water mark stays V18 | Owner's written assignment |
 | G-08 | 2026-12-24 | Audit gate of GIMAI-SYN-01 passed: the [readiness audit](audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md) is accepted after two independent [reviews](transactions/GIMAI_SYN_REVIEW_PHASE_I.md); authorship may begin within its bounds | Coordinator, on the reviewers' judgment |
+| G-09 | 2026-12-24 | Phase II of GIMAI-SYN-01 closed: the four specialist studies are accepted after one independent [review](transactions/GIMAI_SYN_REVIEW_PHASE_II.md) each, revision and recheck; what they found is entered in the ledgers | Coordinator, on the reviewers' judgment |
 
 ## Coordinator exposure at bootstrap
 
