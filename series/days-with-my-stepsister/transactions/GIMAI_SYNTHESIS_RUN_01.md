@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Synthesis run GIMAI-SYN-01"
 artifact_id: GIMAI_SYNTHESIS_RUN_01
 artifact_type: transaction_record
-version: "0.3"
+version: "0.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -62,11 +62,11 @@ Authors and reviewers propose ledger changes; only the integrator of a phase ent
 |---|---|---|---|
 | I | Readiness audit | ACCEPTED | Eleven lanes, integration, second reading and two independent reviews, 2026-12-24 ([review](GIMAI_SYN_REVIEW_PHASE_I.md)) |
 | II | [Narration, focalization and epistemic asymmetry](../specialists/GIMAI_SPECIALIST_NARRATION_FOCALIZATION_AND_EPISTEMIC_ASYMMETRY.md) | ACCEPTED | Version 1.4, 2026-12-24 ([review](GIMAI_SYN_REVIEW_PHASE_II.md)) |
-| II | [Negotiation, family, intimacy and care](../specialists/GIMAI_SPECIALIST_NEGOTIATION_FAMILY_INTIMACY_AND_CARE.md) | ACCEPTED | Version 1.3, 2026-12-24 ([review](GIMAI_SYN_REVIEW_PHASE_II.md)) |
-| II | [Japanese voice and linguistic characterization](../specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md) | ACCEPTED | Version 1.1, 2026-12-24 ([review](GIMAI_SYN_REVIEW_PHASE_II.md)). No native reader has judged the statements on register |
+| II | [Negotiation, family, intimacy and care](../specialists/GIMAI_SPECIALIST_NEGOTIATION_FAMILY_INTIMACY_AND_CARE.md) | ACCEPTED | Version 1.4, 2026-12-24 ([review](GIMAI_SYN_REVIEW_PHASE_II.md); corrected in [phase III](GIMAI_SYN_REVIEW_PHASE_III.md)) |
+| II | [Japanese voice and linguistic characterization](../specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md) | ACCEPTED | Version 1.2, 2026-12-24 ([review](GIMAI_SYN_REVIEW_PHASE_II.md); corrected in [phase III](GIMAI_SYN_REVIEW_PHASE_III.md)). No native reader has judged the statements on register |
 | II | [Ordinary life, material conditions and social institutions](../specialists/GIMAI_SPECIALIST_ORDINARY_LIFE_MATERIAL_CONDITIONS_AND_INSTITUTIONS.md) | ACCEPTED | Version 1.1, 2026-12-24 ([review](GIMAI_SYN_REVIEW_PHASE_II.md)) |
-| III | Monographs: Yuta, Saki, Akiko, Taichi, Maaya, Maru, Shiori, Kozono, Kudo, Ruka, Melissa, Fujinami, Mayu, Kikuchi | PLANNED | The fourteen of the assignment. Fujinami, Mayu and Kikuchi were reassessed at the audit gate and confirmed, narrowly |
-| III | Monographs added: Kyoka, Yoshida, Nakamura | PLANNED | Raised at the audit gate; an expansion of the plan, written after the fourteen. One that is not written is listed here as outstanding |
+| III | Monographs: Yuta, Saki, Akiko, Taichi, Maaya, Maru, Shiori, Kozono, Kudo, Ruka, Melissa, Fujinami, Mayu, Kikuchi | ACCEPTED | The fourteen of the assignment, 2026-12-24 ([review](GIMAI_SYN_REVIEW_PHASE_III.md)); paths and subjects in the [entry page](../CURRENT_STATE_AND_CORPUS_MAP.md#accepted-character-monographs) |
+| III | Monographs added: Kyoka, Yoshida, Nakamura | ACCEPTED | Raised at the audit gate; an expansion of the plan, 2026-12-24 ([review](GIMAI_SYN_REVIEW_PHASE_III.md)) |
 | IV | Yuta and Saki; Akiko and Taichi; the household; Maaya and Maru; other attachments and boundaries | PLANNED | |
 | V | Full series synthesis | PLANNED | |
 | VI | Models: Yuta, Saki, Akiko, Taichi, Maaya, Maru, Shiori; others only where the evidence supports use | PLANNED | |

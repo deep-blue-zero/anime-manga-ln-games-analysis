@@ -56,7 +56,7 @@ Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/da
 
 **SEQUENTIAL_ANALYSIS_LOCK = OPEN; no sequential run is active.** The last one, `GIMAI-RUN-02`, was an editorial repair only and is completed. The owner authorized it on 2026-12-23 to take the first person out of the twenty-one accepted readings. It read no source, admitted no new unit and changed no claim; its bounds V01 to V18 name the readings it reworded, together with the two side stories and the creator commentary ([record](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#editorial-repair-register-of-the-readings)).
 
-**The synthesis run `GIMAI-SYN-01` is active.** The owner authorized it on 2026-12-24. It admits no source and does not move the high-water mark. Its gate, an independent [audit of the evidence](audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md), was passed on 2026-12-24. The four studies listed below are accepted; the character monographs, the relationship studies, the full synthesis and operational models follow. Its [record](transactions/GIMAI_SYNTHESIS_RUN_01.md) states the evidence basis, the gates and the state of every artifact.
+**The synthesis run `GIMAI-SYN-01` is active.** The owner authorized it on 2026-12-24. It admits no source and does not move the high-water mark. Its gate, an independent [audit of the evidence](audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md), was passed on 2026-12-24. The four studies and the seventeen character monographs listed below are accepted; the relationship studies, the full synthesis and operational models follow. Its [record](transactions/GIMAI_SYNTHESIS_RUN_01.md) states the evidence basis, the gates and the state of every artifact.
 
 **The reading run `GIMAI-RUN-01` is completed and stays so.** The continuous sequential reading of V01 through V18, one volume per transaction, has reached its terminal boundary. The committed high-water mark is **V18**. Both side stories and the author's essays in the side volume are read as well. There is no next sequential operation: an open lock authorizes nothing by itself, and a further volume needs a new decision of the owner. V18 is the last volume of this corpus; nothing here says that it is the last of the series. The synthesis run starts from the [handoff](transactions/GIMAI_CHECKPOINT_V18.md#handoff-to-a-synthesis).
 
@@ -80,6 +80,30 @@ Written after the readings, across all volumes, in run `GIMAI-SYN-01`. Each stat
 | [Negotiation and care](specialists/GIMAI_SPECIALIST_NEGOTIATION_FAMILY_INTIMACY_AND_CARE.md) | What talk between the two settles and what it does not; family, consent, silence, reliance |
 | [Japanese voice](specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md) | How each person speaks, the dated history of names, what English loses |
 | [Ordinary life](specialists/GIMAI_SPECIALIST_ORDINARY_LIFE_MATERIAL_CONDITIONS_AND_INSTITUTIONS.md) | Food, money, time, rooms, work and institutions; an inventory of tastes, habits and skills by person |
+
+## Accepted character monographs
+
+Self-contained portraits as of V18, each readable without another file. The [record of the reviews](transactions/GIMAI_SYN_REVIEW_PHASE_III.md) gives the results for self-containment and fidelity. None of them is a model for simulating a person.
+
+| Person | Subject |
+|---|---|
+| [Yuta Asamura](monographs/GIMAI_YUTA_CHARACTER_MONOGRAPH.md) | Narrator of most of the series: reserve, fairness, and what he keeps from others |
+| [Saki Ayase](monographs/GIMAI_SAKI_CHARACTER_MONOGRAPH.md) | Answering for herself, and the fear of being left; the longest portrait |
+| [Akiko](monographs/GIMAI_AKIKO_CHARACTER_MONOGRAPH.md) | Mother, wife and stepmother; two marriages, work at night, a talk prevented and one held |
+| [Taichi Asamura](monographs/GIMAI_TAICHI_CHARACTER_MONOGRAPH.md) | Father and stepfather; how he meets failure, and what he leaves unsaid |
+| [Maaya Narasaka](monographs/GIMAI_MAAYA_CHARACTER_MONOGRAPH.md) | The entertainer who organizes, asks and rests; her brothers, Saki, Maru |
+| [Tomokazu Maru](monographs/GIMAI_MARU_CHARACTER_MONOGRAPH.md) | The sure adviser, his right and wrong guesses, and his own defeat |
+| [Shiori Yomiuri](monographs/GIMAI_SHIORI_CHARACTER_MONOGRAPH.md) | The joker of the shop and the student; chances taken and let go |
+| [Erina Kozono](monographs/GIMAI_KOZONO_CHARACTER_MONOGRAPH.md) | Being liked as a task; her wish for Yuta and what she says of herself |
+| [Eiha Kudo](monographs/GIMAI_KUDO_CHARACTER_MONOGRAPH.md) | The teacher who provokes; curiosity, its reasons and its limits |
+| [Ruka Akihiro](monographs/GIMAI_RUKA_CHARACTER_MONOGRAPH.md) | The designer as employer: what a thing is for, and the hours it costs |
+| [Melissa Wu](monographs/GIMAI_MELISSA_CHARACTER_MONOGRAPH.md) | A singer between countries; freedom, and care that cannot be returned |
+| [Kaho Fujinami](monographs/GIMAI_FUJINAMI_CHARACTER_MONOGRAPH.md) | Evening school, foster family, and help that asks nothing in return |
+| [Mayu Kaneko](monographs/GIMAI_MAYU_CHARACTER_MONOGRAPH.md) | Tact and calculation; what changed when she saw a family |
+| [Yuma Kikuchi](monographs/GIMAI_KIKUCHI_CHARACTER_MONOGRAPH.md) | The quiet member of the circle: envy, irony, an apology |
+| [Kyoka Mizukami](monographs/GIMAI_KYOKA_CHARACTER_MONOGRAPH.md) | Names for everybody; readiness to apologize, and habits that stay |
+| [Masaya Yoshida](monographs/GIMAI_YOSHIDA_CHARACTER_MONOGRAPH.md) | Wishes said aloud, and the one thing left unsaid |
+| [Hironobu Nakamura](monographs/GIMAI_NAKAMURA_CHARACTER_MONOGRAPH.md) | The loud adviser who shares his table; signs read, causes missed |
 
 ## Accepted units
 

@@ -11,7 +11,7 @@ authority_generation: GIMAI-INITIAL
 authority_scope: "Bootstrap record, gate decisions, transaction rows, checkpoints and open obligations"
 source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and external commentary excluded; the author's essays in AD are a separate creator-statement lane, never evidence about a character"
 created: 2026-12-22
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 do_not_use_as_literary_evidence: true
 ---
 
@@ -44,6 +44,7 @@ do_not_use_as_literary_evidence: true
 | G-07 | 2026-12-24 | Synthesis run [GIMAI-SYN-01](transactions/GIMAI_SYNTHESIS_RUN_01.md) authorized: audit of the evidence as a gate, then studies, monographs, relationship studies, full synthesis and operational models. No source is admitted; the high-water mark stays V18 | Owner's written assignment |
 | G-08 | 2026-12-24 | Audit gate of GIMAI-SYN-01 passed: the [readiness audit](audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md) is accepted after two independent [reviews](transactions/GIMAI_SYN_REVIEW_PHASE_I.md); authorship may begin within its bounds | Coordinator, on the reviewers' judgment |
 | G-09 | 2026-12-24 | Phase II of GIMAI-SYN-01 closed: the four specialist studies are accepted after one independent [review](transactions/GIMAI_SYN_REVIEW_PHASE_II.md) each, revision and recheck; what they found is entered in the ledgers | Coordinator, on the reviewers' judgment |
+| G-10 | 2026-12-24 | Phase III of GIMAI-SYN-01 closed: seventeen character monographs are accepted after independent [review](transactions/GIMAI_SYN_REVIEW_PHASE_III.md), revision and recheck, with separate results for self-containment and fidelity; what they found is entered in the ledgers | Coordinator, on the reviewers' judgment |
 
 ## Coordinator exposure at bootstrap
 

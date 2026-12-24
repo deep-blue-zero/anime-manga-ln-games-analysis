@@ -1,0 +1,167 @@
+---
+title: "Days with My Stepsister — Reviews of the character monographs (GIMAI-SYN-01, phase III)"
+artifact_id: GIMAI_SYN_REVIEW_PHASE_III
+artifact_type: transaction_record
+version: "1.0"
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+authority_generation: GIMAI-INITIAL
+authority_scope: "Independent reviews of the character monographs, disposition of the findings, rechecks, separate results for self-containment and fidelity, and acceptance; no literary findings of its own"
+source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and external commentary excluded; the author's essays in AD are a separate creator-statement lane, never evidence about a character"
+created: 2026-12-24
+last_updated: 2026-12-24
+do_not_use_as_literary_evidence: true
+---
+
+# Reviews of the character monographs
+
+Subject: the monographs of phase III of run [GIMAI-SYN-01](GIMAI_SYNTHESIS_RUN_01.md), seventeen in number: the fourteen of the assignment and three that the audit gate added.
+
+Every monograph was written in one accountable context and reviewed in another that had written no part of it; the two protagonists had two reviewers each, one for the argument and the portrait, one for fidelity to the source. Reviewers first read scenes of their own choice and wrote down what they show, before opening the draft. All participants are contexts of Claude Opus 5.6, as they observe it. Their agreement is therefore weak evidence. No other model family has taken part, and no human reader has checked the Japanese.
+
+## Results
+
+| Person | Version | First judgment | Critical | Major | Minor | Self-containment | Fidelity: first version, recheck, final |
+|---|---|---|---:|---:|---:|---|---|
+| [Yuta Asamura](../monographs/GIMAI_YUTA_CHARACTER_MONOGRAPH.md) | 1.3 | Accept after listed corrections (both reviewers) | 0 | 20 | 24 | PASS | FAIL; FAIL in seven places; PASS |
+| [Saki Ayase](../monographs/GIMAI_SAKI_CHARACTER_MONOGRAPH.md) | 1.3 | Accept after listed corrections (both reviewers) | 0 | 17 | 29 | PASS | FAIL; one reviewer eight places, the other PASS; PASS |
+| [Akiko](../monographs/GIMAI_AKIKO_CHARACTER_MONOGRAPH.md) | 1.3 | Accept after listed corrections | 0 | 7 | 14 | PASS | Conditional PASS; FAIL in one place; PASS |
+| [Taichi Asamura](../monographs/GIMAI_TAICHI_CHARACTER_MONOGRAPH.md) | 1.3 | Accept after listed corrections | 0 | 7 | 11 | PASS | Conditional PASS; FAIL in five places; PASS |
+| [Maaya Narasaka](../monographs/GIMAI_MAAYA_CHARACTER_MONOGRAPH.md) | 1.3 | Accept after listed corrections | 0 | 7 | 11 | PASS | FAIL; FAIL in six places; PASS |
+| [Tomokazu Maru](../monographs/GIMAI_MARU_CHARACTER_MONOGRAPH.md) | 1.3 | Accept after listed corrections | 0 | 3 | 10 | PASS | FAIL; FAIL in two places; PASS |
+| [Shiori Yomiuri](../monographs/GIMAI_SHIORI_CHARACTER_MONOGRAPH.md) | 1.3 | Accept after listed corrections | 0 | 4 | 13 | PASS | Conditional PASS; PASS; PASS |
+| [Erina Kozono](../monographs/GIMAI_KOZONO_CHARACTER_MONOGRAPH.md) | 1.2 | Accept after listed corrections | 0 | 4 | 9 | PASS | FAIL; PASS; PASS |
+| [Eiha Kudo](../monographs/GIMAI_KUDO_CHARACTER_MONOGRAPH.md) | 1.2 | Accept after listed corrections | 0 | 7 | 7 | PASS | Conditional PASS; conditional PASS; PASS |
+| [Ruka](../monographs/GIMAI_RUKA_CHARACTER_MONOGRAPH.md) | 1.2 | Accept after listed corrections | 0 | 3 | 7 | PASS | FAIL; FAIL in one place; PASS |
+| [Melissa Wu](../monographs/GIMAI_MELISSA_CHARACTER_MONOGRAPH.md) | 1.2 | Accept after listed corrections | 0 | 4 | 4 | PASS | FAIL; FAIL in one place; PASS |
+| [Kaho Fujinami](../monographs/GIMAI_FUJINAMI_CHARACTER_MONOGRAPH.md) | 1.2 | Accept after listed corrections | 0 | 2 | 7 | PASS | FAIL; FAIL in one place; PASS |
+| [Mayu Kaneko](../monographs/GIMAI_MAYU_CHARACTER_MONOGRAPH.md) | 1.2 | Accept after listed corrections | 0 | 4 | 7 | PASS | FAIL; conditional PASS; PASS |
+| [Yuma Kikuchi](../monographs/GIMAI_KIKUCHI_CHARACTER_MONOGRAPH.md) | 1.2 | Accept after listed corrections | 0 | 3 | 3 | PASS | Conditional PASS; conditional PASS; PASS |
+| [Kyoka Mizukami](../monographs/GIMAI_KYOKA_CHARACTER_MONOGRAPH.md) | 1.2 | Accept after listed corrections | 0 | 2 | 5 | PASS | FAIL; FAIL in four places; PASS |
+| [Masaya Yoshida](../monographs/GIMAI_YOSHIDA_CHARACTER_MONOGRAPH.md) | 1.2 | Accept after listed corrections | 0 | 1 | 7 | PASS | FAIL; conditional PASS; PASS |
+| [Hironobu Nakamura](../monographs/GIMAI_NAKAMURA_CHARACTER_MONOGRAPH.md) | 1.2 | Accept after listed corrections | 0 | 0 | 7 | PASS | Conditional PASS; FAIL in five places; PASS |
+
+A first result of FAIL does not mean that a portrait was wrong as a whole. The reviewers were told to give it whenever a single sentence of weight did not stand at the source. A monograph was accepted only when its last corrections had been entered and the mechanical checks found no failure.
+
+## What was tested
+
+| Person | Passages opened beside their sentences | Did not bear them | Quotations compared | Failed |
+|---|---:|---:|---:|---|
+| Yuta | 529 | 10 for one reviewer, 39 for the other | 63 | 1 given to the wrong speaker, 1 cut |
+| Saki | 763 | 17 | all | 0 in wording; 2 with an added ellipsis, found at the recheck |
+| Akiko | 409 | 8, and 8 sentences without a passage | 44 | 1 mistranslated |
+| Taichi | 378 | 14 | 64 | 1 that stands nowhere in the source |
+| Maaya | 386 | 9 | 82 | 1 mistranslated |
+| Maru | 317 groups | 0 | 60 | 1 cut |
+| Shiori | 400 | 11 inexact | 54 | 1 cut |
+| Kozono | 259 | 9 | 72 | 1 cut |
+| Kudo | 241 | 9 | 35 | 0 |
+| Ruka | 237 | 11 | 32 | 0 |
+| Melissa | 163 | 12 | 24 | 0 |
+| Fujinami | 248 | 4 | 51 | 0 |
+| Mayu | 151 | 5 | 34 | 0 |
+| Kikuchi | 169 | 2 | 37 | 0 |
+| Kyoka | 146 | 5 | 41 | 0 |
+| Yoshida | 115 | 3 | 31 | 0 |
+| Nakamura | 139 | 0 | 35 | 0 |
+
+The numbers are those of the first versions.
+
+## Findings that changed a portrait
+
+All major findings were adopted, some with a qualification for which the author gave the passage. The table names those that touched a thesis or a scene of weight.
+
+| Person | Defect | Evidence | Outcome |
+|---|---|---|---|
+| Yuta | The first step beyond words was given to Yuta | Saki embraces him on September 28 of V04 〔V04-015-P131–P143〕; the first kiss, a month later, is his 〔V05-013-P464〕 | Corrected in the monograph and in the ledger |
+| Yuta | A law of character was built on a doubt of September 28 that is Saki's, not his | 〔V04-015-P97–P112〕 | Withdrawn |
+| Yuta | The rule that he acts at once passed over the scenes in which he does not | 〔V01-005-P109–P126〕 | Limited; the bookshop scene of June 7 added 〔V01-004-P243–P294〕 |
+| Yuta | One of his grounds for hiding his love was missing, the contempt he had felt for his mother | 〔V03-010-P55–P60〕 | Added |
+| Saki | Two scenes did not exist as told: a rest from make-up at a spa, and a bottle given to Akari | 〔V06-010-P146–P154〕, 〔V18-009-P503–P520〕 | Rewritten |
+| Saki | The center of the portrait, that she wants to answer for herself, was asserted without its strongest rival, the fear of being left | 〔V08-010-P42、V08-012-P528、V18-008-P330〕 | The rival is argued through; both motives are kept, and the center is marked as an inference |
+| Saki | Her own explanation of why she shrank from telling the parents was missing | 〔V18-008-P94–P146〕 | Added, and joined to what the end costs her |
+| Akiko | A breakfast was credited to her that Yuta had made, and an argument rested on it | 〔V16-004-P144–P149〕 | Withdrawn |
+| Akiko | She does defend her first husband on a point, and Saki notices it | 〔V10-014-P175–P185〕 | Entered |
+| Taichi | The thesis that he answers for conduct and is silent about hearts rested on two passages | 〔V18-009-P224–P227、V06-017-P188–P192〕 | Withdrawn |
+| Taichi | A quoted line of his stands nowhere in the source | A search of all volumes and of AD | Removed; every quotation of every artifact is now searched in the source by a program |
+| Maaya | Three rules were drawn from too few scenes, and a sentence about herself was read as one about her brothers | 〔V04-009-P135–P144、V09-013-P169–P179、V18-006-P213–P214〕 | Withdrawn or limited to their scenes |
+| Maru | The thesis that concern for his standing explains him was stated as fact, and his wrong guesses were said to have one cause | A new count of his guesses: twelve right, nine wrong | Both withdrawn |
+| Shiori | A sentence on the accelerator was read as a request only; it can also be a remark | 〔V10-007-P426〕 | Both readings given, also in two of the studies |
+| Kudo | The reading that she is moved by open curiosity met no witness against it | Shiori suspects that she simply wants to have fun 〔V05-011-P199〕 | The witness is heard, and her selfish reasons stay undecided |
+| Ruka | Care for the working hours of others was a trait resting on one first day | 〔V16-004-P19、V16-005-P19〕 | Rewritten as what she forbids, what she lets happen, and what she says about it |
+| Melissa | The thesis went beyond her words, and its nearest source was not named: that fairness governs her is Saki's sentence, while she herself calls one-sided care unfair | 〔V11-006-P264–P266〕 | The two voices are kept apart |
+| Fujinami | An excuse she offers Yuta was read as a debt she claims | 〔V04-013-P188–P189〕 | Corrected, with his answer that he can hardly refuse |
+| Kozono | Her account of herself was quoted without its half on her bad character, and Yuta's answer in October was missing | 〔V10-012-P179、V16-009-P242–P270〕 | Both entered |
+| Mayu | A rule, that whoever is absent is a mere quantity to her, was made from one case | 〔V14-012-P58、V16-008-P210〕 | Withdrawn |
+| Kikuchi | A laugh was read as pleasure at a feeling that shows | 〔V14-017-P106–P120〕 | Told as it stands; the link is marked as uncertain |
+| Kyoka | The rule that she reads moods well and a labelled person badly failed on both sides; so did the thesis that she apologizes whenever somebody objects | 〔V16-008-P23–P28、V16-008-P89–P93、V14-014-P145–P146〕 | The first withdrawn without another rule in its place, the second limited to serious objections |
+| Yoshida | The depth of the shame at his home was read from the wrong signs | He names it fluently and loses his words where he is shown Makihara's side 〔V12-005-P75、V12-005-P85、V12-005-P102–P109〕 | Rewritten; that she was hurt is known from Maaya's report |
+| Nakamura | An evening of Yuta's was used against Nakamura's teaching, and half of it was missing | 〔V14-017-P83、V14-018-P147–P161〕 | The scene stands nearer to the teaching than Yuta's rejection of it suggests |
+
+## Recheck
+
+Every revision was tested again at the source by its reviewer, since new wording is new text. In most monographs between one and eight corrections stood in the way of acceptance even then; Kozono's had none. All were entered by the coordinator after opening the passages named, and no further reader has seen the last corrections. Some were entered in other words, because the reviewer's own text went beyond the source. At Yuta's door in July of V10 Saki asks herself whether her offer would be cowardly, and retreats undecided 〔V10-004-P151–P155〕; the proposed sentence had made a settled reason of the question. The evening with Kozono falls in October of V16, not in November.
+
+For the seven longest portraits a further reader, who had taken no part in them, then searched the statements with "never", "only", "first" or a number that no reviewer had settled, and tested them against the whole source.
+
+| Person | Statements tested | False | Too wide or half |
+|---|---|---|---|
+| Yuta | 86 | 14 | 4 |
+| Saki | 75 | 9 | 8 |
+| Akiko | 88 | 8 | 8 |
+| Taichi | 91 | 10 | 7 |
+| Maaya | 62 | 6 | 2 |
+| Maru | 66 | 4 | 4 |
+| Shiori | 83 | 5 | 6 |
+
+In all 551 statements were tested and 56 were false, after a full review and a recheck of every text; one in ten had survived. Among them: Yuta was said to call Saki by her given name from June of V08 on, where she herself points out in March of V13 that he falls back on her surname 〔V13-010-P176–P184〕; Akiko was said to listen to his confession without a word, where she says that she is glad at the words "dear younger sister" and falls silent only at what follows 〔V18-009-P111–P117〕; Maaya was said to give way to a plain refusal, where she keeps the name 「お兄ちゃん」 ("big brother") against two people who ask her to drop it 〔V01-007-P400–P409、V02-008-P127、V05-007-P294〕. The corrections of these searches were entered. The ten shorter portraits had their absolute statements searched by the reviewers only, and may still contain errors of this kind.
+
+## The kinds of error
+
+- *False statements of absence and of priority.* "Never", "only", "for the first time" and "not shown" failed in almost every monograph.
+- *Half a scene.* A quotation, a reason or an outcome was given without its second half.
+- *The wrong voice.* The words, the doubt or the guess of one person was credited to another; a guess of the narrator was told as a fact.
+- *A rule from one scene.* A habit, a frequency or a development was drawn from too few cases.
+- *Repairs.* Corrections, among them wordings proposed by reviewers, brought in new errors. This is why each was tested again.
+
+The later phases are instructed on these five kinds.
+
+## Ledgers and studies
+
+One integrator who had written and reviewed none of the monographs entered what they had found. Of 68 proposals 51 were adopted, 8 adopted with qualification and 9 rejected or left without a change. 75 cells in 52 rows were changed and two rows added: GR-059, the tie between Shiori and Kozono, and GV-083, Saki's plays on names. Four entries were made in the transition log: GC-003 is revised, GC-009, GC-020 and GC-028 are preserved with fuller evidence. No forecast was touched; replaced wording stands in the row histories.
+
+Testing the proposals brought out errors that the ledgers had carried through the audit and the second phase:
+
+| Row | Error | Source |
+|---|---|---|
+| GR-018 | Taichi was said to have Saki woken as she had asked. He forgets it and apologizes | 〔V18-007-P394–P397、V18-007-P467–P476〕 |
+| GL-135 | Shiori's employer was called a publisher; it is a large company that offers electronic books | 〔V14-010-P24–P29〕 |
+| GP-006 | What Maaya shows of her brothers is a video, not photographs | 〔V02-008-P111–P118〕 |
+| GV-030 | Taichi's lowering of himself was called without a pattern; V13 has three more examples | 〔V13-003-P21、V13-003-P36、V13-006-P64–P65〕 |
+
+A second reader, who had taken no part in the phase, then tested all 93 operations at the source. Seventy-one stood; twenty-two were corrected, six of them because something false would have been written. The most serious gave a line of Saki's on her fear that a confession may break the daily life at home to Yuta 〔V18-008-P142、V18-008-P152–P153〕. Another separated the gloss of Melissa Wu's birth name from its reading, although the glosses of this edition print small kana large; the same mistake stood in her monograph and is corrected there 〔V07-010-P276–P278〕. The corrected wording has had no further reader.
+
+Two accepted studies were corrected. The [voice study](../specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md) (version 1.2) had placed Fujinami's diagnosis of Yuta at a batting center instead of on a night walk through Shibuya 〔V04-013-P294–P300〕, let Maru lose his composure before Maaya only 〔V03-005-P167–P172、V09-013-P162–P164〕, counted Ruka's アタシ once instead of twice 〔V11-007-P307、V11-007-P325〕, and used Kikuchi's clipped speech as a sign of his change although it is older 〔V14-017-P69〕; the account of Mayu's drawl was made exact 〔V16-008-P200–P210〕. The [negotiation study](../specialists/GIMAI_SPECIALIST_NEGOTIATION_FAMILY_INTIMACY_AND_CARE.md) (version 1.4) gives both readings of Shiori's sentence on the accelerator.
+
+## Qualification
+
+Every person of the assignment and the three added at the audit gate carried a portrait; none was deferred, merged or dropped in the writing. The [character ledger](../GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#monograph-qualification) records the seventeen as `COMPLETE_AT_BOUNDARY` for V18, with the paths. No obligation to write a monograph is outstanding. The persons assessed there as `DEFERRED_EVIDENCE` stay deferred.
+
+The policy recommends, for central characters, a probe in which a fresh reader receives only the monograph and answers questions that are then checked at the source. In this phase the reviewers tested self-containment by predictions written before the draft was opened; the probe itself has not been made and is planned for Yuta and Saki with the models.
+
+## Editorial check
+
+The monographs were read against handoff contract 15.6: persons are named, the exposition is in English, Japanese stands in quotation with a translation in parentheses, and the narration is impersonal. Intimate matter is treated as consent, refusal, trust, disclosure and development. Each can be read without another file open; the reviewers tested this as self-containment, apart from fidelity.
+
+## Limits
+
+- Statements that something is not shown rest on searches for words and on the scenes opened, not on a rereading of all volumes for each point. The searches of absolute statements covered the seven longest monographs as listed above, and in the ten others what the reviewers tested; some false ones will remain.
+- Judgments on tone and register have not been seen by a native reader.
+- No model family other than Claude has examined the monographs. The working papers of the reviews are kept for a later examination, above all of the two protagonists.
+- An accepted monograph does not establish readiness for an operational model.
+
+## Decision
+
+Each reviewer judged ACCEPT once the corrections of the recheck were entered. They are entered, the later searches are entered, the mechanical checks find no failure, and the seventeen monographs are **accepted** as of V18, within the limits that each of them states. Phase III is closed. A statement that a later artifact refutes at the source is corrected with a new version and an entry in the record of that phase.
