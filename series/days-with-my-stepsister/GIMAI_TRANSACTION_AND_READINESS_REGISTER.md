@@ -41,6 +41,7 @@ do_not_use_as_literary_evidence: true
 | G-04 | 2026-12-22 | Lock opened after source verification, capability checks and creation of the governing pair and ledgers | Initiation policy sections 3 and 15 |
 | G-05 | 2026-12-23 | Run GIMAI-RUN-02 authorized, limited to the [editorial repair](#editorial-repair-register-of-the-readings) of the twenty-one accepted readings: the rewording is published while the run is active, and a second pull request closes it. No source is read and no unit is added | Owner's instruction |
 | G-06 | 2026-12-24 | Run GIMAI-RUN-02 completed: the reworded readings are on `main` through pull request 1077. No operation follows | Bounds of G-05 reached |
+| G-07 | 2026-12-24 | Synthesis run [GIMAI-SYN-01](transactions/GIMAI_SYNTHESIS_RUN_01.md) authorized: audit of the evidence as a gate, then studies, monographs, relationship studies, full synthesis and operational models. No source is admitted; the high-water mark stays V18 | Owner's written assignment |
 
 ## Coordinator exposure at bootstrap
 
@@ -149,4 +150,4 @@ The earlier versions are those of commit `aa2cd8f56db10adada0fa510fbabf0e61c289f
 
 ## Later stages
 
-Specialists, monographs, reconstruction material and full synthesis: not started, not authorized by this run.
+Specialists, monographs, reconstruction material and full synthesis were not part of the reading runs. They are the work of [GIMAI-SYN-01](transactions/GIMAI_SYNTHESIS_RUN_01.md), whose record holds their state.
