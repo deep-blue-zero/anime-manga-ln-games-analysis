@@ -2,13 +2,13 @@
 title: "Days with My Stepsister — The Author's Own Statements (Creator Commentary)"
 artifact_id: GIMAI_AD_CREATOR_COMMENTARY
 artifact_type: canonical_chronological_supplemental_reading
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GIMAI-INITIAL
-authority_scope: "The author's essays and jacket comments compared with the volumes and with our readings, at the V18 boundary; evidence of stated intention only"
+authority_scope: "The author's essays and jacket comments compared with the volumes and with the accepted readings, at the V18 boundary; evidence of stated intention only"
 source_boundary: "Side volume another days, items AD-S01 to AD-S13 and AD-S15, and the author's comments on the jackets of V01 to V18; V01 to V18 admitted; nothing later"
 created: 2026-12-23
 last_updated: 2026-12-23
@@ -16,11 +16,11 @@ last_updated: 2026-12-23
 
 # What the author says, and what the book says
 
-Ghost Mikawa, the author of *Days with My Stepsister*, has written at length about the story. The side volume *another days* collects a foreword, an afterword and one essay on each of the twelve episodes of the television anime. In the essays the author explains what Yuta Asamura and Saki Ayase feel, why they act, and what lies behind people whom the novel shows only from outside. This text compares those explanations with the eighteen volumes of the novel and with the readings we had made of them before we opened the essays.
+Ghost Mikawa, the author of *Days with My Stepsister*, has written at length about the story. The side volume *another days* collects a foreword, an afterword and one essay on each of the twelve episodes of the television anime. In the essays the author explains what Yuta Asamura and Saki Ayase feel, why they act, and what lies behind people whom the novel shows only from outside. This text compares those explanations with the eighteen volumes of the novel and with the readings that had been made of them before the essays were opened.
 
 ## 1. What the comparison yields
 
-We compared the essays with the volumes where a statement contradicts a volume, touches one of our claims or explains what a volume leaves open. The cases were chosen for that and not counted over the essays as a whole. No pattern is therefore claimed for where author and book agree and where they part.
+The essays were compared with the volumes where a statement contradicts a volume, touches one of the claims made in the readings or explains what a volume leaves open. The cases were chosen for that and not counted over the essays as a whole. No pattern is therefore claimed for where author and book agree and where they part.
 
 Three partings matter most.
 
@@ -28,17 +28,17 @@ Three partings matter most.
 - **How Saki's mother came to work in a bar.** The author gives Akiko an earlier job and a change of work when Saki entered middle school. The novel tells of one bar job, begun years before that.
 - **Why Yuta refuses Saki's offer in V01.** The author says that Yuta hated being controlled by an expectation. The chapter gives him several reasons, and this is not among them.
 
-The comparison also corrects us. Our reading of V02 followed the talk in the elevator closely and did not see that the two are standing in a closed box that goes nowhere. And some apparent quarrels between author and novel, over what the pact asks, over lying and over who cooks, turn out to lie largely inside the novel, or in our choice of words.
+The comparison also corrects the readings. The reading of V02 followed the talk in the elevator closely and did not see that the two are standing in a closed box that goes nowhere. And some apparent quarrels between author and novel, over what the pact asks, over lying and over who cooks, turn out to lie largely inside the novel, or in the wording of the readings.
 
-Agreement proves little here. The author and our readers worked from the same text, and those who made this comparison knew our claims beforehand. Where the author says what we say, that is no second witness.
+Agreement proves little here. The author and the analysts worked from the same text, and those who made this comparison knew the claims of the readings beforehand. Where the author says what the readings say, that is no second witness.
 
 ## 2. What kind of evidence this is
 
 The essays are evidence of what the author, looking back, says they meant. They are not evidence of what a character felt. If an explanation has no support in the volumes, it stays an intention.
 
-An intention stated later is also not a plan held earlier. The novels on which the essays comment appeared in 2021. The essays were written in or about the summer of 2024, when the series had reached its eleventh volume, and printed in 2025. When the author says what a scene was meant to do, this may be what they intended in 2021 or what the story has since become. The essays seldom allow us to tell.
+An intention stated later is also not a plan held earlier. The novels on which the essays comment appeared in 2021. The essays were written in or about the summer of 2024, when the series had reached its eleventh volume, and printed in 2025. When the author says what a scene was meant to do, this may be what they intended in 2021 or what the story has since become. The essays seldom allow a decision between these possibilities.
 
-The author sets limits of their own. The explanations are 「正解でも何でもなく」 ("not the correct answer or anything of the kind") and 「ただの個人の感想」 ("merely one person's impressions") 〔AD-021-P6〕. The same paragraph calls the writer the person with the most inside information. The modesty still has its ground: the essays treat a television series, which the author calls the work of its director and staff 〔AD-021-P3〕, and which lies outside our sources. An essay often says "Saki" without saying which version is meant. Where a statement speaks of the anime, the text says so and concludes nothing from it about the novel. An open version is noted where it matters.
+The author sets limits of their own. The explanations are 「正解でも何でもなく」 ("not the correct answer or anything of the kind") and 「ただの個人の感想」 ("merely one person's impressions") 〔AD-021-P6〕. The same paragraph calls the writer the person with the most inside information. The modesty still has its ground: the essays treat a television series, which the author calls the work of its director and staff 〔AD-021-P3〕, and which lies outside the sources used here. An essay often says "Saki" without saying which version is meant. Where a statement speaks of the anime, the text says so and concludes nothing from it about the novel. An open version is noted where it matters.
 
 A reader new to the series needs few facts. Yuta and Saki are in the same year at high school when his father Taichi marries her mother Akiko. At their first meeting Saki asks that neither expect anything of the other. Both have seen a marriage fail. They call their method *suriawase*, adjusting to each other by laying one's wishes open. By the end of V03 each loves the other and hides it, in V04 they begin a secret closeness, and in V18 they tell their parents.
 
@@ -83,7 +83,7 @@ Yet V18, printed twenty months after the essay, also separates the two times. Sa
 
 So the author's explanation holds for what both come to fear, Saki sooner than Yuta, and V18 makes it one reason for their silence toward their parents. As the reason why they first hide their love in V03 it goes too far. (INFERENCE, MODERATE.) The essay calls it too small an answer that they are brother and sister, and the later novel lets Yuta give exactly that answer. One can save the author's view by saying that the two do not know their own motive, as the author says of Saki elsewhere 〔AD-007-P51〕. That is possible, but it is not what they tell.
 
-Our claims treat the words for sister, family and parents (GC-006) and the private thoughts of an ending from V06 on (GC-024) separately. The essay rightly asks how they belong together, and V18 answers in part.
+The claims in the register treat the words for sister, family and parents (GC-006) and the private thoughts of an ending from V06 on (GC-024) separately. The essay rightly asks how they belong together, and V18 answers in part.
 
 ### 4.2 Akiko's work
 
@@ -91,7 +91,7 @@ This is the clearest contradiction of fact. The author offers it as a background
 
 The novel tells another sequence, most fully in V10. Saki recalls that her birth father's business failed when she was in the lower grades of elementary school. Her mother said that she would go out to work, 「そして母が見つけてきた仕事が渋谷のバー勤め」 ("and the job she found was at a bar in Shibuya") 〔V10-014-P182〕. Akiko herself says that her husband did not object 「わたしがバーテンダーの仕事を始めたときに」 ("when I started working as a bartender") 〔V10-014-P175〕. Saki, by then in her last year of high school, puts her mother's time as a popular bartender there at more than ten years 〔V10-014-P62〕. A change at the start of middle school would allow about half of that. V16, printed after the essay, is plainer still: her mother had started bar work 「小学校中学年頃には」 ("by about my middle grades of elementary school") 〔V16-004-P76〕. In V08 Saki thinks that beginning this very job led to the divorce 〔V08-006-P295〕, which falls at about the start of middle school 〔V08-006-P161〕.
 
-For the author one can cite V01, where Saki reports her mother's saying that for her, with only a high-school diploma, nothing but 「水商売」 ("the night trade") offered a way up 〔V01-009-P307〕. But V01 uses the same word for the work Akiko does now 〔V01-005-P429〕. Closest to the essay is what Akiko tells Yuta in V03: at about the time Saki entered middle school she became very busy, and Saki began to spare her 〔V03-006-P91〕. Akiko names no change of work, and a search of all eighteen volumes found none. The volumes stand, and the author's version does not enter our account of Akiko.
+For the author one can cite V01, where Saki reports her mother's saying that for her, with only a high-school diploma, nothing but 「水商売」 ("the night trade") offered a way up 〔V01-009-P307〕. But V01 uses the same word for the work Akiko does now 〔V01-005-P429〕. Closest to the essay is what Akiko tells Yuta in V03: at about the time Saki entered middle school she became very busy, and Saki began to spare her 〔V03-006-P91〕. Akiko names no change of work, and a search of all eighteen volumes found none. The volumes stand, and the author's version does not enter the account of Akiko given in the readings.
 
 ### 4.3 Yuta's refusal in V01
 
@@ -103,17 +103,17 @@ The author can point to earlier passages. Before he meets Saki, Yuta wants to ke
 
 ### 4.4 The diary: a check of the answers?
 
-V01 and V02 end with pages from Saki's diary. Those of V01, the author says, work 「一種のミステリーの答え合わせのように」 ("like the checking of answers in a kind of mystery") 〔AD-005-P7〕. One of our firmest claims says the opposite: Yuta's chapters and Saki's records are two accounts, each with its own omissions, and neither corrects the other (GC-007).
+V01 and V02 end with pages from Saki's diary. Those of V01, the author says, work 「一種のミステリーの答え合わせのように」 ("like the checking of answers in a kind of mystery") 〔AD-005-P7〕. One of the firmest claims of the readings says the opposite: Yuta's chapters and Saki's records are two accounts, each with its own omissions, and neither corrects the other (GC-007).
 
 There are answers. The diary tells why she made the offer 〔V01-011-P67〕 and why she would not call him brother 〔V01-011-P75–P77〕, and neither has been told to him. There are also gaps. In V02 Saki cannot bring herself to put her feeling into the diary, even as a single word 〔V02-011-P179〕. The diary of the week of V03 was never written down 〔V03-011-P331–P332〕, though the reader has just read it. In V12 she announces her omission: 「だから何もなかったとだけ書く」 ("so I will write only that nothing happened") 〔V12-011-P154〕.
 
-The essay on the next episode then grants the point: 「日記に頭の中のすべてが書かれるわけではない」 ("not everything in one's head gets written in a diary"), and the reader must add words and deeds to find the true Saki 〔AD-007-P2〕. Our register already names the first view as the rival to this claim, and the second comes close to the claim itself. What remains is a difference of weight: the author believes that a true image can be put together in the end, and we do not say so.
+The essay on the next episode then grants the point: 「日記に頭の中のすべてが書かれるわけではない」 ("not everything in one's head gets written in a diary"), and the reader must add words and deeds to find the true Saki 〔AD-007-P2〕. The claim register already names the first view as the rival to this claim, and the second comes close to the claim itself. What remains is a difference of weight: the author believes that a true image can be put together in the end, and the readings do not say so.
 
 ### 4.5 "Full of lies"
 
-In V02 Saki comes home late, meets Yuta at the elevator and explains herself. The essay on that part, without naming the version, says that in those days her words are 「「嘘」だらけ」 ("full of 'lies'") 〔AD-017-P16〕. It counts as lies also what she does not say. Our reading of V02 found an explanation built from parts of the truth. She did go to the department store, the phone did not start, and the thanks were, by her own word, more or less sincere 〔V02-009-P108、V02-009-P152〕. She left out the bookstore and the reason for her unease. She blamed a dead battery, which her diary calls an excuse: a message would have had to explain her lateness 〔V02-011-P157、V02-011-P163〕.
+In V02 Saki comes home late, meets Yuta at the elevator and explains herself. The essay on that part, without naming the version, says that in those days her words are 「「嘘」だらけ」 ("full of 'lies'") 〔AD-017-P16〕. It counts as lies also what she does not say. The reading of V02 found an explanation built from parts of the truth. She did go to the department store, the phone did not start, and the thanks were, by her own word, more or less sincere 〔V02-009-P108、V02-009-P152〕. She left out the bookstore and the reason for her unease. She blamed a dead battery, which her diary calls an excuse: a message would have had to explain her lateness 〔V02-011-P157、V02-011-P163〕.
 
-The harder word is not only the author's. Saki writes 「嘘をついてるうちに」 ("while I was telling lies") 〔V02-011-P170〕 and again 「嘘までついて」 ("even telling lies") 〔V02-011-P173〕, and Yuta's narration speaks of 「大きな嘘」 ("a big lie") 〔V02-009-P157〕. Our reading reports the lie as well. The two descriptions fit one act: true parts, put together in order to mislead, which the person who does it calls a lie. The claim on partial explanations (GC-012) should say so. The author passes over that Yuta, too, waters down the truth in that elevator: he had feared for her life, and says that he thought she might be crying 〔V02-009-P78–P79〕.
+The harder word is not only the author's. Saki writes 「嘘をついてるうちに」 ("while I was telling lies") 〔V02-011-P170〕 and again 「嘘までついて」 ("even telling lies") 〔V02-011-P173〕, and Yuta's narration speaks of 「大きな嘘」 ("a big lie") 〔V02-009-P157〕. The reading reports the lie as well. The two descriptions fit one act: true parts, put together in order to mislead, which the person who does it calls a lie. The claim on partial explanations (GC-012) should say so. The author passes over that Yuta, too, waters down the truth in that elevator: he had feared for her life, and says that he thought she might be crying 〔V02-009-P78–P79〕.
 
 ### 4.6 What the pact asks
 
@@ -123,7 +123,7 @@ The wider sense is in the novel, but it comes in a second step. On the day she m
 
 ### 4.7 Did Yuta not see it, or not let himself see it?
 
-In V02 Shiori hints that Saki is in love with him. The author says that the possibility had not crossed Yuta's mind 「これっぽっちも」 ("in the least") 〔AD-013-P3〕; the version is not named. Our reading stressed that he forbids himself the thought. The passage has both, one after the other. For a moment he 「真剣にわからなかった」 ("honestly didn't understand") what she was saying 〔V02-007-P379〕. When he does, he answers that Saki is his sister, and thinks that he must not see her that way and that she surely has no such intention 〔V02-007-P383–P384〕. The author leaves out the prohibition, and our reading passed quickly over the moment before it.
+In V02 Shiori hints that Saki is in love with him. The author says that the possibility had not crossed Yuta's mind 「これっぽっちも」 ("in the least") 〔AD-013-P3〕; the version is not named. The reading of that volume stressed that he forbids himself the thought. The passage has both, one after the other. For a moment he 「真剣にわからなかった」 ("honestly didn't understand") what she was saying 〔V02-007-P379〕. When he does, he answers that Saki is his sister, and thinks that he must not see her that way and that she surely has no such intention 〔V02-007-P383–P384〕. The author leaves out the prohibition, and the reading passed quickly over the moment before it.
 
 ### 4.8 Who cooks
 
@@ -133,9 +133,9 @@ But the novel had moved toward the author's version before the essay was written
 
 ### 4.9 Shiori's brother, and Shiori's joke
 
-The author mentions in passing 「勉強家で読書家である兄」 ("an older brother who studied hard and read a great deal") 〔AD-011-P11〕. In V04 Shiori tells Yuta 「わたしは兄がいないから」 ("since I have no older brother") 〔V04-005-P217〕. The side story gives her one, who died 〔AD-029-P580、AD-029-P605〕. The essay shows that he belongs to the author's plan for her, by 2024 at the latest. It does not mention her denial, so the contradiction remains (GC-034, GQ-046). By a rule we had set beforehand, a statement by the author does not settle it.
+The author mentions in passing 「勉強家で読書家である兄」 ("an older brother who studied hard and read a great deal") 〔AD-011-P11〕. In V04 Shiori tells Yuta 「わたしは兄がいないから」 ("since I have no older brother") 〔V04-005-P217〕. The side story gives her one, who died 〔AD-029-P580、AD-029-P605〕. The essay shows that he belongs to the author's plan for her, by 2024 at the latest. It does not mention her denial, so the contradiction remains (GC-034, GQ-046). By a rule set beforehand, a statement by the author does not settle it.
 
-Of the evening in V02 when she tells Yuta that she has half a year to live, and takes it back, the author gives a full account, and says that it holds for the novel. The joke tested whether he could return it, and if he had, she would have confessed that she loved him 〔AD-011-P47〕. The scene shows a gaze that seems to test him 〔V02-006-P405〕 and, to Yuta's eyes, something she 「呑み込んでしまったように見えた」 ("seemed to have swallowed") 〔V02-006-P439〕. Her own explanation is the film they have just seen 〔V02-006-P408–P417〕. In V11 she says that she misses 「いちばん大事な機会」 ("the most important chance") 〔V11-010-P223〕 and does not say which. This is the clearest answer the author gives to any of our open questions (GQ-009). The question stays open, because nobody in the volumes gives that answer. The author says elsewhere that this is how it is meant to be 〔AD-011-P16〕.
+Of the evening in V02 when she tells Yuta that she has half a year to live, and takes it back, the author gives a full account, and says that it holds for the novel. The joke tested whether he could return it, and if he had, she would have confessed that she loved him 〔AD-011-P47〕. The scene shows a gaze that seems to test him 〔V02-006-P405〕 and, to Yuta's eyes, something she 「呑み込んでしまったように見えた」 ("seemed to have swallowed") 〔V02-006-P439〕. Her own explanation is the film they have just seen 〔V02-006-P408–P417〕. In V11 she says that she misses 「いちばん大事な機会」 ("the most important chance") 〔V11-010-P223〕 and does not say which. This is the clearest answer the author gives to any of the open questions in the register (GQ-009). The question stays open, because nobody in the volumes gives that answer. The author says elsewhere that this is how it is meant to be 〔AD-011-P16〕.
 
 ### 4.10 Why Saki says "big brother"
 
@@ -145,7 +145,7 @@ In V03 the order is different. It is almost too dark for either to see the other
 
 ### 4.11 What Saki knew on the Sunday of V04
 
-On the Sunday near the end of V04 a classmate, Shinjo, asks Saki whether there is someone she loves. The author, who has just referred to the novel, concludes that she 「あらためて悠太のことが好きだし」 ("once again [saw that] she loves Yuta") and became aware of it 〔AD-027-P47〕. In the volume she answers 「いない、よ」 ("no, there isn't") 〔V04-014-P228〕. Told that it is her brother, she cannot at once deny it, then says 「兄として、だから」 ("as a brother, that is") 〔V04-014-P242–P245〕. She puts off her conclusion to the next day 〔V04-014-P262–P263〕. On that day she tells Yuta that she does not know what kind of feeling it is 〔V04-015-P157〕. Later memories point both ways 〔V07-006-P194、V08-012-P584〕. The author decides what the chapter, and with it our register, leaves undecided (GC-018, GQ-025).
+On the Sunday near the end of V04 a classmate, Shinjo, asks Saki whether there is someone she loves. The author, who has just referred to the novel, concludes that she 「あらためて悠太のことが好きだし」 ("once again [saw that] she loves Yuta") and became aware of it 〔AD-027-P47〕. In the volume she answers 「いない、よ」 ("no, there isn't") 〔V04-014-P228〕. Told that it is her brother, she cannot at once deny it, then says 「兄として、だから」 ("as a brother, that is") 〔V04-014-P242–P245〕. She puts off her conclusion to the next day 〔V04-014-P262–P263〕. On that day she tells Yuta that she does not know what kind of feeling it is 〔V04-015-P157〕. Later memories point both ways 〔V07-006-P194、V08-012-P584〕. The author decides what the chapter, and with it the register, leaves undecided (GC-018, GQ-025).
 
 ### 4.12 Smaller differences
 
@@ -158,13 +158,13 @@ On the Sunday near the end of V04 a classmate, Shinjo, asks Saki whether there i
 
 Apparent disagreements that concern only the anime are listed in the record.
 
-## 5. What we had not seen
+## 5. What the readings had not seen
 
-**The closed box.** The author calls the elevator of V02 an image of the brain, a cramped room in which the two lay open what is in their heads. Their destination is not yet settled, and so they talk and get out again without having gone up or down 〔AD-015-P35–P36〕. The author says that this explains the intention of the novel 〔AD-015-P34〕, and the novel marks both things. Yuta notices that they have stayed at the same floor all the time 〔V02-009-P142–P144〕 and calls it 「奇妙な密室状態」 ("a strange locked-room state") 〔V02-009-P145〕; Saki writes of 「あの密室で一緒」 ("together in that locked room") 〔V02-011-P168〕. Our reading treats the talk at length and remarks that the elevator is cramped and, for Yuta, the place least like a story 〔V02-009-P76–P77〕. That it is closed and does not move, we did not see.
+**The closed box.** The author calls the elevator of V02 an image of the brain, a cramped room in which the two lay open what is in their heads. Their destination is not yet settled, and so they talk and get out again without having gone up or down 〔AD-015-P35–P36〕. The author says that this explains the intention of the novel 〔AD-015-P34〕, and the novel marks both things. Yuta notices that they have stayed at the same floor all the time 〔V02-009-P142–P144〕 and calls it 「奇妙な密室状態」 ("a strange locked-room state") 〔V02-009-P145〕; Saki writes of 「あの密室で一緒」 ("together in that locked room") 〔V02-011-P168〕. The reading of that volume treats the talk at length and remarks that the elevator is cramped and, for Yuta, the place least like a story 〔V02-009-P76–P77〕. It did not see that the elevator is closed and does not move.
 
-We do not adopt the whole of the explanation. What the author calls laying open is, in this scene, mostly covering up: both keep back the main thing. The author adds that their deeper talks often happen in closed rooms 〔AD-027-P77〕. The Monday of V04 fits, when Saki pulls him into her room and locks the door 〔V04-015-P131–P133〕. Other weighty words are spoken on a street at dusk 〔V03-011-P272–P281〕 or on a bridge 〔V12-008-P301–P307〕.
+The explanation is adopted here only in part. What the author calls laying open is, in this scene, mostly covering up: both keep back the main thing. The author adds that their deeper talks often happen in closed rooms 〔AD-027-P77〕. The Monday of V04 fits, when Saki pulls him into her room and locks the door 〔V04-015-P131–P133〕. Other weighty words are spoken on a street at dusk 〔V03-011-P272–P281〕 or on a bridge 〔V12-008-P301–P307〕.
 
-**The two senses of the title.** 『義妹生活』 ("stepsister life") can mean, the author says, life with a stepsister, as Yuta sees it, and life as a stepsister, as Saki sees it 〔AD-021-P105〕. Japanese puts the two nouns side by side and needs no "with" or "as"; English has to choose. Our reading of V03 saw the title word turn into a role that Saki imposes on herself 〔V03-011-P337–P339〕, and the afterword of that volume had already announced a second meaning 〔V03-012-P4〕. What we lacked was the pair. In V13 Saki thinks of the day when she will end her "stepsister life" by telling their parents 〔V13-014-P23〕, and in V18 Yuta renames it 「義婚生活」 ("step-marriage life", a coinage) 〔V18-010-P97〕.
+**The two senses of the title.** 『義妹生活』 ("stepsister life") can mean, the author says, life with a stepsister, as Yuta sees it, and life as a stepsister, as Saki sees it 〔AD-021-P105〕. Japanese puts the two nouns side by side and needs no "with" or "as"; English has to choose. The reading of V03 saw the title word turn into a role that Saki imposes on herself 〔V03-011-P337–P339〕, and the afterword of that volume had already announced a second meaning 〔V03-012-P4〕. What that reading lacked was the pair. In V13 Saki thinks of the day when she will end her "stepsister life" by telling their parents 〔V13-014-P23〕, and in V18 Yuta renames it 「義婚生活」 ("step-marriage life", a coinage) 〔V18-010-P97〕.
 
 **A likeness.** The author sees in Fujinami what the two might have become if nobody had filled what they lacked 〔AD-027-P55〕. She lost both parents and for a time ran wild. She says that Yuta reminds her of her earlier self 〔V04-013-P294〕, he finds something of the kind in himself 〔V04-013-P325〕, and ten volumes later Saki thinks that Fujinami is a little like her 〔V14-016-P83〕. That she shows a road not taken is the author's word, and a fair way to join these passages.
 
@@ -172,7 +172,7 @@ We do not adopt the whole of the explanation. What the author calls laying open 
 
 **It is not a romantic comedy.** The author calls it a 「恋愛生活小説」 ("novel of love and daily life") 〔AD-003-P2〕. It does not work toward the great moments that such stories live on, but lays small points side by side until they form a line or a surface 〔AD-003-P31〕. V01 has all the same a heavy vehicle that misses the two by a second 〔V01-007-P34–P35〕.
 
-**It is an I-novel of invented people.** The author's formula is 「架空の人物による私小説」 ("an I-novel by fictional persons") 〔AD-003-P3〕. The *shishōsetsu*, or I-novel, is a Japanese form in which authors narrate their own lives. Elsewhere the author imagines that Yuta and Saki really exist and that the novel is their I-novel, written by the author 「自分のフィルターを通して」 ("through my own filter") 〔AD-009-P37〕. The afterword of V12 draws the consequence: everybody else is seen through Yuta's and Saki's eyes, which are not neutral 〔V12-012-P12〕. For our question whether Yuta is writing a record or merely narrating by convention (GQ-002), this leans toward convention.
+**It is an I-novel of invented people.** The author's formula is 「架空の人物による私小説」 ("an I-novel by fictional persons") 〔AD-003-P3〕. The *shishōsetsu*, or I-novel, is a Japanese form in which authors narrate their own lives. Elsewhere the author imagines that Yuta and Saki really exist and that the novel is their I-novel, written by the author 「自分のフィルターを通して」 ("through my own filter") 〔AD-009-P37〕. The afterword of V12 draws the consequence: everybody else is seen through Yuta's and Saki's eyes, which are not neutral 〔V12-012-P12〕. For the open question whether Yuta is writing a record or merely narrating by convention (GQ-002), this leans toward convention.
 
 **The reader is not to be sure of Saki.** She is written so that one cannot tell 「最後までハッキリとは」 ("clearly, to the very end") what she thinks 〔AD-005-P5〕. Which end is meant, that of a scene, a volume or the series, the Japanese does not say. It is true of Yuta and, in V01 to V03, of the reader until the closing pages. From V04 on Saki has chapters beside his, and then it no longer holds for the reader.
 
@@ -188,7 +188,7 @@ Saki, too, decides overnight to join the trip to the pool, and the author says t
 
 ## 7. Where they agree
 
-The table lists agreements that touch one of our claims or person rows. None of them raises our confidence.
+The table lists agreements that touch one of the claims in the register or one of the person rows in the ledger. None of them raises the level of confidence.
 
 | Subject | The author | The volumes |
 |---|---|---|
@@ -202,7 +202,7 @@ The table lists agreements that touch one of our claims or person rows. None of 
 
 ## 8. What no reading touches
 
-The following stands on the author's word alone. Our readings neither state nor deny it, and it becomes no fact of the story.
+The following stands on the author's word alone. The readings neither state nor deny it, and it becomes no fact of the story.
 
 - Taichi's income, the strain of paying for the apartment, and Yuta's early studying as a flight from the cram school 〔AD-007-P14〕.
 - That Saki, had Yuta accepted, would have gone on to others 〔AD-007-P49〕. The author marks this as a guess.
@@ -247,6 +247,6 @@ These proposals for the synthesis rest on passages in the volumes and would stan
 
 ## 13. Exposure and review
 
-Three readers read all the essays: a principal analyst, a specialist for characters and relationships, and a specialist for narration, chronology and language. They wrote separately before the principal compared the three. An independent reviewer read the same essays and jackets before seeing any of this, and then checked the text. All four knew our claims before they opened the essays, so this was never a blind test.
+Three readers read all the essays: a principal analyst, a specialist for characters and relationships, and a specialist for narration, chronology and language. They wrote separately before the principal compared the three. An independent reviewer read the same essays and jackets before seeing any of this, and then checked the text. All four knew the claims of the readings before they opened the essays, so this was never a blind test.
 
 The coverage of every part, all slips, the disagreements and the review are in the [transaction record](../transactions/GIMAI_TX_V18.md#creator-commentary-record).
