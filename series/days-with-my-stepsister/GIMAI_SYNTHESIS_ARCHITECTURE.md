@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Synthesis and Corpus Architecture"
 artifact_id: GIMAI_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
-version: "1.4"
+version: "1.5"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -107,7 +107,7 @@ A unit is marked accepted only when the conditions of the recheck are closed. A 
 
 ## 7. Claims, corrections and conflicting sources
 
-Claims have stable identifiers `GC-nnn`; forecasts `GF-nnn`; chronology entries `GK-nnn`; people `GP-nnn`; directed ties `GR-nnn`; agreements `GA-nnn`; open questions `GQ-nnn`; ordinary-life rows `GL-nnn`; voice rows `GV-nnn`. Identifiers are never reused. A frozen reading is corrected by a dated entry in the claim register, or by an attributable erratum, never by editing it. Current interpretation is the latest state in the register, with the earlier wording kept.
+Claims have stable identifiers `GC-nnn`; forecasts `GF-nnn`; chronology entries `GK-nnn`; people `GP-nnn`; directed ties `GR-nnn`; agreements `GA-nnn`; open questions `GQ-nnn`; ordinary-life rows `GL-nnn`; voice rows `GV-nnn`. Identifiers are never reused. A frozen reading is corrected by a dated entry in the claim register, or by an attributable erratum, never by editing it. One exception was made, by the owner's instruction of 2026-12-23: the wording of the twenty-one accepted readings was repaired once, without a change to any claim ([record and bounds](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#editorial-repair-register-of-the-readings)). Current interpretation is the latest state in the register, with the earlier wording kept.
 
 From V03 a ledger row states the current position, with at most three locators in a cell. A cell may hold four or five where each carries something the others do not: a different person, date or half of a claim, an exception, or a passage restored at a review. A cell that would need more is split or folded. A volume adds to an existing row only when its state, its confidence or its strongest rival changes, or when a fact in it does. Wording and evidence that are replaced move unchanged to the dated history of the same file. Ordinary-life and voice rows are kept one to a person and subject, and secondary people receive such rows, and tie rows, whenever a reading develops them. Longer rows from V01 and V02 are folded in this way at V06, V12 and V18 at the latest.
 
@@ -157,3 +157,4 @@ A ledger or specialist is added when a dimension recurs, accumulates evidence of
 - 1.2, 2026-12-23: amendments from the checkpoint after V06 to section 7 (results of registered weakening conditions) and section 6, step 3 (search backward before a row is frozen; forecasts that a subject will not come up). In force from V07. The method is unchanged.
 - 1.3, 2026-12-23: section 7 allows four or five locators in a cell under a stated condition. When the rows were folded after V06, 29 cells kept four or five so that no support was lost; the rule had no such exception.
 - 1.4, 2026-12-23: amendments from the [checkpoint after V12](transactions/GIMAI_CHECKPOINT_V12.md) to section 6, step 2 (score sheets written before any comparison), section 7 (a result line for every live condition, order of looking, what a result can support, meaning of `OPEN`, no automatic claim row for the argument of a volume) and section 9 (a public record of the checkpoint). In force from V13. The method is unchanged.
+- 1.5, 2026-12-23: section 7 names the one exception to the freezing of readings, the editorial repair that the owner authorized. The rule itself is unchanged.
