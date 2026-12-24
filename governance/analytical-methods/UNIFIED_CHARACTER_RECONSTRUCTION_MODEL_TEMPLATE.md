@@ -2,7 +2,7 @@
 
 Copy the contents of the Markdown block into the model’s project-local path. Replace angle-bracket prompts with accepted project material. Keep the authority fields accurate for the file you are publishing. Declare native conformance after checking the completed model.
 
-The template shows one state and one occurrence. Add record groups as the evidence warrants them. The coverage map records what remains unknown. For a decision rule with a trigger, responses, rival, counterexample and citations, see [Mio’s rule](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_EXAMPLE_MIO.md#RULE-01). The [format standard](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md) and [field reference](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_REFERENCE.md#9-components) give the permitted values.
+The template shows one state and one occurrence. Add record groups as the evidence warrants them. The coverage map records what remains unknown. For a decision rule with a trigger, responses, rival, counterexample and citations, see [Mio’s rule](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_EXAMPLE_MIO.md#RULE-01). The [authoring guide](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md) and [field reference](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_REFERENCE.md#9-components) give the permitted values.
 
 ~~~~markdown
 ---
@@ -133,6 +133,8 @@ revision_history:
 
 For an action you saw in a prose passage, suitable values are `status: DIRECT_OBSERVATION`, `route: DB`, `lane: TEXT` and `inspection: SOURCE_OPENED`. If you used a project reading, choose `PROJECT_RECORD` and give its path, commit and anchor.
 
-Use the curated discovery subject ID when the project has one. Fill `lanes_inspected` with the lanes the model author actually inspected. Include any fields required by that route, lane and medium, such as a narrator or a link to the project record.
+Use the curated discovery subject ID when the project has one. Fill `lanes_inspected` with the lanes the model author actually inspected. Include any fields required by that route, lane and medium, such as a narrator or a link to the project record. For an anime, film, game or audio character described from captions, subtitles or a script, add `audiovisual_check: {state, record, note}` to `evidence_basis`.
+
+Once several entries share a source, move the repeated fields to `declarations.evidence_defaults` and give each entry `use: "<name of the set>"`. See [shared fields](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_REFERENCE.md#112-evidence-entry).
 
 For another profile paragraph, give it the next stable key and add its support to `executive_profile`. Place an optional central tension in the same section using a `tension-<key>` anchor and a `central_tensions` entry. Group analytical records under the standard headings in their specified order and omit empty groups.

@@ -412,7 +412,7 @@ To test reconstruction itself:
 
 - [Character reconstruction capability specification](../../characters/RECONSTRUCTION_CAPABILITY_SPEC.md): dimensions, scenario readiness, known limits, evidence eligibility, and artifact authority.
 - [Character reconstruction maintenance policy](../policies/CHARACTER_RECONSTRUCTION_MAINTENANCE.md): the evaluator's role and process.
-- Authors can start from the [UCRM model template](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_TEMPLATE.md). Reviewers use the [format reference](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_REFERENCE.md) to check model fields and the [implementation appendix](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md#validation-records) to decide whether earlier test results still apply.
+- Authors can start from the [UCRM model template](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_TEMPLATE.md). Reviewers use the [field reference](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_REFERENCE.md) to check model fields and the [implementation contract](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md#validation-records) to decide whether earlier test results still apply.
 - [Character discovery maintenance policy](../policies/CHARACTER_DISCOVERY_MAINTENANCE.md): how artifacts become curated evidence items.
 - [Multi-Agent Character Reconstruction Pass protocol](../source-policies/MANGA_ANIME_MULTI_AGENT_CHARACTER_RECONSTRUCTION_PASS_PROTOCOL.md): the post-analysis operation that applies this method to deepen a mature project's character evidence and models.
 - [Generic multi-document synthesis architecture template](GENERIC_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_TEMPLATE.md): reconstruction placement, timing, and artifact split in a project's architecture.

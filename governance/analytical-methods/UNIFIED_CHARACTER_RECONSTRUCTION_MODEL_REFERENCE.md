@@ -23,7 +23,9 @@ superseded_by: []
 
 # Unified Character Reconstruction Model (UCRM) field reference
 
-Start with the [authoring guide](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md). Use this normative reference to look up model fields, record types, use permissions, revisions and conformance. The [implementation appendix](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md) defines the corresponding serialization, retrieval and validation contracts.
+Start with the [authoring guide](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md). Use this reference to look up model fields, record types, use permissions, revisions and conformance. The [implementation contract](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md) defines the corresponding serialization, retrieval and validation rules.
+
+**This specification** means four documents together: the authoring guide, the [template](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_TEMPLATE.md), this field reference and the implementation contract. The field reference governs what a field means. The implementation contract governs loading, selection and digests. The worked examples and the design record explain the specification and add no requirement.
 
 **MUST**, **MUST NOT**, **SHOULD** and **MAY** denote requirements, prohibitions, recommendations and permissions. Record the reason for departing from a SHOULD. “Required” in a table means MUST.
 
@@ -57,7 +59,7 @@ The [authoring guide](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md) takes an a
 | Audit a model | Sections 8–16 for the affected fields and Sections 19–23 for checks and promotion |
 | Assemble a scenario packet | Sections 17–18 and the [selection contract](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md#dated-selection) |
 | Answer a scenario | The respondent part of the scenario packet, including the instructions from Section 18 |
-| Build a loader, renderer, validator or assembler | Sections 5–16 and 19–24 with the [implementation appendix](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md) |
+| Build a loader, renderer, validator or assembler | Sections 5–16 and 19–24 with the [implementation contract](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md) |
 
 The operator checks the model’s repository standing, states the query and keeps the operator part. The respondent answers from the respondent part. Record exposure if one agent sees both. Sequential reading and monograph writing acquire this standard only when they also perform a task listed here. [Repository routing](../AGENT_ROUTING.md) governs those tasks.
 
@@ -227,16 +229,17 @@ The table defines the logical components. Section 22 sets their order in Markdow
 | Field | Type | Rule |
 |---|---|---|
 | `id` | Record ID | Required |
-| `title` | Short text | Required on `STATE`, `RULE`, `REL`; otherwise optional. It says no more than the record does. It MUST NOT reveal anything beyond the record's first support, because it is shown at every cutoff. Names of persons, meanings of domains and labels of positions obey the same rule |
+| `title` | Short text | Required on `STATE`, `RULE`, `REL`; otherwise optional. It says no more than the record does. It MUST NOT reveal anything beyond the record's first support, because it is shown at every cutoff. Name the situation and the usual response, not how the story turns out. Names of persons, meanings of domains and labels of positions obey the same rule |
 | `status` | Epistemic status | The default for plain-text statements in the record. Required where the record asserts anything about the character |
 | `span` | Period (Section 10) | Required on every record that asserts something about the character |
 | `evidence` | List of `EV` IDs | Required, except where the record's own row says otherwise |
 | `counterevidence` | List of `EV` IDs | Optional |
-| `wording_needs` | List of `EV` IDs | Optional. The default for the record's plain-text statements (Section 9.2) |
+| `wording_needs` | List of `EV` IDs | Optional. The default for the record's plain-text statements (Section 9.2). Consider it whenever the record cites entries from more than one position: without it, the text waits for the latest of them |
 | `branch` | Branch ID | On records and evidence entries that belong to one branch. If omitted, the record belongs to the main line before any split |
 | `depends_on` | List of record IDs | Optional. The records without which this one would be misread or misapplied, where no other field already links them. A record named in this record's prose as a condition of it belongs here. They always travel with it (Section 17.3) |
-| `about` | List of record IDs | Optional. Related records that enrich this one. It can be used correctly without them |
-| `explanation` | Authored prose, or a list of statements | Optional. In single form it is the prose beside the block, or a list of statements in the block, never both. Use the list when one part of the explanation was warranted earlier than another. Plain prose needs every entry the record cites anywhere, including counterevidence and closing evidence, so it is withheld at earlier cutoffs (Section 17.2) |
+| `about` | List of record IDs | Optional. Related records that enrich this one. It can be used correctly without them. On a `STATE`, name the `KNOW`, `DISP`, `MOT` and `APPR` records that matter most in that state. A packet starts from them when no rule applies (Section 17.4) |
+| `explanation` | Authored prose, or a list of statements | Optional. In single form it is the prose beside the block, or a list of statements in the block, never both. Use the list when one part of the explanation was warranted earlier than another. Plain prose needs every entry the record cites anywhere, including counterevidence and closing evidence, so it is withheld at earlier cutoffs (Section 17.2). `explanation_needs` changes this |
+| `explanation_needs` | List of `EV` IDs | Optional, beside a plain explanation. The entries that the prose needs as worded, in place of every entry the record cites. It includes every entry the prose names. A record that has ended usually needs it: its closing evidence is otherwise required too, and the prose stays hidden for the whole time the record was in force. Leave the ending out of such prose, or write the explanation as a list and give the ending its own statement |
 | `presentation_basis` | `{connection, alternatives}` | Required where a statement rests only on presentation (Section 16) |
 | `rev` | Quoted integer | Record revision. Omitted until the record is first revised; then `"2"` and up |
 | `revises` | `{record, kind, evidence}` | Section 21 |
@@ -256,9 +259,10 @@ note: Two scenes, different recipients.
 ```
 
 - Plain text takes the record's `status` and its whole evidence list.
-- `wording_needs` names the evidence without which the text, as worded, would not be warranted. It may be given once on the record, for all of its plain-text statements, or on a single statement. If it is omitted, every listed entry is needed. It is never empty, and names only entries that the statement or record cites, or `BOUNDARY` (below). This is an author's judgment, and dated retrieval depends on it: a rule recorded from V1 to V8 with no `wording_needs` is invisible at V7.
+- `wording_needs` names the evidence without which the text, as worded, would not be warranted. Look for it on the statement first, then on the record. A full statement with its own `evidence` does not inherit the record's value. If neither applies, every entry listed for the statement is needed. It is never empty, and names only entries that the statement or record cites, or `BOUNDARY` (below). This is an author's judgment, and dated retrieval depends on it: a rule recorded from V1 to V8 with no `wording_needs` is invisible at V7.
 - A sentence about what the source does **not** show, such as "no scene puts them together", describes the whole boundary. Write it with `wording_needs: [BOUNDARY]`, so that it is returned only when the cutoff is the end of the boundary, or as an absence marker.
 - **Some fields are evidence-bound**, marked † below. They assert an inner state, a cause or an exception, which is where unsupported wording was most often found. In a native model such a field MUST be a full statement with its own `evidence`, or carry the status `HYPOTHESIS`, `UNRESOLVED` or `UNSUPPORTED`, or hold an absence marker. If the record cites only one evidence entry, plain text is enough, because there is nothing to confuse.
+- **Some wording has no evidence list of its own**: titles, names, `applicability`, and the `address`, `register` and `features` of a recipient profile. At a cutoff it arrives with the rest of its record, and no check can see that it gives a later event away. Word it from what the record's core statement needs. If one item of `applicability`, or one recipient profile, was first shown later, give that item its own `wording_needs`, as in `toward: [PERSON-oda, {value: PERSON-ren, wording_needs: [EV-07]}]`. Write `perceives` or `notices` as a full statement in the same case. In `declarations.persons`, use the name the reader has when the person first appears.
 - A full statement may give `about_story_position` in the declared story order when the proposition concerns a different time from its witness. Date the underlying occurrence in the evidence entry. A later witness can describe an earlier event.
 - Split a sentence whose parts have different evidence or different dates. "Trusts her until V2, then avoids her" is two statements, and usually two records.
 
@@ -269,8 +273,8 @@ note: Two scenes, different recipients.
 | `identity` | `model_id`, `subject_id`, `display_name`, `continuity`, `state` (the `Character@Unit` of Method Section 2: the latest state the model represents), `model_version`, `basis_commit` (the full commit at which the evidence was read, or `null` for an explicitly synthetic model), `medium_extensions` (list, may be empty), `incarnation` (optional) |
 | `authority` | `status`, `supersedes`, `superseded_by`, `do_not_use_as_current_authority`, `canonical_home`, `conformance`, `conformance_checked_by`, `deviations` (optional) |
 | `source_boundary` | `admitted` (list), `excluded` (list of `{what, why}`), `temporal` (`{from, through}`), `witness_register` (path to the project's source register, or an absence marker) |
-| `declarations` | `orders`, `branches` (optional), `persons` (`{ref, name, subject_id}`), `domains` (`{ref, meaning}`), `id_scheme` (optional), `vocabulary_mappings` (optional) |
-| `evidence_basis` | `lanes_of_evidence` (lanes in which the cited observations were made), `lanes_inspected` (lanes in which this model's author opened the source), `analyst_exposure` (`{read_through, note}`), `ordinary_life_sample`, `source_language`, `evidence_home`, `claim_home`, `validation_home` |
+| `declarations` | `orders`, `branches` (optional), `persons` (`{ref, name, subject_id}`), `domains` (`{ref, meaning}`), `evidence_defaults` (optional, Section 11.2), `id_scheme` (optional), `vocabulary_mappings` (optional) |
+| `evidence_basis` | `lanes_of_evidence` (lanes in which the cited observations were made), `lanes_inspected` (lanes in which this model's author opened the source), `analyst_exposure` (`{read_through, note}`), `ordinary_life_sample`, `source_language`, `audiovisual_check` (where Section 11.3 requires it), `evidence_home`, `claim_home`, `validation_home` |
 | `executive_profile` | A list of passages with stable `key`, `text`, nonempty `records`, optional `evidence` and optional `about_story_position`. In single form, extract `text` from the anchored paragraph |
 | `central_tensions` | A list of passages with the same fields and extraction rule as `executive_profile` |
 
@@ -414,6 +418,22 @@ Each arrow is a link to an ID, and no layer is a substitute for the one before i
 | `opportunity` | Required when the entry supports an `EVIDENCE_BACKED` limit: what real opportunity the situation gave |
 | `review` | Optional before independent review. When recorded, `{by, role, result, record}` of the check, or an absence marker |
 
+**Shared fields.** Most entries in a model repeat the same source details. Declare them once, under a name that says what the source is:
+
+```yaml
+declarations:
+  evidence_defaults:
+    v1-text:
+      source_id: LP-V1
+      continuity: synthetic-novel
+      source_type: Primary text
+      edition_or_build: First edition
+      lane: TEXT
+      inspection: SOURCE_OPENED
+```
+
+An entry with `use: v1-text` takes those fields. A value in the entry itself replaces the shared one, and the parts of `record` are filled in one at a time, so an entry can share a path and commit and give its own anchor. `id`, `kind`, `project_ref`, `locator`, `position`, `story_position`, `observation`, `rests_on`, `opportunity` and `review` belong to one entry and are never shared. Use a separate set for each way the evidence was reached, so that `inspection` stays true for every entry that uses it. An entry with shared fields means exactly what the same entry written out in full means.
+
 ### 11.3 How the author reached the evidence
 
 | `inspection` | Meaning |
@@ -424,6 +444,8 @@ Each arrow is a link to an ID, and no layer is a substitute for the one before i
 | `UNVERIFIED` | Not checked, or not recorded |
 
 `lane` describes the observation, and `inspection` describes the author. A text-only author citing a project's audiovisual reading writes `lane: CONTINUOUS_AV` with `inspection: PROJECT_RECORD`. Writing `SOURCE_OPENED` there would misstate what was done. `evidence_basis.lanes_inspected` lists only the lanes of `SOURCE_OPENED` entries.
+
+**Captions and scripts are not the whole source.** They can leave out who is speaking, where the scene takes place and what is seen. A model of an anime, film, game or audio character that rests on captions, subtitles or script text MUST either be checked against the audiovisual evidence, meaning the project's audiovisual ledgers and readings or the recording itself, or say that it was not. Record this in `evidence_basis.audiovisual_check` as `{state, record, note}`. `state` is `CHECKED`, `PARTLY_CHECKED`, `NOT_CHECKED` or `NONE_AVAILABLE`, `record` names what it was checked against, and `note` says which entries were covered. For anything but `CHECKED`, the scope sentence under the title says so too.
 
 ### 11.4 Locators
 
@@ -443,7 +465,7 @@ UCRM imposes no coordinate grammar. Coordinates that depend on an extraction (pa
 - Support is counted in distinct occurrences. Re-presentations, variants, several documents about one scene and several `CLAIM` entries resting on one occurrence count once.
 - `UNSUPPORTED`, `SECONDARY` and `UNVERIFIED` material cannot raise a rule above `OBSERVED`. Neither can presentation (Section 16): a melody that returns in the score is not a second occasion on which the character acted. For the same reason it does not count toward the recurrence that a `DISP` record needs.
 - Generated text, model outputs, scenario answers and other reconstruction models, declared or not, are never evidence entries.
-- An entry used by several records is listed with all of them in the shared-evidence report (Section 23). When its reading changes, every one of them is reviewed.
+- An entry used by several records is listed with all of them in the shared-evidence report ([`audit_model_provenance`](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md#tools-and-diagnostics)). When its reading changes, every one of them is reviewed.
 
 ### 11.6 What stays out
 
@@ -478,6 +500,7 @@ Method Section 10 asks every rule for an alternative explanation and a disconfir
 5. **Confidence is given per distance.** When one prediction carries different confidences, `part` says what each covers: high that she will notice the injury, low on what she will say about it.
 6. **Unknown priority stays unknown.** If the evidence does not show which motive wins, `priorities` says so.
 7. **Determinacy is not a rule field.** How many responses remain depends on the scenario. It is judged in Section 18.
+8. **A rule reaches no further than the scenes behind it.** Two scenes with low stakes do not show what the character does when much is at stake. Say in `applicability.setting` what the supporting scenes have in common, and in `support` what they leave untested.
 
 ## 13. Directed relationships
 
@@ -584,7 +607,7 @@ A project extension is named `x-<project>`. An extension MUST NOT redefine a cor
 
 ## 17. Selective retrieval
 
-A **scenario packet** is the text prepared for one question from a model. It has a respondent part and an operator part. Keep the exact delivered text and record whether the respondent also saw any operator material. The [implementation appendix](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md#dated-selection) defines the reproducible selection and assembly contract, `ucrm-retrieval/1.0`.
+A **scenario packet** is the text prepared for one question from a model. It has a respondent part and an operator part. Keep the exact delivered text and record whether the respondent also saw any operator material. The [implementation contract](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md#dated-selection) defines the reproducible selection and assembly contract, `ucrm-retrieval/1.0`.
 
 ### 17.1 Query
 
@@ -612,6 +635,8 @@ Select the records for the question, then follow their mandatory links until no 
 
 Identify the model and query, then give the qualifying state and profile, relevant knowledge, scenario conditions, rules, modifiers, counterexamples, voice and permissions. Include the short evidence observations that let a respondent judge the distance from what the source shows. If space runs short, remove optional material first, then whole rule groups. If the first rule cannot fit with its required context, report the size needed.
 
+Beside each rule, give the number of distinct occurrences that support it by C. If no rule applies to the question at S, say so, and start from the beliefs, dispositions, motives and appraisals that the state names in `about`, with any others in force that bear on the question.
+
 ### 17.5 Two audiences
 
 Give the respondent what could be supported by C, including safe notices where a known exception affects a rule. Give the operator the record IDs and reasons behind withheld material. The respondent’s packet includes Sections 18.1–18.3 and its permission meanings, or access to those instructions. Reading the full model exposes the respondent to its full boundary. For an earlier cutoff, deliver the filtered paragraphs and records. The [assembly contract](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md#assembly-order) specifies the remaining fields and marks.
@@ -625,7 +650,7 @@ Give the respondent what could be supported by C, including safe notices where a
 1. Answer from the scenario packet and the question. What the scenario packet does not state is not established at that point. If you recognize the work, say so, and do not use what you remember.
 2. A rule describes a tendency, seen from the character's side. It is not an instruction, and it fires only if the character would perceive its trigger.
 3. An executive-profile passage gives orientation. Predict from the records it names. If the question turns on something that the scenario packet lists and does not contain, such as another rule, answer what holds without it and name what is needed.
-4. Take the state, the person present and what the character knows before choosing a rule. Read each rule with its exceptions and modifiers.
+4. Take the state, the person present and what the character knows before choosing a rule. Read each rule with its exceptions and modifiers. If the scenario packet says that no rule applies, reason from the state, beliefs and motives it gives. Offer the result as a hypothesis, and keep the main alternative.
 5. Check the marks on each rule (Section 18.2). Do not fill a marked gap with an assumption, unless you state the assumption and what follows if it is wrong.
 6. Give the response families that remain and what separates them, what is unlikely, the determinacy, the distance and confidence, the assumptions, and what would change the answer.
 7. Treat behavior and wording separately. Good evidence for what someone would decide is not evidence for how they would phrase it.
@@ -633,6 +658,8 @@ Give the respondent what could be supported by C, including safe notices where a
 A **response family** is a group of answers that come to the same choice. **Distance** is how far the question lies from the evidence shown: `D0` the attested situation, `D1` a close variant, `D2` a new situation in the same world, `D3` another setting, which also needs its chronology, relationships and setting stated (Method Section 11). If the scenario packet gives no confidence, judge the distance from the evidence and report confidence as `OPEN`.
 
 What someone did not do in one scene is not something they do not do.
+
+Look at how many occurrences a rule rests on, and at what they have in common. A scenario packet that lists no exception shows only that none was recorded by then. If the question differs from those occurrences in what is at stake, in who is present or in what is asked of the character, the rule does not decide between response families by itself. Keep the contrary family, and say what would bring it about.
 
 An evidence entry marked `PRESENTATION` describes how the work shows the character, such as a cut or a line of narration. It is not something the character did or knows. `UNRESOLVED` means that the two could not be told apart.
 
@@ -651,7 +678,7 @@ A returned rule may **inform** the picture of the character. To **support a pred
 
 | Mark | Can it support a prediction? | Can it decide between families? |
 |---|---|---|
-| None | Yes, within the permission and distance | Yes |
+| None | Yes, within the permission and distance | Yes, unless the question goes beyond what its occurrences have in common (Section 18.1) |
 | `KNOWLEDGE_NOT_HELD` | No prediction that assumes the knowledge. It may say what would follow if the character learned it. Nor does it show that the character would act otherwise | No |
 | `OUTSIDE_STATED_STATE` | Only as a hypothesis, with a reason from the scenario packet why the mechanism should still hold in this state | No |
 | `NO_TRANSFER_RECORD` | Only as a hypothesis that is argued in the answer: what the two situations share, what differs, a rival reading, and what would count against it (Method Section 11.1) | No |
@@ -814,7 +841,7 @@ Use one header block and a fenced `yaml ucrm` mapping per record or run of short
 
 ## 23. Implementation contract
 
-The [implementation appendix](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md) defines serialization, digests, dated retrieval, packet assembly, result binding, diagnostics and the proposed tools. This release introduces no executable schema, validator, renderer or CI check.
+The [implementation contract](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md) defines serialization, digests, dated retrieval, packet assembly, result binding, diagnostics and the proposed tools. This release introduces no executable schema, validator, renderer or CI check.
 
 For a manual check, follow one claim from a profile paragraph through its records to its evidence. Check its period, qualifications and permission at a named cutoff. Record `MANUAL` as the conformance checker. A structural check cannot decide whether the source supports the wording or the model omitted an important counterexample. Review fidelity separately under Method Section 17 before offering a model as mature.
 
@@ -845,15 +872,15 @@ The adoption default in Section 24 takes effect when this standard reaches `main
 
 | Phase | Delivers | Done when |
 |---|---|---|
-| 1 Governance | Authoring standard, template, synthetic model, worked scenarios, implementation appendix and registration | Reviewed and merged by the owner |
+| 1 Governance | The specification, synthetic model, worked scenarios, design record and registration | Reviewed and merged by the owner |
 | 2 First pilot conversion | One model converted by hand beside its original, as a noncurrent draft | Its costs and losses are reported against the questions below, and the standard is simplified or kept |
-| 3 Schemas and validator | JSON Schemas, `validate_character_model`, `audit_model_provenance`, seeded-defect tests | Every error above is caught by a test, and the synthetic model passes |
+| 3 Schemas and validator | JSON Schemas, `validate_character_model`, `audit_model_provenance`, seeded-defect tests | Every error listed in the [implementation contract](UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md#tools-and-diagnostics) is caught by a test, and the synthetic model passes |
 | 4 Rendering | `render_character_model`, golden files | Two runs on two platforms give identical bytes. The owner may then approve package form as current |
 | 5 Time and context | `resolve_character_state`, `assemble_reconstruction_context` | The cases in Section 10.5 and the closure rules have tests |
 | 6 Further pilots | The other conversions, one at a time, with the serialization experiment in the design record | Independent equivalence review and published results, including negative ones |
 | 7 Further adoption | Project-specific compatibility mappings and any CI enforcement | Separately approved on the pilot evidence |
 
-**The main open question is whether the added structure is worth its cost.** Everything after phase 1 should be judged by it. The first pilot conversion needs no tool, because the single form can be written and retrieved by hand. It comes before any tool, so that the cost is known before anything is built on the format. It should also try two savings that a reviewer proposed: one line that lists every required field for which nothing is recorded, in place of repeated absence markers, and model-level defaults for the evidence fields that rarely vary.
+**The main open question is whether the added structure is worth its cost.** Everything after phase 1 should be judged by it. The first pilot conversion needs no tool, because the single form can be written and retrieved by hand. It comes before any tool, so that the cost is known before anything is built on the format. It should also try a saving that a reviewer proposed: one line that lists every required field for which nothing is recorded, in place of repeated absence markers.
 
 The [pilot procedure](../reports/UCRM_DESIGN_RECORD_2026-12-22.md#11-authoring-and-adoption-amendment) defines the first comparison and its measures. Recommended pilot order. Each step is approved separately, and an unfavorable result at one step is a reason to simplify the standard before the next:
 
@@ -862,7 +889,7 @@ The [pilot procedure](../reports/UCRM_DESIGN_RECORD_2026-12-22.md#11-authoring-a
 3. **Nishikigi Chisato**: behavior that depends on information and on the person, and conditional response families.
 4. **Shibuya Kanon**: audiovisual characterization, rival explanations, developmental continuity and transfer between domains.
 
-The proposed conversions remain unrun. The pilot reports each of these separately, since a gain in one can hide a loss in another:
+The proposed conversions remain unrun. [Three local trials](../reports/UCRM_DESIGN_RECORD_2026-12-22.md#12-three-local-trials) on other characters led to the last amendment before the first merge. The pilot reports each of these separately, since a gain in one can hide a loss in another:
 
 | Question | Measures |
 |---|---|
@@ -893,4 +920,4 @@ The proposed conversions remain unrun. The pilot reports each of these separatel
 
 # Revision history
 
-- **1.0 (2026-12-23):** Initial specification. Amended before its first merge, after external review: complete closure over mandatory links, limits on what a marked rule can support, presentation as evidence, no substantive text outside the digest, results bound to what was delivered, reading by task, and a pilot that measures cost. The pre-merge authoring revision adds a single-form template and complete synthetic model, moves technical contracts into an appendix, and specifies profile extraction, dated selection, permission matching and the adoption default.
+- **1.0 (2026-12-23):** Initial specification. Amended before its first merge, after external review: complete closure over mandatory links, limits on what a marked rule can support, presentation as evidence, no substantive text outside the digest, results bound to what was delivered, reading by task, and a pilot that measures cost. The pre-merge authoring revision adds a single-form template and complete synthetic model, moves technical contracts into an appendix, and specifies profile extraction, dated selection, permission matching and the adoption default. A last pre-merge amendment follows three local trials: shared evidence fields, `explanation_needs`, wording without its own evidence, packets without a rule, the number of occurrences behind a rule, and the audiovisual check.

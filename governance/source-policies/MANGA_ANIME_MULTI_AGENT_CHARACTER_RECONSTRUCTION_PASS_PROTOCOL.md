@@ -37,7 +37,7 @@ A project needs no amendment to become eligible. It adopts the protocol for a ru
 | Responsibility | Governing document, which remains binding |
 |---|---|
 | Model structure, evidence classes, voice, conditioning, confidence and distance, validation records, failure modes | [Generic character reconstruction method](../analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md), or the project's own adapted reconstruction method |
-| Format for newly authored standalone models and native UCRM conformance | [UCRM authoring guide](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md) for authors, [format reference](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_REFERENCE.md) for field requirements, and [implementation appendix](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md) for dated packets and validation |
+| Format for newly authored standalone models and native UCRM conformance | [UCRM authoring guide](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_SPEC.md) for authors, [field reference](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_REFERENCE.md) for field requirements, and [implementation contract](../analytical-methods/UNIFIED_CHARACTER_RECONSTRUCTION_MODEL_IMPLEMENTATION.md) for dated packets and validation |
 | Monograph qualification, coverage, self-containment and fidelity acceptance | [Initiation policy Section 5.5.1](MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md#self-contained-character-monograph-standard) |
 | Independent participation in substantive source readings | [Topology policy Section 4.1](MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading) |
 | Run authorization, atomic units, high-water marks, prospective discipline, recovery | [Continuation policy](MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md) |
@@ -619,7 +619,7 @@ When an instruction omits an element its mode requires (Section 3.1), the agent 
 
 ### v1.2 - 2026-12-23 - Model representation
 
-Sections 1.2 and 9.5 identify the default format for new standalone models and how a pass records a project alternative. Section 7.3 routes reuse of test results for native UCRM models to the implementation appendix.
+Sections 1.2 and 9.5 identify the default format for new standalone models and how a pass records a project alternative. Section 7.3 routes reuse of test results for native UCRM models to the implementation contract.
 
 ### v1.1 - 2026-12-20 - Cross-domain behavioral inference
 
