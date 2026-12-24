@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Saki Ayase: Character Monograph"
 artifact_id: GIMAI_SAKI_CHARACTER_MONOGRAPH
 artifact_type: character_monograph
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -368,7 +368,7 @@ The study [Ordinary Life, Material Conditions and Institutions](../specialists/G
 
 The study [Japanese Voice and Linguistic Characterization](../specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md) examines politeness, names and key words for all persons, with counts and a dated table of address in its section 3.1. The following portrait uses it and adds what concerns her alone. None of the judgments about register has been checked by a native reader.
 
-**The basic voice.** She calls herself 私 (*watashi*), a neutral "I", in speech and in thought. With people of her age she uses plain forms and, above all in V01, short sentences. The endings わ, わよ and かしら, regular with her mother, were not found in lines that are clearly hers (search in the sections she narrates). She was the one who did away with polite speech between Yuta and herself, politely enough: it was unnecessary if it was meant for her sake, but if it was a matter of creed he should do as he pleased 〔V01-004-P120–P128〕. Her favorite words are those of accounts and offices. To adjust, fair, give and take, to disclose, a breach of contract: they make it possible for her to speak of matters for which she has no other words. In August of V03, when she has to explain why she asked about Shiori, she announces like a clerk: 「大丈夫、しっかり開示する。できる」 ("It's all right, I'll disclose it properly. I can") 〔V03-007-P195〕. And a moment later the clerk gives up: 「わからない。……ということにさせて」 ("I don't know. ...Let's leave it at that") 〔V03-007-P199〕.
+**The basic voice.** She calls herself 私 (*watashi*), a neutral "I", in speech and in thought. With people of her age she uses plain forms and, above all in V01, short sentences. Of the endings わ, わよ and かしら, regular with her mother, one was found in a line that is clearly hers, a わよ said to Maaya on the day of the spring equinox 〔V07-017-P44〕 (search in the sections she narrates). She was the one who did away with polite speech between Yuta and herself, politely enough: it was unnecessary if it was meant for her sake, but if it was a matter of creed he should do as he pleased 〔V01-004-P120–P128〕. Her favorite words are those of accounts and offices. To adjust, fair, give and take, to disclose, a breach of contract: they make it possible for her to speak of matters for which she has no other words. In August of V03, when she has to explain why she asked about Shiori, she announces like a clerk: 「大丈夫、しっかり開示する。できる」 ("It's all right, I'll disclose it properly. I can") 〔V03-007-P195〕. And a moment later the clerk gives up: 「わからない。……ということにさせて」 ("I don't know. ...Let's leave it at that") 〔V03-007-P199〕.
 
 **When it costs her something** her sentences break. She puts the polite ending behind a pause: 「浅村くんとふたりで回りたい……です」 ("I want to go round with Asamura-kun, just the two of us... please") 〔V07-010-P481〕, to Maaya, with whom she is otherwise plain; 「私も、同じ気持ち、です」 ("I feel the same way") 〔V18-009-P120〕, to her mother, and she is surprised at herself. The form was not reserved for love. She used it to name her wishes for university at the school interview of V04 〔V04-010-P56〕. It marks sentences for which she will be held responsible. The breaking itself is old: 「は、はい。ごめん、なさい」 ("Y-yes. I'm, sorry") 〔V01-009-P272〕.
 

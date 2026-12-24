@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Akiko: character monograph"
 artifact_id: GIMAI_AKIKO_CHARACTER_MONOGRAPH
 artifact_type: character_monograph
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -183,7 +183,7 @@ She treats him early as someone to whom Saki can be entrusted. She does so in th
 
 She praises him readily, and she also takes weight off him. Before the examinations of January 2022 she tells both that, whatever the result, she and Taichi are already proud of them 〔V13-006-P56〕, and Yuta feels a long-carried fear of disappointing others leave him 〔V13-006-P59–P63〕. She gives the credit to Taichi: she was only imitating him 〔V13-006-P65〕. In April 2022, when he has helped her, she tells him that helping one's parents is not all there is to being adult 〔V14-015-P41〕.
 
-He begins to say 義母さん to her face on March 1, 2022 〔V13-009-P647〕, and calls her 亜季子義母さん in his narration once in December 2021 〔V13-004-P20〕 and regularly from V14 on. On August 7, 2023 he says 亜季子さん while he confesses and argues, and 義母さん when he asks for her consent 〔V18-009-P86、V18-009-P322、V18-009-P467〕. She calls him 悠太くん from beginning to end; a search of the direct speech for his bare name found no line that is hers.
+He begins to say 義母さん to her face on March 1, 2022 〔V13-009-P647〕, and calls her 亜季子義母さん in his narration once in December 2021 〔V13-004-P20〕 and regularly from V14 on. On August 7, 2023 he says 亜季子さん while he confesses and argues, and 義母さん when he asks for her consent 〔V18-009-P86、V18-009-P322、V18-009-P467〕. She calls him 悠太くん from beginning to end; a search of the direct speech for his bare name found it in her mouth only where she repeats how Saki or Taichi calls him 〔V18-009-P141、V18-009-P224、V18-009-P227〕.
 
 ## 12. How she speaks
 
