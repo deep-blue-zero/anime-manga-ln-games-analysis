@@ -46,8 +46,10 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `logh-doc07-rubinsky-section`: LIGHT_NOVEL VOLUME: Doc 07 §III synthesis of his political method, relationships, post-occupation decline and the Fire Festival across the main novels (M01–M10), as a specialist synthesis rather than a modeled reference range.; continuity `legend-of-the-galactic-heroes-original-novels`
   - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled range of the full reference within the Japanese novels (M01–M10, G01–G05): M01-C03 §Ⅰ to M10-C09 §Ⅳ (the Fire Festival and his death). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
 - Reviewed current evidence:
+  - [`logh-doc07-rubinsky` — Doc 07 §III: Adrian Rubinsky as the black fox inside a board he cannot remake](../../series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md#iii-adrian-rubinsky-the-black-fox-inside-a-board-he-cannot-remake)
   - [`macrp-01-full-character-reference` — Full Adrian Rubinsky character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_MODEL_RUBINSKY.md)
 
 <a id="alex-cazellnu"></a>
@@ -222,8 +224,10 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `logh-doc07-dominique-section`: LIGHT_NOVEL VOLUME: Doc 07 §VI synthesis from her M04-C03 introduction to her post-Fire Festival testimony (M10-C10), as a specialist synthesis rather than a modeled reference range.; continuity `legend-of-the-galactic-heroes-original-novels`
   - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): M04-C03 to M10-C10 §Ⅰ. No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
 - Reviewed current evidence:
+  - [`logh-doc07-dominique` — Doc 07 §VI: Dominique Saint-Pierre, gendered access, observation and survival](../../series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md#vi-dominique-saint-pierr%C3%A9-gendered-access-observation-and-survival)
   - [`macrp-01-compact-character-reference` — Compact Dominique Saint-Pierre character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_DOMINIQUE.md)
 
 <a id="dusty-attenborough"></a>
@@ -846,8 +850,10 @@ Reviewed analysis subjects in the `legend-of-the-galactic-heroes` namespace of t
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `logh-doc07-kesselring-section`: LIGHT_NOVEL VOLUME: Doc 07 §IV synthesis from its focal M04-C03 material to his death in the countertrap (M04), as a specialist synthesis rather than a modeled reference range.; continuity `legend-of-the-galactic-heroes-original-novels`
   - `macrp-01-reference-range`: LIGHT_NOVEL VOLUME: Modeled state range of the compact reference within the Japanese novels (M01–M10, G01–G05): M03-C03 to M04-C09 §Ⅱ (death). No adaptation incarnation is covered.; continuity `legend-of-the-galactic-heroes-original-novels`
 - Reviewed current evidence:
+  - [`logh-doc07-kesselring` — Doc 07 §IV: Rupert Kesselring, inherited manipulation and the refusal to remain unofficial](../../series/legend-of-the-galactic-heroes/04%20Specialist%20Synthesis/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md#iv-rupert-kesselring-inherited-manipulation-and-the-refusal-to-remain-unofficial)
   - [`macrp-01-compact-character-reference` — Compact Rupert Kesselring character reference (LOGH-MACRP-01 reference edition)](../../series/legend-of-the-galactic-heroes/06%20Character%20Reconstruction/models/LOGH_COMPACT_MODEL_KESSELRING.md)
 
 <a id="siegfried-kircheis"></a>
