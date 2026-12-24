@@ -11,7 +11,7 @@ do_not_use_as_current_authority: false
 
 # Atlas real-browser check
 
-**Passed on 24 December 2026** for dataset v32 and Atlas v4. The SHA-256 of [the tested file](../interactive/atlas.html) is `6fc07df0791e817f315cded87851b49bac89f51778d6e6a31ea5292253ebff88`. This build adds two new profiles, Elaina and Saya (Wandering Witch), and refits the projection over 147 profiles. It replaces two earlier v32 drafts in the same PR, whose assessments were set aside and redone after review. A changed atlas needs a new check.
+**Passed on 24 December 2026** for dataset v32 and Atlas v4. The SHA-256 of [the tested file](../interactive/atlas.html) is `fb53f3c6ff31618049088f3f8aca9330ec08d263dfb7f990cd0ba243ed6c8667`. This build adds two new profiles, Elaina and Saya (Wandering Witch), and refits the projection over 147 profiles. It replaces three earlier v32 drafts in the same PR, whose scores changed after review. A changed atlas needs a new check.
 
 [The browser test](../scripts/check_atlas_browser.js) opened the local file in headless Chrome for Testing 159 (Chrome/159.0.8154.112) on Linux with Node.js 22.24.0, in the scheduled run's cloud environment. It reported no page or console errors and no requests beyond the file itself. The environment's proxy refused one connection from Chromium's own update service during the run; the page made none. After the test, an agent opened the same file in the same browser build through Playwright, selected Elaina, Saya and Rin Shima in turn, and read each primary panel and its neighbor list. That pass also saw no page error and no outside request.
 
@@ -36,8 +36,8 @@ The release appended two rows. An agent read each primary panel and neighbor lis
 
 | Character | Scores in P A C T R I H order | Regard / structure | Clusters at k = 8, 10, 12 | Nearest neighbors |
 | --- | --- | --- | --- | --- |
-| Elaina (Wandering Witch LN, V01–V08 named chapters) | 7 4 5 2 4 5 4 | 5.5 / 3.5 | 4, 4, 4 | Leen (2.00), Saya (2.65), Aragaki Ayase (3.04), Kushida Kikyō and Kogane Mochiko (3.16) |
-| Saya (Wandering Witch LN, V01–V08) | 7 5 5 3 4 3 3 | 6.0 / 4.0 | 4, 4, 4 | Leen (1.73), Elaina (2.65), Yanami Anna (3.00), Laios (3.46), Reira Serizawa (3.61) |
+| Elaina (Wandering Witch LN, V01–V08 named chapters) | 7 5 5 2 4 5 4 | 6.0 / 3.5 | 4, 4, 4 | Leen (1.73), Saya (2.45), Kogane Mochiko (3.00), Kushida Kikyō (3.32), Aragaki Ayase (3.50) |
+| Saya (Wandering Witch LN, V01–V08) | 7 5 5 3 4 3 3 | 6.0 / 4.0 | 4, 4, 4 | Leen (1.73), Elaina (2.45), Yanami Anna (3.00), Laios (3.46), Reira Serizawa (3.61) |
 
 No profile published earlier changed its cluster label at k = 8, 10 or 12. PCA positions still move slightly because the cohort grew, not because any score changed.
 
