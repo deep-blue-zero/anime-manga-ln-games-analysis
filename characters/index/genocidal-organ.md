@@ -14,20 +14,23 @@ Reviewed analysis subjects in the `genocidal-organ` namespace of the [Character 
 - Entity aliases:
   - _None._
 
-#### Subject: Original novel, bounded comparative ethics
+#### Subject: Original novel
 
 - Analysis subject ID: `genocidal-organ:clavis-shepherd@original-novel`
 - Series: `genocidal-organ`
 - Continuity: `original-novel`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `ETHICS`, `IDEOLOGY`, `DECISION_MAKING`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `late-novel-comparative-study`: OTHER OTHER: Late Part V confrontation and epilogue (GO-U027–GO-U028), with separately attributed retrospective Harmony history used to test the claimed protective outcome. Review covers the comparative analysis, not a complete novel reading or the separate monograph. Later history is not Clavis’s contemporaneous knowledge.; continuity `original-novel`
+  - `whole-novel-monograph-and-model`: OTHER OTHER: Whole-novel development from remembered childhood through the epilogue (GO-U002–GO-U028), in the dedicated G3 monograph and the G5 model's five state envelopes (younger son, bedside surrogate, serving adult, final confrontation, finite retired author). The model's retired cluster is finite replay evidence, not an ordinary postservice repertoire.; continuity `original-novel`
 - Reviewed current evidence:
   - [`comparative-chronology` — Comparative chronology: attributed decisions, motives and limits](../../studies/project-itoh-genocidal-organ-harmony/CHRONOLOGY_AND_CAUSAL_RECONSTRUCTION.md) — **active provisional authority**
   - [`comparative-ethics` — Comparative ethics: protection, imposed harm and responsibility](../../studies/project-itoh-genocidal-organ-harmony/COMPARATIVE_ETHICS_AND_FORM.md) — **active provisional authority**
+  - [`go-clavis-model` — Conditional reconstruction model v1.0: state envelopes, rules C01–C13, relationships and written register](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_CLAVIS_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`go-clavis-monograph` — Monograph: from desired verdict to authored burden](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/GENOCIDAL_ORGAN_CLAVIS_MONOGRAPH.md) — **active provisional authority**
 
 <a id="john-paul"></a>
 
@@ -37,17 +40,20 @@ Reviewed analysis subjects in the `genocidal-organ` namespace of the [Character 
 - Entity aliases:
   - _None._
 
-#### Subject: Original novel, bounded comparative ethics
+#### Subject: Original novel
 
 - Analysis subject ID: `genocidal-organ:john-paul@original-novel`
 - Series: `genocidal-organ`
 - Continuity: `original-novel`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `ETHICS`, `IDEOLOGY`, `DECISION_MAKING`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `late-novel-comparative-study`: OTHER OTHER: Late Part V confrontation (GO-U027) and the legacy of the withheld English grammar in GO-U028, as interpreted in the two-novel comparative study. This is bounded analysis of protective priorities, admitted tradeoffs, grief and political answerability; not a review of the separate whole-novel monograph or primary witness.; continuity `original-novel`
+  - `monograph-and-model-appearances`: OTHER OTHER: Represented appearances from the dossier and Lucia's testimony through his death at the pickup (GO-U006, U009–U010, U013, U016, U021–U022, U026–U027, with the U028 notebook disclosure), in the dedicated G3 monograph; the G5 model covers snapshots J1–J4 (U016, U021–U022, U026–U027-E010) only. No unshown family, discovery or implementation policy is covered.; continuity `original-novel`
 - Reviewed current evidence:
   - [`comparative-chronology` — Comparative chronology: attributed decisions, motives and limits](../../studies/project-itoh-genocidal-organ-harmony/CHRONOLOGY_AND_CAUSAL_RECONSTRUCTION.md) — **active provisional authority**
   - [`comparative-ethics` — Comparative ethics: protection, imposed harm and responsibility](../../studies/project-itoh-genocidal-organ-harmony/COMPARATIVE_ETHICS_AND_FORM.md) — **active provisional authority**
+  - [`go-john-paul-model` — Bounded reconstruction model john_paul-v1: snapshots J1–J4 and rules J-R1–J-R5](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_JOHN_PAUL_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`go-john-paul-monograph` — Monograph: protection and the ownership of atrocity](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/GENOCIDAL_ORGAN_JOHN_PAUL_MONOGRAPH.md) — **active provisional authority**
