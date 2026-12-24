@@ -106,7 +106,7 @@ The warning is just, and the gain is small. Before two people whom she likes she
 
 The opening describes cherry blossoms with borrowed verses and a joke about buried corpses 〔AD-029-P2–P4〕. Then come the phone and 「あたまいたぁ」〔AD-029-P10〕 ("owww, my head"). This fall in tone will serve her as a shelter throughout. Even in her dream of her brother she complains that the scenery is a cliché from a well-known song 〔AD-029-P1305–P1306〕.
 
-The call from her mother has two meanings, of which the reader hears one. 「たまにはお兄ちゃんに会いに来なさいよ」〔AD-029-P60〕 ("come and see your brother once in a while"). He is taken for a living man. She grips the phone, forgets to breathe, and says that she will if she feels like it 〔AD-029-P61–P63〕. Only some five hundred paragraphs later does it become clear that the mother speaks of a grave as one speaks of a person. Shiori's bodily reaction stands in plain view; what she takes for granted she has not told the reader.
+The call from her mother has two meanings, of which the reader hears one. 「たまにはお兄ちゃんに会いに来なさいよ」〔AD-029-P60〕 ("come and see your brother once in a while"). The reader takes him for a living man. She grips the phone, forgets to breathe, and says that she will if she feels like it 〔AD-029-P61–P63〕. Only some five hundred paragraphs later does it become clear that the mother speaks of a grave as one speaks of a person. Shiori's bodily reaction stands in plain view; what she takes for granted she has not told the reader.
 
 ### 5.2 Two friends who are supposed to be easy to read
 

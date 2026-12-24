@@ -188,7 +188,7 @@ Saki, too, decides overnight to join the trip to the pool, and the author says t
 
 ## 7. Where they agree
 
-The table lists agreements that touch one of the claims in the register or one of the person rows in the ledger. None of them raises a degree of confidence.
+The table lists agreements that touch one of the claims in the register or one of the person rows in the ledger. None of them raises the level of confidence.
 
 | Subject | The author | The volumes |
 |---|---|---|
