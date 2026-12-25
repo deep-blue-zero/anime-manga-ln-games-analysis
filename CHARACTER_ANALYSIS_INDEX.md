@@ -26,7 +26,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`days-with-my-stepsister`](characters/index/days-with-my-stepsister.md) | 2 |
 | [`delicious-in-dungeon`](characters/index/delicious-in-dungeon.md) | 4 |
 | [`fx-fighter-kurumi-chan`](characters/index/fx-fighter-kurumi-chan.md) | 8 |
-| [`genocidal-organ`](characters/index/genocidal-organ.md) | 2 |
+| [`genocidal-organ`](characters/index/genocidal-organ.md) | 8 |
 | [`genshin-impact`](characters/index/genshin-impact.md) | 1 |
 | [`girls-band-cry`](characters/index/girls-band-cry.md) | 16 |
 | [`harmony`](characters/index/harmony.md) | 6 |
@@ -98,6 +98,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Alderp](characters/index/konosuba.md#alderp) | Original light-novel continuity, scoped current monograph | `konosuba:alderp@original-light-novel` | アレクセイ・バーネス・アルダープ |
 | [Aldini Takumi](characters/index/shokugeki-no-soma.md#aldini-takumi) | Shokugeki no Soma manga | `shokugeki-no-soma:aldini-takumi@manga` | — |
 | [Alessandra Susu](characters/index/tokyo-7th-sisters.md#alessandra-susu) | Tokyo 7th Sisters game | `tokyo-7th-sisters:alessandra-susu@game` | — |
+| [Alex](characters/index/genocidal-organ.md#alex) | Original novel | `genocidal-organ:alex@original-novel` | アレックス |
 | [Alex Cazellnu](characters/index/legend-of-the-galactic-heroes.md#alex-cazellnu) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:alex-cazellnu@original-novels` | — |
 | [Alexandre Bucock](characters/index/legend-of-the-galactic-heroes.md#alexandre-bucock) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:alexandre-bucock@original-novels` | — |
 | [Alice](characters/index/blue-archive.md#alice) | Blue Archive game | `blue-archive:alice@game` | — |
@@ -489,6 +490,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Lana Colette](characters/index/silent-witch.md#lana-colette) | Silent Witch Japanese light novels | `silent-witch:lana-colette@light-novel` | ラナ・コレット |
 | [Lara](characters/index/sayonara-lara.md#lara) | Television anime continuity | `sayonara-lara:lara@anime` | — |
 | [Leen](characters/index/konosuba.md#leen) | Original light-novel continuity, bounded character study | `konosuba:leen@original-light-novel` | Lean; リーン |
+| [Leland](characters/index/genocidal-organ.md#leland) | Original novel | `genocidal-organ:leland@original-novel` | リーランド |
 | [Leo Millafoden](characters/index/birdie-wing.md#leo-millafoden) | Birdie Wing television anime | `birdie-wing:leo-millafoden@television-anime` | レオ・ミラフォーデン |
 | [Lerche](characters/index/86-eighty-six.md#lerche) | 86 - Eighty-Six original light novels | `86-eighty-six:lerche@original-light-novels` | レルヒェ |
 | [Levi](characters/index/konosuba.md#levi) | Original light-novel continuity, bounded character study | `konosuba:levi@original-light-novel` | Revi; レヴィ |
@@ -505,6 +507,8 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Louis Arneb](characters/index/re-zero.md#louis-arneb) | Re:Zero main light novel | `re-zero:louis-arneb@light-novel` | — |
 | [Louis Mashengo](characters/index/legend-of-the-galactic-heroes.md#louis-mashengo) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:louis-mashengo@original-novels` | — |
 | [Louis Miller](characters/index/silent-witch.md#louis-miller) | Silent Witch Japanese light novels | `silent-witch:louis-miller@light-novel` | 結界の魔術師; ルイス・ミラー |
+| [Lucia Schkroup](characters/index/genocidal-organ.md#lucia-schkroup) | Original novel | `genocidal-organ:lucia-schkroup@original-novel` | ルツィア・シュクロウプ |
+| [Lucius](characters/index/genocidal-organ.md#lucius) | Original novel | `genocidal-organ:lucius@original-novel` | ルーシャス |
 | [Lucky Cyan](characters/index/to-be-hero-x.md#lucky-cyan) | To Be Hero X animated series | `to-be-hero-x:lucky-cyan@animated-series` | — |
 | [Lucy](characters/index/konosuba.md#lucy) | Original light-novel continuity, bounded expanded cohort | `konosuba:lucy@original-light-novel` | ルーシー |
 | [Luna](characters/index/konosuba.md#luna) | Original light-novel continuity, bounded character study | `konosuba:luna@original-light-novel` | ルナ |
@@ -685,6 +689,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Rito Oriya](characters/index/86-eighty-six.md#rito-oriya) | 86 - Eighty-Six original light novels | `86-eighty-six:rito-oriya@original-light-novels` | リト・オリヤ |
 | [Roadside Tranquility Girl (Main 5)](characters/index/konosuba.md#main05-roadside-tranquility-girl) | Original light-novel continuity, bounded character study | `konosuba:main05-roadside-tranquility-girl@original-light-novel` | — |
 | [Robota](characters/index/lycoris-recoil.md#robota) | Lycoris Recoil television anime | `lycoris-recoil:robota@television-anime` | ロボ太 |
+| [Rockwell](characters/index/genocidal-organ.md#rockwell) | Original novel | `genocidal-organ:rockwell@original-novel` | ロックウェル |
 | [Rom](characters/index/re-zero.md#rom) | Re:Zero main light novel | `re-zero:rom@light-novel` | — |
 | [Rosalie Miller](characters/index/silent-witch.md#rosalie-miller) | Silent Witch Japanese light novels | `silent-witch:rosalie-miller@light-novel` | ロザリー・ミラー |
 | [Rosary](characters/index/konosuba.md#rosary) | Original light-novel continuity, bounded expanded cohort | `konosuba:rosary@original-light-novel` | ロザリー |
@@ -853,6 +858,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Wien Margarete](characters/index/love-live-superstar.md#wien-margarete) | Love Live! Superstar!! television anime | `love-live-superstar:wien-margarete@television-anime` | ウィーン・マルガレーテ |
 | [Wildianu](characters/index/silent-witch.md#wildianu) | Silent Witch Japanese light novels | `silent-witch:wildianu@light-novel` | ウィルディアヌ |
 | [Wilhelm van Astrea](characters/index/re-zero.md#wilhelm-van-astrea) | Re:Zero main light novel | `re-zero:wilhelm-van-astrea@light-novel` | ヴィルヘルム・ヴァン・アストレア |
+| [Williams](characters/index/genocidal-organ.md#williams) | Original novel | `genocidal-organ:williams@original-novel` | ウィリアムズ |
 | [Willibald Joachim von Merkatz](characters/index/legend-of-the-galactic-heroes.md#willibald-joachim-von-merkatz) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:willibald-joachim-von-merkatz@original-novels` | — |
 | [Wiz](characters/index/konosuba.md#wiz) | Original light-novel continuity, scoped current monograph | `konosuba:wiz@original-light-novel` | ウィズ |
 | [Wolbach](characters/index/konosuba.md#wolbach) | Original light-novel continuity, scoped current monograph | `konosuba:wolbach@original-light-novel` | ウォルバク |
