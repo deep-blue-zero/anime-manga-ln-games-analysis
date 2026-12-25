@@ -1,9 +1,9 @@
 {
   "schema": "pactrih/projection/v1",
   "generator_version": 1,
-  "dataset_version": "v31",
+  "dataset_version": "v32",
   "atlas_version": "v4",
-  "subjects": 145,
+  "subjects": 147,
   "pca": {
     "method": "sample covariance eigendecomposition; deterministic maximum-pivot Jacobi",
     "axes": [
@@ -19,51 +19,51 @@
     "scaled": false,
     "axes_inverted": false,
     "means": [
-      6.6,
-      5.165517241379,
-      7.062068965517,
-      6.020689655172,
-      6.224137931034,
-      4.765517241379,
-      5.186206896552
+      6.605442176871,
+      5.163265306122,
+      7.034013605442,
+      5.972789115646,
+      6.19387755102,
+      4.755102040816,
+      5.163265306122
     ],
     "eigenvalues": [
-      31.876204499555,
-      14.342822841703,
-      2.659546801871,
-      1.781426020238,
-      0.884270224015,
-      0.483811513008,
-      0.452282084285
+      31.457403708628,
+      14.451270089424,
+      2.630804155096,
+      1.765767136116,
+      0.873216232809,
+      0.486692578283,
+      0.457504752147
     ],
     "components": [
       [
-        -0.424768552298,
-        -0.488622566662,
-        -0.057477171896,
-        0.110723965839,
-        -0.291781892488,
-        0.484200884212,
-        0.495650152195
+        -0.424434823237,
+        -0.488128656226,
+        -0.055882742417,
+        0.113018008261,
+        -0.290222841615,
+        0.484563533839,
+        0.496647187229
       ],
       [
-        0.166654071888,
-        0.096395002058,
-        0.492331035122,
-        0.732821317296,
-        0.308100845724,
-        0.015747955356,
-        0.297226115003
+        0.164390170487,
+        0.098649508928,
+        0.491339530201,
+        0.73208588999,
+        0.31421674986,
+        0.015315281499,
+        0.294810342822
       ]
     ],
     "explained_variance_ratios": [
-      0.607392976712,
-      0.27329884461,
-      0.050676988495,
-      0.033944620139,
-      0.016849544418,
-      0.00921890544,
-      0.008618120187
+      0.603526460888,
+      0.277255045368,
+      0.050473330085,
+      0.033877150202,
+      0.016753102305,
+      0.0093374473,
+      0.008777463851
     ],
     "sign_convention": "largest absolute loading positive; axis-order tie break",
     "coordinate_decimal_places": 6,
@@ -208,7 +208,7 @@
       {
         "left": 133,
         "right": 134,
-        "node": 145,
+        "node": 147,
         "size": 2,
         "sse_increment": [
           0,
@@ -218,7 +218,7 @@
       {
         "left": 56,
         "right": 123,
-        "node": 146,
+        "node": 148,
         "size": 2,
         "sse_increment": [
           0,
@@ -228,7 +228,7 @@
       {
         "left": 142,
         "right": 128,
-        "node": 147,
+        "node": 149,
         "size": 2,
         "sse_increment": [
           0,
@@ -238,7 +238,7 @@
       {
         "left": 94,
         "right": 38,
-        "node": 148,
+        "node": 150,
         "size": 2,
         "sse_increment": [
           1,
@@ -248,7 +248,7 @@
       {
         "left": 40,
         "right": 107,
-        "node": 149,
+        "node": 151,
         "size": 2,
         "sse_increment": [
           1,
@@ -258,7 +258,7 @@
       {
         "left": 55,
         "right": 53,
-        "node": 150,
+        "node": 152,
         "size": 2,
         "sse_increment": [
           1,
@@ -266,9 +266,9 @@
         ]
       },
       {
-        "left": 147,
+        "left": 149,
         "right": 127,
-        "node": 151,
+        "node": 153,
         "size": 3,
         "sse_increment": [
           2,
@@ -276,9 +276,9 @@
         ]
       },
       {
-        "left": 148,
+        "left": 150,
         "right": 39,
-        "node": 152,
+        "node": 154,
         "size": 3,
         "sse_increment": [
           5,
@@ -288,7 +288,7 @@
       {
         "left": 7,
         "right": 1,
-        "node": 153,
+        "node": 155,
         "size": 2,
         "sse_increment": [
           1,
@@ -298,7 +298,7 @@
       {
         "left": 101,
         "right": 17,
-        "node": 154,
+        "node": 156,
         "size": 2,
         "sse_increment": [
           1,
@@ -308,7 +308,7 @@
       {
         "left": 100,
         "right": 105,
-        "node": 155,
+        "node": 157,
         "size": 2,
         "sse_increment": [
           1,
@@ -318,7 +318,7 @@
       {
         "left": 104,
         "right": 110,
-        "node": 156,
+        "node": 158,
         "size": 2,
         "sse_increment": [
           1,
@@ -328,7 +328,7 @@
       {
         "left": 22,
         "right": 88,
-        "node": 157,
+        "node": 159,
         "size": 2,
         "sse_increment": [
           1,
@@ -338,7 +338,7 @@
       {
         "left": 132,
         "right": 51,
-        "node": 158,
+        "node": 160,
         "size": 2,
         "sse_increment": [
           1,
@@ -348,7 +348,7 @@
       {
         "left": 5,
         "right": 4,
-        "node": 159,
+        "node": 161,
         "size": 2,
         "sse_increment": [
           1,
@@ -358,7 +358,7 @@
       {
         "left": 140,
         "right": 15,
-        "node": 160,
+        "node": 162,
         "size": 2,
         "sse_increment": [
           1,
@@ -368,7 +368,7 @@
       {
         "left": 129,
         "right": 124,
-        "node": 161,
+        "node": 163,
         "size": 2,
         "sse_increment": [
           1,
@@ -376,9 +376,9 @@
         ]
       },
       {
-        "left": 161,
+        "left": 163,
         "right": 119,
-        "node": 162,
+        "node": 164,
         "size": 3,
         "sse_increment": [
           1,
@@ -388,7 +388,7 @@
       {
         "left": 23,
         "right": 28,
-        "node": 163,
+        "node": 165,
         "size": 2,
         "sse_increment": [
           1,
@@ -398,7 +398,7 @@
       {
         "left": 117,
         "right": 138,
-        "node": 164,
+        "node": 166,
         "size": 2,
         "sse_increment": [
           3,
@@ -408,7 +408,7 @@
       {
         "left": 139,
         "right": 116,
-        "node": 165,
+        "node": 167,
         "size": 2,
         "sse_increment": [
           3,
@@ -418,7 +418,7 @@
       {
         "left": 11,
         "right": 114,
-        "node": 166,
+        "node": 168,
         "size": 2,
         "sse_increment": [
           3,
@@ -428,7 +428,17 @@
       {
         "left": 37,
         "right": 36,
-        "node": 167,
+        "node": 169,
+        "size": 2,
+        "sse_increment": [
+          3,
+          2
+        ]
+      },
+      {
+        "left": 145,
+        "right": 144,
+        "node": 170,
         "size": 2,
         "sse_increment": [
           3,
@@ -438,7 +448,7 @@
       {
         "left": 57,
         "right": 106,
-        "node": 168,
+        "node": 171,
         "size": 2,
         "sse_increment": [
           3,
@@ -448,7 +458,7 @@
       {
         "left": 82,
         "right": 96,
-        "node": 169,
+        "node": 172,
         "size": 2,
         "sse_increment": [
           3,
@@ -458,7 +468,7 @@
       {
         "left": 29,
         "right": 30,
-        "node": 170,
+        "node": 173,
         "size": 2,
         "sse_increment": [
           3,
@@ -468,7 +478,7 @@
       {
         "left": 84,
         "right": 86,
-        "node": 171,
+        "node": 174,
         "size": 2,
         "sse_increment": [
           3,
@@ -478,7 +488,7 @@
       {
         "left": 0,
         "right": 8,
-        "node": 172,
+        "node": 175,
         "size": 2,
         "sse_increment": [
           3,
@@ -488,7 +498,7 @@
       {
         "left": 143,
         "right": 89,
-        "node": 173,
+        "node": 176,
         "size": 2,
         "sse_increment": [
           3,
@@ -496,29 +506,9 @@
         ]
       },
       {
-        "left": 154,
-        "right": 16,
-        "node": 174,
-        "size": 3,
-        "sse_increment": [
-          5,
-          3
-        ]
-      },
-      {
-        "left": 155,
-        "right": 18,
-        "node": 175,
-        "size": 3,
-        "sse_increment": [
-          5,
-          3
-        ]
-      },
-      {
         "left": 156,
-        "right": 98,
-        "node": 176,
+        "right": 16,
+        "node": 177,
         "size": 3,
         "sse_increment": [
           5,
@@ -526,9 +516,29 @@
         ]
       },
       {
-        "left": 165,
+        "left": 157,
+        "right": 18,
+        "node": 178,
+        "size": 3,
+        "sse_increment": [
+          5,
+          3
+        ]
+      },
+      {
+        "left": 158,
+        "right": 98,
+        "node": 179,
+        "size": 3,
+        "sse_increment": [
+          5,
+          3
+        ]
+      },
+      {
+        "left": 167,
         "right": 60,
-        "node": 177,
+        "node": 180,
         "size": 3,
         "sse_increment": [
           11,
@@ -537,8 +547,8 @@
       },
       {
         "left": 137,
-        "right": 151,
-        "node": 178,
+        "right": 153,
+        "node": 181,
         "size": 4,
         "sse_increment": [
           11,
@@ -546,9 +556,9 @@
         ]
       },
       {
-        "left": 172,
+        "left": 175,
         "right": 3,
-        "node": 179,
+        "node": 182,
         "size": 3,
         "sse_increment": [
           11,
@@ -558,7 +568,7 @@
       {
         "left": 92,
         "right": 103,
-        "node": 180,
+        "node": 183,
         "size": 2,
         "sse_increment": [
           2,
@@ -568,7 +578,7 @@
       {
         "left": 26,
         "right": 25,
-        "node": 181,
+        "node": 184,
         "size": 2,
         "sse_increment": [
           2,
@@ -576,9 +586,9 @@
         ]
       },
       {
-        "left": 145,
+        "left": 147,
         "right": 120,
-        "node": 182,
+        "node": 185,
         "size": 3,
         "sse_increment": [
           2,
@@ -588,7 +598,7 @@
       {
         "left": 125,
         "right": 59,
-        "node": 183,
+        "node": 186,
         "size": 2,
         "sse_increment": [
           2,
@@ -598,7 +608,7 @@
       {
         "left": 78,
         "right": 93,
-        "node": 184,
+        "node": 187,
         "size": 2,
         "sse_increment": [
           2,
@@ -608,7 +618,7 @@
       {
         "left": 80,
         "right": 74,
-        "node": 185,
+        "node": 188,
         "size": 2,
         "sse_increment": [
           2,
@@ -617,8 +627,8 @@
       },
       {
         "left": 121,
-        "right": 146,
-        "node": 186,
+        "right": 148,
+        "node": 189,
         "size": 3,
         "sse_increment": [
           2,
@@ -628,7 +638,7 @@
       {
         "left": 115,
         "right": 46,
-        "node": 187,
+        "node": 190,
         "size": 2,
         "sse_increment": [
           2,
@@ -638,7 +648,7 @@
       {
         "left": 130,
         "right": 131,
-        "node": 188,
+        "node": 191,
         "size": 2,
         "sse_increment": [
           2,
@@ -648,7 +658,7 @@
       {
         "left": 44,
         "right": 112,
-        "node": 189,
+        "node": 192,
         "size": 2,
         "sse_increment": [
           2,
@@ -658,7 +668,7 @@
       {
         "left": 52,
         "right": 122,
-        "node": 190,
+        "node": 193,
         "size": 2,
         "sse_increment": [
           2,
@@ -666,9 +676,9 @@
         ]
       },
       {
-        "left": 149,
+        "left": 151,
         "right": 43,
-        "node": 191,
+        "node": 194,
         "size": 3,
         "sse_increment": [
           13,
@@ -676,9 +686,9 @@
         ]
       },
       {
-        "left": 159,
+        "left": 161,
         "right": 13,
-        "node": 192,
+        "node": 195,
         "size": 3,
         "sse_increment": [
           7,
@@ -686,9 +696,19 @@
         ]
       },
       {
-        "left": 166,
+        "left": 168,
         "right": 12,
-        "node": 193,
+        "node": 196,
+        "size": 3,
+        "sse_increment": [
+          5,
+          2
+        ]
+      },
+      {
+        "left": 170,
+        "right": 146,
+        "node": 197,
         "size": 3,
         "sse_increment": [
           5,
@@ -698,7 +718,7 @@
       {
         "left": 99,
         "right": 97,
-        "node": 194,
+        "node": 198,
         "size": 2,
         "sse_increment": [
           5,
@@ -708,7 +728,7 @@
       {
         "left": 70,
         "right": 69,
-        "node": 195,
+        "node": 199,
         "size": 2,
         "sse_increment": [
           5,
@@ -718,7 +738,7 @@
       {
         "left": 19,
         "right": 20,
-        "node": 196,
+        "node": 200,
         "size": 2,
         "sse_increment": [
           5,
@@ -726,9 +746,9 @@
         ]
       },
       {
-        "left": 188,
+        "left": 191,
         "right": 91,
-        "node": 197,
+        "node": 201,
         "size": 3,
         "sse_increment": [
           8,
@@ -736,9 +756,9 @@
         ]
       },
       {
-        "left": 164,
-        "right": 178,
-        "node": 198,
+        "left": 166,
+        "right": 181,
+        "node": 202,
         "size": 6,
         "sse_increment": [
           17,
@@ -746,9 +766,9 @@
         ]
       },
       {
-        "left": 153,
+        "left": 155,
         "right": 6,
-        "node": 199,
+        "node": 203,
         "size": 3,
         "sse_increment": [
           3,
@@ -758,7 +778,7 @@
       {
         "left": 77,
         "right": 65,
-        "node": 200,
+        "node": 204,
         "size": 2,
         "sse_increment": [
           3,
@@ -768,7 +788,7 @@
       {
         "left": 95,
         "right": 102,
-        "node": 201,
+        "node": 205,
         "size": 2,
         "sse_increment": [
           3,
@@ -778,7 +798,7 @@
       {
         "left": 32,
         "right": 113,
-        "node": 202,
+        "node": 206,
         "size": 2,
         "sse_increment": [
           3,
@@ -786,9 +806,9 @@
         ]
       },
       {
-        "left": 157,
+        "left": 159,
         "right": 85,
-        "node": 203,
+        "node": 207,
         "size": 3,
         "sse_increment": [
           3,
@@ -798,7 +818,7 @@
       {
         "left": 34,
         "right": 87,
-        "node": 204,
+        "node": 208,
         "size": 2,
         "sse_increment": [
           3,
@@ -807,8 +827,8 @@
       },
       {
         "left": 21,
-        "right": 163,
-        "node": 205,
+        "right": 165,
+        "node": 209,
         "size": 3,
         "sse_increment": [
           3,
@@ -816,9 +836,9 @@
         ]
       },
       {
-        "left": 177,
+        "left": 180,
         "right": 136,
-        "node": 206,
+        "node": 210,
         "size": 4,
         "sse_increment": [
           19,
@@ -826,9 +846,9 @@
         ]
       },
       {
-        "left": 167,
+        "left": 169,
         "right": 73,
-        "node": 207,
+        "node": 211,
         "size": 3,
         "sse_increment": [
           19,
@@ -837,8 +857,8 @@
       },
       {
         "left": 2,
-        "right": 173,
-        "node": 208,
+        "right": 176,
+        "node": 212,
         "size": 3,
         "sse_increment": [
           19,
@@ -846,9 +866,9 @@
         ]
       },
       {
-        "left": 187,
+        "left": 190,
         "right": 90,
-        "node": 209,
+        "node": 213,
         "size": 3,
         "sse_increment": [
           10,
@@ -858,7 +878,7 @@
       {
         "left": 109,
         "right": 79,
-        "node": 210,
+        "node": 214,
         "size": 2,
         "sse_increment": [
           7,
@@ -868,7 +888,7 @@
       {
         "left": 49,
         "right": 58,
-        "node": 211,
+        "node": 215,
         "size": 2,
         "sse_increment": [
           7,
@@ -876,9 +896,9 @@
         ]
       },
       {
-        "left": 174,
+        "left": 177,
         "right": 108,
-        "node": 212,
+        "node": 216,
         "size": 4,
         "sse_increment": [
           43,
@@ -886,9 +906,9 @@
         ]
       },
       {
-        "left": 160,
+        "left": 162,
         "right": 141,
-        "node": 213,
+        "node": 217,
         "size": 3,
         "sse_increment": [
           11,
@@ -896,9 +916,9 @@
         ]
       },
       {
-        "left": 185,
+        "left": 188,
         "right": 76,
-        "node": 214,
+        "node": 218,
         "size": 3,
         "sse_increment": [
           4,
@@ -906,9 +926,9 @@
         ]
       },
       {
-        "left": 183,
-        "right": 186,
-        "node": 215,
+        "left": 186,
+        "right": 189,
+        "node": 219,
         "size": 5,
         "sse_increment": [
           22,
@@ -917,8 +937,8 @@
       },
       {
         "left": 41,
-        "right": 184,
-        "node": 216,
+        "right": 187,
+        "node": 220,
         "size": 3,
         "sse_increment": [
           14,
@@ -927,8 +947,8 @@
       },
       {
         "left": 61,
-        "right": 162,
-        "node": 217,
+        "right": 164,
+        "node": 221,
         "size": 4,
         "sse_increment": [
           19,
@@ -936,9 +956,9 @@
         ]
       },
       {
-        "left": 195,
+        "left": 199,
         "right": 72,
-        "node": 218,
+        "node": 222,
         "size": 3,
         "sse_increment": [
           29,
@@ -946,9 +966,9 @@
         ]
       },
       {
-        "left": 192,
+        "left": 195,
         "right": 9,
-        "node": 219,
+        "node": 223,
         "size": 4,
         "sse_increment": [
           59,
@@ -956,9 +976,9 @@
         ]
       },
       {
-        "left": 180,
-        "right": 176,
-        "node": 220,
+        "left": 183,
+        "right": 179,
+        "node": 224,
         "size": 5,
         "sse_increment": [
           74,
@@ -968,7 +988,7 @@
       {
         "left": 50,
         "right": 33,
-        "node": 221,
+        "node": 225,
         "size": 2,
         "sse_increment": [
           5,
@@ -976,9 +996,9 @@
         ]
       },
       {
-        "left": 193,
+        "left": 196,
         "right": 14,
-        "node": 222,
+        "node": 226,
         "size": 4,
         "sse_increment": [
           5,
@@ -986,9 +1006,9 @@
         ]
       },
       {
-        "left": 158,
+        "left": 160,
         "right": 71,
-        "node": 223,
+        "node": 227,
         "size": 3,
         "sse_increment": [
           5,
@@ -996,9 +1016,9 @@
         ]
       },
       {
-        "left": 150,
-        "right": 182,
-        "node": 224,
+        "left": 152,
+        "right": 185,
+        "node": 228,
         "size": 5,
         "sse_increment": [
           51,
@@ -1006,9 +1026,9 @@
         ]
       },
       {
-        "left": 211,
-        "right": 203,
-        "node": 225,
+        "left": 215,
+        "right": 207,
+        "node": 229,
         "size": 5,
         "sse_increment": [
           53,
@@ -1018,7 +1038,7 @@
       {
         "left": 10,
         "right": 47,
-        "node": 226,
+        "node": 230,
         "size": 2,
         "sse_increment": [
           11,
@@ -1026,9 +1046,9 @@
         ]
       },
       {
-        "left": 200,
+        "left": 204,
         "right": 111,
-        "node": 227,
+        "node": 231,
         "size": 3,
         "sse_increment": [
           17,
@@ -1036,9 +1056,9 @@
         ]
       },
       {
-        "left": 201,
+        "left": 205,
         "right": 24,
-        "node": 228,
+        "node": 232,
         "size": 3,
         "sse_increment": [
           17,
@@ -1046,9 +1066,9 @@
         ]
       },
       {
-        "left": 189,
-        "right": 171,
-        "node": 229,
+        "left": 192,
+        "right": 174,
+        "node": 233,
         "size": 4,
         "sse_increment": [
           23,
@@ -1056,9 +1076,9 @@
         ]
       },
       {
-        "left": 208,
+        "left": 212,
         "right": 126,
-        "node": 230,
+        "node": 234,
         "size": 4,
         "sse_increment": [
           35,
@@ -1068,7 +1088,7 @@
       {
         "left": 45,
         "right": 54,
-        "node": 231,
+        "node": 235,
         "size": 2,
         "sse_increment": [
           6,
@@ -1076,9 +1096,9 @@
         ]
       },
       {
-        "left": 206,
-        "right": 213,
-        "node": 232,
+        "left": 210,
+        "right": 217,
+        "node": 236,
         "size": 7,
         "sse_increment": [
           263,
@@ -1086,9 +1106,9 @@
         ]
       },
       {
-        "left": 227,
+        "left": 231,
         "right": 83,
-        "node": 233,
+        "node": 237,
         "size": 4,
         "sse_increment": [
           19,
@@ -1096,9 +1116,9 @@
         ]
       },
       {
-        "left": 198,
-        "right": 217,
-        "node": 234,
+        "left": 202,
+        "right": 221,
+        "node": 238,
         "size": 10,
         "sse_increment": [
           397,
@@ -1106,19 +1126,9 @@
         ]
       },
       {
-        "left": 135,
-        "right": 144,
-        "node": 235,
-        "size": 2,
-        "sse_increment": [
-          53,
-          8
-        ]
-      },
-      {
         "left": 118,
-        "right": 196,
-        "node": 236,
+        "right": 200,
+        "node": 239,
         "size": 3,
         "sse_increment": [
           41,
@@ -1128,7 +1138,7 @@
       {
         "left": 68,
         "right": 67,
-        "node": 237,
+        "node": 240,
         "size": 2,
         "sse_increment": [
           7,
@@ -1136,9 +1146,9 @@
         ]
       },
       {
-        "left": 212,
-        "right": 175,
-        "node": 238,
+        "left": 216,
+        "right": 178,
+        "node": 241,
         "size": 7,
         "sse_increment": [
           85,
@@ -1146,19 +1156,9 @@
         ]
       },
       {
-        "left": 235,
-        "right": 209,
-        "node": 239,
-        "size": 5,
-        "sse_increment": [
-          893,
-          120
-        ]
-      },
-      {
-        "left": 152,
-        "right": 207,
-        "node": 240,
+        "left": 154,
+        "right": 211,
+        "node": 242,
         "size": 6,
         "sse_increment": [
           15,
@@ -1166,9 +1166,19 @@
         ]
       },
       {
-        "left": 210,
+        "left": 135,
+        "right": 213,
+        "node": 243,
+        "size": 4,
+        "sse_increment": [
+          365,
+          48
+        ]
+      },
+      {
+        "left": 214,
         "right": 66,
-        "node": 241,
+        "node": 244,
         "size": 3,
         "sse_increment": [
           47,
@@ -1176,9 +1186,9 @@
         ]
       },
       {
-        "left": 181,
-        "right": 194,
-        "node": 242,
+        "left": 184,
+        "right": 198,
+        "node": 245,
         "size": 4,
         "sse_increment": [
           33,
@@ -1186,9 +1196,9 @@
         ]
       },
       {
-        "left": 221,
-        "right": 204,
-        "node": 243,
+        "left": 225,
+        "right": 208,
+        "node": 246,
         "size": 4,
         "sse_increment": [
           17,
@@ -1196,9 +1206,9 @@
         ]
       },
       {
-        "left": 220,
-        "right": 205,
-        "node": 244,
+        "left": 224,
+        "right": 209,
+        "node": 247,
         "size": 8,
         "sse_increment": [
           341,
@@ -1206,9 +1216,9 @@
         ]
       },
       {
-        "left": 216,
+        "left": 220,
         "right": 62,
-        "node": 245,
+        "node": 248,
         "size": 4,
         "sse_increment": [
           53,
@@ -1216,9 +1226,9 @@
         ]
       },
       {
-        "left": 231,
-        "right": 190,
-        "node": 246,
+        "left": 235,
+        "right": 193,
+        "node": 249,
         "size": 4,
         "sse_increment": [
           9,
@@ -1227,8 +1237,8 @@
       },
       {
         "left": 64,
-        "right": 168,
-        "node": 247,
+        "right": 171,
+        "node": 250,
         "size": 3,
         "sse_increment": [
           55,
@@ -1236,9 +1246,9 @@
         ]
       },
       {
-        "left": 222,
-        "right": 179,
-        "node": 248,
+        "left": 226,
+        "right": 182,
+        "node": 251,
         "size": 7,
         "sse_increment": [
           221,
@@ -1248,7 +1258,7 @@
       {
         "left": 27,
         "right": 35,
-        "node": 249,
+        "node": 252,
         "size": 2,
         "sse_increment": [
           23,
@@ -1256,9 +1266,9 @@
         ]
       },
       {
-        "left": 215,
-        "right": 197,
-        "node": 250,
+        "left": 219,
+        "right": 201,
+        "node": 253,
         "size": 8,
         "sse_increment": [
           179,
@@ -1266,9 +1276,9 @@
         ]
       },
       {
-        "left": 242,
+        "left": 245,
         "right": 81,
-        "node": 251,
+        "node": 254,
         "size": 5,
         "sse_increment": [
           249,
@@ -1276,9 +1286,9 @@
         ]
       },
       {
-        "left": 202,
-        "right": 229,
-        "node": 252,
+        "left": 206,
+        "right": 233,
+        "node": 255,
         "size": 6,
         "sse_increment": [
           151,
@@ -1286,9 +1296,9 @@
         ]
       },
       {
-        "left": 228,
-        "right": 170,
-        "node": 253,
+        "left": 232,
+        "right": 173,
+        "node": 256,
         "size": 5,
         "sse_increment": [
           391,
@@ -1296,9 +1306,9 @@
         ]
       },
       {
-        "left": 234,
-        "right": 232,
-        "node": 254,
+        "left": 238,
+        "right": 236,
+        "node": 257,
         "size": 17,
         "sse_increment": [
           7921,
@@ -1306,9 +1316,9 @@
         ]
       },
       {
-        "left": 230,
-        "right": 169,
-        "node": 255,
+        "left": 234,
+        "right": 172,
+        "node": 258,
         "size": 6,
         "sse_increment": [
           27,
@@ -1316,9 +1326,9 @@
         ]
       },
       {
-        "left": 199,
-        "right": 248,
-        "node": 256,
+        "left": 203,
+        "right": 251,
+        "node": 259,
         "size": 10,
         "sse_increment": [
           502,
@@ -1326,9 +1336,19 @@
         ]
       },
       {
+        "left": 243,
+        "right": 197,
+        "node": 260,
+        "size": 7,
+        "sse_increment": [
+          1615,
+          112
+        ]
+      },
+      {
         "left": 42,
         "right": 75,
-        "node": 257,
+        "node": 261,
         "size": 2,
         "sse_increment": [
           29,
@@ -1336,9 +1356,9 @@
         ]
       },
       {
-        "left": 241,
-        "right": 233,
-        "node": 258,
+        "left": 244,
+        "right": 237,
+        "node": 262,
         "size": 7,
         "sse_increment": [
           305,
@@ -1346,9 +1366,9 @@
         ]
       },
       {
-        "left": 224,
-        "right": 223,
-        "node": 259,
+        "left": 228,
+        "right": 227,
+        "node": 263,
         "size": 8,
         "sse_increment": [
           293,
@@ -1357,8 +1377,8 @@
       },
       {
         "left": 31,
-        "right": 237,
-        "node": 260,
+        "right": 240,
+        "node": 264,
         "size": 3,
         "sse_increment": [
           15,
@@ -1368,7 +1388,7 @@
       {
         "left": 63,
         "right": 48,
-        "node": 261,
+        "node": 265,
         "size": 2,
         "sse_increment": [
           19,
@@ -1376,9 +1396,9 @@
         ]
       },
       {
-        "left": 247,
-        "right": 243,
-        "node": 262,
+        "left": 250,
+        "right": 246,
+        "node": 266,
         "size": 7,
         "sse_increment": [
           803,
@@ -1386,9 +1406,9 @@
         ]
       },
       {
-        "left": 250,
-        "right": 246,
-        "node": 263,
+        "left": 253,
+        "right": 249,
+        "node": 267,
         "size": 12,
         "sse_increment": [
           59,
@@ -1396,9 +1416,9 @@
         ]
       },
       {
-        "left": 255,
-        "right": 226,
-        "node": 264,
+        "left": 258,
+        "right": 230,
+        "node": 268,
         "size": 8,
         "sse_increment": [
           83,
@@ -1406,9 +1426,9 @@
         ]
       },
       {
-        "left": 191,
-        "right": 257,
-        "node": 265,
+        "left": 194,
+        "right": 261,
+        "node": 269,
         "size": 5,
         "sse_increment": [
           637,
@@ -1416,9 +1436,9 @@
         ]
       },
       {
-        "left": 251,
-        "right": 214,
-        "node": 266,
+        "left": 254,
+        "right": 218,
+        "node": 270,
         "size": 8,
         "sse_increment": [
           947,
@@ -1426,9 +1446,9 @@
         ]
       },
       {
-        "left": 265,
-        "right": 245,
-        "node": 267,
+        "left": 269,
+        "right": 248,
+        "node": 271,
         "size": 9,
         "sse_increment": [
           2429,
@@ -1436,9 +1456,9 @@
         ]
       },
       {
-        "left": 262,
-        "right": 258,
-        "node": 268,
+        "left": 266,
+        "right": 262,
+        "node": 272,
         "size": 14,
         "sse_increment": [
           447,
@@ -1446,9 +1466,9 @@
         ]
       },
       {
-        "left": 238,
-        "right": 252,
-        "node": 269,
+        "left": 241,
+        "right": 255,
+        "node": 273,
         "size": 13,
         "sse_increment": [
           2491,
@@ -1456,9 +1476,9 @@
         ]
       },
       {
-        "left": 253,
-        "right": 249,
-        "node": 270,
+        "left": 256,
+        "right": 252,
+        "node": 274,
         "size": 7,
         "sse_increment": [
           2271,
@@ -1466,9 +1486,9 @@
         ]
       },
       {
-        "left": 254,
-        "right": 225,
-        "node": 271,
+        "left": 257,
+        "right": 229,
+        "node": 275,
         "size": 22,
         "sse_increment": [
           31267,
@@ -1476,19 +1496,9 @@
         ]
       },
       {
-        "left": 239,
-        "right": 263,
-        "node": 272,
-        "size": 17,
-        "sse_increment": [
-          9283,
-          255
-        ]
-      },
-      {
-        "left": 260,
-        "right": 236,
-        "node": 273,
+        "left": 264,
+        "right": 239,
+        "node": 276,
         "size": 6,
         "sse_increment": [
           79,
@@ -1496,9 +1506,9 @@
         ]
       },
       {
-        "left": 271,
-        "right": 259,
-        "node": 274,
+        "left": 275,
+        "right": 263,
+        "node": 277,
         "size": 30,
         "sse_increment": [
           27127,
@@ -1506,9 +1516,19 @@
         ]
       },
       {
-        "left": 264,
-        "right": 269,
-        "node": 275,
+        "left": 260,
+        "right": 267,
+        "node": 278,
+        "size": 19,
+        "sse_increment": [
+          17599,
+          399
+        ]
+      },
+      {
+        "left": 268,
+        "right": 273,
+        "node": 279,
         "size": 21,
         "sse_increment": [
           48521,
@@ -1516,9 +1536,9 @@
         ]
       },
       {
-        "left": 256,
-        "right": 219,
-        "node": 276,
+        "left": 259,
+        "right": 223,
+        "node": 280,
         "size": 14,
         "sse_increment": [
           6827,
@@ -1526,9 +1546,9 @@
         ]
       },
       {
-        "left": 266,
-        "right": 270,
-        "node": 277,
+        "left": 270,
+        "right": 274,
+        "node": 281,
         "size": 15,
         "sse_increment": [
           16347,
@@ -1536,9 +1556,9 @@
         ]
       },
       {
-        "left": 261,
-        "right": 218,
-        "node": 278,
+        "left": 265,
+        "right": 222,
+        "node": 282,
         "size": 5,
         "sse_increment": [
           1117,
@@ -1546,9 +1566,9 @@
         ]
       },
       {
-        "left": 277,
-        "right": 273,
-        "node": 279,
+        "left": 281,
+        "right": 276,
+        "node": 283,
         "size": 21,
         "sse_increment": [
           18281,
@@ -1556,9 +1576,9 @@
         ]
       },
       {
-        "left": 244,
-        "right": 275,
-        "node": 280,
+        "left": 247,
+        "right": 279,
+        "node": 284,
         "size": 29,
         "sse_increment": [
           488671,
@@ -1566,9 +1586,9 @@
         ]
       },
       {
-        "left": 240,
-        "right": 268,
-        "node": 281,
+        "left": 242,
+        "right": 272,
+        "node": 285,
         "size": 20,
         "sse_increment": [
           4502,
