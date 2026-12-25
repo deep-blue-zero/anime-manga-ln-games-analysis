@@ -6,6 +6,28 @@ Reviewed analysis subjects in the `genocidal-organ` namespace of the [Character 
 
 ## Reviewed entries
 
+<a id="alex"></a>
+
+### Alex
+
+- Entity ID: `genocidal-organ:alex`
+- Entity aliases:
+  - アレックス (ja, ORIGINAL_SCRIPT) — Source-script form in the admitted Japanese witness GO-JP-EPUB-001, as recorded by the project's actor ledger from GO-U003; the katakana is the reading.
+
+#### Subject: Original novel
+
+- Analysis subject ID: `genocidal-organ:alex@original-novel`
+- Series: `genocidal-organ`
+- Continuity: `original-novel`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `living-repertoire`: OTHER OTHER: Living appearances in GO-U003–GO-U004 and conversations recalled in GO-U005. Dream and survivor representations are excluded as his independent behavior.; continuity `original-novel`
+- Reviewed current evidence:
+  - [`go-alex-model` — Bounded reconstruction model alex-v1: living team and religious-conversation repertoire, rules A-R1–A-R4](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_ALEX_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+
 <a id="clavis-shepherd"></a>
 
 ### Clavis Shepherd
@@ -57,3 +79,115 @@ Reviewed analysis subjects in the `genocidal-organ` namespace of the [Character 
   - [`comparative-ethics` — Comparative ethics: protection, imposed harm and responsibility](../../studies/project-itoh-genocidal-organ-harmony/COMPARATIVE_ETHICS_AND_FORM.md) — **active provisional authority**
   - [`go-john-paul-model` — Bounded reconstruction model john_paul-v1: snapshots J1–J4 and rules J-R1–J-R5](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_JOHN_PAUL_RECONSTRUCTION_MODEL.md) — **active provisional authority**
   - [`go-john-paul-monograph` — Monograph: protection and the ownership of atrocity](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/GENOCIDAL_ORGAN_JOHN_PAUL_MONOGRAPH.md) — **active provisional authority**
+
+<a id="leland"></a>
+
+### Leland
+
+- Entity ID: `genocidal-organ:leland`
+- Entity aliases:
+  - リーランド (ja, ORIGINAL_SCRIPT) — Source-script form in the admitted Japanese witness GO-JP-EPUB-001, as recorded by the project's actor ledger from GO-U003; the katakana is the reading. Link address BlueBoy (ブルーボーイ).
+
+#### Subject: Original novel
+
+- Analysis subject ID: `genocidal-organ:leland@original-novel`
+- Series: `genocidal-organ`
+- Continuity: `original-novel`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `operational-communication`: OTHER OTHER: Team membership, the India preparation and operation, and the rail attack while alive (GO-U003–GO-U022). No home life or comprehensive doctrine is covered.; continuity `original-novel`
+- Reviewed current evidence:
+  - [`go-leland-model` — Bounded reconstruction model leland-v1: snapshots B1–B3 and rules B-R1–B-R4](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_LELAND_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+
+<a id="lucia-schkroup"></a>
+
+### Lucia Schkroup
+
+- Entity ID: `genocidal-organ:lucia-schkroup`
+- Entity aliases:
+  - ルツィア・シュクロウプ (ja, ORIGINAL_SCRIPT) — Source-script form in the admitted Japanese witness GO-JP-EPUB-001, as recorded by the project's actor ledger from GO-U008; the katakana is the reading.
+
+#### Subject: Original novel
+
+- Analysis subject ID: `genocidal-organ:lucia-schkroup@original-novel`
+- Series: `genocidal-organ`
+- Continuity: `original-novel`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `monograph-and-model-appearances`: OTHER OTHER: Teaching in Prague through the Africa arrest demand and death (GO-U008–GO-U027), with the aftermath of her request in GO-U028. The Prague–Africa interval and the onset of her knowledge are unshown.; continuity `original-novel`
+- Reviewed current evidence:
+  - [`go-lucia-model` — Bounded reconstruction model lucia-v1: snapshots L1–L4 and rules L-R1–L-R5](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_LUCIA_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`go-lucia-monograph` — Monograph: chosen obligations and the responsibility to know](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/GENOCIDAL_ORGAN_LUCIA_MONOGRAPH.md) — **active provisional authority**
+
+<a id="lucius"></a>
+
+### Lucius
+
+- Entity ID: `genocidal-organ:lucius`
+- Entity aliases:
+  - ルーシャス (ja, ORIGINAL_SCRIPT) — Source-script form in the admitted Japanese witness GO-JP-EPUB-001, as recorded by the project's actor ledger from GO-U012; the katakana is the reading.
+
+#### Subject: Original novel
+
+- Analysis subject ID: `genocidal-organ:lucius@original-novel`
+- Series: `genocidal-organ`
+- Continuity: `original-novel`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `host-and-captor`: OTHER OTHER: The club conversation (GO-U012) and the custody scene up to the breach (GO-U017). No post-breach fate or full network is covered.; continuity `original-novel`
+- Reviewed current evidence:
+  - [`go-lucius-model` — Bounded reconstruction model lucius-v1: club host and archive-protection roles, rules U-R1–U-R5](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_LUCIUS_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+
+<a id="rockwell"></a>
+
+### Rockwell
+
+- Entity ID: `genocidal-organ:rockwell`
+- Entity aliases:
+  - ロックウェル (ja, ORIGINAL_SCRIPT) — Source-script form in the admitted Japanese witness GO-JP-EPUB-001, as recorded by the project's actor ledger from GO-U006; the katakana is the reading. Attested with the rank 大佐 (Colonel); no given name is supplied.
+
+#### Subject: Original novel
+
+- Analysis subject ID: `genocidal-organ:rockwell@original-novel`
+- Series: `genocidal-organ`
+- Continuity: `original-novel`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `enacted-briefings`: OTHER OTHER: The Pentagon (GO-U006), India (GO-U018) and Africa (GO-U024) briefings. Private motive and terminal orders are not covered.; continuity `original-novel`
+- Reviewed current evidence:
+  - [`go-rockwell-model` — Bounded reconstruction model rockwell-v1: briefing snapshots R1–R3 and rules R-R1–R-R5](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_ROCKWELL_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+
+<a id="williams"></a>
+
+### Williams
+
+- Entity ID: `genocidal-organ:williams`
+- Entity aliases:
+  - ウィリアムズ (ja, ORIGINAL_SCRIPT) — Source-script form in the admitted Japanese witness GO-JP-EPUB-001, as recorded by the project's actor ledger from GO-U002; the katakana is the reading. No given name is supplied.
+
+#### Subject: Original novel
+
+- Analysis subject ID: `genocidal-organ:williams@original-novel`
+- Series: `genocidal-organ`
+- Continuity: `original-novel`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `IDEOLOGY`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `whole-novel-monograph-and-model`: OTHER OTHER: Represented appearances from the Part I aircraft exchange to the terminal confrontation (GO-U002–GO-U027); his death is only reported.; continuity `original-novel`
+- Reviewed current evidence:
+  - [`go-williams-model` — Conditional reconstruction model v1.0: state envelopes, rules W01–W12, relationships and written register](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_WILLIAMS_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`go-williams-monograph` — Monograph: care and the defended world](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/GENOCIDAL_ORGAN_WILLIAMS_MONOGRAPH.md) — **active provisional authority**
