@@ -26,7 +26,9 @@ Reviewed analysis subjects in the `genocidal-organ` namespace of the [Character 
 - Analytical coverage:
   - `living-repertoire`: OTHER OTHER: Living appearances in GO-U003–GO-U004 and conversations recalled in GO-U005. Dream and survivor representations are excluded as his independent behavior.; continuity `original-novel`
 - Reviewed current evidence:
+  - [`go-actor-ledger-g2` — Actor ledger G2 assessment, GO-C012 entry: recipient-conditioned humor, faith and operative conduct; suicide motive excluded](../../series/genocidal-organ/03%20Longitudinal%20Ledgers/GENOCIDAL_ORGAN_ACTOR_RELATIONSHIP_AND_READINESS_LEDGER.md#go-g2-readiness) — **active provisional authority**
   - [`go-alex-model` — Bounded reconstruction model alex-v1: living team and religious-conversation repertoire, rules A-R1–A-R4](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_ALEX_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`go-relationships-synthesis` — Relationship synthesis section: recipient-specific Alex and the limit of knowing his death](../../series/genocidal-organ/05%20Specialist%20Synthesis/GENOCIDAL_ORGAN_RELATIONSHIPS_AND_RESPONSIBILITY.md#alex-and-leland-disclose-different-limits-of-the-team) — **active provisional authority**
 
 <a id="clavis-shepherd"></a>
 
@@ -100,7 +102,9 @@ Reviewed analysis subjects in the `genocidal-organ` namespace of the [Character 
 - Analytical coverage:
   - `operational-communication`: OTHER OTHER: Team membership, the India preparation and operation, and the rail attack while alive (GO-U003–GO-U022). No home life or comprehensive doctrine is covered.; continuity `original-novel`
 - Reviewed current evidence:
+  - [`go-actor-ledger-g2` — Actor ledger G2 assessment, GO-C013 entry: risk, superior-questioning, guard and injury-report decisions](../../series/genocidal-organ/03%20Longitudinal%20Ledgers/GENOCIDAL_ORGAN_ACTOR_RELATIONSHIP_AND_READINESS_LEDGER.md#go-g2-readiness) — **active provisional authority**
   - [`go-leland-model` — Bounded reconstruction model leland-v1: snapshots B1–B3 and rules B-R1–B-R4](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_LELAND_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`go-relationships-synthesis` — Relationship synthesis section: Leland's consultation, tactical warning and terminal replies](../../series/genocidal-organ/05%20Specialist%20Synthesis/GENOCIDAL_ORGAN_RELATIONSHIPS_AND_RESPONSIBILITY.md#alex-and-leland-disclose-different-limits-of-the-team) — **active provisional authority**
 
 <a id="lucia-schkroup"></a>
 
@@ -122,8 +126,10 @@ Reviewed analysis subjects in the `genocidal-organ` namespace of the [Character 
 - Analytical coverage:
   - `monograph-and-model-appearances`: OTHER OTHER: Teaching in Prague through the Africa arrest demand and death (GO-U008–GO-U027), with the aftermath of her request in GO-U028. The Prague–Africa interval and the onset of her knowledge are unshown.; continuity `original-novel`
 - Reviewed current evidence:
+  - [`go-actor-ledger-g2` — Actor ledger G2 assessment, GO-C028 entry: pedagogy, privacy, confession and accountability acts, with unshown intervals](../../series/genocidal-organ/03%20Longitudinal%20Ledgers/GENOCIDAL_ORGAN_ACTOR_RELATIONSHIP_AND_READINESS_LEDGER.md#go-g2-readiness) — **active provisional authority**
   - [`go-lucia-model` — Bounded reconstruction model lucia-v1: snapshots L1–L4 and rules L-R1–L-R5](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_LUCIA_RECONSTRUCTION_MODEL.md) — **active provisional authority**
   - [`go-lucia-monograph` — Monograph: chosen obligations and the responsibility to know](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/GENOCIDAL_ORGAN_LUCIA_MONOGRAPH.md) — **active provisional authority**
+  - [`go-relationships-synthesis` — Relationship synthesis section: Lucia's testimony, reassurance, objection and arrest demand](../../series/genocidal-organ/05%20Specialist%20Synthesis/GENOCIDAL_ORGAN_RELATIONSHIPS_AND_RESPONSIBILITY.md#lucia-speaks-beyond-the-judgment-clavis-wants) — **active provisional authority**
 
 <a id="lucius"></a>
 
@@ -145,7 +151,9 @@ Reviewed analysis subjects in the `genocidal-organ` namespace of the [Character 
 - Analytical coverage:
   - `host-and-captor`: OTHER OTHER: The club conversation (GO-U012) and the custody scene up to the breach (GO-U017). No post-breach fate or full network is covered.; continuity `original-novel`
 - Reviewed current evidence:
+  - [`go-actor-ledger-g2` — Actor ledger G2 assessment, GO-C040 entry: hospitality, archive-protection justification, pain control and reply to Lucia](../../series/genocidal-organ/03%20Longitudinal%20Ledgers/GENOCIDAL_ORGAN_ACTOR_RELATIONSHIP_AND_READINESS_LEDGER.md#go-g2-readiness) — **active provisional authority**
   - [`go-lucius-model` — Bounded reconstruction model lucius-v1: club host and archive-protection roles, rules U-R1–U-R5](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_LUCIUS_RECONSTRUCTION_MODEL.md) — **active provisional authority**
+  - [`go-relationships-synthesis` — Relationship synthesis section: archive protection through surveillance of Lucia, and the pain-command hierarchy](../../series/genocidal-organ/05%20Specialist%20Synthesis/GENOCIDAL_ORGAN_RELATIONSHIPS_AND_RESPONSIBILITY.md#protection-recurs-but-the-people-and-powers-differ) — **active provisional authority**
 
 <a id="rockwell"></a>
 
@@ -167,6 +175,7 @@ Reviewed analysis subjects in the `genocidal-organ` namespace of the [Character 
 - Analytical coverage:
   - `enacted-briefings`: OTHER OTHER: The Pentagon (GO-U006), India (GO-U018) and Africa (GO-U024) briefings. Private motive and terminal orders are not covered.; continuity `original-novel`
 - Reviewed current evidence:
+  - [`go-actor-ledger-g2` — Actor ledger G2 assessment, GO-C021 entry: rebuke, dismissal, task correction, arrest constraints and question handling](../../series/genocidal-organ/03%20Longitudinal%20Ledgers/GENOCIDAL_ORGAN_ACTOR_RELATIONSHIP_AND_READINESS_LEDGER.md#go-g2-readiness) — **active provisional authority**
   - [`go-rockwell-model` — Bounded reconstruction model rockwell-v1: briefing snapshots R1–R3 and rules R-R1–R-R5](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_ROCKWELL_RECONSTRUCTION_MODEL.md) — **active provisional authority**
 
 <a id="williams"></a>
@@ -189,5 +198,7 @@ Reviewed analysis subjects in the `genocidal-organ` namespace of the [Character 
 - Analytical coverage:
   - `whole-novel-monograph-and-model`: OTHER OTHER: Represented appearances from the Part I aircraft exchange to the terminal confrontation (GO-U002–GO-U027); his death is only reported.; continuity `original-novel`
 - Reviewed current evidence:
+  - [`go-actor-ledger-g2` — Actor ledger G2 assessment, GO-C007 entry: domestic, operational, skeptical and terminal-conflict decisions, countercases and limits](../../series/genocidal-organ/03%20Longitudinal%20Ledgers/GENOCIDAL_ORGAN_ACTOR_RELATIONSHIP_AND_READINESS_LEDGER.md#go-g2-readiness) — **active provisional authority**
+  - [`go-relationships-synthesis` — Relationship synthesis section: care, unequal knowledge and terminal rupture with Clavis](../../series/genocidal-organ/05%20Specialist%20Synthesis/GENOCIDAL_ORGAN_RELATIONSHIPS_AND_RESPONSIBILITY.md#friendship-supplies-support-without-mutual-transparency) — **active provisional authority**
   - [`go-williams-model` — Conditional reconstruction model v1.0: state envelopes, rules W01–W12, relationships and written register](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_WILLIAMS_RECONSTRUCTION_MODEL.md) — **active provisional authority**
   - [`go-williams-monograph` — Monograph: care and the defended world](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/GENOCIDAL_ORGAN_WILLIAMS_MONOGRAPH.md) — **active provisional authority**
