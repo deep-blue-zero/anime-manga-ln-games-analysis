@@ -94,9 +94,9 @@ Recorded assessments of subjects in the `maebashi-witches` namespace of the [Cha
 
 - Registry file: [`characters/reconstruction_capabilities/maebashi-witches/yayoi@anime.jsonl`](../reconstruction_capabilities/maebashi-witches/yayoi@anime.jsonl)
 
-<a id="maebashi-witches-yayoi-anime-v2-portrait-model-20261225-01"></a>
+<a id="maebashi-witches-yayoi-anime-v2-portrait-model-20261225-02"></a>
 
-#### Assessment `maebashi-witches-yayoi-anime-v2-portrait-model-20261225-01`
+#### Assessment `maebashi-witches-yayoi-anime-v2-portrait-model-20261225-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `maebashi-witches:yayoi`
