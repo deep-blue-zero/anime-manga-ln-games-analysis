@@ -69,7 +69,7 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 
 - Entity ID: `chainsaw-man:himeno`
 - Entity aliases:
-  - 姫野 (ja, ORIGINAL_SCRIPT) — Script and reading ひめの verified in the project's V02 §15.2 name table at Ch.10 i0064. The Latin name is the project transliteration, not a verified publisher form; the given name is unattested.
+  - 姫野 (ja, ORIGINAL_SCRIPT) — Script and reading ひめの verified in the project's V02 §15.2 name table at Ch.10 i0064. Japanese-source verification is separate from publisher naming: the Latin preferred name Himeno matches VIZ's English form, listed on its August 2022 popularity-poll page (viz.com/blog/posts/chainsaw-man-popularity-poll-results-august-2022), fetched 2026-12-26. Publisher metadata is a naming fact only, not a story witness. The given name is unattested.
 
 #### Subject: Japanese main manga
 
@@ -85,7 +85,7 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 - Reviewed current evidence:
   - [`cm-claim-ledger` — Claim ledger V02–V04: CM-C-0013 with later revisions, and CM-C-0020 on the V03 boundary violation](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
   - [`cm-state-ledger` — State ledger V02–V04: CM-S-0021 and Himeno's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
-  - [`cm-v02-reading` — V02 deep reading: Himeno's debut, Ghost contract, kinship with Aki and dead-partner history](../../series/chainsaw-man/readings/CM_JP_V02_READING.md)
+  - [`cm-v02-reading` — V02 deep reading: Himeno's debut, Ghost contract, mentor and partner tie with Aki, and dead-partner history](../../series/chainsaw-man/readings/CM_JP_V02_READING.md)
   - [`cm-v03-reading` — V03 deep reading: the intoxicated boundary violation against Denji, sober friendship and self-sacrifice](../../series/chainsaw-man/readings/CM_JP_V03_READING.md)
   - [`cm-v04-reading` — V04 deep reading: posthumous letters and the Ghost turned against Aki](../../series/chainsaw-man/readings/CM_JP_V04_READING.md)
   - [`cm-voice-register` — Voice register V02–V04: CM-L-0013, 0018, 0028, Himeno](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
@@ -96,7 +96,7 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 
 - Entity ID: `chainsaw-man:kishibe`
 - Entity aliases:
-  - 岸辺 (ja, ORIGINAL_SCRIPT) — Script and reading きしべ verified in the project's V04 name records at Ch.34 i0171. The Latin name is the project transliteration, not a verified publisher form; the given name is unattested.
+  - 岸辺 (ja, ORIGINAL_SCRIPT) — Script and reading きしべ verified in the project's V04 name records at Ch.34 i0171. Japanese-source verification is separate from publisher naming: the Latin preferred name Kishibe matches VIZ's English form, listed on its August 2022 popularity-poll page (viz.com/blog/posts/chainsaw-man-popularity-poll-results-august-2022), fetched 2026-12-26. Publisher metadata is a naming fact only, not a story witness. The given name is unattested.
 
 #### Subject: Japanese main manga
 
@@ -123,8 +123,8 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 
 - Entity ID: `chainsaw-man:kobeni-higashiyama`
 - Entity aliases:
-  - コベニ (ja, ORIGINAL_SCRIPT) — Given name alone, attested in katakana at Ch.14 i0139.
-  - 東山コベニ (ja, ORIGINAL_SCRIPT) — Script and reading ひがしやま コベニ verified in the project's V03 §15.2 name table at Ch.20 i0081. The Latin form in given-name-first order is a project transliteration, not a verified publisher form.
+  - コベニ (ja, ORIGINAL_SCRIPT) — Given name alone, attested in katakana at Ch.14 i0139. The Latin form Kobeni matches VIZ's English form, listed on its August 2022 popularity-poll page (viz.com/blog/posts/chainsaw-man-popularity-poll-results-august-2022), fetched 2026-12-26. Publisher metadata is a naming fact only, not a story witness.
+  - 東山コベニ (ja, ORIGINAL_SCRIPT) — Script and reading ひがしやま コベニ verified in the project's V03 §15.2 name table at Ch.20 i0081. The Latin full name in given-name-first order matches Good Smile Company's licensed anime product page (goodsmile.info/en/product/13623), fetched 2026-12-26. That page supports the spelling and order only; it is not a VIZ form for the manga, and no adaptation evidence is admitted.
   - Higashiyama Kobeni (ja-latn, TRANSLITERATION) — Project transliteration in family-name-first order.
 
 #### Subject: Japanese main manga
