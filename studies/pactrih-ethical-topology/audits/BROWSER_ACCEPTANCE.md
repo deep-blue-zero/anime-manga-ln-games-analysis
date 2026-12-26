@@ -11,7 +11,7 @@ do_not_use_as_current_authority: false
 
 # Atlas real-browser check
 
-**Passed on 26 December 2026** for dataset v33 and Atlas v4. The SHA-256 of [the tested file](../interactive/atlas.html) is `028556ae4b6ff476299609bb4ae4a78037d18e9fc1997802915cc8a1bd701dba`. This build adds two new profiles, Asumi Ogasawara and Momo Adachi, publishes a reviewed successor for the inherited Kōenji Rokusuke, and refits the projection over 149 profiles. A changed atlas needs a new check.
+**Passed on 26 December 2026** for dataset v33 and Atlas v4. The SHA-256 of [the tested file](../interactive/atlas.html) is `9db1c966248005bc04a3179ac24146ab4efae537c10249247ae8420e4b6652e1`. This build adds two new profiles, Asumi Ogasawara and Momo Adachi, publishes a reviewed successor for the inherited Kōenji Rokusuke, and refits the projection over 149 profiles. A changed atlas needs a new check.
 
 [The browser test](../scripts/check_atlas_browser.js) opened the local file in headless Chrome for Testing 159 (Chrome/159.0.8154.112) on Linux with Node.js 22.24.0, in the scheduled run's cloud environment. It reported no page or console errors and no requests beyond the file itself. The environment's proxy refused one connection from Chromium's own update service during the run; the page made none. After the test, an agent opened the same file in the same browser build through Playwright, selected the three profiles of this release, the six earlier inherited reviews and X (To Be Hero X) in turn, and read each primary panel and its neighbor list. That pass also saw no page error and no outside request.
 

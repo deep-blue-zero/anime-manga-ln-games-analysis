@@ -44,8 +44,8 @@ BASELINE_PINS = {
 }
 PINS = {
     "data/inherited_successors.json": (4756, "6ff4b5b6d6c22c3537f9c592c9ca3a042a2bdfb81e45cdef97b1a923908256d1"),
-    "data/pactrih_scores.csv": (22106, "f9b705fdf9ea22ec19ee357bee09f0a4a38e388a0c4bf326599eaec38c2ef056"),
-    "interactive/atlas.html": (50813, "028556ae4b6ff476299609bb4ae4a78037d18e9fc1997802915cc8a1bd701dba"),
+    "data/pactrih_scores.csv": (22106, "e1413bf54b7f4a98af53228a747054eb7402dce57ad7bc627b95a0731a17a2ae"),
+    "interactive/atlas.html": (50813, "9db1c966248005bc04a3179ac24146ab4efae537c10249247ae8420e4b6652e1"),
     "audits/projection_metadata.json": (28057, "2ab2c3ffc45112b6238d1f4d26a117228d46017be5019450bb7e5ce9ec500e3d"),
     "data/atlas_reference.json": (10689, "f408ee7eb38a4b4660963b4bf762a46f3c6ea5b08c2318cd454aab85a3b5e7f7"),
 }
