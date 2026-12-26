@@ -3,14 +3,14 @@ title: "Overlord — Current state and corpus map"
 artifact_id: OVL_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: overlord
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: OVL-INITIAL
-authority_scope: "Accepted INITIAL foundation, C1-verified V01–V16 witness inventory, and active continuous_sequential run OVL-RUN-20261226-V01-V16"
-source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 (OVL-JP-V01-W01 through OVL-JP-V16-W01) C1 byte-verified; 0/16 volumes closed (V01 authorized next)"
+authority_scope: "Accepted INITIAL foundation, C1-verified V01–V16 witness inventory, and active continuous_sequential run OVL-RUN-20261226-V01-V16 (V01 closed; OVL_CP01 next prior to V02)"
+source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 (OVL-JP-V01-W01 through OVL-JP-V16-W01) C1 byte-verified; 1/16 volumes closed (V01); V02 authorized next"
 canonical_home: series/overlord/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-26
@@ -31,15 +31,15 @@ project_initialization:
     - OVL_COMMAND_AND_WORLD_LEDGER.md
     - OVL_DISCLOSURE_AND_CLAIM_LEDGER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: V01
+  next_permitted_operation: V02
 sequential_execution:
   run_id: OVL-RUN-20261226-V01-V16
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V16
-  committed_high_water_mark: NONE
-  next_candidate_operation: V01
+  committed_high_water_mark: V01
+  next_candidate_operation: V02
   confirmation_between_units: false
   run_state: active
 supplemental_execution:
@@ -52,14 +52,14 @@ execution_profile:
   inspection_lanes: [TEXT, STILL_IMAGE]
   filesystem_read: VERIFIED
   image_inspection: VERIFIED
-  role_configuration_status: VERIFIED_READY_FOR_V01
+  role_configuration_status: VERIFIED_ACTIVE
 ---
 
 # Overlord — Current state and corpus map
 
 Canonical root and continuing branch: `series/overlord`. **オーバーロード** is the Japanese collected light-novel series by 丸山くがね, with illustrations by so-bin. This route covers sixteen C1-verified Japanese KADOKAWA collected prose witnesses (`OVL-JP-V01-W01` through `OVL-JP-V16-W01`). The original web novel, translations/alternate editions, anime, manga, games, audio dramas, side novels, supplemental fiction not separately admitted, marketing, fan lore and external power-scaling are explicitly excluded.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Prior to activation, the sequential analysis lock remained closed until independent C0 foundation review (`OVL-GR-0001`) and C1 witness, component, locator and lane-capability verification (`OVL-GR-0002`) completed on 2026-12-26. Owner-authorized run **`OVL-RUN-20261226-V01-V16`** (`mode: continuous_sequential`, `unit_type: volume`, `authorized_start: V01`, `terminal_boundary: V16`, `confirmation_between_units: false`) is **active** with `committed_high_water_mark: NONE` (`0/16` volumes closed) and `next_permitted_operation` / `next_candidate_operation`: **`V01`** (`OVL-JP-V01-W01`). Supplemental narrative admission remains closed (`CLOSED_AWAITING_COMPONENT_ADMISSION`; `other_narrative_admission: NOT_AUTHORIZED`). No extension beyond `V16`, no character monograph authorship, no full-series synthesis, no global capability grade and no PACTRIH score are authorized under this run.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Prior to activation, the sequential analysis lock remained closed until independent C0 foundation review (`OVL-GR-0001`) and C1 witness, component, locator and lane-capability verification (`OVL-GR-0002`) completed on 2026-12-26. Owner-authorized run **`OVL-RUN-20261226-V01-V16`** (`mode: continuous_sequential`, `unit_type: volume`, `authorized_start: V01`, `terminal_boundary: V16`, `confirmation_between_units: false`) is **active** with `committed_high_water_mark: V01` (`1/16` volumes closed), mandatory post-`V01` longitudinal reconciliation (`OVL_CP01`) next prior to `V02`, and `next_permitted_operation` / `next_candidate_operation`: **`V02`** (`OVL-JP-V02-W01`). Supplemental narrative admission remains closed (`CLOSED_AWAITING_COMPONENT_ADMISSION`; `other_narrative_admission: NOT_AUTHORIZED`). No extension beyond `V16`, no character monograph authorship, no full-series synthesis, no global capability grade and no PACTRIH score are authorized under this run.
 
 The opening publisher premise gives the design one question: which expectations carried out of a game still explain what happens once Momonga is in an unfamiliar world? Across the supplied length, keep an account of orders, decisions and effects beside the knowledge available to the people interpreting them. Upper/lower pairs (`V05`/`V06`, `V12`/`V13`, `V15`/`V16`) are preserved as separate atomic volume witnesses with independent entering/exit freezes and closeout; no lower-part reading opens before its upper part closes.
 
@@ -87,6 +87,6 @@ Read the [governing method](OVL_ANALYTICAL_METHOD.md) and [synthesis architectur
 
 | Unit | Witness | Coverage & canonical reading | Transaction / Checkpoint |
 | --- | --- | --- | --- |
-| *(None closed yet)* | `OVL-JP-V01-W01` authorized next | Pending `OVL_V01_ENTERING_STATE.md` and `OVL_V01_DEEP_READING.md` | `OVL-GR-0001`, `OVL-GR-0002` complete; `OVL-TX-0001` next |
+| `V01` | `OVL-JP-V01-W01` (`オーバーロード1 不死者の王`) | `3,910 / 3,910` prose paragraphs (`S09`–`S27`), `12 / 12` in-narrative plates, inline gaiji, segregated post-freeze paratext (`S01`–`S04`, `S06`, `S28`–`S33`, `S35`); [V01 deep reading](readings/OVL_V01_DEEP_READING.md) | `OVL-TX-0001` closed; [V01 entering state](checkpoints/OVL_V01_ENTERING_STATE.md), [V01 unit checkpoint](checkpoints/OVL_V01_CHECKPOINT.md) (`ACCEPT`, `6/6` §15.6 `PASS`); `OVL_CP01` next |
 
 Future plot-bearing readings open with a clearly labeled **Current-unit story synopsis** near the front, finalized after prospective captures freeze. Resume from this entrypoint, the governing pair and live ledgers. The [local routing descriptor](.repository/series-registry.json) supplies catalog inputs; repository housekeeping owns global catalogs.
