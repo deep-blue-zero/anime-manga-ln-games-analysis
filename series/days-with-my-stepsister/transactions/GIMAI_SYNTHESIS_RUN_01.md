@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Synthesis run GIMAI-SYN-01"
 artifact_id: GIMAI_SYNTHESIS_RUN_01
 artifact_type: transaction_record
-version: "0.10"
+version: "1.0"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -17,7 +17,7 @@ do_not_use_as_literary_evidence: true
 
 # Synthesis run GIMAI-SYN-01
 
-The owner authorized this run by a written assignment on 2026-12-24. It turns the closed sequential corpus into an audit of the evidence, specialist studies, character monographs, relationship studies, a full synthesis and operational models. It admits no source, reopens no volume and does not move the high-water mark, which stays V18. The sequential runs `GIMAI-RUN-01` and `GIMAI-RUN-02` are completed.
+**Completed on 26 December 2026.** The owner authorized this run by a written assignment on 2026-12-24. It turns the closed sequential corpus into an audit of the evidence, specialist studies, character monographs, relationship studies, a full synthesis and operational models. It admits no source, reopens no volume and does not move the high-water mark, which stays V18. The sequential runs `GIMAI-RUN-01` and `GIMAI-RUN-02` are completed.
 
 ## Evidence basis
 
@@ -91,7 +91,9 @@ The original version numbers in the table document the first acceptance. For the
 | VI | Models: [Yuta](../reconstruction/GIMAI_MODEL_YUTA.md), [Saki](../reconstruction/GIMAI_MODEL_SAKI.md), [Akiko](../reconstruction/GIMAI_MODEL_AKIKO.md), [Taichi](../reconstruction/GIMAI_MODEL_TAICHI.md) | ACCEPTED | Version 1.2 each, 2026-12-24 ([tests](GIMAI_SYN_REVIEW_PHASE_VI.md)) |
 | I–VI | GPT review and amendments | ACCEPTED | 26 December. Four amended models at version 1.3, their cases in [phase VI](GIMAI_SYN_REVIEW_PHASE_VI.md), no prospective test |
 | VI | Follow-up amendments | ACCEPTED | 26 December. [Ledgers, portraits, studies and the V10 supplement](GIMAI_SYN_REVIEW_PHASE_VI.md#evidence-changes-arising-from-phase-vi). [Four earlier models](GIMAI_SYN_REVIEW_PHASE_VI.md#information-available-to-the-four-earlier-models) at 1.4 |
-| VI | Maaya, Maru and Shiori | IN_REVIEW | Individual applications and source reviews done. Check the final records and decisions together before publication |
+| VI | [Maaya Narasaka](../reconstruction/GIMAI_MODEL_MAAYA.md) | ACCEPTED | 1.3, 26 December 2026. [Applications](GIMAI_SYN_MODEL_MAAYA_CASES.md) and [decision](GIMAI_SYN_REVIEW_PHASE_VI.md#tests-of-the-three-remaining-models) |
+| VI | [Tomokazu Maru](../reconstruction/GIMAI_MODEL_MARU.md) | ACCEPTED | 1.2, 26 December 2026. [Applications](GIMAI_SYN_MODEL_MARU_CASES.md) and [decision](GIMAI_SYN_REVIEW_PHASE_VI.md#tests-of-the-three-remaining-models) |
+| VI | [Shiori Yomiuri](../reconstruction/GIMAI_MODEL_SHIORI.md) | ACCEPTED | 1.2, 26 December 2026. [Applications](GIMAI_SYN_MODEL_SHIORI_CASES.md) and [decision](GIMAI_SYN_REVIEW_PHASE_VI.md#tests-of-the-three-remaining-models) |
 
 ## Deviations from the assignment
 
@@ -100,8 +102,22 @@ The original version numbers in the table document the first acceptance. For the
 | 2026-12-24 | Seventeen monographs in place of fourteen, and thirty-four artifacts in place of thirty-one | The audit and its review raised Kyoka, Yoshida and Nakamura ([decision](GIMAI_SYN_REVIEW_PHASE_I.md#qualification)) |
 | 2026-12-24 | The row histories of the claim register and the chronology ledger were divided from them | Size limit of the repository; the owner agreed |
 
+## Closeout on 26 December 2026
+
+**COMPLETED at the V18 boundary.** The accepted plan comprises 34 analytical publications, plus the readiness audit and its supporting records. All four specialist studies, seventeen monographs, five relationship studies, the synthesis and seven models have decisions. No commissioned artifact is deferred. The [entrypoint](../CURRENT_STATE_AND_CORPUS_MAP.md) links the accepted texts. Treat earlier decisions in this record and the phase records as applying to the versions named there. In case of a difference the later dated correction controls.
+
+**Evidence deferrals.** The [qualification table](../GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#monograph-qualification) retains 17 COMPLETE_AT_BOUNDARY and 11 DEFERRED_EVIDENCE decisions. The latter concern Keisuke Shinjo, Yuta’s birth mother, Fumiya Ito, Yume Higashide, Torigoe, Shigemichi Mori, Aizawa, Chiharu Oyama, Ryoko Sato, Yuka Makihara and Akari Asamura. The table specifies what evidence could reopen each question. Yume’s work with Saki, for example, remains usable in that context. These deferrals do not leave a commissioned portrait incomplete.
+
+| Checkpoint | Decision |
+|---|---|
+| Supplementary audit | GPT audit records at `477e1986c91e2fb69d46f5f52ee2fd1bf46540ef`. Corrections and G-14 at `4874b99c8e645996cadd77f87b808ab2e0ce62df`. This is the shared starting snapshot for the subsequent models. The historical snapshot at the top remains fixed. |
+| Subsequent evidence | `ec4642b5f0dbe34ff946db302db3cef9fc074d7f` incorporates the [phase VI corrections](GIMAI_SYN_REVIEW_PHASE_VI.md#evidence-changes-arising-from-phase-vi). Use ledgers 1.2, the histories with 5,069 entries and the [V10 supplement](../audits/GIMAI_GPT_READING_ERRATA.md#phase-vi-addendum-to-v1006) with the earlier errata. All 747 row identifiers and 58 forecast outcomes remain in place. |
+| Takeover | The new publication of Maaya 1.3 preserves Claude’s unaccepted 1.0 contribution. Maru 1.2 and Shiori 1.2 are new GPT work. The lead revised the drafts after two rounds and reconciled the results. The [phase VI decision](GIMAI_SYN_REVIEW_PHASE_VI.md#tests-of-the-three-remaining-models) records the three authors, three source reviewers, 13 separate respondent sessions and independent checks of the evidence and records. The four earlier models stand at 1.4. |
+| Tests | Preserve the historical 86 and the independent 40 on the four earlier subjects separately. For the three remaining subjects preserve 66 questions, 148 answers and 150 judgments, including 16 parts without a source outcome. The earlier private Maaya review is distinct again. No regrading, independent prospective test or general capability assessment. |
+| Limits | The analysis stops with these witnesses. Some knowledge, motive, address and timing questions remain open. No human reading of the Japanese or native calibration of register is claimed. No authority for a future book, new assessment, global index update or different model format follows from this decision. |
+
 ## Resuming
 
-At the evidence checkpoint of 26 December the run is active. Input for the three remaining models was the accepted audit increment `4874b99c8e645996cadd77f87b808ab2e0ce62df`. The revised ledgers at 1.2 and the V10 supplement qualify that snapshot. The earlier four models now stand at 1.4. The three new authors and three separate source reviewers have completed two rounds of retrospective applications and a return to the Japanese. The lead owns reconciliation and issue of the three final texts and their registers. Preserve the sealed questions, answer order, distinct input versions and original judgments. Resume with that reconciliation and phase VI closeout. No further sequential operation. The owner hold remains in force.
+Analytical work under this commission ends here. At publication the continuing branch is `series/days-with-my-stepsister` and [pull request 1080](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1080) is a draft on explicit owner hold. A completed run changes neither that hold nor the integration status. The publication checkpoint is the commit adding this closeout and the three models together. Check the remote head, the latest comments and the Repository integration audit for that exact head, including any housekeeping successor. Preserve intervening commits. Do not infer owner approval from a successful check.
 
-An interrupted run resumes from the table above and from the last commit on `series/days-with-my-stepsister` that changes this file. Working files, briefs and unreviewed drafts stay outside Git.
+For a correction, resume from the current branch and the [gate register](../GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#gate-decisions). Read the named passage in the locked witness and the relevant entry in the audit, errata, phase record and live ledger before deciding what depends on it. Carry superseded cells into history. Retain the test versions and issue a new decision where a change affects use. No further sequential operation is scheduled. The high-water mark remains V18. Source files, extraction products, private input packets and unaccepted drafts remain outside the repository.

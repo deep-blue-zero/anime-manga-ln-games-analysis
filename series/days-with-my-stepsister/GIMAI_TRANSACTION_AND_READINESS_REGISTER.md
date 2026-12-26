@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Transaction and Readiness Register"
 artifact_id: GIMAI_TRANSACTION_AND_READINESS_REGISTER
 artifact_type: transaction_and_readiness_register
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -49,6 +49,8 @@ do_not_use_as_literary_evidence: true
 | G-12 | 2026-12-24 | Phase V of GIMAI-SYN-01 closed: the full series synthesis is accepted after two independent [reviews](transactions/GIMAI_SYN_REVIEW_PHASE_V.md), revision, recheck and a search of its absolute statements | Coordinator, on the reviewers' judgment |
 | G-13 | 2026-12-26 | Continue the existing draft under GPT/Codex for cross-model audit, correction and the remaining synthesis work. Maintain the admission boundary, high-water mark and owner hold | Owner’s takeover assignment, [run record](transactions/GIMAI_SYNTHESIS_RUN_01.md) |
 | G-14 | 2026-12-26 | Accept the supplementary [audit gate](audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md#assessment) and the revised evidence basis after independent challenge. Retain the frozen sequence with explicit errata. Amend the four specialist studies, seventeen portraits, five ties, full synthesis and four earlier models with their original credits | GPT lead on the independent rechecks, the [publication review](audits/GIMAI_GPT_PUBLICATION_REVIEW.md) and the six phase receipts. Three model gates remain |
+| G-15 | 2026-12-26 | Accept [phase VI](transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#phase-vi-close) for all seven models with the stated limits. Accept the consequential revisions to studies and ledgers, the V10 addendum and the four earlier models at 1.4 | [Evidence decisions](transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#evidence-changes-arising-from-phase-vi) and [new applications](transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#tests-of-the-three-remaining-models). Three independent source reviewers, revised rules and a separate check of the applications. All tests retrospective |
+| G-16 | 2026-12-26 | Close GIMAI-SYN-01 at V18 with 34 analytical publications accepted within scope. No further source admission, sequential operation or assessment. Draft and owner hold continue | GPT lead on the [run closeout](transactions/GIMAI_SYNTHESIS_RUN_01.md#closeout-on-26-december-2026), after G-14 and G-15. The integration decision remains with the owner |
 
 ## Coordinator exposure at bootstrap
 
@@ -157,4 +159,4 @@ The earlier versions are those of commit `aa2cd8f56db10adada0fa510fbabf0e61c289f
 
 ## Later stages
 
-Specialists, monographs, reconstruction material and full synthesis were not part of the reading runs. They are the work of [GIMAI-SYN-01](transactions/GIMAI_SYNTHESIS_RUN_01.md), whose record holds their state.
+Specialists, monographs, reconstruction material and full synthesis were not part of the reading runs. They belong to [GIMAI-SYN-01](transactions/GIMAI_SYNTHESIS_RUN_01.md), completed on 26 December 2026. See G-14 through G-16 for the audit, remaining models and closeout.

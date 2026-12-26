@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Current State and Corpus Map"
 artifact_id: GIMAI_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -43,7 +43,7 @@ sequential_execution:
 synthesis_execution:
   run_id: GIMAI-SYN-01
   record: transactions/GIMAI_SYNTHESIS_RUN_01.md
-  run_state: active
+  run_state: completed
   source_admission: none
 recommended_reasoning_class: DEEP_SYNTHESIS
 do_not_use_as_literary_evidence: true
@@ -56,7 +56,7 @@ Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/da
 
 **SEQUENTIAL_ANALYSIS_LOCK = OPEN; no sequential run is active.** The last one, `GIMAI-RUN-02`, was an editorial repair only and is completed. The owner authorized it on 2026-12-23 to take the first person out of the twenty-one accepted readings. It read no source, admitted no new unit and changed no claim; its bounds V01 to V18 name the readings it reworded, together with the two side stories and the creator commentary ([record](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#editorial-repair-register-of-the-readings)).
 
-**The synthesis run GIMAI-SYN-01 is active.** The owner authorized it on 24 December 2026. The original [readiness audit](audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md) passed that day. The [independent cross-model audit](audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md) passed on 26 December with corrections and stated limits. The four studies, seventeen portraits, five relationship studies, full synthesis and four incoming models remain credited to Claude, with GPT amendments. The remaining models are Maaya, Maru and Shiori. The [run record](transactions/GIMAI_SYNTHESIS_RUN_01.md) gives the transfer, evidence basis, amended versions and gates. It admits no source and leaves the high-water mark in place.
+**The synthesis run GIMAI-SYN-01 is completed.** The owner authorized it on 24 December 2026. The original [readiness audit](audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md) passed that day. The [independent cross-model audit](audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md) passed on 26 December with corrections and stated limits. The four studies, seventeen portraits, five relationship studies, full synthesis and four incoming models remain credited to Claude, with GPT amendments. GPT completed Maaya from Claude’s unpublished draft and wrote Maru and Shiori. All 34 analytical publications have decisions at this boundary. The [run record](transactions/GIMAI_SYNTHESIS_RUN_01.md) gives the transfer, evidence basis, amended versions and gates. No source was added. V18 remains the high-water mark. Integration is a separate owner decision.
 
 **The reading run `GIMAI-RUN-01` is completed and stays so.** The continuous sequential reading of V01 through V18, one volume per transaction, has reached its terminal boundary. The committed high-water mark is **V18**. Both side stories and the author's essays in the side volume are read as well. There is no next sequential operation: an open lock authorizes nothing by itself, and a further volume needs a new decision of the owner. V18 is the last volume of this corpus; nothing here says that it is the last of the series. The synthesis run starts from the [handoff](transactions/GIMAI_CHECKPOINT_V18.md#handoff-to-a-synthesis).
 
@@ -68,7 +68,7 @@ Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/da
 4. [Source inventory and lock](GIMAI_SOURCE_INVENTORY_AND_LOCK.md): witnesses, locators, side-story admission points.
 5. The ledgers needed for the task: [chronology and knowledge](GIMAI_CHRONOLOGY_AND_KNOWLEDGE_LEDGER.md), [character, relationship and voice](GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md), [claims and forecasts](GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md).
 6. [Readiness audit](audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md): overtaken statements in the frozen records, verified timeline and table of address, and what a later author must know.
-7. [Independent audit and corrections](audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md), [coverage](audits/GIMAI_GPT_COVERAGE_MATRIX.md), [reading errata](audits/GIMAI_GPT_READING_ERRATA.md) and [publication review](audits/GIMAI_GPT_PUBLICATION_REVIEW.md). Read each frozen text with the qualifications there. Later qualified decisions govern any reuse.
+7. [Independent audit and corrections](audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md), [coverage](audits/GIMAI_GPT_COVERAGE_MATRIX.md), [reading errata](audits/GIMAI_GPT_READING_ERRATA.md) and [publication review](audits/GIMAI_GPT_PUBLICATION_REVIEW.md). Read each frozen text with the qualifications there. Later qualified decisions govern any reuse. Use [the later evidence amendments](transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#evidence-changes-arising-from-phase-vi) with the three ledgers at 1.2.
 8. [Transaction and readiness register](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md): authorization, decisions, transactions, open obligations.
 
 ## Accepted studies
@@ -108,7 +108,7 @@ Self-contained portraits as of V18, each readable without another file. The [rec
 
 ## Accepted operational models
 
-Models for answering how a person would act or speak in a dated state, with rules, voice and the cases in which to abstain. They were tested in retrospect only; none is validated, and none carries a capability grade ([record of the tests](transactions/GIMAI_SYN_REVIEW_PHASE_VI.md)).
+Use the dated states to ask what a person can know, how they might act or speak and when to abstain. The [test record](transactions/GIMAI_SYN_REVIEW_PHASE_VI.md) identifies the versions actually tried. All applications were retrospective. No model has independent prospective validation or a capability grade.
 
 | Person | Model | States |
 |---|---|---|
@@ -116,8 +116,11 @@ Models for answering how a person would act or speak in a dated state, with rule
 | Saki | [GIMAI_MODEL_SAKI](reconstruction/GIMAI_MODEL_SAKI.md) | Fifteen, June 2020 to October 2023 |
 | Akiko | [GIMAI_MODEL_AKIKO](reconstruction/GIMAI_MODEL_AKIKO.md) | Five, June 2020 to August 2023 |
 | Taichi | [GIMAI_MODEL_TAICHI](reconstruction/GIMAI_MODEL_TAICHI.md) | Six, June 2020 to August 2023 |
+| Maaya | [GIMAI_MODEL_MAAYA](reconstruction/GIMAI_MODEL_MAAYA.md) | Four, late April 2020 to July 1, 2023, later references checked through V18 |
+| Maru | [GIMAI_MODEL_MARU](reconstruction/GIMAI_MODEL_MARU.md) | Fifteen, June 2020 to October 2023. Earlier memories are bounded and later reports give no new encounter after V16 |
+| Shiori | [GIMAI_MODEL_SHIORI](reconstruction/GIMAI_MODEL_SHIORI.md) | Fourteen, April 2019 to October 2022, with earlier memories and a check of later references through V18 |
 
-The [historical test record](transactions/GIMAI_SYN_MODEL_CASES.md) gives the earlier questions and applications for Yuta, Saki, Akiko and Taichi. Their later GPT challenges and the updated dispositions are in the phase VI record. Models and tests cannot supply missing literary evidence.
+The [historical test record](transactions/GIMAI_SYN_MODEL_CASES.md) gives the earlier questions and applications for Yuta, Saki, Akiko and Taichi. Use [phase VI](transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#information-available-to-the-four-earlier-models) for the later challenges and decisions at 1.4. For [Maaya 1.3](transactions/GIMAI_SYN_MODEL_MAAYA_CASES.md), [Maru 1.2](transactions/GIMAI_SYN_MODEL_MARU_CASES.md) and [Shiori 1.2](transactions/GIMAI_SYN_MODEL_SHIORI_CASES.md), follow the individual registers and the [version-specific decisions](transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#tests-of-the-three-remaining-models). Models and tests cannot supply missing literary evidence.
 
 ## Accepted full synthesis
 
