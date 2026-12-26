@@ -55,8 +55,12 @@ Reviewed analysis subjects in the `genocidal-organ` namespace of the [Character 
 - Reviewed current evidence:
   - [`comparative-chronology` — Comparative chronology: attributed decisions, motives and limits](../../studies/project-itoh-genocidal-organ-harmony/CHRONOLOGY_AND_CAUSAL_RECONSTRUCTION.md) — **active provisional authority**
   - [`comparative-ethics` — Comparative ethics: protection, imposed harm and responsibility](../../studies/project-itoh-genocidal-organ-harmony/COMPARATIVE_ETHICS_AND_FORM.md) — **active provisional authority**
+  - [`go-actor-ledger-g2` — Actor ledger G2 assessment, GO-C001 entry: operational, domestic, surrogate, intimate and retired decisions, era limits](../../series/genocidal-organ/03%20Longitudinal%20Ledgers/GENOCIDAL_ORGAN_ACTOR_RELATIONSHIP_AND_READINESS_LEDGER.md#go-g2-readiness) — **active provisional authority**
+  - [`go-actor-ledger-g5` — Actor ledger G5 disposition: Clavis's accepted domain and exclusions](../../series/genocidal-organ/03%20Longitudinal%20Ledgers/GENOCIDAL_ORGAN_ACTOR_RELATIONSHIP_AND_READINESS_LEDGER.md#go-g5-current-dispositions) — **active provisional authority**
   - [`go-clavis-model` — Conditional reconstruction model v1.0: state envelopes, rules C01–C13, relationships and written register](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_CLAVIS_RECONSTRUCTION_MODEL.md) — **active provisional authority**
   - [`go-clavis-monograph` — Monograph: from desired verdict to authored burden](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/GENOCIDAL_ORGAN_CLAVIS_MONOGRAPH.md) — **active provisional authority**
+  - [`go-g5-validation-cases` — G5 independent validation: Clavis cases and probes](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_G5_VALIDATION_AND_ERROR_ANALYSIS.md#clavis) — **active provisional authority**
+  - [`go-relationships-synthesis` — Relationship synthesis: Clavis's mother, friends, Lucia and John Paul, with the limits of the account](../../series/genocidal-organ/05%20Specialist%20Synthesis/GENOCIDAL_ORGAN_RELATIONSHIPS_AND_RESPONSIBILITY.md) — **active provisional authority**
 
 <a id="john-paul"></a>
 
@@ -81,8 +85,12 @@ Reviewed analysis subjects in the `genocidal-organ` namespace of the [Character 
 - Reviewed current evidence:
   - [`comparative-chronology` — Comparative chronology: attributed decisions, motives and limits](../../studies/project-itoh-genocidal-organ-harmony/CHRONOLOGY_AND_CAUSAL_RECONSTRUCTION.md) — **active provisional authority**
   - [`comparative-ethics` — Comparative ethics: protection, imposed harm and responsibility](../../studies/project-itoh-genocidal-organ-harmony/COMPARATIVE_ETHICS_AND_FORM.md) — **active provisional authority**
+  - [`go-actor-ledger-g2` — Actor ledger G2 assessment, GO-C009 entry: explanation, custody, armed confrontation and changed testimony intention](../../series/genocidal-organ/03%20Longitudinal%20Ledgers/GENOCIDAL_ORGAN_ACTOR_RELATIONSHIP_AND_READINESS_LEDGER.md#go-g2-readiness) — **active provisional authority**
+  - [`go-actor-ledger-g5` — Actor ledger G5 disposition: John Paul's accepted domain and exclusions](../../series/genocidal-organ/03%20Longitudinal%20Ledgers/GENOCIDAL_ORGAN_ACTOR_RELATIONSHIP_AND_READINESS_LEDGER.md#go-g5-current-dispositions) — **active provisional authority**
+  - [`go-g5-validation-cases` — G5 independent validation: John Paul cases and probes](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_G5_VALIDATION_AND_ERROR_ANALYSIS.md#john-paul) — **active provisional authority**
   - [`go-john-paul-model` — Bounded reconstruction model john_paul-v1: snapshots J1–J4 and rules J-R1–J-R5](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/Reconstruction/GENOCIDAL_ORGAN_JOHN_PAUL_RECONSTRUCTION_MODEL.md) — **active provisional authority**
   - [`go-john-paul-monograph` — Monograph: protection and the ownership of atrocity](../../series/genocidal-organ/04%20Character%20and%20Relationship%20Studies/GENOCIDAL_ORGAN_JOHN_PAUL_MONOGRAPH.md) — **active provisional authority**
+  - [`go-relationships-synthesis` — Relationship synthesis section: John Paul's protective policy and changing relation with Clavis](../../series/genocidal-organ/05%20Specialist%20Synthesis/GENOCIDAL_ORGAN_RELATIONSHIPS_AND_RESPONSIBILITY.md#protection-recurs-but-the-people-and-powers-differ) — **active provisional authority**
 
 <a id="leland"></a>
 
