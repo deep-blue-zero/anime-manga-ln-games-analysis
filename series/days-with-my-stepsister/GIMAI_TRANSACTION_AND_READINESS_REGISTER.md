@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Transaction and Readiness Register"
 artifact_id: GIMAI_TRANSACTION_AND_READINESS_REGISTER
 artifact_type: transaction_and_readiness_register
-version: "1.0"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +11,7 @@ authority_generation: GIMAI-INITIAL
 authority_scope: "Bootstrap record, gate decisions, transaction rows, checkpoints and open obligations"
 source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and external commentary excluded; the author's essays in AD are a separate creator-statement lane, never evidence about a character"
 created: 2026-12-22
-last_updated: 2026-12-23
+last_updated: 2026-12-26
 do_not_use_as_literary_evidence: true
 ---
 
@@ -40,6 +40,18 @@ do_not_use_as_literary_evidence: true
 | G-03 | 2026-12-22 | Fourteen of AD's sixteen items proved to be the author's nonfiction, without story time. The two stories are admitted after V08 and V13; the essays are held until V18 is frozen, so that the author's explanations do not steer prospective readings | Coordinator's application of G-02 to the quarantined placement report; open to owner change |
 | G-04 | 2026-12-22 | Lock opened after source verification, capability checks and creation of the governing pair and ledgers | Initiation policy sections 3 and 15 |
 | G-05 | 2026-12-23 | Run GIMAI-RUN-02 authorized, limited to the [editorial repair](#editorial-repair-register-of-the-readings) of the twenty-one accepted readings: the rewording is published while the run is active, and a second pull request closes it. No source is read and no unit is added | Owner's instruction |
+| G-06 | 2026-12-24 | Run GIMAI-RUN-02 completed: the reworded readings are on `main` through pull request 1077. No operation follows | Bounds of G-05 reached |
+| G-07 | 2026-12-24 | Synthesis run [GIMAI-SYN-01](transactions/GIMAI_SYNTHESIS_RUN_01.md) authorized: audit of the evidence as a gate, then studies, monographs, relationship studies, full synthesis and operational models. No source is admitted; the high-water mark stays V18 | Owner's written assignment |
+| G-08 | 2026-12-24 | Audit gate of GIMAI-SYN-01 passed: the [readiness audit](audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md) is accepted after two independent [reviews](transactions/GIMAI_SYN_REVIEW_PHASE_I.md); authorship may begin within its bounds | Coordinator, on the reviewers' judgment |
+| G-09 | 2026-12-24 | Phase II of GIMAI-SYN-01 closed: the four specialist studies are accepted after one independent [review](transactions/GIMAI_SYN_REVIEW_PHASE_II.md) each, revision and recheck; what they found is entered in the ledgers | Coordinator, on the reviewers' judgment |
+| G-10 | 2026-12-24 | Phase III of GIMAI-SYN-01 closed: seventeen character monographs are accepted after independent [review](transactions/GIMAI_SYN_REVIEW_PHASE_III.md), revision and recheck, with separate results for self-containment and fidelity; what they found is entered in the ledgers | Coordinator, on the reviewers' judgment |
+| G-11 | 2026-12-24 | Phase IV of GIMAI-SYN-01 closed: five relationship studies are accepted after independent [review](transactions/GIMAI_SYN_REVIEW_PHASE_IV.md), revision and recheck, with separate results for self-containment and fidelity; what they found is entered in the ledgers | Coordinator, on the reviewers' judgment |
+| G-12 | 2026-12-24 | Phase V of GIMAI-SYN-01 closed: the full series synthesis is accepted after two independent [reviews](transactions/GIMAI_SYN_REVIEW_PHASE_V.md), revision, recheck and a search of its absolute statements | Coordinator, on the reviewers' judgment |
+| G-13 | 2026-12-26 | Continue the existing draft under GPT/Codex for cross-model audit, correction and the remaining synthesis work. Maintain the admission boundary, high-water mark and owner hold | Owner’s takeover assignment, [run record](transactions/GIMAI_SYNTHESIS_RUN_01.md) |
+| G-14 | 2026-12-26 | Accept the supplementary [audit gate](audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md#assessment) and the revised evidence basis after independent challenge. Retain the frozen sequence with explicit errata. Amend the four specialist studies, seventeen portraits, five ties, full synthesis and four earlier models with their original credits | GPT lead on the independent rechecks, the [publication review](audits/GIMAI_GPT_PUBLICATION_REVIEW.md) and the six phase receipts. Three model gates remain |
+| G-15 | 2026-12-26 | Accept [phase VI](transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#phase-vi-close) for all seven models with the stated limits. Accept the consequential revisions to studies and ledgers, the V10 addendum and the four earlier models at 1.4 | [Evidence decisions](transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#evidence-changes-arising-from-phase-vi) and [new applications](transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#tests-of-the-three-remaining-models). Three independent source reviewers, revised rules and a separate check of the applications. All tests retrospective |
+| G-16 | 2026-12-26 | Close GIMAI-SYN-01 at V18 with 34 analytical publications accepted within scope. No further source admission, sequential operation or assessment. Draft and owner hold continue | GPT lead on the [run closeout](transactions/GIMAI_SYNTHESIS_RUN_01.md#closeout-on-26-december-2026), after G-14 and G-15. The integration decision remains with the owner |
+| G-17 | 2026-12-26 | Accept the [V07 correction](transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#the-two-days-in-singapore) after G-16. The distinction between coordination, motive and disclosure affects six ledger rows, a portrait, a relationship study and the use of the frozen reading. GIMAI-SYN-01 stays completed at V18 | GPT lead after a separate source review and recheck. Ledgers 1.3 and 5,081 historical entries. Model decisions and owner hold unchanged |
 
 ## Coordinator exposure at bootstrap
 
@@ -148,4 +160,4 @@ The earlier versions are those of commit `aa2cd8f56db10adada0fa510fbabf0e61c289f
 
 ## Later stages
 
-Specialists, monographs, reconstruction material and full synthesis: not started, not authorized by this run.
+Specialists, monographs, reconstruction material and full synthesis were not part of the reading runs. They belong to [GIMAI-SYN-01](transactions/GIMAI_SYNTHESIS_RUN_01.md), completed on 26 December 2026. See G-14 through G-17 for the audit, remaining models, closeout and subsequent V07 correction.
