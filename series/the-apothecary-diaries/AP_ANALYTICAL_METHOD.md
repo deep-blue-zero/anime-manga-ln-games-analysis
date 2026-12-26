@@ -27,7 +27,7 @@ A reading must retain the full reasoning behind a claim: what happened in the bo
 
 ## 2. Admission and witness identity
 
-A run needs an OPEN architecture gate **and** explicit bounded authorization. Neither exists now. Before each future admitted unit, confirm the authorized run, selected witness, admitted high-water mark and permitted within-volume segmentation. Do not peek ahead to solve an uncertainty. If reliable chapter boundaries are not yet established, map them as a separate authorized preparatory operation rather than inventing them.
+A run needs an OPEN architecture gate **and** explicit bounded authorization. Neither existed at initialization (2026-11-07); the current lock, authorized run and admitted frontier are recorded in the [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md). Before each future admitted unit, confirm the authorized run, selected witness, admitted high-water mark and permitted within-volume segmentation. Do not peek ahead to solve an uncertainty. If reliable chapter boundaries are not yet established, map them as a separate authorized preparatory operation rather than inventing them.
 
 Use project-local keys `AP-JP-Vnn` and `AP-ZH-HANS-V15`, then bind each to the exact immutable byte digest and versioned spine map in the governed source receipt. The local key alone is not an identity proof. Distinguish metadata-reported presence, byte-verified receipt, admitted source, inspected components and accepted analytical closure. New bytes, even under the same filename or UUID, reopen identity verification; they do not overwrite the old witness.
 

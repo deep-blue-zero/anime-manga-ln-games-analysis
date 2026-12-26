@@ -20,7 +20,7 @@ recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 
 ## 1. Purpose and INITIAL authority
 
-This architecture makes a future serial Japanese prose corpus recoverable at the level of causal reasoning, partial knowledge, character development, directed relationships and language. It covers the supplied V01–16 inventory as a prospective planning boundary and keeps the Chinese V15 witness separate. No source unit has been admitted. Neither collection completeness, architecture owner approval nor a reconstruction readiness assessment is claimed.
+This architecture makes a future serial Japanese prose corpus recoverable at the level of causal reasoning, partial knowledge, character development, directed relationships and language. It covers the supplied V01–16 inventory as a prospective planning boundary and keeps the Chinese V15 witness separate. No source unit had been admitted at initialization; the [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) records the admitted frontier. Neither collection completeness, architecture owner approval nor a reconstruction readiness assessment is claimed.
 
 The [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) is the only authority router. The [local method](AP_ANALYTICAL_METHOD.md) governs readings. The [initiation policy](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), [generic synthesis architecture](../../governance/analytical-methods/GENERIC_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_TEMPLATE.md), [generic reconstruction method](../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md), archive, execution and handoff policies govern their respective responsibilities.
 
@@ -154,7 +154,7 @@ All synthetic dialogue, scenario completions and model predictions are labeled d
 | Gate | Evidence required; never inferred from the previous row |
 |---|---|
 | G0 Foundation review | Current method/architecture, all sixteen duties, initialized justified schemas, explicit source uncertainty and closed lock |
-| G1 Run authorization / admission | Owner-bounded scope, verified capability/source identities and OPEN precondition; absent now |
+| G1 Run authorization / admission | Owner-bounded scope, verified capability/source identities and OPEN precondition; absent at initialization, current state in the [checkpoint ledger](CHECKPOINT_AND_INTEGRATION_LEDGER.md) |
 | G2 Sequential source closure | Every selected component accounted for, full readings accepted, retrieval and ledger transactions complete |
 | G3 Longitudinal reconciliation | Accepted units reconciled across time, knowledge, causal, character, relationship and register histories; unresolved contradictions bounded |
 | G4 Evidence and claim stabilization | Central locators tested; alternatives preserved; high-impact revisions propagated; unresolved debts bounded |
@@ -167,7 +167,7 @@ All synthetic dialogue, scenario completions and model predictions are labeled d
 | G11 Final validation | Scope, source routes, full-text completeness, names/references, authority and unresolved limitations checked against the actual final files |
 | G12 Release / freeze | Defined immutable output set, hashes, current routes, history and designated integration acceptance; publication never authorizes a new run |
 
-The current state is INITIAL foundation preparation/review only. No gate beyond documentary initialization is claimed passed. A future partial-boundary release must say exactly what it covers; V16 inventory closure is not necessarily work completion. Missing material or capabilities can block affected claims while other authorized work proceeds.
+At initialization the state was foundation preparation/review only, with no gate beyond documentary initialization claimed passed. Later gate results are recorded in the [checkpoint ledger](CHECKPOINT_AND_INTEGRATION_LEDGER.md); passing G0 and G1 does not imply any later gate. A future partial-boundary release must say exactly what it covers; V16 inventory closure is not necessarily work completion. Missing material or capabilities can block affected claims while other authorized work proceeds.
 
 ## 11. Execution, dependencies and handoff
 

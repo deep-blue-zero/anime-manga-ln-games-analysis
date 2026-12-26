@@ -1,5 +1,13 @@
 # PACTRIH Study Changelog
 
+## 2026-12-26 — Dataset v33 / Interactive Atlas v4
+
+- Publish Asumi Ogasawara (Kamakura Police Station novels, V01–V07) with P7 A4 C6 T6 R4 I6 H3.
+- Publish Momo Adachi (Peach Girl manga, V01–V18) with P7 A5 C6 T2 R7 I3 H4.
+- Publish Kōenji Rokusuke with P4 A5 C5 T2 R3 I4 H5.
+- `assessment:classroom-of-the-elite:koenji-rokusuke@original-light-novels-through-year-2~inherited-v12.r1` supersedes `baseline:koenji-rokusuke`. The v12 row is preserved.
+- Refit the PCA and Ward projection over 149 profiles. Among profiles already published, the cluster changes for 54 at k=8, 29 at k=10 and 7 at k=12.
+
 ## 2026-12-24 — CSV v32 / Interactive Atlas v4
 
 - Publish Elaina (Wandering Witch LN, V01–V08 named chapters) with P7 A5 C5 T2 R4 I5 H4.
