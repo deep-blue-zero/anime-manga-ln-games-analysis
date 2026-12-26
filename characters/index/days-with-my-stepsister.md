@@ -32,6 +32,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`ledger-people` — Akihiro Ruka: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Akihiro Ruka: rows in the cumulative ledger through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Akihiro Ruka: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_RUKA_CHARACTER_MONOGRAPH.md)
+  - [`voice-study` — Akihiro Ruka: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
 <a id="asamura-taichi"></a>
 
@@ -56,6 +57,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Asamura Taichi: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
   - [`ledger-people` — Asamura Taichi: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Asamura Taichi: voice rows GV-030, GV-076 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`model` — Asamura Taichi: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_TAICHI.md)
   - [`monograph` — Asamura Taichi: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_TAICHI_CHARACTER_MONOGRAPH.md)
   - [`negotiation-study` — Asamura Taichi: negotiation, family intimacy and care study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NEGOTIATION_FAMILY_INTIMACY_AND_CARE.md)
@@ -65,6 +67,10 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`series-synthesis` — Asamura Taichi: series synthesis](../../series/days-with-my-stepsister/synthesis/GIMAI_SERIES_SYNTHESIS.md)
   - [`v01-reading-person` — Asamura Taichi: V01 deep reading, person section (§6 浅村太一)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#%E6%B5%85%E6%9D%91%E5%A4%AA%E4%B8%80)
   - [`v03-reading-person` — Asamura Taichi: V03 deep reading, person section (§6 浅村太一)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#%E6%B5%85%E6%9D%91%E5%A4%AA%E4%B8%80)
+  - [`v04-reading-person` — Asamura Taichi: V04 deep reading, person section (§6 Taichi Asamura)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#taichi-asamura-passes-a-wish-on)
+  - [`v06-reading-person` — Asamura Taichi: V06 deep reading, person section (§6 Taichi Asamura)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#taichi-asamura-he-watches-and-leaves-things-without-a-word)
+  - [`v08-reading-person` — Asamura Taichi: V08 deep reading, person section (§6 Taichi Asamura)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#taichi-asamura-the-one-who-acts-and-worries-in-secret)
+  - [`voice-study` — Asamura Taichi: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
 <a id="asamura-yuta"></a>
 
@@ -193,6 +199,9 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`v01-reading-person` — Ayase Akiko: V01 deep reading, person section (§6 綾瀬亜季子)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#%E7%B6%BE%E7%80%AC%E4%BA%9C%E5%AD%A3%E5%AD%90)
   - [`v03-reading-person` — Ayase Akiko: V03 deep reading, person section (§6 綾瀬亜季子)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#%E7%B6%BE%E7%80%AC%E4%BA%9C%E5%AD%A3%E5%AD%90)
   - [`v04-reading-person` — Ayase Akiko: V04 deep reading, person section (§6 綾瀬亜季子)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E7%B6%BE%E7%80%AC%E4%BA%9C%E5%AD%A3%E5%AD%90)
+  - [`v06-reading-person` — Ayase Akiko: V06 deep reading, person section (§6 Akiko Ayase)](../../series/days-with-my-stepsister/readings/GIMAI_V06_DEEP_READING.md#akiko-ayase-feared-for-what-she-may-be-hiding-remembered-for-what-she-said-frankly)
+  - [`v08-reading-person` — Ayase Akiko: V08 deep reading, person section (§6 Akiko Ayase)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#akiko-ayase-a-view-of-people-learned-at-night)
+  - [`voice-study` — Ayase Akiko: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
 <a id="ayase-saki"></a>
 
@@ -310,9 +319,11 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Fujinami Kaho: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
   - [`ledger-people` — Fujinami Kaho: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Fujinami Kaho: voice rows GV-013, GV-014, GV-066 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Fujinami Kaho: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_FUJINAMI_CHARACTER_MONOGRAPH.md)
   - [`rel-other-ties` — Other ties §5: Fujinami and Yuta](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md#5-fujinami-and-yuta-the-declared-excuse)
   - [`v04-reading-person` — Fujinami Kaho: V04 deep reading, person section (§6 藤波夏帆)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E8%97%A4%E6%B3%A2%E5%A4%8F%E5%B8%86)
+  - [`voice-study` — Fujinami Kaho: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
 <a id="kaneko-mayu"></a>
 
@@ -337,6 +348,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Kaneko Mayu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
   - [`ledger-people` — Kaneko Mayu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Kaneko Mayu: voice rows GV-072 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Kaneko Mayu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MAYU_CHARACTER_MONOGRAPH.md)
   - [`voice-study` — Kaneko Mayu: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
@@ -363,7 +375,9 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Kikuchi Yuma: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
   - [`ledger-people` — Kikuchi Yuma: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Kikuchi Yuma: voice rows GV-067 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Kikuchi Yuma: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KIKUCHI_CHARACTER_MONOGRAPH.md)
+  - [`voice-study` — Kikuchi Yuma: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
 <a id="kozono-erina"></a>
 
@@ -388,8 +402,11 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Kozono Erina: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
   - [`ledger-people` — Kozono Erina: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Kozono Erina: voice rows GV-064, GV-065 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Kozono Erina: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KOZONO_CHARACTER_MONOGRAPH.md)
   - [`rel-other-ties` — Other ties §7: Kozono and Yuta](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md#7-kozono-an-honest-dislike-and-a-wish-not-taken-up)
+  - [`v09-reading-person` — Kozono Erina: V09 deep reading, person section (§6 Erina Kozono)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#erina-kozono-quick-to-come-close-quick-to-withdraw)
+  - [`voice-study` — Kozono Erina: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
 <a id="kudo-eiha"></a>
 
@@ -419,7 +436,11 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`ad-s16-reading` — Kudo Eiha: reading of the side story (S16) in another days](../../series/days-with-my-stepsister/readings/GIMAI_AD_S16_SUPPLEMENTAL_READING.md)
   - [`ledger-directed-ties` — Kudo Eiha: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
   - [`ledger-people` — Kudo Eiha: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Kudo Eiha: voice rows GV-010, GV-079 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Kudo Eiha: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KUDO_CHARACTER_MONOGRAPH.md)
+  - [`v04-reading-person` — Kudo Eiha: V04 deep reading, person section (§6 Eiha Kudo)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#eiha-kudo-honest-in-thought-careless-of-boundaries)
+  - [`v08-reading-person` — Kudo Eiha: V08 deep reading, person section (§6 Eiha Kudo)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#eiha-kudo-careful-about-knowledge-careless-about-persons)
+  - [`voice-study` — Kudo Eiha: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
 <a id="maru-tomokazu"></a>
 
@@ -444,10 +465,14 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Maru Tomokazu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
   - [`ledger-people` — Maru Tomokazu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Maru Tomokazu: voice rows GV-012, GV-020, GV-077 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`model` — Maru Tomokazu: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_MARU.md)
   - [`monograph` — Maru Tomokazu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MARU_CHARACTER_MONOGRAPH.md)
   - [`rel-maaya-maru` — Maaya and Maru: relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_MAAYA_MARU.md)
   - [`v04-reading-person` — Maru Tomokazu: V04 deep reading, person section (§6 丸友和)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E4%B8%B8%E5%8F%8B%E5%92%8C)
+  - [`v07-reading-person` — Maru Tomokazu: V07 deep reading, person section (§6 Tomokazu Maru)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#tomokazu-maru-rules-wit-and-an-unnamed-client)
+  - [`v09-reading-person` — Maru Tomokazu: V09 deep reading, person section (§6 Tomokazu Maru)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#tomokazu-maru-a-wish-that-travels-by-a-long-road)
+  - [`voice-study` — Maru Tomokazu: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
 <a id="melissa-wu"></a>
 
@@ -474,7 +499,10 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Melissa Wu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
   - [`ledger-people` — Melissa Wu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Melissa Wu: voice rows GV-070 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Melissa Wu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MELISSA_CHARACTER_MONOGRAPH.md)
+  - [`v07-reading-person` — Melissa Wu: V07 deep reading, person section (§6 Melissa Wu)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#melissa-wu-frank-fair-and-not-simply-free)
+  - [`voice-study` — Melissa Wu: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
 <a id="mizukami-kyoka"></a>
 
@@ -499,7 +527,9 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Mizukami Kyoka: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
   - [`ledger-people` — Mizukami Kyoka: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Mizukami Kyoka: voice rows GV-073 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Mizukami Kyoka: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KYOKA_CHARACTER_MONOGRAPH.md)
+  - [`voice-study` — Mizukami Kyoka: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
 <a id="nakamura-hironobu"></a>
 
@@ -524,7 +554,9 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Nakamura Hironobu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
   - [`ledger-people` — Nakamura Hironobu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Nakamura Hironobu: voice rows GV-068 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Nakamura Hironobu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_NAKAMURA_CHARACTER_MONOGRAPH.md)
+  - [`voice-study` — Nakamura Hironobu: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
 <a id="narasaka-maaya"></a>
 
@@ -549,13 +581,18 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Narasaka Maaya: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
   - [`ledger-people` — Narasaka Maaya: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Narasaka Maaya: voice rows GV-019, GV-029, GV-078 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`model` — Narasaka Maaya: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_MAAYA.md)
   - [`monograph` — Narasaka Maaya: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MAAYA_CHARACTER_MONOGRAPH.md)
   - [`rel-maaya-maru` — Maaya and Maru: relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_MAAYA_MARU.md)
   - [`v01-reading-person` — Narasaka Maaya: V01 deep reading, person section (§6 奈良坂真綾)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#%E5%A5%88%E8%89%AF%E5%9D%82%E7%9C%9F%E7%B6%BE)
   - [`v02-reading-person` — Narasaka Maaya: V02 deep reading, person section (§6 奈良坂真綾)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#%E5%A5%88%E8%89%AF%E5%9D%82%E7%9C%9F%E7%B6%BE)
   - [`v03-reading-person` — Narasaka Maaya: V03 deep reading, person section (§6 奈良坂真綾)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#%E5%A5%88%E8%89%AF%E5%9D%82%E7%9C%9F%E7%B6%BE)
+  - [`v04-reading-person` — Narasaka Maaya: V04 deep reading, person section (§6 Maaya Narasaka)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#maaya-narasaka-asks-before-she-acts)
   - [`v05-reading-person` — Narasaka Maaya: V05 deep reading, person section (§6 奈良坂真綾)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#%E5%A5%88%E8%89%AF%E5%9D%82%E7%9C%9F%E7%B6%BE)
+  - [`v07-reading-person` — Narasaka Maaya: V07 deep reading, person section (§6 Maaya Narasaka)](../../series/days-with-my-stepsister/readings/GIMAI_V07_DEEP_READING.md#maaya-narasaka-she-makes-room-for-others-and-does-not-ask-first)
+  - [`v09-reading-person` — Narasaka Maaya: V09 deep reading, person section (§6 Maaya Narasaka)](../../series/days-with-my-stepsister/readings/GIMAI_V09_DEEP_READING.md#maaya-narasaka-she-sees-to-everyone-and-for-once-asks-for-someone)
+  - [`voice-study` — Narasaka Maaya: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
 <a id="yomiuri-shiori"></a>
 
@@ -591,6 +628,8 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`v02-reading-person` — Yomiuri Shiori: V02 deep reading, person section (§6 読売栞)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#%E8%AA%AD%E5%A3%B2%E6%A0%9E)
   - [`v03-reading-person` — Yomiuri Shiori: V03 deep reading, person section (§6 読売栞)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#%E8%AA%AD%E5%A3%B2%E6%A0%9E)
   - [`v04-reading-person` — Yomiuri Shiori: V04 deep reading, person section (§6 読売栞)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E8%AA%AD%E5%A3%B2%E6%A0%9E)
+  - [`v08-reading-person` — Yomiuri Shiori: V08 deep reading, person section (§6 Shiori Yomiuri)](../../series/days-with-my-stepsister/readings/GIMAI_V08_DEEP_READING.md#shiori-yomiuri-the-free-spirit-who-has-not-chosen)
+  - [`voice-study` — Yomiuri Shiori: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
 
 <a id="yoshida-masaya"></a>
 
@@ -615,4 +654,6 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Yoshida Masaya: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
   - [`ledger-people` — Yoshida Masaya: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Yoshida Masaya: voice rows GV-069 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Yoshida Masaya: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_YOSHIDA_CHARACTER_MONOGRAPH.md)
+  - [`voice-study` — Yoshida Masaya: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
