@@ -56,7 +56,7 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `volumes-04-06`: MANGA VOLUME: Volumes 04–06: debut in Volume 04 through the Volume 06 alley aftermath. His personal name and village history are undisclosed.; continuity `japanese-manga`
+  - `volumes-04-06`: MANGA VOLUME: Volumes 04–06: debut in Volume 04 through the Volume 06 alley aftermath. His personal name is undisclosed. Volume 05 reports that he drained the villagers of his birthplace; further details of that event and the identity in his seaside memory remain open.; continuity `japanese-manga`
 - Reviewed current evidence:
   - [`cm-claim-ledger` — Claim ledger V05–V06: CM-C-0033 and CM-C-0037 on Angel](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
   - [`cm-state-ledger` — State ledger V04–V06: CM-S-0058 and Angel's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
@@ -290,10 +290,10 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `volumes-05-06`: MANGA VOLUME: Volumes 05–06 (Chapters 40–52): the complete Reze arc. Status after Volume 06 and pre-dying interiority are undisclosed; V07 onward is outside this scope.; continuity `japanese-manga`
+  - `volumes-05-06`: MANGA VOLUME: Volumes 05–06 (Chapters 40–52): the Reze arc through the Volume 06 alley collapse. Her one represented interiority is at V06 i0183–i0184; her vital and custodial status afterward stays OPEN (CM-D-0021). V07 onward is outside this scope.; continuity `japanese-manga`
 - Reviewed current evidence:
   - [`cm-claim-ledger` — Claim ledger V05–V06: CM-C-0032 with revision, CM-C-0038 and disputes on Reze](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
   - [`cm-state-ledger` — State ledger V05–V06: CM-S-0063, causal chains and Reze's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v05-reading` — V05 deep reading: the café courtship, night school, the rooftop killing and command of Typhoon](../../series/chainsaw-man/readings/CM_JP_V05_READING.md)
-  - [`cm-v06-reading` — V06 deep reading: Bomb combat, selective sparing and carnage, the Soviet origin report, the missed train and dying confession](../../series/chainsaw-man/readings/CM_JP_V06_READING.md)
+  - [`cm-v06-reading` — V06 deep reading: Bomb combat, selective sparing and carnage, the Soviet origin report, the missed train and the shared-childhood confession in the alley collapse](../../series/chainsaw-man/readings/CM_JP_V06_READING.md)
   - [`cm-voice-register` — Voice register V05–V06: CM-L-0034, 0041, 0044, Reze](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
