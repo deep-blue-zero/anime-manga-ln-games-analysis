@@ -2,7 +2,7 @@
 title: "Girl meets Rock! — Group, Relationship and Routine Ledger"
 artifact_id: GMR_GROUP_LEDGER
 artifact_type: group_relationship_routine_ledger
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -43,7 +43,7 @@ At checkpoints test whether memorable performance scenes obscure ordinary life, 
 
 Full developed prose arguments for all rows below reside in [GMR_JP_V01_READING.md](readings/GMR_JP_V01_READING.md) (§§4–5). All personal names use uniform Given-Surname English order; `Kakki` follows official attested Latin `KAKKI` (`i0058`, kana `かっきー`); `Tanikyu` follows attested jersey Latin (`i0021`).
 
-### Subjects & §15.2 Three-Layer Name Evidence (`GMR-S-0001`–`GMR-S-0025`)
+### Subjects & §15.2 Three-Layer Name Evidence (`GMR-S-0001`–`GMR-S-0016`; `0017`–`0025` reserved)
 
 | Subject ID | Attested Script & Nicknames | Verified Kana/Ruby (Exact Locator) | Official Latin / Project Transliteration | V01 State, Role, Resources & Frontier Summary |
 |---|---|---|---|---|
@@ -63,7 +63,7 @@ Full developed prose arguments for all rows below reside in [GMR_JP_V01_READING.
 | `GMR-S-0014` | `丸太周平` | `まるた しゅうへい` (`i0035` P1, `i0083`) | Project transliteration: `Shūhei Maruta` | Rookie club advisor (`顧問`), zero band experience (`i0084`); grades auditions subjectively while praising weak bands politely (`i0088`), manages AV-room key (`i0092`). |
 | `GMR-S-0015` | `るり` (`るりちゃん`) | `るり` (hiragana `i0080`; surname `unknown`) | Project transliteration: `Ruri` (`Ruri-chan`) | Friendly 1st-year club acquaintance (`i0080` P3–P4); link to `るりるり帝国` (`i0081`) strictly `HYPOTHESIS`. |
 | `GMR-S-0016` | `武田` | `たけだ` (`i0132` P1, `i0134`; given name `unknown`) | Project transliteration: `Takeda` | Momo's 8th-grade classmate whose confession catalyzed Momo's romantic non-attraction reflection (`i0132`–`i0134`). |
-| `GMR-S-0017`–`0025` | Minor, mentioned & unnamed figures | `マコ` (`i0031`), `ユカ` (`i0171`), `吉田` (`よしだ`, `i0188`), `アップデート堀井` (`ほりい`, `i0150`), LINE `yui`/`しんじ`/`ささき`/`yusuke` (`i0040`), `れな`/`れいか` (`i0162`); **unglossed kanji (`reading unknown`)**: `佐々木` (`2515`, `i0161`), `牧田` (`1531`, `i0163`), `山田` (`i0174`), clipped slipper `[?]田` (`i0005`) | Project transliterations where kana verified; unglossed kanji retained as `unknown` | Includes consequential unnamed figures: Hatono's mother (`i0009`, `i0042`, `i0079`, `i0101`, `i0158`), father (`i0062`, `i0073`, `i0102`), grandmother (`i0009`), clerk (`i0010`), Class 1-4 teacher (`i0020`), walk-out boy (`i0036`), Tamaki's older female `「好きな人」` (“someone [she] liked”, `i0074`), `protocol.` bassist/drummer (`i0122`, `i0155`), middle-school classmates (`i0014`, `i0103`–`i0104`). |
+| `GMR-S-0017`–`0025` (**RESERVED, UNASSIGNED**) | Minor, mentioned & unnamed figures: the row names more figures than the nine IDs, and no figure is bound to an ID until the author assigns one | `マコ` (`i0031`), `ユカ` (`i0171`), `吉田` (`よしだ`, `i0188`), `アップデート堀井` (`ほりい`, `i0150`), LINE `yui`/`しんじ`/`ささき`/`yusuke` (`i0040`), `れな`/`れいか` (`i0162`); **unglossed kanji (`reading unknown`)**: `佐々木` (`2515`, `i0161`), `牧田` (`1531`, `i0163`), `山田` (`i0174`), clipped slipper `[?]田` (`i0005`) | Project transliterations where kana verified; unglossed kanji retained as `unknown` | Includes consequential unnamed figures: Hatono's mother (`i0009`, `i0042`, `i0079`, `i0101`, `i0158`), father (`i0062`, `i0073`, `i0102`), grandmother (`i0009`), clerk (`i0010`), Class 1-4 teacher (`i0020`), walk-out boy (`i0036`), Tamaki's older female `「好きな人」` (“someone [she] liked”, `i0074`), `protocol.` bassist/drummer (`i0122`, `i0155`), middle-school classmates (`i0014`, `i0103`–`i0104`). |
 
 ### Groups & Institutions (`GMR-G-0001`–`GMR-G-0004`)
 - `GMR-G-0001` (`谷九高等学校 軽音部` / `タニキュー ケーオン`): `45` recruits (`i0035`) → `31` LINE chat (`i0040`) → `11` freshman bands (`i0081`); ~50% attrition by 3rd year (`i0076`); 20–30 min AV-room slots (`i0048`, `i0067`) pushing solo practice into congested hallways (`i0048`–`i0049`); mandatory instrument rule (`i0036`); free band formation + post-breakup multi-band exception (`i0037`, `i0153`); 3-of-11 June audition vs. open end-of-term live (`i0065`, `i0124`); inexperienced advisor (`i0084`); zero adult praise (`i0026`, `i0077`).
@@ -72,14 +72,52 @@ Full developed prose arguments for all rows below reside in [GMR_JP_V01_READING.
 - `GMR-G-0004` (`protocol.`, **ACTIVE**): Takami (guitar-vocals), Ayame (guitar), unnamed male bassist & drummer. Passed audition (`A+`, `i0085`) and June 1 live (`i0122`–`i0123`); now carries intra-band romance risk (`Takami–Ayame`, `i0129`, `i0156`). *(Rin's proposed trio—Hatono vocals, Rin bass, Momo drums—remains **UNFORMED** at `i0199`.)*
 
 ### Asymmetric Directed Relationships (`GMR-REL-0001`–`GMR-REL-0030`), Knowledge (`GMR-K-0001`–`0008`), Ordinary Controls (`GMR-O-0001`–`0006`) & State Changes (`GMR-CG-0001`–`0006`)
-- **Directed Ties (`GMR-REL-0001`–`0030`, full bidirectional arguments in [GMR_JP_V01_READING.md](readings/GMR_JP_V01_READING.md) §5.4):** `Hatono↔Momo` (`0001`/`0002`, caste awe → mutual vulnerability & future band promise, Hatono separated from Rin's scheming); `Hatono↔Rin` (`0003`/`0004`, maximum V01 epistemic asymmetry: Hatono bewildered vs. Rin's post-Ch. 8 `神` devotion overriding consent); `Rin↔Momo` (`0005`/`0006`, providential-instrumental sabotage + candid admission/apology vs. icy moral refusal `信用できん`); `Hatono↔Midori` (`0007`/`0008`, low-filter symmetrical tie built on Midori's unrevealed Day-1 pencil-case gamble); `Hatono↔Tamaki` (`0009`/`0010`, warm alt-rock mentorship & graduation pledge); `Momo↔Maika` (`0011`/`0012`, mutual wounding & deferred forgiveness); `Momo↔Yūki` (`0013`/`0014`, anxious lie → trust rupture); `Rin↔Yonsu` (`0015`/`0016`, romantic delusion vs. disguised disgust & surgical detonation); `Rin↔Kakki` (`0017`/`0018`, amicable pragmatic transfer); `Takami↔Maika` (`0019`/`0020`, affective asymmetry & disavowed responsibility); `Takami↔Ayame` (`0021`/`0022`, stage admiration + blunt accountability vs. opaque detachment); `Ayame↔Momo` (`0023`/`0024`, guarded reputational monitoring via Hatono); `Hatono↔Takami/Ayame` (`0025`/`0026`, dread/zero 3-year romance vs. revised sports-festival goodwill); `Hatono↔Mother/Father` (`0027`–`0030`, practical domestic debt/care reciprocity & unattested current paternal contact).
+- **Directed Ties (`GMR-REL-0001`–`0030`; ID-by-ID directions in the map below; arguments, paired for `0011`–`0030`, in [GMR_JP_V01_READING.md](readings/GMR_JP_V01_READING.md) §5.4):** `Hatono↔Momo` (`0001`/`0002`, caste awe → mutual vulnerability & future band promise, Hatono separated from Rin's scheming); `Hatono↔Rin` (`0003`/`0004`, maximum V01 epistemic asymmetry: Hatono bewildered vs. Rin's post-Ch. 8 `神` devotion overriding consent); `Rin↔Momo` (`0005`/`0006`, providential-instrumental sabotage + candid admission/apology vs. icy moral refusal `信用できん`); `Hatono↔Midori` (`0007`/`0008`, low-filter symmetrical tie built on Midori's unrevealed Day-1 pencil-case gamble); `Hatono↔Tamaki` (`0009`/`0010`, warm alt-rock mentorship & graduation pledge); `Momo↔Maika` (`0011`/`0012`, mutual wounding & deferred forgiveness); `Momo↔Yūki` (`0013`/`0014`, anxious lie → trust rupture); `Rin↔Yonsu` (`0015`/`0016`, romantic delusion vs. disguised disgust & surgical detonation); `Rin↔Kakki` (`0017`/`0018`, amicable pragmatic transfer); `Takami↔Maika` (`0019`/`0020`, affective asymmetry & disavowed responsibility); `Takami↔Ayame` (`0021`/`0022`, stage admiration + blunt accountability vs. opaque detachment); `Ayame↔Momo` (`0023`/`0024`, guarded reputational monitoring via Hatono); `Hatono↔Takami/Ayame` (`0025`/`0026`, dread/zero 3-year romance vs. revised sports-festival goodwill); `Hatono↔Mother/Father` (`0027`–`0030`, practical domestic debt/care reciprocity & unattested current paternal contact).
 - **Knowledge/Chronology Boundaries (`GMR-K-0001`–`0008`):** `GMR-K-0001` (`i0013` P6 3-year anti-romance prolepsis: editorial narrator/reader only); `GMR-K-0002` (`i0052` P4 `部全体を視てて` heard aloud by Hatono vs. `i0053` P2 `とりあえず今は適当でいいかな` reader-only); `GMR-K-0003` (`i0074` Tamaki's older-female guitar-gift past: Tamaki/reader only); `GMR-K-0004` (`i0108`–`i0117` Rin's delight, Momo's textbook, Yonsu decoy & `i0116` P5 `ない`: Rin/reader only); `GMR-K-0005` (`i0132`–`i0135` Momo's 8th-grade disclosure: Momo/Maika/Yūki/reader; Hatono learns partial self-critique in Ch. 10); `GMR-K-0006` (`i0154` Rin's grimace decoded via `i0117`: reader only, misread by Hatono); `GMR-K-0007` (`i0178`–`i0185` Rin's sabotage & `i0185` P2 surveillance: Momo learns gate intervention `i0179`/`i0194`, Hatono learns partial dissolution `i0190`–`i0196`, still unaware of `i0185` P2); `GMR-K-0008` (`i0200`–`i0205` Extra set April Day 3 / Day 1 + later coda: Midori's pencil-case lure remains unknown to Hatono).
 - **Ordinary-Life Controls & Negative-Evidence Denominators (`GMR-O-0001`–`0006`):** `GMR-O-0001` (guitar debt/summer `バイト`/`¥700` crane machine); `GMR-O-0002` (chord fatigue, unplugged bed practice, `i0185` P4 tuning); `GMR-O-0003` (`現代文 98` / `数学Ⅰ 18`, Ryōtarō Shiba, *Kamakura-dono*, Miroku Bosatsu charm, `i0213` CD-jacket gag); `GMR-O-0004` (physical checkups, restrooms, subways, `BONBONburger`, arcade, family restaurants); `GMR-O-0005` (sports-festival counterexamples for Ayame, Momo, Midori); `GMR-O-0006` (real-opportunity negative evidence for Hatono's vocal avoidance [`i0037`, `i0064`, `i0144`, `i0153`] and Midori's club refusal [3x `i0031`, `i0150`] vs. `NO_OPPORTUNITY` for minor cast).
-- **State-Change Drivers (`GMR-CG-0001`–`0006`):** `GMR-CG-0001` (Hatono Telecaster buy = `CONTEXT` panic, `i0010`–`i0011`); `GMR-CG-0002` (Hatono vocal refusal vs. empty-stage singing = `REVEALED_NOT_NEW` trauma + `CONTEXT` zero-audience release, `i0099`–`i0106`); `GMR-CG-0003` (Hatono stereotype revisions on Momo & Ayame = `KNOWLEDGE` + `RELATIONSHIP`, `i0149`, `i0173`); `GMR-CG-0004` (Rin scout → zealot pivot = `KNOWLEDGE` direct witness on `i0107`–`i0108`, pre-Ch. 8 motive `UNRESOLVED`); `GMR-CG-0005` (Yonsu motivation drop & exit = `CONTEXT` audition fail + `RELATIONSHIP` rejection, `i0090`, `i0187`, `i0191`); `GMR-CG-0006` (Momo break with Yūki = `KNOWLEDGE` Suda lie + `RELATIONSHIP` abandonment fear, `i0179`–`i0184`).
+- **State-Change Drivers (`GMR-CG-0001`–`0006`):** `GMR-CG-0001` (Hatono Telecaster buy = `CONTEXT` panic, `i0010`–`i0011`); `GMR-CG-0002` (Hatono vocal refusal vs. empty-stage singing = `REVEALED_NOT_NEW` trauma + `CONTEXT` release while she believes herself alone, though Rin witnesses it [`GMR-R-0001`], `i0099`–`i0106`); `GMR-CG-0003` (Hatono stereotype revisions on Momo & Ayame = `KNOWLEDGE` + `RELATIONSHIP`, `i0149`, `i0173`); `GMR-CG-0004` (Rin scout → zealot pivot = `KNOWLEDGE` direct witness on `i0107`–`i0108`, pre-Ch. 8 motive `UNRESOLVED`); `GMR-CG-0005` (Yonsu motivation drop & exit = `CONTEXT` audition fail + `RELATIONSHIP` rejection, `i0090`, `i0187`, `i0191`); `GMR-CG-0006` (Momo break with Yūki = `KNOWLEDGE` Suda lie + `RELATIONSHIP` abandonment fear, `i0179`–`i0184`).
+
+#### Directed-tie ID map (`GMR-REL-0001`–`0030`)
+
+Basis `S`: the reading states this direction for this ID (§5.4). Basis `O`: the ledger states the pair, and the direction follows the `A↔B` = first ID A→B, second ID B→A order that the reading spells out for `0001`–`0010`. `HOLD`: the records do not settle the direction. The map adds no finding.
+
+| ID | Direction | Basis | Content already recorded (reading §§2, 4.1, 5.2, 5.4) |
+|---|---|---|---|
+| `GMR-REL-0001` | Hatono → Momo | S | Caste-based dread, then active outreach (`i0019`, `i0136`–`i0139`, `i0149`) |
+| `GMR-REL-0002` | Momo → Hatono | S | Warmth, shared self-critique, future band invite (`i0145`–`i0152`, `i0195`) |
+| `GMR-REL-0003` | Hatono → Rin | S | Misreads Rin; bewildered at close (`i0047`, `i0111`, `i0154`, `i0197`) |
+| `GMR-REL-0004` | Rin → Hatono | S | Scout, then devotee who overrides consent (`i0046`, `i0117`, `i0192`–`i0199`) |
+| `GMR-REL-0005` | Rin → Momo | S | Instrumental interest, disclosure, admission and bow (`i0113`, `i0178`–`i0179`, `i0194`, `i0196`) |
+| `GMR-REL-0006` | Momo → Rin | S | Refuses trust (`i0195`, `i0198`–`i0199`) |
+| `GMR-REL-0007` | Hatono → Midori | S | Low-filter peer tie; unaware of the pencil-case gamble (`i0031`, `i0202`–`i0205`) |
+| `GMR-REL-0008` | Midori → Hatono | S | Teasing loyalty and brokering (`i0045`–`i0047`, `i0136`–`i0139`) |
+| `GMR-REL-0009` | Hatono → Tamaki | S | Secondhand cringe, then devotion (`i0025`, `i0078`–`i0079`, `i0107`) |
+| `GMR-REL-0010` | Tamaki → Hatono | S | Shared-taste warmth and pledge; past withheld (`i0069`, `i0074`, `i0077`) |
+| `GMR-REL-0011` | Momo → Maika | O | Bitter reply to the apology, then owns it (`i0145`–`i0147`) |
+| `GMR-REL-0012` | Maika → Momo | O | Outburst, then sincere apology (`i0126`, `i0146`) |
+| `GMR-REL-0013` | Momo → Yūki | O | Agrees to rebuild, then severs the tie (`i0171`, `i0181`–`i0184`) |
+| `GMR-REL-0014` | Yūki → Momo | O | Hides the Suda romance behind a shift lie (`i0172`, `i0181`) |
+| `GMR-REL-0015` | Rin → Yonsu | O | Disguised disgust, decoy, timed rejection (`i0115`–`i0116`, `i0191`) |
+| `GMR-REL-0016` | Yonsu → Rin | O | Persistent romantic pursuit (`i0060`, `i0087`, `i0115`, `i0190`) |
+| `GMR-REL-0017` | Rin → Kakki | O | Face-saving transfer to Yoshida's band (`i0188`–`i0189`) |
+| `GMR-REL-0018` | Kakki → Rin | O | Non-hostile casualness (`i0188`–`i0189`) |
+| `GMR-REL-0019` | Takami → Maika | O | Bored detachment; disclaims responsibility (`i0114`, `i0128`, `i0157`) |
+| `GMR-REL-0020` | Maika → Takami | O | Affection; hurt by breakup and rebound (`i0125`–`i0129`) |
+| `GMR-REL-0021` | Takami → Ayame | O | Dating; otherwise opaque (`i0129`, `i0155`–`i0157`) |
+| `GMR-REL-0022` | Ayame → Takami | O | Stage admiration and blunt accountability (`i0114`, `i0155`, `i0157`) |
+| `GMR-REL-0023` | Ayame → Momo | O | Guarded inquiry through Hatono (`i0173`) |
+| `GMR-REL-0024` | Momo → Ayame | O | No content recorded; `UNRESOLVED` |
+| `GMR-REL-0025`, `GMR-REL-0026` | Hatono ↔ Takami/Ayame | HOLD | Only Hatono → Takami (dread, `i0050`, `i0129`) and Hatono → Ayame (goodwill, `i0169`, `i0173`) are argued. The `A↔B` order would instead make the second ID a reverse tie. `RESERVED` pending the author |
+| `GMR-REL-0027` | Hatono → her mother | O | Guitar debt and domestic reciprocity (`i0009`, `i0079`) |
+| `GMR-REL-0028` | Hatono's mother → Hatono | O | Loan, noise limits, job pressure, daily care (`i0009`, `i0042`, `i0079`, `i0158`) |
+| `GMR-REL-0029` | Hatono → her father | O | Fond childhood and musical inheritance (`i0062`, `i0073`, `i0102`) |
+| `GMR-REL-0030` | Hatono's father → Hatono | O | Current contact unattested; `UNRESOLVED` |
+
+Hatono's parents have no bound `GMR-S` ID yet (see `GMR-S-0017`–`0025`).
 
 | Administrative ID | Initial gap | State | Closure |
 |---|---|---|---|
-| GMR-GA-001 | No subjects/groups/ties admitted | **IN_PROGRESS (`V01` closed)** | `GMR-S-0001`–`0025`, `GMR-G-0001`–`0004`, `GMR-REL-0001`–`0030` populated at `GMR-TX-0001`; continues `V02`–`V12` |
+| GMR-GA-001 | No subjects/groups/ties admitted | **IN_PROGRESS (`V01` closed)** | 16 subjects (`GMR-S-0001`–`0016`), `GMR-G-0001`–`0004` and 28 directed ties (`GMR-REL-0001`–`0024`, `0027`–`0030`) bound for `V01`; `GMR-S-0017`–`0025` and `GMR-REL-0025`/`0026` reserved pending the author; continues `V02`–`V12` |
 | GMR-GA-002 | Ordinary/context/knowledge/relationship coverage unknown | **IN_PROGRESS (`V01` closed)** | `GMR-O-0001`–`0006` and `GMR-K-0001`–`0008` established in V01; longitudinal audit at `GMR_CP01 <= V03` |
 | GMR-GA-003 | No role, capability or development pattern established | **IN_PROGRESS (`V01` closed)** | `GMR-CG-0001`–`0006` recorded with rivals and zero imagined performance; continues `V02`–`V12` |
 
@@ -88,3 +126,4 @@ Full developed prose arguments for all rows below reside in [GMR_JP_V01_READING.
 | GMR-GH-001 | 2026-11-07 | Initialized subject/group/tie/knowledge/opportunity schemas | No fictional cast, skill or relationship findings |
 | GMR-GH-002 | 2026-12-26 | Added handoff contract §15.2 Japanese name-evidence fields to `GMR-S-nnnn` schema at G0/G1 gate review | Ready for V01 admission; zero fictional cast or narrative findings admitted yet |
 | GMR-GH-003 | 2026-12-26 | Atomic V01 closeout (`GMR-TX-0001`) | Added `GMR-S-0001`–`0025` (full §15.2 name verification), `GMR-G-0001`–`0004`, `GMR-REL-0001`–`0030`, `GMR-K-0001`–`0008`, `GMR-O-0001`–`0006`, `GMR-CG-0001`–`0006`; `i0206`–`i0207` V02 preview strictly excluded |
+| GMR-GH-004 | 2026-12-26 | ID binding and context correction (`GMR-R-0001`, `GMR-R-0002`) | Corrects the `GMR-GH-003` totals to 16 bound subjects and 28 bound directed ties; reserves `GMR-S-0017`–`0025` and `GMR-REL-0025`/`0026`; `GMR-CG-0002` read “zero-audience release” |

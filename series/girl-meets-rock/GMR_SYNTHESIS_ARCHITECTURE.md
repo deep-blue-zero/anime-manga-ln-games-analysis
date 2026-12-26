@@ -143,7 +143,7 @@ Synthetic dialogue, performances or scenarios remain derived tests, never primar
 | Gate | Acceptance evidence |
 |---|---|
 | G0 Foundation | Source/channel boundaries, sixteen duties, initialized schemas and depth reviewed |
-| G1 Admission/run | Selected witnesses/capabilities verified, owner-bounded scope and OPEN precondition; absent now |
+| G1 Admission/run | Selected witnesses/capabilities verified, owner-bounded scope and OPEN precondition; current state in `GMR-GR` |
 | G2 Sequential completion | Full inspected page/component coverage and atomic readings |
 | G3 Longitudinal reconciliation | Group/subject/relationship, time/knowledge and depicted-expression/form histories reconciled |
 | G4 Claim stabilization | Tested retrieval, retained alternatives and propagated revisions |
@@ -162,7 +162,7 @@ Source-complete is not synthesis-ready. Manga completion never certifies audio/A
 
 SUBSTANTIVE_ANALYSIS covers future readings/interpretive updates; DEEP_SYNTHESIS covers checkpoints, retrospective specialist studies, monographs and model/evaluator work; PREMIUM_QUALITY_FIRST covers architecture and continuous integration because false channel assumptions propagate. Stable indexing is BOUNDED_STANDARD, hashes ROUTINE_FAST. Resolve actual configuration via the [reasoning policy](../../governance/source-policies/MANGA_ANIME_REASONING_AND_MODEL_ROUTING_POLICY.md).
 
-The [long-series protocol](../../governance/source-policies/MANGA_ANIME_LONG_SERIES_HYBRID_EXECUTION_PROTOCOL.md) favors local source-capable readings/ledgers, fresh fully supplied synthesis, independent review and designated integration. Current capability is metadata/documents only. Verify transport, processing, STILL_IMAGE/TEXT inspection, interpretation and persistence under [capability routing](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md). No audio capability has been tested or claimed.
+The [long-series protocol](../../governance/source-policies/MANGA_ANIME_LONG_SERIES_HYBRID_EXECUTION_PROTOCOL.md) favors local source-capable readings/ledgers, fresh fully supplied synthesis, independent review and designated integration. Verified capability and the authorized run are recorded in the [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) and `GMR-GR-0002`. Verify transport, processing, STILL_IMAGE/TEXT inspection, interpretation and persistence under [capability routing](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md). No audio capability has been tested or claimed.
 
 [Handoffs](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md) include base snapshot, full exact input/output paths/digests, authority, source/channel/admission/knowledge boundary, owners and unresolved obligations. Return complete outputs and change/evidence manifests. Compare base/candidate/current, retrieve central evidence and check lost causal steps, ordinary life, Japanese/form detail and counterarguments. One mutable owner per register applies.
 

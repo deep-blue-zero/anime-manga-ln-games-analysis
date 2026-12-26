@@ -2,7 +2,7 @@
 title: "Girl meets Rock! — Depicted Music and Page Form Register"
 artifact_id: GMR_FORM_REGISTER
 artifact_type: depicted_music_page_form_register
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -18,7 +18,7 @@ last_updated: 2026-12-26
 
 ## Responsibility
 
-Record how manga depicts expression, performance and audience response, without treating depiction as heard execution. The bibliographic premise justifies this capture responsibility; actual music/form specialist need remains unassessed. No page, lyric, instrument or performance has been inspected.
+Record how manga depicts expression, performance and audience response, without treating depiction as heard execution. The bibliographic premise justifies this capture responsibility; actual music/form specialist need remains unassessed. At INITIAL (2026-11-07) no page, lyric, instrument or performance had been inspected; admitted records begin with `V01` below.
 
 | Record / key | Required fields |
 |---|---|
@@ -50,6 +50,24 @@ Full developed prose arguments for all records below reside in [GMR_JP_V01_READI
 - **`GMR-PA-0001`–`0011` (Attributed Performance Claims & Reliability Limits):** Novice Hatono praising Takami (`i0012`, `i0051`, `i0123`), critiquing Yonsu (`「ねっとりした歌声」` (“sticky singing voice”), `i0068`), and brutally self-diagnosing playback (`i0070` P2) vs. boys' shrugs (`i0070` P3); Maruta confessing zero band experience and arbitrary grading (`i0084` P1, P4) while silently panning La Cittadella (`「マシなのは幸山のベースぐらい」` (“The only passable thing is Kōyama's bass”), `i0088` P1) yet speaking false praise (`i0088` P2); Ayame's romantically inflected praise of Takami (`i0155` P3–P4) & Takami's attributed tempo note (`「ちょっと走り気味じゃない？」` (“Aren't you rushing the tempo a little?”), `i0155` P4); **diametrically opposed appraisals of Hatono's singing** — middle-school peers (`「クセすごいな / キモくない？」` (“extreme quirks / kinda creepy?”), `i0104`) vs. Rin's wordless rapture and `「神…… はとちゃん」` (“God…… Hato-chan”, `i0108`, `i0117`, `i0196`).
 - **`GMR-AR-0001`–`0006` (Drawn Audience Responses & Rival Causes):** 4-way Welcome Live split (`i0025`–`i0030`: insider hype, chilled freshmen, scowling teachers, Hatono moved by shamelessness); mother's volume scolding (`i0042` P2); Takami's hallway crowd explicitly confounded by looks (`「イケメンちゃう？」` (“Isn't he good-looking?”), `i0051` P3); audition pass/fail institutional sorting (`i0089`); June 1 cheering vs. Hatono's private mortification (`i0123`); Rin's ambiguous shock splash (`i0108` — cringe vs. awe unresolved until `i0117`).
 
+#### Passage ID map (`GMR-DA`, `GMR-L`, `GMR-PA`, `GMR-AR`)
+
+`GMR-DA-000n`, `GMR-L-000n` and `GMR-PA-000n` bind to the matching cell of row *n* in the eleven-row table of [reading §6.1](readings/GMR_JP_V01_READING.md). The six `GMR-AR` IDs follow the order of the six responses listed above. Other response cells in that table carry no `GMR-AR` ID.
+
+| §6.1 row | Passage | `GMR-DA` | `GMR-L` | `GMR-PA` | `GMR-AR` |
+|---|---|---|---|---|---|
+| 1 | Guitar purchase and test-play avoidance (`i0007`–`i0011`) | `GMR-DA-0001` | `GMR-L-0001` | `GMR-PA-0001` | — |
+| 2 | Takami's shop test-play (`i0011`–`i0013`) | `GMR-DA-0002` | `GMR-L-0002` | `GMR-PA-0002` | — |
+| 3 | Welcome Live (`i0022`–`i0030`) | `GMR-DA-0003` | `GMR-L-0003` | `GMR-PA-0003` | `GMR-AR-0001` (`i0025`–`i0030`) |
+| 4 | Bedroom unboxing and chord drill (`i0040`–`i0045`) | `GMR-DA-0004` | `GMR-L-0004` | `GMR-PA-0004` | `GMR-AR-0002` (`i0042` P2) |
+| 5 | Hallway practice (`i0048`–`i0051`) | `GMR-DA-0005` | `GMR-L-0005` | `GMR-PA-0005` | `GMR-AR-0003` (`i0051` P3) |
+| 6 | La Cittadella first rehearsal and playback (`i0066`–`i0070`) | `GMR-DA-0006` | `GMR-L-0006` | `GMR-PA-0006` | — |
+| 7 | Routine solo practice and tuning (`i0054`, `i0079`, `i0080`, `i0124`, `i0158`, `i0185` P4) | `GMR-DA-0007` | `GMR-L-0007` | `GMR-PA-0007` | — |
+| 8 | Freshman audition (`i0081`–`i0089`) | `GMR-DA-0008` | `GMR-L-0008` | `GMR-PA-0008` | `GMR-AR-0004` (`i0089`) |
+| 9 | Hatono's solo and karaoke flashback (`i0092`–`i0117`) | `GMR-DA-0009` | `GMR-L-0009` | `GMR-PA-0009` | `GMR-AR-0006` (`i0108`, `i0117`) |
+| 10 | June 1 campus live (`i0119`–`i0123`) | `GMR-DA-0010` | `GMR-L-0010` | `GMR-PA-0010` | `GMR-AR-0005` (`i0123`) |
+| 11 | Off-stage, rehearsal and finale threshold (`i0141`, `i0155`, `i0198`–`i0199`) | `GMR-DA-0011` | `GMR-L-0011` | `GMR-PA-0011` | — |
+
 ### Page Form, Spread Architecture & Expressive Economy (`GMR-V-0001`–`0006`)
 - `GMR-V-0001`: Spread/diptych/splash inventory — exactly `2` true continuous double-page color art spreads (`i0004`–`i0005`, `i0096`–`i0097`), `1` single-page color opener (`i0058`, color-to-B&W split on facing spread `i0058`–`i0059`), `2` bounded full-page splash diptychs retaining center white gutters (`i0028`–`i0029`, `i0108`–`i0109`), and `1` monochrome standalone splash (`i0106`).
 - `GMR-V-0002`: `11` RTL page-turn reveal hinges (`iODD` → `iEVEN`: `i0007`→`0008`, `i0023`→`0024`, `i0027`→`0028`–`0029`, `i0069`→`0070`, `i0087`→`0088`, `i0107`→`0108`–`0109`, `i0151`→`0152`, `i0153`→`0154`, `i0177`→`0178`, `i0191`→`0192`, `i0195`→`0196`).
@@ -76,3 +94,4 @@ Full developed prose arguments for all records below reside in [GMR_JP_V01_READI
 |---|---|---|---|
 | GMR-FH-001 | 2026-11-07 | Initialized distinct depicted/action/text/assertion/audience/form schemas | No fictional sound or musical-quality finding |
 | GMR-FH-002 | 2026-12-26 | Atomic V01 closeout (`GMR-TX-0001`) | Added `GMR-DA`/`L`/`PA`-`0001`–`0011`, `GMR-AR-0001`–`0006`, `GMR-V-0001`–`0006` (qualified expressive-economy test + `2x` `i0185` P2 correction), `GMR-J-0001`–`0005`, `GMR-RD-0001`–`0004`; zero audio inference |
+| GMR-FH-003 | 2026-12-26 | Passage ID map added (`GMR-R-0002`) | Binds `GMR-DA`/`L`/`PA`-`0001`–`0011` and `GMR-AR-0001`–`0006` one to one; no finding changed |

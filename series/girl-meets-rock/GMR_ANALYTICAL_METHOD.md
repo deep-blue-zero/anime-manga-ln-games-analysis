@@ -19,7 +19,7 @@ recommended_reasoning_class: DEEP_SYNTHESIS
 
 ## 1. A manga method with a bounded music lens
 
-Adapt the [generic manga method](../../governance/analytical-methods/GENERIC_MANGA_ANALYTICAL_METHOD.md) for supplied Japanese V01–12. The [architecture](GMR_SYNTHESIS_ARCHITECTURE.md) owns accumulation. Bibliographic context identifies a music-club/band premise, but no primary narrative has been inspected. No cast, song, instrument, event or relationship may be filled from familiarity.
+Adapt the [generic manga method](../../governance/analytical-methods/GENERIC_MANGA_ANALYTICAL_METHOD.md) for supplied Japanese V01–12. The [architecture](GMR_SYNTHESIS_ARCHITECTURE.md) owns accumulation. Bibliographic context identifies a music-club/band premise, but at INITIAL no primary narrative had been inspected. No cast, song, instrument, event or relationship may be filled from familiarity.
 
 The source is manga, with **no supplied audio witness**. Analyze what pages depict or assert about music, expression and audience response; do not claim to hear it. This boundary protects rather than narrows literary work: graphic representation of sound can be analyzed deeply as form, causality, performance presentation and relational evidence.
 
@@ -27,7 +27,7 @@ Record prior exposure before a future run and exclude unadmitted knowledge. Fres
 
 ## 2. Source lock and full page coverage
 
-No narrative is authorized now. A future run needs an OPEN precondition and explicit bounded scope. Use `GMR-JP-Vnn` keys bound to immutable bytes, edition/language and versioned spine/image map. Presence, transport, verification, admission, inspection and closure are separate; changed bytes are a distinct witness pending equivalence.
+Every run needs an OPEN precondition and explicit bounded scope; the [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) records the authorized run. Use `GMR-JP-Vnn` keys bound to immutable bytes, edition/language and versioned spine/image map. Presence, transport, verification, admission, inspection and closure are separate; changed bytes are a distinct witness pending equivalence.
 
 Verify numeric order and actual chapters. Map all image occurrences including covers, inserts, narrative, notes, bonus, colophon and previews. Extras can carry later knowledge. Page states are REVIEWED_MATERIAL, NO_MATERIAL_ADDITION, DUPLICATE, EXCLUDED and UNRESOLVED_READABILITY, with exact extent/reason.
 

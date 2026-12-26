@@ -2,7 +2,7 @@
 title: "Girl meets Rock! — Checkpoint and Reconstruction Register"
 artifact_id: GMR_CHECKPOINT_REGISTER
 artifact_type: checkpoint_reconstruction_register
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -100,3 +100,4 @@ Append actual outcomes and preserve former holds. Never invent hashes, authoriza
 | GMR-INT-H001 | 2026-11-07 | Initialized transactions, roles, dependencies, model coverage and gates | CLOSED bootstrap; no narrative or performance analysis begun |
 | GMR-INT-H002 | 2026-12-26 | Recorded independent G0 (`GMR-GR-0001`) and G1 (`GMR-GR-0002`) passes, updated `GMR-TX` for §15.6/telemetry/delivery, and activated `GMR-RUN-20261226-V01-V12` | `SEQUENTIAL_ANALYSIS_LOCK = OPEN`; `V01`–`V12` authorized (`continuous_sequential`); next operation `V01` |
 | GMR-INT-H003 | 2026-12-26 | Atomically closed `GMR-JP-V01` (`GMR-TX-0001`) with 5-context multi-agent reconciliation and `12/12` Critical Reviewer fixes adopted | `committed_high_water_mark: V01` (`1/12` volumes closed; `211/211` admitted occ. + `2/2` sealed V02 preview excluded); next operation `V02`; `GMR_CP01` scheduled `<= V03` |
+| GMR-INT-H004 | 2026-12-26 | Corrections to accepted receipts, which keep their wording | `GMR-TX-0001` lists `GMR-S-0001`–`0025` and `GMR-REL-0001`–`0030`: 16 subjects and 28 directed ties are bound, the rest reserved (`GMR-R-0002`). The reading's `GMR-TX-V01` is `GMR-TX-0001` (`GMR-R-0003`). `GMR-FREEZE-V01-CH01`–`CH11` and `MAIN-EXIT` are recorded in reading §1.4, not here. `GMR-GR-0001` says v1.2 prose was not rewritten; the v1.3 architecture did replace the independent-source-reading paragraphs, whose v1.2 text remains at Git commit `63bcb9f38` |

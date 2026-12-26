@@ -2,7 +2,7 @@
 title: "Girl meets Rock! — Evidence, Claim and Revision Ledger"
 artifact_id: GMR_CLAIM_LEDGER
 artifact_type: evidence_claim_revision_ledger
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -18,7 +18,7 @@ last_updated: 2026-12-26
 
 ## Responsibility and schemas
 
-Route exact evidence to complete causal, relational, Japanese and graphic arguments, preserving serious rivals. No narrative claim, quotation, musical judgment or forecast exists now.
+Route exact evidence to complete causal, relational, Japanese and graphic arguments, preserving serious rivals. At INITIAL (2026-11-07) no narrative claim, quotation, musical judgment or forecast existed; admitted records begin with `V01` below.
 
 | Record / key | Required fields |
 |---|---|
@@ -53,10 +53,10 @@ Full developed prose arguments for all rows below reside in [GMR_JP_V01_READING.
 |---|---|---|---|---|
 | `GMR-C-0001.v1` | Hatono's V01 musical decisions are mediated by acute self-consciousness and ordinary domestic/social contingencies rather than pure technical ambition. | `INFERENCE` (high) | `GMR-E-0001`, `0005`, `0008`, `0012`, `0014`; rival: shōnen awakening spine (`§3.2`); falsified if debt/Midori/self-consciousness recede cleanly in V02+. | `readings/GMR_JP_V01_READING.md` §§3, 4.1 |
 | `GMR-C-0002.v1` | Every depicted V01 musical sequence shows listener judgment is socially confounded rather than an objective acoustic metric (`GMR-SG-003`). | `OBSERVATION` / `INFERENCE` (high) | `GMR-E-0002`, `0005`, `0009`, `0011`, `0013`, `0014`, `0016`; falsified if future volume establishes uncontested consensus without social mediation. | `readings/GMR_JP_V01_READING.md` §§3.1, 6.1 |
-| `GMR-C-0003.v1` | Both `ラチッタデッラ` and `sound sleep` collapse from divergent private motives and romantic/institutional friction rather than uniform musical weakness. | `OBSERVATION` (high) | `GMR-E-0009`, `0011`, `0013`, `0017`, `0021`, `0022`; counterevidence: `ラチッタデッラ` audition failure accelerated apathy. | `readings/GMR_JP_V01_READING.md` §5.3 |
+| `GMR-C-0003.v1` | Both `ラチッタデッラ` and `sound sleep` collapse from divergent private motives and romantic/institutional friction rather than uniform musical weakness. | `INFERENCE` (high; was `OBSERVATION`, `GMR-R-0004`) | `GMR-E-0009`, `0011`, `0013`, `0017`, `0021`, `0022`; counterevidence: `ラチッタデッラ` audition failure accelerated apathy. | `readings/GMR_JP_V01_READING.md` §5.3 |
 | `GMR-C-0004.v1` | Rin Kōyama conducts covert club-wide surveillance and timed social engineering, pivoting into intense Hatono-centered zealotry after Ch. 8 while pre-Ch. 8 motive stays `UNRESOLVED`. | `INFERENCE` (high) | `GMR-E-0009`, `0015`, `0019`, `0021`–`0023`; rival: premeditated pre-Ch. 8 vocal scouting (`GMR-D-0001`). | `readings/GMR_JP_V01_READING.md` §§5.2, 7.1 |
 | `GMR-C-0005.v1` | Momo Uchida's Day-1 warmth masks genuine non-comprehension of romantic feelings and abandonment fear, paired with candid self-accountability and moral refusal to trust manipulation. | `OBSERVATION` / `INFERENCE` (high) | `GMR-E-0004`, `0017`, `0018`, `0021`, `0023`; falsified if Momo immediately drops distrust of Rin without negotiation. | `readings/GMR_JP_V01_READING.md` §§5.2, 5.4 |
-| `GMR-C-0006.v1` | Non-club peer Midori Yaga serves as Hatono's primary low-filter ordinary anchor and benign strategic foil (`i0203`–`i0204`). | `OBSERVATION` (high) | `GMR-E-0006`, `0009`, `0018`, `0024`; counterevidence: blunt sarcasm masks loyalty. | `readings/GMR_JP_V01_READING.md` §§4.1, 5.2 |
+| `GMR-C-0006.v1` | Non-club peer Midori Yaga serves as Hatono's primary low-filter ordinary anchor and benign strategic foil (`i0203`–`i0204`). | `INFERENCE` (high; was `OBSERVATION`, `GMR-R-0004`) | `GMR-E-0006`, `0009`, `0018`, `0024`; counterevidence: blunt sarcasm masks loyalty. | `readings/GMR_JP_V01_READING.md` §§4.1, 5.2 |
 | `GMR-C-0007.v1` | Expressive economy in V01 is **relational and selective**—partially confirmed through calibrated baseline micro-shifts, yet bounded by lighting/irony dependence (`i0050`, `i0108`, `i0154`), comic hyperbole, and precision hardware. | `INFERENCE` (moderate-high) | `GMR-V-0006`; counterexamples in `i0038`, `i0050`, `i0108`, `i0154`, `i0198` P1–P2; zero creator-intent claims. | `readings/GMR_JP_V01_READING.md` §4.3 |
 | `GMR-C-0008.v1` | V01 deploys biography-grounded Osaka Kansai-ben vs. Standard Japanese contrast (with 4 Hatono code-switches and strategic Rin register shifts) and segregates quoted lyrics (`僕`) from personal self-report (`私`). | `OBSERVATION` (high) | `GMR-J-0001`–`0005`; `GMR-E-0005`, `0010`, `0012`, `0014`, `0018`, `0023`. | `readings/GMR_JP_V01_READING.md` §6.2 |
 | `GMR-C-0009.v1` | Ayame Fujii combines defensive elitism with pragmatic decency and guarded reputational vulnerability, contrasting with Kōki Takami's smooth moral detachment. | `OBSERVATION` / `INFERENCE` (moderate) | `GMR-E-0015`, `0019`, `0020`; rival: instrumental gossip-fishing (`GMR-D-0004`). | `readings/GMR_JP_V01_READING.md` §§5.2, 7.1 |
@@ -72,13 +72,25 @@ Full developed prose arguments for all rows below reside in [GMR_JP_V01_READING.
   - `GMR-FC-0005`: Hatono's summer part-time job (`「バイト」` (“part-time job”), `i0079`) re-emerges as a real scheduling/resource constraint.
   - `GMR-FC-0006`: `protocol.`'s intra-band romance (`Takami–Ayame`) and Ayame's concern over Momo (`i0173`) generate renewed cohort friction.
 
+### Revisions and Reading Errata (`GMR-R-0001`–`0004`)
+
+The accepted V01 reading keeps its bytes. These rows govern where they differ from it.
+
+| Revision ID | Date | Earlier wording and location | Current wording | Transition and evidence | Propagation |
+|---|---|---|---|---|---|
+| `GMR-R-0001` | 2026-12-26 | Reading §5.2: Hatono sings freely “only in a guaranteed zero-audience night room”; `GMR-CG-0002`: “zero-audience release” | She sings freely where she believes herself alone. Rin in fact witnesses the performance | `REVISE`; reading §§2, 4.1 and `GMR-E-0014`/`0015` (`i0107`–`i0109`, `i0117`) | `GMR-CG-0002` corrected; any later rule about her singing must use perceived solitude, not absence of an audience |
+| `GMR-R-0002` | 2026-12-26 | Reading §§5.1, 5.4, 6.1, 7.4, 7.5: ID ranges `GMR-S-0017`–`0025`, `GMR-REL-0011`–`0030`, `GMR-DA`/`L`/`PA`/`AR` | One-to-one maps in the group ledger and form register; `GMR-S-0017`–`0025` and `GMR-REL-0025`/`0026` are reserved | `REVISE` (record binding only; no finding changes) | Group ledger, form register, checkpoint register |
+| `GMR-R-0003` | 2026-12-26 | Reading §§7.4, 7.7: `GMR-TX-V01`. Reading §7.5 B: Phase 1 covered `170/213` pages | The transaction is `GMR-TX-0001`. `170/213` is the reviewer's Phase 1 and Phase 2 total | `REVISE`; reading §1.1 and `GMR-TX-0001` | None |
+| `GMR-R-0004` | 2026-12-26 | `GMR-C-0003.v1` and `GMR-C-0006.v1` (also reading §7.2): warrant `OBSERVATION` (high) | `INFERENCE` (high); propositions unchanged | `REVISE` (warrant class only); each asserts a cause or an interpretive role, not a page observation | Claim table |
+
 | Administrative ID | Initial condition | State | Closure |
 |---|---|---|---|
 | GMR-EA-001 | No admitted evidence/claims or tested locators | **IN_PROGRESS (`V01` closed)** | `GMR-E-0001`–`0024`, `GMR-C-0001.v1`–`0010.v1`, `GMR-D-0001`–`0005` established and locator-checked at `GMR-TX-0001` |
 | GMR-EA-002 | Depicted-versus-heard inference not yet applicable to inspected scenes | **ACTIVE_ENFORCED (`V01` closed)** | `GMR-C-0002.v1` & `GMR-D-0003` enforce exact page warrants under `GMR-SG-003` |
-| GMR-EA-003 | No predictions or independent tests | **IN_PROGRESS (`V01` closed)** | `GMR-FC-0001`–`0006` frozen at `i0199` (insulated from `i0206`–`i0207`) for V02+ adjudication |
+| GMR-EA-003 | No predictions or independent tests | **IN_PROGRESS (`V01` closed)** | `GMR-FC-0001`–`0006` frozen at `i0199` (insulated from `i0206`–`i0207`) for V02+ adjudication; other reading contexts opened the preview before closeout, so adjudication must state whether the preview touches a forecast's outcome |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | GMR-EH-001 | 2026-11-07 | Initialized evidence/claim/dispute/revision/forecast schemas | No musical or literary claim promotion |
 | GMR-EH-002 | 2026-12-26 | Atomic V01 closeout (`GMR-TX-0001`) | Added `GMR-E-0001`–`0024`, `GMR-C-0001.v1`–`0010.v1`, `GMR-D-0001`–`0005`, `GMR-FC-0001`–`0006`; zero revisions needed yet (`V01` initial baseline) |
+| GMR-EH-003 | 2026-12-26 | Post-closeout corrections | Added `GMR-R-0001`–`0004`; no claim proposition changed |
