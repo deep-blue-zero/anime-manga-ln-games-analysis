@@ -86,6 +86,7 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 - Analytical coverage:
   - `volumes-04-06`: MANGA VOLUME: Volumes 04–06: debut in Volume 04 through the Reze arc. No represented thought; what he knows of the earlier Chainsaw is withheld.; continuity `japanese-manga`
 - Reviewed current evidence:
+  - [`cm-claim-ledger` — Claim ledger V05–V06: Beam entries in CM-C-0009 and CM-C-0026](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
   - [`cm-state-ledger` — State ledger V04–V06: CM-S-0055 and Beam's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v04-reading` — V04 deep reading: the Kanagawa debut as the Shark Fiend swimming through solid ground](../../series/chainsaw-man/readings/CM_JP_V04_READING.md)
   - [`cm-v05-reading` — V05 deep reading: assignment as Denji's partner and fanatical Chainsaw devotion](../../series/chainsaw-man/readings/CM_JP_V05_READING.md)
