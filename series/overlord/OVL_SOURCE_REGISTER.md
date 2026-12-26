@@ -10,7 +10,7 @@ superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: OVL-INITIAL
 authority_scope: "C1-verified witness bindings, component classification, exclusions and activation boundaries"
-source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; V01 (OVL-JP-V01-W01) closed under OVL-TX-0001; V02 authorized next after OVL_CP01"
+source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; V01 (OVL-JP-V01-W01) closed under OVL-TX-0001 and reconciled at OVL_CP01; V02 authorized next"
 canonical_home: series/overlord/OVL_SOURCE_REGISTER.md
 created: 2026-11-15
 last_updated: 2026-12-26
@@ -56,7 +56,7 @@ On 2026-12-26, deterministic container verification independently recomputed exa
 | Witness slot | Verified Japanese OPF title | Exact bytes | Fresh SHA-256 | Spine / img occ. | Colophon ebook edition & print base | Admission status |
 | --- | --- | ---: | --- | --- | --- | --- |
 | `OVL-JP-V01-W01` | オーバーロード1　不死者の王 | 7,431,234 | `cb8d44f4008f21181923d8c67797038c7fea20a037a706b42f3457dff5fd8ff5` | 38 / 28 | `2017-12-01` (`ver.004`); print `2012-08-10` 1st / `2017-04-15` 19th | `ADMITTED_CLOSED` (`OVL-TX-0001`) |
-| `OVL-JP-V02-W01` | オーバーロード2　漆黒の戦士 | 7,556,372 | `0b73f685a56996d10ade891750108d24e0c02595879884ea9db50a4a0e138859` | 37 / 24 | `2017-12-01` (`ver.006`); print `2012-12-12` 1st / `2017-04-15` 21st | `AUTHORIZED_NEXT` (after `OVL_CP01`) |
+| `OVL-JP-V02-W01` | オーバーロード2　漆黒の戦士 | 7,556,372 | `0b73f685a56996d10ade891750108d24e0c02595879884ea9db50a4a0e138859` | 37 / 24 | `2017-12-01` (`ver.006`); print `2012-12-12` 1st / `2017-04-15` 21st | `AUTHORIZED_NEXT` |
 | `OVL-JP-V03-W01` | オーバーロード3　鮮血の戦乙女 | 6,349,354 | `657ef7edd6312b535eaf54f3cd7ba44ec12fc40e8b1c72c9bffaf3ed627f836d` | 37 / 27 | `2017-12-01` (`ver.007`); print `2013-04-11` 1st / `2017-04-15` 20th | `VERIFIED_UNADMITTED` |
 | `OVL-JP-V04-W01` | オーバーロード4　蜥蜴人の勇者たち | 8,269,057 | `222e5d8d5c68dfc228696680a88e8b5a29fd7ec1d1e79bef92b9bfffc622b5b8` | 38 / 33 | `2017-12-01` (`ver.004`); print `2013-08-12` 1st / `2017-04-15` 18th | `VERIFIED_UNADMITTED` |
 | `OVL-JP-V05-W01` | オーバーロード5　王国の漢たち ［上］ | 6,195,254 | `4dd8eaba8cc467e5779f9c82d7c304397fe5363a88225c3f3e754efad5a74897` | 37 / 33 | `2017-12-01` (`ver.003`); print `2014-01-09` 1st / `2017-04-15` 17th | `VERIFIED_UNADMITTED` (upper; closes before `V06`) |
