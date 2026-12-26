@@ -69,6 +69,8 @@ The reconciled set, R, is the sole analytical edition on integration. It has fou
 
 The claim register adds 138 release decisions, LLS-CR-4801 through LLS-CR-4938. Start with the comparison for the main differences. Use the earlier episode and season records with any subsequent decisions at their proper scope.
 
+The [television freeze](../07%20Audits%20and%20Manifests/final_release_checksums/LLS_A_RELEASE_FREEZE.json) identifies the [published edition](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/9b795e96ee3fe8ddc4cb7a230b82115b72bc4f1d) in [PR 1095](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1095) and its successful [repository audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/51935440397). Read that revision with the release inventory for the exact bytes. The map remains mutable.
+
 [Acceptance and handoff](../07%20Audits%20and%20Manifests/LLS_ACCEPTANCE.md) · [Claim revisions](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER.md) · [Dependencies](../06%20Evidence%20and%20Indexes/machine_readable_indexes/LLS_A_R_DEPENDENCIES.json) · [Release inventory](../08%20Full-Series%20Synthesis%20and%20Release/final_release_package/LLS_TELEVISION_INVENTORY.json)
 
 The [production manifest](../07%20Audits%20and%20Manifests/LLS_PHASE_A_PRODUCTION.md) and [release contract](../00%20Frameworks/LLS_TELEVISION_AND_SUPPLEMENTARY_RELEASES.md) keep the three stages distinct. The television run has ended. Phase B awaits separate owner authorization and supplied sources. No supplement has been admitted. Phase C would follow accepted changes through to their consequences. Earlier instructions in the dated history below describe those checkpoints.
