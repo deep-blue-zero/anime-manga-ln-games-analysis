@@ -120,10 +120,11 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - _None._
 - Analytical coverage:
   - `volume-10`: MANGA VOLUME: Volume 10 (Chapters 80–88): grief, the plea to be Makima's dog, Power's death, the childhood memory behind the door and catatonia until Chainsaw Man erupts. Pochita's conduct afterward is not evidence about Denji's choices.; continuity `japanese-manga`
+  - `volume-11`: MANGA VOLUME: Volume 11 (Chapters 89–97): reawakening, refusing a passive life, avowed desires and continued attachment to Makima, the heart-decoy ambush, cooking and eating her, taking in Nayuta and the school-uniform exit. That the contract with Pochita survived Makima's attempt to void it is an inference, and enrollment in school is open.; continuity `japanese-manga`
   - `volumes-01-09`: MANGA VOLUME: Volumes 01–09 (Chapters 1–79): debt-bound life, merger with Pochita, Public Safety service, the Kanagawa raid, the Reze arc, the international assassins, Hell, and the September 12 Gun Devil strike. Surname is unattested; Volume 10 is a separate entry.; continuity `japanese-manga`
 - Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger V01–V10: CM-C-0001–0004 with later revisions, CM-C-0050, CM-C-0058 and CM-C-0064, and Denji's disputes incl. CM-D-0012 and CM-D-0016; V10: CM-C-0004.v10, CM-C-0068.v2, CM-C-0070, CM-C-0071 and CM-D-0041](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V01–V10: CM-S-0001, causal chains, directed ties and ordinary-life controls for Denji; V10 records](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-claim-ledger` — Claim ledger V01–V11: CM-C-0001–0004 with later revisions, CM-C-0050, CM-C-0058 and CM-C-0064, and Denji's disputes incl. CM-D-0012 and CM-D-0016; V10: CM-C-0004.v10, CM-C-0068.v2, CM-C-0070, CM-C-0071 and CM-D-0041; V11: CM-C-0003.v7, CM-C-0004.v11, CM-C-0005.v7 and CM-C-0071.v2](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V01–V11: CM-S-0001, causal chains, directed ties and ordinary-life controls for Denji; V10 and V11 records](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v01-reading` — V01 deep reading: Denji's state profile, ordinary-life controls, directed relationships, voice and causal analysis](../../series/chainsaw-man/readings/CM_JP_V01_READING.md)
   - [`cm-v02-reading` — V02 deep reading: devil-merged combat, loyalty, hedonic flatness, Makima's wish bargain and ties](../../series/chainsaw-man/readings/CM_JP_V02_READING.md)
   - [`cm-v03-reading` — V03 deep reading: blood-loop improvisation, age and literacy, restraint beside Himeno and the Chainsaw-heart targeting](../../series/chainsaw-man/readings/CM_JP_V03_READING.md)
@@ -134,7 +135,8 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - [`cm-v08-reading` — V08 deep reading: refusal to kill conscious civilian dolls, self-immolation against Santa Claus and canine submission to Makima](../../series/chainsaw-man/readings/CM_JP_V08_READING.md)
   - [`cm-v09-reading` — V09 deep reading: non-erotic care for Power, chosen ignorance and the killing of Gun Fiend Aki](../../series/chainsaw-man/readings/CM_JP_V09_READING.md)
   - [`cm-v10-reading` — V10 deep reading: hedonic collapse after Aki's death, surrender to Makima, the opened dream door and catatonia](../../series/chainsaw-man/readings/CM_JP_V10_READING.md)
-  - [`cm-voice-register` — Voice register V01–V06 and V10: CM-L-0001, 0009, 0017, 0025, 0033, 0045, Denji; V10: CM-L-0078, Denji](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+  - [`cm-v11-reading` — V11 deep reading: reawakening, avowed desires, the heart-decoy ambush on Makima, eating her and taking in Nayuta](../../series/chainsaw-man/readings/CM_JP_V11_READING.md)
+  - [`cm-voice-register` — Voice register V01–V06, V10 and V11: CM-L-0001, 0009, 0017, 0025, 0033, 0045, Denji; V10: CM-L-0078, Denji; V11: CM-L-0091, 0093, 0095 and 0097, Denji](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="himeno"></a>
 
@@ -184,11 +186,12 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 - Analytical coverage:
   - `volume-06-briefing`: MANGA VOLUME: Volume 06, Chapter 52 only: a short on-page appearance and voiceover briefing Aki. Volume 05 is not claimed.; continuity `japanese-manga`
   - `volume-10`: MANGA VOLUME: Volume 10, Chapters 83–85: the armed ambush, hearing Makima's account and remaining present afterward. Later events of the volume are not claimed for him.; continuity `japanese-manga`
+  - `volume-11`: MANGA VOLUME: Volume 11, Chapters 91–97: testing Denji, sheltering him and Kobeni, the van extraction, his assessment of Denji, bringing Nayuta to him and leaving. The removal from China is his own report.; continuity `japanese-manga`
   - `volumes-02-04`: MANGA VOLUME: Volumes 02–04: flashback mentor in Volumes 02–03, then present action in Chapters 29–34. Contracts, combat limits and history with Makima are undisclosed.; continuity `japanese-manga`
   - `volumes-07-09`: MANGA VOLUME: Volumes 07–09: the assassin arc and covert move against Makima, Quanxi's execution, and support for Aki and Angel. Given name and active contract terms are undisclosed; the bonus pages after Volume 08 are paratext.; continuity `japanese-manga`
 - Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger V02–V10: CM-C-0014, CM-C-0017 and CM-C-0027 with later revisions, and CM-C-0054; V10: CM-C-0017.v4](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V02–V10: CM-S-0028, causal chains and Kishibe's directed ties; V10 records](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-claim-ledger` — Claim ledger V02–V11: CM-C-0014, CM-C-0017 and CM-C-0027 with later revisions, and CM-C-0054; V10: CM-C-0017.v4; V11: CM-C-0017.v5 and CM-C-0085.v1](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V02–V11: CM-S-0028, causal chains and Kishibe's directed ties; V10 and V11 records](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v02-reading` — V02 deep reading: the unnamed mentor's flashback and screws-loose maxim](../../series/chainsaw-man/readings/CM_JP_V02_READING.md)
   - [`cm-v03-reading` — V03 deep reading: the graveyard lecture to Himeno, still unnamed at that frontier](../../series/chainsaw-man/readings/CM_JP_V03_READING.md)
   - [`cm-v04-reading` — V04 deep reading: Kishibe's training of Denji and Power, admitted attachment, the challenge to Makima and the name reveal](../../series/chainsaw-man/readings/CM_JP_V04_READING.md)
@@ -196,8 +199,9 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - [`cm-v07-reading` — V07 deep reading: the warning about Quanxi, the reported near-depletion of his bodily payment reserve and the silent notepad plot against Makima](../../series/chainsaw-man/readings/CM_JP_V07_READING.md)
   - [`cm-v08-reading` — V08 deep reading: Quanxi's execution behind a self-tied blindfold and the refusal to look](../../series/chainsaw-man/readings/CM_JP_V08_READING.md)
   - [`cm-v09-reading` — V09 deep reading: cat-sitting, relaying Aki's withdrawal and co-signing Angel's recommendation letter](../../series/chainsaw-man/readings/CM_JP_V09_READING.md)
-  - [`cm-v10-reading` — V10 deep reading: the Anti-Makima Special Squad ambush and the confrontation with Makima](../../series/chainsaw-man/readings/CM_JP_V10_READING.md)
-  - [`cm-voice-register` — Voice register V04: CM-L-0026, Kishibe](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+  - [`cm-v10-reading` — V10 deep reading: the Anti-Makima Countermeasure Squad ambush and the confrontation with Makima](../../series/chainsaw-man/readings/CM_JP_V10_READING.md)
+  - [`cm-v11-reading` — V11 deep reading: testing the restored Denji, the safehouse, the extraction and removing Nayuta from China](../../series/chainsaw-man/readings/CM_JP_V11_READING.md)
+  - [`cm-voice-register` — Voice register V04 and V11: CM-L-0026, Kishibe; V11: CM-L-0095 and 0096, Kishibe](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="kobeni-higashiyama"></a>
 
@@ -220,10 +224,11 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - _None._
 - Analytical coverage:
   - `volume-10`: MANGA VOLUME: Volume 10, Chapters 85–86: alive with both arms, workplace abuse, rescue and the arcade date (i0115–i0141). The secret contract stays undisclosed.; continuity `japanese-manga`
+  - `volume-11`: MANGA VOLUME: Volume 11, Chapters 89–93: finishing the arcade dance, being targeted by Makima, the safehouse, voiced relief at leaving her family and the exchange with Denji about what is normal. She is not shown after i0098, and the secret contract stays undisclosed.; continuity `japanese-manga`
   - `volumes-02-08`: MANGA VOLUME: Volumes 02–08: rookie service, retention, partnered duty, the assassin arc and Hell. Her resignation is reported in Volume 09 (state ledger); Volume 10 is a separate entry. The secret contract is undisclosed.; continuity `japanese-manga`
 - Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger V02–V10: CM-C-0015 and CM-C-0021 with later revision; V10: CM-C-0073.v2](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V02–V10 (Volume 09: resignation report only): CM-S-0025 and Kobeni's directed ties; V10 records](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-claim-ledger` — Claim ledger V02–V11: CM-C-0015 and CM-C-0021 with later revision; V10: CM-C-0073.v2; V11: CM-C-0073.v3 and CM-C-0081.v1](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V02–V11 (Volume 09: resignation report only): CM-S-0025 and Kobeni's directed ties; V10 and V11 records](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v02-reading` — V02 deep reading: Kobeni's coerced career choice and the hotel knife breakdown](../../series/chainsaw-man/readings/CM_JP_V02_READING.md)
   - [`cm-v03-reading` — V03 deep reading: panic violence, family remittances, the secret contract and banquet conduct](../../series/chainsaw-man/readings/CM_JP_V03_READING.md)
   - [`cm-v04-reading` — V04 deep reading: melee counterattack, rescuing Denji and survivor's guilt](../../series/chainsaw-man/readings/CM_JP_V04_READING.md)
@@ -232,7 +237,8 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - [`cm-v07-reading` — V07 deep reading: the bought car, soft-serve rapport with Violence and being framed by Power](../../series/chainsaw-man/readings/CM_JP_V07_READING.md)
   - [`cm-v08-reading` — V08 deep reading: grief over the wrecked car and losing both arms in Hell](../../series/chainsaw-man/readings/CM_JP_V08_READING.md)
   - [`cm-v10-reading` — V10 deep reading: the Family Burger shift, the rescue by Chainsaw Man and the forced arcade date](../../series/chainsaw-man/readings/CM_JP_V10_READING.md)
-  - [`cm-voice-register` — Voice register V02–V04: CM-L-0013, 0030, Kobeni](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+  - [`cm-v11-reading` — V11 deep reading: the arcade finish, being used as bait by Makima, the safehouse and the talk about what is normal](../../series/chainsaw-man/readings/CM_JP_V11_READING.md)
+  - [`cm-voice-register` — Voice register V02–V04 and V11: CM-L-0013, 0030, Kobeni; V11: CM-L-0092, Kobeni](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="makima"></a>
 
@@ -254,10 +260,11 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - _None._
 - Analytical coverage:
   - `volume-10`: MANGA VOLUME: Volume 10 (Chapters 80–88): observed conduct, speech, self-reported doctrine and directed ties only. Sincerity and survival mechanics stay open (CM-D-0040, CM-D-0042).; continuity `japanese-manga`
+  - `volume-11`: MANGA VOLUME: Volume 11 (Chapters 89–97): observed conduct, speech, self-report and directed ties through her death and reported non-revival. Motives stay undetermined, Pochita's dream account is external report, and Nayuta is a separate subject.; continuity `japanese-manga`
   - `volumes-01-09`: MANGA VOLUME: Volumes 01–09: observed conduct, speech, stated doctrine and directed ties only, including the Volume 09 disclosure that she is the Control Devil. The volumes give no interior monologue, so motives, end goal and survival mechanism are undetermined.; continuity `japanese-manga`
 - Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger V01–V10: CM-C-0005, 0006 with later revisions, CM-C-0024 and disputes on Makima; V10: CM-C-0006.v11, CM-C-0060.v2, CM-C-0072.v2, CM-C-0075 and CM-D-0040/0042](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V01–V10: CM-S-0003 and Makima's directed ties; V10 records](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-claim-ledger` — Claim ledger V01–V11: CM-C-0005, 0006 with later revisions, CM-C-0024 and disputes on Makima; V10: CM-C-0006.v11, CM-C-0060.v2, CM-C-0072.v2, CM-C-0075 and CM-D-0040/0042; V11: CM-C-0006.v12, CM-C-0060.v3, CM-C-0082.v1 and CM-C-0083.v1](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V01–V11: CM-S-0003 and Makima's directed ties; V10 and V11 records](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v01-reading` — V01 deep reading: Makima's state profile, directed relationships and control registers](../../series/chainsaw-man/readings/CM_JP_V01_READING.md)
   - [`cm-v02-reading` — V02 deep reading: parallel exclusivity conditioning, the Gun Devil wish bargain and directed ties](../../series/chainsaw-man/readings/CM_JP_V02_READING.md)
   - [`cm-v03-reading` — V03 deep reading: alcohol deflection, tactile conditioning, the solitary script slip and the Shinkansen shooting](../../series/chainsaw-man/readings/CM_JP_V03_READING.md)
@@ -268,7 +275,8 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - [`cm-v08-reading` — V08 deep reading: surveillance through animals as reported, the descent into Hell, forced contract and the executions](../../series/chainsaw-man/readings/CM_JP_V08_READING.md)
   - [`cm-v09-reading` — V09 deep reading: the naming as the Control Devil, verbal compulsion, the recovered village memory and the Nikaho strike](../../series/chainsaw-man/readings/CM_JP_V09_READING.md)
   - [`cm-v10-reading` — V10 deep reading: Power's execution, the choreography claim, the Prime Minister contract and stated teleology, and command of Special Division 5](../../series/chainsaw-man/readings/CM_JP_V10_READING.md)
-  - [`cm-voice-register` — Voice register V01–V06 and V10: CM-L-0002, 0010, 0019, 0024, 0032, 0039, 0047, Makima; V10: CM-L-0078–0080, 0083–0084 and 0088, Makima](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+  - [`cm-v11-reading` — V11 deep reading: the hero broadcasts, the duel with Chainsaw Man, chained wound proxies, her defeat and death](../../series/chainsaw-man/readings/CM_JP_V11_READING.md)
+  - [`cm-voice-register` — Voice register V01–V06, V10 and V11: CM-L-0002, 0010, 0019, 0024, 0032, 0039, 0047, Makima; V10: CM-L-0078–0080, 0083–0084 and 0088, Makima; V11: CM-L-0089 and 0094, Makima](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="power"></a>
 
@@ -288,11 +296,12 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `volume-10`: MANGA VOLUME: Volume 10, Chapters 80–81: post-trauma care, the birthday visit and her death.; continuity `japanese-manga`
+  - `volume-10`: MANGA VOLUME: Volume 10, Chapters 80–81: a request for food on i0008, the birthday-cake visit and her death.; continuity `japanese-manga`
+  - `volume-11`: MANGA VOLUME: Volume 11, Chapters 89–91: temporary full Blood Devil revival, remembering Denji, defying Makima, naming him her first friend, the blood contract and dissolution. That she cannot return is not shown.; continuity `japanese-manga`
   - `volumes-01-09`: MANGA VOLUME: Volumes 01–09: Blood Fiend from the Bat Devil episode through the assassin arc, Hell, post-Hell trauma and flight during the Gun Fiend battle. Her death in Volume 10 is a separate entry.; continuity `japanese-manga`
 - Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger V01–V10: CM-C-0008 with later revisions on Power, incl. revision CM-R-0001; CM-C-0044.v1 (V07) and CM-C-0058 (V09); V10: CM-C-0008.v6, CM-C-0069 and CM-D-0013](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V01–V10: CM-S-0005, causal chains and Power's directed ties; V10 records](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-claim-ledger` — Claim ledger V01–V11: CM-C-0008 with later revisions on Power, incl. revision CM-R-0001; CM-C-0044.v1 (V07) and CM-C-0058 (V09); V10: CM-C-0008.v6, CM-C-0069 and CM-D-0013; V11: CM-C-0008.v7 and CM-C-0080.v1](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V01–V11: CM-S-0005, causal chains and Power's directed ties; V10 and V11 records](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v01-reading` — V01 deep reading: Power's state profile, Nyāko, Denji and Makima relationships, idiolect and hostage episode](../../series/chainsaw-man/readings/CM_JP_V01_READING.md)
   - [`cm-v02-reading` — V02 deep reading: Nyāko flashback interiority, the honored bargain and household life](../../series/chainsaw-man/readings/CM_JP_V02_READING.md)
   - [`cm-v03-reading` — V03 deep reading: opportunism, tending Aki and Himeno, and flight from the battlefield](../../series/chainsaw-man/readings/CM_JP_V03_READING.md)
@@ -302,8 +311,9 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - [`cm-v07-reading` — V07 deep reading: dread of Makima, the car crash that kills an assassin, credit-taking and playing dead](../../series/chainsaw-man/readings/CM_JP_V07_READING.md)
   - [`cm-v08-reading` — V08 deep reading: primal terror in Hell, lost arms and wounds](../../series/chainsaw-man/readings/CM_JP_V08_READING.md)
   - [`cm-v09-reading` — V09 deep reading: acute Darkness trauma, dependence on Denji's care, using Aki's name and fleeing with Nyāko](../../series/chainsaw-man/readings/CM_JP_V09_READING.md)
-  - [`cm-v10-reading` — V10 deep reading: post-Hell regression under Denji's care, the birthday-cake visit and her death](../../series/chainsaw-man/readings/CM_JP_V10_READING.md)
-  - [`cm-voice-register` — Voice register V01–V04: CM-L-0004, 0012, 0030, Power](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+  - [`cm-v10-reading` — V10 deep reading: her meal request after Aki's death, the birthday-cake visit and her death](../../series/chainsaw-man/readings/CM_JP_V10_READING.md)
+  - [`cm-v11-reading` — V11 deep reading: temporary Blood Devil revival, defiance of Makima, the blood contract and dissolution](../../series/chainsaw-man/readings/CM_JP_V11_READING.md)
+  - [`cm-voice-register` — Voice register V01–V04 and V11: CM-L-0004, 0012, 0030, Power; V11: CM-L-0090 and 0091, Power](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="quanxi"></a>
 
