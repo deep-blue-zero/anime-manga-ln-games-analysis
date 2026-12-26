@@ -1,0 +1,61 @@
+---
+series: OREGAIRU
+artifact_type: macrp_run_record
+scope: Main V2 and separately bounded 2026 additions
+generation: V2-extension-1
+status: draft_noncurrent
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: true
+---
+
+# Oregairu reconstruction run OR26
+
+This is operational provenance. No character evidence or second entrypoint is established by it.
+
+```yaml
+macrp_run:
+  run_id: OR26
+  modes:
+    main: MACRP-R
+    main_diagnostics: MACRP-T
+  pass_state: active
+  accepted_subjects: []
+  next_stage: seal independent probes and collect diagnostics
+  project_root: series/oregairu
+  canonical_entrypoint: series/oregairu/V2 Analysis/07 Archive and Manifests/OREGAIRU_V2_DRIVE_CORPUS_MAP.md
+  run_record_path: series/oregairu/Extension 2026/Run.md
+  held_artifacts: ["series/oregairu/Extension 2026", "series/oregairu/V2 Analysis/07 Archive and Manifests/OREGAIRU_V2_DRIVE_CORPUS_MAP.md"]
+  governing_method: OREGAIRU_V2_ANALYTICAL_METHOD.md 2.1
+  governing_architecture: OREGAIRU_V2_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE.md 2.3 with Method.md 1.0
+  reconstruction_method: GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md 1.3 and V2 Phase 8.5
+  baseline_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
+  publication_branch: series/oregairu
+  pull_request: null
+  last_audited_head: null
+  last_verified_checkpoint: 8e7c83f6ca1f6757985115fc53cc721c8f690f7e
+```
+
+## Mandate, holds and eligibility
+
+The owner’s 2026-12-26 Oregairu volume audit and MACRP execution brief requests a retrospective audit of every V2 reading, synthesis and model, MACRP-R for every eligible subject, bounded T for independently diagnosed gaps, and separate sequential expansion. No F, new adaptation work, registry updates, grading or merger. The integrator alone holds the paths above. Only the operational addition to the mutable map may change outside this directory. The original checkout had staged deletions. An isolated worktree reconciled the preserved PR 195 tip with main, yielding the exact main tree. Five open PRs at acquisition (1112, 1110, 1109, 1083, 1059) showed no competing series operation. No active prior series MACRP was located.
+
+**ELIGIBLE_WITH_LIMITS.** The registry entry is PRESENT_VERIFIED, imported G5, GIT_PRIMARY. The map, [edition and release findings](Admission.md), canonical method and architecture establish a mature legacy route. The separate owner-authorized X transaction uses the existing route under initiation §3.9. No series run closure or terminal seal is registered. The immutable ZIP and analytically frozen release require draft successors under MACRP §9.5. No supersession is effective. A successor promotion needs owner-reviewed atomic routing, with reciprocal changes only where permitted. Byte locks require an external route. Stop the affected work on authority ambiguity, unavailable evidence, conflicting ownership, material baseline drift, missing independent context or any unmet required review. Preserve open work in the record.
+
+## Frozen inputs and decision points
+
+All baseline paths are relative to V2 Analysis and identified by the 85-record corpus manifest at the baseline, subject to the builder exception in Admission. 03 contains 18 readings plus the post-V09 coda. 04 contains six checkpoint documents, ten longitudinal ledgers and the primary-first everyday ledger. In 05 use 01–12, SC01–06 and SC07. In 07 the adversarial audit controls older formulations. Under 06 use 13 for safe claims and 14 for continuous argument. Preserve Phase 8.5's 7 × 8 static rehearsals at their tested revisions. They cannot validate generated behavior, and the later three additions cannot inherit their results.
+
+The **Character Reconstruction Models** directory in 06 defines eleven R inputs by filename token. HACHIMAN, YUKINO and YUI have 02–04 portraits. IROHA, KOMACHI, HARUNO, HIRATSUKA and HAYAMA rely partly on distributed studies. TOTSUKA, MIURA and ZAIMOKUZA have SC01–03. Review all at earliest evidenced appearance, applicable A/B, C/D, E and chronology-valid later states. SC04–06 Ebina, Kawasaki and Sagami and the narrower mother, Shiromeguri, Rumi, Tobe, Orimoto and Tamanawa cases require individual reassessment. Screen other differentiated candidates. No matching discovery partition was found, so retain local names. Follow placement in the map, especially V07 bonus after V06, V06.5 Christmas after V09 and V14.5 stories 1–2 before V10, 3 late V14, 4–5 only after E.
+
+R tests attribution, coverage, counterexamples and missing integration. T diagnostic T1 concerns whether the V11 part0029 aquarium refusal exposes the entire rationale to both listeners. T2 concerns whether V13's contest language licenses a general veto or a narrower procedural objection. Inspect the exchanges and adjacent turns through scene closure, including silence and contrary cues. Stop at a speaker/recipient and information-boundary decision or recorded ambiguity. Do not recapture the arc or use later resolution to decide what was audible. Other units receive R sampling unless an additional named gap warrants a logged change. Ketsu, anthology and mook reconstruction remains REQUIRED after separate X review, assessed per lane against an identified reviewed snapshot.
+
+## Participants and inspection
+
+Local Codex on Windows, 2026-12-26. Verified file read/write, Japanese TEXT via EPUB XML, STILL_IMAGE via direct page display, local Git, isolated contexts. Zero continuous AV and zero audio, both NOT_APPLICABLE. No ML inference pipeline. Model and reasoning controls unavailable for independent verification. Use SUBSTANTIVE_ANALYSIS for unit work and DEEP_SYNTHESIS for adjudication and construction. Policies at baseline include reasoning 2.5, topology 1.5, inspection 1.2, initiation 1.13, continuation 1.4, long-series 1.3, handoff 1.6, archive 1.0, MACRP 1.1 and runbook 1.0.
+
+The coordinator has prior map and general series exposure. No prospective credit. Separate retrospective auditors E (01–06), M (06.5–10.5 plus attached record), L (11–14.5) receive only relevant Japanese volumes and corresponding reading files, source first, including independent mundane selections. Their work belongs to the audit initiated before reconstruction. For R/T, the principal owns all integration and workstreams 1–11, with separate specialist assignments for 1–3/6/8/11 and 4–5/7/9–10. A checks sources, opportunities, opposing evidence and locator fidelity. B owns 12 and searches independently outside citations. Use independent probe design, working-plane custody inaccessible to revisers, separate respondent contexts per arm, and a judge distinct from respondent and author. Require actual exposure and latent recognition receipts throughout. No raw payload enters Git.
+
+## Acceptance and next action
+
+All scope items are REQUIRED. Freeze findings before reconciliation, map occurrences to baseline and counterevidence, then draft analytical changes before operational deltas. Test E and G for every changed subject, A or B and C or controlled A for individuation, D for sustained interaction and F for new or generally revised central monographs. Include untargeted probes, match old, revised and unaided inputs where feasible, record the three exposure axes and calibration, and preserve failures. No masked reconstruction is prospective. Require protocol §12.1, rule-level A and B review, independent review at the exact candidate commit, §15.6 editorial check, chronological and source-free verification, author preflight and successful GitHub audit. No semantic acceptance yet. Next publish configuration, seal probes before revision and record independent findings.
