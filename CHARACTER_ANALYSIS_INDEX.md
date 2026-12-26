@@ -90,6 +90,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Aizawa Shota](characters/index/my-hero-academia.md#aizawa-shota) | My Hero Academia manga | `my-hero-academia:aizawa-shota@manga` | — |
 | [Akari](characters/index/yuru-camp.md#akari) | Japanese manga | `yuru-camp:akari@manga` | チビイヌ子; あかり |
 | [Akazaki Kokoro](characters/index/idoly-pride.md#akazaki-kokoro) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:akazaki-kokoro@v2-cross-media` | — |
+| [Aki Hayakawa](characters/index/chainsaw-man.md#aki-hayakawa) | Japanese main manga | `chainsaw-man:aki-hayakawa@japanese-manga` | 早川アキ; Hayakawa Aki |
 | [Akihiro Date](characters/index/birdie-wing.md#akihiro-date) | Birdie Wing television anime | `birdie-wing:akihiro-date@television-anime` | 伊達明弘 |
 | [Akimi Sakura](characters/index/oreimo.md#akimi-sakura) | Oreimo original light novels | `oreimo:akimi-sakura@original-light-novels` | — |
 | [Akito](characters/index/project-sekai.md#akito) | Project SEKAI game — Vivid BAD SQUAD | `project-sekai:akito@game` | — |
@@ -320,7 +321,6 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Harumi Shinju](characters/index/tokyo-7th-sisters.md#harumi-shinju) | Tokyo 7th Sisters game | `tokyo-7th-sisters:harumi-shinju@game` | — |
 | [Hataya Misuzu](characters/index/the-idolmaster.md#hataya-misuzu) | Gakuen Idolmaster mobile-game Phase-3 core and Phase-7 definitive monograph | `the-idolmaster:hataya-misuzu@mobile-game-phase-3-core` | 秦谷美鈴 |
 | [Hawks](characters/index/my-hero-academia.md#hawks) | My Hero Academia manga | `my-hero-academia:hawks@manga` | — |
-| [Hayakawa Aki](characters/index/chainsaw-man.md#hayakawa-aki) | Japanese main manga | `chainsaw-man:hayakawa-aki@japanese-manga` | 早川アキ |
 | [Hayama Akira](characters/index/shokugeki-no-soma.md#hayama-akira) | Shokugeki no Soma manga | `shokugeki-no-soma:hayama-akira@manga` | — |
 | [Hayami Kanade](characters/index/the-idolmaster.md#hayami-kanade) | Cinderella Girls mobile games | `the-idolmaster:hayami-kanade@cinderella-girls-mobile-games` | — |
 | [Hayasaka Mei](characters/index/idoly-pride.md#hayasaka-mei) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:hayasaka-mei@v2-cross-media` | — |

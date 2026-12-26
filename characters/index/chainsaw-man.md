@@ -6,13 +6,39 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 
 ## Reviewed entries
 
+<a id="aki-hayakawa"></a>
+
+### Aki Hayakawa
+
+- Entity ID: `chainsaw-man:aki-hayakawa`
+- Entity aliases:
+  - 早川アキ (ja, ORIGINAL_SCRIPT) — Attested script and reading verified in the project's §15.2 name table at Ch.3 i0091 (はやかわ ruby; アキ in katakana). Japanese-source verification is separate from publisher naming: the preferred name Aki Hayakawa is VIZ's English form, as quoted by a web-search excerpt of VIZ's box-set listing (shop.viz.com/products/chainsaw-man-box-set-includes-volumes-1-11), checked 2026-12-26; the page was not fetched directly. Publisher metadata is a naming fact only, not a story witness.
+  - Hayakawa Aki (ja-latn, TRANSLITERATION) — Project transliteration in family-name-first order, from the reading verified in the project's §15.2 name table.
+
+#### Subject: Japanese main manga
+
+- Analysis subject ID: `chainsaw-man:aki-hayakawa@japanese-manga`
+- Series: `chainsaw-man`
+- Continuity: `japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `volume-01`: MANGA VOLUME: Volume 01 only (from i0091): squad seniority, hostility and cohabitation with Denji, and reports to Makima. The family's death is self-reported and unshown.; continuity `japanese-manga`
+- Reviewed current evidence:
+  - [`cm-claim-ledger` — Claim ledger V01: CM-C-0007 on Aki's violence, grief, loyalty and restraint](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V01: CM-S-0004 and Aki's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-v01-reading` — V01 deep reading: Aki's state profile, directed relationships and register split](../../series/chainsaw-man/readings/CM_JP_V01_READING.md)
+  - [`cm-voice-register` — Voice register V01: CM-L-0003, Hayakawa Aki](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+
 <a id="denji"></a>
 
 ### Denji
 
 - Entity ID: `chainsaw-man:denji`
 - Entity aliases:
-  - デンジ (ja, ORIGINAL_SCRIPT) — Attested script and reading verified in the project's §15.2 name table at Ch.1 i0009. The Latin preferred name is the project's transliteration; no official English localization spelling is recorded as verified.
+  - デンジ (ja, ORIGINAL_SCRIPT) — Attested script and reading verified in the project's §15.2 name table at Ch.1 i0009. Japanese-source verification is separate from publisher naming: the Latin preferred name Denji matches VIZ's English form, as quoted by a web-search excerpt of VIZ product pages (viz.com/manga-books/manga/chainsaw-man-volume-4-0/product/6627), checked 2026-12-26; the page was not fetched directly. Publisher metadata is a naming fact only, not a story witness.
 
 #### Subject: Japanese main manga
 
@@ -31,38 +57,13 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - [`cm-v01-reading` — V01 deep reading: Denji's state profile, ordinary-life controls, directed relationships, voice and causal analysis](../../series/chainsaw-man/readings/CM_JP_V01_READING.md)
   - [`cm-voice-register` — Voice register V01: CM-L-0001, Denji](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
-<a id="hayakawa-aki"></a>
-
-### Hayakawa Aki
-
-- Entity ID: `chainsaw-man:hayakawa-aki`
-- Entity aliases:
-  - 早川アキ (ja, ORIGINAL_SCRIPT) — Attested script and reading verified in the project's §15.2 name table at Ch.3 i0091 (はやかわ ruby; アキ in katakana). The Latin preferred name is the project's transliteration; no official English localization spelling is recorded as verified.
-
-#### Subject: Japanese main manga
-
-- Analysis subject ID: `chainsaw-man:hayakawa-aki@japanese-manga`
-- Series: `chainsaw-man`
-- Continuity: `japanese-manga`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
-- Subject aliases:
-  - _None._
-- Analytical coverage:
-  - `volume-01`: MANGA VOLUME: Volume 01 only (from i0091): squad seniority, hostility and cohabitation with Denji, and reports to Makima. The family's death is self-reported and unshown.; continuity `japanese-manga`
-- Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger V01: CM-C-0007 on Aki's violence, grief, loyalty and restraint](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V01: CM-S-0004 and Aki's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
-  - [`cm-v01-reading` — V01 deep reading: Aki's state profile, directed relationships and register split](../../series/chainsaw-man/readings/CM_JP_V01_READING.md)
-  - [`cm-voice-register` — Voice register V01: CM-L-0003, Hayakawa Aki](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
-
 <a id="makima"></a>
 
 ### Makima
 
 - Entity ID: `chainsaw-man:makima`
 - Entity aliases:
-  - マキマ (ja, ORIGINAL_SCRIPT) — Attested script and reading verified in the project's §15.2 name table at Ch.2 i0084. The Latin preferred name is the project's transliteration; no official English localization spelling is recorded as verified.
+  - マキマ (ja, ORIGINAL_SCRIPT) — Attested script and reading verified in the project's §15.2 name table at Ch.2 i0084. Japanese-source verification is separate from publisher naming: the Latin preferred name Makima matches VIZ's English form, as quoted by a web-search excerpt of VIZ product pages (viz.com/manga-books/manga/chainsaw-man-volume-10/product/7019), checked 2026-12-26; the page was not fetched directly. Publisher metadata is a naming fact only, not a story witness.
 
 #### Subject: Japanese main manga
 
@@ -87,7 +88,7 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 
 - Entity ID: `chainsaw-man:power`
 - Entity aliases:
-  - パワー (ja, ORIGINAL_SCRIPT) — Attested script and reading verified in the project's §15.2 name table at Ch.4 i0128. The Latin preferred name is the project's transliteration; no official English localization spelling is recorded as verified.
+  - パワー (ja, ORIGINAL_SCRIPT) — Attested script and reading verified in the project's §15.2 name table at Ch.4 i0128. Japanese-source verification is separate from publisher naming: the Latin preferred name Power matches VIZ's English form, as quoted by a web-search excerpt of VIZ product pages (viz.com/manga-books/manga/chainsaw-man-volume-4-0/product/6627), checked 2026-12-26; the page was not fetched directly. Publisher metadata is a naming fact only, not a story witness.
 
 #### Subject: Japanese main manga
 
