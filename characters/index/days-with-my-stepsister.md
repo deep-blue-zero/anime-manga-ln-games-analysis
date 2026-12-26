@@ -25,7 +25,8 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `v11-v18`: LIGHT_NOVEL VOLUME 11–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+  - `v11-v11`: LIGHT_NOVEL VOLUME 11–11 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+  - `v13-v18`: LIGHT_NOVEL VOLUME 13–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Akihiro Ruka: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
   - [`ledger-people` — Akihiro Ruka: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
@@ -305,7 +306,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `v03-v15`: LIGHT_NOVEL VOLUME 3–15 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+  - `v03-v14`: LIGHT_NOVEL VOLUME 3–14 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Fujinami Kaho: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
   - [`ledger-people` — Fujinami Kaho: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
@@ -410,10 +411,13 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - _None._
 - Analytical coverage:
   - `another-days-s14-s16`: LIGHT_NOVEL STORY_CHAPTER AD-S14, AD-S16; continuity `days-with-my-stepsister-japanese-light-novels`
-  - `v03-v16`: LIGHT_NOVEL VOLUME 3–16 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+  - `v03-v08`: LIGHT_NOVEL VOLUME 3–8 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+  - `v10-v11`: LIGHT_NOVEL VOLUME 10–11 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+  - `v14-v16`: LIGHT_NOVEL VOLUME 14–16 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
   - [`ad-s14-reading` — Kudo Eiha: reading of the side story (S14) in another days, including the first ethics lecture (AD-029)](../../series/days-with-my-stepsister/readings/GIMAI_AD_S14_SUPPLEMENTAL_READING.md)
   - [`ad-s16-reading` — Kudo Eiha: reading of the side story (S16) in another days](../../series/days-with-my-stepsister/readings/GIMAI_AD_S16_SUPPLEMENTAL_READING.md)
+  - [`ledger-directed-ties` — Kudo Eiha: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
   - [`ledger-people` — Kudo Eiha: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`monograph` — Kudo Eiha: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KUDO_CHARACTER_MONOGRAPH.md)
 
@@ -452,7 +456,8 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Entity ID: `days-with-my-stepsister:melissa-wu`
 - Entity aliases:
   - Melissa Wu (en, TRANSLITERATION) — Project rendering of the name; the character states that Melissa is her English name (V07-010-P276–P279). No official localization is asserted.
-  - メリッサ・ウー (ja, ORIGINAL_SCRIPT) — Name as printed in katakana (project character ledger, row GP-022); the ruby form of her other name and its Latin spelling are recorded in the ledger as unverified.
+  - メリッサ・ウー (ja, ORIGINAL_SCRIPT) — Name as printed in katakana (project character ledger, row GP-022); her birth name 无美生 has the printed ruby ウー・メイシエン (V07-010-P276); its Latin spelling is recorded in the ledger as unverified.
+  - 无美生 (ja, ORIGINAL_SCRIPT) — Birth name, printed ruby ウー・メイシエン (V07-010-P276; ledger row GP-022). She prefers to be called Melissa (V07-010-P279).
 
 #### Subject: Days with My Stepsister original Japanese light novels
 

@@ -562,7 +562,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Megumi](characters/index/konosuba.md#megumi) | Original light-novel continuity, bounded expanded cohort | `konosuba:megumi@original-light-novel` | メグミ |
 | [Megumin](characters/index/konosuba.md#megumin) | Original light-novel continuity, main-principal and expanded analysis | `konosuba:megumin@original-light-novel` | めぐみん |
 | [Meili](characters/index/re-zero.md#meili) | Re:Zero main light novel | `re-zero:meili@light-novel` | メィリィ・ポートルート |
-| [Melissa Wu](characters/index/days-with-my-stepsister.md#melissa-wu) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:melissa-wu@original-light-novels` | Melissa Wu; メリッサ・ウー |
+| [Melissa Wu](characters/index/days-with-my-stepsister.md#melissa-wu) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:melissa-wu@original-light-novels` | Melissa Wu; メリッサ・ウー; 无美生 |
 | [Melvirei](characters/index/konosuba.md#melvirei) | Original light-novel continuity, scoped cohort monograph | `konosuba:melvirei@original-light-novel` | メルビレイ |
 | [Metal Mōrā](characters/index/konosuba.md#metal-mora) | Authored TRPG component, unplayed source-specific scope | `konosuba:metal-mora@trpg-advanced-supplied-scenario` | メタルモーラー |
 | [Miach Mihie](characters/index/harmony.md#miach-mihie) | Original novel, bounded comparative ethics | `harmony:miach-mihie@original-novel` | Miaha |
