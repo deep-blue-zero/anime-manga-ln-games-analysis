@@ -24,7 +24,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`classroom-of-the-elite`](characters/index/classroom-of-the-elite.md) | 8 |
 | [`cornered-mouse`](characters/index/cornered-mouse.md) | 4 |
 | [`cosmic-princess-kaguya`](characters/index/cosmic-princess-kaguya.md) | 1 |
-| [`days-with-my-stepsister`](characters/index/days-with-my-stepsister.md) | 2 |
+| [`days-with-my-stepsister`](characters/index/days-with-my-stepsister.md) | 17 |
 | [`delicious-in-dungeon`](characters/index/delicious-in-dungeon.md) | 4 |
 | [`fx-fighter-kurumi-chan`](characters/index/fx-fighter-kurumi-chan.md) | 8 |
 | [`genocidal-organ`](characters/index/genocidal-organ.md) | 8 |
@@ -92,6 +92,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Akazaki Kokoro](characters/index/idoly-pride.md#akazaki-kokoro) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:akazaki-kokoro@v2-cross-media` | — |
 | [Aki Hayakawa](characters/index/chainsaw-man.md#aki-hayakawa) | Japanese main manga | `chainsaw-man:aki-hayakawa@japanese-manga` | 早川アキ; Hayakawa Aki |
 | [Akihiro Date](characters/index/birdie-wing.md#akihiro-date) | Birdie Wing television anime | `birdie-wing:akihiro-date@television-anime` | 伊達明弘 |
+| [Akihiro Ruka](characters/index/days-with-my-stepsister.md#akihiro-ruka) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:akihiro-ruka@original-light-novels` | 秋広瑠佳; Akihiro Ruka |
 | [Akimi Sakura](characters/index/oreimo.md#akimi-sakura) | Oreimo original light novels | `oreimo:akimi-sakura@original-light-novels` | — |
 | [Akito](characters/index/project-sekai.md#akito) | Project SEKAI game — Vivid BAD SQUAD | `project-sekai:akito@game` | — |
 | [Ako](characters/index/blue-archive.md#ako) | Blue Archive game | `blue-archive:ako@game` | — |
@@ -137,6 +138,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Aru](characters/index/blue-archive.md#aru) | Blue Archive game | `blue-archive:aru@game` | — |
 | [Arue](characters/index/konosuba.md#arue) | Original light-novel continuity, scoped current monograph | `konosuba:arue@original-light-novel` | あるえ |
 | [Asagumo Chihaya](characters/index/makeine.md#asagumo-chihaya) | Makeine light novel | `makeine:asagumo-chihaya@light-novel` | 朝雲 千早 |
+| [Asamura Taichi](characters/index/days-with-my-stepsister.md#asamura-taichi) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:asamura-taichi@original-light-novels` | 浅村太一; Asamura Taichi |
 | [Asamura Yuta](characters/index/days-with-my-stepsister.md#asamura-yuta) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:asamura-yuta@original-light-novels` | 浅村悠太; Asamura Yuta |
 | [Ashigaru](characters/index/tomozaki.md#ashigaru) | Bottom-Tier Character Tomozaki light novel | `tomozaki:ashigaru@light-novel` | 足軽 |
 | [Assassin (Yorimichi 4)](characters/index/konosuba.md#yorimichi04-retired-assassin) | Original light-novel continuity, bounded source-specific study | `konosuba:yorimichi04-retired-assassin@original-light-novel` | — |
@@ -154,6 +156,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Ayane](characters/index/blue-archive.md#ayane) | Blue Archive game | `blue-archive:ayane@game` | — |
 | [Ayano Mitsuki](characters/index/makeine.md#ayano-mitsuki) | Makeine light novel | `makeine:ayano-mitsuki@light-novel` | 綾野 光希 |
 | [Ayanokōji Kiyotaka](characters/index/classroom-of-the-elite.md#ayanokoji-kiyotaka) | Classroom of the Elite original light novels through Year 2 | `classroom-of-the-elite:ayanokoji-kiyotaka@original-light-novels-through-year-2` | — |
+| [Ayase Akiko](characters/index/days-with-my-stepsister.md#ayase-akiko) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:ayase-akiko@original-light-novels` | 綾瀬亜季子; Ayase Akiko |
 | [Ayase Saki](characters/index/days-with-my-stepsister.md#ayase-saki) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:ayase-saki@original-light-novels` | 綾瀬沙季; Ayase Saki |
 | [Azu](characters/index/maebashi-witches.md#azu) | Maebashi Witches anime | `maebashi-witches:azu@anime` | 新里アズ; Niisato Azu |
 | [Azusa](characters/index/blue-archive.md#azusa) | Blue Archive game | `blue-archive:azusa@game` | — |
@@ -273,6 +276,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Frieda](characters/index/ascendance-of-a-bookworm.md#frieda) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:frieda@light-novel` | — |
 | [Fritz Josef Bittenfeld](characters/index/legend-of-the-galactic-heroes.md#fritz-josef-bittenfeld) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:fritz-josef-bittenfeld@original-novels` | — |
 | [Froger](characters/index/konosuba.md#froger) | Edited TRPG replay continuity, bounded character study | `konosuba:froger@trpg-edited-replay` | フロガー |
+| [Fujinami Kaho](characters/index/days-with-my-stepsister.md#fujinami-kaho) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:fujinami-kaho@original-light-novels` | 藤波夏帆; Fujinami Kaho |
 | [Fujita Kotone](characters/index/the-idolmaster.md#fujita-kotone) | Gakuen Idolmaster mobile-game Phase-7 definitive monograph and audiovisual analysis | `the-idolmaster:fujita-kotone@mobile-game-audiovisual-baseline` | 藤田ことね |
 | [Fujiwara](characters/index/ntr-netsuzou-trap.md#fujiwara) | Japanese manga mainline | `ntr-netsuzou-trap:fujiwara@manga` | — |
 | [Fukuga Ikuo](characters/index/fx-fighter-kurumi-chan.md#fukuga-ikuo) | Japanese manga | `fx-fighter-kurumi-chan:fukuga-ikuo@manga` | 福賀郁夫; Fukuga Ikuo |
@@ -416,6 +420,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kana](characters/index/lycoris-recoil.md#kana) | Lycoris Recoil novels (Asaura) | `lycoris-recoil:kana@novels` | 堅 香子; カナ |
 | [kana](characters/index/idoly-pride.md#kana) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:kana@v2-cross-media` | — |
 | [Kanade](characters/index/project-sekai.md#kanade) | Project SEKAI game — Nightcord at 25:00 | `project-sekai:kanade@game` | — |
+| [Kaneko Mayu](characters/index/days-with-my-stepsister.md#kaneko-mayu) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:kaneko-mayu@original-light-novels` | 金子麻友; Kaneko Mayu |
 | [Kani Nayuta](characters/index/a-sisters-all-you-need.md#kani-nayuta) | A Sister's All You Need original light novels through Volume 6 | `a-sisters-all-you-need:kani-nayuta@original-light-novels-v01-v06` | 可児那由多 |
 | [Kanna](characters/index/blue-archive.md#kanna) | Blue Archive game | `blue-archive:kanna@game` | — |
 | [Kanzaki Ranko](characters/index/the-idolmaster.md#kanzaki-ranko) | Cinderella Girls mobile games | `the-idolmaster:kanzaki-ranko@cinderella-girls-mobile-games` | — |
@@ -445,6 +450,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Keroppe](characters/index/maebashi-witches.md#keroppe) | Maebashi Witches anime | `maebashi-witches:keroppe@anime` | ケロッペ |
 | [Kibe](characters/index/rent-a-girlfriend.md#kibe) | Main manga continuity | `rent-a-girlfriend:kibe@manga` | — |
 | [Kikuchi Fuka](characters/index/tomozaki.md#kikuchi-fuka) | Bottom-Tier Character Tomozaki light novel | `tomozaki:kikuchi-fuka@light-novel` | — |
+| [Kikuchi Yuma](characters/index/days-with-my-stepsister.md#kikuchi-yuma) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:kikuchi-yuma@original-light-novels` | 菊池優馬; Kikuchi Yuma |
 | [King of Bridol](characters/index/konosuba.md#bridol-king) | Original light-novel continuity, bounded character study | `konosuba:bridol-king@original-light-novel` | — |
 | [Kinko](characters/index/shiboyugi.md#kinko) | Japanese light-novel continuity | `shiboyugi:kinko@light-novel` | 金子 |
 | [Kinue Jingūji](characters/index/birdie-wing.md#kinue-jinguji) | Birdie Wing television anime | `birdie-wing:kinue-jinguji@television-anime` | 神宮寺絹江 |
@@ -467,6 +473,8 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Komiyama Ai](characters/index/idoly-pride.md#komiyama-ai) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:komiyama-ai@v2-cross-media` | — |
 | [Konno Erika](characters/index/tomozaki.md#konno-erika) | Bottom-Tier Character Tomozaki light novel | `tomozaki:konno-erika@light-novel` | 紺野エリカ |
 | [Konuki Sayo](characters/index/makeine.md#konuki-sayo) | Makeine light novel | `makeine:konuki-sayo@light-novel` | 小抜 小夜 |
+| [Kozono Erina](characters/index/days-with-my-stepsister.md#kozono-erina) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:kozono-erina@original-light-novels` | 小園絵里奈; Kozono Erina |
+| [Kudo Eiha](characters/index/days-with-my-stepsister.md#kudo-eiha) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:kudo-eiha@original-light-novels` | 工藤英葉; Kudo Eiha |
 | [Kujo Ume](characters/index/tokyo-7th-sisters.md#kujo-ume) | Tokyo 7th Sisters game | `tokyo-7th-sisters:kujo-ume@game` | — |
 | [Kumiko Oumae](characters/index/sound-euphonium.md#kumiko-oumae) | Sound! Euphonium original novels | `sound-euphonium:kumiko-oumae@original-novels` | 黄前久美子 |
 | [Kuonji Shizuka](characters/index/tokyo-7th-sisters.md#kuonji-shizuka) | Tokyo 7th Sisters game | `tokyo-7th-sisters:kuonji-shizuka@game` | — |
@@ -545,6 +553,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Mammon](characters/index/konosuba.md#mammon) | Original light-novel continuity, scoped Tier 2 cohort monograph | `konosuba:mammon@original-light-novel` | マモン |
 | [Marcille](characters/index/delicious-in-dungeon.md#marcille) | Japanese manga | `delicious-in-dungeon:marcille@manga` | マルシル |
 | [Mari Otsu](characters/index/sayonara-lara.md#mari-otsu) | Television anime continuity | `sayonara-lara:mari-otsu@anime` | — |
+| [Maru Tomokazu](characters/index/days-with-my-stepsister.md#maru-tomokazu) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:maru-tomokazu@original-light-novels` | 丸友和; Maru Tomokazu |
 | [Mary Harvey](characters/index/silent-witch.md#mary-harvey) | Silent Witch Japanese light novels | `silent-witch:mary-harvey@light-novel` | メアリー・ハーヴェイ |
 | [Masaoka Tomomi](characters/index/psycho-pass.md#masaoka-tomomi) | Psycho-Pass anime | `psycho-pass:masaoka-tomomi@anime` | 征陸智己 |
 | [Mashiro Yu](characters/index/the-idolmaster.md#mashiro-yu) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:mashiro-yu@mobile-game` | 真城優 |
@@ -553,6 +562,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Megumi](characters/index/konosuba.md#megumi) | Original light-novel continuity, bounded expanded cohort | `konosuba:megumi@original-light-novel` | メグミ |
 | [Megumin](characters/index/konosuba.md#megumin) | Original light-novel continuity, main-principal and expanded analysis | `konosuba:megumin@original-light-novel` | めぐみん |
 | [Meili](characters/index/re-zero.md#meili) | Re:Zero main light novel | `re-zero:meili@light-novel` | メィリィ・ポートルート |
+| [Melissa Wu](characters/index/days-with-my-stepsister.md#melissa-wu) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:melissa-wu@original-light-novels` | Melissa Wu; メリッサ・ウー |
 | [Melvirei](characters/index/konosuba.md#melvirei) | Original light-novel continuity, scoped cohort monograph | `konosuba:melvirei@original-light-novel` | メルビレイ |
 | [Metal Mōrā](characters/index/konosuba.md#metal-mora) | Authored TRPG component, unplayed source-specific scope | `konosuba:metal-mora@trpg-advanced-supplied-scenario` | メタルモーラー |
 | [Miach Mihie](characters/index/harmony.md#miach-mihie) | Original novel, bounded comparative ethics | `harmony:miach-mihie@original-novel` | Miaha |
@@ -578,6 +588,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Miyako](characters/index/blue-archive.md#miyako) | Blue Archive game | `blue-archive:miyako@game` | — |
 | [Miyu](characters/index/blue-archive.md#miyu) | Blue Archive game | `blue-archive:miyu@game` | — |
 | [Mizuho Himekawa](characters/index/birdie-wing.md#mizuho-himekawa) | Birdie Wing television anime | `birdie-wing:mizuho-himekawa@television-anime` | 姫川みずほ |
+| [Mizukami Kyoka](characters/index/days-with-my-stepsister.md#mizukami-kyoka) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:mizukami-kyoka@original-light-novels` | 水上鏡花; Mizukami Kyoka |
 | [Mizukawa Kōsuke](characters/index/lycoris-recoil.md#mizukawa-kosuke) | Lycoris Recoil novels (Asaura) | `lycoris-recoil:mizukawa-kosuke@novels` | Kōsuke Mizukawa; 水川コウスケ |
 | [Mizuki](characters/index/project-sekai.md#mizuki) | Project SEKAI game — Nightcord at 25:00 | `project-sekai:mizuki@game` | — |
 | [Mizusawa Takahiro](characters/index/tomozaki.md#mizusawa-takahiro) | Bottom-Tier Character Tomozaki light novel | `tomozaki:mizusawa-takahiro@light-novel` | — |
@@ -601,6 +612,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Nagomi Kinoshita](characters/index/rent-a-girlfriend.md#nagomi-kinoshita) | Main manga continuity | `rent-a-girlfriend:nagomi-kinoshita@manga` | — |
 | [Nagumo Miyabi](characters/index/classroom-of-the-elite.md#nagumo-miyabi) | Classroom of the Elite original light novels through Year 2 | `classroom-of-the-elite:nagumo-miyabi@original-light-novels-through-year-2` | — |
 | [Nakahara Mizuki](characters/index/lycoris-recoil.md#nakahara-mizuki) | Lycoris Recoil television anime | `lycoris-recoil:nakahara-mizuki@television-anime` | — |
+| [Nakamura Hironobu](characters/index/days-with-my-stepsister.md#nakamura-hironobu) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:nakamura-hironobu@original-light-novels` | 中村広宣; Nakamura Hironobu |
 | [Nakamura Shuji](characters/index/tomozaki.md#nakamura-shuji) | Bottom-Tier Character Tomozaki light novel | `tomozaki:nakamura-shuji@light-novel` | 中村修二 |
 | [Nakata](characters/index/girls-band-cry.md#nakata) | Girls Band Cry television anime | `girls-band-cry:nakata@television-anime` | — |
 | [Nakatsugawa Mei](characters/index/yuru-camp.md#nakatsugawa-mei) | Japanese manga | `yuru-camp:nakatsugawa-mei@manga` | 中津川メイ |
@@ -612,6 +624,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Nana](characters/index/girls-band-cry.md#nana) | Girls Band Cry television anime | `girls-band-cry:nana@television-anime` | — |
 | [Nanahoshi Shizuka](characters/index/mushoku-tensei.md#nanahoshi) | Japanese light-novel continuity | `mushoku-tensei:nanahoshi@light-novel` | — |
 | [Nanami](characters/index/shine-post.md#nanami) | SHINE POST television anime | `shine-post:nanami@television-anime` | 兎塚七海 |
+| [Narasaka Maaya](characters/index/days-with-my-stepsister.md#narasaka-maaya) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:narasaka-maaya@original-light-novels` | 奈良坂真綾; Narasaka Maaya |
 | [Narita Top Road](characters/index/uma-musume.md#narita-top-road) | Road to the Top Blu-ray theatrical film | `uma-musume:narita-top-road@road-to-the-top-film` | ナリタトップロード; トップロード |
 | [Narita Tsugumi](characters/index/tomozaki.md#narita-tsugumi) | Bottom-Tier Character Tomozaki light novel | `tomozaki:narita-tsugumi@light-novel` | 成田つぐみ; Gumi |
 | [Narumiya Suzu](characters/index/idoly-pride.md#narumiya-suzu) | IDOLY PRIDE V2 cross-media corpus | `idoly-pride:narumiya-suzu@v2-cross-media` | — |
@@ -892,6 +905,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Yaoyorozu Momo](characters/index/my-hero-academia.md#yaoyorozu-momo) | My Hero Academia manga | `my-hero-academia:yaoyorozu-momo@manga` | — |
 | [Yayoi](characters/index/maebashi-witches.md#yayoi) | Maebashi Witches anime | `maebashi-witches:yayoi@anime` | 三俣弥生; Mitsumata Yayoi |
 | [Yinlin](characters/index/wuthering-waves.md#yinlin) | Wuthering Waves game | `wuthering-waves:yinlin@game` | — |
+| [Yomiuri Shiori](characters/index/days-with-my-stepsister.md#yomiuri-shiori) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:yomiuri-shiori@original-light-novels` | 読売栞; Yomiuri Shiori |
 | [YonaiP (U149 Producer)](characters/index/the-idolmaster.md#yonai-p) | U149 anime Producer | `the-idolmaster:yonai-p@u149-anime` | 米内P; YonaiP; U149P; プロデューサー; 471P |
 | [Yoneme Mei](characters/index/love-live-superstar.md#yoneme-mei) | Love Live! Superstar!! television anime | `love-live-superstar:yoneme-mei@television-anime` | 米女メイ |
 | [Yoo Jinho](characters/index/solo-leveling.md#yoo-jinho) | Solo Leveling original Korean novel | `solo-leveling:yoo-jinho@original-korean-novel` | — |
@@ -903,6 +917,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Yorimichi 3 succubus dungeon owner](characters/index/konosuba.md#yorimichi03-succubus-dungeon-owner) | Original light-novel continuity, bounded source-specific study | `konosuba:yorimichi03-succubus-dungeon-owner@original-light-novel` | — |
 | [Yorimichi 3 succubus messenger](characters/index/konosuba.md#yorimichi03-succubus-messenger) | Original light-novel continuity, bounded source-specific study | `konosuba:yorimichi03-succubus-messenger@original-light-novel` | — |
 | [Yorimichi 4 succubus worker](characters/index/konosuba.md#yorimichi04-succubus-worker) | Original light-novel continuity, bounded source-specific study | `konosuba:yorimichi04-succubus-worker@original-light-novel` | — |
+| [Yoshida Masaya](characters/index/days-with-my-stepsister.md#yoshida-masaya) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:yoshida-masaya@original-light-novels` | 吉田雅也; Yoshida Masaya |
 | [Yoshimatsu Shinji](characters/index/lycoris-recoil.md#yoshimatsu-shinji) | Lycoris Recoil television anime | `lycoris-recoil:yoshimatsu-shinji@television-anime` | Shinji Yoshimatsu; 吉松シンジ; ヨシさん |
 | [Yua](characters/index/maebashi-witches.md#yua) | Maebashi Witches anime | `maebashi-witches:yua@anime` | 保坂優愛; Hosaka Yua |
 | [Yua Uchida](characters/index/chiramune.md#yua-uchida) | Chiramune light novel | `chiramune:yua-uchida@light-novel` | — |

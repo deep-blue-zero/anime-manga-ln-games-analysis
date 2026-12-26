@@ -6,6 +6,65 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 
 ## Reviewed entries
 
+<a id="akihiro-ruka"></a>
+
+### Akihiro Ruka
+
+- Entity ID: `days-with-my-stepsister:akihiro-ruka`
+- Entity aliases:
+  - 秋広瑠佳 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read あきひろるか (秋広瑠佳, V11-007-P132; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Akihiro Ruka (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:akihiro-ruka@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v11-v18`: LIGHT_NOVEL VOLUME 11–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Akihiro Ruka: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-people` — Akihiro Ruka: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Akihiro Ruka: rows in the cumulative ledger through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`monograph` — Akihiro Ruka: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_RUKA_CHARACTER_MONOGRAPH.md)
+
+<a id="asamura-taichi"></a>
+
+### Asamura Taichi
+
+- Entity ID: `days-with-my-stepsister:asamura-taichi`
+- Entity aliases:
+  - 浅村太一 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read あさむらたいち (浅村太一, V04-009-P232; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Asamura Taichi (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:asamura-taichi@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v01-v18`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Asamura Taichi: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-people` — Asamura Taichi: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`model` — Asamura Taichi: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_TAICHI.md)
+  - [`monograph` — Asamura Taichi: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_TAICHI_CHARACTER_MONOGRAPH.md)
+  - [`negotiation-study` — Asamura Taichi: negotiation, family intimacy and care study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NEGOTIATION_FAMILY_INTIMACY_AND_CARE.md)
+  - [`ordinary-life-study` — Asamura Taichi: ordinary life study, tastes, habits and skills by person (§12)](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_ORDINARY_LIFE_MATERIAL_CONDITIONS_AND_INSTITUTIONS.md#12-tastes-habits-and-skills-by-person)
+  - [`rel-akiko-taichi` — Akiko and Taichi: relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_AKIKO_TAICHI.md)
+  - [`rel-household` — Asamura Taichi: the household relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_HOUSEHOLD.md)
+  - [`series-synthesis` — Asamura Taichi: series synthesis](../../series/days-with-my-stepsister/synthesis/GIMAI_SERIES_SYNTHESIS.md)
+  - [`v01-reading-person` — Asamura Taichi: V01 deep reading, person section (§6 浅村太一)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#%E6%B5%85%E6%9D%91%E5%A4%AA%E4%B8%80)
+  - [`v03-reading-person` — Asamura Taichi: V03 deep reading, person section (§6 浅村太一)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#%E6%B5%85%E6%9D%91%E5%A4%AA%E4%B8%80)
+
 <a id="asamura-yuta"></a>
 
 ### Asamura Yuta
@@ -20,16 +79,28 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Analysis subject ID: `days-with-my-stepsister:asamura-yuta@original-light-novels`
 - Series: `days-with-my-stepsister`
 - Continuity: `days-with-my-stepsister-japanese-light-novels`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `v01-v18-publications`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
   - `v01-v18-readings-and-ledger`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
+  - [`ledger-agreements` — Yuta: agreements and boundaries rows through V18](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#agreements-and-boundaries)
   - [`ledger-directed-ties` — Yuta: directed ties through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Yuta: ordinary life rows through V18](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Yuta: cumulative person row GP-001 through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Yuta: Japanese voice rows through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`model` — Yuta: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_YUTA.md)
+  - [`monograph` — Yuta: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_YUTA_CHARACTER_MONOGRAPH.md)
+  - [`narration-study` — Yuta: narration, focalization and unequal knowledge study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NARRATION_FOCALIZATION_AND_EPISTEMIC_ASYMMETRY.md)
+  - [`negotiation-study` — Asamura Yuta: negotiation, family intimacy and care study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NEGOTIATION_FAMILY_INTIMACY_AND_CARE.md)
+  - [`ordinary-life-study` — Yuta: ordinary life, material conditions and institutions study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_ORDINARY_LIFE_MATERIAL_CONDITIONS_AND_INSTITUTIONS.md)
+  - [`rel-household` — Asamura Yuta: the household relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_HOUSEHOLD.md)
+  - [`rel-other-ties` — Yuta: other attachments and boundaries study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md)
+  - [`rel-yuta-saki` — Yuta: the Yuta and Saki relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_YUTA_SAKI.md)
+  - [`series-synthesis` — Asamura Yuta: series synthesis](../../series/days-with-my-stepsister/synthesis/GIMAI_SERIES_SYNTHESIS.md)
   - [`v01-reading-language` — Yuta: V01 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
   - [`v01-reading-person` — Yuta: V01 deep reading, person section (§6 浅村悠太)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#%E6%B5%85%E6%9D%91%E6%82%A0%E5%A4%AA)
   - [`v01-reading-relations` — Yuta: V01 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
@@ -84,6 +155,42 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`v18-reading-language` — Yuta: V18 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#9-japanese-expression)
   - [`v18-reading-person` — Yuta: V18 deep reading, person section (§6 The people, the Yuta paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#6-the-people)
   - [`v18-reading-relations` — Yuta: V18 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#7-ties-and-agreements)
+  - [`voice-study` — Yuta: Japanese voice and linguistic characterization study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md)
+
+<a id="ayase-akiko"></a>
+
+### Ayase Akiko
+
+- Entity ID: `days-with-my-stepsister:ayase-akiko`
+- Entity aliases:
+  - 綾瀬亜季子 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read あやせあきこ (綾瀬亜季子, V01-003-P80; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Ayase Akiko (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:ayase-akiko@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v01-v18`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Ayase Akiko: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-people` — Ayase Akiko: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Ayase Akiko: rows in the cumulative ledger through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`model` — Ayase Akiko: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_AKIKO.md)
+  - [`monograph` — Ayase Akiko: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_AKIKO_CHARACTER_MONOGRAPH.md)
+  - [`negotiation-study` — Ayase Akiko: negotiation, family intimacy and care study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NEGOTIATION_FAMILY_INTIMACY_AND_CARE.md)
+  - [`ordinary-life-study` — Ayase Akiko: ordinary life study, tastes, habits and skills by person (§12)](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_ORDINARY_LIFE_MATERIAL_CONDITIONS_AND_INSTITUTIONS.md#12-tastes-habits-and-skills-by-person)
+  - [`rel-akiko-taichi` — Akiko and Taichi: relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_AKIKO_TAICHI.md)
+  - [`rel-household` — Ayase Akiko: the household relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_HOUSEHOLD.md)
+  - [`series-synthesis` — Ayase Akiko: series synthesis](../../series/days-with-my-stepsister/synthesis/GIMAI_SERIES_SYNTHESIS.md)
+  - [`v01-reading-person` — Ayase Akiko: V01 deep reading, person section (§6 綾瀬亜季子)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#%E7%B6%BE%E7%80%AC%E4%BA%9C%E5%AD%A3%E5%AD%90)
+  - [`v03-reading-person` — Ayase Akiko: V03 deep reading, person section (§6 綾瀬亜季子)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#%E7%B6%BE%E7%80%AC%E4%BA%9C%E5%AD%A3%E5%AD%90)
+  - [`v04-reading-person` — Ayase Akiko: V04 deep reading, person section (§6 綾瀬亜季子)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E7%B6%BE%E7%80%AC%E4%BA%9C%E5%AD%A3%E5%AD%90)
 
 <a id="ayase-saki"></a>
 
@@ -99,16 +206,28 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Analysis subject ID: `days-with-my-stepsister:ayase-saki@original-light-novels`
 - Series: `days-with-my-stepsister`
 - Continuity: `days-with-my-stepsister-japanese-light-novels`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `v01-v18-publications`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
   - `v01-v18-readings-and-ledger`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
+  - [`ledger-agreements` — Saki: agreements and boundaries rows through V18](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#agreements-and-boundaries)
   - [`ledger-directed-ties` — Saki: directed ties through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Saki: ordinary life rows through V18](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Saki: cumulative person row GP-002 through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Saki: Japanese voice rows through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`model` — Saki: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_SAKI.md)
+  - [`monograph` — Saki: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_SAKI_CHARACTER_MONOGRAPH.md)
+  - [`narration-study` — Saki: narration, focalization and unequal knowledge study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NARRATION_FOCALIZATION_AND_EPISTEMIC_ASYMMETRY.md)
+  - [`negotiation-study` — Ayase Saki: negotiation, family intimacy and care study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_NEGOTIATION_FAMILY_INTIMACY_AND_CARE.md)
+  - [`ordinary-life-study` — Saki: ordinary life, material conditions and institutions study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_ORDINARY_LIFE_MATERIAL_CONDITIONS_AND_INSTITUTIONS.md)
+  - [`rel-household` — Ayase Saki: the household relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_HOUSEHOLD.md)
+  - [`rel-other-ties` — Saki: other attachments and boundaries study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md)
+  - [`rel-yuta-saki` — Saki: the Yuta and Saki relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_YUTA_SAKI.md)
+  - [`series-synthesis` — Ayase Saki: series synthesis](../../series/days-with-my-stepsister/synthesis/GIMAI_SERIES_SYNTHESIS.md)
   - [`v01-reading-language` — Saki: V01 deep reading, Japanese language (§9 日本語)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#9-%E6%97%A5%E6%9C%AC%E8%AA%9E)
   - [`v01-reading-person` — Saki: V01 deep reading, person section (§6 綾瀬沙季)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#%E7%B6%BE%E7%80%AC%E6%B2%99%E5%AD%A3)
   - [`v01-reading-relations` — Saki: V01 deep reading, directed relationships and agreements (§7 向きのある関係と取り決め)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#7-%E5%90%91%E3%81%8D%E3%81%AE%E3%81%82%E3%82%8B%E9%96%A2%E4%BF%82%E3%81%A8%E5%8F%96%E3%82%8A%E6%B1%BA%E3%82%81)
@@ -163,3 +282,327 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`v18-reading-language` — Saki: V18 deep reading, Japanese wording (§9 Japanese expression)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#9-japanese-expression)
   - [`v18-reading-person` — Saki: V18 deep reading, person section (§6 The people, the Saki paragraphs)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#6-the-people)
   - [`v18-reading-relations` — Saki: V18 deep reading, ties and agreements (§7 Ties and agreements)](../../series/days-with-my-stepsister/readings/GIMAI_V18_DEEP_READING.md#7-ties-and-agreements)
+  - [`voice-study` — Saki: Japanese voice and linguistic characterization study](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md)
+
+<a id="fujinami-kaho"></a>
+
+### Fujinami Kaho
+
+- Entity ID: `days-with-my-stepsister:fujinami-kaho`
+- Entity aliases:
+  - 藤波夏帆 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read ふじなみかほ (藤波夏帆, V04-007-P232; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Fujinami Kaho (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:fujinami-kaho@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v03-v15`: LIGHT_NOVEL VOLUME 3–15 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Fujinami Kaho: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-people` — Fujinami Kaho: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`monograph` — Fujinami Kaho: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_FUJINAMI_CHARACTER_MONOGRAPH.md)
+  - [`rel-other-ties` — Other ties §5: Fujinami and Yuta](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md#5-fujinami-and-yuta-the-declared-excuse)
+  - [`v04-reading-person` — Fujinami Kaho: V04 deep reading, person section (§6 藤波夏帆)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E8%97%A4%E6%B3%A2%E5%A4%8F%E5%B8%86)
+
+<a id="kaneko-mayu"></a>
+
+### Kaneko Mayu
+
+- Entity ID: `days-with-my-stepsister:kaneko-mayu`
+- Entity aliases:
+  - 金子麻友 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read かねこまゆ (金子麻友, V14-014-P97; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Kaneko Mayu (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:kaneko-mayu@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v14-v18`: LIGHT_NOVEL VOLUME 14–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Kaneko Mayu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-people` — Kaneko Mayu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`monograph` — Kaneko Mayu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MAYU_CHARACTER_MONOGRAPH.md)
+  - [`voice-study` — Kaneko Mayu: voice study, 5. The other voices](../../series/days-with-my-stepsister/specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md#5-the-other-voices)
+
+<a id="kikuchi-yuma"></a>
+
+### Kikuchi Yuma
+
+- Entity ID: `days-with-my-stepsister:kikuchi-yuma`
+- Entity aliases:
+  - 菊池優馬 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read きくちゆうま (菊池優馬, V14-013-P131; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Kikuchi Yuma (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:kikuchi-yuma@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v14-v18`: LIGHT_NOVEL VOLUME 14–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Kikuchi Yuma: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-people` — Kikuchi Yuma: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`monograph` — Kikuchi Yuma: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KIKUCHI_CHARACTER_MONOGRAPH.md)
+
+<a id="kozono-erina"></a>
+
+### Kozono Erina
+
+- Entity ID: `days-with-my-stepsister:kozono-erina`
+- Entity aliases:
+  - 小園絵里奈 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read こぞのえりな (小園絵里奈, V09-002-P177; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Kozono Erina (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:kozono-erina@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v09-v16`: LIGHT_NOVEL VOLUME 9–16 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Kozono Erina: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-people` — Kozono Erina: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`monograph` — Kozono Erina: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KOZONO_CHARACTER_MONOGRAPH.md)
+  - [`rel-other-ties` — Other ties §7: Kozono and Yuta](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md#7-kozono-an-honest-dislike-and-a-wish-not-taken-up)
+
+<a id="kudo-eiha"></a>
+
+### Kudo Eiha
+
+- Entity ID: `days-with-my-stepsister:kudo-eiha`
+- Entity aliases:
+  - 工藤英葉 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read くどうえいは (工藤英葉, V04-011-P126; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Kudo Eiha (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:kudo-eiha@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v03-v16`: LIGHT_NOVEL VOLUME 3–16 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ad-s16-reading` — Kudo Eiha: reading of the side story (S16) in another days](../../series/days-with-my-stepsister/readings/GIMAI_AD_S16_SUPPLEMENTAL_READING.md)
+  - [`ledger-people` — Kudo Eiha: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`monograph` — Kudo Eiha: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KUDO_CHARACTER_MONOGRAPH.md)
+
+<a id="maru-tomokazu"></a>
+
+### Maru Tomokazu
+
+- Entity ID: `days-with-my-stepsister:maru-tomokazu`
+- Entity aliases:
+  - 丸友和 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read まるともかず (丸友和, V01-005-P23 and V12-001-P1; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Maru Tomokazu (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:maru-tomokazu@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v01-v18`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Maru Tomokazu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-people` — Maru Tomokazu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`model` — Maru Tomokazu: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_MARU.md)
+  - [`monograph` — Maru Tomokazu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MARU_CHARACTER_MONOGRAPH.md)
+  - [`rel-maaya-maru` — Maaya and Maru: relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_MAAYA_MARU.md)
+  - [`v04-reading-person` — Maru Tomokazu: V04 deep reading, person section (§6 丸友和)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E4%B8%B8%E5%8F%8B%E5%92%8C)
+
+<a id="melissa-wu"></a>
+
+### Melissa Wu
+
+- Entity ID: `days-with-my-stepsister:melissa-wu`
+- Entity aliases:
+  - Melissa Wu (en, TRANSLITERATION) — Project rendering of the name; the character states that Melissa is her English name (V07-010-P276–P279). No official localization is asserted.
+  - メリッサ・ウー (ja, ORIGINAL_SCRIPT) — Name as printed in katakana (project character ledger, row GP-022); the ruby form of her other name and its Latin spelling are recorded in the ledger as unverified.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:melissa-wu@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v07-v07`: LIGHT_NOVEL VOLUME 7–7 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+  - `v11-v11`: LIGHT_NOVEL VOLUME 11–11 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Melissa Wu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-people` — Melissa Wu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`monograph` — Melissa Wu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MELISSA_CHARACTER_MONOGRAPH.md)
+
+<a id="mizukami-kyoka"></a>
+
+### Mizukami Kyoka
+
+- Entity ID: `days-with-my-stepsister:mizukami-kyoka`
+- Entity aliases:
+  - 水上鏡花 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it; ruby みずかみきようか (V16-012-P156), her own introduction gives きょうか (V14-014-P35).
+  - Mizukami Kyoka (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:mizukami-kyoka@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v14-v18`: LIGHT_NOVEL VOLUME 14–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Mizukami Kyoka: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-people` — Mizukami Kyoka: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`monograph` — Mizukami Kyoka: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KYOKA_CHARACTER_MONOGRAPH.md)
+
+<a id="nakamura-hironobu"></a>
+
+### Nakamura Hironobu
+
+- Entity ID: `days-with-my-stepsister:nakamura-hironobu`
+- Entity aliases:
+  - 中村広宣 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read なかむらひろのぶ (中村広宣, V14-017-P95; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Nakamura Hironobu (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:nakamura-hironobu@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v14-v17`: LIGHT_NOVEL VOLUME 14–17 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Nakamura Hironobu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-people` — Nakamura Hironobu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`monograph` — Nakamura Hironobu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_NAKAMURA_CHARACTER_MONOGRAPH.md)
+
+<a id="narasaka-maaya"></a>
+
+### Narasaka Maaya
+
+- Entity ID: `days-with-my-stepsister:narasaka-maaya`
+- Entity aliases:
+  - 奈良坂真綾 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read ならさかまあや (奈良坂真綾, V01-005-P170 and V12-001-P1; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Narasaka Maaya (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:narasaka-maaya@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v01-v18`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Narasaka Maaya: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-people` — Narasaka Maaya: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`model` — Narasaka Maaya: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_MAAYA.md)
+  - [`monograph` — Narasaka Maaya: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MAAYA_CHARACTER_MONOGRAPH.md)
+  - [`rel-maaya-maru` — Maaya and Maru: relationship study](../../series/days-with-my-stepsister/relationships/GIMAI_REL_MAAYA_MARU.md)
+  - [`v01-reading-person` — Narasaka Maaya: V01 deep reading, person section (§6 奈良坂真綾)](../../series/days-with-my-stepsister/readings/GIMAI_V01_DEEP_READING.md#%E5%A5%88%E8%89%AF%E5%9D%82%E7%9C%9F%E7%B6%BE)
+  - [`v02-reading-person` — Narasaka Maaya: V02 deep reading, person section (§6 奈良坂真綾)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#%E5%A5%88%E8%89%AF%E5%9D%82%E7%9C%9F%E7%B6%BE)
+  - [`v03-reading-person` — Narasaka Maaya: V03 deep reading, person section (§6 奈良坂真綾)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#%E5%A5%88%E8%89%AF%E5%9D%82%E7%9C%9F%E7%B6%BE)
+  - [`v05-reading-person` — Narasaka Maaya: V05 deep reading, person section (§6 奈良坂真綾)](../../series/days-with-my-stepsister/readings/GIMAI_V05_DEEP_READING.md#%E5%A5%88%E8%89%AF%E5%9D%82%E7%9C%9F%E7%B6%BE)
+
+<a id="yomiuri-shiori"></a>
+
+### Yomiuri Shiori
+
+- Entity ID: `days-with-my-stepsister:yomiuri-shiori`
+- Entity aliases:
+  - 読売栞 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read よみうりしおり (読売栞, V01-004-P278 and V12-001-P1; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Yomiuri Shiori (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:yomiuri-shiori@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v01-v16`: LIGHT_NOVEL VOLUME 1–16 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ad-s14-reading` — Yomiuri Shiori: reading of the side story (S14) in another days](../../series/days-with-my-stepsister/readings/GIMAI_AD_S14_SUPPLEMENTAL_READING.md)
+  - [`ad-s16-reading` — Yomiuri Shiori: reading of the side story (S16) in another days](../../series/days-with-my-stepsister/readings/GIMAI_AD_S16_SUPPLEMENTAL_READING.md)
+  - [`ledger-directed-ties` — Yomiuri Shiori: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-people` — Yomiuri Shiori: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`ledger-voice` — Yomiuri Shiori: rows in the cumulative ledger through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
+  - [`model` — Yomiuri Shiori: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_SHIORI.md)
+  - [`monograph` — Yomiuri Shiori: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_SHIORI_CHARACTER_MONOGRAPH.md)
+  - [`rel-other-ties-saki` — Other ties §4: Shiori and Saki](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md#4-shiori-and-saki)
+  - [`rel-other-ties-yuta` — Other ties §3: Shiori and Yuta](../../series/days-with-my-stepsister/relationships/GIMAI_REL_OTHER_TIES.md#3-shiori-and-yuta-a-name-for-a-distance)
+  - [`v02-reading-person` — Yomiuri Shiori: V02 deep reading, person section (§6 読売栞)](../../series/days-with-my-stepsister/readings/GIMAI_V02_DEEP_READING.md#%E8%AA%AD%E5%A3%B2%E6%A0%9E)
+  - [`v03-reading-person` — Yomiuri Shiori: V03 deep reading, person section (§6 読売栞)](../../series/days-with-my-stepsister/readings/GIMAI_V03_DEEP_READING.md#%E8%AA%AD%E5%A3%B2%E6%A0%9E)
+  - [`v04-reading-person` — Yomiuri Shiori: V04 deep reading, person section (§6 読売栞)](../../series/days-with-my-stepsister/readings/GIMAI_V04_DEEP_READING.md#%E8%AA%AD%E5%A3%B2%E6%A0%9E)
+
+<a id="yoshida-masaya"></a>
+
+### Yoshida Masaya
+
+- Entity ID: `days-with-my-stepsister:yoshida-masaya`
+- Entity aliases:
+  - 吉田雅也 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it, read よしだまさや (吉田雅也, V12-001-P2, a portrait label; the text does not use the given name; table 'Name evidence for the cross-model revision' of the character ledger).
+  - Yoshida Masaya (ja-latn, TRANSLITERATION) — Project transliteration in Japanese name order (character ledger, name evidence for the cross-model revision); no official Latin-script localization is asserted.
+
+#### Subject: Days with My Stepsister original Japanese light novels
+
+- Analysis subject ID: `days-with-my-stepsister:yoshida-masaya@original-light-novels`
+- Series: `days-with-my-stepsister`
+- Continuity: `days-with-my-stepsister-japanese-light-novels`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v07-v13`: LIGHT_NOVEL VOLUME 7–13 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
+- Reviewed current evidence:
+  - [`ledger-directed-ties` — Yoshida Masaya: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-people` — Yoshida Masaya: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
+  - [`monograph` — Yoshida Masaya: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_YOSHIDA_CHARACTER_MONOGRAPH.md)
