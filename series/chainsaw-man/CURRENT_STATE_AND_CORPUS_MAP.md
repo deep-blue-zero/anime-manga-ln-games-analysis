@@ -2,14 +2,14 @@
 title: "Chainsaw Man — Current State and Corpus Map"
 artifact_id: CM_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.6"
+version: "1.7"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Accepted INITIAL foundation, byte-verified V01–V24 inventory, and active CM-RUN-20261226-V01-V24 sequential corpus through closed V03"
-source_boundary: "Japanese main manga V01–V03 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V03 / CM-WV-0003; 591/591 admitted occurrences inspected; i0192–i0193 excluded in all three); V04–V24 byte-verified, authorized, unadmitted"
+authority_scope: "Accepted INITIAL foundation, byte-verified V01–V24 inventory, and active CM-RUN-20261226-V01-V24 sequential corpus through closed V04"
+source_boundary: "Japanese main manga V01–V04 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V04 / CM-WV-0004; 788/788 admitted occurrences inspected, 697 cumulative narrative pages; i0192–i0193 excluded in all four); V05–V24 byte-verified, authorized, unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
 project_initialization:
@@ -29,15 +29,15 @@ project_initialization:
     - EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md
     - CHECKPOINT_AND_MODEL_COVERAGE_REGISTER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: V04
+  next_permitted_operation: V05
 sequential_execution:
   run_id: CM-RUN-20261226-V01-V24
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V24
-  committed_high_water_mark: V03
-  next_candidate_operation: V04
+  committed_high_water_mark: V04
+  next_candidate_operation: V05
   confirmation_between_units: false
   run_state: active
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
@@ -45,9 +45,9 @@ recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 
 # Chainsaw Man current entrypoint
 
-**Chainsaw Man / チェンソーマン**, credited in verified EPUB metadata to **藤本タツキ**, has the canonical root `series/chainsaw-man/`. This is the single current authority router. The INITIAL foundation passed C0 review (`CM-GR-0001`) and C1 witness, capability, and run-authorization verification (`CM-GR-0002`), and Volumes 01–03 (`CM-JP-V01` / `CM-WV-0001` through `CM-JP-V03` / `CM-WV-0003`) are canonically closed (`CM-TX-0001`–`0003`).
+**Chainsaw Man / チェンソーマン**, credited in verified EPUB metadata to **藤本タツキ**, has the canonical root `series/chainsaw-man/`. This is the single current authority router. The INITIAL foundation passed C0 review (`CM-GR-0001`) and C1 witness, capability, and run-authorization verification (`CM-GR-0002`), and Volumes 01–04 (`CM-JP-V01` / `CM-WV-0001` through `CM-JP-V04` / `CM-WV-0004`) are canonically closed (`CM-TX-0001`–`0004`).
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner-authorized run `CM-RUN-20261226-V01-V24` (`continuous_sequential`, `V01`–`V24`, `confirmation_between_units: false`) is **active** with `committed_high_water_mark: V03` (`3/24` volumes closed) and next permitted operation **`V04`** (`CM-JP-V04` / `CM-WV-0004`).
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner-authorized run `CM-RUN-20261226-V01-V24` (`continuous_sequential`, `V01`–`V24`, `confirmation_between_units: false`) is **active** with `committed_high_water_mark: V04` (`4/24` volumes closed; mandatory baseline longitudinal checkpoint `CM_CP01` triggered immediately prior to staging `V05`) and next permitted volume operation **`V05`** (`CM-JP-V05` / `CM-WV-0005`).
 
 ## Sources and actual reconnaissance
 
@@ -76,6 +76,7 @@ There are no existing future studies or historical generations. The architecture
 | `V01` | `CM-WV-0001` | Ch. 1–7 (`犬とチェンソー` – `ニャーコの行方`; `197/197` admitted occurrences inspected, incl. post-freeze `i0191` omake & `i0197` jacket flaps) | [V01 deep reading](readings/CM_JP_V01_READING.md) | `CM-TX-0001` (checkpoint `CM_CP01` scheduled at or before `V04`) | `i0192`–`i0193` (unrelated March 2019 Jump Comics ads) |
 | `V02` | `CM-WV-0002` | Ch. 8–16 (`チェンソー VS コウモリ` – `はじめての味(あじ)`; `197/197` admitted occurrences inspected, incl. post-freeze `i0188`–`i0191` bonus & `i0197` jacket flaps) | [V02 deep reading](readings/CM_JP_V02_READING.md) | `CM-TX-0002` (checkpoint `CM_CP01` stays on schedule at `V04`) | `i0192`–`i0193` (unrelated May 2019 Jump Comics ads) |
 | `V03` | `CM-WV-0003` | Ch. 17–25 (「デンジを殺(ころ)せ」 (“Kill Denji”) – 「ゴースト・ヘビ・チェンソー」 (“Ghost, Snake, Chainsaw”); `197/197` admitted occurrences inspected, incl. post-freeze `i0186`–`i0191` bonus & `i0197` jacket flaps) | [V03 deep reading](readings/CM_JP_V03_READING.md) | `CM-TX-0003` (checkpoint `CM_CP01` stays on schedule at `V04`; Himeno death & Division 4 ambush flagged) | `i0192`–`i0193` (unrelated August 2019 Jump Comics ads) |
+| `V04` | `CM-WV-0004` | Ch. 26–34 (「銃(じゅう)は強(つよ)し」 (“The Gun Is Mightier”) – 「全(ぜん)員(いん)集(しゅう)合(ごう)」 (“All Together”); `197/197` admitted occurrences inspected, incl. post-freeze `i0190`–`i0191` bonus & `i0197` jacket flaps) | [V04 deep reading](readings/CM_JP_V04_READING.md) | `CM-TX-0004` (**mandatory baseline checkpoint `CM_CP01` [`V01`–`V04`] triggered prior to staging `V05`**) | `i0192`–`i0193` (unrelated October 2019 Jump Comics ads) |
 
 Read V01 with its [receipt errata](CHECKPOINT_AND_MODEL_COVERAGE_REGISTER.md#errata-to-the-c0c1-gates-and-cm-tx-0001-2026-12-26) and [claim revisions](EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md#claim-revisions-cm-r-0001cm-r-0003-2026-12-26). The reading keeps its original wording.
 

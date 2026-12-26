@@ -2,14 +2,14 @@
 title: "Chainsaw Man — Visual, Language and Recurrence Register"
 artifact_id: CM_FORM_REGISTER
 artifact_type: visual_language_recurrence_register
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Page grammar, Japanese linguistic/graphic voice, rendering-register boundaries, recurrences, and readability debts through CM-JP-V03"
-source_boundary: "Japanese main manga V01–V03 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V03 / CM-WV-0003); V04–V24 unadmitted"
+authority_scope: "Page grammar, Japanese linguistic/graphic voice, rendering-register boundaries, recurrences, and readability debts through CM-JP-V04"
+source_boundary: "Japanese main manga V01–V04 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V04 / CM-WV-0004); V05–V24 unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
 ---
@@ -42,9 +42,9 @@ A corrected page mapping triggers retrieval review and claim dependency updates.
 
 | Administrative ID | Initial gap | State | Closure |
 |---|---|---|---|
-| CM-VA-001 | No page form/spread/lettering inspection | **POPULATED_THROUGH_V03** (`CM-V-0001`–`0022` [incl. `CM-V-0002.v3`], `CM-F-0001`–`0014`, `CM-VD-0001`–`0020`) | Continues sequentially across `V04`–`V24` |
-| CM-VA-002 | Japanese attribution/register evidence unknown | **POPULATED_THROUGH_V03** (`CM-L-0001`–`0023`, `125` Turn 1 `2x` crops + `37` Turn 2 reinspections across V01–V03) | Continues sequentially across `V04`–`V24` |
-| CM-VA-003 | No recurring visual/language pattern established | **ACTIVE_THROUGH_V03** (`CM-X-0001`–`0016` with mandatory counterinstances across V01–V03) | Cross-volume reconciliation at `CM_CP01` (`V04`) |
+| CM-VA-001 | No page form/spread/lettering inspection | **POPULATED_THROUGH_V04** (`CM-V-0001`–`0027` [incl. `CM-V-0002.v4`, `CM-V-0014.v2`], `CM-F-0001`–`0021`, `CM-VD-0001`–`0032`) | Continues sequentially across `V05`–`V24` |
+| CM-VA-002 | Japanese attribution/register evidence unknown | **POPULATED_THROUGH_V04** (`CM-L-0001`–`0031`, verified `2x` crops across V01–V04 incl. `41` distinct Principal crops across `33` V04 pages) | Continues sequentially across `V05`–`V24` |
+| CM-VA-003 | No recurring visual/language pattern established | **ACTIVE_THROUGH_V04** (`CM-X-0001`–`0022` with mandatory counterinstances across V01–V04) | Cross-volume reconciliation at `CM_CP01` (`V01`–`V04`) |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -52,6 +52,7 @@ A corrected page mapping triggers retrieval review and claim dependency updates.
 | CM-VH-002 | 2026-12-26 | Integrated `CM-JP-V01` (`CM-WV-0001`) accepted reading ([V01 reading](readings/CM_JP_V01_READING.md)) | Added `CM-V-0001`–`0008`, `CM-L-0001`–`0007`, `CM-F-0001`–`0004`, `CM-X-0001`–`0006`, `CM-VD-0001`–`0005` |
 | CM-VH-003 | 2026-12-26 | Integrated `CM-JP-V02` (`CM-WV-0002`) accepted reading ([V02 reading](readings/CM_JP_V02_READING.md)) | Revised `CM-V-0002` Tier 1 (extended multi-page analepsis); added `CM-V-0009`–`0015`, `CM-L-0008`–`0015`, `CM-F-0005`–`0009`, `CM-X-0007`–`0011` (plus V02 audits of `CM-X-0001`–`0006`), `CM-VD-0006`–`0012` |
 | CM-VH-004 | 2026-12-26 | Integrated `CM-JP-V03` (`CM-WV-0003`) accepted reading ([V03 reading](readings/CM_JP_V03_READING.md)) | Revised `CM-V-0002` to `.v3` (autonomous scene-level analepsis across `i0050`–`i0057`, `i0097`, `i0110`–`i0113`); added `CM-V-0016`–`0022`, `CM-L-0016`–`0023`, `CM-F-0010`–`0014`, `CM-X-0012`–`0016`, `CM-VD-0013`–`0020` under `CM-TX-0003` |
+| CM-VH-005 | 2026-12-26 | Integrated `CM-JP-V04` (`CM-WV-0004`) accepted reading ([V04 reading](readings/CM_JP_V04_READING.md)) under `CM-TX-0004` | Revised `CM-V-0002` to `.v4` (dual-boundary partial bracket `i0048`–`i0049`, white-margin bridge reset `i0124` P1, `4` bereavement counterinstances) and `CM-V-0014` to `.v2` (`9/9` in-narrative / `25/25` cumulative; intra-chapter parity spacer `i0150`); extended `CM-V-0013` (six-tier ocularity) & `CM-V-0017` (`22` margin breaches); added `CM-V-0023`–`0027`, `CM-L-0024`–`0031`, `CM-F-0015`–`0021`, `CM-X-0017`–`0022`, `CM-VD-0021`–`0032` |
 
 ## Volume 01 (`CM-JP-V01` / `CM-WV-0001`) Form, Voice, Rendering & Recurrence Records
 
@@ -235,3 +236,75 @@ Refines V02's multi-page rule: across `V01`–`V03`, **solid black outer page ma
 | `CM-VD-0018` | `i0151 / panel 2` | First glyph of compact impact SFX 「[?]ッ」 (“*[?]t*”) obscured by Curse void linework. | `LOGGED_NON_BLOCKING` (logged honestly as `[?]ッ`). |
 | `CM-VD-0019` | `i0174, i0178, i0182` | Margin-bleed clipping on Ghost/Snake/cord-pull outer SFX tails. | `LOGGED_NON_BLOCKING` (kinetic outcomes fully verified). |
 | `CM-VD-0020` | `i0195` | Digital colophon omits ISBN and print month/day (year-only `2019年` + duplicated copyright `2019, 2019`). | `LOGGED_NON_BLOCKING` (cross-referenced in `CM-SD-0007`). |
+
+## Volume 04 (`CM-JP-V04` / `CM-WV-0004`) Form, Voice, Rendering & Recurrence Records
+
+### Substantive Revisions & Extensions (`CM-V-0002.v4`, `CM-V-0014.v2`, `CM-V-0013`, `CM-V-0017`)
+- **`CM-V-0002.v4` (`REVISED_AT_V04`):** Solid-black outer margins remain `100%` restricted to autonomous scene-level analepsis across `V01`–`V04` (bereavement-tone rival falsified by white-margin grief controls `i0018`–`i0019`, `i0058`–`i0059`, `i0074`, `i0081`–`i0082`, plus `8/8` white-margin flashes and `18/18` white-outer-margin black inner panel fills), refined to capture **intra-page feathered dry-brush entry (`i0048`) → hard diagonal exit wedge (`i0049`)** and **page-turn white cognitive-bridge reset (`i0124` P1)** following full-spread `i0122`–`i0123`.
+- **`CM-V-0014.v2` (`REVISED_AT_V04`):** Thematic motif-postscript Pochita spacer law holds `9/9` in-narrative (`25/25` cumulative `V02`–`V04`) and `10/10` including post-freeze `i0190` (`26/26` total), refined positionally by intra-chapter parity spacer `i0150` (`CM-SD-0008`), converting an alignment blank into Zombie Pochita Part 2 (`i0148`→`i0150`).
+- **`CM-V-0013` (Extended — Six-Tier V04 Ocular Hierarchy):** (1) Makima's hemorrhage-inducing concentric rings (`i0165`); (2) Sawatari's ringed reptilian slits; (3) Future Devil's inverted black-sclera triple rings (`i0126`–`i0133`); (4) Power's crosshairs (`i0067, i0095, i0106`); (5) New Division 4 ocularity (Shark 6 eyes, Violence 4-eyed mask, Spider zipper-bisected eyes) + concentric peephole (`i0109`); (6) ocular deprivation/enucleation (blindfolds `i0036`–`i0045`, eyeball bag `i0164`, eyeless Ghost `i0188`–`i0189`, one-eyed Pochita `i0170`). Counterinstance: plain unringed Kishibe (`i0084`–`i0171`).
+- **`CM-V-0017` (Extended):** `22` V04 non-crossing margin-breaking pages, highlighted by `i0016` four-axis double bisection breach, `i0149` dual vertical splash breach, and `i0174` Shark snout inner-margin breach.
+
+### Page Grammar & Visual Form (`CM-V-0023`–`CM-V-0027`)
+
+| Visual ID | Feature & Exact Locators | Effect Hypothesis & Plausible Alternative / Counter-Pattern |
+|---|---|---|
+| `CM-V-0023` | Slanted-Inset Orchestrator DPS Trilogy (`i0036`–`i0037`, `i0146`–`i0147`, `i0188`–`i0189`) | Pairs monumental mass tableaus (`10` blindfolded convicts; debtor-zombie horde; towering floral Ghost over miniature Aki) against diagonally slanted foreground ocular strips of Makima and Sawatari (`i0188`–`i0189` bilateral 3-zone escalation carrying `■4銃は強し(完)` at `i0188` BL). |
+| `CM-V-0024` | Five-Beat Ch. 34 Recto Splash Relay (`i0174`–`i0182`) | Alternating monster recto splashes (Shark → Violence → Spider → Angel) linked by verso baton-passes (`i0175, i0177, i0179, i0181`) culminate on Beat 5 (`i0182`) with human Hayakawa Aki stepping from bright doorway holding clean handkerchief and steel katana. |
+| `CM-V-0025` | Intra-Page Gutter-Crossing Action & Speech-Balloon Overlap Truncation (`i0053`, `i0187`) | Kobeni's grab-arc crosses intra-page panel gutter (`i0053`); Sawatari's 「ヘビ」 (“Snake”) balloon physically overlaps and truncates Aki's surrender command (`i0187`). |
+| `CM-V-0026` | Borderless Quiet-Space Suspensions & Parallelogram Collapse (`i0072` P8–`i0073` P5) | Four 「ジッ」 (“Jih”) lighter sparks release into borderless flame/Himeno apparition (`i0072` P8–`i0073` P1) and three tilting parallelogram panels leading to barefoot weeping (`i0074`). |
+| `CM-V-0027` | Vertical Scale/Authority Inversions & `100%` Wordless Transition Spread (`i0003, i0120, i0142`–`i0143, i0157, i0186, i0188`–`i0189`) | Low-angle dominance/descent inversions paired with completely silent facing spread `i0142`–`i0143` holding Makima's uncontested smile directly against Kanagawa raid staging. |
+
+### Japanese Linguistic & Graphic Voice (`CM-L-0024`–`CM-L-0031`, All `EXACT_VERIFIED`)
+
+| Voice ID | Speaker / Scope | Exact Verified Form & Control Observations |
+|---|---|---|
+| `CM-L-0024` | Makima honorific-script matrix & grammatical surgery (`i0027`–`i0166`) | Kanji `デンジ君(くん)` vs. uniform hiragana `黒瀬くん`/`天童ちゃん`/`円くん`/`パワーちゃん` (confirming V03 `i0100` as solitary slip); maternal 「言(い)いなさい」 (“Say it”, `i0038, i0041`); plain-form slip `救(すく)える` (`i0141` P3); `11`-balloon eyeball reveal (`i0162`–`i0163`); compound 「必(ひつ)要(よう)悪(あく)」 (“necessary evil”, `i0160`) split into state-adjudicated 「必(ひつ)要(よう)な悪(あく)」 (“evil that is necessary”, `i0166`). |
+| `CM-L-0025` | Denji granular orthography & affective script shifts (`i0014, i0069`–`i0079, i0106`–`i0107`) | Mock-honorific 「お仲(なか)間(ま)のお顔(かお)がおミンチになるぜ〜!!」 (“Your buddy's dear face is gonna become dear mince~!!”, `i0014`); katakana 「リンゴ」 (“apple”, `i0069`) softening to hiragana 「りんご」 (“apple”, `i0071`); gikun 「事(こた)あ」 (“stuff”, `i0079`); `俺達ん` (`i0106`), `オレ スゲぇ` (`i0107`); black-panel 「心(しん)臓(ぞう)」 (“heart [organ]”) vs. 「人(ひと)の心(こころ)」 (“human heart”, `i0078`). |
+| `CM-L-0026` | Kishibe anti-honorific dominance & syntactic threat (`i0085`–`i0141`) | Sole character stripping Makima's honorifics (`「マキマ お前(まえ)は帰(かえ)れ」` (“Makima, you go home”), `i0085`); biting 「人(にん)間(げん)様(さま)」 (“Lord Humans”, `i0090, i0140`), canine/toy lexicon, and cross-page threat `いる内(うち)は` → `内(うち)はな` (`i0140`–`i0141`). |
+| `CM-L-0027` | Kurose & Tendō Kyoto Kansai vernacular (`i0023, i0152, i0154`) | Grounded Kansai forms (`ウチら`, `やけど`, `ホンマでしたわ`, `サブイボ立つわ`, `立ってへんわ`, `応援しとくわ!!`) counterbalancing Division 4's morbid register. |
+| `CM-L-0028` | Posthumous Himeno & Aki registers (`i0122`–`i0124, i0153, i0185`) | Himeno's handwritten letters soften to colloquial 「あたし」 (“I”, `i0124`); Aki fuses polite `-kudasai yo` with hostile katakana `アンタ` (`i0153`) and reduces Angel to 「悪(あく)魔(ま)」 (“Devil”, `i0185`). |
+| `CM-L-0029` | Sawatari, Samurai Sword & Yakuza Boss registers (`i0056, i0144, i0158`–`i0161, i0189`) | Sawatari depersonalizes Himeno's katakana `ゴースト` into utilitarian kanji 「幽(ゆう)霊(れい)」 (“Ghost”, `i0189`); Samurai Sword barks 「女(おんな)は黙(だま)れ!!」 (“Shut up, woman!!”, `i0144`); Boss uses patronizing 「お嬢(じょう)ちゃん」 (“Little lady”, `i0159`). |
+| `CM-L-0030` | Kobeni, Power, Future & New Division 4 (`i0058`–`i0060, i0085, i0132`–`i0133, i0175`–`i0183`) | Kobeni dissociative formality; Power bare 「恐(こわ)い」 (“Scary”, `i0085`); Future same-page `お前`/`オマエ` shift (`i0132`–`i0133`); Violence warm casual apology (`i0175`); Angel languid 「僕(ぼく)」 (“I”, `i0183`). |
+| `CM-L-0031` | Seven preserved V04 translation ambiguities (`i0038`–`i0166`) | `一端の` (`i0038`); `民間` (`i0098`) vs. `一般市民` (`i0064`); `心臓` vs. `人の心` (`i0078`); `必要悪` (`i0160`) vs. `必要な悪` (`i0166`); temporal `内はな` (`i0141`); literal/abusive `車の中で死ね！` (`i0056`); administrative/euthanasia `処分` (`i0137`). |
+
+### Rendering & Tonal Shifts (`CM-F-0015`–`CM-F-0021`)
+
+| Shift ID | Locators | Non-Literal Framing vs. Literal Diegetic Boundary |
+|---|---|---|
+| `CM-F-0015` | `i0025, i0032`–`i0043` | Literal diegetic physics: spiral-wringing implosion (`「きゅぅぅぅ[ぅ]」` (“Kyuuuuu”), `i0039`), radial blood craters, and circular chest craters (`i0025`). |
+| `CM-F-0016` | `i0067, i0149, i0191` | Non-literal painterly grayscale framing/paratext: Power fang-brushing splash (`i0067`), Aki coastal splash with pale clutching hands wrapping his collar above a vertical blood-placket "necktie" (`i0149`), and post-freeze skull-cleaving pinup (`i0191`). |
+| `CM-F-0017` | `i0094, i0118` | Literal diegetic kinetic speed rendered via multi-exposure motion blur during Sensei's hunting drills. |
+| `CM-F-0018` | `i0111` | Non-literal split-wall architectural X-ray framing separating corridor Sensei from apartment Denji & Power. |
+| `CM-F-0019` | `i0172`–`i0174` | Literal diegetic power: solid concrete/floor liquefying into rippled waves around swimming Shark Fiend. |
+| `CM-F-0020` | `i0122`–`i0124` | Literal diegetic document inserts: handwritten epistolary paper strips overlaid across black-margin hospital analepsis and white-margin bridge panel `i0124` P1. |
+| `CM-F-0021` | `i0110` | Non-literal comedic prop pivot: deadpan fake eyeglasses transforming lethal trauma drills into 「超(ちょう)インテリ作(さく)戦(せん)」 (“Operation Super-Intellect”). |
+
+### Recurrences with Mandatory Counterinstances (`CM-X-0017`–`CM-X-0022`, plus V04 Audits of `CM-X-0001`–`0016`)
+
+| Recurrence ID | Pattern & Exact Occurrences | Proposed Function & Mandatory Counterinstances |
+|---|---|---|
+| `CM-X-0017` | Blood-stained cleanliness vs. unmarked authority (`i0021, i0028, i0045, i0166, i0182`) | Tracks Makima's immaculate reset and Aki's clean white handkerchief against carnage; *counterinstance:* blood-soaked Makima stepping upright through Shinkansen passengers (`i0021`). |
+| `CM-X-0018` | Hands & fingers as contract, counting & choking instruments (`i0007, i0036`–`i0043, i0050, i0083, i0149, i0188`–`i0189`) | Connects Sawatari's blackened nails, Makima's palm-twisting, Kishibe's scoring fingers, `i0149` clutching collar hands, and multi-armed Ghost; *counterinstance:* Aki's cloth-shielded handkerchief offer (`i0182`–`i0183`). |
+| `CM-X-0019` | Institutional exit vs. suicidal persistence (`i0060, i0063, i0099, i0124, i0153`) | Contrasts Madoka's rational resignation and Kobeni's quitting vow against Aki's lucid refusal to leave; *counterinstance:* Denji choosing Public Safety over lethal fugitive status (`i0105`). |
+| `CM-X-0020` | Cranial penetration & decapitation (`i0019, i0049, i0094, i0119, i0131, i0176`–`i0180`) | Recurring fatal/non-fatal head violence from Arai's and Makima's headshots through Kishibe's forehead knife and Aki plunging his head into Future's torso; *counterinstance:* Makima's unharmed brow (`i0021`). |
+| `CM-X-0021` | Rail/vehicle displacement vs. elliptical teleportation (`i0022, i0056, i0060, i0120, i0151`) | Grounds mundane transit (Shinkansen, van, freight elevator, sedan) against Makima's spatial reach from Kyoto; *counterinstance:* Makima still requires physical Shinkansen transit back to Tokyo (`i0027, i0045, i0060`). |
+| `CM-X-0022` | Ear-piercing & facial-scar partnership symmetry (`i0022, i0082, i0123`) | Pairs Aki's Himeno-given ear piercings (`i0123`) with Kurose/Tendō's matching nose-bridge scars (`i0022`) and Kishibe's stitched cheek (`i0082`); *counterinstance:* unmarked Makima and civilian sister (`i0122`). |
+
+### Visual & Textual Readability Debts (`CM-VD-0021`–`CM-VD-0032`)
+*(Note: `i0013` P1 `「イィィィ」` (“Iiii”) and `i0187` P5 `「オオ」` (“Oooh”) were pixel-verified legible at `2x` and are NOT logged as debts.)*
+
+| Debt ID | Locator | Observed Limitation | Analytical Impact & Status |
+|---|---|---|---|
+| `CM-VD-0021` | `i0008` P1–P2 | Margin-cropped floor-collapse impact SFX. | `LOGGED_NON_BLOCKING` (motion clear). |
+| `CM-VD-0022` | `i0011, i0012, i0013, i0017` | Heavy overlap/edge clipping on combat gunfire/blade SFX. | `LOGGED_NON_BLOCKING` (combat beats verified). |
+| `CM-VD-0023` | `i0032, i0034, i0040, i0042` | Halftone blood-splatter SFX partially obscured (`「パ」` (“Pa-”) legible on `i0032`; `i0039` `「きゅぅぅぅ[ぅ]」` (“Kyuuuuu”) has 4th `う` slightly left-clipped). | `LOGGED_NON_BLOCKING` (logged honestly with `[ぅ]`). |
+| `CM-VD-0024` | `i0022, i0028`–`i0031` | Small station clock numerals (`i0022`) and distant Kyoto/Tokyo shopfront signs below clean stroke resolution. | `LOGGED_NON_BLOCKING` (ambient background only). |
+| `CM-VD-0025` | `i0051, i0055, i0056` | Edge-cropped kinetic dash/bullet-deflection/van-retreat SFX. | `LOGGED_NON_BLOCKING` (physical choreography verified). |
+| `CM-VD-0026` | `i0068, i0072, i0080, i0090` | Clipped micro-props: hospital TV chyron (`i0068`), cigarette pack `CAN...` (`i0072`), fruit box `＋今治製[薬]` (`i0080`), small IV blood-bag print (`i0090`). | `LOGGED_NON_BLOCKING` (zero brand extrapolation). |
+| `CM-VD-0027` | `i0089, i0093, i0095` | Margin-bleed clipping on training impact/slash SFX. | `LOGGED_NON_BLOCKING` (outcomes clear). |
+| `CM-VD-0028` | `i0112, i0114, i0116, i0119` | Vertical dark glyph block beside `「ス」` (“Sss”, `i0112`) and clipped spear/landing SFX (`i0114, i0116, i0119`; forehead `「サクッ」` (“Sakuh”) fully legible on `i0119`). | `LOGGED_NON_BLOCKING` (ambush beats verified). |
+| `CM-VD-0029` | `i0122`–`i0124` | Intentionally cropped left/right edges of Himeno's handwritten domestic letters. | `LOGGED_NON_BLOCKING` (visible text transcribed verbatim). |
+| `CM-VD-0030` | `i0153, i0154, i0172` | Cropped signage/props: car-window sign `タツヤ[...]` (`i0153`), soda can `Cace-C...` (`i0154`), underground garage placard (`i0172`). | `LOGGED_NON_BLOCKING` (no unprinted brand reconstruction). |
+| `CM-VD-0031` | `i0175` P3 | Partial occlusion of punch-impact SFX during Shark/Violence scuffle. | `LOGGED_NON_BLOCKING` (comedy beat clear). |
+| `CM-VD-0032` | `i0187` | Intact pale right-hand nails + left-nostril nosebleed wiped by left index finger during Ghost regurgitation vs. earlier nail loss (`i0007, i0050`): regrowth/vascular toll vs. drawing variance unresolved. | `LOGGED_NON_BLOCKING` (logged neutrally under `CM-I-0026`). |
