@@ -2,16 +2,16 @@
 title: "Girl meets Rock! — Group, Relationship and Routine Ledger"
 artifact_id: GMR_GROUP_LEDGER
 artifact_type: group_relationship_routine_ledger
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GMR-INITIAL
-authority_scope: "INITIAL bootstrap rules and attributed metadata only; no literary or musical-performance findings"
-source_boundary: "Metadata only: Japanese manga V01–12; no narrative admitted and no audio witness supplied"
+authority_scope: "Initialized subject/group/tie/knowledge/routine schemas updated for §15.2 Japanese name evidence; no narrative admitted yet"
+source_boundary: "Japanese collected manga V01–V12 byte-verified and authorized for sequential admission (0 volumes closed yet); no audio witness supplied"
 created: 2026-11-07
-last_updated: 2026-11-07
+last_updated: 2026-12-26
 ---
 
 # Group, relationship and routine ledger
@@ -22,7 +22,7 @@ Preserve subjects, directed ties, group conditions, knowledge and ordinary behav
 
 | Record / key | Required fields |
 |---|---|
-| Subject/state `GMR-S-nnnn` | Source-established name/alias/frontier; witness/disclosure/story-time; speech/action/thought/report channel; appraisal/motive rival; knowledge; affect/role/resources; disposition/condition; evidence/full argument |
+| Subject/state `GMR-S-nnnn` | Source-established name & §15.2 evidence (attested original script; verified kana reading via printed ruby or official publisher metadata, else `unknown`; official Latin/English spelling or labeled `project transliteration` / `disputed` / `unknown`; exact first-attestation locator; alias/concealment/frontier); witness/disclosure/story-time; speech/action/thought/report channel; appraisal/motive rival; knowledge; affect/role/resources; disposition/condition; evidence/full argument |
 | Directed tie `GMR-REL-nnnn` | A→B; information/expectation; observed conduct; source-earned trust/conflict/access/obligation/dependence; audience/group context; counterevidence; separate B→A |
 | Group/institution `GMR-G-nnnn` | Source-established group; membership/roles; actual versus claimed contribution; rule/custom/enforcement; resources/coordination; individual versus group knowledge/goals; exceptions; full argument |
 | Knowledge/time `GMR-K-nnnn` | Subject/narrator/reader; proposition; known/believed/reported/unknown state; acquisition/disclosure; chronology constraints/alternatives; source boundary |
@@ -48,3 +48,4 @@ At checkpoints test whether memorable performance scenes obscure ordinary life, 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | GMR-GH-001 | 2026-11-07 | Initialized subject/group/tie/knowledge/opportunity schemas | No fictional cast, skill or relationship findings |
+| GMR-GH-002 | 2026-12-26 | Added handoff contract §15.2 Japanese name-evidence fields to `GMR-S-nnnn` schema at G0/G1 gate review | Ready for V01 admission; zero fictional cast or narrative findings admitted yet |

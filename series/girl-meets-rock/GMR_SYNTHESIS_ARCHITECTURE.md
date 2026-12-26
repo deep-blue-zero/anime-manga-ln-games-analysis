@@ -2,16 +2,16 @@
 title: "Girl meets Rock! — Synthesis Architecture"
 artifact_id: GMR_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GMR-INITIAL
-authority_scope: "INITIAL bootstrap rules and attributed metadata only; no literary or musical-performance findings"
-source_boundary: "Metadata only: Japanese manga V01–12; no narrative admitted and no audio witness supplied"
+authority_scope: "Accepted INITIAL synthesis architecture (v1.3) governing authorized sequential Japanese manga readings and checkpoints across V01–V12; no audio witness supplied"
+source_boundary: "Japanese collected manga V01–V12 byte-verified and authorized for sequential admission; no audio or audiovisual witness supplied"
 created: 2026-11-07
-last_updated: 2026-11-17
+last_updated: 2026-12-26
 architecture_lifecycle: INITIAL
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 ---
@@ -77,7 +77,7 @@ Every row links to full prose reasoning. A song/reference list, talent ranking, 
 
 Verify numeric order and actual chapter/page/spread mapping before a run. A volume is the prospective source unit, with chapter/movement disclosure frontiers. Publication/source order, depicted chronology, subject information acquisition and analyst admission remain distinct.
 
-An owner-authorized run states exact start/terminal scope, exclusions and checkpoint cadence. A provisional planning ceiling of three volumes between full reconciliations suits this twelve-volume inventory as an initial review proposal; it is not a story-arc claim or authorization. Dense group/state/form changes or source problems can trigger earlier checkpoints.
+An owner-authorized run states exact start/terminal scope, exclusions and checkpoint cadence. A provisional planning ceiling of three volumes between full reconciliations suits this twelve-volume inventory as an initial review proposal; it is not a story-arc claim or authorization. For the authorized V01–V12 continuous sequential run, planned full longitudinal reconciliations occur at `V03` (`GMR_CP01`), `V06` (`GMR_CP02`), `V09` (`GMR_CP03`), and `V12` (`GMR_CP04`), remaining operational reconciliation boundaries rather than story-arc claims. Dense group/state/form changes, attribution reversals, or source problems trigger earlier checkpoints while maintaining the `<= 3`-volume ceiling.
 
 Accept complete reading and synchronized five-register updates atomically. Freeze entering/exit states and prospective predictions. No-change findings have an actual inspected scope; absent updates or unread pages do not establish no change.
 
@@ -85,13 +85,14 @@ Checkpoints retain full earlier readings, ordinary-life material, state historie
 
 ### Independent source reading
 
-For each future substantive reading of an admitted manga volume, confirm the [topology §4.1 configuration](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading) before source exposure. The principal inspects the entire admitted unit, writes the canonical reading and alone coordinates its cumulative updates. Give a specialist and a distinct critical reviewer separate contexts with direct STILL_IMAGE access to the assigned Japanese pages and the accepted entering state. Both form observations from the assigned evidence without inheriting the principal's working interpretation. Make these assignments only after the selected witness is verified to support STILL_IMAGE inspection of readable Japanese lettering (`GMR-SG-001`/`GMR-SG-002`); that capability is not yet established. No recording, imagined performance or later volume enters an assignment. Freeze prospective judgments before exposure to their resolution and disclose contamination that limits independent or prospective credit.
+For each substantive reading of an admitted manga volume, confirm the [topology §4.1 configuration](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading) (v1.5) before source exposure. The standing configuration assigns five genuinely independent, source-capable contexts per volume: one accountable **Principal Reader** (100% admitted-page `STILL_IMAGE` inspection, canonical deep-reading authorship, cross-agent reconciliation, and sole coordination of five-register updates), **three independent domain specialists**, and one **distinct 2-phase Critical Reviewer**. All participants receive direct high-resolution `STILL_IMAGE` access to the assigned Japanese pages (with surrounding-page access and expansion authority beyond any routing packet under topology §4.1.6 v1.3), the frozen entering state, and the applicable [handoff contract §15](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md) writing/quotation/voice/name requirements communicated before drafting or review (topology §4.1.2 v1.5), without inheriting the principal's working draft or conclusions. No external recording, remembered song, cross-series import, or later volume enters an assignment. Freeze prospective judgments before exposure to their resolution and disclose latent pretraining familiarity explicitly.
 
-**Independent specialist.** Inspect the page sequence around a depicted performance or rehearsal when present. Attribute printed words and reported judgments to their speakers. Track which listeners are shown reacting and which ordinary interactions could qualify a claim about the group.
+- **Specialist 1 — Character, Group, Directed Relationships & Ordinary Life:** Tracks named and unnamed individuals, band/club membership and roles, personal motives versus aggregate group outcomes, asymmetric `A→B` and `B→A` directed ties, knowledge states, ordinary routines/preferences/rehearsal labor, belonging/exclusion, and quieter supporting members plus ordinary-life counterexamples (preserving §5.5.1 monograph evidence under topology §4.1.9).
+- **Specialist 2 — Visual Form & Expressive Economy:** Analyzes page/panel/gutter organization, facing-spread and page-turn architecture, minimalist character design versus facial/bodily micro-expression (rigorously testing the expressive-economy hypothesis with both confirming panels and ambiguous/context-dependent counterexamples, without ascribing unattested creator intent), reaction panels, silence, withheld visual cues, and graphic pacing separated from acoustic tempo.
+- **Specialist 3 — Depicted Music & Japanese Graphic Voice:** Inspects rehearsal, practice, audition, and performance passages alongside non-performing dialogue controls; separates visible action/instrument endpoints (`GMR-DA`), minimal eligible lettering/lyric/SFX excerpts (`GMR-L`), character/narrator evaluative claims (`GMR-PA`), drawn audience responses (`GMR-AR`), and exact on-page song-title references (`GMR-CH`/`GMR-RD`) under `GMR-SG-003`; analyzes speaker/thinker/lyric/recipient attribution, dialect/register/address/speech acts (`GMR-J`), and §15.2 Japanese name script/ruby/spelling evidence.
+- **Distinct 2-Phase Critical Reviewer:** In **Phase 1 (source-first)**, directly inspects decisive performance/interpersonal pages, silent pages, supporting-character scenes, and self-selected out-of-list pages (topology §4.1.6) *before* reading the candidate draft; in **Phase 2 (candidate audit)**, challenges the candidate reading and five-register deltas on attribution, kanji/ruby/quote accuracy, locators, disclosure horizons, group-vs-individual agency, quieter supporting members, expressive-economy overclaims, absent-audio leakage, and §15.6 editorial compliance.
 
-**Critical reviewer.** Reopen the panels supporting a musical or interpersonal claim. Distinguish represented timing from heard tempo and a drawn reaction from proof of skill or reciprocal feeling. Test whether a quieter member's contribution and a contrary instance survived integration. Inspect decisive evidence before reading the candidate where practical. Return locator-backed corrections, competing interpretations and omissions to the principal.
-
-The principal reconciles these findings in the full reading and `GMR-TX`, using the existing claim history for revisions. Use SUBSTANTIVE_ANALYSIS for bounded source interpretation, with DEEP_SYNTHESIS for difficult attribution or conflicting state. Section 4.1 applies to source reading. Later synthesis, portrait review and reconstruction evaluation retain their own responsibilities. An unusually bounded unit may combine specialist and reviewer in one other independent, source-capable context only when it can both contribute fresh observations and critically test the candidate. Justify each use in the unit receipt. If required inspection or independent participation is unavailable, record the capability gap in current state and hold acceptance and frontier advancement.
+The principal reconciles these findings in the full reading and `GMR-TX` (with a fresh independent adjudicator available for genuinely contested rulings), closing participation, critical review, and reconciliation at each volume's atomic transaction rather than deferring them to a later batch or retrospective. Use SUBSTANTIVE_ANALYSIS for bounded source interpretation, with DEEP_SYNTHESIS for difficult attribution, conflicting state, or longitudinal checkpoints. An unusually bounded unit may combine specialist and reviewer in one other independent, source-capable context only when it can both contribute fresh observations and critically test the candidate, with recorded justification in `GMR-TX`. If required inspection or independent participation is unavailable, record the capability gap in current state and hold acceptance and frontier advancement.
 
 ## 6. Temporal, epistemic and continuity state
 
@@ -195,3 +196,5 @@ Stress review with a drawn audience response that supports several explanations,
 - **2026-11-13 — v1.1:** Linked the local-method current-unit synopsis duty under initiation policy §5.3. Complete analytical/register responsibilities, the depicted-versus-heard boundary, INITIAL lifecycle and CLOSED authorization remain intact.
 
 - **2026-11-17 — v1.2.** Assigned independent source-reading responsibilities and evidence reconciliation, and routed source-bounded character qualification to the existing role-gap record, whose schema now carries the qualification fields. The witness's STILL_IMAGE capability remains a precondition to verify, not an established fact.
+
+- **2026-12-26 — v1.3.** Adopted the standing 5-context per-volume multi-agent configuration (Principal + 3 independent domain specialists + distinct 2-phase Critical Reviewer) with topology v1.3/v1.5 out-of-list inspection, pre-draft §15 writing-standard communication, unit-close reconciliation, and planned ≤3-volume checkpoints (`V03`, `V06`, `V09`, `V12`) for the authorized V01–V12 continuous sequential run. Preserved all sixteen duties, five registers, monograph qualification standard, and the permanent absent-audio boundary (`GMR-SG-003`).

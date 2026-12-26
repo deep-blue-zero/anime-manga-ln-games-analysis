@@ -2,16 +2,16 @@
 title: "Girl meets Rock! — Analytical Method"
 artifact_id: GMR_ANALYTICAL_METHOD
 artifact_type: analytical_method
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GMR-INITIAL
-authority_scope: "INITIAL bootstrap rules and attributed metadata only; no literary or musical-performance findings"
-source_boundary: "Metadata only: Japanese manga V01–12; no narrative admitted and no audio witness supplied"
+authority_scope: "Accepted INITIAL analytical method (v1.3) governing authorized sequential Japanese manga readings of V01–V12; no audio witness supplied"
+source_boundary: "Japanese collected manga V01–V12 byte-verified and authorized for sequential admission; no audio or audiovisual witness supplied"
 created: 2026-11-07
-last_updated: 2026-11-17
+last_updated: 2026-12-26
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -40,6 +40,8 @@ Use witness/version + verified chapter + one-based image occurrence including co
 Reopen the page for central Japanese, image, instrument or lyric/lettering observations. Mark EXACT_VERIFIED, WORKING_TRANSCRIPTION or PARAPHRASE and label glosses. Preserve consequential Japanese, ruby/base, address, ellipsis, modality and register. A recognized lyric or title in memory is not source verification. Use only the minimal eligible lyric/text excerpt needed for a claim, with exact page route; never copy bulk lyrics or dialogue into Git.
 
 Test load-bearing retrieval. A failed/pending route remains RETRIEVAL_UNRESOLVED. Private IDs, source pages, OCR dumps and recordings stay in evidence/working storage.
+
+Under [inspection-lane policy §2.2](../../governance/source-policies/MANGA_ANIME_MEDIUM_AND_INSPECTION_LANE_ROUTING_POLICY.md) (v1.1), escalate from ordinary high-resolution `STILL_IMAGE` inspection to native lossless diagnostic crops (retaining exact pixel bounds and full-page/spread context) whenever dense furigana/ruby, small lettering, speaker tails, signage, or micro-expressions remain uncertain, and record submitted delivery settings separately from unexposed runtime resampling. Under [handoff contract §15.2 and §§15.7–15.9](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md) (v1.6): write all substantial analytical exposition in English using an impersonal third-person academic voice (no first-person analyst narration such as "I argue" or editorial "we", preserving attributed source quotations and demarcated operational provenance); follow every direct non-English quotation immediately with a parenthetical English translation (for example, 「…」 (“...”)), noting register, address, or omitted-subject losses where interpretive; and treat every newly introduced or revised Japanese personal name as three separate evidence-bearing facts—attested original script, source-verified kana reading (from printed ruby or attributable official publisher metadata; never ordinary kanji guesswork, OCR, fan databases, or unadmitted future volumes), and verified official Latin/English spelling or explicitly labeled project transliteration, with exact first-attestation locator recorded in `GROUP_RELATIONSHIP_AND_ROUTINE_LEDGER.md`.
 
 ## 4. Depicted performance is not heard execution
 
@@ -98,7 +100,7 @@ Each future reading includes exact receipt/coverage; entering state/forecasts; d
 
 Do not reduce a performance passage to a song list, a relationship to “bonding,” or a subject to a talent label. Full graphic, causal, linguistic and ordinary-life reasoning must survive at the needed length. Summary tables are retrieval aids, not substitutes.
 
-Before semantic acceptance, promotion or integration, sample introduction, substantial middle, conclusion/exit and major relationships/ambiguous actors. Check names, purposeful roles, pronouns, concealment, speaker/thinker/recipient and knowledge frontier. Classify JUSTIFIED_ROLE_REFERENCE, SOURCE_REQUIRED_ANONYMITY, KNOWLEDGE_BOUNDARY_REQUIRED, UNNECESSARY_GENERICIZATION, AMBIGUOUS_REFERENT or INCORRECT_IDENTITY_OR_ATTRIBUTION. Record sample/findings and repair supported defects.
+Before semantic acceptance, promotion or integration, perform the bounded editorial check in [handoff contract §15.6](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md) (v1.6): sample introduction/synopsis, substantial middle, conclusion/exit and major relationships/ambiguous actors. Check names, purposeful roles, pronouns, concealment, speaker/thinker/recipient, knowledge frontier, newly introduced or revised Japanese name evidence under §15.2 (script, verified reading, official spelling or labeled transliteration, locator, unresolved status), English exposition (§15.7), quotation accuracy and immediate parenthetical English translations (§15.8), impersonal third-person academic voice (§15.9), and visible evidentiary grounding for consequential inferences. Classify material name/reference findings strictly as JUSTIFIED_ROLE_REFERENCE, SOURCE_REQUIRED_ANONYMITY, KNOWLEDGE_BOUNDARY_REQUIRED, UNNECESSARY_GENERICIZATION, AMBIGUOUS_REFERENT or INCORRECT_IDENTITY_OR_ATTRIBUTION, describe §15.7–§15.9 issues in plain language in `GMR-TX`, record sample/findings and repair supported defects before acceptance.
 
 Accept complete prose and synchronized registers atomically. Scoped no-change findings require actual inspection. Unreadable pages, untested central locators and missing updates remain holds. The absence of audio is a source-boundary limit, not a falsely closed AV debt.
 
@@ -115,6 +117,8 @@ Use only the current admitted unit and explicitly distinguished inherited contex
 Compose or finalize this unit-end, spoiler-bearing orientation after applicable prospective captures are frozen, and shield analysts assigned an earlier chapter, movement or volume horizon from the full spoiler-bearing reading. It is neither a prospective freeze nor independent evidence. Full causal, individual/group, directed-relationship, ordinary-life, Japanese, graphic-form and counterreading work, all five register updates and the explicit absent-audio boundary remain required. Only a genuinely non-narrative separately scoped pass may record inapplicability with a reason; a narrative performance passage cannot be exempted as musical material.
 
 _Prospective amendment — 2026-11-13, method v1.1: implements initiation policy §5.3 for future eligible readings without narrative or audio admission, run authorization or frozen-reading changes._
+
+_Prospective amendment — 2026-12-26, method v1.3: incorporates live repository governance enacted after 2026-11-17—handoff contract §15.2 Japanese name verification (v1.6), §§15.7–15.9 English exposition, immediate parenthetical English translation, and impersonal third-person academic voice (v1.4–v1.5), expanded §15.6 pre-acceptance editorial verification, and inspection-lane §2.2 diagnostic crop delivery fidelity (v1.1)—preserving all v1.2 analytical rules and the permanent absent-audio boundary (`GMR-SG-003`)._
 
 ## 10. Reconstruction and full-output transfer
 

@@ -2,16 +2,16 @@
 title: "Girl meets Rock! — Current State and Corpus Map"
 artifact_id: GMR_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GMR-INITIAL
-authority_scope: "INITIAL bootstrap rules and attributed metadata only; no literary or musical-performance findings"
-source_boundary: "Metadata only: Japanese manga V01–12; no narrative admitted and no audio witness supplied"
+authority_scope: "Accepted INITIAL foundation (G0/G1 passed), byte-verified V01–V12 inventory, and active continuous_sequential run GMR-RUN-20261226-V01-V12 awaiting V01 admission"
+source_boundary: "Japanese collected manga V01–V12 byte-verified and authorized for sequential admission (GMR-WV-0001–GMR-WV-0012; 1,022,321,596 B; 2,466 uniform 1440x2048 RGB RTL spine occurrences; 0 narrative volumes closed yet); no audio or audiovisual witness supplied"
 created: 2026-11-07
-last_updated: 2026-11-17
+last_updated: 2026-12-26
 project_initialization:
   status: canonical
   architecture_lifecycle: INITIAL
@@ -28,26 +28,34 @@ project_initialization:
     - DEPICTED_MUSIC_AND_PAGE_FORM_REGISTER.md
     - EVIDENCE_CLAIM_AND_REVISION_LEDGER.md
     - CHECKPOINT_AND_RECONSTRUCTION_REGISTER.md
-  sequential_analysis_lock: CLOSED
-  next_permitted_operation: NONE_AWAITING_RUN_AUTHORIZATION
+  sequential_analysis_lock: OPEN
+  next_permitted_operation: V01
+sequential_execution:
+  run_id: GMR-RUN-20261226-V01-V12
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: V01
+  terminal_boundary: V12
+  committed_high_water_mark: NONE
+  next_candidate_operation: V01
+  confirmation_between_units: false
+  run_state: active
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 ---
 
 # Girl meets Rock! current entrypoint
 
-**Girl meets Rock! / ふつうの軽音部**, also known by the evidence-library aliases **Futsuu no Keionbu / Futsu no Keionbu**, has the canonical root `series/girl-meets-rock/`. Campaign bibliographic reconciliation records the official English title and music-club/band premise; these are design context, not narrative findings. Source creator metadata contains クワハリ and 出内テツオ.
+**Girl meets Rock! / ふつうの軽音部**, also known by the evidence-library aliases **Futsuu no Keionbu / Futsu no Keionbu** (with `Futsu no Keionbu` verified directly on the V01 cover and spine), has the canonical root `series/girl-meets-rock/`. Verified publisher credits on `GMR-WV-0001` (`i0001`, `i0211`, `i0212`) and OPF metadata (`OPS/standard.opf`) establish **原作 クワハリ** (`Kuwahali`, original story) and **漫画 出内テツオ** (`Tetsuo Ideuchi`, OPF `file-as` `イデウチテツオ`, manga/art), publisher **集英社** (`JUMP COMICS+` / `JC DIGITAL`).
 
-This is the single current authority route. INITIAL canonical scope covers prospective rules and attributed metadata only. **SEQUENTIAL_ANALYSIS_LOCK = CLOSED.** No narrative run, owner architecture acceptance, cast model or reconstruction readiness is claimed. The next narrative operation is **NONE_AWAITING_RUN_AUTHORIZATION**.
+This is the single current authority route. The INITIAL foundation passed independent G0 review (`GMR-GR-0001`, with targeted live-governance riders v1.3) and G1 witness, `STILL_IMAGE` capability, and run-authorization verification (`GMR-GR-0002`). **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner-authorized run **`GMR-RUN-20261226-V01-V12`** (`mode: continuous_sequential`, `unit_type: volume`, `authorized_start: V01`, `terminal_boundary: V12`, `confirmation_between_units: false`, `run_state: active`) has accepted high-water mark **`NONE`** (`0/12` volumes closed). The next permitted operation is **`V01`** (`GMR-JP-V01` / `GMR-WV-0001`). Planned full longitudinal reconciliation checkpoints run at most every 3 accepted volumes—initially **`V03` (`GMR_CP01`)**, **`V06` (`GMR_CP02`)**, **`V09` (`GMR_CP03`)**, and **`V12` (`GMR_CP04`)**—shortened immediately for material group/state, formal, attribution, or claim revisions. No future-volume admission beyond `V12`, and no separate monograph, continuous synthesis, capability-grade, or PACTRIH run is authorized here.
 
 ## Evidence actually available
 
-The 2026-11-04 import metadata and 2026-11-07 campaign reconciliation report **Japanese manga V01–12**, twelve EPUBs, publisher 集英社, with no numeric gaps inside that supplied range. This is not an exhaustive official collection, story-ending or continuation claim.
+Deterministic verification on 2026-12-26 independently bound all **12 Japanese collected digital manga EPUBs (`GMR-WV-0001`–`GMR-WV-0012`, `V01`–`V12`)**: `1,022,321,596` total bytes, `100%` clean ZIP CRC, `OPS/standard.opf` (`omf.1.0`, `ja`, `集英社`, `page-progression-direction: rtl`), and `2,466` direct image-spine occurrences (`0` non-spine manifest images; uniform native `1440x2048` RGB JPEG pages; standalone front cover `i0001` followed by `(i_even = page-spread-right, i_odd = page-spread-left)` RTL facing pairs). Pre-lock `STILL_IMAGE` visual verification was confined exclusively to non-narrative `GMR-WV-0001` bibliographic apparatus (`i0001`, `i0002`, `i0208`–`i0213`, with `i0213` under-jacket bonus panel quarantined). `V01`–`V12` is a bounded inventory scope (`GMR-SG-004`), not a series-completion or story-ending claim. Serialization variants, other editions, translations, outside summaries, cross-series imports, and external recordings are excluded.
 
-No audio or audiovisual performance witness is supplied. Depicted singing, instrumental action, lyrics/lettering, audience reaction or implied rhythm—if encountered—are page evidence. They cannot establish heard timbre, vocal delivery, musical execution, tempo or an exact soundtrack. Real-world recordings and imagined performance are not admitted scene evidence.
+**No audio or audiovisual performance witness is supplied (`GMR-SG-003`, `SOURCE_SCOPE_LIMIT`).** Depicted singing, instrumental action, printed lettering/lyrics, audience reaction or implied graphic rhythm remain page/text evidence. They cannot establish heard timbre, pitch, vocal delivery, musical execution, tuning, tempo or an exact soundtrack. Real-world recordings and imagined performance are never admitted scene evidence.
 
-No primary pages, spine, chapter boundaries, image order/completeness, spread pairing or legibility were independently inspected. Prior import checks were not rerun; Japanese is metadata-reported. Current immutable bytes/maps remain unverified.
-
-`source_reconnaissance_complete: true` means metadata is adequate for a CLOSED foundation, not source lock, inspection or analytical completion. Source gaps GMR-SG-001–005 remain in the [source register](SOURCE_AND_PAGE_REGISTER.md).
+`GMR-SG-001` (immutable bytes and `v1.0` spine-to-image maps) is **CLOSED** at G1 in the [source register](SOURCE_AND_PAGE_REGISTER.md). Per-volume chapter boundaries, true visual double-page spreads, in-volume bonus/apparatus classification, furigana/lettering legibility (`GMR-SG-002`), and on-page references/all-content language (`GMR-SG-005`) remain strictly frontier-bound and close sequentially one volume at a time as `V01`–`V12` are admitted.
 
 ## Current analytical routes
 
@@ -65,10 +73,9 @@ No readings, specialists, models or archives exist. Music-related specialist obl
 
 The [standing source-reading configuration](GMR_SYNTHESIS_ARCHITECTURE.md#independent-source-reading) applies at the first separately authorized unit. The `GMR-TX` transaction retains the contribution evidence and its disposition.
 
-## Next permitted work and execution
+## Realized execution profile, roles, and stop conditions
 
-Metadata/foundation review can continue. Before future admission, verify exact selected bytes, actual image/chapter/spread/readability map and STILL_IMAGE capability, then record bounded owner scope under the [continuation policy](../../governance/source-policies/MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md). New audio evidence would require its own identification, authorization and governing modality design; no audio inspection is implied now.
-
-Architecture and integrated synthesis use PREMIUM_QUALITY_FIRST to prevent unsupported sound inference and group/character compression. Sequential interpretation uses SUBSTANTIVE_ANALYSIS; checkpoints, retrospective specialist studies, monographs and models use DEEP_SYNTHESIS; stable indexing BOUNDED_STANDARD; hashes ROUTINE_FAST.
-
-Prefer source-capable local readings/ledgers, fresh fully supplied synthesis, independent review and designated integration. Current capability is metadata/local documents only. Manga STILL_IMAGE is primary; TEXT/OCR aids retrieval. Resume from full files and actual accepted state. Primary images, lyric/text dumps, recordings and private source identifiers stay outside Git. The [local descriptor](.repository/series-registry.json) classifies this supplied project as MANGA; housekeeping owns global routing.
+- **Execution topology and inspection lanes:** Owner-controlled Windows workstation (`NVIDIA GeForce RTX 3080 Ti`, `ffmpeg -hwaccel cuda` decode probe verified exit `0`; bit-exact ZIP stream extraction for native `1440x2048` single pages, high-fidelity chroma-4:4:4 RGB `2880x2048` RTL facing-spread composites, and `2x` Lanczos lossless PNG diagnostic crops preserving exact full-page `(x0, y0, x1, y1)` bounds). `inspection_lanes: [STILL_IMAGE, TEXT]`, `image_inspection: VERIFIED` across independent subagent contexts (`MediaResolution: "high"`; effective internal runtime resampling unexposed), `audio_content_inspection: NOT_APPLICABLE` / `continuous_av_inspection: NOT_APPLICABLE` (`GMR-SG-003`).
+- **Standing orchestrator and multi-agent reading team ([topology §4.1](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading)):** Gemini Orchestrator mode (`Carbon High` planner/orchestrator with isolated native `Gemini Neon (XHigh)` analytical subagents; serialized single-writer repository integrator; runtime model IDs left `UNKNOWN` where unexposed to subagent contexts). Each volume runs five independent `Neon XHigh` contexts: accountable Principal Reader (100% admitted-page inspection, canonical reading authorship, cross-agent reconciliation), Specialist 1 (Character, Group, Directed Relationships & Ordinary Life), Specialist 2 (Visual Form & Expressive Economy), Specialist 3 (Depicted Music & Japanese Graphic Voice), and a distinct 2-Phase Critical Reviewer (source-first decisive/contrary/out-of-list inspection before draft + adversarial post-draft audit), plus a fresh `Neon XHigh` Adjudicator if contested and fresh `Neon XHigh` Checkpoint Analysts at `GMR_CP01`–`GMR_CP04`.
+- **Reasoning classes and prose standard:** Architecture and continuous synthesis use `PREMIUM_QUALITY_FIRST`; sequential volume analysis uses `SUBSTANTIVE_ANALYSIS`; checkpoints, retrospective specialists, monographs, and reconstruction models use `DEEP_SYNTHESIS`; deterministic mapping `BOUNDED_STANDARD`; checksums `ROUTINE_FAST`. All analytical prose obeys [handoff contract §15](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md) (v1.6): English exposition, impersonal third-person academic voice, brief verified Japanese quotations with immediate parenthetical English translations, and §15.2 source-verified Japanese name evidence.
+- **Stop conditions:** Stop immediately at the preceding accepted boundary if any authorized witness fails exact-byte/SHA-256 verification or renders unreadable, if required `STILL_IMAGE` or independent subagent participation becomes unavailable, if an unresolved authority/concurrent-edit conflict occurs, upon owner interruption, or upon reaching the terminal `V12` + `GMR_CP04` + Synthesis-Stage Handoff boundary. Resume from complete committed files and actual accepted state. Primary images, lyric/text dumps, recordings and private source identifiers stay outside Git. The [local descriptor](.repository/series-registry.json) classifies this supplied project as MANGA; housekeeping owns global routing.
