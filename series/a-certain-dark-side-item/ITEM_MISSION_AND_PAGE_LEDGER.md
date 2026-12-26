@@ -3,18 +3,18 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.1"
+version: "2.2"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: ITEM-LN-01
 authority_scope: "Directed team state, authority and effects, whose knowledge is evidenced, diagnostic prose retrieval, claim revisions and later character qualification."
-source_boundary: "Japanese Dengeki Bunko LN through V01. V07 is the frozen terminal."
+source_boundary: "Japanese Dengeki Bunko LN through V02. V07 is the frozen terminal."
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-26
-basis_commit: "b48e3bac7808eb319acc79007ef43f98ed9fd47a"
+basis_commit: "f9c98cc5b9e5d4ff7b7e500a476f0862c6167e0c"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -87,3 +87,47 @@ DEFERRED_EVIDENCE individually for the following, to be reconsidered on a second
 - Kuroyoru's motives are someone else's prediction. Yomikawa is seen on entry. Komaba has a purpose in one interview. Kurozuma and Umisuna are mentions. The researcher, drivers, shop worker and mourners have local stakes or roles, without differentiated evidence across settings (02.69–89, 02.156–183, 05.115–119, 07.54–59, 07.449, 10.87–93, 11.6–31). No identity is supplied for the silent superior, the actual sixth or the obscured loss.
 
 **First-boundary audit.** The M, K and F entries keep the false terminal findings retrievable alongside their corrections. The inferred harm, second-hand reports, speaker uncertainty and unobserved decisions remain distinguishable. Retain the existing architecture. Tasking, disclosure, personal portraits and a study of how care crosses group boundaries are now supportable at V01 scope. Batch related products at closed evidence milestones and reassess at each volume. Models await accepted portraits and separate testing. No full synthesis or release at this point.
+
+## V02 · 2026-12-26 · [What can one person do for another?](readings/ITEM_V02.md)
+
+V02 paragraphs unless prefixed. Prior claims remain dated to V01. The reading records the entering Git basis, revised expectations, name forms and checks.
+
+| ID | Directed evidence, limit and change |
+| --- | --- |
+| M02.1 | August 3, 10:30. Unidentified commission → ITEM against Hatsuhane Sarari. Fixers → obstruction. False arms cover fails. False rescue works. Mugino shoots Sarari and alleges theft and a request to eliminate a witness. Indirect fan report. Three bodies moved out of sight, idol disposal ordered, used grenade casing recovered by an unidentified boy. Public-order boast exceeds proof (02.10–22, 02.62–82, 02.116–169, 02.171–211). |
+| M02.2 | August 4, 17:00 onward. Takitsubo → unspoken worry → Mugino's shutter command → Minokasago killed. Hanatsuyu paid privately. Voice → fraud estimate → disclosure of compromised Meltdowner research → rapid acceptance. Attack on new District 3 base already prepared. Retreat saves Mugino, leaves driver. Other diners discuss replication before finished evaluation (04.18–74, 04.168–223, 04.393–435, 04.442–477, 07.87–108). |
+| M02.3 | August 5. Physician → diagnosis and options. Mujinayama → advice. Mugino → presentation of gas-station footage, retriever unknown. Voice → financial trail. Self-financing support becomes exposure. Kinuhata → undercover work and rescue by coercing a captive. Frenda → covert support and phone collection. Yamagami → stolen data. Kubota's apparent surrender cut off by support fire. Kinuhata chooses a crowded exit over Frenda's proposal to go under the floor. Frenda joins her. Massacre, vault attacked, warning requested. No delivery confirmation (06.118–168, 06.209–259, 06.275–324, 06.509–615, 06.652–710, 06.737–840, 06.929–934). |
+| M02.4 | Same evening. Read security schedule → attempt to forestall a 20:00 alliance. Mitsuari uses a borrowed identity and suspects her own diversion. Frenda, Takitsubo and Kinuhata separately reconsider pursuit. Caroline → confirms sample and claims revenge. Coercion and apparent execution of two clerks (06.704–735, 06.865–867, 06.941–992, 06.1095–1196, 07.53–57, 07.95–108, 07.170–182). |
+| M02.5 | August 6. ITEM → assault on District 14 facility and a separate call about stranded students under duress. Equipment defended, data read. Mary → diversion around 23:00. Caroline → retrieves plans, turns on wounded companion, incapacitates Frenda and Kinuhata. Midnight August 7, Takitsubo intervenes again. Mugino and Caroline → simultaneous attack. August 8, two deaths confirmed, three colleagues hospitalized, debt asserted and data retained. Undated report concerns closure and continued observation. August 9, rescue and retribution now experienced as defeat (08.96–183, 08.187–233, 08.441–509, 08.521–565, 08.659–752, 10.8–17, 10.168–204, 10.240–269, 11.27–55, 11.75–88, 13.4–28, 13.72–125). |
+| K02 | Memo author inferred only. V01 K01 office advantage reinforced at 08.238–257. Reader has private alarm, sister's story and qualified functional theory (05.56–66, 07.113–169, 09.6–39). Four have the record of Angelica. Mugino asks about the caller's intonation, retains data from superiors and later tells Frenda. The other two have no established access to the confession. No team access shown to the report of rival development and engineered attachment (11.56–64, 11.76–78, 13.4–24, 13.95–125). |
+| P02.1 | Mugino → Takitsubo, trainside inference, hot sauce, threat and immediate reliance, competing readings of motive. Mugino → team and enemy, withheld words, family debt, selected flowers, private acknowledgment. Takitsubo → team, support through dissent, protection of breathing, unauthorized risk after wrongful charge. Tracksuit at home, allegiance to losing side, towels returned by Kinuhata (04.18–36, 04.144–155, 04.273–279, 04.286–293, 06.8–36, 08.187–225, 08.431–439, 08.753–806, 10.53–73, 10.89–105, 10.168–204, 11.9–26, 11.65–74). |
+| P02.2 | Frenda ↔ Kinuhata, physical rescue, mackerel, technology and cinema, credulity test, maternal instruction, mutual embrace, praise withdrawn, name after demand. Frenda → child and leader, hidden resources, reciprocal confidence, holding a senior as a younger sister, personal pledge after collective offer (02.63–115, 04.114–160, 06.265–324, 06.658–682, 06.807–810, 06.856–860, 08.11–45, 13.28–70, 13.121–147, 14.4). |
+| P02.3 | Caroline ↔ Mary, school, record, scan, meal, teasing, hotel, enforced obedience in domestic care, perceived equality and actual asymmetry. Minokasago's help and proposed restraint remembered after loss. Sister as lunch maker and rival in goodness. Functional account of affection challenged by private doubt. Mugino grants Mary standing and confronts Caroline with a conjecture (05.6–102, 06.871–910, 07.61–169, 08.560–565, 08.708–795, 09.6–39, 10.221–247). |
+| P02.4 | Voice → four, cost, debt and racehorse comparison. Voice → board, bravado and involuntary return of submissive guise. Fried food, pepper, menthol, storm delivery and television in different company. Caution about attribution at dinner and in the report (04.168–213, 04.442–477, 08.238–257, 11.31–62, 13.4–24). |
+| A02 | See [effects](readings/ITEM_V02.md#how-to-discriminate-the-effects). Revise apparent control of a stadium to delegation, projection and actual control (06.973 → 06.1056–1138). Revise uniform anticipation to induced blink, manipulated attention and claimed distant capture (10.93–175). Regulation versus harmful disruption, straight shot versus runaway, abstention versus collapse, claimed release versus unverified personal prognosis (06.163–168, 06.737–741, 08.619–689, 10.60–73, 10.179–204, 11.27–28). |
+| F02 | Dual readings at 01.4–5. Grenade and conditional at 02.128–129 and 02.207–211. Misleading naming at 06.973. Lunch frame 09.6–39. Double strike at 10.168 beside emphasized help at 10.202. Synchronized ending at 10.268. False confidence at 11.88. Conditional warning before accented promise 13.145–147 → 14.4. Reading's decision record covers plates, paratext and both returns. |
+| C02 | [Frozen tests](readings/ITEM_V02.md#exposure-tests-and-revision) C02.1–7. Retain C01 rank and fee uncertainties. Strengthen identity of the operator's disguise for the reader. No established action against Frenda's contacts. New tests concern the scope of betrayal, evidence of changed potential, corroboration for a deliberate competition and any consequence of the casing or the list. |
+
+### Q02 · Person decisions at V02
+
+The ten Q01 obligations remain QUALIFIED_PENDING. P02.1–2 add costly intervention, selective intimacy and the limits of protecting a stranger for the four members. P02.4 confirms the operator's disguise without settling her name or her employers' full purpose. The four V01 rivals and Kōzaku retain their prior bases. An analogy to Kaede's aiming gesture at 10.154 cannot establish rank. Reassess each prior and new decision at the next material change in conduct, history, relationship, naming or speech, and at the frozen terminal.
+
+| Newly QUALIFIED_PENDING | Differentiated evidence through V02 | Principal gap |
+| --- | --- | --- |
+| Ainame Caroline | Private concern, public bravado, cheating, sense of loss, contested care and final curse (P02.3, 10.132–156, 10.221–268). | Who saw her inner life and how much she foresaw |
+| Tachiuo Mary | Insistence on duty and food, school shame, retail deference, assumed equality and the wish to kill (P02.3, 08.619–641). | Degree of imposed bodily direction |
+| Mitsuari Ayu | Assumed appearance, affected speech, conspicuous remote, frustrated attack on a rival's reputation, claims of evacuation, learning and grievance under challenge (06.973–998, 06.1060–1156, 11.43). | Conduct outside attempted intervention and impression management |
+| Frenda's younger sister | V01/08.13–92 now complemented by several interlocutors, antiquated games, storm, insect and fish keeping, payment and dance (02.102–116, 08.11–45, 13.28–44). | Name, unsupervised behavior and knowledge of Frenda's work |
+| Mujinayama | V01/05.24–58 plus teasing, welcome technical correction and a lethal offer (06.209–235). | Life outside service calls |
+| Hanatsuyu Kuchikusa | Professional reassurance, recognition as a performer, playful refusal of one family question, serious instruction and an abrupt turn to food (04.71–111). | Independent family account and cost of the work |
+| Kawazakana | Hiring, strategic exposure of Kubota, supervision of violence, fear at the equipment and at the armed confrontation (06.382–395, 06.440–454, 06.505–524, 06.634–646, 06.743–752). | Motive for appearing in person and any life beyond the venue |
+| The underground physician treating the driver | Self-interest, discretion, resistance to certainty and to premature treatment, insistence on a patient's best chance while a bed is occupied (06.118–168, 11.14, 11.27–28). | Name, professional history and interest independent of payment |
+| Minokasago Ryōsuke | Reported self-presentation, practical initiative, domestic solicitude to the point of intrusion, mercy toward opponents (04.41–61, 07.87–101). | Entire personal account filtered by survivors |
+
+DEFERRED_EVIDENCE beyond those decisions, including the remaining Q01 deferrals.
+
+- Terejia's gifts, response to rivalry and physical protection are substantial. They are selected by one bereaved recipient under one ideal of goodness. A discordant memory or her own account could change the decision (07.113–149, 09.6–39). Nakimoto's brief authority and alleged appetites remain substantially mediated. Seek independent conduct (08.251–257, 13.4–24). A performance attributed to Shokuhō cannot stand in for her own choices. The sixth remains unverified (06.1100–1156, 11.37–52).
+- Yamagami explains, supplies data, recoils from pliers and clings to her rescuer's wrist during a single coercive encounter (06.599–608). Kubota's anxiety and surrender are linked by the same alleged liability. Neither has had comparable scope to vary an approach to another person. Reconsider on independent initiative or an account of how each entered the situation (06.389–395, 06.444–451, 06.541–615, 06.753–761).
+- Kanō and Azumi aid or prompt another child. Sarari's alleged history is supplied by the killer. Harusawa and the senior shop worker confront one escalating dispute. Muraki is a broadcast reference. Sawaki is used as a decoy. The drivers, dorm supervisor, seller of flowers and other service workers have bounded roles, skills or judgments without a second substantial choice. Look for an independent scene, new attribution or a revealing limit (02.102–126, 02.171–196, 06.10, 06.813–824, 06.841–860, 07.6–57, 08.11–45, 11.9–26, 13.41–44). An invented sponsor supplies no demonstrated person.
+
+**Readiness.** Nineteen portraits pending. Recurrent evidence now supports separate formal work on attribution and address, organizational work on who pays for information, relational work on unsolicited help and comparison of actual failures with capability accounts. Carry these obligations to the next closed milestone. The volume supplies no independent validation of a reconstruction model.
