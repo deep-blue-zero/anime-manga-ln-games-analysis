@@ -2,14 +2,14 @@
 title: "Chainsaw Man — Visual, Language and Recurrence Register"
 artifact_id: CM_FORM_REGISTER
 artifact_type: visual_language_recurrence_register
-version: "1.5"
+version: "1.7"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Page grammar, Japanese linguistic/graphic voice, rendering-register boundaries, recurrences, and readability debts through CM-JP-V04, reconciled at CM_CP01"
-source_boundary: "Japanese main manga V01–V04 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V04 / CM-WV-0004); V05–V24 unadmitted"
+authority_scope: "Page grammar, Japanese linguistic/graphic voice, rendering-register boundaries, recurrences, and readability debts through CM-JP-V06 (V01–V04 reconciled at CM_CP01; early CM_CP02 triggered at V06)"
+source_boundary: "Japanese main manga V01–V06 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V06 / CM-WV-0006); V07–V24 unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
 ---
@@ -42,9 +42,9 @@ A corrected page mapping triggers retrieval review and claim dependency updates.
 
 | Administrative ID | Initial gap | State | Closure |
 |---|---|---|---|
-| CM-VA-001 | No page form/spread/lettering inspection | **POPULATED_THROUGH_V04** (`CM-V-0001`–`0027` [incl. `CM-V-0002.v4`, `CM-V-0014.v2`], `CM-F-0001`–`0021`, `CM-VD-0001`–`0032`) | Continues sequentially across `V05`–`V24` |
-| CM-VA-002 | Japanese attribution/register evidence unknown | **POPULATED_THROUGH_V04** (`CM-L-0001`–`0031`, verified `2x` crops across V01–V04 incl. `41` distinct Principal crops across `33` V04 pages) | Continues sequentially across `V05`–`V24` |
-| CM-VA-003 | No recurring visual/language pattern established | **ACTIVE_THROUGH_V04** (`CM-X-0001`–`0022` with mandatory counterinstances across V01–V04) | Cross-volume reconciliation at `CM_CP01` (`V01`–`V04`) |
+| CM-VA-001 | No page form/spread/lettering inspection | **POPULATED_THROUGH_V06** (`CM-V-0001`–`0038` [incl. `CM-V-0002.v6`, `CM-V-0014.v4`], `CM-F-0001`–`0034`, `CM-VD-0001`–`0051`) | Continues sequentially across `V07`–`V24` |
+| CM-VA-002 | Japanese attribution/register evidence unknown | **POPULATED_THROUGH_V06** (`CM-L-0001`–`0051`, verified `2x` crops across V01–V06 incl. `43` distinct Principal crops across `40` V06 pages) | Continues sequentially across `V07`–`V24` |
+| CM-VA-003 | No recurring visual/language pattern established | **ACTIVE_THROUGH_V06** (`CM-X-0001`–`0035` with mandatory counterinstances across V01–V06) | Cross-volume reconciliation at immediate early `CM_CP02` (`V05`–`V06`) |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -54,6 +54,8 @@ A corrected page mapping triggers retrieval review and claim dependency updates.
 | CM-VH-004 | 2026-12-26 | Integrated `CM-JP-V03` (`CM-WV-0003`) accepted reading ([V03 reading](readings/CM_JP_V03_READING.md)) | Revised `CM-V-0002` to `.v3` (autonomous scene-level analepsis across `i0050`–`i0057`, `i0097`, `i0110`–`i0113`); added `CM-V-0016`–`0022`, `CM-L-0016`–`0023`, `CM-F-0010`–`0014`, `CM-X-0012`–`0016`, `CM-VD-0013`–`0020` under `CM-TX-0003` |
 | CM-VH-005 | 2026-12-26 | Integrated `CM-JP-V04` (`CM-WV-0004`) accepted reading ([V04 reading](readings/CM_JP_V04_READING.md)) under `CM-TX-0004` | Revised `CM-V-0002` to `.v4` (dual-boundary partial bracket `i0048`–`i0049`, white-margin bridge reset `i0124` P1, `4` bereavement counterinstances) and `CM-V-0014` to `.v2` (`9/9` in-narrative / `25/25` cumulative; intra-chapter parity spacer `i0150`); extended `CM-V-0013` (six-tier ocularity) & `CM-V-0017` (`22` margin breaches); added `CM-V-0023`–`0027`, `CM-L-0024`–`0031`, `CM-F-0015`–`0021`, `CM-X-0017`–`0022`, `CM-VD-0021`–`0032` |
 | CM-VH-006 | 2026-12-26 | Applied `CM_CP01` (`V01`–`V04`) longitudinal formal reconciliation ([checkpoints/CM_CP01.md](checkpoints/CM_CP01.md)) | Reconciled `CM-V-0014.v2` Pochita motif-postscript count across `V02`–`V04` as `25/25` in-narrative (`8+8+9`) and `28/28` including all three post-freeze closing motif spacers (`V02 / i0188`, `V03 / i0186`, `V04 / i0190`; correcting V04's `26/26` total) plus `4/7` `V01` proto-echoes; refined `CM-V-0019` (`V03 / i0180`) precision note to "corpseless somatic erasure retaining pre-existing `i0138` gunshot shirt stain"; confirmed `32/32` `CM-VD-0001`–`0032` debts non-blocking |
+| CM-VH-007 | 2026-12-26 | Integrated `CM-JP-V05` (`CM-WV-0005`) accepted reading ([V05 reading](readings/CM_JP_V05_READING.md)) under `CM-TX-0005` | Revised `CM-V-0002.v4` → `CM-V-0002.v5` (oneiric black-margin door dream `i0086`–`i0088`) & `CM-V-0014.v2` → `CM-V-0014.v3` (`33/34` in-narrative / `37/38` total after non-Pochita black act-break card `i0092` & intra-Ch. 43 dialogue-responsive parity spacer `i0176`); updated `CM-V-0013` ocular taxonomy with Angel Devil & Reze non-geometric counterinstances; added `CM-V-0028`–`0031`, `CM-L-0032`–`0041`, `CM-F-0022`–`0028`, `CM-X-0023`–`0029`, `CM-VD-0033`–`0042` |
+| CM-VH-008 | 2026-12-26 | Integrated `CM-JP-V06` (`CM-WV-0006`) accepted reading ([V06 reading](readings/CM_JP_V06_READING.md)) under `CM-TX-0006` | Refined `CM-V-0002.v5` → `.v6` (`0/175` solid-black outer margins + 3 white-margin single-panel recollection controls `i0083` P2, `i0139` P5, `i0158` P6) & `CM-V-0014.v3` → `.v4` (`41/42` = `97.6%` in-narrative / `46/47` = `97.9%` incl. 5 post-freeze closers); updated `CM-V-0013` (`i0083` P2 Ocular Rosetta Stone, eyeless Bomb/Typhoon, 6-eyed Shark Beam, `i0050` P5 scarred `×`-eyelid control); added `CM-V-0032`–`0038`, `CM-L-0042`–`0051`, `CM-F-0029`–`0034`, `CM-X-0030`–`0035`, `CM-VD-0043`–`0051` |
 
 ## Volume 01 (`CM-JP-V01` / `CM-WV-0001`) Form, Voice, Rendering & Recurrence Records
 
@@ -309,3 +311,143 @@ Refines V02's multi-page rule: across `V01`–`V03`, **solid black outer page ma
 | `CM-VD-0030` | `i0153, i0154, i0172` | Cropped signage/props: car-window sign `タツヤ[...]` (`i0153`), soda can `Cace-C...` (`i0154`), underground garage placard (`i0172`). | `LOGGED_NON_BLOCKING` (no unprinted brand reconstruction). |
 | `CM-VD-0031` | `i0175` P3 | Partial occlusion of punch-impact SFX during Shark/Violence scuffle. | `LOGGED_NON_BLOCKING` (comedy beat clear). |
 | `CM-VD-0032` | `i0187` | Intact pale right-hand nails + left-nostril nosebleed wiped by left index finger during Ghost regurgitation vs. earlier nail loss (`i0007, i0050`): regrowth/vascular toll vs. drawing variance unresolved. | `LOGGED_NON_BLOCKING` (logged neutrally under `CM-I-0026`). |
+
+## Volume 05 (`CM-JP-V05` / `CM-WV-0005`) Form, Voice, Rendering & Recurrence Records
+
+### Substantive Revisions & Audits (`CM-V-0002.v5`, `CM-V-0014.v3`, `CM-V-0013`)
+- **`CM-V-0002.v5` (`REVISED_AT_V05`, `CM-R-0038` — Displaced-Reality Outer-Margin Law):** Solid-black outer margins encode **autonomous diegetically displaced planes of reality**—both temporal scene-level analepsis (`i0012`–`i0014` exiting via white cognitive-bridge pillar `i0015` P1; `i0084` P1–P4; `i0136`–`i0137`) AND **autonomous oneiric dream-space** (`i0086`–`i0088` P1, Denji's recurring forbidden-door dream, falsifying strictly temporal-only `.v4`), verified against exhaustive white-margin night, cinema (`i0101`–`i0108`), `100%` solid-black inner-fill, single-panel flash, and omake (`i0198`–`i0199`) controls.
+- **`CM-V-0014.v3` (`REVISED_AT_V05`, `CM-R-0039` — Motif-Postscript Spacer Law):** Updated to **`33/34` (`97.1%`) in-narrative** (`V02`–`V05`) and **`37/38` (`97.4%`) including 4 post-freeze chapter-closers** (`V02 / i0188`, `V03 / i0186`, `V04 / i0190`, `V05 / i0196`) after first non-Pochita solid-black title-card spacer `i0092` (dual explanation: Ch. 38 → Ch. 39 macro-arc curtain + 9-vignette volume quota absorbed by dialogue-responsive intra-chapter parity spacer `i0176`). Note `i0066` confirmed smooth blade-free hind-leg kick.
+- **`CM-V-0013` (Ocular Taxonomy Audit — Two Mandatory Non-Geometric Counterinstances):** Sustained geometric codes (Makima rings, Power crosshairs, Sawatari slits, Future four-slits, Ghost stitched sockets) are decisively bounded by **Angel Devil** (`CM-S-0058`, plain circular irises, `0` rings) and **Reze** (`CM-S-0063`, plain pale-screentoned circular irises modulated strictly via gaze temperature, `CM-V-0031`).
+
+### Page Grammar & Visual Form (`CM-V-0028`–`CM-V-0031`)
+
+| Visual ID | Feature & Exact Locators | Effect Hypothesis & Plausible Alternative / Counter-Pattern |
+|---|---|---|
+| `CM-V-0028` | Five True Narrative DPS + Two Non-Crossing Cross-Spreads + `CM-V-0017` Breaches (`(i0042, i0043)`, `(i0052, i0053)`, `(i0058, i0059)`, `(i0064, i0065)`, `(i0174, i0175)`; non-crossing `(i0076, i0077)` & `(i0184, i0185)`) | Escalates from skyscraper expulsion and partial train rescue to stacked horizontal clash, silent leg-chainsaw bisection, and horizontal top-vs.-bottom lingerie pin-up; strictly distinguishes white-gutter mirror `(i0076, i0077)` and sonic rain bridge `(i0184, i0185)` from pictorial crossings. |
+| `CM-V-0029` | Page-Substrate White-Gap Vertical Bisection (`i0062`) | Weaponizes the blank white paper substrate itself as the clean vertical cutting void bisecting Samurai Sword prior to `i0063`'s gore eruption. |
+| `CM-V-0030` | Decompressed Silence & Fixed-Camera Grids (`i0013`–`i0014, i0016`–`i0018, i0078`–`i0079, i0104, i0108, i0133, i0153, i0186`–`i0187`) | Speech-silent chains (3-p. cigarette delivery, 5-panel silent cinema climax, cigarette discard, drain zoom) and Ozu-like fixed-camera grids (12 identical diner frames, 3-film slump montage, mirrored depopulated night school) regulate affective cadence without narration. |
+| `CM-V-0031` | Gaze-Temperature Modulation Across Non-Geometric Irises (`i0122, i0130, i0167, i0184`–`i0189, i0195`) | Without geometric iris marks, Reze switches instantaneously between radiant curved warmth (`i0122, i0189`) and flat glassy predatory deadness (`i0184`–`i0188`), proving gaze geometry alone cannot diagnose covert lethality. |
+
+### Japanese Linguistic & Graphic Voice (`CM-L-0032`–`CM-L-0041`, All `EXACT_VERIFIED`)
+
+| Voice ID | Speaker / Scope | Exact Verified Form & Control Observations |
+|---|---|---|
+| `CM-L-0032` | Makima stratified honorific-script & utilitarian matrix (`i0083`–`i0137`) | Given-name `デンジ君(くん)` vs. surname `早(はや)川(かわ)君(くん)`, infantilizing `パワーちゃん` + possessive 「借(か)りていい？」 (“May I borrow her?”), rank `岸(きし)辺(べ)隊(たい)長(ちょう)`, hedges `そうです`/`かもしれません`, slang mirroring (`最強に元気`), and blunt utilitarianism (`「利(り)益(えき)になるように使(つか)えさえすればいい」` (“All you have to do is use him to your advantage”), `i0136`). |
+| `CM-L-0033` | Denji selective kanji literacy & register whiplash (`i0038`–`i0173`) | Reads only 「金玉」 (“testicles”, `i0145`), explaining katakana-only café orders (`カレー`, `アイス`, `チャーハン`, `i0143`); sharply juxtaposed with four-term oral critique of Power (`ナルシストで自己中で虚言癖持ちで差別主義者だろ`, `i0173`) and guilty `です・ます` toward Makima (`i0154`). |
+| `CM-L-0034` | Reze three-tier performative voice & mask slips (`i0118`–`i0195`) | Apologetic `です・ます` → playful peer `デンジ君(くん)` & masculine slang (`16歳のクセによ`) → curt shadow slip (`i0167`: 「キミは食(く)えて楽(たの)しけりゃいいのか？」 (“As long as you get to eat and have fun, is that enough for you?”)) → monotone 「ああ」 (“Ah”, `i0182`), bare 「台(たい)風(ふう)」 (“Typhoon”), & imperial-feminine commands (`i0188`) → benefactive pleading (`i0195`). |
+| `CM-L-0035` | Non-human idiolects & exclusive `様` reverence parallel (`i0095`–`i0188`) | Typhoon's imperious katakana voice collapses instantly into deferential keigo before 「レゼ様(さま)」 (“Lady Reze”, `i0188`), paralleling Beam's bold worship of 「チェンソー様(さま)」 (“Lord Chainsaw”, `i0095`–`i0096`); Angel pairs boyish `僕` and bare `マキマ` with soft-toned misanthropy (`i0140, i0166`). |
+| `CM-L-0036` | Aki multi-axis register, Denji requiem attribution & ironic echoes (`i0013`–`i0188`) | Katakana `オレ達` + `アンタ` proves `i0081`–`i0082`'s unballooned requiem voiceover belongs to Denji speaking for both men; ironic lexical echoes link Himeno (`i0013`) → assassin (`i0149`), Samurai Sword (`i0039`) → assassin (`i0151`), and Aki's devil `処(しょ)理(り)` (`i0138`) → Reze's human-corpse `処(しょ)理(り)` (`i0188`). |
+| `CM-L-0037` | Gikun, acoustic homophones, metathesis & intrapage kanji shift (`i0018`–`i0160`) | `Easy revenge!` / 「気(き)楽(らく)に復(ふく)讐(しゅう)を！」 (“Easy revenge!”); `弾`/`タマ` pun (`i0072`); 「玉(たま)金(きん)」 (“family jewels / prize balls”, `i0077`) vs. `金玉` (`i0145`); gikun 「鎮(ちん)魂(こん)歌(レクイエム)」 (“Requiem”, `i0082`); intrapage `恐い`→`怖い` (`i0153`); bubble-censor 「畜(ちく)生(しょう)」 (“Damn it!”, `i0160`). |
+| `CM-L-0038` | Verbatim horizontal Russian Cyrillic lullaby (`i0185`–`i0187`) | `11` unglossed LTR sans-serif segments (`День моего свидания с Джейн ♪` through `И ночью мы будем спать в церкви`) preserving literal printed typo `увиде` (`i0186` P2), omitted `?` (`i0186` P4), omitted `ё`/commas, and unboxed outer-margin `Мы не вспомним` (`i0186` P5). |
+| `CM-L-0039` | Zero-anaphora equivocation — Makima's `「あったよ」` (“There was [one] / I found it”) (`i0109`–`i0111`) | Subjectless discovery spoken with ear on Pochita's beating anatomical `心臓` after Denji asks about emotional `心`, holding both referents simultaneously suspended. |
+| `CM-L-0040` | Zero-anaphora — Aki's `「もうすぐ俺も行きます」` (“Soon I will go [there] too”) & Pochita's `「絶対に開けちゃダメだ」` (“You must never open [it]”) (`i0021, i0088`) | Destinationless mortality/devotion pledge (`i0021`) and objectless door taboo (`i0088`) deliberately leaving referents open. |
+| `CM-L-0041` | Dual-valence confessions & predicate-free plea (`i0018, i0105, i0195`) | `Easy revenge!` (`i0018`), Makima's passive experiential life-changed film confession (`i0105`), and Reze's bare closing 「お願(ねが)い」 (“Please”, `i0195` P3) suspending sincerity against tactical extraction. |
+
+### Rendering & Tonal Shifts (`CM-F-0022`–`CM-F-0028`)
+
+| Shift ID | Locators | Non-Literal Framing vs. Literal Diegetic Boundary |
+|---|---|---|
+| `CM-F-0022` | `i0009` P2 | Subjective precognitive coding: horizontal scan-line silhouettes mapping Future Devil's preview. |
+| `CM-F-0023` | `i0020` P3 | Surreal white-meadow floral reframing of Ghost's body marking Aki's fearless transcendence. |
+| `CM-F-0024` | `i0062, i0076`–`i0081` | White-substrate vertical bisection (`i0062`) and exuberant sports-manga requiem framing (`i0076`–`i0081`). |
+| `CM-F-0025` | `i0067, i0173`–`i0175` | Non-literal monochrome-converted grayscale wash plates (Aki/Himeno memorial `i0067`; eroticized Reze/Makima daydream spread `(i0174, i0175)`). |
+| `CM-F-0026` | `i0086`–`i0090, i0160` P3 | Heavy oneiric crosshatching (`i0086`–`i0088`) vs. comedic horizontal shock-stripes (`i0090`) and meta-graphic speech-bubble censorship (`i0160` P3). |
+| `CM-F-0027` | `i0108, i0122, i0148`–`i0151, i0185`–`i0187` | Genre-register switching: chiaroscuro cinema (`i0108`), shōjo rain-blush (`i0122`), slasher-noir washroom grime & katakana devil voice (`i0148`–`i0151`), and horizontal Cyrillic script estrangement (`i0185`–`i0187`). |
+| `CM-F-0028` | `i0055, i0136`–`i0137, i0148, i0171, i0191` | Architectural framing-within-framing distancing (train window, observation glass, doorway) and horizontal motion-blur festival montage (`i0191`, ambiguous blurred smile P5). |
+
+### Recurrences with Mandatory Counterinstances (`CM-X-0023`–`CM-X-0029`)
+
+| Recurrence ID | Pattern & Exact Occurrences | Proposed Function & Mandatory Counterinstances |
+|---|---|---|
+| `CM-X-0023` | Horizontal full-width scream banners (`i0050, i0082`) | Amplifies bodily agony into environmental resonance; *counterinstance:* silent open-mouthed agony (`i0079` P3). |
+| `CM-X-0024` | Forbidden paper-plastered dream door (`i0086`–`i0088`) | Anchors repressed internal taboo (`CM-D-0016`); *counterinstance:* casually breached waking thresholds (`i0032, i0118, i0178`). |
+| `CM-X-0025` | Sudden rainstorms driving emotional/violent pivots (`i0116, i0164, i0178`–`i0188`) | Forces phone-booth shelter, Aesop rain reflection, and rooftop murder; *counterinstance:* dry twilight fireworks overlook (`i0192`–`i0195`). |
+| `CM-X-0026` | Circular swirling drain vortex (`i0149`–`i0151, i0187`–`i0188`) | Links Typhoon Devil's plumbing conduits across washroom and rooftop; *counterinstance:* tranquil moonlit pool ripples (`i0158`–`i0163`). |
+| `CM-X-0027` | Fixed-axis micro-expression grids (`i0013`–`i0014, i0025, i0104`) | Measures slow relational hesitation and shared cinematic alienation; *counterinstance:* acute kinetic combat diagonals (`i0008, i0045`). |
+| `CM-X-0028` | Reze's continuously worn circular-ring black choker (`i0122, i0142, i0154, i0160`–`i0163, i0174, i0185, i0189, i0194`) | Unbroken visual continuity anchor worn even during pool nudity (`i0160`–`i0163`) with zero touch/function disclosed in `V05` (`i0181` P5 verified face and wet hair only); *counterinstance:* bare-necked Denji & Makima. |
+| `CM-X-0029` | Disembodied cross-cut acoustic/lyric bridges (`i0151, i0165, i0186`) + canine (`i0069`–`i0070, i0119`) & vulgarity (`i0072, i0077, i0145, i0155`) echoes | Binds contrasting scenes across space and links V01–V05 motifs; *counterinstance:* isolated dead-silent beats (`i0108, i0133`). |
+
+### Visual & Textual Readability Debts (`CM-VD-0033`–`CM-VD-0042`)
+
+| Debt ID | Locator | Observed Limitation | Analytical Impact & Status |
+|---|---|---|---|
+| `CM-VD-0033` | `i0003` | Corroded background rooftop signboard behind Angel Devil below clean glyph resolution. | `LOGGED_NON_BLOCKING` (ambient art only). |
+| `CM-VD-0034` | `i0007` P2 | Clipped top glyph of Ghost roar `オオ[オ]`. | `LOGGED_NON_BLOCKING` (logged honestly). |
+| `CM-VD-0035` | `i0011` P1, `i0040` P1–P2 | Occluded `ッ` (`i0011`) and edge-clipped `ギ…` / `ヴヴン` (`i0040`). | `LOGGED_NON_BLOCKING` (combat choreography clear). |
+| `CM-VD-0036` | `i0026` | ~12–15 px micro-script on Pochita's cigarette (`Easy revenge!` echo) blurred at native `764x1200`. | `LOGGED_NON_BLOCKING` (confirmed on `i0018`). |
+| `CM-VD-0037` | `(i0042, i0043)`, `i0044` | Stretched/cropped metallic clash SFX across skyscraper expulsion. | `LOGGED_NON_BLOCKING` (trajectory clear). |
+| `CM-VD-0038` | `(i0058, i0059)` | Abstracted horizontally hatched gutter-spanning clash SFX totem. | `LOGGED_NON_BLOCKING` (graphic rhythm clear). |
+| `CM-VD-0039` | `i0063` | Ink-splatter ambiguity on initial consonant `[ジ/ビ]ャア`. | `LOGGED_NON_BLOCKING` (bisection verified). |
+| `CM-VD-0040` | `i0078` P4, `i0082, i0098, i0105, i0142, i0190` | `警視庁` vs. `V04 / i0171` `神奈川県警` cruiser mismatch (`CM-SD-0017`) + stylized/distant signage (`△NAIOI-YA`, poster subtext, street signs). | `LOGGED_NON_BLOCKING` (logged neutrally). |
+| `CM-VD-0041` | `i0164, i0183`–`i0185` | Bleed-clipped rain and water-splash SFX glyphs. | `LOGGED_NON_BLOCKING` (sonic cadence clear). |
+| `CM-VD-0042` | `i0186` P2 & P4, `i0203` | Verified print anomalies: truncated Cyrillic `увиде` (`i0186` P2), omitted `?` (`i0186` P4), duplicated `© 藤本タツキ 2020, 2020` / absent ISBN (`i0203`). | `LOGGED_NON_BLOCKING` (cross-referenced in `CM-SD-0016, 0018`). |
+
+## Volume 06 (`CM-JP-V06` / `CM-WV-0006`) Form, Voice, Rendering & Recurrence Records
+
+### Substantive Refinements & Audits (`CM-V-0002.v6`, `CM-V-0014.v4`, `CM-V-0013`)
+- **`CM-V-0002.v6` (`REFINED_AT_V06` — Autonomous vs. Single-Panel Displaced-Reality Boundary):** `0/175` solid-black outer-margin story pages in `V06` (even darkest nocturnal bleeds `i0098, i0100` and underwater abyss `i0157`–`i0159` + empty pure-black `i0158` P5 retain crisp white outer margins). Crucially, all **three** embedded single-panel subjective recollection flashes—Denji's six-woman collage (`i0083` P2), Angel's seaside woman (`i0139` P5), and the moonlit pool echo (`i0158` P6)—retain crisp white outer margins, sharpening `CM-V-0002` cleanly: solid-black outer margins encode *extended, multi-panel or page-commanding autonomous displaced-reality planes*, whereas single-panel subjective flashes embedded inside present-tense pages preserve white margins and mark interiority via internal line-screen/tonal contrast (`CM-C-0039.v1`).
+- **`CM-V-0014.v4` (`UPDATED_AT_V06` — Motif-Postscript Spacer Law):** All `8/8` (`100%`) in-narrative white Pochita spacers (`i0026, i0046` [upside-down bare-pawed scorched Pochita], `i0068, i0088, i0108, i0130, i0150, i0170`) + `1/1` post-freeze closing spacer (`i0190` wilted flower) verified at `2x`, updating cumulative compliance to **`41/42` (`97.6%`) in-narrative** and **`46/47` (`97.9%`) including all `5` post-freeze volume closers**.
+- **`CM-V-0013` (Ocular Taxonomy Audit — `i0083` P2 Ocular Rosetta Stone):** `i0083` P2 juxtaposes Makima triple rings, Power `+` crosshairs, Reze plain shaded iris, and three humans in one frame; adds eyeless metallic Bomb (`i0022`), eyeless brain-overgrown Typhoon (`i0116`), 6-eyed round-orb Shark Beam (`i0030, i0124`–`i0129`), and unnamed receding-hairline Div. 2 hunter's non-supernatural `×`-scarred left eye (`i0050` P5) alongside occluded Violence Fiend and human-fiend Beam (`CM-VD-0051`).
+
+### Page Grammar & Visual Form (`CM-V-0032`–`CM-V-0038`)
+
+| Visual ID | Feature & Exact Locators | Effect Hypothesis & Plausible Alternative / Counter-Pattern |
+|---|---|---|
+| `CM-V-0032` | Partial Spread #1 `(i0010, i0011)` (`~1.55` pp., Ch. 44) | Right `~45%` 3-panel setup flows into left `~55%` + full `i0011` firework-backlit kiss across unbroken railing, anchoring deceptive peace prior to mutilation. |
+| `CM-V-0033` | Partial Spread #2 `(i0024, i0025)` (`~1.62` pp., Ch. 44) | Right `~38%` launch stack sweeps RTL across gutter into full `i0025` road-crater impact ahead of fleeing Beam and Denji. |
+| `CM-V-0034` | Partial Spread #3 `(i0128, i0129)` (`~1.57` pp., Ch. 49) | Full `i0128` merges into right `~57%` of `i0129` (left `~43%` 3-panel triad), unifying Shark-Beam skyscraper climb directly into Typhoon's vortex. |
+| `CM-V-0035` | Partial Spread #4 `(i0132, i0133)` (`~0.88` pp. top band, Ch. 50) | Panoramic top band crosses gutter edge-to-edge above a strictly non-crossing lower banter/Typhoon tier. |
+| `CM-V-0036` | Partial Spread #5 `(i0144, i0145)` (`~1.68` pp., largest in `V06`, Ch. 50) | Right `~32%` Typhoon scream erupts across gutter into full `i0145` as Shark-Beam and Chainsaw-Denji shred Typhoon's core (`0` undivided `2.0`-p. spreads in `V06`). |
+| `CM-V-0037` | Systematized `CM-V-0017` Intra-Page Gutter/Margin Breaches (`i0031, i0047, i0052, i0056, i0059, i0073, i0082, i0086, i0089`–`0095, i0112, i0124, i0135, i0140, i0173`) | Rationed spine crossings (`5`) offset by systematic intra-page anatomical and kinetic SFX frame breaches driving combat velocity. |
+| `CM-V-0038` | Non-Crossing High-Impact Facing Diptychs (`(i0020, i0021)`, `(i0022, i0023)`, `(i0066, i0067)`, `(i0158, i0159)`) | Preserves spine margins for sharp visual opposition, peaking in `(i0158, i0159)`'s pitch-black drowning blackout facing blinding white dawn decompression. |
+
+### Japanese Linguistic & Graphic Voice (`CM-L-0042`–`CM-L-0051`, All `EXACT_VERIFIED`)
+
+| Voice ID | Speaker / Scope | Exact Verified Form & Control Observations |
+|---|---|---|
+| `CM-L-0042` | Orthographic & phonetic title symmetry (`i0001, i0006, i0007, i0020, i0089, i0092`) | Spaced `バン バン バン` (Ch. 44 / subtitle / `「バン」` (“Bang”)) vs. unspaced heavier voiced `ボンボンボン` (Ch. 48 / `「ボンっ」` (“Boom!”) / nonstop `ボ` blasts). |
+| `CM-L-0043` | Bilingual doublet & inter-volume elegiac frame (`i0109, i0131, i0171`) | `サメハリケーン` → `シャークネード` B-movie escalation; Ch. 52 `失(しつ)恋(れん)・花(はな)・チェンソー` directly inverts `V05 / Ch. 40` `恋(こい)・花(はな)・チェンソー`. |
+| `CM-L-0044` | Reze six vocal registers, `キミ` fracture & hiragana `いった` (`i0007`–`i0184`) | Peer → maternal-sadistic `〜ね？` → sing-song bait → cool authority → defensive beach `キミ` (×3 `i0163`) snapping back to `デンジ君(くん)` (`i0164`) → unbordered dying childlike hiragana `いった` (`i0184` P1). |
+| `CM-L-0045` | Denji anatomical `心(しん)臓(ぞう)` roar & beach `オレ` + `素(す)晴(ば)らしき` (`i0084, i0161`–`i0162`) | Uses anatomical `心(しん)臓(ぞう)` in both clauses (`デンジーの心(しん)臓(ぞう)` `i0084`); elevates to literary `オレ` + `素(す)晴(ば)らしき` alongside homely fishbone-in-throat metaphor (`i0161`–`i0162`). |
+| `CM-L-0046` | Cross-chapter verbal relays (`i0091→i0123`; `i0153→i0183`) | Bomb's `応(おう)用(よう)` (“application”) lecture relays into Denji's epiphany (`i0123`); Denji's `初めて会った時に…` pier reproach resurfaces verbatim in Reze's dying monologue (`i0183` P4). |
+| `CM-L-0047` | Makima exclamation-free clinical calm (`i0177`–`i0185`) | **`0` exclamation marks** across every Makima balloon in `V06`, sustaining identical soft cadence through dog-extermination 「安(あん)心(しん)」 (“reassurance”, `i0179`) and motive-reading (`i0185` P3). |
+| `CM-L-0048` | Foreign-observer deixis (`i0059` P3) | 「日(に)本(ほん)は銃(じゅう)撃(う)つとき許(きょ)可(か)制(せい)なの？」 (“In Japan, do you need a permission system to fire a gun?”, `2x`-verified `撃(う)`) signals non-Japanese frame 112 pp. before Kishibe's briefing. |
+| `CM-L-0049` | Beam katakana devotion vs. Typhoon servile breakdown (`i0019, i0117`–`i0144`) | Beam's slurred `ヤヴァ`/`チギャウ` vs. Typhoon's stiff katakana `ワタクシ` reportage fracturing into hiragana panic `くるなああアアアアア!!` (`i0144`). |
+| `CM-L-0050` | Preserved grammatical subtleties (`i0121, i0142, i0165`) | Angel's dual `彼(かの)女(じょ)` (“girlfriend” → “her”, `i0121`), Aki's adversative passive `死(し)なれる` (`i0142`), and Denji's paradoxical 「仕(し)方(かた)なくねえけど仕(し)方(かた)ねえな」 (“It’s not like it can’t be helped, yet it can’t be helped”, `i0165`). |
+| `CM-L-0051` | `2x`-verified gikun, rendaku, archaic & handakuten ruby (`i0032, i0075, i0161, i0173, i0187, i0189`) | Gikun `あの娘(こ)` (`i0187`), rendaku `マジ蹴(げ)り` (`i0075`), archaic `盗(ぬすっ)人(と)` (`i0189`), handakuten `34分(ぷん)`/`8分(ぷん)` (`i0032, i0173`), and non-standard `合う` for `遭う` (`i0161`, `i0005`). |
+
+### Rendering & Tonal Shifts (`CM-F-0029`–`CM-F-0034`)
+
+| Shift ID | Locators | Non-Literal Framing vs. Literal Diegetic Boundary |
+|---|---|---|
+| `CM-F-0029` | `i0047, i0109` | Dual grayscale-converted painterly frontispieces opening the two 21-page chapters (framed floral portrait with crown/thigh breaches `i0047`; full-bleed yukata/exhaust-fan wash `i0109`). |
+| `CM-F-0030` | `i0020, i0089, i0098, i0102`–`i0103` | Dual explosion rendering modes contrasting chaotic crosshatched smoke plumes against stark negative-space white bursts punched out of solid-black skies (`i0098`). |
+| `CM-F-0031` | `i0083` P2, `i0139` P5 | Continuous horizontal parallel line-screen tone marking brief subjective recollection flashes inside white-margin pages. |
+| `CM-F-0032` | `i0157`–`i0159` | Underwater abyssal blackout stepping to empty pure-black `i0158` P5, pivoting through pool echo `i0158` P6 into blinding white stippled sunrise (`i0159`). |
+| `CM-F-0033` | `i0054, i0058` | Non-literal decorative rose-bloom graphic carnage overlays behind Bomb-Reze during Division 2 slaughter (echoing `i0047`, not literal architectural wallpaper). |
+| `CM-F-0034` | `i0186` P2 | Curvilinear wide-angle/fisheye lens distortion warping Café Futamichi's gridded window and table inward around Denji's solitary bouquet grief. |
+
+### Recurrences with Mandatory Counterinstances (`CM-X-0030`–`CM-X-0035`)
+
+| Recurrence ID | Pattern & Exact Occurrences | Proposed Function & Mandatory Counterinstances |
+|---|---|---|
+| `CM-X-0030` | Neck/face intimate holds & bare-skin pin-ring (`i0011, i0016, i0164`–`i0166, i0182`) | Inverts romantic proximity into mutilation, neck-snap, and Makima's pin-blocking restraint while pairing bare-skin neck ring with chest cord (`i0164`); *counterinstance:* Aki cradling clothed Angel against pole (`i0142`). |
+| `CM-X-0031` | Flowers as unconsummated attachment (`i0047, i0054, i0058, i0083, i0109, i0172`–`i0173, i0186`–`i0190`) | Links painted blooms, charity turnback flower, café bouquet, and wilted Pochita flower; *counterinstance:* Denji shoving and chewing the entire bouquet (`i0189`). |
+| `CM-X-0032` | Water / coastline duality (`i0139` P5, `i0154`–`i0167`) | Pairs Angel's sunlit beach memory and pool echo against lethal ocean bind and dawn truce; *counterinstance:* even dawn shoreline openness ends in neck-snap (`i0166`–`i0167`). |
+| `CM-X-0033` | Decapitation & severed-head display (`i0050`–`i0053, i0067, i0068`) | Connects Reze's body-reset self-decapitation, Nomo/Vice-Captain head trophies, and headless Pochita; *counterinstance:* Makima leaves Reze's head intact, severing right arm & impaling chest (`i0179`–`i0184`). |
+| `CM-X-0034` | Narrow piped alley bookend & empty phone booth (`i0003, i0174` P5, `i0175`–`i0184`) | Inner plate `i0003` prefigures the execution alley facing Café Futamichi; *counterinstance:* `i0003` gives Reze calm command of threshold whereas `i0175`–`i0184` traps her in shadow beneath Makima and rooftop Angel. |
+| `CM-X-0035` | Physical rodent materialization (`i0176`–`i0179, i0185`–`i0186`) | Turns Aesop's verbal mice into Makima's rat pillar, palm rat, and Angel's rooftop rat; *counterinstance:* Makima's parable rewrites country mice from peaceful survivors into hunted field pests killed by dogs (`i0179`). |
+
+### Visual & Textual Readability Debts (`CM-VD-0043`–`CM-VD-0051`)
+
+| Debt ID | Locator | Observed Limitation | Analytical Impact & Status |
+|---|---|---|---|
+| `CM-VD-0043` | `i0057` bottom-left | Five/six dark zigzag-banded segments beside blood drip resist definitive stylized-SFX vs. braided-debris separation at `2x`. | `LOGGED_NON_BLOCKING`. |
+| `CM-VD-0044` | `i0060`–`i0061` vs. `i0066`+ | Bomb's regenerated body omits brief lines on `i0060`–`i0061`, present from `i0066` onward (`CM-SD-0023`). | `LOGGED_NON_BLOCKING`. |
+| `CM-VD-0045` | `i0120`–`i0121` vs. `i0124` | Naked regenerated Denji (`i0120`–`i0121`) appears abruptly clothed at `i0124` with zero dressing panel (`CM-SD-0023`). | `LOGGED_NON_BLOCKING`. |
+| `CM-VD-0046` | `i0078` rooftop signage | Latin `AKASAKU` (`S`/`G` borderline) clear at `2x`; adjacent rough-brushwork kanji (`赤桜` vs. `赤校`) partially ambiguous. | `LOGGED_NON_BLOCKING`. |
+| `CM-VD-0047` | `i0109` Ch. 49 frontispiece | Vertical wall katakana `…ランド` clipped at top by title box; posted flyers hold non-lexical squiggly greeking. | `LOGGED_NON_BLOCKING`. |
+| `CM-VD-0048` | `i0172` P4–P5, `i0174` P4 | Faint scrawled charity poster text (`i0172`); left-cropped concourse lettering reads `…スリ` (zero dakuten, `スリ` vs. `クスリ` unresolved). | `LOGGED_NON_BLOCKING`. |
+| `CM-VD-0049` | `i0136` P5, `i0181` P1 (`i0018, i0020, i0024`–`i0025, i0089, i0113`) | Obscured shirt-grip SFX (`i0136` P5) and edge-cropped impaling-spear / blast SFX resist full verbatim kana transcription. | `LOGGED_NON_BLOCKING`. |
+| `CM-VD-0050` | `i0048`–`i0058` | Nomo's paired address `加藤 田辺` (`i0048` P2) never maps either surname to an individual face. | `LOGGED_NON_BLOCKING` (strict non-mapping enforced). |
+| `CM-VD-0051` | `CM-S-0056`, `CM-S-0055` | Violence Fiend's eyes remain 100% mask-occluded; human-fiend Beam's eyes remain hood-occluded outside shark forms (`i0030, i0124`–`i0148`). | `LOGGED_NON_BLOCKING`. |
