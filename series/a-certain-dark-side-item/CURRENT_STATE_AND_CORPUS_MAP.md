@@ -79,7 +79,7 @@ Each linked reading owns its entry freeze, source verification, synopsis, contri
 | --- | --- |
 | [V01](readings/ITEM_V01.md) | 2026-12-26. Includes the post-afterword fiction. Distinguish reader from team knowledge, keep actual rank, senior motives and earlier callers’ identities open. Ten portraits pending at this boundary. Next freeze V02. |
 | [V02](readings/ITEM_V02.md) | 2026-12-26. Includes post-afterword call and festival. Keep disputed disclosure, the scope of intervention and the consequences of the pledge open. Nineteen portraits pending. Next freeze V03. |
-| [V03](readings/ITEM_V03.md) | 2026-12-26. Includes the return after the afterword. Keep recognition, mandate, accusation and narrated certainty separate. Two earlier receipts rechecked. Thirty-three portraits pending. First cumulative products may use this close. Next freeze V04. |
+| [V03](readings/ITEM_V03.md) | 2026-12-26. Includes the return after the afterword. Keep recognition, mandate, accusation and narrated certainty separate. Two earlier receipts rechecked. Thirty-three portraits pending at this boundary, four since completed in Q03a. First cumulative products may use this close. Next freeze V04. |
 
 ## Provisional studies
 
