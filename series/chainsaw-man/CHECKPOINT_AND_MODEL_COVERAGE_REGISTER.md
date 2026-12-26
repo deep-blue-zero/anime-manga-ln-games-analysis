@@ -2,16 +2,16 @@
 title: "Chainsaw Man — Checkpoint and Model Coverage Register"
 artifact_id: CM_CHECKPOINT_REGISTER
 artifact_type: checkpoint_model_coverage_register
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "INITIAL bootstrap rules and attributed source metadata only; no literary findings"
-source_boundary: "Metadata only: Japanese main manga V01–24; no narrative admitted"
+authority_scope: "C0/C1 gate acceptance, verified capability/topology configuration, and active CM-RUN-20261226-V01-V24 tracking; zero narrative units closed yet"
+source_boundary: "Byte-verified Japanese main manga V01–V24 (CM-WV-0001 to CM-WV-0024); narrative admission opens sequentially at V01"
 created: 2026-11-07
-last_updated: 2026-11-17
+last_updated: 2026-12-26
 ---
 
 # Checkpoint and model coverage register
@@ -50,12 +50,12 @@ Follow the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALY
 
 | Gate | State | Separate completion criterion |
 |---|---|---|
-| C0 foundation | INITIAL_DOCUMENTS_PREPARED; semantic acceptance unclaimed | Independent source/sixteen-duty/schema/depth review |
-| C1 admission | CLOSED; NONE_AWAITING_RUN_AUTHORIZATION | Verified selected sources/capability, owner scope, OPEN precondition |
-| C2 sequential | NOT_STARTED | Full inspected page/reading transactions |
-| C3 longitudinal | NOT_STARTED | State/knowledge/relationship/causal/form reconciliation |
+| C0 foundation | **ACCEPTED (2026-12-26, `CM-GR-0001`)** | Independent review confirmed all sixteen initiation duties, synopsis & monograph contracts, topology §4.1 setup, and five operational registers; no rebuild required |
+| C1 admission | **PASSED / OPEN (2026-12-26, `CM-GR-0002`)** | 24 witnesses byte/CRC/spine locked (`CM-WV-0001`–`CM-WV-0024`), `STILL_IMAGE` verified across four isolated `Gemini Neon (XHigh)` subagent contexts, owner `continuous_sequential` authorization `V01`–`V24` recorded (`CM-RUN-20261226-V01-V24`), `SEQUENTIAL_ANALYSIS_LOCK = OPEN` |
+| C2 sequential | IN_PROGRESS (0/24 closed; next `V01`) | Full inspected page/reading transactions (`V01`–`V24`) |
+| C3 longitudinal | NOT_STARTED (cadence `<= 4` volumes, shortened on evidence triggers) | State/knowledge/relationship/causal/form reconciliation (`checkpoints/CM_CPnn.md`) |
 | C4 claims | NOT_STARTED | Retrieval, counterreadings and propagated revisions |
-| C5 role readiness | NOT_STARTED | Context and specialist gap audit |
+| C5 role readiness | NOT_STARTED | Context and specialist gap audit (`CM-RG` / `CM-MC`) |
 | C6 specialists | NOT_STARTED | Complete scoped prose and evidence |
 | C7 convergence | NOT_STARTED | Conflicts/dependencies addressed; justified no-specialist path if applicable |
 | C8 synthesis readiness | NOT_STARTED | Full adequate inputs and stable scope |
@@ -64,14 +64,22 @@ Follow the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALY
 | C11 final validation | NOT_ASSESSED | Actual-file routes/authority/depth/name-reference checks |
 | C12 release/freeze | NOT_ASSESSED | Defined immutable set, limits, routes and integration acceptance |
 
+## Gate records (`CM-GR`)
+
+| Gate ID | Gate | Input boundary | Evidence & independence | Defects / limits | Disposition | Next permitted operation |
+|---|---|---|---|---|---|---|
+| CM-GR-0001 | C0 Foundation | `CM_ANALYTICAL_METHOD.md` v1.2, `CM_SYNTHESIS_ARCHITECTURE.md` v1.2, `CURRENT_STATE_AND_CORPUS_MAP.md` v1.1, all 5 day-one registers, `.repository/series-registry.json` | Reviewed all 16 duties (5.1–5.16), front-of-reading synopsis contract (§5.3), self-contained character monograph standard (§5.5.1), topology §4.1 multi-agent reading contract, and handoff contract §15 (v1.6: third-person academic prose, parenthetical English glosses for Japanese quotes, verified §15.2 Japanese name readings) against live `main`. | Zero structural defects; existing method and architecture retained verbatim without rebuild. | **PASSED** | C1 admission verification |
+| CM-GR-0002 | C1 Admission / Run Unlock | Live `CM-WV-0001`–`CM-WV-0024` (`1,549,479,064` B, `4,714` spine imgs), owner-authorized bounded `continuous_sequential` assignment (`V01`–`V24`, `confirmation_between_units: false`), `CM-WV-0001` non-narrative apparatus (`i0001`, `i0194`–`i0196`, `i0198`–`i0199`) | Independent `STILL_IMAGE` visual capability probe passed across four isolated read-only subagent contexts requested at `Gemini Neon (XHigh)` (`cm_source_custodian`, `cm_principal_reader`, `cm_specialist_analyst`, `cm_critical_reviewer`; runtime preamble exposed `EFFORT LEVEL: 1.00`, model ID not exposed to subagents). Verified GPU device (`NVIDIA GeForce RTX 3080 Ti`, `ffmpeg -hwaccel cuda` exit `0`) and lossless ZIP stream + 4:4:4 spread + `2x` PNG crop pipeline. Execution ID: `CM-RUN-20261226-V01-V24`; Orchestrator/integrator: Carbon High; Principal/Specialists/Reviewer/Checkpoint: Neon XHigh; committed high-water mark: `NONE`; checkpoint cadence: max 4 completed volumes (shortened on major disclosure, contested identity, or claim-revision triggers). | `V01`–`V12` native pages are `764x1200` (small furigana/dense lettering requires `2x` lossless PNG diagnostic crops); narrative page inspection (`CM-SG-002`) advances strictly at each volume's sequential frontier. | **PASSED (`SEQUENTIAL_ANALYSIS_LOCK = OPEN`)** | `V01` (`CM-JP-V01`) atomic sequential volume transaction |
+
 | Initial dependency | Upstream gap | Effect / resolution |
 |---|---|---|
-| CM-DEP-A001 | CM-SG-001/002 unverified bytes/page mapping/readability | OPEN; every source claim depends on actual verification/inspection |
-| CM-DEP-A002 | CM-SG-003/004 order/edition/expanded scope unverified | OPEN; no arc/completeness/adaptation equivalence assumed |
-| CM-DEP-A003 | No narrative/ordinary/relational/voice coverage | OPEN; monographs, specialists and models require staged evidence/readiness |
+| CM-DEP-A001 | `CM-SG-001` resolved (2026-12-26); `CM-SG-002` progressive at frontier | PARTIALLY_RESOLVED / OPEN_AT_FRONTIER; immutable byte/spine locks verified for `V01`–`V24`, while chapter/component/readability verification remains mandatory per volume |
+| CM-DEP-A002 | `CM-SG-003` bounded for `V01`–`V24`; `CM-SG-004` retained exclusion | BOUNDED; numeric order `V01`–`V24` verified with zero arc/ending assumption; adaptations/translations/other works excluded |
+| CM-DEP-A003 | No narrative/ordinary/relational/voice coverage yet (`0/24` volumes) | OPEN; monographs, specialists and models require staged evidence/readiness as `V01`–`V24` close |
 
 Append actual outcomes with their source boundary; never fabricate hashes, review, model settings or authorization. Preserve earlier holds when resolved. Git/workflow receipts own volatile publication information.
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | CM-INT-H001 | 2026-11-07 | Initialized transaction, coverage, dependency, handoff and gate schemas | CLOSED bootstrap; no source or model work begun |
+| CM-INT-H002 | 2026-12-26 | Passed C0 foundation review (`CM-GR-0001`) and C1 witness/capability/authorization gate (`CM-GR-0002`) | Opened `SEQUENTIAL_ANALYSIS_LOCK = OPEN` for `CM-RUN-20261226-V01-V24` (`V01`–`V24` `continuous_sequential`, high-water mark `NONE`, next `V01`) |
