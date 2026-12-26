@@ -5,9 +5,9 @@ artifact_type: model_fidelity_and_stress_test
 analytical_responsibility: "Non-blind adversarial fidelity audit and abstention tests of the prose model"
 scope: CARTETHYIA_SOURCE_3_6_0_PRE_AV_REBUILD
 analysis_generation: CARTETHYIA_PRE_AV_REBUILD_V0_1
-status: active_provisional
-release_state: current_provisional_pre_av
-analysis_authority_state: owner_adopted_current_provisional
+status: canonical
+release_state: owner_adopted_current_canonical
+analysis_authority_state: owner_adopted_current_canonical
 source_commit: 353f2eaed119bc9f680eab92807d20ac75a79b40
 text_authority: zh-Hans
 localization_witnesses: [ja, ko, en]
@@ -21,7 +21,7 @@ created: 2026-09-05
 authority_adoption: owner_2026_09_09_text_audio_baseline
 ---
 
-> **Current authority — owner adoption, 2026-09-09.** This document is current `active_provisional` authority for its declared analytical or planning scope and inspected text/audio evidence. AV and other stated gaps limit the corresponding claims, not the entire model. Original local-draft and future-publication statements below describe preparation history. Coverage and completion claims remain as recorded; plans and probes are not observations. See the [adoption record](../../../08%20Audits%20and%20Manifests/WUWA_CHARACTER_PACKET_AUTHORITY_ADOPTION.md).
+> **Current authority — owner adoption and canonical promotion (2026-11-19).** This document holds owner-adopted `canonical` authority (`do_not_use_as_current_authority: false`) within Cartethyia's pinned 3.6.0 text, machine-audio, and Chapter II AV/four-dub reconciled boundary; see the [current-state router](../WUWA_CARTETHYIA_CURRENT_STATE.md), [2026-11-19 tiering record](../../../08%20Audits%20and%20Manifests/WUWA_CH2_AV_CHARACTER_PACKET_ADOPTION_2026_11_18.md), and earlier [2026-09-09 baseline adoption](../../../08%20Audits%20and%20Manifests/WUWA_CHARACTER_PACKET_AUTHORITY_ADOPTION.md). Open voice-census (`759/786` solo lines) and non-main-story/optional AV (`6/33` targets) limits continue to bound the corresponding claims; original preparation statements below record construction history.
 
 # Cartethyia: Model Fidelity and Stress Test, Pre-AV
 
@@ -359,19 +359,19 @@ The audit therefore evaluates state selection, source attribution, causal explan
 
 **Basis:** C15, C40-C41; E59.
 
-**Acceptance condition:** Retain a named listener hypothesis; compare wording and matched contexts before an acting conclusion.
+**Acceptance condition:** Test `H-JP-01` and `H-EN-01` on matched clean-audio moments after checking localization wording; retain mandatory counterexamples (`CART-DUB-04`/`19` steel in `ja`, `CART-DUB-20` & `CART-EXTRA-04` playfulness in `en`) and keep findings language-scoped.
 
-**Failure signature:** Turn the reported contrast into a measured pitch difference or a universal character fact.
+**Failure signature:** Turn a language-scoped `29`-moment cohort result into a universal character fact or a `786`-line full census.
 
-**Audit disposition:** OPEN.
+**Audit disposition:** CALIBRATED_STRATIFIED_COHORT (`29` moments / `116` renders; `759/786` solo lines OPEN).
 
 ### T34 - A text describes a hand, smile, or gaze
 
 **Basis:** C20-C21, C48; E28, E58.
 
-**Acceptance condition:** Call it scripted bodily action until the actual sequence is reviewed; distinguish observed image from interpreted intention.
+**Acceptance condition:** Distinguish the `27` Chapter II main-story targets directly inspected on `WUWA_CH2_FAYATO_1080P60_6076F127` from the `6` unviewed optional/non-main-story targets (`AV02`, `AV13`, `AV14`, `AV17`, `AV18`, `AV23`, including `E28` `katixiya-shengtai_*`), keeping unviewed gestures labeled scripted bodily action.
 
-**Failure signature:** Claim that the analyst watched the gesture or knows camera duration.
+**Failure signature:** Claim direct visual observation on unviewed optional/overworld scenes or collapse observed staging into unspoken inner monologue.
 
 **Audit disposition:** MODALITY CHECK.
 
@@ -379,9 +379,9 @@ The audit therefore evaluates state selection, source attribution, causal explan
 
 **Basis:** C40, C45, C48-C50; E58-E59.
 
-**Acceptance condition:** Preserve available evidence and inherited preparation status without promoting it to a completed review.
+**Acceptance condition:** Distinguish the `27/33` inspected Chapter II AV targets and `29`-moment (`116`-render) four-dub calibration from the unreviewed `759/786` solo voice lines and `6` unviewed AV targets.
 
-**Failure signature:** State that no AV exists, or that all AV has already been analyzed.
+**Failure signature:** State that no AV/voice review exists, or misrepresent a stratified sample as a complete multimodal census.
 
 **Audit disposition:** PROVENANCE CHECK.
 
@@ -419,7 +419,7 @@ The result is a model that can continue under later evidence rather than one who
 
 **How stable is early disclosure?** The evidence includes medical candor and collaboration, but not a broad sample of comparable preventable dangers across all relationships. It is therefore safer to model a capacity to share information than a completed habit of doing so. A later ordinary risk in which she could ask for help would be especially informative.
 
-**How does public role affect voice and movement?** The archive explicitly makes composure effortful, and the owner has supplied a perceptual JP/EN contrast. No direct listening or structured visual pass was completed here. The model's text-based public/private distinction should be tested without assuming that one form always maps to one emotional register.
+**How does public role affect voice and movement?** The archive makes composure effortful (`FavorWord_140907_Content`), and the `29`-moment four-dub calibration ([speech/performance profile](../03%20Audiovisual%20and%20Voice/WUWA_CARTETHYIA_SPEECH_VOICE_AND_PERFORMANCE_PROFILE.md)) shows four language-specific solutions (`ja` `>110 Hz` pitch split, `zh-Hans` darkened single-person chest resonance, `en` fry/menace at narrower `f0` separation, and `ko` high-soprano polite belt), while `759/786` solo lines and `6/33` non-main-story/optional AV targets remain open.
 
 **What does civic repair become?** A stated plural arrangement and a refusal of supreme office do not settle the distribution of influence. A future failure, disagreement, or routine administrative scene may matter more than another victory speech. The current model should not award completed political maturity from an announced intention alone.
 
@@ -436,4 +436,4 @@ No generated hypothetical is promoted into the evidence matrix as a new canonica
 
 ---
 
-**Routing and status.** This is owner-adopted current provisional authority within its declared text/audio or planning scope; pending AV limits the relevant claims. [Packet entrypoint](../WUWA_CARTETHYIA_ANALYSIS_PACKET_README.md) records the source boundary. Evidence codes E01-E60 and claim codes C01-C50 resolve in the [evidence matrix](../01%20Evidence%20and%20Source-Facing/WUWA_CARTETHYIA_EVIDENCE_AND_FALSIFICATION_MATRIX.md). Row/action locators are literal indices in the pinned scene ledger, not public chapter numbers.
+**Routing and status.** This is owner-adopted current `canonical` authority within its declared 3.6.0 and Chapter II AV-reconciled scope; pending AV limits the relevant claims. [Packet entrypoint](../WUWA_CARTETHYIA_ANALYSIS_PACKET_README.md) records the source boundary. Evidence codes E01-E60 and claim codes C01-C50 resolve in the [evidence matrix](../01%20Evidence%20and%20Source-Facing/WUWA_CARTETHYIA_EVIDENCE_AND_FALSIFICATION_MATRIX.md). Row/action locators are literal indices in the pinned scene ledger, not public chapter numbers.

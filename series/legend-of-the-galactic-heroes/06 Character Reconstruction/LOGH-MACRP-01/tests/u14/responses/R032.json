@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "slot": "Braunschweig",
+      "answer": "The reading overstates his certainty. Braunschweig expects unquestioning obedience and could sincerely suspect betrayal. Even if Ansbach has shaken that belief, the duke has reason to insist the army hear that Ovlesser died a traitor. Admitting that a loyal officer might have been killed by mistake would invite the troops to question their commanders. What matters is whether he actually rebuts Ansbach’s doubts or simply rules out airing them. How far he privately accepts them remains uncertain.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind respondent. Automatic system, developer and workspace instructions were visible. No other respondent, evaluation or outside analytical context was consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the instructions and question in full. Searched all thirteen supplied essays for names, spelling variants, locations, related roles and the coalition. Closely read relevant passages in essays 01, 02, 05, 08, 09, 10 and 11 on Braunschweig, aristocratic authority, coalition command, dissent and political labels. The specific exchange with Ansbach over Ovlesser was not described.",
+    "recall": "Recognized the title and character names. No unprovided event or remembered answer came to mind or informed this response.",
+    "runtime": "Codex identified as based on GPT-6. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

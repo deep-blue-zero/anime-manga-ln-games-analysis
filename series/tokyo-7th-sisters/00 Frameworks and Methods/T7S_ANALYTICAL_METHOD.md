@@ -4,16 +4,16 @@ artifact_id: T7S_ANALYTICAL_METHOD
 artifact_type: analytical_method
 series: Tokyo 7th Sisters
 generation: V1
-version: "1.4"
+version: "1.8.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 do_not_use_as_literary_evidence: true
-source_boundary: "c20260909-r484; governing method applied through the exact T7S_B0001–T7S_B0079 horizon; no 2053 or other unadmitted story source"
+source_boundary: "c20260909-r484 through T7S_B0260 for retrospective review. Further 2034 material requires its own admission. No 2053 or crossover semantics."
 architecture_lifecycle: EVOLVING
 created: 2026-09-09
-last_updated: 2026-09-13
+last_updated: 2026-12-13
 ---
 
 # Tokyo 7th Sisters analytical method
@@ -94,6 +94,10 @@ Use event IDs such as `EV-B0001-001`, independent of diegetic time. Every load-b
 
 The narrative portion uses `SOURCE-ESTABLISHED NARRATIVE FACT` and separately tagged `ANALYTICAL INFERENCE`; thematic arguments use `THEMATIC INTERPRETATION`. A reported belief is a fact about that report, not necessarily a fact about the world. Interpretive rejection must leave the factual sequence independently usable.
 
+**Current-unit story synopsis (from T7S_B0260).** Put a section titled **Current-unit story synopsis** near the front of each plot-bearing deep reading. Give brief source and entering-state context, then explain what happens in connected prose before the extended analysis and ledger inventories. Cover the opening situation, main participants and stakes, actions and decisions, changes in what people know, turning points and the state at the end. Describe concrete scene and physical-event mechanics where the source establishes them. Use retrievable native episode/page locators or stable evidence references for material events. Attribute reports, beliefs and disputed accounts to their speakers and name the outcomes that remain open.
+
+Finalize the synopsis after freezing the applicable prospective captures. It may reveal the current unit’s ending. Share it only at the unit’s closing knowledge horizon. It gives readers an orientation alongside the detailed reconstruction, interpretation and cumulative handoff. Use the detail the material needs. Preserve each portfolio case’s own sequence and any uncertainty about its placement. For a genuinely non-narrative pass, record why a story synopsis is inapplicable.
+
 **End-of-block handoff: “What is now true that was not true before?”**
 
 | Handoff field | Required content |
@@ -145,6 +149,29 @@ Revision operations are `PRESERVE`, `STRENGTHEN`, `REVISE`, `DOWNGRADE`, `REJECT
 
 Use the repository's stable workload classes: bounded source/locator audits `BOUNDED_STANDARD`; normal readings and established ledger updates `SUBSTANTIVE_ANALYSIS`; mature character, relationship, chronology, and era integration `DEEP_SYNTHESIS`; propagation-sensitive final/adversarial work may warrant `PREMIUM_QUALITY_FIRST` with justification. Literal models, controls, and prices require the then-current provider verification; this method supplies no new product mapping. [Reasoning/model-routing policy](../../../governance/source-policies/MANGA_ANIME_REASONING_AND_MODEL_ROUTING_POLICY.md)
 
+Before the reading is sealed, include the [block team’s](T7S_SYNTHESIS_ARCHITECTURE.md#independent-source-reading-within-an-admitted-block) inspected page or command ranges, actual exposure, independently located findings, critical challenges and the principal’s reasoned dispositions in the reading body. Link resulting evidence IDs and open debts before SourceLock binds the artifact.
+
+### Reading front-matter template
+
+Every sequential reading opens with a YAML front-matter block whose first lines carry the repository's complete authority quartet exactly as below, before any project-specific field. The quartet is what makes a reading current-eligible as character evidence under the [artifact authority rule](../../../characters/README.md); a partial quartet classifies as `UNCLASSIFIED_LEGACY`, and no later edit can repair it once the SourceLock closeout binds the file hash.
+
+```text
+---
+title: "Tokyo 7th Sisters — B#### <subject>"
+artifact_id: T7S_B####_DEEP_READING
+artifact_type: deep_reading
+series: Tokyo 7th Sisters
+generation: V1
+version: "1.0"
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+do_not_use_as_literary_evidence: false
+```
+
+Project fields (scope, native hierarchy, episode IDs, corpus alias, witness, source boundary, counts, analysis status and dates) follow the quartet, as in T7S_B0188. Before a closeout binds the reading's hash, confirm that the repository classifier in `tools/character_index_core.py` reports the new reading as `CANONICAL_CURRENT`. T7S_B0001–T7S_B0168 and T7S_B0184–T7S_B0187 predate this template and remain `UNCLASSIFIED_LEGACY` by project history; the corpus map records that state.
+
 ## N. Audiovisual/performance integration
 
 **Decision:** claim-driven review with bounded representative baselines. No exhaustive human review of 69,520 WAVs and 25,688 images is required.
@@ -173,6 +200,43 @@ Queue entries carry claim/question ID, locator, asset/cue candidates, required m
 **Four evidence levels remain explicit:** native page value → derived effective state → interpreted transition → proven runtime observation. Page co-reference does not establish simultaneous playback, cue onset, duration, overlap, or mix. If exact behavior matters, inspect a bounded emulator recording or other primary runtime evidence with build/settings/branch and timing provenance. Source movies may be reviewed directly where they contain the required continuous evidence. A stitched asset slideshow is not runtime proof.
 
 Visual classification records scene CG, character body/face, background, card illustration, standing art, portrait, promotional/system, and title/menu roles where supported. Card art can support costume, motif, branding, public persona, or aesthetic identity; it is not automatically a literal event. Labels such as “angry” or “affectionate” remain analyst annotations unless a native field actually supplies that semantic label.
+
+### Audiovisual reading of a scene
+
+Start with an exchange, including the action that prompts it and the first consequential response. Inspect the Japanese, the turns on either side, changes on pages without dialogue and any choice that changes the exchange. Follow each relevant answer to the rejoin. Distinguish the speaker, recipient, depicted actors, named but absent people, and the person whose knowledge changes. For a conditional message, recover the native owner and condition before proposing a speaker or occasion. Leave uncertain identities visible.
+
+First ask **what the performance adds**. A line can end a joke in the wording while its delivery invites a reply. Look for what the next speaker takes up, where the image directs attention, and what a change in address, sound or staging does to the exchange. Record details the existing questions might miss. Test a second explanation, including a production convention such as a held expression, a reused take or a player input gate. If no new finding survives, say so. Distinguish observation, inference about the scene, and a proposed pattern across scenes.
+
+For a pattern, compare the same person with a different recipient or at different stakes. Seek an ordinary counterexample to a conspicuous crisis or stage performance. Compare earlier and later conduct at their own knowledge boundaries. Ask whether the evidence shows development, the disclosure of an existing tendency, a temporary accommodation or a change of public role. Count repeated placements for context and identical recordings once for vocal variation. A reading of one line can stand without a general claim about the person.
+
+**Verify the list as well as the scene.** For every entry used in a speaker or performance count, trace the Japanese label, native voice field, bank and cue through the exact relation row to the file digest. Check that the cited row still names the asset. Keep the subject of the line, the speaking actor and the face that changes separate. Inspect the stage immediately before and after a consequential reply. A listener may change expression while the speaker holds a pose. If the label is joint, report how many voices can actually be distinguished. If an answer rejoins a common route, compare what each answer elicits before the rejoin.
+
+### Inspection and clocks
+
+Use the [inspection lanes](../../../governance/source-policies/MANGA_ANIME_MEDIUM_AND_INSPECTION_LANE_ROUTING_POLICY.md#2-inspection-lanes) the reviewer actually verified. AV-A through AV-D set priority. Separately record whether the channel is required, what was inspected and how strongly it supports the claim.
+
+| Evidence inspected | What it can establish | Limit to retain |
+| --- | --- | --- |
+| Japanese page, branch and command (`TEXT`) | Wording, address, authored alternatives and explicit instructions | An ordered command alone gives no observed onset or duration |
+| Original texture, CG, card, reconstruction or captured still (`STILL_IMAGE`) | Describe the visible feature and identify which kind of picture shows it | Distinguish asset design, assembled placement and captured play. A face variant supplies neither a motive nor a movement |
+| Matched original recording heard with the exchange and stills (`BUNDLE_MEDIATED`) | Delivery within that take, including breath and pauses. Use measurements for precise intervals | Silence requires evidence. A missing cue leaves a gap. Two isolated files leave the time between them unknown |
+| Synchronized picture and sound inspected together (`CONTINUOUS_AV`) | Performance, movement, rhythmic interruption or sound bridges within that object and the effective sampling rate | Identify original movie, recorded gameplay or timed reconstruction. Inferred holds, gains, fades and effect tails remain estimates even in a smooth preview |
+
+Bind the witness and [native occurrence](T7S_EVIDENCE_SUBSTRATE_AND_LOCATOR_PROTOCOL.md#p-evidence-locatorquery-model), parent and child where applicable, local page, carrier log, route, asset and digest. Keep the Japanese speaker field distinct from the displayed label. Record the actual cue and bank or visual layer, version and assumptions of a reconstruction, original stream and inspected range. Use zero-based page and log indices, inclusive page ranges and half-open sample or frame intervals with rate or presentation timestamps. Preserve settings and input markers for gameplay. The observation horizon restricts search, neighbors and comparisons as well as the selected window. Stop before a movie carrier when an entire film would reveal too much. Untimed child lines supply order only.
+
+For video, default to `VIDEO_NOT_REQUIRED` for static or within-take claims. Use `VIDEO_TARGETED_ESCALATION` for a decisive transition, overlap, gesture or synchronization, and `VIDEO_FULL_EPISODE_ESCALATION` when its meaning depends on the whole performance or route. Calibrate different clocks against identifiable cues or measured events across the interval. Record anchors, offset, drift, effective sampling and uncertainty. The ordinary ±0.5 s navigation tolerance cannot decide a shorter event or ordering within that error. If alignment fails, leave that question open and use the evidence whose clock is secure.
+
+For a pause, identify the word or action on each side within the take. Compare another turn in the exchange before reading the pause as characteristic. A line wrap, a gap inside a recording and the wait for player input have different causes. When a film and a separate voice both exist, check the actual streams and compare the performances before counting them. Distinguish the incoming portrait, caption change and audible onset. A measured alignment within one film supplies no default offset for another film or the device.
+
+### Reconciliation after a reading is sealed
+
+Group questions by block and exact episode or passage. Apply the [reconciliation protocol](../../../governance/source-policies/MANGA_ANIME_AUDIOVISUAL_RECONCILIATION_PROTOCOL.md) to claims whose force depends on delivery, staging, musical action or synchronization. Use the same observation order for isolated speech and stills, recording those channels explicitly. Reserve a continuous review designation for an actual joint inspection.
+
+1. Give the independent reviewer only the permitted source context and neutral questions with IDs, channels, locators, requirements and escalation. Hold back the claim, what would disconfirm it, prior reports and the published argument. The reviewer first records freely observed details, then answers the questions and freezes that log. Record actual exposure. Separate later additions and mark any loss of independence.
+2. Compare the frozen observations with the original formulation, its strongest rival and the stated test. Ask separately what was supportable **then** and what later admitted evidence changes **now**. Keep a later identification out of the earlier speaker's knowledge. Recheck consequential observations at the cited occurrence. For a material dispute, return it once with a precise question, then seek one independent check if needed. Unresolved evidence stays provisional.
+3. Use I's six revision operations for every tested claim, including unchanged claims. State what survives and why. Give discoveries their own evidence references and test them before acceptance. Record what would resolve an open item and narrow or withhold any unsupported conclusion. Follow [the retrospective audit route](T7S_SYNTHESIS_ARCHITECTURE.md#retrospective-audit-of-sealed-readings) for publication.
+
+Separate availability at the old close, availability now and the material actually inspected. Record a corrected locator even when its asset digest is right. Keep checks added after the original questions separate when reporting what fraction changed. See the [four-passage calibration](../09%20Audits%20and%20Manifests/T7S_2034_AV_CALIBRATION_FIDELITY_AUDIT.md) for the cases that prompted these checks.
 
 ### Representative visual character identity
 
@@ -210,6 +274,8 @@ Music dramaturgy is a **day-one method responsibility invoked selectively**, wit
 
 Possible functions to test, not preassigned T7S findings: identity/public self-definition; development or crisis; mature-state expression; relational address; inheritance/legacy; performance-as-proof; unit re-founding. Distinguish a song's text, speaker/persona, composition/arrangement, recording, in-story performance, game edit, MV, and live realization.
 
+When a song enters a scene, ask what its presence lets someone do, who can hear it, and what changes when speech resumes. Compare the same piece elsewhere before calling it a recurring motif. Keep a command to start music, an audible film track and a separate performance recording distinct. Test for shared material or divergent edits before drawing a conclusion from their coincidence. Reserve claims about the audience's experience of their balance for an adequately observed mix.
+
 The existing `m_live_music_meta.json` has **215 nonempty lyric entries**; the inspected values contain Japanese text and line breaks. Its SHA-256 is `0960e010321f8ec6486f4a1d7cab10daa43de64160f1fc3108b398b5f69e2606`. This enables selective lyric analysis now, after horizon admission. It does not establish complete album/studio lyrics, coverage of every song, or exact sung timing. The `m_live_music` fields include song/artist identities, ACB reference, length, and preview offset; join by verified music ID rather than filename resemblance.
 
 Lyrics should be referenced through the master-file row/key and field pointer. They are not currently a dedicated SQLite lyric table and must not be presumed included in `supplemental_text`. Preserve source line breaks; use bounded quotations only when analytically needed. No bulk lyrics or recordings enter Git.
@@ -223,3 +289,9 @@ Future ingestion is question-driven: an official lyric edition to resolve a vari
 - 2026-09-12 — V1 / 1.2: add independent 2034/2053 stack horizons and a fail-closed transition method; require the complete 2034 story, declared character and multimodal layer, warranted longitudinal syntheses, era reconstruction, literary synthesis, and completion audit before any 2053 semantic consumption.
 - 2026-09-13 — V1 / 1.3: apply the unchanged governing method through the complete T7S_B0076 / EPISODE 6.0 horizon; preserve the EPISODE NANASUTA and 2053 semantic boundaries.
 - 2026-09-13 — V1 / 1.4: apply the unchanged governing method through complete T7S_B0079 / EPISODE NANASUTA; record the corrected route and all-eleven-Main-family closure while retaining the incomplete 2034-era-release and blocked 2053 semantic boundaries.
+- 2026-10-27 — V1 / 1.5: add the reading front-matter template carrying the complete authority quartet after T7S_B0184–T7S_B0187 closed with incomplete quartets; the governing method and every analytical boundary are unchanged.
+
+- 2026-11-14 — V1 / 1.6 — Adopt the current-unit story synopsis for plot-bearing deep readings from T7S_B0260. The synopsis follows the unit’s prospective freezes and uses its own admitted evidence.
+- 2026-11-17 — V1 / 1.7. Add the prospective participation and reconciliation receipt before block closure.
+- 2026-12-13 — V1 / 1.8. Add independent scene observation, clock and channel limits, and reconciliation with earlier readings at the B0260 boundary.
+- 2026-12-13 — V1 / 1.8.1. Check attribution, reaction, reciprocity and film clocks after the four-passage calibration.

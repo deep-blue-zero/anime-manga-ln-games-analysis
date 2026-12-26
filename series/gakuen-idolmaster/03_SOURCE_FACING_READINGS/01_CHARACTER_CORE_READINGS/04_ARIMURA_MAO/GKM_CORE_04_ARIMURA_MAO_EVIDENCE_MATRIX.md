@@ -3,19 +3,40 @@ series: GKM
 artifact_type: evidence_matrix
 scope: CHARACTER_04_ARIMURA_MAO
 generation: V2
-status: active_provisional
+status: superseded
 source_boundary: GAKUMAS V2 Source Lock 1.0 Mao-owned textual corpus; AV pending
 supersedes: []
-superseded_by: []
-do_not_use_as_current_authority: false
+superseded_by: [series/gakuen-idolmaster/03_SOURCE_FACING_READINGS/01_CHARACTER_CORE_READINGS/04_ARIMURA_MAO/GKM_CORE_04_ARIMURA_MAO_EVIDENCE_MATRIX_ORDINARY_LIFE_DRAFT.md]
+do_not_use_as_current_authority: true
 document_id: GKM_CORE_04_ARIMURA_MAO_EVIDENCE_MATRIX
 project: Gakuen Idolmaster V2 Full-Corpus Synthesis
 phase: 3
 character_code: amao
 source_lock: 00d150a069a3ffa723a1ff264752ba242024caad
+version: "2.1"
+revised: "2026-11-15"
+revision_note: "v2.1 records the source-to-analysis audit 2026-11-15 claim dispositions (STRENGTHEN / REVISE / PRESERVE; no claim rejected) for MAO-C01, C06, C08, C09, C13, C15, C17, C18, C20, C23, C24, C25 and C27, adds MAO-C31, and marks falsification targets 1–3 as partly answered; the Source Lock 1.0 rows are unchanged"
+source_lock_13_textual_extension: "Accepted Japanese revision 93 textual findings; original Phase 3 source_lock and counts retain their historical boundary"
+source_lock_13_revision: 93
+source_lock_13_source_commit: "38aa158b2709c0602d375b2dc3fc56f1ba8b887e"
+source_lock_13_analysis_date: "2026-12-05"
+source_lock_13_integration_date: "2026-12-06"
+source_lock_13_authority_scope: "Bounded living-core/matrix textual supplement; earlier audiovisual editions and individual Gate E retain their own scope; no expanded definitive portrait or Gate E/F/G acceptance"
 ---
 
 # ARIMURA MAO — EVIDENCE AND FALSIFICATION MATRIX
+
+<a id="mao-school-film-and-fever"></a>
+
+## Two tests of the princely role
+
+Q530 supports practical aid and a cultivated public role together. Rinami’s narration about milk and sugar is distinct from Mao’s self-report. Q571 separates an explicit apology, spoken thanks and a final nonlexical response. A concealed preference, the cause of a cough and exact private affect remain open. [School film and fever memory](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_FILMED_SCHOOL_DAY_AND_FEVER_MEMORY_Q530_Q571_20261208.md) · [Arimura Mao](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO.md) · [Sources and sonic scope](../../../07_DEFINITIVE_CHARACTER_MONOGRAPHS/16_ARIMURA_MAO_SOURCE_AND_SONIC_SCOPE.md).
+
+## Tests of public steadiness and dependence · December 7
+
+**Q651:** a prediction that Mao will insist on working alone fails when she accepts Temari’s division of labor. A prediction that she must privately conquer fear to protect others also exceeds the evidence. Temari owns that account. **Q709:** an uncomplicated performance of senior certainty is challenged by Mao’s explicit admission of haste and her stammer about height. A theory of concealed despair fails to explain the easy gratitude listeners also hear in her answer to Lilja. The recordings support role-specific responsibility that can accommodate receiving something from a junior. [Mao’s dorm duty and junior counsel](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_DORM_DUTY_AND_JUNIOR_COUNSEL_Q651_Q709_20261207.md)
+
+> **Revision record — v2.1, 2026-11-15 (source-to-analysis audit corrections).** The new section [Source-to-analysis audit claim revisions — 2026-11-15](#source-to-analysis-audit-claim-revisions--2026-11-15) records claim dispositions from the source-to-analysis audit (`GKM-SAA-nnn`) and residual historical-audit findings (`HSCA-nnn`), with A1 locators and counterevidence; it adds `MAO-C31`. As in the Source Lock 1.1 supplement, the rows of §1–§3 are left unchanged, so each earlier formulation stays recoverable. The parent core v2.1 gives the observations and interpretations.
 
 ## 0. Use
 
@@ -93,3 +114,82 @@ Continuity warning: `P1[MAO]`, `P2[MAO]`, `P3-C[MAO]`, `D-MAO`, `C-MAO`, `PE-MAO
 6. Third-year graduation material and whether seniority remains generative after leaving school.
 7. Post-H.I.F. professional material testing whether Producer dependence remains empowering.
 8. Direct AV evidence for vocal/gendered-performance distinctions.
+
+
+## Source Lock 1.1 supplement — 2026-11-12
+
+These claim rows apply to revision 86 A1. The [core supplement](GKM_CORE_04_ARIMURA_MAO.md#source-lock-11-supplement--2026-11-12) gives the observations and interpretations separately. The Source Lock 1.0 matrix above records the historical assessment.
+
+| Claim ID | Disposition and prior claim | Bounded finding and A1 locator | Story state | Counterevidence and limits |
+| --- | --- | --- | --- | --- |
+| `MAO-R86-C01` | ADD to `MAO-C23` | Succession changes the title and preserves a personal star. `adv_cidol-amao-3-018_01.txt` L135–261 and `adv_cidol-amao-3-018_02.txt` L25–67, L154–291. | C1 within Mao 018 after Mao's H.I.F. win, compatible with the Mao-winning Dear state. | The dialogue establishes one official title transfer. The double title is joking. Its surrounding remarks give evidence of respect and reception in this scene. |
+| `MAO-R86-C02` | ADD to `MAO-C27` | The Producer exercises professional leverage on Mao's behalf. `adv_cidol-amao-3-018_03.txt` L85–140, L149–210. | C1 after the Mao-winning result. The single-option `トップアイドルにする` precedes the final exchange. | The president's possible test is the Producer's conjecture. The scene shows an offer and deferral. Mao's signature and later terms remain open. |
+| `MAO-R86-C03` | STRENGTHEN `MAO-C08` and `MAO-C09` | Temari names the courage in Mao's conduct. `adv_csprt-2-0078_01.txt` L112–155 and `adv_csprt-2-0078_02.txt` L79–182. | C1 within the test of courage, C4 relative to the main tracks. | Mao asks Temari to keep the fear private. The acknowledgement supports this pair's exchange, with public use of vulnerability still open. |
+
+
+## Source-to-analysis audit claim revisions — 2026-11-15
+
+These dispositions apply findings of the source-to-analysis audit of 2026-11-15 (`GKM-SAA-nnn`) and residual historical-audit findings (`HSCA-nnn`). The rows of §1–§3 above keep the earlier formulations; where a claim's wording changes, the revised wording is given here. The [parent core](GKM_CORE_04_ARIMURA_MAO.md) v2.1 gives the observations and interpretations in the sections named. `L` is a physical line of the raw A1 script under `transcripts_raw/`; D-MAO chapters are cited as "Dear nnn". A1 was re-read for every locator below.
+
+| Claim ID | Disposition and prior claim | Bounded finding and A1 locator | Story state | Counterevidence and limits |
+| --- | --- | --- | --- | --- |
+| `MAO-C01` | STRENGTHEN (GKM-SAA-056) | The child's declaration in her own words: `わたしも王子様になるっ！` to her mother after the stage prince (`adv_cidol-amao-3-015_01` L9–L16). Core §2.3, §3.1. | C-MAO 015, C2; a dream staged as a nightmare. | Not literal memory; its opening matches the Dear 003 origin account. |
+| `MAO-C06` | STRENGTHEN (HSCA-105) | The child actor was simply glad to be praised as cute (`あの頃のボクは、可愛いって／褒められるのも、素直に嬉しかったな。`, `adv_cidol-amao-3-013_01` L105). The cute-aversion therefore follows the rupture. | C-MAO 013, retrospective self-report. | One retrospective line; it does not date the aversion's onset precisely. |
+| `MAO-C08` | REVISE (HSCA-010) and STRENGTHEN (GKM-SAA-104). Prior evidence: "Dear 002 umbrella scene; Dear 008 protection …". Revised claim: "Mao's deeper `カッコイイ` is grounded in conduct, protection, persistence and responsibility, which began partly as prince-performance and has become her nature." | Mao says her helping began as playing the ideal prince and was for herself (Dear 020 L75–L79); the Producer answers that it has become her nature (L87–L90); Mao concludes that the prince-playing Mao is also real (L107). E022: Mao helps a stranger, the first-year Kotone, search for her wallet because she is a prince (`adv_event_022_main-02` L197–L352). Core §2.4, §6.1. | D-MAO C1; E022 C2 (Kotone's memory). | The conduct grounding stands; its origin qualifies §0's "already cool before any stage pose". |
+| `MAO-C09` | PRESERVE; evidence anchor corrected (GKM-SAA-012). Prior evidence: "Dear 027 private crying". | The Dear 027 crying is an unguarded cry at the result with the Producer present (L10–L16), inner grief (L501–L516) and a collapse in front of Rinami after the party (L528–L598). Core §2.9. | D-MAO C1. | The claim is unchanged; "private" means not public, not alone. |
+| `MAO-C13` | STRENGTHEN (GKM-SAA-056). Prior evidence: "cidol 015 former prince star". | Mao takes the former star's new challenge as a model for change and reclaims her own Hatsuboshi years (`adv_cidol-amao-3-015_03` L62–L109). Core §2.3. | C-MAO 015, C2. | Modular; not dated against D-MAO. |
+| `MAO-C15` | STRENGTHEN (GKM-SAA-104) | E022: Mao keeps training after the dance trainer orders her to stop and treats the summer H.I.F. as a verdict on her whole worth (`adv_event_022_main-01` L36–L92, inner speech), falls ill, and later apologizes for ignoring the warning (`main-03` L345–L353). Core §4.4. | E022, C2; third year, before the summer H.I.F. | A single-event state; the event reading asks the monograph to separate it from a stable tendency (E021+ reading §17). |
+| `MAO-C17` | STRENGTHEN (GKM-SAA-104) | E022: Mao says she can manage alone and worries about causing trouble (`adv_event_022_main-01` L236). Kotone takes the lead (L248–L333); Mao asks for the night-light to stay on (L399). The dorm provides further help (`main-03` L345–L455). She hides her liking for sweets to protect the fan image (`main-05` L42–L74). Core §6.4, §14.5. | E022, C2. | The night-light is one specific request after Kotone initiates care. |
+| `MAO-C18` | REVISE, narrowly (GKM-SAA-058). Prior claim: "Mao may paternalize juniors until competition forces horizontal recognition." Revised claim: "Mao may paternalize juniors; the correction comes through rivalry, through learning another person's circumstances and through her own self-correction." | Rivalry: Kotone (Dear 012 L651–L741). Circumstances: Sumika (`adv_event_003_main-03` L74–L108, L510). Self-correction: Lilja (Dear 012 L325–L355). Core §9.7. | D-MAO C1; E003 C2. | Confidence stays moderate; care and rivalry coexist. |
+| `MAO-C20` | PRESERVE the conclusion; REVISE anchor and sequence (GKM-SAA-012). Prior evidence: "Dear 027 public framing followed by private `負けた...` breakdown; Rinami scene". | Dear 027 runs: unguarded cry with the Producer at the result (L10–L16) → composed framing (L52–L57) → composure at the party (L336, L430–L434) → inner grief tied to going pro with the Producer now (L501–L516, isInner) → collapse in front of Rinami after the party (L528–L598). Core §2.9. | D-MAO C1. | Ryuusei Juo is not present at L16; the winter declaration is in a separate scene (L61–L86). |
+| `MAO-C23` | STRENGTHEN (GKM-SAA-056, GKM-SAA-058) | Mechanism: Mao avoided Sena partly because Sena re-embodied the lost idol (`adv_event_017_main-04` L464, inner speech; `adv_event_022_main-05` L277–L289; `adv_cidol-amao-3-018_01` L225–L261). E013: Sena's unanswered question (`adv_event_013_main-04` L388–L514). Core §9.3. | E013/E017/E022 C2; C-MAO 018 C1 after the Mao win. | The E013/E017/E022 order is bounded OPEN (GKM-SAA-157); E017 also cites the skill gap (L439–L444); D-MAO 010 resolves the star wound differently. |
+| `MAO-C24` | STRENGTHEN (GKM-SAA-001) | The Producer's legitimacy is bound in a promise: the single-option vow of Dear 004 (L100–L102) and the goal Mao adopts (L153–L181), renewed in Dear 020 (L230–L290). His readiness to step aside (Dear 022 L414; Dear 024 L19–L22) shows that the relation is not held by his insistence. Core §8.4a. | D-MAO C1. | The vow is a single-option player choice. |
+| `MAO-C25` | REVISE the counterpressure (GKM-SAA-001). Prior counterpressure: "Mao increasingly initiates choices and refuses Ryuusei." Revised: "Dear 022–025 strengthens the evidence on both sides." | Mao acts first and refuses the Producer's reading of her interest (Dear 023 L574; Dear 024 L255–L269); the Producer defers (Dear 024 L19–L22) until Asari prescribes co-dreaming (L83–L90) and admits that he should have answered at once (Dear 026 L74–L75); Mao's stated need for him deepens (Dear 025 L347–L361). Falsification target 3 is satisfied within D-MAO. Core §2.8, §8.5. | D-MAO C1. | One episode, not routine acceptance; the Producer remains the schedule and opportunity authority. Not to be read as only narrowing the enclosing reading. Confidence stays high. |
+| `MAO-C27` | STRENGTHEN (GKM-SAA-001; scope note GKM-SAA-104) | The 100Pro arc is two-sided (Dear 022–026); the shared endpoint is anchored at Dear 027 L712–L733 (PRESERVE). E028 variant: Mao intends to sit the September 100 Pro affiliation exam, with no replacement condition stated (`adv_event_028_main-02` L148–L160). Core §2.8. | D-MAO C1; E028 Source Lock 1.1, C2. | The claim stays D-MAO-bound; E028 does not date or replace it. |
+| `MAO-C31` | STRENGTHEN, as a new claim (GKM-SAA-001; HSCA-011). New claim: "The promise (`約束`) is the relational contract of the Mao–Producer pair. Mao invokes it in D-MAO Dear 022; outside D-MAO the invocation is branch-bound. Its content drifts from `好きにならせる` toward `無敵の王子様` and a shared top-idol and top-Producer goal." | Dear 004 L100–L102, L153–L181; Dear 020 L230–L290; Dear 022 L374–L377; Dear 023 L489–L493; Dear 024 L114–L120; Dear 025 L347–L361; Dear 026 L74–L75; Dear 027 L712–L733; P1 `after-audition-mid-failure-01` branch 1 L52–L59; P3 `selection-failure-01` L29–L35; recalls without invocation in P1 `after-audition-final-failure-01` L58–L60, P1 `ending-normal-04` L78–L83 and P3 `final-failure-01` L21, L35. Core §8.4a. | C1 within D-MAO; C3 result branches. | P1 mid-failure branch 2 has no invocation (L75–L103); the Producer's lines are single-option choices; promises may recur as a Producer device across the cast; the P3 line is a cross-track echo. Would be narrowed by a D-MAO state in which the Producer's withdrawal is met without the promise. Confidence: high within D-MAO; branch-bound elsewhere. |
+
+**Falsification targets (§3) after this revision.** Target 1, Mao as recipient of care: partly answered (E022; support 2-0078). Target 2, Tsubame, Rinami and Sena perspectives: partly answered (E021; D-TSUBAME 031; D-RINAMI 030; Dear 024; D-SENA 031). Target 3, Mao refusing the Producer's interpretation: answered within D-MAO by Dear 022–025 (`MAO-C25`). Targets 4–8 remain open. The core's Phase-4/5 integration pointer section indexes the sources.
+
+## Recorded Event 022 and 024 evidence — 2026-11-25
+
+**STRENGTHEN** evidence of two ways Mao behaves around care. Map present and memory before comparing register. **REJECT** an asserted identity of the wallet deliverer. **OPEN** the sleep-talk referent, the gently performed transition and any durable dependency conclusion. [Guarded Event 022 and 024 adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MAO_KOTONE_AND_SHIBUYA_PERCEPTUAL_ADJUDICATION_20261125.md#mao-in-illness-and-memory)
+
+## Guarded care, chosen company and a summer photograph — 2026-11-25
+
+Mao’s polite replies to the trainer sit between her inward last-chance thoughts and her later conviction that she cannot afford to rest. Kotone initiates care, and Mao later requests a small light. At Sena’s live, Mao distinguishes her private avoidance from what she tells Kotone afterward. The separate Event 003 summer reflection is inward and concerns the particular season she enjoyed. Guarded edges leave some complete speech, the cause of her symptoms and the effect of her future resolve open. [Guarded care and summer adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_MAO_CARE_AND_LAST_SUMMER_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+## Arimura Mao in the guarded event recordings — 2026-11-30
+
+**STRENGTHEN within the accepted intervals.** Q528 and Q531 support the contrast between inward comparison, outward performance advice and responsive rehearsal planning. No new H.I.F. result, medical status or enacted choreography follows. [Scoped recording adjudication](../../../05_AUDIOVISUAL_ANALYSIS/GKM_PHASE7_EVENT017_EVENT018_PERCEPTUAL_ADJUDICATION_20261126.md#the-advice-and-its-listeners)
+
+
+## Source Lock 1.3 textual tests — analyzed December 5; integrated December 6, 2026
+
+These are dated tests of retained claims, based on independently reviewed, principal-adopted Japanese scripts at revision93. All earlier rows, IDs, evidence and inspection boundaries remain intact. No new listening, video inspection or Gate E/F/G acceptance is claimed. [Accepted source reading](../GKM_COMMUNICATION_REVISION_93_MAO_TSUBAME_DEEP_READING.md); [Accepted source reading](../../02_STORY_EVENT_READINGS/GKM_EVENT_031_AND_REVISION_93_SUPPORTS_READING.md). [Exact source delta](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_DELTA_20261205.tsv); [Acceptance and integration receipt](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_SOURCE_LOCK_13_INTEGRATION_RECEIPT_20261205.md).
+
+| Claim ID | Disposition and prior claim | Bounded finding and A1 locator | Story state | Counterevidence and limits |
+| --- | --- | --- | --- | --- |
+| MAO-C08 | **STRENGTHEN** the historical protection claim. | Mao insists reserved room rights and seriousness do not depend on year; Tsubame reinforces the rule (`adv_cidol-amao-3-023_02.txt` L117–286). | Explicit two-years-earlier insertion, returning to present at L316–321. | Different peers supply different means; no universal refuge, formal remedy or current office inferred. |
+| MAO-C10 | **STRENGTHEN** real acting craft. | Villain repertoire remains limited; the Producer corrects an explanation and Mao seeks qualified criticism (`adv_cidol-amao-3-023_01.txt` L107–138,L177–256,L306–333; `adv_cidol-atbm-3-020_03.txt` L31–89). Event031 adds mafia-role history, theatrical advice and willingness to learn dojo action (`adv_event_031_main-01.txt` L37–96; `adv_event_031_main-03.txt` L36–80; `adv_event_031_main-05.txt` L366–396). | Ordered communications; separate dorm/Mao-Producer and family-home/Tsubame-Producer event constructions. | Stage craft, combat skill and observed performance are distinct; no new rendered-performance finding. |
+| MAO-C11 | **PRESERVE**, with new counterpressure against an exhaustive defense-only model. | Mao's technical acting has limits; she receives qualified criticism and proposes further practice at the same communication locators as C10. | Current communication023/020 states. | Tsubame qualifies her criticism by familiarity; this does not reject every defensive use of role or convert her perception into objective failure. |
+| MAO-C16 | **STRENGTHEN** through fallibility. | Kotone finds the offered service too precious to redeem; Mao helps with the spider, then acknowledges junior-guidance failures (`adv_event_031_main-03.txt` L94–160,L167–311,L327–396). | Dorm/Mao-Producer event construction. | Recipient response is distinct from actual redemption; species tentative and removal elided; care is not effortless refuge. |
+| MAO-C17 | **PRESERVE with counterevidence** to an unrestricted inability-to-ask reading. | Mao asks Tsubame for frank criticism and song/dance guidance (`adv_cidol-atbm-3-020_03.txt` L49–89,L243–280). | Local peer exchange. | Requests in this scene do not settle disclosure of every need; MAO-C18's unrelated junior-overreach claim is unchanged. |
+| MAO-R93-C01 | **STRENGTHEN**, new bounded ordinary-life/current-profession proposition. | Mao practices arcade racing for future cool driving, remains a fighting-game beginner and affirms idol work amid child-actor comparison (`adv_csprt-3-0116_02.txt` L55–72; `adv_csprt-3-0116_03.txt` L38–61; `adv_cidol-amao-3-023_03.txt` L58–91,L267–305). Dorm partition/privacy, breakfast/night-light and sister-play witnesses extend ordinary texture (`adv_event_031_main-02.txt` L80–138,L242–318; `adv_event_031_main-03.txt` L472; `adv_csprt-3-0117_03.txt` L6–40,L103–164). | Distinct communication, C4 support and dorm event states. | No driving credential, verified hidden gamer, nutrition diagnosis, psychological diagnosis, explicit sibling wish or ban on future acting. |
+
+## Official lyric TEXT tests — 2026-12-06
+
+This dated layer tests the associated work rather than adding biography to Mao's historical Phase 3 corpus. Exact wording observations belong to supplementary TEXT; the literary consequences below are E interpretations. Independently established official character–work metadata is S2/B; lyric speakers, authorship, line allocation and performed-edition equality remain open. [Whole-text reading](../../../05_AUDIOVISUAL_ANALYSIS/GKM_UNBALANCE_OFFICIAL_LYRIC_TEXT_READING_20261206.md) · [Receiving and source roles](../../../01_CORPUS_AUDIT_AND_SOURCE_LOCK/GKM_TWO_OFFICIAL_LYRIC_TEXT_RECEIVING_20261206.md).
+
+| Retained claim or accepted lyric row | Dated disposition and exact test | Counterevidence and boundary |
+| --- | --- | --- |
+| `MAO-C12`, `MAO-C13`; `ULT-02`, `ULT-03`, `ULT-07` | **STRENGTHEN associated-project representation.** `GKM-LYR13-3a87805045f1` L5–8/L15–17/L50–57 makes shared direction compatible with different rules and incomplete understanding; the repeated block L13–25/L36–48/L59–71 is qualified by the felt answer at L32–34. Mao's back-to-back proposal (`adv_cidol-amao-3-023_03.txt` L7–45) supplies written production correspondence. | The lyric is no new self-report by Mao. L27–34 allows fragile trust, avoidance or role fiction; neither repetition nor a proposed pose demonstrates performed agreement or choreography. |
+| `ULT-04`–`ULT-09`; existing institutional and care qualifications | **PRESERVE** unassigned lines and referents, separate Event031 host tracks and the need for explicit labor/consultation repair. Tsubame020 part03 L194–280 gives inquiry, apology and revised collaboration; Event031 part04 L199–344 gives actual objections. | The [retained official description](https://www.youtube.com/watch?v=kMGWOyHvOi0), logical L25/L28, credits the character pair without allocating lyrics. A last-encounter figure at L14/L37/L60 can intensify attention, with anticipated separation still a persona counterreading. No romance, new conduct, rendered-performance or Gate E/F/G promotion follows. |
+| `MAO-AV-H01`–`MAO-AV-H07` | **NO CHANGE.** The new receiving is TEXT only. | Existing later AV adjudications retain their exact source and interval authority; this supplement supplies no new auditory, visual or musical observation. |
+
+## Solo lyric TEXT evidence and falsification — 2026-12-06
+
+| Claim | Bounded E proposition | Original physical lines | Counterreading/falsification constraint | Direct admitted S1 controls | Complete reading |
+| --- | --- | --- | --- | --- | --- |
+| `MAO-LYR13-L01` | Guide remains a fellow traveler | L35/L43; whole L1–44 | Unanswered comfort/charismatic management; failed concrete teaching and needed accompaniment | communication000 part03 L77–146;007 part02 L285–397;Event022 part05 L277–289/L404–460 | [Whole source-facing reading](../../../05_AUDIOVISUAL_ANALYSIS/04_ARIMURA_MAO/GKM_MAO_LESPOIR_OFFICIAL_LYRIC_TEXT_READING_20261206.md) |
+
+These complete wording witnesses are supplementary TEXT outside A1 ADV; literary consequences are E with admitted narrative tests, metadata association S2/B only, and unassigned identity/chronology/author/allocation/performed equality F/OPEN. Earlier recorded music and speech retain exact edition/guard authority. No AV, count, answer or gate credit follows.

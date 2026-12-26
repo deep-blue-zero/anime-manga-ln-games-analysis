@@ -1,0 +1,133 @@
+{
+  "schema": "pactrih/inherited-successors/v1",
+  "successors": [
+    {
+      "baseline_id": "baseline:takina-inoue",
+      "predecessor_id": "baseline:takina-inoue",
+      "assessment_id": "assessment:lycoris-recoil:inoue-takina@television-anime~inherited-v12.tv-r1",
+      "csv_character": "Takina Inoue",
+      "scores": {
+        "P": 7,
+        "A": 4,
+        "C": 7,
+        "T": 4,
+        "R": 5,
+        "I": 6,
+        "H": 8
+      },
+      "description": "Takina risks her future at DA to save Chisato. Her loyalty can lead her to override the very person she wants to protect."
+    },
+    {
+      "baseline_id": "baseline:chisato-nishikigi",
+      "predecessor_id": "baseline:chisato-nishikigi",
+      "assessment_id": "assessment:lycoris-recoil:nishikigi-chisato@television-anime~inherited-v12.tv-r1",
+      "csv_character": "Chisato Nishikigi",
+      "scores": {
+        "P": 9,
+        "A": 7,
+        "C": 9,
+        "T": 7,
+        "R": 7,
+        "I": 3,
+        "H": 4
+      },
+      "description": "Chisato shields defeated enemies and refuses a killing that might save her life. In immediate defense she risks fatal injury to an attacker."
+    },
+    {
+      "baseline_id": "baseline:rin-shima",
+      "predecessor_id": "baseline:rin-shima",
+      "assessment_id": "assessment:yuru-camp:shima-rin@manga~inherited-v12.r1",
+      "csv_character": "Rin Shima",
+      "scores": {
+        "P": 8,
+        "A": 8,
+        "C": 7,
+        "T": 3,
+        "R": 6,
+        "I": 2,
+        "H": 2
+      },
+      "description": "Leaves others' choices with them and asks before acting for them, with rare covert checks; a local life of chosen friendship, solitude and travel"
+    },
+    {
+      "baseline_id": "baseline:majima",
+      "predecessor_id": "baseline:majima",
+      "assessment_id": "assessment:lycoris-recoil:majima@television-anime~inherited-v12.r1",
+      "csv_character": "Majima",
+      "scores": {
+        "P": 4,
+        "A": 2,
+        "C": 5,
+        "T": 7,
+        "R": 3,
+        "I": 8,
+        "H": 9
+      },
+      "description": "Majima arms civilians, holds a hostage in the line of fire and forces a lethal contest on his chosen rival to expose hidden authority. Within his own fight code he grants that rival a rest that costs him the advantage."
+    },
+    {
+      "baseline_id": "baseline:go-gunhee",
+      "predecessor_id": "baseline:go-gunhee",
+      "assessment_id": "assessment:solo-leveling:go-gunhee@original-korean-novel~inherited-v12.r1",
+      "csv_character": "Go Gunhee",
+      "scores": {
+        "P": 8,
+        "A": 7,
+        "C": 8,
+        "T": 9,
+        "R": 6,
+        "I": 4,
+        "H": 4
+      },
+      "description": "Go Gunhee builds the Hunter Association into a public counterweight to private hunter power and accepts a stronger hunter's refusals, but deals coldly and punitively with a counterpart who betrayed hunters under his protection."
+    },
+    {
+      "baseline_id": "baseline:sung-jinwoo",
+      "predecessor_id": "baseline:sung-jinwoo",
+      "assessment_id": "assessment:solo-leveling:sung-jinwoo@original-korean-novel~inherited-v12.r1",
+      "csv_character": "Sung Jinwoo",
+      "scores": {
+        "P": 7,
+        "A": 4,
+        "C": 7,
+        "T": 6,
+        "R": 5,
+        "I": 7,
+        "H": 8
+      },
+      "description": "Sung Jinwoo protects his family and, increasingly, strangers, and releases a soldier he has no right to keep, but he judges and punishes on his own authority, using people as bait, leverage and conscripted dead."
+    },
+    {
+      "baseline_id": "baseline:rin-shima",
+      "predecessor_id": "assessment:yuru-camp:shima-rin@manga~inherited-v12.r1",
+      "assessment_id": "assessment:yuru-camp:shima-rin@manga~inherited-v12.r2",
+      "csv_character": "Rin Shima",
+      "scores": {
+        "P": 8,
+        "A": 8,
+        "C": 7,
+        "T": 2,
+        "R": 6,
+        "I": 1,
+        "H": 1
+      },
+      "description": "Leaves others' choices with them and owns her small faults; a local life of chosen solitude, friendship and travel, with rare covert care"
+    },
+    {
+      "baseline_id": "baseline:koenji-rokusuke",
+      "predecessor_id": "baseline:koenji-rokusuke",
+      "assessment_id": "assessment:classroom-of-the-elite:koenji-rokusuke@original-light-novels-through-year-2~inherited-v12.r1",
+      "csv_character": "Kōenji Rokusuke",
+      "scores": {
+        "P": 4,
+        "A": 5,
+        "C": 5,
+        "T": 2,
+        "R": 3,
+        "I": 4,
+        "H": 5
+      },
+      "description": "Keeps the bargains he makes and repays one unfeigned kindness without credit, but owes nothing to anyone else; openly contemptuous of classmates and ready to see one expelled for points or for his own safety"
+    }
+  ]
+}

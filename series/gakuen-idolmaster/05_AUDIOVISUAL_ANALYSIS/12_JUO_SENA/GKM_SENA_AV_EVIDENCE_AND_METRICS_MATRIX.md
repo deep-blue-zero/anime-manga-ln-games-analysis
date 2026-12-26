@@ -5,7 +5,7 @@ status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: '2026-08-16'
+last_updated: "2026-08-16; 2026-12-03 — Manifest 41 scoped support receiving; 2026-12-05 — further scoped own-person receiving and current-scope metadata"
 artifact_type: evidence_matrix
 scope: CHARACTER_JUO_SENA_PHASE3_AV
 character: Juo Sena / 十王星南
@@ -14,6 +14,10 @@ parent_authority: GKM_SENA_COMPLETE_AUDIOVISUAL_BASELINE.md
 ---
 
 # JUO SENA — AV EVIDENCE AND METRICS MATRIX
+
+## Cosmetic current-use — 2026-12-03
+
+For SENA-AV-03 and SENA-AV-24, use SRC-0380 at credited program scope. Downgrade attribution of official visuals and any inference about Sena’s individual technique or motives from that program. SENA-AV-23’s essential counter-register claim remains open as a current characterization premise. The historical full-mix row and rendered-performance gap keep their original scope. [Current source qualification](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#cosmetic-scene-and-recording-attribution--2026-12-03)
 
 ## 0. Reading rule
 
@@ -114,3 +118,42 @@ parent_authority: GKM_SENA_COMPLETE_AUDIOVISUAL_BASELINE.md
 - recipient-side event/support evidence testing whether Sena's interventions feel empowering or coercive;
 - a rendered `Cosmetic` performance if one is later canonically produced;
 - official isolated stems if ever released.
+
+## Separate Q765 evaluator-state answer — 2026-12-03
+
+SENA-AV-08 names a risk of premature evaluative closure, not an inevitable act. Q765 supplies a case in which Sena explicitly withholds a settled appraisal while retaining a demanding threshold. It does not measure stat vision or change a separate domain claim, and it does not establish that her developmental judgment is objectively correct. Existing defeat/recipient-side questions retain their own governing core and addendum corrections; this non-defeat conversation does not answer them or reclassify the old Phase 3 proposition set.
+
+| New scene-scoped row | Own evidence | Counterpressure | Transition |
+| --- | --- | --- | --- |
+| M41-SENA-Q765 | Sena reports an earlier live, calls it barely viable, says Hiro’s singing moved her and separately judges Hiro appealing; tentative support, rejected scouting label and an ability/popularity demand are distinct. | Earlier singing is uninspected; no official rating or support agreement. Apparent complacency is her hedged reading. Musical quiet is qualitative hearing, not measured silence. | STRENGTHEN differentiated appraisal; PRESERVE reported-versus-observed boundaries; OPEN judgment accuracy and outcomes. |
+
+The accepted Q788/Q789 person scopes remain bounded by their separate parts/guards; no discernible sung unison or proven earshot follows. Q516/Q517 and Q793 remain individual receiving questions. A subsequent signed adoption separately received Q798 part 01’s own Sena interview and resolved part 02 as comparative-only Tsubame/Yu, with zero Sena own voice. Retiring the duplicate own-delivery obligation neither rejects whole Q798 nor creates a new M41 answer. At the Manifest 41 intake all four individual Gate E decisions remained OPEN. [China’s later individual Gate E assessment](../06_KURAMOTO_CHINA/GKM_CHINA_GUARDED_DIALOGUE_AND_SONIC_SCOPE_20261203.md) passed separately.
+
+[Exact three-scene guards, provenance and component dispositions](../GKM_PHASE7_MANIFEST41_AV_RECONCILIATION_20261203.md). No new measurements or historical inspection credit.
+
+## Further scoped receiving — 2026-12-05
+
+| Scoped row | Transition | Supported consequence | Strongest limit |
+| --- | --- | --- | --- |
+| DEC05-SENA-P0-Q798 | STRENGTHEN | Public interview differentiates challenge, accountability and fan reassurance. | Spoken public propositions only; part02 is Tsubame/Yu comparison. |
+| DEC05-SENA-P0-Q596 | STRENGTHEN | Sena concedes academic defeat, proposes study and objects to a familiar nickname. | No complete ranking or private motive; K01 exit chime OPEN. |
+| DEC05-SENA-P0-Q652 | STRENGTHEN / OPEN | Technical remarks meet Rinami praise, Mao provocation and Tsubame grievance. | Omitted performances, motive and exact fade OPEN; final heard edge partial. |
+| DEC05-SENA-P0-Q516 | REVISE attribution / STRENGTHEN | Earlier childhood question answered; final invitation unanswered then; present loneliness appraisal is Mao’s. | No Sena confession; exact acoustic edges OPEN. |
+| DEC05-SENA-P0-Q517 | STRENGTHEN / OPEN | Assurance to Tsubame, then private fear; later group challenge and conditional inner growth. | B/C one answer; no achieved growth, unique equal or collective Sena voice. |
+| DEC05-SENA-P0-Q793 | STRENGTHEN / OPEN | Immediate non-interference, thanks and remembered example promise. | No producing approval or fulfilled promise; exact D-D8 domain OPEN. |
+| DEC05-SENA-P1-Q750 | STRENGTHEN / OPEN | Agreement and pleasure coexist with refusing to yield. | No award, domination motive, duet or performed song. |
+| DEC05-SENA-P1-Q474 | STRENGTHEN / OPEN | Claimed permission and limits; throat-clear/pivot leaves privilege challenge standing. | Authorization/enforcement unverified; L267 excluded. |
+| DEC05-SENA-P1-Q723 | STRENGTHEN / OPEN | Inquiry turns into patience and self-improvement. | Original motive undisclosed; reported Misuzu sigh; menu pictures excluded. |
+| DEC05-SENA-P1-Q746 | REVISE score / STRENGTHEN | Sena admits difficulty while valuing Misuzu as worth producing. | Present Rinami versus recalled Misuzu; score gap is not mix silence. |
+| DEC05-SENA-P1-Q775 | REVISE edge / STRENGTHEN | Audible gratitude, surprise and teasing retain Sena’s viewpoint. | Late picture impressions rebutted; L154 excluded; private feelings OPEN. |
+
+[Source-aware character findings](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#further-received-own-dialogue--2026-12-05) · [Exact guards, editions and clause dispositions](GKM_SENA_GUARDED_RECORDING_INDEX_20261203.json). These are new public routes for previously accepted qualitative observations, with no new historical inspection or measurement credit.
+
+## Two December support recordings — 2026-12-07
+
+| Guard | Mixed-sound evidence | Picture and inference limits |
+| --- | --- | --- |
+| Q711, 3-0013 part 02 | Deliberate pauses during Sena’s distinction between recruits precede a sharp question, broken reaction and louder cry when Kotone criticizes her. | The original child images at 73.6 and 95.4 s locate the professional turn and the later turned-aside reaction. A deep-red blush and an exact final-vowel endpoint are unsupported. Earlier accounts disagree about echo in the memory. |
+| Q738, 3-0038 part 03 | The focused reviewer distinguishes the list-ending exhale around child 16–17 s, the fuller one around 61 s and the hesitation in refusing the massage. | Child 16.8 s places the first sigh in the work-list exchange, 59.8 s shows a raised cup, and 94.7 s shows Sena with the refusal. Brewing and physical handover are outside those pictures. |
+
+**STRENGTHEN** these two answers for Sena. The audible source is mixed program sound. [Original upload clocks and focused cuts](../../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_AUDIOVISUAL_SOURCE_CROSSWALK.md#five-recordings) · [Character reading](GKM_SENA_CARBON_PLAYBACK_SUCCESSOR.md#five-sena)

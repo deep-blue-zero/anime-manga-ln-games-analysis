@@ -1,0 +1,74 @@
+---
+title: "December reuse of previously inspected Gakuen Idolmaster recordings"
+series: GKM
+generation: V2
+artifact_type: audiovisual_reconciliation
+scope: "35 inherited targets in the December 5 handoff"
+source_boundary: "Fixed Japanese revision 88 and previously received, individually identified audiovisual editions"
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+---
+
+# Which earlier observations the December review used
+
+The December review carried thirty-five targets forward without a new playback. A reader can follow each target below to the original receiving decision. These targets include eighteen Rinha scenes, eleven earlier character claims and six Kanae targets. Their evidentiary weights differ. An earlier observation may still support a reading of a character even when its later appearance on a dispatch list adds no new witness. The links preserve the line locations as they stood when this comparison was made.
+
+## Rinha’s eighteen selected scenes
+
+Fifteen targets rely on M2 packet-verified windows, including two overlapping windows for the Ume 024 target. Three targets are the three parts of one earlier whole-source pair, Support 0097. Rinha is a speaking participant in some records and a person remembered or interpreted by someone else in others. One example is Event 016, where Rinha’s remembered advice follows Temari’s present instruction. The different speakers and time levels matter when deciding who actually helped the younger player. C073’s separate whole-container requirement remains open. [Current Rinha dossier](../06_RELATIONSHIP_AND_ENSEMBLE_SYNTHESIS/GKM_KAYA_RINHA_CHARACTER_DOSSIER.md) · [Rinha’s complete selected-scene decisions](KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md)
+
+| Prior target | Scene in the source crosswalk | Original edition and selected interval |
+| --- | --- | --- |
+| P0-001 | Temari 015, XW-037 | [SRC-0032 1578–1851 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L34) |
+| P0-002 | Temari 016, XW-038 | [SRC-0032 1847–2223 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L35) |
+| P0-003 | Temari 020, XW-041 | [SRC-0032 3053–3355 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L36) |
+| P0-004 | Misuzu 016, XW-061 | [SRC-0017 1224–1636 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L37) |
+| P0-005 | Misuzu 024, XW-069 | [SRC-0014 941–1394 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L38) |
+| P0-006 | Saki 026, XW-083 | [SRC-0035 1967–2305 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L39) |
+| P0-007 | Ume 024, XW-097 | [SRC-0012 912–1387 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L40) |
+| P0-008 | Support 0097 part 1, XW-113 | [SRC-0083 0–97.3 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L41) |
+| P0-009 | Support 0097 part 2, XW-114 | [SRC-0083 97.3–195.8 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L42) |
+| P0-010 | Support 0097 part 3, XW-115 | [SRC-0083 195.8–280.961 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L43) |
+| P0-011 | Event 016 main-03, XW-106 | [SRC-0041 612–844 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L44) |
+| P1-001 | Saki 016, XW-079 | [SRC-0010 1030–1212 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L45) |
+| P1-002 | Saki 034, XW-088 | [SRC-0029 2140–2398 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L46) |
+| P1-003 | Ume 016, XW-093 | [SRC-0013 1243–1494 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L47) |
+| P1-004 | Ume 029, XW-100 | [SRC-0011 299–588 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L48) |
+| P1-005 | Temari 024, XW-043 | [SRC-0031 939–1347 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L49) |
+| P1-006 | Misuzu 023, XW-068 | [SRC-0014 630–945 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L50) |
+| P1-007 | Ume 015, XW-092 | [SRC-0013 975–1250 s](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/KAYA_RINHA/GKM_KAYA_RINHA_PERCEPTUAL_ADJUDICATION_20261125.md#L51) |
+
+## The eleven earlier character claims
+
+Nine rows carry M1 recommendations about rendition or interval. A single recommendation can point to several character packages. Its appearance in each package does not supply several listeners. The café encounter uses a predecessor decision. The remaining Kotone entry has targeted receiving decisions for its seven existing clauses. Those clauses can be consulted separately when a reading turns on a response, delivery or edition. This distinction prevents a routing recommendation from acquiring the authority of a new empirical finding.
+
+| December target | Recording or retained source | Authority carried forward |
+| --- | --- | --- |
+| AV-CARBON-RIN-001 | SRC-0060 | [PROP-0022 · Earlier café-scene decision](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/GKM_CARBON_PROPAGATION_REGISTER.tsv#L22) |
+| AV-CARBON-TSB-001 | SRC-0028 | [PROP-0023 · M1 rendition or interval recommendation](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/GKM_CARBON_PROPAGATION_REGISTER.tsv#L23) |
+| AV-CARBON-TSB-002 | SRC-0028 | [PROP-0024 · M1 rendition or interval recommendation](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/GKM_CARBON_PROPAGATION_REGISTER.tsv#L24) |
+| AV-CARBON-TSB-003 | SRC-0028 | [PROP-0025 · M1 rendition or interval recommendation](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/GKM_CARBON_PROPAGATION_REGISTER.tsv#L25) |
+| AV-CARBON-KOT-001 | SRC-0025 SRC-0100 | [PROP-0027 · M1 rendition or interval recommendation](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/GKM_CARBON_PROPAGATION_REGISTER.tsv#L27) |
+| AV-CARBON-SEN-001 | SRC-0026 | [PROP-0028 · M1 rendition or interval recommendation](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/GKM_CARBON_PROPAGATION_REGISTER.tsv#L28) |
+| AV-CARBON-E030-001 | SRC-0054 SRC-0055 | [PROP-0029 · M1 rendition or interval recommendation](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/GKM_CARBON_PROPAGATION_REGISTER.tsv#L29) |
+| AV-CARBON-E028-001 | SRC-0049 SRC-0051 | [PROP-0030 · M1 rendition or interval recommendation](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/GKM_CARBON_PROPAGATION_REGISTER.tsv#L30) |
+| AV-DIA-SAKI-007 | SRC-0094 | [PROP-0034 · M1 rendition or interval recommendation](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/GKM_CARBON_PROPAGATION_REGISTER.tsv#L34) |
+| AV-CARBON-U1-001 | SRC-0095 | [PROP-0035 · M1 rendition or interval recommendation](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/GKM_CARBON_PROPAGATION_REGISTER.tsv#L35) |
+| AV-CARBON-KOT-002 | SRC-0001 SRC-0002 SRC-0024 SRC-0025 | [PROP-0036 · Targeted receiving for seven existing clauses](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/GKM_CARBON_PROPAGATION_REGISTER.tsv#L36) |
+
+The café decision keeps the warm accompaniment through the reply resisting an easy repair analogy at SRC-0060, 123–171 s. The claim register gives this entry zero replayed clauses in the later overlay. Kotone’s *Garakuta Road* choice-scene acquisition remains specific to that absent scene. Listening to an existing edition cannot recover a missing choice. [Café passage in Misuzu’s character package](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/11_HATAYA_MISUZU/GKM_MISUZU_CARBON_CHARACTER_RECONCILIATION_20261125.md#L26) · [Remaining evidence by question](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_CARBON_RESIDUAL_EVIDENCE_REGISTER.md)
+
+## Kanae’s four revision-88 targets and two debut objects
+
+| Target | What carries forward | Recording and inspection record |
+| --- | --- | --- |
+| AV-HKNE-R88-01 | The embedded Dear 009 assessment performance of *初* and the separately identified full-stage control. Their costumes and camera coverage belong to their respective editions. | [Recorded witness](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/14_HIWATARI_KANAE/GKM_KANAE_EVIDENCE_AND_INSPECTION.md#L35) |
+| AV-HKNE-R88-02 | The reaction underscore in SRC-0059, the pre-stage breaths, and the separately identified solo-stage and illustrated releases. The precise original demo master remains open. | [Recorded witness](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/14_HIWATARI_KANAE/GKM_KANAE_EVIDENCE_AND_INSPECTION.md#L36) |
+| AV-HKNE-R88-03 | The spoken and printed forms and the separately credited ending. The specific capture establishes its own player-name rendering. | [Recorded witness](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/14_HIWATARI_KANAE/GKM_KANAE_EVIDENCE_AND_INSPECTION.md#L37) |
+| AV-HKNE-R88-04 | Kanae declines to hum China’s *Wonder Scale* on the walk and accepts singing it inwardly. Later, working as a stand-in, she is asked to sing anything for the sound check. Under the lights she sings the opening words of *初*. The mirror and run remain separate observed passages. | [Recorded witness](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/14_HIWATARI_KANAE/GKM_KANAE_EVIDENCE_AND_INSPECTION.md#L38) |
+| AV-HKNE-DEBUT-STEP1 | The Dear 001–010 and ending upload at SRC-0023. The retained compact copy has its own audio and picture encoding. | [Recorded witness](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/14_HIWATARI_KANAE/GKM_KANAE_EVIDENCE_AND_INSPECTION.md#L53) |
+| AV-HKNE-DEBUT-HAJIME | The full standalone 3D *初* at SRC-0127, a control distinct from the performance embedded in Dear 009. | [Recorded witness](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/5682f43bd55cf43b4a81dfbf02f469c901830743/series/gakuen-idolmaster/05_AUDIOVISUAL_ANALYSIS/14_HIWATARI_KANAE/GKM_KANAE_EVIDENCE_AND_INSPECTION.md#L57) |
+
+The reuse list grants no native B/D gameplay display or threshold evidence. Kanae’s first original, *メタモルフォーゼ*, also has its own recorded editions. What a specific preview sounds like and what a printed lyric says remain separate questions. [Kanae’s integrated audiovisual reading](14_HIWATARI_KANAE/GKM_KANAE_INTEGRATED_AUDIOVISUAL_READING.md) · [Current source and request routing](../04_CUMULATIVE_LEDGERS_AND_INDICES/GKM_SOURCE_LOCK_13_AVAILABILITY_AND_REQUEST_ROUTING_20261206.md)

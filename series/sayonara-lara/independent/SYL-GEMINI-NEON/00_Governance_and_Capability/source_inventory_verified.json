@@ -1,0 +1,2660 @@
+[
+  {
+    "episode": "E01",
+    "mkv_filename": "[SubsPlease] Sayonara Lara - 01 (1080p) [B35CE9B2].mkv",
+    "mkv_size": 1462635767,
+    "mkv_sha256": "f4bc51d0e46b8d639b146595131865ab17eca0eb346d0d09254f5ac81994ce4a",
+    "mkv_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24000/1001",
+          "avg_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.120000",
+          "tags": {
+            "language": "eng",
+            "title": "English subs"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 4,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "start_time": "0.000000",
+        "duration": "1439.985000",
+        "size": "1462635767"
+      }
+    },
+    "abema_srt_filename": "さよならララ.S01E01.人魚姫ララ.WEBRip.ABEMA.ja[cc].srt",
+    "abema_srt_size": 23278,
+    "abema_srt_sha256": "a8a13399f6d59fbf147bee4fb7b7cc4fb2227b002edb5159c2f9f3d27452222b",
+    "aligned_srt_sha256": "ad180a9d860d7b97388d0d4e12727da1a7dc5d9df29799faf0ea2327d358d22b",
+    "aligned_ass_sha256": "2236805a2def68fd24634d068b4fe44f6c0667e0a0054035f4a668f3d4948d71",
+    "en_ass_sha256": "4b02052ebd5f791b8ae28a4e082a79f67deaa5899ebebf5abe9fd461ac489938",
+    "flac_sha256": "b8d55af9b59add964b590f874244cbbfad71ffea906bdf19a975f3c743e97a62",
+    "flac_duration": "1439.985488",
+    "bundle_zip_sha256": "360af8d669908916e73195292cbd1d0578ba625479af99e65af04c42de4adf52",
+    "dialogue_index_csv_sha256": "1ca37a1e7986328411a69943889576d5688075cc6d8bd9fef18cff1ca43bd67a",
+    "manifest_csv_sha256": "85ce95f89bc338ba76ada9f7acd61e0423e3f1274510c591e8df856ced346cfd",
+    "register_lock_matches": {
+      "zip": true,
+      "flac": true,
+      "ass": true,
+      "dial": true,
+      "man": true
+    },
+    "all_register_locks_match": true,
+    "abema_cue_count": 323,
+    "aligned_cue_count": 323,
+    "abema_vs_aligned_text_identical": true,
+    "abema_vs_aligned_text_diff_count": 0,
+    "abema_to_aligned_start_offsets_s": [
+      -0.153
+    ]
+  },
+  {
+    "episode": "E02",
+    "mkv_filename": "[SubsPlease] Sayonara Lara - 02 (1080p) [6BA90D3E].mkv",
+    "mkv_size": 1468887225,
+    "mkv_sha256": "6308fb116cb1fe01878710907a4c931b2f7d692fe2d3d28d982d2a27aeac5c29",
+    "mkv_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24000/1001",
+          "avg_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "eng",
+            "title": "English subs"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 4,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "start_time": "0.000000",
+        "duration": "1440.125000",
+        "size": "1468887225"
+      }
+    },
+    "abema_srt_filename": "さよならララ.S01E02.滋賀を走る.WEBRip.ABEMA.ja[cc].srt",
+    "abema_srt_size": 23100,
+    "abema_srt_sha256": "7c17e28a9ff74ff6aca7affa694e4d94eb23539454858fc547fdd5a1e2b504ae",
+    "aligned_srt_sha256": "1759a7a638a1a57f0ab05e4cc0abf8fc46b51d8696b460a15320c0679c31ffc2",
+    "aligned_ass_sha256": "48cd5cda7c6a7f4456c79cca2220caa18615508c08de2e0194c97790cbbdc2b1",
+    "en_ass_sha256": "c403b7923362856bad67026016a335c4a041ac8fb90290f653baf17d81785635",
+    "flac_sha256": "042ba859c48be4a161692b8ea739c018cbd8422505f98e0d04bc75cd5dc474c9",
+    "flac_duration": "1440.124807",
+    "bundle_zip_sha256": "a3f4a8622b40dea230dc3e31a18a4961f48fb0b25e24f231ed03f22be8d865ab",
+    "dialogue_index_csv_sha256": "7b0770fb8260e5929410767d2f2b9545eb734a5d5030849bf9a94438c49119c5",
+    "manifest_csv_sha256": "bc6c8df5c2fc09da3cbe1ae1b809111396a1406c257905f20acaf53626eb6752",
+    "register_lock_matches": {
+      "zip": true,
+      "flac": true,
+      "ass": true,
+      "dial": true,
+      "man": true
+    },
+    "all_register_locks_match": true,
+    "abema_cue_count": 327,
+    "aligned_cue_count": 327,
+    "abema_vs_aligned_text_identical": true,
+    "abema_vs_aligned_text_diff_count": 0,
+    "abema_to_aligned_start_offsets_s": [
+      -0.174
+    ]
+  },
+  {
+    "episode": "E03",
+    "mkv_filename": "[SubsPlease] Sayonara Lara - 03 (1080p) [BDA70D82].mkv",
+    "mkv_size": 1465768257,
+    "mkv_sha256": "550619acdee2e0fdb8378a8591a4cb7cd25ff8aaa19efef43b4683560b0bd74e",
+    "mkv_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24000/1001",
+          "avg_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "eng",
+            "title": "English subs"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 4,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "start_time": "0.000000",
+        "duration": "1440.078000",
+        "size": "1465768257"
+      }
+    },
+    "abema_srt_filename": "さよならララ.S01E03.目、そらしたら負け.WEBRip.ABEMA.ja[cc].srt",
+    "abema_srt_size": 28115,
+    "abema_srt_sha256": "af81186195387ef10c2b1ff0c35cfa407dcd94ecba4f3230e3925a99e0200b29",
+    "aligned_srt_sha256": "9d3623345f31e36af3479b6f8198097394a45199fe1a4cdba26f21777b380b5a",
+    "aligned_ass_sha256": "8349afb4a02019c2a1828c840c640aa9451624e47d6a73120ad056e2acd7631f",
+    "en_ass_sha256": "5d40ca1e33b3526f7c5ee5d66d061a9ee9cbb70622de706cf0f4efdbaf131cad",
+    "flac_sha256": "be817d18049abc503b92eb57184597ade42cf1ad02e04b0269856a5dc3f1073e",
+    "flac_duration": "1440.078367",
+    "bundle_zip_sha256": "e05c3a5597d4c8852259bf59182e90141f170f1baf210babd588377baebaed11",
+    "dialogue_index_csv_sha256": "5aba77d301e0b8c05d1ddb3dac192de0ffe015aec39e36320db0cd83e2b99a19",
+    "manifest_csv_sha256": "fbbcc8473f38cbb51c02ec1f6da96391eb1fd69c33e67b20b98370533bf457f7",
+    "register_lock_matches": {
+      "zip": true,
+      "flac": true,
+      "ass": true,
+      "dial": true,
+      "man": true
+    },
+    "all_register_locks_match": true,
+    "abema_cue_count": 399,
+    "aligned_cue_count": 399,
+    "abema_vs_aligned_text_identical": true,
+    "abema_vs_aligned_text_diff_count": 0,
+    "abema_to_aligned_start_offsets_s": [
+      -0.219
+    ]
+  },
+  {
+    "episode": "E04",
+    "mkv_filename": "[SubsPlease] Sayonara Lara - 04 (1080p) [FC189C9E].mkv",
+    "mkv_size": 1469615448,
+    "mkv_sha256": "5b1fa5957ebc58e172c397b5ec29ae86577e0bda31c7d2822b7910d63afd3101",
+    "mkv_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24000/1001",
+          "avg_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "eng",
+            "title": "English subs"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 4,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 17,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 18,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 19,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 20,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "start_time": "0.000000",
+        "duration": "1440.078000",
+        "size": "1469615448"
+      }
+    },
+    "abema_srt_filename": "さよならララ.S01E04.姫と王子.WEBRip.ABEMA.ja[cc].srt",
+    "abema_srt_size": 29602,
+    "abema_srt_sha256": "ea582af23ee47b24f88ae867753988b54354457ba1f85670e6e985d3d7f08fde",
+    "aligned_srt_sha256": "721eb2b91c313c6cff2d36d5d2eed8d78caa9c574d46a80e3202f1e70aa1f994",
+    "aligned_ass_sha256": "01a9cdef73ced5715d1c1e1ed78682a177a12f8672bf060b7001575f9baf2591",
+    "en_ass_sha256": "f2da3fc26f3bb002417486432d4ae53972e497da7254e160cb3d0c8993662d63",
+    "flac_sha256": "c95e3b4846ec073228fa279faf79968118c59f821d9d2d23b2fa3d1ff0ddeca4",
+    "flac_duration": "1440.078367",
+    "bundle_zip_sha256": "c90d72e82425618a0100f1aa10f17e879715633a0cd70340cfb935e2e6603607",
+    "dialogue_index_csv_sha256": "ffed7a5a38fda992228a8df4be9c8e9ef4b9765e7c9ca98b0ac318d012957bf7",
+    "manifest_csv_sha256": "20ebc1efb34fb116d50e015ecce0c523d124b605ee4fd9f8c89b4ea1acfa608b",
+    "register_lock_matches": {
+      "zip": true,
+      "flac": true,
+      "ass": true,
+      "dial": true,
+      "man": true
+    },
+    "all_register_locks_match": true,
+    "abema_cue_count": 416,
+    "aligned_cue_count": 416,
+    "abema_vs_aligned_text_identical": true,
+    "abema_vs_aligned_text_diff_count": 0,
+    "abema_to_aligned_start_offsets_s": [
+      -0.174
+    ]
+  },
+  {
+    "episode": "E05",
+    "mkv_filename": "[SubsPlease] Sayonara Lara - 05 (1080p) [AAA4ECFF].mkv",
+    "mkv_size": 1468826862,
+    "mkv_sha256": "b71238b70c92e4bc083abc643d5a094665863e0e5c750a7cab28aa179474b9b3",
+    "mkv_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24000/1001",
+          "avg_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "eng",
+            "title": "English subs"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 4,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 17,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 18,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 19,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 20,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "start_time": "0.000000",
+        "duration": "1440.032000",
+        "size": "1468826862"
+      }
+    },
+    "abema_srt_filename": "さよならララ.S01E05.ケーキのためなら死ねます！.WEBRip.ABEMA.ja[cc].srt",
+    "abema_srt_size": 24122,
+    "abema_srt_sha256": "d9eda28cb6438a8721f4f1eb6ad5e0b492a72e5b61ffcd72a3a9ee46c61336f6",
+    "aligned_srt_sha256": "b81ddb0cca83af9bf0d4bd4e5484db1345d38dc10e8d328efab76c1a529937c7",
+    "aligned_ass_sha256": "1398117cfc95be5668390652aa891dd8ec7340c5c7dd098acd63ca5fe5782e66",
+    "en_ass_sha256": "e2d0380946a66e85e80fa38a77080aadb4323c3c0288f7584a4db726d744cd5c",
+    "flac_sha256": "1fe13ac357aad685db69b4f4925f27ce587b025948e5dcb74679d9dbf918d9fe",
+    "flac_duration": "1440.031927",
+    "bundle_zip_sha256": "5bd9f41c483c7860d07adc7248ff1c1c5a0b9ca07029b9a75cf176269d45b5c2",
+    "dialogue_index_csv_sha256": "92cf196c4ab466702d25bff8af37987c264c45ba58c2c5dc858f4e162abce470",
+    "manifest_csv_sha256": "ca9a7e8a4bd6f41c3588a7402988da087f5e9a1ea087080c11a02f3657537d25",
+    "register_lock_matches": {
+      "zip": true,
+      "flac": true,
+      "ass": true,
+      "dial": true,
+      "man": true
+    },
+    "all_register_locks_match": true,
+    "abema_cue_count": 338,
+    "aligned_cue_count": 338,
+    "abema_vs_aligned_text_identical": true,
+    "abema_vs_aligned_text_diff_count": 0,
+    "abema_to_aligned_start_offsets_s": [
+      -0.118
+    ]
+  },
+  {
+    "episode": "E06",
+    "mkv_filename": "[SubsPlease] Sayonara Lara - 06 (1080p) [48A6E3AB].mkv",
+    "mkv_size": 1467108420,
+    "mkv_sha256": "8d86a4b8ed31e0cdcd5051d50ebc95352b49f3ca2eba6188938e9965e8f79be6",
+    "mkv_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24000/1001",
+          "avg_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "eng",
+            "title": "English subs"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 4,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 17,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 18,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 19,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 20,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 21,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 22,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "start_time": "0.000000",
+        "duration": "1440.032000",
+        "size": "1467108420"
+      }
+    },
+    "abema_srt_filename": "さよならララ.S01E06.わたしを照らす光.WEBRip.ABEMA.ja[cc].srt",
+    "abema_srt_size": 20277,
+    "abema_srt_sha256": "f3b5f1c116bc22adb8948607cc8b6fc6a0e9da8b3f2d18964f789fee5cd68ab1",
+    "aligned_srt_sha256": "fb8210175c58d2a7d549e02c2c9ea24834b80c31521d103929f39ce189935b36",
+    "aligned_ass_sha256": "fed4e8b4c9b7f116b0eaa7c55b12d2b4d5ff8e698eca38116475e35b5aaec32b",
+    "en_ass_sha256": "c1d8bd729aaac8ddec7032ed47d5afe69cbd25f41abe99dce1d03ceb47840251",
+    "flac_sha256": "6661c8c737c76c529d71ab184086a36a25ca2b5aaca1d40b954b2ff68c1ea33f",
+    "flac_duration": "1440.031927",
+    "bundle_zip_sha256": "63c1fa708706e154dd948eadd63cae9488d9128081fd24e4d1c5375ab4f3c0a7",
+    "dialogue_index_csv_sha256": "84400523d81c13436dd94d5d32aedcdf1c70cc5b5e493273a0169c544b38589a",
+    "manifest_csv_sha256": "455996004c969a8302ec3517453cb9ef67730f027a704f0cb6eca6f02e716bd9",
+    "register_lock_matches": {
+      "zip": true,
+      "flac": true,
+      "ass": true,
+      "dial": true,
+      "man": true
+    },
+    "all_register_locks_match": true,
+    "abema_cue_count": 279,
+    "aligned_cue_count": 279,
+    "abema_vs_aligned_text_identical": true,
+    "abema_vs_aligned_text_diff_count": 0,
+    "abema_to_aligned_start_offsets_s": [
+      -0.123
+    ]
+  },
+  {
+    "episode": "E07",
+    "mkv_filename": "[SubsPlease] Sayonara Lara - 07 (1080p) [584CBF7E].mkv",
+    "mkv_size": 1467944932,
+    "mkv_sha256": "6ea96fb0a56a5591aa4f3e6d6e3a7bc2c674bcb77a07269d2d746bf4cfddae27",
+    "mkv_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24000/1001",
+          "avg_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "eng",
+            "title": "English subs"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 4,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "start_time": "0.000000",
+        "duration": "1440.250000",
+        "size": "1467944932"
+      }
+    },
+    "abema_srt_filename": "さよならララ.S01E07.土曜の10時、びわ湖テラスで.WEBRip.ABEMA.ja[cc].srt",
+    "abema_srt_size": 22039,
+    "abema_srt_sha256": "b9ab25e8164b6083df30fa29437eff9c13a38b435a61bbd0ab0bc546cb80c361",
+    "aligned_srt_sha256": "2aed6064f2c1247e801199fcda4eca9337652a0f9d25dd876fca50cb76c85ee0",
+    "aligned_ass_sha256": "a17d32158a21b561adcaa7b5030790b46b1366b7408b8edca0b8742d6fac0771",
+    "en_ass_sha256": "ba404365c87acfcbf1c8ceab22e2f8031bda4ac5fba9bbefd0e963e82f791bea",
+    "flac_sha256": "ea43ca74c14a3d12c9105101f4957405361e1eb9110d505fc8f61a0da5bca329",
+    "flac_duration": "1440.124807",
+    "bundle_zip_sha256": "ca53b3dd7f05e773a0e22e53dd8a3c07fb396e2c332cfc2c375b46b7b2552cfc",
+    "dialogue_index_csv_sha256": "12deb4e3c3ee238685b191f9db0caea9167bc4c264e169dd60aee6a6c8642422",
+    "manifest_csv_sha256": "aa8d956b170f8dfd08b036df3557df3152349ba198f8bef8f0858b14a4e2992c",
+    "register_lock_matches": {
+      "zip": true,
+      "flac": true,
+      "ass": true,
+      "dial": true,
+      "man": true
+    },
+    "all_register_locks_match": true,
+    "abema_cue_count": 323,
+    "aligned_cue_count": 323,
+    "abema_vs_aligned_text_identical": true,
+    "abema_vs_aligned_text_diff_count": 0,
+    "abema_to_aligned_start_offsets_s": [
+      -0.287
+    ]
+  },
+  {
+    "episode": "E08",
+    "mkv_filename": "[SubsPlease] Sayonara Lara - 08 (1080p) [B6C8BA30].mkv",
+    "mkv_size": 1461992856,
+    "mkv_sha256": "85f9a8dcb0c73bbbe0cf1d1275a4f136ba595b596986c8fa2009721de6b7de0b",
+    "mkv_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24000/1001",
+          "avg_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "eng",
+            "title": "English subs"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 4,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "start_time": "0.000000",
+        "duration": "1440.125000",
+        "size": "1461992856"
+      }
+    },
+    "abema_srt_filename": "さよならララ.S01E08.決勝戦の夜.WEBRip.ABEMA.ja[cc].srt",
+    "abema_srt_size": 23273,
+    "abema_srt_sha256": "f4686f25f4afb17df001cda4ee239d09f0ddc3f84fee0fd87a653b5efb586c89",
+    "aligned_srt_sha256": "69129c6637fe949c4b7fee74dc9f16edc20481646ff56889280d701ce952f020",
+    "aligned_ass_sha256": "6d1640c1798a7c9f9b7002bcd636cddfac162f4facbd702977c838165c0599c1",
+    "en_ass_sha256": "9bb22ae099c77b13ed3d9206481e90d151030e76ff1f6bdb6a78203d725b9a3c",
+    "flac_sha256": "e87d3f7ed201d0f4adecbf136a02b1f1a5348dc4228f3a1b33e2f458c5178c76",
+    "flac_duration": "1440.124807",
+    "bundle_zip_sha256": "0d5f753ec390dfcbaddf5b9d0fb5bdd5fa6e7abf1f6413f861718eba22e6d69b",
+    "dialogue_index_csv_sha256": "87861e6236d0a0a3fea49a4bd89f21e7a07e5cc99c5e1b58681064bbdcd2eb73",
+    "manifest_csv_sha256": "bc095a21fac6960a197077d54c49a8ad340c0c80b5c1f0c95cfd1aa343b04825",
+    "register_lock_matches": {
+      "zip": true,
+      "flac": true,
+      "ass": true,
+      "dial": true,
+      "man": true
+    },
+    "all_register_locks_match": true,
+    "abema_cue_count": 336,
+    "aligned_cue_count": 336,
+    "abema_vs_aligned_text_identical": true,
+    "abema_vs_aligned_text_diff_count": 0,
+    "abema_to_aligned_start_offsets_s": [
+      -0.121
+    ]
+  },
+  {
+    "episode": "E09",
+    "mkv_filename": "[SubsPlease] Sayonara Lara - 09 (1080p) [32419239].mkv",
+    "mkv_size": 1467893220,
+    "mkv_sha256": "908660bd817f507940a3995164bfeb769ba732a747c7483787c3d77aae1e1541",
+    "mkv_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24000/1001",
+          "avg_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "eng",
+            "title": "English subs"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 4,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "start_time": "0.000000",
+        "duration": "1440.250000",
+        "size": "1467893220"
+      }
+    },
+    "abema_srt_filename": "さよならララ.S01E09.本当の愛.WEBRip.ABEMA.ja[cc].srt",
+    "abema_srt_size": 22925,
+    "abema_srt_sha256": "cd27d6175ebab9759149b2d3e85c06f8ad4844ab3a3ccfa66b8e8ac83a0a3923",
+    "aligned_srt_sha256": "d77e163c5c23032b9416ccfed4c60d471c526b8a403608c3f66758032365a817",
+    "aligned_ass_sha256": "16d974acdc671e6e861da0ffa4e3b23c92642dce3cbb98c0c367ad603cb4ac4f",
+    "en_ass_sha256": "aec07171ce09ed2167e4bae385cd0762010509415390ad734623d8561c9d0d91",
+    "flac_sha256": "366c330f177823842e172c5b5e52158383b39978fccb9c915d08e3d0fa8ee6a9",
+    "flac_duration": "1440.078367",
+    "bundle_zip_sha256": "8b615617d7b427adbb437f5f3cf9b5afab9dba20accffe5f39a876fff5af1bb4",
+    "dialogue_index_csv_sha256": "db5bda496a0bb56bb660d102d3a853eaea0712b25f7cb761b33db0df9ce298fd",
+    "manifest_csv_sha256": "462bbf2b7f435dc3790cb66dfeabf67d4848305ba21d941b68aa017b9567a39d",
+    "register_lock_matches": {
+      "zip": true,
+      "flac": true,
+      "ass": true,
+      "dial": true,
+      "man": true
+    },
+    "all_register_locks_match": true,
+    "abema_cue_count": 320,
+    "aligned_cue_count": 320,
+    "abema_vs_aligned_text_identical": true,
+    "abema_vs_aligned_text_diff_count": 0,
+    "abema_to_aligned_start_offsets_s": [
+      -0.125
+    ]
+  },
+  {
+    "episode": "E10",
+    "mkv_filename": "[SubsPlease] Sayonara Lara - 10 (1080p) [4D5D30D1].mkv",
+    "mkv_size": 1462036532,
+    "mkv_sha256": "6a8ac4b059a5b2b510fb2152a313335c27032dc0deda42dcc390e9f76682aede",
+    "mkv_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24000/1001",
+          "avg_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "eng",
+            "title": "English subs"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 4,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 17,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 18,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 19,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 20,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "start_time": "0.000000",
+        "duration": "1440.125000",
+        "size": "1462036532"
+      }
+    },
+    "abema_srt_filename": "さよならララ.S01E10.刃を持ったプリンセス.WEBRip.ABEMA.ja[cc].srt",
+    "abema_srt_size": 24531,
+    "abema_srt_sha256": "948ce693a19fafc9c0adabd9e964883fe89399a0b00e49d0c528e9881a022b76",
+    "aligned_srt_sha256": "9fc2b60e8907c532947de357a3e3873cf39b5847d858d4fcdc6b238ff2dde8a3",
+    "aligned_ass_sha256": "62788856d4c2e80f54b5b1a26baf9fe69f114a70f742ecfb4544884104c8ba1c",
+    "en_ass_sha256": "e15d4f31d2c2c816d21c2e4b1b79ec4e3cfa244654d1b0ec317b6842aca09618",
+    "flac_sha256": "cabe2420e0718de1c24ee869dd89ac76f1e43534db84e32cf3c963401e865acb",
+    "flac_duration": "1440.124807",
+    "bundle_zip_sha256": "df74d01d2c28732fd5011f4305fdba8543734bf3fab425ad30b002bc74e54312",
+    "dialogue_index_csv_sha256": "34b2a8d9f1326f3cd649a0902b514baec352211dace71f9982564dcde6201c04",
+    "manifest_csv_sha256": "0139923e7615ec7d1ed0d70fc1623ab0c3efcc169765487846f4574809e42186",
+    "register_lock_matches": {
+      "zip": true,
+      "flac": true,
+      "ass": true,
+      "dial": true,
+      "man": true
+    },
+    "all_register_locks_match": true,
+    "abema_cue_count": 341,
+    "aligned_cue_count": 341,
+    "abema_vs_aligned_text_identical": true,
+    "abema_vs_aligned_text_diff_count": 0,
+    "abema_to_aligned_start_offsets_s": [
+      -0.139
+    ]
+  },
+  {
+    "episode": "E11",
+    "mkv_filename": "[SubsPlease] Sayonara Lara - 11 (1080p) [D783C7EA].mkv",
+    "mkv_size": 1466359434,
+    "mkv_sha256": "0a73016906b2e89ea50fb712b39d4bdb6585e7ecd1aca64a9fd771a9ace34607",
+    "mkv_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24000/1001",
+          "avg_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "eng",
+            "title": "English subs"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 4,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "start_time": "0.000000",
+        "duration": "1440.250000",
+        "size": "1466359434"
+      }
+    },
+    "abema_srt_filename": "さよならララ.S01E11.魔女グレイス.WEBRip.ABEMA.ja[cc].srt",
+    "abema_srt_size": 24449,
+    "abema_srt_sha256": "d2103c9eda157f34ad74a6cf16831380d0b3a4558468618e702c49422f570f08",
+    "aligned_srt_sha256": "feb1bac2237d64e5d76743866f6950a58c70f8b097a1369e1702658a46437fe4",
+    "aligned_ass_sha256": "7472a853b65a35c6669cec114fe3de9f0c92eb8a0e7cb9991a8e3fde3b6604fb",
+    "en_ass_sha256": "674614bfb3e0093aba376a622bd4ea5808e4c2e6b948485a130913ff79e0028f",
+    "flac_sha256": "2e629ce2c72c8582e879b3efaa16c81738b6920201f7deb143b08827e8290be5",
+    "flac_duration": "1440.124807",
+    "bundle_zip_sha256": "0620ef2106bee77ca1526e8af096400d754cfd36c29300a9336c5e6eed512409",
+    "dialogue_index_csv_sha256": "d15f13063ebe3c2633070f0749eb574dafff09c46220177238aec9459f012bb8",
+    "manifest_csv_sha256": "06f771ff8b5ce78c7ae51953f94e237d192f30941ff6c0e79a16ecd07e2b9fc6",
+    "register_lock_matches": {
+      "zip": true,
+      "flac": true,
+      "ass": true,
+      "dial": true,
+      "man": true
+    },
+    "all_register_locks_match": true,
+    "abema_cue_count": 330,
+    "aligned_cue_count": 330,
+    "abema_vs_aligned_text_identical": true,
+    "abema_vs_aligned_text_diff_count": 0,
+    "abema_to_aligned_start_offsets_s": [
+      -0.123
+    ]
+  },
+  {
+    "episode": "E12",
+    "mkv_filename": "[SubsPlease] Sayonara Lara - 12 (1080p) [47938DD3].mkv",
+    "mkv_size": 1468460943,
+    "mkv_sha256": "1826d544f556931f5b59a45b531f639b201d396ae91a719ec565d3d5ca81832b",
+    "mkv_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "r_frame_rate": "24000/1001",
+          "avg_frame_rate": "24000/1001",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 1,
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "44100",
+          "channels": 2,
+          "channel_layout": "stereo",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "jpn"
+          }
+        },
+        {
+          "index": 2,
+          "codec_name": "ass",
+          "codec_type": "subtitle",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {
+            "language": "eng",
+            "title": "English subs"
+          }
+        },
+        {
+          "index": 3,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 4,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 5,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 6,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 7,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 8,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 9,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 10,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 11,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 12,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 13,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 14,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 15,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        },
+        {
+          "index": 16,
+          "codec_name": "ttf",
+          "codec_type": "attachment",
+          "r_frame_rate": "0/0",
+          "avg_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "tags": {}
+        }
+      ],
+      "format": {
+        "format_name": "matroska,webm",
+        "start_time": "0.000000",
+        "duration": "1440.125000",
+        "size": "1468460943"
+      }
+    },
+    "abema_srt_filename": "さよならララ.S01E12.さよならララ.WEBRip.ABEMA.ja[cc].srt",
+    "abema_srt_size": 25790,
+    "abema_srt_sha256": "6b627aa81448778527ff194a27cd3532ff28a236afe6d4006f2ac816b7c0a2e6",
+    "aligned_srt_sha256": "99af5a75f56f3decc526c52fb885f761dbf436d67c6a8d2d94703e0811e3f6b3",
+    "aligned_ass_sha256": "ad1dd27e74c699c1d53a79f3421e6d1b4efbcd079054b044608c107310334eb9",
+    "en_ass_sha256": "22d9bcb4131bcad357b7941ecc980de0cd27ad2d293453e059f3388d57e06cd2",
+    "flac_sha256": "171f209316e069ec0743d8b1de829d553204b0b9c6ae4101f09fea24d6c56fc3",
+    "flac_duration": "1440.124807",
+    "bundle_zip_sha256": "24290a642d5a43c498297838420b019d7627f2a0aa6b011b9c40f8ab92004433",
+    "dialogue_index_csv_sha256": "3dd212862f09e30a37e53514070cd5bb294e26d8dea942ff582a0e5785f5f79c",
+    "manifest_csv_sha256": "c1a17bbe495e1a97e4a9b700d29c1de7b29c3a2839231db02f9d5ea2b9580b45",
+    "register_lock_matches": {
+      "zip": true,
+      "flac": true,
+      "ass": true,
+      "dial": true,
+      "man": true
+    },
+    "all_register_locks_match": true,
+    "abema_cue_count": 376,
+    "aligned_cue_count": 376,
+    "abema_vs_aligned_text_identical": true,
+    "abema_vs_aligned_text_diff_count": 0,
+    "abema_to_aligned_start_offsets_s": [
+      -0.137
+    ]
+  }
+]

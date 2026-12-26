@@ -1,0 +1,947 @@
+{
+  "schema": "syl-gemini-neon-publication-manifest/1",
+  "run_id": "SYL-GEMINI-NEON",
+  "series": "sayonara-lara",
+  "project_root": "series/sayonara-lara/",
+  "publication_envelope": "series/sayonara-lara/independent/SYL-GEMINI-NEON/",
+  "canonical_entrypoint": "series/sayonara-lara/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "audit_basis_commit": "0b4946733f1fafdf009e85b3d6b41b48ed8df615",
+  "published_branch_base_commit": "6fb706ee3b5abb885409de0768e2ded7cde8b517",
+  "source_boundary": "Japanese-language TV anime Sayonara Lara (E01-E12, 17,281.455 s, 4,108 ABEMA JA CC cues)",
+  "staged_at_utc": "2026-12-16T18:43:32Z",
+  "authority_notice": {
+    "status": "draft_noncurrent",
+    "authority_generation": "SYL-GEMINI-NEON",
+    "supersedes": [],
+    "superseded_by": [],
+    "do_not_use_as_current_authority": true,
+    "do_not_use_as_literary_evidence": true,
+    "canonical_main_modified": false,
+    "pac_trih_grades_published": false
+  },
+  "summary_counts": {
+    "deliverables_staged_excluding_manifest": 101,
+    "total_staged_files_including_manifest": 102,
+    "total_published_deliverable_bytes": 5611481,
+    "episodes_audited": 12,
+    "canonical_claims_reconciled": 62,
+    "claims_strengthened": 37,
+    "claims_hybrid_strengthen_revise": 8,
+    "claims_revised": 17,
+    "scene_level_rejects": 4,
+    "new_findings_logged": 100,
+    "subtitle_divergence_groups_audited": 80,
+    "longitudinal_ledger_rows": 849
+  },
+  "files": [
+    {
+      "relative_path": "00_Governance_and_Capability/AUDIT_EXECUTION_MANIFEST.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/00_Governance_and_Capability/AUDIT_EXECUTION_MANIFEST.md",
+      "private_freeze_bytes": 12136,
+      "private_freeze_sha256": "1b1028dac66b22f7d6df4bdbc677a355d614f2f47f120e8ea938e7be69c40471",
+      "published_bytes": 12180,
+      "published_sha256": "82aba44b9cc32d2625d21bd1ff1c45d8d78db0f1165e110928c1542f352891a7",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "00_Governance_and_Capability/CAPABILITY_AND_CALIBRATION_RECEIPT.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/00_Governance_and_Capability/CAPABILITY_AND_CALIBRATION_RECEIPT.md",
+      "private_freeze_bytes": 10760,
+      "private_freeze_sha256": "4e7b86b6a241df2afab15a40f4a82f351977ccc887d5232bd77773a4d0f6a956",
+      "published_bytes": 10867,
+      "published_sha256": "0da066a498efb81ae915eb86ef2fb7269435485f29b612f7a272dc70b9269b26",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "00_Governance_and_Capability/PROGRESS_AND_RECOVERY_CHECKPOINT.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/00_Governance_and_Capability/PROGRESS_AND_RECOVERY_CHECKPOINT.md",
+      "private_freeze_bytes": 8014,
+      "private_freeze_sha256": "8d041d228ca5c33f7686e3b76994a9b2a1b09e8dad6b5295423cf57bae7dba86",
+      "published_bytes": 8249,
+      "published_sha256": "acbef48e1ca1108c382fb5343f7f94289e65e7d6009f366951491253625c4f1d",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "00_Governance_and_Capability/source_inventory_verified.json",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/00_Governance_and_Capability/source_inventory_verified.json",
+      "private_freeze_bytes": 80360,
+      "private_freeze_sha256": "8ade0d6a17c57cb36cd529ff8b091b36eb4b5ae490a18c2a6e927a75d8be6941",
+      "published_bytes": 77702,
+      "published_sha256": "9dd53d46c75c39a9c41bcff6c6360285c941b6a48cb6b10809fa78ba83bc340b",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "00_Governance_and_Capability/timestamp_calibration_baseline.json",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/00_Governance_and_Capability/timestamp_calibration_baseline.json",
+      "private_freeze_bytes": 23461,
+      "private_freeze_sha256": "e9eab07ef6f552436c841bb344e769bea4e39d74f982764c1f6e1c37311f3f2f",
+      "published_bytes": 22729,
+      "published_sha256": "5e7ef7c01b03cd21d37b16306f4ff5c984a9229eadd26bd9795395a0b6e6bc40",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/CHECKPOINTS/SYL_AV_CHECKPOINT_E04.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/CHECKPOINTS/SYL_AV_CHECKPOINT_E04.md",
+      "private_freeze_bytes": 21046,
+      "private_freeze_sha256": "84a64c2d41cc10125ae15479751e9602f8cbbb8e9a886604e3a3966b4f570ace",
+      "published_bytes": 21180,
+      "published_sha256": "cdd4feaa28cb987eec87493ab61cfedfb2f4aafcf66498920d9a80435d37daed",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/CHECKPOINTS/SYL_AV_CHECKPOINT_E08.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/CHECKPOINTS/SYL_AV_CHECKPOINT_E08.md",
+      "private_freeze_bytes": 25465,
+      "private_freeze_sha256": "4c377e7df793c2b6b510dafd1ee9062948151b2294b235b028c6fd01e68d3f75",
+      "published_bytes": 25888,
+      "published_sha256": "e0a1b9b8930872df4f44507665d6c4b96ffde47937fc56d25c80a0e8191333c2",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/CHECKPOINTS/SYL_AV_CHECKPOINT_E12.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/CHECKPOINTS/SYL_AV_CHECKPOINT_E12.md",
+      "private_freeze_bytes": 14975,
+      "private_freeze_sha256": "825f1924adabbc3f25ed7891efe4afbc9036fbb2ca57e1499cd153d5cf23ca30",
+      "published_bytes": 15486,
+      "published_sha256": "9c3a2632f717cc98fa6ecda9bdd21ecf997833b864e37239be5fc6c494999d2a",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E01/SYL_AV_E01_AUDIT.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E01/SYL_AV_E01_AUDIT.md",
+      "private_freeze_bytes": 60598,
+      "private_freeze_sha256": "7231c8d750ffbbb33cb9bbb9656270cf36db0bd50cfd598d6f46a926cca4d53c",
+      "published_bytes": 60215,
+      "published_sha256": "6609caa285157e835b99c5070a4289f52397eb85f010f437d2e957c273d1438c",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E01/SYL_AV_E01_CRITICAL_REVIEW.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E01/SYL_AV_E01_CRITICAL_REVIEW.md",
+      "private_freeze_bytes": 42681,
+      "private_freeze_sha256": "056b39d78d87394b685616fadd5640b22f98e719b1dc34a5db933ba7c2cbff2c",
+      "published_bytes": 42698,
+      "published_sha256": "ad97b27dec593798828a1218364c69211244e2daacaf852669491b1f48d14c88",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E01/SYL_AV_E01_OBSERVATION_LOG_FROZEN.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E01/SYL_AV_E01_OBSERVATION_LOG_FROZEN.md",
+      "private_freeze_bytes": 39294,
+      "private_freeze_sha256": "55ed1d44abff4288012ee896ad46801bc4d6f2638683eca7b20c0851bc24a4e9",
+      "published_bytes": 39428,
+      "published_sha256": "2cd2a948555af8f88107edceab80fa102aec01a1d1ff71e3db9b2a0d94952473",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E01/SYL_AV_E01_SPEC_A_CHARACTER.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E01/SYL_AV_E01_SPEC_A_CHARACTER.md",
+      "private_freeze_bytes": 82433,
+      "private_freeze_sha256": "8e8377353ba4ddf50de5e29f055b07715b5499a7925bc88103e97d54801b08c7",
+      "published_bytes": 82481,
+      "published_sha256": "915d277af1b2c9ba8d00e7a2364a210fc2eeaeaa05b84567af27220321dd76c3",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E01/SYL_AV_E01_SPEC_B_LANGUAGE.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E01/SYL_AV_E01_SPEC_B_LANGUAGE.md",
+      "private_freeze_bytes": 52285,
+      "private_freeze_sha256": "a7349520e9e2d57e9fb5734d6bde7a8f86054bdbaeaa03173fc93c38a065f48f",
+      "published_bytes": 52514,
+      "published_sha256": "ddb7c40e4174c5cbf6f936d15fbe2d8483a47e2fe2d5bd93495bcb8e5a4202eb",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E01/SYL_AV_E01_SPEC_C_FORM.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E01/SYL_AV_E01_SPEC_C_FORM.md",
+      "private_freeze_bytes": 45991,
+      "private_freeze_sha256": "fcfcfb4d767389bb0ebea041b9061367499fbe3084cba356a0593e59963066f0",
+      "published_bytes": 46216,
+      "published_sha256": "22f130edf29502ae48806d101c8520c93dd992a7459f29acd7c8d9a05d586eba",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E02/SYL_AV_E02_AUDIT.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E02/SYL_AV_E02_AUDIT.md",
+      "private_freeze_bytes": 51513,
+      "private_freeze_sha256": "c02aa22194cf9cc83a3b22ddc98b1608c9e1102e455432d6f52fa0ed24393773",
+      "published_bytes": 51067,
+      "published_sha256": "f85034e19bc74327df130d7aab234763dc3d0f839f17c66aed5c44f5d1105035",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E02/SYL_AV_E02_CRITICAL_REVIEW.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E02/SYL_AV_E02_CRITICAL_REVIEW.md",
+      "private_freeze_bytes": 52100,
+      "private_freeze_sha256": "09e00a6392e5fa2c5ce589141262ed79a7194bcef27167c2d7868eb2a83d0dd6",
+      "published_bytes": 52106,
+      "published_sha256": "4528a761d88365d5431db8a2d05065ccaacec5c8da45f9468c45178dbf8fc70d",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E02/SYL_AV_E02_OBSERVATION_LOG_FROZEN.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E02/SYL_AV_E02_OBSERVATION_LOG_FROZEN.md",
+      "private_freeze_bytes": 32218,
+      "private_freeze_sha256": "68d213e669fd39b8e2bf470af2c70adae498c779384b3f291cd49eaba90ad89f",
+      "published_bytes": 32352,
+      "published_sha256": "5aff2870393aa22af7c4f10d2edb737b2dd336b9073030cd4c3e1add7270a17c",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E02/SYL_AV_E02_SPEC_A_CHARACTER.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E02/SYL_AV_E02_SPEC_A_CHARACTER.md",
+      "private_freeze_bytes": 71925,
+      "private_freeze_sha256": "e58e91ffbae49e01ad6b63786043e58fd0060ed697f125e26520715b9ae0b36f",
+      "published_bytes": 71973,
+      "published_sha256": "96a598f896333fe70a51cb6f2ca58ee0f13cce6b170260eff3479db8780d60d0",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E02/SYL_AV_E02_SPEC_B_LANGUAGE.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E02/SYL_AV_E02_SPEC_B_LANGUAGE.md",
+      "private_freeze_bytes": 34746,
+      "private_freeze_sha256": "3b572c1ac0463a55d04ef435e3db790cab427c209783ff848cf855bebfeb1340",
+      "published_bytes": 34975,
+      "published_sha256": "0f3a7a84edfb5fbc5ffbb5506d0db9390a35b3e922a4fb1157dbc36d2a23f8f5",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E02/SYL_AV_E02_SPEC_C_FORM.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E02/SYL_AV_E02_SPEC_C_FORM.md",
+      "private_freeze_bytes": 49366,
+      "private_freeze_sha256": "b3f71bbff6551420e6685c02278cda503f0768998ad6db8aca9bb7acbfd543fd",
+      "published_bytes": 49591,
+      "published_sha256": "625a8822089378f322bd32486927830c3dc0d02e216aee9e8f368f4bbfe853f5",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E03/SYL_AV_E03_AUDIT.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E03/SYL_AV_E03_AUDIT.md",
+      "private_freeze_bytes": 60570,
+      "private_freeze_sha256": "c3d66dc5fac00c3729b0416f35ec05795105ec20dd788c5f743fafad951756b0",
+      "published_bytes": 60054,
+      "published_sha256": "7f1807a9f0dbb73abd8cc2b63be9157a19d89e446df9f7ce926bf0c00d95b7fa",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E03/SYL_AV_E03_CRITICAL_REVIEW.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E03/SYL_AV_E03_CRITICAL_REVIEW.md",
+      "private_freeze_bytes": 49133,
+      "private_freeze_sha256": "354307455e5699036a5ec5f06a0dcc01ccf2f7902330721447d2ef7f5948602f",
+      "published_bytes": 49139,
+      "published_sha256": "3b19658e6b0bdb52ce64b62a0d555bc8767c176deb3eba3145043be654d21879",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E03/SYL_AV_E03_OBSERVATION_LOG_FROZEN.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E03/SYL_AV_E03_OBSERVATION_LOG_FROZEN.md",
+      "private_freeze_bytes": 34208,
+      "private_freeze_sha256": "81c5061d5b9e2da29c28bbd39f0d7d98523601a1128c7e8eab255d4aaa896782",
+      "published_bytes": 34315,
+      "published_sha256": "0b7db3518c97c29af98389dd2af14a94ccedbe53e34d9b573fe2700bc418e054",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E03/SYL_AV_E03_SPEC_A_CHARACTER.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E03/SYL_AV_E03_SPEC_A_CHARACTER.md",
+      "private_freeze_bytes": 73618,
+      "private_freeze_sha256": "484d282a6aec658a2833265fd6d60db55643f6388c30e5858b84e6fd94942196",
+      "published_bytes": 73842,
+      "published_sha256": "832b02733d2ff8ea09eeb57dc22fd152776859bde64f451554b001c04be51b0d",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E03/SYL_AV_E03_SPEC_B_LANGUAGE.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E03/SYL_AV_E03_SPEC_B_LANGUAGE.md",
+      "private_freeze_bytes": 59045,
+      "private_freeze_sha256": "c90a0e6f78cfbfd30f8d2b022a7c6d47bb9bfdcbfd7b18e950d4f96ede6ae9dc",
+      "published_bytes": 59082,
+      "published_sha256": "4282208826761a4f37acd717438ab4e6b664bdb5e4cd3249b7fb7ed34ea05b26",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E03/SYL_AV_E03_SPEC_C_FORM.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E03/SYL_AV_E03_SPEC_C_FORM.md",
+      "private_freeze_bytes": 49868,
+      "private_freeze_sha256": "c71b430c113ec42c5dfa9f30b65c03a9f61b5c9e7757b95f0881c5ce24b5b501",
+      "published_bytes": 50093,
+      "published_sha256": "330eea851944ffcdfe0246d891b7e43a93c01b56102d1cadc61474e095070249",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E04/SYL_AV_E04_AUDIT.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E04/SYL_AV_E04_AUDIT.md",
+      "private_freeze_bytes": 46155,
+      "private_freeze_sha256": "26a5cc3468f7c0e438b1fe335c0714fe55493cce326401cc5c6ae5d21ec94354",
+      "published_bytes": 46235,
+      "published_sha256": "4c439f21265842aa50efc5fe7e6261524a9d6281dff87a29a7cfd95e77fa43af",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E04/SYL_AV_E04_CRITICAL_REVIEW.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E04/SYL_AV_E04_CRITICAL_REVIEW.md",
+      "private_freeze_bytes": 52239,
+      "private_freeze_sha256": "5552ba078e2abd7ce7f5cdcd6bf59ea09d25202e223cac655f94a633f74ebef5",
+      "published_bytes": 52441,
+      "published_sha256": "24e1aad1311a7f63be653d5a0d8e037a3fadf64ad0f2cf00bc8bd139666dc366",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E04/SYL_AV_E04_OBSERVATION_LOG_FROZEN.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E04/SYL_AV_E04_OBSERVATION_LOG_FROZEN.md",
+      "private_freeze_bytes": 42381,
+      "private_freeze_sha256": "6f0e4e450e92458f9b3efa8ff7f0e3671045bb379b9b63d15f80d3906c30d955",
+      "published_bytes": 42488,
+      "published_sha256": "b27c4c8049d3e22085c88c0594f731bf76987992bf3e5784080d46af5a511f2c",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E04/SYL_AV_E04_SPEC_A_CHARACTER.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E04/SYL_AV_E04_SPEC_A_CHARACTER.md",
+      "private_freeze_bytes": 48838,
+      "private_freeze_sha256": "04048606c459259893b667d698f92c40d16879c10bb30325a9fe2981629fe25b",
+      "published_bytes": 48832,
+      "published_sha256": "53f50b445cbb2328717a1a70335f85e83dac91f87685533de6cf9b50fcb14113",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E04/SYL_AV_E04_SPEC_B_LANGUAGE.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E04/SYL_AV_E04_SPEC_B_LANGUAGE.md",
+      "private_freeze_bytes": 64303,
+      "private_freeze_sha256": "26c64fa8541034045e9c119ff44565096379725d29f06101b3d876ffd867ec13",
+      "published_bytes": 64323,
+      "published_sha256": "f77173aeb09db17748619fce8cd2be625fe03214f27538e6046cb1661f536272",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E04/SYL_AV_E04_SPEC_C_FORM.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E04/SYL_AV_E04_SPEC_C_FORM.md",
+      "private_freeze_bytes": 52699,
+      "private_freeze_sha256": "b0f028fdb27230f0440eba33dfb83c8e72509ef72c5b3bb27113e53fa3578b1a",
+      "published_bytes": 52690,
+      "published_sha256": "7616a7242ea432a5ec82e53f19d62a1292e763992f6d8351de2df14873972bbd",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E05/SYL_AV_E05_AUDIT.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E05/SYL_AV_E05_AUDIT.md",
+      "private_freeze_bytes": 60833,
+      "private_freeze_sha256": "14e47fbf5f68da408833a9512ac01bc679fd3e527af6632de8398a8a81dd0196",
+      "published_bytes": 59799,
+      "published_sha256": "8271d1e0106b274e645201089576b691e3ebc1523f3bc6416dd2d44d40f2b6ac",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E05/SYL_AV_E05_CRITICAL_REVIEW.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E05/SYL_AV_E05_CRITICAL_REVIEW.md",
+      "private_freeze_bytes": 62036,
+      "private_freeze_sha256": "f4dec130d7a8bf2e10d9acb8f8aa04164c31a9fe6bce62855bb6522e125daf2a",
+      "published_bytes": 62265,
+      "published_sha256": "b1baf798f5bbdc966a87ca6b624df7dfe01ce611e7883d002c60be8aecc78e7a",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E05/SYL_AV_E05_OBSERVATION_LOG_FROZEN.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E05/SYL_AV_E05_OBSERVATION_LOG_FROZEN.md",
+      "private_freeze_bytes": 40044,
+      "private_freeze_sha256": "b1df0031e0ebb14ea7458561e051a9ba8c48bcc6b8320a39c120b04c52afd65e",
+      "published_bytes": 40226,
+      "published_sha256": "58b8c94e0f02b984920159a38df5e132126c82efc15982d45fad9af21afa32c6",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E05/SYL_AV_E05_SPEC_A_CHARACTER.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E05/SYL_AV_E05_SPEC_A_CHARACTER.md",
+      "private_freeze_bytes": 47581,
+      "private_freeze_sha256": "8a0882a1129a9b04ab6daf1e7970a13d0b7db9e1d17d58ba4e451c62fddc5910",
+      "published_bytes": 47779,
+      "published_sha256": "910219643ee082514551444e655a9c64f4e0e23dd0eb4bbc3efe0edfad7ed34a",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E05/SYL_AV_E05_SPEC_B_LANGUAGE.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E05/SYL_AV_E05_SPEC_B_LANGUAGE.md",
+      "private_freeze_bytes": 47301,
+      "private_freeze_sha256": "be91c157d74bf5321d7ec413f0ab4400585b7690cfc9b34065a9503b1d7ef9cb",
+      "published_bytes": 47503,
+      "published_sha256": "7697bc74d4d33dc9ea708d4bc609e7bdbd30718a4a8e82fd5b9e47e2faf789b7",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E05/SYL_AV_E05_SPEC_C_FORM.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E05/SYL_AV_E05_SPEC_C_FORM.md",
+      "private_freeze_bytes": 54554,
+      "private_freeze_sha256": "b9bbb3403945f492a0bd5c9091b0e69cab2bd85b8dee7518ccb3c6260cdff22b",
+      "published_bytes": 54747,
+      "published_sha256": "1b3e0948172898ebaeddf9e8f43fca64595ad31ff600eca77c073d978c006953",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E06/SYL_AV_E06_AUDIT.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E06/SYL_AV_E06_AUDIT.md",
+      "private_freeze_bytes": 82022,
+      "private_freeze_sha256": "51ea236598af7f5d38736e5498ca8033f248986ab01be2ac3fc0335637d5a8da",
+      "published_bytes": 80988,
+      "published_sha256": "32258a41eb461b5ead375fc7254ae199f60d462f2272e1d49eb9b809c054c4d7",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E06/SYL_AV_E06_CRITICAL_REVIEW.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E06/SYL_AV_E06_CRITICAL_REVIEW.md",
+      "private_freeze_bytes": 55376,
+      "private_freeze_sha256": "107d6939355d7bd71422ea430904e0209dc3c7ed623d86332bb98826429dbcbb",
+      "published_bytes": 55578,
+      "published_sha256": "c73a8d4090fac94b5128a6df1dc19252c1095d2cbe8ab721591b344be54e3388",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E06/SYL_AV_E06_OBSERVATION_LOG_FROZEN.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E06/SYL_AV_E06_OBSERVATION_LOG_FROZEN.md",
+      "private_freeze_bytes": 50538,
+      "private_freeze_sha256": "d6aedd2734e46f8750ea76681606c3a4af2226dd7bf715547d0692ec885d512a",
+      "published_bytes": 50720,
+      "published_sha256": "0c32c85d8a04f06129fa7c956e998289d7125216b0a95aa9ae273d0dc7049cc2",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E06/SYL_AV_E06_SPEC_A_CHARACTER.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E06/SYL_AV_E06_SPEC_A_CHARACTER.md",
+      "private_freeze_bytes": 63328,
+      "private_freeze_sha256": "dbc45048e86d083c0bb2bec67f7bae143966f7aef23ad503f9221095cedfd3c7",
+      "published_bytes": 63376,
+      "published_sha256": "0fd87cb724f58abb78be3913a07c8f38d437f632053e3ba695ccd1b91e3cc94d",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E06/SYL_AV_E06_SPEC_B_LANGUAGE.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E06/SYL_AV_E06_SPEC_B_LANGUAGE.md",
+      "private_freeze_bytes": 70232,
+      "private_freeze_sha256": "6f705577c9f463605484b80c62ef7971ba6c7312a346e59828a53742e1dd28e9",
+      "published_bytes": 70461,
+      "published_sha256": "4cfb05767a0f9fbc33ecf49fe1b069d9ecedbf7db7303fa6e5baa8b16f4eb1ed",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E06/SYL_AV_E06_SPEC_C_FORM.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E06/SYL_AV_E06_SPEC_C_FORM.md",
+      "private_freeze_bytes": 61362,
+      "private_freeze_sha256": "9a87d4092ba59727f9479a14a57e5781d8e2f0e4a35d9924b422ddf5402b5e6f",
+      "published_bytes": 61581,
+      "published_sha256": "f02e36c0a3d815f006d25bc61ec1e6b56ddb5d09099d52da93c59c847b8c1e99",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E07/SYL_AV_E07_AUDIT.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E07/SYL_AV_E07_AUDIT.md",
+      "private_freeze_bytes": 86489,
+      "private_freeze_sha256": "22f1cf6cd00f2d89f7b66941866a419a51733f2347bdcf46f3b6086c935dc910",
+      "published_bytes": 87063,
+      "published_sha256": "7cb1fa24e7046422d016381ab09b88159c3a5ee46a592730fbda288e809f9e88",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E07/SYL_AV_E07_CRITICAL_REVIEW.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E07/SYL_AV_E07_CRITICAL_REVIEW.md",
+      "private_freeze_bytes": 67964,
+      "private_freeze_sha256": "9dbc176170502eac4cf4413c732348927aecc5036b5e4244312ee387de50f273",
+      "published_bytes": 69163,
+      "published_sha256": "eff5a0a06abc527a599ade190b614e8adeaa781a37788a9ebe1053b61e3bb378",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E07/SYL_AV_E07_OBSERVATION_LOG_FROZEN.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E07/SYL_AV_E07_OBSERVATION_LOG_FROZEN.md",
+      "private_freeze_bytes": 47653,
+      "private_freeze_sha256": "72c3dd9c2de7943098b00e8d94776d68da388da7d0f4af84ed8f6f01f7fb794c",
+      "published_bytes": 47808,
+      "published_sha256": "5eb929c7aca1e95fa90e7ef9d943e0eaae852c708b7b4f32a47ec7462a3fb2f0",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E07/SYL_AV_E07_SPEC_A_CHARACTER.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E07/SYL_AV_E07_SPEC_A_CHARACTER.md",
+      "private_freeze_bytes": 51167,
+      "private_freeze_sha256": "525593fbe6aaa38a22241d5ab8a6ea68b4b73f9582d6e9ca1a175870f1a91b4c",
+      "published_bytes": 51269,
+      "published_sha256": "9228f10e8c88ded7c608d6079f04e318108ad7a37051161c816568db77fcad13",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E07/SYL_AV_E07_SPEC_B_LANGUAGE.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E07/SYL_AV_E07_SPEC_B_LANGUAGE.md",
+      "private_freeze_bytes": 57585,
+      "private_freeze_sha256": "d206dcb0e86d0aa974e0c12ba2ea7cf0ae6ef184279137b229ddbb5f16e78ac2",
+      "published_bytes": 57719,
+      "published_sha256": "672fdd09ff2ef306923022b3c432195c9f8bd455b21122238520f146d7cb96f1",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E07/SYL_AV_E07_SPEC_C_FORM.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E07/SYL_AV_E07_SPEC_C_FORM.md",
+      "private_freeze_bytes": 58561,
+      "private_freeze_sha256": "16fef32c46859bf2c66ca7cea9f69faf4fcb8535f127ba9104c6a8e92fcb260d",
+      "published_bytes": 58537,
+      "published_sha256": "8ff58131f4269fdf78b7b38b47468e502156eab03c08f418d3a137663726cc71",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E08/SYL_AV_E08_AUDIT.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E08/SYL_AV_E08_AUDIT.md",
+      "private_freeze_bytes": 97439,
+      "private_freeze_sha256": "89104be024020d33d7ce30d9f3b5c79fb9306a8c4bf5a87a3102f88251046ea7",
+      "published_bytes": 96378,
+      "published_sha256": "8e9e3aacb5df3d512d2b51c57047753230c37e971e316d79cb3dfb5f8e65bcd0",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E08/SYL_AV_E08_CRITICAL_REVIEW.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E08/SYL_AV_E08_CRITICAL_REVIEW.md",
+      "private_freeze_bytes": 63278,
+      "private_freeze_sha256": "adc1421f731ea3646c5f5025feb5706cbf389cccf7134596196d8eade0ab4178",
+      "published_bytes": 63194,
+      "published_sha256": "103ec5b127d6b5a0a2467ca32e897b155999256ec80af98bd0b7d5b3109cc56f",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E08/SYL_AV_E08_OBSERVATION_LOG_FROZEN.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E08/SYL_AV_E08_OBSERVATION_LOG_FROZEN.md",
+      "private_freeze_bytes": 68038,
+      "private_freeze_sha256": "61a796246f2f1a5827897fb42a339e842a706f87fcc81b4ae1d0894d7da15bdd",
+      "published_bytes": 68193,
+      "published_sha256": "169d1132e8b1c41db787449c7524b04e250983bfa0f572e72d4a67039262cdbd",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E08/SYL_AV_E08_SPEC_A_CHARACTER.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E08/SYL_AV_E08_SPEC_A_CHARACTER.md",
+      "private_freeze_bytes": 63289,
+      "private_freeze_sha256": "3d0ae0e08cc056f925dfa475ab16a28f44b33ae0980d00b6bb8649979bb75071",
+      "published_bytes": 63423,
+      "published_sha256": "0eff63124cc928befdec22e08e9b381a4e7c066546bd2333f1268c09a2185155",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E08/SYL_AV_E08_SPEC_B_LANGUAGE.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E08/SYL_AV_E08_SPEC_B_LANGUAGE.md",
+      "private_freeze_bytes": 47950,
+      "private_freeze_sha256": "156f2713aacb25c4102c3fe66cdb2337446defd8e2cd6d865bbc71846a87ebf7",
+      "published_bytes": 47994,
+      "published_sha256": "e48f187765c09d240c731f84ec45344c8658fb9058540ae68d47915906be8871",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E08/SYL_AV_E08_SPEC_C_FORM.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E08/SYL_AV_E08_SPEC_C_FORM.md",
+      "private_freeze_bytes": 61049,
+      "private_freeze_sha256": "938240de27c5d95cd12d1cba9062338e84547b6f74ce37247000d200526f43ce",
+      "published_bytes": 61065,
+      "published_sha256": "7ad54f85287f93caedf3864265ffd2f484d8c1df8e84cc13c97402e8f08b18c7",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E09/SYL_AV_E09_AUDIT.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E09/SYL_AV_E09_AUDIT.md",
+      "private_freeze_bytes": 69763,
+      "private_freeze_sha256": "4d040576e1b4b8147101a92437f0ee7d37dfe264d386bc7d7a11aeca40138688",
+      "published_bytes": 68632,
+      "published_sha256": "97c2a316a909c4740a50c90d642584e534800c0ccc48a471daeeeeac86f0f0ca",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E09/SYL_AV_E09_CRITICAL_REVIEW.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E09/SYL_AV_E09_CRITICAL_REVIEW.md",
+      "private_freeze_bytes": 45448,
+      "private_freeze_sha256": "2ea4c3582013f7e70db931d6e71c03c7ece8a717f05c86ec3d11eae3bccceb64",
+      "published_bytes": 45546,
+      "published_sha256": "d355660f66b343a823da2c438bb1445ed3488392636966ccf1d1ac71d5f89b0d",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E09/SYL_AV_E09_OBSERVATION_LOG_FROZEN.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E09/SYL_AV_E09_OBSERVATION_LOG_FROZEN.md",
+      "private_freeze_bytes": 87543,
+      "private_freeze_sha256": "20218a2b592e253cfbe884f088e3dc20fb0e0890708484527207a72d9870bfd0",
+      "published_bytes": 87698,
+      "published_sha256": "42f517b008af38feab639c9c6eb903376de094103db8831ab41f83745f92807a",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E09/SYL_AV_E09_SPEC_A_CHARACTER.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E09/SYL_AV_E09_SPEC_A_CHARACTER.md",
+      "private_freeze_bytes": 85475,
+      "private_freeze_sha256": "c1350d6e3ec123b774393acc1696b3e4b0255d50299435aade85707ecc156ea0",
+      "published_bytes": 85609,
+      "published_sha256": "03f984f2d68b95e31a8e9a171820ca8f1e2486564043125ad5cc2a518019f63a",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E09/SYL_AV_E09_SPEC_B_LANGUAGE.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E09/SYL_AV_E09_SPEC_B_LANGUAGE.md",
+      "private_freeze_bytes": 71320,
+      "private_freeze_sha256": "88fe7ac744ebfb6c9163480a91ad73ecd1694beb94829852dda044a4855ef4c5",
+      "published_bytes": 71454,
+      "published_sha256": "ffc4013c6f75f580f30b7a0822ecda87bb5c788d5e06efeb8baf9d4c5f471476",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E09/SYL_AV_E09_SPEC_C_FORM.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E09/SYL_AV_E09_SPEC_C_FORM.md",
+      "private_freeze_bytes": 63920,
+      "private_freeze_sha256": "bf26f818b861789d942e87031b86b46fbf625c54b7bbba3bd2f5bdf6c74810a0",
+      "published_bytes": 64113,
+      "published_sha256": "40f2c4c8ea8deaff14c80c8a121802e08a51988b9e6c2d98681287519b989e44",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E10/SYL_AV_E10_AUDIT.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E10/SYL_AV_E10_AUDIT.md",
+      "private_freeze_bytes": 68423,
+      "private_freeze_sha256": "2f57a49b5036883308a64a76cb9de25f740b93cba46d903104f7f2aa8659b665",
+      "published_bytes": 68449,
+      "published_sha256": "46a5ffaa8b62619a8a04d0dcf39ca20342b2d6101aef47ec440dd3c80f590c67",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E10/SYL_AV_E10_CRITICAL_REVIEW.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E10/SYL_AV_E10_CRITICAL_REVIEW.md",
+      "private_freeze_bytes": 55465,
+      "private_freeze_sha256": "dfca2b2535d5c7fbdffa6d991fb5d9bf2913a3991a41d5fc111e650ee71b7d0e",
+      "published_bytes": 55563,
+      "published_sha256": "252ee462afa055a1ef714ddc9c0225965056b8c65e9d875396caa3e6eb6cac76",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E10/SYL_AV_E10_OBSERVATION_LOG_FROZEN.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E10/SYL_AV_E10_OBSERVATION_LOG_FROZEN.md",
+      "private_freeze_bytes": 51342,
+      "private_freeze_sha256": "38b627d87c26b2513fe1543fcc52be06c4848275efee5aeb7a81a6ceafb0b0e6",
+      "published_bytes": 51497,
+      "published_sha256": "0d9accf9f5a4fb144a6be54cd89eaaba5247bf36e10669196b47c66ec50357d3",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E10/SYL_AV_E10_SPEC_A_CHARACTER.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E10/SYL_AV_E10_SPEC_A_CHARACTER.md",
+      "private_freeze_bytes": 55318,
+      "private_freeze_sha256": "1d33c41d0ed09321806a24fe6ab5768de08c1449a1a3379673e5aac8d256ebdf",
+      "published_bytes": 55384,
+      "published_sha256": "4a5987faba759eb9877a11e32368b1dd2dadd0b08252f0639ae54414a07a7e8a",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E10/SYL_AV_E10_SPEC_B_LANGUAGE.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E10/SYL_AV_E10_SPEC_B_LANGUAGE.md",
+      "private_freeze_bytes": 94038,
+      "private_freeze_sha256": "84b2b632fcef30ae690f5b360d3050e3c13138286525706e8556b948082449e4",
+      "published_bytes": 94172,
+      "published_sha256": "57699280dbc393fac6d057245a4a1260c8c9689d88774e2e512f41ee1f24c4e5",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E10/SYL_AV_E10_SPEC_C_FORM.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E10/SYL_AV_E10_SPEC_C_FORM.md",
+      "private_freeze_bytes": 58930,
+      "private_freeze_sha256": "777259232133edd70cdbe09eae67adaae8faf08505f923319ddcf3433388d21e",
+      "published_bytes": 59028,
+      "published_sha256": "bc06441468d00479c29192e6d681279c09edc55ded114a97ab5b1cc94dc6c797",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E11/SYL_AV_E11_AUDIT.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E11/SYL_AV_E11_AUDIT.md",
+      "private_freeze_bytes": 69495,
+      "private_freeze_sha256": "ee5c1bf2e38a37aacacd2470c7a83d74bd1dc2d3bdfdaae26aff1067f4b08b71",
+      "published_bytes": 69633,
+      "published_sha256": "97330d47d86c6f926c4f73f627cb86d84294ae3d83e93e285ec0d49faab1650e",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E11/SYL_AV_E11_CRITICAL_REVIEW.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E11/SYL_AV_E11_CRITICAL_REVIEW.md",
+      "private_freeze_bytes": 51717,
+      "private_freeze_sha256": "c8086c89910f0153555275dd7b832c6613a5c4c15a9fc2a5b8664c87e387831c",
+      "published_bytes": 51882,
+      "published_sha256": "d1c559d529d36168344f31ce45126274423b3e3869a9aa2410f8fc3c88419fb7",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E11/SYL_AV_E11_OBSERVATION_LOG_FROZEN.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E11/SYL_AV_E11_OBSERVATION_LOG_FROZEN.md",
+      "private_freeze_bytes": 62273,
+      "private_freeze_sha256": "bd404b05d44da092dcb1d76d8bd2af4d8c596b468928ca3304ac65843a8bacb1",
+      "published_bytes": 62428,
+      "published_sha256": "03b267e6ff45dbeb0dc4192421032689937d27a24a125d27cb897d3d9f33fee2",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E11/SYL_AV_E11_SPEC_A_CHARACTER.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E11/SYL_AV_E11_SPEC_A_CHARACTER.md",
+      "private_freeze_bytes": 52120,
+      "private_freeze_sha256": "af2dc6767efecc8bdf4e64d4d09594e9f3073f98f7d139c4632b14ee627b6beb",
+      "published_bytes": 52158,
+      "published_sha256": "63fc35a05635ebf1e9e7b8be4b834710b920c0437fddeb9903097bea8c4174df",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E11/SYL_AV_E11_SPEC_B_LANGUAGE.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E11/SYL_AV_E11_SPEC_B_LANGUAGE.md",
+      "private_freeze_bytes": 113066,
+      "private_freeze_sha256": "3e6b7bd7f9088c23ab9a7b43b62ceb47d24cc0a643b104bd9da9d79cd7b030d7",
+      "published_bytes": 113168,
+      "published_sha256": "87ee22a34b600ae734805deefafd0dd1661089615d7b24eb3a37332cd92b0364",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E11/SYL_AV_E11_SPEC_C_FORM.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E11/SYL_AV_E11_SPEC_C_FORM.md",
+      "private_freeze_bytes": 62925,
+      "private_freeze_sha256": "0a53a2b2db1da6666ed68584c7e15119a421e8f44b253129dbbc82acac678576",
+      "published_bytes": 63023,
+      "published_sha256": "eee1893b76f6d93b8b82b393efb663728b9df618899885c079c9788a89c553e8",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E12/SYL_AV_E12_AUDIT.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E12/SYL_AV_E12_AUDIT.md",
+      "private_freeze_bytes": 75440,
+      "private_freeze_sha256": "56692339db8e7d229d4bb78813d005d4df75c314d06a1b8752031d847cb507a3",
+      "published_bytes": 75466,
+      "published_sha256": "339dddca1756e9a8d87f35c08a8bfd24a9c77ffbab4d6ef4a159ac9a31c4e103",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E12/SYL_AV_E12_CRITICAL_REVIEW.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E12/SYL_AV_E12_CRITICAL_REVIEW.md",
+      "private_freeze_bytes": 41756,
+      "private_freeze_sha256": "5a4b41355baf0a4b07a9dfaa2e08864b437c9352781e1585b93814422a3b4345",
+      "published_bytes": 41854,
+      "published_sha256": "70accffe160f63c46480ef8c7663626c3cf1fcf403d4dc06a8d4a2e8709e4c05",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E12/SYL_AV_E12_OBSERVATION_LOG_FROZEN.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E12/SYL_AV_E12_OBSERVATION_LOG_FROZEN.md",
+      "private_freeze_bytes": 67710,
+      "private_freeze_sha256": "a755efb8782f6f0a1c4ccc2e8849b0d79a817974ab9d5030e488b31fb61ca8e0",
+      "published_bytes": 67865,
+      "published_sha256": "2cfabc74b60974bd6277709e39f5ef9a50283ffe6b31c27ec2953b5da6c99587",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E12/SYL_AV_E12_SPEC_A_CHARACTER.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E12/SYL_AV_E12_SPEC_A_CHARACTER.md",
+      "private_freeze_bytes": 85727,
+      "private_freeze_sha256": "ca6b4f232bd8ee8878e1b719e53940731414300fb2782b3fd2c9ed0a48722908",
+      "published_bytes": 85825,
+      "published_sha256": "d8ba035396e653a0dad38887739293eccd5ca5dcd0da1cfb73da2a90a624bfb3",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E12/SYL_AV_E12_SPEC_B_LANGUAGE.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E12/SYL_AV_E12_SPEC_B_LANGUAGE.md",
+      "private_freeze_bytes": 64185,
+      "private_freeze_sha256": "72990c991a1de1efcabd6d5fa64fc50d6684855115b335bc925549c300c0ed2d",
+      "published_bytes": 64319,
+      "published_sha256": "b42c242c6f4a8e9674581969c35fb4104c5e656f27cb1e442fbd388285d7d5f1",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "02_Episode_Audits/E12/SYL_AV_E12_SPEC_C_FORM.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/02_Episode_Audits/E12/SYL_AV_E12_SPEC_C_FORM.md",
+      "private_freeze_bytes": 69796,
+      "private_freeze_sha256": "0e6376ff9e09dcfcc87537b85a553028e4afb3f474f2d5ea213a3d0c4bcbf227",
+      "published_bytes": 69726,
+      "published_sha256": "2d1a7126a026bfa653477777a6ea8c22549c2843aa4208fb3c6edcd48e8baa6c",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "03_Provisional_Ledgers/SYL_AV_LEDGER_01_OBSERVATION_AND_COVERAGE.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/03_Provisional_Ledgers/SYL_AV_LEDGER_01_OBSERVATION_AND_COVERAGE.md",
+      "private_freeze_bytes": 190727,
+      "private_freeze_sha256": "984ef4a7d0a99240bac4e18e86ba4c106397b2091a33179d06e3e908d114a10b",
+      "published_bytes": 191194,
+      "published_sha256": "1956ea10defa8136b7ea8fb124295cf7da5efe6acf1dc9572efe416a8201d50e",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "03_Provisional_Ledgers/SYL_AV_LEDGER_02_CHARACTER_STATE_AND_BEHAVIOR.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/03_Provisional_Ledgers/SYL_AV_LEDGER_02_CHARACTER_STATE_AND_BEHAVIOR.md",
+      "private_freeze_bytes": 126781,
+      "private_freeze_sha256": "4b06805ef207f28d8195434e3adc0855ee504e25fb09a31975e2e17168efef76",
+      "published_bytes": 127116,
+      "published_sha256": "9376053fcc705614819257cf86b4819963a051eebec6c227646bd28632361cac",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "03_Provisional_Ledgers/SYL_AV_LEDGER_03_LANGUAGE_AND_VOCAL_PERFORMANCE.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/03_Provisional_Ledgers/SYL_AV_LEDGER_03_LANGUAGE_AND_VOCAL_PERFORMANCE.md",
+      "private_freeze_bytes": 104431,
+      "private_freeze_sha256": "edd8b736311b94903a43284144df912feed790d248fbec40ab0a9817234c253a",
+      "published_bytes": 105192,
+      "published_sha256": "6555c526e02e2849906f92f0415236b3ae05cc0a938d85399ffb5c06b54dd6b4",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "03_Provisional_Ledgers/SYL_AV_LEDGER_04_RELATIONSHIP_TRAJECTORIES.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/03_Provisional_Ledgers/SYL_AV_LEDGER_04_RELATIONSHIP_TRAJECTORIES.md",
+      "private_freeze_bytes": 87035,
+      "private_freeze_sha256": "17c930fbe403f7d64850d70cc431dd17cbcac785d0f03af234d0ba9f778c3d2d",
+      "published_bytes": 87280,
+      "published_sha256": "9d314f456b478726208da13dc04a9865bd7b9968dbfcd531f5664176cd4cc24a",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "03_Provisional_Ledgers/SYL_AV_LEDGER_05_FORM_MOTIFS_AND_MUSIC.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/03_Provisional_Ledgers/SYL_AV_LEDGER_05_FORM_MOTIFS_AND_MUSIC.md",
+      "private_freeze_bytes": 89270,
+      "private_freeze_sha256": "01579e31f5211abbb759578c4a4b011b44e1b13d848a309e772c5aa9a617d0e8",
+      "published_bytes": 89511,
+      "published_sha256": "1219002bb77099c56cdd72daf525fd9593686ff590d2d31615c2531cac9f9991",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "03_Provisional_Ledgers/SYL_AV_LEDGER_06_CLAIMS_COUNTEREVIDENCE_AND_REVISIONS.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/03_Provisional_Ledgers/SYL_AV_LEDGER_06_CLAIMS_COUNTEREVIDENCE_AND_REVISIONS.md",
+      "private_freeze_bytes": 99831,
+      "private_freeze_sha256": "2cc6db0a5baba776570af94a5fb5decef73aa249424e909807df8c33c97a0333",
+      "published_bytes": 100087,
+      "published_sha256": "cdc315f52463bca9a97eadbe191c08affaa9fd3b1551b4e452a558e6da99935d",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "03_Provisional_Ledgers/SYL_AV_LEDGER_07_WORLD_RULES_AND_CAUSALITY.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/03_Provisional_Ledgers/SYL_AV_LEDGER_07_WORLD_RULES_AND_CAUSALITY.md",
+      "private_freeze_bytes": 72706,
+      "private_freeze_sha256": "e86485cb693b1f34fc4c63fad1094a086c55a601cd625f2dcc1dc5c0c3900b87",
+      "published_bytes": 72951,
+      "published_sha256": "d261911471120a6a69a8669256af51e602ab266f09f3e26fee685a84002308e4",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "03_Provisional_Ledgers/SYL_AV_NEW_FINDINGS_AND_SUBTITLE_DIVERGENCE_REGISTER.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/03_Provisional_Ledgers/SYL_AV_NEW_FINDINGS_AND_SUBTITLE_DIVERGENCE_REGISTER.md",
+      "private_freeze_bytes": 130436,
+      "private_freeze_sha256": "648c02fb377f3531747585ff7397f20fe0b4e9b941378046a4c33ab0388a8380",
+      "published_bytes": 131096,
+      "published_sha256": "26e700e950001cd0b261c5ad1f6285be874f84f27638e6ddd5aa852e4bcc4290",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "04_Provisional_Synthesis/Character_Supplements/SYL_AV_SUPP_01_LARA.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/Character_Supplements/SYL_AV_SUPP_01_LARA.md",
+      "private_freeze_bytes": 9012,
+      "private_freeze_sha256": "6a9044a9ef37a6a0572df0efe5cdb54086336768340dbc9a5b3e5d9a3c6e7953",
+      "published_bytes": 9836,
+      "published_sha256": "dda424015bb139c60a3fe3d2d63b2e5201a74c4b81f671b998d6a19a5eaa96d6",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "04_Provisional_Synthesis/Character_Supplements/SYL_AV_SUPP_02_MARI.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/Character_Supplements/SYL_AV_SUPP_02_MARI.md",
+      "private_freeze_bytes": 8814,
+      "private_freeze_sha256": "c0fe5e2537ee42b437b730f4423eb43959c779a9545fed092e2fe063ad206b40",
+      "published_bytes": 8921,
+      "published_sha256": "53ab27a12168731f3fe8f45f189035f66d4ab994bdb7fb8ab330fb67535f4279",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "04_Provisional_Synthesis/Character_Supplements/SYL_AV_SUPP_03_ROWAN_LISA_GRACE.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/Character_Supplements/SYL_AV_SUPP_03_ROWAN_LISA_GRACE.md",
+      "private_freeze_bytes": 12677,
+      "private_freeze_sha256": "a8212c07cfeb955531c12b867912a146e6df2abf73ab8d4f9d22fd82bdd42aab",
+      "published_bytes": 12919,
+      "published_sha256": "22851083606908f99565343e9a5c89a8f052832d7a84592ca6c4e2a7404335b0",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "04_Provisional_Synthesis/Character_Supplements/SYL_AV_SUPP_04_SUPPORTING_ENSEMBLE.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/Character_Supplements/SYL_AV_SUPP_04_SUPPORTING_ENSEMBLE.md",
+      "private_freeze_bytes": 12283,
+      "private_freeze_sha256": "32f60910f56e79f9b6ffa77cd4024aef76065059e8be42a113ea3ca8208484d3",
+      "published_bytes": 12828,
+      "published_sha256": "8735f74cdba81cc220c96588d6f157aa342dc3f4d63eba5d7507f29ec9e6c173",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "04_Provisional_Synthesis/SYL_AV_SYNTHESIS_01_FULL_SERIES_AUDIOVISUAL_ANALYSIS.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/SYL_AV_SYNTHESIS_01_FULL_SERIES_AUDIOVISUAL_ANALYSIS.md",
+      "private_freeze_bytes": 18622,
+      "private_freeze_sha256": "a4f87f81a34bc25223ed6a73ebd8d8b9e80592435cf32b25a884b0e8074bca1c",
+      "published_bytes": 20018,
+      "published_sha256": "4663fdb2a0bf492be86b226332f48db8b926f9baaceb1e582694b2e680008585",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "04_Provisional_Synthesis/SYL_AV_SYNTHESIS_02_LARA_MARI_RELATIONSHIP_STUDY.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/SYL_AV_SYNTHESIS_02_LARA_MARI_RELATIONSHIP_STUDY.md",
+      "private_freeze_bytes": 24682,
+      "private_freeze_sha256": "48158e97b8ec5be05dc336fa000fb3443354ddca3344b2a3ddd5e72bc207ecb6",
+      "published_bytes": 25461,
+      "published_sha256": "656e2fdf7b01c1f9f5f58017c6d2142a2ed5afa567cb2c4975608e6fd6f6a9f8",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "04_Provisional_Synthesis/SYL_AV_SYNTHESIS_03_AUDIOVISUAL_FORM_AND_PERFORMANCE_STUDY.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/SYL_AV_SYNTHESIS_03_AUDIOVISUAL_FORM_AND_PERFORMANCE_STUDY.md",
+      "private_freeze_bytes": 13786,
+      "private_freeze_sha256": "f862e0b8bed6c1b54c0ae5c180745df96676cb3f5502644da98075b8704e31d1",
+      "published_bytes": 14578,
+      "published_sha256": "bc8d061bf280e817adc3bea716355a8c5bf8f2ac853b73566b5b1b1ff69f4981",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "04_Provisional_Synthesis/SYL_AV_SYNTHESIS_04_CORPUS_DELTA_ASSESSMENT.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/SYL_AV_SYNTHESIS_04_CORPUS_DELTA_ASSESSMENT.md",
+      "private_freeze_bytes": 13505,
+      "private_freeze_sha256": "ed155da4c48e0799d52ed5aecbf6be01710ea8ae7d8b56310cfffb3afac4d5fd",
+      "published_bytes": 13684,
+      "published_sha256": "94874d586adbd142b0d5d22e95736b589f82b2ac22c5e1b2b6a870d31348f30f",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "04_Provisional_Synthesis/SYL_AV_SYNTHESIS_05_EVIDENCE_DEBT_DISPOSITION.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/SYL_AV_SYNTHESIS_05_EVIDENCE_DEBT_DISPOSITION.md",
+      "private_freeze_bytes": 10718,
+      "private_freeze_sha256": "40e4212d749071eedc32ac9fc42a0fb197206c3467f08972656a9f0b479ef531",
+      "published_bytes": 10880,
+      "published_sha256": "1ac7fc9d3f3d02358a48666ad9e477c7e591efeca6d11e3272e086286962e1b8",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "04_Provisional_Synthesis/SYL_AV_SYNTHESIS_06_RECONSTRUCTION_IMPLICATIONS.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/04_Provisional_Synthesis/SYL_AV_SYNTHESIS_06_RECONSTRUCTION_IMPLICATIONS.md",
+      "private_freeze_bytes": 14376,
+      "private_freeze_sha256": "36f16d0abbac84208b8e874d5a28497ec71a3e856078e672c549c61ce1a4e9a6",
+      "published_bytes": 15060,
+      "published_sha256": "904c2ebdb02bc3a0b7dc0a6829f30089ce9fb6ac6fb258d4a0aec854daac3571",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "MASTER_AUDIT_INDEX.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/MASTER_AUDIT_INDEX.md",
+      "private_freeze_bytes": 5456,
+      "private_freeze_sha256": "f6c1e5634f018d3e7d9495d359f00923a3f1ab83b7ed96febcf580a5ebc54642",
+      "published_bytes": 5717,
+      "published_sha256": "65c06430aea7f192eccd845c39522f0c776e7b6d995a833e58ad7ae5ece5ed5b",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "PUBLICATION_README.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/PUBLICATION_README.md",
+      "private_freeze_bytes": null,
+      "private_freeze_sha256": null,
+      "published_bytes": 5871,
+      "published_sha256": "ff3c5349fd9b6e800d75229ed38114c75f1f444a8a5055d13a34d7844a6ef246",
+      "byte_identical_to_private_freeze": false
+    },
+    {
+      "relative_path": "STAGE_HANDOFF_PACKET.md",
+      "repo_path": "series/sayonara-lara/independent/SYL-GEMINI-NEON/STAGE_HANDOFF_PACKET.md",
+      "private_freeze_bytes": 14443,
+      "private_freeze_sha256": "d3b6959967844c06b7c543dc97fd988977223f837750192f445008b73e87920e",
+      "published_bytes": 16529,
+      "published_sha256": "a8380254d9da92ae89ef96e61344543bf19da0390b217e875b8506618628f9eb",
+      "byte_identical_to_private_freeze": false
+    }
+  ]
+}

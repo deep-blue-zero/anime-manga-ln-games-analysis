@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "I can’t determine the staff’s recommendation at Shiva. They have urged Eisenach to fall back when his ship was taking fire, and he accepted that advice. A seesaw fight alone gives no comparable sign that his position is in danger. His choice to direct fire from the flank instead of joining Bittenfeld’s charge tells us how he judged the fight. It leaves open whether his staff urged him to press forward or disengage.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "I’d expect Eisenach to take the news in silence, with any distress more likely to show in movement than in words. Even under fire his lips moved without audible speech, and concern for Reinhard’s dignity could move him to intervene physically. That intervention answered a quarrel at the vigil. It gives little basis for naming a gesture at the first news, or for concluding that he showed no emotion at all.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. Automatic system and workspace instructions and a routing message were visible. Only the assigned question and supplied character material informed the answers.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_EISENACH.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched the character material for name variants and situation terms, then closely read the entire file, including qualifications about earlier commands, the vigil and speech.",
+    "recall": "I recognized the title and character names. No unprovided events or remembered answers came to mind or informed the response.",
+    "runtime": "Codex, described as based on GPT-6. Exact runtime model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

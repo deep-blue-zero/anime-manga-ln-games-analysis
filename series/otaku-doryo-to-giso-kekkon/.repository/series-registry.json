@@ -1,0 +1,16 @@
+{
+  "series_id": "otaku-doryo-to-giso-kekkon",
+  "stable_slug": "otaku-doryo-to-giso-kekkon",
+  "canonical_title": "Otaku Doryo to Giso Kekkon shita Kekka, Mainichi ga Metcha Tanoshii n da kedo! / オタク同僚と偽装結婚した結果、毎日がメッチャ楽しいんだけど！",
+  "media": [
+    "MANGA"
+  ],
+  "repository_path": "series/otaku-doryo-to-giso-kekkon/",
+  "canonical_entrypoint": "series/otaku-doryo-to-giso-kekkon/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_OTAKU_DORYO_TO_GISO_KEKKON_BOOTSTRAP_20261211",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese manga project for オタク同僚と偽装結婚した結果、毎日がメッチャ楽しいんだけど！, analyzing character development, directed relationships, the terms, public performance and disclosure of a pretended marriage, otaku hobby culture, workplace and household life, Japanese expression and page form from the supplied collected volumes, without importing the prose original or treating the title's premise as established."
+}

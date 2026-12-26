@@ -1,0 +1,16 @@
+{
+  "series_id": "playful-relationships",
+  "stable_slug": "playful-relationships",
+  "canonical_title": "Playful Relationships / あそびのかんけい",
+  "media": [
+    "LIGHT_NOVEL"
+  ],
+  "repository_path": "series/playful-relationships/",
+  "canonical_entrypoint": "series/playful-relationships/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_REVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_PLAYFUL_RELATIONSHIPS_BOOTSTRAP_20261211",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese light novel project for あそびのかんけい, analyzing character development, directed relationships, narration, focalization and interiority, Japanese register and wordplay, and illustrations as bounded paratext, without importing adaptations, translations or the author's other works."
+}

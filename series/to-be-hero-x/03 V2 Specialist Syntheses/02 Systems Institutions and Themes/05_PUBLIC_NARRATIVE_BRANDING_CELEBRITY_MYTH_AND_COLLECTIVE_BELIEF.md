@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 5
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 public-narrative, personhood, institution, mechanics, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-04; targeted and episode-specific audiovisual evidence where circulation, visibility, or performance sequence matters
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 public-narrative, personhood, institution, mechanics, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-04; targeted and episode-specific audiovisual evidence where circulation, visibility, or performance sequence matters, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-N01
@@ -179,6 +179,7 @@ supporting_specialists:
 - 16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md
 supporting_evidence_artifacts:
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
+- TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
@@ -189,7 +190,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: '2026-08-17'
-last_updated: '2026-08-17'
+last_updated: 2026-12-21
+revision: AV-2026-12-21E
 ---
 
 # Public Narrative, Branding, Celebrity, Myth, and Collective Belief
@@ -723,17 +725,11 @@ Queen's later development matters because she begins to accept that influence ne
 
 ## 22. Luo Li: self-authored image enters the same economy it resists
 
-Luo Li's suit and `英雄人设` are not false masks. They are counter-rhetoric designed to change the order in which observers encounter evidence.
+Luo Li proposes a `英雄人设` as a way of breaking through prejudice. Watch the cuts before that declaration ([RL3–5](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md), E13 W451–523). The DJ who once reached the top of the rankings is back on the news. His great round head fills the screen. Her face appears inside it. It looks as though a boy's idea of what a hero should look like has been defeated by a girl's discovery of what she can borrow from another performer's act.
 
-The intended sequence is:
+That account would give the man too much. The demand for strength and beauty together is already there as the news starts. And the look the women work out together wins its first grateful acknowledgment from Luo Li herself (W1044–1052, RL7). The market has supplied an example. The girl with the visor has supplied a purpose. The woman she tries to rescue has helped with a design.
 
-`competence` -> `action` -> `person` -> `appearance`
-
-rather than:
-
-`appearance` -> `cute stereotype` -> `dismissal of competence`.
-
-Her public image is therefore a genuine exercise of authorship. It does not place her outside branding.
+It is tempting to say that competence comes first now. At the gym it could have come first and still been discounted (RL1). The screen on her face gives the action a longer hearing. Part of what makes it so effective, a smile that can outlast a change of mood, makes it available for other uses too.
 
 Once the story of refusing appearance-based definition circulates, the platform can market precisely that resistance. FOMO does not need to invent a fake Luo Li. It can package her real self-authorship as an attractive, repeatable identity.
 

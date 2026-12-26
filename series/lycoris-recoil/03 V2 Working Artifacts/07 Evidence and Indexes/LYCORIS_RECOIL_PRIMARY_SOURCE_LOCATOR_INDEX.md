@@ -9,10 +9,34 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 mutable: true
-current_sequential_boundary: SHORT01
+current_sequential_boundary: SHORT06
 ---
 
 # Lycoris Recoil Primary Source Locator Index
+
+## Retrospective shorts audiovisual routes
+
+The [six-short comparison](Shorts%20Audiovisual%20Reconciliation/README.md) maps 53 independent claims to the corresponding shorts, source intervals and frozen readings. The [correction register](Shorts%20Audiovisual%20Reconciliation/COVERAGE_AND_OPEN_ITEMS.md) locates the Short 02 title, Short 03 milk, receipt and instrumental cutoff, the Short 04 music already present by 02:36.397, the Short 05 hanger and Short 06’s paper fan, subsequent saucer, van and credits. Its last section preserves the listening referrals. The [shorts owner return](Shorts%20Audiovisual%20Reconciliation/OWNER_LISTENING_RETURN_20261123.md) locates the answers and residuals.
+
+## Retrospective TV audiovisual routes
+
+Start at the [E01–E13 comparison](TV%20Audiovisual%20Reconciliation/README.md) for claims tested against the independent Gemini run. The [matrix](TV%20Audiovisual%20Reconciliation/CLAIM_MATRIX.md) maps original IDs to MKV intervals and existing bundle frame filenames. The [coverage record](TV%20Audiovisual%20Reconciliation/COVERAGE.md) identifies each TV master, subtitle clock and source digest. In E01 bundle dialogue row 9 retains the news text and omits the simultaneous ringtone and response at ASS C0010. After that overlap, ASS event numbers exceed the bundle dialogue row by one.
+
+For E03-CLM-013, retrieve the reported blow near 19:30.917 and the spoken settlement at 20:48.94–20:50.53 separately. For E11-VIS-010, inspect the satchel at 19:06.20 and 19:06.84. For E12-VIS-003, inspect the exterior report at 08:10.036, Chisato aiming at 08:11.4 and Yoshimatsu’s wound from 08:14.5. For E13-CLM-006 and E13-VIS-002, compare E13 C0082–84 (03:55.01–04:01.31) with E10 C0221 (11:37.26–11:39.51). For E13-VIS-008, compare the exterior interval at 08:09.572–08:09.906 with subsequent testimony in C0404–06 and C0417–25. The [dispute register](TV%20Audiovisual%20Reconciliation/DISPUTES.md) distinguishes directly checked evidence from perceptual return requests.
+
+The [dated return for Q01–Q20](TV%20Audiovisual%20Reconciliation/VERIFIER_RETURN_20261122.md) maps the verifier’s reports to corrected master-picture timestamps, measured audio boundaries and by-ear evidence. For Takina’s first depicted island discharge use E13 16:07.675/.717. E02 serves as the standard-opening comparison. The [later TV return](TV%20Audiovisual%20Reconciliation/OWNER_LISTENING_RETURN_20261123.md) identifies the distinct finale arrangement, “ALIVE LycoReco Version,” near 09:05–09:12. It gives the speaker-return locators for E01 C0237, E05 C0358/C0365, E06 C0448, E09 C0374 and E12 C0115/C0419–0420, and the E13 cable-tie rescue at 11:09.628–11:13.840 (#000621–627, C0245–46).
+
+The [23 November source recheck](TV%20Audiovisual%20Reconciliation/SOURCE_RECHECK_20261123.md) locates the pendant exchange in E04 C0297–0300, #000815/818 and master seeks 14:49.250–14:51.250, with the callback at E13 C0430–0439. E12 C0419–0426 and #001207/1209/1210/1212–1215 distinguish the report, withdrawal, field relay and resumed command. E13 C0404–0405 and C0422–0425 and #001049/1051/1055 versus #001087/1089/1093 distinguish the items and their recipients.
+
+The [23 November audit recheck](TV%20Audiovisual%20Reconciliation/AUDIT_RECHECK_20261123.md) gives cue and frame locators for corrected speakers. Retrieve E06-CLM-014/015 and E06-AUD-003 with E06 C0318–0322 and #000789: Mizuki speaks C0318–0320, and Takina's first line is C0322. E05 C0169–0171 and #000508 separate Kurumi's inference from Mika's answer. E10 C0440–0442 and #001036 give Mika's words to Chisato. E11 C0430 and #001185 give Majima's line. E12 C0471–0473 and #001291/#001296–#001298 give the bag and charm, with the E08 gift at C0419–0424 and #001098.
+
+The [E05/E06/E08 attribution recheck](TV%20Audiovisual%20Reconciliation/SOURCE_RECHECK_E05_E06_E08.md) gives C0365 and the separate C0394–0396 alibi exchange in E05, the E06 C0098–0102 and C0319–0322/C0450–0455 speaker assignments, and the E08 C0129/C0141 floor and telephone assignments. Selected cue and frame clocks have distinct evidentiary roles.
+
+The [19 December TV recheck](TV%20Audiovisual%20Reconciliation/SOURCE_RECHECK_20261219.md) gives one-based ASS and program presentation times. For E10 use C0030–0050, C0064–0065, C0127–0139 and C0174. Compare E01 C0215–0217 for the dismissal threat. In E12 retrieve 07:00.503–07:01.921 for the ceiling cut, 07:55–08:17 for the protective shot, and 10:03.978–10:16.85 for pursuit through the identity statement. For E13 distinguish 10:06.105 at the door, 10:37.345 at Majima’s coat, 10:42.141 on damaged glass, 10:53–11:03.580 for fire and failure, and 11:10.420 for the launcher. Match coordinates in the recheck refer to sound templates. Frame times remain the visual locators. The older “live-capable Chisato restraint” label is historical. For current use, see N2 on the unverified load and Q8 on risk.
+
+## Supplementary text and page routes
+
+The [cross-source crosswalk](../06%20Cross-Media%20Analysis/LYCORIS_RECOIL_CROSS_SOURCE_CHARACTERIZATION_CROSSWALK.md) links to the 12 narrative readings and records their accepted A2, B1 and C1 comparisons. The [character reconstruction evidence matrix](LYCORIS_RECOIL_CHARACTER_RECONSTRUCTION_EVIDENCE_MATRIX.md) connects those comparisons to specific anime states and claim identifiers. The table in section 6 records individual source acceptance. In a Japanese prose EPUB cite OPF spine and nonempty paragraph after removal of ruby annotation. In image-only EPUBs, locate the contributor and 1-based OPF page range first, then distinguish title plate, enacted panels and the signed creator note. Printed folios and spine ordinals can differ. The [supplementary participation record](LYCORIS_RECOIL_SUPPLEMENTARY_READING_RECEIPT.md) distinguishes principal inspection from independent coverage. The [Heroine Archive reference reading](LYCORIS_RECOIL_HEROINE_ARCHIVE_REFERENCE_READING.md) supplies credited speaker and printed-page locators under P_PARATEXT.
 
 ## 1. Responsibility
 
@@ -149,18 +173,18 @@ A supplied clip should be registered here with Drive ID/hash if it becomes part 
 
 | Source | Class | Drive ID | Current integration access |
 |---|---|---|---|
-| `Ordinary days` | A2 | `1RlbZEqj3xaeGMu-Po26GwltJ45jYHnEu` | `LOCKED_UNTIL_ANIME_NATIVE_FREEZE` |
-| `Recovery days` | A2 | `1deAImiwPdORptTtsxdqliFlHPM4wAbav` | `LOCKED_UNTIL_ANIME_NATIVE_FREEZE` |
-| `Gluttony days` | A2 | `1dVgGlPdZBlBEILdoqyPdHeAkdH7xfKdR` | `LOCKED_UNTIL_ANIME_NATIVE_FREEZE` |
-| `Recollect V01` | B1 | `1a5RZc2N4Lq9mjweXjbl1lhOBSJJ2iQ1J` | `LOCKED_UNTIL_ANIME_NATIVE_FREEZE` |
-| `Recollect V02` | B1 | `1EtC-4C9e19aq_y4gCOTURxz7COj0s2kc` | `LOCKED_UNTIL_ANIME_NATIVE_FREEZE` |
-| `Reload` | C1 | `1iz1TLjqBuNLGleyeYgLdSDxzdfa07shi` | `LOCKED_UNTIL_ANIME_NATIVE_FREEZE` |
-| `Reload 02` | C1 | `1RXo71dZANCFqQeDRVh2clJy7kQL8-Ei8` | `LOCKED_UNTIL_ANIME_NATIVE_FREEZE` |
-| `Reload 03` | C1 | `1CmKsnv7fgpuJOrHJUTDLJh4qUKbvRC1N` | `LOCKED_UNTIL_ANIME_NATIVE_FREEZE` |
-| `Repeat` | C1 | `1c5fzbhWdtt87yoXnEM88nKl56WVm7Mnv` | `LOCKED_UNTIL_ANIME_NATIVE_FREEZE` |
-| `Repeat 02` | C1 | `1VrPMT-ysH6Hoe4ODXhw6b263WFkbI1j7` | `LOCKED_UNTIL_ANIME_NATIVE_FREEZE` |
-| `Repeat 03` | C1 | `1uozt-it-6OqgX8ZnHSLCCRuI3eRZZwDg` | `LOCKED_UNTIL_ANIME_NATIVE_FREEZE` |
-| `React` | C1 | `1ynVbUqVGgs_NtGdWzFduy7U6vsWQQG2f` | `LOCKED_UNTIL_ANIME_NATIVE_FREEZE` |
+| `Ordinary days` | A2 | `1RlbZEqj3xaeGMu-Po26GwltJ45jYHnEu` | `SOURCE_NATIVE_ACCEPTED` |
+| `Recovery days` | A2 | `1deAImiwPdORptTtsxdqliFlHPM4wAbav` | `SOURCE_NATIVE_ACCEPTED` |
+| `Gluttony days` | A2 | `1dVgGlPdZBlBEILdoqyPdHeAkdH7xfKdR` | `SOURCE_NATIVE_ACCEPTED` |
+| `Recollect V01` | B1 | `1a5RZc2N4Lq9mjweXjbl1lhOBSJJ2iQ1J` | `SOURCE_NATIVE_ACCEPTED` |
+| `Recollect V02` | B1 | `1EtC-4C9e19aq_y4gCOTURxz7COj0s2kc` | `SOURCE_NATIVE_ACCEPTED` |
+| `Reload` | C1 | `1iz1TLjqBuNLGleyeYgLdSDxzdfa07shi` | `SOURCE_NATIVE_ACCEPTED` |
+| `Reload 02` | C1 | `1RXo71dZANCFqQeDRVh2clJy7kQL8-Ei8` | `SOURCE_NATIVE_ACCEPTED` |
+| `Reload 03` | C1 | `1CmKsnv7fgpuJOrHJUTDLJh4qUKbvRC1N` | `SOURCE_NATIVE_ACCEPTED` |
+| `Repeat` | C1 | `1c5fzbhWdtt87yoXnEM88nKl56WVm7Mnv` | `SOURCE_NATIVE_ACCEPTED` |
+| `Repeat 02` | C1 | `1VrPMT-ysH6Hoe4ODXhw6b263WFkbI1j7` | `SOURCE_NATIVE_ACCEPTED` |
+| `Repeat 03` | C1 | `1uozt-it-6OqgX8ZnHSLCCRuI3eRZZwDg` | `SOURCE_NATIVE_ACCEPTED` |
+| `React` | C1 | `1ynVbUqVGgs_NtGdWzFduy7U6vsWQQG2f` | `SOURCE_NATIVE_ACCEPTED` |
 
 Exact SHA-256 and EPUB metadata remain canonical in `LYCORIS_RECOIL_V2_SOURCE_INVENTORY.md` and `04_books/audit_manifest.json`.
 
@@ -310,7 +334,7 @@ For anthology evidence always preserve contributor/story identity.
 | `E05-CLM-012` | E05 deep reading / character + relationship ledgers | 13:22-16:52; Takina volunteers against Jin, identifies armor, draws threat, `逃げて！`, directs client evacuation; `E05-AUD-005/006` | JP, VIS, ACTION, AUD-ACOUSTIC |
 | `E05-CLM-013` | E05 deep reading / character + revision ledgers | 16:22-16:59; `私には時間がない`, Chisato recommends evacuation before revenge request | JP, ETHICS, CAUSAL |
 | `E05-CLM-014`, `E05-CLM-015`, `E05-CLM-016` | E05 deep reading / character + revision ledgers | 18:41-19:09; Alan-purpose demand, `人の命は奪いたくない`, `誰かを助ける仕事をしたい`, hand-at-chest `これをくれた人みたいにね`; `E05-AUD-007/008` | JP, VIS, SELF-AUTH, ETHICS, AUD-ACOUSTIC |
-| `E05-CLM-017` | E05 deep reading / revision ledger | 18:18-20:42 causal sequence; Chisato refusal precedes full remote-client/fraud proof | JP, CAUSAL, ETHICS |
+| `E05-CLM-017` | E05 deep reading / revision ledger / TV attribution recheck | 18:18-20:42 causal sequence; C0365 at 18:36.39–18:39.10 strongly favors Mika’s first alibi; C0394–0396 contains Jin’s distinct later confirmation. Chisato’s refusal precedes confirmed fraud. Her audibility of C0365 remains open. | JP, CAUSAL, ETHICS |
 | `E05-CLM-018` | E05 deep reading / character + revision ledgers | 20:58-21:05; remote-control tour monitor, Yoshimatsu `あの男を使う計画`, Himegama response, Alan owl emblem | VIS, JP, ALAN, STRONG_INFERENCE |
 | `E05-CLM-019` | E05 deep reading / character + revision ledgers | 21:45; Majima `まずは１人目だ リコリス`; explicit Lycoris-killing frame | JP, VIS, ANTAGONIST |
 | `E05-CLM-020` | E05 deep reading / character + relationship ledgers | 21:58-22:10; Chisato `ぜ～んぶ ウソか`, Takina `いいガイドだったのは ウソじゃないと思います`, Chisato `ありがとう`; `E05-AUD-009/010` | JP, REL, EPISTEMIC, AUD-ACOUSTIC |
@@ -334,10 +358,10 @@ For anthology evidence always preserve contributor/story identity.
 | `E06-CLM-004`, `E06-CLM-005`, `E06-CLM-006`, `E06-CLM-023` | E06 deep reading / character + relationship ledgers | 03:48-04:55 household schedule/janken + 22:19-22:36 final `同棲` wager; frames `001182_subtitle-start+auto-visual-interval_00-22-19.900.jpg`, `001194_shot-change+subtitle-start_00-22-34.520.jpg`; `E06-AUD-009/010` | JP, VIS, REL, PLAY, AUD-ACOUSTIC |
 | `E06-CLM-007` | E06 deep reading / character ledger | Kurumi café play + DA intrusion/investigation sequences | JP, VIS, KURUMI, TECH |
 | `E06-CLM-008`, `E06-CLM-009` | E06 deep reading / character + revision ledgers | DA `極秘` refusal / Kurumi circumvention + later `リコリスを おとりにした`; secrecy/bait causal route | JP, INST, EPISTEMIC |
-| `E06-CLM-010`, `E06-CLM-011` | E06 deep reading / character + revision ledgers | Majima/Robota sequence; `そのＤＡとやらを ぶっ潰す`, 26 dead / balance; frame `000350_shot-change+subtitle-start_00-05-42.092.jpg` | JP, VIS, MAJIMA, IDEOLOGY |
+| `E06-CLM-010`, `E06-CLM-011` | E06 deep reading / character + revision ledgers / TV attribution recheck | Majima asks Robota C0098; Robota answers C0099–0100. Majima names DA C0101–0102 and supplies his count of 26 dead C0111; frame `000350_shot-change+subtitle-start_00-05-42.092.jpg`. | JP, VIS, MAJIMA, IDEOLOGY |
 | `E06-CLM-012` | E06 deep reading / character + revision ledgers | Robota/Himegama additional boss request, `頑張れ`, later Chisato footage shown to Majima | JP, VIS, ALAN, PROXY |
 | `E06-CLM-013` | E06 deep reading / character + revision ledgers | Kurumi identifies leaked DA drone footage as source of four Lycoris identities | JP, INST, EPISTEMIC, CAUSAL |
-| `E06-CLM-014`, `E06-CLM-015` | E06 deep reading / character + relationship + revision ledgers | 15:02-15:27 Kurumi confession and high-activation consequence statement; 21:08+ `私の行動の結果で クルミのせいじゃありません` / repair obligation; frames `000780_subtitle-start_00-15-02.550.jpg`, `000789_subtitle-start_00-15-21.650.jpg`, `001110_auto-visual-interval+shot-change_00-21-08.000.jpg`; `E06-AUD-003/007/008` | JP, VIS, CAUSAL, REL, AUD-ACOUSTIC |
+| `E06-CLM-014`, `E06-CLM-015` | E06 deep reading / character + relationship + revision ledgers / TV attribution recheck | 15:02–15:27 Kurumi’s confession and Mizuki’s statement of the consequences at C0319–0320; #000789 at 15:21.650 supports the latter. Kurumi apologizes at C0450; Takina owns the action and requests continued cooperation in C0451/C0453–0455. See `E06-AUD-003/007/008` and E06-C07. | JP, VIS, CAUSAL, REL, AUD-ACOUSTIC |
 | `E06-CLM-016` | E06 deep reading / character + relationship ledgers | post-fight Majima `見直したよ`, `あれじゃなきゃ 俺とはバランスが取れねえ`, request for more Chisato info | JP, MAJIMA, REL |
 | `E06-CLM-017` | E06 deep reading / character + revision ledgers | Majima fight visually degrades Chisato sight/readability; 22:11 `千束の弱点は目ですね`; frame `001177_shot-change+subtitle-start_00-22-11.705.jpg` | VIS, JP, ACTION |
 | `E06-CLM-018` | E06 deep reading / character + revision ledgers | Majima fight `ゴム弾じゃなく 実弾にしておけば よかったな！`; Chisato retains nonlethal fire | JP, VIS, ACTION, ETHICS |
@@ -346,7 +370,7 @@ For anthology evidence always preserve contributor/story identity.
 | `E06-CLM-022` | E06 deep reading / relationship ledger | full safehouse/domestic arc + final Chisato `しばらく同棲 続けないと～` / Takina conditional wager/win | JP, VIS, REL, YURI-CODING |
 | `E06-AUD-001` | E06 deep reading / character + relationship ledgers | A1:E06@01:20 `#AUDIO_ACOUSTIC`; Takina 24-hour co-presence line (~-26.4 dBFS, ~259 Hz median) | AUD-ACOUSTIC, JP, REL |
 | `E06-AUD-002` | E06 deep reading / character ledger | A1:E06 early risk-assessment `#AUDIO_ACOUSTIC`; `可能性はゼロじゃありません` (~-28.1 dBFS, ~238 Hz median) | AUD-ACOUSTIC, JP |
-| `E06-AUD-003` | E06 deep reading / character + revision ledgers | A1:E06@15:21 `#AUDIO_ACOUSTIC`; `たきなはクビになりました` (~-22.1 dBFS, ~535 Hz median) | AUD-ACOUSTIC, JP, CAUSAL |
+| `E06-AUD-003` | E06 deep reading / character + revision ledgers / TV attribution recheck | A1:E06@15:21 `#AUDIO_ACOUSTIC`; Mizuki’s dismissal line `たきなはクビになりました` (mixed cue ~-22.1 dBFS, estimated median F0 ~535 Hz). | AUD-ACOUSTIC, JP, CAUSAL |
 | `E06-AUD-004` | E06 deep reading / character ledger | A1:E06 Chisato-threat mobilization `#AUDIO_ACOUSTIC`; `組事務所へ向かいます！` (~-23.3 dBFS, ~375 Hz median) | AUD-ACOUSTIC, JP |
 | `E06-AUD-005` | E06 deep reading / character ledger | A1:E06 urgent `千束のポンチョとスマホが！` (~-21.0 dBFS, ~410 Hz median) | AUD-ACOUSTIC, JP |
 | `E06-AUD-006` | E06 deep reading / character ledger | A1:E06@20:04 `#AUDIO_ACOUSTIC`; `弾切れです！` (~-17.1 dBFS; rough ~458 Hz median; short/mixed) | AUD-ACOUSTIC, JP |
@@ -396,7 +420,7 @@ For anthology evidence always preserve contributor/story identity.
 | `REL-CHI-TAK-E07-*` | relationship-state ledger | E07 05:24-21:48; subroutes `E07-CLM-004/005/013/014/022/023/024` | JP, VIS, REL, ETHICS, QUEER-CODING, AUD-ACOUSTIC |
 
 | `E08-CLM-001`–`004` | `LYCORIS_RECOIL_E08_DEEP_READING.md` / revision ledger | opening Yoshimatsu–Himegama doctrine; JP `選ぶ？`, `選ぶことなどできない`, birth-indicated `役割`, `ままごと`; `E08-AUD-001` | JP, IDEOLOGY, INST, AUD-ACOUSTIC |
-| `E08-CLM-005`–`012` | E08 deep reading / character + relationship ledgers | café deficit/accounting, ammunition-cleanup cost, parfait, Japanese school/Halloween, automation/investment, Yamagishi scheduling | JP, ORD, ECON, REL, VIS, AUD-ACOUSTIC |
+| `E08-CLM-005`–`012` | E08 deep reading / character + relationship ledgers | café deficit/accounting, ammunition-cleanup cost, parfait, Japanese school/Halloween, automation/investment, Yamagishi scheduling; C0129 has Kurumi attribute the floor request to Chisato, and C0141/C0146 distinguish Mika’s coverage request and incoming call | JP, ORD, ECON, REL, VIS, AUD-ACOUSTIC |
 | `E08-CLM-013`–`018` | E08 deep reading / character + relationship + revision ledgers | Chisato apartment; movies/drinks; Majima old-tower narration and Alan pin; `私は やりたいようにやります`, `俺とお前は同じだ`; benefactor defense | JP, REL, IDEOLOGY, VIS, AUD-ACOUSTIC |
 | `E08-CLM-019`–`022` | E08 deep reading / character + relationship ledgers | Takina armed arrival/fire; post-threat three-ring/one-ring and safehouse protocol; `どこにいても来てくれる`, `同棲` return play | JP, ACT, REL, SECURITY, AUD-ACOUSTIC |
 | `E08-CLM-023`–`026` | E08 deep reading / relationship + revision ledgers | Yoshimatsu-linked gun/pendant, cherry-blossom arrival memory, gift, `大切な場所なんでしょ？`, Chisato `ありがと` | JP, REL, OBJ, ORD, VIS, AUD-ACOUSTIC |
@@ -504,6 +528,44 @@ For anthology evidence always preserve contributor/story identity.
 | `TAK-MB-SHORT01-*` / `CHI-MB-SHORT01-*` / `MIK-MB-SHORT01-*` / `MIZ-MB-SHORT01-*` / `KUR-MB-SHORT01-*` | character-state ledger | mundane settled-character observations through Short 01 | JP, VIS, ORDINARY, CAFE, AGENCY, AUD-ACOUSTIC |
 | `REL-CHI-TAK-SHORT01-*` / `REL-CAFE-SHORT01-*` | relationship-state ledger | mundane dyad correction/reciprocity and seasonal chosen-family/service infrastructure | JP, VIS, REL, ORDINARY, CAFE |
 
+
+## Source locators · Short 02
+
+**LOC-SHORT02**. C035–36/041, #000051/084 for the call. C054–59, #000112/123/124 for work and excitement. C066–080, #000147/169/179/187 for the captive and closing staging. Bundle `LR_s00e02_screenshots.zip`, `dialogue_index.json`, `contact_sheets/` and `s00e02.complete-audio.flac`. [Source and intervals](../02%20Sequential%20Readings/Anime/LYCORIS_RECOIL_SHORT02_DEEP_READING.md).
+
+
+## Source locators · Short 03
+
+**LOC-SHORT03**. C002–16, glass and three arrivals. C020–35, the loanword and film guess. C040–56, notebook and receipt. C062–90, judging, coughing and Kurumi’s verdict. Bundle `LR_s00e03_screenshots.zip`, `dialogue_index.json`, `contact_sheets/` and `s00e03.complete-audio.flac`. [Source and intervals](../02%20Sequential%20Readings/Anime/LYCORIS_RECOIL_SHORT03_DEEP_READING.md).
+
+
+## Source locators · Short 04
+
+**LOC-SHORT04**. C011–29 plate/secrecy, C033–45 hair and the camera, C047–61 reassessment, C067–82 scare and placard, C087–105 money and disputed presence. Bundle `LR_s00e04_screenshots.zip`, `dialogue_index.json`, `contact_sheets/` and `s00e04.complete-audio.flac`. [Source and intervals](../02%20Sequential%20Readings/Anime/LYCORIS_RECOIL_SHORT04_DEEP_READING.md).
+
+**Short 04 additional source checks.** The actual desktop replay begins at #000034 (00:27.236). Compare #000185 (03:19.635) with #000187/188 (03:24.020/03:25.565): a pale bow-topped figure distinct from the large foreground mascot head occupies successively different positions behind the café group. C087 is the bill discussion; C091 is the later absence report. The final FLAC contains two stereo signed-16 exact-zero runs at 03:51.459592–51.900159 and 03:53.004399–53.672857. C104 and C105 begin within those intervals.
+
+
+## Source locators · Short 05
+
+**LOC-SHORT05**. C006–19 facility and milkshake; C027–43 lodging and uniform; #000114/118/123/126/C052–58 private fitting; #000132/134/143 and C063–71 concealed witness; C079–84 ending. Bundle `LR_s00e05_screenshots.zip`, `dialogue_index.json`, `contact_sheets/` and `s00e05.complete-audio.flac`. [Source and intervals](../02%20Sequential%20Readings/Anime/LYCORIS_RECOIL_SHORT05_DEEP_READING.md).
+
+**Short 05 frame-order qualification.** C032 places the simultaneous verbal objections at 01:06.88. #000059/061 at 01:15.325 and 01:16.550 show Takina holding Sakura across Chisato’s later permission, C035–36. They establish continued physical restraint, not its precise onset at the objection. #000118 shows Takina posing with an empty hand; the small rectangle behind it belongs to the locker. At 02:37.2 she points in a dark uniform. C058/#000128 marks Sakura’s reaction at 02:26.330, followed by the orange streaks and #000129 at 02:28.080. #000132 at 02:32.880 shows the restraint. Use [the TV launcher comparison](Shorts%20Audiovisual%20Reconciliation/OWNER_LISTENING_RETURN_20261123.md#short-05-restraint-device) for the stronger inference about how Takina pinned Sakura.
+
+
+## Source locators · Short 06
+
+**LOC-SHORT06**. C002–20 tailoring and cover; C025–47 fan politics; C052–61 designs and veto; C070–81 travel, board games and departure; C082–93 Fuki/Mika, outfit and credits. Bundle `LR_s00e06_screenshots.zip`, `dialogue_index.json`, `contact_sheets/` and `s00e06.complete-audio.flac`. [Source and intervals](../02%20Sequential%20Readings/Anime/LYCORIS_RECOIL_SHORT06_DEEP_READING.md).
+
 # 9. Current authority statement
+
+Current release-order boundary: **SHORT06**. See the per-unit Short records above. The source-native forecasts and tests are recorded in the prospective register. Supplementary narrative evidence is outside the current A1 boundary.
+
+### Short 01 historical closeout
+
+
+
+
+
 
 The index now routes load-bearing V2 claims through `SHORT01_OUTBOUND_FREEZE`, including `SHORT01-CLM-001`-`019`, `SHORT01-VIS-001`-`002`, and `SHORT01-AUD-001`-`013`. Short 01 closed as `VIDEO_NOT_REQUIRED`; `s00e01.complete-audio.flac` (Drive `12ihCMW8IkdFjlz1TVEH4SuliSPjgiLGb`) is the registered lossless Layer-B master and is natively 44.1 kHz stereo 16-bit. `CP4_POST_E13` remains the governing full checkpoint and `SHORT01_OUTBOUND_FREEZE` is the current source-unit boundary for Short 02. Perceptual voice evidence remains separately typed and unverified. Supplementary EPUBs remain locked until all six shorts close and the anime-native baseline freezes.

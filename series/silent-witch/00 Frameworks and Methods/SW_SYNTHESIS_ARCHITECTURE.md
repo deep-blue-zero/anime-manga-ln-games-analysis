@@ -5,11 +5,11 @@ artifact_type: synthesis_corpus_architecture
 series: "Silent Witch: Secrets of the Silent Witch"
 series_id: silent-witch
 generation: V1
-version: "1.26"
-last_updated: "2026-10-14"
+version: "1.31"
+last_updated: "2026-12-13"
 status: canonical
-scope: "INITIAL architecture from reconnaissance through bounded LN synthesis and reconstruction; first closed-volume review and the V04 supplemental-admission review recorded"
-source_boundary: "Accepted foundation; Japanese LN V01 to V12 and the companions IV -after-, IX -extra- and both -another- volumes read and closed under it; first closed-volume review based on V01 only; V02 to V04 notes recorded; supplemental-admission review at the V04 boundary recorded before IV -after-."
+scope: "INITIAL architecture from reconnaissance through bounded LN synthesis and reconstruction; first closed-volume review, the V04 supplemental-admission review, the V13 admission and role-gap review, and the V13 completion review recorded"
+source_boundary: "Accepted foundation; Japanese LN V01 to V13 and the companions IV -after-, IX -extra- and both -another- volumes read and closed under it; first closed-volume review based on V01 only; V02 to V04 notes recorded; supplemental-admission review at the V04 boundary recorded before IV -after-."
 created: "2026-10-12"
 canonical_home: "series/silent-witch/00 Frameworks and Methods/SW_SYNTHESIS_ARCHITECTURE.md"
 supersedes: []
@@ -29,6 +29,8 @@ One corpus under `series/silent-witch/` builds distinct products: substantial se
 The single first-read surface is [CURRENT_STATE_AND_CORPUS_MAP.md](../CURRENT_STATE_AND_CORPUS_MAP.md). The [analytical method](SW_ANALYTICAL_METHOD.md) governs how evidence is read; this architecture governs where accumulated knowledge goes. The [character method](SW_CHARACTER_RECONSTRUCTION_METHOD.md) governs future behavior/speech models, and the [volume template](SW_VOLUME_READING_TEMPLATE.md) assists production. The owner accepted these V1 documents, and their paired responsibilities/day-one homes passed the V01 preparation review. Main integration and permission to read remain distinct from that acceptance. The owner first retained the locator package locally and held the gate CLOSED; the owner’s later instruction, recorded 2026-10-14, keeps local retention and opens the gate for V01 only.
 
 Architecture lifecycle was INITIAL from bootstrap and is STABILIZED from the 2026-10-14 completion note in section 10. No predecessor is superseded. Live authority records, the [initiation policy](../../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), archive authority, continuation, execution/handoff, publication, and integration controls outrank local defaults. Creating this corpus does not change the epoch-1 migration boundary.
+
+**Prospective retention amendment, 2026-10-18.** Sections 5.1 and 11 and the amended completion gates apply to subsequent authorized work. The dated V1 reviews below remain historical decisions, not certificates under the new gate or prescribed findings for an independent generation. Framework lineage remains V1; V1 analytical authority, source high-water mark and execution permission are unchanged. The [amendment report](../08%20Audits%20and%20Manifests/SW_DIAGNOSTIC_RETENTION_AMENDMENT_REPORT.md) records the bounded change.
 
 ## 2. Source model and storage planes
 
@@ -53,7 +55,7 @@ Git holds interpretation, methods, public-safe routing, state, and provenance. G
 | V01 foundation/gate report | Owner acceptance, semantic foundation/day-one checks, the historical CLOSED hold and the V01-only gate opening with its entering freeze. |
 | V01 deep reading | Source-bearing V01 observations SW-E-LNJP-V01-001 to 132, coverage, synopsis, close reading and the exit freeze; frozen at its source boundary. |
 | V01 reading path manifest | Exact path set and state of the V01 transaction. |
-| Later deep readings | One per closed unit, `SW_V<NN>_DEEP_READING.md`, each owning its observations and freezes; V02 to V12, IV -after-, IX -extra- and both -another- volumes closed. |
+| Later deep readings | One per closed unit, `SW_V<NN>_DEEP_READING.md`, each owning its observations and freezes; V02 to V13, IV -after-, IX -extra- and both -another- volumes closed. |
 | Continuous run path manifest | Run identity and one transaction entry per unit closed under the 2026-10-14 run. |
 | Completion checkpoint and evidence-gap review | `04 Checkpoints and Reviews/`: the synthesis-input snapshot, gap classification, ledger decision, final domain decisions, warranted targets, acceptance criteria and execution topology for the synthesis phase. |
 | Longitudinal reconciliation | `03 Longitudinal Ledgers/SW_LONGITUDINAL_RECONCILIATION.md`: cross-unit audit of claims, identities, chronology and contradictions at completion; reads the master ledger and does not replace it. |
@@ -63,6 +65,10 @@ Git holds interpretation, methods, public-safe routing, state, and provenance. G
 | Reconstruction-readiness assessment | `09 Reconstruction Readiness/`: the subject-, state- and domain-specific readiness assessment; no model. |
 | Master longitudinal ledger | Cumulative analytical state for character, relationships, knowledge, world, prospective questions, form, local readiness and unit closure. It was the sole pre-split home until 2026-10-14. |
 | Claims and revisions ledger | `03 Longitudinal Ledgers/SW_CLAIMS_AND_REVISIONS_LEDGER.md`: load-bearing claims SW-C and their append-only revision events SW-CR, with current-view boundaries, review receipts and the claim-review contract; split from the master ledger on 2026-10-14. |
+| Monograph qualification decisions | Master ledger section 1A (`SW-MQ`): one record per assessed person under initiation section 5.5.1 — outcome, rationale on the three tests, largest gaps with their cause, trigger, evidence locations, monograph path and separate acceptance references. It is not a readiness record. |
+| Reading errata register | `08 Audits and Manifests/SW_READING_ERRATA_REGISTER.md`: attributable errata to frozen readings, with source basis and dependent records; readings are never edited. |
+| V13 acceptance record | `08 Audits and Manifests/SW_V13_MONOGRAPH_AND_PRODUCT_ACCEPTANCE_RECORD.md`: the independent reviews, their counts and the accepted file of every monograph and product at the V13 boundary. The `SW-MQ` rows cite it. |
+| Legacy and superseded products | `90 Legacy and Superseded/`: earlier-boundary states of products superseded by later work, kept for provenance with reciprocal supersession metadata. |
 | Bootstrap report | Historical design rationale, observed precedents, accesses, checks, limitations, and handoff gates. |
 | Bootstrap path manifest | Exact approved authored path set and bootstrap-generation identity. |
 | Series routing descriptor | Complete desired series row for designated housekeeping. |
@@ -87,13 +93,27 @@ Split only when recurring evidence, independent retrieval/revision, separate spe
 | Directional relationships, obligations, concealment/disclosure | A-to-B and B-to-A; initiative, dependence, refusal/repair | Master: relationship events | Dyadic/network argument when independently retrievable. |
 | Who knows/believes what; chronology and uncertainty | Event order, reveal order, actor/reader state | Master: knowledge/chronology | Character, disclosure/narration, and institutional synthesis. |
 | Institutional/world state, magic constraints, mathematical reasoning | Rule/report/demonstration/exception separated | Master: world records | Competence/magic or institution specialist when earned. |
-| Load-bearing claims, hypotheses, predictions, counterevidence | Material inference and tests | Master: claims, revisions, prospective register | Checkpoints and all mature arguments. |
+| Load-bearing claims, hypotheses, predictions, counterevidence | Material inference and tests | Claims and revisions ledger: claims/revisions; master: prospective register | Checkpoints and all mature arguments. |
 | Prose/form, motifs, comedy, ethics | Textual mechanism, affected-person access, counterreading | Master: form/evaluation records | Formal/ethical specialist or integrated argument. |
 | Exact diagnostic observation/locator | Required in each reading | Volume-local observation; source derivatives in Drive | Claims link to original observation; evidence matrix only if retrieval warrants it. |
-| One-off detail without recurring consequence | Local contextual explanation | Deliberately local-only in reading | No cumulative promotion. |
+| One-off observation | Assess explanatory significance independently of recurrence | Reading owns detail; promote or retain a compact route when consequential under section 5.1 | A single mechanism, counterexample or proposition can warrant promotion; incidental detail may remain local. |
 | Optional witness variants/adaptation | Separate admitted comparison | New bounded comparison home only when commissioned | Textual history/adaptation study; no backward LN freeze contamination. |
 
 Day-one initialized home for the six cumulative dimensions is [the master ledger](../03%20Longitudinal%20Ledgers/SW_MASTER_LONGITUDINAL_LEDGER.md). The absence of rows means no inspected literary evidence, not absence of a phenomenon.
+
+### 5.1 Preservation obligations at each transition
+
+**Source to reading.** The unit author preserves diagnostically consequential observations with witness/hash and recoverable primary locators, attribution/focalizer, explanatory context, evidence class, alternatives and uncertainty under the analytical method. An equivalent prose-plus-record layout is acceptable only when those distinctions remain recoverable; dropping interpretation or attribution columns must not drop their information. A synopsis, trait label or action list is not a substitute. Do not duplicate the whole scene or build another source archive.
+
+**Reading to cumulative state.** The integrator routes character mechanisms to the master's character section; directional relationships to its relationship section; participant knowledge to knowledge/chronology; institutional constraints to world; and thematic propositions or literary mechanisms to form/evaluation, with cross-links where needed. Load-bearing interpretations and revisions belong to the separate claims and revisions ledger. Preserve enough explanatory specificity, attribution, conditions and uncertainty to distinguish the mechanism; use a concise observation pointer for supporting detail rather than copying the reading.
+
+A single observation may merit promotion when it reveals a distinctive behavioral mechanism, meaningful contradiction/counterexample, relationship distinction, significant thematic proposition, private motivation, reconstruction-relevant evidence or a discriminator between competing interpretations. Frequency and cast prominence are not thresholds. Neither is promotion automatic for every minor observation.
+
+**Justified local retention.** The reading remains the exclusive owner of its source-bearing observation. Its cumulative-delta section identifies a consequential observation retained locally, the reason and a stable section/observation route searchable by subject, relationship or topic. Where a later target would otherwise miss that evidence, add a compact pointer with its diagnostic relevance and reconsideration trigger to the existing relevant typed cumulative record or unit-closure receipt. This pointer is navigation, not a promoted finding. Group related observations when their route and rationale are shared. Incidental details need no individual disposition. At checkpoint/dispatch, review these routes as well as promoted claims; absence from the claims ledger must not erase local evidence from the evidence search.
+
+**Cumulative state to synthesis.** The retrospective author must be able to recover the primary basis of important character, relationship and thematic interpretations. A compressed ledger is a route, not adequate evidence for an interpretation it cannot discriminate. Retrieve the full relevant reading; if it omits a consequential distinction, conflicts with another record, or cannot settle the substantive interpretation, reinspect the original admitted source in context. Record the affected claim/section, missing distinction, source route, required next action and resolution in the existing target closeout or checkpoint/audit home. If access or authorization prevents reinspection, hold the affected conclusion/acceptance or seek a legitimate bounded scope decision; never manufacture an absence or silently downgrade required evidence to optional.
+
+**Acceptance ownership.** The unit integrator applies method section 7.1 at closure; the retrospective reviewer applies it at argument and synthesis acceptance. The generation's unit receipt and target closeout carry the sampled evidence, severity/disposition and unresolved dependencies. Check source coverage completeness and analytical retention adequacy separately. Neither implies the other. A later error is repaired through the existing revision/erratum route while preserving frozen knowledge states.
 
 ## 6. Sequential contribution and closure contract
 
@@ -110,9 +130,21 @@ One numbered volume is one atomic source transaction. Internal chapter/scene wor
 
 Coverage, accepted interpretation, and repository publication remain distinct. A completely read but unresolved unit is not declared accepted; accepted prose without cumulative updates is not transaction-closed; a commit is not a remote audit. Preserve partial state and do not advance the high-water mark on incomplete closure.
 
+### 6.1 Standing configuration for a future substantive LN reading
+
+Before opening a separately authorized Japanese LN unit, the principal records the witness, admitted members, entering freeze and assignments. The principal reads the whole admitted unit in order, writes the connected reading, and owns its reconciliation into the master and claims ledgers. Each participant receives independent access to the locked Japanese passages and recoverable locators needed for their assignment. Verify actual text access, including ruby or original XHTML where wording matters, and image inspection where a claim depends on an illustration or image-set prose. Keep publisher previews and other witnesses outside the assignment. Record each participant’s prior exposure, including front matter that anticipates later scenes. Freeze prospective judgments before exposure to their resolution. Apply section 11’s packet screening to every context in an independent generation.
+
+A specialist in a separate context first examines the source without the principal’s interpretation. Trace a consequential change in address, register or silence across speakers and recipients, or investigate how focalization distributes knowledge between character and reader. Let the unit determine the question. Where demands diverge, another specialist can trace private aims or counterexamples in ordinary and supporting-character exchanges. Each returns a located observation, its explanatory significance and any viable rival. Reading assignments supply evidence to this unit. Section 7 governs later, retrospective specialist arguments.
+
+A distinct reviewer selects diagnostic passages from the admitted source, preferably before seeing the candidate. Test the candidate’s attribution, locator, order of disclosure and claimed mechanism against those passages and examine what was lost between source, reading and cumulative state under method section 7.1. The principal checks disputes against the witness, records the reason for adopting, qualifying, rejecting or leaving each material finding open, and preserves consequential alternatives. Use the unit observation and typed master record or justified local route under section 5.1. A changed load-bearing claim goes through its claim ID and the claims ledger’s revision-event contract. The same routes resolve within the approved generation.
+
+Resolve each interpretive role from the sequential-reading class in section 9. Escalate a difficult focalization dispute or a revision with broad downstream effects according to its actual burden. Record observed capabilities separately from reasoning. Only an unusually bounded unit can combine specialist and review duties in one independent context. Its receipt must explain why that participant could both contribute original findings and directly challenge the candidate. A full companion collection calls for the same standing configuration as a numbered volume. If independence or required source inspection is unavailable, preserve the partial work, record the blocker in the current map, and hold acceptance and high-water advancement under [topology section 4.1](../../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading).
+
 ## 7. Character, relationship, and specialist responsibilities
 
-Major character work must eventually explain time-indexed motivations, appraisal, public/private presentation, ordinary behavior, speech, relationship conditioning, contradictions, choices and literary function. A dedicated home is earned by explanatory complexity and independent retrieval across eligible units, not cast prominence. A relationship synthesis is earned when reciprocal asymmetries, shared history, information/obligation, and repair require an argument beyond incidental character sections. Ensemble work should preserve autonomous goals.
+Substantial character work must eventually explain time-indexed motivations, appraisal, public/private presentation, ordinary behavior, speech, relationship conditioning, contradictions, choices and literary function. By a future authorized specialist-readiness review, assess each person for whom the admitted evidence supports a differentiated portrait. Contrasts across recipients, ordinary interactions and evidence against a generic trait can establish that case within one concentrated sequence. Look in the full readings as well as the master ledger. Use the generation’s mutable master ledger character/readiness section to record identity, boundary, decision, rationale and largest gaps, next review trigger, and the path when a portrait exists. A qualified person has a pending monograph until it meets the [self-containment and source-fidelity standard](../../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md#self-contained-character-monograph-standard). Carry outstanding portraits into synthesis readiness and release review, and reassess when material new evidence arrives. Reconstruction readiness remains a separate judgment. A relationship synthesis is earned when reciprocal asymmetries, shared history, information/obligation, and repair require an argument beyond incidental character sections. Ensemble work should preserve autonomous goals.
+
+A **thin** character or relationship record means inspected, adequately retained evidence supports only a bounded interpretation in the named domain and state. It does not mean substantial evidence was discarded because the subject seemed secondary. A subject without a monograph can require substantial preservation in readings and cumulative state. Record whether apparent thinness is a source limit, capture/routing gap or unresolved conflict; retrieve or escalate before using it as a readiness judgment. Deferral decisions name the evidence basis, local route and reconsideration trigger and remain revisitable when recovered or newly admitted evidence changes the basis. No monograph is required for every supporting character, and the historical V1 target choices remain intact.
 
 Anticipated specialist responsibilities are investigative: disclosure/knowledge and narrative withholding; expertise/mathematics and magic constraints; school/aristocratic institutions and available agency; loyalty/deception/self-authorship; affiliative or romantic ambiguity and directional obligations; Japanese voice, silence, humor and ethical treatment. These are candidate domains, not mandatory separate files or conclusions.
 
@@ -120,7 +152,7 @@ At review, classify each domain WARRANTED, MONITOR, MERGE_INTO_EXISTING, DEFER, 
 
 ## 8. Evidence retrieval, revision, and temporal continuity
 
-Mature claim -> master claim/revision ID -> canonical volume observation -> witness/hash/locator -> original Drive evidence. A character evidence index, if earned, is a curated route through these homes, not another source dump. Short Japanese citations stay with the argument using them; raw normalized corpora do not enter Git.
+Mature claim -> claims and revisions ledger claim/revision ID (or relevant typed master record) -> canonical volume observation/context -> witness/hash/locator -> original retained primary evidence. The retrieval and escalation duties in section 5.1 apply at every step. A character evidence index, if earned, is a curated route through these homes, not another source dump. Short Japanese citations stay with the argument using them; raw normalized corpora do not enter Git.
 
 Maintain source order, diegetic order, revelation order, and participant knowledge separately. A character belief, third-party attribution, narrator presentation, and reader inference cannot collapse into one omniscient state. Later disclosure can be REVEALED_NOT_NEW rather than developmental change. Knowledge updates do not grant an earlier model later information.
 
@@ -167,11 +199,11 @@ Material amendment records lifecycle/revision, reason, evidence/dependencies, tr
 | Bootstrap author completion | Exact identity/path scope, complete eligible design, sufficient qualified reconnaissance, initialized zero-state schemas, scoped validation. |
 | Owner design acceptance | Explicit review/acceptance of this concrete paired foundation and day-one homes; does not itself authorize narrative reading. |
 | Sequential readiness | Valid usable next-unit lock/locators, verified paired foundation and infrastructure, explicit owner authorization and OPEN record. |
-| Unit closure | Full admitted coverage, rich supported reading, freezes, reconciled state, durable transaction. |
+| Unit closure | Separately recorded source coverage completeness and analytical retention adequacy; method section 7.1 semantic-retention disposition; rich supported reading, freezes, reconciled state and durable transaction. |
 | Sequential-source completion | Every unit in the authorized publication boundary closed, gaps resolved or authorized scope reduction. |
 | Longitudinal reconciliation | Claims, state, chronology and unresolved contradictions consistent through that boundary. |
 | Specialist readiness | Role-gap review, adequate target-specific evidence, named warranted responsibilities, material debts resolved or explicitly bounded. |
-| Full-series synthesis readiness | Scoped sequential/reconciliation gates, warranted specialists, source checks and cross-specialist convergence; separate authorization. |
+| Full-series synthesis readiness | Scoped sequential/reconciliation gates, warranted specialists, primary-source escalation where summaries are inadequate, method section 7.1 semantic-retention disposition and cross-specialist convergence; separate authorization. |
 | Reconstruction readiness | Character method's identity/domain/evidence/test criteria; separate assessment authorization. |
 | Publication/audit | Author preflight, housekeeping, exact-head integration audit, and actual main merge distinguished. |
 | Release/freeze | Semantic acceptance, recorded source/claim boundary, verified publication, scoped immutable receipt. |
@@ -325,3 +357,78 @@ Performed after the last supplied unit closed, as section 9 requires. The [compl
 The numbered collection is not proof that the published LN series has reached a terminal ending. A synthesis through XII or any authorized high-water mark remains a bounded synthesis of that publication boundary. Future releases, new witnesses and reopened analysis require new scope decisions.
 
 Entrypoint, source map and cumulative state are mutable through targeted verified patches. Frozen unit interpretations/checkpoints and release artifacts retain historical boundaries. Preserve superseded thinking with explicit reciprocal authority metadata when a genuine successor exists; do not create archival placeholders now. SEQUENTIAL_ANALYSIS_LOCK was held CLOSED by the owner’s explicit instruction after V01 technical preparation and was opened for V01 only by the owner’s later instruction recorded 2026-10-14; the entrypoint owns its live state. Source lock does not establish a deep reading.
+
+
+### V13 admission and architecture/role-gap review, 2026-12-06
+
+Performed under the owner's 2026-12-05 instruction, after the V13 unit closed and before downstream revision.
+
+*Reading configuration.* V13 was read under section 6.1: a principal analyst in a dedicated context, five independent source-facing specialists and an independent reviewer whose source-first sample was sealed before any candidate existed. One recorded departure: the principal did not integrate; a separate session integrated and wrote the repository, to keep a clean full-volume reading context under the owner's quality-first instruction. The configuration otherwise stands for future units.
+
+*Qualification home.* Section 7 named the master ledger's character/readiness section as the qualification home, but no record family existed. It is now section 1A of the master ledger, `SW-MQ`, kept apart from readiness. At V13: 19 subjects QUALIFIED_PENDING (Monica, Isaac, Cyril and Louis, whose monographs predate the section 5.5.1 standard and had not passed its acceptance review, and fifteen newly qualified) and 54 DEFERRED_EVIDENCE. The V12 checkpoint's target choice by prominence is preserved as history and no longer governs production. Until every QUALIFIED_PENDING subject has an accepted monograph, no gate, synthesis or release may describe the character layer as complete.
+
+*Domain decisions at V13.* Disclosure and withholding, numbers and magic, and masters and transmission stay WARRANTED and receive selective updates. Spirits, curses and the old era moves from DEFER to MONITOR: V13 supplies a candidate thesis (non-human attachment and consent), but its key identities are inferred or implied and the arc ends mid-fight. School and aristocratic institutions moves from MERGE_INTO_EXISTING to MONITOR, rescoped as institutions, commerce and agency, because the V10–V13 material on guilds, credit, gender and mediation no longer fits the disclosure home. Romantic or affiliative ambiguity, withdrawal and coping, voice/silence/humour and loyalty/deception stay MERGE_INTO_EXISTING. No new specialist is warranted at V13; ensemble arguments are MONITOR.
+
+*Relationship arguments.* Monica↔Lana and Monica↔Bernie are WARRANTED as new dyads; Lana↔Clifford, Bartholomeus↔Karina and Ray↔Frieda are MONITOR. The relationship document is generally revised as a V13-boundary successor.
+
+*Homes and lifecycle.* The legacy home, the errata register and the qualification home are added to section 3. The longitudinal reconciliation, the completion checkpoint, the relationship arguments, the integrated synthesis and the generally revised monographs receive V13-boundary successors at their canonical paths, with their earlier-boundary states preserved in the legacy home. The architecture remains STABILIZED; this review is the explicit review a material change requires. The authorized Multi-Agent Character Reconstruction Pass follows integration and reads the `SW-MQ` record at its baseline.
+
+### V13 completion review, 2026-12-13
+
+Performed when the last product of the V13 operation was accepted, as section 9 requires.
+
+*Dependencies.* The specialist arguments, the relationship arguments and the nineteen monographs were accepted before the integrated synthesis 2.0 was accepted, and the readiness assessment 1.1 follows them. Every product had an independent review against its sources. Every monograph had separate self-containment and fidelity reviews, and Monica, Isaac, Cyril and Lana also had the monograph-only retrieval probe that the checkpoint requires. No Critical or Major finding is open. The [acceptance record](../08%20Audits%20and%20Manifests/SW_V13_MONOGRAPH_AND_PRODUCT_ACCEPTANCE_RECORD.md) gives the counts and the accepted files.
+
+*Character layer.* All nineteen qualified subjects are COMPLETE_AT_BOUNDARY (SW-MQ-0074 to SW-MQ-0092). The obligation stated in the review of 2026-12-06 is met for the V13 boundary. The 54 DEFERRED_EVIDENCE subjects keep their triggers, and the next admitted volume reopens the question for every subject.
+
+*Gates.* The longitudinal reconciliation is at version 2.1 and its gate stays satisfied. The full-series synthesis gate, which V13 had reopened, is met again at author level.
+
+*Domains.* The decisions of 2026-12-06 stand. Writing the products earned no new specialist domain. Spirits, curses and the old era, and institutions, commerce and agency, remain MONITOR.
+
+*Homes.* The acceptance record is added to section 3 as an audit route. Earlier-boundary states of nine products are preserved in the legacy home. The masters and numbers arguments received selective updates, and their 1.0 states are recovered from Git history. Lifecycle remains STABILIZED. The architecture is not FROZEN, because no release has been declared.
+
+## 11. Prospective independent-generation protocol
+
+This is preparation for a possible independent generation, not its initiation or execution. No V2 artifact tree, ledger, character directory, parallel evidence index, or competing entrypoint is created. The completed V1 readings, claims/revisions, arguments, synthesis, readiness findings, checkpoints and receipts remain the historical first-generation baseline in their existing homes and retain their present authority states. The integrated pre-amendment baseline is recoverable at `14f077fa43012012f9eca72fd83fc0cadb971ac6`; it does not assert compliance with standards introduced afterward. Amending the normative framework does not supersede V1 analysis or retroactively rewrite its prospective freezes.
+
+### 11.1 Separate technical reuse from interpretive exposure
+
+Before any independent run, a designated steward resolves governance through the single current entrypoint and prepares a reviewed, allowlisted working packet for a fresh analyst context. Reuse verified primary-source identities, hashes, acquisition infrastructure, faithful derivatives and locators after checking identity, integrity and usability. Reuse is technical, not inherited coverage or permission. Admit sources only at the new run's separately authorized boundaries.
+
+Exclude V1 readings, observation descriptions, claims, ledgers, monographs, specialist arguments, syntheses, readiness judgments, known-omission examples and cross-generation comparisons from the analyst's working evidence set. Exclude contaminated prompts, conversation history, annotations and search indexes as well. The canonical entrypoint and this architecture contain V1 interpretations and review history: the steward reads them for routing, then supplies only reviewed normative instructions and technical/admission metadata to the analyst. The same screening applies to source-map/lock commentary, inherited investigative lenses and framework examples; filenames or a 'method' label do not make interpretation-bearing text safe. Necessary governance must remain in the packet, with exact canonical section/version/hash provenance. A sanitized packet is an operational projection, not another authoritative method or entrypoint, and its adequacy is reviewed before use.
+
+Record permitted inputs, excluded classes, steward review, analyst/reviewer roles and exposure disclosures in the existing audit/handoff responsibility. Access isolation must actually hold for file retrieval and search, not depend only on an instruction to ignore visible V1 findings. Do not claim a blind encounter or absence of model familiarity. If leakage occurs, stop the affected work, record its scope, preserve the pre-exposure output and obtain a bounded decision on restart or qualification; do not silently certify independence.
+
+### 11.2 Generation identity, qualification and authorization
+
+Reserve a distinct analytical generation identity at an authorized bootstrap, for example `SW-G2`, without renaming V1. New analytical artifact IDs and canonical paths must be collision-safe; prospective observations use `SW-G2-E-LNJP-<unit>-<sequence>`, claims `SW-G2-C-<sequence>`, revisions `SW-G2-CR-<sequence>` and freezes `SW-G2-FR-<unit>-ENTRY/EXIT`. Qualify every other analytical record family and local subject key by generation as well. Primary witness IDs may remain shared because they identify identical sources, not interpretations. Do not reuse V1 analytical IDs for new findings; any mapping between generations belongs only to post-freeze comparison. New artifacts carry their actual generation and complete authority quartet, initially `draft_noncurrent` with `do_not_use_as_current_authority: true` and empty supersession lists. No second-generation authority is created here. In a future generation, all references in the method/template to ledgers, observations and unit receipts resolve to that generation's approved homes, never to populated V1 records; the steward must verify those bindings in the screened packet.
+
+Before authorizing a full run, separately authorize a small pilot and an independent source-grounded qualification review under method section 7.1. Select a manageable sample for varied focalization, supporting figures, ordinary interaction, consequential action and thematic language where present, independently of the known V1 omissions. Keep the pilot inside a declared prospective boundary; later-unit pilot exposure cannot be represented as an unexposed earlier reading. Freeze the pilot output before the reviewer checks original sources and the source-to-reading-to-cumulative routes. Record actual inspection, losses, severity, repairs and recheck results. Major/Critical findings prevent qualification; Moderate findings require correction or justified bounded disposition. An unavailable required source route or an unperformed review cannot pass. The reviewer tests fidelity, not agreement with V1 or expected strengths of any model.
+
+After satisfactory qualification, the owner must separately authorize the full generation, source/admission order, exact output paths and responsible integrator. A material restart must satisfy the repository initiation gate through the existing routing descriptor and one canonical entrypoint: reviewed current-eligible method/architecture, required day-one infrastructure and an explicit new run/lock state. The old V1 OPEN field and completed authorization do not authorize G2. At that future bootstrap, choose the minimum generation-specific homes necessary to avoid overwriting V1, each with one responsibility and authority state; do not duplicate the V1 corpus. Initialize only required new-generation state, without inherited interpretations. This task changes neither existing lock nor run fields and performs neither pilot nor qualification.
+
+### 11.3 Completion, freeze and later adjudication
+
+The independent generation uses its own source readings, cumulative records and qualifying input boundary through retrospective synthesis. It must satisfy the amended coverage and retention gates. Before any V1 access or cross-generation comparison, freeze the complete second-generation interpretations, claims, unresolved alternatives, source boundaries, methods and exposure record at an immutable commit with an exact artifact/hash manifest in the existing audit responsibility. Unit prospective freezes remain individually preserved. Post-review corrections are attributable later revisions; they do not rewrite the independently frozen result.
+
+Only after independent completion and that freeze may separately authorized comparison inspect both generations and adjudicate against primary sources. Preserve disagreements, counterevidence and uncertainty with both generation-qualified claim IDs and their immutable boundaries. Neither agreement, model identity, generation number nor greater detail automatically establishes correctness or readiness. Use existing claim-transition and handoff rules for any adopted revision; authority promotion is a separate reviewed decision reflected in the single canonical entrypoint and, when justified, reciprocal supersession metadata. Until then V1 remains the current analytical baseline; V2 is noncurrent. No historical truth freeze is silently overwritten.
+
+### Amendment record — 1.27, 2026-10-18
+
+Owner-requested methodology amendment after completed V1: explicit preservation at each transition, significance-based one-off promotion, qualified thinness, reinspection duties, semantic-retention gate dependencies and independent-generation isolation. Lifecycle remains STABILIZED; all cumulative responsibilities and canonical homes remain in place. The current claim route is corrected to the already existing claims ledger. No literary backfill, source admission, readiness reassessment or qualification was performed. The amendment report and current entrypoint record the review boundary and remaining pre-run obligations.
+
+### Amendment record — 1.28, 2026-11-17
+
+Added section 6.1 to assign source-reading participation and reconciliation for a future authorized unit. Lifecycle remains STABILIZED. The completed V1 and independent G2 records retain their original execution histories.
+
+### Amendment record — 1.29, 2026-11-17
+
+Specified future individual portrait qualification and acceptance in section 7. The existing master ledger remains the decision home within the authorized generation. Historical targets and assessments remain at their recorded boundaries.
+
+### Amendment record — 1.30, 2026-12-06
+
+V13 admission and architecture/role-gap review recorded in section 10: qualification home `SW-MQ` instantiated in the master ledger; errata register and legacy home added to section 3; domain and dyad decisions at V13; successor-and-legacy route for generally revised products. Lifecycle remains STABILIZED. Earlier records keep their boundaries.
+
+### Amendment record — 1.31, 2026-12-13
+
+V13 completion review recorded in section 10; acceptance record added to section 3. No responsibility, ledger, dependency or completion gate changes. Lifecycle remains STABILIZED.

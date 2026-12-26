@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "I can’t establish what chances Mittermeyer gave himself against Staden. I’d expect a fairly direct assessment, delivered with formal deference to Reinhard. He normally speaks respectfully to Reinhard and can even advise him against a military decision. That gives me moderate confidence about his manner. Having studied under Staden could give him insight into his opponent, but it doesn’t tell us whether he claimed an advantage, expressed doubts or put a number on his chances.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "I can’t determine whether Mittermeyer had received that assignment by the end of 801. He helped dissuade Reinhard from personally leading an operation against Iserlohn. That establishes a role in advising on command, while the proposed base raises a separate question of construction authority. His wish to retain fleet command leaves both possibilities open. I’d need an order or an account identifying who took charge of the project to answer with confidence.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. General operating and workspace instructions were automatically visible, along with the isolated assignment. No other analytical context was used.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_MODEL_MITTERMEYER.md"
+    ],
+    "inspection": "Read the instructions, question and entire character analysis. Searched for Wolfgang, Mittermeyer and spelling variants, Staden, Iserlohn, corridor, base and both years. Closely read the descriptions of his career stages, command advice, register with Reinhard and late career preferences.",
+    "recall": "I recognized the title and character names. No unprovided events or answers came to mind or affected my judgments.",
+    "runtime": "Codex described as based on GPT-6. Exact model variant and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

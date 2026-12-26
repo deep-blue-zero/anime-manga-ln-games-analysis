@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 4
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 institution, public-narrative, mechanics, personhood, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-03; targeted and episode-specific audiovisual evidence where visibility or operational sequence matters
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 institution, public-narrative, mechanics, personhood, relationship, language, form, chronology, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-03; targeted and episode-specific audiovisual evidence where visibility or operational sequence matters, with LL1–3 and LL8 for the opening arc and QR1–2 and QR5–8 for the DOS cases, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-I01
@@ -163,6 +163,7 @@ supporting_specialists:
 - 16_CROSS_ARC_RELATIONSHIPS_ALLIANCES_MENTORSHIP_AND_RECOGNITION.md
 supporting_evidence_artifacts:
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
+- TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
@@ -173,7 +174,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: '2026-08-17'
-last_updated: '2026-08-17'
+last_updated: 2026-12-21
+revision: AV-2026-12-21E
 ---
 # Agencies, Commission, Rankings, Media, Research, and Political Economy
 
@@ -184,6 +186,10 @@ This is the fourth Phase-4 system and thematic synthesis in the *To Be Hero X* V
 Its subject is not one villainous organization. It is the institutional field formed by the Commission (联合会), hero offices, management firms, platforms, newsrooms, laboratories, research projects, local communities, technical workers, security actors, publics, and the ranking/tournament order. These organizations compete, cooperate, conceal, expose, allocate, discipline, protect, and monetize. They solve real collective-action problems while repeatedly translating persons and relations into administratively useful assets.
 
 The source boundary is the frozen Mandarin-primary audiovisual Season 1, Episodes 1-24. The Phase-2 institutions ledger remains the narrower authority for episode-local findings, organization-specific claims, and protected institutional unknowns. The current claim register governs wording and confidence. Phase-3 specialists and Phase-4 Documents 01-03 supply character, narrative, ontological, and normative controls. This document integrates those layers without inventing a complete legal code, ownership map, ranking algorithm, or corporate charter that Season 1 does not provide.
+
+**Revision AV-2026-12-21A.** For §§13, 15, 18, 21 and 24 read the [formal audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_AV_FORM_MICROSEQUENCE_AUDIT.md) §§18.1–3, 18.6–8, [Yan Mo audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E05-E07_YAN_MO_RETROSPECTIVE_AV_EVIDENCE_AUDIT.md) §9, [E01–04 audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) FM1–3 and [E24 audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6 alongside `P2-CR-I02–09/I13` and P2-IN-16. W denotes seconds from Mandarin WEB start.
+
+**Revision AV-2026-12-21C.** For the limits of the Treeman proposal and the participants in the E04 broadcast see [LL1–11](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md) and current corrections to IN-019–024.
 
 The governing thesis is:
 
@@ -267,7 +273,7 @@ The full-series institutional map can be organized by principal function.
 | Hero Tower | residence, access, prestige, visibility | spatialized status | material hierarchy and uncertain residency rules |
 | Ranking system | comparison, allocation, succession, public legibility | quantified position and office-like standing | scalar reduction, rivalry, replacement pressure, false moral interpretation |
 | Tournament | succession, Trust redistribution, anti-monopoly procedure, spectacle | mass attention and ceremonial legitimacy | agenda control, assassination, preemption, faction strategy |
-| Treeman Group / Nice organization | Nice brand production and continuity | brand history, public expectation, relationships, replacement capacity | bearer substitution, memory erasure, continuity of asset over continuity of person |
+| Treeman Group / Nice organization | Nice brand production and continuity | brand history, public expectation, relationships, replacement capacity | bearer substitution, proposed memory erasure, continuity of asset over continuity of person |
 | Mighty Glory (MG) | mature hero-IP management and succession strategy | capital, promotion, legal/technical coordination, incumbent reputation | engineered conflict, identity pressure, tactical manipulation |
 | DOS | talent development, image design, stage production, recovery, career infrastructure | professionalization and access | curated authenticity, asymmetric contract power, role capture |
 | FOMO | decentralized discovery, circulation, controversy, recommendation | attention allocation and viral scale | metric pressure, rumor, operational interference, rapid capture |
@@ -300,7 +306,7 @@ The hero economy participates in the causal production of power by allocating:
 - ranking and office status;
 - access to publics large enough to generate further Trust or Fear.
 
-A management company that funds publicity is not only increasing the price of an existing asset. It may alter the social field from which the bearer's ability, constraint, and bodily presentation draw causal support. A platform recommendation is not only marketing. It can redirect which story becomes mechanically salient. A research institution that suppresses Fear through alien material is not merely studying the world from outside; it is intervening in the conditions under which ordinary hero physics operates.
+A management company that funds publicity is not only increasing the price of an existing asset. It may alter the social field from which the bearer's ability, constraint, and bodily presentation draw causal support. A platform recommendation is not only marketing. It can redirect which story becomes mechanically salient. In the Commission chamber a proposal to investigate the material credited with suppressing Fear raises the possibility of changing the conditions under which those powers operate.
 
 The political economy and metaphysics are therefore inseparable at the level of infrastructure.
 
@@ -502,9 +508,11 @@ Original Nice is not merely an employee with a public persona. Nice includes:
 - institutional obligations;
 - commercial continuity.
 
-When Original Nice dies, the organization responds by preserving the office through Lin. Memory and body can be altered. Xiao Yueqing can be contractually folded into the replacement. Public continuity is treated as the primary good.
+When Original Nice dies, the organization responds by preserving the office through Lin. We see Lin restrained and styled (E01 W316–445). In E04 his manager proposes erasing God Eye’s and Xiao’s knowledge of his identity. Her confidence in the fighter she sends is considerably better attested than success against either witness (W314–376). Xiao Yueqing can be contractually folded into the replacement. Public continuity is treated as the primary good.
 
 The replacement is not economically irrational. Nice is a socially causal asset whose collapse could destroy contracts, Trust, livelihoods, and organizational standing. That is exactly why the case is ethically important. A real continuity problem becomes the justification for abducting one person, overwriting another's public history, and treating intimate relations as transferable production components.
+
+The crisis tests another asset. God Eye circulates allegations about Wàngzǎi's past in the ring. Shang De wants the feed stopped. The reply comes through the phone and we hear a closer male voice forecast power loss if the images keep circulating. The spectacle of the boxer's defeat makes a persuasive case for the cost of exposure. It supplies no audit of the loss. Treeman can put Lin's own advertisement on air against the exposer and later try to put the blame on Qishi while public attention has turned to Lin (E04 W411–545, W1273.125, LL8).
 
 The later E24 distinction between Lin Ling and Nice complicates linear succession further. The role can fork, persist, or be re-embodied under unresolved ontology. That makes the office's property claim even less secure. If the hero image can outlive and separate from bearers, institutional control over the image cannot by itself determine who owns the obligations attached to it.
 
@@ -528,6 +536,8 @@ Its intervention in the E-Soul succession is not simply fraudulent theater. Yang
 
 The same infrastructure creates manipulation risks. Identity conflict can be turned into market pressure. Detention and scandal can be strategically managed. Rivalry can be engineered. Publicity spending can become combat investment because expectation affects the power field.
 
+Notice who promises what. At E07 W428.625 the representative projects a rise of at least twenty percentage points **if the veteran wins**. The forecast and the later threat of losing the name are bargaining tactics. At W996–1000 Yang asks about promotion costs. The contingency Yan imposes on the young man is also victory. We can trace these converging incentives further than the money behind them. Likewise, at W1331.625 the captives' common fate is visible in a way the order for their transfer never is. Attribute the use of force to Yan. Leave the administrative path and institutional liability open.
+
 Mighty Glory therefore shows how institutional support and institutional authorship can be inseparable. The relevant question is not whether the event was "organic." It is whether Yang retains standing to answer the role, whether the veteran remains more than a disposable obstacle, and whether hidden coercive interventions remain attributable.
 
 ---
@@ -549,6 +559,10 @@ It offers:
 
 Qīng's professional musical life becomes more viable through this infrastructure. Queen receives support compatible with recovery and performance. Institutional interest and bearer interest can align.
 
+In [E11 W386–410 and W715–802 (QR1–2)](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md) Ken warns of a risk attached to promoting Queen in the wake of a scandal. Micky has more than one woman in mind. A claim on the value of a whole movement becomes a claim on gratitude. When Micky tells her to thank Queen, Bowa asks if she is meant to concede the next X. She refuses. Only then does he put a hand on her shoulder to remind her who chose her. Queen calls it a threat. She wants to earn the title herself. Micky laughs off the idea with a claim to be keeping the peace. The force of the scene depends on how much is possible short of a binding order.
+
+What does Micky know when it comes to the man who defeats Queen? Micky reports a search of city records, Liu Zhen takes the result further than Micky will and Micky finds a staircase under vegetation. An information board can surround X with links and still print question marks and qualify the affiliation with NINE as suspected (E11 W1310–1347, E12 W672.500, QR5 and QR8). None of those surfaces speaks for every search available to the Commission.
+
 But alignment is not equality.
 
 DOS can curate authenticity, select which parts of a person's history become public, and package a genuine act of self-authorship as a marketable identity. It can support music while suppressing the provenance of the flight disaster. It can preserve a stage while acquiring stakes in how the bearer appears upon it.
@@ -560,6 +574,10 @@ The correct conclusion is not that curated authenticity is fake. It is that auth
 ## 15. FOMO: platformization changes the gate without abolishing gatekeeping
 
 FOMO changes the structure of hero production.
+
+Watch the number being made persuasive in E11. The counter passes 13.7 and reaches 14.7 at W1003.125. The **14.7%** growth claim belongs to the pitch for ordinary people's opportunity, a statistic circulated without the data to check it. The Year 34 news sequence (W973–1057) shows just how permeable the corporate boundaries are. Shang De leaves MG to establish Treeman. Yan gives up shareholder status at FOMO according to a press question and is reported taking charge at MG. A move from platform to office can take an understanding of how to organize attention along with it. We learn no terms of sale and cannot assume common ownership.
+
+In E04 W1187–1210 a FOMO screen names Zac. He would like to sign the man in the fight. A line about someone else getting there first carries into a library where someone else is indeed watching, probably Yan Mo. Another voice asks what the hero is called, likely Micky's. Comparison with E07 establishes the library setting more firmly than its occupant (LL8). Count one explicit expression of recruitment interest. The speed with which an individual can become a prospect matters even when the competition is still in the recruiter’s head.
 
 Traditional offices once held stronger control over publicity, investment, and institutional access. FOMO allows emergent actors, rescues, controversies, and local events to become visible without first passing through the same office hierarchy.
 
@@ -615,7 +633,7 @@ The visibility is protective and reductive at once.
 
 Media institutions can correct institutional stories.
 
-God Eye, True Eye, recorders, dashcam footage, and investigative work reveal substitution, misconduct, hidden causality, and official lag. Newsrooms and broadcasters can preserve archives that offices would prefer to control.
+Qishi before and after becoming God Eye, recorders, dashcam footage, and investigative work reveal substitution, misconduct, hidden causality, and official lag. Newsrooms and broadcasters can preserve archives that offices would prefer to control.
 
 But factual accuracy does not settle the ethics of exposure.
 
@@ -642,6 +660,8 @@ It performs at least six functions.
 ### Office-like legitimacy
 
 Rank publicly certifies a position within the hero order. Top ranks acquire authority-like standing even when exact legal powers remain unclear.
+
+For Firm Man, compare a best rank of ten in a file with the 10 next to Shang De at a monument and Yan’s assessment of a current tenth place (E03 W292.5 and W362, E21 W443–450). The file records signing with Treeman in Year 34, the platform celebrates a collective commitment in Year 36 and in a later conversation an enemy recognizes the protection of a symbol. Yan predicts that the Commission would be alerted. The deterrent is contingent. Retirement can enter the news while the symbol remains in circulation.
 
 ### Market price
 
@@ -734,6 +754,8 @@ The same tournament that serves succession also concentrates:
 
 Yan Mo, Shang De, and other actors understand that ranking movement can be produced by altering the field before the official contest. Publicity spending can change expectations. Fear can create or weaken candidates. Covert assassination can remove a rival. Scandal can reprice a role. Intelligence asymmetry can become competitive advantage.
 
+Hear what E-Soul adds at E19 W1277–1283. The proposal to bury Ghostblade with the others already answers Yan. The promise of one less rival is a second argument voiced over the listener's face. A plan to remove witnesses can acquire a collaborator for whom the public rank itself supplies a reason.
+
 The terminal contradiction is the anti-X operation. Institutions that defend the tournament as the proper anti-monopoly procedure attack X before he can enter it. They suspend the rule in order to protect the rule system.
 
 This does not prove the tournament is fraudulent in every instance. It shows that institutions may sincerely value procedure while denying procedural standing to the person classified as too dangerous to receive it.
@@ -794,9 +816,9 @@ The political-economy question begins after the crisis enters the institutional 
 
 E24 makes administrative translation explicit.
 
-- Original Nice's suicide becomes succession procedure, contract, and a continuing justice claim.
-- Lin's substitution becomes formalized institutional continuity.
-- Smile's death becomes Liang's arbitration and rank-three entry.
+- Nice's reported suicide is followed by a separate report that Xiao Yueqing died after an island attack. Shang De promises to seek justice for her before findings have been released (W62–89).
+- Lin’s formal cooperation with Treeman is reported as the company emblem is polished clean (W105–112). The emblem's recovery is much clearer than the terms of the arrangement. No legal clearance or formal installation as Nice follows.
+- Liang's rank-three entry follows dispute over Smile’s death. The announcement of ten precedes a further change in the field (W112–132 and the FOCUS post at W1346.417, SUB-08).
 - X's catastrophic potential becomes intelligence, coalition planning, and preventive action.
 - Zero's catastrophe becomes the Commission, Hero Tower, rankings, tournament, offices, and official history.
 
@@ -804,7 +826,7 @@ Administration is necessary. Without it, catastrophe remains a sequence of impro
 
 The danger is treating successful administration as proof that the institution's classification was complete.
 
-A death can be processed while its causes remain distributed. A contract can regularize a role while the originating coercion remains unresolved. Arbitration can create a usable ranking fact while obscuring how the emergency was manufactured. A founding myth can coordinate public order while suppressing the institution's own causal ancestry.
+A death can be processed while its causes remain distributed. Formal cooperation can become a good story while the originating coercion remains unresolved. Arbitration can create a usable ranking fact while obscuring how the emergency was manufactured. A founding myth can coordinate public order while suppressing the institution's own causal ancestry.
 
 > **Administration becomes self-protective when closure of the case is allowed to close the history.**
 
@@ -813,7 +835,7 @@ A death can be processed while its causes remain distributed. A contract can reg
 
 Several arcs initially appear to oppose institutional image to authentic self-expression. The mature corpus rejects that clean division.
 
-Lin's confession is genuine. Luo Li's authored hero design is genuine. Qīng's music is genuine. A-Hu's local protective telos is genuine. Queen's political speech is genuine. Their authenticity does not remove them from economic and institutional circulation.
+Lin's confession is genuine. Luo Li's commitment to the design she develops with Nuonuo is genuine. Qīng's music is genuine. A-Hu's local protective telos is genuine. Queen's political speech is genuine. Their authenticity does not remove them from economic and institutional circulation.
 
 Institutions can:
 
@@ -950,6 +972,12 @@ The lab also contains appearance-based routing failures, restricted information,
 
 Its meritocratic promise is real and incomplete. Luo Li can achieve recognition through engineering, but institutional recognition still depends on who receives access, whose body is considered credible, and what research questions are permitted.
 
+Consider the order of questioning in the flashback (E13 W1068–1155, [RL8–9](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md)). A good impression qualifies a woman for reception at the very moment it counts against her technical qualifications. Luo Tong has read enough to object to HR's decision before checking the identity of the candidate in front of him. She will imitate him with those steps reversed. One can be the grateful beneficiary of personal intervention and have learned exactly what is wrong with needing it.
+
+A second comparison, E14 W388–479, W728–777, W1273–1375 (RL13–14, 18, 26–27). Zac invokes the justice of widening entry. Yan Mo wants strict management and control. When the alarm comes, Zac wants permission to post on FOMO. Yan Mo cuts him off. Zac can now point to the distance between management and control while the senior man's call is still going out. This is a glimpse of what it costs to argue about disclosure in an emergency. Leave the eventual fate of the post open.
+
+Count the chairs in the two reports on Project Zero. Nine occupied, then three. The first meeting hears about storage of Fear extracted in connection with the District 70 welfare home. Its members are asked to mobilize heroes. The second hears about an apparent means of suppression, the prospect of producing medicine and the need for secrecy. The smaller group can authorize a survey. The edit also gives us someone else issuing instructions, this time to the man who attacked the lab. Neither simultaneous action nor a common chain of command follows.
+
 Secrecy may protect dangerous material and prevent premature public amplification. It can also obscure subject treatment, accident responsibility, and the relation between official science and covert Fear experimentation.
 
 The lab is therefore not a simple benevolent-science/corrupt-conspiracy binary. It is the site where expertise becomes governance.
@@ -968,7 +996,7 @@ A program motivated by the Zero catastrophe may defensibly study:
 - bearer conditioning;
 - counter-power.
 
-Yan Mo and affiliated actors transform this knowledge into cultivation of future godhood. Research designed to understand or prevent totalized power becomes a method for manufacturing it.
+Elsewhere Yan Mo and affiliated actors turn research toward cultivation of future godhood. Compare the capacity to turn knowledge of a threat into a way to produce it. Retain separate attributions. Nothing in the E14 secret survey decision alone authorizes such a programme or places it under his control.
 
 This is not accidental mission drift alone. The same institutional capacities are dual-use:
 

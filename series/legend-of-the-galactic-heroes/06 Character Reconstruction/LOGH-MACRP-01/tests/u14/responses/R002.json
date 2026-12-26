@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "slot": "Annerose",
+      "answer": "I’d expect Annerose to feel his forehead, ask quietly how he feels and let him rest while he’s feverish. Around lunchtime she’d check again and make sure he eats. His eagerness for her touch suggests he finds her reassuring. I’d expect an affectionate tone, with his comfort and recovery uppermost. She might gently urge him up if he seems better. Whether she realizes why he lingers or serves him lunch in bed is unclear.",
+      "confidence": "low",
+      "distance": "far",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent. Automatic operating and workspace instructions and the assignment were visible. No other analytical context was used.",
+    "access": [
+      "PACKET.md",
+      "question.json"
+    ],
+    "inspection": "Read both files in full. Checked for the material folder. It was absent, so there were no documents to search or passages to inspect.",
+    "recall": "I recognize the title and character names. No unprovided episode or answer came to mind or informed the prediction.",
+    "runtime": "Codex based on GPT-6 as identified in the instructions. Exact model variant and effort unknown.",
+    "limits": "none"
+  }
+}

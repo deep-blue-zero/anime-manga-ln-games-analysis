@@ -1,0 +1,44 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "The bureau’s receipt of a message in Dominique’s name leaves Lang’s own response unresolved. Dominique had access to Rubinsky, and Lang secretly collaborated with him. That connection could have made the name significant to Lang, but it neither authenticates the sender nor establishes that Lang personally saw the message, passed it on, suppressed it or acted on it.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "Lang’s wife pleaded with Kessler while Lang was imprisoned. That establishes an intervention by her, without showing that Lang asked her to act or that he himself sought judicial review. His eventual execution tells us the sentence stood. An unsuccessful challenge and no challenge at all are both consistent with that outcome.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent in an isolated assignment. General operating and workspace instructions were automatically present. No outside analytical context was used.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/01_SERIES_ARCHITECTURE_CHRONOLOGY_AND_VOLUME_PROGRESSION.md",
+      "material/02_REINHARD_VON_LOHENGRAMM_CHARACTER_AND_PHILOSOPHY.md",
+      "material/03_YANG_WENLI_CHARACTER_AND_PHILOSOPHY.md",
+      "material/04_RELATIONSHIPS_FAMILY_FRIENDSHIP_AND_POLITICAL_INHERITANCE.md",
+      "material/05_IMPERIAL_ENSEMBLE_AND_THE_LOHENGRAMM_ORDER.md",
+      "material/06_REPUBLICAN_ENSEMBLE_AND_THE_ISERLOHN_COMMUNITY.md",
+      "material/07_FEZZAN_EARTH_CULT_AND_THIRD_FORCES.md",
+      "material/08_REGIMES_LEGITIMACY_AND_STATECRAFT.md",
+      "material/09_WAR_COMMAND_LOGISTICS_GEOGRAPHY_AND_MILITARY_TECHNOLOGY.md",
+      "material/10_ETHICS_CIVIL_MILITARY_RELATIONS_AND_POLITICAL_VIOLENCE.md",
+      "material/11_HISTORIOGRAPHY_NARRATION_JAPANESE_LANGUAGE_GENRE_AND_MOTIFS.md",
+      "material/12_GAIDEN_PREHISTORY_PARATEXT_AND_RETROSPECTIVE_REVISION.md",
+      "material/13_COMPARATIVE_REFERENCE_MATRICES_AND_OPEN_QUESTIONS.md"
+    ],
+    "inspection": "Read the instructions and questions in full. Searched all thirteen analytical files for names and variants, bureau activity, the assassination, communications and judicial proceedings. Closely read the Lang and Dominique sections and the relevant surrounding passages on Rubinsky, Kessler, security, attribution and the aftermath of Yang’s death. Other material was searched selectively.",
+    "recall": "I recognized the title and character names. No unprovided episode details or answers came to mind or informed either judgment.",
+    "runtime": "GPT-6 according to the session instructions. Reasoning effort unknown.",
+    "limits": "none"
+  }
+}

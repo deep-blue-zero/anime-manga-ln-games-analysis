@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "slot": "Mittermeyer",
+      "answer": "Mittermeyer likely takes the two to be the Kaiser and himself and tries to tease away the thought of fighting his friend. As soon as Reuenthal seems to leave that possibility open, the joke dies. Mittermeyer breaks in sharply, calling him by his surname in the plain speech of a fellow admiral. He pledged himself to the Kaiser alongside Reuenthal and wants reassurance they’ll stay together in that service. He’d let Reuenthal laugh it off, though still uneasy.",
+      "confidence": "medium",
+      "distance": "moderate",
+      "abstained": false
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent respondent with automatic general operating and workspace instructions and the isolated assignment. No other responses or source materials consulted.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_MODEL_MITTERMEYER.md"
+    ],
+    "inspection": "Read the packet and question in full. Searched the supplied analysis for name variants, the friend and campaign terms, read the whole analysis, and closely examined the relevant state, teasing, oath, discretion, peer register and directed relationships.",
+    "recall": "Recognized the title and character names. No independent recollection of this exchange or unprovided events came to mind or informed the prediction.",
+    "runtime": "Codex based on GPT-6. Reasoning effort unknown.",
+    "limits": "none"
+  }
+}

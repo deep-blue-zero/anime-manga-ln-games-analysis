@@ -1,0 +1,16 @@
+{
+  "series_id": "my-neighbor-totoro",
+  "stable_slug": "my-neighbor-totoro",
+  "canonical_title": "My Neighbor Totoro / となりのトトロ",
+  "media": [
+    "ANIME"
+  ],
+  "repository_path": "series/my-neighbor-totoro/",
+  "canonical_entrypoint": "series/my-neighbor-totoro/CURRENT_STATE_AND_CORPUS_MAP.md",
+  "canonical_entrypoint_status": "PRESENT_VERIFIED",
+  "materialization_status": "PRESENT_UNREVIEWED",
+  "migration_scope": "GIT_NATIVE_POST_CUTOVER_MY_NEIGHBOR_TOTORO_BOOTSTRAP_20261214",
+  "authority_status": "GIT_PRIMARY",
+  "project_initiation_gate": "REQUIRED",
+  "catalog_note": "Japanese animated feature examining how framing, movement, sound and narrative time shape childhood perception of an inhabited landscape, family care and ambiguous nonhuman encounters."
+}

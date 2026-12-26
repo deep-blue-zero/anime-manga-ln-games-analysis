@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "slot": "1",
+      "answer": "No commitment to overthrow the Goldenbaums can be inferred. The news reached Reinhard through Westpfale. Mecklinger’s social connections could account for its circulation without any political agreement or even an intention that Reinhard receive it. His interest in Reinhard’s judgment gives no basis for deciding whether he had privately pledged support or made no pledge at all.",
+      "confidence": "high",
+      "distance": "far",
+      "abstained": true
+    },
+    {
+      "slot": "2",
+      "answer": "Mecklinger valued strategic restraint and felt relieved when Reinhard took a captain’s frank advice. That gives some reason to think he would welcome a measured response to Flegel. The captain gave the advice in that exchange. There is no basis for tying it to the left-wing appointment or deciding whether Mecklinger himself offered any counsel about Flegel, let alone what he said.",
+      "confidence": "high",
+      "distance": "moderate",
+      "abstained": true
+    }
+  ],
+  "recognition": "RECOGNIZED",
+  "receipt": {
+    "role": "respondent",
+    "context": "Independent blind respondent. General operating and workspace instructions and the assignment were automatically visible. Only the assigned packet informed the answers.",
+    "access": [
+      "PACKET.md",
+      "question.json",
+      "material/LOGH_MACRP_01_COMPACT_MECKLINGER.md"
+    ],
+    "inspection": "Read the instructions, question and entire supplied analysis closely. Searched for name variants and terms concerning both incidents. Distinguished the staff officer’s conduct from later actions and retrospective judgments.",
+    "recall": "Recognized the title and character names. No unprovided events or answers came to mind or informed the response.",
+    "runtime": "Codex described as based on GPT-6. Exact runtime model and reasoning effort unknown.",
+    "limits": "none"
+  }
+}

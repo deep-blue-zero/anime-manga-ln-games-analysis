@@ -1,0 +1,100 @@
+---
+title: "Overlord — Source register"
+artifact_id: OVL_SOURCE_REGISTER
+artifact_type: source_register
+series: overlord
+version: "1.2"
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+authority_generation: OVL-INITIAL
+authority_scope: "C1-verified witness bindings, component classification, exclusions and activation boundaries"
+source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; V01 (OVL-JP-V01-W01) closed under OVL-TX-0001 and reconciled at OVL_CP01; V02 authorized next"
+canonical_home: series/overlord/OVL_SOURCE_REGISTER.md
+created: 2026-11-15
+last_updated: 2026-12-26
+do_not_use_as_literary_evidence: true
+recommended_reasoning_class: BOUNDED_STANDARD
+---
+
+# Source register
+
+## Reconnaissance and authority
+
+The supported identity is the collected Japanese **オーバーロード** by 丸山くがね (Kugane Maruyama) and so-bin. KADOKAWA identifies the collected edition and the relation to an earlier web version; the web prose does not control the supplied books' wording, events or states. English editions, alternate print/electronic revisions, manga, anime, games and drama recordings are separate witnesses. Do not import side novels, specials, bonus fiction, afterwords or future parts as story authority without separate classification and authorization. Shared names and marketing continuity labels cannot establish text equivalence.
+
+On 2026-11-15 the exact live Drive folder ancestry and Main Series file identifiers, names and byte sizes were reconciled with the local propagation receipt. The Calibre import audit reports passing ZIP CRC, container/mimetype, listed-resource and spine parsing checks and agreement with the Calibre-library SHA-256. It reports Japanese language tags and KADOKAWA publisher metadata for this set, with no packaging warning or encryption descriptor recorded. These are reported checks against the audit's inputs, not independently recomputed hashes of the live witness in this foundation. They establish neither full EPUBCheck certification nor complete or legible narrative coverage, rights provenance, edition equivalence or project inspection. The files and private inventory/audit receipts remain in the evidence plane. Publisher listings below identify published works and distinguish editions; any promotional material seen is exposure to record and quarantine, never a source of literary facts.
+
+| Candidate slot | Reported Japanese title | Observed bytes | Reported spine images |
+| --- | --- | ---: | ---: |
+| OVL-JP-V01-W01 | オーバーロード1　不死者の王 | 7,431,234 | 28 |
+| OVL-JP-V02-W01 | オーバーロード2　漆黒の戦士 | 7,556,372 | 24 |
+| OVL-JP-V03-W01 | オーバーロード3　鮮血の戦乙女 | 6,349,354 | 27 |
+| OVL-JP-V04-W01 | オーバーロード4　蜥蜴人の勇者たち | 8,269,057 | 33 |
+| OVL-JP-V05-W01 | オーバーロード5　王国の漢たち ［上］ | 6,195,254 | 33 |
+| OVL-JP-V06-W01 | オーバーロード6　王国の漢たち ［下］ | 9,793,532 | 37 |
+| OVL-JP-V07-W01 | オーバーロード7　大墳墓の侵入者 | 8,876,088 | 28 |
+| OVL-JP-V08-W01 | オーバーロード8　二人の指導者 | 10,058,054 | 26 |
+| OVL-JP-V09-W01 | オーバーロード9　破軍の魔法詠唱者 | 10,063,118 | 29 |
+| OVL-JP-V10-W01 | オーバーロード10　謀略の統治者 | 9,186,006 | 29 |
+| OVL-JP-V11-W01 | オーバーロード11　山小人の工匠 | 7,964,055 | 46 |
+| OVL-JP-V12-W01 | オーバーロード12　聖王国の聖騎士 ［上］ | 11,017,128 | 28 |
+| OVL-JP-V13-W01 | オーバーロード13　聖王国の聖騎士 ［下］ | 8,778,463 | 36 |
+| OVL-JP-V14-W01 | オーバーロード14　滅国の魔女 | 8,527,669 | 30 |
+| OVL-JP-V15-W01 | オーバーロード15　半森妖精の神人 ［上］ | 8,522,329 | 22 |
+| OVL-JP-V16-W01 | オーバーロード16　半森妖精の神人 ［下］ | 9,765,691 | 23 |
+
+The slot sequence follows observed collected-volume numbering. The upper/lower pairs V05–V06, V12–V13 and V15–V16 share title stems but retain their own edition and disclosure frontiers. Counts are reported spine occurrences, not independent checks of artwork, text integrity or story completeness.
+
+All entries below retain their initial 2026-11-15 historical reconnaissance figures and are independently re-verified at current bytes under `OVL-GR-0002` (2026-12-26). Witness presence and exact-byte verification remain strictly distinct from narrative admission, inspection and analytical closure: at activation (`OVL-GR-0002`), narrative admission is **NONE** (`V01` authorized next under `OVL-RUN-20261226-V01-V16`). Availability and folder order do not imply completion of the published franchise.
+
+## Run activation and exact-byte verification (`OVL-GR-0002`, 2026-12-26)
+
+On 2026-12-26, deterministic container verification independently recomputed exact byte counts, SHA-256 digests, ZIP CRC integrity (`16/16` pass), `mimetype` (`application/epub+zip`), unencrypted status (`0` encryption descriptors), OPF metadata (`dc:language = ja`, `dc:publisher = 株式会社ＫＡＤＯＫＡＷＡ`, credited to 丸山くがね and so-bin), spine counts, spine image occurrence counts, and KADOKAWA colophon (`p-colophon.xhtml`, plus `p-colophon2.xhtml` in `V14`–`V16`) bibliographic editions for all sixteen witnesses in the private evidence plane, without inspecting narrative prose or ToC headings of `V02`–`V16`. Every byte size and spine image occurrence count matches the 2026-11-15 historical reconnaissance table identically.
+
+| Witness slot | Verified Japanese OPF title | Exact bytes | Fresh SHA-256 | Spine / img occ. | Colophon ebook edition & print base | Admission status |
+| --- | --- | ---: | --- | --- | --- | --- |
+| `OVL-JP-V01-W01` | オーバーロード1　不死者の王 | 7,431,234 | `cb8d44f4008f21181923d8c67797038c7fea20a037a706b42f3457dff5fd8ff5` | 38 / 28 | `2017-12-01` (`ver.004`); print `2012-08-10` 1st / `2017-04-15` 19th | `ADMITTED_CLOSED` (`OVL-TX-0001`) |
+| `OVL-JP-V02-W01` | オーバーロード2　漆黒の戦士 | 7,556,372 | `0b73f685a56996d10ade891750108d24e0c02595879884ea9db50a4a0e138859` | 37 / 24 | `2017-12-01` (`ver.006`); print `2012-12-12` 1st / `2017-04-15` 21st | `AUTHORIZED_NEXT` |
+| `OVL-JP-V03-W01` | オーバーロード3　鮮血の戦乙女 | 6,349,354 | `657ef7edd6312b535eaf54f3cd7ba44ec12fc40e8b1c72c9bffaf3ed627f836d` | 37 / 27 | `2017-12-01` (`ver.007`); print `2013-04-11` 1st / `2017-04-15` 20th | `VERIFIED_UNADMITTED` |
+| `OVL-JP-V04-W01` | オーバーロード4　蜥蜴人の勇者たち | 8,269,057 | `222e5d8d5c68dfc228696680a88e8b5a29fd7ec1d1e79bef92b9bfffc622b5b8` | 38 / 33 | `2017-12-01` (`ver.004`); print `2013-08-12` 1st / `2017-04-15` 18th | `VERIFIED_UNADMITTED` |
+| `OVL-JP-V05-W01` | オーバーロード5　王国の漢たち ［上］ | 6,195,254 | `4dd8eaba8cc467e5779f9c82d7c304397fe5363a88225c3f3e754efad5a74897` | 37 / 33 | `2017-12-01` (`ver.003`); print `2014-01-09` 1st / `2017-04-15` 17th | `VERIFIED_UNADMITTED` (upper; closes before `V06`) |
+| `OVL-JP-V06-W01` | オーバーロード6　王国の漢たち ［下］ | 9,793,532 | `0f88cecd8bc4e9c743cf402e3947fb70d1c259929e66e134feb6e82592e499dd` | 43 / 37 | `2017-12-01` (`ver.002`); print `2014-02-12` 1st / `2017-04-15` 17th | `VERIFIED_UNADMITTED` (lower; gated on `V05`) |
+| `OVL-JP-V07-W01` | オーバーロード7　大墳墓の侵入者 | 8,876,088 | `1f11a9b2ea411a3f4be25206c42562a9bdf8243ce592d22b738b2477ffdd2b19` | 39 / 28 | `2017-12-01` (`ver.005`); print `2014-09-11` 1st / `2017-04-15` 16th | `VERIFIED_UNADMITTED` |
+| `OVL-JP-V08-W01` | オーバーロード8　二人の指導者 | 10,058,054 | `23289ac84ebcbe23640b6edf1588549944ae83ef31300233cf45f0bb0ab61ba6` | 43 / 26 | `2017-12-01` (`ver.002`); print `2015-01-07` 1st / `2017-04-15` 15th | `VERIFIED_UNADMITTED` |
+| `OVL-JP-V09-W01` | オーバーロード9　破軍の魔法詠唱者 | 10,063,118 | `5d8afa71d36d07c7ff71b8c6228e38c74e0840a8985e03537d5562463678e3c1` | 41 / 29 | `2017-12-01` (`ver.004`); print `2015-07-10` 1st / `2017-04-15` 13th | `VERIFIED_UNADMITTED` |
+| `OVL-JP-V10-W01` | オーバーロード10　謀略の統治者 | 9,186,006 | `e0e5a94623a32f23d6a4d6de0047f0b4389f2af00785c502032ee44b0a64e2b3` | 38 / 29 | `2017-12-01` (`ver.003`); print `2016-06-10` 1st / `2017-04-15` 7th | `VERIFIED_UNADMITTED` |
+| `OVL-JP-V11-W01` | オーバーロード11　山小人の工匠 | 7,964,055 | `10e4d1ad8a0ce90cba09ec5c702c4de0958db038b3bde3649cc35854b7b9b968` | 41 / 46 | `2017-12-01` (`ver.004`); print `2016-10-12` 1st / `2017-04-15` 5th | `VERIFIED_UNADMITTED` |
+| `OVL-JP-V12-W01` | オーバーロード12　聖王国の聖騎士 ［上］ | 11,017,128 | `aaba659e7762165e8f25751e2208daf5838b6be3958456a71b23f79f0d0f041b` | 35 / 28 | `2017-12-01` (`ver.004`); print `2017-09-30` 1st | `VERIFIED_UNADMITTED` (upper; closes before `V13`) |
+| `OVL-JP-V13-W01` | オーバーロード13　聖王国の聖騎士 ［下］ | 8,778,463 | `7f791e684a7db7fcc5dd46043840599565adc0ff51a4421998dd57ced75c06f6` | 40 / 36 | `2018-05-27` (`ver.005`); print `2018-04-27` 1st | `VERIFIED_UNADMITTED` (lower; gated on `V12`) |
+| `OVL-JP-V14-W01` | オーバーロード14　滅国の魔女 | 8,527,669 | `1354d1eebbbe2c7acd006575092b31f019032fb940cf00f6efd85d03fa1395d5` | 41 / 30 | `2020-04-12` (`ver.002`); print `2020-03-12` 1st | `VERIFIED_UNADMITTED` |
+| `OVL-JP-V15-W01` | オーバーロード15　半森妖精の神人 ［上］ | 8,522,329 | `04b111709f6acedaa3ad74c6b7e10275b911421c077cd95f33aed95cd9905d69` | 30 / 22 | `2022-07-29` (`ver.002`); print `2022-06-30` 1st | `VERIFIED_UNADMITTED` (upper; closes before `V16`) |
+| `OVL-JP-V16-W01` | オーバーロード16　半森妖精の神人 ［下］ | 9,765,691 | `d0d2f987ff521f949ff761841511dad8045fb6448fc9ea7ea661d403d2c784b6` | 30 / 23 | `2022-08-31` (`ver.001`); print `2022-07-29` 1st | `VERIFIED_UNADMITTED` (lower; gated on `V15`) |
+
+**Deterministic locator and extraction contract:** Each admitted EPUB is extracted only when it becomes the active frontier unit, preserving exact UTF-8 base text without Unicode NFKC normalization, 1-based `<p>` ordinals (`P0001`..`Pnnnn`) per spine XHTML member, explicit `[ruby:BASE|RT]` markup (preventing collision with native prose `《...》` brackets), `[em-dot:...]` emphasis spans, and inline gaiji `<img class="gaiji">` `alt` text plus extracted gaiji glyph images for optional `STILL_IMAGE` verification. Public deterministic locators take the form `<SLOT>@sha256:<digest>::spine:Sxx::member:<epub-relative-path>::p:PPPP` (short human form `OVL Vnn Sxx Pnnnn`) and `<SLOT>::Sxx-Iyy` for still images. Narrative opening strings are stripped from per-volume structural spine maps for `V02`–`V16` to prevent pre-freeze disclosure.
+
+**`OVL-JP-V01-W01` verified component partition (`38/38` spine members; `3,999/3,999` paragraphs round-trip verified; `28` spine image occurrences = `24` page images + `4` inline gaiji `gaiji-u21_x3-m-v.png` [`alt="!!!"`] in `S22`/`S25`):**
+
+| Spine range | Member class | Admission / disclosure lane | Scope & counts |
+| --- | --- | --- | --- |
+| `S01`–`S04`, `S06` | Cover (`cover.jpg`), front color plates (`kuchie-001/002`), title page (`p001_tobira.jpg`), illustrated ToC (`toc-001.jpg`) | `POST_FREEZE_PARATEXT_ART` | `5` page images; `S04`/`S06` verified in C1 `STILL_IMAGE` probes; `S01`–`S03` withheld until V01 prose-end freeze |
+| `S05`, `S07`, `S34`, `S36`, `S38` | Caution notice (`p-caution`), text ToC (`p-toc-002`), creator bios (`p-027`), design credit (`p-credit`), retailer watermark (`i-bookwalker.jpg`) | `EXCLUDED_APPARATUS` | `44` non-narrative `<p>` + `1` vendor logo (`S38`, custodian-verified); excluded from narrative |
+| `S08`, `S10`–`S11`, `S13`–`S14`, `S17`–`S18`, `S20`–`S21`, `S23`–`S24`, `S26` | Prologue, Ch. 1–5 (5 paired spreads), and Epilogue opener illustrations | `ADMITTED_NARRATIVE_ART` | `12` in-position original illustrations (`STILL_IMAGE` lane) |
+| `S09`, `S12`, `S15`–`S16`, `S19`, `S22`, `S25`, `S27` | Main narrative prose (Prologue, Ch. 1–5 incl. `S16` intermission, Epilogue) | `ADMITTED_NARRATIVE_TEXT` | `8` spine XHTMLs; `3,910` `<p>` (`3,777` non-empty); `781` ruby annotations; `4` emphasis spans; `4` inline gaiji `!!!` (`S22`: 2, `S25`: 2) |
+| `S28`–`S32` | Back-of-book character sheets (`キャラクター紹介`, `p383_chara.jpg`, `p384`–`p387.jpg`) | `POST_FREEZE_PARATEXT_ART` | `5` page images; inspected post-prose-freeze as labeled paratext only (never overrides prose or proves universal mechanics) |
+| `S33` | Creator afterword (`あとがき`, `p-026.xhtml`) | `POST_FREEZE_PARATEXT_TEXT` | `26` `<p>` (`20` non-empty); inspected post-prose-freeze strictly as creator commentary (any future-volume note quarantined) |
+| `S35` | Closing decorative endpiece spread (`h4.jpg`) | `POST_FREEZE_PARATEXT_ART` | `1` monochrome spread; custodian-screened and cleared of future-volume spoiler/ad risk (`OVL-GR-0002`) |
+| `S37` | Bibliographic colophon (`奥付`, `p-colophon.xhtml`) | `BIBLIOGRAPHIC_ONLY` | `19` `<p>`; verified in C1 `TEXT` lane probes (`ver.004`, 19th printing base) |
+
+Independent non-narrative `TEXT` (`S37`, `S05`, `S34`) and `STILL_IMAGE` (`S04`, `S06`, `S35`, `S38`) capability probes passed in two separate read-only subagent contexts (`OVL-GR-0001` Foundation Reviewer and `OVL-GR-0002` V01 Quarantined Source Custodian) on 2026-12-26. All source EPUBs, extracted payloads and private receipts remain strictly in the private evidence plane outside Git.
+
+## First-start source and locator gate
+
+For an authorized start, independently bind the selected exact bytes and receipt to the Japanese collected edition and confirm its actual range, not an alias or web/revised version. Map spine order and separate narrative, authorized maps/plates, character profiles, front/back matter, bonuses, advertisements and previews before analyst access. Treat upper/lower titles as separate witness units with their own exposure and closing records. Verify original Japanese text and ruby retrieval against a bounded passage, test paragraph locator round trip, and inspect any included maps/plates through a verified still-image lane; package count does not validate any capability. Check scope for prefaces, profiles or images that disclose an unadmitted unit, and limit context delivery accordingly.
+
+Record the exact planned scope, verified transport/processing/inspection, and independently recoverable private binding from slot to immutable file digest and extraction/render version. If bytes change, use a new witness revision. Confirm permitted witness access and required inspection capability in each assigned context. A required gap, changed hash, unresolved edition/layout question, or failed inspection capability blocks the affected unit; never fill a gap from an adaptation, preview, summary or translation. The still-closed entrypoint defines the separate first-start run and role-configuration gates.
+
+## Publisher identity references
+
+KADOKAWA: [Japanese collected V01](https://www.kadokawa.co.jp/product/201204000547/) and [Japanese collected V16](https://www.kadokawa.co.jp/product/322012000733/). Yen Press: [English V01 listing](https://yenpress.com/titles/9780316363907-overlord-vol-1-light-novel), for English-name and opening-premise orientation only; no English narrative or wording is admitted.

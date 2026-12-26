@@ -1,0 +1,334 @@
+{
+  "schema": "uma-musume/codex-complete-independent-package-freeze/v1",
+  "artifact_id": "UM_RTTT_CX_ANALYTICAL_PACKAGE_FREEZE",
+  "artifact_type": "analytical_package_freeze_manifest",
+  "status": "draft_noncurrent",
+  "supersedes": [],
+  "superseded_by": [],
+  "do_not_use_as_current_authority": true,
+  "do_not_use_as_literary_evidence": true,
+  "team_owner": "codex",
+  "team_namespace": "CX",
+  "source_unit": "RTTT_FILM_BD",
+  "source_id": "UM-RTTT-2024-FILM-BD-W01",
+  "source_sha256": "6c4a9bae6c515790f3ce00b95b982d82700a7749d5f31c289825a0fcccf0bd5f",
+  "selected_streams": {
+    "video": 0,
+    "audio": 1,
+    "subtitle": 2
+  },
+  "source_clock": "SOURCE_PRESENTATION_TIME_ZERO",
+  "source_extent_ms": [
+    0,
+    5948485
+  ],
+  "analytical_basis_commit": "d0a35726dd0662b13cb68d8efc002166bec87afd",
+  "publication_base_commit": "23816420634bddbe1bf7fd6bee266faa4ac58ab0",
+  "frozen_at_utc": "2026-12-04T08:51:16.453428+00:00",
+  "freeze_state": "COMPLETE_INTERNAL_SUPPORTED_ROUTE_PACKAGE_FROZEN_WITH_REQUIRED_AV_GAPS",
+  "independent_observation_and_interpretation_freezes": "Original P/L/V/R freezes preserved; full internally reconciled interpretation package freezes now, before any Gemini findings exposure",
+  "cross_model_findings_exposure": "NONE; architecture-only authorization objection previously disclosed in participant inventory",
+  "canonical_acceptance": "PENDING_CROSS_MODEL_RECONCILIATION",
+  "accepted_high_water": "NONE_UNCHANGED",
+  "semantic_review": {
+    "verdict": "QUALIFIED_SUPPORTED_TEXT_STILL_READING",
+    "critic_path": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md",
+    "dispositions_path": "06_Review/UM_RTTT_CX_INTERNAL_RECONCILIATION.md",
+    "name_reference_readback_path": "06_Review/UM_RTTT_CX_NAME_AND_REFERENCE_READBACK.md",
+    "root_readback_scope": "Full integrated reading and full material L/V/R contributions; all substantive specialist projections; repeated technical envelopes checked separately; larger original L/V journals retained, not reread word for word"
+  },
+  "participants": [
+    "CX-P principal/integrator",
+    "CX-L independent language/character",
+    "CX-V independent form/racing",
+    "CX-R distinct independent critical reviewer",
+    "neutral technical/ledger/publication helpers"
+  ],
+  "participant_exposure_and_original_freeze_ref": "05_Run_State/UM_RTTT_CX_PARTICIPANT_EXPOSURE_AND_OBSERVATION_FREEZE_MANIFEST.json",
+  "coverage": {
+    "principal_ocr_rows": 1664,
+    "principal_overview_sheets": 170,
+    "principal_retained_tile_appearances": 3390,
+    "principal_distinct_native_jpeg_refs": 84,
+    "principal_distinct_pgs_indices": 256,
+    "principal_tail_pngs": 4,
+    "audio_perception": false,
+    "continuous_synchronized_av_perception": false,
+    "peer_counts": "Separately attributed in coverage and exposure records; not summed across participants",
+    "projection_scope": "Entire declared derivative sequence, not every film frame or continuous audiovisual perception"
+  },
+  "completion_limits": [
+    "Native audio observer remains experimental/unqualified; no story audio report used as direct hearing",
+    "Required motion/camera/gaze/athletic mechanics, exact cuts/durations, acting/music/sound and image-music synchronization remain OPEN",
+    "OCR globally unverified outside actual original-glyph checks; selected stills do not establish movement or duration",
+    "Official-master authentication, comparative edition/history/franchise interpretations and later careers unadmitted",
+    "Cue1489 speaker and clinical/literal fate-transfer/romantic-exclusivity extensions unresolved or unsupported"
+  ],
+  "required_verification_queue": "04_Research/UM_RTTT_CX_RESEARCH_AND_VERIFICATION_QUEUE.md; sixteen root question groups plus twelve AV ledger queues",
+  "handoff_path": "08_Handoff/UM_RTTT_CX_CROSS_MODEL_HANDOFF.md",
+  "transport_bridge_path": "05_Run_State/UM_RTTT_CX_PUBLICATION_TRANSPORT_BRIDGE.json",
+  "transport_boundary": "File hashes below bind exact public LF/portable-locator projections. Historical source-freeze hashes bind retained original bytes; use the transport bridge, never silently substitute a projection hash for an original hash. No analytical finding changed in transport.",
+  "file_count_excluding_this_manifest": 50,
+  "files": [
+    {
+      "path": "01_Readings/UM_RTTT_CX_INTEGRATED_FILM_READING.md",
+      "bytes": 27982,
+      "sha256": "b8212d1b6dff881138a9c01a501f4b5e7cb980b20a5a9b9b5ce24a578bc7cce3"
+    },
+    {
+      "path": "03_Ledgers/UM_RTTT_AV_MOTIF_PERFORMANCE_LEDGER.md",
+      "bytes": 162956,
+      "sha256": "363ad92c2426b72a07925d8f70b0b7c88491c156d04175bf1cb9cb5df4c1d7e4"
+    },
+    {
+      "path": "03_Ledgers/UM_RTTT_CHARACTER_AND_RELATIONSHIP_STATE_LEDGER.md",
+      "bytes": 73916,
+      "sha256": "a92e982d11f2f6da380471810061f6f36f590310181df7210b718223d8a98c04"
+    },
+    {
+      "path": "03_Ledgers/UM_RTTT_CLAIM_INTERPRETATION_LEDGER.md",
+      "bytes": 55161,
+      "sha256": "63766061fd139270bd018957520134b8ba42b87cc392074da3ad569add7c54a9"
+    },
+    {
+      "path": "03_Ledgers/UM_RTTT_RACE_COMPETITION_LEDGER.md",
+      "bytes": 95000,
+      "sha256": "3fcd2ed5db125fa25863447d61027eb85a28b7f73242ef3d2c2d7ac859b130c6"
+    },
+    {
+      "path": "03_Ledgers/UM_RTTT_SCENE_EVIDENCE_LEDGER.md",
+      "bytes": 131332,
+      "sha256": "90804035e3c3ac57c9dd92062c8d7a00ae5b76905aa46ce2793c2ce190a1429c"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_L_INTERNAL_RECONCILIATION_ADDENDUM.md",
+      "bytes": 17700,
+      "sha256": "355351d5e1854aae1af16c74f8045635e1e664bf3722d56b3a20adacfb5db6c1"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_L_LANGUAGE_CHARACTER_CONTRIBUTION.md",
+      "bytes": 25928,
+      "sha256": "42837bf6d25b43f885f1d9d3cc570cb2bad3f08d15ec27513966e6de7c6877da"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_L_OBSERVATION_JOURNAL.md",
+      "bytes": 46987,
+      "sha256": "e49ad451492c0c25737cf559871cdf589c9c7f430b1e37927f3a9ec5f298e21d"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_L_PROPOSED_CHARACTER_RELATIONSHIP_LEDGER.md",
+      "bytes": 73291,
+      "sha256": "6da6967d579f5f61a43cd891fe07814e1d6116dbe8abd26021b38f5ff66a1732"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0001.md",
+      "bytes": 9221,
+      "sha256": "87e43bea88c56995f8868faca4f837a37c23bc2f6b36e1616bffd20eab509878"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0002.md",
+      "bytes": 8927,
+      "sha256": "cd1d817c3bf62797d04950d3e3a76f15cad93a99e206290665873b8f55a0b502"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0003.md",
+      "bytes": 10296,
+      "sha256": "046f6108b3d94738fe8dac6cacda1550739a55fbe2a59fc0e7215fb32f19ad88"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0004.md",
+      "bytes": 7819,
+      "sha256": "7128ec666cb1d895ddcfd75ef36066897a22c915f2dae66fe637257585fd1409"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0005.md",
+      "bytes": 9439,
+      "sha256": "3fffe66051730990ffd31aab59b5dfbed01e2657840fc06c74b8c1ca379e8778"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0006.md",
+      "bytes": 7782,
+      "sha256": "6e151fe0a23f39bb129de650f4736f4bb1e8b678bad11a192ebc6bb67b28b13f"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0007.md",
+      "bytes": 10708,
+      "sha256": "262cd8407974bbb579039b5187348c0884095ce4a273c60ce23a45b71bca10ec"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0008.md",
+      "bytes": 8375,
+      "sha256": "40a3618700c94cdfaa5f034604153be2d6fe4d757939a18fbc07005f653e0fa1"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0009.md",
+      "bytes": 7106,
+      "sha256": "eb2124ad74832fc97fa4bc1118ac93f614e70bf0cfb0e17e5c93af7e374251b4"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0010.md",
+      "bytes": 7205,
+      "sha256": "bd43f3fdab333bcae50aed305d2af3c58194309fe3b62b3fd722b5e4db6ff3ec"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0011.md",
+      "bytes": 6749,
+      "sha256": "0ac4865a31d3d68e2cf9ac960a03c8f2a640326123cb1e554e10920966460049"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0012.md",
+      "bytes": 7448,
+      "sha256": "06b1d1fb718757731c1791d3f01367def9b599d412d386e544d33f8a8edbc234"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0013.md",
+      "bytes": 6949,
+      "sha256": "2a65d5e4e1b91d312e88cd18985b16cf396d091dee17b37f6e1485b59b635e66"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0014.md",
+      "bytes": 6806,
+      "sha256": "bd3c3fd5bf94fc022184cb32cfeabaa3e370bb86274af7ca1e48a32b2c75aad0"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0015.md",
+      "bytes": 6707,
+      "sha256": "ab78ae98e0548d9713f3b7003f89791e261a12ef4f546e52eee3034ce48900e1"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0016.md",
+      "bytes": 7464,
+      "sha256": "a351f762fa69503671584d22ab3c966bad0c414a0b3e984ff90ad580b9e9e4ce"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_P_OBSERVATIONS_0017.md",
+      "bytes": 8846,
+      "sha256": "c5b5efd079613343dd318396aee8a9fc488973597eb538e2246972c8e7c3626d"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_R_EXPOSURE_AND_COVERAGE.md",
+      "bytes": 6121,
+      "sha256": "53ca8395b574ccf9b26197850641fd70fb665174a088a3d67af3da2f2f46706d"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_R_INDEPENDENT_FREEZE.json",
+      "bytes": 3481,
+      "sha256": "6ef112855e9119477bd1318c813b2f0114a75bb7963cd0f5ecb874000bd9b569"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_R_INDEPENDENT_OBSERVATIONS.md",
+      "bytes": 33173,
+      "sha256": "7d95bc2fde1b6e932078f0a43eac0b00ab7913476b51e193def1a60b82be841b"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_R_SOURCE_COVERAGE.json",
+      "bytes": 36925,
+      "sha256": "8f5c285994aa486bd7f71994c2fa637a1618e439ce220cf99aa02673125691cb"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_V_CHRONOLOGICAL_NOTES.md",
+      "bytes": 101032,
+      "sha256": "c51b97f348d8cddc66ea050f50eb006eb3031d106fb31a7f5030f15a854328c9"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_V_FORM_RACING_CONTRIBUTION.md",
+      "bytes": 30708,
+      "sha256": "8e5d3dd7aa4ea41247b4c14b493a8d2e810b85131830f1c2149e6f0cd34a2297"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_V_INTERNAL_RECONCILIATION_ADDENDUM.md",
+      "bytes": 52321,
+      "sha256": "ca526604b43fda16da89d485a5646a3f9b6b55ecc5f2e806d21f70b836274765"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_V_INTERNAL_RECONCILIATION_RECEIPT.json",
+      "bytes": 5746,
+      "sha256": "2989bfbd842d6e9cfe1eddf42a40b5d2ef7cc8d584f5d28ab1031b257ba06bd5"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_V_PROPOSED_AV_MOTIF_PERFORMANCE_LEDGER.md",
+      "bytes": 148803,
+      "sha256": "2e9693c1530dd2dae5d8f91972017aeed482874a9ed482b259504ece58006cb4"
+    },
+    {
+      "path": "04_Contributions/UM_RTTT_CX_V_PROPOSED_RACE_COMPETITION_LEDGER.md",
+      "bytes": 78395,
+      "sha256": "89bfe2e79ed75685a09bde8c3cc12509da1380241f5e94d06c47c1f5f391abc5"
+    },
+    {
+      "path": "04_Research/UM_RTTT_CX_RESEARCH_AND_VERIFICATION_QUEUE.md",
+      "bytes": 15534,
+      "sha256": "939cce81b4ed702284b544c825602456417d6f281593f53afd82d9437cea505a"
+    },
+    {
+      "path": "05_Run_State/UM_RTTT_CX_EVIDENCE_CHANNEL_COVERAGE.md",
+      "bytes": 10337,
+      "sha256": "628434fc3aca52218111b2a2894b3ec62eb247cb96a847713e25b2b470b96442"
+    },
+    {
+      "path": "05_Run_State/UM_RTTT_CX_P_OBSERVATION_FREEZE.json",
+      "bytes": 5019,
+      "sha256": "ed2e5ec8c6dedf6c51f8e6deef6e1cc2408aa3deb90c74e88c836286692c9849"
+    },
+    {
+      "path": "05_Run_State/UM_RTTT_CX_PARTICIPANT_EXPOSURE_AND_OBSERVATION_FREEZE_MANIFEST.json",
+      "bytes": 32620,
+      "sha256": "d8db84c8ea180b889bf8fe09c9281988afad1a4aab2b509a6c2962b0a740dbed"
+    },
+    {
+      "path": "05_Run_State/UM_RTTT_CX_PUBLICATION_TRANSPORT_BRIDGE.json",
+      "bytes": 83722,
+      "sha256": "da875d29ccc3ec3c472609a8763f19ae22061ad35b0df94af9434cb09a612129"
+    },
+    {
+      "path": "05_Run_State/UM_RTTT_CX_PUBLICATION_TRANSPORT_REVISION_02.json",
+      "bytes": 8930,
+      "sha256": "f432707ae5ef8af14832e846d02b173779d907a8f46d6b26a8fde037f687cdb7"
+    },
+    {
+      "path": "05_Run_State/UM_RTTT_CX_READING_CHECKPOINT.md",
+      "bytes": 21238,
+      "sha256": "32dd606aecac02f239f2a9683b81c652250ed4beea57df7324a7f937304dd8b6"
+    },
+    {
+      "path": "05_Run_State/UM_RTTT_CX_SOURCE_PROVENANCE_AND_CLOCK_RECORD.md",
+      "bytes": 11352,
+      "sha256": "0264013e489295e35b0c2bb1bd9289cda1e10ae919675c9a8023fd6a013b58f8"
+    },
+    {
+      "path": "06_Review/UM_RTTT_CX_CRITICAL_REVIEW.md",
+      "bytes": 27192,
+      "sha256": "53a7e39ad111ca51d58cd8db8ba6b7fbfd0105a05ff82c846a7c68569454d19d"
+    },
+    {
+      "path": "06_Review/UM_RTTT_CX_INTERNAL_RECONCILIATION.md",
+      "bytes": 12608,
+      "sha256": "46f6e0f50469e026b93cbd8289be38d037ff6ae5e84230ef9a65157407203215"
+    },
+    {
+      "path": "06_Review/UM_RTTT_CX_NAME_AND_REFERENCE_READBACK.md",
+      "bytes": 6334,
+      "sha256": "c217183e51e6907ccabb230a5b2a02b8e68648c8d6e8fec452bfc2ff2f82324f"
+    },
+    {
+      "path": "08_Handoff/UM_RTTT_CX_CROSS_MODEL_HANDOFF.md",
+      "bytes": 45724,
+      "sha256": "7beeb2ccc038066cc8f199128ed2e0962896c7d9a595fd6372d0e52fc9a76354"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5003,
+      "sha256": "5b0c921d37f4a79527bcba3b479f722217af78d8c0646335a92e1741bd5dd13b"
+    }
+  ],
+  "own_digest": "Stored externally/in later publication receipt; no recursive self-hash",
+  "later_operations": "Publication transport/audit receipts may be added as clearly separate operational records; frozen analytical files are not silently edited",
+  "terminal_boundary": "Publish on continuing series/uma-musume branch after author preflight/current-head reconciliation and exact-head audit, or preserve frozen package and report precise material blocker. No merge/canonical promotion/cross-model reconciliation.",
+  "freeze_revision": 2,
+  "previous_freeze_preservation": {
+    "manifest_sha256": "b74c5c9c4a7bb801d3f19d25e0bc1fcb67664b2f4278ac2dbdea9809ec746467",
+    "bound_package_files": 50,
+    "retention": "Complete prior package retained in private publication-v1 archive; no original source-freeze bytes altered",
+    "revision_reason": "Required git diff --cached --check rejected twelve extra terminal LF bytes across nine paths; declared lossless EOF transport successor only. Required author-preflight findings, if any, remain explicit in transport revision record."
+  }
+}

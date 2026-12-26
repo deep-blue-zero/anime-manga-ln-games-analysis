@@ -1,0 +1,159 @@
+{
+  "det04_tail_exact_eof": {
+    "video_last_pts_s": 5948.442,
+    "video_extent_s": 5948.483,
+    "audio_extent_s": 5948.485,
+    "non_black_segments_after_5938s": [
+      [
+        5938.015,
+        5941.435
+      ],
+      [
+        5941.978,
+        5947.441
+      ]
+    ],
+    "last_non_black_pts_s": 5947.4,
+    "pure_10bit_tv_black_interval": [
+      5947.441,
+      5948.442
+    ],
+    "pure_black_y_values_10bit": {
+      "YMIN": 64.0,
+      "YAVG": 64.0,
+      "YMAX": 64.0
+    },
+    "audio_tail_neg100dbfs_interval": [
+      5942.82,
+      5948.485
+    ],
+    "post_credits_scene_present": false
+  },
+  "color_checks": [
+    {
+      "name": "C01_satsuki_inversion_1362s",
+      "target_s": 1362.0,
+      "mean_sRGB_8bit": [
+        26.24,
+        17.62,
+        35.24
+      ],
+      "sat_pixel_frac": 0.2908,
+      "top_hue_bins": [
+        [
+          292686,
+          "270-300deg"
+        ],
+        [
+          238817,
+          "240-270deg"
+        ],
+        [
+          71161,
+          "210-240deg"
+        ]
+      ],
+      "png": "<LOCAL_COLOR_CHECK_FRAME: C01_satsuki_inversion_1362s.png>"
+    },
+    {
+      "name": "C02_derby_cyan_flare_2715s",
+      "target_s": 2715.0,
+      "mean_sRGB_8bit": [
+        26.87,
+        73.96,
+        99.33
+      ],
+      "sat_pixel_frac": 0.845,
+      "top_hue_bins": [
+        [
+          1102673,
+          "180-210deg"
+        ],
+        [
+          348507,
+          "210-240deg"
+        ],
+        [
+          227873,
+          "150-180deg"
+        ]
+      ],
+      "png": "<LOCAL_COLOR_CHECK_FRAME: C02_derby_cyan_flare_2715s.png>"
+    },
+    {
+      "name": "C03_camp_sunset_3670s",
+      "target_s": 3670.0,
+      "mean_sRGB_8bit": [
+        174.52,
+        116.3,
+        146.78
+      ],
+      "sat_pixel_frac": 0.8715,
+      "top_hue_bins": [
+        [
+          766059,
+          "300-330deg"
+        ],
+        [
+          603542,
+          "330-360deg"
+        ],
+        [
+          278373,
+          "270-300deg"
+        ]
+      ],
+      "png": "<LOCAL_COLOR_CHECK_FRAME: C03_camp_sunset_3670s.png>"
+    },
+    {
+      "name": "C04_courtyard_eyecatch4_4731s",
+      "target_s": 4731.0,
+      "mean_sRGB_8bit": [
+        117.06,
+        93.42,
+        78.83
+      ],
+      "sat_pixel_frac": 0.4938,
+      "top_hue_bins": [
+        [
+          349295,
+          "0-30deg"
+        ],
+        [
+          330770,
+          "30-60deg"
+        ],
+        [
+          150460,
+          "300-330deg"
+        ]
+      ],
+      "png": "<LOCAL_COLOR_CHECK_FRAME: C04_courtyard_eyecatch4_4731s.png>"
+    },
+    {
+      "name": "C05_kikuka_blue_sky_5168s",
+      "target_s": 5168.0,
+      "mean_sRGB_8bit": [
+        76.6,
+        17.24,
+        15.54
+      ],
+      "sat_pixel_frac": 0.9101,
+      "top_hue_bins": [
+        [
+          1152774,
+          "330-360deg"
+        ],
+        [
+          544009,
+          "0-30deg"
+        ],
+        [
+          142556,
+          "30-60deg"
+        ]
+      ],
+      "png": "<LOCAL_COLOR_CHECK_FRAME: C05_kikuka_blue_sky_5168s.png>"
+    }
+  ]
+}
