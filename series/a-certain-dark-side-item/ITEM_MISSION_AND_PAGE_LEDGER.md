@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.4"
+version: "2.5"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V03. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-26
-basis_commit: "3271ee38dd06f86a50e9078542573a65e828c94a"
+basis_commit: "6af2d06d74e7c3a2e0d3275437eb7e5f3595d178"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -193,3 +193,16 @@ DEFERRED_EVIDENCE for the remaining earlier deferrals and the following cases.
 - The father's express refusal remains evidence of his will. The broker, the etiquette instructor, the debtor and the people working beside the detective chiefly face one demand or supply one service each. The secretary program adapts a borrowed insult in one exchange. Recheck on an independent decision or contrast of audience (04.245–280, 05.74–83, 06.357–384, 06.438–524, 06.576–582, 12.3–27). The child, guards, presenter, cult leader, other customers and staff, credited performers and researchers, referenced authorities, masked contacts and other passing voices remain limited by attribution or opportunity (02.6–23, 02.46–50, 02.68–89, 02.135–155, 04.551–556, 06.295–298, 08.8–25, 10.30–39). Reassess on materially richer action or history.
 
 **Readiness.** Thirty-three portraits pending. A closed V03 basis supports the first integrated argument and portraits of the four members. Use separate model evidence and prospective tests only after portrait acceptance. The institutional, voice, everyday life, relationship and capability questions remain live. No reconstruction result or whole-series authority follows from this checkpoint.
+
+### Q03a First portraits and voice
+
+2026-12-26. Provisional studies on closed V01–V03 at `6af2d06d74e7c3a2e0d3275437eb7e5f3595d178`. The four decisions below update Q01 through Q03, including C01.E1 and C02.E1. The principal wrote the four portraits and checked them against the independent voice specialist's reading. The separate critical reader answered the nine standalone questions on each, returned to the Japanese for fidelity, challenged the readings and checked the repairs. The links give the results of both tests and the editorial dispositions. Reconsider all four at the next material change of history, access, conduct or voice, and at terminal review.
+
+| Current portrait and test record | Decision | Decisive variation and open test |
+| --- | --- | --- |
+| [Mugino Shizuri](characters/ITEM_MUGINO_MONOGRAPH.md#boundary-and-review) | COMPLETE_AT_BOUNDARY | Coerces recruits, fears arrested development, hesitates before a classmate and spares the defeated four (P01.1, P02.1–2, P03.1, M03.6). Test a recognized insider's actual defection. |
+| [Takitsubo Rikō](characters/ITEM_TAKITSUBO_MONOGRAPH.md#boundary-and-review) | COMPLETE_AT_BOUNDARY | Refuses a prescribed limit on support, can misidentify commercial motive and weighs the survival of a rescuer (P01.2, P02.1, P03.1, P03.3). Test a direct choice between the life of the leader and her expressed will. |
+| [Frenda](characters/ITEM_FRENDA_MONOGRAPH.md#boundary-and-review) | COMPLETE_AT_BOUNDARY | Confidante, lethal technician and sister. Her gift to a newcomer can be used to direct the team (P01.3, P02.2, P03.2–3). Test what happens when two personal commitments collide. |
+| [Kinuhata Saiai](characters/ITEM_KINUHATA_MONOGRAPH.md#boundary-and-review) | COMPLETE_AT_BOUNDARY | Claims a name, coerces a captive in saving her and refuses an exchange of lives (P01.4, P02.2, P03.2–3). Test what she chooses with a genuine opportunity to leave. |
+
+The independent [specialist study of voice](synthesis/ITEM_VOICE.md#boundary-and-review) addresses the recurrent formal question in F01–03. It limits what can be inferred from address, typography and alternating access. Twenty-nine people remain QUALIFIED_PENDING. Other dispositions stand. Next work includes dated models and separate tests, a rolling argument and the institutional, ordinary, relational and capability studies. These portraits authorize no operational use or whole-series finding.
