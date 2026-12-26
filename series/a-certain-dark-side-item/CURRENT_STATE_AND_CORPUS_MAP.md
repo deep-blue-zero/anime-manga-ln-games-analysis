@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.5"
+version: "2.6"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V03. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-26
-basis_commit: "95709765b7489de0e255aed89e1b34c92831ed15"
+basis_commit: "cf7b0a727482a9d24104ec634a88b0ecd2498f4c"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -85,7 +85,11 @@ Each linked reading owns its entry freeze, source verification, synopsis, contri
 
 At the V03 checkpoint the provisional portraits of [Mugino](characters/ITEM_MUGINO_MONOGRAPH.md), [Takitsubo](characters/ITEM_TAKITSUBO_MONOGRAPH.md), [Frenda](characters/ITEM_FRENDA_MONOGRAPH.md) and [Kinuhata](characters/ITEM_KINUHATA_MONOGRAPH.md) and the study of [voice and narrative access](synthesis/ITEM_VOICE.md) draw on closed V01–V03. See [production decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#q03a-first-portraits-and-voice) for independent checks, remaining obligations and update triggers.
 
-The four V03 models and their separate evidence ledgers are **provisional research versions**. Start with [the decisions and corrections at Q03b](ITEM_MISSION_AND_PAGE_LEDGER.md#q03b-models-at-v03). Read those qualifications with the portraits. Treat the rules as hypotheses. Freeze the questions and forecasts separately before testing them. No model supplies literary evidence.
+The four V03 models and their separate evidence ledgers are **provisional research versions**. Start with [the decisions and corrections at Q03b](ITEM_MISSION_AND_PAGE_LEDGER.md#q03b-models-at-v03). Read those qualifications with the portraits. Treat the rules as hypotheses. No model supplies literary evidence.
+
+The [interim synthesis](synthesis/ITEM_INTERIM_V03.md) follows the price of doing a friend a favor through V03. The [review and five source corrections at Q03c](ITEM_MISSION_AND_PAGE_LEDGER.md#q03c-questions-and-forecasts) apply to the earlier studies.
+
+For the four V03 models, keep the [independent questions](models/ITEM_V03_QUESTIONS.md), [frozen answers](models/ITEM_V03_PREDICTIONS.md) and [first judgments](models/ITEM_V03_CHECKS.md) separate. Four predictions await their first qualifying opportunities through V07. The other sixteen test interpretation on hypothetical or known material.
 
 ## Restart
 

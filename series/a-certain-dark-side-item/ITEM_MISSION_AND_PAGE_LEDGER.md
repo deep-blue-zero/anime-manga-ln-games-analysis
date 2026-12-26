@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.7"
+version: "2.8"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V03. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-26
-basis_commit: "95709765b7489de0e255aed89e1b34c92831ed15"
+basis_commit: "cf7b0a727482a9d24104ec634a88b0ecd2498f4c"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -247,3 +247,25 @@ These entries come from integration review. They rest on what the readings, port
 | Mugino portrait, “The sixth denies that anyone gives a promise sufficient weight”. | The V03 reading limits the denial to promises under Mugino's regime (V03/12.89–103). The models do not repeat the wider claim. | OPEN the scope. Use the narrower reading. |
 | Mugino portrait, paragraph on bread and jogging, locator V01/07.1017–1027. | The readings and evidence rows M07 and T07 place that range at the proposal to rescue Hanano. Row M06 cites V01/07.8–25 and V01/07.39–48 for the jogging. | REVISE. Disregard the locator for that paragraph. It stands where the portrait cites it for the rescue. |
 | Frenda model, FR3, evidence row F26 and the review of FR3, “Her sister has already gone to dance when Mugino joins her”. | The V02 reading has Frenda answer Mugino first, then wait until her sister is occupied before going behind the park office (V02/13.28–60). | OPEN the order. Until it is settled, FR3 cannot use the scene as evidence for or against Frenda arranging the privacy. |
+
+### Q03c Questions and forecasts
+
+2026-12-26. Closed V01–V03, original Japanese only. The [interim argument](synthesis/ITEM_INTERIM_V03.md) links the price of an apparent loss, the risks of speaking for another person and the power to decline revenge. The independent voice specialist challenged the essay and examined both its revisions and the five issues below in Japanese. The principal accepted the revised argument and these corrections after checking the witnesses. Preserve the §15.6 limits in the essay. The obligations for twenty-nine outstanding portraits, the specialist studies and full integration remain in force.
+
+#### Reinspection of the five integration questions
+
+The following decisions close the open checks added at `cf7b0a727482a9d24104ec634a88b0ecd2498f4c`. They follow fresh comparison with the Japanese text and XHTML. Keep the earlier readings, portraits and model files in place at this boundary. Apply these limits to them and carry the corrections into successor versions.
+
+| Item | Decision on the Japanese evidence |
+| --- | --- |
+| Flowers, M19 | REVISE both summaries. The question Mugino thinks she remembers concerned sending flowers to a target as a 「死刑宣告」 (pronouncement of a death sentence). A threat in effect. A notice of a death already suffered would give it the wrong direction. She recalls mixing chrysanthemums and black roses, then a rare pat on the head from her grandfather. Neither a formal mark of correctness nor an actual delivery to a victim is shown (V02/11.20–26). |
+| T25 and K28 | RETAIN both locations together. At the District Seven laundromat the group sits in the attached café waiting area, across thick glass from the machines. A display identifies finished loads. Takitsubo eats curry. The desire to sleep explains the problem with caffeine on this occasion (V03/06.123–145). |
+| Promises | NARROW to those under Mugino's rule. The sixth-ranked speaker invokes habituation to fear, a lack of trust and the weight a promise has for those around her. An accusation, with no independent proof of the forecast or general rule against the possibility of keeping promises (V03/12.89–103). |
+| Bread and exercise | REVISE the citation. The exit seals and first complaint are at V01/02.13–29. The reminder, recorder, shoes, earphones and renewed complaint are at V01/07.8–25 and V01/07.39–48. The request to save Hanano at V01/07.1017–1027 supplies no evidence for that paragraph. |
+| F26 and FR3 | REVISE the V02 reading. A classmate fetches the child. Frenda entrusts her to the class activity. Then Mugino joins Frenda. The exchange about clothes precedes Frenda's explicit use of her sister's absence to offer a hearing. They walk behind the park office. Retain the order in F26 and FR3. Arranging a delay to secure privacy is unproved (V02/13.37–55). |
+
+#### First independent tests
+
+- The systems specialist sealed the [questions](models/ITEM_V03_QUESTIONS.md) before seeing model drafts. The commitment at Q03b was verified at the model freeze `d3060b8f2b1102e6d689ca5aad013290d39e726f`. It covers the exact published appendix including the blank separator at the end of T2's first cited range. Its spoken text ends at V01/14.25.
+- The principal opened the questions after that commitment and fixed the [answers](models/ITEM_V03_PREDICTIONS.md) before receiving the five integration issues. An independent source judge fixed separate criteria before seeing those answers. The [judgments and principal dispositions](models/ITEM_V03_CHECKS.md) preserve the confidence objection on M3 and the corrections on M4 and T5. F5 is a weak conjecture under a change of setting. The other hypotheticals have no source outcomes either.
+- Closed V03. The commit introducing this register fixes one prospective question per model, M5, T5, F5 and K5. Use the first qualifying occasion in disclosure order through V07. Record earlier rejected occasions, state changes, uncertainty and exposure before fit. Preserve every answer, including mistakes. A missing opportunity remains untested. No later narrative evidence has entered these records. No operational authorization or capability grade follows from this review. Next source operation V04.
