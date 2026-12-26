@@ -3847,3 +3847,87 @@ The eleven entries below follow the pairs and groups in the independent account 
 **What comes from the previous winners.** Keke’s memory of an earlier encounter and Mei’s collection provide two histories of attention. The shelf, spines and lights beside the pictures in episode 11 match Mei’s room far better than Natsumi’s. A beach pair with blond and violet hair appears again, partly hidden, in the room with the third-title goal. The two settings permit us to see fandom survive the move into competition. They do not identify a new occupant or every figure in the prints. [S2E04 addendum L35,47 · 06 CR3383 · 11 F659 W85 CR4157–58 · 12 F321 · CR4764]
 
 **What comes back.** Mao and Yuna can speak before the number of what is at stake and the peculiar value of the time available. Afterward Yuna can name an unrealized dream and Mao venture that Liella! might have done it for them. There is no answering conversation to certify that the eleven heard either assessment. The achievement can matter to the previous champions while the school display, two prizes and the competitors’ own account do the work of establishing the result and its significance to the winners. Carry the distinction between a school and a group in the earlier claims about precedent. [S2E03 E188–196 · 09 E372–375 · 11 E313–319,377–384 · CR4199–4202,4494,4511,4647,4765,4788]
+
+## Phase A · Who can respond to whom
+
+These television findings through S3E12 govern the passages specified below. Earlier wording keeps its original date and evidence horizon. I marks a report from the independent audiovisual reading. CR numbers refer to the claim history. Source checks are in the audiovisual index.
+
+### Keke’s terms and Sumire’s assessment
+
+S1E06 · L532 and L546 · CR4805. In the direction from Keke to Sumire keep the insistence on having something of her own to offer. In the other direction at L539–540 add the change from inviting Keke to look the part to being impressed by a thing Keke can show her. Sumire’s remark about making it in a night comes before Keke offers to do still better. That gives one reason to see pride in contribution as well as scruple about the truth in Keke’s objection over dinner. Retain the limit on what the group can do for itself in dance (C160–180, C282–287, CR0390, LLS-A-TV-S1E06-Q01).
+
+### Yuna and Mao in the stands
+
+S2E12 · L2628 and the order implied by S2E12 reconciliation L96 · CR4807, CR4808. Yuna offers, a lower voice thanks her, and by the start of the caption about distance each already holds a light. Mao can accept a means of participating and say how far the stage feels all the same. What Yuna does in response is tease Mao a little and voice her resolve to cheer Liella! on today. That can invite her friend along. No further answer here establishes how well the encouragement works (E442–449, F822, F825–826, A-C-S2E12-01). Their own defeat precedes the offer. Liella!’s championship follows it. Retain CR2371 on what they would do if helping might still cost them a victory.
+
+### From Keke to Sumire and back
+
+S1E06 · L529–547 · CR4809, CR4810, CR4811. Keke can say what she owes Sumire in front of the two hosts she had wanted to thank. The response after that declaration belongs to Sumire. Sumire may doubt the value Keke puts on the work. She might be balking simply at the way Keke puts it. Keep the disagreement over hospitality and the pleasure of witnessing what a partner can do. Neither dinner nor lights show the two agreeing on a price. The presence of the hosts gives the exchange spectators. No five-way exchange with Kanon is established (C161–180, C280–288, I S1E06 L143,159, LLS-A-TV-S1E06-Q09).
+
+### Sumire, Ren and the chair
+
+S3E12 · L3817 · CR4812, CR4813. Ren tells friends how they came to get permission. Sumire shows Ren that she already has some idea of what her friend may do after graduation. There is no secure route back from Sumire’s information to the chair. Ren’s reply lends weight to the broad prospect. Her friends can address her in play as the head of the school. Ren’s dealings with the chair are still those of a chair and a graduating pupil, with a history in common that will become a public matter at the ceremony (E288–296, E383–400, CR4356, CR4757, LLS-A-TV-S3E12-Q10).
+
+### Someone who can spare a few minutes
+
+S3E06 · L3324 · CR4815. The earlier “apparently” stands on stronger evidence. The girl who admires Keke’s results may also be the one who finds a way to interrupt the work. The exchange conveys exasperation at the thought of studying like that, a request for company and a reassurance about how little time the excursion will take. The pupil’s question about effort and her praise return in the music sequence. In the street it is the friend who has to catch Keke’s cup. Keep Keke’s apology and the friend's objection with the offer. The weight of the discovery falls for an instant on someone who only asked for a little time (A-C-S3E06-01, W2–3, W7–8, W12, CR3379, CR3382, CR3467, I S3E06 L127,154,157,183).
+
+### Which direction can help travel?
+
+CR4820. To live with her father abroad, Ren would have had to leave home. An offer to help the school could let her stay. An apology in the form of gifts can reach her at home and give her something she enjoys sharing with Mei. The direction of the father's help has changed, whether or not he thinks differently about Hana's decision. Ren smiles over the letter. Later Saya relays the reason for a gift. Ren very likely tells Mei how much she enjoys the games her father sends. Both the smile and the enjoyment suggest a welcome. How far the relationship has healed remains open (I S1E08 L114, I S1E12 L133, I S2E07 L144,348–349, CR0577, CR0825, CR1897, CR1971).
+
+### What gets from one conversation to another
+
+Chisato's idea about white gives Mei a way to start the song. Shiki can take center without having to draw attention to herself. When Mei goes to see Shiki, she offers something at once more concrete and more demanding. Mei offers to lead with Shiki if necessary. Mei tells Shiki there is a way of taking center that only Shiki could manage. Mei asks Shiki to help finish the song. Their eventual shares in it remain open. Shiki’s yes answers Chisato’s later call to practice. Shiki doesn't have to have heard a word Chisato said in her absence for that offer to have force (S3E03 E458–494, E495–500, E501–506, E507–519, CR2898–2906, CR2975, CR4827).
+
+Kanon has already heard the proposal about a university in Beijing and Keke's own reasons over tea when she learns that Keke has told her parents. In the memory of the closed door, Mengmeng brought Keke news of parental worry and left her with a request to take care. Now she brings a friend news of what Keke herself said to those parents. She can be a messenger even when the message is very far from the one she hoped to carry (S3E05 E137–146, S3E06 E172–177, W12–14, F779, E227–234, CR3222, CR3394, CR3396–3397, CR3401, CR4832).
+
+### The person entitled to speak
+
+CR4843 and CR4844. For S1E08 in this matrix (L731–737), read the participants’ record as an account by Hana, credited on the cover. The plural is an act of speaking for the club. What she tells little Ren is about herself. A mother can share an experience with her daughter and ask a school friend to keep quiet, even when both decisions concern the same history. The intervening gap in what Ren can find turns encouragement into a problem. Neither deliberate concealment of photographs nor a lesson arranged by the two adults follows (C241–287, CR0582, CR0596–0597, CR0639, I S1E08 L161,167,170–171).
+
+CR4845. Correct the route for S1E12 at L1168. The chair reports the offer to Ren. In the clubroom a question about increased interest brings Ren’s assurance that there will be enough pupils. Leave the other pupils’ knowledge of the offer open (C038–050, CR0825, I S1E12 L133–134).
+
+### One machine, then another
+
+CR4846. For S2E07 here at L2148, keep Saya’s two interventions. She encourages some recreation and relays an explanation when she presents a gift. The condition of Ren being interested gives her room to respond. Ren herself is the more likely source for what happened next, when the gifts kept coming. It is tempting to read the whole sequence as a joint plan to keep her occupied. The advice, the gift, the recurring deliveries and the subsequent offer to hold the key do not establish one. Who learns of each development and at what point remains uncertain. In particular Mei knows something about Ren’s lost sleep that her father is never shown to know here (E265–298, E316–317, E666–677, CR1897, CR1971, Q13, I S2E07 L144,348–349).
+
+### Facing Kanon
+
+CR4858 · S2E04 D502–542. Mei’s sense of being in the way belongs to the exchange at the bench (including L1628). She leaves the seat when Kanon calls. Listen for the space after Mei’s protest at being compared to Shiki. Kanon can wait for her to finish before asking そうかな (“is that so?”). The touch comes later. First a description of the girl in front of her, then the extension to the absent friend. Kanon can’t supply the answer that the two friends have to find for each other (F1007, F1011, F1065, I S2E04 L179–181, CR1379, CR1401).
+
+CR4859 · S3E06 E233–250. Keep L3264 on the isolation of Keke with the sound of Sumire’s wish. Kanon’s arrival can make Keke feel more alone. There is still room between the friends standing by the bench after Keke has said how much she expected of Kanon. E245 comes **after** the protest. A question learned on their first day can give Keke back an argument of her own. It can’t give her back the understanding she expected on this one (F895, I S3E06 L198–200, CR3401–3405).
+
+### What Sumire gives back
+
+CR4861 · S1E10 C347–349 and S2E09 E536–568. Extend the reading of thanks at line 931. In the side view at F1295 Keke faces Sumire with the tiara between them and her own hands down. By F1299 the group has closed around a smiling Sumire holding the flower near her chest. Calling it a kiss meant for the maker requires settling both an unseen contact and its intended recipient (Q19). Sumire’s later account offers a stronger test. Sumire takes out what she kept and tells Keke she wanted to repay her. Listen for the complaint about what that repayment has cost (CR2142–2144).
+
+### The friend to visit
+
+CR4862 · S2E12 E98–102 and E103–142 (CR2294, I S2E12 L130–131). The person who warned of solitude gets to hear Ren say she has someone to see. Only at the pond does Ren explain what it once cost her to seem to come from a different world. Chisato hears that and answers with 親友 (“close friend”), including Ren with a も (“too”). Ren answers in kind. Both girls are ready to try the steps together. The contrast makes Ren’s company a real answer to Saya’s earlier fear without requiring Saya to have heard either declaration.
+
+### Which of a daughter’s friends does a mother know?
+
+Kanon’s mother can use ちぃちゃん (“Chii”, a familiar name for Chisato) and expect Kanon to understand what Chisato wants. They have some history in the café, including a parting wave (I S1E05 L135, S1E09 F1041, Q20.1, S2E12 E188–190, CR2297, CR4867). There is no need to give the mother an account of what happened on the roof. Kanon’s attempt to refuse Vienna, the loneliness her mother acknowledges and the support she promises are much better guides to this relationship than any single explanation of the tears visible at graduation (I S3E12 L145, Q20.4, CR4869).
+
+### Keke and Ren, on either side of the same barrier
+
+In S3E02 E142–154 Keke has an excellent reason to remember how long Ren opposed the first club. The very skill she once thought a danger might serve her now. First Keke reproaches Ren and asks why she allowed this. Ren replies that the chair sees no difficulty and Ren herself sees no reason to refuse. Then Keke asks her to refuse anyway and brings up the old opposition (CR2698, CR4592, CR4872). Compare the work Keke is willing to do to get a different president elected in S1E07 C162–180. A memory of being treated unfairly can be quite compatible with hoping to get Kanon back.
+
+### Who is next to whom?
+
+CR4896 For the last sentence about seats in the back row at L1279, read Mei beside Shiki, **Mei** nearest the corridor in the clearest views. Follow the door in the wide views across S2E02 F604 and F616 (I S2E02 L146,446, CR1029, CR1083, A-C-S2E02-01). The first appearance together established how easily they could refer back to their old school. It gave much less to go on about the layout of the new classroom.
+
+CR4899 When Keke finds a toy in the infirmary bed, she uses an affectionate-sounding nickname for the absent Shiki. For how Shiki answers Keke, keep the charge at graduation separate (S3E03 E307, I S3E03 L238, S3E12 E519–522, CR4791).
+
+### Dating Natsumi’s grievance
+
+S3E02 · CR4906. L2821 and L2867 describe two audiences. Mei probably finds the sentiment surprising in someone like Natsumi. Natsumi waits until Tomari has left to describe losing a source of support. The change she names is her own turn to school idols. The quotation may embarrass her in company without explaining when she first felt judged (E311–346, CR2710–2711, CR2756, CR2779, I S3E02 L149–150).
+
+### When Margarete wants to leave
+
+CR4919 · At S2E11 the offer to compare disappointments meets an accusation. Kanon stops Margarete by the shoulders when she would leave. The independent viewer puts the release in the wait before the explanation. Correct the order at L2439. Chisato’s hand is already round the sleeve near the wrist at F1089, before the caption about having heard Kanon’s answer. The question about study abroad comes later. At F1108 the two stand apart. At F1109 Chisato has Margarete by the waist. The protest about being held comes even after the disclosure (E244–295, E535–563, A-C-S2E11-01, CR2247–2248, CR2260–2261, I S2E11 L195–197, I S2E11 L256–262, compare L2439). Neither exchange establishes that Margarete chose Kanon or Chisato as a confidante.
+
+CR4920 · At L3787, the direction of travel changes. Kanon now wants Margarete to go with her. Margarete’s objection to Kanon’s pushiness remains audible even as the company settles on preparations. Kanon had applied to Margarete’s club (S3E01 F1077, CR4440). Here she assumes Margarete will help despite the objection. Chisato makes the closing joke at E344–346. A training day had its own competitive logic. Margarete’s later cooperation gives Kanon no standing right to overrule her (S3E05 E305–346, F598, CR3241, CR3243, CR3247, CR3331, I S3E05 L158–159).
+
+Decisions affecting this record · [CR4805](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4805) · [CR4807–4813](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4807) · [CR4815](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4815) · [CR4820](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4820) · [CR4827](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4827) · [CR4832](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4832) · [CR4843–4846](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4843) · [CR4858–4859](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4858) · [CR4861–4862](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4861) · [CR4867](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4867) · [CR4869](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4869) · [CR4872](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4872) · [CR4896](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4896) · [CR4899](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4899) · [CR4906](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4906) · [CR4919–4920](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4919)

@@ -3536,3 +3536,7 @@ After Natsumi calls for all nine, Mei clenches her hands, cries out and leans fo
 The exposed critic checked the prior claim, the supplied observation, the G12 passages and the owner’s statement together. The accepted wording limits attribution of the extra sound and avoids inferring equal enthusiasm from agreement. The original audit and claim retain their contemporary evidence counts.
 
 See [LLS-CR-3731 and the subsequent Music decisions](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_06.md#post-s3e08-readback). For the separate documentary review, the [integration and readback audit](../07%20Audits%20and%20Manifests/LLS_GPT_AUDIT_RECONCILIATION_STATUS.md#music-continuation-release) joins all 32 addenda to their Music entries at the verified head. It records no new episode viewing.
+
+### Television release · 2026-12-26
+
+The [scoped returns for the television edition](LLS_AV_EVIDENCE_AND_RECONCILIATION_INDEX_VOLUME_02.md#phase-a--source-checks-for-the-television-edition) follow the season findings in the second volume. Each return identifies its own channels and limits. No further episode has been admitted.
