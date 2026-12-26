@@ -112,6 +112,22 @@
         "H": 1
       },
       "description": "Leaves others' choices with them and owns her small faults; a local life of chosen solitude, friendship and travel, with rare covert care"
+    },
+    {
+      "baseline_id": "baseline:koenji-rokusuke",
+      "predecessor_id": "baseline:koenji-rokusuke",
+      "assessment_id": "assessment:classroom-of-the-elite:koenji-rokusuke@original-light-novels-through-year-2~inherited-v12.r1",
+      "csv_character": "Kōenji Rokusuke",
+      "scores": {
+        "P": 4,
+        "A": 5,
+        "C": 5,
+        "T": 2,
+        "R": 3,
+        "I": 4,
+        "H": 5
+      },
+      "description": "Keeps the bargains he makes and repays one unfeigned kindness without credit, but owes nothing to anyone else; openly contemptuous of classmates and ready to see one expelled for points or for his own safety"
     }
   ]
 }

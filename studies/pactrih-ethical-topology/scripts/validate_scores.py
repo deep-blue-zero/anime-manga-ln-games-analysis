@@ -31,9 +31,9 @@ AXES = list("PACTRIH")
 COLUMNS = ["Character", *AXES, "Type", "Humane Regard", "Moral Structure", "Unit"]
 UNIT_CODES = {0: "Character", 1: "Faction", 2: "Historical Agent"}
 # publish_release.py updates DATASET_VERSION, COUNTS and PINS together.
-DATASET_VERSION = "v32"
+DATASET_VERSION = "v33"
 ATLAS_VERSION = "v4"
-COUNTS = {"Character": 132, "Faction": 7, "Historical Agent": 8}
+COUNTS = {"Character": 134, "Faction": 7, "Historical Agent": 8}
 BASELINE_COUNTS = {"Character": 85, "Faction": 7, "Historical Agent": 8}
 BASELINE_ROWS = 100
 EXPECTED_ROWS = sum(COUNTS.values())
@@ -43,10 +43,10 @@ BASELINE_PINS = {
     "interactive/atlas.html": (33741, "e2c491c34ee6f47e2dd0bebfec5f21eef09baf38236c5aacb3645c7ca38429d6"),
 }
 PINS = {
-    "data/inherited_successors.json": (4100, "394b23073f6258f6e3ffc7b1a9fd1d646ab92c6ceb765d1187d6d9f7f39c2ccc"),
-    "data/pactrih_scores.csv": (21605, "3a8892dc5ecf560d2b1429f2ed9a5323d69bbbc66e961ff970a1c2e4e8995737"),
-    "interactive/atlas.html": (49653, "fb53f3c6ff31618049088f3f8aca9330ec08d263dfb7f990cd0ba243ed6c8667"),
-    "audits/projection_metadata.json": (27913, "3d61e96f65eb684e039bdafa3e123ea5c3c0f034053d2e02c8ca8825e7218e21"),
+    "data/inherited_successors.json": (4756, "6ff4b5b6d6c22c3537f9c592c9ca3a042a2bdfb81e45cdef97b1a923908256d1"),
+    "data/pactrih_scores.csv": (22106, "f9b705fdf9ea22ec19ee357bee09f0a4a38e388a0c4bf326599eaec38c2ef056"),
+    "interactive/atlas.html": (50813, "028556ae4b6ff476299609bb4ae4a78037d18e9fc1997802915cc8a1bd701dba"),
+    "audits/projection_metadata.json": (28057, "2ab2c3ffc45112b6238d1f4d26a117228d46017be5019450bb7e5ce9ec500e3d"),
     "data/atlas_reference.json": (10689, "f408ee7eb38a4b4660963b4bf762a46f3c6ea5b08c2318cd454aab85a3b5e7f7"),
 }
 SOURCE_CSV_PIN = (12658, "32d23e61134df1336af482e976e2006bb7a1321415b8b01cd13fdcf785d73f59")
