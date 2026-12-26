@@ -193,7 +193,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Changli](characters/index/wuthering-waves.md#changli) | Wuthering Waves game | `wuthering-waves:changli@game` | — |
 | [Charlie](characters/index/konosuba.md#charlie) | Fantastic Days novelization, bounded character study | `konosuba:charlie@fantastic-days-novelization` | チャーリー |
 | [Chekera](characters/index/konosuba.md#chekera) | Original light-novel continuity, scoped current monograph | `konosuba:chekera@original-light-novel` | ちぇけら |
-| [Chihiro Hatono](characters/index/girl-meets-rock.md#chihiro-hatono) | Japanese collected manga | `girl-meets-rock:chihiro-hatono@japanese-manga` | 鳩野ちひろ; はとの ちひろ; Hatono Chihiro; はとちゃん; はとっち; ハトノ |
+| [Chihiro Hatono](characters/index/girl-meets-rock.md#chihiro-hatono) | Japanese collected manga | `girl-meets-rock:chihiro-hatono@japanese-manga` | Chihiro Hatono; 鳩野ちひろ; はとの ちひろ; Hatono Chihiro; はとちゃん; はとっち; ハトノ |
 | [Chilchuck](characters/index/delicious-in-dungeon.md#chilchuck) | Japanese manga | `delicious-in-dungeon:chilchuck@manga` | チルチャック |
 | [Child Emperor](characters/index/one-punch-man.md#child-emperor) | One Punch Man manga | `one-punch-man:child-emperor@manga` | — |
 | [Chisa](characters/index/wuthering-waves.md#chisa) | Wuthering Waves game | `wuthering-waves:chisa@game` | — |

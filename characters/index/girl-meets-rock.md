@@ -12,6 +12,7 @@ Reviewed analysis subjects in the `girl-meets-rock` namespace of the [Character 
 
 - Entity ID: `girl-meets-rock:chihiro-hatono`
 - Entity aliases:
+  - Chihiro Hatono (en, SPELLING) — English-edition form, as quoted by a web-search excerpt of the Penguin Random House listing for Girl Meets Rock! Vol. 1 (penguinrandomhouse.com/books/831017/), checked 2026-12-26; the page was not fetched. A naming fact only, not a story witness.
   - 鳩野ちひろ (ja, ORIGINAL_SCRIPT) — Attested script. Name evidence: the project's three-layer name table (GROUP_RELATIONSHIP_AND_ROUTINE_LEDGER.md, GMR-S-0001).
   - はとの ちひろ (ja-hira, ALTERNATIVE) — Verified kana reading, i0008, per the project's name table (GMR-S-0001).
   - Hatono Chihiro (ja-latn, TRANSLITERATION) — Project transliteration in family-name-first order. The surname spelling HATONO is attested on page i0058.
