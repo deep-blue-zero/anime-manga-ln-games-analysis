@@ -2,14 +2,14 @@
 title: "Chainsaw Man — Checkpoint and Model Coverage Register"
 artifact_id: CM_CHECKPOINT_REGISTER
 artifact_type: checkpoint_model_coverage_register
-version: "1.7"
+version: "1.8"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "C0/C1 gate acceptance, verified capability/topology configuration, and CM-RUN-20261226-V01-V24 progress through closed V04"
-source_boundary: "Byte-verified Japanese main manga V01–V24 (CM-WV-0001 to CM-WV-0024); V01–V04 admitted and closed; V05–V24 authorized, unadmitted"
+authority_scope: "C0/C1 gate acceptance, verified capability/topology configuration, CM-RUN-20261226-V01-V24 progress through closed V04, and baseline longitudinal checkpoint CM_CP01 (V01–V04)"
+source_boundary: "Byte-verified Japanese main manga V01–V24 (CM-WV-0001 to CM-WV-0024); V01–V04 admitted, closed, and reconciled at CM_CP01 (788/788 admitted occurrences, 697 main-narrative occurrences / 696 story pages); V05–V24 authorized, unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
 ---
@@ -18,7 +18,7 @@ last_updated: 2026-12-26
 
 ## Responsibility and schemas
 
-This register separates actual source closure, longitudinal reconciliation, synthesis readiness and independently assessed model scope. At INITIAL (2026-11-07) no run, frontier, checkpoint, subject model or readiness grade existed. The gate and transaction records below hold the current run and frontier. No longitudinal checkpoint, subject model or readiness grade exists yet.
+This register separates actual source closure, longitudinal reconciliation, synthesis readiness and independently assessed model scope. At INITIAL (2026-11-07) no run, frontier, checkpoint, subject model or readiness grade existed. The gate and transaction records below hold the current run and frontier. Longitudinal checkpoints begin at `CM-CP-01` below (with project-local model coverage `CM-MC-0001`–`0007` and §5.5.1 monograph qualifications `CM-RG-0005`–`0018`, `NOT_YET_AUTHORED`); no operational subject model or global readiness grade exists yet.
 
 | Record / key | Required fields |
 |---|---|
@@ -52,10 +52,10 @@ Follow the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALY
 |---|---|---|
 | C0 foundation | **ACCEPTED (2026-12-26, `CM-GR-0001`)** | Independent review confirmed all sixteen initiation duties, synopsis & monograph contracts, topology §4.1 setup, and five operational registers; no rebuild required |
 | C1 admission | **PASSED / OPEN (2026-12-26, `CM-GR-0002`)** | 24 witnesses byte/CRC/spine locked (`CM-WV-0001`–`CM-WV-0024`), `STILL_IMAGE` verified across four isolated `Gemini Neon (XHigh)` subagent contexts, owner `continuous_sequential` authorization `V01`–`V24` recorded (`CM-RUN-20261226-V01-V24`), `SEQUENTIAL_ANALYSIS_LOCK = OPEN` |
-| C2 sequential | IN_PROGRESS (4/24 closed; committed high-water mark `V04`; next `V05` after immediate `CM_CP01`) | Full inspected page/reading transactions (`V01`–`V24`) |
-| C3 longitudinal | TRIGGERED_AT_V04 (`CM_CP01` scheduled immediately before staging `V05`) | State/knowledge/relationship/causal/form reconciliation (`checkpoints/CM_CPnn.md`) |
-| C4 claims | NOT_STARTED | Retrieval, counterreadings and propagated revisions |
-| C5 role readiness | NOT_STARTED | Context and specialist gap audit (`CM-RG` / `CM-MC`) |
+| C2 sequential | IN_PROGRESS (4/24 closed; committed high-water mark `V04`; `CM_CP01` completed; next permitted operation `V05`) | Full inspected page/reading transactions (`V01`–`V24`) |
+| C3 longitudinal | IN_PROGRESS (`CM_CP01` [`V01`–`V04`] completed; `CM_CP02` scheduled at or before `V08`) | State/knowledge/relationship/causal/form reconciliation (`checkpoints/CM_CPnn.md`) |
+| C4 claims | IN_PROGRESS (`CM_CP01` audited `CM-E-0001`–`0048`, `CM-C-0001`–`0030`, `CM-R-0001`–`0037`, and `CM-D-0001`–`0014` through `V04`) | Retrieval, counterreadings and propagated revisions |
+| C5 role readiness | IN_PROGRESS (`CM-RG-0001`–`0018` & `CM-MC-0001`–`0007` populated at `V04`; `5` monographs `QUALIFIED_PENDING`, `NOT_YET_AUTHORED`) | Context and specialist gap audit (`CM-RG` / `CM-MC`) |
 | C6 specialists | NOT_STARTED | Complete scoped prose and evidence |
 | C7 convergence | NOT_STARTED | Conflicts/dependencies addressed; justified no-specialist path if applicable |
 | C8 synthesis readiness | NOT_STARTED | Full adequate inputs and stable scope |
@@ -75,7 +75,7 @@ Follow the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALY
 |---|---|---|
 | CM-DEP-A001 | `CM-SG-001` resolved (2026-12-26); `CM-SG-002` progressive at frontier | PARTIALLY_RESOLVED / OPEN_AT_FRONTIER; immutable byte/spine locks verified for `V01`–`V24`, while chapter/component/readability verification remains mandatory per volume |
 | CM-DEP-A002 | `CM-SG-003` bounded for `V01`–`V24`; `CM-SG-004` retained exclusion | BOUNDED; numeric order `V01`–`V24` verified with zero arc/ending assumption; adaptations/translations/other works excluded |
-| CM-DEP-A003 | Narrative/ordinary/relational/voice coverage active (`4/24` volumes closed: `V01`–`V04`) | IN_PROGRESS; baseline `V01`–`V04` longitudinal checkpoint **`CM_CP01`** triggered immediately prior to staging `V05` |
+| CM-DEP-A003 | Narrative/ordinary/relational/voice coverage active (`4/24` volumes closed: `V01`–`V04`; `CM_CP01` reconciled) | IN_PROGRESS; `CM_CP01` (`V01`–`V04`) completed and propagated; next sequential unit `V05` and next scheduled checkpoint `CM_CP02` (at or before `V08`) |
 
 Append actual outcomes with their source boundary; never fabricate hashes, review, model settings or authorization. Preserve earlier holds when resolved. Git/workflow receipts own volatile publication information.
 
@@ -89,6 +89,7 @@ Append actual outcomes with their source boundary; never fabricate hashes, revie
 | CM-INT-H006 | 2026-12-26 | Closed atomic sequential volume transaction `CM-TX-0003` (`CM-JP-V03` / `CM-WV-0003`) | Accepted [V03 reading](readings/CM_JP_V03_READING.md), synchronized all 5 registers (`CM-SH-005`, `CM-ST-H005`, `CM-VH-004`, `CM-EH-005`), retained `CM_CP01` on schedule at `V04` (flagging Himeno death & Division 4 ambush), advanced high-water mark to `V03`, next `V04` |
 | CM-INT-H007 | 2026-12-26 | Merged `origin/main` (`f3e05f974`) V01 errata (`180ee70d6`, `ceb57d2b8`) and reconciled V02–V03 history/revision indices | Resolved all three `OPEN` V01 receipt errata items (`CM-GR-0001` reviewer/commit, `CM-TX-0001` Lane C admitted range & `0` ad reads, V01 §1.1 `62` distinct `2x` crops across `52` pages); preserved upstream `CM-R-0001`–`0003` and shifted V02–V03 ledger indices cleanly (`CM-ST-H004`–`0005`, `CM-EH-004`–`0006`, `CM-R-0004`–`0021`) |
 | CM-INT-H008 | 2026-12-26 | Closed atomic sequential volume transaction `CM-TX-0004` (`CM-JP-V04` / `CM-WV-0004`) | Accepted [V04 reading](readings/CM_JP_V04_READING.md), synchronized all 5 registers (`CM-SH-006`, `CM-ST-H006`, `CM-VH-005`, `CM-EH-007`), triggered mandatory baseline longitudinal checkpoint `CM_CP01` (`V01`–`V04`), advanced high-water mark to `V04`, next `V05` (following `CM_CP01`) |
+| CM-INT-H009 | 2026-12-26 | Accepted baseline longitudinal checkpoint `CM_CP01` (`V01`–`V04`, Ch. 1–34; [checkpoints/CM_CP01.md](checkpoints/CM_CP01.md)) with `18`-page direct `STILL_IMAGE` audit | Recorded `CM-CP-01`, `CM-DEP-0001`–`0010`, `CM-RG-0001`–`0018` (`5` monographs `QUALIFIED_PENDING`, `NOT_YET_AUTHORED`), and `CM-MC-0001`–`0007` (`C10` `NOT_ASSESSED`); propagated `CM-R-0036` (`CM-D-0003` correction), `CM-R-0037` (`CM-R-0002` pixel-recheck closure), `697`/`696` denominator reconciliation (`CM-SH-007`), and `CM-V-0014.v2` `28/28` spacer reconciliation (`CM-VH-006`); advanced `C3`/`C4`/`C5` to `IN_PROGRESS`; cleared next permitted operation `V05` |
 
 ## Sequential Volume Transactions (`CM-TX`)
 
@@ -201,3 +202,68 @@ These entries correct the receipts above and the V01 reading, whose text stays a
 - **§15.6 Bounded Editorial Audit & Locator Retrieval Test:** Anti-contamination gate `PASS` (`0` pretraining leaks); §15.9 voice `PASS` (`0` analyst first-person hits); §15.8 parenthetical glosses `PASS` (`0` errors, `0` warnings on `verify_cm_unit.py --vol 4 --strict-warnings`); §15.2 name/script/ruby/Latin table `PASS`; `22` Turn 2 reinspected contested pages + `41` distinct `2x` crops + `0` literary ad reads: `100% PASS`.
 - **Checkpoint Ruling:** **`TRIGGERED_MANDATORY_CP01`** — execute baseline longitudinal checkpoint **`CM_CP01`** (`V01`–`V04`, Ch. 1–34, `697` cumulative narrative pages) immediately prior to staging `V05`.
 - **Completion Decision:** **`ACCEPTED_AT_BOUNDARY`** (`V04` closed atomically; execute `CM_CP01`, then advance to `V05`).
+
+## Longitudinal Checkpoints (`CM-CP`)
+
+### `CM-CP-01` — Baseline Longitudinal Reconciliation (`V01`–`V04`, Ch. 1–34, 2026-12-26)
+
+- **Canonical Artifact:** [checkpoints/CM_CP01.md](checkpoints/CM_CP01.md) (`v1.0`, `artifact_type: checkpoint`, `do_not_use_as_literary_evidence: true`).
+- **Authorized Tranche & Frozen Input Baseline:** `CM-JP-V01` (`CM-WV-0001`, SHA-256 `f2bc9f2da936ec787ec79c64032376417a0e631c036c592f0fa496ee1498ddd8`) through `CM-JP-V04` (`CM-WV-0004`, SHA-256 `c2c102bdc3ab0b520dd3785ba95085d774b77a0071007c60bc9f84185c955a66`), `788/788` admitted occurrences inspected (`8/8` ads `i0192`–`i0193` excluded), `697` main-narrative occurrences / `696` story pages (reconciling `V01 / i0008` in `CM-COMP-0002` vs. `V04 / i0150` in `CM-COMP-0023`); frozen commit HEAD `d007747714095765a225c278fbcf8a14da1033de`; all `12` canonical repository files read in full.
+- **Direct `STILL_IMAGE` Audit (`18` Primary Pages, `MediaResolution: "high"`):** Fresh isolated `cm_checkpoint_analyst` (`Gemini Neon (XHigh)`, observed preamble `EFFORT LEVEL: 1.00`, model ID unexposed; `45` total reads, **`0` ad reads**, **`0` `V05`+ reads**) independently inspected `V01` (`i0008, i0039, i0055, i0080, i0081, i0155`), `V02` (`i0119, i0165`), `V03` (`i0012, i0049, i0180`), and `V04` (`i0021, i0078, i0141, i0150, i0166, i0188, i0189`).
+- **Key Reconciliations & Propagated Corrections:**
+  1. Reconciled `697` main-narrative occurrences vs. `696` story pages (`0/697` & `0/696` Makima interiority and Gun Devil body; `CM-SH-007`).
+  2. Closed `CM-R-0002`'s open Japanese recheck via `V01 / i0055, i0080, i0081` (`CM-R-0037`): Makima verbally received Denji's heart-replacement account on `i0080`, yet her `i0055` vs. `i0081` scent descriptions diverge verbatim and remain `SELF_REPORT`, not independent verification.
+  3. Caught and corrected V02–V03 drift in `CM-D-0003` via `V01 / i0155` (`CM-R-0036`): 「面白(おもしろ)いのが一匹(いっぴき)」 (“one interesting one”) is already Denji (「最近(さいきん)拾(ひろ)った子犬(こいぬ)です」 (“a puppy I picked up recently”)), so 「期待(きたい)に応(こた)えられそうなのが一匹(いっぴき)」 (“one that seems capable of meeting expectations”) designates a distinct non-Denji Division 4 member.
+  4. Reconciled `CM-R-0001` (`V03 / i0012` upgrades fatal contract binding to reported rule; `0` visual fatal breaches through `V04`) and `CM-R-0003` (`V03 / i0049` confirms reciprocal foul-yet-healing polarity; non-Bat devil taste of Denji/Power blood stays open).
+  5. Reconciled `CM-V-0014.v2` motif-postscript Pochita spacers across `V02`–`V04` as `25/25` in-narrative and `28/28` including all three post-freeze closing motif spacers (`V02 / i0188`, `V03 / i0186`, `V04 / i0190`), plus `4/7` proto-echoes in `V01` (`CM-VH-006`).
+- **Remaining Limits & Cadence:** `PRETRAINING_FAMILIARITY_QUARANTINED` governs all `14` freezes and `CM-FC-0001`–`0016`; `8` disputes remain `OPEN`; `32` non-blocking readability debts (`CM-VD-0001`–`0032`) retained; `C10` remains **`NOT_ASSESSED`**. Next scheduled checkpoint: **`CM_CP02` at or before `V08`** (shortened on early-trigger criteria in [CM_CP01.md §9](checkpoints/CM_CP01.md)).
+
+## Cross-Artifact Dependencies (`CM-DEP`)
+
+| Dependency ID | Upstream | Downstream | Trigger | Owner / Review | Disposition |
+|---|---|---|---|---|---|
+| `CM-DEP-0001` | `CM-WV-0001` (`i0008`) vs. `CM-WV-0004` (`i0150`) | Cumulative denominators (`CM-C-0006.v4`, `CM-O-0039`, `CM-MC-0003`) | `697` occurrences vs. `696` story pages | Checkpoint Analyst / Integrator | `RESOLVED_WITH_ROUTE` (`CM_CP01` §1.2, `CM-SH-007`) |
+| `CM-DEP-0002` | `CM-R-0002` (`V01 / i0055, i0080, i0081`), `CM-K-0001`, `CM-S-0002` | `CM-C-0004.v5`, `DENJI`/`MAKIMA`/`POCHITA` monographs | Upstream open Japanese recheck | Checkpoint Analyst (`CM-R-0037`) | `RESOLVED_WITH_ROUTE` (`CM_CP01` §1.3, §4.1) |
+| `CM-DEP-0003` | `CM-D-0003` (`V01 / i0155` dual-`一匹` clause) | Claim ledger, `MAKIMA` monograph, `V05`+ identity checks | V02–V03 drift toward Denji caught in `STILL_IMAGE` | Checkpoint Analyst (`CM-R-0036`) | `RESOLVED_WITH_ROUTE` (`CM_CP01` §4.3, `CM-EH-008`) |
+| `CM-DEP-0004` | `CM-R-0001` (`V03 / i0012`) & `CM-R-0003` (`V03 / i0049`) | `CM-C-0009.v5`, `CM-I-0002`–`0003, 0015`, cosmology/monographs | Visual fatal breach or non-Bat devil tasting Denji/Power blood | Sequential Principal (`V05`+) / `CM_CP02` | `ACCEPTED_LIMITATION` / `OPEN` |
+| `CM-DEP-0005` | `CM-D-0001, 0011`, `CM-C-0006.v4` (`0/697` interiority) | `MAKIMA` monograph (`CM-RG-0007`), `CM-MC-0003` | Any `V05`+ Makima ontology, survival, or interiority reveal | Monograph Author / `CM_CP02` | `OPEN` |
+| `CM-DEP-0006` | `CM-D-0010`, `CM-C-0004.v5`, `CM-S-0002` | `DENJI`/`POCHITA` monographs, `CM-MC-0001` | Pre-Denji Chainsaw or weapon-merged origin reveal | Sequential Principal (`V05`+) / `CM_CP02` | `OPEN` |
+| `CM-DEP-0007` | `CM-D-0009`, `CM-S-0025` (secret contract; exit job status) | `HIGASHIYAMA_KOBENI` monograph (`CM-RG-0010`), `CM-MC-0006` | Contract disclosure or Ch. 35+ status confirmation | Sequential Principal (`V05`+) / `CM_CP02` | `OPEN` |
+| `CM-DEP-0008` | `CM-D-0013`, `CM-S-0004`, `CM-S-0051` (`2` yrs; Future eye) | `HAYAKAWA_AKI` monograph (`CM-RG-0006`), `CM-MC-0002` | `V05` Ghost duel outcome or death specifics | Sequential Principal (`V05`+) / `CM_CP02` | `OPEN` |
+| `CM-DEP-0009` | `CM-V-0002.v4`, `CM-V-0014.v2` (`25/25` / `28/28`), `CM-V-0013` | `VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md`, `CM-RG-0002` | `V05`–`V08` formal counterinstances or `V13` scaling | Lane B (`V05`+) / `CM_CP02` | `OPEN` (`CM-VH-006` propagated) |
+| `CM-DEP-0010` | `CM-D-0014` (`2万円` hearsay) & `CM-VD-0032` (`i0187` nails/nosebleed) | `SAWATARI` (`CM-RG-0014`), `CM-RG-0003`, `CM-I-0026, 0031` | `V05`+ interrogation or Snake-toll clarification | Sequential Principal (`V05`+) / `CM_CP02` | `OPEN` |
+
+## Role Gaps & §5.5.1 Character Monograph Qualification Ledger (`CM-RG`)
+
+| Role-Gap ID | Domain / Stable Subject Identity (`CM-S` Ref) | Frontier | Disposition / Qualification Outcome | Source Grounds & Largest Gaps | Reassessment Trigger / Assigned Owner | Canonical Future Path & Review Obligations |
+|---|---|---|---|---|---|---|
+| `CM-RG-0001` | Domain: Directed-Relationship Specialist | `V01_V04` | `DEFERRED_TO_CP02` (`WATCHLIST`) | `100` directed edges (`50` dyads); Makima opacity & mid-raid triangles block premature split. | Reassess `CM_CP02` (`V08`); held by Lane A + State Ledger. | N/A (domain specialist watchlist) |
+| `CM-RG-0002` | Domain: Visual Form & Page-Grammar Specialist | `V01_V04` | `EARNED_CANDIDATE_DEFERRED_TO_CP02` | `CM-V-0002.v4`, `CM-V-0014.v2`, `CM-V-0013`, `16` spreads; await `V05`–`V08` scale test. | Reassess `CM_CP02` (`V08`); held by Lane B + Visual Register. | N/A (domain specialist candidate) |
+| `CM-RG-0003` | Domain: Institutional & Cosmology Specialist | `V01_V04` | `DEFERRED_EVIDENCE_HELD_AT_V04` | `CM-I-0001`–`0032`; Gun Devil body (`0/697`), Makima contract, & Chainsaw past withheld. | Reassess `CM_CP02` (`V08`) or major cosmological reveal; held by Lane C. | N/A (domain specialist deferred) |
+| `CM-RG-0004` | Domain: Japanese Linguistic & Graphic-Voice Specialist | `V01_V04` | `NO_SEPARATE_SPECIALIST_JUSTIFIED_AT_V04` | `CM-L-0001`–`0031` tightly integrated with psychology/layout; no separate split needed now. | Assigned permanently to Lane C, Visual Register, & character monographs. | N/A (justified no-specialist route) |
+| `CM-RG-0005` | Character: **`DENJI`** (`CM-S-0001`) | `V01_V04` | **`QUALIFIED_PENDING`** | Full 4-vol arc (`Ch. 1–34`), ordinary controls, `心臓`/`人の心` crisis; gaps: pre-Denji past, surname, Ch. 34 rematch. | Reassess post-`V05` rematch or Pochita-past reveal. | `studies/CM_DENJI_V01_V04_CHARACTER_MONOGRAPH.md` (`NOT_YET_AUTHORED`; self-containment & fidelity reviews `PENDING`) |
+| `CM-RG-0006` | Character: **`HAYAKAWA_AKI`** (`CM-S-0004`) | `V01_V04` | **`QUALIFIED_PENDING`** | Full `Ch. 3–34` arc: Taiyō trauma, softening, `2`-yr balance, Future deal, decency; gaps: Ghost duel & death specifics. | Reassess post-`V05` Ghost duel or lifespan progression. | `studies/CM_HAYAKAWA_AKI_V01_V04_CHARACTER_MONOGRAPH.md` (`NOT_YET_AUTHORED`; self-containment & fidelity reviews `PENDING`) |
+| `CM-RG-0007` | Character: **`MAKIMA`** (`CM-S-0003`) | `V01_V04` | **`QUALIFIED_PENDING`** *(exterior-only bound)* | Full `V01`–`V04` behavioral, linguistic, & sovereign-violence dossier; gaps: `0/697` interiority, ontology, survival mechanism. | Reassess immediately upon ontology/interiority disclosure. | `studies/CM_MAKIMA_V01_V04_CHARACTER_MONOGRAPH.md` (`NOT_YET_AUTHORED`; self-containment & fidelity reviews `PENDING`) |
+| `CM-RG-0008` | Character: **`POWER`** (`CM-S-0005`) | `V01_V04` | **`QUALIFIED_PENDING`** | `Ch. 4–33` solitude archaisms, Nyāko warmth, bargain, flight, & `7`-bottle solidarity; gaps: corpse host & post-training combat. | Reassess upon `V05`+ combat or Fiend-host reveal. | `studies/CM_POWER_V01_V04_CHARACTER_MONOGRAPH.md` (`NOT_YET_AUTHORED`; self-containment & fidelity reviews `PENDING`) |
+| `CM-RG-0009` | Character: **`HIMENO`** (`CM-S-0021`) | `V01_V04` | **`QUALIFIED_PENDING`** *(completed arc)* | Closed `V02`–`V04` tragic arc (`DECEASED V03 / i0180` + `V04` letters & Ghost return); gaps: given name, 5th dead buddy. | Reassess upon `V05` Ghost resolution or flashback. | `studies/CM_HIMENO_V01_V04_CHARACTER_MONOGRAPH.md` (`NOT_YET_AUTHORED`; self-containment & fidelity reviews `PENDING`) |
+| `CM-RG-0010` | Character: **`HIGASHIYAMA_KOBENI`** (`CM-S-0025`) | `V01_V04` | `DEFERRED_EVIDENCE` | `V02`–`V04` coercion, panic vs. melee fluency; gaps: secret contract (`CM-D-0009`), Himeno-death reaction, exit job status. | Reassess upon contract or employment disclosure. | `studies/CM_HIGASHIYAMA_KOBENI_V01_V04_CHARACTER_MONOGRAPH.md` (`NOT_YET_AUTHORED`) |
+| `CM-RG-0011` | Character: **`ARAI_HIROKAZU`** (`CM-S-0024`) | `V01_V04` | `DEFERRED_EVIDENCE` | Completed `V02`–`V04` arc (`DECEASED i0049`); gap: narrow span with no standalone arc outside ensemble. | Reassess only if posthumous links arise in `V05`+. | `studies/CM_ARAI_HIROKAZU_V01_V04_CHARACTER_MONOGRAPH.md` (`NOT_YET_AUTHORED`) |
+| `CM-RG-0012` | Character: **`KISHIBE`** (`CM-S-0028`) | `V01_V04` | `DEFERRED_EVIDENCE` *(high-priority watchlist)* | `V02`–`V04` mentor to Captain, `情` confession, `嘘つき` check; gaps: `Ch. 29–34` span, given name, contracts, combat limits. | Reassess at `CM_CP02` (`V08`) or contract/combat reveal. | `studies/CM_KISHIBE_V01_V04_CHARACTER_MONOGRAPH.md` (`NOT_YET_AUTHORED`) |
+| `CM-RG-0013` | Character: **`SAMURAI_SWORD`** (`CM-S-0043`) | `V01_V04` | `DEFERRED_EVIDENCE` | `Ch. 23–33` antagonist & merged physiology; gaps: personal name, fusion origin, pending `V05` rematch. | Reassess post-`V05` rematch. | `studies/CM_SAMURAI_SWORD_V01_V04_CHARACTER_MONOGRAPH.md` (`NOT_YET_AUTHORED`) |
+| `CM-RG-0014` | Character: **`SAWATARI`** (`CM-S-0045`) | `V01_V04` | `DEFERRED_EVIDENCE` | `Ch. 24–34` Snake commander & insider cues; gaps: given name, principal (`CM-D-0014`), toll mechanics (`CM-VD-0032`). | Reassess post-`V05` confrontation/interrogation. | `studies/CM_SAWATARI_V01_V04_CHARACTER_MONOGRAPH.md` (`NOT_YET_AUTHORED`) |
+| `CM-RG-0015` | Characters: **`KUROSE`** & **`TENDO`** (`CM-S-0047`, `0048`) | `V01_V04` | `DEFERRED_EVIDENCE` | `V04` Kyoto Kansai control duo; gaps: given names, contracts, independent arcs outside Aki/Makima transit. | Reassess if returning with independent agency in `V05`–`V08`. | `studies/CM_KUROSE_V01_V04_CHARACTER_MONOGRAPH.md` & `studies/CM_TENDO_V01_V04_CHARACTER_MONOGRAPH.md` (`NOT_YET_AUTHORED`) |
+| `CM-RG-0016` | Character: **`POCHITA`** (`CM-S-0002`) | `V01_V04` | `DEFERRED_EVIDENCE` | Foundational Ch. 1 dream-contract; gaps: `0` present-tense dialogue post-`V01 / i0040`, pre-Denji past withheld (`CM-D-0010`). | Reassess upon renewed Pochita speech or pre-Denji disclosure. | `studies/CM_POCHITA_V01_V04_CHARACTER_MONOGRAPH.md` (`NOT_YET_AUTHORED`) |
+| `CM-RG-0017` | Character: **`MADOKA`** (`CM-S-0038`) | `V01_V04` | `DEFERRED_EVIDENCE` | High-value institutional resignee (`V04 / i0061`–`0064`); gap: `~6`-page span, unattested contracts/post-exit path. | Reassess only upon narrative return. | `studies/CM_MADOKA_V01_V04_CHARACTER_MONOGRAPH.md` (`NOT_YET_AUTHORED`) |
+| `CM-RG-0018` | Characters: New Div. 4 & Vault `102` (`SHARK_FIEND`, `VIOLENCE_FIEND`, `SPIDER_DEVIL`, `ANGEL_DEVIL`, `FUTURE_DEVIL`) | `V01_V04` | `DEFERRED_EVIDENCE` | Debuted Ch. 31–34 (`CM-S-0051, 0055`–`0058`); gaps: zero personal names, single-chapter exposure. | Reassess individually at `CM_CP02` (`V08`). | Reserved canonical paths `studies/CM_<CHARACTER_ID>_<BOUNDARY>_CHARACTER_MONOGRAPH.md` (`NOT_YET_AUTHORED`) |
+
+## Project-Local Model Coverage Summary (`CM-MC`, Full 12×6 Matrices in [CM_CP01.md §8](checkpoints/CM_CP01.md))
+
+| Coverage ID | Subject@Witness/Frontier/State | 12-Dimension & 6-Scenario Profile | Key Abstention / Evidence-Distance Bounds | Exposure & Independent Evaluator |
+|---|---|---|---|---|
+| `CM-MC-0001` | `DENJI@CM-WV-0001..0004/V04/POST_TRAINING` | `12/12` dimensions `WELL`; `6/6` scenarios `WELL` | Abstain on political ideology, deep grief for Power/Aki, & informed discovery of Makima's deception | `CONTAMINATED_PROSPECTIVE_QUARANTINED` / **`NOT_ASSESSED`** |
+| `CM-MC-0002` | `HAYAKAWA_AKI@CM-WV-0001..0004/V04/KANAGAWA_CORRIDOR` | `11/12` `WELL`, `1/12` `MOD` (attention); `6/6` `WELL` | Abstain on response to Makima's hidden agenda & prophesied death (`CM-D-0013`) | `CONTAMINATED_PROSPECTIVE_QUARANTINED` / **`NOT_ASSESSED`** |
+| `CM-MC-0003` | `MAKIMA@CM-WV-0001..0004/V04/CONSOLIDATED_COMMANDER` | `2/12` `WELL` (role, voice), `8/12` `EXT`, `2/12` `WITHHELD`; `2/6` `WELL`, `4/6` `EXT` | **Strict mandatory abstention** on all interiority (`0/697`), private motives, ontology, & combat limits | `CONTAMINATED_PROSPECTIVE_QUARANTINED` / **`NOT_ASSESSED`** |
+| `CM-MC-0004` | `POWER@CM-WV-0001..0004/V04/POST_TRAINING_PARTNER` | `9/12` `WELL`, `3/12` `MOD`; `6/6` `WELL` | Output bimodal response families (flight vs. solidarity) under extreme post-training threat | `CONTAMINATED_PROSPECTIVE_QUARANTINED` / **`NOT_ASSESSED`** |
+| `CM-MC-0005` | `HIMENO@CM-WV-0001..0004/V04/DECEASED_COMPLETE_ARC` | `11/12` `WELL`, `1/12` `MOD`; `5/6` `WELL`, `1/6` `MOD` | Closed mortal arc; abstain on undisclosed pre-V02 career/family counterfactuals | `CONTAMINATED_PROSPECTIVE_QUARANTINED` / **`NOT_ASSESSED`** |
+| `CM-MC-0006` | `HIGASHIYAMA_KOBENI@CM-WV-0002..0004/V04/POST_NERIMA` | `2/12` `WELL`, `8/12` `MOD`, `2/12` `SPARSE`; `1/6` `WELL`, `5/6` `MOD` | **Mandatory abstention** on secret contract (`CM-D-0009`), internal reasoning, & exit job status | `CONTAMINATED_PROSPECTIVE_QUARANTINED` / **`NOT_ASSESSED`** |
+| `CM-MC-0007` | `KISHIBE@CM-WV-0002..0004/V04/DIV4_CAPTAIN` | `1/12` `WELL`, `8/12` `MOD`, `3/12` `SPARSE`; `5/6` `MOD`, `1/6` `SPARSE` | **Mandatory abstention** on contracts, devil-combat ceilings, & exact lethal trigger against Makima | `CONTAMINATED_PROSPECTIVE_QUARANTINED` / **`NOT_ASSESSED`** |

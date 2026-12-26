@@ -2,13 +2,13 @@
 title: "Chainsaw Man — Evidence, Claim and Counterreading Ledger"
 artifact_id: CM_CLAIM_LEDGER
 artifact_type: evidence_claim_counterreading_ledger
-version: "1.5"
+version: "1.6"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Retrieval-tested evidence routes, versioned claims, revisions, open disputes, and quarantined exit forecasts through CM-JP-V04"
+authority_scope: "Retrieval-tested evidence routes, versioned claims, revisions, open disputes, and quarantined exit forecasts through CM-JP-V04, reconciled at CM_CP01 (CM-R-0036–0037)"
 source_boundary: "Japanese main manga V01–V04 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V04 / CM-WV-0004); V05–V24 unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
@@ -45,7 +45,7 @@ Forecasts freeze before source exposure. Exposed tests are RETROSPECTIVE_CONSIST
 | Administrative ID | Boundary condition | State | Closure requirement |
 |---|---|---|---|
 | CM-EA-001 | No admitted evidence/claims or tested locators | **POPULATED_THROUGH_V04** (`CM-E-0001`–`0048`, `CM-C-0001.v1`–`0030.v1` incl. `.v2`/`.v3`/`.v4`/`.v5` revisions, `100%` spot-checked) | Continues sequentially across `V05`–`V24` |
-| CM-EA-002 | Prospective versus retrospective state not yet populated | **ACTIVE_THROUGH_V04** (`14` intra-volume freezes preserved across V01–V04; `CM-R-0001`–`0035`) | Preserve boundary-specific revisions from `V05` onward |
+| CM-EA-002 | Prospective versus retrospective state not yet populated | **ACTIVE_THROUGH_V04** (`14` intra-volume freezes preserved across V01–V04; `CM-R-0001`–`0037` incl. `CM_CP01` reconciliations) | Preserve boundary-specific revisions from `V05` onward |
 | CM-EA-003 | No predictions/holdouts/evaluation | **ACTIVE_THROUGH_V04** (`CM-FC-0001`–`0012` adjudicated `RETROSPECTIVE_CONSISTENCY_TEST`; `CM-FC-0013`–`0016` frozen `CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Adjudicate honestly at `V05`+ frontiers without claiming epistemic blindness |
 
 | History ID | Date | Operation | Result |
@@ -57,6 +57,7 @@ Forecasts freeze before source exposure. Exposed tests are RETROSPECTIVE_CONSIST
 | CM-EH-005 | 2026-12-26 | Integrated `CM-JP-V03` (`CM-WV-0003`) accepted reading ([V03 reading](readings/CM_JP_V03_READING.md)) | Added `CM-E-0023`–`0034`, revised `CM-C-0003.v3`–`0013.v2` (with `CM-C-0004.v4` and `CM-C-0009.v4` above V02 `.v3`) via `CM-R-0013`–`0021`, added `CM-C-0017.v1`–`0023.v1`, updated `CM-D-0001, 0003`–`0006` + added `CM-D-0007`–`0010`, adjudicated `CM-FC-0005`–`0008` + froze `CM-FC-0009`–`0012` under `CM-TX-0003` |
 | CM-EH-006 | 2026-12-26 | Reconciled pre-merge V02–V03 revision indices above upstream V01 errata `CM-R-0001`–`0003` (`origin/main` `f3e05f974`) | Preserved frozen `CM_JP_V02_READING.md` (`CM-R-0001`–`0009`, `CM-C-0004.v2`/`0009.v2`) and `CM_JP_V03_READING.md` (`CM-R-0010`–`0018`, `CM-C-0004.v3`/`0009.v3`) verbatim, cross-walking them 1-to-1 to ledger `CM-R-0004`–`0012` (`CM-C-0004.v3`/`0009.v3`) and `CM-R-0013`–`0021` (`CM-C-0004.v4`/`0009.v4`); noted `V03 / i0012` (`CM-E-0023`) resolving `CM-R-0001` fatal contract law and `V03 / i0049` (`CM-E-0025`) extending `CM-R-0003` blood-taste evidence |
 | CM-EH-007 | 2026-12-26 | Integrated `CM-JP-V04` (`CM-WV-0004`) accepted reading ([V04 reading](readings/CM_JP_V04_READING.md)) under `CM-TX-0004` | Added `CM-E-0035`–`0048`, post-merge revisions `CM-R-0022`–`0035` (advancing `CM-C-0004.v4→.v5`, `CM-C-0009.v4→.v5`, and 12 additional claims), new claims `CM-C-0024.v1`–`0030.v1`, dispute updates `CM-D-0001`–`0010` + new `CM-D-0011`–`0014`, forecast adjudications `CM-FC-0009`–`0012` + new frozen `CM-FC-0013`–`0016` |
+| CM-EH-008 | 2026-12-26 | Applied `CM_CP01` (`V01`–`V04`) direct `STILL_IMAGE` reconciliation ([checkpoints/CM_CP01.md](checkpoints/CM_CP01.md)) | Added `CM-R-0036` (correcting V02–V03 drift on `CM-D-0003` via `V01 / i0155` dual-`一匹` enumeration) and `CM-R-0037` (closing `CM-R-0002`'s open Japanese pixel recheck via `V01 / i0055, i0080, i0081`); documented longitudinal status of `CM-R-0001` (`V03 / i0012`) and `CM-R-0003` (`V03 / i0049`) |
 
 ## Volume 01 (`CM-JP-V01` / `CM-WV-0001`) Evidence, Claims, Disputes & Forecasts
 
@@ -357,3 +358,12 @@ The `.v1` rows and the V01 reading keep their wording. Use the revised versions 
 | `CM-FC-0014` | Forecast (`OPEN`) | `CM-FREEZE-V04-EXIT` (`CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Denji—absent from Ch. 34's interior while Samurai Sword vowed 「デンジは俺(おれ)が殺(ころ)す」 (“I'll kill Denji”, `i0168`)—will enter a tactical rematch applying Kishibe's combat lessons (`i0136`), testing both growth and `人(ひと)の心(こころ)` (“human heart”) anxiety (`i0078`). |
 | `CM-FC-0015` | Forecast (`OPEN`) | `CM-FREEZE-V04-EXIT` (`CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Sawatari's capture or silencing—and verification of the yakuza Boss's secondhand 「2万(まん)円(えん)」 (“20,000 yen”) Gun Devil brokerage report (`i0158`)—will either uncover a broader principal or terminate abruptly before full interrogation. |
 | `CM-FC-0016` | Forecast (`OPEN`) | `CM-FREEZE-V04-EXIT` (`CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Makima's unexplained Shinkansen survival (`i0019`→`i0021`), Chief Cabinet Secretary line (`i0038`), uncontested 「嘘(うそ)つき」 (“Liar”) smirk (`i0141`–`i0142`), and Kishibe's human-like-devil warning (`i0178`) will escalate internal conflict as New Division 4 goes public (`i0141`). |
+
+## Longitudinal Checkpoint `CM_CP01` (`V01`–`V04`) Direct-Audit Reconciliations (`CM-R-0036`–`CM-R-0037`)
+
+| Rev ID | Target | Action | Direct `STILL_IMAGE` Reconciliation & Propagation Summary |
+|---|---|---|---|
+| `CM-R-0036` | `CM-D-0003` (`V01 / i0155`) | `REVISE` | Direct high-res inspection of `V01 / i0155 / panels 3–5` confirms Makima enumerates two distinct individuals: 「期待(きたい)に応(こた)えられそうなのが一匹(いっぴき)」 (“one that seems capable of meeting expectations”) and 「面白(おもしろ)いのが一匹(いっぴき)」 (“one interesting one”), immediately identifying the *second* as 「最近(さいきん)拾(ひろ)った子犬(こいぬ)です」 (“a puppy I picked up recently”) = **Denji**. Corrects V02–V03 ledger drift narrowing `CM-D-0003` toward Denji; the first referent must be a distinct non-Denji Division 4 member (Aki, Power, late Himeno, Fushi's Fiend, or an unseen/New Division 4 asset). Routes to [CM_CP01.md §1.3, §4.3](checkpoints/CM_CP01.md). |
+| `CM-R-0037` | `CM-R-0002`, `CM-K-0001`, `CM-S-0002`, `CM-E-0005`, `CM-C-0004.v5` note | `REVISE` | Direct high-res inspection of `V01 / i0055, i0080, i0081` closes `CM-R-0002`'s open Japanese recheck: Denji explicitly tells Makima 「飼(か)ってた悪魔(あくま)が俺(おれ)の心臓(しんぞう)になったんす」 (“The devil I was keeping became my heart”, `i0080 / panel 2`) and Makima replies 「その話(はなし)信(しん)じるよ」 (“I believe that story”, `i0081 / panel 1`), confirming verbal receipt of the heart-replacement account; simultaneously verifies verbatim scent divergence (`i0055` transformed: 「人(ひと)でも悪魔(あくま)でもない匂(にお)い」 (“a scent that is neither human nor devil”) vs. `i0081` human: 「体(からだ)から人(ひと)と悪魔(あくま)二(ふた)つの匂(にお)いがするもん」 (“Because two scents, human and devil, come from your body”)) while preserving `CM-R-0002`'s core epistemic bound that Makima's report of Pochita's vitality is `SELF_REPORT`, not independent verification. Routes to [CM_CP01.md §1.3, §4.1](checkpoints/CM_CP01.md). |
+
+- **Cross-Volume Status of `CM-R-0001` & `CM-R-0003` at `CM_CP01`:** `CM-R-0001` stands prospectively preserved at `V01` and upgraded to a reported cosmological/institutional rule via pixel-verified `V03 / i0012` (`0` visual fatal contract breaches depicted through `V04`). `CM-R-0003` is extended reciprocally via pixel-verified `V03 / i0049` (Denji finds Eternity's blood foul yet heals), while non-Bat devil taste of Denji's or Power's blood remains `OPEN` through `V04`.

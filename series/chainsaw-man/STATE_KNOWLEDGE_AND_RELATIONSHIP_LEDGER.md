@@ -2,13 +2,13 @@
 title: "Chainsaw Man — State, Knowledge and Relationship Ledger"
 artifact_id: CM_STATE_LEDGER
 artifact_type: state_knowledge_relationship_ledger
-version: "1.5"
+version: "1.6"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Time-indexed subject, knowledge, causal, directed-relationship, ordinary-life, and institutional records through CM-JP-V04"
+authority_scope: "Time-indexed subject, knowledge, causal, directed-relationship, ordinary-life, and institutional records through CM-JP-V04, reconciled at CM_CP01"
 source_boundary: "Japanese main manga V01–V04 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V04 / CM-WV-0004); V05–V24 unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
@@ -55,6 +55,7 @@ Checkpoint review compares causal alternatives and state boundaries, checks dire
 | CM-ST-H004 | 2026-12-26 | Integrated `CM-JP-V02` (`CM-WV-0002`) accepted reading ([V02 reading](readings/CM_JP_V02_READING.md)) | Updated returning subjects & V01 `CM-REL-0001`–`0018` (strictly preserving committed IDs); added `CM-S-0019`–`0033`, `CM-K-0010`–`0020`, `CM-A-0008`–`0017`, `CM-REL-0019`–`0040` (`11` paired dyads), `CM-O-0009`–`0017`, `CM-I-0008`–`0014` |
 | CM-ST-H005 | 2026-12-26 | Integrated `CM-JP-V03` (`CM-WV-0003`) accepted reading ([V03 reading](readings/CM_JP_V03_READING.md)) under `CM-TX-0003` | Updated `CM-S-0001`–`0006, 0013, 0020`–`0022, 0024`–`0028` (Himeno `DECEASED` `i0180`; Eternity named & slain `i0065`) & `CM-REL-0001`–`0040` (strictly preserving committed IDs); added `CM-S-0034`–`0046`, `CM-K-0021`–`0032`, `CM-A-0018`–`0029`, `CM-REL-0041`–`0066` (`13` paired dyads), `CM-O-0018`–`0027`, `CM-I-0015`–`0024` |
 | CM-ST-H006 | 2026-12-26 | Integrated `CM-JP-V04` (`CM-WV-0004`) accepted reading ([V04 reading](readings/CM_JP_V04_READING.md)) under `CM-TX-0004` | Updated `CM-S-0001`–`0046` (delayed reveals: `CM-S-0028` Kishibe `i0171`, `CM-S-0038` Madoka ALIVE/RESIGNED `i0061`–`i0064`, `CM-S-0043` Samurai Sword `i0137`, `CM-S-0045` Sawatari `i0007`; `CM-S-0024, 0035`–`0037, 0040`–`0041` `DECEASED`) & `CM-REL-0001`–`0066` (strictly preserving committed IDs); added `CM-S-0047`–`0062`, `CM-K-0033`–`0046`, `CM-A-0030`–`0039`, `CM-REL-0067`–`0100` (`17` paired dyads / `34` directed axes), `CM-O-0028`–`0039`, `CM-I-0025`–`0032` |
+| CM-ST-H007 | 2026-12-26 | Applied `CM_CP01` (`V01`–`V04`) longitudinal state, directionality, & denominator reconciliation ([checkpoints/CM_CP01.md](checkpoints/CM_CP01.md)) | Verified `CM-S-0001`–`0062` (all delayed reveals preserved prospectively) and `CM-REL-0001`–`0100` (`50` strictly symmetrical paired dyads, `0` ID collisions); linked `CM-R-0037` (`V01 / i0055, i0080, i0081`) onto `CM-K-0001` & `CM-S-0002`; linked `697`/`696` dual-denominator reconciliation onto `CM-O-0039` (`0/697` & `0/696` Makima interiority and Gun Devil body) |
 
 ## Volume 01 (`CM-JP-V01` / `CM-WV-0001`) Accumulated State Records
 

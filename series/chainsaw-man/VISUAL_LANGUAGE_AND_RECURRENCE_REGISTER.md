@@ -2,13 +2,13 @@
 title: "Chainsaw Man — Visual, Language and Recurrence Register"
 artifact_id: CM_FORM_REGISTER
 artifact_type: visual_language_recurrence_register
-version: "1.4"
+version: "1.5"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Page grammar, Japanese linguistic/graphic voice, rendering-register boundaries, recurrences, and readability debts through CM-JP-V04"
+authority_scope: "Page grammar, Japanese linguistic/graphic voice, rendering-register boundaries, recurrences, and readability debts through CM-JP-V04, reconciled at CM_CP01"
 source_boundary: "Japanese main manga V01–V04 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V04 / CM-WV-0004); V05–V24 unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
@@ -53,6 +53,7 @@ A corrected page mapping triggers retrieval review and claim dependency updates.
 | CM-VH-003 | 2026-12-26 | Integrated `CM-JP-V02` (`CM-WV-0002`) accepted reading ([V02 reading](readings/CM_JP_V02_READING.md)) | Revised `CM-V-0002` Tier 1 (extended multi-page analepsis); added `CM-V-0009`–`0015`, `CM-L-0008`–`0015`, `CM-F-0005`–`0009`, `CM-X-0007`–`0011` (plus V02 audits of `CM-X-0001`–`0006`), `CM-VD-0006`–`0012` |
 | CM-VH-004 | 2026-12-26 | Integrated `CM-JP-V03` (`CM-WV-0003`) accepted reading ([V03 reading](readings/CM_JP_V03_READING.md)) | Revised `CM-V-0002` to `.v3` (autonomous scene-level analepsis across `i0050`–`i0057`, `i0097`, `i0110`–`i0113`); added `CM-V-0016`–`0022`, `CM-L-0016`–`0023`, `CM-F-0010`–`0014`, `CM-X-0012`–`0016`, `CM-VD-0013`–`0020` under `CM-TX-0003` |
 | CM-VH-005 | 2026-12-26 | Integrated `CM-JP-V04` (`CM-WV-0004`) accepted reading ([V04 reading](readings/CM_JP_V04_READING.md)) under `CM-TX-0004` | Revised `CM-V-0002` to `.v4` (dual-boundary partial bracket `i0048`–`i0049`, white-margin bridge reset `i0124` P1, `4` bereavement counterinstances) and `CM-V-0014` to `.v2` (`9/9` in-narrative / `25/25` cumulative; intra-chapter parity spacer `i0150`); extended `CM-V-0013` (six-tier ocularity) & `CM-V-0017` (`22` margin breaches); added `CM-V-0023`–`0027`, `CM-L-0024`–`0031`, `CM-F-0015`–`0021`, `CM-X-0017`–`0022`, `CM-VD-0021`–`0032` |
+| CM-VH-006 | 2026-12-26 | Applied `CM_CP01` (`V01`–`V04`) longitudinal formal reconciliation ([checkpoints/CM_CP01.md](checkpoints/CM_CP01.md)) | Reconciled `CM-V-0014.v2` Pochita motif-postscript count across `V02`–`V04` as `25/25` in-narrative (`8+8+9`) and `28/28` including all three post-freeze closing motif spacers (`V02 / i0188`, `V03 / i0186`, `V04 / i0190`; correcting V04's `26/26` total) plus `4/7` `V01` proto-echoes; refined `CM-V-0019` (`V03 / i0180`) precision note to "corpseless somatic erasure retaining pre-existing `i0138` gunshot shirt stain"; confirmed `32/32` `CM-VD-0001`–`0032` debts non-blocking |
 
 ## Volume 01 (`CM-JP-V01` / `CM-WV-0001`) Form, Voice, Rendering & Recurrence Records
 

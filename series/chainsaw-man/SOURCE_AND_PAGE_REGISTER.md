@@ -2,14 +2,14 @@
 title: "Chainsaw Man — Source and Page Register"
 artifact_id: CM_SOURCE_REGISTER
 artifact_type: source_page_register
-version: "1.6"
+version: "1.7"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Byte-verified Japanese main-manga inventory V01–V24, deterministic v1.0 spine maps, and V01–V04 admitted page/component closure"
-source_boundary: "Byte-verified Japanese main manga V01–V24 (CM-WV-0001 to CM-WV-0024); V01–V04 admitted and closed (788/788 admitted occurrences inspected; i0192–i0193 excluded in all four); V05–V24 authorized, unadmitted"
+authority_scope: "Byte-verified Japanese main-manga inventory V01–V24, deterministic v1.0 spine maps, and V01–V04 admitted page/component closure reconciled at CM_CP01"
+source_boundary: "Byte-verified Japanese main manga V01–V24 (CM-WV-0001 to CM-WV-0024); V01–V04 admitted and closed (788/788 admitted occurrences inspected, 697 main-narrative occurrences / 696 story pages; i0192–i0193 excluded in all four); V05–V24 authorized, unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
 ---
@@ -126,6 +126,7 @@ The source custodian proposes corrections and one integrator updates this regist
 | CM-SH-004 | 2026-12-26 | Closed `CM-JP-V02` (`CM-WV-0002`) full visual inspection (`CM-COMP-0007`–`0012`, `CM-PG-0017`–`0035`, `CM-SD-0002`–`0004`) | `197/197` admitted occurrences visually inspected (`48` `2x` crops + `15` Turn 2 pixel reinspections; `p.visible = iNNNN`, `offset = 0`); `i0192`–`i0193` May 2019 publisher ads physically quarantined as `EXCLUDED`; `i0188`–`i0191` & `i0197` inspected strictly post-`CM-FREEZE-V02-EXIT`; `V02` advanced to `ADMITTED` / `ACCEPTED_AT_BOUNDARY` |
 | CM-SH-005 | 2026-12-26 | Closed `CM-JP-V03` (`CM-WV-0003`) full visual inspection (`CM-COMP-0013`–`0018`, `CM-PG-0036`–`0054`, `CM-SD-0005`–`0007`) | `197/197` admitted occurrences visually inspected (`31` Turn 1 `2x` crops + `22` Turn 2 pixel reinspections; `p.visible = iNNNN`, `offset = 0`); `i0192`–`i0193` August 2019 publisher ads physically quarantined as `EXCLUDED`; `i0186`–`i0191` & `i0197` inspected strictly post-`CM-FREEZE-V03-EXIT`; `V03` advanced to `ADMITTED` / `ACCEPTED_AT_BOUNDARY` under `CM-TX-0003` |
 | CM-SH-006 | 2026-12-26 | Closed `CM-JP-V04` (`CM-WV-0004`) full visual inspection (`CM-COMP-0019`–`0024`, `CM-PG-0055`–`0072`, `CM-SD-0008`–`0013`) | `197/197` admitted occurrences visually inspected (`41` distinct `2x` crops across `33` pages incl. Turn 2 pixel reinspection of `22` contested pages; `p.visible = iNNNN`, `offset = 0`, `15` printed folios, `3` running headers); `i0192`–`i0193` October 2019 publisher ads physically quarantined as `EXCLUDED` (`0` reads across all 5 literary lanes); `i0190`, `i0191`, `i0197` inspected strictly post-`CM-FREEZE-V04-EXIT`; `V04` advanced to `ADMITTED` / `ACCEPTED_AT_BOUNDARY` under `CM-TX-0004` |
+| CM-SH-007 | 2026-12-26 | Applied `CM_CP01` (`V01`–`V04`) source/denominator audit ([checkpoints/CM_CP01.md](checkpoints/CM_CP01.md)) | Confirmed `788/788` admitted occurrences inspected and `8/8` ads (`i0192`–`i0193`) excluded across `CM-WV-0001`–`0004` (`0` witness or page-map discrepancies); reconciled `697` cumulative main-narrative occurrences (`CM-COMP-0002, 0008, 0014, 0020`–`0022`) vs. `696` narrative story pages (distinguishing `V01 / i0008` in `CM-COMP-0002` from `V04 / i0150` in `CM-COMP-0023`) |
 
 ## Admitted volume component, page-range, and discrepancy records
 
