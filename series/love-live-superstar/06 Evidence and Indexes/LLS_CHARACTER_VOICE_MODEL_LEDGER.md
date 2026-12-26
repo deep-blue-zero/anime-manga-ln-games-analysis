@@ -4416,3 +4416,107 @@ Some of the people doing the most to help get very little time to tell us whethe
 The five kinds of discrepancy in G378–382 make a good guide to where to look again. The consequences differ sharply. The continuous check in Shanghai keeps Sumire's line and removes the supposed mismatch with Margarete's mouth. At the national count the damaged grouping conceals Chisato at four and the broken label obscures Mei at seven. In the night practice the distant count begins under other people's voices before the text picks it up. The invitation to sing in the younger Kanon's encouragement is audible inside a printed cue. Each correction restores or protects a turn. [05 CR3336 · 09 CR3837 · 11 CR4107,4178]
 
 The comparison cuts the other way at graduation. G hears は in Shiki's answer to Keke. Both texts give を and the later listening check favors the latter vowel too. Retain the printed form and the disagreement. There is excellent evidence for the force of Shiki's reply even with that particle open. A late music sign can fall on silence, just as music can be under Kinako's words before a printed cue suggests it. Five open mouths with one particularly exposed voice leave the exact vocal allocation unresolved. Precision about who gets to ask, answer or take responsibility need not depend on deciding every syllable. [09 CR3866 · 10 CR3948 · 12 CR4381,4385,4388,4394,4398,4404,4410]
+
+## Phase A · Speaker, listener and performed turn
+
+These television findings through S3E12 govern the passages specified below. Earlier wording keeps its original date and evidence horizon. I marks a report from the independent audiovisual reading. CR numbers refer to the claim history. Source checks are in the audiovisual index.
+
+### Where the second exclamation begins
+
+S1E06 · CR4804, CR4805. Beside L618 and L630 put three turns. First comes こんなの初めてよ (“I’ve never seen anything like it”), probably Mao. Sumire echoes the opening with こんなもん (“a thing like this”, colloquial), then よく一晩で (“in just one night!”), expressing wonder at the speed of the work. Keke’s 更に良くしマス (“I’ll make it better still”) looks ahead to tomorrow’s show. It leaves the timing of the work so far to Sumire. The addressee is less secure than the change of speaker. Compare F819, F821 and F825 with the intervening face samples and Japanese sound in LLS-A-TV-S1E06-Q01, C282–284. This corrects the attribution in CR0398.
+
+### The short reply before the longer one
+
+S2E12 E442–449 · CR4808. The higher はい！ (“here!”) works as an offer when Yuna has a light to spare. A lower voice for the thanks, probably Mao’s, then the thought that the stage should feel so far away. Yuna turns from the reflective way Mao’s talking to what she’s going to do **today**. The light is already in Mao’s hand. The company, the object and the way Yuna addresses Mao suggest an invitation. Yuna doesn’t need an explicit second person or an imperative to make room for two. The tiny sound in E442 is unnecessary to the assignment (I S2E12 L175,313, CR2318, A-C-S2E12-01).
+
+### Sumire’s turn after the settlement
+
+S1E06 · L618,630 · CR4810. Keke’s ザ・チャラ　デス (“we’re square”) has a flourish the idiom loses in English, with a borrowed article and a stylized polite ending. There is just time for a quite different voice to say 訳分かんないんだけど (“I don’t get it, though”). Sumire takes that turn, with a けど (“though”) that leaves the nature of the difficulty to the listener. Context makes her the likely creditor. The answer does less to show whether she wants to be repaid (C286–288, LLS-A-TV-S1E06-Q09, I S1E06 L315).
+
+### Two accounts of spring
+
+S3E12 · L4350 · CR4812. Ren says 特別だそうです (“I’m told it’s a special exception”) in explaining the permission. Sumire takes up 春から (“from spring”) with an account of Ren’s likely involvement in running Yuigaoka. Her らしいわね (“so it seems, doesn’t it?”) invites Ren to recognize the account. Ren’s そのために (“for that purpose”) is a particularly economical way to do it and say something more. She supplies the reason she’ll go on to university. A summary that puts the entire prospect in Ren’s mouth would erase the difference between Ren’s report and Sumire’s impression and the need to answer a friend (E288–291, I S3E12 L140, CR4356, LLS-A-TV-S3E12-Q10).
+
+### Two calls for Natsumi
+
+CR4822. Shiki triggers an alert. Natsumi’s recorded voice keeps telling visitors where she is. Another voice wants her to quiet down. The independent account identifies the second as the sisters’ mother (I S3E04 L179,390). At W15 and W35 the listener in T transcribes an overlapping 夏美、うるさいわよ (“Natsumi, you’re being loud!”). The caption omits it. The speaker remains uncertain. The mother’s remembered call about cake does have a clear answer from Natsumi, 要らない (“don’t want any”) (I S3E04 L187, CR3058, CR3064, CR4462). Retain the difference between hearing an uncaptioned protest and recognizing a particular speaker.
+
+### Incidental humming outside the café
+
+CR4824. S2E07 E0094 at 185.96–188.76, LLS-A-TV-S2E07-Q11. A wordless nasal sound moves in short groups between pitches, with a longer held ending. The noise of the door and a later high call can be heard separately. Keep the first sound as humming in the program mix. Leave source, tune and live status uncertain. Neither Ren’s name on the board nor a likely sighting of Kanon with the notice supplies a voice credit (CR1879, CR1886).
+
+### Who has to answer?
+
+CR4836. At S1E01 C160 Ren asks あなたですね (“it’s you, isn’t it?”). The answer is Keke’s to give. By C174–175 Kanon is the “you” who must account for her connection to “this student.” Only then comes a second change. At C190–191 plain then polite, both to Kanon (L91–93, I S1E01 L199–201). Compare the gate at S3E12 E516–518. Kanon asks Kinako to let her own song ring out. Kinako repeats the verb back to Kanon, with 全力 (“full force”, here a promise to give it her all). Keep CR4384 and CR4570. Neither permanent distance in the first exchange nor exclusive inheritance in the second.
+
+### Whose first?
+
+CR4838. S1E10 C291–292. Read L1035 alongside I S1E10 L187,338, where the independent listener gives both すみれちゃん (“Sumire”, with a familiar suffix) and the call to wait to Keke. With her back to the others Sumire might miss a cry by someone she can watch closely at C334. Equally it may be someone else who calls the name. The identity of that voice stays open. Keep C324 and C331 apart too. At C334–335 the 3.92 seconds between name and comment are between caption boundaries. The breathing and sustained sound matter. Use Sumire’s “first” for what registers with her here. Compare C347–348, CR0747–0749. No fixed future convention follows from the recurrence.
+
+### Speaking to Ren
+
+CR4839. During Ren’s recollection of a livelier home, お嬢様 (“young mistress”) alone at S1E07 C393 is very good evidence of how Saya might call to Ren. At S1E12 C235 恋様を (“Miss Ren”, marked as object) helps explain what Saya takes pride in. Ren hears it, and is the person helped. Give this less weight as a model for a greeting (C233–236, CR0826). Ren herself can speak of her mother as お母様 (“Mother”, respectful) with Saya and 母 (“my mother”, plain) to classmates in the same house (S1E07 C382, C395, C411). Compare S3E11 E139 before the photograph and E292 with Kinako, CR4596. At S1E08 C271–276 distinguish the calls in the hall at C271–273 from the office report at C274 and the question to the chair at C275–276. The respectful form survives the change of listener (F800, I S1E08 L169–171). Who is listening and what Ren is doing with a name matter together.
+
+### Three ways to speak as or about Hana
+
+CR4843 and CR4844. In the S1E08 assembly follow the shift within the reading from 私たちは (“we”) in the appraisal at C244 to 私は (“I”) in the promise at C254. Between C259 and C260 Kanon sets the microphone down. She now explains what the school means for both courses. Her お母さん (“mother”) at C264 is the mother she is telling Ren about. In the recollection (C267–269), Hana’s お母さん (“Mum”) refers to herself. The independent listener at I S1E08 L167 hears a gentle 恋 (“Ren”) without a suffix and the puppy Chibi barking before Hana’s last phrase. That one remembered turn gives no frequency for forms of address. Its evidence is stronger than the contested impression of a second voice at C177 (L833, L872, CR0595, CR0636, CR0639, Q05, I S1E08 L148,165–167,314).
+
+### The voice over the gifts
+
+CR4846. For S2E07, read L2187 with the turn immediately before its span. At E288 Saya calls 恋様 (“Miss Ren”) and speaks of お父様 (“your father”). When the games he sends come up again at E297–298 the same respectful term very likely means “my father.” The listener has changed. The address, what happens between those two uses and the reply to an objection matter more here than the kin term. At E292–294 there is a brief overlap of calm narration and a high exclamation. Favor Ren telling the story over her remembered surprise. A clear report of recurrence is firmer than any assignment of the intervening まあ (“oh!”). Do not use it as an isolated sample for either speaker (E265–278, E286–299, Q13, CR1897, CR1936, I S2E07 L144,256).
+
+### Agreeing before saying no
+
+CR4852. At S2E01 D318, わたくしもです (“I did too”, formal). Ren can accept Kanon’s account of expecting to compete as five and continue with what she herself wanted after Tokyo. The いえ (“no”) at D324, tagged for Ren, gives a negative answer to a question about whether the two would prefer the first-years to stay away. Keep that answer with the longer speculation about Hana at L1433 (D315–332, CR1021–1022, I S2E01 L153).
+
+### What Mei would like
+
+CR4853. For S2E07 at L2171, Ren has heard no preference from Mei when she speaks of contacting Sunny Passion immediately. 一緒に (“together”) at E252 most likely proposes a photograph together. Mei protests while the proposal still hangs unfinished. By E256 the new certainty is carbonara bread. With 行ってまいります (“I’ll go and come back”, humble) Ren announces her own trip to the school shop, already at the stage of acting on her guess. Mei has to stop that rush to get to the question of what happened. Retain the change of pitch and manner as a reported effect. Both registers are polite (E242–260, CR1897, CR1936, I S2E07 L142–143).
+
+### First a question and then a possible answer
+
+CR4856. S2E05 D463–467. Listen for １年生 (“first years”). The voice, probably Sumire’s, rises near the end of the question about asking too much of them. A softer acknowledgment probably belongs to Ren. The next two topics are the first-years and the festival. Both parts of the tentative arrangement carry stronger evidence for Ren. The profile on the right shows repeated changes of mouth shape. Chisato’s lips are parted even before the acknowledgment. Her name and Keke’s are supplied only on the reaction at D468 (F776–777, F779, Q17, CR1489, I S2E05 L161).
+
+### At the gate after dark
+
+CR4862 · S2E12 E98–102 (03:13.88–03:23.75). Ren says she’ll soon be back. Saya’s line at E100 has her name in the label. 恋様 (“Miss Ren”, respectful) followed by こんな時間に… (“at this hour…”). The unfinished phrase can do the work of a question. Ren says there’s no need to worry. She is only going to see a friend. Add this instance of likely direct address to the comparison of S1E12 C235 and S2E07 E288. The independent CUE-0067–0069 locates the same exchange (I S2E12 L130). The accompanying report of road sounds cannot establish the exact moment speech ends.
+
+### Whose plural, and what changes in a promise?
+
+CR4889 Kinako gains a part in the call. Listen for Kanon at 私たちは (“we”), the group name, a likely answer from Kinako naming Love Live!, and then a collective answer naming victory (S2E02 D615–618, CR1113, I S2E02 L187–188). In S2E05 D658–661 it’s Kinako herself who can correct Kanon on behalf of her companions. きな子たち (“Kinako and the others”) puts the name she uses for herself to work for three (CR1580, I S2E05 L196).
+
+CR4892 Put two parts of the conversation in the council room side by side. Kinako to Ren, きな子は (“as for Kinako”) with 次期生徒会長っす (“[the] incoming student council president”, colloquial ending) at S3E11 E286. A senior already reassured, the shock of praise. Kinako to Ren, きな子 (“Kinako”) followed by an intensifier and 頑張ります (“I’ll do my best”) at E293 (CR4171, CR4602, CR4756, I S3E11 L175). The polite promise can keep the name. Don’t make it carry 私 (“I”) over from the speech addressed to the school. At E358 she introduces herself by name. The pronoun follows at E362–363 (S3E10 CR3997–3998).
+
+### A nickname in the third person
+
+CR4899 The caption puts シッキーが (“Shikkī”, a nickname for Shiki marked as subject) before ゆいがおー (“Yuigaō”, the mascot). Both spellings in Latin letters are project transliterations. The integrator heard a break between the names. The caption leaves the speaker unnamed, but the pictures strongly favor Keke. The particle matters as much as the sound of the name. The unfinished thought invites a question about what has happened to Shiki. A usable specimen of Keke talking about a missing friend leaves open how she would greet her in person (S3E03 E307, I S3E03 L238, A-C-S3E03-01).
+
+### Who can hear upstairs?
+
+CR4900 S3E07 E195–203. Kanon wants to know why she had to fix the leak. Aria’s answer is 私　文系だから (“because I’m more of a humanities person”). Kanon challenges the relevance. The pause makes a change of speaker possible before E200. The continuing changes of Kanon’s mouth favor hearing her too in the newly reflective voice considering what their father did. Their mother’s admission and thanks follow. Compare Behavior L3664, CR3513 and A-C-S3E07-01.
+
+CR4901 S3E09 E327–328. Add to L4218 the call from outside the picture. Aria calls マルガレーテちゃ〜ん！ (“Margarete!”, familiar suffix drawn out) to announce visitors. The answering sound ん？ (“hm?”) has two names in the caption, Margarete and Kanon. The interruption is identifiable. What Aria heard of the conversation stays open (CR3832, CR3870).
+
+CR4902 S3E09 E431–437. The question about the district result sounds like Aria’s. Follow the change at E434. When her mother exclaims that they had better hurry, it is the dessert Aria made for them she wants to eat. Aria wants her sister and Margarete to try some on their return. The public sign names Aria and Margarete. The domestic credit supplies neither a division of kitchen labor nor the author of the sign (F1167–1168, CR3798–3799, CR3861–3862).
+
+### The person Mei has trouble believing
+
+S3E02 · CR4904. At L3338 and L3351 keep the turn between Natsumi calling her sister’s name and Natsumi’s drawn-out disclaimer. In 「こいつが」 (“her, of all people?”) the surprise falls on the person credited with saying something lovely. The coordinator first favored Sumire here. The reported mouth movements strongly favor Mei, as does the account at L3351. The Japanese text names Natsumi at E321. The two preceding events carry no such tag (E311–321, CR2710, CR2767, CR2779).
+
+### The size of Mei’s claim
+
+S3E07 · CR4909. Within the grouped entry at L3999, two adjacent turns have different owners. Shiki speaks of enjoying the performance. Mei says ９人が全て (“the nine were everything”). The comparison opens out as she goes on. The reported emphasis on もっともっと (“much, much more”) belongs to an imagined future with eleven. It supplies no missing word for “best” in her memory of nine (E164–168, F494, CR3510, CR3533, I S3E07 L131).
+
+### Sumire gets there first
+
+S2E02 · CR4914. Add the recruitment desk to the uses of repetition and retort at L1589–1590. With Kinako blaming herself, Sumire protests, takes responsibility and gets Keke’s agreement. The first person in D393 and the independent listening account strongly favor Sumire for both the unfinished wish for more オーラ (“aura”) and the sharp retort. Keke’s readiness to agree has given Sumire an opening to use an old slight against herself (D386–395, I S2E02 L158, CR1072, CR1087). The effect on Kinako remains uncertain.
+
+### Chisato answers Kanon
+
+S2E05 · CR4913. At L1920 retain Kanon’s call to Chisato between permission and apology. The reported drop in pitch covers the apology and explanation at D668–669 as Chisato changes back to familiar speech. The particularly quiet comparison with herself follows a pause at D670. The change of register can acknowledge a friend’s misgivings in front of the group while the permission already given stands (D666–676, I S2E05 L197–198, I S2E05 L284, I S2E05 L558, CR1504, CR1506–1507).
+
+### A report that sounds different the second time
+
+S2E10 E423–432 · CR4924 · A-C-S2E10-01. Distinguish two uses in one exchange for the short form at L2633. The first 大漁 (“a big catch”) probably comes from Shiki when Sumire holds up her fish. The second comes from Shiki over her own two rods, after Keke’s question and Sumire’s teasing answer. The contrast with the higher, excited call makes the first sound especially quiet. Neither instance names the angler, and the delivery alone would leave more room for a change of speaker. Keep the earlier pitch measurement out of this comparison (I S2E10 L135,213,248). The same brief acknowledgment could do duty for someone else’s success and for Shiki’s own. There is no need to infer modesty or a plan to silence the other two.
+
+Decisions affecting this record · [CR4804–4805](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4804) · [CR4808](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4808) · [CR4810](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4810) · [CR4812](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4812) · [CR4822](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4822) · [CR4824](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4824) · [CR4836](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4836) · [CR4838–4839](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4838) · [CR4843–4844](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4843) · [CR4846](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4846) · [CR4852–4853](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4852) · [CR4856](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4856) · [CR4862](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4862) · [CR4889](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4889) · [CR4892](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4892) · [CR4899–4902](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4899) · [CR4904](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4904) · [CR4909](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4909) · [CR4913–4914](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4913) · [CR4924](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4924)

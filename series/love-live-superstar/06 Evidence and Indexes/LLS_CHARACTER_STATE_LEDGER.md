@@ -3417,3 +3417,77 @@ She comes back from Vienna with a new basis for fear. Getting through a night th
 The chair sets a constraint on entry and hears a further approach. Nanami, Yae and Kokono put a different answer within reach of the pupils. Nanami later makes the vacancy urgent. Their intervention in the lives of eleven singers requires neither membership nor a casting vote. Sunny Passion give the victory a history and leave room for doubt about its meaning. [07 E99–111 · 08 E303–313,390–402 · 10 E86–123 · 11 E313–319,377–378 · CR4642,4647–49,4765,4781]
 
 Aria’s own school path and her work on a dessert resist turning the café into a waiting room for Kanon. The household takes in a student. Kanon’s mother points her toward her friends. Margarete’s sister offers practical help in the opposite direction. Mengmeng can arrange a visit and admit to needing help with its purpose. Saya is still there for Ren. Chibi can travel to nationals. The cut back to Hokkaido strongly favors Kuromitsu. The name, markings, bell and strap carry more weight in combination than any resemblance to a generic animal. Manmaru reacts to a familiar scene at home. Each appearance has its own limits on recognition. [01 F830 · 05 E581–595,627–666 · 09 F1167–68 · 10 F445 · 11 F311–312,1280 · 12 E16–36,60–78 · CR4628,4643–46,4650,4789]
+
+## Phase A · Who knows and does what
+
+These television findings through S3E12 govern the passages specified below. Earlier wording keeps its original date and evidence horizon. I marks a report from the independent audiovisual reading. CR numbers refer to the claim history. Source checks are in the audiovisual index.
+
+### Two occasions to give credit
+
+S1E06 · CR4804, CR4805, CR4806. At L424–425 read Keke as demonstrating a contribution, Sumire as marveling that it could have been made in one night and a host, probably Mao, as remarking on a novelty. Keke’s own promise is about tomorrow. At L434 add that Sumire can give Keke credit publicly on two quite different grounds. With the hosts already imagining the visitors made dinner together, Sumire can say where the dishes are from. At the lights she can express her own admiration for what she sees. Keep the open question of who else worked on them (C161–178, C280–287, CR0390, CR0398 as corrected at LLS-A-TV-S1E06-Q01).
+
+### What Mao already has at the national final
+
+S2E12 · CR4807. At L2343 read the reply as the short thanks, probably Mao’s. When Mao speaks about how far away the stage feels, she already has a light. Yuna has one too. Only later does Yuna say how wholeheartedly she will cheer. It could double as an invitation to Mao. Allow for their having planned to do this together. Neither has a chance left of winning this competition. The outcome for Liella! is still ahead of the viewer (E442–449, F822, F825–826, CR2318, CR2371).
+
+### Who is there to see the work
+
+S1E06 · L424–436 · CR4809, CR4810. At this demonstration distinguish Keke’s phone, Sumire’s hand on an oval, Yuna and Mao watching. Kanon is absent from these views. Sumire can express surprise about the work and then question what Keke means by claiming it settles an account for dinner. Keke presents the work as settling the account. She may also enjoy the joke. Sumire has had a say in it too (C280–288, F814, F825–827, F829, LLS-A-TV-S1E06-Q09).
+
+### Ren’s plans at graduation
+
+S3E12 · L3350 · CR4812. Ren already has the chair’s permission for the five to eat at school tonight and puts it down to work expected from spring. Sumire brings news of the kind of work. She understands that Ren will help run Yuigaoka. Ren takes that up as the reason for going to university. At this point she has a plan. Neither enrollment nor employment has been shown, and a later joke gives her a title more readily than any fact in this conversation (E288–296, E347–348, CR4265–4266, CR4356, CR4518, LLS-A-TV-S3E12-Q10).
+
+### Ren and the letter
+
+CR4820. Add an immediate response to the news from her father. The chair has shown Ren the figures for interested pupils. Ren holds the letter to her chest, smiles and says お父様 (“Father”, respectful) (I S1E12 L133–134, CR0825, CR0925). In the clubroom she gives her friends the numbers argument. She refused an invitation to live with him. She welcomes the news of a possible donation and the games please her (CR0577, CR1897). It remains unknown whether she contacted him as the chair asked or whether any money changed hands.
+
+### Away for work and away at university
+
+At S3E02 E396–414 (CR2771, CR2801, CR4450) Kanon and Aria’s father is away for work. Their mother explains a room available for Margarete and Aria adds that the chair got in touch. At S1E08 C004–014 (CR0577) Ren had given an account of her father's opposition and departure. Preserve the difference. In both households, and with Keke's parents, the relationships to the daughters identify the adults. Their marital status and history remain unstated (CR4830).
+
+At S3E06 distinguish what Keke has decided to say, whom she has told and what university might actually take her. At tea the name Beijing comes from Kanon. Keke confirms it. When Mengmeng “reports it to Kanon” in the account of her day at the festival, the news is that Keke has told their parents she will go to university. The city is legible on screen in the car and absent from that report. No campus is settled (S3E05 E137–146, S3E06 E172–177, F779, E229, CR3222, CR3394, CR3397, CR4832).
+
+### Hana’s record at Jingu
+
+CR4843. At S1E08 the participant credited with writing the diary is Hazuki Hana (F663, I S1E08 L161). Read L562 here with that attribution. She writes as one of a group when she says they regret nothing. She speaks for herself in making the promise at C254 and describing her dream at C258–259. Ren already knew her mother had performed and that the school closed. The change for her is what the enterprise meant to Hana. A first-person plural in one account is evidence of a sense of company. The other participants’ own verdicts are missing (CR0580, CR0593–0595).
+
+### An old wish on a call about newcomers
+
+CR4852. Read the assumption about formation for S2E01 here at L956 and L991 alongside Ren’s recollection of wanting to win. What Kanon had imagined after Tokyo and what Ren had wanted then come very close on this call. The next question gives Ren a chance to refuse the implication that they want no first-years and she takes it. Kanon reports what talking with Kinako changed. Ren supplies a picture of ties going on to make other ties and a conjecture about her mother. The shared resolve to recruit comes after these distinct contributions. Whether a new pupil wants to join remains for that pupil to answer (D315–340, CR1021–1022, I S2E01 L153).
+
+### A place in the stands
+
+CR4855. Add Saya beside Chibi at the national final to the account at L3419. The grouped faces in S3E11 F940 show her in profile. Compare the bearer of Ren’s gifts at S2E07 F510 and the person by the tea table at S3E10 F439. No claim about who took Chibi or arranged to sit there. Keep S3E10 E125 as the later named speaking example for Saya. S3E11 E311 identifies Kinako’s mother and the dog. See Q16, CR4102, CR4650, I S3E11 L184–185.
+
+### The temporary exception
+
+CR4856. Supply the speakers in the summer discussion behind L1635 and L1742. The question about whether asking this of first-years would be fair is probably Sumire’s. Ren probably acknowledges the difficulty and very likely suggests the second-years could handle the festival while the first-years prepare for districts. District practice and a festival performance call for two songs. The five might take one of the two jobs. No one has to give up a contest place. Compare the later occasion when Sumire herself raises keeping four juniors out of the competition, and Ren asks about the rule. Preserve the eventual eight-person aim at the school festival (S2E05 D458–490, Q17, CR1489–1491, I S2E05 L161, S2E09 E350–406, CR2122, CR2126).
+
+### When the tiara comes off
+
+CR4860 · S1E10, after the performance. Keep the entry on Sumire and Keke through C347–349 (line 719). Refine the gesture. In F1287 Sumire’s gloves have come up in front of her eyes and she is still wearing the tiara. After taking it off she holds it toward Keke. She thanks Keke by name. The later appearance of the crown near Sumire’s chest in the embrace is secure. There is no pose with closed eyes and crown at mouth together. For the six pictures in which a kiss remains possible see Q19.
+
+### Two later appearances by Kanon’s mother
+
+The woman with the bag at the café and the woman with the wrapped plate are Kanon’s mother. Aria is a separate figure earlier, studying (S1E09 F1019, F1041, F1044, CR0713, CR4867). The farewell reveals more about the mother’s familiarity with Chisato without showing who packed or delivered anything.
+
+Aria’s news that her mother is resting is the last report from home (S3E12 E144). At graduation her mother appears again, clapping, smiling and wiping at one eye. No words of explanation. The man beside her appears to clap as well. His eyes are out of frame and his identity remains open (F574 and the following pictures, Q20.4–5, CR4369, CR4869, CR4870). The earlier room arrangement and the limits on the father’s qualification stand.
+
+### Keke wants a reason
+
+Read the exchange in S3E02 in this order (E142–154, CR2698, CR4592, CR4872). Keke repeats the nickname Ren-Ren in one reproach and asks why she allowed this. Ren asks for calm, cites the chair and sees no reason to refuse. Keke urges refusal anyway and invokes Ren’s old persistence against her. Ren can defend the new decision before she hears the challenge about the old one. It remains uncertain what she would say to that challenge. Her later naming of the members and the competition rule still stand.
+
+### What ‘incoming’ leaves undated
+
+CR4893 S3E10 E358 has 就任した (“took office”). Kinako uses it about herself. Retain it alongside the ‘incoming’ on her own lips at work among the files (S3E11 E286) and in Natsumi’s objection to her plan to ask the graduates to repeat a year (S3E12 E335–336). Ren’s successor is clear. These forms neither date the transfer of powers nor establish how the office was filled. Read CR3925, CR3994 and CR3996 as support for Kinako’s public standing and Ren’s help, with the precise date of a handover still open. The secretaryship mentioned on the page at S3E10 F1093 already has independent support at S2E08 E26 (CR1982, CR3998, CR4171, CR4360, CR4784, I S3E10 L147).
+
+### What Tomari remembers Natsumi saying
+
+S3E02 · CR4904. Read L2536 with the words that surprised Mei. Tomari quotes Natsumi saying that being a school idol can bring a dream worth more than accumulating money **and** more than preparing for the future. Natsumi’s pledge to put her own resources at Liella!’s disposal fits the claim. The recollection and the pledge reach different audiences. At E311 Tomari supplies no listener for the earlier remark. Even the evidence for ordinary communication about apple pie (S3E03 E535–540, CR2908, CR2978) leaves the occasion of the remark unspecified. Hearing Natsumi make a fuss could be enough to count as hearing from her (S3E05 E193–203, CR3230, CR3324). Tomari later expressly recalls words spoken to her without repeating them (S3E11 E173–176, CR4067). None of this requires the sisters to have agreed about what will make Natsumi happy (S2E07 E117–127, CR1885, S3E02 E311–321, CR2710, CR2779, I S3E02 L149).
+
+### Returning the key
+
+CR4908 · S2E07. For L1845, the key hangs beside Ren’s face at the piano. After the view of Mei’s face Ren holds the matching strawberry tag at her chest (F971, F973, F975–976, F979, A-C-S2E07-02). This supports the conclusion that Mei has given Ren the room key back by the time Saya offers to keep it. Ren declines. How long she controls access thereafter remains open (E666–672, CR1928, I S2E07 L159,177).
+
+Decisions affecting this record · [CR4804–4807](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4804) · [CR4809–4810](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4809) · [CR4812](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4812) · [CR4820](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4820) · [CR4830](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4830) · [CR4832](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4832) · [CR4843](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4843) · [CR4852](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4852) · [CR4855–4856](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4855) · [CR4860](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4860) · [CR4867](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4867) · [CR4869–4870](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4869) · [CR4872](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4872) · [CR4893](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4893) · [CR4904](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4904) · [CR4908](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4908)

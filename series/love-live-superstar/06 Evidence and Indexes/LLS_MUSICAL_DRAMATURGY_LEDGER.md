@@ -5552,3 +5552,47 @@ Tomari does what she said was unnecessary for the target, then voices a reservat
 
 > **The work is shared before its value is agreed.** A song Margarete once heard helped her. Now she must decide whether to address people who may have reason to dislike her. Tomari puts her expertise at the service of a project she is still testing. Kanon can calculate a required rate, defend proceeding without confidence in it and ask the others to reach whoever is listening. The performance gives Margarete a reason to speak of pleasure. It supplies no final tally.
 
+
+## Phase A · The first volume revisited
+
+These television findings through S3E12 govern the passages specified below. Earlier wording keeps its original date and evidence horizon. I marks a report from the independent audiovisual reading. CR numbers refer to the claim history. Source checks are in the audiovisual index.
+
+### A color on Chisato’s phone
+
+LLS-MD-S1E06-01 and LLS-MD-S1E06-04 · CR4801, CR4802. Before Kanon returns to Tokyo, the screen already carries part of the opening about a gaze and courage. The color turns inside the third line in F542. A reader who has seen Chisato take the foreground in the dance might look back and see a place for her in that pink writing. Keep the inference in that direction. The screen offers no key to use in deciding who sings. Chisato says the words sound very much like Kanon (C188). It leaves open what she thought of her own part in it.
+
+Read I S1E06 L147,243–245 with CR0392, CR0409–0411 and the listening limits at L2453,2480–2490 above. A turn from Chisato to Kanon, a start by Kanon, one lead through the opening words. Each has had a listener. The gesture and the sound may apportion attention differently. Nothing about the phone licenses assigning a solo by name at the opening or a membership list in the later blend. The role the two play for one another can become recognizable in the words on a second hearing whoever begins.
+
+### Who timed the work
+
+LLS-MD-S1E06-02 · CR4804, CR4805, CR4806. Correct L2337–2340 and L2351. In the first response a host, probably Mao, remarks on the novelty of the display. The next response at C283 is Sumire’s. She marvels that it could have been made in one night. Keke makes a promise at C284 about the improvement still to come. The one night is Sumire’s account of the scale of the achievement. It supplies neither a record of hours nor a manufacturing credit. See the Japanese voice and face return at LLS-A-TV-S1E06-Q01, which governs CR0398 and the reconciliation at L106 on this point. The work of preparing the stage in Chisato’s absence retains its M2 significance and L2353’s limit on musical and dance authority.
+
+### Which hands are on the equipment
+
+LLS-MD-S1E06-02 · L189,2324–2357 · CR4809, CR4810. For the directory read **Keke presents a lighting effect to Sumire and their hosts in Chisato’s absence**. At F825 Keke holds the phone. Four white ovals at F826 are in color at F827. F829 puts Sumire’s hand on one and the phone in Keke’s hand. Yuna and Mao are present. Leave Kanon off the list of visible participants. The evidence for the demonstration cannot identify a trigger, joint operators or all the builders. Keep the earlier restriction at L2504 on connections to LLS-MD-S1E06-04.
+
+Carry the reply to the claim of repayment through C288 (caption ends at 972.43). Sumire answers in words of incomprehension. Keep the boundary of the production event and hear this as an immediate consequence. The ability to do something for the show survives the difficulty of getting another person to reckon it the same way (I S1E06 L159, LLS-A-TV-S1E06-Q09).
+
+### Who says the school became one?
+
+CR4843 and CR4844. For LLS-MD-S1E08-02, particularly L2962, read the participants’ testimony as the claim Hana makes in their name. The cover credits her at F663. She writes for the group at C244, makes her own promise at C254 and names her dream at C258–259. The account of the score opening out after the refusal of regret and the view of the school at F746 give the promise a visible answer. They compress years of work in a breath. They cannot establish how much of the school each person made (I S1E08 L161,164,246, CR0593–0595, CR0649).
+
+The listed end at 15:18.14 (L2942) is the start of Keke’s C270. Use it for the end of the return to the child and the approach to the handover. To follow the consequences include the folded garment, three cries and applause through about 15:38, then the box in the chair’s office. This keeps the broader scope of CR0639. Applause in the hall joins the cries. A change in level at the last one cannot be assigned entirely to Ren (C267–274, F789–800, I S1E08 L166–170, CR0599, CR0623–0624, CR0658).
+
+### What Kinako can take home
+
+CR4849. For LLS-MD-S1E12-03 and LLS-MD-S2E01-07 see Q14. Listen for the difference between two settings of the same words at 1037.03 and 1099.60 s in the competition performance. The fuller sound arrives sooner in the first. It is this one that matches the sound over the image of Kinako’s phone from 606 to 620 s. The match continues as Ren asks about getting her home safely. Keep open the last moment of the tail and whose ear it reaches. At the night display in the same episode the size of the picture increases. The street and piano are much easier to hear than a matching vocal (L4359–4365, CR1019, CR1041, I S2E01 L153,162,255). The first refrain returns again in S2E06. By then the person who could look up at the stage in the street can say what it would take to improve on it.
+
+### Between the whisper and the ending
+
+CR4860 · LLS-MD-S1E10-03, lines 3922, 3951 and 3977. I S1E10 L203 associates the little bell sound with the removal of Sumire’s tiara. Leave the musical association in play. The image at F1287 shows the reach, too early to stand for the completed removal. A change of sound cannot establish whether the hidden lips touch the crown. Keep the restraint over contacts and entrances and compare the two gloved hands at F1299 (Q19, CR0749, CR0763).
+
+### A loop on the table
+
+Keep the open loop in LLS-MD-S1E09-02, especially Music I L3633. Q20.2–3 distinguishes the tie on the green wrapping and a later cord with two free ends beside the book (F1044, F1047, F1064, F1066, CR4868). Compare the idea of connection in the sung line. The edit can suggest a relation without fixing a syllable to the instant the cord comes into view or supplying the cause of the name (I S1E09 L171,226–233, CR0713).
+
+### Who asks whom for help
+
+Read the abbreviated S2E07 event label at L265 and in any reproduction of this index as “Reported distraction while composing → Mei’s comparison and Ren’s request → later piano occasion.” LLS-MD-S2E07-02 covers a report of difficulty writing music, heard with accompaniment. Mei wants to watch performances when she should be studying. Ren is the one who asks how to manage an urge like that (E411–424, CR1907–1909, I S2E07 L149, CR4873). The detailed account in Music II L933–939 stands. Keep the historical wording with the original index.
+
+Decisions affecting this record · [CR4801–4802](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4801) · [CR4804–4806](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4804) · [CR4809–4810](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4809) · [CR4843–4844](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4843) · [CR4849](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4849) · [CR4860](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4860) · [CR4868](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4868) · [CR4873](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4873)
