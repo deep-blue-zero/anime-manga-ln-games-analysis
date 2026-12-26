@@ -11,7 +11,7 @@ authority_generation: GIMAI-INITIAL
 authority_scope: "Independent retrospective tests of the operational character models, disposition of the findings, rechecks and acceptance; no capability grade; no literary findings of its own"
 source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and external commentary excluded; the author's essays in AD are a separate creator-statement lane, never evidence about a character"
 created: 2026-12-24
-last_updated: 2026-12-24
+last_updated: 2026-12-26
 do_not_use_as_literary_evidence: true
 ---
 
@@ -402,3 +402,41 @@ All seven models have a current decision. Retain the earlier four with the amend
 **Recheck.** The independent reviewer returned to the replacements in the live rows, the [V07 supplement](../audits/GIMAI_GPT_READING_ERRATA.md#v07-follow-up-on-the-two-days-in-singapore), [Maru 1.6](GIMAI_SYN_REVIEW_PHASE_III.md#v07-recheck-after-closeout) and [Maaya and Maru 1.5](GIMAI_SYN_REVIEW_PHASE_IV.md#v07-recheck-after-closeout). The lead accepted both findings with the restrictions above. The check of openings, revised passages in context, competing explanations and conclusions under §15.6 concerns KNOWLEDGE_BOUNDARY_REQUIRED. It leaves open whether anyone reported the meeting. In the summary at line 132 of the synthesis, suspicion applies to the account given to Saki. Compare Yuta’s conviction in thought by the flight 〔V07-013-P30、V07-013-P43〕.
 
 The [Maru model](../reconstruction/GIMAI_MODEL_MARU.md), S05–S06 and §§3 and 5, the [Yuta model](../reconstruction/GIMAI_MODEL_YUTA.md), S05 and S09, and K02 above already preserve the relevant distinctions. In the [historical applications](GIMAI_SYN_MODEL_MARU_CASES.md) the answer with Maru 1.0 in TMO11 separated frequent talk from a particular report. The answer with 1.1 in TMO19 distinguished matching the times from forcing choices but missed part of the exchange. Preserve the original judgments. Neither case tested 1.2. The three live ledgers advance to 1.3. Five character cells, five chronology cells and two claim-register cells on six IDs pass unchanged into their respective histories, bringing the total to 5,081. This correction does not reopen the run, alter its 747 IDs or reclassify any of the 58 forecasts. No new model test is claimed.
+
+## Corrections at integration
+
+**26 December 2026.** The CI steward reviewed all 60 changed files before the merge. The review compared the texts with the readings, the reading errata, the ledgers and each other. Nobody returned to the Japanese for it. It found no error that changes a study's thesis. The run stays completed at V18, and no forecast result, model test or gate decision changes.
+
+**Ledgers.** Two rows are corrected and one entry is completed:
+
+- GR-005 now follows V04.02 of the reading errata. Taichi speaks of Akiko's effort to be a mother and of her wish for family. He does not oppose the two.
+- GC-025 keeps MODERATE for giving without asking, on the passages of V06 that the audit added. Its label no longer says that the lowering at V17 lacked a ground. That lowering followed a weakening condition that was met, and the result stands. RA-M06 of the readiness audit is to be read in the same way.
+- The theme on what is owed to someone who cannot yet ask now records that Yuta withdraws the parallel with his own childhood 〔V18-009-P322〕.
+
+The run had also replaced the qualification rows, parts of the claim register's introduction and several theme cells without archiving the earlier wording. Those cells now stand in the histories as they were before the run. The histories gain 52 entries and hold 5,133. The character ledger and the claim register advance to 1.4. The chronology ledger stays at 1.3.
+
+**Publications.** The texts and their versions are unchanged, so earlier tests stay tied to the versions they tested. Read these passages with the corrections until the next revision takes them in:
+
+| Text | Passage | Correction |
+|---|---|---|
+| [Taichi model](../reconstruction/GIMAI_MODEL_TAICHI.md) | Open questions, on 2023: "he was told and did not stand in the way" is INFERENCE, MODERATE | That grade covers only that he was consulted about the move and did not block it. Whether he was told of the romance and whether he agreed stay open (GQ-040, GQ-060) |
+| [Yuta monograph](../monographs/GIMAI_YUTA_CHARACTER_MONOGRAPH.md) | "with open cards" and "lays his tactic open", on V03 | He admits the trick and his worry. He does not tell Saki that Akiko had asked him (GK-073) |
+| [Saki monograph](../monographs/GIMAI_SAKI_CHARACTER_MONOGRAPH.md) | "The reason that decides comes after the night at the inn" | She decides that same night, before she sleeps, and writes to her mother then 〔V12-011-P150–P180〕 |
+| Saki monograph | She "no longer minds being photographed", autumn of V11 | She says that photographs are all right now 〔V11-010-P404〕 and means to get used to them little by little 〔V11-012-P74〕 |
+| Saki monograph | V07: she writes "not that she is waiting but that she wants him to come" | This holds for her last message. An earlier one says that she will wait there (errata V07.04) |
+| Saki monograph | "Twelve days later" in V10; "On New Year's Eve" for 〔V06-016-P129〕 | Thirteen days, from July 25 to August 7. The words at the shrine fall just after midnight |
+| [Akiko monograph](../monographs/GIMAI_AKIKO_CHARACTER_MONOGRAPH.md) | Yuta "was left by a mother about whose discontent nobody had told him anything" | He speaks as a child who was told nothing 〔V18-009-P314〕. That he means his mother's leaving is Saki's inference 〔V18-009-P315–P317〕. He remembers open quarrels 〔V11-009-P593–P596〕 |
+| Akiko monograph | Barley tea "when the heat has woken her" | That the heat woke her is Taichi's guess (errata V11.06) |
+| [Maaya monograph](../monographs/GIMAI_MAAYA_CHARACTER_MONOGRAPH.md) | "Saki sees that the message is meant for Ryoko" | Saki infers it (errata V09.04) |
+| [Shiori monograph](../monographs/GIMAI_SHIORI_CHARACTER_MONOGRAPH.md) | Saki felt "something like dislike for an unknown colleague and despised herself for it" | She reproaches herself for finding such a word for a stranger on so little ground (errata V02.01) |
+| Shiori monograph | "He and Saki had described her" 〔V08-003-P231〕 | The line names no speaker. It is probably Yuta's |
+| [Yuta and Saki](../relationships/GIMAI_REL_YUTA_SAKI.md) | "he takes over the supper" 〔V17-013-P283〕 | After midnight she goes to prepare a breakfast that is his duty. He stops her, sends her to the bath and promises her supper |
+| Yuta and Saki | "Her invented rank gives him leave to receive" | It is meant to. He does not agree to it, and his narration ties his calm to her heartbeat 〔V13-010-P217–P220〕 |
+| [Narration study](../specialists/GIMAI_SPECIALIST_NARRATION_FOCALIZATION_AND_EPISTEMIC_ASYMMETRY.md) | "Plain error", on April 12 of V14 | Yuta misses what made the correction urgent. His idea about habit is not disproved (errata V14.01). The two cases of V11 support the category |
+| Narration study | Table of unequal knowledge, V06 and V14 | Yuta knows by February 12 that Saki overheard him. What told him is not said (GK-148). Akiko's word that she will not ask until the day comes is not shown told (GK-206) |
+| [Negotiation study](../specialists/GIMAI_SPECIALIST_NEGOTIATION_FAMILY_INTIMACY_AND_CARE.md) | "The hotel is on the parents after all" | The parents advance the money. The two mean to repay it 〔V12-008-P31、V12-008-P57〕 |
+| [Maaya model](../reconstruction/GIMAI_MODEL_MAAYA.md) | 「絶対いや」 ("Absolutely not") | "I'd absolutely hate it" (errata V07.01) |
+| [Maru model](../reconstruction/GIMAI_MODEL_MARU.md) | Maaya as a source about the couple, "HIGH, GK-169" | GK-169 calls the inference strongly supported and gives no grade. HIGH is the model's own |
+| [Yuta model](../reconstruction/GIMAI_MODEL_YUTA.md) | "the lid on wishes (July 2022)" among later insights | He recognizes in September 2021 that he had given up wishing 〔V11-003-P192–P194〕. What comes in July 2022 is narrower |
+| [Cross-model audit](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md) | "Maru can name Yuta's embarrassment earlier" | The person is Saki (X18, errata V09.01) |
+| [Readiness audit](../audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md) | Taichi's consent as INFERENCE, HIGH | MODERATE for consultation, with express assent open (X02, GQ-060) |
