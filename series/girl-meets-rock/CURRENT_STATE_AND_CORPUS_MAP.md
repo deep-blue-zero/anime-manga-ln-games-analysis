@@ -2,14 +2,14 @@
 title: "Girl meets Rock! — Current State and Corpus Map"
 artifact_id: GMR_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: GMR-INITIAL
-authority_scope: "Accepted INITIAL foundation (G0/G1 passed), byte-verified V01–V12 inventory, and active continuous_sequential run GMR-RUN-20261226-V01-V12 awaiting V01 admission"
-source_boundary: "Japanese collected manga V01–V12 byte-verified and authorized for sequential admission (GMR-WV-0001–GMR-WV-0012; 1,022,321,596 B; 2,466 uniform 1440x2048 RGB RTL spine occurrences; 0 narrative volumes closed yet); no audio or audiovisual witness supplied"
+authority_scope: "Accepted INITIAL foundation (G0/G1 passed), byte-verified V01–V12 inventory, and active continuous_sequential run GMR-RUN-20261226-V01-V12 through closed V01 (GMR-TX-0001)"
+source_boundary: "Japanese collected manga V01 admitted and closed (GMR-JP-V01 / GMR-WV-0001; 81,737,776 B; 211/211 admitted occurrences inspected across 213 spine occurrences; 187 main-narrative occurrences, 2 true continuous color spreads, i0206–i0207 sealed V02 preview excluded); V02–V12 byte-verified and authorized unadmitted; no audio or audiovisual witness supplied"
 created: 2026-11-07
 last_updated: 2026-12-26
 project_initialization:
@@ -29,15 +29,15 @@ project_initialization:
     - EVIDENCE_CLAIM_AND_REVISION_LEDGER.md
     - CHECKPOINT_AND_RECONSTRUCTION_REGISTER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: V01
+  next_permitted_operation: V02
 sequential_execution:
   run_id: GMR-RUN-20261226-V01-V12
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V12
-  committed_high_water_mark: NONE
-  next_candidate_operation: V01
+  committed_high_water_mark: V01
+  next_candidate_operation: V02
   confirmation_between_units: false
   run_state: active
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
@@ -47,7 +47,7 @@ recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 
 **Girl meets Rock! / ふつうの軽音部**, also known by the evidence-library aliases **Futsuu no Keionbu / Futsu no Keionbu** (with `Futsu no Keionbu` verified directly on the V01 cover and spine), has the canonical root `series/girl-meets-rock/`. Verified publisher credits on `GMR-WV-0001` (`i0001`, `i0211`, `i0212`) and OPF metadata (`OPS/standard.opf`) establish **原作 クワハリ** (`Kuwahali`, original story) and **漫画 出内テツオ** (`Tetsuo Ideuchi`, OPF `file-as` `イデウチテツオ`, manga/art), publisher **集英社** (`JUMP COMICS+` / `JC DIGITAL`).
 
-This is the single current authority route. The INITIAL foundation passed independent G0 review (`GMR-GR-0001`, with targeted live-governance riders v1.3) and G1 witness, `STILL_IMAGE` capability, and run-authorization verification (`GMR-GR-0002`). **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner-authorized run **`GMR-RUN-20261226-V01-V12`** (`mode: continuous_sequential`, `unit_type: volume`, `authorized_start: V01`, `terminal_boundary: V12`, `confirmation_between_units: false`, `run_state: active`) has accepted high-water mark **`NONE`** (`0/12` volumes closed). The next permitted operation is **`V01`** (`GMR-JP-V01` / `GMR-WV-0001`). Planned full longitudinal reconciliation checkpoints run at most every 3 accepted volumes—initially **`V03` (`GMR_CP01`)**, **`V06` (`GMR_CP02`)**, **`V09` (`GMR_CP03`)**, and **`V12` (`GMR_CP04`)**—shortened immediately for material group/state, formal, attribution, or claim revisions. No future-volume admission beyond `V12`, and no separate monograph, continuous synthesis, capability-grade, or PACTRIH run is authorized here.
+This is the single current authority route. The INITIAL foundation passed independent G0 review (`GMR-GR-0001`, with targeted live-governance riders v1.3) and G1 witness, `STILL_IMAGE` capability, and run-authorization verification (`GMR-GR-0002`). **SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner-authorized run **`GMR-RUN-20261226-V01-V12`** (`mode: continuous_sequential`, `unit_type: volume`, `authorized_start: V01`, `terminal_boundary: V12`, `confirmation_between_units: false`, `run_state: active`) has accepted high-water mark **`V01`** (`1/12` volumes closed: Ch. 1–12 + Vol. 1 Extra + under-jacket bonus, `211/211` admitted occurrences inspected, `i0206`–`i0207` V02 preview excluded, `GMR-TX-0001`). The next permitted operation is **`V02`** (`GMR-JP-V02` / `GMR-WV-0002`). Planned full longitudinal reconciliation checkpoints run at most every 3 accepted volumes—initially **`V03` (`GMR_CP01`)**, **`V06` (`GMR_CP02`)**, **`V09` (`GMR_CP03`)**, and **`V12` (`GMR_CP04`)**—shortened immediately for material group/state, formal, attribution, or claim revisions. No future-volume admission beyond `V12`, and no separate monograph, continuous synthesis, capability-grade, or PACTRIH run is authorized here.
 
 ## Evidence actually available
 
@@ -69,9 +69,13 @@ Read the [method](GMR_ANALYTICAL_METHOD.md) and [architecture](GMR_SYNTHESIS_ARC
 | [Evidence/claim/revision ledger](EVIDENCE_CLAIM_AND_REVISION_LEDGER.md) | Deterministic routes, complete arguments, serious rivals and historical revisions |
 | [Checkpoint/reconstruction register](CHECKPOINT_AND_RECONSTRUCTION_REGISTER.md) | Transactions, freezes, role gaps, synthesis gates and independent source-bounded model evaluation |
 
-No readings, specialists, models or archives exist. Music-related specialist obligations must be earned from actual readings; ordinary character, relationship, language and causal interpretation remain mandatory responsibilities.
+## Accepted sequential readings and checkpoints
 
-The [standing source-reading configuration](GMR_SYNTHESIS_ARCHITECTURE.md#independent-source-reading) applies at the first separately authorized unit. The `GMR-TX` transaction retains the contribution evidence and its disposition.
+| Unit | Witness | Chapters and admitted occurrences | Canonical reading | Transaction / Checkpoint | Excluded occurrences |
+|---|---|---|---|---|---|
+| `V01` | `GMR-WV-0001` | Ch. 1–12 (`「ギターを買う」` (“Buying a Guitar”) – `「バンドが解散する」` (“The Band Breaks Up”)) + Extra `番外編「友達を作る」` (“Making Friends”) + under-jacket `i0212`–`i0213` (`211/211` admitted occurrences inspected across `213` spine occ.; `70` printed folios `offset = 0`; `2` true continuous color spreads) | [V01 deep reading](readings/GMR_JP_V01_READING.md) | `GMR-TX-0001` (`12/12` Critical Review fixes adopted; `GMR_CP01` scheduled `<= V03`) | `i0206`–`i0207` (`次巻予告` sealed Vol. 2 preview) |
+
+The [standing source-reading configuration](GMR_SYNTHESIS_ARCHITECTURE.md#independent-source-reading) applies at every authorized unit. The `GMR-TX` transaction retains the contribution evidence and its disposition.
 
 ## Realized execution profile, roles, and stop conditions
 
