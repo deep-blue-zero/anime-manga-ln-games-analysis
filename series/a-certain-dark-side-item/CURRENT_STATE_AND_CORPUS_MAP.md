@@ -3,18 +3,18 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.2"
+version: "2.4"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: ITEM-LN-01
 authority_scope: "Japanese LN routing, admission and transaction checkpoint"
-source_boundary: "Japanese Dengeki Bunko LN through V02. V07 is the frozen terminal."
+source_boundary: "Japanese Dengeki Bunko LN through V03. V07 is the frozen terminal."
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-26
-basis_commit: "f9c98cc5b9e5d4ff7b7e500a476f0862c6167e0c"
+basis_commit: "6af2d06d74e7c3a2e0d3275437eb7e5f3595d178"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -31,16 +31,16 @@ project_initialization:
     - ITEM_SOURCE_REGISTER.md
     - ITEM_MISSION_AND_PAGE_LEDGER.md
   sequential_analysis_lock: open
-  next_permitted_operation: V03
-source_admission: V02
+  next_permitted_operation: V04
+source_admission: V03
 run_authorization: ITEM-LN-20261226
 sequential_execution:
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V07
-  committed_high_water_mark: V02
-  next_candidate_operation: V03
+  committed_high_water_mark: V03
+  next_candidate_operation: V04
   confirmation_between_units: false
   run_state: active
 execution_profile:
@@ -79,6 +79,11 @@ Each linked reading owns its entry freeze, source verification, synopsis, contri
 | --- | --- |
 | [V01](readings/ITEM_V01.md) | 2026-12-26. Includes the post-afterword fiction. Distinguish reader from team knowledge, keep actual rank, senior motives and earlier callers’ identities open. Ten portraits pending at this boundary. Next freeze V02. |
 | [V02](readings/ITEM_V02.md) | 2026-12-26. Includes post-afterword call and festival. Keep disputed disclosure, the scope of intervention and the consequences of the pledge open. Nineteen portraits pending. Next freeze V03. |
+| [V03](readings/ITEM_V03.md) | 2026-12-26. Includes the return after the afterword. Keep recognition, mandate, accusation and narrated certainty separate. Two earlier receipts rechecked. Thirty-three portraits pending at this boundary, four since completed in Q03a. First cumulative products may use this close. Next freeze V04. |
+
+## Provisional studies
+
+At the V03 checkpoint the provisional portraits of [Mugino](characters/ITEM_MUGINO_MONOGRAPH.md), [Takitsubo](characters/ITEM_TAKITSUBO_MONOGRAPH.md), [Frenda](characters/ITEM_FRENDA_MONOGRAPH.md) and [Kinuhata](characters/ITEM_KINUHATA_MONOGRAPH.md) and the study of [voice and narrative access](synthesis/ITEM_VOICE.md) draw on closed V01–V03. See [production decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#q03a-first-portraits-and-voice) for independent checks, remaining obligations and update triggers.
 
 ## Restart
 
