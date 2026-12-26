@@ -2,7 +2,7 @@
 title: "Chainsaw Man — Synthesis Architecture"
 artifact_id: CM_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +11,7 @@ authority_generation: CM-INITIAL
 authority_scope: "INITIAL bootstrap rules and attributed source metadata only; no literary findings"
 source_boundary: "Metadata only: Japanese main manga V01–24; no narrative admitted"
 created: 2026-11-07
-last_updated: 2026-11-17
+last_updated: 2026-12-26
 architecture_lifecycle: INITIAL
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 ---
@@ -24,7 +24,7 @@ This design preserves **state-specific interpretation and its revision history**
 
 The [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) is the single present authority route. The [method](CM_ANALYTICAL_METHOD.md) governs source-facing work; the [initiation policy](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), [generic architecture](../../governance/analytical-methods/GENERIC_MULTI_DOCUMENT_SYNTHESIS_ARCHITECTURE_TEMPLATE.md), [reconstruction method](../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md) and archive/execution/handoff policies govern their own responsibilities.
 
-INITIAL canonical scope covers rules and attributed metadata only. No pages, cast, plot or source unit is admitted; no architecture owner acceptance or model readiness is claimed. Numbered source availability is not an official completeness or ending declaration.
+INITIAL canonical scope covers rules and attributed metadata only. At INITIAL (2026-11-07) no pages, cast, plot or source unit was admitted, and no architecture owner acceptance or model readiness was claimed. The [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) records what has been admitted since. Numbered source availability is not an official completeness or ending declaration.
 
 ## 2. Source hierarchy and admission
 
@@ -136,7 +136,7 @@ Synthetic dialogue and scenarios are derived tests, never primary evidence, cano
 | Gate | Acceptance responsibility |
 |---|---|
 | C0 Foundation | Source boundaries, all sixteen duties, initialized operational schemas and depth reviewed |
-| C1 Admission/run | Exact selected sources/capabilities, bounded owner scope and OPEN precondition; absent now |
+| C1 Admission/run | Exact selected sources/capabilities, bounded owner scope and OPEN precondition; absent at INITIAL, current state in the [gate records](CHECKPOINT_AND_MODEL_COVERAGE_REGISTER.md#gate-records-cm-gr) |
 | C2 Sequential completion | Full inspected page coverage and atomic source-facing outputs accepted |
 | C3 Longitudinal reconciliation | State/knowledge/relationship, causal and visual/language histories reconciled |
 | C4 Claim stabilization | Central evidence retrieved, alternatives preserved, revisions propagated |
@@ -155,7 +155,7 @@ Source-complete is not synthesis-ready. A release at V24 of the supplied invento
 
 Use SUBSTANTIVE_ANALYSIS for future readings and interpretive updates; DEEP_SYNTHESIS for checkpoints, retrospective specialist studies, monographs and model/test work; PREMIUM_QUALITY_FIRST for architecture and continuous synthesis because state/knowledge errors propagate. Stable indexing is BOUNDED_STANDARD and hashes ROUTINE_FAST. Resolve actual configuration under the [reasoning policy](../../governance/source-policies/MANGA_ANIME_REASONING_AND_MODEL_ROUTING_POLICY.md), recording only observed settings.
 
-The [long-series protocol](../../governance/source-policies/MANGA_ANIME_LONG_SERIES_HYBRID_EXECUTION_PROTOCOL.md) prefers local source-capable sequential work/ledgers, fresh fully supplied synthesis sessions, independent review and designated integration. Current access establishes metadata/documents only. Under [capability routing](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md), verify transport, processing, STILL_IMAGE/TEXT inspection, interpretation and persistence separately.
+The [long-series protocol](../../governance/source-policies/MANGA_ANIME_LONG_SERIES_HYBRID_EXECUTION_PROTOCOL.md) prefers local source-capable sequential work/ledgers, fresh fully supplied synthesis sessions, independent review and designated integration. At INITIAL, access established metadata/documents only. The [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) records verified capabilities. Under [capability routing](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md), verify transport, processing, STILL_IMAGE/TEXT inspection, interpretation and persistence separately.
 
 The [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md) requires base snapshot, full exact input/output paths/digests, authority, source/admission/knowledge boundary, owners and open obligations. Returned work includes complete outputs and change/evidence routes. Integrators compare base, candidate and current target, retrieve central evidence and check lost ordinary-life, linguistic, causal or competing-argument detail. One mutable owner per register applies.
 
@@ -189,3 +189,5 @@ Review stress cases include a later disclosure changing an earlier inference, an
 - **2026-11-13 — v1.1:** Linked the local-method current-unit synopsis duty under initiation policy §5.3 for future eligible main readings. All full analytical/register obligations, disclosure boundaries, INITIAL lifecycle and CLOSED authorization are preserved.
 
 - **2026-11-17 — v1.2.** Assigned independent source-reading responsibilities and evidence reconciliation, and routed source-bounded character qualification to the existing role-gap record, whose schema now carries the qualification fields. The specialist assignment yields to an evidence-appropriate dimension when its default features are absent.
+
+- **2026-12-26 — v1.3.** Dated the INITIAL statements about admission, the C1 gate and access, and routed the live state to the entrypoint and gate records. No responsibility, gate criterion or authorization changes.

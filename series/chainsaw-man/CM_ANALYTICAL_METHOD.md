@@ -2,7 +2,7 @@
 title: "Chainsaw Man — Analytical Method"
 artifact_id: CM_ANALYTICAL_METHOD
 artifact_type: analytical_method
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +11,7 @@ authority_generation: CM-INITIAL
 authority_scope: "INITIAL bootstrap rules and attributed source metadata only; no literary findings"
 source_boundary: "Metadata only: Japanese main manga V01–24; no narrative admitted"
 created: 2026-11-07
-last_updated: 2026-11-17
+last_updated: 2026-12-26
 recommended_reasoning_class: DEEP_SYNTHESIS
 ---
 
@@ -27,7 +27,7 @@ Before reading, disclose prior franchise exposure and quarantine it. A new sessi
 
 ## 2. Admission, source identity and complete page accounting
 
-No narrative is authorized now. A future run requires both the OPEN precondition and explicit start/terminal authorization. Use `CM-JP-Vnn` keys bound to immutable byte digest, edition/language receipt and versioned spine-to-image map. Presence, transport, verification, admission, inspection and closure are different states. A changed digest is a new witness until demonstrated otherwise.
+At INITIAL (2026-11-07) no narrative was authorized. The [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md) records the present lock, run authorization and frontier. Any run requires both the OPEN precondition and explicit start/terminal authorization. Use `CM-JP-Vnn` keys bound to immutable byte digest, edition/language receipt and versioned spine-to-image map. Presence, transport, verification, admission, inspection and closure are different states. A changed digest is a new witness until demonstrated otherwise.
 
 Map actual chapters and all image occurrences, including cover, front matter, inserts, main narrative, bonus/omake, author note, colophon and preview. Do not derive chapter numbers from arithmetic or infer pagination from image count. Extras can contain later information and require explicit admission/exclusion.
 
@@ -114,3 +114,5 @@ Later reconstruction separates evidence, a conditional operational model, indepe
 Freeze genuine held-out predictions before exposure; label exposed work RETROSPECTIVE_CONSISTENCY_TEST. Independent evaluators own outcomes/readiness. Synthetic speech or scenario outcomes never become primary evidence or canon.
 
 Accepted readings and checkpoint freezes preserve historical knowledge states. Later revisions use linked errata or superseding syntheses under [archive authority](../../governance/source-policies/ARCHIVE_AUTHORITY_AND_SUPERSESSION_POLICY.md). The [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md) requires full files, evidence routes and unresolved obligations, not compressed substitutes.
+
+_Amendment — 2026-12-26, method v1.3: section 2 now dates the INITIAL authorization statement and routes the live state to the entrypoint. No method duty, admission rule or authorization changes._
