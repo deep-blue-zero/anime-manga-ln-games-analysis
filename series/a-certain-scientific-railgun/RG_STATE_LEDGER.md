@@ -3,12 +3,12 @@ title: "A Certain Scientific Railgun — Character, relationship and knowledge s
 artifact_id: RG_STATE_LEDGER
 artifact_type: longitudinal_state_ledger
 series: a-certain-scientific-railgun
-version: "1.58"
+version: "1.59"
 generation: INITIAL_BOOTSTRAP
 status: canonical
 authority_scope: active_sequential_state_ledger
 scope: "Character, relationship and knowledge states"
-source_boundary: "Japanese collected manga RG-JP-V01 through RG-JP-V07 complete & reconciled (1,521/1,521 spines accounted for, V01-V07 checkpoints frozen; 108p V03/V05/V06/V07 extras excluded) + RG-JP-V08 V08_CH045-V08_CH052 accepted (232/245 spines read; 1,601 cumulative main-chapter span pages across 52 accepted chapters V01_CH001-V08_CH052; all 5 V08_EXTRA_001-005 spans [7p, incl. terminal @241-@243] cleanly excluded/skipped; V08_RECONCILIATION authorized next); historical V01-V06 rows RG-S001-RG-S296 partitioned losslessly into ledgers/RG_STATE_LEDGER_V01_V03.md and ledgers/RG_STATE_LEDGER_V04_V06.md under RG_SYNTHESIS_ARCHITECTURE.md v1.4; V09_CH053-V20_CH162 unread; V08_PARATEXT_FRONT & V08_PARATEXT_BACK pending technical disposition at V08_RECONCILIATION; bonus extras, V21, adaptations, translations, and all other A Certain franchise works excluded"
+source_boundary: "Japanese collected manga RG-JP-V01 through RG-JP-V08 complete & reconciled (1,766/1,766 spines accounted for, V01-V08 checkpoints frozen; 1,601 cumulative main-chapter span pages across 52 accepted chapters V01_CH001-V08_CH052; 115p V03/V05/V06/V07/V08 extras excluded; 50p front/back paratext technically verified); historical V01-V06 rows RG-S001-RG-S296 partitioned losslessly into ledgers/RG_STATE_LEDGER_V01_V03.md and ledgers/RG_STATE_LEDGER_V04_V06.md under RG_SYNTHESIS_ARCHITECTURE.md v1.4; RG-JP-V09 queued with V09_CH053 authorized next; V09_CH053-V20_CH162 unread; V09_PARATEXT_FRONT sealed until V09_RECONCILIATION; bonus extras, V21, adaptations, translations, and all other A Certain franchise works excluded"
 canonical_home: series/a-certain-scientific-railgun/RG_STATE_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -17,7 +17,7 @@ do_not_use_as_current_authority: false
 
 # A Certain Scientific Railgun — state ledger
 
-Current admitted narrative frontier: **`V08_CH052`** (`RG-JP-V01`–`RG-JP-V07` complete & reconciled with frozen [checkpoints/RG_V07_CHECKPOINT.md](checkpoints/RG_V07_CHECKPOINT.md), plus all `8/8` `RG-JP-V08` main chapters `V08_CH045`–`V08_CH052` accepted [`232/245` spines read], totaling `1,601` cumulative main-chapter span pages across `52` accepted chapters `V01_CH001`–`V08_CH052`; **`V08_RECONCILIATION`** authorized next in `RG-JP-V08`, cleanly skipping excluded `V08_EXTRA_005` `@241`–`@243`, `RG-RUN-20261220-V01-V20`). All rows below are append-only, bounded strictly to admitted `RG-JP-V01`–`V08_CH052` with zero external franchise or non-diegetic paratext transfers.
+Current admitted narrative frontier: **`V08_RECONCILIATION`** (`RG-JP-V01`–`RG-JP-V08` complete & reconciled with frozen [checkpoints/RG_V08_CHECKPOINT.md](checkpoints/RG_V08_CHECKPOINT.md) accounting for `1,766/1,766` spines and `1,601` cumulative main-chapter span pages across `52` accepted chapters `V01_CH001`–`V08_CH052`; **`V09_CH053`** authorized next in `RG-JP-V09`, keeping `V09_PARATEXT_FRONT` `@1`–`@4` strictly sealed until `V09_RECONCILIATION`, `RG-RUN-20261220-V01-V20`). All rows below are append-only, bounded strictly to admitted `RG-JP-V01`–`RG-JP-V08` with zero external franchise or non-diegetic paratext transfers.
 
 ## Archive partition index (`RG_SYNTHESIS_ARCHITECTURE.md` v1.4)
 
