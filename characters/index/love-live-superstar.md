@@ -19,21 +19,50 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
 - Analysis subject ID: `love-live-superstar:arashi-chisato@television-anime`
 - Series: `love-live-superstar`
 - Continuity: `love-live-superstar-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `s1-checkpoint-delta-s1e01-s1e12`: ANIME EPISODE: Bounded Season 1 synthesis of Arashi Chisato from S1E01 through S1E12 in the accepted Season 1 checkpoint audit and reconciliation delta; it covers Season 1 only and makes no claim about later seasons.; continuity `love-live-superstar-television-anime`
   - `s3e03-episode-addendum`: ANIME EPISODE: Scoped S3E03 close reading of Arashi Chisato in the accepted episode addendum: her two fears about aiming to win again after Kanon, the public invitation of Shiki as center, her doubt at the stand about having pushed too hard and her comparison with Kanon, the overheard café exchange, the stop of the practice decision, and the proposal of a white center that drops the requirement to attract (with the reading left open whether she took the word from Mei); it covers S3E03 only.; continuity `love-live-superstar-television-anime`
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model, relationship section and specialist synthesis for Arashi Chisato across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
   - `v2-tv-through-s3e08`: ANIME EPISODE: Substantial distributed analysis in the accepted V2 ledgers from Arashi Chisato's first dated state record at S1E01 through the S3E12 boundary, the final television episode, routed from the accepted television episode readings; it covers the episodes where the subject is present rather than every episode.; continuity `love-live-superstar-television-anime`
 - Reviewed current evidence:
   - [`s1-checkpoint-audit-delta-portrait` — Arashi Chisato Season 1 portrait (section “Chisato: personal work, technical authority and risky care”) in the accepted Season 1 checkpoint audit and reconciliation delta](../../series/love-live-superstar/03%20Season%20Checkpoints/LLS_SEASON1_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md#chisato-personal-work-technical-authority-and-risky-care)
   - [`s3e03-episode-addendum` — Arashi Chisato's invitation of Shiki and the white-center proposal in the accepted S3E03 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E03_GPT_AUDIT_RECONCILIATION_V2_4.md)
+  - [`television-model` — Arashi Chisato individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_CHISATO_RECONSTRUCTION.md)
+  - [`television-monograph` — Arashi Chisato character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_CHISATO_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Arashi Chisato section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#arashi-chisato)
+  - [`television-specialist-synthesis` — Keke, Sumire, Chisato and Ren: founding-five relationship study (television specialist synthesis)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/03_KEKE_SUMIRE_CHISATO_REN_FOUNDING_FIVE_RELATIONSHIP_ECOLOGY.md)
   - [`v2-behavior-decision-ledger` — Arashi Chisato LLS-BHV-CHISATO-* records in the V2 character behavior and decision ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`v2-character-state-ledger` — Arashi Chisato dated state records (S1E01 onward) in the V2 character state ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`v2-relationship-matrix` — Arashi Chisato directional states in the V2 relationship conditioning matrix](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_RELATIONSHIP_CONDITIONING_MATRIX.md) — **active provisional authority**
   - [`v2-voice-model-ledger` — Arashi Chisato voice and register sections in the V2 character voice model ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_VOICE_MODEL_LEDGER.md) — **active provisional authority**
+
+<a id="hazuki-hana"></a>
+
+### Hazuki Hana
+
+- Entity ID: `love-live-superstar:hazuki-hana`
+- Entity aliases:
+  - 葉月花 (ja, ORIGINAL_SCRIPT) — As printed in the accepted LLS_HANA_CHARACTER_MONOGRAPH.md.
+
+#### Subject: Love Live! Superstar!! television anime
+
+- Analysis subject ID: `love-live-superstar:hazuki-hana@television-anime`
+- Series: `love-live-superstar`
+- Continuity: `love-live-superstar-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model and relationship section for Hazuki Hana across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
+- Reviewed current evidence:
+  - [`television-model` — Hazuki Hana individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_HANA_RECONSTRUCTION.md)
+  - [`television-monograph` — Hazuki Hana character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_HANA_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Hazuki Hana section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#hazuki-hana)
 
 <a id="hazuki-ren"></a>
 
@@ -48,7 +77,7 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
 - Analysis subject ID: `love-live-superstar:hazuki-ren@television-anime`
 - Series: `love-live-superstar`
 - Continuity: `love-live-superstar-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
@@ -56,15 +85,44 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
   - `s1-checkpoint-delta-s1e01-s1e12`: ANIME EPISODE: Bounded Season 1 synthesis of Hazuki Ren from S1E01 through S1E12 in the accepted Season 1 checkpoint audit and reconciliation delta; it covers Season 1 only and makes no claim about later seasons.; continuity `love-live-superstar-television-anime`
   - `s3e10-episode-addendum`: ANIME EPISODE: Scoped S3E10 close reading of Hazuki Ren: the reasons for hesitating over a successor in a school with a short history, the empty box and the doubt about being liked (D013–017,024–025), the advice to have confidence and the refused treatment at home (E139, D018–023), the late listener at the door and the second, more personal appeal (D029–034,101–104), the reply to the announcement and the finished lyrics at the gate (D047–050), and the microphone recovery and reminder of help at the assembly (D051–059), with the shared ending credit; it covers S3E10 only.; continuity `love-live-superstar-television-anime`
   - `s3e12-episode-addendum`: ANIME EPISODE: Scoped S3E12 close reading of Hazuki Ren: the permission for supper and the expectation of work in spring, her reason for going on to university without a confirmed enrollment, and the objection to the nickname (E277–296, D039–048,132–136), certificate number one and the chair's repair of 定めた in her mother's name (E370–400), her address answering for the graduates — わたくしたち against a changing view, the concession, それでも and crediting the younger students (E421–460, D061–068,149–153), and the two replies she gets at the gate (E495–539); it covers S3E12 only.; continuity `love-live-superstar-television-anime`
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model, relationship section and specialist synthesis for Hazuki Ren across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
   - `v2-tv-through-s3e08`: ANIME EPISODE: Substantial distributed analysis in the accepted V2 ledgers from Hazuki Ren's first dated state record at S1E01 through the S3E12 boundary, the final television episode, routed from the accepted television episode readings; it covers the episodes where the subject is present rather than every episode.; continuity `love-live-superstar-television-anime`
 - Reviewed current evidence:
   - [`s1-checkpoint-audit-delta-portrait` — Hazuki Ren Season 1 portrait (section “Ren: inheritance, accountability and co-bearing”) in the accepted Season 1 checkpoint audit and reconciliation delta](../../series/love-live-superstar/03%20Season%20Checkpoints/LLS_SEASON1_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md#ren-inheritance-accountability-and-co-bearing)
   - [`s3e10-episode-addendum` — Hazuki Ren's hesitation over passing on the office, the empty application box and the fear that no one likes her, her advice to Kinako at home and the proposed subject Kinako refuses, the parfait and the book as room to think, hearing the board solo and asking a second time, receiving the finished lyrics at the gate, and the lectern recovery and quiet cue in the accepted S3E10 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E10_GPT_AUDIT_RECONCILIATION_V2_4.md)
   - [`s3e12-episode-addendum` — Hazuki Ren's permission to use the gym for supper, her stated purpose of going on to university to help run the school kept apart from any confirmed enrollment or appointment, the objection to the nickname, receiving certificate number one as the chair corrects the subject of 定めた, and her graduate's address with six occurrences of わたくしたち, the concession that they were not always right and the assertion that they never stopped walking in the accepted S3E12 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E12_GPT_AUDIT_RECONCILIATION_V2_4.md)
+  - [`television-model` — Hazuki Ren individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_REN_RECONSTRUCTION.md)
+  - [`television-monograph` — Hazuki Ren character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_REN_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Hazuki Ren section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#hazuki-ren)
+  - [`television-specialist-synthesis` — Keke, Sumire, Chisato and Ren: founding-five relationship study (television specialist synthesis)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/03_KEKE_SUMIRE_CHISATO_REN_FOUNDING_FIVE_RELATIONSHIP_ECOLOGY.md)
   - [`v2-behavior-decision-ledger` — Hazuki Ren LLS-BHV-REN-* records in the V2 character behavior and decision ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`v2-character-state-ledger` — Hazuki Ren dated state records (S1E01 onward) in the V2 character state ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`v2-relationship-matrix` — Hazuki Ren directional states in the V2 relationship conditioning matrix](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_RELATIONSHIP_CONDITIONING_MATRIX.md) — **active provisional authority**
   - [`v2-voice-model-ledger` — Hazuki Ren voice and register sections in the V2 character voice model ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_VOICE_MODEL_LEDGER.md) — **active provisional authority**
+
+<a id="ren-father"></a>
+
+### Hazuki Ren's father
+
+- Entity ID: `love-live-superstar:ren-father`
+- Entity aliases:
+  - _None._
+
+#### Subject: Love Live! Superstar!! television anime
+
+- Analysis subject ID: `love-live-superstar:ren-father@television-anime`
+- Series: `love-live-superstar`
+- Continuity: `love-live-superstar-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model and relationship section for Hazuki Ren's father across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
+- Reviewed current evidence:
+  - [`television-model` — Hazuki Ren's father individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_REN-FATHER_RECONSTRUCTION.md)
+  - [`television-monograph` — Hazuki Ren's father character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_REN-FATHER_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Hazuki Ren's father section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#rens-father)
 
 <a id="heanna-sumire"></a>
 
@@ -79,7 +137,7 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
 - Analysis subject ID: `love-live-superstar:heanna-sumire@television-anime`
 - Series: `love-live-superstar`
 - Continuity: `love-live-superstar-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
@@ -87,15 +145,118 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
   - `s1-checkpoint-delta-s1e01-s1e12`: ANIME EPISODE: Bounded Season 1 synthesis of Heanna Sumire from S1E01 through S1E12 in the accepted Season 1 checkpoint audit and reconciliation delta; it covers Season 1 only and makes no claim about later seasons.; continuity `love-live-superstar-television-anime`
   - `s3e06-episode-addendum`: ANIME EPISODE: Scoped S3E06 close reading of Heanna Sumire: her check on Keke during the center decision, her account of the family and the late arrival, the backstage question about Beijing, her acceptance of Keke's own choice with its qualification, 私は見たいわ and the wish to see Keke 立ち続ける (E227–234) that Keke turns into a pledge, and her place beside Keke at the end; it covers S3E06 only.; continuity `love-live-superstar-television-anime`
   - `s3e12-episode-addendum`: ANIME EPISODE: Scoped S3E12 close reading of Heanna Sumire: her report of success, the question she leaves unfinished, imagining a career across Asia, feeling defeated, straightening up and challenging Keke to keep up, and a protest heard more clearly than any agreement to a schedule (E69–135, D011–019,114–119), meeting Kanon in the company she wanted (E176–247), the assurance from lack of grounds (E248–316) and the proposed message on the board that Kanon objects to, and the importance of the ceremony to her (E317–400); it covers S3E12 only.; continuity `love-live-superstar-television-anime`
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model, relationship section and specialist synthesis for Heanna Sumire across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
   - `v2-tv-through-s3e08`: ANIME EPISODE: Substantial distributed analysis in the accepted V2 ledgers from Heanna Sumire's first dated state record at S1E02 through the S3E12 boundary, the final television episode, routed from the accepted television episode readings; it covers the episodes where the subject is present rather than every episode.; continuity `love-live-superstar-television-anime`
 - Reviewed current evidence:
   - [`s1-checkpoint-audit-delta-portrait` — Heanna Sumire Season 1 portrait (section “Sumire: wanting the role and choosing the act”) in the accepted Season 1 checkpoint audit and reconciliation delta](../../series/love-live-superstar/03%20Season%20Checkpoints/LLS_SEASON1_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md#sumire-wanting-the-role-and-choosing-the-act)
   - [`s3e06-episode-addendum` — Heanna Sumire's questions to Keke about center and Beijing, her 私は見たいわ and the repeated wish to see Keke go on standing onstage in the accepted S3E06 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E06_GPT_AUDIT_RECONCILIATION_V2_4.md)
   - [`s3e12-episode-addendum` — Heanna Sumire's report of passing at the agency, finding Keke there, imagining a career across Asia, feeling beaten and challenging Keke to keep up, protest at being managed through sheets of plans, the suggestion that an assurance without grounds may itself be a reason to try, the wish to write a message on the board, and the ceremony bow in the accepted S3E12 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E12_GPT_AUDIT_RECONCILIATION_V2_4.md)
+  - [`television-model` — Heanna Sumire individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_SUMIRE_RECONSTRUCTION.md)
+  - [`television-monograph` — Heanna Sumire character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_SUMIRE_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Heanna Sumire section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#heanna-sumire)
+  - [`television-specialist-synthesis` — Keke, Sumire, Chisato and Ren: founding-five relationship study (television specialist synthesis)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/03_KEKE_SUMIRE_CHISATO_REN_FOUNDING_FIVE_RELATIONSHIP_ECOLOGY.md)
   - [`v2-behavior-decision-ledger` — Heanna Sumire LLS-BHV-SUMIRE-* records in the V2 character behavior and decision ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`v2-character-state-ledger` — Heanna Sumire dated state records (S1E02 onward) in the V2 character state ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`v2-relationship-matrix` — Heanna Sumire directional states in the V2 relationship conditioning matrix](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_RELATIONSHIP_CONDITIONING_MATRIX.md) — **active provisional authority**
   - [`v2-voice-model-ledger` — Heanna Sumire voice and register sections in the V2 character voice model ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_VOICE_MODEL_LEDGER.md) — **active provisional authority**
+
+<a id="hiiragi-mao"></a>
+
+### Hiiragi Mao
+
+- Entity ID: `love-live-superstar:hiiragi-mao`
+- Entity aliases:
+  - 柊摩央 (ja, ORIGINAL_SCRIPT) — As printed in the accepted LLS_SUNNY-MAO_CHARACTER_MONOGRAPH.md.
+
+#### Subject: Love Live! Superstar!! television anime
+
+- Analysis subject ID: `love-live-superstar:hiiragi-mao@television-anime`
+- Series: `love-live-superstar`
+- Continuity: `love-live-superstar-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model and relationship section for Hiiragi Mao across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
+- Reviewed current evidence:
+  - [`television-model` — Hiiragi Mao individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_SUNNY-MAO_RECONSTRUCTION.md)
+  - [`television-monograph` — Hiiragi Mao character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_SUNNY-MAO_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Hiiragi Mao section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#hiiragi-mao--%E6%9F%8A%E6%91%A9%E5%A4%AE)
+
+<a id="hijirisawa-yuna"></a>
+
+### Hijirisawa Yuna
+
+- Entity ID: `love-live-superstar:hijirisawa-yuna`
+- Entity aliases:
+  - Hijirisawa Yuuna (en, SPELLING) — As printed in the accepted LLS_SUNNY-YUUNA_CHARACTER_MONOGRAPH.md.
+  - Hijirisawa Yūna (en, SPELLING) — As printed in the accepted LLS_SUNNY-YUUNA_CHARACTER_MONOGRAPH.md.
+  - 聖澤悠奈 (ja, ORIGINAL_SCRIPT) — As printed in the accepted LLS_SUNNY-YUUNA_CHARACTER_MONOGRAPH.md.
+
+#### Subject: Love Live! Superstar!! television anime
+
+- Analysis subject ID: `love-live-superstar:hijirisawa-yuna@television-anime`
+- Series: `love-live-superstar`
+- Continuity: `love-live-superstar-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model and relationship section for Hijirisawa Yuna across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
+- Reviewed current evidence:
+  - [`television-model` — Hijirisawa Yuna individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_SUNNY-YUUNA_RECONSTRUCTION.md)
+  - [`television-monograph` — Hijirisawa Yuna character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_SUNNY-YUUNA_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Hijirisawa Yuna section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#hijirisawa-yuna--%E8%81%96%E6%BE%A4%E6%82%A0%E5%A5%88)
+
+<a id="kokono"></a>
+
+### Kokono
+
+- Entity ID: `love-live-superstar:kokono`
+- Entity aliases:
+  - ココノ (ja, ORIGINAL_SCRIPT) — As printed in the accepted LLS_KOKONO_CHARACTER_MONOGRAPH.md.
+
+#### Subject: Love Live! Superstar!! television anime
+
+- Analysis subject ID: `love-live-superstar:kokono@television-anime`
+- Series: `love-live-superstar`
+- Continuity: `love-live-superstar-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model and relationship section for Kokono across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
+- Reviewed current evidence:
+  - [`television-model` — Kokono individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_KOKONO_RECONSTRUCTION.md)
+  - [`television-monograph` — Kokono character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_KOKONO_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Kokono section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#kokono)
+
+<a id="nanakusa-nanami"></a>
+
+### Nanakusa Nanami
+
+- Entity ID: `love-live-superstar:nanakusa-nanami`
+- Entity aliases:
+  - 七草ナナミ (ja, ORIGINAL_SCRIPT) — As printed in the accepted LLS_NANAMI_CHARACTER_MONOGRAPH.md.
+
+#### Subject: Love Live! Superstar!! television anime
+
+- Analysis subject ID: `love-live-superstar:nanakusa-nanami@television-anime`
+- Series: `love-live-superstar`
+- Continuity: `love-live-superstar-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model and relationship section for Nanakusa Nanami across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
+- Reviewed current evidence:
+  - [`television-model` — Nanakusa Nanami individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_NANAMI_RECONSTRUCTION.md)
+  - [`television-monograph` — Nanakusa Nanami character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_NANAMI_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Nanakusa Nanami section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#nanami)
 
 <a id="onitsuka-natsumi"></a>
 
@@ -110,7 +271,7 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
 - Analysis subject ID: `love-live-superstar:onitsuka-natsumi@television-anime`
 - Series: `love-live-superstar`
 - Continuity: `love-live-superstar-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
@@ -118,11 +279,16 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
   - `s3e04-episode-addendum`: ANIME EPISODE: Scoped S3E04 close reading of Onitsuka Natsumi: the crossed-out notebook of childhood dreams and the failures before Liella!, her taking all the blame, the lapse of ですの while she tells what the final made her want, the wish to sing at the center and be relied on after the seniors graduate, the soft replies she gives the friends who read her record of failures, and the rainbow reply on the terrace with the request that Tomari keep watching; it covers S3E04 only.; continuity `love-live-superstar-television-anime`
   - `s3e08-episode-addendum`: ANIME EPISODE: Scoped S3E08 close reading of Onitsuka Natsumi: the different morning clock from her sister, 失礼しましたですの and her naming of whom they must fight (E66–69), the self-persuasion and getting to her feet to volunteer where friends had pushed her in S3E07 (E105–115), her objection to the selection plan (E170–176), the warning about the train home and the smile Shiki asks of her (response heard, assent left open), the widened invitation and the insults and tears at Tomari's desk with her offer of time unrelated to school idols and her own suffering (E227–250), the shared run and train and the matcha pitch; the addendum puts her close to the lyrics without saying who finished them; it covers S3E08 only.; continuity `love-live-superstar-television-anime`
   - `s3e09-episode-addendum`: ANIME EPISODE: Scoped S3E09 close reading of Onitsuka Natsumi: the comparison with Tomari and the reason involving how they move, her question about where to stand, the appeal for actual instruction and the plural determination in which ですの disappears, the serious appeal that keeps the ending (E331) and its return on the attempt to stop the question to Kanon, stretching by herself at the shrine and being flanked differently in the count (E354–367), meeting Mei's hand in the number, and supplying できたかも to Kinako's appraisal of the live (around 1311.977–1312.019); it covers S3E09 only.; continuity `love-live-superstar-television-anime`
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model, relationship section and specialist synthesis for Onitsuka Natsumi across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
   - `v2-tv-through-s3e08`: ANIME EPISODE: Substantial distributed analysis in the accepted V2 ledgers from Onitsuka Natsumi's first dated state record at S2E01 through the S3E12 boundary, the final television episode, routed from the accepted television episode readings; it covers the episodes where the subject is present rather than every episode.; continuity `love-live-superstar-television-anime`
 - Reviewed current evidence:
   - [`s3e04-episode-addendum` — Onitsuka Natsumi's account of her past failures, wish to be center and request to be watched in the accepted S3E04 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E04_GPT_AUDIT_RECONCILIATION_V2_4.md)
   - [`s3e08-episode-addendum` — Onitsuka Natsumi's doubly polite apology and naming of the opponents, her volunteering for the song on her own initiative, the visits to her door and the smile asked of her, the confrontation at Tomari's desk with the insults, the tears and the statement that she has been suffering too, and the second morning with her sister in the accepted S3E08 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E08_GPT_AUDIT_RECONCILIATION_V2_4.md)
   - [`s3e09-episode-addendum` — Onitsuka Natsumi hearing herself compared with her sister in movement and asking where to stand, the appeal for actual instruction with the dropped then kept ですの, the abrupt 聞くなですの, the shared question to the teacher, and supplying the verb and the reservation できたかも in the appraisal of the live in the accepted S3E09 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E09_GPT_AUDIT_RECONCILIATION_V2_4.md)
+  - [`television-model` — Onitsuka Natsumi individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_NATSUMI_RECONSTRUCTION.md)
+  - [`television-monograph` — Onitsuka Natsumi character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_NATSUMI_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Onitsuka Natsumi section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#onitsuka-natsumi)
+  - [`television-specialist-synthesis` — Kinako, Mei, Shiki and Natsumi: entry and belonging study (television specialist synthesis)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/04_SECOND_GENERATION_KINAKO_MEI_SHIKI_NATSUMI_ENTRY_AND_BELONGING.md)
   - [`v2-behavior-decision-ledger` — Onitsuka Natsumi LLS-BHV-NATSUMI-* records in the V2 character behavior and decision ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`v2-character-state-ledger` — Onitsuka Natsumi dated state records (S2E01 onward) in the V2 character state ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`v2-relationship-matrix` — Onitsuka Natsumi directional states in the V2 relationship conditioning matrix](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_RELATIONSHIP_CONDITIONING_MATRIX.md) — **active provisional authority**
@@ -141,7 +307,7 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
 - Analysis subject ID: `love-live-superstar:onitsuka-tomari@television-anime`
 - Series: `love-live-superstar`
 - Continuity: `love-live-superstar-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
@@ -154,6 +320,7 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
   - `s3e08-episode-addendum`: ANIME EPISODE: Scoped S3E08 close reading of Onitsuka Tomari: her wish to go back to Kanon about the job, the selection plan in which the leaders choose (E170–176), her repeated request to be left alone, her refusal to make the song together and offer to leave the entire job to the others, being the only one to come forward and apologize to Natsumi before Natsumi offers to accept her (E227–250), the jellyfish named 姉者 and her difficulty with the suggestion that there is something funny about her (E286–293), the second morning, interrupting the matcha pitch with her liking for sweet drinks, offering her palm in Dazzling Game, and her remark about tears; it covers S3E08 only.; continuity `love-live-superstar-television-anime`
   - `s3e11-episode-addendum`: ANIME EPISODE: Scoped S3E11 close reading of Onitsuka Tomari: the visit to Margarete at the café and the effort the train trip measures (E159–169), the change from what she thinks she has noticed in Margarete to what she has learned about herself through どんどん and 私も同じです (E172), liking the work and wanting to try it with 姉者, the formal proposal and the promise of continuing (E177), vouching for everyone's pleasure and then 誰より… 私も in almost no voice with her eyes aside, the quiet before Margarete speaks of duty (D026–031,112–114), the delighted forecast that earns a warning, the アグリーです to keeping the news quiet and the mock public revelation about Natsumi (D049–053,126–129); it covers S3E11 only.; continuity `love-live-superstar-television-anime`
   - `s3e12-episode-addendum`: ANIME EPISODE: Scoped S3E12 close reading of Onitsuka Tomari: volunteering to reconsider if the president objects (E176–247, D029–038), her account of why neither first year had to attend and the タスク for the ceremony (E317–400), the two attempts to ask, about a second and a half of quiet between them, having thought ahead and come to school for the ribbon, ずっと and the grammatically open object of admiration, the palm and loops at F778–779, and the pause before naming Liella! and her assent (E461–494, D069–075,154–160); it covers S3E12 only.; continuity `love-live-superstar-television-anime`
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model, relationship section and specialist synthesis for Onitsuka Tomari across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
   - `v2-tv-through-s3e08`: ANIME EPISODE: Substantial distributed analysis in the accepted V2 ledgers from Onitsuka Tomari's first dated state record at S3E02 through the S3E12 boundary, the final television episode, routed from the accepted television episode readings; it covers the episodes where the subject is present rather than every episode.; continuity `love-live-superstar-television-anime`
 - Reviewed current evidence:
   - [`s3e02-episode-addendum` — Onitsuka Tomari's entry and first test of the trio in the accepted S3E02 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E02_GPT_AUDIT_RECONCILIATION_V2_4.md)
@@ -164,6 +331,10 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
   - [`s3e08-episode-addendum` — Onitsuka Tomari's plan to have each side bring a song for the leaders to choose, her refusal to share the work and offer to leave the job to the others, her coming forward to take hold of Natsumi with an apology, the jellyfish she calls 姉者, the sweet drinks and the offered palm in the accepted S3E08 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E08_GPT_AUDIT_RECONCILIATION_V2_4.md)
   - [`s3e11-episode-addendum` — Onitsuka Tomari's trip to the café after Kinako's news, finding Margarete already at work, the resort to plain forms, 私も同じです, the admission that she likes the work and wants to try it with 姉者, the appeal built on Margarete's singing voice, the almost inaudible 誰より… 私も without a finite predicate, her forecast on hearing the answer and the アグリーです to keeping it quiet in the accepted S3E11 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E11_GPT_AUDIT_RECONCILIATION_V2_4.md)
   - [`s3e12-episode-addendum` — Onitsuka Tomari's offer to reconsider if the president objects, her account of why the first years attended and a タスク that requires a single person, the two attempts to ask Kanon for her ribbon, ずっと reaching back to when she began as a school idol with the object of admiration left grammatically open, and receiving Kanon's request about Liella! in the accepted S3E12 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E12_GPT_AUDIT_RECONCILIATION_V2_4.md)
+  - [`television-model` — Onitsuka Tomari individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_TOMARI_RECONSTRUCTION.md)
+  - [`television-monograph` — Onitsuka Tomari character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_TOMARI_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Onitsuka Tomari section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#onitsuka-tomari)
+  - [`television-specialist-synthesis` — Tomari and Margarete: succession, rivalry and inheritance study (television specialist synthesis)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/05_THIRD_GENERATION_TOMARI_WIEN_SUCCESSION_RIVALRY_AND_INHERITANCE.md)
   - [`v2-behavior-decision-ledger` — Onitsuka Tomari LLS-BHV-TOMARI-* records in the V2 character behavior and decision ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`v2-character-state-ledger` — Onitsuka Tomari dated state records (S3E02 onward) in the V2 character state ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`v2-relationship-matrix` — Onitsuka Tomari directional states in the V2 relationship conditioning matrix](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_RELATIONSHIP_CONDITIONING_MATRIX.md) — **active provisional authority**
@@ -182,7 +353,7 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
 - Analysis subject ID: `love-live-superstar:sakurakoji-kinako@television-anime`
 - Series: `love-live-superstar`
 - Continuity: `love-live-superstar-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
@@ -193,6 +364,7 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
   - `s3e09-episode-addendum`: ANIME EPISODE: Scoped S3E09 close reading of Sakurakoji Kinako: the self-introduction to Wien, bearing her weight, the rebuffed pleasure and scanning herself for the offense (E35–55), taking the case for togetherness to the classroom in front of Kanon (E154), the theory of natural enjoyment, the card game and the wish for three games (E164–195), the recommendation about being seen, naming the cost of imagined failure with 悔しくて twice and wanting to face herself, the appeal for instruction with Natsumi and telling Wien whose last year it is, the shrine lesson with her feet off the ground on Wien's back (F899), and opening the tentative appraisal of the very best live; it covers S3E09 only.; continuity `love-live-superstar-television-anime`
   - `s3e10-episode-addendum`: ANIME EPISODE: Scoped S3E10 close reading of Sakurakoji Kinako: the stalled lyrics, the named notebook and the apparently blank spread (D011–012), the refusal to make her difficulty the subject and near tears over listeners' pleasure (E139 onward, D018–023), the available ear of the others' practice and messages and the board solo heard late by Ren (D026–034), offering the presidency to Wien (E251–273), the candidacy announcement, the inventory of failings, the second notebook and 支えられる at the gate (E340, D047–050), the imagined and actual assembly speech with the prepared-sheet discrepancy and でも (D051–059), and the Tokyo center, the shared image and the call after qualification; it covers S3E10 only.; continuity `love-live-superstar-television-anime`
   - `s3e12-episode-addendum`: ANIME EPISODE: Scoped S3E12 close reading of Sakurakoji Kinako: the move toward asking for a repeat year and the actual plea, with です, that her seniors not disappear (E317–400, D049–060), the address from those staying on — paper down and up, っす absent, the effort to get the thanks out and the object of 見てきました, which does not place her at the first Tokyo loss (E401–460, D061–068,149–153), the clubroom and classroom where a senior will not be found and the ても of that visit (E495–518), and her turn and shared question in the last song (E574–581); it covers S3E12 only.; continuity `love-live-superstar-television-anime`
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model, relationship section and specialist synthesis for Sakurakoji Kinako across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
   - `v2-tv-through-s3e08`: ANIME EPISODE: Substantial distributed analysis in the accepted V2 ledgers from Sakurakoji Kinako's first dated state record at S2E01 through the S3E12 boundary, the final television episode, routed from the accepted television episode readings; it covers the episodes where the subject is present rather than every episode.; continuity `love-live-superstar-television-anime`
 - Reviewed current evidence:
   - [`s2-checkpoint-audit-delta-e12-succession` — Sakurakoji Kinako S2E12 correction subsection (“Why three short turns change the account of succession”) in the accepted Season 2 checkpoint audit and reconciliation delta](../../series/love-live-superstar/03%20Season%20Checkpoints/LLS_SEASON2_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md#why-three-short-turns-change-the-account-of-succession)
@@ -202,10 +374,62 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
   - [`s3e09-episode-addendum` — Sakurakoji Kinako's introduction to Wien and her worry at being rebuffed, the classroom argument for doing things together, the card game, accepting the evaluation, 悔しくて悔しくて and the wish to face herself, the appeal for instruction made with Natsumi, telling Wien whose last year it is, the reversed stretch at the shrine and the shared appraisal of the live in the accepted S3E09 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E09_GPT_AUDIT_RECONCILIATION_V2_4.md)
   - [`s3e10-episode-addendum` — Sakurakoji Kinako's stalled lyrics and the blank spread beside the tabbed notebook, refusing to write about her own difficulty, hearing the others' practice and their ten messages, the solo at the board, asking Wien to take the office, announcing her candidacy before listing her failings, presenting the second notebook to Ren and 支えられる, the assembly speech that turns leadership into a question answered from the audience, the Tokyo center and the call for nationals in the accepted S3E10 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E10_GPT_AUDIT_RECONCILIATION_V2_4.md)
   - [`s3e12-episode-addendum` — Sakurakoji Kinako's plea that her seniors not disappear in place of asking them to repeat the year, the formal address from those staying on without っす, the object of 見てきました and the two years she can speak for, her specific account at the gate of the rooms where she will no longer find a senior, and the question she shares with Kanon in the song in the accepted S3E12 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E12_GPT_AUDIT_RECONCILIATION_V2_4.md)
+  - [`television-model` — Sakurakoji Kinako individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_KINAKO_RECONSTRUCTION.md)
+  - [`television-monograph` — Sakurakoji Kinako character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_KINAKO_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Sakurakoji Kinako section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#sakurakoji-kinako)
+  - [`television-specialist-synthesis` — Kinako, Mei, Shiki and Natsumi: entry and belonging study (television specialist synthesis)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/04_SECOND_GENERATION_KINAKO_MEI_SHIKI_NATSUMI_ENTRY_AND_BELONGING.md)
   - [`v2-behavior-decision-ledger` — Sakurakoji Kinako LLS-BHV-KINAKO-* records in the V2 character behavior and decision ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`v2-character-state-ledger` — Sakurakoji Kinako dated state records (S2E01 onward) in the V2 character state ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`v2-relationship-matrix` — Sakurakoji Kinako directional states in the V2 relationship conditioning matrix](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_RELATIONSHIP_CONDITIONING_MATRIX.md) — **active provisional authority**
   - [`v2-voice-model-ledger` — Sakurakoji Kinako voice and register sections in the V2 character voice model ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_VOICE_MODEL_LEDGER.md) — **active provisional authority**
+
+<a id="saya"></a>
+
+### Saya
+
+- Entity ID: `love-live-superstar:saya`
+- Entity aliases:
+  - サヤ (ja, ORIGINAL_SCRIPT) — As printed in the accepted LLS_SAYA_CHARACTER_MONOGRAPH.md.
+
+#### Subject: Love Live! Superstar!! television anime
+
+- Analysis subject ID: `love-live-superstar:saya@television-anime`
+- Series: `love-live-superstar`
+- Continuity: `love-live-superstar-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model and relationship section for Saya across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
+- Reviewed current evidence:
+  - [`television-model` — Saya individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_SAYA_RECONSTRUCTION.md)
+  - [`television-monograph` — Saya character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_SAYA_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Saya section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#saya)
+
+<a id="shibuya-aria"></a>
+
+### Shibuya Aria
+
+- Entity ID: `love-live-superstar:shibuya-aria`
+- Entity aliases:
+  - 澁谷ありあ (ja, ORIGINAL_SCRIPT) — As printed in the accepted LLS_ARIA_CHARACTER_MONOGRAPH.md.
+
+#### Subject: Love Live! Superstar!! television anime
+
+- Analysis subject ID: `love-live-superstar:shibuya-aria@television-anime`
+- Series: `love-live-superstar`
+- Continuity: `love-live-superstar-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model and relationship section for Shibuya Aria across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
+- Reviewed current evidence:
+  - [`television-model` — Shibuya Aria individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_ARIA_RECONSTRUCTION.md)
+  - [`television-monograph` — Shibuya Aria character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_ARIA_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Shibuya Aria section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#shibuya-aria)
 
 <a id="shibuya-kanon"></a>
 
@@ -220,7 +444,7 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
 - Analysis subject ID: `love-live-superstar:shibuya-kanon@television-anime`
 - Series: `love-live-superstar`
 - Continuity: `love-live-superstar-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
@@ -234,6 +458,7 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
   - `s3e08-episode-addendum`: ANIME EPISODE: Scoped S3E08 close reading of Shibuya Kanon: taking in the students' reluctance to vote in the headmistress's office while Chisato insists on a clash, then demanding the head-on encounter herself (E75–76, W41), the desire to do something new for the festival and the preference for younger members (E77–98, E116–124), looking up from the street and walking away from the room where she might have chosen, her call across the cut before Dazzling Game, the question to Chisato about the request (E403–407), speaking first for her group about the intention to ask to enter Love Live! as eleven, read as very likely older than the praise, and giving the school and the activity before the name; it covers S3E08 only.; continuity `love-live-superstar-television-anime`
   - `s3e11-episode-addendum`: ANIME EPISODE: Scoped S3E11 close reading of Shibuya Kanon: the unpacked luggage of the sudden trip, complaining of standing out while passersby block the view, the corrected attribution of hunger and loneliness in the hotel bed beside a dark phone (D102–105,115,181), the effort to correct herself in public and never naming a decision about spring, the terminal reply that makes her conspicuous for a purpose, the opened case, one stroke and 歌える (E233, D044–045,124–125,146), the risks that the number defers her fear of living alone and restores her to the center, the child seen through wet lenses and then with bare eyes (F1031, D140–143), the quiet answer to the younger voice and the loud address to her peers within E332 (D066–069,144–145), the high line and exposed last call the evidence favors as hers, and the middle-school self-introduction over the graduation transition (D162–169); it covers S3E11 only.; continuity `love-live-superstar-television-anime`
   - `s3e12-episode-addendum`: ANIME EPISODE: Scoped S3E12 close reading of Shibuya Kanon: packing and the conversation in which Margarete takes up the circumstances of her fear (E1–78, D001–011), the walk home, じゃあ applied to her own reason for staying away and the private song with the call that comes after it (E136–175, D020–028), looking in on practice, the second refusal that holds and proposing a song together for a whom (E248–316, D039–048), asking Tomari and Margarete to look after Liella! (E461–494), the ても of the gate, the argument from time spent together to always, and getting both lines of the farewell and the invitation to follow (E495–539, D076–084,160–168), and the dedication and last live (E539–590, D085–106); it covers S3E12 only.; continuity `love-live-superstar-television-anime`
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model, relationship section and specialist synthesis for Shibuya Kanon across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
   - `v2-tv-through-s3e08`: ANIME EPISODE: Substantial distributed analysis in the accepted V2 ledgers from Shibuya Kanon's first dated state record at S1E01 through the S3E12 boundary, the final television episode, routed from the accepted television episode readings; it covers the episodes where the subject is present rather than every episode.; continuity `love-live-superstar-television-anime`
 - Reviewed current evidence:
   - [`s1-checkpoint-audit-delta-portrait` — Shibuya Kanon Season 1 portrait (section “Kanon: beginning, responsibility and the right to receive”) in the accepted Season 1 checkpoint audit and reconciliation delta](../../series/love-live-superstar/03%20Season%20Checkpoints/LLS_SEASON1_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md#kanon-beginning-responsibility-and-the-right-to-receive)
@@ -245,10 +470,38 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
   - [`s3e08-episode-addendum` — Shibuya Kanon taking in the students' reluctance to vote, her wish for a new festival song and preference for younger members, her demand for a head-on encounter, and her speaking first for the three about the intention to ask to enter as eleven in the accepted S3E08 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E08_GPT_AUDIT_RECONCILIATION_V2_4.md)
   - [`s3e11-episode-addendum` — Shibuya Kanon's sudden trip to Vienna, feeling conspicuous among passersby, hunger and loneliness in the hotel and imagining spring there alone, the reply at the terminal with the opened case and a single chord, 歌える, the child seen through and without the glasses, だから歌おう and her two ways of answering, the high line and exposed last call at nationals that the evidence favors as hers, and the middle-school self-introduction over the graduation transition in the accepted S3E11 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E11_GPT_AUDIT_RECONCILIATION_V2_4.md)
   - [`s3e12-episode-addendum` — Shibuya Kanon's packing for study abroad, the second umbrella, the pillow and the café au lait, her broken-off 何かあったら and the fear of going alone, the song in her bedroom over her own playing with the phone left in the living room, looking in on the six without taking over and the second refusal to practice that holds, the proposal to make a song together for particular listeners, the request that Tomari and Margarete look after Liella!, the argument behind ずっと at the gate and getting both the farewell and the call back, and the last song as a school idol in the accepted S3E12 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E12_GPT_AUDIT_RECONCILIATION_V2_4.md)
+  - [`television-model` — Shibuya Kanon individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_KANON_RECONSTRUCTION.md)
+  - [`television-monograph` — Shibuya Kanon character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_KANON_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Shibuya Kanon section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#shibuya-kanon)
+  - [`television-specialist-synthesis` — Kanon: center, leadership, voice and decentering (television specialist synthesis)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/02_KANON_CENTER_LEADERSHIP_VOICE_AND_DECENTERING.md)
   - [`v2-behavior-decision-ledger` — Shibuya Kanon LLS-BHV-KANON-* records in the V2 character behavior and decision ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`v2-character-state-ledger` — Shibuya Kanon dated state records (S1E01 onward) in the V2 character state ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`v2-relationship-matrix` — Shibuya Kanon directional states in the V2 relationship conditioning matrix](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_RELATIONSHIP_CONDITIONING_MATRIX.md) — **active provisional authority**
   - [`v2-voice-model-ledger` — Shibuya Kanon voice and register sections in the V2 character voice model ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_VOICE_MODEL_LEDGER.md) — **active provisional authority**
+
+<a id="kanon-mother"></a>
+
+### Shibuya Kanon's mother
+
+- Entity ID: `love-live-superstar:kanon-mother`
+- Entity aliases:
+  - かのんの母 (ja, ORIGINAL_SCRIPT) — As printed in the accepted LLS_KANON-MOTHER_CHARACTER_MONOGRAPH.md.
+
+#### Subject: Love Live! Superstar!! television anime
+
+- Analysis subject ID: `love-live-superstar:kanon-mother@television-anime`
+- Series: `love-live-superstar`
+- Continuity: `love-live-superstar-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model and relationship section for Shibuya Kanon's mother across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
+- Reviewed current evidence:
+  - [`television-model` — Shibuya Kanon's mother individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_KANON-MOTHER_RECONSTRUCTION.md)
+  - [`television-monograph` — Shibuya Kanon's mother character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_KANON-MOTHER_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Shibuya Kanon's mother section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#kanon-and-arias-mother)
 
 <a id="tang-keke"></a>
 
@@ -263,7 +516,7 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
 - Analysis subject ID: `love-live-superstar:tang-keke@television-anime`
 - Series: `love-live-superstar`
 - Continuity: `love-live-superstar-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
@@ -273,6 +526,7 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
   - `s3e05-episode-addendum`: ANIME EPISODE: Scoped S3E05 close reading of Tang Keke: the dream of seeing her three high-school years through as a school idol (the corrected やりきる against the original reading), her anticipation of the objection to living for the present, her certainty that she cannot tell her parents and forecast of their disappointment, the Beijing suggestion, her sister's encouragement with its two べき, the admission that she does not know and does not want to think beyond school idols, the third-year いよいよ, the Shanghai solo answering the search, her apology and embrace of Kanon, and 普通でよかったのに to her sister (whether she wants the further help her sister asks for is left open by the addendum); it covers S3E05 only.; continuity `love-live-superstar-television-anime`
   - `s3e06-episode-addendum`: ANIME EPISODE: Scoped S3E06 close reading of Tang Keke: the unfinished 今頑張らないと at school and at F461, the hidden university guide and her parents' note, the flashback to the shop window and the first sight of school idols, her delayed assent to center, the café account of repaying her parents (恩返しにも), Beijing and the youth that is about to end, her hurt at Kanon's 'lying to yourself' and the return of あるの, the announcement of Beijing to her parents in the car, and the Shanghai declaration that she will keep standing onstage (立ち続けます, 我要) with its request to be watched; it covers S3E06 only.; continuity `love-live-superstar-television-anime`
   - `s3e12-episode-addendum`: ANIME EPISODE: Scoped S3E12 close reading of Tang Keke: the shrinking voice at the telephone and the promise to call back (E69–78), the report after 話しました, two desires in たい, the first-person decision including 可可 and the return of デス when she insists on an equal start (E69–135, D011–019,114–119,195), three things kept separate — talking at length with her parents, deciding to join an agency, returning to Shanghai for a time alongside university study — with E104's 一度 and ながら locating no campus, the planning sheets and the Mandarin appeal, and her claim to have recognized Kanon's need by tone of voice (E234–247); it covers S3E12 only.; continuity `love-live-superstar-television-anime`
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model, relationship section and specialist synthesis for Tang Keke across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
   - `v2-tv-through-s3e08`: ANIME EPISODE: Substantial distributed analysis in the accepted V2 ledgers from Tang Keke's first dated state record at S1E01 through the S3E12 boundary, the final television episode, routed from the accepted television episode readings; it covers the episodes where the subject is present rather than every episode.; continuity `love-live-superstar-television-anime`
 - Reviewed current evidence:
   - [`s1-checkpoint-audit-delta-portrait` — Tang Keke Season 1 portrait (section “Keke: desire, accommodation and consequential privacy”) in the accepted Season 1 checkpoint audit and reconciliation delta](../../series/love-live-superstar/03%20Season%20Checkpoints/LLS_SEASON1_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md#keke-desire-accommodation-and-consequential-privacy)
@@ -280,10 +534,38 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
   - [`s3e05-episode-addendum` — Tang Keke's confidence to Kanon about her term of three years, her parents and her sister, her Shanghai solo and her answer to her sister's welcome in the accepted S3E05 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E05_GPT_AUDIT_RECONCILIATION_V2_4.md)
   - [`s3e06-episode-addendum` — Tang Keke's unfinished 今頑張らないと, her answer about university in Beijing over Longjing tea with Kanon, her hurt at Kanon's accusation, her announcement to her parents in the car and her second declaration onstage in Shanghai in the accepted S3E06 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E06_GPT_AUDIT_RECONCILIATION_V2_4.md)
   - [`s3e12-episode-addendum` — Tang Keke's promise of availability any time cut short and kept by calling back, the register of her report after 話しました, たい and the use of 可可 of herself, her decision to join an agency and return to Shanghai for a time while pursuing the stage alongside university study kept separate from unstated terms, the sheets of planning that begin as attention to Sumire's talents, the appeal in Mandarin with 一起 and 吧, and her claim to know by voice in the accepted S3E12 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E12_GPT_AUDIT_RECONCILIATION_V2_4.md)
+  - [`television-model` — Tang Keke individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_KEKE_RECONSTRUCTION.md)
+  - [`television-monograph` — Tang Keke character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_KEKE_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Tang Keke section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#tang-keke)
+  - [`television-specialist-synthesis` — Keke, Sumire, Chisato and Ren: founding-five relationship study (television specialist synthesis)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/03_KEKE_SUMIRE_CHISATO_REN_FOUNDING_FIVE_RELATIONSHIP_ECOLOGY.md)
   - [`v2-behavior-decision-ledger` — Tang Keke LLS-BHV-KEKE-* records in the V2 character behavior and decision ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`v2-character-state-ledger` — Tang Keke dated state records (S1E01 onward) in the V2 character state ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`v2-relationship-matrix` — Tang Keke directional states in the V2 relationship conditioning matrix](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_RELATIONSHIP_CONDITIONING_MATRIX.md) — **active provisional authority**
   - [`v2-voice-model-ledger` — Tang Keke voice and register sections in the V2 character voice model ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_VOICE_MODEL_LEDGER.md) — **active provisional authority**
+
+<a id="tang-mengmeng"></a>
+
+### Tang Mengmeng
+
+- Entity ID: `love-live-superstar:tang-mengmeng`
+- Entity aliases:
+  - 唐萌萌 (ja, ORIGINAL_SCRIPT) — As printed in the accepted LLS_MENGMENG_CHARACTER_MONOGRAPH.md.
+
+#### Subject: Love Live! Superstar!! television anime
+
+- Analysis subject ID: `love-live-superstar:tang-mengmeng@television-anime`
+- Series: `love-live-superstar`
+- Continuity: `love-live-superstar-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model and relationship section for Tang Mengmeng across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
+- Reviewed current evidence:
+  - [`television-model` — Tang Mengmeng individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_MENGMENG_RECONSTRUCTION.md)
+  - [`television-monograph` — Tang Mengmeng character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_MENGMENG_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Tang Mengmeng section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#tang-mengmeng)
 
 <a id="wakana-shiki"></a>
 
@@ -298,15 +580,20 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
 - Analysis subject ID: `love-live-superstar:wakana-shiki@television-anime`
 - Series: `love-live-superstar`
 - Continuity: `love-live-superstar-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `s3e03-episode-addendum`: ANIME EPISODE: Scoped S3E03 close reading of Wakana Shiki as the proposed center in the accepted episode addendum: her reading of the children by the statue, the invitation and her question whether Mei really thinks she should be center, the collapse under the stage light, the drone diversion and the refusal message, her correction from dislike to inability and her fear of causing trouble, Mei's offer and the hand exchange in the lab, the wing, and the Special Color performance with its distribution of attention (with the counter-reading that the group gave her a conventional star turn); it covers S3E03 only.; continuity `love-live-superstar-television-anime`
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model, relationship section and specialist synthesis for Wakana Shiki across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
   - `v2-tv-through-s3e08`: ANIME EPISODE: Substantial distributed analysis in the accepted V2 ledgers from Wakana Shiki's first dated state record at S2E01 through the S3E12 boundary, the final television episode, routed from the accepted television episode readings; it covers the episodes where the subject is present rather than every episode.; continuity `love-live-superstar-television-anime`
 - Reviewed current evidence:
   - [`s3e03-episode-addendum` — Wakana Shiki's invitation to be center, refusal and first center performance in the accepted S3E03 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E03_GPT_AUDIT_RECONCILIATION_V2_4.md)
+  - [`television-model` — Wakana Shiki individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_SHIKI_RECONSTRUCTION.md)
+  - [`television-monograph` — Wakana Shiki character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_SHIKI_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Wakana Shiki section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#wakana-shiki)
+  - [`television-specialist-synthesis` — Kinako, Mei, Shiki and Natsumi: entry and belonging study (television specialist synthesis)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/04_SECOND_GENERATION_KINAKO_MEI_SHIKI_NATSUMI_ENTRY_AND_BELONGING.md)
   - [`v2-behavior-decision-ledger` — Wakana Shiki LLS-BHV-SHIKI-* records in the V2 character behavior and decision ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`v2-character-state-ledger` — Wakana Shiki dated state records (S2E01 onward) in the V2 character state ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`v2-relationship-matrix` — Wakana Shiki directional states in the V2 relationship conditioning matrix](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_RELATIONSHIP_CONDITIONING_MATRIX.md) — **active provisional authority**
@@ -325,7 +612,7 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
 - Analysis subject ID: `love-live-superstar:wien-margarete@television-anime`
 - Series: `love-live-superstar`
 - Continuity: `love-live-superstar-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
@@ -340,6 +627,7 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
   - `s3e10-episode-addendum`: ANIME EPISODE: Scoped S3E10 close reading of Wien Margarete: daily work as the answer to a missing ability, the refused proposal of the student council presidency and the plan to return to Vienna (E259), the recommendation of Kinako and the reason that she might listen to her (E270–273), the weak and clear first-person sounds and きな子先輩, the returning S3E09 request voiced by Kinako and Natsumi, and calling Kinako her senior while reporting she wanted to help (E280–281, D037–041,106–109), with her place in the Tokyo performance; it covers S3E10 only.; continuity `love-live-superstar-television-anime`
   - `s3e11-episode-addendum`: ANIME EPISODE: Scoped S3E11 close reading of Wien Margarete: the first objection made persuasive by Aria's summons and the dishes, the question about coming all that way by train (E159–169), widening eyes at Tomari's quiet disclosure and the invocation of duty, the statement 決めたの concluded before the hypothetical call from Vienna, 一員であり続ける as a change to what Tomari offered (E177, E258), coming to answer in person after telling Kanon, the rooftop wondering about the new Liella!, pleasure in the trio and the possible wish to be free of a Vienna standard, with motives left unapportioned (D026–031,049–053,112–114,126–129,180); it covers S3E11 only.; continuity `love-live-superstar-television-anime`
   - `s3e12-episode-addendum`: ANIME EPISODE: Scoped S3E12 close reading of Wien Margarete: information on room and board from her sister, taking up Kanon's broken-off 何かあったら almost word for word, arriving with no acquaintances and giving herself as evidence, and the space before かのんなら (E1–78, D001–011), the clipped pencil and arrows on her page (F62), the folded arms and spare time of her explanation for attending and Mei's look at her eyes (E317–400), receiving Kanon's request after the ribbon has changed hands and 言われなくたって trailing off (E461–494, D069–075), and disputing the possibility of giving up at the gate (E495–539); it covers S3E12 only.; continuity `love-live-superstar-television-anime`
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model, relationship section and specialist synthesis for Wien Margarete across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
   - `v2-tv-through-s3e08`: ANIME EPISODE: Substantial distributed analysis in the accepted V2 ledgers from Wien Margarete's first dated state record at S2E03 through the S3E12 boundary, the final television episode, routed from the accepted television episode readings; it covers the episodes where the subject is present rather than every episode.; continuity `love-live-superstar-television-anime`
 - Reviewed current evidence:
   - [`s2-checkpoint-audit-delta-margarete` — Wien Margarete section (“Margarete hears a different question”) in the accepted Season 2 checkpoint audit and reconciliation delta](../../series/love-live-superstar/03%20Season%20Checkpoints/LLS_SEASON2_GPT_AUDIT_RECONCILIATION_DELTA_V2_4.md#margarete-hears-a-different-question)
@@ -352,10 +640,38 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
   - [`s3e10-episode-addendum` — Wien Margarete turning what she cannot do into the next day's work, declining the presidency Kinako offers as a first-year planning to return to Vienna, recommending Kinako because she could listen to her, the recalled S3E09 request for correction, calling Kinako her senior and wanting to do something for her, and the Tokyo hand taken from Sumire in the accepted S3E10 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E10_GPT_AUDIT_RECONCILIATION_V2_4.md)
   - [`s3e11-episode-addendum` — Wien Margarete's objection from the work at the café, hearing Tomari's appeal, the duty to return, the decision 決めたの to stay at Yuigaoka as a member, 一員であり続ける against Tomari's promise, refusing a hypothetical call from Vienna, delivering the answer in person after telling Kanon, and the motives the addendum leaves unapportioned in the accepted S3E11 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E11_GPT_AUDIT_RECONCILIATION_V2_4.md)
   - [`s3e12-episode-addendum` — Wien Margarete's answer to Kanon's fear of going alone, taking up the circumstances almost word for word and offering herself as evidence, the personal page with the goal of three wins, her explanation for attending with folded arms under strain when Mei looks at her eyes, and 言われなくたって with both intention and irritation when Kanon asks her to look after Liella! in the accepted S3E12 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E12_GPT_AUDIT_RECONCILIATION_V2_4.md)
+  - [`television-model` — Wien Margarete individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_WIEN_RECONSTRUCTION.md)
+  - [`television-monograph` — Wien Margarete character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_WIEN_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Wien Margarete section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#wien-margarete)
+  - [`television-specialist-synthesis` — Tomari and Margarete: succession, rivalry and inheritance study (television specialist synthesis)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/05_THIRD_GENERATION_TOMARI_WIEN_SUCCESSION_RIVALRY_AND_INHERITANCE.md)
   - [`v2-behavior-decision-ledger` — Wien Margarete LLS-BHV-WIEN-* records in the V2 character behavior and decision ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`v2-character-state-ledger` — Wien Margarete dated state records (S2E03 onward) in the V2 character state ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`v2-relationship-matrix` — Wien Margarete directional states in the V2 relationship conditioning matrix](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_RELATIONSHIP_CONDITIONING_MATRIX.md) — **active provisional authority**
   - [`v2-voice-model-ledger` — Wien Margarete voice and register sections in the V2 character voice model ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_VOICE_MODEL_LEDGER.md) — **active provisional authority**
+
+<a id="yae"></a>
+
+### Yae
+
+- Entity ID: `love-live-superstar:yae`
+- Entity aliases:
+  - ヤエ (ja, ORIGINAL_SCRIPT) — As printed in the accepted LLS_YAE_CHARACTER_MONOGRAPH.md.
+
+#### Subject: Love Live! Superstar!! television anime
+
+- Analysis subject ID: `love-live-superstar:yae@television-anime`
+- Series: `love-live-superstar`
+- Continuity: `love-live-superstar-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model and relationship section for Yae across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
+- Reviewed current evidence:
+  - [`television-model` — Yae individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_YAE_RECONSTRUCTION.md)
+  - [`television-monograph` — Yae character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_YAE_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Yae section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#yae)
 
 <a id="yoneme-mei"></a>
 
@@ -370,18 +686,48 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
 - Analysis subject ID: `love-live-superstar:yoneme-mei@television-anime`
 - Series: `love-live-superstar`
 - Continuity: `love-live-superstar-television-anime`
-- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
   - `s3e03-episode-addendum`: ANIME EPISODE: Scoped S3E03 close reading of Yoneme Mei in the accepted episode addendum: her proposals for Shiki's shows, the music and lyrics commission and her agreement made contingent on Shiki, the bedroom conversation, her step from Shiki's color to Shiki's song, the offer to lead together rather than for Shiki, and the wing exchange in which being able to cheer for Shiki is itself support; it covers S3E03 only.; continuity `love-live-superstar-television-anime`
   - `s3e08-episode-addendum`: ANIME EPISODE: Scoped S3E08 close reading of Yoneme Mei: the nomination that leaves her clinging to Natsumi (E105–115), bringing Liella!'s rule that the losing side grants one request, putting it in positive terms and clenching her hands over winning it (E131–144), conceding Wien's song sounds cool before the apology, the bow and the tentative objection (E144–156), the claim that Love Live! music needs love of school idols, trying again tomorrow and what Sumire would say (E177–191), wanting the song to excite both groups at Tomari's desk (E227–250), her fists and question about tears (E276–279), the jellyfish swimming alone (E286–293), and the presidency remark; it covers S3E08 only.; continuity `love-live-superstar-television-anime`
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model, relationship section and specialist synthesis for Yoneme Mei across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
   - `v2-tv-through-s3e08`: ANIME EPISODE: Substantial distributed analysis in the accepted V2 ledgers from Yoneme Mei's first dated state record at S2E01 through the S3E12 boundary, the final television episode, routed from the accepted television episode readings; it covers the episodes where the subject is present rather than every episode.; continuity `love-live-superstar-television-anime`
 - Reviewed current evidence:
   - [`s3e03-episode-addendum` — Yoneme Mei's support of Shiki, writing commission and offer to lead with her in the accepted S3E03 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E03_GPT_AUDIT_RECONCILIATION_V2_4.md)
   - [`s3e08-episode-addendum` — Yoneme Mei's nomination of Natsumi, the losing side's request rule and her wish to win it, her apologetic objection to Wien's example song with the view that Love Live! music needs love of school idols, and her wish for a song that excites both groups in the accepted S3E08 episode audit and reconciliation addendum](../../series/love-live-superstar/04%20Retrospective%20Music%20and%20Performance/episode_addenda/LLS_S3E08_GPT_AUDIT_RECONCILIATION_V2_4.md)
+  - [`television-model` — Yoneme Mei individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_MEI_RECONSTRUCTION.md)
+  - [`television-monograph` — Yoneme Mei character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_MEI_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Yoneme Mei section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#yoneme-mei)
+  - [`television-specialist-synthesis` — Kinako, Mei, Shiki and Natsumi: entry and belonging study (television specialist synthesis)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/04_SECOND_GENERATION_KINAKO_MEI_SHIKI_NATSUMI_ENTRY_AND_BELONGING.md)
   - [`v2-behavior-decision-ledger` — Yoneme Mei LLS-BHV-MEI-* records in the V2 character behavior and decision ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_BEHAVIOR_AND_DECISION_LEDGER.md) — **active provisional authority**
   - [`v2-character-state-ledger` — Yoneme Mei dated state records (S2E01 onward) in the V2 character state ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_STATE_LEDGER.md) — **active provisional authority**
   - [`v2-relationship-matrix` — Yoneme Mei directional states in the V2 relationship conditioning matrix](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_RELATIONSHIP_CONDITIONING_MATRIX.md) — **active provisional authority**
   - [`v2-voice-model-ledger` — Yoneme Mei voice and register sections in the V2 character voice model ledger](../../series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_CHARACTER_VOICE_MODEL_LEDGER.md) — **active provisional authority**
+
+<a id="yuigaoka-chair"></a>
+
+### Yuigaoka chair
+
+- Entity ID: `love-live-superstar:yuigaoka-chair`
+- Entity aliases:
+  - Headmistress (en, ALTERNATIVE) — Older English label recorded by the project for the same person.
+  - 理事長 (ja, ALTERNATIVE) — Title used in place of a personal name, which remains unknown. As printed in the accepted LLS_HEADMISTRESS_CHARACTER_MONOGRAPH.md.
+
+#### Subject: Love Live! Superstar!! television anime
+
+- Analysis subject ID: `love-live-superstar:yuigaoka-chair@television-anime`
+- Series: `love-live-superstar`
+- Continuity: `love-live-superstar-television-anime`
+- Inclusion basis: `DEDICATED`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `television-edition-s1e01-s3e12`: ANIME EPISODE: Retrospective portrait, use model and relationship section for Yuigaoka chair across Japanese television S1E01-S3E12, the final episode; it covers the episodes where the subject is present rather than every episode. Other continuities and supplements are excluded.; continuity `love-live-superstar-television-anime`
+- Reviewed current evidence:
+  - [`television-model` — Yuigaoka chair individual reconstruction model, including its voice section](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_HEADMISTRESS_RECONSTRUCTION.md)
+  - [`television-monograph` — Yuigaoka chair character monograph (reconciled television edition)](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_HEADMISTRESS_CHARACTER_MONOGRAPH.md)
+  - [`television-relationship-study` — Yuigaoka chair section of the shared study of relationships and behavior](../../series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#yuigaokas-chair--%E7%90%86%E4%BA%8B%E9%95%B7)
