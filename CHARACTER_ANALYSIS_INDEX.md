@@ -63,7 +63,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`silent-witch`](characters/index/silent-witch.md) | 19 |
 | [`solo-leveling`](characters/index/solo-leveling.md) | 5 |
 | [`sound-euphonium`](characters/index/sound-euphonium.md) | 5 |
-| [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 3 |
+| [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 8 |
 | [`the-idolmaster`](characters/index/the-idolmaster.md) | 38 |
 | [`three-days-of-happiness`](characters/index/three-days-of-happiness.md) | 5 |
 | [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 14 |
@@ -128,6 +128,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Annerose von Grünewald](characters/index/legend-of-the-galactic-heroes.md#annerose-von-grunewald) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:annerose-von-grunewald@original-novels` | Annerose von Müsel |
 | [Annette Penrose](characters/index/86-eighty-six.md#annette-penrose) | 86 - Eighty-Six original light novels | `86-eighty-six:annette-penrose@original-light-novels` | アンリエッタ・ペンローズ |
 | [Anri](characters/index/birdie-wing.md#anri) | Birdie Wing television anime | `birdie-wing:anri@television-anime` | アンリ |
+| [Anshi](characters/index/the-apothecary-diaries.md#anshi) | Japanese light novels | `the-apothecary-diaries:anshi@japanese-light-novels` | Anshi; 安氏; アンシ |
 | [Aoi Amawashi](characters/index/birdie-wing.md#aoi-amawashi) | Birdie Wing television anime | `birdie-wing:aoi-amawashi@television-anime` | ALTHEA; 天鷲 葵 |
 | [Aoi Nadeshiko](characters/index/the-idolmaster.md#aoi-nadeshiko) | Gakuen Idolmaster mobile-game V2 character monograph | `the-idolmaster:aoi-nadeshiko@mobile-game` | 藍井撫子 |
 | [Aoyama Yuga](characters/index/my-hero-academia.md#aoyama-yuga) | My Hero Academia manga | `my-hero-academia:aoyama-yuga@manga` | — |
@@ -294,6 +295,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Fyodor Patrichev](characters/index/legend-of-the-galactic-heroes.md#fyodor-patrichev) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:fyodor-patrichev@original-novels` | — |
 | [Gagari Mimi](characters/index/kimishinu.md#gagari-mimi) | KimiShinu manga through Volume 9 and side stories | `kimishinu:gagari-mimi@manga-v09-side-stories` | ガガリ・ミミ |
 | [Gaibil](characters/index/konosuba.md#gaibil) | Original light-novel continuity, bounded expanded cohort | `konosuba:gaibil@original-light-novel` | ガイビル |
+| [Gaoshun](characters/index/the-apothecary-diaries.md#gaoshun) | Japanese light novels | `the-apothecary-diaries:gaoshun@japanese-light-novels` | Gaoshun; 高順; ガオシュン |
 | [Garfiel Tinsel](characters/index/re-zero.md#garfiel-tinsel) | Re:Zero main light novel | `re-zero:garfiel-tinsel@light-novel` | ガーフィール・ティンゼル |
 | [Garou](characters/index/one-punch-man.md#garou) | One Punch Man manga | `one-punch-man:garou@manga` | — |
 | [Gazef Stronoff](characters/index/overlord.md#gazef-stronoff) | Japanese light novels | `overlord:gazef-stronoff@japanese-light-novels` | ガゼフ・ストロノーフ |
@@ -526,6 +528,8 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Levi](characters/index/konosuba.md#levi) | Original light-novel continuity, bounded character study | `konosuba:levi@original-light-novel` | Revi; レヴィ |
 | [Levi Ackerman](characters/index/attack-on-titan.md#levi-ackerman) | Attack on Titan manga | `attack-on-titan:levi-ackerman@manga` | — |
 | [Lia](characters/index/konosuba.md#lia) | Fantastic Days novelization, bounded character study | `konosuba:lia@fantastic-days-novelization` | リア |
+| [Lihaku](characters/index/the-apothecary-diaries.md#lihaku) | Japanese light novels | `the-apothecary-diaries:lihaku@japanese-light-novels` | Lihaku; 李白; リハク |
+| [Lihua](characters/index/the-apothecary-diaries.md#lihua) | Japanese light novels | `the-apothecary-diaries:lihua@japanese-light-novels` | Lihua; 梨花; リファ |
 | [Liliana Masquerade](characters/index/re-zero.md#liliana-masquerade) | Re:Zero main light novel | `re-zero:liliana-masquerade@light-novel` | — |
 | [Liliantine](characters/index/konosuba.md#liliantine) | Original light-novel continuity, scoped cohort monograph | `konosuba:liliantine@original-light-novel` | リリアンティーヌ |
 | [Lily Lipman](characters/index/birdie-wing.md#lily-lipman) | Birdie Wing television anime | `birdie-wing:lily-lipman@television-anime` | Lily Clara; リリィ・リップマン |
@@ -543,6 +547,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Lucy](characters/index/konosuba.md#lucy) | Original light-novel continuity, bounded expanded cohort | `konosuba:lucy@original-light-novel` | ルーシー |
 | [Luna](characters/index/konosuba.md#luna) | Original light-novel continuity, bounded character study | `konosuba:luna@original-light-novel` | ルナ |
 | [Luo Li](characters/index/to-be-hero-x.md#luo-li) | To Be Hero X animated series | `to-be-hero-x:luo-li@animated-series` | — |
+| [Luomen](characters/index/the-apothecary-diaries.md#luomen) | Japanese light novels | `the-apothecary-diaries:luomen@japanese-light-novels` | Luomen; 羅門; ルォメン |
 | [Lutz](characters/index/ascendance-of-a-bookworm.md#lutz) | Ascendance of a Bookworm light novel | `ascendance-of-a-bookworm:lutz@light-novel` | — |
 | [Luuk Herssen](characters/index/wuthering-waves.md#luuk-herssen) | Wuthering Waves game | `wuthering-waves:luuk-herssen@game` | — |
 | [Lynae](characters/index/wuthering-waves.md#lynae) | Wuthering Waves game — playable Lynae | `wuthering-waves:lynae@game` | — |
