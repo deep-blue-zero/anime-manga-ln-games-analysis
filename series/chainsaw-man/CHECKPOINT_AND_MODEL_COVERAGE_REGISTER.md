@@ -2,14 +2,14 @@
 title: "Chainsaw Man — Checkpoint and Model Coverage Register"
 artifact_id: CM_CHECKPOINT_REGISTER
 artifact_type: checkpoint_model_coverage_register
-version: "1.4"
+version: "1.5"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "C0/C1 gate acceptance, verified capability/topology configuration, and CM-RUN-20261226-V01-V24 progress through closed V02"
-source_boundary: "Byte-verified Japanese main manga V01–V24 (CM-WV-0001 to CM-WV-0024); V01–V02 admitted and closed; V03–V24 authorized, unadmitted"
+authority_scope: "C0/C1 gate acceptance, verified capability/topology configuration, and CM-RUN-20261226-V01-V24 progress through closed V03"
+source_boundary: "Byte-verified Japanese main manga V01–V24 (CM-WV-0001 to CM-WV-0024); V01–V03 admitted and closed; V04–V24 authorized, unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
 ---
@@ -52,7 +52,7 @@ Follow the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALY
 |---|---|---|
 | C0 foundation | **ACCEPTED (2026-12-26, `CM-GR-0001`)** | Independent review confirmed all sixteen initiation duties, synopsis & monograph contracts, topology §4.1 setup, and five operational registers; no rebuild required |
 | C1 admission | **PASSED / OPEN (2026-12-26, `CM-GR-0002`)** | 24 witnesses byte/CRC/spine locked (`CM-WV-0001`–`CM-WV-0024`), `STILL_IMAGE` verified across four isolated `Gemini Neon (XHigh)` subagent contexts, owner `continuous_sequential` authorization `V01`–`V24` recorded (`CM-RUN-20261226-V01-V24`), `SEQUENTIAL_ANALYSIS_LOCK = OPEN` |
-| C2 sequential | IN_PROGRESS (2/24 closed; committed high-water mark `V02`; next `V03`) | Full inspected page/reading transactions (`V01`–`V24`) |
+| C2 sequential | IN_PROGRESS (3/24 closed; committed high-water mark `V03`; next `V04`) | Full inspected page/reading transactions (`V01`–`V24`) |
 | C3 longitudinal | NOT_STARTED (cadence `<= 4` volumes, shortened on evidence triggers) | State/knowledge/relationship/causal/form reconciliation (`checkpoints/CM_CPnn.md`) |
 | C4 claims | NOT_STARTED | Retrieval, counterreadings and propagated revisions |
 | C5 role readiness | NOT_STARTED | Context and specialist gap audit (`CM-RG` / `CM-MC`) |
@@ -75,7 +75,7 @@ Follow the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALY
 |---|---|---|
 | CM-DEP-A001 | `CM-SG-001` resolved (2026-12-26); `CM-SG-002` progressive at frontier | PARTIALLY_RESOLVED / OPEN_AT_FRONTIER; immutable byte/spine locks verified for `V01`–`V24`, while chapter/component/readability verification remains mandatory per volume |
 | CM-DEP-A002 | `CM-SG-003` bounded for `V01`–`V24`; `CM-SG-004` retained exclusion | BOUNDED; numeric order `V01`–`V24` verified with zero arc/ending assumption; adaptations/translations/other works excluded |
-| CM-DEP-A003 | Narrative/ordinary/relational/voice coverage active (`2/24` volumes closed: `V01`–`V02`) | IN_PROGRESS; staged evidence accumulating toward first longitudinal checkpoint (`CM_CP01` stays on schedule at `V04` per `CM-TX-0002` `STAY_ON_SCHEDULE` ruling) |
+| CM-DEP-A003 | Narrative/ordinary/relational/voice coverage active (`3/24` volumes closed: `V01`–`V03`) | IN_PROGRESS; staged evidence accumulating toward first longitudinal checkpoint (`CM_CP01` stays on schedule at `V04` per `CM-TX-0003` `STAY_ON_SCHEDULE` ruling; Himeno death & Division 4 ambush flagged) |
 
 Append actual outcomes with their source boundary; never fabricate hashes, review, model settings or authorization. Preserve earlier holds when resolved. Git/workflow receipts own volatile publication information.
 
@@ -85,6 +85,7 @@ Append actual outcomes with their source boundary; never fabricate hashes, revie
 | CM-INT-H002 | 2026-12-26 | Passed C0 foundation review (`CM-GR-0001`) and C1 witness/capability/authorization gate (`CM-GR-0002`) | Opened `SEQUENTIAL_ANALYSIS_LOCK = OPEN` for `CM-RUN-20261226-V01-V24` (`V01`–`V24` `continuous_sequential`, high-water mark `NONE`, next `V01`) |
 | CM-INT-H003 | 2026-12-26 | Closed atomic sequential volume transaction `CM-TX-0001` (`CM-JP-V01` / `CM-WV-0001`) | Accepted [V01 reading](readings/CM_JP_V01_READING.md), synchronized all 5 registers (`CM-SH-003`, `CM-ST-H002`, `CM-VH-002`, `CM-EH-002`), advanced high-water mark to `V01`, next `V02` |
 | CM-INT-H004 | 2026-12-26 | Closed atomic sequential volume transaction `CM-TX-0002` (`CM-JP-V02` / `CM-WV-0002`) | Accepted [V02 reading](readings/CM_JP_V02_READING.md), synchronized all 5 registers (`CM-SH-004`, `CM-ST-H003`, `CM-VH-003`, `CM-EH-003`), retained `CM_CP01` on schedule at `V04`, advanced high-water mark to `V02`, next `V03` |
+| CM-INT-H005 | 2026-12-26 | Closed atomic sequential volume transaction `CM-TX-0003` (`CM-JP-V03` / `CM-WV-0003`) | Accepted [V03 reading](readings/CM_JP_V03_READING.md), synchronized all 5 registers (`CM-SH-005`, `CM-ST-H004`, `CM-VH-004`, `CM-EH-004`), retained `CM_CP01` on schedule at `V04` (flagging Himeno death & Division 4 ambush), advanced high-water mark to `V03`, next `V04` |
 
 ## Sequential Volume Transactions (`CM-TX`)
 
@@ -135,3 +136,25 @@ Append actual outcomes with their source boundary; never fabricate hashes, revie
   - `F-08` (`OBSERVATION_NOTE`): **`STAY_ON_SCHEDULE`** — retain `CM_CP01` at Volume 04 exit.
 - **§15.6 Bounded Editorial Audit & Locator Retrieval Test:** Anti-contamination gate `PASS` (`0` pretraining leaks); §15.9 voice `PASS` (`0` analyst first-person hits); §15.8 parenthetical glosses `PASS` (`0` errors, `0` warnings); §15.2 name/script/ruby/Latin table `PASS`; `15` contested Turn 2 `2x` crops + deterministic range/exclusion check: `100% PASS`.
 - **Completion Decision:** **`ACCEPTED_AT_BOUNDARY`** (`V02` closed atomically; next permitted operation: `V03`).
+
+### `CM-TX-0003` — `CM-JP-V03` (`CM-WV-0003`) Atomic Closeout (2026-12-26)
+
+- **Authorization & Boundary:** `CM-RUN-20261226-V01-V24` (`continuous_sequential`, `V01`–`V24`), entering high-water mark `V02` → exiting high-water mark **`V03`** (`next_permitted_operation: V04`).
+- **Witness & Coverage Receipt:** `CM-WV-0003` (「チェンソーマン 3」 (“Chainsaw Man 3”), SHA-256 `bd67c2181470097104929a4958323754d1d947868f70c7bfe23238289e62fdfd`, `41,378,051` B, `199` spine occurrences, `p.visible = iNNNN`). `197/197` (`100%`) admitted occurrences inspected directly (`STILL_IMAGE`, `MediaResolution: "high"` + `31` Turn 1 `2x` crops + `22` Turn 2 contested pixel reinspections); `i0192`–`i0193` unrelated August 2019 Jump Comics ads physically quarantined as `EXCLUDED`; `i0186`–`i0191` & `i0197` (`POST_FREEZE_PARATEXT`) inspected strictly after `CM-FREEZE-V03-EXIT` (`i0185`). Three sequential intra-volume freezes preserved (`CM-FREEZE-V03-CH19` `i0065`, `CH22` `i0125`, `EXIT` `i0185`); `PRETRAINING_FAMILIARITY_QUARANTINED` disclosed.
+- **Canonical Output & Synchronized Five-Register Deltas:**
+  - Full Reading: [readings/CM_JP_V03_READING.md](readings/CM_JP_V03_READING.md) (`v1.0`, `artifact_type: deep_reading`, `128,996` chars)
+  - `SOURCE_AND_PAGE_REGISTER.md` (`v1.4`): `CM-WV-0003` → `ADMITTED` / `ACCEPTED_AT_BOUNDARY`, `CM-COMP-0013`–`0018`, `CM-PG-0036`–`0054`, `CM-SD-0005`–`0007`, `CM-SH-005`
+  - `STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md` (`v1.3`): returning subject & preserved `CM-REL-0001`–`0040` updates + `CM-S-0034`–`0046`, `CM-K-0021`–`0032`, `CM-A-0018`–`0029`, `CM-REL-0041`–`0066` (`13` new paired dyads), `CM-O-0018`–`0027`, `CM-I-0015`–`0024`, `CM-ST-H004`
+  - `VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md` (`v1.3`): `CM-V-0002.v3` + `CM-V-0016`–`0022`, `CM-L-0016`–`0023`, `CM-F-0010`–`0014`, `CM-X-0012`–`0016`, `CM-VD-0013`–`0020`, `CM-VH-004`
+  - `EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md` (`v1.3`): `CM-E-0023`–`0034`, `CM-R-0010`–`0018` (`CM-C-0003.v3`–`0013.v2`), `CM-C-0017.v1`–`0023.v1`, `CM-D-0001, 0003`–`0010`, `CM-FC-0005`–`0012`, `CM-EH-004`
+  - `CHECKPOINT_AND_MODEL_COVERAGE_REGISTER.md` (`v1.5`): `CM-TX-0003`, `CM-INT-H005`
+- **Multi-Agent Participation (Six Isolated Contexts Requested at `Gemini Neon (XHigh)`; model ID unexposed to subagents):** Quarantined Source Custodian; Principal Manga Reader (Turn 1 `197/197` + Turn 2 `22`-page pixel reinspection & reconciliation); Independent Specialist Lane A (Character/State/Relationships/Ordinary-Life); Independent Specialist Lane B (Visual Form/Spreads/Black-Margin/SFX/Readability Debts); Independent Specialist Lane C (Japanese Voice/§15.2 Names/Devil & Institutional Mechanics); Independent Source-First Critical Reviewer (Turn 1 pre-draft diagnostic lock of 30 anchors + Turn 2 adversarial critique issuing `REMEDIATE_BEFORE_ACCEPTANCE` with Findings `F-01`–`F-09`).
+- **Adjudication & Remediation Summary (`F-01`–`F-09`):**
+  - `F-01` (`MAJOR_REVISION`): `ADOPTED_REMEDIATED` — locked all returning subject IDs to committed V01–V02 records (`CM-S-0013`, `0027`, `0028`), added contiguous `CM-S-0034`–`0046` enumeration table, preserved `CM-REL-0001`–`0040`, and indexed `CM-REL-0041`–`0066`.
+  - `F-02`–`F-05` (`MAJOR_REVISION`): `ADOPTED_REMEDIATED` — corrected `i0007` to Himeno's physical arm/elbow disarm, `i0032 / panel 7` to **six (`6`)** crosses (5 prior buddies + 6th projecting Aki), `i0132` to **seven (`7`)** floating `「パン」` (“*Pan*” — distant gunshot pop) gunshots, attributed `i0169 / panel 1` reinforced-suit line explicitly to `CM-S-0045` and `i0080 / panel 5` `早(はや)パイ` (“Haya-pai”) to Himeno.
+  - `F-06` (`CRITICAL_HOLD` Guardrail): `ENFORCED` — rejected Lanes A & B's unattested post-V03 fan taxonomy for merged weapon-beings, Lane A's five returning-ID collisions (`0007, 0023, 0026, 0027, 0029`) & `i0169` speaker error, and Lane C's misdescriptions of Pochita spacers `i0126` & `i0186`.
+  - `F-07` & `F-08` (`MINOR_REFINEMENT` & `MAJOR_REVISION`): `ADOPTED_REMEDIATED` — applied all 8 pixel-verified kana/SFX fixes (`よお`, dual-ellipsis sutra, `ガブ`/`ゴクン` sonic rhyme, `ングング`/`ングン`, `シャイイイ`, `フオ`, `バサァ`, `フッ`), locked `完(か)〜治(んち)!!` & `テメえら`, integrated `i0150` dual-border breach + `i0163`/`i0183` breaches, `CM-V-0002.v3`, `i0062`/`i0090` ellipsis-bar binary, `i0055`/`i0133` rack-focus masking, `i0151` `[?]ッ` debt, Makima's `i0100` hiragana slip, drunk Himeno's `-ちょる`, `永` kanji link, `打(う)て` nail-hammering double meaning, `COFFEE DOU[TOL/VOL]`, Aki's hidden crying (`i0173`), dual-cause restraint, `i0035 / panel 1` tail ambiguity, and five additional `CM-REL` dyads.
+  - `F-09` (`MAJOR_REVISION`): `ADOPTED_REMEDIATED` — normalized raw YAML to `version: "1.0"`, removed `[Turn 1 Draft]` from H1, finalized Section 13.3, and ensured 100% of verbatim `「…」` quotations carry immediate parenthetical English translations (`0` errors, `0` warnings on `verify_cm_unit.py --vol 3 --strict-warnings`).
+- **§15.6 Bounded Editorial Audit & Locator Retrieval Test:** Anti-contamination gate `PASS` (`0` pretraining leaks); §15.9 voice `PASS` (`0` analyst first-person hits); §15.8 parenthetical glosses `PASS` (`0` errors, `0` warnings); §15.2 name/script/ruby/Latin table `PASS`; `22` contested Turn 2 `2x` crops + deterministic range/exclusion check: `100% PASS`.
+- **Checkpoint Ruling:** **`STAY_ON_SCHEDULE`** — retain baseline **`CM_CP01` at Volume 04 exit** (flagging Himeno's confirmed death `i0180` and the Division 4 ambush for full post-ambush consolidation in V04).
+- **Completion Decision:** **`ACCEPTED_AT_BOUNDARY`** (`V03` closed atomically; next permitted operation: `V04`).

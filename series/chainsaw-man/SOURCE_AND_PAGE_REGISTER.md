@@ -2,14 +2,14 @@
 title: "Chainsaw Man — Source and Page Register"
 artifact_id: CM_SOURCE_REGISTER
 artifact_type: source_page_register
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Byte-verified Japanese main-manga inventory V01–V24, deterministic v1.0 spine maps, and V01–V02 admitted page/component closure"
-source_boundary: "Byte-verified Japanese main manga V01–V24 (CM-WV-0001 to CM-WV-0024); V01–V02 admitted and closed (394/394 admitted occurrences inspected; i0192–i0193 excluded in both); V03–V24 authorized, unadmitted"
+authority_scope: "Byte-verified Japanese main-manga inventory V01–V24, deterministic v1.0 spine maps, and V01–V03 admitted page/component closure"
+source_boundary: "Byte-verified Japanese main manga V01–V24 (CM-WV-0001 to CM-WV-0024); V01–V03 admitted and closed (591/591 admitted occurrences inspected; i0192–i0193 excluded in all three); V04–V24 authorized, unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
 ---
@@ -28,7 +28,7 @@ The governed *Chainsaw Man* evidence collection/custodian resolves public local 
 |---|---|---|---|---|---|---|
 | CM-JP-V01 | CM-WV-0001 | Japanese main V01 (`チェンソーマン 1`) | PRESENT_BYTES_VERIFIED | VERIFIED | ADMITTED | ACCEPTED_AT_BOUNDARY |
 | CM-JP-V02 | CM-WV-0002 | Japanese main V02 (`チェンソーマン 2`) | PRESENT_BYTES_VERIFIED | VERIFIED | ADMITTED | ACCEPTED_AT_BOUNDARY |
-| CM-JP-V03 | CM-WV-0003 | Japanese main V03 (`チェンソーマン 3`) | PRESENT_BYTES_VERIFIED | VERIFIED | AUTHORIZED_NOT_ADMITTED | NOT_STARTED |
+| CM-JP-V03 | CM-WV-0003 | Japanese main V03 (`チェンソーマン 3`) | PRESENT_BYTES_VERIFIED | VERIFIED | ADMITTED | ACCEPTED_AT_BOUNDARY |
 | CM-JP-V04 | CM-WV-0004 | Japanese main V04 (`チェンソーマン 4`) | PRESENT_BYTES_VERIFIED | VERIFIED | AUTHORIZED_NOT_ADMITTED | NOT_STARTED |
 | CM-JP-V05 | CM-WV-0005 | Japanese main V05 (`チェンソーマン 5`) | PRESENT_BYTES_VERIFIED | VERIFIED | AUTHORIZED_NOT_ADMITTED | NOT_STARTED |
 | CM-JP-V06 | CM-WV-0006 | Japanese main V06 (`チェンソーマン 6`) | PRESENT_BYTES_VERIFIED | VERIFIED | AUTHORIZED_NOT_ADMITTED | NOT_STARTED |
@@ -59,7 +59,7 @@ All 24 witnesses were hashed and ZIP-CRC/OPF verified on 2026-12-26 against the 
 |---|---|---|---:|---|---:|---:|---|---|---|
 | CM-WV-0001 | CM-JP-V01 | チェンソーマン 1 | 41,390,984 | `f2bc9f2da936ec787ec79c64032376417a0e631c036c592f0fa496ee1498ddd8` | 199 | 99 | 764x1200 | v1.0 | **ADMITTED & CLOSED (`V01`)**: `197/197` admitted occurrences inspected (`46` `2x` crops; `p.visible = iNNNN`); `i0192`–`i0193` ads excluded |
 | CM-WV-0002 | CM-JP-V02 | チェンソーマン 2 | 39,328,339 | `f303df5223460b80ac75048dae93e5abce50a60cf1de84a1ae82f7982d6e21bb` | 199 | 99 | 764x1200 | v1.0 | **ADMITTED & CLOSED (`V02`)**: `197/197` admitted occurrences inspected (`48` `2x` crops + `15` Turn 2 reinspections; `p.visible = iNNNN`); `i0192`–`i0193` ads excluded |
-| CM-WV-0003 | CM-JP-V03 | チェンソーマン 3 | 41,378,051 | `bd67c2181470097104929a4958323754d1d947868f70c7bfe23238289e62fdfd` | 199 | 99 | 764x1200 | v1.0 | Container verified; narrative `NOT_INSPECTED` |
+| CM-WV-0003 | CM-JP-V03 | チェンソーマン 3 | 41,378,051 | `bd67c2181470097104929a4958323754d1d947868f70c7bfe23238289e62fdfd` | 199 | 99 | 764x1200 | v1.0 | **ADMITTED & CLOSED (`V03`)**: `197/197` admitted occurrences inspected (`31` Turn 1 `2x` crops + `22` Turn 2 reinspections; `p.visible = iNNNN`); `i0192`–`i0193` ads excluded |
 | CM-WV-0004 | CM-JP-V04 | チェンソーマン 4 | 39,520,099 | `c2c102bdc3ab0b520dd3785ba95085d774b77a0071007c60bc9f84185c955a66` | 199 | 99 | 764x1200 | v1.0 | Container verified; narrative `NOT_INSPECTED` |
 | CM-WV-0005 | CM-JP-V05 | チェンソーマン 5 | 40,310,325 | `86c52d2c76879be11756170e7e0562c2c9019bcce3d3b08bd9062a88c5f4c469` | 207 | 103 | 764x1200 | v1.0 | Container verified; narrative `NOT_INSPECTED` |
 | CM-WV-0006 | CM-JP-V06 | チェンソーマン 6 | 44,452,525 | `9d8a367404672315d8309106e075afcfdf5d5daaaf09cf2f5422dc65d902be9a` | 199 | 99 | 764x1200 | v1.0 | Container verified; narrative `NOT_INSPECTED` |
@@ -122,6 +122,7 @@ The source custodian proposes corrections and one integrator updates this regist
 | CM-SH-002 | 2026-12-26 | Independent byte/CRC/OPF/spine verification (`CM-WV-0001`–`CM-WV-0024`) and `CM-WV-0001` non-narrative `STILL_IMAGE` probe | `CM-SG-001` resolved (`1,549,479,064` bytes, `4,714` spine occurrences locked); `CM-SG-002`–`004` bounded; all 24 witnesses `AUTHORIZED_NOT_ADMITTED` pending sequential admission starting at `V01` |
 | CM-SH-003 | 2026-12-26 | Closed `CM-JP-V01` (`CM-WV-0001`) full visual inspection (`CM-COMP-0001`–`0006`, `CM-PG-0001`–`0016`, `CM-SD-0001`) | `197/197` admitted occurrences visually inspected (`46` `2x` crops; `p.visible = iNNNN`, `offset = 0`); `i0192`–`i0193` publisher ads physically quarantined as `EXCLUDED`; `V01` advanced to `ADMITTED` / `ACCEPTED_AT_BOUNDARY` |
 | CM-SH-004 | 2026-12-26 | Closed `CM-JP-V02` (`CM-WV-0002`) full visual inspection (`CM-COMP-0007`–`0012`, `CM-PG-0017`–`0035`, `CM-SD-0002`–`0004`) | `197/197` admitted occurrences visually inspected (`48` `2x` crops + `15` Turn 2 pixel reinspections; `p.visible = iNNNN`, `offset = 0`); `i0192`–`i0193` May 2019 publisher ads physically quarantined as `EXCLUDED`; `i0188`–`i0191` & `i0197` inspected strictly post-`CM-FREEZE-V02-EXIT`; `V02` advanced to `ADMITTED` / `ACCEPTED_AT_BOUNDARY` |
+| CM-SH-005 | 2026-12-26 | Closed `CM-JP-V03` (`CM-WV-0003`) full visual inspection (`CM-COMP-0013`–`0018`, `CM-PG-0036`–`0054`, `CM-SD-0005`–`0007`) | `197/197` admitted occurrences visually inspected (`31` Turn 1 `2x` crops + `22` Turn 2 pixel reinspections; `p.visible = iNNNN`, `offset = 0`); `i0192`–`i0193` August 2019 publisher ads physically quarantined as `EXCLUDED`; `i0186`–`i0191` & `i0197` inspected strictly post-`CM-FREEZE-V03-EXIT`; `V03` advanced to `ADMITTED` / `ACCEPTED_AT_BOUNDARY` under `CM-TX-0003` |
 
 ## Admitted volume component, page-range, and discrepancy records
 
@@ -165,6 +166,9 @@ The source custodian proposes corrections and one integrator updates this regist
 | `CM-SD-0002` | `CM-JP-V02 / Ch.15 / i0147` | `DIGITAL_TONAL_CONVERSION` | Ch. 15 opens on a 21-page chapter structure (`+2` pp. over standard 19) due to full-page grayscale-converted reproduction of an originally color magazine splash (「喫茶鎖鋸」 (“Café Chainsaw”)); non-diegetic paratextual art, fully legible. |
 | `CM-SD-0003` | `CM-JP-V02 / Ch.9 / i0037` & `Ch.16 / i0169` | `LAYOUT_VARIANT` | Running header 「チェンソーマン [2]」 (“Chainsaw Man [2]”) is visible solely on `i0037` top-left (suppressed by panel bleeds elsewhere); Ch. 16 places its chapter title slug in the bottom margin beside folio `169`. Zero narrative impact. |
 | `CM-SD-0004` | `CM-JP-V02 / i0195` & `Ch.13–14 / i0124, i0127` | `COLOPHON_OMISSION_AND_ORTHOGRAPHIC_DELTA` | Digital colophon (`i0195`) omits ISBN and print month/day (printing 「2019年」 (“2019”) only and duplicating copyright `2019, 2019`); rooftop Latin hotel sign reads five-letter `HOTEL MORIN` while spoken Japanese reads 「森野(もりの)ホテル」 (“Morino Hotel”). Logged neutrally. |
+| `CM-SD-0005` | `CM-JP-V03 / Ch.24 / i0151` & `i0069`–`i0191` | `LAYOUT_VARIANT` | Running header 「チェンソーマン [3]」 (“Chainsaw Man [3]”) appears solely on `i0151` top-left; `14` outer-bottom folios appear across `i0069`–`i0191` confirming `p.visible = iNNNN` (`offset = 0`). Zero narrative divergence. |
+| `CM-SD-0006` | `CM-JP-V03 / Ch.22 / i0006, i0107, i0110, i0113` | `ORTHOGRAPHIC_VARIANT` | Official trademark spelling 「チュッパチャプス」 (“Chupa Chups”) is used in TOC (`i0006`) and Ch. 22 heading (`i0107`), whereas spoken dialogue by Himeno (`i0110`) and Makima (`i0113`) uses colloquial geminate 「チュッパチャップス」 (“Chupa Chups”). Preserved verbatim. |
+| `CM-SD-0007` | `CM-JP-V03 / i0195` & `i0192`–`i0193` | `COLOPHON_OMISSION_AND_EXCLUSION` | Digital colophon (`i0195`) omits ISBN and print month/day (「2019年」 (“2019”) only, duplicating copyright `2019, 2019`); `i0192`–`i0193` unrelated August 2019 Jump Comics ads physically excluded. |
 
 ### `CM-JP-V02` (`CM-WV-0002`) — `CM-COMP-0007`–`CM-COMP-0012`
 
@@ -200,3 +204,38 @@ The source custodian proposes corrections and one integrator updates this regist
 | `CM-PG-0033` | `CM-WV-0002` | `i0168` | unnumbered | Ch. 15–16 Pochita Spacer (Curled Asleep) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` (motif postscript) | [V02 reading](readings/CM_JP_V02_READING.md) |
 | `CM-PG-0034` | `CM-WV-0002` | `i0169`–`i0187` | `p.visible = iNNNN` (`i0169` bottom header) | Ch. 16 「はじめての味(あじ)」 (“First Taste”) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` | [V02 reading](readings/CM_JP_V02_READING.md) |
 | `CM-PG-0035` | `CM-WV-0002` | `i0188`–`i0191`, `i0194`–`i0199` (`i0192`–`i0193` `EXCLUDED`) | unnumbered | Post-Freeze Bonus Strips, Credits, Colophon, Jacket Flaps & Inner Boards | `ADMITTED_INSPECTED` (post-freeze) / `EXCLUDED` (`i0192`–`i0193`) | `REVIEWED_MATERIAL` (`i0188`–`i0191`, `i0194`–`i0195`, `i0197`); `NO_MATERIAL_ADDITION` (`i0196`, `i0198`–`i0199`); `EXCLUDED` (`i0192`–`i0193`) | [V02 reading](readings/CM_JP_V02_READING.md) |
+
+### `CM-JP-V03` (`CM-WV-0003`) — `CM-COMP-0013`–`CM-COMP-0018`
+
+| Comp ID | Witness ID | Spine Range | Count | Structural Class | Composition Description & Coverage Receipt |
+|---|---|---|---:|---|---|
+| `CM-COMP-0013` | `CM-WV-0003` | `i0001`–`i0006` | 6 | `COVER` / `FRONT_MATTER` / `TOC` | Front color Himeno cover (`i0001`), digital fiction notice (`i0002`), monochrome alley inner title plate (`i0003`), facing editorial `CHARACTERS`/`STORY` recap (`i0004`–`i0005`), and solid-black `CONTENTS` (`i0006`). `6/6` inspected (`MediaResolution: "high"`). |
+| `CM-COMP-0014` | `CM-WV-0003` | `i0007`–`i0185` (excl. inter-chapter spacers) | 171 | `MAIN_NARRATIVE` | Chapters 17–25 (`9 × 19` pp. uniform), containing four verified true double-page art spreads (`i0020`–`i0021`, `i0060`–`i0061`, `i0074`–`i0075`, `i0164`–`i0165`), three black-margin analepsis zones (`i0050`–`i0057`, `i0097`, `i0110`–`i0113`), and five margin-breaking non-crossing pages (`i0150, i0152, i0163, i0177, i0183`). `171/171` inspected sequentially RTL with 3 prospective freezes. |
+| `CM-COMP-0015` | `CM-WV-0003` | `i0026`, `i0046`, `i0066`, `i0086`, `i0106`, `i0126`, `i0146`, `i0166` | 8 | `INTER_CHAPTER_ART` | Eight white inter-chapter Pochita vignette spacers sustaining `CM-V-0014`'s paratextual motif-postscript grammar (`REVIEWED_MATERIAL`). `8/8` inspected. |
+| `CM-COMP-0016` | `CM-WV-0003` | `i0186`–`i0191`, `i0197` | 7 | `BONUS_OMAKE` / `AUTHOR_STATEMENT` + `SPINE_WRAP` (`POST_FREEZE_PARATEXT`) | Segregated in-volume extras inspected strictly post-`CM-FREEZE-V03-EXIT`: leaping Pochita spacer (`i0186`), 5-page omake 「パワーの事(こと)を知(し)ろう！」 (“Let's Get to Know Power!”) (`i0187`–`i0191`, strips `①`–`⑧`), and spine/jacket flaps with author comment 「ヘレディタリー大好き！」 (“I love *Hereditary*!”) and Himeno daisy rear fold-over (`i0197`). `7/7` inspected. |
+| `CM-COMP-0017` | `CM-WV-0003` | `i0192`–`i0193` | 2 | `ADVERTISEMENT` (`EXCLUDED`) | Unrelated August 2019 Jump Comics publisher advertisements physically quarantined outside the active frontier. `0/2` inspected (`EXCLUDED`). |
+| `CM-COMP-0018` | `CM-WV-0003` | `i0194`–`i0196`, `i0198`–`i0199` | 5 | `CREDITS` / `COLOPHON` / `BACK_COVER` / `SPINE_WRAP` | Editorial/design credits (`i0194`), JC DIGITAL colophon (`i0195`), JC DIGITAL endplate (`i0196`), and bare yellow-and-lavender inner board wraparound spread (`i0198`–`i0199`). `5/5` inspected. |
+
+### `CM-JP-V03` Mapped Page-Range Receipts (`CM-PG-0036`–`CM-PG-0054`)
+
+| Page-Range ID | Witness | Spine Span | Visible Folio Formula | Chapter / Unit | Admitted Status | Material Disposition | Full Reading |
+|---|---|---|---|---|---|---|---|
+| `CM-PG-0036` | `CM-WV-0003` | `i0001`–`i0006` | unnumbered | Front Cover, Notice, Inner Title Plate, `CHARACTERS`/`STORY` & `CONTENTS` | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` (`i0002` `NO_MATERIAL_ADDITION`) | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0037` | `CM-WV-0003` | `i0007`–`i0025` | `p.visible = iNNNN` | Ch. 17 「デンジを殺(ころ)せ」 (“Kill Denji”) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0038` | `CM-WV-0003` | `i0026` | unnumbered | Ch. 17–18 Pochita Spacer (Tilted Slide) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` (motif postscript) | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0039` | `CM-WV-0003` | `i0027`–`i0045` | `p.visible = iNNNN` | Ch. 18 「チェンソー VS(バーサス) 永(えい)遠(えん)」 (“Chainsaw VS Eternity”) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0040` | `CM-WV-0003` | `i0046` | unnumbered | Ch. 18–19 Pochita Spacer (Pit Eruption) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` (motif postscript) | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0041` | `CM-WV-0003` | `i0047`–`i0065` | `p.visible = iNNNN` | Ch. 19 「ノーベル賞(しょう)」 (“Nobel Prize”) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0042` | `CM-WV-0003` | `i0066` | unnumbered | Ch. 19–20 Pochita Spacer (Revving Saw) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` (motif postscript) | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0043` | `CM-WV-0003` | `i0067`–`i0085` | `p.visible = iNNNN` (`69`, `73` printed) | Ch. 20 「飲(の)み」 (“Drinking”) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0044` | `CM-WV-0003` | `i0086` | unnumbered | Ch. 20–21 Pochita Spacer (Banquet Plate) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` (motif postscript) | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0045` | `CM-WV-0003` | `i0087`–`i0105` | `p.visible = iNNNN` (`91` printed) | Ch. 21 「キスのお味(あじ)」 (“The Taste of a Kiss”) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0046` | `CM-WV-0003` | `i0106` | unnumbered | Ch. 21–22 Pochita Spacer (Vomit Cheeks) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` (motif postscript) | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0047` | `CM-WV-0003` | `i0107`–`i0125` | `p.visible = iNNNN` | Ch. 22 「チュッパチャプス コーラ味(あじ)」 (“Chupa Chups Cola Flavor”) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0048` | `CM-WV-0003` | `i0126` | unnumbered | Ch. 22–23 Pochita Spacer (Cola Lollipop) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` (motif postscript) | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0049` | `CM-WV-0003` | `i0127`–`i0145` | `p.visible = iNNNN` (`132`, `145` printed) | Ch. 23 「銃(じゅう)声(せい)」 (“Gunshots”) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0050` | `CM-WV-0003` | `i0146` | unnumbered | Ch. 23–24 Pochita Spacer (Forehead Bullet Impact) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` (motif postscript) | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0051` | `CM-WV-0003` | `i0147`–`i0165` | `p.visible = iNNNN` (`150, 152, 153, 155, 159, 162`; `i0151` header) | Ch. 24 「呪(のろ)い」 (“Curse”) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0052` | `CM-WV-0003` | `i0166` | unnumbered | Ch. 24–25 Pochita Spacer (Curse Nail Skewer) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` (motif postscript) | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0053` | `CM-WV-0003` | `i0167`–`i0185` | `p.visible = iNNNN` | Ch. 25 「ゴースト・ヘビ・チェンソー」 (“Ghost, Snake, Chainsaw”) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` | [V03 reading](readings/CM_JP_V03_READING.md) |
+| `CM-PG-0054` | `CM-WV-0003` | `i0186`–`i0191`, `i0194`–`i0199` (`i0192`–`i0193` `EXCLUDED`) | `187, 190, 191` printed on omake | Post-Freeze Bonus Omake, Credits, Colophon, Jacket Flaps & Inner Boards | `ADMITTED_INSPECTED` (post-freeze) / `EXCLUDED` (`i0192`–`i0193`) | `REVIEWED_MATERIAL` (`i0186`–`i0191`, `i0194`–`i0195`, `i0197`); `NO_MATERIAL_ADDITION` (`i0196`, `i0198`–`i0199`); `EXCLUDED` (`i0192`–`i0193`) | [V03 reading](readings/CM_JP_V03_READING.md) |
