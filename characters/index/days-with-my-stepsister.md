@@ -71,6 +71,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 
 - Entity ID: `days-with-my-stepsister:asamura-yuta`
 - Entity aliases:
+  - Yuuta Asamura (en, SPELLING) — Spelling in the description text of Yen Press's English light-novel Volume 1 listing (https://yenpress.com/titles/9781975372033-days-with-my-stepsister-vol-1-light-novel), read 2026-12-26 through a web-search excerpt; the page itself was not fetched.
   - 浅村悠太 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it (row GP-001).
   - Asamura Yuta (ja-latn, TRANSLITERATION) — Japanese name order, spelled as the project's deep readings spell it.
 
@@ -198,6 +199,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 
 - Entity ID: `days-with-my-stepsister:ayase-saki`
 - Entity aliases:
+  - Saki Ayase (en, SPELLING) — Spelling in the description text of Yen Press's English light-novel Volume 1 listing (https://yenpress.com/titles/9781975372033-days-with-my-stepsister-vol-1-light-novel), read 2026-12-26 through a web-search excerpt; the page itself was not fetched.
   - 綾瀬沙季 (ja, ORIGINAL_SCRIPT) — Name as the project's ledger records it (row GP-002).
   - Ayase Saki (ja-latn, TRANSLITERATION) — Japanese name order, spelled as the project's deep readings spell it.
 
@@ -209,7 +211,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Inclusion basis: `DEDICATED`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
-  - _None._
+  - Saki Asamura (ja-latn, ALTERNATIVE) — The name on her university papers (character ledger row GP-002; her adoption is first said in V16, without a date 〔V16-012-P197〕). Project transliteration.
 - Analytical coverage:
   - `v01-v18-publications`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
   - `v01-v18-readings-and-ledger`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
@@ -407,8 +409,10 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `another-days-s14-s16`: LIGHT_NOVEL STORY_CHAPTER AD-S14, AD-S16; continuity `days-with-my-stepsister-japanese-light-novels`
   - `v03-v16`: LIGHT_NOVEL VOLUME 3–16 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
+  - [`ad-s14-reading` — Kudo Eiha: reading of the side story (S14) in another days, including the first ethics lecture (AD-029)](../../series/days-with-my-stepsister/readings/GIMAI_AD_S14_SUPPLEMENTAL_READING.md)
   - [`ad-s16-reading` — Kudo Eiha: reading of the side story (S16) in another days](../../series/days-with-my-stepsister/readings/GIMAI_AD_S16_SUPPLEMENTAL_READING.md)
   - [`ledger-people` — Kudo Eiha: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`monograph` — Kudo Eiha: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KUDO_CHARACTER_MONOGRAPH.md)
@@ -567,6 +571,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Subject aliases:
   - _None._
 - Analytical coverage:
+  - `another-days-s14-s16`: LIGHT_NOVEL STORY_CHAPTER AD-S14, AD-S16; continuity `days-with-my-stepsister-japanese-light-novels`
   - `v01-v16`: LIGHT_NOVEL VOLUME 1–16 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
   - [`ad-s14-reading` — Yomiuri Shiori: reading of the side story (S14) in another days](../../series/days-with-my-stepsister/readings/GIMAI_AD_S14_SUPPLEMENTAL_READING.md)
