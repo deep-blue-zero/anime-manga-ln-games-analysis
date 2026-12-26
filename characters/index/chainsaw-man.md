@@ -190,7 +190,7 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - [`cm-v03-reading` — V03 deep reading: the graveyard lecture to Himeno, still unnamed at that frontier](../../series/chainsaw-man/readings/CM_JP_V03_READING.md)
   - [`cm-v04-reading` — V04 deep reading: Kishibe's training of Denji and Power, admitted attachment, the challenge to Makima and the name reveal](../../series/chainsaw-man/readings/CM_JP_V04_READING.md)
   - [`cm-v06-reading` — V06 deep reading: Kishibe's briefing of Aki on the Soviet child-experiment soldiers](../../series/chainsaw-man/readings/CM_JP_V06_READING.md)
-  - [`cm-v07-reading` — V07 deep reading: the warning about Quanxi, his depleted contracts and the silent notepad plot against Makima](../../series/chainsaw-man/readings/CM_JP_V07_READING.md)
+  - [`cm-v07-reading` — V07 deep reading: the warning about Quanxi, the reported near-depletion of his bodily payment reserve and the silent notepad plot against Makima](../../series/chainsaw-man/readings/CM_JP_V07_READING.md)
   - [`cm-v08-reading` — V08 deep reading: Quanxi's execution behind a self-tied blindfold and the refusal to look](../../series/chainsaw-man/readings/CM_JP_V08_READING.md)
   - [`cm-v09-reading` — V09 deep reading: cat-sitting, relaying Aki's withdrawal and co-signing Angel's recommendation letter](../../series/chainsaw-man/readings/CM_JP_V09_READING.md)
   - [`cm-voice-register` — Voice register V04: CM-L-0026, Kishibe](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
@@ -218,7 +218,7 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - `volumes-02-08`: MANGA VOLUME: Volumes 02–08: rookie service, retention, partnered duty, the assassin arc and Hell. Her resignation is reported in Volume 09 (state ledger). The secret contract and the later state of her arms are undisclosed.; continuity `japanese-manga`
 - Reviewed current evidence:
   - [`cm-claim-ledger` — Claim ledger V02–V04: CM-C-0015 and CM-C-0021 with later revision](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V02–V08: CM-S-0025 and Kobeni's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V02–V09 (Volume 09: resignation report only): CM-S-0025 and Kobeni's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v02-reading` — V02 deep reading: Kobeni's coerced career choice and the hotel knife breakdown](../../series/chainsaw-man/readings/CM_JP_V02_READING.md)
   - [`cm-v03-reading` — V03 deep reading: panic violence, family remittances, the secret contract and banquet conduct](../../series/chainsaw-man/readings/CM_JP_V03_READING.md)
   - [`cm-v04-reading` — V04 deep reading: melee counterattack, rescuing Denji and survivor's guilt](../../series/chainsaw-man/readings/CM_JP_V04_READING.md)
