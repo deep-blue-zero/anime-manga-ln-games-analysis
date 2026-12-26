@@ -2,16 +2,16 @@
 title: "Haikyu!! — Visual Form and Colour Register"
 artifact_id: HQ_VISUAL_REGISTER
 artifact_type: visual_form_colour_register
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: HQ-INITIAL
-authority_scope: "INITIAL bootstrap rules and attributed metadata only; no narrative findings"
-source_boundary: "Metadata only: Japanese colour-edition main V01–45 plus separate 10th Chronicle and Final Guidebook; no narrative admitted"
+authority_scope: "INITIAL-generation register rules and current view, plus the rows accepted through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
+source_boundary: "Japanese colour-edition main V01–V45 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. 10th Chronicle and Final Guidebook are a separately admitted lane"
 created: 2026-11-07
-last_updated: 2026-11-07
+last_updated: 2026-12-26
 ---
 
 # Visual form and colour register
@@ -49,3 +49,4 @@ At checkpoints, test whether formal claims overfit memorable dramatic pages. Inc
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | HQ-VH-001 | 2026-11-07 | Initialized form/colour/recurrence/debt schemas | No visual findings; original-edition equivalence unclaimed |
+| HQ-VH-002 | 2026-12-26 | Opened for run HQ-RUN-20261226-COL-V01-V45 | Accepted rows go to five-volume partitions `ledgers/HQ_VISUAL_COLOUR_Vaa_Vbb.md`; this file keeps schemas, rules and the compact current view |

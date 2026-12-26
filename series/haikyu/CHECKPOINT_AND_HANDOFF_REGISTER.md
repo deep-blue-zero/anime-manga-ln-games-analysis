@@ -2,23 +2,23 @@
 title: "Haikyu!! — Checkpoint and Handoff Register"
 artifact_id: HQ_CHECKPOINT_REGISTER
 artifact_type: checkpoint_handoff_register
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: HQ-INITIAL
-authority_scope: "INITIAL bootstrap rules and attributed metadata only; no narrative findings"
-source_boundary: "Metadata only: Japanese colour-edition main V01–45 plus separate 10th Chronicle and Final Guidebook; no narrative admitted"
+authority_scope: "INITIAL-generation register rules and current view, plus the rows accepted through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
+source_boundary: "Japanese colour-edition main V01–V45 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. 10th Chronicle and Final Guidebook are a separately admitted lane"
 created: 2026-11-07
-last_updated: 2026-11-17
+last_updated: 2026-12-26
 ---
 
 # Checkpoint and handoff register
 
 ## Responsibility and schemas
 
-No reading run, checkpoint, admitted frontier or release exists. This register prevents a long source sequence from being mistaken for a completed analytical corpus.
+Run `HQ-RUN-20261226-COL-V01-V45` is active; the accepted frontier is stated in the [current entrypoint](CURRENT_STATE_AND_CORPUS_MAP.md). This register prevents a long source sequence from being mistaken for a completed analytical corpus.
 
 | Record / key | Required fields |
 |---|---|
@@ -39,12 +39,29 @@ An authorized run sets checkpoint cadence and a restart boundary; architecture's
 
 A handoff carries full files, not only conclusions. Under the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md), the receiver verifies exact inputs and limits; the integrator compares handed-off base, candidate and current target before acceptance. Check that causal steps, ordinary-life evidence, linguistic ambiguity, directed relationships and counterarguments survived. One owner updates this mutable register.
 
+## Run authorization and gate reviews
+
+**HQ-GR-0001, H0 foundation, 2026-12-26. Result: pass with amendments.** An independent auditor in a separate context read the governing policies and all foundation files and judged each of the sixteen duties. All are discharged, and the standing reading team satisfies the topology policy. The auditor required wording that no longer describes the project as metadata-only, 47 source receipts, a rule against unmanageable register growth, coverage rows by page range, and name evidence in the identity schema. These amendments were made in the opening transaction. The auditor did not examine legibility beyond two pages, any volume's completeness, or the companions.
+
+**HQ-GR-0002, H1 admission, 2026-12-26. Result: pass for the main volumes.**
+
+| Item | Record |
+|---|---|
+| Owner authorization | Instruction of 2026-12-26 to execute the full sequential analysis: `continuous_sequential`, HQ-COL-V01 to HQ-COL-V45, one volume per unit, no confirmation between volumes. It also accepts the verified foundation for use and authorizes narrow series-local amendments |
+| Later phase | Chronicle and Final Guidebook after V45 and a frozen main-only checkpoint, with their own admission record and run state. No companion content is opened before that |
+| Outside the run | MACRP, PACTRIH, capability grading, adaptation comparison, anime, monochrome edition, translations and external sources |
+| Checkpoints | At most five volumes apart; earlier when the evidence calls for it. Interim synthesis belongs in the checkpoint documents |
+| Restart point | Last accepted `HQ-TX` record and the committed high-water mark |
+| Participants per volume | A principal who inspects every page, writes the reading and owns the registers; an independent collective-action specialist; a distinct critical reviewer who records observations before seeing the draft, reviews the draft, and gives a verdict on the final. Separate execution contexts, each with direct access to the page images. The run coordinator commits and advances the frontier only after an accepting verdict. Main volumes are not eligible for the reduced configuration |
+| Image capability | STILL_IMAGE inspection verified in the coordinating context and in a separate agent context on V01 pages, including furigana and small balloons. At 760x1200 (V01–V20) drawn sound words can be misread at page size, so they are checked on an enlarged crop before quotation. The larger page size of V21–V45 is to be tested when V21 is admitted |
+| Prior exposure | The participants' models have general prior familiarity with this well-known series. Forecasts therefore carry limited prospective credit, and remembered facts are not evidence |
+
 ## Current gates
 
 | Gate | Current state | Required completion evidence |
 |---|---|---|
-| H0 foundation | INITIAL_DOCUMENTS_PREPARED; semantic acceptance unclaimed | Independent sixteen-duty/source/schema/depth review |
-| H1 admission | CLOSED; NONE_AWAITING_RUN_AUTHORIZATION | Owner-bounded scope, verified source/capability, OPEN precondition |
+| H0 foundation | PASSED WITH AMENDMENTS 2026-12-26 (`HQ-GR-0001`) | Independent sixteen-duty/source/schema/depth review |
+| H1 admission | PASSED 2026-12-26 for the main volumes (`HQ-GR-0002`); companions not admitted | Owner-bounded scope, verified source/capability, OPEN precondition |
 | H2 sequential | NOT_STARTED | Actual page inspection/full transactions |
 | H3 longitudinal | NOT_STARTED | Individual/collective/relationship, time/knowledge and form reconciliation |
 | H4 claims | NOT_STARTED | Central retrieval and propagated revisions |
@@ -61,7 +78,7 @@ A handoff carries full files, not only conclusions. Under the [handoff contract]
 
 | ID | Upstream limitation | Affected responsibilities | State / closure |
 |---|---|---|---|
-| HQ-DEP-A001 | HQ-SG-001/004 unverified bytes/page mapping/legibility | Every evidence and coverage claim | OPEN; actual locked readable source mapping |
+| HQ-DEP-A001 | HQ-SG-004 per-volume legibility and component mapping (bytes and page order verified 2026-12-26) | Every evidence and coverage claim | OPEN for volumes not yet accepted; closed volume by volume in `HQ-TX` |
 | HQ-DEP-A002 | HQ-SG-002 colour provenance/equivalence unknown | Visual/edition arguments and derivatives | OPEN; bound to supplied colour witness until comparative verification |
 | HQ-DEP-A003 | HQ-SG-003 companion boundary unknown | Prospective knowledge and character facts | OPEN; component classification and separate admission |
 | HQ-DEP-A004 | No narrative/ordinary/ensemble/voice evidence | All studies/synthesis/models | OPEN; staged source, reconciliation and readiness gates |
@@ -71,3 +88,4 @@ Append actual results with their input boundary. Never fabricate hashes, run aut
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | HQ-INT-H001 | 2026-11-07 | Initialized transactions, checkpoints, dependencies, roles and transfer | CLOSED bootstrap; all substantive source/synthesis/evaluation work unstarted |
+| HQ-INT-H002 | 2026-12-26 | Opened for run HQ-RUN-20261226-COL-V01-V45 | Accepted rows go to five-volume partitions `ledgers/HQ_TRANSACTIONS_Vaa_Vbb.md`; this file keeps schemas, rules and the compact current view |
