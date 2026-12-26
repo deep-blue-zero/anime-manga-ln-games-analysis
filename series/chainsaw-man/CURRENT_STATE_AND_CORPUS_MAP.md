@@ -2,7 +2,7 @@
 title: "Chainsaw Man — Current State and Corpus Map"
 artifact_id: CM_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -74,6 +74,8 @@ There are no existing future studies or historical generations. The architecture
 | Unit | Witness | Chapters and admitted occurrences | Canonical reading | Transaction / Checkpoint | Excluded occurrences |
 |---|---|---|---|---|---|
 | `V01` | `CM-WV-0001` | Ch. 1–7 (`犬とチェンソー` – `ニャーコの行方`; `197/197` admitted occurrences inspected, incl. post-freeze `i0191` omake & `i0197` jacket flaps) | [V01 deep reading](readings/CM_JP_V01_READING.md) | `CM-TX-0001` (checkpoint `CM_CP01` scheduled at or before `V04`) | `i0192`–`i0193` (unrelated March 2019 Jump Comics ads) |
+
+Read V01 with its [receipt errata](CHECKPOINT_AND_MODEL_COVERAGE_REGISTER.md#errata-to-the-c0c1-gates-and-cm-tx-0001-2026-12-26) and [claim revisions](EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md#claim-revisions-cm-r-0001cm-r-0003-2026-12-26). The reading keeps its original wording.
 
 The [standing source-reading configuration](CM_SYNTHESIS_ARCHITECTURE.md#independent-source-reading) applies at the first separately authorized unit. The `CM-TX` transaction retains the contribution evidence and its disposition.
 
