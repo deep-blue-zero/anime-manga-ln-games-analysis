@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.6"
+version: "2.7"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -235,3 +235,15 @@ The principal constructed the rules. An independent reader familiar with all thr
 | Kinuhata | [Evidence](models/ITEM_KINUHATA_V03_EVIDENCE.md) | [Model and review](models/ITEM_KINUHATA_V03_MODEL.md#independent-review) | More evidence for making a distinction than for sparing a particular life. |
 
 This is a version 1.0 freeze for testing only. No promotion, grade or prospective outcome. All material through V03 was available to the principal and reviewer. The systems specialist fixed a separate set of questions in private custody before seeing the models. Its SHA-256 commitment is `6da2e82c46d448e10ff979ef161b4ce8ab3f62405bba35be8ee72b14e8506dd2`. The model writer and reviewer have not opened the questions at this checkpoint. Keep the register, responses and judgments distinct. Preserve each prediction when an event changes the view of the rule. A changed premise or state requires a successor. Reconsider other subjects after portrait acceptance and a check for independent variation, ordinary controls, contrary evidence and testable limits.
+
+#### Open checks on the portraits and version 1.0 models · 2026-12-26
+
+These entries come from integration review. They rest on what the readings, portraits, models and this ledger already record. No Japanese passage was reopened for them. The portraits and the version 1.0 models keep their text. Take the limit in the last column as the entering state until the author rechecks the passage.
+
+| Wording | Conflict in the record | Disposition |
+| --- | --- | --- |
+| Mugino portrait, “the right flowers for a death threat”. Mugino model, change table, “A small reward for getting one right is remembered”, where “one” refers to threats. | The V02 reading describes a death notice (V02/11.6–26). Evidence row M19 says only that the exercise was very different. | OPEN which is meant. Rely only on a remembered reward from her grandfather for an exercise with flowers. |
+| Takitsubo portrait, “she is in a café”. Takitsubo model, “eating at a café without taking caffeine (T25)”. | The V03 reading places the argument over breakfast curry and staying awake at a laundromat in District 7 (V03/06.123–157). T25 names no place and K28 has the group waiting for laundry. | OPEN the setting. Rely on the tired group and the avoidance of caffeine, without the café. |
+| Mugino portrait, “The sixth denies that anyone gives a promise sufficient weight”. | The V03 reading limits the denial to promises under Mugino's regime (V03/12.89–103). The models do not repeat the wider claim. | OPEN the scope. Use the narrower reading. |
+| Mugino portrait, paragraph on bread and jogging, locator V01/07.1017–1027. | The readings and evidence rows M07 and T07 place that range at the proposal to rescue Hanano. Row M06 cites V01/07.8–25 and V01/07.39–48 for the jogging. | REVISE. Disregard the locator for that paragraph. It stands where the portrait cites it for the rescue. |
+| Frenda model, FR3, evidence row F26 and the review of FR3, “Her sister has already gone to dance when Mugino joins her”. | The V02 reading has Frenda answer Mugino first, then wait until her sister is occupied before going behind the park office (V02/13.28–60). | OPEN the order. Until it is settled, FR3 cannot use the scene as evidence for or against Frenda arranging the privacy. |
