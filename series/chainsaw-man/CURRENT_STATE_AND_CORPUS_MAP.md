@@ -2,14 +2,14 @@
 title: "Chainsaw Man — Current State and Corpus Map"
 artifact_id: CM_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "2.5"
+version: "2.6"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Accepted INITIAL foundation, byte-verified V01–V24 inventory, active CM-RUN-20261226-V01-V24 sequential corpus through closed V09, baseline CM_CP01 (V01–V04), completed early longitudinal checkpoint CM_CP02 (V05–V06, quarter-corpus V01–V06 reconciliation), and completed early longitudinal checkpoint CM_CP03 (V07–V09, cumulative V01–V09 reconciliation)"
-source_boundary: "Japanese main manga V01–V09 admitted, closed, and longitudinally reconciled through CM_CP03 (CM-JP-V01 / CM-WV-0001 through CM-JP-V09 / CM-WV-0009; 371,059,973 B; 1,785/1,785 admitted occurrences inspected across 1,807 spine occurrences, 1,581 main-narrative occurrences / 1,580 story pages; 52 true spreads; V01–V04 reconciled at CM_CP01; V05–V06 & quarter-corpus V01–V06 reconciled at early CM_CP02; V07–V09 & cumulative V01–V09 reconciled at early CM_CP03; 22 publisher ads excluded: i0192–i0193 in V01–V04, i0200–i0201 in V05, i0192–i0194 in V06, i0200–i0202 in V07, i0192–i0194 in V08–V09); V10–V24 byte-verified, authorized, unadmitted"
+authority_scope: "Accepted INITIAL foundation, byte-verified V01–V24 inventory, active CM-RUN-20261226-V01-V24 sequential corpus through closed V10 (immediate early CM_CP04 triggered unanimously at V10), baseline CM_CP01 (V01–V04), completed early longitudinal checkpoint CM_CP02 (V05–V06, quarter-corpus V01–V06 reconciliation), and completed early longitudinal checkpoint CM_CP03 (V07–V09, cumulative V01–V09 reconciliation, with CP03 errata author checks resolved)"
+source_boundary: "Japanese main manga V01–V10 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V10 / CM-WV-0010; 413,443,055 B; 1,982/1,982 admitted occurrences inspected across 2,008 spine occurrences, 1,755 main-narrative occurrences / 1,754 story pages; 66 true spreads; V01–V04 reconciled at CM_CP01; V05–V06 & quarter-corpus V01–V06 reconciled at early CM_CP02; V07–V09 & cumulative V01–V09 reconciled at early CM_CP03; 26 publisher ads excluded: i0192–i0193 in V01–V04, i0200–i0201 in V05, i0192–i0194 in V06, i0200–i0202 in V07, i0192–i0194 in V08–V09, i0192–i0195 in V10); V11–V24 byte-verified, authorized, unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
 project_initialization:
@@ -29,15 +29,15 @@ project_initialization:
     - EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md
     - CHECKPOINT_AND_MODEL_COVERAGE_REGISTER.md
   sequential_analysis_lock: OPEN
-  next_permitted_operation: V10
+  next_permitted_operation: V11
 sequential_execution:
   run_id: CM-RUN-20261226-V01-V24
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V24
-  committed_high_water_mark: V09
-  next_candidate_operation: V10
+  committed_high_water_mark: V10
+  next_candidate_operation: V11
   confirmation_between_units: false
   run_state: active
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
@@ -45,9 +45,9 @@ recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 
 # Chainsaw Man current entrypoint
 
-**Chainsaw Man / チェンソーマン**, credited in verified EPUB metadata to **藤本タツキ**, has the canonical root `series/chainsaw-man/`. This is the single current authority router. The INITIAL foundation passed C0 review (`CM-GR-0001`) and C1 witness, capability, and run-authorization verification (`CM-GR-0002`), and Volumes 01–09 (`CM-JP-V01` / `CM-WV-0001` through `CM-JP-V09` / `CM-WV-0009`) are canonically closed (`CM-TX-0001`–`0009`).
+**Chainsaw Man / チェンソーマン**, credited in verified EPUB metadata to **藤本タツキ**, has the canonical root `series/chainsaw-man/`. This is the single current authority router. The INITIAL foundation passed C0 review (`CM-GR-0001`) and C1 witness, capability, and run-authorization verification (`CM-GR-0002`), and Volumes 01–10 (`CM-JP-V01` / `CM-WV-0001` through `CM-JP-V10` / `CM-WV-0010`) are canonically closed (`CM-TX-0001`–`0010`).
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner-authorized run `CM-RUN-20261226-V01-V24` (`continuous_sequential`, `V01`–`V24`, `confirmation_between_units: false`) is **active** with `committed_high_water_mark: V09` (`9/24` volumes closed, Ch. 1–79, `371,059,973` B, `1,785/1,785` admitted occurrences across `1,807` full-spine occurrences, `22/22` excluded ads, `1,581` main-narrative occurrences / `1,580` story pages, `52` true spreads, `CM-V-0014.v7` `65/68` [`95.6%`] / `72/75` [`96.0%`], `CM-V-0002.v8`, `CM-R-0001`–`0096`, `10` monographs `QUALIFIED_PENDING` [`NOT_YET_AUTHORED`], `CM-MC-0001`–`0013` with `C10 = NOT_ASSESSED`). Baseline checkpoint `CM_CP01` (`V01`–`V04`), early quarter-corpus checkpoint `CM_CP02` (`V05`–`V06` / `V01`–`V06`), and immediate early longitudinal checkpoint **`CM_CP03` (`V07`–`V09`, reconciling cumulative `V01`–`V09`)** are completed and reconciled (`CLOSED`). Next permitted operation is **`V10`** (`CM-JP-V10` / `CM-WV-0010`), with **`CM_CP04` scheduled at or before `V13`** (`<= 4` completed volumes) under `CM_CP03.md` §9.2 `EARLY_TRIGGER_WATCH` criteria on `V10`–`V12`.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner-authorized run `CM-RUN-20261226-V01-V24` (`continuous_sequential`, `V01`–`V24`, `confirmation_between_units: false`) is **active** with `committed_high_water_mark: V10` (`10/24` volumes closed, Ch. 1–88, `413,443,055` B, `1,982/1,982` admitted occurrences across `2,008` full-spine occurrences, `26/26` excluded ads, `1,755` main-narrative occurrences / `1,754` story pages, `66` true spreads, `CM-V-0014.v8` `66/77` [`85.7%`] in-narrative / `73/85` [`85.9%`] or `73/86` [`84.9%`] total, `CM-V-0002.v8`, `CM-R-0001`–`0110`, `10` monographs `QUALIFIED_PENDING` [`NOT_YET_AUTHORED`], `CM-MC-0001`–`0013` with `C10 = NOT_ASSESSED`). Baseline checkpoint `CM_CP01` (`V01`–`V04`), early quarter-corpus checkpoint `CM_CP02` (`V05`–`V06` / `V01`–`V06`), and immediate early longitudinal checkpoint **`CM_CP03` (`V07`–`V09`, reconciling cumulative `V01`–`V09`, with all four `OPEN` CP03 errata author checks resolved)** are completed and reconciled (`CLOSED`). Unanimous cross-lane `CM_CP03` §9.2 trigger review (`TRIGGER_EARLY_CM_CP04_AT_V10`, `4/4` criteria tripped) requires executing immediate early longitudinal checkpoint **`CM_CP04` (`V10` tranche, reconciling cumulative `V01`–`V10`)** before staging or opening next permitted volume operation **`V11`** (`CM-JP-V11` / `CM-WV-0011`).
 
 ## Sources and actual reconnaissance
 
@@ -85,6 +85,7 @@ There are no existing future studies or historical generations. The architecture
 | `V08` | `CM-WV-0008` | Ch. 62–70 (「ちょうめちゃくちゃ」 (“Super Messy”) – 「摘(つ)む」 (“Pluck / Pick”); `196/196` admitted occurrences inspected, incl. post-freeze `i0188`–`i0191` & `i0197` jacket flaps; `173` story pp.) | [V08 deep reading](readings/CM_JP_V08_READING.md) | `CM-TX-0008` (`CM-V-0002.v7` confirming panel-band refinement, `CM-V-0014.v6` `57/59` / `64/66`, `1,405`/`1,404` cumulative denominators; `CM_CP03` `STAY_ON_SCHEDULE` `<= V10` with `EARLY_TRIGGER_WATCH` escalated to `HIGH_ALERT` on `V09`) | `i0192`–`i0194` (unrelated August 2020 Jump Comics catalog & WSJ/Jump+ ads) |
 | `V09` | `CM-WV-0009` | Ch. 71–79 (「お風(ふ)呂(ろ)」 (“Bath”) – 「キャッチボール」 (“Catch”); `196/196` admitted occurrences inspected [out of `199` spine occurrences], incl. post-freeze `i0197` jacket flaps; `176` story pp.; `14` true spreads) | [V09 deep reading](readings/CM_JP_V09_READING.md) | `CM-TX-0009` (`CM-R-0084` overturning `CM-R-0061` via `1997年` (“1997”), `CM-V-0002.v7` confirmed `8/8` + Ch. 77–79 white-margin proof, `CM-V-0014.v7` `65/68` / `72/75`, `1,581`/`1,580` cumulative denominators; reconciled in `CM_CP03` below) | `i0192`–`i0194` (unrelated November 2020 Jump Comics catalog & WSJ/Jump+ ads) |
 | `CM_CP03` (`V07`–`V09`, Cumulative `V01`–`V09`) | `CM-WV-0007`–`0009` (reconciling `CM-WV-0001`–`0009`) | Ch. 53–79 / cumulative Ch. 1–79 (`371,059,973` B; `1,785/1,785` admitted occ. across `1,807` spine occ.; `1,581` main-narrative occ. / `1,580` story pp.; `52` true spreads; `75`-page direct `STILL_IMAGE` audit + `9` `2×` crops) | [CP03 longitudinal checkpoint (`V07`–`V09` / `V01`–`V09`)](checkpoints/CM_CP03.md) | `CM-CP-03` / `CM-INT-H017` (`CM-R-0095` [`CM-V-0002.v8`], `CM-R-0096` [`~1984` calibration & Makima `V02`/`V07` suppression audit], `CM-ST-H015`, `CM-SD-0042`, `CM-DEP-0001`–`0022`, `CM-RG-0001`–`0025` [`10` monographs `QUALIFIED_PENDING`, `NOT_YET_AUTHORED`], `CM-MC-0001`–`0013` [`C10 = NOT_ASSESSED`]; next **`V10`**, next scheduled checkpoint `CM_CP04` at or before `V13` with §9.2 `EARLY_TRIGGER_WATCH` on `V10`–`V12`) | `22/22` ads across `V01`–`V09` (`0` literary reads) |
+| `V10` | `CM-WV-0010` | Ch. 80–88 (`犬(いぬ)の気(き)持(も)ち` (“A Dog's Feelings”) – `スターチェンソー` (“Star Chainsaw”); `197/197` admitted occurrences inspected [out of `201` spine occurrences], incl. post-freeze `i0190, i0191, i0199` [`0` omake strips]; `174` story pp.; `14` true spreads) | [V10 deep reading](readings/CM_JP_V10_READING.md) | `CM-TX-0010` (`CM-R-0097`–`0110` [preserving `CM-C-0044.v1` unbumped], `CM-V-0002.v8` confirmed `0/174`, `CM-V-0014.v8` rupture `66/77` / `73/85` or `73/86`, `1,755`/`1,754` cumulative denominators; unanimous **`TRIGGER_EARLY_CM_CP04_AT_V10`** [`4/4` §9.2 criteria] prior to `V11`) | `i0192`–`i0195` (unrelated January 2021 Jump Comics catalog & subscription ads) |
 
 Read V01 with its [receipt errata](CHECKPOINT_AND_MODEL_COVERAGE_REGISTER.md#errata-to-the-c0c1-gates-and-cm-tx-0001-2026-12-26) and [claim revisions](EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md#claim-revisions-cm-r-0001cm-r-0003-2026-12-26). The reading keeps its original wording. Read V02–V04 and `CM_CP01` with the [CP01 errata](CHECKPOINT_AND_MODEL_COVERAGE_REGISTER.md#errata-to-cm-cp-01-and-the-v02v04-records-2026-12-26). Those texts are also unchanged. Read V05–V06 and `CM_CP02` (plus carried-forward references in V07–V08) with the [CP02 errata](CHECKPOINT_AND_MODEL_COVERAGE_REGISTER.md#errata-to-cm-cp-02-and-the-v05v06-records-2026-12-26) and with claim revisions [`CM-R-0060`](EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md#longitudinal-checkpoint-cm_cp02-v05v06-quarter-corpus-v01v06-direct-audit-reconciliation-cm-r-0060) and [`CM-R-0061`](EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md#post-merge-cp01-errata-resolution-cm-r-0061--cm-c-0030v3-2026-12-26). They keep their original wording. `CM-R-0084` and `CM-R-0096` later replaced the dating in `CM-R-0061`. Read V07–V09 and `CM_CP03` with the [CP03 errata](CHECKPOINT_AND_MODEL_COVERAGE_REGISTER.md#errata-to-cm-cp-03-and-the-v07v09-records-2026-12-26). The CP02 errata also qualify the freeze timing and contamination receipts of V07–V08. For black outer margins, use [`CM-R-0095`](EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md#longitudinal-checkpoint-cm_cp03-v07v09-cumulative-v01v09-direct-audit-reconciliations-cm-r-0095cm-r-0096) in place of V09 reading §8.1.
 
