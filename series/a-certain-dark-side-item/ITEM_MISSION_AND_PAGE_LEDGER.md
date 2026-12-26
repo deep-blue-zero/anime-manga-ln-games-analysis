@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.5"
+version: "2.6"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -14,7 +14,7 @@ source_boundary: "Japanese Dengeki Bunko LN through V03. V07 is the frozen termi
 canonical_home: series/a-certain-dark-side-item/ITEM_MISSION_AND_PAGE_LEDGER.md
 created: 2026-11-15
 last_updated: 2026-12-26
-basis_commit: "6af2d06d74e7c3a2e0d3275437eb7e5f3595d178"
+basis_commit: "95709765b7489de0e255aed89e1b34c92831ed15"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: SUBSTANTIVE_ANALYSIS
 ---
@@ -206,3 +206,32 @@ DEFERRED_EVIDENCE for the remaining earlier deferrals and the following cases.
 | [Kinuhata Saiai](characters/ITEM_KINUHATA_MONOGRAPH.md#boundary-and-review) | COMPLETE_AT_BOUNDARY | Claims a name, coerces a captive in saving her and refuses an exchange of lives (P01.4, P02.2, P03.2–3). Test what she chooses with a genuine opportunity to leave. |
 
 The independent [specialist study of voice](synthesis/ITEM_VOICE.md#boundary-and-review) addresses the recurrent formal question in F01–03. It limits what can be inferred from address, typography and alternating access. Twenty-nine people remain QUALIFIED_PENDING. Other dispositions stand. Next work includes dated models and separate tests, a rolling argument and the institutional, ordinary, relational and capability studies. These portraits authorize no operational use or whole-series finding.
+
+### Q03b Models at V03
+
+2026-12-26. The source remains the Japanese V01–V03 texts and dated readings. First review at `a0cf08b6e3ad61a552ad648ae7a7fc2423e908b8`, reconciled at `95709765b7489de0e255aed89e1b34c92831ed15`. The intervening corrections to the map count, M03.5 and Q03a agree with the sequence at V03/06.1081–1096, the commercial argument and counterexample at V03/04.502–524 and the imagined cost of a senior's death at V03/06.881–886. Four of thirty-three qualified portraits complete at this checkpoint. Twenty-nine still pending.
+
+#### Corrections and limits on the preceding studies
+
+These qualifications follow direct reinspection of the Japanese for the model review. They govern the earlier wording at Q03a's links and the identified ledger summaries. Preserve the original studies and this history on revision.
+
+| Item | Disposition and controlling witness |
+| --- | --- |
+| Kinuhata portrait, read alongside P01.4 | REVISE “handles a nitrogen tank” to a stated intention to use it for cooling (V01/11.109–110). Elsewhere the willingness to settle for menial work predates the apparent loss. The two statements have different stakes (V01/05.271–276, V01/08.103–112). |
+| Takitsubo portrait and P02.1 | REVISE the portrait's “attends to their breathing” and the ledger's “protection of breathing” to the limit she considers feasible. She drags Kinuhata to a room. The text considers positioning for breathing and rejects improvised treatment. No completed treatment is shown. Strong indirect evidence of exposing Mugino to powder gives neither the whole method nor consent (V02/10.53–73, V02/10.168–204). |
+| V02 reading, Takitsubo and Frenda portraits, read alongside M02.3 | Narrow the apparent refusal to Frenda's stated preference for another means if possible. Takitsubo mentions Body Crystal. No decision by her to use it is shown. Kinuhata intends to take one molar. Actual damage is uncertain. Both Frenda and Takitsubo advise, Kinuhata acts. Kinuhata's joke about Kubota's last words follows Mugino's shot and gives no information about Mugino's prior judgment of his claim (V02/06.594–604, V02/06.615–633, V02/06.737–742, V02/06.757–761). |
+| P02.2 and Frenda portrait | Narrow “praise withdrawn” to a protest against generalizing the praise to movies in general. Frenda's regret for dismissing a warning begins even before the impact that confirms the error. Keep the moment of regret distinct from the lesson of the collision (V02/06.806–810, V03/06.743–755). |
+| P03.3, Kinuhata guarding Takitsubo | PRESERVE the inference of electrical vulnerability. A repeated direction, a drone's attack, attempted interception, stiffening and a crack occur in this order. Contact and the precise cause are not directly shown (V03/06.847–866). |
+
+#### Model and evidence pairs
+
+The principal constructed the rules. An independent reader familiar with all three volumes tested each against Japanese passages, including adverse selections, then checked the repairs and the §15.6 sample. Dated model identifiers distinguish evidence such as M07 in Mugino's file from mission IDs in this ledger. The two directions of reference do different work. The readings govern the model. Only source observations can support a literary claim.
+
+| At the V03 close | Retrieval | Independent §17 record | Limitation |
+| --- | --- | --- | --- |
+| Mugino | [Evidence](models/ITEM_MUGINO_V03_EVIDENCE.md) | [Model and review](models/ITEM_MUGINO_V03_MODEL.md#independent-review) | A known defection by a peer is untested. |
+| Takitsubo | [Evidence](models/ITEM_TAKITSUBO_V03_EVIDENCE.md) | [Model and review](models/ITEM_TAKITSUBO_V03_MODEL.md#independent-review) | Taking initiative does not settle willingness to fire. |
+| Frenda | [Evidence](models/ITEM_FRENDA_V03_EVIDENCE.md) | [Model and review](models/ITEM_FRENDA_V03_MODEL.md#independent-review) | Personal commitments have no general order of precedence. |
+| Kinuhata | [Evidence](models/ITEM_KINUHATA_V03_EVIDENCE.md) | [Model and review](models/ITEM_KINUHATA_V03_MODEL.md#independent-review) | More evidence for making a distinction than for sparing a particular life. |
+
+This is a version 1.0 freeze for testing only. No promotion, grade or prospective outcome. All material through V03 was available to the principal and reviewer. The systems specialist fixed a separate set of questions in private custody before seeing the models. Its SHA-256 commitment is `6da2e82c46d448e10ff979ef161b4ce8ab3f62405bba35be8ee72b14e8506dd2`. The model writer and reviewer have not opened the questions at this checkpoint. Keep the register, responses and judgments distinct. Preserve each prediction when an event changes the view of the rule. A changed premise or state requires a successor. Reconsider other subjects after portrait acceptance and a check for independent variation, ordinary controls, contrary evidence and testable limits.
