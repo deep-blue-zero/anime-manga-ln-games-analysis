@@ -2594,3 +2594,425 @@ Each line maps one of G594–615 to a decision below. The independent account re
 * **G627,631 and the closing summaries.** Retain the reported hearing of は in 12 and cite を at E521 with the two texts and later hearing. Keep Sumire probable at E523. The neighboring speech’s chronology concerns the object of 見てきました. Retain what Kinako could have seen. The joined hands are there by F1058. Several mouths and one prominent sound at E572 do not name every singer. The return supplies no corresponding evidence that the six hear these new parts from across the field. [CR4371,4385–86,4397–98,4404–08,4783,4791]
 
 The checks close the season at the strength of the observations above. Disputed readings remain visible where they change a claim. No remaining accepted season inference requires the missing words, isolated performances, private procedures or subsequent events. The [music ledger](LLS_MUSICAL_DRAMATURGY_LEDGER_VOLUME_02.md#season-three-listeners) preserves the episode-level differences in what a number can accomplish.
+
+## Phase A · Source checks for the television edition<a id="tv-source-returns"></a>
+
+The same Japanese television sources through S3E12. This part of the index distinguishes a new inspection from the reuse of one. T and I identify the research files where the returns were recorded. Those files preserve the evidence and the decisions then proposed. For the disposition in this edition use the claim rows below. An event number is local to its track and counting convention. C and E below refer to file order on the corrected Japanese track unless a different convention is stated. F is a bundle manifest frame, with the program clock in seconds. Sampling a face can test competing speaker assignments. A cutaway can show the listener.
+
+### Returns already made in production
+
+The integrator knew the prior analyses (`blind_order_achieved: false`). Questions 01, 02, 03, 06 and 07 also had a separate observer before release of the disputed claims. These use Japanese text, stills and separate listening. Where applicable, native or reduced samples of a locked video supplement the retained stills. These are TEXT, STILL_IMAGE and BUNDLE_MEDIATED checks with additional access as indicated in the records. They neither amount to continuous playback nor establish frame-precise synchrony. The table links the actual inspections and boundaries.
+
+| Passage | What the check can distinguish | Limit |
+|---|---|---|
+| [LLS-A-TV-S1E06-Q01](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c619bf35bb91f06fc2050fc8719ac144734b3630/series/love-live-superstar/05%20Specialist%20Synthesis/TV%20reading/LLS_ACCEPTANCE.md?plain=1#L1307) · C282–284, 954.33–961.42 | A host, probably Mao, expresses surprise. Sumire mentions one night. Keke promises a further improvement. Japanese stream 2 and the face samples distinguish successive turns. S1E05 C107–108 helps identify the host. | Withhold exact addressee, duration of work and sole credit. |
+| [LLS-A-TV-S3E05-Q02](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c619bf35bb91f06fc2050fc8719ac144734b3630/series/love-live-superstar/05%20Specialist%20Synthesis/TV%20reading/LLS_ACCEPTANCE.md?plain=1#L1330) · E305–311, 592.86–604.08 | Margarete carries the suggestion through the proposal to improve. Kanon begins to reply. Compare E296–304 and E336–343. | A plural pronoun alone cannot give Tomari a speaking part. Use CR3241 separately for the day in question. |
+| [LLS-A-TV-S1E05-Q03](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c619bf35bb91f06fc2050fc8719ac144734b3630/series/love-live-superstar/05%20Specialist%20Synthesis/TV%20reading/LLS_ACCEPTANCE.md?plain=1#L1814) · C153–158 | Keke proposes the practice place. Sumire agrees. The picture of Sumire at F499 falls between clauses. | Who took the visitors there and who could authorize the use of the site remain open. |
+| [Q04 · A-T-S1E08-01](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c619bf35bb91f06fc2050fc8719ac144734b3630/series/love-live-superstar/05%20Specialist%20Synthesis/TV%20reading/LLS_ACCEPTANCE.md?plain=1#L1816) · C001–028 | Ren reports an invitation to live abroad together and says she declined, C013–014. Text only. | The report does not establish every intention of the father. |
+| [Q05 · A-T-S1E08-02](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c619bf35bb91f06fc2050fc8719ac144734b3630/series/love-live-superstar/05%20Specialist%20Synthesis/TV%20reading/LLS_ACCEPTANCE.md?plain=1#L1816) · C241–270 | The printed time for C259 ends at 14:29.30. C260 begins at 14:32.55. Distinguish the reading from Kanon’s application of it to the courses. | Text only. The image near 14:31 comes from the earlier inspection. |
+| [Q06 · LLS-A-TV-S2E12-Q06](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c619bf35bb91f06fc2050fc8719ac144734b3630/series/love-live-superstar/05%20Specialist%20Synthesis/TV%20reading/LLS_ACCEPTANCE.md?plain=1#L4142) · E175–183, E188–199 | The retort at E195 is very likely Kanon’s. Compare Aria’s identified voice and the changing mouth outlines on Kanon. Aria is there for that exchange. | A daughter’s form of address alone cannot select a speaker. Aria’s presence at E274–275 remains uncertain. |
+| [LLS-A-TV-S3E06-Q07](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c619bf35bb91f06fc2050fc8719ac144734b3630/series/love-live-superstar/05%20Specialist%20Synthesis/TV%20reading/LLS_ACCEPTANCE.md?plain=1#L1839) · E225–237 | Margarete and Tomari remain with Mengmeng. Kanon has left the sampled field by 905.000. At 905.446, F874, the scene is different. | Uncertain second caller, who heard what and who may have followed. |
+| [Q08 · A-T-S2E09-01](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c619bf35bb91f06fc2050fc8719ac144734b3630/series/love-live-superstar/05%20Specialist%20Synthesis/TV%20reading/LLS_ACCEPTANCE.md?plain=1#L1822) · E414–421 | Text and seven stills distinguish Kanon’s yellow wristband and Keke’s purple one. Compare F844–845 with F847–849 and F852–853. | No continuous path or proof of a threat. |
+
+Further checks on the written Japanese distinguish an unassigned objection from Kinako’s argument ([A-T-S2E06-01](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c619bf35bb91f06fc2050fc8719ac144734b3630/series/love-live-superstar/05%20Specialist%20Synthesis/TV%20reading/LLS_ACCEPTANCE.md?plain=1#L1577), E36–58), Tomari’s question from Margarete’s hypothetical refusal ([A-T-S3E11-01](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c619bf35bb91f06fc2050fc8719ac144734b3630/series/love-live-superstar/05%20Specialist%20Synthesis/TV%20reading/LLS_ACCEPTANCE.md?plain=1#L1583), E260–265) and Mei’s protest from Shiki’s answer ([A-T-S3E12-01](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c619bf35bb91f06fc2050fc8719ac144734b3630/series/love-live-superstar/05%20Specialist%20Synthesis/TV%20reading/LLS_ACCEPTANCE.md?plain=1#L1587), E198–222). The reports supply any claim beyond the written text.
+
+At S3E08 the petition cover has separate majority statements for each year. [A-I-S3E08-01](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/b34c7792550de57765759706f3d1bdd27f5918bb/series/love-live-superstar/05%20Specialist%20Synthesis/Independent%20AV%20V2.4/LLS_ACCEPTANCE.md?plain=1#L1443) and [A-T-S3E08-01](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/c619bf35bb91f06fc2050fc8719ac144734b3630/series/love-live-superstar/05%20Specialist%20Synthesis/TV%20reading/LLS_ACCEPTANCE.md?plain=1#L1556) both use F1150 at 1258.924, one and the same picture. T also includes F1154. No vote totals. At S3E09 [A-I-S3E09-01](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/b34c7792550de57765759706f3d1bdd27f5918bb/series/love-live-superstar/05%20Specialist%20Synthesis/Independent%20AV%20V2.4/LLS_ACCEPTANCE.md?plain=1#L1499) distinguishes the spoken criticisms, Kanon’s condition and the view of the chart. Compare the corrected Japanese SRT 0268–0290 with F690 and F695. It cannot date the drawing itself or Kanon’s first knowledge of it.
+
+### A-C-S2E12-01 · Before Mao speaks of the distance<a id="source-a-c-s2e12-01"></a>
+
+Rechecked the order for CR2318 and CR2371, the S2E12 reconciliation at line 96, Relationships at line 2628 and Music II at line 1833. The order matters for identifying what Yuna responds to. The integrator checked E438–452 in the corrected ASS, native F822, F825 and F826 and heard the Japanese audio separately from 988 to 1003 seconds on 22 December 2026. Prior exposure as above. The captions place the short exclamation, Yuna’s offer and the thanks together at 990.01–993.21, then the remark on distance at 993.21–996.51. A higher voice offers, a lower one thanks and speaks of the stage, the higher one teases and calls for support. E442–443 identify the first pair of voices. The assignments of thanks, distance, teasing and support also depend on context.
+
+Yuna stands with two lights at 990.281. Mao is sitting with her hands together. On 26 December 2026 the integrator revisited the native F822 still after the question about posture arose in review. The file matches the member at 00:16:30.281 in the locked episode archive byte for byte (SHA-256 of the image · cf07b5f94a96d313de3e41d05c2e392f146d0a2ee54c5aa33a816b5037714c43). The picture confirms the contrast in posture. The other observations here use the earlier inspection. At 992.700 and again at 993.210 each holds one. Taken together these place the offer and thanks before the remark. Yuna’s declaration that she’ll cheer comes after it. That can be heard as an invitation. The spare could simply be part of a plan to cheer together. The sequence gives no reason to assume Yuna already knew what Mao would say. No contact frame, private intention, measurement of vocal identity or new musical finding is claimed.
+
+<details>
+<summary>A-C-S2E12-01 · source identity</summary>
+
+TEXT, STILL_IMAGE, BUNDLE_MEDIATED. Separate audio from the Japanese stream 1 mix, ordinary playback, mono 16 kHz. The locked BD bundle matched the recorded size and modification stamp. Its SHA-256 is from the earlier full check. The other digests identify the material in this return.
+
+| Evidence | SHA-256 |
+|---|---|
+| Bundle | `19a40e30f02f8d4a704992f88e6c607171e533eba1b8654ae8f29c7684f09609` |
+| Japanese ASS | `e370d960ac6da4819ae46dd9aa8e32accc0873fff6b2794a98863c8b1903350e` |
+| F822 | `cf07b5f94a96d313de3e41d05c2e392f146d0a2ee54c5aa33a816b5037714c43` |
+| F825 | `26c0d756e6382caef6e8bf319126fb596040ae150ea6f21ef4ae1318b6182ebe` |
+| F826 | `5cee3497a8f2678a472023ea37bc3bba3533107c04eafe9d34a2c2ef4d019298` |
+| MP3 | `4f8d4c0619719efd43eab45a8df14c5fa740e32f6ae41d07cdae7198da4151c9` |
+| Listening copy | `6785eddad75ca8c14788f5f6ecbb6f86c836c68966d0a5c145e14b3819e1debe` |
+
+</details>
+
+### A-C-S2E03-01 · Yuna’s first guess<a id="source-a-c-s2e03-01"></a>
+
+At S2E03 D166 the Japanese caption attributes the question to Yuna. The critical term in 恋の話？ (“A question about romance?”) is audible as *koi*. The written character alone could also represent Ren’s name. The intervening higher voice asks about love, and Kanon denies that suggestion and names Liella! as her subject (D165–168). This supports the light reading of Yuna’s question in her portrait and the full-series essay. It gives no grounds for an inference about Kanon’s romantic interests.
+
+<details>
+<summary>A-C-S2E03-01 · source identity and limits</summary>
+
+The integrator inspected D163–173 in the corrected Japanese ASS by file order and separately heard 289–297 seconds from the Japanese program mix on 26 December 2026, 03:58 UTC for playback. TEXT, BUNDLE_MEDIATED, separate audio, ordinary speed, mono 16 kHz from the complete Japanese MP3 for source stream 1. The caption interval for D166 starts at 04:51.02. The same interval includes Kanon’s answer. No new picture, speaker identification by acoustic measurement, isolated track or exact synchronization. The reader knew both possible readings and the earlier interpretation (`blind_order_achieved: false`). The locked bundle matched its size and modification stamp. The bundle digest is from the prior full check, the others from this return.
+
+| Evidence | SHA-256 |
+|---|---|
+| Bundle | `ffaf60a6d1ec7765b5c30e8436d648ff9c78c2503e30321ce13e6c84336cc26e` |
+| Japanese ASS | `3159d10e9c9b8f921f1220b43cc182da77d94bcea02d76d55d18e59eb826bc7b` |
+| MP3 | `8061bfa2d86bee0f9e92b2024e659d7e99be72a836d1218f02faea047dcd904d` |
+| Listening copy | `47386cf0132c8cd652c224f2f0e737af868a35e9b028b4329e45d9efad3e3961` |
+
+</details>
+
+### A-C-S1E06-01 · The place on the phone<a id="source-a-c-s1e06-01"></a>
+
+On 22 December 2026 the integrator checked the phone in native F542 at 617.534 against C181–194 and C362–364 in the corrected Japanese ASS. The specific question was what the print can establish about Chisato's part. Prior exposure to both studies, TEXT, STILL_IMAGE and BUNDLE_MEDIATED. Readable title 常夏☆サンシャイン (“Endless Summer Sunshine”). The first line looks pink, the second tan-orange. The third changes color within the line. A parenthesis and more pink and tan-orange words follow. The lower text is partly obscured. No legend or singer names visible. Chisato’s appraisal and the later match in wording secure an early connection. They give no way to settle the vocal question. CR0392 and CR0409 stand. No renewed listening or motion claim. See CR4801.
+
+The locked Japanese BD bundle matched the earlier file information. Its prior SHA-256 is `e6e1d53f5f6cdd7a1a522572cce709b7651d0f24c221d23ed32c9b6a55bd076a`. ASS `1e1dc5a5e04af5f593236b57f137f1a5f5c7f9b09b70be7ad4eb1a6c755b74ec`. F542 `5bc69433c333d5d859d00ebdfa91ebf69371548301b912891edccf5439748d04`.
+
+### What changed at the island demonstration
+
+LLS-A-TV-S1E06-Q01 · CR4804, CR4805. Use the production return above for the three turns. Where the two exclamations beginning with こんな (“such”) have been combined under Sunny Passion, restore the change to Sumire at C283. Where Keke has been made the witness to a night’s labor, separate her answer at C284. The direct review of C280–287 for this edition confirms the wording. The speaker decision rests on the reported Japanese audio and the samples in that earlier check. This is its application to CR0398, the S1E06 reconciliation L106, and the cumulative histories.
+
+### A-C-S2E12-01 · Consequence for the two competitors
+
+CR4807 governs the order wherever the encounter is compressed. By the beginning of the caption about distance (E445), Mao already has the light in the checked pictures. CR4808 distinguishes Yuna’s spoken intention from the interpretation of it as an invitation. The earlier review at T REVIEW L176,192,1745,3462,3557 and I’s individual Yuna model R07 each give reasons for caution. The new check above tests the precise order against the actual distribution in the three stills.
+
+### LLS-A-TV-S1E06-Q09 · The answer to Keke
+
+**REQUIRED · Individual attribution and visible participation · ANCHORED at line and picture level.** See [Q09 and the inspection record](../07%20Audits%20and%20Manifests/LLS_ACCEPTANCE.md#q09) for coverage, the independent freeze, prior exposure, section IDs, tests and SHA-256. S1E06 950–973, C279–288. Four people identifiable. F825 and F829 distinguish Keke’s phone from Sumire’s contact with an oval. The voice after ザ・チャラ　デス (“we’re square”) and the sampled contrast within C288 identify Sumire. Her answer does not name the creditor or secure agreement. CR4809 governs the entry at Music L189. CR4810 extends the account in CR0398 to the reply. The earlier, more detailed Q01 controls C282–284.
+
+### LLS-A-TV-S3E12-Q10 · Reports in the gym
+
+**REQUIRED · Speaker and force of the report · ANCHORED at line level.** [Q10 and the inspection record](../07%20Audits%20and%20Manifests/LLS_ACCEPTANCE.md#q10) give the coverage, independent freeze, exposures, observation IDs and SHA-256. S3E12 E288–291, 592.79–605.70, context 586–611. Ren’s report of permission, Sumire’s account of likely involvement in running Yuigaoka from spring and Ren’s stated purpose in studying are separately attributable. Compare the two voices with F390–391, F393 and interior samples. Treat the caption edge at the end of E291 cautiously. CR4812 adds a name to the peer report in CR4356. No office follows.
+
+### A-C-S3E06-01 · Time for tea<a id="source-a-c-s3e06-01"></a>
+
+**S3E06 · Targeted identity check · CR4815.** Post-exposure still inspection by the integrator on 22 December 2026. BUNDLE_MEDIATED, STILL_IMAGE. Japanese television bundle c89dc2d46214f021aafb508054147a930e3017687877b6669d9dc3d14d956e30. Size and unaltered modification stamp against the earlier full hash. Native files at F82, F84, F86–88 (49.549–56.744 s) and F383, F385, F393, F421 (359.818–396 s). Key comparison, time and SHA-256 follow.
+
+| Image | Seconds | SHA-256 |
+|---|---|---|
+| F84 | 51.551 | ea7922e97be72f68fcf6155f3561b2b5949ec24f7ebab284ac863fbb43b00eb5 |
+| F87 | 56.062 | 74e43d59c56f5b0a0d68c6c4f93f9c132ea2dc82f292a6080755b934cff714a7 |
+| F383 | 359.818 | 362b54c7b9071deffe03f9bf28855f0c211eecefccb22067ed3a1f965584bb92 |
+| F393 | 370.000 | 607dbe323e6963239f62bddacf3966dfe6ec2ad267b818945045c78583293fdd |
+| F421 | 396.000 | 1440ffd748f87cb96e5fa31c01875c5a35fb372519f0123b28f0b0623f6e5bd1 |
+
+Keep two encounters. The pupil’s profile, fringe and high ties in dark violet hair agree across them. The reverse at F87 adds the orange of the fastening seen again at F383 and F393. Less rests on school colors or bag. F393 has a drink each, F421 has the companion bent down with two. Also seen from the other side at F397 (374 s). Strong visual match with room for reuse of design. No name, continuous route, new voice comparison or dating of the visits. For what they say, what happens to the cup and what comes back on the soundtrack use CR3379, CR3382, CR3427 and CR3467. The result for qualification is the same even if there were two different pupils.
+
+### LLS-A-TV-S2E07-Q11 · The café
+
+**REQUIRED · Audible or absent · ANCHORED as a sound.** CR4824. [Q11 and receipts](../07%20Audits%20and%20Manifests/LLS_ACCEPTANCE.md#q11) give the checks, controls, independent observation order and hashes. E0094 at 185.96–188.76. Phrased humming in Japanese stream 1 survives the intervening clatter. F209–215 give no clear source. Keep CR1886 on attribution. Alongside this check, a text search of the eight Japanese tracks cited in I Retro L160 found written indications at S2E02 E0183, S2E04 E0205 and S2E07 E0094. The terms and the limits on this test are given with CR4825.
+
+### LLS-A-TV-S3E06-Q12 · The companion in the street
+
+**REQUIRED · Identity · ANCHORED for the design.** Compare [Q12 and receipts](../07%20Audits%20and%20Manifests/LLS_ACCEPTANCE.md#q12) with A-C-S3E06-01. The separate reviewer also favors a recurring pupil, especially comparing F84, F87 to F383, F393, F397 and F421. The early eye color is weak corroboration. Keep the name and continuity of time open. Preserve both encounters under the stronger and weaker readings. See CR4815.
+
+### S2E07 · A recollection with two levels of speech
+
+CR4846. Q13 in the Phase A inspection record gives the Japanese text and audio route and the set of sixteen stills with their identities. Use E265–278 for the earlier return of Ren’s narration and E286–299 for the message from her father and the arrival of games. At 553.09–555.86 s E292–293 and E294 share a time interval. F510 catches a presenter smiling, F513 another device and F516–517 the open mouth of the recipient. The audible overlay is stronger evidence for two levels of telling than the position of the caption break. Keep the individual assignments qualified. The check preserves the narrower statement of motive in CR1897 and limits how to use CR2484. It supplies no continuous or isolated voice track.
+
+### LLS-A-TV-S2E06-Q14 · Two returns of a first refrain
+
+**REQUIRED · Specific sound and timing · ANCHORED for the match.** CR4849 and CR4850. S1E12, S2E01 and S2E06. The Japanese program mixes give two sustained correspondences near the first statement of the refrain of *Starlight Prologue*. In S2E06 a faint match to later material survives during the spoken question about aims, even after the music becomes hard to hear. [Q14, listening, measurements and hashes](../07%20Audits%20and%20Manifests/LLS_ACCEPTANCE.md#q14). Preserve CR1613, CR1616, CR1700 and CR1817 for the limits on source and for the alternative hearings.
+
+### LLS-A-TV-S3E07-Q15 · A count on a display
+
+**REQUIRED · Location · ANCHORED for the count.** CR4851. F949 at 1101.809 s. Nine figures at the second display. The group identification depends on the conversation before it. [Q15, pictures examined and evidence identities](../07%20Audits%20and%20Manifests/LLS_ACCEPTANCE.md#q15). Keep the separate sound findings in CR3595 and CR3596.
+
+### The spectator, the speaker and the tower
+
+- CR4855. Q16, S3E11 F940, E310–311, design comparison back to S3E10 F439 and S2E07 F510.
+- CR4856. Q17, S2E05 D463–468, heard turns and still samples in the discussion before the earlier check of the replies.
+- CR4857. Q18, S1E09 C295–306 and the pictures of the desk, room and bed, including the successive poses beyond the desk.
+
+### Two empty seats
+
+CR4858 · S2E04 · F1007–1011 and F1065. Mei stands to object. CR4859 · S3E06 · F881–895. A low, wide view clarifies the distance between Keke and Kanon. The disagreements concern new accounts of the body in these scenes. The earlier readings had already settled the name of the speaker in the first and the order of the questions in the second.
+
+<details>
+<summary>Checks on posture · samples, access and SHA-256</summary>
+
+A-C-S2E04-01 and A-C-S3E06-02 · Who is on the bench?<a id="source-a-c-s2e04-01"></a><a id="source-a-c-s3e06-02"></a>
+
+22 December 2026, 09:24 UTC. Integrator, targeted corroboration of existing descriptions during comparison. TEXT, STILL_IMAGE and BUNDLE_MEDIATED. Five native images consulted after the two accounts, blind_order_achieved: false. Checked bundle metadata against prior full hashes and image bytes against the members. No replay of sound or continuous motion. No estimate of eye line, no synchronization or first instant of standing. Clocks in seconds. IDs and hashes below in viewing order.
+
+* S2E04 Japanese television BD a503fa4cde9fa884dbda329f9934d5afa6a3454f558cdfd76e2e5a69e9b9653d. F1007 1081.122, Mei sitting forward with her head down and Kanon on the steps. F1009 1082.498, much more upright, head turned. F1011 1085.660, standing in front of the bench, arm bent, fist to her side, mouth open. F1065 1149.023, Kanon smiling, the two upright and facing, hands meet at the lower edge where part of the contact is cropped. Use I S2E04 L179–181 for the sudden rise on being addressed, remaining up and taking the two hands, CR1351, CR1357 and CR2383 for the substance. A seated conversation would lose Mei's answer in the body and the interval before Kanon reaches her.
+* F1007 6568e59f303591f8124caa276e935b9a341f0012177e68effb8ca250083d2a6d, F1009 f0460cd99812c5bde29d17ac190a49366679b90ce87b21323de5c7a95b3e4256, F1011 1b09507c85ddcc1fb7990e5eabddecf8ae76b7e68cd204e5d17b460072a3b737, F1065 1b66062b679daef6081410dcc9227f0707ff503f7040a0e160630a90b18c92d4.
+* S3E06 Japanese television BD c89dc2d46214f021aafb508054147a930e3017687877b6669d9dc3d14d956e30. F895 942.114, 525f27bcea8c58056b057fb3023c4b7a449ee8781272c19de9632ef548627cda. Low view, bare bench on left. Keke standing there with head inclined, hands closed at her sides, Kanon standing apart on the right. Distinguish Keke alone earlier, these two face to face and the later embrace. I S3E06 L198–200, E233–250 and CR3401–3404. No inference about what Kanon might have heard before reaching Keke.
+
+A-C-S3E06-02 · Further check at E241
+
+22 December 2026, 09:27–09:28 UTC, same integrator, source and access as above. Direct Japanese SRT E233–247, SHA-256 274dedbadd1941f3bc5a763453b7ea15cf875b8c46c489920b2c1f2865a2b490. The accusation is printed at E241, 931.469–933.805. At F881 Kanon runs toward the camera with Keke's back in the foreground. At F882 Keke appears upright. F883–884 favor Kanon catching her breath below the level of Keke’s head and looking up. F887 frames Keke facing her. F890 shows Kanon and F891 Keke with eyes shut. Her body below the waist is out of view in these samples. A standing exchange already by E241 is likely (I M-KEKE L303). Give F895, under E244 by the printed clock, as the direct check on both positions. The captions support the order of the challenge, protest, expectation of understanding and returned question. No claim of audible or picture synchrony.
+
+| Picture | Seconds | SHA-256 |
+|---|---|---|
+| F882 | 918.59 | 9784d9d9b0a24106558ffca9a15be3fc37b8c6adfc8bef249c84e218d6f33584 |
+| F887 | 926.217 | dd82ccba2031b51562001c450b9cdc8dd2744448faee1cf5b7bf91db9e25f183 |
+| F890 | 931.222 | cf4431f41085d620efb5db302fdcc49abbc20fb1d62585fbc498400a08ac9259 |
+| F891 | 933.805 | e9483643ae1878f8cb79009a2cc7cd31f272d19cc4008dd2ed05d6121923ee46 |
+| F881 | 916.771 | 3da41ba93d158be88f1b394bf2e14a809b071ceca1fdd7342d9727ca970055a1 |
+| F883 | 920.128 | 2f7f642cd9003cf40a665247f44e273f9a3e503f948e3077aaa7d31afd26a9ad |
+| F884 | 921.293 | aec4f6b780f9958e53ca952189042e5392471a1bd8f1ab720f4dd7eae6896f9e |
+
+</details>
+
+### The tiara across Sumire’s face
+
+CR4860 · S1E10 Q19. F1287 with the ornament still high, F1290 with its reverse facing the camera. The gap matters. On the way up Sumire’s gloves are empty. On the way down the flower gets in the way. P35–40 show her looking down. Her lips are hidden. At P41–43 the rounded mouth is clear. Sumire’s eyes close during the reach, open again by P26 and stay open at P35–40. At P44–46 they close again with the flower already down. This gives a positive correction to one account at I S1E10 L203 and preserves the open question of contact in CR0763. See the inspection record for picture times, controls and receipts.
+
+### Q20 · The bag and the applause
+
+LLS-A-TV-S1E09-Q20 checks the doorway, the plate and the open loop (F1041–1048 and F1064, F1066, CR4867, CR4868). LLS-A-TV-S3E12-Q20 distinguishes applause from the later hand at the eye and corrects the description of the adjacent man’s posture (F45, F51, F574 and pictures on either side, CR4869, CR4870). See the acceptance record for both sequences, control pictures and the native detail that resolved a disagreement about the man’s hands. STILL_IMAGE, BUNDLE_MEDIATED. No sound, continuous viewing or claim to exact synchronization. Keep CR0713 and CR4369 on the absent transfer and open identity.
+
+### How much fits in a single view?
+
+CR4896 · S2E01–02. Two neighboring seats, a room seen from opposite ends. CR4897 · S2E04. The place Mei can see a friend occupying before the steps begin. CR4898 · S2E07. The difference between a place to sit and a place to watch. CR4899 · S3E03. Additional pictures strengthen the case for identifying the voice.
+
+<details>
+<summary>Four checks on Mei, Shiki and Keke · samples, access and SHA-256</summary>
+
+A-C-S2E02-01, A-C-S2E04-02 and A-C-S2E07-01 · Which seat?<a id="source-a-c-s2e02-01"></a><a id="source-a-c-s2e04-02"></a><a id="source-a-c-s2e07-01"></a>
+
+22 December 2026, 11:13–11:18 UTC. Integrator, Japanese television BD. Targeted check of competing descriptions after reading both (blind_order_achieved: false). TEXT, STILL_IMAGE, BUNDLE_MEDIATED. Thirteen full-size stills from four verified bundles. Position within the image observed, identity by costume and hair at high confidence. No sound, movement, continuous view or synchronization test. No claim about a change of seats.
+
+**In class.** S2E01 F681 shows Mei to the left of Shiki in the image against the board with papers at the back of the room. F903 puts Mei facing Kinako by the windows. F907 isolates Shiki near the back, with a desk between her and the door. Neither single supplies the whole arrangement. S2E02 F565 helps with the window side. F586 has Mei and Shiki against different parts of the back wall. Use the wide view from the front at F604 and the overhead view from behind at F616 together. The last row puts Mei by the corridor door, Shiki one place farther in. Kinako approaches Mei’s desk. Natsumi is over by the windows. Reversing the camera changes left and right. The door stays on Mei’s side of the pair. S2E04 F77 is compatible from the side, less decisive alone. Sitting at adjoining desks in early views reveals little about how the two see their friendship.
+
+**At practice.** S2E04 F458 has Shiki and Keke seated facing each other, stretching. At F505 Kanon and Chisato flank Shiki. Count the seven in the reverse views F513–514. From the left the order is Keke, Ren, Chisato, Shiki, Kanon, Kinako and Sumire. At F514 Mei lies across the threshold. Fourth of seven gives a precise sense to Shiki’s position in the trial. The place carries neither a promise to stay nor a formal center assignment.
+
+**At Ren’s.** S2E07 F1085 puts Natsumi in a purple chair, Ren and Keke together on the green sofa, Kanon in a chair on the other side. Four people hold controllers. Behind them Mei and Shiki are upright next to each other. Their legs are obscured. Sumire leans on the back, Chisato and Kinako are upright at the right. This view gives Shiki a good place to see the game. It gives her neither a seat beside Mei on the sofa nor a turn with a controller.
+
+S2E01 · Bundle SHA-256 fb01f64b67234a59d860e32bbda2101ef717f6aa8b9dce744e44dbb690ec4199
+
+S2E02 · Bundle SHA-256 ba05d45d79d6b6d5bbc16441a80aef66054439f6eaf5fc8bb688f49699871d74
+
+S2E04 · Bundle SHA-256 a503fa4cde9fa884dbda329f9934d5afa6a3454f558cdfd76e2e5a69e9b9653d
+
+S2E07 · Bundle SHA-256 13ed4318d43eae64006d647b0a00343b4ba7cafc3882a02f818cae22951753ac
+
+| Episode | Picture | Seconds | SHA-256 |
+|---|---|---|---|
+| S2E01 | F681 | 762.000 | 172225ad2392628adfedf53f66e1906bcaa3e3c7bc8254c164ddab86c6a4f59d |
+| S2E01 | F903 | 1008.007 | a1d74eb9d79bb66c1ef11f504b2a3a85daa32504f0651830afcd9beb6586a5a1 |
+| S2E01 | F907 | 1016.940 | 0425b9feed78f4f382442470ef4355f91e45b4408cbc0b92467fe1fc0a1b80a9 |
+| S2E02 | F565 | 560.000 | 9d666940a425e1f1621d8608d6dbb69cffc1b520800059b7946c06295d6bf9a7 |
+| S2E02 | F586 | 579.037 | ff770c098276c8f5db93cb3bc8c4c858ed9d865df132d3e49c733572445de183 |
+| S2E02 | F604 | 593.802 | 39376660a9abe993528c804e7e4a3fe66ca711ef66ee974d68dc37ec679b4a82 |
+| S2E02 | F616 | 602.400 | b84d22ddf039cd92589512a1fe65a6407ad43b475287c0a53bbf88b5b7f35fb6 |
+| S2E04 | F77 | 53.303 | 058b1a5cd20d1efc12c7412be2c4afcbe93d64e5f829a876672115ea2d0fa90c |
+| S2E04 | F458 | 492.420 | b2d4f92cac423f6a291ea7c9b74cdeb82a6f1f626a87b0a012e8fce9452a2e18 |
+| S2E04 | F505 | 532.741 | 2d73d77e9ea3ea7510af6d20a0931ffb7eb4a45d12752705cacb26898b6f7d07 |
+| S2E04 | F513 | 538.788 | d5e52a000192276287c68616165c86518a5da24fa8c60876060c3d666998edf1 |
+| S2E04 | F514 | 539.330 | c2f1e6cca6a9cfedf2df4329ec9b12318fd69876feff07358a7a2c0dde5b1015 |
+| S2E07 | F1085 | 1159.200 | 63cc1c9271bf6e0750ce98fc40452bb94fe32d5749471b6c146912de80699d97 |
+
+A-C-S3E03-01 · Shikkī<a id="source-a-c-s3e03-01"></a>
+
+22 December 2026, 11:23–11:25 UTC. Integrator corroboration after seeing I S3E03 L238 (blind_order_achieved: false). Compare the independent observation under cue 0204 with the corrected Japanese ASS, E307 in file order, 598.95–601.09. The subtitle gives シッキーが (“Shikkī”, a nickname for Shiki) as the subject of an unfinished thought about ゆいがおー (“Yuigaō”, the mascot), without a speaker label. The spellings in Latin letters here are project transliterations. The difference between referring to Shiki and addressing her matters here.
+
+The doll is on the bed. The integrator heard a soft “Shikkī ga” (“Shikkī”, subject), an audible break and “Yuigaō ni” (“into Yuigaō”, a possible change left unfinished) before the sharp incredulous rejoinder. The sparse native views are a poor guide. At F644, 600.000, both Mei in front and Keke behind her have their mouths shut. In the closer sequence, from 599.182 to about 600.77 the contours of Keke’s mouth vary repeatedly between wide, narrow and closed. Mei’s stay closed. The cropped pairs numbered from zero include a closure at 5, an opening at 9, a closure at 12, a smaller opening at 16 and a larger one at 18. Sumire comes into view with a different series of changes while Keke’s mouth is closed. Keep Keke for the nickname with high confidence. Separate the later comic sounds behind Mei (I S3E03 L409). Shiki is missing from the bed. Nothing requires her to have heard the nickname, welcome it, use one back or be greeted this way routinely.
+
+TEXT, STILL_IMAGE, BUNDLE_MEDIATED. Separate listening, Japanese stream 1 mix via the complete audio, mono 16 kHz, 591–608.9 seconds of the 591–609 excerpt. Native bundle stills and additional sampling from video stream 0 of the rehashed Japanese BD. The 48 reduced views start from a seek to 598.6 s, sampled at eight per second in three 4 × 4 sheets. The 56 pairs at source rate start from a seek to 599.15 s, relative PTS 0.032–2.326. Each pair shows 140 × 96 at (820,480) and (1250,584), two 5 × 6 sheets with four blank cells at the end. Read across each row. Measured clocks describe the samples, with no continuous playback, lip synchronization measurement or identification of an actor.
+
+| Sample | SHA-256 |
+|---|---|
+| Bundle | d764af25f9ce46c5ea9b7a05d027851e51089b2172ac9705ea9a3ad707ca985b |
+| Japanese ASS | 65b03929d54e343ef2272fbc90b5903887deef7cadf0660b5d4609c745e35642 |
+| Complete audio | b864d2145a93529b0704e300e77d7b4a16d607207778c2efb494ff9168e9f0f6 |
+| Listening copy | e26d4f8819131c8f0d1c979df6908580077b220206eb318807f0232d5a5bc5f0 |
+| F643 · 598.95 | cf919da87e75f23418af7965521af6f4695be216a0bab7ca54f237de87b70270 |
+| F644 · 600.0 | fa6f2bf7af481a6ea586f12a62e1b9b474cc66589610f298131e3b49ebe194bb |
+| F645 · 601.09 | 66dd3addd07c121ac15798f5393431658894f3502fe39c4c607dba50a00dcdf9 |
+| F646 · 601.81 | 302ef4d6d6fda0de8ff8b5c2220be335c9af39e9480ef8dd4e22a6f7e46a78d8 |
+| BD | 6a05a7db2cca85464836f678821b937c48205cde28873288726a10c926a93e7a |
+| View 1 | 4769b4002f94d7566b35db97a38d63617fdae34080b9e1e0f84903f565001bb5 |
+| View 2 | a63f2eb7c7439e311b54b2a60a7c30c1a4f5f1f58e5d61c80787180951d2327a |
+| View 3 | b4586ccee89d5659988572d7e99aa60e22662854c0c8b3d681641d9397ca2cac |
+| Pair 1 | a865fb15a9ded4f121c058f495c7367e12cc15c2ae5f9053078b8aefc33fc3be |
+| Pair 2 | fd0992cae24893018db28431a4dba178e74a327359ecc05aa5f92fd6bc2b76c2 |
+
+</details>
+
+### A remark over a repair
+
+CR4900 S3E07. The judgment at E200 depends on following the changes between the two most informative stills. The earlier check below included separate listening. The present comparison uses its written return.
+
+<details>
+<summary>A-C-S3E07-01 · inspection and SHA-256</summary>
+
+A-C-S3E07-01 · Who has the wrench?<a id="source-a-c-s3e07-01"></a>
+
+22 December 2026, 11:45–11:47 UTC. Integrator after the portraits and reviews (blind_order_achieved: false). TEXT, STILL_IMAGE, BUNDLE_MEDIATED. Japanese television BD. The corrected SRT names Aria and Kanon’s mother around the remark about their father. It gives no name at E200 (619.170–623.880). In the Japanese mix the protest about the relevance of a humanities education is sharp. After a gap the integrator heard what sounded like the same speaker letting the opening vowel run on, a much less emphatic observation about Dad and a long wondering end. A change of speaker at the gap would fit the family conversation.
+
+The nearest stills are poor evidence on that point. At F567 only the top of Kanon’s head shows. At F569 she’s facing Aria, who points toward herself. At F572 Kanon holds a wrench, eyes shut. Mother appears at the right. In that view she’s the one with her mouth open. Take samples between the last two views. Numbering from zero, Aria’s mouth alternates between open and closed near samples 2–11. Kanon has a series of changes at 16–24, a break at 25–27 as her eyes close and another long series at 28–61. In that last series compare 32–38 and 48–50. Aria turns but her mouth stays shut. This strongly favors **Kanon** at E200. The next admission of difficulty and thanks by name belong to her mother. No date for the start of the father’s absence or evidence of what Aria can repair follows.
+
+Separate listening, 606–630.4 s of Japanese stream 1 via the complete audio, mono 16 kHz working excerpt 606–631. Three native stills. One GPU pass over 615.75–624.75 of video stream 0 of the rehashed source, eight samples per second, crop 580 × 246 requested at (590,155), scaled to width 416. Three sheets, each read across six rows of four. These clocks locate samples. No continuous viewing, synchronization measurement or actor identification.
+
+| Sample | SHA-256 |
+|---|---|
+| Bundle | bd3843f006ee6de382ce0e32008710c79f83ad5391dfd4c3c28c761a7473af6b |
+| Japanese SRT | 33e3d3bf83c90b34cffb61b7cf0fb18593a8583b9bde68a48e690c7aa9c71068 |
+| Complete audio | e6935fd045805711e3620bd5d1e6c8cefaf788783241cc98306a4e0cf81b11f3 |
+| Listening copy | 5d720fb8784a51cf96bd1e40323e2b9893c0355f22b1f42473fd7af318cbf14e |
+| F567 · 614.739 | dce442862c133b3a47cc2a05fbce148c814f8a65f9273e712cd943d597a8bfbd |
+| F569 · 617.655 | 3e02d886fee23549e6166bcad8b9b8b22f192098afb3611a83c352a5abc26b3b |
+| F572 · 623.88 | 318a56cef4e0e6b51b9013101389a6658641f39739193d4825d3949c6ec8610c |
+| BD | 03484cd46380fc1b4343f6def91bf1171e4fc19bce9620a2d6e7b2808c35a000 |
+| Detail 1 | 207c0f2c8e034388efda3bf8da949d6e98a9111ba5571d546260171e7c71a025 |
+| Detail 2 | 9cfd909398967a9c39ef87dfd949adf4bb905fa9ba90b23f6f9a5db03ba58c52 |
+| Detail 3 | 9f767e0e0d0f9052849b94db8629d9de8b1b22a9fc7a9982f949440c60d0be70 |
+
+</details>
+
+### A change of neighbors
+
+CR4903 S3E06. The following return fixes positions in three views. For the intervening hand movement use the earlier CR3435 and CR3488 separately.
+
+<details>
+<summary>A-C-S3E06-03 · inspection and SHA-256</summary>
+
+A-C-S3E06-03 · On either side of Keke<a id="source-a-c-s3e06-03"></a>
+
+22 December 2026, 10:33 UTC. Integrator, Japanese television BD S3E06. TEXT, STILL_IMAGE, BUNDLE_MEDIATED. Corroboration of I S3E06 L219, CR3423 and CR4686 after reading the claims (blind_order_achieved: false). No listening, continuous movement or synchronization decision. Direct reading of E333–345 and three original stills from the verified bundle. Positions anchored. Identities inferred with high confidence from costume, hair and arrangement.
+
+Seen from the audience, Chisato, Keke and Sumire in positions five to seven in both wide views. Keke’s lowered eyes on the big screen at F1199, the open eyes at F1204. All three long skirts together at the left end. The first view falls at the printed change from E338 to E339. Allow it to illustrate the address without assigning a still to the sound of a name. At F1274, from behind, Sumire, Keke and Kanon at five to seven, joined hands up. One long dress beside Keke and two at the end. Reversing the view does not by itself explain the change. Chisato is now next to Kanon. A single common performance can have more than one arrangement of the people closest to Keke. These pictures supply no invitation by the family, sectional change within the song or timetable for bringing the rival groups together.
+
+Bundle SHA-256 c89dc2d46214f021aafb508054147a930e3017687877b6669d9dc3d14d956e30 · Japanese SRT SHA-256 274dedbadd1941f3bc5a763453b7ea15cf875b8c46c489920b2c1f2865a2b490.
+
+| Picture | Seconds | SHA-256 |
+|---|---|---|
+| F1199 | 1261.924 | a1338d2655d2f222b2a9e0a959a150623a907529e0e1fb8e54af1c4c0b6c673b |
+| F1204 | 1268.0 | e39c4bf5667f428d28a6fc5014892cee07a83e04d1c3dc0f8147affe7d442d71 |
+| F1274 | 1330.431 | 59c9d0527819137625d948fb7c9479f04bbde329d9d1597d4d8925c07ce921e6 |
+
+</details>
+
+### What the cut leaves out
+
+CR4908 · A-C-S2E07-02 · S2E07. In the music room Mei urges Ren to speak honestly (E541). A key hangs beside Ren’s face from a pink strawberry tag. Two hands appear to hold different parts of the same object. A view of Mei smiling excludes both hands. When both girls are visible again, Ren has the matching tag at her chest and Mei’s visible hand is down. The pictures strongly support a return. The release itself stays out of view. A shot of Kanon beside the files falls between two views of the key. The account of her work for Ren gives this image its context. Nothing here shows Kanon witnessing the return (E536–548, I S2E07 L157–159, CR1919).<a id="source-a-c-s2e07-02"></a>
+
+<details>
+<summary>Framing, access and SHA-256</summary>
+
+26 December 2026 · 02:53–02:55 UTC. Integrator after both accounts, `blind_order_achieved: false`. Targeted JT and FR inspection of the locked Japanese television edition. TEXT, STILL_IMAGE, BUNDLE_MEDIATED for the corrected Japanese event text and five retained pictures. Additional still samples taken directly from video stream 0, HEVC 1920 × 1080 at about 23.98 frames per second, original file 400,303,558 bytes, 1423.082 seconds. Japanese AAC stream 1, two channels, 48 kHz, was not played. No new hearing, continuous viewing, synchrony test or claim about the precise instant of contact.
+
+Samples decoded on the GPU. First selection from 1006 s for 20 s at six frames per second, scaled to 432 × 244. Sheets 3–6 of six reviewed, four columns of five rows read across. Second selection from 1026 s for 48 s at three per second, 320 × 180. Sheets 1–3 of six reviewed, six columns of four rows. On sheet 1 a key appears at the right of Ren’s face. Files and Kanon intervene. On sheet 2 the tag is held from above. Sheet 3 puts Ren on the left with the object in her hand.
+
+For the detail, 60 consecutive frames from the seek at 1040 s, no rate conversion. One sheet scaled to 236 × 132 per sample, read across in eight columns from zero. At 22–28 one hand pinches the tag from above and the lower fingers appear curled around the key’s square head. The surrounding pictures favor Mei above and Ren below. The crop omits the full arms. At 29–58 the framing excludes the hands. At 59 the two appear together. F975, F976 and F979 resolve the matching tag at Ren’s hand. The shaft and teeth are no longer clear. An independent reader inspected the same thirteen sheets and stills before seeing the proposals, then rechecked the key after disclosure. Both readings support a return. Both depend on the same pictures. The lower edge of F971 differs from that of the second selection at nominally 1040 s. Times locate the visual samples. No dialogue timing was inferred from a change of shot.
+
+| Witness | SHA-256 |
+|---|---|
+| Television file | a228596a9ac22f76054a57f930e1fcfb1634268756cace9dad7ad90f5f7a3e29 |
+| Locked bundle | 13ed4318d43eae64006d647b0a00343b4ba7cafc3882a02f818cae22951753ac |
+| Corrected Japanese text | e9102cffc33c27275f3921e259e609c59882e15e50ef003f223edb38067486d3 |
+| F971 · 1040.000 | 7294485c55961aed073609f2629e7b5c6e0ab63b30a46db5f94f463332ea8101 |
+| F973 · 1041.249 | 767593d1ad0b127b086b55418175a887a71255c0d1dffbd43d6acb6c4de6fbae |
+| F975 · 1042.500 | 56a0e2dcbcc0907e2bbf2453bdd073acd1f1bc4d522bc09d5503edbbc764f226 |
+| F976 · 1044.000 | 9eafed46e49b31e66fcfbb52a262edd716dfff97302d6ed4e92b90a1aad308de |
+| F979 · 1048.000 | bce8c84dc5c4e6499144bafdeb2f345eeaac0d00b509968e56c64df6fb28d339 |
+| First selection, sheet 3 | f84496e3890989e70462db8eaf606545cb03e807a2db6289e7faf0e94efbd032 |
+| First selection, sheet 4 | 110edf8cdb5a167a5e1f7ea7479917a8d5106951d51259f5bd7576964178859e |
+| First selection, sheet 5 | f43915453fe71d65b62d46c414729d704bb217218e179d718e1fcf37f8c0ba0a |
+| First selection, sheet 6 | 3df44edbbfaf5fe0ac3573c1c5e79d01c8e562170219459d04b3d16dadb7ffd9 |
+| Second selection, sheet 1 | c6c442998daf63b10b9c4f02d480dd36bd6a7d8084948f8e05314ba06a9bbbad |
+| Second selection, sheet 2 | 9a3f01d53b1dde8666a1765b2b5715adaeb4d3928265bc88344e80df2b579522 |
+| Second selection, sheet 3 | 3740abda063d45d876bcb2081a1e9ff83d7902320820e6e09a12c9076a90a57e |
+| Detail at the cut | 6bcecc14cfadcd4d35274736f36578148bdb98f35a4fc0bbb52f327498f49530 |
+
+</details>
+
+### A-C-S2E11-01 · Two holds on the street<a id="source-a-c-s2e11-01"></a>
+
+When Chisato asks about studying abroad she has already stopped Margarete once. At F1087 an outstretched arm and the edge of the jacket make the point of contact hard to place. At F1089 the view past the sole of Chisato’s shoe shows her hand around Margarete’s sleeve just above the cuff. At F1091 the hand is again visible on the sleeve. At F1092 hands are out of view. The corrected captions first give Margarete’s claim to have heard the answer at 1134.960 (E540–541). The question at E545 follows that claim. Correct the impression in Relationships L2439 that Chisato waits for the claim to stop her (CR4919).
+
+At F1108 Margarete’s arms are across her body and Chisato stands behind her with both hands down, clear of her. By F1109 Chisato has her by the waist. The first hold and this one are separate. The view from behind Margarete at F1089 favors her right arm over the left in I S2E11 L256. Chisato’s fingers close on the dark sleeve just above Margarete’s cuff. F1107 leaves one of Chisato’s hands hidden. F1108 and F1109 both fall within E546 on the caption clock, before Chisato’s condition at E547. No argument here depends on which arm or the instant of release. The sounds of the struggle and the sequence of voices come from CR2260. At E562 Margarete asks Chisato to let go. Neither observation establishes how willingly she talks.
+
+On 26 December 2026 the integrator checked the retained Japanese bundle pictures below at full size and the timing of the corrected Japanese text E535–551 against the claims (TEXT, STILL_IMAGE, BUNDLE_MEDIATED, `blind_order_achieved: false`). The question arose in the source review of the two accounts. No new hearing, continuous viewing or synchronization test. The event windows mark the captions. The clock in seconds is for navigation. The archive was checked against the existing lock, size and modification record. The Japanese text, manifest and retained pictures were checked by digest. No new edition or video derivative.
+
+Japanese television S2E11 · Bundle `6c243ceb228261d512357ba2be2c453a9ea10793c60ce86f96fbe8cf5feca041` · Manifest `919f71a27937bbd73642c4dfabe3de21cd0c5d635249586bccde0b39149635bd` · Corrected Japanese ASS `d0af239b4771f75711508008f573e966d3b8ba8a1be7d9f37bb2eef722f95851`.
+
+| Still | Seconds | Bytes | SHA-256 |
+| --- | --- | --- | --- |
+| F1087 | 1132.631 | 192581 | `7340acc9a29ae49dc386c5124e8db29f1b794c95c27b8195b44fca3b4265249e` |
+| F1089 | 1133.591 | 186498 | `455d36070348f530d18bcf0aed0a3edbf879fd68646d80268908a6a980cea1b3` |
+| F1091 | 1134.675 | 179114 | `27225624b1e0815572ae1df1fdf0d6a05d3a67f9f466cd245c334c303d076fae` |
+| F1092 | 1134.960 | 176316 | `e7df6e9cdae99e93a5ee91bb7a6a27edc800491278512d94ef6637c328b43bb9` |
+| F1107 | 1147.438 | 197491 | `e8dbb296b6e0f964306cbd5a1d794be14b3d1fa105e778ca11ed927879c22452` |
+| F1108 | 1148.000 | 208339 | `c53d7596edba5d3f44f5e966e4fe3fab169fd786de372f0bf4303241c66957b1` |
+| F1109 | 1150.000 | 205362 | `3730d0b6a7c0549712668a3c5a18c7f7e445c8193725ac6ba70a503a6d1e67f2` |
+
+### A-C-S2E09-01 · Who gets in touch first?<a id="source-a-c-s2e09-01"></a>
+
+On the phone identified as Kanon’s in I S2E09 L130, F266 at 249.708 shows Yuna’s 久しぶりーー (“Long time no see!”). Mao’s 後で 連絡くれる？ (“Could you get in touch later?”, line break rendered as a space) is legible below it in sheet 02, samples 11–17. By F269 at 252.961 the screen is loading. Keep both writers and correct the second locator (CR4922). On the video call the idea Mao credits to Yuna is こっちから連絡した方がいいって (“that we should get in touch first”, E146–148). “First” conveys initiative from their side. No particular respondent or form of reply is specified in the chat. Who chose video and who placed the call remain open.
+
+On 26 December 2026 the integrator read corrected Japanese ASS events E138–152 in file order, inspected the two bundle stills and checked the intervening print against the Japanese BD picture. A sample every sixth of a second from 249 to 254, stream 0, crop 1120 × 846 at (392, 130) scaled to width 632. Of the 3 × 3 sheets the integrator read sheet 02, samples 9–17 counting from zero. At 9 the greeting alone, at 10 a faint second entry, at 11–17 both messages legible (about 250.83–251.83). E139–143 give readings for both names. The frame locator and the scope of the proposed contact were the questions at issue.
+
+Both this check and the next used TEXT, STILL_IMAGE and BUNDLE_MEDIATED access after exposure to the studies and source reports (`blind_order_achieved: false`). Video files verified against their locked digests, bundles against size and modification stamp with earlier bundle digests retained. The Japanese tracks, stills and new sample sheets are separately identified below. Times for resampled pictures are nominal. A second reader inspected the same text and pictures for both questions and recorded observations before seeing the analytical claims. The reviewer knew the scope of the questions. No continuous viewing, new listening or claim of frame-accurate synchronization.
+
+<details>
+<summary>A-C-S2E09-01 · source identity</summary>
+
+| Evidence | SHA-256 |
+|---|---|
+| Japanese BD video file | `3803738996db2bdf2557965f4eeb77ee9b940830ff7d3d0429b68fec3fcba2c6` |
+| Prior bundle | `b873d0924a0eba40c594974eb79c94d94c8daac54c71c63fbc0c0387f39b468c` |
+| Bundle manifest | `b7ce98e74e8dc86add037b73c1ea2bf836e6fd3c4e7b55e96ef869d1be818f4d` |
+| Corrected Japanese ASS | `2ca0db53d608fd57043a1eca99aa5820d1aca861c3df7895bf49b8511ed9a44e` |
+| F266 at 249.708 | `49dfa37a6767faed416e2419339b0d9e42747e3aaa01688945b573278ee8a832` |
+| F269 at 252.961 | `9dca720a38c1b4a3e5c7d88710700e2a7cb53ec4acede0426b6129a5e48a018c` |
+| Sample sheet 02 | `154adb826064dbac08dd438ed3356162693ab0cc5aa79458ada138706d9713ae` |
+
+</details>
+
+### A-C-S3E08-01 · When the picture returns outside<a id="source-a-c-s3e08-01"></a>
+
+The picture shows Tomari at the tank during part of Shiki’s account of why Tomari cannot bear to see Natsumi hurt (E223–224). The subjects go unstated here. E212–214 helps supply them. Shiki’s own concern could also find expression in the words. By the start of E225 the picture is back outside. The earlier listening reports give Shiki both 姉者 (“elder sister”, Tomari’s distinctive address for Natsumi) and the encouragement after Natsumi reacts (I S3E08 L160–161,379, CR3687). Kinako’s demonstration of how to smile comes earlier. Shiki smiles too. Nothing establishes that Tomari heard this exchange or sent Shiki with a message (CR4923).
+
+On 26 December 2026 the integrator checked corrected Japanese SRT events E212–226 in file order and native stills F565 (680.534, Tomari and jellyfish), F569 (684.398, Shiki against leaves) and F571 (685.560, Natsumi facing Shiki). The question was which girl is in view at the address. All six 5 × 4 sheets from 651 to 691 seconds inspected, video stream 0, three pictures a second, whole image scaled to 384 × 216. Shiki’s slight smile around 653–660 is easy to miss beside Kinako pointing at her own cheek in samples 64–67 (counting from zero). By 75 Natsumi looks down. The blue room in 78–99 gives way to Shiki at 100. Shiki’s mouth is open in 102–103. These positions support the attribution at E225. The separate reviewer found no clear second opening in the reduced samples near 688 seconds. The attribution at E226 rests on the earlier listening reports. No syllable is timed to a cut here, and Natsumi’s response leaves assent open.
+
+<details>
+<summary>A-C-S3E08-01 · source identity</summary>
+
+| Evidence | SHA-256 |
+|---|---|
+| Japanese BD video file | `ee90aa1913362a4d77270095f7bdd1e2cb751378708738ad624727f1c90c5151` |
+| Prior bundle | `dc985b4bcae1c85d6e15892c620fd56d104efeb79d9accb037549eacd826a8dd` |
+| Bundle manifest | `dd17ac90fca9e15d9bc30523ceb883b9720e3948a56f716fcdf719dd7fde76e2` |
+| Corrected Japanese SRT | `2e8bc4651bf6289801dc61a48395a6a48469832ace6c7b3ef533cbbda54a3cb1` |
+| F565 at 680.534 | `be8a0bcccbff89c38c9d5cc393ce1050174a056dfb8e0426e5e9d348fa108058` |
+| F569 at 684.398 | `355ffa79f0a29db0f432bb9f5b3fb47cef5cfe864edd74f725c1bd1c858fbf74` |
+| F571 at 685.560 | `62bc5c8394b22398971e5b61db575ff330f4017a2d3d2e4f921e929b6665ad3e` |
+| Sample sheet 01 | `d556d2229d3543ec90d4ad7340910f8c26cba0048eecc7b5be814430004d3ba1` |
+| Sample sheet 02 | `4c18fe731d5285d9e70bcddcc4fe9ddaff356f0d0d9a0fff88ed97170b2c19f4` |
+| Sample sheet 03 | `54c0df5e83d1add9583c0daa4c7f3523c04deda909dbd1cde2b8c1b09450680a` |
+| Sample sheet 04 | `21c37356bfdf3968192664e9b335907c6d1bd8f8e636fce38d429ac8e27a573b` |
+| Sample sheet 05 | `d99f092d35c682dccef5bfd786cc371a0518701d1b3b80c8fc67194fc1eb5b2c` |
+| Sample sheet 06 | `e96a4f6d82fecdfbab1221ce13cf204db103808cfb634745630fa88c22086229` |
+
+</details>
+
+### A-C-S2E10-01 · Two catches<a id="source-a-c-s2e10-01"></a>
+
+The same word twice, 大漁 (“a big catch”), with no owner specified in the Japanese. The listener first hears an excited call, then the much quieter word as Sumire holds up her catch. Keke wonders why nothing is biting for her. Sumire teases her about her conduct. A splash near the end of the reply, then the word again, clipped and clear. This time Shiki holds two rods. Sumire and Keke react together according to E432. The audio alone leaves the number of people making the sound uncertain. Only the second remark caps the exchange (CR4924).
+
+Shiki is the likely speaker the first time. Sumire would be plausible from the catch alone. In the closer samples Shiki’s profile changes at the mouth around 781.8–782.2. Sumire’s smile stays closed and Keke’s mouth looks unchanged. In F660 Keke faces her rod with brows drawn and mouth open. In F663 there are five fish on each of Shiki’s lines, one rod in either hand. Her mouth looks closed there and open a little later in the second whole-image sheet, row three, columns five and six. The attribution to Shiki is strong for the second report. I S2E10 L135,213,248 associates the compact utterance with Shiki and links the two rods with a time near 13:01. The corrected Japanese ASS puts E426 at 781.79–784.06 and E431 at 788.30–791.24. Leave the earlier pitch report unassigned between these instances.
+
+On 26 December 2026 the integrator checked the Japanese ASS in file order, listened to 775.8–791.8 from the bundle’s complete Japanese MP3, stream 1 at source, mono 16 kHz listening copy, and inspected F660 and F663 and two samples of video stream 0. Whole image at 320 × 180, four pictures a second from 779 to 791, two 6 × 4 sheets. Crop 1472 × 410 at (224, 42) scaled to width 736, ten pictures a second from 781.3 to 783.3, two 2 × 5 sheets. Times nominal. Both sets read in full. Original video digest freshly verified. Bundle size and modification stamp checked against the lock, earlier bundle digest retained.
+
+TEXT, STILL_IMAGE, BUNDLE_MEDIATED and separate Japanese listening. The integrator had read both accounts, the proposed count and the reviewer’s objection (`blind_order_achieved: false`). A separate reader knew the three people, scene and two event numbers, recorded a hearing before opening the images and captions and recorded a second judgment before seeing the reports and proposal. Both listeners heard the word twice. The reader also considered a lower voice from Sumire. The pictures weigh against that alternative. Neither pass establishes exact lip synchronization, a new pitch measurement or a continuous audiovisual inspection.
+
+<details>
+<summary>A-C-S2E10-01 · source identity</summary>
+
+| Evidence | SHA-256 |
+|---|---|
+| Japanese BD video file | `5631c48fbb981c3e987a5e67ba9c3629a17bc23c27615be1115ad33b59648f7e` |
+| Prior bundle | `dd2a99010effd2c90809ad6bb8aca96b487668d03d0d90ab8641d5475a867652` |
+| Corrected Japanese ASS | `fe1058a7e7db7998a81b899c60706fa254fe53b7a5d2ec2c9454b638bf55da01` |
+| Japanese mix MP3 | `9fd03f79a69edb43ce70e17f43dfd46a42c81be5809266f0bdcebf8bdc95caaf` |
+| Listening copy | `d26eae6c747c2f3db97e938590a9725791655421d5f1bb3b64fbc42594d2de4d` |
+| F660 at 783.950 | `2568666987fcea4f1549f87442e2d0b77419fb121064f30e1274465d28216e90` |
+| F663 at 788.300 | `e1224604bc34a3b1032a46fe13011c6b4654cb624c347aabb361855146bb43e9` |
+| Whole image · sheet 01 | `f3c8e33b9bbd829773ed344db2fd8cfa891e784f86eab9d9cf673811529efd16` |
+| Whole image · sheet 02 | `d863b98bb8dfe250ec4dd4fe104a747ae701bf344c72b7ad10b943197e2cb496` |
+| Faces · sheet 01 | `412ff14e550dee23e9c8292e71cdf56226b00a3f3267cc97a8d384b07b9795d7` |
+| Faces · sheet 02 | `6b9cec11a93f4486a73950fb2b3c88cc71ad9cf0b572f0265574cba501dfb3d4` |
+
+</details>
+
+Decisions affecting this record · [CR4801](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4801) · [CR4804–4805](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4804) · [CR4807](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4807) · [CR4809–4810](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4809) · [CR4812](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4812) · [CR4815](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4815) · [CR4824](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4824) · [CR4846](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4846) · [CR4849–4851](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4849) · [CR4855–4860](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4855) · [CR4867–4870](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4867) · [CR4896–4900](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4896) · [CR4903](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4903) · [CR4908](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4908) · [CR4919](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4919) · [CR4922–4924](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4922)

@@ -4201,3 +4201,45 @@ The extra time matters. Matched Japanese cue spans give 47.38 and 56.02 seconds,
 Count the club entrance apart from the room and the number of empty places comes to eleven, including the lab. The first voice sounds strongly like Kanon. Kinako enters and the two share the question about a dream. The graduating pairs seem to exchange material. What Chisato and Ren had together now passes through Keke and Sumire to Mei and Shiki. What Sumire and Keke had passes through Chisato and Ren to Natsumi, Margarete and Tomari. The room, the lab, the café and the gate can come back without their occupants while those voices make company audible. The credits offer the viewer a form of participation unavailable on the field. A commemorative arrangement explains it well. There is no evidence the six hear this return, join their seniors on that stage or have already come back to any of those places. After the portrait one shoe comes down over the road lettering and rises. A last airborne stride still goes to Kanon. Stars and sound last beyond it, then stars alone. The picture supplies no date of departure or landing. (E12 MD 09, E563–566, 574–590, F1087–95, CR4320–22, 4327, 4404–05, 4408–10.)
 
 The test after graduation would be whether six can choose a song and distribute its difficult parts, hear a refusal and revise the work without a senior being there to settle it. There is reason to expect them to ask each other for help. There is equally good reason to expect a dispute over how much practice, visibility or prominence anybody needs. Nothing in the victory or in the last credit resolves that dispute in advance.
+
+## Phase A · The second volume revisited
+
+These television findings through S3E12 govern the passages specified below. Earlier wording keeps its original date and evidence horizon. I marks a report from the independent audiovisual reading. CR numbers refer to the claim history. Source checks are in the audiovisual index.
+
+### The lights before the count
+
+LLS-MD-S2E12-05 · L1833 · CR4807. The two spectators already have one light each at F825 (992.700) and F826 (993.210). Yuna’s offer and the likely thanks from Mao precede the sense of distance, then comes the prospect of cheering for Liella! (E443–449). Leave open how much consolation lies in a role the former champions could have planned for themselves before they arrived. Read the reception of LLS-MD-S2E12-02 with CR2318 and A-C-S2E12-01. No change to the musical event boundaries.
+
+### What the privilege pays for
+
+LLS-MD-S3E12-05 · L3999 · CR4812. For the spoken account of this exception, keep three things distinct. Ren reports the permission for tonight. News of her likely part in running Yuigaoka from spring comes from Sumire. The university plan is Ren’s. That any of this can help the five sit down to supper and think up a song is already a consequence of the expectation of future service. No administrative partnership or commission to make music is needed (E288–316, CR4265–4266, CR4356, LLS-A-TV-S3E12-Q10).
+
+### A hum and a count
+
+CR4824, CR4825. Add direct hearing at L888 for S2E07 E0094, 185.96–188.76, the title and reservation sign at the café. Brief groups of pitched vocal sound and a lengthened note. The open issue is the source. Keep M0/M1, well short of a named performance or evidence for Ren’s powers of composition (CR1886, Q11).
+
+The corrected Japanese tracks at S2E02 E0183 and S2E04 E0205 also mark humming. Compare the rollers in LLS-MD-S2E02-06, the chime and cleaning in S2E04 (CR1076, CR1426), and the cut from Natsumi’s calculations to a smiling sound in S2E05 (I S2E05 L128,225). The earlier listener identifies Kinako on the way home. The caption names her in the classroom. The independent listener reports Natsumi in the clubroom. The fourth sound at the café breaks the absolute negative for one episode in I Retro L99,160–161,513,642. Only the first two and the café came back in a search of the eight listed episodes’ Japanese captions for 鼻歌 (“humming”), 鼻唄 (“humming”, variant spelling), ハミング (“humming”) or 口ずさ (part of a verb for singing or humming to oneself). Searching for a word can recover a sound the count missed. It can also miss a sound a listener noticed.
+
+CR4826. At LLS-MD-S3E05-08 keep M3 for finding someone and M2 for what her singing suggests about her powers, as in CR3352. By the time Kanon can call Keke’s name the question of where she is has changed into the problem of what to say to her. The question Keke’s sister Mengmeng brings to the visitors afterward is harder still. Neither a count of billed songs nor the special test for major singing in I Retro L157–162 matches the unit of the directory. It can also give M3 to the making of an agreement in practice, as at LLS-MD-S2E02-03.
+
+### What remains of the older five
+
+CR4849 and CR4850. S2E06, D6-E04 at L738, also L748, L836 and L1920. Keep M2 for the encounter, with M1 as the rival if one counts only the reference to an older show. Strengthen the title. The earlier Japanese mix of *Starlight Prologue* supplies a specific refrain and a following instrumental passage to listen for. The comparison continues through Kinako’s question about a dream, at E264, and gives a positive result against controls for the spoken question about aims, E267–268. A listener lost the sound around 500 s. The match remains measurable in the interval from 507.5 to 507.7 s, close to the independent estimate at the question about Natsumi’s aims. No precise end, no assignment to a device. Keep the earlier accounts at CR1613, CR1616, CR1700 and CR1817 with that distinction. See Q14, I S2E06 L137–139,235–237.
+
+The performance on the screen gives Kinako and Natsumi a common point of reference. How much of the music either hears remains open. Kinako takes it up as a challenge to everyone in her year. Natsumi’s later choice of what to put before her viewers has to be read from the replacement of the advertisement. A click without a view of the screen would leave that change in doubt.
+
+CR4851. LLS-MD-S3E07-10, L3114–3118. A sound test succeeds at the first street display. For a count at the next one, start with two sets of legs at F941 and look for nine at F949 during E354. The earlier talk of records helps identify the group. The music at this display is still in dispute. Keep CR3595–3596, with the closer locator in Q15 for the group reported at I S3E07 L185.
+
+### Who might sing for the school
+
+CR4856. LLS-MD-S2E05-02 at L418–433. Before Kanon’s argument for hearing all eight, distinguish the likely question from Sumire about demanding so much of first-years, an acknowledgment probably from Ren and a suggestion much more firmly attributable to her that the second-years could handle the festival while the first-years prepare for districts. The same people who would save effort by staying out of the festival are later heard agreeing in turn. Keep the existing ruling on the music under the answers. Q17 concerns attribution before them (S2E05 D463–490, CR1489–1491, I S2E05 L161–162).
+
+### Either side of Keke
+
+CR4903 S3E06. Read L2960 beside L2976. At F1199 and F1204, facing the performers, Chisato, Keke and Sumire occupy places five through seven. All three long skirts are at the left. At F1274 from behind, read across again. Sumire, Keke and Kanon. A reversal of view by itself would leave Chisato in the third place of that set. Keep the movement of the gold bands and glove and the closing fingers at F1261–1262. The joining of the hands accounts for part of the change. The billing still sets eight names above three (I S3E06 L219,226, A-C-S3E06-03, CR3423, CR3435, CR3488, CR4686).
+
+### Sunny Passion on two screens
+
+CR4910 · LLS-MD-S3E06-04 and LLS-MD-S1E03-05. The distinction at L2838–2842 matters for the other appearance of a performance on a screen. In Japan a beat accompanies the playback on Keke’s laptop (I S1E03 L155–157, CR0172). In Shanghai the independent report hears the score take over (I S3E06 L157–158). The other listening returns leave a possible voice audible under the comments. No secure title for that sound follows from the later appearance of *HOT PASSION!!* (CR3427, CR3463, CR4684). The case for a decisive change in Keke’s interests can rest on her search and return to the display.
+
+Decisions affecting this record · [CR4807](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4807) · [CR4812](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4812) · [CR4824–4826](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4824) · [CR4849–4851](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4849) · [CR4856](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4856) · [CR4903](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4903) · [CR4910](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4910)
