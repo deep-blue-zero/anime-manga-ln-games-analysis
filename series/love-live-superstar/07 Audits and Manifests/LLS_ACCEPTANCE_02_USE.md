@@ -5,7 +5,7 @@ artifact_id: LLS-A-R-REVIEW-02
 artifact_type: acceptance_appendix
 parent_id: LLS-A-R-REVIEW
 generation: V2.5
-version: '1.0'
+version: '1.1'
 date: '2026-12-26'
 status: canonical
 source_boundary: Japanese television S1E01-S3E12 only
@@ -36,7 +36,7 @@ Read the answers before opening the design and the source review. The separate r
 
 ## Find a case
 
-Follow the name for both answers and the model link for the individual reconstruction. Every second answer uses the same [shared study of relationships](../05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md). The [shared rule review](LLS_ACCEPTANCE_01_RULES.md#model) covers that whole study. A and B give the two conditions. The labels concern what each answer can justify about a new situation.
+Follow the name for both answers and the model link for the individual reconstruction. Every second answer used the same study of relationships. For present use see the [corrected study](../05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md). The [shared rule review](LLS_ACCEPTANCE_01_RULES.md#model) covers that whole study. A and B give the two conditions. The labels concern what each answer can justify about a new situation.
 
 | Case | Model | Evidence | Individual · A / B | Shared · A / B |
 | --- | --- | --- | --- | --- |
@@ -102,7 +102,7 @@ A second source reader for each group saw X and Y, the question, both unsigned a
 
 All lengths are bytes in UTF-8 with LF endings. Use the Markdown source. Each question, set of grounds and judgment has a second-level heading consisting of the subject key alone, then a blank line. Take the key after “Case” without changing it. Join the sections with one blank line between them. Use the order of the cases on this page for questions and grounds and the order in each group below for its judgments. For either response, remove the outer quotation marker and one space from each line. End each text with a single LF. For the grounds only, remove the twenty editorial translations in parentheses enclosing italics, including their preceding space. These additions use a single asterisk on each side of the translation. The digests are SHA-256.
 
-To recover a tested model, keep its first-level title and the blank line. Add the body up to the end of the last paragraph before the expandable source links. Leave out the navigation and any subsequent review note at the top. The total length in the case record fixes how much text to take back from the end of the body.
+For the [shared study](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9b795e96ee3fe8ddc4cb7a230b82115b72bc4f1d/series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md#model-as-tested) and [Chisato’s individual model](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9b795e96ee3fe8ddc4cb7a230b82115b72bc4f1d/series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_CHISATO_RECONSTRUCTION.md#model-as-tested), use these linked copies of version 1.0. The [subsequent correction](LLS_ACCEPTANCE.md#mei-and-shiki-at-practice) applies to the present edition. The other 22 individual models are unchanged. To recover a tested model, keep its first-level title and the blank line. Add the body up to the end of the last paragraph before the expandable source links. Leave out the navigation and any subsequent review note at the top. The total length in the case record fixes how much text to take back from the end of the body.
 
 Question file · 16,520 bytes · `4862cc7b28c1d8597e41a9f9b8c7e02a2c3402d85ab5ab3e272ca559ca1c0cfc`
 

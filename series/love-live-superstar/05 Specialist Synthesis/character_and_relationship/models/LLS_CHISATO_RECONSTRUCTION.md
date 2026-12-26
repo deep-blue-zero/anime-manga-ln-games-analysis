@@ -7,7 +7,7 @@ subject_id: LLS-CHAR-CHISATO
 subject: "Arashi Chisato"
 analysis_subject_id: "love-live-superstar:arashi-chisato@television-anime"
 subject_lookup_commit: c358c2abcae9613c2a2ef815f4849d6ac546adcc
-model_version: '1.0'
+model_version: '1.1'
 model_architecture_commit: a1873ba0c1e725ea9cbd194f34aa076ca50970fa
 continuity: Japanese television
 temporal_boundary: S1E01-S3E12 with narrower windows by state
@@ -16,7 +16,7 @@ inspection_lanes: [TEXT]
 performance_basis: "Acting and sound only as supported by the reconciled records and targeted source checks."
 excluded_evidence: "Use only admitted television evidence and reconciled findings. Supplements and other continuities are unadmitted. Hypothetical choices cannot supply evidence."
 generation: V2.5
-version: '1.0'
+version: '1.1'
 date: '2026-12-26'
 status: canonical
 source_boundary: Japanese television S1E01-S3E12 only
@@ -113,13 +113,13 @@ Read these entries at the point indicated. A recollection may describe something
 
 ## What the test changes
 
-[Hypothetical · NO_GROUND_TRUTH](../../../07%20Audits%20and%20Manifests/LLS_ACCEPTANCE_02_USE.md#case-chisato) · The conclusions here govern use of the text below. The question adds no evidence to the series. Line references to this model count the title as line 1 and a blank line as 2. Line 3 begins after the heading “Model as tested.”
+<a id="model-as-tested"></a>[Hypothetical · NO_GROUND_TRUTH](../../../07%20Audits%20and%20Manifests/LLS_ACCEPTANCE_02_USE.md#case-chisato) · The conclusions here govern use of the text below. The question adds no evidence to the series. Line references to this model count the title as line 1 and a blank line as 2. Line 3 begins after “Corrected model”. For the original exercise use [version 1.0 as tested](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9b795e96ee3fe8ddc4cb7a230b82115b72bc4f1d/series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_CHISATO_RECONSTRUCTION.md#model-as-tested). The [S3E12 correction](../../../07%20Audits%20and%20Manifests/LLS_ACCEPTANCE.md#mei-and-shiki-at-practice) changes the order of two replies at L168.
 
 In both versions Kinako, Mei and Shiki want time to practice tomorrow. They can show Chisato the problem now. The reader with the shared study was too hesitant about Chisato taking a look. The other reader may be too sure of an immediate correction. Chisato corrected Sumire for rushing and Ren for holding too long in one drill. Even a shared turn could call for different advice. Three different mistakes could have a common cause (S1E11 CR0781, CR0788, S2E05 CR1448–1450). R02 supports observation more strongly than any particular diagnosis.
 
 **Correction to R11, L266.** Chisato’s pursuit involves two separate holds. A hand on Margarete’s sleeve by the wrist at F1089 precedes the caption about Kanon’s answer. At F1108 there is space between them, at F1109 a hold at the waist. After explaining her family’s terms Margarete asks Chisato to let go (S2E11 E535–562, CR2259–2261, A-C-S2E11-01). The timing of either release remains unsettled.
 
-## Model as tested
+## Corrected model
 
 ## Start here
 
@@ -286,7 +286,7 @@ Their answer makes the group's reliance on her a problem. She arranges to spend 
 
 ### Chisato@S3E12 · Another president can start
 
-**Role ending.** Through graduation and the farewell, distinguish the six practicing on their own from the five who've come together at Keke's invitation. On the roof Chisato looks up after recalling the strange strength she got from hearing that things would be all right. There was no real basis for the assurance, as she remembers it. It's likely Sumire who answers about giving it their all and looking ahead. Confidence could do something for Chisato even before there was evidence to justify it. In the earlier scene with the six, Shiki reports that they've already chosen Mei. Mei says nobody told her. She'll take office on condition that Shiki serve as deputy. Shiki agrees. Kanon looks in. We have no comparable evidence for Chisato witnessing the bargain or any list of participants in the earlier choice (I S3E12 L137). She can still ask Mei for something very demanding and get a promise in return. The five can give the six a performance. None of that settles how the six will rehearse next year or how far Chisato will get in dance (E194–267, E273–316, E526–528, E535–587, CR4253–4256, CR4259–4261, CR4263–4264, CR4267–4269, CR4303, CR4348–4349, CR4524, CR4526–4527, CR4532, CR4576, CR4607, CR4722, LLS-MD-S3E12-05 and LLS-MD-S3E12-09).
+**Role ending.** Through graduation and the farewell, distinguish the six practicing on their own from the five who've come together at Keke's invitation. On the roof Chisato looks up after recalling the strange strength she got from hearing that things would be all right. There was no real basis for the assurance, as she remembers it. It's likely Sumire who answers about giving it their all and looking ahead. Confidence could do something for Chisato even before there was evidence to justify it. In the earlier scene with the six, Shiki identifies Mei as president. Mei says nobody told her. Only then does Shiki report that everyone decided a little earlier. Mei will take office on condition that Shiki serve as deputy. Shiki agrees. Kanon looks in. Who took part in the earlier decision and whether Chisato witnessed the bargain remain open (I S3E12 L137). Chisato can still ask Mei for something very demanding and get a promise in return. The five can give the six a performance. None of that settles how the six will rehearse next year or how far Chisato will get in dance (E194–267, E273–316, E526–528, E535–587, CR4253–4256, CR4259–4261, CR4263–4264, CR4267–4269, CR4303, CR4348–4349, CR4524, CR4526–4527, CR4532, CR4576, CR4607, CR4722, LLS-MD-S3E12-05 and LLS-MD-S3E12-09).
 
 ## Decisions
 

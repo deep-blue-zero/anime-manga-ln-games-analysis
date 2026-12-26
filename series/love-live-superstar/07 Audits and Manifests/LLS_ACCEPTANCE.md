@@ -4,7 +4,7 @@ series: LLS
 artifact_id: LLS-A-R-REVIEW
 artifact_type: acceptance_record
 generation: V2.5
-version: '1.0'
+version: '1.1'
 date: '2026-12-26'
 status: canonical
 source_boundary: Japanese television S1E01-S3E12 only
@@ -23,7 +23,7 @@ do_not_use_as_literary_evidence: true
 
 > **R · Reconciled television edition** Current edition on integration. Japanese television S1E01–S3E12 only, full spoilers. [Corpus map](../01%20Source%20Lock%20and%20Inventory/LLS_CURRENT_STATE_AND_CORPUS_MAP.md) · [Evidence basis](LLS_PHASE_A_PRODUCTION.md)
 
-[Read the edition](../08%20Full-Series%20Synthesis%20and%20Release/final_release_package/LLS_TELEVISION_RELEASE.md) · [Compare the two readings](../08%20Full-Series%20Synthesis%20and%20Release/comparative_reference/LLS_CROSS_READING.md) · [Rules and limits](LLS_ACCEPTANCE_01_RULES.md) · [Cases and answers](LLS_ACCEPTANCE_02_USE.md) · [Handoff](#for-the-designated-evaluator)
+[Read the edition](../08%20Full-Series%20Synthesis%20and%20Release/final_release_package/LLS_TELEVISION_RELEASE.md) · [Compare the two readings](../08%20Full-Series%20Synthesis%20and%20Release/comparative_reference/LLS_CROSS_READING.md) · [Rules and limits](LLS_ACCEPTANCE_01_RULES.md) · [Cases and answers](LLS_ACCEPTANCE_02_USE.md) · [Handoff](#for-the-designated-evaluator) · [S3E12 correction](#mei-and-shiki-at-practice)
 
 **Decision for Phase A.** The television evidence supports 23 individual portraits and 23 separate reconstructions. Thirty other entries remain deferred. The [qualification record](LLS_CHARACTER_MONOGRAPH_QUALIFICATION.md) gives the reasons. All fourteen specialist studies, the four evidence guides, the shared relationship study and the [full essay](../08%20Full-Series%20Synthesis%20and%20Release/core_synthesis_documents/LLS_TELEVISION_SYNTHESIS.md) have decisions here. Together with qualification and this record the edition has 68 assignments. Two appendices belong to this review. Use the latest amendment under each heading. A decision about an earlier text explains the revision history.
 
@@ -1366,13 +1366,13 @@ Return to the revised text · 3,836 bytes · `5f4ef51bd42cfd35ddd3825fe41c4f73af
 
 ### M-CHISATO
 
-[Arashi Chisato wants to stand beside you](../05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_CHISATO_CHARACTER_MONOGRAPH.md) · [Reconstruction](../05%20Specialist%20Synthesis/character_and_relationship/models/LLS_CHISATO_RECONSTRUCTION.md) · [Rule review](LLS_ACCEPTANCE_01_RULES.md#rc-chisato) · [Use test](LLS_ACCEPTANCE_02_USE.md#case-chisato)
+[Arashi Chisato wants to stand beside you](../05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_CHISATO_CHARACTER_MONOGRAPH.md) · [Reconstruction](../05%20Specialist%20Synthesis/character_and_relationship/models/LLS_CHISATO_RECONSTRUCTION.md) · [Rule review](LLS_ACCEPTANCE_01_RULES.md#rc-chisato) · [Use test](LLS_ACCEPTANCE_02_USE.md#case-chisato) · [S3E12 correction](#mei-and-shiki-at-practice)
 
 **Prior decision.** The following review records the earlier comparison text. The amendment below governs the release.
 
 <a id="m-chisato-alone"></a>
 
-**Self-containment.** The reader could follow the girl who gives the lessons before she will take a place beside Kanon. Two short passages needed speakers.
+**Self-containment.** The reader could follow the girl who gives the lessons before she will take a place beside Kanon. Two short passages needed speakers. [Recheck of the amended passage](#mei-and-shiki-at-practice).
 
 1. Chisato wants something of her own to give Kanon. Winning the dance contest could tell her how well she dances. It takes Kanon to tell her how much she has already given.
 2. Sumire gets a harder step almost immediately. For Kinako, praise for mastering the basics comes with instructions to rest.
@@ -1388,7 +1388,7 @@ Reader’s nine findings before integration · 1 pass · 2 pass · 3 pass · 4 r
 
 <a id="m-chisato-fidelity"></a>
 
-**Fidelity.** The two speakers can be recovered at different levels of certainty. Chisato answers Kanon before Keke launches the performance. The first singing voice remains in dispute (S1E06 C341–344, CR0406, CR0409, I S1E06 L173,243). Kinako speaks after the count. One listening account gives that count to Chisato. Her signed message on the fox stands even if someone else is counting (S3E10 E194–201, CR3901–3902, CR3973, I S3E10 L133,182,227).
+**Fidelity.** The two speakers can be recovered at different levels of certainty. Chisato answers Kanon before Keke launches the performance. The first singing voice remains in dispute (S1E06 C341–344, CR0406, CR0409, I S1E06 L173,243). Kinako speaks after the count. One listening account gives that count to Chisato. Her signed message on the fox stands even if someone else is counting (S3E10 E194–201, CR3901–3902, CR3973, I S3E10 L133,182,227). [Recheck of the amended passage](#mei-and-shiki-at-practice).
 
 The year of study in the request concerns Margarete. The call about Keke falls after the encounter at the door and before the tickets (S2E11 E391, CR2253, S3E01 E91–96, S3E04 CR3192, S3E05 CR3228, CR3236). In Shanghai Keke pauses over Sumire’s mention of her family. Once she starts describing the place at center she asks for it almost immediately. The later changes of position give Chisato a place beside Keke in one view and beside Kanon in another. They tell us little about what she heard in private (S3E06 E105–133, F1199, F1204, F1274, CR3390–3391, CR3394, A-C-S3E06-03).
 
@@ -1448,7 +1448,7 @@ Additional portrait-only reading 3 · 12,271 bytes · `09d15a4a90c8783cbf384a5b7
 
 ### RC-CHISATO
 
-[Arashi Chisato · Whose turn to try?](../05%20Specialist%20Synthesis/character_and_relationship/models/LLS_CHISATO_RECONSTRUCTION.md) · [Rule review](LLS_ACCEPTANCE_01_RULES.md#rc-chisato) · [Portrait](../05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_CHISATO_CHARACTER_MONOGRAPH.md) · [Use test](LLS_ACCEPTANCE_02_USE.md#case-chisato)
+[Arashi Chisato · Whose turn to try?](../05%20Specialist%20Synthesis/character_and_relationship/models/LLS_CHISATO_RECONSTRUCTION.md) · [Rule review](LLS_ACCEPTANCE_01_RULES.md#rc-chisato) · [Portrait](../05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_CHISATO_CHARACTER_MONOGRAPH.md) · [Use test](LLS_ACCEPTANCE_02_USE.md#case-chisato) · [S3E12 correction](#mei-and-shiki-at-practice)
 
 Six rules passed and twelve retain bounds. Keke claims the perfect combination and shows quick thumbs. Chisato discounts the game and Kanon sees promise in it. A rule about correcting movement gets its best support when Chisato has opposite faults to correct in the same exercise (S1E02 J277–290, CR0087–0088, S1E11 CR0781). In her rap, Chisato’s dance stirs up a storm. 嵐, Arashi, makes the joke hers. The ending of that line has little claim to be her ordinary way of speaking (S1E10 C77–84, CR0732, I S1E10 L132).
 
@@ -3130,7 +3130,7 @@ Return to the revised text · 10,857 bytes · `0eb784f11bd9efcba4bb517847be54510
 
 ### MODEL
 
-[Relationships and behavior](../05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md) · [Rule review](LLS_ACCEPTANCE_01_RULES.md#model) · [Use tests](LLS_ACCEPTANCE_02_USE.md)
+[Relationships and behavior](../05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md) · [Rule review](LLS_ACCEPTANCE_01_RULES.md#model) · [Use tests](LLS_ACCEPTANCE_02_USE.md) · [S3E12 correction](#mei-and-shiki-at-practice)
 
 **Accepted for use with the recorded limits.** The relationship study must be able to distinguish similar acts by people who have different things at stake. When Margarete tries to leave, Kanon stops her. The viewer reports that Kanon releases her before she explains what the lost contest meant. Chisato later gets an answer about Vienna and Margarete still has to ask to be released (I S2E11 L195–197, I S2E11 L256–262, S2E11 CR2247, CR2260–2261). The revision makes the comparison available without treating either answer as a free choice of confidante. A later trip to help Keke brings back the hands on Margarete’s shoulders to quite another purpose (S3E05 CR3247, CR3331).
 
@@ -3863,3 +3863,23 @@ Accept the amended R texts within Japanese television S1E01–S3E12 only. Use th
 The unresolved questions include a vocal handoff ([CR4802](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4802)), how Keke values a display against a meal ([CR4811](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4811)), an earlier call to Sumire ([CR4838](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4838)), the sound accompanying Chisato’s pose ([CR4879](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4879)), two possible speakers ([CR4880](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4880)), a voice marking time ([CR4882](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4882)) and the musical center of a passage in the final episode ([CR4934](../06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4934)). For the last, emphasis at the end and the earlier result for the sung span answer different questions. No conclusion about an unseen procedure, a precise vocal blend or what a continuing group of six will achieve is required. No outstanding observation prevents release at the stated precision. A stronger claim may require a new return.
 
 The earlier episodes, season findings, retrospective, two research editions and their reviews stay at their recorded horizons. Phase B awaits separate owner authorization and supplied sources. Only evidence admitted under that later decision could support a Phase C successor.
+
+## Mei and Shiki at practice
+
+**26 December 2026 · R 1.1 · REVISE.** Mei objects before Shiki reports a group decision. The [first release candidate](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/commit/9b795e96ee3fe8ddc4cb7a230b82115b72bc4f1d) reversed those replies in MEI.6 and in two accounts of Chisato’s last days as president. This erratum applies [CR4254](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/d16d17060b5c942bd7da4fd5db55f68480e90045/series/love-live-superstar/06%20Evidence%20and%20Indexes/LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_07.md?plain=1#L254) and the [earlier correction to T](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/aa564dd1f09275588980e7e3ac8094d01b8a34d3/series/love-live-superstar/05%20Specialist%20Synthesis/TV%20reading/LLS_ACCEPTANCE.md#a-t-s3e12-01). The decision and the report of it occur at different times. CR4349 lists the report before the exception. For the order of speech the timed turns are decisive.
+
+In S3E12 Shiki addresses Mei as president. Mei orders another set before asking who holds office. Shiki names Mei. After Kinako and Tomari speak, Mei protests that nobody told her (E207, 06:59.88–07:01.92). Shiki then says everyone decided a little earlier (E208–209, 07:01.92–07:04.05). Mei’s protest therefore cannot be a reaction to the word “everyone”. The Japanese caption file was checked again in file order. The times mark caption intervals. Attribution of the two unlabelled turns follows the existing scene and dialogue records, including CR4253–4256 and [Mei’s R13](LLS_ACCEPTANCE_01_RULES.md#rc-mei). No new hearing or viewing is claimed.
+
+After a separate objection to Natsumi’s phone, Mei tells Shiki that she will take office only if Shiki becomes deputy. Shiki agrees (E210–222). The scene leaves open who took part in the earlier decision and how they reached it. Nothing establishes Mei’s prior assent. A wish for company and a wish to surprise Shiki in return remain compatible. Kanon looks in on the six. Chisato’s access to that exchange remains unknown.
+
+**Self-containment · Chisato · accepted.** An independent reader with only the portrait checked motivation, ordinary and exceptional choices, reasoning, speech, relationships, preferences, development, a new rehearsal problem and limits. The reader asked for a clearer subject for the question about the presidency. The amended paragraph names Mei and includes Shiki’s answer to the deputy proposal. The reader checked it again. Chisato’s advice about a transition remains easier to infer than her willingness to leave the judgment to Mei.
+
+**Fidelity · all three texts · accepted with existing limits.** A separate reader compared the old and revised texts, Japanese captions, episode reports and existing decisions. The check covered the changes in context, openings, relationships and exit states, including the further clarification in the portrait. The office explains why Mei’s command matters (JUSTIFIED_ROLE_REFERENCE). The time of her discovery and the limits on Chisato’s knowledge matter separately (KNOWLEDGE_BOUNDARY_REQUIRED). The earlier readings, individual Mei and Shiki reconstructions, rule judgments and the 138 decisions in the comparison retain their scope.
+
+The [use record](LLS_ACCEPTANCE_02_USE.md) preserves the original questions, responses, judgments and digests. Chisato’s exercise concerns practice in S2E05 and Mei’s concerns the science room in S3E03. Neither depends on this later appointment. There was no new trial. The earlier decisions under each heading identify the texts then reviewed. The table gives working lines and SHA-256 for the corresponding bodies. In the shared study the version line also changes at L5.
+
+| Text | Line | Version 1.0 | Version 1.1 bytes and SHA-256 |
+| --- | --- | --- | --- |
+| [Shared study · MEI.6](../05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md) | 259 | [`6b874fa725677c9544ee2f096516fed1c1a57fc6499bf7be42c98882a621ef33`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9b795e96ee3fe8ddc4cb7a230b82115b72bc4f1d/series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/LLS_RELATIONSHIPS_AND_BEHAVIOR.md) | 255,255 · `4fc9c6cd536b1fd8e1e8400310e8bf0647de3f22a38d88f6eb30a8dc77779a16` |
+| [Chisato’s portrait](../05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_CHISATO_CHARACTER_MONOGRAPH.md) | 339 | [`c9ef3939d67bcf93ded82373cd429314372a020b2958179b6338377a1db3393c`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9b795e96ee3fe8ddc4cb7a230b82115b72bc4f1d/series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/monographs/LLS_CHISATO_CHARACTER_MONOGRAPH.md) | 125,214 · `f402ceeb2ff7857f0ba472e8e7e547aa6e720c09a190daa4e81ed05c8bd1c00b` |
+| [Chisato’s reconstruction](../05%20Specialist%20Synthesis/character_and_relationship/models/LLS_CHISATO_RECONSTRUCTION.md) | 168 | [`4941e4ba91cc1a0d645a01df2c852a3ccd4fb65ddce69edbbb6528adf606a2e3`](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/blob/9b795e96ee3fe8ddc4cb7a230b82115b72bc4f1d/series/love-live-superstar/05%20Specialist%20Synthesis/character_and_relationship/models/LLS_CHISATO_RECONSTRUCTION.md) | 131,566 · `7c7a66dbf965a93b2c24128f573ea3b3b7af8737fc9f519f5058b387024cabf1` |
