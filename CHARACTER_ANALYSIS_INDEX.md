@@ -19,7 +19,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`azur-lane`](characters/index/azur-lane.md) | 5 |
 | [`birdie-wing`](characters/index/birdie-wing.md) | 27 |
 | [`blue-archive`](characters/index/blue-archive.md) | 47 |
-| [`chainsaw-man`](characters/index/chainsaw-man.md) | 7 |
+| [`chainsaw-man`](characters/index/chainsaw-man.md) | 10 |
 | [`chiramune`](characters/index/chiramune.md) | 10 |
 | [`classroom-of-the-elite`](characters/index/classroom-of-the-elite.md) | 8 |
 | [`cornered-mouse`](characters/index/cornered-mouse.md) | 4 |
@@ -115,6 +115,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Ami Shirakawa](characters/index/shuukura.md#ami-shirakawa) | Original Japanese light-novel continuity and author supplements | `shuukura:ami-shirakawa@original-light-novel` | 白川亜美; Shirakawa Ami |
 | [An](characters/index/project-sekai.md#an) | Project SEKAI game — Vivid BAD SQUAD | `project-sekai:an@game` | — |
 | [Anastasia Hoshin](characters/index/re-zero.md#anastasia-hoshin) | Re:Zero main light novel | `re-zero:anastasia-hoshin@light-novel` | — |
+| [Angel Devil](characters/index/chainsaw-man.md#angel-devil) | Japanese main manga | `chainsaw-man:angel-devil@japanese-manga` | 天使; 天使の悪魔 |
 | [Angie](characters/index/konosuba.md#angie) | Original light-novel continuity, scoped cohort monograph | `konosuba:angie@original-light-novel` | アンジー |
 | [Anju Emma](characters/index/86-eighty-six.md#anju-emma) | 86 - Eighty-Six original light novels | `86-eighty-six:anju-emma@original-light-novels` | アンジュ・エマ |
 | [Anna Filante Esteroid](characters/index/konosuba.md#anna-filante-esteroid) | Original light-novel continuity, scoped cohort monograph | `konosuba:anna-filante-esteroid@original-light-novel` | アンナ゠フィランテ゠エステロイド; アンナ＝フィランテ＝エステロイド |
@@ -164,6 +165,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Bartholomeus Baal](characters/index/silent-witch.md#bartholomeus-baal) | Silent Witch Japanese light novels | `silent-witch:bartholomeus-baal@light-novel` | バルトロメウス・バール |
 | [Barton](characters/index/konosuba.md#barton) | Original light-novel continuity, scoped current monograph | `konosuba:barton@original-light-novel` | バートン |
 | [Basori Tiara](characters/index/makeine.md#basori-tiara) | Makeine light novel | `makeine:basori-tiara@light-novel` | 馬剃 天愛星 |
+| [Beam](characters/index/chainsaw-man.md#beam) | Japanese main manga | `chainsaw-man:beam@japanese-manga` | サメの魔人; ビーム |
 | [Beatrice](characters/index/blue-archive.md#beatrice) | Blue Archive game | `blue-archive:beatrice@game` | — |
 | [Beatrice](characters/index/re-zero.md#beatrice) | Re:Zero main light novel | `re-zero:beatrice@light-novel` | — |
 | [Beldia](characters/index/konosuba.md#beldia) | Original light-novel continuity, scoped current monograph | `konosuba:beldia@original-light-novel` | ベルディア |
@@ -691,6 +693,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Rena](characters/index/tomozaki.md#rena) | Bottom-Tier Character Tomozaki light novel | `tomozaki:rena@light-novel` | レナ |
 | [Replacement transfer angel](characters/index/konosuba.md#replacement-transfer-angel) | Original light-novel continuity, bounded source-specific study | `konosuba:replacement-transfer-angel@original-light-novel` | — |
 | [Rex](characters/index/konosuba.md#rex) | Original light-novel continuity, scoped current monograph | `konosuba:rex@original-light-novel` | レックス |
+| [Reze](characters/index/chainsaw-man.md#reze) | Japanese main manga | `chainsaw-man:reze@japanese-manga` | ボム; レゼ |
 | [Rimelda](characters/index/birdie-wing.md#rimelda) | Birdie Wing television anime | `birdie-wing:rimelda@television-anime` | ミス・リメルダ; リメルダ |
 | [Rinko](characters/index/maebashi-witches.md#rinko) | Maebashi Witches anime | `maebashi-witches:rinko@anime` | 三葉凛子; Mitsuba Rinko |
 | [Rionor](characters/index/konosuba.md#rionor) | Original light-novel continuity, bounded character study | `konosuba:rionor@original-light-novel` | リオノール |
