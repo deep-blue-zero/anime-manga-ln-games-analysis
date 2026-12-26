@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Current State and Corpus Map"
 artifact_id: GIMAI_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -68,7 +68,7 @@ Project: **Days with My Stepsister / 義妹生活 (Gimai Seikatsu)**, `series/da
 4. [Source inventory and lock](GIMAI_SOURCE_INVENTORY_AND_LOCK.md): witnesses, locators, side-story admission points.
 5. The ledgers needed for the task: [chronology and knowledge](GIMAI_CHRONOLOGY_AND_KNOWLEDGE_LEDGER.md), [character, relationship and voice](GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md), [claims and forecasts](GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md).
 6. [Readiness audit](audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md): overtaken statements in the frozen records, verified timeline and table of address, and what a later author must know.
-7. [Independent audit and corrections](audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md), [coverage](audits/GIMAI_GPT_COVERAGE_MATRIX.md), [reading errata](audits/GIMAI_GPT_READING_ERRATA.md) and [publication review](audits/GIMAI_GPT_PUBLICATION_REVIEW.md). Read each frozen text with the qualifications there. Later qualified decisions govern any reuse. Use [the later evidence amendments](transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#evidence-changes-arising-from-phase-vi) with the three ledgers at 1.2.
+7. [Independent audit and corrections](audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md), [coverage](audits/GIMAI_GPT_COVERAGE_MATRIX.md), [reading errata](audits/GIMAI_GPT_READING_ERRATA.md) and [publication review](audits/GIMAI_GPT_PUBLICATION_REVIEW.md). Read each frozen text with the qualifications there. Later qualified decisions govern any reuse. Use [the later evidence amendments](transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#evidence-changes-arising-from-phase-vi) and the [V07 follow-up](transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#the-two-days-in-singapore) with the three ledgers at 1.3.
 8. [Transaction and readiness register](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md): authorization, decisions, transactions, open obligations.
 
 ## Accepted studies

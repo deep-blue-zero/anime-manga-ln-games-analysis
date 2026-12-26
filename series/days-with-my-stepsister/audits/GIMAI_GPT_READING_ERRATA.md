@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Reading comparisons and errata"
 artifact_id: GIMAI_GPT_READING_ERRATA
 artifact_type: audit
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -422,3 +422,9 @@ Translation and attribution were assessed in context, especially where they affe
 Yuta echoes Shiori’s wish to know. The question why is outside the speech marks. She may have heard it or answered his hesitation. Her counterquestion is explicit. At her brief acknowledgment she already faces forward. After the accelerator line and the warning, Yuta promises to take her advice to heart. She approves and smiles before the silence 〔V10-007-P407–P413、V10-007-P421–P432、V10-007-P440–P442〕. Earlier, Shiori is the likely speaker of the explanation about a family taking turns to cook. The reply about Watson has stronger attribution 〔V10-007-P117–P127〕.
 
 Apply this qualification also to the shorthand in V10 notes P_A 152, R_A 97 and S_CHAR 91. P_A 182 already distinguishes the witnesses to sleep. Keep all four documents and all historical decisions intact. This supplements the original audit after the model review and sits outside its count of 167 entries. See [Phase VI](../transactions/GIMAI_SYN_REVIEW_PHASE_VI.md) for the disposition and the associated changes in the character studies, relationship study and ledgers.
+
+## V07 follow-up on the two days in Singapore
+
+**26 December 2026 · V07.S1 · Minor · R267.** Maru’s refusal to name his source concerns news that the meeting took place. Yuta is already convinced that Maru has recognized his relationship with Saki. He thinks of her by name. Their exchange leaves her unnamed 〔V07-013-P25–P43〕. Maaya remains a plausible informant. Calling her the likely client is a reading of a joke. Neither a literal client nor a report about this particular meeting is established, even in the later account of the exchange of information 〔V14-003-P103、V14-003-P126–P131、V14-003-P163〕. The evening intention to tell Maru whom Yuta would go round with and the noncommittal answer on the bus also matter 〔V07-009-P362–P370、V07-012-P78–P82〕.
+
+**V07.S2 · Major in the knowledge ledger · T342, D16 and the earlier GK-168.** The doubt Yuta entertains at the zoo concerns a further purpose. Maru expressly reports that the groups’ choices matched and their timing was coordinated 〔V07-009-P66–P80、V07-009-P91–P95、V07-009-P164–P176〕. Maaya had offered help before the trip 〔V07-002-P121–P129〕. She tells Saki the plan on waking. Her account of agreeing to synchronize where possible does not identify her interlocutor. Saki’s later inference concerns free movement on Sentosa the *next day* 〔V07-010-P3–P19、V07-010-P44–P56、V07-010-P494–P500〕. Read the [V07 narrative note](../transactions/contributions/V07/GIMAI_NOTES_V07_S_NARR.md) at 164 with this distinction. Keep V07.02–03 above on the surprise and the sloth. The [phase VI return](../transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#the-two-days-in-singapore) records the disposition and the live rows. This dated supplement leaves the 167 original entries, frozen texts and outcomes intact.

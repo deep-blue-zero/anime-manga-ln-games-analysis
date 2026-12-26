@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Synthesis run GIMAI-SYN-01"
 artifact_id: GIMAI_SYNTHESIS_RUN_01
 artifact_type: transaction_record
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -111,10 +111,14 @@ The original version numbers in the table document the first acceptance. For the
 | Checkpoint | Decision |
 |---|---|
 | Supplementary audit | GPT audit records at `477e1986c91e2fb69d46f5f52ee2fd1bf46540ef`. Corrections and G-14 at `4874b99c8e645996cadd77f87b808ab2e0ce62df`. This is the shared starting snapshot for the subsequent models. The historical snapshot at the top remains fixed. |
-| Subsequent evidence | `ec4642b5f0dbe34ff946db302db3cef9fc074d7f` incorporates the [phase VI corrections](GIMAI_SYN_REVIEW_PHASE_VI.md#evidence-changes-arising-from-phase-vi). Use ledgers 1.2, the histories with 5,069 entries and the [V10 supplement](../audits/GIMAI_GPT_READING_ERRATA.md#phase-vi-addendum-to-v1006) with the earlier errata. All 747 row identifiers and 58 forecast outcomes remain in place. |
+| Subsequent evidence | `ec4642b5f0dbe34ff946db302db3cef9fc074d7f` incorporates the [phase VI corrections](GIMAI_SYN_REVIEW_PHASE_VI.md#evidence-changes-arising-from-phase-vi). At closeout the ledgers stood at 1.2 with 5,069 history entries. Use the [V10 supplement](../audits/GIMAI_GPT_READING_ERRATA.md#phase-vi-addendum-to-v1006) with the earlier errata. All 747 row identifiers and 58 forecast outcomes remain in place. |
 | Takeover | The new publication of Maaya 1.3 preserves Claude’s unaccepted 1.0 contribution. Maru 1.2 and Shiori 1.2 are new GPT work. The lead revised the drafts after two rounds and reconciled the results. The [phase VI decision](GIMAI_SYN_REVIEW_PHASE_VI.md#tests-of-the-three-remaining-models) records the three authors, three source reviewers, 13 separate respondent sessions and independent checks of the evidence and records. The four earlier models stand at 1.4. |
 | Tests | Preserve the historical 86 and the independent 40 on the four earlier subjects separately. For the three remaining subjects preserve 66 questions, 148 answers and 150 judgments, including 16 parts without a source outcome. The earlier private Maaya review is distinct again. No regrading, independent prospective test or general capability assessment. |
 | Limits | The analysis stops with these witnesses. Some knowledge, motive, address and timing questions remain open. No human reading of the Japanese or native calibration of register is claimed. No authority for a future book, new assessment, global index update or different model format follows from this decision. |
+
+## Correction after closeout
+
+**G-17, 26 December 2026.** The [V07 correction](GIMAI_SYN_REVIEW_PHASE_VI.md#the-two-days-in-singapore) follows the publication of the models and G-16 at `f582acb1f43e4e7f5c6081f15cd1e211c52905c2`. When using the closed run, take the three ledgers at 1.3 with 5,081 history entries, the [supplement to V07](../audits/GIMAI_GPT_READING_ERRATA.md#v07-follow-up-on-the-two-days-in-singapore), Maru’s monograph at 1.6 and the Maaya and Maru study at 1.5. The two group leaders coordinated the timing of the zoo visit. Their purpose and the separate route for news of a meeting on the next day require qualification. All earlier decisions remain attached to their versions. The seven model texts, test registers and analytical close remain in force. There is no change to the owner hold.
 
 ## Resuming
 
