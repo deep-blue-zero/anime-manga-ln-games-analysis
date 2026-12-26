@@ -4038,3 +4038,49 @@ The demand for candor presents a harder case. Criticism has different costs for 
 **KINAKO 001–005, REN 001–002, YUIGAOKA 001–002 and LIELLA 003–004.** Give particular weight to Kinako’s negative answers. She can decline to turn her difficulty as a writer into the words of the song and still find another way to work. She can appeal to strangers to stand for office before Ren has even asked her to take it on. After refusing she looks for an alternative in Margarete. When she does accept she wants a chance to support someone else. Ren has personal evidence of the determination behind a disagreement and reason to ask again. The earlier secretaryship makes this a proposal to a colleague. It leaves a question about overwork on both sides. The episode with no ready volunteer at the usual time offers a better test of institutional continuity than a second championship does. The public address settles who holds office. A dispute between two groups over time or money would test how she uses it. [S2E08 E26–27 · 10 E82–145,168–174,201–238,259–281,325–377 · 11 E282–293 · 12 E407–416,495–515 · CR3891,3903–08,3994,4171,4593–94,4755,4780,4784]
 
 A last distinction matters to the rules about collective choice. When a group undertakes to accept a winner’s request, it can be held to that promise. When Nanami gives no result, Kinako can ask what remains of the obligation. Shiki can go on to ask what the others wanted anyway. Keep those two questions apart. Only the second one gives Chisato and Sumire the chance to recognize their own proposal. [08 E131–144,390–418 · CR4486–87,4781]
+
+## Phase A · Conditions on decisions
+
+These television findings through S3E12 govern the passages specified below. Earlier wording keeps its original date and evidence horizon. I marks a report from the independent audiovisual reading. CR numbers refer to the claim history. Source checks are in the audiovisual index.
+
+### Giving someone a second chance to take credit
+
+S1E06 · CR4805, CR4806. For LLS-BHV-KEKE-010 at L656 and LLS-BHV-SUMIRE-007 at L669, Sumire is the source for one night. Keke’s next undertaking is to improve the lights. In LLS-BHV-SUMIRE-006 consider what Sumire did at dinner, too. Faced with a failed thank-you meal she supplies food and suggests how to accept praise. Faced with an impressive display she supplies the praise. That switch needs only a change of evidence, with no demonstrated change of policy toward Keke. Give Keke the initiative in showing the effect and reckoning it against the meal. Neither girl supplies a timetable of labor. The limits on teaching still apply (C111–125, C160–180, C282–287, CR0389–0390, LLS-A-TV-S1E06-Q01).
+
+### A declaration one can make alone
+
+S1E06 · CR4809, CR4810, CR4811. For LLS-BHV-KEKE-010 count the declaration of repayment, leaving its acceptance open. For LLS-BHV-SUMIRE-006 and LLS-BHV-SUMIRE-007 count a response. A new reason to admire Keke’s work does not oblige Sumire to follow her arithmetic. Her hand on an oval supplies no demonstration of skill in building it. In applying these observations to another favor, vary whether the work has been seen and whether accepting praise means misrepresenting another person’s share. The latter mattered at dinner. A willingness to demonstrate the lights in company can fit honest pride, pleasure in a show and gratitude alike (C161–178, F821, C280–288, CR0390, LLS-A-TV-S1E06-Q09).
+
+### A place to eat and a purpose for study
+
+S3E12 · L3995 · CR4813. The chair has made a particular exception, in light of what she expects this spring, on Ren’s account. The direction Ren can give her own future has an immediate benefit for four friends. Keep this local evidence for obtaining the use of a room. No reason yet to generalize to an unaffiliated applicant or a request which would displace another club. Ren can explain why she wants further education more readily than she can answer the girls’ joking promotion (E288–296, CR4265–4266, CR4356, LLS-A-TV-S3E12-Q10).
+
+### What changes a position and what gets passed on
+
+CR4843. At S1E08 (L874–877), attribute the judgment that music united the school to Hana speaking for the group in her diary. Ren’s evidence is particularly strong for the one view she most needed to know, her mother’s. It can change her position on school idols even if the record is generous to the club or silent on dissent. Her apology over the festival is already under way. Keep that earlier move distinct (C208–214, C241–259, CR0580, CR0585, CR0593–0595, I S1E08 L161,164).
+
+CR4845. At S1E12 correct the first sentence at L1348. Ren receives the chair’s report of her father’s wish to give money. What Ren reports to her friends is an assurance about student numbers and the school continuing. She can accept encouragement now without having asked her peers for money or told them of the offer in this scene. The earlier comparison of her sense of duty with her willingness to share work stands (C038–050, CR0825, I S1E12 L133–134).
+
+### Whose idea was it to put the key away?
+
+CR4854. Replace “Saya’s renewed offer” at L2151 with “Saya’s offer.” S2E07 E320–327 and E347–355 show Ren asking Mei, who suggests Kanon and eventually agrees to the precaution herself. Ren then tries to buy time. The later presentation in the other direction supports a return to Ren. At E668–669 Saya volunteers to hold the key and Ren declines. The idea of putting it away has come up before. No earlier offer from Saya has been established. For a similar difficulty, ask who is taking the initiative and whether the person who needs to finish a piece of work is still asking for the same help (CR1900, CR1924, CR1928, I S2E07 L145,159,176–177).
+
+### Something to do with the writing tools
+
+CR4857. At L950, what looks like a pen and eraser trick in S1E09 F814 has turned into an elaborate tower in F815. Three shafts like tripod legs meet under an eraser with a ruler across the top and a pink point sticking up. The tower stands beside the open pages while Kanon has both hands on the rug. An abrupt succession of poses takes her to the blue curtains. Give weight to her delight in the bed and her wish to try sleeping in one like it. No need to decide what she was playing on the carpet, how much she managed to write or whether she went on thinking about the work (C295–306, F816, F818, Q18, CR0682, CR0726, I S1E09 L161).
+
+### Carrying a plate and carrying a message
+
+At S1E09 F1044 Kanon’s mother brings her a plate as she works. The pictures allow a gift from Chisato. The two ういっす (“hey”) greetings written on the food recall Chisato. An errand on a friend’s instructions is less well established (F1041, F1047–1048, CR0713, Q20, CR4867). A request to pass on an apology would let the mother suggest direct contact or agree to help. Compare her later advice at S3E12 E60–78. The food alone gives little reason to choose confidently.
+
+### What a separate club can offer
+
+S3E02 · CR4905. At L3125–3126 and L3141–3143, Tomari can insist on deciding whether she is needed, demonstrate what she can do and report spending very little time on club activities. Her reason for choosing a group without her sister is the prospect of judging calmly. The cost in hours of trying the other club remains unknown (E239–258, E304–329, CR2704–2705, CR2709, I S3E02 L149).
+
+CR4907 also limits the application of L3126. Natsumi says Tomari believes one should never do unprofitable work. That is evidence for a question Tomari might ask, with no promise that she will decline. She performs after questioning the need to sing (E330–346, E570–606, CR2711, CR2737–2740, CR2756).
+
+### Advice and custody
+
+CR4908 strengthens the finding at CR4854. Mei can urge Ren to speak to Kanon without keeping the room key. The matching tag in Ren’s hand in the wider view at the piano strongly suggests that she has the key back. The picture check adds no evidence of a general practice of returning favors or a ban on play (S2E07 E536–558, F975, F979, A-C-S2E07-02, CR1919–1920, I S2E07 L159).
+
+Decisions affecting this record · [CR4805–4806](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4805) · [CR4809–4811](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4809) · [CR4813](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4813) · [CR4843](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4843) · [CR4845](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4845) · [CR4854](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4854) · [CR4857](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4857) · [CR4867](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4867) · [CR4905](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4905) · [CR4907–4908](LLS_PRIMARY_SOURCE_LOCATOR_AND_CLAIM_REVISION_LEDGER_VOLUME_08.md#cr4907)
