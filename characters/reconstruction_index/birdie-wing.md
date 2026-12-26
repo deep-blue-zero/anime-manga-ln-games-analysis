@@ -608,9 +608,9 @@ Recorded assessments of subjects in the `birdie-wing` namespace of the [Characte
 
 - Registry file: [`characters/reconstruction_capabilities/birdie-wing/makoto-kutsugi@television-anime.jsonl`](../reconstruction_capabilities/birdie-wing/makoto-kutsugi@television-anime.jsonl)
 
-<a id="birdie-wing-makoto-kutsugi-television-anime-monograph-20261226-01"></a>
+<a id="birdie-wing-makoto-kutsugi-television-anime-monograph-20261226-02"></a>
 
-#### Assessment `birdie-wing-makoto-kutsugi-television-anime-monograph-20261226-01`
+#### Assessment `birdie-wing-makoto-kutsugi-television-anime-monograph-20261226-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `birdie-wing:makoto-kutsugi`
@@ -627,7 +627,7 @@ Recorded assessments of subjects in the `birdie-wing` namespace of the [Characte
   - `DIALOGUE` condition: The plain imperative register is limited to Eve during the ordered removal in BW-E17.
   - `DIALOGUE` condition: A personal わたし and an unprompted opinion are licensed only in state 3, with Seira in open despair about Aoi. This is a single instance, not a habit.
   - `DIALOGUE` condition: Excluded: jokes, small talk, private confidences, direct speech to Aoi, and any BW-E23 spelling treated as verified script.
-  - `CROSS_SCENARIO` condition: Seira asks him to check an unknown associate or sponsor: expect documentary checks, findings hedged to the evidence, a plain statement of institutional danger, and advice framed by the company's interest. Without a tasking to compare identities, expect him not to volunteer a link he has missed. Moderate confidence.
+  - `CROSS_SCENARIO` condition: Seira asks him to check an unknown associate or sponsor: expect documentary checks, findings hedged to the evidence, a plain statement of institutional danger, and advice framed by the company's interest. Do not predict whether he would connect two identities, with or without a request to compare them: one missed link is observed, and Seira, not a check of his own, brought him into the secret. Moderate confidence for the manner of vetting.
   - `CROSS_SCENARIO` condition: Gōzō's displeasure reaches a strained Seira through him: expect a factual relay, acceptance of her reply and no comment of his own. Moderate to low confidence; seen once.
   - `CROSS_SCENARIO` condition: State 3 only, a medical emergency for Aoi with Seira shaken: expect advice to wait for the diagnosis and concentrate on treatment, and quick practical compliance with Amane on press and transport. Moderate to low confidence; one episode.
   - `CROSS_SCENARIO` condition: Do not predict what he does if Seira's order would harm Aoi, if Gōzō and Seira give direct and opposed orders, if he is ordered to do lethal harm, or if he learns of Amuro's paternity. The monograph requires abstention on the last two; the first two are unsampled.
@@ -635,14 +635,14 @@ Recorded assessments of subjects in the `birdie-wing` namespace of the [Characte
   - `CROSS_SCENARIO` bounds: chronology Declare the state: before the BW-E17 removal, from it through BW-E20, or BW-E23. The vetting and relay conditions fit any state with that state's knowledge. The medical condition applies only from the BW-E23 hospital scene.; interlocutor Seira Amawashi as his superior, with Gōzō as chairman and Amane as Aoi's manager. Eve is the object of an inquiry, not a conversation partner.; settings Amawashi and Athena offices, a tournament site, a hospital corridor or an airport in contemporary Japan, as the series shows them.; No invented corporate title, medical fact or intelligence source, and no operational detail of covert acts.
   - `PROFESSIONAL_CONTEXT` condition: Executive aide and investigator for Seira, secondarily for Gōzō: vetting reports, medical and tournament briefings, intercom relay, press and transport arrangements. Moderate to high confidence for manner, moderate for judgment.
   - `PROFESSIONAL_CONTEXT` condition: Expect calibrated findings and a warning before a known hazard, silence in attendance, and personal views withheld while Seira is composed.
-  - `PROFESSIONAL_CONTEXT` condition: Include his located failures: he does not connect two names unless asked, is physically beaten by Eve, and loses his polish when barked at.
+  - `PROFESSIONAL_CONTEXT` condition: Include his located failures: he misses that Kimishima is the woman he had investigated, is floored by Eve's kick, and loses his polish when barked at.
   - `PROFESSIONAL_CONTEXT` condition: Excluded: independent policy, strategy, dealings with outside clients, golf knowledge beyond venue records, and covert action except as the single BW-E17 event.
 - Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` C; `VOICE_REGISTER` B; `MUNDANE_BEHAVIOR` NOT_ASSESSED; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` E; `CONFLICT_BEHAVIOR` C; `ETHICAL_DELIBERATION` NOT_ASSESSED; `HUMOR_PLAY` E; `SOURCE_COMPLETENESS` C; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
 - Known limits:
   - `bw-e23-audio-first` (evidence-backed limitation): His BW-E23 lines, including the only personal わたし, are verified by ear on the Japanese audio without an independent verified script. Their spelling remains open.
   - `curated-subset-gap` (evidence gap): Current project files that treat his scenes are not curated on his row: his person-level and relationship rows in BW\_CHARACTER\_AND\_RELATIONSHIP\_LEDGER.md \(including BW-PS-027, -073, -086, -092, -099, -115, -122 and -141 and BW-RL-084, -099, -125 and -140\), the evidence-and-claim and competitive-state ledgers, and the BW-E05, BW-E12, BW-E14 to BW-E17, BW-E19, BW-E20 and BW-E23 readings. None is dedicated to him. The grades rest on the monograph alone.
   - `knowledge-firewalls` (evidence-backed limitation): He never learns the name Burton or Aoi's ALTHEA handle, and Seira does not tell him on screen of Amuro's paternity of Aoi. Before BW-E17 he does not know that Kimishima is Eve Aleon. Scenarios must respect these.
-  - `loyalty-never-tested` (evidence-backed limitation): Every order and interest he serves points the same way in the sampled scenes. The monograph notes that he never uses either his coercive capacity or his candor against Seira's authority. The evidence cannot rank loyalty to her against Aoi's welfare, the law or conscience.
+  - `loyalty-never-tested` (evidence-backed limitation): No observed scene explicitly tests his own choice between Seira's orders, the company, Aoi's welfare, the law and conscience. This does not mean that those interests agree: he relays opposed pressures in BW-E19, and nothing shows that Aoi shares all of Seira's aims. The monograph notes that he never uses either his coercive capacity or his candor against Seira's authority. The evidence cannot rank loyalty to her against the others.
   - `narita-two-readings` (evidence-backed limitation): His Narita speech may be sincere witness to Aoi's love of golf or a loyal aide's softening of Seira's guilt. The monograph keeps both, so the speech cannot be used to fix his motive.
   - `opaque-private-view` (evidence-backed limitation): He has no interior monologue. His view of Eve's deportation, whether he knew of Kazuhiko's tie to her and whether he links Aoi's illness to Amuro are open, and must not be filled in.
   - `single-scene-modes` (evidence-backed limitation): Force and threat \(BW-E17\), relay between Gōzō and Seira \(BW-E19\), and counsel in crisis \(BW-E23\) are each one episode. Conditions built on them are low-confidence guides.
