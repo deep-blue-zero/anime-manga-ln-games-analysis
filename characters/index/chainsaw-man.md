@@ -21,16 +21,19 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 - Series: `chainsaw-man`
 - Continuity: `japanese-manga`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `volume-01`: MANGA VOLUME: Volume 01 only (from i0091): squad seniority, hostility and cohabitation with Denji, and reports to Makima. The family's death is self-reported and unshown.; continuity `japanese-manga`
+  - `volumes-01-04`: MANGA VOLUME: Volumes 01–04 (Chapters 3–34): squad seniority, family bereavement, ties to Himeno, Denji and Makima, lifespan contracts and the Kanagawa raid's opening.; continuity `japanese-manga`
 - Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger V01: CM-C-0007 on Aki's violence, grief, loyalty and restraint](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V01: CM-S-0004 and Aki's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-claim-ledger` — Claim ledger V01–V04: CM-C-0007 with later revisions on Aki's violence, grief, loyalty and restraint](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V01–V04: CM-S-0004 and Aki's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v01-reading` — V01 deep reading: Aki's state profile, directed relationships and register split](../../series/chainsaw-man/readings/CM_JP_V01_READING.md)
-  - [`cm-voice-register` — Voice register V01: CM-L-0003, Hayakawa Aki](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+  - [`cm-v02-reading` — V02 deep reading: Gun Devil bereavement, private caretaking against public harshness and covert report suppression](../../series/chainsaw-man/readings/CM_JP_V02_READING.md)
+  - [`cm-v03-reading` — V03 deep reading: body-shielding Denji, confronting Makima, the Curse sword's lifespan cost and Himeno's death](../../series/chainsaw-man/readings/CM_JP_V03_READING.md)
+  - [`cm-v04-reading` — V04 deep reading: two-year lifespan verdict, grief, the Future Devil bargain and non-lethal capture of a gunman](../../series/chainsaw-man/readings/CM_JP_V04_READING.md)
+  - [`cm-voice-register` — Voice register V01–V04: CM-L-0003, 0011, 0028, Hayakawa Aki](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="denji"></a>
 
@@ -50,12 +53,98 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `volume-01`: MANGA VOLUME: Volume 01 only (Chapters 1–7, exit at i0189): debt-bound life, merger with Pochita, Public Safety entry and the Bat Devil episode. Age, surname and later volumes are outside this scope.; continuity `japanese-manga`
+  - `volumes-01-04`: MANGA VOLUME: Volumes 01–04 (Chapters 1–34): debt-bound life, merger with Pochita, Public Safety service through the Kanagawa raid's opening. Surname and V05 onward are outside this scope.; continuity `japanese-manga`
 - Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger V01: CM-C-0001–0004 and dispute CM-D-0002 on Denji](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V01: CM-S-0001, causal chains, directed ties and ordinary-life controls for Denji](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-claim-ledger` — Claim ledger V01–V04: CM-C-0001–0004 with later revisions, and Denji's disputes incl. CM-D-0012](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V01–V04: CM-S-0001, causal chains, directed ties and ordinary-life controls for Denji](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v01-reading` — V01 deep reading: Denji's state profile, ordinary-life controls, directed relationships, voice and causal analysis](../../series/chainsaw-man/readings/CM_JP_V01_READING.md)
-  - [`cm-voice-register` — Voice register V01: CM-L-0001, Denji](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+  - [`cm-v02-reading` — V02 deep reading: devil-merged combat, loyalty, hedonic flatness, Makima's wish bargain and ties](../../series/chainsaw-man/readings/CM_JP_V02_READING.md)
+  - [`cm-v03-reading` — V03 deep reading: blood-loop improvisation, age and literacy, restraint beside Himeno and the Chainsaw-heart targeting](../../series/chainsaw-man/readings/CM_JP_V03_READING.md)
+  - [`cm-v04-reading` — V04 deep reading: numbness dread, Kishibe's training, arrest restraint and strategic partnership with Power](../../series/chainsaw-man/readings/CM_JP_V04_READING.md)
+  - [`cm-voice-register` — Voice register V01–V04: CM-L-0001, 0009, 0017, 0025, Denji](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+
+<a id="himeno"></a>
+
+### Himeno
+
+- Entity ID: `chainsaw-man:himeno`
+- Entity aliases:
+  - 姫野 (ja, ORIGINAL_SCRIPT) — Script and reading ひめの verified in the project's V02 §15.2 name table at Ch.10 i0064. Japanese-source verification is separate from publisher naming: the Latin preferred name Himeno matches VIZ's English form, listed on its August 2022 popularity-poll page (viz.com/blog/posts/chainsaw-man-popularity-poll-results-august-2022), fetched 2026-12-26. Publisher metadata is a naming fact only, not a story witness. The given name is unattested.
+
+#### Subject: Japanese main manga
+
+- Analysis subject ID: `chainsaw-man:himeno@japanese-manga`
+- Series: `chainsaw-man`
+- Continuity: `japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `volumes-02-04`: MANGA VOLUME: Volumes 02–04: from her debut in Chapter 10 to death in Volume 03, with Volume 04's posthumous letters and Ghost return.; continuity `japanese-manga`
+- Reviewed current evidence:
+  - [`cm-claim-ledger` — Claim ledger V02–V04: CM-C-0013 with later revisions, and CM-C-0020 on the V03 boundary violation](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V02–V04: CM-S-0021 and Himeno's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-v02-reading` — V02 deep reading: Himeno's debut, Ghost contract, mentor and partner tie with Aki, and dead-partner history](../../series/chainsaw-man/readings/CM_JP_V02_READING.md)
+  - [`cm-v03-reading` — V03 deep reading: the intoxicated boundary violation against Denji, sober friendship and self-sacrifice](../../series/chainsaw-man/readings/CM_JP_V03_READING.md)
+  - [`cm-v04-reading` — V04 deep reading: posthumous letters and the Ghost turned against Aki](../../series/chainsaw-man/readings/CM_JP_V04_READING.md)
+  - [`cm-voice-register` — Voice register V02–V04: CM-L-0013, 0018, 0028, Himeno](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+
+<a id="kishibe"></a>
+
+### Kishibe
+
+- Entity ID: `chainsaw-man:kishibe`
+- Entity aliases:
+  - 岸辺 (ja, ORIGINAL_SCRIPT) — Script and reading きしべ verified in the project's V04 name records at Ch.34 i0171. Japanese-source verification is separate from publisher naming: the Latin preferred name Kishibe matches VIZ's English form, listed on its August 2022 popularity-poll page (viz.com/blog/posts/chainsaw-man-popularity-poll-results-august-2022), fetched 2026-12-26. Publisher metadata is a naming fact only, not a story witness. The given name is unattested.
+
+#### Subject: Japanese main manga
+
+- Analysis subject ID: `chainsaw-man:kishibe@japanese-manga`
+- Series: `chainsaw-man`
+- Continuity: `japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `volumes-02-04`: MANGA VOLUME: Volumes 02–04: flashback mentor in Volumes 02–03, then present action in Chapters 29–34. Contracts, combat limits and history with Makima are undisclosed.; continuity `japanese-manga`
+- Reviewed current evidence:
+  - [`cm-claim-ledger` — Claim ledger V02–V04: CM-C-0014, CM-C-0017 with later revision, and CM-C-0027](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V02–V04: CM-S-0028, causal chains and Kishibe's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-v02-reading` — V02 deep reading: the unnamed mentor's flashback and screws-loose maxim](../../series/chainsaw-man/readings/CM_JP_V02_READING.md)
+  - [`cm-v03-reading` — V03 deep reading: the graveyard lecture to Himeno, still unnamed at that frontier](../../series/chainsaw-man/readings/CM_JP_V03_READING.md)
+  - [`cm-v04-reading` — V04 deep reading: Kishibe's training of Denji and Power, admitted attachment, the challenge to Makima and the name reveal](../../series/chainsaw-man/readings/CM_JP_V04_READING.md)
+  - [`cm-voice-register` — Voice register V04: CM-L-0026, Kishibe](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+
+<a id="kobeni-higashiyama"></a>
+
+### Kobeni Higashiyama
+
+- Entity ID: `chainsaw-man:kobeni-higashiyama`
+- Entity aliases:
+  - コベニ (ja, ORIGINAL_SCRIPT) — Given name alone, attested in katakana at Ch.14 i0139. The Latin form Kobeni matches VIZ's English form, listed on its August 2022 popularity-poll page (viz.com/blog/posts/chainsaw-man-popularity-poll-results-august-2022), fetched 2026-12-26. Publisher metadata is a naming fact only, not a story witness.
+  - 東山コベニ (ja, ORIGINAL_SCRIPT) — Script and reading ひがしやま コベニ verified in the project's V03 §15.2 name table at Ch.20 i0081. The Latin full name in given-name-first order matches Good Smile Company's licensed anime product page (goodsmile.info/en/product/13623), fetched 2026-12-26. That page supports the spelling and order only; it is not a VIZ form for the manga, and no adaptation evidence is admitted.
+  - Higashiyama Kobeni (ja-latn, TRANSLITERATION) — Project transliteration in family-name-first order.
+
+#### Subject: Japanese main manga
+
+- Analysis subject ID: `chainsaw-man:kobeni-higashiyama@japanese-manga`
+- Series: `chainsaw-man`
+- Continuity: `japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `volumes-02-04`: MANGA VOLUME: Volumes 02–04: rookie service through the ambush. Her contract and employment status at the V04 exit are undisclosed.; continuity `japanese-manga`
+- Reviewed current evidence:
+  - [`cm-claim-ledger` — Claim ledger V02–V04: CM-C-0015 and CM-C-0021 with later revision](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V02–V04: CM-S-0025 and Kobeni's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-v02-reading` — V02 deep reading: Kobeni's coerced career choice and the hotel knife breakdown](../../series/chainsaw-man/readings/CM_JP_V02_READING.md)
+  - [`cm-v03-reading` — V03 deep reading: panic violence, family remittances, the secret contract and banquet conduct](../../series/chainsaw-man/readings/CM_JP_V03_READING.md)
+  - [`cm-v04-reading` — V04 deep reading: melee counterattack, rescuing Denji and survivor's guilt](../../series/chainsaw-man/readings/CM_JP_V04_READING.md)
+  - [`cm-voice-register` — Voice register V02–V04: CM-L-0013, 0030, Kobeni](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="makima"></a>
 
@@ -71,16 +160,19 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 - Series: `chainsaw-man`
 - Continuity: `japanese-manga`
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
-- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`, `IDEOLOGY`
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `volume-01`: MANGA VOLUME: Volume 01 only: observed conduct, speech and directed ties. The volume gives no interior monologue, so motives, ontology and combat capacity are undetermined.; continuity `japanese-manga`
+  - `volumes-01-04`: MANGA VOLUME: Volumes 01–04: observed conduct, speech, stated doctrine and directed ties only. The volumes give no interior monologue, so motives and ontology are undetermined.; continuity `japanese-manga`
 - Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger V01: CM-C-0005, CM-C-0006 and dispute CM-D-0001](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V01: CM-S-0003 and Makima's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-claim-ledger` — Claim ledger V01–V04: CM-C-0005, 0006 with later revisions, CM-C-0024 and disputes on Makima](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V01–V04: CM-S-0003 and Makima's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v01-reading` — V01 deep reading: Makima's state profile, directed relationships and control registers](../../series/chainsaw-man/readings/CM_JP_V01_READING.md)
-  - [`cm-voice-register` — Voice register V01: CM-L-0002, Makima](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+  - [`cm-v02-reading` — V02 deep reading: parallel exclusivity conditioning, the Gun Devil wish bargain and directed ties](../../series/chainsaw-man/readings/CM_JP_V02_READING.md)
+  - [`cm-v03-reading` — V03 deep reading: alcohol deflection, tactile conditioning, the solitary script slip and the Shinkansen shooting](../../series/chainsaw-man/readings/CM_JP_V03_READING.md)
+  - [`cm-v04-reading` — V04 deep reading: survival and reprisal, Kishibe's challenge and the state-collared necessary-evil doctrine](../../series/chainsaw-man/readings/CM_JP_V04_READING.md)
+  - [`cm-voice-register` — Voice register V01–V04: CM-L-0002, 0010, 0019, 0024, Makima](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="power"></a>
 
@@ -100,9 +192,12 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `volume-01`: MANGA VOLUME: Volume 01 only: Blood Fiend introduced in Chapter 4 through being swallowed by the Bat Devil; her survival is unresolved at i0189.; continuity `japanese-manga`
+  - `volumes-01-04`: MANGA VOLUME: Volumes 01–04 (Chapters 4–33): Blood Fiend from the Bat Devil episode through Kishibe's training. Power does not appear inside Chapter 34's interior panels.; continuity `japanese-manga`
 - Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger V01: CM-C-0008 on the hostage-driven deception, with revision CM-R-0001](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V01: CM-S-0005, causal chain CM-A-0006 and Power's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-claim-ledger` — Claim ledger V01–V04: CM-C-0008 with later revisions on Power, incl. revision CM-R-0001](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V01–V04: CM-S-0005, causal chains and Power's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v01-reading` — V01 deep reading: Power's state profile, Nyāko, Denji and Makima relationships, idiolect and hostage episode](../../series/chainsaw-man/readings/CM_JP_V01_READING.md)
-  - [`cm-voice-register` — Voice register V01: CM-L-0004, Power](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+  - [`cm-v02-reading` — V02 deep reading: Nyāko flashback interiority, the honored bargain and household life](../../series/chainsaw-man/readings/CM_JP_V02_READING.md)
+  - [`cm-v03-reading` — V03 deep reading: opportunism, tending Aki and Himeno, and flight from the battlefield](../../series/chainsaw-man/readings/CM_JP_V03_READING.md)
+  - [`cm-v04-reading` — V04 deep reading: Kishibe's training, the joint-flight offer and blood-trap partnership with Denji](../../series/chainsaw-man/readings/CM_JP_V04_READING.md)
+  - [`cm-voice-register` — Voice register V01–V04: CM-L-0004, 0012, 0030, Power](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
