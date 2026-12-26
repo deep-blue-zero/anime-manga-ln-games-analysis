@@ -62,6 +62,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`silent-witch`](characters/index/silent-witch.md) | 19 |
 | [`solo-leveling`](characters/index/solo-leveling.md) | 5 |
 | [`sound-euphonium`](characters/index/sound-euphonium.md) | 5 |
+| [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 2 |
 | [`the-idolmaster`](characters/index/the-idolmaster.md) | 38 |
 | [`three-days-of-happiness`](characters/index/three-days-of-happiness.md) | 5 |
 | [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 14 |
@@ -406,6 +407,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Jeda Diamond](characters/index/tokyo-7th-sisters.md#jeda-diamond) | Tokyo 7th Sisters game | `tokyo-7th-sisters:jeda-diamond@game` | — |
 | [Jessica Edwards](characters/index/legend-of-the-galactic-heroes.md#jessica-edwards) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:jessica-edwards@original-novels` | — |
 | [Jinhsi](characters/index/wuthering-waves.md#jinhsi) | Wuthering Waves game | `wuthering-waves:jinhsi@game` | — |
+| [Jinshi](characters/index/the-apothecary-diaries.md#jinshi) | Japanese light novels | `the-apothecary-diaries:jinshi@japanese-light-novels` | Jinshi; 壬氏; ジンシ |
 | [Jiro Kyoka](characters/index/my-hero-academia.md#jiro-kyoka) | My Hero Academia manga | `my-hero-academia:jiro-kyoka@manga` | — |
 | [Job Trunicht](characters/index/legend-of-the-galactic-heroes.md#job-trunicht) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:job-trunicht@original-novels` | — |
 | [John Paul](characters/index/genocidal-organ.md#john-paul) | Original novel | `genocidal-organ:john-paul@original-novel` | — |
@@ -558,6 +560,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Mami Nanami](characters/index/rent-a-girlfriend.md#mami-nanami) | Main manga continuity | `rent-a-girlfriend:mami-nanami@manga` | — |
 | [Mamiya Kanoko](characters/index/watayuri.md#mamiya-kanoko) | Japanese manga | `watayuri:mamiya-kanoko@manga` | — |
 | [Mammon](characters/index/konosuba.md#mammon) | Original light-novel continuity, scoped Tier 2 cohort monograph | `konosuba:mammon@original-light-novel` | マモン |
+| [Maomao](characters/index/the-apothecary-diaries.md#maomao) | Japanese light novels | `the-apothecary-diaries:maomao@japanese-light-novels` | Maomao; 猫猫; マオマオ; 小猫 |
 | [Marcille](characters/index/delicious-in-dungeon.md#marcille) | Japanese manga | `delicious-in-dungeon:marcille@manga` | マルシル |
 | [Mari Otsu](characters/index/sayonara-lara.md#mari-otsu) | Television anime continuity | `sayonara-lara:mari-otsu@anime` | — |
 | [Maru Tomokazu](characters/index/days-with-my-stepsister.md#maru-tomokazu) | Days with My Stepsister original Japanese light novels | `days-with-my-stepsister:maru-tomokazu@original-light-novels` | 丸友和; Maru Tomokazu |
