@@ -2,14 +2,14 @@
 title: "Chainsaw Man — Visual, Language and Recurrence Register"
 artifact_id: CM_FORM_REGISTER
 artifact_type: visual_language_recurrence_register
-version: "1.8"
+version: "1.9"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Page grammar, Japanese/multilingual linguistic & graphic voice, rendering-register boundaries, recurrences, and readability debts through CM-JP-V07 (V01–V04 reconciled at CM_CP01; V05–V06 reconciled at early CM_CP02)"
-source_boundary: "Japanese main manga V01–V07 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V07 / CM-WV-0007); V08–V24 unadmitted"
+authority_scope: "Page grammar, Japanese/multilingual linguistic & graphic voice, rendering-register boundaries, recurrences, and readability debts through CM-JP-V08 (V01–V04 reconciled at CM_CP01; V05–V06 reconciled at early CM_CP02)"
+source_boundary: "Japanese main manga V01–V08 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V08 / CM-WV-0008); V09–V24 unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
 ---
@@ -42,9 +42,9 @@ A corrected page mapping triggers retrieval review and claim dependency updates.
 
 | Administrative ID | Initial gap | State | Closure |
 |---|---|---|---|
-| CM-VA-001 | No page form/spread/lettering inspection | **POPULATED_THROUGH_V07** (`CM-V-0001`–`0046` [incl. `CM-V-0002.v6` + paratextual rider, `CM-V-0014.v5`], `CM-F-0001`–`0041`, `CM-VD-0001`–`0061`; `29` cumulative true spreads) | Continues sequentially across `V08`–`V24` |
-| CM-VA-002 | Japanese attribution/register evidence unknown | **POPULATED_THROUGH_V07** (`CM-L-0001`–`0061`, verified `2x` crops across V01–V07 incl. `66` unique Principal crops [`70` reads] across `60` V07 pages) | Continues sequentially across `V08`–`V24` |
-| CM-VA-003 | No recurring visual/language pattern established | **ACTIVE_THROUGH_V07** (`CM-X-0001`–`0043` with mandatory counterinstances across V01–V07) | Next longitudinal reconciliation at `CM_CP03` (`<= V10`, active watch `V08`–`V09`) |
+| CM-VA-001 | No page form/spread/lettering inspection | **POPULATED_THROUGH_V08** (`CM-V-0001`–`0060` [incl. `CM-V-0002.v7` confirming panel-band refinement, `CM-V-0013` 4-stage dynamic ocular metamorphosis, `CM-V-0014.v6`, `CM-V-0017` `i0060` arm-borders], `CM-F-0001`–`0045`, `CM-VD-0001`–`0068`; `38` cumulative true spreads) | Continues sequentially across `V09`–`V24` |
+| CM-VA-002 | Japanese attribution/register evidence unknown | **POPULATED_THROUGH_V08** (`CM-L-0001`–`0067`, verified `2x` crops across V01–V08 incl. `74` unique Principal crops [`76` reads] across `57` V08 pages) | Continues sequentially across `V09`–`V24` |
+| CM-VA-003 | No recurring visual/language pattern established | **ACTIVE_THROUGH_V08** (`CM-X-0001`–`0050` with mandatory counterinstances across V01–V08) | Next longitudinal reconciliation at `CM_CP03` (`<= V10`, `HIGH_ALERT` watch on `V09`) |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -57,6 +57,7 @@ A corrected page mapping triggers retrieval review and claim dependency updates.
 | CM-VH-007 | 2026-12-26 | Integrated `CM-JP-V05` (`CM-WV-0005`) accepted reading ([V05 reading](readings/CM_JP_V05_READING.md)) under `CM-TX-0005` | Revised `CM-V-0002.v4` → `CM-V-0002.v5` (oneiric black-margin door dream `i0086`–`i0088`) & `CM-V-0014.v2` → `CM-V-0014.v3` (`33/34` in-narrative / `37/38` total after non-Pochita black act-break card `i0092` & intra-Ch. 43 dialogue-responsive parity spacer `i0176`); updated `CM-V-0013` ocular taxonomy with Angel Devil & Reze non-geometric counterinstances; added `CM-V-0028`–`0031`, `CM-L-0032`–`0041`, `CM-F-0022`–`0028`, `CM-X-0023`–`0029`, `CM-VD-0033`–`0042` |
 | CM-VH-008 | 2026-12-26 | Integrated `CM-JP-V06` (`CM-WV-0006`) accepted reading ([V06 reading](readings/CM_JP_V06_READING.md)) under `CM-TX-0006` | Refined `CM-V-0002.v5` → `.v6` (`0/175` solid-black outer margins + 3 white-margin single-panel recollection controls `i0083` P2, `i0139` P5, `i0158` P6) & `CM-V-0014.v3` → `.v4` (`41/42` = `97.6%` in-narrative / `46/47` = `97.9%` incl. 5 post-freeze closers); updated `CM-V-0013` (`i0083` P2 Ocular Rosetta Stone, eyeless Bomb/Typhoon, 6-eyed Shark Beam, `i0050` P5 scarred `×`-eyelid control); added `CM-V-0032`–`0038`, `CM-L-0042`–`0051`, `CM-F-0029`–`0034`, `CM-X-0030`–`0035`, `CM-VD-0043`–`0051` |
 | CM-VH-009 | 2026-12-26 | Integrated `CM-JP-V07` (`CM-WV-0007`) accepted reading ([V07 reading](readings/CM_JP_V07_READING.md)) under `CM-TX-0007` | Confirmed `CM-V-0002.v6` `100%` across `9/9` V07 black-margin story leaves (`i0008` top, `i0018` feathered diagonal spine wedge, `i0019`–`i0022` top, `i0052`–`i0054`) with white-spine exterior balcony-door control (`i0121` + crescent latch) & paratextual epistemic rider on segregated post-freeze omake `i0199`; updated `CM-V-0014.v4` → `.v5` (`49/51` = `96.1%` in-narrative / `55/57` = `96.5%` incl. 6 post-freeze closers after parity card `i0132` & eight-tentacle octopus Pochita `i0196`); extended `CM-V-0013` (`2×`-verified two-horned Fiend double-ringed irises, stitched Fiend grayscale charcoal-sclera double-ringed iris, Master starburst pupil, ponytail Fiend plain-iris contract scan); added `CM-V-0039`–`0046`, `CM-L-0052`–`0061`, `CM-F-0035`–`0041`, `CM-X-0036`–`0043`, `CM-VD-0052`–`0061` (`29` cumulative true spreads; `61/61` non-blocking debts) |
+| CM-VH-010 | 2026-12-26 | Integrated `CM-JP-V08` (`CM-WV-0008`) accepted reading ([V08 reading](readings/CM_JP_V08_READING.md)) under `CM-TX-0008` | Confirmed & refined `CM-V-0002.v6` → `.v7` (`REFINED_SUBPAGE_GRANULARITY — NOT FALSIFIED`: cross-turn split black outer margins `i0063` lower ~`70%` → `i0064` upper ~`32%` vs. `6` white-spine dark present-tense controls, Hell, & Cosmo library); updated `CM-V-0014.v5` → `.v6` (`57/59` = `96.6%` in-narrative / `64/66` = `97.0%` incl. 7 post-freeze closers; `i0148`→`i0168` two-chapter flaming Pochita continuity); expanded `CM-V-0013` (Santa Claus 4-stage dynamic ocular metamorphosis, Darkness 4-head ocular hierarchy, Cosmo asymmetric dual-ocular anomaly, Violence 4 blank oval eyes, Aldo unscarred left eye) & `CM-V-0017` (`i0060` severed-arm border replacement); added `CM-V-0047`–`0060` (`CM-V-0060` tagged `POST_FREEZE_PARATEXT`), `CM-L-0062`–`0067`, `CM-F-0042`–`0045`, `CM-X-0044`–`0050`, `CM-VD-0062`–`0068` (`38` cumulative true spreads; `68/68` non-blocking debts) |
 
 ## Volume 01 (`CM-JP-V01` / `CM-WV-0001`) Form, Voice, Rendering & Recurrence Records
 
@@ -527,3 +528,74 @@ Refines V02's multi-page rule: across `V01`–`V03`, **solid black outer page ma
 | `CM-VD-0059` | `i0163` P4, `i0168`–`i0169`, `i0176` P3 | Clipped blade-shatter SFX (`i0163`), occluded `PARI PA[…]EIS` & blurred `たつき食道` dish labels (`i0168`–`i0169`), and edge-trimmed stomp SFX (`i0176`). | `LOGGED_NON_BLOCKING`. |
 | `CM-VD-0060` | `i0180` P2, `i0184` P1 | Edge-trimmed high-speed kick SFX glyphs during Quanxi's bare-handed combat. | `LOGGED_NON_BLOCKING`. |
 | `CM-VD-0061` | `i0204`, `i0109`/`i0111`, `i0129`/`i0131` | Duplicated `© 藤本タツキ 2020, 2020` / omitted ISBN colophon (`CM-SD-0029`) & duplicate Ch. 58/59 headings (`CM-SD-0027`). | `LOGGED_NON_BLOCKING`. |
+
+## Volume 08 (`CM-JP-V08` / `CM-WV-0008`) Form, Voice, Rendering & Recurrence Records
+
+### Substantive Audits & Refinements (`CM-V-0002.v7`, `CM-V-0013`, `CM-V-0014.v6`, `CM-V-0017`)
+- **`CM-V-0002.v7` (`REFINED_SUBPAGE_GRANULARITY — NOT FALSIFIED`):** Direct `2×` inspection of `i0063` (lower ~`70%` solid-black outer margin continuing `V07 / i0044`'s German park bench) → `i0064` (upper ~`32%` solid-black outer margin framing Germany's bilingual note before snapping back to white margins in present-time Tokyo) against `6` white-spine dark-interior present-tense controls (`i0024, i0056, i0060, i0080, i0085, i0139`), Hell (`i0043`–`i0098`), and Cosmo's brain-library (`i0174`–`i0177`) confirms the exact analeptic rule holds unbroken at cross-turn panel-band precision (Trigger 5 NOT tripped).
+- **`CM-V-0013` (Ocular Morphology Breakthrough):** Adds (1) **Santa Claus's 4-stage dynamic ocular metamorphosis** (gray starburst single iris `i0028` → Makima-rhyming double/triple concentric rings post-Darkness flesh `i0101, i0104` → stark double rings with ragged starburst core replicated across stacked leg-heads at nightfall `i0140` → reverted single iris inside Cosmo's library `i0176` P8, proving concentric rings can be acquired dynamically via Primal Fear flesh); (2) **Darkness Devil's 4-head ocular hierarchy** (hollow cavities / staring rings / stitched-shut lids / sunken hollows, `i0058, i0077`); (3) **Cosmo's asymmetric dual-ocular anomaly** (dangling right optic stalk + smooth pupil-less uniform gray left oval, `i0173, i0176` P7); (4) **Violence Fiend's four blank white oval eyes** (`i0076` P4); (5) **Quanxi's right eyepatch concealing her arrow trigger** (`i0115`–`i0116`); (6) **unnamed stitched-face Fiend's dark-sclera white-ring polarity** (`i0115`–`i0184`); (7) **Kishibe/Yoshida's black blindfolds** (`i0181`–`i0187`); and (8) **Aldo's tear-filled unscarred left eye** (`i0187` P3).
+- **`CM-V-0014.v6` (`UPDATED_AT_V08`):** `8/8` (`100%`) inter-chapter white Pochita spacers (`i0026` leaping, `i0046` five-finger squish, `i0066` panicked collapse, `i0086` tumbling, `i0106` barking, `i0128` arrow-clamping, `i0148` blazing flame, `i0168` inverted blazing fireball [`2×`-verified two-chapter flame gag]) plus post-freeze split closer `i0188` (`Chain` / `saw man`) advance cumulative `V02`–`V08` compliance to **`57/59` (`96.6%`) in-narrative** and **`64/66` (`97.0%`) total**.
+- **`CM-V-0017` (Border/Frame Weaponization Apex):** Escalates from kinetic breaches (`i0010, i0017, i0019, i0023, i0034, i0054, i0107, i0110, i0116, i0120`–`i0121`) to full structural replacement on `i0060` (severed human arms replacing inked panel gutters) and extra-diegetic hands entering frame boundaries on `i0039` P2 and `i0064` P3.
+
+### Page Grammar & Visual Form (`CM-V-0047`–`CM-V-0060`)
+
+| Visual ID | Feature & Exact Locators | Effect Hypothesis & Plausible Alternative / Counter-Pattern |
+|---|---|---|
+| `CM-V-0047` | Split-Face Synchronized Invocation & Triple-Site Face Strip (`i0036, i0038`) | Merges elderly German proxy and distant Master across one continuous vertical seam to enact distributed puppet agency visually. |
+| `CM-V-0048` | Six-Fingered Extra-Diegetic Hand & Non-Crossing Facing Diptych `(i0042, i0043)` (`i0039` P2, `i0042`–`i0043`, `i0098`) | Uses polydactyl `6`-fingered anatomy (`2×`-verified) and strict spine separation `(i0042, i0043)` to perform the Earth→Hell ontological cut across the gutter itself. |
+| `CM-V-0049` | True Spread #1 — Full `2.0`-p. Hell Pastoral Dome `(i0044, i0045)` (Ch. 63) | Inverts fire-and-brimstone infernal clichés into sunlit wildflowers, cracked porcelain claw-foot bathtub, and an infinite vaulted ceiling of closed residential doors. |
+| `CM-V-0050` | Surreal Amphibian Rupture & Belly-Inscribed Onomatopoeia (`i0057` P3 → `i0090` P2) | Escalates photorealistic frog balloon `「ゲコ」` (“Ribbit”) to white upright frog carrying brush-lettered `ゲコ` (“*Ribbit*”) across its inflated belly right before dismemberment. |
+| `CM-V-0051` | True Spread #2 — Full `2.0`-p. Darkness Debut `(i0058, i0059)` & Borderless Corporal Arm-Grid (`i0060`) | Suspends `17` severed human arms (`10` on `i0059` + `7` on `i0058`) in `9`–`10` calligraphic/asemic clusters overhead (`0` legible 6-letter English name), then uses severed arms directly as panel borders on `i0060`. |
+| `CM-V-0052` | True Spread #3 — Full `2.0`-p. White Negative-Space Cross-Slash `(i0074, i0075)` (Ch. 65) | Stark white `#`-grid incisions bisect Tamaki, Quanxi, & both Hell Fiends while deeply slashing intact-torso Power. |
+| `CM-V-0053` | Untranscribable Primal-Fear Speech Glyph Balloon (`i0077` P2) | Series' first completely non-linguistic superimposed brush ideogram inside a white speech balloon, immediately puncturing Violence Fiend's torso (`i0078`). |
+| `CM-V-0054` | Grayscale-Converted Originally Color Watercolor Plate (`i0107`, Ch. 67 p.1) | Frame-breaking painterly monochrome wash of serene Santa Claus contrasting restrained stillness against Ch. 67–69 kinetic chaos. |
+| `CM-V-0055` | True Spread #4 `(i0118, i0119)` (Full `2.0`p) & True Spread #5 `(i0124, i0125)` (Partial ~`1.5`p) (Ch. 67) | High-key pure-white ballistic debut of barbed arrow-prow / curved projectile-arm Quanxi (tonal antithesis to `(i0058, i0059)`) and "First Devil Hunter" porcelain-shatter blast. |
+| `CM-V-0056` | True Spread #6 — Partial ~`1.6`-p. Nighttime Monster-Santa Scale Display `(i0140, i0141)` (Ch. 68) | Establishes horned, twelve-armed, `16+` stacked-doll-head-legged scale against crouching Denji before left-column vanishing beats. |
+| `CM-V-0057` | True Spread #7 `(i0158, i0159)` (Partial ~`0.58`p lower band) & True Spread #8 `(i0164, i0165)` (Full `2.0`p) (Ch. 69) | Unbroken lower-band chainsaw-chain tug-of-war panorama (`ギギギギ…`) culminating in foreshortened flaming blade thrusting across the spine. |
+| `CM-V-0058` | True Spread #9 — Full `2.0`-p. Embossed Paperback & Infinite Library `(i0178, i0179)` (Ch. 70) | Vintage `ハロウィン` (“Halloween”) book-cover/spine fronting `22` endless book rows hiding microscopic falling Santa screaming `「ギャあ」` (“Gyaah!”) on row `10`; bookends Hell's door-dome `(i0044, i0045)`. |
+| `CM-V-0059` | Pure-Black Negative-Space Triple Decapitation (`i0184` P1) & Backlit Alley Noir (`i0181`–`i0187`) | Isolates Makima's instantaneous execution in stark black void before silent gray stillness around blindfolded Kishibe. |
+| `CM-V-0060` | **`POST_FREEZE_PARATEXT`:** Repeating Four-Beat Copy-Paste `ドゴ` (“*Wham*”) Punch-Grid (`i0189`–`i0191`) | Rhythmic comic repetition across Years 0–3 broken into open panoramic night stillness at Year 9 (strictly segregated from main-narrative rules). |
+
+### Japanese & Multilingual Linguistic / Graphic Voice (`CM-L-0062`–`CM-L-0067`, All `EXACT_VERIFIED`)
+
+| Voice ID | Speaker / Scope | Exact Verified Form & Control Observations |
+|---|---|---|
+| `CM-L-0062` | Santa Claus tripartite second-person orthography mirrored by Cosmo (`i0028`–`i0029, i0104, i0124, i0143, i0162`–`i0163, i0170`–`i0177`) | Separates hiragana `あなた` (“you”, rivalry), formal `貴(あ)方(なた)` (“you”, objectified Tōrika/Denji), and feminine `貴(あ)女(なた)` (“you”, peer female Quanxi/Cosmo); usurped by Cosmo inside her library while Denji cracks Santa's `です/ます` (`「恐(こわ)い」` (“Scary”), `「ああ!?」` (“Huh?!”)). |
+| `CM-L-0063` | Split-voice Hell Devil contract orthography (`i0037`–`i0038`, `i0097`) | Dying proxy's katakana-warped `ワッ…タシの心(しん)臓(ぞう)…ど` (“M… my heart… and”) clears into Master's unblemished kanji (`i0038`); decapitated Tōrika's unkanjied all-hiragana `わたしのすべてをささげます` (“I offer up my everything”) sits sandwiched inside Makima's kanji (`i0097`). |
+| `CM-L-0064` | Register shifts, zero-anaphora & nicknaming drift (`i0049`–`i0183`) | Makima shifts from peer pejorative (`闇(やみ)の悪(あく)魔(ま)め` (“that blasted Darkness Devil”)) & bare imperative (`呼(よ)べ` (“Summon me”)) to soft persuasion (`i0104`) and ontological erasure (`「死(し)体(たい)が喋(しゃべ)っている」` (“A corpse is talking”), `i0183`); Beam's dying zero-anaphora (`「オレ達(たち)の願(ねが)いを…」` (“Our wish…”), `i0071`); Quanxi's `デンノコ男(おとこ)` → `ノコギリ男(おとこ)` → `デンノコ` drift; Aki's literary gikun `何(ど)処(こ)` (“where”, `i0050`); Denji's split `南(な)無(む)ッ`/`三(さん)!!` (`i0132`) & Edo `こちとら` (`i0150`); Yoshida's `俺` + `です/ます` + katakana `アンタ` (`i0108`–`i0110`). |
+| `CM-L-0065` | Ch. 68 vs. Ch. 69 title spacing asymmetry (`i0006, i0129, i0149`) | Closed compound `ダークパワー` (“Dark Power”, Ch. 68) contrasted against visibly spaced `シャイニング パワー` (“Shining Power”, Ch. 69) visually isolating `パワー` (“Power”). |
+| `CM-L-0066` | Bilingual German note (`i0064`) & handwritten English cursive (`i0178`) | German `Makima kann dich hören.` (“Makima can hear you.”) narrows personal `dich` (“you”) specifically to acoustic `声(こえ)` (“voice”) in Japanese `声(こえ)はマキマに聞(き)かれる` (“Your voice is heard by Makima”); paired with `i0178` cursive English `You can only think of Halloween until You die`. |
+| `CM-L-0067` | Pixel-verified `V08` drawn SFX lexicon (`i0057`–`i0191`) | `サッ` (“*Swish*”, Kusakabe bloody sleeve `i0068` P2; `0` SFX on `i0068` P1), `チリーン` (“*Chiriin*”, bell detonation `i0084`), `ゲコ` (“*Ribbit*”, `i0057, i0090`), `ジー` (“*Ziiip*”, Princi zipper `i0092`), `グキ` (“*Twist-crack*”, `i0094`), `ヌッ` (“*Squelch-pull*”, eye-arrow `i0115`–`i0116`), `ドボボボボボォ` (“*Glug-glug-glug*”, gasoline `i0146`), `ジャラ`/`ギギギギ` (“*Rattle*”/“*Creak*”, chain `i0150`–`i0159`), `ビチャッ` (“*Splatter*”, blood on Kishibe `i0184`); plus **`POST_FREEZE_PARATEXT`** `ドゴ` (“*Wham*”, `i0190`–`i0191`). |
+
+### Rendering & Tonal Shifts (`CM-F-0042`–`CM-F-0045`)
+
+| Shift ID | Locators | Non-Literal Framing vs. Literal Diegetic Boundary |
+|---|---|---|
+| `CM-F-0042` | `Ch. 63–66` (`i0043`–`i0085`) | Crisp sunlit pastoral meadow linework violently inverted by solid `#000000` ink-voids (`i0055`–`i0062, i0080, i0085`) and stark white negative-space slash grids (`i0074`–`i0075`). |
+| `CM-F-0043` | `Ch. 67–68` (`i0117, i0123`–`i0137`) | Dry cracking ceramic/mannequin shell contours juxtaposed against wet, trembling hyper-realistic human facial musculature when civilian voices return (`i0127, i0129, i0133`). |
+| `CM-F-0044` | `Ch. 68–69` (`i0146`–`i0167`) | Incandescent white negative-space flame silhouettes streaked with chaotic dry-brush hatching burning literally through Darkness's flat dark screentones. |
+| `CM-F-0045` | `Ch. 70` (`i0174`–`i0187`) | Obsessive fine-line architectural penwork across Cosmo's `22` library shelves resetting sharply into high-contrast backlit alley noir. |
+
+### Recurrences with Mandatory Counterinstances (`CM-X-0044`–`CM-X-0050`)
+
+| Recurrence ID | Pattern & Exact Occurrences | Proposed Function & Mandatory Counterinstances |
+|---|---|---|
+| `CM-X-0044` | Blindfold secrecy ritual before Makima (`i0181`–`i0187`, echoing `V04` Kyoto) | Enforces non-witnessing of Makima's lethality; *counterinstances:* Yoshida lowers his blindfold afterward (`i0187` P4) whereas Kishibe keeps his tied in grief (`i0187` P6); Aki, Angel, & Princi are unblindfolded in Hell (`i0093`–`i0098`). |
+| `CM-X-0045` | Seated sovereignty over human/doll bodies (`i0041, i0064, i0091`) | Escalates Master's single kneeling doll-chair (`i0041`) to Makima's mound of vanquished dolls (`i0091`); *counterinstance:* Darkness never sits, manifesting through vertical torso stacking (`i0058`) and bisected astronauts (`i0056`). |
+| `CM-X-0046` | Silent ocular/gestural hemorrhage (`i0087`–`i0088, i0094`, echoing `V04` yakuza glare) | Visually equates Darkness and Makima's remote lethality; *counterinstance:* Darkness's counter-gesture violently breaks Makima's right arm (`i0095`–`i0096`), proving reciprocity. |
+| `CM-X-0047` | Concealed bodily weapon-trigger (`i0115`–`i0116`, extending Denji/Katana/Reze) | Unifies weapon-merged transformation anatomy; *counterinstance:* Quanxi's trigger is pulled post-decapitation on a severed head by an ally, leaving `0` ally alive to pull it after `i0184`. |
+| `CM-X-0048` | Unreeled chainsaw-chain tether (`i0150`–`i0163`, echoing `V06` shark-reins) | Adapts chain utility into combat lassoing; *counterinstance:* tethering a hostile predator turns momentarily against Denji in the doll tug-of-war (`i0158`–`i0160`). |
+| `CM-X-0049` | Infinite tessellated architecture (`(i0044, i0045)` doors vs. `(i0178, i0179)` books) | Bookends `V08` with overwhelming cosmological scale; *counterinstance:* Hell's doors terrify via opaque withholding (`i0054`), whereas Cosmo's books destroy via total unfiltered disclosure (`i0176`–`i0178`). |
+| `CM-X-0050` | Willful ignorance survival creed (`i0136, i0150, i0186`–`i0187`, extending `V07`) | Connects Quanxi's maxim, Denji's stubbornness, and Aldo's weeping chant; *counterinstance:* Quanxi herself breaks detachment for her Fiends (`i0145, i0182`–`i0184`) and falls. |
+
+### Visual & Textual Readability Debts (`CM-VD-0062`–`CM-VD-0068`)
+
+| Debt ID | Locator | Observed Limitation | Analytical Impact & Status |
+|---|---|---|---|
+| `CM-VD-0062` | `i0077` P2 | Darkness Devil's superimposed brush glyph is structurally untranscribable in Japanese or Latin orthography. | `LOGGED_NON_BLOCKING`. |
+| `CM-VD-0063` | `i0058`–`i0059` | `17` floating severed arms form `9`–`10` calligraphic/asemic clusters with `0` verified legible lexical string (refuting `"MAKIMA"` myth). | `LOGGED_NON_BLOCKING`. |
+| `CM-VD-0064` | `i0056` P1 | White circular shoulder-patch bird/branch silhouette on astronauts lacks textual identification. | `LOGGED_NON_BLOCKING`. |
+| `CM-VD-0065` | `i0036, i0041, i0121, i0132, i0186`–`i0187` | Partially cropped urban signs incl. `龍 TATSU` (“Dragon TATSU”) & `[F]JMT` (`i0041`), `Angel` (`i0121`), `サコム` (“Sacom”, `i0132`), & `[C]OLORS` (`i0186`–`i0187`). | `LOGGED_NON_BLOCKING`. |
+| `CM-VD-0066` | `i0107` | Grayscale conversion of Ch. 67's originally color watercolor frontispiece compresses original magazine chromatic values. | `LOGGED_NON_BLOCKING`. |
+| `CM-VD-0067` | `i0076` P4 | Unmasked Violence Fiend's four-eyed spiky-haired face carries `0` printed civil name (`CM-D-0026` kept `OPEN`). | `LOGGED_NON_BLOCKING`. |
+| `CM-VD-0068` | `i0178` lower-right | Cramped cursive ligature on `until` inside `You can only think of Halloween until You die`, corroborated directly by paired Japanese `死ぬまで` (“until you die”). | `LOGGED_NON_BLOCKING`. |
