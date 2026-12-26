@@ -2,14 +2,14 @@
 title: "Chainsaw Man — Visual, Language and Recurrence Register"
 artifact_id: CM_FORM_REGISTER
 artifact_type: visual_language_recurrence_register
-version: "1.9"
+version: "2.0"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Page grammar, Japanese/multilingual linguistic & graphic voice, rendering-register boundaries, recurrences, and readability debts through CM-JP-V08 (V01–V04 reconciled at CM_CP01; V05–V06 reconciled at early CM_CP02)"
-source_boundary: "Japanese main manga V01–V08 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V08 / CM-WV-0008); V09–V24 unadmitted"
+authority_scope: "Page grammar, Japanese/multilingual linguistic & graphic voice, rendering-register boundaries, recurrences, and readability debts through CM-JP-V09 (V01–V04 reconciled at CM_CP01; V05–V06 reconciled at early CM_CP02 + CP02 author checks resolved; early CM_CP03 triggered at V09)"
+source_boundary: "Japanese main manga V01–V09 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V09 / CM-WV-0009); V10–V24 unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
 ---
@@ -42,9 +42,9 @@ A corrected page mapping triggers retrieval review and claim dependency updates.
 
 | Administrative ID | Initial gap | State | Closure |
 |---|---|---|---|
-| CM-VA-001 | No page form/spread/lettering inspection | **POPULATED_THROUGH_V08** (`CM-V-0001`–`0060` [incl. `CM-V-0002.v7` confirming panel-band refinement, `CM-V-0013` 4-stage dynamic ocular metamorphosis, `CM-V-0014.v6`, `CM-V-0017` `i0060` arm-borders], `CM-F-0001`–`0045`, `CM-VD-0001`–`0068`; `38` cumulative true spreads) | Continues sequentially across `V09`–`V24` |
-| CM-VA-002 | Japanese attribution/register evidence unknown | **POPULATED_THROUGH_V08** (`CM-L-0001`–`0067`, verified `2x` crops across V01–V08 incl. `74` unique Principal crops [`76` reads] across `57` V08 pages) | Continues sequentially across `V09`–`V24` |
-| CM-VA-003 | No recurring visual/language pattern established | **ACTIVE_THROUGH_V08** (`CM-X-0001`–`0050` with mandatory counterinstances across V01–V08) | Next longitudinal reconciliation at `CM_CP03` (`<= V10`, `HIGH_ALERT` watch on `V09`) |
+| CM-VA-001 | No page form/spread/lettering inspection | **POPULATED_THROUGH_V09** (`CM-V-0001`–`0069` [incl. `CM-V-0002.v7` confirmed `8/8` + Ch. 77–79 white-margin proof, `CM-V-0013` subjugation ocular hollowing, `CM-V-0014.v7` `65/68` / `72/75` + `i0110` pure-white Gun-Devil Pochita, `CM-V-0017` five breach classes], `CM-F-0001`–`0052`, `CM-VD-0001`–`0073`; `52` cumulative true spreads) | Continues sequentially across `V10`–`V24` |
+| CM-VA-002 | Japanese attribution/register evidence unknown | **POPULATED_THROUGH_V09** (`CM-L-0001`–`0077`, verified `2x` crops across V01–V09 incl. `65` unique Principal crops [`67` reads] across `55` V09 pages) | Continues sequentially across `V10`–`V24` |
+| CM-VA-003 | No recurring visual/language pattern established | **ACTIVE_THROUGH_V09** (`CM-X-0001`–`0058` with mandatory counterinstances across V01–V09) | Immediate early longitudinal reconciliation at `CM_CP03` (`V07`–`V09` / cumulative `V01`–`V09`) |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -58,6 +58,7 @@ A corrected page mapping triggers retrieval review and claim dependency updates.
 | CM-VH-008 | 2026-12-26 | Integrated `CM-JP-V06` (`CM-WV-0006`) accepted reading ([V06 reading](readings/CM_JP_V06_READING.md)) under `CM-TX-0006` | Refined `CM-V-0002.v5` → `.v6` (`0/175` solid-black outer margins + 3 white-margin single-panel recollection controls `i0083` P2, `i0139` P5, `i0158` P6) & `CM-V-0014.v3` → `.v4` (`41/42` = `97.6%` in-narrative / `46/47` = `97.9%` incl. 5 post-freeze closers); updated `CM-V-0013` (`i0083` P2 Ocular Rosetta Stone, eyeless Bomb/Typhoon, 6-eyed Shark Beam, `i0050` P5 scarred `×`-eyelid control); added `CM-V-0032`–`0038`, `CM-L-0042`–`0051`, `CM-F-0029`–`0034`, `CM-X-0030`–`0035`, `CM-VD-0043`–`0051` |
 | CM-VH-009 | 2026-12-26 | Integrated `CM-JP-V07` (`CM-WV-0007`) accepted reading ([V07 reading](readings/CM_JP_V07_READING.md)) under `CM-TX-0007` | Confirmed `CM-V-0002.v6` `100%` across `9/9` V07 black-margin story leaves (`i0008` top, `i0018` feathered diagonal spine wedge, `i0019`–`i0022` top, `i0052`–`i0054`) with white-spine exterior balcony-door control (`i0121` + crescent latch) & paratextual epistemic rider on segregated post-freeze omake `i0199`; updated `CM-V-0014.v4` → `.v5` (`49/51` = `96.1%` in-narrative / `55/57` = `96.5%` incl. 6 post-freeze closers after parity card `i0132` & eight-tentacle octopus Pochita `i0196`); extended `CM-V-0013` (`2×`-verified two-horned Fiend double-ringed irises, stitched Fiend grayscale charcoal-sclera double-ringed iris, Master starburst pupil, ponytail Fiend plain-iris contract scan); added `CM-V-0039`–`0046`, `CM-L-0052`–`0061`, `CM-F-0035`–`0041`, `CM-X-0036`–`0043`, `CM-VD-0052`–`0061` (`29` cumulative true spreads; `61/61` non-blocking debts) |
 | CM-VH-010 | 2026-12-26 | Integrated `CM-JP-V08` (`CM-WV-0008`) accepted reading ([V08 reading](readings/CM_JP_V08_READING.md)) under `CM-TX-0008` | Confirmed & refined `CM-V-0002.v6` → `.v7` (`REFINED_SUBPAGE_GRANULARITY — NOT FALSIFIED`: cross-turn split black outer margins `i0063` lower ~`70%` → `i0064` upper ~`32%` vs. `6` white-spine dark present-tense controls, Hell, & Cosmo library); updated `CM-V-0014.v5` → `.v6` (`57/59` = `96.6%` in-narrative / `64/66` = `97.0%` incl. 7 post-freeze closers; `i0148`→`i0168` two-chapter flaming Pochita continuity); expanded `CM-V-0013` (Santa Claus 4-stage dynamic ocular metamorphosis, Darkness 4-head ocular hierarchy, Cosmo asymmetric dual-ocular anomaly, Violence 4 blank oval eyes, Aldo unscarred left eye) & `CM-V-0017` (`i0060` severed-arm border replacement); added `CM-V-0047`–`0060` (`CM-V-0060` tagged `POST_FREEZE_PARATEXT`), `CM-L-0062`–`0067`, `CM-F-0042`–`0045`, `CM-X-0044`–`0050`, `CM-VD-0062`–`0068` (`38` cumulative true spreads; `68/68` non-blocking debts) |
+| CM-VH-011 | 2026-12-26 | Integrated `CM-JP-V09` (`CM-WV-0009`) accepted reading ([V09 reading](readings/CM_JP_V09_READING.md)) under `CM-TX-0009` | Confirmed & sharpened `CM-V-0002.v7` (`100%` across `8/8` qualifying black-margin retrospective leaves `i0013`–`i0015` & `i0084`–`i0088` [incl. `i0084` right-margin vertical monologue], decisively proven by Ch. 77–79 white-margin synchronous hallucination/counterfactual sequences & `i0043` horizontal line-screen instant flash); updated `CM-V-0013` (subjugation-induced ocular hollowing vs. eyeless pistol-skull Gun Devil), `CM-V-0014.v6` → `.v7` (`65/68` = `95.6%` in-narrative / `72/75` = `96.0%` total; unique pure-white Gun-Devil Pochita `i0110` + solid-black parity card `i0008`), & `CM-V-0017` (`14` Ch. 75–79 true spreads → `52` cumulative + `5` frame-breach classes); added `CM-V-0061`–`0069`, `CM-L-0068`–`0077`, `CM-F-0046`–`0052`, `CM-X-0051`–`0058`, & `CM-VD-0069`–`0073` (`73/73` non-blocking debts) |
 
 ## Volume 01 (`CM-JP-V01` / `CM-WV-0001`) Form, Voice, Rendering & Recurrence Records
 
@@ -599,3 +600,75 @@ Refines V02's multi-page rule: across `V01`–`V03`, **solid black outer page ma
 | `CM-VD-0066` | `i0107` | Grayscale conversion of Ch. 67's originally color watercolor frontispiece compresses original magazine chromatic values. | `LOGGED_NON_BLOCKING`. |
 | `CM-VD-0067` | `i0076` P4 | Unmasked Violence Fiend's four-eyed spiky-haired face carries `0` printed civil name (`CM-D-0026` kept `OPEN`). | `LOGGED_NON_BLOCKING`. |
 | `CM-VD-0068` | `i0178` lower-right | Cramped cursive ligature on `until` inside `You can only think of Halloween until You die`, corroborated directly by paired Japanese `死ぬまで` (“until you die”). | `LOGGED_NON_BLOCKING`. |
+
+## Volume 09 (`CM-JP-V09` / `CM-WV-0009`) Form, Voice, Rendering & Recurrence Records
+
+### Substantive Audits & Refinements (`CM-V-0002.v7`, `CM-V-0013`, `CM-V-0014.v7`, `CM-V-0017`)
+- **`CM-V-0002.v7` (`CONFIRMED_100%_AND_SHARPENED_AT_V09`):** All `8` qualifying solid-black outer-margin leaves (`i0013` split `43/57%`, `i0014`–`i0015` full = Denji cafeteria memory; `i0084` split `26/74%` with white-outlined right-margin vertical monologue, `i0085`–`i0088` full = Angel village massacre memory) strictly depict chronological retrospective past recollection (`0` exceptions across `V01`–`V09`). **Decisive negative-boundary proof:** Ch. 77–79's white-margin snowball fight (`i0142`–`i0183`) is a present-tense synchronous hallucination and `i0184`–`i0185` / `(i0190, i0191)` is counterfactual dying wish-fulfillment contradicting `V02 / i0114`–`i0115`, explaining why white outer margins hold unbroken; `i0043` P1–P2 confirms horizontal line-screening for instantaneous flashes; `i0008` parity card, white-spine dark `i0026, i0069, i0127`, dark combat `(i0108, i0109)`, and grayscale openers `i0007, i0049, i0171` corroborate all non-qualifying controls.
+- **`CM-V-0013` (Ocularity Audit):** Makima's concentric multi-ringed irises (`i0007, i0015, i0053, i0083, i0086, i0099, i0114, i0121, i0122`) trigger subjugation-induced ocular hollowing (Angel's uniform gray pinpoint-pupil disks `i0087, i0094`; Aki's brow-shadowed unfocused irises `i0089, i0121, i0125`), contrasted with the Gun Devil's eyeless pistol-bore skull packed with weeping heads (`i0106`–`i0109`), Gun Fiend Aki's eclipsed orbit vs. Child-Aki's bright eyes (`i0140`–`i0185`), and Denji's blank blood-streaked stare (`i0187` P3).
+- **`CM-V-0014.v7` (`UPDATED_AT_V09` — Motif-Postscript Spacer Law):** Adds `8` white inter-chapter spacers (`7` halftone-gray `i0028, i0048, i0070, i0090, i0130, i0150, i0170` + `1` unique unshaded pure-white-bodied Gun-Devil Pochita on `i0110`; note `i0048` hanging from displaced `n`/`m` handstraps and `i0150` firing three staggered `Chain saw man` (“Chain saw man”) bursts), `1` solid-black intra-chapter parity card (`i0008`), and `0` closing spacer → **`65/68` (`95.6%`) in-narrative** and **`72/75` (`96.0%`) total**.
+- **`CM-V-0017` (Spread Rhythm & Frame Breaches):** All `14` true gutter-crossing spreads cluster exclusively in Ch. 75–79 (`0` in Ch. 71–74), advancing cumulative total to **`52`**. Five frame-breach modalities logged: `i0049` (Aki's empty left sleeve breaching border), `i0078` P2→P1 (Makima's waving right hand breaching horizontal gutter), `i0115` (death-roll columns overprinting borders/gutters), `i0131`–`i0136` (six-page `ピンポン` (“ding-dong”) siege across gutters), `i0147` P3→P2 (forehead chainsaw blade breaching Denji's tearful eye panel), and `i0177` P3→P4 (civilian woman's kitchen knife breaching gutter).
+
+### Page Grammar & Visual Form (`CM-V-0061`–`CM-V-0069`)
+
+| Visual ID | Feature & Exact Locators | Effect Hypothesis & Plausible Alternative / Counter-Pattern |
+|---|---|---|
+| `CM-V-0061` | Symmetrical 4-Column Vertical Strip Architecture (`(i0098, i0099)`) | Non-crossing facing four-pillar vertical staging uniting Times Square crowds (`FJMT` (“FJMT”)), unnamed U.S. head of state, and Control Devil Makima. |
+| `CM-V-0062` | Archival Multi-Column Casualty Roll Layout (`i0103`–`i0123`) | Vertical `五十音順` (“Japanese syllabary order”) columns of `920` named dead overlaid atop apocalyptic spreads (`i0121` breaking collation order to elevate `早川アキ` (“Hayakawa Aki”) to line 5). |
+| `CM-V-0063` | Abdominal Chain Ensemble Geometry (`(i0120, i0121)`, `(i0124, i0125)`) | Horizontal metal chains radiating from Makima's waist through six living/dead chests (incl. neck-sutured Sawatari `i0125`), visualizing contractual sovereignty literally. |
+| `CM-V-0064` | Dual-Reality Crosscutting Montage (`i0142`–`i0187`) | Rhythmic panel-for-panel splicing between brutal ballistic street combat and white-margin Hokkaido snowfield play. |
+| `CM-V-0065` | Three-Tier Horizontal Kinetic Blast Spread (`(i0144, i0145)`) | Full `2.0p` triple-band horizontal acceleration punching Denji through domestic apartment architecture into suburban sky (`パリン` (“shatter/crash”), `i0145`). |
+| `CM-V-0066` | Domestic Still-Life Montage (`i0137`) | Wordless four-panel household inventory (three pairs of shoes, folded shirts, dishes, Nyāko) constructing catastrophe strictly through inert objects. |
+| `CM-V-0067` | Framed Silent Counterfactual Closing Tableau (`(i0190, i0191)`) | Full-live-area white-bordered panoramic catch spread framed by three vertical tree trunks showing Child-Aki's intact gloved left hand catching Taiyō's throw. |
+| `CM-V-0068` | Visceral Fleshy Halo Iconography (`i0007, i0122`–`i0126`) | Prefigured by `i0007`'s specular intestinal coils embracing Makima & Chainsaw-Denji, extruded from Makima's forehead gunshot wound (`i0122`), and scaled into a sky-spanning weapon portal (`i0126`). |
+| `CM-V-0069` | Intra-Chapter Solid-Black Parity Card (`i0008`) | Parallels `V07 / i0132` by absorbing single-page color-opener offset so Ch. 71's spreads align cleanly on RTL turns. |
+
+### Japanese & Multilingual Linguistic / Graphic Voice (`CM-L-0068`–`CM-L-0077`, All `EXACT_VERIFIED`)
+
+| Voice ID | Speaker / Scope | Exact Verified Form & Control Observations |
+|---|---|---|
+| `CM-L-0068` | Makima tri-register sovereign voice (`i0014, i0055, i0061, i0083, i0086, i0093`–`i0095, i0134`) | Seamless shift between intimate feminine particles (`〜の`/`〜ね`), *ra-nuki* colloquialisms (`食(た)べれて` (“can eat”); `強(つよ)くでれる` (“can stand strong”)), and asymmetric command grammar (`これは命令(めいれい)です` (“This is an order”), `〜なさい`, `伏(ふ)せ` (“Down!”)). |
+| `CM-L-0069` | Shared memory-erasure syntax (`i0078, i0084`–`i0087`) | Identical stunned interrogative structure (`あれ…？ なんでだっけ…？` (“Huh…? Why was it again…?”) in Aki `i0078` echoing Angel's `なんで今(いま)まで… 昔(むかし)の事(こと)を忘(わす)れてたんだろう` (“Why had I forgotten the past until now?”) & `あれ…？ なんで夜(よる)になってるんだ？` (“Huh…? Why has it turned to night?”), `i0084, i0087`) links Aki's devotion directly to Control Devil memory tampering. |
+| `CM-L-0070` | Impersonal archival/military-report register (`i0103`–`i0126`) | Zero-pronoun nominalized documentary clauses (`以下(いか) 銃(じゅう)の悪魔(あくま)挙動記録(きょどうきろく)` (“Below: Behavioral Record of the Gun Devil”); `マキマ観測上(かんそくじょう) 29度目(どめ)の死亡(しぼう)` (“Makima's 29th observed death”)) across `25` consecutive SFX-free pages (`i0102`–`i0126`). |
+| `CM-L-0071` | Pronoun & orthographic cleavage (`i0043` vs. `i0143`–`i0185`) | Adult Aki's controlled kanji `俺(おれ)` (“I”) regresses inside Gun Fiend's snowball hallucination into boyish katakana `オレ` (“I”), `オマエ` (“you”), and `トコ` (“moment/sight”, `i0182`), contrasting all-hiragana title `ゆきがっせん` (“snowball fight”, `i0151`) against kanji dialogue `雪(ゆき)合(がっ)戦(せん)` (“snowball fight”, `CM-SD-0041`). |
+| `CM-L-0072` | Vocative threshold crossing (`i0136, i0139, i0147, i0165, i0174`) | Power drops `チョンマゲ` (“Topknot”) for `なあ！アキじゃろ!?` (“Hey! It's Aki, isn't it!?”) & `アキの匂(にお)いじゃ…` (“it's Aki's scent…”); Denji escalates from whispered `なあアキ` (“Right, Aki?”) to full civil name `早川(はやかわ)アキ!!` (“Hayakawa Aki!!”). |
+| `CM-L-0073` | Future Devil's delayed dative pivot (`i0189`) | Split across two panels—`お前(まえ)は最悪(さいあく)な死(し)に方(かた)をしただろう` (“You died the worst possible death, didn't you?”) followed by `チェンソーの少年(しょうねん)にとってね` (“For the Chainsaw boy, that is”)—retroactively pivoting the `V04` prophecy onto Denji. |
+| `CM-L-0074` | Oratorical sovereign register & verified `i0099` imperative (`i0096`–`i0099`) | High-register `我(われ)々(われ)人(じん)類(るい)` (“we, humankind”), `国(こく)民(みん)よ` (“O citizens”), and `2x`-verified `支(し)配(はい)の悪(あく)魔(ま)を殺(ころ)してほしい` (“Please kill the Control Devil”, `i0099`). |
+| `CM-L-0075` | Six-page auditory saturation SFX `ピンポン` (“ding-dong”, `i0127, i0129, i0131`–`i0136`) | Hollow-outlined katakana chimes physically bridge panel gutters until halting dead on `i0136`–`i0137`. |
+| `CM-L-0076` | Pixel-verified duel vs. snowfield SFX (`i0145, i0155, i0173, i0178, i0183`) | Real-world combat deploys `パリン` (“shatter/crash”, `i0145` P3, `2x`-verified), `パン` (“bang”, `i0155, i0173`), and `ザク` (“stab/slice”, `i0178`), whereas the entire snowball hallucination contains only one soft voiced snow-fall SFX: `ボッ` (“thump/poof”, `i0183` P1, `2x`-verified). |
+| `CM-L-0077` | Commercial Easter eggs & household diminutives (`i0029, i0038, i0098, i0112, i0117`) | `パワ子(こ)ちゃん` (“Pawako-chan”), `ニャンボちゃん` (“Nyanbo-chan”), `FJMT` (“FJMT”), `フジモト おもち モグモグ` (“Fujimoto Mochi Munch-munch”, `i0112` `2x`-verified), and `フジモトレンタカー` (“Fujimoto Rent-a-Car”, `i0117` `2x`-verified). |
+
+### Rendering & Tonal Shifts (`CM-F-0046`–`CM-F-0052`)
+
+| Shift ID | Locators | Non-Literal Framing vs. Literal Diegetic Boundary |
+|---|---|---|
+| `CM-F-0046` | `i0007, i0049, i0171` | Grayscale-converted color openers: `i0007` specular visceral-coil embrace of Makima & Chainsaw-Denji (`2x`-verified, prefiguring `i0122`); `i0049` empty-sleeve seascape; `i0171` two-armed pre-Hell `6.12` (“June 12”) aquarium Polaroid. |
+| `CM-F-0047` | `i0043` P1–P2 (`2x`-verified) | Horizontal line-screen instant memory flash replicating `V06 / i0139` P5 to separate instantaneous silent trauma flashes (Denji & Power on Hell's grass) from multi-page `CM-V-0002.v7` black-margin flashbacks. |
+| `CM-F-0048` | `i0106`–`i0109, i0140`–`i0141` | Hyper-detailed mechanical ballistic inkwork and packed miniature skulls contrasting stark flat-tone coastal horizons (`i0100, i0120`). |
+| `CM-F-0049` | `i0142`–`i0143, i0166`–`i0168, i0182`–`i0185, i0190`–`i0191` | Pure white snowfield minimalism and dark vertical tree trunks isolating Aki's dying vision from blackened suburban ruins (`i0161, i0180`). |
+| `CM-F-0050` | `i0087, i0089, i0094, i0121, i0125` | Glazed blank-iris subjugation rendering (uniform stippled-gray disks and brow-shadowed unfocused irises) graphically marking Control Devil capture. |
+| `CM-F-0051` | `i0180` P1, `i0182`, `i0187` P1–P3 | Three-stage literal/subjective fluid & gore grammar: solid-black blood droplets off Chainsaw-Denji's metallic jaw (`i0180` P1) → clear tears strictly inside Aki's snow hallucination (`i0182`) → visually ambiguous pale untoned viscous fluid (`i0187` P1–P2) and opaque solid-black blood streaks on blank human Denji (`i0187` P3), contrasting Makima's neat circular unbleeding forehead wound (`i0121`). |
+| `CM-F-0052` | `i0018`–`i0025, i0034`–`i0037` | Domestic naturalist soft-linework defining the household sanctuary lost after `i0052`. |
+
+### Recurrences with Mandatory Counterinstances (`CM-X-0051`–`CM-X-0058`)
+
+| Recurrence ID | Pattern & Exact Occurrences | Proposed Function & Mandatory Counterinstances |
+|---|---|---|
+| `CM-X-0051` | Doors & thresholds (`i0017, i0027, i0127`–`i0129, i0139`–`i0140`) | Escalates taboo barrier motif; *counterinstance:* Denji explicitly turns AWAY from the metaphorical dream door (`i0027`), yet opens the literal apartment door (`i0139`) out of ordinary domestic hope (`なあアキ` (“Right, Aki?”)). |
+| `CM-X-0052` | Birds / avian witnesses (`i0032, i0066, i0076, i0095`) | Continues eerie surveillance atmosphere; *counterinstance:* Hokkaido cemetery crows (`i0032`) function as comic mundane scavengers eating grave snacks rather than verified Makima surveillance vectors (`CM-D-0020`). |
+| `CM-X-0053` | Canine commands & chains (`i0093` `伏(ふ)せ` (“Down!”), `i0120`–`i0125` chains, `i0130` chained Pochita) | Materializes Control Devil dominion; *counterinstance:* Denji refuses Makima's trip without realizing it (`i0015`–`i0016`), proving non-canine autonomous attachment prior to Ch. 77. |
+| `CM-X-0054` | Vomiting as bodily truth (`i0013, i0031, i0033, i0046`–`i0047`) | Marks somatic recoil; *counterinstance:* unlike `V03 / i0096` or `V07 / i0107`, `i0047`'s synchronized vomiting cements joyful domestic family solidarity (`これで全員(ぜんいん)吐(は)いたな` (“Now all of us have thrown up!”)). |
+| `CM-X-0055` | Snow & baseball catch (`i0001, i0031`–`i0037, i0142`–`i0191`) | Reverses `V02 / i0110`–`i0115`'s guilt trauma into counterfactual subjective absolution for Aki; *counterinstance:* transfers total waking catastrophe onto Denji (`i0187`–`i0189`). |
+| `CM-X-0056` | Blood drinking / donation (`i0025`–`i0026, i0035, i0178`) | Reverses predatory feeding (`V01`–`V03`) into intimate non-erotic apology (`i0025`–`i0026`) and desperate voluntary civilian self-sacrifice (`i0178`). |
+| `CM-X-0057` | Willful ignorance maxim (`V07 / i0192` → `i0027` → `i0134`) | Adopted by Denji as self-protective wisdom (`i0027`), weaponized into cruelty by Makima (`i0134`); *counterinstance:* shattered completely by Denji's lived grief (`i0187`–`i0188`). |
+| `CM-X-0058` | Visceral coils & halos (`i0007` coils → `i0092` Angel's clean ring vs. `i0122`–`i0126` Makima's fleshy halo) | *Counterinstance:* Angel's clean ring symbolizes guilt-haunted weapon craftsmanship (`i0074`), whereas `i0007`'s specular coils and `i0122`–`i0126`'s fleshy halo embody visceral Control Devil dominion. |
+
+### Visual & Textual Readability Debts (`CM-VD-0069`–`CM-VD-0073`)
+
+| Debt ID | Locator | Observed Limitation | Analytical Impact & Status |
+|---|---|---|---|
+| `CM-VD-0069` | `i0009`–`i0010, i0032, i0037`–`i0038` | Micro-scale kitchen calendar digits, unheaded ryokan day grid, cemetery brushwork, and cropped `丸福 COF[FEE]` (“Marufuku Coffee”) contain no legible calendar year. | `LOGGED_NON_BLOCKING`. |
+| `CM-VD-0070` | `i0010` (`0` visual panels) | Kobeni (`CM-S-0025`) is reported resigned (`i0010`) with `0` visual panels in `V09`, leaving post-Hell limb reattachment visually unverified. | `LOGGED_NON_BLOCKING`. |
+| `CM-VD-0071` | `i0144, i0174` P4–P5 | Stylized blast lettering on `i0144` (halftone glyph spanning Tiers 2–3) and `i0174` P4–P5 (`シュ` (“shoo/whoosh”)) exhibits graphic distortion preventing rigid single-kana transcription (`i0145` P3 verified cleanly as `パリン` (“shatter/crash”)). | `LOGGED_NON_BLOCKING`. |
+| `CM-VD-0072` | `i0123, i0125, i0187` P1–P2 | Shadowed ocularity on neck-sutured Sawatari (`i0125`) obscures post-mortem vertical slits; pale untoned dripping fluid on `i0187` P1–P2 remains visually ambiguous (stylistic melting-snow echo on Sept 12); `i0123`'s `34` fatalities beneath firing Gun Devil leave Makima's survival mechanism undisclosed (`CM-D-0038`). | `LOGGED_NON_BLOCKING`. |
+| `CM-VD-0073` | `i0171` | Grayscale-converted `6.12` (“June 12”) Polaroid (no printed year) lacks narrative frame cues settling past excursion vs. counterfactual emblem (`CM-D-0039`); `V10`–`V24` remain unadmitted. | `LOGGED_NON_BLOCKING`. |
