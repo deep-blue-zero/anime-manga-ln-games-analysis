@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Reading comparisons and errata"
 artifact_id: GIMAI_GPT_READING_ERRATA
 artifact_type: audit
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -414,3 +414,11 @@ A mechanical cross-check on the eight readings found every tested start and end 
 | C | 232 | 67 | 64 | 0 | L222 has three jacket quotations checked separately by the lead |
 
 Translation and attribution were assessed in context, especially where they affect a conclusion. This test does not certify every gloss, inference, unnumbered cross-reference or transcription. Section 15 was applied to English register, identification, knowledge and the proximity and accuracy of glosses. Historical layout issues alone are editorial. Preserve the original script and evidence for readings when adding names. For C the AD 012 image p070-071 was checked as a heading. Image checks for individual readings are identified above. The lead checked jacket comments. AD-S14 was covered separately and examined again in the independent challenge. No adaptation, external source, advertisement or preview supplies independent narrative evidence.
+
+## Phase VI addendum to V10.06
+
+**VI-S-P3 · 26 December 2026 · V10 reading, line 152.** The silence in the back of the car is observable. Yuta looks in the mirror before Shiori thanks him and again after she asks whether he and Saki are lovers. Both passengers appear asleep. Saki remembers sleeping through part of the journey. Erina’s hearing during this exchange remains unknown. Shiori speaks discreetly at the light. Deliberately waiting for both passengers to fall asleep is an inference 〔V10-007-P378–P383、V10-007-P393–P406、V10-008-P320–P321〕.
+
+Yuta echoes Shiori’s wish to know. The question why is outside the speech marks. She may have heard it or answered his hesitation. Her counterquestion is explicit. At her brief acknowledgment she already faces forward. After the accelerator line and the warning, Yuta promises to take her advice to heart. She approves and smiles before the silence 〔V10-007-P407–P413、V10-007-P421–P432、V10-007-P440–P442〕. Earlier, Shiori is the likely speaker of the explanation about a family taking turns to cook. The reply about Watson has stronger attribution 〔V10-007-P117–P127〕.
+
+Apply this qualification also to the shorthand in V10 notes P_A 152, R_A 97 and S_CHAR 91. P_A 182 already distinguishes the witnesses to sleep. Keep all four documents and all historical decisions intact. This supplements the original audit after the model review and sits outside its count of 167 entries. See [Phase VI](../transactions/GIMAI_SYN_REVIEW_PHASE_VI.md) for the disposition and the associated changes in the character studies, relationship study and ledgers.

@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Akiko and Taichi Asamura: a study of the second marriage"
 artifact_id: GIMAI_REL_AKIKO_TAICHI
 artifact_type: specialist_synthesis
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -239,7 +239,7 @@ What is not said in the hearing of the children can be listed from the sections 
 
 ### Names
 
-The two call each other 「太一さん」 (Taichi-san) and 「亜季子さん」 (Akiko-san) from the first volume to the last; to her face he was last found using the name in January 2022 〔V13-006-P64〕. Before that they were 「浅村さん」 and 「綾瀬さん」 (“Asamura-san” and “Ayase-san”), and she teases him with how long the change took him 〔V03-004-P91–P98〕. *San* after a spouse's first name need not be a sign of distance, and English has nothing for it. To Saki she also says 「浅村くん」 (“Asamura-kun”) of him in recollection 〔V06-012-P116〕. The search found no further form in direct address and no bare "Akiko" from him; the bare name is used by Ito 〔V12-010-P152、V12-010-P226〕. To the baby they call themselves Mama and Papa 〔V18-009-P239〕; a search of V17 and V18 found no line in which either calls the other so.
+The two call each other 「太一さん」 (Taichi-san) and 「亜季子さん」 (Akiko-san) from the first volume to the last; to her face he was last found using the name in January 2022 〔V13-006-P64〕. Before that they were 「浅村さん」 (“Asamura-san”) and 「綾瀬さん」 (“Ayase-san”), and she teases him with how long the change took him 〔V03-004-P91–P98〕. *San* after a spouse's first name need not be a sign of distance, and English has nothing for it. To Saki she also says 「浅村くん」 (“Asamura-kun”) of him in recollection 〔V06-012-P116〕. The search found no further form in direct address and no bare "Akiko" from him; the bare name is used by Ito 〔V12-010-P152、V12-010-P226〕. To the baby they call themselves Mama and Papa 〔V18-009-P239〕; a search of V17 and V18 found no line in which either calls the other so.
 
 Within this sameness one word stands out. Five passages were found in which Taichi calls her 「君」 (*kimi*, "you"): she need not apologize 〔V03-005-P19〕; who could call her odd 〔V04-009-P39〕; she cooks at every chance as it is and should rest 〔V06-007-P82〕; he knows that she does not want to be fussed over 〔V17-008-P62〕; she wants to work too 〔V18-007-P451〕. Japanese can do without a pronoun, and he mostly uses her name or nothing. In these five he turns to her own position, to lift something from her or to grant her something. Five cases make no rule, and *kimi* is an ordinary word for a man of his age to his wife; the observation is offered as a trace.
 

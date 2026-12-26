@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Maaya Narasaka: character monograph"
 artifact_id: GIMAI_MAAYA_CHARACTER_MONOGRAPH
 artifact_type: character_monograph
-version: "1.4"
+version: "1.5"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -186,7 +186,7 @@ The study of [negotiation and care](../specialists/GIMAI_SPECIALIST_NEGOTIATION_
 
 *Her own stake.* In three scenes of 2020 and 2021 what concerns herself comes out late or in part. On December 11, 2020, it slips out that she has something to do on the 24th, and she covers it with a remark about parties that would expose who has a lover 〔V06-004-P78–P80〕. What it was is not told. The joint day in Singapore gave her the company of Maru as well; that the two get on Saki learns by asking 〔V07-010-P54–P56〕. In July 2021 she rouses a whole group to cheer for Maru and then telephones Saki alone, to say in a lower, halting voice that she wants her above all to see him play 〔V09-011-P138–P175〕. After the match she wants Saki alone to come along with the flowers. When Saki thinks of Yuta and the others, she is evasive, 「ちょっとね」 ("well, you know"); the request itself is open, 「お願い！」 ("please!") 〔V09-013-P40–P42〕.
 
-No rule follows from this. Saki praises her for saying frankly what she wants 〔V08-006-P329〕, and that holds also where much depends on it for her. The journey of March 2022 is her own proposal 〔V13-011-P61〕. In planning it she says before the other three that with whom one plays matters more than where 〔V14-002-P75〕. In July 2022 she reminds Maru before others of his promise to use her name 〔V15-007-P244–P252〕. She is shown slow to come to the point twice, and both times Maru is the cause 〔V09-011-P141–P175、V18-006-P260–P277〕.
+No rule follows from this. Saki praises her for saying frankly what she wants 〔V08-006-P329〕, and that holds also where much depends on it for her. The journey of March 2022 is her own proposal 〔V13-011-P61〕. In planning it she says before the other three that with whom one plays matters more than where 〔V14-002-P75〕. In July 2022 she reminds Maru of a promise before others and gets him to use her given name. The exact terms of the promise go unstated 〔V15-007-P243–P255〕. She is shown slow to come to the point twice, and both times Maru is the cause 〔V09-011-P141–P175、V18-006-P260–P277〕.
 
 ## 9. Likes, mind, studies and plans
 
@@ -214,7 +214,7 @@ The two versions agree on the goods, the anonymity and the neighborhood. One tel
 
 *Friction before V18.* On March 1, 2022, Maru claims to be a cool thinker. Before the whole table she reveals that he had wept bitterly after the tournament, and makes him admit it 〔V13-009-P394–P412〕. She presses him even after he tells her to drop the subject. Turning to Saki, she says that when tears come one should cry, and hiding them by force only looks like playing the grown-up 〔V13-009-P417–P420〕. She too had wept that day, and had kept it from him, because the one who really wanted to cry was he 〔V09-013-P207–P208〕. Saki, who had held her, is in the company. Neither mentions it. Yuta, who narrates, had been told only that it was a private matter of Maaya's 〔V09-013-P257〕, so that nothing in his report marks the omission. Her own restraint may have had little to do with playing the grown-up. She was leaving him room to grieve.
 
-In July 2022 he addresses her, by habit, as おまえ. In a cold voice she repeats the word to him, says 「約束したよね、友くん！」 ("you promised, didn't you, Tomo-kun!"), and beams when he brings it out in two pieces, 「まあ……や」 〔V15-007-P243–P254〕. The scene is comic, and the wish is old. In June 2020 she had told Yuta to call her まあや, and he refused 〔V01-007-P388–P389〕; in August she tried again with 真綾ちゃん 〔V03-009-P317–P318〕; Ryoko, asked in 2021, gets as far as 「真綾さん」 〔V07-011-P159–P160〕.
+In July 2022 he addresses her as おまえ (“you”). She says 「友くん？」 (“Tomo-kun?”) coldly, echoes his “you”, then reminds him of a promise, 「約束したよね、友くん！」 ("you promised, didn't you, Tomo-kun!"). She beams when he brings her name out in two pieces, 「まあ……や」 (“Maa…ya”) 〔V15-007-P243–P254〕. The scene is comic, and the wish is old. In June 2020 she had told Yuta to call her まあや, and he refused 〔V01-007-P388–P389〕; in August she tried again with 真綾ちゃん 〔V03-009-P317–P318〕; Ryoko, asked in 2021, gets as far as 「真綾さん」 (“Maaya-san”) 〔V07-011-P159–P160〕.
 
 *The quarrel of July 2023.* It is Maaya who wrote, two days before, that they should go to a café again 〔V18-006-P122–P123〕. She sees that Saki is tired 〔V18-006-P132〕 and talks for a long time about Saki's concerns. Her own come in by way of a parable. The perfect lover, she says, would not sleep late on a holiday, would not object to pineapple in sweet and sour pork, and would not lecture on science fiction when one is sleepy 〔V18-006-P260〕. Saki would not exchange Yuta for him. 「だよねぇ」 ("right?"), says Maaya, and lays her head on the table 〔V18-006-P269–P270〕. Asked, she admits that they have not spoken for three days: they have clashed a little 〔V18-006-P275〕. Then she gives her own word for the cause: 「あいつ、わたしに遠慮しすぎ」 ("he holds back too much with me") 〔V18-006-P277〕.
 

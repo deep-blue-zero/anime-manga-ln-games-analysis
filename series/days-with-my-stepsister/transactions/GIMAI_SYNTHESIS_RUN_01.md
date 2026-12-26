@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Synthesis run GIMAI-SYN-01"
 artifact_id: GIMAI_SYNTHESIS_RUN_01
 artifact_type: transaction_record
-version: "0.9"
+version: "0.10"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -90,7 +90,8 @@ The original version numbers in the table document the first acceptance. For the
 | V | [Full series synthesis](../synthesis/GIMAI_SERIES_SYNTHESIS.md) | ACCEPTED | 2026-12-24 ([review](GIMAI_SYN_REVIEW_PHASE_V.md)) |
 | VI | Models: [Yuta](../reconstruction/GIMAI_MODEL_YUTA.md), [Saki](../reconstruction/GIMAI_MODEL_SAKI.md), [Akiko](../reconstruction/GIMAI_MODEL_AKIKO.md), [Taichi](../reconstruction/GIMAI_MODEL_TAICHI.md) | ACCEPTED | Version 1.2 each, 2026-12-24 ([tests](GIMAI_SYN_REVIEW_PHASE_VI.md)) |
 | I–VI | GPT review and amendments | ACCEPTED | 26 December. Four amended models at version 1.3, their cases in [phase VI](GIMAI_SYN_REVIEW_PHASE_VI.md), no prospective test |
-| VI | Maaya, Maru and Shiori | PLANNED | Three separate drafts, diagnostic tests, disposition and recheck. No other required model identified |
+| VI | Follow-up amendments | ACCEPTED | 26 December. [Ledgers, portraits, studies and the V10 supplement](GIMAI_SYN_REVIEW_PHASE_VI.md#evidence-changes-arising-from-phase-vi). [Four earlier models](GIMAI_SYN_REVIEW_PHASE_VI.md#information-available-to-the-four-earlier-models) at 1.4 |
+| VI | Maaya, Maru and Shiori | IN_REVIEW | Individual applications and source reviews done. Check the final records and decisions together before publication |
 
 ## Deviations from the assignment
 
@@ -101,6 +102,6 @@ The original version numbers in the table document the first acceptance. For the
 
 ## Resuming
 
-At the audit checkpoint the run is active. Next are Maaya, Maru and Shiori, their independent tests, any resulting ledger corrections and phase VI closeout. Preserve case selection before draft access. No further sequential operation.
+At the evidence checkpoint of 26 December the run is active. Input for the three remaining models was the accepted audit increment `4874b99c8e645996cadd77f87b808ab2e0ce62df`. The revised ledgers at 1.2 and the V10 supplement qualify that snapshot. The earlier four models now stand at 1.4. The three new authors and three separate source reviewers have completed two rounds of retrospective applications and a return to the Japanese. The lead owns reconciliation and issue of the three final texts and their registers. Preserve the sealed questions, answer order, distinct input versions and original judgments. Resume with that reconciliation and phase VI closeout. No further sequential operation. The owner hold remains in force.
 
 An interrupted run resumes from the table above and from the last commit on `series/days-with-my-stepsister` that changes this file. Working files, briefs and unreviewed drafts stay outside Git.

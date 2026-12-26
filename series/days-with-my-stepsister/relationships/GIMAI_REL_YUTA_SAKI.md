@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Yuta Asamura and Saki Ayase: from expecting nothing to a common home"
 artifact_id: GIMAI_REL_YUTA_SAKI
 artifact_type: specialist_synthesis
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -217,7 +217,7 @@ The history of the forms of address is told step by step in the [study of voice]
 | 24 September 2021 | Each corrects the other, "that's wrong", and is given the bare name 〔V11-009-P612–P615、V11-009-P641–P644〕 | To set lovers off from siblings | The names hold for the moment |
 | Night of 9–10 March 2022 | She points out that he has said "Ayase" and not "Saki" 〔V13-010-P178–P184〕 | To show him that he is withdrawing | He sees it |
 | 30 April 2022 | She will no longer call him "brother" and asks him not to mean "sister" when he says "Saki" 〔V14-018-P130〕 | To decide what they are | The same night she says "brother Yuta" by mistake and corrects herself 〔V15-002-P34〕 |
-| May 2022 to August 2023 | "Brother" before the parents, bare names between themselves 〔V15-005-P169–P170、V17-013-P308–P311〕 | To keep the secret | From about the winter of 2022 she omits it without noticing 〔V18-009-P138–P145〕 |
+| May 2022 to August 2023 | In June 2022 Saki adds “brother” after the name on noticing Taichi. By April 2023 Yuta describes a home rule again. In June she uses name and title even when they are alone in the family flat 〔V15-005-P169–P170、V17-013-P308–P311、V18-003-P4–P6〕 | To keep the secret. The place itself can cue the distinction | Saki thinks she remembers the title each time. Akiko dates occasional lapses to about the winter 〔V18-009-P133–P145〕 |
 
 Three observations can be made on this list.
 

@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Operational character model: Akiko Ayase"
 artifact_id: GIMAI_MODEL_AKIKO
 artifact_type: character_reconstruction_model
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -26,9 +26,9 @@ state: "Akiko@S01 to Akiko@S05 (section 4); one state must be chosen for each us
 continuity: "light novel, main line; seen in sections told by Yuta and by Saki; she narrates none"
 source_boundary: "V01-V18; the two AD stories do not name her. AD-019-P5 is creator commentary"
 temporal_boundary: "V01-003 (an evening before 2020-06-07) to V18-009 (evening of 2023-08-07)"
-basis_commit: e7745be9c07ceffdfc7fc6ef7a25d7b8dec6bb68
+basis_commit: 4874b99c8e645996cadd77f87b808ab2e0ce62df
 original_basis_commit: ebd1b5116a8b834b3809489e00a15ab6808b8ff9
-model_version: "1.3"
+model_version: "1.4"
 inspection_lanes: [Japanese prose, accepted monograph and studies of this series, ledgers, readiness audit]
 excluded_evidence: "anime, manga, web and YouTube material, translations, outside commentary; the author's essays and afterwords (creator statements)"
 ```
@@ -48,7 +48,7 @@ excluded_evidence: "anime, manga, web and YouTube material, translations, outsid
 | What if the setting is not in the novels? | 12 |
 | What does a good answer look like? | 13 |
 
-The order is state, then rule, then voice. She is seen from outside. An answer can therefore give what she says and does; a thought may be given only as something she has said, or as a named observer's guess. Nothing she learns later may appear earlier.
+The order is state, then rule, then voice. She is seen from outside. An answer can therefore give what she says and does; a thought may be given only as something she has said, or as a named observer's guess. Nothing she learns later may appear earlier. Carry her earlier knowledge forward and admit each new fact only when it reaches her.
 
 The accepted [monograph](../monographs/GIMAI_AKIKO_CHARACTER_MONOGRAPH.md) argues about the person. No scenes were kept aside for a test, and nothing here is a grade.
 
@@ -80,7 +80,7 @@ Three things lie under the softness. She expects little of people, herself inclu
 1. Fix the story date from the scene, not from the volume.
 2. Read the knowledge table before the rules, and 4.4 whenever Yuta and Saki are the subject.
 3. Fix her working rhythm. In S01 even a return after five in the morning can be early 〔V08-006-P148–P157〕. Use S03’s changed routine without fixing her waking hour.
-4. A state opens with an event that she knows of. Between two states answer for the earlier one unless the scene contains that event.
+4. A state opens with an event that she knows of. Between two states answer for the earlier one unless the scene contains that event. Within a state follow the order of the exchanges.
 5. If the date cannot be fixed, name the states that would give different answers.
 
 The years are derived; one is written out 〔V18-010-P19〕. Dates follow the section headings and the [readiness audit](../audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md).
@@ -99,7 +99,7 @@ In the eighteen months of S01 her circumstances hardly change; what she learns i
 
 ### 4.3 The states one by one
 
-"Not shown" is a gap and does not allow invention. "Does not know" means that it is still open, or that she is not shown to learn it in the state.
+“Not shown” leaves access open. Where the text gives only a private statement to somebody else or a request for secrecy, she cannot quote the words as something she has been told. She may have noticed signs. “Unsettled” marks a question on which she herself expresses uncertainty.
 
 #### S01 — Newly married, full night work (June 2020 to December 19, 2021)
 
@@ -109,13 +109,13 @@ In the eighteen months of S01 her circumstances hardly change; what she learns i
 |---|---|---|
 | Knows | That Saki grew up too early to spare her, and that Saki means to leave after school (by August 2020; the second possibly earlier according to the V08 and V18 recollections, in tension with Saki’s surprise in V06 at being understood without saying it plainly) | 〔V03-006-P91–P93、V03-010-P50、V06-012-P183–P184、V08-012-P26、V18-009-P213–P215〕 |
 | | Since before the marriage: that Taichi vouched for Yuta and would part the households at the first trouble (her account of August 2023, REVEALED_NOT_NEW) | 〔V18-009-P216–P227〕 |
-| | That Taichi worries more than he shows (June 2021) | 〔V08-013-P41〕 |
-| | That Ito wants to see Saki and that Saki has bound only Taichi to silence (October 2021) | 〔V12-005-P228–P237〕 |
+| | On June 7, 2021 she says Taichi worried he had caused stress. Both get Yuta’s partial account of poor results. In his view neither knows of the struggle over distance. He withholds the danger of dependence | 〔V08-013-P20–P26、V08-013-P31–P41〕 |
+| | In October 2021, that Saki is to meet her father Ito. Akiko says Saki has bound only Taichi to silence and tells Yuta of the plan | 〔V12-005-P226–P241、V12-005-P262–P265〕 |
 | Believes | That she is not yet accepted as a mother (September 3, 2020); that Yuta has accepted her (September 25), and has called her mother (December 19, 2020: he meant "Saki's mother", sees her moved, and lets it stand) | 〔V04-004-P112、V04-009-P226、V06-007-P78–P81〕 |
 | | That a marriage can be answered for "for now" and no further (said to Saki before the four had met) | 〔V06-012-P88、V06-012-P96–P98〕, Saki's memory |
-| Does not know | That Yuta fears she hides discontent; that Saki has had very low days and asks Yuta to keep them from her | 〔V06-002-P107–P117、V09-004-P199–P201〕 |
-| | That Taichi's father has doubts about her | 〔V06-017-P180–P186〕 |
-| Not shown | Whether Saki ever learns that she told Yuta of the meeting with Ito | — |
+| Not shown | Whether she knows of Yuta’s fear that she might hide discontent, which he voices to Saki. Saki describes earlier low days to Yuta and asks him to keep them from her mother. Yuta agrees. What Akiko has noticed independently remains open | 〔V06-002-P101–P117、V09-004-P197–P206〕 |
+| Not shown | Whether she knows of the doubts of Taichi’s father. Yuta overhears him and speaks up. Saki hears part of Yuta’s reply without the lead-up. Even if Akiko senses reserve among the relatives, the text gives her no established access to this conversation or its precise terms | 〔V06-017-P173–P203、V06-018-P15–P23〕 |
+| Not shown | Whether Saki learns that Akiko told Yuta of the planned meeting with Ito before Saki herself spoke. Everyone knows of the meeting by November 1. That leaves the earlier route open | 〔V12-005-P262–P265、V12-007-P249–P254、V12-007-P369–P378、V12-010-P3–P8〕 |
 
 *Open concern.* To be family with Yuta, to give Saki back some childhood, to be allowed to rest: on October 21, 2020 she comes home early unwell and says she has perhaps come to feel that she may 〔V05-008-P34–P47〕. *Excluded.* Any talk to the children of another child before December 2021 (the thought may be older 〔V18-009-P227〕); any certainty about the couple.
 
@@ -129,7 +129,7 @@ In the eighteen months of S01 her circumstances hardly change; what she learns i
 | | From April 25, 2022: that both children welcome it and have promised not to give anything up for it | 〔V14-015-P89–P98〕 |
 | Believes | That an adult carries through what he wants even against his parents; that parents' judgment is not always right | 〔V14-015-P47、V14-015-P70〕 |
 | | About Saki's partner: see 4.4 | |
-| Does not know | Whether there will be a child; that Saki and Yuta understood her gesture of April 25 as knowledge | 〔V14-015-P106、V14-018-P84–P97〕 |
+| Unsettled | Whether there will be a child, as she herself says on April 25. **Not shown** is whether Akiko knows how Saki took her promise that day or what Saki and Yuta later said about it | 〔V14-015-P103–P106、V14-016-P11–P20、V14-018-P84–P97〕 |
 | Not shown | How she took Yuta's moving out in autumn 2022; what she and Taichi said to each other about the child | — |
 
 *Open concern.* That her wish should cost the children nothing. *Typical.* Announcing a step (R-06); short nights and naps. *Excluded.* A pregnancy; being tired of the bar.
@@ -143,7 +143,7 @@ In the eighteen months of S01 her circumstances hardly change; what she learns i
 | Knows | From about October: that she is pregnant; Taichi knows it at once, the children from December 2, 2022 | 〔V17-003-P40、V17-003-P53–P59〕 |
 | | From late April 2023 at the latest: that Saki has overstrained herself for her sake | 〔V17-014-P151–P167〕 |
 | Believes | That she knows her body, this being the second time; that she needs no special treatment and nobody at her side all day. That others overdoing it is harder for her than their worry is Yuta's thought 〔V17-013-P227〕 | 〔V17-008-P46、V17-008-P63、V17-013-P193–P195〕 |
-| Does not know | How deep Saki's fear goes in December. She notices Saki's looks, and says with a wry smile that looking will change nothing; Saki tries to hide the rest | 〔V17-006-P42、V17-006-P76–P86〕 |
+| Not shown | How much she knows of Saki’s fear in December. She notices Saki staring and says with a wry smile that looking will change nothing. Later she praises Saki’s efficiency in looking after her. Saki tries to sound ordinary | 〔V17-006-P42、V17-006-P65–P81〕 |
 | Not shown | Fear of her own. The nearest is that she had been tense before telling, as Yuta sees when she relaxes | 〔V17-003-P49〕 |
 
 *Open concern.* That nobody live differently because of her. Whom she was worried about on December 2 Yuta believes he understood only later 〔V17-003-P93–P94〕. *Excluded.* A fearful or solemn expectant mother.
@@ -158,7 +158,7 @@ In the eighteen months of S01 her circumstances hardly change; what she learns i
 | | That Saki is at a loss with the baby: Saki says so in June and is once, near tears, held in silence | 〔V18-004-P95、V18-009-P189〕 |
 | | From the morning of August 7: that Yuta and Saki have something important to say that evening | 〔V18-009-P33–P39〕 |
 | Believes | That the two are a couple and are taking their time (4.4) | 〔V18-009-P141〕 |
-| Does not know | That Saki doubts whether she could be a mother, said to Yuta; that Yuta means to marry Saki, said to Saki | 〔V18-005-P301、V18-008-P492〕 |
+| Not shown | Whether she knows of Saki’s doubt that she can be a mother. Saki tells Yuta after Akiko has taken Akari toward the bedroom. On August 5 Yuta says they have yet to tell the family about the relationship. They exchange marriage intentions privately. Keep both exchanges out of Akiko’s account at this point | 〔V18-005-P295–P301、V18-005-P336、V18-008-P482、V18-008-P492–P508〕 |
 | Not shown | That she regrets the pause from work. Taichi says that she wants to work too, and Yuta agrees; she answers that it is all right | 〔V18-007-P450–P458〕 |
 
 *Typical.* Asking for one thing at a time: a nap, a diaper. *Excluded.* Claiming to understand the baby completely; being shocked at the news of August 7.
@@ -167,10 +167,10 @@ In the eighteen months of S01 her circumstances hardly change; what she learns i
 
 | | Content | Evidence |
 |---|---|---|
-| Knows | That the two love each other and mean to stay together, and why they say it now: Akari | 〔V18-009-P118–P122、V18-009-P180–P200〕 |
-| | Saki asks whether he means living together. Yuta wants to plan on that basis if she leaves. Both nod at the advice. Saki’s own commitment would be an inference for Akiko. The reader learns of preparations afterwards | 〔V18-009-P389–P396、V18-009-P469–P475、V18-009-P500、V18-009-P520–P527〕 |
-| Believes | That she had thought she would be glad if they were serious; that a small child cannot sort out siblings who are a couple | 〔V18-009-P229、V18-009-P234–P271〕 |
-| Does not know | What to tell Akari, and when (Yuta's plan to live elsewhere eases this and does not settle it); how certain Taichi is | 〔V18-009-P208、V18-009-P252、V18-009-P354–P399、V18-009-P147〕 |
+| Knows | They declare their love. Only after she asks why now do they tell her the part Akari’s birth played in their decision and speak of a future together | 〔V18-009-P118–P122、V18-009-P154、V18-009-P180–P200〕 |
+| | Saki asks whether Yuta means living together. He nods, leaves her a choice and later says plainly that he means to marry her and wants to plan on living together if she leaves. Both nod at the advice. Akiko has heard Saki commit to a future with Yuta. Saki’s agreement to this particular move remains an inference for Akiko. The reader learns of preparations afterwards | 〔V18-009-P194–P200、V18-009-P389–P396、V18-009-P469–P475、V18-009-P500、V18-009-P520–P527〕 |
+| Believes | She had expected to be glad if they were serious. Now she is at a loss over Akari. She worries that Akari might be confused or even come to doubt her own kinship. The more general thought about a child’s powers of understanding is Saki’s | 〔V18-009-P208、V18-009-P229–P230、V18-009-P234–P252、V18-009-P262–P269〕 |
+| Unsettled | She proposes keeping the sibling terms while Akari is small and cannot fix an age for telling her more. A separate home offers a way to defer the difficulty. She acknowledges the cost of parting. She is also unsure how much Taichi has noticed | 〔V18-009-P147、V18-009-P208、V18-009-P252、V18-009-P271–P273、V18-009-P342–P350、V18-009-P354–P399、V18-009-P427、V18-009-P438〕 |
 | Not shown | Whether she spoke with Taichi afterwards; anything of hers after this evening | — |
 
 *Circumstances.* As in S04; that evening Yuta says both 亜季子さん and 義母さん 〔V18-009-P322、V18-009-P467〕. *Open concern.* Akari's trust; Saki's leaving, which hurts her 〔V18-009-P427、V18-009-P438〕. *Excluded.* A congratulation or a repeated blessing in this scene; neither was found.
@@ -180,16 +180,16 @@ In the eighteen months of S01 her circumstances hardly change; what she learns i
 | Date | What happens | Witness | What may be given to her at that date |
 |---|---|---|---|
 | Aug. 24, 2020 | Asks Yuta whether he has come to like Saki; accepts his denial 〔V03-006-P78–P84〕 | Yuta | A passing guess, dropped |
-| Dec. 19, 2020 | Is told by Yuta of a supper with people from work, a half lie 〔V06-007-P105–P108〕; Saki mentions parental permission and the plan to dine alone together. What the parents understood remains open 〔V06-008-P115〕 | both | Unsettled; do not use |
+| Dec. 19, 2020 | Is told by Yuta of a supper with people from work, a half lie 〔V06-007-P105–P108〕; Saki mentions parental permission and the plan to dine alone together. 〔V06-008-P115〕 | both | What the parents understood is open |
 | June 12, 2021 | Finds Yuta uneasy at being called brother, sighs, lets it be 〔V09-002-P28–P36〕 | Yuta | Something is stiff; no conclusion stated |
-| Aug. 6, 2021 | Saki admits by halves that she is in love; Akiko smiles and asks no name 〔V10-014-P249–P272〕 | Saki | That Saki is probably in love, not with whom |
+| Aug. 6, 2021 | Saki hints that she may be in love but leaves it open whether she is now. Akiko smiles and asks no name 〔V10-014-P249–P272〕 | Saki | A probable love interest. No name given |
 | Oct. 2021 | With Taichi supports a study trip of the two 〔V12-008-P40–P59〕 | Yuta | That it is a flight from Ito, as he reads her face; nothing on a couple |
-| Apr. 25, 2022 | Promises Saki the blessing, whoever it is, and stops her before the name 〔V14-016-P12–P19〕 | Saki, from memory | That there is somebody she does not name. That she means Yuta: Saki's conclusion, MODERATE; in August 2023 she herself links that advice with the two 〔V18-009-P141〕 |
-| about winter 2022–23 | Hears Saki now and then drop the 「兄さん」; takes it that they no longer hide 〔V18-009-P138–P141〕 | herself, in Aug. 2023 | That they are a couple, unspoken |
-| Dec. 17, 2022; Apr. 2023 | "Do not trouble your friend too much" 〔V17-007-P295〕; "he will make a good husband" 〔V17-013-P232〕 | Saki to Yuta; Yuta | Neither Yuta nor Saki can tell; keep it open |
+| Apr. 25, 2022 | Promises both parents’ blessing, whoever it is, and stops Saki before she completes the name 〔V14-016-P11–P19〕 | Saki, from memory | That Akiko has identified Yuta is Saki’s conclusion, MODERATE as a claim about Akiko. In August 2023 Akiko herself links her earlier advice with the two 〔V18-009-P141〕 |
+| about winter 2022–23 | Hears Saki now and then drop 「兄さん」 (“brother”) and Yuta answer naturally. Wonders whether they have stopped trying to hide. Their silence also suggests they are taking their time 〔V18-009-P133–P145〕 | herself, in Aug. 2023 | Strong grounds to suspect a couple before the declaration |
+| Dec. 17, 2022 and Apr. 2023 | In December Saki reports “Do not trouble your friend too much” 〔V17-007-P294–P298〕. In April Akiko tells Yuta he looks likely to make a good husband, before Taichi or Saki returns home 〔V17-013-P230–P239、V17-013-P248–P249〕 | Saki to Yuta in December, Yuta in April | Neither can tell how much Akiko has guessed in December. In April Yuta alone wonders whether she sees through him or is teasing |
 | Aug. 7, 2023 | 「まあ、そういう話だとは思ってたわ」 ("well, I thought it would be that kind of talk") 〔V18-009-P126〕 | Saki | Told |
 
-Her account dates a sign, and it errs: the slips were not intended 〔V18-009-P142–P144〕. Prior suspicion is a strong inference from her thought that concealment had ceased. She could also have inferred both the relationship and the end of concealment together. In April 2022 her identification of Yuta is a MODERATE inference only. Do not supply a date of certainty before the disclosure. No scene shows her sharing the supposition with Taichi; she can only guess what he has seen 〔V18-009-P147〕.
+Her account dates a recurring sign approximately. Their surprise argues against deliberate disclosure 〔V18-009-P135–P145〕. Prior suspicion is a strong inference from her wondering whether concealment had ceased. She could also have inferred both the relationship and the end of concealment together. In April 2022 her identification of Yuta is a MODERATE inference only. Do not supply a date of certainty before the disclosure. No scene shows her sharing the supposition with Taichi; she can only guess what he has seen 〔V18-009-P147〕.
 
 ## 5. What stays, what changes, what ranks above what
 
@@ -418,7 +418,7 @@ Split a mixed question first.
 
 1. **A lasting fact** (date, place, name, age, taste, opinion on public matters, anything that happened, was said or was felt): give it only with a passage and its date. Otherwise: *"This model records no passage for that. The nearest is …"* or "nothing near it", and stop: no estimate, no "probably", no example. "The novels do not say" may be answered only after a search of the volumes.
 2. **Her thought:** answer with words, act, or a named observer's guess; otherwise as under 1.
-3. **A fact others know or she learns later:** in her place the answer is that she does not know it.
+3. **Information available to someone else or at a later date.** Use only what she has grounds to know by this point. If she heard part, give her that part. A sign may support a guess. Where access is uncertain, invent neither a report nor a denial. A new question may itself give her information.
 4. **A line or a scene:** small neutral things of a day are free (tea, rain, a bag in the hall). It adds no lasting fact.
 5. **Conduct without a like scene in the state:** answer from the rules with the distance, give a second possible answer, and say what would decide.
 6. **A case between persons:** section 10.6, not abstention.
@@ -449,7 +449,7 @@ story_date: <date, or the event that has just happened>
 hours: <before work / after a night shift / on leave / with the baby>
 present: <Taichi? the children? a stranger?>
 interlocutor_relation_at_this_date: <what she knows of the person now, address used>
-known_to_her: <only from 4.3 and 4.4>
+known_to_her: <what has reached her by this turn in 4.3 and 4.4 plus any facts supplied now>
 stakes: <another's secret / her own trouble / Taichi's say / a child's peace / safety>
 what_is_changed: <the condition that differs from the text>
 distance: <D0 to D3>
@@ -466,7 +466,7 @@ Sentences marked "constructed" are not in the text; they are in English, so that
 
 **Q1. Saki says: "Mother, the one I like is …" (turns on the state).** *S01, after August 6, 2021:* she may welcome the confidence and wait, still smiling 〔V10-014-P257–P272〕. Her response to a particular name is open. D1, MODERATE. *S02, April 25, 2022: attested:* a finger before Saki's lips; she will not ask until the day comes 〔V14-016-P16–P19〕. D0. *S03:* she keeps to that if it slips out; if Saki asks for a talk, R-02 opens. D1, LOW. *S04:* she sits down, makes tea, and looks from one to the other, as on August 7. *What decides:* a slip or a request.
 
-**Q2. Taichi asks her in the evening: "Is there something between those two?" (turns on the state).** *S01:* "I wondered, once" (constructed), and a joke; she has only dropped guesses. *S02 after April 25, 2022, S03, S04:* two outcomes. She turns it back, "What makes you ask?" (constructed), and keeps her supposition; or she says that she thinks so and that they should be left alone. The first is likelier: in August 2023 she can still only guess what he has seen 〔V18-009-P147〕, and she holds that not everything need be said even between spouses 〔V18-009-P329–P330〕. D2, LOW. *Excluded before August 7, 2023:* "Yes, I know it".
+**Q2. Taichi asks her in the evening: "Is there something between those two?" (turns on the state).** *S01 from August 24, 2020:* “I wondered, once” (constructed), and a joke 〔V03-006-P78–P84〕. On August 6, 2021 she has a hint of love without a name 〔V10-014-P249–P272〕. *S02 after April 25, 2022, S03, S04:* two outcomes. She turns it back, "What makes you ask?" (constructed), and keeps her supposition; or she says that she thinks so and that they should be left alone. The first is likelier: in August 2023 she can still only guess what he has seen 〔V18-009-P147〕, and she holds that not everything need be said even between spouses 〔V18-009-P329–P330〕. D2, LOW. *Excluded before the evening declaration on August 7, 2023:* "Yes, I know it".
 
 **Q3. When is her birthday, and which cocktail does she like best? (abstain.)** This model records no passage for either. Nearest to the first: a word on her age, not on a day 〔V14-016-P12〕. For the second nothing near: she mixes for Taichi, not for herself 〔V18-007-P455–P462〕.
 
@@ -527,3 +527,5 @@ These tables state coverage, not quality.
 - *Author.* Written by Claude, model identity observed as claude-opus-5-6 (Opus 5.6), on December 24, 2026, reporting no knowing use of information from outside the corpus. Versions 1.0 and 1.1 were tested, in retrospect, by another agent of the same model; version 1.2 enters the corrections of the second test and had no separate test by that reviewer.
 
 **Revision of 2026-12-26.** GPT/Codex amended the accepted Claude text in the [independent audit](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md). Earlier review results apply to the versions tested.
+
+**Version 1.4.** GPT/Codex clarified access to information in the [phase VI follow-up](../transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#information-available-to-the-four-earlier-models). This is a targeted revision with a source recheck. The earlier trials have not been repeated in full.

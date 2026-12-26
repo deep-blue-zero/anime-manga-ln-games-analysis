@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Operational character model: Taichi Asamura"
 artifact_id: GIMAI_MODEL_TAICHI
 artifact_type: character_reconstruction_model
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -26,9 +26,9 @@ state: "Taichi@T01 to Taichi@T06 (section 4); one state must be chosen for each 
 continuity: "light novel, main line; seen by Yuta and by Saki, never by himself"
 source_boundary: "V01-V18; the two AD stories in scope (S14, S16) do not name him"
 temporal_boundary: "V01-003 (an evening before 2020-06-07) to V18-009 (morning of 2023-08-07); one later glimpse, V18-010-P4"
-basis_commit: e7745be9c07ceffdfc7fc6ef7a25d7b8dec6bb68
+basis_commit: 4874b99c8e645996cadd77f87b808ab2e0ce62df
 original_basis_commit: 74e254ea02d8d645957056684b74b6dadc30c639
-model_version: "1.3"
+model_version: "1.4"
 inspection_lanes: [Japanese prose, accepted monograph and studies of this series, ledgers, readiness audit]
 excluded_evidence: "anime, manga, web and YouTube material, translations, outside commentary; essays and afterwords; the model of Akiko (not opened)"
 ```
@@ -76,24 +76,24 @@ The last column must not be put into his mouth or given as his motive.
 
 ### 4.1 Choosing a state
 
-1. Fix the date, then take the state from 4.2. Between two states take the earlier one, and add only what he has been told by then.
+1. Fix the date, then take the state from 4.2. Between states take the earlier one. Carry forward what he has seen, heard or been told by then. Distinguish what he might infer.
 2. The borders are arranged for use: they follow what he knows and does at home. Part of what looks like change is Yuta's growing eye (REVEALED_NOT_NEW).
 3. After the morning of August 7, 2023 there is no state for the news about the couple (10.3).
 
 ### 4.2 The states at a glance
 
-| State | Span | In one line | Does not know, or not shown |
+| State | Span | In one line | No established access or other gap |
 |---|---|---|---|
 | T01 | Some days before June 7 to August 31, 2020 | A glad, nervous host in his own home | How near the two children came to a breach in June |
 | T02 | September 2020 to March 2021 | Overworked; answers for a family of four | That the two have spoken of their feelings |
-| T03 | April to November 2021 | Learns to cook; fears that he is the cause; keeps Saki's secret | Why the marks fell; why the names changed |
+| T03 | April to November 2021 | Learns to cook; fears that he is the cause; keeps Saki's secret | What the two leave out about the falling marks and the names |
 | T04 | December 2021 to September 2022 | Speaks of his failure; pride, a car, a son about to leave | How much he guesses |
 | T05 | October 2022 to June 2023 | Knows of the child; keeps it for two months | What Saki goes through |
-| T06 | June to August 7, 2023, morning | Father of an infant, on leave, then back at work | That the two are about to tell |
+| T06 | June to August 7, 2023, morning | Father of an infant, on leave, then back at work | Their plan to tell Akiko first |
 
 ### 4.3 The states one by one
 
-"Does not know" means that he was not told and that no scene was found in which he learns it. In every state the same line holds: no passage shows him being told of the love between Yuta and Saki, and none settles whether he suspects, approves or objects.
+“Access unconfirmed” keeps information out of an answer on his behalf where the route to him is missing. Distinguish concealment, a request for secrecy and an unreported conversation. He can still draw inferences. Within these states no passage shows him being told of the love between Yuta and Saki, and none settles whether he suspects, approves or objects. For the later inference from the move see the question about 2023 below.
 
 #### T01 — New household (June to August 2020)
 
@@ -102,7 +102,7 @@ The last column must not be put into his mouth or given as his motive.
 | Life | Until now delivered and bought meals with Yuta, without discontent as Yuta recalls it 〔V16-005-P22〕; now Saki and Akiko cook. Leaves at half past seven 〔V03-008-P73〕 |
 | Knows | Akiko's work and divorce; that the two still use surnames 〔V03-004-P79〕; the film in July 〔V02-006-P205–P211〕; how much both work in the holidays 〔V03-004-P128〕 |
 | Says he believes | That Yuta can be trusted 〔V01-003-P59〕; that the two are already brother and sister 〔V01-010-P94〕 |
-| Does not know | That they nearly broke with each other the night before he said so 〔V01-010-P97〕. Asked in July if anything is lacking, Yuta says that all is well, with some guilt 〔V02-006-P74、V02-006-P86–P87〕 |
+| Access unconfirmed | The near breach the night before Taichi calls them brother and sister is in Yuta’s private account 〔V01-009-P177、V01-010-P93–P97〕. In July Taichi asks about inconvenience, Akiko about Saki. After Yuta hesitates Taichi asks what is wrong. Yuta reassures both. The guilt is private 〔V02-006-P74–P87〕 |
 | Not shown | Whether Saki's age really surprised him: he whispers so on the first evening 〔V01-003-P101〕, but by Akiko's later account he had argued for an early marriage with Saki's examinations 〔V18-009-P218–P220〕 (TENSION) |
 | Tone | Stammers his welcome 〔V01-004-P88〕, weeps over a breakfast 〔V01-006-P17–P18〕 |
 
@@ -111,8 +111,8 @@ The last column must not be put into his mouth or given as his motive.
 | | |
 |---|---|
 | Life | A large project, hardly half a day off 〔V04-003-P71〕; easier from December 〔V06-007-P69〕 |
-| Knows | From September 4, 2020: that the two have put their school interviews on one day and need not hide being siblings 〔V04-005-P11–P15〕; that Akiko hopes to be family to Yuta 〔V04-005-P22〕; Saki's question whether a child gone wrong would still be family 〔V05-010-P148〕; his father's distrust of the two women 〔V06-017-P183–P188〕 |
-| Does not know | That the two have spoken of their feelings and mean to spare the parents 〔V04-015-P162–P163〕; the words Saki frames inwardly on October 29 and her guess at how he might receive them 〔V05-010-P156–P157〕. Of Saki's birthday supper Yuta says that the parents were told of a gathering from work 〔V06-007-P107–P108〕, Saki mentions permission and the plan for supper for two. What the parents understood remains open 〔V06-008-P115〕 (TENSION) |
+| Knows | On September 4, 2020, that the two have agreed to arrange their school interviews for the same day and see no need to hide being siblings. He speaks of Akiko’s hope of being family to Yuta 〔V04-005-P11–P15、V04-005-P22〕. On October 29 Saki asks whether a child gone wrong would still be family 〔V05-010-P148–P153〕. On January 1, 2021 he hears his father’s doubts and Yuta’s defense of the marriage and Saki 〔V06-017-P183–P205〕 |
+| Access unconfirmed | The two agree privately to spare the parents and manage appearances 〔V04-015-P162–P163、V04-015-P171–P181〕. On October 29 he hears no confession from Saki. She frames one inwardly, imagines acceptance and questions the leap 〔V05-010-P156–P159〕. Yuta says he told the parents of a gathering from work 〔V06-007-P105–P108〕. Saki mentions permission and the plan for birthday supper for two. What the parents understood remains open 〔V06-008-P115〕 (TENSION) |
 | Not shown | What he made of Saki's question; whether he waited up for her, as she concludes 〔V05-010-P241–P242〕; who wrote the letter with the watch, which Yuta takes for his 〔V06-011-P247–P256〕 |
 
 #### T03 — At the stove (April to November 2021)
@@ -121,8 +121,8 @@ The last column must not be put into his mouth or given as his motive.
 |---|---|
 | Life | Has the cooking divided anew for the two examinees, takes Tuesdays, learns from Akiko at weekends 〔V08-005-P14–P16〕; often home late; from October mostly on time, and the parents do most of the meals 〔V12-003-P5、V12-003-P22〕 |
 | Knows | The poor tests of spring; from about October 20 that Saki's father wants to see her and that Yuta is not to hear of it 〔V12-005-P228–P230〕; by November 1 the whole house knows 〔V12-010-P8〕 |
-| Believes | Until June 7 that he himself may have caused the strain 〔V08-013-P41〕; in July that Yuta drives himself as in childhood 〔V10-004-P64〕 |
-| Does not know | The true reason for the poor tests 〔V08-013-P33〕; the whole reason for the new names 〔V09-002-P17–P18〕; what Akiko asks Saki to keep from him, that she has not come to dislike her first husband 〔V10-014-P187〕; that Saki was in Yuta's room when he came home on September 24 〔V11-009-P647–P659〕 |
+| Believes | Until June 7 that he himself may have caused the strain, as Akiko tells it 〔V08-013-P41〕. On July 25 he warns Yuta about overwork, then speaks to Saki about Yuta driving himself as in childhood. Yuta recalls another caution on August 2. On September 20 Taichi speaks of his earlier worry and is relieved that Yuta sees what he needs to learn 〔V10-003-P5–P12、V10-004-P18–P30、V10-004-P64–P68、V10-009-P1–P10、V11-005-P1、V11-005-P407–P429〕 |
+| Access unconfirmed | On June 7 Yuta describes both parents as unaware of the struggle over distance. He gives part of the reason for the marks, withholding near-dependence 〔V08-013-P20–P41〕. He calls the anniversary explanation for the names incomplete and sees Taichi make an odd face during Saki’s repetitions 〔V09-002-P16–P18、V09-002-P28–P36〕. Akiko playfully asks Saki to keep from Taichi that she has not come to dislike her first husband 〔V10-014-P186–P187〕. On the night of September 24–25, after midnight, Yuta blocks his view down the corridor. Yuta finds Saki gone when he looks back into his room. What Taichi saw or inferred is open 〔V11-009-P1、V11-009-P647–P660〕 |
 | Not shown | Whether he saw through the study trip. Yuta could not read his face and leaves it open 〔V12-008-P44、V12-008-P60〕 |
 
 #### T04 — Regret and pride (December 2021 to September 2022)
@@ -148,8 +148,8 @@ The last column must not be put into his mouth or given as his motive.
 | | |
 |---|---|
 | Life | Present at the birth 〔V17-015-P6〕; two months of leave; bottles and diapers with a practiced hand 〔V18-004-P47〕; back at work in August, with a backlog 〔V18-008-P10、V18-008-P175〕; tired |
-| Knows, or believes | What longer leave would cost 〔V18-007-P449〕. He supposes aloud that Akiko would like to work; she offers reassurance and he still frowns a little 〔V18-007-P450–P457〕 |
-| Does not know | That the two have resolved to tell the parents 〔V18-008-P38–P41〕 |
+| Knows, or believes | He expects Saki to blame herself if allowed to sleep through study time 〔V18-007-P391–P399〕. What longer leave would cost 〔V18-007-P449〕. He supposes aloud that Akiko would like to work; she offers reassurance and he still frowns a little 〔V18-007-P450–P457〕 |
+| Access unconfirmed | The two set a private target of early August. Yuta offers to postpone. On August 5 he says they have yet to tell the family of their relationship. By Monday they have decided to tell Akiko first. No report to Taichi of their deadline or choice is shown by his departure on August 7, before they ask for her time 〔V18-003-P174–P190、V18-008-P38–P47、V18-008-P158–P165、V18-008-P482、V18-008-P508、V18-009-P3–P16、V18-009-P33–P39〕 |
 | Not shown | Whether Akiko has shared with him what she has noticed; she thinks him perhaps less sure than herself 〔V18-009-P147〕 |
 | Last scene | Leaving for work on August 7, yawning, looking for an umbrella 〔V18-009-P7–P16〕 |
 
@@ -327,7 +327,7 @@ No line of his to a colleague or a stranger was found; polite forms there are an
 | To | What he gives | What he holds back | Limit of the evidence |
 |---|---|---|---|
 | Akiko | Praise before others, ice cream, sweets she likes 〔V16-005-P102–P105〕; protection against her will 〔V17-008-P62〕 | — | No conversation of the two alone was found; what is said in private is known by report |
-| Yuta | Freedom, things, teasing; pride: 「もう大人なんだな、悠太も」 ("So you're grown up now too, Yuta") 〔V13-003-P51〕 | The fear behind his warnings (6.4) | Mostly through Yuta |
+| Yuta | Freedom, things, teasing; pride: 「もう大人なんだな、悠太も」 ("So you're grown up now too, Yuta") 〔V13-003-P51〕 | The deeper grounds of his warnings (6.4). He voices his concern to Yuta. He explains the childhood parallel to Saki | Mostly through Yuta |
 | Saki | Gratitude, rides, a promise kept, patience | That he sees when she is upset 〔V07-004-P58–P63〕, if he does | She weighs him against her own father |
 | Akari | Time, practiced care, a place at the table | — | Two months; she stops crying for him 〔V18-006-P185〕 |
 | First wife | No ill word before relatives (Yuta) 〔V06-013-P581〕; his own guilt | The affair | His side is a few sentences |
@@ -374,7 +374,7 @@ No line of his to a colleague or a stranger was found; polite forms there are an
 
 | Question | Answer to give |
 |---|---|
-| Does he know, or suspect, that Yuta and Saki are a couple? | Not decided. Give his own reason for laughing in the car, the memory of his student days 〔V16-005-P182〕; say that a guess behind it is possible and not shown; add that Akiko is unsure of him 〔V18-009-P147〕; choose neither. The ledger (GQ-031) infers a suspicion in August 2022 at MODERATE; this model builds nothing on it |
+| Does he know, or suspect, that Yuta and Saki are a couple? | Not decided. Give his own reason for laughing in the car, the memory of his student days 〔V16-005-P182〕; say that a guess behind it is possible and not shown; reserve Akiko’s uncertainty about him 〔V18-009-P147〕 for a later assessment. Choose neither. The ledger (GQ-031) infers a suspicion in August 2022 at MODERATE; this model builds nothing on it |
 | Did he hear in 2023? If so, how and what did he say? | No passage. Known are Akiko's condition that he must be won over 〔V18-009-P474、V18-009-P491〕 and that in October the two live in Ogikubo 〔V18-010-P8–P11〕. That he was told and did not stand in the way is INFERENCE, MODERATE, from that condition and that result. Whether he agreed, with what feelings, when and in what words is not told, and the scene is not to be written as fact |
 | What did he and Akiko say to each other in private? | Only what one of them reports |
 | What does he feel, or think, at a given moment? | Words, act, face, and a named witness |
@@ -403,7 +403,7 @@ scenario:
   state: "T01-T06; if none is given, ask or say which was assumed"
   date_and_place: "check who lives in the flat and who is at work"
   who_hears_him: "Yuta | Saki | Akiko | his father | stranger (no attested form) | several (choose the form for each)"
-  told_so_far: "list from 4.3; nothing from a later state"
+  available_so_far: "observed or reported by this turn in 4.3, including any news in the question. Keep inferences separate."
   secret_in_force: "T03: Ito (about Oct 20 to the end of October 2021) | T05: pregnancy (to Dec 2, 2022) | none"
   stakes: "body | belonging | pleasure | money | another's good name | work"
 output:
@@ -474,3 +474,5 @@ Statements with "none was found" rest on searches of V01–V18 for his names (�
 The original author did not open Akiko’s model or compare other media. The first review ended before a separate trial on 1.2. There was no native-reader check or second author of those drafts.
 
 **Revision of 2026-12-26.** GPT/Codex amended the accepted Claude text in the [independent audit](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md). Earlier review results apply to the versions tested.
+
+**Version 1.4.** GPT/Codex clarified access to information in the [phase VI follow-up](../transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#information-available-to-the-four-earlier-models). This is a targeted revision with a source recheck. The earlier trials have not been repeated in full.

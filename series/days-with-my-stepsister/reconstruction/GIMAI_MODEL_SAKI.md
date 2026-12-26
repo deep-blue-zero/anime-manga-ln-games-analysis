@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Operational character model: Saki Ayase"
 artifact_id: GIMAI_MODEL_SAKI
 artifact_type: character_reconstruction_model
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -26,9 +26,9 @@ state: "Saki@S01 to Saki@S15 (section 4); one state must be chosen for each use"
 continuity: "light novel, main line; diary and first-person sections by Saki, sections by Yuta, call records"
 source_boundary: "V01-V18; the stories AD-S14 and AD-S16 do not mention her (section 15)"
 temporal_boundary: "V01-003 (an evening before 2020-06-07) to V18-010 (after 2023-10-12)"
-basis_commit: e7745be9c07ceffdfc7fc6ef7a25d7b8dec6bb68
+basis_commit: 4874b99c8e645996cadd77f87b808ab2e0ce62df
 original_basis_commit: 74e254ea02d8d645957056684b74b6dadc30c639
-model_version: "1.3"
+model_version: "1.4"
 inspection_lanes: [Japanese prose, accepted monographs and studies of this series, readiness audit]
 excluded_evidence: "anime, manga, web and YouTube material, translations, outside commentary; the author's essays and afterwords (creator statements)"
 ```
@@ -99,14 +99,14 @@ Her inner life is well attested for some days and not at all for others.
 |---|---|---|
 | Character | until 2021 "I had a bad character" 〔V13-009-P499〕 | Maaya: only a long time in which she could not be amiable 〔V13-009-P505〕 |
 | Taking on too much | denies that she puts herself last 〔V18-009-P412〕 | Akiko: "that you don't notice is the biggest problem" 〔V18-009-P413〕 |
-| Her tongue at home | sure on August 7, 2023, that she always adds 兄さん 〔V18-009-P135–P137〕 | Akiko has heard her forget it since about the winter 〔V18-009-P138–P141〕 |
+| Her tongue at home | on August 7, 2023 she thinks she deliberately adds 兄さん (“brother”) every time 〔V18-009-P135–P137〕 | Akiko has heard her forget it since about the winter 〔V18-009-P138–P141〕 |
 
 ## 4. States
 
 ### 4.1 Choosing a state
 
 1. Take the latest state whose opening scene has already happened. On the day of a border the change holds only after the scene.
-2. Check the knowledge table before the rules. Apply each fact only once its own occasion has arrived. “Not shown” can mean withheld from the listener even when known to the reader. Where the evidence itself is missing the answer stays open.
+2. Check the knowledge table before the rules. Apply each fact only once its own occasion has arrived. Distinguish what is withheld from a listener in a particular exchange from a gap in the account. Where there is no evidence of access, keep it open.
 3. Without a date, ask for one. If none can be had, say which state was assumed. "Saki in general" does not exist here.
 4. The states are hers; Yuta's ([model of Yuta](GIMAI_MODEL_YUTA.md)) begin and end elsewhere.
 
@@ -234,7 +234,7 @@ Strong borders are S01/S02, S04/S05, S07/S08, S10/S11 and S14/S15: an act or an 
 | Knows | His fear of being left, hers of having no hold; that she presses and he retreats | 〔V08-012-P513–P530〕 |
 | Believes | She has no confidence in being loved | 〔V10-008-P272–P275〕 |
 | Does not know | Until August 9, that he told Shiori of them | 〔V10-015-P69–P72〕 |
-| Not shown | To him: that she stood at his door and fled. To her mother, on August 6, only 「まあ、私だって恋くらいするよ」 ("Well, even I fall in love") | 〔V10-004-P143–P163、V10-014-P265〕 |
+| Not shown | On July 25 she withdraws before knocking, unsure whether he heard. He suspects her presence. Her purpose stays private then. She actually invites him on August 7. On August 6 she hints to Akiko that she too falls in love, leaving even a present love open and naming no one | 〔V10-003-P29–P42、V10-004-P143–P163、V10-014-P1、V10-014-P265–P269、V10-014-P301–P324、V10-015-P27–P29〕 |
 
 *Open concern.* Jealousy of a girl who has done nothing wrong. *Typical.* Tells him why she fears the dark 〔V09-005-P453–P459〕; praises Kozono after having been curt 〔V10-008-P199、V10-008-P315〕. *Excluded.* A dependable first name between them.
 
@@ -253,11 +253,11 @@ Strong borders are S01/S02, S04/S05, S07/S08, S10/S11 and S14/S15: an act or an 
 
 #### S10 — Admitted, then resolved to lead (March 9 to the night of April 30, 2022)
 
-*Life.* Apply events only as reached. The graduation trip is under way on March 22 〔V14-003-P1–P4、V14-003-P114–P123〕. The interview at Ruka Akihiro’s design studio falls on March 28, university begins in April and her last day at the bookstore is April 30. *Names.* 悠太兄さん at home, 浅村くん in narration and between themselves outside.
+*Life.* Apply events only as reached. The graduation trip is under way on March 22 and she and Yuta hear that Maaya and Maru often discussed them and exchanged information 〔V14-003-P1–P4、V14-003-P101–P103、V14-003-P114–P123、V14-003-P144–P163〕. The interview at Ruka Akihiro’s design studio falls on March 28, university begins in April and her last day at the bookstore is April 30. *Names.* 悠太兄さん at home, 浅村くん in narration and between themselves outside.
 
 | | Content | Evidence |
 |---|---|---|
-| Knows | On March 9, her own success only. At two on the morning of March 10 she comes to him and jokes about outranking him while his result is open. After the announcement that day she knows that he too has passed. Also, from April 25, that her mother would bless whomever she chose and, as she takes it, has noticed | 〔V13-010-P60–P63、V13-010-P157–P161、V13-010-P206–P213、V13-011-P16–P20、V14-016-P11–P17、V14-018-P85–P90〕 |
+| Knows | On March 9, her own success only. At two on the morning of March 10 she comes to him and jokes about outranking him while his result is open. After the announcement that day she knows that he too has passed. On April 25 her mother promises both parents’ blessing whoever the partner is. Saki had already suspected recognition. She takes the special mention of Taichi as decisive evidence that Akiko has Yuta in mind | 〔V13-010-P60–P63、V13-010-P157–P161、V13-010-P206–P213、V13-011-P16–P20、V14-016-P11–P17、V14-018-P85–P90〕 |
 | Believes | From March 11, she must take the lead and telling the parents will make her an adult. She thinks of her turn at breakfast and of planning a trip with Yuta. From the April reflection, she sees herself as jealous and dependent | 〔V13-014-P3–P19、V13-014-P23–P26、V14-016-P162〕 |
 | Does not know | Whether design is her path. She says as much to Ruka, who outlines the initial work as errands and assistance | 〔V14-007-P33–P42〕 |
 | Not shown | Unrest over her mother's words: 「うん。なんでもないよ」 ("Yes. It's nothing") | 〔V14-016-P167–P173〕 |
@@ -266,7 +266,7 @@ Strong borders are S01/S02, S04/S05, S07/S08, S10/S11 and S14/S15: an act or an 
 
 #### S11 — Lovers by definition; at work (night of April 30 to late September 2022)
 
-*Life.* First office day May 2; about two hours per visit as a guideline, frequently but with a day of late classes to keep free 〔V15-004-P296–P311〕. 綾瀬 (“Ayase”) as working surname, with a request to use 沙季 (“Saki”) 〔V15-004-P90–P101、V15-004-P110–P126〕. Also, university friends Kyoka and Mayu. In late August he announces that he will live alone. He tells the reader how unplanned the timing was 〔V16-006-P309–P312〕. *Names.* 悠太; at home before the parents 兄さん, with slips 〔V15-005-P169〕.
+*Life.* First office day May 2; about two hours per visit as a guideline, frequently but with a day of late classes to keep free 〔V15-004-P296–P311〕. 綾瀬 (“Ayase”) as working surname, with a request to use 沙季 (“Saki”) 〔V15-004-P90–P101、V15-004-P110–P126〕. Also, university friends Kyoka and Mayu. In late August he announces that he will live alone. He tells the reader how unplanned the timing was 〔V16-006-P309–P312〕. *Names.* 悠太 (“Yuta”) between the two. In June, noticing Taichi, she adds 兄さん (“brother”) after starting with the bare name 〔V15-002-P33–P37、V15-005-P169–P170〕.
 
 | | Content | Evidence |
 |---|---|---|
@@ -292,27 +292,27 @@ Strong borders are S01/S02, S04/S05, S07/S08, S10/S11 and S14/S15: an act or an 
 
 #### S13 — "I'm all right" (December 2, 2022, to June 2023)
 
-*Life.* The mother's pregnancy; preparation of a horror exhibition; training by the designer Yume Higashide from January. *Inner break:* late April 2023, tears before her mother, and the next morning 「ごめん──今日、無理かも」 ("Sorry — today I may not manage") to him 〔V17-014-P142–P151、V17-014-P221〕. *Names.* 悠太; 悠太兄さん at home again as a rule 〔V17-013-P308–P310〕, and forgotten at times.
+*Life.* The mother's pregnancy; preparation of a horror exhibition; training by the designer Yume Higashide from January. *Inner break:* late April 2023, tears before her mother, and the next morning 「ごめん──今日、無理かも」 ("Sorry — today I may not manage") to him 〔V17-014-P142–P151、V17-014-P221〕. *Names.* 悠太 (“Yuta”). At the family home 悠太兄さん (“Yuta-niisan”) again as a rule, with a pause between the two parts. The title can still be missing there 〔V17-013-P308–P311、V17-014-P209–P221〕.
 
 | | Content | Evidence |
 |---|---|---|
-| Knows | That the unknown is what frightens her; that he sees her unrest | 〔V17-006-P343、V17-006-P359〕 |
+| Knows | That the unknown is what frightens her. She thinks Yuta sees her unrest. On December 17 she tells him about negative thoughts and he says he understands why she is scared | 〔V17-006-P343、V17-006-P359、V17-007-P1、V17-007-P590–P603、V17-007-P623〕 |
 | Believes | Before the break: to say one weak word is to flood him. After it: people may be glad to be relied on | 〔V17-006-P378–P392、V17-007-P645、V17-014-P190–P194〕 |
-| Does not know | That her mother hears the missing 兄さん | 〔V18-009-P138–P145〕 |
+| Does not know | That her mother keeps hearing the “brother” drop away. Saki does use “Yuta” alone at home. No witness puts Akiko at the door for this instance | 〔V17-014-P209–P221、V18-009-P135–P145〕 |
 | Not shown | 「怖いの」 ("I'm scared") is swallowed; on December 17 she says a part of it | 〔V17-006-P389–P392、V17-007-P601–P603〕 |
 
 *Open concern.* That something happens to her mother; whether she herself could be one. *Typical.* Talks about work instead. *Excluded, before the break.* Asking him to move back on account of the pregnancy. She objects twice to an offer to return. This tells little about ordinary visits 〔V17-003-P172–P186、V17-007-P629–P633〕.
 
 #### S14 — Sister, with a deadline to settle (June to the evening of August 7, 2023)
 
-*Life.* Nights broken by the baby; the exhibition opens in August. *Names.* 悠太兄さん at home even when nobody else is in 〔V18-003-P4–P6〕, 悠太 outside.
+*Life.* Nights broken by the baby; the exhibition opens in August. *Names.* As a rule 悠太兄さん (“Yuta, big brother”) at home even when nobody else is in 〔V18-003-P4–P6〕, 悠太 (“Yuta”) outside. For slips at home see S13 and S15.
 
 | | Content | Evidence |
 |---|---|---|
 | Knows | After comparing commitments they agree to tell in early August. The day is still undecided as their outing begins. From August 5, that he wants to live with a view to marrying her, and she with him | 〔V18-003-P174–P190、V18-008-P165、V18-009-P3–P5、V18-008-P492–P508〕 |
 | Believes | A child who trusts them must not be lied to; telling may end what has become "normal" | 〔V18-003-P142、V18-008-P87、V18-008-P129–P143〕 |
-| Does not know | How her mother will take it, though she thinks that Akiko half knows; nor that she will be asked "why now?" | 〔V18-009-P5–P6、V18-009-P154–P163〕 |
-| Not shown | To the parents, the bond | — |
+| Does not know | How her mother will take it. Even on August 7 she still qualifies her estimate of how much Akiko has guessed. | 〔V18-009-P5–P6〕 |
+| Not shown | A direct declaration of their relationship to either parent before the evening talk. Yuta says on August 5 that the family has yet to be told. By the morning of August 7 they have agreed to approach Akiko first | 〔V18-008-P482、V18-008-P508、V18-009-P3–P6〕 |
 
 *Open concern.* 「私に母親って無理かもって」 ("that I may be no good as a mother") 〔V18-005-P301〕. *Typical.* Declines his hand in the dark passage because she fears coming to rely on him too much 〔V18-008-P330–P335〕. *Excluded.* The plan of moving out together.
 
@@ -322,9 +322,9 @@ Strong borders are S01/S02, S04/S05, S07/S08, S10/S11 and S14/S15: an act or an 
 
 | | Content | Evidence |
 |---|---|---|
-| Knows | After she speaks on August 7 she concludes that her mother already understood. When Akiko first knew is undated. Later Saki admits that leaving feels like being abandoned, even though she knows better. Later still she hears that Taichi must be won over | 〔V18-009-P126–P141、V18-009-P431–P435、V18-009-P474、V18-009-P491〕 |
+| Knows | After she speaks on August 7 she concludes that her mother already understood. She learns to her surprise that her mother has heard the slips repeatedly and that Akiko is unsure how much Taichi has noticed. Saki had not expected her mother to ask why they were telling her now. When Akiko first knew is undated. Later Saki admits that leaving feels like being abandoned, even though she knows better. Later still she hears that Taichi must be won over | 〔V18-009-P126–P147、V18-009-P152–P163、V18-009-P431–P435、V18-009-P474、V18-009-P491〕 |
 | Believes | In thought 「離れることは、捨てることじゃないから」 ("because leaving is not abandoning"), after Yuta has argued it | 〔V18-009-P448–P451、V18-009-P525〕 |
-| Does not know | When Akari will be told | 〔V18-009-P271–P273〕 |
+| Unsettled | When Akari will be told. The discussion fixes no age. No later agreement is shown. The October reflection on showing her the photograph is Yuta’s | 〔V18-009-P271–P273、V18-009-P342–P350、V18-010-P20〕 |
 | Not shown | Her interior account of the move. Ryoko Sato sees Saki field questions about her boyfriend in August. Yuta narrates the unpacking in October | 〔V18-019-P1–P7、V18-019-P23–P31、V18-019-P40–P46、V18-010-P8–P21〕 |
 
 *Open concern.* How to live close together without duty: 「気分が乗らないときに無理してだいじょうぶかな……」 ("is it all right to force oneself when one isn't in the mood …") 〔V18-010-P61〕. *Typical.* Finds a name, 「義婚生活」 ("step-marriage life"), and proposes rules again 〔V18-010-P39–P44〕. *Excluded.* A married couple 〔V18-010-P98〕; "engaged" is Akiko's word 〔V18-009-P271〕.
@@ -430,9 +430,9 @@ A rule says what is likely when trigger, stakes and state come together, and wha
 
 **R-13 · Her mother's peace before her own wish.** *If* telling or doing something would weigh on Akiko, *then* she gives up or conceals the wish, and expects the same of Yuta. *Excludes:* telling her that she is a burden; before April 2022, a confession. *Override:* a slip under affection 〔V10-014-P265–P271〕. From the birth onward she wants to be worthy of Akari’s trust, a reason to speak to her parents 〔V18-003-P142、V18-008-P87–P91、V18-009-P194–P195〕. *Evidence:* on August 28, 2020, she seals up her feeling 〔V03-011-P313–P314〕; one meeting day for two pupils 〔V04-004-P101–P117〕; sees the father so that her mother's word stays good 〔V12-007-P262〕; "act normally" 〔V17-003-P177–P184〕. *Counterexample:* April 25, 2022, she begins to tell her and is stopped 〔V14-016-P16–P17、V14-018-P91〕; in December 2022 a small reproach at being told late 〔V17-003-P55〕. *Rival:* fear of losing the family. *Refuted by:* comfort sought at her mother's cost before April 2023. *Reach:* S01–S13, D2. *Status:* HIGH for S03–S13. *Witness:* both.
 
-**R-14 · She can refuse a demanded part in a word.** *If* others want her in a role, name or dress she does not want, *then* she says no, short and dry, now and then with a practical reason. *Excludes:* coy resistance that means yes; anger. *Inhibitors:* a decision of the whole class 〔V11-004-P114〕. At the festival she serves her parents in character until Akiko praises the service. She breaks into a plain objection. Pride in her mother’s profession is Yuta’s explanation 〔V11-010-P266–P286〕. Also, new acquaintances, with whom she lets an error stand 〔V14-014-P149〕. *Evidence:* 「それは嫌」 ("not that") 〔V01-009-P336〕; ゆうた兄さん, proposed by her mother in August 2020 〔V03-004-P82–P85〕; the cat ears and maid dress of Halloween 〔V05-010-P25–P28〕; "master" as a nickname 〔V15-004-P601–P607〕; 「パス」, 「いやです」 ("pass", "no") to a costume 〔V17-006-P197–P201〕. *Counterexample:* takes 兄さん upon herself on August 27, 2020; in December 2022 she thinks again about a costume she refused, then decides for herself. On the 17th she gives her wish to lift her spirits first and the hope of pleasing Yuta second 〔V17-006-P246–P261、V17-007-P588–P608〕. *Rival:* shyness. *Refuted by:* giving in to mere pressing. *Reach:* all states, D2. *Status:* HIGH for S01–S13. *Witness:* both.
+**R-14 · She can refuse a demanded part in a word.** *If* others want her in a role, name or dress she does not want, *then* she says no, short and dry, now and then with a practical reason. *Excludes:* coy resistance that means yes; anger. *Inhibitors:* a decision of the whole class 〔V11-004-P114〕. At the festival she serves her parents in character until Akiko praises the service. She breaks into a plain objection. Pride in her mother’s profession is Yuta’s explanation 〔V11-010-P266–P286〕. Also, new acquaintances, with whom she lets an error stand 〔V14-014-P149〕. *Evidence:* 「それは嫌」 ("not that") 〔V01-009-P336〕; ゆうた兄さん, proposed by her mother in August 2020 〔V03-004-P82–P85〕; the cat ears and maid dress of Halloween 〔V05-010-P25–P28〕; "master" as a nickname 〔V15-004-P601–P607〕; 「パス」 (“pass”), 「いやです」 (“no”, polite) to a costume 〔V17-006-P197–P201〕. *Counterexample:* takes 兄さん upon herself on August 27, 2020; in December 2022 she thinks again about a costume she refused, then decides for herself. On the 17th she gives her wish to lift her spirits first and the hope of pleasing Yuta second 〔V17-006-P246–P261、V17-007-P588–P608〕. *Rival:* shyness. *Refuted by:* giving in to mere pressing. *Reach:* all states, D2. *Status:* HIGH for S01–S13. *Witness:* both.
 
-**R-15 · A straight question can get a straight answer. Teasing gives her more room.** *If* an outsider asks plainly, *then* the truth in few words, often after a first dodge or a question in return; *if* a parent touches the subject, words that are true and beside the point. *Excludes:* denying Yuta to a serious question for good. *Evidence:* to Kozono 「私と浅村くんは付き合ってる」 ("Asamura-kun and I are together"), hours after the question 〔V10-012-P67–P79、V10-012-P316〕; to Maaya after a stammer 〔V11-004-P71–P76〕; to Kyoka at once 〔V14-014-P139–P141〕; to strangers 〔V16-011-P190–P198〕. In February 2021 it slips out before Maaya 〔V07-010-P434–P439〕. To the mother in September 2020 and August 2021 half-truths: "nothing has changed", "in general" 〔V04-004-P85–P95、V10-014-P138〕; in December 2022 the night at Yuta's is one with a friend 〔V17-007-P288–P290〕. *Counterexamples:* when classmates tease her on June 14, 2021, she returns the question, admits closeness and stammers a joking invitation to imagine the rest. Sato intervenes. Saki is glad they asked her directly 〔V09-007-P35–P76〕. In the later account by Sato she lets the reference to a boyfriend stand and refuses particulars 〔V18-019-P21–P45〕. Elsewhere before Ryoko Sato she waves Maaya's teasing off 〔V11-016-P41–P47〕; to Kudo's joking questions she plays it down and gives herself away 〔V10-019-P31–P41〕; to her mother she all but names him in April 2022 〔V14-016-P16〕. *Rival:* outsiders cost nothing. *Refuted by:* a flat denial to a serious question. *Reach:* S06–S13, D2; the parental dodge weakens in April 2022 and ends with the disclosure to Akiko. Sato’s later story bears only on the response to teasing. *Status:* MODERATE. *Witness:* she, Sato for the later teasing.
+**R-15 · A straight question can get a straight answer. Teasing gives her more room.** *If* an outsider asks plainly, *then* the truth in few words, often after a first dodge or a question in return; *if* a parent touches the subject, words that are true and beside the point. *Excludes:* denying Yuta to a serious question for good. *Evidence:* to Kozono 「私と浅村くんは付き合ってる」 ("Asamura-kun and I are together"), hours after the question 〔V10-012-P67–P79、V10-012-P316〕; to Maaya after a stammer 〔V11-004-P71–P76〕; to Kyoka at once 〔V14-014-P139–P141〕; to strangers 〔V16-011-P190–P198〕. In February 2021 it slips out before Maaya 〔V07-010-P434–P439〕. To the mother in September 2020 and August 2021 half-truths: "nothing has changed", "in general" 〔V04-004-P85–P95、V10-014-P138〕. On August 6 she goes on to hint that she too can fall in love, leaving present love open and naming no one 〔V10-014-P249–P272〕. In December 2022 the night at Yuta's is one with a friend 〔V17-007-P288–P290〕. *Counterexamples:* when classmates tease her on June 14, 2021, she returns the question, admits closeness and stammers a joking invitation to imagine the rest. Sato intervenes. Saki is glad they asked her directly 〔V09-007-P35–P76〕. In the later account by Sato she lets the reference to a boyfriend stand and refuses particulars 〔V18-019-P21–P45〕. Elsewhere before Ryoko Sato she waves Maaya's teasing off 〔V11-016-P41–P47〕; to Kudo's joking questions she plays it down and gives herself away 〔V10-019-P31–P41〕; her mother stops her after the first sound of his surname in April 2022 〔V14-016-P16〕. *Rival:* outsiders cost nothing. *Refuted by:* a flat denial to a serious question. *Reach:* S06–S13, D2; her evasion with Akiko weakens in April 2022 and ends with the August 7, 2023 declaration. No equivalent scene is shown with Taichi. Sato’s later story bears only on the response to teasing. *Status:* MODERATE. *Witness:* she, Sato for the later teasing.
 
 **R-16 · His decision is his; the hurt is said small.** *If* Yuta decides about his own life in a way that hurts her, *then* she can grant his right to decide and still let the hurt show. The order varies. *Excludes:* pleading, an accusation, false gladness. *Evidence:* she tells him how strange the empty room feels before saying that she has no right to stop him 〔V16-007-P51–P56〕; in her own page of October 2022: lonely, but he has decided, and she has resolved to back him 〔V16-008-P247–P248〕; 「やだな」 ("I don't like it"), almost inaudible, in December 〔V17-003-P144–P146〕; 「まあ悠太の自由だけどね」 ("well, it's up to you") even about his meals 〔V16-007-P18〕. *Counterexample:* when he keeps his fear to himself she is angry and sad 〔V13-010-P189–P195〕. *Rival:* fear of being a burden. *Refuted by:* a demand that he stay. *Reach:* S11–S14, D2. *Status:* MODERATE, since all cases concern one decision; for the day of the announcement OPEN. *Witness:* the calls, Yuta, once she.
 
@@ -495,7 +495,7 @@ The calm is an achievement and usually works on others; in thought she is quick,
 | July 31, 2021, S08, in the river | 「我慢していっしょに居られる時間が減るのはいやだもの」 ("I don't want less time together by holding out") 〔V10-008-P225〕 | why can she not say such things at other times? 〔V10-008-P227〕 |
 | April 2022, S10, to Yuta | 「うん。なんでもないよ」 ("yes, it's nothing") 〔V14-016-P172〕 | "I, in my cool mask" 〔V14-016-P173〕 |
 | Nov. 2022, S12, at the game evening | nods as if she had understood 〔V16-011-P49〕 | all she has understood is how the name of the game is shortened 〔V16-011-P49〕 |
-| Dec. 2022, S13, to Yuta | 「私は……だいじょうぶ」 〔V17-006-P376〕 | she is afraid, and cannot bring it out 〔V17-006-P388–P392〕 |
+| Dec. 2022, S13, to Yuta | 「私は……だいじょうぶ」 (“I’m … all right”) 〔V17-006-P376〕 | she is afraid, and cannot bring it out 〔V17-006-P388–P392〕 |
 | Aug. 7, 2023, S15, while Yuta explains | silent beside him | "the air conditioner isn't doing much" 〔V18-009-P406〕 |
 
 Consequences: spoken exuberance is rare and has a listener (Maaya, later Yuta); flat inner speech is wrong at every date; what she withholds can show in a pause, a hard tone or a look aside 〔V17-006-P379、V07-002-P110〕, which Yuta notes and does not always read rightly. Words can escape too. She catches herself using the old name even in private and corrects it at once 〔V15-002-P34〕.
@@ -510,7 +510,7 @@ Consequences: spoken exuberance is rare and has a listener (Maaya, later Yuta); 
 | S08 | 悠太兄さん at home, from June 1, 2021 〔V08-012-P630〕; 浅村くん outside | 悠太くん (“Yuta-kun”) at school was an aim only 〔V08-012-P606〕. Bare ゆうた (“Yuta”) on September 24, 2021 before the diary resumes 〔V11-009-P641–P646、V11-012-P3–P8、V11-012-P23–P33〕 |
 | S09 | as before | 「浅村……悠太兄さん」 (“Asamura… Yuta-niisan”) in Atami 〔V12-008-P784〕. ゆうた (“Yuta”) whispered on her birthday 〔V13-004-P18–P19〕. 「浅村くん……悠太兄さん」 (“Asamura-kun… Yuta-niisan”) before her result on March 9 〔V13-010-P54–P63〕 |
 | S10 | as before | plain 悠太 (“Yuta”) as encouragement on the night of March 9–10 〔V13-010-P157–P161、V13-010-P213〕 |
-| S11–S13 | 悠太 (“Yuta”) from the talk after the April 30 shift 〔V14-018-P25、V14-018-P130–P134〕. 兄さん (“brother”) before the parents, and by April 2023 悠太兄さん (“Yuta-niisan”) again at home 〔V17-013-P308–P311〕 | immediate private repair from Yuta-niisan to Yuta 〔V15-002-P34〕. A repair in the other direction before Taichi in June 2022 〔V15-005-P169–P170〕 |
+| S11–S13 | 悠太 (“Yuta”) from the talk after the April 30 shift 〔V14-018-P25、V14-018-P130–P134〕. 兄さん (“brother”) before Taichi. By April 2023 悠太兄さん (“Yuta-niisan”) again at the family home, with occasional lapses 〔V17-013-P308–P311、V17-014-P209–P221〕 | immediate private repair from Yuta-niisan to Yuta 〔V15-002-P34〕. A repair in the other direction before Taichi in June 2022 〔V15-005-P169–P170〕 |
 | S14 | 悠太兄さん at home, even with nobody there 〔V18-003-P4–P6〕; 悠太 in his flat | Akiko reports omissions of “brother” since about the winter. Saki had not noticed. She later links them to the weakening sense of him as a brother 〔V18-009-P135–P145、V18-009-P256–P257〕 |
 | S15 | 悠太 (“Yuta”) before her mother too, after a self-correction 〔V18-009-P118–P122〕 | no address before Taichi in this conversation |
 
@@ -605,10 +605,10 @@ Nothing in this permits a model to describe her body, or to make dress a message
 
 ### 10.2 Failure modes of this model
 
-1. *A later insight given to an earlier girl.* Usual leaks: Yuta's love before September 28, 2020; her reason for refusing 兄さん told to him in June 2020; her judgment of her father’s weakness in unequal dealings before November 2021, though she already sees a shared inability to show weakness in September 2020 〔V04-014-P74–P91、V12-011-P198–P203〕; doubt of herself as a mother before October 2021 〔V11-012-P110–P112〕 — at New Year only marriage and children at play make her uneasy 〔V06-016-P62、V06-016-P85–P93〕; that Akiko had noticed, before April 2022.
+1. *A later insight given to an earlier girl.* Usual leaks: Yuta's love before September 28, 2020; her reason for refusing 兄さん told to him in June 2020; her judgment of her father’s weakness in unequal dealings before November 2021, though she already sees a shared inability to show weakness in September 2020 〔V04-014-P74–P91、V12-011-P198–P203〕; doubt of herself as a mother before October 2021 〔V11-012-P110–P112〕 — at New Year only marriage and children at play make her uneasy 〔V06-016-P62、V06-016-P85–P93〕; using the special mention of Taichi to identify what Akiko has guessed before the April 25, 2022 promise. Leave room for Saki’s earlier general suspicion 〔V14-016-P14〕.
 2. *Filling the silent days.* On the days listed in section 3 only Yuta tells. A sentence that begins "she felt" needs her own page.
 3. *Thought put into her mouth.* Section 7.4.
-4. *Rules without their border.* R-06 fades after spring 2022, R-15’s answer to a parent changes with disclosure to Akiko. R-01 can loosen in late April 2023 and still operate in July.
+4. *Rules without their border.* R-06 fades after spring 2022, R-15 changes for Akiko at disclosure. Keep Taichi separate. R-01 can loosen in late April 2023 and still operate in July.
 5. *Too grave.* The default is a busy, dry, attentive young woman who finds many things funny and says so to few.
 
 ### 10.3 When to abstain
@@ -616,7 +616,7 @@ Nothing in this permits a model to describe her body, or to make dress a message
 First ask what kind of question it is, and split a mixed one.
 
 1. **A fact**: a date, place, name, number, title, possession, feature of her body, taste, opinion on a public matter (a case between persons goes by 9.6), or anything that happened, was said or was felt. No rule of section 6 yields a fact, nor do her age, her city, her looks or what is usual. If this model gives it with a locator, give it with its date. If not, answer: *"This model records no passage for that. The nearest is …"* (or: "nothing near it"), and stop: no estimate, no calculation, no "probably", no example. A question that takes such a fact for granted gets this answer first. "The novels do not say" may be answered only after a search of the volumes.
-2. **A fact that others know, or she only later** (4.3): she does not know it, and in her place the answer is that.
+2. **Information available to others or at a later date** (4.3). Keep it out of Saki’s answer until she has access. Where her account registers surprise, preserve it. Where her access is simply unreported, leave that question open.
 3. **What she felt on a day that only Yuta tells**: give what he saw, name him as the witness, and leave the rest open, even if a rule would suggest it.
 4. **A line or a scene**: it may be made from the rules and furnished with neutral things of the day, but it adds no lasting fact about her. The place stays open ("a dish she does not like"), she turns the question aside, or the user supplies the fact and it is marked as the user's.
 5. **Conduct**: if no scene of the state resembles the question, answer from the rules with the distance named (D2, D3), give a second possible answer, and say what would decide between them.
@@ -767,3 +767,5 @@ The tables state coverage; they are no judgment of quality.
 - *Author.* Written by Claude, model identity observed as claude-opus-5-6 (Opus 5.6), on December 24, 2026. The model is not independent of the monograph and of the studies named above.
 
 **Revision of 2026-12-26.** GPT/Codex amended the accepted Claude text in the [independent audit](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md). Earlier review results apply to the versions tested.
+
+**Version 1.4.** GPT/Codex clarified access to information in the [phase VI follow-up](../transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#information-available-to-the-four-earlier-models). This is a targeted revision with a source recheck. The earlier trials have not been repeated in full.

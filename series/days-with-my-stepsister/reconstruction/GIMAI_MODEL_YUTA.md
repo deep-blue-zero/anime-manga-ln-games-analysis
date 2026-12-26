@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Operational character model: Yuta Asamura"
 artifact_id: GIMAI_MODEL_YUTA
 artifact_type: character_reconstruction_model
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -26,9 +26,9 @@ state: "Yuta@S01 to Yuta@S14 (section 4); one state must be chosen for each use"
 continuity: "light novel, main line; first-person sections by Yuta, sections by Saki, call records"
 source_boundary: "V01-V18; AD admitted by the assignment, not read again for this model (section 15)"
 temporal_boundary: "V01-003 (an evening before 2020-06-07) to V18-010 (after 2023-10-12)"
-basis_commit: e7745be9c07ceffdfc7fc6ef7a25d7b8dec6bb68
+basis_commit: 4874b99c8e645996cadd77f87b808ab2e0ce62df
 original_basis_commit: ebd1b5116a8b834b3809489e00a15ab6808b8ff9
-model_version: "1.3"
+model_version: "1.4"
 inspection_lanes: [Japanese prose, accepted monographs and studies of this series, readiness audit]
 excluded_evidence: "anime, manga, web and YouTube material, translations, outside commentary; the author's essays and afterwords (creator statements); the full synthesis (in review when this was written, not opened)"
 ```
@@ -117,7 +117,7 @@ The borders are of unequal strength. S04, S09, S10 and S14 open with an act that
 
 ### 4.3 The states one by one
 
-In each table "knows" and "believes" are from his own narration unless another witness is named. "Does not know" holds facts which a reader has and he has not; he must not hint at them. "Not shown" is a gap and gives no licence to invent. A date or event within a row governs that item even when the table opens earlier. Read S07 through the talk at camp under August 6. S08 starts with his reckoning alone that night. The exact hour is uncertain 〔V10-013-P1、V10-013-P60–P65、V10-013-P327–P340〕.
+In each table "knows" and "believes" are from his own narration unless another witness is named. “Does not know” marks information unavailable to him in the indicated exchange. Distinguish a fact kept from him from a private turn he does not hear. He can use signs already available to him, withhold judgment or make an inference. Do not let him give away the answer as known. “Not shown” leaves access open. A date or event within a row governs that item even when the table opens earlier. Read S07 through the talk at camp under August 6. S08 starts with his reckoning alone that night. The exact hour is uncertain 〔V10-013-P1、V10-013-P60–P65、V10-013-P327–P340〕.
 
 #### S01 — Strangers with terms (some days before June 7 to June 12, 2020)
 
@@ -173,16 +173,16 @@ In each table "knows" and "believes" are from his own narration unless another w
 
 #### S05 — A secret that works (October 31, 2020 to April 2021)
 
-*Life.* A birthday custom shared by the two earlier households 〔V05-007-P234–P239、V06-002-P69–P86〕, New Year with his grandparents in Nagano, the school journey to Singapore in February. *Names.* As in S04. Aloud 「沙季」 before his grandfather on January 1, because she has to be named as one person and as family 〔V06-017-P200–P202〕; in the narration three times on the evening of February 19 〔V07-012-P257、V07-012-P271、V07-012-P291〕.
+*Life.* A birthday custom shared by the two earlier households 〔V05-007-P234–P239、V06-002-P69–P86〕, New Year with his grandparents in Nagano, the school journey to Singapore in February. *Names.* As in S04. Aloud 「沙季」 (“Saki”) before his grandfather on January 1, because she has to be named as one person and as family 〔V06-017-P200–P202〕; in the narration three times on the evening of February 19 〔V07-012-P257、V07-012-P271、V07-012-P291〕.
 
 | | Content | Evidence |
 |---|---|---|
-| Knows | From Saki, that Taichi would not deny her as family; by February 20, that Maaya knows and that Maru has guessed | 〔V06-002-P90–P94、V07-012-P248、V07-013-P43〕 |
-| Believes | That Akiko might regret the marriage and not say so; that before the parents all of it can still pass as a brother's conduct | 〔V06-002-P107–P117、V06-007-P113–P114〕 |
-| Does not know | How Maru came to know. He learns it on March 22, 2022 | 〔V07-013-P38–P40、V14-003-P126〕 |
+| Knows | Saki reports that Taichi would still count them as family even after wrongdoing. She tells Yuta she briefly hoped the family might accept their relationship. Yuta knows Saki heard his defense at New Year, explicit in his February 12 recollection. On the way back from the beach on February 19 Saki says she let their relationship slip to Maaya | 〔V06-002-P90–P104、V06-002-P122–P128、V07-002-P3、V07-002-P60–P64、V07-013-P43–P47〕 |
+| Believes | That Akiko might regret the marriage and keep it to herself. That his attentions at Saki’s birthday can still pass for a brother’s. On February 18 he thinks Maru knows only the family secret. A message about lovers surprises him on the 19th. On the way back from the beach he tells Saki it looks as though Maru has found them out. By the flight on February 20 Yuta is convinced of it | 〔V06-002-P107–P117、V06-007-P105–P114、V07-009-P153–P169、V07-012-P245–P249、V07-013-P25–P30、V07-013-P43〕 |
+| Does not know | How Maru already knew they had managed to meet. Yuta had sent news of his own movements before the meeting and thinks Yoshida sent word. He recalls that he did not name Saki as the person he was meeting. Maru evades his question. Keep this distinct from the inference about the romance in S09 | 〔V07-012-P204–P207、V07-012-P237–P249、V07-013-P35–P41〕 |
 | Not shown | That he tells the parents anything of it | — |
 
-*Open concern.* The parents' late peace. *Typical.* Small untruths to the parents, about which he feels bad 〔V06-007-P108〕; an open word for Saki when she is judged 〔V06-017-P194–P203〕. After Singapore the two resolve not to hide it by force any more 〔V07-013-P44–P45〕. *Excluded.* An account to the parents; plans for a life together.
+*Open concern.* The parents' late peace. *Typical.* Small untruths to the parents, about which he feels bad 〔V06-007-P108〕; an open word for Saki when she is judged 〔V06-017-P194–P203〕. On the way back from the beach they agree to stop going to unnatural lengths to hide it 〔V07-013-P43–P47、V07-013-P65〕. *Excluded.* An account to the parents; plans for a life together.
 
 #### S06 — Classmates by day (April to June 1, 2021)
 
@@ -203,9 +203,9 @@ In each table "knows" and "believes" are from his own narration unless another w
 
 | | Content | Evidence |
 |---|---|---|
-| Knows | The word co-dependence, from Saki, who has it from Kudo; that she had come to love him while she still said "brother" | 〔V08-012-P500–P503、V08-012-P584〕 |
+| Knows | The word co-dependence, from Saki, who has it from Kudo. That she had come to love him while she still said “brother.” On July 25 Taichi warns him directly against overwork. Yuta recalls a fresh caution as he leaves for camp on August 2 | 〔V08-012-P500–P503、V08-012-P584、V10-003-P5–P12、V10-004-P18–P22、V10-009-P1–P10〕 |
 | Believes | That he draws back because he is afraid of being disliked; that any couple may part; that he must be worthy of her by results | 〔V08-012-P513、V08-012-P523、V09-012-P130–P133、V10-009-P41–P43〕 |
-| Does not know | That she doubts whether she can be loved; that Taichi has noticed how he studies and has asked her about it; that on July 25 she stood at his door to invite him and went away; that in August she tells Kozono and hints to Akiko | 〔V10-004-P143–P155、V10-008-P272–P275、V10-004-P64–P66、V10-012-P316、V10-014-P100–P215〕 |
+| Does not know | On July 25 Yuta misses Taichi asking Saki about his aim and comparing his efforts to studying for entrance exams as a child. Later Yuta thinks he hears footsteps, calls Saki’s name and suspects it was her. He finds no one at his door and does not hear the intended fireworks invitation. Her doubt on July 31 about being loved stays private. Her declaration to Kozono on August 3 and hint to Akiko on August 6 reach him in S08 | 〔V10-004-P23–P30、V10-004-P64–P68、V10-003-P29–P42、V10-004-P143–P163、V10-008-P1、V10-008-P272–P275、V10-012-P312–P316、V10-014-P249–P272、V10-015-P60–P75〕 |
 | Not shown | What Shiori Yomiuri means by her questions in the car on July 31; he notices that he does not understand | 〔V10-007-P411–P433〕 |
 
 *Open concern.* On August 2 he thinks of the expense to his father, sets aside a private university and tentatively names Ichinose, a national one. He tells Fujinami he wants more choices later. On August 6 he cannot say why it has to be Ichinose. He does name the wish to live with someone 〔V10-009-P135–P146、V10-009-P163、V10-013-P112–P119、V10-013-P135–P145〕. *Typical.* 「平気だよ」 ("I'm fine") when he is not 〔V09-012-P125–P129〕; overwork. *Excluded.* Admitting on his own initiative that he does not sleep; the insight that she never asked for it.
@@ -216,7 +216,7 @@ In each table "knows" and "believes" are from his own narration unless another w
 
 | | Content | Evidence |
 |---|---|---|
-| Knows | That his fear of being disliked for failing is his own assumption; from August 9, that both have told an outsider; from October 21, through Akiko, that Saki is to see her father, and from October 23 through Saki herself | 〔V10-013-P331、V10-015-P60–P75、V12-005-P226–P250、V12-005-P262–P265、V12-007-P249–P253〕 |
+| Knows | That his fear of being disliked for failing is his own assumption. On the evening of August 7 Saki invites him to the fireworks and he says he wants to go. On his return on August 9 Saki reports both the disclosure to Kozono and the hint to Akiko. He tells her he spoke to Shiori. On September 20 Taichi says he had worried about overwork and is relieved that Yuta sees what he needs to learn. He learns Saki is to see her father from Akiko on October 21 and from Saki herself on October 23 | 〔V10-013-P331、V10-014-P301–P324、V10-015-P27–P29、V10-009-P1–P7、V10-015-P3–P5、V10-015-P60–P75、V11-005-P1、V11-005-P407–P429、V12-005-P226–P250、V12-005-P262–P265、V12-007-P249–P254〕 |
 | Believes | That one must work first of all for oneself; that expectation is good within limits which have to be checked; that a relation ends when the adjusting is forgotten | 〔V10-015-P19–P27、V13-003-P153–P166〕 |
 | Does not know | That Saki writes a diary again since September 24, and in it wishes to go on living with him | 〔V11-012-P33、V12-011-P112、V12-011-P229–P238〕 |
 | Not shown | That he tells Saki he had known of her father's request before she spoke | 〔V12-007-P372〕 |
@@ -229,16 +229,16 @@ In each table "knows" and "believes" are from his own narration unless another w
 
 | | Content | Evidence |
 |---|---|---|
-| Knows | From March 22, that Maaya and Maru are a couple. From April 25, that the parents may have a child and do not ask permission | 〔V14-003-P1、V14-003-P114–P126、V14-015-P74–P83〕 |
-| Believes | That children should not put the choice of their own life on their parents; on April 25 he briefly wonders whether the question about their futures hints at his relationship 〔V14-015-P63–P65〕. Only after Saki’s report in the early hours of May 1 does he say he too had felt that Akiko probably understood | 〔V14-015-P66、V14-018-P84–P92〕 |
-| Does not know | Until the night of April 30: that Saki was about to tell her mother on April 25 and was stopped | 〔V14-016-P11–P19、V14-018-P85–P92〕 |
+| Knows | On March 22 he learns Maaya and Maru are a couple. He and Saki hear that the two often talked about them and exchanged information. On April 25 Akiko tells them she and Taichi may have a child. He takes this as notice without a request for permission | 〔V14-003-P1、V14-003-P101–P103、V14-003-P114–P131、V14-003-P144–P163、V14-015-P72–P83〕 |
+| Believes | On March 22 he concludes that what Maaya told Maru explains the latter’s earlier hints about the romance. Maru’s apology supports this. No particular report about the beach is identified 〔V14-003-P126–P131〕. He believes children should not leave the choice of their own life to their parents. On April 25 he briefly wonders whether the question about their futures hints at his relationship 〔V14-015-P63–P65〕. Only after Saki’s report in the early hours of May 1 does he say he too had felt that Akiko probably understood | 〔V14-015-P66、V14-018-P84–P92〕 |
+| Does not know | What Akiko said privately on April 25 or that she stopped Saki from naming him. He learns of the blessing and interruption from Saki after midnight following the April 30 shift, on May 1 | 〔V14-015-P113–P114、V14-016-P11–P19、V14-018-P25–P42、V14-018-P84–P97〕 |
 | Not shown | That he tells his new friends that the girl he speaks of lives in his house | 〔V14-017-P54–P55〕 |
 
 *Open concern.* What the two are, now that the examinations no longer excuse the question. *Excluded.* The name without a suffix as something easy; 「恋人」 without qualification to the parents.
 
 #### S10 — Lovers by definition, under one roof (April 30 to late September 2022)
 
-*Life.* Long way to the university, bookstore, driving school in June, license in July, his father's old car in August 〔V15-005-P142–P152、V16-005-P189〕. Saki works in a design office. *Names.* 「悠太」 and 「沙季」 between the two; before the parents she says 「兄さん」 〔V15-005-P169–P170〕. In the narration 「沙季」 from the middle of the talk after the April 30 shift 〔V14-018-P131〕.
+*Life.* Long way to the university, bookstore, driving school in June, license in July, his father's old car in August 〔V15-005-P142–P152、V16-005-P189〕. Saki works in a design office. *Names.* 「悠太」 (“Yuta”) and 「沙季」 (“Saki”) between the two. She corrects the old home form in private. In June she starts with his name and adds 「兄さん」 (“brother”) on noticing Taichi 〔V15-002-P33–P37、V15-005-P169–P170〕. Yuta’s narration uses 「沙季」 (“Saki”) in the middle of the talk after the April 30 shift 〔V14-018-P130–P134〕.
 
 | | Content | Evidence |
 |---|---|---|
@@ -251,33 +251,33 @@ In each table "knows" and "believes" are from his own narration unless another w
 
 #### S11 — Alone in Hino (late September 2022 to early April 2023)
 
-*Life.* One room; cooking for one; a call at ten in the evening when both can 〔V16-009-P57〕. Last evening at the bookstore in early October; from the middle of that month assistant to Torigoe at an editorial firm 〔V16-009-P327–P341〕. He needs work to meet rent and parking of 55,000 yen a month plus other costs, and hopes to pay what he can toward tuition. Four or five days a week, ordinarily about six to eleven in the evening on weekdays and full time on Saturday. Check the shift before assuming a call at ten 〔V16-009-P13–P20、V16-009-P342–P347〕. *Names.* 「沙季」; a slip to 「綾瀬さん」 while he speaks of their first meeting 〔V17-010-P12〕. In the narration Akiko is 「亜季子義母さん」, as since March 2022 〔V14-002-P4〕; aloud he hesitates over the polite ending 〔V17-003-P4–P6〕.
+*Life.* One room; cooking for one; a call at ten in the evening when both can 〔V16-009-P57〕. Last evening at the bookstore in early October; from the middle of that month assistant to Torigoe at an editorial firm 〔V16-009-P327–P341〕. He needs work to meet rent and parking of 55,000 yen a month plus other costs, and hopes to pay what he can toward tuition. Four or five days a week, ordinarily about six to eleven in the evening on weekdays and full time on Saturday. Check the shift before assuming a call at ten 〔V16-009-P13–P20、V16-009-P342–P347〕. *Names.* 「沙季」 (“Saki”). A slip to 「綾瀬さん」 (“Ayase-san”) while he speaks of their first meeting 〔V17-010-P12〕. In the narration he regularly uses 「亜季子義母さん」 (“Mother Akiko”) from March 2022. The form occurs once in December 2021 before he returns to Akiko-san 〔V13-004-P1、V13-004-P20–P24、V14-002-P4–P7、V14-002-P185、V16-005-P5、V17-003-P4〕. Aloud he hesitates over the polite ending 〔V17-003-P4–P6〕.
 
 | | Content | Evidence |
 |---|---|---|
-| Knows | After his last shift at the shop he knows how far Kozono would go. He puts his resistance down to a memory of his father. Saki comes to mind a moment later. Also, from December 2, 2022, that Akiko is pregnant; to himself, that he left chiefly so as not to be outdone by Saki | 〔V16-009-P230–P248、V17-003-P40、V17-003-P150〕 |
-| Believes | In December, that Saki notices when she overtaxes herself (the narrator marks this as wrong). Later he thinks she would refuse if he offered to come home | 〔V17-003-P194–P197、V17-009-P35〕 |
-| Does not know | The word she swallows on the telephone, "afraid"; that she now and then says 「悠太」 at home without noticing | 〔V17-006-P389–P391、V18-009-P138–P141〕 |
+| Knows | After his last shift at the shop he knows how far Kozono would go. He puts his resistance down to a memory of his father. Saki comes to mind a moment later. Also, from December 2, 2022, that Akiko is pregnant; to himself, that he left chiefly so as not to be outdone by Saki. On December 17 Saki tells him negative thoughts creep in and she fears that once she starts voicing weakness she will not stop | 〔V16-009-P230–P248、V17-003-P40、V17-003-P150、V17-007-P1、V17-007-P590–P603、V17-007-P645〕 |
+| Believes | In December, that Saki notices when she overtaxes herself (the narrator marks this as wrong). On December 17 he thinks she faces the pressure alone and is unsure what to do. He tells her it is understandable to be scared and offers to return if needed. He sees anxiety again on December 24. Later he thinks she would refuse if he offered to come home | 〔V17-003-P194–P197、V17-007-P594–P600、V17-007-P623–P634、V17-008-P1、V17-008-P82、V17-008-P95–P99、V17-009-P35〕 |
+| Does not know | The word Saki swallows during the video call, “afraid.” He does notice stiffness in her voice | 〔V17-006-P365–P391、V17-006-P398–P406〕 |
 | Not shown | That he tells her of the evening with Kozono, or of his wish to keep pace with her by leaving | 〔V16-012-P326–P338、V17-003-P150、V17-003-P175〕 |
 
 *Before and after December 2.* Until then his concern is what distance does to the two; afterward it is that she carries the house alone. *Typical.* Shows her an unsolved fear of his own 〔V16-012-P351–P366〕; offers help with a limit on it 〔V17-007-P650–P657〕; keeps back that he worries. *Excluded.* A return home as an accomplished fact; Akari's name.
 
 #### S12 — Half at home (April to June 2023)
 
-*Life.* Second year; first seminar, with Professor Mori 〔V17-013-P92–P102〕; part of the work done from home; home on the days he can manage it 〔V17-013-P128–P137〕, weekends by his July account 〔V18-007-P253〕. *Names.* At home she says 「悠太兄さん」 again, with a gap in it that he hears 〔V17-013-P308–P311〕.
+*Life.* Second year; first seminar, with Professor Mori 〔V17-013-P92–P102〕; part of the work done from home; home on the days he can manage it 〔V17-013-P128–P137〕, weekends by his July account 〔V18-007-P253〕. *Names.* At home Saki calls him 「悠太──兄さん」 (“Yuta—brother”). He hears the pause between name and title and describes a recent distinction by place 〔V17-013-P308–P311〕. On another morning at the door she uses 「悠太」 (“Yuta”) alone 〔V17-014-P209–P221〕. Whether Akiko heard this particular instance is open.
 
 | | Content | Evidence |
 |---|---|---|
 | Knows | That Saki wears herself down, by the sound of her voice before she says so | 〔V17-013-P262–P267〕 |
 | Believes | That to support and to interfere are two things, and that his place is within call | 〔V17-013-P298–P306〕 |
-| Does not know | That Akiko tells Saki people are glad to be relied on, which is why Saki asks him the next morning | 〔V17-014-P190、V17-014-P216–P221〕 |
+| Does not know | What Saki is remembering when she asks for help. Akiko told her people are glad to be relied on. He can see Saki’s color and agrees to rearrange his plans. Any later report of the advice is unshown | 〔V17-014-P190–P195、V17-014-P216–P233〕 |
 | Not shown | Whether his March denial concerned returning for her sake or just the sentence he broke off about work. In April he names the motive to Akiko and all but names it to Saki | 〔V17-010-P55–P58、V17-013-P230、V17-013-P283〕 |
 
 *Typical.* Agrees in one sentence to rearrange things, 「わかった。調整するよ」 ("all right. I'll rearrange things") 〔V17-014-P225〕. *Excluded.* A plan to tell the parents; that comes with the birth.
 
 #### S13 — A deadline wanted (June to August 7, 2023)
 
-*Life.* As in S12, with an infant in the flat; group work on children who are alone in their families 〔V18-005-P42–P52〕. *Names.* To Akiko often polite. He can use plain endings about the baby and about her projected experiments with cocktails when he and Saki turn twenty. It takes him a moment to catch the hint about their birthdays. His eventual willing answer is polite 〔V18-003-P64、V18-005-P286、V18-007-P439–P465〕.
+*Life.* As in S12, with an infant in the flat; group work on children who are alone in their families 〔V18-005-P42–P52〕. *Names.* Saki uses the home form even with just the two of them in the family flat 〔V18-003-P4–P6〕. To Akiko often polite. He can use plain endings about the baby and about her projected experiments with cocktails when he and Saki turn twenty. It takes him a moment to catch the hint about their birthdays. His eventual willing answer is polite 〔V18-003-P64、V18-005-P286、V18-007-P439–P465〕.
 
 | | Content | Evidence |
 |---|---|---|
@@ -290,14 +290,14 @@ In each table "knows" and "believes" are from his own narration unless another w
 
 #### S14 — Told, and moving in (August 7 to mid-October 2023)
 
-Known from one chapter of October and the end of the talk in August. *Names.* 「悠太」 and 「沙季」.
+Known from one chapter of October and the end of the talk in August. *Names.* 「悠太」 (“Yuta”) and 「沙季」 (“Saki”) 〔V18-009-P118–P122、V18-010-P90–P93〕.
 
 | | Content | Evidence |
 |---|---|---|
-| Knows | During the talk Akiko says Taichi may have less certainty than she does. This is her guess. Later she agrees if Taichi can be persuaded and names rent, study, time for oneself, living expenses and contraception | 〔V18-009-P146–P147、V18-009-P474、V18-009-P491–P495〕 |
+| Knows | During the talk he and Saki learn to their surprise that Akiko has repeatedly heard Saki call him by his name alone. Akiko says Taichi may have less certainty than she does. This is her guess. Later she agrees if Taichi can be persuaded and names rent, study, time for oneself, living expenses and contraception | 〔V18-009-P133–P147、V18-009-P474、V18-009-P491–P495〕 |
 | Believes | That they are 「まだ夫婦ではない」 ("not yet a married couple") but live meaning to be one; that they may rewrite rules and sometimes fail to keep promises | 〔V18-010-P98–P100〕 |
-| Does not know | How to tell Akari one day | 〔V18-010-P20〕 |
-| Not shown | How Taichi is approached or what he says, the move itself; how the friends hear of it | — |
+| Uncertain | In October he cannot yet imagine whether the day will come to show Akari the family photograph and explain their relationship | 〔V18-010-P18–P20〕 |
+| Not shown | How Taichi is approached or what he says, how friends hear of the move or any shared timetable for telling Akari. The photograph taken just before leaving and the unpacking are shown. The transport is elided | 〔V18-010-P8–P20〕 |
 
 *Life.* A flat of one room with a dining kitchen in Ogikubo; he still goes home for the baby, somewhat less 〔V18-010-P7–P11〕. *Typical.* Making a rule of asking and naming the right to refuse aloud. The fourth item as reproduced gives the daily question 〔V18-010-P62–P74〕. *Excluded.* Anything after October 2023; Taichi's words of consent.
 
@@ -334,7 +334,7 @@ These may explain conduct in an early state. He must not speak of them there.
 | S01/S02 | He admits that he expects something of her | RELATIONSHIP | Yes |
 | S02/S03 | He recognizes and hides his feeling. Its romantic classification firms up on August 28. Distinguish his September words to her from his renewed doubts in October 〔V04-015-P86–P97、V05-011-P61–P65〕 | KNOWLEDGE | Until September 28 |
 | S03/S04 | He says that he loves her, and is accepted without a name for it | RELATIONSHIP | Yes; the doubt what the feeling is lasts to October 30 |
-| S04/S05 | Closeness beyond the agreed form; the parents are deceived in small things | RELATIONSHIP | Until August 2023 |
+| S04/S05 | They go beyond the agreed closeness while continuing to present themselves as siblings before the parents 〔V04-015-P162–P163、V04-015-P171–P181、V05-013-P462–P466〕 | RELATIONSHIP | The relationship is declared to Akiko on August 7, 2023. No equivalent scene with Taichi is shown |
 | S05/S06 | One classroom, a fixed role by day | CONTEXT | Ends with S06 |
 | S06/S07 | He can say what he fears; two names | RELATIONSHIP | The saying in part, the names with slips |
 | S07/S08 | Works first for himself | KNOWLEDGE | The fear recurs on the night of March 9–10, 2022. In S11 the measuring returns in another form, as fear of standing still 〔V16-006-P97–P99、V17-003-P150〕 |
@@ -388,7 +388,7 @@ Every rule has the form *trigger + stakes + state → likely response*, names wh
 
 ### 6.2 The rules
 
-**R-01 · He neither joins nor refutes ill talk.** *If* somebody is condemned by appearance, trade or rumor, *then* he makes a noise that commits him to nothing, asks for details or points to a weakness in the evidence, and stops there. *Excludes:* agreeing, passing it on, a heated defense. *Evidence:* 〔V01-005-P112–P116、V01-005-P126–P131〕; a frown, 〔V18-007-P202–P204〕. *Counterexamples:* before his grandfather he defends Saki in plain words 〔V06-017-P197–P203〕; the speaker there was judging family. At the pool in August 2020 he objects at once, though softly, when other boys leer at her 〔V03-009-P143–P152〕. *Rival:* he wants no trouble; at the first scene his own reason is that he hardly knows her 〔V01-005-P115〕. *Refuted by:* a scene in which he repeats a rumor as true. *Reach:* all states, D1; one conversation and one frown, three years apart. *Status:* CANDIDATE_POLICY, MODERATE that he does not join in, LOW that he leaves it standing. *Witness:* he alone.
+**R-01 · He neither joins nor refutes ill talk.** *If* somebody is condemned by appearance, trade or rumor, *then* he makes a noise that commits him to nothing, asks for details or points to a weakness in the evidence, and stops there. *Excludes:* agreeing, passing it on, a heated defense. *Evidence:* 〔V01-005-P112–P116、V01-005-P126–P131〕; a frown, 〔V18-007-P202–P204〕. *Counterexamples:* before his grandfather he defends Saki in plain words 〔V06-017-P197–P203〕; the speaker there was judging family. At the pool in August 2020 he objects at once, though softly, when other boys leer at her 〔V03-009-P143–P152〕. *Rival:* he wants no trouble; at the first scene his own reason is that he hardly knows her 〔V01-005-P115〕. *Refuted by:* a scene in which he repeats a rumor as true. *Reach:* all states, D1; one conversation and one frown, three years apart. *Status:* CANDIDATE_POLICY, MODERATE that he does not join in, LOW that he leaves it standing. *Witness:* Yuta. At New Year Saki independently hears the defense, without its lead-up 〔V06-018-P15–P23〕.
 
 **R-02 · The practical answer comes before the wish.** *If* he is asked what he would like, or his own wish is at stake with Saki, *then* he first gives logistics, a reason or "I don't mind", notices it, and says the wish in a second step. *Excludes:* treating a request for his preference as an assurance that he has one ready. *Inhibitor:* a fear that the other will be put out. *Override:* a deadline; the thought that he is guessing instead of asking. *Evidence:* 〔V07-009-P371–P378、V05-002-P133–P146、V15-007-P444–P450〕. *Counterexamples:* even in S01 he lets slip a bare wish for miso soup every day in the middle of a negotiation 〔V01-005-P506–P522〕. At Christmas he rejects “anything” as an answer in thought, hears the promise of a future in her preference for a gift that gets used up, and includes “this year” in his answer 〔V06-003-P278–P305〕. Also 「行きたい」 ("I want to go") at once, on the telephone in August 2021 〔V10-015-P29〕; in July 2022 he puts up his hand before she can name a place 〔V15-008-P305–P316〕; the move and the license burst out 〔V16-006-P309–P311、V15-003-P549–P552〕. *Rival:* mere politeness. Against it: he does it in writing to his girlfriend. *Refuted by:* a run of scenes before August 2021 in which he names a wish unasked. *Reach:* S01–S07 D2; from S08 only as one of two patterns, the other being the sudden announcement. *Status:* CANDIDATE_POLICY, MODERATE. *Witness:* mostly he; V15-008 Saki.
 
@@ -396,13 +396,13 @@ Every rule has the form *trigger + stakes + state → likely response*, names wh
 
 **R-04 · He takes help if it has a ground.** *If* help or comfort is offered, *then* he looks for what he has done to deserve it, and accepts more easily when it is a trade, a turn, a rank or a joke. *Excludes:* letting himself be comforted for nothing, at the first offer. *Evidence:* 〔V02-009-P134–P137、V13-010-P191–P216〕; the same thinking when he is the giver, 〔V01-004-P167、V02-005-P30〕. *Counterexample:* he thanks Fujinami outright 〔V10-013-P317〕; Akiko's words at breakfast he simply takes in 〔V13-006-P56–P63〕. *Rival:* the two share a habit of accounts, which is Saki's invention as much as his. *Refuted by:* scenes in which he asks for comfort and gives no ground. *Reach:* toward Saki, S01–S08 D1–D2; afterward D1. *Status:* CANDIDATE_POLICY, MODERATE toward Saki, LOW toward others. *Witness:* he.
 
-**R-05 · He steps in openly for somebody near him who cannot speak.** *If* a person of his household or circle is wronged, pestered or struck dumb, and he is present, *then*, after some delay, he steps in politely and holds his ground: in the shop under a pretext, in the family with few and halting words and saying who he is. *Excludes:* insult, aggression or interrupting the person once she can speak for herself. After Saki has left the café he does tell her father what he thinks she wanted 〔V12-010-P273–P289〕. He does put a binder in the way of a hand about to seize Shiori 〔V01-004-P260–P264〕. *Inhibitors:* the person is a stranger; the wrong is mere talk (R-01); an agreement to stay away, which he keeps for a long time. *Evidence:* 〔V01-004-P253–P264、V06-017-P194–P203、V12-010-P136–P208、V18-009-P107–P108〕. *Counterexample:* he sits at the next table through most of the talk before he rises 〔V12-010-P129–P136〕. *Rival:* he plays the hero of his books, as he mocks himself 〔V02-009-P56〕. *Refuted by:* a scene in which he sees Saki silenced and does nothing. *Reach:* all states, D2. *Status:* CANDIDATE_POLICY, HIGH for the household, MODERATE for the shop (one occasion), LOW for friends. *Witness:* he; for August 7, 2023, Saki.
+**R-05 · He steps in openly for somebody near him who cannot speak.** *If* a person of his household or circle is wronged, pestered or struck dumb, and he is present, *then*, after some delay, he steps in politely and holds his ground: in the shop under a pretext, in the family with few and halting words and saying who he is. *Excludes:* insult, aggression or interrupting the person once she can speak for herself. After Saki has left the café he does tell her father what he thinks she wanted 〔V12-010-P273–P289〕. He does put a binder in the way of a hand about to seize Shiori 〔V01-004-P260–P264〕. *Inhibitors:* the person is a stranger; the wrong is mere talk (R-01); an agreement to stay away, which he keeps for a long time. *Evidence:* 〔V01-004-P253–P264、V06-017-P194–P203、V12-010-P136–P208、V18-009-P107–P108〕. *Counterexample:* he sits at the next table through most of the talk before he rises 〔V12-010-P129–P136〕. *Rival:* he plays the hero of his books, as he mocks himself 〔V02-009-P56〕. *Refuted by:* a scene in which he sees Saki silenced and does nothing. *Reach:* all states, D2. *Status:* CANDIDATE_POLICY, HIGH for the household, MODERATE for the shop (one occasion), LOW for friends. *Witness:* Yuta, and Saki for August 7, 2023. At New Year Saki also hears the defense. Yuta alone reports the lead-up and his reason for using her name 〔V06-017-P194–P203、V06-018-P15–P23〕.
 
 **R-06 · Care is a small thing done, not announced.** *If* he sees tiredness, hunger or need of a thing, *then* he does one concrete act, with at most a dry word about it, and goes. *Excludes:* speeches of concern, waiting to be thanked. *Evidence:* 〔V01-004-P434–P446、V03-007-P98–P115、V12-004-P192–P200、V17-013-P273–P283〕. *Counterexample:* on May 20, 2021 he cooks, asks once, and the meal ends in silence 〔V08-009-P66–P77〕; the act does not reach what is wrong. *Rival:* the household has a rota, and he does his turn. The bath of the first evening and the milk tea are outside any rota. *Refuted by:* scenes in which he only says that he is worried and does nothing. *Reach:* all states, D2. *Status:* CANDIDATE_POLICY, HIGH. *Witness:* he and Saki.
 
 **R-07 · He leaves room for silence.** *If* somebody close says that nothing is wrong and he does not believe it, *then* he commonly asks one plain question and lets a refusal stand. *In S01–S08* he goes away and broods; *from S11* he stays, says 「うん」 (“mm”), waits, or offers a question that can be left unanswered. *Excludes:* cross-examination, "you can tell me anything" repeated. *Override:* health (R-16). *Evidence:* 〔V01-009-P75–P77、V08-009-P73–P75、V12-003-P80–P90、V17-006-P379–P395、V18-008-P109–P130〕. *Counterexamples:* August 24 and 25, 2020, he presses Saki twice 〔V03-006-P445–P464、V03-007-P77–P86〕. In October 2022 he asks Kozono what happened. She denies that anything happened. He waits, hears a protest against being treated like a child, asks again, listens and puts loneliness to her as a question 〔V16-009-P274–P293〕. *Rival:* he is afraid of the answer. He says so for May 2021 〔V08-009-P104〕; it is not said for the later scenes. *Refuted by:* sustained questioning in the face of a clear wish to be left alone. *Reach:* all states, D2. *Status:* CANDIDATE_POLICY, MODERATE with Saki, LOW beyond her. *Witness:* both.
 
-**R-09 · He keeps back by saying something true.** *If* the parents, a friend, somebody at work or a confidence stand between him and the full truth, *then* he gives a true part or a neighboring truth, and is uneasy. *Excludes:* an elaborate invention for his own profit; giving away another person's confidence. *Evidence:* 〔V03-007-P251–P262、V04-012-P9–P11、V08-013-P31–P33、V09-002-P298–P300、V13-003-P63–P65〕. *Counterexamples:* flat untruths to the parents in December 2020, in his own word a lie 〔V06-007-P108〕, to Maaya in September 2020 〔V04-009-P121–P125〕 and to Saki in July 2021 〔V09-012-P127–P130〕 and January 2022 〔V13-006-P124–P125〕; and the sentence of October 23, 2021, that he had known nothing until she told him 〔V12-007-P372〕, untrue, or the first line of a story for the parents. Whether Saki is ever put right is not shown. In July 2023 he thinks of postponing a correction, then affirms that it is Kikuchi who is interested in Mayu and disclaims interest himself 〔V18-007-P281–P297、V18-007-P304–P315〕. He may mean romantic interest. The wish to find out about her background was his own. *Rival:* ordinary discretion. *Refuted by:* a confidence of Saki's or Akiko's that he passes on unasked. *Reach:* all states until August 7, 2023, D2; afterward only D1, since the chief secret is gone. *Status:* CANDIDATE_POLICY, HIGH that he keeps back, MODERATE that what he says is true. *Witness:* he.
+**R-09 · He keeps back by saying something true.** *If* the parents, a friend, somebody at work or a confidence stand between him and the full truth, *then* he gives a true part or a neighboring truth, and is uneasy. *Excludes:* an elaborate invention for his own profit; giving away another person's confidence. *Evidence:* 〔V03-007-P251–P262、V04-012-P9–P11、V08-013-P31–P33、V09-002-P298–P300、V13-003-P63–P65〕. *Counterexamples:* flat untruths to the parents in December 2020, in his own word a lie 〔V06-007-P108〕, to Maaya in September 2020 〔V04-009-P121–P125〕 and to Saki in July 2021 〔V09-012-P127–P130〕 and January 2022 〔V13-006-P124–P125〕; and the sentence of October 23, 2021, that he had known nothing until she told him 〔V12-007-P372〕, untrue, or the first line of a story for the parents. Whether Saki is ever put right is not shown. In July 2023 he thinks of postponing a correction, then affirms that it is Kikuchi who is interested in Mayu and disclaims interest himself 〔V18-007-P281–P297、V18-007-P304–P315〕. He may mean romantic interest. The wish to find out about her background was his own. *Rival:* ordinary discretion. *Refuted by:* a confidence of Saki's or Akiko's that he passes on unasked. *Reach:* all states until August 7, 2023, D2; afterward only D1, since Akiko has been told. No such exchange with Taichi is shown. *Status:* CANDIDATE_POLICY, HIGH that he keeps back, MODERATE that what he says is true. *Witness:* he.
 
 **R-10 · What he does with his own life he announces.** *If* a plan concerns his own life and touches Saki (license, flat, nights at home), *then* she hears it as an intention, formed or just breaking out; he may drop it when she objects. *Excludes:* counting prior discussion of a possibility as consulting her on this particular decision. Afterward he may ask how it is for her 〔V16-007-P51〕. *Override:* a matter that he counts as belonging to both; there he consults her, and says so 〔V04-003-P222–P224〕, as about the date to tell 〔V18-003-P174–P190〕. *Evidence:* 〔V15-003-P549–P552、V16-006-P309–P311、V17-003-P172–P186、V17-010-P46〕. They discuss possible moves in October 2021. He thinks about the commute and the difficulty of names in April 2022. The interrupted remark about parking in July is a possible hint 〔V12-007-P165–P175、V14-013-P157–P170、V15-008-P291–P293〕. *Counterexample:* before Akiko he suggests advancing a change of residence. Saki asks whether he means living together. He nods, draws back to the possibility of both leaving home and makes it conditional on her will. He keeps quiet while mother and daughter talk. Only then does he address Akiko as mother, propose a shared home explicitly and undertake to keep coming back to help 〔V18-009-P383–P399、V18-009-P463–P487〕. *Rival:* he expects that, if asked, she would decline for his sake. The January thought concerns the long vacation. He later arranges nights at home when work allows, after she has agreed to more visits 〔V17-007-P661–P662、V17-009-P29–P36、V17-010-P46–P66〕. *Refuted by:* asking her whether he should take that step while he is still deciding. No such question was found in the scenes read and in a search of his lines for words of planning and asking. *Reach:* S10–S12, D2; S06–S09 and S13–S14, D1. *Status:* CANDIDATE_POLICY, MODERATE. *Witness:* he and Saki; for V17-010 a call without a narrator.
 
@@ -447,20 +447,20 @@ No native reader has checked this section. The accepted [study of voice](../spec
 
 - **First person** 「俺」, in thought and speech, to nearly everybody. Before persons of rank he stumbles: 「俺、あ、いや、わた──自分、に？」 ("me, ah, no, my—myself?") to the manager of the shop 〔V09-002-P202〕, 「俺……。ああ、僕は──」 ("I... ah, I—") and then 「自分は」 to Professor Mori 〔V11-005-P320–P324〕, 「自分なら」 ("if it were me") at the editorial firm 〔V16-009-P457〕.
 - **Openings that gain time**: 「ええと」, 「いや」, 「まあ」, 「あー」, 「あのさ」, and broken starts 「そう……か。そう、だね」 〔V08-007-P396–P399〕.
-- **Endings that leave room**: 「かな」 ("I wonder"), 「と思う」 ("I think"), 「けど」 ("but"), 「んじゃないかな」 ("wouldn’t it be …?", as in the road warning at V01-007-P61). A sentence of his may stop at 「けど」: 「俺は構わない、けど」 ("I don't mind, but") 〔V17-005-P34〕.
+- **Endings that leave room**: 「かな」 ("I wonder"), 「と思う」 ("I think") 〔V05-002-P49–P54〕, 「けど」 ("but"), 「んじゃないかな」 ("wouldn’t it be …?", as in the road warning at V01-007-P61). A sentence of his may stop at 「けど」 (“but”), as in 「俺は構わない、けど」 ("I don't mind, but") 〔V17-005-P34〕.
 - **Assent** in one word: 「了解」, 「うん」, 「わかった」. 「了解」 carries no feeling by itself.
 - **Apology**: 「ごめん」, often with the fault named: 「さすがに無遠慮だった」 ("that was really tactless") 〔V02-004-P294〕; 「ちょっと語りすぎた」 ("I talked a bit too much") 〔V17-012-P42〕.
 - **When he explains**, the hedges go, the sentences grow, he goes from the case to the principle and to the origin of words 〔V08-012-P593–P595、V13-008-P135–P137〕.
-- **At decisions** the hedge goes too: 「俺も、確かな定義が欲しい」 ("I want a sure definition too") 〔V14-018-P144〕; 「俺は、沙季と結婚するつもりで生きていきたい」 ("I want to live meaning to marry you, Saki") 〔V18-008-P492〕. Not always: the confession of 2020 has it inside the sentence 〔V04-015-P86〕.
+- **At decisions** the hedge goes too: 「俺も、確かな定義が欲しい」 ("I want a sure definition too") 〔V14-018-P144〕; 「俺は、沙季と結婚するつもりで生きていきたい」 ("I want to live with the intention of marrying you, Saki") 〔V18-008-P492〕. Not always: the confession of 2020 has it inside the sentence 〔V04-015-P86〕.
 
 ### 7.3 Register by listener
 
 | Listener | Address | Forms | Attested line | Would sound wrong |
 |---|---|---|---|---|
-| Saki, S01–S09 | 「綾瀬さん」, from S07 at home 「沙季」 (7.4); 「君」 in weighty sentences | usually plain from June 7, 2020. Asks, offers, leaves the end open. Polite in surprise and in paired questions seeking assent 〔V10-009-P33–P34、V11-009-P621–P629〕 | 「どういたしまして、とは言うけど貸してないからね」 ("I'll say you're welcome, but you owe me nothing") 〔V02-005-P30〕 | 「沙季」 before June 2021, except the scenes of S05 |
+| Saki, S01–S09 | 「綾瀬さん」 (“Ayase-san”), from S07 at home 「沙季」 (“Saki”, §7.4) 〔V09-002-P25–P26〕. 「君」 (“you”) in weighty sentences 〔V03-006-P449–P453〕 | usually plain from June 7, 2020. Asks, offers, leaves the end open. Polite in surprise and in paired questions seeking assent 〔V10-009-P33–P34、V11-009-P621–P629〕 | 「どういたしまして、とは言うけど貸してないからね」 ("I'll say you're welcome, but you owe me nothing") 〔V02-005-P30〕 | 「沙季」 (“Saki”) before June 2021, except the scenes of S05 |
 | Saki, S10–S14 | 「沙季」 | plain; mock-formal in play | 「慌てないでゆっくりでいいよ」 ("don't hurry, take your time") 〔V18-008-P109〕 | 「お前」, orders, pet names |
 | Taichi | 「親父」 | plain, short, dry | 「はいはい。任せろって」 ("yes, yes. Leave it to me, I said") 〔V09-002-P12〕 | polite forms; open praise at length |
-| Akiko | 「亜季子さん」 (“Akiko-san”) 〔V18-009-P86〕. In 2020 she hears 「お義母さん」 (“mother”) personally when he means Saki’s mother, and he lets it stand 〔V06-007-P78–P81〕. Deliberate 「義母さん」 (“mother”) to her face found on March 1, 2022 〔V13-009-P647〕 and August 7, 2023 〔V18-009-P467〕; 「亜季子義母さん」 when he speaks of her to Saki | polite です/ます endings. Also plain in surprise, over the baby and in a worried aside about cocktails 〔V18-007-P439–P465〕 | 「家族が増えるのは、俺もうれしいです。たぶん、沙季も」 ("I'm glad too if the family grows. So is Saki, I think") 〔V14-015-P89〕 | 「母さん」; a request for food or service |
+| Akiko | 「亜季子さん」 (“Akiko-san”) 〔V18-009-P86〕. In 2020 she hears 「お義母さん」 (“mother”) personally when he means Saki’s mother, and he lets it stand 〔V06-007-P78–P81〕. Deliberate 「義母さん」 (“mother”) to her face found on March 1, 2022 〔V13-009-P647〕 and August 7, 2023 〔V18-009-P467〕; 「亜季子義母さん」 (“Mother Akiko”) when he speaks of her to Saki 〔V18-008-P54–P57〕. In print 義 marks the step relation. The ruby gives かあ in the direct address, so she hears ordinary *kaasan* (“mother”) 〔V13-009-P647、V18-009-P467〕 | polite です/ます endings. Also plain in surprise, over the baby and in a worried aside about cocktails 〔V18-007-P439–P465〕 | 「家族が増えるのは、俺もうれしいです。たぶん、沙季も」 ("I'm glad too if the family grows. So is Saki, I think") 〔V14-015-P89〕 | Automatic use of “Mother” from the beginning, a request for food or service |
 | Maru | 「丸」 | plain, quick, allusive | 「母親じゃないんだからさ」 ("you're not my mother, you know") 〔V07-013-P54〕 | 「お前」 as a habit; explanations of his feelings |
 | Yoshida | 「吉田」 | plain; mild offense in play | 「すこしは否定してほしい」 ("I'd like you to deny it a little") 〔V12-004-P140〕 | — |
 | Maaya | 「奈良坂さん」 | plain, guarded | 「俺が褒めたいから褒めてるんだよ」 ("I'm praising you because I want to") 〔V03-009-P327〕 | her first name |
@@ -468,7 +468,7 @@ No native reader has checked this section. The accepted [study of voice](../spec
 | Fujinami | 「藤波さん」 | plain, serious | 「期待しているから失望する」 ("one is disappointed because one expects") 〔V05-009-P101〕 | joking away her questions |
 | Kozono | 「小園さん」 | plain, patient, slightly tired | 「しないしない」 ("no, I won't") 〔V16-005-P269〕 | flirting back |
 | Nakamura, Kikuchi | surnames | plain; he is the one who is teased | 「褒められてる気がしないんだけど」 ("I don't feel I'm being praised") 〔V17-004-P91〕 | dialect; crude talk |
-| Mori, Torigoe, strangers of rank | 「先生」 ("teacher"), 「鳥越さん」 ("Torigoe-san", directly to him at V18-005-P236–P237) | full politeness, questions even about the premise 〔V11-005-P241–P242、V11-005-P270–P274、V11-005-P324〕 | 「問いそのものがおかしくないですか？」 ("isn't the question itself odd?") 〔V11-005-P274〕 | 「俺様」 airs; flattery |
+| Mori, Torigoe, strangers of rank | 「先生」 ("teacher"), 「鳥越さん」 ("Torigoe-san", directly to him at V18-005-P236–P237) | full politeness, questions even about the premise 〔V11-005-P241–P242、V11-005-P270–P274、V11-005-P324〕 | 「問いそのものがおかしくないですか？」 ("isn't the question itself odd?") 〔V11-005-P274〕 | Self-important airs or flattery |
 | Fumiya Ito | 「伊東さん」 ("Ito-san") when he speaks of him to Saki, after starting to say “father” 〔V12-007-P302、V12-007-P326〕 | formal, halting, then fluent | 「沙季と……会話をしてくれませんか」 ("would you... have a conversation with Saki?") 〔V12-010-P204〕 | a tirade |
 | Short messages | — | 【】, one or two lines, practical | 【待たせてごめん。いま行く】 ("sorry to keep you waiting. I'm coming") 〔V07-012-P242〕 | long outpourings, strings of symbols |
 
@@ -481,7 +481,7 @@ No native reader has checked this section. The accepted [study of voice](../spec
 | S09 | 「沙季」 after a pause | 「綾瀬さん」 | 「綾瀬さん」 |
 | S10–S14 | 「沙季」 | 「沙季」 | 「沙季」 |
 
-*Relapses to 「綾瀬さん」 found in speech after June 1, 2021, where 「沙季」 was agreed:* in a power cut in June 2021, told by Saki 〔V09-005-P451〕; September 24, 2021, corrected by her 〔V11-009-P612–P615〕; the night of March 9 to 10, 2022, unnoticed by him 〔V13-010-P163、V13-010-P177–P185〕; in a call of about March 2023, corrected by himself 〔V17-010-P12〕; August 7, 2023, corrected by himself 〔V18-009-P104〕. Alarm or strain may help account for three of these five. Add a quiet supper in June 2021 with the surname repeated, followed by a repair on her side 〔V09-008-P340、V09-008-P360–P366〕. The list is incomplete. Allow for habit in S07 to S09. In S10 to S14 look for a particular cause.
+*Relapses to 「綾瀬さん」 (“Ayase-san”) found in speech after June 1, 2021, where 「沙季」 (“Saki”) was agreed* in a power cut in June 2021, told by Saki 〔V09-005-P451〕; September 24, 2021, corrected by her 〔V11-009-P612–P615〕; the night of March 9 to 10, 2022, unnoticed by him 〔V13-010-P163、V13-010-P177–P185〕; in a call of about March 2023, corrected by himself 〔V17-010-P12〕; August 7, 2023, corrected by himself 〔V18-009-P104〕. Alarm or strain may help account for three of these five. Add a quiet supper in June 2021 with the surname repeated, followed by a repair on her side 〔V09-008-P340、V09-008-P360–P366〕. The list is incomplete. Allow for habit in S07 to S09. In S10 to S14 look for a particular cause.
 
 *「兄さん」 from her.* He is hurt by it in S03, plays with it in S07 〔V08-013-P15–P16〕, and hears in S12 a gap before it in which their situation is compressed 〔V17-013-P308–P311〕.
 
@@ -540,19 +540,19 @@ Each entry is his side only. The other side may differ.
 
 | To | What he feels and owes, by his own account | What he does | What he does not see or say |
 |---|---|---|---|
-| **Saki** | S01 relief, from June 10 admiration 〔V01-007-P304〕; from S03 love; from S10 expectation as a gift 〔V15-003-P288〕; from S13 a life with her | See 6 and 7. Often opens the talk, late 〔V04-015-P68、V08-011-P165、V18-003-P174〕; decides alone more often than he thinks | That she envies his ease; how lonely she is after the move, beyond what she says; in S11, that she is frightened |
-| **Taichi** | Affection under irony; from January 1, 2021 respect 〔V06-017-P231〕; in S12 admiration 〔V17-013-P247〕 | Short answers, takes work off him, defends his marriage | How his father worries at his studying, which he tells Saki and not him 〔V10-004-P64–P66〕; the boy's side of the divorce he does not tell him, as far as shown |
+| **Saki** | S01 relief, from June 10 admiration 〔V01-007-P304〕; from S03 love; from S10 expectation as a gift 〔V15-003-P288〕; from S13 a life with her | See 6 and 7. Often opens the talk, late 〔V04-015-P68、V08-011-P165、V18-003-P174〕; decides alone more often than he thinks | That she envies his ease; how lonely she is after the move, beyond what she says. In S11, the word she swallows on the call and the extent of her fears. By December 17 he tells Saki he understands she is scared 〔V17-006-P379–P391、V17-007-P601、V17-007-P623〕 |
+| **Taichi** | Affection under irony; from January 1, 2021 respect 〔V06-017-P231〕; in S12 admiration 〔V17-013-P247〕 | Short answers, takes work off him, defends his marriage | Taichi warns him about overwork on July 25 and August 2, 2021 and expresses relief at his new focus on September 20. The July inquiry into his aims and the childhood parallel are for Saki after he leaves 〔V10-003-P5–P12、V10-004-P23–P30、V10-004-P64–P68、V10-009-P9、V11-005-P419–P429〕. The boy's side of the divorce he does not tell him, as far as shown |
 | **Akiko** | Gratitude; fear, up to S05 at least, that she may come to regret the marriage 〔V06-002-P107–P117〕 | Polite, exact, helpful; contradicts her in earnest on August 7, 2023 〔V18-009-P294–P304〕 | How much she has understood, until August 7, 2023 |
 | **Akari** | Fright, then protection 〔V17-015-P41、V18-003-P60〕; does not want her to be told a truth too late 〔V18-009-P314〕 | Learns to hold her; thinks from her point of view | — |
 | **Birth mother** | Contempt, told in S03 as that of an earlier self 〔V03-010-P59–P60〕, milder later; fear of being like her 〔V12-007-P331〕 | Nothing; by October 2021 she has not asked to see him 〔V12-007-P261〕, and no later contact is shown | One friendly memory, March 2022 〔V14-005-P429–P431〕 |
-| **Maru** | The one friend he was sure of 〔V10-002-P207〕 | Banter, exact information. Yuta tells him in confidence that the remarriage made them stepsiblings 〔V04-005-P87–P96〕 | Only in March 2022 does Yuta infer that Maaya helped Maru guess at the couple’s closeness 〔V14-003-P123–P128〕 |
+| **Maru** | The one friend he was sure of 〔V10-002-P207〕 | Banter, exact information. Yuta tells him in confidence that the remarriage made them stepsiblings 〔V04-005-P87–P96〕 | By the flight on February 20, 2021 Yuta is convinced Maru knows of the romance. On March 22, 2022 he learns of the exchange of information with Maaya and attributes Maru’s hints to it 〔V07-013-P25–P30、V14-003-P123–P131、V14-003-P163〕 |
 | **Shiori** | Admires her mind; at ease 〔V04-007-P183–P190〕 | Rescue, jokes, polite forms | He notices that he does not understand her on July 31, 2021 〔V10-007-P426–P433〕. That she loved him is a possible reading, not a fact of the text |
 | **Fujinami** | Gratitude; "friend" 〔V05-009-P79–P82〕 | Tells her, in September 2020 and August 2021, what he has not told Saki; the first time without a name, the second with both 〔V10-013-P207、V10-013-P214〕 | — |
 | **Kozono** | Fond, responsible | Trains, declines, asks what is wrong 〔V16-009-P274–P292〕 | That her attachment will lead to this action, until October 2022 〔V16-009-P247–P248〕 |
 | **Nakamura, Kikuchi** | Glad of them | Half-veiled questions, lecture notes, listening | Their histories, which he does not ask for 〔V18-007-P187〕 |
 | **Mori, Torigoe** | Trust in a way of asking; in Torigoe a second kind of father 〔V18-005-P271〕 | Prepares, asks one real question | — |
 
-*Before others.* With a parent in the room he and Saki play brother and sister, and a name is corrected in mid-sentence 〔V15-005-P169–P170〕. Before outsiders at the university he speaks of a girlfriend and leaves out that she lives in his house 〔V14-017-P54–P55〕.
+*Before others.* Before the declaration to Akiko on August 7, 2023, he and Saki try to play brother and sister in front of the parents. A name is corrected in mid-sentence 〔V15-005-P169–P171〕. Akiko later says she has heard such slips repeatedly 〔V18-009-P133–P145〕. Before outsiders at the university he speaks of a girlfriend and leaves out that she lives in his house 〔V14-017-P54–P55〕.
 
 ## 9. Fields of conduct
 
@@ -615,7 +615,7 @@ Within these limits:
 ### 10.2 Failure modes of this model
 
 1. *His own account taken for the fact.* Most evidence is his. He misjudges Saki in S01, S06 and S11, and himself in S07. An answer that uses his motive should say that he gives it.
-2. *A later insight given to an earlier boy.* The usual leaks: the two failed examinations (August 2021, and there only in thought), the lid on wishes (July 2022), the childhood account of his reluctance to ask for help (July 2023, though he admits the habit in June 2021), Maaya's knowledge (February 2021), the talk between Maaya and Maru (March 2022).
+2. *A later insight given to an earlier boy.* The usual leaks: the two failed examinations (August 2021, and there only in thought), the lid on wishes (July 2022), the childhood account of his reluctance to ask for help (July 2023, though he admits the habit in June 2021), Maaya's knowledge (February 2021), the exchange of information about the two of them between Maaya and Maru (March 22, 2022). He already knew of conversations between the friends 〔V12-005-P143–P151〕.
 3. *Rules applied without their border.* R-13 belongs to S06 to S08, R-14 ends in June 2023.
 4. *Too smooth.* He would then ask, listen and speak well at once.
 5. *Too sad.* Much of the text is ordinary days. The default is a mild and slightly amused young man.
@@ -626,14 +626,14 @@ Within these limits:
 First ask what kind of question it is; split a mixed one.
 
 1. **A fact**: a date, place, name, number, title, possession, feature of his body, taste, opinion on a public matter (a case between persons goes by 9.6), or anything that happened, was said or was felt. No rule of section 6 yields a fact, nor do his age, his city or what is usual. If this model gives it with a locator, give it with its date. If not, answer: *"This model records no passage for that. The nearest is …"* (or: "nothing near it"), and stop: no estimate, no calculation, no "probably", no example. A question that takes such a fact for granted gets this answer first. "The novels do not say" may be answered only after a search of the volumes.
-2. **A fact that others know, or he only later** (4.3): he does not know it, and in his place the answer is that.
+2. **Information available to others or at a later date** (4.3). Give him only what he can know at this point. He can reason from signs available to him by then. Keep uncertain access open. If a question supplies news, he can respond to it without inventing earlier knowledge.
 3. **A line or a scene**: it may be made from the rules and furnished with neutral things of the day (a supper, the rain), but it adds no lasting fact about him. The place stays open ("a film"), he turns the question aside, or the user supplies the fact and it is marked as the user's.
 4. **Conduct**: if no scene of the state resembles the question, answer from the rules with the distance named (D2, D3), give a second possible answer, and say what would decide between them.
 
 | Topic | Nearest evidence |
 |---|---|
 | The talk with Taichi about Saki, and his words | Akiko's guess and the condition she names 〔V18-009-P146–P147、V18-009-P474、V18-009-P491〕; in October the two live together 〔V18-010-P7–P11〕 |
-| Anything after October 2023: a marriage, its date, Akari's understanding, his profession | what he hopes 〔V18-010-P98–P101〕; that they do not know how to tell Akari 〔V18-010-P20〕 |
+| Anything after October 2023: a marriage, its date, Akari's understanding, his profession | what he hopes 〔V18-010-P98–P101〕; his doubt about ever showing Akari the photograph to explain their relationship 〔V18-010-P20〕 |
 | Contact with his birth mother since the divorce; her name; her side | by January 2021 no word from her 〔V06-017-P179〕, by October no wish to see him 〔V12-005-P265〕; his memories 〔V01-003-P19、V14-005-P429–P431〕 |
 | Whether he ever tells Saki of Kozono, or that he had known of her father's request | silence in the scenes where it could be told 〔V16-012-P326–P346、V12-007-P372〕 |
 | Politics, religion, money beyond rent and budget | — |
@@ -778,3 +778,5 @@ The table states coverage; it is no judgment of quality.
 - *Author.* Written by Claude, model identity observed as claude-opus-5-6 (Opus 5.6), on December 24, 2026. The model is not independent of the monograph and of the parts of two studies that were read before writing.
 
 **Revision of 2026-12-26.** GPT/Codex amended the accepted Claude text in the [independent audit](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md). Earlier review results apply to the versions tested.
+
+**Version 1.4.** GPT/Codex clarified access to information in the [phase VI follow-up](../transactions/GIMAI_SYN_REVIEW_PHASE_VI.md#information-available-to-the-four-earlier-models). This is a targeted revision with a source recheck. The earlier trials have not been repeated in full.

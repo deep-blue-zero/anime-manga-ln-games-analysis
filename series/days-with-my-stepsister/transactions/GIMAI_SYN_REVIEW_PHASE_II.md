@@ -139,3 +139,9 @@ Contract §15.6, including identity, agency, translation, voice and the limits o
 * Narration 27, 49, 55, 75, 89, 115, 119, 129–137, 153, 163, 167, 171, 201, 219.
 * Negotiation 27, 37, 55, 61, 91, 107, 123, 128, 132, 140–146, 158, 164, 176, 192, 204, 210, 218, 226, 230, 232, 248, 268.
 * Ordinary life 27, 45, 63, 81, 91, 111, 117, 127, 137–143, 147, 153, 155, 159, 175, 197, 207, 219, selections from 233–244, 250, 262.
+
+## Amendment after the model reviews
+
+**26 December 2026 · ACCEPTED.** The lead adopted one minor correction to the [ordinary life study](../specialists/GIMAI_SPECIALIST_ORDINARY_LIFE_MATERIAL_CONDITIONS_AND_INSTITUTIONS.md), 1.2 to 1.3, in the table on Maru (line 238). The karaoke figure limits the frequency of outings *with Yuta*, as estimated by him. He hears Maru try out theme songs. It gives no calendar of rehearsals or of trips with other people 〔V04-013-P219–P221〕. See [GL-020 and the decisions in phase VI](GIMAI_SYN_REVIEW_PHASE_VI.md#evidence-changes-arising-from-phase-vi) and the [portrait](../monographs/GIMAI_MARU_CHARACTER_MONOGRAPH.md).
+
+The separate Maru reviewer and the subsequent reviewer of the amended evidence checked the distinction in the Japanese. The GPT correction preserves Claude’s argument and the scope of its other examples. Contract §15.6 review carries forward the opening, work, family and friendship evidence and limits sampled above. In particular, the speaker in the table is now clear even when the row is read in isolation. The paraphrase retains the approximate upper bound. There is no new name, quotation or change to the other three studies.

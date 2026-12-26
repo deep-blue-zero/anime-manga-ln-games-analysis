@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Ordinary Life, Material Conditions and Institutions"
 artifact_id: GIMAI_SPECIALIST_ORDINARY_LIFE_MATERIAL_CONDITIONS_AND_INSTITUTIONS
 artifact_type: specialist_synthesis
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -235,7 +235,7 @@ The tables are a selection from passages opened for this study. A date says when
 | Akiko | Scones with clotted cream, jam and milk tea, a liking of long standing (told by Saki, Aug 2021) 〔V10-014-P18–P20〕. Salt and pepper on fried eggs (Sept 2020) 〔V04-003-P203〕. Has foods she dislikes, which nobody notices because she does not serve them (told by Saki, Oct 2021) 〔V12-008-P778–P780〕 | Buys what sales staff recommend (June 2020, Dec 2021) 〔V01-004-P45、V13-004-P135〕. Doughnuts from excess batter kept apart from the meat (childhood memory and present, Aug 2023) 〔V18-008-P112–P120〕 | Rolled omelette (Oct 2021) 〔V12-008-P734〕. Bartending, kept up at home (July 2023) 〔V18-007-P453–P455〕. Teaches Taichi to cook (April 2021) 〔V08-005-P16〕 |
 | Taichi | Soy sauce on fried eggs (Sept 2020) 〔V04-003-P203〕. Wishes for thin cold noodles on one hot day (Aug 2022) 〔V16-005-P14–P15〕. | Comes home after midnight for days on end (April 2021) 〔V08-005-P8〕. Wants Akari near the table at meals (Aug 2023) 〔V18-009-P452〕 | From ready meals to one supper a week (April 2021) 〔V08-005-P15〕; salts too much for Yuta 〔V08-005-P32–P33〕. Care of an infant (July 2023) 〔V18-007-P434–P436〕 |
 | Maaya Narasaka | Anime and manga, with figures and other goods in her room (Oct 2020) 〔V05-006-P48、V05-007-P195–P197〕. Very sweet things, as Saki supposes (June 2021) 〔V09-008-P384〕 | Looks after her younger brothers and can visit Saki about once a month (told by herself, July 2020) 〔V02-008-P285–P287〕; therefore went straight home from high school (told by Saki, July 2023) 〔V18-006-P126〕 | Cooks without looking at the recipe and teaches it well (July 2020) 〔V02-008-P268–P271〕. Meets several demands at once, in Saki's judgment (July 2023) 〔V18-006-P130〕 |
-| Tomokazu Maru | Anime, a robot figure (Aug 2020) 〔V03-005-P79–P89〕; stories of tournaments (told by Yuta, March 2022) 〔V13-008-P225〕 | Karaoke about every three months to rehearse anime songs (Sept 2020) 〔V04-013-P220〕. Likes training, dislikes training that wastes time (Sept 2020) 〔V04-003-P35–P36〕 | Catcher, later captain, of the school team 〔V04-003-P18、V09-010-P19〕. Sings well 〔V04-013-P221〕 |
+| Tomokazu Maru | Anime, a robot figure (Aug 2020) 〔V03-005-P79–P89〕; stories of tournaments (told by Yuta, March 2022) 〔V13-008-P225〕 | Karaoke with Yuta at most about every three months to review anime songs, in Yuta’s estimate (Sept 2020) 〔V04-013-P219–P221〕. Likes training, dislikes training that wastes time (Sept 2020) 〔V04-003-P35–P36〕 | Catcher, later captain, of the school team 〔V04-003-P18、V09-010-P19〕. Yuta thinks he sings well 〔V04-013-P221〕 |
 | Fumiya Ito, all told by Saki; he appears in person on November 1, 2021, in Yuta's narration 〔V12-010-P56–P72〕 | — | Presents and outward show in the good years; severe about table manners (Dec 2020) 〔V06-004-P157–P158、V06-010-P96–P98〕. Runs himself down or speaks ill of Akiko, and boasts when things go well (Oct 2021) 〔V12-007-P275〕 | Builds firms; one fails, one in America does well (Oct 2021) 〔V12-007-P266、V12-007-P285–P287〕 |
 
 | At work | Tastes and dislikes | Habits | Skills and part in the work |
