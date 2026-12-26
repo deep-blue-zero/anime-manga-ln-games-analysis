@@ -2,13 +2,13 @@
 title: "Chainsaw Man — Evidence, Claim and Counterreading Ledger"
 artifact_id: CM_CLAIM_LEDGER
 artifact_type: evidence_claim_counterreading_ledger
-version: "1.8"
+version: "1.9"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Retrieval-tested evidence routes, versioned claims, revisions, open disputes, and quarantined exit forecasts through CM-JP-V06 (V01–V04 reconciled at CM_CP01; early CM_CP02 triggered at V06)"
+authority_scope: "Retrieval-tested evidence routes, versioned claims, revisions, open disputes, and quarantined exit forecasts through CM-JP-V06 (V01–V04 reconciled at CM_CP01; V05–V06 & quarter-corpus V01–V06 reconciled at early CM_CP02)"
 source_boundary: "Japanese main manga V01–V06 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V06 / CM-WV-0006); V07–V24 unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
@@ -45,7 +45,7 @@ Forecasts freeze before source exposure. Exposed tests are RETROSPECTIVE_CONSIST
 | Administrative ID | Boundary condition | State | Closure requirement |
 |---|---|---|---|
 | CM-EA-001 | No admitted evidence/claims or tested locators | **POPULATED_THROUGH_V06** (`CM-E-0001`–`0082`, `CM-C-0001.v1`–`0039.v1` incl. `.v2`–`.v7` revisions, `100%` spot-checked) | Continues sequentially across `V07`–`V24` |
-| CM-EA-002 | Prospective versus retrospective state not yet populated | **ACTIVE_THROUGH_V06** (`20` intra-volume freezes preserved across V01–V06; `CM-R-0001`–`0059`) | Preserve boundary-specific revisions from `V07` onward (consolidate at early `CM_CP02`) |
+| CM-EA-002 | Prospective versus retrospective state not yet populated | **ACTIVE_THROUGH_V06** (`20` intra-volume freezes preserved across V01–V06; `CM-R-0001`–`0060` reconciled at `CM_CP02`) | Preserve boundary-specific revisions from `V07` onward (next consolidation at `CM_CP03` at or before `V10`) |
 | CM-EA-003 | No predictions/holdouts/evaluation | **ACTIVE_THROUGH_V06** (`CM-FC-0001`–`0020` adjudicated `RETROSPECTIVE_CONSISTENCY_TEST`; `CM-FC-0021`–`0024` frozen `CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Adjudicate honestly at `V07`+ frontiers without claiming epistemic blindness |
 
 | History ID | Date | Operation | Result |
@@ -60,6 +60,7 @@ Forecasts freeze before source exposure. Exposed tests are RETROSPECTIVE_CONSIST
 | CM-EH-008 | 2026-12-26 | Applied `CM_CP01` (`V01`–`V04`) direct `STILL_IMAGE` reconciliation ([checkpoints/CM_CP01.md](checkpoints/CM_CP01.md)) | Added `CM-R-0036` (correcting V02–V03 drift on `CM-D-0003` via `V01 / i0155` dual-`一匹` enumeration) and `CM-R-0037` (closing `CM-R-0002`'s open Japanese pixel recheck via `V01 / i0055, i0080, i0081`); documented longitudinal status of `CM-R-0001` (`V03 / i0012`) and `CM-R-0003` (`V03 / i0049`) |
 | CM-EH-009 | 2026-12-26 | Integrated `CM-JP-V05` (`CM-WV-0005`) accepted reading ([V05 reading](readings/CM_JP_V05_READING.md)) under `CM-TX-0005` | Added `CM-E-0049`–`0064`, revisions `CM-R-0038`–`0043` (strictly above `CM_CP01`'s `CM-R-0036`–`0037`, bumping `CM-C-0003.v5, 0004.v6, 0005.v5, 0006.v5, 0007.v5, 0025.v2, 0026.v2` and formal laws `CM-V-0002.v5, CM-V-0014.v3`), new claims `CM-C-0031.v1`–`0035.v1`, dispute updates `CM-D-0001`–`0014` + new `CM-D-0015`–`0019`, forecast adjudications `CM-FC-0013`–`0016` + new frozen `CM-FC-0017`–`0020` |
 | CM-EH-010 | 2026-12-26 | Integrated `CM-JP-V06` (`CM-WV-0006`) accepted reading ([V06 reading](readings/CM_JP_V06_READING.md)) under `CM-TX-0006` | Added `CM-E-0065`–`0082`, `16` aligned revisions `CM-R-0044`–`0059` (`CM-C-0001.v2, 0002.v3, 0003.v6, 0004.v7, 0005.v6, 0006.v6, 0007.v6, 0008.v5, 0009.v6, 0010.v5, 0017.v3, 0026.v3, 0030.v2, 0031.v2, 0032.v2, 0033.v2`), new claims `CM-C-0036.v1`–`0039.v1`, dispute updates + new `CM-D-0020`–`0024`, forecast adjudications `CM-FC-0017`–`0020` + new frozen `CM-FC-0021`–`0024` |
+| CM-EH-011 | 2026-12-26 | Applied `CM_CP02` (`V05`–`V06`, quarter-corpus `V01`–`V06`) direct `STILL_IMAGE` reconciliation ([checkpoints/CM_CP02.md](checkpoints/CM_CP02.md)) | Added `CM-R-0060` correcting cross-volume `V05`–`V06` editorial-only drift on `CM-SD-0022`, `CM-E-0049`, `CM-S-0025`, `CM-S-0055`, `CM-I-0039`, and `CM-I-0048` via direct high-res inspection of `V03 / i0081`, `V04 / i0174, i0176, i0180`, `V05 / i0005`, and `V06 / i0005`; verified all `39` active claims (`CM-C-0001`–`0039`), `24` disputes (`CM-D-0001`–`0024`), `7`-item active dormant/priority watchlist, and longitudinal status of `CM-R-0001`–`0003` through `V06` |
 
 ## Volume 01 (`CM-JP-V01` / `CM-WV-0001`) Evidence, Claims, Disputes & Forecasts
 
@@ -546,3 +547,11 @@ The `.v1` rows and the V01 reading keep their wording. Use the revised versions 
 | `CM-FC-0022` | Forecast (`OPEN`) | `CM-FREEZE-V06-EXIT` (`CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Makima's rat-swarm manifestation (`i0176`–`i0178`), motive-reading (`i0185`), & Beam's lethal silence oath (`i0041`) will deepen covert suspicion or investigation among Kishibe, Aki, and/or Angel Devil. |
 | `CM-FC-0023` | Forecast (`OPEN`) | `CM-FREEZE-V06-EXIT` (`CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Denji's unlocked chain-extension capability (`i0155`–`i0156`), public exposure during the Bomb/Typhoon battle, & stabilized Power/Aki domestic bond (`i0009, i0188`–`i0189`) will shape his next major deployment. |
 | `CM-FC-0024` | Forecast (`OPEN`) | `CM-FREEZE-V06-EXIT` (`CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Angel's seaside memory (`i0139` P5), protective disobedience (`i0185`), & Aki's shortened ~`1 year 10 months` lifespan (`i0141`) will bind them closer as Aki nears his prophesied death. |
+
+## Longitudinal Checkpoint `CM_CP02` (`V05`–`V06`, Quarter-Corpus `V01`–`V06`) Direct-Audit Reconciliation (`CM-R-0060`)
+
+| Rev ID | Target | Action | Direct `STILL_IMAGE` Reconciliation & Propagation Summary |
+|---|---|---|---|
+| `CM-R-0060` | `CM-SD-0022`, `CM-SD-0025`, `CM-E-0049`, `CM-S-0025`, `CM-S-0055`, `CM-I-0039`, `CM-I-0048` | `REVISE` | Direct high-resolution inspection of `V03 / i0081`, `V04 / i0174, i0176, i0180`, `V05 / i0005`, and `V06 / i0005` proves that four character/mechanic facts labeled "editorial-only / pre-disclosed" in `V05`–`V06` (`CM-E-0049`, `CM-SD-0022`, `CM-I-0048`)—plus Angel's "no hostility" description (`CM-I-0039`)—were ALREADY diegetically spoken in `V03`–`V04` main narrative: `東(ひがし)山(やま)コベニ` (“Higashiyama Kobeni”) and `9人(にん)姉(し)妹(まい)` (“nine sisters”) (`V03 / i0081`); Beam's `短(みじか)い間(あいだ)なら悪魔(あくま)の姿(すがた)にもなれる` (“can even take a devil’s form for a short time”, `V04 / i0174`); Violence Fiend's `毒(どく)が出(で)る仮面(かめん)` (“mask that releases poison”, `V04 / i0176`); and Kishibe's `人(ひと)に敵意(てきい)はないが` (“holds no hostility toward humans”, `V04 / i0180`). Preserves frozen `V05`–`V06` reading bytes verbatim while correcting register drift (`CM-SH-010`, `CM-ST-H010`, `CM-EH-011`) and noting `V05 / i0005` shares `CM-SD-0025`'s non-standard `裏切(うらぎ)りに合(あ)い`. Routes to [CM_CP02.md §1.3, §4.1](checkpoints/CM_CP02.md). |
+
+- **Cross-Volume Status of `CM-R-0001`–`0003` at `CM_CP02` (`V06`):** `CM-R-0001` (`0` visually verified fatal contract breaches through `V06`; Sawatari Akane's `V05 / i0084` decapitation is Makima's conjectural `かもしれません`, while `V06 / i0041` confirms Fiend Beam obeys a lethal `約束` to Makima matching `CM-I-0016`); `CM-R-0002` / `CM-R-0037` (Pochita breaks 3-volume silence inside Denji's dream on `V05 / i0087`–`i0088`, providing the first non-Makima subjective manifestation of Pochita since `V01 / i0040`); `CM-R-0003` (Fox Devil's `V06 / i0063` rejection of Bomb generalizes foul taste across the weapon-merged class alongside Samurai Sword `V03 / i0143`, while Bat Devil remains the sole devil directly tasting Denji's or Power's blood on-panel).
