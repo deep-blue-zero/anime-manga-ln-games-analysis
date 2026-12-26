@@ -3,18 +3,18 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.0"
+version: "2.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: ITEM-LN-01
 authority_scope: "Japanese LN routing, admission and transaction checkpoint"
-source_boundary: "Japanese Dengeki Bunko LN V01–V07 inventory only at initialization. Admission follows the current map."
+source_boundary: "Japanese Dengeki Bunko LN through V01. V07 is the frozen terminal."
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-26
-evidence_basis: "badbe04d7bd8d6c64842d0b71e5347a05407e094 / ITEM-LN-01 reconnaissance"
+basis_commit: "b48e3bac7808eb319acc79007ef43f98ed9fd47a"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -31,16 +31,16 @@ project_initialization:
     - ITEM_SOURCE_REGISTER.md
     - ITEM_MISSION_AND_PAGE_LEDGER.md
   sequential_analysis_lock: open
-  next_permitted_operation: V01
-source_admission: NONE
+  next_permitted_operation: V02
+source_admission: V01
 run_authorization: ITEM-LN-20261226
 sequential_execution:
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V07
-  committed_high_water_mark: NONE
-  next_candidate_operation: V01
+  committed_high_water_mark: V01
+  next_candidate_operation: V02
   confirmation_between_units: false
   run_state: active
 execution_profile:
@@ -54,7 +54,7 @@ execution_profile:
 
 Canonical root and branch `series/a-certain-dark-side-item`. The sole narrative route is the original Japanese Dengeki Bunko light novel とある暗部の少女共棲 (A Certain Dark Side ITEM). On 2026-12-26 the owner commissioned an in-place migration, initiation, continuous V01–V07 reading and independently reviewed provisional products from closed units. The earlier strelka manga V01–V02 plan had no admitted narrative. Its provenance stays in the register. The page ledger keeps its ID and now indexes prose disclosure. No manga, franchise comparison, capability grade or cross-title ethical release is authorized.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** No narrative admitted at initialization. Freeze entry before V01. The independent reviewer examined the method, architecture, routing and day-one records against initiation. The principal accepted the review conditions and corrected title attribution, separated publication history from this map, specified occurrence coverage, independent passage selection and model sequencing. The paired foundation is accepted for this bounded run only.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** No narrative was admitted at initialization. The independent reviewer examined the method, architecture, routing and day-one records against initiation. The principal accepted the review conditions and corrected title attribution, separated publication history from this map, specified occurrence coverage, independent passage selection and model sequencing. The paired foundation is accepted for this bounded run only.
 
 ## Run ITEM-LN-20261226
 
@@ -71,6 +71,16 @@ The local OpenAI Codex principal owns complete reading, reconciliation and repos
 | [Source register](ITEM_SOURCE_REGISTER.md) | Attributed metadata, candidate slots, exclusions and first-start verification |
 | [Mission and page ledger](ITEM_MISSION_AND_PAGE_LEDGER.md) | Directed team state, authority and effects, whose knowledge is evidenced, diagnostic prose retrieval, claim revisions and later character qualification. |
 
+## Volume checkpoints
+
+Each linked reading owns its entry freeze, source verification, synopsis, contribution review, dated claim dispositions and unit exit. The ledger records cumulative retrieval and production obligations. The Git basis identifies the entering analytical snapshot. The commit containing each transaction records its effective close.
+
+| Closed unit | Scope and remaining work |
+| --- | --- |
+| [V01](readings/ITEM_V01.md) | 2026-12-26. Includes the post-afterword fiction. Distinguish reader from team knowledge, keep actual rank, senior motives and earlier callers’ identities open. Ten portraits pending at this boundary. Next freeze V02. |
+
+## Restart
+
 The [initiation policy](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), [topology §4.1](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading) and [continuation policy](../../governance/source-policies/MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md) govern the paired foundation and run. The register records seven verified witnesses and the V07 provenance limit. Both day-one records are initialized. No downstream artifact is accepted at entry.
 
-Future plot-bearing readings open with the current-unit story synopsis after entering context and before interpretation; write or finalize it after prospective captures freeze. Resume from this entrypoint, the governing pair and the live source/claim records. The [local routing descriptor](.repository/series-registry.json) supplies catalog inputs; repository housekeeping owns the generated catalogs.
+Complete prospective captures before finalizing each synopsis. Resume from this entrypoint, the governing pair and the live source/claim records. The [local routing descriptor](.repository/series-registry.json) supplies catalog inputs. Repository housekeeping owns the generated catalogs.
