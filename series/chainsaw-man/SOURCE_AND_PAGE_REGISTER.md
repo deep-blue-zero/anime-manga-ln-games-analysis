@@ -2,14 +2,14 @@
 title: "Chainsaw Man — Source and Page Register"
 artifact_id: CM_SOURCE_REGISTER
 artifact_type: source_page_register
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Byte-verified Japanese main-manga inventory V01–V24, deterministic v1.0 spine maps, and pre-lock apparatus probe; no narrative admitted yet at C1 unlock"
-source_boundary: "Byte-verified Japanese main manga V01–V24 (CM-WV-0001 to CM-WV-0024); narrative admission opens sequentially starting at V01 under CM-RUN-20261226-V01-V24"
+authority_scope: "Byte-verified Japanese main-manga inventory V01–V24, deterministic v1.0 spine maps, and V01 admitted page/component closure"
+source_boundary: "Byte-verified Japanese main manga V01–V24 (CM-WV-0001 to CM-WV-0024); V01 admitted and closed (197/197 admitted occurrences inspected; i0192–i0193 excluded); V02–V24 authorized, unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
 ---
@@ -26,7 +26,7 @@ The governed *Chainsaw Man* evidence collection/custodian resolves public local 
 
 | Local key | Witness ID | Reported source unit | Presence | Identity | Admission | Closure |
 |---|---|---|---|---|---|---|
-| CM-JP-V01 | CM-WV-0001 | Japanese main V01 (`チェンソーマン 1`) | PRESENT_BYTES_VERIFIED | VERIFIED | AUTHORIZED_NOT_ADMITTED | NOT_STARTED |
+| CM-JP-V01 | CM-WV-0001 | Japanese main V01 (`チェンソーマン 1`) | PRESENT_BYTES_VERIFIED | VERIFIED | ADMITTED | ACCEPTED_AT_BOUNDARY |
 | CM-JP-V02 | CM-WV-0002 | Japanese main V02 (`チェンソーマン 2`) | PRESENT_BYTES_VERIFIED | VERIFIED | AUTHORIZED_NOT_ADMITTED | NOT_STARTED |
 | CM-JP-V03 | CM-WV-0003 | Japanese main V03 (`チェンソーマン 3`) | PRESENT_BYTES_VERIFIED | VERIFIED | AUTHORIZED_NOT_ADMITTED | NOT_STARTED |
 | CM-JP-V04 | CM-WV-0004 | Japanese main V04 (`チェンソーマン 4`) | PRESENT_BYTES_VERIFIED | VERIFIED | AUTHORIZED_NOT_ADMITTED | NOT_STARTED |
@@ -57,7 +57,7 @@ All 24 witnesses were hashed and ZIP-CRC/OPF verified on 2026-12-26 against the 
 
 | Witness ID | Key | Embedded Japanese title | Verified bytes | Verified SHA-256 | Spine imgs | RTL spreads | Single-page px | Map ver. | Limits / inspection state |
 |---|---|---|---:|---|---:|---:|---|---|---|
-| CM-WV-0001 | CM-JP-V01 | チェンソーマン 1 | 41,390,984 | `f2bc9f2da936ec787ec79c64032376417a0e631c036c592f0fa496ee1498ddd8` | 199 | 99 | 764x1200 | v1.0 | Non-narrative apparatus probe verified (`i0001`, `i0194`–`i0196`, `i0198`–`i0199`); narrative `NOT_INSPECTED` at C1 |
+| CM-WV-0001 | CM-JP-V01 | チェンソーマン 1 | 41,390,984 | `f2bc9f2da936ec787ec79c64032376417a0e631c036c592f0fa496ee1498ddd8` | 199 | 99 | 764x1200 | v1.0 | **ADMITTED & CLOSED (`V01`)**: `197/197` admitted occurrences inspected (`46` `2x` crops; `p.visible = iNNNN`); `i0192`–`i0193` ads excluded |
 | CM-WV-0002 | CM-JP-V02 | チェンソーマン 2 | 39,328,339 | `f303df5223460b80ac75048dae93e5abce50a60cf1de84a1ae82f7982d6e21bb` | 199 | 99 | 764x1200 | v1.0 | Container verified; narrative `NOT_INSPECTED` |
 | CM-WV-0003 | CM-JP-V03 | チェンソーマン 3 | 41,378,051 | `bd67c2181470097104929a4958323754d1d947868f70c7bfe23238289e62fdfd` | 199 | 99 | 764x1200 | v1.0 | Container verified; narrative `NOT_INSPECTED` |
 | CM-WV-0004 | CM-JP-V04 | チェンソーマン 4 | 39,520,099 | `c2c102bdc3ab0b520dd3785ba95085d774b77a0071007c60bc9f84185c955a66` | 199 | 99 | 764x1200 | v1.0 | Container verified; narrative `NOT_INSPECTED` |
@@ -120,3 +120,44 @@ The source custodian proposes corrections and one integrator updates this regist
 |---|---|---|---|
 | CM-SH-001 | 2026-11-07 | Initialized supplied inventory, page schemas and gaps | 24 reported witnesses, no source admission or page inspection |
 | CM-SH-002 | 2026-12-26 | Independent byte/CRC/OPF/spine verification (`CM-WV-0001`–`CM-WV-0024`) and `CM-WV-0001` non-narrative `STILL_IMAGE` probe | `CM-SG-001` resolved (`1,549,479,064` bytes, `4,714` spine occurrences locked); `CM-SG-002`–`004` bounded; all 24 witnesses `AUTHORIZED_NOT_ADMITTED` pending sequential admission starting at `V01` |
+| CM-SH-003 | 2026-12-26 | Closed `CM-JP-V01` (`CM-WV-0001`) full visual inspection (`CM-COMP-0001`–`0006`, `CM-PG-0001`–`0016`, `CM-SD-0001`) | `197/197` admitted occurrences visually inspected (`46` `2x` crops; `p.visible = iNNNN`, `offset = 0`); `i0192`–`i0193` publisher ads physically quarantined as `EXCLUDED`; `V01` advanced to `ADMITTED` / `ACCEPTED_AT_BOUNDARY` |
+
+## Admitted volume component, page-range, and discrepancy records
+
+### `CM-JP-V01` (`CM-WV-0001`) — `CM-COMP-0001`–`CM-COMP-0006`
+
+| Comp ID | Witness ID | Spine Range | Count | Structural Class | Composition Description & Coverage Receipt |
+|---|---|---|---:|---|---|
+| `CM-COMP-0001` | `CM-WV-0001` | `i0001`–`i0004` | 4 | `COVER` / `FRONT_MATTER` | Front color cover (`i0001`), digital fiction notice (`i0002`), inner monochrome title plate (`i0003`), and `CONTENTS` (`i0004`). `4/4` inspected (`MediaResolution: "high"` + `2x` crops `i0003`, `i0004`). |
+| `CM-COMP-0002` | `CM-WV-0001` | `i0005`–`i0189` (excl. inter-chapter spacers) | 179 | `MAIN_NARRATIVE` | Chapters 1–7 (`178` story pages + `1` intra-chapter decorative spacer `i0008`), containing four true double-page art spreads (`i0006`–`i0007`, `i0048`–`i0049`, `i0052`–`i0053`, `i0188`–`i0189`). `179/179` inspected sequentially RTL with 4 prospective freezes. |
+| `CM-COMP-0003` | `CM-WV-0001` | `i0060`, `i0086`, `i0110`, `i0130`, `i0150`, `i0170`, `i0190` | 7 | `BLANK_SPACER` | Seven inter-chapter decorative Pochita vignette spacers with scattered `Chain saw man` lettering (`NO_MATERIAL_ADDITION`). `7/7` inspected. |
+| `CM-COMP-0004` | `CM-WV-0001` | `i0191`, `i0197` | 2 | `BONUS_OMAKE` / `AUTHOR_STATEMENT` + `COVER` | Segregated in-volume extras inspected strictly post-`CM-FREEZE-V01-EXIT`: 8-panel domestic gag strip (`i0191`) and spine/jacket flaps with author comment 「チェンソー大好き！」 (“I love chainsaws!”) (`i0197`). `2/2` inspected (+ `2x` crops). |
+| `CM-COMP-0005` | `CM-WV-0001` | `i0192`–`i0193` | 2 | `ADVERTISEMENT` (`EXCLUDED`) | Unrelated March 2019 Jump Comics publisher advertisements physically quarantined out of `active_frontier/V01`. `0/2` inspected (`EXCLUDED`). |
+| `CM-COMP-0006` | `CM-WV-0001` | `i0194`–`i0196`, `i0198`–`i0199` | 5 | `COLOPHON` / `BLANK_SPACER` / `COVER` | Editorial/design credits (`i0194`), JC DIGITAL colophon (`i0195`), JC DIGITAL endplate (`i0196`), and pastel neon-green inner cover board wraparound (`i0198`–`i0199`). `5/5` inspected. |
+
+### `CM-JP-V01` Mapped Page-Range Receipts (`CM-PG-0001`–`CM-PG-0016`)
+
+| Page-Range ID | Witness | Spine Span | Visible Folio Formula | Chapter / Unit | Admitted Status | Material Disposition | Full Reading |
+|---|---|---|---|---|---|---|---|
+| `CM-PG-0001` | `CM-WV-0001` | `i0001` | unnumbered | Front Cover | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` | [V01 reading](readings/CM_JP_V01_READING.md) |
+| `CM-PG-0002` | `CM-WV-0001` | `i0002` | unnumbered | Digital Notice | `ADMITTED_INSPECTED` | `NO_MATERIAL_ADDITION` | [V01 reading](readings/CM_JP_V01_READING.md) |
+| `CM-PG-0003` | `CM-WV-0001` | `i0003`–`i0004` | unnumbered | Inner Title Plate & `CONTENTS` | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` | [V01 reading](readings/CM_JP_V01_READING.md) |
+| `CM-PG-0004` | `CM-WV-0001` | `i0005`–`i0059` | `p.visible = iNNNN` (`i0008` decorative spacer) | Ch. 1 「犬とチェンソー」 (“Dog and Chainsaw”) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` (`i0008` `NO_MATERIAL_ADDITION`) | [V01 reading](readings/CM_JP_V01_READING.md) |
+| `CM-PG-0005` | `CM-WV-0001` | `i0060` | unnumbered | Ch. 1–2 Spacer | `ADMITTED_INSPECTED` | `NO_MATERIAL_ADDITION` | [V01 reading](readings/CM_JP_V01_READING.md) |
+| `CM-PG-0006` | `CM-WV-0001` | `i0061`–`i0085` | `p.visible = iNNNN` | Ch. 2 「ポチタの行方」 (“Pochita's Whereabouts”) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` | [V01 reading](readings/CM_JP_V01_READING.md) |
+| `CM-PG-0007` | `CM-WV-0001` | `i0086` | unnumbered | Ch. 2–3 Spacer | `ADMITTED_INSPECTED` | `NO_MATERIAL_ADDITION` | [V01 reading](readings/CM_JP_V01_READING.md) |
+| `CM-PG-0008` | `CM-WV-0001` | `i0087`–`i0109` | `p.visible = iNNNN` | Ch. 3 「東京到着」 (“Arrival in Tokyo”) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` | [V01 reading](readings/CM_JP_V01_READING.md) |
+| `CM-PG-0009` | `CM-WV-0001` | `i0110` | unnumbered | Ch. 3–4 Spacer | `ADMITTED_INSPECTED` | `NO_MATERIAL_ADDITION` | [V01 reading](readings/CM_JP_V01_READING.md) |
+| `CM-PG-0010` | `CM-WV-0001` | `i0111`–`i0129` | `p.visible = iNNNN` | Ch. 4 「力(パワー)」 (“Power”) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` | [V01 reading](readings/CM_JP_V01_READING.md) |
+| `CM-PG-0011` | `CM-WV-0001` | `i0130` | unnumbered | Ch. 4–5 Spacer | `ADMITTED_INSPECTED` | `NO_MATERIAL_ADDITION` | [V01 reading](readings/CM_JP_V01_READING.md) |
+| `CM-PG-0012` | `CM-WV-0001` | `i0131`–`i0149` | `p.visible = iNNNN` | Ch. 5 「胸を揉む方法」 (“A Way to Grope Breasts”) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` | [V01 reading](readings/CM_JP_V01_READING.md) |
+| `CM-PG-0013` | `CM-WV-0001` | `i0150` | unnumbered | Ch. 5–6 Spacer | `ADMITTED_INSPECTED` | `NO_MATERIAL_ADDITION` | [V01 reading](readings/CM_JP_V01_READING.md) |
+| `CM-PG-0014` | `CM-WV-0001` | `i0151`–`i0169` | `p.visible = iNNNN` | Ch. 6 「使役」 (“Servitude”) | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` | [V01 reading](readings/CM_JP_V01_READING.md) |
+| `CM-PG-0015` | `CM-WV-0001` | `i0170`–`i0190` | `p.visible = iNNNN` (`i0170`, `i0190` spacers) | Ch. 6–7 Spacer, Ch. 7 「ニャーコの行方」 (“Nyāko's Whereabouts”), Ch. 7 End Spacer | `ADMITTED_INSPECTED` | `REVIEWED_MATERIAL` (`i0170`, `i0190` `NO_MATERIAL_ADDITION`) | [V01 reading](readings/CM_JP_V01_READING.md) |
+| `CM-PG-0016` | `CM-WV-0001` | `i0191`, `i0194`–`i0199` (`i0192`–`i0193` `EXCLUDED`) | unnumbered | Bonus Omake, Colophon, Jacket Flaps & Inner Boards | `ADMITTED_INSPECTED` (post-freeze) / `EXCLUDED` (`i0192`–`i0193`) | `REVIEWED_MATERIAL` (`i0191`, `i0194`–`i0195`, `i0197`); `NO_MATERIAL_ADDITION` (`i0196`, `i0198`–`i0199`); `EXCLUDED` (`i0192`–`i0193`) | [V01 reading](readings/CM_JP_V01_READING.md) |
+
+### Source Discrepancies (`CM-SD`)
+
+| Discrepancy ID | Locator | Classification | Verified Detail & Resolution |
+|---|---|---|---|
+| `CM-SD-0001` | `CM-JP-V01 / Ch.6 / i0151` & `i0153` | `BIBLIOGRAPHIC_EDITORIAL_ARTIFACT` | Chapter title slug 「[第(だい)6話(わ)] 使役(しえき)」 (“[Episode 6] Servitude”) is printed twice—inside `i0151 / panel 3` and again in the upper-left margin of `i0153`. Logged neutrally as a print/tankōbon layout artifact with zero narrative divergence. |

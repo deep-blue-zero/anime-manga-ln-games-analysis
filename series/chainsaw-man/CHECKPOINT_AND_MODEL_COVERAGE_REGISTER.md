@@ -2,14 +2,14 @@
 title: "Chainsaw Man — Checkpoint and Model Coverage Register"
 artifact_id: CM_CHECKPOINT_REGISTER
 artifact_type: checkpoint_model_coverage_register
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "C0/C1 gate acceptance, verified capability/topology configuration, and active CM-RUN-20261226-V01-V24 tracking; zero narrative units closed yet"
-source_boundary: "Byte-verified Japanese main manga V01–V24 (CM-WV-0001 to CM-WV-0024); narrative admission opens sequentially at V01"
+authority_scope: "C0/C1 gate acceptance, verified capability/topology configuration, and CM-RUN-20261226-V01-V24 progress through closed V01"
+source_boundary: "Byte-verified Japanese main manga V01–V24 (CM-WV-0001 to CM-WV-0024); V01 admitted and closed; V02–V24 authorized, unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
 ---
@@ -52,7 +52,7 @@ Follow the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALY
 |---|---|---|
 | C0 foundation | **ACCEPTED (2026-12-26, `CM-GR-0001`)** | Independent review confirmed all sixteen initiation duties, synopsis & monograph contracts, topology §4.1 setup, and five operational registers; no rebuild required |
 | C1 admission | **PASSED / OPEN (2026-12-26, `CM-GR-0002`)** | 24 witnesses byte/CRC/spine locked (`CM-WV-0001`–`CM-WV-0024`), `STILL_IMAGE` verified across four isolated `Gemini Neon (XHigh)` subagent contexts, owner `continuous_sequential` authorization `V01`–`V24` recorded (`CM-RUN-20261226-V01-V24`), `SEQUENTIAL_ANALYSIS_LOCK = OPEN` |
-| C2 sequential | IN_PROGRESS (0/24 closed; next `V01`) | Full inspected page/reading transactions (`V01`–`V24`) |
+| C2 sequential | IN_PROGRESS (1/24 closed; committed high-water mark `V01`; next `V02`) | Full inspected page/reading transactions (`V01`–`V24`) |
 | C3 longitudinal | NOT_STARTED (cadence `<= 4` volumes, shortened on evidence triggers) | State/knowledge/relationship/causal/form reconciliation (`checkpoints/CM_CPnn.md`) |
 | C4 claims | NOT_STARTED | Retrieval, counterreadings and propagated revisions |
 | C5 role readiness | NOT_STARTED | Context and specialist gap audit (`CM-RG` / `CM-MC`) |
@@ -75,7 +75,7 @@ Follow the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALY
 |---|---|---|
 | CM-DEP-A001 | `CM-SG-001` resolved (2026-12-26); `CM-SG-002` progressive at frontier | PARTIALLY_RESOLVED / OPEN_AT_FRONTIER; immutable byte/spine locks verified for `V01`–`V24`, while chapter/component/readability verification remains mandatory per volume |
 | CM-DEP-A002 | `CM-SG-003` bounded for `V01`–`V24`; `CM-SG-004` retained exclusion | BOUNDED; numeric order `V01`–`V24` verified with zero arc/ending assumption; adaptations/translations/other works excluded |
-| CM-DEP-A003 | No narrative/ordinary/relational/voice coverage yet (`0/24` volumes) | OPEN; monographs, specialists and models require staged evidence/readiness as `V01`–`V24` close |
+| CM-DEP-A003 | Narrative/ordinary/relational/voice coverage active (`1/24` volumes closed: `V01`) | IN_PROGRESS; staged evidence accumulating toward first longitudinal checkpoint (`CM_CP01`, at or before `V04`) |
 
 Append actual outcomes with their source boundary; never fabricate hashes, review, model settings or authorization. Preserve earlier holds when resolved. Git/workflow receipts own volatile publication information.
 
@@ -83,3 +83,31 @@ Append actual outcomes with their source boundary; never fabricate hashes, revie
 |---|---|---|---|
 | CM-INT-H001 | 2026-11-07 | Initialized transaction, coverage, dependency, handoff and gate schemas | CLOSED bootstrap; no source or model work begun |
 | CM-INT-H002 | 2026-12-26 | Passed C0 foundation review (`CM-GR-0001`) and C1 witness/capability/authorization gate (`CM-GR-0002`) | Opened `SEQUENTIAL_ANALYSIS_LOCK = OPEN` for `CM-RUN-20261226-V01-V24` (`V01`–`V24` `continuous_sequential`, high-water mark `NONE`, next `V01`) |
+| CM-INT-H003 | 2026-12-26 | Closed atomic sequential volume transaction `CM-TX-0001` (`CM-JP-V01` / `CM-WV-0001`) | Accepted [V01 reading](readings/CM_JP_V01_READING.md), synchronized all 5 registers (`CM-SH-003`, `CM-ST-H002`, `CM-VH-002`, `CM-EH-002`), advanced high-water mark to `V01`, next `V02` |
+
+## Sequential Volume Transactions (`CM-TX`)
+
+### `CM-TX-0001` — `CM-JP-V01` (`CM-WV-0001`) Atomic Closeout (2026-12-26)
+
+- **Authorization & Boundary:** `CM-RUN-20261226-V01-V24` (`continuous_sequential`, `V01`–`V24`), entering high-water mark `NONE` → exiting high-water mark **`V01`** (`next_permitted_operation: V02`).
+- **Witness & Coverage Receipt:** `CM-WV-0001` (`チェンソーマン 1`, SHA-256 `f2bc9f2da936ec787ec79c64032376417a0e631c036c592f0fa496ee1498ddd8`, `41,390,984` B, `199` spine occurrences, `p.visible = iNNNN`). `197/197` (`100%`) admitted occurrences inspected directly (`STILL_IMAGE`, `MediaResolution: "high"` + `46` `2x` lossless PNG crops); `i0192`–`i0193` unrelated March 2019 Jump Comics ads physically quarantined as `EXCLUDED`; `i0191` (`BONUS_OMAKE`) and `i0197` (`AUTHOR_STATEMENT` + `COVER`) inspected strictly after `CM-FREEZE-V01-EXIT` (`i0189`). Four sequential intra-volume freezes preserved (`CM-FREEZE-V01-CH1` `i0059`, `CH3` `i0109`, `CH5` `i0149`, `EXIT` `i0189`); `PRETRAINING_FAMILIARITY_QUARANTINED` disclosed.
+- **Canonical Output & Synchronized Five-Register Deltas:**
+  - Full Reading: [readings/CM_JP_V01_READING.md](readings/CM_JP_V01_READING.md) (`v1.0`, `artifact_type: deep_reading`, `110,175` chars)
+  - `SOURCE_AND_PAGE_REGISTER.md` (`v1.2`): `CM-WV-0001` → `ADMITTED` / `ACCEPTED_AT_BOUNDARY`, `CM-COMP-0001`–`0006`, `CM-PG-0001`–`0016`, `CM-SD-0001`, `CM-SH-003`
+  - `STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md` (`v1.1`): `CM-S-0001`–`0018`, `CM-K-0001`–`0009`, `CM-A-0001`–`0007`, `CM-REL-0001`–`0018` (`9` paired dyads), `CM-O-0001`–`0008`, `CM-I-0001`–`0007`, `CM-ST-H002`
+  - `VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md` (`v1.1`): `CM-V-0001`–`0008`, `CM-L-0001`–`0007`, `CM-F-0001`–`0004`, `CM-X-0001`–`0006`, `CM-VD-0001`–`0005`, `CM-VH-002`
+  - `EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md` (`v1.1`): `CM-E-0001`–`0012`, `CM-C-0001.v1`–`0010.v1`, `CM-D-0001`–`0003`, `CM-FC-0001`–`0004`, `CM-EH-002`
+  - `CHECKPOINT_AND_MODEL_COVERAGE_REGISTER.md` (`v1.3`): `CM-TX-0001`, `CM-INT-H003`
+- **Multi-Agent Participation & Independent Contexts (Requested `Gemini Neon (XHigh)`; subagent preamble `EFFORT LEVEL: 1.00`; model ID unexposed to subagents):**
+  1. *Quarantined Source Custodian* (non-narrative structural/component map across `i0001`–`i0199`).
+  2. *Principal Manga Reader* (Turn 1 `197/197` RTL inspection & draft + Turn 2 direct pixel reinspection of `24` contested `2x` crops and full cross-agent reconciliation).
+  3. *Independent Specialist Lane A — Character/State/Ordinary-Life/Relationships* (unanchored pre-draft full V01 inspection; supplied disposition-vs-scarcity tests, full budget arithmetic, ordinary-life controls, negative-evidence denominators, and independent dyads).
+  4. *Independent Specialist Lane B — Visual Form/Page Grammar/RTL Spreads/SFX/Rendering* (unanchored pre-draft inspection of `95` spreads + `26` `2x` crops; supplied 3-tier memory-coding system, `i0138`–`i0139` zero-SFX locked cut, `i0177` 3-step gray-to-black fade, tripartite chapter closings, `i0154` scale inversion, iris geometry, and `CM-VD-0001`–`0005` readability debts).
+  5. *Independent Specialist Lane C — Japanese Language/§15.2 Name Evidence/Institutional Mechanics* (unanchored pre-draft inspection of `i0001`–`i0199` + `23` `2x` crops; supplied complete §15.2 name/ruby registry, Power solitude archaic-register proof `i0175`–`i0177`, Aki's `だらだら生きたいだけ` distortion `i0158`, `契約` vs. `約束` distinction `i0172`, and 10 preserved translation ambiguities).
+  6. *Independent Source-First Critical Reviewer* (Turn 1 unanchored pre-draft inspection of `100%` of main narrative + `24` `2x` crops locking 25 control anchors; Turn 2 adversarial challenge + `18` additional `2x` crop reinspections issuing `REMEDIATE_BEFORE_ACCEPTANCE` with 10 numbered findings).
+- **Adjudication & Remediation Summary (Principal Turn 2 + Integrator Verification):**
+  - *Findings 1–3 (`CRITICAL_HOLD`):* `ADOPTED_REMEDIATED` — emitted raw `---` YAML (`title:`, `artifact_id: CM_JP_V01_READING`), stripped transport wrappers, normalized all register IDs to initialized `CM-*` prefixes (with integrator verification ensuring `CM-F` = rendering shifts and `CM-X` = recurrences), purged unattested `"Sixteen-ish"` age leak from §2 Synopsis, and supplied immediate parenthetical English translations for every direct Japanese quotation (`0` warnings on deterministic verifier).
+  - *Findings 4–8 (`MAJOR_REVISION`):* `ADOPTED_REMEDIATED` — corrected pixel-verified SFX (`i0044` `ザヴン`, `i0048`–`i0049` `ギギギ` + `ギガ`/`ギャガ` over `あああああ`, `i0187` `イイイイ`), removed §10.3 scratchpad phrase, restored exact verbatim kana sizing (`え` vs. `ぇ`), `ある程度の理不尽なら` (`i0132`), `ベっ` (`i0012`), passbook `-38.040120` (`i0005`), marked numeral `4` in `公安対魔特異4課` explicitly unglossed (`UNATTESTED_IN_V01`), added missing attested/fabricated/hypothetical entities to §5.1, integrated all five Specialist A/B/C clusters, corrected black-gutter bounds (`i0032` bot–`i0035`, `i0175`–`i0177`; `i0178` white), fixed `179` main-narrative occurrence count (`178` story pages excluding `i0008`), and added reciprocal `Power→Bat Devil` and `Makima↔Public Safety Superiors` edges.
+  - *Finding 9 (`MINOR_REFINEMENT`) & Finding 10 (`OBSERVATION_NOTE` Specialist Slip Guardrail):* `ADOPTED_ENFORCED` — replaced `"both boys"` / `"the monster"`, stabilized `"breasts"`, and rejected pixel-falsified specialist slips (`D.O.E` → `D.E.P` `i0116`/`i0121`; `ペっ` → `ベっ` `i0012`; `i0163 / panel 4` → `panel 3`; `i0113 / panel 5` → `panel 6`; `生ぎてる` → `生きてる` `i0055`; `i0017 / panel 6` slumped hanging figure on vertical twisted rope; `デンジ` first attested `i0009 / panel 2` not `i0011`).
+- **§15.6 Bounded Editorial Audit & Locator Retrieval Test:** Sampled Front Matter/Synopsis, Ch. 3–5 middle movements, §5 Name Table, §7 Major Relationships, and §§11–13 Exit. §15.9 third-person academic voice `PASS` (`0` analyst first-person hits); §15.8 parenthetical English glosses `PASS` (`0` unglossed quote warnings); §15.2 name/reading evidence `PASS`; referential classifications verified (`KNOWLEDGE_BOUNDARY_REQUIRED` for Makima `i0054`–`i0083` & `i0155` `一匹`; `SOURCE_REQUIRED_ANONYMITY` for all unnamed figures; `INCORRECT_IDENTITY_OR_ATTRIBUTION` `"Sixteen-ish"` deleted; `UNNECESSARY_GENERICIZATION` replaced; `AMBIGUOUS_REFERENT` unilateral edge symmetrized). Locator spot-check across `24` Turn 2 reinspected `2x` crops + deterministic range/exclusion check: `100% PASS` (`0` errors, `0` warnings).
+- **Completion Decision:** **`ACCEPTED_AT_BOUNDARY`** (`V01` closed atomically; next permitted operation: `V02`).

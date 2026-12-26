@@ -2,16 +2,16 @@
 title: "Chainsaw Man — Evidence, Claim and Counterreading Ledger"
 artifact_id: CM_CLAIM_LEDGER
 artifact_type: evidence_claim_counterreading_ledger
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "INITIAL bootstrap rules and attributed source metadata only; no literary findings"
-source_boundary: "Metadata only: Japanese main manga V01–24; no narrative admitted"
+authority_scope: "Retrieval-tested evidence routes, claims, open disputes, and quarantined exit forecasts through CM-JP-V01"
+source_boundary: "Japanese main manga V01 admitted and closed (CM-JP-V01 / CM-WV-0001); V02–V24 unadmitted"
 created: 2026-11-07
-last_updated: 2026-11-07
+last_updated: 2026-12-26
 ---
 
 # Evidence, claim and counterreading ledger
@@ -44,10 +44,57 @@ Forecasts freeze before source exposure. Exposed tests are RETROSPECTIVE_CONSIST
 
 | Administrative ID | Boundary condition | State | Closure requirement |
 |---|---|---|---|
-| CM-EA-001 | No admitted evidence/claims or tested locators | OPEN | Actual authorized source reading and retrievable full arguments |
-| CM-EA-002 | Prospective versus retrospective state not yet populated | NOT_ASSESSED | Preserve boundary-specific versions from first reading |
-| CM-EA-003 | No predictions/holdouts/evaluation | NOT_STARTED | Genuine freeze and independent assessment or explicit retrospective status |
+| CM-EA-001 | No admitted evidence/claims or tested locators | **POPULATED_THROUGH_V01** (`CM-E-0001`–`0012`, `CM-C-0001.v1`–`0010.v1`, `100%` spot-checked) | Continues sequentially across `V02`–`V24` |
+| CM-EA-002 | Prospective versus retrospective state not yet populated | **ACTIVE_AT_V01** (`4` intra-volume freezes preserved) | Preserve boundary-specific revisions from `V02` onward |
+| CM-EA-003 | No predictions/holdouts/evaluation | **ACTIVE_AT_V01** (`CM-FC-0001`–`0004`, labeled `CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Adjudicate honestly at `V02`+ frontiers without claiming epistemic blindness |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | CM-EH-001 | 2026-11-07 | Initialized evidence, counterreading, dispute and revision schemas | Administrative baseline only |
+| CM-EH-002 | 2026-12-26 | Integrated `CM-JP-V01` (`CM-WV-0001`) accepted reading ([V01 reading](readings/CM_JP_V01_READING.md)) | Added `CM-E-0001`–`0012`, `CM-C-0001.v1`–`0010.v1`, `CM-D-0001`–`0003`, `CM-FC-0001`–`0004` |
+
+## Volume 01 (`CM-JP-V01` / `CM-WV-0001`) Evidence, Claims, Disputes & Forecasts
+
+### Retrieval-Tested Evidence Routes (`CM-E-0001`–`CM-E-0012`)
+
+| Evidence ID | Witness & Locators (`v1.0` Map) | Lane & Verification | Core Anchored Evidence |
+|---|---|---|---|
+| `CM-E-0001` | `CM-WV-0001` / Ch.1 / `i0005`, `i0009`–`i0010` | `STILL_IMAGE` + `2x` crop (`RETRIEVED_VERIFIED`) | Passbook `-38.040120` vs. spoken `3804万円`; organ sales; black-market payout deductions `400k → 170k → 70k → 1,800` yen. |
+| `CM-E-0002` | `CM-WV-0001` / Ch.1 / `i0012` | `STILL_IMAGE` + `2x` crop (`RETRIEVED_VERIFIED`) | Cigarette mime (`ゴクン`) vs. unobserved spit (`ベっ`, `panel 6`) proving tactical compliance under lethal coercion. |
+| `CM-E-0003` | `CM-WV-0001` / Ch.1 / `i0015`–`i0019` | `STILL_IMAGE` + `2x` crop (`RETRIEVED_VERIFIED`) | Father's reported hanging (`首吊り`, silent hanging-rope flash `i0017 / panel 6`) and initial Denji–Pochita blood `契約`. |
+| `CM-E-0004` | `CM-WV-0001` / Ch.1 / `i0032`–`i0041` | `STILL_IMAGE` + `2x` crop (`RETRIEVED_VERIFIED`) | Pochita heart-fusion dream-contract (`私` pronoun, `i0039`–`i0040`), regenerated right eye (`i0040`), and chest starter cord (`i0041`). |
+| `CM-E-0005` | `CM-WV-0001` / Ch.1–2 / `i0055`–`i0059`, `i0066`–`i0067`, `i0080`–`i0085` | `STILL_IMAGE` + `2x` crop (`RETRIEVED_VERIFIED`) | Unnamed recruitment (`飼われる`), `公安(ウチ)` euthanasia threat (`i0067`), olfactory verification of Pochita (`i0081`), unnamed condition (`i0080`), and `マキマ` name reveal (`i0084`). |
+| `CM-E-0006` | `CM-WV-0001` / Ch.2 / `i0072`–`i0079` | `STILL_IMAGE` + `2x` crop (`RETRIEVED_VERIFIED`) | Muscle Devil empathy dilemma (`i0072`), teeth-pulled cord (`i0076`), rescued child wrapped in coat (`i0078`), and self-cutting anemia (`i0079`). |
+| `CM-E-0007` | `CM-WV-0001` / Ch.3 / `i0094`–`i0109` | `STILL_IMAGE` + `2x` crop (`RETRIEVED_VERIFIED`) | Alley beating, cigarette-extinguishing spit (`i0097`), groin kicks (`i0098`–`i0099`), `命の恩人` (`i0108`), `悪魔として処分されます` (`i0106`), and `マキマさんって悪い人なの？` (`i0107`). |
+| `CM-E-0008` | `CM-WV-0001` / Ch.4 / `i0112`–`i0126` | `STILL_IMAGE` + `2x` crop (`RETRIEVED_VERIFIED`) | Domestic abundance, Higashi-Nerima `魔人` definition (`i0113 / panel 6`, `i0115`), Aki's murdered family (`i0119`), `D.E.P` magazine salvage (`i0121`), hedonic flatness (`i0123`), and breast goal (`i0126`). |
+| `CM-E-0009` | `CM-WV-0001` / Ch.5 / `i0128`–`i0149` | `STILL_IMAGE` + `2x` crop (`RETRIEVED_VERIFIED`) | Power's debut, `公安対魔特異4課` (`4` unglossed, `i0133`), Nerima `業務妨害` breach (`i0138`–`i0141`), Makima's `静かにできる？` freeze (`i0144`), and Nyāko-for-breasts bargain (`i0147`). |
+| `CM-E-0010` | `CM-WV-0001` / Ch.6 / `i0151`–`i0158` | `STILL_IMAGE` + `2x` crop (`RETRIEVED_VERIFIED`) | `17:00` pass (`i0151`), boardroom Cold War/Soviet briefing & canine mandate (`i0154`–`i0155`), fear-name devil law (`i0156`–`i0157`), and Aki's `だらだら生きたいだけ` distortion (`i0158`). |
+| `CM-E-0011` | `CM-WV-0001` / Ch.6–7 / `i0160`–`i0181` | `STILL_IMAGE` + `2x` crop (`RETRIEVED_VERIFIED`) | Power's `設定` slip (`i0160`), downcast doorway pause (`i0163 / panel 3`), Bat Devil healing & blood disgust (`i0166`–`i0167`), broken `約束` (`i0172`–`i0174`), feral flashback (`i0175`–`i0178`), and grief empathy (`i0179`–`i0180`). |
+| `CM-E-0012` | `CM-WV-0001` / Ch.7 / `i0184`–`i0189` | `STILL_IMAGE` + `2x` crop (`RETRIEVED_VERIFIED`) | Denji drinking Bat Devil blood aloud for boobs (`i0184`), airy white-gutter Pochita memory & silent empathy (`i0186`), `イイイイ` fist eruption (`i0187`), and borderless aerial climax (`i0188`–`i0189`). |
+
+### Claims Ledger (`CM-C-0001.v1`–`CM-C-0010.v1`)
+
+| Claim ID | Warrant / Confidence | Boundary | Proposition, Support, Counterevidence & Rival | Full Argument |
+|---|---|---|---|---|
+| `CM-C-0001.v1` | `INFERENCE` / `HIGH` | `V01` | Denji's outward docility is tactical survivalism calibrated to extreme deprivation (`CM-E-0001`, `CM-E-0002`, `CM-E-0007`, `CM-E-0011`). *Rival:* conditioned compliance upgraded by better sensory bribes. | [V01 reading §3, §12](readings/CM_JP_V01_READING.md) |
+| `CM-C-0002.v1` | `INFERENCE` / `HIGH` | `V01` | Beneath crude material/sexual appetites, Denji shows unrewarded Pochita-anchored empathy (`CM-E-0006`, `CM-E-0007`, `CM-E-0008`, `CM-E-0012`). *Rival:* empathy surfaces only alongside self-interest (`CM-D-0002`). | [V01 reading §4, §12](readings/CM_JP_V01_READING.md) |
+| `CM-C-0003.v1` | `INFERENCE` / `HIGH` | `V01` | Reaching scarcity-forged security triggers hedonic flatness (`i0123`), making Denji's breast goal a structural substitute for conviction (`CM-E-0008`). *Rival:* ordinary adolescent fixation without existential crisis. | [V01 reading §4, §12](readings/CM_JP_V01_READING.md) |
+| `CM-C-0004.v1` | `OBSERVATION` / `HIGH` | `V01` | Denji is neither ordinary human nor Fiend (`魔人`): unnamed dual-scent state (`i0080`–`i0081`), self-bleeding anemia (`i0079`), devil-blood combat recovery (`i0184`), foul-tasting yet healing blood (`i0166`–`i0167`). | [V01 reading §5, §8](readings/CM_JP_V01_READING.md) |
+| `CM-C-0005.v1` | `INFERENCE` / `HIGH` | `V01` | Makima manages Denji via calibrated threat/reward oscillation (`CM-E-0005`, `CM-E-0007`) while answering to state superiors enforcing canine-instrument doctrine (`CM-E-0010`). *Rival:* pragmatic institutional realism (`CM-D-0001`). | [V01 reading §7, §11](readings/CM_JP_V01_READING.md) |
+| `CM-C-0006.v1` | `OBSERVATION` / `HIGH` | `V01` | Zero Makima interiority appears across `179` main-narrative chapter occurrences (`178` story pages), leaving her motives, ontology, and combat capacities undetermined at `V01` exit. | [V01 reading §5, §6](readings/CM_JP_V01_READING.md) |
+| `CM-C-0007.v1` | `INFERENCE` / `HIGH` | `V01` | Hayakawa Aki merges genuine bereavement trauma (`i0096`, `i0119`) and jealous/indebted devotion to Makima (`i0102`, `i0108`) with domestic restraint (`i0112`–`i0113`), civic police solidarity (`i0119`), and candid dissent (`i0156`, `i0158`). | [V01 reading §5, §7](readings/CM_JP_V01_READING.md) |
+| `CM-C-0008.v1` | `INFERENCE` / `HIGH` | `V01` | Power's Ch. 5–6 deception stems from Bat Devil hostage coercion over Nyāko (`CM-E-0011`); her wilderness flashback proves authentic archaic solitude speech and genuine predator-to-companion transformation (`i0175`–`i0180`). | [V01 reading §4, §9](readings/CM_JP_V01_READING.md) |
+| `CM-C-0009.v1` | `OBSERVATION` / `HIGH` | `V01` | Volume 1 establishes four core mechanics: fear-name power scaling (`i0157`), blood healing (`i0018`, `i0167`), Fiend corpse-possession morphology (`i0115`), and formal `契約` vs. unenforceable `約束` (`i0172`). | [V01 reading §8](readings/CM_JP_V01_READING.md) |
+| `CM-C-0010.v1` | `OBSERVATION` / `HIGH` | `V01` | `公安対魔特異4課` (numeral `4` unglossed) operates as a police-resented probationary experiment inside a jurisdictionally regulated hunter market (`業務妨害`, `i0141`) and Cold War geopolitical frame (`ソ連`, `i0154`). | [V01 reading §8](readings/CM_JP_V01_READING.md) |
+
+### Open Disputes (`CM-D-0001`–`CM-D-0003`) & Frozen Exit Forecasts (`CM-FC-0001`–`CM-FC-0004`)
+
+| ID | Type | Boundary / Tag | Summary & Resolution Criteria |
+|---|---|---|---|
+| `CM-D-0001` | Dispute (`OPEN`) | `V01` (`missing evidence`) | Makima's warmth toward Denji: pure instrumental conditioning vs. non-zero possessive pet-fondness (`i0057`, `i0067`, `i0155`, `i0158`). |
+| `CM-D-0002` | Dispute (`OPEN`) | `V01` (`interpretation`) | Denji's Ch. 7 rescue launch: dual-layered empathy (`i0186`) vs. appetite-first pursuit (`i0184`). |
+| `CM-D-0003` | Dispute (`OPEN`) | `V01` (`missing evidence`) | Referent of Makima's 「期待に応えられそうなのが一匹」 (“one capable of meeting expectations”, `i0155`): Aki, Power, or unseen Division 4 member. |
+| `CM-FC-0001` | Forecast (`OPEN`) | `CM-FREEZE-V01-EXIT` (`CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Chainsaw-Denji defeats Bat Devil and extracts caged Nyāko & Power alive, shifting their dynamic toward uneasy camaraderie and testing Power's bargain (`i0147`). |
+| `CM-FC-0002` | Forecast (`OPEN`) | `CM-FREEZE-V01-EXIT` (`CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Mid-combat devil-blood drinking recurs against anemia (`i0079`, `i0184`), while exceeding Power's `17:00` pass draws direct Makima/Public Safety scrutiny (`i0106`, `i0151`, `i0157`). |
+| `CM-FC-0003` | Forecast (`OPEN`) | `CM-FREEZE-V01-EXIT` (`CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Achieving transactional breast-groping with Power yields hedonic disillusionment echoing `i0123`, pushing Denji toward deeper reciprocal intimacy (`i0021`). |
+| `CM-FC-0004` | Forecast (`OPEN`) | `CM-FREEZE-V01-EXIT` (`CONTAMINATED_PROSPECTIVE_QUARANTINED`) | The unspecified U.S. incident (`米国の件`), rumored Soviet devil weaponization (`ソ連`), and boardroom oversight over Makima escalate into major structural drivers (`i0154`–`i0155`). |
