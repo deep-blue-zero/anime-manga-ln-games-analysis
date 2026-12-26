@@ -3,24 +3,47 @@ title: "A Certain Dark Side ITEM — Source register"
 artifact_id: ITEM_SOURCE_REGISTER
 artifact_type: source_register
 series: a-certain-dark-side-item
-version: "1.0"
+version: "2.0"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-authority_generation: ITEM-INITIAL
+authority_generation: ITEM-LN-01
 authority_scope: "Metadata provenance, witness roles and activation boundaries only"
-source_boundary: "Japanese strelka Dengeki Comics NEXT manga V01–V02 metadata only; no admitted narrative"
+source_boundary: "Japanese Dengeki Bunko LN V01–V07 inventory only at initialization. Admission follows the current map."
 canonical_home: series/a-certain-dark-side-item/ITEM_SOURCE_REGISTER.md
 created: 2026-11-15
-last_updated: 2026-11-15
+last_updated: 2026-12-26
+evidence_basis: "badbe04d7bd8d6c64842d0b71e5347a05407e094 / ITEM-LN-01 reconnaissance"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 ---
 
 # Source register
 
+## Japanese LN inventory and authority
+
+Run ITEM-LN-20261226 fixes seven main-series Japanese EPUB witnesses, ITEM-LN-JP-Vnn-W01. V01 has no printed numeral in its title. V02–V07 carry matching parenthesized numerals. A Certain Dark Side ITEM is the project routing label. The V01 colophon (paragraphs 1–6) supplies とある暗部の少女共棲, with 暗部 read あんぶ and 少女共棲 read アイテム, and 鎌池和馬 (かまちかずま, credited as Kazuma Kamachi). All seven OPFs identify Japanese, KADOKAWA and the three creators including ニリツ and はいむらきよたか. Dates below use digital colophons. The binding record retains all SHA-256 values privately.
+
+| Unit | Issued / version | Spine | Prologue / chapters 1–4 / epilogue | Afterword | Following numbered members | Raster assets incl. glyphs |
+| --- | --- | ---: | --- | ---: | --- | ---: |
+| V01 | 2023-03-10 / 001 | 30 | 02 / 05 07 08 10 / 11 | 13 | 14–17 | 20 |
+| V02 | 2023-08-10 / 001 | 29 | 02 / 04 06 08 10 / 11 | 12 | 13–16 | 19 |
+| V03 | 2024-06-07 / 001 | 28 | 02 / 04 05 06 08 / 10 | 11 | 12–15 | 18 |
+| V04 | 2025-03-07 / 002 | 26 | 02 / 03 05 06 08 / 09 | 10 | 11–13 | 18 |
+| V05 | 2025-09-10 / 001 | 28 | 02 / 03 04 05 07 / 10 | 11 | 12–15 | 18 |
+| V06 | 2026-02-10 / 001 | 24 | 02 / 03 04 06 08 / 09 | 10 | 11 | 16 |
+| V07 | 2026-10-09 / 001 | 28 | 02 / 04 06 08 10 / 12 | 13 | 14–15 | 17 |
+
+The two-digit numbers resolve to p-NNN.xhtml with zero padding. Include 01 and intervening leaves in order, even short transitions, standalone images and material between the epilogue and commentary. Each volume begins with cover, four front illustration members, title, caution and contents. Treat the last five unnumbered members (back matter, full cover, two colophons and retailer page) as apparatus. Defer revealing illustrations to the end of the prose pass, then inspect relevant art with occurrence and composition recorded. Exclude advertisements, previews, retail links and unrelated works. Afterwords are creator commentary only. Hold postscript candidates separately until the volume reaches them. Admit genuine in-edition supplemental fiction in placement order after the main prospective freeze, record its story time separately and quarantine ambiguous or forward-looking matter. Account for every spine occurrence at close, including repeated, excluded, skipped and unreadable images. Group contiguous items only if their dispositions agree. No separate retailer acquisition or new volume enters this grant.
+
+At initialization all seven matched the independent file inventory. ZIP CRC, unique members, container, manifest availability, XML and spine resolution, raster decoding and paragraph/base-text agreement passed. No identical substantial numbered text members were found. These checks establish package integrity within the observed witnesses, not equivalence to print or full narrative coverage. V07 is a reconstructed digital witness. Its current archive and reading copy agree byte for byte, including all members. An older checksum differs for unknown reasons. Bind only the present revision and flag any uncertain typography or missing content. Recheck each digest at packet creation.
+
+Exclude the manga, translations, anime, Index, Railgun, Accelerator, Astral Buddy, Mental Out, all other franchise evidence and external reference material. No inference crosses these boundaries.
+
 ## Reconnaissance and authority
+
+**Historical manga inventory only.** The following 2026-11-15 record describes the retired plan. All exclusions and pending checks in this historical block concern that plan only. Its two slots remain excluded and have no LN equivalents.
 
 The printed and electronic product identities below credit strelka for manga art, 鎌池和馬 (Kazuma Kamachi) for the original work, and はいむらきよたか and ニリツ for character design. Those credits and the Dengeki Comics NEXT imprint distinguish this collected manga from the Dengeki Bunko prose version. The publisher's premise is used only to design questions. Source admission excludes the underlying novel, separately serialized chapters unless specifically authorized, translations, anime, prose/retailer extras, and other franchise works including Accelerator, Mental Out, Railgun and Astral Buddy. A real text/art difference across witnesses would be a separate edition/adaptation question; no continuity crosswalk has been established.
 
@@ -37,10 +60,8 @@ All entries are available by metadata only: actual source-byte verification, nar
 
 ## First-start source and locator gate
 
-Independently verify the selected EPUB bytes, Japanese title and strelka credits, then test transport at actual package size and render pages into a private bounded inspection route. Validate reading direction, spine occurrence, page pairing (including genuine or split digital spreads), chapter and apparatus classification, color/crop and small lettering clarity, and exception handling for duplicates/missing pages. Compare a stable test locator to the visible page and panel; test the actual independent participants’ ability to perceive page images and confirm diagnostic Japanese lettering. Avoid exposing covers/preview/omake pages that disclose events outside the active frontier. The same-title novel or an OCR parse is no substitute when the still-image route fails. Any access route that only lists resources remains unverified for this manga.
-
-Record the exact planned scope, verified transport/processing/inspection, and independently recoverable private binding from slot to immutable file digest and extraction/render version. If bytes change, use a new witness revision. Confirm permitted witness access and required inspection capability in each assigned context. A required gap, changed hash, unresolved edition/layout question, or failed inspection capability blocks the affected unit; never fill a gap from an adaptation, preview, summary or translation. The still-closed entrypoint defines the separate first-start run and role-configuration gates.
+The former manga page inspection gate is retired with that plan. The novel gate uses the table above, original Japanese XHTML and stills, the [method](ITEM_ANALYTICAL_METHOD.md) and the [current map](CURRENT_STATE_AND_CORPUS_MAP.md). The 2026-12-26 verification used V01 colophon body paragraphs 1–3 and its percent glyph asset in separate contexts. The colophon and glyph were separate tests. Keep witness hashes, raw source and extraction details outside Git.
 
 ## Publisher identity references
 
-KADOKAWA, Dengeki Comics NEXT manga [V01](https://www.kadokawa.co.jp/product/322402001259/) and [V02](https://www.kadokawa.co.jp/product/322412000898/). Dengeki Bunko: [original prose work listing](https://dengekibunko.jp/product/index/322211000055.html), for medium exclusion only.
+KADOKAWA, Dengeki Comics NEXT manga [V01](https://www.kadokawa.co.jp/product/322402001259/) and [V02](https://www.kadokawa.co.jp/product/322412000898/). Dengeki Bunko: [original prose work listing](https://dengekibunko.jp/product/index/322211000055.html), retained as a historical medium discriminator only.
