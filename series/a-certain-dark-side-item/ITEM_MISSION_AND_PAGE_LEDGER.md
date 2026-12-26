@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.2"
+version: "2.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -131,3 +131,12 @@ DEFERRED_EVIDENCE beyond those decisions, including the remaining Q01 deferrals.
 - Kanō and Azumi aid or prompt another child. Sarari's alleged history is supplied by the killer. Harusawa and the senior shop worker confront one escalating dispute. Muraki is a broadcast reference. Sawaki is used as a decoy. The drivers, dorm supervisor, seller of flowers and other service workers have bounded roles, skills or judgments without a second substantial choice. Look for an independent scene, new attribution or a revealing limit (02.102–126, 02.171–196, 06.10, 06.813–824, 06.841–860, 07.6–57, 08.11–45, 11.9–26, 13.41–44). An invented sponsor supplies no demonstrated person.
 
 **Readiness.** Nineteen portraits pending. Recurrent evidence now supports separate formal work on attribution and address, organizational work on who pays for information, relational work on unsolicited help and comparison of actual failures with capability accounts. Carry these obligations to the next closed milestone. The volume supplies no independent validation of a reconstruction model.
+
+## Errata to closed readings · 2026-12-26
+
+These entries correct the V01 and V02 readings, whose text stays as closed. They rest on what the readings and this ledger already record. No Japanese passage was reopened for them. Later units take the corrected wording as their entering state.
+
+| ID | Wording corrected | Correction, grounds and what stays open |
+| --- | --- | --- |
+| C01.E1 | V01 synopsis, “The four have grounds to doubt their friend's death.” V01 exit, “The team has grounds to reopen a death.” V02 entry, “Four members could doubt the death of an apparent fifth.” | REVISE. The grounds for doubt come from one undated conversation without speaker tags (V01/14.1–27). They belong only to the people taking part in it. The readings do not identify those people or show the doubt being passed on, and K01 records no briefing of the four. Do not credit any named member with the doubt on this evidence. Only the reader learns that the operator is alive (V01/14.28–123) and that Hanano was her disguise (08.251–254). Mugino's question about the caller's intonation is a suspicion without an answer (11.56–64). K01's “mourners” does not say whether it means Frenda and Takitsubo or the parents at the funeral (V01/11.6–31), so it does not show all four accepting the death. OPEN who speaks at V01/14.1–27 and whether anyone else is told. Recheck the Japanese there before a later state relies on either point. |
+| C02.E1 | V02 test C02.5, “Through 06.902 and then 06.1196.” | REVISE the receipt. One row holds two captures, and the stadium identification is disclosed between them (06.1100–1156). The row does not say which wording was frozen at which point. Until the author restates both captures from the original receipt, give no prospective credit for the stadium disclosure and treat the date of the diversion hypothesis as unsettled between the two points. The dispositions in the row stand as retrospective judgments. |
