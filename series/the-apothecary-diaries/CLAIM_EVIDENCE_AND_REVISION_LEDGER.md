@@ -91,7 +91,7 @@ All V01 evidence routes below bind to primary witness **`AP-WV-0001` (`AP-JP-V01
 
 ## Claim versions (`AP-C`)
 
-All `.v1` claims below hold current authority at committed frontier **`AP-JP-V01` (`AP-WV-0001`, epistemic boundary: V01 Japanese prose & 17 audited illustrations only; `V02`–`V16` and `AP-ZH-HANS-V15` unadmitted)**, full argument in [V01 deep reading](readings/AP_JP_V01_READING.md).
+Except `AP-C-0004.v1`, superseded by `AP-C-0004.v2` through `AP-R-0001` below, all `.v1` claims below hold current authority at committed frontier **`AP-JP-V01` (`AP-WV-0001`, epistemic boundary: V01 Japanese prose & 17 audited illustrations only; `V02`–`V16` and `AP-ZH-HANS-V15` unadmitted)**, full argument in [V01 deep reading](readings/AP_JP_V01_READING.md).
 
 | Claim ID | Class & confidence | Proposition | Supporting routes | Counterevidence & limits | Strongest rival & discriminator | Dependencies & obligations |
 |---|---|---|---|---|---|---|
@@ -107,6 +107,12 @@ All `.v1` claims below hold current authority at committed frontier **`AP-JP-V01
 | `AP-C-0010.v1` | `CAUSAL_TECHNICAL` (`HIGH`, verified recurrences) | Empirical trace techniques transfer modularly across cases (Ch. 14 salt-flame → Ch. 25 wine shards; Ch. 11 wall climb → Ch. 26 bound-foot refutation → Ch. 30 experimental climb) while respecting explicit forensic and ethical ceilings. | `AP-E-0010`, `0012`, `0015`, `0017`, `0019`, `0020` | Unverified field-camp plant (`S19`), skipped Ch. 23 tobacco palatability step (`S45 P0123`), and unreadable fingerprint ridges (`S40 P0086`). | *Rival:* Infallible omniscience by Maomao. *Discriminator:* Luomen’s `まあまあ` triage critique (`S45 P0038`–`P0052`) and corpse-touching refusal (`S50 P0089`). | `AP-M-0001`–`0010`. |
 | `AP-C-0011.v1` | `EPISTEMIC_BOUNDARY` (`HIGH`, explicit prose qualifiers) | Four central inferences remain unconfirmed conjectures with live rival mechanisms at V01 close: Ah-Duo’s baby swap, Fuyou’s feigned sleepwalking, Ch. 23 brothel-wide collusion, and assisted suicide vs. silencing homicide for the drowned Food Bureau maid. | `AP-E-0010`, `0017`, `0020`, `0023` | Strong circumstantial alignment motivates each hypothesis without closing evidentiary gaps inside V01. | *Rival:* Treating Maomao’s private hypotheses as settled plot canon. *Discriminator:* Explicit prose qualifiers (`あくまで推測です`, `ばかばかしいくらいの妄想`, `加担していたのかもしれない`). | `AP-D-0002`, `0003`, `0005`, `0006`. |
 | `AP-C-0012.v1` | `MULTIMODAL_PARATEXT` (`HIGH`, 17/17 high-res audit) | Direct audit of all 17 illustrations establishes verifiable visual-vs-prose divergences (`S04-I01`, `S05-I01`, `S13-I01`, `S35-I01`, `S38-I01`, `S47-I01`, `S51-I01`) and requires segregating `S06-I01` marketing labels and `S08-I01` variants from diegetic prose. | `AP-E-0025` | `S23-I01` and `S42-I01` align closely with prose atmosphere and staging. | *Rival:* Treating frontispiece captions or publisher blurbs as equal to narrative text. *Discriminator:* Unmarked arm in `S38-I01` vs. prose `赤い発疹` (`S37 P0069`); missing Gaoshun in `S47-I01` vs. `S46 P0075`. | `AP-COV-0001`–`0003`, `0006`. |
+
+## Claim revisions (`AP-R`)
+
+| Revision ID | Claim transition | Type | New formulation, reason and propagation |
+|---|---|---|---|
+| `AP-R-0001` | `AP-C-0004.v1` → `AP-C-0004.v2` (2026-12-26) | `REVISE` (scope) | **`AP-C-0004.v2`:** as `.v1`, except that the infant whose death the honey reconstruction explains is the child recorded as, and believed by Fengming to be, Ah-Duo’s son. The honey cause stays `HIGH`; the child’s biological identity stays `UNRESOLVED` under `AP-D-0002`. Reason: `.v1` stated the identity without the limit already held in `AP-C-0011.v1`, `AP-D-0002` and [V01 reading §4, Ch. 30](readings/AP_JP_V01_READING.md). No new source evidence. Evidence routes, rival and dependencies are unchanged; the accepted reading is corrected through the [checkpoint-ledger errata](CHECKPOINT_AND_INTEGRATION_LEDGER.md). |
 
 ## Prospective forecasts (`AP-P`)
 
@@ -138,3 +144,4 @@ All five forecasts below were frozen strictly at **`AP-JP-V01` (`AP-TX-0001`, 20
 | AP-CH-001 | 2026-11-07 | Initialized operational schemas and admission/identity gaps | Administrative foundation only; no literary claim promotion |
 | AP-CH-002 | 2026-12-26 | Updated `AP-CA-002` at G1 with verified distinct V15 SHA-256 digests and strict exclusion of `AP-ZH-HANS-V15` | Standing non-conflation guardrail verified prior to V01 admission; zero literary claims admitted yet |
 | AP-CH-003 | 2026-12-26 | `AP-TX-0001` (`AP-JP-V01` / `AP-WV-0001`): Closed `AP-CA-001`; registered `AP-E-0001`–`0025`, canonical claims `AP-C-0001.v1`–`0012.v1`, frozen V02+ forecasts `AP-P-0001`–`0005`, and open disputes `AP-D-0001`–`0006` | Established canonical V01 claim/evidence baseline (`1/16` admitted); cleared by Critical Reviewer Pass B (`ACCEPT_WITH_TARGETED_REPAIRS`, all repairs verified) |
+| AP-CH-004 | 2026-12-26 | Added `AP-R-0001` (`AP-C-0004.v1` → `.v2`) | Infant identity qualified from committed records; no source reinspected |

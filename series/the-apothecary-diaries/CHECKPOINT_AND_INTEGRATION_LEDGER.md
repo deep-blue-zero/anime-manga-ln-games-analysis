@@ -18,7 +18,7 @@ last_updated: 2026-12-26
 
 ## Responsibility
 
-This register prevents source closure, ledger synchronization, synthesis readiness and reconstruction acceptance from collapsing into one “done” state. No analytical checkpoint, run, release or accepted source frontier exists at INITIAL. A bootstrap schema is not an authorization receipt.
+This register prevents source closure, ledger synchronization, synthesis readiness and reconstruction acceptance from collapsing into one “done” state. No analytical checkpoint, run, release or accepted source frontier existed at initialization (2026-11-07); the current gate state and unit transactions are recorded below. A bootstrap schema is not an authorization receipt.
 
 ## Operational schemas
 
@@ -37,7 +37,7 @@ The scope of a no-change finding is explicit. Missing ledger rows, missing image
 
 ## Closeout and preservation
 
-Future closeout accepts the complete reading and synchronized registers atomically. Verify source identity and full-component coverage; retrieve central evidence; inspect strong counterreadings and ordinary-life controls; confirm no prospective leakage; verify the exact allowed next operation. If any mandatory piece is absent, leave the transaction open with a precise owner and resume instruction.
+Future closeout accepts the complete reading and synchronized registers atomically. Verify source identity and full-component coverage; retrieve central evidence; inspect strong counterreadings and ordinary-life controls; check recorded source access and exposure for prospective leakage, without claiming that latent familiarity had no effect; verify the exact allowed next operation. If any mandatory piece is absent, leave the transaction open with a precise owner and resume instruction.
 
 At a checkpoint, preserve full readings and a frozen claim/state view, not just a narrative summary. Establish role gaps and their effect before commissioning monographs or specialists. Later interpretive changes use the claim ledger. Frozen bytes and historic knowledge boundaries remain recoverable.
 
@@ -48,7 +48,7 @@ A cross-session handoff follows the [full-output contract](../../governance/sour
 | Gate / obligation | Current state | Required evidence |
 |---|---|---|
 | G0 foundation semantic review | `PASSED` (`AP-GR-0001`, 2026-12-26) | Independent read-only review (`ap_foundation_reviewer`, requested `Gemini Neon (XHigh)`) verified all 16 duties (§5.1–§5.16), §5.3 synopsis, §5.5.1 monograph qualification route, root uniqueness, and targeted v1.3 live-governance amendments (`AP_ANALYTICAL_METHOD.md` v1.3, `AP_SYNTHESIS_ARCHITECTURE.md` v1.3, `CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md` v1.1). |
-| G1 source admission/run | `PASSED` (`AP-GR-0002`, 2026-12-26); `SEQUENTIAL_ANALYSIS_LOCK = OPEN` | Explicit owner authorization for `AP-RUN-20261226-V01-V16` (`continuous_sequential`, Japanese V01–V16, `AP-ZH-HANS-V15` excluded), independent verification of all 17 local EPUB digests/CRCs/OPF/images/script ratios (`ap-epub-v1.0`), V15 UUID-collision lock, V12–V16 direct untouched parse, and direct `TEXT` + `STILL_IMAGE` capability probe (`V01 S00-I01`). Next operation: `V01`. |
+| G1 source admission/run | `PASSED` (`AP-GR-0002`, 2026-12-26); `SEQUENTIAL_ANALYSIS_LOCK = OPEN` | Explicit owner authorization for `AP-RUN-20261226-V01-V16` (`continuous_sequential`, Japanese V01–V16, `AP-ZH-HANS-V15` excluded), independent verification of all 17 local EPUB digests/CRCs/OPF/images/script ratios (`ap-epub-v1.0`), V15 UUID-collision lock, V12–V16 direct untouched parse, and direct `TEXT` + `STILL_IMAGE` capability probe (`V01 S00-I01`). Next operation at G1 acceptance: `V01`; the G2 row records the current next operation. |
 | G2 sequential closure | `IN_PROGRESS` (`1/16` closed: `AP-TX-0001` `V01` accepted; next `V02`) | Actual inspected units (`AP-JP-V01`–`V16`) and accepted atomic `AP-TX` transactions |
 | G3 longitudinal reconciliation | NOT_STARTED (scheduled checkpoints `AP_CP01`–`AP_CP04`, cadence `<= 4` volumes) | Cross-unit state and contradictory evidence reconciled at a frozen boundary |
 | G4 claim stabilization | NOT_STARTED | Tested locators, retained alternatives and propagated revisions |
@@ -86,6 +86,20 @@ A cross-session handoff follows the [full-output contract](../../governance/sour
 | Early-checkpoint trigger | `NOT_TRIGGERED` (initial baseline; next scheduled checkpoint `AP_CP01` at `V04`). |
 | Disposition & next operation | **`ACCEPTED_AT_BOUNDARY`** (`V01`); next authorized operation: **`V02`** (`AP-JP-V02` / `AP-WV-0002`). |
 
+### Errata to `AP-TX-0001` and the V01 reading (2026-12-26)
+
+These entries correct the [V01 reading](readings/AP_JP_V01_READING.md), whose text stays as accepted, and record the earlier wording of corrected ledger rows. They rest on committed records; no source page was reinspected.
+
+| Record corrected | Correction | State |
+|---|---|---|
+| V01 reading §1.1, image timing | The non-narrative cover `S00-I01` was viewed in the G1 capability probe (`AP-GR-0002`) before prose reading. “Strictly after” applies to the V01 reading inspection, not to that earlier probe. | RESOLVED |
+| V01 reading §1.3 (Freeze 4 audit), §2.2, §4 (Ch. 3–5, 27–29), §9.1 | “Ah-Duo’s baby/infant/son” means the child recorded as and believed to be hers. Biological identity stays open under `AP-D-0002`; see `AP-R-0001`. The original forecast wording is unchanged. | RESOLVED |
+| V01 reading §4, Ch. 16–20 | The minister’s collapse verifies toxicity, not lethality; `AP-E-0014` attests numbness only. | RESOLVED |
+| V01 reading §2.1, §4, §7.1 | “Supreme rank” for the qilin hairpin exceeds `AP-E-0016` (“correspondingly exalted rank”). Jinshi’s rank stays open under `AP-D-0001`. | RESOLVED |
+| V01 reading §6.4, §8 | The closing narrator intrusion is `S58 P0120`–`P0121`; `P0122` is the non-diegetic continuation line (`AP-COV-0005`). The count of four is unchanged. | RESOLVED |
+| `AP-K-0001`, `AP-M-0001`, `AP-T-0006`, `AP-T-0010`, the rank wording in the serial ledger, `AP-REL-0002` | Corrected in place to match the reading. Earlier wording: “sun-drying”; placenta and nursing listed as established routes; no Jinshi shift in Ch. 8; “reconstructs Ch. 23 murder”; “supreme-rank clues”; the honey ambush (`S53`) placed before the jealous shock (`S46`). | RESOLVED |
+| `AP-TX-0001`, intra-volume freezes | The freeze files are not in Git. The author should confirm from session logs that each was sealed before the next batch was opened. | OPEN (author check) |
+
 ## Dependency obligations (`AP-DEP`)
 
 | ID | Upstream issue | Downstream risk | State / resolution |
@@ -93,7 +107,7 @@ A cross-session handoff follows the [full-output contract](../../governance/sour
 | AP-DEP-A001 | AP-SG-001 witness-byte binding vs. prospective per-volume spine-component maps | Deterministic evidence routes and reading receipts | `IN_PROGRESS_PER_VOLUME`: immutable byte/SHA-256 witness binding complete; `V01` component map (`AP-COV-0001`–`0008`) resolved at `AP-TX-0001`; `V02`–`V16` resolve prospectively as each unit opens |
 | AP-DEP-A002 | AP-SG-002 V15 UUID collision (`urn:uuid:38b29e0c-035b-4c10-85f2-dda3fd9204ca`) | Japanese versus Chinese claims, voice and any model | `RESOLVED_WITH_ROUTE` (standing guardrail active): distinct SHA-256 digests and scripts verified; `AP-ZH-HANS-V15` locked `NOT_ADMITTED` / excluded for `AP-RUN-20261226-V01-V16` |
 | AP-DEP-A003 | Progressive narrative and subject coverage (`1/16` volumes admitted) | Monographs, specialists, continuous synthesis and reconstruction | `OPEN`; `V01` baseline closed (`AP-TX-0001`); resolves progressively through `V02`–`V16` and checkpoints `AP_CP01`–`AP_CP04` |
-| AP-DEP-A004 | AP-SG-003/004 packaging, remote replication metadata, and visual QA limitations | Processing success, illustration claims and full coverage statements | `IN_PROGRESS_PER_VOLUME`: local untouched V12–V16 parse & `V01` `17/17` interior illustration QA closed (`AP-TX-0001`); remote Drive checksums remain `ACCEPTED_LIMITATION`; `V02`–`V16` visual QA closes per unit |
+| AP-DEP-A004 | AP-SG-003/004 packaging, remote replication metadata, and visual QA limitations | Processing success, illustration claims and full coverage statements | `IN_PROGRESS_PER_VOLUME`: local untouched V12–V16 parse & `V01` `17/17` image-asset QA closed (including eight interior narrative inserts) (`AP-TX-0001`); remote Drive checksums remain `ACCEPTED_LIMITATION`; `V02`–`V16` visual QA closes per unit |
 | AP-DEP-0001 | `AP-D-0001` / `AP-P-0003` (Jinshi’s concealed status, Qilin insignia, eunuch contradiction, age friction `AP-SD-0001`) | `AP-C-0003.v1`, `AP-SUB-002`, `AP-I-010` | `OPEN`; target review `V02`+ and `AP_CP01` |
 | AP-DEP-0002 | `AP-D-0002` / `AP-P-0004` (baby-swap conjecture, Luomen’s past, Maomao’s unattested biological parentage) | `AP-C-0004.v1`, `AP-C-0006.v1`, `AP-C-0011.v1`, `AP-SUB-021`, `AP-RC-0001` | `OPEN`; target review `V02`+ and `AP_CP01` |
 | AP-DEP-0003 | `AP-P-0001` / `AP-P-0002` (post-buyout Maomao placement, insect-plant lure `S58 P0121`, incoming replacement `淑妃`) | `AP-C-0001.v1`, `AP-SUB-001`, `AP-SUB-020` | `OPEN`; target review `V02` |

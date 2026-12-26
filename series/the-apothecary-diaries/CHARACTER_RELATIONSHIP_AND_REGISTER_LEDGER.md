@@ -114,7 +114,7 @@ Full prose analyses and counterevidence reside in [V01 deep reading §5](reading
 | Edge ID | Direction (`A → B` / `A ↔ B` Asymmetric Summary) | Characterized stance, asymmetry & trajectory | Locators |
 |---|---|---|---|
 | `AP-REL-0001` | `Maomao → Jinshi` | Views him as intrusive, clingy high-ranking eunuch (`変態`) holding lethal power (`S52 P0012`), softening strictly when his facade drops (`S49 P0112`, `S56 P0101`, `S58 P0110`). | `S22`, `S37`, `S52`–`S58` |
-| `AP-REL-0002` | `Jinshi → Maomao` | Shifts from manipulative toy-curiosity (`S20 P0058`) and honey-ambush domination (`S53`) to jealous shock (`S46`), tearful refuge (`S56`), non-coercive dismissal (`S57 P0091`), and buyout (`S58`). | `S15`–`S58` |
+| `AP-REL-0002` | `Jinshi → Maomao` | Shifts from manipulative toy-curiosity (`S20 P0058`) through jealous shock (`S46`) and honey-ambush domination (`S53`) to tearful refuge (`S56`), non-coercive dismissal (`S57 P0091`), and buyout (`S58`). | `S15`–`S58` |
 | `AP-REL-0003` | `Maomao → Gyokuyou` | Respects political sharpness (`S53 P0007`), trusts selectively with Fuyou conjecture (`S25 P0062`), wary of teasing streak. | `S25`, `S31`, `S53` |
 | `AP-REL-0004` | `Gyokuyou → Maomao` | Deep maternal gratitude (`S17 P0031`), territorial defense (`S53 P0225`), mischievous delight over Jinshi (`S46 P0074`), pragmatic acceptance of tasting risk (`S18 P0026`). | `S17`–`S18`, `S32`, `S53`, `S57` |
 | `AP-REL-0005` | `Maomao → Hongniang` | Respects fair pragmatism (`S18 P0070`) and quick disciplinary head-smacks (`S21 P0043`, `S48 P0001`). | `S18`, `S21`, `S48` |
