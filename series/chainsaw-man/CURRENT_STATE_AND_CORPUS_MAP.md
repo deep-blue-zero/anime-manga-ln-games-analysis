@@ -2,16 +2,16 @@
 title: "Chainsaw Man — Current State and Corpus Map"
 artifact_id: CM_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.1"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "INITIAL bootstrap rules and attributed source metadata only; no literary findings"
-source_boundary: "Metadata only: Japanese main manga V01–24; no narrative admitted"
+authority_scope: "Accepted INITIAL foundation, byte-verified V01–V24 inventory, and active CM-RUN-20261226-V01-V24 sequential corpus through closed V01"
+source_boundary: "Japanese main manga V01 admitted and closed (CM-JP-V01 / CM-WV-0001; 197/197 admitted occurrences inspected; i0192–i0193 excluded); V02–V24 byte-verified, authorized, unadmitted"
 created: 2026-11-07
-last_updated: 2026-11-17
+last_updated: 2026-12-26
 project_initialization:
   status: canonical
   architecture_lifecycle: INITIAL
@@ -28,24 +28,32 @@ project_initialization:
     - VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md
     - EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md
     - CHECKPOINT_AND_MODEL_COVERAGE_REGISTER.md
-  sequential_analysis_lock: CLOSED
-  next_permitted_operation: NONE_AWAITING_RUN_AUTHORIZATION
+  sequential_analysis_lock: OPEN
+  next_permitted_operation: V02
+sequential_execution:
+  run_id: CM-RUN-20261226-V01-V24
+  mode: continuous_sequential
+  unit_type: volume
+  authorized_start: V01
+  terminal_boundary: V24
+  committed_high_water_mark: V01
+  next_candidate_operation: V02
+  confirmation_between_units: false
+  run_state: active
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 ---
 
 # Chainsaw Man current entrypoint
 
-**Chainsaw Man / チェンソーマン**, credited in source metadata to **藤本タツキ**, has the canonical root `series/chainsaw-man/`. This is the single current authority router. Its INITIAL scope is analytical design and attributed metadata only; there are no narrative readings, literary findings, character studies or reconstruction models.
+**Chainsaw Man / チェンソーマン**, credited in verified EPUB metadata to **藤本タツキ**, has the canonical root `series/chainsaw-man/`. This is the single current authority router. The INITIAL foundation passed C0 review (`CM-GR-0001`) and C1 witness, capability, and run-authorization verification (`CM-GR-0002`), and Volume 01 (`CM-JP-V01` / `CM-WV-0001`) is canonically closed (`CM-TX-0001`).
 
-**SEQUENTIAL_ANALYSIS_LOCK = CLOSED.** No reading run or owner architecture acceptance is claimed. The next narrative operation is **NONE_AWAITING_RUN_AUTHORIZATION**. Metadata and foundation review can proceed while closed.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN.** Owner-authorized run `CM-RUN-20261226-V01-V24` (`continuous_sequential`, `V01`–`V24`, `confirmation_between_units: false`) is **active** with `committed_high_water_mark: V01` (`1/24` volumes closed) and next permitted operation **`V02`** (`CM-JP-V02` / `CM-WV-0002`).
 
 ## Sources and actual reconnaissance
 
-The 2026-11-04 import metadata and 2026-11-07 campaign reconciliation report **24 Japanese main manga EPUBs, V01–24**, publisher 集英社, with no numeric gaps reported in that supplied range. No companion or adaptation witness is included in this foundation. The range is not evidence of official collection completeness, story termination or continuation status.
+Fresh container reconnaissance on 2026-12-26 independently verified all **24 Japanese main-manga EPUBs (`CM-WV-0001`–`CM-WV-0024`, V01–V24)**, creator `藤本タツキ`, publisher `集英社`, language `ja`, `page-progression-direction: rtl`, totaling `1,549,479,064` bytes and `4,714` spine image occurrences (`0` non-spine manifest images; `100%` clean ZIP CRC; deterministic `v1.0` spine-to-image maps). Single-page pixel geometry is `764x1200` for `V01`–`V12` and `1304x2048` for `V13`–`V24`, with standalone cover `i0001` and RTL facing pairs `(i_even = page-spread-right, i_odd = page-spread-left)`. No anime, film, serialization variant, translation, spin-off, or other Fujimoto work is admitted. The V01–V24 inventory boundary carries no implication of story-part division, arc structure, or official series termination.
 
-No primary page, spine, chapter boundary, page order/completeness, spread pairing or readable rendering was independently inspected. Prior import technical checks were not rerun; Japanese metadata is not fresh all-content certification. Immutable current-byte receipts and source-unit maps remain unverified.
-
-`source_reconnaissance_complete: true` means title, medium and inventory shape are adequate for a CLOSED design. It does not certify source lock, page inspection, analysis completion or readiness. Source gaps CM-SG-001–004 are explicit in the [source register](SOURCE_AND_PAGE_REGISTER.md). Publisher grouping mentioned in reconnaissance may inform a future checkpoint proposal; no story arc or Japanese chapter segmentation is inferred from it.
+`CM-SG-001` (byte and spine-map binding) is resolved at C1 (`SOURCE_AND_PAGE_REGISTER.md`). Per-volume chapter boundaries, true visual double-page spreads, in-volume bonus/omake classification, and page-by-page readability (`CM-SG-002`) remain strictly frontier-bound and are verified visually one volume at a time as each unit is admitted. Pre-lock visual inspection was confined exclusively to `CM-WV-0001` non-narrative bibliographic apparatus (`i0001`, `i0194`–`i0196`, `i0198`–`i0199`).
 
 ## First-read route and existing corpus
 
@@ -61,12 +69,18 @@ Read the [method](CM_ANALYTICAL_METHOD.md) and [architecture](CM_SYNTHESIS_ARCHI
 
 There are no existing future studies or historical generations. The architecture protects uncertain identity/knowledge and state changes if encountered, ordinary-life evidence and full causal/visual arguments; it asserts no unread plot feature.
 
+## Accepted sequential readings and checkpoints
+
+| Unit | Witness | Chapters and admitted occurrences | Canonical reading | Transaction / Checkpoint | Excluded occurrences |
+|---|---|---|---|---|---|
+| `V01` | `CM-WV-0001` | Ch. 1–7 (`犬とチェンソー` – `ニャーコの行方`; `197/197` admitted occurrences inspected, incl. post-freeze `i0191` omake & `i0197` jacket flaps) | [V01 deep reading](readings/CM_JP_V01_READING.md) | `CM-TX-0001` (checkpoint `CM_CP01` scheduled at or before `V04`) | `i0192`–`i0193` (unrelated March 2019 Jump Comics ads) |
+
+Read V01 with its [receipt errata](CHECKPOINT_AND_MODEL_COVERAGE_REGISTER.md#errata-to-the-c0c1-gates-and-cm-tx-0001-2026-12-26) and [claim revisions](EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md#claim-revisions-cm-r-0001cm-r-0003-2026-12-26). The reading keeps its original wording.
+
 The [standing source-reading configuration](CM_SYNTHESIS_ARCHITECTURE.md#independent-source-reading) applies at the first separately authorized unit. The `CM-TX` transaction retains the contribution evidence and its disposition.
 
-## Next permitted work and execution
+## Realized execution profile and multi-agent configuration
 
-Review the foundation's source scope, all sixteen duties, operational schemas and preservation of depth. Before future admission, verify exact bytes, spine/image order, chapter/spread boundaries and actual STILL_IMAGE access, then record bounded owner authorization under the [continuation policy](../../governance/source-policies/MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md). A green bootstrap check cannot supply that authorization.
-
-Architecture and continuous synthesis use PREMIUM_QUALITY_FIRST because state conflation and hindsight leakage can propagate through later models and claims. Sequential interpretations use SUBSTANTIVE_ANALYSIS; checkpoints, retrospective specialist studies, monographs and reconstruction use DEEP_SYNTHESIS; settled indexing BOUNDED_STANDARD; hashes ROUTINE_FAST. Actual model settings are recorded only if observed.
-
-Prefer source-capable local readings/ledgers, fresh fully supplied synthesis, independent evaluation and designated integration. Current capabilities establish metadata/local document access only. Manga requires STILL_IMAGE inspection; TEXT/OCR is a retrieval aid and supplies no missing composition or silent-page evidence. No adaptation acting, motion or sound enters this lane. Resume from complete files and the last actual accepted transaction, not a short summary. Primary pages/private receipts stay in the evidence plane; Git holds analytical prose and public-safe routes. The [local descriptor](.repository/series-registry.json) identifies the root; housekeeping owns global routing.
+- **Runtime and inspection lanes:** Owner-controlled Windows workstation (`NVIDIA GeForce RTX 3080 Ti`, `ffmpeg -hwaccel cuda` verified; bit-exact ZIP stream extraction for single pages, chroma-4:4:4 RGB RTL facing-spread composites, and `2x` Lanczos lossless PNG diagnostic crops linked to original `(x0, y0, x1, y1)` page coordinates for dense `764x1200` lettering and furigana in `V01`–`V12`). `STILL_IMAGE` visual inspection and Japanese `TEXT` legibility are `VERIFIED` across four isolated read-only subagent contexts (`cm_source_custodian`, `cm_principal_reader`, `cm_specialist_analyst`, `cm_critical_reviewer`) requested at `Gemini Neon (XHigh)` (`EFFORT LEVEL: 1.00` observed in subagent runtime preamble; internal model ID not exposed to subagent contexts).
+- **Standing orchestrator and reading topology ([topology §4.1](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading)):** Orchestration and serialized repository integration run under Gemini Orchestrator mode (`Carbon High` planner/orchestrator with `Neon XHigh` isolated native subagents). Every volume uses a fresh `Neon XHigh` Principal Reader (100% admitted-page visual inspection and cross-agent reconciliation), 2–3 independent `Neon XHigh` source-facing Specialists (Character/State/Ordinary-Life/Relationships; Visual Form/Page Grammar/Spreads/Rendering; Japanese Language/Graphic Voice & Institutional/Ethical Mechanics), and a distinct 2-turn `Neon XHigh` Independent Critical Reviewer (pre-draft diagnostic/out-of-list page inspection plus adversarial challenge). Longitudinal reconciliation checkpoints (`checkpoints/CM_CPnn.md`) run at most every 4 completed volumes (shortened on material disclosure, contested identity, or claim-revision triggers) in a fresh `Neon XHigh` Checkpoint/Reconciliation Analyst context.
+- **Active boundaries and prose standard:** Apply handoff contract §15 (English exposition, impersonal third-person academic voice, verified Japanese quotations followed immediately by parenthetical English translations, and source-verified §15.2 Japanese name script, kana reading, and labeled transliteration/attested spelling). No adaptation acting, motion, or sound enters this lane. Resume always from complete committed files and the last accepted `CM-TX` transaction. Primary pages and private receipts remain in the evidence/working plane; Git holds analytical prose and public-safe routes. The [local descriptor](.repository/series-registry.json) identifies the root; housekeeping owns global routing.
