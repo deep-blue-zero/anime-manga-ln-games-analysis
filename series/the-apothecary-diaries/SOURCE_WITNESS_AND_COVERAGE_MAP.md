@@ -2,14 +2,14 @@
 title: "The Apothecary Diaries — Source Witness and Coverage Map"
 artifact_id: AP_SOURCE_MAP
 artifact_type: source_witness_and_coverage_map
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: AP-INITIAL
-authority_scope: "Accepted INITIAL source witness and coverage map (G0/G1 verified local inventory; zero narrative admitted prior to V01)"
-source_boundary: "Verified local inventory: Japanese volumes 01–16 (AP-WV-0001–0016, 112,908,520 B, authorized unadmitted at G1) and separate simplified Chinese volume 15 (AP-WV-ZH15, 11,003,624 B, NOT_ADMITTED / EXCLUDED)"
+authority_scope: "Accepted INITIAL source witness and coverage map; V01 admitted and closed (62/62 spines, 3,767/3,767 blocks, 17/17 illustrations); V02–V16 verified unadmitted"
+source_boundary: "Admitted: Japanese V01 (AP-WV-0001, 3,264,945 B, complete); authorized unadmitted: Japanese V02–V16 (AP-WV-0002–0016); separate simplified Chinese V15 (AP-WV-ZH15, 11,003,624 B) strictly NOT_ADMITTED / EXCLUDED"
 created: 2026-11-07
 last_updated: 2026-12-26
 ---
@@ -36,7 +36,7 @@ All 17 local EPUB containers achieved presence `RECEIVED` and byte identity `VER
 
 | Local witness key | Version ID | Supplied unit | Verified bytes | Verified SHA-256 | OPF lang & kana ratio | Spine / imgs | Admission (`AP-RUN-20261226-V01-V16`) | Project inspection | Analytical closure | Material qualifier |
 |---|---|---|---:|---|---|---:|---|---|---|---|
-| `AP-JP-V01` | `AP-WV-0001` | Japanese V01 | 3,264,945 | `7fb8cdb5bd800f499d8c42cce5924286340477b7fbc785e6dd8091bc0dcc468a` | `ja` (`0.6843`) | 62 / 17 | `AUTHORIZED_NOT_ADMITTED` | `NOT_INSPECTED` (non-narrative `S00` cover probed at G1) | `NOT_STARTED` | `mimetype` first; `0` CRC/image errors |
+| `AP-JP-V01` | `AP-WV-0001` | Japanese V01 | 3,264,945 | `7fb8cdb5bd800f499d8c42cce5924286340477b7fbc785e6dd8091bc0dcc468a` | `ja` (`0.6843`) | 62 / 17 | `ADMITTED` (`AP-TX-0001`) | `COMPLETE_FOR_DECLARED_COMPONENTS` (`62/62` spines, `3,767/3,767` blocks, `17/17` high-res `STILL_IMAGE`) | `ACCEPTED_AT_BOUNDARY` ([V01 deep reading](readings/AP_JP_V01_READING.md)) | `mimetype` first; `0` CRC/image errors; `0` excluded preview/ad spines; paratext (`S06-I01`, `S08-I01`, `S58 P0122`, `S59`–`S61`) segregated |
 | `AP-JP-V02` | `AP-WV-0002` | Japanese V02 | 3,138,198 | `c06f18af948476e17d73ed65c9cb691c105c6e124c1c89ec0d1e88218c6c0fa7` | `ja` (`0.6962`) | 55 / 20 | `AUTHORIZED_NOT_ADMITTED` | `NOT_INSPECTED` | `NOT_STARTED` | `mimetype` first; `0` CRC/image errors |
 | `AP-JP-V03` | `AP-WV-0003` | Japanese V03 | 3,494,050 | `310b7f4b236d74431f0832ac30baa16cb136aa922a0920083de8e34d2be190b4` | `ja` (`0.6991`) | 53 / 18 | `AUTHORIZED_NOT_ADMITTED` | `NOT_INSPECTED` | `NOT_STARTED` | `mimetype` first; `0` CRC/image errors |
 | `AP-JP-V04` | `AP-WV-0004` | Japanese V04 | 3,110,150 | `a8864a0e18232439484dac1732c6148b99fdec31e8dee2407669ee460bb66724` | `ja` (`0.7039`) | 52 / 16 | `AUTHORIZED_NOT_ADMITTED` | `NOT_INSPECTED` | `NOT_STARTED` | `mimetype` first; `0` CRC/image errors |
@@ -62,7 +62,24 @@ A component coverage record must contain: `coverage_id`; witness version; verifi
 
 States are independent: presence `METADATA_REPORTED_PRESENT / RECEIVED / MISSING / UNRESOLVED`; byte identity `NOT_VERIFIED / VERIFIED / CHANGED_UNRESOLVED`; admission `NOT_ADMITTED / AUTHORIZED_NOT_ADMITTED / ADMITTED`; inspection `NOT_INSPECTED / PARTIAL / COMPLETE_FOR_DECLARED_COMPONENTS`; analytical closure `NOT_STARTED / IN_PROGRESS / ACCEPTED_AT_BOUNDARY`. Historical integrity checks never advance a different state automatically.
 
-Reserve `AP-COV-nnnn` for actual verified components. No fabricated chapters, locators or coverage records are created now. When components become known, retain non-narrative and excluded ones so a complete spine does not disappear behind a narrative-only table.
+Reserve `AP-COV-nnnn` for actual verified components. When components become known, retain non-narrative and excluded ones so a complete spine does not disappear behind a narrative-only table.
+
+## Admitted component coverage (`AP-COV`)
+
+### `AP-JP-V01` (`AP-WV-0001`, SHA-256 `7fb8cdb5bd800f499d8c42cce5924286340477b7fbc785e6dd8091bc0dcc468a`, `ap-epub-v1.0`)
+
+All `62/62` spine members (`3,767/3,767` blocks) and `17/17` manifest `STILL_IMAGE` assets were inspected verbatim (`TEXT` + high-resolution `STILL_IMAGE` after prose completion) under run `AP-RUN-20261226-V01-V16` (frontier `V01`; retrieval round-trip verified `100%` against untouched `AP-JP-V01` EPUB on `2026-12-26`; closed under `AP-TX-0001` with Independent Critical Reviewer Pass B clearance).
+
+| Coverage ID | Witness version | Spine range | Component type | Spines / blocks / imgs | Inspection lane & extent | Full reading & retrieval status | Evidentiary boundary, exclusions & debt |
+|---|---|---|---|---:|---|---|---|
+| `AP-COV-0001` | `AP-WV-0001` (`AP-JP-V01`) | `S00`–`S01` | `FRONT_MATTER` | `2 / 2 / 2` (`S00-I01`, `S01-I01`) | `STILL_IMAGE` high-res (`100%`) | [V01 §1.2, §7.2](readings/AP_JP_V01_READING.md); round-trip `PASS` (`2026-12-26`) | Cover and color title frontispiece (`Kusuriya no Hitorigoto`, `Natsu Hyuuga`, `Touko Shino`, Hero Bunko); paratextual artwork/credits; `0` debt |
+| `AP-COV-0002` | `AP-WV-0001` (`AP-JP-V01`) | `S02`–`S05` | `ILLUSTRATION` | `4 / 4 / 4` (`S02-I01`–`S05-I01`) | `STILL_IMAGE` high-res (`100%`, inspected post-prose) | [V01 §1.2, §7.2](readings/AP_JP_V01_READING.md); round-trip `PASS` (`2026-12-26`) | Front color *kuchi-e* scene plates (Ch. 8, Ch. 13, Ch. 3, Final Ch.); captions segregated from prose; art-vs-prose divergences audited; `0` debt |
+| `AP-COV-0003` | `AP-WV-0001` (`AP-JP-V01`) | `S06`–`S08` | `FRONT_MATTER` | `3 / 3 / 3` (`S06-I01`–`S08-I01`) | `STILL_IMAGE` high-res (`100%`) | [V01 §1.2, §7.2](readings/AP_JP_V01_READING.md); round-trip `PASS` (`2026-12-26`) | Image-rendered Hero Bunko blurb (`S06-I01`, marketing `ツンデレ`/`中世` strictly segregated as non-diegetic), half-title (`S07-I01`), illustrated TOC (`S08-I01`, variant `毒味役`); `0` debt |
+| `AP-COV-0004` | `AP-WV-0001` (`AP-JP-V01`) | `S09`–`S10` | `FRONT_MATTER` | `2 / 40 / 0` | `TEXT` verbatim (`100%`) | [V01 §1.2](readings/AP_JP_V01_READING.md); round-trip `PASS` (`2026-12-26`) | Text TOC (`S09`, 34 blocks, Ch. 1–31 + `終話`) and production credits/fiction disclaimer (`S10`, 6 blocks); non-diegetic paratext; `0` debt |
+| `AP-COV-0005` | `AP-WV-0001` (`AP-JP-V01`) | `S11`–`S12`, `S14`–`S22`, `S24`–`S29`, `S31`–`S34`, `S36`–`S37`, `S39`–`S41`, `S43`–`S46`, `S48`–`S50`, `S52`–`S58` | `NARRATIVE` | `40 / 3,689 / 0` | `TEXT` verbatim (`100%`, 7 sequential batches, 4 intra-volume freezes) | [V01 §1–§10](readings/AP_JP_V01_READING.md); round-trip `PASS` (`2026-12-26`) | All 32 narrative chapters (Ch. 1–31 + `終話　宦《かん》官《がん》と妓《ぎ》女《じょ》`); `S58 P0122` continuation tagline segregated as non-diegetic paratext; `0` debt |
+| `AP-COV-0006` | `AP-WV-0001` (`AP-JP-V01`) | `S13`, `S23`, `S30`, `S35`, `S38`, `S42`, `S47`, `S51` | `ILLUSTRATION` | `8 / 8 / 8` (`S13-I01`–`S51-I01`) | `STILL_IMAGE` high-res (`100%`) | [V01 §1.2, §7.2](readings/AP_JP_V01_READING.md); round-trip `PASS` (`2026-12-26`) | Eight interior monochrome narrative inserts (Ch. 2, 10, 15, 18, 19, 21, 24, 26); visual-vs-prose divergences audited individually; `0` debt |
+| `AP-COV-0007` | `AP-WV-0001` (`AP-JP-V01`) | `S59`–`S61` | `AFTERWORD` / `BACK_MATTER` (no `あとがき` present) | `3 / 21 / 0` | `TEXT` verbatim (`100%`) | [V01 §1.2](readings/AP_JP_V01_READING.md); round-trip `PASS` (`2026-12-26`) | Author/illustrator profiles (`S59`, 6 blocks), colophon (`S60`, 9 blocks, print 2014-09-30 / e-book 2017-08-31), electronic-book notice (`S61`, 6 blocks); no afterword present; `0` debt |
+| `AP-COV-0008` | `AP-WV-0001` (`AP-JP-V01`) | *(none)* | `PREVIEW` (`EXCLUDED`) | `0 / 0 / 0` | Verified zero excluded spines (`100%`) | [V01 §1.2](readings/AP_JP_V01_READING.md); round-trip `PASS` (`2026-12-26`) | Zero V02+ sample chapters or external advertisements present in `AP-JP-V01`; `S58 P0122` continuation line logged separately; `0` debt |
 
 ## Open source obligations
 
@@ -84,3 +101,4 @@ A changed hash invalidates affected deterministic locators until equivalence and
 |---|---|---|---|
 | AP-SH-001 | 2026-11-07 | Initialized from campaign metadata and attributed 2026-10-24 audit | Seventeen distinct reported witnesses, five explicit gaps; no narrative admitted and no live-byte verification claimed |
 | AP-SH-002 | 2026-12-26 | G1 non-narrative local container verification (`ap-epub-v1.0`) across all 17 EPUBs + V01 non-narrative `S00` cover `STILL_IMAGE` capability probe | Bound `AP-WV-0001`–`0016` (`112,908,520` B, `873` spine items, `336/336` images decoded, `ja`, kana ratios `0.6714–0.7039`) and excluded `AP-WV-ZH15` (`11,003,624` B, `zh-Hans`, kana ratio `0.0003`); verified V15 UUID collision separation and V12–V16 direct untouched parsing; zero narrative prose admitted yet |
+| AP-SH-003 | 2026-12-26 | `AP-TX-0001`: Admitted and closed `AP-JP-V01` (`AP-WV-0001`, SHA-256 `7fb8cdb5bd800f499d8c42cce5924286340477b7fbc785e6dd8091bc0dcc468a`) | Recorded `100%` verbatim `TEXT` + high-res `STILL_IMAGE` coverage (`62/62` spines, `3,767/3,767` blocks, `17/17` images, `AP-COV-0001`–`0008`); `0` excluded spines; paratext (`S06-I01`, `S08-I01`, `S58 P0122`, `S59`–`S61`) strictly segregated; V02–V16 remain unadmitted |
