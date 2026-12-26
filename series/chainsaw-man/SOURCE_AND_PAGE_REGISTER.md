@@ -2,7 +2,7 @@
 title: "Chainsaw Man — Source and Page Register"
 artifact_id: CM_SOURCE_REGISTER
 artifact_type: source_page_register
-version: "1.4"
+version: "1.5"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -57,7 +57,7 @@ All 24 witnesses were hashed and ZIP-CRC/OPF verified on 2026-12-26 against the 
 
 | Witness ID | Key | Embedded Japanese title | Verified bytes | Verified SHA-256 | Spine imgs | RTL spreads | Single-page px | Map ver. | Limits / inspection state |
 |---|---|---|---:|---|---:|---:|---|---|---|
-| CM-WV-0001 | CM-JP-V01 | チェンソーマン 1 | 41,390,984 | `f2bc9f2da936ec787ec79c64032376417a0e631c036c592f0fa496ee1498ddd8` | 199 | 99 | 764x1200 | v1.0 | **ADMITTED & CLOSED (`V01`)**: `197/197` admitted occurrences inspected (`46` `2x` crops; `p.visible = iNNNN`); `i0192`–`i0193` ads excluded |
+| CM-WV-0001 | CM-JP-V01 | チェンソーマン 1 | 41,390,984 | `f2bc9f2da936ec787ec79c64032376417a0e631c036c592f0fa496ee1498ddd8` | 199 | 99 | 764x1200 | v1.0 | **ADMITTED & CLOSED (`V01`)**: `197/197` admitted occurrences inspected (`62` distinct `2x` crops across `52` pages; `p.visible = iNNNN`); `i0192`–`i0193` ads excluded |
 | CM-WV-0002 | CM-JP-V02 | チェンソーマン 2 | 39,328,339 | `f303df5223460b80ac75048dae93e5abce50a60cf1de84a1ae82f7982d6e21bb` | 199 | 99 | 764x1200 | v1.0 | **ADMITTED & CLOSED (`V02`)**: `197/197` admitted occurrences inspected (`48` `2x` crops + `15` Turn 2 reinspections; `p.visible = iNNNN`); `i0192`–`i0193` ads excluded |
 | CM-WV-0003 | CM-JP-V03 | チェンソーマン 3 | 41,378,051 | `bd67c2181470097104929a4958323754d1d947868f70c7bfe23238289e62fdfd` | 199 | 99 | 764x1200 | v1.0 | **ADMITTED & CLOSED (`V03`)**: `197/197` admitted occurrences inspected (`31` Turn 1 `2x` crops + `22` Turn 2 reinspections; `p.visible = iNNNN`); `i0192`–`i0193` ads excluded |
 | CM-WV-0004 | CM-JP-V04 | チェンソーマン 4 | 39,520,099 | `c2c102bdc3ab0b520dd3785ba95085d774b77a0071007c60bc9f84185c955a66` | 199 | 99 | 764x1200 | v1.0 | Container verified; narrative `NOT_INSPECTED` |
@@ -81,6 +81,8 @@ All 24 witnesses were hashed and ZIP-CRC/OPF verified on 2026-12-26 against the 
 | CM-WV-0022 | CM-JP-V22 | チェンソーマン 22 | 100,539,918 | `d61b313f208cdd2e7d8926b1ec56f1df2bcbd4d908cf354fffbf8c945ede64b6` | 197 | 98 | 1304x2048 | v1.0 | Container verified; narrative `NOT_INSPECTED` |
 | CM-WV-0023 | CM-JP-V23 | チェンソーマン 23 | 100,029,018 | `d11cde53098f61686d7e716e42ded4342a10c599e0930644872356d8ca7665e7` | 191 | 95 | 1304x2048 | v1.0 | Container verified; narrative `NOT_INSPECTED` |
 | CM-WV-0024 | CM-JP-V24 | チェンソーマン 24 | 95,412,097 | `25066c577b9cc853b4ac4b4ffee7b09eba09c1acc9a1b7862a15cc99a0acd419` | 181 | 90 | 1304x2048 | v1.0 | Container verified; narrative `NOT_INSPECTED` |
+
+The `RTL spreads` column counts facing layout pairs from the spine order (`2,345` in total). It does not count verified double-page artwork, which is confirmed only when a volume is read. V01 has four such spreads (`CM-COMP-0002`).
 
 ### Pre-lock apparatus verification (`CM-WV-0001` non-narrative leaves)
 
@@ -120,7 +122,7 @@ The source custodian proposes corrections and one integrator updates this regist
 |---|---|---|---|
 | CM-SH-001 | 2026-11-07 | Initialized supplied inventory, page schemas and gaps | 24 reported witnesses, no source admission or page inspection |
 | CM-SH-002 | 2026-12-26 | Independent byte/CRC/OPF/spine verification (`CM-WV-0001`–`CM-WV-0024`) and `CM-WV-0001` non-narrative `STILL_IMAGE` probe | `CM-SG-001` resolved (`1,549,479,064` bytes, `4,714` spine occurrences locked); `CM-SG-002`–`004` bounded; all 24 witnesses `AUTHORIZED_NOT_ADMITTED` pending sequential admission starting at `V01` |
-| CM-SH-003 | 2026-12-26 | Closed `CM-JP-V01` (`CM-WV-0001`) full visual inspection (`CM-COMP-0001`–`0006`, `CM-PG-0001`–`0016`, `CM-SD-0001`) | `197/197` admitted occurrences visually inspected (`46` `2x` crops; `p.visible = iNNNN`, `offset = 0`); `i0192`–`i0193` publisher ads physically quarantined as `EXCLUDED`; `V01` advanced to `ADMITTED` / `ACCEPTED_AT_BOUNDARY` |
+| CM-SH-003 | 2026-12-26 | Closed `CM-JP-V01` (`CM-WV-0001`) full visual inspection (`CM-COMP-0001`–`0006`, `CM-PG-0001`–`0016`, `CM-SD-0001`) | `197/197` admitted occurrences visually inspected (`62` distinct `2x` crops across `52` pages [reconciled from V01 errata]; `p.visible = iNNNN`, `offset = 0`); `i0192`–`i0193` publisher ads physically quarantined as `EXCLUDED`; `V01` advanced to `ADMITTED` / `ACCEPTED_AT_BOUNDARY` |
 | CM-SH-004 | 2026-12-26 | Closed `CM-JP-V02` (`CM-WV-0002`) full visual inspection (`CM-COMP-0007`–`0012`, `CM-PG-0017`–`0035`, `CM-SD-0002`–`0004`) | `197/197` admitted occurrences visually inspected (`48` `2x` crops + `15` Turn 2 pixel reinspections; `p.visible = iNNNN`, `offset = 0`); `i0192`–`i0193` May 2019 publisher ads physically quarantined as `EXCLUDED`; `i0188`–`i0191` & `i0197` inspected strictly post-`CM-FREEZE-V02-EXIT`; `V02` advanced to `ADMITTED` / `ACCEPTED_AT_BOUNDARY` |
 | CM-SH-005 | 2026-12-26 | Closed `CM-JP-V03` (`CM-WV-0003`) full visual inspection (`CM-COMP-0013`–`0018`, `CM-PG-0036`–`0054`, `CM-SD-0005`–`0007`) | `197/197` admitted occurrences visually inspected (`31` Turn 1 `2x` crops + `22` Turn 2 pixel reinspections; `p.visible = iNNNN`, `offset = 0`); `i0192`–`i0193` August 2019 publisher ads physically quarantined as `EXCLUDED`; `i0186`–`i0191` & `i0197` inspected strictly post-`CM-FREEZE-V03-EXIT`; `V03` advanced to `ADMITTED` / `ACCEPTED_AT_BOUNDARY` under `CM-TX-0003` |
 

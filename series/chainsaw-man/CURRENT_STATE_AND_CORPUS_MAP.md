@@ -2,7 +2,7 @@
 title: "Chainsaw Man — Current State and Corpus Map"
 artifact_id: CM_CURRENT_STATE
 artifact_type: current_state_and_corpus_map
-version: "1.5"
+version: "1.6"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -76,6 +76,8 @@ There are no existing future studies or historical generations. The architecture
 | `V01` | `CM-WV-0001` | Ch. 1–7 (`犬とチェンソー` – `ニャーコの行方`; `197/197` admitted occurrences inspected, incl. post-freeze `i0191` omake & `i0197` jacket flaps) | [V01 deep reading](readings/CM_JP_V01_READING.md) | `CM-TX-0001` (checkpoint `CM_CP01` scheduled at or before `V04`) | `i0192`–`i0193` (unrelated March 2019 Jump Comics ads) |
 | `V02` | `CM-WV-0002` | Ch. 8–16 (`チェンソー VS コウモリ` – `はじめての味(あじ)`; `197/197` admitted occurrences inspected, incl. post-freeze `i0188`–`i0191` bonus & `i0197` jacket flaps) | [V02 deep reading](readings/CM_JP_V02_READING.md) | `CM-TX-0002` (checkpoint `CM_CP01` stays on schedule at `V04`) | `i0192`–`i0193` (unrelated May 2019 Jump Comics ads) |
 | `V03` | `CM-WV-0003` | Ch. 17–25 (「デンジを殺(ころ)せ」 (“Kill Denji”) – 「ゴースト・ヘビ・チェンソー」 (“Ghost, Snake, Chainsaw”); `197/197` admitted occurrences inspected, incl. post-freeze `i0186`–`i0191` bonus & `i0197` jacket flaps) | [V03 deep reading](readings/CM_JP_V03_READING.md) | `CM-TX-0003` (checkpoint `CM_CP01` stays on schedule at `V04`; Himeno death & Division 4 ambush flagged) | `i0192`–`i0193` (unrelated August 2019 Jump Comics ads) |
+
+Read V01 with its [receipt errata](CHECKPOINT_AND_MODEL_COVERAGE_REGISTER.md#errata-to-the-c0c1-gates-and-cm-tx-0001-2026-12-26) and [claim revisions](EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md#claim-revisions-cm-r-0001cm-r-0003-2026-12-26). The reading keeps its original wording.
 
 The [standing source-reading configuration](CM_SYNTHESIS_ARCHITECTURE.md#independent-source-reading) applies at the first separately authorized unit. The `CM-TX` transaction retains the contribution evidence and its disposition.
 
