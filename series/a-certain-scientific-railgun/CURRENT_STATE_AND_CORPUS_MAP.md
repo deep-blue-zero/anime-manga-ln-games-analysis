@@ -3,12 +3,12 @@ title: "A Certain Scientific Railgun — Current entrypoint"
 artifact_id: RG_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-scientific-railgun
-version: "1.49"
+version: "1.50"
 generation: INITIAL_BOOTSTRAP
 status: canonical
 authority_scope: active_sequential_run_entrypoint
 scope: "Current entrypoint"
-source_boundary: "Japanese collected manga witnesses RG-JP-V01 through RG-JP-V20 verified and bound; continuous sequential run authorized for eligible main-narrative chapters V01_CH001 through V20_CH162 with mandatory per-volume reconciliation; RG-JP-V01 through RG-JP-V06 fully reconciled (1,292/1,292 spines accounted for, V01-V06 checkpoints frozen; 87p V03/V05/V06 extras excluded); RG-JP-V07 active through V07_CH039 (51/229 spines read; V07_PARATEXT_FRONT sealed; V07_EXTRA_001 @38, V07_EXTRA_002 @57-@71 15p short story & V07_EXTRA_003 @72 skipped & V07_EXTRA_001-007 excluded; V07_CH040 authorized next); V07_CH040-V20_CH162 unread; bonus/omake extras, later local V21 acquisition, and all other franchise works/adaptations excluded"
+source_boundary: "Japanese collected manga witnesses RG-JP-V01 through RG-JP-V20 verified and bound; continuous sequential run authorized for eligible main-narrative chapters V01_CH001 through V20_CH162 with mandatory per-volume reconciliation; RG-JP-V01 through RG-JP-V06 fully reconciled (1,292/1,292 spines accounted for, V01-V06 checkpoints frozen; 87p V03/V05/V06 extras excluded); RG-JP-V07 active through V07_CH040 (88/229 spines read; V07_PARATEXT_FRONT sealed; V07_EXTRA_001 @38, V07_EXTRA_002 @57-@71 15p short story, V07_EXTRA_003 @72 & V07_EXTRA_004 @110 skipped & V07_EXTRA_001-007 excluded; V07_CH041 authorized next); V07_CH041-V20_CH162 unread; bonus/omake extras, later local V21 acquisition, and all other franchise works/adaptations excluded"
 canonical_home: series/a-certain-scientific-railgun/CURRENT_STATE_AND_CORPUS_MAP.md
 supersedes: []
 superseded_by: []
@@ -28,15 +28,15 @@ project_initialization:
     - RG_CLAIMS_AND_FORM.md
     - RG_RECONSTRUCTION_CONTRACT.md
   sequential_analysis_lock: open
-  next_permitted_operation: V07_CH040
+  next_permitted_operation: V07_CH041
 sequential_execution:
   run_id: RG-RUN-20261220-V01-V20
   mode: continuous_sequential
   unit_type: chapter
   authorized_start: V01_CH001
   terminal_boundary: V20_CH162
-  committed_high_water_mark: V07_CH039
-  next_candidate_operation: V07_CH040
+  committed_high_water_mark: V07_CH040
+  next_candidate_operation: V07_CH041
   confirmation_between_units: false
   run_state: active
 supplemental_execution:
@@ -48,7 +48,7 @@ supplemental_execution:
 
 Canonical root and continuing branch: `series/a-certain-scientific-railgun`. Japanese source identity: **とある魔術の禁書目録外伝 とある科学の超電磁砲**. This is a distinct manga project within the A Certain franchise, not an alias for another manga, a global franchise study or authorization to combine their character states.
 
-**SEQUENTIAL_ANALYSIS_LOCK = OPEN**. Active owner-authorized run `RG-RUN-20261220-V01-V20` operates in `continuous_sequential` mode across individual published main-narrative chapter units (`unit_type: chapter`) from `V01_CH001` (`第一話 七月十六日` in `RG-JP-V01`) through `V20_CH162` (`第162話` in `RG-JP-V20`, followed by mandatory `RG-JP-V20` full-volume reconciliation). Current accepted and integrated high-water mark: **`V07_CH039`** (`RG-JP-V01`–`RG-JP-V06` fully reconciled with frozen checkpoints `RG_V01`–`RG_V06` accounting for `1,292/1,292` spines + `RG-JP-V07` active `51/229` spines [`1,218` cumulative main-chapter span pages across `39` accepted chapters closing both the Level Upper and Sisters arcs; zero same-model acceptance debt]; PR `#1019` updated on `2026-12-22` with append-only `V01_CH007` qualification erratum `RG-C406` / `RG-S306` and full analysis through `V07_CH039`). Next permitted and candidate operation: **`V07_CH040`** (`第四十話` in `RG-JP-V07`, `@73`–`@109`, `37`p, `18` spreads, cleanly skipping excluded `15`-page short story `V07_EXTRA_002` at `@57`–`@71` and `V07_EXTRA_003` at `@72`; keeping `V07_PARATEXT_FRONT` `@1`–`@4` strictly sealed until `V07_RECONCILIATION` and all `7` `V07_EXTRA_001`–`V07_EXTRA_007` spans [`21`p] strictly excluded/uninspected). Supplemental and cross-franchise narrative admission remains `CLOSED` / `NOT_AUTHORIZED`.
+**SEQUENTIAL_ANALYSIS_LOCK = OPEN**. Active owner-authorized run `RG-RUN-20261220-V01-V20` operates in `continuous_sequential` mode across individual published main-narrative chapter units (`unit_type: chapter`) from `V01_CH001` (`第一話 七月十六日` in `RG-JP-V01`) through `V20_CH162` (`第162話` in `RG-JP-V20`, followed by mandatory `RG-JP-V20` full-volume reconciliation). Current accepted and integrated high-water mark: **`V07_CH040`** (`RG-JP-V01`–`RG-JP-V06` fully reconciled with frozen checkpoints `RG_V01`–`RG_V06` accounting for `1,292/1,292` spines + `RG-JP-V07` active `88/229` spines [`1,255` cumulative main-chapter span pages across `40` accepted chapters; zero same-model acceptance debt]; PR `#1019` merged into `main` on `2026-12-23`, with post-update P2 qualifications logged append-only at `RG-C414` / `RG-S314`). Next permitted and candidate operation: **`V07_CH041`** (`第四十一話` in `RG-JP-V07`, `@111`–`@147`, `37`p, `18` spreads, cleanly skipping excluded `V07_EXTRA_004` at `@110`; keeping `V07_PARATEXT_FRONT` `@1`–`@4` strictly sealed until `V07_RECONCILIATION` and all `7` `V07_EXTRA_001`–`V07_EXTRA_007` spans [`21`p] strictly excluded/uninspected). Supplemental and cross-franchise narrative admission remains `CLOSED` / `NOT_AUTHORIZED`.
 
 ## Active run scope, witness verification and boundaries
 
@@ -117,6 +117,7 @@ Pre-activation verification completed on 2026-12-21 satisfied `RG-SRC-01` throug
 | [checkpoints/RG_V06_CHECKPOINT.md](checkpoints/RG_V06_CHECKPOINT.md) | Frozen Volume 06 full-container reconciliation, cross-model audit, linked `V06_CH033` `@66::panel/2` 3D erratum (`RG-C395`), and prospective Volume 7 exit freeze (`RG-JP-V06`, `245/245` spines) |
 | [readings/RG_V07_CH038_DEEP_READING.md](readings/RG_V07_CH038_DEEP_READING.md) | Accepted canonical deep reading of `V07_CH038` (`第38話：八月二十一日⑥`, Volume 7 Opener, `RG-JP-V07` `@5`–`@37`, `33`p [`32`p diegesis + `@37` white logo divider leaf], `16` spreads / `3` seamless cross-gutter spreads; plasma disruption via closed-loop Sister `ネットワーク`, ruby-stripped `妹だから`, `3`-page acoustic vacuum, `11`-page falling-coin bracket, childhood `12`-helicopter siege & deterrence flashback, chiasmic `最強(さいじゃく)`/`最弱(さいきょう)` right-fist knockout & double collapse) |
 | [readings/RG_V07_CH039_DEEP_READING.md](readings/RG_V07_CH039_DEEP_READING.md) | Accepted canonical deep reading of `V07_CH039` (`第39話：八月二十二日`, Sisters Arc Epilogue, `RG-JP-V07` `@39`–`@56`, `18`p = `100%` continuous diegesis, `8` spreads / `0` split panels; `@54::P3–5` reader-montage boundary & relayed cessation testimony qualified via append-only erratum [RG-C414](RG_CLAIMS_AND_FORM.md#erratum-pr1019-p2-qualifications) / `RG-S314`) |
+| [readings/RG_V07_CH040_DEEP_READING.md](readings/RG_V07_CH040_DEEP_READING.md) | Accepted canonical deep reading of `V07_CH040` (`第40話：派閥①`, `RG-JP-V07` `@73`–`@109`, `37`p [`35`p diegesis + segregated `@76::p74` title/profile splash & `@109` white logo divider leaf], `18` spreads / `0` split panels; Tokiwadai dual dorms & IC-card `男子禁制` `学舎の園`, `婚后光子` debut & double-blind `海原美月` misidentification, `海原光貴` `三日連続` encounters, `新学期――` `派閥` models & `食蜂様`'s `大名行列` debut, Kuroko's `78.23 m` `5/5` test & realpolitik deterrence, & Mikoto's pool-attenuated PE Railgun test) |
 
 The [standing source-reading team](RG_SYNTHESIS_ARCHITECTURE.md#team-for-a-source-reading) applies to every chapter unit (`V01_CH001` onward) under the owner-confirmed cross-model allocation verified via runtime probes on 2026-12-21: Principal Analyst/Integrator (**Gemini Neon, Extra High**), Independent Institutional/Causal/Knowledge Specialist (**Gemini Neon, High**, escalating to **Extra High** on evidence-dense units), Independent Character/Relationship/Japanese-and-Visual-Form Specialist when warranted (**Gemini Carbon, High**), and Independent Source-First Critical Reviewer (**Gemini Carbon, High**), with non-narrative technical work confined to **Gemini Helium** (never used for analytical or review roles). Principal and reviewer run on distinct model families to reduce correlated errors, with Carbon assigned to verification-heavy critical review and Japanese/visual perception. Each unit closes atomically before the next unit opens, and each volume closes with complete-image reconciliation and a frozen `checkpoints/RG_Vnn_CHECKPOINT.md` artifact.
 
