@@ -54,7 +54,7 @@ Reviewed analysis subjects in the `love-live-superstar` namespace of the [Charac
 - Series: `love-live-superstar`
 - Continuity: `love-live-superstar-television-anime`
 - Inclusion basis: `DEDICATED`
-- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
   - _None._
 - Analytical coverage:
