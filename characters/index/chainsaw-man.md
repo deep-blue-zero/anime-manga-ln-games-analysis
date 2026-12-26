@@ -334,13 +334,15 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - _None._
 - Analytical coverage:
   - `volume-10`: MANGA VOLUME: Volume 10, Chapters 86–88: alive, brainwashed and deployed in Special Division 5. No autonomous speech or choice is shown.; continuity `japanese-manga`
+  - `volume-11`: MANGA VOLUME: Volume 11: in the Special Division 5 cemetery lineup under Control and downed by the decoy Pochita. No page after the battle shows the Division 5 fighters; later state and de-conditioning stay open (CM-D-0043). No autonomous speech, choice or restored agency is shown.; continuity `japanese-manga`
   - `volumes-07-08`: MANGA VOLUME: Volumes 07–08: debut through the Volume 08 decapitation. Her return in Volume 10 is a separate entry; the weapon devil's title and earlier life are unprinted, and the bonus pages after Volume 08 are paratext.; continuity `japanese-manga`
 - Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger V07–V10: CM-C-0043 and CM-C-0051 on Quanxi; V10: CM-C-0051.v2, CM-C-0074 and CM-D-0033](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V07–V10: CM-S-0087 and Quanxi's directed ties; V10 records](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-claim-ledger` — Claim ledger V07–V10: CM-C-0043 and CM-C-0051 on Quanxi; V10: CM-C-0051.v2, CM-C-0074 and CM-D-0033; V11: CM-C-0074.v2 and CM-D-0043](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V07–V10: CM-S-0087 and Quanxi's directed ties; V10 records; V11: Special Division 5 state and CM-A-0114](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v07-reading` — V07 deep reading: the demand for her partners' rights, the assassination mission, the attack and rejecting Kishibe's plot](../../series/chainsaw-man/readings/CM_JP_V07_READING.md)
   - [`cm-v08-reading` — V08 deep reading: the weapon-merged form, the chosen-ignorance creed, grief, surrender and execution](../../series/chainsaw-man/readings/CM_JP_V08_READING.md)
   - [`cm-v10-reading` — V10 deep reading: live return in Special Division 5 under Control and renewed defeat](../../series/chainsaw-man/readings/CM_JP_V10_READING.md)
+  - [`cm-v11-reading` — V11 deep reading: Special Division 5 cemetery lineup under Control and defeat by the decoy Pochita](../../series/chainsaw-man/readings/CM_JP_V11_READING.md)
   - [`cm-voice-register` — Voice register V07: CM-L-0059 and CM-L-0061, Quanxi's Chinese orders and ignorance maxim](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="reze"></a>
@@ -363,13 +365,15 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - _None._
 - Analytical coverage:
   - `volume-10`: MANGA VOLUME: Volume 10, Chapters 86–88: alive, brainwashed and deployed in Special Division 5. No autonomous speech or choice is shown. This resolves CM-D-0021.; continuity `japanese-manga`
+  - `volume-11`: MANGA VOLUME: Volume 11: in the Special Division 5 cemetery lineup under Control and downed by the decoy Pochita. No page after the battle shows the Division 5 fighters; later state and de-conditioning stay open (CM-D-0043). No autonomous speech, choice or restored agency is shown.; continuity `japanese-manga`
   - `volumes-05-06`: MANGA VOLUME: Volumes 05–06 (Chapters 40–52): the Reze arc through the Volume 06 alley collapse. Her one represented interiority is at V06 i0183–i0184; her Volume 10 return is a separate entry, and V07–V09 are not claimed.; continuity `japanese-manga`
 - Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger V05–V10: CM-C-0032 with revision, CM-C-0038 and disputes on Reze; V10: CM-C-0032.v3, CM-C-0074 and CM-D-0021](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V05–V10: CM-S-0063, causal chains and Reze's directed ties; V10 records](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-claim-ledger` — Claim ledger V05–V10: CM-C-0032 with revision, CM-C-0038 and disputes on Reze; V10: CM-C-0032.v3, CM-C-0074 and CM-D-0021; V11: CM-C-0074.v2 and CM-D-0043](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V05–V10: CM-S-0063, causal chains and Reze's directed ties; V10 records; V11: Special Division 5 state and CM-A-0114](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v05-reading` — V05 deep reading: the café courtship, night school, the rooftop killing and command of Typhoon](../../series/chainsaw-man/readings/CM_JP_V05_READING.md)
   - [`cm-v06-reading` — V06 deep reading: Bomb combat, selective sparing and carnage, the Soviet origin report, the missed train and the shared-childhood confession in the alley collapse](../../series/chainsaw-man/readings/CM_JP_V06_READING.md)
   - [`cm-v10-reading` — V10 deep reading: live return in Special Division 5 under Control and renewed defeat](../../series/chainsaw-man/readings/CM_JP_V10_READING.md)
+  - [`cm-v11-reading` — V11 deep reading: Special Division 5 cemetery lineup under Control and defeat by the decoy Pochita](../../series/chainsaw-man/readings/CM_JP_V11_READING.md)
   - [`cm-voice-register` — Voice register V05–V06: CM-L-0034, 0041, 0044, Reze](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="santa-claus"></a>

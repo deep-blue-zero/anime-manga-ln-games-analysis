@@ -63,7 +63,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`silent-witch`](characters/index/silent-witch.md) | 19 |
 | [`solo-leveling`](characters/index/solo-leveling.md) | 5 |
 | [`sound-euphonium`](characters/index/sound-euphonium.md) | 5 |
-| [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 2 |
+| [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 3 |
 | [`the-idolmaster`](characters/index/the-idolmaster.md) | 38 |
 | [`three-days-of-happiness`](characters/index/three-days-of-happiness.md) | 5 |
 | [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 14 |
@@ -411,7 +411,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Jeda Diamond](characters/index/tokyo-7th-sisters.md#jeda-diamond) | Tokyo 7th Sisters game | `tokyo-7th-sisters:jeda-diamond@game` | — |
 | [Jessica Edwards](characters/index/legend-of-the-galactic-heroes.md#jessica-edwards) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:jessica-edwards@original-novels` | — |
 | [Jinhsi](characters/index/wuthering-waves.md#jinhsi) | Wuthering Waves game | `wuthering-waves:jinhsi@game` | — |
-| [Jinshi](characters/index/the-apothecary-diaries.md#jinshi) | Japanese light novels | `the-apothecary-diaries:jinshi@japanese-light-novels` | Jinshi; 壬氏; ジンシ |
+| [Jinshi](characters/index/the-apothecary-diaries.md#jinshi) | Japanese light novels | `the-apothecary-diaries:jinshi@japanese-light-novels` | Jinshi; 壬氏; 華瑞月; ジンシ; Ka Zuigetsu |
 | [Jiro Kyoka](characters/index/my-hero-academia.md#jiro-kyoka) | My Hero Academia manga | `my-hero-academia:jiro-kyoka@manga` | — |
 | [Job Trunicht](characters/index/legend-of-the-galactic-heroes.md#job-trunicht) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:job-trunicht@original-novels` | — |
 | [John Paul](characters/index/genocidal-organ.md#john-paul) | Original novel | `genocidal-organ:john-paul@original-novel` | — |
@@ -514,6 +514,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Kōsaka Kyousuke](characters/index/oreimo.md#kosaka-kyousuke) | Oreimo original light novels | `oreimo:kosaka-kyousuke@original-light-novels` | — |
 | [Lady Nagant / Tsutsumi Kaina](characters/index/my-hero-academia.md#lady-nagant) | My Hero Academia manga | `my-hero-academia:lady-nagant@manga` | — |
 | [Laios Touden](characters/index/delicious-in-dungeon.md#laios-touden) | Japanese manga | `delicious-in-dungeon:laios-touden@manga` | ライオス; ライオス・トーデン |
+| [Lakan](characters/index/the-apothecary-diaries.md#lakan) | Japanese light novels | `the-apothecary-diaries:lakan@japanese-light-novels` | Lakan; 羅漢; ラカン |
 | [Lake Tranquility Girl (Dust 3)](characters/index/konosuba.md#dust03-lake-tranquility-girl) | Original light-novel continuity, bounded character study | `konosuba:dust03-lake-tranquility-girl@original-light-novel` | — |
 | [Lalatine](characters/index/konosuba.md#lilac-lalatine) | Original light-novel continuity, scoped cohort monograph | `konosuba:lilac-lalatine@original-light-novel` | ライラック・ロッド・ララティーナ; ララティーヌ |
 | [Lana Colette](characters/index/silent-witch.md#lana-colette) | Silent Witch Japanese light novels | `silent-witch:lana-colette@light-novel` | ラナ・コレット |

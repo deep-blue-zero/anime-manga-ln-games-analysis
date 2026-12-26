@@ -14,7 +14,9 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
 - Entity aliases:
   - Jinshi (en, SPELLING) — English-edition form, as summarized from a web search restricted to publisher sites that returned the Penguin Random House listing for The Apothecary Diaries 01 light novel (penguinrandomhouse.com/books/743645/), checked 2026-12-26; the page was not fetched. A naming fact only, not a story witness. The project also labels this spelling as its transliteration.
   - 壬氏 (ja, ORIGINAL_SCRIPT) — Attested script. Name evidence: the project's character ledger (AP-SUB-002), from the V01 ruby.
+  - 華瑞月 (ja, ORIGINAL_SCRIPT) — Personal name first attested in V03 (S49 P0063-P0065), per the character ledger's V03 update to AP-SUB-002.
   - ジンシ (ja-kana, ALTERNATIVE) — Attested V01 ruby reading, per the character ledger (AP-SUB-002).
+  - Ka Zuigetsu (ja-latn, TRANSLITERATION) — Project transliteration from the V03 ruby, per the character ledger (AP-SUB-002). Not verified as an official English spelling.
 
 #### Subject: Japanese light novels
 
@@ -26,12 +28,43 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
 - Subject aliases:
   - _None._
 - Analytical coverage:
-  - `v01`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 01 (Chapters 1-31 and the final chapter). V02 onward, adaptations and the separate Chinese Volume 15 witness are not analysed.; continuity `japanese-light-novels`
+  - `v01`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 01 (Chapters 1-31 and the final chapter). Adaptations and the separate Chinese Volume 15 witness are not analysed.; continuity `japanese-light-novels`
+  - `v02`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 02. Adaptations and the separate Chinese Volume 15 witness are not analysed; V04 onward is not yet read.; continuity `japanese-light-novels`
+  - `v03`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 03. Adaptations and the separate Chinese Volume 15 witness are not analysed; V04 onward is not yet read.; continuity `japanese-light-novels`
 - Reviewed current evidence:
-  - [`v01-character-ledger` — Character ledger: AP-SUB-002, state AP-CS-0002, directed ties involving him and register rows AP-L-0001, L-0002 and related](../../series/the-apothecary-diaries/CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md)
-  - [`v01-claim-ledger` — Claim ledger: AP-C-0003 and the other claims that name him](../../series/the-apothecary-diaries/CLAIM_EVIDENCE_AND_REVISION_LEDGER.md)
+  - [`v01-character-ledger` — Character ledger: AP-SUB-002, states AP-CS-0002, 0014 and 0026, directed ties and register rows (V01-V03)](../../series/the-apothecary-diaries/CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md)
+  - [`v01-claim-ledger` — Claim ledger: AP-C-0003 with later revisions and AP-D-0001 and other claims naming this subject (V01-V03)](../../series/the-apothecary-diaries/CLAIM_EVIDENCE_AND_REVISION_LEDGER.md)
   - [`v01-deep-reading` — V01 deep reading: state profile, causal close reading, directed ties, voice and focalization (sections 3-6)](../../series/the-apothecary-diaries/readings/AP_JP_V01_READING.md)
-  - [`v01-serial-ledger` — Serial ledger: V01 knowledge-asymmetry and causal rows that name this subject](../../series/the-apothecary-diaries/SERIAL_CAUSAL_AND_KNOWLEDGE_LEDGER.md)
+  - [`v01-serial-ledger` — Serial ledger: V01-V03 knowledge-asymmetry and causal rows that name this subject](../../series/the-apothecary-diaries/SERIAL_CAUSAL_AND_KNOWLEDGE_LEDGER.md)
+  - [`v02-deep-reading` — V02 deep reading: character evolution, causal close reading, directed ties, voice and focalization (sections 4-6)](../../series/the-apothecary-diaries/readings/AP_JP_V02_READING.md)
+  - [`v03-deep-reading` — V03 deep reading: character evolution, causal close reading, directed ties, voice and focalization (sections 4-6)](../../series/the-apothecary-diaries/readings/AP_JP_V03_READING.md)
+
+<a id="lakan"></a>
+
+### Lakan
+
+- Entity ID: `the-apothecary-diaries:lakan`
+- Entity aliases:
+  - Lakan (en, SPELLING) — English form, as summarized from a web search that returned publisher listings for The Apothecary Diaries light novel (j-novel.club/s/the-apothecary-diaries/ and squareenixmangaandbooks.square-enix-games.com/en-us/product/9781646094233), checked 2026-12-26; the pages were not fetched. A naming fact only, not a story witness. The project also labels this spelling as its transliteration (alternate Rakan).
+  - 羅漢 (ja, ORIGINAL_SCRIPT) — Attested script. Name evidence: the project's character ledger (AP-SUB-024), from the V02 ruby.
+  - ラカン (ja-kana, ALTERNATIVE) — Attested V02 ruby reading, per the character ledger (AP-SUB-024).
+
+#### Subject: Japanese light novels
+
+- Analysis subject ID: `the-apothecary-diaries:lakan@japanese-light-novels`
+- Series: `the-apothecary-diaries`
+- Continuity: `japanese-light-novels`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `v02`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 02. His V03 appearances are offstage references and are not claimed; rival accounts of the conception wager stay open (AP-D-0011).; continuity `japanese-light-novels`
+- Reviewed current evidence:
+  - [`character-ledger` — Character ledger: AP-SUB-024, state AP-CS-0015, ties AP-REL-0017 to 0021, 0024 and 0031, register row AP-L-0016](../../series/the-apothecary-diaries/CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md)
+  - [`claim-ledger` — Claim ledger: AP-C-0014, AP-C-0015 and AP-D-0011](../../series/the-apothecary-diaries/CLAIM_EVIDENCE_AND_REVISION_LEDGER.md)
+  - [`serial-ledger` — Serial ledger: timeline and knowledge rows on Lakan and Fengxian](../../series/the-apothecary-diaries/SERIAL_CAUSAL_AND_KNOWLEDGE_LEDGER.md)
+  - [`v02-deep-reading` — V02 deep reading: Lakan's arc, perception, wager with Maomao and redemption of Fengxian (sections 4-6, Movement V)](../../series/the-apothecary-diaries/readings/AP_JP_V02_READING.md)
 
 <a id="maomao"></a>
 
@@ -53,9 +86,13 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
 - Subject aliases:
   - 小猫 (ja, ALTERNATIVE) — Address used by Gaoshun, recorded in the character ledger (AP-SUB-001, AP-REL-0009).
 - Analytical coverage:
-  - `v01`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 01 (Chapters 1-31 and the final chapter). V02 onward, adaptations and the separate Chinese Volume 15 witness are not analysed.; continuity `japanese-light-novels`
+  - `v01`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 01 (Chapters 1-31 and the final chapter). Adaptations and the separate Chinese Volume 15 witness are not analysed.; continuity `japanese-light-novels`
+  - `v02`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 02. Adaptations and the separate Chinese Volume 15 witness are not analysed; V04 onward is not yet read.; continuity `japanese-light-novels`
+  - `v03`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 03. Adaptations and the separate Chinese Volume 15 witness are not analysed; V04 onward is not yet read.; continuity `japanese-light-novels`
 - Reviewed current evidence:
-  - [`v01-character-ledger` — Character ledger: AP-SUB-001, state AP-CS-0001, directed ties involving her and register rows AP-L-0003, L-0004 and related](../../series/the-apothecary-diaries/CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md)
-  - [`v01-claim-ledger` — Claim ledger: AP-C-0002 and the other claims that name her](../../series/the-apothecary-diaries/CLAIM_EVIDENCE_AND_REVISION_LEDGER.md)
+  - [`v01-character-ledger` — Character ledger: AP-SUB-001, states AP-CS-0001, 0013 and 0025, directed ties and register rows (V01-V03)](../../series/the-apothecary-diaries/CHARACTER_RELATIONSHIP_AND_REGISTER_LEDGER.md)
+  - [`v01-claim-ledger` — Claim ledger: AP-C-0002 with later revisions and other claims naming this subject (V01-V03)](../../series/the-apothecary-diaries/CLAIM_EVIDENCE_AND_REVISION_LEDGER.md)
   - [`v01-deep-reading` — V01 deep reading: state profile, causal close reading, directed ties, voice and focalization (sections 3-6)](../../series/the-apothecary-diaries/readings/AP_JP_V01_READING.md)
-  - [`v01-serial-ledger` — Serial ledger: V01 knowledge-asymmetry and causal rows that name this subject](../../series/the-apothecary-diaries/SERIAL_CAUSAL_AND_KNOWLEDGE_LEDGER.md)
+  - [`v01-serial-ledger` — Serial ledger: V01-V03 knowledge-asymmetry and causal rows that name this subject](../../series/the-apothecary-diaries/SERIAL_CAUSAL_AND_KNOWLEDGE_LEDGER.md)
+  - [`v02-deep-reading` — V02 deep reading: character evolution, causal close reading, directed ties, voice and focalization (sections 4-6)](../../series/the-apothecary-diaries/readings/AP_JP_V02_READING.md)
+  - [`v03-deep-reading` — V03 deep reading: character evolution, causal close reading, directed ties, voice and focalization (sections 4-6)](../../series/the-apothecary-diaries/readings/AP_JP_V03_READING.md)
