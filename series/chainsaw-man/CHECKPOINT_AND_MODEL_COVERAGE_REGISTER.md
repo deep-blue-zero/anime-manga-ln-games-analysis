@@ -2,7 +2,7 @@
 title: "Chainsaw Man — Checkpoint and Model Coverage Register"
 artifact_id: CM_CHECKPOINT_REGISTER
 artifact_type: checkpoint_model_coverage_register
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -18,7 +18,7 @@ last_updated: 2026-12-26
 
 ## Responsibility and schemas
 
-This register separates actual source closure, longitudinal reconciliation, synthesis readiness and independently assessed model scope. No run, frontier, checkpoint, subject model or readiness grade exists.
+This register separates actual source closure, longitudinal reconciliation, synthesis readiness and independently assessed model scope. At INITIAL (2026-11-07) no run, frontier, checkpoint, subject model or readiness grade existed. The gate and transaction records below hold the current run and frontier. No longitudinal checkpoint, subject model or readiness grade exists yet.
 
 | Record / key | Required fields |
 |---|---|
@@ -84,6 +84,7 @@ Append actual outcomes with their source boundary; never fabricate hashes, revie
 | CM-INT-H001 | 2026-11-07 | Initialized transaction, coverage, dependency, handoff and gate schemas | CLOSED bootstrap; no source or model work begun |
 | CM-INT-H002 | 2026-12-26 | Passed C0 foundation review (`CM-GR-0001`) and C1 witness/capability/authorization gate (`CM-GR-0002`) | Opened `SEQUENTIAL_ANALYSIS_LOCK = OPEN` for `CM-RUN-20261226-V01-V24` (`V01`–`V24` `continuous_sequential`, high-water mark `NONE`, next `V01`) |
 | CM-INT-H003 | 2026-12-26 | Closed atomic sequential volume transaction `CM-TX-0001` (`CM-JP-V01` / `CM-WV-0001`) | Accepted [V01 reading](readings/CM_JP_V01_READING.md), synchronized all 5 registers (`CM-SH-003`, `CM-ST-H002`, `CM-VH-002`, `CM-EH-002`), advanced high-water mark to `V01`, next `V02` |
+| CM-INT-H004 | 2026-12-26 | Recorded errata to `CM-GR-0001`, `CM-GR-0002` and `CM-TX-0001`, and claim revisions `CM-R-0001`–`0003` | Receipt and claim corrections only; the V01 reading's text, the high-water mark and the next operation are unchanged |
 
 ## Sequential Volume Transactions (`CM-TX`)
 
@@ -111,3 +112,17 @@ Append actual outcomes with their source boundary; never fabricate hashes, revie
   - *Finding 9 (`MINOR_REFINEMENT`) & Finding 10 (`OBSERVATION_NOTE` Specialist Slip Guardrail):* `ADOPTED_ENFORCED` — replaced `"both boys"` / `"the monster"`, stabilized `"breasts"`, and rejected pixel-falsified specialist slips (`D.O.E` → `D.E.P` `i0116`/`i0121`; `ペっ` → `ベっ` `i0012`; `i0163 / panel 4` → `panel 3`; `i0113 / panel 5` → `panel 6`; `生ぎてる` → `生きてる` `i0055`; `i0017 / panel 6` slumped hanging figure on vertical twisted rope; `デンジ` first attested `i0009 / panel 2` not `i0011`).
 - **§15.6 Bounded Editorial Audit & Locator Retrieval Test:** Sampled Front Matter/Synopsis, Ch. 3–5 middle movements, §5 Name Table, §7 Major Relationships, and §§11–13 Exit. §15.9 third-person academic voice `PASS` (`0` analyst first-person hits); §15.8 parenthetical English glosses `PASS` (`0` unglossed quote warnings); §15.2 name/reading evidence `PASS`; referential classifications verified (`KNOWLEDGE_BOUNDARY_REQUIRED` for Makima `i0054`–`i0083` & `i0155` `一匹`; `SOURCE_REQUIRED_ANONYMITY` for all unnamed figures; `INCORRECT_IDENTITY_OR_ATTRIBUTION` `"Sixteen-ish"` deleted; `UNNECESSARY_GENERICIZATION` replaced; `AMBIGUOUS_REFERENT` unilateral edge symmetrized). Locator spot-check across `24` Turn 2 reinspected `2x` crops + deterministic range/exclusion check: `100% PASS` (`0` errors, `0` warnings).
 - **Completion Decision:** **`ACCEPTED_AT_BOUNDARY`** (`V01` closed atomically; next permitted operation: `V02`).
+
+### Errata to the C0/C1 gates and `CM-TX-0001` (2026-12-26)
+
+These entries correct the receipts above and the V01 reading, whose text stays as accepted. They rest on the committed records. No page was reinspected for them.
+
+| Record corrected | Correction | State |
+|---|---|---|
+| `CM-GR-0001`, reviewer | The gate record says an independent review took place. It does not name the reviewing context, which the `CM-GR` schema requires, or a commit or digest for the files reviewed. | OPEN. The author supplies both from the original receipt. |
+| `CM-GR-0002`, exposure | Four contexts viewed `i0001`, `i0194`–`i0196` and `i0198`–`i0199` before the lock opened. This was real exposure before entry, although the leaves are paratext. | RESOLVED from the [source register](SOURCE_AND_PAGE_REGISTER.md#pre-lock-apparatus-verification-cm-wv-0001-non-narrative-leaves). |
+| V01 reading §1.2 and §4, exit freeze | The reading says the exit freeze came before inspection of `i0191` and `i0194`–`i0199`. For the four contexts above, only `i0191` and `i0197` could be first seen after the freeze. Their later view of the other five leaves was a reinspection. | RESOLVED from the same record. |
+| `CM-TX-0001`, Lane C range | Lane C is recorded as inspecting `i0001`–`i0199`. `CM-COMP-0005` records `i0192`–`i0193` as quarantined and never inspected. Both cannot be exact. | OPEN. The author states each lane's actual range and discloses any exposure to the two advertisements. |
+| V01 reading §1.1, crop count | The reading counts `46` `2x` crops but lists `52` different pages. The registers repeat `46`. | OPEN. The author reconciles the count against the crop receipt. Until then, do not cite either number as verified. |
+| V01 reading §13.1, manifest | The manifest reverses two prefixes. Rendering shifts are `CM-F-0001`–`0004` and recurrences are `CM-X-0001`–`0006`, as in the [visual register](VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md). | RESOLVED. |
+| V01 reading §4, freezes inside the volume | The familiarity limit in §1.3 applies to `CM-FREEZE-V01-CH1`, `CH3` and `CH5` as well as to the exit forecasts. None of them earns independent prospective credit. | RESOLVED. |

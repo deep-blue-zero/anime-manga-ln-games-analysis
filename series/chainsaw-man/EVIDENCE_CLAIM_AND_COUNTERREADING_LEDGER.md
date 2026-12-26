@@ -2,7 +2,7 @@
 title: "Chainsaw Man — Evidence, Claim and Counterreading Ledger"
 artifact_id: CM_CLAIM_LEDGER
 artifact_type: evidence_claim_counterreading_ledger
-version: "1.1"
+version: "1.2"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -18,7 +18,7 @@ last_updated: 2026-12-26
 
 ## Responsibility and schemas
 
-This ledger preserves recoverable evidence, serious competing interpretations and claim history. No literary claim, primary quotation or forecast exists now.
+This ledger preserves recoverable evidence, serious competing interpretations and claim history. At INITIAL (2026-11-07) it held no literary claim, primary quotation or forecast; the volume sections below hold the current records.
 
 | Record / key | Required fields |
 |---|---|
@@ -52,6 +52,7 @@ Forecasts freeze before source exposure. Exposed tests are RETROSPECTIVE_CONSIST
 |---|---|---|---|
 | CM-EH-001 | 2026-11-07 | Initialized evidence, counterreading, dispute and revision schemas | Administrative baseline only |
 | CM-EH-002 | 2026-12-26 | Integrated `CM-JP-V01` (`CM-WV-0001`) accepted reading ([V01 reading](readings/CM_JP_V01_READING.md)) | Added `CM-E-0001`–`0012`, `CM-C-0001.v1`–`0010.v1`, `CM-D-0001`–`0003`, `CM-FC-0001`–`0004` |
+| CM-EH-003 | 2026-12-26 | Revised claims on committed evidence, without page reinspection | Added `CM-R-0001`–`0003`, `CM-C-0004.v2` and `CM-C-0009.v2`; `.v1` wording retained |
 
 ## Volume 01 (`CM-JP-V01` / `CM-WV-0001`) Evidence, Claims, Disputes & Forecasts
 
@@ -79,12 +80,12 @@ Forecasts freeze before source exposure. Exposed tests are RETROSPECTIVE_CONSIST
 | `CM-C-0001.v1` | `INFERENCE` / `HIGH` | `V01` | Denji's outward docility is tactical survivalism calibrated to extreme deprivation (`CM-E-0001`, `CM-E-0002`, `CM-E-0007`, `CM-E-0011`). *Rival:* conditioned compliance upgraded by better sensory bribes. | [V01 reading §3, §12](readings/CM_JP_V01_READING.md) |
 | `CM-C-0002.v1` | `INFERENCE` / `HIGH` | `V01` | Beneath crude material/sexual appetites, Denji shows unrewarded Pochita-anchored empathy (`CM-E-0006`, `CM-E-0007`, `CM-E-0008`, `CM-E-0012`). *Rival:* empathy surfaces only alongside self-interest (`CM-D-0002`). | [V01 reading §4, §12](readings/CM_JP_V01_READING.md) |
 | `CM-C-0003.v1` | `INFERENCE` / `HIGH` | `V01` | Reaching scarcity-forged security triggers hedonic flatness (`i0123`), making Denji's breast goal a structural substitute for conviction (`CM-E-0008`). *Rival:* ordinary adolescent fixation without existential crisis. | [V01 reading §4, §12](readings/CM_JP_V01_READING.md) |
-| `CM-C-0004.v1` | `OBSERVATION` / `HIGH` | `V01` | Denji is neither ordinary human nor Fiend (`魔人`): unnamed dual-scent state (`i0080`–`i0081`), self-bleeding anemia (`i0079`), devil-blood combat recovery (`i0184`), foul-tasting yet healing blood (`i0166`–`i0167`). | [V01 reading §5, §8](readings/CM_JP_V01_READING.md) |
+| `CM-C-0004.v1` | `OBSERVATION` / `HIGH` | `V01` | Denji is neither ordinary human nor Fiend (`魔人`): unnamed dual-scent state (`i0080`–`i0081`), self-bleeding anemia (`i0079`), devil-blood combat recovery (`i0184`), foul-tasting yet healing blood (`i0166`–`i0167`). *Revised:* `CM-C-0004.v2`. | [V01 reading §5, §8](readings/CM_JP_V01_READING.md) |
 | `CM-C-0005.v1` | `INFERENCE` / `HIGH` | `V01` | Makima manages Denji via calibrated threat/reward oscillation (`CM-E-0005`, `CM-E-0007`) while answering to state superiors enforcing canine-instrument doctrine (`CM-E-0010`). *Rival:* pragmatic institutional realism (`CM-D-0001`). | [V01 reading §7, §11](readings/CM_JP_V01_READING.md) |
 | `CM-C-0006.v1` | `OBSERVATION` / `HIGH` | `V01` | Zero Makima interiority appears across `179` main-narrative chapter occurrences (`178` story pages), leaving her motives, ontology, and combat capacities undetermined at `V01` exit. | [V01 reading §5, §6](readings/CM_JP_V01_READING.md) |
 | `CM-C-0007.v1` | `INFERENCE` / `HIGH` | `V01` | Hayakawa Aki merges genuine bereavement trauma (`i0096`, `i0119`) and jealous/indebted devotion to Makima (`i0102`, `i0108`) with domestic restraint (`i0112`–`i0113`), civic police solidarity (`i0119`), and candid dissent (`i0156`, `i0158`). | [V01 reading §5, §7](readings/CM_JP_V01_READING.md) |
 | `CM-C-0008.v1` | `INFERENCE` / `HIGH` | `V01` | Power's Ch. 5–6 deception stems from Bat Devil hostage coercion over Nyāko (`CM-E-0011`); her wilderness flashback proves authentic archaic solitude speech and genuine predator-to-companion transformation (`i0175`–`i0180`). | [V01 reading §4, §9](readings/CM_JP_V01_READING.md) |
-| `CM-C-0009.v1` | `OBSERVATION` / `HIGH` | `V01` | Volume 1 establishes four core mechanics: fear-name power scaling (`i0157`), blood healing (`i0018`, `i0167`), Fiend corpse-possession morphology (`i0115`), and formal `契約` vs. unenforceable `約束` (`i0172`). | [V01 reading §8](readings/CM_JP_V01_READING.md) |
+| `CM-C-0009.v1` | `OBSERVATION` / `HIGH` | `V01` | Volume 1 establishes four core mechanics: fear-name power scaling (`i0157`), blood healing (`i0018`, `i0167`), Fiend corpse-possession morphology (`i0115`), and formal `契約` vs. unenforceable `約束` (`i0172`). *Revised:* `CM-C-0009.v2`. | [V01 reading §8](readings/CM_JP_V01_READING.md) |
 | `CM-C-0010.v1` | `OBSERVATION` / `HIGH` | `V01` | `公安対魔特異4課` (numeral `4` unglossed) operates as a police-resented probationary experiment inside a jurisdictionally regulated hunter market (`業務妨害`, `i0141`) and Cold War geopolitical frame (`ソ連`, `i0154`). | [V01 reading §8](readings/CM_JP_V01_READING.md) |
 
 ### Open Disputes (`CM-D-0001`–`CM-D-0003`) & Frozen Exit Forecasts (`CM-FC-0001`–`CM-FC-0004`)
@@ -98,3 +99,18 @@ Forecasts freeze before source exposure. Exposed tests are RETROSPECTIVE_CONSIST
 | `CM-FC-0002` | Forecast (`OPEN`) | `CM-FREEZE-V01-EXIT` (`CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Mid-combat devil-blood drinking recurs against anemia (`i0079`, `i0184`), while exceeding Power's `17:00` pass draws direct Makima/Public Safety scrutiny (`i0106`, `i0151`, `i0157`). |
 | `CM-FC-0003` | Forecast (`OPEN`) | `CM-FREEZE-V01-EXIT` (`CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Achieving transactional breast-groping with Power yields hedonic disillusionment echoing `i0123`, pushing Denji toward deeper reciprocal intimacy (`i0021`). |
 | `CM-FC-0004` | Forecast (`OPEN`) | `CM-FREEZE-V01-EXIT` (`CONTAMINATED_PROSPECTIVE_QUARANTINED`) | The unspecified U.S. incident (`米国の件`), rumored Soviet devil weaponization (`ソ連`), and boardroom oversight over Makima escalate into major structural drivers (`i0154`–`i0155`). |
+
+### Claim revisions (`CM-R-0001`–`CM-R-0003`, 2026-12-26)
+
+The `.v1` rows and the V01 reading keep their wording. Use the revised versions below as current.
+
+| Revision ID | Transition | Former wording and evidence | Revised wording, rival and what stays open | Affected records |
+|---|---|---|---|---|
+| `CM-R-0001` | DOWNGRADE | V01 reading §8 says the Bat Devil could renege without penalty because the deal was a 「約束」 (“promise”) and not a 「契約」 (“contract”). §8 also says V01 does not specify what happens when a contract is broken. | V01 shows the two words in different deals, one broken 「約束」 (“promise”) (`i0172`–`i0174`), and no penalty for it on the page. That contracts bind and promises do not is a HYPOTHESIS. *Rival:* the Bat Devil acts in bad faith and the choice of word has no effect. OPEN until a contract is broken on the page or a rule is stated. | `CM-C-0009`, `CM-I-0003`, `CM-A-0006`, `CM-REL-0016`; V01 reading §4, §7.8, §8, §12.1 |
+| `CM-R-0002` | REVISE | `CM-K-0001` gives Denji and Makima the same confirmed knowledge of the heart merger, and treats `i0055` and `i0081` as one report of a dual scent. | Pochita tells Denji of the heart exchange (`i0039`–`i0040`), and Denji still believes him dead until `i0081`. Makima says that Denji's friend is alive inside him (`i0081`). That she knows the heart itself was replaced is not shown. Her two smell reports differ. At `i0055` the smell is neither human nor devil. At `i0081` both scents are reported. Each is Makima's report, and neither is an observation. OPEN: recheck the Japanese on both pages for the exact claim and her certainty. | `CM-K-0001`, `CM-C-0004`; V01 reading §5.2, §8 |
+| `CM-R-0003` | DOWNGRADE | `CM-I-0002`, `CM-K-0008` and V01 reading §8 say that Denji's and Power's blood tastes foul to devils. | Only the Bat Devil is shown finding their blood foul (`i0166`, `i0181`). Whether other devils would is a HYPOTHESIS. OPEN until another devil tastes it. | `CM-I-0002`, `CM-K-0008`, `CM-C-0004`; V01 reading §8 |
+
+| Claim ID | Warrant / Confidence | Boundary | Current proposition |
+|---|---|---|---|
+| `CM-C-0004.v2` | `OBSERVATION` / `HIGH`, except the scent, which is Makima's report | `V01` | Denji is neither an ordinary human nor a Fiend (`魔人`). His state has no name (`i0080`). Makima reports both scents at `i0081`, after reporting neither at `i0055`. His blades cause anemia (`i0079`), devil blood restores him in combat (`i0184`), and his blood tastes foul to the Bat Devil yet heals it (`i0166`–`i0167`). |
+| `CM-C-0009.v2` | `OBSERVATION` / `HIGH` for blood healing; reported rules for the rest; `HYPOTHESIS` / `UNRESOLVED` for the contract difference | `V01` | V01 shows devils healing by drinking blood (`i0018`, `i0167`). Makima states that a devil's power grows with fear of its name (`i0157`), and Aki defines Fiends as devils in human corpses with distinctive heads (`i0115`). V01 uses `契約` and `約束` for different deals. Whether the difference affects enforcement is open (`CM-R-0001`). |

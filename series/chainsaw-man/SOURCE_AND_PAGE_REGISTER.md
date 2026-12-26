@@ -2,7 +2,7 @@
 title: "Chainsaw Man — Source and Page Register"
 artifact_id: CM_SOURCE_REGISTER
 artifact_type: source_page_register
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -81,6 +81,8 @@ All 24 witnesses were hashed and ZIP-CRC/OPF verified on 2026-12-26 against the 
 | CM-WV-0022 | CM-JP-V22 | チェンソーマン 22 | 100,539,918 | `d61b313f208cdd2e7d8926b1ec56f1df2bcbd4d908cf354fffbf8c945ede64b6` | 197 | 98 | 1304x2048 | v1.0 | Container verified; narrative `NOT_INSPECTED` |
 | CM-WV-0023 | CM-JP-V23 | チェンソーマン 23 | 100,029,018 | `d11cde53098f61686d7e716e42ded4342a10c599e0930644872356d8ca7665e7` | 191 | 95 | 1304x2048 | v1.0 | Container verified; narrative `NOT_INSPECTED` |
 | CM-WV-0024 | CM-JP-V24 | チェンソーマン 24 | 95,412,097 | `25066c577b9cc853b4ac4b4ffee7b09eba09c1acc9a1b7862a15cc99a0acd419` | 181 | 90 | 1304x2048 | v1.0 | Container verified; narrative `NOT_INSPECTED` |
+
+The `RTL spreads` column counts facing layout pairs from the spine order (`2,345` in total). It does not count verified double-page artwork, which is confirmed only when a volume is read. V01 has four such spreads (`CM-COMP-0002`).
 
 ### Pre-lock apparatus verification (`CM-WV-0001` non-narrative leaves)
 
