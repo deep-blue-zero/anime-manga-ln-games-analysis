@@ -80,3 +80,21 @@ The author proposed no change to the ledgers. None was made in this phase.
 ## Decision
 
 Version 1.2 is accepted on December 24, 2026 as the full series synthesis of this run. Acceptance rests on the two reviewers' judgment and on the entry of all points that stood in the way. It is not a verdict of another model family or of a human reader.
+
+## Cross-model review of phase V
+
+26 December 2026 · GPT/Codex · [review at 74e254ea0](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1080#issuecomment-8045003857). The preceding decision is preserved at its own date. This analytical decision applies to amendments in GIMAI-SYN-01. The [audit](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md) gives the X findings, the source references and the limits of the independent recheck.
+
+| Work | Original version | Amended version |
+|---|---|---|
+| [Series Synthesis](../synthesis/GIMAI_SERIES_SYNTHESIS.md) | 1.2 | 1.3 |
+
+**Decision.** Accept the revised essay, retaining the argument and the substantive objections. See the lead's [review of the whole essay](../audits/GIMAI_GPT_PUBLICATION_REVIEW.md#a-greeting-and-the-right-to-refuse), the [independent challenge](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md#independent-challenge-and-decisions) and X01–06, X10, X12–17, X22–23, X27–35 and X53–58.
+
+The draft review is answered in the argument and in the provenance. The opening example is undated. First meeting, first enacted greeting and later interpretation carry distinct evidential weights. The early qualification on what the parents had asked is now present where the claim is made. Keep the contingency about housing separate from knowledge of the actual couple. The later account of the leaving plan is the mother's recollection. The winter sign has a date range, her certainty has no established onset. Version 1.2’s recheck and search for absolutes are credited. Independent recount preserved the inference about repeated dialogue after an adjustment to the denominator. Reported silence, a spoken right to refuse and explicit narrative explanations constrain the interpretation. The coda names family and leaves arrival open.
+
+### Editorial sample of the amendment
+
+Contract §15.6, including identity, agency, translation, voice and the limits of access. The [editorial return](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md#editorial-scope-and-residual-limits) and X58 give the dispositions. The following are physical comparison lines in the revised text. Ranges include samples within long tables and sections. They are retrieval aids for this review only.
+
+* Synthesis 23–35, 41, 45, 62, 69, 77, 85, 101, 109, 119, 123, 132, 137–141, selections from 149–165, 175, 181, 189, 201, 203, 209, 213, 217, 221, 229, 235, 237, 245, 253, 256, 258, 265.

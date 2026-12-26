@@ -74,3 +74,58 @@ The authors and testers propose changes in several rows, among them a lower grad
 ## Decision
 
 The models of Yuta, Saki, Akiko and Taichi are accepted in version 1.2 on December 24, 2026, as faithful guides to their sources with stated limits. The decision on the other three follows.
+
+## Cross-model review of the four incoming models
+
+26 December 2026 · GPT/Codex · [review at ba6383257](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1080#issuecomment-8046463829) and [review at e7745be9c](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1080#issuecomment-8047075299). The preceding decision is preserved at its own date. This analytical decision applies to amendments in GIMAI-SYN-01. The [audit](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md) gives the X findings, the source references and the limits of the independent recheck.
+
+| Work | Original version | Amended version |
+|---|---|---|
+| [Akiko](../reconstruction/GIMAI_MODEL_AKIKO.md) | 1.2 | 1.3 |
+| [Saki](../reconstruction/GIMAI_MODEL_SAKI.md) | 1.2 | 1.3 |
+| [Taichi](../reconstruction/GIMAI_MODEL_TAICHI.md) | 1.2 | 1.3 |
+| [Yuta](../reconstruction/GIMAI_MODEL_YUTA.md) | 1.2 | 1.3 |
+
+Version 1.3 supersedes version 1.2 at each of the four stable model paths. The earlier versions are preserved together at e7745be9c07ceffdfc7fc6ef7a25d7b8dec6bb68. No separate duplicate current files or assessment actions. Each new header distinguishes the original reading basis from the exact incoming evidence commit for this review. The two curated novel subjects are identified by existing subject IDs. The exclusion from literary evidence now applies in all four outer headers as well as to the hypothetical material. Keep the conversion discussions as historical notes on a proposal.
+
+**Original test record.** The [case register](GIMAI_SYN_MODEL_CASES.md) recovers the situation, applicable state or time, reasoning and response, comparison and source from the earlier reviewers’ reports to the extent recorded. There are 59 first cases and 27 further cases, including tests that did not discriminate. A count attached to 1.2 above summarizes the route to acceptance. It cannot establish a test of the final model. No missing answers were invented. Retain the limitations there, including Saki’s hesitant answer in RS2 and the premise defect for Akiko.
+
+**New tests.** A GPT reader selected the 20 parent cases from the Japanese before seeing any parent publication. Another chose the 20 couple cases after independent readings of the two portraits and direct work on the Japanese, before either model. The [publication review](../audits/GIMAI_GPT_PUBLICATION_REVIEW.md) records these cases, outcomes and overlap with the model authors’ citations. A further reviewer checked all forty after repair against the Japanese. The decisions below summarize the reapplication of the new cases. These are qualitative limits on the instructions at the revised version. New citations often make a successful answer retrieval.
+
+| Cases | Result on return |
+|---|---|
+| YA–YE | Retain abstention outside the interval even where Shiori sees him apologize. Keep candour about study apart from guesses about Saki. The rebound does not generate a rule for basketball. His polite demurral before Akiko and response to a private question can diverge. Saki's judgment arrests a denial that would otherwise fit his habits. |
+| YF and SF | Corrected. Register can change again, including a repair, and Saki makes a reciprocal check. Distinguish her wish and question, his reaction and each party’s later account. No standing permission, no settled anniversary in the morning exchange. |
+| YG–YI | The first assignment takes him to the end of the shift. Thanks and self-criticism have different audiences. The birthday hint takes time and a later willingness to help is limited to what he could do then. The model distinguishes leaving from sharing a home. It cannot tell in general what choice he would consider joint. |
+| SA–SC | Cooking, apology, teaching, offering tea and answering a joke are usable with setting and relation fixed. His mother's role in his response is her guess. Preserve the intervention by Sato and the limits on what Yuta knows. |
+| SD–SE | A professional comparison, a joke with Shiori and the wish for quicker repartee put pressure on a general rule about deference. The untagged retort to a senior has strong local attribution. Do not confuse it with the tentative answer on work. |
+| SG–SI | Distinguish the working name and requested address. The lighter commitment is Arai's offer. Another student's polite deferral cannot predict Saki's. In the chocolate exercise the missing buyer and scale motivate the question, not a general inability to follow instructions. |
+| SJ–SK | Retain gratitude and a formal refusal to Maaya. A later picture proves no delivery. The model can keep Saki’s protest in thought, report voiced hurt and allow practical participation without access to a later parental negotiation. |
+| A1, A4, T6 | Partial. Compliment, joking reply, offer of help or thanks are plausible. The details of smell, drink, food and timing are poorly determined by the rules. |
+| A2–A3, T2 | The demand on the bar and the second proposal have separate grounds. His delight is observable. Her professional aim and Saki’s rejected suggestion cannot settle what she would do after contact. |
+| A5–A6, T7 | Two parents can respond differently. The son's interpretation, the costs of help and the absence of a reported answer to Ito all matter. An announcement can also seek acceptance. |
+| A7–A8, T9 | One can model discretion, practical help and insistence on ordinary treatment. Separate the wish for leave from the actual duration and a remembered pregnancy from the present one. No independent judgment on the satisfaction of either spouse. |
+| A9–A10, T10 | Keep the mistaken age, withdrawal of tone without withdrawal of concern, conditional terms, consolation and reading a baby's immediate need. Taichi’s understanding, consent and conversation remain separate unknowns. |
+| T1, T3–T5 | Teasing cannot identify a partner from a message. Correction, continued belonging and a safer route are defensible. A vigil, bitter memory and ethical breach cannot be derived from a joke or a sales anecdote. |
+| T8 | Distinguish supervised practice, cost, refusal of a new car and use of the old one. The Atami remark is a question. He can ask if Yuta is sleepy without access to Yuta’s thoughts. |
+
+**Disposition of the two model reviews on the draft.** Adopt the date and ambiguity corrections with X01–04, X07, X37–42 and X58. Yuta can suspect a hint before Saki reports the interrupted confession. He hears the report after midnight. August 27 alone cannot classify his attraction unconditionally. The untagged March exchange has two readings. His access to Akiko’s comparison of her certainty with Taichi’s and the agreed audience for disclosure has separate gates. The mother's winter sign and prior suspicion are compatible with more than one onset of belief. A recipient and a purpose remain part of any answer about her.
+
+Saki can support Yuta before she knows his result. Bind her own admission, his result and her later resolve separately. Her conclusion about Akiko remains her inference. The model gives low confidence for transfer to a stranger judging her appearance, distinguishes an objection on behalf of Ruka and retains the professional limits. Prior inconsistent version fields were fixed by the incoming tip. Saki's description of the tested drafts, and the common defect concerning literary authority, are repaired in this round.
+
+**Ledger adjudication after a second reading.**
+
+* Accept Akiko’s GP-003 addition on leave as Yuta's retrospective link 〔V17-008-P105〕. Retain the single ending in Saki’s line to Maaya 〔V07-017-P44〕 in the portrait and model. There was no operative ledger rule of categorical absence to remove. Her plan to leave and the earlier knowledge of it retain rival readings in GK-150. The distinction between August 5 in the car and August 7 with her mother remains in GK-220. Her absence from the two AD stories cannot be extended to the creator statements.
+* Preserve the age question in GP-004 with a route from GQ-033. The missing reaction in GQ-031 belongs to the June repair of address 〔V15-005-P169–P171〕. GQ-060 now allows consultation without effective objection at MODERATE and leaves disclosure, speaker, terms and assent open. P4 of V18-010 describes the easing of the circles beneath his eyes. It records no conversation. Carry the qualification through GK-169/220, GQ-015/040, the household and models. The Yuta author requested no separate ledger entry. The GPT review supplies further corrections with the X identifiers and prior cells.
+* The earlier corrections to Saki’s ending, Akiko’s repetition of a bare name and the duration of Taichi’s cooking practice stand. Retrospective use does not confer a capability grade. An agreed scope for operational use does not suppress literary analysis of difficult intimacy, autonomy or risk.
+
+**Decision.** Accept the four amended guides within their declared states and limits. No held-out result, outside assessment, validation or native judgment. This decision concerns four models only.
+
+### Editorial sample of the amendment
+
+Contract §15.6, including identity, agency, translation, voice and the limits of access. The [editorial return](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md#editorial-scope-and-residual-limits) and X58 give the dispositions. The following are physical comparison lines in the revised text before insertion of the original basis line in the model header. Add one after line 29. Ranges include samples within long tables and sections. They are retrieval aids for this review only.
+
+* Akiko model 58, selected 163–173, 182, 283–289, 321, 367–373, 389, 476, 520.
+* Taichi model 56, 114, 150, 198–203, 262, 320, 328–334, 350, 429, 469.
+* Saki model 63, 87, 115–129, 248, 287, 299–327, 406–420, 432, 463, 478, 508–514, 539–549, 572, 610, 679, 702, 762.
+* Yuta model 56, 100–115, 175, 240, parts of 253–266, 296–301, 392–408, selections from 449–483, 542–554, 594, 698, 765, 770.

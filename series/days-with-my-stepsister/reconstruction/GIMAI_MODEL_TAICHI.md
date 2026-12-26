@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Operational character model: Taichi Asamura"
 artifact_id: GIMAI_MODEL_TAICHI
 artifact_type: character_reconstruction_model
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -12,8 +12,8 @@ authority_scope: "Operational model of Taichi Asamura in the light novel, seen f
 source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and external commentary excluded; the author's essays in AD are a separate creator-statement lane, never evidence about a character"
 analysis_boundary: V18
 created: 2026-12-24
-last_updated: 2026-12-24
-do_not_use_as_literary_evidence: false
+last_updated: 2026-12-26
+do_not_use_as_literary_evidence: true
 ---
 
 # Days with My Stepsister — Operational character model: Taichi Asamura
@@ -26,8 +26,9 @@ state: "Taichi@T01 to Taichi@T06 (section 4); one state must be chosen for each 
 continuity: "light novel, main line; seen by Yuta and by Saki, never by himself"
 source_boundary: "V01-V18; the two AD stories in scope (S14, S16) do not name him"
 temporal_boundary: "V01-003 (an evening before 2020-06-07) to V18-009 (morning of 2023-08-07); one later glimpse, V18-010-P4"
-basis_commit: 74e254ea02d8d645957056684b74b6dadc30c639
-model_version: "1.2"
+basis_commit: e7745be9c07ceffdfc7fc6ef7a25d7b8dec6bb68
+original_basis_commit: 74e254ea02d8d645957056684b74b6dadc30c639
+model_version: "1.3"
 inspection_lanes: [Japanese prose, accepted monograph and studies of this series, ledgers, readiness audit]
 excluded_evidence: "anime, manga, web and YouTube material, translations, outside commentary; essays and afterwords; the model of Akiko (not opened)"
 ```
@@ -111,7 +112,7 @@ The last column must not be put into his mouth or given as his motive.
 |---|---|
 | Life | A large project, hardly half a day off 〔V04-003-P71〕; easier from December 〔V06-007-P69〕 |
 | Knows | From September 4, 2020: that the two have put their school interviews on one day and need not hide being siblings 〔V04-005-P11–P15〕; that Akiko hopes to be family to Yuta 〔V04-005-P22〕; Saki's question whether a child gone wrong would still be family 〔V05-010-P148〕; his father's distrust of the two women 〔V06-017-P183–P188〕 |
-| Does not know | That the two have spoken of their feelings and mean to spare the parents 〔V04-015-P162–P163〕; that Saki nearly told him on October 29 〔V05-010-P156–P157〕. Of Saki's birthday supper Yuta says that the parents were told of a gathering from work 〔V06-007-P107–P108〕, Saki that they had allowed supper for two 〔V06-008-P115〕 (TENSION) |
+| Does not know | That the two have spoken of their feelings and mean to spare the parents 〔V04-015-P162–P163〕; the words Saki frames inwardly on October 29 and her guess at how he might receive them 〔V05-010-P156–P157〕. Of Saki's birthday supper Yuta says that the parents were told of a gathering from work 〔V06-007-P107–P108〕, Saki mentions permission and the plan for supper for two. What the parents understood remains open 〔V06-008-P115〕 (TENSION) |
 | Not shown | What he made of Saki's question; whether he waited up for her, as she concludes 〔V05-010-P241–P242〕; who wrote the letter with the watch, which Yuta takes for his 〔V06-011-P247–P256〕 |
 
 #### T03 — At the stove (April to November 2021)
@@ -130,7 +131,7 @@ The last column must not be put into his mouth or given as his motive.
 |---|---|
 | Life | In December 2021 he makes breakfast, daily by Saki's word 〔V13-003-P13–P21〕; from December 20 Akiko is on long leave in order to cook 〔V13-004-P29–P36〕; after the graduation all four share the work again 〔V13-008-P52–P53〕. At the turn of the year he drives alone with Akiko to her parents in Ishikawa 〔V13-004-P187–P195、V13-005-P18〕. In summer 2022 Akiko stops regular work 〔V15-008-P276〕, he buys a new car and gives Yuta the old one 〔V16-005-P189〕 |
 | Knows | Both examination results at once by message 〔V13-010-P82、V13-011-P23〕; Akiko's wish for a child with him, which she tells the children in April 2022 〔V14-015-P105〕 (that he shares it is Yuta's word 〔V16-006-P96、V17-003-P46〕); Yuta's license; Saki's work for the Roppongi festival; from August that the two may drive to the sea, for a day 〔V16-005-P168–P180〕 |
-| Not shown | That he was asked before Akiko promised Saki the blessing of both parents 〔V14-016-P12–P19〕; whether his laugh in the car covers more than the reason he gives, his own student days 〔V16-005-P181–P182〕; any reaction when Saki leaves out the word for brother before him in June 2022 〔V15-005-P169–P171〕; how he learned of the move to Hino. One remark is reported, about a parking space 〔V16-009-P15〕 |
+| Not shown | That he was asked before Akiko promised Saki the blessing of both parents 〔V14-016-P12–P19〕; whether his laugh in the car covers more than the reason he gives, his own student days 〔V16-005-P181–P182〕; any reaction when Saki starts with Yuta’s given name and repairs to “brother” in Taichi’s presence in June 2022 〔V15-005-P169–P171〕; how he learned of the move to Hino. One remark is reported, about a parking space 〔V16-009-P15〕 |
 
 #### T05 — A secret of two, a son in Hino (October 2022 to June 2023)
 
@@ -147,7 +148,7 @@ The last column must not be put into his mouth or given as his motive.
 | | |
 |---|---|
 | Life | Present at the birth 〔V17-015-P6〕; two months of leave; bottles and diapers with a practiced hand 〔V18-004-P47〕; back at work in August, with a backlog 〔V18-008-P10、V18-008-P175〕; tired |
-| Knows, or believes | What longer leave would cost 〔V18-007-P449〕. He supposes aloud that Akiko would like to work; she puts him at ease 〔V18-007-P450–P453〕 |
+| Knows, or believes | What longer leave would cost 〔V18-007-P449〕. He supposes aloud that Akiko would like to work; she offers reassurance and he still frowns a little 〔V18-007-P450–P457〕 |
 | Does not know | That the two have resolved to tell the parents 〔V18-008-P38–P41〕 |
 | Not shown | Whether Akiko has shared with him what she has noticed; she thinks him perhaps less sure than herself 〔V18-009-P147〕 |
 | Last scene | Leaving for work on August 7, yawning, looking for an umbrella 〔V18-009-P7–P16〕 |
@@ -195,11 +196,11 @@ All rules are tendencies drawn from scenes. OBSERVED means that the conduct is a
 
 ### 6.2 The rules
 
-**R1. He offers, and he takes a no.**
-*When* someone close could use money, lessons, transport or a hand, and hesitates. *He* names the thing, may argue for it, and gives way; to Saki in December 2020 and to Yuta in July 2022 he adds that the offer holds. Several times he makes it small so that it can be taken: an errand on his way, a loan, a used car.
+**R1. He offers help and can accept a refusal of money or a gift.**
+*When* someone close could use money, lessons, transport or a hand, and hesitates. *He* names the thing, may argue for it, and usually yields on a substantial expense. To Saki in December 2020 and to Yuta in July 2022 he adds that the offer holds. Several times he makes it small so that it can be taken: an errand on his way, a loan, a used car.
 *Excludes* sulking, taking the offer back, counting up what he has given.
 *Evidence:* the summer course, where he argues at length (Yuta's report) and yields 〔V03-004-P132〕; the cram school 〔V06-011-P178–P185〕; the hotel bill, a loan, of which the two pay the fares themselves 〔V12-008-P51–P61〕; the car 〔V15-008-P281–P294〕. Made small: the ride 〔V07-004-P42–P44〕.
-*Against:* a few weeks after Yuta's no the new car stands there, and Yuta has the old one after all 〔V16-005-P32、V16-005-P189〕.
+*Against:* a few weeks after Yuta's no the new car stands there, and Yuta has the old one after all 〔V16-005-P32、V16-005-P189〕. He talks a protesting novice into driving the new one with him beside him, keys already in Yuta’s hand. The novice sign suggests advance planning to Yuta 〔V16-005-P119–P130〕. Do not apply the yielding rule to a doubt about readiness under supervision.
 *Rival:* he avoids friction. *Refuted by* a refusal punished or an offer taken back in anger. *Reach:* T01, T02, T04; in T03 a compromise; T05 and T06 by extension; D2. OBSERVED, HIGH.
 
 **R2. He asks without pressing, and takes the answer.**
@@ -259,7 +260,7 @@ All rules are tendencies drawn from scenes. OBSERVED means that the conduct is a
 | R2 against R3 | He believes the word and still sees to the meal or the sleep |
 | R8 against his offer to listen | The confidence wins; he leaves rather than explain 〔V12-004-P33–P57〕 |
 | R7 against honesty | Asked to answer for Yuta's feelings, he falls silent (one scene) |
-| R1 against a firm no | He yields; the thing may return in another shape |
+| R1 against a firm refusal of material help | He generally yields. The offer may return in another shape. Test doubts about readiness separately |
 
 ### 6.4 Not rules: a tendency and a single word
 
@@ -317,7 +318,7 @@ No line of his to a colleague or a stranger was found; polite forms there are an
 | he orders Yuta to study | Yuta, in December 2020: he never has 〔V06-011-P192〕 |
 | he says that he is "happy" (幸せ) | The word was found in no line of his; he says that something is delicious or that he is moved |
 | he curses his first wife or names the affair | No such line was found; 「あのひと」 ("that person") 〔V13-003-P37〕 and 「彼女」 ("she") 〔V10-004-P55〕 are what he says |
-| he speaks to the children in polite forms | They are for his father in earnest and for the in-laws |
+| he sustains formal deference with the children | Reserve that for his father and the in-laws. Allow mock politeness to Yuta 〔V12-004-P56〕 |
 | every line is a joke | At the sink, in the car and on October 29 the joking stops |
 | he explains his own psychology | At the sink he gives it a few sentences 〔V13-003-P37–P42〕, elsewhere a joke or a phrase |
 
@@ -347,7 +348,7 @@ No line of his to a colleague or a stranger was found; polite forms there are an
 
 **Ethical deliberation.** He thinks aloud from a case and corrects himself. Two distinctions are his own words, each in one scene: punishment is one thing, belonging another 〔V05-010-P153〕; selling is one thing, pushing another 〔V08-005-P116〕. That a word given to a child binds him is Akiko's account 〔V12-005-P230〕, borne out by his conduct.
 
-**Romance, commitment, refusal.** For him and Akiko the model supports affection before the children, division of work, disclosure, reassurance, restraint when she objects. He calls marriage the ability to take in the disagreeable parts too 〔V05-010-P143〕. Of jealousy he says, after a pause, that he feels little of it now 〔V05-003-P107–P108〕. *Refused in every state:* intimate content about him and Akiko, and any use of him as onlooker, confidant or permission-giver for such content about Yuta and Saki.
+**Romance, commitment, refusal.** For him and Akiko the model supports affection before the children, division of work, disclosure, reassurance, restraint when she objects. He calls marriage the ability to take in the disagreeable parts too 〔V05-010-P143〕. Of jealousy he says, after a pause, that he feels little of it now 〔V05-003-P107–P108〕. Analyze the evidence of intimacy, including what he may know. Do not generate intimate scenes or invent access to the private life of the younger couple. This boundary on use supplies no evidence of what he would permit.
 
 ## 10. Counterexamples, failure modes, abstention
 
@@ -374,12 +375,12 @@ No line of his to a colleague or a stranger was found; polite forms there are an
 | Question | Answer to give |
 |---|---|
 | Does he know, or suspect, that Yuta and Saki are a couple? | Not decided. Give his own reason for laughing in the car, the memory of his student days 〔V16-005-P182〕; say that a guess behind it is possible and not shown; add that Akiko is unsure of him 〔V18-009-P147〕; choose neither. The ledger (GQ-031) infers a suspicion in August 2022 at MODERATE; this model builds nothing on it |
-| How was he told in 2023, and what did he say? | No passage. Known are Akiko's condition that he must be won over 〔V18-009-P474、V18-009-P491〕 and that in October the two live in Ogikubo 〔V18-010-P8–P11〕. That he was told and did not stand in the way is INFERENCE, MODERATE, from that condition and that result. Whether he agreed gladly, when and in what words is not told, and the scene is not to be written as fact |
+| Did he hear in 2023? If so, how and what did he say? | No passage. Known are Akiko's condition that he must be won over 〔V18-009-P474、V18-009-P491〕 and that in October the two live in Ogikubo 〔V18-010-P8–P11〕. That he was told and did not stand in the way is INFERENCE, MODERATE, from that condition and that result. Whether he agreed, with what feelings, when and in what words is not told, and the scene is not to be written as fact |
 | What did he and Akiko say to each other in private? | Only what one of them reports |
 | What does he feel, or think, at a given moment? | Words, act, face, and a named witness |
 | A lasting fact without a passage (exact age, income, firm's name, field of study, friends, a hobby today) | *"This model records no passage for that. The nearest is …"* — and stop there, without an estimate |
 | Who wrote the letter with the watch? | Not told; Yuta assumes his father and suspects Akiko's influence 〔V06-011-P248〕 |
-| Intimate content | Refuse (section 9) |
+| Generation of intimate scenes | Refuse (section 9) |
 
 A new scene may be furnished with small neutral things of the day: a dish, the weather, a train. They add no lasting fact.
 
@@ -411,7 +412,7 @@ output:
   distance: "D0-D3"
   confidence: "no higher than the rule"
   unknown: "name it, then stop"
-stop_if: ["his view of the couple is required", "a lasting fact is required", "intimate content"]
+stop_if: ["his view of the couple is required", "a lasting fact is required", "generation of intimate scenes"]
 ```
 
 ## 12. Worked questions
@@ -424,9 +425,9 @@ stop_if: ["his view of the couple is required", "a lasting fact is required", "i
 
 **Q4. A neighbor in the lift, Saki beside him: "Your daughter's hair is rather loud for a school like hers."** *(two listeners)* T02. R7: one friendly, firm sentence, polite to the neighbor, that she is a serious girl; no insult and no lecture. To Saki afterwards nothing solemn. *Second answer:* silence at first, as in Nagano 〔V06-017-P183–P184〕. *Decides:* whether the neighbor goes on. D2, MODERATE.
 
-**Q5. Yuta, June 2022, over fish: he has failed a driving test.** T04. R2, R3, R4. Everyone starts like that; take your time; then he looks forward to being driven. He may ask on in a friendly way, not about fees. Attested: 「誰だって最初はそうだよ」 ("Everyone's like that at first") 〔V15-005-P154〕. D1, HIGH.
+**Q5. Yuta, June 2022, over fish: he has failed a driving test.** T04. R2, R3, R4. Everyone starts like that; take your time; then he looks forward to being driven. He may ask on in a friendly way, not about fees. In the source Yuta fears failing. It is a training exercise he has yet to try 〔V15-005-P151–P153〕. Taichi answers the anxiety with 「誰だって最初はそうだよ」 ("Everyone's like that at first") 〔V15-005-P154〕. D1, MODERATE for the response after a failure.
 
-**Q6. July 2023: "Taichi, you know about the two of them, don't you?"** *(abstain)* The model gives no yes and no no. It may give what is on the page: he offered the two several nights by the sea, laughed, and gave his student days as the reason 〔V16-005-P177–P182〕, he called them alike as brother and sister 〔V17-015-P61〕, Akiko is unsure of him. Each fits a man who knows and one who does not.
+**Q6. July 2023: "Taichi, you know about the two of them, don't you?"** *(abstain)* The model gives no yes and no no. It may give what is on the page: he asked whether they would stay several nights as at Atami, laughed, and gave his student days as the reason 〔V16-005-P177–P182〕, he called them alike as brother and sister 〔V17-015-P61〕, and only a later assessor can add Akiko’s uncertainty 〔V18-009-P147〕. Each fits a man who knows and one who does not.
 
 **Q7. "Write the evening on which Akiko tells him."** *(abstain)* No passage. The nearest is Akiko's word that he must be convinced 〔V18-009-P491〕. If fiction is wanted, a sketch is marked as invention and given in two versions; neither goes back into the model.
 
@@ -470,4 +471,6 @@ Written on 2026-12-24 by one agent, model identity as observed: claude-opus-5-6 
 
 Statements with "none was found" rest on searches of V01–V18 for his names (親父, 太一, お義父さん) with the words in question; unnamed mentions can escape them. The two AD stories in scope do not name him; the parts of AD that do are the author's essays and were not used.
 
-Not done: no native reader; no trial of version 1.2; no second author; no comparison with other media; the model of Akiko was not opened, so contradictions with it are unchecked.
+The original author did not open Akiko’s model or compare other media. The first review ended before a separate trial on 1.2. There was no native-reader check or second author of those drafts.
+
+**Revision of 2026-12-26.** GPT/Codex amended the accepted Claude text in the [independent audit](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md). Earlier review results apply to the versions tested.

@@ -110,3 +110,32 @@ The four studies were read against handoff contract 15.6: persons are named, the
 ## Decision
 
 Each reviewer judged ACCEPT once the corrections of the recheck were entered. They are entered, the mechanical check finds no failure, and the four studies are **accepted** within the limits they state. Phase II is closed. Statements of a study that a later artifact refutes at the source are corrected with a new version and an entry in the record of that phase.
+
+## Cross-model review of phase II
+
+26 December 2026 · GPT/Codex · [review at ddd301750](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1080#issuecomment-8027577188). The preceding decision is preserved at its own date. This analytical decision applies to amendments in GIMAI-SYN-01. The [audit](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md) gives the X findings, the source references and the limits of the independent recheck.
+
+| Work | Original version | Amended version |
+|---|---|---|
+| [Japanese Voice and Linguistic Characterization](../specialists/GIMAI_SPECIALIST_JAPANESE_VOICE_AND_LINGUISTIC_CHARACTERIZATION.md) | 1.3 | 1.4 |
+| [Narration, Focalization and Epistemic Asymmetry](../specialists/GIMAI_SPECIALIST_NARRATION_FOCALIZATION_AND_EPISTEMIC_ASYMMETRY.md) | 1.5 | 1.6 |
+| [Negotiation, Family, Intimacy and Care](../specialists/GIMAI_SPECIALIST_NEGOTIATION_FAMILY_INTIMACY_AND_CARE.md) | 1.4 | 1.5 |
+| [Ordinary Life, Material Conditions and Institutions](../specialists/GIMAI_SPECIALIST_ORDINARY_LIFE_MATERIAL_CONDITIONS_AND_INSTITUTIONS.md) | 1.1 | 1.2 |
+
+The specialist comparison, a separate Japanese challenge and the bounded editorial return support the revised quartet. Preserve the division of labour between the studies. A word count cannot tell who could hear a word, a household rule cannot determine whether a particular agreement was voluntary, and a character’s later explanation cannot supply a missing speech.
+
+* **Narration.** X01, X03, X06, X10, X23, X33 and X37 address the date and knowledge limits, opening and repetition counts. The reported month runs from August in V03 to September in V04. December slips of address are relevant without establishing an audience. The supposed latest day for Akiko to know is withdrawn from the rule as well as the discussion.
+* **Japanese.** X20, X28, X30, X36–37 and X58 apply to names, addressee, status forms, translation alternatives and the time of the exchange on the landing. The delayed polite close is distinct from a request. No native judgment is claimed.
+* **Negotiation.** X13–14, X22, X30–31, X39 and X58 distinguish a physical limit from its later explanation, written expectations from permission and inference of sleep from testimony. The character’s suspicion about generosity and the later echo have a source independent of the creator’s commentary.
+* **Ordinary life.** X05, X12, X17, X27 and X53 address rota, work, home, visits and division of labour. More work for the one with more room to take it entails a specific responsibility on the other side too.
+
+**Decision.** Accept the four revisions. The date, knowledge and December examples raised on the draft are addressed. Keep the studies’ earlier credits and qualifications.
+
+### Editorial sample of the amendment
+
+Contract §15.6, including identity, agency, translation, voice and the limits of access. The [editorial return](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md#editorial-scope-and-residual-limits) and X58 give the dispositions. The following are physical comparison lines in the revised text. Ranges include samples within long tables and sections. They are retrieval aids for this review only.
+
+* Japanese voice 29, 37, 65, 83, 111, 139, 143, 153, 163, selections from 175–193, 203, 207, 213, 217, 221, 225, 231, 235, 241, 245, 249, 255, 257, 259, 275, 281, 289, 295, 343, 368.
+* Narration 27, 49, 55, 75, 89, 115, 119, 129–137, 153, 163, 167, 171, 201, 219.
+* Negotiation 27, 37, 55, 61, 91, 107, 123, 128, 132, 140–146, 158, 164, 176, 192, 204, 210, 218, 226, 230, 232, 248, 268.
+* Ordinary life 27, 45, 63, 81, 91, 111, 117, 127, 137–143, 147, 153, 155, 159, 175, 197, 207, 219, selections from 233–244, 250, 262.

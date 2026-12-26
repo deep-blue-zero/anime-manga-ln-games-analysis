@@ -165,3 +165,57 @@ The monographs were read against handoff contract 15.6: persons are named, the e
 ## Decision
 
 Each reviewer judged ACCEPT once the corrections of the recheck were entered. They are entered, the later searches are entered, the mechanical checks find no failure, and the seventeen monographs are **accepted** as of V18, within the limits that each of them states. Phase III is closed. A statement that a later artifact refutes at the source is corrected with a new version and an entry in the record of that phase.
+
+## Cross-model review of phase III
+
+26 December 2026 · GPT/Codex · [review at 08c278bcf](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1080#issuecomment-8029957062). The preceding decision is preserved at its own date. This analytical decision applies to amendments in GIMAI-SYN-01. The [audit](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md) gives the X findings, the source references and the limits of the independent recheck.
+
+| Work | Original version | Amended version |
+|---|---|---|
+| [Akiko](../monographs/GIMAI_AKIKO_CHARACTER_MONOGRAPH.md) | 1.4 | 1.5 |
+| [Fujinami](../monographs/GIMAI_FUJINAMI_CHARACTER_MONOGRAPH.md) | 1.2 | 1.3 |
+| [Kikuchi](../monographs/GIMAI_KIKUCHI_CHARACTER_MONOGRAPH.md) | 1.2 | 1.3 |
+| [Kozono](../monographs/GIMAI_KOZONO_CHARACTER_MONOGRAPH.md) | 1.3 | 1.4 |
+| [Kudo](../monographs/GIMAI_KUDO_CHARACTER_MONOGRAPH.md) | 1.2 | 1.3 |
+| [Kyoka](../monographs/GIMAI_KYOKA_CHARACTER_MONOGRAPH.md) | 1.2 | 1.3 |
+| [Maaya](../monographs/GIMAI_MAAYA_CHARACTER_MONOGRAPH.md) | 1.3 | 1.4 |
+| [Maru](../monographs/GIMAI_MARU_CHARACTER_MONOGRAPH.md) | 1.3 | 1.4 |
+| [Mayu](../monographs/GIMAI_MAYU_CHARACTER_MONOGRAPH.md) | 1.2 | 1.3 |
+| [Melissa](../monographs/GIMAI_MELISSA_CHARACTER_MONOGRAPH.md) | 1.2 | 1.3 |
+| [Nakamura](../monographs/GIMAI_NAKAMURA_CHARACTER_MONOGRAPH.md) | 1.2 | 1.3 |
+| [Ruka](../monographs/GIMAI_RUKA_CHARACTER_MONOGRAPH.md) | 1.2 | 1.3 |
+| [Saki](../monographs/GIMAI_SAKI_CHARACTER_MONOGRAPH.md) | 1.4 | 1.5 |
+| [Shiori](../monographs/GIMAI_SHIORI_CHARACTER_MONOGRAPH.md) | 1.3 | 1.4 |
+| [Taichi](../monographs/GIMAI_TAICHI_CHARACTER_MONOGRAPH.md) | 1.5 | 1.6 |
+| [Yoshida](../monographs/GIMAI_YOSHIDA_CHARACTER_MONOGRAPH.md) | 1.2 | 1.3 |
+| [Yuta](../monographs/GIMAI_YUTA_CHARACTER_MONOGRAPH.md) | 1.3 | 1.4 |
+
+The seventeen original portraits remain the works of their credited authors. A comparison with the source was followed by two further challenges, divided between the four principal portraits and the other thirteen. The [publication review](../audits/GIMAI_GPT_PUBLICATION_REVIEW.md) records where source-first work was possible. The first couple reviewer began with each portrait as a standalone test. Existing familiarity with the other texts limits what can be inferred about fresh readers elsewhere.
+
+**Self-containment.** The repaired accounts make the particular people, ordinary routines, changes, contrary cases and relationships intelligible within their scope. The separate dispositions remain for narrow portraits. The lead accepts each as a portrait at the scope originally approved. None acquires a broader behavioral remit. For example, evidence about Yume at work stays evidence for that setting.
+
+**Fidelity.** The independent reviewers returned and verified further repairs in the registers as well as the portraits. These cover parental knowledge and responses, Yuta's account of help and timing, Saki's agency and memories, the route of Maru's information, care in Maaya’s family and the scope of Shiori’s knowledge. The account of her unfinished reading is in the fiction itself. Additional corrections distinguish Kudo's interest from an exclusive motive, Fujinami’s words from a history inferred by another, and Kozono's conduct from motives ascribed to it. Ruka and Melissa retain independent aims. Kikuchi's remembered classmate, Mayu's explanations, Kyoka’s account, Nakamura’s work and Yoshida’s actions matter to the cases in their own right. See X01–05, X12–18, X21–30 and X38–58, especially the supplementary treatment of competing explanations in the publication review.
+
+The issues raised on the draft are resolved through X01 and X09. Keep the better qualification already present in Akiko’s portrait, carry it into narration, and replace the missing GV-022 predecessor by appending its exact old cell to history. The historical record of qualification and the three adjustments by the first model authors remain in force. **Decision.** Accept the seventeen amended portraits within those bounds.
+
+### Editorial sample of the amendment
+
+Contract §15.6, including identity, agency, translation, voice and the limits of access. The [editorial return](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md#editorial-scope-and-residual-limits) and X58 give the dispositions. The following are physical comparison lines in the revised text. Ranges include samples within long tables and sections. They are retrieval aids for this review only.
+
+* Akiko 25, 150–160, 168, 180–186, 192, 250–252, 272–276, 307, 317–323.
+* Fujinami 23, 33–35, 51, 95–99, 125, 137, 163.
+* Kikuchi 25–27, 57, 89–103, 113–119, 171–175.
+* Kozono 23, 75, 97–107, 113, 119, 129, 159, 189.
+* Kudo 25, 32, 105–119, 123, 133, 159, 218.
+* Kyoka 25, 61, 79–95, 111, 133, 137.
+* Maaya 25, 51, 74, 82, 167, 181–185, 207, 215, 231, 249, 292, 304.
+* Maru 31, 68, 96, 152, 176, 192–196, 206, 228, 254, 272, 306, 346.
+* Mayu 25, 53, 63–67, 75–87, 115–121, 175.
+* Melissa 25, 33, 65, 89–99, 123–129, 184–188.
+* Nakamura 25, 45–47, 79–87, 105–109, 113, 153.
+* Ruka 25, 43, 57–59, 71, 103, 109–117, 129–137, 147–148, 158, 200.
+* Saki 25, 56, 86, 210, 233, 243, 251, 261, selections across 289–315 and 321–337 including Maaya, university friends and Kozono, 341–347, 373, 386, 393, 466, 476, 490.
+* Shiori 25, 46, 62, 84, 104, 130, 138–146, 158, 176, 198, selections from 216–228, 252, 276, 286.
+* Taichi 25, 35, 61, 95, 109, 113, 119–131, 161, 167, 183–185, 225.
+* Yoshida 25, 33, 43, 55, 75–85, 101, 129.
+* Yuta 29, 49, 53, 81, 107, 123, 143, 149, 175, 181, 189–207, 213–223, 233, 249, 277, 282, 285, 341, 353.

@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Transaction and Readiness Register"
 artifact_id: GIMAI_TRANSACTION_AND_READINESS_REGISTER
 artifact_type: transaction_and_readiness_register
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +11,7 @@ authority_generation: GIMAI-INITIAL
 authority_scope: "Bootstrap record, gate decisions, transaction rows, checkpoints and open obligations"
 source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and external commentary excluded; the author's essays in AD are a separate creator-statement lane, never evidence about a character"
 created: 2026-12-22
-last_updated: 2026-12-24
+last_updated: 2026-12-26
 do_not_use_as_literary_evidence: true
 ---
 
@@ -47,6 +47,8 @@ do_not_use_as_literary_evidence: true
 | G-10 | 2026-12-24 | Phase III of GIMAI-SYN-01 closed: seventeen character monographs are accepted after independent [review](transactions/GIMAI_SYN_REVIEW_PHASE_III.md), revision and recheck, with separate results for self-containment and fidelity; what they found is entered in the ledgers | Coordinator, on the reviewers' judgment |
 | G-11 | 2026-12-24 | Phase IV of GIMAI-SYN-01 closed: five relationship studies are accepted after independent [review](transactions/GIMAI_SYN_REVIEW_PHASE_IV.md), revision and recheck, with separate results for self-containment and fidelity; what they found is entered in the ledgers | Coordinator, on the reviewers' judgment |
 | G-12 | 2026-12-24 | Phase V of GIMAI-SYN-01 closed: the full series synthesis is accepted after two independent [reviews](transactions/GIMAI_SYN_REVIEW_PHASE_V.md), revision, recheck and a search of its absolute statements | Coordinator, on the reviewers' judgment |
+| G-13 | 2026-12-26 | Continue the existing draft under GPT/Codex for cross-model audit, correction and the remaining synthesis work. Maintain the admission boundary, high-water mark and owner hold | Owner’s takeover assignment, [run record](transactions/GIMAI_SYNTHESIS_RUN_01.md) |
+| G-14 | 2026-12-26 | Accept the supplementary [audit gate](audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md#assessment) and the revised evidence basis after independent challenge. Retain the frozen sequence with explicit errata. Amend the four specialist studies, seventeen portraits, five ties, full synthesis and four earlier models with their original credits | GPT lead on the independent rechecks, the [publication review](audits/GIMAI_GPT_PUBLICATION_REVIEW.md) and the six phase receipts. Three model gates remain |
 
 ## Coordinator exposure at bootstrap
 

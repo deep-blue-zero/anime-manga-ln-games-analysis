@@ -96,3 +96,13 @@ The assignment allows a deferred person to be reassessed only when material new 
 ## Decision
 
 Both reviewers judged ACCEPT AFTER LISTED CORRECTIONS. With the corrections entered and rechecked, the audit is **accepted**, the audit gate is passed, and no artifact is blocked. The bounds stated in the audit are part of the acceptance.
+
+## Cross-model review of phase I
+
+26 December 2026 · GPT/Codex · [review at a17212c99](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1080#issuecomment-8025314343). The preceding decision is preserved at its own date. This analytical decision applies to amendments in GIMAI-SYN-01. The [audit](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md) gives the X findings, the source references and the limits of the independent recheck.
+
+The original readiness decision and historical review above stand. Read them with the [re-examination of RA-M01–11](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md#re-examining-the-readiness-decision), [coverage matrix](../audits/GIMAI_GPT_COVERAGE_MATRIX.md), [reading comparisons](../audits/GIMAI_GPT_READING_ERRATA.md) and [independent challenge](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md#independent-challenge-and-decisions). The lead and a separate challenge context rechecked the registers against Git and the Japanese. The separate reading reviewer accounted for all 167 entries and examined each of the 25 major entries in Japanese, including the intervention on the unfinished book in AD-S14. All nineteen locked archives reproduced the recorded identity and locations. No new admission, rescore, change of high-water mark or alteration of a frozen audit follows.
+
+**Disposition of the first draft review.** X10 supersedes the routing at audit 763. Preserve the earlier coexistence of two relations, the retrospective dating and the later explicit choice. X01 revises GQ-016. A winter sign and the date of conviction have different support. X28 corrects the remaining wrong recipient in GV-026. G-05’s editorial close remains the separate commit at ec5106faf in the continuing draft, as directed by the current assignment. The [run](GIMAI_SYNTHESIS_RUN_01.md) records that difference from integrated main. Existing assessment bindings remain the assessor's responsibility.
+
+The subsequent evidence supports keeping the qualifications for the seventeen portraits, including the three added students. It leaves Yume deferred. Neither promotion to a general model nor publication beyond the locked boundary is authorized by a qualification. **Decision.** Accept the supplementary gate for this synthesis run with the limits in the independent audit.

@@ -105,3 +105,34 @@ The studies were read against handoff contract 15.6: persons are named, the expo
 ## Decision
 
 Each reviewer judged ACCEPT once the corrections of the recheck were entered. They are entered, the mechanical checks find no failure, and the five studies are **accepted** as of V18, within the limits that each of them states. Phase IV is closed. A statement that a later artifact refutes at the source is corrected with a new version and an entry in the record of that phase.
+
+## Cross-model review of phase IV
+
+26 December 2026 · GPT/Codex · [review at 2db1fe678](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1080#issuecomment-8042855975). The preceding decision is preserved at its own date. This analytical decision applies to amendments in GIMAI-SYN-01. The [audit](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md) gives the X findings, the source references and the limits of the independent recheck.
+
+| Work | Original version | Amended version |
+|---|---|---|
+| [Akiko and Taichi](../relationships/GIMAI_REL_AKIKO_TAICHI.md) | 1.2 | 1.3 |
+| [Household](../relationships/GIMAI_REL_HOUSEHOLD.md) | 1.2 | 1.3 |
+| [Maaya and Maru](../relationships/GIMAI_REL_MAAYA_MARU.md) | 1.2 | 1.3 |
+| [Other Ties](../relationships/GIMAI_REL_OTHER_TIES.md) | 1.2 | 1.3 |
+| [Yuta and Saki](../relationships/GIMAI_REL_YUTA_SAKI.md) | 1.2 | 1.3 |
+
+**Fidelity and standalone argument.** The comparisons of both sides of the central pair, the marriage and the household were independently challenged together. A separate reviewer challenged the two studies involving the other attachments. The decision rests on the explanations and counterexamples stated in each study. Preserve the five distinct scopes and the earlier reviewers’ grounds where not superseded.
+
+* **Central pair and household.** Accept both after the X03–04 repairs requested on the draft. The slight feeling like guilt follows the prospect of Saki eventually living alone 〔V17-003-P147–P148〕. Concern over care is a real connection and a separate piece of evidence. Preserve both accounts of what her mother knew about leaving home. X13–17, X27, X31, X39, X53–54 and X58 distinguish the proposal, refusal, worry about living arrangements, expected help, ordinary greetings and the eventual written rules.
+* **Marriage.** X01–02, X05, X08 and X26–27. Keep the differences between a request and its fulfilment, an act of care and its presumed cost, the evidence from two narrators and the absent discussion of consent to the move.
+* **Maaya and Maru.** X18 and X29. Dating is confirmed in March, its beginning stays open. The game and a limited object are not a witnessed delivery. Preserve Maru’s answer beside Maaya’s.
+* **Other ties.** X13, X28–30, X45, X50–52 and X56–58. Do not supply a third party's knowledge, a romantic motive, an agreement on timing, or the missing steps in an account of apology. The separate reviewer also checked the corrected direction of questions, invitations and the stated response to the suggestion of friendship.
+
+**Decision.** Accept the five revisions. The original five decisions and their tests retain their date and scope.
+
+### Editorial sample of the amendment
+
+Contract §15.6, including identity, agency, translation, voice and the limits of access. The [editorial return](../audits/GIMAI_GPT_CROSS_MODEL_AUDIT.md#editorial-scope-and-residual-limits) and X58 give the dispositions. The following are physical comparison lines in the revised text. Ranges include samples within long tables and sections. They are retrieval aids for this review only.
+
+* Akiko–Taichi 25, 92, 126–130, 146–150, 190, 209, 217, 242, 246, 264.
+* Household 27, 87, 119, 125, 135, 143–155, 171, 211–215, 227, 231, 257–259, 269, 277.
+* Maaya–Maru 25, 37–38, 47, 53, 71–77, 85–89, 95, 103, 115, 123–125, 137, 147.
+* Other ties 25, 51, 55, 59–63, 67, 73, 87, 89, 93–101, 115, 119, 127, 135, 144, 164, 166, 170, 182.
+* Yuta–Saki 25, 35, 43, 53, 90, 134, 158, 168, 189–204, 215, 224, 226, 232, 242, 248, 260, 266, selections from 280–294, 325, 341, 357, 373.
