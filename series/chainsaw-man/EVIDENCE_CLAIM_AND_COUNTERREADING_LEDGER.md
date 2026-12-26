@@ -2,14 +2,14 @@
 title: "Chainsaw Man — Evidence, Claim and Counterreading Ledger"
 artifact_id: CM_CLAIM_LEDGER
 artifact_type: evidence_claim_counterreading_ledger
-version: "2.3"
+version: "2.4"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Retrieval-tested evidence routes, versioned claims, revisions, open disputes, and quarantined exit forecasts through CM-JP-V09 (V01–V04 reconciled at CM_CP01 + CP01 errata resolved; V05–V06 & quarter-corpus V01–V06 reconciled at early CM_CP02 + CP02 author checks resolved; early CM_CP03 triggered at V09)"
-source_boundary: "Japanese main manga V01–V09 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V09 / CM-WV-0009); V10–V24 unadmitted"
+authority_scope: "Retrieval-tested evidence routes, versioned claims, revisions, open disputes, and quarantined exit forecasts through CM-JP-V09 (V01–V04 reconciled at CM_CP01 + CP01 errata resolved; V05–V06 & quarter-corpus V01–V06 reconciled at early CM_CP02 + CP02 author checks resolved; V07–V09 & cumulative V01–V09 reconciled at early CM_CP03)"
+source_boundary: "Japanese main manga V01–V09 admitted, closed, and longitudinally reconciled through CM_CP03 (CM-JP-V01 / CM-WV-0001 through CM-JP-V09 / CM-WV-0009); V10–V24 unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
 ---
@@ -44,8 +44,8 @@ Forecasts freeze before source exposure. Exposed tests are RETROSPECTIVE_CONSIST
 
 | Administrative ID | Boundary condition | State | Closure requirement |
 |---|---|---|---|
-| CM-EA-001 | No admitted evidence/claims or tested locators | **POPULATED_THROUGH_V09** (`CM-E-0001`–`0136`, `CM-C-0001.v1`–`0066.v1` incl. `.v2`–`.v9` revisions, `100%` spot-checked) | Continues sequentially across `V10`–`V24` |
-| CM-EA-002 | Prospective versus retrospective state not yet populated | **ACTIVE_THROUGH_V09** (`29` intra-volume freezes preserved across V01–V09; `CM-R-0001`–`0094` active, incl. `CM-R-0084` overturning `CM-R-0061` via `1997年` (“1997”)) | Immediate early consolidation at `CM_CP03` (`V07`–`V09` / cumulative `V01`–`V09`), then continues from `V10` |
+| CM-EA-001 | No admitted evidence/claims or tested locators | **POPULATED_THROUGH_V09** (`CM-E-0001`–`0136`, `CM-C-0001.v1`–`0066.v1` incl. `.v2`–`.v10` revisions, `100%` spot-checked) | Continues sequentially across `V10`–`V24` |
+| CM-EA-002 | Prospective versus retrospective state not yet populated | **RECONCILED_THROUGH_CM_CP03** (`29` intra-volume freezes preserved across V01–V09; `CM-R-0001`–`0096` active, incl. `CM-R-0084`, `CM-R-0095`, `CM-R-0096`) | Continues sequentially from `V10`, next checkpoint `CM_CP04` at or before `V13` |
 | CM-EA-003 | No predictions/holdouts/evaluation | **ACTIVE_THROUGH_V09** (`CM-FC-0001`–`0032` adjudicated `RETROSPECTIVE_CONSISTENCY_TEST`; `CM-FC-0033`–`0036` frozen `CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Adjudicate honestly at `V10`+ frontiers without claiming epistemic blindness |
 
 | History ID | Date | Operation | Result |
@@ -65,6 +65,7 @@ Forecasts freeze before source exposure. Exposed tests are RETROSPECTIVE_CONSIST
 | CM-EH-013 | 2026-12-26 | Integrated `CM-JP-V07` (`CM-WV-0007`) accepted reading ([V07 reading](readings/CM_JP_V07_READING.md)) under `CM-TX-0007` | Added `CM-E-0083`–`0098`, `10` aligned revisions `CM-R-0062`–`0071` (`CM-C-0004.v8, 0006.v7, 0009.v7, 0010.v6, 0030.v4, 0034.v2, 0035.v2, 0037.v2, 0039.v2`, `CM-V-0014.v5`, `CM-SD-0026`), `7` new claims `CM-C-0040.v1`–`0046.v1`, dispute updates + `6` new disputes `CM-D-0025`–`0030`, forecast adjudications `CM-FC-0021`–`0024` + new frozen `CM-FC-0025`–`0028` (`0/1,232` calendar years upholding `CM-R-0061`) |
 | CM-EH-014 | 2026-12-26 | Integrated `CM-JP-V08` (`CM-WV-0008`) accepted reading ([V08 reading](readings/CM_JP_V08_READING.md)) under `CM-TX-0008` | Added `CM-E-0099`–`0120` (`22` entries, `CM-E-0120` `PARATEXT_POST_FREEZE`), `12` revisions `CM-R-0072`–`0083` (strictly `~6`–`7` pre-existing canonical claims `CM-C-0001`–`0046` revised, below Trigger 4's `>= 10`-claim overturn cascade), `10` new claims `CM-C-0047.v1`–`0056.v1`, dispute updates (`CM-D-0020/0030` `RESOLVED_OPERATIONALLY`, `CM-D-0027` `RESOLVED_IN_SUBSTANCE`, `CM-D-0028` `RESOLVED`, `CM-D-0025` `STRONGLY_ADVANCED`, `CM-D-0026` kept `OPEN (DECEASED — HOST UNIDENTIFIED THROUGH V08)`) + `5` new disputes `CM-D-0031`–`0035`, forecast adjudications `CM-FC-0025`–`0028` + new frozen `CM-FC-0029`–`0032` (`0/1,405` calendar years upholding `CM-R-0061`) |
 | CM-EH-015 | 2026-12-26 | Integrated `CM-JP-V09` (`CM-WV-0009`) accepted reading ([V09 reading](readings/CM_JP_V09_READING.md)) under `CM-TX-0009` | Added `CM-E-0121`–`0136` (`16` entries, `CM-E-0136` `PARATEXT_NON_DIEGETIC`), `11` revisions `CM-R-0084`–`0094` (overturning `CM-R-0061` via `1997年` (“1997”) `CM-C-0030.v5` and recasting `CM-R-0094` to uphold `CM-D-0016` door-voice hedging), `10` new claims `CM-C-0057.v1`–`0066.v1`, dispute resolutions/recasts (`CM-D-0011` recast, `CM-D-0013` Aki killed / Power open, `CM-D-0018` resolved in substance, `CM-D-0019/0023/0025` resolved, `CM-D-0033` resolved in part) + `4` new disputes `CM-D-0036`–`0039`, forecast adjudications `CM-FC-0029`–`0032` (`RETROSPECTIVE_CONSISTENCY_TEST` only) + new frozen `CM-FC-0033`–`0036` |
+| CM-EH-016 | 2026-12-26 | Applied `CM_CP03` (`V07`–`V09`, cumulative `V01`–`V09`) direct `STILL_IMAGE` reconciliations ([checkpoints/CM_CP03.md](checkpoints/CM_CP03.md)) | Added `CM-R-0095` (`CM-C-0065.v1 → .v2`, `CM-C-0039.v3 → .v4`, `CM-V-0002.v7 → .v8`) and `CM-R-0096` (`CM-C-0030.v5 → .v6`, `CM-C-0006.v9 → .v10`) without mutating frozen readings or earlier prospective epistemic states |
 
 ## Volume 01 (`CM-JP-V01` / `CM-WV-0001`) Evidence, Claims, Disputes & Forecasts
 
@@ -834,3 +835,19 @@ The `.v1` rows and the V01 reading keep their wording. Use the revised versions 
 | `CM-FC-0034` | Forecast (`OPEN`) | `CM-FREEZE-V09-EXIT` (`CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Denji's post-fratricide devastation (`i0187`–`i0188`) and Makima's single-wish promise (`i0064`) will draw him back into Makima's control architecture (`i0099`), testing whether his Ch. 71 ignorance shield (`i0027`) and unopened dream door (`i0128`–`i0129`) shatter open. |
 | `CM-FC-0035` | Forecast (`OPEN`) | `CM-FREEZE-V09-EXIT` (`CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Following Makima's Control Devil unveiling (`i0099`), `29th` observed death (`i0121`), and corpse chains (`i0124`–`i0125`), `V10` will escalate toward explaining her undisclosed survival mechanism, `最悪の平和` (“the worst peace”), and potential Kishibe counteraction. |
 | `CM-FC-0036` | Forecast (`OPEN`) | `CM-FREEZE-V09-EXIT` (`CONTAMINATED_PROSPECTIVE_QUARANTINED`) | Civilian witness of Chainsaw-Denji saving neighbors from Gun Fiend Aki (`i0178`–`i0179`) amid the `9.12` catastrophe will transform Denji's public celebrity and test how fear vs. admiration alters the Chainsaw heart (`CM-D-0010, 0032`). |
+
+## Longitudinal Checkpoint `CM_CP03` (`V07`–`V09`, Cumulative `V01`–`V09`) Direct-Audit Reconciliations (`CM-R-0095`–`CM-R-0096`)
+
+| Rev ID | Target Transition | Action | Decisive `CM_CP03` Pixel-Verified Evidence & Propagation Summary |
+|---|---|---|---|
+| `CM-R-0095` | `CM-C-0065.v1 → .v2`, `CM-C-0039.v3 → .v4`, `CM-V-0002.v7 → .v8` | `REVISE` | Direct `CM_CP03` `STILL_IMAGE` check of `V05 / i0088`, `V07 / i0008, i0051`–`i0052`, `V08 / i0063`–`i0064`, and `V09 / i0013, i0027, i0043, i0084`–`i0088, i0129, i0190`–`i0191` catches `V09`'s over-narrowing of `CM-V-0002.v7` to chronological memory alone: restores `CM-R-0038` (`V05 / i0086`–`i0088`) and `V07 / i0008` top half (autonomous oneiric sleep-dream alley-door plane) while confirming `V07 / i0052` as a genuine chronological flashback and segregating all four white-margin synchronous waking/dying interior & counterfactual control types (`V06 / i0139` P5; `V09 / i0027, i0043, i0129, i0142`–`i0185, i0190`–`i0191`). |
+| `CM-R-0096` | `CM-C-0030.v5 → .v6`, `CM-C-0006.v9 → .v10` | `REVISE` / `CALIBRATE` | Direct `CM_CP03` `STILL_IMAGE` check of `V02 / i0116`–`i0119`, `V04 / i0160`, `V07 / i0018`, and `V09 / i0059, i0103`: (i) calibrates `V02`'s `13年前` (“13 years ago”) November 18 Gun Devil massacre backward from `1997年9月12日` (“September 12, 1997”) to `~1984` (`1983`–`1984` depending on calendar-year vs. elapsed-anniversary rounding) without claiming an unprinted year; and (ii) retroactively identifies Makima's `V02 / i0119` (`今日まで姿を消している` (“disappeared until today”)) claim and `V07 / i0018` `来年` (“next year”) timetable as calculated institutional suppression/pretext overtaken by the U.S. preemptive `20%` strike, preserving earlier prospective states intact. |
+
+### Reconciled Claims at `CM_CP03` (`CM-C-0006.v10`, `CM-C-0030.v6`, `CM-C-0039.v4`, `CM-C-0065.v2`)
+
+| Claim ID | Warrant / Confidence | Boundary | Proposition, Support, Counterevidence & Rival | Full Argument |
+|---|---|---|---|---|
+| `CM-C-0006.v10` | `OBSERVATION` / `HIGH` | `V01`–`V09` (`CM_CP03`) | Extends `CM-C-0006.v9` (`0/1,581` occ. / `0/1,580` story pp. verbal interiority; `支(し)配(はい)の悪(あく)魔(ま)` (“Control Devil”, `V09 / i0099`); `29th` observed death `i0121` with survival mechanism undisclosed; `生前契約悪魔` (“devils contracted while alive”) chains `i0124`–`i0125`): per `CM-R-0096`, `V09 / i0059`–`i0061` retroactively confirms Makima's `V02 / i0119` (`今日まで姿を消している` (“disappeared until today”)) claim and `V07 / i0018` `来年` (“next year”) battle timetable as calculated institutional suppression/pretext. | [CM_CP03 §2.2, §4.1](checkpoints/CM_CP03.md) |
+| `CM-C-0030.v6` | `OBSERVATION` / `HIGH` | `V01`–`V09` (`CM_CP03`) | Extends `CM-C-0030.v5` (alternate-history `1997年9月12日` (“September 12, 1997”), `V09 / i0103`, intact USSR `28%` Gun Devil share): per `CM-R-0096`, the `13年前` (“13 years ago”) `11月18日` (“November 18”, `V02 / i0116`–`i0118`) global strike calibrates arithmetically to `~1984` (`1983`–`1984`, exact calendar year unprinted). | [CM_CP03 §2.2, §4.1](checkpoints/CM_CP03.md) |
+| `CM-C-0039.v4` | `OBSERVATION` / `HIGH` | `V01`–`V09` (`CM_CP03`) | Reconciles `CM-V-0002.v8` across all `1,580` narrative story pages (`CM-R-0095`): solid-black outer margins govern **autonomous displaced-reality planes (chronological retrospective analepsis OR autonomous sleep-dream dream-door space `V05 / i0086`–`i0088`, `V07 / i0008` top half)**, contrasting cleanly with four white-margin synchronous waking/dying interior & counterfactual control types (`V06 / i0139` P5; `V09 / i0027, i0043, i0129, i0142`–`i0185, i0190`–`i0191`), while `CM-V-0014.v7` holds at `65/68` (`95.6%`) / `72/75` (`96.0%`). | [CM_CP03 §3.1, §4.1](checkpoints/CM_CP03.md) |
+| `CM-C-0065.v2` | `OBSERVATION` / `HIGH` | `V01`–`V09` (`CM_CP03`) | Qualifies `CM-C-0065.v1` per `CM-R-0095`: all `8` solid-black outer-margin leaves in `V09` (`i0013`–`i0015`, `i0084`–`i0088`) and Ch. 77–79's white-margin hallucination/counterfactual controls (`i0142`–`i0185`, `i0190`–`i0191`) sharpen `CM-V-0002.v8` alongside `CM-R-0038`'s autonomous sleep-dream dream-door plane (`V05 / i0086`–`i0088`, `V07 / i0008` top half) rather than eliminating oneiric black margins. | [CM_CP03 §3.1, §4.1](checkpoints/CM_CP03.md) |
