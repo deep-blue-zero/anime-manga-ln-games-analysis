@@ -26,7 +26,10 @@ Reviewed analysis subjects in the `the-apothecary-diaries` namespace of the [Cha
 - Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
 - Analytical dimensions: `BEHAVIOR`, `PSYCHOLOGY`, `SPEECH`, `RELATIONSHIPS`, `DECISION_MAKING`
 - Subject aliases:
-  - _None._
+  - 壬華 (ja, ALTERNATIVE) — Street cover name used from V02 only (ruby 壬《ジン》華《カ》, S25 P0015), per the character ledger (AP-SUB-002). Not to be applied to V01 states.
+  - 香泉 (ja, ALTERNATIVE) — Retreat cover name used in V03 only (ruby 香《コウ》泉《セン》, S41 P0067 and S42 P0003), per the character ledger (AP-SUB-002). Not to be applied to earlier states.
+  - Jinka (ja-latn, TRANSLITERATION) — Project transliteration of the V02 cover name. Not verified as an official English spelling.
+  - Kousen (ja-latn, TRANSLITERATION) — Project transliteration of the V03 cover name. Not verified as an official English spelling.
 - Analytical coverage:
   - `v01`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 01 (Chapters 1-31 and the final chapter). Adaptations and the separate Chinese Volume 15 witness are not analysed.; continuity `japanese-light-novels`
   - `v02`: LIGHT_NOVEL VOLUME: Japanese light novel Volume 02. Adaptations and the separate Chinese Volume 15 witness are not analysed; V04 onward is not yet read.; continuity `japanese-light-novels`
