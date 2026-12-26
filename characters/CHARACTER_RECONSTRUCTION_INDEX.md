@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 371; `STALE` 29; `SUPERSEDED` 68
+- Recorded totals: `CANDIDATE` 376; `STALE` 29; `SUPERSEDED` 68
 
 ## Namespaces
 
@@ -26,7 +26,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`ascendance-of-a-bookworm`](reconstruction_index/ascendance-of-a-bookworm.md) | 2 | 2 |
 | [`attack-on-titan`](reconstruction_index/attack-on-titan.md) | 3 | 6 |
 | [`azur-lane`](reconstruction_index/azur-lane.md) | 5 | 5 |
-| [`birdie-wing`](reconstruction_index/birdie-wing.md) | 17 | 21 |
+| [`birdie-wing`](reconstruction_index/birdie-wing.md) | 18 | 22 |
 | [`blue-archive`](reconstruction_index/blue-archive.md) | 6 | 7 |
 | [`chiramune`](reconstruction_index/chiramune.md) | 7 | 7 |
 | [`classroom-of-the-elite`](reconstruction_index/classroom-of-the-elite.md) | 3 | 3 |
@@ -34,8 +34,9 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`cosmic-princess-kaguya`](reconstruction_index/cosmic-princess-kaguya.md) | 1 | 1 |
 | [`delicious-in-dungeon`](reconstruction_index/delicious-in-dungeon.md) | 1 | 1 |
 | [`fx-fighter-kurumi-chan`](reconstruction_index/fx-fighter-kurumi-chan.md) | 8 | 9 |
+| [`genocidal-organ`](reconstruction_index/genocidal-organ.md) | 1 | 1 |
 | [`genshin-impact`](reconstruction_index/genshin-impact.md) | 1 | 1 |
-| [`girls-band-cry`](reconstruction_index/girls-band-cry.md) | 1 | 1 |
+| [`girls-band-cry`](reconstruction_index/girls-band-cry.md) | 2 | 2 |
 | [`harmony`](reconstruction_index/harmony.md) | 1 | 1 |
 | [`idoly-pride`](reconstruction_index/idoly-pride.md) | 5 | 5 |
 | [`kamakura-sho`](reconstruction_index/kamakura-sho.md) | 2 | 5 |
@@ -43,7 +44,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`konosuba`](reconstruction_index/konosuba.md) | 64 | 64 |
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 7 | 10 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 25 |
-| [`maebashi-witches`](reconstruction_index/maebashi-witches.md) | 2 | 2 |
+| [`maebashi-witches`](reconstruction_index/maebashi-witches.md) | 3 | 3 |
 | [`makeine`](reconstruction_index/makeine.md) | 3 | 4 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
 | [`medalist`](reconstruction_index/medalist.md) | 2 | 2 |
@@ -72,6 +73,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`tokyo-7th-sisters`](reconstruction_index/tokyo-7th-sisters.md) | 9 | 19 |
 | [`tomozaki`](reconstruction_index/tomozaki.md) | 18 | 22 |
 | [`uma-musume`](reconstruction_index/uma-musume.md) | 3 | 3 |
+| [`wandering-witch`](reconstruction_index/wandering-witch.md) | 1 | 1 |
 | [`wuthering-waves`](reconstruction_index/wuthering-waves.md) | 2 | 2 |
 | [`yuru-camp`](reconstruction_index/yuru-camp.md) | 3 | 4 |
 
@@ -123,6 +125,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `birdie-wing:kazuhiko-hodaka@television-anime` | [`birdie-wing-kazuhiko-hodaka-television-anime-monograph-20261215-02`](reconstruction_index/birdie-wing.md#birdie-wing-kazuhiko-hodaka-television-anime-monograph-20261215-02) | `CANDIDATE` | `C` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
 | `birdie-wing:kinue-jinguji@television-anime` | [`birdie-wing-kinue-jinguji-television-anime-monograph-20261217-03`](reconstruction_index/birdie-wing.md#birdie-wing-kinue-jinguji-television-anime-monograph-20261217-03) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
 | `birdie-wing:leo-millafoden@television-anime` | [`birdie-wing-leo-millafoden-television-anime-monograph-20261216-03`](reconstruction_index/birdie-wing.md#birdie-wing-leo-millafoden-television-anime-monograph-20261216-03) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
+| `birdie-wing:makoto-kutsugi@television-anime` | [`birdie-wing-makoto-kutsugi-television-anime-monograph-20261226-02`](reconstruction_index/birdie-wing.md#birdie-wing-makoto-kutsugi-television-anime-monograph-20261226-02) | `CANDIDATE` | `C` | `77d525b738d486e834e9d4acd8fd16f513195578` |
 | `birdie-wing:michael-barton@television-anime` | [`birdie-wing-michael-barton-television-anime-monograph-ledgers-20261221-02`](reconstruction_index/birdie-wing.md#birdie-wing-michael-barton-television-anime-monograph-ledgers-20261221-02) | `CANDIDATE` | `C` | `4f7ca02121bff15f9e81ee3b7e252ca155b16cbe` |
 | `birdie-wing:michael-barton@television-anime` | [`birdie-wing-michael-barton-television-anime-monograph-20261217-01`](reconstruction_index/birdie-wing.md#birdie-wing-michael-barton-television-anime-monograph-20261217-01) | `SUPERSEDED` | `C` | `2e68b268656b0903919050016acc447ccf2d383b` |
 | `birdie-wing:mizuho-himekawa@television-anime` | [`birdie-wing-mizuho-himekawa-television-anime-monograph-20261216-02`](reconstruction_index/birdie-wing.md#birdie-wing-mizuho-himekawa-television-anime-monograph-20261216-02) | `CANDIDATE` | `B` | `6c516cccdec62b8cd2be116b556f645d5a664760` |
@@ -163,8 +166,10 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `fx-fighter-kurumi-chan:tsukimori-kizuna@manga` | [`fx-fighter-kurumi-chan-tsukimori-kizuna-manga-v01-v10-monograph-20261126-02`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-tsukimori-kizuna-manga-v01-v10-monograph-20261126-02) | `CANDIDATE` | `C` | `538800b43315af6a5a62219346dbbfb8194d784e` |
 | `fx-fighter-kurumi-chan:yamashi-mebuki@manga` | [`fx-fighter-kurumi-chan-yamashi-mebuki-manga-v01-v10-monograph-20261125-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-yamashi-mebuki-manga-v01-v10-monograph-20261125-01) | `CANDIDATE` | `B` | `bf571a7d5d47cf845f6ead633eb41b568b6e9659` |
 | `fx-fighter-kurumi-chan:zenba-nana@manga` | [`fx-fighter-kurumi-chan-zenba-nana-manga-v01-v10-monograph-20261126-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-zenba-nana-manga-v01-v10-monograph-20261126-01) | `CANDIDATE` | `B` | `411012e3bd227ffc2d6771a5391e7193a0a16bab` |
+| `genocidal-organ:lucia-schkroup@original-novel` | [`genocidal-organ-lucia-schkroup-original-novel-g3-g5-20261226-02`](reconstruction_index/genocidal-organ.md#genocidal-organ-lucia-schkroup-original-novel-g3-g5-20261226-02) | `CANDIDATE` | `B` | `77d525b738d486e834e9d4acd8fd16f513195578` |
 | `genshin-impact:furina@game` | [`genshin-impact-furina-game-furina-monograph-20261114-01`](reconstruction_index/genshin-impact.md#genshin-impact-furina-game-furina-monograph-20261114-01) | `CANDIDATE` | `B` | `cc2fc3f09157521688c863b1dfd65ef310d61dc4` |
 | `girls-band-cry:iseri-nina@television-anime` | [`girls-band-cry-iseri-nina-television-anime-v2-ledgers-20261122-01`](reconstruction_index/girls-band-cry.md#girls-band-cry-iseri-nina-television-anime-v2-ledgers-20261122-01) | `STALE` | `B` | `3923b6cd184b114ee42d15a2dce158a9d8c57e78` |
+| `girls-band-cry:iseri-suzune@television-anime` | [`girls-band-cry-iseri-suzune-television-anime-v2-monograph-20261225-02`](reconstruction_index/girls-band-cry.md#girls-band-cry-iseri-suzune-television-anime-v2-monograph-20261225-02) | `CANDIDATE` | `C` | `20e42b5d675af33f3c1124fc85d37d37572da10f` |
 | `harmony:tuan-kirie@original-novel` | [`harmony-tuan-kirie-comparative-20261022-01`](reconstruction_index/harmony.md#harmony-tuan-kirie-comparative-20261022-01) | `CANDIDATE` | `E` | `1ac5215d216de2451fd3cf0ed667d90ad9df7cde` |
 | `idoly-pride:komiyama-ai@v2-cross-media` | [`idoly-pride-komiyama-ai-v2-p2-ledger-20261213-01`](reconstruction_index/idoly-pride.md#idoly-pride-komiyama-ai-v2-p2-ledger-20261213-01) | `CANDIDATE` | `B` | `5925705a086c9d0ed28b670191ae7c41da870310` |
 | `idoly-pride:nagase-kotono@v2-cross-media` | [`idoly-pride-nagase-kotono-v2-p2-ledger-20261117-01`](reconstruction_index/idoly-pride.md#idoly-pride-nagase-kotono-v2-p2-ledger-20261117-01) | `CANDIDATE` | `B` | `1659818b852648bdfa7718154049877130c981eb` |
@@ -280,6 +285,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `lycoris-recoil:yoshimatsu-shinji@television-anime` | [`lycoris-recoil-yoshimatsu-shinji-tv-shorts-monograph-20261127-01`](reconstruction_index/lycoris-recoil.md#lycoris-recoil-yoshimatsu-shinji-tv-shorts-monograph-20261127-01) | `STALE` | `B` | `74cfe228d9e6b56b63c7f0a7225a025c230f5357` |
 | `maebashi-witches:rinko@anime` | [`maebashi-witches-rinko-anime-v2-portrait-model-20261222-02`](reconstruction_index/maebashi-witches.md#maebashi-witches-rinko-anime-v2-portrait-model-20261222-02) | `CANDIDATE` | `E` | `617e18eb75e4d51f05b02d663d76a59cf32e4b04` |
 | `maebashi-witches:tsubaki@anime` | [`maebashi-witches-tsubaki-anime-v2-portrait-model-20261219-01`](reconstruction_index/maebashi-witches.md#maebashi-witches-tsubaki-anime-v2-portrait-model-20261219-01) | `CANDIDATE` | `E` | `07d6c7433c120e2ee7668dac325f66ff0e5faa98` |
+| `maebashi-witches:yayoi@anime` | [`maebashi-witches-yayoi-anime-v2-portrait-model-20261225-02`](reconstruction_index/maebashi-witches.md#maebashi-witches-yayoi-anime-v2-portrait-model-20261225-02) | `CANDIDATE` | `E` | `207cf56a6333b908e9839c333bfea696c6e9ebd9` |
 | `makeine:komari-chika@light-novel` | [`makeine-komari-chika-light-novel-monograph-model-v2-ledgers-20261223-01`](reconstruction_index/makeine.md#makeine-komari-chika-light-novel-monograph-model-v2-ledgers-20261223-01) | `CANDIDATE` | `B` | `a09e91a27a2e04faf40b59d7ec5a874b02d7e32e` |
 | `makeine:komari-chika@light-novel` | [`makeine-komari-chika-light-novel-monograph-model-v2-ledgers-20261222-01`](reconstruction_index/makeine.md#makeine-komari-chika-light-novel-monograph-model-v2-ledgers-20261222-01) | `SUPERSEDED` | `B` | `c85de982b7720ddee8a34a5d0b83caad6bb57282` |
 | `makeine:tsukinoki-koto@anime` | [`makeine-tsukinoki-koto-anime-s01-distributed-20261220-02`](reconstruction_index/makeine.md#makeine-tsukinoki-koto-anime-s01-distributed-20261220-02) | `CANDIDATE` | `C` | `9e6ed1227ae81ba0b7e828280b91cce936e23ee4` |
@@ -541,6 +547,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `uma-musume:admire-vega@road-to-the-top-film` | [`uma-musume-admire-vega-road-to-the-top-film-monograph-ledgers-synthesis-20261223-02`](reconstruction_index/uma-musume.md#uma-musume-admire-vega-road-to-the-top-film-monograph-ledgers-synthesis-20261223-02) | `CANDIDATE` | `C` | `2696d4326fe460028d6ecb3246171a3766737ad5` |
 | `uma-musume:okita-trainer@road-to-the-top-film` | [`uma-musume-okita-trainer-road-to-the-top-film-monograph-20261205-01`](reconstruction_index/uma-musume.md#uma-musume-okita-trainer-road-to-the-top-film-monograph-20261205-01) | `CANDIDATE` | `C` | `dc7af9d70563cee14c257405cd51de4b65ad7a88` |
 | `uma-musume:tm-opera-o@road-to-the-top-film` | [`uma-musume-tm-opera-o-road-to-the-top-film-monograph-ledgers-20261222-01`](reconstruction_index/uma-musume.md#uma-musume-tm-opera-o-road-to-the-top-film-monograph-ledgers-20261222-01) | `CANDIDATE` | `C` | `762cf71358e3b36655dc6496066e785c58edba24` |
+| `wandering-witch:saya@light-novel` | [`wandering-witch-saya-light-novel-ww-sub-002-monograph-20261224-04`](reconstruction_index/wandering-witch.md#wandering-witch-saya-light-novel-ww-sub-002-monograph-20261224-04) | `CANDIDATE` | `C` | `ac745d6d4b7f67e4ad8e5bbc47faf76357fb63a9` |
 | `wuthering-waves:augusta@game` | [`wuthering-waves-augusta-game-pre-av-deep-dive-20261119-01`](reconstruction_index/wuthering-waves.md#wuthering-waves-augusta-game-pre-av-deep-dive-20261119-01) | `CANDIDATE` | `C` | `cc0e909015692aa29cc1629031e516a4824ddc74` |
 | `wuthering-waves:iuno@game` | [`wuthering-waves-iuno-game-pre-av-deep-dive-20261119-01`](reconstruction_index/wuthering-waves.md#wuthering-waves-iuno-game-pre-av-deep-dive-20261119-01) | `CANDIDATE` | `C` | `75f290763feaa7bfef41770ed3991e4245358905` |
 | `yuru-camp:inuyama-aoi@manga` | [`yuru-camp-inuyama-aoi-manga-monograph-doc04-doc05-20261222-01`](reconstruction_index/yuru-camp.md#yuru-camp-inuyama-aoi-manga-monograph-doc04-doc05-20261222-01) | `STALE` | `B` | `762cf71358e3b36655dc6496066e785c58edba24` |
