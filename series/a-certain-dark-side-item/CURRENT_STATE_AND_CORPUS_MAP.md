@@ -3,18 +3,18 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.6"
+version: "2.7"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: ITEM-LN-01
 authority_scope: "Japanese LN routing, admission and transaction checkpoint"
-source_boundary: "Japanese Dengeki Bunko LN through V03. V07 is the frozen terminal."
+source_boundary: "Japanese Dengeki Bunko LN through V04. V07 is the frozen terminal."
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-26
-basis_commit: "cf7b0a727482a9d24104ec634a88b0ecd2498f4c"
+basis_commit: "6f067b3b34b0c513bd95d1cdd2302f9097166d04"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -31,16 +31,16 @@ project_initialization:
     - ITEM_SOURCE_REGISTER.md
     - ITEM_MISSION_AND_PAGE_LEDGER.md
   sequential_analysis_lock: open
-  next_permitted_operation: V04
-source_admission: V03
+  next_permitted_operation: V05
+source_admission: V04
 run_authorization: ITEM-LN-20261226
 sequential_execution:
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V07
-  committed_high_water_mark: V03
-  next_candidate_operation: V04
+  committed_high_water_mark: V04
+  next_candidate_operation: V05
   confirmation_between_units: false
   run_state: active
 execution_profile:
@@ -80,6 +80,7 @@ Each linked reading owns its entry freeze, source verification, synopsis, contri
 | [V01](readings/ITEM_V01.md) | 2026-12-26. Includes the post-afterword fiction. Distinguish reader from team knowledge, keep actual rank, senior motives and earlier callers’ identities open. Ten portraits pending at this boundary. Next freeze V02. |
 | [V02](readings/ITEM_V02.md) | 2026-12-26. Includes post-afterword call and festival. Keep disputed disclosure, the scope of intervention and the consequences of the pledge open. Nineteen portraits pending. Next freeze V03. |
 | [V03](readings/ITEM_V03.md) | 2026-12-26. Includes the return after the afterword. Keep recognition, mandate, accusation and narrated certainty separate. Two earlier receipts rechecked. Thirty-three portraits pending at this boundary, four since completed in Q03a. First cumulative products may use this close. Next freeze V04. |
+| [V04](readings/ITEM_V04.md) | 2026-12-26. Includes both scenes after the afterword. Keep the terms of return, divided service and the alleged hesitation open. Thirty-eight first portraits pending and four due for revision. Next freeze V05. |
 
 ## Provisional studies
 
@@ -89,7 +90,7 @@ The four V03 models and their separate evidence ledgers are **provisional resear
 
 The [interim synthesis](synthesis/ITEM_INTERIM_V03.md) follows the price of doing a friend a favor through V03. The [review and five source corrections at Q03c](ITEM_MISSION_AND_PAGE_LEDGER.md#q03c-questions-and-forecasts) apply to the earlier studies.
 
-For the four V03 models, keep the [independent questions](models/ITEM_V03_QUESTIONS.md), [frozen answers](models/ITEM_V03_PREDICTIONS.md) and [first judgments](models/ITEM_V03_CHECKS.md) separate. Four predictions await their first qualifying opportunities through V07. The other sixteen test interpretation on hypothetical or known material.
+For the four V03 models, keep the [independent questions](models/ITEM_V03_QUESTIONS.md), [frozen answers](models/ITEM_V03_PREDICTIONS.md) and [first judgments](models/ITEM_V03_CHECKS.md) separate. The four prospective questions take only their first qualifying opportunities through V07. At V04 three decisions are reserved for separate assessment. Only F5 remains open. The other sixteen test interpretation on hypothetical or known material.
 
 ## Restart
 
