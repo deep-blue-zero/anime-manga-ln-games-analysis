@@ -2,7 +2,7 @@
 title: "Days with My Stepsister — Synthesis and Corpus Architecture"
 artifact_id: GIMAI_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
-version: "1.5"
+version: "1.6"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -11,7 +11,7 @@ authority_generation: GIMAI-INITIAL
 authority_scope: "Rules for accumulating, reviewing, revising and synthesizing readings; no literary findings"
 source_boundary: "Japanese light-novel main volumes V01-V18 and the side volume another days (AD); anime, manga, web and YouTube material, translations and external commentary excluded; the author's essays in AD are a separate creator-statement lane, never evidence about a character"
 created: 2026-12-22
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 architecture_lifecycle: INITIAL
 do_not_use_as_literary_evidence: true
 ---
@@ -48,14 +48,23 @@ A later adaptation lane would get its own witness identities, readings and state
 | [Chronology and knowledge ledger](GIMAI_CHRONOLOGY_AND_KNOWLEDGE_LEDGER.md) | Story calendar, narrating positions, overlapping accounts, who knows what and when | Mutable |
 | [Character, relationship and voice ledger](GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md) | People, directed ties, agreements, ordinary life, voice, monograph qualification | Mutable |
 | [Row history of the character ledger](GIMAI_CHARACTER_LEDGER_ROW_HISTORY.md) | Replaced cells of that ledger, kept as they stood; divided from it on 2026-12-23 for size | Append-only |
+| Row history of the claim register ([part 1](GIMAI_CLAIM_REGISTER_ROW_HISTORY_01.md)) and of the chronology ledger ([part 1](GIMAI_CHRONOLOGY_LEDGER_ROW_HISTORY_01.md)) | Replaced cells of these two, divided from them on 2026-12-24 for size | Append-only |
 | [Claim, evidence and forecast register](GIMAI_CLAIM_EVIDENCE_AND_FORECAST_REGISTER.md) | Cross-volume claims, revisions, counterevidence, themes, prospective forecasts and outcomes | Mutable; history append-only |
 | [Transaction and readiness register](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md) | Bootstrap record, gate decisions, one row per transaction, checkpoints, open obligations | Append-only rows |
 | `readings/GIMAI_Vnn_DEEP_READING.md` | The integrated volume reading | Frozen at acceptance |
 | `readings/GIMAI_AD_Snn_SUPPLEMENTAL_READING.md` | The reading of one side story, or of adjoining stories sharing an admission point | Frozen at acceptance |
 | `readings/GIMAI_AD_CREATOR_COMMENTARY.md` | Analysis of the author's essays after V18, compared with the readings | Frozen at acceptance |
 | `transactions/GIMAI_TX_Vnn.md` | Participants, exposure, independent findings, review, reconciliation, limits | Frozen at acceptance |
+| [`transactions/GIMAI_SYNTHESIS_RUN_01.md`](transactions/GIMAI_SYNTHESIS_RUN_01.md) | Scope, evidence basis, topology, gates and state of the post-sequential run | Mutable until the run closes |
+| `transactions/GIMAI_SYN_REVIEW_<PHASE>.md` | Reviews of the later artifacts, dispositions, tests of monographs and models | Append-only |
+| `audits/GIMAI_SYNTHESIS_READINESS_AUDIT.md` | Independent audit of the evidence before synthesis | Frozen at acceptance |
+| `specialists/GIMAI_SPECIALIST_<TOPIC>.md` | Cross-volume studies | Current until superseded |
+| `monographs/GIMAI_<PERSON>_CHARACTER_MONOGRAPH.md` | Self-contained portraits | Current until superseded |
+| `relationships/GIMAI_REL_<TIE>.md` | Studies of a tie or of the household | Current until superseded |
+| `synthesis/GIMAI_FULL_SERIES_SYNTHESIS.md` | The integrated interpretation | Current until superseded |
+| `reconstruction/GIMAI_<PERSON>_RECONSTRUCTION_MODEL.md` | Operational models, indexed by story time | Current until superseded |
 
-The last four classes come into being only with real content. Volume readings use `artifact_type: deep_reading`; side-story readings and the creator commentary use `canonical_chronological_supplemental_reading`.
+Classes named by a path pattern come into being only with real content. Volume readings use `artifact_type: deep_reading`; side-story readings and the creator commentary use `canonical_chronological_supplemental_reading`.
 
 ## 4. Responsibility matrix
 
@@ -109,7 +118,7 @@ A unit is marked accepted only when the conditions of the recheck are closed. A 
 
 Claims have stable identifiers `GC-nnn`; forecasts `GF-nnn`; chronology entries `GK-nnn`; people `GP-nnn`; directed ties `GR-nnn`; agreements `GA-nnn`; open questions `GQ-nnn`; ordinary-life rows `GL-nnn`; voice rows `GV-nnn`. Identifiers are never reused. A frozen reading is corrected by a dated entry in the claim register, or by an attributable erratum, never by editing it. One exception was made, by the owner's instruction of 2026-12-23: the wording of the twenty-one accepted readings was repaired once, without a change to any claim ([record and bounds](GIMAI_TRANSACTION_AND_READINESS_REGISTER.md#editorial-repair-register-of-the-readings)). Current interpretation is the latest state in the register, with the earlier wording kept.
 
-From V03 a ledger row states the current position, with at most three locators in a cell. A cell may hold four or five where each carries something the others do not: a different person, date or half of a claim, an exception, or a passage restored at a review. A cell that would need more is split or folded. A volume adds to an existing row only when its state, its confidence or its strongest rival changes, or when a fact in it does. Wording and evidence that are replaced move unchanged to the dated history of the same file. Ordinary-life and voice rows are kept one to a person and subject, and secondary people receive such rows, and tie rows, whenever a reading develops them. Longer rows from V01 and V02 are folded in this way at V06, V12 and V18 at the latest.
+From V03 a ledger row states the current position, with at most three locators in a cell. A cell may hold four or five where each carries something the others do not: a different person, date or half of a claim, an exception, or a passage restored at a review. A cell that would need more is split or folded. A volume adds to an existing row only when its state, its confidence or its strongest rival changes, or when a fact in it does. Wording and evidence that are replaced move unchanged to the dated history of the same file. Ordinary-life and voice rows are kept one to a person and subject, and secondary people receive such rows, and tie rows, whenever a reading develops them. Longer rows from V01 and V02 are folded in this way at V06, V12 and V18 at the latest. Since 2026-12-24 the limit on locators no longer applies: the audit before the synthesis found that folding had left true clauses without a passage in the live row. Every clause that states a fact has its locator beside it; a locator that no clause needs is left out.
 
 From V07 a registered weakening condition is treated as a test, like a frozen forecast. For every live claim a volume bears on, the result is entered against the wording as registered: met, partly met, not met or not testable; a rule that counts says "not scored" where its number is not reached. A result that is met bears on the claim's state and confidence. Only then may a better condition be registered, dated and in force from the next unit. A condition is never dropped or reworded because it turned out to be met.
 
@@ -125,7 +134,9 @@ Contradictions are classified before they are resolved: difference of viewpoint,
 
 Person-level synthesis is within scope. The [self-contained monograph standard](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md#self-contained-character-monograph-standard) applies. Qualification decisions are recorded in the character ledger with the standard outcome vocabulary, at checkpoints and no later than specialist readiness. Any person with differentiated evidence is assessed, including parents, friends, colleagues and teachers. Monographs will live at `monographs/GIMAI_<PERSON>_CHARACTER_MONOGRAPH.md`. They draw on the ledgers and must return to the source for load-bearing claims.
 
-Relationship studies are written when a tie raises questions no single portrait answers. Machine-facing reconstruction material comes after the monographs, is time-indexed, states what is unknown, and claims no capability grade. Neither kind is produced during sequential admission.
+Relationship studies are written when a tie raises questions no single portrait answers. Their unit is the tie or the household, not either person. Machine-facing reconstruction material comes after the monographs, is time-indexed, states what is unknown, and claims no capability grade. Neither kind is produced during sequential admission.
+
+An operational model follows the [generic character reconstruction method](../../governance/analytical-methods/GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md). It gives, for each state of story time, what the person knows, whom they are tied to and how they act, and it keeps later knowledge out of earlier states. One person has one model with dated states, unless the evidence requires a division. Each model is tested by a reviewer on situations the reviewer has drawn from the source; a fit to known scenes is reported as retrospective.
 
 ## 9. Checkpoints
 
@@ -140,7 +151,7 @@ A review follows V02, to test whether the method and ledgers capture what the so
 5. **Full synthesis readiness:** specialists reconciled, no qualified person without a monograph unless listed as outstanding.
 6. **Validation and release:** self-containment and fidelity reviews, then any freeze.
 
-Reaching V18 authorizes none of the later stages by itself. A frozen evidence snapshot is handed to a fresh synthesis session under the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md).
+Reaching V18 authorizes none of the later stages by itself. The owner authorized stages 2 to 6 and the operational models on 2026-12-24, as run [`GIMAI-SYN-01`](transactions/GIMAI_SYNTHESIS_RUN_01.md). In that run an independent audit of the evidence comes first and is a gate: no study, monograph or model is written before it is accepted. The four studies come before or beside the monographs, the relationship studies after the monographs they rest on, the full synthesis after all of these, and the models last. A frozen evidence snapshot is handed to a fresh synthesis session under the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md).
 
 ## 11. Reasoning classes and ownership
 
@@ -158,3 +169,4 @@ A ledger or specialist is added when a dimension recurs, accumulates evidence of
 - 1.3, 2026-12-23: section 7 allows four or five locators in a cell under a stated condition. When the rows were folded after V06, 29 cells kept four or five so that no support was lost; the rule had no such exception.
 - 1.4, 2026-12-23: amendments from the [checkpoint after V12](transactions/GIMAI_CHECKPOINT_V12.md) to section 6, step 2 (score sheets written before any comparison), section 7 (a result line for every live condition, order of looking, what a result can support, meaning of `OPEN`, no automatic claim row for the argument of a volume) and section 9 (a public record of the checkpoint). In force from V13. The method is unchanged.
 - 1.5, 2026-12-23: section 7 names the one exception to the freezing of readings, the editorial repair that the owner authorized. The rule itself is unchanged.
+- 1.6, 2026-12-24: sections 3, 8 and 10 provide for the later stages, which the owner has now authorized: homes for the audit, the studies, the relationship studies, the synthesis, the models and the reviews; the audit as a gate; rules for operational models. Section 7 lifts the limit on locators in a cell. The row histories stand in files of their own, one series for each ledger; a new numbered part is opened before a file reaches the size the repository admits. The rules for readings are unchanged.
