@@ -2,14 +2,14 @@
 title: "Chainsaw Man — Checkpoint and Model Coverage Register"
 artifact_id: CM_CHECKPOINT_REGISTER
 artifact_type: checkpoint_model_coverage_register
-version: "1.9"
+version: "2.0"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "C0/C1 gate acceptance, verified capability/topology configuration, CM-RUN-20261226-V01-V24 progress through closed V05, and baseline longitudinal checkpoint CM_CP01 (V01–V04)"
-source_boundary: "Byte-verified Japanese main manga V01–V24 (CM-WV-0001 to CM-WV-0024); V01–V05 admitted and closed (993/993 admitted occurrences, 877 main-narrative occurrences / 876 story pages; V01–V04 reconciled at CM_CP01); V06–V24 authorized, unadmitted"
+authority_scope: "C0/C1 gate acceptance, verified capability/topology configuration, CM-RUN-20261226-V01-V24 progress through closed V06, baseline CM_CP01 (V01–V04), and unanimous early-trigger ruling for CM_CP02 (V05–V06)"
+source_boundary: "Byte-verified Japanese main manga V01–V24 (CM-WV-0001 to CM-WV-0024); V01–V06 admitted and closed (1,189/1,189 admitted occurrences, 1,052 main-narrative occurrences / 1,051 story pages; V01–V04 reconciled at CM_CP01; immediate early CM_CP02 triggered at V06); V07–V24 authorized, unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-26
 ---
@@ -52,8 +52,8 @@ Follow the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALY
 |---|---|---|
 | C0 foundation | **ACCEPTED (2026-12-26, `CM-GR-0001`)** | Independent review confirmed all sixteen initiation duties, synopsis & monograph contracts, topology §4.1 setup, and five operational registers; no rebuild required |
 | C1 admission | **PASSED / OPEN (2026-12-26, `CM-GR-0002`)** | 24 witnesses byte/CRC/spine locked (`CM-WV-0001`–`CM-WV-0024`), `STILL_IMAGE` verified across four isolated `Gemini Neon (XHigh)` subagent contexts, owner `continuous_sequential` authorization `V01`–`V24` recorded (`CM-RUN-20261226-V01-V24`), `SEQUENTIAL_ANALYSIS_LOCK = OPEN` |
-| C2 sequential | IN_PROGRESS (5/24 closed; committed high-water mark `V05`; `CM_CP01` completed; next permitted operation `V06`) | Full inspected page/reading transactions (`V01`–`V24`) |
-| C3 longitudinal | IN_PROGRESS (`CM_CP01` [`V01`–`V04`] completed; `CM_CP02` scheduled at or before `V08` with mandatory `EARLY_TRIGGER_WATCH` at `V06`) | State/knowledge/relationship/causal/form reconciliation (`checkpoints/CM_CPnn.md`) |
+| C2 sequential | IN_PROGRESS (6/24 closed; committed high-water mark `V06`; `CM_CP01` completed; immediate early `CM_CP02` triggered prior to `V07`) | Full inspected page/reading transactions (`V01`–`V24`) |
+| C3 longitudinal | IN_PROGRESS (`CM_CP01` [`V01`–`V04`] completed; early `CM_CP02` [`V05`–`V06`] triggered unanimously at `V06`) | State/knowledge/relationship/causal/form reconciliation (`checkpoints/CM_CPnn.md`) |
 | C4 claims | IN_PROGRESS (`CM_CP01` audited `CM-E-0001`–`0048`, `CM-C-0001`–`0030`, `CM-R-0001`–`0037`, and `CM-D-0001`–`0014` through `V04`) | Retrieval, counterreadings and propagated revisions |
 | C5 role readiness | IN_PROGRESS (`CM-RG-0001`–`0018` & `CM-MC-0001`–`0007` populated at `V04`; `5` monographs `QUALIFIED_PENDING`, `NOT_YET_AUTHORED`) | Context and specialist gap audit (`CM-RG` / `CM-MC`) |
 | C6 specialists | NOT_STARTED | Complete scoped prose and evidence |
@@ -75,7 +75,7 @@ Follow the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALY
 |---|---|---|
 | CM-DEP-A001 | `CM-SG-001` resolved (2026-12-26); `CM-SG-002` progressive at frontier | PARTIALLY_RESOLVED / OPEN_AT_FRONTIER; immutable byte/spine locks verified for `V01`–`V24`, while chapter/component/readability verification remains mandatory per volume |
 | CM-DEP-A002 | `CM-SG-003` bounded for `V01`–`V24`; `CM-SG-004` retained exclusion | BOUNDED; numeric order `V01`–`V24` verified with zero arc/ending assumption; adaptations/translations/other works excluded |
-| CM-DEP-A003 | Narrative/ordinary/relational/voice coverage active (`5/24` volumes closed: `V01`–`V05`; `CM_CP01` reconciled) | IN_PROGRESS; `CM_CP01` (`V01`–`V04`) completed and `V05` closed (`CM-TX-0005`); next sequential unit `V06` and next scheduled checkpoint `CM_CP02` (`V08` baseline, `EARLY_TRIGGER_WATCH` at `V06`) |
+| CM-DEP-A003 | Narrative/ordinary/relational/voice coverage active (`6/24` volumes closed: `V01`–`V06`; `CM_CP01` reconciled; early `CM_CP02` triggered) | IN_PROGRESS; execute immediate early `CM_CP02` (`V05`–`V06`) before advancing to `V07` |
 
 Append actual outcomes with their source boundary; never fabricate hashes, review, model settings or authorization. Preserve earlier holds when resolved. Git/workflow receipts own volatile publication information.
 
@@ -91,6 +91,7 @@ Append actual outcomes with their source boundary; never fabricate hashes, revie
 | CM-INT-H008 | 2026-12-26 | Closed atomic sequential volume transaction `CM-TX-0004` (`CM-JP-V04` / `CM-WV-0004`) | Accepted [V04 reading](readings/CM_JP_V04_READING.md), synchronized all 5 registers (`CM-SH-006`, `CM-ST-H006`, `CM-VH-005`, `CM-EH-007`), triggered mandatory baseline longitudinal checkpoint `CM_CP01` (`V01`–`V04`), advanced high-water mark to `V04`, next `V05` (following `CM_CP01`) |
 | CM-INT-H009 | 2026-12-26 | Accepted baseline longitudinal checkpoint `CM_CP01` (`V01`–`V04`, Ch. 1–34; [checkpoints/CM_CP01.md](checkpoints/CM_CP01.md)) with `18`-page direct `STILL_IMAGE` audit | Recorded `CM-CP-01`, `CM-DEP-0001`–`0010`, `CM-RG-0001`–`0018` (`5` monographs `QUALIFIED_PENDING`, `NOT_YET_AUTHORED`), and `CM-MC-0001`–`0007` (`C10` `NOT_ASSESSED`); propagated `CM-R-0036` (`CM-D-0003` correction), `CM-R-0037` (`CM-R-0002` pixel-recheck closure), `697`/`696` denominator reconciliation (`CM-SH-007`), and `CM-V-0014.v2` `28/28` spacer reconciliation (`CM-VH-006`); advanced `C3`/`C4`/`C5` to `IN_PROGRESS`; cleared next permitted operation `V05` |
 | CM-INT-H010 | 2026-12-26 | Closed atomic sequential volume transaction `CM-TX-0005` (`CM-JP-V05` / `CM-WV-0005`) | Accepted [V05 reading](readings/CM_JP_V05_READING.md), synchronized all 5 registers (`CM-SH-008`, `CM-ST-H008`, `CM-VH-007`, `CM-EH-009`), retained `CM_CP02` `STAY_ON_SCHEDULE` at `V08` with mandatory `EARLY_TRIGGER_WATCH` at `V06`, advanced high-water mark to `V05`, next `V06` |
+| CM-INT-H011 | 2026-12-26 | Closed atomic sequential volume transaction `CM-TX-0006` (`CM-JP-V06` / `CM-WV-0006`) | Accepted [V06 reading](readings/CM_JP_V06_READING.md), synchronized all 5 registers (`CM-SH-009`, `CM-ST-H009`, `CM-VH-008`, `CM-EH-010`), unanimously triggered early **`CM_CP02` (`V05`–`V06`)** prior to `V07`, advanced high-water mark to `V06`, next volume `V07` (following `CM_CP02`) |
 
 ## Sequential Volume Transactions (`CM-TX`)
 
@@ -228,6 +229,32 @@ These entries correct the receipts above and the V01 reading, whose text stays a
 - **§15.6 Bounded Editorial Audit & Locator Retrieval Test:** Anti-contamination gate `PASS` (`0` pretraining leaks); §15.9 voice `PASS` (`0` analyst first-person hits); §15.8 parenthetical glosses `PASS` (`0` errors, `0` warnings on `verify_cm_unit.py --vol 5 --strict-warnings`); §15.2 name/script/ruby/Latin/Cyrillic table `PASS`; `47` distinct Principal `2x` crops across `39` pages + `0` literary ad reads: `100% PASS`.
 - **Checkpoint Ruling (`CM_CP01.md` §9.2):** **`STAY_ON_SCHEDULE` AT `V08` WITH MANDATORY `EARLY_TRIGGER_WATCH` AT `V06`** (re-evaluate shortening `CM_CP02` to `V06`/`V07` immediately upon closure of the Reze/Typhoon cliffhanger).
 - **Completion Decision:** **`ACCEPTED_AT_BOUNDARY`** (`V05` closed atomically; advance directly to `V06`).
+
+### `CM-TX-0006` — `CM-JP-V06` (`CM-WV-0006`) Atomic Closeout (2026-12-26)
+
+- **Authorization & Boundary:** `CM-RUN-20261226-V01-V24` (`continuous_sequential`, `V01`–`V24`), entering high-water mark `V05` → exiting high-water mark **`V06`** (`next_permitted_operation: V07`, gated strictly on immediate early **`CM_CP02`** consolidation across `V05`–`V06`).
+- **Witness & Coverage Receipt:** `CM-WV-0006` (「チェンソーマン 6」 (“Chainsaw Man 6”), subtitle 「バン バン バン」 (“Bang Bang Bang”), SHA-256 `9d8a367404672315d8309106e075afcfdf5d5daaaf09cf2f5422dc65d902be9a`, `44,452,525` B, `199` spine occurrences, `p.visible = iNNNN`, `20` printed folios, `7` running headers). `196/199` (`100%`) admitted occurrences (`i0001`–`i0191` & `i0195`–`i0199`) inspected directly (`STILL_IMAGE`, `MediaResolution: "high"` + transcript-verified `43` distinct `2x` lossless PNG crops across `40` pages by Principal Reader); `i0192`–`i0194` March 2020 Jump Comics catalog & WSJ/Jump+ subscription ads (plus spreads and `2x` crops) physically quarantined as `EXCLUDED` (`0` reads across all 5 literary lanes); `i0190` & `i0197` (`POST_FREEZE_PARATEXT`; `0` omake strips in `V06`) inspected strictly after `CM-FREEZE-V06-EXIT` (`i0189`). Three sequential intra-volume freezes preserved (`CM-FREEZE-V06-CH46` `i0068`, `CH49` `i0130`, `EXIT` `i0189`); `CONTAMINATED_PROSPECTIVE_QUARANTINED` applies explicitly to all intra-volume freezes and exit forecasts. Cumulative denominators advanced cleanly to **`1,052` main-narrative occurrences / `1,051` story pages**.
+- **Canonical Output & Synchronized Five-Register Deltas:**
+  - Full Reading: [readings/CM_JP_V06_READING.md](readings/CM_JP_V06_READING.md) (`v1.0`, `artifact_type: deep_reading`, `121,773` chars)
+  - `SOURCE_AND_PAGE_REGISTER.md` (`v1.9`): `CM-WV-0006` → `ADMITTED` / `ACCEPTED_AT_BOUNDARY`, `CM-COMP-0031`–`0036`, `CM-PG-0093`–`0118`, `CM-SD-0019`–`0025`, `CM-SH-009`
+  - `STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md` (`v1.8`): returning subject & preserved `CM-REL-0001`–`0120` updates + `CM-S-0070`–`0077`, `CM-K-0058`–`0067`, `CM-A-0050`–`0058`, `CM-REL-0121`–`0144` (`12` new paired dyads / `24` directed axes), `CM-O-0052`–`0061` (strictly main narrative), `CM-I-0046`–`0055`, `CM-ST-H009`
+  - `VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md` (`v1.7`): `CM-V-0002.v6` (`0/175` black margins + 3 white-margin single-panel recollection controls), `CM-V-0013` (`i0083` P2 Rosetta Stone, eyeless Bomb/Typhoon, 6-eyed Shark Beam, `i0050` P5 `×`-scar control), `CM-V-0014.v4` (`41/42` in-narrative / `46/47` total), `CM-V-0032`–`0038`, `CM-L-0042`–`0051`, `CM-F-0029`–`0034`, `CM-X-0030`–`0035`, `CM-VD-0043`–`0051`, `CM-VH-008`
+  - `EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md` (`v1.8`): `CM-E-0065`–`0082`, `16` aligned revisions `CM-R-0044`–`0059`, new claims `CM-C-0036.v1`–`0039.v1`, dispute updates + new `CM-D-0020`–`0024`, forecast adjudications `CM-FC-0017`–`0020` + new frozen `CM-FC-0021`–`0024`, `CM-EH-010`
+  - `CHECKPOINT_AND_MODEL_COVERAGE_REGISTER.md` (`v2.0`): `CM-TX-0006`, `CM-INT-H011`
+- **Multi-Agent Participation & Forensic Transcript Audit (Six Isolated Contexts Requested at `Gemini Neon (XHigh)`; model ID unexposed to subagents):**
+  1. *Quarantined Source Custodian:* `150` reads (`36` distinct `2x` crops across `33` pages; `3` classification reads of `i0192`–`i0194` prior to physical quarantine; `0` `V07`+ reads).
+  2. *Principal Manga Reader:* `253` reads across strictly admitted `i0001`–`i0191` & `i0195`–`i0199` (`43` distinct `2x` crops across `40` pages across Turn 1 & Turn 2 reinspection; **`0` ad reads**; **`0` `V07`+ reads**).
+  3. *Independent Specialist Lane A (Character/State/Relationships/Ordinary-Life):* `218` reads (`21` distinct `2x` crops across `19` pages; **`0` ad reads**; **`0` `V07`+ reads**).
+  4. *Independent Specialist Lane B (Visual Form/Spreads/Black-Margin/SFX/Readability Debts):* `252` reads (`50` distinct `2x` crops across `45` pages; **`0` ad reads**; **`0` `V07`+ reads**).
+  5. *Independent Specialist Lane C (Japanese Voice/§15.2 Names/Devil & Institutional Mechanics):* `249` reads (`52` distinct `2x` crops across `45` pages; **`0` ad reads**; **`0` `V07`+ reads**).
+  6. *Independent Source-First Critical Reviewer:* `279` reads (`68` distinct `2x` crops across `58` pages; **`0` ad reads**; **`0` `V07`+ reads**); Turn 1 locked `35` pixel-verified diagnostic anchors (`V06-ANCHOR-01`–`35`) + Turn 2 adversarial critique issuing `F-01`–`F-12` & §15.6 audit.
+- **Adjudication & Remediation Summary (`F-01`–`F-12` — 100% Remediated):**
+  - `F-01`–`F-02` (`CRITICAL_HOLD`): `ADOPTED_REMEDIATED` — fixed `i0185 / P2–P3` speaker attribution (Makima speaking off-panel over silent closed-eye Angel, Angel replying only in `P4`) and replaced hallucinated `"tiny boxing gloves"` on `i0046` with `2x`-verified bare-pawed upside-down scorched Pochita echoing Beam (`i0031`).
+  - `F-03`–`F-08` (`MAJOR_REVISION`): `ADOPTED_REMEDIATED` — corrected `i0001` cover pin-ring to right **index** finger, updated `CM-S-0071` Katō/Tanabe to `UNRESOLVED` (non-match to `i0058` P1 corpses; strict face non-mapping preserved), retitled `CM-S-0074` without unprinted `"Mold Devil"`, fixed `i0049` left-hand/knuckle biting, revised `CM-FC-0019` to `PARTIAL`, separated `i0159`→`i0160` gutter elision from off-panel inference, applied all five `2x` pixel fixes (`i0174` P4 `…スリ`, `i0059` P3 `銃(じゅう)撃(う)つとき`, `i0158` P6 pool flash, `i0083` P2 third white-margin memory control, 7 exact drawn SFX), added `CM-SD-0024` (`V04` `退魔2課` vs. `V06` `対魔2課`) & `CM-SD-0025`, and split `CM-PG-0116`–`0118` cleanly isolating post-freeze `i0197`.
+  - `F-09`–`F-12` (`MAJOR_REVISION`, `MINOR_REFINEMENT`, `OBSERVATION_NOTE`): `ADOPTED_ENFORCED` — integrated verified Lanes A/B/C contributions (`CM-D-0024` patronage contradiction, Aki ~`1 year 10 months` lifespan, `i0083` P2 Ocular Rosetta Stone, eyeless Typhoon, `i0050` P5 `×`-scar control, `CM-F-0033`/`0034`, Reze 6-register `キミ` fracture, `V05 Ch. 40`↔`V06 Ch. 52` symmetry, Makima `0` exclamation marks), blocked all 6 falsified specialist slips (including `"right hand"`, `"right paw"`, `i0120` P2 Beam misattribution, unmapped `"Katō"`, and `"hybrid"` at `0/0`), resolved all §15.8 gloss items (`0` errors, `0` warnings on first deterministic check!), and added `CM-R-0058`/`0059` (`CM-C-0017.v3`, `0031.v2`).
+- **§15.6 Bounded Editorial Audit & Locator Retrieval Test:** Anti-contamination gate `PASS` (`0` pretraining leaks); §15.9 voice `PASS` (`0` analyst first-person hits); §15.8 parenthetical glosses `PASS` (`0` errors, `0` warnings on `verify_cm_unit.py --vol 6 --strict-warnings`); §15.2 name/script/ruby/Latin table `PASS`; `43` distinct Principal `2x` crops across `40` pages + `0` literary ad reads: `100% PASS`.
+- **Checkpoint Ruling (`CM_CP01.md` §9.2 `EARLY_TRIGGER_WATCH`):** **`TRIGGER_EARLY_CM_CP02_AT_V06`** (unanimous across Principal Reader, Critical Reviewer, and Specialists A/B/C) — execute immediate early longitudinal checkpoint **`CM_CP02` (`V05`–`V06`, quarter-corpus `6/24` boundary)** prior to staging `V07`, carrying dormant `V05` threads (`CM-C-0034`/`CM-D-0016`, `CM-C-0035`/`CM-D-0018`, `CM-D-0009`, `CM-D-0011`) onto the active watchlist.
+- **Completion Decision:** **`ACCEPTED_AT_BOUNDARY`** (`V06` closed atomically; execute early `CM_CP02`, then advance to `V07`).
 
 ## Longitudinal Checkpoints (`CM-CP`)
 
