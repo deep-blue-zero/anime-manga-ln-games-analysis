@@ -31,9 +31,9 @@ macrp_run:
   reconstruction_method: GENERIC_CHARACTER_RECONSTRUCTION_METHOD.md 1.3 and V2 Phase 8.5
   baseline_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
   publication_branch: series/oregairu
-  pull_request: null
-  last_audited_head: null
-  last_verified_checkpoint: 8e7c83f6ca1f6757985115fc53cc721c8f690f7e
+  pull_request: 1114
+  last_audited_head: a4443d601952a1ee5674444a9ef3fa7ec648be60
+  last_verified_checkpoint: 68acf969170d9922d028e578e688c6a0c1b2b93c
 ```
 
 ## Mandate, holds and eligibility
@@ -46,7 +46,7 @@ The owner’s 2026-12-26 Oregairu volume audit and MACRP execution brief request
 
 All baseline paths are relative to V2 Analysis and identified by the 85-record corpus manifest at the baseline, subject to the builder exception in Admission. 03 contains 18 readings plus the post-V09 coda. 04 contains six checkpoint documents, ten longitudinal ledgers and the primary-first everyday ledger. In 05 use 01–12, SC01–06 and SC07. In 07 the adversarial audit controls older formulations. Under 06 use 13 for safe claims and 14 for continuous argument. Preserve Phase 8.5's 7 × 8 static rehearsals at their tested revisions. They cannot validate generated behavior, and the later three additions cannot inherit their results.
 
-The **Character Reconstruction Models** directory in 06 defines eleven R inputs by filename token. HACHIMAN, YUKINO and YUI have 02–04 portraits. IROHA, KOMACHI, HARUNO, HIRATSUKA and HAYAMA rely partly on distributed studies. TOTSUKA, MIURA and ZAIMOKUZA have SC01–03. Review all at earliest evidenced appearance, applicable A/B, C/D, E and chronology-valid later states. SC04–06 Ebina, Kawasaki and Sagami and the narrower mother, Shiromeguri, Rumi, Tobe, Orimoto and Tamanawa cases require individual reassessment. Screen other differentiated candidates. No matching discovery partition was found, so retain local names. Follow placement in the map, especially V07 bonus after V06, V06.5 Christmas after V09 and V14.5 stories 1–2 before V10, 3 late V14, 4–5 only after E.
+The **Character Reconstruction Models** directory in 06 defines eleven R inputs by filename token. HACHIMAN, YUKINO and YUI have 02–04 portraits. IROHA, KOMACHI, HARUNO, HIRATSUKA and HAYAMA rely partly on distributed studies. TOTSUKA, MIURA and ZAIMOKUZA have SC01–03. Review all at earliest evidenced appearance, applicable A/B, C/D, E and chronology-valid later states. SC04–06 Ebina, Kawasaki and Sagami and the narrower mother, Shiromeguri, Rumi, Tobe, Orimoto and Tamanawa cases require individual reassessment. Screen other differentiated candidates. No matching discovery partition was found, so retain local names. Test the map's placement of the V07 bonus after V06, V06.5 Christmas after V09 and V14.5 stories 1–2 before V10, 3 late V14, 4–5 only after E. Hold stories 1–2 out of earlier states pending reconciliation of the New Year scenes.
 
 R tests attribution, coverage, counterexamples and missing integration. T diagnostic T1 concerns whether the V11 part0029 aquarium refusal exposes the entire rationale to both listeners. T2 concerns whether V13's contest language licenses a general veto or a narrower procedural objection. Inspect the exchanges and adjacent turns through scene closure, including silence and contrary cues. Stop at a speaker/recipient and information-boundary decision or recorded ambiguity. Do not recapture the arc or use later resolution to decide what was audible. Other units receive R sampling unless an additional named gap warrants a logged change. Ketsu, anthology and mook reconstruction remains REQUIRED after separate X review, assessed per lane against an identified reviewed snapshot.
 
@@ -59,3 +59,7 @@ The coordinator has prior map and general series exposure. No prospective credit
 ## Acceptance and next action
 
 All scope items are REQUIRED. Freeze findings before reconciliation, map occurrences to baseline and counterevidence, then draft analytical changes before operational deltas. Test E and G for every changed subject, A or B and C or controlled A for individuation, D for sustained interaction and F for new or generally revised central monographs. Include untargeted probes, match old, revised and unaided inputs where feasible, record the three exposure axes and calibration, and preserve failures. No masked reconstruction is prospective. Require protocol §12.1, rule-level A and B review, independent review at the exact candidate commit, §15.6 editorial check, chronological and source-free verification, author preflight and successful GitHub audit. No semantic acceptance yet. Next publish configuration, seal probes before revision and record independent findings.
+
+## Checkpoint history
+
+Configuration at `81c2f40c1208f0f443f71c82634c67d0bbd4d78b` reached [draft PR 1114](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1114) after integration at `a4443d601952a1ee5674444a9ef3fa7ec648be60` (GitHub audit 52024577118 passed). The E26, M26 and L26 retrospective findings and contribution inventory were committed at `68acf969170d9922d028e578e688c6a0c1b2b93c`. Their body text preserves the independent findings before disposition. Main later advanced through an unrelated series only. No diagnostic finding has yet revised a model. Probe design began in a detached context after configuration. The separate X26 reading record governs K01.
