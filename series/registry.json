@@ -22,7 +22,7 @@
       "stable_slug": "a-certain-dark-side-item",
       "canonical_title": "A Certain Dark Side ITEM",
       "media": [
-        "MANGA"
+        "LIGHT_NOVEL"
       ],
       "repository_path": "series/a-certain-dark-side-item/",
       "canonical_entrypoint": "series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md",
@@ -31,7 +31,7 @@
       "migration_scope": "GIT_NATIVE_POST_CUTOVER_DRIVE_BOOTSTRAP_20261115",
       "authority_status": "GIT_PRIMARY",
       "project_initiation_gate": "REQUIRED",
-      "catalog_note": "Japanese strelka manga adaptation とある暗部の少女共棲, Dengeki Comics NEXT; team agency, covert tasking and secrecy as presented by collected-page form."
+      "catalog_note": "Japanese Dengeki Bunko light novels とある暗部の少女共棲. Narrative perspective, covert tasking, team agency and the limits of shared knowledge."
     },
     {
       "series_id": "a-certain-scientific-accelerator",
