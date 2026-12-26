@@ -2,16 +2,16 @@
 title: "The Apothecary Diaries — Character, Relationship and Register Ledger"
 artifact_id: AP_CHARACTER_LEDGER
 artifact_type: character_relationship_register_ledger
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: AP-INITIAL
-authority_scope: "INITIAL bootstrap method, architecture, and administrative metadata only; no literary findings"
-source_boundary: "Metadata reconnaissance: Japanese volumes 01–16 and separate simplified Chinese volume 15; no narrative admitted"
+authority_scope: "Accepted INITIAL character/relationship/register schema (G0/G1 passed); zero narrative subjects admitted prior to V01"
+source_boundary: "Verified local inventory: Japanese volumes 01–16 (AP-WV-0001–0016, authorized unadmitted at G1) and separate excluded simplified Chinese volume 15 (AP-WV-ZH15, NOT_ADMITTED)"
 created: 2026-11-07
-last_updated: 2026-11-18
+last_updated: 2026-12-26
 ---
 
 # Character, relationship and register ledger
@@ -26,7 +26,7 @@ The registers below share subject/evidence keys but cannot substitute for one an
 
 | Register / key | Required fields |
 |---|---|
-| Subject identity `AP-SUB-nnn` | Source-established name/form, alias/hidden identity boundary, first admitted occurrence, witness/continuity, allowed name at the frontier, identity uncertainty and evidence; later identity links preserve concealment history |
+| Subject identity `AP-SUB-nnn` | Source-established written Japanese script, source-attested kana/ruby reading (never guessed kanji), official English/Latin-script spelling or explicitly labeled project transliteration, verification status (`verified / transliterated / disputed / unknown`) with exact locator or official metadata reference (handoff §15.2), alias/hidden identity boundary, first admitted occurrence, witness/continuity, allowed name at the frontier, identity uncertainty and evidence; later identity links preserve concealment history |
 | Subject state `AP-CS-nnnn` | Subject; witness/version and frontier; time/disclosure/knowledge links; situation; ordinary/crisis/ambiguous context; evidence channel; goals and alternatives; behavior/speech/interiority as observed; affect/resource/role condition; state versus disposition hypothesis; counterevidence; confidence; full argument |
 | Directed relationship `AP-REL-nnnn` | A→B; frontier and context; A's knowledge/belief about B; action/speech/withholding; trust/obligation/access or other source-earned dimensions; audience and institutional conditions; evidence; rival reading; B→A link if separately supported; change mechanism |
 | Written register `AP-L-nnnn` | Speaker/narrator and recipient/audience; spoken/interior/reported mode; witness and exact Japanese locator; verified short wording and ruby/base distinction; speech act/objective; register/address/modality/ellipsis; gloss and alternatives; contextual comparison; source language; interpretive claim and uncertainty |
@@ -66,3 +66,4 @@ At checkpoint, inspect whether evidence overrepresents crises, one interlocutor,
 |---|---|---|---|
 | AP-CR-H001 | 2026-11-07 | Initialized evidence responsibilities and coverage gaps | No roster, characterization, reconstruction policy or readiness claim |
 | AP-CR-H002 | 2026-11-18 | Added the monograph qualification register schema | No subject assessed; no qualification outcome recorded |
+| AP-CR-H003 | 2026-12-26 | Added §15.2 Japanese name script, kana/ruby, official spelling/transliteration, and verification-status fields to `AP-SUB-nnn` schema at G0/G1 | Schema aligned with live handoff contract v1.6 prior to V01 admission; zero narrative subjects admitted yet |

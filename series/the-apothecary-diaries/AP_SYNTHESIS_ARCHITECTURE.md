@@ -2,16 +2,16 @@
 title: "The Apothecary Diaries — Synthesis Architecture"
 artifact_id: AP_SYNTHESIS_ARCHITECTURE
 artifact_type: synthesis_architecture
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: AP-INITIAL
-authority_scope: "INITIAL bootstrap method, architecture, and administrative metadata only; no literary findings"
-source_boundary: "Metadata reconnaissance: Japanese volumes 01–16 and separate simplified Chinese volume 15; no narrative admitted"
+authority_scope: "Accepted INITIAL synthesis architecture (G0/G1 passed) governing bounded Japanese light-novel analysis V01–V16"
+source_boundary: "Verified local inventory: Japanese volumes 01–16 (AP-WV-0001–0016, authorized unadmitted at G1) and separate excluded simplified Chinese volume 15 (AP-WV-ZH15, NOT_ADMITTED)"
 created: 2026-11-07
-last_updated: 2026-11-17
+last_updated: 2026-12-26
 architecture_lifecycle: INITIAL
 recommended_reasoning_class: PREMIUM_QUALITY_FIRST
 ---
@@ -94,11 +94,16 @@ Sequential closure is source-facing completion at that boundary. It is not proof
 
 ### 5.1 Independent reading of a Japanese volume
 
-Before a separately authorized volume, the principal binds its Japanese witness and disclosure frontier, freezes any prospective expectations and verifies each participant’s access to the assigned passages and their locators. All participants disclose prior exposure. The Japanese and simplified Chinese V15 require separate witness keys even where their UUIDs match. The principal reads all admitted components, accounts separately for text, original illustrations and paratext, and integrates the full reading and its ledger transaction.
+Before a separately authorized volume, the principal binds its Japanese witness and disclosure frontier, freezes any prospective expectations, communicates applicable [handoff contract §15](../../governance/source-policies/MANGA_ANIME_ANALYTICAL_HANDOFF_AND_INTEGRATION_CONTRACT.md#15-named-subjects-and-referential-clarity-in-analytical-prose) writing, quotation, impersonal-voice, and §15.2 Japanese name-evidence standards to all contributors without disclosing another reader's conclusions (topology §4.1.2), and verifies each participant’s access to the assigned passages and their locators. All participants disclose prior exposure. The Japanese and simplified Chinese V15 require separate witness keys even where their UUIDs match. The principal reads 100% of admitted components (`TEXT` and `STILL_IMAGE`), accounts separately for text, original illustrations and paratext, and integrates the full reading and its ledger transaction.
 
-An independent specialist reads original Japanese before receiving the principal’s interpretation. Reconstruct how a practical explanation arises from observation, testimony or a character’s conjecture. Test a rival mechanism against what the speaker and listener could know or do then. Where ambiguous Japanese subjects, register or an ordinary exchange bear on that account, trace who addressed whom and what response followed. A distinct reviewer independently selects decisive and contrary passages, preferably before seeing the candidate, then tests attribution, omitted causal steps and whether alternatives survived in the serial and character registers. Use a verified still-image route for any claim that depends on an illustration.
+The standing volume-reading configuration uses one accountable principal/analytical integrator, **three independent source-grounded specialists**, and a **distinct two-pass independent critical reviewer**, all operating in separate execution contexts with access to original Japanese passages and surrounding context for proportional expansion (topology §§4.1.2, 4.1.6):
 
-The principal preserves each material observation, locator, rival, reviewer finding and reason for adoption, qualification, rejection or deferral in the full reading or its linked `AP-TX` transaction. Retain unresolved disputes and identify any affected claim version or revision. The principal alone updates cumulative state. Select reasoning by responsibility from section 11’s reading class and escalate material ambiguity. If independent contexts or required evidence are unavailable, record the blocker at the entrypoint and hold acceptance and frontier advance. The normal volume has separate principal, specialist and reviewer. Any combined specialist/reviewer for an unusually bounded unit must meet and document [topology section 4.1](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading). G7 governs the later convergence of retrospective studies.
+1. **Causal, deductive, and technical reasoning specialist:** independently inspects original Japanese prose before seeing the principal’s draft to reconstruct observations, physical traces, testimony, conjectures, tests, false leads, inferential steps, knowledge sources, and demonstrated competence versus opportunity, keeping character hypotheses distinct from depicted mechanisms and actual outcomes without importing external pharmacology, toxicology, or history.
+2. **Institutions and social context specialist:** independently inspects original Japanese prose to capture inner-palace, outer-court, pleasure-quarter, household, and artisan hierarchies, rank, gender expectations, physical/information access, labor/contracts, formal authority versus informal leverage, stated rules versus actual enforcement, and refusal costs strictly as established in the source.
+3. **Character, directed relationships, and Japanese voice specialist:** independently inspects original Japanese prose (including ruby and emphasis) to track agency, self-acquired versus supplied knowledge, rival motives, ordinary-life routines and negative-opportunity controls (§4.1.9 monograph-evidence retention), asymmetric `A→B` and `B→A` relationships, §15.2 Japanese name script/ruby/spelling provenance, pronouns, address/rank terms, register shifts, omitted subjects, interior thought versus spoken lines, and narrator focalization.
+4. **Two-pass independent critical reviewer:** in **Pass 1 (pre-draft source-first inspection)** independently examines original Japanese prose and admitted `STILL_IMAGE` illustrations before seeing the principal’s draft to select decisive passages, contrary evidence, ordinary-life counterexamples, attribution/chronology traps, and art-versus-prose limits; in **Pass 2 (integrated reading and delta audit)** checks the complete candidate reading, ledger updates, out-of-list spot passages, `STILL_IMAGE` claims, rival retention, monograph-evidence preservation (§4.1.9), and handoff contract §15.2 / §15.6–§15.9 compliance before acceptance.
+
+The principal preserves each material observation, locator, rival, reviewer finding and reason for adoption, qualification, rejection or deferral in the full reading and its linked `AP-TX` transaction. Retain unresolved disputes (routing contested judgments to a fresh independent adjudicator when evidence exchange does not settle them) and identify any affected claim version or revision. The principal/integrator alone updates cumulative state. Select reasoning by responsibility from section 11’s reading class and escalate material ambiguity. If independent contexts or required evidence are unavailable, record the blocker at the entrypoint and hold acceptance and frontier advance. Any reduced configuration for an unusually bounded non-standard unit must meet and document [topology section 4.1](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading) and never waives independence. G7 governs the later convergence of retrospective studies.
 
 ## 6. Time, knowledge and continuity
 
@@ -205,3 +210,4 @@ A future architecture review should test these responsibilities against actual e
 
 - **2026-11-13 — v1.1:** Linked the initiation-policy §5.3 current-unit story synopsis to the local method for future eligible Japanese prose readings. Existing analytical responsibilities, witness distinctions, INITIAL lifecycle and CLOSED authorization boundary remain unchanged.
 - **2026-11-17 — v1.2.** Added the standing volume-reading configuration, transaction receipt and person-level qualification route, with its record schema in the character ledger.
+- **2026-12-26 — v1.3.** Recorded the standing three-specialist (causal/deductive/technical, institutions/social context, character/relationships/Japanese voice) and two-pass independent critical reviewer topology, proportional inspection/expansion access (topology v1.3 §4.1.6), and pre-dispatch handoff §15 communication duty (topology v1.5 §4.1.2) following G0/G1 gate review prior to V01 admission.

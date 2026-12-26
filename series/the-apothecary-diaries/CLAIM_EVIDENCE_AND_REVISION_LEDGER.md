@@ -2,16 +2,16 @@
 title: "The Apothecary Diaries — Claim, Evidence and Revision Ledger"
 artifact_id: AP_CLAIM_LEDGER
 artifact_type: claim_evidence_revision_ledger
-version: "1.0"
+version: "1.1"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: AP-INITIAL
-authority_scope: "INITIAL bootstrap method, architecture, and administrative metadata only; no literary findings"
-source_boundary: "Metadata reconnaissance: Japanese volumes 01–16 and separate simplified Chinese volume 15; no narrative admitted"
+authority_scope: "Accepted INITIAL claim/evidence/revision ledger (G0/G1 passed; zero literary claims prior to V01 admission)"
+source_boundary: "Verified local inventory: Japanese volumes 01–16 (AP-WV-0001–0016, authorized unadmitted at G1) and separate excluded simplified Chinese volume 15 (AP-WV-ZH15, NOT_ADMITTED)"
 created: 2026-11-07
-last_updated: 2026-11-07
+last_updated: 2026-12-26
 ---
 
 # Claim, evidence and revision ledger
@@ -54,7 +54,7 @@ For a purely clerical locator repair, preserve the old route and the reason, ver
 | Administrative ID | Boundary fact / gap | State | Closure criterion |
 |---|---|---|---|
 | AP-CA-001 | No narrative admitted and no deterministic literary evidence routes exist | OPEN; not a literary claim | First authorized, inspected and accepted source transaction creates actual evidence/claim records |
-| AP-CA-002 | V15 witness collision can contaminate support if keys are merged | OPEN; linked AP-SG-002 | Separate locked witnesses; every V15 claim names language/version; any alignment independently verified |
+| AP-CA-002 | V15 witness collision can contaminate support if keys are merged | MITIGATED_GUARDRAIL_ACTIVE; linked AP-SG-002 | G1 verified distinct digests (`AP-WV-0015` `908c7491...` `ja` vs `AP-WV-ZH15` `69d05e83...` `zh-Hans`) despite shared UUID `urn:uuid:38b29e0c-035b-4c10-85f2-dda3fd9204ca`; `AP-ZH-HANS-V15` locked `NOT_ADMITTED` / excluded for `AP-RUN-20261226-V01-V16`; guardrail stays active through V15 admission |
 | AP-CA-003 | No forecasts or held-out tests have been run | NOT_STARTED | Explicit future test design, freeze and independent adjudication; retrospective fit labeled separately |
 
 There is deliberately no invented claim row, evidence quotation, prediction or character name. Once real records exist, retain these administrative baseline rows as history rather than reusing their identifiers.
@@ -62,3 +62,4 @@ There is deliberately no invented claim row, evidence quotation, prediction or c
 | History ID | Date | Change | Authority effect |
 |---|---|---|---|
 | AP-CH-001 | 2026-11-07 | Initialized operational schemas and admission/identity gaps | Administrative foundation only; no literary claim promotion |
+| AP-CH-002 | 2026-12-26 | Updated `AP-CA-002` at G1 with verified distinct V15 SHA-256 digests and strict exclusion of `AP-ZH-HANS-V15` | Standing non-conflation guardrail verified prior to V01 admission; zero literary claims admitted yet |
