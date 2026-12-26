@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 376; `STALE` 29; `SUPERSEDED` 68
+- Recorded totals: `CANDIDATE` 377; `STALE` 29; `SUPERSEDED` 68
 
 ## Namespaces
 
@@ -45,7 +45,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`legend-of-the-galactic-heroes`](reconstruction_index/legend-of-the-galactic-heroes.md) | 7 | 10 |
 | [`lycoris-recoil`](reconstruction_index/lycoris-recoil.md) | 21 | 25 |
 | [`maebashi-witches`](reconstruction_index/maebashi-witches.md) | 3 | 3 |
-| [`makeine`](reconstruction_index/makeine.md) | 3 | 4 |
+| [`makeine`](reconstruction_index/makeine.md) | 4 | 5 |
 | [`mass-effect`](reconstruction_index/mass-effect.md) | 2 | 2 |
 | [`medalist`](reconstruction_index/medalist.md) | 2 | 2 |
 | [`monogatari-series`](reconstruction_index/monogatari-series.md) | 2 | 2 |
@@ -288,6 +288,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `maebashi-witches:yayoi@anime` | [`maebashi-witches-yayoi-anime-v2-portrait-model-20261225-02`](reconstruction_index/maebashi-witches.md#maebashi-witches-yayoi-anime-v2-portrait-model-20261225-02) | `CANDIDATE` | `E` | `207cf56a6333b908e9839c333bfea696c6e9ebd9` |
 | `makeine:komari-chika@light-novel` | [`makeine-komari-chika-light-novel-monograph-model-v2-ledgers-20261223-01`](reconstruction_index/makeine.md#makeine-komari-chika-light-novel-monograph-model-v2-ledgers-20261223-01) | `CANDIDATE` | `B` | `a09e91a27a2e04faf40b59d7ec5a874b02d7e32e` |
 | `makeine:komari-chika@light-novel` | [`makeine-komari-chika-light-novel-monograph-model-v2-ledgers-20261222-01`](reconstruction_index/makeine.md#makeine-komari-chika-light-novel-monograph-model-v2-ledgers-20261222-01) | `SUPERSEDED` | `B` | `c85de982b7720ddee8a34a5d0b83caad6bb57282` |
+| `makeine:shikiya-yumeko@light-novel` | [`makeine-shikiya-yumeko-light-novel-monograph-model-v2-ledgers-20261226-01`](reconstruction_index/makeine.md#makeine-shikiya-yumeko-light-novel-monograph-model-v2-ledgers-20261226-01) | `CANDIDATE` | `C` | `3271ee38dd06f86a50e9078542573a65e828c94a` |
 | `makeine:tsukinoki-koto@anime` | [`makeine-tsukinoki-koto-anime-s01-distributed-20261220-02`](reconstruction_index/makeine.md#makeine-tsukinoki-koto-anime-s01-distributed-20261220-02) | `CANDIDATE` | `C` | `9e6ed1227ae81ba0b7e828280b91cce936e23ee4` |
 | `makeine:yanami-anna@anime` | [`makeine-yanami-anna-anime-s01-distributed-20261220-04`](reconstruction_index/makeine.md#makeine-yanami-anna-anime-s01-distributed-20261220-04) | `CANDIDATE` | `C` | `5c8aa4dac5702b98128fe1f59d6c56176629dd2d` |
 | `mass-effect:commander-shepard@paragon-player-archetype` | [`mass-effect-paragon-shepard-archetype-20261023-01`](reconstruction_index/mass-effect.md#mass-effect-paragon-shepard-archetype-20261023-01) | `CANDIDATE` | `D` | `c5166e2059fd671dcaac2283fd72b4c04f88be06` |
