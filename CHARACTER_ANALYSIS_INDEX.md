@@ -29,6 +29,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`fx-fighter-kurumi-chan`](characters/index/fx-fighter-kurumi-chan.md) | 8 |
 | [`genocidal-organ`](characters/index/genocidal-organ.md) | 8 |
 | [`genshin-impact`](characters/index/genshin-impact.md) | 1 |
+| [`girl-meets-rock`](characters/index/girl-meets-rock.md) | 3 |
 | [`girls-band-cry`](characters/index/girls-band-cry.md) | 16 |
 | [`harmony`](characters/index/harmony.md) | 6 |
 | [`idoly-pride`](characters/index/idoly-pride.md) | 22 |
@@ -192,6 +193,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Changli](characters/index/wuthering-waves.md#changli) | Wuthering Waves game | `wuthering-waves:changli@game` | — |
 | [Charlie](characters/index/konosuba.md#charlie) | Fantastic Days novelization, bounded character study | `konosuba:charlie@fantastic-days-novelization` | チャーリー |
 | [Chekera](characters/index/konosuba.md#chekera) | Original light-novel continuity, scoped current monograph | `konosuba:chekera@original-light-novel` | ちぇけら |
+| [Chihiro Hatono](characters/index/girl-meets-rock.md#chihiro-hatono) | Japanese collected manga | `girl-meets-rock:chihiro-hatono@japanese-manga` | 鳩野ちひろ; はとの ちひろ; Hatono Chihiro; はとちゃん; はとっち; ハトノ |
 | [Chilchuck](characters/index/delicious-in-dungeon.md#chilchuck) | Japanese manga | `delicious-in-dungeon:chilchuck@manga` | チルチャック |
 | [Child Emperor](characters/index/one-punch-man.md#child-emperor) | One Punch Man manga | `one-punch-man:child-emperor@manga` | — |
 | [Chisa](characters/index/wuthering-waves.md#chisa) | Wuthering Waves game | `wuthering-waves:chisa@game` | — |
@@ -602,6 +604,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Moegi](characters/index/shiboyugi.md#moegi) | Japanese light-novel continuity | `shiboyugi:moegi@light-novel` | 萌黄 |
 | [Momiji Nozomi](characters/index/chiramune.md#momiji-nozomi) | Chiramune light novel | `chiramune:momiji-nozomi@light-novel` | — |
 | [Momo Adachi](characters/index/peach-girl.md#adachi-momo) | Japanese manga | `peach-girl:adachi-momo@manga` | 安達もも; Adachi Momo |
+| [Momo Uchida](characters/index/girl-meets-rock.md#momo-uchida) | Japanese collected manga | `girl-meets-rock:momo-uchida@japanese-manga` | 内田桃; うちだ もも; Uchida Momo |
 | [Momoi](characters/index/blue-archive.md#momoi) | Blue Archive game | `blue-archive:momoi@game` | — |
 | [Momono](characters/index/shiboyugi.md#momono) | Japanese light-novel continuity | `shiboyugi:momono@light-novel` | 桃乃 |
 | [Monica Everett](characters/index/silent-witch.md#monica-everett) | Silent Witch Japanese light novels | `silent-witch:monica-everett@light-novel` | Monica Rain; 沈黙の魔女; モニカ・エヴァレット; モニカ・ノートン |
@@ -715,6 +718,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Rex](characters/index/konosuba.md#rex) | Original light-novel continuity, scoped current monograph | `konosuba:rex@original-light-novel` | レックス |
 | [Reze](characters/index/chainsaw-man.md#reze) | Japanese main manga | `chainsaw-man:reze@japanese-manga` | ボム; レゼ |
 | [Rimelda](characters/index/birdie-wing.md#rimelda) | Birdie Wing television anime | `birdie-wing:rimelda@television-anime` | ミス・リメルダ; リメルダ |
+| [Rin Kōyama](characters/index/girl-meets-rock.md#rin-koyama) | Japanese collected manga | `girl-meets-rock:rin-koyama@japanese-manga` | 幸山厘; こうやま りん; Kōyama Rin; Rin Koyama |
 | [Rinko](characters/index/maebashi-witches.md#rinko) | Maebashi Witches anime | `maebashi-witches:rinko@anime` | 三葉凛子; Mitsuba Rinko |
 | [Rionor](characters/index/konosuba.md#rionor) | Original light-novel continuity, bounded character study | `konosuba:rionor@original-light-novel` | リオノール |
 | [Rito Oriya](characters/index/86-eighty-six.md#rito-oriya) | 86 - Eighty-Six original light novels | `86-eighty-six:rito-oriya@original-light-novels` | リト・オリヤ |
