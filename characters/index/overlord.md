@@ -117,6 +117,7 @@ Reviewed analysis subjects in the `overlord` namespace of the [Character Analysi
 - Analytical coverage:
   - `v02`: LIGHT_NOVEL VOLUME: Japanese collected light novel Volume 02. An unnamed squad member in Volume 01 and off-page in Volume 03.; continuity `japanese-light-novels`
 - Reviewed current evidence:
+  - [`v01-claim-ledger` — Disclosure and claim ledger: rows that name her, including OVL-DK-0021, OVL-CLM-0024 and 0029](../../series/overlord/OVL_DISCLOSURE_AND_CLAIM_LEDGER.md)
   - [`v01-command-world-ledger` — Command and world ledger: OVL-CHR-0022, directed ties OVL-REL-0023-0026, 0039-0040, 0045-0046, 0051-0052 and qualification row OVL-MQ-0012](../../series/overlord/OVL_COMMAND_AND_WORLD_LEDGER.md)
   - [`v02-deep-reading` — V02 deep reading: undercover conduct, combat, qualitative ethical evidence, states and voice lexicon (sections D, G-I)](../../series/overlord/readings/OVL_V02_DEEP_READING.md)
 
