@@ -278,6 +278,36 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - [`cm-v11-reading` — V11 deep reading: the hero broadcasts, the duel with Chainsaw Man, chained wound proxies, her defeat and death](../../series/chainsaw-man/readings/CM_JP_V11_READING.md)
   - [`cm-voice-register` — Voice register V01–V06, V10 and V11: CM-L-0002, 0010, 0019, 0024, 0032, 0039, 0047, Makima; V10: CM-L-0078–0080, 0083–0084 and 0088, Makima; V11: CM-L-0089 and 0094, Makima](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
+<a id="pochita"></a>
+
+### Pochita
+
+- Entity ID: `chainsaw-man:pochita`
+- Entity aliases:
+  - チェンソーマン (ja, ALTERNATIVE, ambiguous) — The project's CM-S-0002 designation 'Pochita / Chainsaw Man'. Ambiguous: it is also the series title and a name applied to Denji in chainsaw form.
+  - ポチタ (ja, ORIGINAL_SCRIPT) — Katakana attested at V01 Chapter 1 i0005 in the project's V01 name table. The Latin preferred name Pochita is the project transliteration; no publisher form was checked.
+
+#### Subject: Japanese main manga
+
+- Analysis subject ID: `chainsaw-man:pochita@japanese-manga`
+- Series: `chainsaw-man`
+- Continuity: `japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `volume-01`: MANGA VOLUME: Volume 01: partnership, contracts and the merger. He has no dialogue or autonomous action after i0040 in this volume.; continuity `japanese-manga`
+  - `volume-10`: MANGA VOLUME: Volume 10, Chapters 83–88: observed conduct as the four-armed Chainsaw Man while Denji is catatonic. No represented thought beyond two memory flashes.; continuity `japanese-manga`
+  - `volume-11`: MANGA VOLUME: Volume 11 (Chapters 89–97): waking speech, conduct as the detached decoy and the sleep-dream account. His account of Makima is an external report. Volumes 02–09 are not claimed as coverage.; continuity `japanese-manga`
+- Reviewed current evidence:
+  - [`cm-claim-ledger` — Claim ledger: CM-C-0004.v10 and .v11, CM-C-0034.v3 and .v4, CM-C-0067.v1, CM-C-0071 and CM-C-0076.v1, and dispute CM-D-0041](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V01–V11: CM-S-0002, CM-K-0120 and CM-K-0121, and Pochita's directed ties](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-v01-reading` — V01 deep reading: partnership with Denji, the two contracts, the merger as Denji's heart and the one spoken exchange](../../series/chainsaw-man/readings/CM_JP_V01_READING.md)
+  - [`cm-v10-reading` — V10 deep reading: the four-armed Chainsaw Man eruption, sparing Kobeni and enacting Denji's hamburger and date wishes](../../series/chainsaw-man/readings/CM_JP_V10_READING.md)
+  - [`cm-v11-reading` — V11 deep reading: shielding Kobeni, reviving Power, the detached heart-decoy fight and the hug dream](../../series/chainsaw-man/readings/CM_JP_V11_READING.md)
+  - [`cm-voice-register` — Voice register V01, V05 and V11: CM-L-0005, 0040, 0090 and 0093, Pochita](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+
 <a id="power"></a>
 
 ### Power
