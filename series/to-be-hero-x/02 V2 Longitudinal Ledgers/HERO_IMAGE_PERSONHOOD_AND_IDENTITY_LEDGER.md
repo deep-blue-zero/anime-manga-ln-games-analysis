@@ -4,8 +4,8 @@ series: "To Be Hero X"
 phase: 2
 through_episode: 24
 status: "canonical"
-last_updated: 2026-12-21
-revision: AV-2026-12-21E
+last_updated: 2026-12-27
+revision: AV-2026-12-27F
 ---
 
 # Hero Image, Personhood, and Identity Ledger
@@ -1072,6 +1072,15 @@ Use [RL1–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/T
 1. **HI-E13-01–03.** An earlier feat is open to discount when her hair comes down. Strands fall before she throws the scissors away. Long hair remains. Restore the pink, the demand for strength with beauty at the mirror, then thanks for the new design at the bench (RL1, 3, 7). Distinguish this demand from embracing every judgment of cuteness.
 2. **04–05.** The mask comes off during the fight. Nuonuo has already asked for help. She can see a girl and diagnose a fault and still give the very compliment Luo Li dreads. At recruitment, the woman's own account includes a qualification. First impressions can take the place of credentials. Luo Tong's intervention puts both this rule and its exceptions on view (RL5, RL8).
 3. **HI-E14-01–05.** Nuonuo has taken the challenge literally, misidentified an attacker on the strongest reading and said the equipment was unfinished. Her role in getting the bat to Luo Li, the verdict and the argument she makes for her friend each provide different grounds of recognition. Shindig wants a new suit too. Keep his effort to reclaim a rank distinct from the wish to have one's effort count at all. Hear `狂欢` as both name and invitation, `灯球` as a form of address he will not tolerate (RL10–17, 20–25, 27).
+
+### AV-2026-12-27F · What it costs to do what comes naturally
+
+Apply [G1–23](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J1–19](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) to HI-E15 through HI-E18.
+
+- **A quiet meal.** Quiet has very different uses before and after the post. It lets Wang Yi get away from family noise. It lets other people make a spectacle of him. He likes the hero name too. Later a family can break up while his thoughts remain audible to the viewer. Keep the antecedent appetite for privacy distinct from the judgment that there is something wrong with him (G1–4, G8–10).
+- **Directing attention.** Even a proposal to take the escort job can go through without an audible word from Wang Yi. What the notebook supplies by accident is his own estimate of how much closer he feels to his daughter. No report of how close she now feels. In the car it's Little Johnny who explains what he takes from Wang Yi’s choice of music. At camp that man takes it upon himself to explain to the party what those choices mean (G12–15, G20–22, J13, J16).
+- **A claim of limitless healing.** A-Sheng’s wife opens her eyes and dies. Little Johnny reads the claim for healing, recognizes a visitor and goes home to try to wake a body. Distinguish the description of the healer from what his former colleague still wants from him and what either man has to say about a particular death. Little Johnny thinks Vortex needs A-Sheng to beat Division. His father thought the champion already had a way past his rival. No certainty the two mean the same opponent (J2–3, J6–7, J12).
+- **A family of entertainers.** A lesson from a dead mother, the pressure of fingers on cheeks and the boy's own smile. The news excerpt omits the lesson. By the time the boy is a man there is a shop full of promises of happiness. In public service the private value of the smile survives vividly enough for Little Johnny to be able to measure the distance between what he wanted to do and how he does it. He can still ask his father for advice and take Ghostblade’s choice of music as the answer (J4, J10–13, J18).
 
 ## P2-HI-01 — personhood is not identical to public legibility
 

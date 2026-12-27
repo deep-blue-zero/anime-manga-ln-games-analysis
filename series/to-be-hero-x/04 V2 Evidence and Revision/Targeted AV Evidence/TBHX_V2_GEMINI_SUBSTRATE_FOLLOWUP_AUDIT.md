@@ -8,10 +8,13 @@ source_boundary: Existing Mandarin-primary Bilibili-derived supplied 1fps window
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: 2026-10-25
+last_updated: 2026-12-27
+revision: AV-2026-12-27F
 ---
 
 # Gemini substrate follow-up — bounded static and text corrections
+
+> **AV-2026-12-27F.** The October readings below are static. For E15–18 read [G1–23](TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J1–19](TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) first. G22 corrects a misreading of SUB-02 on the very same credit page. J1–2 and J14 confirm the year, hospital display and distinct accounts. J11 separates the warning from the time in the news. J15 identifies the man watching the chambers with high confidence and withdraws the 30/78 trend in SUB-06. J18 distinguishes the duo's credit from the probable use of the recording. The earlier receipt stands as a record of that pass.
 
 ## 1. Responsibility and acceptance boundary
 
@@ -47,7 +50,7 @@ For SUB-08, the decisive small-text witness is the existing 3840×1636 screensho
 
 ### SUB-02
 
-**E16 music credit — REVISE M15-17's title-source premise.** The credit reads `英雄默杀 主旋律 Because of you`: performer **Kris Roche**, lyrics **泽野弘之 / Kris Roche**, composition/arrangement **泽野弘之**. `KONTINUUM` is separately labeled the ending theme. The title and credited artists are resolved as written paratext; the old failure-to-locate remains earlier-pass history. Actual heard recording, scene allocation, mix, performance and the interpretive remainder of `C-V1-105` remain open. The form ledger carries this narrow source qualification; it does not close Document 19.
+**E16 music credit.** Retain `英雄默杀 主旋律 Because of you` (Ghostblade’s theme, *Because of you*) and Kris Roche as singing credit. The October reading wrongly credited 泽野弘之 with words and music. W12 local 78–79 and WEB W1454.208 give **深澤秀行 / Kris Roche** for the words and **深澤秀行** for the music and arrangement. **澤野弘之** is credited on the separate ending, *KONTINUUM*. The revised Japanese credits follow the printed script. Their readings and Latin spellings remain unverified. See G22 for comparison with E15 and the different confidence levels for the notebook and the fight. M15-17 and `C-V1-105` also require that distinction.
 
 ### SUB-03
 

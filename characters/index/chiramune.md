@@ -93,6 +93,7 @@ Reviewed analysis subjects in the `chiramune` namespace of the [Character Analys
   - `reviewed-dedicated-corpus`: LIGHT_NOVEL VOLUME: Reviewed cumulative original-Japanese light-novel monograph within its explicit character-specific source and developmental boundaries. Later header or supplementary coverage does not imply uninterrupted evidence in every volume or advance an older modeled state.; continuity `chiramune-light-novel`
 - Reviewed current evidence:
   - [`reviewed-dedicated-analysis` — Misaki Nagisa dedicated analysis](../../series/chiramune/04%20Character%20Analysis/Misaki%20Nagisa/CHIRAMUNE_MISAKI_CHARACTER_MONOGRAPH.md) — **active provisional authority**
+  - [`v09-5-reading-chapter-1` — Volume 09.5 reading, chapter on Nagisa's pre-series history](../../series/chiramune/02%20Sequential%20Readings/CHIRAMUNE_V09_5_SUPPLEMENTAL_READING.md#3-chapter-1--%E6%B3%A2%E6%89%93%E3%81%A1%E9%9A%9B%E3%81%AE%E9%9D%92)
 
 <a id="momiji-nozomi"></a>
 
