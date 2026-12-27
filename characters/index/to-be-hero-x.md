@@ -267,6 +267,8 @@ Reviewed analysis subjects in the `to-be-hero-x` namespace of the [Character Ana
   - `queen-reviewed-corpus`: ANIME EPISODE: Substantial subject-specific sections in a canonical Phase-3 character synthesis across the first-season episode boundary declared by the artifact; multi-subject documents are enrolled only for their explicitly co-primary subjects.; continuity `to-be-hero-x-animated-series`
 - Reviewed current evidence:
   - [`09-queen-order-governance-solitude-and-reform` — 09 QUEEN ORDER GOVERNANCE SOLITUDE AND REFORM](../../series/to-be-hero-x/03%20V2%20Specialist%20Syntheses/01%20Characters%20and%20Relationships/09_QUEEN_ORDER_GOVERNANCE_SOLITUDE_AND_REFORM.md)
+  - [`e11-deep-reading` — E11 deep reading: her graduation speech, political programme, confrontation with Bowa and character assessment](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E11_DEEP_READING.md)
+  - [`e12-deep-reading` — E12 deep reading: her isolation, recovery, revision of rule into self-rule and revised character model](../../series/to-be-hero-x/01%20V2%20Episode%20Deep%20Readings/TBHX_V2_E12_DEEP_READING.md)
   - [`tbhx-e11-e12-direct-av-review-qr` — TBHX V2 E11–E12 AV audit QR1–13: What Queen can stop (Mandarin WEB review)](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E11-E12_GEMINI_AV_HANDOFF_AUDIT.md#what-queen-can-stop--mandarin-web-review-2026-12-21)
   - [`tbhx-e19-e20-direct-av-review-r` — E19-E20 direct Mandarin WEB review, R2, R22, R23](../../series/to-be-hero-x/04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md#who-gets-to-say-what-happened-at-the-wreck--mandarin-web-review-2026-12-27)
 
