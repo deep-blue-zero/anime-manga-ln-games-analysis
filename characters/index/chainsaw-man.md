@@ -666,6 +666,44 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - [`cm-v11-reading` — V11 deep reading: Special Division 5 cemetery lineup under Control and defeat by the decoy Pochita](../../series/chainsaw-man/readings/CM_JP_V11_READING.md)
   - [`cm-voice-register` — Voice register V05–V06: CM-L-0034, 0041, 0044, Reze](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
+<a id="samurai-sword"></a>
+
+### Samurai Sword
+
+- Entity ID: `chainsaw-man:samurai-sword`
+- Entity aliases:
+  - サムライ (ja, ALTERNATIVE) — Short callsign in V18 (V18 reading).
+  - モミアゲマン (ja, ALTERNATIVE) — Denji's nickname for him, V05 i0036 (V05 reading).
+  - 若 (ja, ALTERNATIVE) — Address used by his retainers, V04 i0144-i0145 (V04 reading).
+  - サムライソード (ja, ORIGINAL_SCRIPT) — Editorial label at V04 i0005 and first spoken in story at V04 i0137 (V04 reading). No personal name is printed. The preferred name is the project's English rendering of this label; no publisher spelling was checked.
+
+#### Subject: Japanese main manga
+
+- Analysis subject ID: `chainsaw-man:samurai-sword@japanese-manga`
+- Series: `chainsaw-man`
+- Continuity: `japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `ETHICS`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `volume-03`: MANGA VOLUME: Volume 3: first appearance, speech and combat; unnamed in that volume.; continuity `japanese-manga`
+  - `volume-04`: MANGA VOLUME: Volume 4: combat and hideout scenes.; continuity `japanese-manga`
+  - `volume-05`: MANGA VOLUME: Volume 5: confrontation, fight and custody.; continuity `japanese-manga`
+  - `volume-10`: MANGA VOLUME: Volume 10: brief combat under Control; no independent agency claimed.; continuity `japanese-manga`
+  - `volume-17`: MANGA VOLUME: Volume 17: brief return in one raid.; continuity `japanese-manga`
+  - `volume-18`: MANGA VOLUME: Volume 18: breach, defection and coalition conduct and speech.; continuity `japanese-manga`
+- Reviewed current evidence:
+  - [`cm-claim-ledger` — Claim ledger: CM-C-0019.v1 and v2 (the grandfather myth), CM-C-0140.v1 (V17) and CM-C-0074.v5 (V18)](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger: V03-V04 CM-K-0028, 0029 and CM-REL-0053 to 0058; V05 CM-K-0049; V10 CM-K-0125 and CM-REL-0261, 0262, 0271, 0272; V17 CM-K-0230 and CM-REL-0491 to 0494; V18 CM-K-0254 and CM-REL-0560, 0566 to 0568, 0575, 0576](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-v03-reading` — V03 deep reading: the ramen-counter eulogy, the heart demand and the fight with Division 4 (as the unnamed katana-headed assassin)](../../series/chainsaw-man/readings/CM_JP_V03_READING.md)
+  - [`cm-v04-reading` — V04 deep reading: the fight with Denji, the hideout and loyalty to his grandfather](../../series/chainsaw-man/readings/CM_JP_V04_READING.md)
+  - [`cm-v05-reading` — V05 deep reading: the confrontation over heart and conscience, the train fight and custody](../../series/chainsaw-man/readings/CM_JP_V05_READING.md)
+  - [`cm-v10-reading` — V10 deep reading: combat inside Special Division 5 under Control](../../series/chainsaw-man/readings/CM_JP_V10_READING.md)
+  - [`cm-v17-reading` — V17 deep reading: the Special Division 7 raid on the Church headquarters](../../series/chainsaw-man/readings/CM_JP_V17_READING.md)
+  - [`cm-v18-reading` — V18 deep reading: the breach, the defection and the coalition with Yoru](../../series/chainsaw-man/readings/CM_JP_V18_READING.md)
+  - [`cm-voice-register` — Voice register: CM-L-0029 (V03-V04), CM-L-0153 (V17), CM-L-0171 and 0172 (V18)](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+
 <a id="santa-claus"></a>
 
 ### Santa Claus
