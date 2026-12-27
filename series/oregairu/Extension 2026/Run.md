@@ -32,8 +32,8 @@ macrp_run:
   baseline_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
   publication_branch: series/oregairu
   pull_request: 1114
-  last_audited_head: 68acf969170d9922d028e578e688c6a0c1b2b93c
-  last_verified_checkpoint: cddb6335db4dbadb22d14286ae85c9f67b0276b0
+  last_audited_head: 7188b2bcb97fed71c51ed4456a2c652c692537a2
+  last_verified_checkpoint: 7188b2bcb97fed71c51ed4456a2c652c692537a2
 ```
 
 ## Mandate, holds and eligibility
@@ -78,3 +78,9 @@ A detached designer, also the main probe custodian, received only primary access
 | Raw concatenation Q, F, R | 50 | `12fb884f388684a1f6017ca1309cf9dabf85bbfe9516cdb5e70c0af44607f348` |
 
 Specialists and reviewers must receive no test contents or principal diagnosis. Record exact inputs in each receipt. A further blind packet is due after the extension evidence reviews and before reconstruction against those lanes. The main comparison remains the frozen mainline alone. Each new decision on subject coverage requires matching coverage in testing before model acceptance.
+
+### Review boundaries at the second Ketsu checkpoint
+
+GitHub audit 52027307665 accepted the K01 tranche at `cddb6335db4dbadb22d14286ae85c9f67b0276b0`. The P26 and reference audit intake at `aba0c2aaca5927906601f31efdbb00a476c4d3b4` passed at `d75447aa053af80b751ce201b80a567a705b7d41` after reconciling main (52029476839). K02 at `7188b2bcb97fed71c51ed4456a2c652c692537a2` passed 52031176912. Each ran 609 tests without a failure, error or skip. These are repository controls. The semantic decisions in K01.V and K02.V apply within X26 alone.
+
+[Coverage](Coverage.md) measures the source windows in E, M and L separately from the structural [reference audit](References.md). [Early](Early.md) reconciles the first six mainline books against the independent E record. Those dispositions are retrospective proposals, requiring later downstream review. The middle and late dispositions remain open at this checkpoint. The probes are still sealed.
