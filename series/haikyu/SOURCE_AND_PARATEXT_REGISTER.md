@@ -2,7 +2,7 @@
 title: "Haikyu!! — Source and Paratext Register"
 artifact_id: HQ_SOURCE_REGISTER
 artifact_type: source_paratext_register
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -188,3 +188,4 @@ The source custodian proposes identity corrections; one series integrator owns t
 | HQ-SH-011 | 2026-12-27 | Volume 08 inspected and integrated under `HQ-TX-0008` | Page rows HQ-PG-0086 to HQ-PG-0097 in the V06–V10 partition |
 | HQ-SH-012 | 2026-12-27 | Volume 09 inspected and integrated under `HQ-TX-0009` | Page rows HQ-PG-0098 to HQ-PG-0108 in the V06–V10 partition |
 | HQ-SH-013 | 2026-12-27 | Volume 10 inspected and integrated under `HQ-TX-0010` | Page rows HQ-PG-0109 to HQ-PG-0120 in the V06–V10 partition; the V09 line of the witness key brought into line with `HQ-TX-0009` |
+| HQ-SH-014 | 2026-12-27 | Checkpoint 02 (`HQ-CP-02`) | No change of mapping, component or legibility |

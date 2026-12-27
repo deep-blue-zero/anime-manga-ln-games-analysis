@@ -212,3 +212,46 @@ Arguments are in the [volume reading](../readings/HQ_COL_V10_READING.md); sectio
 | HQ-RG-0044 | HQ-SUB-027 Ukai Ikkei | DEFERRED_EVIDENCE | One long lesson | His years with the Little Giant | Reappearance |
 
 All other outcomes are unchanged. Evidence has grown for Hinata and Kageyama (HQ-RG-0001, HQ-RG-0002), Azumane, Sugawara (HQ-RG-0028), Ukai (HQ-RG-0015), Kuroo (HQ-RG-0017), Nekomata (HQ-RG-0018) and Oikawa (HQ-RG-0033). HQ-RG-0032, information about the ball within a rally, gains two calls at the same moment that end in a clash, and a receiver named by the player who tosses.
+
+## Checkpoint 02
+
+Arguments are in [checkpoint 02](../checkpoints/HQ_CP02.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+| ID | Tranche | Date | Disposition |
+|---|---|---|---|
+| HQ-CP-02 | HQ-COL-V06 to HQ-COL-V10, with the state of checkpoint 01 | 2026-12-27 | ACCEPTED |
+
+### Record of checkpoint 02
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; five-volume cadence under `HQ-GR-0002` |
+| Inputs | Five readings, six partitions, six root registers and checkpoint 01 in the state accepted under `HQ-TX-0010`; paths, versions and digests in [section 1](../checkpoints/HQ_CP02.md#1-receipt). Authority: accepted files of generation HQ-INITIAL |
+| Frozen states | The digests in section 1 fix the individual, collective, relationship, knowledge and visual states at the end of V10. Later rows do not alter the rows under the volume headings |
+| Claims and forecasts | Thirty-two live claims judged: nine revised, one downgraded, one strengthened, one left open, twenty preserved; three new (HQ-C-0047 to HQ-C-0049), a fourth not admitted (HQ-C-0050). Twenty-five forecasts closed, none open or added |
+| Reconciliation report | [HQ_CP02](../checkpoints/HQ_CP02.md); page returns: 93 composites, 186 images |
+| Contradictions | Dates of the qualifiers and of the first camp remain in conflict (HQ-T-0036, HQ-T-0042); three statements qualified (HQ-R-0107 to HQ-R-0109); no plain slip found |
+| Role gaps | Two subjects raised (HQ-RG-0045, HQ-RG-0046), Takeda reviewed and deferred (HQ-RG-0047); one specialist question and one relationship study earned, neither commissioned (HQ-RG-0048, HQ-RG-0049) |
+| Participants | One author in a separate context; an independent reviewer follows. General prior familiarity in all contexts |
+| Remaining limits | 783 images of the block not reopened by the author before the review; of V01 to V05 twelve images, by the reviewer, four of them also by the author; HQ-D-0001 to 0003, 0005, 0006 and 0008 open |
+| Review | 2026-12-27: ACCEPT_WITH_LISTED_FIXES, 91 edits, no second review required. The author tested the substantive points on the pages (V01 i0023; V04 i0138–i0139; V05 i0036; V06 i0012, i0174, i0186–i0187; V07 i0044, i0114; V08 i0079, i0121, i0139, i0176–i0177, i0181; V09 i0034, i0091, i0179; V10 i0018–i0020, i0028, i0053) and accepted them: the condition in HQ-C-0012, the opposite reckoning in HQ-C-0040, the limits of HQ-C-0002, the rejection of HQ-C-0050, the uncertain speaker of V08 i0177 and Takeda's deferral. All 91 edits were applied. Two places were then corrected: Ukai at V09 i0179 speaks of how well Nekoma have handled the attack since the earlier practice match, not of practice against it (three wordings); and V08 i0079 is no direct statement to the person concerned, since Tanaka speaks to Kageyama about Hinata, and was taken out of HQ-R-0110 |
+| Next operation | Coordinator sets the disposition; then HQ-COL-V11 |
+
+### Character and specialist qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0045 | HQ-SUB-010 Yamaguchi (replaces HQ-RG-0041) | QUALIFIED_PENDING | Childhood, own account in the shop, public failure, practice, a reproach that costs him something | A second serve; conduct apart from Tsukishima | His next serve |
+| HQ-RG-0046 | HQ-SUB-032 Ukai Keishin (replaces HQ-RG-0015) | QUALIFIED_PENDING | Shop, family and bench; self-doubt, a judgement reversed, ignorance admitted | His own years as a reserve; terms on which he stays | A result of his change of plan in an official match |
+| HQ-RG-0047 | HQ-SUB-018 Takeda (replaces HQ-RG-0011) | DEFERRED_EVIDENCE, grown; near to a change | Meetings, school, journeys, practice; a constant way of speaking | Why he took on the club; life outside it; his thought; a test of his conduct; speaker of V08 i0177 (HQ-R-0109) | A reason in his own words, or a failure of his own |
+| HQ-RG-0048 | Specialist question: what a call does within a rally, and how a setter is read (replaces HQ-RG-0032, narrowed) | EARNED; by decision of the coordinator commissioned only when the main corpus is larger | Ten volumes, both sides of the net, matches and practice, successes and failures (HQ-C-0032, HQ-C-0041, HQ-C-0048) | Who hears what is often not shown | Reassessed at each checkpoint, next at checkpoint 03; until then owner is the collective-action participant of each volume |
+| HQ-RG-0049 | Relationship study: Hinata and Kageyama, partner or instrument (HQ-D-0005) | EARNED, WAITING | Tested with other hitters (V07) and under failure (V08, V10) | The quarrel is undiscussed and the new attack unfinished | The attack succeeds or is dropped, or the two speak of the quarrel |
+
+Reviewed and unchanged, QUALIFIED_PENDING: Hinata (HQ-RG-0001), Kageyama (HQ-RG-0002), Sugawara (HQ-RG-0028), Azumane (HQ-RG-0029), Sawamura (HQ-RG-0030), Ikejiri (HQ-RG-0031), Oikawa (HQ-RG-0033), Yachi (HQ-RG-0036) and Tsukishima (HQ-RG-0040); next review at checkpoint 03. All other subjects with a row stay DEFERRED_EVIDENCE; Takeda (HQ-RG-0047), Tanaka (HQ-RG-0005) and Shimizu (HQ-RG-0026) are the nearest to a change. No subject is in REASSESS_AFTER_REVISION. No portrait has been written.
+
+### Dependencies
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0001 | HQ-C-0012, HQ-C-0014, HQ-C-0018, HQ-C-0034 | Portraits; HQ-D-0005 | Met: new versions in V06 to V10 | Author of checkpoint 02 | RESOLVED_WITH_ROUTE to HQ-DEP-0002 |
+| HQ-DEP-0002 | HQ-C-0008.v5, HQ-C-0012.v10, HQ-C-0014.v9, HQ-C-0018.v5, HQ-C-0047.v1 | Portraits of Hinata, Kageyama, Sugawara, Azumane, Sawamura and Ukai; relationship study HQ-RG-0049; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |

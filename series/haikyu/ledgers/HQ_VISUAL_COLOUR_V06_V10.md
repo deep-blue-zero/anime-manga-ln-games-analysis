@@ -196,3 +196,13 @@ Arguments are in the [volume reading](../readings/HQ_COL_V10_READING.md); sectio
 | HQ-VX-0061 | i0083, i0095 | Several pairs of arms for the earlier Hinata, in a child's words and in Sugawara's | None | 4.5, 4.6 |
 
 No modality debt.
+
+## Checkpoint 02
+
+Arguments are in [checkpoint 02](../checkpoints/HQ_CP02.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0062 | V08 i0077, i0121; V10 i0024, i0092, i0094 | HQ-VX-0011, 0043: the ring with four ticks. In V08 and at V10 i0092 and i0094 it marks an intended meeting of hand and ball, missed at V08 i0077 and twice in V10. V10 i0019 reprints the picture of V08 i0121 | At V10 i0024 it surrounds the ball in the setter's hands and belongs to Ukai's imagination; in older cases it surrounds a gap or a person. Aim is the most that all cases share | 5 |
+
+The pictures of hands on an opponent's back (HQ-VX-0045), of sun and moon (HQ-VX-0055) and of the run along the net (V07 i0170–i0171) rest on few pages and are to carry little weight (section 5). Other rows: scoped no change.

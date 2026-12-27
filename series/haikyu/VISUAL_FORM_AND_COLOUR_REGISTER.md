@@ -2,7 +2,7 @@
 title: "Haikyu!! — Visual Form and Colour Register"
 artifact_id: HQ_VISUAL_REGISTER
 artifact_type: visual_form_colour_register
-version: "1.2"
+version: "1.3"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -42,7 +42,7 @@ At checkpoints, test whether formal claims overfit memorable dramatic pages. Inc
 
 ## Current view
 
-Frontier: end of V10; V01 to V05 reconciled in [checkpoint 01](checkpoints/HQ_CP01.md). Page lists for every feature: [V01–V05](ledgers/HQ_VISUAL_COLOUR_V01_V05.md) and [V06–V10](ledgers/HQ_VISUAL_COLOUR_V06_V10.md) partitions.
+Frontier: end of V10; V01 to V05 reconciled in [checkpoint 01](checkpoints/HQ_CP01.md), V06 to V10 in [checkpoint 02](checkpoints/HQ_CP02.md). Page lists for every feature: [V01–V05](ledgers/HQ_VISUAL_COLOUR_V01_V05.md) and [V06–V10](ledgers/HQ_VISUAL_COLOUR_V06_V10.md) partitions.
 
 | Feature to test in later volumes | Pattern so far | Caution |
 |---|---|---|
@@ -52,7 +52,7 @@ Frontier: end of V10; V01 to V05 reconciled in [checkpoint 01](checkpoints/HQ_CP
 | Close view of an eye; eyes shut or open (HQ-VX-0021, 0050) | With learning at V04 i0060–i0065 and i0104; in contest at V05 i0201; in V09 shut in the freak quick, open on the ball at i0178 and i0187, and named in words at i0176, i0188 and i0191 | Frequent anyway; count only with a changed action or words |
 | Black or blue gutters and grounds (HQ-VX-0004, 0013, 0019, 0025) | Memory, concentration, defeat; blue usual for memory in V05 and V06 (HQ-VX-0037) | The same defeat has both colours, so no code; blue again for every look back in V07 (HQ-VX-0040) and usual in V08 to V10, with black for remembered blocks in V09 |
 | Ground of a single colour (HQ-VX-0032) | Behind decisive hits, V02 i0156, V03 i0108–i0109, V05 i0204; dark behind a toss or a feint, V06 and V07 (HQ-VC-0024) | Also behind a serve that is received, V05 i0156 |
-| Crosshair or ring with four ticks (HQ-VX-0011, 0020, 0028, 0043) | Round the ball in V02, round gaps and Hinata's body in V04, round a gap at V05 i0162, round Azumane at V06 i0023; at V08 i0077 and i0121 at the intended meeting of hand and ball | At V08 i0077 it is missed and a point won, at i0121 exact and the match lost; no fixed meaning over the volumes |
+| Crosshair or ring with four ticks (HQ-VX-0011, 0020, 0028, 0043, 0062) | Round the ball in V02, round gaps and Hinata's body in V04, round a gap at V05 i0162, round Azumane at V06 i0023; at the intended meeting of hand and ball at V08 i0077 and i0121 and V10 i0092 and i0094; round the ball in the setter's hands in Ukai's imagination, V10 i0024 | Of the four meetings only V08 i0121 is exact, and that match is lost; aim is the most that all cases share |
 | Arc in pale circles (HQ-VX-0022, 0027) | Softer tosses to Hinata, Azumane and others; compressed rings for the hard toss, V05 i0182 | Not tied to the ordinary quick alone |
 | Crows, cats and the banner 飛べ (“fly”) (HQ-VX-0005, 0017, 0023, 0030, 0031, 0048) | Reputation, title pictures, comic scenes; banner beside Azumane's back-row hits and behind the last ball, V08 i0125 | Partly the characters' own images; no crow found in the match with Date. V09 (HQ-VX-0051): crows on refuse beside an eagle, i0124–i0125; a chick, a grown crow and an empty nest, i0190–i0191. V10 (HQ-VX-0058): crows in a bare tree, i0025, crows that eat everything, i0100 |
 | One picture across facing pages (HQ-VF-0036, 0040 to 0042) | Hinata's run along the net, three times in one picture, V07 i0170–i0171; in V09 a poster printed sideways, i0098–i0099, two grounds, i0124–i0125, three strangers, i0138–i0139, and a panel whose fold divides the pair, i0190–i0191 | No one function |
@@ -91,3 +91,4 @@ Colour identifies schools and separates sides by bibs; V03 i0146 shows a colouri
 | HQ-VH-011 | 2026-12-27 | Volume 08 integrated under `HQ-TX-0008` | Form, lettering, colour and recurrence rows in the V06–V10 partition; the ring at two meetings, the hand on the back, the repeated early picture and effect before reason added to the current view |
 | HQ-VH-012 | 2026-12-27 | Volume 09 integrated under `HQ-TX-0009` | Form, lettering, colour and recurrence rows in the V06–V10 partition; shut and open eyes, the pictures across facing pages and the reprinted block added to the current view |
 | HQ-VH-013 | 2026-12-27 | Volume 10 integrated under `HQ-TX-0010` | Form, lettering, colour and recurrence rows in the V06–V10 partition; sun and moon, the ball that leaves the eyes, hatched arms and lettering in quotation marks added to the current view |
+| HQ-VH-014 | 2026-12-27 | Checkpoint 02 (`HQ-CP-02`) | One recurrence row in the V06–V10 partition; three recurrences marked as resting on few pages |

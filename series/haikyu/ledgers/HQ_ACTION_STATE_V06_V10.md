@@ -360,3 +360,17 @@ HQ-K-0050 is unchanged: no page of i0007–i0185 shows Kageyama learning why he 
 | HQ-CD-0047 | Why does Tsukishima return to the third gymnasium? | Taunt, reproach, his own question, exchange for the captains' answer | Several precede it; none is shown to suffice (HQ-C-0045) |
 | HQ-CD-0048 | Why is Tsukishima reserved toward effort? | His brother's lie and suffering; talent; every career ends in defeat | All three in his own words or thoughts (i0117, i0159, i0161); their weight is open (HQ-C-0046) |
 | HQ-CD-0049 | Why does Bokuto tip the ball at i0183? | The block, by Akaashi's account; a skilful evasion, by his own | Compatible |
+
+## Checkpoint 02
+
+Arguments are in [checkpoint 02](../checkpoints/HQ_CP02.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0045 | Karasuno's club | Joining, staying and extra practice are left to each person's will; a place on the court is not | Hinata and Shimizu to Yachi, Takeda to the third-years, Sawamura of Tsukishima; Ukai for the last | V08 i0179–i0181; V09 i0090–i0091; V10 i0132, i0141, i0167 |
+
+| ID | Question | Proposed causes | Relation and limits |
+|---|---|---|---|
+| HQ-CD-0050 | Why does the freak quick end? | Opponents know it (V04, V08); a tall blocker reaches it (V09 i0178); Hinata wants to see and decide (V09 i0153, V10 i0019); Ukai is won over (V10 i0028) | Contributory; the first two make it uncertain, the last two decide that it is replaced. That a taller or better hidden version would have failed is not shown |
+
+Rally counts, knowledge rows and time rows: scoped no change. The dates of HQ-T-0036 and HQ-T-0042 were compared again and still conflict.

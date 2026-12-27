@@ -132,3 +132,9 @@ Witness HQ-WV-0010: identity VERIFIED, admission ADMITTED, all 193 images inspec
 | HQ-PG-0120 | i0190–i0193 | Colophon, jacket flaps, inner cover | REVIEWED_MATERIAL for the publication data; the rest NO_MATERIAL_ADDITION | Paratext |
 
 Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.
+
+## Checkpoint 02
+
+Arguments are in [checkpoint 02](../checkpoints/HQ_CP02.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+Checkpoint 02 reopened 186 images of the five volumes; the list is in section 1 of [the checkpoint](../checkpoints/HQ_CP02.md). Page mapping, component classes and legibility: scoped no change.

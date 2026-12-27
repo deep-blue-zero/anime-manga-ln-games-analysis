@@ -396,3 +396,42 @@ Other ties: scoped no change.
 |---|---|---|---|---|
 | HQ-MC-0019 | Tsukishima | Taunt turned on himself, thought, memory, argument, question, polite talk to seniors, action | His brother in the present; his own account of the change | NOT_ASSESSED for modelling |
 | HQ-MC-0020 | Bokuto | Boast, plain criticism, a narrative of his own career, play | Doubt, defeat, his own team over time | NOT_ASSESSED for modelling |
+
+## Checkpoint 02
+
+Arguments are in [checkpoint 02](../checkpoints/HQ_CP02.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+### States across the block
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0094 | Tanaka | Names his fault, not having called, and puts regret off until after the match, V06 i0159–i0160; says aloud whom others owe a point, V08 i0079; stops the fight and apologises for his blow, V10 i0038, i0072; laughs at Kageyama's miss, V10 i0093 | No thought of his own about his place or his future | CONTINUED | 2.4, 3.4 |
+| HQ-CS-0095 | Yamaguchi (refines HQ-CS-0086) | From playing together to facing strong opponents as an equal, V08 i0158; fails in public, V08 i0036–i0041; practises; reproaches the friend whom he admires, V10 i0160–i0163 | A second serve is not shown; nearly always seen beside Tsukishima | CONDUCT | 3.5 |
+| HQ-CS-0096 | Ukai Keishin (refines HQ-CS-0088) | Explains decisions made on the court, V06 i0051; doubts his own plan, V09 i0183; agrees against Hinata and reverses himself, V10 i0021–i0028; warns of a change of place, V10 i0132 | His reversal is not yet tested by a result; his own years as a reserve are only touched | CONDUCT | 3.6 |
+| HQ-CS-0097 | Takeda | Questions a word that sums up a situation: defeat, V08 i0140–i0141; staying, V08 i0179–i0181; being the weakest, V10 i0011. Works for the players' practice, V10 i0084 | Motive for taking on the club nearly absent; the colleague's request is accepted, not opposed, and the speaker of the first balloon of V08 i0177 is uncertain (HQ-R-0109) | CONTINUED | 3.6 |
+| HQ-CS-0098 | Shimizu | Counts the search for a successor as her own work and thinks of later years, V09 i0034; names curiosity a sufficient beginning, V09 i0090; is a little frightened by the new zeal, V10 i0133 | Few pages | REVEALED_NOT_NEW | 3.6 |
+| HQ-CS-0099 | Kageyama (refines HQ-CS-0084) | The same standard since V01, applied to the partner after he had feared it himself, V07 i0073, V10 i0037; the same demand on decoys since middle school, V08 i0099, V10 i0131 | Works at the refused toss after Oikawa's question; the link between fear and threat is the reader's | CONTINUED under pressure | 2.5, 3.2 |
+| HQ-CS-0100 | Sawamura | Ready to leave until asked for his real feeling, V08 i0155; compels nobody, V10 i0167; seeks floor space for the others' practice, V10 i0073 | Own fear in play not shown | CONTINUED | 3.4 |
+
+### Directed ties across the block
+
+| ID | From → to | Content at the end of the block | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0131 | Kageyama ↔ Tsukishima (updates 0082, 0117) | A trial granted, lessons asked for, then a reproach for shirking as a decoy, conceded with irony | V07 i0112–i0115; V09 i0032; V10 i0131 | 3.2 |
+| HQ-REL-0132 | Sawamura → Michimiya (updates 0066) | Asks her for the court after the girls' practice and evades her question; she is eager to help | V10 i0073 | 3.4 |
+
+### Expressions across the block
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0109 | 要る, 必要, 用済み (“be needed”, “necessary”, “no longer needed”) | Of persons: Kageyama of himself and of Hinata, Ushijima of setters. Of a faculty: the hitter's will. Of reasons: Hinata, Yamaguchi. Common words; no page connects them | V01 i0115; V07 i0073; V09 i0072, i0114; V10 i0020, i0037, i0163 | 4 |
+| HQ-L-0110 | 打たす, 打たせてもらう, 打たされてる (“have someone hit”, “be allowed to hit”, “be made to hit”) | A promise welcomed in V07; the same dependence rejected in V10 | V07 i0045; V10 i0007, i0028 | 3.1, 4 |
+| HQ-L-0111 | サボる (“shirk”) | Oikawa of Kunimi, as part of a bargain; Kageyama of Tsukishima, as a reproach | V08 i0101; V10 i0131 | 3.2, 4 |
+
+### Model coverage
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0021 | Yamaguchi, Ukai Keishin, Takeda | Talk with several kinds of people, action, for the first two also thought; Yamaguchi also memory and public failure | Conduct over time outside the club; Takeda's thought | NOT_ASSESSED for modelling |
+
+Other subjects and ties: scoped no change at the checkpoint.
