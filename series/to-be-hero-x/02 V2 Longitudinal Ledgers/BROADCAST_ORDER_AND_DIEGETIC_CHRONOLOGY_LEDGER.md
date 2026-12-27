@@ -5,7 +5,7 @@ phase: 2
 through_episode: 24
 status: "canonical"
 last_updated: 2026-12-27
-revision: AV-2026-12-27F
+revision: AV-2026-12-27G
 ---
 
 # Broadcast Order and Diegetic Chronology Ledger
@@ -954,6 +954,16 @@ Current corrections for E15–18 including CH-E18-01. Use [G1–23](../04%20V2%2
 - **Expedition.** Year 39 at E16 W37–41. On the drive the music, the introduction of a son and the later selections recur in E18 at different displacements. At camp the answer to the accusations and Luo Li's envy get two presentations each. Wang Yi's account of March 17, May 21 and June 18 supplies no absolute year. Correct the unidentified call in the E16 chronology. Qīng has `女王前辈` (“Queen”, marked as a senior) on her screen, W1353.833. The question after Little Johnny at camp is in another exchange. Destination still uncertain at the cut (G13–17, G20–22, J13, J16–17).
 - **Family and career.** E17 into E18. Repeated encounter with Vortex, brief warning, the bulletin. Residents place the incident at about 18:20. A phone probably reads 19:08 on July 13. No year or secure elapsed time from the two displays. Hospital confrontation, **seventeen years later** at W464.667, game in the room, return to earlier news of Vortex's death. Use Year 23 for that reported disaster. Preserve the two edits of Micky's call. The longer account gives no secure alignment between individual words and Luo Tong’s departure (J8–14).
 
+### A year, a job and a title · AV-2026-12-27G
+
+Use [R1, R6–13 and R24–29](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) with CH-E19-01, CH-E20-01–02 and CH-E21-01–02. W gives WEB seconds, including inserts.
+
+- E19. Separate the targeting display and the raised weapon, the blast and the later return to defend the family. The insert in the car interrupts the fight. It does not date itself. Preserve the identity limit at the threat and use Original Nice retrospectively. Compare E20's shorter approach and the extra words on the return to the gates.
+- E20. Graves, the Year 39 item at W1305.875, departure from MG and bedside. Withdraw **visit** as established action. Two hands place flowers only at the grave. The FOMO item cannot fix every following image to the same year. Nine with a downward marker is evidence about a ranking display, the subsequent bulletin about a suspension and the basis for a title.
+- **Correct CH-E20-02.** R26. A worker moves an opponent towards Nice's hand. Very likely Miss J at the tablet, plausibly Lin Ling at work, less securely his boss standing over him. Work on Nice preceded the dismissal in E01. No lower bound after the transfer. The airship panel reveals neither the date of the image nor the identity of its bearer. A distinct magazine reader leads into X.
+- The last exchange is with **Liang Long**. Replace the identification of Spotlight at this cut. A door opens, Yan Mo questions, Liang answers. The question and answer return at different relative offsets in E21. Use the continuation for the reason he gives. No independent second visit (R29).
+- Read the earlier Yan Feng chronology through R19. Micky's attribution of creation precedes the viewer's access to the history shown by X. These are separate claims to knowledge.
+
 Phase 2 therefore preserves two distinct maps:
 
 1. **broadcast revelation order** — how the viewer learned the world;
@@ -1165,7 +1175,7 @@ The audited coda is prospective/opening-form paratext and has no secure post-tou
 
 **Disposition:** `REJECT`.
 
-The credits bridge multiple later points and should not be flattened into one same-day chronology.
+The montage connects different consequences. The FOMO item has a year. The advertising job does not require Lin to have become Nice. Keep the intervals and the endpoint of the office material open (R24–29).
 
 ### “E22 is Nice's confirmed material Fear-infection event”
 

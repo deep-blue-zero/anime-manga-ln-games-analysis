@@ -6,10 +6,10 @@ scope: Lin Ling, Original Nice, Nice as role/brand/office, and Xiao Yueqing/Moon
 generation: V2
 phase: 3
 status: canonical
-revision: '1.3'
-revision_reason: 'AV-2026-12-21C restores the different speakers, the order of recognition and the limits of the island offer in E01–04.'
-revision_supersedes_sha256: ff86c40f4bcd42fbe9675fc18eeed2fcbb990f9aaced164148557618881f5f16
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; completed E20 and E22-E24 audiovisual/motion audits; E24 visual microsequence ledger; native E24-C10, C11 with SUB-08 and E24 opening audio and picture, targeted E01–04 Mandarin WEB returns LL1–11
+revision: '1.4'
+revision_reason: 'AV-2026-12-27G separates the promise, the threat and the two workplaces in E19–20.'
+revision_supersedes_sha256: dacff555b0424a26cdd759463c50bb0c166afabb3ccad3b38d788e4ea2b12ddf
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; completed E20 and E22-E24 audiovisual/motion audits; E24 visual microsequence ledger; native E24-C10, C11 with SUB-08 and E24 opening audio and picture, targeted E01–04 Mandarin WEB returns LL1–11, and E19–20 in TBHX-AV-E19-001 R1–30
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH01
@@ -69,12 +69,13 @@ supporting_evidence_artifacts:
 - TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md
 - TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md
 e24_return_evidence_status: Separate Lin Ling and Nice presentations and visible fissures are frame-secure. Roster claims require E24-D02. Mechanism and personal continuity are unresolved.
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-21
+last_updated: 2026-12-27
 ---
 
 # Lin Ling, Nice, Moon, and the Replacement Hero
@@ -104,6 +105,8 @@ The source spine is deliberately narrow. E01-E04 govern Lin's replacement, Moon'
 **Revision 1.2.** The [E24 audit](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E24_GEMINI_AV_HANDOFF_AUDIT.md) §6 supplies the Mandarin news check (W in seconds from WEB start). C10 confirms the visible fissures of the earlier supplemental observation in the tournament itself. C11 and [SUB-08](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_GEMINI_SUBSTRATE_FOLLOWUP_AUDIT.md) preserve a report of Nice replacing tenth-ranked E-Soul to qualify and of Treeman arranging the two entries. Use VM-E24-13 and C10 for the separate presentations, the post for the public explanation and neither for the return of a specific consciousness. The post’s own conjecture about Fear deserves its conditional.
 
 **Revision 1.3.** Read the opening arc with [the Mandarin WEB review, LL1–11](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E01-E04_GEMINI_AV_HANDOFF_AUDIT.md). W counts seconds from file start. The distinction between a sentence and its speaker changes who gets to decide what a life after Nice might be. The distinction between an offer and its completion changes what we can say about Xiao's exit. See especially §§8–10 and 26.
+
+**Revision 1.4.** [R10–13 and R26](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E19-E20_GEMINI_AV_HANDOFF_AUDIT.md) return to the bearer at the ruins and to work on the hero image. Compare §17 with the earlier chronology inference from E20. The advertising job supplies no proof that the transfer had taken place.
 
 Current wording and confidence route through Part I of `CLAIM_REVISION_AND_CONFIDENCE_LEDGER.md`. Detailed claims about identity, recognition, public narrative, institutions, Mandarin wording, and form route to their respective Phase-2 topical ledgers. The frozen readings preserve each episode’s first horizon. Use the cited amendments for corrected particulars, and motion-dependent E22-E23 claims route to their completed video audits.
 
@@ -436,6 +439,10 @@ The relation is not ordinary exploitative management. Shang De claims authority 
 ### 5.3 Fear-engineered perfection and public love as command
 
 Shang De later states that Nice's perfect persona is a false appearance constructed through Fear. “False” here cannot mean socially ineffective. The persona is materially powerful and publicly convincing. It means the image's perfection is technically engineered and not answerable to the bearer's full life.
+
+Compare the two halves of the encounter. The broken lift display and the fresh smile at the bell suggest some practice in getting a face ready. In the meeting Nice promises a result sooner than he had meant to. Shang De claims the perfect image as his own work and identifies the means as Fear (E20 W54–150, R12). The account serves the man reminding an employee how replaceable he is. Even an entirely truthful boast would leave the details of production open.
+
+The requirement to do the job flawlessly reaches the audience only on the return to the gates (W217–222). It provides a standard of performance with remarkably little specification of the work. Compare the two approaches to the researchers. In E19 Nice has time to ask about their companions. Nuonuo wonders whether the Commission sent help. His smile lasts into a threat to kill. In E20 almost the entire conversation disappears on the way to the clash (E19 W1342–1371 and E20 W227–251, R10–13). His own formulation of the threat is much more explicit than the instruction his superior is heard giving. The difference leaves room for agency inside considerable pressure.
 
 Public fan voices intensify the capture:
 
@@ -1315,6 +1322,10 @@ This does not make heroism fake. It makes production part of hero reality.
 
 After Lin is fired, Nice/Xiao advertisements surround him. The public image becomes architecture. The worker who helped make the image is dwarfed by its circulation.
 
+There is a good chance the viewer sees Lin doing exactly that kind of work in E20. The young man at the workstation has the hair, the pale shirt and the yellow cord. A supervisor points. The pointer on the image itself has been moving a defeated enemy into contact with Nice's hand. The woman with Shang De at the tablet is very probably Miss J. Lin is a less certain identification and his boss less certain still. The tablet already resembles the result. The montage need not proceed in order of production (W1404–1418, R26).
+
+What if these are the same two workers? At E01 W150–191 Lin's boss is already having to explain a submission. At W895–934 the argument over payment and repeated revisions makes the earlier supply of advertising virtually certain. A young man who has yet to become Nice has excellent reason to be at that desk. Nor does the separate image among microphones settle the bearer on the airship. The person shaping the image, the person in it and the person currently occupying the role could all be different.
+
 ### 17.3 Original Nice's signature pose at death
 
 Original Nice performs the recognizable hero gesture immediately before falling. The public sign remains legible at the edge of private annihilation.
@@ -1514,7 +1525,7 @@ Personhood is relationally constituted but should not be relationally owned.
 | **Young admirer** | wants Smile-like heroism | meaningful aspirational agency | private/relational | aspiration becomes leverage |
 | **Cultivated hero** | Shang De directs path and value | narrowed but active | public rise; conditional manager recognition | instrumentality hidden inside success |
 | **Fear-engineered perfection** | public image becomes technical condition | operational agency | intense Trust | failure becomes identity threat |
-| **Ruins operative** | protects institutional production system | morally compromised | recognized as perfect Nice | violence becomes self-reproduction of capture |
+| **Ruins operative** | threatens researchers while under pressure from Shang De | responsible for his own threat | taken for possible assistance | his words go beyond the instruction heard |
 | **Selective dissenter** | chooses Liang before winner state | real but constrained | private Smile attachment governs deviation | uses coercive tool without full knowledge |
 | **Bereaved retaliator** | grief reorients violence | intense affective agency | public sees aggression; private cause obscured | injury becomes retaliation cycle |
 | **Contaminated bearer** | Fear attacks hero axis | declining | brand remains visible | public sign outlives control of person |
