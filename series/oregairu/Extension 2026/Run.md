@@ -32,8 +32,8 @@ macrp_run:
   baseline_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
   publication_branch: series/oregairu
   pull_request: 1114
-  last_audited_head: bf093ef7eedffbfe15bb2a3cb907cafe4e9b9666
-  last_verified_checkpoint: bf093ef7eedffbfe15bb2a3cb907cafe4e9b9666
+  last_audited_head: c7a048ae0d13fcb03e5b90eab2cf0eb887bc9c62
+  last_verified_checkpoint: c7a048ae0d13fcb03e5b90eab2cf0eb887bc9c62
 ```
 
 ## Mandate, holds and eligibility
@@ -100,3 +100,11 @@ The following detached reports are additional **retrospective** findings, frozen
 | [LEN26](LEN26.md) | Character, epistemic, relationship and social ledgers | `9bc5ec772b63be95dfd22950bfa2346f7e26da3d21dd399b90dda6a4f8a5d91a` |
 
 The integrator resolved the reported windows to book, spine and paragraph including blanks. In the order E/M/L including follow-ups, CP26, REV26 and LEN26, the distinct position count rose from 14,077 to 17,810, 19,204 and **21,413** of 64,751. Text-bearing positions rose from 13,830 to 17,487, 18,850 and **21,010** of 63,374. CP26 itself spans 10,268 positions, REV26 4,798 and LEN26 8,357. The remaining 43,338 positions lie outside this union. Other checks including P26, cross-text controls and coordinator verification are excluded from these figures. The targeted samples support attribution and counterexample checks, without estimating a population error rate. REV26 had no transcript. The coordinator has located the exported branch for independent comparison under its stated limitations.
+
+### Main reading dispositions and first anthology checkpoint
+
+GitHub audit 52037496481 verified `fdce06314dee2b4d53592d397a764cfa9970be5f` and 52039422705 verified A01 at `c7a048ae0d13fcb03e5b90eab2cf0eb887bc9c62`. Each passed 609 tests with zero failures, errors and skips. The intervening unrelated integration brought main through `b865496c145ba2cf513299324df78ea26c6e7736`. [State](State.md) advances the reading sequence through A01 only. A02 is in progress.
+
+[Late](Late.md) closes the remaining 29 numbered reading tests, with additional checks of every entry in the two late tables. [V13loc](V13loc.md) gives all 130 returns, with a separate fixed-page comparison. [Origins](Origins.md) tests the surviving V1 export against specific historical claims. The three reading disposition records now cover 112 tests with 55 major decisions, 30 minor, 13 retains and 14 additions. This is a count of tests, not independent errors. In particular M10-WIP and L14.5a concern one placement error. In the proposed routing, V14.5 stories 1 and 2 overlap V10 chapters 1–2. Preserve the prior map and checkpoint text.
+
+[LEV26](LEV26.md) preserves a detached retrospective review of the voice and primary locator ledgers, original body SHA-256 `83c91d6e835ed6a0f9a4b199e663bfb7b1a5c9860233b70327376817edd94ffb`. Its 5,551 positions, 5,469 with text, bring the preceding recorded union to 22,605 raw and 22,188 text-bearing through this intake. The receipt in the report gives its selection, exposure and exclusions. Supplement review, downstream dispositions, reconstruction, testing and candidate review remain open. The main probes remain sealed.
