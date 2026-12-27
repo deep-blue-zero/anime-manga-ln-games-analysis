@@ -44,7 +44,7 @@ macrp_run:
   - 08 Audits and Manifests/COTE-MACRP-R-2026-12-B/
   - 05 Character Monographs/ (B drafts only)
   - 06 Character Reconstruction/Operational Models/ (B drafts only)
-  next_action: Complete the independent analytical, character and eligibility examinations. Verify all signed findings before reconciliation.
+  next_action: Finish independent character, qualification, dispute and synthesis reviews. Verify the complete findings head before reconciliation.
 updated_at: '2026-12-27'
 ---
 

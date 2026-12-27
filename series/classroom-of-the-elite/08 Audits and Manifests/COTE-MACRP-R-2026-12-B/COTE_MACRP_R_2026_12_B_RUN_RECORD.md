@@ -17,7 +17,7 @@ macrp_protocol_version: '1.1'
 
 # Classroom of the Elite • Independent reconstruction audit B
 
-**Stage 2 · Independent findings.** The [series map](../../COTE_CURRENT_STATE_AND_CORPUS_MAP.md) retains routing authority. The comparisons are complete and await adjudication.
+**Stage 2 · Independent findings.** All thirty-seven analytical volume assignments have receipts. The [series map](../../COTE_CURRENT_STATE_AND_CORPUS_MAP.md) retains routing authority.
 
 ```yaml
 macrp_run:
@@ -32,7 +32,7 @@ macrp_run:
   - 08 Audits and Manifests/COTE-MACRP-R-2026-12-B/
   - 05 Character Monographs/ (B drafts only)
   - 06 Character Reconstruction/Operational Models/ (B drafts only)
-  next_action: Complete the independent analytical, character and eligibility examinations. Verify all signed findings before reconciliation.
+  next_action: Finish independent character, qualification, dispute and synthesis reviews. Verify the complete findings head before reconciliation.
   accepted_subjects: []
   project_root: series/classroom-of-the-elite
   canonical_entrypoint: series/classroom-of-the-elite/COTE_CURRENT_STATE_AND_CORPUS_MAP.md
@@ -43,8 +43,8 @@ macrp_run:
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/classroom-of-the-elite
   pull_request: https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1124
-  last_audited_head: b8b2c9b7c272c24e5e9dc13d3b614d599c4f46d5
-  last_verified_checkpoint: "2B \xB7 First volume and comparison records on b8b2c9b7c272c24e5e9dc13d3b614d599c4f46d5"
+  last_audited_head: 6d327e9de76c54645c7c62049f39e91798ea6789
+  last_verified_checkpoint: "2C \xB7 Further independent records on 6d327e9de76c54645c7c62049f39e91798ea6789"
 ```
 
 ## Mandate and scope
@@ -185,6 +185,18 @@ The following principal checks explicitly revisit difficult claims, including cl
 Further independent volume, model, monograph, eligibility, dispute and synthesis work is required before disposition. The probe commitments, prior forecast and recorded outcomes remain intact. All materials are noncurrent.
 
 
+## Independent work · Volume and attachment boundary
+
+All thirty-seven existing volume readings and their assigned companions have individual review records. This checkpoint adds [five Year 3 returns](RECEIPTS_V_Y3.md) and their initial observations. These cover 25 analytical files, including five sets of source and reconciliation audits, passage indexes, illustration audits and evidence ledgers. The 166 Year 3 tests complete a series of **1,366 volume tests across 59 files and 65,443 analytical lines**, including the shared first-year ledger. The old readings and later corrections remain distinguishable.
+
+- The [analytical coverage matrix](VOLUME_COVERAGE.md) gives the denominator for each file, risk strata, locator counts, proposed severity and uncertainty. The [text coverage boundary](VOLUME_TEXT_BOUNDARY.md) reports the uncovered intervals. The principal, source-first readers, comparison and volume readers together inspected 110,091 of 141,310 distinct indexed positions. The later workstreams have separate receipts.
+- The [inline image audit](INLINE_IMAGE_AUDIT.md) accounts for every image reference mapped to a spine and records a limitation in the plate lists. The guide profiles and images are subject to their original documentary limits. This does not claim close visual inspection of every plate.
+- [P77–80](PRINCIPAL_WITNESS_TESTS_13.md) test collective motives, the scope of an admitted lie, an institutional attribution, alliance terms, a rescue request, the two audiences of a call and an unspoken counterfactual.
+- [P81–83](PRINCIPAL_WITNESS_TESTS_14.md) test school discretion, what an isolated student could infer and the direction of a conversational repair that the earlier portrait already preserves. No outcome was rescored. The provisional Year 3 boundary still ends at Y3V05.
+
+The specialist returns and the principal's checks are observations for reconciliation. This checkpoint makes no subject disposition or authority change. All evaluation definitions and keys remain withheld from revisers.
+
+
 ## Checkpoints
 
 | Tranche | State | Checkpoint and next action |
@@ -192,8 +204,9 @@ Further independent volume, model, monograph, eligibility, dispute and synthesis
 | 1 · Configuration | VERIFIED | `d6fb73bf8bdc0cdefdd50a31fe5a112aaf56039a`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52051058356) successful at 03:42:11 UTC, before the first substantive detached assignment. Synchronization with main at `793a186156ad611d500095bfab0bde5f4e46413c` changed only separate study material. No series or governing inputs changed. |
 | 2A · Source-only and archival checks | VERIFIED | `d78db7d83ae7bdd186e94cff6f6580d4b9a7e042`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52059748073) successful at 05:07:43 UTC. The 216 source-first candidates, five test commitments and initial diagnostics are preserved. |
 | 2B · First volume and comparison records | VERIFIED | `b8b2c9b7c272c24e5e9dc13d3b614d599c4f46d5`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52071043396) successful at 06:58:55 UTC. Year 1, 604 volume tests and 122 comparison rows. |
-| 2C · Further independent records | FROZEN_LOCAL | Year 2, 596 volume tests. All 259 source-first candidates have comparisons in 281 rows. Publish and check this exact head. |
-| 2D · Year 3 and further independent records | IN_PROGRESS | Review the remaining analytical artifacts, all character pairs, eligibility and contested points. Verify the findings head before reconciliation. |
+| 2C · Further independent records | VERIFIED | `6d327e9de76c54645c7c62049f39e91798ea6789`, [exact-head audit](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52087010920) successful at 09:32:40 UTC. Year 2 and all 281 comparisons of 259 candidates. |
+| 2D · Volume and attachment boundary | FROZEN_LOCAL | Five Year 3 returns. All 1,366 volume tests and 59 analytical files accounted for. Verify this head. |
+| 2E · Character, qualification and synthesis reviews | IN_PROGRESS | Verify the remaining individual findings and their chronological and evidentiary bounds. No reconciliation before the findings gate. |
 | 3 · Reconciliation | PLANNED | Occurrences, dispositions, transitions, eligibility, any named targeted records and material draft successors. |
 | 4 · Review and handoff | PLANNED | Release packets after draft freeze, judge, retest, report leads and limitations, check authority and deliver to owner. |
 
