@@ -10,9 +10,9 @@ Recorded assessments of subjects in the `days-with-my-stepsister` namespace of t
 
 - Registry file: [`characters/reconstruction_capabilities/days-with-my-stepsister/fujinami-kaho@original-light-novels.jsonl`](../reconstruction_capabilities/days-with-my-stepsister/fujinami-kaho@original-light-novels.jsonl)
 
-<a id="days-with-my-stepsister-fujinami-kaho-light-novels-monograph-tie-study-ledger-20261227-01"></a>
+<a id="days-with-my-stepsister-fujinami-kaho-light-novels-monograph-tie-study-ledger-20261227-02"></a>
 
-#### Assessment `days-with-my-stepsister-fujinami-kaho-light-novels-monograph-tie-study-ledger-20261227-01`
+#### Assessment `days-with-my-stepsister-fujinami-kaho-light-novels-monograph-tie-study-ledger-20261227-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `days-with-my-stepsister:fujinami-kaho`
@@ -55,7 +55,7 @@ Recorded assessments of subjects in the `days-with-my-stepsister` namespace of t
   - `ROMANCE_RELATIONSHIP` condition: Excluded: any partner, courtship, confession, jealousy or physical closeness of her own. The scene of August 6 is an argument and not a romantic act \(V10-013-P201\).
 - Dimension grades: `PSYCHOLOGICAL_MODEL` C; `LONGITUDINAL_STATE` C; `VOICE_REGISTER` C; `MUNDANE_BEHAVIOR` C; `RELATIONSHIP_CONDITIONING` C; `INTERIORITY` D; `CONFLICT_BEHAVIOR` D; `ETHICAL_DELIBERATION` C; `HUMOR_PLAY` D; `SOURCE_COMPLETENESS` B; `NEGATIVE_EVIDENCE` B; `TEMPORAL_SPECIFICITY` B
 - Known limits:
-  - `curated-subset-gap` (evidence gap): Current project files that treat her are not on her row. evidence-gaps at basis\_commit lists sixteen eligible files. The most relevant is readings/GIMAI\_V10\_DEEP\_READING.md \(28 mentions\), which reads the visit of August 6 closely but has no section headed by her name; discovery declined it for her in \#1107 for that reason, at the same blob. Her ordinary-life rows in the cumulative ledger \(GL-024 to GL-026, GL-044, GL-055, GL-126\) and the rest of the V04 reading are cited nowhere on the row. The monograph covers the same scenes. The V10 reading could change CONFLICT\_BEHAVIOR and RELATIONSHIP\_CONDITIONING.
+  - `curated-subset-gap` (evidence gap): Current project files that treat her are not on her row. evidence-gaps at basis\_commit lists sixteen eligible files. The most relevant is readings/GIMAI\_V10\_DEEP\_READING.md \(28 mentions\), which reads the visit of August 6 closely; discovery declined it for her in \#1107, at the same blob, because it has no section headed by her name and the cited monograph and ledger rows carry its points. Her ordinary-life rows in the cumulative ledger \(GL-024 to GL-026, GL-044, GL-055, GL-126\) and the rest of the V04 reading are cited nowhere on the row. The monograph covers the same scenes, but the close reading itself is not curated. The V10 reading could change CONFLICT\_BEHAVIOR and RELATIONSHIP\_CONDITIONING.
   - `fallible-reader` (evidence-backed limitation): Her readings of Yuta succeed where her own past resembles his and fail elsewhere. She does not know the cause of his low opinion of himself and says so \(V10-013-P184\), and she guesses wrongly about small things \(V07-003-P106–P107; V04-012-P55–P63\). Do not make her diagnoses infallible.
   - `family-unidentified` (evidence-backed limitation): She says that she was adopted by a woman whom she calls Auntie \(V04-013-P348–P350\); Yuta later says guardian and foster parent \(V06-005-P20; V07-003-P151\). Who the people of the golf circle are is unknown \(V04-012-P89–P91\). Nothing links her to the woman's reported business.
   - `holding-the-wrists` (evidence-backed limitation): On August 6, 2021 she has leave to enter the room, but not to push him over and hold his wrists, and it hurts \(V10-013-P70–P72; V10-013-P193–P205\). She lets go when a surname surprises her \(V10-013-P210–P213\). It is one act for the sake of an argument and supports no habit of force.
