@@ -1,0 +1,42 @@
+---
+title: "Haikyu!! — Source and Page Rows, Volumes 11–15"
+artifact_id: HQ_SOURCE_PAGES_V11_V15
+artifact_type: source_paratext_register
+version: "1.0"
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+authority_generation: HQ-INITIAL
+authority_scope: "Detailed rows accepted for HQ-COL-V11 to HQ-COL-V15, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
+source_boundary: "Japanese colour-edition main V11–V15 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
+created: 2026-12-27
+last_updated: 2026-12-27
+---
+
+# Source and Page Rows, volumes 11–15
+
+This partition holds the detailed rows of the [source and paratext register](../SOURCE_AND_PARATEXT_REGISTER.md), which keeps the schemas and the current view.
+
+## Volume 11
+
+Arguments are in the [volume reading](../readings/HQ_COL_V11_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V11 unless marked V01 to V10.
+
+Witness HQ-WV-0011: identity VERIFIED, admission ADMITTED, all 193 images inspected on 2026-12-27 by the principal and the reviewer, and as composites also by the specialist; closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0121 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 NO_MATERIAL_ADDITION | i0002 repeats the statement on colouring |
+| HQ-PG-0122 | i0007–i0026 | Chapter 90 再起動 (“Reboot”) | REVIEWED_MATERIAL | i0026 sketch, NO_MATERIAL_ADDITION |
+| HQ-PG-0123 | i0027–i0046 | Chapter 91 VS〝傘〟 (“Versus the ‘Umbrella’”) | REVIEWED_MATERIAL | i0046 sketch, NO_MATERIAL_ADDITION |
+| HQ-PG-0124 | i0047–i0066 | Chapter 92 動と静 (“Motion and Stillness”) | REVIEWED_MATERIAL | Painted opening; i0048 title lettering only; i0066 joke page |
+| HQ-PG-0125 | i0067–i0088 | Chapter 93 歯車 (“Gears”) | REVIEWED_MATERIAL | Painted opening; i0070 title lettering only; i0088 profile of Komi |
+| HQ-PG-0126 | i0089–i0108 | Chapter 94 無意識の先導 (“An Unconscious Lead”) | REVIEWED_MATERIAL | i0108 profile of Sarukui |
+| HQ-PG-0127 | i0109–i0128 | Chapter 95 「エース」のカタチ (“The Shape of an ‘Ace’”) | REVIEWED_MATERIAL | i0128 profile of Konoha |
+| HQ-PG-0128 | i0129–i0148 | Chapter 96 黒のチーム (“The Black Team”) | REVIEWED_MATERIAL | i0148 profiles of Washio and Onaga |
+| HQ-PG-0129 | i0149–i0168 | Chapter 97 〝上〟 (“‘Above’”) | REVIEWED_MATERIAL | i0168 joke page, NO_MATERIAL_ADDITION |
+| HQ-PG-0130 | i0169–i0187 | Chapter 98 会話 (“Conversation”) | REVIEWED_MATERIAL | Last chapter of the volume |
+| HQ-PG-0131 | i0188–i0189 | Joke on photographs; sketch | NO_MATERIAL_ADDITION | Not placed in the time of the story |
+| HQ-PG-0132 | i0190–i0193 | Colophon, jacket flaps, inner cover | REVIEWED_MATERIAL for the publication data; the rest NO_MATERIAL_ADDITION | Paratext |
+
+Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.

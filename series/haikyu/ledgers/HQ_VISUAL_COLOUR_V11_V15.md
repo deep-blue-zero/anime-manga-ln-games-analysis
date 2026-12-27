@@ -1,0 +1,57 @@
+---
+title: "Haikyu!! — Visual Form and Colour Rows, Volumes 11–15"
+artifact_id: HQ_VISUAL_COLOUR_V11_V15
+artifact_type: visual_form_colour_register
+version: "1.0"
+status: canonical
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+authority_generation: HQ-INITIAL
+authority_scope: "Detailed rows accepted for HQ-COL-V11 to HQ-COL-V15, through the frontier recorded in CURRENT_STATE_AND_CORPUS_MAP.md"
+source_boundary: "Japanese colour-edition main V11–V15 in accepted order; the admitted frontier is stated in CURRENT_STATE_AND_CORPUS_MAP.md. Companions are a separately admitted lane"
+created: 2026-12-27
+last_updated: 2026-12-27
+---
+
+# Visual Form and Colour Rows, volumes 11–15
+
+This partition holds the detailed rows of the [visual form and colour register](../VISUAL_FORM_AND_COLOUR_REGISTER.md), which keeps the schemas and the current view.
+
+## Volume 11
+
+Arguments are in the [volume reading](../readings/HQ_COL_V11_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V11 unless marked V01 to V10.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0050 | i0042–i0043 | One picture across facing pages: the upward hit through a torn umbrella | The closed view opens in one movement | HQ-VX-0063 for the image | 4.2, 7 |
+| HQ-VF-0051 | i0084–i0086 | The sentence of the new quick divided between facing pages, 「そんで」 (“and then”) and 「止まる。」 (“it stops.”); the hit after the turn | Time is gained for the hitter and for the reader | HQ-VF-0046 for sentences broken at a turn | 4.4, 7 |
+| HQ-VF-0052 | i0104–i0105 | Four runners across facing pages with two untailed sentences | Shows as one what the blockers must divide | The hit follows after the turn | 4.6 |
+| HQ-VF-0053 | i0125–i0126 | Six faces of Fukurōdani and one thought, continued over the turn | A thought of the team, not of one player | None | 4.7, 7 |
+| HQ-VF-0054 | i0126, i0130 | The last hit drawn from both sides of the net, a chapter apart | The second drawing shows the gap between numbers 9 and 11 | A replay, not a second attack | 4.7 |
+| HQ-VF-0055 | i0183 | Last panel cuts off Tsukishima's face above the mouth | His answer is given without a look | None | 4.11 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0039 | i0082–i0083, i0091 | 「やんねーの?」 (“aren't you going to?”) in an ordinary balloon with a tail; mouth slightly open in the next panel; later in quotation marks | HQ-D-0001: leaning to speech | 4.4, 6 |
+| HQ-VR-0040 | i0104–i0105 | The name of the attack, “in the first tempo”, and two sentences, all without tail or quotation marks | Ukai probable | 4.6, 6 |
+| HQ-VR-0041 | i0131 | Quoted words in a dark inset with nods: 「…お願いします」, 「任せろ」 (“…please”, “leave it to us”) | Speakers and moment moderate | 4.8 |
+| HQ-VR-0042 | i0072 | Balloons without tails on the gears | Takeda most probable | 4.4 |
+| HQ-VR-0043 | i0124 | 木兎さん (“Bokuto”) with the ruby エース (“ace”) | Akaashi's thought | 4.7 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0037 | i0060–i0061, i0071–i0072, i0083, i0172 | Navy gutters for earlier scenes | Extends HQ-VC-0033 | 7 |
+| HQ-VC-0038 | i0060–i0061, i0064, i0142, i0172, i0183 | Tinted balloons for remembered speech; within one scene the tints separate speakers | Extends HQ-VC-0034; no colour belongs to a person, Bokuto is yellow and pink | 7 |
+| HQ-VC-0039 | i0136–i0137 | Brushes in water of several colours; black match shirt instead of the orange bib | Follows Takeda's words | 7 |
+| HQ-VC-0040 | i0106 | Opponents in green bibs instead of purple | Error of the colouring; not interpreted | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0063 | i0041–i0043 | HQ-VX-0003: the block as an obstacle to the view, now 傘 (“umbrella”) instead of 壁 (“wall”), torn by a blue sky | A practice game at night; no view beyond the net is named | 4.2 |
+| HQ-VX-0064 | i0013, i0042, i0084 | HQ-VX-0056: the ball in Hinata's eyes, and once the finger tips that he aims at | At i0013 the ball in the eye precedes surprise | 7 |
+| HQ-VX-0065 | i0021 | HQ-VX-0042: crown and cape, now on Hinata, in Yachi's imagination, with a crow beside him | A character's image; comic | 4.1 |
+| HQ-VX-0066 | i0137, i0186–i0187 | Black for the team, HQ-VX-0058 for the crows | Hinata and Kageyama do not follow it | 4.8 |
+| HQ-VX-0067 | i0013–i0015, i0084–i0085, i0096 | Curves of the toss: drawn in play, repeated as a diagram | A diagram shows an idea of the flight, not a measurement | 4.1, 4.5 |
+
+No modality debt.
