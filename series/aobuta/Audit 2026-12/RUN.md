@@ -16,7 +16,7 @@ macrp_protocol_version: "1.1"
 
 **Owner hold.** The canonical entrypoint and Phase 9 release remain locked. On 2026-12-27 the owner approved a notice here and in the draft PR for this run only. This is the exception to MACRP §13.2. No authority, registry, routing, supersession, completion or publication decision follows from it. The V2 map remains the sole entrypoint.
 
-Downstream findings checkpoint. Still-image examination continues. Preserve the separation between evidence collection, adjudication and testing. Only the principal holds the new draft subtree. Preserve all V2 material and every historical judgment in place.
+Independent returns complete. Reconciliation and candidate work continue. Preserve the separation between evidence collection, adjudication and testing. Only the principal holds the new draft subtree. Preserve all V2 material and every historical judgment in place.
 
 ```yaml
 macrp_run:
@@ -26,7 +26,7 @@ macrp_run:
     named_diagnostic_selections: MACRP-T
   pass_state: active
   accepted_subjects: []
-  next_stage: visual_findings_and_reconciliation
+  next_stage: reconciliation_and_models
   project_root: series/aobuta
   canonical_entrypoint: series/aobuta/V2 Analysis/05 Continuous Synthesis/00_README_AND_CORPUS_MAP.md
   run_record_path: series/aobuta/Audit 2026-12/RUN.md
@@ -37,8 +37,8 @@ macrp_run:
   baseline_commit: b865496c145ba2cf513299324df78ea26c6e7736
   publication_branch: series/aobuta
   pull_request: 1123
-  last_audited_head: c7ee42411d2e275cabd16a20524e96807b5153d0
-  last_verified_checkpoint: c7ee42411d2e275cabd16a20524e96807b5153d0
+  last_audited_head: e6ac0df1d1067de803702b69960afcc7451b35b0
+  last_verified_checkpoint: e6ac0df1d1067de803702b69960afcc7451b35b0
   sealed_probe_sha256: 5afb24d160b0bd1f4aa5e3b65b8c06d76cb969bfefaa13ad57cc8a26fdb440ba
 ```
 
@@ -160,3 +160,9 @@ The [volume checkpoint](Findings/Volumes.md) records eight independent contexts,
 The volume checkpoint passed staged preflight, change scope, authorship and release verification. After synchronization with main at `cb40d123e2752e889a12b19da5844b0f851e83b8`, Repository integration audit 52062195722 succeeded on 2026-12-27 at 05:33:20 UTC for `c7ee42411d2e275cabd16a20524e96807b5153d0`. Subsequent preparation includes main at `a159592bc7c1ff1e21e91b83a96cc7cbd9dbd258`, with no change to this series or its governing methods.
 
 The [downstream returns](Findings/Downstream.md) preserve seven independent examinations of the eight ledgers, Documents 01–21 and continuous synthesis before adjudication. Keep their 1,169 propositions distinct from counts of causal defects, individual events and changes to the draft. Visual work and principal reconciliation continue. The diagnostic samples have been retrieved. Source exclusions, test separation and the owner hold remain in force.
+
+### Still-image checkpoint
+
+The downstream checkpoint passed staged preflight, change scope, authorship and release verification. After synchronization with main at `c40fc43049fd6fd665e32b7c3c8374da97e849e5`, Repository integration audit 52070844276 succeeded on 2026-12-27 at 06:56:54 UTC for `e6ac0df1d1067de803702b69960afcc7451b35b0`. The visual checkpoint follows synchronization with main at 0df684fa04e7c5afdec85d18737bc5b3c7df9acc. Only the To Be Hero X series changed upstream.
+
+The four [visual returns](Findings/Visual.md) cover 310 original image resources and 499 tested propositions. The unavailable fourteen remain explicit exceptions. Count the art and prose of one action once. Together the independent returns establish the inputs for adjudication. Source and authority limits remain in force. No operational subject is accepted here.
