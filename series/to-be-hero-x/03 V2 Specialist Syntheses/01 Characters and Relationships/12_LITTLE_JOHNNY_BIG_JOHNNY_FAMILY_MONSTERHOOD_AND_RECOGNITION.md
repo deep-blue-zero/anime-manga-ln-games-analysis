@@ -7,7 +7,7 @@ generation: V2
 phase: 3
 specialist_number: 12
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E17-E18 with E19-E20 retrospective resolution and E19-E20 motion evidence
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 topical ledgers and 145-key claim register; primary close reading E17-E18 with E19-E20 retrospective resolution and E19-E20 motion evidence, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001
 canonical_home: 03 V2 Specialist Syntheses/01 Characters and Relationships
 primary_claim_keys:
 - P2-CR-CH09
@@ -69,6 +69,8 @@ supporting_episode_artifacts:
 - TBHX_V2_E20_DEEP_READING.md
 - TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
+- TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 supporting_specialists:
 - 10_LUO_LI_CUTENESS_TECHNOLOGY_GRIEF_AND_SELF_AUTHORSHIP.md
 - 11_GHOSTBLADE_SILENCE_VIOLENCE_FATHERHOOD_AND_REFUSAL.md
@@ -76,7 +78,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-08-17
+last_updated: 2026-12-27
+revision: AV-2026-12-27F
 ---
 
 # Little Johnny and Big Johnny: Family, Monsterhood, and Recognition
@@ -84,6 +87,8 @@ last_updated: 2026-08-17
 ## 0. Authority, scope, and reading rule
 
 This is the seventh numbered Phase-3 character and relationship specialist synthesis in the *To Be Hero X* V2 corpus. It treats **Xiao Qiang / Little Johnny** and **Da Qiang / Big Johnny** as a family relation before treating them as a hero duo, mascot brand, extraterrestrial security problem, research object, or public spectacle.
+
+**Revision AV-2026-12-27F.** Read [G5, 13–17, 20–22](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J1–19](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) for the comparisons below. W gives seconds from the beginning of the Mandarin WEB file. Parenthetical translations in this revision are analytical glosses unless a track or screen is specified. The child in E17, the man in E18 and the spectator who has seen E15 have three different opportunities to know what became of A-Sheng.
 
 The distinction is not sentimental. It is the principal analytical test of their arc.
 
@@ -120,7 +125,7 @@ That formulation is too easy because it treats monsterhood as a false accusation
 
 E17-E20 are more demanding.
 
-Big Johnny is extraterrestrial. He can become enormous. His giant form can destroy property and create legitimate public danger. He is connected to a spacecraft whose material operates outside ordinary Trust/Fear energy law. He can navigate parts of that wreck that human investigators do not understand. In E20 his body changes again under severe electrical and family-threat stress.
+Big Johnny is extraterrestrial. He can become enormous. His giant form can destroy property and create legitimate public danger. A-Sheng found him while investigating a crash. Luo Tong reports recovering material with exceptional properties from a wreck. During the expedition Big Johnny can navigate areas that human investigators do not understand. Keep the precise relationship between the two accounts open (§19). In E20 his body changes again under severe electrical and family-threat stress.
 
 There are real reasons for institutions to ask what he is, what he can do, how dangerous he may become, and what obligations follow from that danger.
 
@@ -159,6 +164,8 @@ The episode sequence never permits one category to erase the others.
 Little Johnny's first family logic is deliberately childish.
 
 His mother has told him a story about babies choosing their parents and coming down from the sky. A-Sheng then brings home an extraterrestrial infant from a crashed craft. Xiao Qiang connects the two and declares the infant his son.
+
+First Little Johnny’s mother thanks **him** for choosing his parents. A puzzle for a boy who is having trouble following the story. Later his own hand comes back after a recoil from the teeth. He announces who the creature is before explaining why. The descent he can account for. The choice he has to take on trust. By the time he gets round to `叫大强吧` (“Let’s call him Da Qiang”) he has turned an uncertain physical resemblance into a good reason for their names to sound alike, Xiao Qiang and Da Qiang (Little Johnny and Big Johnny) (E17 W234.708, W418–481, J1–3).
 
 If the analysis asks whether this is a scientifically sophisticated inference, the answer is obviously no.
 
@@ -253,6 +260,8 @@ It lets him live.
 
 The rural household is bright, repetitive, messy, and practical. Big Johnny exists inside chores, food, movement, play, sleeping, protection, affection, and the small cycles of family time.
 
+Give a child a bucket and a chance to demonstrate how well he can wield a mop. How long can he remain the parent? Through the lecture and the demonstration. Long enough to cry `逆子` (“You unfilial son!”) when his pupil drinks the water. When the flying pupil lands on A-Sheng's face, the teacher becomes the errant son in turn. A little later he knows exactly what to call the flower his pupil is eating. A gift meant for Big Johnny’s grandmother. Loss and bad behaviour put the same household on display (E17 W601–666, W772–782, J4).
+
 This is important because heroic society usually makes beings legible at moments of exceptional function:
 
 - combat;
@@ -278,9 +287,11 @@ The specialist therefore preserves a recurring TBHX V2 proposition:
 
 The villagers' fear cannot be handled with a simple prejudice model.
 
-Before Big Johnny's transformation, their hostile labels are based primarily on visible difference, rumor, and supernatural fear. After his transformation, he is actually dangerous.
+The noise of the chores is good material for a ghost story. Children who have heard about an evil thing from adults can even explain why a boy would call it family. He must be bewitched. By the time they see the teeth and claws, they have netted the creature, pinned the boy and raised a stick. A dangerous response to that situation can confirm a fear for which they had quite different grounds at the start (E17 W803–868, J4–5).
 
 That creates a politically difficult situation.
+
+Once the net breaks, Little Johnny takes on the risk of holding Big Johnny back. At W863.333 the boy is holding on hard. At W868.125 there is still light and bared teeth. The wait matters, as does the plan he makes almost as soon as it is over. He will train his son to be a great hero like Grandpa. Other people will make much of that possibility. The idea precedes their interest.
 
 If later danger is used to vindicate the earlier prejudice, the logic becomes:
 
@@ -312,9 +323,9 @@ When the giant form is active, people are in danger. Vortex's arrival as the cur
 
 The ethical line is crossed when uncertainty becomes permission for **unlimited custody, experimentation, disposability, or identity erasure**.
 
-A-Sheng's original fear is that the alien child may be `研究甚至伤害` — researched and even harmed. Vortex later proposes taking transformed Big Johnny back to the Association for `研究`.
+A-Sheng's original fear is that the alien child may be `研究甚至伤害` (“studied and even harmed”). Vortex later proposes taking transformed Big Johnny back to the Commission for `研究` (“research”, E17 W418–445, W1356–1360, J3, J8).
 
-The symmetry is intentional.
+Vortex has just made good on `有我在` (“I’m here”), the promise of presence that A-Sheng made at the bedside. He has stopped the falling debris. How much easier that makes it to hear a proposal for research as a further act of protection.
 
 The mature question is not whether research is always wrong.
 
@@ -328,7 +339,7 @@ Season 1 does not establish that hero society has solved that problem.
 
 ## 8. Vortex's failure is not evidence that relationship is magic
 
-E18 opens with a clean contrast.
+In E18 the ability to hurt someone outlasts the ability to predict what will happen to him. Air and material directed by Vortex can drive Big Johnny down, draw blood and even enclose him for a time. Look at the ease of the smile before the casing breaks (W54–158, J9).
 
 Vortex repeatedly commands:
 
@@ -336,9 +347,9 @@ Vortex repeatedly commands:
 >
 > **Disappear.**
 
-His rank-one force fails to erase transformed Big Johnny.
+Vortex has announced a direct attack. A spiral dies away in apparently empty sky. A cut, a giant face and suddenly that commanding voice sounds very small. He tries again. No lasting disappearance. The cut obscures the path of any effect to its target and leaves room for a momentary change (W161–200).
 
-Little Johnny then approaches and de-escalates him.
+Little Johnny's earlier orders have failed too (E17, J8). His new shout of `够了` (“Enough”) turns the threat towards himself. A cut from the boy framed between two rows of teeth to a view from the side makes it possible to see the space still left between them (E18 W229–259, J10).
 
 The temptation is to convert the sequence into a magical equation:
 
@@ -352,7 +363,7 @@ The emotional mechanism is legible without reducing it to a numeric power mechan
 
 The strongest source-grounded formulation is:
 
-> **Little Johnny reaches the affective meaning of Big Johnny's crisis because they are inside the same family loss.**
+> **Little Johnny can speak about a loss they share and tell his son why he wants the destruction to stop. The creature turns, waits and comes back. What he understood is a question for which Little Johnny has to accept this much of an answer.**
 
 Whether that relation also participates in an unknown extraterrestrial or Trust/Fear mechanic remains open.
 
@@ -382,13 +393,11 @@ That is one reason the Johnnies provide a stronger positive model than a sentime
 
 ## 10. Grief is the shared language beneath E18's de-escalation
 
-Immediately after Little Johnny says he cannot lose another family member, E18 returns to A-Sheng's inherited grief doctrine.
+The lesson has already travelled once. A-Sheng introduces it with `你妈常说` (“Your mum used to say”). In the quiet near her stone, he puts one finger on either side of his son's mouth. The stripes on the cheeks bend. The eyes squeeze shut for half a second. By the time he says the word for a smile the father has already made one (E17 W729–768, J4).
 
-The key formulation is:
+A-Sheng’s final injunction holds the two actions together.
 
-> `別忘了笑容才是延续希望的力量`
->
-> **Do not forget: a smile is the power that lets hope continue.**
+> `别忘了笑容才是延续希望的力量` (“Don’t forget, it’s a smile that has the power to keep hope alive”).
 
 The surrounding teaching is not “never cry.” It explicitly permits grief:
 
@@ -396,6 +405,8 @@ The surrounding teaching is not “never cry.” It explicitly permits grief:
 - grief reveals what matters;
 - when one needs to cry, one should cry fully;
 - afterward one must find a way to continue.
+
+In E18 the lower voice joins Little Johnny's before the sunlit clearing appears and stays through the cut back to night. Individual phrases match the earlier sound at different offsets. The father has his right hand up in a yellow glove where he had used his bare left. The two voices run across two images of the lesson. When the finger seems about to meet the edge of that enormous mouth, the focus shifts. The smile that visibly forms is the boy’s, on a wet face. Perhaps he needs the demonstration quite as much as his son does (W261–294, J10).
 
 This matters because adult Little Johnny's smile will later be monetized.
 
@@ -414,6 +425,8 @@ Little Johnny describes years of FOMO work:
 - appearances — smile;
 - advertising — smile;
 - fan meetings — smile.
+
+The manager has made the case from investment and the talent of the pair. Listen to Little Johnny’s three separated repetitions of `笑` (“smile”), the delight over a product and the very quiet return of hope in a dark room. Little Johnny can still hear how much of his aspiration has survived in the job description (E18 W482–551, J12). The advice about conversation at W792.833 is credited to `六哥` (“Brother Six”), very likely this same manager (NM-076, J13).
 
 The public image is not fabricated from nothing. He really does value smiles as a way of continuing after grief.
 
@@ -439,13 +452,13 @@ An image can be genuinely sourced in the person and still become coercive once t
 
 After the Vortex crisis, the media reports that a nine-year-old boy subdued the creature that rank-one Vortex could not defeat.
 
-The public question is immediately:
+At W313–318 an inset gives viewers a contraction and an approach. It leaves them to supply the cause. The words proliferate under and after it. `制服` (“brought under control”), `降服` (“subdued”), then `驯服` (“tamed”), then the prospect of summoning. The singing that accompanied the two growing up comes through again behind the coverage. The family photographs on the refrigerator pose a difficulty for that account. What if the creature recognized a parent? Compare the family montage with the report (E17 W889–925, E18 W264–350, J5, J11, J18).
 
-> What ability does the boy have?
+The question for a spectator outside the family is what ability the boy might have.
 
 Speculation turns Little Johnny into a possible summoner/controller hero.
 
-The event is not fabricated. Little Johnny really does reach Big Johnny.
+The boy's voice really does draw a response. Big Johnny turns towards him. Little Johnny runs to him when he comes down.
 
 What disappears is the relation that makes the event intelligible.
 
@@ -457,7 +470,7 @@ System description:
 
 > **a boy may possess an anomalous organism-control ability.**
 
-This is one of the clearest examples of public narrative producing an **accurate reduction**. The system has observed a real causal difference but selects the description most compatible with hero classification.
+That is the force and the limit of the **accurate reduction**. Someone smaller has made a difference where the champion failed. The image on offer could never settle how. The boy has plans of his own for his son (§6), a further difficulty for any story in which all the pressure comes from outside.
 
 ---
 
@@ -487,9 +500,11 @@ Little Johnny does not initially enter herohood because mascot labor sounds fulf
 
 He wants to reach Vortex.
 
-His father is dead. Vortex had recently pressured A-Sheng to return to hero work. Xiao Qiang lacks the broadcast audience's later knowledge that Ghostblade was the physical killer. Vortex is therefore the meaningful suspect inside Little Johnny's prospective knowledge.
+Little Johnny’s father is dead. The audience saw Wang Yi’s assignment before learning the family’s history (E15 W326–373, G5). The boy saw a visitor, heard some of what he wanted and had friends able to identify the portrait in a comic. He ran home to marks in the bark and blood among the flowers. At W1201 he held A-Sheng’s face much as his father had held his mother's. Only her eyes reopened. Discovery is as close as he got to witnessing the attack (E17 W950–1060, W1093–1219, J2, J6–8).
 
 FOMO gives him a route toward the ranking tournament and toward the man he believes may hold answers.
+
+The hospital gives him his first hearing. He asks whether Vortex had anything to do with the death. Vortex laughs. The boy has an argument to make about need, even a name for the rival, Division. Then he thanks Vortex. It's because of him, he says, that FOMO has made him an offer. The champion's defeat and the coverage suggest how. The next question will be in the ring (E18 W390–465, J12). He has made the champion's failure do something for him before he has established any responsibility for the death.
 
 The origin of his hero career is thus investigative and filial:
 
@@ -505,7 +520,7 @@ That structure explains why the career can become hollow after Vortex dies.
 
 ## 15. The death of Vortex destroys `初心` without ending the career
 
-E18 makes the later stagnation more psychologically coherent by revealing that Vortex dies in the passenger-plane disaster.
+An engine roar carries Little Johnny's account back to the news of Vortex's death. A younger figure faces the set. Back in the room the adult can say where the answers are buried. The `17年后` (“17 years later”) cut led from the hospital years into his working life. The report of the passenger-plane disaster is a return within that later frame (E18 W464.667, W551–609, J12, `P2-CR-C04`).
 
 Little Johnny's original `初心` — initial purpose — loses its destination.
 
@@ -534,13 +549,15 @@ The adult introduction makes this formal.
 
 Little Johnny is gaming in darkness while a brightly lit commercial world circulates multiplied chibi images of him and Big Johnny.
 
+Look at who just won the knockout. SHENG against VORTEX, yellow glove forward. A fist raised in the room, the other hand on the controller. He can get his appointment in the ring and even win it as his father (E18 W475–481, J12). He cannot make Vortex answer.
+
 The visual opposition is:
 
 `private stagnation`
 versus
 `public circulation`.
 
-His image is working even when he is not moving toward anything he values.
+The commercial image and the private game can keep delivering victories indefinitely.
 
 This is not equivalent to total fraud. Fans may genuinely love the Johnnies. Little Johnny may genuinely enjoy parts of his public persona. Big Johnny may genuinely be cute in his smaller form.
 
@@ -550,7 +567,7 @@ The problem is that the brand has become better at reproducing their image than 
 
 ## 17. Little Johnny and Luo Li: two different problems of cuteness
 
-E18 deliberately places Luo Li's frustration beside Little Johnny's mascot alienation.
+In one respect Luo Li thinks Little Johnny has exactly what she needs. She envies him the freedom to be himself and the early start as a hero. Two edits preserve the sobbing protest and the movement of her head down to the table (E16 W957–964, E18 W1290–1298, G17, J17). He has an objection to that version of his good luck.
 
 The contrast should be preserved.
 
@@ -580,6 +597,8 @@ Season 1 securely establishes at least:
 - large transformed combat states;
 - E20's giant black/cyan form under electrical/family-threat crisis.
 
+Take the first large change picture by picture. A bead still at the tip of a flower at the cut. A question about a man. Four presentations of cyan eyes, pink again, then a second change and a rapid series of inversions across the picture. Only later comes the vow to investigate and take revenge. Neither that vow nor Vortex's arrival can start the changes already visible. No passage of a tear into the creature is shown (E17 W1215–1246, J8).
+
 The source does not give a complete biological model for these transitions.
 
 But behavioral continuity is strong.
@@ -601,18 +620,18 @@ The analysis therefore should not presume that body continuity and subject conti
 
 ## 19. The alien substrate widens the stakes without solving Big Johnny
 
-E18 confirms that material recovered from the crashed spacecraft can completely suppress Fear and operates outside ordinary world energy law. The episode itself raises the inference that Trust-derived abilities may likewise be nullified.
+Luo Tong tells a meeting that the material recovered from the wreck can suppress Fear completely. He extends his account of alien matter and local energy laws even to Trust. Another voice draws out the implication for powers conferred by Trust Value. A further expedition wins approval. That is already a consequence of this account, whatever a future test might show (E18 W610–665, J13).
 
-Big Johnny's earlier resistance to Vortex's `消失` strongly invites connection to the same extraterrestrial exception.
+The pressure on Luo Li and the bead over her glove supply two local reasons to take the hypothesis seriously. So does the failure to make Big Johnny disappear. No test on a sample from him is offered here.
 
 But the current source boundary remains precise:
 
-- spacecraft material = established Trust/Fear-law exception;
-- Big Johnny = extraterrestrial child from that crash context;
-- Big Johnny resists Vortex;
+- spacecraft material is the proposed explanation for a local exception, with wider reach still at issue,
+- A-Sheng reports finding Big Johnny while investigating a crash. Whether Luo Tong's material came from that wreck remains open,
+- Vortex's directed attempt produces no sustained disappearance,
 - exact biological/material identity between Big Johnny and the tested matter = **OPEN**.
 
-This is important because hero society has legitimate reason to care about the distinction. A living being who embodies or carries a general anti-Trust/Fear substrate has strategic significance far beyond one family.
+This is important because hero society has legitimate reason to care about the distinction. A living being who could neutralize either force would have strategic significance far beyond one family.
 
 That strategic significance still does not erase his status as a subject.
 
@@ -692,9 +711,9 @@ Season 1 strongly suggests yes, but does not yet give Big Johnny a human-languag
 
 ---
 
-## 23. Little Johnny's greatest fear is disappearance, not defeat
+## 23. Little Johnny fears another disappearance
 
-The E18 purple-fog sequence clarifies Little Johnny's deepest wound.
+Big Johnny bolts just after Luo Li voices her envy. It is a hard transition for an argument about the freedom to be oneself (E18 W1290–1307, J17).
 
 He follows Big Johnny into the unstable environment and fears that **he too will leave**.
 
@@ -709,6 +728,8 @@ The structure is cumulative:
 The emotional center is not primarily fear that Big Johnny will lose a fight.
 
 It is fear of relational disappearance.
+
+The ordinary request from the image of A-Sheng with the axe is for help. Little Johnny runs, falls and is down when Big Johnny returns. By the time he recognizes the marks in the trees he has an answer on behalf of himself and his son. `我们来救你了` (“**We’ve** come to save you”). Pieces of the discovery in E17 recur, with the flowers now ahead of the blood, the bead still attached, the hand at the face again. His cry begins before the mouth opens wide. The sequence gives a lost father a claim on him in the present without establishing a resurrection. It remains open whether Little Johnny and Big Johnny see the same thing (E18 W1327–1377, J17).
 
 That makes Little Johnny's long career of smiling more complicated. The man who publicly supplies hope is privately structured by repeated loss.
 
@@ -788,7 +809,7 @@ A-Sheng protected Big Johnny from institutional capture.
 
 Little Johnny built a life around unanswered grief.
 
-Now the killer of the grandfather physically protects the grandson and great-grandchild-like family unit produced by the man he killed.
+The man who killed A-Sheng is now protecting both A-Sheng's son, Little Johnny, and the creature that son raised as his own. Big Johnny is the grandson in the language of this household.
 
 The action is genuine moral revision.
 
@@ -820,7 +841,7 @@ He really can become dangerous.
 
 Little Johnny really can reach/de-escalate him.
 
-A-Sheng really concealed information.
+A-Sheng really did hide the child. Distinguish the charge `泄密者` (“person who divulged a secret”) on the earlier mission file and Micky's later hearsay about a missing report. Neither shows what the man disclosed or to whom (G5, J3, J14).
 
 The lie works by **rearranging true fragments until personhood disappears**.
 
@@ -1064,7 +1085,7 @@ A-Sheng remains central long after his death.
 
 He transmits:
 
-- the grief doctrine;
+- his wife’s teaching about grief, as he tells and demonstrates it,
 - the household in which Da Qiang becomes family;
 - the initial protection from research harm;
 - unresolved questions around hero systems and secrecy;
@@ -1073,6 +1094,8 @@ He transmits:
 But the specialist should not turn inheritance into obedience to the dead.
 
 Little Johnny's adult life cannot be legitimate merely because it reproduces A-Sheng's preferences.
+
+He can even find himself a different source of advice. In the car he addresses his absent father and then thanks Ghostblade for an answer in music. The driver's own account gives the passenger little support. Later, with both fists to his cheeks, Little Johnny is quite certain that this man has chosen to bear every misunderstanding. He has gone from letting someone else speak to him to volunteering to speak for someone else (E16 G13, E18 W858–882 and W1080–1145, J13, J16). The sympathy is easier to justify than the authority.
 
 The mature task is to inherit **provenance without totalization**:
 
@@ -1228,7 +1251,7 @@ The family is therefore not an already perfected recognition system. It is the s
 
 ### ALT-12-05 — “Big Johnny is made of the same material Luo Tong tested”
 
-**Open.** Shared extraterrestrial provenance and Vortex resistance strongly invite connection. Exact biological/material identity remains unstated.
+**Open.** Shared extraterrestrial provenance and the failed attempt by Vortex strongly invite connection. Exact biological/material identity remains unstated.
 
 ### ALT-12-06 — “Fear causes every Big Johnny transformation”
 
@@ -1382,6 +1405,8 @@ For later retrieval, the highest-value source route is:
 7. **Phase-2 claim/topical ledgers** — current language for personhood, recognition, institutions, media, mechanics, and form.
 8. **Specialist 11** — Ghostblade accountability side of the A-Sheng/Johnnies relation.
 
+For WEB returns use [G5, 13–17, 22](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J1–19](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md). Apply J3 to the Downfall explanation, J9 to the scope of failure, J14 to the call and J17 to the order of the return. Keep the first readings for the original perspective.
+
 ---
 
 ## 49. Final synthesis: a son before a specimen, a family before a power system
@@ -1406,11 +1431,11 @@ It survives Vortex's rank-one force.
 
 It survives public mistranslation into a summoner ability.
 
-It survives seventeen years of mascot labor.
+It survives the seventeen-year jump and a career in mascot work.
 
 It survives the death of the original heroic purpose.
 
-It survives the discovery that Big Johnny is connected to a strategically revolutionary alien substrate.
+It survives the possibility that Big Johnny has something in common with the recovered material.
 
 It survives the hidden wreck.
 

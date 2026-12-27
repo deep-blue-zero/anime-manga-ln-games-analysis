@@ -7,7 +7,7 @@ generation: V2
 phase: 4
 specialist_number: 3
 status: canonical
-source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, institution, relationship, public-narrative, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-02; targeted and episode-specific motion evidence where coercion or causation depends on sequence, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001
+source_boundary: Frozen Mandarin-primary audiovisual Season 1 E01-E24; canonical Phase-2 mechanics, personhood, institution, relationship, public-narrative, language, form, and claim authorities; canonical Phase-3 Specialists 06-16; Phase-4 Documents 01-02; targeted and episode-specific motion evidence where coercion or causation depends on sequence, with targeted Mandarin WEB evidence from E13–14 in TBHX-AV-E13-001, with E15–18 WEB returns in TBHX-AV-E15-001 and TBHX-AV-E17-001
 canonical_home: 03 V2 Specialist Syntheses/02 Systems Institutions and Themes
 primary_claim_keys:
 - P2-CR-P01
@@ -160,6 +160,8 @@ supporting_specialists:
 supporting_evidence_artifacts:
 - TBHX_V2_TARGETED_AV_EVIDENCE_LEDGER.md
 - TBHX_V2_E13-E14_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md
+- TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md
 - TBHX_V2_E19_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E20_VIDEO_EVIDENCE_AUDIT.md
 - TBHX_V2_E22_VIDEO_EVIDENCE_AUDIT.md
@@ -169,8 +171,8 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 created: 2026-08-17
-last_updated: 2026-12-21
-revision: AV-2026-12-21E
+last_updated: 2026-12-27
+revision: AV-2026-12-27F
 ---
 # Heroism, Power, Legitimacy, Dignity, and Coercion
 
@@ -751,6 +753,8 @@ Ghostblade's assassin ethic depends upon limiting what he knows.
 
 A mission number, employer instruction, target category, and professional technique divide responsibility into administratively manageable parts. The employer supplies the reason. Ghostblade supplies the blade. Silence prevents biography from becoming morally disruptive.
 
+For W328.833–330.667 the film is quite specific about what can count as a reason. Name, age, height, the red `泄密者` (“person who divulged a secret”) and an urgent instruction. English on the file appears to suggest a whistleblower. Assessing either charge or defence would require the inquiry Wang Yi says he never makes. Even Micky's later suggestion that the results went unreported would raise a different question (E15 [G5](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md), E18 [J14](../../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md)).
+
 This is not ignorance in the innocent sense. It is cultivated non-knowledge used as insulation.
 
 A-Sheng's later biography shows what the mission category excluded:
@@ -784,6 +788,8 @@ The act does not complete moral repair.
 
 Wang Yi still owes Nuonuo truth, presence, accountability, and a response to A-Sheng's death. Surveillance gave him accurate knowledge while withholding reciprocal access. His flowers at the hospital are best understood as presence without jurisdiction: he approaches, leaves something interpretable, and does not force entry.
 
+A more difficult test comes earlier. Asked for a position by Zhang Lan, Wang Yi gives no discernible answer. Asked about the women’s allegations he lowers his head and Luo Li immediately takes the gesture as confirmation. The first failure leaves someone else to decide what to do. The second success leaves someone else deciding what he means. Answerability needs the possibility of a correction after the sign is given (E15 W781–811, E16 W547–550, E18 W1131–1143, G8, G15, J16).
+
 The case establishes that heroism can begin inside culpability without canceling culpability. A protective act can redirect a life while remaining short of confession and reconciliation.
 
 **SP03-09 — A later protective act can mark genuine moral reorientation without retroactively repairing prior absence, violence, surveillance, or the harmed person's right to accountability.**
@@ -797,6 +803,8 @@ Big Johnny is not secretly harmless. His transformations can create severe dange
 But danger does not settle ontology.
 
 Little Johnny's `我的儿子`—my son—gives Big Johnny relational standing before species, mechanism, or legal status is settled. The statement is naive as classification and serious as obligation. The family acts as though the uncertain being is someone for whom they must care and to whom they remain responsible.
+
+Twice Little Johnny has reason to ask his son to stop. The first time he holds on for several seconds despite the bared teeth. Later he leaves a space, spreads two fingers the way his father did and makes the smile on his own face. One way to preserve another's dignity, even while placing a limit on what he may do, is to leave him a part in the answer (E17 W863–882, E18 W228–295, J5, J10).
 
 The mature governance problem is two-dimensional:
 
