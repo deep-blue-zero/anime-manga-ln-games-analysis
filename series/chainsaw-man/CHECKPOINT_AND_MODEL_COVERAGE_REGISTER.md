@@ -54,7 +54,7 @@ Follow the [handoff contract](../../governance/source-policies/MANGA_ANIME_ANALY
 | C1 admission | **PASSED / OPEN (2026-12-26, `CM-GR-0002`)** | 24 witnesses byte/CRC/spine locked (`CM-WV-0001`–`CM-WV-0024`), `STILL_IMAGE` verified across four isolated `Gemini Neon (XHigh)` subagent contexts, owner `continuous_sequential` authorization `V01`–`V24` recorded (`CM-RUN-20261226-V01-V24`), `SEQUENTIAL_ANALYSIS_LOCK = OPEN` |
 | C2 sequential | IN_PROGRESS (`14/24` closed; committed high-water mark `V14`; `CM_CP01`–`CM_CP06` completed; immediate early **`CM_CP07`** triggered prior to `V15`) | Full inspected page/reading transactions (`V01`–`V24`) |
 | C3 longitudinal | IN_PROGRESS (`CM_CP01`–`CM_CP06` completed; immediate early **`CM_CP07` (`V14` / cumulative `V01`–`V14`)** triggered under committed `CM_CP06 §9.2` Criteria `#1, #2, #4` prior to `V15`) | State/knowledge/relationship/causal/form reconciliation (`checkpoints/CM_CPnn.md`) |
-| C4 claims | IN_PROGRESS (`CM-E-0001`–`0226`, `CM-C-0001`–`0118`, `CM-R-0001`–`0156` [`CM-C-0044.v1`/`.v2` preserved unbumped], and `CM-D-0001`–`0061` reconciled through `V14`) | Retrieval, counterreadings and propagated revisions |
+| C4 claims | IN_PROGRESS (`CM-E-0001`–`0226`, `CM-C-0001`–`0118`, `CM-R-0001`–`0156` [`CM-C-0044.v1` preserved unbumped], and `CM-D-0001`–`0061` reconciled through `V14`) | Retrieval, counterreadings and propagated revisions |
 | C5 role readiness | IN_PROGRESS (`CM-RG-0001`–`0033` & `CM-MC-0001`–`0017` [explicitly deferring `NAYUTA`, `CM-S-0138`, `ISEUMI_HARUKA`, & `CM-S-0144`] populated at `V13`; `15` character monographs + `1` thematic study `QUALIFIED_PENDING`, ALL `NOT_YET_AUTHORED`, `0` `studies/` files; `C10` remains `NOT_ASSESSED`) | Context and specialist gap audit (`CM-RG` / `CM-MC`) |
 | C6 specialists | NOT_STARTED | Complete scoped prose and evidence |
 | C7 convergence | NOT_STARTED | Conflicts/dependencies addressed; justified no-specialist path if applicable |
@@ -720,6 +720,18 @@ These entries correct live rows changed with [CM_CP06](checkpoints/CM_CP06.md). 
 | `CM-FC-0048` and `CM-D-0050` in the V12 section of the [claim ledger](EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md) | The checkpoint update replaced both V12 rows with copies of the V13 rows. That removed the forecast's frozen `CM-FREEZE-V12-EXIT` wording and the V12 state of the dispute. Both rows are restored exactly as accepted under `CM-TX-0012`. | RESTORED. The V13 rows still hold the current result: `CM-FC-0048` is confirmed on its form limbs only, and `CM-D-0050` is strongly supported with its limits open. |
 | `CM-D-0054` | The row said that the killing happens "while" Denji sleeps. The pages only place the two side by side, and CP06 §1.4 finds nothing printed that fixes the order. Read "juxtaposed with". | CORRECTED; timing and identity stay OPEN. |
 | `CM-SH-022` | The row counted `6` integrator pixel checks. CP06 §1.3 lists `9`: `V12 / i0120, i0121, i0126, i0134, i0153` and `V13 / i0150, i0151, (i0152, i0153), i0187`. | CORRECTED to `9`. |
+
+### Errata to `CM-TX-0014` and the V14 records (2026-12-27)
+
+These entries correct the [V14 reading](readings/CM_JP_V14_READING.md), the `CM-TX-0014` summaries and the register rows that repeat them. The reading and the frozen forecasts keep their accepted wording. The corrections rest on the committed records. No page was reinspected for them, and they use no new `CM-R` ID.
+
+| Record corrected | Correction | State |
+|---|---|---|
+| `CM-C-0044.v1`/`.v2` "preserved unbumped": V14 reading §7 and finding `F02` (§8.1); `CM-TX-0014`, `CM-INT-H025`, `CM-EH-024`, `CM-EA-001`, gate `C4`, the map | The [CP03 errata](#errata-to-cm-cp-03-and-the-v07v09-records-2026-12-26) withdrew `.v2` as a revision: `CM-R-0079` supports `CM-C-0053.v1`. Only `CM-C-0044.v1` is current. `F02` cites `CM-R-0079` without that correction. | CORRECTED in the current-state rows; `.v2` stays withdrawn. |
+| The checkpoint trigger, "`3` of `5`" criteria: V14 reading §8.2; `CM-TX-0014`, `CM-INT-H025` | `CM_CP06` §9.2 Criterion 5 is also met on its count limb: `CM-R-0147`–`0156` revise `10` existing claims, and the threshold is `>= 10`. Criteria 1, 2, 4 and 5 are met. | CORRECTED; the ruling is unchanged and `CM_CP07` is still next. |
+| "Updated" disputes `CM-D-0048`–`0057`: V14 reading §7; `CM-TX-0014`, `CM-EH-024`, the V14 dispute heading | V14 adds no row for `CM-D-0051` or `CM-D-0057`. Their V13 rows are current. | CORRECTED; both stay OPEN. |
+| `CM-D-0054`: Haruka "ruled out" | The surgical cord is Haruka's own account (`SELF_REPORT`, `i0054`). With his helplessness (`i0056`) it weighs strongly against him, but it does not exclude him by itself. | QUALIFIED; OPEN. |
+| `CM-A-0160`: the cause of Asa's despair | The row gave only the memory edit and Yoshida's ban. `CM-D-0059` and `CM-A-0163` leave open whether `CM-S-0150` added to it. | QUALIFIED; OPEN. |
 
 ## Cross-Artifact Dependencies (`CM-DEP`)
 

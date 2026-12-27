@@ -8,7 +8,7 @@ supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: CM-INITIAL
-authority_scope: "Retrieval-tested evidence routes, versioned claims, revisions, open disputes, and quarantined exit forecasts through CM-JP-V14 (CM-TX-0014; CM_CP01–CM_CP06 reconciled; CM-R-0001–0156; CM-C-0044.v1/.v2 preserved unbumped; immediate early CM_CP07 triggered after V14)"
+authority_scope: "Retrieval-tested evidence routes, versioned claims, revisions, open disputes, and quarantined exit forecasts through CM-JP-V14 (CM-TX-0014; CM_CP01–CM_CP06 reconciled; CM-R-0001–0156; CM-C-0044.v1 preserved unbumped; immediate early CM_CP07 triggered after V14)"
 source_boundary: "Japanese main manga V01–V14 admitted and closed (CM-JP-V01 / CM-WV-0001 through CM-JP-V14 / CM-WV-0014); V15–V24 unadmitted"
 created: 2026-11-07
 last_updated: 2026-12-27
@@ -44,7 +44,7 @@ Forecasts freeze before source exposure. Exposed tests are RETROSPECTIVE_CONSIST
 
 | Administrative ID | Boundary condition | State | Closure requirement |
 |---|---|---|---|
-| CM-EA-001 | No admitted evidence/claims or tested locators | **POPULATED_THROUGH_V14 (`CM-TX-0014` / `CM_CP07` TRIGGERED)** (`CM-E-0001`–`0226`, `CM-C-0001.v1`–`0118.v1` incl. `.v2`–`.v13` revisions, `CM-C-0044.v1`/`.v2` preserved unbumped [`F02`], `100%` audited) | Continue `CM_CP07` → `V15`–`V24` |
+| CM-EA-001 | No admitted evidence/claims or tested locators | **POPULATED_THROUGH_V14 (`CM-TX-0014` / `CM_CP07` TRIGGERED)** (`CM-E-0001`–`0226`, `CM-C-0001.v1`–`0118.v1` incl. `.v2`–`.v13` revisions, `CM-C-0044.v1` preserved unbumped [`.v2` stays withdrawn], `100%` audited) | Continue `CM_CP07` → `V15`–`V24` |
 | CM-EA-002 | Prospective versus retrospective state not yet populated | **POPULATED_THROUGH_V14 (`CM-TX-0014` / `CM_CP07` TRIGGERED)** (`44` intra-volume freezes preserved across `V01`–`V14`; `CM-R-0001`–`0156` active) | Continue `CM_CP07` / `V15` from `CM-R-0157` |
 | CM-EA-003 | No predictions/holdouts/evaluation | **POPULATED_THROUGH_V14 (`CM-TX-0014` / `CM_CP07` TRIGGERED)** (`CM-FC-0001`–`0052` adjudicated `RETROSPECTIVE_CONSISTENCY_TEST` [`35` confirmed incl. `0026` `2/3`, `0040` hedged, `0044` empirical test & `0048` form limbs only (identity limb `OPEN` under `CM-D-0055`), `1` recurring, `16` partial incl. `0019` limb `FALSIFIED`, `0047` extended `V13+` horizon open, & `0051` Haruka hoax confirmed / `CM-S-0144` & explicit Yoru realization `OPEN`, `0` deferred]; `CM-FC-0053`–`0056` frozen `CONTAMINATED_PROSPECTIVE_QUARANTINED` with `F01` remediated) | Adjudicate honestly at `V15`+ frontiers without inferring non-leakage from outcomes |
 
@@ -1276,7 +1276,7 @@ The `.v1` rows and the V01 reading keep their wording. Use the revised versions 
 | `CM-E-0225` | `CM-WV-0014` / Ch.122 / `i0176`–`i0185` | `STILL_IMAGE` + `2×` crop (`RETRIEVED_VERIFIED`) | Tamano couple calm suicide (`i0176`–`i0179`), non-seamless facing pair `(i0180, i0181)` (`19` jumpers vs. `5`-panel `定規剣(じょうぎけん)` (“Ruler Sword”)), Yoru series-first direct verbal interiority (`i0183` P2–P5), & milestone **#100 Seamless Spread `(i0184, i0185)`** (`CM-S-0150` headless Primal-Fear Devil & fleeing Yoru, `14ペンギンが見たい！（完）` (“14 I Want to See Penguins! [End]”)). |
 | `CM-E-0226` | `CM-WV-0014` / `PARATEXT` / `i0001`–`i0006, i0186`–`i0191` | `STILL_IMAGE` + `2×` crop (`PARATEXT_SEGREGATED`) | Front `i0004`–`i0005` (`CM-SD-0071`–`0075`), non-bonus endmatter `i0186`–`i0188, i0190`–`i0191` (colophon `© 藤本タツキ 2023, 2023` (“© Tatsuki Fujimoto 2023, 2023”), `0` ISBN, `0` black back divider), & post-freeze `i0189` (`NOPE大好き！` (“I love *Nope*!”), starfish Pochita, `0` closing card, `0` omake). Strictly excluded from `173` story pp. and `CM-O`. |
 
-### Claim & State Revisions (`CM-R-0147`–`CM-R-0156`, Strictly Continuing Above `CM-R-0146`; `CM-C-0044.v1`/`.v2` Preserved Unbumped [`F02`])
+### Claim & State Revisions (`CM-R-0147`–`CM-R-0156`, Strictly Continuing Above `CM-R-0146`; `CM-C-0044.v1` Preserved Unbumped)
 
 | Revision ID | Target | Transition | Decisive `V14` Evidence & Propagation Summary |
 |---|---|---|---|
@@ -1291,7 +1291,7 @@ The `.v1` rows and the V01 reading keep their wording. Use the revised versions 
 | `CM-R-0155` | `CM-C-0093.v2` → **`.v3`** | `REVISE` | `CM-E-0214`–`0216, 0225`–`0226`: `水族館槍(アクアリウムスピア)` (“Aquarium Spear”, `i0082`–`i0083`) & `定規剣(じょうぎけん)` (“Ruler Sword”, `i0181`–`i0182`) empirically confirm unilateral subjective ownership without legal title or killing (falsifying `i0004` `CM-SD-0071`), while Yoru's guilt attribution (`i0090`) stays `SELF_REPORT` confounded by building scale & Octopus pin (`i0089`), and `4×` failed `デンジ脊髄剣(せきずいけん)` (“Denji Spinal Cord Sword”, `i0102`–`i0105`) opens `CM-D-0058`. |
 | `CM-R-0156` | `CM-C-0103.v1` → **`.v2`** | `REVISE` | `CM-E-0210, 0215`–`0216, 0224`: Resolves `CM-S-0138`'s identity in place via `4`-way corroboration as `飢餓(きが)の悪魔(あくま)` (“Famine Devil”) / `キガちゃん` (“Kiga-chan”, `i0020, i0088, i0108, i0169`–`i0170`; `0` `"Fami"`), logging Yoru's separation explanation (`i0108` P6), Eternity collusion (`i0088`), & Tamano warning (`i0174`–`i0175`), while keeping strategic agenda `OPEN` (`CM-D-0055`). |
 
-### Updated & New Versioned Claims (`CM-C-0003.v10`–`0103.v2` & `CM-C-0109.v1`–`0118.v1`; `CM-C-0044.v1`/`.v2` Preserved Unbumped [`F02`])
+### Updated & New Versioned Claims (`CM-C-0003.v10`–`0103.v2` & `CM-C-0109.v1`–`0118.v1`; `CM-C-0044.v1` Preserved Unbumped)
 
 | Claim ID | Warrant / Confidence | Frontier | Proposition & Core Support / Strongest Rival |
 |---|---|---|---|
@@ -1328,7 +1328,7 @@ The `.v1` rows and the V01 reading keep their wording. Use the revised versions 
 | `CM-D-0050` | Dispute (`SUBJECTIVE_OWNERSHIP_CONFIRMED — PROPORTIONALITY_OPEN`) | `V14` (`i0082`–`i0083, i0087`–`i0093, i0102`–`i0105, i0181`–`i0182`) | Unilateral subjective ownership confirmed without legal title/killing (`CM-SD-0071`); guilt proportionality stays `SELF_REPORT` (`i0090`) confounded by scale & Octopus pin (`i0089`); `デンジ脊髄剣(せきずいけん)` (“Denji Spinal Cord Sword”) failure split to `CM-D-0058`. |
 | `CM-D-0052` | Dispute (`HELD SINGULAR AT 1/2,461 — OPEN`) | `V14` (`0/173` black outer margins) | `V12 / i0031` remains isolated at `1/2,461` story pp. |
 | `CM-D-0053` | Dispute (`OPEN — PARATEXT CLASH REPEATED`) | `V14` (`i0004` vs. `i0043` P4) | `i0004` repeats `両親` (“both parents”) while `V14` cites solely mother's flip phone (`CM-SD-0072`); father & Typhoon date stay `OPEN`. |
-| `CM-D-0054` | Dispute (`NARROWED — STILL OPEN`) | `V14` (`i0054`–`i0056`) | Haruka's surgical-cord confession rules Haruka out as a transforming Chainsaw actor; `CM-S-0144` identity & `V13 / i0150`–`i0153` montage timing (`F10`) stay `OPEN`. |
+| `CM-D-0054` | Dispute (`NARROWED — STILL OPEN`) | `V14` (`i0054`–`i0056`) | Haruka's surgical-cord confession (`SELF_REPORT`) and his helplessness (`i0056`) weigh strongly against Haruka as a transforming Chainsaw actor; `CM-S-0144` identity & `V13 / i0150`–`i0153` montage timing (`F10`) stay `OPEN`. |
 | `CM-D-0055` | Dispute (`IDENTITY_&_DENIAL_RESOLVED — AGENDA_OPEN`) | `V14` (`i0020, i0088, i0108` P6–`i0109` P1, `i0169`–`i0175`) | Identity resolved as `飢餓(きが)の悪魔(あくま)` (“Famine Devil”) / `キガちゃん` (“Kiga-chan”) & `V13 / i0156` denial explained by long separation (`i0108` P6); Kiga's macro agenda stays `OPEN`. |
 | `CM-D-0056` | Dispute (`CHEST_CORD_RESOLVED — SCAR_REACTION_EXPANDED_&_OPEN`) | `V14` (`i0054`–`i0056, i0094, i0102`–`i0142`) | Haruka's cord resolved as surgical fan implant (`i0054`); `0` shown verbal reaction to Yoru's scars widens across Haruka/club (`i0094`), Denji (`i0102`–`i0133`), & Nayuta (`i0134`–`i0142`), keeping scar perception `OPEN`. |
 | `CM-D-0058` | Dispute (`OPEN`) | `V14` (`missing evidence / rival mechanics`, `i0102`–`i0107, i0127`) | Cause of `4×` failed `デンジ脊髄剣(せきずいけん)` (“Denji Spinal Cord Sword”): (a) Denji's mild fondness (`ちょっと好(す)き` (“kinda like”), `i0127`) below subjective ownership threshold, (b) Yoru/Asa's own unconvinced ownership/host resistance, or (c) Denji's devil-heart physiology conferring immunity. |
