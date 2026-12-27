@@ -66,7 +66,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`the-apothecary-diaries`](characters/index/the-apothecary-diaries.md) | 8 |
 | [`the-idolmaster`](characters/index/the-idolmaster.md) | 38 |
 | [`three-days-of-happiness`](characters/index/three-days-of-happiness.md) | 5 |
-| [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 14 |
+| [`to-be-hero-x`](characters/index/to-be-hero-x.md) | 15 |
 | [`tokyo-7th-sisters`](characters/index/tokyo-7th-sisters.md) | 52 |
 | [`tomozaki`](characters/index/tomozaki.md) | 18 |
 | [`uma-musume`](characters/index/uma-musume.md) | 4 |
@@ -930,6 +930,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Wakaouji Rui](characters/index/tokyo-7th-sisters.md#wakaouji-rui) | Tokyo 7th Sisters game | `tokyo-7th-sisters:wakaouji-rui@game` | — |
 | [Wallet-wager veteran (Yorimichi 1)](characters/index/konosuba.md#yorimichi01-wallet-wager-veteran) | Original light-novel continuity, bounded character study | `konosuba:yorimichi01-wallet-wager-veteran@original-light-novel` | — |
 | [Walter von Schönkopf](characters/index/legend-of-the-galactic-heroes.md#walter-von-schonkopf) | Legend of the Galactic Heroes original novels | `legend-of-the-galactic-heroes:walter-von-schonkopf@original-novels` | — |
+| [Wang Nuonuo](characters/index/to-be-hero-x.md#wang-nuonuo) | To Be Hero X animated series | `to-be-hero-x:wang-nuonuo@animated-series` | ワン・ノノ; 王诺诺; Wáng Nuònuò |
 | [Wanibuchi Emoco](characters/index/tokyo-7th-sisters.md#wanibuchi-emoco) | Tokyo 7th Sisters game | `tokyo-7th-sisters:wanibuchi-emoco@game` | — |
 | [White-tiger mother](characters/index/konosuba.md#yorimichi02-white-tiger-mother) | Original light-novel continuity, bounded source-specific study | `konosuba:yorimichi02-white-tiger-mother@original-light-novel` | — |
 | [Wien Margarete](characters/index/love-live-superstar.md#wien-margarete) | Love Live! Superstar!! television anime | `love-live-superstar:wien-margarete@television-anime` | ウィーン・マルガレーテ |
