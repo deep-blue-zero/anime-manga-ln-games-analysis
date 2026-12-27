@@ -97,3 +97,82 @@ Frozen on 2026-12-26 before any page of the volume and before its chapter titles
 | HQ-F-0023 | Against Aoba Jōsai Oikawa's serve and setting, not the block, are the chief difficulty, and reception is the target | Their block or their knowledge of the quicks | Largely supported, i0098–i0103, i0134–i0135, i0146–i0157; the rival has a share, i0127–i0131 |
 | HQ-F-0024 | Someone compares Kageyama and Oikawa in how each serves his hitters | Only serves or temper are compared | Supported, i0174–i0180, i0185–i0186 |
 | HQ-F-0025 | Sugawara enters a match | He stays on the bench | Supported, i0187; he plays no ball in this volume |
+
+## Volume 07
+
+Arguments are in the [volume reading](../readings/HQ_COL_V07_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V07 unless marked V01 to V06.
+
+Evidence rows were checked against the image on 2026-12-26 (still image, enlarged where lettering was small). Quotations are EXACT_VERIFIED.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0143 | i0010 | OBSERVATION | Hinata tells Kageyama that nobody knows what he thinks if he is silent; Sugawara tells Sawamura the like | 4.1 |
+| HQ-E-0144 | i0013–i0015 | OBSERVATION, SELF_REPORT | Change of places; strong sides mostly aim at Sugawara's low block | 4.1 |
+| HQ-E-0145 | i0018–i0019, i0038 | OBSERVATION, SELF_REPORT | Advice to wait before the jump, applied twice; time off the court as nourishment | 4.1, 4.2 |
+| HQ-E-0146 | i0020–i0024 | OBSERVATION | Finger sign; the blockers miss the old words | 4.1 |
+| HQ-E-0147 | i0029–i0030, i0034–i0035, i0055–i0060 | OBSERVATION | Two claims, one claim, a rule beforehand | 4.2, 4.3 |
+| HQ-E-0148 | i0042–i0044, i0047, i0069–i0070 | INFERENCE by characters | Sugawara unknown, his attacks ordinary, later measured | 3.2 |
+| HQ-E-0149 | i0043–i0044, i0073–i0076, i0082–i0085 | SELF_REPORT | The two setters on rivalry, wish, purpose and the further step | 4.2, 4.4 |
+| HQ-E-0150 | i0050–i0052 | INFERENCE by a character | Ennoshita: good hitters manage with a poor toss; 100 per cent | 4.3 |
+| HQ-E-0151 | i0079, i0108 | OBSERVATION | Azumane asks for the ball after Hinata is blocked; asks for a higher toss | 4.4, 4.5 |
+| HQ-E-0152 | i0089, i0097–i0099 | OBSERVATION, SELF_REPORT | Silent sign; Kindaichi misses the word and the rhythm | 4.5 |
+| HQ-E-0153 | i0101, i0118 | INFERENCE by a character | Irihata: attention to his own side; number 11 used on purpose, as a question | 3.1, 4.5 |
+| HQ-E-0154 | i0109–i0116 | OBSERVATION, SELF_REPORT | Advice to talk, question, Tsukishima's two complaints, trial, new toss | 4.5 |
+| HQ-E-0155 | i0117–i0122 | OBSERVATION | Feints and hard hit; recalled words before the fourth toss | 4.5 |
+| HQ-E-0156 | i0130–i0137 | NARRATOR_PRESENTATION, OBSERVATION | Oikawa between two rivals, taken off, stopped, told of “six”; the prize | 4.6 |
+| HQ-E-0157 | i0141–i0145 | OBSERVATION, SELF_REPORT | Divided thought, shirt, block; Oikawa's analysis with “probably” | 4.6 |
+| HQ-E-0158 | i0152, i0155–i0157 | OBSERVATION | Aoba Jōsai watch the body; Watari sets while Iwaizumi calls | 4.7 |
+| HQ-E-0159 | i0161–i0163, i0167 | INFERENCE by characters | Ukai on recovery and real strength; Takeda on 120 per cent; Sugawara on the one step | 4.7, 4.8 |
+| HQ-E-0160 | i0170–i0177 | OBSERVATION | Three runs along the net: point, dig, point for Tanaka | 4.8 |
+| HQ-E-0161 | i0179–i0183 | OBSERVATION | Hinata's shout and captions, two blockers with him, Azumane's pipe | 4.8 |
+| HQ-E-0162 | i0184–i0185 | SELF_REPORT | Kageyama knew that the pipe was due and nearly tossed to Hinata; Matsukawa and Sugawara were deceived | 4.8 |
+
+Earlier pages reopened for these rows: V01 i0089; V02 i0151–i0152, i0166–i0167; V04 i0030; V05 i0122, image 204; V06 i0129, i0177.
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0011.v5 | Hinata was not told when he was the decoy in V02, accepted the role in V03 and offered himself for it in V06. In V07 the decoy works while he calls for the ball in earnest, and his own setter is nearly drawn. That he knew in advance to whom a ball would go is not shown | high for the page, moderate for “in earnest” | HQ-E-0123, 0131, 0161, 0162 | An agreed run: the attack is that of V05, image 204 | He plays a ball knowing that it goes to another |
+| HQ-C-0012.v6 | A hitter's wish counts in Kageyama's judgement of a toss. In V07 he asks two hitters and changes the toss for one of them on trial at 21–21, a set down. At the end the loudest call nearly takes the ball, and he keeps to another plan. Tone and command persist | high | HQ-E-0126, 0139, 0151, 0154, 0155, 0162 | He was told to ask; one trial is no habit | He stops asking, or a hitter's reasoned wish is ignored |
+| HQ-C-0014.v7 | Sugawara accepts Kageyama as first setter and seeks chances to play. He has played the end of one set and most of the next, is replaced by Ukai, judges that only Kageyama can take the further step, and is glad of “next time”. His work continues off court | high | HQ-E-0129, 0142, 0144 to 0149, 0154, 0159 | Vexation is admitted beside the acceptance | He claims the first place again, or gives up playing |
+| HQ-C-0031.v3 | Tosses that left hitters behind in middle school are hit at Karasuno once Kageyama fits them, but the fitting is no completed change. A hitter's own account now confirms that a toss was unwelcome and names two things: it is not constant, and it gives him orders. He does not mention speed | high for the words; that the toss prescribes a direction is Ukai's supposition | HQ-E-0139, 0141, 0150, 0154 | Taste of one hitter | Other hitters name another ground |
+| HQ-C-0032.v3 | A call for the ball informs both sides of the net. The spoken sign of V05 and V06 is given up, and its absence confuses twice. A later call in the old wording goes with a run that takes two blockers along, and does not get the ball | high for the cases, open for the reason of the last | HQ-E-0133, 0146, 0152, 0158, 0161 | The blockers follow the run, not the words | A blocker says what he heard or saw |
+| HQ-C-0035.v2 | Ukai, Oikawa and Ennoshita measure a setter by what he draws from his hitters, and Sugawara shares the idea without the number. For Oikawa it has a history in Iwaizumi's “six” and in the prize | high for the statements, moderate for the history | HQ-E-0130, 0150, 0156, 0149 | The step from “six” to the measure is inferred. That the measure is necessary, not sufficient: HQ-C-0040 | Oikawa or Iwaizumi gives another origin |
+| HQ-C-0036.v2 | Oikawa chooses some targets for their effect on others, Tanaka in V06; the serves of V07 go to gaps, short or to the line, where the spot explains itself | moderate, for some serves only | HQ-E-0135, 0147 | i0033 gives him a purpose beyond the point | A target chosen again for a person's state |
+| HQ-C-0038.v1 | In this work a place outside the court is also a source of knowledge that is used on it | high for Sugawara's statement and the cases, moderate as a generalization | HQ-E-0145, 0149, 0150; V04 i0051–i0052 | The effect is that of surprise, HQ-E-0148 | A watcher's knowledge that proves false or useless on court |
+| HQ-C-0039.v1 | The careers of Oikawa and Kageyama have the same elements: each tries to manage by himself, loses touch with his hitters, is taken off, and hears from teammates in the pause that the coach's decision opens | high for the likeness, moderate for a deliberate arrangement | HQ-E-0139, 0149, 0150, 0156; V06 i0177 | No character draws the comparison; fear in the one, haste in the other | A further account of either that gives a different cause |
+| HQ-C-0040.v1 | Karasuno's strength is reckoned in two steps by its own people: with everyone's strength drawn out they can properly fight a stronger opponent, and only the pair with its decoy can take them beyond | high as their view | HQ-E-0149, 0159, 0160, 0162 | The points come from width or from the opponents' fatigue | Karasuno overcome a stronger side without the pair, or fail with it at full effect |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0055 | HQ-C-0011 | REVISE: v4 to v5 | Old: offers himself as decoy. New: decoy while calling in earnest, with his own setter nearly drawn | HQ-E-0161, 0162 |
+| HQ-R-0056 | HQ-C-0012 | REVISE: v5 to v6 | Old: the wish decides at match point and lapses under pressure. New: he asks, and changes a toss on trial; asking is not obeying | HQ-E-0151, 0154, 0162 |
+| HQ-R-0057 | HQ-C-0014 | REVISE: v6 to v7 | Old: sent in, no ball played. New: played, replaced, still seeking | HQ-E-0149, 0159 |
+| HQ-R-0058 | HQ-C-0031 | REVISE: v2 to v3 | Old: opponents' diagnosis only. New: a hitter's own account, on another ground than speed | HQ-E-0154 |
+| HQ-R-0059 | HQ-C-0032 | REVISE: v2 to v3 | Old: concealed spoken sign, true about the run. New: sign given up; old wording without the old function | HQ-E-0152, 0161 |
+| HQ-R-0060 | HQ-C-0035 | REVISE: v1 to v2 | Old: Ukai and Oikawa. New: Ennoshita too, Sugawara in idea; a history for Oikawa | HQ-E-0150, 0156 |
+| HQ-R-0061 | HQ-C-0036 | REVISE: v1 to v2 | Old: targets for their effect on others. New: some serves only | HQ-E-0147 |
+| HQ-R-0062 | HQ-C-0002.v5, HQ-C-0003.v1, HQ-C-0005.v1, HQ-C-0007.v2, HQ-C-0008.v3, HQ-C-0010.v4, HQ-C-0013.v3, HQ-C-0017.v3, HQ-C-0018.v3, HQ-C-0021.v1, HQ-C-0022.v1, HQ-C-0026.v2, HQ-C-0028.v1, HQ-C-0033.v1, HQ-C-0034.v1, HQ-C-0037.v1 | PRESERVE | Unchanged. New cases: changed sign and rhythm for 0002; a set lost, no match, for 0008; Azumane asks after another's blocked ball, a neighbouring case for 0017 | i0040, i0079, i0097–i0099 |
+
+Propagation: HQ-CS-0052 to HQ-CS-0055, HQ-CS-0058, HQ-REL-0082 to HQ-REL-0088 and HQ-CD-0031 to HQ-CD-0035 follow the new wordings. HQ-DEP-0001: portraits of Kageyama and Sugawara are to be written from HQ-C-0012.v6 and HQ-C-0014.v7.
+
+### Disputes
+
+No new dispute. HQ-D-0001: i0076, i0141, i0151 and i0185 are added as lettering without a tail. HQ-D-0003: Kindaichi and Kunimi see Kageyama with a teammate (i0096) and say nothing of the refused toss. HQ-D-0005: for Hinata as partner, Sugawara's “you too are the strongest, with Hinata” (i0102–i0103). HQ-D-0002, HQ-D-0006 and HQ-D-0008: no new evidence.
+
+### Forecasts
+
+Frozen on 2026-12-26 before any page of the volume and before its chapter titles were seen. General prior familiarity limits the credit of all five. Graded by the principal and checked by the reviewer; not an independent held-out test.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0026 | The first set is lost, but the rate of points improves with Sugawara, for a reason in his knowledge or talk | He is merely calmer, or unknown | Supported, i0015–i0024, i0040: four of nine after eleven of thirty-one; the rival has a share, i0042–i0043 |
+| HQ-F-0027 | Kageyama names or is told something concrete on the bench and returns | He returns only because Sugawara tires or fails | Supported, i0043, i0051–i0052, i0082 |
+| HQ-F-0028 | A toss is fitted to a hitter after an exchange of words | He adjusts by watching alone | Supported, i0109–i0116; watching alone fails first |
+| HQ-F-0029 | The new sign misleads Aoba Jōsai before Oikawa adjusts | They read it at once, or it plays no part | Supported, i0022–i0024, i0097–i0099, i0152 |
+| HQ-F-0030 | Reception answers Oikawa's serve by formation, not by one player's effort | One receiver takes it alone | Supported, i0053–i0063; at i0139–i0140 one player's dig keeps the ball in play |

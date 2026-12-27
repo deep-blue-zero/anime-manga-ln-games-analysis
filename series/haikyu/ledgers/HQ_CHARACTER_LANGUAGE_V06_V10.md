@@ -90,3 +90,75 @@ Other ties: scoped no change. Kindaichi denies a grievance about Kageyama (i0120
 |---|---|---|---|---|
 | HQ-MC-0011 | Oikawa | Speech to team, friend, rival and coach; thought; play; evening | Family, school; view of his own defeats | NOT_ASSESSED for modelling |
 | HQ-MC-0012 | Tanaka | Speech, confession, play under pressure, jokes | Home, history | NOT_ASSESSED for modelling |
+
+## Volume 07
+
+Arguments are in the [volume reading](../readings/HQ_COL_V07_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V07 unless marked V01 to V06.
+
+### Identities
+
+No new subject row is needed.
+
+**Name records.** HQ-SUB-025: 松川一静, まつかわ いっせい (i0186), Matsukawa Issei; 花巻貴大, はなまき たかひろ (i0187), Hanamaki Takahiro; 渡親治, わたり しんじ (i0188), Watari Shinji. HQ-SUB-021: 国見英, くにみ あきら (i0189), Kunimi Akira. HQ-SUB-053: the name of Ushijima is printed again with its reading (i0130); nickname ウシワカ (Ushiwaka, i0135). Schools: 白鳥沢学園中等部, しらとりざわがくえん ちゅうとうぶ (i0130), Shiratorizawa Academy, middle school; 秋山小, あきやましょう (i0130), Akiyama Primary. All transliterations are the project's own.
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0052 | Kageyama | Asks hitters about his tosses, tries another toss for one, reads Oikawa's choice, resists the pull of Hinata's call, i0108–i0116, i0141–i0142, i0184 | First points after his return owe nothing to talk; agrees to a trial, not to a principle | CONDUCT; KNOWLEDGE | 3.1, 4.5, 4.6, 4.8 |
+| HQ-CS-0053 | Sugawara | Sets with voice, sign and observation; hands over with vexation and “we”; glad of “next time”; goes on advising, i0008–i0025, i0082–i0085, i0109, i0164 | Read by the opponents in the second set; nervous, i0090 | ROLE; REVEALED | 4.1, 4.4, 5.3 |
+| HQ-CS-0054 | Hinata | Waits in the block, carries messages between the setters, calls in earnest while two blockers go with him, i0018, i0038, i0179–i0181 | His feeling after the last point is not readable, i0185 | CONDUCT | 4.2, 4.8 |
+| HQ-CS-0055 | Tsukishima | States a wish with reasons, plays with an expectation, hits hard, i0113–i0122 | Withdraws from praise, i0015, i0050, i0123 | CONDUCT; REVEALED | 4.5, 5.4 |
+| HQ-CS-0056 | Azumane | Asks unprompted after Hinata has been blocked; a short word on the toss; the last point, i0079, i0108, i0182–i0184 | No call of his is shown before the last ball | CONTINUED | 4.4, 4.5, 4.8 |
+| HQ-CS-0057 | Ennoshita | Explains why good hitters do not complain, i0050–i0052 | Says that it is not really for him to say | first sustained evidence | 4.3 |
+| HQ-CS-0058 | Oikawa | Once near losing himself between Ushijima and Kageyama; brought to “six”; diagnoses his own blocked toss, i0129–i0137, i0144–i0145 | The step to his later measure of a setter is inferred | REVEALED | 4.6 |
+| HQ-CS-0059 | Iwaizumi | Stops the arm, argues, apologises for the blow; in the present trusts and denies it in jest, i0133–i0137, i0144 | Captions assigned to him by content | first sustained evidence | 4.6, 5.4 |
+| HQ-CS-0060 | Yamaguchi | Reads Tsukishima's pleasure; wants to get out of the warm-up zone, i0117, i0163 | First by the place of the balloon | REVEALED | 4.5, 4.7 |
+| HQ-CS-0061 | Ukai, Takeda | Ukai changes reception, declines to judge between hitter and setter, keeps a doubt to himself; Takeda answers it with 70 and 120 per cent, i0055, i0114, i0161–i0163 | None | CONTINUED | 4.3, 4.5, 4.7 |
+
+### Directed ties
+
+| ID | From → to | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0082 | Kageyama → Tsukishima | Reads his face in vain, asks him rudely, tries his wish, trusts that he has something in mind, praises him in four attempts | i0109–i0123 | 4.5 |
+| HQ-REL-0083 | Tsukishima → Kageyama (updates 0063) | Feels ordered about by the toss; wants it constant; surprised by the consent; follows his hand at the last block | i0113–i0115, i0141–i0142 | 4.5, 4.6 |
+| HQ-REL-0084 | Sugawara → Kageyama (updates 0072) | Rival and support: finds him reassuring, admits vexation, says “we're going to win”, advises talk | i0044, i0082–i0083, i0109 | 4.2, 4.4 |
+| HQ-REL-0085 | Kageyama → Sugawara | Asks him unasked; wants to play too; imitates him; supposes that their purpose is the same | i0043–i0044, i0074, i0088 | 4.2, 4.4, 5.2 |
+| HQ-REL-0086 | Kageyama → Azumane (updates 0069) | Asks after a point that has scored; sets him the last ball | i0108, i0182–i0184 | 4.5, 4.8 |
+| HQ-REL-0087 | Hinata → Kageyama (updates 0071) | Tells him that silence hides his thoughts; explains a high five; asks for the ball with all his might | i0010, i0096, i0179–i0180 | 4.1, 4.8 |
+| HQ-REL-0088 | Kageyama → Hinata (updates 0059) | Knows that the pipe is due and nearly tosses to him; thinks him the strongest decoy, by position of the lettering | i0184–i0185 | 4.8 |
+| HQ-REL-0089 | Ennoshita → Kageyama (updates 0057) | Explains Sugawara's work to him and asks a question instead of blaming | i0050–i0052 | 4.3 |
+| HQ-REL-0090 | Oikawa → Kageyama (updates 0074) | Feared him as a junior; now sees a king who is trying to become a decent one, is vexed and wants the next set | i0130–i0137, i0144–i0145 | 4.6 |
+| HQ-REL-0091 | Oikawa ↔ Iwaizumi (updates 0077) | A blow and an argument that brought relief; a trust that Kageyama can read | i0133–i0137, i0144 | 4.6 |
+| HQ-REL-0092 | Yamaguchi → Hinata | Holds him back and envies him | i0163 | 4.7 |
+| HQ-REL-0093 | Oikawa → Watari | Calls on him to set | i0155 | 4.7 |
+
+Other ties: scoped no change. Kindaichi and Kunimi see Kageyama clap hands with a teammate and remark on it (i0096), which adds to HQ-REL-0023.
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0065 | ちゃんと (“properly”) | Adequacy, in the mouths of Sugawara, Iwaizumi, Ennoshita, Ukai; beside it 一歩 (“one step”) for what goes beyond | i0019, i0025, i0042, i0052, i0083–i0085, i0161, i0167–i0168 | 6 |
+| HQ-L-0066 | 〝勝てよ〞 / 勝つぞ (“win, then” / “we're going to win”) | Sugawara thinks the one and says the other; the first is Ikejiri's, V05 i0122 | i0083, i0147 | 4.4 |
+| HQ-L-0067 | 持って来い / 持って行かれる (“bring it here” / “be carried off”) | Hinata's shout and Kageyama's word for the pull; the first is Oikawa's example of the old sign, V06 i0129 | i0179–i0180, i0184 | 4.8 |
+| HQ-L-0068 | 次 (“next”) | Ukai's technical remark, a happy word for Sugawara by Takeda's account | i0084 | 4.4 |
+| HQ-L-0069 | 出たい / ここに居たい (“want to be on” / “want to be here”) | Kageyama, Sugawara, Hinata, Yamaguchi | i0074–i0075, i0163, i0181 | 4.4, 4.7, 4.8 |
+| HQ-L-0070 | 庶民, 王様 (“commoner”, “king”) | Tsukishima of the toss; Oikawa of dictator king and decent king | i0113, i0145 | 4.5, 4.6 |
+| HQ-L-0071 | 〝6人〞 (“six”) | Iwaizumi against 〝俺が俺が〞 (“me, me”) | i0134–i0135 | 4.6 |
+| HQ-L-0072 | 100%, 70, 120% | Ennoshita of hitters; Takeda of a contest and of the decoy; extends HQ-L-0057 | i0052, i0085, i0162–i0163 | 4.3, 4.7 |
+| HQ-L-0073 | 真っ向 (“head-on”) | Of talk, and of the contest that Tsukishima is said to avoid | i0107, i0109, i0118 | 6 |
+| HQ-L-0074 | コイツ, そいつ, セッター, こいつら in ruby, extends HQ-L-0063 | Over the names of Hinata and Oikawa and over 仲間 (“comrades”) | i0010, i0075, i0129, i0154 | 6 |
+| HQ-L-0075 | いずい (“not sitting right”) | Dialect word used by Ukai, explained by a note | i0111, i0126 | 4.5 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0019 | Kageyama, Sugawara, Hinata | Break between sets, with water and teasing | Rivalry spoken of without a quarrel | i0042–i0045 |
+| HQ-O-0020 | Oikawa, Iwaizumi, Kageyama | Evening practice and prize-giving at middle school | The tie before high school | i0133–i0137 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0013 | Sugawara | Speech to every teammate, coach and rival setter; thought; play in an official match | Home, school, conduct after a lost match | NOT_ASSESSED for modelling |
+| HQ-MC-0014 | Tsukishima | Taunt, reasoned request, thought in play, reaction to praise | Reasons for his reserve; home | NOT_ASSESSED for modelling |

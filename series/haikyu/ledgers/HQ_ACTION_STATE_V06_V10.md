@@ -91,3 +91,72 @@ HQ-K-0031 is extended: the weapons known to Aoba Jōsai now include the sign tha
 | HQ-CD-0030 | What makes Tanaka's point? | His call and nerve; the cover of three others; his sight of the block, i0172 | Contributory; no single cause |
 
 HQ-CD-0020 is extended: the pair had a concealed sign for choosing between the quicks, which bears on their use since V05 and leaves the motive of the first round open. HQ-CD-0002: scoped no change.
+
+## Volume 07
+
+Arguments are in the [volume reading](../readings/HQ_COL_V07_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V07 unless marked V01 to V06.
+
+### Action movements
+
+Scores are Karasuno first.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0083 | i0008–i0015 | Sugawara restores the voices; Sawamura receives, Tanaka's hit is dug; Sugawara and Tsukishima change places, Tsukishima stops Iwaizumi | 12–20 | The change of places is shown only afterwards | 4.1 |
+| HQ-A-0084 | i0016–i0019 | Tsukishima's safe serve, a perfect reception, Matsukawa's quick; Hinata waits and blocks | 13–20 | Whether the weak serve was planned is Irihata's thought | 4.1 |
+| HQ-A-0085 | i0020–i0025 | Quick announced by Sugawara's fingers; Hinata hits behind him | 14–20 | None | 4.1 |
+| HQ-A-0086 | i0027–i0031 | Oikawa serves between Tanaka and Nishinoya, who both claim the ball; then short before Sugawara and Hinata | 15–22, 15–23 at last | None | 4.2 |
+| HQ-A-0087 | i0034–i0040 | Sawamura claims, Azumane yields; Hinata's weak direct ball; he then stops Kindaichi, and the ball flies out over the far end, untouched by Watari | 15–25, first set lost | That Watari does not touch it follows from picture and score | 4.2 |
+| HQ-A-0088 | i0053–i0063 | Two men receive; Sawamura digs Oikawa's first serve, Sugawara sets Tanaka | 3–2 | Caller at i0059 not fixed | 4.3 |
+| HQ-A-0089 | i0069–i0078 | Balls pass over Sugawara's block; Tanaka, then Hinata blocked | 14–13, 14–15, 15–17 | Points between not all drawn | 4.4 |
+| HQ-A-0090 | i0079–i0083 | Azumane asks for the ball and scores; Kageyama replaces Sugawara | 16–17 | Ukai's reason is not given | 4.4 |
+| HQ-A-0091 | i0094–i0099 | Kageyama's ace; loose ball, silent sign, freak quick | 17–17, 18–17 | None | 4.5 |
+| HQ-A-0092 | i0101–i0108 | Diagonal quick at 19–19; Hinata's serve on the tape; Azumane scores and asks for a higher toss | 20–19, 21–19 | None | 4.5 |
+| HQ-A-0093 | i0110–i0118 | Tsukishima's hit dug; time-out and talk; feint scores, the next is dug and Azumane scores | 21–21, 22–21, 23–21 | None | 4.5 |
+| HQ-A-0094 | i0118–i0122 | Matsukawa scores; third feint dug; Kageyama sets Tsukishima again, who hits hard | 23–22, 24–22 | Whether the feints were bait is not said | 4.5 |
+| HQ-A-0095 | i0125, i0138–i0143 | Oikawa's serve at 24–23, dug by Nishinoya straight back; Kageyama and Tsukishima stop Iwaizumi | 25–23, second set won | Ball at Kageyama's inner hand, Tsukishima's beside it | 4.6 |
+| HQ-A-0096 | i0148–i0157 | Even rallies; Watari sets Oikawa in the back row while Iwaizumi calls | 3–4, 8–9, 8–10 | None | 4.7 |
+| HQ-A-0097 | i0158–i0164 | Oikawa saves a ball above the net, Iwaizumi hits; Karasuno's time-out; Tsukishima's feint | 8–11, 11–13, 12–14 | None | 4.7 |
+| HQ-A-0098 | i0165–i0174 | Hinata comes in and runs the width of the net | 13–14 | None | 4.8 |
+| HQ-A-0099 | i0175–i0177 | Hanamaki scores; second run dug by Watari; third run draws Iwaizumi, Kageyama sets Tanaka | 13–15, 14–15 | None | 4.8 |
+| HQ-A-0100 | i0178–i0185 | Long rally; Tanaka blocked, Nishinoya saves; Hinata calls, two go with him, Azumane hits a pipe past Oikawa | 15–15, Aoba Jōsai's time-out | Whether Hinata expected the ball | 4.8 |
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0030 | i0008–i0185 | Same match and day as HQ-T-0027; end of the first set, second set, third set to 15–15 | High |
+| HQ-T-0031 | i0129–i0137 | Oikawa's third year at middle school, Kageyama's first: practice match, evening, tournament. Precedes HQ-T-0029 | High |
+| HQ-T-0032 | i0152 | Aoba Jōsai's talk before the third set, shown inside it | High |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0045 | The freak quick is announced by the setter's closed fist | Hinata, Kageyama, Sugawara | Aoba Jōsai suppose a change of sign and an author outside the court, and do not decipher it | i0089, i0097–i0101, i0152 |
+| HQ-K-0046 | Tsukishima wants a constant toss | Kageyama; Sugawara, Ukai, Takeda and players near by | Aoba Jōsai, so far as shown | i0112–i0115 |
+| HQ-K-0047 | Watari can set from behind the attack line (answers HQ-K-0044) | Aoba Jōsai; Karasuno since i0156 | That he was once a setter is Ukai's guess | i0154–i0157 |
+| HQ-K-0048 | Kageyama nearly tossed the last ball to Hinata | Kageyama | Others, so far as shown | i0184 |
+| HQ-K-0049 | What Iwaizumi said to Oikawa about “six” | Oikawa, Iwaizumi | Kageyama, who saw the arm stopped and was sent away | i0133–i0136 |
+
+HQ-K-0040 is closed: Kageyama heard of the new sign from Sugawara between the sets.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0027 | Karasuno, against Oikawa's serve | Two men receive and settle beforehand who takes the ball between them; the others only cover the short serve | Ukai | i0055–i0056 |
+| HQ-G-0028 | Match rules | A libero may not set overhand in front of the attack line for an attack; a break is a point on one's own serve | Shimada | i0071–i0072, i0157 |
+| HQ-G-0029 | Aoba Jōsai | Think and talk; watch Hinata's eyes instead of his words, and remember that he is a decoy | Mizoguchi; Matsukawa, Oikawa | i0152 |
+
+Bounded case, no claim: of the serves into a gap that are drawn, two equal claims fail (i0029–i0030), one claim with one withdrawal succeeds (i0034–i0035), and the rule settled beforehand holds at i0059–i0060. No counterexample found in i0029–i0185; the sample is small.
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0031 | Why do Karasuno recover after Sugawara's entry? | He is unknown (Ukai, i0043); experience and watching (i0015, i0019); voices and confidence (i0010, Ukai i0161) | Contributory |
+| HQ-CD-0032 | What makes the second set? | Reception by two; Kageyama's serve; new sign and changed rhythm; the toss changed for Tsukishima; the last block | Contributory; no single cause isolated |
+| HQ-CD-0033 | What changes Kageyama's conduct? | Hinata, Ennoshita, Sugawara, Azumane, Tsukishima, his own watching; Oikawa names Sugawara alone (i0144) | Contributory; Kageyama gives no account |
+| HQ-CD-0034 | Why do two blockers go with Hinata at i0181? | His run; his call; the wording of the old sign | Not separable on the page |
+| HQ-CD-0035 | Why does the ball go to Azumane at i0182? | A plan formed before the shout; the order to use the width | High for the plan, his own report |

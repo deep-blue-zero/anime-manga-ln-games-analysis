@@ -41,3 +41,26 @@ Witness HQ-WV-0006: identity VERIFIED, admission ADMITTED, all 195 images inspec
 | HQ-PG-0073 | i0192–i0195 | Colophon, spine and flaps with author's comment, inner cover | REVIEWED_MATERIAL | Paratext |
 
 Character profiles are editorial paratext. One duplicate (i0170); no exclusion or unreadable page, and no legibility debt.
+
+## Volume 07
+
+Arguments are in the [volume reading](../readings/HQ_COL_V07_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V07 unless marked V01 to V06.
+
+Witness HQ-WV-0007: identity VERIFIED, admission ADMITTED, all 193 images inspected on 2026-12-26 by three contexts, closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0074 | i0001–i0006 | Cover, notices, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 and i0006 NO_MATERIAL_ADDITION | i0002 repeats the statement on colouring |
+| HQ-PG-0075 | i0007–i0026 | Chapter 54 〝先輩〞の実力 (“What a ‘Senior’ Can Do”) | REVIEWED_MATERIAL | i0026 extra: two panels redrawn, because Tsukishima could not be on the bench while serving |
+| HQ-PG-0076 | i0027–i0046 | Chapter 55 〝俺のベスト〞と〝お前のベスト〞 (“‘My Best’ and ‘Your Best’”) | REVIEWED_MATERIAL | i0046 sketch strip |
+| HQ-PG-0077 | i0047–i0066 | Chapter 56 少数精鋭 (“A Chosen Few”) | REVIEWED_MATERIAL | i0066 extra: a drawing error corrected, with a rule on positions |
+| HQ-PG-0078 | i0067–i0086 | Chapter 57 〝ブレイク〞 (“‘Break’”) | REVIEWED_MATERIAL | i0067–i0068 readers' poll; i0086 sketch |
+| HQ-PG-0079 | i0087–i0106 | Chapter 58 通常運転・2 (“Normal Operation, 2”) | REVIEWED_MATERIAL | i0106 sketch |
+| HQ-PG-0080 | i0107–i0126 | Chapter 59 〝真っ向コミュニケーション〞 (“‘Head-on Communication’”) | REVIEWED_MATERIAL | i0126 extra on a dialect word |
+| HQ-PG-0081 | i0127–i0146 | Chapter 60 進化 (“Evolution”) | REVIEWED_MATERIAL; i0128 NO_MATERIAL_ADDITION | i0128 logo only; i0129–i0137 blue borders; i0146 sketch |
+| HQ-PG-0082 | i0147–i0166 | Chapter 61 チームの地力と小さなケモノ (“A Team's Real Strength and the Small Beast”) | REVIEWED_MATERIAL | i0166 sketch |
+| HQ-PG-0083 | i0167–i0185 | Chapter 62 コートの横幅めいっぱい (“The Full Width of the Court”) | REVIEWED_MATERIAL | i0170–i0171 one picture across both pages; story of the volume ends at i0185 |
+| HQ-PG-0084 | i0186–i0189 | Profiles of Matsukawa, Hanamaki, Watari and Kunimi | REVIEWED_MATERIAL | Paratext |
+| HQ-PG-0085 | i0190–i0193 | Colophon, flaps and spine with author's comment, inner cover | REVIEWED_MATERIAL | Paratext |
+
+Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.

@@ -53,3 +53,35 @@ Arguments are in the [volume reading](../readings/HQ_COL_V06_READING.md); sectio
 | HQ-VX-0039 | i0050, i0104–i0106, i0121, i0184 | HQ-VX-0027: pale circles along the path of a toss | Also for the toss that misses | no argument |
 
 No modality debt.
+
+## Volume 07
+
+Arguments are in the [volume reading](../readings/HQ_COL_V07_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V07 unless marked V01 to V06.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0033 | i0013→i0014, i0141→i0142, i0179→i0180, i0181→i0182 | The decisive act cut by a page turn | Reader placed with the side deceived in the first and the last | Serial habit (HQ-VF-0015) | 7 |
+| HQ-VF-0034 | i0015, i0018 | Cause shown after the result: change of places, advice on the jump | The opponents' surprise is shared | Result before cause occurs in earlier volumes too | 4.1 |
+| HQ-VF-0035 | i0074–i0076 | Two setters on facing pages, then two half faces with one sentence between | One wish in two people | Page leaves the sentence without an owner | 4.4 |
+| HQ-VF-0036 | i0170–i0171 | One run drawn as three figures across both pages | The picture has the width of which the chapter speaks | None | 4.8 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0022 | i0141 | Two kinds of type divide one train of thought between Tsukishima and Kageyama | No tail | 4.6 |
+| HQ-VR-0023 | i0074–i0076, i0151, i0163, i0185 | Wishes and phrases without balloon or tail; Yamaguchi's smaller than the setters' | HQ-D-0001 | 4.4, 4.7, 4.8 |
+| HQ-VR-0024 | i0059 | A call cut by the page edge, so that its speaker is not fixed | Sugawara likelier, not established | 4.3 |
+| HQ-VR-0025 | i0089, i0169 | Tail and remembered face decide the speaker: Hinata asks, Kageyama answers; Ukai's words, completed by Hinata | Both were first misread | 4.5, 4.8 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0022 | i0002, i0190 | Same statement on colouring as before | Pages not identified | 1, 7 |
+| HQ-VC-0023 | i0018, i0021, i0089, i0115 | Green and violet balloons for remembered speech | Publisher's colouring | 7 |
+| HQ-VC-0024 | i0102, i0110, i0116, i0121 | Dark grounds behind a toss or a feint | Extends HQ-VC-0021 | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0040 | i0129–i0137, i0152 | HQ-VX-0025 and HQ-VX-0037: blue borders for the past | None in black found among these pages | 7 |
+| HQ-VX-0041 | i0170–i0171 | Pictures of V02 i0151 and i0152 reprinted in Oikawa's memory | An opponent's memory, not Hinata's | 4.8 |
+| HQ-VX-0042 | i0145 | Crown and king of V06 i0177: now set down by a hand | Oikawa's image | 4.6 |
+
+No modality debt.
