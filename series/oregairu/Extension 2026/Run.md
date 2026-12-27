@@ -32,8 +32,8 @@ macrp_run:
   baseline_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
   publication_branch: series/oregairu
   pull_request: 1114
-  last_audited_head: 3f9a6aea67febbecf9cc93e6b66ba348df87da83
-  last_verified_checkpoint: 3f9a6aea67febbecf9cc93e6b66ba348df87da83
+  last_audited_head: 1941c234909b2ff29349c1c72d4592965b40dbe1
+  last_verified_checkpoint: 1941c234909b2ff29349c1c72d4592965b40dbe1
 ```
 
 ## Mandate, holds and eligibility
@@ -118,3 +118,15 @@ GitHub audit 52043022637 verified the late-volume tranche at `3f9a6aea67febbecf9
 [LEA26](LEA26.md) preserves the authenticity, dependency and request reviewer’s independent findings. SHA-256 of the submitted body is `0afd4f2b1876ba1639d11fce4d1285ccb81cfb4380a7459c2f48c8862a0396eb`. Its 15,879 inspected paragraph positions include 15,608 with text. Adding the identified windows to the previous union gives 28,006 of 64,751 positions including blanks and 27,494 of 63,374 with text. Thus 36,745 positions, 35,880 with text, are outside this union. This subtotal excludes P26, the coordinator's returns, mechanical matches and unrecorded or incomplete output. The two unusually long position lists in LEV26 and LEA26 were checked as addresses. They contain no source prose.
 
 The X26 sequence remains at A01. The independent historical A02 scan review has returned, with other A02 reviews still pending. Ledger dispositions, supplementary and downstream audit, synthesis, reconstruction, blind comparison and exact-head acceptance are open. Access to the main tests remains sealed.
+
+### Nine working ledgers
+
+GitHub audit 52044911956 passed the checkpoint and publication tranche at `1941c234909b2ff29349c1c72d4592965b40dbe1` with 609 tests. The derivative checks leave each original ledger in place.
+
+* [Voice](Voice.md) resolves the 40 LEV26 tests and provides returns for all 35 Japanese voice entries in its lookup table.
+* [Ledgers](Ledgers.md) resolves the 67 LEN26 challenges to four state and role ledgers. The cross-check with LEA26 preserves Iroha's direct initial answer and the difference between Hayama's inward admission of imposition and the origin of the spoken rebuke. The V05 report of Kawasaki's preparatory award supplies a later outcome for the open V02 lead.
+* [Tests of claims](TestsOfClaims.md) resolves all 82 LEA26 challenges to the other three thematic ledgers. The late V13 interlude remains unsigned for operational use after testing both the key and the cold fingers. The apparently settled V14 closure, advice about recruitment and preservation of choice through a pretext all require checks on what was actually said or permitted.
+
+The 189 decisions contain 80 major, 69 minor and one editorial change or qualification and 39 retained controls. These counts refer to tests, with overlapping causal defects both within and across reviews. All 192 explicit book, spine and paragraph ranges in these three decisions resolve structurally. Shorter references depend on the surrounding row and the independent source reports. Exact paragraph searches in V10.5 and V14.5 returned zero for the four spellings assessed under LEA26-80, a lexical observation only.
+
+A02 remains under critical review. Other downstream publications, everyday conduct, operational inputs, expansion and synthesis remain open. No rule has passed reconstruction acceptance. The sealed main comparison remains unopened.
