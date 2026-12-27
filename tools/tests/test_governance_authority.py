@@ -948,8 +948,13 @@ class PublicGovernanceInvariantTests(unittest.TestCase):
                 "authority_status": "GIT_PRIMARY",
             },
         )
+        # Housekeeping adds exactly this field for the material restart.
+        # Preserve the complete historical row check in either routing state.
+        youjo = series_by_id["youjo-senki"].copy()
+        if "project_initiation_gate" in youjo:
+            self.assertEqual(youjo.pop("project_initiation_gate"), "REQUIRED")
         self.assertEqual(
-            series_by_id["youjo-senki"],
+            youjo,
             {
                 "series_id": "youjo-senki",
                 "stable_slug": "youjo-senki",
@@ -991,6 +996,31 @@ class PublicGovernanceInvariantTests(unittest.TestCase):
                     )
                 else:
                     self.assertIsNone(row["canonical_entrypoint"])
+
+    def test_youjo_registry_allows_only_the_required_restart_marker(self) -> None:
+        registry = load_json(REPOSITORY_ROOT / "series/registry.json")
+        rows = list(registry["series"])
+        index = next(i for i, row in enumerate(rows) if row["series_id"] == "youjo-senki")
+        original = rows[index].copy()
+        original.pop("project_initiation_gate", None)
+        restarted = {**original, "project_initiation_gate": "REQUIRED"}
+        for row, expected in (
+            (original, True),
+            (restarted, True),
+            ({**original, "project_initiation_gate": None}, False),
+            ({**original, "project_initiation_gate": "OPTIONAL"}, False),
+            ({**restarted, "stable_slug": "other"}, False),
+            ({**restarted, "migration_scope": "other"}, False),
+            ({**restarted, "canonical_entrypoint": "series/README.md"}, False),
+            ({**restarted, "unexpected": True}, False),
+        ):
+            with self.subTest(row=row):
+                rows[index] = row
+                result = unittest.TestResult()
+                with mock.patch(__name__ + ".load_json", return_value={**registry, "series": rows}):
+                    type(self)("test_series_registry_is_unique_and_routes_fail_closed").run(result)
+                self.assertEqual(result.errors, [])
+                self.assertEqual(result.wasSuccessful(), expected, result.failures)
 
     def test_series_registry_reroute_keeps_fail_closed_checks(self) -> None:
         registry = load_json(REPOSITORY_ROOT / "series/registry.json")
