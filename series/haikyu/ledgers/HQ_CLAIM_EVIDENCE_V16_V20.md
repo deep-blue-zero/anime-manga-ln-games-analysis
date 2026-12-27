@@ -256,3 +256,82 @@ Frozen before the unit was opened (`freeze.md` of the principal, A to E). Prior 
 | HQ-F-0083 | Tsukishima gets a decisive ball against Ushijima or his team, prepared by observation over several rallies | The point falls to him by chance or to another blocker | Partly supported: Tendō's trick, i0080–i0082, and the forecast for Hinata, i0153; Ushijima he touches and does not stop |
 | HQ-F-0084 | The pair score early, and an answer to the quick is then found | The quick is not answered in this volume, or it is stopped from the first ball | Not supported in this order: dug, blocked twice, then it scores, i0025, i0044, i0055, i0064 |
 | HQ-F-0085 | On Shiratorizawa's side somebody other than Ushijima states a disagreement about setter or team | Shiratorizawa stay seen from outside only | Supported: i0110–i0111, i0143–i0144 |
+
+## Volume 19
+
+Arguments are in the [volume reading](../readings/HQ_COL_V19_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V19 unless marked V01 to V18.
+
+Evidence rows were checked against the image on 2026-12-27 (still image, enlarged where lettering was small). Quotations are EXACT_VERIFIED.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0424 | i0007, i0031–i0032 | SELF_REPORT | “No way I can beat Ushiwaka”; he only means to stop a few | 4.1 |
+| HQ-E-0425 | i0011–i0022 | OBSERVATION, EVALUATION by characters | The save, the back-row quick behind a feint, credit for a touch; four hitters, Sawamura scores | 4.1 |
+| HQ-E-0426 | i0023–i0030 | OBSERVATION, SELF_REPORT | Count for three, clean dig, free ball, the gap, the left hand; “I was waiting for it”, of a slip | 4.1 |
+| HQ-E-0427 | i0032–i0037 | INFERENCE by a character, OBSERVATION | Kageyama on the toss; “just one block”; the fist; Bokuto's sentence | 4.1 |
+| HQ-E-0428 | i0042–i0051 | EVALUATION and INFERENCE by characters | Five explanations of the stop; “just one point” | 4.2 |
+| HQ-E-0429 | i0052–i0054 | SELF_REPORT, OBSERVATION | Washijō's look, Tendō's comforts, Shirabu's refusal and slap | 4.2 |
+| HQ-E-0430 | i0060–i0066 | OBSERVATION in memory, SELF_REPORT | The bold setter, Kitagawa Daiichi, Ushijima; the question of a surplus of will; the choice of school | 4.3 |
+| HQ-E-0431 | i0067–i0068, i0070 | EVALUATION by characters | Washijō on Kageyama and on simplicity; Ukai on haste and Shirabu's return to his way | 4.3 |
+| HQ-E-0432 | i0072–i0077 | OBSERVATION, SELF_REPORT | Two balls out; “it's all right”; “the setter who stands out less than anyone” | 4.3 |
+| HQ-E-0433 | i0080–i0084 | SELF_REPORT, EVALUATION by characters | Nishinoya's claim; Ushijima's sentence to Hinata; the likeness misunderstood | 4.4 |
+| HQ-E-0434 | i0085–i0089, i0101–i0102 | EVALUATION by characters | Soft block; height above expectation; the advantage of numbers; the hint passed on | 4.4, 4.5 |
+| HQ-E-0435 | i0091–i0097 | SELF_REPORT, OBSERVATION | The plan for two blockers, the view, the dig, the sentence on three faces | 4.4 |
+| HQ-E-0436 | i0103–i0108 | OBSERVATION, EVALUATION by characters | Two points; Ushijima again; two coaches on Shirabu; two creeds of the block | 4.5 |
+| HQ-E-0437 | i0110–i0117 | OBSERVATION, EVALUATION by characters | Goshiki at the antenna; choice of training; three run and one is blocked; two coaches on strength | 4.5 |
+| HQ-E-0438 | i0120–i0124 | EVALUATION by characters | Kawanishi's way of blocking; “of one kind”; a contest of concepts | 4.6 |
+| HQ-E-0439 | i0125–i0137 | SELF_REPORT, OBSERVATION | One step back; its condition; Ennoshita; Azumane's save | 4.6 |
+| HQ-E-0440 | i0139–i0147 | OBSERVATION, EVALUATION by characters | Tanaka blocked, the defence called right; service point; Tsukishima over the low block | 4.7 |
+| HQ-E-0441 | i0148–i0155 | OBSERVATION, SELF_REPORT | The report of Ushijima's sentence; envy; the run-up; the block; the answer | 4.7 |
+| HQ-E-0442 | i0159–i0167 | OBSERVATION, EVALUATION by characters | 11–11; touched net; “the side will hold you”; a late jump; “nothing but jump” | 4.8 |
+| HQ-E-0443 | i0168–i0175 | OBSERVATION, SELF_REPORT | Tanaka holds Hinata; touch, run, Tanaka's point | 4.8 |
+| HQ-E-0444 | i0177–i0187 | OBSERVATION, EVALUATION by characters | Credit to Tanaka; the elder Ukai's thought; Kawanishi's marking; the one-handed set | 4.9 |
+| HQ-E-0445 | i0187–i0195 | OBSERVATION, SELF_REPORT | A question left out; Yamaguchi's serve; Tanaka's save; the delayed jump; the thought for Hinata | 4.9 |
+
+Earlier pages reopened for these rows and for the reading: V01 i0145; V02 i0183; V04 i0052; V05 i0040–i0041; V10 i0119, i0174–i0176; V12 i0138; V14 i0100–i0101, i0143; V17 i0100, i0111, i0135, i0170, i0177; V18 i0014–i0015, i0080–i0082, i0110, i0111, i0118, i0130, i0143–i0144, i0182. The other older locators in the wording of HQ-C-0057.v5 are taken over from v4.
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0057.v5 | Attack and block are disguised by what the other side expects. In the V15 match Matsukawa closes the cross-court side and leaves open the straight line on which a receiver waits (V15 i0116–i0117); Oikawa uses the expected hit by Kyōtani and a bad receive made on purpose (V15 i0149–i0150, i0163–i0165). Where the expectation is shared the disguise fails (V15 i0169–i0170). In V17 those who held the false expectation state it: with the first touch taken by Sugawara, Oikawa and Takinoue count Kageyama's attack out, and Kageyama scores on the second touch, without a plan being shown (V17 i0020–i0024, i0028). In V18 one delayed jump by Tendō beats Hinata, who jumps with him (V18 i0014–i0015), and the same trick fails against Tsukishima, who waits (V18 i0080–i0082). Waiting has its price: he is late when the ball goes elsewhere (V18 i0083–i0084, i0183). One glance of Kageyama's convinces Goshiki and warns Tendō, who thinks that so good a setter would not look so openly (V18 i0053–i0057). In V19 the same delayed jump beats Kawanishi, whom a teammate describes as one who mostly waits (V19 i0120, i0193–i0195). Waiting is a habit that a convincing feint can break; it gives no protection as such. Rival: ordinary speed, position and decoy runs. Test: Kawanishi or Tsukishima meets a second delayed jump and does not follow it, or a feint succeeds against a blocker who has been warned of it. | high for the expectations stated and for the cases, low as a rule for blockers who wait | HQ-E-0438, 0445 and the rows of v4 | Three cases; a teammate's description of Kawanishi is the only ground for calling him one who waits | Kawanishi or Tsukishima meets a second delayed jump and does not follow it, or a feint succeeds against a blocker who has been warned of it |
+| HQ-C-0059.v1 | In the match with Shiratorizawa Tsukishima gives the front row its count when three block (V18 i0118; V19 i0023, i0131), and once a plan for the block of two (V19 i0093, i0102); teammates and coach arrange themselves by it: Azumane follows the plan and thinks him the coming commander of the block (V19 i0105), and Ukai grounds the rear defence on the block with him at its centre (V19 i0133). Others also block without him (V19 i0110, i0172). Rival: he carries out a system that is the coach's. Test: in a later match the count or the plan is given by another blocker while he is at the net, or a proposal of his is refused. | high for the cases, low to moderate beyond this match | HQ-E-0426, 0435, 0436, 0439; V18: HQ-E-0415, 0417 | The coach's system carried out by the middle blocker | Another blocker gives the count or the plan while he is at the net, or a proposal of his is refused, in a later match |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0255 | HQ-C-0057.v4 to v5 | REVISE | Old test: a blocker who waits is beaten by a delayed jump. Met by Kawanishi at i0193–i0195. New: the case and its meaning added; new test. Limits: that he mostly waits is Tendō's description, which adds guesses and jumps by decision, i0120; at i0180–i0181 he decides beforehand. The gap of i0028 is not counted as a case, because only Tendō calls it a trap | HQ-E-0438, 0444, 0445; against a wider rule: 0428 |
+| HQ-R-0256 | HQ-C-0059.v1, reopening HQ-R-0254 | ENTER, NARROW | Refused in V18 for want of cases. Since then a count in the second and in the fourth set, a plan accepted by Azumane, and a rear defence grounded on his block. Unfavourable: he passes on Ukai's teaching, i0102; Ukai orders the support for Hinata, i0163; others block without him, i0110, i0172 | HQ-E-0426, 0435, 0436, 0439 |
+| HQ-R-0257 | HQ-C-0038.v4 | PRESERVE | Unfavourable: the step back does its work and the rally is lost, i0132–i0141. Favourable: the support leads to a point, i0163, i0171–i0175. Neither decides the match | HQ-E-0439, 0440, 0443 |
+| HQ-R-0258 | HQ-C-0040.v9 | PRESERVE | Near to the test: the fast back-row hit scores while Tsukishima jumps too, i0014–i0015; two others are not drawn running. Several runners without Hinata: a point, i0021–i0022, and a block, i0115–i0116 | HQ-E-0425, 0437 |
+| HQ-R-0259 | HQ-C-0047.v6 | PRESERVE | Scores at i0164, i0167, i0179 and i0186; no line is named that a block means to forbid | HQ-E-0442, 0444 |
+| HQ-R-0260 | HQ-C-0045.v3 | PRESERVE | Unfavourable: the fist and Bokuto's sentence, i0034–i0037, and the thought of i0195 come nearer to a motive. Favourable: he gives no reason; an aim, i0032, and “just one point”, i0051. The lie is not named, i0047 | HQ-E-0424, 0427, 0428, 0445 |
+| HQ-R-0261 | HQ-C-0008.v8 | PRESERVE | Unfavourable for the likeness of other teams: Shirabu punishes himself, i0053; Goshiki is scolded, i0105. At Karasuno “it's all right”, i0073; scolding and “never mind” together, i0163. No error costs the match | HQ-E-0429, 0432, 0442 |
+| HQ-R-0262 | HQ-C-0010.v10, HQ-C-0012.v12, HQ-C-0014.v12 | PRESERVE | No word of trust. Kageyama grants Tsukishima's wish after asking whether he can do it, i0188. Sugawara is not shown on the court | HQ-E-0445 |
+| HQ-R-0263 | HQ-C-0018.v8 | PRESERVE | Unfavourable: joy at a block and at a touch, i0155, i0173, and a run as a lure for Tanaka's point, i0174–i0175. No hit that he expects to win is given up | HQ-E-0441, 0443 |
+| HQ-R-0264 | HQ-C-0032.v5 | PRESERVE | No unfavourable case was found. Favourable: Tendō's call accompanies a lure, i0171; arrangements in a low voice, i0089, i0188. The line at i0182 is a thought and no call | HQ-E-0434, 0443, 0445 |
+| HQ-R-0265 | HQ-C-0035.v9 | PRESERVE | New case, unfavourable for a common measure: Shirabu wants to stand out least, i0077; he came to it by a question, i0065, and by giving up a bold manner, i0066; the ace's best form is part of it, i0074. Ukai and Washijō read the same toss as stubbornness and as self-assertion, i0107. Limit: one volume and one memory; V18 i0143–i0144 | HQ-E-0430, 0432, 0436 |
+| HQ-R-0266 | HQ-C-0058.v1, HQ-C-0056.v3, HQ-C-0052.v2 | PRESERVE | Neighbouring: Nishinoya claims from a limit the only equal place, i0081; Hinata's unfinished block is held up by others, but the attempt is his own, i0150–i0163; Shiratorizawa's height exceeds Ukai's expectation, i0086 | HQ-E-0433, 0434, 0441 |
+| HQ-R-0267 | HQ-C-0033.v1, HQ-C-0039.v2, HQ-C-0041.v2, HQ-C-0043.v2, HQ-C-0048.v2, HQ-C-0054.v1 | PRESERVE | No test is touched | None |
+| HQ-R-0268 | Two proposals of the draft: Shirabu's effacement is chosen and wilful; Hinata's block needs a run-up and a neighbour | NOT ENTERED | First: one memory; kept with HQ-C-0035. Second: one stretch of one set, and it repeats what Ukai says; question for V20 | HQ-E-0430, 0442, 0443 |
+
+Propagation: the root view uses the new version and the new claim. HQ-DEP-0009 names neither HQ-C-0057 nor HQ-C-0059, so its trigger is not met.
+
+### Disputes
+
+HQ-D-0001: new cases, HQ-VR-0075. HQ-D-0005: Hinata is used without the ball and asserts himself by it, i0173–i0175; Kageyama's one-handed set trusts him to be there, i0186, without a word; open. The others: no new evidence.
+
+### Forecasts
+
+Frozen before the unit was opened (`freeze.md` of the principal, A to E). Prior familiarity makes their credit small. The rival to the whole, that Ushijima's power and height decide the later sets and the reading of the block wins comments only, holds for the third set, fails for the second and is open for the fourth.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0086 | Karasuno win the second set, and the match is not finished within the volume | The set is lost, or the match is decided in the volume | Supported: 31–29, i0040; 23–21 in the unfinished fourth set |
+| HQ-F-0087 | Tsukishima stops a spike of Ushijima's, and the page prepares it by a toss of Shirabu's that he has read | Only touches continue, or another blocker makes the stop, or it comes by chance | Supported for the toss and its reading, i0026–i0032; not for the gap |
+| HQ-F-0088 | Something is said by or about Tsukishima that bears on why he plays | He gives tactics only | Partly supported: i0036–i0037, i0043, i0048; he himself gives no reason |
+| HQ-F-0089 | A lapse of Shirabu's or a dispute about the use of Ushijima matters for a point | Shirabu stays safe; points turn on Ushijima, serves and Tendō | Supported: i0026–i0032, i0044, i0052–i0053 |
+| HQ-F-0090 | Fatigue or length is named as a cause of a play failing | Length stays without effect | Not supported: haste is named, i0070, i0080; tiredness only as a warning or an expectation, i0101, i0160, i0178, i0188 |

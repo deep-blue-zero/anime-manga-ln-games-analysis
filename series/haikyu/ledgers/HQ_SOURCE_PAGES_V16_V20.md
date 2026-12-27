@@ -100,3 +100,36 @@ Witness HQ-WV-0018: identity VERIFIED, admission ADMITTED, all 197 images inspec
 | HQ-PG-0232 | i0195–i0197 | Spine and flaps with a sketch and the author's text; book body | NO_MATERIAL_ADDITION | Paratext |
 
 Profiles, sketches, comic and extra are editorial paratext or comic supplements and carry no claim. No duplicate, exclusion or unreadable page, and no legibility debt. HQ-SG-002 is unchanged: i0002 and i0193 repeat the statement on colouring and name no page.
+
+## Volume 19
+
+Arguments are in the [volume reading](../readings/HQ_COL_V19_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V19 unless marked V01 to V18.
+
+Witness HQ-WV-0019: identity VERIFIED, admission ADMITTED, all 205 images inspected on 2026-12-27 by the principal, the reviewer and the specialist, as 103 composites; the specialist did not open the first of them, which holds the cover. Closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0233 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 NO_MATERIAL_ADDITION | Cover: Tsukishima before a scrap yard; i0002 repeats the statement on colouring |
+| HQ-PG-0234 | i0007–i0037 | Chapter 163 「月の輪」 (“The Ring of the Moon”), with a painting over two pages | REVIEWED_MATERIAL | i0010 blank but for the logo; the title is also that of the volume |
+| HQ-PG-0235 | i0038 | Sketch of Bokuto | NO_MATERIAL_ADDITION | Editorial paratext |
+| HQ-PG-0236 | i0039–i0057 | Chapter 164 「たかが1点」 (“Just One Point”) | REVIEWED_MATERIAL | None |
+| HQ-PG-0237 | i0058 | Sketch of Akiteru | NO_MATERIAL_ADDITION | Editorial paratext |
+| HQ-PG-0238 | i0059–i0077 | Chapter 165 「一貫」 (“Consistency”) | REVIEWED_MATERIAL | None |
+| HQ-PG-0239 | i0078 | Sketch of Oikawa and Iwaizumi | NO_MATERIAL_ADDITION | Editorial paratext |
+| HQ-PG-0240 | i0079–i0097 | Chapter 166 「守護神と月明かり」 (“The Guardian Deity and the Moonlight”) | REVIEWED_MATERIAL | None |
+| HQ-PG-0241 | i0098 | Sketch on Goshiki's serve | NO_MATERIAL_ADDITION | Editorial paratext |
+| HQ-PG-0242 | i0099–i0117 | Chapter 167 「個vs数」 (“The Individual versus Number”) | REVIEWED_MATERIAL | i0100 blank but for the logo |
+| HQ-PG-0243 | i0118 | Profile of Kawanishi | REVIEWED_MATERIAL | Editorial paratext; full name and height |
+| HQ-PG-0244 | i0119–i0135 | Chapter 168 「NOTミラクル」 (“Not a Miracle”) | REVIEWED_MATERIAL | NOT has the ruby ノット |
+| HQ-PG-0245 | i0136 | Sketch on Tsukishima's clicking tongue | NO_MATERIAL_ADDITION | Editorial paratext |
+| HQ-PG-0246 | i0137–i0155 | Chapter 169 「義翼」 (“Artificial Wings”) | REVIEWED_MATERIAL | None |
+| HQ-PG-0247 | i0156 | Sketch on Goshiki's name | NO_MATERIAL_ADDITION | Editorial paratext |
+| HQ-PG-0248 | i0157–i0175 | Chapter 170 「アイデンティティ」 (“Identity”) | REVIEWED_MATERIAL | i0158 blank but for the logo |
+| HQ-PG-0249 | i0176 | Sketch of Saeko and Yachi | NO_MATERIAL_ADDITION | Editorial paratext |
+| HQ-PG-0250 | i0177–i0195 | Chapter 171 「どいつもこいつも負けずぎらい」 (“Every One of Them Hates to Lose”) | REVIEWED_MATERIAL | Last chapter |
+| HQ-PG-0251 | i0196–i0197 | Results of a readers' contest for school slogans | REVIEWED_MATERIAL | Editorial paratext, dated to a magazine issue of 2015 |
+| HQ-PG-0252 | i0198–i0199 | Extra 「番外編」 (“Extra Chapter”), in Fukurōdani's club room | REVIEWED_MATERIAL | Kept apart from the main story |
+| HQ-PG-0253 | i0200–i0202 | Credits, colophon, logo | REVIEWED_MATERIAL for the publication data; otherwise NO_MATERIAL_ADDITION | i0201: 2015 and 2022 |
+| HQ-PG-0254 | i0203–i0205 | Spine and flaps with a sketch and the author's text; book body | NO_MATERIAL_ADDITION | Paratext |
+
+The profile, sketches, contest pages and extra are editorial paratext or comic supplements and carry no claim. No duplicate, exclusion or unreadable page, and no legibility debt. HQ-SG-002 is unchanged: i0002 and i0201 repeat the statement on colouring and name no page.

@@ -234,3 +234,75 @@ Scores are Karasuno first.
 | HQ-CD-0087 | Would the dump at 23–24 have been playable without Tsukishima's touch? | He thinks so, Nishinoya denies it | Not decided, i0143, i0147 |
 | HQ-CD-0088 | Why is the block late at 26–25? | Hinata's feint drew Tendō and the eyes; the toss was fast because Kageyama feared Tendō | Both contribute, i0161–i0164 |
 | HQ-CD-0089 | Why does Ushijima score none of the twelve points after 22–22? | The block; Semi's admonition; rotation | Not separated by the page, section 8 |
+
+## Volume 19
+
+Arguments are in the [volume reading](../readings/HQ_COL_V19_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V19 unless marked V01 to V18.
+
+### Action movements
+
+Scores are Karasuno first.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0292 | i0011–i0015 | Hinata saves the ball beyond the boards; Kageyama sends it over and Kawanishi punches it back; Azumane digs; Tsukishima feigns, Hinata hits from the back row | 29–28 | None | 4.1 |
+| HQ-A-0293 | i0017–i0022 | Hinata's awkward serve, Ushijima through three blockers; Azumane is blocked, Tanaka saves, four hitters run, Sawamura scores | 29–29, 30–29 | None | 4.1 |
+| HQ-A-0294 | i0023–i0033 | Nishinoya digs Ushijima behind a block of three; a free ball for Shirabu; Ushijima hits into the gap between two blockers and Tsukishima's left hand stops the ball | 31–29, set to Karasuno (i0040) | Whether the gap was left on purpose | 4.1, 4.2 |
+| HQ-A-0295 | i0057–i0067 | Third set from 15–20; Tendō past Hinata; a ball between three hands at the net | 15–20, 16–21, 18–22 | The set before 15–20; the last contact at i0067 | 4.2, 4.3 |
+| HQ-A-0296 | i0069–i0077 | Goshiki; Azumane past Ushijima; Yamaguchi's serve out; Goshiki out, left by Tanaka; Ushijima past two blockers off Nishinoya | 18–23, 19–23, 19–24, 20–24, 20–25; set to Shiratorizawa | Second blocker at i0077 | 4.3 |
+| HQ-A-0297 | i0088–i0104 | Goshiki's serve out; Azumane and Tsukishima close the cross-court side, Nishinoya digs Ushijima, Kageyama wins the ball at the net, Azumane scores | 1–0, 2–0 | How much the altered block did | 4.4, 4.5 |
+| HQ-A-0298 | i0106–i0112 | Ushijima past the same two; Tendō's quick; Ōhira from above the block; Goshiki between block and antenna | 2–1, 3–2, 4–3, 4–4 | How 2–1 becomes 3–1 | 4.5 |
+| HQ-A-0299 | i0114–i0117 | Kawanishi scores; Sawamura digs Ushijima; three run, Kawanishi stops Azumane alone | 7–7, 7–8 | Points between 4–4 and 7–7 | 4.5 |
+| HQ-A-0300 | i0124–i0129 | Tsukishima's quick; Ushijima cuts in and hits between Azumane and Tsukishima; Azumane | 8–8, 8–9, 9–9 | None | 4.6 |
+| HQ-A-0301 | i0130–i0141 | Ushijima off Tanaka's arm; Azumane, placed one step farther back, saves; Tanaka has to hit a high ball from behind and Tendō blocks him | 9–10 | None | 4.6, 4.7 |
+| HQ-A-0302 | i0144–i0147 | Ushijima's service point; Sawamura gets up the next, one hand near the net, Tsukishima over the low part of the block | 9–11, 10–11 | None | 4.7 |
+| HQ-A-0303 | i0149–i0159 | Tsukishima's serve between two men; high ball to Ōhira; Hinata runs up along the net and stops it | 11–11 | None | 4.7 |
+| HQ-A-0304 | i0162–i0167 | Hinata touches the net; scores between two; Tendō's quick; a late jump, a duel at the net, Hinata's point | 11–12, 12–12, 12–13 | No score is printed from there to 17–17; hitters at i0162 and i0166 | 4.8 |
+| HQ-A-0305 | i0168–i0175 | Tanaka scores; long rally: Hinata, held by Tanaka, touches Ushijima's hit, Azumane plays it up, Hinata runs, Tanaka scores | 17–17, 19–18 | Hitter at i0168 | 4.8 |
+| HQ-A-0306 | i0179–i0183 | Ōhira; Hinata; a ball out; Kageyama digs Goshiki's straight, Azumane scores | 19–19, 20–19, 20–20, 21–20 | Whether the ball at 20–20 is a serve | 4.9 |
+| HQ-A-0307 | i0184–i0187 | Kawanishi scores; Semi serves for Shirabu; Kageyama's one-handed set, Hinata's quick | 21–21, 22–21 | None | 4.9 |
+| HQ-A-0308 | i0188–i0195 | Yamaguchi serves on Ōhira beside Ushijima, who has to play the second ball; Goshiki off the block, Tanaka saves; Tsukishima delays his jump and beats Kawanishi | 23–21; set open | Whose hand Goshiki's hit touches | 4.9 |
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0085 | i0007, i0031–i0032 | The evening before the final, begun in the first scene and completed after the stop | High |
+| HQ-T-0086 | i0060–i0066 | Shirabu at Toyokuro middle school, in his second year by the caption, and the decision that followed | High |
+| HQ-T-0087 | i0068, i0093–i0094, i0101–i0102, i0132–i0133 | Talks in the pauses before the third and fourth sets, told during later rallies | High that they come before those rallies; the exact moment of i0101–i0102 is not given |
+| HQ-T-0088 | i0125 | An old match of Karasuno with a dark-haired number 12 | High that it is earlier; the player is most probably Ukai |
+| HQ-T-0089 | i0011–i0195 | The final on 27 October from 28–28 in the second set to 23–21 in the fourth, without a break | High |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0127 | On the evening before the final Tsukishima meant to stop a few of Ushijima's hits | Yamaguchi, the reader | The others | i0007, i0031–i0032 |
+| HQ-K-0128 | The gap at the stop was left on purpose | Supposed by Tendō, in thought | His team are not shown to hear it; Karasuno do not say it; Tsukishima is not asked | i0028, i0046 |
+| HQ-K-0129 | Kageyama thinks that the toss was low and close, and that Tsukishima may have waited for it | Kageyama, the reader | He says nothing of it to Tsukishima | i0032–i0033, i0041 |
+| HQ-K-0130 | Why Shirabu came to Shiratorizawa: to set for Ushijima, from admiration and by reasoning | The reader; in part the friend in the stand | His team and his coaches are not shown to know | i0062–i0066 |
+| HQ-K-0131 | The block at i0092–i0097 was altered for Nishinoya's view | Tsukishima, Azumane | Nishinoya is not shown to know | i0093–i0097 |
+| HQ-K-0132 | The defence at back centre stands one step back | Karasuno | Shiratorizawa are not shown to name it | i0126, i0132–i0134 |
+| HQ-K-0133 | Ushijima's sentence to Hinata in its mild wording | Hinata, Ushijima, Tendō | Yamaguchi and Sugawara know a harsher version | i0083, i0148–i0149 |
+| HQ-K-0134 | The delayed jump was planned | Tsukishima, Kageyama | Shiratorizawa; Hinata does not know of the thought addressed to him | i0188, i0193–i0195 |
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0087 | Karasuno, block of two against Ushijima | When he comes in early from the right, close the cross-court side a little more, so that the libero sees the ball | Tsukishima's proposal, accepted by Azumane | i0093–i0094 |
+| HQ-G-0088 | Karasuno, rear defence | Back centre one step back when Ushijima has at least two blockers before him | Ukai; the model is Ennoshita's position (V14 i0100–i0101) | i0126, i0132–i0133 |
+| HQ-G-0089 | Karasuno, block of Hinata | Be in time and in line first; for the time being he may drift sideways, and the neighbour holds him | Ukai, through Nishinoya | i0163–i0164 |
+| HQ-G-0090 | Karasuno | Create the advantage of numbers in attack and defence | Ukai | i0101–i0102 |
+| HQ-G-0091 | Shiratorizawa | Simplicity is their strength; no setter who asserts himself is wanted | Washijō | i0067–i0068 |
+| HQ-G-0092 | Net and antenna | The ball has to pass inside the antenna, and nobody may touch it | Shimada to Saeko | i0112 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0090 | Why is Ushijima stopped at 30–29? | Low toss (Kageyama, Akiteru); strain on the setter (Ukai); a way left open (Tendō); pressure by Nishinoya and the quick attack (Tsukishima); pure concentration (Yachi) | Compatible; the purpose of the gap is open, i0028–i0048 |
+| HQ-CD-0091 | Why does the dig at 1–0 succeed? | The altered block (Tsukishima's plan); practice against the left hand (Azumane, Sawamura); Nishinoya's skill, as at i0024 | Not separated by the page, i0024, i0082, i0091–i0097 |
+| HQ-CD-0092 | Why does Kawanishi stop Azumane? | Sawamura was still on the floor and one side could be left out (Takinoue); reading with an occasional guess (Tendō) | Compatible, i0115–i0120 |
+| HQ-CD-0093 | Why does Hinata's block come into being? | Envy of the tall and Ushijima's sentence; the rule of the run-up from Ennoshita; Tanaka's support for the later one | Each shown for one part, i0083, i0150–i0155, i0162–i0172 |
+| HQ-CD-0094 | Why does Tsukishima score at 22–21? | Yamaguchi's serve, Ushijima on the second ball, Tanaka's save, Kageyama's toss, the feigned jump | All drawn, i0188–i0195 |

@@ -151,3 +151,45 @@ All other outcomes are unchanged. For Tsukishima (HQ-RG-0040, QUALIFIED_PENDING)
 ### Dependencies
 
 HQ-DEP-0009 stays OPEN: of the claims that it names none has a new version, and HQ-C-0057.v4 is not among them. No new dependency.
+
+## Volume 19
+
+Arguments are in the [volume reading](../readings/HQ_COL_V19_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V19 unless marked V01 to V18.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0019 | HQ-COL-V19 / HQ-WV-0019 | 2026-12-27 | ACCEPTED |
+
+### Record of transaction 0019
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V18 (`HQ-TX-0018`) and checkpoint 03. Exit: end of V19, i0195 for the main story, i0199 for the extra and i0205 for the volume. Chapters 163 to 171, one profile (i0118), results of a readers' contest (i0196–i0197) and an extra (i0198–i0199) |
+| Principal | 205/205 page images as 103 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. After the review the story pages were opened again. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V16_V20.md) |
+| Collective-action specialist | All composites from i0002 to i0205, the cover i0001 not; the match pages i0008–i0195 twice; enlargements of i0115, i0133, i0146, i0151, i0162, i0166, i0172 and i0192. Earlier pages: V14 i0100–i0101, i0142–i0143, i0146–i0147. Searched the accepted reading and the ledger rows of V14. Did not open the other participants' folders |
+| Critical reviewer | All 205 images in stage 1, 117 of them enlarged; then the draft, the action check, the freeze and the specialist packet. Sample of twenty passages fixed beforehand: 19 right, one wrong (i0012). All 51 rows marked as changed in the action check compared with the pages: 43 right, five wrong or unsupported, three in need of a smaller correction. Earlier pages opened: V10 i0174–i0177; V14 i0100–i0101, i0142–i0143; V17 i0100–i0101; V18 i0110, i0144. Disclosed slip: for the format, the reviewer listed the reviewer's folder of V18 and read the first 2,500 characters of its observations |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, seven major and 19 minor findings; all major ones were settled on reopened pages and accepted. M1, that the gap at i0028 was left on purpose is told only as Tendō's inference, and “I was waiting for it” refers to the slip. M2, the quick ball at i0107 is Tendō's. M3, the table of Ushijima's hits keeps the outcomes only (one stopped, six kept in play, four scored); the division into agreed and not agreed is given up, and section 8 says why. M4, the main account is limited to the talk about credit and the arrangements that are told. M5, the straight at i0182 is a thought and is not used for HQ-C-0032. M6, the posture at the dig stays open and the clean dig without an altered block (i0024) stands beside it. M7, each score names its side. The minor findings are accepted; the proposed cuts were followed in part. Specialist: section 10 of the reading. Two points of the packet were not followed: Shimada as the speaker at i0120 (it is Takinoue) and Azumane as the speaker of the second balloon at i0082 (the tail points to Sawamura) |
+| New claims | HQ-C-0059.v1, in a narrow form (HQ-R-0256). Two further proposals of the draft are not entered (HQ-R-0268) |
+| Corrected after the review | Not contained in the draft that the reviewer read: sections 3, 8, 9 and 10 as rewritten and section 11 in part; the paragraphs of section 4 changed for M1, M2, M5 and M6; the balance of Hinata's blocks (4.8); Ukai's wish that Ushijima hit as often as possible (i0126); the envy at i0154; the wording of HQ-C-0057.v5 and HQ-C-0059.v1; and five paragraphs corrected in the paragraph check: i0008–i0009, i0068, i0125, i0198 and the row on Kawanishi in 5.1 |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | ACCEPT_WITH_LISTED_FIXES, 2026-12-27. The reviewer upheld the settlement of all seven major findings, HQ-C-0057.v5, HQ-C-0059.v1, HQ-RG-0075, the exit state and the late text except where a fix is listed. Twenty-five further passages, fixed in writing before their pages were reopened, were all right; two of them were compared with views from the end of stage 2. Eight fixes of wording or locator, none changing an event, a score or the text of a claim, were entered the same day; the three in the reading (i0152–i0153, i0147 with i0154, i0046) were first rechecked on the page by the principal. In the first of them the locator stays i0152–i0153, because the face is on i0152 and the words are on i0153. Two proposals of wording and six of eight optional cuts were followed; the paragraph on coloured balloons stays as the only account of colour in section 7, and the one on prepared plays that fail stays as the counterevidence of section 8. The reviewer asked for no second review |
+| Outputs | The reading 1.0; the Volume 19 rows of the six partitions for V16 to V20; current views of the six root registers |
+| Retrieval check | Before the review the draft was compared with the pages in 97 lines: 46 right, 51 changed or added. After it 72 paragraphs and tables of sections 4 to 7 were compared with the pages open: 67 agree and five were corrected in six details, none of them changing an event. Japanese quotations were compared with the pages |
+| Editorial check (contract 15.6) | Sample: the whole text. New names carry form, reading, locator and transliteration. SOURCE_REQUIRED_ANONYMITY: the assistant coach of Shiratorizawa, the girl in another hall (i0056), the woman with the ponytail, spectators. AMBIGUOUS_REFERENT left and marked: the thinker at i0013–i0014 and i0190–i0191, the speakers at i0055, i0089 and i0109, and the hitters at i0162, i0166 and i0168. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0075); HQ-D-0005; points that are not drawn (the third set before 15–20; in the fourth 4–4 to 7–7 and 12–13 to 17–17; the serve at i0107); the uncertain contacts and identities named in section 8. None blocks acceptance |
+| Early checkpoint | Not needed: no earlier claim is overturned; one is revised because its own test was met |
+| Next operation | HQ-COL-V20, after acceptance and the frontier update by the run coordinator |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0075 | HQ-SUB-104 Shirabu (replaces HQ-RG-0074) | DEFERRED_EVIDENCE, near to a change | A history and its reasons in his own words: the bold setter, the question about a surplus of will, the choice of school (i0060–i0066); a failed toss and its punishment (i0026, i0052–i0053); his measure (i0074–i0077); the next ball again for Ushijima (i0106–i0107) | A talk with Ushijima about this; conduct after the match | End of the final |
+
+All other outcomes are unchanged. For Tsukishima (HQ-RG-0040, QUALIFIED_PENDING) the stop and what he says of it (i0026–i0051), the plan (i0091–i0097) and the last thought (i0195) are central evidence; a statement about his own change is still missing. For Yamaguchi (HQ-RG-0045) there are a serve that goes out (i0072) and one that works (i0189–i0191), for Ukai Keishin (HQ-RG-0046) the step back and the support for Hinata (i0126–i0133, i0163), for Ushijima (HQ-RG-0072) the sentence to Hinata (i0083) and the ball that is stopped (i0030), for Tendō (HQ-RG-0073) the comfort for Shirabu (i0053) and his creed (i0107–i0108). Kawanishi, Goshiki, Washijō and Semi have no row. The question of the setter (HQ-RG-0048) gains the memory of Shirabu and the judgements of the two coaches, the study of Hinata and Kageyama (HQ-RG-0067) the one-handed set (i0186).
+
+### Dependencies
+
+HQ-DEP-0009 stays OPEN: of the claims that it names none has a new version, and neither HQ-C-0057 nor HQ-C-0059 is among them. No new dependency.

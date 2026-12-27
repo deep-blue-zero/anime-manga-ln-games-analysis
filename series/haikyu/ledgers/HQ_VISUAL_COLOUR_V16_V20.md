@@ -118,3 +118,36 @@ Arguments are in the [volume reading](../readings/HQ_COL_V18_READING.md); sectio
 | HQ-VX-0101 | i0064 | Circles that crowd together where the toss stops, the sign used since V11 | One place noted | 4.3 |
 
 No modality debt.
+
+## Volume 19
+
+Arguments are in the [volume reading](../readings/HQ_COL_V19_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V19 unless marked V01 to V18.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0095 | i0007 with i0031–i0032; i0089 with i0093–i0094; i0126 with i0132–i0133; i0188 with i0193–i0195 | A talk or decision is broken off and given when the ball is in play | The stroke is seen before, or together with, its preparation | Extends HQ-VF-0093; not new in this volume | 7 |
+| HQ-VF-0096 | i0034–i0035 | Two pages without word or sound: a bent figure and a fist | The reader has to supply what the gesture means | The words of the next pages are Bokuto's | 4.1 |
+| HQ-VF-0097 | i0094 | The court framed by Nishinoya's eye, with the hitter in the free space beside the block | The word “clear” is drawn | What he sees is told by another person's thought | 4.4 |
+| HQ-VF-0098 | i0096 | One sentence laid over three faces, its middle word on the border of two panels | The claim belongs to two persons at once | None | 4.4 |
+| HQ-VF-0099 | i0076 | Ushijima fills a page at the last ball of the third set | The power that Shirabu serves is shown at the moment he effaces himself | None | 4.3 |
+| HQ-VF-0100 | i0151, i0171–i0172 | Sentence cut by the page turn, completed by a large picture | The answer arrives with the jump | Serial habit (HQ-VF-0001 and later rows) | 4.7, 4.8 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0075 | i0011, i0013–i0014, i0022, i0033, i0096, i0173–i0174, i0178–i0180, i0190–i0191 | Words without balloon, of one person, of two, or of no certain owner | Argued case by case; HQ-D-0001 | 6 |
+| HQ-VR-0076 | i0032, i0096, i0107, i0123 | The base text names, the ruby gives the spoken word: コイツ (“this fellow”), ウシワカ (“Ushiwaka”), ウチ (“ours”) | Extends HQ-VR-0073 | 4.4 |
+| HQ-VR-0077 | i0154 | 「羨ましい」 (“I envy them”) stands over Ushijima, and the envy is Hinata's | Sense and the repetition of i0151 decide | 4.7 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0057 | i0036–i0037, i0101, i0132–i0133, i0150, i0162 | Coloured balloons for remembered speech: blue, green and teal, purple | No person has a fixed colour; extends HQ-VC-0055 | 7 |
+| HQ-VC-0058 | i0166–i0167 | Green ground with the banner 「飛べ」 (“fly”) behind Hinata in the air | One place | 4.8 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0102 | i0007, i0031, i0079 | A crescent on the evening before the final; a full moon over Nishinoya | The title of V18 named the night before the full moon; the pages do not explain either title | 6 |
+| HQ-VX-0103 | i0008–i0009 | Painting of Ushijima in a garden among animals and Tsukishima by a rubbish bin on which a crow sits | Neighbour of HQ-VX-0099; above them the head of a huge eagle and its wings | 4.1 |
+| HQ-VX-0104 | i0027, i0186 | Ball or opponent in the enlarged eye (extends HQ-VX-0100) | At i0186 the eye sees too late | 4.1, 4.9 |
+| HQ-VX-0105 | i0167 | The banner of V05 (V05 i0040–i0041) recalled beside the word “jump” | Only the elder Ukai's sentence joins them | 4.8 |
+
+No modality debt.
