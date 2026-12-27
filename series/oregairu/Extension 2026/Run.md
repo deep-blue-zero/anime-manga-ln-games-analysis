@@ -32,8 +32,8 @@ macrp_run:
   baseline_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
   publication_branch: series/oregairu
   pull_request: 1114
-  last_audited_head: 1e65459244bb790f0242c188d4c001f3a7a8dd6f
-  last_verified_checkpoint: 1e65459244bb790f0242c188d4c001f3a7a8dd6f
+  last_audited_head: 065dcc608c8d1daace281c96d7f653419aceed66
+  last_verified_checkpoint: 065dcc608c8d1daace281c96d7f653419aceed66
 ```
 
 ## Mandate, holds and eligibility
@@ -183,3 +183,18 @@ GitHub audit 52053683066 passed `1e65459244bb790f0242c188d4c001f3a7a8dd6f` with 
 The provisional §6.3 codes give 126 explicit preferences or aversions within their stated limits, 31 repeated voluntary choices, 343 situational choices, 98 accommodations, nine instances of imposed conduct and 209 unknowns. These describe rows. A person and an object can recur. [RC10a](References.md#rc10a--after-direct-examination-of-all-816-contexts) distinguishes the lexical hit from the evidentiary return on Komachi's answer. All five cases with multiple candidate positions were reviewed.
 
 [CO26d](CO26.md) adds 29 raw positions, 28 with text, in 2,311 positions checked here. Numbered retrospective union at this checkpoint is 41,058 of 64,751 raw, 40,295 of 63,374 with text, across 316 of 763 spines in 18 books. Outside that union remain 23,693 raw, 23,079 with text. The sampling limitations above still apply. X26 is at A03. No sealed content opened, rule revision or change in authority.
+
+### Twelve specialist studies and the third anthology
+
+GitHub audit 52056759763 passed the everyday tranche after unrelated main integration at `065dcc608c8d1daace281c96d7f653419aceed66` with 609 tests. The independent A03 submissions and integrated reading closed at `452d19da4832bf0256c71552c7cad2c7f562274c` after local validation. X26 has moved to A04. The original two operational fields above name the latest independently identified GitHub pass at the time of this record.
+
+| Decision record | Studies | Tests | Major | Minor | Editorial | Retain |
+|---|---|---:|---:|---:|---:|---:|
+| [Portraits](Portraits.md) | 01–04 | 45 | 21 | 14 | 1 | 9 |
+| [Consent](Consent.md) | 05–08 | 61 | 33 | 21 | 0 | 7 |
+| [Succession](Succession.md) | 09–12 | 59 | 14 | 31 | 0 | 14 |
+| Total | 12 | 165 | 68 | 66 | 1 | 30 |
+
+No critical finding. The integrator reduced SS26-43 to minor because guided recovery works, and raised SU26-17 to major because silence and surprise cannot supply a shared theory. SU26-54a directly tests the extra witness behind the paperwork. It qualifies the same test. The decisions preserve independent IDs and uncertainty. All 117 fully specified book, spine and paragraph references in the three decisions resolve structurally. Shorter references depend on row context and the original reports. These counts neither remove duplicates across publications nor certify the behavior of a model.
+
+The [CO26e receipt](CO26.md) adds 382 positions, 377 with text. Union to date is **41,440 of 64,751 raw, 40,672 of 63,374 with text** in 318 spines of 18 numbered books. Outside the union remain 23,311 raw and 22,702 with text. Later samples are separate until added by address. The original sampling limits apply. Supporting studies, operational inputs and test history still require disposition. No reconstruction rule has been accepted and the blind materials remain sealed.
