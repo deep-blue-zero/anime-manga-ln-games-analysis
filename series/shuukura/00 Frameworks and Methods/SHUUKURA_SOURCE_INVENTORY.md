@@ -5,14 +5,14 @@ artifact_type: source_inventory
 series: "Shuukura / 週に一度クラスメイトを買う話"
 series_id: shuukura
 generation: SHUUKURA_V2
-version: "1.71"
+version: "1.72"
 status: active_provisional
 scope: "Exact acquired source identities, edition boundaries, supplemental provenance and future inventory freeze"
-source_boundary: "LN01–10, 23 supplements and Kakuyomu E0001–E0036 accepted. E0037 in recovery. LN-primary comparison governs remaining I1 web work. Frozen additions, gaps and V1 quarantine retained."
+source_boundary: "LN01–10 and 23 supplements retained. Kakuyomu E0001–E0037 through complete accepted introduction, with method 0.3 from E0037. E0038 next after publication clearance. V1 and later releases excluded."
 canonical_home: series/shuukura/00 Frameworks and Methods/SHUUKURA_SOURCE_INVENTORY.md
 created: "2026-10-17"
 planning_date: "2026-10-16"
-review_status: E0036_ACCEPTED_E0037_RECOVERY_LN_PRIMARY_METHOD_ADOPTED
+review_status: E0037_ACCEPTED_LN_PRIMARY_NEXT_E0038_AFTER_PUBLICATION
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -23,9 +23,19 @@ do_not_use_as_literary_evidence: true
 
 ## Edition comparison and accounting
 
-**27 December 2026 UTC.** [Method 0.3](SHUUKURA_ANALYTICAL_METHOD.md) governs the remaining web responsibility. [I1](SHUUKURA_V2_EXECUTION_INVENTORY_20261017.json), [retailer backfill](SHUUKURA_V2_BW_BACKFILL_INVENTORY_20261022_A1.json) and [LN10](SHUUKURA_V2_LN10_ADMISSION_INVENTORY_20261024_A1.json) remain exact. Historical inspection states in those files are scoped to their freeze. Current accepted counts are 10 novels, 23 external supplements and 36 full Kakuyomu episodes. New mixed, equivalent-only and independent episodes under 0.3 are each zero at adoption. Narō stands at 0/290 reviewed. No change to the 51 historical gap identities, four resolved aliases or 27 overlapping discovery obligations.
+**27 December 2026 UTC.** [Method 0.3](SHUUKURA_ANALYTICAL_METHOD.md) governs the remaining web responsibility. [I1](SHUUKURA_V2_EXECUTION_INVENTORY_20261017.json), [retailer backfill](SHUUKURA_V2_BW_BACKFILL_INVENTORY_20261022_A1.json) and [LN10](SHUUKURA_V2_LN10_ADMISSION_INVENTORY_20261024_A1.json) remain exact. Historical inspection states in those files are scoped to their freeze. At adoption the accepted counts were 10 novels, 23 external supplements and 36 full Kakuyomu episodes. New mixed, equivalent-only and independent episodes under 0.3 are each zero at adoption. Narō stands at 0/290 reviewed. No change to the 51 historical gap identities, four resolved aliases or 27 overlapping discovery obligations.
 
-The historical routes below describe their own horizons. E0037 entry and original encounter have already occurred. Reinspect and finish the existing transaction without replacing either record.
+The historical routes below describe their own horizons. The [E0037 correspondence](../08%20Audits%20and%20Handoffs/SHUUKURA_V2_KAK_JP_E0037_TRANSACTION_AUDIT.md#occurrence-crosswalk) preserves the interrupted encounter and completes one mixed episode at I1 ordinal 64. The accepted web extent is 37/431 including the 36 historical full readings. This leaves 394 Kakuyomu units. Original total 64/458, combined 70/464. No other lane changes.
+
+| Through E0037 | Spans | Web prose paragraphs | LN02 prose paragraphs |
+| --- | ---: | ---: | ---: |
+| Meaningful difference including one-sided additions | 25 | 28 | 28 |
+| Equivalent within the stated observation scope | 15 | 21 | 20 |
+| Matching, read directly because the earlier account was insufficient | 21 | 39 | 38 |
+| Independent or unresolved in this episode | 0 | 0 | 0 |
+| Disjoint correspondence total | 61 | 88 | 86 |
+
+The principal and independent readers inspected all 88 web prose paragraphs afresh in this recovery, including the passages where the earlier LN analysis can carry the stated interpretation. Their inspections overlap the partition. No wholly equivalent or wholly new independent episode is credited. The 54 web formatting nodes and title, four framing positions and one illustration on the LN side are outside the prose totals. The web-only final clause at paragraph 32 is part of a meaningful difference and was read directly. It adds no whole paragraph.
 
 ### Correspondence record
 

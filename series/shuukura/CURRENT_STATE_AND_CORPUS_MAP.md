@@ -5,14 +5,14 @@ artifact_type: corpus_map
 series: "Shuukura / 週に一度クラスメイトを買う話"
 series_id: shuukura
 generation: SHUUKURA_V2
-version: "1.73"
+version: "1.74"
 status: active_provisional
 scope: "Single current entrypoint for a material analytical restart at the continuing Shuukura root"
-source_boundary: "LN01–10, 23 supplements and Kakuyomu E0001–E0036 accepted. E0037 in recovery. LN-primary comparison governs remaining I1 web work. Frozen additions, gaps and V1 quarantine retained."
+source_boundary: "LN01–10 and 23 supplements retained. Kakuyomu E0001–E0037 through complete accepted introduction, with method 0.3 from E0037. E0038 next after publication clearance. V1 and later releases excluded."
 canonical_home: series/shuukura/CURRENT_STATE_AND_CORPUS_MAP.md
 created: "2026-10-17"
 planning_date: "2026-10-16"
-review_status: E0036_ACCEPTED_E0037_RECOVERY_LN_PRIMARY_METHOD_ADOPTED
+review_status: E0037_ACCEPTED_LN_PRIMARY_NEXT_E0038_AFTER_PUBLICATION
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -38,25 +38,26 @@ project_initialization:
   owner_review: CURRENT_OWNER_INSTRUCTION_AUTHORIZES_VALIDATED_BOOTSTRAP_ADOPTION
   sequential_analysis_lock: OPEN
   lock_reason: VERIFIED_FOUNDATION_AND_OWNER_RESUMED_ORIGINAL_I1
-  next_permitted_operation: KAK-JP-E0037
+  next_permitted_operation: KAK-JP-E0038
 sequential_execution:
   mode: continuous_sequential
   unit_type: other
   authorized_start: LN-JP-V01
   terminal_boundary: SHUUKURA-V2-20261017-I1
-  committed_high_water_mark: KAK-JP-E0036
-  next_candidate_operation: KAK-JP-E0037
+  committed_high_water_mark: KAK-JP-E0037
+  next_candidate_operation: KAK-JP-E0038
   confirmation_between_units: false
   run_state: active
   stop_reason: null
   inventory_freeze_state: FROZEN_AVAILABLE_UNITS_AND_EXPLICIT_MANDATORY_GAPS
   terminal_definition: "Every eligible primary narrative unit and required supplement in the verified kickoff inventory across the admitted lanes; then all required reconciliation, monographs, specialists, reconstruction, V1 comparison, integrated synthesis and release audits. No automatic future releases."
   authorization_record: "08 Audits and Handoffs/SHUUKURA_V2_RUN_ADMISSION_AND_CHECKPOINT.md#ln-primary-continuation"
-  recovery_unit: KAK-JP-E0037
+  recovered_unit: KAK-JP-E0037
+  next_unread_unit: KAK-JP-E0038
   web_coverage_method: LN_PRIMARY_REVIEWED_COMPARISON_V0_3
-  original_available_completed: 63
+  original_available_completed: 64
   original_available_total: 458
-  combined_completed: 69
+  combined_completed: 70
   combined_available_total: 464
 completed_ln10_execution:
   record_status: HISTORICAL_COMPLETED_RUN_UNCHANGED
@@ -96,10 +97,10 @@ historical_original_i1_pause_after_e0019:
   pause_scope: ORIGINAL_I1_AND_ALL_DEPENDENT_STAGES
 analytical_execution:
   authorization: OWNER_RESUMED_ORIGINAL_I1_WITH_COMPLETED_LN10_PRESERVED
-  sequential_units_admitted: 69
-  sequential_units_completed: 69
-  committed_narrative_high_water_mark: KAK-JP-E0036
-  character_reconstruction_readiness: SOURCE_FIT_THROUGH_E0036_NOT_MODEL_VALIDATION
+  sequential_units_admitted: 70
+  sequential_units_completed: 70
+  committed_narrative_high_water_mark: KAK-JP-E0037
+  character_reconstruction_readiness: SOURCE_FIT_THROUGH_E0037_NOT_MODEL_VALIDATION
 scoped_backfill:
   inventory: "00 Frameworks and Methods/SHUUKURA_V2_BW_BACKFILL_INVENTORY_20261022_A1.json"
   ordered_units: [BW-JP-V02, BW-JP-V04, BW-JP-V05, BW-JP-V08, BW-JP-V10]
@@ -114,21 +115,23 @@ web_execution:
   authorized_from: KAK-JP-E0006
   terminal_episode: KAK-JP-E0431
   frozen_episode_count: 431
-  last_complete_episode: KAK-JP-E0036
-  next_episode: KAK-JP-E0037
-  execution_status: active_recovering_partial_E0037
+  last_complete_episode: KAK-JP-E0037
+  next_episode: KAK-JP-E0038
+  execution_status: active_after_E0037_introduction
   historical_full_episodes: 36
   reviewed_equivalent_only: 0
-  reviewed_mixed: 0
+  reviewed_mixed: 1
   new_full_direct: 0
-  accepted_fresh_direct_narrative_paragraphs: 0
-  accepted_material_difference_spans: 0
-  accepted_material_difference_paragraphs: 0
-  accepted_equivalent_spans: 0
-  accepted_equivalent_paragraphs: 0
+  accepted_fresh_direct_narrative_paragraphs: 88
+  accepted_material_difference_spans: 25
+  accepted_material_difference_paragraphs: 28
+  accepted_equivalent_spans: 15
+  accepted_equivalent_paragraphs: 21
+  accepted_matching_direct_spans: 21
+  accepted_matching_direct_paragraphs: 39
   accepted_independent_paragraphs: 0
-  unresolved_kakuyomu_episodes: 395
-  of_which_interrupted: 1
+  unresolved_kakuyomu_episodes: 394
+  of_which_interrupted: 0
   unresolved_naro_routes: 290
   resumption_record: "08 Audits and Handoffs/SHUUKURA_V2_RUN_ADMISSION_AND_CHECKPOINT.md#continuous-i1-resumption-after-ln10--2026-10-28"
 repository_state:
@@ -144,11 +147,11 @@ This is the single V2 first-read surface for **週に一度クラスメイトを
 
 `SEQUENTIAL_ANALYSIS_LOCK = OPEN`
 
-`NEXT_PERMITTED_OPERATION = KAK-JP-E0037`
+`NEXT_PERMITTED_OPERATION = KAK-JP-E0038`
 
 ## Current operation
 
-**Recover [E0037](08%20Audits%20and%20Handoffs/SHUUKURA_V2_RUN_ADMISSION_AND_CHECKPOINT.md#ln-primary-continuation).** The earlier team inspected this episode and its LN02 counterpart. Its partial work has no completion credit. Start with the accepted [E0036 reading](03%20Web%20and%20Supplemental%20Readings/SHUUKURA_V2_KAK_JP_E0036_DEEP_READING.md) and [review](08%20Audits%20and%20Handoffs/SHUUKURA_V2_KAK_JP_E0036_TRANSACTION_AUDIT.md). Apply the remaining review and cumulative duties before advancing. E0038 is outside the current literary boundary.
+**Next candidate · KAK-JP-E0038.** [E0037](03%20Web%20and%20Supplemental%20Readings/SHUUKURA_V2_KAK_JP_E0037_DEEP_READING.md) closes the interrupted encounter. Its [audit](08%20Audits%20and%20Handoffs/SHUUKURA_V2_KAK_JP_E0037_TRANSACTION_AUDIT.md) accounts for the whole web episode and the bounded LN02 comparison. Before source exposure, check the [checkpoint](08%20Audits%20and%20Handoffs/SHUUKURA_V2_RUN_ADMISSION_AND_CHECKPOINT.md#e0037-recovery-and-endpoint), live holds, publication, exact-head audit and any incoming work. Freeze the actual preceding state and the E0038 assignments. No later web passage is included here.
 
 The owner adopted [LN-primary comparison](00%20Frameworks%20and%20Methods/SHUUKURA_SYNTHESIS_ARCHITECTURE.md#web-coverage-in-v2) for both web witnesses. Reuse only demonstrably equivalent passages with adequate accepted novel evidence. Inspect all changes against both originals and read independent material in full. The [coverage rules](00%20Frameworks%20and%20Methods/SHUUKURA_SOURCE_INVENTORY.md#edition-comparison-and-accounting) distinguish full readings, mixed episodes, equivalent-only receipts and unresolved spans. This changes neither the source set nor any historical verdict.
 
@@ -166,15 +169,15 @@ At G4 and on material new evidence, assess every subject whose scenes support a 
 
 ## Current boundaries
 
-The 69 accepted transactions retain their historical status. Independent modernization review is a separate retrospective task. No prior reading acquires a new source endorsement from the mechanical checks.
+The 69 earlier transactions retain their historical status. E0037 adds the first completed mixed episode under method 0.3. Retrospective audit findings require their own evidence and disposition.
 
 | Witness or responsibility | Accepted extent and remaining work |
 | --- | --- |
 | Japanese novels | The original nine novels retain their independent freezes. The separate LN10 admission covered 31 components, 4,405 native paragraphs and 23 original image views. The transaction and provenance correction were integrated through PR 322. The recorded owner decision closed the procedural hold. |
 | Supplements | All 18 original stories and five retailer additions are complete. Four additions resolve named I1 gaps. BW10 is a new bonus. Both OFF archives remain local. |
-| Kakuyomu | E0001–E0036 are complete out of 431. E0037 was interrupted. Original I1 stands at 63/458, the total including retailer additions at 68/463, and the total with LN10 at 69/464. Each new publication requires the preceding exact head to pass its own audit. |
-| Literary horizon | In E0036 Miyagi takes comfort in a familiar order, chooses contact and acknowledges deliberate hurt. Miyagi expects the arrangement to end. Sendai interrupts the encounter and later gives Miyagi permission to use Sendai's given name. Miyagi declines to use it. Sendai's earlier objections retain their force. Neither shared private knowledge nor full repair follows. Miyagi's account reaches E0036, including the Sendai she observes. Sendai's own account and her representation of Miyagi reach E0034. Supporting characters, reports and each edition retain separate horizons. |
-| Four ledgers | At 1.60 the eleven parts hold 311 claim identities with 1,224 versions in 1,731 rows, 2,232 proposition identities with 2,902 versions in as many rows, and 201 rule identities with 529 distinct versions in 548 rows including 19 repeats. Seven historical endpoint copies carry no extra credit. E0036 added no mutually adopted standing term. The current claims append file is continuation 02. |
+| Kakuyomu | 37/431. The 36 earlier full readings and one mixed episode leave 394. The original I1 count is 64/458, with retailer additions 69/463, and with LN10 70/464. See the [E0037 correspondence](08%20Audits%20and%20Handoffs/SHUUKURA_V2_KAK_JP_E0037_TRANSACTION_AUDIT.md#occurrence-crosswalk) for 25 substantive, 15 equivalent and 21 directly checked matching spans. |
+| Literary horizon | In class Miyagi cannot put yesterday out of mind. On the field she denies anything could have happened, feels a little heavy at Maika’s agreement and privately wants to keep giving orders. Her earlier acceptance of the graduation limit stands. Neither a command nor Sendai’s assent follows. Miyagi’s account and her observation of Sendai reach E0037. Their latest direct exchange remains E0036. Sendai’s own account, including Miyagi through her eyes, stays at E0034. Maika, Ami and Ibaraki are directly observed here. Older reports and the other editions keep their own clocks. |
+| Four ledgers | At 1.61 the eleven parts hold 311 claim identities with 1,243 versions in 1,750 rows, 2,322 proposition identities with 2,992 versions in as many rows and 201 rule identities with 532 distinct versions in 551 rows including 19 repeats. No new standing term. Claims continuation 02 remains current. The [character assessment](04%20Longitudinal%20Ledgers/SHUUKURA_CHARACTER_STATE_AND_READINESS_LEDGER_CONTINUATION_01.md#character-eligibility-at-e0037) carries five portrait duties to G4 at this limited boundary. |
 | Reconstruction | M0.13 and S0.14 remain noncurrent, untested drafts. Zero domains are validated. Preserve all 18 forecasts, 13 historical attempts, failures, ties, exposures and the input-location qualification. Further evidential fit cannot count as a held-out test. |
 | Later stages | G3–G7 remain open. The project has yet to complete reconciliation, character portraits, specialist studies, independent validation, the permitted historical comparison, integrated synthesis and release review. V1 remains quarantined. |
 
@@ -182,7 +185,7 @@ The [source inventory](00%20Frameworks%20and%20Methods/SHUUKURA_SOURCE_INVENTORY
 
 ## Current source gaps and next operation
 
-Continue the original I1 run at E0037. Keep the independent novel freezes intact. The 51 original gap identities include four resolved aliases and 47 outstanding items. The 27 discovery duties can overlap those identities. Reconcile the author notices with actual holdings and check for duplication. All 290 Narō N0800GA pages and the seven separate N7483HS leads now have [dated capture records](00%20Frameworks%20and%20Methods/SHUUKURA_SOURCE_INVENTORY.md#narō-acquisition-on-27-december-2026-utc). The 0/290 main-series correspondence count and the seven unresolved supplemental dispositions remain unchanged.
+Continue the original I1 run at E0038 after publication clearance. Keep the independent novel freezes intact. The 51 original gap identities include four resolved aliases and 47 outstanding items. The 27 discovery duties can overlap those identities. Retain the [notice and gap reconciliation](00%20Frameworks%20and%20Methods/SHUUKURA_SOURCE_INVENTORY.md#external-supplements-and-missing-sources) and check any proposed admission for duplication. All 290 Narō N0800GA pages and the seven separate N7483HS leads now have [dated capture records](00%20Frameworks%20and%20Methods/SHUUKURA_SOURCE_INVENTORY.md#narō-acquisition-on-27-december-2026-utc). The 0/290 main-series correspondence count and the seven unresolved supplemental dispositions remain unchanged.
 
 ## Governing retrieval order
 
