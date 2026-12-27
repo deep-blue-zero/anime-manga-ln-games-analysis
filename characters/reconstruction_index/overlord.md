@@ -10,9 +10,9 @@ Recorded assessments of subjects in the `overlord` namespace of the [Character R
 
 - Registry file: [`characters/reconstruction_capabilities/overlord/zesshi@japanese-light-novels.jsonl`](../reconstruction_capabilities/overlord/zesshi@japanese-light-novels.jsonl)
 
-<a id="overlord-zesshi-japanese-light-novels-v15-v16-readings-ledgers-20261227-01"></a>
+<a id="overlord-zesshi-japanese-light-novels-v15-v16-readings-ledgers-20261227-02"></a>
 
-#### Assessment `overlord-zesshi-japanese-light-novels-v15-v16-readings-ledgers-20261227-01`
+#### Assessment `overlord-zesshi-japanese-light-novels-v15-v16-readings-ledgers-20261227-02`
 
 - Recorded status: `CANDIDATE` — **provisional; not human-reviewed**
 - Entity: `overlord:zesshi`
