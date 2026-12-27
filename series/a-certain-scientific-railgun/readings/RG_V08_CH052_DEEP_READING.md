@@ -13,6 +13,9 @@ status: canonical
 authority_scope: unit_deep_reading
 source_boundary: "Japanese collected manga witness RG-JP-V08 item/image/i-203.jpg@205 through item/image/i-238.jpg@240 (36/36 native monochrome pages, 17/17 paired RTL spreads, plus 68 diagnostic magnification crops); strictly bounded prospective horizon through V08_CH052 (@240, Volume 8 narrative terminus above 9巻に続く…); V08_PARATEXT_FRONT (@1-@4) & V08_PARATEXT_BACK (@244-@245) sealed until V08_RECONCILIATION; V08_EXTRA_001-005 (7p, including terminal @241-@243) strictly excluded/uninspected; all later volumes (RG-JP-V09+) and external franchise works/adaptations strictly excluded"
 canonical_home: series/a-certain-scientific-railgun/readings/RG_V08_CH052_DEEP_READING.md
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
 ---
 
 # `V08_CH052` Deep Reading — `第52話：暗部` (`RG-JP-V08`, `@205`–`@240`)

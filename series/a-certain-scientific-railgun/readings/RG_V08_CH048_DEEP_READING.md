@@ -1,3 +1,20 @@
+---
+title: "A Certain Scientific Railgun — V08_CH048 Deep Reading (第48話：浸蝕)"
+artifact_id: RG_V08_CH048_DEEP_READING
+artifact_type: unit_deep_reading
+series: a-certain-scientific-railgun
+version: "1.0"
+generation: INITIAL_BOOTSTRAP
+status: canonical
+authority_scope: sequential_unit_reading
+scope: "RG-JP-V08 V08_CH048 (@93-@122, 第48話：浸蝕)"
+source_boundary: "Japanese collected manga witness RG-JP-V08 item/image/i-091.jpg@93 through item/image/i-120.jpg@122 (30p); prospective horizon through V08_CH048; the unit's exact exclusions, page accounting and exposure limits are stated in the body"
+canonical_home: series/a-certain-scientific-railgun/readings/RG_V08_CH048_DEEP_READING.md
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+---
+
 # Deep Reading — `V08_CH048` (`第48話：浸蝕`, `RG-JP-V08`, Spines `@93`–`@122`)
 
 > **Document Class:** Accepted Canonical Sequential Deep Reading

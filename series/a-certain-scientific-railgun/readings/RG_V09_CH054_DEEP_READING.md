@@ -1,3 +1,20 @@
+---
+title: "A Certain Scientific Railgun — V09_CH054 Deep Reading (第54話：連携)"
+artifact_id: RG_V09_CH054_DEEP_READING
+artifact_type: unit_deep_reading
+series: a-certain-scientific-railgun
+version: "1.0"
+generation: INITIAL_BOOTSTRAP
+status: canonical
+authority_scope: sequential_unit_reading
+scope: "RG-JP-V09 V09_CH054 (@29-@58, 第54話：連携)"
+source_boundary: "Japanese collected manga witness RG-JP-V09 item/image/i-027.jpg@29 through item/image/i-056.jpg@58 (30p); prospective horizon through V09_CH054; the unit's exact exclusions, page accounting and exposure limits are stated in the body"
+canonical_home: series/a-certain-scientific-railgun/readings/RG_V09_CH054_DEEP_READING.md
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+---
+
 # Deep Reading: *A Certain Scientific Railgun* — Volume 9, Chapter 54 (`V09_CH054`: `第54話：連携`)
 
 - **Canonical Unit ID:** `V09_CH054`

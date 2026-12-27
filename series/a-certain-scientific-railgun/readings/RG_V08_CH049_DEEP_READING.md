@@ -1,3 +1,20 @@
+---
+title: "A Certain Scientific Railgun — V08_CH049 Deep Reading (第49話：信頼)"
+artifact_id: RG_V08_CH049_DEEP_READING
+artifact_type: unit_deep_reading
+series: a-certain-scientific-railgun
+version: "1.0"
+generation: INITIAL_BOOTSTRAP
+status: canonical
+authority_scope: sequential_unit_reading
+scope: "RG-JP-V08 V08_CH049 (@123-@146, 第49話：信頼)"
+source_boundary: "Japanese collected manga witness RG-JP-V08 item/image/i-121.jpg@123 through item/image/i-144.jpg@146 (24p); prospective horizon through V08_CH049; the unit's exact exclusions, page accounting and exposure limits are stated in the body"
+canonical_home: series/a-certain-scientific-railgun/readings/RG_V08_CH049_DEEP_READING.md
+supersedes: []
+superseded_by: []
+do_not_use_as_current_authority: false
+---
+
 # A Certain Scientific Railgun — Deep Sequential Reading: `V08_CH049` (`第49話：信頼`)
 
 ---
