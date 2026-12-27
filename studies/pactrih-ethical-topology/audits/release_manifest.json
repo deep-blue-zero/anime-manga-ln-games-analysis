@@ -31,7 +31,7 @@
   "historical_import_manifest": "audits/source_manifest.json",
   "generator": "scripts/build_atlas.py",
   "browser_acceptance": "audits/BROWSER_ACCEPTANCE.md",
-  "embedding_sha256": "d38a96dc75b2b4a1b1b665fd9edf42131de9edc8de74296e2514a932a31edc5f",
+  "embedding_sha256": "b7efc03b340cab6bbc204ae690af3ddbd4e987c65a8f66fec93c40b14be6b65a",
   "release_date": "2026-12-27",
   "v13_additions": {
     "rows": 17,
@@ -48,7 +48,7 @@
     },
     "CHANGELOG.md": {
       "bytes": 14510,
-      "sha256": "c5017e96c61533a282cd7136efbb416b4966c0172b33f80600fff77123e27ab7"
+      "sha256": "31f8b31abfe6e83729914f502615776e03f2b48b367cc08bc79a4d3d104fc25a"
     },
     "README.md": {
       "bytes": 9214,
@@ -71,8 +71,8 @@
       "sha256": "f43a497435fe64ed9ba138f6fd53e1224f7d872c349547cd74f2dda3d143d4dd"
     },
     "audits/BROWSER_ACCEPTANCE.md": {
-      "bytes": 6979,
-      "sha256": "9a7faab478660ff655e566b73c4a5c0c9393febb955c2eff0c70af9fae2de919"
+      "bytes": 7064,
+      "sha256": "d1b07fdae24737ab4b814e016674b53dd733652697f368a07787a3c9c1f09c80"
     },
     "audits/CROSS_REVIEW.md": {
       "bytes": 52572,
@@ -99,8 +99,8 @@
       "sha256": "e86c555036830982b3701a2de7e90bdcb09d48d285de9735b6ccd1902eb8c205"
     },
     "audits/projection_metadata.json": {
-      "bytes": 29484,
-      "sha256": "8ef1d3cc013538578980f89f20d7c0da57589eaf60558f774f7c3c386587f61e"
+      "bytes": 29571,
+      "sha256": "66cf4011dd70549ff4a542640be380299d097b4889ec272d45e246371ac38840"
     },
     "audits/source_manifest.json": {
       "bytes": 3349,
@@ -123,8 +123,8 @@
       "sha256": "64ba01c7f672a79c6758d3fb7ba05d17300d566bb941fe39ac506832d4530782"
     },
     "interactive/atlas.html": {
-      "bytes": 53318,
-      "sha256": "f05db69ebde66b2cc8e98566521e022001bacb617ae0636813e1bc0a2c87381d"
+      "bytes": 53311,
+      "sha256": "f9a616ac2ae54cb16af5a207c207d979cdf5d82557624bfa23543f26cce87f4c"
     },
     "methodology/README.md": {
       "bytes": 1154,
@@ -172,11 +172,11 @@
     },
     "scripts/validate_scores.py": {
       "bytes": 15068,
-      "sha256": "0d2bf5cfa11fe53941b56b7745fb9e0513989b21d10f276a97466d524c7f007e"
+      "sha256": "5c342889a164ce64d4244a0cb8a10d1410b83a351f27202d748101c89a1d7370"
     },
     "data/inherited_successors.json": {
-      "bytes": 7253,
-      "sha256": "234de9b3f8bf81596db9cf5d54861943ee730e55a447fef393b8e24b25b45fd6"
+      "bytes": 7241,
+      "sha256": "79c4b05b0bc0b23f77aea049fef94e4db95b61ffab0a9f81e47c6ebd9c2f401a"
     },
     "scripts/tests/half_point_fixture.py": {
       "bytes": 3234,

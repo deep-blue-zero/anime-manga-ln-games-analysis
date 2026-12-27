@@ -4,11 +4,11 @@
 
 - Publish Hazuki Ren (Love Live! Superstar!! TV, S1E01–S3E12) with P7 A6 C7 T7 R7 I3 H2.
 - Publish Yoneme Mei (Love Live! Superstar!! TV, S2E01–S3E12) with P7 A6 C6 T4 R5 I2 H1.
-- Publish Kanon Shibuya with P8 A6 C6 T5 R6 I3 H1.
-- Publish Queen (To Be Hero X) with P7 A6 C7 T8 R5 I2 H3.
+- Publish Kanon Shibuya with P8 A6 C6 T5 R6 I2 H1.
+- Publish Queen (To Be Hero X) with P7 A6 C6 T8 R5 I2 H3.
 - `assessment:love-live-superstar:shibuya-kanon@television-anime~inherited-v12.r1` supersedes `baseline:kanon-shibuya`. The v12 row is preserved.
 - `assessment:to-be-hero-x:queen@animated-series~inherited-v12.r1` supersedes `baseline:queen-to-be-hero-x`. The v12 row is preserved.
-- Refit the PCA and Ward projection over 149 profiles. Among profiles already published, the cluster changes for 47 at k=8, 30 at k=10 and 55 at k=12.
+- Refit the PCA and Ward projection over 149 profiles. Among profiles already published, the cluster changes for 52 at k=8, 41 at k=10 and 39 at k=12.
 
 ## 2026-12-26 — Dataset v34 / Interactive Atlas v4
 
