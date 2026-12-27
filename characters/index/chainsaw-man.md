@@ -6,6 +6,33 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
 
 ## Reviewed entries
 
+<a id="aging-devil"></a>
+
+### Aging Devil
+
+- Entity ID: `chainsaw-man:aging-devil`
+- Entity aliases:
+  - 老いの悪魔 (ja, ORIGINAL_SCRIPT) — Script and reading おいのあくま as recorded in the project's state ledger (CM-S-0200; named at V19 i0150). The Latin preferred name Aging Devil is the project's labeled English rendering, not a verified publisher form. No personal name is printed.
+
+#### Subject: Japanese main manga
+
+- Analysis subject ID: `chainsaw-man:aging-devil@japanese-manga`
+- Series: `chainsaw-man`
+- Continuity: `japanese-manga`
+- Inclusion basis: `DISTRIBUTED_SUBSTANTIAL`
+- Analytical dimensions: `BEHAVIOR`, `SPEECH`, `RELATIONSHIPS`
+- Subject aliases:
+  - _None._
+- Analytical coverage:
+  - `volume-19`: MANGA VOLUME: Volume 19: conduct and brief speech from its appearance to the loss of both forearms; no interiority.; continuity `japanese-manga`
+  - `volume-20`: MANGA VOLUME: Volume 20: conduct and speech; no interiority. Its cosmological account is self-report and disputed (CM-D-0088); the outcome of the thrown heart is open.; continuity `japanese-manga`
+- Reviewed current evidence:
+  - [`cm-claim-ledger` — Claim ledger V20: CM-C-0180.v1 and 0184.v1, and disputes CM-D-0083 and 0088](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V19–V20: CM-S-0200 and its V20 update, CM-K-0282, 0284 and 0292, CM-A-0234 and 0240, and CM-REL-0642, 0643, 0647, 0688, 0689, 0702, 0709, 0711, 0713, 0718 and 0726](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-v19-reading` — V19 deep reading: the mirror-summoned Primal Fear devil, its relayed contract and the fight with Black Chainsaw Man](../../series/chainsaw-man/readings/CM_JP_V19_READING.md)
+  - [`cm-v20-reading` — V20 deep reading: dusting the Goddess of the Gun's shot, the World of Aging, bargaining with Denji, the Hasegawa chair and the Public Safety body levies](../../series/chainsaw-man/readings/CM_JP_V20_READING.md)
+  - [`cm-voice-register` — Voice register V19: CM-L-0185; V20: CM-L-0192 and 0195](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+
 <a id="aki-hayakawa"></a>
 
 ### Aki Hayakawa
@@ -98,9 +125,10 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - `volume-17`: MANGA VOLUME: Volume 17: limited external conduct and speech; no direct interiority.; continuity `japanese-manga`
   - `volume-18`: MANGA VOLUME: Volume 18: conduct and speech with one instance of direct interiority.; continuity `japanese-manga`
   - `volume-19`: MANGA VOLUME: Volume 19: conduct and speech; no interiority.; continuity `japanese-manga`
+  - `volume-20`: MANGA VOLUME: Volume 20: conduct and speech with five pages of direct interiority.; continuity `japanese-manga`
 - Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger V12: CM-C-0090, with CM-C-0089, CM-C-0092 and CM-C-0094; V13: CM-C-0093.v2, 0099.v1, 0100.v1, 0102.v1, 0103.v1 and 0105.v1; V14: CM-C-0092.v2, 0093.v3, 0109.v1 and 0110.v1; V15: CM-C-0092.v3, 0120.v1 and 0121.v1; V16: CM-C-0092.v4; V17: CM-C-0092.v5 and 0143.v1; V18: CM-C-0092.v6, 0093.v5, 0154.v1 and 0156.v1; V19: CM-C-0092.v7 and 0164.v1](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V12: CM-S-0125 and Asa's directed ties; V13 and V14 updates to CM-S-0125; V15 and V16 updates to CM-S-0125; V17: CM-K-0237; V18: CM-K-0251, 0255, 0258 and 0259, CM-REL-0553, 0554, 0567 and 0568; V19: CM-S-0125 update and CM-K-0261, 0262, 0263, 0264, 0266 and CM-REL-0669, 0670 and returning dyads CM-REL-0311, 0312, 0345, 0346, 0357, 0358, 0395, 0396, 0567, 0568](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-claim-ledger` — Claim ledger V12: CM-C-0090, with CM-C-0089, CM-C-0092 and CM-C-0094; V13: CM-C-0093.v2, 0099.v1, 0100.v1, 0102.v1, 0103.v1 and 0105.v1; V14: CM-C-0092.v2, 0093.v3, 0109.v1 and 0110.v1; V15: CM-C-0092.v3, 0120.v1 and 0121.v1; V16: CM-C-0092.v4; V17: CM-C-0092.v5 and 0143.v1; V18: CM-C-0092.v6, 0093.v5, 0154.v1 and 0156.v1; V19: CM-C-0092.v7 and 0164.v1; V20: CM-C-0092.v8](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V12: CM-S-0125 and Asa's directed ties; V13 and V14 updates to CM-S-0125; V15 and V16 updates to CM-S-0125; V17: CM-K-0237; V18: CM-K-0251, 0255, 0258 and 0259, CM-REL-0553, 0554, 0567 and 0568; V19: CM-S-0125 update and CM-K-0261, 0262, 0263, 0264, 0266 and CM-REL-0669, 0670 and returning dyads CM-REL-0311, 0312, 0345, 0346, 0357, 0358, 0395, 0396, 0567, 0568; V20: CM-S-0125 update, CM-K-0277, 0278, 0281 and 0286 and CM-REL-0691, 0695, 0721 and 0725](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v12-reading` — V12 deep reading: focalizing narration, envy and isolation, death and co-occupation by the War Devil, and the refusal to kill Yūko](../../series/chainsaw-man/readings/CM_JP_V12_READING.md)
   - [`cm-v13-reading` — V13 deep reading: guilt, the uniform weapon, forgiving Yūko and a moral line bending into a lethal date plan](../../series/chainsaw-man/readings/CM_JP_V13_READING.md)
   - [`cm-v14-reading` — V14 deep reading: aquarium attachment to Denji, the Aquarium Spear, the memory-edited severance and despair](../../series/chainsaw-man/readings/CM_JP_V14_READING.md)
@@ -109,7 +137,8 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - [`cm-v17-reading` — V17 deep reading: losing her right arm and the touchless Room 606 sword](../../series/chainsaw-man/readings/CM_JP_V17_READING.md)
   - [`cm-v18-reading` — V18 deep reading: the raid, the touchless College Fund Gun, learning that Denji is Chainsaw Man and the burnt ruins](../../series/chainsaw-man/readings/CM_JP_V18_READING.md)
   - [`cm-v19-reading` — V19 deep reading: defending Kiga, the fight with Yoru over the alley and the aftermath at the conveyor-belt restaurant](../../series/chainsaw-man/readings/CM_JP_V19_READING.md)
-  - [`cm-voice-register` — Voice register V12: CM-L-0099, Mitaka Asa; CM-L-0101 and 0102; V13: CM-L-0105 and 0111–0113; V14: CM-L-0115, 0116 and 0122; V15: CM-L-0128; V16: CM-L-0142; V17: CM-L-0158; V18: CM-L-0169 and 0175; V19: CM-L-0179](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+  - [`cm-v20-reading` — V20 deep reading: pleading with Yoru, the fear-lock and self-slap, the mother disclosure and survival beside Denji](../../series/chainsaw-man/readings/CM_JP_V20_READING.md)
+  - [`cm-voice-register` — Voice register V12: CM-L-0099, Mitaka Asa; CM-L-0101 and 0102; V13: CM-L-0105 and 0111–0113; V14: CM-L-0115, 0116 and 0122; V15: CM-L-0128; V16: CM-L-0142; V17: CM-L-0158; V18: CM-L-0169 and 0175; V19: CM-L-0179; V20: CM-L-0196](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="barem-bridge"></a>
 
@@ -202,10 +231,11 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - `volume-17`: MANGA VOLUME: Volume 17 (Chapters 144–153): human and transformed conduct and speech with brief direct interiority; he breaks the transformation abstention.; continuity `japanese-manga`
   - `volume-18`: MANGA VOLUME: Volume 18 (Chapters 154–164): conduct and speech; inner-space exchanges but no strict external interiority.; continuity `japanese-manga`
   - `volume-19`: MANGA VOLUME: Volume 19 (Chapters 165–175): conduct, speech and one four-page interior monologue, up to the change into Black Chainsaw Man; that form's later conduct is curated under Pochita. A broken contract is inference only.; continuity `japanese-manga`
+  - `volume-20`: MANGA VOLUME: Volume 20 (Chapters 176–186): conduct, speech and five pages of direct interiority inside the World of Aging, including the eating of a living tree-transformed human. The broken contract stays inference only.; continuity `japanese-manga`
   - `volumes-01-09`: MANGA VOLUME: Volumes 01–09 (Chapters 1–79): debt-bound life, merger with Pochita, Public Safety service, the Kanagawa raid, the Reze arc, the international assassins, Hell, and the September 12 Gun Devil strike. Surname is unattested; Volume 10 is a separate entry.; continuity `japanese-manga`
 - Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger V01–V11: CM-C-0001–0004 with later revisions, CM-C-0050, CM-C-0058 and CM-C-0064, and Denji's disputes incl. CM-D-0012 and CM-D-0016; V10: CM-C-0004.v10, CM-C-0068.v2, CM-C-0070, CM-C-0071 and CM-D-0041; V11: CM-C-0003.v7, CM-C-0004.v11, CM-C-0005.v7 and CM-C-0071.v2; V12: CM-C-0003.v8, CM-C-0005.v8 and CM-C-0098; V13: CM-C-0003.v9, 0005.v9, 0104.v1, 0106.v1–0108.v1; V14: CM-C-0003.v10, 0005.v10, 0111.v1; V15: CM-C-0003.v11 and 0121.v1; V16: CM-C-0003.v12 and 0130.v1; V17: CM-C-0003.v13, 0005.v13, 0146.v1 and 0148.v1; V18: CM-C-0003.v14, 0005.v14 and 0160.v1; V19: CM-C-0003.v15, 0005.v15, 0163.v1 and 0166.v1](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V01–V12: CM-S-0001, causal chains, directed ties and ordinary-life controls for Denji; V10, V11 and V12 records; V13 and V14 updates to CM-S-0001; V15 and V16 updates to CM-S-0001; V17: CM-K-0239, CM-REL-0507 to 0510, 0521, 0522, 0531 and 0532; V18: CM-K-0248 to 0250, 0258 to 0260, CM-REL-0543 to 0546, 0569, 0570, 0583 and 0584; V19: CM-S-0001 update and CM-K-0261, 0262, 0263, 0265, 0269 and returning dyads CM-REL-0001, 0002, 0053, 0054, 0293, 0294, 0339, 0340, 0345, 0346, 0387, 0388, 0451, 0452, 0457, 0458, 0583, 0584](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-claim-ledger` — Claim ledger V01–V11: CM-C-0001–0004 with later revisions, CM-C-0050, CM-C-0058 and CM-C-0064, and Denji's disputes incl. CM-D-0012 and CM-D-0016; V10: CM-C-0004.v10, CM-C-0068.v2, CM-C-0070, CM-C-0071 and CM-D-0041; V11: CM-C-0003.v7, CM-C-0004.v11, CM-C-0005.v7 and CM-C-0071.v2; V12: CM-C-0003.v8, CM-C-0005.v8 and CM-C-0098; V13: CM-C-0003.v9, 0005.v9, 0104.v1, 0106.v1–0108.v1; V14: CM-C-0003.v10, 0005.v10, 0111.v1; V15: CM-C-0003.v11 and 0121.v1; V16: CM-C-0003.v12 and 0130.v1; V17: CM-C-0003.v13, 0005.v13, 0146.v1 and 0148.v1; V18: CM-C-0003.v14, 0005.v14 and 0160.v1; V19: CM-C-0003.v15, 0005.v15, 0163.v1 and 0166.v1; V20: CM-C-0003.v16, 0005.v16 and 0183.v1](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V01–V12: CM-S-0001, causal chains, directed ties and ordinary-life controls for Denji; V10, V11 and V12 records; V13 and V14 updates to CM-S-0001; V15 and V16 updates to CM-S-0001; V17: CM-K-0239, CM-REL-0507 to 0510, 0521, 0522, 0531 and 0532; V18: CM-K-0248 to 0250, 0258 to 0260, CM-REL-0543 to 0546, 0569, 0570, 0583 and 0584; V19: CM-S-0001 update and CM-K-0261, 0262, 0263, 0265, 0269 and returning dyads CM-REL-0001, 0002, 0053, 0054, 0293, 0294, 0339, 0340, 0345, 0346, 0387, 0388, 0451, 0452, 0457, 0458, 0583, 0584; V20: CM-S-0001 update, CM-K-0285 to 0290 and CM-REL-0697 to 0707](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v01-reading` — V01 deep reading: Denji's state profile, ordinary-life controls, directed relationships, voice and causal analysis](../../series/chainsaw-man/readings/CM_JP_V01_READING.md)
   - [`cm-v02-reading` — V02 deep reading: devil-merged combat, loyalty, hedonic flatness, Makima's wish bargain and ties](../../series/chainsaw-man/readings/CM_JP_V02_READING.md)
   - [`cm-v03-reading` — V03 deep reading: blood-loop improvisation, age and literacy, restraint beside Himeno and the Chainsaw-heart targeting](../../series/chainsaw-man/readings/CM_JP_V03_READING.md)
@@ -225,7 +255,8 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - [`cm-v17-reading` — V17 deep reading: the confession to Pochita, the apartment arson, the broken transformation ban and the vigilante climax](../../series/chainsaw-man/readings/CM_JP_V17_READING.md)
   - [`cm-v18-reading` — V18 deep reading: sedation and dismemberment, reassembly, the refusal to transform and the burnt ruins](../../series/chainsaw-man/readings/CM_JP_V18_READING.md)
   - [`cm-v19-reading` — V19 deep reading: the toilet-paper argument, the burned soapland and alley, the conveyor-belt interior monologue, Nayuta's head and the change into Black Chainsaw Man](../../series/chainsaw-man/readings/CM_JP_V19_READING.md)
-  - [`cm-voice-register` — Voice register V01–V06, V10 and V11: CM-L-0001, 0009, 0017, 0025, 0033, 0045, Denji; V10: CM-L-0078, Denji; V11: CM-L-0091, 0093, 0095 and 0097, Denji; V12: CM-L-0103, Denji; V13: CM-L-0107, 0108 and 0113; V14: CM-L-0115, 0118 and 0122; V15: CM-L-0127; V16: CM-L-0140 and 0144; V17: CM-L-0159 to 0161; V18: CM-L-0167, 0174 and 0175; V19: CM-L-0178](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+  - [`cm-v20-reading` — V20 deep reading: waking in the World of Aging, grief for Aki, Power, Reze and Nayuta, refusing Aging's deal and reviving Black Chainsaw Man through his own stomach](../../series/chainsaw-man/readings/CM_JP_V20_READING.md)
+  - [`cm-voice-register` — Voice register V01–V06, V10 and V11: CM-L-0001, 0009, 0017, 0025, 0033, 0045, Denji; V10: CM-L-0078, Denji; V11: CM-L-0091, 0093, 0095 and 0097, Denji; V12: CM-L-0103, Denji; V13: CM-L-0107, 0108 and 0113; V14: CM-L-0115, 0118 and 0122; V15: CM-L-0127; V16: CM-L-0140 and 0144; V17: CM-L-0159 to 0161; V18: CM-L-0167, 0174 and 0175; V19: CM-L-0178; V20: CM-L-0194](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="fami"></a>
 
@@ -286,14 +317,16 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - `volume-17`: MANGA VOLUME: Volume 17 (Chapters 144–153): conduct and speech; no interiority.; continuity `japanese-manga`
   - `volume-18`: MANGA VOLUME: Volume 18: two short episodes of conduct and speech; no interiority.; continuity `japanese-manga`
   - `volume-19`: MANGA VOLUME: Volume 19: conduct and speech in the Cabinet briefing; no interiority. Aging's terms are her relayed report.; continuity `japanese-manga`
+  - `volume-20`: MANGA VOLUME: Volume 20: conduct and speech; no interiority. Her motive is self-report.; continuity `japanese-manga`
 - Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger V16: CM-C-0131.v1; V17: CM-C-0131.v2; V18: CM-C-0131.v3 and 0152.v1; V19: CM-C-0131.v4 and 0170.v1, and dispute CM-D-0083](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V16: CM-S-0168 and directed ties; V17: CM-K-0232, 0236, 0240, CM-REL-0501, 0502, 0513 to 0518, 0527 and 0528; V18: CM-K-0245 and 0249; V19: CM-S-0168 update and CM-K-0274 and CM-REL-0651, 0652, 0653, 0654, 0655, 0656, 0657, 0658](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-claim-ledger` — Claim ledger V16: CM-C-0131.v1; V17: CM-C-0131.v2; V18: CM-C-0131.v3 and 0152.v1; V19: CM-C-0131.v4 and 0170.v1, and dispute CM-D-0083; V20: CM-C-0131.v5 and dispute CM-D-0089](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V16: CM-S-0168 and directed ties; V17: CM-K-0232, 0236, 0240, CM-REL-0501, 0502, 0513 to 0518, 0527 and 0528; V18: CM-K-0245 and 0249; V19: CM-S-0168 update and CM-K-0274 and CM-REL-0651, 0652, 0653, 0654, 0655, 0656, 0657, 0658; V20: CM-S-0168 update, CM-K-0291 and CM-REL-0711, 0712, 0715 and 0723](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v16-reading` — V16 deep reading: undercover bodyguard who overrides Denji's wish to be alone, the karaoke brawl, surveillance and a bereavement account](../../series/chainsaw-man/readings/CM_JP_V16_READING.md)
   - [`cm-v17-reading` — V17 deep reading: protecting Denji and Nayuta, flight, the return to the burning home and the failed plea to the mob](../../series/chainsaw-man/readings/CM_JP_V17_READING.md)
   - [`cm-v18-reading` — V18 deep reading: walking out on Nayuta as a civil servant and the collector proposal at the hospital](../../series/chainsaw-man/readings/CM_JP_V18_READING.md)
   - [`cm-v19-reading` — V19 deep reading: brokering the Aging Devil contract to the Cabinet and its collapse](../../series/chainsaw-man/readings/CM_JP_V19_READING.md)
-  - [`cm-voice-register` — Voice register V16: CM-L-0139 and 0144; V17: CM-L-0157 and 0159; V18: CM-L-0165 and 0168; V19: CM-L-0186](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+  - [`cm-v20-reading` — V20 deep reading: entering the Public Safety body contract with Aging, the Age of Humans manifesto and surviving the levies](../../series/chainsaw-man/readings/CM_JP_V20_READING.md)
+  - [`cm-voice-register` — Voice register V16: CM-L-0139 and 0144; V17: CM-L-0157 and 0159; V18: CM-L-0165 and 0168; V19: CM-L-0186; V20: CM-L-0198](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="himeno"></a>
 
@@ -563,16 +596,18 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - `volume-17`: MANGA VOLUME: Volume 17 (Chapters 144–153): a short inner-space and vision appearance with brief speech. Volumes 02–09 and 12–16 are not claimed as coverage.; continuity `japanese-manga`
   - `volume-18`: MANGA VOLUME: Volume 18: a short inner-space exchange only.; continuity `japanese-manga`
   - `volume-19`: MANGA VOLUME: Volume 19: conduct of the Black Chainsaw Man form, which the project records as CM-S-0002; no speech or interiority. Why it halts before Yoru is open (CM-D-0082).; continuity `japanese-manga`
+  - `volume-20`: MANGA VOLUME: Volume 20: conduct of the Black Chainsaw Man form (CM-S-0002) and the silent dog form; only non-lexical cries, no interiority. That the refusal of Aging's flesh is to spare children is inference.; continuity `japanese-manga`
 - Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger: CM-C-0004.v10 and .v11, CM-C-0034.v3 and .v4, CM-C-0067.v1, CM-C-0071 and CM-C-0076.v1, and dispute CM-D-0041; V17: CM-C-0146.v1; V19: CM-C-0166.v1 and 0172.v1, and disputes CM-D-0041 and 0082](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V01–V11: CM-S-0002, CM-K-0120 and CM-K-0121, and Pochita's directed ties; V17: CM-K-0239; V18: CM-K-0250; V19: CM-S-0002 update and CM-REL-0613, 0614, 0615, 0616, 0617, 0618, 0619, 0620, 0621, 0622, 0623, 0624, 0631, 0632, 0633, 0634, 0635, 0636, 0637, 0638, 0643, 0644, 0645, 0646, 0661, 0662, 0663, 0664, 0671, 0672 and returning dyads CM-REL-0001, 0002, 0271, 0272](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-claim-ledger` — Claim ledger: CM-C-0004.v10 and .v11, CM-C-0034.v3 and .v4, CM-C-0067.v1, CM-C-0071 and CM-C-0076.v1, and dispute CM-D-0041; V17: CM-C-0146.v1; V19: CM-C-0166.v1 and 0172.v1, and disputes CM-D-0041 and 0082; V20: CM-C-0034.v5 and 0177.v1 and dispute CM-D-0082](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V01–V11: CM-S-0002, CM-K-0120 and CM-K-0121, and Pochita's directed ties; V17: CM-K-0239; V18: CM-K-0250; V19: CM-S-0002 update and CM-REL-0613, 0614, 0615, 0616, 0617, 0618, 0619, 0620, 0621, 0622, 0623, 0624, 0631, 0632, 0633, 0634, 0635, 0636, 0637, 0638, 0643, 0644, 0645, 0646, 0661, 0662, 0663, 0664, 0671, 0672 and returning dyads CM-REL-0001, 0002, 0271, 0272; V20: CM-S-0002 update, CM-REL-0683 to 0686, 0724 and 0728](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v01-reading` — V01 deep reading: partnership with Denji, the two contracts, the merger as Denji's heart and the one spoken exchange](../../series/chainsaw-man/readings/CM_JP_V01_READING.md)
   - [`cm-v10-reading` — V10 deep reading: the four-armed Chainsaw Man eruption, sparing Kobeni and enacting Denji's hamburger and date wishes](../../series/chainsaw-man/readings/CM_JP_V10_READING.md)
   - [`cm-v11-reading` — V11 deep reading: shielding Kobeni, reviving Power, the detached heart-decoy fight and the hug dream](../../series/chainsaw-man/readings/CM_JP_V11_READING.md)
   - [`cm-v17-reading` — V17 deep reading: the inner-space exchange that draws out Denji's wish to be Chainsaw Man](../../series/chainsaw-man/readings/CM_JP_V17_READING.md)
   - [`cm-v18-reading` — V18 deep reading: the short inner-space exchange with the sedated Denji](../../series/chainsaw-man/readings/CM_JP_V18_READING.md)
   - [`cm-v19-reading` — V19 deep reading: Black Chainsaw Man against Special Divisions 5 and 6, the concept erasures and the unfinished attack on Yoru](../../series/chainsaw-man/readings/CM_JP_V19_READING.md)
-  - [`cm-voice-register` — Voice register V01, V05 and V11: CM-L-0005, 0040, 0090 and 0093, Pochita; V17: CM-L-0160; V18: CM-L-0168](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+  - [`cm-v20-reading` — V20 deep reading: Black Chainsaw Man sparing the blood-donation volunteer, refusing Aging's flesh, the underwater dog form and the thrown heart](../../series/chainsaw-man/readings/CM_JP_V20_READING.md)
+  - [`cm-voice-register` — Voice register V01, V05 and V11: CM-L-0005, 0040, 0090 and 0093, Pochita; V17: CM-L-0160; V18: CM-L-0168; V20: CM-L-0197](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="power"></a>
 
@@ -773,9 +808,10 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - `volume-17`: MANGA VOLUME: Volume 17: a brief role, conduct and speech. That rising fear of war caused her new power is inference.; continuity `japanese-manga`
   - `volume-18`: MANGA VOLUME: Volume 18: conduct and speech; no interiority.; continuity `japanese-manga`
   - `volume-19`: MANGA VOLUME: Volume 19: conduct and speech, including non-consensual sexual conduct toward Denji; no interiority.; continuity `japanese-manga`
+  - `volume-20`: MANGA VOLUME: Volume 20: conduct and speech with three pages of direct interiority; no PSYCHOLOGY is claimed. Whether the fear-lock plea is sincere is open (CM-D-0087).; continuity `japanese-manga`
 - Reviewed current evidence:
-  - [`cm-claim-ledger` — Claim ledger V12: CM-C-0092 and CM-C-0093; V13: CM-C-0093.v2, 0100.v1, 0103.v1, 0104.v1 and 0106.v1–0108.v1; V14: CM-C-0092.v2, 0093.v3, 0110.v1 and 0116.v1; V15: CM-C-0092.v3 and 0093.v4; V16: CM-C-0092.v4; V17: CM-C-0092.v5 and 0143.v1; V18: CM-C-0092.v6 and 0156.v1; V19: CM-C-0092.v7, 0164.v1 and 0172.v1](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
-  - [`cm-state-ledger` — State ledger V12: CM-S-0126 and Yoru's directed ties; V13 and V14 updates to CM-S-0126; V15 and V16 updates to CM-S-0126; V17: CM-K-0237; V18: CM-K-0251, 0252, 0254, 0255 and 0259, CM-REL-0555, 0556, 0565, 0566, 0573, 0574, 0579 and 0580; V19: CM-K-0264, 0265, 0271 and CM-REL-0663, 0664 and returning dyads CM-REL-0311, 0312, 0339, 0340, 0565, 0566](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
+  - [`cm-claim-ledger` — Claim ledger V12: CM-C-0092 and CM-C-0093; V13: CM-C-0093.v2, 0100.v1, 0103.v1, 0104.v1 and 0106.v1–0108.v1; V14: CM-C-0092.v2, 0093.v3, 0110.v1 and 0116.v1; V15: CM-C-0092.v3 and 0093.v4; V16: CM-C-0092.v4; V17: CM-C-0092.v5 and 0143.v1; V18: CM-C-0092.v6 and 0156.v1; V19: CM-C-0092.v7, 0164.v1 and 0172.v1; V20: CM-C-0092.v8 and 0175.v1, 0176.v1, 0178.v1 and 0179.v1](../../series/chainsaw-man/EVIDENCE_CLAIM_AND_COUNTERREADING_LEDGER.md)
+  - [`cm-state-ledger` — State ledger V12: CM-S-0126 and Yoru's directed ties; V13 and V14 updates to CM-S-0126; V15 and V16 updates to CM-S-0126; V17: CM-K-0237; V18: CM-K-0251, 0252, 0254, 0255 and 0259, CM-REL-0555, 0556, 0565, 0566, 0573, 0574, 0579 and 0580; V19: CM-K-0264, 0265, 0271 and CM-REL-0663, 0664 and returning dyads CM-REL-0311, 0312, 0339, 0340, 0565, 0566; V20: CM-S-0126 update, CM-K-0277, 0278 and 0283 and CM-REL-0677, 0679, 0681, 0687, 0693 and 0729](../../series/chainsaw-man/STATE_KNOWLEDGE_AND_RELATIONSHIP_LEDGER.md)
   - [`cm-v12-reading` — V12 deep reading: the War Devil's debut, weapon creation, shared-body takeover and the naming exchange with Asa](../../series/chainsaw-man/readings/CM_JP_V12_READING.md)
   - [`cm-v13-reading` — V13 deep reading: seizing and yielding Asa's body, explaining her weapon rules, being fooled by Haruka and steering Asa toward Denji](../../series/chainsaw-man/readings/CM_JP_V13_READING.md)
   - [`cm-v14-reading` — V14 deep reading: shared-body mechanics, the failed weaponization of Denji, subjection by Nayuta, a first interior passage and flight](../../series/chainsaw-man/readings/CM_JP_V14_READING.md)
@@ -784,7 +820,8 @@ Reviewed analysis subjects in the `chainsaw-man` namespace of the [Character Ana
   - [`cm-v17-reading` — V17 deep reading: emerging with new speed after the Room 606 sword and routing Yoshida](../../series/chainsaw-man/readings/CM_JP_V17_READING.md)
   - [`cm-v18-reading` — V18 deep reading: the raid, the forced reassembly of Chainsaw Man, the fight with Quanxi and the safehouse](../../series/chainsaw-man/readings/CM_JP_V18_READING.md)
   - [`cm-v19-reading` — V19 deep reading: the coercive alley assault, the Black Chainsaw Man battle and the loss of both arms](../../series/chainsaw-man/readings/CM_JP_V19_READING.md)
-  - [`cm-voice-register` — Voice register V12: CM-L-0100, War Devil; CM-L-0101; V13: CM-L-0111 and 0113; V14: CM-L-0122 and 0123; V15: CM-L-0129; V16: CM-L-0142; V17: CM-L-0158; V18: CM-L-0169, 0170, 0172, 0173 and 0175; V19: CM-L-0179](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
+  - [`cm-v20-reading` — V20 deep reading: turning her own devil children into gauntlets, the attack on Black Chainsaw Man, powerlessness inside the World of Aging and her two kisses with Denji](../../series/chainsaw-man/readings/CM_JP_V20_READING.md)
+  - [`cm-voice-register` — Voice register V12: CM-L-0100, War Devil; CM-L-0101; V13: CM-L-0111 and 0113; V14: CM-L-0122 and 0123; V15: CM-L-0129; V16: CM-L-0142; V17: CM-L-0158; V18: CM-L-0169, 0170, 0172, 0173 and 0175; V19: CM-L-0179; V20: CM-L-0192 and 0193](../../series/chainsaw-man/VISUAL_LANGUAGE_AND_RECURRENCE_REGISTER.md)
 
 <a id="yuko"></a>
 
