@@ -29,6 +29,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - `v13-v18`: LIGHT_NOVEL VOLUME 13–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Akihiro Ruka: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Akihiro Ruka: ordinary life rows GL-127](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Akihiro Ruka: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Akihiro Ruka: rows in the cumulative ledger through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Akihiro Ruka: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_RUKA_CHARACTER_MONOGRAPH.md)
@@ -55,7 +56,9 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Analytical coverage:
   - `v01-v18`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
+  - [`ledger-agreements` — Asamura Taichi: agreement and boundary rows GA-038, GA-044](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#agreements-and-boundaries)
   - [`ledger-directed-ties` — Asamura Taichi: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Asamura Taichi: ordinary life rows GL-002, GL-019, GL-037, GL-048, GL-105, GL-136](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Asamura Taichi: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Asamura Taichi: voice rows GV-030, GV-076 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`model` — Asamura Taichi: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_TAICHI.md)
@@ -186,7 +189,9 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
 - Analytical coverage:
   - `v01-v18`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
+  - [`ledger-agreements` — Ayase Akiko: agreement and boundary rows GA-014, GA-017, GA-048, GA-055, GA-062, GA-063](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#agreements-and-boundaries)
   - [`ledger-directed-ties` — Ayase Akiko: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Ayase Akiko: ordinary life rows GL-001, GL-018, GL-038, GL-049, GL-081, GL-100, GL-103, GL-104, GL-117](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Ayase Akiko: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Ayase Akiko: rows in the cumulative ledger through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`model` — Ayase Akiko: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_AKIKO.md)
@@ -318,6 +323,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - `v03-v14`: LIGHT_NOVEL VOLUME 3–14 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Fujinami Kaho: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Fujinami Kaho: ordinary life rows GL-024, GL-025, GL-026, GL-044, GL-055, GL-126](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Fujinami Kaho: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Fujinami Kaho: voice rows GV-013, GV-014, GV-066 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Fujinami Kaho: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_FUJINAMI_CHARACTER_MONOGRAPH.md)
@@ -347,6 +353,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - `v14-v18`: LIGHT_NOVEL VOLUME 14–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Kaneko Mayu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Kaneko Mayu: ordinary life rows GL-129](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Kaneko Mayu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Kaneko Mayu: voice rows GV-072 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Kaneko Mayu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MAYU_CHARACTER_MONOGRAPH.md)
@@ -374,6 +381,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - `v14-v18`: LIGHT_NOVEL VOLUME 14–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Kikuchi Yuma: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Kikuchi Yuma: ordinary life rows GL-123](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Kikuchi Yuma: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Kikuchi Yuma: voice rows GV-067 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Kikuchi Yuma: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KIKUCHI_CHARACTER_MONOGRAPH.md)
@@ -401,6 +409,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - `v09-v16`: LIGHT_NOVEL VOLUME 9–16 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Kozono Erina: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Kozono Erina: ordinary life rows GL-122](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Kozono Erina: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Kozono Erina: voice rows GV-064, GV-065 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Kozono Erina: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KOZONO_CHARACTER_MONOGRAPH.md)
@@ -435,6 +444,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`ad-s14-reading` — Kudo Eiha: reading of the side story (S14) in another days, including the first ethics lecture (AD-029)](../../series/days-with-my-stepsister/readings/GIMAI_AD_S14_SUPPLEMENTAL_READING.md)
   - [`ad-s16-reading` — Kudo Eiha: reading of the side story (S16) in another days](../../series/days-with-my-stepsister/readings/GIMAI_AD_S16_SUPPLEMENTAL_READING.md)
   - [`ledger-directed-ties` — Kudo Eiha: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Kudo Eiha: ordinary life rows GL-023, GL-132](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Kudo Eiha: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Kudo Eiha: voice rows GV-010, GV-079 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Kudo Eiha: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KUDO_CHARACTER_MONOGRAPH.md)
@@ -464,6 +474,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - `v01-v18`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Maru Tomokazu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Maru Tomokazu: ordinary life rows GL-004, GL-020, GL-041, GL-057, GL-134](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Maru Tomokazu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Maru Tomokazu: voice rows GV-012, GV-020, GV-077 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`model` — Maru Tomokazu: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_MARU.md)
@@ -498,6 +509,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - `v11-v11`: LIGHT_NOVEL VOLUME 11–11 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Melissa Wu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Melissa Wu: ordinary life rows GL-128](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Melissa Wu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Melissa Wu: voice rows GV-070 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Melissa Wu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_MELISSA_CHARACTER_MONOGRAPH.md)
@@ -526,6 +538,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - `v14-v18`: LIGHT_NOVEL VOLUME 14–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Mizukami Kyoka: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Mizukami Kyoka: ordinary life rows GL-130](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Mizukami Kyoka: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Mizukami Kyoka: voice rows GV-073 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Mizukami Kyoka: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_KYOKA_CHARACTER_MONOGRAPH.md)
@@ -553,6 +566,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - `v14-v17`: LIGHT_NOVEL VOLUME 14–17 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Nakamura Hironobu: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Nakamura Hironobu: ordinary life rows GL-124](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Nakamura Hironobu: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Nakamura Hironobu: voice rows GV-068 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Nakamura Hironobu: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_NAKAMURA_CHARACTER_MONOGRAPH.md)
@@ -580,6 +594,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - `v01-v18`: LIGHT_NOVEL VOLUME 1–18 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Narasaka Maaya: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Narasaka Maaya: ordinary life rows GL-005, GL-021, GL-039, GL-040, GL-133](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Narasaka Maaya: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Narasaka Maaya: voice rows GV-019, GV-029, GV-078 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`model` — Narasaka Maaya: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_MAAYA.md)
@@ -619,6 +634,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - [`ad-s14-reading` — Yomiuri Shiori: reading of the side story (S14) in another days](../../series/days-with-my-stepsister/readings/GIMAI_AD_S14_SUPPLEMENTAL_READING.md)
   - [`ad-s16-reading` — Yomiuri Shiori: reading of the side story (S16) in another days](../../series/days-with-my-stepsister/readings/GIMAI_AD_S16_SUPPLEMENTAL_READING.md)
   - [`ledger-directed-ties` — Yomiuri Shiori: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Yomiuri Shiori: ordinary life rows GL-003, GL-022, GL-043, GL-056, GL-070, GL-135](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Yomiuri Shiori: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Yomiuri Shiori: rows in the cumulative ledger through V18 (Voice)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`model` — Yomiuri Shiori: operational character model](../../series/days-with-my-stepsister/reconstruction/GIMAI_MODEL_SHIORI.md)
@@ -653,6 +669,7 @@ Reviewed analysis subjects in the `days-with-my-stepsister` namespace of the [Ch
   - `v07-v13`: LIGHT_NOVEL VOLUME 7–13 (inclusive); continuity `days-with-my-stepsister-japanese-light-novels`
 - Reviewed current evidence:
   - [`ledger-directed-ties` — Yoshida Masaya: rows in the cumulative ledger through V18 (Directed ties)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#directed-ties)
+  - [`ledger-ordinary-life` — Yoshida Masaya: ordinary life rows GL-125](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#ordinary-life)
   - [`ledger-people` — Yoshida Masaya: rows in the cumulative ledger through V18 (People)](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#people)
   - [`ledger-voice` — Yoshida Masaya: voice rows GV-069 in the character, relationship and voice ledger](../../series/days-with-my-stepsister/GIMAI_CHARACTER_RELATIONSHIP_AND_VOICE_LEDGER.md#voice)
   - [`monograph` — Yoshida Masaya: character monograph](../../series/days-with-my-stepsister/monographs/GIMAI_YOSHIDA_CHARACTER_MONOGRAPH.md)
