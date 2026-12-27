@@ -5,13 +5,13 @@ artifact_type: execution_admission_audit
 series: "Shuukura / 週に一度クラスメイトを買う話"
 series_id: shuukura
 generation: SHUUKURA_V2
-version: "1.71"
+version: "1.73"
 status: active_provisional
 scope: "Verified foundation, bounded source admission, exposure limits and atomic recovery"
-source_boundary: "LN01–10 and 23 supplements retained. Kakuyomu E0001–E0039 through complete accepted introduction, with method 0.3 from E0037. E0040 next after publication clearance. V1 and later releases excluded."
+source_boundary: "LN01–10 and 23 supplements retained. Kakuyomu E0001–E0040 through complete accepted introduction, with method 0.3 from E0037. E0041 next after publication clearance. V1 and later releases excluded."
 canonical_home: series/shuukura/08 Audits and Handoffs/SHUUKURA_V2_RUN_ADMISSION_AND_CHECKPOINT.md
 created: "2026-10-17"
-review_status: E0039_ACCEPTED_LN_PRIMARY_NEXT_E0040_AFTER_PUBLICATION
+review_status: E0040_ACCEPTED_LN_PRIMARY_NEXT_E0041_AFTER_PUBLICATION
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
@@ -19,6 +19,22 @@ do_not_use_as_literary_evidence: true
 ---
 
 # Run admission and checkpoint
+
+## Retrospective corrections to Japanese volumes 1–5
+
+This [evidence audit](SHUUKURA_V2_LN_01_05_EVIDENCE_AUDIT.md) and the four ledger revisions at 1.65 supersede only the identified findings. The unit boundary below is unchanged. The revision records 91 earlier identities and two state corrections. It carries 317 claim identities with 1,303 versions in 1,810 rows, 2,408 proposition identities with 3,098 versions in as many rows and 211 rule identities with 567 distinct versions in 586 rows including 19 repeats. The changes include the difference between a thought and a demand, attempts to end contact, and what Sendai could know at the end of volume 5. Preserve all original reading, character, forecast and outcome records. No validation or formal grade change.
+
+The [map](../CURRENT_STATE_AND_CORPUS_MAP.md#current-operation) remains the first read. I1 stays at 67/458, combined coverage at 73/464, Kakuyomu at 40/431 and Narō at 0/290. KAK-JP-E0041 remains next after exact publication verification and a new entry freeze. Use the retrospective record when interpreting older evidence. No reclassification of an earlier episode or transfer of an LN finding into the web witness follows.
+
+## E0040 endpoint
+
+This entry supersedes prior next-step instructions through the whole [E0040 introduction](SHUUKURA_V2_KAK_JP_E0040_TRANSACTION_AUDIT.md). On 27 December 2026 UTC [E0039](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52082157576) at `944b2d6cd15d39e22d7d35ed3375cb955c93fa60` and the [synchronized branch](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52083291081) at `54523eef471e8ca250b0e0d4024ce4e84b8de5ce` passed exact audits and remote verification. [PR 1129](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/pull/1129) integrated method 0.3 and E0037–39 into [main](https://github.com/deep-blue-zero/anime-manga-ln-games-analysis/actions/runs/52084584917) at `4335172c64b6b48c7482cdc3e2f93eac36da19cc`. The merge preserved the whole audited tree. Each run passed all 609 tests. The main result followed entry. A new publication and independent integration are required for E0040.
+
+The [reading](../03%20Web%20and%20Supplemental%20Readings/SHUUKURA_V2_KAK_JP_E0040_DEEP_READING.md) follows the question Sendai declines to answer through her own effort to elicit an answer over dinner. Miyagi frees her after a practical objection, reports no wrist mark and rejects a role reversal. She asks Sendai to cook. The two eat together while Sendai questions her own participation. Permission to repeat the meal meets a conditional reply. No specific next meal or shared limit follows. Sendai’s own account, her observations of Miyagi and their latest exchange reach E0040. Miyagi’s own account and her view of Sendai, Maika, Ami and Ibaraki remain at E0037.
+
+- [Coverage](../00%20Frameworks%20and%20Methods/SHUUKURA_SOURCE_INVENTORY.md#edition-comparison-and-accounting) includes 10 LN volumes, 23 supplements, 36 earlier full web readings and four mixed episodes. I1 67/458, with the five additions 72/463, combined 73/464. At ordinal 67, the web title and all 146 positions meet LN02 chapter 2 L232–318. Of 87 written web positions, 65 received direct treatment and 22 bounded reuse.
+- The [four ledgers](../04%20Longitudinal%20Ledgers/SHUUKURA_CHARACTER_STATE_AND_READINESS_LEDGER_CONTINUATION_01.md#e0040-cumulative-revision-164) at 1.64 retain eleven parts. They hold 317 claim IDs and 1,296 versions in 1,803 rows, 2,408 proposition IDs and 3,078 versions in as many rows, and 211 rule IDs and 556 version pairs in 575 rows including 19 repeats. No standing term added. The 18 forecasts and 13 attempts retain all historical qualifications. M0.13 and S0.14 remain draft, noncurrent, UNTESTED, zero validated domains.
+- KAK-JP-E0041, ordinal 68, requires verification of this introduction and publication, exact branch and trusted audit, any housekeeping child, inbound changes, PR and holds before a new freeze and independent assignments. Retain 391 remaining episodes, Narō 0/290, 51 gap identities with 47 unresolved, 27 overlapping discovery duties, all dependent G3–G7 work and V1 quarantine. No pause, expanded scope or promotion.
 
 ## E0039 endpoint
 
