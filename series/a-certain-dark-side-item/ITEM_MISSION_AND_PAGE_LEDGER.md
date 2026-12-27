@@ -3,7 +3,7 @@ title: "A Certain Dark Side ITEM — Mission and page ledger"
 artifact_id: ITEM_MISSION_AND_PAGE_LEDGER
 artifact_type: longitudinal_ledger
 series: a-certain-dark-side-item
-version: "2.10"
+version: "2.11"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -381,3 +381,5 @@ DEFERRED_EVIDENCE continues for the other earlier cases. New and changed decisio
 - Shiokishi's assent, reminder and question about drinking show familiarity without enough history of a relationship. The survivor's possible job and innocence chiefly reach the reader through other people. Seek more independent conduct from each. Do not identify the director with any prior interlocutor solely by office (12.3–28, 13.25–55). Other passengers, alleged victims, company employees, reporters, clients, bystanders and professionals in explanations need their own identifiable action beyond a single reported interest, reaction or hypothetical example (02.32–46, 02.97–107, 03.201–209, 03.369–395, 04.38–45, 13.24–46).
 
 **Readiness.** Forty-nine qualified, of whom forty-five await a first portrait and four a successor. Extend the studies of friendship and shared responsibility to the imposed place of a fourth, the protection of dependents and the difficulty of knowing who acted through a device. The last outstanding V03 prospective question now has a first occasion reserved for separate assessment. None may be retried. All model and study boundaries remain unchanged. Next source freeze V06.
+
+**Integration note · 2026-12-27 · limit on the four prospective trials.** From committed records only. Q04 and this section reserve first occasions for M5, T5, K5 and F5. No committed file gives their locators, stopping points, earlier rejected occasions, changes of state or exposure, which Q03c requires before fit. The principal and critical reader knew the questions and answers during V04 and V05. Until a selection record fixed before the later reading is linked, with each reader's actual access, treat all four selections as retrospective and claim no first-opportunity or predictive credit. If no such record exists, say so here and do not reconstruct one. The questions, answers and rule against retries stand. The V04 and V05 readings do not depend on these trials.
