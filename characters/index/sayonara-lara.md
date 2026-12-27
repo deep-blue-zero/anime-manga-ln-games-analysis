@@ -93,6 +93,7 @@ Reviewed analysis subjects in the `sayonara-lara` namespace of the [Character An
 - Analytical coverage:
   - `bounded-literary-scope`: ANIME EPISODE: Dedicated E02-E12 literary analysis with childhood retrospection: bounded care, boxing ambition, family disclosure, loneliness, relationship naming and resistance to unilateral departure. Her reported death/revival does not establish precise choreography, a confirmed romantic pairing or a resolved future arrangement.; continuity `sayonara-lara-anime`
 - Reviewed current evidence:
+  - [`lara-mari-relationship-study` — Lara and Mari directional relationship study](../../series/sayonara-lara/05_Relationships/SYL_LARA_MARI_RELATIONSHIP.md) — **active provisional authority**
   - [`reviewed-literary-monograph` — Mari Otsu provisional literary monograph](../../series/sayonara-lara/04_Characters/SYL_MARI_MONOGRAPH.md) — **active provisional authority**
 
 <a id="rowan"></a>
