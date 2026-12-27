@@ -3,14 +3,14 @@ title: "Overlord — Source register"
 artifact_id: OVL_SOURCE_REGISTER
 artifact_type: source_register
 series: overlord
-version: "1.7"
+version: "1.9"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: OVL-INITIAL
 authority_scope: "C1-verified witness bindings, component classification, exclusions and activation boundaries"
-source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; V01–V05 closed (OVL-TX-0001/OVL_CP01/OVL-REV-0003, OVL-TX-0002/OVL-REV-0004, OVL-TX-0003/OVL-REV-0005, OVL_CP02/OVL-REV-0006, OVL-TX-0004/OVL-REV-0007, OVL-TX-0005/OVL-REV-0008); V06 authorized next"
+source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; V01–V06 closed (OVL-TX-0001/OVL_CP01/OVL-REV-0003, OVL-TX-0002/OVL-REV-0004, OVL-TX-0003/OVL-REV-0005, OVL_CP02/OVL-REV-0006, OVL-TX-0004/OVL-REV-0007, OVL-TX-0005/OVL-REV-0008, OVL-TX-0006/OVL-REV-0009); OVL_CP03 longitudinal reconciliation authorized next"
 canonical_home: series/overlord/OVL_SOURCE_REGISTER.md
 created: 2026-11-15
 last_updated: 2026-12-27
@@ -60,7 +60,7 @@ On 2026-12-26, deterministic container verification independently recomputed exa
 | `OVL-JP-V03-W01` | オーバーロード3　鮮血の戦乙女 | 6,349,354 | `657ef7edd6312b535eaf54f3cd7ba44ec12fc40e8b1c72c9bffaf3ed627f836d` | 37 / 27 | `2017-12-01` (`ver.007`); print `2013-04-11` 1st / `2017-04-15` 20th | `ADMITTED_CLOSED` (`OVL-TX-0003`) |
 | `OVL-JP-V04-W01` | オーバーロード4　蜥蜴人の勇者たち | 8,269,057 | `222e5d8d5c68dfc228696680a88e8b5a29fd7ec1d1e79bef92b9bfffc622b5b8` | 38 / 33 | `2017-12-01` (`ver.004`); print `2013-08-12` 1st / `2017-04-15` 18th | `ADMITTED_CLOSED` (`OVL-TX-0004`) |
 | `OVL-JP-V05-W01` | オーバーロード5　王国の漢たち ［上］ | 6,195,254 | `4dd8eaba8cc467e5779f9c82d7c304397fe5363a88225c3f3e754efad5a74897` | 37 / 33 | `2017-12-01` (`ver.003`); print `2014-01-09` 1st / `2017-04-15` 17th | `ADMITTED_CLOSED` (`OVL-TX-0005`, upper; closed before `V06`) |
-| `OVL-JP-V06-W01` | オーバーロード6　王国の漢たち ［下］ | 9,793,532 | `0f88cecd8bc4e9c743cf402e3947fb70d1c259929e66e134feb6e82592e499dd` | 43 / 37 | `2017-12-01` (`ver.002`); print `2014-02-12` 1st / `2017-04-15` 17th | `VERIFIED_UNADMITTED` (lower; gated on `V05`) |
+| `OVL-JP-V06-W01` | オーバーロード6　王国の漢たち ［下］ | 9,793,532 | `0f88cecd8bc4e9c743cf402e3947fb70d1c259929e66e134feb6e82592e499dd` | 43 / 37 | `2017-12-01` (`ver.002`); print `2014-02-12` 1st / `2017-04-15` 17th | `ADMITTED_CLOSED` (`OVL-TX-0006`, lower; closed after `V05`) |
 | `OVL-JP-V07-W01` | オーバーロード7　大墳墓の侵入者 | 8,876,088 | `1f11a9b2ea411a3f4be25206c42562a9bdf8243ce592d22b738b2477ffdd2b19` | 39 / 28 | `2017-12-01` (`ver.005`); print `2014-09-11` 1st / `2017-04-15` 16th | `VERIFIED_UNADMITTED` |
 | `OVL-JP-V08-W01` | オーバーロード8　二人の指導者 | 10,058,054 | `23289ac84ebcbe23640b6edf1588549944ae83ef31300233cf45f0bb0ab61ba6` | 43 / 26 | `2017-12-01` (`ver.002`); print `2015-01-07` 1st / `2017-04-15` 15th | `VERIFIED_UNADMITTED` |
 | `OVL-JP-V09-W01` | オーバーロード9　破軍の魔法詠唱者 | 10,063,118 | `5d8afa71d36d07c7ff71b8c6228e38c74e0840a8985e03537d5562463678e3c1` | 41 / 29 | `2017-12-01` (`ver.004`); print `2015-07-10` 1st / `2017-04-15` 13th | `VERIFIED_UNADMITTED` |
@@ -140,6 +140,19 @@ Independent non-narrative `TEXT` (`S37`, `S05`, `S34`) and `STILL_IMAGE` (`S04`,
 | `S31` | Creator afterword (`あとがき`) | `POST_FREEZE_PARATEXT_TEXT` | `26` `<p>` (`15` non-empty); inspected post-prose-freeze strictly as creator commentary (future-volume remarks quarantined) |
 | `S32`, `S34` | Illustrator postscript gag spread (`Postscript by So-bin`, explicitly negated gag, zero V06 spoilers) & closing decorative endpiece spread | `POST_FREEZE_PARATEXT_ART` | `2` page images; custodian-screened and cleared of future-volume spoiler/ad risk (`2026-12-26`) |
 | `S36` | Bibliographic colophon (`奥付`) | `BIBLIOGRAPHIC_ONLY` | `19` `<p>`; custodian-verified (`ver.003`, 17th printing base) |
+
+**`OVL-JP-V06-W01` verified component partition (`43/43` spine members; `4,436/4,436` paragraphs round-trip verified; `37` spine image occurrences = `30` page images + `7` inline gaiji occurrences of a single verified tate-chū-yoko glyph `!!!` across `S15`, `S18`, `S21`, `S28`; screened by isolated `V06 Quarantined Source Custodian` on 2026-12-27):**
+
+| Spine range | Member class | Admission / disclosure lane | Scope & counts |
+| --- | --- | --- | --- |
+| `S01`–`S06`, `S08` | Cover, `4` front color plates (`kuchie-001`–`004`), title page, illustrated ToC | `POST_FREEZE_PARATEXT_ART` | `7` page images; withheld strictly until V06 prose-end freeze (`S30 P0245`) |
+| `S07`, `S09`, `S41`, `S43` | Caution notice, text ToC, design credit, retailer watermark (`S43-I01`) | `EXCLUDED_APPARATUS` | `25` non-narrative `<p>` + `1` custodian-verified vendor logo (`S43-I01`); excluded from narrative |
+| `S10`–`S11`, `S13`–`S14`, `S16`–`S17`, `S19`–`S20`, `S23`–`S24`, `S26`–`S27`, `S29` | Ch. 6–11 paired spreads and Epilogue opener illustration | `ADMITTED_NARRATIVE_ART` | `13` in-position original illustrations (`STILL_IMAGE` lane) |
+| `S12`, `S15`, `S18`, `S21`–`S22`, `S25`, `S28`, `S30` | Main narrative prose (Ch. 6, Ch. 7, Ch. 8, Ch. 9, `S22` unindexed Intermission/bridge, Ch. 10, Ch. 11, Epilogue) | `ADMITTED_NARRATIVE_TEXT` | `8` spine XHTMLs; `4,372` `<p>` (`4,235` non-empty); `837` ruby annotations; `4` emphasis spans (`S21`: `3`, `S28`: `1`); `7` inline gaiji `!!!` (`S15`: `1`, `S18`: `3`, `S21`: `1`, `S28`: `2`) |
+| `S31`–`S37` | Back-of-book character sheets (`キャラクター紹介`, divider + `6` character sheets) | `POST_FREEZE_PARATEXT_ART` | `7` page images; inspected post-prose-freeze strictly as labeled paratext |
+| `S38` | Creator afterword (`あとがき`) | `POST_FREEZE_PARATEXT_TEXT` | `20` `<p>` (`11` non-empty); inspected post-prose-freeze strictly as creator commentary (future-volume remarks quarantined) |
+| `S39`, `S40` | Illustrator postscript sketch (`Postscript by So-bin`) & closing decorative endpiece spread | `POST_FREEZE_PARATEXT_ART` | `2` page images; custodian-screened and cleared of future-volume spoiler/ad risk (`2026-12-27`) |
+| `S42` | Bibliographic colophon (`奥付`) | `BIBLIOGRAPHIC_ONLY` | `19` `<p>`; custodian-verified (`ver.002`, 17th printing base) |
 
 ## First-start source and locator gate
 
