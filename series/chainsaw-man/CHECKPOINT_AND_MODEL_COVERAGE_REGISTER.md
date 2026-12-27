@@ -870,13 +870,15 @@ These entries correct the [V16 reading](readings/CM_JP_V16_READING.md) and the r
 
 ### Errata to `CM-CP-09` and the rows it updated (2026-12-27)
 
-These entries correct [CM_CP09](checkpoints/CM_CP09.md) and the live rows changed with it. The checkpoint keeps its accepted wording. The corrections restore text from the committed rows CP09 started from. No rating changes, no page was reinspected, and no new `CM-R` ID is used.
+These entries correct [CM_CP09](checkpoints/CM_CP09.md) and the live rows changed with it. The checkpoint keeps its accepted wording. The three coverage corrections restore text from the committed rows CP09 started from; the two relationship corrections narrow claims to the evidence cited. No rating changes, no page was reinspected, and no new `CM-R` ID is used.
 
 | Record corrected | Correction | State |
 |---|---|---|
 | `CM-MC-0018` (`NAYUTA`); CP09 §6.2 item 6 | CP09 holds every rating from the `V15` baseline aligned at `CM-TX-0016`, but its rewrite of the row dropped the evidence for each cell of that baseline. CP09 records only the `S1`, `S4`, `S6` and `D10` grounds, so the rest had no current home. | RESTORED in the live row, marked as the `V11`–`V15` basis. |
 | `CM-MC-0013` (`YOSHIDA_HIROFUMI`); CP09 §6.2 item 3, "`100%` of steward-restored abstention bounds preserved" | The rewritten row dropped the limit on his long-term allegiance and shortened the one on the white-sneakered donor `CM-S-0160`. | RESTORED in the live row. |
 | `CM-MC-0017` (`YUKO`); CP09 §6, non-returning models preserved "verbatim" | The row lost its `V15` echo locators, "number-neutral" on `親(おや)` (“parent[s]”), "bonfire debris", and "undisclosed" on the Justice Devil's price and identity. | RESTORED; only the `V16` count is added. |
+| `CM-REL-0455` (Nayuta → Barem); CP09 §1.4 item 1, §2 | CP09 finds no panel of the two together, and the row's only support is Barem's targeting of her, which belongs to `CM-REL-0456`. Nothing shows what Nayuta knows of Barem or how she responds. The total of `486` counts paired rows, so it does not mean `486` evidenced directions. | QUALIFIED in the live row; the pair is kept. |
+| `CM-REL-0487`/`0488` (Kiga ↔ Haruka); CP09 §2, and §6.2 item 7 where it cites Haruka's compartmentalization | `V16 / i0180`–`i0181` shows that Haruka did not know of the weapons, not that Kiga kept it from him. His `V15 / i0173` line is outward assent, not proof that he gave up his own judgment. | QUALIFIED in the live rows; responsibility stays unresolved under `CM-D-0069`. |
 
 ### Errata to `CM-TX-0017` and the V17 records (2026-12-27)
 
