@@ -19,7 +19,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [`azur-lane`](characters/index/azur-lane.md) | 5 |
 | [`birdie-wing`](characters/index/birdie-wing.md) | 27 |
 | [`blue-archive`](characters/index/blue-archive.md) | 47 |
-| [`chainsaw-man`](characters/index/chainsaw-man.md) | 18 |
+| [`chainsaw-man`](characters/index/chainsaw-man.md) | 21 |
 | [`chiramune`](characters/index/chiramune.md) | 10 |
 | [`classroom-of-the-elite`](characters/index/classroom-of-the-elite.md) | 8 |
 | [`cornered-mouse`](characters/index/cornered-mouse.md) | 4 |
@@ -279,6 +279,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Erwin Smith](characters/index/attack-on-titan.md#erwin-smith) | Attack on Titan manga | `attack-on-titan:erwin-smith@manga` | — |
 | [Eve](characters/index/birdie-wing.md#eve) | Birdie Wing television anime | `birdie-wing:eve@television-anime` | Evangeline F. Kimishima; Eve Aleon; Evangeline Barton; イヴァンジェリン・バートン; イヴ |
 | [Evileye](characters/index/overlord.md#evileye) | Japanese light novels | `overlord:evileye@japanese-light-novels` | イビルアイ |
+| [Fami](characters/index/chainsaw-man.md#fami) | Japanese main manga | `chainsaw-man:fami@japanese-manga` | キガ; Kiga |
 | [Fanbook Medusa dungeon owner](characters/index/konosuba.md#fanbook-medusa-dungeon-owner) | Original light-novel continuity, bounded source-specific study | `konosuba:fanbook-medusa-dungeon-owner@original-light-novel` | — |
 | [Feit](characters/index/konosuba.md#feit) | Original light-novel continuity, bounded character study | `konosuba:feit@original-light-novel` | Faitifore; ふぇいとふぉー; フェイトフォー |
 | [Felt](characters/index/re-zero.md#felt) | Re:Zero main light novel | `re-zero:felt@light-novel` | — |
@@ -299,6 +300,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Fukuga Ikuo](characters/index/fx-fighter-kurumi-chan.md#fukuga-ikuo) | Japanese manga | `fx-fighter-kurumi-chan:fukuga-ikuo@manga` | 福賀郁夫; Fukuga Ikuo |
 | [Fukuga Kozue](characters/index/fx-fighter-kurumi-chan.md#fukuga-kozue) | Japanese manga | `fx-fighter-kurumi-chan:fukuga-kozue@manga` | 福賀梢; Fukuga Kozue |
 | [Fukuga Kurumi](characters/index/fx-fighter-kurumi-chan.md#fukuga-kurumi) | Japanese manga | `fx-fighter-kurumi-chan:fukuga-kurumi@manga` | 福賀くるみ; Fukuga Kurumi |
+| [Fumiko Mifune](characters/index/chainsaw-man.md#fumiko-mifune) | Japanese main manga | `chainsaw-man:fumiko-mifune@japanese-manga` | 三船フミコ; Mifune Fumiko |
 | [Funifura](characters/index/konosuba.md#funifura) | Original light-novel continuity, scoped current monograph | `konosuba:funifura@original-light-novel` | ふにふら |
 | [Furina](characters/index/genshin-impact.md#furina) | Genshin Impact game | `genshin-impact:furina@game` | — |
 | [Futaba Anzu](characters/index/the-idolmaster.md#futaba-anzu) | Cinderella Girls mobile games | `the-idolmaster:futaba-anzu@cinderella-girls-mobile-games` | — |
@@ -616,6 +618,7 @@ Each reviewed analysis subject is listed once below and links to its generated n
 | [Mini Yaemori](characters/index/rent-a-girlfriend.md#mini-yaemori) | Main manga continuity | `rent-a-girlfriend:mini-yaemori@manga` | — |
 | [Minori](characters/index/project-sekai.md#minori) | Project SEKAI game — MORE MORE JUMP! | `project-sekai:minori@game` | — |
 | [Mio Komatsu](characters/index/shuukura.md#mio-komatsu) | Original Japanese light-novel continuity and author supplements | `shuukura:mio-komatsu@original-light-novel` | 小松澪; Komatsu Mio |
+| [Miri Sugo](characters/index/chainsaw-man.md#miri-sugo) | Japanese main manga | `chainsaw-man:miri-sugo@japanese-manga` | ソードマン; 須郷ミリ; Sugō Miri |
 | [Misaki Nagisa](characters/index/chiramune.md#misaki-nagisa) | Chiramune light novel | `chiramune:misaki-nagisa@light-novel` | — |
 | [Misao](characters/index/peach-girl.md#aki-misao) | Japanese manga | `peach-girl:aki-misao@manga` | 安芸操; 操ちゃん; Aki Misao |
 | [Mitsurugi Kyouya](characters/index/konosuba.md#mitsurugi-kyouya) | Original light-novel continuity, scoped current monograph | `konosuba:mitsurugi-kyouya@original-light-novel` | ミツルギ・キョウヤ; 御剣響夜 |
