@@ -3,12 +3,12 @@ title: "A Certain Scientific Railgun — Character, relationship and knowledge s
 artifact_id: RG_STATE_LEDGER
 artifact_type: longitudinal_state_ledger
 series: a-certain-scientific-railgun
-version: "1.88"
+version: "1.89"
 generation: INITIAL_BOOTSTRAP
 status: canonical
 authority_scope: active_sequential_state_ledger
 scope: "Character, relationship and knowledge states"
-source_boundary: "Japanese collected manga RG-JP-V01 through RG-JP-V10 complete & reconciled (2,287/2,287 spines accounted for, V01-V10 checkpoints frozen; 115p V03/V05/V06/V07/V08 extras excluded; 62p V01-V10 front/back paratext technically verified); historical V01-V09 rows RG-S001-RG-S479 partitioned losslessly under ledgers/ per RG_SYNTHESIS_ARCHITECTURE.md v1.4; RG-JP-V11 main chapters complete through V11_CH079 (228/248 spines read; 2,515 cumulative spines; 2,338 cumulative main-chapter span pages across 79 accepted chapters V01_CH001-V11_CH079; V11_PARATEXT_FRONT @1-@4 & V11_PARATEXT_BACK @247-@248 sealed pending V11_RECONCILIATION; V11_EXTRA_001 @81-@94 strictly skipped & excluded); V11_RECONCILIATION authorized next; V12_CH080-V20_CH162 unread; bonus extras, V21, adaptations, translations, and all other A Certain franchise works excluded"
+source_boundary: "Japanese collected manga RG-JP-V01 through RG-JP-V10 complete & reconciled (2,287/2,287 spines accounted for, V01-V10 checkpoints frozen; 115p V03/V05/V06/V07/V08 extras excluded; 62p V01-V10 front/back paratext technically verified); historical V01-V09 rows RG-S001-RG-S479 partitioned losslessly under ledgers/ per RG_SYNTHESIS_ARCHITECTURE.md v1.4; RG-JP-V11 fully reconciled (248/248 spines accounted for, V11 checkpoint frozen; 14p V11_EXTRA_001 excluded; 6p V11 front/back paratext technically verified; 2,535/2,535 cumulative spines across V01-V11; 2,338 cumulative main-chapter span pages across 79 accepted chapters V01_CH001-V11_CH079); RG-JP-V12 queued (V12_PARATEXT_FRONT @1-@4 sealed until V12_RECONCILIATION; V12_EXTRA_001-004 strictly excluded); V12_CH080 authorized next; V12_CH080-V20_CH162 unread; bonus extras, V21, adaptations, translations, and all other A Certain franchise works excluded"
 canonical_home: series/a-certain-scientific-railgun/RG_STATE_LEDGER.md
 supersedes: []
 superseded_by: []
@@ -17,7 +17,7 @@ do_not_use_as_current_authority: false
 
 # A Certain Scientific Railgun — state ledger
 
-Current admitted narrative frontier: **`V11_CH079`** (`第79話：啓示` in `RG-JP-V11`, `@213`–`@246`, `1`p title splash `@213` + `27`p continuous diegesis `@214`–`@240` + `6`p segregated Lane 2 Volume 11 back-matter `@241`–`@246`, `228/248` spines read; `2,515` cumulative spines accounted for/inspected across `V01`–`V11`; `2,338` cumulative main-chapter span pages across `79` accepted chapters `V01_CH001`–`V11_CH079`; `115`p reconciled `V03`–`V08` extras + `14`p excluded `V11_EXTRA_001`; `62`p reconciled `V01`–`V10` paratext; **`V11_RECONCILIATION`** authorized next to unseal `V11_PARATEXT_FRONT`/`BACK`, freeze `RG_V11_CHECKPOINT.md`, and queue `RG-JP-V12`, `RG-RUN-20261220-V01-V20`). All rows are append-only, bounded strictly to admitted `RG-JP-V01`–`RG-JP-V11` (`V11_CH079` `@214`–`@240` diegetic; `@213` splash & `@241`–`@246` segregated), and exclude `V11_EXTRA_001`, `V12_CH080`–`V20_CH162`, bonus/extra spans, `V21`, adaptations, translations, and other franchise works.
+Current admitted narrative frontier: **`V11_CH079` (`V11_RECONCILIATION` complete)** (`RG-JP-V11` `248/248` spines reconciled and frozen at [checkpoints/RG_V11_CHECKPOINT.md](checkpoints/RG_V11_CHECKPOINT.md); `2,535/2,535` cumulative spines accounted for across `V01`–`V11`: `2,338` cumulative main-chapter span pages across `79` accepted chapters `V01_CH001`–`V11_CH079` + `129`p excluded `V03`–`V11` extras + `68`p technically verified `V01`–`V11` front/back paratext; **`V12_CH080`** authorized next in `RG-JP-V12`, keeping `V12_PARATEXT_FRONT` `@1`–`@4` strictly sealed until `V12_RECONCILIATION` and excluding `V12_EXTRA_001`–`004`, `RG-RUN-20261220-V01-V20`). All rows are append-only, bounded strictly to admitted `RG-JP-V01`–`RG-JP-V11` (`V11_CH079` `@214`–`@240` diegetic; `@213` splash & `@241`–`@246` segregated), and exclude `V11_EXTRA_001`, `V12_CH080`–`V20_CH162`, bonus/extra spans, `V21`, adaptations, translations, and other franchise works.
 
 ## Archive partition index (`RG_SYNTHESIS_ARCHITECTURE.md` v1.4)
 

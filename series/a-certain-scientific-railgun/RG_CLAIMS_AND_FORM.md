@@ -3,12 +3,12 @@ title: "A Certain Scientific Railgun — Claims, counterreadings and form"
 artifact_id: RG_CLAIMS_AND_FORM
 artifact_type: claim_revision_and_form_register
 series: a-certain-scientific-railgun
-version: "1.92"
+version: "1.93"
 generation: INITIAL_BOOTSTRAP
 status: canonical
 authority_scope: active_sequential_claims_and_form_register
 scope: "Claims, counterreadings and form"
-source_boundary: "Japanese collected manga RG-JP-V01 through RG-JP-V10 complete & reconciled (2,287/2,287 spines accounted for, V01-V10 checkpoints frozen; 115p V03/V05/V06/V07/V08 extras excluded; 62p V01-V10 front/back paratext technically verified); historical V01-V09 claims/form/transactions partitioned losslessly under ledgers/ per RG_SYNTHESIS_ARCHITECTURE.md v1.4; RG-JP-V11 main chapters complete through V11_CH079 (228/248 spines read; 2,515 cumulative spines; 2,338 cumulative main-chapter span pages across 79 accepted chapters V01_CH001-V11_CH079; V11_PARATEXT_FRONT @1-@4 & V11_PARATEXT_BACK @247-@248 sealed pending V11_RECONCILIATION; V11_EXTRA_001 @81-@94 strictly skipped & excluded); V11_RECONCILIATION authorized next; V12_CH080-V20_CH162 unread; bonus extras, V21, adaptations, translations, and all other A Certain franchise works excluded"
+source_boundary: "Japanese collected manga RG-JP-V01 through RG-JP-V10 complete & reconciled (2,287/2,287 spines accounted for, V01-V10 checkpoints frozen; 115p V03/V05/V06/V07/V08 extras excluded; 62p V01-V10 front/back paratext technically verified); historical V01-V09 claims/form/transactions partitioned losslessly under ledgers/ per RG_SYNTHESIS_ARCHITECTURE.md v1.4; RG-JP-V11 fully reconciled (248/248 spines accounted for, V11 checkpoint frozen; 14p V11_EXTRA_001 excluded; 6p V11 front/back paratext technically verified; 2,535/2,535 cumulative spines across V01-V11; 2,338 cumulative main-chapter span pages across 79 accepted chapters V01_CH001-V11_CH079); RG-JP-V12 queued (V12_PARATEXT_FRONT @1-@4 sealed until V12_RECONCILIATION; V12_EXTRA_001-004 strictly excluded); V12_CH080 authorized next; V12_CH080-V20_CH162 unread; bonus extras, V21, adaptations, translations, and all other A Certain franchise works excluded"
 canonical_home: series/a-certain-scientific-railgun/RG_CLAIMS_AND_FORM.md
 supersedes: []
 superseded_by: []
@@ -17,7 +17,7 @@ do_not_use_as_current_authority: false
 
 # A Certain Scientific Railgun — claim and form register
 
-This distinct cumulative home preserves versions, formal evidence routes, and multi-agent unit transactions; full argument remains in full readings. Current admitted horizon: **`V11_CH079`** (`第79話：啓示`, `RG-JP-V11` `@213`–`@246`, `1`p title splash `@213` + `27`p continuous diegesis `@214`–`@240` + `6`p segregated Lane 2 Volume 11 back-matter `@241`–`@246`, `228/248` spines read; `2,515` cumulative spines accounted for/inspected across `V01`–`V11`; `2,338` cumulative main-chapter span pages across `79` accepted chapters `V01_CH001`–`V11_CH079`; **`V11_RECONCILIATION`** authorized next).
+This distinct cumulative home preserves versions, formal evidence routes, and multi-agent unit transactions; full argument remains in full readings. Current admitted horizon: **`V11_CH079` (`V11_RECONCILIATION` complete)** (`RG-JP-V11` `248/248` spines reconciled and frozen at [checkpoints/RG_V11_CHECKPOINT.md](checkpoints/RG_V11_CHECKPOINT.md); `2,535/2,535` cumulative spines accounted for across `V01`–`V11`; `2,338` cumulative main-chapter span pages across `79` accepted chapters `V01_CH001`–`V11_CH079`; **`V12_CH080`** authorized next in `RG-JP-V12`).
 
 ## Archive partition index (`RG_SYNTHESIS_ARCHITECTURE.md` v1.4)
 
@@ -28,7 +28,7 @@ To keep every tracked text file cleanly below the repository `1 MiB` review thre
 | [ledgers/RG_CLAIMS_AND_FORM_V01_V03.md](ledgers/RG_CLAIMS_AND_FORM_V01_V03.md) | `RG-JP-V01`–`RG-JP-V03` (`V01_CH001`–`V03_CH017`) | `RG-C001`–`RG-C171` (`171` rows) | `RG-F001`–`RG-F103` (`103` rows) | `17` unit transactions + `3` reconciliations + V01 supplementary Carbon audit |
 | [ledgers/RG_CLAIMS_AND_FORM_V04_V06.md](ledgers/RG_CLAIMS_AND_FORM_V04_V06.md) | `RG-JP-V04`–`RG-JP-V06` (`V04_CH018`–`V06_CH037`) | `RG-C172`–`RG-C395` (`224` rows) | `RG-F104`–`RG-F206` (`103` rows) | `20` unit transactions + `3` reconciliations |
 | [ledgers/RG_CLAIMS_AND_FORM_V07_V09.md](ledgers/RG_CLAIMS_AND_FORM_V07_V09.md) | `RG-JP-V07`–`RG-JP-V09` (`V07_CH038`–`V09_CH061`) | `RG-C396`–`RG-C605` (`210` rows) | `RG-F207`–`RG-F372` (`166` rows) | `24` unit transactions + `2` PR `#1019` errata + `3` reconciliations (`V07`–`V09`) |
-| `RG_CLAIMS_AND_FORM.md` *(this file)* | `RG-JP-V10`–`RG-JP-V12` (`V10_CH062`+) | `RG-C606`–`RG-C723` (`118` active rows through `V11_CH079`) | `RG-F373`–`RG-F498` (`126` active rows through `V11_CH079`) | `18` active unit transactions (`V10_CH062`–`V11_CH079`) + `V10_CH067` erratum + `V09`–`V10` reconciliations + compatibility anchor crosswalk |
+| `RG_CLAIMS_AND_FORM.md` *(this file)* | `RG-JP-V10`–`RG-JP-V12` (`V10_CH062`+) | `RG-C606`–`RG-C723` (`118` active rows through `V11_CH079`) | `RG-F373`–`RG-F498` (`126` active rows through `V11_CH079`) | `18` active unit transactions (`V10_CH062`–`V11_CH079`) + `V10_CH067` erratum + `V09`–`V11` reconciliations + compatibility anchor crosswalk |
 
 ## Claims, questions and predictions
 
@@ -813,3 +813,10 @@ Each accepted unit records exact source coverage, full reading path, State chang
   - `RG_CLAIMS_AND_FORM.md` (`v1.92`): Appended `RG-C717`–`RG-C723` (`7` claims incl. `RG-Q383`–`RG-Q387` dispositions & frozen Volume 11 exit register `RG-Q388`–`RG-Q392`) and `RG-F491`–`RG-F498` (`8` form rows).
   - `CURRENT_STATE_AND_CORPUS_MAP.md` (`v1.93`), `RG_SOURCE_AND_FRANCHISE_MAP.md` (`v1.92`), `RG_RECONSTRUCTION_CONTRACT.md` (`v1.83`, `REVIEWED / NO_READINESS_ASSESSMENT_CHANGE`).
 - **Next Permitted Operation:** **`V11_RECONCILIATION`** (unseal & technically verify `V11_PARATEXT_FRONT` `@1`–`@4` & `V11_PARATEXT_BACK` `@247`–`@248`, verify `248/248` `RG-JP-V11` accounting [`228`p main + `14`p excluded `V11_EXTRA_001` `@81`–`@94` + `6`p paratext; cumulative `2,535/2,535`], freeze `checkpoints/RG_V11_CHECKPOINT.md`, and append `RG-JP-V12` non-spoiler unit table keeping `V12_PARATEXT_FRONT` sealed).
+
+<a id="volume-reconciliation-v11"></a>
+
+### Volume Reconciliation — `RG-JP-V11` Complete (`V11_CH071`–`V11_CH079`, `248/248` Spines Verified, `2026-12-27`)
+- **Disposition & Full-Container Audit:** Unsealed and technically inspected `V11_PARATEXT_FRONT` (`@1`–`@4`, `4/4` `STILL_IMAGE`: fairytale color Volume `11` cover, pastel-sweets endpaper, crossover color frontispiece `イラスト：冬川 基／山路 新`, dark digital-circuit `11` `CONTENTS` verifying `第71話`–`第79話` + excluded `14`p interlude `とある少年の幕間挿話[エピソード] >>079` and logging **1 publisher TOC misprint**: `第78話 胸 >>193` instead of true implicit folio `191` at `@193`) and `V11_PARATEXT_BACK` (`@247`–`@248`, `2/2` `STILL_IMAGE`: digital `奥付` `2015年10月27日 発行` KADOKAWA / アスキー・メディアワークス & `BOOK☆WALKER` endplate), with zero narrative evidence transfer. Verified `248/248` `RG-JP-V11` spines (`228`p accepted main chapters `V11_CH071`–`V11_CH079` [`211`p continuous diegesis + `17`p strictly segregated Lane 2 splashes/dividers/back-matter; `105` paired spreads; `62` GPU sheets; `44` printed folios `100%` obeying `f + 2 = @`; cumulative ruby-track `ッ/っ` `42 -> 57`] + `14`p strictly excluded uninspected `V11_EXTRA_001` `@81`–`@94` + `6`p technically verified paratext); **`0/9` same-model acceptance debt (`0/79` cumulative)**; `100%` source-first review compliance (`0` post-draft image reads across all `9/9` chapters); **`0` errata required across `V11_CH071`–`V11_CH079`**.
+- **Frozen Checkpoint & Synchronized Homes:** Froze [checkpoints/RG_V11_CHECKPOINT.md](checkpoints/RG_V11_CHECKPOINT.md) (`v1.0`); updated `RG_STATE_LEDGER.md` (`v1.89`), `RG_CLAIMS_AND_FORM.md` (`v1.93`), `CURRENT_STATE_AND_CORPUS_MAP.md` (`v1.94`), `RG_SOURCE_AND_FRANCHISE_MAP.md` (`v1.93`, queuing `RG-JP-V12` with `V12_PARATEXT_FRONT` `@1`–`@4` sealed and `V12_EXTRA_001`–`004` excluded), and `RG_RECONSTRUCTION_CONTRACT.md` (`v1.84`). Cumulative totals: **`2,535/2,535` spines accounted for across `V01`–`V11`** (`2,338` main-chapter span pages across `79` accepted chapters + `129`p excluded extras + `68`p technically verified front/back paratext). Active `V10`–`V12` ledgers remain well below `1 MiB`; scheduled 3-volume lossless archive shard (`V10`–`V12`) executes at `V12_RECONCILIATION`.
+- **Next Permitted Operation:** **`V12_CH080`** (`第80話`, `RG-JP-V12` `@5`–`@25`, `21`p, `10` spreads; keeping `V12_PARATEXT_FRONT` `@1`–`@4` strictly sealed until `V12_RECONCILIATION` and excluding `V12_EXTRA_001`–`004`).
