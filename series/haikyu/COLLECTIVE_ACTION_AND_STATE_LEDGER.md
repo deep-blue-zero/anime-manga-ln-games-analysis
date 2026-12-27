@@ -42,29 +42,31 @@ Checkpoint review retrieves the central action chains, tests plausible alternati
 
 ## Current view
 
-Frontier: end of V01. Detailed rows: [V01–V05 partition](ledgers/HQ_ACTION_STATE_V01_V05.md).
+Frontier: end of V02. Detailed rows: [V01–V05 partition](ledgers/HQ_ACTION_STATE_V01_V05.md). Locators below are V02 unless marked.
 
-**Situation.** A three-against-three in Karasuno's gymnasium is unfinished: Kageyama, Hinata and Tanaka against Tsukishima, Yamaguchi and Sawamura. The last board read shows 2–1 (i0153). Kageyama has announced that he will fit the toss to Hinata's fastest run and highest jump, and it has not been tried (i0189). If his side loses, he may not set while the present third-years remain. Joining the club is refused to neither (HQ-G-0003).
+**Situation.** All four first-years are members of Karasuno's club. The three-against-three was won 25–23, 25–21, and the practice match against Aoba Jōsai 13–25, 25–22, 25–23 (a Tuesday). Kageyama set because the opposing school required it (HQ-G-0007); who sets in official matches is undecided. The Inter-High qualifiers are near. There is no coach, and Takeda is asking someone called Ukai (i0190). Nishinoya came back to the gymnasium the day after the match.
 
-**Tosses to Hinata so far.** Thursday practice: a high toss, hit cleanly (i0125–i0127). Saturday: Hinata runs and calls, Kageyama redirects, and Hinata only grazes the ball over (i0165–i0168). Planned quick tosses, with Hinata told to match them: three misses, then one touch with a net fault (i0181–i0184). Sugawara's diagnosis: Hinata lacks the skill to match, and the toss wastes his quickness (i0184–i0185). His inexperience remains a rival cause (HQ-A-0005, HQ-A-0007, HQ-A-0008).
+**The pair's attack.** Kageyama fits the toss to Hinata's run, jump and swing, and Hinata does not follow the ball. In the cases drawn it succeeds when the ball reaches Kageyama under control and the toss is accurate (i0009–i0015, i0020–i0025, i0107–i0109). It fails when the toss is inaccurate (i0017, i0103–i0106). It also draws the block away from Tanaka (i0031–i0032, i0114–i0116). Earlier tosses to Hinata, in V01, failed for want of a shared timing (HQ-A-0007, HQ-A-0008).
+
+**Defence.** Hinata can slow a spike by touching it (i0064, i0148–i0149). Hinata and Tsukishima receive badly, and strong serves aimed at one player cost points until Sawamura covers more floor (i0138–i0146). Nishinoya, who can receive, has not yet played with the team (i0194–i0196).
 
 | Who | Knows | Does not know |
 |---|---|---|
-| Hinata | Kageyama was benched, fears an unanswered toss, and envies his ability | That Kageyama overheard him at lunch (HQ-K-0004); Sawamura's hope (HQ-K-0006) |
-| Kageyama | That Hinata wants to beat him and does not want to lose any more | That he was called the “strongest ally” (HQ-K-0005); Sawamura's hope |
-| Sugawara, Tanaka | Sawamura's hope; the secret dawn practice | None shown |
-| Sawamura | The match and Kageyama's fear | Dawn practice: UNRESOLVED (HQ-K-0007) |
-| Tsukishima, Yamaguchi | Tsukishima saw the final (i0141) and reports the nickname as rumour (i0159); how much Yamaguchi knew before the match is not shown | The dawn practice, so far as shown |
-| Reader only | That Kageyama believes the last toss of the final was refused (HQ-K-0003) | Whether the teammates agreed to it |
+| Hinata | Kageyama's “we” and part of his quarrel with Kindaichi (HQ-K-0013) | That Kageyama overheard him at lunch in V01 (HQ-K-0004); that Kageyama never thought of replacing him |
+| Kageyama | That Hinata was afraid; that Hinata overheard the quarrel | What Hinata feared (HQ-K-0011); that he was called the “strongest ally” (HQ-K-0005) |
+| The pair | Told by Takeda what Sawamura hoped for them | Uptake doubtful (HQ-K-0009) |
+| Sawamura | That the team is not yet enough; believes that Sugawara and Tanaka helped the pair | Dawn practice: UNRESOLVED (HQ-K-0010) |
+| Karasuno's seniors | Why Nishinoya was suspended and who else is missing (HQ-K-0014) | That a former teammate had told the coach that they had reached their limit with Kageyama (HQ-K-0012), so far as shown |
+| Reader | Irihata's guess about Kageyama, which the pair do not hear (HQ-K-0015); that Kageyama believes the last toss of the V01 final was refused (HQ-K-0003) | Whether the teammates agreed to it |
 
-**Open.** Does the new toss work, and through whose adjustment? Why did Kageyama toss on Thursday (HQ-CD-0002)? Why is Sugawara heard (HQ-CD-0003)? Rallies between 22 and 24 points at i0034–i0037 cannot be counted (HQ-T-0005).
+**Open.** What do several hitters and a better reception change? Will Kageyama adapt to others as he does to Hinata? Does Hinata's freedom from watching the ball become judgement (HQ-D-0007)? Why did Kageyama toss on Thursday in V01 (HQ-CD-0002)?
 
 ## Administrative gaps
 
 | Administrative gap | Initial state | Effect | Closure |
 |---|---|---|---|
-| HQ-AA-001 | CLOSED for V01 (`HQ-TX-0001`); open for later volumes | Rows warranted only within accepted volumes | Authorized page inspection and full reading |
-| HQ-AA-002 | Page map and segmentation verified for V01; exact panel timing stays unverified | No invented event phases, results or chronology | Exact page map and source-grounded temporal analysis, volume by volume |
+| HQ-AA-001 | CLOSED for V01 and V02 (`HQ-TX-0001`, `HQ-TX-0002`); open for later volumes | Rows warranted only within accepted volumes | Authorized page inspection and full reading |
+| HQ-AA-002 | Page map and segmentation verified for V01 and V02; exact panel timing stays unverified | No invented event phases, results or chronology | Exact page map and source-grounded temporal analysis, volume by volume |
 | HQ-AA-003 | Collective and institutional responsibility not evidence-established | Specialist domains remain anticipated | Recurring evidence and role-gap review |
 
 | History ID | Date | Operation | Result |
@@ -72,3 +74,4 @@ Frontier: end of V01. Detailed rows: [V01–V05 partition](ledgers/HQ_ACTION_STA
 | HQ-AH-001 | 2026-11-07 | Initialized causal, timing, knowledge and group schemas | Zero narrative state rows; full causal prose remains mandatory |
 | HQ-AH-002 | 2026-12-26 | Opened for run HQ-RUN-20261226-COL-V01-V45 | Accepted rows go to five-volume partitions `ledgers/HQ_ACTION_STATE_Vaa_Vbb.md`; this file keeps schemas, rules and the compact current view |
 | HQ-AH-003 | 2026-12-26 | Volume 01 integrated under `HQ-TX-0001` | Action, time, knowledge, group and cause rows in the V01–V05 partition; current view opened |
+| HQ-AH-004 | 2026-12-26 | Volume 02 integrated under `HQ-TX-0002` | Action, time, knowledge, group and cause rows in the V01–V05 partition; current view rewritten |

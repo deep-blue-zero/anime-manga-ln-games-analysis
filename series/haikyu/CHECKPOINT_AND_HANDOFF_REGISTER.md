@@ -60,12 +60,12 @@ A handoff carries full files, not only conclusions. Under the [handoff contract]
 
 | Item | State |
 |---|---|
-| Last transaction | `HQ-TX-0001`, HQ-COL-V01, ACCEPTED; [V01–V05 partition](ledgers/HQ_TRANSACTIONS_V01_V05.md) |
-| Reading | [Volume 01](readings/HQ_COL_V01_READING.md), 1.0 |
-| Participants | Principal 193 of 193 images; collective-action specialist and critical reviewer all 97 composites each |
-| Character qualification | Hinata and Kageyama QUALIFIED_PENDING; Sawamura, Sugawara, Tanaka, Tsukishima, Yamaguchi, Izumi and Sekimukai DEFERRED_EVIDENCE (HQ-RG-0001 to HQ-RG-0008) |
-| Debts carried forward | Partly legible scoreboard, three open voices and motives, one rally count; see the transaction |
-| Next checkpoint | After V05 at the latest; no early checkpoint is needed for V01 |
+| Last transaction | `HQ-TX-0002`, HQ-COL-V02; disposition in the [V01–V05 partition](ledgers/HQ_TRANSACTIONS_V01_V05.md) |
+| Readings | [Volume 01](readings/HQ_COL_V01_READING.md), 1.0; [Volume 02](readings/HQ_COL_V02_READING.md), 1.0 |
+| Participants in V02 | Principal 203 of 203 images; collective-action specialist and critical reviewer all 102 composites each |
+| Character qualification | Hinata and Kageyama QUALIFIED_PENDING; Sawamura, Sugawara, Tanaka, Tsukishima, Yamaguchi, Izumi, Sekimukai, Oikawa, Kindaichi, Takeda, Ennoshita and Nishinoya DEFERRED_EVIDENCE (HQ-RG-0001 to HQ-RG-0013) |
+| Debts carried forward | V01: partly legible scoreboard, one rally count. Both volumes: open voices, motives and one disputed memory (HQ-D-0001 to HQ-D-0003, HQ-D-0006, HQ-D-0007) |
+| Next checkpoint | After V05 at the latest; no early checkpoint is needed for V02 |
 
 ## Current gates
 
@@ -73,7 +73,7 @@ A handoff carries full files, not only conclusions. Under the [handoff contract]
 |---|---|---|
 | H0 foundation | PASSED WITH AMENDMENTS 2026-12-26 (`HQ-GR-0001`) | Independent sixteen-duty/source/schema/depth review |
 | H1 admission | PASSED 2026-12-26 for the main volumes (`HQ-GR-0002`); companions not admitted | Owner-bounded scope, verified source/capability, OPEN precondition |
-| H2 sequential | IN PROGRESS: 1 of 45 volumes accepted (193 of 8,975 images) | Actual page inspection/full transactions |
+| H2 sequential | IN PROGRESS: 2 of 45 volumes accepted (396 of 8,975 images) | Actual page inspection/full transactions |
 | H3 longitudinal | NOT_STARTED | Individual/collective/relationship, time/knowledge and form reconciliation |
 | H4 claims | NOT_STARTED | Central retrieval and propagated revisions |
 | H5 role readiness | NOT_STARTED | Character/specialist coverage and explicit gap decisions |
@@ -101,3 +101,4 @@ Append actual results with their input boundary. Never fabricate hashes, run aut
 | HQ-INT-H001 | 2026-11-07 | Initialized transactions, checkpoints, dependencies, roles and transfer | CLOSED bootstrap; all substantive source/synthesis/evaluation work unstarted |
 | HQ-INT-H002 | 2026-12-26 | Opened for run HQ-RUN-20261226-COL-V01-V45 | Accepted rows go to five-volume partitions `ledgers/HQ_TRANSACTIONS_Vaa_Vbb.md`; this file keeps schemas, rules and the compact current view |
 | HQ-INT-H003 | 2026-12-26 | Volume 01 reading and register changes prepared as `HQ-TX-0001` | ACCEPTED; frontier advanced to HQ-COL-V01 |
+| HQ-INT-H004 | 2026-12-26 | Volume 02 reading and register changes prepared as `HQ-TX-0002` | Volume 02 integrated under `HQ-TX-0002`; its disposition is kept in the transaction partition |

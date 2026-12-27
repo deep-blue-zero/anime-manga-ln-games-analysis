@@ -57,3 +57,43 @@ Arguments are in the [volume reading](../readings/HQ_COL_V01_READING.md); sectio
 | HQ-RG-0006 | HQ-SUB-009 Tsukishima | DEFERRED_EVIDENCE | Tactics, manner, one private remark | Reason for his irritation | Any disclosure of it |
 | HQ-RG-0007 | HQ-SUB-010 Yamaguchi | DEFERRED_EVIDENCE | Few lines, one attack | Almost everything but his admiration | New sustained scene |
 | HQ-RG-0008 | HQ-SUB-003 and HQ-SUB-004, Izumi and Sekimukai | DEFERRED_EVIDENCE | Concentrated and differentiated evidence in chapter 1 | Lives after graduation | Reappearance, or the final census |
+
+## Volume 02
+
+Arguments are in the [volume reading](../readings/HQ_COL_V02_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V02 unless marked V01.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0002 | HQ-COL-V02 / HQ-WV-0002 | 2026-12-26 | ACCEPTED |
+
+### Record of transaction 0002
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V01 (`HQ-TX-0001`). Exit: end of V02, i0197 for the story and i0203 for the volume |
+| Principal | 203/203 page images as 102 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers |
+| Collective-action specialist | All 102 composites, with enlarged crops; ten findings, scenes easily overlooked and open questions. Did not open the other participants' folders |
+| Critical reviewer | All 102 composites in stage 1, observations frozen before the draft was opened; then reviewed the draft and the specialist packet |
+| Independence | Three separate contexts of the same model family, all with general prior familiarity. Their agreement is therefore weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, seven major and twenty-six minor findings; all confirmed on reopened pages and corrected, or removed with the passage concerned. The advice on claims was adopted: C-0001 extended, C-0002 revised, C-0005 preserved with a qualification, the claim on reception reworded so that it can fail. Specialist: findings F1 to F10 used; “unblocked” qualified; the judgement on Tsukishima's plan not taken over. Details in section 10 of the [reading](../readings/HQ_COL_V02_READING.md) |
+| Corrected after the review | i0084: Kageyama's remembered order not to drag him down was added to the argument on HQ-C-0009. i0162: the face beside Takeda is Hinata's, not the shopkeeper's; an inference built on it was deleted. i0055: number 5 of Kitagawa Daiichi recognised as very probably Kindaichi (HQ-SUB-015, HQ-SUB-020) |
+| Reviewer's verdict | ACCEPT_WITH_LISTED_FIXES, 2026-12-26. The three changes made after the review were examined and upheld. Fixes F1 to F6 (eight replacements in the reading, one current view and HQ-CS-0008) entered the same day. For F2 the principal reopened V01 i0091 and i0160: the first has Kageyama telling Hinata to do his utmost not to drag him down, and the sentence follows that wording instead of the proposed “asked only”; the second shows number 5 hitting and a player with Kindaichi's face and hair protesting. Three repetitions named by the reviewer were cut (sections 5.4, 7 and 10). No claim, confidence level or exit state changed; no second review required |
+| Outputs | The reading 1.0 and rows in all six partitions; current views of the six root registers |
+| Retrieval check | In integration the principal reopened, in whole or in part: i0015, i0034, i0036, i0050–i0051, i0055–i0058, i0064, i0075, i0080, i0082–i0085, i0098–i0103, i0106, i0115–i0117, i0124–i0125, i0128–i0129, i0146–i0147, i0149–i0150, i0160–i0167, i0169, i0177, i0182, i0184–i0187. Quotations on these pages were compared with the final text. Other quotations rest on the checks made while drafting |
+| Editorial check (contract 15.6) | Sample: synopsis, all of section 4, 5.2–5.5, 10 and 11. New names carry form, reading, locator and transliteration label. SOURCE_REQUIRED_ANONYMITY: shopkeeper, assistant coach, middle-school coach, person called Ukai on the telephone. INCORRECT_IDENTITY_OR_ATTRIBUTION found in the draft and repaired: shout at i0124, objection at i0064, second half of the sentence at i0106, face at i0162. AMBIGUOUS_REFERENT repaired: two pronouns in 4.4 and 4.7. No first-person analysis; each Japanese quotation is followed by a translation |
+| Debts | Voices in HQ-D-0001; HQ-D-0003, HQ-D-0006 and HQ-D-0007. None blocks acceptance |
+| Early checkpoint | Not needed |
+| Next operation | HQ-COL-V03, after acceptance and the frontier update by the run coordinator |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0009 | HQ-SUB-022 Oikawa | DEFERRED_EVIDENCE | Serve, public taunt, private talk | Own history with Kageyama; play as setter | Match in which he sets |
+| HQ-RG-0010 | HQ-SUB-020 Kindaichi | DEFERRED_EVIDENCE | Differentiated evidence as opponent and former teammate | Life apart from Kageyama | Next match with Aoba Jōsai |
+| HQ-RG-0011 | HQ-SUB-018 Takeda | DEFERRED_EVIDENCE | Speech, persistence, two private scenes | Motives and history | Outcome of his search for a coach |
+| HQ-RG-0012 | HQ-SUB-019 Ennoshita | DEFERRED_EVIDENCE | Contributions in several rallies, few lines | Almost all speech and thought | New sustained scene |
+| HQ-RG-0013 | HQ-SUB-030 Nishinoya | DEFERRED_EVIDENCE | One reception, reputation | Almost everything | Next volume |
+
+HQ-RG-0001 to HQ-RG-0008: outcomes unchanged. The evidence for Sugawara, Sawamura, Tanaka and Tsukishima has grown (HQ-CS-0009 to HQ-CS-0012), and the triggers of HQ-RG-0003 to HQ-RG-0006 were met at least in part. Reviewed at this boundary, the outcome stays DEFERRED_EVIDENCE: history, and conduct apart from the first-years, are still missing. Next review at the V05 checkpoint or earlier disclosure. For Kageyama, HQ-RG-0002, the teammates' view is now partly supplied (i0163).

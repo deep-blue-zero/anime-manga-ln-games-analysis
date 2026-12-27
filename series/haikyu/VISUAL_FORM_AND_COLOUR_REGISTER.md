@@ -42,30 +42,33 @@ At checkpoints, test whether formal claims overfit memorable dramatic pages. Inc
 
 ## Current view
 
-Frontier: end of V01. Detailed rows: [V01–V05 partition](ledgers/HQ_VISUAL_COLOUR_V01_V05.md).
+Frontier: end of V02. Detailed rows: [V01–V05 partition](ledgers/HQ_VISUAL_COLOUR_V01_V05.md).
 
-| Feature to test in later volumes | V01 pages | Caution |
-|---|---|---|
-| The abandoned toss redrawn, and interrupted (HQ-VX-0001) | i0131, i0142, i0161, i0166–i0167 | Does it return after Hinata's answer? |
-| Kageyama's pupil reflecting ball or person (HQ-VX-0002) | i0142, i0161, i0167 | He misjudges Hinata soon after |
-| Wall and the view beyond it (HQ-VX-0003) | i0005, i0034, i0058, i0103, i0154, i0180 | Who uses the word matters |
-| Black gutters or grounds (HQ-VX-0004) | i0009, i0058, i0103, i0107, i0142, i0160 | Usually memory, not always |
-| Crows and feathers (HQ-VX-0005) | i0081–i0083, i0085, i0181 | No claim yet |
-| Clause broken at a page turn (HQ-VF-0001, 0003 to 0006) | i0005, i0041, i0123, i0177 | Strong turns are also a serial habit |
-| Lettering without balloon or tail (HQ-VR-0001) | i0038–i0039, i0122–i0124 | Never assign a voice without argument |
+| Feature to test in later volumes | V01 pages | V02 pages | Caution |
+|---|---|---|---|
+| The abandoned toss redrawn (HQ-VX-0001, 0006) | i0131, i0142, i0161, i0166–i0167 | i0163 | Now in a scene shared with Kindaichi; whose memory is open (HQ-D-0006) |
+| Kageyama's pupil reflecting ball or person (HQ-VX-0002, 0007) | i0142, i0161, i0167 | i0011 | He can misjudge Hinata all the same |
+| Wall and the view beyond it (HQ-VX-0003, 0008) | i0005, i0034, i0058, i0103, i0154, i0180 | i0020–i0023 | View reached once; who uses the word matters |
+| Black gutters or grounds (HQ-VX-0004, 0009) | i0009, i0058, i0103, i0107, i0142, i0160 | i0010–i0013, i0148, i0163 | Memory or present concentration |
+| Crows and feathers (HQ-VX-0005, 0010) | i0081–i0083, i0085, i0181 | i0076, i0184 | Karasuno as dangerous or once great, partly comic; no claim yet |
+| Crosshair round the ball (HQ-VX-0011) | none recorded | i0029, i0036, i0156, i0186 | Aim of Kageyama, or others' picture of it |
+| Clause broken at a page turn (HQ-VF-0001, 0003 to 0006, 0010) | i0005, i0041, i0123, i0177 | i0039, i0043, i0147, i0155 | Also a serial habit |
+| Result shown before its cause (HQ-VF-0007, 0011) | none recorded | i0012 and i0014; i0152 and i0155 | One rally, not two |
+| Lettering without balloon or tail (HQ-VR-0001, 0004) | i0038–i0039, i0122–i0124 | i0019, i0108 | Never assign a voice without argument |
 
-Colour identifies schools and marks recalled panels. Painted pages: i0005–i0007 and i0062. The kind of ball carries no established meaning (HQ-VC-0004). HQ-VA-002 is narrowed by the edition's own statement on colouring (HQ-VC-0001); the monochrome relation stays open.
+Colour identifies schools, separates the two teams by bibs in the practice match, and marks recalled panels. At V02 i0156 it isolates the pair and the ball while others share the play (HQ-VC-0007). Painted pages: V01 i0005–i0007 and i0062; V02 i0027, i0113 and i0175. The kind of ball carries no established meaning (HQ-VC-0004). HQ-VA-002 is narrowed by the edition's own statement on colouring (HQ-VC-0001, HQ-VC-0005); the monochrome relation stays open.
 
 ## Administrative gaps
 
 | Administrative ID | Initial condition | State | Required evidence |
 |---|---|---|---|
-| HQ-VA-001 | V01 inspected in full; later volumes not inspected | CLOSED for V01 (`HQ-TX-0001`); OPEN beyond | Actual readable STILL_IMAGE evidence and deterministic mapping |
+| HQ-VA-001 | V01 and V02 inspected in full; later volumes not inspected | CLOSED for V01 and V02 (`HQ-TX-0001`, `HQ-TX-0002`); OPEN beyond | Actual readable STILL_IMAGE evidence and deterministic mapping |
 | HQ-VA-002 | Colour provenance and monochrome equivalence unknown | OPEN; linked HQ-SG-002 | Specific authorized comparative/provenance verification |
-| HQ-VA-003 | Facing pages and page turns established for V01; recurrences known only within V01 | IN_PROGRESS | Exact facing-page evidence and repeated/counterexample inspection |
+| HQ-VA-003 | Facing pages and page turns established for V01 and V02; recurrences known only within these volumes | IN_PROGRESS | Exact facing-page evidence and repeated/counterexample inspection |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
 | HQ-VH-001 | 2026-11-07 | Initialized form/colour/recurrence/debt schemas | No visual findings; original-edition equivalence unclaimed |
 | HQ-VH-002 | 2026-12-26 | Opened for run HQ-RUN-20261226-COL-V01-V45 | Accepted rows go to five-volume partitions `ledgers/HQ_VISUAL_COLOUR_Vaa_Vbb.md`; this file keeps schemas, rules and the compact current view |
 | HQ-VH-003 | 2026-12-26 | Volume 01 integrated under `HQ-TX-0001` | Form, lettering, colour and recurrence rows in the V01–V05 partition; current view opened |
+| HQ-VH-004 | 2026-12-26 | Volume 02 integrated under `HQ-TX-0002` | Form, lettering, colour and recurrence rows in the V01–V05 partition; crosshair and result before cause added to the current view |

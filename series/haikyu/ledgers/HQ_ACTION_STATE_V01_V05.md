@@ -75,3 +75,68 @@ Arguments are in the [volume reading](../readings/HQ_COL_V01_READING.md); sectio
 | HQ-CD-0002 | Why does Kageyama toss on Thursday? | Judges Hinata necessary; answers one act of persistence | Second preferred because of i0165; open |
 | HQ-CD-0003 | Why is Sugawara heard when the coach was not? | Visible failure; experience of abandonment; praise without order; technical task | Unranked |
 | HQ-CD-0004 | Why does Kageyama avoid quick attacks? | Fear, admitted at i0163; no practice together, stated at i0174 | Both stand |
+
+## Volume 02
+
+Arguments are in the [volume reading](../readings/HQ_COL_V02_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V02 unless marked V01.
+
+### Action movements
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0009 | i0009–i0015 | Kageyama tosses to Hinata's hand; Hinata swings with shut eyes | Clean hit | Sawamura reports the eyes afterwards | 4.1 |
+| HQ-A-0010 | i0017 | Same attack | Ball in Hinata's face | Other rallies between 11–16 and 15–22 are not shown | 4.1 |
+| HQ-A-0011 | i0020–i0025 | Hinata runs round two blockers and hits past Sawamura | 16–22 | None | 4.2 |
+| HQ-A-0012 | i0031–i0032 | Hinata swings without a ball; Tanaka hits | 25–23 | One moment drawn from two sides | 4.3 |
+| HQ-A-0013 | i0087–i0091 | Hinata interferes, collides, serves into Kageyama's head | First set lost 13–25 | How Aoba reached 24 is shown only in part | 4.5 |
+| HQ-A-0014 | i0103–i0106 | Quick attack after Tsukishima's bad reception | Toss too high, missed | Winner of the point not stated | 4.5, 4.7 |
+| HQ-A-0015 | i0107–i0109 | Ennoshita receives, several run, Kageyama to Hinata | Point | None | 4.5 |
+| HQ-A-0016 | i0114–i0116 | Hinata draws Kindaichi; Tanaka hits past Yahaba's late block | Point | Hinata was not told | 4.6 |
+| HQ-A-0017 | i0124–i0125 | Kageyama, Tsukishima and Ennoshita stop Iwaizumi | Block | Whose hand it was is disputed on the page | 4.6 |
+| HQ-A-0018 | i0138–i0146 | Oikawa's three serves at Tsukishima; Sawamura rearranges the floor | Two aces, then a ball received too long | Whether Tsukishima also adjusted himself | 4.7 |
+| HQ-A-0019 | i0146–i0156 | Hinata touches Kindaichi's spike, runs, hits the long toss | 25–23, match won | Passer to Kageyama not drawn; second attacker probably Ennoshita; i0155–i0156 repeat the rally | 4.8 |
+| HQ-A-0020 | i0191–i0196 | Hinata, then Nishinoya, receives Kageyama's serve | Gallery; exact return | None | 4.10 |
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0006 | i0007–i0047 | Same Saturday as the end of V01 | High |
+| HQ-T-0007 | i0052, i0070–i0190 | Practice match on the Tuesday of the following week; talks and walk home the same evening | Stated |
+| HQ-T-0008 | i0191–i0197 | Nishinoya returns the day after the match | Stated |
+| HQ-T-0009 | i0163 | Complaint to the coach and last toss of the final: order and interval not given | UNRESOLVED |
+| HQ-T-0010 | i0198–i0199 | Dream placed before the three-against-three; its beginning is not marked | High for the frame |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0009 | Update of HQ-K-0006: Sawamura's hope that the pair will combine | All present; told by Takeda | Uptake by Hinata and Kageyama doubtful | i0159–i0161 |
+| HQ-K-0010 | Update of HQ-K-0007: help given to the pair | Sawamura believes in it and thanks Sugawara, who denies it | Whether Sawamura knows of the dawn practice: UNRESOLVED | i0045 |
+| HQ-K-0011 | Hinata feared to be replaced | Tanaka, by asking | Kageyama saw fear and not its content | i0096–i0099 |
+| HQ-K-0012 | A teammate had told the coach that they had reached their limit with Kageyama | Kindaichi, Kunimi, the coach; Kageyama probably heard | Karasuno, so far as shown | i0163 |
+| HQ-K-0013 | Kageyama said “we” to Kindaichi | Kindaichi, Kunimi; Hinata overheard | Karasuno's seniors | i0165–i0167 |
+| HQ-K-0014 | Why Nishinoya was suspended, and who else is missing | The seniors | First-years and reader | i0176, i0180, i0187–i0189 |
+| HQ-K-0015 | Irihata's guess about why Kageyama plays as he does | Irihata, his assistant | Kageyama and Hinata | i0122 |
+
+HQ-K-0003 to HQ-K-0005 and HQ-K-0008: scoped no change.
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0005 | Karasuno, admitted members | Four first-years joined; line-up set by the captain after consultation | Captain; adviser arranges matches | i0041–i0044, i0058–i0059 |
+| HQ-G-0006 | Karasuno on court | Everyone on this side of the net is an ally; seniors make up for errors | Tanaka's words, approved by Sawamura | i0100–i0101, i0144 |
+| HQ-G-0007 | Aoba Jōsai | Kageyama must set for the whole match | The opposing school | i0050 |
+| HQ-G-0008 | Karasuno, discipline | One week at home and about a month without the club for Nishinoya | Not stated | i0189 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0005 | Why does the new attack work? | Kageyama's precision; Hinata's not following the ball | Both needed in the drawn cases; high |
+| HQ-CD-0006 | What ends Hinata's fear? | Worst has happened; Kageyama's dismissal; Tanaka's rule; the fear spoken | Sequence, no single cause; high |
+| HQ-CD-0007 | Why does the third serve come up? | Rearranged floor and Oikawa's choice of accuracy; Tsukishima's own adjustment | First preferred; moderate to high |
+| HQ-CD-0008 | Why does nobody stop the last hit? | Speed and precision; second attacker; Kindaichi's misjudgement | Contributory, unranked |
+
+HQ-CD-0002: scoped no change.

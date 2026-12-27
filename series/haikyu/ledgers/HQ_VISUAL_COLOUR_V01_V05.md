@@ -53,3 +53,38 @@ Arguments are in the [volume reading](../readings/HQ_COL_V01_READING.md); sectio
 | HQ-VX-0005 | i0081–i0083, i0085, i0181 | Crows and feathers, and 〝飛べない烏〟 (“crows that cannot fly”) as the club's bad name | Name of the school and mood of a scene are both possible; no claim yet | no argument; to test |
 
 No modality debt beyond the partly legible scoreboard (i0153, i0189).
+
+## Volume 02
+
+Arguments are in the [volume reading](../readings/HQ_COL_V02_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V02 unless marked V01.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0007 | i0011→i0012, i0014 | Result before cause; closed eyes disclosed by a witness | Success first seems Kageyama's, then joint | Reader sees Hinata only from above and behind | 4.1 |
+| HQ-VF-0008 | i0022–i0023 | “That I could never see alone” printed over Kageyama; view on the facing page | Condition given as a face, conclusion as a picture | Voice is Hinata's | 4.2 |
+| HQ-VF-0009 | i0031→i0032 | One moment from two sides over a page turn | Reader is misled with the blocker | Not a blocked ball | 4.3 |
+| HQ-VF-0010 | i0039→i0040, i0043→i0044, i0147→i0148, i0155→i0156 | Clause completed after the turn | Exposure, welcome, reversal, answer | Serial habit | 7 |
+| HQ-VF-0011 | i0151–i0152, i0155–i0156 | Same rally told twice, from Hinata's and from Kageyama's place | Second telling adds calculation | Not two points | 4.8 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0004 | i0019, i0108 | Untailed refrain and rayed balloon fitting two people | Voice left open (HQ-D-0001) | 6 |
+| HQ-VR-0005 | i0105, i0140–i0141, i0150, i0195–i0196 | Quiet sounds for a missed or mastered ball, loud ones for Oikawa's serve | Convention, not measurement | 6 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0005 | i0002, i0200 | Same statement on colouring as V01 | Pages not identified | 7 |
+| HQ-VC-0006 | i0086–i0157 | Red-pink bibs for Karasuno, green for Aoba Jōsai | Functional | 7 |
+| HQ-VC-0007 | i0156 | Kageyama, Hinata and ball in full colour on dull blue-green | Edition only; hides other contributors | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0006 | i0163 | HQ-VX-0001, the abandoned toss, now in a scene shared with Kindaichi | Whose memory: HQ-D-0006 | 4.9, 7 |
+| HQ-VX-0007 | i0011 | HQ-VX-0002, the pupil, now with ball and Hinata together | One occurrence | 4.1 |
+| HQ-VX-0008 | i0020–i0023 | HQ-VX-0003, wall and view, completed | Does the view return when he hits in other ways? | 4.2 |
+| HQ-VX-0009 | i0010–i0013, i0148, i0163 | HQ-VX-0004, black gutters, for present concentration as well as memory | Confirms that black is not always memory | 7 |
+| HQ-VX-0010 | i0076, i0184 | HQ-VX-0005, crows, for Karasuno as dangerous or once great | Comic at i0076; still no claim | 7 |
+| HQ-VX-0011 | i0029, i0036, i0156, i0186 | Crosshair round the ball | New; Kageyama's aim or others' picture of it | 7 |
+| HQ-VX-0012 | i0062, i0064 | Imagined black and orange uniforms, Hinata 10, Sawamura 1 | Status of V01 i0005–i0007 still open | 8 |
+
+No modality debt.

@@ -39,3 +39,26 @@ Witness HQ-WV-0001: identity VERIFIED, admission ADMITTED, all 193 images inspec
 | HQ-PG-0011 | i0042–i0043 | True two-page picture with inset panels | REVIEWED_MATERIAL | Hinata's last hit |
 
 Character profiles are editorial paratext. Their scores and measurements are not known to the characters. No duplicate, exclusion or unreadable page. Legibility debt: names on the scoreboard at i0153 and i0189.
+
+## Volume 02
+
+Arguments are in the [volume reading](../readings/HQ_COL_V02_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V02 unless marked V01.
+
+Witness HQ-WV-0002: identity VERIFIED, admission ADMITTED, all 203 images inspected on 2026-12-26 by three contexts, closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0012 | i0001–i0006 | Cover, notices, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0006 NO_MATERIAL_ADDITION | i0002 repeats the statement on colouring; i0004–i0005 repeat names with ruby and the book's Latin forms |
+| HQ-PG-0013 | i0007–i0026 | Chapter 8 頂の景色 (“The View from the Top”) | REVIEWED_MATERIAL | i0026 profile of Tsukishima |
+| HQ-PG-0014 | i0027–i0048 | Chapter 9 コンビ誕生。 (“A Duo Is Born.”) | REVIEWED_MATERIAL | i0027 painted; i0048 profile of Yamaguchi |
+| HQ-PG-0015 | i0049–i0072 | Chapter 10 小心者の緊張 (“A Faint-Heart's Nerves”) | REVIEWED_MATERIAL | i0072 profile of Shimizu |
+| HQ-PG-0016 | i0073–i0092 | Chapter 11 再会と大失敗 (“A Reunion and a Great Failure”) | REVIEWED_MATERIAL | i0092 profile of Takeda |
+| HQ-PG-0017 | i0093–i0112 | Chapter 12 通常運転 (“Normal Operation”) | REVIEWED_MATERIAL | i0112 comic strip |
+| HQ-PG-0018 | i0113–i0134 | Chapter 13 面白いチーム (“An Interesting Team”) | REVIEWED_MATERIAL | i0113 painted; i0134 profile of Ennoshita |
+| HQ-PG-0019 | i0135–i0154 | Chapter 14 VS大王様 (“Against the Great King”) | REVIEWED_MATERIAL | i0154 profile of Oikawa |
+| HQ-PG-0020 | i0155–i0174 | Chapter 15 化学変化 (“Chemical Change”) | REVIEWED_MATERIAL | i0174 profile of Kindaichi |
+| HQ-PG-0021 | i0175–i0197 | Chapter 16 もう1人の天才 (“The Other Genius”) | REVIEWED_MATERIAL | i0175 painted; story of the volume ends at i0197 |
+| HQ-PG-0022 | i0198–i0199 | Extra comic on Tanaka | REVIEWED_MATERIAL | Shown as a dream; no evidence of events |
+| HQ-PG-0023 | i0200–i0203 | Colophon, spine and flaps with author's comment, inner cover | REVIEWED_MATERIAL | Paratext |
+
+Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.

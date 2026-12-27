@@ -69,3 +69,83 @@ Evidence rows were checked against the image on 2026-12-26 (still image, enlarge
 | HQ-D-0004 | Main account against refusal to lose and complementary talent | See section 3 | Outcome and manner of the first successful attack |
 
 No revision and no forecast. HQ-R and HQ-F: scoped no change.
+
+## Volume 02
+
+Arguments are in the [volume reading](../readings/HQ_COL_V02_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V02 unless marked V01.
+
+Evidence rows were checked against the image on 2026-12-26 (still image, enlarged where lettering was small). Quotations are EXACT_VERIFIED.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0019 | i0009–i0010 | OBSERVATION | Kageyama: Hinata need not look at the toss or match the ball; Sugawara's words reprinted | 4.1 |
+| HQ-E-0020 | i0012–i0015 | OBSERVATION, SELF_REPORT | First hit; Sawamura reports shut eyes; Hinata knows no other way than believing | 4.1 |
+| HQ-E-0021 | i0016, i0054 | SELF_REPORT | 「信頼関係」 (“relationship of trust”) denied; the team's 信頼 (“trust”) named with difficulty as a lack | 4.1, 4.4 |
+| HQ-E-0022 | i0017, i0104–i0106 | OBSERVATION | Two inaccurate tosses fail; Kageyama blames the toss | 4.1, 4.5 |
+| HQ-E-0023 | i0020–i0025 | OBSERVATION | Dodge, one eye opening at contact, the view | 4.2, 4.8 |
+| HQ-E-0024 | i0031–i0032, i0114–i0116 | OBSERVATION | Hinata draws the block, Tanaka hits; Hinata expected the ball | 4.3, 4.6 |
+| HQ-E-0025 | i0035–i0037 | SELF_REPORT | Seniors deny foresight; Sugawara states who matches whom | 4.3 |
+| HQ-E-0026 | i0051, i0054, i0056 | SELF_REPORT | Sugawara's two reasons and 「俺も負けない」 (“I won't lose either”) | 4.4 |
+| HQ-E-0027 | i0064 | OBSERVATION | Tanaka's objection and Kageyama's plan to touch the ball | 4.4, 4.8 |
+| HQ-E-0028 | i0068, i0080, i0083–i0085, i0089 | OBSERVATION | Hinata's fear and its sources, including a promise that did not last | 4.4, 4.5 |
+| HQ-E-0029 | i0096–i0101 | OBSERVATION | Kageyama's dismissal; the fear spoken; Tanaka's rule | 4.5 |
+| HQ-E-0030 | i0107–i0109 | OBSERVATION | Quick attack succeeds from Ennoshita's reception | 4.5 |
+| HQ-E-0031 | i0118 | SELF_REPORT | Hinata on his improvised team and the better players around him | 4.6 |
+| HQ-E-0032 | i0119–i0122 | INFERENCE by a character | Irihata: the setter matches the spiker; perhaps because of number 5 | 4.6 |
+| HQ-E-0033 | i0130, i0139, i0170, i0177, i0179 | SELF_REPORT | Both captains on reception as the weak place | 4.7 |
+| HQ-E-0034 | i0140–i0146 | OBSERVATION | Three serves; Tanaka's rule passed on; floor rearranged | 4.7 |
+| HQ-E-0035 | i0146–i0152, i0155–i0156 | OBSERVATION | Last rally, with second attacker and undrawn pass; Hinata's open eyes | 4.8 |
+| HQ-E-0036 | i0162–i0163 | OBSERVATION | Kageyama speaks first; Kindaichi's words to the coach; the abandoned toss | 4.9 |
+| HQ-E-0037 | i0106, i0164–i0168 | OBSERVATION | Former teammates on the apology and 〝俺達〟 (“we”) | 4.5, 4.9 |
+| HQ-E-0038 | i0084, i0100–i0101, i0130, i0163 | OBSERVATION | Uses of 足を引っ張る (“drag down”) and 助かる (“be a help”) | 4.9 |
+| HQ-E-0039 | i0194–i0196 | OBSERVATION | Nishinoya returns the serve to the setter's place | 4.10 |
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0001.v2 | In V02 the pair alone no longer meets the condition that someone be there to receive the ball: their attack also needs a ball that can be brought under control, other hitters, and players who make up for errors | moderate to high for V02 | HQ-E-0024, 0029, 0030, 0033, 0035 | A match simply has more players than the pair | The pair's attack decides matches whatever the others do |
+| HQ-C-0002.v2 | Being there is necessary and not sufficient; the setter's adjustment succeeds when the spiker jumps and swings without following the ball, and fails when the toss is inaccurate | high for the drawn cases | HQ-E-0019, 0020, 0022, 0023, 0030 | Kageyama's precision alone | The same attack succeeds with a spiker who follows the ball, or without an adjusted toss |
+| HQ-C-0008.v1 | Tanaka's rule makes belonging independent of performance and answers Hinata's spoken fear of being replaced; it frees him only together with what precedes it | high for the content, moderate for the effect | HQ-E-0028, 0029, 0034 | A pep talk of short effect; Kageyama's dismissal alone | A weak player is dropped or blamed when an error costs a real match |
+| HQ-C-0009.v1 | For the reader, the terms used against Kageyama in middle school are reversed in Hinata's favour at Karasuno, although the expressions are ordinary idiom and no character makes the comparison | low to moderate | HQ-E-0036, 0038 | Coincidence of common idiom, i0130 | No further marked pairing; or a character draws the comparison |
+| HQ-C-0010.v1 | Hinata believes in the arrival of the ball; trust between persons is denied by Kageyama and named by him as something he lacks | high | HQ-E-0020, 0021, 0031 | Hinata states a stronger bond in practical terms | A statement of trust in the person, by either |
+| HQ-C-0011.v1 | Hinata is not told on which ball he is the decoy, and his sincere jump draws the block | high that he is not told, moderate that this is why it works | HQ-E-0024 | He would act as well if told; speed alone | A decoy knowingly performed with equal effect |
+| HQ-C-0012.v1 | The change shown in two of Kageyama's sentences, the apology and 〝俺達〟 (“we”), is noticed by his former teammates and passes without comment at Karasuno | high for V02 | HQ-E-0037 | Sugawara and Sawamura had recognised the change in his toss first, i0014, i0036 | A Karasuno player remarks on either |
+| HQ-C-0013.v1 | A ball that can be brought under control is the condition of the pair's attack, and reception is its weakest point in the judgement of both captains | high for the judgement, moderate for the condition | HQ-E-0022, 0030, 0033, 0034, 0035, 0039 | Narrow miss after a bad reception, i0103–i0105 | The attack succeeds regularly from uncontrolled balls |
+| HQ-C-0014.v1 | Sugawara regards his displacement as a loss and means to compete for the position | high | HQ-E-0026 | Interest in the attack alone, i0051 | He gives up the claim, or never acts on it |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0001 | HQ-C-0001 | REVISE by extension: v1 stands for V01, v2 added for V02 | Old: whether someone is there to receive the ball. New: the pair alone no longer meets that condition | HQ-E-0024, 0033, 0035 |
+| HQ-R-0002 | HQ-C-0002 | REVISE: v1 to v2 | Old: the setter takes over the task of adjusting; untested. New: tested, with the condition for success and the condition for failure | HQ-E-0020, 0022, 0030 |
+| HQ-R-0003 | HQ-C-0005.v1 | PRESERVE, qualified | Unchanged. A teammate had complained to the coach in the name of several; no date against the toss, no agreement shown. Kindaichi's silence on the point is not a denial | HQ-E-0036 |
+| HQ-R-0004 | HQ-C-0007.v1 | STRENGTHEN | Unchanged; four further cases | HQ-E-0024, 0027, 0035 |
+| HQ-R-0005 | HQ-C-0003.v1, HQ-C-0004.v1, HQ-C-0006.v1 | PRESERVE | Unchanged; HQ-C-0006 now has Hinata's own statement | HQ-E-0031 |
+
+Propagation: HQ-CS-0008, HQ-REL-0016, HQ-REL-0017 and HQ-CD-0005 follow the revised claims.
+
+### Disputes
+
+| ID | Question | Live explanations | Needed |
+|---|---|---|---|
+| HQ-D-0005 | Main account against precision alone and against Hinata as an instrument (follows HQ-D-0004) | See section 3 | Kageyama with other spikers; a decoy who knows; Hinata's own judgement in play |
+| HQ-D-0006 | Whose memory is i0163, and did Kageyama hear? | Kindaichi's; Kageyama's; both. Hearing likely, not stated | Later mention by either |
+| HQ-D-0007 | What do Hinata's open eyes at i0151 mean? | Drawing brings two opponents together; he uses his freedom to look at the court | Further attacks drawn with his eyes and their object |
+
+HQ-D-0001 also covers i0019 and i0108. HQ-D-0002: no new evidence. HQ-D-0003 stays open with the new evidence of i0163. HQ-D-0004: the first successful attack does not support refusal to lose; complementary talent survives inside HQ-D-0005.
+
+### Forecasts
+
+Frozen on 2026-12-26 before any page of the volume was opened, after sight of the chapter titles. General prior familiarity limits the credit of all five. Graded by the principal and checked by the reviewer; not an independent held-out test.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0001 | The new toss works only when Hinata also gives something up | Precision suffices | Supported, i0009–i0015; limited credit |
+| HQ-F-0002 | Both are admitted and Kageyama may set | Loss and penalty | Supported, i0035–i0044; low credit |
+| HQ-F-0003 | Sugawara's position becomes an explicit issue | It stays unspoken | Supported, i0050–i0056; the outside condition was not foreseen |
+| HQ-F-0004 | Tsukishima is not won over and gives no reason | A reason, or a visible change | Supported in words; qualified by i0040, i0143, i0146 |
+| HQ-F-0005 | 居る (“to be there”) or the empty place returns at a decisive moment, answered affirmatively from the start | The wording drops out | Partly supported, i0057, i0100, i0144; threat and rejection at i0068, i0163 not foreseen |
