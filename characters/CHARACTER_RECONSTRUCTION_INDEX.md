@@ -15,7 +15,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 - `STALE` and `SUPERSEDED` assessments are historical records, reproducible at their basis commits.
 - Verify present applicability against an exact integrated commit before relying on any assessment with `python tools/reconstruction_status.py currentness --snapshot commit --commit <full-main-sha>`. Only the derived state `CURRENT_REVIEWED` means that a human-reviewed assessment still applies to that commit.
 
-- Recorded totals: `CANDIDATE` 379; `STALE` 29; `SUPERSEDED` 68
+- Recorded totals: `CANDIDATE` 380; `STALE` 29; `SUPERSEDED` 68
 
 ## Namespaces
 
@@ -32,7 +32,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | [`classroom-of-the-elite`](reconstruction_index/classroom-of-the-elite.md) | 3 | 3 |
 | [`cornered-mouse`](reconstruction_index/cornered-mouse.md) | 4 | 4 |
 | [`cosmic-princess-kaguya`](reconstruction_index/cosmic-princess-kaguya.md) | 1 | 1 |
-| [`days-with-my-stepsister`](reconstruction_index/days-with-my-stepsister.md) | 1 | 1 |
+| [`days-with-my-stepsister`](reconstruction_index/days-with-my-stepsister.md) | 2 | 2 |
 | [`delicious-in-dungeon`](reconstruction_index/delicious-in-dungeon.md) | 1 | 1 |
 | [`fx-fighter-kurumi-chan`](reconstruction_index/fx-fighter-kurumi-chan.md) | 8 | 9 |
 | [`genocidal-organ`](reconstruction_index/genocidal-organ.md) | 1 | 1 |
@@ -157,6 +157,7 @@ Each recorded assessment is listed once below and links to its generated namespa
 | `cornered-mouse:natsuki@manga` | [`cornered-mouse-natsuki-manga-monograph-20261031-01`](reconstruction_index/cornered-mouse.md#cornered-mouse-natsuki-manga-monograph-20261031-01) | `CANDIDATE` | `E` | `a19a4f04e45b0b401719ef28bc35496aa34e12e5` |
 | `cornered-mouse:okamura-tamaki@manga` | [`cornered-mouse-okamura-tamaki-manga-u10-monograph-20261031-01`](reconstruction_index/cornered-mouse.md#cornered-mouse-okamura-tamaki-manga-u10-monograph-20261031-01) | `CANDIDATE` | `D` | `a19a4f04e45b0b401719ef28bc35496aa34e12e5` |
 | `cosmic-princess-kaguya:sakayori-iroha@film` | [`cosmic-princess-kaguya-sakayori-iroha-film-cpk-int-distributed-20261115-01`](reconstruction_index/cosmic-princess-kaguya.md#cosmic-princess-kaguya-sakayori-iroha-film-cpk-int-distributed-20261115-01) | `CANDIDATE` | `C` | `37420811a01fed356ae09d34a57531c8a19292d4` |
+| `days-with-my-stepsister:maru-tomokazu@original-light-novels` | [`days-with-my-stepsister-maru-tomokazu-light-novels-monograph-model-ledger-20261226-01`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-maru-tomokazu-light-novels-monograph-model-ledger-20261226-01) | `CANDIDATE` | `B` | `793a186156ad611d500095bfab0bde5f4e46413c` |
 | `days-with-my-stepsister:yomiuri-shiori@original-light-novels` | [`days-with-my-stepsister-yomiuri-shiori-light-novels-monograph-model-ledger-20261226-02`](reconstruction_index/days-with-my-stepsister.md#days-with-my-stepsister-yomiuri-shiori-light-novels-monograph-model-ledger-20261226-02) | `CANDIDATE` | `B` | `b3ea709f8b2261bde1156be015918ef43aaf9a50` |
 | `delicious-in-dungeon:chilchuck@manga` | [`delicious-in-dungeon-chilchuck-manga-v01-v14-readings-errata-20261222-01`](reconstruction_index/delicious-in-dungeon.md#delicious-in-dungeon-chilchuck-manga-v01-v14-readings-errata-20261222-01) | `CANDIDATE` | `D` | `5d98a07fc8fcd1c63cbf2905d0ec10ad235795ed` |
 | `fx-fighter-kurumi-chan:fukuga-ikuo@manga` | [`fx-fighter-kurumi-chan-fukuga-ikuo-manga-v01-v10-monograph-20261125-01`](reconstruction_index/fx-fighter-kurumi-chan.md#fx-fighter-kurumi-chan-fukuga-ikuo-manga-v01-v10-monograph-20261125-01) | `CANDIDATE` | `C` | `9ca41fa087692ae99d6120163c4200d789c65af8` |
