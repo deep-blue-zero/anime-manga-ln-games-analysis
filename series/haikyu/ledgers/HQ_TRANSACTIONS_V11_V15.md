@@ -256,3 +256,48 @@ All other outcomes are unchanged. Oikawa (HQ-RG-0033) stays QUALIFIED_PENDING wi
 | HQ-DEP-0007 | HQ-C-0008.v7, HQ-C-0010.v8, HQ-C-0012.v11, HQ-C-0014.v11, HQ-C-0018.v7, HQ-C-0035.v7, HQ-C-0047.v5, HQ-C-0053.v2, HQ-C-0055.v1, HQ-C-0056.v1 | Portraits of Hinata, Kageyama, Sugawara, Azumane, Sawamura, Yamaguchi, Ukai and Oikawa; relationship study HQ-RG-0053; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
 
 HQ-DEP-0006 is RESOLVED_WITH_ROUTE to HQ-DEP-0007: its trigger is met by HQ-C-0014.v11 and HQ-C-0047.v5, and no portrait or study had been written from the old versions.
+
+## Checkpoint 03
+
+Arguments are in [checkpoint 03](../checkpoints/HQ_CP03.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+| ID | Tranche | Date | Disposition |
+|---|---|---|---|
+| HQ-CP-03 | HQ-COL-V11 to HQ-COL-V15, with the state of checkpoints 01 and 02 | 2026-12-27 | ACCEPTED |
+
+### Record of checkpoint 03
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; five-volume cadence under `HQ-GR-0002` |
+| Inputs | Five readings, six partitions, six root registers and checkpoint 02 in the state accepted under `HQ-TX-0015`; paths, versions and digests in [section 1](../checkpoints/HQ_CP03.md#1-receipt). Authority: accepted files of generation HQ-INITIAL |
+| Frozen states | The digests in section 1 fix the individual, collective, relationship, knowledge and visual states at the end of V15. Later rows do not alter the rows under the volume headings |
+| Claims and forecasts | Thirty-two live claims judged: twelve revised, one merged, five downgraded, one left open, thirteen preserved; one new (HQ-C-0058). Twenty-five forecasts closed, none open or added |
+| Reconciliation report | [HQ_CP03](../checkpoints/HQ_CP03.md); page returns: 98 composites, 196 images, 190 of them in the block |
+| Contradictions | One plain slip in a reading, corrected (HQ-R-0181); four statements qualified (HQ-R-0182 to HQ-R-0185); two claims whose own test had been met earlier (HQ-C-0038, HQ-C-0055); the conflict of printed dates stays open (HQ-T-0036, HQ-T-0042, HQ-T-0060) |
+| Register compaction | Root registers of claims, characters, action, form and sources brought to version 1.4 with shorter current views and merged history rows. The replaced wordings of claims, disputes, names, ties, states, expressions and terms are kept word for word in the claim and character partitions under “Moved out of the root view” (HQ-R-0205) |
+| Role gaps | Three subjects raised (HQ-RG-0063 to HQ-RG-0065), one row revised (HQ-RG-0066); one specialist question and one relationship study earned (HQ-RG-0048, HQ-RG-0067), both to be commissioned after the main corpus is closed and frozen |
+| Participants | One author in a separate context; an independent reviewer. General prior familiarity in all contexts |
+| Remaining limits | 847 images of the block not reopened by the author before the review; of V01 to V10 six images; HQ-D-0001 to 0003, 0005, 0006 and 0008 open |
+| Review | 2026-12-27: ACCEPT_WITH_LISTED_FIXES, 87 edits, no second review required. The author tested the substantive points on the pages, fifteen composites beyond those of section 1 (V01 i0044–i0049; V04 i0018–i0021; V12 i0118–i0119, i0172–i0173; V13 i0150–i0151; V14 i0102–i0103, i0138–i0139, i0152–i0153; V15 i0112–i0113, i0116–i0117, i0142–i0143, i0150–i0151) and others again (V13 i0078–i0079, i0082–i0083; V14 i0114–i0115; V15 i0104–i0105, i0114–i0115), and accepted them: HQ-C-0058 limited to parts chosen from a named limit, with V04 as the oldest case; parts arranged by others in HQ-C-0056.v2; attack and block in HQ-C-0057.v2; the test of HQ-C-0008 limited to Karasuno; Kyōtani's anger at being the lure; the hit between two blockers in HQ-C-0047; the limit of HQ-C-0055. All 87 edits were applied. Afterwards the author added that the elder Ukai explains the hit at V12 i0119 by height; brought the wording on V14 i0153 closer to Hinata's words, that he could not win the contest (three places); named Kyōtani where the reference was ambiguous and marked his noticing as an appearance; and qualified the reply to the rival in section 7.3, since the chosen parts all come from Karasuno |
+| Next operation | Coordinator sets the disposition; then HQ-COL-V16 |
+
+### Character and specialist qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0063 | HQ-SUB-019 Ennoshita (replaces HQ-RG-0058) | QUALIFIED_PENDING | Match, flight and return, friends, juniors, coach, solitude; a plan of his own and a judgement on himself; explaining and hedging since V04 and V07 | Home; his answer to the captaincy; conduct over time | Reappearance in play, or a decision on the captaincy |
+| HQ-RG-0064 | HQ-SUB-070 Tsukishima Akiteru (replaces HQ-RG-0054) | QUALIFIED_PENDING | Memory, talk, invitation, his own team, a gift; present frankness against past pretence, V10 to V13 | The lie in his own words | Final census, or a talk about the past |
+| HQ-RG-0065 | HQ-SUB-054 Nakashima (replaces HQ-RG-0059) | QUALIFIED_PENDING, short closed sequence | Origin of his play, craft, family, care for a teammate, conduct in defeat, V13 to V14 | Life after the defeat | Final census |
+| HQ-RG-0066 | HQ-SUB-087 Kyōtani (replaces HQ-RG-0060) | DEFERRED_EVIDENCE, grown | As before, with his own words on the return (V12 i0186) and the origin of his obedience (V15 i0137) | Why he plays; any calm scene; whether he plays for the team | End of the match, or a scene without the ball |
+| HQ-RG-0067 | Relationship study: Hinata and Kageyama, partner or instrument (replaces HQ-RG-0053) | EARNED; by decision of the coordinator commissioned after the main corpus is closed and frozen, with the monographs, because a study at one third of the corpus would have to be redone | The attack works in official matches; a choice by the hitter is drawn; Kageyama speaks of his doubt to Hinata (V15 i0064–i0066) | The quarrel is undiscussed for five volumes. This is no longer a condition, since the silence belongs to the question | Reassessed at each checkpoint, next at checkpoint 04 |
+
+Reviewed and unchanged. QUALIFIED_PENDING: HQ-RG-0001 Hinata, 0002 Kageyama, 0028 Sugawara, 0029 Azumane, 0030 Sawamura, 0031 Ikejiri, 0033 Oikawa, 0036 Yachi, 0040 Tsukishima, 0045 Yamaguchi, 0046 Ukai Keishin. DEFERRED_EVIDENCE and near to a change: 0005 Tanaka, 0047 Takeda, 0051 Bokuto with Akaashi, 0062 Iwaizumi, and Misaki within 0056. DEFERRED_EVIDENCE: 0008, 0010, 0013, 0016 to 0023, 0025 to 0027, 0035, 0037 to 0039, 0044, 0055, 0056, 0061. No subject is in REASSESS_AFTER_REVISION. HQ-RG-0048, what a call does and how a setter is read, stays earned and is commissioned at the same time as HQ-RG-0067 and for the same reason, and reassessed at each checkpoint; the block adds withheld arrangements, signs, a setter who reckons with expectation and one who misleads it. No portrait or model is written.
+
+### Dependencies
+
+| ID | Upstream | Downstream | Change trigger | Owner | State |
+|---|---|---|---|---|---|
+| HQ-DEP-0008 | HQ-C-0008.v8, HQ-C-0010.v9, HQ-C-0012.v12, HQ-C-0014.v12, HQ-C-0018.v8, HQ-C-0035.v8, HQ-C-0040.v9, HQ-C-0045.v3, HQ-C-0047.v6, HQ-C-0056.v2, HQ-C-0058.v1 | Portraits of Hinata, Kageyama, Sugawara, Azumane, Sawamura, Yamaguchi, Tsukishima, Ennoshita, Akiteru, Nakashima, Ukai and Oikawa; relationship study HQ-RG-0067; HQ-D-0005 | A new version of any of these claims | Principal of the next volume | OPEN |
+
+HQ-DEP-0007 is RESOLVED_WITH_ROUTE to HQ-DEP-0008: its trigger is met by the new versions of this checkpoint, and no portrait or study had been written from the old ones.

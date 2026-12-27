@@ -134,3 +134,7 @@ Witness HQ-WV-0015: identity VERIFIED, admission ADMITTED, all 221 images inspec
 | HQ-PG-0182 | i0216–i0221 | Colophon, logo, spine and flap, back cover, inner covers | REVIEWED_MATERIAL for the publication data; the rest NO_MATERIAL_ADDITION | Paratext |
 
 Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt. One numbering slip: at i0045 a blocker wears 17, although hair and place make him Kindaichi.
+
+## Checkpoint 03
+
+Checkpoint 03 reopened 196 images as 98 composites: V11 22, V12 17, V13 14, V14 20 and V15 22 composites, and one each of V02, V05 and V06; the list is in [section 1](../checkpoints/HQ_CP03.md#1-receipt). Page mapping, component classes and legibility: scoped no change. Status: ACCEPTED.

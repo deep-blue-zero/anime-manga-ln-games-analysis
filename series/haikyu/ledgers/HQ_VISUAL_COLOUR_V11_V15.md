@@ -199,3 +199,13 @@ Arguments are in the [volume reading](../readings/HQ_COL_V15_READING.md); sectio
 | HQ-VX-0088 | i0126–i0129 | V10 i0134–i0136 and V13 i0211: two players at one ball | Here no call is printed and the owner is named afterwards | 4.7 |
 
 No modality debt.
+
+## Checkpoint 03
+
+Arguments are in [checkpoint 03](../checkpoints/HQ_CP03.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0089 | V15 i0065, i0095, i0147, i0167, i0189 | Dark blue ground behind a setter at the moment of choosing, and behind Oikawa as Kageyama imagines him; extends HQ-VC-0048 | Blue gutters stand for the past in V11 to V15; black gutters without memory, V13 i0213. Ground and gutter have to be kept apart | 5 |
+
+The wall of iron belongs to Date (V15 i0022–i0025); the wall of stone at V15 i0104–i0105 stands before Hinata without a player of theirs (HQ-VF-0072). The four runners, the torn umbrella and the dish each support a statement about one play. Balloon tints and the other rows: scoped no change.

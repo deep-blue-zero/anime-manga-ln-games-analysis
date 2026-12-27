@@ -2,7 +2,8 @@
 title: "Haikyu!! — Colour Edition Volume 14 Deep Reading"
 artifact_id: HQ_COL_V14_READING
 artifact_type: deep_reading
-version: "1.0"
+version: "1.1"
+version_note: "1.1, 2026-12-27: one plain slip corrected in the table of names, on the volume in which the name of Ennoshita is first given (HQ-R-0181); nothing else changed. The rebound of i0111–i0112 is qualified by HQ-R-0185"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -234,7 +235,7 @@ Readings are those of the ruby or caption; the romanization is a project transli
 
 | Name | Reading and locator | Who |
 |---|---|---|
-| 縁下力 | えんのした ちから, `i0016` | Ennoshita Chikara, second-year, wing spiker, 175 cm (name known since V04) |
+| 縁下力 | えんのした ちから, `i0016` | Ennoshita Chikara, second-year, wing spiker, 175 cm (name known since V02) |
 | 黒川広樹 | くろかわ ひろき, `i0033` | Kurokawa Hiroki, Sawamura's predecessor as captain |
 | 川渡瞬己 | かわたび しゅんき, `i0026` | Kawatabi Shunki, third-year, wing spiker, 174.2 cm |
 | 花山一雅 | はなやま かずまさ, `i0086` | Hanayama Kazumasa, third-year, setter, 176.6 cm |

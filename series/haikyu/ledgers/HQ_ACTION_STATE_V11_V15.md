@@ -380,3 +380,17 @@ Scores are Date first in HQ-A-0209 to HQ-A-0213 and Karasuno first from HQ-A-021
 | HQ-CD-0071 | Why is Kyōtani effective late in the set? | Sets, exemption and decoys arranged by others; he is a slow starter (Irihata); the opponents expect another hitter | Contributory; whether the whole set was planned so stays open, i0140, i0194–i0209 |
 | HQ-CD-0072 | Why is Hinata's back-row attack blocked? | Oikawa judged the moment as Kageyama did (his own account) | Account of a character after the event, i0169–i0170 |
 | HQ-CD-0073 | Why do two points fall on Sugawara's serve? | The serve aimed at Kyōtani (Mizoguchi); Kageyama as an additional hitter | Contributory, i0182–i0190 |
+
+## Checkpoint 03
+
+Arguments are in [checkpoint 03](../checkpoints/HQ_CP03.md); section numbers below refer to it. Locators name the volume. Status of all rows: ACCEPTED.
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0072 | Karasuno, Kakugawa, Date, Aoba Jōsai | A player who cannot do the whole does a part. Sawamura and Ennoshita name their limit and choose the part; Koganegawa is given his by the coach, Kyōtani is arranged for without being asked, with a permission and a condition, and is angry at being the lure (V15 i0151) | Own judgement and the assent of teammates; or coach, captain and setter | V12 i0098–i0099; V13 i0107–i0109; V14 i0100–i0101; V15 i0033, i0136, i0140–i0165 |
+
+| ID | Question | Proposed causes | Relation and limits |
+|---|---|---|---|
+| HQ-CD-0074 | Why do stand-ins succeed or fail? | Practice in the same work (Narita with Sugawara, V13 i0077–i0085); a changed task (Ennoshita, V14 i0100–i0103); a purpose limited to a few points (Sugawara, V15 i0182–i0190) | Contributory, different in each case; no change of place in the block results from a ranking of ability |
+
+Knowledge, time and the other rows of action: scoped no change at the checkpoint. The action rows that belong to pages reopened agree with them.

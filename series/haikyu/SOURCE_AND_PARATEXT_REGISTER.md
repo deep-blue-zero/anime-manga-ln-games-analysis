@@ -2,7 +2,7 @@
 title: "Haikyu!! — Source and Paratext Register"
 artifact_id: HQ_SOURCE_REGISTER
 artifact_type: source_paratext_register
-version: "1.3"
+version: "1.4"
 status: canonical
 supersedes: []
 superseded_by: []
@@ -143,23 +143,11 @@ A page map cannot be guessed from file counts. A duplicated image occurrence and
 
 ## Current view
 
-| Volume | Witness | Admission and inspection | Closure | Rows |
+| Volumes | Witnesses | Admission, images and date of inspection (2026) | Closure | Rows |
 |---|---|---|---|---|
-| HQ-COL-V01 | HQ-WV-0001 | ADMITTED; 193 of 193 images inspected 2026-12-26 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0001`) | [V01–V05 partition](ledgers/HQ_SOURCE_PAGES_V01_V05.md) |
-| HQ-COL-V02 | HQ-WV-0002 | ADMITTED; 203 of 203 images inspected 2026-12-26 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0002`) | same partition |
-| HQ-COL-V03 | HQ-WV-0003 | ADMITTED; 203 of 203 images inspected 2026-12-26 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0003`) | same partition |
-| HQ-COL-V04 | HQ-WV-0004 | ADMITTED; 201 of 201 images inspected 2026-12-26 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0004`) | same partition |
-| HQ-COL-V05 | HQ-WV-0005 | ADMITTED; 211 of 211 images inspected 2026-12-26 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0005`) | same partition |
-| HQ-COL-V06 | HQ-WV-0006 | ADMITTED; 195 of 195 images inspected 2026-12-26 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0006`) | [V06–V10 partition](ledgers/HQ_SOURCE_PAGES_V06_V10.md) |
-| HQ-COL-V07 | HQ-WV-0007 | ADMITTED; 193 of 193 images inspected 2026-12-26 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0007`) | same partition |
-| HQ-COL-V08 | HQ-WV-0008 | ADMITTED; 193 of 193 images inspected 2026-12-27 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0008`) | same partition |
-| HQ-COL-V09 | HQ-WV-0009 | ADMITTED; 195 of 195 images inspected 2026-12-27 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0009`) | same partition |
-| HQ-COL-V10 | HQ-WV-0010 | ADMITTED; 193 of 193 images inspected 2026-12-27 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0010`) | same partition |
-| HQ-COL-V11 | HQ-WV-0011 | ADMITTED; 193 of 193 images inspected 2026-12-27 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0011`) | [V11–V15 partition](ledgers/HQ_SOURCE_PAGES_V11_V15.md) |
-| HQ-COL-V12 | HQ-WV-0012 | ADMITTED; 211 of 211 images inspected 2026-12-27 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0012`) | same partition |
-| HQ-COL-V13 | HQ-WV-0013 | ADMITTED; 219 of 219 images inspected 2026-12-27 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0013`) | same partition |
-| HQ-COL-V14 | HQ-WV-0014 | ADMITTED; 193 of 193 images inspected 2026-12-27 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0014`) | same partition |
-| HQ-COL-V15 | HQ-WV-0015 | ADMITTED; 221 of 221 images inspected 2026-12-27 | ACCEPTED_AT_BOUNDARY (`HQ-TX-0015`) | same partition |
+| HQ-COL-V01 to V05 | HQ-WV-0001 to 0005 | ADMITTED; all images inspected: V01 193 (12-26), V02 203 (12-26), V03 203 (12-26), V04 201 (12-26), V05 211 (12-26) | ACCEPTED_AT_BOUNDARY (`HQ-TX-0001` to `HQ-TX-0005`) | [V01–V05 partition](ledgers/HQ_SOURCE_PAGES_V01_V05.md) |
+| HQ-COL-V06 to V10 | HQ-WV-0006 to 0010 | ADMITTED; all images inspected: V06 195 (12-26), V07 193 (12-26), V08 193 (12-27), V09 195 (12-27), V10 193 (12-27) | ACCEPTED_AT_BOUNDARY (`HQ-TX-0006` to `HQ-TX-0010`) | [V06–V10 partition](ledgers/HQ_SOURCE_PAGES_V06_V10.md) |
+| HQ-COL-V11 to V15 | HQ-WV-0011 to 0015 | ADMITTED; all images inspected: V11 193 (12-27), V12 211 (12-27), V13 219 (12-27), V14 193 (12-27), V15 221 (12-27) | ACCEPTED_AT_BOUNDARY (`HQ-TX-0011` to `HQ-TX-0015`) | [V11–V15 partition](ledgers/HQ_SOURCE_PAGES_V11_V15.md) |
 
 - V01 has seven chapters (i0005–i0189), colophon and reproduced cover matter (i0190–i0193). V02 has chapters 8 to 16 (i0007–i0197), an extra comic shown as a dream (i0198–i0199), colophon and cover matter (i0200–i0203). V03 has chapters 17 to 25 (i0007–i0195), an extra comic on the shirts (i0196–i0199), colophon and cover matter (i0200–i0203). V04 has chapters 26 to 34 (i0007–i0191), an extra comic on Kenma's hair (i0196–i0197), colophon and cover matter (i0198–i0201). V05 has chapters 35 to 44 (i0007–i0207), colophon and cover matter (i0208–i0211). V06 has chapters 45 to 53 (i0007–i0189), an extra comic on Date Technical after their defeat (i0190–i0191), colophon and cover matter (i0192–i0195); i0170 repeats the blank page i0148. V07 has chapters 54 to 62 (i0007–i0185), three short extras and notes by the author (i0026, i0066, i0126), a readers' poll (i0067–i0068), colophon and cover matter (i0190–i0193). V08 has chapters 63 to 71 (i0007–i0187), two one-page extras (i0188–i0189), colophon and cover matter (i0190–i0193). V09 has chapters 72 to 80 (i0007–i0191), colophon and cover matter (i0192–i0195); a poster is printed sideways (i0098–i0099). V10 has chapters 81 to 89 (i0007–i0185), an extra comic on Yamamoto (i0187–i0189), colophon and cover matter (i0190–i0193). V11 has chapters 90 to 98 (i0007–i0187), a joke page and a sketch (i0188–i0189), colophon and cover matter (i0190–i0193). V12 has chapters 99 to 107 (i0007–i0203), a joke page and a sketch (i0204–i0205), an extra comic on Nishinoya (i0206–i0207), colophon and cover matter (i0208–i0211). V13 has chapters 108 to 117 (i0007–i0213), a joke page (i0214), a profile (i0215), colophon and cover matter (i0216–i0219). V14 has chapters 118 to 125 (i0007–i0167), a readers' poll (i0107–i0110), a comic drawn jointly with Komi Naoshi (i0168–i0183), a comic for a card game (i0184–i0189), colophon and cover matter (i0190–i0193). V15 has chapters 126 to 135 (i0007–i0211), an additional comic page to chapter 127 (i0212), a text by the author with a poster and an extra comic (i0213–i0215), colophon and cover matter (i0216–i0221). Facing pages were confirmed by eye on two-page pictures.
 - Profiles between chapters (V01 i0086, i0110, i0130, i0150, i0170; V02 i0026, i0048, i0072, i0092, i0134, i0154, i0174; V03 i0030, i0070, i0094, i0114, i0156; V04 i0050, i0090, i0114, i0134, i0154, i0172, i0192–i0195; V05 i0046, i0066, i0086, i0148, i0168, i0188; V06 i0026, i0046, i0086, i0108, i0128; V07 i0186–i0189; V08 i0026; V09 i0046, i0106, i0170; V10 i0066, i0126, i0186; V11 i0088, i0108, i0128, i0148; V12 i0046, i0066, i0112, i0144, i0164, i0184; V13 i0070, i0090, i0110, i0132, i0172, i0215; V14 i0026, i0086, i0106, i0128; V15 i0028, i0048, i0068) are editorial paratext, and their numbers are not known to the characters.
@@ -182,20 +170,5 @@ The source custodian proposes identity corrections; one series integrator owns t
 |---|---|---|---|
 | HQ-SH-001 | 2026-11-07 | Initialized metadata inventory and witness/component schemas | Forty-seven reported witnesses; five gaps; no narrative or companion content admitted |
 | HQ-SH-002 | 2026-12-26 | Opened for run HQ-RUN-20261226-COL-V01-V45 | Accepted rows go to five-volume partitions `ledgers/HQ_SOURCE_PAGES_Vaa_Vbb.md`; this file keeps schemas, rules and the compact current view |
-| HQ-SH-003 | 2026-12-26 | Volume 01 inspected and integrated under `HQ-TX-0001` | Page rows HQ-PG-0001 to HQ-PG-0011 in the V01–V05 partition; current view opened |
-| HQ-SH-004 | 2026-12-26 | Volume 02 inspected and integrated under `HQ-TX-0002` | Page rows HQ-PG-0012 to HQ-PG-0023 in the V01–V05 partition |
-| HQ-SH-005 | 2026-12-26 | Volume 03 inspected and integrated under `HQ-TX-0003` | Page rows HQ-PG-0024 to HQ-PG-0035 in the V01–V05 partition |
-| HQ-SH-006 | 2026-12-26 | Volume 04 inspected and integrated under `HQ-TX-0004` | Page rows HQ-PG-0036 to HQ-PG-0048 in the V01–V05 partition |
-| HQ-SH-007 | 2026-12-26 | Volume 05 inspected and integrated under `HQ-TX-0005` | Page rows HQ-PG-0049 to HQ-PG-0060 in the V01–V05 partition |
-| HQ-SH-008 | 2026-12-26 | Checkpoint 01 (`HQ-CP-01`) | Witness key brought into line with `HQ-TX-0002` to `HQ-TX-0005`; no change of mapping, component or legibility |
-| HQ-SH-009 | 2026-12-26 | Volume 06 inspected and integrated under `HQ-TX-0006` | Page rows HQ-PG-0061 to HQ-PG-0073 in the new V06–V10 partition |
-| HQ-SH-010 | 2026-12-26 | Volume 07 inspected and integrated under `HQ-TX-0007` | Page rows HQ-PG-0074 to HQ-PG-0085 in the V06–V10 partition |
-| HQ-SH-011 | 2026-12-27 | Volume 08 inspected and integrated under `HQ-TX-0008` | Page rows HQ-PG-0086 to HQ-PG-0097 in the V06–V10 partition |
-| HQ-SH-012 | 2026-12-27 | Volume 09 inspected and integrated under `HQ-TX-0009` | Page rows HQ-PG-0098 to HQ-PG-0108 in the V06–V10 partition |
-| HQ-SH-013 | 2026-12-27 | Volume 10 inspected and integrated under `HQ-TX-0010` | Page rows HQ-PG-0109 to HQ-PG-0120 in the V06–V10 partition; the V09 line of the witness key brought into line with `HQ-TX-0009` |
-| HQ-SH-014 | 2026-12-27 | Checkpoint 02 (`HQ-CP-02`) | No change of mapping, component or legibility |
-| HQ-SH-015 | 2026-12-27 | Volume 11 inspected and integrated under `HQ-TX-0011` | Page rows HQ-PG-0121 to HQ-PG-0132 in the new V11–V15 partition |
-| HQ-SH-016 | 2026-12-27 | Volume 12 integrated under `HQ-TX-0012` | Page rows HQ-PG-0133 to HQ-PG-0145 in the V11–V15 partition; 211 images inspected, no legibility debt |
-| HQ-SH-017 | 2026-12-27 | Volume 13 integrated under `HQ-TX-0013` | Page rows HQ-PG-0146 to HQ-PG-0157 in the V11–V15 partition; 219 images inspected, no legibility debt |
-| HQ-SH-018 | 2026-12-27 | Volume 14 integrated under `HQ-TX-0014` | Page rows HQ-PG-0158 to HQ-PG-0169 in the V11–V15 partition; 193 images inspected, no legibility debt |
-| HQ-SH-019 | 2026-12-27 | Volume 15 integrated under `HQ-TX-0015` | Page rows HQ-PG-0170 to HQ-PG-0182 in the V11–V15 partition; 221 images inspected, no legibility debt |
+| HQ-SH-003 to HQ-SH-019 | 2026-12-26 to 2026-12-27 | Volumes 01 to 15 integrated under `HQ-TX-0001` to `HQ-TX-0015`; checkpoints 01 and 02 (`HQ-CP-01`, `HQ-CP-02`) | Page rows HQ-PG-0001 to HQ-PG-0182 in the three partitions; witness key brought into line with the transactions; no change of mapping, component or legibility |
+| HQ-SH-020 | 2026-12-27 | Checkpoint 03 (`HQ-CP-03`) | No change of mapping, component or legibility; the table of the current view and the history rows shortened |
