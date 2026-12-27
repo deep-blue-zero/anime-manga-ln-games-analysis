@@ -107,3 +107,47 @@ All other outcomes are unchanged. For Oikawa (HQ-RG-0033) the match has ended; a
 ### Dependencies
 
 HQ-DEP-0009 stays OPEN: of the claims that it names none has a new version, and HQ-C-0057.v3 is not among them. No new dependency.
+
+## Volume 18
+
+Arguments are in the [volume reading](../readings/HQ_COL_V18_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V18 unless marked V01 to V17.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0018 | HQ-COL-V18 / HQ-WV-0018 | 2026-12-27 | ACCEPTED |
+
+### Record of transaction 0018
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V17 (`HQ-TX-0017`) and checkpoint 03. Exit: end of V18, i0185 for the main story, i0191 for the extra and i0197 for the volume. Chapters 154 to 162, six profiles, a four-panel comic (i0106) and an extra (i0190–i0191) |
+| Principal | 197/197 page images as 99 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers. After the review all story composites from i0008 to i0185 and the extra were opened a second time. Earlier pages opened: listed in the [evidence partition](HQ_CLAIM_EVIDENCE_V16_V20.md) |
+| Collective-action specialist | All 99 composites, the greater part of them twice, and enlargements of about 28 pages. No earlier page image. Did not open the other participants' folders |
+| Critical reviewer | All 99 composites in stage 1 and again, i0002–i0003 once; about twenty enlargements in stage 1; then the draft, the action check, the freeze and the specialist packet. Sample of twenty passages: 19 right, one wrong (i0048–i0049). Stage 3: the final text and the late passages against the pages; twenty further passages fixed beforehand, all right; three errors found outside the sample (i0074–i0075, i0150, i0164). Earlier pages opened: V09 i0124–i0125; V10 i0178–i0180; V11 i0058; V12 i0181, i0190; V15 i0188–i0189; V16 i0143; V17 i0020–i0021, i0083–i0084, i0121, i0131, i0149, i0157–i0158, i0160, i0169–i0171 |
+| Independence | Specialist packet and the reviewer's stage 1 were written before either saw the draft. All participants are separate contexts of the same model family with general prior familiarity. Their agreement is weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, six major and 20 minor findings; all major ones were settled on reopened pages and accepted. M1, the main account carries chapter 159 with the rallies from 20–21 to 22–22, the opening of chapter 161 and the last rally; expectation is named as the first rival. M2, the dispute about a touched ball is older (V10 i0179–i0180; V17 i0021, i0157–i0158), and the proposed claim is not entered. M3, 75 is the figure of the read block as a kind. M4, HQ-C-0040 is not revised, since only one run is drawn at i0061–i0065. M5, the words to Hinata are a request with its reason. M6, the blockers are counted rally by rally, and the second proposed claim is not entered (HQ-R-0254). The minor findings are accepted; the proposed cuts were followed in part. Specialist: section 10 of the [reading](../readings/HQ_COL_V18_READING.md). No finding was rejected |
+| New claims | None |
+| Corrected after the review | Not contained in the draft that the reviewer read: sections 3, 5.2 and 6 to 11 as rewritten; the table of blockers in section 8; the talk of Tsukishima and Hinata as a request (4.8); the blockers at i0104 and i0113–i0114, the hitter at i0181 and the thinker at i0162; the addressee at V17 i0170; the wording of HQ-C-0057.v4; and 23 paragraphs corrected in the paragraph check, among them i0012–i0014, i0018–i0019, i0030, i0050–i0052, i0054–i0055, i0058, i0065, i0075–i0077, i0079, i0097, i0108, i0117, i0120–i0121, i0135, i0138, i0149, i0159 and i0177 |
+| Reviewer's verdict | ACCEPTED |
+| Verdict received | ACCEPT_WITH_LISTED_FIXES, 2026-12-27. The reviewer upheld the settlement of all six major findings, HQ-C-0057.v4, the preservation of HQ-C-0040.v9, the refusal of the two proposed claims, the 23 corrected paragraphs, HQ-RG-0072 to HQ-RG-0074, and the statement that V17 i0170 needs no erratum. Twenty further passages, fixed in writing before their pages were opened, were all right. Thirteen small fixes, none of them changing a result, the disposition of a claim or the wording of HQ-C-0057.v4, were entered the same day; those on i0074–i0075, i0150 and i0164 and the one on HQ-C-0052 (V17 i0168) were first rechecked on the page by the principal. Ten recommended cuts in the reading were made as well. The reviewer asked for no second review |
+| Outputs | The reading 1.0; the Volume 18 rows of the six partitions for V16 to V20; current views of the six root registers |
+| Retrieval check | Before the review the draft was compared with the pages in 109 lines: 57 right, 52 changed. After it 86 paragraphs of sections 4 to 7 were compared with the pages open: 63 agree and 23 were corrected in 30 details, none of them changing an event. Japanese quotations were compared with the pages |
+| Editorial check (contract 15.6) | Sample: the whole text. New names carry form, reading, locator and transliteration. SOURCE_REQUIRED_ANONYMITY: the assistant coach of Shiratorizawa, spectators and pupils. AMBIGUOUS_REFERENT left and marked: the digger at i0178, the speakers at i0049, i0155 and i0170, and the untailed text at i0118 and i0120–i0122. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Debts | HQ-D-0001 (new cases, HQ-VR-0072); HQ-D-0005; points that are not drawn (between 11–20 and 16–25, 4–5 and 10–11, 17–18 and 19–20, and one before 12–14); the uncertain contacts and identities named in section 8. None blocks acceptance |
+| Early checkpoint | Not needed: no earlier claim is overturned; one is revised because its own test was met |
+| Next operation | HQ-COL-V19, after acceptance and the frontier update by the run coordinator |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0072 | HQ-SUB-053 Ushijima (replaces HQ-RG-0070) | DEFERRED_EVIDENCE, near to a change | A stated dislike (i0033), a dig and a demand for the ball (i0025, i0028), the wish for one high toss (i0103), correction and frankness with Tendō (i0033, i0058, i0138); dug cleanly once (i0121) | History; thought about being stopped | End of the final |
+| HQ-RG-0073 | HQ-SUB-102 Tendō | DEFERRED_EVIDENCE, new candidate | Most of a match: guess, feint, talk to teammates and opponents, joy and annoyance (i0014–i0105, i0161–i0163); a profile (i0046) | His earlier teams, which i0098 only suggests; conduct after the match | End of the final |
+| HQ-RG-0074 | HQ-SUB-104 Shirabu | DEFERRED_EVIDENCE, new candidate | Safe sets, a dump and a sentence on his work (i0110–i0111, i0142–i0144); a profile (i0146) | Why he is at this school; his own account of his way of setting | End of the final |
+
+All other outcomes are unchanged. For Tsukishima (HQ-RG-0040, QUALIFIED_PENDING) the request (i0110), the talk with Hinata (i0151–i0153), the apology (i0147) and the reckoning (i0182–i0185) are central evidence; a statement about his own change is still missing. Washijō (HQ-SUB-113) and Semi (HQ-SUB-114) have single scenes and no row. For the study of Hinata and Kageyama (HQ-RG-0067) the anger at a blocked hitter (i0058) and the dump past two calling hitters (i0154–i0155) are evidence, for the question of the setter (HQ-RG-0048) the glance and the set without a cue (i0053–i0065) and the two dumps.
+
+### Dependencies
+
+HQ-DEP-0009 stays OPEN: of the claims that it names none has a new version, and HQ-C-0057.v4 is not among them. No new dependency.

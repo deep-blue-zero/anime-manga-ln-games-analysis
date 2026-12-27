@@ -84,3 +84,37 @@ Arguments are in the [volume reading](../readings/HQ_COL_V17_READING.md); sectio
 | HQ-VX-0097 | i0082–i0083, i0084 | Crows as a flock; extends HQ-VX-0090 | Here the image is an opponent's | 4.4 |
 
 No modality debt.
+
+## Volume 18
+
+Arguments are in the [volume reading](../readings/HQ_COL_V18_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V18 unless marked V01 to V17.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0089 | i0030–i0031 | Two pages almost without words lead from 11–20 to the end of the set; the last panel is Ushijima's face | The points are not worth telling one by one | Room may have been saved | 4.2 |
+| HQ-VF-0090 | i0049–i0050, i0103–i0104, i0119–i0120, i0143–i0144 | Sentence or flight of the ball cut by the page turn | The answer to a sentence is a blow; behind the gap stands the libero | Serial habit (HQ-VF-0001 and later rows) | 4.3, 4.5 to 4.7, 7 |
+| HQ-VF-0091 | i0142–i0143 | A hand in a panel from top to bottom, cut off at the edges, before its owner is shown | For a moment the reader does not know whether the dump is met | None | 4.7 |
+| HQ-VF-0092 | i0141 | Three hitters in slanted panels side by side; behind the setter one eye of Tsukishima's | The reader is led to expect one of the three, as the block is | None of the three gets the ball; this is seen only on the next page | 4.7 |
+| HQ-VF-0093 | i0151–i0153 | The touch is shown first, the talk that prepared it afterwards on black | The reader shares first Tendō's surprise and then Tsukishima's reasoning | Effect before its reason, as in HQ-VF-0034 and later rows | 4.8 |
+| HQ-VF-0094 | i0182–i0185 | A long thought laid over a rally in progress | The unfinished sentence and the unfinished rally run side by side | The last part stands over a scene that the thinker can only have watched | 4.9, 6 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0072 | i0101, i0118, i0120–i0122, i0143–i0144, i0165, i0182–i0185 | Words without balloon: Yamaguchi's, probably Ukai's, nobody's, Shirabu's, Tsukishima's | Owner argued case by case; HQ-D-0001 | 6 |
+| HQ-VR-0073 | i0117, i0123, i0161, i0162, i0177 | The base text names a person, the ruby gives the spoken word | At i0164 the same number stands twice without such a reading, once for Tanaka and once for Tendō | 6 |
+| HQ-VR-0074 | i0162, i0164 | 5番 (“number five”) three times within three pages, Tanaka (i0162 and Shirabu's thought at i0164) and Tendō (last panel of i0164) | Balloon form and sense decide | 6 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0054 | i0023, i0054, i0061, i0067, i0071, i0116, i0123, i0136, i0141–i0142 | Dark-blue or black ground while the next ball is undecided or has just been guessed | No rule: the same ground at i0080 and i0082 | 7 |
+| HQ-VC-0055 | i0069, i0170 | Green balloons for Ukai's remembered advice | Two places | 7 |
+| HQ-VC-0056 | i0097 | Lilac and orange balloons separate the thoughts of the two old coaches | One page | 7 |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0098 | i0023, i0054, i0121, i0161, i0173 | Pale second figure in the place just left (extends HQ-VX-0095) | At i0161 it is the feint that Tendō believes; elsewhere quick movement | 7 |
+| HQ-VX-0099 | i0086–i0087 | Ushijima before a white eagle on a bare branch, painted; the pair of V09 i0124–i0125 (HQ-VX-0051, HQ-VX-0097) without its opponents | No crow; Yachi's bird of prey at i0129 is brown | 4.5, 4.7 |
+| HQ-VX-0100 | i0148, i0176 | The ball mirrored in the eye of the one who will play it (extends HQ-VX-0096) | At i0148 the look deceives and the ball is played all the same | 4.8, 4.9 |
+| HQ-VX-0101 | i0064 | Circles that crowd together where the toss stops, the sign used since V11 | One place noted | 4.3 |
+
+No modality debt.

@@ -180,3 +180,79 @@ Frozen before the unit was opened (`freeze.md` of the principal, A to E). Prior 
 | HQ-F-0078 | The decisive exchange is one setter guessing the other's choice, with Hinata's quick involved | It is decided by a serve, an error or another hitter | Supported; the right guess loses, i0054–i0062 |
 | HQ-F-0079 | The losers get a scene with a statement on error, regret or the end of their time | The narrative passes at once to the next match | Supported, i0072–i0076, i0188–i0199 |
 | HQ-F-0080 | The next opponent is met with an adult's plan that changes the defence and gives Tsukishima a larger part | The volume stays with Aoba or with preparations of the pair | Supported for the plan, i0137, i0157–i0160; Tsukishima's part is larger in attention and not yet in effect, i0172–i0177 |
+
+## Volume 18
+
+Arguments are in the [volume reading](../readings/HQ_COL_V18_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V18 unless marked V01 to V17.
+
+Evidence rows were checked against the image on 2026-12-27 (still image, enlarged where lettering was small). Quotations are EXACT_VERIFIED.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0405 | i0009–i0015 | OBSERVATION, INFERENCE by characters | Reception, feigned hit and set in the air; Tendō's delayed jump, Hinata up with him; “a time difference by one man” | 4.1 |
+| HQ-E-0406 | i0016–i0025 | OBSERVATION | Serve out, ace, Goshiki's straight hit; Nishinoya's first spike in the air; five touches; the quick dug by Ushijima | 4.1 |
+| HQ-E-0407 | i0028–i0034 | OBSERVATION, SELF_REPORT, EVALUATION by characters | Ushijima through three blockers; the end of the set; his dislike; Ukai's sum of points | 4.2 |
+| HQ-E-0408 | i0036–i0045 | OBSERVATION, EVALUATION by a character | Four run, Sawamura scores; Tendō's first block; “a strength that isn't proper” | 4.2 |
+| HQ-E-0409 | i0047–i0060 | OBSERVATION, INFERENCE by characters | Two more blocks; the glance; three explanations; Kageyama's anger | 4.3 |
+| HQ-E-0410 | i0061–i0065, i0070 | OBSERVATION, INFERENCE by characters | Three ready, one run drawn; the set without a cue; the quick over Tendō | 4.3 |
+| HQ-E-0411 | i0067–i0079 | OBSERVATION, EVALUATION by characters | The wrong guess, the turn, the touch; three kinds of block; Takeda on reason | 4.4 |
+| HQ-E-0412 | i0080–i0085 | OBSERVATION | Tendō's delayed hit blocked by Tsukishima; the late block against Ushijima | 4.4 |
+| HQ-E-0413 | i0090–i0098 | OBSERVATION, EVALUATION by characters | Two touches; the ball between two; two setters; Washijō and the elder Ukai | 4.5 |
+| HQ-E-0414 | i0099–i0105 | SELF_REPORT, OBSERVATION | Yamaguchi's wish to lend strength; the spoiled reception; one high toss | 4.5 |
+| HQ-E-0415 | i0108–i0111 | EVALUATION by a character, SELF_REPORT | “Don't get the urge to complete it”; the request for the timing; talk on two setters | 4.6 |
+| HQ-E-0416 | i0112–i0115 | OBSERVATION, EVALUATION by characters | Two blockers, a touch, a save, a lost point; Ukai's praise and the spectator's question | 3, 4.6 |
+| HQ-E-0417 | i0116–i0125 | OBSERVATION, INFERENCE by a character | Feint to Shirabu, common jump, clean dig, Tsukishima's hit; “total defence” | 4.6 |
+| HQ-E-0418 | i0128–i0138 | SELF_REPORT, EVALUATION by characters, OBSERVATION | The course narrowed; mobbing; serve on the line; Ōhira's feint and Tendō | 4.7 |
+| HQ-E-0419 | i0139–i0147 | OBSERVATION, SELF_REPORT | “Mine” and Azumane stays; the dump and the touch; Shirabu on his work; the apology | 4.7, 4.8 |
+| HQ-E-0420 | i0148–i0158 | OBSERVATION, SELF_REPORT, EVALUATION by characters | The serve played; the request to Hinata; the touch; Kageyama's dump; Ukai on points in succession | 4.8 |
+| HQ-E-0421 | i0158–i0165 | OBSERVATION, SELF_REPORT | The feint, the late block, Kageyama hurried; “freak duo” | 4.8 |
+| HQ-E-0422 | i0167–i0181 | OBSERVATION, EVALUATION by characters | Serve into the net; Semi and Goshiki; the quick from a short pass; two hits dug; 28–28 | 4.9 |
+| HQ-E-0423 | i0182–i0185 | SELF_REPORT, OBSERVATION | 120, 0, 75 and 100; the aim against the setter; the late touch and Hinata's run | 4.9 |
+
+Earlier pages reopened for these rows and for the reading: V09 i0124–i0125; V10 i0178–i0181; V11 i0058–i0059; V12 i0180–i0181, i0190–i0191; V15 i0188–i0189; V16 i0140–i0143; V17 i0012–i0013, i0020–i0021, i0082–i0085, i0120–i0121, i0130–i0131, i0148–i0149, i0156–i0161, i0170–i0171, i0176–i0177, i0180–i0181. The locators of V15 and V17 i0022–i0024 and i0028 in the wording of HQ-C-0057.v4 are taken over from v3. A question about the person addressed at V17 i0170 was settled on the page: Tsukishima speaks to Akaashi, as the accepted reading of volume 17 has it, and no erratum is needed.
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0057.v4 | Attack and block are disguised by what the other side expects. In the V15 match Matsukawa closes the cross-court side and leaves open the straight line on which a receiver waits (V15 i0116–i0117); Oikawa uses the expected hit by Kyōtani and a bad receive made on purpose (V15 i0149–i0150, i0163–i0165). Where the expectation is shared the disguise fails (V15 i0169–i0170). In V17 those who held the false expectation state it: with the first touch taken by Sugawara, Oikawa and Takinoue count Kageyama's attack out, and Kageyama scores on the second touch, without a plan being shown (V17 i0020–i0024, i0028). In V18 one delayed jump by Tendō beats Hinata, who jumps with him (V18 i0014–i0015), and the same trick fails against Tsukishima, who waits (V18 i0080–i0082). Waiting has its price: he is late when the ball goes elsewhere (V18 i0083–i0084, i0183). One glance of Kageyama's convinces Goshiki and warns Tendō, who thinks that so good a setter would not look so openly (V18 i0053–i0057). Rival: ordinary speed, position and decoy runs. Test: a blocker who waits is beaten by a delayed jump, or a cue once known to be false deceives the same blocker again. | high for the expectations stated and for the pair of cases in V18, low as a rule for blockers who wait | HQ-E-0405, 0409, 0412 and the rows of v3 | One pair of cases; Hinata and Tsukishima differ in more than their way of jumping | A blocker who waits is beaten by a delayed jump, or a cue known to be false still works |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0240 | HQ-C-0057.v3 to v4 | REVISE | Old: the cases of V15 and V17; test, that the same deception fails against a blocker who only reacts to the set. That test is met in one pair of cases. New: the pair, its price, and the glance added; new test. Unfavourable to a wider rule: waiting does not save the touch on the dump, i0142–i0143, and Tendō is sure of the wrong hitter although no plan to deceive him is shown, i0123 | HQ-E-0405, 0409, 0412; against: 0417, 0419 |
+| HQ-R-0241 | HQ-C-0040.v9 | PRESERVE | Near to the test: three are shown ready, one run is drawn, and the quick scores, i0061–i0065; that at least two others run is not drawn. Beside it: Sawamura as one of four without Hinata, i0036–i0037, Kageyama as one of four, i0095–i0096 | HQ-E-0408, 0410, 0413 |
+| HQ-R-0242 | HQ-C-0048.v2 | PRESERVE | Unfavourable, near to the test: one call, and Azumane stays, i0140; that he would have played the ball is not shown. Favourable: nobody calls, and the ball falls, i0092. The wording offered with HQ-R-0224 stays with checkpoint 04 | HQ-E-0413, 0419 |
+| HQ-R-0243 | HQ-C-0018.v8 | PRESERVE | Unfavourable: joy at a mere touch, i0154, and the run at 28–28, i0184–i0185. No hit that he expects to win is given up | HQ-E-0420, 0423 |
+| HQ-R-0244 | HQ-C-0008.v8 | PRESERVE | Unfavourable for the likeness of other teams: Washijō roars at a missing call, i0093. At Karasuno “okay” and “next” after a serve into the net at set point, i0169, and an apology answered with an excuse for him, i0147. No error costs the match | HQ-E-0413, 0419, 0422 |
+| HQ-R-0245 | HQ-C-0010.v10, HQ-C-0012.v12, HQ-C-0014.v12 | PRESERVE | No word of trust; the anger is about his own set, i0058. Two demand the ball and he plays it himself, i0154–i0155. Two setters again without an explanation, i0094–i0096 | HQ-E-0409, 0413, 0420 |
+| HQ-R-0246 | HQ-C-0032.v5 | PRESERVE | Unfavourable: the count for the common jump is meant for one side, and no effect on the hitter is drawn, i0118, i0135. Favourable: two shouts cover the dump, i0154 | HQ-E-0417, 0418, 0420 |
+| HQ-R-0247 | HQ-C-0035.v9 | PRESERVE | Unfavourable for a common measure: skill against a feeling of safety, i0111; Shirabu counts his own point as part of his work, i0143–i0144. Favourable: Kageyama's anger when his hitter is blocked, i0058 | HQ-E-0409, 0415, 0419 |
+| HQ-R-0248 | HQ-C-0038.v4 | PRESERVE | The advice on width brings a point, i0069, the plan of defence another, i0118–i0124; neither decides the match | HQ-E-0411, 0417 |
+| HQ-R-0249 | HQ-C-0045.v3 | PRESERVE | He asks for a task, i0110, and states an aim, i0182–i0183, with a reason for neither | HQ-E-0415, 0423 |
+| HQ-R-0250 | HQ-C-0047.v6 | PRESERVE | Unfavourable: dug by Ushijima, i0024–i0025, blocked by Tendō, i0055. Favourable: scores at i0064 and i0176. No line is named that a block forbids | HQ-E-0406, 0409, 0410, 0422 |
+| HQ-R-0251 | HQ-C-0058.v1 | PRESERVE | Neighbouring: Yamaguchi names what he could not say and is content to lend strength, i0100–i0101; the serve does its work, the point is lost | HQ-E-0414 |
+| HQ-R-0252 | HQ-C-0052.v2, HQ-C-0056.v3 | PRESERVE | The first is limited to the match in V12; Tendō, perhaps cast out elsewhere, i0098, is a neighbour of the second and not a case | HQ-E-0413 |
+| HQ-R-0253 | HQ-C-0033.v1, HQ-C-0039.v2, HQ-C-0041.v2, HQ-C-0043.v2, HQ-C-0054.v1 | PRESERVE | No test is touched | None |
+| HQ-R-0254 | Two proposals of the draft: Karasuno count a touch as part of a later point, the others by the finished stroke; Tsukishima takes over direction | NOT ENTERED | First: contradicted by Tendō's joy at his touch, i0073, and by Ukai's praise of the clean stop, i0108, and older than this volume (V10 i0179–i0180; V17 i0021, i0157–i0158); it stays the argument of section 3. Second: two signals and one request within a set, and one earlier case (V11 i0058); kept with HQ-C-0045 | HQ-E-0411, 0415, 0420 |
+
+Propagation: the root view uses the new version. HQ-DEP-0009 does not name HQ-C-0057, so its trigger is not met.
+
+### Disputes
+
+HQ-D-0001: new cases, HQ-VR-0072. HQ-D-0005: “a first-class decoy”, said by Tendō (i0164), for the instrument; the scene at i0151–i0153 mixed, since the plan is Tsukishima's and the request gives its reason; the feint at i0161, which seems to be Hinata's own, for the partner; open. The others: no new evidence.
+
+### Forecasts
+
+Frozen before the unit was opened (`freeze.md` of the principal, A to E). Prior familiarity makes their credit small. The rival to the whole, that power, serves and height decide and Karasuno only comment on a defeat, holds for the first set and not for the second as far as it is told.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0081 | Karasuno lose the first set, and the match is not finished within the volume | A comeback in the first set, or a quick end | Supported: 16–25, i0032; 28–28 in the second set at the end |
+| HQ-F-0082 | Nishinoya receives a spike of Ushijima's cleanly, and the page connects it with the block or with practice | The plan stays without effect and is given up | Supported: i0119–i0122, i0128 |
+| HQ-F-0083 | Tsukishima gets a decisive ball against Ushijima or his team, prepared by observation over several rallies | The point falls to him by chance or to another blocker | Partly supported: Tendō's trick, i0080–i0082, and the forecast for Hinata, i0153; Ushijima he touches and does not stop |
+| HQ-F-0084 | The pair score early, and an answer to the quick is then found | The quick is not answered in this volume, or it is stopped from the first ball | Not supported in this order: dug, blocked twice, then it scores, i0025, i0044, i0055, i0064 |
+| HQ-F-0085 | On Shiratorizawa's side somebody other than Ushijima states a disagreement about setter or team | Shiratorizawa stay seen from outside only | Supported: i0110–i0111, i0143–i0144 |

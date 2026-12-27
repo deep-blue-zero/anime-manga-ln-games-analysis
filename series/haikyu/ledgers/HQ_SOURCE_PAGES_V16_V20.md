@@ -67,3 +67,36 @@ Witness HQ-WV-0017: identity VERIFIED, admission ADMITTED, all 205 images inspec
 | HQ-PG-0210 | i0203–i0205 | Spine and flaps with a four-panel comic and the author's text; book body | REVIEWED_MATERIAL for i0203, kept apart from the main story; otherwise NO_MATERIAL_ADDITION | Paratext |
 
 The profile, sketches and the author's text are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt. HQ-SG-002 is unchanged: i0002 and i0201 repeat the statement on colouring and name no page.
+
+## Volume 18
+
+Arguments are in the [volume reading](../readings/HQ_COL_V18_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V18 unless marked V01 to V17.
+
+Witness HQ-WV-0018: identity VERIFIED, admission ADMITTED, all 197 images inspected on 2026-12-27 by the principal, the reviewer and the specialist, each as 99 composites; closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0211 | i0001–i0006 | Cover, notice, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0002 NO_MATERIAL_ADDITION | i0002 repeats the statement on colouring; seven players of Shiratorizawa on the cover |
+| HQ-PG-0212 | i0007–i0025 | Chapter 154 「殴り合い」 (“Trading Blows”) | REVIEWED_MATERIAL | i0008 blank but for the logo |
+| HQ-PG-0213 | i0026 | Profile of Goshiki | REVIEWED_MATERIAL | Editorial paratext |
+| HQ-PG-0214 | i0027–i0045 | Chapter 155 「〝ラスボス〞への道」 (“The Road to the ‘Last Boss’”) | REVIEWED_MATERIAL | None |
+| HQ-PG-0215 | i0046 | Profile of Tendō | REVIEWED_MATERIAL | Editorial paratext |
+| HQ-PG-0216 | i0047–i0065 | Chapter 156 「GUESS・MONSTER」 (“Guess Monster”) | REVIEWED_MATERIAL | Title in Latin letters with ruby ゲス・モンスター |
+| HQ-PG-0217 | i0066 | Sketch on the word ゲス | REVIEWED_MATERIAL | Editorial paratext |
+| HQ-PG-0218 | i0067–i0085 | Chapter 157 「理性と力」 (“Reason and Power”) | REVIEWED_MATERIAL | None |
+| HQ-PG-0219 | i0086–i0105 | Chapter 158 「助太刀」 (“Lending a Hand”), with a watercolour over two pages | REVIEWED_MATERIAL | i0088 blank but for the logo |
+| HQ-PG-0220 | i0106 | Four-panel comic 「作詞・作曲」 (“Words and Music”) | REVIEWED_MATERIAL | Kept apart from the main story; names Shibata |
+| HQ-PG-0221 | i0107–i0125 | Chapter 159 「一環」 (“One Link”) | REVIEWED_MATERIAL | None |
+| HQ-PG-0222 | i0126 | Profile of Yamagata | REVIEWED_MATERIAL | Editorial paratext |
+| HQ-PG-0223 | i0127–i0145 | Chapter 160 「眈眈」 (“Watching for Prey”) | REVIEWED_MATERIAL | None |
+| HQ-PG-0224 | i0146 | Profile of Shirabu | REVIEWED_MATERIAL | Editorial paratext |
+| HQ-PG-0225 | i0147–i0165 | Chapter 161 「刺激」 (“Stimulus”) | REVIEWED_MATERIAL | None |
+| HQ-PG-0226 | i0166 | Sketch on a refused high five | NO_MATERIAL_ADDITION | Editorial paratext |
+| HQ-PG-0227 | i0167–i0185 | Chapter 162 「幾望」 (“The Night Before the Full Moon”) | REVIEWED_MATERIAL | Last chapter; the title is also that of the volume |
+| HQ-PG-0228 | i0186–i0187 | Profiles of Ōhira and Semi | REVIEWED_MATERIAL | Editorial paratext |
+| HQ-PG-0229 | i0188–i0189 | Portraits of the author's staff | NO_MATERIAL_ADDITION | Paratext about real persons |
+| HQ-PG-0230 | i0190–i0191 | Extra 「番外編」 (“Extra Chapter”): poster parody and one page of comic | REVIEWED_MATERIAL | Kept apart from the main story |
+| HQ-PG-0231 | i0192–i0194 | Credits, colophon, logo | REVIEWED_MATERIAL for the publication data; otherwise NO_MATERIAL_ADDITION | i0193: 2015 and 2022 |
+| HQ-PG-0232 | i0195–i0197 | Spine and flaps with a sketch and the author's text; book body | NO_MATERIAL_ADDITION | Paratext |
+
+Profiles, sketches, comic and extra are editorial paratext or comic supplements and carry no claim. No duplicate, exclusion or unreadable page, and no legibility debt. HQ-SG-002 is unchanged: i0002 and i0193 repeat the statement on colouring and name no page.

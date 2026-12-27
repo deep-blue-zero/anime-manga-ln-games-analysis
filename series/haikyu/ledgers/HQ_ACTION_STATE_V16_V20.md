@@ -162,3 +162,75 @@ Scores are Karasuno first.
 | HQ-CD-0082 | Why is Ushijima hard to stop? | The left arm is a shoulder's breadth beside the usual place; the other spin; power and height; the high ball leaves him time | Accounts of the stand and of Ukai, not separated by the page, i0121–i0123, i0151–i0155, i0164–i0165 |
 | HQ-CD-0083 | Why does the plan not win the point at 5–12? | Nishinoya is not used to the ball; by his own inference it was not even a full hit | His inference, i0161–i0163, i0175 |
 | HQ-CD-0084 | Why do both Tanaka and Azumane stop? | Two calls at once; nerves, as the stand supposes | Not separated, i0140 |
+
+## Volume 18
+
+Arguments are in the [volume reading](../readings/HQ_COL_V18_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V18 unless marked V01 to V17.
+
+### Action movements
+
+Scores are Karasuno first.
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0273 | i0009–i0011 | Nishinoya's reception of Ushijima's serve; Kageyama swings as if to hit and sets Tanaka in the air | 9–17 | None | 4.1 |
+| HQ-A-0274 | i0014–i0019 | Tendō delays his jump and beats Hinata; Ōhira's serve goes out; an ace of Kageyama's; Goshiki down the line | 9–18, 11–18, 11–19 | None | 4.1 |
+| HQ-A-0275 | i0020–i0030 | Nishinoya gets a spike of Ushijima's into the air; five of Karasuno play the ball; Hinata's quick is dug by Ushijima, who then hits through three blockers | 11–20 | None | 4.1, 4.2 |
+| HQ-A-0276 | i0030–i0032 | End of the first set in two pages almost without words | 16–25; the set to Shiratorizawa | Five points of each side | 4.2 |
+| HQ-A-0277 | i0036–i0040 | Several run, Sawamura scores; Azumane's serve, Ushijima's high ball off the block; Ushijima's serve falls back off Tanaka's chest | 1–0, 2–2, 3–2 | None | 4.2 |
+| HQ-A-0278 | i0043–i0057 | Three points of Tendō's block: Hinata, Kageyama, Hinata; first pause of Karasuno | 3–3, 3–4, 3–5 | None | 4.2, 4.3 |
+| HQ-A-0279 | i0061–i0065 | Kageyama's set cannot be read; Hinata's quick over Tendō, with no jump against it | 4–5 | What the other two runners do | 4.3 |
+| HQ-A-0280 | i0067–i0074 | Tendō guesses wrong; Hinata runs wide; Tendō turns and touches Tanaka's hit, Ushijima scores | 11–11, 11–12 | Points between 4–5 and 10–11 | 4.4 |
+| HQ-A-0281 | i0076–i0085 | Ushijima off Azumane's hands to the roof; Tsukishima waits and stops Tendō's delayed hit; he is late for the ball to Ushijima | 12–14, 15–16, 15–17 | One point before 12–14 | 4.4 |
+| HQ-A-0282 | i0090–i0097 | Two touches by Tsukishima, Tanaka between Goshiki and Yamagata; Sugawara sets, Kageyama scores as one of four; Ōhira | 16–17, 17–17, 17–18 | None | 4.5 |
+| HQ-A-0283 | i0099–i0104 | Goshiki; Hinata; Yamaguchi's serve spoils the reception, Ushijima passes three blockers; second pause of Karasuno | 19–20, 20–20, 20–21 | Points between 17–18 and 19–20 | 4.5 |
+| HQ-A-0284 | i0112–i0115 | Azumane past Ushijima; two block, Tsukishima touches, Tanaka saves, Ōhira scores | 21–21, 21–22 | None | 4.6 |
+| HQ-A-0285 | i0116–i0125 | Tsukishima's feint falls to Shirabu; three jump on Tsukishima's count; Ushijima along the open line; Nishinoya digs it cleanly; Tsukishima scores | 22–22 | Why this dig succeeds | 4.6 |
+| HQ-A-0286 | i0131–i0145 | Azumane's serve on the line; Ōhira's feint behind three, then Tendō; Shirabu's dump off Tsukishima's fingers | 23–22, 23–23, 23–24 | None | 4.7 |
+| HQ-A-0287 | i0148–i0156 | Sawamura plays a long serve, Tsukishima passes on, Tanaka off the block; Hinata touches Tendō's quick as asked, Kageyama's dump | 24–24, 25–24 | None | 4.8 |
+| HQ-A-0288 | i0157–i0165 | Ōhira; Kageyama against Goshiki above the net, Tendō's foot, Hinata's feint, Tanaka; pause of Shiratorizawa | 25–25, 26–25 | None | 4.8 |
+| HQ-A-0289 | i0168–i0177 | Kageyama's serve into the net; Semi serves and sets Goshiki; Hinata's quick from a short pass | 26–26, 26–27, 27–27 | None | 4.9 |
+| HQ-A-0290 | i0178–i0181 | Nishinoya digs Ushijima's back-row hit; Azumane is blocked; Sawamura from the right | 27–28, 28–28 | Tanaka or Nishinoya at i0178 | 4.9 |
+| HQ-A-0291 | i0182–i0185 | Tsukishima, late, touches Ushijima's hit; Hinata reaches the ball beyond the boards | Rally open | None | 4.9 |
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0081 | i0023, i0027 | Two sentences of Hinata's to Ushijima return from V09 | High |
+| HQ-T-0082 | i0097 | A match of the two old coaches, third set, 28–26 for Shiratorizawa; long before the present | High that it is earlier; the year is not given |
+| HQ-T-0083 | i0151–i0153 | Tsukishima's request to Hinata is spoken before the serve and told after the touch | High |
+| HQ-T-0084 | i0009–i0185 | The final on 27 October from 8–17 in the first set to 28–28 in the second, without a break | High |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0119 | Tsukishima means to deny Shirabu the pleasure of deceiving the block, and reckons the read block at 75 | Tsukishima, the reader | His team; Shirabu is annoyed and is not shown to see an aim | i0092, i0182–i0185 |
+| HQ-K-0120 | Fear of Tendō hurried Kageyama's set at 25–25 | Kageyama, the reader | Tendō; his teammates hear only that the toss was too fast | i0164 |
+| HQ-K-0121 | The glance at Azumane was a feint | Tendō, who says so; Kageyama | Goshiki until he is told | i0053–i0057 |
+| HQ-K-0122 | Ushijima dislikes Hinata, whose confidence has no grounds | Ushijima, Tendō, Shirabu | Karasuno | i0033 |
+| HQ-K-0123 | The dig succeeded because the course had been narrowed | Nishinoya, Karasuno, Saeko and Yachi | Shiratorizawa are not shown to say it | i0128–i0130 |
+| HQ-K-0124 | Yamaguchi wished to lend his friend strength | Yamaguchi, the reader | Tsukishima | i0101 |
+| HQ-K-0125 | Shirabu came without a sports recommendation | The pupils, by hearsay | Whether Shirabu hears them is open | i0111 |
+| HQ-K-0126 | Something about Tsukishima is different | Akiteru, Yachi | None shown | i0145, i0147–i0148 |
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0082 | Karasuno, block of three | Tsukishima gives the count for the common jump | His request; no answer is drawn, and two blocks follow it | i0110, i0118, i0135 |
+| HQ-G-0083 | Karasuno | Do not want to finish everything at one stroke; think of the next play after a touch or a rebound | Ukai, second pause | i0109, i0170 |
+| HQ-G-0084 | Shiratorizawa | Choose strong players, train the single person, let nobody stand in the way of the main hitter | Ukai's account; Washijō in thought | i0097–i0098 |
+| HQ-G-0085 | Block, three kinds | Read: jump after the toss; guess: jump before it; commit: one man jumps with one hitter | Ukai to Takeda | i0041, i0059–i0060, i0070 |
+| HQ-G-0086 | The match | One player cannot be substituted in twice in a set; technical pauses at eight and sixteen; two pauses for each side | Shimada; captions | i0057, i0079, i0108, i0152 |
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0085 | Why is Ushijima's spike received cleanly at 21–22? | The course was narrowed (Nishinoya); the common jump; the high emergency set; practice with the left hand | Nishinoya's account for the first; the others not excluded, i0117–i0121, i0128 |
+| HQ-CD-0086 | Why does Tendō stop Hinata at 3–5? | Three right guesses (Shimada); a glance too open for so good a setter (Tendō); reading and a body that follows (Ukai) | Different accounts, compatible, i0056–i0060 |
+| HQ-CD-0087 | Would the dump at 23–24 have been playable without Tsukishima's touch? | He thinks so, Nishinoya denies it | Not decided, i0143, i0147 |
+| HQ-CD-0088 | Why is the block late at 26–25? | Hinata's feint drew Tendō and the eyes; the toss was fast because Kageyama feared Tendō | Both contribute, i0161–i0164 |
+| HQ-CD-0089 | Why does Ushijima score none of the twelve points after 22–22? | The block; Semi's admonition; rotation | Not separated by the page, section 8 |
