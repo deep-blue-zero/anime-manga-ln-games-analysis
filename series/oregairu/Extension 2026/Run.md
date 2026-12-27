@@ -32,8 +32,8 @@ macrp_run:
   baseline_commit: ba3cbceb12dc9b508743416079d48dbbfe46133e
   publication_branch: series/oregairu
   pull_request: 1114
-  last_audited_head: c7a048ae0d13fcb03e5b90eab2cf0eb887bc9c62
-  last_verified_checkpoint: c7a048ae0d13fcb03e5b90eab2cf0eb887bc9c62
+  last_audited_head: 3f9a6aea67febbecf9cc93e6b66ba348df87da83
+  last_verified_checkpoint: 3f9a6aea67febbecf9cc93e6b66ba348df87da83
 ```
 
 ## Mandate, holds and eligibility
@@ -108,3 +108,13 @@ GitHub audit 52037496481 verified `fdce06314dee2b4d53592d397a764cfa9970be5f` and
 [Late](Late.md) closes the remaining 29 numbered reading tests, with additional checks of every entry in the two late tables. [V13loc](V13loc.md) gives all 130 returns, with a separate fixed-page comparison. [Origins](Origins.md) tests the surviving V1 export against specific historical claims. The three reading disposition records now cover 112 tests with 55 major decisions, 30 minor, 13 retains and 14 additions. This is a count of tests, not independent errors. In particular M10-WIP and L14.5a concern one placement error. In the proposed routing, V14.5 stories 1 and 2 overlap V10 chapters 1–2. Preserve the prior map and checkpoint text.
 
 [LEV26](LEV26.md) preserves a detached retrospective review of the voice and primary locator ledgers, original body SHA-256 `83c91d6e835ed6a0f9a4b199e663bfb7b1a5c9860233b70327376817edd94ffb`. Its 5,551 positions, 5,469 with text, bring the preceding recorded union to 22,605 raw and 22,188 text-bearing through this intake. The receipt in the report gives its selection, exposure and exclusions. Supplement review, downstream dispositions, reconstruction, testing and candidate review remain open. The main probes remain sealed.
+
+### Checkpoint and publication review
+
+GitHub audit 52043022637 verified the late-volume tranche at `3f9a6aea67febbecf9cc93e6b66ba348df87da83` with 609 tests, no failures, errors or skips. [Revisions](Revisions.md) reconciles the 30 REV26 challenges and separates the requests, promises and subsequent commitments.
+
+[Checkpoints](Checkpoints.md) applies the 45 CP26 challenges to the six historical horizons, with 19 major corrections, 21 minor and five retained cases. It answers each of E's nine outgoing questions without importing any answer into E. [Publication](Publication.md) applies P26's 25 challenges to Phase 6, Documents 13 and 14 and the reader guide. The 93-row crosswalk tests each explicit Phase 6 and historical link. P26-23a adds seven metadata occurrences affecting six historical keys. The 282-fragment lexical check includes short labels. It cannot establish speaker, knowledge or assent. Both records concern reuse and retain the original publications intact.
+
+[LEA26](LEA26.md) preserves the authenticity, dependency and request reviewer’s independent findings. SHA-256 of the submitted body is `0afd4f2b1876ba1639d11fce4d1285ccb81cfb4380a7459c2f48c8862a0396eb`. Its 15,879 inspected paragraph positions include 15,608 with text. Adding the identified windows to the previous union gives 28,006 of 64,751 positions including blanks and 27,494 of 63,374 with text. Thus 36,745 positions, 35,880 with text, are outside this union. This subtotal excludes P26, the coordinator's returns, mechanical matches and unrecorded or incomplete output. The two unusually long position lists in LEV26 and LEA26 were checked as addresses. They contain no source prose.
+
+The X26 sequence remains at A01. The independent historical A02 scan review has returned, with other A02 reviews still pending. Ledger dispositions, supplementary and downstream audit, synthesis, reconstruction, blind comparison and exact-head acceptance are open. Access to the main tests remains sealed.
