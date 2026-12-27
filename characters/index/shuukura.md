@@ -60,7 +60,7 @@ Reviewed analysis subjects in the `shuukura` namespace of the [Character Analysi
 - Entity ID: `shuukura:hazuki-sendai`
 - Entity aliases:
   - 仙台葉月 (ja, ORIGINAL_SCRIPT) — Reading せんだいはづき printed in the source profile paratext, recorded in the V01, V06, V09 and V10 readings.
-  - Sendai Hazuki (ja-latn, TRANSLITERATION) — Japanese name order; project transliteration of the printed reading, no publisher romanization recorded.
+  - Sendai Hazuki (ja-latn, TRANSLITERATION) — Japanese name order; project transliteration of the printed reading, the given and family names match Yen On's English form, as quoted by a web-search excerpt of its Volume 1 listing (https://yenpress.com/titles/9798855431063-buying-a-classmate-once-a-week-vol-1-light-novel), checked 2026-12-27; the page was not fetched directly. A naming fact only, not a story witness.
 
 #### Subject: Original Japanese light-novel continuity
 
@@ -173,7 +173,7 @@ Reviewed analysis subjects in the `shuukura` namespace of the [Character Analysi
 - Entity ID: `shuukura:shiori-miyagi`
 - Entity aliases:
   - 宮城志緒理 (ja, ORIGINAL_SCRIPT) — Reading みやぎしおり printed in the source profile paratext, recorded in the V01, V06, V09 and V10 readings.
-  - Miyagi Shiori (ja-latn, TRANSLITERATION) — Japanese name order; project transliteration of the printed reading, no publisher romanization recorded.
+  - Miyagi Shiori (ja-latn, TRANSLITERATION) — Japanese name order; project transliteration of the printed reading, the given and family names match Yen On's English form, as quoted by a web-search excerpt of its Volume 1 listing (https://yenpress.com/titles/9798855431063-buying-a-classmate-once-a-week-vol-1-light-novel), checked 2026-12-27; the page was not fetched directly. A naming fact only, not a story witness.
 
 #### Subject: Original Japanese light-novel continuity
 
