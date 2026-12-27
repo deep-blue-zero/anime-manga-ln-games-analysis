@@ -271,3 +271,89 @@ HQ-L-0010, HQ-L-0013 and HQ-L-0016 (居る, 足を引っ張る, 繋ぐ) continue
 |---|---|---|---|---|
 | HQ-MC-0005 | Azumane, Nishinoya, Sugawara | Speech, thought, quarrel, reconciliation in play | Home, ordinary friendship before March | NOT_ASSESSED for modelling |
 | HQ-MC-0006 | Hinata, Kageyama | Earlier channels, now with envy named and answered | Home, calm talk about each other | NOT_ASSESSED for modelling |
+
+## Volume 04
+
+Arguments are in the [volume reading](../readings/HQ_COL_V04_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V04 unless marked V01, V02 or V03.
+
+### Identities
+
+| ID | Written form | Ruby and locator | Transliteration | First seen; named | Note |
+|---|---|---|---|---|---|
+| HQ-SUB-040 | 山本猛虎 | やまもと たけとら i0023, i0043 | Yamamoto Taketora | i0023 | Nekoma second-year, wing spiker, number 4; 虎 (“Tora”) to Kenma |
+| HQ-SUB-041 | 犬岡走 | いぬおか そう i0023, i0043 | Inuoka Sō | i0023 | Nekoma first-year, middle blocker, number 7 |
+| HQ-SUB-042 | 芝山優生 | しばやま ゆうき i0023, i0194 | Shibayama Yūki | i0023 | Nekoma first-year, libero, on the bench |
+| HQ-SUB-043 | 夜久衛輔 | やく もりすけ i0042, i0172 | Yaku Morisuke | i0042 | Nekoma third-year, libero, number 3 |
+| HQ-SUB-044 | 海信行 | かい のぶゆき i0042, i0192 | Kai Nobuyuki | i0042 | Nekoma third-year, wing spiker, number 2; vice-captain by the profile only |
+| HQ-SUB-045 | 福永招平 | ふくなが しょうへい i0043, i0193 | Fukunaga Shōhei | i0043 | Nekoma second-year, wing spiker, number 6 |
+| HQ-SUB-046 | 直井学 | なおい まなぶ i0052, i0195 | Naoi Manabu | V03 i0058; i0052 | Nekoma's coach under Nekomata, 26; the former reserve of Ukai's memory |
+| HQ-SUB-047 | 木下久志 | きのした ひさし i0050 | Kinoshita Hisashi | i0050 | Karasuno second-year, wing spiker; earlier appearances not traced |
+| HQ-SUB-048 | 成田一仁 | なりた かずひと i0050 | Narita Kazuhito | i0050 | Karasuno second-year, middle blocker; earlier appearances not traced |
+
+The column “First seen; named” gives the pages of this volume; some Nekoma players appear unnamed in V03 i0175–i0195.
+
+**Name records.** HQ-SUB-037: full name 猫又育史, ねこまた やすふみ (i0053, i0195), Nekomata Yasufumi, 68. HQ-SUB-034: the laundry bag at i0035 has うちさわ (“Uchisawa”) in a drawn logo without the voicing mark; the printed ruby うちざわ (“Uchizawa”) of V03 i0070 is kept.
+
+### States at the end of the volume
+
+| ID | Subject | State and main evidence | Counterevidence or limit | Change class | Argument |
+|---|---|---|---|---|---|
+| HQ-CS-0021 | Sugawara | Recommends his rival and asks to be used, i0016–i0021 | What his face shows at i0028 is open | CONDUCT | 4.1, 5.3 |
+| HQ-CS-0022 | Hinata | Blocked, then excited by one opponent, i0100–i0102; looks at ball and block, i0104–i0113 | Still afraid of Kuroo, i0137; the new attack is unreliable | STATE and CONDUCT | 4.5–4.7 |
+| HQ-CS-0023 | Kageyama | Learns a softer toss, blames his own errors, i0106, i0117, i0133; decides which attack is used, i0138; feels himself called, i0164–i0165 | Not shown telling Hinata | CONDUCT | 4.6–4.9 |
+| HQ-CS-0024 | Kenma | Observes, plans, deceives, i0068–i0082; throws himself down for the last ball, i0166–i0167 | Says that winning was ordinary, i0186 | first sustained evidence | 4.4, 4.9, 4.10 |
+| HQ-CS-0025 | Kuroo | Gives the team its image; kept Kenma in the club; a practised attack, i0053, i0072, i0147–i0149 | Seen mostly as captain | first sustained evidence | 4.3, 4.4, 4.8 |
+| HQ-CS-0026 | Inuoka | Chases, blocks, admires Hinata, i0075, i0089, i0113 | One match | first evidence | 4.4–4.7 |
+| HQ-CS-0027 | Azumane | Calls and hits after balls that were dug, i0145, i0162 | No blocked and lost ball shown | CONTINUED | 5.5 |
+| HQ-CS-0028 | Ukai | Chooses the setter, keeps Hinata on, asks for the new toss, stays as coach, i0027, i0097, i0106, i0185 | Terms of his staying not shown | ROLE | 4.1, 4.5, 4.6, 4.10 |
+
+### Directed ties
+
+| ID | From → to | Content at the end of the volume | Pages | Argument |
+|---|---|---|---|---|
+| HQ-REL-0043 | Hinata → Kageyama (updates 0036) | Says that he plays only because of his toss; anxious that looking may be taken as distrust of it; argues about the choice of attack | i0033, i0106, i0138 | 5.2 |
+| HQ-REL-0044 | Kageyama → Hinata (updates 0037) | Gives him the set point, changes his toss for him, overrules him, takes his presence as a call | i0087, i0106, i0138, i0164–i0165 | 5.2 |
+| HQ-REL-0045 | Sugawara → Kageyama (updates 0038) | Recommends him; no grudge in word or act. The return direction: no exchange about the decision shown | i0017, i0079 | 5.3 |
+| HQ-REL-0046 | Sugawara → Hinata (updates 0005) | Gives him signs; first to name his look at the ball | i0020–i0021, i0105 | 4.1, 5.3 |
+| HQ-REL-0047 | Hinata → Inuoka, and back | Excitement before one opponent; open mutual praise | i0101–i0102, i0113, i0133 | 4.5, 4.7 |
+| HQ-REL-0048 | Hinata → Kenma (updates 0041) | Wants to win and to make him say more than 「別に」 (“nothing special”) | i0044, i0187 | 4.10 |
+| HQ-REL-0049 | Kenma → Hinata (updates 0041) | Predicts him exactly; looks forward to the promised return | i0074, i0187 | 4.4, 4.10 |
+| HQ-REL-0050 | Kuroo → Kenma (updates 0042) | Brought him to the sport, kept him in the club, claims him for the team | i0071–i0072 | 5.4 |
+| HQ-REL-0051 | Kenma → Kuroo | Dry, embarrassed; has followed him for years | i0054, i0071, i0147 | 5.4 |
+| HQ-REL-0052 | Yamamoto → Kenma | Once told him that he stood out; now demands the ball from him | i0120–i0121, i0196–i0197 | 5.4 |
+| HQ-REL-0053 | Kageyama → Kenma | Wishes to learn the feint with the eyes and cannot ask | i0082, i0179 | 4.10 |
+| HQ-REL-0054 | Nishinoya → Yaku, and back | Open praise and a challenge; Yaku alarmed by such an aim | i0181–i0182 | 4.10 |
+| HQ-REL-0055 | Tanaka → Yamamoto, and back | Threats, then friendship over the manager | i0045, i0176–i0178, i0185 | 4.10 |
+| HQ-REL-0056 | Nekomata → Ukai, and back; Nekomata → Takeda | Taunts the grandson of his rival, who wants a return match; esteems Takeda's persistence | i0182–i0185 | 4.10 |
+| HQ-REL-0057 | Ennoshita → Hinata and Kageyama | Tells them of his flight; means to compete | i0030–i0032 | 4.2 |
+
+Azumane, Nishinoya and Sawamura among themselves, Tsukishima and Yamaguchi, Takeda and the pair: scoped no change. Tanaka tells Hinata that he hits freely thanks to him (i0108), which continues HQ-REL-0020.
+
+### Expressions
+
+| ID | Expression | Use | Pages | Argument |
+|---|---|---|---|---|
+| HQ-L-0030 | 慣れる (“to get used to”) | Kenma's principle; Ukai of Inuoka; Kageyama against Kuroo | i0069, i0087, i0092, i0138 | 6 |
+| HQ-L-0031 | 不格好 (“ungainly”) | Ukai of Karasuno's attack, Nekomata of Nekoma's defence and of Takeda; approval follows each time | i0152, i0163, i0183 | 6 |
+| HQ-L-0032 | 繋ぐ (“to connect”), extends HQ-L-0016 | Ukai, the gallery and Nekomata, of both teams | i0028, i0084, i0120, i0156, i0163, i0168, i0173 | 6 |
+| HQ-L-0033 | もう一回 (“once more”) / もう一本 (“one more ball”), extends HQ-L-0021 | First after failures, second after a point | i0093, i0102, i0113, i0133, i0170 | 6 |
+| HQ-L-0034 | 信頼 / 信用 (“trust”), extends HQ-L-0025 | Both of the toss, by Nekomata and by Hinata in a denial | i0067, i0106 | 4.3, 4.6 |
+| HQ-L-0035 | 呼ぶ (“to call”), extends HQ-L-0019 | Presence perceived as a call, in quotation marks | i0164–i0165 | 4.9 |
+| HQ-L-0036 | 鬼 / 金棒 (“ogre” / “iron club”) | Proverb taken apart for the pair, then changed to two ogres on a condition | i0069, i0123 | 3.3, 6 |
+| HQ-L-0037 | 好敵手 (“worthy rival”) | Defined by mutual influence at the limit | i0131–i0132 | 3.1 |
+| HQ-L-0038 | 変人速攻 / 普通の速攻 (“freak quick” / “ordinary quick”) | Ukai's names for the old attack and the new one | i0122–i0123 | 4.7 |
+| HQ-L-0039 | 別に (“nothing special”) | Kenma of a game and of winning; made the object of a promise | i0186–i0187 | 4.10 |
+| HQ-L-0040 | Ruby against its base: 日向 (“Hinata”) read コイツ (“this guy”); 音駒 (“Nekoma”) read むこう (“the other side”) or ウチ (“us”); 1番 (“number 1”) read アイツ (“he”) | Name for the reader, position for the speaker | i0080, i0102, i0115, i0138, i0164 | 6 |
+
+### Ordinary controls and model coverage
+
+| ID | Subject | Situation | Bearing | Pages |
+|---|---|---|---|---|
+| HQ-O-0011 | Karasuno | Supper and bedding at the camp | Play and work among the boys, apart from the setter's question | i0022, i0031, i0034 |
+| HQ-O-0012 | Both teams | Taking down the net, talk in pairs | How opponents deal with each other when no point is at stake | i0176–i0181 |
+| HQ-O-0013 | Kenma, Yamamoto, Kai, Yaku | Hair and its meaning, in the extra comic | How a newcomer fitted in | i0196–i0197 |
+
+| ID | Subject | Channels present | Missing | State |
+|---|---|---|---|---|
+| HQ-MC-0007 | Kenma | Speech, own retrospect, play, two conversations | Home, school, talk without the game | NOT_ASSESSED for modelling |
+| HQ-MC-0008 | Sugawara | Speech to a coach, to juniors, at the bench | Speech to Kageyama about the decision | NOT_ASSESSED for modelling |

@@ -236,3 +236,88 @@ Frozen on 2026-12-26 before any page of the volume and before its chapter titles
 | HQ-F-0008 | The person telephoned is the shopkeeper, related to the retired coach, and refuses first | Another person; immediate consent | Supported, i0023–i0025, i0056–i0061 |
 | HQ-F-0009 | Sugawara sets for others where his knowledge of them, not his technique, counts against Kageyama | Skill settles the question, or it is not raised | Supported, i0106, i0122; his fear was not foreseen |
 | HQ-F-0010 | The decoy's role becomes a matter of dissatisfaction or comparison with an “ace” before Hinata accepts it | He stays content, or the topic does not come up | Supported, i0022, i0132–i0154 |
+
+## Volume 04
+
+Arguments are in the [volume reading](../readings/HQ_COL_V04_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V04 unless marked V01, V02 or V03.
+
+Evidence rows were checked against the image on 2026-12-26 (still image, enlarged where lettering was small). Quotations are EXACT_VERIFIED.
+
+### Evidence
+
+| ID | Page | Kind | Evidence | Argument |
+|---|---|---|---|---|
+| HQ-E-0063 | i0013–i0015, i0027 | SELF_REPORT | Ukai's grounds: accumulated time against a talent that leaps over it; his own feelings as a reserve; Kageyama starts | 4.1 |
+| HQ-E-0064 | i0016–i0021 | SELF_REPORT | Sugawara's request, its reason, the other third-years informed, the sheets of signs | 4.1 |
+| HQ-E-0065 | i0030–i0033 | SELF_REPORT | Rule of the stronger; Ennoshita's flight; Hinata on court because of Kageyama's toss | 4.2 |
+| HQ-E-0066 | i0058–i0062, i0139 | OBSERVATION | Old quick from a short pass, and against Kuroo; Hinata as decoy | 4.3, 4.8 |
+| HQ-E-0067 | i0067–i0069 | INFERENCE by a character | Nekomata: the setter as monster, 「トスに絶対的な信頼を持って」 (“with absolute trust in the toss”), ogre and iron club | 4.3, 3.3 |
+| HQ-E-0068 | i0068–i0069, i0074–i0076, i0087 | OBSERVATION | Kenma's plan, its execution by Inuoka, two shifted blockers and Yaku | 4.4 |
+| HQ-E-0069 | i0078–i0079 | OBSERVATION | Tanaka and Nishinoya save, Kageyama calls and hits the straight; tells Hinata to learn it | 4.4 |
+| HQ-E-0070 | i0083–i0084, i0173 | INFERENCE by a character | Ukai on the two receptions and the two setters; Nekomata on what Karasuno lack | 4.4, 4.10 |
+| HQ-E-0071 | i0088–i0099 | OBSERVATION | Clean block, further blocks, failed feint; Takinoue on height and late blocks | 4.4, 4.5 |
+| HQ-E-0072 | i0097 | SELF_REPORT | Ukai keeps Hinata on to look for a solution, which he might not do in an official match | 4.5 |
+| HQ-E-0073 | i0100–i0102, i0137 | SELF_REPORT | Hinata's face; excitement before Inuoka; fear before Kuroo | 4.5 |
+| HQ-E-0074 | i0104–i0107 | OBSERVATION, SELF_REPORT | Two glances and a miss; Sugawara's remark; 「今まで全然考えないで打ってたから」 (“because I'd been hitting without thinking at all”) | 4.6 |
+| HQ-E-0075 | i0106–i0107 | INFERENCE by a character | Ukai: softer toss; Hinata perhaps copying Kageyama's straight | 4.6 |
+| HQ-E-0076 | i0106 | SELF_REPORT | Hinata denies that he distrusts Kageyama's toss | 4.6 |
+| HQ-E-0077 | i0108–i0109 | OBSERVATION | Tanaka, Azumane and Sawamura support the attempt; Tsukishima warns | 4.6 |
+| HQ-E-0078 | i0112–i0113, i0117, i0132, i0156, i0165 | OBSERVATION | Results of the second attack: out, missed, two mishits that score, one good hit that is dug | 3.1, 4.6–4.9 |
+| HQ-E-0079 | i0117–i0122, i0125–i0126, i0128, i0141, i0158–i0159 | OBSERVATION | Points and saves that depend on several people, on both sides | 4.7–4.9 |
+| HQ-E-0080 | i0122–i0123, i0138–i0140 | OBSERVATION | Two attacks distinguished; two reasons for using the old one against Kuroo | 4.7, 4.8 |
+| HQ-E-0081 | i0141–i0149 | OBSERVATION | Three prepared Nekoma attacks; the memory by the river | 4.8 |
+| HQ-E-0082 | i0086, i0093, i0102 | OBSERVATION | Hinata asks for the toss aloud | 4.9 |
+| HQ-E-0083 | i0160–i0165 | OBSERVATION | Kageyama rejects, then chooses Hinata; the words in quotation marks | 4.9 |
+| HQ-E-0084 | i0163, i0165–i0169 | OBSERVATION | Three saves, open back court, Sugawara's late shout, Nekomata's maxim, Ukai's judgement | 3.2, 4.9 |
+| HQ-E-0085 | i0170, i0189–i0191 | OBSERVATION | “Once more” granted for a practice match; an official one would have ended | 3.1, 4.10 |
+| HQ-E-0086 | i0145–i0146, i0162 | OBSERVATION | Azumane calls and hits after balls that were dug | 5.5 |
+| HQ-E-0087 | i0044–i0045, i0057, i0186–i0187 | OBSERVATION | Hinata and Kenma before, during and after the match | 4.2, 4.10 |
+
+### Claims
+
+| ID | Claim | Confidence | Support | Strongest rival or limit | What would change it |
+|---|---|---|---|---|---|
+| HQ-C-0001.v4 | In the last rally of the first match with Nekoma Kageyama takes Hinata's presence itself as a call. This is Kageyama's perception at that moment, and no rule for the pair | high as his perception | HQ-E-0083 | Elsewhere Hinata asks aloud (HQ-E-0082), as do other hitters, i0078, i0120, i0145 | A page on which Hinata says that he called, or did not mean to |
+| HQ-C-0002.v3 | The attack without looking still beats a blocker who has seldom met it. It is stopped when familiarity is joined to a shifted block and a single pursuer. From i0104 Hinata looks; from i0107 a softer toss gives him time. This second attack is unreliable | high for the sequence, medium for the weight of each cause | HQ-E-0066, 0068, 0071, 0074, 0078, 0080 | Inuoka's height and reach; against Kuroo two reasons are given (i0138, i0140) and the point does not separate them | The old attack beats a prepared block again; the second succeeds without practice |
+| HQ-C-0010.v3 | Hinata and Nekomata both speak of trust in the toss. No statement of trust in the person is made by either of the pair; no earlier use by Hinata of a word for trust in the toss is recorded | high as attributed | HQ-E-0067, 0076 | Hinata's word stands in a denial | A statement of trust in the person by either |
+| HQ-C-0014.v3 | Sugawara recommends Kageyama for the sake of winning and of more chances to play, and prepares his own means of being used; he goes on competing in earnest. Ukai already leaned to Kageyama, and the recommendation is not shown as the cause of the choice | high | HQ-E-0063, 0064 | Resignation in the form of generosity; his face at i0028 is open | He gives up the claim; or Ukai names the request as his reason |
+| HQ-C-0021.v1 | Nekoma stop the pair's attack by observation, narrowing, assignment and repetition, in which Kenma, Nekomata, Inuoka, the two shifted blockers and Yaku have separate parts | high for plan and execution, medium for its weight | HQ-E-0068, 0071 | Inuoka's height, reach and speed suffice (i0098) | A team without such a blocker succeeds by the plan, or such a blocker without it |
+| HQ-C-0022.v1 | Hinata's looking at the ball begins with him, without being told to look; Ukai interprets it, as an attempt to copy Kageyama's straight, and Kageyama makes it possible | high for the sequence; the copying is Ukai's inference and is not asserted | HQ-E-0069, 0073, 0074, 0075 | Kageyama had told him to learn different shots (i0079) | Hinata's own account of why he looked |
+| HQ-C-0023.v1 | Hinata's excitement before a block is bound to Inuoka and to the sense that the opponent, too, is at his limit; it does not abolish his fear of blocks | high, SELF_REPORT | HQ-E-0073 | One match | The same excitement before another blocker |
+| HQ-C-0024.v1 | The last rally is lost to a ball kept alive and to an open back court, after an attack that passed the block; it does not refute the new attack | high for the sequence, medium for the causes | HQ-E-0078, 0084 | Nekomata's maxim as sole explanation; overconfidence, which only Takeda shows | An account of the rally by a player |
+| HQ-C-0025.v1 | Nekomata and Kageyama limit “once more” to matches that are not official. Ukai's earlier remark concerns leaving Hinata on court to look for a solution | high as attributed | HQ-E-0072, 0085 | None on these pages | Historical wording |
+
+### Revisions and dispositions
+
+| ID | Claim | Disposition | Old and new | Decisive evidence |
+|---|---|---|---|---|
+| HQ-R-0015 | HQ-C-0001 | REVISE by extension: v1 to v3 stand, v4 added for V04 | Old: between Azumane and Sugawara position is not readiness. New: once, for Kageyama, Hinata's presence is a call | HQ-E-0083 |
+| HQ-R-0016 | HQ-C-0002 | REVISE: v2 to v3 | Old: the adjustment succeeds when the spiker does not follow the ball. New: so against blockers who have seldom met it; a second attack, with eyes on ball and block, begins | HQ-E-0071, 0074 |
+| HQ-R-0017 | HQ-C-0010 | REVISE: v2 to v3 | Old: Hinata speaks only of the arrival of the ball. New: he and an opponent speak of trust in the toss | HQ-E-0067, 0076 |
+| HQ-R-0018 | HQ-C-0014 | REVISE: v2 to v3 | Old: loss, relief, competition. New: he recommends his rival and prepares to be used; competition stands | HQ-E-0064 |
+| HQ-R-0019 | HQ-C-0007.v1, HQ-C-0008.v1, HQ-C-0013.v2 | STRENGTHEN | Unchanged. The first now covers blocks and saves; Sawamura encourages an attempt that costs points; a short pass is made good at i0058–i0059, and Ukai states the general rule at i0083 | HQ-E-0066, 0070, 0077, 0079 |
+| HQ-R-0020 | HQ-C-0017.v1 | OPEN | Unchanged. The test, a blocked ball that is lost, does not occur | HQ-E-0086 |
+| HQ-R-0021 | HQ-C-0019.v1, HQ-C-0020.v1 | PRESERVE | Unchanged. The feint fails against Inuoka; the choice falls on Kageyama | HQ-E-0063, 0071 |
+| HQ-R-0022 | HQ-C-0003.v1 to HQ-C-0006.v1, HQ-C-0009.v1, HQ-C-0011.v2, HQ-C-0012.v2, HQ-C-0015.v1, HQ-C-0016.v1, HQ-C-0018.v1 | PRESERVE | Unchanged; Tanaka confirms the use of the decoy, i0108 | HQ-E-0077 |
+
+Propagation: HQ-CS-0021 to HQ-CS-0023, HQ-REL-0043 to HQ-REL-0046 and HQ-CD-0014 to HQ-CD-0018 follow the new wordings.
+
+### Disputes
+
+No new dispute. HQ-D-0005 is narrowed: Hinata as instrument has its strongest image at i0069, conditionally revoked at i0123; his unprompted look (i0104) tells against it, Kageyama's choice of attack (i0138) for it.
+
+HQ-D-0007 is CLOSED with a bounded answer: Hinata was not aiming before i0104, at moderate to high confidence, on his own testimony (i0107) and Sugawara's (i0105). The V03 finding that his open eyes face the far court stands.
+
+HQ-D-0008 is narrowed: i0013 supports the sense that a few weeks of talent outweigh years; Ukai does not explain the word. HQ-D-0001: i0091–i0093 and i0115 are added as uncertain voices. HQ-D-0002, HQ-D-0003 and HQ-D-0006: no new evidence.
+
+### Forecasts
+
+Frozen on 2026-12-26 before any page of the volume and before its chapter titles were seen. General prior familiarity limits the credit of all five. Graded by the principal and checked by the reviewer; not an independent held-out test.
+
+| ID | Forecast | Rival | Outcome |
+|---|---|---|---|
+| HQ-F-0011 | Kageyama starts as setter against Nekoma, and Sugawara accepts for the team's sake and goes on competing | Sugawara starts because of the trust between him and Azumane | Supported, i0016–i0021, i0027; his own recommendation was not foreseen |
+| HQ-F-0012 | Kenma contributes observation, and Nekoma adapt during the match | His contribution is ball-handling technique | Supported, i0068–i0076; his technique also scores, i0077, i0082, i0157 |
+| HQ-F-0013 | Nekoma's strength is receiving, so that Karasuno's attacks are returned | They lead or win by attack | Supported, i0060, i0083–i0084, i0161–i0167; blocking and tricks also score |
+| HQ-F-0014 | When the quick stops working, Hinata is not discouraged and has to change something that he does himself | Kageyama alone solves it by adjusting the toss | Supported, i0104–i0113; Kageyama's adjustment is needed as well |
+| HQ-F-0015 | The recognition of Kenma is comic, he already knew, and the tie stays friendly | Hostility or reproach | Supported, i0044–i0045, i0186–i0187 |

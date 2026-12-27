@@ -125,3 +125,41 @@ Arguments are in the [volume reading](../readings/HQ_COL_V03_READING.md); sectio
 | HQ-VX-0018 | i0157, i0065, i0186, i0196–i0199 | Mottoes on shirts | Comic; one slip acknowledged by the author | 6 |
 
 No modality debt.
+
+## Volume 04
+
+Arguments are in the [volume reading](../readings/HQ_COL_V04_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V04 unless marked V01, V02 or V03.
+
+| ID | Pages | Page form | Likely effect | Alternative or limit | Argument |
+|---|---|---|---|---|---|
+| HQ-VF-0017 | i0027→i0028 | List of the chosen, then the faces of those not chosen | The choice is seen from outside it | No comment by anyone | 4.2 |
+| HQ-VF-0018 | i0087→i0088–i0089 | Remembered words over a run; the turn brings a hand that fills the picture | Repetition ends in one stop | None | 4.4 |
+| HQ-VF-0019 | i0067→i0068, i0099→i0100, i0111→i0112, i0147→i0148 | Sentence broken at the turn and corrected or completed overleaf | Expectation reversed, or past joined to present | Serial habit (HQ-VF-0015) | 4.5, 4.6, 4.8, 7 |
+| HQ-VF-0020 | i0104 | Two glances on black; three witnesses startled before the miss | Effect shown before its reason | None | 4.6 |
+| HQ-VF-0021 | i0123, i0131–i0132, i0163–i0168 | Speech of one bench continued on the other, or laid over play | Coaches as commentators of both sides | They cannot hear each other; interested parties | 4.7, 4.9 |
+| HQ-VF-0022 | i0164–i0168 | Two-page last attack, three saves, one pale panel of the whole court | Success and exposure of Karasuno shown in sequence | One or two touches by Kenma open | 4.9 |
+
+| ID | Pages | Lettering or rendering | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VR-0009 | i0091–i0093 | Untailed words over Hinata and over Sugawara | Speakers probable, not certain | 4.5, 8 |
+| HQ-VR-0010 | i0115 | Untailed voice that may pass from Kageyama to Hinata | Unresolved | 4.7 |
+| HQ-VR-0011 | i0164–i0165 | Words of Hinata's presence in quotation marks inside Kageyama's thought | Perception, not speech | 4.9 |
+| HQ-VR-0012 | i0132, i0156 | ぺちっ and ペチッ (weak slaps) for Hinata's two points by the new method | Mark mishits | 4.7, 4.9 |
+| HQ-VR-0013 | i0149 | Balloon without a tail beside Kuroo | Given to Ukai, whose sentence it continues | 10 |
+
+| ID | Pages | Colour in this edition | Limit | Argument |
+|---|---|---|---|---|
+| HQ-VC-0013 | i0002, i0198 | Same statement on colouring as before | Pages not identified | 1 |
+| HQ-VC-0014 | i0036, i0042–i0043 | Black and orange for Karasuno, red for Nekoma, contrasting shirts for the liberos | Rule of the game and aid to reading | no argument; functional |
+| HQ-VC-0015 | i0091–i0095, i0116 | Painted pages, with orange gutters at i0091–i0093 | Possibly only the opening of a magazine instalment | no argument |
+
+| ID | Pages | Recurrence | Counterinstance or test | Argument |
+|---|---|---|---|---|
+| HQ-VX-0019 | i0071–i0072, i0147; i0081–i0082, i0104, i0128 | HQ-VX-0013 and HQ-VX-0009, black for memory and for present concentration | Both uses in one volume | 7 |
+| HQ-VX-0020 | i0079, i0115 | HQ-VX-0011, crosshair: now a gap on the opponents' side, and Hinata's body | Whose aim i0115 shows is unresolved (HQ-VR-0010) | 4.4, 4.7, 7 |
+| HQ-VX-0021 | i0060, i0063, i0065, i0079, i0104 | Close view of an eye when somebody learns | Close views of eyes are frequent | 7 |
+| HQ-VX-0022 | i0107, i0164–i0165 | Pale circles for the arc of the softer toss | Watch whether the drawing stays with the second attack | 7 |
+| HQ-VX-0023 | i0049, i0094–i0095, i0151–i0152, i0174–i0175 | HQ-VX-0017, cats and crows: chicks and wings | Images used by the characters themselves | 4.8, 4.10, 7 |
+| HQ-VX-0024 | i0164 | HQ-VX-0001, the V01 match remembered by Kageyama; here Hinata's presence, not the abandoned toss | One panel | 4.9 |
+
+No modality debt.

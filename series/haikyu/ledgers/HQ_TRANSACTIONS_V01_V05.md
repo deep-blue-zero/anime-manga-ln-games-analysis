@@ -136,3 +136,43 @@ Arguments are in the [volume reading](../readings/HQ_COL_V03_READING.md); sectio
 | HQ-RG-0017 | HQ-SUB-039 Kuroo | DEFERRED_EVIDENCE | One statement as captain | Almost everything | Match with Karasuno |
 
 HQ-RG-0001 to HQ-RG-0013: outcomes unchanged. The evidence for Nishinoya (HQ-RG-0013), Sugawara (HQ-RG-0004) and Takeda (HQ-RG-0011) has grown, and their triggers were met at least in part; ordinary life apart from the club and conduct over a longer time are still missing. Next review at the V05 checkpoint or earlier disclosure.
+
+## Volume 04
+
+Arguments are in the [volume reading](../readings/HQ_COL_V04_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V04 unless marked V01, V02 or V03.
+
+| ID | Unit | Date | Disposition |
+|---|---|---|---|
+| HQ-TX-0004 | HQ-COL-V04 / HQ-WV-0004 | 2026-12-26 | ACCEPTED |
+
+### Record of transaction 0004
+
+| Field | Record |
+|---|---|
+| Authorization | Run HQ-RUN-20261226-COL-V01-V45; admission `HQ-GR-0002` |
+| Frontier | Entry: end of V03 (`HQ-TX-0003`). Exit: end of V04, i0191 for the story and i0201 for the volume |
+| Principal | 201/201 page images as 101 composites, with enlarged crops; five forecasts frozen before exposure; wrote the reading and the registers |
+| Collective-action specialist | All 101 composites, with enlarged crops; findings, undetermined points and cautions. Did not open the other participants' folders |
+| Critical reviewer | All 101 composites in stage 1, observations frozen before the draft was opened; then reviewed the draft and the specialist packet |
+| Independence | Three separate contexts of the same model family, all with general prior familiarity. Their agreement is therefore weaker than agreement between unrelated readers |
+| Findings and dispositions | Reviewer: no critical, eight major and twenty-one minor findings. All major ones were confirmed on reopened pages and corrected: M1, the third-years already informed; M2, the middle blocker chases; M3, trust in the toss; M4, the copied shot as Ukai's guess; M5, two causes of the last point; M6, wording of HQ-C-0002.v3; M7, presence as a call limited to one moment; M8, no point at i0098. Twenty minor findings were accepted; some fell away with the passage concerned. Rejected: m16, which gives the untailed remark at i0149 to Kuroo. It continues Ukai's sentence, and its verb is said from the receiving side; the specialist also gives it to Ukai. No dispute was opened on the laundry name; the variant is in the name record. Specialist: used for Karasuno's position in the last rally, Azumane's hit at i0098 as dug, Kai's work, the preparation of Kuroo's delay and Inuoka's altered memory. Details in section 10 of the [reading](../readings/HQ_COL_V04_READING.md) |
+| Corrected after the review | Not seen by the reviewer in the draft: Takeda thanks Nekomata for coming; Nekomata returns the thanks in one phrase, 「いやいやこちらこそ」 (“not at all, the thanks are ours”), and acknowledges the difficulty of arranging the match (i0182; 2, 4.10); Takeda close to tears instead of in tears (i0184); Nekomata had thought that Karasuno might never come back, not that they were finished (i0183); Sugawara in a plain black shirt and shorts at i0173 (5.3); the circle with crosslines at i0115 without the reference to volume 1 (4.7, 7) |
+| Reviewer's verdict | ACCEPTED |
+| Stage 3 review | ACCEPT_WITH_LISTED_FIXES, 2026-12-26. The changes made after the review were examined on the pages; m16 was withdrawn, and i0149 stays with Ukai. Fixes 1 to 8 entered the same day. The principal reopened i0182–i0183 for fixes 1 and 2, and both agree with the page. Fix 1 adds that Nekomata returns Takeda's thanks, fix 2 softens his doubt about Karasuno's return, fix 3 lists the open voice and aim at i0115, fixes 4 and 5 correct section 10, fix 6 the gloss of よ (a particle that puts something to the listener), fix 7 the list of met triggers, fix 8 the root entry on 信頼 (“trust”). No claim, confidence level, score or order of play changed |
+| Outputs | The reading 1.0 and rows in all six partitions; current views of the six root registers |
+| Retrieval check | In integration the principal reopened, enlarged, the pages of the major findings and of the disputed minor ones: i0018, i0067, i0074–i0075, i0087, i0092, i0098–i0099, i0107, i0115, i0128, i0138, i0140, i0149, i0156, i0163–i0164, i0166–i0169, i0173, i0181–i0184. Other quotations rest on the checks made while drafting |
+| Editorial check (contract 15.6) | Sample: synopsis, all of section 4, 5.2–5.5, 9 to 11. New names carry form, reading, locator and transliteration label. SOURCE_REQUIRED_ANONYMITY: the Little Giant. INCORRECT_IDENTITY_OR_ATTRIBUTION found and repaired: the thanks at i0182, the listener at i0182, the digger at i0163 now “probably Fukunaga”. AMBIGUOUS_REFERENT repaired: the subject at i0022 and at i0152. No first-person analysis; each Japanese quotation or group of quotations is followed by a translation |
+| Debts | HQ-D-0001 (with i0091–i0093, i0115), HQ-D-0003, HQ-D-0006 and HQ-D-0008; face at i0112; last touches at i0166–i0168; score of the second set inferred. None blocks acceptance |
+| Early checkpoint | Not needed; the V05 checkpoint follows |
+| Next operation | HQ-COL-V05, after acceptance and the frontier update by the run coordinator |
+
+### Character qualification
+
+| ID | Subject | Outcome | Grounds | Gaps | Next trigger |
+|---|---|---|---|---|---|
+| HQ-RG-0018 | HQ-SUB-037 Nekomata | DEFERRED_EVIDENCE | Judgements as coach, conduct to both sides | Life and history outside the match | Reappearance |
+| HQ-RG-0019 | HQ-SUB-041 Inuoka | DEFERRED_EVIDENCE | One match, consistent conduct | Almost everything else | Reappearance |
+| HQ-RG-0020 | HQ-SUB-040 Yamamoto | DEFERRED_EVIDENCE | Match, comic scenes, one earlier episode | Motives and history | Reappearance |
+| HQ-RG-0021 | HQ-SUB-043 Yaku | DEFERRED_EVIDENCE | Match and two short exchanges | Almost everything else | Reappearance |
+
+HQ-RG-0001 to HQ-RG-0017: outcomes unchanged. The triggers for Sugawara (HQ-RG-0004), Takeda (HQ-RG-0011), Ennoshita (HQ-RG-0012), Nishinoya (HQ-RG-0013), Ukai Keishin (HQ-RG-0015), Kenma (HQ-RG-0016) and Kuroo (HQ-RG-0017) were met at least in part, and their evidence has grown. That for Azumane (HQ-RG-0014) was not met: no blocked and lost ball, no official match. Next review at the V05 checkpoint.

@@ -42,31 +42,34 @@ At checkpoints, test whether formal claims overfit memorable dramatic pages. Inc
 
 ## Current view
 
-Frontier: end of V03. Detailed rows: [V01–V05 partition](ledgers/HQ_VISUAL_COLOUR_V01_V05.md).
+Frontier: end of V04. Detailed rows: [V01–V05 partition](ledgers/HQ_VISUAL_COLOUR_V01_V05.md).
 
-| Feature to test in later volumes | V01 and V02 pages | V03 pages | Caution |
+| Feature to test in later volumes | V01 to V03 pages | V04 pages | Caution |
 |---|---|---|---|
-| The abandoned toss redrawn (HQ-VX-0001, 0006) | V01 i0131, i0142, i0161, i0166; V02 i0163 | not seen | Whose memory V02 i0163 is stays open (HQ-D-0006) |
+| The abandoned toss redrawn (HQ-VX-0001, 0006, 0024) | V01 i0131, i0142, i0161, i0166; V02 i0163 | only Hinata's presence in that match, i0164 | Whose memory V02 i0163 is stays open (HQ-D-0006) |
 | Kageyama's pupil reflecting ball or person (HQ-VX-0002, 0007) | V01 i0142, i0161, i0167; V02 i0011 | none recorded | He can misjudge Hinata all the same |
-| Wall and the view beyond it (HQ-VX-0003, 0008, 0014) | V01 i0005, i0034, i0154, i0180; V02 i0020–i0023 | i0044–i0045, i0089, i0109, i0133, i0154 | Azumane has lost the view, Hinata remembers it |
-| Black gutters or grounds (HQ-VX-0004, 0009, 0013) | V01 i0009, i0103, i0142; V02 i0010–i0013, i0148, i0163 | i0031, i0051, i0076–i0084, i0100–i0101, i0177–i0178 | Longer retrospects in V03; present concentration in V02; short memories have none |
-| Crows (HQ-VX-0005, 0010, 0017) | V01 i0081–i0083, i0181; V02 i0076, i0184 | i0008, i0177–i0179 | Now paired with cats, by the characters' own joke |
-| Crosshair round the ball (HQ-VX-0011) | V02 i0029, i0036, i0156, i0186 | none recorded | Aim of Kageyama, or others' picture of it |
-| Hands (HQ-VX-0015) | none recorded | i0021, i0045, i0085, i0090–i0096, i0130, i0154, i0178 | Frequent in play anyway |
-| Broken and mended mop (HQ-VX-0016) | V02 i0180 | i0081–i0083, i0100, i0173 | Closed, unless it returns |
-| Clause broken at a page turn (HQ-VF-0001, 0010, 0015) | V01 i0005, i0041, i0123; V02 i0039, i0147, i0155 | i0095, i0103, i0139, i0149, i0191 | Also a serial habit |
-| One event drawn twice (HQ-VF-0011, 0014) | V02 i0152 and i0155 | i0090 and i0096 | One rally, not two |
-| Lettering without balloon or tail (HQ-VR-0001, 0004, 0006, 0007) | V01 i0038–i0039, i0122–i0124; V02 i0019, i0108 | i0031, i0051, i0092, i0095–i0096 | Never assign a voice without argument |
+| Close view of an eye when somebody learns (HQ-VX-0021) | not collected | i0060, i0063, i0065, i0079, i0104 | Frequent anyway |
+| Wall and the view beyond it (HQ-VX-0003, 0008, 0014) | V01 i0005, i0034, i0154, i0180; V02 i0020–i0023; V03 i0044–i0045, i0109, i0133, i0154 | recalled in Hinata's words, i0101–i0102 | Lost by Azumane in V03, remembered by Hinata |
+| Black gutters or grounds (HQ-VX-0004, 0009, 0013, 0019) | V01 i0009, i0103, i0142; V02 i0010–i0013, i0148; V03 i0076–i0084, i0177–i0178 | i0071–i0072, i0147; i0081–i0082, i0104, i0128 | Memory and present concentration both; short memories may have none |
+| Crows and cats (HQ-VX-0005, 0010, 0017, 0023) | V01 i0081–i0083, i0181; V02 i0076, i0184; V03 i0008, i0177–i0179 | i0049, i0094–i0095, i0151–i0152, i0174–i0175 | The characters' own images |
+| Crosshair (HQ-VX-0011, 0020) | V02 i0029, i0036, i0156, i0186, round the ball | i0079, a gap; i0115, Hinata's body | Whose aim i0115 shows is open |
+| Arc of the softer toss in pale circles (HQ-VX-0022) | none | i0107, i0164–i0165 | New; may stay with the second attack |
+| Hands (HQ-VX-0015) | V03 i0021, i0045, i0085, i0090–i0096, i0130, i0154, i0178 | i0088, i0104, i0168 | Frequent in play anyway |
+| Sentence broken at a page turn (HQ-VF-0001, 0010, 0015, 0019) | V01 i0005, i0041, i0123; V02 i0039, i0147, i0155; V03 i0095, i0103, i0139, i0149, i0191 | i0067, i0099, i0111, i0147 | Also a serial habit |
+| One event drawn twice (HQ-VF-0011, 0014) | V02 i0152 and i0155; V03 i0090 and i0096 | possibly i0166 and i0167 | One event, not two |
+| Lettering without balloon or tail (HQ-VR-0001, 0004, 0006, 0007, 0009, 0010, 0013) | V01 i0038–i0039, i0122–i0124; V02 i0019, i0108; V03 i0031, i0051, i0092, i0095–i0096 | i0091–i0093, i0115, i0149 | Never assign a voice without argument |
 
-Colour identifies schools (red for Nekoma) and separates sides by bibs; V03 i0146 shows a colouring error, so number and position decide in doubt (HQ-VC-0009). The ball changes colour between tournament and practice (HQ-VC-0010). Single fields of colour isolate a decisive hit (V02 i0156; V03 i0108–i0109). Painted pages: V01 i0005–i0007, i0062; V02 i0027, i0113, i0175; V03 i0008, i0071, i0115, i0157. HQ-VA-002 is narrowed by the edition's own statement on colouring (HQ-VC-0001, HQ-VC-0005, HQ-VC-0008); the monochrome relation stays open.
+The broken and mended mop (HQ-VX-0016) is closed unless it returns.
+
+Colour identifies schools (red for Nekoma) and separates sides by bibs; V03 i0146 shows a colouring error, so number and position decide in doubt (HQ-VC-0009). The ball changes colour between tournament and practice (HQ-VC-0010). Single fields of colour isolate a decisive hit (V02 i0156; V03 i0108–i0109). Painted pages: V01 i0005–i0007, i0062; V02 i0027, i0113, i0175; V03 i0008, i0071, i0115, i0157; V04 i0091–i0095, i0116. HQ-VA-002 is narrowed by the edition's own statement on colouring (HQ-VC-0001, HQ-VC-0005, HQ-VC-0008, HQ-VC-0013); the monochrome relation stays open.
 
 ## Administrative gaps
 
 | Administrative ID | Initial condition | State | Required evidence |
 |---|---|---|---|
-| HQ-VA-001 | V01 to V03 inspected in full; later volumes not inspected | CLOSED for V01 to V03 (`HQ-TX-0001` to `HQ-TX-0003`); OPEN beyond | Actual readable STILL_IMAGE evidence and deterministic mapping |
+| HQ-VA-001 | V01 to V04 inspected in full; later volumes not inspected | CLOSED for V01 to V04 (`HQ-TX-0001` to `HQ-TX-0004`); OPEN beyond | Actual readable STILL_IMAGE evidence and deterministic mapping |
 | HQ-VA-002 | Colour provenance and monochrome equivalence unknown | OPEN; linked HQ-SG-002 | Specific authorized comparative/provenance verification |
-| HQ-VA-003 | Facing pages and page turns established for V01 to V03; recurrences known only within these volumes | IN_PROGRESS | Exact facing-page evidence and repeated/counterexample inspection |
+| HQ-VA-003 | Facing pages and page turns established for V01 to V04; recurrences known only within these volumes | IN_PROGRESS | Exact facing-page evidence and repeated/counterexample inspection |
 
 | History ID | Date | Operation | Result |
 |---|---|---|---|
@@ -75,3 +78,4 @@ Colour identifies schools (red for Nekoma) and separates sides by bibs; V03 i014
 | HQ-VH-003 | 2026-12-26 | Volume 01 integrated under `HQ-TX-0001` | Form, lettering, colour and recurrence rows in the V01–V05 partition; current view opened |
 | HQ-VH-004 | 2026-12-26 | Volume 02 integrated under `HQ-TX-0002` | Form, lettering, colour and recurrence rows in the V01–V05 partition; crosshair and result before cause added to the current view |
 | HQ-VH-005 | 2026-12-26 | Volume 03 integrated under `HQ-TX-0003` | Form, lettering, colour and recurrence rows in the V01–V05 partition; hands, mop and one event drawn twice added to the current view |
+| HQ-VH-006 | 2026-12-26 | Volume 04 integrated under `HQ-TX-0004` | Form, lettering, colour and recurrence rows in the V01–V05 partition; eyes and the arc of the softer toss added to the current view |

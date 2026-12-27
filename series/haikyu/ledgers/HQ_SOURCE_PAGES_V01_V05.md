@@ -85,3 +85,27 @@ Witness HQ-WV-0003: identity VERIFIED, admission ADMITTED, all 203 images inspec
 | HQ-PG-0035 | i0200–i0203 | Colophon, spine and flaps with author's comment, inner cover | REVIEWED_MATERIAL | Paratext |
 
 Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.
+
+## Volume 04
+
+Arguments are in the [volume reading](../readings/HQ_COL_V04_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V04 unless marked V01, V02 or V03.
+
+Witness HQ-WV-0004: identity VERIFIED, admission ADMITTED, all 201 images inspected on 2026-12-26 by three contexts, closure ACCEPTED_AT_BOUNDARY. Map version 1.0. The full coverage table is in section 1 of the reading.
+
+| ID | Images | Component | State | Note |
+|---|---|---|---|---|
+| HQ-PG-0036 | i0001–i0006 | Cover, notices, title page, cast and story so far, contents | REVIEWED_MATERIAL; i0006 NO_MATERIAL_ADDITION | i0002 repeats the statement on colouring |
+| HQ-PG-0037 | i0007–i0026 | Chapter 26 決断 (“Decision”) | REVIEWED_MATERIAL | i0026 sketch of the three third-years |
+| HQ-PG-0038 | i0027–i0050 | Chapter 27 ネコとカラスの再会 (“Cats and Crows Meet Again”) | REVIEWED_MATERIAL | i0050 profiles of Kinoshita and Narita |
+| HQ-PG-0039 | i0051–i0070 | Chapter 28 〝鬼〟と〝金棒〟 (“‘Ogre’ and ‘Iron Club’”) | REVIEWED_MATERIAL | i0070 sketch of Kageyama as an ogre |
+| HQ-PG-0040 | i0071–i0090 | Chapter 29 〝脳〟 (“‘Brain’”) | REVIEWED_MATERIAL | i0090 profile of Kenma |
+| HQ-PG-0041 | i0091–i0114 | Chapter 30 飛びかた (“How to Fly”) | REVIEWED_MATERIAL | i0091–i0095 painted; i0094–i0095 one composition; i0096 blank but for a logo; i0114 profile of Inuoka |
+| HQ-PG-0042 | i0115–i0134 | Chapter 31 ライバル (“Rival”) | REVIEWED_MATERIAL | i0116 painted; i0132–i0133 one picture across both pages; i0134 profile of Yamamoto |
+| HQ-PG-0043 | i0135–i0154 | Chapter 32 大人ネコと雛カラス (“Grown Cats and Crow Chicks”) | REVIEWED_MATERIAL | i0154 profile of Kuroo |
+| HQ-PG-0044 | i0155–i0172 | Chapter 33 〝繋ぐ〟ということ (“What It Means to ‘Connect’”) | REVIEWED_MATERIAL | i0164–i0165 one picture across both pages; i0172 profile of Yaku |
+| HQ-PG-0045 | i0173–i0191 | Chapter 34 再戦を誓って (“Vowing to Play Again”) | REVIEWED_MATERIAL | i0174–i0175 two-page title picture; story of the volume ends at i0191 |
+| HQ-PG-0046 | i0192–i0195 | Profiles of Kai, Fukunaga, Shibayama, Nekomata and Naoi | REVIEWED_MATERIAL | Editorial paratext |
+| HQ-PG-0047 | i0196–i0197 | Extra comic プリンヘッド物語 (“The Tale of the Pudding Head”) | REVIEWED_MATERIAL | Set before V03, when Kenma's hair was black |
+| HQ-PG-0048 | i0198–i0201 | Colophon, spine and flaps with author's comment, inner cover | REVIEWED_MATERIAL | Paratext |
+
+Character profiles are editorial paratext. No duplicate, exclusion or unreadable page, and no legibility debt.

@@ -42,34 +42,35 @@ Checkpoint review retrieves the central action chains, tests plausible alternati
 
 ## Current view
 
-Frontier: end of V03. Detailed rows: [V01–V05 partition](ledgers/HQ_ACTION_STATE_V01_V05.md). Locators below are V03 unless marked.
+Frontier: end of V04. Detailed rows: [V01–V05 partition](ledgers/HQ_ACTION_STATE_V01_V05.md). Locators below are V04 unless marked.
 
-**Situation.** Azumane, the ace, and Nishinoya, the libero, are back with Karasuno (i0171–i0173), and Ukai Keishin coaches until the match with Nekoma (HQ-G-0009). It is 3 May, the second day of the training camp; the match is on 6 May, and the Inter-High qualifiers follow soon after. Karasuno's six lost a practice game to a neighbourhood team 19–25, 18–25, with Azumane, Nishinoya and Sugawara on the winning side, so that the club has not yet played as one team. Who sets in official matches is undecided and troubles Ukai (i0159, i0168). Results of V02: three-against-three won, practice match against Aoba Jōsai won 2–1.
+**Situation.** It is the evening of 6 May. Karasuno have lost three practice matches to Nekoma without winning a set: 22–25, 23–25 (second set inferred from match point and the result); 22–25, 24–26; 25–27, 30–32 (i0169–i0170). Kageyama is the starting setter (i0027). Sugawara asked for this if it wins, wants to be sent in whenever needed, and prepares hand signs (i0016–i0021). Ukai goes on coaching beyond the agreed date (i0185, i0191). The Inter-High qualifiers are close. Earlier results: three-against-three won and Aoba Jōsai beaten 2–1 in V02; a practice game lost to the neighbours in V03, with Azumane, Nishinoya and Sugawara on the other side.
 
-**March.** Against Date Technical Azumane was blocked again and again and did not call for the last toss; Sawamura called and was blocked too (i0076–i0078). The quarrel afterwards kept Azumane, Nishinoya and Sugawara apart for about a month (HQ-CD-0009, HQ-A-0022).
+**March.** Against Date Technical Azumane was blocked repeatedly and did not call; the quarrel kept him, Nishinoya and Sugawara apart for a month (HQ-CD-0009, HQ-A-0022). Ended in V03.
 
-**Attack.** Kageyama fits the toss to Hinata's run, jump and swing, and Hinata does not follow the ball (V02 i0009–i0025). It fails when the toss is inaccurate (V02 i0017, i0103–i0106), and has once succeeded from a bad reception that Kageyama could reach (i0117–i0119). Hinata can beat a waiting block by reversing his run (i0146–i0151). As decoy he draws three blockers (i0163). Azumane hits through three blockers from Sugawara's high toss (i0105–i0109), and the two have a fast flat toss with a sign (i0122, i0126).
+**Attack.** Two quick attacks now exist. In the old one, the 変人速攻 (“freak quick”), Hinata does not follow the ball and Kageyama fits the toss to his swing, even from a short pass (i0058–i0059). It beats blockers who have seldom met it (i0139) and is stopped by a shifted block and one quick pursuer who has got used to it (i0074–i0099). In the new one, the 普通の速攻 (“ordinary quick”), Hinata looks at ball and block and gets a softer toss (i0104–i0107). It is unreliable: out once, two scoring mishits, one good hit that was dug (i0113, i0132, i0156, i0165). Kageyama decides which is used (i0138). Reversing the run, which worked in V03, failed against Inuoka (i0098–i0099). Hinata still frees other hitters as decoy. Azumane calls and hits high tosses; Kageyama can hit himself (i0078–i0079).
 
-**Defence.** Nishinoya receives surely and can sometimes save a blocked ball (i0090–i0093, i0164); no save is certain (i0112). The first- and second-years receive badly, above all serves without spin (i0159–i0161). Hinata can touch spikes but holds his hands badly in the block (i0128, i0130).
+**Defence.** The younger players receive badly; Kageyama covers this “by force” (i0083). Hinata cannot take a serve between chest and head (i0124–i0125) and can touch a delayed attack if he waits (i0127–i0130). In the last rally Karasuno stood forward and left the back court open (i0166–i0168). Nishinoya can sometimes save a blocked ball (V03).
+
+**Nekoma.** Receiving returns the ball to the setter, who need hardly move (i0084). Kenma observes, plans and deceives with his eyes or a sudden push over the net. They also have rehearsed attacks (i0141–i0149).
 
 | Who | Knows | Does not know |
 |---|---|---|
-| All at the practice game | Sugawara's fear and relief (HQ-K-0019); Hinata's envy (HQ-K-0020) | Ukai's trouble over the choice of setter, told only to Takeda (HQ-K-0021) |
-| Sawamura | Why Nishinoya refused to play (HQ-K-0017) | Whether the pair practised at dawn in V01: UNRESOLVED (HQ-K-0010) |
-| Hinata and Kageyama | That Azumane could no longer picture success (HQ-K-0018), which no senior is shown to know | What Azumane thought during the quarrel (i0083) |
-| Kageyama | What Hinata envied (i0140) | That he was called the “strongest ally” (HQ-K-0005) |
-| Hinata | Kageyama's “we” to Kindaichi (HQ-K-0013) | That Kageyama overheard him in V01 (HQ-K-0004); Kenma's school |
-| Kenma | Very probably that Hinata is from Karasuno (HQ-K-0022) | |
-| Reader | That Sawamura's was the last blocked ball in March, which nobody mentions (HQ-K-0023); Kageyama's belief about the V01 final (HQ-K-0003) | Whether his teammates agreed to refuse the toss |
+| Ukai, Sawamura, Azumane | What Sugawara wants (HQ-K-0024); whether Kageyama knows is open | |
+| Sawamura | Why Nishinoya refused to play in V03 (HQ-K-0017); whether the pair practised at dawn in V01 is UNRESOLVED (HQ-K-0010) | |
+| Hinata and Kageyama | Azumane's lost image of success (HQ-K-0018); Ennoshita's flight and return (HQ-K-0025) | |
+| Kageyama | How Kenma deceived Tsukishima (HQ-K-0027); that Hinata may have been steered (HQ-K-0026) | That he was called the “strongest ally” (HQ-K-0005) |
+| Hinata | Kenma's school; Kageyama's “we” to Kindaichi (HQ-K-0013) | That he was steered, so far as shown; how the Little Giant began (HQ-K-0028); that Kageyama felt called (HQ-K-0029), and overheard him in V01 (HQ-K-0004) |
+| Reader | That Kenma had looked forward to the match (HQ-K-0030); that Sawamura's was the last blocked ball in March (HQ-K-0023); Kageyama's belief about the V01 final (HQ-K-0003) | Whether his teammates agreed to refuse the toss |
 
-**Open.** Who will set? Does Azumane go on calling when a blocked ball is lost? Can the younger players learn to receive? What does Kenma do for Nekoma? Will Ukai stay? Aim behind Hinata's open eyes (HQ-D-0007) and Kageyama's motive on Thursday in V01 (HQ-CD-0002) stay open.
+**Open.** Can the ordinary quick be learned in time, and who will choose between the two? When will Sugawara be sent in? Does Azumane go on calling when a blocked ball is lost? What will Karasuno do about receiving? Kageyama's motive on Thursday in V01 (HQ-CD-0002) stays open.
 
 ## Administrative gaps
 
 | Administrative gap | Initial state | Effect | Closure |
 |---|---|---|---|
-| HQ-AA-001 | CLOSED for V01 to V03 (`HQ-TX-0001` to `HQ-TX-0003`); open for later volumes | Rows warranted only within accepted volumes | Authorized page inspection and full reading |
-| HQ-AA-002 | Page map and segmentation verified for V01 to V03; exact panel timing stays unverified | No invented event phases, results or chronology | Exact page map and source-grounded temporal analysis, volume by volume |
+| HQ-AA-001 | CLOSED for V01 to V04 (`HQ-TX-0001` to `HQ-TX-0004`); open for later volumes | Rows warranted only within accepted volumes | Authorized page inspection and full reading |
+| HQ-AA-002 | Page map and segmentation verified for V01 to V04; exact panel timing stays unverified | No invented event phases, results or chronology | Exact page map and source-grounded temporal analysis, volume by volume |
 | HQ-AA-003 | Collective and institutional responsibility not evidence-established | Specialist domains remain anticipated | Recurring evidence and role-gap review |
 
 | History ID | Date | Operation | Result |
@@ -79,3 +80,4 @@ Frontier: end of V03. Detailed rows: [V01–V05 partition](ledgers/HQ_ACTION_STA
 | HQ-AH-003 | 2026-12-26 | Volume 01 integrated under `HQ-TX-0001` | Action, time, knowledge, group and cause rows in the V01–V05 partition; current view opened |
 | HQ-AH-004 | 2026-12-26 | Volume 02 integrated under `HQ-TX-0002` | Action, time, knowledge, group and cause rows in the V01–V05 partition; current view rewritten |
 | HQ-AH-005 | 2026-12-26 | Volume 03 integrated under `HQ-TX-0003` | Action, time, knowledge, group and cause rows in the V01–V05 partition; current view rewritten |
+| HQ-AH-006 | 2026-12-26 | Volume 04 integrated under `HQ-TX-0004` | Action, time, knowledge, group and cause rows in the V01–V05 partition; current view rewritten |

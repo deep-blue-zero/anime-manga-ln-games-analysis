@@ -206,3 +206,76 @@ HQ-K-0011 is updated for a new occasion only: Kageyama now names what Hinata fee
 | HQ-CD-0013 | Why does Hinata's feint succeed? | Kageyama's toss; Hinata's plant and reversal; blockers fixed on him by the announcement | First two needed; third possible |
 
 HQ-CD-0002, HQ-CD-0005: scoped no change.
+
+## Volume 04
+
+Arguments are in the [volume reading](../readings/HQ_COL_V04_READING.md); section numbers below refer to it. Page numbers are image positions in HQ-COL-V04 unless marked V01, V02 or V03.
+
+### Action movements
+
+| ID | Pages | Movement and actors | Shown result | Omitted or disputed | Argument |
+|---|---|---|---|---|---|
+| HQ-A-0032 | i0012–i0019, i0027 | Ukai weighs the setters; Sugawara asks him to choose Kageyama if that wins, and to use him whenever needed | Kageyama starts | Whether the request moved Ukai, who already leaned that way (i0014) | 4.1 |
+| HQ-A-0033 | i0057–i0062 | Azumane's short pass; Kageyama runs back; quick to Hinata; later Hinata draws two and Azumane hits | Points for Karasuno | None | 4.3 |
+| HQ-A-0034 | i0068–i0076 | Time-out at 9–12: Kenma's plan; three blockers shifted to one side, Inuoka chases Hinata alone, the others cover the other hitters | First touch goes out (14–11), later ones are saved by Yaku | Nobody shown warning Hinata | 4.4 |
+| HQ-A-0035 | i0076–i0077, i0156–i0157 | Kenma feigns a toss and pushes the ball over | Point, twice | None | 4.4, 4.9 |
+| HQ-A-0036 | i0078–i0079 | Tanaka saves a feint, Nishinoya bumps, Kageyama calls and hits a straight | Point | Attacker of the feint not identified | 4.4 |
+| HQ-A-0037 | i0080–i0082 | Kenma glances right, Tsukishima follows, the ball goes left | Tsukishima deceived; Kageyama sees how | Spiker not identified | 4.4 |
+| HQ-A-0038 | i0086–i0089 | Set point: Hinata asks, Kageyama tosses, Inuoka blocks | 25–22, first set to Nekoma | None | 4.4 |
+| HQ-A-0039 | i0097–i0099 | More blocks; Azumane's hit comes back as a free ball; Hinata's feint | Inuoka, late, still reaches the ball | No point shown for Azumane's hit | 4.5 |
+| HQ-A-0040 | i0103–i0113 | Hinata looks at the ball and misses; Ukai asks for a softer toss; repeated attempts | Ball past the block, out | Owner of the face at i0112 | 4.6 |
+| HQ-A-0041 | i0117–i0122 | Kageyama's toss too high; Sawamura saves; Inuoka, Kenma, Kai, Yamamoto | Point for Yamamoto | First hand on Yamamoto's first hit | 4.7 |
+| HQ-A-0042 | i0124–i0126 | Kenma's serve hits Hinata's chest; Nishinoya covers; Tanaka hits off the block | Point for Karasuno | None | 4.7 |
+| HQ-A-0043 | i0127–i0133 | Hinata does not jump with Kai, touches Inuoka's hit, attacks at once | Point by a mishit | None | 4.7 |
+| HQ-A-0044 | i0137–i0140 | Old quick against Kuroo on Kageyama's order | Point | Which of two reasons holds, his or Ukai's | 4.8 |
+| HQ-A-0045 | i0141–i0149 | Back attack behind three runners; Kuroo's quick; Kuroo's delayed jump | Hinata's body saves the first; two points for Nekoma | None | 4.8 |
+| HQ-A-0046 | i0158–i0168 | Sawamura hits past Kai (23–24); Azumane hits twice, Hinata once; three saves, the last by Yaku, Kai and Kenma | Ball lands at Nishinoya's hand behind Karasuno; match to Nekoma | Reception of Tanaka's serve; one or two touches by Kenma; whether Nishinoya touches the ball | 4.9 |
+| HQ-A-0047 | i0170 | Two more matches | 22–25, 24–26; 25–27, 30–32 | Only results given; Sugawara's part unknown | 4.9 |
+
+### Time
+
+| ID | Pages | Relation | Confidence |
+|---|---|---|---|
+| HQ-T-0016 | i0007–i0034 | Camp from 3 May to the eve of the match; the caption 「あと2日」 (“two days left”) at i0025 does not fit a simple count | High for the order |
+| HQ-T-0017 | i0040–i0191 | One day, 6 May: three matches, clearing up, train, walk home | Stated |
+| HQ-T-0018 | i0071–i0072 | Kenma's childhood to his first high-school year; Kuroo's encouragement at the return of Nekomata | High for the order |
+| HQ-T-0019 | i0147–i0148 | Two boys by a river, years before; the sentence ends in the present play | High |
+| HQ-T-0020 | i0015, i0051–i0052 | Ukai and Naoi as reserves eight years ago; same meeting as V03 i0058 | Stated |
+
+### Knowledge at the end of the volume
+
+| ID | Proposition | Known to | Not known to | Pages |
+|---|---|---|---|---|
+| HQ-K-0024 | Sugawara wants Kageyama chosen if that wins, and wants to be used | Ukai; the other third-years, told by him | Sugawara is not shown to notice that two of them overhear him; Kageyama's knowledge open | i0016–i0019 |
+| HQ-K-0025 | Ennoshita, Kinoshita and Narita once ran away | Hinata, Kageyama; Sawamura from before | — | i0030–i0032 |
+| HQ-K-0026 | Hinata runs to where no block stands, and can be steered | Nekoma; Kageyama and Ukai suspect it | Hinata is not shown being told | i0068, i0074–i0075 |
+| HQ-K-0027 | Kenma deceives with his eyes | Kageyama; Kenma | Tsukishima not shown learning how | i0081–i0082, i0179 |
+| HQ-K-0028 | The Little Giant was at first always blocked | Ukai, Takeda | Hinata | i0110–i0111 |
+| HQ-K-0029 | Kageyama felt himself called at the last toss | Reader | Hinata is not shown being told | i0164–i0165 |
+| HQ-K-0030 | Kenma was looking forward to the match | His first- and second-year teammates | Hinata, to whom he says that winning was ordinary | i0025, i0186 |
+
+HQ-K-0022 is confirmed and closed: Kenma knew Hinata's school from his shirt, and Hinata now knows Kenma's (i0044–i0045). HQ-K-0021 is updated: the choice is announced at i0027; Sugawara learns from Ukai that he had been underestimated, not that Ukai had hesitated (i0019).
+
+### Groups and rules
+
+| ID | Group | Rule, custom or practice | Source of authority | Pages |
+|---|---|---|---|---|
+| HQ-G-0013 | Nekoma | The others are the blood, the setter the brain | Kuroo's speech before a match | i0053–i0054 |
+| HQ-G-0014 | Nekoma | A second-year may instruct his seniors | Nekomata and Kuroo; against the custom of the former third-years | i0068, i0072 |
+| HQ-G-0015 | Karasuno | The stronger plays | Stated by Nishinoya, accepted by reserves | i0030, i0032 |
+| HQ-G-0016 | Both teams | A practice match may be repeated, an official one not | Nekomata; Kageyama | i0170, i0189 |
+
+HQ-G-0009 is updated: Ukai goes on as coach beyond the agreed date (i0185, i0191); no appointment is shown.
+
+### Causes
+
+| ID | Question | Accounts | State |
+|---|---|---|---|
+| HQ-CD-0014 | Why does the pair's attack fail in the first set? | Steering by a shifted block; a single quick pursuer; habit; Inuoka's height and reach | Contributory; weight of the last open |
+| HQ-CD-0015 | Why does Hinata look at the ball? | Excitement and search for a way (his words); copy of Kageyama's straight (Ukai's guess) | First supported by i0102; second unconfirmed |
+| HQ-CD-0016 | Why does the old quick beat Kuroo? | He has seldom met it (Kageyama); a skilled blocker stops an ordinary quick more easily (Ukai) | Not separated by the result |
+| HQ-CD-0017 | Why does Kuroo's delayed jump score? | The quick just before it; years of practice | Both; high |
+| HQ-CD-0018 | Why is the last rally lost? | Three touches keep the ball alive; Karasuno's back court is open | Joint; high for the sequence, moderate for the weight |
+| HQ-CD-0019 | Why does Ukai go on coaching? | Nekomata's taunt; wish for a return match; Takeda's persistence recalled | First two shown, third suggested |
+
+HQ-CD-0002, HQ-CD-0005: scoped no change.
