@@ -3,14 +3,14 @@ title: "Overlord — Source register"
 artifact_id: OVL_SOURCE_REGISTER
 artifact_type: source_register
 series: overlord
-version: "1.18"
+version: "1.19"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: OVL-INITIAL
 authority_scope: "C1-verified witness bindings, component classification, exclusions and activation boundaries"
-source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; V01–V09 closed (OVL-TX-0001/OVL_CP01/OVL-REV-0003, OVL-TX-0002/OVL-REV-0004, OVL-TX-0003/OVL-REV-0005, OVL_CP02/OVL-REV-0006/OVL-REV-0007, OVL-TX-0004/OVL-REV-0008, OVL-TX-0005/OVL-REV-0009, OVL-TX-0006/OVL-REV-0010, OVL_CP03/OVL-REV-0011/OVL-REV-0012, OVL-TX-0007/OVL-REV-0013, OVL-TX-0008/OVL-REV-0014, OVL-REV-0015, OVL-TX-0009/OVL-REV-0016, OVL_CP04/OVL-REV-0017); V10 (OVL-JP-V10-W01) authorized next"
+source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; V01–V10 closed (OVL-TX-0001/OVL_CP01/OVL-REV-0003, OVL-TX-0002/OVL-REV-0004, OVL-TX-0003/OVL-REV-0005, OVL_CP02/OVL-REV-0006/OVL-REV-0007, OVL-TX-0004/OVL-REV-0008, OVL-TX-0005/OVL-REV-0009, OVL-TX-0006/OVL-REV-0010, OVL_CP03/OVL-REV-0011/OVL-REV-0012, OVL-TX-0007/OVL-REV-0013, OVL-TX-0008/OVL-REV-0014, OVL-REV-0015, OVL-TX-0009/OVL-REV-0016, OVL_CP04/OVL-REV-0017, OVL-TX-0010/OVL-REV-0018); V11 (OVL-JP-V11-W01) authorized next"
 canonical_home: series/overlord/OVL_SOURCE_REGISTER.md
 created: 2026-11-15
 last_updated: 2026-12-27
@@ -64,7 +64,7 @@ On 2026-12-26, deterministic container verification independently recomputed exa
 | `OVL-JP-V07-W01` | オーバーロード7　大墳墓の侵入者 | 8,876,088 | `1f11a9b2ea411a3f4be25206c42562a9bdf8243ce592d22b738b2477ffdd2b19` | 39 / 28 | `2017-12-01` (`ver.005`); print `2014-09-11` 1st / `2017-04-15` 16th | `ADMITTED_CLOSED` (`OVL-TX-0007`) |
 | `OVL-JP-V08-W01` | オーバーロード8　二人の指導者 | 10,058,054 | `23289ac84ebcbe23640b6edf1588549944ae83ef31300233cf45f0bb0ab61ba6` | 43 / 26 | `2017-12-01` (`ver.002`); print `2015-01-07` 1st / `2017-04-15` 15th | `ADMITTED_CLOSED` (`OVL-TX-0008`) |
 | `OVL-JP-V09-W01` | オーバーロード9　破軍の魔法詠唱者 | 10,063,118 | `5d8afa71d36d07c7ff71b8c6228e38c74e0840a8985e03537d5562463678e3c1` | 41 / 29 | `2017-12-01` (`ver.004`); print `2015-07-10` 1st / `2017-04-15` 13th | `ADMITTED_CLOSED` (`OVL-TX-0009`) |
-| `OVL-JP-V10-W01` | オーバーロード10　謀略の統治者 | 9,186,006 | `e0e5a94623a32f23d6a4d6de0047f0b4389f2af00785c502032ee44b0a64e2b3` | 38 / 29 | `2017-12-01` (`ver.003`); print `2016-06-10` 1st / `2017-04-15` 7th | `VERIFIED_UNADMITTED` |
+| `OVL-JP-V10-W01` | オーバーロード10　謀略の統治者 | 9,186,006 | `e0e5a94623a32f23d6a4d6de0047f0b4389f2af00785c502032ee44b0a64e2b3` | 38 / 29 | `2017-12-01` (`ver.003`); print `2016-06-10` 1st / `2017-04-15` 7th | `ADMITTED_CLOSED` (`OVL-TX-0010`) |
 | `OVL-JP-V11-W01` | オーバーロード11　山小人の工匠 | 7,964,055 | `10e4d1ad8a0ce90cba09ec5c702c4de0958db038b3bde3649cc35854b7b9b968` | 41 / 46 | `2017-12-01` (`ver.004`); print `2016-10-12` 1st / `2017-04-15` 5th | `VERIFIED_UNADMITTED` |
 | `OVL-JP-V12-W01` | オーバーロード12　聖王国の聖騎士 ［上］ | 11,017,128 | `aaba659e7762165e8f25751e2208daf5838b6be3958456a71b23f79f0d0f041b` | 35 / 28 | `2017-12-01` (`ver.004`); print `2017-09-30` 1st | `VERIFIED_UNADMITTED` (upper; closes before `V13`) |
 | `OVL-JP-V13-W01` | オーバーロード13　聖王国の聖騎士 ［下］ | 8,778,463 | `7f791e684a7db7fcc5dd46043840599565adc0ff51a4421998dd57ced75c06f6` | 40 / 36 | `2018-05-27` (`ver.005`); print `2018-04-27` 1st | `VERIFIED_UNADMITTED` (lower; gated on `V12`) |
@@ -202,3 +202,16 @@ KADOKAWA: [Japanese collected V01](https://www.kadokawa.co.jp/product/2012040005
 | `S36` | Creator afterword (`あとがき`, `22` `<p>`, zero `V10+` plot previews) | `POST_FREEZE_PARATEXT_TEXT` | Strictly `CREATOR_COMMENTARY`, inspected post-prose freeze |
 | `S37`–`S38` | Custodian-cleared `so-bin` postscript sketch (`So-bin`) & decorative endpiece (`The world is all yours.`) | `POST_FREEZE_PARATEXT_ART` | `2` cleared page images; withheld until post-prose freeze |
 | `S40` | Colophon (`奥付`, `19` `<p>`) | `BIBLIOGRAPHIC_ONLY` | Edition provenance only (`ver.004`, `2015-07-10` 1st / `2017-04-15` 13th / `2017-12-01` digital) |
+
+**`OVL-JP-V10-W01` verified component partition (`38/38` spine members; `4,865/4,865` paragraphs round-trip verified; `29` spine image occurrences = `25` page images [`9` in-narrative + `15` post-freeze + `1` excluded `BOOK☆WALKER`] + `4` verified inline gaiji at `V10 S15 P0157` [`!!!`], `V10 S15 P0202` [`!!!`], `V10 S20 P0332` [`!!!!`], and `V10 S20 P0360` [`!!!`]; screened by isolated `V10 Quarantined Source Custodian` on 2026-12-27):**
+
+| Spine Range | Component | Class | Admission / Boundary |
+| --- | --- | --- | --- |
+| `S01`–`S04`, `S06` | Cover, `2` front color plates (`kuchie-001`–`002`), title page, illustrated ToC | `POST_FREEZE_PARATEXT_ART` | `5` page images; withheld until post-prose exit freeze (`V10 S24 P0108`) |
+| `S05`, `S07`, `S36`, `S38` | Caution notice (`7` `<p>`), XHTML text ToC (`13` `<p>`, omits `S16` `幕間`), design credits (`4` `<p>`), `BOOK☆WALKER` end card | `EXCLUDED_APPARATUS` | `24` non-narrative `<p>` + `1` custodian-verified vendor logo (`S38-I01`); excluded from narrative |
+| `S08`, `S10`–`S11`, `S13`–`S14`, `S17`–`S18`, `S21`, `S23` | Prologue, Ch. 1–3 paired openers, mid-Ch. 3 plate (`S21`), and Epilogue opener illustrations | `ADMITTED_NARRATIVE_ART` | `9` page images inspected strictly in reading order (`5` pre-midpoint `S08`/`S10`–`S11`/`S13`–`S14`; `4` post-midpoint `S17`–`S18`/`S21`/`S23`) |
+| `S09`, `S12`, `S15`–`S16`, `S19`–`S20`, `S22`, `S24` | Main narrative prose (`Prologue` `S09` [`41`], Ch. 1 `S12` [`1,296`], Ch. 2 `S15` [`1,049`], unindexed Intermission `S16` [`264`], Ch. 3 Parts 1–3 `S19`/`S20`/`S22` [`687`/`1,056`/`295`], `Epilogue` `S24` [`108`]) | `ADMITTED_NARRATIVE_TEXT` | **`4,796` admitted narrative `<p>`** (`4,723` non-empty, `73` `<BLANK_SPACER>`), `487` rubies, `0` `[em-dot:...]` spans, `4` inline gaiji (`V10 S15 P0157` `!!!`, `V10 S15 P0202` `!!!`, `V10 S20 P0332` `!!!!`, `V10 S20 P0360` `!!!`) |
+| `S25`–`S32` | Character profiles section (`キャラクター紹介`) | `POST_FREEZE_PARATEXT_ART` | `8` page images; strictly `PARATEXT_ONLY`, inspected post-prose freeze |
+| `S33` | Creator afterword (`あとがき`, `26` `<p>`, `17` non-empty) | `POST_FREEZE_PARATEXT_TEXT` | Strictly `CREATOR_COMMENTARY`, inspected post-prose freeze |
+| `S34`–`S35` | Custodian-cleared `so-bin` postscript sketch (`Postscript by So-bin`) & decorative closing spread (`The world is all yours.`) | `POST_FREEZE_PARATEXT_ART` | `2` cleared page images (zero `V11+` spoilers/ads); withheld until post-prose freeze |
+| `S37` | Colophon (`奥付`, `19` `<p>`) | `BIBLIOGRAPHIC_ONLY` | Edition provenance only (`ver.003`, `2016-06-10` 1st / `2017-04-15` 7th / `2017-12-01` digital, `©Kugane Maruyama 2016`) |
