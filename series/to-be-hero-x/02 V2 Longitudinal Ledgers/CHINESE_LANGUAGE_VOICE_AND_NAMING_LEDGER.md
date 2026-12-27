@@ -11,13 +11,13 @@ status: canonical
 source_boundary: Mandarin hardsub reconstruction and visible Chinese text through E24; aligned Japanese captions as secondary witness; official multilingual naming sources used only for crosswalk reconciliation; targeted WEB listening and native caption checks in §14, including E01 and E10 under TBHX-AV-E01-001 and TBHX-AV-E08-001
 primary_language: Mandarin Chinese
 audio_status: Complete synchronized Mandarin audio exists in the episode bundles; T03A stabilizes lexical/register evidence but does not claim a fresh full-season acoustic audition
-targeted_revision: AV-2026-12-21E extends AV-2026-12-21A through D, Mandarin WEB listening and native text checks
+targeted_revision: AV-2026-12-27F extends AV-2026-12-21A through E, Mandarin WEB listening and native text checks
 crosswalk_file: TBHX_NAME_LOCALIZATION_CROSSWALK.md
 naming_policy_revision: 2026-08-16_phase2_t03a_first_systematic_audit
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
-last_updated: 2026-12-21
+last_updated: 2026-12-27
 ---
 
 # Chinese Language, Voice, and Naming Ledger
@@ -151,7 +151,7 @@ These forms make Fear more than an external reputation score. They also resist a
 
 ### 5.4 Chinese/Japanese mechanics divergence
 
-E18’s Mandarin `恐惧值` and Japanese `恐怖粒子` are not interchangeable technical terms. The former foregrounds a quantified value; the latter foregrounds particles. The Japanese witness may preserve a localization-specific explanatory model, but it cannot silently rewrite the Mandarin source ontology.
+Micky's `恐惧值增幅实验` (“Fear Value amplification experiment”) in E18 W995.500 has a particle-oriented rendering in Japanese 217. In Liu Zhen’s response Japanese 220 explicitly names particles, with the comparison to Trust Value following in 221. Japanese 222 returns to `恐怖値` (“Fear Value”) in the next remark about competing research. Preserve each local term. The Mandarin shifts from Fear and Trust to powers conferred by Trust Value in the earlier exchange at W620–644 (J13, J15).
 
 ## 6. Recognition, care, and relational address
 
@@ -173,9 +173,9 @@ Several repeated care formulations deserve preservation:
 - `没事的 / 有我在` — **it’s all right / I’m here**;
 - `还记得你是谁` — **still remember who you are**;
 - `深信不疑` — believe deeply/without doubt;
-- `就是我儿子` — **he is my son**, followed later by clarification that the relation is not biological;
+- `他就是我儿子` (“That’s my son”), with a distinction between sonship and biological descent on the same drive (E16 W254, W272.833),
 - `我不想在诺诺面前撒谎` — **I do not want to lie in front of Nuonuo**;
-- `当然是我最爱的人` — **of course, the person I love most**.
+- `你当然是我最爱的人了` (“Of course you’re the person I love most”, E16 W673.125).
 
 The season repeatedly rejects the assumption that accurate legal identification is sufficient recognition. A hero name may be the correct relational name; a family relation may be chosen rather than biological; a private name may be known while the person is still instrumentalized.
 
@@ -266,7 +266,7 @@ His private and public naming split is crucial. The hero identity `默杀` carri
 
 ### Little Johnny, Big Johnny, A-Sheng, and Vortex
 
-This network depends heavily on chosen kinship and familiar address. `小强 / 大强` are not merely raw inputs that English “corrects” into Johnny names. `就是我儿子` gives the father-son relation direct linguistic reality before biological qualification. A-Sheng’s `阿` form and Vortex’s role name likewise distinguish intimate person from public hero system.
+This network depends heavily on chosen kinship and familiar address. `小强 / 大强` (Xiao Qiang and Da Qiang, Little Johnny and Big Johnny) mark a paired identity through sound. `他就是我儿子` (“That’s my son”) gives the father-son relation direct linguistic reality before biological qualification. A-Sheng’s familiar prefix `阿` (A-) and Vortex’s role name likewise distinguish intimate person from public hero system.
 
 ### Smile, Liang Long / Dragon Boy, and Nice
 
@@ -282,7 +282,7 @@ Zero’s vocabulary moves toward godhood, totality, sovereignty, history, and fa
 
 ## 11. Naming and localization policy after the first full audit
 
-Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.5.
+Current name resolution is governed by `TBHX_NAME_LOCALIZATION_CROSSWALK.md` v2.6.
 
 Use one form per semantic responsibility rather than one form per character regardless of context:
 
@@ -340,7 +340,7 @@ Remain open:
 - sung-language and song-performance analysis;
 - exact official English forms for several minor/historical identities;
 - source-Chinese legal-name characters for Zac;
-- Mandarin personal names for Xiao Qiang’s mother and the Johnnies’ manager;
+- Mandarin personal names for Xiao Qiang’s mother and the Johnnies’ manager (the familiar designation `六哥` (“Brother Six”) is verified),
 - the exact course of the change from tenth place to reported retirement (E21 reference resolved under NM-008),
 - the historical E-Soul bearer credited against Zero;
 - exact linguistic/mechanical relation among Fear Value, material, particles, and infection language;
@@ -418,6 +418,15 @@ Current corrections to LG-E13 and LN-E14. Use [RL1–29](../04%20V2%20Evidence%2
 - **04, 06.** Nuonuo's `有时候` before `给人的第一印象往往会代替简历`. `电子信息` major and `工造设计` minor. `不在了` at three is her account of loss. Compare `一起向他宣战` in the bar to `向那些对我们有成见的人宣战` in storage. E14 `就像你教我的` takes the lesson up again. Both responses of disgust on the phone are Luo Li's (RL8–11, 14).
 - **LN-E14-01–04, 06.** At W404.125 restore `严格的管理和控制`. Zac takes it to pieces at W769.458. Retain `扎总` and Japanese 45 `ジャー代表` (69 speaker tag `アージャー`). `呼叫中` for the screen. Rank five from the sequence over Ghostblade (W1207–1212). At W1118.375 Nuonuo gives the verdict. She is also the one who answers `英雄梦` with `真正的英雄`. Keep `可能` in the counterfactual (RL12–13, 18, 23, 25).
 - **05, 07.** `恐惧` in the report at W465.208 (JA87 `恐怖粒子`) and when the leak is named. The extension to `甚至信赖` is Luo Tong's. `信赖值` belongs to the official's question. Restore `更有机会` in the prospect for medicine and the distinction of `他们` from `它们` in Shindig's plea. `组织` gives no proper name. A caption crosses onto the next face for a frame at W1375.208 (RL14, 24–28).
+
+### E15–18 · AV-2026-12-27F
+
+Current corrections to the prospective language notes. See [G1–23](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E15-E16_GEMINI_AV_HANDOFF_AUDIT.md) and [J1–19](../04%20V2%20Evidence%20and%20Revision/Targeted%20AV%20Evidence/TBHX_V2_E17-E18_GEMINI_AV_HANDOFF_AUDIT.md) and Document 17 §§11, 17–18 and 30–31. W gives Mandarin WEB seconds. Parentheses supply analytical translations unless the edition is specified.
+
+- **E15.** A-Sheng’s `放过他` (“Spare him”, W69–82), Wang Yi’s `阿生` (A-Sheng) and mission number (W93.583), file `泄密者` (“person who divulged a secret”, W328.833–330.667). Preserve the pronoun without deciding its referent, the name without supplying the later life, the charge without imputing either proven wrongdoing or the public purpose suggested by *Whistle Blower*. `窗边系` (“the window-seat type”) and `安静` (“quiet”) supply two public descriptions. Wang Yi’s account of being gagged imputes agency to those who trust him. He actually covers his own mouth at parting (G1–5, G8–10).
+- **E16.** Luo Tong asks `他们说的都是真的` (“Is everything they said true?”, male or mixed pronoun) (W540.125), `她们说的都是真的` (“Is everything they said true?”, female pronoun) (E18 W1131.625). Different spelling over very closely matching speech. Luo Li twice exclaims `你看我没瞎说吧` (“See? I wasn’t making it up”) in these accounts. Distinguish an answer about single status from Wang Yi’s `我是她爸` (“I’m her dad”) and the second-person intimacy of `你当然是我最爱的人了` (“Of course you’re the person I love most”). No clear hearing by Luo Tong. Preserve the caution about harassment. Read the assertion of influence and the words about coercion through G14–19. At W1319.542 the page has `又更近了些` (“a little closer again”), speech and caption `又更近了一些` (“a little closer again”, with an expanded quantifier). The incoming screen identifies `女王前辈` (“Queen”, marked as a senior) (W1353.833, G20–21).
+- **E17.** Little Johnny’s `他是我的儿子` (“He’s my son”) (W461.375), `他是我儿子` (“He’s my son”, possessive particle omitted) (W811.375). Household usage already permits `逆子` (“unfilial son”). Reject the reading of `超越神` (“surpass a god”) as the healer's own account of failure. Vortex says this while still including him in `我们` (“us”). Give A-Sheng the later condition `如果自己不相信自己的话` (“if you don’t believe in yourself”). The assurance `有我在` (“I’m here”) passes from the bedside to the village in another voice (J2–8).
+- **E18.** Vortex’s `消失` (“Disappear”) can be directed at an enormous threat or a small visitor to a hospital. Neither target disappears for good. `制服` (“bring under control”), `降服` (“subdue”), `驯服` (“tame”) and the possibility of summoning are different formulations of the public achievement. Restore the hero `分裂` (“Division”) (W411.125), Little Johnny’s address to his driver `默杀前辈` (“Ghostblade”, marked as a senior) (W746.625), the manager's designation `六哥` (“Brother Six”) (W792.833), Micky’s hearsay `我听说` (“I heard”) (W924–928), `刘大记者` (“our great reporter Liu”) (W999.833) and Queen’s `米基叔叔` (“Uncle Micky”) (W1241.833). Keep a familiar form distinct from a legal relation (J9–16).
 
 ## 15. Prospective episode ledger — preserved
 

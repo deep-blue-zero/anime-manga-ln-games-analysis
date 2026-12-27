@@ -3,23 +3,23 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.4"
+version: "2.11"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: ITEM-LN-01
 authority_scope: "Japanese LN routing, admission and transaction checkpoint"
-source_boundary: "Japanese Dengeki Bunko LN through V03. V07 is the frozen terminal."
+source_boundary: "Japanese Dengeki Bunko LN through V07. V07 is the frozen terminal."
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
-last_updated: 2026-12-26
-basis_commit: "6af2d06d74e7c3a2e0d3275437eb7e5f3595d178"
+last_updated: 2026-12-27
+basis_commit: "68d57894b5e927343a6d857333d4106c53174cd4"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
   status: canonical
-  architecture_lifecycle: INITIAL
+  architecture_lifecycle: STABILIZED
   governing_method: ITEM_ANALYTICAL_METHOD.md
   method_status: canonical
   synthesis_architecture: ITEM_SYNTHESIS_ARCHITECTURE.md
@@ -31,18 +31,18 @@ project_initialization:
     - ITEM_SOURCE_REGISTER.md
     - ITEM_MISSION_AND_PAGE_LEDGER.md
   sequential_analysis_lock: open
-  next_permitted_operation: V04
-source_admission: V03
+  next_permitted_operation: NONE
+source_admission: V07
 run_authorization: ITEM-LN-20261226
 sequential_execution:
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V07
-  committed_high_water_mark: V03
-  next_candidate_operation: V04
+  committed_high_water_mark: V07
+  next_candidate_operation: NONE
   confirmation_between_units: false
-  run_state: active
+  run_state: completed
 execution_profile:
   inspection_lanes: [TEXT, STILL_IMAGE]
   filesystem_read: VERIFIED
@@ -60,7 +60,7 @@ Canonical root and branch `series/a-certain-dark-side-item`. The sole narrative 
 
 One volume per transaction, with internal chapter boundaries and no routine confirmation. The frozen terminal is V07. Stop there, on owner interruption, exhaustion of execution allowance, or unresolved access, witness, authority, capability, review or integration failure. Do not advance on an uncommitted result. Recover from the last verified Git checkpoint and reconcile the branch and any interrupted work first.
 
-The local OpenAI Codex principal owns complete reading, reconciliation and repository integration. Separate native contexts voice (character, ordinary behavior and register), systems (institutional causality and capability) and review (critical challenge) have independent evidence access. All four read the Japanese colophon ruby and separately identified a percent sign and comma-like mark in the edition glyph. No plot packet was needed. Runtime instructions identify the GPT-6 family. Exact model build and reasoning effort are unobserved. CPU XML parsing and still decoding use standard file tools without ML inference. Local execution keeps the locked witnesses accessible for reinspection. Substantial retrospective work takes a closed Git snapshot and separate review.
+The local OpenAI Codex principal owns complete reading, reconciliation and repository integration. Separate native contexts voice (character, ordinary behavior and register), systems (institutional causality and capability) and review (critical challenge) have independent evidence access. All four read the Japanese colophon ruby and separately identified a percent sign and comma-like mark in the edition glyph. No plot packet was needed. Runtime instructions identify the GPT-6 family. At initialization the exact model build and reasoning effort were unobserved. On 2026-12-26 at 23:49 UTC during V05, local thread settings for the principal displayed `gpt-6.3-astra` and `persistent` reasoning effort. This observation does not establish earlier settings, the serving build or individual specialist settings. CPU XML parsing and still decoding use standard file tools without ML inference. Local execution keeps the locked witnesses accessible for reinspection. Substantial retrospective work takes a closed Git snapshot and separate review.
 
 ## Retrieval
 
@@ -80,13 +80,37 @@ Each linked reading owns its entry freeze, source verification, synopsis, contri
 | [V01](readings/ITEM_V01.md) | 2026-12-26. Includes the post-afterword fiction. Distinguish reader from team knowledge, keep actual rank, senior motives and earlier callers’ identities open. Ten portraits pending at this boundary. Next freeze V02. |
 | [V02](readings/ITEM_V02.md) | 2026-12-26. Includes post-afterword call and festival. Keep disputed disclosure, the scope of intervention and the consequences of the pledge open. Nineteen portraits pending. Next freeze V03. |
 | [V03](readings/ITEM_V03.md) | 2026-12-26. Includes the return after the afterword. Keep recognition, mandate, accusation and narrated certainty separate. Two earlier receipts rechecked. Thirty-three portraits pending at this boundary, four since completed in Q03a. First cumulative products may use this close. Next freeze V04. |
+| [V04](readings/ITEM_V04.md) | 2026-12-26. Includes both scenes after the afterword. Keep the terms of return, divided service and the alleged hesitation open. Thirty-eight first portraits pending and four due for revision. Next freeze V05. |
+| [V05](readings/ITEM_V05.md) | 2026-12-27. Includes both scenes after the afterword. Keep the custody account, identity across calls and the sixth’s challenge open. Forty-five first portraits pending and four due for revision. Next freeze V06. |
+| [V06](readings/ITEM_V06.md) | 2026-12-27. Includes the scene after the afterword. The carrier of a given message, the broker’s fate and the two seniors’ standing remain open. Fifty-two first portraits pending and four due for revision. Next freeze V07. |
+| [V07](readings/ITEM_V07.md) | 2026-12-27. Includes the scene after the afterword and a separate coda whose prospective action remains open. Keep the return call, the head’s independent action and the outcome at the wall unresolved. Fifty-six first portraits and four successors due at this boundary. No next source unit. |
 
 ## Provisional studies
 
+**Terminal studies.** The [scope and division of work](ITEM_SYNTHESIS_ARCHITECTURE.md#responsibilities-after-the-seven-readings), [completion audit and claims](ITEM_MISSION_AND_PAGE_LEDGER.md#after-the-seventh-reading) and [person directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) govern the provisional work at V07. The directory connects the sixty-three obligations to their original decisions and distinguishes the four completed V03 portraits from work due through V07. The seven dated readings remain the starting point for the Japanese evidence.
+
+### The V03 checkpoint
+
 At the V03 checkpoint the provisional portraits of [Mugino](characters/ITEM_MUGINO_MONOGRAPH.md), [Takitsubo](characters/ITEM_TAKITSUBO_MONOGRAPH.md), [Frenda](characters/ITEM_FRENDA_MONOGRAPH.md) and [Kinuhata](characters/ITEM_KINUHATA_MONOGRAPH.md) and the study of [voice and narrative access](synthesis/ITEM_VOICE.md) draw on closed V01–V03. See [production decisions](ITEM_MISSION_AND_PAGE_LEDGER.md#q03a-first-portraits-and-voice) for independent checks, remaining obligations and update triggers.
+
+The four V03 models and their separate evidence ledgers are **provisional research versions**. Start with [the decisions and corrections at Q03b](ITEM_MISSION_AND_PAGE_LEDGER.md#q03b-models-at-v03). Read those qualifications with the portraits. Treat the rules as hypotheses. No model supplies literary evidence.
+
+The [interim synthesis](synthesis/ITEM_INTERIM_V03.md) follows the price of doing a friend a favor through V03. The [review and five source corrections at Q03c](ITEM_MISSION_AND_PAGE_LEDGER.md#q03c-questions-and-forecasts) apply to the earlier studies.
+
+For the four V03 models, keep the [independent questions](models/ITEM_V03_QUESTIONS.md), [frozen answers](models/ITEM_V03_PREDICTIONS.md) and [first judgments](models/ITEM_V03_CHECKS.md) separate. The four questions written prospectively at V03 remain fixed. All four scene selections are retrospective. See the [selection record check at Q05](ITEM_MISSION_AND_PAGE_LEDGER.md#q05--person-decisions-at-v05). No first-opportunity or predictive credit, no retries. The other sixteen test interpretation on hypothetical or known material.
+
+The [four later comparisons](models/ITEM_V03_LATER_COMPARISONS.md) use only the original versions and Japanese evidence through V05. Three share a single encounter. All four are closed, with the adverse finding on Takitsubo and the unresolved case of Frenda retained.
+
+## Terminal reconciliation
+
+All seven [registered witnesses](ITEM_SOURCE_REGISTER.md) are admitted through V07. The authorized run is completed at its frozen terminal, with the lock open within the exhausted grant and **both next source operations NONE**. No new acquisition, revision of an edition, V08, manga or other continuity enters on this authority. This is a conclusion about the bounded local corpus. It makes no claim about completion of the published series.
+
+The seven readings account for 193 spine occurrences across the seven editions. Keep the [V02 inspection correction at C02.E2](ITEM_MISSION_AND_PAGE_LEDGER.md#v06--2026-12-27--who-counts-as-a-traitor) with the V06 checkpoint and the provenance limitation on reconstructed V07 with its [coverage record](readings/ITEM_V07.md#coverage-and-decision-record). The present archive matches the reading witness. An older checksum differs for unknown reasons. Each reading separates commentary, the disposition of supplements and the exclusions.
+
+Read the [qualification record at closure](ITEM_MISSION_AND_PAGE_LEDGER.md#q07--person-decisions-at-v07) with the [later decisions and directory](ITEM_MISSION_AND_PAGE_LEDGER.md#portrait-directory-at-v07) and [audit of responsibilities](ITEM_MISSION_AND_PAGE_LEDGER.md#responsibilities-at-the-transition). Further work under the existing commission uses closed snapshots for independently reviewed provisional analysis, with no further sequential admission. The earlier checkpoints and the limit on model comparisons stand.
 
 ## Restart
 
-The [initiation policy](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), [topology §4.1](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading) and [continuation policy](../../governance/source-policies/MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md) govern the paired foundation and run. The register records seven verified witnesses and the V07 provenance limit. Both day-one records are initialized. No downstream artifact is accepted at entry.
+The [initiation policy](../../governance/source-policies/MANGA_ANIME_PROJECT_INITIATION_AND_ARCHITECTURE_POLICY.md), [topology §4.1](../../governance/source-policies/MANGA_ANIME_EXECUTION_TOPOLOGY_AND_CAPABILITY_ROUTING_POLICY.md#multi-agent-source-reading) and [continuation policy](../../governance/source-policies/MANGA_ANIME_SEQUENTIAL_EXECUTION_SCOPE_AND_CONTINUATION_POLICY.md) govern the paired foundation and run. The register records seven verified witnesses and the V07 provenance limit. Both day-one records are initialized. The provisional studies above have their own stated boundaries.
 
-Complete prospective captures before finalizing each synopsis. Resume from this entrypoint, the governing pair and the live source/claim records. The [local routing descriptor](.repository/series-registry.json) supplies catalog inputs. Repository housekeeping owns the generated catalogs.
+The source run has ended. Resume provisional work from the accepted documents listed here, the governing pair and the latest production decisions in the ledger. Preserve the earlier exposure records and verify the live branch before editing. The [local routing descriptor](.repository/series-registry.json) supplies catalog inputs. Repository housekeeping owns the generated catalogs.

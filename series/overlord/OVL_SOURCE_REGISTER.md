@@ -3,17 +3,17 @@ title: "Overlord — Source register"
 artifact_id: OVL_SOURCE_REGISTER
 artifact_type: source_register
 series: overlord
-version: "1.2"
+version: "1.18"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: OVL-INITIAL
 authority_scope: "C1-verified witness bindings, component classification, exclusions and activation boundaries"
-source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; V01 (OVL-JP-V01-W01) closed under OVL-TX-0001 and reconciled at OVL_CP01; V02 authorized next"
+source_boundary: "Japanese KADOKAWA Overlord collected prose V01–V16 C1-verified witness inventory; V01–V09 closed (OVL-TX-0001/OVL_CP01/OVL-REV-0003, OVL-TX-0002/OVL-REV-0004, OVL-TX-0003/OVL-REV-0005, OVL_CP02/OVL-REV-0006/OVL-REV-0007, OVL-TX-0004/OVL-REV-0008, OVL-TX-0005/OVL-REV-0009, OVL-TX-0006/OVL-REV-0010, OVL_CP03/OVL-REV-0011/OVL-REV-0012, OVL-TX-0007/OVL-REV-0013, OVL-TX-0008/OVL-REV-0014, OVL-REV-0015, OVL-TX-0009/OVL-REV-0016, OVL_CP04/OVL-REV-0017); V10 (OVL-JP-V10-W01) authorized next"
 canonical_home: series/overlord/OVL_SOURCE_REGISTER.md
 created: 2026-11-15
-last_updated: 2026-12-26
+last_updated: 2026-12-27
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 ---
@@ -56,14 +56,14 @@ On 2026-12-26, deterministic container verification independently recomputed exa
 | Witness slot | Verified Japanese OPF title | Exact bytes | Fresh SHA-256 | Spine / img occ. | Colophon ebook edition & print base | Admission status |
 | --- | --- | ---: | --- | --- | --- | --- |
 | `OVL-JP-V01-W01` | オーバーロード1　不死者の王 | 7,431,234 | `cb8d44f4008f21181923d8c67797038c7fea20a037a706b42f3457dff5fd8ff5` | 38 / 28 | `2017-12-01` (`ver.004`); print `2012-08-10` 1st / `2017-04-15` 19th | `ADMITTED_CLOSED` (`OVL-TX-0001`) |
-| `OVL-JP-V02-W01` | オーバーロード2　漆黒の戦士 | 7,556,372 | `0b73f685a56996d10ade891750108d24e0c02595879884ea9db50a4a0e138859` | 37 / 24 | `2017-12-01` (`ver.006`); print `2012-12-12` 1st / `2017-04-15` 21st | `AUTHORIZED_NEXT` |
-| `OVL-JP-V03-W01` | オーバーロード3　鮮血の戦乙女 | 6,349,354 | `657ef7edd6312b535eaf54f3cd7ba44ec12fc40e8b1c72c9bffaf3ed627f836d` | 37 / 27 | `2017-12-01` (`ver.007`); print `2013-04-11` 1st / `2017-04-15` 20th | `VERIFIED_UNADMITTED` |
-| `OVL-JP-V04-W01` | オーバーロード4　蜥蜴人の勇者たち | 8,269,057 | `222e5d8d5c68dfc228696680a88e8b5a29fd7ec1d1e79bef92b9bfffc622b5b8` | 38 / 33 | `2017-12-01` (`ver.004`); print `2013-08-12` 1st / `2017-04-15` 18th | `VERIFIED_UNADMITTED` |
-| `OVL-JP-V05-W01` | オーバーロード5　王国の漢たち ［上］ | 6,195,254 | `4dd8eaba8cc467e5779f9c82d7c304397fe5363a88225c3f3e754efad5a74897` | 37 / 33 | `2017-12-01` (`ver.003`); print `2014-01-09` 1st / `2017-04-15` 17th | `VERIFIED_UNADMITTED` (upper; closes before `V06`) |
-| `OVL-JP-V06-W01` | オーバーロード6　王国の漢たち ［下］ | 9,793,532 | `0f88cecd8bc4e9c743cf402e3947fb70d1c259929e66e134feb6e82592e499dd` | 43 / 37 | `2017-12-01` (`ver.002`); print `2014-02-12` 1st / `2017-04-15` 17th | `VERIFIED_UNADMITTED` (lower; gated on `V05`) |
-| `OVL-JP-V07-W01` | オーバーロード7　大墳墓の侵入者 | 8,876,088 | `1f11a9b2ea411a3f4be25206c42562a9bdf8243ce592d22b738b2477ffdd2b19` | 39 / 28 | `2017-12-01` (`ver.005`); print `2014-09-11` 1st / `2017-04-15` 16th | `VERIFIED_UNADMITTED` |
-| `OVL-JP-V08-W01` | オーバーロード8　二人の指導者 | 10,058,054 | `23289ac84ebcbe23640b6edf1588549944ae83ef31300233cf45f0bb0ab61ba6` | 43 / 26 | `2017-12-01` (`ver.002`); print `2015-01-07` 1st / `2017-04-15` 15th | `VERIFIED_UNADMITTED` |
-| `OVL-JP-V09-W01` | オーバーロード9　破軍の魔法詠唱者 | 10,063,118 | `5d8afa71d36d07c7ff71b8c6228e38c74e0840a8985e03537d5562463678e3c1` | 41 / 29 | `2017-12-01` (`ver.004`); print `2015-07-10` 1st / `2017-04-15` 13th | `VERIFIED_UNADMITTED` |
+| `OVL-JP-V02-W01` | オーバーロード2　漆黒の戦士 | 7,556,372 | `0b73f685a56996d10ade891750108d24e0c02595879884ea9db50a4a0e138859` | 37 / 24 | `2017-12-01` (`ver.006`); print `2012-12-12` 1st / `2017-04-15` 21st | `ADMITTED_CLOSED` (`OVL-TX-0002`) |
+| `OVL-JP-V03-W01` | オーバーロード3　鮮血の戦乙女 | 6,349,354 | `657ef7edd6312b535eaf54f3cd7ba44ec12fc40e8b1c72c9bffaf3ed627f836d` | 37 / 27 | `2017-12-01` (`ver.007`); print `2013-04-11` 1st / `2017-04-15` 20th | `ADMITTED_CLOSED` (`OVL-TX-0003`) |
+| `OVL-JP-V04-W01` | オーバーロード4　蜥蜴人の勇者たち | 8,269,057 | `222e5d8d5c68dfc228696680a88e8b5a29fd7ec1d1e79bef92b9bfffc622b5b8` | 38 / 33 | `2017-12-01` (`ver.004`); print `2013-08-12` 1st / `2017-04-15` 18th | `ADMITTED_CLOSED` (`OVL-TX-0004`) |
+| `OVL-JP-V05-W01` | オーバーロード5　王国の漢たち ［上］ | 6,195,254 | `4dd8eaba8cc467e5779f9c82d7c304397fe5363a88225c3f3e754efad5a74897` | 37 / 33 | `2017-12-01` (`ver.003`); print `2014-01-09` 1st / `2017-04-15` 17th | `ADMITTED_CLOSED` (`OVL-TX-0005`, upper; closed before `V06`) |
+| `OVL-JP-V06-W01` | オーバーロード6　王国の漢たち ［下］ | 9,793,532 | `0f88cecd8bc4e9c743cf402e3947fb70d1c259929e66e134feb6e82592e499dd` | 43 / 37 | `2017-12-01` (`ver.002`); print `2014-02-12` 1st / `2017-04-15` 17th | `ADMITTED_CLOSED` (`OVL-TX-0006`, lower; closed after `V05`) |
+| `OVL-JP-V07-W01` | オーバーロード7　大墳墓の侵入者 | 8,876,088 | `1f11a9b2ea411a3f4be25206c42562a9bdf8243ce592d22b738b2477ffdd2b19` | 39 / 28 | `2017-12-01` (`ver.005`); print `2014-09-11` 1st / `2017-04-15` 16th | `ADMITTED_CLOSED` (`OVL-TX-0007`) |
+| `OVL-JP-V08-W01` | オーバーロード8　二人の指導者 | 10,058,054 | `23289ac84ebcbe23640b6edf1588549944ae83ef31300233cf45f0bb0ab61ba6` | 43 / 26 | `2017-12-01` (`ver.002`); print `2015-01-07` 1st / `2017-04-15` 15th | `ADMITTED_CLOSED` (`OVL-TX-0008`) |
+| `OVL-JP-V09-W01` | オーバーロード9　破軍の魔法詠唱者 | 10,063,118 | `5d8afa71d36d07c7ff71b8c6228e38c74e0840a8985e03537d5562463678e3c1` | 41 / 29 | `2017-12-01` (`ver.004`); print `2015-07-10` 1st / `2017-04-15` 13th | `ADMITTED_CLOSED` (`OVL-TX-0009`) |
 | `OVL-JP-V10-W01` | オーバーロード10　謀略の統治者 | 9,186,006 | `e0e5a94623a32f23d6a4d6de0047f0b4389f2af00785c502032ee44b0a64e2b3` | 38 / 29 | `2017-12-01` (`ver.003`); print `2016-06-10` 1st / `2017-04-15` 7th | `VERIFIED_UNADMITTED` |
 | `OVL-JP-V11-W01` | オーバーロード11　山小人の工匠 | 7,964,055 | `10e4d1ad8a0ce90cba09ec5c702c4de0958db038b3bde3649cc35854b7b9b968` | 41 / 46 | `2017-12-01` (`ver.004`); print `2016-10-12` 1st / `2017-04-15` 5th | `VERIFIED_UNADMITTED` |
 | `OVL-JP-V12-W01` | オーバーロード12　聖王国の聖騎士 ［上］ | 11,017,128 | `aaba659e7762165e8f25751e2208daf5838b6be3958456a71b23f79f0d0f041b` | 35 / 28 | `2017-12-01` (`ver.004`); print `2017-09-30` 1st | `VERIFIED_UNADMITTED` (upper; closes before `V13`) |
@@ -89,6 +89,97 @@ On 2026-12-26, deterministic container verification independently recomputed exa
 
 Independent non-narrative `TEXT` (`S37`, `S05`, `S34`) and `STILL_IMAGE` (`S04`, `S06`, `S35`, `S38`) capability probes passed in two separate read-only subagent contexts (`OVL-GR-0001` Foundation Reviewer and `OVL-GR-0002` V01 Quarantined Source Custodian) on 2026-12-26. All source EPUBs, extracted payloads and private receipts remain strictly in the private evidence plane outside Git.
 
+**`OVL-JP-V02-W01` verified component partition (`37/37` spine members; `3,866/3,866` paragraphs round-trip verified; `24` spine image occurrences = `24` page images, `0` inline gaiji; screened by isolated `V02 Quarantined Source Custodian` on 2026-12-26):**
+
+| Spine range | Member class | Admission / disclosure lane | Scope & counts |
+| --- | --- | --- | --- |
+| `S01`–`S04`, `S06` | Cover, front color plates (`kuchie-001/002`), title page, illustrated ToC | `POST_FREEZE_PARATEXT_ART` | `5` page images; withheld strictly until V02 prose-end freeze (`S26 P0039`) |
+| `S05`, `S07`, `S35`, `S37` | Caution notice, text ToC, design credit, retailer watermark (`S37-I01`) | `EXCLUDED_APPARATUS` | `25` non-narrative `<p>` + `1` custodian-verified vendor logo (`S37-I01`); excluded from narrative |
+| `S08`, `S10`–`S11`, `S13`–`S14`, `S17`–`S18`, `S20`–`S21`, `S23`, `S25` | Prologue, Ch. 1–4 paired spreads, mid-chapter spread (`S23`), and Epilogue opener illustrations | `ADMITTED_NARRATIVE_ART` | `11` in-position original illustrations (`STILL_IMAGE` lane) |
+| `S09`, `S12`, `S15`–`S16`, `S19`, `S22`, `S24`, `S26` | Main narrative prose (Prologue, Ch. 1–4 incl. `S16` intermission and `S24` continuation, Epilogue) | `ADMITTED_NARRATIVE_TEXT` | `8` spine XHTMLs; `3,802` `<p>` (`3,693` non-empty); `932` ruby annotations; `0` inline gaiji |
+| `S27`–`S31` | Back-of-book character sheets (`キャラクター紹介`) | `POST_FREEZE_PARATEXT_ART` | `5` page images; inspected post-prose-freeze strictly as labeled paratext |
+| `S32` | Creator afterword (`あとがき`) | `POST_FREEZE_PARATEXT_TEXT` | `20` `<p>` (`14` non-empty); inspected post-prose-freeze strictly as creator commentary (future-volume remarks quarantined) |
+| `S33`, `S34` | Illustrator postscript sketch (`Postscript by So-bin`) & closing decorative endpiece spread | `POST_FREEZE_PARATEXT_ART` | `2` page images; custodian-screened and cleared of future-volume spoiler/ad risk (`2026-12-26`) |
+| `S36` | Bibliographic colophon (`奥付`) | `BIBLIOGRAPHIC_ONLY` | `19` `<p>`; custodian-verified (`ver.006`, 21st printing base) |
+
+**`OVL-JP-V03-W01` verified component partition (`37/37` spine members; `4,358/4,358` paragraphs round-trip verified; `27` spine image occurrences = `25` page images + `2` inline gaiji glyphs verified at high resolution in `S11` [voiced hiragana `あ゙`] and `S18` [tate-chū-yoko `500`]; screened by isolated `V03 Quarantined Source Custodian` on 2026-12-26):**
+
+| Spine range | Member class | Admission / disclosure lane | Scope & counts |
+| --- | --- | --- | --- |
+| `S01`–`S04`, `S06`, `S08` | Cover, front color plates (`kuchie-001/002`), title page, illustrated ToC, front thematic epigraph divider (`S08-I01`, custodian-screened) | `POST_FREEZE_PARATEXT_ART` | `6` page images; withheld strictly until V03 prose-end freeze (`S26 P0052`) |
+| `S05`, `S07`, `S35`, `S37` | Caution notice, text ToC, design credit, retailer watermark (`S37-I01`) | `EXCLUDED_APPARATUS` | `24` non-narrative `<p>` + `1` custodian-verified vendor logo (`S37-I01`); excluded from narrative |
+| `S09`–`S10`, `S12`–`S13`, `S16`–`S17`, `S19`–`S20`, `S22`–`S23`, `S25` | Ch. 1–5 paired spreads and Epilogue opener illustration (no Prologue in V03) | `ADMITTED_NARRATIVE_ART` | `11` in-position original illustrations (`STILL_IMAGE` lane) |
+| `S11`, `S14`–`S15`, `S18`, `S21`, `S24`, `S26` | Main narrative prose (Ch. 1, Ch. 2, `S15` Intermission, Ch. 3, Ch. 4, Ch. 5, Epilogue) | `ADMITTED_NARRATIVE_TEXT` | `7` spine XHTMLs; `4,293` `<p>` (`4,158` non-empty); `1,060` ruby annotations; `2` inline gaiji (`S11`: voiced hiragana `あ゙`; `S18`: tate-chū-yoko `500`) |
+| `S27`–`S31` | Back-of-book character sheets (`キャラクター紹介`) | `POST_FREEZE_PARATEXT_ART` | `5` page images; inspected post-prose-freeze strictly as labeled paratext |
+| `S32` | Creator afterword (`あとがき`) | `POST_FREEZE_PARATEXT_TEXT` | `22` `<p>` (`16` non-empty); inspected post-prose-freeze strictly as creator commentary (future-volume remarks quarantined) |
+| `S33`, `S34` | Illustrator postscript sketch (`Postscript by So-bin`) & closing decorative endpiece spread | `POST_FREEZE_PARATEXT_ART` | `2` page images; custodian-screened and cleared of future-volume spoiler/ad risk (`2026-12-26`) |
+| `S36` | Bibliographic colophon (`奥付`) | `BIBLIOGRAPHIC_ONLY` | `19` `<p>`; custodian-verified (`ver.007`, 20th printing base) |
+
+**`OVL-JP-V04-W01` verified component partition (`38/38` spine members; `4,659/4,659` paragraphs round-trip verified; `33` spine image occurrences = `25` page images + `8` inline gaiji glyphs verified at high resolution in `S12` [`5` × voiced hiragana `あ゙`] and `S19` [`3` × tate-chū-yoko `!!!`]; screened by isolated `V04 Quarantined Source Custodian` on 2026-12-26):**
+
+| Spine range | Member class | Admission / disclosure lane | Scope & counts |
+| --- | --- | --- | --- |
+| `S01`–`S04`, `S06` | Cover, front color plates (`kuchie-001/002`), title page, illustrated ToC | `POST_FREEZE_PARATEXT_ART` | `5` page images; withheld strictly until V04 prose-end freeze (`S27 P0090`) |
+| `S05`, `S07`, `S36`, `S38` | Caution notice, text ToC, design credit, retailer watermark (`S38-I01`) | `EXCLUDED_APPARATUS` | `26` non-narrative `<p>` + `1` custodian-verified vendor logo (`S38-I01`); excluded from narrative |
+| `S08`, `S10`–`S11`, `S13`–`S14`, `S17`–`S18`, `S20`–`S21`, `S23`–`S24`, `S26` | Prologue, Ch. 1–5 paired spreads, and Epilogue opener illustrations | `ADMITTED_NARRATIVE_ART` | `12` in-position original illustrations (`STILL_IMAGE` lane) |
+| `S09`, `S12`, `S15`–`S16`, `S19`, `S22`, `S25`, `S27` | Main narrative prose (Prologue, Ch. 1, Ch. 2, `S16` Intermission, Ch. 3, Ch. 4, Ch. 5, Epilogue) | `ADMITTED_NARRATIVE_TEXT` | `8` spine XHTMLs; `4,589` `<p>` (`4,432` non-empty); `1,648` ruby annotations; `8` inline gaiji (`S12`: `5` × voiced hiragana `あ゙`; `S19`: `3` × tate-chū-yoko `!!!`) |
+| `S28`–`S32` | Back-of-book character sheets (`キャラクター紹介`) | `POST_FREEZE_PARATEXT_ART` | `5` page images; inspected post-prose-freeze strictly as labeled paratext |
+| `S33` | Creator afterword (`あとがき`) | `POST_FREEZE_PARATEXT_TEXT` | `25` `<p>` (`17` non-empty); inspected post-prose-freeze strictly as creator commentary (future-volume remarks quarantined) |
+| `S34`, `S35` | Illustrator postscript sketch (`Postscript by So-bin`) & closing decorative endpiece spread | `POST_FREEZE_PARATEXT_ART` | `2` page images; custodian-screened and cleared of future-volume spoiler/ad risk (`2026-12-26`) |
+| `S37` | Bibliographic colophon (`奥付`) | `BIBLIOGRAPHIC_ONLY` | `19` `<p>`; custodian-verified (`ver.004`, 18th printing base) |
+
+**`OVL-JP-V05-W01` verified component partition (`37/37` spine members; `3,907/3,907` paragraphs round-trip verified; `33` spine image occurrences = `24` page images + `9` inline gaiji occurrences across `5` verified tate-chū-yoko decimal glyphs `0.2`, `0.3`, `0.8`, `1.2`, `1.3` in `S13`; screened by isolated `V05 Quarantined Source Custodian` on 2026-12-26):**
+
+| Spine range | Member class | Admission / disclosure lane | Scope & counts |
+| --- | --- | --- | --- |
+| `S01`, `S02`, `S04` | Cover, title page, illustrated ToC (no front color `kuchie` plates in V05) | `POST_FREEZE_PARATEXT_ART` | `3` page images; withheld strictly until V05 prose-end freeze (`S23 P0892`) |
+| `S03`, `S05`, `S33`, `S35`, `S37` | Caution notice, text ToC, creator bio (`S33`), design credit, retailer watermark (`S37-I01`) | `EXCLUDED_APPARATUS` | `36` non-narrative `<p>` + `1` custodian-verified vendor logo (`S37-I01`); excluded from narrative |
+| `S06`, `S08`–`S09`, `S11`–`S12`, `S15`–`S16`, `S18`–`S19`, `S21`–`S22` | Prologue and Ch. 1–5 paired opener illustrations (no Epilogue; upper half `［上］`) | `ADMITTED_NARRATIVE_ART` | `11` in-position original illustrations (`STILL_IMAGE` lane) |
+| `S07`, `S10`, `S13`–`S14`, `S17`, `S20`, `S23` | Main narrative prose (Prologue, Ch. 1, Ch. 2, `S14` Intermission, Ch. 3, Ch. 4, Ch. 5) | `ADMITTED_NARRATIVE_TEXT` | `7` spine XHTMLs; `3,826` `<p>` (`3,689` non-empty); `587` ruby annotations; `9` inline gaiji in `S13` (`0.2`, `0.3`, `0.8`, `1.2`, `1.3`) |
+| `S24`–`S30` | Back-of-book character sheets (`キャラクター紹介`, divider + `6` character sheets) | `POST_FREEZE_PARATEXT_ART` | `7` page images; inspected post-prose-freeze strictly as labeled paratext |
+| `S31` | Creator afterword (`あとがき`) | `POST_FREEZE_PARATEXT_TEXT` | `26` `<p>` (`15` non-empty); inspected post-prose-freeze strictly as creator commentary (future-volume remarks quarantined) |
+| `S32`, `S34` | Illustrator postscript gag spread (`Postscript by So-bin`, explicitly negated gag, zero V06 spoilers) & closing decorative endpiece spread | `POST_FREEZE_PARATEXT_ART` | `2` page images; custodian-screened and cleared of future-volume spoiler/ad risk (`2026-12-26`) |
+| `S36` | Bibliographic colophon (`奥付`) | `BIBLIOGRAPHIC_ONLY` | `19` `<p>`; custodian-verified (`ver.003`, 17th printing base) |
+
+**`OVL-JP-V06-W01` verified component partition (`43/43` spine members; `4,436/4,436` paragraphs round-trip verified; `37` spine image occurrences = `30` page images + `7` inline gaiji occurrences of a single verified tate-chū-yoko glyph `!!!` across `S15`, `S18`, `S21`, `S28`; screened by isolated `V06 Quarantined Source Custodian` on 2026-12-27):**
+
+| Spine range | Member class | Admission / disclosure lane | Scope & counts |
+| --- | --- | --- | --- |
+| `S01`–`S06`, `S08` | Cover, `4` front color plates (`kuchie-001`–`004`), title page, illustrated ToC | `POST_FREEZE_PARATEXT_ART` | `7` page images; withheld strictly until V06 prose-end freeze (`S30 P0245`) |
+| `S07`, `S09`, `S41`, `S43` | Caution notice, text ToC, design credit, retailer watermark (`S43-I01`) | `EXCLUDED_APPARATUS` | `25` non-narrative `<p>` + `1` custodian-verified vendor logo (`S43-I01`); excluded from narrative |
+| `S10`–`S11`, `S13`–`S14`, `S16`–`S17`, `S19`–`S20`, `S23`–`S24`, `S26`–`S27`, `S29` | Ch. 6–11 paired spreads and Epilogue opener illustration | `ADMITTED_NARRATIVE_ART` | `13` in-position original illustrations (`STILL_IMAGE` lane) |
+| `S12`, `S15`, `S18`, `S21`–`S22`, `S25`, `S28`, `S30` | Main narrative prose (Ch. 6, Ch. 7, Ch. 8, Ch. 9, `S22` unindexed Intermission/bridge, Ch. 10, Ch. 11, Epilogue) | `ADMITTED_NARRATIVE_TEXT` | `8` spine XHTMLs; `4,372` `<p>` (`4,235` non-empty); `837` ruby annotations; `4` emphasis spans (`S21`: `3`, `S28`: `1`); `7` inline gaiji `!!!` (`S15`: `1`, `S18`: `3`, `S21`: `1`, `S28`: `2`) |
+| `S31`–`S37` | Back-of-book character sheets (`キャラクター紹介`, divider + `6` character sheets) | `POST_FREEZE_PARATEXT_ART` | `7` page images; inspected post-prose-freeze strictly as labeled paratext |
+| `S38` | Creator afterword (`あとがき`) | `POST_FREEZE_PARATEXT_TEXT` | `20` `<p>` (`11` non-empty); inspected post-prose-freeze strictly as creator commentary (future-volume remarks quarantined) |
+| `S39`, `S40` | Illustrator postscript sketch (`Postscript by So-bin`) & closing decorative endpiece spread | `POST_FREEZE_PARATEXT_ART` | `2` page images; custodian-screened and cleared of future-volume spoiler/ad risk (`2026-12-27`) |
+| `S42` | Bibliographic colophon (`奥付`) | `BIBLIOGRAPHIC_ONLY` | `19` `<p>`; custodian-verified (`ver.002`, 17th printing base) |
+
+**`OVL-JP-V07-W01` verified component partition (`39/39` spine members; `3,960/3,960` paragraphs round-trip verified; `28` spine image occurrences = `26` page images + `2` inline gaiji glyphs verified at high resolution in `S15` [tate-chū-yoko `2.0`, blank `alt`] and `S24` [tate-chū-yoko `!!!`]; screened by isolated `V07 Quarantined Source Custodian` on 2026-12-27):**
+
+| Spine range | Member class | Admission / disclosure lane | Scope & counts |
+| --- | --- | --- | --- |
+| `S01`–`S04`, `S06` | Cover, `2` front color plates (`kuchie-001`–`002`), title page, illustrated ToC | `POST_FREEZE_PARATEXT_ART` | `5` page images; withheld strictly until V07 prose-end freeze (`S26 P0080`) |
+| `S05`, `S07`, `S37`, `S39` | Caution notice, text ToC (`S07` prints `３章　大噴墓` sic), design credit, retailer watermark (`S39-I01`) | `EXCLUDED_APPARATUS` | `25` non-narrative `<p>` + `1` custodian-verified vendor logo (`S39-I01`); excluded from narrative |
+| `S08`, `S10`–`S11`, `S13`–`S14`, `S16`–`S17`, `S19`, `S22`–`S23`, `S25` | Prologue, Ch. 1–4 paired spreads (incl. Ch. 3 mid-chapter spread `S19`), and Epilogue opener illustration | `ADMITTED_NARRATIVE_ART` | `11` in-position original illustrations (`STILL_IMAGE` lane) |
+| `S09`, `S12`, `S15`, `S18`, `S20`–`S21`, `S24`, `S26` | Main narrative prose (Prologue, Ch. 1, Ch. 2, Ch. 3 split across `S18`/`S20`, `S21` unindexed Intermission, Ch. 4, Epilogue) | `ADMITTED_NARRATIVE_TEXT` | `8` spine XHTMLs; `3,896` `<p>` (`3,808` non-empty); `772` ruby annotations; `2` emphasis spans (`V07 S15 P0263`, `V07 S24 P0136`); `2` inline gaiji (`V07 S15 P0867` `2.0`, `V07 S24 P0879` `!!!`) |
+| `S27`–`S33` | Back-of-book character sheets (`キャラクター紹介`, divider + `6` character sheets) | `POST_FREEZE_PARATEXT_ART` | `7` page images; inspected post-prose-freeze strictly as labeled paratext |
+| `S34` | Creator afterword (`あとがき`) | `POST_FREEZE_PARATEXT_TEXT` | `20` `<p>` (`13` non-empty); inspected post-prose-freeze strictly as creator commentary (future-volume remarks quarantined) |
+| `S35`, `S36` | Illustrator postscript sketch (`Postscript by So-bin`) & closing decorative endpiece spread | `POST_FREEZE_PARATEXT_ART` | `2` page images; custodian-screened and cleared of future-volume spoiler/ad risk (`2026-12-27`) |
+| `S38` | Bibliographic colophon (`奥付`) | `BIBLIOGRAPHIC_ONLY` | `19` `<p>`; custodian-verified (`ver.005`, 1st print `2014-09-11`, 16th printing base `2017-04-15`) |
+
+**`OVL-JP-V08-W01` verified component partition (`43/43` spine members; `4,451/4,451` paragraphs round-trip verified; `26` spine image occurrences = `24` page images + `2` inline gaiji occurrences of a single verified tate-chū-yoko glyph `!!!` in `S14` and `S27`; screened by isolated `V08 Quarantined Source Custodian` on 2026-12-27):**
+
+| Spine range | Member class | Admission / disclosure lane | Scope & counts |
+| --- | --- | --- | --- |
+| `S01`–`S04`, `S06` | Cover, `2` front color plates (`kuchie-001`–`002`), title page, illustrated ToC | `POST_FREEZE_PARATEXT_ART` | `5` page images; withheld strictly until V08 prose-end freeze (`S29 P0093`) |
+| `S05`, `S07`, `S41`, `S43` | Caution notice, text ToC (`第１話` / `第２話`), design credit, retailer watermark (`S43-I01`) | `EXCLUDED_APPARATUS` | `19` non-narrative `<p>` + `1` custodian-verified vendor logo (`S43-I01`); excluded from narrative |
+| `S08`–`S09`, `S12`, `S16`, `S19`–`S20`, `S23`, `S28` | Episode 1 paired opener (`S08`–`S09`) + `2` mid-episode plates (`S12`, `S16`) and Episode 2 paired opener (`S19`–`S20`) + `2` mid-episode plates (`S23`, `S28`) | `ADMITTED_NARRATIVE_ART` | `8` in-position original illustrations (`STILL_IMAGE` lane) |
+| `S10`–`S11`, `S13`–`S15`, `S17`–`S18`, `S21`–`S22`, `S24`–`S27`, `S29` | Main narrative prose (Episode 1 across `7` spine files `S10`–`S18` [`2,421` `<p>`]; Episode 2 across `7` spine files `S21`–`S29` [`1,970` `<p>`]) | `ADMITTED_NARRATIVE_TEXT` | `14` spine XHTMLs; `4,391` `<p>` (`4,290` non-empty); `784` ruby annotations; `1` emphasis span (`V08 S13 P0343`); `2` inline gaiji `!!!` (`V08 S14 P0130`, `V08 S27 P0135`) |
+| `S30`–`S37` | Back-of-book character sheets (`キャラクター紹介`, `2` dividers + `6` character sheets) | `POST_FREEZE_PARATEXT_ART` | `8` page images; inspected post-prose-freeze strictly as labeled paratext |
+| `S38` | Creator afterword (`あとがき`) | `POST_FREEZE_PARATEXT_TEXT` | `22` `<p>` (`13` non-empty); inspected post-prose-freeze strictly as creator commentary (future-volume remarks quarantined) |
+| `S39`, `S40` | Illustrator postscript sketch (`Postscript by So-bin`, signed `そうびん`) & closing decorative endpiece spread | `POST_FREEZE_PARATEXT_ART` | `2` page images; custodian-screened and cleared of future-volume spoiler/ad risk (`2026-12-27`) |
+| `S42` | Bibliographic colophon (`奥付`) | `BIBLIOGRAPHIC_ONLY` | `19` `<p>`; custodian-verified (`ver.002`, 1st print `2015-01-07`, 15th printing base `2017-04-15`, `©Kugane Maruyama 2014`) |
+
 ## First-start source and locator gate
 
 For an authorized start, independently bind the selected exact bytes and receipt to the Japanese collected edition and confirm its actual range, not an alias or web/revised version. Map spine order and separate narrative, authorized maps/plates, character profiles, front/back matter, bonuses, advertisements and previews before analyst access. Treat upper/lower titles as separate witness units with their own exposure and closing records. Verify original Japanese text and ruby retrieval against a bounded passage, test paragraph locator round trip, and inspect any included maps/plates through a verified still-image lane; package count does not validate any capability. Check scope for prefaces, profiles or images that disclose an unadmitted unit, and limit context delivery accordingly.
@@ -98,3 +189,16 @@ Record the exact planned scope, verified transport/processing/inspection, and in
 ## Publisher identity references
 
 KADOKAWA: [Japanese collected V01](https://www.kadokawa.co.jp/product/201204000547/) and [Japanese collected V16](https://www.kadokawa.co.jp/product/322012000733/). Yen Press: [English V01 listing](https://yenpress.com/titles/9780316363907-overlord-vol-1-light-novel), for English-name and opening-premise orientation only; no English narrative or wording is admitted.
+
+**`OVL-JP-V09-W01` verified component partition (`41/41` spine members; `4,674/4,674` paragraphs round-trip verified; `29` spine image occurrences = `27` page images [`12` in-narrative + `14` post-freeze + `1` excluded `BOOK☆WALKER`] + `2` verified inline `!!!` gaiji at `V09 S12 P0263` and `V09 S12 P0338`):**
+
+| Spine Range | Component | Class | Admission / Boundary |
+| --- | --- | --- | --- |
+| `S01`–`S04`, `S06` | Cover, `2` front color plates (`kuchie-001`–`002`), title page, illustrated ToC | `POST_FREEZE_PARATEXT_ART` | `5` page images; withheld until post-prose exit freeze (`V09 S28 P0144`) |
+| `S05`, `S07`, `S39`, `S41` | Caution notice (`7` `<p>`), XHTML text ToC (`15` `<p>`), design credits (`4` `<p>`), `BOOK☆WALKER` end card | `EXCLUDED_APPARATUS` | Excluded non-narrative apparatus (`1` watermark image excluded) |
+| `S08`, `S10`–`S11`, `S13`–`S14`, `S17`–`S18`, `S20`–`S21`, `S23`, `S25`, `S27` | In-narrative openers, English dividers, mid-chapter spread, & Epilogue/New Chapter openers | `ADMITTED_NARRATIVE_ART` | `12` page images inspected strictly in reading order |
+| `S09`, `S12`, `S15`–`S16`, `S19`, `S22`, `S24`, `S26`, `S28` | Main narrative prose (`Prologue` `S09` [`127`], Ch. 1 `S12` [`1,070`], Ch. 2 `S15` [`1,084`], unindexed Intermission `S16` [`93`], Ch. 3 `S19` [`894`], Ch. 4 `S22`/`S24` [`335`/`752`], `Epilogue` `S26` [`108`], `新章` `S28` [`144`]) | `ADMITTED_NARRATIVE_TEXT` | **`4,607` admitted narrative `<p>`** (`4,446` non-empty, `161` `<BLANK_SPACER>`), `619` rubies, `4` `[em-dot:...]` (`V09 S09 P0017`, `V09 S22 P0293`, `V09 S22 P0303`, `V09 S24 P0040`), `2` inline `!!!` gaiji (`V09 S12 P0263`, `V09 S12 P0338`) |
+| `S29`–`S35` | Character profiles section (`キャラクター紹介`) | `POST_FREEZE_PARATEXT_ART` | `7` page images; strictly `PARATEXT_ONLY`, inspected post-prose freeze |
+| `S36` | Creator afterword (`あとがき`, `22` `<p>`, zero `V10+` plot previews) | `POST_FREEZE_PARATEXT_TEXT` | Strictly `CREATOR_COMMENTARY`, inspected post-prose freeze |
+| `S37`–`S38` | Custodian-cleared `so-bin` postscript sketch (`So-bin`) & decorative endpiece (`The world is all yours.`) | `POST_FREEZE_PARATEXT_ART` | `2` cleared page images; withheld until post-prose freeze |
+| `S40` | Colophon (`奥付`, `19` `<p>`) | `BIBLIOGRAPHIC_ONLY` | Edition provenance only (`ver.004`, `2015-07-10` 1st / `2017-04-15` 13th / `2017-12-01` digital) |
