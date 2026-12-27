@@ -3,18 +3,18 @@ title: "A Certain Dark Side ITEM — Current state and corpus map"
 artifact_id: ITEM_CURRENT_STATE_AND_CORPUS_MAP
 artifact_type: current_state_and_corpus_map
 series: a-certain-dark-side-item
-version: "2.8"
+version: "2.9"
 status: canonical
 supersedes: []
 superseded_by: []
 do_not_use_as_current_authority: false
 authority_generation: ITEM-LN-01
 authority_scope: "Japanese LN routing, admission and transaction checkpoint"
-source_boundary: "Japanese Dengeki Bunko LN through V05. V07 is the frozen terminal."
+source_boundary: "Japanese Dengeki Bunko LN through V06. V07 is the frozen terminal."
 canonical_home: series/a-certain-dark-side-item/CURRENT_STATE_AND_CORPUS_MAP.md
 created: 2026-11-15
 last_updated: 2026-12-27
-basis_commit: "5d5766462e2d1cb3353e734ec2e8e098d5adcc7a"
+basis_commit: "b865496c145ba2cf513299324df78ea26c6e7736"
 do_not_use_as_literary_evidence: true
 recommended_reasoning_class: BOUNDED_STANDARD
 project_initialization:
@@ -31,16 +31,16 @@ project_initialization:
     - ITEM_SOURCE_REGISTER.md
     - ITEM_MISSION_AND_PAGE_LEDGER.md
   sequential_analysis_lock: open
-  next_permitted_operation: V06
-source_admission: V05
+  next_permitted_operation: V07
+source_admission: V06
 run_authorization: ITEM-LN-20261226
 sequential_execution:
   mode: continuous_sequential
   unit_type: volume
   authorized_start: V01
   terminal_boundary: V07
-  committed_high_water_mark: V05
-  next_candidate_operation: V06
+  committed_high_water_mark: V06
+  next_candidate_operation: V07
   confirmation_between_units: false
   run_state: active
 execution_profile:
@@ -82,6 +82,7 @@ Each linked reading owns its entry freeze, source verification, synopsis, contri
 | [V03](readings/ITEM_V03.md) | 2026-12-26. Includes the return after the afterword. Keep recognition, mandate, accusation and narrated certainty separate. Two earlier receipts rechecked. Thirty-three portraits pending at this boundary, four since completed in Q03a. First cumulative products may use this close. Next freeze V04. |
 | [V04](readings/ITEM_V04.md) | 2026-12-26. Includes both scenes after the afterword. Keep the terms of return, divided service and the alleged hesitation open. Thirty-eight first portraits pending and four due for revision. Next freeze V05. |
 | [V05](readings/ITEM_V05.md) | 2026-12-27. Includes both scenes after the afterword. Keep the custody account, identity across calls and the sixth’s challenge open. Forty-five first portraits pending and four due for revision. Next freeze V06. |
+| [V06](readings/ITEM_V06.md) | 2026-12-27. Includes the scene after the afterword. The carrier of a given message, the broker’s fate and the two seniors’ standing remain open. Fifty-two first portraits pending and four due for revision. Next freeze V07. |
 
 ## Provisional studies
 
@@ -91,7 +92,7 @@ The four V03 models and their separate evidence ledgers are **provisional resear
 
 The [interim synthesis](synthesis/ITEM_INTERIM_V03.md) follows the price of doing a friend a favor through V03. The [review and five source corrections at Q03c](ITEM_MISSION_AND_PAGE_LEDGER.md#q03c-questions-and-forecasts) apply to the earlier studies.
 
-For the four V03 models, keep the [independent questions](models/ITEM_V03_QUESTIONS.md), [frozen answers](models/ITEM_V03_PREDICTIONS.md) and [first judgments](models/ITEM_V03_CHECKS.md) separate. The four prospective questions take only their first qualifying opportunities through V07. Three decisions from V04 and one from V05 are reserved for separate assessment. No trial is open for a second attempt. The other sixteen test interpretation on hypothetical or known material.
+For the four V03 models, keep the [independent questions](models/ITEM_V03_QUESTIONS.md), [frozen answers](models/ITEM_V03_PREDICTIONS.md) and [first judgments](models/ITEM_V03_CHECKS.md) separate. The four questions written prospectively at V03 remain fixed. All four scene selections are retrospective. See the [selection record check at Q05](ITEM_MISSION_AND_PAGE_LEDGER.md#q05--person-decisions-at-v05). No first-opportunity or predictive credit, no retries. The other sixteen test interpretation on hypothetical or known material.
 
 ## Restart
 
